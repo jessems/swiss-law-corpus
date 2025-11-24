@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Ordinanza del 22 novembre 2006 sugli investimenti collettivi di capitale (Ordinanza sugli investimenti collettivi, OICol)"
 short: "OICol"
 lang: "it"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20240301/it/xml/fedlex-data-admin-ch-eli-cc-2006-859-20240301-it-xml-5.xml"
+version: "2025-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20251125/it/xml/fedlex-data-admin-ch-eli-cc-2006-859-20251125-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sugli investimenti collettivi di capitale
 
 (Ordinanza sugli investimenti collettivi, OICol)
 
-del 22 novembre 2006 (Stato 1° marzo 2024)
+del 22 novembre 2006 (Stato 25 novembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -536,7 +536,7 @@ Al patrimonio del fondo o ad eventuali comparti possono essere addebitati:
 Se il contratto del fondo lo prevede espressamente, le seguenti spese accessorie possono essere addebitate al patrimonio del fondo o ai comparti:
 
 - a.[^96] le spese in relazione alla compravendita di investimenti, comprese le operazioni di copertura, segnatamente diritti di mediazione usuali sul mercato, commissioni, spese di compensazione e di regolamento, spese bancarie, imposte e tributi, nonché le spese per la verifica e il mantenimento di standard di qualità degli investimenti fisici;
-- b.[^97] …
+- b.[^97] ...
 - c. i tributi dell’autorità di vigilanza per la costituzione, il cambiamento, la liquidazione, la fusione o la riunione del fondo o di eventuali comparti;
 - d. gli emolumenti annuali dell’autorità di vigilanza;
 - e.[^98] gli onorari della società di audit per la verifica nonché per attestazioni nel quadro di costituzioni, cambiamenti, liquidazione, fusione o riunione di fondi o eventuali comparti;
@@ -985,7 +985,7 @@ A carico del fondo in valori mobiliari:
 
 <sup>3</sup> Il prestito di valori mobiliari e le operazioni pensionistiche effettuate come *reverse repo*non sono considerati concessione di credito ai sensi del capoverso 1 lettera a.
 
-<sup>4</sup> Le operazioni pensionistiche effettuate come *repo*sono considerate assunzione di credito ai sensi del capoverso 2, tranne nel caso in cui i mezzi ottenuti siano utilizzati nel quadro di un’operazione di arbitraggio per la ripresa di valori mobiliari del medesimo tipo e della medesima bonità in relazione con un’operazione pensionistica opposta (*reverse repo*).
+<sup>4</sup> Le operazioni pensionistiche effettuate come *repo*sono considerate assunzione di credito ai sensi del capoverso 2, tranne nel caso in cui i mezzi ottenuti siano utilizzati nel quadro di un’operazione di arbitraggio per la ripresa di valori mobiliari del medesimo tipo e della medesima bonità in relazione con un’operazione pensionistica opposta (*reverse repo*).[^164]
 
 ###### Art. 78 Ripartizione del rischio nel caso di valori mobiliari e strumenti del mercato monetario (art. 57 LICol)
 
@@ -1005,7 +1005,7 @@ La direzione del fondo e la SICAV possono investire al massimo il 20 per cento d
 
 <sup>3</sup> Gli strumenti finanziari derivati e i crediti nei confronti di controparti di operazioni OTC vanno inclusi nelle prescrizioni sulla ripartizione del rischio ai sensi degli articoli 73 e 78–84. Questa disposizione non si applica ai derivati basati su indici, che adempiono le condizioni di cui all’articolo 82 capoverso 1 lettera b.
 
-<sup>4</sup> Se sono assicurati mediante garanzie sotto forma di attività liquide, i crediti derivanti da operazioni OTC non sono considerati nel calcolo del rischio di controparte. La FINMA disciplina i dettagli riguardanti i requisiti in materia di garanzia. A tal fine tiene conto degli standard internazionali.[^164]
+<sup>4</sup> Se sono assicurati mediante garanzie sotto forma di attività liquide, i crediti derivanti da operazioni OTC non sono considerati nel calcolo del rischio di controparte. La FINMA disciplina i dettagli riguardanti i requisiti in materia di garanzia. A tal fine tiene conto degli standard internazionali.[^165]
 
 ###### Art. 81 Limitazioni complessive (art. 57 LICol)
 
@@ -1084,11 +1084,11 @@ La direzione del fondo e la SICAV possono acquistare per il patrimonio del fondo
 
 ###### Art. 86 Investimenti ammessi (art. 59 cpv. 1 e 62 LICol)
 
-<sup>1</sup> Gli investimenti di fondi immobiliari o di SICAV immobiliari devono essere menzionati espressamente nel regolamento del fondo.[^165]
+<sup>1</sup> Gli investimenti di fondi immobiliari o di SICAV immobiliari devono essere menzionati espressamente nel regolamento del fondo.[^166]
 
 <sup>2</sup>
 
-Si considerano beni fondiari ai sensi dell’articolo 59 capoverso 1 lettera a LICol i seguenti beni fondiari iscritti nel registro fondiario conformemente al capoverso 2<sup>bis</sup> su indicazione della direzione del fondo, della SICAV o della direzione del fondo incaricata dalla SICAV:[^166]
+Si considerano beni fondiari ai sensi dell’articolo 59 capoverso 1 lettera a LICol i seguenti beni fondiari iscritti nel registro fondiario conformemente al capoverso 2<sup>bis</sup> su indicazione della direzione del fondo, della SICAV o della direzione del fondo incaricata dalla SICAV:[^167]
 
 - a. gli edifici abitativi;
 - b. gli immobili adibiti esclusivamente o prevalentemente a scopi commerciali; la quota commerciale è prevalente se il relativo reddito rappresenta almeno il 60 per cento del reddito immobiliare (immobili adibiti a uso commerciale);
@@ -1097,7 +1097,7 @@ Si considerano beni fondiari ai sensi dell’articolo 59 capoverso 1 lettera a L
 - e. il terreno edificabile (compresi gli stabili da demolire) e gli edifici in costruzione;
 - f. i beni fondiari in diritto di superficie.
 
-<sup>2bis</sup> I beni fondiari devono essere iscritti a registro fondiario a nome della direzione del fondo o della SICAV con menzione dell’appartenenza al fondo immobiliare. Se il fondo immobiliare o la SICAV a nome di cui il bene fondiario è iscritto è multi-comparto, occorre indicare a quale comparto il bene fondiario appartiene.[^167]
+<sup>2bis</sup> I beni fondiari devono essere iscritti a registro fondiario a nome della direzione del fondo o della SICAV con menzione dell’appartenenza al fondo immobiliare. Se il fondo immobiliare o la SICAV a nome di cui il bene fondiario è iscritto è multi-comparto, occorre indicare a quale comparto il bene fondiario appartiene.[^168]
 
 <sup>3</sup>
 
@@ -1108,9 +1108,9 @@ Sono ammessi come ulteriori investimenti:
 - c. le quote di altri fondi immobiliari (compresi i *Real Estate Investment Trusts*) nonché le società e i certificati di investimento immobiliare quotate in borsa o su un altro mercato regolamentato accessibile al pubblico ai sensi dell’articolo 59 capoverso 1 lettera c LICol;
 - d. i valori immobiliari esteri ai sensi dell’articolo 59 capoverso 1 lettera d LICol.
 
-<sup>3bis</sup> Il capoverso 2<sup>bis</sup> si applica per analogia alle cartelle ipotecarie e ad altri diritti contrattuali di pegno.[^168]
+<sup>3bis</sup> Il capoverso 2<sup>bis</sup> si applica per analogia alle cartelle ipotecarie e ad altri diritti contrattuali di pegno.[^169]
 
-<sup>4</sup> I beni fondiari non edificati di un fondo immobiliare devono essere urbanizzati e idonei a una costruzione immediata e devono disporre di un’autorizzazione edilizia passata in giudicato per la costruzione in questione. I lavori di costruzione devono poter essere avviati prima della scadenza della validità della pertinente autorizzazione edilizia.[^169]
+<sup>4</sup> I beni fondiari non edificati di un fondo immobiliare devono essere urbanizzati e idonei a una costruzione immediata e devono disporre di un’autorizzazione edilizia passata in giudicato per la costruzione in questione. I lavori di costruzione devono poter essere avviati prima della scadenza della validità della pertinente autorizzazione edilizia.[^170]
 
 ###### Art. 87 Ripartizione del rischio e limitazioni (art. 62 LICol)
 
@@ -1123,11 +1123,11 @@ Sono ammessi come ulteriori investimenti:
 Si applicano le seguenti limitazioni riferite al patrimonio del fondo:
 
 - a. terreno edificabile, compresi gli stabili da demolire, ed edifici in costruzione, fino a un massimo del 30 per cento;
-- b.[^170] beni fondiari in diritto di superficie, fino a un massimo del 30 per cento;
+- b.[^171] beni fondiari in diritto di superficie, fino a un massimo del 30 per cento;
 - c. cartelle ipotecarie e altri diritti contrattuali di pegno immobiliare, fino a un massimo del 10 per cento;
 - d. quote di altri fondi immobiliari e società di investimento immobiliare ai sensi dell’articolo 86 capoverso 3 lettera c, fino a un massimo del 25 per cento.
 
-<sup>4</sup> Gli investimenti ai sensi del capoverso 3 lettere a e b possono ammontare al massimo al 40 per cento del patrimonio del fondo.[^171]
+<sup>4</sup> Gli investimenti ai sensi del capoverso 3 lettere a e b possono ammontare al massimo al 40 per cento del patrimonio del fondo.[^172]
 
 <sup>5</sup> La FINMA può, in casi motivati, ammettere deroghe.
 
@@ -1135,7 +1135,7 @@ Si applicano le seguenti limitazioni riferite al patrimonio del fondo:
 
 <sup>1</sup> La direzione del fondo e la SICAV esercitano un influsso determinante se dispongono della maggioranza delle quote di comproprietà e dei voti.
 
-<sup>2</sup> Esse devono riservarsi, nel quadro di un regolamento per l’uso e l’amministrazione ai sensi dell’articolo 647 capoverso 1 del Codice civile[^172], tutti i diritti, i provvedimenti e gli atti previsti dagli articoli 647*a*–651 CC.
+<sup>2</sup> Esse devono riservarsi, nel quadro di un regolamento per l’uso e l’amministrazione ai sensi dell’articolo 647 capoverso 1 del Codice civile[^173], tutti i diritti, i provvedimenti e gli atti previsti dagli articoli 647*a*–651 CC.
 
 <sup>3</sup> Il diritto di prelazione ai sensi dell’articolo 682 CC non può essere soppresso contrattualmente.
 
@@ -1147,17 +1147,17 @@ Si applicano le seguenti limitazioni riferite al patrimonio del fondo:
 
 <sup>2</sup> Si considerano valori mobiliari a breve scadenza a interesse fisso i diritti di credito con una scadenza o una scadenza residua fino a dodici mesi.
 
-<sup>3</sup> Si considerano mezzi disponibili a breve scadenza la cassa, gli averi postali[^173] e bancari a vista e a termine con una scadenza fino a dodici mesi, nonché le linee di credito fisse di una banca fino a un massimo del 10 per cento del patrimonio netto del fondo. Le linee di credito devono essere computate nel limite massimo della costituzione in pegno ammissibile secondo l’articolo 96 capoverso 1.
+<sup>3</sup> Si considerano mezzi disponibili a breve scadenza la cassa, gli averi postali[^174] e bancari a vista e a termine con una scadenza fino a dodici mesi, nonché le linee di credito fisse di una banca fino a un massimo del 10 per cento del patrimonio netto del fondo. Le linee di credito devono essere computate nel limite massimo della costituzione in pegno ammissibile secondo l’articolo 96 capoverso 1.
 
 ###### Art. 90 Garanzia di progetti di costruzione (art. 65 LICol)
 
 Per garantire progetti futuri di costruzione possono essere detenuti valori mobiliari a interesse fisso con una scadenza o una scadenza residua fino a 24 mesi.
 
-###### Art. 91[^174] Strumenti finanziari derivati (art. 61 LICol)
+###### Art. 91[^175] Strumenti finanziari derivati (art. 61 LICol)
 
 Per garantirsi dai rischi di interesse, valuta, credito e mercato sono ammessi strumenti finanziari derivati. In questo caso si applicano per analogia le disposizioni relative ai fondi in valori mobiliari (art. 72).
 
-###### Art. 91a[^175] Persone vicine (art. 63 cpv. 2 e 3 LICol)
+###### Art. 91a[^176] Persone vicine (art. 63 cpv. 2 e 3 LICol)
 
 <sup>1</sup>
 
@@ -1176,7 +1176,7 @@ Sono considerate persone vicine in particolare:
 
 ###### Art. 92 Valutazione di beni fondiari in caso di acquisto o alienazione (art. 64 LICol)
 
-<sup>1</sup> I beni fondiari che la direzione del fondo o la SICAV intende acquistare devono essere fatti stimare preventivamente.[^176]
+<sup>1</sup> I beni fondiari che la direzione del fondo o la SICAV intende acquistare devono essere fatti stimare preventivamente.[^177]
 
 <sup>2</sup> Il perito incaricato della stima visita i beni fondiari ai fini della stessa.
 
@@ -1185,11 +1185,11 @@ Sono considerate persone vicine in particolare:
 In caso di alienazione si può rinunciare a una nuova stima se:
 
 - a. la stima esistente non risale a più di tre mesi; e
-- b. le circostanze non sono cambiate sostanzialmente.[^177]
+- b. le circostanze non sono cambiate sostanzialmente.[^178]
 
 <sup>4</sup> La direzione del fondo e la SICAV devono motivare nei confronti della società di audit un’alienazione inferiore o un acquisto superiore al valore di stima.
 
-###### Art. 93 Valutazione dei beni fondiari appartenenti all’investimento collettivo di capitale (art. 64 LICol)[^178]
+###### Art. 93 Valutazione dei beni fondiari appartenenti all’investimento collettivo di capitale (art. 64 LICol)[^179]
 
 <sup>1</sup> Il valore venale dei beni fondiari appartenenti all’investimento collettivo di capitale deve essere fatto verificare da un perito incaricato delle stime alla chiusura di ogni esercizio contabile.
 
@@ -1199,30 +1199,30 @@ In caso di alienazione si può rinunciare a una nuova stima se:
 
 <sup>4</sup> Se la direzione del fondo e la SICAV non riprendono senza variazioni il valore di stima nei conti, devono fornire una giustificazione alla società di audit.
 
-###### Art. 94 Verifica e valutazione dei progetti di costruzione (art. 64 e 65 LICol)[^179]
+###### Art. 94 Verifica e valutazione dei progetti di costruzione (art. 64 e 65 LICol)[^180]
 
 <sup>1</sup> La direzione del fondo e la SICAV fanno verificare da almeno un perito incaricato delle stime se i costi presumibili di un progetto di costruzione sono conformi al mercato e adeguati.
 
 <sup>2</sup> Al termine della costruzione, la direzione del fondo e la SICAV ne fanno stimare il valore venale da almeno un perito incaricato delle stime.
 
-###### Art. 95 Obbligo di pubblicazione (art. 67 LICol)[^180]
+###### Art. 95 Obbligo di pubblicazione (art. 67 LICol)[^181]
 
-<sup>1</sup> La direzione del fondo e la SICAV pubblicano negli organi di pubblicazione il valore venale del patrimonio del fondo e il valore di inventario delle quote che ne risulta contemporaneamente alla sua comunicazione alla banca o alla società di intermediazione mobiliare incaricate della negoziazione regolare di quote di fondi immobiliari in borsa o fuori borsa.[^181]
+<sup>1</sup> La direzione del fondo e la SICAV pubblicano negli organi di pubblicazione il valore venale del patrimonio del fondo e il valore di inventario delle quote che ne risulta contemporaneamente alla sua comunicazione alla banca o alla società di intermediazione mobiliare incaricate della negoziazione regolare di quote di fondi immobiliari in borsa o fuori borsa.[^182]
 
 <sup>2</sup> Nel caso di fondi immobiliari, negoziati in borsa o su un altro mercato regolamentato accessibile al pubblico, vanno inoltre osservate le disposizioni giuridiche determinanti sulla borsa.
 
 ###### Art. 96 Competenze speciali (art. 65 LICol)
 
-<sup>1</sup> In caso di costituzione in pegno dei beni fondiari e del trasferimento dei diritti di pegno a titolo di garanzia ai sensi dell’articolo 65 capoverso 2 LICol, l’onere che grava tutti i beni fondiari non può superare in media un terzo del valore venale.[^182]
+<sup>1</sup> In caso di costituzione in pegno dei beni fondiari e del trasferimento dei diritti di pegno a titolo di garanzia ai sensi dell’articolo 65 capoverso 2 LICol, l’onere che grava tutti i beni fondiari non può superare in media un terzo del valore venale.[^183]
 
 <sup>1bis</sup>
 
 Per tutelare la liquidità l’onere può essere aumentato temporaneamente ed eccezionalmente alla metà del valore venale se:
 
 - a. il regolamento del fondo lo prevede; e
-- b. gli interessi degli investitori rimangono tutelati.[^183]
+- b. gli interessi degli investitori rimangono tutelati.[^184]
 
-<sup>1ter</sup> La società di audit si esprime in merito alle condizioni di cui al capoverso 1<sup>bis</sup> nel quadro della verifica del fondo immobiliare.[^184]
+<sup>1ter</sup> La società di audit si esprime in merito alle condizioni di cui al capoverso 1<sup>bis</sup> nel quadro della verifica del fondo immobiliare.[^185]
 
 <sup>2</sup> Se fanno erigere costruzioni o eseguono il risanamento di edifici, la direzione del fondo e la SICAV possono accreditare al conto economico del fondo immobiliare, per la fase di preparazione, di costruzione o di risanamento dell’edificio, un interesse di costruzione al saggio di mercato usuale per il terreno edificabile e gli edifici in costruzione, sempre che i costi non superino in tal modo il valore venale stimato.
 
@@ -1244,7 +1244,7 @@ La direzione del fondo e la SICAV stabiliscono almeno:
 
 La direzione del fondo e la SICAV possono rimborsare anticipatamente, dopo la chiusura dell’esercizio contabile, le quote disdette nel corso di detto esercizio se:
 
-- a.[^185] gli investitori lo esigono in forma scritta o in un’altra forma che consenta la prova per testo all’atto della disdetta;
+- a.[^186] gli investitori lo esigono in forma scritta o in un’altra forma che consenta la prova per testo all’atto della disdetta;
 - b. tutti gli investitori che hanno richiesto il rimborso anticipato possono essere tacitati.
 
 ### Sezione 4: Altri fondi per investimenti tradizionali e alternativi
@@ -1263,7 +1263,7 @@ Sono ammessi come investimenti di altri fondi segnatamente:
 - f. gli strumenti finanziari derivati per i quali fungono da valori di base valori mobiliari, investimenti collettivi di capitale, strumenti del mercato monetario, strumenti finanziari derivati, indici, saggi di interesse, corsi di cambio, crediti, valute, metalli preziosi, *commodities* o simili;
 - g. i prodotti strutturati riferiti a valori mobiliari, investimenti collettivi di capitale, strumenti del mercato monetario, strumenti finanziari derivati, indici, saggi di interesse, corsi di cambio, valute, metalli preziosi, *commodities* o simili.
 
-<sup>2</sup> Per altri fondi destinati a investimenti alternativi, la FINMA può ammettere ulteriori investimenti come *commodities*, materie prime e i corrispondenti titoli di materie prime.[^186]
+<sup>2</sup> Per altri fondi destinati a investimenti alternativi, la FINMA può ammettere ulteriori investimenti come *commodities*, materie prime e i corrispondenti titoli di materie prime.[^187]
 
 <sup>3</sup> Gli investimenti ai sensi dell’articolo 69 capoverso 2 LICol devono essere espressamente menzionati nel regolamento del fondo.
 
@@ -1276,7 +1276,7 @@ Sono ammessi come investimenti di altri fondi segnatamente:
 Gli altri fondi per investimenti tradizionali possono:
 
 - a. assumere crediti di entità non superiore al 25 per cento del patrimonio netto del fondo;
-- b.[^187] costituire in pegno il 60 per cento al massimo del patrimonio netto del fondo o trasferirlo a titolo di garanzia;
+- b.[^188] costituire in pegno il 60 per cento al massimo del patrimonio netto del fondo o trasferirlo a titolo di garanzia;
 - c. assumere un impegno complessivo del 225 per cento al massimo del patrimonio netto del fondo;
 - d. effettuare vendite allo scoperto.
 
@@ -1285,7 +1285,7 @@ Gli altri fondi per investimenti tradizionali possono:
 Gli altri fondi destinati a investimenti alternativi possono:
 
 - a. assumere crediti di entità non superiore al 50 per cento del patrimonio netto del fondo;
-- b.[^188] costituire in pegno il 100 per cento al massimo del patrimonio netto del fondo o trasferirlo a titolo di garanzia;
+- b.[^189] costituire in pegno il 100 per cento al massimo del patrimonio netto del fondo o trasferirlo a titolo di garanzia;
 - c. assumere un impegno complessivo del 600 per cento al massimo del patrimonio netto del fondo;
 - d. effettuare vendite allo scoperto.
 
@@ -1304,13 +1304,13 @@ In singoli casi, la FINMA può ammettere deroghe alle disposizioni in materia di
 
 <sup>1</sup> L’indicazione di rischi speciali (clausola d’avvertimento) necessita dell’approvazione della FINMA.
 
-<sup>2</sup> La clausola d’avvertimento deve essere pubblicata sulla prima pagina del regolamento del fondo, del prospetto e del foglio informativo di base di cui agli articoli 58–63 e 66 LSerFi[^189] e deve sempre essere utilizzata nella forma approvata dalla FINMA.[^190]
+<sup>2</sup> La clausola d’avvertimento deve essere pubblicata sulla prima pagina del regolamento del fondo, del prospetto e del foglio informativo di base di cui agli articoli 58–63 e 66 LSerFi[^190] e deve sempre essere utilizzata nella forma approvata dalla FINMA.[^191]
 
 ## Capitolo 4: Disposizioni comuni
 
 ### Sezione 1: Banca depositaria
 
-###### Art. 102a[^191] Organizzazione (art. 72 LICol)
+###### Art. 102a[^192] Organizzazione (art. 72 LICol)
 
 <sup>1</sup> La banca depositaria deve avere un’organizzazione idonea all’adempimento dei suoi compiti e occupare personale adeguato alla sua attività e qualificato in modo corrispondente.
 
@@ -1330,9 +1330,9 @@ La banca depositaria ha i seguenti compiti:
 - b. garantisce che negli affari che si riferiscono al patrimonio dell’investimento collettivo di capitale il controvalore le sia trasferito entro i termini usuali;
 - c. informa la direzione del fondo o l’investimento collettivo di capitale qualora il controvalore non sia corrisposto entro il termine usuale e, se possibile, esige dalla controparte il risarcimento del valore patrimoniale interessato;
 - d. tiene le necessarie registrazioni e i conti in modo tale da poter distinguere in qualsiasi momento i beni patrimoniali custoditi dei singoli investimenti collettivi di capitale;
-- e. per i beni patrimoniali che non possono essere presi in custodia verifica la proprietà della direzione del fondo o dell’investimento collettivo di capitale e tiene registrazioni in merito.[^192]
+- e. per i beni patrimoniali che non possono essere presi in custodia verifica la proprietà della direzione del fondo o dell’investimento collettivo di capitale e tiene registrazioni in merito.[^193]
 
-<sup>2</sup> Nel caso di fondi immobiliari e di L-QIF che effettuano investimenti immobiliari, la banca depositaria conserva le cartelle ipotecarie non cedute contro garanzia, nonché le azioni di società immobiliari. Per l’amministrazione corrente dei valori immobiliari, essa può fare tenere conti da terzi.[^193]
+<sup>2</sup> Nel caso di fondi immobiliari e di L-QIF che effettuano investimenti immobiliari, la banca depositaria conserva le cartelle ipotecarie non cedute contro garanzia, nonché le azioni di società immobiliari. Per l’amministrazione corrente dei valori immobiliari, essa può fare tenere conti da terzi.[^194]
 
 <sup>3</sup> Nel caso degli investimenti collettivi di capitale multi-comparto, tutti i compiti devono essere assunti dalla medesima banca depositaria.
 
@@ -1342,18 +1342,18 @@ La banca depositaria ha i seguenti compiti:
 
 <sup>2</sup> La decisione di cambiamento della banca depositaria è pubblicata senza indugio negli organi di pubblicazione della SICAV.
 
-###### Art. 105a[^194] Compiti in caso di delega della custodia (art. 73 cpv. 2 e 2<sup>bis</sup> LICol)
+###### Art. 105a[^195] Compiti in caso di delega della custodia (art. 73 cpv. 2 e 2<sup>bis</sup> LICol)
 
-Se trasferisce la custodia del patrimonio del fondo a un depositario terzo o a un depositario centrale in Svizzera o all’estero, la banca depositaria verifica e sorveglia che esso:[^195]
+Se trasferisce la custodia del patrimonio del fondo a un depositario terzo o a un depositario centrale in Svizzera o all’estero, la banca depositaria verifica e sorveglia che esso:[^196]
 
 - a. disponga di un’organizzazione d’esercizio adeguata, di garanzie finanziarie e delle qualifiche professionali necessarie per il tipo e la complessità dei beni patrimoniali affidatigli;
 - b. sia sottoposto a una verifica esterna periodica e che in tal modo sia assicurato che gli strumenti finanziari sono in suo possesso;
 - c. custodisca i beni patrimoniali ricevuti dalla banca depositaria in modo tale che questa possa identificarli in qualsiasi momento, mediante raffronti periodici degli inventari, come appartenenti al patrimonio del fondo;
 - d. rispetti le prescrizioni a cui sottostà la banca depositaria per quanto concerne l’adempimento dei compiti delegatigli e per evitare conflitti di interessi.
 
-###### Art. 106[^196] Exchange-Traded Funds (ETF) (art. 15 e 78 cpv. 3 LICol)
+###### Art. 106[^197] Exchange-Traded Funds (ETF) (art. 15 e 78 cpv. 3 LICol)
 
-<sup>1</sup> Sono considerate *Exchange-Traded Funds* (ETF) le quote o le classi di quote di un investimento collettivo di capitale aperto quotate costantemente in una borsa svizzera e per le quali almeno un *market maker* secondo l’articolo 41 lettera c LIsFi[^197] assicura che il valore delle quote o delle classi di quote non si discosti in misura significativa dal valore netto di inventario indicativo.
+<sup>1</sup> Sono considerate *Exchange-Traded Funds* (ETF) le quote o le classi di quote di un investimento collettivo di capitale aperto quotate costantemente in una borsa svizzera e per le quali almeno un *market maker* secondo l’articolo 41 lettera c LIsFi[^198] assicura che il valore delle quote o delle classi di quote non si discosti in misura significativa dal valore netto di inventario indicativo.
 
 <sup>2</sup> Un investimento collettivo di capitale può essere designato «*Exchange-Traded Fund*» o «ETF» soltanto se tutte le quote o classi di quote sono strutturate come ETF.
 
@@ -1386,25 +1386,25 @@ Se un investimento collettivo di capitale contiene sia classi di quote struttura
 
 ### Sezione 2: …
 
-###### Art. 107[^198]
+###### Art. 107[^199]
 
-###### Art. 107a[^199]
+###### Art. 107a[^200]
 
-###### Art. 107ba 107e[^200]
+###### Art. 107ba 107e[^201]
 
-### Sezione 3: Statuto degli investitori[^201]
+### Sezione 3: Statuto degli investitori[^202]
 
 ###### Art. 108 Pagamento; incorporazione di quote (art. 78 cpv. 1 e 2 LICol)
 
-<sup>1</sup> Quale ufficio di pagamento occorre prevedere una banca ai sensi della legge dell’8 novembre 1934[^202] sulle banche.[^203]
+<sup>1</sup> Quale ufficio di pagamento occorre prevedere una banca ai sensi della legge dell’8 novembre 1934[^203] sulle banche.[^204]
 
-<sup>2</sup> Qualora il regolamento del fondo preveda la fornitura di certificati di quote, su richiesta dell’investitore la banca depositaria ne incorpora i diritti in cartevalori (art. 965 CO[^204]), senza valore nominale, nominative e che devono essere strutturate quali titoli all’ordine (art. 967 e 1145 CO).[^205]
+<sup>2</sup> Qualora il regolamento del fondo preveda la fornitura di certificati di quote, su richiesta dell’investitore la banca depositaria ne incorpora i diritti in cartevalori (art. 965 CO[^205]), senza valore nominale, nominative e che devono essere strutturate quali titoli all’ordine (art. 967 e 1145 CO).[^206]
 
 <sup>3</sup> I certificati di quote possono essere emessi solo dopo il pagamento del prezzo di emissione.
 
 <sup>4</sup> L’emissione di quote frazionate è permessa solo per i fondi di investimento.
 
-###### Art. 108a[^206] Gestione della liquidità (art. 78a LICol)
+###### Art. 108a[^207] Gestione della liquidità (art. 78a LICol)
 
 <sup>1</sup> La direzione del fondo o la SICAV deve garantire attraverso un processo specifico la gestione adeguata della liquidità per ciascuno degli investimenti collettivi di capitale da essa gestito.
 
@@ -1436,13 +1436,13 @@ La FINMA può, su richiesta motivata, limitare il diritto di riscatto in qualsia
 - b. gli investimenti ipotecari;
 - c. gli investimenti in *private equity*.
 
-<sup>3</sup> Il regolamento del fondo, il prospetto e il foglio informativo di base devono menzionare espressamente se il diritto di riscatto in qualsiasi momento è limitato.[^207]
+<sup>3</sup> Il regolamento del fondo, il prospetto e il foglio informativo di base devono menzionare espressamente se il diritto di riscatto in qualsiasi momento è limitato.[^208]
 
 <sup>4</sup> Il diritto di riscatto in qualsiasi momento può essere sospeso per cinque anni al massimo.
 
-<sup>5</sup> Nel regolamento del fondo, la direzione del fondo e la SICAV possono prevedere una riduzione proporzionale delle richieste di riscatto al raggiungimento di una determinata percentuale o soglia in un determinato momento (*gating*), se sussistono circostanze eccezionali e se ciò è nell’interesse degli investitori rimanenti. La parte rimanente delle richieste di riscatto è da considerarsi pervenuta il successivo giorno di valutazione. I dettagli devono essere resi noti nel regolamento del fondo. La FINMA approva l’introduzione di un *gating* nel regolamento del fondo.[^208]
+<sup>5</sup> Nel regolamento del fondo, la direzione del fondo e la SICAV possono prevedere una riduzione proporzionale delle richieste di riscatto al raggiungimento di una determinata percentuale o soglia in un determinato momento (*gating*), se sussistono circostanze eccezionali e se ciò è nell’interesse degli investitori rimanenti. La parte rimanente delle richieste di riscatto è da considerarsi pervenuta il successivo giorno di valutazione. I dettagli devono essere resi noti nel regolamento del fondo. La FINMA approva l’introduzione di un *gating* nel regolamento del fondo.[^209]
 
-<sup>6</sup> La decisione relativa alla dilazione o al *gating* e alla sua soppressione deve essere comunicata senza indugio alla società di audit e alla FINMA. Essa va altresì comunicata in modo adeguato agli investitori.[^209]
+<sup>6</sup> La decisione relativa alla dilazione o al *gating* e alla sua soppressione deve essere comunicata senza indugio alla società di audit e alla FINMA. Essa va altresì comunicata in modo adeguato agli investitori.[^210]
 
 ###### Art. 110 Dilazione del rimborso (art. 81 LICol)
 
@@ -1457,7 +1457,7 @@ Il regolamento del fondo può prevedere la dilazione temporanea ed eccezionale d
 
 <sup>2</sup> La decisione di dilazione deve essere comunicata senza indugio alla società di audit e alla FINMA. Essa va altresì comunicata in modo adeguato agli investitori.
 
-###### Art. 110a[^210] Segregazione di singoli investimenti (art. 15 e 78 cpv. 3 LICol)
+###### Art. 110a[^211] Segregazione di singoli investimenti (art. 15 e 78 cpv. 3 LICol)
 
 <sup>1</sup> Se è nell’interesse di tutti gli investitori e il contratto del fondo o il regolamento di investimento lo prevede, su richiesta motivata della direzione del fondo o della SICAV la FINMA può approvare, in casi straordinari, la segregazione di singoli investimenti illiquidi di un investimento collettivo di capitale (*side pocket*).
 
@@ -1490,7 +1490,7 @@ La direzione del fondo e la SICAV indicano inoltre nel regolamento del fondo che
 
 <sup>5</sup> L’articolo 115 si applica per analogia alla riunione di comparti.
 
-###### Art. 113[^211]
+###### Art. 113[^212]
 
 ### Sezione 5: Ristrutturazione e scioglimento
 
@@ -1502,7 +1502,7 @@ La direzione del fondo può riunire fondi di investimento o comparti se:
 
 - a. la riunione è prevista dai corrispondenti contratti del fondo;
 - b. i fondi sono gestiti dalla medesima direzione del fondo;
-- c.[^212]
+- c.[^213]
   i corrispondenti contratti del fondo coincidono in linea di massima per quanto concerne i seguenti requisiti:
   - 1. la politica di investimento, le tecniche di investimento, la ripartizione dei rischi e i rischi inerenti alla politica di investimento,
   - 2. l’utilizzazione dell’utile netto e dei guadagni di capitale realizzati mediante l’alienazione di beni e di diritti,
@@ -1511,7 +1511,7 @@ La direzione del fondo può riunire fondi di investimento o comparti se:
 - d. il medesimo giorno si procede alla valutazione del patrimonio dei fondi di investimento partecipanti, al calcolo del rapporto di permuta e alla ripresa dei valori patrimoniali e degli impegni;
 - e. non ne risultano spese né per il fondo di investimento o per il comparto, né per gli investitori.
 
-<sup>2</sup> …[^213]
+<sup>2</sup> …[^214]
 
 <sup>3</sup> La FINMA può subordinare a ulteriori condizioni la riunione di fondi di investimento e il trasferimento patrimoniale di una SICAV, in particolare nel caso di fondi immobiliari.
 
@@ -1530,9 +1530,9 @@ Il contratto del fondo disciplina la procedura di riunione di fondi di investime
 
 <sup>4</sup> La direzione del fondo comunica alla FINMA la conclusione della riunione.
 
-<sup>5</sup> …[^214]
+<sup>5</sup> …[^215]
 
-###### Art. 115a[^215] Trasferimento patrimoniale, trasformazione e scissione
+###### Art. 115a[^216] Trasferimento patrimoniale, trasformazione e scissione
 
 Gli articoli 114 e 115 si applicano per analogia al trasferimento patrimoniale di una SICAV nonché alla scissione e alla trasformazione di un investimento collettivo di capitale aperto.
 
@@ -1557,9 +1557,9 @@ L’investimento collettivo di capitale è sciolto e può essere liquidato senza
 
 ## Capitolo 1: Società in accomandita per investimenti collettivi di capitale
 
-###### Art. 117[^216] Scopo (art. 98 cpv. 1 LICol)
+###### Art. 117[^217] Scopo (art. 98 cpv. 1 LICol)
 
-<sup>1</sup> La SAcCol può gestire esclusivamente il proprio patrimonio. Le è segnatamente vietato fornire a terzi prestazioni di servizi ai sensi degli articoli 26 e 34 LIsFi[^217] o avviare attività imprenditoriali a scopo commerciale.[^218]
+<sup>1</sup> La SAcCol può gestire esclusivamente il proprio patrimonio. Le è segnatamente vietato fornire a terzi prestazioni di servizi ai sensi degli articoli 26 e 34 LIsFi[^218] o avviare attività imprenditoriali a scopo commerciale.[^219]
 
 <sup>2</sup> Essa investe in capitale di rischio di imprese e progetti e può determinarne l’orientamento strategico. Può anche investire in investimenti di cui all’articolo 121.
 
@@ -1572,13 +1572,13 @@ A questo scopo essa può:
 
 ###### Art. 118 Accomandatari (art. 98 cpv. 2 LICol)
 
-<sup>1</sup> …[^219]
+<sup>1</sup> …[^220]
 
 <sup>2</sup> Se la società ha un unico accomandatario, quest’ultimo deve disporre di un capitale azionario versato di almeno 100 000 franchi. Se la società ha più accomandatari, essi devono disporre insieme di un capitale azionario versato di almeno 100 000 franchi.
 
 <sup>3</sup> Gli obblighi di autorizzazione e di comunicazione ai sensi degli articoli 14 capoverso 1 e 15 capoverso 1 si applicano per analogia agli accomandatari.
 
-###### Art. 119 Contratto di società (art. 9 cpv. 3 e 102 LICol)[^220]
+###### Art. 119 Contratto di società (art. 9 cpv. 3 e 102 LICol)[^221]
 
 <sup>1</sup> Gli accomandatari possono delegare le decisioni di investimento e altre attività sempre che la delega sia nell’interesse di un’amministrazione adeguata.
 
@@ -1592,9 +1592,9 @@ Gli accomandatari con mansioni direttive possono partecipare alla società come 
 - b. la partecipazione provenga dal loro patrimonio privato; e
 - c. la partecipazione sia sottoscritta al momento del lancio.
 
-<sup>3bis</sup> …[^221]
+<sup>3bis</sup> …[^222]
 
-<sup>4</sup> Il contratto di società disciplina i dettagli e deve essere redatto in una lingua ufficiale. La FINMA può ammettere un’altra lingua in singoli casi.[^222]
+<sup>4</sup> Il contratto di società disciplina i dettagli e deve essere redatto in una lingua ufficiale. La FINMA può ammettere un’altra lingua in singoli casi.[^223]
 
 ###### Art. 120 Capitale di rischio (art. 103 cpv. 1 LICol)
 
@@ -1614,10 +1614,10 @@ Il finanziamento può in particolare essere effettuato tramite:
 
 Sono ammessi in particolare:
 
-- a.[^223] i progetti edilizi, immobiliari e infrastrutturali;
+- a.[^224] i progetti edilizi, immobiliari e infrastrutturali;
 - b. gli investimenti alternativi;
-- c.[^224] ulteriori investimenti, in particolare investimenti in immobili o infrastrutture;
-- d.[^225] forme miste di tutti gli investimenti possibili secondo gli articoli 120 e 121.
+- c.[^225] ulteriori investimenti, in particolare investimenti in immobili o infrastrutture;
+- d.[^226] forme miste di tutti gli investimenti possibili secondo gli articoli 120 e 121.
 
 <sup>2</sup> Il contratto di società disciplina i dettagli.
 
@@ -1626,25 +1626,25 @@ Sono ammessi in particolare:
 Sono ammessi soltanto progetti edilizi, immobiliari e infrastrutturali di persone che non sono legate, né direttamente né indirettamente:
 
 - a. all’accomandatario;
-- b.[^226] alle persone responsabili dell’amministrazione e della gestione; o
-- c. agli investitori.[^227]
+- b.[^227] alle persone responsabili dell’amministrazione e della gestione; o
+- c. agli investitori.[^228]
 
 <sup>4</sup>
 
 L’accomandatario, le persone responsabili dell’amministrazione e della gestione e le persone fisiche e giuridiche loro vicine nonché gli investitori di una SAcCol possono riprendere da quest’ultima valori immobiliari e infrastrutturali o cederli se:
 
 - a. la conformità al mercato del prezzo di acquisto e di vendita dei valori immobiliari e infrastrutturali e del costo delle operazioni è confermata da un perito indipendente incaricato delle stime; e
-- b. l’assemblea dei soci ha approvato l’operazione.[^228]
+- b. l’assemblea dei soci ha approvato l’operazione.[^229]
 
 ## Capitolo 2: Società di investimento a capitale fisso
 
 ###### Art. 122 Scopo (art. 110 LICol)
 
-<sup>1</sup> La società di investimento a capitale fisso può gestire soltanto il proprio patrimonio. Essa si prefigge principalmente il conseguimento di redditi o utili di capitale e non persegue un’attività imprenditoriale in senso proprio. Le è segnatamente vietato fornire a terzi prestazioni di servizi ai sensi degli articoli 26 e 34 LIsFi[^229].[^230]
+<sup>1</sup> La società di investimento a capitale fisso può gestire soltanto il proprio patrimonio. Essa si prefigge principalmente il conseguimento di redditi o utili di capitale e non persegue un’attività imprenditoriale in senso proprio. Le è segnatamente vietato fornire a terzi prestazioni di servizi ai sensi degli articoli 26 e 34 LIsFi[^230].[^231]
 
 <sup>2</sup> La società di investimento a capitale fisso può delegare le decisioni d’investimento e compiti parziali, sempre che la delega sia nell’interesse di un’amministrazione adeguata.
 
-###### Art. 122a[^231] Conferimento minimo (art. 110 cpv. 2 LICol)
+###### Art. 122a[^232] Conferimento minimo (art. 110 cpv. 2 LICol)
 
 <sup>1</sup> All’atto della costituzione devono essere liberate in contanti azioni per un volume minimo di 500 000 franchi.
 
@@ -1652,7 +1652,7 @@ L’accomandatario, le persone responsabili dell’amministrazione e della gesti
 
 <sup>3</sup> La SICAF comunica senza indugio alla FINMA un calo al di sotto del minimo.
 
-###### Art. 122b[^232] Azioni proprie degli organi (art. 110 cpv. 2 LICol)
+###### Art. 122b[^233] Azioni proprie degli organi (art. 110 cpv. 2 LICol)
 
 Gli organi devono detenere permanentemente azioni proprie in punti percentuali del patrimonio complessivo della SICAF, ma almeno 20 milioni di franchi, nella misura seguente:
 
@@ -1680,7 +1680,7 @@ L’articolo 111 si applica per analogia.
 
 La SICAF pubblica negli organi di pubblicazione le modiche importanti degli statuti e del regolamento di investimento, decise dall’assemblea generale e approvate dalla FINMA, con l’indicazione degli uffici dove le modifiche testuali possono essere ottenute gratuitamente.
 
-# Titolo 3a:[^233] Fondo riservato a investitori qualificati
+# Titolo 3a:[^234] Fondo riservato a investitori qualificati
 
 ## Capitolo 1: Disposizioni generali
 
@@ -1694,11 +1694,11 @@ La SICAF pubblica negli organi di pubblicazione le modiche importanti degli stat
 
 <sup>1</sup> Il L-QIF sottostà alla presente ordinanza, sempreché questa non disponga altrimenti.
 
-<sup>2</sup> Sottostà alle disposizioni dell’ordinanza FINMA del 27 agosto 2014[^234] sugli investimenti collettivi (OICol-FINMA), sempreché la presente ordinanza lo disponga.
+<sup>2</sup> Sottostà alle disposizioni dell’ordinanza FINMA del 27 agosto 2014[^235] sugli investimenti collettivi (OICol-FINMA), sempreché la presente ordinanza lo disponga.
 
 <sup>3</sup>
 
-Sottostà per analogia alle seguenti norme di autodisciplina[^235] emanate dall’organizzazione settoriale e riconosciute dalla FINMA come standard minimi:
+Sottostà per analogia alle seguenti norme di autodisciplina[^236] emanate dall’organizzazione settoriale e riconosciute dalla FINMA come standard minimi:
 
 - a. norme di comportamento, del 5 agosto e del 23 settembre 2021;
 - b. direttive relative ai fondi immobiliari, del 5 agosto 2021;
@@ -1911,7 +1911,7 @@ Un L-QIF che riveste la forma giuridica del fondo contrattuale di investimento o
 
 <sup>3</sup> Il contratto del fondo o il regolamento di investimento deve descrivere inoltre le tecniche di investimento ammesse come il prestito di valori mobiliari, le operazioni pensionistiche, l’impiego di derivati, l’assunzione di crediti o il trasferimento a titolo di garanzia, le vendite allo scoperto e la concessione di crediti. Deve disciplinare segnatamente il tipo e l’entità delle vendite allo scoperto ammesse. Se il prestito di valori mobiliari o le operazioni pensionistiche sono ammesse, il contratto del fondo o il regolamento di investimento e il rapporto annuale devono contenere le indicazioni secondo l’articolo 76 capoversi 4 e 5.
 
-<sup>4</sup> Si applicano per analogia gli articoli 1–55 OICol-FINMA[^236] nella versione del 1° gennaio 2015[^237] relativi ai prestiti di valori mobiliari, alle operazioni pensionistiche, agli strumenti finanziari derivati e all’amministrazione delle garanzie, ad eccezione degli obblighi di informazione nei confronti della FINMA e di approvazione da parte della FINMA.
+<sup>4</sup> Si applicano per analogia gli articoli 1–55 OICol-FINMA[^237] nella versione del 1° gennaio 2015[^238] relativi ai prestiti di valori mobiliari, alle operazioni pensionistiche, agli strumenti finanziari derivati e all’amministrazione delle garanzie, ad eccezione degli obblighi di informazione nei confronti della FINMA e di approvazione da parte della FINMA.
 
 ###### Art. 126q Osservanza delle prescrizioni di investimento
 
@@ -1945,7 +1945,7 @@ Gli investitori di un fondo *master* L-QIF sono i suoi fondi *feeder* L-QIF. Alt
 - a. vengano informati preventivamente del fatto che investono in un fondo *master*; e
 - b. vengano trattati allo stesso modo dei fondi *feeder* L-QIF.
 
-<sup>4</sup> Si applicano per analogia gli articoli 56–64 OICol-FINMA[^238] nella versione del 1° gennaio 2015[^239] concernenti le strutture *master* e *feeder*, ad eccezione degli obblighi di informazione nei confronti della FINMA e di approvazione da parte della FINMA.
+<sup>4</sup> Si applicano per analogia gli articoli 56–64 OICol-FINMA[^239] nella versione del 1° gennaio 2015[^240] concernenti le strutture *master* e *feeder*, ad eccezione degli obblighi di informazione nei confronti della FINMA e di approvazione da parte della FINMA.
 
 ### Sezione 2: Ulteriori disposizioni per un L-QIF che riveste la forma giuridica del fondo contrattuale di investimento o della SICAV e che effettua investimenti immobiliari
 
@@ -1966,7 +1966,7 @@ Gli investitori di un fondo *master* L-QIF sono i suoi fondi *feeder* L-QIF. Alt
 Un L-QIF che riveste la forma giuridica del fondo contrattuale di investimento o della SICAV può detenere immobili di comproprietà. Se si tratta di comproprietà ordinaria, nel contratto del fondo o nel regolamento di investimento si deve indicare se:
 
 - a. il L-QIF può detenere partecipazioni di minoranza;
-- b. la direzione del fondo o la SICAV si è riservata, nel quadro di un regolamento per l’uso e l’amministrazione secondo l’articolo 647 capoverso 1 CC[^240], i diritti, i provvedimenti e gli atti previsti dagli articoli 647*a*–651 CC; o
+- b. la direzione del fondo o la SICAV si è riservata, nel quadro di un regolamento per l’uso e l’amministrazione secondo l’articolo 647 capoverso 1 CC[^241], i diritti, i provvedimenti e gli atti previsti dagli articoli 647*a*–651 CC; o
 - c. il diritto di prelazione secondo l’articolo 682 CC è soppresso contrattualmente.
 
 <sup>2</sup>
@@ -2070,7 +2070,7 @@ Le esigenze relative ai periti incaricati delle stime, la valutazione di beni fo
 
 ###### Art. 126z<sup>quater</sup> Contabilità, valutazione e rendiconto
 
-<sup>1</sup> Alla contabilità, alla valutazione e al rendiconto di un L-QIF si applicano per analogia gli articoli 79–105 e 108 OICol-FINMA[^241] nella versione del 1° gennaio 2021[^242], ad eccezione dell’articolo 83 capoverso 1 secondo periodo.
+<sup>1</sup> Alla contabilità, alla valutazione e al rendiconto di un L-QIF si applicano per analogia gli articoli 79–105 e 108 OICol-FINMA[^242] nella versione del 1° gennaio 2021[^243], ad eccezione dell’articolo 83 capoverso 1 secondo periodo.
 
 <sup>2</sup> Sempreché l’OICol-FINMA o le norme di autodisciplina riconosciute dell’organizzazione settoriale non dispongano altrimenti, la valutazione deve essere fatta conformemente a standard riconosciuti a livello internazionale. Gli standard applicati sono descritti dettagliatamente nel contratto del fondo, nel regolamento di investimento o nel contratto di società.
 
@@ -2092,7 +2092,7 @@ Le verifiche del L-QIF vanno ripartite in una verifica dei conti e una verifica 
 
 <sup>1</sup> La verifica dei conti del L-QIF comprende la verifica delle indicazioni secondo gli articoli 89 capoverso 1 lettere a–h e 90 LICol.
 
-<sup>2</sup> La verifica dei conti dell’accomandatario di un L-QIF che riveste la forma giuridica della SAcCol è retta dagli articoli 728–731*a* CO[^243].
+<sup>2</sup> La verifica dei conti dell’accomandatario di un L-QIF che riveste la forma giuridica della SAcCol è retta dagli articoli 728–731*a* CO[^244].
 
 <sup>3</sup> La verifica dei conti deve essere effettuata annualmente.
 
@@ -2117,13 +2117,13 @@ Nel primo anno di verifica dopo il lancio del L-QIF o dopo la modifica dei docum
   - 2. gli statuti e il regolamento di investimento di un L-QIF che riveste la forma giuridica della SICAV,
   - 3. il contratto di società di un L-QIF che riveste la forma giuridica della SAcCol;
 - b. disposizioni relative alla modifica dei documenti di cui alla lettera a;
-- c. in caso di applicazione dell’approccio modello per la misurazione del rischio: disposizioni relative al suo calcolo e alla sua applicazione (si applicano per analogia gli art. 33–42 OICol-FINMA[^244] nella versione del 1° gennaio 2015[^245]).
+- c. in caso di applicazione dell’approccio modello per la misurazione del rischio: disposizioni relative al suo calcolo e alla sua applicazione (si applicano per analogia gli art. 33–42 OICol-FINMA[^245] nella versione del 1° gennaio 2015[^246]).
 
 <sup>4</sup> Nell’anno di verifica in cui deve essere rispettato il termine per osservare le limitazioni di investimento secondo l’articolo 126*q* capoverso 3 la verifica complementare comprende anche la verifica del rispetto del termine.
 
-<sup>5</sup> Allo svolgimento della verifica complementare si applicano per analogia gli articoli 5–8 dell’ordinanza del 5 novembre 2014[^246] sugli audit dei mercati finanziari.
+<sup>5</sup> Allo svolgimento della verifica complementare si applicano per analogia gli articoli 5–8 dell’ordinanza del 5 novembre 2014[^247] sugli audit dei mercati finanziari.
 
-<sup>6</sup> È fatta salva la verifica di altre disposizioni del diritto in materia di mercati finanziari nel quadro della verifica prudenziale dell’istituto cui compete l’amministrazione del L-QIF secondo l’articolo 112 capoverso 1 OICol-FINMA[^247] nella versione del 1° gennaio 2021[^248].
+<sup>6</sup> È fatta salva la verifica di altre disposizioni del diritto in materia di mercati finanziari nel quadro della verifica prudenziale dell’istituto cui compete l’amministrazione del L-QIF secondo l’articolo 112 capoverso 1 OICol-FINMA[^248] nella versione del 1° gennaio 2021[^249].
 
 ### Sezione 2: Rapporti di audit
 
@@ -2145,7 +2145,7 @@ La società di audit presenta:
 
 ###### Art. 126z<sup>decies</sup> Rapporti di verifica dei conti
 
-Ai rapporti di verifica dei conti si applicano per analogia le disposizioni del CO[^249] concernenti la revisione ordinaria.
+Ai rapporti di verifica dei conti si applicano per analogia le disposizioni del CO[^250] concernenti la revisione ordinaria.
 
 ###### Art. 126z<sup>undecies</sup> Rapporto sintetico
 
@@ -2153,7 +2153,7 @@ Ai rapporti di verifica dei conti si applicano per analogia le disposizioni del 
 
 <sup>2</sup> Il rapporto sintetico deve pronunciarsi sul rispetto delle disposizioni legali, contrattuali, statutarie e regolamentari concernenti il conto annuale e sulla verifica delle indicazioni di cui all’articolo 89 capoverso 1 lettere a–h LICol, mentre per i L-QIF che effettuano investimenti immobiliari deve pronunciarsi anche sul rispetto delle disposizioni di cui all’articolo 90 LICol.
 
-<sup>3</sup> Per un L-QIF che riveste la forma giuridica della SICAV il rapporto sintetico può comprendere anche il rendiconto presentato dall’ufficio di revisione conformemente all’articolo 728*b* CO[^250].
+<sup>3</sup> Per un L-QIF che riveste la forma giuridica della SICAV il rapporto sintetico può comprendere anche il rendiconto presentato dall’ufficio di revisione conformemente all’articolo 728*b* CO[^251].
 
 <sup>4</sup> L’attestazione standard dell’organizzazione settoriale per la revisione contabile riconosciuta valida dalla FINMA vale anche per il L-QIF.
 
@@ -2163,7 +2163,7 @@ Ai rapporti di verifica dei conti si applicano per analogia le disposizioni del 
 
 <sup>2</sup> Il rapporto di audit deve essere sottoposto all’organo della direzione superiore, della vigilanza e del controllo dell’istituto cui compete l’amministrazione del L-QIF così come all’organo della direzione superiore, della vigilanza e del controllo del L-QIF. Deve essere discusso in una seduta di questi organi e tale discussione deve essere verbalizzata.
 
-###### Art. 126z <sup>tredecies</sup>Vizi sostanziali
+###### Art. 126z<sup>tredecies</sup> Vizi sostanziali
 
 <sup>1</sup> Se nel quadro della sua attività di verifica constata vizi sostanziali, la società di audit deve includerli come contestazioni nel rapporto di audit sulla verifica prudenziale dell’istituto cui compete l’amministrazione del L-QIF.
 
@@ -2173,19 +2173,19 @@ Ai rapporti di verifica dei conti si applicano per analogia le disposizioni del 
 
 ## Capitolo 1: Approvazione
 
-###### Art. 127 Designazione dell’investimento collettivo di capitale estero (art. 120 cpv. 2 lett. c e 122 LICol)[^251]
+###### Art. 127 Designazione dell’investimento collettivo di capitale estero (art. 120 cpv. 2 lett. c e 122 LICol)[^252]
 
 La FINMA può prescrivere un complemento esplicativo, se la designazione di un investimento collettivo di capitale estero dà o può dare adito a inganno o confusione.
 
-###### Art. 127a[^252] Pubblicità di investimenti collettivi di capitale esteri (art. 120 cpv. 1 e 4 LICol)
+###### Art. 127a[^253] Pubblicità di investimenti collettivi di capitale esteri (art. 120 cpv. 1 e 4 LICol)
 
 La pubblicità di investimenti collettivi di capitale esteri comporta gli obblighi di cui all’articolo 120 capoversi 1 e 4 LICol.
 
-###### Art. 127b[^253] ETF esteri (art. 78 cpv. 3, 119 e 120 LICol)
+###### Art. 127b[^254] ETF esteri (art. 78 cpv. 3, 119 e 120 LICol)
 
 Le quote o le classi di quote, strutturate secondo il diritto estero come ETF, di un investimento collettivo di capitale estero aperto offerti in Svizzera a investitori non qualificati devono essere costantemente quotate in una borsa svizzera.
 
-###### Art. 128[^254] Contratto di rappresentanza e contratto di ufficio di pagamento (art. 120 cpv. 2 lett. d LICol)
+###### Art. 128[^255] Contratto di rappresentanza e contratto di ufficio di pagamento (art. 120 cpv. 2 lett. d LICol)
 
 <sup>1</sup>
 
@@ -2206,23 +2206,23 @@ Per l’offerta in Svizzera di investimenti collettivi di capitale esteri il con
 
 <sup>4</sup> La FINMA pubblica un elenco dei Paesi con i quali ha concluso un accordo sulla collaborazione e lo scambio di informazioni secondo l’articolo 120 capoverso 2 lettera e LICol.
 
-###### Art. 128a[^255] Obblighi del rappresentante (art. 124 cpv. 2 LICol)
+###### Art. 128a[^256] Obblighi del rappresentante (art. 124 cpv. 2 LICol)
 
 <sup>1</sup> Il rappresentante di un investimento collettivo di capitale estero dispone di un’organizzazione adeguata per adempiere gli obblighi di cui all’articolo 124 LICol.
 
-<sup>2</sup> La FINMA disciplina i dettagli concernenti l’organizzazione e gli obblighi del rappresentante di investimenti collettivi di capitale esteri.[^256]
+<sup>2</sup> La FINMA disciplina i dettagli concernenti l’organizzazione e gli obblighi del rappresentante di investimenti collettivi di capitale esteri.[^257]
 
-###### Art. 129[^257] Procedura semplificata e accelerata (art. 120 cpv. 3 LICol)
+###### Art. 129[^258] Procedura semplificata e accelerata (art. 120 cpv. 3 LICol)
 
 La FINMA può prevedere, nel singolo caso, una procedura d’approvazione semplificata e accelerata per investimenti collettivi esteri, sempre che simili investimenti siano già stati approvati da un’autorità di vigilanza estera e che il diritto di reciprocità sia garantito.
 
-###### Art. 129a[^258] Eccezioni (art. 120 cpv. 4 LICol)
+###### Art. 129a[^259] Eccezioni (art. 120 cpv. 4 LICol)
 
-Gli investimenti collettivi di capitale esteri offerti a investitori qualificati secondo l’articolo 5 capoverso 1 della legge del 15 giugno 2018[^259] sui servizi finanziari (LSerFi) nell’ambito di una relazione durevole di consulenza in investimenti ai sensi dell’articolo 3 lettera c numero 4 LSerFi non devono adempiere i requisiti di cui all’articolo 120 capoverso 2 lettera d LICol.
+Gli investimenti collettivi di capitale esteri offerti a investitori qualificati secondo l’articolo 5 capoverso 1 della legge del 15 giugno 2018[^260] sui servizi finanziari (LSerFi) nell’ambito di una relazione durevole di consulenza in investimenti ai sensi dell’articolo 3 lettera c numero 4 LSerFi non devono adempiere i requisiti di cui all’articolo 120 capoverso 2 lettera d LICol.
 
-###### Art. 129b[^260] Piani di partecipazione del personale (art. 120 cpv. 5 LICol)
+###### Art. 129b[^261] Piani di partecipazione del personale (art. 120 cpv. 5 LICol)
 
-Sono considerati piani di partecipazione del personale i piani di partecipazione dei lavoratori secondo l’articolo 5 OIsFi[^261].
+Sono considerati piani di partecipazione del personale i piani di partecipazione dei lavoratori secondo l’articolo 5 OIsFi[^262].
 
 ###### Art. 130 Caducità dell’approvazione (art. 15 e 120 LICol)
 
@@ -2230,7 +2230,7 @@ L’approvazione di investimenti collettivi di capitale esteri ai sensi degli ar
 
 ## Capitolo 2: Rappresentante di investimenti collettivi di capitale esteri
 
-###### Art. 131[^262] Capitale minimo e prestazione di garanzie (art. 14 cpv. 1 lett. d LICol)
+###### Art. 131[^263] Capitale minimo e prestazione di garanzie (art. 14 cpv. 1 lett. d LICol)
 
 <sup>1</sup> Il rappresentante di investimenti collettivi di capitale esteri deve disporre di un capitale minimo di 100 000 franchi. Il capitale deve essere versato interamente e mantenuto durevolmente.
 
@@ -2240,7 +2240,7 @@ L’approvazione di investimenti collettivi di capitale esteri ai sensi degli ar
 
 <sup>4</sup> Per il rimanente si applica per analogia l’articolo 20.
 
-###### Art. 131a[^263] Obblighi del rappresentante nell’offerta di quote a investitori qualificati (art. 120 cpv. 4 LICol)
+###### Art. 131a[^264] Obblighi del rappresentante nell’offerta di quote a investitori qualificati (art. 120 cpv. 4 LICol)
 
 Il rappresentante assicura che gli investitori possano ottenere presso di lui i documenti determinanti dell’investimento collettivo di capitale estero.
 
@@ -2248,9 +2248,9 @@ Il rappresentante assicura che gli investitori possano ottenere presso di lui i 
 
 Il rappresentante conclude un’assicurazione di responsabilità civile professionale, adeguata alla sua attività commerciale, pari ad almeno 1 milione di franchi, dedotto il capitale minimo o la prestazione effettiva di garanzia ai sensi dell’articolo 131.
 
-###### Art. 133 Prescrizioni di pubblicazione e di comunicazione (art. 75–77, 83 cpv. 4 e 124 cpv. 2 LICol)[^264]
+###### Art. 133 Prescrizioni di pubblicazione e di comunicazione (art. 75–77, 83 cpv. 4 e 124 cpv. 2 LICol)[^265]
 
-<sup>1</sup> Il rappresentante di un investimento collettivo di capitale estero pubblica i documenti di cui agli articoli 13*a* e 15 capoverso 3 nonché i rapporti annuali e semestrali in una lingua ufficiale o in inglese. La FINMA può autorizzare la pubblicazione in un’altra lingua se essa è destinata soltanto a una determinata cerchia di investitori.[^265]
+<sup>1</sup> Il rappresentante di un investimento collettivo di capitale estero pubblica i documenti di cui agli articoli 13*a* e 15 capoverso 3 nonché i rapporti annuali e semestrali in una lingua ufficiale o in inglese. La FINMA può autorizzare la pubblicazione in un’altra lingua se essa è destinata soltanto a una determinata cerchia di investitori.[^266]
 
 <sup>2</sup>
 
@@ -2259,31 +2259,31 @@ Nelle pubblicazioni e nella pubblicità devono essere indicati:
 - a. il Paese di origine dell’investimento collettivo di capitale;
 - b. il rappresentante;
 - c. l’ufficio di pagamento;
-- d.[^266] il luogo dove possono essere ottenuti i documenti di cui agli articoli 13*a* e 15 capoverso 3 nonché i rapporti annuali e semestrali.
+- d.[^267] il luogo dove possono essere ottenuti i documenti di cui agli articoli 13*a* e 15 capoverso 3 nonché i rapporti annuali e semestrali.
 
-<sup>2bis</sup> Se al posto del foglio informativo di base si utilizza un documento estero equivalente secondo l’allegato 10 dell’ordinanza del 6 novembre 2019[^267] sui servizi finanziari (OSerFi), le informazioni di cui al capoverso 2 possono essere contenute in un allegato al foglio informativo di base.[^268]
+<sup>2bis</sup> Se al posto del foglio informativo di base si utilizza un documento estero equivalente secondo l’allegato 10 dell’ordinanza del 6 novembre 2019[^268] sui servizi finanziari (OSerFi), le informazioni di cui al capoverso 2 possono essere contenute in un allegato al foglio informativo di base.[^269]
 
-<sup>3</sup> Il rappresentante di un investimento collettivo di capitale estero trasmette senza indugio i rapporti annuali e semestrali alla FINMA, le comunica senza indugio le modifiche dei documenti di cui all’articolo 13*a* e le pubblica negli organi di pubblicazione. Gli articoli 39 capoverso 1 e 41 capoverso 1 secondo periodo si applicano per analogia.[^269]
+<sup>3</sup> Il rappresentante di un investimento collettivo di capitale estero trasmette senza indugio i rapporti annuali e semestrali alla FINMA, le comunica senza indugio le modifiche dei documenti di cui all’articolo 13*a* e le pubblica negli organi di pubblicazione. Gli articoli 39 capoverso 1 e 41 capoverso 1 secondo periodo si applicano per analogia.[^270]
 
 <sup>4</sup> Il rappresentante pubblica a intervalli regolari i valori netti di inventario delle quote.
 
-<sup>5</sup> Le disposizioni in materia di pubblicazione e comunicazione non si applicano agli investimenti collettivi di capitale esteri offerti esclusivamente a investitori qualificati.[^270]
+<sup>5</sup> Le disposizioni in materia di pubblicazione e comunicazione non si applicano agli investimenti collettivi di capitale esteri offerti esclusivamente a investitori qualificati.[^271]
 
-# Titolo 5: Verifica e vigilanza[^271]
+# Titolo 5: Verifica e vigilanza[^272]
 
-## Capitolo 1: Verifica[^272]
+## Capitolo 1: Verifica[^273]
 
-###### Art. 134[^273] Verifica della banca depositaria (art. 126 cpv. 1 e 6 LICol)
+###### Art. 134[^274] Verifica della banca depositaria (art. 126 cpv. 1 e 6 LICol)
 
 <sup>1</sup> La società di audit della banca depositaria verifica se quest’ultima rispetta la legislazione sulla vigilanza e le disposizioni contrattuali.
 
 <sup>2</sup> Se constata una violazione della legislazione sulla vigilanza o delle disposizioni contrattuali oppure altre irregolarità, la società di audit della banca depositaria ne informa la FINMA e la società di audit della direzione del fondo o della società d’investimento a capitale variabile (SICAV).
 
-###### Art. 135[^274] Rapporto di audit (art. 126 cpv. 1 e 6 LICol)
+###### Art. 135[^275] Rapporto di audit (art. 126 cpv. 1 e 6 LICol)
 
 <sup>1</sup> La società di audit della banca depositaria deve indicare in un rapporto di audit separato se quest’ultima rispetta la legislazione sulla vigilanza e le disposizioni contrattuali.
 
-<sup>2</sup> Deve inoltre includere le irregolarità eventualmente rilevate nel rapporto di audit della banca depositaria secondo l’articolo 27 capoverso 1 della legge del 22 giugno 2007<sup>[^275]</sup> sulla vigilanza dei mercati finanziari.
+<sup>2</sup> Deve inoltre includere le irregolarità eventualmente rilevate nel rapporto di audit della banca depositaria secondo l’articolo 27 capoverso 1 della legge del 22 giugno 2007<sup>[^276]</sup> sulla vigilanza dei mercati finanziari.
 
 <sup>3</sup>
 
@@ -2297,17 +2297,17 @@ Deve presentare il rapporto di audit secondo il capoverso 1 ai seguenti destinat
 
 <sup>5</sup> Può chiedere alla società di audit della banca depositaria le informazioni supplementari di cui necessita per l’esecuzione dei suoi compiti.
 
-###### Art. 136[^276]
+###### Art. 136[^277]
 
-###### Art. 137[^277] Verifica dei conti annuali (art. 126 cpv. 5 e 6 LICol)
+###### Art. 137[^278] Verifica dei conti annuali (art. 126 cpv. 5 e 6 LICol)
 
 <sup>1</sup> La verifica dei conti annuali degli investimenti collettivi di capitale prevede la verifica delle indicazioni previste dagli articoli 89 capoverso 1 lettere a–h e 90 LICol.
 
 <sup>2</sup> Nell’ambito della verifica dei conti annuali delle persone menzionate nell’articolo 126 capoverso 1 LICol, dei fondi di investimento amministrati nonché di ogni società immobiliare appartenente al fondo immobiliare o alla società di investimento immobiliare, la FINMA può disciplinare i dettagli riguardanti la forma, il contenuto, la periodicità, i termini e i destinatari del rendiconto nonché lo svolgimento della verifica.
 
-###### Art. 138 a 140[^278]
+###### Art. 138 a 140[^279]
 
-## Capitolo 2: Vigilanza[^279]
+## Capitolo 2: Vigilanza[^280]
 
 ###### Art. 141 Proseguimento dell’investimento collettivo di capitale (art. 96 LICol)
 
@@ -2326,33 +2326,33 @@ La FINMA può stabilire la forma per l’invio segnatamente:
 - a. delle istanze di autorizzazione e approvazione secondo gli articoli 13 e 15 LICol come pure dei relativi documenti;
 - b. dei prospetti e dei fogli informativi di base;
 - c. della comunicazione di mutamenti secondo l’articolo 16 LICol come pure dei relativi documenti;
-- d. dei rapporti annuali e semestrali.[^280]
+- d. dei rapporti annuali e semestrali.[^281]
 
 <sup>2</sup> Essa può designare un terzo quale destinatario dell’invio.
 
 # Titolo 6: Disposizioni finali e transitorie
 
-###### Art. 143[^281]
+###### Art. 143[^282]
 
-###### Art. 144[^282] Disposizione transitoria della modifica del 6 novembre 2019 (art. 95 cpv. 4 lett. b LSerFi)
+###### Art. 144[^283] Disposizione transitoria della modifica del 6 novembre 2019 (art. 95 cpv. 4 lett. b LSerFi)
 
-<sup>1</sup> Per gli investimenti collettivi di capitale offerti a clienti privati prima dell’entrata in vigore della modifica del 6 novembre 2019, i prospetti semplificati e le informazioni chiave per gli investitori si possono continuare a utilizzare fino al 31 dicembre 2022 secondo le prescrizioni dell’allegato 2 OICol nella versione del 1° marzo 2013[^283] e dell’allegato 3 nella versione del 15 luglio 2011[^284].[^285]
+<sup>1</sup> Per gli investimenti collettivi di capitale offerti a clienti privati prima dell’entrata in vigore della modifica del 6 novembre 2019, i prospetti semplificati e le informazioni chiave per gli investitori si possono continuare a utilizzare fino al 31 dicembre 2022 secondo le prescrizioni dell’allegato 2 OICol nella versione del 1° marzo 2013[^284] e dell’allegato 3 nella versione del 15 luglio 2011[^285].[^286]
 
 <sup>2</sup> Se sono utilizzate secondo l’allegato 3 nella versione del 15 luglio 2011, le informazioni chiave per gli investitori, inclusa una presentazione adeguatamente elaborata dell’evoluzione dei valori dell’investimento collettivo di capitale fino al 31 dicembre, devono essere pubblicate dalla direzione del fondo e dalla SICAV entro i primi 35 giorni lavorativi dell’anno successivo.
 
-<sup>3</sup> Entro due anni dall’entrata in vigore della modifica del 6 novembre 2019 le direzioni dei fondi e le SICAV sottopongono per approvazione alla FINMA i testi adattati dei contratti del fondo e dei regolamenti di investimento. In casi particolari la FINMA può prorogare questo termine.[^286]
+<sup>3</sup> Entro due anni dall’entrata in vigore della modifica del 6 novembre 2019 le direzioni dei fondi e le SICAV sottopongono per approvazione alla FINMA i testi adattati dei contratti del fondo e dei regolamenti di investimento. In casi particolari la FINMA può prorogare questo termine.[^287]
 
 <sup>4</sup> Rimangono in vigore in modo immutato le eccezioni accordate di volta in volta dalla FINMA alle direzioni dei fondi per investitori istituzionali con tesoreria gestita a titolo professionale ai sensi dell’articolo 2 capoverso 2 dell’ordinanza sui fondi di investimento (art. 10 cpv. 5 LICol).
 
-<sup>5</sup> Per i prodotti strutturati offerti a clienti privati prima dell’entrata in vigore della modifica del 6 novembre 2019, i prospetti semplificati si possono continuare a utilizzare fino al 31 dicembre 2022 secondo le prescrizioni dell’articolo 4 nella versione del 1° marzo 2013[^287].[^288]
+<sup>5</sup> Per i prodotti strutturati offerti a clienti privati prima dell’entrata in vigore della modifica del 6 novembre 2019, i prospetti semplificati si possono continuare a utilizzare fino al 31 dicembre 2022 secondo le prescrizioni dell’articolo 4 nella versione del 1° marzo 2013[^288].[^289]
 
 <sup>6</sup> L’obbligo di informare gli investitori secondo l’articolo 6*a* deve essere adempiuto al primo contatto con il cliente, ma in ogni caso entro due anni dall’entrata in vigore della presente ordinanza.
 
-###### Art. 144a e 144b[^289]
+###### Art. 144a e 144b[^290]
 
-###### Art. 144c[^290]
+###### Art. 144c[^291]
 
-###### Art. 144d[^291] Disposizione transitoria della modifica del 31 gennaio 2024
+###### Art. 144d[^292] Disposizione transitoria della modifica del 31 gennaio 2024
 
 <sup>1</sup> I documenti del fondo di investimenti collettivi di capitale esistenti devono essere adeguati ai requisiti previsti dagli articoli 76 capoverso 4 e 106 capoversi 4 e 5 entro due anni dall’entrata in vigore della modifica del 31 gennaio 2024. Il termine è considerato rispettato con la presentazione dei documenti adeguati all’autorità competente.
 
@@ -2371,293 +2371,294 @@ Allegato 2
 Allegato 3
 
 [^1]: RS 951.31
-[^2]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^3]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Abrogato dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^2]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^3]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Abrogato dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
 [^4]: Originario art. 1.
-[^5]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^6]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^7]: Nuova espressione giusta il n. I cpv. 1 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^8]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Abrogato dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^5]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^6]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^7]: Nuova espr. giusta la cifra I cpv. 1 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^8]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Abrogato dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
 [^9]: Abrogati dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4459).
-[^10]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^11]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^10]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^11]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
 [^12]: RS 954.11
 [^13]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
 [^14]: RS 950.1
 [^15]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^16]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^16]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
 [^17]: Abrogato dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4459).
-[^18]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^19]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^20]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^21]: Nuova espressione giusta il n. I cpv. 2 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^22]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^23]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^24]: Abrogato dal n. I dell’O del 13 feb. 2013, con effetto dal 1° mar. 2013 (RU 2013 607).
-[^25]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^26]: Abrogato dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^27]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^28]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^29]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^30]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^31]: Introdotto dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^32]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^33]: Introdotto dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^34]: Introdotto dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^35]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^18]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
+[^19]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^20]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^21]: Nuova espr. giusta la cifra I cpv. 2 dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^22]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^23]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^24]: Abrogato dalla cifra I dell’O del 13 feb. 2013, con effetto dal 1° mar. 2013 (RU 2013 607).
+[^25]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^26]: Abrogato dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^27]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^28]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^29]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^30]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^31]: Introdotto dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^32]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^33]: Introdotto dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^34]: Introdotto dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^35]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
 [^36]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
 [^37]: RS 950.1
-[^38]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^39]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^40]: Introdotta dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^41]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^42]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^38]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^39]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^40]: Introdotta dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^41]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^42]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
 [^43]: RS 950.1
 [^44]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^45]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^45]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
 [^46]: Nuovo testo giusta l’all. n. 6 dell’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
-[^47]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^48]: Abrogata dal n. I dell’O del 13 feb. 2013, con effetto dal 1° mar. 2013 (RU 2013 607).
-[^49]: Abrogato dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^50]: Abrogato dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^51]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^52]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^53]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^54]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^55]: Introdotto dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^56]: Abrogato dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^47]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^48]: Abrogata dalla cifra I dell’O del 13 feb. 2013, con effetto dal 1° mar. 2013 (RU 2013 607).
+[^49]: Abrogato dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^50]: Abrogato dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^51]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^52]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^53]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^54]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^55]: Introdotto dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^56]: Abrogato dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
 [^57]: Nuova espr. giusta l’all. n. 6 dell’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
-[^58]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^59]: Abrogata dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^60]: Abrogato dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^61]: Abrogata dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^62]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^63]: Abrogato dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^64]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Abrogato dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^65]: Abrogati dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^66]: Abrogato dal n. I dell’O del 13 feb. 2013, con effetto dal 1° mar. 2013 (RU 2013 607).
-[^67]: Introdotti dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Abrogati dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^68]: Abrogato dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^69]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Abrogato dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^58]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^59]: Abrogata dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^60]: Abrogato dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^61]: Abrogata dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^62]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^63]: Abrogato dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^64]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Abrogato dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^65]: Abrogati dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^66]: Abrogato dalla cifra I dell’O del 13 feb. 2013, con effetto dal 1° mar. 2013 (RU 2013 607).
+[^67]: Introdotti dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Abrogati dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^68]: Abrogato dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^69]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Abrogato dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
 [^70]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^71]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^72]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^73]: Nuovo testo giusta il n. I dell’O del 28 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 719).
-[^74]: Nuovo testo giusta il n. I dell’O del 28 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 719).
-[^75]: Introdotto dal n. I dell’O del 28 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 719).
-[^76]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^77]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^78]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^79]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^71]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^72]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^73]: Nuovo testo giusta la cifra I dell’O del 28 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 719).
+[^74]: Nuovo testo giusta la cifra I dell’O del 28 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 719).
+[^75]: Introdotto dalla cifra I dell’O del 28 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 719).
+[^76]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^77]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^78]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^79]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
 [^80]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^81]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^82]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^81]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^82]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
 [^83]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^84]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^85]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^86]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Abrogato dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4459).
-[^87]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^84]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^85]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^86]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Abrogato dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4459).
+[^87]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
 [^88]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
 [^89]: RS 950.1
 [^90]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^91]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^92]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^91]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^92]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
 [^93]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
 [^94]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
 [^95]: Introdotta dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^96]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^96]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
 [^97]: Abrogata dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4459).
-[^98]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^99]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^100]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^101]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^102]: Introdotta dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^103]: Introdotta dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^104]: Introdotta dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^105]: Introdotta dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^106]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^107]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^108]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^109]: Intrdodotta dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^98]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^99]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^100]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^101]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^102]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^103]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^104]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^105]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^106]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^107]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^108]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^109]: Introdotta dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
 [^110]: Introdotto dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^111]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^111]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
 [^112]: Introdotto dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^113]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^114]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^115]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^116]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^117]: Introdotto dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari (RU 2019 4633). Abrogato dal n. I dell’O del 31 gen. 2024, con effetto dal 1° mar. 2024 (RU 2024 73).
-[^118]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^119]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^120]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^121]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^122]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^123]: Abrogati dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^124]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^125]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^113]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^114]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^115]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^116]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^117]: Introdotto dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari (RU 2019 4633). Abrogato dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° mar. 2024 (RU 2024 73).
+[^118]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^119]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^120]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^121]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^122]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
+[^123]: Abrogati dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^124]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^125]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
 [^126]: RS 954.1
-[^127]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^128]: Abrogata dal n. I dell’O del 31 gen. 2024, con effetto dal 1° mar. 2024 (RU 2024 73).
+[^127]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^128]: Abrogata dalla cifra I dell’O del 31 gen. 2024, con effetto dal 1° mar. 2024 (RU 2024 73).
 [^129]: RS 954.11
-[^130]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^131]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^130]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^131]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
 [^132]: RS 952.0
 [^133]: RS 954.1
-[^134]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^135]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^136]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^137]: Abrogato dal n. I dell’O del 13 feb. 2013, con effetto dal 1° mar. 2013 (RU 2013 607).
-[^138]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^134]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^135]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^136]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^137]: Abrogato dalla cifra I dell’O del 13 feb. 2013, con effetto dal 1° mar. 2013 (RU 2013 607).
+[^138]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
 [^139]: RS 954.11
-[^140]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^141]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^142]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^143]: Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008 571).
+[^140]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^141]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^142]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^143]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008 571).
 [^144]: RS 220
-[^145]: Introdotto dall’all. n. 6 dell’O del 15 ott. 2008 sugli audit dei mercati finanziari (RU 2008 5363). Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^145]: Introdotto dall’all. n. 6 dell’O del 15 ott. 2008 sugli audit dei mercati finanziari (RU 2008 5363). Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
 [^146]: RS 220
-[^147]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^147]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
 [^148]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
 [^149]: RS 954.11
-[^150]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^151]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^150]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^151]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
 [^152]: RS 954.1
-[^153]: Abrogato dal n. I dell’O del 13 feb. 2013, con effetto dal 1° mar. 2013 (RU 2013 607).
-[^154]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^155]: Abrogato dall’all. 1 n. II 9 dell’O sugli istituti finanziari del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^156]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^157]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^158]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^159]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^160]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^161]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^162]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^163]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^164]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 4 n. 1 dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2321).
-[^165]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^166]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^167]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^168]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^169]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^170]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^171]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^172]: RS 210
-[^173]: Con la trasformazione dell’ente della Posta nella società anonima di diritto speciale con ragione sociale «Posta Svizzera SA» e della Postfinance in una società anonima di diritto privato (DCF del 7 giugno 2013; FF 2013 3973), dal 26 giugno 2013 il riferimento ai conti postali è divenuto privo d’oggetto.
-[^174]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^175]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^176]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^177]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^178]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^179]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^180]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^181]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^182]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^183]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^184]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^185]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^186]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^187]: Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008 571).
-[^188]: Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008 571).
-[^189]: RS 950.1
-[^190]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^191]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^192]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^193]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^194]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^195]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^196]: Nuovo testo giusta il n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^197]: RS 954.1
-[^198]: Abrogato dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4459).
-[^199]: Introdotto dal n. I dell’O del 29 giu. 2011 (RU 2011 3177). Abrogato dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4459).
-[^200]: Introdotti dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Abrogati dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4459).
-[^201]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^202]: RS 952.0
-[^203]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^204]: RS 220
-[^205]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^206]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^207]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^208]: Introdotto dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
+[^153]: Abrogato dalla cifra I dell’O del 13 feb. 2013, con effetto dal 1° mar. 2013 (RU 2013 607).
+[^154]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^155]: Abrogato dall’all. 1 cifra II n. 9 dell’O sugli istituti finanziari del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^156]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^157]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^158]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^159]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^160]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^161]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^162]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^163]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^164]: La correzione del 25 nov. 2025 concerne soltanto il testo francese (RU 2025 756).
+[^165]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 4 n. 1 dell’O del 25 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2321).
+[^166]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^167]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^168]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^169]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^170]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^171]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^172]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^173]: RS 210
+[^174]: Con la trasformazione dell’ente della Posta nella società anonima di diritto speciale con ragione sociale «Posta Svizzera SA» e della Postfinance in una società anonima di diritto privato (DCF del 7 giugno 2013; FF 2013 3973), dal 26 giugno 2013 il riferimento ai conti postali è divenuto privo d’oggetto.
+[^175]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^176]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^177]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^178]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^179]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^180]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^181]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^182]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^183]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^184]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^185]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^186]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^187]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^188]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008 571).
+[^189]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008 571).
+[^190]: RS 950.1
+[^191]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
+[^192]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^193]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^194]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^195]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^196]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^197]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^198]: RS 954.1
+[^199]: Abrogato dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4459).
+[^200]: Introdotto dalla cifra I dell’O del 29 giu. 2011 (RU 2011 3177). Abrogato dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4459).
+[^201]: Introdotti dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Abrogati dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4459).
+[^202]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
+[^203]: RS 952.0
+[^204]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^205]: RS 220
+[^206]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^207]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^208]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
 [^209]: Introdotto dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^210]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^211]: Abrogato dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^212]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^213]: Abrogato dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4459).
+[^210]: Introdotto dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
+[^211]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^212]: Abrogato dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^213]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
 [^214]: Abrogato dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4459).
-[^215]: Introdotto dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^216]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^217]: RS 954.1
-[^218]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^219]: Abrogato dal n. I dell’O del 13 feb. 2013, con effetto dal 1° mar. 2013 (RU 2013 607).
-[^220]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^221]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Abrogato dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4459).
-[^222]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^223]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^224]: Introdotta dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
+[^215]: Abrogato dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4459).
+[^216]: Introdotto dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
+[^217]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^218]: RS 954.1
+[^219]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^220]: Abrogato dalla cifra I dell’O del 13 feb. 2013, con effetto dal 1° mar. 2013 (RU 2013 607).
+[^221]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^222]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Abrogato dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, con effetto dal 1° gen. 2020 (RU 2019 4459).
+[^223]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^224]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
 [^225]: Introdotta dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^226]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^227]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^228]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^229]: RS 954.1
-[^230]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^231]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^232]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^233]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^234]: RS 951.312
-[^235]: Le norme di comportamento e le direttive sono consultabili gratuitamente presso la Asset Management Association Switzerland, all’indirizzo: www.am-switzerland.ch > Regulierung > Selbstregulierung.
-[^236]: RS 951.312
-[^237]: RU 2014 4237
-[^238]: RS 951.312
-[^239]: RU 2014 4237
-[^240]: RS 210
-[^241]: RS 951.312
-[^242]: RU 2014 4237; 2020 5327
-[^243]: RS 220
-[^244]: RS 951.312
-[^245]: RU 2014 4237
-[^246]: RS 956.161
-[^247]: RS 951.312
-[^248]: RU 2014 4237; 2020 5327
-[^249]: RS 220
+[^226]: Introdotta dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
+[^227]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^228]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^229]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
+[^230]: RS 954.1
+[^231]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^232]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^233]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^234]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^235]: RS 951.312
+[^236]: Le norme di comportamento e le direttive sono consultabili gratuitamente presso la Asset Management Association Switzerland, all’indirizzo: www.am-switzerland.ch > Regulierung > Selbstregulierung.
+[^237]: RS 951.312
+[^238]: RU 2014 4237
+[^239]: RS 951.312
+[^240]: RU 2014 4237
+[^241]: RS 210
+[^242]: RS 951.312
+[^243]: RU 2014 4237; 2020 5327
+[^244]: RS 220
+[^245]: RS 951.312
+[^246]: RU 2014 4237
+[^247]: RS 956.161
+[^248]: RS 951.312
+[^249]: RU 2014 4237; 2020 5327
 [^250]: RS 220
-[^251]: Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008 571).
-[^252]: Introdotto dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^253]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
-[^254]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^255]: Introdotto dal n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^256]: Introdotto dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^257]: Nuovo testo giusta l’all. n. 6 dell’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
-[^258]: Introdotto dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^259]: RS 950.1
-[^260]: Introdotto dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^261]: RS 954.11
-[^262]: Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^263]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^264]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^265]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^266]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^267]: RS 950.11
-[^268]: Introdotto dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^269]: Nuovo testo giusta il n. I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
-[^270]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^271]: Nuovo testo giusta l’all. n. 3 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2015 (RU 2014 4295).
-[^272]: Introdotto dall’all. n. 3 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2015 (RU 2014 4295).
-[^273]: Nuovo testo giusta l’all. n. 3 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2015 (RU 2014 4295).
+[^251]: RS 220
+[^252]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008 571).
+[^253]: Introdotto dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^254]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^255]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^256]: Introdotto dalla cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^257]: Introdotto dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^258]: Nuovo testo giusta l’all. n. 6 dell’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
+[^259]: Introdotto dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^260]: RS 950.1
+[^261]: Introdotto dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^262]: RS 954.11
+[^263]: Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^264]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^265]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^266]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
+[^267]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^268]: RS 950.11
+[^269]: Introdotto dall’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
+[^270]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2013, in vigore dal 1° mar. 2013 (RU 2013 607).
+[^271]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
+[^272]: Nuovo testo giusta l’all. n. 3 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2015 (RU 2014 4295).
+[^273]: Introdotto dall’all. n. 3 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2015 (RU 2014 4295).
 [^274]: Nuovo testo giusta l’all. n. 3 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2015 (RU 2014 4295).
-[^275]: RS 956.1
-[^276]: Abrogato dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^277]: Nuovo testo giusta l’all. n. 3 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2015 (RU 2014 4295).
-[^278]: Abrogati dall’all. n. 6 dell’O del 15 ott. 2008 sugli audit dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5363).
-[^279]: Introdotto dall’all. n. 3 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2015 (RU 2014 4295).
-[^280]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^281]: Abrogato dal n. I dell’O del 29 giu. 2011, con effetto dal 15 lug. 2011 (RU 2011 3177).
-[^282]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
-[^283]: RU 2013 607
-[^284]: RU 2011 3177
-[^285]: Nuovo testo giusta il n. II dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 835).
-[^286]: Nuovo testo giusta il n. II dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 835).
-[^287]: RU 2013 607
-[^288]: Nuovo testo giusta il n. II dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 835).
-[^289]: Introdotti dal n. I dell’O del 29 giu. 2011 (RU 2011 3177). Abrogati dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^290]: Introdotto dal n. I dell’O del 13 feb. 2013 (RU 2013 607). Abrogato dall’all. 1 n. II 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
-[^291]: Introdotto dal n. I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).
+[^275]: Nuovo testo giusta l’all. n. 3 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2015 (RU 2014 4295).
+[^276]: RS 956.1
+[^277]: Abrogato dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^278]: Nuovo testo giusta l’all. n. 3 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2015 (RU 2014 4295).
+[^279]: Abrogati dall’all. n. 6 dell’O del 15 ott. 2008 sugli audit dei mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5363).
+[^280]: Introdotto dall’all. n. 3 dell’O del 5 nov. 2014 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2015 (RU 2014 4295).
+[^281]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
+[^282]: Abrogato dalla cifra I dell’O del 29 giu. 2011, con effetto dal 15 lug. 2011 (RU 2011 3177).
+[^283]: Nuovo testo giusta l’all. 11 n. 1 dell’O del 6 nov. 2019 sui servizi finanziari, in vigore dal 1° gen. 2020 (RU 2019 4459).
+[^284]: RU 2013 607
+[^285]: RU 2011 3177
+[^286]: Nuovo testo giusta la cifra II dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 835).
+[^287]: Nuovo testo giusta la cifra II dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 835).
+[^288]: RU 2013 607
+[^289]: Nuovo testo giusta la cifra II dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 835).
+[^290]: Introdotti dalla cifra I dell’O del 29 giu. 2011 (RU 2011 3177). Abrogati dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^291]: Introdotto dalla cifra I dell’O del 13 feb. 2013 (RU 2013 607). Abrogato dall’all. 1 cifra II n. 9 dell’O del 6 nov. 2019 sugli istituti finanziari, con effetto dal 1° gen. 2020 (RU 2019 4633).
+[^292]: Introdotto dalla cifra I dell’O del 31 gen. 2024, in vigore dal 1° mar. 2024 (RU 2024 73).

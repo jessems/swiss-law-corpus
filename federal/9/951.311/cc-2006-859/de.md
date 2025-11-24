@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Verordnung vom 22. November 2006 über die kollektiven Kapitalanlagen (Kollektivanlagenverordnung, KKV)"
 short: "KKV"
 lang: "de"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20240301/de/xml/fedlex-data-admin-ch-eli-cc-2006-859-20240301-de-xml-5.xml"
+version: "2025-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20251125/de/xml/fedlex-data-admin-ch-eli-cc-2006-859-20251125-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die kollektiven Kapitalanlagen
 
 (Kollektivanlagenverordnung, KKV)
 
-vom 22. November 2006 (Stand am 1. März 2024)
+vom 22. November 2006 (Stand am 25. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -985,7 +985,7 @@ Zulasten eines Effektenfonds dürfen:
 
 <sup>3</sup> Die Effektenleihe und das Pensionsgeschäft als Reverse Repo gelten nicht als Kreditgewährung im Sinne von Absatz 1 Buchstabe a.
 
-<sup>4</sup> Das Pensionsgeschäft als Repo gilt als Kreditaufnahme im Sinne von Absatz 2, es sei denn, die erhaltenen Mittel werden im Rahmen eines Arbitrage-Geschäfts für die Übernahme von Effekten gleicher Art und Güte in Verbindung mit einem entgegengesetzten Pensionsgeschäft (Reverse Repo) verwendet.
+<sup>4</sup> Das Pensionsgeschäft als Repo gilt als Kreditaufnahme im Sinne von Absatz 2, es sei denn, die erhaltenen Mittel werden im Rahmen eines Arbitrage-Geschäfts für die Übernahme von Effekten gleicher Art und Güte in Verbindung mit einem entgegengesetzten Pensionsgeschäft (Reverse Repo) verwendet.[^162]
 
 ###### Art. 78 Risikoverteilung bei Effekten und Geldmarktinstrumenten (Art. 57 KAG)
 
@@ -1005,7 +1005,7 @@ Fondsleitung und SICAV dürfen höchstens 20 Prozent des Fondsvermögens in Guth
 
 <sup>3</sup> Die derivativen Finanzinstrumente und die Forderungen gegen Gegenparteien aus OTC-Geschäften sind in die Risikoverteilungsvorschriften nach den Artikeln 73 und 78–84 einzubeziehen. Dies gilt nicht für Derivate auf Indizes, welche die Voraussetzungen nach Artikel 82 Absatz 1 Buchstabe b erfüllen.
 
-<sup>4</sup> Werden Forderungen aus OTC-Geschäften durch Sicherheiten in Form von liquiden Aktiva abgesichert, so werden diese Forderungen bei der Berechnung des Gegenparteirisikos nicht berücksichtigt. Die FINMA regelt die Einzelheiten zu den Anforderungen an die Sicherheiten. Sie trägt dabei den internationalen Standards Rechnung.[^162]
+<sup>4</sup> Werden Forderungen aus OTC-Geschäften durch Sicherheiten in Form von liquiden Aktiva abgesichert, so werden diese Forderungen bei der Berechnung des Gegenparteirisikos nicht berücksichtigt. Die FINMA regelt die Einzelheiten zu den Anforderungen an die Sicherheiten. Sie trägt dabei den internationalen Standards Rechnung.[^163]
 
 ###### Art. 81 Gesamtbeschränkungen (Art. 57 KAG)
 
@@ -1084,11 +1084,11 @@ Die Fondsleitung und die SICAV dürfen für das Fondsvermögen höchstens erwerb
 
 ###### Art. 86 Zulässige Anlagen (Art. 59 Abs. 1 und 62 KAG)
 
-<sup>1</sup> Die Anlagen von Immobilienfonds oder Immobilien-SICAV sind im Fondsreglement ausdrücklich zu nennen.[^163]
+<sup>1</sup> Die Anlagen von Immobilienfonds oder Immobilien-SICAV sind im Fondsreglement ausdrücklich zu nennen.[^164]
 
 <sup>2</sup>
 
-Als Grundstücke nach Artikel 59 Absatz 1 Buchstabe a KAG gelten folgende Grundstücke, die gestützt auf die Anmeldung der Fondsleitung, der SICAV oder der von der SICAV beauftragten Fondsleitung gemäss Absatz 2<sup>bis</sup> eingetragen sind:[^164]
+Als Grundstücke nach Artikel 59 Absatz 1 Buchstabe a KAG gelten folgende Grundstücke, die gestützt auf die Anmeldung der Fondsleitung, der SICAV oder der von der SICAV beauftragten Fondsleitung gemäss Absatz 2<sup>bis</sup> eingetragen sind:[^165]
 
 - a. Wohnbauten;
 - b. Liegenschaften, die ausschliesslich oder zu einem überwiegenden Teil kommerziellen Zwecken dienen; überwiegend ist der kommerzielle Anteil, wenn der Ertrag daraus mindestens 60 Prozent des Liegenschaftsertrages ausmacht (kommerziell genutzte Liegenschaften);
@@ -1097,7 +1097,7 @@ Als Grundstücke nach Artikel 59 Absatz 1 Buchstabe a KAG gelten folgende Grunds
 - e. Bauland (inkl. Abbruchobjekte) und angefangene Bauten;
 - f. Baurechtsgrundstücke.
 
-<sup>2bis</sup> Die Grundstücke sind auf den Namen der Fondsleitung oder der SICAV unter Anmerkung der Zugehörigkeit zum Immobilienfonds im Grundbuch eingetragen. Hat der Immobilienfonds oder die SICAV, auf dessen oder deren Name das Grundstück eingetragen ist, Teilvermögen, so muss angemerkt sein, zu welchem Teilvermögen das Grundstück gehört.[^165]
+<sup>2bis</sup> Die Grundstücke sind auf den Namen der Fondsleitung oder der SICAV unter Anmerkung der Zugehörigkeit zum Immobilienfonds im Grundbuch eingetragen. Hat der Immobilienfonds oder die SICAV, auf dessen oder deren Name das Grundstück eingetragen ist, Teilvermögen, so muss angemerkt sein, zu welchem Teilvermögen das Grundstück gehört.[^166]
 
 <sup>3</sup>
 
@@ -1108,9 +1108,9 @@ Als weitere Anlagen sind zulässig:
 - c. Anteile an anderen Immobilienfonds (einschliesslich *Real Estate Investment Trusts*) sowie Immobilieninvestmentgesellschaften und -zertifikate, die an einer Börse oder an einem anderen geregelten, dem Publikum offen stehenden Markt gehandelt werden, gemäss Artikel 59 Absatz 1 Buchstabe c KAG;
 - d. ausländische Immobilienwerte gemäss Artikel 59 Absatz 1 Buchstabe d KAG.
 
-<sup>3bis</sup> Absatz 2<sup>bis</sup> gilt für Schuldbriefe und andere vertragliche Grundpfandrechte sinngemäss.[^166]
+<sup>3bis</sup> Absatz 2<sup>bis</sup> gilt für Schuldbriefe und andere vertragliche Grundpfandrechte sinngemäss.[^167]
 
-<sup>4</sup> Unbebaute Grundstücke eines Immobilienfonds müssen erschlossen und für eine umgehende Überbauung geeignet sein sowie über eine rechtskräftige Baubewilligung für deren Überbauung verfügen. Mit der Ausführung der Bauarbeiten muss vor Ablauf der Gültigkeitsdauer der jeweiligen Baubewilligung begonnen werden können.[^167]
+<sup>4</sup> Unbebaute Grundstücke eines Immobilienfonds müssen erschlossen und für eine umgehende Überbauung geeignet sein sowie über eine rechtskräftige Baubewilligung für deren Überbauung verfügen. Mit der Ausführung der Bauarbeiten muss vor Ablauf der Gültigkeitsdauer der jeweiligen Baubewilligung begonnen werden können.[^168]
 
 ###### Art. 87 Risikoverteilung und Beschränkungen (Art. 62 KAG)
 
@@ -1123,11 +1123,11 @@ Als weitere Anlagen sind zulässig:
 Es gelten folgende Anlagebeschränkungen bezogen auf das Fondsvermögen:
 
 - a. Bauland, einschliesslich Abbruchobjekte, und angefangene Bauten bis höchstens 30 Prozent;
-- b.[^168] Baurechtsgrundstücke bis höchstens 30 Prozent;
+- b.[^169] Baurechtsgrundstücke bis höchstens 30 Prozent;
 - c. Schuldbriefe und andere vertragliche Grundpfandrechte bis höchstens 10 Prozent;
 - d. Anteile an anderen Immobilienfonds und Immobilieninvestmentgesellschaften nach Artikel 86 Absatz 3 Buchstabe c bis höchstens 25 Prozent.
 
-<sup>4</sup> Die Anlagen nach Absatz 3 Buchstaben a und b dürfen zusammen höchstens 40 Prozent des Fondsvermögens betragen.[^169]
+<sup>4</sup> Die Anlagen nach Absatz 3 Buchstaben a und b dürfen zusammen höchstens 40 Prozent des Fondsvermögens betragen.[^170]
 
 <sup>5</sup> Die FINMA kann in begründeten Einzelfällen Abweichungen zulassen.
 
@@ -1135,7 +1135,7 @@ Es gelten folgende Anlagebeschränkungen bezogen auf das Fondsvermögen:
 
 <sup>1</sup> Die Fondsleitung und die SICAV üben einen beherrschenden Einfluss aus, wenn sie über die Mehrheit der Miteigentumsanteile und Stimmen verfügen.
 
-<sup>2</sup> Sie haben sich in einer Nutzungs- und Verwaltungsordnung nach Artikel 647 Absatz 1 des Zivilgesetzbuches (ZGB)[^170] alle in den Artikeln 647*a*–651 ZGB vorgesehenen Rechte, Massnahmen und Handlungen vorzubehalten.
+<sup>2</sup> Sie haben sich in einer Nutzungs- und Verwaltungsordnung nach Artikel 647 Absatz 1 des Zivilgesetzbuches (ZGB)[^171] alle in den Artikeln 647*a*–651 ZGB vorgesehenen Rechte, Massnahmen und Handlungen vorzubehalten.
 
 <sup>3</sup> Das Vorkaufsrecht nach Artikel 682 ZGB darf vertraglich nicht aufgehoben werden.
 
@@ -1147,17 +1147,17 @@ Es gelten folgende Anlagebeschränkungen bezogen auf das Fondsvermögen:
 
 <sup>2</sup> Als kurzfristige festverzinsliche Effekten gelten Forderungsrechte mit einer Laufzeit oder Restlaufzeit bis zu zwölf Monaten.
 
-<sup>3</sup> Als kurzfristig verfügbare Mittel gelten Kasse, Post-[^171] und Bankguthaben auf Sicht und Zeit mit Laufzeiten bis zu zwölf Monaten sowie fest zugesagte Kreditlimiten einer Bank bis zu 10 Prozent des Nettofondsvermögens. Die Kreditlimiten sind der Höchstgrenze der zulässigen Verpfändung nach Artikel 96 Absatz 1 anzurechnen.
+<sup>3</sup> Als kurzfristig verfügbare Mittel gelten Kasse, Post-[^172] und Bankguthaben auf Sicht und Zeit mit Laufzeiten bis zu zwölf Monaten sowie fest zugesagte Kreditlimiten einer Bank bis zu 10 Prozent des Nettofondsvermögens. Die Kreditlimiten sind der Höchstgrenze der zulässigen Verpfändung nach Artikel 96 Absatz 1 anzurechnen.
 
 ###### Art. 90 Sicherstellung von Bauvorhaben (Art. 65 KAG)
 
 Zur Sicherstellung von bevorstehenden Bauvorhaben können festverzinsliche Effekten mit einer Laufzeit oder Restlaufzeit von bis zu 24 Monaten gehalten werden.
 
-###### Art. 91[^172] Derivative Finanzinstrumente (Art. 61 KAG)
+###### Art. 91[^173] Derivative Finanzinstrumente (Art. 61 KAG)
 
 Zur Absicherung von Zins-, Währungs-, Kredit- und Marktrisiken sind derivative Finanzinstrumente zulässig. Dabei kommen die für Effektenfonds geltenden Bestimmungen (Art. 72) sinngemäss zur Anwendung.
 
-###### Art. 91a[^173] Nahestehende Personen (Art. 63 Abs. 2 und 3 KAG)
+###### Art. 91a[^174] Nahestehende Personen (Art. 63 Abs. 2 und 3 KAG)
 
 <sup>1</sup>
 
@@ -1176,7 +1176,7 @@ Als nahestehende Personen gelten insbesondere:
 
 ###### Art. 92 Bewertung von Grundstücken bei Erwerb oder Veräusserung (Art. 64 KAG)
 
-<sup>1</sup> Grundstücke, welche die Fondsleitung oder die SICAV erwerben wollen, sind vorgängig schätzen zu lassen.[^174]
+<sup>1</sup> Grundstücke, welche die Fondsleitung oder die SICAV erwerben wollen, sind vorgängig schätzen zu lassen.[^175]
 
 <sup>2</sup> Für diese Schätzung besichtigt der Schätzungsexperte die Grundstücke.
 
@@ -1185,11 +1185,11 @@ Als nahestehende Personen gelten insbesondere:
 Bei einer Veräusserung kann auf eine neue Schätzung verzichtet werden, wenn:
 
 - a. die bestehende Schätzung nicht älter 3 Monate ist; und
-- b. sich die Verhältnisse nicht wesentlich geändert haben.[^175]
+- b. sich die Verhältnisse nicht wesentlich geändert haben.[^176]
 
 <sup>4</sup> Die Fondsleitung und die SICAV müssen eine Veräusserung unter oder den Erwerb über dem Schätzungswert gegenüber der Prüfgesellschaft begründen.
 
-###### Art. 93 Bewertung der zur kollektiven Kapitalanlage gehörenden Grundstücke (Art. 64 KAG)[^176]
+###### Art. 93 Bewertung der zur kollektiven Kapitalanlage gehörenden Grundstücke (Art. 64 KAG)[^177]
 
 <sup>1</sup> Der Verkehrswert der Grundstücke, die zum Immobilienfonds gehören, ist auf den Abschluss jedes Rechnungsjahres durch die Schätzungsexperten überprüfen zu lassen.
 
@@ -1199,30 +1199,30 @@ Bei einer Veräusserung kann auf eine neue Schätzung verzichtet werden, wenn:
 
 <sup>4</sup> Übernehmen die Fondsleitung und die SICAV den Schätzungswert nicht unverändert in ihre Rechnung, so haben sie dies gegenüber der Prüfgesellschaft zu begründen.
 
-###### Art. 94 Prüfung und Bewertung bei Bauvorhaben (Art. 64 und 65 KAG)[^177]
+###### Art. 94 Prüfung und Bewertung bei Bauvorhaben (Art. 64 und 65 KAG)[^178]
 
 <sup>1</sup> Die Fondsleitung und die SICAV lassen bei Bauvorhaben durch mindestens einen Schätzungsexperten prüfen, ob die voraussichtlichen Kosten marktkonform und angemessen sind.
 
 <sup>2</sup> Nach Fertigstellung der Baute lassen die Fondsleitung und die SICAV den Verkehrswert durch mindestens einen Schätzungsexperten schätzen.
 
-###### Art. 95 Publikationspflicht (Art. 67 KAG)[^178]
+###### Art. 95 Publikationspflicht (Art. 67 KAG)[^179]
 
-<sup>1</sup> Die Fondsleitung und die SICAV veröffentlichen in den Publikationsorganen den Verkehrswert des Fondsvermögens und den sich daraus ergebenden Inventarwert der Fondsanteile gleichzeitig mit dessen Bekanntgabe an die mit dem regelmässigen börslichen oder ausserbörslichen Handel der Immobilienfondsanteile betraute Bank oder das damit betraute Wertpapierhaus.[^179]
+<sup>1</sup> Die Fondsleitung und die SICAV veröffentlichen in den Publikationsorganen den Verkehrswert des Fondsvermögens und den sich daraus ergebenden Inventarwert der Fondsanteile gleichzeitig mit dessen Bekanntgabe an die mit dem regelmässigen börslichen oder ausserbörslichen Handel der Immobilienfondsanteile betraute Bank oder das damit betraute Wertpapierhaus.[^180]
 
 <sup>2</sup> Bei Immobilienfonds, die an einer Börse oder an einem anderen geregelten, dem Publikum offen stehenden Markt gehandelt werden, sind zusätzlich die massgebenden börsenrechtlichen Bestimmungen zu beachten.
 
 ###### Art. 96 Sonderbefugnisse (Art. 65 KAG)
 
-<sup>1</sup> Bei der Verpfändung der Grundstücke und der Sicherungsübereignung der Pfandrechte nach Artikel 65 Absatz 2 KAG darf die Belastung aller Grundstücke im Durchschnitt nicht mehr als ein Drittel des Verkehrswertes betragen.[^180]
+<sup>1</sup> Bei der Verpfändung der Grundstücke und der Sicherungsübereignung der Pfandrechte nach Artikel 65 Absatz 2 KAG darf die Belastung aller Grundstücke im Durchschnitt nicht mehr als ein Drittel des Verkehrswertes betragen.[^181]
 
 <sup>1bis</sup>
 
 Zur Wahrung der Liquidität kann die Belastung vorübergehend und ausnahmsweise auf die Hälfte des Verkehrswertes erhöht werden, sofern:
 
 - a. das Fondsreglement dies vorsieht; und
-- b. die Interessen der Anlegerinnen und Anleger gewahrt bleiben.[^181]
+- b. die Interessen der Anlegerinnen und Anleger gewahrt bleiben.[^182]
 
-<sup>1ter</sup> Die Prüfgesellschaft nimmt im Rahmen der Prüfung des Immobilienfonds zu den Voraussetzungen gemäss Absatz 1<sup>bis</sup> Stellung.[^182]
+<sup>1ter</sup> Die Prüfgesellschaft nimmt im Rahmen der Prüfung des Immobilienfonds zu den Voraussetzungen gemäss Absatz 1<sup>bis</sup> Stellung.[^183]
 
 <sup>2</sup> Lassen die Fondsleitung und die SICAV Bauten erstellen oder führen sie Gebäudesanierungen durch, so dürfen sie für die Zeit der Vorbereitung, des Baus oder der Gebäudesanierung der Ertragsrechnung des Immobilienfonds für Bauland und angefangene Bauten einen Bauzins zum marktüblichen Satz gutschreiben, sofern dadurch die Kosten den geschätzten Verkehrswert nicht übersteigen.
 
@@ -1244,7 +1244,7 @@ Die Fondsleitung und die SICAV bestimmen mindestens:
 
 Die Fondsleitung und die SICAV können die während eines Rechnungsjahres gekündigten Anteile nach Abschluss desselben vorzeitig zurückzahlen, wenn:
 
-- a.[^183] die Anlegerin oder der Anleger dies bei der Kündigung schriftlich oder in anderer Form, die den Nachweis durch Text ermöglicht, verlangt;
+- a.[^184] die Anlegerin oder der Anleger dies bei der Kündigung schriftlich oder in anderer Form, die den Nachweis durch Text ermöglicht, verlangt;
 - b. sämtliche Anlegerinnen und Anleger, die eine vorzeitige Rückzahlung verlangt haben, befriedigt werden können.
 
 ### 4. Abschnitt: Übrige Fonds für traditionelle und alternative Anlagen
@@ -1263,7 +1263,7 @@ Als Anlagen von übrigen Fonds sind namentlich zugelassen:
 - f. derivative Finanzinstrumente, denen als Basiswerte Effekten, kollektive Kapitalanlagen, Geldmarktinstrumente, derivative Finanzinstrumente, Indizes, Zinssätze, Wechselkurse, Kredite, Währungen, Edelmetalle, Commodities oder ähnliches zu Grunde liegen;
 - g. strukturierte Produkte, die sich auf Effekten, kollektive Kapitalanlagen, Geldmarktinstrumente, derivative Finanzinstrumente, Indizes, Zinssätze, Wechselkurse, Währungen, Edelmetalle, Commodities oder ähnliches beziehen.
 
-<sup>2</sup> Für übrige Fonds für alternative Anlagen kann die FINMA weitere Anlagen wie Commodities, Rohstoffe und die entsprechenden Rohstofftitel zulassen.[^184]
+<sup>2</sup> Für übrige Fonds für alternative Anlagen kann die FINMA weitere Anlagen wie Commodities, Rohstoffe und die entsprechenden Rohstofftitel zulassen.[^185]
 
 <sup>3</sup> Anlagen gemäss Artikel 69 Absatz 2 KAG sind im Fondsreglement ausdrücklich zu nennen.
 
@@ -1276,7 +1276,7 @@ Als Anlagen von übrigen Fonds sind namentlich zugelassen:
 Übrige Fonds für traditionelle Anlagen dürfen:
 
 - a. Kredite in der Höhe von höchstens 25 Prozent des Nettofondsvermögens aufnehmen;
-- b.[^185] höchstens 60 Prozent des Nettofondsvermögens verpfänden oder zur Sicherung übereignen;
+- b.[^186] höchstens 60 Prozent des Nettofondsvermögens verpfänden oder zur Sicherung übereignen;
 - c. ein Gesamtengagement von höchstens 225 Prozent des Nettofondsvermögens eingehen;
 - d. Leerverkäufe tätigen.
 
@@ -1285,7 +1285,7 @@ Als Anlagen von übrigen Fonds sind namentlich zugelassen:
 Übrige Fonds für alternative Anlagen dürfen:
 
 - a. Kredite in der Höhe von höchstens 50 Prozent des Nettofondsvermögens aufnehmen;
-- b.[^186] höchstens 100 Prozent des Nettofondsvermögens verpfänden oder zur Sicherung übereignen;
+- b.[^187] höchstens 100 Prozent des Nettofondsvermögens verpfänden oder zur Sicherung übereignen;
 - c. ein Gesamtengagement von höchstens 600 Prozent des Nettofondsvermögens eingehen;
 - d. Leerverkäufe tätigen.
 
@@ -1304,13 +1304,13 @@ Die FINMA kann im Einzelfall Abweichungen zulassen von den Bestimmungen über:
 
 <sup>1</sup> Der Hinweis auf die besonderen Risiken (Warnklausel) bedarf der Genehmigung der FINMA.
 
-<sup>2</sup> Die Warnklausel muss auf der ersten Seite des Fondsreglements, des Prospekts sowie des Basisinformationsblatts nach den Artikeln 58–63 und 66 FIDLEG[^187] angebracht und stets in der Form verwendet werden, in der sie von der FINMA genehmigt wurde.[^188]
+<sup>2</sup> Die Warnklausel muss auf der ersten Seite des Fondsreglements, des Prospekts sowie des Basisinformationsblatts nach den Artikeln 58–63 und 66 FIDLEG[^188] angebracht und stets in der Form verwendet werden, in der sie von der FINMA genehmigt wurde.[^189]
 
 ## 4. Kapitel: Gemeinsame Bestimmungen
 
 ### 1. Abschnitt: Depotbank
 
-###### Art. 102a[^189] Organisation (Art. 72 KAG)
+###### Art. 102a[^190] Organisation (Art. 72 KAG)
 
 <sup>1</sup> Die Depotbank muss eine für die Erfüllung ihrer Aufgaben geeignete Organisation haben und Personal beschäftigen, das ihrer Tätigkeit angemessen und entsprechend qualifiziert ist.
 
@@ -1330,9 +1330,9 @@ Die Depotbank hat folgende Aufgaben:
 - b. Sie gewährleistet, dass ihr bei Geschäften, die sich auf das Vermögen der kollektiven Kapitalanlage beziehen, der Gegenwert innert der üblichen Fristen übertragen wird.
 - c. Sie benachrichtigt die Fondsleitung oder die kollektive Kapitalanlage, falls der Gegenwert nicht innert der üblichen Frist erstattet wird, und fordert von der Gegenpartei Ersatz für den betroffenen Vermögenswert, sofern dies möglich ist.
 - d. Sie führt die erforderlichen Aufzeichnungen und Konten so, dass sie jederzeit die verwahrten Vermögensgegenstände der einzelnen kollektiven Kapitalanlagen voneinander unterscheiden kann.
-- e. Sie prüft bei Vermögensgegenständen, die nicht in Verwahrung genommen werden können, das Eigentum der Fondsleitung oder der kollektiven Kapitalanlage und führt darüber Aufzeichnungen.[^190]
+- e. Sie prüft bei Vermögensgegenständen, die nicht in Verwahrung genommen werden können, das Eigentum der Fondsleitung oder der kollektiven Kapitalanlage und führt darüber Aufzeichnungen.[^191]
 
-<sup>2</sup> Bei Immobilienfonds und L-QIF mit Immobilienanlagen bewahrt sie die unbelehnten Schuldbriefe sowie die Aktien von Immobiliengesellschaften auf. Für die laufende Verwaltung von Immobilienwerten kann sie Konten von Dritten führen lassen.[^191]
+<sup>2</sup> Bei Immobilienfonds und L-QIF mit Immobilienanlagen bewahrt sie die unbelehnten Schuldbriefe sowie die Aktien von Immobiliengesellschaften auf. Für die laufende Verwaltung von Immobilienwerten kann sie Konten von Dritten führen lassen.[^192]
 
 <sup>3</sup> Bei kollektiven Kapitalanlagen mit Teilvermögen ist für sämtliche Aufgaben dieselbe Depotbank verantwortlich.
 
@@ -1342,18 +1342,18 @@ Die Depotbank hat folgende Aufgaben:
 
 <sup>2</sup> Der Beschluss zum Wechsel der Depotbank wird unverzüglich in den Publikationsorganen der SICAV veröffentlicht.
 
-###### Art. 105a[^192] Aufgaben bei Delegation der Verwahrung (Art. 73 Abs. 2 und 2<sup>bis</sup> KAG)
+###### Art. 105a[^193] Aufgaben bei Delegation der Verwahrung (Art. 73 Abs. 2 und 2<sup>bis</sup> KAG)
 
-Überträgt die Depotbank die Aufbewahrung des Fondsvermögens einem Dritt- oder Zentralverwahrer im In- oder Ausland, so prüft und überwacht sie, ob dieser:[^193]
+Überträgt die Depotbank die Aufbewahrung des Fondsvermögens einem Dritt- oder Zentralverwahrer im In- oder Ausland, so prüft und überwacht sie, ob dieser:[^194]
 
 - a. über eine angemessene Betriebsorganisation, finanzielle Garantien und die fachlichen Qualifikationen verfügt, die für die Art und die Komplexität der Vermögensgegenstände, die ihm anvertraut wurden, erforderlich sind;
 - b. einer regelmässigen externen Prüfung unterzogen und damit sichergestellt wird, dass sich die Finanzinstrumente in seinem Besitz befinden;
 - c. die von der Depotbank erhaltenen Vermögensgegenstände so verwahrt, dass sie von der Depotbank durch regelmässige Bestandesabgleiche zu jeder Zeit eindeutig als zum Fondsvermögen gehörend identifiziert werden können;
 - d. die für die Depotbank geltenden Vorschriften hinsichtlich der Wahrnehmung ihrer delegierten Aufgaben und der Vermeidung von Interessenkollisionen einhält.
 
-###### Art. 106[^194] Exchange Traded Funds (ETF) (Art. 15 und 78 Abs. 3 KAG)
+###### Art. 106[^195] Exchange Traded Funds (ETF) (Art. 15 und 78 Abs. 3 KAG)
 
-<sup>1</sup> Als Exchange Traded Funds (ETF) gelten Anteile oder Anteilsklassen einer offenen kollektiven Kapitalanlage, die dauernd an einer schweizerischen Börse kotiert sind und für die mindestens ein Market Maker nach Artikel 41 Buchstabe c FINIG[^195] sicherstellt, dass der Wert der gehandelten Anteile oder Anteilsklassen nicht wesentlich vom indikativen Nettoinventarwert abweicht.
+<sup>1</sup> Als Exchange Traded Funds (ETF) gelten Anteile oder Anteilsklassen einer offenen kollektiven Kapitalanlage, die dauernd an einer schweizerischen Börse kotiert sind und für die mindestens ein Market Maker nach Artikel 41 Buchstabe c FINIG[^196] sicherstellt, dass der Wert der gehandelten Anteile oder Anteilsklassen nicht wesentlich vom indikativen Nettoinventarwert abweicht.
 
 <sup>2</sup> Eine kollektive Kapitalanlage darf nur als «Exchange Traded Fund» oder «ETF» bezeichnet werden, wenn alle Anteile oder Anteilsklassen als ETF ausgestaltet sind.
 
@@ -1386,25 +1386,25 @@ Enthält eine kollektive Kapitalanlage sowohl als ETF wie auch nicht als ETF aus
 
 ### 2. Abschnitt: …
 
-###### Art. 107[^196]
+###### Art. 107[^197]
 
-###### Art. 107a[^197]
+###### Art. 107a[^198]
 
-###### Art. 107b–107e[^198]
+###### Art. 107b–107e[^199]
 
-### 3. Abschnitt: Stellung der Anlegerinnen und Anleger[^199]
+### 3. Abschnitt: Stellung der Anlegerinnen und Anleger[^200]
 
 ###### Art. 108 Einzahlung; Verurkundung von Anteilen (Art. 78 Abs. 1 und 2 KAG)
 
-<sup>1</sup> Als Zahlstelle ist eine Bank im Sinne des Bankengesetzes vom 8. November 1934[^200] vorzusehen.[^201]
+<sup>1</sup> Als Zahlstelle ist eine Bank im Sinne des Bankengesetzes vom 8. November 1934[^201] vorzusehen.[^202]
 
-<sup>2</sup> Sofern das Fondsreglement die Auslieferung von Anteilscheinen vorsieht, verurkundet die Depotbank auf Verlangen der Anlegerin oder des Anlegers deren oder dessen Rechte in Wertpapieren (Art. 965 OR[^202]) ohne Nennwert, die auf den Namen lauten und als Ordrepapiere (Art. 967 und 1145 OR) ausgestaltet sind.[^203]
+<sup>2</sup> Sofern das Fondsreglement die Auslieferung von Anteilscheinen vorsieht, verurkundet die Depotbank auf Verlangen der Anlegerin oder des Anlegers deren oder dessen Rechte in Wertpapieren (Art. 965 OR[^203]) ohne Nennwert, die auf den Namen lauten und als Ordrepapiere (Art. 967 und 1145 OR) ausgestaltet sind.[^204]
 
 <sup>3</sup> Anteilscheine dürfen erst nach Bezahlung des Ausgabepreises ausgegeben werden.
 
 <sup>4</sup> Die Ausgabe von Fraktionsanteilen ist nur bei Anlagefonds erlaubt.
 
-###### Art. 108a[^204] Verwaltung derLiquidität (Art. 78a KAG)
+###### Art. 108a[^205] Verwaltung derLiquidität (Art. 78a KAG)
 
 <sup>1</sup> Die Fondsleitung oder die SICAV muss mittels eines Prozesses die angemessene Verwaltung der Liquidität für jede von ihr verwaltete kollektive Kapitalanlage sicherstellen.
 
@@ -1436,13 +1436,13 @@ Die FINMA kann auf begründeten Antrag das Recht auf jederzeitige Rückgabe in A
 - b. Hypothekaranlagen;
 - c. Private-Equity-Anlagen.
 
-<sup>3</sup> Wird das Recht auf jederzeitige Rückgabe eingeschränkt, so ist dies im Fondsreglement, im Prospekt und im Basisinformationsblatt ausdrücklich zu nennen.[^205]
+<sup>3</sup> Wird das Recht auf jederzeitige Rückgabe eingeschränkt, so ist dies im Fondsreglement, im Prospekt und im Basisinformationsblatt ausdrücklich zu nennen.[^206]
 
 <sup>4</sup> Das Recht auf jederzeitige Rückgabe darf höchstens fünf Jahre ausgesetzt werden.
 
-<sup>5</sup> Die Fondsleitung und die SICAV können im Fondsreglement eine anteilige Kürzung der Rücknahmeanträge bei Erreichen eines bestimmten Prozentsatzes oder Schwellenwerts für einen bestimmten Zeitpunkt (*Gating*) vorsehen, wenn aussergewöhnliche Umstände vorliegen und wenn dies im Interesse der verbleibenden Anlegerinnen und Anleger ist. Der verbleibende Teil der Rücknahmeanträge ist als für den nächsten Bewertungstag eingegangen zu betrachten. Die Einzelheiten sind im Fondsreglement offen zu legen. Die FINMA genehmigt die Aufnahme eines *Gating* im Fondsreglement.[^206]
+<sup>5</sup> Die Fondsleitung und die SICAV können im Fondsreglement eine anteilige Kürzung der Rücknahmeanträge bei Erreichen eines bestimmten Prozentsatzes oder Schwellenwerts für einen bestimmten Zeitpunkt (*Gating*) vorsehen, wenn aussergewöhnliche Umstände vorliegen und wenn dies im Interesse der verbleibenden Anlegerinnen und Anleger ist. Der verbleibende Teil der Rücknahmeanträge ist als für den nächsten Bewertungstag eingegangen zu betrachten. Die Einzelheiten sind im Fondsreglement offen zu legen. Die FINMA genehmigt die Aufnahme eines *Gating* im Fondsreglement.[^207]
 
-<sup>6</sup> Der Entscheid über den Aufschub oder das *Gating* sowie dessen Aufhebung ist der Prüfgesellschaft und der FINMA unverzüglich mitzuteilen. Er ist auch den Anlegerinnen und Anlegern in angemessener Weise mitzuteilen.[^207]
+<sup>6</sup> Der Entscheid über den Aufschub oder das *Gating* sowie dessen Aufhebung ist der Prüfgesellschaft und der FINMA unverzüglich mitzuteilen. Er ist auch den Anlegerinnen und Anlegern in angemessener Weise mitzuteilen.[^208]
 
 ###### Art. 110 Aufschub der Rückzahlung (Art. 81 KAG)
 
@@ -1457,7 +1457,7 @@ Das Fondsreglement kann vorsehen, dass die Rückzahlung vorübergehend und ausna
 
 <sup>2</sup> Der Entscheid über den Aufschub ist der Prüfgesellschaft und der FINMA unverzüglich mitzuteilen. Er ist auch den Anlegerinnen und Anlegern in angemessener Weise mitzuteilen.
 
-###### Art. 110a[^208] Segregierung einzelner Anlagen (Art. 15 und 78 Abs. 3 KAG)
+###### Art. 110a[^209] Segregierung einzelner Anlagen (Art. 15 und 78 Abs. 3 KAG)
 
 <sup>1</sup> Die FINMA kann auf begründeten Antrag der Fondsleitung oder der SICAV in aussergewöhnlichen Fällen, wenn dies im Interesse der Gesamtheit der Anlegerinnen und Anleger liegt und sofern der Fondsvertrag oder das Anlagereglement dies vorsieht, die Segregierung einzelner illiquider Anlagen einer kollektiven Kapitalanlage (*Side Pockets*) genehmigen.
 
@@ -1490,7 +1490,7 @@ Die Fondsleitung und die SICAV weisen zudem im Fondsreglement darauf hin, dass:
 
 <sup>5</sup> Artikel 115 ist bei der Vereinigung von Teilvermögen sinngemäss anwendbar.
 
-###### Art. 113[^209]
+###### Art. 113[^210]
 
 ### 5. Abschnitt: Umstrukturierung und Auflösung
 
@@ -1502,7 +1502,7 @@ Anlagefonds oder Teilvermögen können von der Fondsleitung vereinigt werden, so
 
 - a. die entsprechenden Fondsverträge dies vorsehen;
 - b. sie von der gleichen Fondsleitung verwaltet werden;
-- c.[^210]
+- c.[^211]
   die entsprechenden Fondsverträge bezüglich folgender Anforderungen grundsätzlich übereinstimmen:
   - 1. Anlagepolitik, Anlagetechniken, Risikoverteilung sowie mit der Anlagepolitik verbundene Risiken,
   - 2. Verwendung des Nettoertrages und der Kapitalgewinne aus der Veräusserung von Sachen und Rechten,
@@ -1511,7 +1511,7 @@ Anlagefonds oder Teilvermögen können von der Fondsleitung vereinigt werden, so
 - d. am gleichen Tag die Vermögen der beteiligten Anlagefonds bewertet, das Umtauschverhältnis berechnet und die Vermögenswerte und Verbindlichkeiten übernommen werden;
 - e. weder den Anlagefonds beziehungsweise Teilvermögen noch den Anlegerinnen und Anlegern daraus Kosten erwachsen.
 
-<sup>2</sup> …[^211]
+<sup>2</sup> …[^212]
 
 <sup>3</sup> Die FINMA kann die Vereinigung von Anlagefonds und die Vermögensübertragung einer SICAV, insbesondere im Fall von Immobilienfonds, von zusätzlichen Voraussetzungen abhängig machen.
 
@@ -1530,9 +1530,9 @@ Der Fondsvertrag regelt das Verfahren der Vereinigung. Er enthält insbesondere 
 
 <sup>4</sup> Die Fondsleitung meldet der FINMA den Abschluss der Vereinigung.
 
-<sup>5</sup> …[^212]
+<sup>5</sup> …[^213]
 
-###### Art. 115a[^213] Vermögensübertragung, Umwandlung und Spaltung
+###### Art. 115a[^214] Vermögensübertragung, Umwandlung und Spaltung
 
 Bei der Vermögensübertragung einer SICAV sowie bei der Spaltung und bei der Umwandlung einer offenen kollektiven Kapitalanlage kommen die Artikel 114 und 115 sinngemäss zur Anwendung.
 
@@ -1557,9 +1557,9 @@ Die kollektive Kapitalanlage wird aufgelöst und darf unverzüglich liquidiert w
 
 ## 1. Kapitel: Kommanditgesellschaft für kollektive Kapitalanlagen
 
-###### Art. 117[^214] Zweck (Art. 98 Abs. 1 KAG)
+###### Art. 117[^215] Zweck (Art. 98 Abs. 1 KAG)
 
-<sup>1</sup> Die KmGK darf ausschliesslich ihr Vermögen verwalten. Namentlich ist es ihr verboten, Dienstleistungen im Sinne der Artikel 26 und 34 FINIG[^215] für Dritte zu erbringen oder unternehmerische Aktivitäten zur Verfolgung kommerzieller Zwecke aufzunehmen.[^216]
+<sup>1</sup> Die KmGK darf ausschliesslich ihr Vermögen verwalten. Namentlich ist es ihr verboten, Dienstleistungen im Sinne der Artikel 26 und 34 FINIG[^216] für Dritte zu erbringen oder unternehmerische Aktivitäten zur Verfolgung kommerzieller Zwecke aufzunehmen.[^217]
 
 <sup>2</sup> Sie investiert in Risikokapital von Unternehmen und Projekten und kann deren strategische Ausrichtung bestimmen. Sie kann auch in Anlagen gemäss Artikel 121 investieren.
 
@@ -1572,13 +1572,13 @@ Sie kann zu diesem Zweck:
 
 ###### Art. 118 Komplementäre (Art. 98 Abs. 2 KAG)
 
-<sup>1</sup> …[^217]
+<sup>1</sup> …[^218]
 
 <sup>2</sup> Hat die Gesellschaft einen Komplementär, so muss er über ein einbezahltes Aktienkapital von mindestens 100 000 Franken verfügen. Hat sie mehrere Komplementäre, so müssen sie zusammen über ein einbezahltes Aktienkapital von mindestens 100 000 Franken verfügen.
 
 <sup>3</sup> Für die Komplementäre gelten die Bewilligungs- und Meldepflichten nach den Artikeln 14 Absatz 1 und 15 Absatz 1 sinngemäss.
 
-###### Art. 119 Gesellschaftsvertrag (Art. 9 Abs. 3 und 102 KAG)[^218]
+###### Art. 119 Gesellschaftsvertrag (Art. 9 Abs. 3 und 102 KAG)[^219]
 
 <sup>1</sup> Die Komplementäre können die Anlageentscheide sowie weitere Tätigkeiten delegieren, soweit dies im Interesse einer sachgerechten Verwaltung liegt.
 
@@ -1592,9 +1592,9 @@ Die geschäftsführenden Personen der Komplementäre können sich als Kommandit�
 - b. die Beteiligung aus ihrem Privatvermögen stammt; und
 - c. die Beteiligung bei der Lancierung gezeichnet wird.
 
-<sup>3bis</sup> …[^219]
+<sup>3bis</sup> …[^220]
 
-<sup>4</sup> Der Gesellschaftsvertrag regelt die Einzelheiten und ist in einer Amtssprache zu erstellen. Die FINMA kann im Einzelfall eine andere Sprache zulassen.[^220]
+<sup>4</sup> Der Gesellschaftsvertrag regelt die Einzelheiten und ist in einer Amtssprache zu erstellen. Die FINMA kann im Einzelfall eine andere Sprache zulassen.[^221]
 
 ###### Art. 120 Risikokapital (Art. 103 Abs. 1 KAG)
 
@@ -1614,10 +1614,10 @@ Die Finanzierung kann insbesondere erfolgen über:
 
 Zulässig sind insbesondere:
 
-- a.[^221] Bau-, Immobilien- und Infrastrukturprojekte;
+- a.[^222] Bau-, Immobilien- und Infrastrukturprojekte;
 - b. alternative Anlagen;
-- c.[^222] weitere Anlagen, insbesondere Anlagen in Immobilien oder Infrastruktur;
-- d.[^223] Mischformen sämtlicher nach den Artikeln 120 und Artikel 121 möglichen Anlagen.
+- c.[^223] weitere Anlagen, insbesondere Anlagen in Immobilien oder Infrastruktur;
+- d.[^224] Mischformen sämtlicher nach den Artikeln 120 und Artikel 121 möglichen Anlagen.
 
 <sup>2</sup> Der Gesellschaftsvertrag regelt die Einzelheiten.
 
@@ -1627,24 +1627,24 @@ Zulässig sind nur Bau-, Immobilien- und Infrastrukturprojekte von Personen, die
 
 - a. dem Komplementär;
 - b. den für die Verwaltung und Geschäftsführung verantwortlichen Personen; oder
-- c. den Anlegerinnen und Anlegern.[^224]
+- c. den Anlegerinnen und Anlegern.[^225]
 
 <sup>4</sup>
 
 Der Komplementär, die für die Verwaltung und Geschäftsführung verantwortlichen Personen und die ihnen nahestehenden natürlichen und juristischen Personen sowie die Anlegerinnen und Anleger einer KmGK dürfen von dieser Immobilienwerte und Infrastrukturwerte übernehmen oder abtreten, sofern:
 
 - a. die Marktkonformität des Kaufs- und Verkaufspreises der Immobilienwerte und Infrastrukturwerte sowie der Transaktionskosten durch einen unabhängigen Schätzungsexperten bestätigt wird; und
-- b. die Gesellschafterversammlung der Transaktion zugestimmt hat.[^225]
+- b. die Gesellschafterversammlung der Transaktion zugestimmt hat.[^226]
 
 ## 2. Kapitel: Investmentgesellschaft mit festem Kapital
 
 ###### Art. 122 Zweck (Art. 110 KAG)
 
-<sup>1</sup> Die Investmentgesellschaft mit festem Kapital darf nur ihr eigenes Vermögen verwalten. Sie bezweckt hauptsächlich die Erzielung von Erträgen oder Kapitalgewinnen und verfolgt keine unternehmerische Tätigkeit im eigentlichen Sinn. Namentlich ist es ihr verboten, Dienstleistungen im Sinne der Artikel 26 und 34 FINIG[^226] für Dritte zu erbringen.[^227]
+<sup>1</sup> Die Investmentgesellschaft mit festem Kapital darf nur ihr eigenes Vermögen verwalten. Sie bezweckt hauptsächlich die Erzielung von Erträgen oder Kapitalgewinnen und verfolgt keine unternehmerische Tätigkeit im eigentlichen Sinn. Namentlich ist es ihr verboten, Dienstleistungen im Sinne der Artikel 26 und 34 FINIG[^227] für Dritte zu erbringen.[^228]
 
 <sup>2</sup> Sie darf die Anlageentscheide sowie Teilaufgaben delegieren, soweit dies im Interesse einer sachgerechten Verwaltung liegt.
 
-###### Art. 122a[^228] Mindesteinlage (Art 110 Abs. 2 KAG)
+###### Art. 122a[^229] Mindesteinlage (Art 110 Abs. 2 KAG)
 
 <sup>1</sup> Im Zeitpunkt der Gründung müssen Aktien im Umfang von mindestens 500 000 Franken bar liberiert werden.
 
@@ -1652,7 +1652,7 @@ Der Komplementär, die für die Verwaltung und Geschäftsführung verantwortlich
 
 <sup>3</sup> Die SICAF meldet der FINMA unverzüglich eine Unterschreitung der Mindesteinlage.
 
-###### Art. 122b[^229] Eigene Aktien der Organe (Art 110 Abs. 2 KAG)
+###### Art. 122b[^230] Eigene Aktien der Organe (Art 110 Abs. 2 KAG)
 
 Die Organe müssen dauernd wie folgt eigene Aktien in Prozenten des Gesamtvermögens der SICAF halten, höchstens jedoch 20 Millionen Franken:
 
@@ -1680,7 +1680,7 @@ Artikel 111 gilt sinngemäss.
 
 Die SICAF veröffentlicht in den Publikationsorganen die von der Generalversammlung beschlossenen und von der FINMA genehmigten wesentlichen Änderungen der Statuten und des Anlagereglements mit dem Hinweis auf die Stellen, wo die Änderungen im Wortlaut kostenlos bezogen werden können.
 
-# 3a. Titel:[^230] Limited Qualified Investor Fund
+# 3a. Titel:[^231] Limited Qualified Investor Fund
 
 ## 1. Kapitel: Allgemeine Bestimmungen
 
@@ -1694,11 +1694,11 @@ Die SICAF veröffentlicht in den Publikationsorganen die von der Generalversamml
 
 <sup>1</sup> Der L-QIF untersteht dieser Verordnung, soweit diese nichts anderes bestimmt.
 
-<sup>2</sup> Er untersteht den Vorschriften der Kollektivanlagenverordnung-FINMA vom 27. August 2014[^231] (KKV-FINMA), soweit die vorliegende Verordnung dies bestimmt.
+<sup>2</sup> Er untersteht den Vorschriften der Kollektivanlagenverordnung-FINMA vom 27. August 2014[^232] (KKV-FINMA), soweit die vorliegende Verordnung dies bestimmt.
 
 <sup>3</sup>
 
-Er untersteht sinngemäss folgenden von der Branchenorganisation erlassenen und von der FINMA als Mindeststandard anerkannten Selbstregulierungen[^232]:
+Er untersteht sinngemäss folgenden von der Branchenorganisation erlassenen und von der FINMA als Mindeststandard anerkannten Selbstregulierungen[^233]:
 
 - a. Verhaltensregeln in der Fassung vom 5. August und 23. September 2021;
 - b. Richtlinie für Immobilienfonds in der Fassung vom 5. August 2021;
@@ -1911,7 +1911,7 @@ Ein L-QIF in der Rechtsform des vertraglichen Anlagefonds oder der SICAV darf:
 
 <sup>3</sup> Der Fondsvertrag oder das Anlagereglement muss zudem die zulässigen Anlagetechniken wie Effektenleihe, Pensionsgeschäft, Einsatz von Derivaten, Kreditaufnahme oder Sicherungsübereignung, Leerverkäufe und Kreditgewährung umschreiben. Er oder es muss namentlich die Art und die Höhe der zulässigen Leerverkäufe regeln. Sind die Effektenleihe oder das Pensionsgeschäft zulässig, so haben der Fondsvertrag oder das Anlagereglement und der Jahresbericht die Angaben nach Artikel 76 Absätze 4 und 5 zu enthalten.
 
-<sup>4</sup> Die Artikel 1–55 KKV-FINMA[^233] in der Fassung vom 1. Januar 2015[^234] über Effektenleihe, Pensionsgeschäft, derivative Finanzinstrumente und Verwaltung der Sicherheiten gelten mit Ausnahme der Pflichten zur Information der FINMA und zur Genehmigung durch die FINMA sinngemäss.
+<sup>4</sup> Die Artikel 1–55 KKV-FINMA[^234] in der Fassung vom 1. Januar 2015[^235] über Effektenleihe, Pensionsgeschäft, derivative Finanzinstrumente und Verwaltung der Sicherheiten gelten mit Ausnahme der Pflichten zur Information der FINMA und zur Genehmigung durch die FINMA sinngemäss.
 
 ###### Art. 126q Einhaltung der Anlagevorschriften
 
@@ -1945,7 +1945,7 @@ Die Anlegerinnen und Anleger eines L-QIF-Master-Fonds sind seine L-QIF-Feeder-Fo
 - a. sie vorgängig darüber informiert werden, dass sie in einen Master-Fonds investieren; und
 - b. sichergestellt ist, dass sie gleich behandelt werden wie die L-QIF-Feeder-Fonds.
 
-<sup>4</sup> Die Artikel 56–64 KKV-FINMA[^235] in der Fassung vom 1. Januar 2015[^236] über Master-Feeder-Strukturen gelten mit Ausnahme der Pflichten zur Information der FINMA und zur Genehmigung durch die FINMA sinngemäss.
+<sup>4</sup> Die Artikel 56–64 KKV-FINMA[^236] in der Fassung vom 1. Januar 2015[^237] über Master-Feeder-Strukturen gelten mit Ausnahme der Pflichten zur Information der FINMA und zur Genehmigung durch die FINMA sinngemäss.
 
 ### 2. Abschnitt: Zusätzliche Vorschriften für L-QIF in der Rechtsform des vertraglichen Anlagefonds oder der SICAV mit Immobilienanlagen
 
@@ -1966,7 +1966,7 @@ Die Anlegerinnen und Anleger eines L-QIF-Master-Fonds sind seine L-QIF-Feeder-Fo
 Ein L-QIF in der Rechtsform des vertraglichen Anlagefonds oder der SICAV darf Grundstücke im Miteigentum halten. Handelt es sich dabei um gewöhnliches Miteigentum, so ist im Fondsvertrag oder im Anlagereglement anzugeben, ob:
 
 - a. der L-QIF Minderheitsbeteiligungen halten kann;
-- b. sich die Fondsleitung oder die SICAV in einer Nutzungs- und Verwaltungsordnung nach Artikel 647 Absatz 1 ZGB[^237] die in den Artikeln 647*a*–651 ZGB vorgesehenen Rechte, Massnahmen und Handlungen vorbehalten hat; oder
+- b. sich die Fondsleitung oder die SICAV in einer Nutzungs- und Verwaltungsordnung nach Artikel 647 Absatz 1 ZGB[^238] die in den Artikeln 647*a*–651 ZGB vorgesehenen Rechte, Massnahmen und Handlungen vorbehalten hat; oder
 - c. das Vorkaufsrecht nach Artikel 682 ZGB vertraglich aufgehoben wird.
 
 <sup>2</sup>
@@ -2070,7 +2070,7 @@ Die Anforderungen an die Schätzungsexperten, die Bewertung von Grundstücken be
 
 ###### Art. 126z<sup>quater</sup> Buchführung, Bewertung und Rechenschaftsablage
 
-<sup>1</sup> Für die Buchführung, Bewertung und Rechenschaftsablage eines L-QIF gelten die Artikel 79–105 und 108 KKV-FINMA[^238] in der Fassung vom 1. Januar 2021[^239] sinngemäss, mit Ausnahme von Artikel 83 Absatz 1 zweiter Satz.
+<sup>1</sup> Für die Buchführung, Bewertung und Rechenschaftsablage eines L-QIF gelten die Artikel 79–105 und 108 KKV-FINMA[^239] in der Fassung vom 1. Januar 2021[^240] sinngemäss, mit Ausnahme von Artikel 83 Absatz 1 zweiter Satz.
 
 <sup>2</sup> Soweit die Bewertung nicht durch die KKV-FINMA oder die anerkannten Selbstregulierungen der Branchenorganisation geregelt wird, ist sie nach anerkannten internationalen Standards vorzunehmen. Die angewendeten Standards sind im Fondsvertrag, im Anlagereglement oder im Gesellschaftsvertrag ausführlich zu umschreiben.
 
@@ -2092,7 +2092,7 @@ Die Prüfungen des L-QIF sind aufzuteilen in eine Rechnungsprüfung und eine erg
 
 <sup>1</sup> Die Rechnungsprüfung des L-QIF umfasst die Prüfung der Angaben nach den Artikeln 89 Absatz 1 Buchstaben a–h und 90 KAG.
 
-<sup>2</sup> Die Rechnungsprüfung des Komplementärs eines L-QIF in der Rechtsform der KmGK richtet sich nach den Artikeln 728–731*a* OR[^240].
+<sup>2</sup> Die Rechnungsprüfung des Komplementärs eines L-QIF in der Rechtsform der KmGK richtet sich nach den Artikeln 728–731*a* OR[^241].
 
 <sup>3</sup> Die Rechnungsprüfung muss jährlich durchgeführt werden.
 
@@ -2117,13 +2117,13 @@ Im ersten Prüfungsjahr nach Lancierung des L-QIF oder nach Änderung der Fondsd
   - 2. der Statuten und des Anlagereglements eines L-QIF in der Rechtsform der SICAV,
   - 3. des Gesellschaftsvertrags eines L-QIF in der Rechtsform der KmGK;
 - b. Vorschriften zur Änderung der Dokumente nach Buchstabe a;
-- c. bei Verwendung des Modellansatzes zur Risikomessung: Vorschriften zu dessen Berechnung und Anwendung (Art. 33–42 KKV-FINMA[^241] in der Fassung vom 1. Januar 2015[^242] sinngemäss).
+- c. bei Verwendung des Modellansatzes zur Risikomessung: Vorschriften zu dessen Berechnung und Anwendung (Art. 33–42 KKV-FINMA[^242] in der Fassung vom 1. Januar 2015[^243] sinngemäss).
 
 <sup>4</sup> Im Prüfungsjahr, in dem die Frist zur Einhaltung der Anlagebeschränkungen nach Artikel 126*q* Absatz 3 zu erfüllen ist, umfasst die ergänzende Prüfung zudem die Prüfung, ob die Frist eingehalten wurde.
 
-<sup>5</sup> Für die Durchführung der ergänzenden Prüfung gelten die Artikel 5–8 der Finanzmarktprüfverordnung vom 5. November 2014[^243] sinngemäss.
+<sup>5</sup> Für die Durchführung der ergänzenden Prüfung gelten die Artikel 5–8 der Finanzmarktprüfverordnung vom 5. November 2014[^244] sinngemäss.
 
-<sup>6</sup> Vorbehalten bleibt die Prüfung anderer finanzmarktrechtlicher Bestimmungen im Rahmen der Aufsichtsprüfung des für die Verwaltung zuständigen Instituts nach Artikel 112 Absatz 1 KKV-FINMA[^244] in der Fassung vom 1. Januar 2021[^245].
+<sup>6</sup> Vorbehalten bleibt die Prüfung anderer finanzmarktrechtlicher Bestimmungen im Rahmen der Aufsichtsprüfung des für die Verwaltung zuständigen Instituts nach Artikel 112 Absatz 1 KKV-FINMA[^245] in der Fassung vom 1. Januar 2021[^246].
 
 ### 2. Abschnitt: Prüfberichte
 
@@ -2145,7 +2145,7 @@ Die Prüfgesellschaft erstattet:
 
 ###### Art. 126z<sup>decies</sup> Berichte zur Rechnungsprüfung
 
-Für die Berichte zur Rechnungsprüfung gelten die Bestimmungen des OR[^246] über die ordentliche Revision sinngemäss.
+Für die Berichte zur Rechnungsprüfung gelten die Bestimmungen des OR[^247] über die ordentliche Revision sinngemäss.
 
 ###### Art. 126z<sup>undecies</sup> Kurzbericht
 
@@ -2153,7 +2153,7 @@ Für die Berichte zur Rechnungsprüfung gelten die Bestimmungen des OR[^246] üb
 
 <sup>2</sup> Der Kurzbericht muss sich zur Einhaltung der gesetzlichen, vertraglichen, statutarischen und reglementarischen Vorschriften über die Jahresrechnung und zur Prüfung der Angaben nach Artikel 89 Absatz 1 Buchstaben a–h KAG äussern, bei den L‑QIF mit Immobilienanlagen zusätzlich zu denjenigen nach Artikel 90 KAG.
 
-<sup>3</sup> Bei einem L-QIF in der Rechtsform der SICAV kann der Kurzbericht auch die Berichterstattung der Revisionsstelle nach Artikel 728*b* OR[^247] umfassen.
+<sup>3</sup> Bei einem L-QIF in der Rechtsform der SICAV kann der Kurzbericht auch die Berichterstattung der Revisionsstelle nach Artikel 728*b* OR[^248] umfassen.
 
 <sup>4</sup> Die von der FINMA für allgemeinverbindlich erklärte Standard-Bestätigung der Branchenorganisation für Wirtschaftsprüfung gilt auch für den L‑QIF.
 
@@ -2163,7 +2163,7 @@ Für die Berichte zur Rechnungsprüfung gelten die Bestimmungen des OR[^246] üb
 
 <sup>2</sup> Der Prüfbericht ist dem Organ für die Oberleitung, Aufsicht und Kontrolle des für die Verwaltung des L‑QIF zuständigen Instituts sowie dem Organ für die Oberleitung, Aufsicht und Kontrolle des L‑QIF zur Kenntnis zu bringen. Er ist in einer Sitzung dieser Organe zu behandeln und die Behandlung ist zu protokollieren.
 
-###### Art. 126z <sup>tredecies</sup>Wesentliche Mängel
+###### Art. 126z<sup>tredecies</sup> Wesentliche Mängel
 
 <sup>1</sup> Stellt die Prüfgesellschaft im Rahmen ihrer Prüfungstätigkeit wesentliche Mängel fest, so muss sie diese als Beanstandungen in den Prüfbericht über die Aufsichtsprüfung des für die Verwaltung des L‑QIF zuständigen Instituts aufnehmen.
 
@@ -2173,19 +2173,19 @@ Für die Berichte zur Rechnungsprüfung gelten die Bestimmungen des OR[^246] üb
 
 ## 1. Kapitel: Genehmigung
 
-###### Art. 127 Bezeichnung der ausländischen kollektiven Kapitalanlage (Art. 120 Abs. 2 Bst. c und 122 KAG)[^248]
+###### Art. 127 Bezeichnung der ausländischen kollektiven Kapitalanlage (Art. 120 Abs. 2 Bst. c und 122 KAG)[^249]
 
 Trägt eine ausländische kollektive Kapitalanlage eine Bezeichnung, die zu Täuschung oder Verwechslung Anlass gibt oder geben kann, so kann die FINMA einen erläuternden Zusatz vorschreiben.
 
-###### Art. 127a[^249] Werbung für ausländische kollektive Kapitalanlagen (Art. 120 Abs. 1 und 4 KAG)
+###### Art. 127a[^250] Werbung für ausländische kollektive Kapitalanlagen (Art. 120 Abs. 1 und 4 KAG)
 
 Das Werben für ausländische kollektive Kapitalanlagen löst die Pflichten nach Artikel 120 Absätze 1 und 4 KAG aus.
 
-###### Art. 127b[^250] Ausländische ETF (Art. 78 Abs. 3, 119 und 120 KAG)
+###### Art. 127b[^251] Ausländische ETF (Art. 78 Abs. 3, 119 und 120 KAG)
 
 Die nach ausländischem Recht als ETF ausgestalteten Anteile oder Anteilsklassen einer ausländischen offenen kollektiven Kapitalanlage, die in der Schweiz nicht qualifizierten Anlegerinnen und Anlegern angeboten werden, müssen dauernd an einer schweizerischen Börse kotiert sein.
 
-###### Art. 128[^251] Vertretungsvereinbarung und Zahlstellenvereinbarung (Art. 120 Abs. 2 Bst. d KAG)
+###### Art. 128[^252] Vertretungsvereinbarung und Zahlstellenvereinbarung (Art. 120 Abs. 2 Bst. d KAG)
 
 <sup>1</sup>
 
@@ -2206,23 +2206,23 @@ Für das Angebot ausländischer kollektiver Kapitalanlagen in der Schweiz regelt
 
 <sup>4</sup> Die FINMA veröffentlicht eine Liste der Länder, mit denen sie eine Vereinbarung über die Zusammenarbeit und den Informationsaustausch nach Artikel 120 Absatz 2 Buchstabe e des Gesetzes abgeschlossen hat.
 
-###### Art. 128a[^252] Pflichten des Vertreters (Art. 124 Abs. 2 KAG)
+###### Art. 128a[^253] Pflichten des Vertreters (Art. 124 Abs. 2 KAG)
 
 <sup>1</sup> Der Vertreter einer ausländischen kollektiven Kapitalanlage verfügt für die Erfüllung der Pflichten gemäss Artikel 124 KAG über eine angemessene Organisation.
 
-<sup>2</sup> Die FINMA regelt die Einzelheiten betreffend die Organisation und die Pflichten des Vertreters ausländischer kollektiver Kapitalanlagen.[^253]
+<sup>2</sup> Die FINMA regelt die Einzelheiten betreffend die Organisation und die Pflichten des Vertreters ausländischer kollektiver Kapitalanlagen.[^254]
 
-###### Art. 129[^254] Vereinfachtes und beschleunigtes Verfahren (Art. 120 Abs. 3 KAG)
+###### Art. 129[^255] Vereinfachtes und beschleunigtes Verfahren (Art. 120 Abs. 3 KAG)
 
 Die FINMA kann im Einzelfall für ausländische kollektive Anlagen ein vereinfachtes und beschleunigtes Genehmigungsverfahren vorsehen, sofern solche Anlagen bereits von einer ausländischen Aufsichtsbehörde genehmigt wurden und das Gegenrecht gewährleistet ist.
 
-###### Art. 129a[^255] Ausnahmen (Art. 120 Abs. 4 KAG)
+###### Art. 129a[^256] Ausnahmen (Art. 120 Abs. 4 KAG)
 
-Ausländische kollektive Kapitalanlagen, die qualifizierten Anlegerinnen und Anlegern nach Artikel 5 Absatz 1 des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^256] (FIDLEG) im Rahmen eines auf Dauer angelegten Anlageberatungsverhältnisses im Sinne von Artikel 3 Buchstabe c Ziffer 4 FIDLEG angeboten werden, müssen die Voraussetzungen von Artikel 120 Absatz 2 Buchstabe d KAG nicht erfüllen.
+Ausländische kollektive Kapitalanlagen, die qualifizierten Anlegerinnen und Anlegern nach Artikel 5 Absatz 1 des Finanzdienstleistungsgesetzes vom 15. Juni 2018[^257] (FIDLEG) im Rahmen eines auf Dauer angelegten Anlageberatungsverhältnisses im Sinne von Artikel 3 Buchstabe c Ziffer 4 FIDLEG angeboten werden, müssen die Voraussetzungen von Artikel 120 Absatz 2 Buchstabe d KAG nicht erfüllen.
 
-###### Art. 129b[^257] Mitarbeiterbeteiligungspläne (Art. 120 Abs. 5 KAG)
+###### Art. 129b[^258] Mitarbeiterbeteiligungspläne (Art. 120 Abs. 5 KAG)
 
-Als Mitarbeiterbeteiligungspläne gelten Arbeitnehmerbeteiligungspläne gemäss Artikel 5 FINIV[^258].
+Als Mitarbeiterbeteiligungspläne gelten Arbeitnehmerbeteiligungspläne gemäss Artikel 5 FINIV[^259].
 
 ###### Art. 130 Dahinfallen der Genehmigung (Art. 15 und 120 KAG)
 
@@ -2230,7 +2230,7 @@ Die Genehmigung für ausländische kollektive Kapitalanlagen nach den Artikeln 1
 
 ## 2. Kapitel: Vertreter ausländischer kollektiver Kapitalanlagen
 
-###### Art. 131[^259] Mindestkapital und Sicherheitsleistung (Art. 14 Abs. 1 Bst. d KAG)
+###### Art. 131[^260] Mindestkapital und Sicherheitsleistung (Art. 14 Abs. 1 Bst. d KAG)
 
 <sup>1</sup> Der Vertreter ausländischer kollektiver Kapitalanlagen muss über ein Mindestkapital von 100 000 Franken verfügen. Dieses muss voll einbezahlt sein und ist dauernd einzuhalten.
 
@@ -2240,7 +2240,7 @@ Die Genehmigung für ausländische kollektive Kapitalanlagen nach den Artikeln 1
 
 <sup>4</sup> Im Übrigen gilt Artikel 20 sinngemäss.
 
-###### Art. 131a[^260] Pflichten des Vertreters beim Angebot von Anteilen an qualifizierte Anlegerinnen und Anleger (Art. 120 Abs. 4 KAG)
+###### Art. 131a[^261] Pflichten des Vertreters beim Angebot von Anteilen an qualifizierte Anlegerinnen und Anleger (Art. 120 Abs. 4 KAG)
 
 Der Vertreter stellt sicher, dass die Anlegerinnen und Anleger die massgebenden Dokumente der ausländischen kollektiven Kapitalanlage bei ihm beziehen können.
 
@@ -2248,9 +2248,9 @@ Der Vertreter stellt sicher, dass die Anlegerinnen und Anleger die massgebenden 
 
 Der Vertreter schliesst eine seiner Geschäftstätigkeit angemessene Berufshaftpflichtversicherung ab von mindestens 1 Million Franken, abzüglich des Mindestkapitals beziehungsweise der effektiven Sicherheitsleistung gemäss Artikel 131.
 
-###### Art. 133 Publikations- und Meldevorschriften (Art. 75–77, 83 Abs. 4 und 124 Abs. 2 KAG)[^261]
+###### Art. 133 Publikations- und Meldevorschriften (Art. 75–77, 83 Abs. 4 und 124 Abs. 2 KAG)[^262]
 
-<sup>1</sup> Der Vertreter einer ausländischen kollektiven Kapitalanlage veröffentlicht die Dokumente nach den Artikeln 13*a* und 15 Absatz 3 sowie den Jahres- und Halbjahresbericht in einer Amtssprache oder auf Englisch. Die FINMA kann die Publikation in einer anderen Sprache zulassen, sofern sich die Publikation nur an einen bestimmten Anlegerkreis richtet.[^262]
+<sup>1</sup> Der Vertreter einer ausländischen kollektiven Kapitalanlage veröffentlicht die Dokumente nach den Artikeln 13*a* und 15 Absatz 3 sowie den Jahres- und Halbjahresbericht in einer Amtssprache oder auf Englisch. Die FINMA kann die Publikation in einer anderen Sprache zulassen, sofern sich die Publikation nur an einen bestimmten Anlegerkreis richtet.[^263]
 
 <sup>2</sup>
 
@@ -2259,31 +2259,31 @@ In den Publikationen und in der Werbung sind anzugeben:
 - a. das Herkunftsland der kollektiven Kapitalanlage;
 - b. der Vertreter;
 - c. die Zahlstelle;
-- d.[^263] der Ort, wo die Dokumente nach den Artikeln 13*a* und 15 Absatz 3 sowie der Jahres- und Halbjahresbericht bezogen werden können.
+- d.[^264] der Ort, wo die Dokumente nach den Artikeln 13*a* und 15 Absatz 3 sowie der Jahres- und Halbjahresbericht bezogen werden können.
 
-<sup>2bis</sup> Wird anstelle des Basisinformationsblatts ein gleichwertiges ausländisches Dokument nach Anhang 10 der Finanzdienstleistungsverordnung vom 6. November 2019[^264] verwendet, so können die Informationen nach Absatz 2 in einem Anhang zum Basisinformationsblatt enthalten sein.[^265]
+<sup>2bis</sup> Wird anstelle des Basisinformationsblatts ein gleichwertiges ausländisches Dokument nach Anhang 10 der Finanzdienstleistungsverordnung vom 6. November 2019[^265] verwendet, so können die Informationen nach Absatz 2 in einem Anhang zum Basisinformationsblatt enthalten sein.[^266]
 
-<sup>3</sup> Der Vertreter einer ausländischen kollektiven Kapitalanlage reicht der FINMA die Jahres- und Halbjahresberichte unverzüglich ein, meldet ihr Änderungen der Dokumente gemäss Artikel 13*a* unverzüglich und veröffentlicht diese in den Publikationsorganen. Die Artikel 39 Absatz 1 und 41 Absatz 1 zweiter Satz gelten sinngemäss.[^266]
+<sup>3</sup> Der Vertreter einer ausländischen kollektiven Kapitalanlage reicht der FINMA die Jahres- und Halbjahresberichte unverzüglich ein, meldet ihr Änderungen der Dokumente gemäss Artikel 13*a* unverzüglich und veröffentlicht diese in den Publikationsorganen. Die Artikel 39 Absatz 1 und 41 Absatz 1 zweiter Satz gelten sinngemäss.[^267]
 
 <sup>4</sup> Er veröffentlicht die Nettoinventarwerte von Anteilen in regelmässigen Abständen.
 
-<sup>5</sup> Die Publikations- und Meldevorschriften gelten nicht für ausländische kollektive Kapitalanlagen, die ausschliesslich qualifizierten Anlegerinnen und Anlegern angeboten werden.[^267]
+<sup>5</sup> Die Publikations- und Meldevorschriften gelten nicht für ausländische kollektive Kapitalanlagen, die ausschliesslich qualifizierten Anlegerinnen und Anlegern angeboten werden.[^268]
 
-# 5. Titel: Prüfung und Aufsicht[^268]
+# 5. Titel: Prüfung und Aufsicht[^269]
 
-## 1. Kapitel: Prüfung[^269]
+## 1. Kapitel: Prüfung[^270]
 
-###### Art. 134[^270] Prüfung der Depotbank (Art. 126 Abs. 1 und 6 KAG)
+###### Art. 134[^271] Prüfung der Depotbank (Art. 126 Abs. 1 und 6 KAG)
 
 <sup>1</sup> Die Prüfgesellschaft der Depotbank prüft, ob die Depotbank die aufsichtsrechtlichen und die vertraglichen Bestimmungen einhält.
 
 <sup>2</sup> Stellt die Prüfgesellschaft der Depotbank eine Verletzung von aufsichtsrechtlichen oder vertraglichen Bestimmungen oder sonstige Missstände fest, so benachrichtigt sie die FINMA sowie die Prüfgesellschaft der Fondsleitung oder der Investmentgesellschaft mit variablem Kapital (SICAV).
 
-###### Art. 135[^271] Prüfbericht (Art. 126 Abs. 1 und 6 KAG)
+###### Art. 135[^272] Prüfbericht (Art. 126 Abs. 1 und 6 KAG)
 
 <sup>1</sup> Die Prüfgesellschaft der Depotbank legt in einem separaten Prüfbericht dar, ob die Depotbank die aufsichtsrechtlichen und die vertraglichen Bestimmungen einhält.
 
-<sup>2</sup> Sie hat allfällige Beanstandungen zudem im Prüfbericht nach Artikel 27 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007<sup>[^272]</sup> der Depotbank aufzunehmen.
+<sup>2</sup> Sie hat allfällige Beanstandungen zudem im Prüfbericht nach Artikel 27 Absatz 1 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007<sup>[^273]</sup> der Depotbank aufzunehmen.
 
 <sup>3</sup>
 
@@ -2297,17 +2297,17 @@ Sie stellt den Prüfbericht nach Absatz 1 folgenden Adressatinnen zu:
 
 <sup>5</sup> Sie kann bei der Prüfgesellschaft der Depotbank zusätzliche Angaben anfordern, die sie zur Wahrnehmung ihrer Aufgaben benötigt.
 
-###### Art. 136[^273]
+###### Art. 136[^274]
 
-###### Art. 137[^274] Rechnungsprüfung (Art. 126 Abs. 5 und 6 KAG)
+###### Art. 137[^275] Rechnungsprüfung (Art. 126 Abs. 5 und 6 KAG)
 
 <sup>1</sup> Bei der Rechnungsprüfung kollektiver Kapitalanlagen werden die Angaben nach den Artikeln 89 Absatz 1 Buchstaben a–h und 90 KAG geprüft.
 
 <sup>2</sup> Die FINMA kann bei der Rechnungsprüfung der in Artikel 126 Absatz 1 KAG genannten Personen, der verwalteten Anlagefonds sowie jeder zu den Immobilienfonds oder zu den Immobilieninvestmentgesellschaften gehörenden Immobiliengesellschaft die Einzelheiten betreffend Form, Inhalt, Periodizität, Fristen und Adressaten der Berichterstattung sowie betreffend Durchführung der Prüfung regeln.
 
-###### Art. 138–140[^275]
+###### Art. 138–140[^276]
 
-## 2. Kapitel: Aufsicht[^276]
+## 2. Kapitel: Aufsicht[^277]
 
 ###### Art. 141 Fortführung der kollektiven Kapitalanlage (Art. 96 KAG)
 
@@ -2326,33 +2326,33 @@ Die FINMA kann insbesondere für die folgenden Dokumente regeln, in welcher Form
 - a. Bewilligungs- und Genehmigungsgesuche nach den Artikeln 13 und 15 KAG sowie dazugehörige Dokumente;
 - b. Prospekte und Basisinformationsblätter;
 - c. Meldungen von Änderungen nach Artikel 16 KAG sowie dazugehörige Dokumente;
-- d. Jahres- und Halbjahresberichte.[^277]
+- d. Jahres- und Halbjahresberichte.[^278]
 
 <sup>2</sup> Sie kann einen Dritten als Zustellungsempfänger bezeichnen.
 
 # 6. Titel: Schluss- und Übergangsbestimmungen
 
-###### Art. 143[^278]
+###### Art. 143[^279]
 
-###### Art. 144[^279] Übergangsbestimmung zur Änderung vom 6. November 2019 (Art. 95 Abs. 4 Bst. b FIDLEG)
+###### Art. 144[^280] Übergangsbestimmung zur Änderung vom 6. November 2019 (Art. 95 Abs. 4 Bst. b FIDLEG)
 
-<sup>1</sup> Für kollektive Kapitalanlagen, die vor dem Inkrafttreten der Änderung vom 6. November 2019 Privatkundinnen und Privatkunden angeboten wurden, können vereinfachte Prospekte sowie wesentliche Informationen für die Anlegerinnen und Anleger bis zum 31. Dezember 2022 weiterhin nach den Vorgaben der Anhänge 2 in der Fassung vom 1. März 2013[^280] und 3 in der Fassung vom 15. Juli 2011[^281] verwendet werden.[^282]
+<sup>1</sup> Für kollektive Kapitalanlagen, die vor dem Inkrafttreten der Änderung vom 6. November 2019 Privatkundinnen und Privatkunden angeboten wurden, können vereinfachte Prospekte sowie wesentliche Informationen für die Anlegerinnen und Anleger bis zum 31. Dezember 2022 weiterhin nach den Vorgaben der Anhänge 2 in der Fassung vom 1. März 2013[^281] und 3 in der Fassung vom 15. Juli 2011[^282] verwendet werden.[^283]
 
 <sup>2</sup> Werden wesentliche Informationen für die Anlegerinnen und Anleger nach Anhang 3 in der Fassung vom 15. Juli 2011 verwendet, so sind sie einschliesslich der angemessen überarbeiteten Darstellung der bisherigen Wertentwicklung der kollektiven Kapitalanlage bis zum 31. Dezember von der Fondsleitung und der SICAV innert der ersten 35 Werktage des folgenden Jahres zu veröffentlichen.
 
-<sup>3</sup> Fondsleitungen und SICAV müssen der FINMA die angepassten Fondsverträge und Anlagereglemente innert zwei Jahren ab Inkrafttreten der Änderung vom 6. November 2019 zur Genehmigung einreichen. In besonderen Fällen kann die FINMA diese Frist erstrecken.[^283]
+<sup>3</sup> Fondsleitungen und SICAV müssen der FINMA die angepassten Fondsverträge und Anlagereglemente innert zwei Jahren ab Inkrafttreten der Änderung vom 6. November 2019 zur Genehmigung einreichen. In besonderen Fällen kann die FINMA diese Frist erstrecken.[^284]
 
 <sup>4</sup> Ausnahmen, welche die FINMA von Fall zu Fall Fondsleitungen von Anlagefonds für institutionelle Anleger mit professioneller Tresorerie nach Artikel 2 Absatz 2 der Verordnung über die Anlagefonds (Art. 10 Abs. 5 KAG) gewährt hat, gelten unverändert weiter.
 
-<sup>5</sup> Für strukturierte Produkte, die vor dem Inkrafttreten der Änderung vom 6. November 2019 Privatkundinnen und Privatkunden angeboten wurden, können vereinfachte Prospekte bis zum 31. Dezember 2022 weiterhin nach den Vorgaben von Artikel 4 in der Fassung vom 1. März 2013[^284] verwendet werden.[^285]
+<sup>5</sup> Für strukturierte Produkte, die vor dem Inkrafttreten der Änderung vom 6. November 2019 Privatkundinnen und Privatkunden angeboten wurden, können vereinfachte Prospekte bis zum 31. Dezember 2022 weiterhin nach den Vorgaben von Artikel 4 in der Fassung vom 1. März 2013[^285] verwendet werden.[^286]
 
 <sup>6</sup> Die Pflicht zur Information der Anlegerinnen und Anleger nach Artikel 6*a* ist beim ersten Kundenkontakt, auf jeden Fall aber innert zwei Jahren nach Inkrafttreten dieser Verordnung zu erfüllen.
 
-###### Art. 144a und 144b[^286]
+###### Art. 144a und 144b[^287]
 
-###### Art. 144c[^287]
+###### Art. 144c[^288]
 
-###### Art. 144d[^288] Übergangsbestimmung zur Änderung vom 31. Januar 2024
+###### Art. 144d[^289] Übergangsbestimmung zur Änderung vom 31. Januar 2024
 
 <sup>1</sup> Die Fondsdokumente bestehender kollektiver Kapitalanlagen sind innert zwei Jahren ab Inkrafttreten der Änderung vom 31. Januar 2024 an die Anforderungen der Artikel 76 Absatz 4 und 106 Absätze 4 und 5 anzupassen. Die Frist gilt mit Einreichung der angepassten Dokumente an die zuständige Behörde als erfüllt.
 
@@ -2531,130 +2531,131 @@ Anhang 3
 [^159]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
 [^160]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
 [^161]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
-[^162]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Fassung gemäss Anhang 4 Ziff. 1 der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
-[^163]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^164]: Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^165]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^166]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
-[^167]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^162]: Die Berichtigung vom 25. Nov. 2025 betrifft nur den französischen Text (AS 2025 756).
+[^163]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Fassung gemäss Anhang 4 Ziff. 1 der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
+[^164]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^165]: Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^166]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^167]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
 [^168]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
 [^169]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^170]: SR 210
-[^171]: Infolge des BRB vom 7. Juni 2013 der die Anstalt Post in die spezialgesetzliche Schweizerische Post AG umgewandelt und die PostFinance in eine privatrechtliche Aktiengesellschaft ausgegliedert hat, ist der Hinweis auf die Postguthaben seit dem 26. Juni 2013 gegenstandslos.
-[^172]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^173]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^174]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^170]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^171]: SR 210
+[^172]: Infolge des BRB vom 7. Juni 2013 der die Anstalt Post in die spezialgesetzliche Schweizerische Post AG umgewandelt und die PostFinance in eine privatrechtliche Aktiengesellschaft ausgegliedert hat, ist der Hinweis auf die Postguthaben seit dem 26. Juni 2013 gegenstandslos.
+[^173]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^174]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
 [^175]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^176]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^176]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
 [^177]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
 [^178]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^179]: Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^180]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^181]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^179]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^180]: Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^181]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
 [^182]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^183]: Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^184]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^185]: Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 1. März 2008 (AS 2008 571).
+[^183]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^184]: Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^185]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
 [^186]: Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 1. März 2008 (AS 2008 571).
-[^187]: SR 950.1
-[^188]: Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
-[^189]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^190]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^191]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
-[^192]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^193]: Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^194]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
-[^195]: SR 954.1
-[^196]: Aufgehoben durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4459).
-[^197]: Eingefügt durch Ziff. I der V vom 29. Juni 2011 (AS 2011 3177). Aufgehoben durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4459).
-[^198]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Aufgehoben durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4459).
-[^199]: Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
-[^200]: SR 952.0
-[^201]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^202]: SR 220
-[^203]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^204]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
-[^205]: Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
-[^206]: Eingefügt durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
+[^187]: Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 1. März 2008 (AS 2008 571).
+[^188]: SR 950.1
+[^189]: Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
+[^190]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^191]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^192]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
+[^193]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^194]: Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^195]: Fassung gemäss Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
+[^196]: SR 954.1
+[^197]: Aufgehoben durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4459).
+[^198]: Eingefügt durch Ziff. I der V vom 29. Juni 2011 (AS 2011 3177). Aufgehoben durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4459).
+[^199]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Aufgehoben durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4459).
+[^200]: Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
+[^201]: SR 952.0
+[^202]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^203]: SR 220
+[^204]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^205]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
+[^206]: Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
 [^207]: Eingefügt durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
-[^208]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
-[^209]: Aufgehoben durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
-[^210]: Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
-[^211]: Aufgehoben durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4459).
+[^208]: Eingefügt durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
+[^209]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
+[^210]: Aufgehoben durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
+[^211]: Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
 [^212]: Aufgehoben durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4459).
-[^213]: Eingefügt durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
-[^214]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^215]: SR 954.1
-[^216]: Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^217]: Aufgehoben durch Ziff. I der V vom 13. Febr. 2013, mit Wirkung seit 1. März 2013 (AS 2013 607).
-[^218]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^219]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Aufgehoben durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4459).
-[^220]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^213]: Aufgehoben durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4459).
+[^214]: Eingefügt durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
+[^215]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^216]: SR 954.1
+[^217]: Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^218]: Aufgehoben durch Ziff. I der V vom 13. Febr. 2013, mit Wirkung seit 1. März 2013 (AS 2013 607).
+[^219]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^220]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Aufgehoben durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4459).
 [^221]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^222]: Eingefügt durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
+[^222]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
 [^223]: Eingefügt durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
-[^224]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^225]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
-[^226]: SR 954.1
-[^227]: Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^228]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^224]: Eingefügt durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
+[^225]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^226]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
+[^227]: SR 954.1
+[^228]: Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
 [^229]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^230]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
-[^231]: SR 951.312
-[^232]: Die Verhaltensregeln und Richtlinien können bei der «Asset Management Association Switzerland» kostenlos abgerufen werden unter www.am-switzerland.ch > Regulierung > Selbstregulierung.
-[^233]: SR 951.312
-[^234]: AS 2014 4237
-[^235]: SR 951.312
-[^236]: AS 2014 4237
-[^237]: SR 210
-[^238]: SR 951.312
-[^239]: AS 2014 4237; 2020 5327
-[^240]: SR 220
-[^241]: SR 951.312
-[^242]: AS 2014 4237
-[^243]: SR 956.161
-[^244]: SR 951.312
-[^245]: AS 2014 4237; 2020 5327
-[^246]: SR 220
+[^230]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^231]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
+[^232]: SR 951.312
+[^233]: Die Verhaltensregeln und Richtlinien können bei der «Asset Management Association Switzerland» kostenlos abgerufen werden unter www.am-switzerland.ch > Regulierung > Selbstregulierung.
+[^234]: SR 951.312
+[^235]: AS 2014 4237
+[^236]: SR 951.312
+[^237]: AS 2014 4237
+[^238]: SR 210
+[^239]: SR 951.312
+[^240]: AS 2014 4237; 2020 5327
+[^241]: SR 220
+[^242]: SR 951.312
+[^243]: AS 2014 4237
+[^244]: SR 956.161
+[^245]: SR 951.312
+[^246]: AS 2014 4237; 2020 5327
 [^247]: SR 220
-[^248]: Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 1. März 2008 (AS 2008 571).
-[^249]: Eingefügt durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^250]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
-[^251]: Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^252]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^253]: Eingefügt durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^254]: Fassung gemäss Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5363).
-[^255]: Eingefügt durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^256]: SR 950.1
-[^257]: Eingefügt durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^258]: SR 954.11
-[^259]: Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^260]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^261]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^262]: Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
-[^263]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^264]: SR 950.11
-[^265]: Eingefügt durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
-[^266]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
-[^267]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
-[^268]: Fassung gemäss Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^269]: Eingefügt durch Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^270]: Fassung gemäss Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^248]: SR 220
+[^249]: Fassung gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 1. März 2008 (AS 2008 571).
+[^250]: Eingefügt durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^251]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
+[^252]: Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^253]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^254]: Eingefügt durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^255]: Fassung gemäss Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 5363).
+[^256]: Eingefügt durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^257]: SR 950.1
+[^258]: Eingefügt durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^259]: SR 954.11
+[^260]: Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^261]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Fassung gemäss Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^262]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^263]: Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
+[^264]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^265]: SR 950.11
+[^266]: Eingefügt durch Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
+[^267]: Fassung gemäss Ziff. I der V vom 13. Febr. 2013, in Kraft seit 1. März 2013 (AS 2013 607).
+[^268]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
+[^269]: Fassung gemäss Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^270]: Eingefügt durch Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
 [^271]: Fassung gemäss Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^272]: SR 956.1
-[^273]: Aufgehoben durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
-[^274]: Fassung gemäss Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^275]: Aufgehoben durch Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^276]: Eingefügt durch Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
-[^277]: Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
-[^278]: Aufgehoben durch Ziff. I der V vom 29. Juni 2011, mit Wirkung seit 15. Juli 2011 (AS 2011 3177).
-[^279]: Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
-[^280]: AS 2013 607
-[^281]: AS 2011 3177
-[^282]: Fassung gemäss Ziff. II der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 835).
+[^272]: Fassung gemäss Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^273]: SR 956.1
+[^274]: Aufgehoben durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
+[^275]: Fassung gemäss Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^276]: Aufgehoben durch Anhang Ziff. 6 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^277]: Eingefügt durch Anhang Ziff. 3 der Finanzmarktprüfverordnung vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4295).
+[^278]: Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
+[^279]: Aufgehoben durch Ziff. I der V vom 29. Juni 2011, mit Wirkung seit 15. Juli 2011 (AS 2011 3177).
+[^280]: Fassung gemäss Anhang 11 Ziff. 1 der Finanzdienstleistungsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4459).
+[^281]: AS 2013 607
+[^282]: AS 2011 3177
 [^283]: Fassung gemäss Ziff. II der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 835).
-[^284]: AS 2013 607
-[^285]: Fassung gemäss Ziff. II der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 835).
-[^286]: Eingefügt durch Ziff. I der V vom 29. Juni 2011 (AS 2011 3177). Aufgehoben durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
-[^287]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Aufgehoben durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
-[^288]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
+[^284]: Fassung gemäss Ziff. II der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 835).
+[^285]: AS 2013 607
+[^286]: Fassung gemäss Ziff. II der V vom 3. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 835).
+[^287]: Eingefügt durch Ziff. I der V vom 29. Juni 2011 (AS 2011 3177). Aufgehoben durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
+[^288]: Eingefügt durch Ziff. I der V vom 13. Febr. 2013 (AS 2013 607). Aufgehoben durch Anhang 1 Ziff. II 9 der Finanzinstitutsverordnung vom 6. Nov. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 4633).
+[^289]: Eingefügt durch Ziff. I der V vom 31. Jan. 2024, in Kraft seit 1. März 2024 (AS 2024 73).
