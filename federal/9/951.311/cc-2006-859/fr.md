@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Ordonnance du 22 novembre 2006 sur les placements collectifs de capitaux (Ordonnance sur les placements collectifs, OPCC)"
 short: "OPCC"
 lang: "fr"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-2006-859-20240301-fr-xml-5.xml"
+version: "2025-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20251125/fr/xml/fedlex-data-admin-ch-eli-cc-2006-859-20251125-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les placements collectifs de capitaux
 
 (Ordonnance sur les placements collectifs, OPCC)
 
-du 22 novembre 2006 (État le 1<sup>er</sup> mars 2024)
+du 22 novembre 2006 (État le 25 novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -983,7 +983,7 @@ Les fonds en valeurs mobilières ne peuvent être grevés:
 
 <sup>3</sup> Le prêt de valeurs mobilières et les opérations de mise ou de prise en pension en tant que Reverse Repo ne sont pas considérés comme un octroi de crédits au sens de l’al. 1, let. a.
 
-<sup>4</sup> Les opérations de mise ou de prise en pension en tant que Repo sont considérées comme un octroi de crédits au sens de l’al. 2, à moins que les avoirs obtenus dans le cadre d’une opération d’arbitrage ne soient utilisés pour la reprise de valeurs mobilières de même genre et de même qualité en rapport avec une opération de mise ou de prise en pension (Reverse Repo).
+<sup>4</sup> Les opérations de mise en pension en tant que Repo sont considérées comme un recours à un crédit au sens de l’al. 2, à moins que les avoirs obtenus dans le cadre d’une opération d’arbitrage ne soient utilisés pour la reprise de valeurs mobilières de même genre et de même qualité en rapport avec une opération de mise ou de prise en pension (Reverse Repo).[^166]
 
 ###### Art. 78 Répartition des risques liés aux valeurs mobilières et aux instruments du marché monétaire (art. 57 LPCC)
 
@@ -1003,7 +1003,7 @@ La direction et la SICAV peuvent investir au maximum 20 % de la fortune du fonds
 
 <sup>3</sup> Les instruments financiers dérivés et les créances envers les contreparties résultant d’opérations OTC doivent être inclus dans les prescriptions de répartition des risques figurant aux art. 73 et 78 à 84. Ne sont pas concernés les instruments financiers dérivés basés sur des indices qui remplissent les conditions visées à l’art. 82, al. 1, let. b.
 
-<sup>4</sup> Si elles sont garanties par des sûretés sous la forme d’actifs liquides, les créances résultant d’opérations OTC ne sont pas prises en considération dans le calcul du risque de contrepartie. La FINMA précise les exigences que doivent remplir les sûretés. Ce faisant, elle tient compte des normes internationales.[^166]
+<sup>4</sup> Si elles sont garanties par des sûretés sous la forme d’actifs liquides, les créances résultant d’opérations OTC ne sont pas prises en considération dans le calcul du risque de contrepartie. La FINMA précise les exigences que doivent remplir les sûretés. Ce faisant, elle tient compte des normes internationales.[^167]
 
 ###### Art. 81 Restrictions globales (art. 57 LPCC)
 
@@ -1082,11 +1082,11 @@ La direction et la SICAV peuvent acquérir pour la fortune du fonds:
 
 ###### Art. 86 Placements autorisés (art. 59, al. 1, et 62, LPCC)
 
-<sup>1</sup> Les placements des fonds immobiliers ou des SICAV immobilières doivent être expressément désignés dans le règlement.[^167]
+<sup>1</sup> Les placements des fonds immobiliers ou des SICAV immobilières doivent être expressément désignés dans le règlement.[^168]
 
 <sup>2</sup>
 
-Par immeubles au sens de l’art. 59, al. 1, let. a, LPCC, on entend les immeubles ci‑après enregistrés conformément à l’al. 2<sup>bis</sup> au registre foncier selon l’annonce de la direction de fonds, de la SICAV ou de la direction de fonds mandatée par la SICAV:[^168]
+Par immeubles au sens de l’art. 59, al. 1, let. a, LPCC, on entend les immeubles ci‑après enregistrés conformément à l’al. 2<sup>bis</sup> au registre foncier selon l’annonce de la direction de fonds, de la SICAV ou de la direction de fonds mandatée par la SICAV:[^169]
 
 - a. les maisons d’habitation;
 - b. les immeubles à usage commercial exclusif ou prépondérant; la partie de l’immeuble servant à des fins commerciales est réputée prépondérante lorsque son rendement correspond au moins à 60 % de celui de l’immeuble (immeubles à caractère commercial);
@@ -1095,7 +1095,7 @@ Par immeubles au sens de l’art. 59, al. 1, let. a, LPCC, on entend les immeubl
 - e. les terrains à bâtir (y compris les bâtiments à démolir) et les immeubles en construction;
 - f. les immeubles en droit de superficie.
 
-<sup>2bis</sup> Les immeubles sont enregistrés au registre foncier au nom de la direction ou de la SICAV, avec une mention indiquant qu’ils font partie du fonds immobilier. Si le fonds immobilier ou la SICAV, au nom duquel ou de laquelle l’immeuble a été enregistré, comporte des compartiments, une mention doit indiquer le compartiment auquel appartient l’immeuble.[^169]
+<sup>2bis</sup> Les immeubles sont enregistrés au registre foncier au nom de la direction ou de la SICAV, avec une mention indiquant qu’ils font partie du fonds immobilier. Si le fonds immobilier ou la SICAV, au nom duquel ou de laquelle l’immeuble a été enregistré, comporte des compartiments, une mention doit indiquer le compartiment auquel appartient l’immeuble.[^170]
 
 <sup>3</sup>
 
@@ -1106,9 +1106,9 @@ Sont autorisés comme autres placements:
 - c. les parts d’autres fonds immobiliers (y compris les *Real Estate Investment Trusts*) ainsi que de sociétés ou de certificats d’investissement immobilier négociables en bourse ou sur un autre marché réglementé ouvert au public, conformément à l’art. 59, al. 1, let. c, LPCC;
 - d. les valeurs immobilières étrangères, conformément à l’art. 59, al. 1, let. d, LPCC.
 
-<sup>3bis</sup> L’al. 2<sup>bis</sup> s’applique par analogie aux cédules hypothécaires et autres droits de gage immobiliers contractuels.[^170]
+<sup>3bis</sup> L’al. 2<sup>bis</sup> s’applique par analogie aux cédules hypothécaires et autres droits de gage immobiliers contractuels.[^171]
 
-<sup>4</sup> Les terrains non bâtis appartenant à un fonds immobilier doivent être équipés et immédiatement constructibles, et faire l’objet d’un permis de construire exécutoire. Les travaux de construction doivent pouvoir débuter avant l’expiration de la durée de validité du permis de construire.[^171]
+<sup>4</sup> Les terrains non bâtis appartenant à un fonds immobilier doivent être équipés et immédiatement constructibles, et faire l’objet d’un permis de construire exécutoire. Les travaux de construction doivent pouvoir débuter avant l’expiration de la durée de validité du permis de construire.[^172]
 
 ###### Art. 87 Répartition des risques et restrictions (art. 62 LPCC)
 
@@ -1121,11 +1121,11 @@ Sont autorisés comme autres placements:
 Les restrictions suivantes, exprimées en pour-cent de la fortune du fonds, s’appliquent aux placements énoncés ci-après:
 
 - a. terrains à bâtir, y compris les bâtiments à démolir, et immeubles en construction: jusqu’à concurrence de 30 %;
-- b.[^172] immeubles en droit de superficie: jusqu’à concurrence de 30 %;
+- b.[^173] immeubles en droit de superficie: jusqu’à concurrence de 30 %;
 - c. cédules hypothécaires et autres droits de gage immobilier contractuels: jusqu’à concurrence de 10 %;
 - d. parts d’autres fonds immobiliers et de sociétés d’investissement immobilier visées à l’art. 86, al. 3, let. c: jusqu’à concurrence de 25 %.
 
-<sup>4</sup> Les placements visés à l’al. 3, let. a et b, ne peuvent excéder ensemble 40 % de la fortune du fonds.[^173]
+<sup>4</sup> Les placements visés à l’al. 3, let. a et b, ne peuvent excéder ensemble 40 % de la fortune du fonds.[^174]
 
 <sup>5</sup> La FINMA peut accorder des dérogations dans des cas dûment fondés.
 
@@ -1133,7 +1133,7 @@ Les restrictions suivantes, exprimées en pour-cent de la fortune du fonds, s’
 
 <sup>1</sup> La direction et la SICAV exercent une influence prépondérante lorsqu’elles disposent de la majorité des parts de copropriété et des voix.
 
-<sup>2</sup> Elles doivent se réserver, dans un règlement d’utilisation et d’administration au sens de l’art. 647, al. 1, du code civil (CC)[^174], l’application de tous les droits, mesures et actes prévus aux art. 647*a* à 651 CC.
+<sup>2</sup> Elles doivent se réserver, dans un règlement d’utilisation et d’administration au sens de l’art. 647, al. 1, du code civil (CC)[^175], l’application de tous les droits, mesures et actes prévus aux art. 647*a* à 651 CC.
 
 <sup>3</sup> Le droit de préemption prévu à l’art. 682 CC ne peut être supprimé par contrat.
 
@@ -1145,17 +1145,17 @@ Les restrictions suivantes, exprimées en pour-cent de la fortune du fonds, s’
 
 <sup>2</sup> Sont réputés valeurs mobilières à court terme servant un intérêt fixe les droits de créance jusqu’à douze mois d’échéance ou d’échéance résiduelle.
 
-<sup>3</sup> On entend par avoirs disponibles à court terme l’encaisse, les avoirs postaux[^175] ou bancaires à vue et à terme jusqu’à douze mois d’échéance, ainsi que les limites de crédit fermes accordées par une banque jusqu’à concurrence de 10 % de la fortune nette du fonds. Les limites de crédit ne doivent pas dépasser la limite maximale des gages admis selon l’art. 96, al. 1.
+<sup>3</sup> On entend par avoirs disponibles à court terme l’encaisse, les avoirs postaux[^176] ou bancaires à vue et à terme jusqu’à douze mois d’échéance, ainsi que les limites de crédit fermes accordées par une banque jusqu’à concurrence de 10 % de la fortune nette du fonds. Les limites de crédit ne doivent pas dépasser la limite maximale des gages admis selon l’art. 96, al. 1.
 
 ###### Art. 90 Garantie de projets de construction (art. 65 LPCC)
 
 Des valeurs mobilières servant un intérêt fixe jusqu’à 24 mois d’échéance ou d’échéance résiduelle peuvent être détenues pour garantir le financement de projets de construction.
 
-###### Art. 91[^176] Instruments financiers dérivés (art. 61 LPCC)
+###### Art. 91[^177] Instruments financiers dérivés (art. 61 LPCC)
 
 Les instruments financiers dérivés sont autorisés pour assurer la couverture des risques, de taux d’intérêt, de change, de crédit et de marché. Les dispositions valables pour les fonds en valeurs mobilières (art. 72) sont applicables par analogie.
 
-###### Art. 91a[^177] Personnes proches (art. 63, al. 2 et 3, LPCC)
+###### Art. 91a[^178] Personnes proches (art. 63, al. 2 et 3, LPCC)
 
 <sup>1</sup>
 
@@ -1174,7 +1174,7 @@ Sont considérés comme des personnes proches, en particulier:
 
 ###### Art. 92 Estimation des immeubles lors de leur acquisition ou de leur vente (art. 64 LPCC)
 
-<sup>1</sup> Les immeubles que la direction ou la SICAV souhaite acquérir doivent être estimés au préalable.[^178]
+<sup>1</sup> Les immeubles que la direction ou la SICAV souhaite acquérir doivent être estimés au préalable.[^179]
 
 <sup>2</sup> Pour faire son estimation, l’expert chargé des estimations visite les immeubles.
 
@@ -1183,11 +1183,11 @@ Sont considérés comme des personnes proches, en particulier:
 Lors d’une vente, on peut renoncer à une nouvelle estimation si:
 
 - a. l’estimation existante date de moins de 3 mois, et
-- b. les conditions n’ont pas changé considérablement.[^179]
+- b. les conditions n’ont pas changé considérablement.[^180]
 
 <sup>4</sup> La direction et la SICAV sont tenues d’exposer à la société d’audit les motifs des ventes effectuées au-dessous de la valeur d’estimation et des acquisitions conclues au-dessus de cette dernière.
 
-###### Art. 93 Estimation des immeubles appartenant au placement collectif (art. 64 LPCC)[^180]
+###### Art. 93 Estimation des immeubles appartenant au placement collectif (art. 64 LPCC)[^181]
 
 <sup>1</sup> Les experts estiment la valeur vénale des immeubles appartenant au fonds immobilier à la clôture de chaque exercice annuel.
 
@@ -1197,30 +1197,30 @@ Lors d’une vente, on peut renoncer à une nouvelle estimation si:
 
 <sup>4</sup> Si elles comptabilisent dans leurs livres une autre valeur que celle résultant de l’estimation, la direction et la SICAV en exposent les motifs à la société d’audit.
 
-###### Art. 94 Contrôle et évaluation des projets de construction (art. 64 et 65 LPCC)[^181]
+###### Art. 94 Contrôle et évaluation des projets de construction (art. 64 et 65 LPCC)[^182]
 
 <sup>1</sup> La direction et la SICAV font vérifier par au moins un expert chargé des estimations si les coûts prévus des projets de construction sont appropriés et conformes au marché.
 
 <sup>2</sup> Une fois la construction achevée, elles font estimer la valeur vénale de l’immeuble par au moins un expert.
 
-###### Art. 95 Obligation de publier (art. 67 LPCC)[^182]
+###### Art. 95 Obligation de publier (art. 67 LPCC)[^183]
 
-<sup>1</sup> La direction de fonds et la SICAV publient dans les organes de publication la valeur vénale de la fortune du fonds et la valeur d’inventaire des parts du fonds qui en résulte en même temps qu’elles les communiquent à la banque ou à la maison de titres assurant un traitement en bourse ou hors bourse des parts de leurs fonds immobiliers.[^183]
+<sup>1</sup> La direction de fonds et la SICAV publient dans les organes de publication la valeur vénale de la fortune du fonds et la valeur d’inventaire des parts du fonds qui en résulte en même temps qu’elles les communiquent à la banque ou à la maison de titres assurant un traitement en bourse ou hors bourse des parts de leurs fonds immobiliers.[^184]
 
 <sup>2</sup> Pour les fonds immobiliers négociés en bourse ou sur un autre marché réglementé ouvert au public, les dispositions boursières pertinentes s’appliquent également.
 
 ###### Art. 96 Compétences spéciales (art. 65 LPCC)
 
-<sup>1</sup> En cas de constitution de gages sur des immeubles et de mise en garantie des droits de gage conformément à l’art. 65, al. 2, LPCC, l’ensemble des immeubles ne peuvent être grevés en moyenne que jusqu’à concurrence du tiers de leur valeur vénale.[^184]
+<sup>1</sup> En cas de constitution de gages sur des immeubles et de mise en garantie des droits de gage conformément à l’art. 65, al. 2, LPCC, l’ensemble des immeubles ne peuvent être grevés en moyenne que jusqu’à concurrence du tiers de leur valeur vénale.[^185]
 
 <sup>1bis</sup>
 
 Afin de préserver la liquidité, le taux auquel l’ensemble des immeubles peuvent être grevés peut être relevé temporairement et à titre exceptionnel à la moitié de la valeur vénale:
 
 - a. si le règlement le prévoit, et
-- b. si les intérêts des investisseurs demeurent préservés.[^185]
+- b. si les intérêts des investisseurs demeurent préservés.[^186]
 
-<sup>1ter</sup> La société d’audit prend position concernant les conditions selon l’al. 1<sup>bis</sup> à l’occasion de la vérification du fonds immobilier.[^186]
+<sup>1ter</sup> La société d’audit prend position concernant les conditions selon l’al. 1<sup>bis</sup> à l’occasion de la vérification du fonds immobilier.[^187]
 
 <sup>2</sup> Si elles font construire ou rénovent des bâtiments, la direction et la SICAV peuvent, pendant la période de préparation, de construction ou de rénovation, créditer le compte de résultats du fonds immobilier d’un intérêt intercalaire au taux du marché pour les terrains constructibles et les bâtiments en construction; le coût ne doit cependant pas dépasser la valeur vénale estimée.
 
@@ -1240,9 +1240,9 @@ La direction et la SICAV déterminent au moins:
 
 ###### Art. 98 Rachat anticipé de parts de fonds immobiliers (art. 66 LPCC)
 
-Lorsque des parts sont dénoncées en cours d’exercice, la direction de fonds et la SICAV peuvent les rembourser de manière anticipée après la clôture de l’exercice, à condition que:[^187]
+Lorsque des parts sont dénoncées en cours d’exercice, la direction de fonds et la SICAV peuvent les rembourser de manière anticipée après la clôture de l’exercice, à condition que:[^188]
 
-- a.[^188] l’investisseur l’ait demandé en la forme écrite ou sous toute autre forme permettant d’en établir la preuve par un texte, lors de la dénonciation;
+- a.[^189] l’investisseur l’ait demandé en la forme écrite ou sous toute autre forme permettant d’en établir la preuve par un texte, lors de la dénonciation;
 - b. tous les investisseurs ayant demandé un remboursement anticipé puissent être satisfaits.
 
 ### Section 4 Autres fonds en placements traditionnels et alternatifs
@@ -1274,7 +1274,7 @@ Sont notamment autorisés en tant que placements des autres fonds:
 Les autres fonds en placements traditionnels peuvent:
 
 - a. recourir à des crédits jusqu’à concurrence de 25 % de la fortune nette du fonds;
-- b.[^189] mettre en gage ou en garantie jusqu’à 60 % de la fortune nette du fonds;
+- b.[^190] mettre en gage ou en garantie jusqu’à 60 % de la fortune nette du fonds;
 - c. contracter des engagements dont l’ensemble représente 225 % au plus de la fortune nette du fonds;
 - d. procéder à des ventes à découvert.
 
@@ -1283,7 +1283,7 @@ Les autres fonds en placements traditionnels peuvent:
 Les autres fonds en placements alternatifs peuvent:
 
 - a. recourir à des crédits jusqu’à concurrence de 50 % de la fortune nette du fonds;
-- b.[^190] mettre en gage ou en garantie jusqu’à 100 % de la fortune nette du fonds;
+- b.[^191] mettre en gage ou en garantie jusqu’à 100 % de la fortune nette du fonds;
 - c. contracter des engagements dont l’ensemble représente 600 % au plus de la fortune nette du fonds;
 - d. procéder à des ventes à découvert.
 
@@ -1302,13 +1302,13 @@ Dans certains cas, la FINMA peut autoriser des dérogations aux dispositions sur
 
 <sup>1</sup> La mention de risques particuliers (clause de mise en garde) est soumise à l’approbation de la FINMA.
 
-<sup>2</sup> La clause de mise en garde est publiée sur la première page du règlement, du prospectus et de la feuille d’information de base visée aux art. 58 à 63 et 66 LSFin[^191], sous la forme approuvée par la FINMA.[^192]
+<sup>2</sup> La clause de mise en garde est publiée sur la première page du règlement, du prospectus et de la feuille d’information de base visée aux art. 58 à 63 et 66 LSFin[^192], sous la forme approuvée par la FINMA.[^193]
 
 ## Chapitre 4 Dispositions communes
 
 ### Section 1 Banque dépositaire
 
-###### Art. 102a[^193] Organisation (art. 72 LPCC)
+###### Art. 102a[^194] Organisation (art. 72 LPCC)
 
 <sup>1</sup> La banque dépositaire doit avoir une organisation adaptée à l’exécution de ses tâches et employer du personnel adéquat et dûment qualifié pour son activité.
 
@@ -1328,9 +1328,9 @@ La banque dépositaire assume les tâches suivantes:
 - b. elle garantit que la contrevaleur lui est transmise dans les délais usuels en cas d’opérations se rapportant à la fortune du placement collectif;
 - c. elle informe la direction ou le placement collectif si la contrevaleur n’est pas remboursée dans les délais usuels et exige de la contrepartie le remplacement de la valeur patrimoniale pour autant que cela soit possible;
 - d. elle gère les registres et les comptes requis afin de pouvoir distinguer à tout moment les biens en garde des différents placements collectifs;
-- e. elle vérifie la propriété de la direction de fonds ou du placement collectif et gère les registres correspondants lorsque les biens ne peuvent être gardés.[^194]
+- e. elle vérifie la propriété de la direction de fonds ou du placement collectif et gère les registres correspondants lorsque les biens ne peuvent être gardés.[^195]
 
-<sup>2</sup> Dans le cadre des fonds immobiliers et des L-QIF détenant des placements immobiliers, elle conserve les cédules hypothécaires non gagées et les actions de sociétés immobilières. Elle peut ouvrir des comptes auprès de tiers pour la gestion courante de valeurs immobilières.[^195]
+<sup>2</sup> Dans le cadre des fonds immobiliers et des L-QIF détenant des placements immobiliers, elle conserve les cédules hypothécaires non gagées et les actions de sociétés immobilières. Elle peut ouvrir des comptes auprès de tiers pour la gestion courante de valeurs immobilières.[^196]
 
 <sup>3</sup> La même banque dépositaire est responsable de toutes les tâches relevant d’un placement collectif à compartiments.
 
@@ -1340,18 +1340,18 @@ La banque dépositaire assume les tâches suivantes:
 
 <sup>2</sup> La décision relative au changement de banque dépositaire est publiée immédiatement dans les organes de publication de la SICAV.
 
-###### Art. 105a[^196] Tâches en cas de délégation de la garde (art. 73, al. 2 et 2<sup>bis</sup>, LPCC)
+###### Art. 105a[^197] Tâches en cas de délégation de la garde (art. 73, al. 2 et 2<sup>bis</sup>, LPCC)
 
-Si elle confie la garde de la fortune du fonds à un tiers ou à un dépositaire central de titres en Suisse ou à l’étranger, la banque dépositaire veille à ce que celui-ci:[^197]
+Si elle confie la garde de la fortune du fonds à un tiers ou à un dépositaire central de titres en Suisse ou à l’étranger, la banque dépositaire veille à ce que celui-ci:[^198]
 
 - a. dispose d’une organisation adéquate, des garanties financières et des qualifications techniques requises pour le type et la complexité des biens qui lui sont confiés;
 - b. soit soumis à une vérification externe régulière qui garantit que les instruments financiers se trouvent en sa possession;
 - c. garde les biens reçus de la banque dépositaire de manière à ce que la banque dépositaire puisse les identifier à tout moment et sans équivoque comme appartenant à la fortune du fonds, au moyen de vérifications régulières de la concordance entre le portefeuille et les comptes;
 - d. respecte les prescriptions applicables à la banque dépositaire concernant l’exécution des tâches qui lui sont déléguées et la prévention des conflits d’intérêt.
 
-###### Art. 106[^198] Exchange Traded Funds (ETF) (art. 15 et 78, al. 3, LPCC)
+###### Art. 106[^199] Exchange Traded Funds (ETF) (art. 15 et 78, al. 3, LPCC)
 
-<sup>1</sup> Les *Exchange Traded Funds* (ETF) sont des parts ou des classes de parts d’un placement collectif ouvert qui sont cotées en permanence à une bourse suisse et pour lesquels au moins un teneur de marché au sens de l’art. 41, let. c, LEFin[^199] garantit que leur valeur, lorsqu’elles sont négociées, ne s’écarte pas considérablement de la valeur nette d’inventaire indicative.
+<sup>1</sup> Les *Exchange Traded Funds* (ETF) sont des parts ou des classes de parts d’un placement collectif ouvert qui sont cotées en permanence à une bourse suisse et pour lesquels au moins un teneur de marché au sens de l’art. 41, let. c, LEFin[^200] garantit que leur valeur, lorsqu’elles sont négociées, ne s’écarte pas considérablement de la valeur nette d’inventaire indicative.
 
 <sup>2</sup> Un placement collectif ne peut être qualifié d’«*Exchange Traded Fund*» ou d’«ETF» qu’à condition que toutes ses parts ou classes de parts soient conçues comme des ETF.
 
@@ -1384,25 +1384,25 @@ Lorsqu’un placement collectif contient à la fois des classes de parts de type
 
 ### Section 2 …
 
-###### Art. 107[^200]
+###### Art. 107[^201]
 
-###### Art. 107a[^201]
+###### Art. 107a[^202]
 
-###### Art. 107b à 107e[^202]
+###### Art. 107b à 107e[^203]
 
-### Section 3 Statut des investisseurs[^203]
+### Section 3 Statut des investisseurs[^204]
 
 ###### Art. 108 Paiement; titrisation des parts (art. 78, al. 1 et 2, LPCC)
 
-<sup>1</sup> Comme service de paiement, il y a lieu de prévoir une banque au sens de la loi du 8 novembre 1934 sur les banques[^204].[^205]
+<sup>1</sup> Comme service de paiement, il y a lieu de prévoir une banque au sens de la loi du 8 novembre 1934 sur les banques[^205].[^206]
 
-<sup>2</sup> Si le règlement prévoit la remise de certificats et si l’investisseur le demande, la banque dépositaire incorpore les droits de l’investisseur dans des papiers-valeurs (art. 965 CO[^206]) sans valeur nominale, qui sont libellés au nom d’une personne déterminée et créés comme des titres à ordre (art. 967 et 1145 CO).[^207]
+<sup>2</sup> Si le règlement prévoit la remise de certificats et si l’investisseur le demande, la banque dépositaire incorpore les droits de l’investisseur dans des papiers-valeurs (art. 965 CO[^207]) sans valeur nominale, qui sont libellés au nom d’une personne déterminée et créés comme des titres à ordre (art. 967 et 1145 CO).[^208]
 
 <sup>3</sup> Les certificats ne peuvent être émis qu’après paiement du prix d’émission.
 
 <sup>4</sup> L’émission de fractions de parts n’est autorisée que dans les fonds de placement.
 
-###### Art. 108a[^208] Gestion de la liquidité (art. 78a LPCC)
+###### Art. 108a[^209] Gestion de la liquidité (art. 78a LPCC)
 
 <sup>1</sup> La direction de fonds ou la SICAV doit garantir, au moyen d’un processus, la gestion appropriée de la liquidité de chaque placement collectif qu’elle gère.
 
@@ -1434,13 +1434,13 @@ La FINMA peut, sur demande motivée et compte tenu des placements concernés et 
 - b. les placements hypothécaires;
 - c. les placements en *private equity*.
 
-<sup>3</sup> Toute restriction du droit de demander le rachat en tout temps doit être expressément mentionnée dans le règlement, le prospectus et la feuille d’information de base.[^209]
+<sup>3</sup> Toute restriction du droit de demander le rachat en tout temps doit être expressément mentionnée dans le règlement, le prospectus et la feuille d’information de base.[^210]
 
 <sup>4</sup> Le droit de demander le rachat en tout temps ne peut être restreint que pour une durée maximale de cinq ans.
 
-<sup>5</sup> La direction et la SICAV peuvent prévoir dans le règlement que les demandes de rachat soient réduites proportionnellement dès qu’un pourcentage ou seuil donné est atteint à un moment donné (*gating*), pour autant que des circonstances extraordinaires le justifient et que cela soit dans l’intérêt des investisseurs restants. La part restante des demandes de rachat doit alors être considérée comme reçue le jour d’évaluation suivant. Les modalités doivent être arrêtées dans le règlement. La FINMA approuve l’insertion d’un *gating* dans le règlement.[^210]
+<sup>5</sup> La direction et la SICAV peuvent prévoir dans le règlement que les demandes de rachat soient réduites proportionnellement dès qu’un pourcentage ou seuil donné est atteint à un moment donné (*gating*), pour autant que des circonstances extraordinaires le justifient et que cela soit dans l’intérêt des investisseurs restants. La part restante des demandes de rachat doit alors être considérée comme reçue le jour d’évaluation suivant. Les modalités doivent être arrêtées dans le règlement. La FINMA approuve l’insertion d’un *gating* dans le règlement.[^211]
 
-<sup>6</sup> La décision de report ou de *gating* ainsi que sa levée doivent être immédiatement communiquées à la société d’audit et à la FINMA. Elles doivent également être annoncées aux investisseurs de manière appropriée.[^211]
+<sup>6</sup> La décision de report ou de *gating* ainsi que sa levée doivent être immédiatement communiquées à la société d’audit et à la FINMA. Elles doivent également être annoncées aux investisseurs de manière appropriée.[^212]
 
 ###### Art. 110 Suspension du rachat des parts (art. 81 LPCC)
 
@@ -1455,7 +1455,7 @@ Le règlement peut prévoir que le rachat des parts est provisoirement et except
 
 <sup>2</sup> La décision de suspension doit être immédiatement communiquée à la société d’audit et à la FINMA. Elle doit également être annoncée aux investisseurs de manière appropriée.
 
-###### Art. 110a[^212] Ségrégation de certains placements (art. 15 et 78, al. 3, LPCC)
+###### Art. 110a[^213] Ségrégation de certains placements (art. 15 et 78, al. 3, LPCC)
 
 <sup>1</sup> Sur demande motivée de la direction ou de la SICAV, dans des cas exceptionnels, la FINMA peut autoriser la ségrégation de certains placements non liquides d’un placement collectif (*side pockets*) pour autant que cela soit dans l’intérêt de tous les investisseurs et que le contrat de fonds de placement ou le règlement de placement le prévoie.
 
@@ -1488,7 +1488,7 @@ La direction et la SICAV indiquent en outre dans le règlement que:
 
 <sup>5</sup> L’art. 115 s’applique par analogie au regroupement de compartiments.
 
-###### Art. 113[^213]
+###### Art. 113[^214]
 
 ### Section 5 Restructuration et dissolution
 
@@ -1500,7 +1500,7 @@ La direction peut regrouper des fonds de placement ou des compartiments:
 
 - a. si les contrats de fonds de placement le prévoient;
 - b. si les fonds de placement sont gérés par la même direction;
-- c.[^214]
+- c.[^215]
   si les contrats de fonds de placement concordent quant aux exigences suivantes:
   - 1. la politique de placement, les techniques de placement, la répartition des risques et les risques liés à la politique de placement,
   - 2. l’utilisation du bénéfice net et des gains en capitaux réalisés par l’aliénation d’avoirs et de droits,
@@ -1509,7 +1509,7 @@ La direction peut regrouper des fonds de placement ou des compartiments:
 - d. si l’évaluation des fortunes des fonds de placement, le calcul du rapport d’échange et la reprise des valeurs patrimoniales et des engagements sont effectués le même jour;
 - e. si aucuns frais n’en résultent, ni pour les fonds de placement ou les compartiments, ni pour les investisseurs.
 
-<sup>2</sup> …[^215]
+<sup>2</sup> …[^216]
 
 <sup>3</sup> La FINMA peut subordonner le regroupement de fonds de placement et le transfert de patrimoine d’une SICAV, en particulier lorsqu’il s’agit de fonds immobiliers, au respect de conditions supplémentaires.
 
@@ -1528,9 +1528,9 @@ La procédure de regroupement est réglée par le contrat de fonds de placement.
 
 <sup>4</sup> La direction informe la FINMA de l’achèvement du regroupement.
 
-<sup>5</sup> …[^216]
+<sup>5</sup> …[^217]
 
-###### Art. 115a[^217] Transfert de patrimoine, conversion et scission
+###### Art. 115a[^218] Transfert de patrimoine, conversion et scission
 
 Les art. 114 et 115 s’appliquent par analogie au transfert de patrimoine d’une SICAV ainsi qu’à la scission ou à la conversion d’un placement collectif ouvert.
 
@@ -1555,9 +1555,9 @@ Le placement collectif est dissous et peut être liquidé sans délai lorsque:
 
 ## Chapitre 1 Société en commandite de placements collectifs
 
-###### Art. 117[^218] But (art. 98, al. 1, LPCC)
+###### Art. 117[^219] But (art. 98, al. 1, LPCC)
 
-<sup>1</sup> La SCmPC gère uniquement sa propre fortune. Il lui est en particulier interdit de fournir à des tiers des prestations au sens des art. 26 et 34 LEFin[^219] ou d’exercer des activités entrepreneuriales dans un but commercial.[^220]
+<sup>1</sup> La SCmPC gère uniquement sa propre fortune. Il lui est en particulier interdit de fournir à des tiers des prestations au sens des art. 26 et 34 LEFin[^220] ou d’exercer des activités entrepreneuriales dans un but commercial.[^221]
 
 <sup>2</sup> Elle investit dans le capital-risque d’entreprises et de projets et peut définir leur orientation stratégique. Elle peut également investir dans des placements selon l’art. 121.
 
@@ -1570,13 +1570,13 @@ Dans ce but, elle peut:
 
 ###### Art. 118 Associés indéfiniment responsables (art. 98, al. 2, LPCC)
 
-<sup>1</sup> …[^221]
+<sup>1</sup> …[^222]
 
 <sup>2</sup> Si la société a un associé indéfiniment responsable, celui-ci doit disposer d’un capital-actions libéré d’au moins 100 000 francs. Si elle a plusieurs associés indéfiniment responsables, ceux-ci doivent disposer ensemble d’un capital-actions libéré d’au moins 100 000 francs.
 
 <sup>3</sup> Les obligations d’autorisation et d’annonce visées à l’art. 14, al. 1, et à l’art. 15, al. 1, s’appliquent par analogie aux associés indéfiniment responsables.
 
-###### Art. 119 Contrat de société (art. 9, al. 3 et 102, LPCC)[^222]
+###### Art. 119 Contrat de société (art. 9, al. 3 et 102, LPCC)[^223]
 
 <sup>1</sup> Les associés indéfiniment responsables peuvent déléguer les décisions en matière de placement ainsi que d’autres activités pour autant que ce soit dans l’intérêt d’une gestion appropriée.
 
@@ -1590,9 +1590,9 @@ Les personnes à la tête des associés indéfiniment responsables peuvent parti
 - b. si la participation repose sur leur fortune privée, et
 - c. si la participation est souscrite au moment du lancement.
 
-<sup>3bis</sup> …[^223]
+<sup>3bis</sup> …[^224]
 
-<sup>4</sup> Les modalités sont réglées dans le contrat de société, qui doit être rédigé dans une langue officielle. La FINMA peut autoriser une autre langue dans certains cas.[^224]
+<sup>4</sup> Les modalités sont réglées dans le contrat de société, qui doit être rédigé dans une langue officielle. La FINMA peut autoriser une autre langue dans certains cas.[^225]
 
 ###### Art. 120 Capital-risque (art. 103, al. 1, LPCC)
 
@@ -1612,10 +1612,10 @@ Le financement peut être assuré notamment par:
 
 Sont en particulier autorisés:
 
-- a.[^225] des projets immobiliers, de construction et d’infrastructure;
+- a.[^226] des projets immobiliers, de construction et d’infrastructure;
 - b. des placements alternatifs;
-- c.[^226] d’autres placements, notamment dans des biens immobiliers ou des infrastructures;
-- d.[^227] des formes mixtes de tous les placements possibles selon les art. 120 et 121.
+- c.[^227] d’autres placements, notamment dans des biens immobiliers ou des infrastructures;
+- d.[^228] des formes mixtes de tous les placements possibles selon les art. 120 et 121.
 
 <sup>2</sup> Les modalités sont réglées dans le contrat de société.
 
@@ -1625,24 +1625,24 @@ Sont uniquement autorisés les projets immobiliers, de construction et d’infra
 
 - a. aux associés indéfiniment responsables;
 - b. aux personnes responsables de l’administration et de la gestion, ou
-- c. aux investisseurs.[^228]
+- c. aux investisseurs.[^229]
 
 <sup>4</sup>
 
 Les associés indéfiniment responsables, les personnes responsables de l’administration et de la gestion et les personnes physiques ou morales qui leur sont proches, ainsi que les investisseurs d’une SCmPC peuvent acquérir de celle-ci des valeurs immobilières et des valeurs d’infrastructure ou lui céder de telles valeurs:
 
 - a. si un expert indépendant chargé de l’estimation confirme que le prix d’achat ou de vente des valeurs immobilières et des valeurs d’infrastructure ainsi que les coûts de transaction sont conformes à ceux du marché, et
-- b. si l’assemblée des associés a approuvé la transaction.[^229]
+- b. si l’assemblée des associés a approuvé la transaction.[^230]
 
 ## Chapitre 2 Société d’investissement à capital fixe
 
 ###### Art. 122 But (art. 110 LPCC)
 
-<sup>1</sup> La société d’investissement à capital fixe gère uniquement sa propre fortune. Elle a pour but de réaliser principalement des revenus ou des gains en capitaux et ne poursuit aucune activité entrepreneuriale. Il lui est en particulier interdit de fournir à des tiers des prestations au sens des art. 26 et 34 LEFin[^230].[^231]
+<sup>1</sup> La société d’investissement à capital fixe gère uniquement sa propre fortune. Elle a pour but de réaliser principalement des revenus ou des gains en capitaux et ne poursuit aucune activité entrepreneuriale. Il lui est en particulier interdit de fournir à des tiers des prestations au sens des art. 26 et 34 LEFin[^231].[^232]
 
 <sup>2</sup> Elle est autorisée à déléguer les décisions de placement ainsi que des tâches, pour autant que ce soit dans l’intérêt d’une gestion appropriée.
 
-###### Art. 122a[^232] Apport minimal (art 110, al. 2, LPCC)
+###### Art. 122a[^233] Apport minimal (art 110, al. 2, LPCC)
 
 <sup>1</sup> Au moment de la constitution des actions d’un montant de 500 000 francs au moins doivent être libérées en espèces.
 
@@ -1650,7 +1650,7 @@ Les associés indéfiniment responsables, les personnes responsables de l’admi
 
 <sup>3</sup> Si l’apport minimal n’est pas respecté, la SICAF en informe immédiatement la FINMA.
 
-###### Art. 122b[^233] Propres actions des organes (art. 110, al. 2, LPCC)
+###### Art. 122b[^234] Propres actions des organes (art. 110, al. 2, LPCC)
 
 Les organes doivent détenir en permanence, comme suit, des propres actions en pour-cent de la fortune totale de la SICAF, mais au plus 20 millions de francs:
 
@@ -1678,7 +1678,7 @@ L’art. 111 est applicable par analogie.
 
 La SICAF publie les modifications principales des statuts et du règlement de placement arrêtées par l’assemblée générale et approuvées par la FINMA dans les organes de publication, en indiquant les adresses auprès desquelles la teneur des modifications peut être obtenue gratuitement.
 
-# Titre 3a[^234] Limited Qualified Investor Fund
+# Titre 3a[^235] Limited Qualified Investor Fund
 
 ## Chapitre 1 Dispositions générales
 
@@ -1692,11 +1692,11 @@ La SICAF publie les modifications principales des statuts et du règlement de pl
 
 <sup>1</sup> Le L-QIF est régi par la présente ordonnance, pour autant que cette dernière n’en dispose pas autrement.
 
-<sup>2</sup> Pour autant que la présente ordonnance le précise, il est régi par les prescriptions de l’ordonnance de la FINMA du 27 août 2014 sur les placements collectifs (OPC-FINMA)[^235].
+<sup>2</sup> Pour autant que la présente ordonnance le précise, il est régi par les prescriptions de l’ordonnance de la FINMA du 27 août 2014 sur les placements collectifs (OPC-FINMA)[^236].
 
 <sup>3</sup>
 
-Il est régi par analogie par les normes d’autorégulation suivantes, édictées par l’organisation professionnelle de la branche et reconnues comme standard minimal d’autorégulation par la FINMA[^236]:
+Il est régi par analogie par les normes d’autorégulation suivantes, édictées par l’organisation professionnelle de la branche et reconnues comme standard minimal d’autorégulation par la FINMA[^237]:
 
 - a. Règles de conduite, dans la version des 5 août et 23 septembre 2021;
 - b. Directive pour les fonds immobiliers, dans la version du 5 août 2021;
@@ -1909,7 +1909,7 @@ Un L-QIF revêtant la forme d’un fonds de placement contractuel ou d’une SIC
 
 <sup>3</sup> Le contrat de fonds de placement ou le règlement de placement doit en outre décrire les techniques de placement autorisées, telles que prêts de valeurs mobilières, opérations de prise ou de mise en pension, utilisation d’instruments dérivés, emprunts, cession à titre de garantie, ventes à découvert et octroi de crédits. Il doit préciser expressément le genre et le montant des ventes à découvert autorisées. Si les prêts de valeurs mobilières ou les opérations de prise ou de mise en pension sont autorisés, le contrat de fonds de placement ou le règlement de placement et le rapport annuel doivent contenir les indications énumérées à l’art. 76, al. 4 et 5.
 
-<sup>4</sup> Les art. 1 à 55 OPC-FINMA[^237], dans la version du 1<sup>er</sup> janvier 2015[^238], concernant le prêt de valeurs mobilières, les opérations de prise ou de mise en pension, les instruments financiers dérivés et la gestion des sûretés sont applicables par analogie, à l’exception des obligations d’informer la FINMA et d’obtenir l’approbation de cette dernière.
+<sup>4</sup> Les art. 1 à 55 OPC-FINMA[^238], dans la version du 1<sup>er</sup> janvier 2015[^239], concernant le prêt de valeurs mobilières, les opérations de prise ou de mise en pension, les instruments financiers dérivés et la gestion des sûretés sont applicables par analogie, à l’exception des obligations d’informer la FINMA et d’obtenir l’approbation de cette dernière.
 
 ###### Art. 126q Respect des prescriptions de placement
 
@@ -1943,7 +1943,7 @@ Les investisseurs d’un fonds L-QIF maître sont ses fonds L-QIF nourriciers. D
 - a. préalablement informés du fait qu’ils investissent dans un fonds maître, et
 - b. traités sur un pied d’égalité avec les L-QIF nourriciers.
 
-<sup>4</sup> Les art. 56 à 64 OPC-FINMA[^239], dans la version du 1<sup>er</sup> janvier 2015[^240], sur les structures maître-nourricier sont applicables par analogie, à l’exception des obligations d’informer la FINMA et d’obtenir l’approbation de cette dernière.
+<sup>4</sup> Les art. 56 à 64 OPC-FINMA[^240], dans la version du 1<sup>er</sup> janvier 2015[^241], sur les structures maître-nourricier sont applicables par analogie, à l’exception des obligations d’informer la FINMA et d’obtenir l’approbation de cette dernière.
 
 ### Section 2 Prescriptions supplémentaires pour les L-QIF revêtant la forme d’un fonds de placement contractuel ou d’une SICAV avec placements immobiliers
 
@@ -1964,7 +1964,7 @@ Les investisseurs d’un fonds L-QIF maître sont ses fonds L-QIF nourriciers. D
 Un L-QIF revêtant la forme d’un fonds de placement contractuel ou d’une SICAV peut détenir des immeubles en copropriété. S’il s’agit d’un immeuble en copropriété ordinaire, le contrat de fonds de placement ou le règlement de placement précise si:
 
 - a. le L-QIF peut détenir des participations minoritaires;
-- b. la direction ou la SICAV s’est réservé, dans un règlement d’utilisation et d’administration au sens de l’art. 647, al. 1, CC[^241], l’application des droits, mesures et actes prévus aux art. 647*a* à 651 CC, ou
+- b. la direction ou la SICAV s’est réservé, dans un règlement d’utilisation et d’administration au sens de l’art. 647, al. 1, CC[^242], l’application des droits, mesures et actes prévus aux art. 647*a* à 651 CC, ou
 - c. le droit de préemption prévu à l’art. 682 CC est supprimé par contrat.
 
 <sup>2</sup>
@@ -2068,7 +2068,7 @@ Les exigences auxquelles sont soumis les experts chargés de l’estimation, l�
 
 ###### Art. 126z<sup>quater</sup> Établissement des comptes, évaluation et reddition des comptes
 
-<sup>1</sup> L’établissement des comptes, l’évaluation et la reddition des comptes d’un L-QIF sont régis par analogie par les art. 79 à 105 et 108 OPC‑FINMA[^242], dans la version du 1<sup>er</sup> janvier 2021[^243], à l’exception de l’art. 83, al. 1, 2<sup>e</sup> phrase.
+<sup>1</sup> L’établissement des comptes, l’évaluation et la reddition des comptes d’un L-QIF sont régis par analogie par les art. 79 à 105 et 108 OPC‑FINMA[^243], dans la version du 1<sup>er</sup> janvier 2021[^244], à l’exception de l’art. 83, al. 1, 2<sup>e</sup> phrase.
 
 <sup>2</sup> Dans la mesure où l’évaluation n’est pas réglementée par l’OPC-FINMA ni par les normes reconnues d’autorégulation de l’organisation professionnelle de la branche, elle doit être effectuée conformément à des normes internationales reconnues. Les normes appliquées doivent être décrites de manière détaillée dans le contrat de fonds de placement, le règlement de placement ou le contrat de société.
 
@@ -2090,7 +2090,7 @@ Les audits d’un L-QIF doivent être subdivisés en une révision des comptes e
 
 <sup>1</sup> La révision des comptes d’un L-QIF porte sur les informations exigées en vertu des art. 89, al. 1, let. a à h, et 90 LPCC.
 
-<sup>2</sup> La révision des comptes des associés indéfiniment responsables d’un L-QIF revêtant la forme d’une SCmPC est régie par les art. 728 à 731*a* CO[^244].
+<sup>2</sup> La révision des comptes des associés indéfiniment responsables d’un L-QIF revêtant la forme d’une SCmPC est régie par les art. 728 à 731*a* CO[^245].
 
 <sup>3</sup> Les comptes sont révisés chaque année.
 
@@ -2115,13 +2115,13 @@ Lors de la première année d’audit suivant le lancement du L-QIF ou la modifi
   - 2. les statuts et le règlement de placement d’un L-QIF revêtant la forme d’une SICAV,
   - 3. le contrat de société d’un L-QIF revêtant la forme d’une SCmPC;
 - b. prescriptions concernant la modification des documents visés à l’al. a;
-- c. si l’approche par un modèle est appliquée au calcul des risques, les prescriptions concernant le calcul de ceux‑ci (art. 33 à 42 OPC‑FINMA[^245], dans la version du 1<sup>er</sup> janvier 2015[^246], applicables par analogie).
+- c. si l’approche par un modèle est appliquée au calcul des risques, les prescriptions concernant le calcul de ceux‑ci (art. 33 à 42 OPC‑FINMA[^246], dans la version du 1<sup>er</sup> janvier 2015[^247], applicables par analogie).
 
 <sup>4</sup> Lors de l’année d’audit où expire le délai prévu à l’art. 126*q*, al. 3, pour respecter les limites de placement, l’audit complémentaire comprend en outre la vérification de la tenue de ce délai.
 
-<sup>5</sup> Les art. 5 à 8 de l’ordonnance du 5 novembre 2014 sur les marchés financiers[^247] s’appliquent par analogie à l’exécution de l’audit complémentaire.
+<sup>5</sup> Les art. 5 à 8 de l’ordonnance du 5 novembre 2014 sur les marchés financiers[^248] s’appliquent par analogie à l’exécution de l’audit complémentaire.
 
-<sup>6</sup> Le contrôle du respect d’autres dispositions du droit des marchés financiers dans le cadre de l’audit prudentiel de l’établissement chargé de l’administration visé à l’art. 112, al. 1, OPC‑FINMA[^248], dans la version du 1<sup>er</sup> janvier 2021[^249], est réservé.
+<sup>6</sup> Le contrôle du respect d’autres dispositions du droit des marchés financiers dans le cadre de l’audit prudentiel de l’établissement chargé de l’administration visé à l’art. 112, al. 1, OPC‑FINMA[^249], dans la version du 1<sup>er</sup> janvier 2021[^250], est réservé.
 
 ### Section 2 Rapports d’audit
 
@@ -2143,7 +2143,7 @@ La société d’audit établit:
 
 ###### Art. 126z<sup>decies</sup> Rapports d’audit sur la révision des comptes
 
-Les dispositions du CO[^250] sur le contrôle ordinaire s’appliquent par analogie aux rapports sur la révision des comptes.
+Les dispositions du CO[^251] sur le contrôle ordinaire s’appliquent par analogie aux rapports sur la révision des comptes.
 
 ###### Art. 126z<sup>undecies</sup> Rapport succinct
 
@@ -2151,7 +2151,7 @@ Les dispositions du CO[^250] sur le contrôle ordinaire s’appliquent par analo
 
 <sup>2</sup> Il doit se prononcer sur le respect des dispositions légales, contractuelles, statutaires et réglementaires en matière de comptes annuels et sur la vérification des informations selon l’art. 89, al. 1, let. a à h, LPCC et, dans le cas de L‑QIF détenant des placements immobiliers, selon l’art. 90 LPCC.
 
-<sup>3</sup> Dans le cas de L-QIF revêtant la forme d’une SICAV, le rapport succinct peut couvrir aussi l’établissement du rapport de l’organe de révision visé à l’art. 728*b* CO[^251].
+<sup>3</sup> Dans le cas de L-QIF revêtant la forme d’une SICAV, le rapport succinct peut couvrir aussi l’établissement du rapport de l’organe de révision visé à l’art. 728*b* CO[^252].
 
 <sup>4</sup> Si la FINMA en reconnaît la validité, l’attestation standard de l’association professionnelle des organes de révision est également valable pour le L‑QIF.
 
@@ -2161,7 +2161,7 @@ Les dispositions du CO[^250] sur le contrôle ordinaire s’appliquent par analo
 
 <sup>2</sup> Le rapport d’audit doit être porté à la connaissance de l’organe responsable de la haute direction, de la surveillance et du contrôle de l’établissement chargé d’administrer le L‑QIF et à celle de l’organe responsable de la haute direction, de la surveillance et du contrôle du L‑QIF. Il doit être traité lors d’une séance de ces organes et son traitement doit être consigné dans un procès-verbal.
 
-###### Art. 126z <sup>tredecies</sup>Manquements essentiels
+###### Art. 126z<sup>tredecies</sup> Manquements essentiels
 
 <sup>1</sup> Si la société d’audit constate des manquements essentiels dans le cadre de son activité de contrôle, elle les signale sous forme d’irrégularités dans son rapport concernant l’audit prudentiel de l’établissement chargé d’administrer le L‑QIF.
 
@@ -2171,19 +2171,19 @@ Les dispositions du CO[^250] sur le contrôle ordinaire s’appliquent par analo
 
 ## Chapitre 1 Approbation
 
-###### Art. 127 Dénomination du placement collectif étranger (art. 120, al. 2, let. c et 122 LPCC)<sup>[^252]</sup>
+###### Art. 127 Dénomination du placement collectif étranger (art. 120, al. 2, let. c et 122 LPCC)<sup>[^253]</sup>
 
 Si la dénomination du placement collectif étranger est susceptible de prêter à confusion ou d’induire en erreur, la FINMA peut imposer l’ajout d’une mention distinctive.
 
-###### Art. 127a[^253] Publicité pour placements collectifs étrangers (art. 120, al. 1 et 4, LPCC)
+###### Art. 127a[^254] Publicité pour placements collectifs étrangers (art. 120, al. 1 et 4, LPCC)
 
 Toute publicité pour des placements collectifs étrangers entraîne le respect des obligations visées à l’art. 120, al. 1 et 4, LPCC.
 
-###### Art. 127b[^254] ETF étrangers (art. 78, al. 3, 119 et 120 LPCC)
+###### Art. 127b[^255] ETF étrangers (art. 78, al. 3, 119 et 120 LPCC)
 
 Les parts ou classes de parts d’un placement collectif ouvert étranger constituées en tant qu’ETF selon un droit étranger et qui sont proposées en Suisse à des investisseurs non qualifiés doivent être cotées en permanence à une bourse suisse.
 
-###### Art. 128[^255] Convention de représentation et de service de paiement (art. 120, al. 2, let. d, LPCC)
+###### Art. 128[^256] Convention de représentation et de service de paiement (art. 120, al. 2, let. d, LPCC)
 
 <sup>1</sup>
 
@@ -2204,23 +2204,23 @@ Concernant l’offre de placements collectifs étrangers en Suisse, la conventio
 
 <sup>4</sup> La FINMA publie une liste des pays avec lesquels elle a conclu une convention de coopération et d’échange de renseignements en vertu de l’art. 120, al. 2, let. e, LPCC.
 
-###### Art. 128a[^256] Obligations du représentant (art. 124, al. 2, LPCC)
+###### Art. 128a[^257] Obligations du représentant (art. 124, al. 2, LPCC)
 
 <sup>1</sup> Le représentant d’un placement collectif étranger dispose d’une organisation appropriée pour remplir ses obligations selon l’art. 124 LPCC.
 
-<sup>2</sup> La FINMA règle les modalités concernant l’organisation et les obligations du représentant du placement collectif étranger.[^257]
+<sup>2</sup> La FINMA règle les modalités concernant l’organisation et les obligations du représentant du placement collectif étranger.[^258]
 
-###### Art. 129[^258] Procédure simplifiée et accélérée (art. 120, al. 3, LPCC)
+###### Art. 129[^259] Procédure simplifiée et accélérée (art. 120, al. 3, LPCC)
 
 La FINMA peut prévoir, dans certains cas, une procédure d’approbation simplifiée et accélérée pour les placements collectifs étrangers, pour autant qu’ils aient été approuvés par une autorité de surveillance étrangère et que la réciprocité soit garantie.
 
-###### Art. 129a[^259] Exceptions (art. 120, al. 4, LPCC)
+###### Art. 129a[^260] Exceptions (art. 120, al. 4, LPCC)
 
-Les placements collectifs étrangers offerts à des investisseurs qualifiés au sens de l’art. 5, al. 1, de la loi fédérale du 15 juin 2018 sur les services financiers (LSFin)[^260] dans le cadre d’une relation de conseil en placement axée sur le long terme au sens de l’art. 3, let. c, ch. 4, LSFin ne doivent pas remplir les conditions fixées à l’art. 120, al. 2, let. d, LPCC.
+Les placements collectifs étrangers offerts à des investisseurs qualifiés au sens de l’art. 5, al. 1, de la loi fédérale du 15 juin 2018 sur les services financiers (LSFin)[^261] dans le cadre d’une relation de conseil en placement axée sur le long terme au sens de l’art. 3, let. c, ch. 4, LSFin ne doivent pas remplir les conditions fixées à l’art. 120, al. 2, let. d, LPCC.
 
-###### Art. 129b[^261] Plans de participation des collaborateurs (art. 120, al. 5, LPCC)
+###### Art. 129b[^262] Plans de participation des collaborateurs (art. 120, al. 5, LPCC)
 
-Par plans de participation des collaborateurs, on entend les plans de participation des collaborateurs au sens de l’art. 5 OEFin[^262].
+Par plans de participation des collaborateurs, on entend les plans de participation des collaborateurs au sens de l’art. 5 OEFin[^263].
 
 ###### Art. 130 Caducité de l’approbation (art. 15 et 120, LPCC)
 
@@ -2228,7 +2228,7 @@ L’approbation accordée à un placement collectif étranger en vertu des art. 
 
 ## Chapitre 2 Représentant de placements collectifs étrangers
 
-###### Art. 131[^263] Capital minimal et garantie (art. 14, al. 1, let. d, LPCC)
+###### Art. 131[^264] Capital minimal et garantie (art. 14, al. 1, let. d, LPCC)
 
 <sup>1</sup> Le représentant de placements collectifs étrangers doit disposer d’un capital minimal de 100 000 francs. Celui-ci doit être entièrement libéré et maintenu en permanence.
 
@@ -2238,7 +2238,7 @@ L’approbation accordée à un placement collectif étranger en vertu des art. 
 
 <sup>4</sup> Pour le reste, l’art. 20 s’applique par analogie.
 
-###### Art. 131a[^264] Obligations du représentant lors de l’offre de parts à des investisseurs qualifiés (art. 120, al. 4, LPCC)
+###### Art. 131a[^265] Obligations du représentant lors de l’offre de parts à des investisseurs qualifiés (art. 120, al. 4, LPCC)
 
 Le représentant s’assure que les investisseurs peuvent obtenir auprès de lui les documents afférents du placement collectif étranger.
 
@@ -2246,9 +2246,9 @@ Le représentant s’assure que les investisseurs peuvent obtenir auprès de lui
 
 Le représentant conclut une assurance responsabilité professionnelle adaptée à ses activités d’un montant d’au moins un million de francs, sous déduction du capital minimal ou de la garantie effective prévus à l’art. 131.
 
-###### Art. 133 Prescriptions de publication et d’annonce (art. 75 à 77, 83, al. 4, et 124, al. 2, LPCC)[^265]
+###### Art. 133 Prescriptions de publication et d’annonce (art. 75 à 77, 83, al. 4, et 124, al. 2, LPCC)[^266]
 
-<sup>1</sup> Le représentant d’un placement collectif étranger publie les documents visés aux art. 13*a* et 15, al. 3, ainsi que les rapports annuel ou semestriel dans une langue officielle ou en anglais. La FINMA peut autoriser leur publication dans une autre langue, si ces documents ne sont destinés qu’à un cercle particulier d’investisseurs.[^266]
+<sup>1</sup> Le représentant d’un placement collectif étranger publie les documents visés aux art. 13*a* et 15, al. 3, ainsi que les rapports annuel ou semestriel dans une langue officielle ou en anglais. La FINMA peut autoriser leur publication dans une autre langue, si ces documents ne sont destinés qu’à un cercle particulier d’investisseurs.[^267]
 
 <sup>2</sup>
 
@@ -2257,31 +2257,31 @@ Les publications et la publicité doivent contenir des indications sur:
 - a. le pays d’origine du placement collectif;
 - b. le représentant;
 - c. le service de paiement;
-- d.[^267] le lieu où les documents selon les art. 13*a* et 15, al. 3, ainsi que les rapports annuel et semestriel peuvent être obtenus gratuitement.
+- d.[^268] le lieu où les documents selon les art. 13*a* et 15, al. 3, ainsi que les rapports annuel et semestriel peuvent être obtenus gratuitement.
 
-<sup>2bis</sup> Si un document étranger équivalent conformément à l’annexe 10 de l’ordonnance du 6 novembre 2019 sur les services financiers[^268] est utilisé en lieu et place de la feuille d’information de base, les indications énumérées à l’al. 2 peuvent figurer dans une annexe à la feuille d’information de base.[^269]
+<sup>2bis</sup> Si un document étranger équivalent conformément à l’annexe 10 de l’ordonnance du 6 novembre 2019 sur les services financiers[^269] est utilisé en lieu et place de la feuille d’information de base, les indications énumérées à l’al. 2 peuvent figurer dans une annexe à la feuille d’information de base.[^270]
 
-<sup>3</sup> Le représentant d’un placement collectif étranger remet immédiatement les rapports annuel et semestriel à la FINMA, lui communique immédiatement les modifications des documents selon l’art. 13*a* et publie ces dernières dans les organes de publication. Les art. 39, al. 1, et 41, al. 1, 2<sup>e</sup> phrase, sont applicables par analogie.[^270]
+<sup>3</sup> Le représentant d’un placement collectif étranger remet immédiatement les rapports annuel et semestriel à la FINMA, lui communique immédiatement les modifications des documents selon l’art. 13*a* et publie ces dernières dans les organes de publication. Les art. 39, al. 1, et 41, al. 1, 2<sup>e</sup> phrase, sont applicables par analogie.[^271]
 
 <sup>4</sup> Il publie la valeur nette d’inventaire des parts à intervalles réguliers.
 
-<sup>5</sup> Les prescriptions de publication et d’annonce ne s’appliquent pas aux placements collectifs étrangers proposés exclusivement à des investisseurs qualifiés.[^271]
+<sup>5</sup> Les prescriptions de publication et d’annonce ne s’appliquent pas aux placements collectifs étrangers proposés exclusivement à des investisseurs qualifiés.[^272]
 
-# Titre 5 Audit et surveillance[^272]
+# Titre 5 Audit et surveillance[^273]
 
-## Chapitre 1 Audit[^273]
+## Chapitre 1 Audit[^274]
 
-###### Art. 134[^274] Audit de la banque dépositaire (art. 126, al. 1 et 6, LPCC)
+###### Art. 134[^275] Audit de la banque dépositaire (art. 126, al. 1 et 6, LPCC)
 
 <sup>1</sup> La société d’audit de la banque dépositaire contrôle si cette dernière respecte le droit de la surveillance et les dispositions contractuelles.
 
 <sup>2</sup> Si la société d’audit de la banque dépositaire constate une infraction au droit de la surveillance ou aux dispositions contractuelles ou d’autres irrégularités, elle en réfère à la FINMA ainsi qu’à la société d’audit de la direction de fonds ou de la société d’investissement à capital variable (SICAV).
 
-###### Art. 135[^275] Rapport d’audit (art. 126, al. 1 et 6, LPCC)
+###### Art. 135[^276] Rapport d’audit (art. 126, al. 1 et 6, LPCC)
 
 <sup>1</sup> La société d’audit de la banque dépositaire indique dans un rapport d’audit séparé si cette dernière respecte le droit de la surveillance et les dispositions contractuelles.
 
-<sup>2</sup> Elle est en plus tenue d’inclure ses critiques éventuelles dans le rapport d’audit, au sens de l’art. 27, al. 1, de la loi du 22 juin 2007 sur la surveillance des marchés financiers<sup>[^276]</sup>, de la banque dépositaire.
+<sup>2</sup> Elle est en plus tenue d’inclure ses critiques éventuelles dans le rapport d’audit, au sens de l’art. 27, al. 1, de la loi du 22 juin 2007 sur la surveillance des marchés financiers<sup>[^277]</sup>, de la banque dépositaire.
 
 <sup>3</sup>
 
@@ -2295,17 +2295,17 @@ Elle soumet le rapport d’audit établi en vertu de l’al. 1 aux destinataires
 
 <sup>5</sup> Elle peut demander à la société d’audit de la banque dépositaire les informations supplémentaires dont elle a besoin pour l’exécution de ses tâches.
 
-###### Art. 136[^277]
+###### Art. 136[^278]
 
-###### Art. 137[^278] Audit des comptes annuels (art. 126, al. 5 et 6, LPCC)
+###### Art. 137[^279] Audit des comptes annuels (art. 126, al. 5 et 6, LPCC)
 
 <sup>1</sup> L’audit des comptes annuels de placements collectifs porte sur les informations exigées par les art. 89, al. 1, let. a à h, et 90 LPCC.
 
 <sup>2</sup> S’agissant de l’audit des comptes annuels des personnes, des fonds de placement ainsi que de toute société immobilière appartenant aux fonds immobiliers ou aux sociétés d’investissement immobilier, mentionnés à l’art. 126, al. 1, LPCC, la FINMA peut régler les modalités concernant la forme, le contenu, la périodicité, les délais et les destinataires du rapport ainsi que l’exécution de l’audit.
 
-###### Art. 138 à 140[^279]
+###### Art. 138 à 140[^280]
 
-## Chapitre 2 Surveillance[^280]
+## Chapitre 2 Surveillance[^281]
 
 ###### Art. 141 Maintien du placement collectif (art. 96 LPCC)
 
@@ -2324,33 +2324,33 @@ La FINMA peut, notamment pour les documents suivants, déterminer sous quelle fo
 - a. les demandes d’autorisation et d’approbation au sens des art. 13 et 15 LPCC et les documents correspondants;
 - b. les prospectus et les feuilles d’information de base;
 - c. les annonces de modifications visées à l’art. 16 LPCC et les documents correspondants;
-- d. les rapports annuels et semestriels.[^281]
+- d. les rapports annuels et semestriels.[^282]
 
 <sup>2</sup> Elle peut désigner un tiers comme destinataire.
 
 # Titre 6 Dispositions finales et transitoires
 
-###### Art. 143[^282]
+###### Art. 143[^283]
 
-###### Art. 144[^283] Dispositions transitoires relatives à la modification du 6 novembre 2019 (art. 95, al. 4, let. b, LSFin)
+###### Art. 144[^284] Dispositions transitoires relatives à la modification du 6 novembre 2019 (art. 95, al. 4, let. b, LSFin)
 
-<sup>1</sup> Pour les placements collectifs proposés aux clients privés avant l’entrée en vigueur de la modification du 6 novembre 2019, les prospectus simplifiés et les informations clés pour l’investisseur visés aux art. 107 à 107*d* peuvent continuer à être utilisés conformément aux prescriptions des annexes 2, dans la version du 1<sup>er</sup> mars 2013[^284], et 3, dans la version du 15 juillet 2011[^285], jusqu’au 31 décembre 2022.[^286]
+<sup>1</sup> Pour les placements collectifs proposés aux clients privés avant l’entrée en vigueur de la modification du 6 novembre 2019, les prospectus simplifiés et les informations clés pour l’investisseur visés aux art. 107 à 107*d* peuvent continuer à être utilisés conformément aux prescriptions des annexes 2, dans la version du 1<sup>er</sup> mars 2013[^285], et 3, dans la version du 15 juillet 2011[^286], jusqu’au 31 décembre 2022.[^287]
 
 <sup>2</sup> Si les informations clés pour l’investisseur, incluant une présentation dûment révisée des performances précédentes du placement collectif jusqu’au 31 décembre, sont utilisées conformément à l’annexe 3, dans la version du 15 juillet 2011, la direction et la SICAV les publient au plus tard dans les 35 premiers jours ouvrables de l’année suivante.
 
-<sup>3</sup> Les directions de fonds et les SICAV doivent soumettre les modifications des contrats de fonds et des règlements de placement à l’approbation de la FINMA dans les deux ans à compter de l’entrée en vigueur de la modification du 6 novembre 2019. Dans certains cas, la FINMA peut prolonger ce délai.[^287]
+<sup>3</sup> Les directions de fonds et les SICAV doivent soumettre les modifications des contrats de fonds et des règlements de placement à l’approbation de la FINMA dans les deux ans à compter de l’entrée en vigueur de la modification du 6 novembre 2019. Dans certains cas, la FINMA peut prolonger ce délai.[^288]
 
 <sup>4</sup> Les dérogations que la FINMA a accordées dans des cas particuliers aux directions de fonds de placement d’investisseurs institutionnels dont la trésorerie est gérée à titre professionnel, en vertu de l’art. 2, al. 2, de l’ordonnance sur les fonds de placement (art. 10, al. 5, LPCC), restent en vigueur.
 
-<sup>5</sup> Pour les produits structurés proposés aux clients privés avant l’entrée en vigueur de la modification du 6 novembre 2019, les prospectus simplifiés peuvent continuer à être utilisés conformément aux prescriptions de l’art. 4, dans la version du 1<sup>er</sup> mars 2013[^288] jusqu’au 31 décembre 2022.[^289]
+<sup>5</sup> Pour les produits structurés proposés aux clients privés avant l’entrée en vigueur de la modification du 6 novembre 2019, les prospectus simplifiés peuvent continuer à être utilisés conformément aux prescriptions de l’art. 4, dans la version du 1<sup>er</sup> mars 2013[^289] jusqu’au 31 décembre 2022.[^290]
 
 <sup>6</sup> L’obligation d’informer les investisseurs visée à l’art. 6*a* doit être remplie lors du premier contact avec le client, mais en tout cas dans le délai de deux ans à compter de l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 144a et 144b[^290]
+###### Art. 144a et 144b[^291]
 
-###### Art. 144c[^291]
+###### Art. 144c[^292]
 
-###### Art. 144d[^292] Disposition transitoire relative à la modification du 31 janvier 2024
+###### Art. 144d[^293] Disposition transitoire relative à la modification du 31 janvier 2024
 
 <sup>1</sup> Les documents concernant des placements collectifs existants doivent être adaptés aux exigences fixées aux art. 76, al. 4, et 106, al. 4 et 5, dans les deux ans à compter de l’entrée en vigueur de la modification du 31 janvier 2024. Le délai est réputé respecté dès la remise des documents adaptés à l’autorité compétente.
 
@@ -2533,130 +2533,131 @@ Annexe 3
 [^163]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
 [^164]: Introduit par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
 [^165]: Introduit par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
-[^166]: Introduit par le ch. I de l’O du 13 fév. 2013 (RO 2013 607). Nouvelle teneur selon l’annexe 4 ch. 1 de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2321).
-[^167]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^168]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^169]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^170]: Introduit par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
-[^171]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^166]: Erratum du 25 nov. 2025 (RO 2025 756).
+[^167]: Introduit par le ch. I de l’O du 13 fév. 2013 (RO 2013 607). Nouvelle teneur selon l’annexe 4 ch. 1 de l’O du 25 juin 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2321).
+[^168]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^169]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^170]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^171]: Introduit par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
 [^172]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
 [^173]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^174]: RS 210
-[^175]: Suite à l’ACF du 7 juin 2013 transformant l’établissement de la Poste en une société anonyme de droit public et PostFinance en une société anonyme de droit privé dès le 26 juin 2013, le renvoi aux avoirs postaux est sans objet (FF 2013 4153).
-[^176]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^177]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^178]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^174]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^175]: RS 210
+[^176]: Suite à l’ACF du 7 juin 2013 transformant l’établissement de la Poste en une société anonyme de droit public et PostFinance en une société anonyme de droit privé dès le 26 juin 2013, le renvoi aux avoirs postaux est sans objet (FF 2013 4153).
+[^177]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^178]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
 [^179]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^180]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^180]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
 [^181]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
 [^182]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^183]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^184]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^185]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^183]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^184]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^185]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
 [^186]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^187]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^187]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
 [^188]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^189]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 571).
+[^189]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
 [^190]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 571).
-[^191]: RS 950.1
-[^192]: Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
-[^193]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^194]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 571).
-[^195]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
-[^196]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^197]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^198]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
-[^199]: RS 954.1
-[^200]: Abrogés par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4459).
-[^201]: Introduit par le ch. I de l’O du 29 juin 2011 (RO 2011 3177). Abrogé par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4459).
-[^202]: Introduits par le ch. I de l’O du 13 fév. 2013 (RO 2013 607). Abrogés par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4459).
-[^203]: Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
-[^204]: RS 952.0
-[^205]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^206]: RS 220
-[^207]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^208]: Introduit par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
-[^209]: Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
-[^210]: Introduit par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
+[^191]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 571).
+[^192]: RS 950.1
+[^193]: Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
+[^194]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^195]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^196]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^197]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^198]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^199]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^200]: RS 954.1
+[^201]: Abrogés par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4459).
+[^202]: Introduit par le ch. I de l’O du 29 juin 2011 (RO 2011 3177). Abrogé par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4459).
+[^203]: Introduits par le ch. I de l’O du 13 fév. 2013 (RO 2013 607). Abrogés par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4459).
+[^204]: Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
+[^205]: RS 952.0
+[^206]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^207]: RS 220
+[^208]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^209]: Introduit par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^210]: Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
 [^211]: Introduit par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
-[^212]: Introduit par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
-[^213]: Abrogé par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2019 4633).
-[^214]: Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
-[^215]: Abrogé par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4459).
+[^212]: Introduit par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
+[^213]: Introduit par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^214]: Abrogé par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2019 4633).
+[^215]: Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
 [^216]: Abrogé par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4459).
-[^217]: Introduit par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
-[^218]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^219]: RS 954.1
-[^220]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^221]: Abrogé par le ch. I de l’O du 13 fév. 2013, avec effet au 1er mars 2013 (RO 2013 607).
-[^222]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^223]: Introduit par le ch. I de l’O du 13 fév. 2013 (RO 2013 607). Abrogé par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4459).
-[^224]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^217]: Abrogé par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4459).
+[^218]: Introduit par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
+[^219]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^220]: RS 954.1
+[^221]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^222]: Abrogé par le ch. I de l’O du 13 fév. 2013, avec effet au 1er mars 2013 (RO 2013 607).
+[^223]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^224]: Introduit par le ch. I de l’O du 13 fév. 2013 (RO 2013 607). Abrogé par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4459).
 [^225]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^226]: Introduite par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
+[^226]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
 [^227]: Introduite par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
-[^228]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^229]: Introduit par le ch. I de l’O du 13 fév. 2013 (RO 2013 607). Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
-[^230]: RS 954.1
-[^231]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^232]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^228]: Introduite par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
+[^229]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^230]: Introduit par le ch. I de l’O du 13 fév. 2013 (RO 2013 607). Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
+[^231]: RS 954.1
+[^232]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
 [^233]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^234]: Introduit par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
-[^235]: RS 951.312
-[^236]: Les règles de conduite et les directives peuvent être téléchargées gratuitement sur le site Internet de l’Asset Management Association Switzerland: www.am-switzerland.ch > Régulation > Autorégulation.
-[^237]: RS 951.312
-[^238]: RO 2014 4237
-[^239]: RS 951.312
-[^240]: RO 2014 4237
-[^241]: RS 210
-[^242]: RS 951.312
-[^243]: RO 2014 4237; 2020 5327
-[^244]: RS 220
-[^245]: RS 951.312
-[^246]: RO 2014 4237
-[^247]: RS 956.161
-[^248]: RS 951.312
-[^249]: RS 2014 4237; 2020 5327
-[^250]: RS 220
+[^234]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^235]: Introduit par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^236]: RS 951.312
+[^237]: Les règles de conduite et les directives peuvent être téléchargées gratuitement sur le site Internet de l’Asset Management Association Switzerland: www.am-switzerland.ch > Régulation > Autorégulation.
+[^238]: RS 951.312
+[^239]: RO 2014 4237
+[^240]: RS 951.312
+[^241]: RO 2014 4237
+[^242]: RS 210
+[^243]: RS 951.312
+[^244]: RO 2014 4237; 2020 5327
+[^245]: RS 220
+[^246]: RS 951.312
+[^247]: RO 2014 4237
+[^248]: RS 956.161
+[^249]: RS 951.312
+[^250]: RS 2014 4237; 2020 5327
 [^251]: RS 220
-[^252]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 571).
-[^253]: Introduit par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^254]: Introduit par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
-[^255]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^256]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^257]: Introduit par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^258]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
-[^259]: Introduit par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^260]: RS 950.1
-[^261]: Introduit par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^262]: RS 954.11
-[^263]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^264]: Introduit par le ch. I de l’O du 13 fév. 2013 (RO 2013 607). Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
-[^265]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^266]: Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
-[^267]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^268]: RS 950.11
-[^269]: Introduit par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
-[^270]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
-[^271]: Introduit par le ch. I de l’O du 13 fév. 2013 (RO 2013 607). Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
-[^272]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 5 nov. 2014 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2014 4295).
-[^273]: Introduit par l’annexe ch. 3 de l’O du 5 nov. 2014 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
-[^274]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 5 nov. 2014 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
+[^252]: RS 220
+[^253]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008 (RO 2008 571).
+[^254]: Introduit par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^255]: Introduit par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^256]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^257]: Introduit par le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^258]: Introduit par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^259]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
+[^260]: Introduit par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^261]: RS 950.1
+[^262]: Introduit par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^263]: RS 954.11
+[^264]: Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^265]: Introduit par le ch. I de l’O du 13 fév. 2013 (RO 2013 607). Nouvelle teneur selon l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
+[^266]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^267]: Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
+[^268]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^269]: RS 950.11
+[^270]: Introduit par l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
+[^271]: Nouvelle teneur selon le ch. I de l’O du 13 fév. 2013, en vigueur depuis le 1er mars 2013 (RO 2013 607).
+[^272]: Introduit par le ch. I de l’O du 13 fév. 2013 (RO 2013 607). Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
+[^273]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 5 nov. 2014 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2014 4295).
+[^274]: Introduit par l’annexe ch. 3 de l’O du 5 nov. 2014 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
 [^275]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 5 nov. 2014 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
-[^276]: RS 956.1
-[^277]: Abrogé par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2019 4633).
-[^278]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 5 nov. 2014 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
-[^279]: Abrogés par l’annexe ch. 6 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^280]: Introduit par l’annexe ch. 3 de l’O du 5 nov. 2014 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
-[^281]: Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
-[^282]: Abrogé par le ch. I de l’O du 29 juin 2011, avec effet au 15 juil. 2011 (RO 2011 3177).
-[^283]: Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
-[^284]: RO 2013 607
-[^285]: RO 2011 3177
-[^286]: Nouvelle teneur selon le ch. II de l’O du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 835).
+[^276]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 5 nov. 2014 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
+[^277]: RS 956.1
+[^278]: Abrogé par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2019 4633).
+[^279]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 5 nov. 2014 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
+[^280]: Abrogés par l’annexe ch. 6 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^281]: Introduit par l’annexe ch. 3 de l’O du 5 nov. 2014 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2015 (RO 2014 4295).
+[^282]: Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
+[^283]: Abrogé par le ch. I de l’O du 29 juin 2011, avec effet au 15 juil. 2011 (RO 2011 3177).
+[^284]: Nouvelle teneur selon l’annexe 11 ch. 1 de l’O du 6 nov. 2019 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4459).
+[^285]: RO 2013 607
+[^286]: RO 2011 3177
 [^287]: Nouvelle teneur selon le ch. II de l’O du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 835).
-[^288]: RO 2013 607
-[^289]: Nouvelle teneur selon le ch. II de l’O du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 835).
-[^290]: Introduits par le ch. I de l’O du 29 juin 2011 (RO 2011 3177). Abrogés par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2019 4633).
-[^291]: Introduit par le ch. I de l’O du 13 fév. 2013 (RO 2013 607). Abrogé par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2019 4633).
-[^292]: Introduit par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^288]: Nouvelle teneur selon le ch. II de l’O du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 835).
+[^289]: RO 2013 607
+[^290]: Nouvelle teneur selon le ch. II de l’O du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 835).
+[^291]: Introduits par le ch. I de l’O du 29 juin 2011 (RO 2011 3177). Abrogés par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2019 4633).
+[^292]: Introduit par le ch. I de l’O du 13 fév. 2013 (RO 2013 607). Abrogé par l’annexe 1 ch. II 9 de l’O du 6 nov. 2019 sur les établissements financiers, avec effet au 1er janv. 2020 (RO 2019 4633).
+[^293]: Introduit par le ch. I de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
