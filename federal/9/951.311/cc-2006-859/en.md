@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/859"
 title: "Ordinance of 22 November 2006 on Collective Investment Schemes (Collective Investment Schemes Ordinance, CISO)"
 short: "CISO"
 lang: "en"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20240301/en/xml/fedlex-data-admin-ch-eli-cc-2006-859-20240301-en-xml-3.xml"
+version: "2025-11-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/859/20251125/en/xml/fedlex-data-admin-ch-eli-cc-2006-859-20251125-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Collective Investment Schemes
 
 (Collective Investment Schemes Ordinance, CISO)
 
-of 22 November 2006 (Status as of 1 March 2024)
+of 22 November 2006 (Last amended on 25 November 2025)
 
 The Swiss Federal Council,
 
@@ -987,7 +987,7 @@ At the expense of a securities fund:
 
 <sup>3</sup> Securities lending and repurchase agreements in the form of reverse repos are not deemed to be lending pursuant to paragraph 1*a*.
 
-<sup>4</sup> Repurchase agreements in the form of repos pursuant to paragraph 2 are deemed to be borrowing unless the funds obtained are used as part of an arbitrage transaction for the acquisition of securities of a similar type in connection with a reverse repo.
+<sup>4</sup> Repurchase agreements in the form of repos pursuant to paragraph 2 are deemed to be borrowing unless the funds obtained are used as part of an arbitrage transaction for the acquisition of securities of a similar type in connection with a reverse repo.[^162]
 
 ###### Art. 78 Risk diversification in relation to securities and money market instruments (Art. 57 CISA)
 
@@ -1007,7 +1007,7 @@ The fund management company and the SICAV may invest up to 20 per cent of the fu
 
 <sup>3</sup> The derivative financial instruments and claims against counterparties arising from OTC transactions are subject to the regulations on risk diversification as defined in Articles 73 and 78-84. This does not apply to derivatives on indices which comply with the conditions defined in Article 82 paragraph 1 letter b.
 
-<sup>4</sup> Where the claims arising from OTC transactions are hedged using collateral in the form of liquid assets such claims are not included in the calculation of counterparty risk. FINMA regulates the details of the collateral requirements. In doing so, it shall take account of international standards.[^162]
+<sup>4</sup> Where the claims arising from OTC transactions are hedged using collateral in the form of liquid assets such claims are not included in the calculation of counterparty risk. FINMA regulates the details of the collateral requirements. In doing so, it shall take account of international standards.[^163]
 
 ###### Art. 81 Overall limits (Art. 57 CISA)
 
@@ -1086,11 +1086,11 @@ The fund management company and the SICAV may acquire the following on behalf of
 
 ###### Art. 86 Permitted investments (Art. 59 para. 1 and 62 CISA)
 
-<sup>1</sup> The investments of real estate funds or real estate SICAVs must be specifically named in the fund regulations.[^163]
+<sup>1</sup> The investments of real estate funds or real estate SICAVs must be specifically named in the fund regulations.[^164]
 
 <sup>2</sup>
 
-The following real estate, which is entered on the basis of the registration of the fund management company, SICAV or fund management company appointed by the SICAV pursuant to paragraph 2<sup>bis</sup>, is deemed to be real estate pursuant to Article 59 paragraph 1 letter a CISA:[^164]
+The following real estate, which is entered on the basis of the registration of the fund management company, SICAV or fund management company appointed by the SICAV pursuant to paragraph 2<sup>bis</sup>, is deemed to be real estate pursuant to Article 59 paragraph 1 letter a CISA:[^165]
 
 - a. residential buildings;
 - b. properties which are used exclusively or mainly for commercial purposes; mainly means where the income from the commercial element accounts for at least 60 per cent of the total income from real estate (commercially used properties);
@@ -1099,7 +1099,7 @@ The following real estate, which is entered on the basis of the registration of 
 - e. building land (including properties for demolition) and buildings under construction;
 - f. leasehold land.
 
-<sup>2bis</sup> The real estate must be entered in the Land Register under the name of the fund management company or SICAV with a remark to the effect that it belongs to the real estate fund. Where the real estate fund or SICAV under whose name the real estate is registered has subfunds, the subfund to which the real estate belongs must be specified.[^165]
+<sup>2bis</sup> The real estate must be entered in the Land Register under the name of the fund management company or SICAV with a remark to the effect that it belongs to the real estate fund. Where the real estate fund or SICAV under whose name the real estate is registered has subfunds, the subfund to which the real estate belongs must be specified.[^166]
 
 <sup>3</sup>
 
@@ -1110,9 +1110,9 @@ The following investments are also permitted:
 - c. units in other real estate funds (including real estate investment trusts or REITs) and real estate investment companies and certificates which are traded on a stock exchange or other regulated market which is open to the public, as defined in Article 59 paragraph 1 letter c CISA;
 - d. foreign real estate securities as defined in Article 59 paragraph 1 letter d CISA.
 
-<sup>3bis</sup> Paragraph 2<sup>bis</sup> applies by analogy to mortgage notes or other contractual charges on property.[^166]
+<sup>3bis</sup> Paragraph 2<sup>bis</sup> applies by analogy to mortgage notes or other contractual charges on property.[^167]
 
-<sup>4</sup> Undeveloped plots of land belonging to a real estate fund must be connected to the infrastructure network and suitable for immediate development and must also possess legally effective planning permission for their development. Construction work must commence prior to the expiry of the period for which the relevant planning permission is valid.[^167]
+<sup>4</sup> Undeveloped plots of land belonging to a real estate fund must be connected to the infrastructure network and suitable for immediate development and must also possess legally effective planning permission for their development. Construction work must commence prior to the expiry of the period for which the relevant planning permission is valid.[^168]
 
 ###### Art. 87 Risk diversification and limits (Art. 62 CISA)
 
@@ -1125,11 +1125,11 @@ The following investments are also permitted:
 The following limits expressed as a percentage of the fund's assets apply to the investments defined in a–d:
 
 - a. up to 30 per cent of the fund's assets may be invested in building land, including properties for demolition, and buildings under construction;
-- b.[^168] up to 30 per cent of the fund's assets may be invested in leasehold land;
+- b.[^169] up to 30 per cent of the fund's assets may be invested in leasehold land;
 - c. up to 10 per cent of the fund's assets may be invested in mortgage notes and other contractual charges on property;
 - d. up to 25 per cent of the fund's assets may be invested in other real estate funds and real estate investment companies as defined in Article 86 paragraph 3 letter c.
 
-<sup>4</sup> The investments defined in paragraph 3 letters a and b may together account for up to 40 per cent of the fund's assets.[^169]
+<sup>4</sup> The investments defined in paragraph 3 letters a and b may together account for up to 40 per cent of the fund's assets.[^170]
 
 <sup>5</sup> FINMA may grant exemptions in justified individual instances.
 
@@ -1137,7 +1137,7 @@ The following limits expressed as a percentage of the fund's assets apply to the
 
 <sup>1</sup> The fund management company and the SICAV are deemed to exert a dominant influence if they have a majority of the co-ownership shares and votes.
 
-<sup>2</sup> In a set of rules governing use and administration as defined in Article 647 paragraph of the Swiss Civil Code (CC)[^170] they shall retain all rights, measures and actions provided for in Articles 647*a*–651 CC.
+<sup>2</sup> In a set of rules governing use and administration as defined in Article 647 paragraph of the Swiss Civil Code (CC)[^171] they shall retain all rights, measures and actions provided for in Articles 647*a*–651 CC.
 
 <sup>3</sup> The right of pre-emption pursuant to Article 682 CC may not be suspended under contract.
 
@@ -1149,17 +1149,17 @@ The following limits expressed as a percentage of the fund's assets apply to the
 
 <sup>2</sup> Short-term fixed interest securities are deemed to be debt securities with a term or residual term to maturity of up to twelve months.
 
-<sup>3</sup> Funds available at short notice are deemed to be cash on hand, postal check[^171] and bank account deposits at sight and on demand with maturities of up to twelve months, as well as guaranteed credit facilities with a bank for up to 10 per cent of the fund's net assets. The credit facilities must be included in the maximum level of pledging permitted pursuant to Article 96 paragraph 1.
+<sup>3</sup> Funds available at short notice are deemed to be cash on hand, postal check[^172] and bank account deposits at sight and on demand with maturities of up to twelve months, as well as guaranteed credit facilities with a bank for up to 10 per cent of the fund's net assets. The credit facilities must be included in the maximum level of pledging permitted pursuant to Article 96 paragraph 1.
 
 ###### Art. 90 Collateral for construction projects (Art. 65 CISA)
 
 Fixed-income securities with a term or residual term to maturity of up to 24 months may be held as collateral for impending construction projects.
 
-###### Art. 91[^172] Derivative financial instruments (Art. 61 CISA)
+###### Art. 91[^173] Derivative financial instruments (Art. 61 CISA)
 
 Derivative financial instruments are permitted for the hedging of interest rate, currency, credit and market risk. The provisions applicable to securities funds (Art. 72) apply accordingly.
 
-###### Art. 91a[^173] Closely connected persons (Art. 63 para. 2 and 3 CISA)
+###### Art. 91a[^174] Closely connected persons (Art. 63 para. 2 and 3 CISA)
 
 <sup>1</sup>
 
@@ -1178,7 +1178,7 @@ In particular, closely connected persons include:
 
 ###### Art. 92 Valuation of real estate upon purchase or sale (Art. 64 CISA)
 
-<sup>1</sup> Real estate which the fund management company or SICAV wish to purchase must be valued in advance.[^174]
+<sup>1</sup> Real estate which the fund management company or SICAV wish to purchase must be valued in advance.[^175]
 
 <sup>2</sup> The valuation expert shall physically inspect the property when performing the valuation.
 
@@ -1187,11 +1187,11 @@ In particular, closely connected persons include:
 In the event of a sale, a new valuation may be waived if:
 
 - a. the existing valuation is no older than three months; and
-- b. there has not been any material change in the situation.[^175]
+- b. there has not been any material change in the situation.[^176]
 
 <sup>4</sup> The fund management company and the SICAV must explain to the audit company for the reason for any sale price which is below the estimated valuation or purchase price which is above such valuation.
 
-###### Art. 93 Valuation of properties belonging to the collective investment scheme (Art. 64 CISA)[^176]
+###### Art. 93 Valuation of properties belonging to the collective investment scheme (Art. 64 CISA)[^177]
 
 <sup>1</sup> The market value of the properties belonging to the real estate fund must be reappraised by the valuation experts at the end of each accounting year.
 
@@ -1201,30 +1201,30 @@ In the event of a sale, a new valuation may be waived if:
 
 <sup>4</sup> Where the fund management company and the SICAV do not adopt the revised valuation figure in their accounts, they must explain this to the audit company.
 
-###### Art. 94 Assessment and valuation in relation to construction projects (Art. 64 and 65 CISA)[^177]
+###### Art. 94 Assessment and valuation in relation to construction projects (Art. 64 and 65 CISA)[^178]
 
 <sup>1</sup> In relation to construction projects, the fund management company and the SICAV shall instruct at least one valuation expert to examine whether or not the probable costs are reasonable and in accordance with the prevailing market situation.
 
 <sup>2</sup> Following the completion of the building, the fund management company and the SICAV shall instruct at least one valuation expert to assess the market value.
 
-###### Art. 95 Duty to publish (Art. 67 CISA)[^178]
+###### Art. 95 Duty to publish (Art. 67 CISA)[^179]
 
-<sup>1</sup> The fund management company and the SICAV shall publish in the media of publication the market value of the fund's assets and resulting net asset value of the fund units simultaneously with the announcement to the bank or securities firm entrusted with the regular on and off-exchange trading of the units of the real estate fund.[^179]
+<sup>1</sup> The fund management company and the SICAV shall publish in the media of publication the market value of the fund's assets and resulting net asset value of the fund units simultaneously with the announcement to the bank or securities firm entrusted with the regular on and off-exchange trading of the units of the real estate fund.[^180]
 
 <sup>2</sup> In relation to real estate funds which are traded on a stock exchange or other regulated market open to the public, the relevant regulations governing stock trading must also be observed.
 
 ###### Art. 96 Special powers (Art. 65 CISA)
 
-<sup>1</sup> In relation to pledging land and ceding the rights of lien as collateral pursuant to Article 65 paragraph 2 CISA, the encumbrance may not exceed on average one third of the market value of all real estate assets.[^180]
+<sup>1</sup> In relation to pledging land and ceding the rights of lien as collateral pursuant to Article 65 paragraph 2 CISA, the encumbrance may not exceed on average one third of the market value of all real estate assets.[^181]
 
 <sup>1bis</sup>
 
 To safeguard liquidity, the charge may be temporarily and exceptionally increased to half the market value where:
 
 - a. provision is made in the fund regulations; and
-- b. the interests of the investors are safeguarded.[^181]
+- b. the interests of the investors are safeguarded.[^182]
 
-<sup>1ter</sup> As part of its audit of the real estate fund, the audit company expresses its opinion on the conditions pursuant to paragraph 1<sup>bis</sup>.[^182]
+<sup>1ter</sup> As part of its audit of the real estate fund, the audit company expresses its opinion on the conditions pursuant to paragraph 1<sup>bis</sup>.[^183]
 
 <sup>2</sup> Where the fund management company and the SICAV commission the construction of buildings or carry out the refurbishment of buildings, they may during the period of preparation, construction or refurbishment credit the income statement of the real estate fund for building land and buildings under construction at the prevailing market rate, provided the costs do not exceed the estimated market value as a result.
 
@@ -1246,7 +1246,7 @@ The fund management company and SICAV shall specify at least:
 
 Units on which notice has been given in the course of an accounting year may be redeemed early by the fund management company and the SICAV at the close of said accounting year, providing:
 
-- a.[^183] the investor has stated this wish in writing or in another form demonstrable via text at the time of serving notice;
+- a.[^184] the investor has stated this wish in writing or in another form demonstrable via text at the time of serving notice;
 - b. the wishes of all investors who have requested early redemption can be met.
 
 ### Section 4 Other Funds for Traditional and Alternative Investments
@@ -1265,7 +1265,7 @@ The following investments are specifically admitted for other funds:
 - f. derivative financial instruments whose underlyings are securities, collective investment schemes, money market instruments, derivative financial instruments, indices, interest rates, exchange rates, loans, currencies, precious metals, commodities or similar instruments;
 - g. structured products relating to securities, collective investment schemes, money market instruments, derivative financial instruments, indices, interest rates, exchange rates, currencies, precious metals, commodities or similar instruments.
 
-<sup>2</sup> In the case of other funds for alternative investments, FINMA may admit other investments such as commodities and the corresponding commodity certificates.[^184]
+<sup>2</sup> In the case of other funds for alternative investments, FINMA may admit other investments such as commodities and the corresponding commodity certificates.[^185]
 
 <sup>3</sup> Investments as defined in Article 69 paragraph 2 CISA must be explicitly named in the fund regulations.
 
@@ -1278,7 +1278,7 @@ The following investments are specifically admitted for other funds:
 Other funds for traditional investments may:
 
 - a. raise loans for an amount not exceeding 25 per cent of the fund's net assets;
-- b.[^185] pledge or cede as collateral no more than 60 per cent of the fund's net assets;
+- b.[^186] pledge or cede as collateral no more than 60 per cent of the fund's net assets;
 - c. commit to an overall exposure of up to 225 per cent of the fund's net assets;
 - d. engage in short-selling.
 
@@ -1287,7 +1287,7 @@ Other funds for traditional investments may:
 Other funds for alternative investments may:
 
 - a. raise loans for an amount not exceeding 50 per cent of the fund's net assets;
-- b.[^186] pledge or cede as collateral no more than 100 per cent of the fund's net assets;
+- b.[^187] pledge or cede as collateral no more than 100 per cent of the fund's net assets;
 - c. commit to an overall exposure of up to 600 per cent of the fund's net assets;
 - d. engage in short-selling.
 
@@ -1306,13 +1306,13 @@ FINMA may in individual cases grant a derogation from the regulations pertaining
 
 <sup>1</sup> The notice regarding special risks (warning clause) requires the approval of FINMA.
 
-<sup>2</sup> The warning clause must be placed on the first page of the fund regulations, the prospectus and the key information document in accordance with Articles 58–63 and 66 FinSA[^187], and in all cases in the form in which it was approved by FINMA.[^188]
+<sup>2</sup> The warning clause must be placed on the first page of the fund regulations, the prospectus and the key information document in accordance with Articles 58–63 and 66 FinSA[^188], and in all cases in the form in which it was approved by FINMA.[^189]
 
 ## Chapter 4 General Provisions
 
 ### Section 1 Custodian Bank
 
-###### Art. 102a[^189] Organisational structure (Art. 72 CISA)
+###### Art. 102a[^190] Organisational structure (Art. 72 CISA)
 
 <sup>1</sup> The custodian bank must have an organisational structure that is appropriate to its tasks and employ personnel who possess suitable, relevant qualifications for their activity.
 
@@ -1332,9 +1332,9 @@ The custodian bank has the following tasks:
 - b. It ensures that in the case of transactions relating to the assets of the collective investment scheme the counter-value is transferred thereto within the usual time limit.
 - c. It notifies the fund management company or collective investment scheme if the counter-value is not refunded within the usual time limit and where possible requests reimbursement for the asset item concerned from the counterparty.
 - d. It keeps the required records and accounts in such manner that it is at all times able to distinguish between the assets held in safe custody of the individual collective investment schemes.
-- e. In relation to assets that cannot be placed in safe custody, it verifies owner- ship of the fund management company or collective investment scheme and keeps a record thereof.[^190]
+- e. In relation to assets that cannot be placed in safe custody, it verifies owner- ship of the fund management company or collective investment scheme and keeps a record thereof.[^191]
 
-<sup>2</sup> In the case of real estate funds and L-QIF with real estate investments, it shall be responsible for the safekeeping of mortgage notes against which no loans have been raised, in addition to the shares in real estate companies. It may hold accounts with third parties for the purpose of the ongoing management of real estate assets.[^191]
+<sup>2</sup> In the case of real estate funds and L-QIF with real estate investments, it shall be responsible for the safekeeping of mortgage notes against which no loans have been raised, in addition to the shares in real estate companies. It may hold accounts with third parties for the purpose of the ongoing management of real estate assets.[^192]
 
 <sup>3</sup> In the case of collective investment schemes comprising subfunds, all duties shall be performed by the same custodian bank.
 
@@ -1344,18 +1344,18 @@ The custodian bank has the following tasks:
 
 <sup>2</sup> The decision to change custodian bank shall be published immediately in the media of publication of the SICAV.
 
-###### Art. 105a[^192] Duties in relation to the delegation of safekeeping (Art. 73 para. 2 and 2<sup>bis</sup> CISA)
+###### Art. 105a[^193] Duties in relation to the delegation of safekeeping (Art. 73 para. 2 and 2<sup>bis</sup> CISA)
 
-Where the custodian bank transfers safekeeping of the fund’s assets to a third-party custodian or central securities depository in Switzerland or abroad, it shall verify and monitor whether the latter:[^193]
+Where the custodian bank transfers safekeeping of the fund’s assets to a third-party custodian or central securities depository in Switzerland or abroad, it shall verify and monitor whether the latter:[^194]
 
 - a. possesses an appropriate organisational structure, financial guarantees and the specialist qualifications required given the nature and complexity of the assets entrusted to it;
 - b. is subject to regular external audits, thereby ensuring that it possesses the financial instruments;
 - c. the assets received from the custodian bank are kept in safe custody in such a manner that by means of regular portfolio comparisons they can at all times be clearly identified as belonging to the fund’s assets;
 - d. complies with the provisions applicable to the custodian bank with respect to the performance of the tasks delegated to it and the avoidance of conflicts of interest.
 
-###### Art. 106[^194] Exchange-Traded Funds (ETF) (Art. 15 and 78 para. 3 CISA)
+###### Art. 106[^195] Exchange-Traded Funds (ETF) (Art. 15 and 78 para. 3 CISA)
 
-<sup>1</sup> Units or unit classes of an open-ended collective investment scheme that are permanently listed on a Swiss stock exchange and for which at least one market maker in accordance with Article 41 letter c FinIA[^195] ensures that the value of the traded units or unit classes does not deviate significantly from the indicative net asset value are deemed to be exchange-traded funds (ETFs).
+<sup>1</sup> Units or unit classes of an open-ended collective investment scheme that are permanently listed on a Swiss stock exchange and for which at least one market maker in accordance with Article 41 letter c FinIA[^196] ensures that the value of the traded units or unit classes does not deviate significantly from the indicative net asset value are deemed to be exchange-traded funds (ETFs).
 
 <sup>2</sup> A collective investment scheme may only be designated as an ‘exchange-traded fund’ or ‘ETF’ if all units or unit classes are structured as ETFs.
 
@@ -1388,25 +1388,25 @@ If a collective investment scheme contains both ETF and non-ETF unit classes, th
 
 ### Section 2 ...
 
-###### Art. 107[^196]
+###### Art. 107[^197]
 
-###### Art. 107a[^197]
+###### Art. 107a[^198]
 
-###### Art. 107b–107e[^198]
+###### Art. 107b–107e[^199]
 
-### Section 3 Position of Investors[^199]
+### Section 3 Position of Investors[^200]
 
 ###### Art. 108 Payment; certification of units (Art. 78 para. 1 and 2 CISA)
 
-<sup>1</sup> The paying agent shall be a bank under the Federal Act on Banks and Savings Banks of 8 November 1934[^200].[^201]
+<sup>1</sup> The paying agent shall be a bank under the Federal Act on Banks and Savings Banks of 8 November 1934[^201].[^202]
 
-<sup>2</sup> Where the fund regulations provide for the delivery of unit certificates, the custodian bank, at the investor’s request, certifies his or her rights in securities (Art. 965 CO[^202]) without par value, in registered form and structured as order instruments (Art. 967 and 1145 CO).[^203]
+<sup>2</sup> Where the fund regulations provide for the delivery of unit certificates, the custodian bank, at the investor’s request, certifies his or her rights in securities (Art. 965 CO[^203]) without par value, in registered form and structured as order instruments (Art. 967 and 1145 CO).[^204]
 
 <sup>3</sup> Unit certificates may only be issued after payment of the issue price.
 
 <sup>4</sup> The issuing of fractions of units shall only be permitted in the case of investment funds.
 
-###### Art. 108a[^204] Liquidity management (Art. 78a CISA)
+###### Art. 108a[^205] Liquidity management (Art. 78a CISA)
 
 <sup>1</sup> The fund management company or the SICAV must ensure the appropriate management of liquidity for each collective investment scheme it manages by means of a process.
 
@@ -1438,13 +1438,13 @@ FINMA may in the event of a justified request restrict the right to redeem at an
 - b. mortgages;
 - c. private equity investments.
 
-<sup>3</sup> Where the right to redeem at any time is restricted, such fact must be stated explicitly in the fund regulations, in the prospectus and in the key information document.[^205]
+<sup>3</sup> Where the right to redeem at any time is restricted, such fact must be stated explicitly in the fund regulations, in the prospectus and in the key information document.[^206]
 
 <sup>4</sup> The right to redeem at any time may be suspended for a maximum of five years.
 
-<sup>5</sup> The fund management company and the SICAV may permit a pro rata cutting off of redemption applications on reaching a specific percentage or threshold on a specific trading day in exceptional circumstances if this is in the interests of the remaining investors (gating). The remaining portion of redemption applications shall be considered submitted for the subsequent valuation day. Details must be disclosed in the fund regulations. FINMA approves the inclusion of gating in the fund regulations.[^206]
+<sup>5</sup> The fund management company and the SICAV may permit a pro rata cutting off of redemption applications on reaching a specific percentage or threshold on a specific trading day in exceptional circumstances if this is in the interests of the remaining investors (gating). The remaining portion of redemption applications shall be considered submitted for the subsequent valuation day. Details must be disclosed in the fund regulations. FINMA approves the inclusion of gating in the fund regulations.[^207]
 
-<sup>6</sup> The audit company and FINMA must be informed immediately of any decision on deferral or gating as well as any lifting of such. Investors must also be notified in a suitable manner.[^207]
+<sup>6</sup> The audit company and FINMA must be informed immediately of any decision on deferral or gating as well as any lifting of such. Investors must also be notified in a suitable manner.[^208]
 
 ###### Art. 110 Deferred repayment (Art. 81 CISA)
 
@@ -1459,7 +1459,7 @@ The fund regulations may provide for repayment to be deferred temporarily in the
 
 <sup>2</sup> The audit company and FINMA must be informed immediately of any decision to defer redemptions. The decision must also be communicated to the investors in a suitable manner.
 
-###### Art. 110a[^208] Segregation of individual investments (Art. 15 and 78 para. 3 CISA)
+###### Art. 110a[^209] Segregation of individual investments (Art. 15 and 78 para. 3 CISA)
 
 <sup>1</sup> FINMA may approve the segregation of individual illiquid investments of a collective investment scheme (*side pockets*) in exceptional cases at the justified request of the fund management company or the SICAV if this is in the interests of all investors and if the fund contract or the investment regulations so provide.
 
@@ -1492,7 +1492,7 @@ The fund management company and the SICAV shall also set out in the fund regulat
 
 <sup>5</sup> In relation to the merging of subfunds, Article 115 applies accordingly.
 
-###### Art. 113[^209]
+###### Art. 113[^210]
 
 ### Section 5 Restructuring and Dissolution
 
@@ -1504,7 +1504,7 @@ Investment funds or subfunds may be merged by the fund management company if:
 
 - a. provision therefore is made in the relevant fund contracts;
 - b. they are managed by the same fund management company;
-- c.[^210]
+- c.[^211]
   the relevant fund contracts are generally identical in their requirements on the following:
   - 1. investment policy, investment techniques, risk diversification as well as the risks associated with the investment policy,
   - 2. appropriation of net income and capital gains from the disposal of assets and rights,
@@ -1513,7 +1513,7 @@ Investment funds or subfunds may be merged by the fund management company if:
 - d. the assets of the funds concerned are valued, the exchange ratio is calculated, and the assets and liabilities are acquired on the same day;
 - e. no costs arise as a result for either the investment fund or subfunds, or the investors.
 
-<sup>2</sup> ...[^211]
+<sup>2</sup> ...[^212]
 
 <sup>3</sup> FINMA may make the merging of investment funds and the transfer of assets of a SICAV dependent on additional conditions, especially in the case of real estate funds.
 
@@ -1532,9 +1532,9 @@ The fund contract governs the merging procedure. In particular, it contains prov
 
 <sup>4</sup> The fund management company shall notify FINMA that the merger has been completed.
 
-<sup>5</sup> ...[^212]
+<sup>5</sup> ...[^213]
 
-###### Art. 115a[^213] Transfer of assets, conversion and division
+###### Art. 115a[^214] Transfer of assets, conversion and division
 
 In the case of the transfer of assets of a SICAV, as well as the division and the conversion of an open-ended collective investment scheme, Articles 114 and 115 apply accordingly.
 
@@ -1559,9 +1559,9 @@ The collective investment scheme shall be dissolved and may be liquidated immedi
 
 ## Chapter 1 Limited Partnership for Collective Investment
 
-###### Art. 117[^214] Object (Art. 98 para. 1 CISA)
+###### Art. 117[^215] Object (Art. 98 para. 1 CISA)
 
-<sup>1</sup> The LPCI may only manage its own investments. It is specifically prohibited from rendering services pursuant to Article 26 and 34 FinIA[^215] t on behalf of third parties or taking up entrepreneurial activities for the pursuit of commercial purposes.[^216]
+<sup>1</sup> The LPCI may only manage its own investments. It is specifically prohibited from rendering services pursuant to Article 26 and 34 FinIA[^216] t on behalf of third parties or taking up entrepreneurial activities for the pursuit of commercial purposes.[^217]
 
 <sup>2</sup> It invests in risk capital of companies and projects and can determine their strategic direction. It can also invest in instruments pursuant to Article 121.
 
@@ -1574,13 +1574,13 @@ To achieve this object, it may:
 
 ###### Art. 118 General partners (Art. 98 para. 2 CISA)
 
-<sup>1</sup> ...[^217]
+<sup>1</sup> ...[^218]
 
 <sup>2</sup> Where the company has a general partner, the general partner must have a minimum paid-up share capital of 100,000 Swiss francs. Where it has several general partners, they must together have a minimum paid-up share capital of 100,000 Swiss francs.
 
 <sup>3</sup> In relation to the general partners, the authorisation and reporting duties defined in Articles 14 paragraph 1 and 15 paragraph 1 apply accordingly.
 
-###### Art. 119 Company agreement (Art. 9 para. 3 and 102 CISA)[^218]
+###### Art. 119 Company agreement (Art. 9 para. 3 and 102 CISA)[^219]
 
 <sup>1</sup> The general partners may delegate investment decisions and other activities, provided this is in the interests of efficient management.
 
@@ -1594,9 +1594,9 @@ The persons holding executive powers with the general partners may participate i
 - b. the participating interest stems from their private assets; and
 - c. the participating interest is subscribed at the time of launch.
 
-<sup>3bis</sup> ...[^219]
+<sup>3bis</sup> ...[^220]
 
-<sup>4</sup> The company agreement regulates the details and must be published in an official language. FINMA may authorise a different language in individual cases.[^220]
+<sup>4</sup> The company agreement regulates the details and must be published in an official language. FINMA may authorise a different language in individual cases.[^221]
 
 ###### Art. 120 Risk capital (Art. 103 para. 1 CISA)
 
@@ -1616,10 +1616,10 @@ Financing may take the following specific forms:
 
 The following are specifically permitted:
 
-- a.[^221] construction, real estate and infrastructure projects;
+- a.[^222] construction, real estate and infrastructure projects;
 - b. alternative investments;
-- c.[^222] other investments, in particular investments in real estate or infrastructure;
-- d.[^223] mixed forms of all possible investments in accordance with Article 120 and Article 121.
+- c.[^223] other investments, in particular investments in real estate or infrastructure;
+- d.[^224] mixed forms of all possible investments in accordance with Article 120 and Article 121.
 
 <sup>2</sup> The company agreement regulates the details.
 
@@ -1629,24 +1629,24 @@ Construction, real estate and infrastructure projects are permitted only if they
 
 - a. the general partner;
 - b. the persons responsible for the administration and the management; or
-- c. the investors.[^224]
+- c. the investors.[^225]
 
 <sup>4</sup>
 
 The general partner, the persons responsible for the administration and the management and closely connected natural and legal persons, and the investors in an LPCI, may acquire real estate and infrastructure assets from that partnership or assign any such assets to it if:
 
 - a. the market conformity of the purchase and selling price of the real estate assets and infrastructure assets as well as the transaction costs are confirmed by an independent valuation expert; and
-- b. the shareholders' meeting has approved the transaction.[^225]
+- b. the shareholders' meeting has approved the transaction.[^226]
 
 ## Chapter 2 Investment Company with Fixed Capital
 
 ###### Art. 122 Objects (Art. 110 CISA)
 
-<sup>1</sup> The investment company with fixed capital may only manage its own assets. Its primary object is to generate income and/or capital gains, whereby it does not pursue any entrepreneurial activities in the true sense. It is specifically prohibited from rendering services pursuant to Articles 26 and 34 FinIA[^226] on behalf of third parties.[^227]
+<sup>1</sup> The investment company with fixed capital may only manage its own assets. Its primary object is to generate income and/or capital gains, whereby it does not pursue any entrepreneurial activities in the true sense. It is specifically prohibited from rendering services pursuant to Articles 26 and 34 FinIA[^227] on behalf of third parties.[^228]
 
 <sup>2</sup> It may delegate investment decisions as well as specific tasks, provided this is in the interests of efficient management.
 
-###### Art. 122a[^228] Minimum investment amount (Art 110 para. 2 CISA)
+###### Art. 122a[^229] Minimum investment amount (Art 110 para. 2 CISA)
 
 <sup>1</sup> Shares amounting to at least 500,000 Swiss francs must be fully paid up in cash at the time of formation.
 
@@ -1654,7 +1654,7 @@ The general partner, the persons responsible for the administration and the mana
 
 <sup>3</sup> The SICAF shall notify FINMA of any shortfall in the minimum investment amount immediately.
 
-###### Art. 122b[^229] Treasury shares of the governing bodies (Art 110 para. 2 CISA)
+###### Art. 122b[^230] Treasury shares of the governing bodies (Art 110 para. 2 CISA)
 
 The governing bodies must at all times hold treasury shares as a percentage of the total assets of the SICAF as follows, subject to a maximum of 20 million Swiss francs:
 
@@ -1682,7 +1682,7 @@ Article 111 applies accordingly.
 
 In the media of publication, the SICAF shall publish the significant amendments to the articles of association and the fund regulations resolved by the general meeting and approved by FINMA, indicating the locations where the full wording of the amendments may be obtained free of charge.
 
-# Title 3a.[^230] Limited Qualified Investor Fund
+# Title 3a.[^231] Limited Qualified Investor Fund
 
 ## Chapter 1 General Provisions
 
@@ -1696,11 +1696,11 @@ In the media of publication, the SICAF shall publish the significant amendments 
 
 <sup>1</sup> The L-QIF is subject to this Ordinance, unless otherwise specified herein.
 
-<sup>2</sup> It is subject to the provisions of the FINMA Collective Investment Schemes Ordinance of 27 August 2014[^231] (CISO-FINMA) insofar as this Ordinance so provides.
+<sup>2</sup> It is subject to the provisions of the FINMA Collective Investment Schemes Ordinance of 27 August 2014[^232] (CISO-FINMA) insofar as this Ordinance so provides.
 
 <sup>3</sup>
 
-It is subject by analogy to the following self-regulatory instruments issued by the industry organisation and recognised by FINMA as a minimum standard [^232]:
+It is subject by analogy to the following self-regulatory instruments issued by the industry organisation and recognised by FINMA as a minimum standard [^233]:
 
 - a. Code of Conduct in the version dated 5 August and 23 September 2021;
 - b. Guidelines for real estate funds in the version dated 5 August 2021;
@@ -1829,7 +1829,7 @@ The institution responsible for the administration of the L-QIF must periodicall
 
 <sup>3</sup> If the legal, contractual, statutory or regulatory provisions applicable to the L-QIF are otherwise not or no longer complied with, the institution must immediately inform the investors, the custodian bank and the audit firm and ensure that the proper situation is restored within a reasonable period of time. If this is not possible, it must dissolve the L-QIF.
 
-## Chapter 2 <br>Special Provisions for L-QIFs in the Legal Form of a Contractual Fund or SICAV
+## Chapter 2 Special Provisions for L-QIFs in the Legal Form of a Contractual Fund or SICAV
 
 ###### Art. 126i Amendment of the fund contract of an L-QIF in the legal form of a contractual fund (Art. 118j para. 2 CISA)
 
@@ -1891,7 +1891,7 @@ The fund management company must inform the audit firm immediately of the tempor
 
 ## Chapter 3 Investment Provisions (Art. 118n–118p CISA)
 
-### Section 1 <br>Investment Restrictions and Techniques for L-QIFs in the Legal Form of a Contractual Fund or SICAV
+### Section 1 Investment Restrictions and Techniques for L-QIFs in the Legal Form of a Contractual Fund or SICAV
 
 ###### Art. 126o Risk notice
 
@@ -1913,7 +1913,7 @@ L-QIFs in the legal form of a contractual fund or SICAV may:
 
 <sup>3</sup> The fund contract or the investment regulations must also describe the permitted investment techniques, such as securities lending, repurchase agreements, the use of derivatives, borrowing or transfer of ownership by way of security, short selling and the granting of loans. In particular, they must regulate the type and amount of permitted short sales. If securities lending or repurchase agreements are permitted, the fund contract or the investment regulations and the annual report must contain the information specified in Article 76 paragraphs 4 and 5.
 
-<sup>4</sup> Articles 1–55 CISO-FINMA[^233] in the version of 1 January 2015[^234] on securities lending, repurchase agreements, derivative financial instruments and collateral management apply by analogy, with the exception of the obligations to inform FINMA and to obtain FINMA approval.
+<sup>4</sup> Articles 1–55 CISO-FINMA[^234] in the version of 1 January 2015[^235] on securities lending, repurchase agreements, derivative financial instruments and collateral management apply by analogy, with the exception of the obligations to inform FINMA and to obtain FINMA approval.
 
 ###### Art. 126q Compliance with investment regulations
 
@@ -1947,9 +1947,9 @@ The investors in an L-QIF master fund are its L-QIF feeder funds. Other investor
 - a. they are informed in advance that they are investing in a master fund; and
 - b. it is ensured that they are treated in the same way as the L-QIF feeder funds.
 
-<sup>4</sup> Articles 56–64 CISO-FINMA[^235] in its version dated 1 January 2015[^236] on master-feeder structures apply by analogy, with the exception of the obligations to inform FINMA and to obtain FINMA approval.
+<sup>4</sup> Articles 56–64 CISO-FINMA[^236] in its version dated 1 January 2015[^237] on master-feeder structures apply by analogy, with the exception of the obligations to inform FINMA and to obtain FINMA approval.
 
-### Section 2 <br>Additional Provisions for L-QIFs in the Legal Form of Contractual Funds or SICAVs with Real Estate Investments
+### Section 2 Additional Provisions for L-QIFs in the Legal Form of Contractual Funds or SICAVs with Real Estate Investments
 
 ###### Art. 126t Real estate investments
 
@@ -1968,7 +1968,7 @@ The investors in an L-QIF master fund are its L-QIF feeder funds. Other investor
 An L-QIF in the legal form of a contractual fund or SICAV may hold real estate in co-ownership. In the case of ordinary co-ownership, the fund contract or the investment regulations must specify whether:
 
 - a. the L-QIF may hold minority interests;
-- b. the fund management company or the SICAV has reserved the rights, measures and actions provided for in Articles 647*a*–651 CC in a use and administration regulations pursuant to Article 647 paragraph 1 CC[^237], or
+- b. the fund management company or the SICAV has reserved the rights, measures and actions provided for in Articles 647*a*–651 CC in a use and administration regulations pursuant to Article 647 paragraph 1 CC[^238], or
 - c. the pre-emption right pursuant to Article 682 CC is contractually revoked.
 
 <sup>2</sup>
@@ -2039,7 +2039,7 @@ The valuation experts in accordance with Article 118*p* paragraph 2 CISA must:
 
 <sup>3</sup> The valuation of properties on acquisition or sale, the valuation of properties belonging to the L-QIF and the audit and valuation of construction projects are governed by Articles 92–94.
 
-### Section 3 <br>Investment Regulations for L-QIF in the Legal Form of an LPCI
+### Section 3 Investment Regulations for L-QIF in the Legal Form of an LPCI
 
 ###### Art. 126z Investment restrictions and techniques
 
@@ -2068,11 +2068,11 @@ The general partner, the persons responsible for the administration and the mana
 
 The requirements for valuation experts, the valuation of properties on acquisition or sale, the valuation of properties belonging to the L-QIF and the audit and valuation of construction projects are governed by Article 126*y*.
 
-## Chapter 4 <br>Accounting, Valuation, Filing of Accounts and Duty to Publish (Art. 118i CISA)
+## Chapter 4 Accounting, Valuation, Filing of Accounts and Duty to Publish (Art. 118i CISA)
 
 ###### Art. 126z<sup>quater</sup> Accounting, valuation and filing of accounts
 
-<sup>1</sup> Articles 79–105 and 108 CISO-FINMA[^238] in the version dated 1 January 2021[^239] apply by analogy to the accounting, valuation and reporting of an L-QIF, with the exception of the second sentence of Article 83 paragraph 1.
+<sup>1</sup> Articles 79–105 and 108 CISO-FINMA[^239] in the version dated 1 January 2021[^240] apply by analogy to the accounting, valuation and reporting of an L-QIF, with the exception of the second sentence of Article 83 paragraph 1.
 
 <sup>2</sup> Insofar as the valuation is not governed by CISO-FINMA or the recognised self-regulation of the industry organisation, it must be carried out in accordance with recognised international standards. The standards applied must be described in detail in the fund contract, the investment regulations or the company agreement.
 
@@ -2094,7 +2094,7 @@ The L-QIF audits are divided into an audit of accounts and a supplementary audit
 
 <sup>1</sup> The auditing of the L-QIF's accounts comprises the audit of the information in accordance with Articles 89 paragraph 1 letters a–h and 90 CISA.
 
-<sup>2</sup> The auditing of the accounts of the general partner of an L-QIF in the legal form of an LPCI is governed by Articles 728–731*a* OR[^240].
+<sup>2</sup> The auditing of the accounts of the general partner of an L-QIF in the legal form of an LPCI is governed by Articles 728–731*a* OR[^241].
 
 <sup>3</sup> The auditing of accounts must be carried out annually.
 
@@ -2119,13 +2119,13 @@ In the first audit year after the launch of the L-QIF or after amendment of the 
   - 2. the articles of association and the investment regulations of an L-QIF in the legal form of a SICAV,
   - 3. the company agreement of an L-QIF in the legal form of an LPCI;
 - b. regulations on amending the documents in accordance with letter a;
-- c. when using the model approach for risk measurement: regulations on its calculation and application (Art. 33–42 CISO-FINMA[^241] in the version dated 1 January 2015[^242] apply by analogy).
+- c. when using the model approach for risk measurement: regulations on its calculation and application (Art. 33–42 CISO-FINMA[^242] in the version dated 1 January 2015[^243] apply by analogy).
 
 <sup>4</sup> In the audit year in which the deadline for compliance with the investment restrictions under Article 126*q* paragraph 3 must be met, the additional audit shall also include an audit of whether the deadline has been met.
 
-<sup>5</sup> Articles 5–8 of the Financial Market Auditing Ordinance of 5 November 2014[^243] apply by analogy to the conduct of the additional audit.
+<sup>5</sup> Articles 5–8 of the Financial Market Auditing Ordinance of 5 November 2014[^244] apply by analogy to the conduct of the additional audit.
 
-<sup>6</sup> The audit of other provisions of financial market law as part of the supervisory audit of the institution responsible for management in accordance with Article 112 paragraph 1 CISO-FINMA[^244] in the version dated 1 January 2021[^245] is reserved.
+<sup>6</sup> The audit of other provisions of financial market law as part of the supervisory audit of the institution responsible for management in accordance with Article 112 paragraph 1 CISO-FINMA[^245] in the version dated 1 January 2021[^246] is reserved.
 
 ### Section 2 Audit Reports
 
@@ -2147,7 +2147,7 @@ The audit company prepares:
 
 ###### Art. 126z<sup>decies</sup> Reports on the auditing of accounts
 
-The provisions of the Swiss Code of Obligations [^246] on the ordinary audit apply by analogy to the reports on the auditing of accounts.
+The provisions of the Swiss Code of Obligations [^247] on the ordinary audit apply by analogy to the reports on the auditing of accounts.
 
 ###### Art. 126z<sup>undecies</sup> Summary report
 
@@ -2155,7 +2155,7 @@ The provisions of the Swiss Code of Obligations [^246] on the ordinary audit app
 
 <sup>2</sup> The summary report must comment on compliance with the legal, contractual, statutory and regulatory provisions on the annual accounts and on the audit of the information pursuant to Article 89 paragraph 1 letter a–h CISA. In the case of L-QIFs with real estate investments, it must also comment on the information pursuant to Article 90 CISA.
 
-<sup>3</sup> In the case of an L-QIF in the legal form of an SICAV, the summary report may also include the auditor's report in accordance with Article 728*b* CO[^247].
+<sup>3</sup> In the case of an L-QIF in the legal form of an SICAV, the summary report may also include the auditor's report in accordance with Article 728*b* CO[^248].
 
 <sup>4</sup> The standard confirmation of the industry organisation for auditing declared generally binding by FINMA also applies to the L-QIF.
 
@@ -2165,7 +2165,7 @@ The provisions of the Swiss Code of Obligations [^246] on the ordinary audit app
 
 <sup>2</sup> The audit report must be brought to the attention of the body responsible for the governance, supervision and control of the institution responsible for the management of the L-QIF and the body responsible for the governance, supervision and control of the L‑QIF. The audit report shall be discussed at a meeting of these bodies and the discussion shall be recorded in the minutes.
 
-###### Art. 126z <sup>tredecies</sup>Material deficiencies
+###### Art. 126z<sup>tredecies</sup> Material deficiencies
 
 <sup>1</sup> If the audit firm identifies material deficiencies in the course of its audit activities, it must include these as reservations in the audit report on the supervisory audit of the institution responsible for the management of the L-QIF.
 
@@ -2175,19 +2175,19 @@ The provisions of the Swiss Code of Obligations [^246] on the ordinary audit app
 
 ## Chapter 1 Approval
 
-###### Art. 127 Designation of the foreign collective investment scheme (Art. 120 para. 2 let. c and 122 CISA)[^248]
+###### Art. 127 Designation of the foreign collective investment scheme (Art. 120 para. 2 let. c and 122 CISA)[^249]
 
 If the designation of a foreign collective investment scheme provides grounds or might provide grounds for confusion or deception, FINMA may require a supplementary explanation.
 
-###### Art. 127a[^249] Advertising for foreign collective investment schemes (Art. 120 par. 1 and 4 CISA)
+###### Art. 127a[^250] Advertising for foreign collective investment schemes (Art. 120 par. 1 and 4 CISA)
 
 Advertising for foreign collective investment schemes triggers the duties in accordance with Article 120 paragraphs 1 and 4 CISA.
 
-###### Art. 127b[^250] Foreign ETFs (Art. 78 para. 3, 119 and 120 CISA)
+###### Art. 127b[^251] Foreign ETFs (Art. 78 para. 3, 119 and 120 CISA)
 
 Units or unit classes of a foreign open-ended collective investment scheme that are structured as ETFs under foreign law and are offered to non-qualified investors in Switzerland must be permanently listed on a Swiss stock exchange.
 
-###### Art. 128[^251] Representative agreement and paying agent agreement (Art. 120 para. 2 let. d CISA)
+###### Art. 128[^252] Representative agreement and paying agent agreement (Art. 120 para. 2 let. d CISA)
 
 <sup>1</sup>
 
@@ -2208,23 +2208,23 @@ In relation to the offer of foreign collective investment schemes in Switzerland
 
 <sup>4</sup> FINMA shall publish a list of countries with which it has concluded an agreement on cooperation and the exchange of information pursuant to Article 120 paragraph 2 letter e of the Act.
 
-###### Art. 128a[^252] Duties of the representative (Art. 124 para. 2 CISA)
+###### Art. 128a[^253] Duties of the representative (Art. 124 para. 2 CISA)
 
 <sup>1</sup> The representative of a foreign collective investment shall have an appropriate organisational structure for the fulfilment of its duties pursuant to Article 124 CISA.
 
-<sup>2</sup> FINMA shall regulate the details of the organisation and duties of the representative of foreign collective investment schemes.[^253]
+<sup>2</sup> FINMA shall regulate the details of the organisation and duties of the representative of foreign collective investment schemes.[^254]
 
-###### Art. 129[^254] Simplified, fast-track approval procedure (Art. 120 para. 3 CISA)
+###### Art. 129[^255] Simplified, fast-track approval procedure (Art. 120 para. 3 CISA)
 
 FINMA may in individual cases specify a simplified, fast-track approval procedure for foreign collective investment schemes provided such investments have already been approved by a foreign supervisory authority, such arrangement being reciprocal.
 
-###### Art. 129a[^255] Exemptions (Art. 120 par. 4 CISA)
+###### Art. 129a[^256] Exemptions (Art. 120 par. 4 CISA)
 
-Foreign collective investment schemes which are offered to qualified investors in accordance with Article 5 paragraph 1 of the Financial Services Act of 15 June 2018[^256] (FinSA) within the scope of a permanent investment advice relationship within the meaning of Article 3 letter c item 4 FinSA are not required to meet the conditions of Article 120 paragraph 2 letter d CISA.
+Foreign collective investment schemes which are offered to qualified investors in accordance with Article 5 paragraph 1 of the Financial Services Act of 15 June 2018[^257] (FinSA) within the scope of a permanent investment advice relationship within the meaning of Article 3 letter c item 4 FinSA are not required to meet the conditions of Article 120 paragraph 2 letter d CISA.
 
-###### Art. 129b[^257] Employee share participation schemes (Art. 120 par. 5 CISA)
+###### Art. 129b[^258] Employee share participation schemes (Art. 120 par. 5 CISA)
 
-Employee share participation schemes are employee participation schemes in accordance with Article 5 FinIO[^258].
+Employee share participation schemes are employee participation schemes in accordance with Article 5 FinIO[^259].
 
 ###### Art. 130 Lapse of approval (Art. 15 and 120 CISA)
 
@@ -2232,7 +2232,7 @@ The approval for foreign collective investment schemes pursuant to Articles 15 a
 
 ## Chapter 2 Representatives of Foreign Collective Investment Schemes
 
-###### Art. 131[^259] Minimum capital and furnishing of collateral (Art. 14 para. 1 let. d CISA)
+###### Art. 131[^260] Minimum capital and furnishing of collateral (Art. 14 para. 1 let. d CISA)
 
 <sup>1</sup> The representative of foreign collective investment schemes must possess minimum capital of 100 000 Swiss francs. This must be paid up in full and maintained at all times.
 
@@ -2242,7 +2242,7 @@ The approval for foreign collective investment schemes pursuant to Articles 15 a
 
 <sup>4</sup> In all other respects, Article 20 applies accordingly.
 
-###### Art. 131a[^260] Duties of the representative in respect of the offer of units to qualified investors (Art. 120 para. 4 CISA)
+###### Art. 131a[^261] Duties of the representative in respect of the offer of units to qualified investors (Art. 120 para. 4 CISA)
 
 The representative shall ensure that investors can obtain from it the principal documents of the foreign collective investment scheme.
 
@@ -2250,9 +2250,9 @@ The representative shall ensure that investors can obtain from it the principal 
 
 The representative shall conclude professional indemnity insurance appropriate to its business activities of at least 1 million Swiss francs, less the minimum capital or effective collateral furnished in accordance with Article 131.
 
-###### Art. 133 Publication and reporting regulations (Art. 75–77, 83 para. 4 and 124 para. 2 CISA)[^261]
+###### Art. 133 Publication and reporting regulations (Art. 75–77, 83 para. 4 and 124 para. 2 CISA)[^262]
 
-<sup>1</sup> The representative of a foreign collective investment scheme shall publish the documents pursuant to Articles 13*a*and 15 paragraph 3, as well as the annual and semi-annual report, in an official language or in English. FINMA may authorise publication in another language, provided publication is directed only towards a specific investor eligibility.[^262]
+<sup>1</sup> The representative of a foreign collective investment scheme shall publish the documents pursuant to Articles 13*a*and 15 paragraph 3, as well as the annual and semi-annual report, in an official language or in English. FINMA may authorise publication in another language, provided publication is directed only towards a specific investor eligibility.[^263]
 
 <sup>2</sup>
 
@@ -2261,31 +2261,31 @@ The following must be indicated in the publications and marketing material:
 - a. the country of domicile of the collective investment scheme;
 - b. the representative;
 - c. the paying agent;
-- d.[^263] the location where the documents pursuant to Articles 13*a*and 15 paragraph 3, together with the annual and semi-annual report, may be obtained.
+- d.[^264] the location where the documents pursuant to Articles 13*a*and 15 paragraph 3, together with the annual and semi-annual report, may be obtained.
 
-<sup>2bis</sup> If in place of the key information document an equivalent document in accordance with Annex 10 of the Financial Services Ordinance of 6 November 2019[^264] is used, the information in accordance with paragraph 2 may be contained in an annex to the key information document.[^265]
+<sup>2bis</sup> If in place of the key information document an equivalent document in accordance with Annex 10 of the Financial Services Ordinance of 6 November 2019[^265] is used, the information in accordance with paragraph 2 may be contained in an annex to the key information document.[^266]
 
-<sup>3</sup> The representative of a foreign collective investment scheme shall submit the annual and semi-annual reports to FINMA immediately, notify it of amendments to such documents pursuant to Article 13*a*immediately and publish such amendments in the media of publication. Articles 39 paragraph 1 and 41 paragraph 1, second sentence, apply accordingly.[^266]
+<sup>3</sup> The representative of a foreign collective investment scheme shall submit the annual and semi-annual reports to FINMA immediately, notify it of amendments to such documents pursuant to Article 13*a*immediately and publish such amendments in the media of publication. Articles 39 paragraph 1 and 41 paragraph 1, second sentence, apply accordingly.[^267]
 
 <sup>4</sup> It shall publish the net asset values of units at regular intervals.
 
-<sup>5</sup> The publication and reporting regulations do not apply to foreign collective in- vestment schemes that are exclusively offered to qualified investors.[^267]
+<sup>5</sup> The publication and reporting regulations do not apply to foreign collective in- vestment schemes that are exclusively offered to qualified investors.[^268]
 
-# Title 5 Audit and Supervision[^268]
+# Title 5 Audit and Supervision[^269]
 
-## Chapter 1 Audit [^269]
+## Chapter 1 Audit [^270]
 
-###### Art. 134[^270] Audit of the custodian bank (Art. 126 para. 1 and 6 CISA)
+###### Art. 134[^271] Audit of the custodian bank (Art. 126 para. 1 and 6 CISA)
 
 <sup>1</sup> The audit company for the custodian bank shall verify whether the custodian bank is complying with the supervision and contractual provisions.
 
 <sup>2</sup> If the audit company for the custodian bank identifies an infringement of supervision or contractual provisions or other irregularities, it shall inform FINMA and the audit company for the fund management company or for the investment company with variable capital (SICAV).
 
-###### Art. 135[^271] Audit report (Art. 126 para. 1 and 6 CISA)
+###### Art. 135[^272] Audit report (Art. 126 para. 1 and 6 CISA)
 
 <sup>1</sup> The audit company for the custodian bank shall specify in a separate audit report whether the custodian bank is complying with the supervision and the contractual provisions.
 
-<sup>2</sup> It must also include any reservation in the audit report under Article 27 paragraph 1 of the Financial Market Supervision Act of 22 June 2007[^272] on the custodian bank.
+<sup>2</sup> It must also include any reservation in the audit report under Article 27 paragraph 1 of the Financial Market Supervision Act of 22 June 2007[^273] on the custodian bank.
 
 <sup>3</sup>
 
@@ -2299,17 +2299,17 @@ It shall submit the audit report under paragraph 1 to the following recipients:
 
 <sup>5</sup> It may request additional information from the audit company for the custodian bank that it requires to carry out its tasks.
 
-###### Art. 136[^273]
+###### Art. 136[^274]
 
-###### Art. 137[^274] Audit of accounts (Art. 126 para. 5 and 6 CISA)
+###### Art. 137[^275] Audit of accounts (Art. 126 para. 5 and 6 CISA)
 
 <sup>1</sup> When auditing the accounts of collective investment schemes, the information under Articles 89 paragraph 1 letters a–h and 90 CISA shall be audited.
 
 <sup>2</sup> In relation to the auditing of accounts of persons named in Article 126 paragraph 1 CISA, of the investment funds managed and of any real estate company belonging to the real estate funds or to the real estate investment companies, FINMA may regulate the details relating to form, content, periodicity, time limits and recipients of reports as well as the conduct of the audit.
 
-###### Art. 138–140[^275]
+###### Art. 138–140[^276]
 
-## Chapter 2 Supervision[^276]
+## Chapter 2 Supervision[^277]
 
 ###### Art. 141 Continuation of the collective investment scheme (Art. 96 CISA)
 
@@ -2328,33 +2328,33 @@ FINMA may determine the form for submission, specifically for the following docu
 - a. applications for authorisation in accordance with Articles 13 and 15 CISA as well as related documents;
 - b. prospectuses and key information documents;
 - c. reports of changes in accordance with Article 16 CISA as well as related documents;
-- d. annual and semi-annual reports.[^277]
+- d. annual and semi-annual reports.[^278]
 
 <sup>2</sup> It may designate a third party as the recipient of the submission.
 
 # Title 6 Final and Transitional Provisions
 
-###### Art. 143[^278]
+###### Art. 143[^279]
 
-###### Art. 144[^279] Transitional provisions to the Amendment of 6 November 2019
+###### Art. 144[^280] Transitional provisions to the Amendment of 6 November 2019
 
-<sup>1</sup> For collective investment schemes offered to retail clients prior to the entry into force of the amendment of 6 November 2019, simplified prospectuses and key investor information may continue to be used until 31 December 2022 in accordance with the requirements of Annexes 2 in the version of 1 March 2013[^280] and 3 in the version of 15 July 2011[^281].[^282]
+<sup>1</sup> For collective investment schemes offered to retail clients prior to the entry into force of the amendment of 6 November 2019, simplified prospectuses and key investor information may continue to be used until 31 December 2022 in accordance with the requirements of Annexes 2 in the version of 1 March 2013[^281] and 3 in the version of 15 July 2011[^282].[^283]
 
 <sup>2</sup> If key investor information pursuant to Annex 3 in the version of 15 July 2011 is used, including the appropriately revised presentation of the collective investment scheme’s past performance in the period to 31 December, it must be published by the fund management company and SICAV within the first 35 working days of the following year.
 
-<sup>3</sup> Within two years of the entry into force of the amendment of 6 November 2019, fund management companies and SICAVs must submit the revised fund contracts and investment regulations to FINMA for approval. In special cases, FINMA may extend this time limit.[^283]
+<sup>3</sup> Within two years of the entry into force of the amendment of 6 November 2019, fund management companies and SICAVs must submit the revised fund contracts and investment regulations to FINMA for approval. In special cases, FINMA may extend this time limit.[^284]
 
 <sup>4</sup> Exceptions which FINMA has granted on a case-by-case basis to fund management companies of investment funds for institutional investors with professional treasury operations in accordance with Article 2 paragraph 2 of the Investment Fund Ordinance (Art. 10 para. 5 CISA) continue to apply.
 
-<sup>5</sup> For structured products offered to retail clients prior to entry into force of the amendment of 6 November 2019, simplified prospectuses may continue to be used until 31 December 2022 in accordance with the requirements of Annex 4 in the version of 1 March 2013[^284].[^285]
+<sup>5</sup> For structured products offered to retail clients prior to entry into force of the amendment of 6 November 2019, simplified prospectuses may continue to be used until 31 December 2022 in accordance with the requirements of Annex 4 in the version of 1 March 2013[^285].[^286]
 
 <sup>6</sup> The duty to inform investors pursuant to Article 6*a* must be satisfied at the time of the first client contact, but in any event within two years of this Ordinance coming into force.
 
-###### Art. 144a and 144b[^286]
+###### Art. 144a and 144b[^287]
 
-###### Art. 144c[^287]
+###### Art. 144c[^288]
 
-###### Art. 144d[^288] Transitional provisions to the Amendment of 31 January 2024
+###### Art. 144d[^289] Transitional provisions to the Amendment of 31 January 2024
 
 <sup>1</sup> The fund documents of existing collective investment schemes must be adapted to the requirements of Articles 76 paragraph 4 and 106 paragraphs 4 and 5 within two years of the amendment of 31 January 2024 coming into force. The deadline is deemed to have been met on submission of the amended documents to the competent authority.
 
@@ -2368,11 +2368,7 @@ This Ordinance comes into force on 1 January 2007.
 
 Annex 1
 
-- [tab]
-
 Annex 2
-
-- [tab]
 
 Annex 3
 
@@ -2474,10 +2470,10 @@ Annex 3
 [^96]: Amended by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
 [^97]: Amended by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
 [^98]: Amended by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
-[^99]: Amended by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
-[^100]: Amended by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
-[^101]: Amended by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
-[^102]: Amended by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^99]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^100]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^101]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^102]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
 [^103]: Amended by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
 [^104]: Amended by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
 [^105]: Amended by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
@@ -2528,7 +2524,7 @@ Annex 3
 [^150]: SR 954.1
 [^151]: Repealed by No I of the O of 13 Feb. 2013, with effect from 1. March 2013 (AS 2013 607).
 [^152]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
-[^153]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
+[^153]: Repealed by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4633).
 [^154]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
 [^155]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
 [^156]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
@@ -2537,130 +2533,131 @@ Annex 3
 [^159]: Amended by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
 [^160]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
 [^161]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
-[^162]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 607). Amended by Annex 4 No 1 of the O of 25 June 2014, in force since 1 Jan. 2015 (AS 2014 2321).
-[^163]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^164]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
-[^165]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^166]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
-[^167]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^162]: The correction of 25 Nov. 2025 concerns the French text only (AS 2025 756).
+[^163]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 607). Amended by Annex 4 No 1 of the O of 25 June 2014, in force since 1 Jan. 2015 (AS 2014 2321).
+[^164]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^165]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
+[^166]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^167]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
 [^168]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
 [^169]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^170]: SR 210
-[^171]: Following the FCD of 7 June 2013, which converted SwissPost into Swiss Post Ltd under special legislation and spun off Post Finance as a private company limited by shares, the reference to postal check deposits has been irrelevant since 26 June 2013.
-[^172]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^173]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^174]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^170]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^171]: SR 210
+[^172]: Following the FCD of 7 June 2013, which converted SwissPost into Swiss Post Ltd under special legislation and spun off Post Finance as a private company limited by shares, the reference to postal check deposits has been irrelevant since 26 June 2013.
+[^173]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^174]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
 [^175]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^176]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^176]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
 [^177]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
 [^178]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^179]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
-[^180]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^181]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^179]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^180]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
+[^181]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
 [^182]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^183]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
-[^184]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^185]: Amended by No I of the O of 13 Feb. 2008, in force since 1 March 2008 (AS 2008 571).
+[^183]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^184]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
+[^185]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
 [^186]: Amended by No I of the O of 13 Feb. 2008, in force since 1 March 2008 (AS 2008 571).
-[^187]: SR 950.1
-[^188]: Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
-[^189]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^190]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^191]: Amended by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
-[^192]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^193]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
-[^194]: Amended by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
-[^195]: SR 954.1
-[^196]: Repealed by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4459).
-[^197]: Inserted by No I of the O of 29 June 2011 (AS 2011 3177). Repealed by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4459).
-[^198]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 607). Repealed by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4459).
-[^199]: Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
-[^200]: SR 952.0
-[^201]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^202]: SR 220
-[^203]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^204]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
-[^205]: Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
-[^206]: Inserted by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
+[^187]: Amended by No I of the O of 13 Feb. 2008, in force since 1 March 2008 (AS 2008 571).
+[^188]: SR 950.1
+[^189]: Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
+[^190]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^191]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^192]: Amended by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^193]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^194]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
+[^195]: Amended by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^196]: SR 954.1
+[^197]: Repealed by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4459).
+[^198]: Inserted by No I of the O of 29 June 2011 (AS 2011 3177). Repealed by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4459).
+[^199]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 607). Repealed by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4459).
+[^200]: Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
+[^201]: SR 952.0
+[^202]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^203]: SR 220
+[^204]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^205]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^206]: Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
 [^207]: Inserted by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
-[^208]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
-[^209]: Repealed by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4633).
-[^210]: Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
-[^211]: Repealed by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4459).
+[^208]: Inserted by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
+[^209]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^210]: Repealed by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4633).
+[^211]: Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
 [^212]: Repealed by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4459).
-[^213]: Inserted by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
-[^214]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^215]: SR 954.1
-[^216]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
-[^217]: Repealed by No I of the O of 13 Feb. 2013, with effect from 1 March 2013 (AS 2013 607).
-[^218]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^219]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 607). Repealed by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4459).
-[^220]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^213]: Repealed by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4459).
+[^214]: Inserted by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
+[^215]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^216]: SR 954.1
+[^217]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
+[^218]: Repealed by No I of the O of 13 Feb. 2013, with effect from 1 March 2013 (AS 2013 607).
+[^219]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^220]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 607). Repealed by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4459).
 [^221]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^222]: Inserted by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
+[^222]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
 [^223]: Inserted by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
-[^224]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^225]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 607). Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
-[^226]: SR 954.1
-[^227]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
-[^228]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^224]: Inserted by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
+[^225]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^226]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 607). Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
+[^227]: SR 954.1
+[^228]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
 [^229]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^230]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
-[^231]: SR 951.312
-[^232]: The code of conduct and guidelines can be obtained free of charge at Asset Management Association Switzerland under Self-regulation.
-[^233]: SR 951.312
-[^234]: AS 2014 4237
-[^235]: SR 951.312
-[^236]: AS 2014 4237
-[^237]: SR 210
-[^238]: SR 951.312
-[^239]: AS 2014 4237; 2020 5327
-[^240]: SR 220
-[^241]: SR 951.312
-[^242]: AS 2014 4237
-[^243]: SR 956.161
-[^244]: SR 951.312
-[^245]: AS 2014 4237; 2020 5327
-[^246]: SR 220
+[^230]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^231]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^232]: SR 951.312
+[^233]: The code of conduct and guidelines can be obtained free of charge at Asset Management Association Switzerland under Self-regulation.
+[^234]: SR 951.312
+[^235]: AS 2014 4237
+[^236]: SR 951.312
+[^237]: AS 2014 4237
+[^238]: SR 210
+[^239]: SR 951.312
+[^240]: AS 2014 4237; 2020 5327
+[^241]: SR 220
+[^242]: SR 951.312
+[^243]: AS 2014 4237
+[^244]: SR 956.161
+[^245]: SR 951.312
+[^246]: AS 2014 4237; 2020 5327
 [^247]: SR 220
-[^248]: Amended by No I of the O of 13 Feb. 2008, in force since 1 March 2008 (AS 2008 571).
-[^249]: Inserted by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
-[^250]: Inserted by No I of the O of 31 January 2024, in force since 1 March 2024 (AS 2024 73).
-[^251]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
-[^252]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^253]: Inserted by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
-[^254]: Amended by Annex No 6 of the Financial Market Audit Act of 15 Oct. 2008, in force since 1 Jan. 2009 (AS 2008 5363).
-[^255]: Inserted by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
-[^256]: SR 950.1
-[^257]: Inserted by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
-[^258]: SR 954.11
-[^259]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
-[^260]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 607). Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
-[^261]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^262]: Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
-[^263]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^264]: SR 950.11
-[^265]: Inserted by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
-[^266]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
-[^267]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 607). Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
-[^268]: Amended by Annex No 3 of the Financial Market Audit Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4295).
-[^269]: Inserted by Annex No 3 of the Financial Market Audit Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4295).
-[^270]: Amended by Annex No 3 of the Financial Market Audit Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4295).
+[^248]: SR 220
+[^249]: Amended by No I of the O of 13 Feb. 2008, in force since 1 March 2008 (AS 2008 571).
+[^250]: Inserted by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
+[^251]: Inserted by No I of the O of 31 January 2024, in force since 1 March 2024 (AS 2024 73).
+[^252]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
+[^253]: Inserted by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^254]: Inserted by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
+[^255]: Amended by Annex No 6 of the Financial Market Audit Act of 15 Oct. 2008, in force since 1 Jan. 2009 (AS 2008 5363).
+[^256]: Inserted by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
+[^257]: SR 950.1
+[^258]: Inserted by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
+[^259]: SR 954.11
+[^260]: Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
+[^261]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 607). Amended by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4633).
+[^262]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^263]: Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
+[^264]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^265]: SR 950.11
+[^266]: Inserted by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
+[^267]: Amended by No I of the O of 13 Feb. 2013, in force since 1 March 2013 (AS 2013 607).
+[^268]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 607). Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
+[^269]: Amended by Annex No 3 of the Financial Market Audit Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4295).
+[^270]: Inserted by Annex No 3 of the Financial Market Audit Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4295).
 [^271]: Amended by Annex No 3 of the Financial Market Audit Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4295).
-[^272]: SR 956.1
-[^273]: Repealed by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4633).
-[^274]: Amended by Annex No 3 of the Financial Market Audit Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4295).
-[^275]: Repealed by Annex No 6 of the Financial Market Audit Act of 15 Oct. 2008, with effect from 1 Jan. 2009 (AS 2008 5363).
-[^276]: Inserted by Annex No 3 of the Financial Market Audit Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4295).
-[^277]: Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
-[^278]: Repealed by No I of the O of 29 June 2011, with effect from 15 July 2011 (AS 2011 3177).
-[^279]: Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
-[^280]: AS 2013 607
-[^281]: AS 2011 3177
-[^282]: Amended by No II of the O of 3 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 835).
+[^272]: Amended by Annex No 3 of the Financial Market Audit Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4295).
+[^273]: SR 956.1
+[^274]: Repealed by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4633).
+[^275]: Amended by Annex No 3 of the Financial Market Audit Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4295).
+[^276]: Repealed by Annex No 6 of the Financial Market Audit Act of 15 Oct. 2008, with effect from 1 Jan. 2009 (AS 2008 5363).
+[^277]: Inserted by Annex No 3 of the Financial Market Audit Ordinance of 5 Nov. 2014, in force since 1 Jan. 2015 (AS 2014 4295).
+[^278]: Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
+[^279]: Repealed by No I of the O of 29 June 2011, with effect from 15 July 2011 (AS 2011 3177).
+[^280]: Amended by Annex 11 No 1 of the Financial Services Ordinance of 6 Nov. 2019, in force since 1 Jan. 2020 (AS 2019 4459).
+[^281]: AS 2013 607
+[^282]: AS 2011 3177
 [^283]: Amended by No II of the O of 3 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 835).
-[^284]: AS 2013 607
-[^285]: Amended by No II of the O of 3 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 835).
-[^286]: Inserted by No I of the O of 29 June 2011 (AS 2011 3177). Repealed by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4633)
-[^287]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 607). Repealed by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4633).
-[^288]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
+[^284]: Amended by No II of the O of 3 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 835).
+[^285]: AS 2013 607
+[^286]: Amended by No II of the O of 3 Dec. 2021, in force since 1 Jan. 2022 (AS 2021 835).
+[^287]: Inserted by No I of the O of 29 June 2011 (AS 2011 3177). Repealed by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4633)
+[^288]: Inserted by No I of the O of 13 Feb. 2013 (AS 2013 607). Repealed by Annex 1 No II 9 of the Financial Institutions Ordinance of 6 Nov. 2019, with effect from 1 Jan. 2020 (AS 2019 4633).
+[^289]: Inserted by No I of the O of 31 Jan. 2024, in force since 1 March 2024 (AS 2024 73).
