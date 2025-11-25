@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "111.20.1"
 title: "RÈGLEMENT du Fonds cantonal Interreg"
 lang: "fr"
-version: "2023-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2170601/html"
+version: "2025-11-26"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/111.20.1?id=20318cb6-cea7-492d-b410-6c60f0b20f9b"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34261"
 format: "portal-html"
 ---
@@ -70,9 +70,9 @@ arrête
 
 <sup>1</sup> Les décisions sont annoncées comme telles et mentionnent les voies et délais de recours.
 
-###### Art. 7 Compétences[^5] – a) Chef de département
+###### Art. 7 Compétences[^5] – Le Département
 
-<sup>1</sup> Le chef du Département de l'enseignement et de la formation professionnelle en charge des affaires transfrontalières (ci-après : le chef de département) statue sur le financement des projets.
+<sup>1</sup> Le Département en charge des affaires transfrontalières pour le Conseil d'Etat (ci-après:le Département) statue sur le financement des projets.
 
 <sup>2</sup> L'aide maximale octroyée est de Fr. 100'000.- par projet.
 
@@ -81,10 +81,10 @@ arrête
 <sup>1</sup> L'OAE, en charge du suivi des affaires transfrontalières, dispose des compétences suivantes :
 
 - a. gérer le Fonds ;
-- b. présenter, si nécessaire avec l'avis des services cantonaux concernés, les projets requis au chef de département pour approbation ;
+- b. présenter, si nécessaire avec l'avis des services cantonaux concernés, les projets requis au Département pour approbation.
 - c. valider et signer les documents administratifs et financiers dans les limites de ses compétences (signature collective à deux) ;
 - d. verser les aides au bénéficiaire ;
-- e. informer le chef de département sur l'avancement des projets significatifs et lui fournir périodiquement un rapport sur les aides octroyées au travers du Fonds ;
+- e. informer le Département sur l'avancement des projets significatifs et lui fournir périodiquement un rapport sur les aides octroyées au travers du Fonds
 - f. informer semestriellement le département en charge des finances[^7] sur la situation des engagements.
 
 ###### Art. 9 Vérifications
@@ -109,7 +109,7 @@ arrête
 
 ###### Art. 12 Entrée en vigueur[^8]
 
-<sup>1</sup> Le chef du Département de l'enseignement et de la formation professionnelle est chargé de l'exécution du présent règlement, qui entre en vigueur le 1<sup>er</sup> mai 2023.
+<sup>1</sup> Le Département est chargé de l'exécution du présent règlement, qui entre en vigueur dès le 1er mai 2023.
 
 [^1]: Loi fédérale du 06.10.2006 sur la politique régionale, RS 901.0
 [^2]: Décret du 09.03.1999 accordant un crédit pour le financement d'Interreg (BLV 111.20.090399.1)
