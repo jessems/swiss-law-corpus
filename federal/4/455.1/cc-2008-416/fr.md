@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordonnance du 23 avril 2008 sur la protection des animaux (OPAn)"
 short: "OPAn"
 lang: "fr"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2008-416-20250201-fr-xml-4.xml"
+version: "2025-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20251127/fr/xml/fedlex-data-admin-ch-eli-cc-2008-416-20251127-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection des animaux
 
 (OPAn)
 
-du 23 avril 2008 (État le 1<sup>er</sup> février 2025)
+du 23 avril 2008 (État le 27 novembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -1168,7 +1168,7 @@ Une autorisation est requise pour la détention par des particuliers des animaux
 - c. ornithorynque, échnidés; tatous; fourmiliers; porcs-épics; paresseux, athérures;
 - d. bec-en-sabot du Nil, kiwis, ratites, manchots, pélicans, cormorans, anhingas, échassiers, flamants, grues, limicoles, psittacidés de grande taille (aras et cacatoès); tous les rapaces, serpentaires (ou secrétaires), engoulevents, sternes, colibris, trogons, calaos, nectariniidés, paradisiers; oiseaux des tropiques; plongeons, nyctimènes, fous, frégates; grandes outardes; alcidés;
 - e.[^125] poissons en liberté dépassant la taille de 1 m, à l’exception des espèces indi-gènes mentionnées dans la législation sur la pêche; requins et raies;
-- f.[^126] tortues marines (*Chelonoiidae, Dermochelyidae*); tortues géantes des Galapagos, tortues géantes des Seychelles (*Chelonoidis nigra*, *Dipsochelys* spp.); tortues sillonnées (*Geochelone [Centrochelys] sulcata*); tortues alligators (*Chelydridae*), tortues à cou de serpent (*Chelidae*), pélomédusidés (*Pelomedusidae*); tortues molles de grande taille (*Amyda cartilaginea, Aspideretes nigricans, Chitra* spp., *Pelochelys* spp., *Rafetus* spp., *Trionyx triunguis*); prodocnémides à front sillonné de grande taille (*Podocnemis expansa*); émydes fluviales d’Asie (*Batagur borneensis, Orlitia borneensis*); tous les crocodiliens (*Crocodylia*); sphénodons (*Sphenodon* spp.), iguanes terrestres (*Conolophus* spp.), iguane marin (*Amblyrhynchus cristatus*); iguanes tégus et varans dont la longueur totale dépasse 1 m à l’âge adulte, varan aquatique de Mitchell (*Varanus mitchelli*), varan des mangroves (*Varanus semiremex*); hélodermes (*Heloderma*); tous les caméléons (*Chamaeleonidae*); hydrosaures (*Hydrosau**rus* spp.); dragons volants (*Draco* spp.); diable cornu (*Moloch horridus*); boïdés qui dépassent 3 m à l’âge adulte, à l’exclusion des boas constrictors (*Boa constrictor*);
+- f.[^126] tortues marines (*Chelonoiidae, Dermochelyidae*); tortues géantes des Galapagos, tortues géantes des Seychelles (*Chelonoidis nigra*, *Dipsochelys* spp.); tortues sillonnées (*Geochelone [Centrochelys] sulcata*); tortues alligators (*Chelydridae*), tortues à cou de serpent (*Chelidae*), pélomédusidés (*Pelomedusidae*); tortues molles de grande taille (*Amyda cartilaginea, Aspideretes nigricans, Chitra* spp., *Pelochelys* spp., *Rafetus* spp., *Trionyx triunguis*); prodocnémides à front sillonné de grande taille (*Podocnemis expansa*); émydes fluviales d’Asie (*Batagur borneensis, Orlitia borneensis*); tous les crocodiliens (*Crocodylia*); sphénodons (*Sphenodon* spp.), iguanes terrestres (*Conolophus* spp.), iguane marin (*Amblyrhynchus cristatus*); iguanes tégus et varans dont la longueur totale dépasse 1 m à l’âge adulte, varan aquatique de Mitchell (*Varanus mitchelli*), varan des mangroves (*Varanus semiremex*); hélodermes (*Heloderma*); tous les caméléons (*Chamaeleonidae*); hydrosaures (*Hydrosaurus* spp.); dragons volants (*Draco* spp.); diable cornu (*Moloch horridus*); boïdés qui dépassent 3 m à l’âge adulte, à l’exclusion des boas constrictors (*Boa constrictor*);
 - g. grenouilles goliaths; salamandres géantes;
 - h.[^127] les serpents qui ont un appareil venimeux et qui peuvent utiliser leur venin (serpents venimeux); sont réservées les espèces non dangereuses de serpents venimeux dont la liste est dressée par l’OSAV dans une ordonnance.
 
@@ -3245,7 +3245,7 @@ Tableau 9
 |  | Semaine <br>de vie | jusqu’à la fin de la 10<sup>e</sup> | à partir de la 11<sup>e</sup> jusqu’au début de la ponte | jusqu’à 2 kg | plus de 2 kg |  |
 | 2 Surfaces sur lesquelles les animaux peuvent se déplacer, par animal<sup>7</sup> dans les unités de détention comportant |  |  |  |  |  |  |
 | 21 jusqu’à 150 animaux: nbre (n) d’animaux/m<sup>2</sup> | n | 14 | 9,3 | 7 | 6 | – |
-| 22 plus de 150 animaux: nbre (n) d’animaux/m<sup>2</sup> | n | 15 | surface grillagée: 16,4 surface recouverte de litière: 10,3 | surface grillagée: 12,5 surface grillagée: 3,5 |  | – |
+| 22 plus de 150 animaux: nbre (n) d’animaux/m<sup>2</sup> | n | 15 | surface grillagée: 16,4 surface recouverte de litière: 10,3 | surface grillagée: 12,5 surface recouverte de litière: 3,5 |  | – |
 | 3 Surfaces sur lesquelles les animaux peuvent se déplacer, par animal<sup>7</sup> dans les unités de détention<sup>8</sup> comportant |  |  |  |  |  |  |
 | 31 jusqu’à 20 animaux: densité d’occupation: poids/m<sup>2</sup> | kg | – | – | – | – | 15 |
 | 32 21–40 animaux: densité d’occupation: poids/m<sup>2</sup> | kg | – | – | – | – | 20 |
