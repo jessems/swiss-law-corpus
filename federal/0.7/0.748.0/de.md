@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt"
 lang: "de"
-version: "2024-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20241128/de/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20241128-de-xml-3.xml"
+version: "2025-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20251127/de/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20251127-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 6. Februar 1947
 
 In Kraft getreten für die Schweiz am 4. April 1947
 
-(Stand am 28. November 2024)
+(Stand am 27. November 2025)
 
 *Einleitung*
 
@@ -56,7 +56,7 @@ Für die Zwecke dieses Übereinkommens gelten als Hoheitsgebiet eines Staates di
 - c) Ein Staatsluftfahrzeug eines Vertragsstaates darf das Hoheitsgebiet eines anderen Staates nur überfliegen oder dort landen, wenn es eine Bewilligung durch besondere Vereinbarung oder auf andere Weise erhalten hat und nur gemäss den in dieser Bewilligung festgesetzten Bedingungen.
 - d) Die Vertragsstaaten verpflichten sich, beim Erlassen von Vorschriften für ihre Staatsluftfahrzeuge auf die Sicherheit des Verkehrs der Privatluftfahrzeuge gebührend Rücksicht zu nehmen.
 
-###### Art. 3<sup>bis</sup>[^2]
+###### Art. 3<sup>bis</sup> [^2]
 
 - a) Die Vertragsstaaten anerkennen, dass sich jeder Staat der Anwendung von Waffen gegen im Flug befindliche Zivilluftfahrzeuge enthalten muss und dass im Falle des Abfangens das Leben der Personen an Bord und die Sicherheit des Luftfahrzeuges nicht gefährdet werden dürfen. Diese Bestimmung ist nicht so auszulegen, als ändere sie in irgendeiner Weise die in der Charta der Vereinten Nationen[^3] niedergelegten Rechte und Pflichten der Staaten.
 - b) Die Vertragsstaaten anerkennen, dass jeder Staat in Ausübung seiner Souveränität berechtigt ist, die Landung eines Zivilluftfahrzeuges auf einem bezeichneten Flughafen zu verlangen, wenn dieses unbefugt sein Hoheitsgebiet überfliegt oder wenn ausreichende Gründe für die Schlussfolgerung vorliegen, dass es zu Zwecken benützt wird, die mit den Zielen dieses Übereinkommens unvereinbar sind; er kann einem solchen Luftfahrzeug auch alle sonstigen Anweisungen erteilen, um derartige Verletzungen zu beenden. Zu diesem Zweck können sich die Vertragsstaaten aller geeigneten Mittel bedienen, die im Einklang mit den einschlägigen Regeln des Völkerrechts stehen, einschliesslich der einschlägigen Bestimmungen dieses Übereinkommens, insbesondere mit Absatz a dieses Artikels. Jeder Vertragsstaat erklärt sich einverstanden, seine geltenden Vorschriften über das Abfangen von Zivilluftfahrzeugen zu veröffentlichen.
@@ -638,7 +638,7 @@ Zwanzigste Auflage, Juli 2018
 
 Teil II: Beilage und Zusätze
 
-Letzte Änderung: Nr. 81, anwendbar seit 28. November 2024
+Letzte Änderung: Nr. 82, anwendbar seit 27. November 2025
 
 Anhang 4
 
@@ -700,7 +700,7 @@ Erleichterungen der Luftfahrt (Facilitation)
 
 Sechzehnte Auflage, Juli 2022, anwendbar seit 18. November 2022
 
-Letzte Änderung: –
+Letzte Änderung: Nr. 30, anwendbar seit 11. Juli 2025
 
 Anhang 10
 
@@ -710,19 +710,19 @@ Volume I: Radionavigationshilfen
 
 Siebte Auflage, Juli 2018
 
-Letzte Änderung: Nr. 92, anwendbar seit 5. November 2020
+Letzte Änderung: Nr. 94, anwendbar seit 27. November 2025
 
 Volume II: Kommunikationsverfahren, inkl. jener mit Eigenschaften der Flugsicherungsverfahren
 
 Siebte Auflage, Juli 2016
 
-Letzte Änderung: Nr. 93, anwendbar seit 28. November 2024
+Letzte Änderung: Nr. 94, anwendbar seit 27. November 2025
 
 Volume III: Kommunikationssysteme (Teil 1 – Kommunikationssysteme digitaler Daten; Teil 2 – Sprachgestützte Kommunikationssysteme)
 
 Zweite Auflage, Juli 2007
 
-Letzte Änderung: Nr. 92, anwendbar seit 28. November 2024
+Letzte Änderung: Nr. 93, anwendbar seit 27. November 2025
 
 Volume IV: Überwachungs- und Antikollisionssysteme
 
@@ -734,7 +734,7 @@ Volume V: Anwendungsspektrum aeronautischer Frequenzen
 
 Dritte Auflage, Juli 2013, anwendbar seit 14. November 2013
 
-Letzte Änderung: –
+Letzte Änderung: Nr. 91, anwendbar seit 27. November 2025
 
 Anhang 11
 
@@ -742,7 +742,7 @@ Luftverkehrsdienste (ATC, Luftraumüberwachung)
 
 Fünfzehnte Auflage, Juli 2018
 
-Letzte Änderung: Nr. 53, anwendbar seit 28. November 2024
+Letzte Änderung: Nr. 54, anwendbar seit 27. November 2025
 
 Anhang 12
 
@@ -768,7 +768,7 @@ Volume I: Konzeption und technischer Betrieb von Flugplätzen
 
 Neunte Auflage, Juli 2022, anwendbar seit 3. November 2022
 
-Letzte Änderung: –
+Letzte Änderung: Nr. 18, anwendbar seit 27. November 2025
 
 Volume II: Helikopterlandeplätze
 
@@ -782,7 +782,7 @@ Flugverkehrsinformationsdienste
 
 Sechszehnte Auflage, Juli 2018
 
-Letzte Änderung: Nr. 43, anwendbar seit 28. November 2024
+Letzte Änderung: Nr. 44, anwendbar seit 27. November 2025
 
 Anhang 16
 
@@ -838,7 +838,7 @@ Letzte Änderung: –
 
 2. Die Anhänge und ihre Änderungen werden nicht in der Amtlichen Sammlung des Bundesrechts veröffentlicht und werden nicht in die Landessprachen übersetzt. Eine Ausnahme bildet das Französische, welches eine offizielle Sprache der Internationalen Zivilluftfahrtorganisation (ICAO) ist.
 
-3. Die Anhänge werden auf der Website des Bundesamtes für Zivilluftfahrt (BAZL) publiziert[^16]. Sie können zudem bei der Internationalen Zivilluftfahrtorganisation (ICAO) kostenpflichtig bezogen werden.
+3. Die Anhänge werden auf der Website des Bundesamtes für Zivilluftfahrt (BAZL)[^16] publiziert. Sie können zudem bei der Internationalen Zivilluftfahrtorganisation (ICAO) kostenpflichtig bezogen werden.
 
 Geltungsbereich am 29. Mai 2024
 
@@ -1054,19 +1054,19 @@ Bei der Hinterlegung der Ratifikationsurkunde am 6. Februar 1947 gab die Schweiz
 Meine Regierung hat mich beauftragt, Ihnen bekanntzugeben dass die schweizerischen Behörden mit den Behörden des Fürstentums Liechtenstein vereinbart haben, dass das Abkommen ebenfalls auf das Fürstentum Liechtenstein Anwendung findet, solange der Vertrag vom 29. März 1923[^17] über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet in Kraft steht.
 
 [^1]: Konsolidierte Version (AS 1971 1301).
-[^2]: Eingefügt durch das Prot. vom 10. Mai 1984, von der BVers genehmigt am 2. Dez. 1985, für die Schweiz in Kraft seit 1. Okt. 1998 (AS 2004 3999 3997; BBl 1985 II 185).
+[^2]: Eingefügt durch das Prot. vom 10. Mai 1984, von der BVers genehmigt am 2. Dez. 1985, für die Schweiz in Kraft seit 1. Okt. 1998 (AS 2004 3999, 3997; BBl 1985 II 185).
 [^3]: SR 0.120
 [^4]: SR 0.232.01, SR 0.232.02
 [^5]: Fassung gemäss Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956, für die Schweiz in Kraft seit 16. Mai 1958 (AS 1958 283; BBl 1955 II 495).
-[^6]: Bereinigt durch das Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956 (AS 1957 202; BBl 1955 II 495) und vom 15. Sept. 1962, genehmigt durch die BVers am 19. Juli 1963, für die Schweiz in Kraft seit 11. Sept. 1975 (AS 1976 496, BBl 1963 II 192).
+[^6]: Bereinigt durch das Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956 (AS 1957 202; BBl 1955 II 495) und vom 15. Sept. 1962, genehmigt durch die BVers am 19. Juli 1963, für die Schweiz in Kraft seit 11. Sept. 1975 (AS 1976 496; BBl 1963 II 192).
 [^7]: Fassung gemäss Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956, für die Schweiz in Kraft seit 12. Dez. 1956 (AS 1957 202; BBl 1955 II 495).
 [^8]: Fassung des zweiten Satzes gemäss Prot. vom 26. Okt. 1990, für die Schweiz in Kraft seit 28. Nov. 2002 (AS 2004 3999).
 [^9]: Fassung gemäss Prot. vom 6. Okt. 1989, für die Schweiz in Kraft seit 18. April 2005 (AS 2005 3335).
 [^10]: Fassung gemäss Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956, für die Schweiz in Kraft seit 12. Dez. 1956 (AS 1957 202; BBl 1955 II 495).
 [^11]: SR 0.748.111.2
-[^12]: Eingefügt durch das Prot. vom 6. Okt. 1980, von der BVers genehmigt am 26. Nov. 1984, für die Schweiz in Kraft seit 20. Juni 1997 (AS 2004 3999 3995; BBl 1984 I 665).
+[^12]: Eingefügt durch das Prot. vom 6. Okt. 1980, von der BVers genehmigt am 26. Nov. 1984, für die Schweiz in Kraft seit 20. Juni 1997 (AS 2004 3999, 3995; BBl 1984 I 665).
 [^13]: Heute: Internationaler Gerichtshof (Art. 37 des Statuts des Internationalen Gerichtshofs – SR 0.193.501).
 [^14]: Heute: Internationaler Gerichtshof (Art. 37 des Statuts des Internationalen Gerichtshofs –SR 0.193.501).
 [^15]: Fassung gemäss Prot. vom 30. Sept. 1977, von der BVers genehmigt am 12. Dez. 1979, für die Schweiz in Kraft seit 17. Aug. 1999 (AS 2004 3999, 3993; BBl 1979 II 1).
-[^16]: Link zum Text der Anhänge: www.bazl.admin.ch > Themen > Rechtliche Grundlagen > Anhänge zur Konvention der ICAO.
+[^16]: www.bazl.admin.ch > Themen > Rechtliche Grundlagen > Internationale Zivilluftfahrt Organisation > Anhänge zur Konvention der ICAO.
 [^17]: SR 0.631.112.514

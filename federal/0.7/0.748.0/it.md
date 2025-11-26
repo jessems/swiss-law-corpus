@@ -4,14 +4,14 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convenzione del 7 dicembre 1944 relativa all'aviazione civile internazionale"
 lang: "it"
-version: "2024-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20241128/it/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20241128-it-xml-3.xml"
+version: "2025-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20251127/it/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20251127-it-xml-2.xml"
 format: "akn"
 ---
 
 0.748.0
 
-<sup></sup>
+CS **13** 569; ed. franc. FF **1946** III 583
 
 Traduzione
 
@@ -19,7 +19,7 @@ Convenzione<br>relativa all’aviazione civile internazionale<sup>[^1]</sup>
 
 Conchiusa a Chicago il 7 dicembre 1944<br>Approvata dall’Assemblea federale il 13 dicembre 1946<br>Ratificazione depositata dalla Svizzera il 6 febbraio 1947<br>Entrata in vigore per la Svizzera il 4 aprile 1947
 
-(Stato 28 novembre 2024)
+(Stato 27 novembre 2025)
 
 *Preambolo*
 
@@ -50,7 +50,7 @@ Ai fini della presente Convenzione, per territorio di uno Stato s’intendono le
 - c) Nessun aeromobile di Stato di uno Stato contraente può sorvolare il territorio di un altro Stato od atterrarvi salvo autorizzazione data mediante accordo speciale o in altro modo e conformemente alle condizioni di tale autorizzazione.
 - d) Nell’emanare le norme applicabili ai loro aeromobili di Stato, gli Stati contraenti s’impegnano a tener debitamente conto della sicurezza della navigazione degli aeromobili civili.
 
-###### Art. 3<sup>bis</sup>[^2]
+###### Art. 3<sup>bis</sup> [^2]
 
 - a) Gli Stati contraenti riconoscono che ogni Stato deve astenersi dal ricorrere all’impiego delle armi contro gli aeromobili civili in volo e che in caso di intercettamento la vita delle persone che si trovano a bordo degli aeromobili e la sicurezza degli aeromobili non devono essere messe in pericolo. Questa disposizione non dovrà essere interpretata come modificante in qualsivoglia maniera i diritti e gli obblighi degli Stati in virtù della Carta delle Nazioni Unite[^3].
 - b) Gli Stati contraenti riconoscono che ogni Stato, nell’esercizio della sua sovranità, ha diritto di esigere l’atterraggio, a un aeroporto designato, di un aeromobile civile che, senza autorizzazione, sorvola il suo territorio o se vi sono ragionevoli motivi per concludere che venga utilizzato per fini incompatibili con gli scopi della presente Convenzione; esso può anche impartire a questo aeromobile qualsivoglia altra istruzione che ponga fine a queste violazioni. A tale scopo, gli Stati contraenti possono ricorrere a ogni mezzo appropriato compatibile con le pertinenti norme del diritto internazionale, ivi comprese le disposizioni pertinenti della presente Convenzione, nello specifico il paragrafo a del presente articolo. Ogni Stato contraente conviene di pubblicare i suoi regolamenti in vigore per l’intercettamento degli aeromobili civili.
@@ -634,7 +634,7 @@ Ventesima edizione, luglio 2018
 
 Parte II: Appendici e supplementi
 
-Ultimo emendamento: n. 81, applicabile dal 28 novembre 2024
+Ultimo emendamento: n. 82, applicabile dal 27 novembre 2025
 
 Allegato 4
 
@@ -696,7 +696,7 @@ Facilitazioni
 
 Sedicesima edizione, luglio 2022, applicabile dal 18 novembre 2022
 
-Ultimo emendamento: –
+Ultimo emendamento: n. 30, applicabile dall’11 luglio 2025
 
 Allegato 10
 
@@ -706,19 +706,19 @@ Volume I: Aiuti di radionavigazione
 
 Settima edizione, luglio 2018
 
-Ultimo emendamento: n. 92, applicabile dal 5 novembre 2020
+Ultimo emendamento: n. 94, applicabile dal 27 novembre 2025
 
 Volume II: Procedure di comunicazione
 
 Settima edizione, luglio 2016
 
-Ultimo emendamento: n. 93, applicabile dal 28 novembre 2024
+Ultimo emendamento: n. 94, applicabile dal 27 novembre 2025
 
 Volume III: Sistemi di comunicazione (Parte 1: Sistemi di comunicazione di dati digitali; Parte 2: Sistemi di comunicazione vocale)
 
 Seconda edizione, luglio 2007
 
-Ultimo emendamento: n. 92, applicabile dal 28 novembre 2024
+Ultimo emendamento: n. 93, applicabile dal 27 novembre 2025
 
 Volume IV: Sistemi di sorveglianza e anticollisione
 
@@ -730,7 +730,7 @@ Volume V: Impiego dello spettro delle radiofrequenze
 
 Terza edizione, luglio 2013, applicabile dal 14 novembre 2013
 
-Ultimo emendamento: –
+Ultimo emendamento: n. 91, applicabile dal 27 novembre 2025
 
 Allegato 11
 
@@ -738,7 +738,7 @@ Servizi del traffico aereo
 
 Quindicesima edizione, luglio 2018
 
-Ultimo emendamento: n. 53, applicabile dal 28 novembre 2024
+Ultimo emendamento: n. 54, applicabile dal 27 novembre 2025
 
 Allegato 12
 
@@ -764,7 +764,7 @@ Volume I: Pianificazione ed esercizio degli aerodromi
 
 Nona edizione, luglio 2022, applicabile dal 3 novembre 2022
 
-Ultimo emendamento: –
+Ultimo emendamento: n. 18, applicabile dal 27 novembre 2025
 
 Volume II: Eliporti
 
@@ -778,7 +778,7 @@ Servizio di informazioni aeronautiche
 
 Sedicesima edizione, luglio 2018
 
-Ultimo emendamento: n. 43, applicabile dal 28 novembre 2024
+Ultimo emendamento: n. 44, applicabile dal 27 novembre 2025
 
 Allegato 16
 
@@ -834,7 +834,7 @@ Ultimo emendamento: –
 
 2. Gli allegati e i loro emendamenti non sono né pubblicati nella Raccolta ufficiale delle leggi federali né tradotti nelle lingue nazionali, ad eccezione del francese che è una lingua ufficiale dell’Organizzazione per l’aviazione civile internazionale (OACI).
 
-3. Il testo degli allegati e dei loro emendamenti è accessibile sul sito Internet dell’Ufficio federale dell’aviazione civile (UFAC)[^17]. Può essere anche acquistato presso l’OACI.
+3. Gli allegati sono pubblicati sul sito Internet dell’Ufficio federale dell’aviazione civile (UFAC)[^17]. Possono inoltre essere acquistati presso l’OACI.
 
 Campo d’applicazione il 29 maggio 2024
 
@@ -1039,7 +1039,7 @@ Campo d’applicazione il 29 maggio 2024
 | Yemen | 17 aprile | 1964 A | 17 maggio | 1964 |
 | Zambia | 30 ottobre | 1964 A | 29 novembre | 1964 |
 | Zimbabwe | 11 febbraio | 1981 A | 13 marzo | 1981 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo in inglese può essere consultato sul sito Internet del Governo degli Stati Uniti: www.state.gov/convention-on-international-civil-aviation-chicago, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo in inglese può essere consultato sul sito Internet del Governo degli Stati Uniti: www.state.gov/convention-on-international-civil-aviation-chicago , oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Dal 4 apr. 1947 al 30 giu. 1997, la Conv. era applicabile a Hong Kong che faceva parte del territorio del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 3 giu. 1997, dal 1° lug. 1997 la Conv. è applicabile anche alla RAS Hong Kong. |  |  |  |  |
 | <sup>b</sup> In base a una dichiarazione della Repubblica Popolare Cinese dell’8 dic. 1999, dal <br>20 dic. 1999 la Conv. è applicabile alla Regione amministrativa speciale (RAS) di Macao. |  |  |  |  |
 
@@ -1051,7 +1051,7 @@ All’atto del deposito dello strumento di ratificazione, il 6 febbraio 1947, la
 
 «Il mio Governo mi ha incaricato di notificarvi che le autorità svizzere hanno convenuto con le autorità del Principato del Liechtenstein che la convenzione s’applicherà parimenti a detto Principato fintanto che vigerà il trattato di unione doganale conchiuso il 29 marzo 1923[^18] tra la Confederazione Svizzera e il Principato del Liechtenstein».
 
-[^1]: CS 13 569; ed. franc. FF 1946 III 583 Versione consolidata (RU 1971 1296).
+[^1]: Versione consolidata (RU 1971 1296).
 [^2]: Introdotto dal Prot. del 10 mag. 1984, approvato dall’AF il 2 dic. 1985, in vigore per la Svizzera dal 1° ott. 1998 (RU 2004 3999 3997; FF 1985 II 174).
 [^3]: RS 0.120
 [^4]: RS 0.232.01,0.232.02
@@ -1067,5 +1067,5 @@ All’atto del deposito dello strumento di ratificazione, il 6 febbraio 1947, la
 [^14]: Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte internazionale di giustizia – RS 0.193.501).
 [^15]: Ora: Corte internazionale di giustizia (art. 37 dello Statuto della Corte internazionale di giustizia – RS 0.193.501).
 [^16]: Emendato dal Prot. del 30 set. 1977, approvato dall’AF il 12 dic. 1979, in vigore per la Svizzera dal 17 ago. 1999 (RU 2004 3999 3993; FF 1979 II 1).
-[^17]: www.bazl.admin.ch > Temi > Basi legali > Allegati della Convenzione dell'OACI.
+[^17]: www.bazl.admin.ch > Temi > Basi legali > Organizzazione dell’aviazione civile internazionale > Allegati della Convenzione dell’OACI.
 [^18]: RS 0.631.112.514

@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convention du 7 décembre 1944 relative à l'aviation civile internationale"
 lang: "fr"
-version: "2024-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20241128/fr/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20241128-fr-xml-3.xml"
+version: "2025-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20251127/fr/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20251127-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instruments de ratification déposés par la Suisse le 6 février 1947
 
 Entrée en vigueur pour la Suisse le 4 avril 1947
 
-(État le 28 novembre 2024)
+(État le 27 novembre 2025)
 
 *Préambule*
 
@@ -56,7 +56,7 @@ Aux fins de la présente Convention, il faut entendre par territoire d’un Éta
 - c) Aucun aéronef d’État d’un État contractant ne peut survoler le territoire d’un autre État ou y atterrir, sauf autorisation donnée par voie d’accord spécial ou de toute autre manière et conformément aux conditions de cette autorisation.
 - d) Les États contractants s’engagent à tenir dûment compte de la sécurité de la navigation des aéronefs civils lorsqu’ils établissent des règlements pour leurs aéronefs d’État.
 
-###### Art. 3<sup>bis</sup>[^3]
+###### Art. 3<sup>bis</sup> [^3]
 
 - a) Les États contractants reconnaissent que chaque État doit s’abstenir de recourir à l’emploi des armes contre les aéronefs civils en vol et qu’en cas d’interception, la vie des personnes se trouvant à bord des aéronefs et la sécurité des aéronefs ne doivent pas être mises en danger. Cette disposition ne saurait être interprétée comme modifiant de quelque manière que ce soit les droits et obligations des États en vertu de la Charte des Nations Unies[^4].
 - b) Les États contractants reconnaissent que chaque État, dans l’exercice de sa souveraineté, est en droit d’exiger l’atterrissage, à un aéroport désigné, d’un aéronef civil qui, sans titre, survole son territoire ou s’il y a des motifs raisonnables de conclure qu’il est utilisé à des fins incompatibles avec les buts de la présente Convention; il peut aussi donner à cet aéronef toutes autres instructions pour mettre fin à ces violations. À cet effet, les États contractant peuvent recourir à tous moyens appropriés compatibles avec les règles pertinentes du droit international, y compris les dispositions pertinentes de la présente Convention, spécifiquement l’al. a du présent article. Chaque État contractant convient de publier ses règlements en vigueur pour l’interception des aéronefs civils.
@@ -252,7 +252,7 @@ Chaque État contractant s’engage à prêter son concours pour atteindre le pl
 - j) formalités de douane et d’immigration;
 - k) aéronefs en détresse et enquêtes sur les accidents;
 
-et, lorsqu’il paraît approprié de le faire, de tout autre sujet intéressant la sécurité a régularité et l’efficacité de la navigation aérienne.
+et, lorsqu’il paraît approprié de le faire, de tout autre sujet intéressant la sécurité, la régularité et l’efficacité de la navigation aérienne.
 
 ###### Art. 38 Dérogation aux normes et aux procédures internationales
 
@@ -638,7 +638,7 @@ Vingtième édition, juillet 2018
 
 Partie II: Appendices et suppléments
 
-Dernier amendement: n<sup>o</sup> 81, applicable depuis le 28 novembre 2024
+Dernier amendement: n<sup>o</sup> 82, applicable depuis le 27 novembre 2025
 
 Annexe 4
 
@@ -652,7 +652,7 @@ Annexe 5
 
 Unités de mesure à utiliser dans l’exploitation en vol et au sol
 
-Cinquième édition, juillet 2010, applicable depuis le 10 novembre 2010
+Cinquième édition, juillet 2010, applicable depuis le 18 novembre 2010
 
 Dernier amendement: –
 
@@ -700,7 +700,7 @@ Facilitation
 
 Seizième édition, juillet 2022, applicable depuis le 18 novembre 2022
 
-Dernier amendement: –
+Dernier amendement: n<sup>o</sup> 30, applicable depuis le 11 juillet 2025
 
 Annexe 10
 
@@ -710,19 +710,19 @@ Volume I: Aides radio à la navigation
 
 Septième édition, juillet 2018
 
-Dernier amendement: n<sup>o</sup> 92, applicable depuis le 5 novembre 2020
+Dernier amendement: n<sup>o</sup> 94, applicable depuis le 27 novembre 2025
 
 Volume II: Procédures de télécommunication, y compris celles qui ont le caractère de procédures pour les services de navigation aérienne
 
 Septième édition, juillet 2016
 
-Dernier amendement: n<sup>o</sup> 93, applicable depuis le 28 novembre 2024
+Dernier amendement: n<sup>o</sup> 94, applicable depuis le 27 novembre 2025
 
 Volume III: Systèmes de télécommunication (Partie 1 – Systèmes de communication de données numériques; Partie 2 – Systèmes de communications vocales)
 
 Deuxième édition, juillet 2007
 
-Dernier amendement: n<sup>o</sup> 92, applicable depuis le 28 novembre 2024
+Dernier amendement: n<sup>o</sup> 93, applicable depuis le 27 novembre 2025
 
 Volume IV: Systèmes de surveillance et anticollision
 
@@ -734,7 +734,7 @@ Volume V: Emploi du spectre des radiofréquences aéronautiques
 
 Troisième édition, juillet 2013, applicable depuis le 14 novembre 2013
 
-Dernier amendement: –
+Dernier amendement: n<sup>o</sup> 91, applicable depuis le 27 novembre 2025
 
 Annexe 11
 
@@ -742,7 +742,7 @@ Services de la circulation aérienne
 
 Quinzième édition, juillet 2018
 
-Dernier amendement: n<sup>o</sup> 53, applicable depuis le 28 novembre 2024
+Dernier amendement: n<sup>o</sup> 54, applicable depuis le 27 novembre 2025
 
 Annexe 12
 
@@ -768,7 +768,7 @@ Volume I: Conception et exploitation technique des aérodromes
 
 Neuvième édition, juillet 2022, applicable depuis le 3 novembre 2022
 
-Dernier amendement: –
+Dernier amendement: n<sup>o</sup> 18, applicable depuis le 27 novembre 2025
 
 Volume II: Hélistations
 
@@ -782,7 +782,7 @@ Services d’information aéronautique
 
 Seizième édition, juillet 2018
 
-Dernier amendement: n<sup>o</sup> 43, applicable depuis le 28 novembre 2024
+Dernier amendement: n<sup>o</sup> 44, applicable depuis le 27 novembre 2025
 
 Annexe 16
 
@@ -838,7 +838,7 @@ Dernier amendement: –
 
 2. Les annexes et leurs amendements ne sont pas publiés dans le Recueil officiel du droit fédéral ni traduits dans les langues nationales suisses, à l’exception du français qui est une langue officielle de l’Organisation de l’aviation civile internationale (OACI).
 
-3. Le texte des annexes et de leurs amendements est accessible sur le site web de l’office fédéral de l’aviation civile (OFAC)[^18]. Il peut d’autre part être obtenu contre paiement auprès de l’OACI.
+3. Le texte des annexes et de leurs amendements est accessible sur le site web de l’Office fédéral de l’aviation civile (OFAC)[^18]. Il peut d’autre part être obtenu contre paiement auprès de l’OACI.
 
 Champ d’application le 29 mai 2024
 
@@ -1043,7 +1043,7 @@ Champ d’application le 29 mai 2024
 | Yémen | 17 avril | 1964 A | 17 mai | 1964 |
 | Zambie | 30 octobre | 1964 A | 29 novembre | 1964 |
 | Zimbabwe | 11 février | 1981 A | 13 mars | 1981 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet des États-Unis d’Amérique, dépositaire de cette convention: www.state.gov/convention-on-international-civil-aviation-chicago, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 4 avril 1947 au 30 juin 1997, la convention était applicable à Hong Kong dû à son appartenance au territoire du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 3 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> 1<sup>er</sup> avril 1947: Entrée en vigueur. En vertu d’une déclaration de la République populaire de Chine du 8 déc. 1999, la Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc. 1999. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet des États-Unis d’Amérique, dépositaire de cette convention: www.state.gov/convention-on-international-civil-aviation-chicago , ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 4 avril 1947 au 30 juin 1997, la convention était applicable à Hong Kong dû à son appartenance au territoire du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 3 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> 1<sup>er</sup> avril 1947: Entrée en vigueur. En vertu d’une déclaration de la République populaire de Chine du 8 déc. 1999, la Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir du 20 déc. 1999. |  |  |  |  |
 
 Réserves et déclarations
 
@@ -1070,5 +1070,5 @@ Lors du dépôt de son instrument de ratification, le 6 février 1947, la Suisse
 [^15]: Actuellement: Cour internationale de justice (art. 37 du statut de la Cour internationale de justice, RS 0.193.501).
 [^16]: Actuellement: Cour internationale de justice (art. 37 du statut de la Cour internationale de justice, RS 0.193.501).
 [^17]: Amendé par le prot. du 30 sept. 1977, approuvé par l’Ass. féd. le 12 déc. 1979, en vigueur pour la Suisse depuis le 17 août 1999 (RO 2004 3999 3993; FF 1979 II 1).
-[^18]: Lien vers les textes des annexes et de leurs amendements: www.bazl.admin.ch > Thèmes > Bases légales > Annexes à la Convention de l’OACI.
+[^18]: www.ofac.admin.ch > Thèmes > Bases légales > Organisation de l’aviation civile internationale > Annexes à la Convention de l’OACI.
 [^19]: RS 0.631.112.514
