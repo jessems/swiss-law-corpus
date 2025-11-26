@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordinanza del 23 aprile 2008 sulla protezione degli animali (OPAn)"
 short: "OPAn"
 lang: "it"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2008-416-20250201-it-xml-4.xml"
+version: "2025-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20251127/it/xml/fedlex-data-admin-ch-eli-cc-2008-416-20251127-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione degli animali
 
 (OPAn)
 
-del 23 aprile 2008 (Stato 1° febbraio 2025)
+del 23 aprile 2008 (Stato 27 novembre 2025)
 
 Il Consiglio federale svizzero,
 
