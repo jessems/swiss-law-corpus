@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Tierschutzverordnung vom 23. April 2008 (TSchV)"
 short: "TSchV"
 lang: "de"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20250201/de/xml/fedlex-data-admin-ch-eli-cc-2008-416-20250201-de-xml-4.xml"
+version: "2025-11-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20251127/de/xml/fedlex-data-admin-ch-eli-cc-2008-416-20251127-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Tierschutzverordnung
 
 (TSchV)
 
-vom 23. April 2008 (Stand am 1. Februar 2025)
+vom 23. April 2008 (Stand am 27. November 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -4602,7 +4602,7 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^268]: Die Berichtigung vom 4. Sept. 2018 betrifft nur den italienischen Text (AS 2018 3151).
 [^269]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
 [^270]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^271]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.sunv.ch.
+[^271]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.sunv.ch .
 [^272]: Die aufgeführte Norm kann kostenlos abgerufen werden unter: https://alice.ch > Qualität > Qualitätslabel eduQua.
 [^273]: SR 946.512
 [^274]: SR 916.472
