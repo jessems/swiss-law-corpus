@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/938"
 title: "Accord européen du 19 janvier 1996 sur les grandes voies navigables d'importance internationale (AGN) (avec annexes)"
 short: "AGN"
 lang: "fr"
-version: "2023-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20231117/fr/xml/fedlex-data-admin-ch-eli-cc-2007-938-20231117-fr-xml-2.xml"
+version: "2025-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20251129/fr/xml/fedlex-data-admin-ch-eli-cc-2007-938-20251129-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -26,7 +26,7 @@ Instrument de ratification déposé par la Suisse le 21 août 1997
 
 Entré en vigueur pour la Suisse le 26 juillet 1999
 
-(État le 17 novembre 2023)
+(État le 29 novembre 2025)
 
 Les Parties contractantes,
 
@@ -231,13 +231,7 @@ Annexe I
 | E 14 |  | Weser de la mer du Nord à Minden par Bremerhaven et Brême |
 | E 15 |  | Amsterdam-Lemmer-Groningen-Delfzijl-Emden-Dörpen-Oldenburg-Elsfleth par l’Ijsselmeer, le Prinses Margariet Kanaal, le Van Starkenborgh Kanaal, l’Eemskanaal, Ems, le canal Dortmund-Ems, le Küstenkanal et Hunte |
 |  | E 15-01 | Canal van Harinxma de Fonejacht à Harlingen |
-| E 20 |  | L’Elbe de la mer du Nord par Hamburg, Magdeburg, Ústí‑nad‑Labem, Mělník et Pardubice-[liaison Elbe-Danube] |
-|  | E 20-02 | Canal latéral de l’Elbe |
-|  | E 20-04 | Saale jusqu’à Bad Duerrenberg |
-|  | E 20-06 | Vltava: Mělník-Praha-Slapy |
 | E 21 |  | Trave de la mer Baltique à l’Elbe par le canal Elbe-Lübeck |
-| E 30 |  | Swinoujscie-Szczecin-Oder de Szczecin à Kozle par Wroclaw [liaison Oder-Danube] |
-|  | E 30-01 | Canal de Gliwice |
 | E 31 |  | Szczecin-Westoder-Hohensaaten-voie navigable de Friedrichsthaler |
 | E 40 |  | [Wisła, de Gdansk à Warszawa-Brest]-Dneprovsko-canal de Buzkiy-Pina-Pinsk-Pripyat jusqu’à l’embouchure-Dnipro via Kyiv jusqu’à Kherson |
 |  | E 40-01 | Dnipro, de Nizhnie Zhary jusqu’à l’embouchure de la Pripyat |
@@ -897,7 +891,7 @@ Champ d’application le 14 avril 2020
 | Slovaquie | 2 février | 1998 | 26 juillet | 1999 |
 | Suisse | 21 août | 1997 | 26 juillet | 1999 |
 | Ukraine | 5 janvier | 2010 A | 5 avril | 2010 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org , ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Erratum du 17 nov. 2023, ne concerne que le texte italien (RO 2023 658).
 [^2]: Accord amendé à la 49e session du Groupe de travail des transports par voie navigable de la Commission économique pour l’Europe des Nations Unies, tenue à Genève du 18 au 20 oct. 2005, en vigueur pour les Parties contractantes depuis le 1er juin 2007.
