@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 lang: "fr"
-version: "2025-08-28"
-source: "https://www.lexfind.ch/tolv/255480/fr"
+version: "2025-11-29"
+source: "https://www.lexfind.ch/tolv/256400/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31996"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 28 août 2025
+Dernières modifications au 29 novembre 2025
 
 Loi sur la restauration, le débit de
 boissons, l’hébergement et le
@@ -493,7 +493,9 @@ Obligation de servir
 1 L’exploitant et le personnel des entreprises ont en principe l’obligation de servir toute personne disposée à
 payer les mets ou boissons qu’elle commande et ayant un comportement approprié à la catégorie et au style
 de l’établissement.
-2 L’exploitant est libre de limiter le service de mets à certaines heures du temps d’exploitation de son entreprise.
+2 L’exploitant et le personnel des entreprises doivent accepter les paiements en espèces. (13)
+3 L’exploitant est libre de limiter le service de mets à certaines heures du temps d’exploitation de son
+entreprise.(13)
 Art. 29A(12) Vins locaux
 L’exploitant doit proposer un ou des vins produits dans le canton de Genève sur sa carte.
 Art. 30
@@ -504,7 +506,7 @@ quantité égale, à celui de la boisson alcoolique la moins chère.
 2 L’attention des consommateurs doit être attirée sur cette offre de boissons sans alcool.
 Art. 31
 Boissons alcooliques
-1 La remise à titre gratuit et la vente de boissons distillées à des mineurs sont strictement interdites.(6)
+1 La remise à titre gratuit et la vente de boissons distillées à des mineurs sont strictement interdites. (6)
 2 La remise à titre gratuit et la vente de boissons fermentées à des mineurs de moins de 16 ans sont strictement
 interdites.(6)
 3 Il est interdit de servir des boissons alcooliques aux personnes en état d’ébriété.
@@ -544,14 +546,13 @@ Obligations propres aux hôtels et autres établissements voués à l'hébergeme
 informations concernant l'identité de leurs hôtes. Alternativement, et après accord des services de police, il peut
 être renoncé à l'enregistrement électronique. Dans ce cas, l’exploitant et son personnel sont tenus de faire
 remplir par leurs hôtes un bulletin d’arrivée officiel.
-2 Dans tous les cas, l'exploitant est tenu de vérifier l’exactitude des données fournies par les hôtes, sur la base
-de pièces d’identité à présenter par ces derniers.
 Source SILGENEVE PUBLIC, 8
 
 rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
-3 L'exploitant
+2 Dans tous les cas, l'exploitant est tenu de vérifier l’exactitude des données fournies par les hôtes, sur la base
 
-qui effectue l'enregistrement électronique de l'identité des hôtes doit communiquer
+de pièces d’identité à présenter par ces derniers.
+3 L'exploitant qui effectue l'enregistrement électronique de l'identité des hôtes doit communiquer
 quotidiennement aux services de police ses fichiers d'arrivée de clients. L'exploitant utilisant les bulletins
 d’arrivée doit les remettre aux services de police, conformément aux directives de ces derniers.
 4 L'exploitant qui effectue l'enregistrement électronique de l'identité des hôtes doit conserver les données de
@@ -613,15 +614,17 @@ le respect de la procédure prévue aux articles 20 et 21.
 3 N'est pas considéré comme une animation un fond sonore ne dépassant pas le niveau de décibels fixé par le
 règlement d’exécution.
 Art. 37
+
 Conditions d'octroi
-1 L’autorisation est délivrée à condition que l’animation conserve un caractère accessoire par rapport à la
-vocation de l’établissement.
 
 Source SILGENEVE PUBLIC, 9
 
 rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
-2 L'établissement doit être aménagé et équipé notamment contre le bruit, de manière à empêcher les nuisances
+1 L’autorisation est délivrée à condition que l’animation conserve un caractère
 
+accessoire par rapport à la
+vocation de l’établissement.
+2 L'établissement doit être aménagé et équipé notamment contre le bruit, de manière à empêcher les nuisances
 à l'égard du voisinage.
 3 Seule une surface restreinte peut être affectée à l’animation.
 Art. 38
@@ -689,13 +692,13 @@ tabac est interdite dans des entreprises de divertissement public accessibles au
 Chapitre II
 
 Etablissements de divertissement public
+Source SILGENEVE PUBLIC, 10
+
+rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 
 Section 1
 
 Dispositions générales
-Source SILGENEVE PUBLIC, 10
-
-rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 
 Art. 47
 Autorisation d'exploiter
@@ -763,14 +766,15 @@ d'événements et déterminant les conditions d'exploitation de ces dernières.
 3 Le règlement d'exécution prévoit les obligations devant figurer dans le cahier des charges et la procédure y
 relative.
 Art. 56
+
 Droits et obligations de l'organisateur et du tenancier de buvettes d'événements
-1 L'organisateur d'un événement de divertissement public et le tenancier de buvette d'événements sont tenus
-de respecter les articles 24, 25 et 33 à 35.
 Source SILGENEVE PUBLIC, 11
 
 rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
-2 Le tenancier de buvette d'événements doit en outre respecter les dispositions des articles 28 à 31, à l'exception
+1 L'organisateur d'un événement de divertissement public et le tenancier de buvette d'événements sont tenus
 
+de respecter les articles 24, 25 et 33 à 35.
+2 Le tenancier de buvette d'événements doit en outre respecter les dispositions des articles 28 à 31, à l'exception
 de l'article 31, alinéa 9.
 
 Titre IV
@@ -790,16 +794,16 @@ Montant
 1 Le montant des émoluments est fixé par le règlement d’exécution de la présente loi dans les limites suivantes :
 a) autorisation d’exploiter et traitement des
 demandes de changements y relatifs
-50 à 1 000 fr.
 (articles 8, 47 et 57)
+50 à 1 000 fr.
 b) autorisation d’animation (article 36)
 50 à 150 fr.
 c) diplôme (article 16)
 200 à 600 fr.
 d) réclamation, opposition ou demande en
 reconsidération en rapport avec les
-200 à 400 fr.
 examens du diplôme
+200 à 400 fr.
 2 Les montants prévus à l’alinéa 1 sont adaptés tous les 4 ans à l’évolution du coût de la vie selon l’indice
 genevois des prix à la consommation, calculée à partir de la date d’entrée en vigueur de la présente loi, puis à
 partir de la dernière adaptation. Lors des adaptations, les montants sont arrondis à la dizaine.
@@ -836,7 +840,6 @@ faillite, du 11 avril 1889.
 2 En cas d'ouverture d'une nouvelle entreprise en cours d'année, la taxe est calculée au prorata du nombre de
 mois entiers restant à courir depuis le commencement de l'exploitation jusqu'à la fin de l'année civile en cours.
 Elle est exigible dès le premier jour du mois suivant l'ouverture de l’entreprise.
-
 Source SILGENEVE PUBLIC, 12
 
 rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
@@ -994,7 +997,7 @@ Obligations relatives à l’exploitation
 4 Dès l’entrée en vigueur de la présente loi, les personnes visées à l’alinéa 3 sont pour le surplus tenues de
 respecter les obligations relatives à l’exploitation, qui sont prévues pour leur catégorie d’entreprise.
 Horaires d’exploitation maximaux
-5 Les cafés-restaurants et bars qui appliquaient l’horaire ordinaire prévu par l’article 18, lettre A, 1re phrase, de
+5 Les cafés-restaurants et bars qui appliquaient l’horaire ordinaire prévu par l’article 18, lettre A, 1 re phrase, de
 la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987, sont soumis à l’horaire
 d’exploitation maximal prévu par l'article 6, alinéa 1, lettre a, de la présente loi.
 6 Les cafés-restaurants et bars qui bénéficiaient d’une dérogation d’horaire en application de l’article 18, lettre
@@ -1065,6 +1068,7 @@ n.t. : 14
 10. n.t. : 71/3
 11. n. : 4A
 12. n. : 29A
+13. n. : (d. : 29/2 >> 29/3) 29/2
 
 Date
 d'adoption
@@ -1095,6 +1099,7 @@ vigueur
 28.01.2022
 23.03.2023
 28.08.2025
+03.10.2025
 
 01.01.2020
 13.02.2020
@@ -1105,5 +1110,6 @@ vigueur
 26.03.2022
 01.07.2023
 28.08.2025
+29.11.2025
 
 Source SILGENEVE PUBLIC, 16
