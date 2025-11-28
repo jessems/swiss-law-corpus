@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 25"
 title: "Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac"
 lang: "fr"
-version: "2025-08-29"
-source: "https://www.lexfind.ch/tolv/255481/fr"
+version: "2025-11-29"
+source: "https://www.lexfind.ch/tolv/256401/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32713"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de b
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 août 2025
+Dernières modifications au 29 novembre 2025
 
 Loi sur la remise à titre gratuit et
 la vente à l’emporter de boissons
@@ -132,7 +132,7 @@ automatiques délivrant ces produits.
 soit pour son propre compte, soit pour le compte d’une société commerciale ou d’une personne morale qu’elle
 a, en fait et en droit, le pouvoir de diriger, d’engager et de représenter. L’autorisation est délivrée pour un
 établissement et des locaux déterminés.
-5 Elle est valable pour une période de 4 ans renouvelable.
+5 Sa durée est illimitée sous réserve de l’article 9. (3)
 6 L’autorisation réserve expressément les autorisations d’autres départements ou services de l’administration
 prescrites par d’autres textes législatifs ou réglementaires.
 Source SILGENEVE PUBLIC, 2
@@ -342,13 +342,12 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 Art. 22
 
 Dispositions transitoires
-Autorisations pour la vente à l’emporter de boissons alcooliques
+
+1 (3)
+
 Source SILGENEVE PUBLIC, 5
 
 rsGE I 2 25: Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de ...
-1 Les autorisations délivrées sous l’égide de l’ancienne loi restent valables jusqu’à l’échéance de l’autorisation
-
-au sens de l’article 8, alinéa 2, de la loi sur la vente à l’emporter des boissons alcooliques, du 22 janvier 2004.
 Autorisations pour la vente à l’emporter de produits du tabac et de produits assimilés au
 tabac
 2 Les autorisations nécessaires à la vente de produits du tabac ou de produits assimilés au tabac au sens de
@@ -357,6 +356,11 @@ l’entrée en vigueur de la présente loi.
 Obligation d’annonce des points de vente de produits finis conditionnés de cannabis légal
 3 Les exploitants de points de vente de produits finis conditionnés de cannabis légal ont l’obligation de procéder
 à l’annonce de l’établissement dans un délai d’un an à compter de l’entrée en vigueur de la présente loi.
+Autorisations pour la remise à titre gratuit et la vente à l’emporter de boissons alcooliques,
+de produits du tabac et de produits assimilés au tabac
+4 Les autorisations délivrées avant l’entrée en vigueur de la loi 13364, du 3 octobre 2025, ne nécessitent plus
+de renouvellement sous réserve de l’article 7, alinéas 1 à 4 et 6 à 7. Elles deviennent automatiquement
+illimitées.(3)
 
 RSG
 I 2 25
@@ -371,6 +375,7 @@ assimilés au tabac
 Modifications :
 1. n.t. : 7/7
 2. n. : 6/5; n.t. : 4/3b
+3. n. : 22/4; n.t. : 7/5; a. : 22/1
 
 Date
 d'adoption
@@ -384,8 +389,10 @@ vigueur
 
 26.03.2021
 29.08.2025
+03.10.2025
 
 22.05.2021
 29.08.2025
+29.11.2025
 
 Source SILGENEVE PUBLIC, 6
