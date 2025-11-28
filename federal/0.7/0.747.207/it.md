@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/938"
 title: "Accordo europeo del 19 gennaio 1996 sulle grandi idrovie d'importanza internazionale (AGN) (con allegati)"
 short: "AGN"
 lang: "it"
-version: "2023-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20231117/it/xml/fedlex-data-admin-ch-eli-cc-2007-938-20231117-it-xml-2.xml"
+version: "2025-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20251129/it/xml/fedlex-data-admin-ch-eli-cc-2007-938-20251129-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Accordo europeo<br>sulle grandi idrovie d’importanza internazionale<br>(AGN)[^
 
 Adottato a Ginevra il 19 gennaio 1996<br>Ratificazione depositata dalla Svizzera il 21 agosto 1997<br>Entrato in vigore per la Svizzera il 26 luglio 1999
 
-(Stato 17 novembre 2023)
+(Stato 29 novembre 2025)
 
 Le Parti contraenti,
 
@@ -225,13 +225,7 @@ Allegato I
 | E 14 |  | Weser dal Mare del Nord a Minden attraverso Bremerhaven e Brema |
 | E 15 |  | Amsterdam-Lemmer-Groningen-Delfzijl-Emden-Dörpen-Oldenburg-Elsfleth attraverso l’IJsselmeer, il Prinses Margariet Kanaal, il Van Starkenborgh Kanaal, l’Eemskanaal, Ems, il canale Dortmund-Ems, il Küstenkanal e Hunte |
 |  | E 15-01 | Canale van Harinxma da Fonejacht a Harlingen |
-| E 20 |  | L’Elba dal Mare del Nord attraverso Amburgo, Magdeburgo, Ústí‑nad‑Labem, Mělník e Pardubice-[collegamento Elba-Danubio] |
-|  | E 20-02 | Canale laterale dell’Elba |
-|  | E 20-04 | Saale fino a Bad Duerrenberg |
-|  | E 20-06 | Vltava: Mělník-Praha-Slapy |
 | E 21 |  | Trave dal mar Baltico all’Elba attraverso il canale Elba-Lubecca |
-| E 30 |  | Swinoujscie-Szczecin-Oder da Szczecin a Kozle attraverso Wroclaw [collegamento Oder-Danubio] |
-|  | E 30-01 | Canale di Gliwice |
 | E 31 |  | Szczecin-Westoder-Hohensaaten-idrovia di Friedrichsthaler |
 | E 40 |  | [Wisła da Gdansk a Warszawa-Brest]-Dneprovsko-canale da Buzkiy-Pina-Pinsk-Pripyat fino alla foce-Dnipro via Kyiv fino a Kherson |
 |  | E 40-01 | Dnipro, da Nizhnie Zhary fino alla foce del Pripyat |
@@ -838,7 +832,6 @@ Note alla tabella 1
 - <sup>5)</sup> Alcune idrovie esistenti possono essere considerate appartenenti alla classe IV in ragione della lunghezza massima autorizzata per i battelli e i convogli, ancorché permettano una larghezza massima di 11,4 m e un tirante d’acqua massimo di 4,00 m.
 - <sup>6)</sup> Il valore del tirante d’acqua per un’idrovia particolare dev’essere determinato in funzione delle condizioni locali.
 - <sup>7)</sup> A volte, convogli composti di un numero maggiore di chiatte possono essere utilizzati su certe sezioni delle idrovie della classe VII. In tal caso, le dimensioni orizzontali possono superare i valori indicati nella tabella.
-- [tab]
 
 ## b) Condizioni di esercizio delle idrovie E
 
@@ -865,7 +858,7 @@ La rete delle idrovie E è completata con un sistema di porti di navigazione int
 
 Campo d’applicazione il 14 aprile 2020
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Austria* | 30 agosto | 2010 | 28 novembre | 2010 |
 | Belarus | 26 marzo | 2008 A | 24 giugno | 2008 |
@@ -886,12 +879,11 @@ Campo d’applicazione il 14 aprile 2020
 | Svizzera | 21 agosto | 1997 | 26 luglio | 1999 |
 | Ucraina | 5 gennaio | 2010 A | 5 aprile | 2010 |
 | Ungheria | 22 ottobre | 1997 | 26 luglio | 1999 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Applicabile al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Applicabile al Regno in Europa. |  |  |  |  |
 
 [^1]: Correzione del 17 nov. 2023 (RU 2023 658).
 [^2]: Modificato in occasione della 49a seduta del Gruppo di lavoro per il trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra, dal 18 al 20 ott. 2005, con effetto per le Parti dal 1° giu. 2007.
-[^3]: Accordo modificato in occasione della 49a seduta del Gruppo di lavoro per il trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra, dal 18 al 20 ottobre 2005, con effetto per le Parti dal 1° giugno 2007.
+[^3]: Modificato in occasione in occasione della 49a seduta del Gruppo di lavoro per il trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra, dal 18 al 20 ottobre 2005, con effetto per le Parti dal 1° giu. 2007.
 [^4]: Correzione del 17 nov. 2023 (RU 2023 658).
 [^5]: Modificato in occasione della 50a seduta del Gruppo di lavoro per il trasporto per idrovia della Commissione economica per l’Europa delle Nazioni Unite a Ginevra, dall’11 al 13 ott. 2006, con effetto per le Parti dal 31 gen. 2008.
 [^6]: RS 0.120
