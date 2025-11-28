@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/938"
 title: "Europäisches Übereinkommen vom 19. Januar 1996 über die grossen Wasserstrassen von internationaler Bedeutung (AGN) (mit Anhängen)"
 short: "AGN"
 lang: "de"
-version: "2023-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20231117/de/xml/fedlex-data-admin-ch-eli-cc-2007-938-20231117-de-xml-2.xml"
+version: "2025-11-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20251129/de/xml/fedlex-data-admin-ch-eli-cc-2007-938-20251129-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,13 +18,9 @@ AS **2007** 7147
 
 Europäisches Übereinkommen <br>über die grossen Wasserstrassen <br>von internationaler Bedeutung<sup>[^1]</sup> (AGN)
 
-Abgeschlossen in Genf am 19. Januar 1996
+Abgeschlossen in Genf am 19. Januar 1996<br>Ratifikationsurkunde von der Schweiz hinterlegt am 21. August 1997<br>In Kraft getreten für die Schweiz am 26. Juli 1999
 
-Ratifikationsurkunde von der Schweiz hinterlegt am 21. August 1997
-
-In Kraft getreten für die Schweiz am 26. Juli 1999
-
-(Stand am 17. November 2023)
+(Stand am 29. November 2025)
 
 Die Vertragsparteien,
 
@@ -231,13 +227,7 @@ Liste der Wasserstrassen von internationaler Bedeutung
 | E 14 |  | Weser von der Nordsee bis Minden über Bremerhaven und <br>Bremen |
 | E 15 |  | Amsterdam-Lemmer-Groningen-Delfzijl-Emden-Dörpen-Oldenburg-Elsfleth über das Ijsselmeer, Prinses Margariet Kanal, Van Starkenborgh Kanal, Eemskanal, Ems, Dortmund-Ems Kanal, Küstenkanal und Hunte |
 |  | E 15-01 | Van Harinxma Kanal von Fonejacht bis Harlingen |
-| E 20 |  | Elbe von der Nordsee über Hamburg, Magdeburg, Ústí‑nad‑Labem, Mělník und Pardubice-[Elbe-Donau Verbindung] |
-|  | E 20-02 | Seitenkanal der Elbe |
-|  | E 20-04 | Saale bis Bad Duerrenberg |
-|  | E 20-06 | Vltava: Mělník-Prag-Slapy |
 | E 21 |  | Trave vom Baltischen Meer bis zur Elbe über den Elbe-Lübeck Kanal |
-| E 30 |  | Swinoujscie-Szczecin-Oder von Szczecin nach Kozle über <br>Wroclaw [Oder-Donau Verbindung] |
-|  | E 30-01 | Gliwice Kanal |
 | E 31 |  | Szczecin-Westoder-Hohensaaten-Friedrichsthaler Wasserstrasse |
 | E 40 |  | [Wisła, von Gdansk nach Warschau-Brest]-Dneprovsko-Kanal von Buzkiy-Pina-Pinsk-Pripyat bis zur Mündung-Dnipro via Kiev bis Kherson |
 |  | E 40-01 | Dnipro, von Nizhnie Zhary bis zur Mündung der Pripyat |
@@ -784,9 +774,9 @@ Liste der Binnenhäfen von internationaler Bedeutung
 
 Anhang III
 
-# Technische und betriebliche Merkmale der Wasserstrassen <br>von internationaler Bedeutung
+# Technische und betriebliche Merkmale der Wasserstrassen von internationaler Bedeutung
 
-a) Technische Merkmale der Wasserstrassen E
+## a) Technische Merkmale der Wasserstrassen E
 
 Die wichtigsten technischen Merkmale der Wasserstrassen E stimmen im allgemeinen mit der Klassifizierung der, in Tabelle 1 erwähnten, europäischen Binnenwasserstrassen überein.
 
@@ -839,7 +829,7 @@ Notizen zur Tabelle 1
 - <sup>6)</sup> Der Tiefgang für eine bestimmte Wasserstrasse wird entsprechend den lokalen Bedingungen festgelegt.
 - <sup>7)</sup> In einzelnen Fällen kann ein Verband mit einer höheren Anzahl Schubleichter auf bestimmten Abschnitten der Wasserstrassen der Klasse VII eingesetzt werden. In diesem Fall, dürfen die horizontalen Abmessungen die in der Tabelle angegebenen Werte überschreiten.
 
-b) Betriebsbedingungen der Wasserstrassen E
+## b) Betriebsbedingungen der Wasserstrassen E
 
 Die Wasserstrassen E müssen grundsätzlich den folgenden Betriebsbedingungen entsprechen, um einen zuverlässigen internationalen Transport zu ermöglichen:
 
@@ -849,7 +839,7 @@ Die Wasserstrassen E müssen grundsätzlich den folgenden Betriebsbedingungen en
 - iv) Eine Unterbrechung aufgrund von Untiefen ist in keinem Falle zulässig, Hingegen sind vernünftige Beschränkungen, den autorisierten Tiefgang der Wasserstrassen mit variablem Wasserstand betreffend, zulässig. Jedoch sollte ein Tiefgang von mindestens 1,20 m unter allen Umständen gewährleistet sein, und der charakteristische oder empfohlene Tiefgang sollte 240 Tage pro Jahr erreicht oder überschritten werden. In den in Absatz ii) oben erwähnten Gegenden sollte der Mindesttiefgang von 1,20 m während 60 % der durchschnittlichen Schifffahrtsperiode gewährleistet sein.
 - v) Die Betriebszeiten der Schleusen, der beweglichen Brücken und anderer Infrastrukturanlagen müssen die Schifffahrt an Werktagen 24 Stunden am Tag, ermöglichen, sofern dies aus wirtschaftlicher Sicht vertretbar ist. Ausnahmen können in gewissen Fällen aus organisatorischen und/oder technischen Gründen zugelassen werden. Die Schifffahrt muss ebenfalls an Feiertagen und Wochenenden durch vernünftige Betriebszeiten sichergestellt werden.
 
-c) Technische und wirtschaftliche Daten der Häfen E
+## c) Technische und wirtschaftliche Daten der Häfen E
 
 Das Wasserstrassennetz E wird durch ein Binnenhafensystem von internationaler Bedeutung ergänzt. Jeder Hafen E muss folgenden technischen und wirtschaftlichen Massstäben entsprechen:
 
@@ -864,7 +854,7 @@ Das Wasserstrassennetz E wird durch ein Binnenhafensystem von internationaler Be
 
 Geltungsbereich am 14. April 2020
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Belarus | 26. März | 2008 B | 24. Juni | 2008 |
 | Bosnien und Herzegowina | 10. März | 2008 B | 8. Juni | 2008 |
@@ -885,8 +875,7 @@ Geltungsbereich am 14. April 2020
 | Tschechische Republik | 8. August | 1997 | 26. Juli | 1999 |
 | Ukraine | 5. Januar | 2010 B | 5. April | 2010 |
 | Ungarn | 22. Oktober | 1997 | 26. Juli | 1999 |
-| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
-| <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
+| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br> http://treaties.un.org oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Die Berichtigung vom 17. Nov. 2023 betrifft nur den italienischen Text (AS 2023 658).
 [^2]: Übereink. geändert anlässlich der 49. Sitzung der Arbeitsgruppe für Wasserstrassentransport der Wirtschaftskommission für Europa der Vereinten Nationen in Genf, vom 18.–20. Okt. 2005, mit Wirkung für die Vertragsparteien am 1. Juni 2007.
