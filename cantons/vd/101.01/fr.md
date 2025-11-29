@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "101.01"
 title: "CONSTITUTION du Canton de Vaud"
 lang: "fr"
-version: "2025-09-28"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c618652e-330c-4a14-964b-e867370f9438/html"
+version: "2025-11-30"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6851a535-692c-4b95-8839-4030a19841e8/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18476"
 format: "portal-html"
 ---
@@ -628,13 +628,18 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 ###### Art. 74 Corps électoral[^14]
 
-<sup>1</sup> Font partie du corps électoral cantonal les Suissesses et les Suisses domiciliés dans le canton qui sont âgés de dix-huit ans révolus et ne sont pas protégés par une curatelle de portée générale ou un mandat pour cause d'inaptitude, en raison d'une incapacité durable de discernement.
+<sup>1</sup> Font partie du corps électoral cantonal :
+
+- a. les Suissesses et les Suisses domiciliés dans le canton qui sont âgés de dix-huit ans révolus et ne sont pas protégés par une curatelle de portée générale ou un mandat pour cause d'inaptitude, en raison d'une incapacité durable de discernement;
+- b. les Suissesses et les Suisses de l'étranger qui prennent part aux scrutins fédéraux dans le canton en vertu de la législation fédérale, dans la mesure prévue à l'article 75.
 
 <sup>2</sup> La loi[^15] prévoit une procédure simple permettant à la personne visée par l'alinéa 1er in fine d'obtenir, en prouvant qu'elle est capable de discernement, son intégration ou sa réintégration dans le corps électoral.
 
 ###### Art. 75 Contenu des droits politiques[^16]
 
 <sup>1</sup> Les droits politiques ont pour objet la participation aux élections et votations, l'éligibilité et la signature des demandes d'initiative et de référendum.
+
+<sup>2</sup> Les Suissesses et les Suisses de l'étranger ne peuvent exercer leurs droits politiques que pour l'élection du Conseil des Etats. En cas d'élection, ces personnes sont tenues de prendre domicile dans le canton.
 
 ###### Art. 76 Exercice des droits politiques
 
@@ -1561,9 +1566,9 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 [^11]: Historique: Modif. 4 du 09.09.2008 (Introduction Art. 65a; entrée en vigueur au 30.11.2008)
 [^12]: Loi du 26.03.2002 sur les auberges et les débits de boissons (BLV 935.31)
 [^13]: Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
-[^14]: Historique: Modif. 10 du 29.05.2012 (Modification Art. 74; entrée en vigueur au 25.11.2012) / Modif. 17 du 10.06.2025 (Modification Al. 1; entrée en vigueur au 30.11.2025; Introduction Al. 1, a-b; entrée en vigueur au 30.11.2025; Introduction Art. 75, Al. 2; entrée en vigueur au 30.11.2025)
+[^14]: Historique: Modif. 10 du 29.05.2012 (Modification Art. 74; entrée en vigueur au 25.11.2012) / Modif. 17 du 10.06.2025 (Modification Al. 1; entrée en vigueur au 30.11.2025; Introduction Al. 1, a-b; entrée en vigueur au 30.11.2025)
 [^15]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
-[^16]: Historique: Modif. 17 du 10.06.2025 (Introduction Art. 74, Al. 1, a-b; entrée en vigueur au 30.11.2025; Introduction Al. 2; entrée en vigueur au 30.11.2025)
+[^16]: Historique: Modif. 17 du 10.06.2025 (Introduction Al. 2; entrée en vigueur au 30.11.2025)
 [^17]: Historique: Modif. 11 du 05.02.2013 (Modification Al. 1-2; entrée en vigueur au 09.06.2013)
 [^18]: Historique: Modif. 11 du 05.02.2013 (Modification Al. 3; entrée en vigueur au 09.06.2013)
 [^19]: Historique: Modif. 13 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 25.09.2022)
