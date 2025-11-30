@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/417"
 title: "Ordinanza dell'UFAG del 12 giugno 2013 concernente i cataloghi delle varietà e gli elenchi delle varietà di specie vegetali utilizzate a scopo agricolo (Ordinanza sulle varietà)"
 lang: "it"
-version: "2024-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20241201/it/xml/fedlex-data-admin-ch-eli-cc-2013-417-20241201-it-xml-2.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2013-417-20251201-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’UFAG<br>concernente i cataloghi delle varietà e gli elenchi <b
 
 (Ordinanza sulle varietà)
 
-del 12 giugno 2013 (Stato 1° dicembre 2024)
+del 12 giugno 2013 (Stato 1° dicembre 2025)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 
@@ -29,7 +29,7 @@ La presente ordinanza contiene, nei suoi allegati, i seguenti cataloghi ed elenc
 
 | Catalogo / Elenco | Allegato |
 |---|---|
-| a. Varietà delle specie di cereali: | [tab] |
+| a. Varietà delle specie di cereali: |  |
 | 1. le cui sementi possono essere prodotte, certificate e commercializzate come materiale certificato | Allegato 1 Elenco A |
 | 2. le cui sementi possono essere prodotte e certificate, ma non commercializzate | Allegato 1 Elenco B |
 | b. Varietà di patate i cui tuberi-seme possono essere certificati e commercializzati come materiale certificato | Allegato 2 |
@@ -80,10 +80,13 @@ Allegato 1
 | Altare | 2010 | Forma primaverile | 41 |
 | Arina | 1981 | Forma autunnale | 41 |
 | Arpille | 2021 | Forma primaverile | 41 |
+| Arpitteta | 2025 | Forma autunnale | 41 |
 | Ataro | 2004 | Forma autunnale | 56 |
 | Axen | 2020 | Forma autunnale | 41 |
 | Balbalera | 2024 | Forma autunnale | 41 |
 | Baretta | 2016 | Forma autunnale | 41 |
+| Barillette | 2025 | Forma primaverile | 41 |
+| Barme | 2025 | Forma primaverile | 41 |
 | Bimis | 2021 | Forma autunnale | 41 |
 | Bishorn | 2021 | Forma autunnale | 41 |
 | Bodeli | 2021 | Forma autunnale | 41 |
@@ -93,7 +96,7 @@ Allegato 1
 | Caminada | 2022 | Forma autunnale | 41 |
 | Campanile | 2019 | Forma autunnale | 41 |
 | Campello | 2016 | Forma autunnale | 41 |
-| Carasso | 2005 | Forma primaverile | 41 |
+| Cardinello | 2025 | Forma autunnale | 41 |
 | Caroti | 2010 | Forma autunnale | 266 |
 | Cassagno | 2019 | Forma primaverile | 41 |
 | CH 211.14074 | 2023 | Forma autunnale, componente di varietà | 41 |
@@ -108,6 +111,7 @@ Allegato 1
 | Cian | 2022 | Forma autunnale | 56 |
 | Colinta | 2021 | Forma autunnale | 41 |
 | Diavel | 2018 | Forma primaverile e autunnale | 41 |
+| Dicava | 2025 | Forma primaverile | 41 |
 | Digana | 2011 | Forma primaverile | 41 |
 | Dilago | 2017 | Forma autunnale | 41 |
 | Diribia | 2022 | Forma autunnale | 41 |
@@ -138,7 +142,6 @@ Allegato 1
 | Molinera | 2010 | Forma autunnale | 41 |
 | Montalbano | 2016 | Forma autunnale | 41 |
 | Montalto | 2014 | Forma autunnale | 41 |
-| Montdor | 2015 | Forma autunnale | 41 |
 | Mossette | 2020 | Forma autunnale | 41 |
 | Nufenen | 2018 | Forma primaverile | 41 |
 | Ometto | 2024 | Forma primaverile | 41 |
@@ -156,7 +159,6 @@ Allegato 1
 | Royal | 2016 | Forma autunnale | 56 |
 | Runal | 1995 | Forma autunnale | 41 |
 | Russi | 2019 | Forma autunnale | 41 |
-| Scaletta | 2005 | Forma autunnale | 41 |
 | Scaro | 2006 | Forma autunnale | 56 |
 | Schilthorn | 2021 | Forma autunnale | 41 |
 | Segor | 2003 | Forma autunnale | 41 |
@@ -198,7 +200,6 @@ Allegato 1
 | Raisa | 2018 |  | 56 |
 | Selun | 2019 |  | 41 |
 | Serpentin | 2018 |  | 56 |
-| Titan | 2005 |  | 56 |
 | Zürcher Oberländer Rotkorn | 2012 |  | 56 |
 | 6. Triticale/*X Triticosecale*Wittm. |  |  |  |
 | Balino | 2018 | Forma autunnale | 41 |
@@ -213,8 +214,8 @@ Allegato 1
 | Designazione della varietà | Ammissione | Tipo di utilizzazione* | Regione di prova** | Precocità | Responsabile della selezione per la conservazione delle varietà |
 |---|---|---|---|---|---|
 | 7. Mais/*Zea mays L.* |  |  |  |  |  |
+| Bajeno | 2025 | M.I. | N | Semiprecoce | 78 |
 | Delcampo | 2011 | M.G. | N | Semitardiva | 41 |
-| Gedeo | 2023 | M.I. | N | Semiprecoce | 78 |
 | KWS Chiasso | 2023 | M.G./M.I. | N | Semiprecoce | 78 |
 | Poya | 2010 | M.I. | N | Precoce | 41 |
 | Pralinia | 2008 | M.I. | N | Precoce | 41 |
@@ -280,14 +281,13 @@ Allegato 3
 | Preval | 1993 |  | 162 |
 | Tetrax | 2013 |  | 162 |
 | Festuca rossa/*Festuca rubra L.* |  |  |  |
-| – |  |  |  |
+| Rotuma | 2024 | Octoploide | 162 |
 | Festulolium/*x Festulolium braunii* |  |  |  |
 | Felimare | 2018 |  | 162 |
 | Felovia | 2009 |  | 162 |
 | Loglio italico/Loglio Westerwold*/Lolium multiflorum Lam.* |  |  |  |
 | Loglio italico: |  |  |  |
 | Bipes | 2021 |  | 162 |
-| Caribu | 2005 |  | 162 |
 | Elvis | 2012 |  | 263 |
 | Midas | 2011 |  | 162 |
 | Morunga | 2010 |  | 162 |
@@ -327,7 +327,6 @@ Allegato 3
 | Soronia | 2017 | Tardiva | 162 |
 | Vidalia | 2014 | Tardiva | 162 |
 | Loglio ibrido/*Lolium x hybridum* Hausskn. |  |  |  |
-| Antilope | 1995 |  | 162 |
 | Bobak | 2016 |  | 162 |
 | Daboya | 2010 |  | 162 |
 | Dorcas | 1995 |  | 162 |
@@ -416,16 +415,17 @@ Allegato 4
 | Alambix | 2023 | 41 |  |
 | Amandine | 2012 | 41 |  |
 | Arnold | 2023 | 41 |  |
-| Aveline | 2005 | 41 |  |
 | Bagera | 2007 | 41 |  |
 | Cataline | 2007 | 41 |  |
 | Coraline | 2014 | 41 |  |
+| Elgin | 2025 | 41 |  |
 | Farmosa | 2024 | 41 |  |
 | Galice | 2015 | 41 |  |
 | Gallec | 2000 | 41 |  |
 | Kalinka | 2017 | 41 |  |
 | Miraculix | 2024 | 41 |  |
 | Navaro | 2020 | 41 |  |
+| Noa | 2025 | 41 |  |
 | Obélix | 2014 | 41 |  |
 | Odalix | 2024 | 41 |  |
 | Opaline | 2009 | 41 |  |
@@ -438,8 +438,6 @@ Allegato 4
 | Tamarix | 2022 | 41 |  |
 | Tequila | 2014 | 41 |  |
 | Tourmaline | 2013 | 41 |  |
-| Toutatis | 2015 | 41 |  |
-| Vanessa | 2005 | 41 |  |
 | Xena | 2018 | 41 |  |
 | 3. Colza/*Brassica napus*L. (partim) |  |  |  |
 | – |  |  |  |
@@ -456,10 +454,14 @@ Allegato 5
 |---|---|---|
 | Agueda KWS | 2020 | 78 |
 | Antonica KWS | 2023 | 78 |
+| BTS 1715 | 2025 | 992 |
 | BTS 2030 | 2023 | 992 |
 | BTS 2725 | 2020 | 992 |
+| BTS 4780 | 2025 | 992 |
 | BTS 8735 | 2024 | 992 |
+| BTS Smart 2040 N | 2025 | 992 |
 | BTS Smart 4825 | 2022 | 992 |
+| BTS Smart 4960 N | 2025 | 992 |
 | Caroll | 2020 | 990 |
 | Chevrolet | 2021 | 990 |
 | Contra KWS | 2024 | 78 |
@@ -470,9 +472,12 @@ Allegato 5
 | Michelangelo | 2023 | 990 |
 | Monteverdi | 2023 | 990 |
 | Novalina KWS | 2020 | 78 |
+| Novatessa KWS | 2025 | 78 |
+| Patrizia KWS | 2025 | 78 |
 | Smart Arosa KWS | 2022 | 78 |
 | Smart Belamia KWS | 2020 | 78 |
 | Smart Beppina KWS | 2024 | 78 |
+| Smart Edytka KWS | 2025 | 78 |
 | Smart Manja KWS | 2020 | 78 |
 | St Gotthard | 2023 | 990 |
 | Tesla | 2020 | 990 |
@@ -1189,11 +1194,10 @@ Allegato 9
 |---|---|
 | Pollux | 30 novembre 2026 |
 
-| Loietto inglese/*Lolium perenne L.* |  |
-|---|---|
-| Vercade | 31 dicembre 2025 |
 | Spelta/*Triticum aestivum*L. subsp.*spelta*(L.) Thell. |  |
+|---|---|
 | Tauro | 30 novembre 2026 |
+| Titan | 30 novembre 2027 |
 
 Allegato 10
 
@@ -1225,5 +1229,5 @@ Allegato 10
 | 992 | Betaseed GmbH, Frankfurt/Main, DE |
 
 [^1]: RS 916.151
-[^2]: [RU 1999 429, 2000 626, 2004 2711, 2012 2835]
+[^2]: [RU 1999 429; 2000 626; 2004 2711; 2012 2835]
 [^3]: Le mod. possono essere consultate alla RU 2013 1947.

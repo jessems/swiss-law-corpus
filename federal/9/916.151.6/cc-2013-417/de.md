@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/417"
 title: "Verordnung des BLW vom 12. Juni 2013 über Sortenkataloge und Sortenlisten landwirtschaftlich genutzter Pflanzenarten (Sortenverordnung)"
 lang: "de"
-version: "2024-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20241201/de/xml/fedlex-data-admin-ch-eli-cc-2013-417-20241201-de-xml-2.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2013-417-20251201-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLW <br>über Sortenkataloge und Sortenlisten landwirtschaftlich 
 
 (Sortenverordnung)
 
-vom 12. Juni 2013 (Stand am 1. Dezember 2024)
+vom 12. Juni 2013 (Stand am 1. Dezember 2025)
 
 Das Bundesamt für Landwirtschaft (BLW),
 
@@ -80,10 +80,13 @@ Anhang 1
 | Altare | 2010 | Sommerform | 41 |
 | Arina | 1981 | Winterform | 41 |
 | Arpille | 2021 | Sommerform | 41 |
+| Arpitteta | 2025 | Winterform | 41 |
 | Ataro | 2004 | Winterform | 56 |
 | Axen | 2020 | Winterform | 41 |
 | Balbalera | 2024 | Winterform | 41 |
 | Baretta | 2016 | Winterform | 41 |
+| Barillette | 2025 | Sommerform | 41 |
+| Barme | 2025 | Sommerform | 41 |
 | Bimis | 2021 | Winterform | 41 |
 | Bishorn | 2021 | Winterform | 41 |
 | Bodeli | 2021 | Winterform | 41 |
@@ -93,7 +96,7 @@ Anhang 1
 | Caminada | 2022 | Winterform | 41 |
 | Campanile | 2019 | Winterform | 41 |
 | Campello | 2016 | Winterform | 41 |
-| Carasso | 2005 | Sommerform | 41 |
+| Cardinello | 2025 | Winterform | 41 |
 | Caroti | 2010 | Winterform | 266 |
 | Cassagno | 2019 | Sommerform | 41 |
 | CH 211.14074 | 2023 | Winterform, Sortenkomponente | 41 |
@@ -108,6 +111,7 @@ Anhang 1
 | Cian | 2022 | Winterform | 56 |
 | Colinta | 2021 | Winterform | 41 |
 | Diavel | 2018 | Sommer- und Winterform | 41 |
+| Dicava | 2025 | Sommerform | 41 |
 | Digana | 2011 | Sommerform | 41 |
 | Dilago | 2017 | Winterform | 41 |
 | Diribia | 2022 | Winterform | 41 |
@@ -138,7 +142,6 @@ Anhang 1
 | Molinera | 2010 | Winterform | 41 |
 | Montalbano | 2016 | Winterform | 41 |
 | Montalto | 2014 | Winterform | 41 |
-| Montdor | 2015 | Winterform | 41 |
 | Mossette | 2020 | Winterform | 41 |
 | Nufenen | 2018 | Sommerform | 41 |
 | Ometto | 2024 | Sommerform | 41 |
@@ -156,7 +159,6 @@ Anhang 1
 | Royal | 2016 | Winterform | 56 |
 | Runal | 1995 | Winterform | 41 |
 | Russi | 2019 | Winterform | 41 |
-| Scaletta | 2005 | Winterform | 41 |
 | Scaro | 2006 | Winterform | 56 |
 | Schilthorn | 2021 | Winterform | 41 |
 | Segor | 2003 | Winterform | 41 |
@@ -198,7 +200,6 @@ Anhang 1
 | Raisa | 2018 |  | 56 |
 | Selun | 2019 |  | 41 |
 | Serpentin | 2018 |  | 56 |
-| Titan | 2005 |  | 56 |
 | Zürcher Oberländer Rotkorn | <br>2012 |  | <br> 56 |
 | 6. Triticale/*X Triticosecale* Wittm. |  |  |  |
 | Balino | 2018 | Winterform | 41 |
@@ -213,8 +214,8 @@ Anhang 1
 | Sortenbezeichnung | Aufnahme | Anwendungstyp* | Prüfungsregion** | Frühreife | Verantwortliche für die Erhaltungszüchtung |
 |---|---|---|---|---|---|
 | 7. Mais/*Zea mays* L. |  |  |  |  |  |
+| Bajeno | 2025 | S.M. | N | mittelfrüh | 78 |
 | Delcampo | 2011 | K.M. | N | mittelspät | 41 |
-| Gedeo | 2023 | S.M. | N | mittelfrüh | 78 |
 | KWS Chiasso | 2023 | K.M, S.M. | N | mittelfrüh | 78 |
 | Poya | 2010 | S.M. | N | früh | 41 |
 | Pralinia | 2008 | S.M. | N | früh | 41 |
@@ -270,6 +271,7 @@ Anhang 3
 | Barolex | 2005 |  | 262 |
 | Belfine | 2005 |  | 162 |
 | Otaria | 2009 |  | 162 |
+| Rotuma | 2024 | oktoploid | 162 |
 | Schafschwingel/*Festuca ovina* L. |  |  |  |
 | – |  |  |  |
 | Wiesenschwingel/*Festuca pratensis* Hudson |  |  |  |
@@ -287,7 +289,6 @@ Anhang 3
 | Italienisches Raigras, Westerwoldisches Raigras/*Lolium multiflorum* Lam. |  |  |  |
 | Italienisches Raigras: |  |  |  |
 | Bipes | 2021 |  | 162 |
-| Caribu | 2005 |  | 162 |
 | Elvis | 2012 |  | 263 |
 | Midas | 2011 |  | 162 |
 | Morunga | 2010 |  | 162 |
@@ -327,7 +328,6 @@ Anhang 3
 | Soronia | 2017 | spät | 162 |
 | Vidalia | 2014 | spät | 162 |
 | Bastard-Raigras/*Lolium x hybridum* Hausskn. |  |  |  |
-| Antilope | 1995 |  | 162 |
 | Bobak | 2016 |  | 162 |
 | Daboya | 2010 |  | 162 |
 | Dorcas | 1995 |  | 162 |
@@ -417,16 +417,17 @@ Anhang 4
 | Alambix | 2023 | 41 |
 | Amandine | 2012 | 41 |
 | Arnold | 2023 | 41 |
-| Aveline | 2005 | 41 |
 | Bagera | 2007 | 41 |
 | Cataline | 2007 | 41 |
 | Coraline | 2014 | 41 |
+| Elgin | 2025 | 41 |
 | Farmosa | 2024 | 41 |
 | Galice | 2015 | 41 |
 | Gallec | 2000 | 41 |
 | Kalinka | 2017 | 41 |
 | Miraculix | 2024 | 41 |
 | Navaro | 2020 | 41 |
+| Noa | 2025 | 41 |
 | Obélix | 2014 | 41 |
 | Odalix | 2024 | 41 |
 | Opaline | 2009 | 41 |
@@ -439,8 +440,6 @@ Anhang 4
 | Tamarix | 2022 | 41 |
 | Tequila | 2014 | 41 |
 | Tourmaline | 2013 | 41 |
-| Toutatis | 2015 | 41 |
-| Vanessa | 2005 | 41 |
 | Xena | 2018 | 41 |
 | 3. Raps/*Brassica napus* L. (partim) |  |  |
 | – |  |  |
@@ -457,10 +456,14 @@ Anhang 5
 |---|---|---|
 | Agueda KWS | 2020 | 78 |
 | Antonica KWS | 2023 | 78 |
+| BTS 1715 | 2025 | 992 |
 | BTS 2030 | 2023 | 992 |
 | BTS 2725 | 2020 | 992 |
+| BTS 4780 | 2025 | 992 |
 | BTS 8735 | 2024 | 992 |
+| BTS Smart 2040 N | 2025 | 992 |
 | BTS Smart 4825 | 2022 | 992 |
+| BTS Smart 4960 N | 2025 | 992 |
 | Caroll | 2020 | 990 |
 | Chevrolet | 2021 | 990 |
 | Contra KWS | 2024 | 78 |
@@ -471,9 +474,12 @@ Anhang 5
 | Michelangelo | 2023 | 990 |
 | Monteverdi | 2023 | 990 |
 | Novalina KWS | 2020 | 78 |
+| Novatessa KWS | 2025 | 78 |
+| Patrizia KWS | 2025 | 78 |
 | Smart Arosa KWS | 2022 | 78 |
 | Smart Belamia KWS | 2020 | 78 |
 | Smart Beppina KWS | 2024 | 78 |
+| Smart Edytka KWS | 2025 | 78 |
 | Smart Manja KWS | 2020 | 78 |
 | St Gotthard | 2023 | 990 |
 | Tesla | 2020 | 990 |
@@ -1187,8 +1193,7 @@ Anhang 9
 |---|---|
 | Dinkel/Triticum aestivum L. subsp. spelta (L.) Thell. |  |
 | Tauro | 30. November 2026 |
-| Englisches Raigras/*Lolium perenne* L. |  |
-| Vercade | 31. Dezember 2025 |
+| Titan | 30. November 2027 |
 | Weichweizen (Weizen)/*Triticum aestivum*L. |  |
 | Pollux | 30. November 2026 |
 
