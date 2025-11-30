@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordonnance du 3 juin 2005 sur les émoluments de l'Office fédéral de l'environnement (Ordonnance sur les émoluments de l'OFEV, OEmol-OFEV)"
 short: "OEmol-OFEV"
 lang: "fr"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250801-fr-xml.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2005-449-20251201-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments de l’Office fédéral de l’environnement
 
 (Ordonnance sur les émoluments de l’OFEV, OEmol-OFEV)[^1]
 
-du 3 juin 2005 (État le 1<sup>er</sup> août 2025)
+du 3 juin 2005 (État le 1<sup>er</sup> décembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -117,7 +117,7 @@ Annexe
 | – loi fédérale du 21 mars 2003 sur le génie génétique<br>(art. 21, al. 1) |  |
 | – ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^19] <br>(art. 44, al. 1) |  |
 | – ordonnance du 9 mai 2012 sur l’utilisation confinée[^20]<br>(art. 19, al. 1 et 2, art. 20, al. 1, et art. 21, al. 1) |  |
-| – ordonnance du 18 mai 2005 sur les produits phytosanitaires[^21]<br>(art. 56, al. 1 à 4) |  |
+| – ordonnance du 20 août 2025 sur les produits phytosanitaires[^21]<br>(art. 143) |  |
 | – ordonnance du 10 janvier 2001 sur les engrais[^22]<br>(art. 18, al. 3 et 30, al. 1 et 2) |  |
 | – ordonnance du 26 mai 1999 sur les aliments pour animaux[^23] <br>(art. 26, al. 2 et 3) |  |
 | – ordonnance du 27 juin 1995 sur les épizooties[^24]<br>(art. 279, al. 1) |  |
@@ -224,7 +224,7 @@ Annexe
 [^18]: RS 814.011
 [^19]: RS 814.911
 [^20]: RS 814.912
-[^21]: [RO 2005 3035, 4097, 4479, 5211; 2006 4851; 2007 821 ch. III, 1469 annexe 4 ch. 54, 4541, 6291; 2008 2155, 4377 annexe 5 ch. 11, 5271; 2009 401 annexe ch. 3, 2845. RO 2010 2331 art. 84]. Voir actuellement l’O du 12 mai 2010 (RS 916.161).
+[^21]: RS 916.161
 [^22]: RS 916.171
 [^23]: [RO 1999 1780, 2748 annexe 5 ch. 6; 2001 3294 ch. II 14; 2002 4065; 2003 4927; 2005 973, 2695 ch. II 19, 5555; 2007 4477 ch. IV 70; 2008 3655, 4377 annexe 5 ch. 14; 2009 2599; 2011 2405. RO 2011 5409 art. 77]. Voir actuellement l’O du 26 oct. 2011 (RS 916.307)
 [^24]: RS 916.401
