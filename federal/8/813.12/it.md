@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinanza del 18 maggio 2005 concernente l'immissione sul mercato e l'utilizzazione di biocidi (Ordinanza sui biocidi, OBioc)"
 short: "OBioc"
 lang: "it"
-version: "2025-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20250901/it/xml/fedlex-data-admin-ch-eli-cc-2005-468-20250901-it-xml-2.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2005-468-20251201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’immissione sul mercato e <br>l’utilizzazione di b
 
 (Ordinanza sui biocidi, OBioc)
 
-del 18 maggio 2005 (Stato 1° settembre 2025)
+del 18 maggio 2005 (Stato 1° dicembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1088,7 +1088,7 @@ Dopo l’omologazione non sono considerati in alcun caso confidenziali i seguent
 
 <sup>1</sup>
 
-Per l’imballaggio dei biocidi e dei principi attivi destinati a essere utilizzati in biocidi si applica per analogia l’articolo 8 OPChim[^177]. Laddove:[^178]
+Per l’imballaggio dei biocidi e dei principi attivi destinati a essere utilizzati in biocidi si applicano per analogia gli articoli 8 e 9 OPChim[^177]. Laddove:[^178]
 
 - a. nell’OPChim si parla di fabbricante, nella presente ordinanza s’intende il titolare dell’omologazione;
 - b. nell’OPChim si parla di sostanze e preparati pericolosi, nella presente ordinanza s’intendono tutti i biocidi e i principi attivi destinati a essere utilizzati in biocidi.
@@ -1111,7 +1111,7 @@ I biocidi e principi attivi destinati a essere utilizzati in biocidi devono esse
 
 - a. conformemente al sommario delle proprietà del biocida deciso secondo l’articolo 20 capoverso 2 lettera b; e
 - b.
-  per analogia secondo gli articoli 10 e 93 capoverso 1 lettera b OPChim[^184]; laddove: [^185]
+  per analogia secondo gli articoli 10, 11 e 93 capoverso 1 lettera b OPChim[^184]; laddove:[^185]
   - 1. nell’OPChim si parla di fabbricante, nella presente ordinanza s’intende il titolare dell’omologazione,
   - 2. nell’OPChim si parla di sostanze e preparati pericolosi, nella presente ordinanza s’intendono tutti i biocidi e i principi attivi destinati a essere utilizzati in biocidi.
 
@@ -2099,15 +2099,15 @@ Prodotti usati per la disinfezione e la preservazione di cadaveri umani o di ani
 [^174]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
 [^175]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
 [^176]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^177]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
-[^178]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^179]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 cifra II; 2008 785; 2011 5227 n. I 2.8; 2013 3095 all. 1 n. 3. RU 2017 249 all. cifra I ]. Vedi ora la LF del 20 giu. 2014 (RS 817.0).
+[^177]: SR 813.11
+[^178]: Nuovo testo giusta l’all. 10 cifra II n. 3 dell’O del 20 ago. 2025 sui prodotti fitosanitari, in vigore dal 1° dic. 2025 (RU 2025 565).
+[^179]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 cifra II; 2008 785; 2011 5227 cifra I n. 2.8; 2013 3095 all. 1 n. 3. RU 2017 249 all. cifra I ]. Vedi ora la LF del 20 giu. 2014 (RS 817.0).
 [^180]: [RU 1999 1780, 2748 all. 5 n. 6; 2001 3294 II 14; 2002 4065; 2003 4927; 2005 973, 2695 II 19, 5555; 2007 4477 IV 70; 2008 3655, 4377 all. 5 n. 14; 2009 2599; 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
 [^181]: Correzione del 23 dic. 2014 (RU 2014 4719).
 [^182]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014 2073).
-[^183]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
-[^184]: [RU 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857. RU 2015 1903 art. 91]. Vedi ora l’O del 5 giu. 2015 (RS 813.11).
-[^185]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
+[^183]: Nuovo testo giusta l’all. 10 cifra II n. 3 dell’O del 20 ago. 2025 sui prodotti fitosanitari, in vigore dal 1° dic. 2025 (RU 2025 565).
+[^184]: SR 813.11
+[^185]: Nuovo testo giusta l’all. 10 cifra II n. 3 dell’O del 20 ago. 2025 sui prodotti fitosanitari, in vigore dal 1° dic. 2025 (RU 2025 565).
 [^186]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
 [^187]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1985).
 [^188]: Direttiva 2000/54/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000, relativa alla protezione dei lavoratori contro i rischi derivanti da un’esposizione ad agenti biologici durante il lavoro, GU L 262 del 17.10.2000, pag. 21.
