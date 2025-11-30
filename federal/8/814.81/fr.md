@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2025-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20251001/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20251001-fr-xml-7.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20251201-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la réduction des risques liés à l’utilisation <br>de subs
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)
 
-du 18 mai 2005 (État le 1<sup>er</sup> octobre 2025)
+du 18 mai 2005 (État le 1<sup>er</sup> décembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -91,8 +91,8 @@ Les usages suivants requièrent une autorisation délivrée par les autorités m
 | Usage: | Autorité délivrant l’autorisation: |
 |---|---|
 | a. l’usage, à titre professionnel ou commercial, de produits destinés à protéger les plantes contre les rongeurs (rodenticides), appliqués mécaniquement ou dans le cadre d’actions inter-entreprises | les autorités cantonales, d’entente avec l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV), l’Office fédéral de l’agriculture (OFAG) et l’Office fédéral de l’environnement (OFEV) en cas d’usage régional ou suprarégional |
-| b.[^16] la pulvérisation et l’épandage de produits phytosanitaires, de produits biocides et d’engrais par voie aérienne | l’Office fédéral de l’aviation civile, en accord avec l’Office fédéral de la santé publique (OFSP), l’OSAV, l’OFAG, le Secrétariat d’État à l’économie (SECO) et l’OFEV |
-| c.[^17] l’usage de produits biocides, de produits phytosanitaires et d’engrais en forêt, s’il n’est pas inclus dans une autorisation au sens de la let. a ou b | les autorités cantonales |
+| b.[^16] la pulvérisation et l’épandage de produits phytosanitaires, de substances de base, de produits biocides et d’engrais par voie aérienne | l’Office fédéral de l’aviation civile, accord avec l’Office fédéral de la santé publique (OFSP), l’OSAV, l’OFAG, le Secrétariat d’État à l’économie (SECO) et l’OFEV |
+| c.[^17] l’usage de produits phytosanitaires, de substances de base, et d’engrais en forêt, s’il n’est pas inclus dans une autorisation au sens de la let. a ou b | les autorités cantonales |
 
 ###### Art. 4a[^18] Usage non soumis à autorisation
 
@@ -248,24 +248,24 @@ Il incombe à la Confédération:
 
 S’il s’avère lors d’un contrôle que les dispositions de la présente ordonnance ne sont pas respectées, l’autorité fédérale ou l’autorité du canton dans lequel le fabricant, le commerçant ou l’utilisateur a son domicile ou son siège social arrête les mesures nécessaires.
 
-###### Art. 20 Conseil technique pour l’emploi d’engrais et de produits phytosanitaires
+###### Art. 20[^31] Conseil technique pour l’emploi d’engrais, de produits phytosanitaires et de substances de base
 
-<sup>1</sup> Les cantons veillent à mettre en place un conseil technique pour les questions liées à l’emploi d’engrais et de produits phytosanitaires; ils en assurent le financement.
+<sup>1</sup> Les cantons veillent à mettre en place un conseil technique pour les questions liées à l’emploi d’engrais, de produits phytosanitaires et de substances de base; ils en assurent le financement.
 
 <sup>2</sup>
 
-Ils peuvent ordonner aux personnes employant des engrais ou des produits phytosanitaires à titre professionnel ou commercial dans des régions polluées:
+Ils peuvent ordonner aux personnes employant des engrais, des produits phytosanitaires et des substances de base à titre professionnel ou commercial dans des régions polluées:
 
 - a. de recourir aux services du conseil technique;
 - b. de fournir les données d’exploitation requises pour ces services de conseil.
 
-###### Art. 21[^31] Confidentialité des données et échange de données
+###### Art. 21[^32] Confidentialité des données et échange de données
 
-La confidentialité des données et leur échange, tant entre les différentes autorités chargées de l’exécution qu’entre la Suisse et l’étranger, sont régis par les art. 73 à 76 OChim[^32].
+La confidentialité des données et leur échange, tant entre les différentes autorités chargées de l’exécution qu’entre la Suisse et l’étranger, sont régis par les art. 73 à 76 OChim[^33].
 
 ###### Art. 22 Émoluments
 
-L’assujettissement aux émoluments et le calcul des émoluments perçus par les autorités fédérales d’exécution pour tout acte administratif prévu par la présente ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments perçus en application de la législation sur les produits chimiques[^33].
+L’assujettissement aux émoluments et le calcul des émoluments perçus par les autorités fédérales d’exécution pour tout acte administratif prévu par la présente ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments perçus en application de la législation sur les produits chimiques[^34].
 
 # Chapitre 4 Dispositions finales
 
@@ -273,11 +273,11 @@ L’assujettissement aux émoluments et le calcul des émoluments perçus par le
 
 <sup>1</sup> Les dispositions transitoires concernant les permis au sens des art. 7 à 12 sont arrêtées par le département compétent.
 
-<sup>2</sup> Les dérogations accordées en vertu de l’ordonnance du 9 juin 1986 sur les substances[^34] restent valables jusqu’à leur échéance.
+<sup>2</sup> Les dérogations accordées en vertu de l’ordonnance du 9 juin 1986 sur les substances[^35] restent valables jusqu’à leur échéance.
 
 <sup>3</sup> Les demandes de dérogations en suspens lors de l’entrée en vigueur de la présente ordonnance sont régies par ses dispositions.
 
-###### Art. 23a[^35] Dispositions transitoires de la modification du 11 mars 2022
+###### Art. 23a[^36] Dispositions transitoires de la modification du 11 mars 2022
 
 Les substances, préparations, appareils, objets et installations étiquetés selon l’ancien droit peuvent être remis à des tiers jusqu’au 31 décembre 2025.
 
@@ -315,7 +315,7 @@ Annexes
 - 2.2 Produits de nettoyage et désodorisants
 - 2.3 Solvants
 - 2.4 Produits biocides
-- 2.5 Produits phytosanitaires
+- 2.5 Produits phytosanitaires et substances de base
 - 2.6 Engrais
 - 2.7 Produits à dégeler
 - 2.8 Peintures et vernis
@@ -327,7 +327,7 @@ Annexes
 - 2.14 Condensateurs et transformateurs
 - 2.15 Piles
 - 2.16 Dispositions spéciales concernant les métaux
-- 2.17 Matériaux en bois
+- 2.17 Objets à base de bois et autres objets contenant de la résine
 - 2.18 Équipements électriques et électroniques
 
 Annexe 1
@@ -471,7 +471,6 @@ Annexe 1.2
 - b. *Composés similaires au DDT*
   - – dichlorodiphényldichloréthylène (DDE),
   - – dichlorodiphényldichloroéthane (DDD),
-  - – méthoxychlore (n<sup>o</sup> CAS 72-43-5),
   - – perthane (n<sup>o</sup> CAS 72-56-0);
 - c. *Quintozène*(n<sup>o</sup> CAS 82-68-8);
 - d. *Phénols polychlorés et leurs dérivés*
@@ -520,7 +519,7 @@ Annexe 1.3
 <sup>1</sup> Les interdictions au sens du ch. 1, al. 1 et 2, ne s’appliquent pas:
 
 - a. aux médicaments;
-- b. aux produits cosmétiques qui peuvent contenir des substances au sens du ch. 1, al. 1, en vertu de l’art. 54, al. 2 à 5 et 7, de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^36];
+- b. aux produits cosmétiques qui peuvent contenir des substances au sens du ch. 1, al. 1, en vertu de l’art. 54, al. 2 à 5 et 7, de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^37];
 - c. aux substances et aux préparations destinées à être employées dans des systèmes fermés dans le cadre de procédés industriels;
 - d. aux substances et aux préparations destinées à l’analyse et à la recherche.
 
@@ -591,14 +590,14 @@ L’interdiction au sens du ch. 2.1 ne s’applique pas à la fabrication de sub
 Il est interdit de mettre sur le marché des préparations et des objets:
 
 - a. qui contiennent des substances appauvrissant la couche d’ozone;
-- b. qui ont été fabriqués avec des substances appauvrissant la couche d’ozone et sont mentionnés dans une annexe au Protocole de Montréal du 16 septembre 1987 relatif à des substances qui appauvrissent la couche d’ozone (protocole de Montréal)[^37].
+- b. qui ont été fabriqués avec des substances appauvrissant la couche d’ozone et sont mentionnés dans une annexe au Protocole de Montréal du 16 septembre 1987 relatif à des substances qui appauvrissent la couche d’ozone (protocole de Montréal)[^38].
 
 ### 3.2 Exceptions
 
 L’interdiction au sens du ch. 3.1 ne s’applique pas à la mise sur le marché:
 
 - a. de préparations et d’objets pour la fabrication ou l’entretien desquels l’emploi de substances appauvrissant la couche d’ozone est autorisé en vertu du ch. 6.2 ou d’une dérogation au sens du ch. 6.3.1, al. 1;
-- b. de préparations et d’objets qui peuvent être mis sur le marché en vertu des dispositions des annexes 2.9 à 2.11 et, s’ils sont importés, dont l’importation est faite à partir de pays qui respectent les dispositions approuvées par la Suisse du protocole de Montréal et des amendements au protocole des 29 juin 1990[^38], 25 novembre 1992[^39], 17 septembre 1997[^40] et 3 décembre 1999[^41];
+- b. de préparations et d’objets qui peuvent être mis sur le marché en vertu des dispositions des annexes 2.9 à 2.11 et, s’ils sont importés, dont l’importation est faite à partir de pays qui respectent les dispositions approuvées par la Suisse du protocole de Montréal et des amendements au protocole des 29 juin 1990[^39], 25 novembre 1992[^40], 17 septembre 1997[^41] et 3 décembre 1999[^42];
 - c. de préparations qui sont assimilées à des substances appauvrissant la couche d’ozone en vertu du ch. 1, al. 2.
 
 ### 3.3 Importation de substances
@@ -622,7 +621,7 @@ Toute personne qui souhaite importer des substances appauvrissant la couche d’
 
 <sup>2</sup> L’autorisation générale d’importation donne à son titulaire le droit d’importer des quantités déterminées de substances appauvrissant la couche d’ozone provenant d’exportateurs étrangers déterminés. Elle est personnelle et non transmissible.
 
-<sup>3</sup> L’OFEV informe l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^42] et les cantons de l’attribution et du retrait des autorisations générales d’importation.
+<sup>3</sup> L’OFEV informe l’Office fédéral de la douane et de la sécurité des frontières (OFDF)[^43] et les cantons de l’attribution et du retrait des autorisations générales d’importation.
 
 #### 3.3.4 Demande
 
@@ -633,7 +632,7 @@ Toute personne qui souhaite importer des substances appauvrissant la couche d’
 - c.
   pour chaque substance qu’il est prévu d’importer:
   - 1. son nom chimique selon une nomenclature reconnue au niveau international,
-  - 2. sa position tarifaire selon les annexes de la loi du 9 octobre 1986 sur le tarif de douanes (LTaD)[^43],
+  - 2. sa position tarifaire selon les annexes de la loi du 9 octobre 1986 sur le tarif de douanes (LTaD)[^44],
   - 3. la quantité prévue, en kilogrammes par année civile,
   - 4. les usages prévus.
 
@@ -647,7 +646,7 @@ Toute personne qui souhaite importer des substances appauvrissant la couche d’
 
 #### 3.3.6 Obligations lors de l’importation et de l’entreposage
 
-<sup>1</sup> La personne assujettie à l’obligation de déclarer selon l’art. 26 de la loi du 18 mars 2005 sur les douanes (LD)[^44] est tenue d’indiquer dans la déclaration le numéro de l’autorisation générale d’importation.
+<sup>1</sup> La personne assujettie à l’obligation de déclarer selon l’art. 26 de la loi du 18 mars 2005 sur les douanes (LD)[^45] est tenue d’indiquer dans la déclaration le numéro de l’autorisation générale d’importation.
 
 <sup>2</sup> Sur demande du bureau de douane, la personne assujettie à l’obligation de déclarer doit produire une copie de l’autorisation d’importation au sens du ch. 3.3.5, al. 1.
 
@@ -734,7 +733,7 @@ Il est interdit d’employer des substances appauvrissant la couche d’ozone.
 <sup>2</sup> Si, selon l’état de la technique, on ne connaît pas encore de substitut des substances appauvrissant la couche d’ozone ou des préparations et des objets fabriqués avec ces substances, l’interdiction au sens du ch. 6.1 ne s’applique pas à l’emploi des substances appauvrissant la couche d’ozone:
 
 - a. comme produits intermédiaires en vue de leur transformation chimique complète;
-- b. à des fins de recherche ou d’analyse autorisées en vertu de la décision XXVI/5 des Parties au protocole de Montréal[^45].
+- b. à des fins de recherche ou d’analyse autorisées en vertu de la décision XXVI/5 des Parties au protocole de Montréal[^46].
 
 ### 6.3 Dérogations
 
@@ -786,8 +785,8 @@ Annexe 1.5
 
 <sup>1</sup> Sont considérés comme des substances stables dans l’air:
 
-- a. les hydrofluorocarbures partiellement halogénés selon l’annexe F du protocole de Montréal relatif à des substances qui appauvrissent la couche d’ozone[^46];
-- b les autres composés organiques contenant du fluor[^47], dont la tension de vapeur est de 0,1 mbar au moins à 20 °C ou dont le point d’ébullition est de 240 °C au plus à 1013,25 mbar, et qui ont une durée de vie moyenne dans l’air d’au moins deux ans;
+- a. les hydrofluorocarbures partiellement halogénés selon l’annexe F du protocole de Montréal relatif à des substances qui appauvrissent la couche d’ozone[^47];
+- b les autres composés organiques contenant du fluor[^48], dont la tension de vapeur est de 0,1 mbar au moins à 20 °C ou dont le point d’ébullition est de 240 °C au plus à 1013,25 mbar, et qui ont une durée de vie moyenne dans l’air d’au moins deux ans;
 - c. l’hexafluorure de soufre (n<sup>o</sup> CAS 2551-62-4);
 - d. le trifluorure d’azote (n<sup>o</sup> CAS 7783-54-2).
 
@@ -824,7 +823,7 @@ L’interdiction au sens du ch. 3.1 ne s’applique pas à la fabrication d’hy
 
 <sup>1</sup> Il est interdit de mettre sur le marché des préparations et des objets qui contiennent des substances stables dans l’air.
 
-<sup>2</sup> Les substances qui figurent à l’annexe I du règlement (UE) n<sup>o</sup> 517/2014[^48] sont mises sur le marché dans des récipients réutilisables si elles sont destinées à un emploi:
+<sup>2</sup> Les substances qui figurent à l’annexe I du règlement (UE) n<sup>o</sup> 517/2014[^49] sont mises sur le marché dans des récipients réutilisables si elles sont destinées à un emploi:
 
 - a. au sensdu ch. 6.2, al. 2, ou de l’annexe 2.3, ch. 4.2, ou
 - b. dans des installations et des appareils dont la mise sur le marché ou l’importation à des fins privées est autorisée en vertu des dispositions de l’annexe 2.10, ch. 2.1 et 2.2 et de l’annexe 2.11, ch. 2.1 et 2.2.
@@ -864,7 +863,7 @@ Sous réserve du ch. 8, al. 1, une autorisation d’importation est accordée su
 - c.
   pour chaque substance qu’il est prévu d’importer:
   - 1. son nom chimique selon une nomenclature reconnue au niveau international,
-  - 2. sa position tarifaire selon les annexes de la loi du 9 octobre 1986 sur le tarif des douanes (LTaD)[^49],
+  - 2. sa position tarifaire selon les annexes de la loi du 9 octobre 1986 sur le tarif des douanes (LTaD)[^50],
   - 3. la quantité prévue, en kilogrammes par année civile,
   - 4. sa qualité (neuve, usagée, régénérée),
   - 5. les usages prévus.
@@ -879,7 +878,7 @@ Sous réserve du ch. 8, al. 1, une autorisation d’importation est accordée su
 
 #### 4.3.6 Obligations lors de l’importation et de l’entreposage
 
-<sup>1</sup> La personne assujettie à l’obligation de déclarer selon l’art. 26 de la loi du 18 mars 2005 sur les douanes (LD)[^50] est tenue d’indiquer dans la déclaration le numéro de l’autorisation générale d’importation.
+<sup>1</sup> La personne assujettie à l’obligation de déclarer selon l’art. 26 de la loi du 18 mars 2005 sur les douanes (LD)[^51] est tenue d’indiquer dans la déclaration le numéro de l’autorisation générale d’importation.
 
 <sup>2</sup> Sur demande du bureau de douane, la personne assujettie à l’obligation de déclarer doit produire une copie de l’autorisation d’importation.
 
@@ -954,7 +953,7 @@ Il est interdit d’employer des substances stables dans l’air.
 
 - a. pour la fabrication de la partie sous haute tension des accélérateurs de particules dont le compartiment sous atmosphère d’hexafluorure de soufre est constamment surveillé ou scellé, soit notamment des appareils à rayons X, des microscopes électroniques et des accélérateurs de particules industriels servant à la fabrication de matières plastiques;
 - b. pour la fabrication de mini-relais;
-- c. pour la fabrication d’installations de distribution électriques à tensions assignées selon la Commission électrotechnique internationale (CEI) supérieures à 1 kV, et dont le compartiment sous atmosphère d’hexafluorure de soufre est constamment surveillé ou scellé selon la norme SN EN 62271-1:2008[^51];
+- c. pour la fabrication d’installations de distribution électriques à tensions assignées selon la Commission électrotechnique internationale (CEI) supérieures à 1 kV, et dont le compartiment sous atmosphère d’hexafluorure de soufre est constamment surveillé ou scellé selon la norme SN EN 62271-1:2008[^52];
 - d. pour l’entretien et l’exploitation d’appareils et d’installations qui, en vertu des let. a à c, peuvent contenir de l’hexafluorure de soufre.
 
 <sup>3</sup> Les exceptions au sens des al. 1 et 2 ne s’appliquent que si:
@@ -1028,7 +1027,7 @@ L’obligation de communiquer au sens du ch. 7.1.1, al. 1, ne s’applique pas:
 
 <sup>2</sup> L’obligation de communiquer ne concerne pas:
 
-- a. les appareils ou les installations contenant plus de 1 kg d’hexafluorure de soufre dans des systèmes sous pression scellés selon la norme SN EN 62271-1:2008[^52], si une partie à un accord sectoriel prend la communication à sa charge;
+- a. les appareils ou les installations contenant plus de 1 kg d’hexafluorure de soufre dans des systèmes sous pression scellés selon la norme SN EN 62271-1:2008[^53], si une partie à un accord sectoriel prend la communication à sa charge;
 - b. les appareils ou les installations qui servent à la défense nationale.
 
 ### 7.3 Communication des données par l’OFEV
@@ -1037,7 +1036,7 @@ Il incombe à l’OFEV de communiquer les données visées à l’art. 7, al. 3,
 
 ## 8 Étiquetage spécial
 
-<sup>1</sup> Les fabricants de récipients qui contiennent ou sont destinés à contenir des substances figurant à l’annexe I du règlement (UE) n<sup>o</sup> 517/2014[^53] et les fabricants d’installations de commutation qui contiennent de l’hexafluorure de soufre ou des préparations à base d’hexafluorure de soufre ne peuvent les mettre sur le marché que si leur étiquetage inclut les indications suivantes:
+<sup>1</sup> Les fabricants de récipients qui contiennent ou sont destinés à contenir des substances figurant à l’annexe I du règlement (UE) n<sup>o</sup> 517/2014[^54] et les fabricants d’installations de commutation qui contiennent de l’hexafluorure de soufre ou des préparations à base d’hexafluorure de soufre ne peuvent les mettre sur le marché que si leur étiquetage inclut les indications suivantes:
 
 - a. la mention «contient des gaz à effet de serre fluorés»;
 - b. les noms chimiques abrégés des substances stables dans l’air contenues ou destinées à être contenues dans les récipients ou les installations, selon une norme de la nomenclature reconnue dans l’industrie pour le domaine d’application prévu;
@@ -1064,7 +1063,7 @@ Il incombe à l’OFEV de communiquer les données visées à l’art. 7, al. 3,
 
 ## 10 Disposition transitoire
 
-L’étiquetage au sens du ch. 5 dans la version du 10 décembre 2010 de l’ORRChim[^54] reste autorisé jusqu’au 31 mai 2020 pour les récipients qui contiennent des substances stables dans l’air figurant à l’annexe A du Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations Unies sur les changements climatiques (protocole de Kyoto)[^55] et pour les installations de commutation qui contiennent de l’hexafluorure de soufre ou des préparations à base d’hexafluorure de soufre.
+L’étiquetage au sens du ch. 5 dans la version du 10 décembre 2010 de l’ORRChim[^55] reste autorisé jusqu’au 31 mai 2020 pour les récipients qui contiennent des substances stables dans l’air figurant à l’annexe A du Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations Unies sur les changements climatiques (protocole de Kyoto)[^56] et pour les installations de commutation qui contiennent de l’hexafluorure de soufre ou des préparations à base d’hexafluorure de soufre.
 
 ## 11 Disposition transitoire relative à la modification <br>du 24 novembre 2021
 
@@ -1186,13 +1185,13 @@ Annexe 1.7
   - 7. thermomètres et autres applications thermométriques non électriques,
   - 8. pycnomètres,
   - 9. dispositifs pour la détermination du point de ramollissement;
-- c.[^56] des commutateurs et des relais contenant du mercure (n<sup>o</sup> CAS 7439-97-6);
+- c.[^57] des commutateurs et des relais contenant du mercure (n<sup>o</sup> CAS 7439-97-6);
 - d.
   les types de produits suivants s’ils contiennent des composés du mercure:
   - 1. produits phytosanitaires,
-  - 2. produits biocides au sens de l’art. 1*a* de l’ordonnance du 18 mai 2005 sur les produits biocides (OPBio)[^57],
+  - 2. produits biocides au sens de l’art. 1*a* de l’ordonnance du 18 mai 2005 sur les produits biocides (OPBio)[^58],
   - 3. peintures et vernis,
-  - 4. produits cosmétiques, dans la mesure où ils ne peuvent pas contenir, en vertu de l’art. 54, al. 4 et 7, de l’ordonnance du 16 novembre 2016 sur les denrées alimentaires et les objets usuels[^58], de composé du mercure en tant qu’agent conservateur destiné aux produits pour les yeux,
+  - 4. produits cosmétiques, dans la mesure où ils ne peuvent pas contenir, en vertu de l’art. 54, al. 4 et 7, de l’ordonnance du 16 novembre 2016 sur les denrées alimentaires et les objets usuels[^59], de composé du mercure en tant qu’agent conservateur destiné aux produits pour les yeux,
   - 5. antiseptiques topiques;
 - e. les préparations et objets contenant du mercure (n<sup>o</sup> CAS 7439-97-6) ou des composés du mercure et qui sont destinés à un usage ne cadrant avec aucun des emplois connus avant le 1<sup>er</sup> janvier 2018.
 
@@ -1219,7 +1218,7 @@ Annexe 1.7
 - a. destinés à servir de composants et de pièces détachées pour des équipements nécessaires à la protection des intérêts essentiels de sécurité de la Suisse, y compris les armes, les munitions et le matériel de guerre destinés à des fins militaires;
 - b. destinés à servir de composants et de pièces détachées pour des équipements pour lesquels l’annexe 2.18, ch. 3, dispose qu’ils peuvent contenir des commutateurs et des relais contenant du mercure;
 - c. destinés à servir de pièces détachées pour des équipements autres que ceux mentionnés à la let. b, qui ont été ou seront mis sur le marché en vertu de l’annexe 2.18, ch. 8, al. 1 et 4;
-- d. destinés à servir de pièces détachées pour les équipements, gros outils, grosses installations, moyens de transport, engins, dispositifs, panneaux photovoltaïques et orgues à tuyaux mentionnés à l’art. 2, par. 4, let. b à k, de la directive 2011/65/UE[^59].
+- d. destinés à servir de pièces détachées pour les équipements, gros outils, grosses installations, moyens de transport, engins, dispositifs, panneaux photovoltaïques et orgues à tuyaux mentionnés à l’art. 2, par. 4, let. b à k, de la directive 2011/65/UE[^60].
 
 <sup>5</sup> L’interdiction de mettre sur le marché des produits biocides au sens du ch. 1.1, al. 2, let. d, ch. 2, ne s’applique pas aux utilisations à des fins de recherche et de développement.
 
@@ -1270,7 +1269,7 @@ La demande doit contenir au moins:
 
 Aucune autorisation d’importation n’est requise pour celui qui:
 
-- a. importe du mercure (n<sup>o</sup> CAS 7439-97-6) ou une préparation présentant une teneur en mercure d’au moins 95 % masse depuis un État partie[^60] à la Convention du 10 octobre 2013 sur le mercure (Convention de Minamata)[^61], dans la mesure où la substance ou la préparation est destinée à des fins d’analyse et de recherche;
+- a. importe du mercure (n<sup>o</sup> CAS 7439-97-6) ou une préparation présentant une teneur en mercure d’au moins 95 % masse depuis un État partie[^61] à la Convention du 10 octobre 2013 sur le mercure (Convention de Minamata)[^62], dans la mesure où la substance ou la préparation est destinée à des fins d’analyse et de recherche;
 - b. importe un composé ou un alliage du mercure, dans la mesure où la substance ou la préparation est destinée à des fins d’analyse et de recherche;
 - c. importe une substance mentionnée à la let. a ou b ou une préparation également mentionnée à la let. a ou b pour les utiliser en tant que substance, dans une préparation ou un objet, dans la mesure où la substance, la préparation ou l’objet sont destinés à des fins d’analyse et de recherche.
 
@@ -1291,7 +1290,7 @@ La demande doit contenir au moins les éléments suivants:
 - c.
   pour chaque substance et préparation devant être importée:
   - 1. son nom chimique selon une nomenclature reconnue au niveau international,
-  - 2. sa position tarifaire selon les annexes de la loi du 9 octobre 1986 sur le tarif des douanes[^62],
+  - 2. sa position tarifaire selon les annexes de la loi du 9 octobre 1986 sur le tarif des douanes[^63],
   - 3. l’usage prévu,
   - 4. la quantité prévue, en kilogrammes,
   - 5. la confirmation selon le ch. 1.4.3, let. b;
@@ -1305,7 +1304,7 @@ La demande doit contenir au moins les éléments suivants:
 
 #### 1.4.6 Obligations lors de l’importation et de l’entreposage
 
-<sup>1</sup> La personne assujettie à l’obligation de déclarer selon l’art. 26 de la loi sur les douanes du 18 mars 2005 (LD)[^63] est tenue d’indiquer dans la déclaration:
+<sup>1</sup> La personne assujettie à l’obligation de déclarer selon l’art. 26 de la loi sur les douanes du 18 mars 2005 (LD)[^64] est tenue d’indiquer dans la déclaration:
 
 - a. que l’importation de mercure (n<sup>o</sup> CAS 7439-97-6), d’une préparation présentant une teneur en mercure d’au moins 95 % masse, d’un composé de mercure ou d’un alliage de mercure est soumise à autorisation selon la présente annexe;
 - b. le numéro de l’autorisation d’importation.
@@ -1340,7 +1339,7 @@ Quiconque souhaite exporter du mercure (n<sup>o</sup> CAS 7439-97-6) ou des pré
 
 <sup>1</sup> L’OFEV octroie une autorisation sur demande si le mercure (n<sup>o</sup> CAS 7439-97-6) ou les préparations présentant une teneur en mercure d’au moins 95 % masse devant être exportés sont destinés à des fins d’analyse et de recherche dans le pays importateur, et s’il a obtenu une attestation selon laquelle ce pays donne son aval à cette importation.
 
-<sup>2</sup> Si l’exportation se fait à destination d’un État non partie[^64] à la Convention de Minamata, l’autorisation d’exportation n’est en outre accordée que si l’OFEV a obtenu une attestation selon laquelle le pays importateur a défini des mesures visant à protéger la santé humaine et l’environnement lors de la manipulation de mercure.
+<sup>2</sup> Si l’exportation se fait à destination d’un État non partie[^65] à la Convention de Minamata, l’autorisation d’exportation n’est en outre accordée que si l’OFEV a obtenu une attestation selon laquelle le pays importateur a défini des mesures visant à protéger la santé humaine et l’environnement lors de la manipulation de mercure.
 
 #### 2.2.3 Demande
 
@@ -1393,7 +1392,7 @@ Il est interdit d’employer:
 
 <sup>1</sup> Dans la mesure où le mercure (n<sup>o</sup> CAS 7439-97-6), les composés du mercure ou les préparations contenant du mercure ou des composés du mercure ne sont pas destinés à l’électrolyse chlore-alcali ou à la fabrication d’acétaldéhyde, de chlorure de vinyle ou de méthylate ou d’éthylate de sodium ou de potassium, l’OFEV peut, sur demande et en accord avec l’OFSP, octroyer des dérogations temporaires à l’interdiction mentionnée au ch. 3.1, let. c.
 
-<sup>2</sup> Une dérogation temporaire délivrée conformément au ch. 2.2, al. 1, de la présente annexe dans la version du 1<sup>er</sup> juillet 2015[^65], est considérée comme une dérogation temporaire au sens de l’al. 1.
+<sup>2</sup> Une dérogation temporaire délivrée conformément au ch. 2.2, al. 1, de la présente annexe dans la version du 1<sup>er</sup> juillet 2015[^66], est considérée comme une dérogation temporaire au sens de l’al. 1.
 
 #### 3.2.2 Conditions d’octroi d’une dérogation
 
@@ -1432,7 +1431,7 @@ La demande doit contenir au moins les éléments suivants:
 | Entretien de machines de soudage en continu utilisant des têtes de soudage à molette contenant du mercure | 31 décembre 2020 |
 | Fabrication de capsules d’amalgame dentaire | 31 décembre 2027 |
 
-<sup>2</sup> Si l’exportation se fait à destination d’un État non partie[^66] à la Convention de Minamata, l’autorisation d’exportation n’est accordée que si l’OFEV a obtenu une attestation selon laquelle le pays importateur a défini des mesures visant à protéger la santé humaine et l’environnement lors de la manipulation de mercure.
+<sup>2</sup> Si l’exportation se fait à destination d’un État non partie[^67] à la Convention de Minamata, l’autorisation d’exportation n’est accordée que si l’OFEV a obtenu une attestation selon laquelle le pays importateur a défini des mesures visant à protéger la santé humaine et l’environnement lors de la manipulation de mercure.
 
 <sup>3</sup> La demande doit comporter au minimum les éléments suivants:
 
@@ -1463,7 +1462,7 @@ Annexe 1.8
 
 - a. lessives au sens de l’annexe 2.1;
 - b. produits de nettoyage au sens de l’annexe 2.2;
-- c. produits cosmétiques au sens de l’art. 53 de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^67];
+- c. produits cosmétiques au sens de l’art. 53 de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^68];
 - d. produits de traitement des textiles;
 - e. produits de traitement du cuir;
 - f. produits de traitement du métal;
@@ -1520,10 +1519,10 @@ Il est interdit au fabricant de mettre sur le marché des textiles qui contienne
 
 <sup>1</sup> On entend par aéronef au sens du ch. 4, let. a, ch. 1 et 3:
 
-- a. un aéronef civil fabriqué conformément à un certificat de type délivré en vertu du règlement (UE) 2018/1139[^68] ou avec un agrément de conception délivré en vertu de la réglementation nationale d’un État contractant à la Convention du 7 décembre 1944 relative à l’aviation civile internationale[^69] de l’Organisation de l’aviation civile internationale (OACI), ou pour lequel un certificat de navigabilité a été délivré par un État membre de l’OACI, en application de l’annexe 8 de la convention[^70];
+- a. un aéronef civil fabriqué conformément à un certificat de type délivré en vertu du règlement (UE) 2018/1139[^69] ou avec un agrément de conception délivré en vertu de la réglementation nationale d’un État contractant à la Convention du 7 décembre 1944 relative à l’aviation civile internationale[^70] de l’Organisation de l’aviation civile internationale (OACI), ou pour lequel un certificat de navigabilité a été délivré par un État membre de l’OACI, en application de l’annexe 8 de la convention[^71];
 - b. un aéronef militaire.
 
-<sup>2</sup> On entend par véhicule à moteur au sens du ch. 4, let. a, ch. 2 et 4, un véhicule qui relève de la catégorie M, N ou O définie à l’annexe II, partie A, section 1, de la directive 2007/46/CE[^71].
+<sup>2</sup> On entend par véhicule à moteur au sens du ch. 4, let. a, ch. 2 et 4, un véhicule qui relève de la catégorie M, N ou O définie à l’annexe II, partie A, section 1, de la directive 2007/46/CE[^72].
 
 ### 2.2 Interdictions
 
@@ -1533,13 +1532,13 @@ Il est interdit au fabricant de mettre sur le marché des textiles qui contienne
 
 <sup>3</sup> L’annexe 2.18 s’applique aux équipements électriques et électroniques contenant du décaBDE.
 
-## 3[^72] Sels d’ammonium inorganiques
+## 3[^73] Sels d’ammonium inorganiques
 
 ### 3.1 Interdiction
 
 <sup>1</sup> Les mélanges isolants en cellulose en vrac et les objets qui en contiennent ne peuvent être mis sur le marché ni être employés s’ils contiennent des sels d’ammonium inorganiques, sauf si les émissions d’ammoniac issues des mélanges isolants donnent lieu à une concentration inférieure à 3 ppm en volume (2,12 mg/m<sup>3</sup>) lors d’un test mené en chambre d’essai dans les conditions spécifiées à l’al. 2.
 
-<sup>2</sup> Le respect de la valeur limite d’émission mentionnée à l’al. 1 doit être prouvé conformément à la norme SN EN 16516:2017[^73] à l’aide des éléments suivants:
+<sup>2</sup> Le respect de la valeur limite d’émission mentionnée à l’al. 1 doit être prouvé conformément à la norme SN EN 16516:2017[^74] à l’aide des éléments suivants:
 
 - a. la durée du test est d’au moins quatorze jours;
 - b. les émissions de gaz d’ammoniac sont mesurées au moins une fois par jour pendant toute la durée du test;
@@ -1592,7 +1591,7 @@ Annexe 1.10
 
 ## 1 Interdiction
 
-<sup>1</sup> Il est interdit de remettre au grand public les substances cancérogènes, mutagènes ou toxiques pour la reproduction visées à l’annexe XVII, appendices 1 à 6, du règlement (CE) n<sup>o</sup> 1907/2006 (règlement UE-REACH)[^74], ainsi que des substances et préparations qui en contiennent, lorsque leur titre massique dépasse la valeur déterminante selon l’annexe I, section 1.1.2.2, du règlement (CE) n<sup>o</sup> 1272/2008 (règlement UE-CLP)[^75].
+<sup>1</sup> Il est interdit de remettre au grand public les substances cancérogènes, mutagènes ou toxiques pour la reproduction visées à l’annexe XVII, appendices 1 à 6, du règlement (CE) n<sup>o</sup> 1907/2006 (règlement UE-REACH)[^75], ainsi que des substances et préparations qui en contiennent, lorsque leur titre massique dépasse la valeur déterminante selon l’annexe I, section 1.1.2.2, du règlement (CE) n<sup>o</sup> 1272/2008 (règlement UE-CLP)[^76].
 
 <sup>2</sup> Après entente avec l’OFEV et le SECO, l’OFSP adapte l’al. 1 aux modifications de l’annexe XVII, appendices 1 à 6, du règlement (CE) n<sup>o</sup> 1907/2006.
 
@@ -1606,11 +1605,11 @@ Annexe 1.10
 - b. aux couleurs pour artistes, sous réserve de l’annexe 1.17;
 - c. aux carburants à moteur;
 - d aux produits dérivés d’huiles minérales, aux combustibles dans des installations de combustion mobiles ou fixes, et aux combustibles dans des systèmes fermés;
-- e. aux substances énumérées à l’annexe XVII, appendice 11, première colonne, du règlement (CE) n<sup>o</sup> 1907/2006[^76], pour les applications mentionnées dans la deuxième colonne, jusqu’à la date qui y figure.
+- e. aux substances énumérées à l’annexe XVII, appendice 11, première colonne, du règlement (CE) n<sup>o</sup> 1907/2006[^77], pour les applications mentionnées dans la deuxième colonne, jusqu’à la date qui y figure.
 
 <sup>2</sup> Après entente avec l’OFEV et le SECO, l’OFSP adapte l’al. 1, let. e, aux modifications de l’annexe XVII, appendice 11, du règlement (CE) n<sup>o</sup> 1907/2006.
 
-<sup>3</sup> L’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^77] s’applique aux substances cancérogènes, mutagènes ou toxiques pour la reproduction contenues dans les produits cosmétiques.
+<sup>3</sup> L’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^78] s’applique aux substances cancérogènes, mutagènes ou toxiques pour la reproduction contenues dans les produits cosmétiques.
 
 ## 3 Étiquetage spécial
 
@@ -1620,7 +1619,7 @@ Annexe 1.10
 
 ## 4 Disposition transitoire de la modification du 5 septembre 2023
 
-Les substances qui, en vertu du règlement (UE) n<sup>o</sup> 2023/1132[^78], sont désormais mentionnées à l’annexe XVII, appendices 1 à 6, du règlement UE-REACH, ainsi que les substances et préparations qui en contiennent peuvent être remises au grand public jusqu’au 30 novembre 2023.
+Les substances qui, en vertu du règlement (UE) n<sup>o</sup> 2023/1132[^79], sont désormais mentionnées à l’annexe XVII, appendices 1 à 6, du règlement UE-REACH, ainsi que les substances et préparations qui en contiennent peuvent être remises au grand public jusqu’au 30 novembre 2023.
 
 Annexe 1.11
 
@@ -1630,7 +1629,7 @@ Annexe 1.11
 
 ## 1 Définition
 
-Sont considérées comme substances et préparations liquides dangereuses, les préparations liquides possédant l’une des propriétés détaillées à l’art. 2, al. 2, de la directive 1999/45/CE[^79] ainsi que les substances et préparations liquides satisfaisant aux critères d’une des classes ou catégories de danger suivantes figurant à l’annexe I du règlement (CE) n<sup>o</sup> 1272/2008[^80]:
+Sont considérées comme substances et préparations liquides dangereuses, les préparations liquides possédant l’une des propriétés détaillées à l’art. 2, al. 2, de la directive 1999/45/CE[^80] ainsi que les substances et préparations liquides satisfaisant aux critères d’une des classes ou catégories de danger suivantes figurant à l’annexe I du règlement (CE) n<sup>o</sup> 1272/2008[^81]:
 
 - a. classes de danger 2.1 à 2.4. 2.6, 2.7, 2.8, types A et B, 2.9, 2.10, 2.12, 2.13 catégories 1 et 2, 2.14, catégories 1 et 2, 2.15, types A à F;
 - b. classes de danger 3.1 à 3.6, 3.7 effets néfastes sur la fonction sexuelle et la fertilité ou le développement, 3.8 effets autres que narcotiques, 3.9 et 3.10;
@@ -1647,7 +1646,7 @@ Sont considérées comme substances et préparations liquides dangereuses, les p
 
 <sup>2</sup> Il est interdit d’ajouter des colorants, sauf pour des raisons fiscales, ou des substances odorantes à des substances et des préparations liquides dangereuses:
 
-- a. dont l’aspiration est classée comme dangereuse et qui sont étiquetées R65 au sens de l’annexe III de la directive 67/548/CEE[^81] ou H304 au sens de l’annexe III du règlement (CE) n<sup>o</sup> 1272/2008[^82], et
+- a. dont l’aspiration est classée comme dangereuse et qui sont étiquetées R65 au sens de l’annexe III de la directive 67/548/CEE[^82] ou H304 au sens de l’annexe III du règlement (CE) n<sup>o</sup> 1272/2008[^83], et
 - b. qui peuvent être employées comme combustible dans des lampes décoratives (huiles lampantes) destinées au grand public.
 
 ## 3 Étiquetage spécial
@@ -1660,7 +1659,7 @@ Sont considérées comme substances et préparations liquides dangereuses, les p
 
 <sup>1</sup> Les huiles lampantes et les allume-feux liquides étiquetés R65 ou H304 et destinés au grand public doivent être emballés dans des récipients noirs opaques, d’une capacité n’excédant pas un litre.
 
-<sup>2</sup> Les lampes à huile décoratives destinées au grand public ne peuvent être mises sur le marché que si elles sont conformes à la norme SN EN 14059:2002[^83].
+<sup>2</sup> Les lampes à huile décoratives destinées au grand public ne peuvent être mises sur le marché que si elles sont conformes à la norme SN EN 14059:2002[^84].
 
 Annexe 1.12
 
@@ -1683,9 +1682,9 @@ Annexe 1.12
 - a. dans des systèmes fermés, dans le cadre de procédés industriels;
 - b. à des fins d’analyse et de recherche.
 
-<sup>2</sup> Pour l’essence, les dispositions de l’ordonnance du 16 décembre 1985 sur la protection de l’air[^84] sont réservées.
+<sup>2</sup> Pour l’essence, les dispositions de l’ordonnance du 16 décembre 1985 sur la protection de l’air[^85] sont réservées.
 
-## 2[^85] Toluène
+## 2[^86] Toluène
 
 Il est interdit de mettre sur le marché et d’employer du toluène (n<sup>o</sup> CAS 108-88-3) et des préparations contenant 0,1 % masse ou plus de toluène dans les adhésifs ou dans les peintures par pulvérisation destinés à être remis au grand public.
 
@@ -1719,7 +1718,7 @@ Est considéré comme colorant bleu le colorant azoïque contenant les élément
 
 <sup>1</sup> Les interdictions au sens du ch. 2, al. 1 et 2, ne s’appliquent pas à la mise sur le marché et à l’emploi à des fins d’analyse et de recherche.
 
-<sup>2</sup> L’art. 64, al. 2, de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^86] s’applique aux colorants azoïques qui sont employés dans les textiles et les articles en cuir et qui peuvent dégager des substances au sens du ch. 2, al. 1, ou d’autres amines aromatiques.
+<sup>2</sup> L’art. 64, al. 2, de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^87] s’applique aux colorants azoïques qui sont employés dans les textiles et les articles en cuir et qui peuvent dégager des substances au sens du ch. 2, al. 1, ou d’autres amines aromatiques.
 
 ## 4 Disposition transitoire
 
@@ -1749,7 +1748,7 @@ Il est interdit de mettre sur le marché:
   - 1. kits de moulage pour vulcanisation à température ambiante bicomposants (kits de moulage RTV-2),
   - 2. revêtements muraux et de sol.
 
-### 1.3 Rapport avec l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^87]
+### 1.3 Rapport avec l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^88]
 
 Les produits textiles, les articles en cuir et les autres objets contenant des composés du dioctylétain et destinés à entrer en contact avec le corps humain, ainsi que les objets usuels contenant des composés du dibutylétain et destinés à entrer en contact avec des denrées alimentaires dans le cadre de la fabrication, de l’emploi ou de l’emballage de celles-ci, sont régis par l’ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels.
 
@@ -1760,7 +1759,7 @@ Les produits textiles, les articles en cuir et les autres objets contenant des c
 <sup>1</sup> Sont considérés comme des produits de protection:
 
 - a. les produits biocides servant à protéger les eaux industrielles contre les organismes nuisibles dans le secteur industriel, commercial ou communal;
-- b. les produits biocides appartenant au type de produits 6 (produits de protection utilisés à l’intérieur des conteneurs) au sens de l’annexe 10 de l’OPBio[^88];
+- b. les produits biocides appartenant au type de produits 6 (produits de protection utilisés à l’intérieur des conteneurs) au sens de l’annexe 10 de l’OPBio[^89];
 - c. les produits biocides appartenant au type de produits 7 (produits de protection pour les pellicules) au sens de l’annexe 10 OPBio.
 
 <sup>2</sup> Les produits antisalissure sont des produits biocides appartenant au type de produits 21 au sens de l’annexe 10 OPBio.
@@ -1825,12 +1824,12 @@ Annexe 1.15
 
 | Préparations | Valeur limite |
 |---|---|
-| Liants destinés à la fabrication de revêtements tels que couches de fondation, couches de base, couches de liaison et couches de roulement | 100 mg/kg[^89] |
+| Liants destinés à la fabrication de revêtements tels que couches de fondation, couches de base, couches de liaison et couches de roulement | 100 mg/kg[^90] |
 | Préparations pour le traitement de surface des revêtements | 100 mg/kg<sup>11</sup> |
 | Mastics d’étanchéité pour joints de revêtements | 100 mg/kg<sup>11</sup> |
 | Peintures et vernis | 100 mg/kg<sup>11</sup> |
 
-<sup>2</sup> Par pigeons d’argile contenant du goudron, on entend les objets servant de cibles volantes lors du tir et qui contiennent plus de 30 mg de HAP par kilogramme[^90].
+<sup>2</sup> Par pigeons d’argile contenant du goudron, on entend les objets servant de cibles volantes lors du tir et qui contiennent plus de 30 mg de HAP par kilogramme[^91].
 
 ## 2 Interdictions
 
@@ -1844,7 +1843,7 @@ Il est interdit:
 
 ## 3 Exceptions
 
-<sup>1</sup> Les interdictions au sens du ch. 2 ne s’appliquent pas dans la mesure où la Commission européenne a octroyé des autorisations en vertu de l’art. 60, al. 1, du règlement (CE) n<sup>o</sup> 1907/2006[^91].
+<sup>1</sup> Les interdictions au sens du ch. 2 ne s’appliquent pas dans la mesure où la Commission européenne a octroyé des autorisations en vertu de l’art. 60, al. 1, du règlement (CE) n<sup>o</sup> 1907/2006[^92].
 
 <sup>2</sup> Sur demande motivée, l’OFEV peut octroyer, d’entente avec l’OFSP et le SECO, d’autres dérogations, qui peuvent être temporaires, aux interdictions au sens du ch. 2, let. a à c et e:
 
@@ -1961,25 +1960,64 @@ Les interdictions au sens du ch. 2.2 ne s’appliquent pas à la fabrication, à
 
 <sup>3</sup> Les interdictions au sens du ch. 3.2, al. 1 et 2, ne s’appliquent pas non plus en cas d’activités d’analyse et de recherche.
 
-## 4 Fluoroalkylsilanols et leurs dérivés
+## 4 Acide perfluorohexanoïque et ses substances apparentées
 
 ### 4.1 Définitions
+
+<sup>1</sup> Sont considérées comme des substances apparentées à l’acide perfluorohexanoïque sous ses formes isomères linéaires ou ramifiées et ses sels (PFHxA):
+
+- a. les substances, y compris les polymères, possédant comme élément structurel un groupe perfluoropentyle linéaire ou ramifié de formuleC<sub>5</sub>F<sub>11</sub> fixé directement à un autre atome de carbone et se décomposant en PFHxA;
+- b. les substances possédant comme élément structurel un groupe perfluorohexyle linéaire ou ramifié de formule C<sub>6</sub>F<sub>13</sub> et se décomposant en PFHxA.
+
+<sup>2</sup> L’al. 1 ne s’applique pas:
+
+- a. aux substances dont la formule élémentaire est C<sub>6</sub>F<sub>14</sub>;
+- b. à l’acide perfluoroheptanoïque (n<sup>o</sup> CAS 375-85-9), à ses sels et à ses dérivés possédant l’élément structurel C<sub>6</sub>F<sub>13</sub>(CO)OX, où X correspond à un groupe quelconque;
+- c. à l’acide perfluorohexane sulfonique et à ses dérivés (PFHxS) au sens du ch. 2.1;
+- d. à toute substance possédant comme élément structurel un groupe perfluoroalkyle de formule C<sub>6</sub>F<sub>13</sub> fixé directement à un atome d’oxygène à l’un des atomes de carbone non terminaux;
+- e. à toute autre substance possédant comme élément structurel C<sub>6</sub>F<sub>13</sub>(CF<sub>2</sub>)X, où X correspond à un groupe quelconque.
+
+<sup>3</sup> Sont considérés comme des articles en textile, en cuir, en fourrure ou en peau et des chaussures destinés au grand public non seulement les produits constitués partiellement ou entièrement de ces matériaux utilisés directement par le grand public ou utilisés pour équiper ou tapisser des espaces fréquentés par le grand public, tels que les moyens de transport, les bureaux ou d’autres lieux publics, mais aussi les chaussures utilisées directement par le grand public.
+
+### 4.2 Interdictions
+
+<sup>1</sup> Il est interdit de fabriquer et de mettre sur le marché:
+
+- a. des produits cosmétiques au sens de l’art. 53 de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)[^93] dont la teneur en PFHxA dépasse 0,0000025 % masse (25 ppb) ou dont la teneur en substances totales apparentées aux PFHxA dépasse 0,0001 % masse (1000 ppb);
+- b. les objets et matériaux au sens de l’art. 48 ODAlOUs en papier ou en carton dont la teneur en PFHxA dépasse 0,0000025 % masse (25 ppb) ou dont la teneur en substances totales apparentées aux PFHxA dépasse 0,0001 % masse (1000 ppb) dans le matériau homogène.
+
+<sup>2</sup> Il est interdit de mettre sur le marché des articles en textile, en cuir, en fourrure ou en peau et des chaussures destinés au grand public dont la teneur en PFHxA dépasse 0,0000025 % masse (25 ppb) ou dont la teneur en substances totales apparentées aux PFHxA dépasse 0,0001 % masse (1000 ppb) dans le matériau homogène.
+
+<sup>3</sup> Il est interdit de remettre au grand public des préparations dont la teneur en PFHxA dépasse 0,0000025 % masse (25 ppb) ou dont la teneur en substances totales apparentées aux PFHxA dépasse 0,0001 % masse (1000 ppb).
+
+### 4.3 Exceptions
+
+<sup>1</sup> L’interdiction au sens du ch. 4.2, al. 2, ne s’applique pas à la mise sur le marché:
+
+- a. d’équipements de protection individuelle destinés à protéger contre les risques de catégorie III énumérés à l’annexe I, let. a, c à f, h et l, du règlement (UE) 2016/425[^94];
+- b. de textiles de construction.
+
+<sup>2</sup> L’interdiction au sens du ch. 4.2, al. 3, ne s’applique pas à la remise de dispositifs médicaux au sens de l’art. 4, al. 1, let. b, de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^95].
+
+## 5 Fluoroalkylsilanols et leurs dérivés
+
+### 5.1 Définitions
 
 <sup>1</sup> Sont considérées comme des fluoroalkylsilanols et leurs dérivés les substances possédant l’élément structurel C<sub>6</sub>F<sub>13</sub>(C<sub>2</sub>H<sub>4</sub>)Si(OH)<sub>n</sub>(OX)<sub>3-n</sub> où 0 ≤ n ≤ 3 et X correspond à tout groupe alkyle.
 
 <sup>2</sup> Sont considérés comme des appareils à pulvériser les générateurs d’aérosols, les vaporisateurs à pression et les vaporisateurs à gâchette.
 
-### 4.2 Interdictions
+### 5.2 Interdictions
 
 <sup>1</sup> Il est interdit de remettre au grand public des préparations contenant des solvants organiques dans des appareils à pulvériser si la teneur de celles-ci en fluoroalkylsilanols et en leurs dérivés est égale ou supérieure à 0,0000002 % masse (2 ppb).
 
 <sup>2</sup> L’interdiction au sens de l’al. 1 s’applique également aux préparations destinées au remplissage d’appareils à pulvériser.
 
-### 4.3 Étiquetage spécial
+### 5.3 Étiquetage spécial
 
-Les emballages des préparations soumises aux interdictions au sens du ch. 4.2 doivent porter les mentions «Réservé aux utilisateurs professionnels» et «Mortel par inhalation».
+Les emballages des préparations soumises aux interdictions au sens du ch. 5.2 doivent porter les mentions «Réservé aux utilisateurs professionnels» et «Mortel par inhalation».
 
-## 5 Dispositions transitoires
+## 6 Dispositions transitoires
 
 <sup>1</sup> Jusqu’au 1<sup>er</sup> avril 2024, les interdictions au sens du ch. 1.2, al. 1, ne s’appliquent pas à l’emploi de traitements anti-buée contenant des SPFO pour le chromage dur (VI) non décoratif utilisés dans des systèmes de dépôt électrolytique en circuit fermé, ni aux substances et aux préparations nécessaires à leur fabrication, si la quantité de SPFO rejetée dans l’environnement lors de la fabrication et de l’emploi des traitements est réduite autant que possible.
 
@@ -2030,11 +2068,20 @@ Les emballages des préparations soumises aux interdictions au sens du ch. 4.2 d
 
 <sup>6</sup> Les fluoropolymères contenant des groupes perfluoroalkoxy au sens du ch. 3.3, al. 1, let. e, peuvent être fabriqués, mis sur le marché et employés jusqu’au 25 août 2024, si leur teneur totale en PFCA C<sub>9</sub>-C<sub>14</sub> ne dépasse pas 0,0002 % masse (2000 ppb).
 
+<sup>7</sup> Les interdictions au sens du ch. 4.2, al. 1, ne s’appliquent pas à la fabrication et à la mise sur le marché des produits cosmétiques, des objets objets et des matériaux correspondants jusqu’au 31 octobre 2026.
+
+<sup>8</sup> L’interdiction au sens du ch. 4.2, al. 2, ne s’applique pas à la mise sur le marché d’articles en textile, en cuir, en fourrure ou en peau et de chaussures destinés au grand public qui:
+
+- a. sont destinés à l’habillement et ont été mis sur le marché pour la première fois avant le 1<sup>er</sup> novembre 2026;
+- b. sont destinés à tout autre usage et ont été mis sur le marché pour la première fois avant le 1<sup>er</sup> novembre 2027.
+
+<sup>9</sup> L’interdiction au sens du ch. 4.2, al. 3, ne s’applique pas à la remise de préparations jusqu’au 31 octobre 2026.
+
 Annexe 1.17
 
 (art. 3)
 
-# Substances visées à l’annexe XIV du règlement (CE) n<sup>o</sup> 1907/2006<sup>[^92]</sup>
+# Substances visées à l’annexe XIV du règlement (CE) n<sup>o</sup> 1907/2006<sup>[^96]</sup>
 
 ## 1 Interdiction
 
@@ -2044,7 +2091,7 @@ La mise sur le marché à des fins d’emploi des substances énumérées au ch.
 
 <sup>1</sup> L’interdiction au sens du ch. 1 ne s’applique pas à l’emploi:
 
-- a. comme produit intermédiaire au sens de l’art. 2, al. 2, let. j, de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)[^93];
+- a. comme produit intermédiaire au sens de l’art. 2, al. 2, let. j, de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)[^97];
 - b. dans les médicaments;
 - c. dans les denrées alimentaires et les aliments pour animaux;
 - d. dans les produits phytosanitaires;
@@ -2054,8 +2101,8 @@ La mise sur le marché à des fins d’emploi des substances énumérées au ch.
 - h. dans les produits cosmétiques, lorsque la substance a été incluse dans la liste au ch. 5 uniquement pour une ou plusieurs des propriétés intrinsèques suivantes: «cancérogène», «mutagène», «toxique pour la reproduction» ou «ayant d’autres effets graves sur la santé humaine»;
 - i. dans les matériaux et les objets destinés à entrer en contact avec des denrées alimentaires, lorsque la substance a été incluse dans la liste au ch. 5 uniquement pour une ou plusieurs des propriétés intrinsèques suivantes: «cancérogène», «mutagène», «toxique pour la reproduction» ou «ayant d’autres effets graves sur la santé humaine»;
 - j. en recherche et développement scientifiques;
-- k. de substances dans des préparations, dont la concentration est inférieure à 0,1 % masse et qui ont été incluses dans la liste au ch. 5 au titre de l’art. 57, let. d, e ou f, du règlement (CE) n<sup>o</sup> 1907/2006[^94];
-- l. de substances dans des préparations, dont la concentration est inférieure aux valeurs déterminantes selon l’annexe I, section 1.1.2.2, du règlement (CE) n<sup>o</sup> 1272/2008[^95], qui entraînent la classification du mélange comme dangereux, et qui n’ont pas été incluses dans la liste au ch. 5 au titre de l’art. 57, let. d, e ou f, du règlement (CE) n<sup>o</sup> 1907/2006;
+- k. de substances dans des préparations, dont la concentration est inférieure à 0,1 % masse et qui ont été incluses dans la liste au ch. 5 au titre de l’art. 57, let. d, e ou f, du règlement (CE) n<sup>o</sup> 1907/2006[^98];
+- l. de substances dans des préparations, dont la concentration est inférieure aux valeurs déterminantes selon l’annexe I, section 1.1.2.2, du règlement (CE) n<sup>o</sup> 1272/2008[^99], qui entraînent la classification du mélange comme dangereux, et qui n’ont pas été incluses dans la liste au ch. 5 au titre de l’art. 57, let. d, e ou f, du règlement (CE) n<sup>o</sup> 1907/2006;
 - m. pour la maintenance des systèmes aéronautiques des Forces aériennes suisses;
 - n.
   pour la fabrication de produits chimiques, de médicaments ou de dispositifs médicaux en système fermé, pour autant que le fabricant apporte la preuve que les conditions suivantes sont remplies pendant une durée de dix ans à compter de l’expiration du délai transitoire applicable à la substance énumérée au ch. 5, al. 1:
@@ -2207,12 +2254,12 @@ La mise sur le marché à des fins d’emploi des substances énumérées au ch.
 
 - a. concernant les substances des entrées n<sup>o</sup> 4 à 7 dans des préparations à des concentrations inférieures à 0,3 %: jusqu’au 1<sup>er</sup> janvier 2027;
 - b. concernant les substances des entrées n<sup>o</sup> 4 à 6 dans les conditionnements primaires de médicaments: jusqu’au 1<sup>er</sup> janvier 2027;
-- c. concernant la substance de l’entrée n<sup>o</sup> 4 dans les objets et matériaux soumis à l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^96]: jusqu’au 1<sup>er</sup> janvier 2027;
-- d. concernant la substance de l’entrée n<sup>o</sup> 4 dans des dispositifs médicaux soumis à l’ordonnance du 1<sup>er</sup> juillet 2020 sur les dispositifs médicaux[^97]: jusqu’au 1<sup>er</sup> juillet 2027.
+- c. concernant la substance de l’entrée n<sup>o</sup> 4 dans les objets et matériaux soumis à l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^100]: jusqu’au 1<sup>er</sup> janvier 2027;
+- d. concernant la substance de l’entrée n<sup>o</sup> 4 dans des dispositifs médicaux soumis à l’ordonnance du 1<sup>er</sup> juillet 2020 sur les dispositifs médicaux[^101]: jusqu’au 1<sup>er</sup> juillet 2027.
 
 <sup>1quinquies</sup> Pour les substances des entrées n<sup>o</sup> 16 à 18, un délai transitoire jusqu’au 1<sup>er</sup> janvier 2026 s’applique en outre pour les emplois dans des procédés dont les produits finis ne contiennent pas de chrome sous forme hexavalente.
 
-<sup>2</sup> Après entente avec l’OFSP et le SECO, l’OFEV adapte les dispositions de l’al. 1. Ce faisant, il prend en considération les modifications de l’annexe XIV du règlement (CE) n<sup>o</sup> 1907/2006[^98] et les inscriptions à l’annexe 3 de l’OChim.
+<sup>2</sup> Après entente avec l’OFSP et le SECO, l’OFEV adapte les dispositions de l’al. 1. Ce faisant, il prend en considération les modifications de l’annexe XIV du règlement (CE) n<sup>o</sup> 1907/2006[^102] et les inscriptions à l’annexe 3 de l’OChim.
 
 Annexe 1.18
 
@@ -2241,10 +2288,10 @@ Annexe 1.18
 
 <sup>5</sup> On entend par aéronef au sens du ch. 5, let. a, ch. 1 et 3:
 
-- a. un aéronef civil fabriqué conformément à un certificat de type délivré en vertu du règlement (UE) 2018/1139[^99] ou avec un agrément de conception délivré en vertu de la réglementation nationale d’un État contractant à la Convention du 7 décembre 1944 relative à l’aviation civile internationale[^100] de l’Organisation de l’aviation civile internationale (OACI), ou pour lequel un certificat de navigabilité a été délivré par un État membre de l’OACI, en application de l’annexe 8 de la convention[^101];
+- a. un aéronef civil fabriqué conformément à un certificat de type délivré en vertu du règlement (UE) 2018/1139[^103] ou avec un agrément de conception délivré en vertu de la réglementation nationale d’un État contractant à la Convention du 7 décembre 1944 relative à l’aviation civile internationale[^104] de l’Organisation de l’aviation civile internationale (OACI), ou pour lequel un certificat de navigabilité a été délivré par un État membre de l’OACI, en application de l’annexe 8 de la convention[^105];
 - b. un aéronef militaire.
 
-<sup>6</sup> On entend par véhicule à moteur au sens du ch. 5, let. a, ch. 2 et 4, un véhicule qui relève de la catégorie M, N ou O définie à l’annexe II, partie A, section 1, de la directive 2007/46/CE[^102].
+<sup>6</sup> On entend par véhicule à moteur au sens du ch. 5, let. a, ch. 2 et 4, un véhicule qui relève de la catégorie M, N ou O définie à l’annexe II, partie A, section 1, de la directive 2007/46/CE[^106].
 
 ## 2 Interdictions
 
@@ -2252,7 +2299,7 @@ Annexe 1.18
 
 <sup>2</sup> L’annexe 2.18 s’applique à la mise sur le marché d’équipements électriques et électroniques contenant du phtalate.
 
-## 3 Rapport avec l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)[^103]
+## 3 Rapport avec l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)[^107]
 
 L’ODAlOUs s’applique à la mise sur le marché d’objets et matériaux, de jouets et d’objets usuels contenant du phtalate qui sont destinés aux nourrissons ou aux enfants en bas âge.
 
@@ -2261,8 +2308,8 @@ L’ODAlOUs s’applique à la mise sur le marché d’objets et matériaux, de 
 <sup>1</sup> L’interdiction au sens du ch. 2, al. 1, ne s’applique pas:
 
 - a. aux dispositifs de mesure destinés aux laboratoires, ainsi qu’aux parties de tels dispositifs;
-- b. aux conditionnements primaires des médicaments couverts par le règlement (CE) n<sup>o</sup> 726/2004[^104], la directive 2001/82/CE[^105] et/ou la directive 2001/83/CE[^106];
-- c. aux dispositifs médicaux soumis à l’ordonnance du 17 octobre 2011 sur les dispositifs médicaux[^107], ainsi qu’aux composants destinés à de tels produits;
+- b. aux conditionnements primaires des médicaments couverts par le règlement (CE) n<sup>o</sup> 726/2004[^108], la directive 2001/82/CE[^109] et/ou la directive 2001/83/CE[^110];
+- c. aux dispositifs médicaux soumis à l’ordonnance du 17 octobre 2011 sur les dispositifs médicaux[^111], ainsi qu’aux composants destinés à de tels produits;
 - d aux objets destinés exclusivement à un emploi industriel ou agricole ou à un emploi à l’air libre, dans la mesure où aucun matériau contenant du phtalate n’entre en contact avec la muqueuse humaine ou reste en contact prolongé avec la peau humaine.
 
 ## 5 Dispositions transitoires
@@ -2302,7 +2349,7 @@ Annexe 1.19
 - d. produits de base pour la fabrication de préparations;
 - e. produits de base pour la fabrication d’objets dans des installations industrielles, y compris de substances et de préparations nécessaires à la fabrication de ces produits de base;
 - f. produits de traitement de surface non métalliques;
-- g. réactifs à des fins d’analyse et de recherche qui ne sont pas considérés comme des dispositifs médicaux au sens de l’art. 4, al. 1, let. b, de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^108].
+- g. réactifs à des fins d’analyse et de recherche qui ne sont pas considérés comme des dispositifs médicaux au sens de l’art. 4, al. 1, let. b, de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^112].
 
 <sup>2</sup> Les interdictions au sens du ch. 1, al. 1, ne s’appliquent pas à la mise sur le marché de:
 
@@ -2339,7 +2386,7 @@ Annexe 1.19
 
 | Préparation | Date |
 |---|---|
-| Produits cosmétiques au sens de l’art. 53 de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)[^109], à l’exception de ceux qui se rincent et contiennent du D4 ou du D5 | 7 juin 2027 |
+| Produits cosmétiques au sens de l’art. 53 de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)[^113], à l’exception de ceux qui se rincent et contiennent du D4 ou du D5 | 7 juin 2027 |
 | Médicaments et dispositifs médicaux au sens de l’art. 4, al. 1, let. a et b, LPTh | 7 juin 2031 |
 
 - b. à toutes les autres substances et préparations qui ont été mises sur le marché pour la première fois avant le 7 juin 2026, à l’exception des produits cosmétiques rinçables au sens de l’art. 53 LPTh qui contiennent du D4 ou du D5.
@@ -2382,9 +2429,9 @@ Annexe 2.1
 - e. des agents de surface anioniques ou non-ioniques dont la biodégradabilité primaire est inférieure à 80 %;
 - f. des agents de surface cationiques ou amphotères dont la biodégradabilité primaire est inférieure à 80 %;
 - g. des agents de surface dont la biodégradabilité finale est inférieure à 60 % (minéralisation) ou à 70 % (perte par dissolution de carbone organique);
-- h. des agents de surface figurant dans la liste de l’annexe VI du Règlement (CE) n<sup>o</sup> 648/2004 du Parlement européen et du Conseil du 31 mars 2004 relatif aux détergents[^110]:
+- h. des agents de surface figurant dans la liste de l’annexe VI du Règlement (CE) n<sup>o</sup> 648/2004 du Parlement européen et du Conseil du 31 mars 2004 relatif aux détergents[^114]:
 
-| Nom (nomenclature de l’UICPA<sup>[^111]</sup>) | N° EINECS<br>ou ELINCS | N° CAS | Restrictions |
+| Nom (nomenclature de l’UICPA<sup>[^115]</sup>) | N° EINECS<br>ou ELINCS | N° CAS | Restrictions |
 |---|---|---|---|
 
 <sup>2</sup> L’OFEV adapte les dispositions de l’al. 1, let. h, aux modifications du Règlement (CE) n<sup>o</sup> 648/2004.
@@ -2425,11 +2472,11 @@ Annexe 2.1
 - d. azurants optiques;
 - e. substances odorantes.
 
-<sup>3bis</sup> S’il existe une nomenclature INCI[^112], les agents de conservation doivent être mentionnés conformément à celle-ci.
+<sup>3bis</sup> S’il existe une nomenclature INCI[^116], les agents de conservation doivent être mentionnés conformément à celle-ci.
 
-<sup>4</sup> Les substances odorantes allergènes figurant dans la liste de substances de l’annexe III du règlement (CE) n<sup>o</sup> 1223/2009[^113] sous les numéros de référence 45, 67 ou un autre numéro compris entre 69 et 92 de la colonne a, qui sont ajoutées aux lessives dans une concentration qui dépasse 0,01 % masse, doivent être indiquées selon la nomenclature employée dans ce règlement.
+<sup>4</sup> Les substances odorantes allergènes figurant dans la liste de substances de l’annexe III du règlement (CE) n<sup>o</sup> 1223/2009[^117] sous les numéros de référence 45, 67 ou un autre numéro compris entre 69 et 92 de la colonne a, qui sont ajoutées aux lessives dans une concentration qui dépasse 0,01 % masse, doivent être indiquées selon la nomenclature employée dans ce règlement.
 
-<sup>4bis</sup> L’étiquetage des lessives doit mentionner le nom de la préparation ainsi que le nom, l’adresse et le numéro de téléphone du fabricant. Lorsque la lessive est importée d’un État membre de l’EEE, il est néanmoins possible d’indiquer le nom, l’adresse et le numéro de téléphone du responsable de la première mise sur le marché dans l’EEE. Cela ne s’applique pas à l’importation de lessives dangereuses au sens de l’art. 3 de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)[^114] et destinées à être remises au grand public.
+<sup>4bis</sup> L’étiquetage des lessives doit mentionner le nom de la préparation ainsi que le nom, l’adresse et le numéro de téléphone du fabricant. Lorsque la lessive est importée d’un État membre de l’EEE, il est néanmoins possible d’indiquer le nom, l’adresse et le numéro de téléphone du responsable de la première mise sur le marché dans l’EEE. Cela ne s’applique pas à l’importation de lessives dangereuses au sens de l’art. 3 de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)[^118] et destinées à être remises au grand public.
 
 <sup>5</sup> Les lessives doivent porter une inscription signalant l’adresse postale, l’adresse électronique le cas échéant, et le numéro de téléphone auxquels la fiche d’information sur les composants des lessives au sens du ch. 5 peut être commandée.
 
@@ -2459,13 +2506,13 @@ Annexe 2.1
   - – 1 % ou plus, mais moins de 10 %,
   - – 0,1 % ou plus, mais moins de 1 %,
   - – moins de 0,1 %;
-- d. chaque composant doit être indiqué avec sa désignation chimique ou la dénomination de l’UICPA, son numéro CAS et, si elles existent, la dénomination de l’INCI[^115] ainsi que celle de la pharmacopée suisse ou européenne. Les impuretés ne sont pas considérées comme des composants.
+- d. chaque composant doit être indiqué avec sa désignation chimique ou la dénomination de l’UICPA, son numéro CAS et, si elles existent, la dénomination de l’INCI[^119] ainsi que celle de la pharmacopée suisse ou européenne. Les impuretés ne sont pas considérées comme des composants.
 
 ## 6 Exceptions
 
 <sup>1</sup> Les exigences des ch. 2 à 5 ne s’appliquent pas à l’importation de lessives qui sont uniquement affinées ou emballées différemment en Suisse et sont ensuite entièrement réexportées.
 
-<sup>2</sup> Les exigences du ch. 2, al. 1, let. e à h, ne s’appliquent pas aux agents de surface lorsqu’il s’agit de substances actives de désinfectants autorisées par l’OPBio[^116]. En outre, les ch. 4 et 5 ne s’appliquent pas à de tels désinfectants.
+<sup>2</sup> Les exigences du ch. 2, al. 1, let. e à h, ne s’appliquent pas aux agents de surface lorsqu’il s’agit de substances actives de désinfectants autorisées par l’OPBio[^120]. En outre, les ch. 4 et 5 ne s’appliquent pas à de tels désinfectants.
 
 <sup>3</sup> L’interdiction au sens du ch. 2, al. 1, let. g, ne s’applique pas aux agents de surface suivants, qui figurent dans la liste de l’annexe V du Règlement (CE) n<sup>o</sup> 648/2004:
 
@@ -2529,9 +2576,9 @@ Annexe 2.2
 - c. des agents de surface anioniques ou non-ioniques dont la biodégradabilité primaire est inférieure à 80 %;
 - d. des agents de surface cationiques ou amphotères dont la biodégradabilité primaire est inférieure à 80 %;
 - e. des agents de surface dont la biodégradabilité finale est inférieure à 60 % (minéralisation) ou à 70 % (perte par dissolution de carbone organique);
-- f. des agents de surface figurant dans la liste de l’annexe VI du Règlement (CE) n<sup>o</sup> 648/2004 du Parlement européen et du Conseil du 31 mars 2004 relatif aux détergents[^117]:
+- f. des agents de surface figurant dans la liste de l’annexe VI du Règlement (CE) n<sup>o</sup> 648/2004 du Parlement européen et du Conseil du 31 mars 2004 relatif aux détergents[^121]:
 
-| Nom (nomenclature de l’UICPA<sup>[^118]</sup>) | N° EINECS<br>ou ELINCS | N° CAS | Restrictions |
+| Nom (nomenclature de l’UICPA<sup>[^122]</sup>) | N° EINECS<br>ou ELINCS | N° CAS | Restrictions |
 |---|---|---|---|
 
 <sup>1bis</sup> Il est interdit de mettre sur le marché des produits pour lave-vaisselle à usage domestique dont la teneur en phosphore total est égale ou supérieure à 0,3 gramme au dosage standard selon le ch. 4, al. 1.
@@ -2580,11 +2627,11 @@ Annexe 2.2
 - c. agents de désinfection;
 - d. substances odorantes.
 
-<sup>3bis</sup> S’il existe une nomenclature INCI[^119], les agents de conservation doivent être mentionnés conformément à celle-ci.
+<sup>3bis</sup> S’il existe une nomenclature INCI[^123], les agents de conservation doivent être mentionnés conformément à celle-ci.
 
-<sup>4</sup> Les substances odorantes allergènes figurant dans la liste de substances de l’annexe III du règlement (CE) n<sup>o</sup> 1223/2009[^120] sous les numéros de référence 45, 67 ou un autre numéro compris entre 69 et 92 de la colonne a, qui sont ajoutées aux produits de nettoyage dans une concentration qui dépasse 0,01 % masse, doivent être indiquées selon la nomenclature employée dans ce règlement.
+<sup>4</sup> Les substances odorantes allergènes figurant dans la liste de substances de l’annexe III du règlement (CE) n<sup>o</sup> 1223/2009[^124] sous les numéros de référence 45, 67 ou un autre numéro compris entre 69 et 92 de la colonne a, qui sont ajoutées aux produits de nettoyage dans une concentration qui dépasse 0,01 % masse, doivent être indiquées selon la nomenclature employée dans ce règlement.
 
-<sup>4bis</sup> L’étiquetage des produits de nettoyage doit mentionner le nom de la préparation ainsi que le nom, l’adresse et le numéro de téléphone du fabricant. Lorsque le produit de nettoyage est importé d’un État membre de l’EEE, il est néanmoins possible d’indiquer le nom, l’adresse et le numéro de téléphone du responsable de la première mise sur le marché dans l’EEE. Cela ne s’applique pas à l’importation de produits de nettoyage dangereux au sens de l’art. 3 de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)[^121] et destinés à être remis au grand public.
+<sup>4bis</sup> L’étiquetage des produits de nettoyage doit mentionner le nom de la préparation ainsi que le nom, l’adresse et le numéro de téléphone du fabricant. Lorsque le produit de nettoyage est importé d’un État membre de l’EEE, il est néanmoins possible d’indiquer le nom, l’adresse et le numéro de téléphone du responsable de la première mise sur le marché dans l’EEE. Cela ne s’applique pas à l’importation de produits de nettoyage dangereux au sens de l’art. 3 de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)[^125] et destinés à être remis au grand public.
 
 <sup>5</sup> Les produits de nettoyage doivent porter une inscription signalant l’adresse postale, l’adresse électronique le cas échéant, et le numéro de téléphone où obtenir la fiche d’information sur les composants des produits de nettoyage au sens du ch. 5.
 
@@ -2614,7 +2661,7 @@ Annexe 2.2
   - – 1 % ou plus, mais moins de 10 %,
   - – 0,1 % ou plus, mais moins de 1 %,
   - – moins de 0,1 %;
-- d. chaque composant doit être indiqué avec sa désignation chimique ou la dénomination de l’UICPA, son numéro CAS et, si elles existent, la dénomination de l’INCI[^122] ainsi que celle de la pharmacopée suisse ou européenne. Les impuretés ne sont pas considérées comme des composants.
+- d. chaque composant doit être indiqué avec sa désignation chimique ou la dénomination de l’UICPA, son numéro CAS et, si elles existent, la dénomination de l’INCI[^126] ainsi que celle de la pharmacopée suisse ou européenne. Les impuretés ne sont pas considérées comme des composants.
 
 ## 6 Exceptions
 
@@ -2625,7 +2672,7 @@ Annexe 2.2
 - a. si, selon l’état de la technique, on ne connaît pas encore de substitut, et
 - b. si la quantité de substances à laquelle il est fait recours ne dépasse pas ce qui est nécessaire pour atteindre le but visé.
 
-<sup>3</sup> Les exigences du ch. 2, al. 1, let. c à f, ne s’appliquent pas aux agents de surface lorsqu’il s’agit de substances actives de désinfectants qui sont autorisées par l’OPBio[^123] ou qui répondent aux exigences de l’ordonnance du 17 octobre 2001 sur les dispositifs médicaux[^124]. En outre, les ch. 4 et 5 ne s’appliquent pas à de tels désinfectants.
+<sup>3</sup> Les exigences du ch. 2, al. 1, let. c à f, ne s’appliquent pas aux agents de surface lorsqu’il s’agit de substances actives de désinfectants qui sont autorisées par l’OPBio[^127] ou qui répondent aux exigences de l’ordonnance du 17 octobre 2001 sur les dispositifs médicaux[^128]. En outre, les ch. 4 et 5 ne s’appliquent pas à de tels désinfectants.
 
 <sup>4</sup> L’interdiction au sens du ch. 2, al. 1, let. e, ne s’applique pas aux agents de surface suivants, qui figurent dans la liste de l’annexe V du Règlement (CE) n<sup>o</sup> 648/2004:
 
@@ -2731,7 +2778,7 @@ Il est interdit:
 
 ### 4.2 Exceptions
 
-<sup>1</sup> L’interdiction au sens du ch. 4.1, let. a, ne s’applique pas aux substances stables dans l’air et aux préparations qui en contiennent qui sont employées dans des installations de traitement de surfaces au sens de l’annexe 2, ch. 87, de l’ordonnance du 16 décembre 1985 sur la protection de l’air[^125].
+<sup>1</sup> L’interdiction au sens du ch. 4.1, let. a, ne s’applique pas aux substances stables dans l’air et aux préparations qui en contiennent qui sont employées dans des installations de traitement de surfaces au sens de l’annexe 2, ch. 87, de l’ordonnance du 16 décembre 1985 sur la protection de l’air[^129].
 
 <sup>2</sup> Sur demande motivée, l’OFEV peut accorder des dérogations temporaires aux interdictions au sens du ch. 4.1 pour d’autres emplois si:
 
@@ -2741,7 +2788,7 @@ Il est interdit:
 
 ### 4.3 Étiquetage spécial
 
-<sup>1</sup> Les récipients qui contiennent ou sont destinés à contenir des substances figurant à l’annexe I du règlement (UE) n<sup>o</sup> 517/2014[^126] doivent porter les indications suivantes:
+<sup>1</sup> Les récipients qui contiennent ou sont destinés à contenir des substances figurant à l’annexe I du règlement (UE) n<sup>o</sup> 517/2014[^130] doivent porter les indications suivantes:
 
 - a. la mention «contient des gaz à effet de serre fluorés»;
 - b. les noms chimiques abrégés des substances stables dans l’air contenues dans les récipients, auquel cas il faut utiliser une norme de la nomenclature reconnue dans l’industrie pour le domaine d’application prévu;
@@ -2790,9 +2837,9 @@ Le canton peut exiger des détenteurs de déchets de solvants halogénés ou des
 
 ## 6 Dispositions transitoires
 
-<sup>1</sup> L’étiquetage au sens des ch. 1.2, 2.1 et 3.2 dans la version du 7 novembre 2012[^127] de l’ORRChim reste autorisé jusqu’au 31 mai 2020 pour les peintures, les adhésifs de contact et les décapants pour peinture.
+<sup>1</sup> L’étiquetage au sens des ch. 1.2, 2.1 et 3.2 dans la version du 7 novembre 2012[^131] de l’ORRChim reste autorisé jusqu’au 31 mai 2020 pour les peintures, les adhésifs de contact et les décapants pour peinture.
 
-<sup>2</sup> L’étiquetage au sens du ch. 4.3 dans la version du 7 novembre 2012 de l’ORRChim reste autorisé jusqu’au 31 mai 2020 pour les récipients qui contiennent des substances stables dans l’air figurant à l’annexe A du Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations Unies sur les changements climatiques (protocole de Kyoto)[^128].
+<sup>2</sup> L’étiquetage au sens du ch. 4.3 dans la version du 7 novembre 2012 de l’ORRChim reste autorisé jusqu’au 31 mai 2020 pour les récipients qui contiennent des substances stables dans l’air figurant à l’annexe A du Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations Unies sur les changements climatiques (protocole de Kyoto)[^132].
 
 Annexe 2.4
 
@@ -2804,7 +2851,7 @@ Annexe 2.4
 
 ### 1.1 Définitions
 
-<sup>1</sup> On entend par produits pour la conservation du bois des produits biocides appartenant au type de produits 8 au sens de l’annexe 10 de l’OPBio[^129].
+<sup>1</sup> On entend par produits pour la conservation du bois des produits biocides appartenant au type de produits 8 au sens de l’annexe 10 de l’OPBio[^133].
 
 <sup>2</sup> Sont notamment considérées comme des huiles de goudron les substances suivantes:
 
@@ -2848,7 +2895,7 @@ Annexe 2.4
 
 <sup>4</sup> L’interdiction au sens du ch. 1.2, al. 3, ne s’applique pas à l’importation de bois qui est uniquement affiné ou emballé différemment en Suisse et est ensuite entièrement réexporté.
 
-<sup>5</sup> L’organe de réception des notifications (art. 77 de l’O du 5 juin 2015 sur les produits chimiques[^130]) peut accorder des dérogations à l’interdiction au sens du ch. 1.2, al. 3. Il rend sa décision en accord avec les organes d’évaluation compétents au sens de l’art. 52 OPBio.
+<sup>5</sup> L’organe de réception des notifications (art. 77 de l’O du 5 juin 2015 sur les produits chimiques[^134]) peut accorder des dérogations à l’interdiction au sens du ch. 1.2, al. 3. Il rend sa décision en accord avec les organes d’évaluation compétents au sens de l’art. 52 OPBio.
 
 ### 1.4 Emploi dans les zones de protection des eaux souterraines
 
@@ -2903,7 +2950,7 @@ On entend par produits antisalissure des produits biocides appartenant au type d
 
 <sup>2</sup> Les produits antisalissure contenant des composés du trialkylétain ou du triarylétain sont régis par les dispositions de l’annexe 1.14.
 
-## 4<sup>bis</sup>[^131] Produits biocides contre les algues et les mousses
+## 4<sup>bis</sup>[^135] Produits biocides contre les algues et les mousses
 
 ### 4<sup>bis</sup>.1 Définitions
 
@@ -2994,53 +3041,53 @@ Annexe 2.5
 
 (art. 3)
 
-# Produits phytosanitaires
+# Produits phytosanitaires et substances de base
 
 ## 1 Emploi
 
 ### 1.1 Interdictions et restrictions
 
-<sup>1</sup> Il est interdit d’employer des produits phytosanitaires:
+<sup>1</sup> Il est interdit d’employer des produits phytosanitaires et des substances de base:
 
 - a. dans des régions qui sont classées réserves naturelles en vertu de la législation fédérale ou cantonale, à moins que les prescriptions qui s’y rapportent en disposent autrement;
 - b. dans les roselières et les marais;
 - c. dans les haies et les bosquets, ainsi que sur une bande de 3 m de large le long de ceux-ci;
 - d. en forêt et sur une bande de 3 m de large le long de la zone boisée;
-- e. dans les eaux superficielles et sur une bande de 3 m de large le long de celles-ci, sachant que la bande concernant les cours d’eau pour lesquels un espace réservé au cours d’eau au sens de l’art. 41*a* OEaux[^132] a été fixé ou pour lesquels un espace réservé au cours d’eau n’a expressément pas été fixé, conformément à l’art. 41*a*, al. 5, OEaux, se mesure à partir de la ligne du rivage et pour les autres cours d’eaux et les plans d’eau à partir de la limite supérieure de la berge conformément à la brochure «Bordures tampon, Comment les mesurer, comment les exploiter?», KIP/PIOCH 2009[^133];
+- e. dans les eaux superficielles et sur une bande de 3 m de large le long de celles-ci, sachant que la bande concernant les cours d’eau pour lesquels un espace réservé au cours d’eau au sens de l’art. 41*a* OEaux[^136] a été fixé ou pour lesquels un espace réservé au cours d’eau n’a expressément pas été fixé, conformément à l’art. 41*a*, al. 5, OEaux, se mesure à partir de la ligne du rivage et pour les autres cours d’eaux et les plans d’eau à partir de la limite supérieure de la berge conformément à la brochure «Bordures tampon, Comment les mesurer, comment les exploiter?», KIP/PIOCH 2009[^137];
 - f. dans la zone S1 de protection des eaux souterraines;
 - g. sur les voies ferrées et le long de celles-ci dans les zones S2 et S<sub>h</sub> de protection des eaux souterraines.
 
-<sup>2</sup> Il est en outre interdit d’employer des produits phytosanitaires destinés à éliminer des plantes ou des parties de plantes indésirables ou à influencer une croissance indésirable:
+<sup>2</sup> Il est en outre interdit d’employer des produits phytosanitaires et des substances de base destinés à éliminer des plantes ou des parties de plantes indésirables ou à influencer une croissance indésirable:
 
 - a. sur les toits et les terrasses;
 - b. sur les emplacements servant à l’entreposage;
 - c. sur les routes, les chemins et les places et à leurs abords;
 - d. sur les talus et les bandes de verdure le long des routes et des voies ferrées.
 
-<sup>3</sup> L’emploi de produits phytosanitaires dans les zones S2 et S<sub>h</sub> de protection des eaux souterraines est régi par l’ordonnance du 12 mai 2010 sur les produits phytosanitaires[^134].
+<sup>3</sup> …
 
-<sup>4</sup> Pour l’emploi de produits phytosanitaires dans les aires d’alimentation Z<sub>u</sub> et Z<sub>o,</sub> les cantons fixent, en tenant compte des exceptions au sens du ch. 1.2, al. 2, 4 et 5, des restrictions allant au-delà de celles détaillées aux al. 1 et 2, si la protection des eaux l’exige. Ils restreignent en particulier l’emploi d’un produit phytosanitaire dans l’aire d’alimentation Z<sub>u</sub>, si la présence de ce produit est constatée dans un captage d’eau potable et que la qualité des eaux souterraines en exploitation ou dont l’exploitation est prévue s’avère à plusieurs reprises ne pas satisfaire aux exigences.
+<sup>4</sup> Pour l’emploi de produits phytosanitaires dans les aires d’alimentation Z<sub>u</sub> et Z<sub>o</sub>, les cantons fixent, en tenant compte des exceptions au sens du ch. 1.2, al. 2, 4 et 5, des restrictions allant au-delà de celles détaillées aux al. 1 et 2, si la protection des eaux l’exige. Ils restreignent en particulier l’emploi d’un produit phytosanitaire dans l’aire d’alimentation Z<sub>u</sub> si la présence des substances actives contenues dans ce produit ou celle des produits de la décomposition du produit phytosanitaire est constatée à plusieurs reprises dans un captage d’eau potable d’intérêt public.
 
-<sup>5</sup> Pour l’emploi de produits phytosanitaires sur les voies ferrées et le long de celles-ci, en dehors des zones S1, S2 et S<sub>h</sub> de protection des eaux souterraines, l’Office fédéral des transports fixe les restrictions et les interdictions nécessaires pour assurer la protection de l’environnement. Il tient compte de la situation locale et consulte les cantons concernés avant de prendre sa décision.
+<sup>5</sup> Pour l’emploi de produits phytosanitaires et de substances de base sur les voies ferrées et le long de celles-ci, en dehors des zones S1, S2 et S<sub>h</sub> de protection des eaux souterraines, l’Office fédéral des transports fixe les restrictions et les interdictions nécessaires pour assurer la protection de l’environnement. Il tient compte de la situation locale et consulte les cantons concernés avant de prendre sa décision.
 
 ### 1.2 Exceptions
 
-<sup>1</sup> Les interdictions au sens du ch. 1.1, al. 1, let. a et b, ne s’appliquent pas à l’emploi de produits phytosanitaires destinés à conserver les récoltes dans des installations ou des bâtiments fermés, si les mesures de protection prises garantissent que ces agents et les produits de leur décomposition ne seront pas entraînés par ruissellement et ne s’infiltreront pas dans le sous-sol.
+<sup>1</sup> Les interdictions au sens du ch. 1.1, al. 1, let. a et b, ne s’appliquent pas à l’emploi de produits phytosanitaires et de substances de base destinés à conserver les récoltes dans des installations ou des bâtiments fermés, si les mesures de protection prises garantissent que ces agents et les produits de leur décomposition ne seront pas entraînés par ruissellement et ne s’infiltreront pas dans le sous-sol.
 
 <sup>2</sup> Les interdictions au sens du ch. 1.1, al. 1, let. c et d, lorsque la let. d concerne les pâturages boisés ou une bande de 3 m de large le long de la zone boisée, ne s’appliquent pas au traitement plante par plante des plantes posant des problèmes, s’il est impossible de combattre celles-ci efficacement par d’autres mesures telles que la fauche régulière.
 
-<sup>3</sup> Lorsque, en forêt, les produits phytosanitaires ne peuvent pas être remplacés par des mesures polluant moins l’environnement, l’autorité cantonale compétente délivre, en dérogation à l’interdiction au sens du ch. 1.1, al. 1, let. d, une autorisation au sens des art. 4 à 6 permettant l’usage de produits phytosanitaires:
+<sup>3</sup> Lorsque, en forêt, les produits phytosanitaires et les substances de base ne peuvent pas être remplacés par des mesures moins polluantes, l’autorité cantonale compétente délivre, en dérogation à l’interdiction visée au ch. 1.1, al. 1, let. d, une autorisation au sens des art. 4 à 6 permettant l’usage de produits phytosanitaires et de substances de base:
 
 - a. pour le traitement du bois pouvant entraîner des dégâts aux forêts à la suite de catastrophes naturelles, ainsi que contre les agents pathogènes pouvant causer ces dégâts, si la conservation de la forêt l’exige;
 - b. pour le traitement du bois coupé avec des insecticides qui, en vertu de l’ordonnance sur les produits phytosanitaires, sont homologués pour la culture nommée «grumes en forêt et sur les places de stockage», dans des sites appropriés et pour autant que ce bois ne puisse pas être évacué à temps, que ces sites ne se trouvent pas dans des zones S1, S2 et S<sub>h</sub> de protection des eaux souterraines, et que des mesures efficaces soient prises pour empêcher l’infiltration et l’entraînement par ruissellement des produits;
 - c. dans les pépinières forestières situées en dehors des zones S1, S2, S3 et S<sub>h</sub> de protection des eaux souterraines;
 - d. pour remédier aux dégâts causés par le gibier dans des rajeunissements naturels, ainsi que dans des afforestations ou des reboisements, si la conservation de la forêt l’exige.
 
-<sup>3bis</sup> L’Office fédéral des transports délivre au cas par cas, d’entente avec l’OFEV et en dérogation à l’interdiction visée au ch. 1.1, al. 1, let. g, une autorisation d’appliquer des produits phytosanitaires dans les zones S2 et S<sub>h</sub> de protection des eaux souterraines:
+<sup>3bis</sup> L’Office fédéral des transports délivre au cas par cas, en accord avec l’OFEV et en dérogation à l’interdiction visée au ch. 1.1, al. 1, let. g, une autorisation d’appliquer des produits phytosanitaires ou des substances de base dans les zones S2 et S<sub>h</sub> de protection des eaux souterraines:
 
 - a. lorsque la voie ferrée se situe dans un caisson étanche;
 - b. que les eaux à évacuer sont éliminées en dehors des zones S2 ou S<sub>h</sub> de protection des eaux souterraines, et
-- c. qu’il serait disproportionné de remplacer les produits phytosanitaires par d’autres mesures qui pollueraient moins l’environnement.
+- c. qu’il serait disproportionné de remplacer les produits phytosanitaires ou les substances de base par d’autres mesures qui pollueraient moins l’environnement.
 
 <sup>4</sup> L’interdiction au sens du ch. 1.1, al. 2, let. c, ne s’applique pas au traitement plante par plante des plantes posant des problèmes le long des routes nationales et cantonales, s’il est impossible de les combattre efficacement par d’autres mesures telles que la fauche régulière.
 
@@ -3048,17 +3095,13 @@ Annexe 2.5
 
 ## 2 Étiquetage spécial
 
-<sup>1</sup> Pour les produits phytosanitaires homologués au sens de l’art. 15, let. a, OPPh, destinés à détruire des plantes ou des parties de plantes indésirables ou à influer sur leur croissance indésirable, le détenteur de l’homologation doit informer les acquéreurs des interdictions au sens du ch. 1.1, al. 2, par une inscription ou sous une forme écrite équivalente.
+<sup>1</sup> Pour les produits phytosanitaires homologués au sens de l’ordonnance du 20 août 2025 sur les produits phytosanitaires (OPPh)[^138] et destinés à détruire des plantes ou des parties de plantes indésirables ou à influer sur leur croissance indésirable, le détenteur de l’homologation doit informer les acquéreurs des interdictions visées au ch. 1.1, al. 2, par une inscription ou sous une forme écrite équivalente.
 
-<sup>2</sup> Quiconque importe un produit phytosanitaire figurant dans la liste visée à l’art. 36, al. 1, OPPh et destiné à détruire des plantes ou des parties de plantes indésirables ou à influer sur leur croissance indésirable, doit informer les acquéreurs des interdictions au sens du ch. 1.1, al. 2, par une inscription ou sous une forme écrite équivalente.
+<sup>2</sup> Quiconque importe un produit phytosanitaire figurant dans la liste visée à l’art. 78, al. 2, OPPh et destiné à détruire des plantes ou des parties de plantes indésirables ou à influer sur leur croissance indésirable doit informer les acquéreurs des interdictions visées au ch. 1.1, al. 2, par une inscription ou sous une forme écrite équivalente.
 
 <sup>3</sup> La mention au sens de l’al. 1 et l’information au sens de l’al. 2 doivent comporter l’indication suivante: «Emploi interdit sur les toits et les terrasses, sur les aires d’entreposage, sur les routes, les chemins et les places, sur les talus et les bandes de verdure le long des routes et des voies ferrées».
 
-## 3 Obligation de rapporter
-
-<sup>1</sup> L’utilisateur est tenu de remettre les produits phytosanitaires qu’il ne peut plus employer ou qu’il veut éliminer entre les mains d’une personne habilitée à les reprendre, ou de les déposer dans un centre de collecte prévu à cet effet.
-
-<sup>2</sup> En petites quantités, les produits phytosanitaires doivent être repris gratuitement.
+## 3 …
 
 ## 4 Exportation
 
@@ -3191,7 +3234,7 @@ Quiconque souhaite exporter ou sortir d’un entrepôt douanier ouvert, d’un e
 
 <sup>1</sup> L’OFEV octroie une autorisation d’exportation si le requérant dépose une demande complète au sens du ch. 4.2.3.
 
-<sup>2</sup> Si l’exportation se fait à destination d’un État non partie[^135] à la Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l’objet du commerce international (Convention de Rotterdam)[^136], l’autorisation d’exportation n’est en outre accordée que si l’OFEV a obtenu une attestation selon laquelle le pays destinataire donne son aval à l’importation.
+<sup>2</sup> Si l’exportation se fait à destination d’un État non partie[^139] à la Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l’objet du commerce international (Convention de Rotterdam)[^140], l’autorisation d’exportation n’est en outre accordée que si l’OFEV a obtenu une attestation selon laquelle le pays destinataire donne son aval à l’importation.
 
 <sup>3</sup> Si l’exportation se fait à destination d’un État partie à la Convention de Rotterdam, l’autorisation d’exportation n’est en outre accordée que si l’OFEV a obtenu le consentement du pays destinataire.
 
@@ -3205,7 +3248,7 @@ Quiconque souhaite exporter ou sortir d’un entrepôt douanier ouvert, d’un e
 - d. la quantité annuelle de substance ou de préparations prévue pour l’exportation, en kilogrammes par importateur et par pays destinataire;
 - e. les mesures à prendre en cas d’accident, les mesures d’élimination correcte et d’autres mesures de précaution visant par exemple à réduire toute exposition ou émission;
 - f. les usages prévus;
-- g. la fiche de données de sécurité visée à l’art. 20 de l’ordonnance du 5 juin 2015 sur les produits chimiques[^137];
+- g. la fiche de données de sécurité visée à l’art. 20 de l’ordonnance du 5 juin 2015 sur les produits chimiques[^141];
 - h. une attestation au sens du ch. 4.2.2, al. 2, le cas échéant.
 
 #### 4.2.4 Décision
@@ -3216,7 +3259,7 @@ Quiconque souhaite exporter ou sortir d’un entrepôt douanier ouvert, d’un e
 
 #### 4.2.5 Obligations lors de l’exportation
 
-<sup>1</sup> La personne assujettie à l’obligation de déclarer selon l’art. 26 de la loi du 18 mars 2005 sur les douanes (LD)[^138] est tenue d’indiquer dans la déclaration:
+<sup>1</sup> La personne assujettie à l’obligation de déclarer selon l’art. 26 de la loi du 18 mars 2005 sur les douanes (LD)[^142] est tenue d’indiquer dans la déclaration:
 
 - a. que l’exportation des substances visées au ch. 4.2.1 ou des préparations en contenant est soumise à autorisation conformément à la présente annexe;
 - b. le numéro spécifique au pays de l’autorisation d’exportation.
@@ -3225,7 +3268,7 @@ Quiconque souhaite exporter ou sortir d’un entrepôt douanier ouvert, d’un e
 
 <sup>3</sup> Lors de la sortie d’un entrepôt douanier ouvert, d’un entrepôt de marchandises de grande consommation ou d’un dépôt franc sous douane, l’entreposeur ou l’entrepositaire est tenu de reporter le numéro spécifique au pays de l’autorisation d’exportation dans un inventaire.
 
-<sup>4</sup> Les dispositions de l’art. 5, al. 1 et 3, de l’ordonnance PIC du 10 novembre 2004[^139] s’appliquent à l’étiquetage et à la mise à disposition de la fiche de données de sécurité.
+<sup>4</sup> Les dispositions de l’art. 5, al. 1 et 3, de l’ordonnance PIC du 10 novembre 2004[^143] s’appliquent à l’étiquetage et à la mise à disposition de la fiche de données de sécurité.
 
 Annexe 2.6
 
@@ -3235,7 +3278,7 @@ Annexe 2.6
 
 ## 1 Définitions
 
-<sup>1</sup> La présente annexe reprend les termes employés dans l’ordonnance du 1<sup>er</sup> novembre 2023 sur les engrais (OEng)[^140].
+<sup>1</sup> La présente annexe reprend les termes employés dans l’ordonnance du 1<sup>er</sup> novembre 2023 sur les engrais (OEng)[^144].
 
 <sup>2</sup> On entend par surfaces fourragères les prés et les pâturages ainsi que les terres assolées dont les récoltes sont entièrement ou partiellement employées comme fourrage. Ce terme ne s’applique pas aux terres assolées dont la récolte se limite aux grains ou aux épis.
 
@@ -3542,7 +3585,7 @@ Les exigences de qualité définies au chiffre 2.2.1.10 s’appliquent égalemen
 - a. dans des régions classées réserves naturelles en vertu de la législation fédérale ou cantonale, à moins que les prescriptions ou les conventions déterminantes en disposent autrement;
 - b. dans les roselières et les marais auxquels ne s’appliquent pas déjà les réglementations au sens de la let. a;
 - c. dans les haies et les bosquets, ainsi que sur une bande de 3 m de large le long de ceux-ci;
-- d. dans les eaux superficielles et sur une bande de 3 m de large le long de celles-ci, sachant que la bande concernant les cours d’eau pour lesquels un espace réservé au cours d’eau au sens de l’art. 41*a* OEaux[^141] a été fixé ou pour lesquels un espace réservé au cours d’eau n’a expressément pas été fixé, conformément à l’art. 41*a*, al. 5, OEaux, se mesure à partir de la ligne du rivage et pour les autres cours d’eau et les plans d’eau à partir de la limite supérieure de la berge conformément à la brochure «Bordures tampon, Comment les mesurer, comment les exploiter?», KIP/PIOCH 2009[^142];
+- d. dans les eaux superficielles et sur une bande de 3 m de large le long de celles-ci, sachant que la bande concernant les cours d’eau pour lesquels un espace réservé au cours d’eau au sens de l’art. 41*a* OEaux[^145] a été fixé ou pour lesquels un espace réservé au cours d’eau n’a expressément pas été fixé, conformément à l’art. 41*a*, al. 5, OEaux, se mesure à partir de la ligne du rivage et pour les autres cours d’eau et les plans d’eau à partir de la limite supérieure de la berge conformément à la brochure «Bordures tampon, Comment les mesurer, comment les exploiter?», KIP/PIOCH 2009[^146];
 - e. dans la zone S1 de protection des eaux souterraines.
 
 <sup>2</sup> Il est interdit d’épandre des engrais de ferme liquides ou des engrais de recyclage liquides dans les zones S2 et S<sub>h</sub> de protection des eaux souterraines.
@@ -3675,149 +3718,290 @@ Annexe 2.9
 
 # Matières plastiques, leur monomères et additifs
 
-## 1 Définitions
+## 1 Microplastiques
 
-<sup>1</sup> Sont considérées comme des matières plastiques contenant du cadmium, les matières plastiques contenant du cadmium ou des composés du cadmium sous forme d’objets constitués entièrement ou en partie de ces matières plastiques, ou contenant ceux-ci sous forme de préparations.
+### 1.1 Définitions
 
-<sup>2</sup> Sont considérées comme du PVC valorisé les préparations contenant des déchets de PVC.
+<sup>1</sup> Sont considérés comme des microparticules de polymère synthétiques (microplastiques) les polymères solides qui remplissent les conditions suivantes:
 
-<sup>3</sup> Les pneumatiques au sens de la présente annexe sont des pneumatiques destinés à l’équipement de véhicules des catégories suivantes:
-
-- a. catégories M, N ou O selon l’annexe II, partie A, de la directive 2007/46/CE[^143];
-- b. catégories T, R ou S selon l’annexe II, chap. A, de la directive 2003/37/CE[^144];
-- c. catégories L1e à L7e selon l’art. 1, al. 2 et 3, de la directive 2002/24/CE[^145].
-
-<sup>4</sup> Sont considérées comme des matières plastiques oxodégradablesles matières plastiques renfermant des additifs qui, sous l’effet de l’oxydation, conduisent à une microfragmentation ou à une décomposition chimique.
-
-## 2 Interdictions
-
-<sup>1</sup> Sont interdits:
-
-- a. la fabrication et la mise sur le marché, par le fabricant, de matières plastiques contenant du cadmium lorsque leur teneur en cadmium est égale ou supérieure à 0,01 % masse;
-- b. la fabrication et la mise sur le marché de mousses synthétiques fabriquées avec des substances appauvrissant la couche d’ozone (annexe 1.4), ainsi que d’objets contenant de telles mousses;
-- c. la remise et l’emploi de mousses synthétiques fabriquées avec des substances stables dans l’air (annexe 1.5), ainsi que d’objets contenant ces mousses;
-- d.
-  la mise sur le marché et l’emploi d’huiles de dilution pour la fabrication de pneumatiques ou de pièces de pneumatiques, si ces huiles contiennent:
-  - 1. plus de 1 mg de benzo[a]pyrène par kilogramme,
-  - 2.
-    plus de 10 mg des hydrocarbures aromatiques polycycliques suivants, au total, par kilogramme:
-    - – benzo[a]pyrène (n<sup>o</sup> CAS 50-32-8)
-    - – benzo[e]pyrène (n<sup>o</sup> CAS 192-97-2)
-    - – benzo[a]anthracène (n<sup>o</sup> CAS 56-55-3)
-    - – chrysène (n<sup>o</sup> CAS 218-01-9)
-    - – benzo[b]fluoranthène (n<sup>o</sup> CAS 205-99-2)
-    - – benzo[j]fluoranthène (n<sup>o</sup> CAS 205-82-3)
-    - – benzo[k]fluoranthène (n<sup>o</sup> CAS 207-08-9)
-    - – dibenzo[a,h]anthracène (n<sup>o</sup> CAS 53-70-3);
-- e. la mise sur le marché de pneumatiques et de chapes de rechapage contenant des huiles de dilution qui dépassent les valeurs limites mentionnées à la let. d;
-- e<sup>bis</sup>.
-  la mise sur le marché d’objets constitués entièrement ou en partie de matières plastiques contenant plus de 1 mg d’un hydrocarbure aromatique polycyclique au sens de la let. d, ch. 2, par kilogramme de matière plastique:
-  - 1. si ces objets sont destinés à un large public, et
-  - 2.
-    si une pièce contenant des hydrocarbures aromatiques polycycliques entre en contact direct et prolongé ou en contact direct, bref et répété avec la peau humaine ou la cavité buccale, dans des conditions normales ou raisonnablement prévisibles d’utilisation. Sont concernés en particulier:
-    - – les équipements de sport tels que les bicyclettes, les clubs de golf et les raquettes,
-    - – les ustensiles ménagers, les chariots et les déambulateurs,
-    - – les outils à usage domestique,
-    - – les vêtements, les chaussures, les gants et les vêtements de sport ainsi que,
-    - – les bracelets de montres, les bracelets, les masques et les serre-tête;
-- e<sup>ter</sup>. la mise sur le marché et l’emploi de granulés ou de copeauxde matières plastiques qui contiennent au total plus de 20 mg par kilogramme d’hydrocarbures aromatiques polycycliques visés à la let. d, ch. 2, s’ils sont destinés à être employés comme matériau de remplissagesur des terrains en gazon artificiel ou en vracsur des terrains de sports et de loisirs;
-- f. la mise sur le marché et l’emploi d’acrylamide (n<sup>o</sup> CAS 79-06-1) ainsi que de substances et de préparations dont la teneur en acrylamide est égale ou supérieure à 0,1 % masse pour les applications d’étanchéisation, telles que l’injection, l’injection en profondeur, le rejointage ou le scellement;
-- g. la mise sur le marché et l’emploi de matières plastiques oxodégradables.
-
-<sup>1bis</sup>Les méthodes d’essai et d’analyse visant à contrôler le respect des valeurs limites au sens de l’al. 1, let. d et e, se conforment à l’annexe XVII, entrée 50, du règlement (CE) n<sup>o</sup> 1907/2006[^146].
-
-<sup>2</sup> L’annexe 2.12 s’applique aux générateurs d’aérosols destinés à la fabrication de mousses synthétiques.
-
-<sup>3</sup> L’annexe 2.16, ch. 4, s’applique aux emballages en matières plastiques contenant du cadmium.
-
-<sup>4</sup> L’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^147] s’applique aux hydrocarbures aromatiques polycycliques visés à l’al. 1, let. d, ch. 2, contenus dans les jouets et les objets destinés aux nourrissons ou aux enfants en bas âge.
-
-## 3 Exceptions
-
-<sup>1</sup> Les interdictions au sens du ch. 2, al. 1, let. a, ne s’appliquent pas:
-
-- a. au PVC valorisé, dans la mesure où le dépassement de la teneur en cadmium est dû aux déchets de PVC utilisés et où il n’y a aucun ajout de cadmium ou de composés du cadmium, en tant que constituant, au cours du processus de fabrication;
+- a. ils sont contenus dans des particules et constituent au moins 1 % masse de ces particules ou forment un revêtement de surface continu sur des particules, et
 - b.
-  aux matières plastiques contenant du PVC valorisé au sens de la let. a, lorsque leur teneur en cadmium ne dépasse pas 0,1 % masse dans les usages suivants du PVC rigide:
-  - 1. profils et plaques en PVC rigide destinés au secteur du bâtiment,
-  - 2. portes, fenêtres, volets, murs, jalousies, clôtures et gouttières,
-  - 3. revêtements extérieurs et terrasses,
-  - 4. gaines de câbles,
-  - 5. canalisations d’eau non potable, si le PVC valorisé est employé dans la couche intermédiaire d’un tuyau multicouches et est entièrement recouvert d’une couche de PVC neuf.
+  au moins 1 % masse des particules visées à la let. a remplissent l’une des conditions suivantes:
+  - 1. toutes les dimensions des particules sont inférieures ou égales à 5 mm,
+  - 2. la longueur des particules est inférieure ou égale à 15 mm, et le rapport de leur longueur par leur diamètre est supérieur à 3.
 
-<sup>2</sup> Les interdictions au sens du ch. 2, al. 1, let. c, ne s’appliquent pas, si:
+<sup>2</sup> Est considérée comme une substance solide toute matière qui n’est ni un gaz au sens de l’al. 3, ni un liquide au sens de l’al. 4.
 
-- a. l’état de la technique ne permet pas d’assurer l’isolation thermique nécessaire avec d’autres matériaux;
-- b. la quantité et le potentiel d’effet de serre des substances stables dans l’air auxquelles il est fait recours ne dépassent pas ce qui est nécessaire selon l’état de la technique pour atteindre le but visé, et que
-- c. les émissions de substances stables dans l’air sont maintenues aussi faibles que possible durant tout le cycle de vie de l’emploi prévu, en particulier lors de l’élimination des déchets de mousses synthétiques et de substances stables dans l’air qu’elles contiennent.
+<sup>3</sup> Est considérée comme un gaz toute substance ou préparation dont la pression de vapeur, à 50 °C, est supérieure à 300 kPa (valeur absolue), ou qui est entièrement gazeuse à 20 °C, à une pression standard de 101,3 kPa.
 
-<sup>3</sup> Après avoir consulté les milieux concernés et les cantons, l’OFEV édicte des recommandations destinées aux autorités d’exécution concernant l’état de la technique et l’élimination des déchets au sens de l’al. 2.
+<sup>4</sup> Est considérée comme un liquide toute substance ou préparation qui remplit l’une des conditions suivantes:
 
-<sup>3bis</sup> Les interdictions au sens du ch. 2, al. 1, let. b, ne s’appliquent pas si:
+- a. la substance ou la préparation a une pression de vapeur n’excédant pas 300 kPa à 50 °C, n’est pas entièrement gazeuse à 20 °C et à une pression standard de 101,3 kPa, et a un point de fusion ou un point de fusion initial de 20 °C ou moins à une pression standard de 101,3 kPa;
+- b. la substance ou la préparation remplit les critères de la norme D 4359-90[^147];
+- c. la substance ou la préparation satisfait à l’épreuve de fluidité (épreuve du pénétromètre) décrite à l’annexe A, partie 2, chapitre 2.3.4, de l’Accord européen du 30 septembre 1957 relatif au transport international des marchandises dangereuses par route (ADR)[^148].
 
-- a. selon l’état de la technique, les substances appauvrissant la couche d’ozone ou les préparations et objets fabriqués avec ces substances ne peuvent être remplacés par aucun substitut;
-- b. la quantité de substances appauvrissant la couche d’ozone auxquelles il est fait recours présente un potentiel d’appauvrissement de la couche d’ozone ne dépassant pas 0,0005;
-- c. la quantité de substances appauvrissant la couche d’ozone auxquelles il est fait recours n’est pas supérieure à ce qui est nécessaire pour atteindre l’objectif visé selon l’état de la technique, et que
-- d. les émissions de substances appauvrissant la couche d’ozone sont maintenues aussi faibles que possible durant tout le cycle de vie de l’emploi prévu, en particulier lors de l’élimination des déchets de mousses synthétiques et des substances appauvrissant la couche d’ozone qu’elles contiennent.
+<sup>5</sup> Ne sont pas considérés comme des microplastiques:
 
-<sup>4</sup> Sur demande motivée, l’OFEV peut octroyer une dérogation temporaire aux interdictions visées au ch. 2, al. 1, let. c, si:
+- a. les polymères qui sont le résultat d’un processus de polymérisation qui s’est produit dans la nature, indépendamment du processus d’extraction, et qui ne sont pas des substances chimiquement modifiées;
+- b. les polymères qui ne contiennent pas d’atomes de carbone dans leur structure chimique;
+- c. les polymères qui sont dégradables;
+- d. les polymères qui ont une solubilité supérieure à 2 g/l.
 
-- a. selon l’état de la technique, il n’existe pas de substitut, ni des substances stables dans l’air, ni des préparations et des objets fabriqués avec ces substances;
-- b. la quantité et le potentiel d’effet de serre des substances stables dans l’air auxquelles il est fait recours ne dépassent pas ce qui est nécessaire selon l’état de la technique pour atteindre le but visé, et que
-- c. les émissions de substances stables dans l’air sont maintenues aussi faibles que possible durant tout le cycle de vie de l’emploi prévu, en particulier lors de l’élimination des déchets de mousses synthétiques et des substances stables dans l’air qu’elles contiennent.
+<sup>6</sup> Les méthodes d’essai autorisées et les critères à remplir pour prouver la dégradabilité visée à l’al. 5, let. c, sont régis par les actes suivants:
 
-<sup>5</sup> L’interdiction au sens du ch. 2, al. 1, let. e, ne s’applique pas à la mise sur le marché de pneumatiques rechapés dont la chape contient des huiles de dilution respectant les valeurs limites mentionnées au ch. 2, al. 1, let. d.
+- a. polymères qui sont utilisés comme agents d’enrobage ou qui augmentent la capacité de rétention d’eau ou la mouillabilité dans les engrais visés à l’annexe 2.6, ch. 1: annexe II, partie II, CMC 9, point 2, du règlement (UE) 2019/1009[^149];
+- b. tous les autres polymères: annexe XVII, appendice 15, du règlement (CE) n<sup>o</sup> 1907/2006[^150].
 
-## 4 Étiquetage spécial
+<sup>7</sup> Les méthodes d’essai autorisées pour prouver la solubilité dans l’eau visée à l’al. 5, let. d, sont régies par l’appendice 16 de l’annexe XVII du règlement (CE) n<sup>o</sup> 1907/2006.
 
-<sup>1</sup> Les fabricants de mousses synthétiques doivent renseigner l’acquéreur, par une inscription ou sous une forme écrite équivalente, sur les produits employés pour le gonflement de la mousse.
+<sup>8</sup> L’OFEV adapte l’al. 6, let. a, conformément aux modifications de l’annexe II, partie II, CMC 9, point 2, du règlement (UE) 2019/1009, l’al. 6, let. b, conformément aux modifications de l’annexe XVII, appendice 15, du règlement (CE) n<sup>o</sup> 1907/2006 et l’al. 7, conformément aux modifications de l’annexe XVII, appendice 16, du règlement (CE) n<sup>o</sup> 1907/2006.
 
-<sup>2</sup> Les préparations et les objets contenant du PVC valorisé doivent porter la mention «Contient du PVC valorisé» ou le pictogramme suivant:
+<sup>9</sup> Est considérée comme un produit de maquillage toute substance ou préparation qui est destinée à être utilisée de manière externe sur l’épiderme, les sourcils ou les cils pour en modifier l’aspect.
 
-[Bild]
+### 1.2 Interdiction
 
-<sup>3</sup> Les préparations dont la teneur en diisocyanate de méthylènediphényle est égale ou supérieure à 0,1 % masse et qui sont destinées au grand public doivent porter la mention suivante: «Les personnes déjà sensibilisées aux diisocyanates peuvent développer des réactions allergiques en utilisant ce produit. – Il est conseillé aux personnes souffrant d’asthme, d’eczéma ou de réactions cutanées d’éviter le contact, y compris cutané, avec ce produit. – Ce produit ne peut pas être utilisé dans les lieux insuffisamment ventilés, sauf avec un masque de protection équipé d’un filtre antigaz adapté (de type A1 répondant à la norme EN 14387)».
+Il est interdit de mettre sur le marché des microplastiques et des préparations dont la teneur en microplastiques est égale ou supérieure à 0,01 % masse, pour autant que les microplastiques servent à conférer une caractéristique recherchée.
 
-<sup>4</sup> …
+### 1.3 Exceptions
 
-<sup>5</sup> Les granulés ou copeaux de matières plastiques mis sur le marché à des fins d’emploi comme matériau de remplissage sur des terrains en gazon artificiel ou en vrac sur des terrains de sports et de loisirs sont assortis d’un numéro permettant d’identifier le lot. Le numéro de lot est indiqué sur l’emballage ou communiqué sous une autre forme appropriée.
+<sup>1</sup> L’interdiction au sens du ch. 1.2 ne s’applique pas:
 
-## 4<sup>bis</sup> Emballage spécial
+- a. aux produits utilisés à des fins d’analyse et de recherche;
+- b. aux denrées alimentaires au sens de l’art. 4 de la loi du 20 juin 2014 sur les denrées alimentaires[^151];
+- c. aux aliments pour animaux au sens de l’art. 3, al. 1, de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux[^152];
+- d. aux médicaments au sens de l’art. 4, al. 1, let. a, LPTh[^153];
+- e. aux engrais utilisés comme supports de culture relevant de la catégorie PFC 4 et contenant des microplastiques visés à l’annexe II, partie II, CMC 9, point 1, let. c, du règlement (UE) 2019/1009.
 
-L’emballage des préparations dont la teneur en diisocyanate de méthylènediphényle est égale ou supérieure à 0,1 % masse et qui sont destinées au grand public doit contenir des gants de protection satisfaisant aux exigences de l’art. 13, al. 2, en relation avec l’art. 12, al. 2, de l’ordonnance du 19 mai 2010 sur la sécurité des produits[^148]. Ceci ne s’applique pas aux adhésifs thermofusibles.
+<sup>2</sup> L’interdiction au sens du ch. 1.2 ne s’applique pas à la mise sur le marché de microplastiques et de préparations contenant des microplastiques si:
 
-## 5 Obligation de communiquer
+- a. les microplastiques ou les préparations sont destinés à être utilisés dans des installations industrielles;
+- b. les microplastiques sont confinés par des moyens techniques permettant d’éviter les rejets dans l’environnement lorsqu’ils sont employés conformément à l’usage prévu;
+- c. les propriétés physiques des microplastiques sont modifiées de manière permanente, au cours de l’emploi conformément à l’usage prévu, de telle sorte que le polymère ne relève plus du ch. 1.1, al. 1;
+- d. les microplastiques sont incorporés dans une matrice solide, dans laquelle ils demeurent de manière permanente au cours de la phase d’utilisation.
 
-Les fabricants de mousses synthétiques fabriquées avec des substances stables dans l’air doivent communiquer sur demande à l’OFEV:
+### 1.4[^154] …
+
+### 1.5 Obligations d’informer l’autorité d’exécution
+
+Toute personne qui estime, à des fins de mise sur le marché de microplastiques ou de préparations contenant des microplastiques, que ceux-ci ne sont pas considérés comme des microplastiques en vertu du ch. 1.1, al. 2, doit fournir à l’autorité cantonale à sa demande:
+
+- a. pour les polymères visés au ch. 1.1, al. 2, let. a ou b: des documents fournissant des informations sur l’identité spécifique;
+- b. pour les polymères visés au ch. 1.1, al. 2, let. c: des documents prouvant la dégradabilité conformément aux dispositions du ch. 1.1, al. 3;
+- c. pour les polymères visés au ch. 1.1, al. 2, let. d: des documents prouvant la solubilité dans l’eau conformément aux dispositions du ch. 1.1, al. 4.
+
+### 1.6 Détermination du titre massique en microplastiques
+
+Si la teneur en microplastiques d’une préparation ne peut pas être déterminée au moyen des méthodes d’analyse et documents d’accompagnement disponibles, le contrôle du respect de la teneur indiquée au ch. 1.2 ne doit tenir compte que des particules qui ont au moins la taille suivante:
+
+- a. 0,1 μm sur l’une de leurs dimensions, parmi les particules dont toutes les dimensions sont inférieures ou égales à 5 mm;
+- b. 0,3 μm de longueur, parmi les particules dont la longueur est inférieure ou égale à 15 mm et dont le rapport de la longueur par le diamètre est supérieur à 3.
+
+## 2 Matières plastiques oxodégradables
+
+### 2.1 Définition
+
+Sont considérées comme des matières plastiques oxodégradables les matières plastiques renfermant des additifs qui, sous l’effet de l’oxydation, conduisent à une décomposition chimique ou à une microfragmentation.
+
+### 2.2 Interdictions
+
+Il est interdit de mettre sur le marché et d’employer des matières plastiques oxodégradables.
+
+## 3 Mousses synthétiques
+
+### 3.1 Générateurs d’aérosols
+
+L’annexe 2.12 s’applique aux générateurs d’aérosols destinés à la fabrication de mousses synthétiques.
+
+### 3.2 Interdictions
+
+<sup>1</sup> Il est interdit de fabriquer, de mettre sur le marché et d’employer des mousses synthétiques et des objets contenant de telles mousses s’ils ont été fabriqués avec des substances appauvrissant la couche d’ozone au sens de l’annexe 1.4, ch. 1, al. 1.
+
+<sup>2</sup> Il est interdit de fabriquer, de mettre sur le marché et d’employer des mousses synthétiques et des objets contenant de telles mousses s’ils ont été fabriqués avec des substances stables dans l’air au sens de l’annexe 1.5, ch. 1. al. 1.
+
+### 3.3 Exceptions
+
+<sup>1</sup> Les interdictions au sens du ch. 3.2, al. 1, ne s’appliquent pas:
+
+- a. si, selon l’état de la technique, on ne connaît pas encore de substitut des substances appauvrissant la couche d’ozone ou des préparations et objets fabriqués avec ces substances;
+- b. si les substances appauvrissant la couche d’ozone auxquelles il est fait recours présentent un potentiel d’appauvrissement de la couche d’ozone ne dépassant pas 0,0005;
+- c. si la quantité de substances appauvrissant la couche d’ozone auxquelles il est fait recours n’est pas supérieure à ce qui est nécessaire pour atteindre le but visé selon l’état de la technique, et
+- d. si les émissions de substances appauvrissant la couche d’ozone sont maintenues aussi faibles que possible durant tout le cycle de vie de l’emploi prévu, en particulier lors de l’élimination des déchets de mousses synthétiques et de substances appauvrissant la couche d’ozone qu’elles contiennent.
+
+<sup>2</sup> Les interdictions au sens du ch. 3.2, al. 2, ne s’appliquent pas:
+
+- a. si l’état de la technique ne permet pas d’assurer l’isolation thermique nécessaire avec d’autres matériaux;
+- b. si la quantité et le potentiel d’effet de serre des substances stables dans l’air auxquelles il est fait recours ne dépassent pas ce qui est nécessaire pour atteindre le but visé selon l’état de la technique, et
+- c. si les émissions de substances stables dans l’air sont maintenues aussi faibles que possible durant tout le cycle de vie de l’emploi prévu, en particulier lors de l’élimination des déchets de mousses synthétiques et des substances stables dans l’air qu’elles contiennent.
+
+<sup>3</sup> Sur demande motivée, l’OFEV peut octroyer une dérogation temporaire aux interdictions au sens du ch. 3.2, al. 2:
+
+- a. si, selon l’état de la technique, on ne connaît pas encore de substitut des substances stables dans l’air ou des préparations et objets fabriqués avec ces substances;
+- b. si la quantité et le potentiel d’effet de serre des substances stables dans l’air auxquelles il est fait recours ne dépassent pas ce qui est nécessaire pour atteindre le but visé selon l’état de la technique, et
+- c. si les émissions de substances stables dans l’air sont maintenues aussi faibles que possible durant tout le cycle de vie de l’emploi prévu, en particulier lors de l’élimination des déchets de mousses synthétiques et des substances stables dans l’air qu’elles contiennent.
+
+<sup>4</sup> …[^155]
+
+<sup>5</sup> Après avoir consulté le secteur d’activité concerné et les autorités cantonales compétentes pour l’exécution de la présente ordonnance, l’OFEV édicte des recommandations concernant l’état de la technique visé aux al. 1 à 4.
+
+### 3.4 Étiquetage spécial
+
+<sup>1</sup> Les fabricants de mousses synthétiques doivent renseigner l’acquéreur, par une inscription ou sous une forme écrite équivalente, en indiquant les noms chimiques ou les noms industriels reconnus sur les produits employés pour le gonflement de la mousse.
+
+<sup>2</sup> Les mousses fabriquées avec des substances figurant à l’annexe I ou à l’annexe II du règlement (UE) 2024/573[^156] doivent porter une mention claire indiquant qu’elles contiennent des gaz à effet de serre fluorés. Dans le cas des panneaux en mousse et des plaques stratifiées, cette information doit être indiquée de façon claire et indélébile sur les panneaux ou plaques.
+
+### 3.5 Obligation de communiquer
+
+Les fabricants de mousses synthétiques fabriquées avec des substances stables dans l’air doivent communiquer à l’OFEV, à sa demande:
 
 - a. le type et la quantité de mousses synthétiques qui ont été remises en Suisse au cours des trois années précédentes; les données doivent être ventilées selon l’origine des produits, en faisant la distinction entre importation et fabrication en Suisse;
 - b. le type et la quantité de substances stables dans l’air contenues dans les mousses synthétiques remises.
 
-## 5<sup>bis</sup> Recommandations
+## 4 Monomères
 
-Après avoir consulté le secteur d’activité concerné, l’OFEV édicte des recommandations en ce qui concerne l’état de la technique visé au ch. 3, al. 3<sup>bis</sup>.
+### 4.1 Interdictions
 
-## 6 Dispositions transitoires
+Il est interdit de mettre sur le marché et d’employer de l’acrylamide (n<sup>o</sup> CAS 79-06‑1) ainsi que des substances et des préparations dont la teneur en acrylamide est égale ou supérieure à 0,1 % masse pour les applications d’étanchéisation.
 
-<sup>1</sup> L’interdiction d’importer au sens du ch. 2, al. 1, let. b, ne s’applique pas à l’importation:
+### 4.2 Étiquetage spécial
 
-- a. de réfrigérateurs, de chauffe-eau et de réservoirs pour l’eau chaude qui contiennent des mousses synthétiques renfermant des chlorofluorocarbures partiellement halogénés (annexe 1.4), si ces appareils ont été fabriqués avant le 1<sup>er</sup> janvier 2000;
-- b. de véhicules à moteur qui contiennent des mousses synthétiques fabriquées avec des chlorofluorocarbures entièrement halogénés (annexe 1.4), ainsi que de pièces détachées et d’accessoires destinés à ces véhicules et contenant des mousses de ce type, s’ils ont été fabriqués avant le 1<sup>er</sup> octobre 1994;
-- c. de mousses synthétiques intégrales qui ont été fabriquées avec des chlorofluorocarbures partiellement halogénés et qui servent à la sécurité, si elles ont été fabriquées avant le 1<sup>er</sup> janvier 2000.
+Les préparations dont la teneur en diisocyanate de méthylènediphényle est égale ou supérieure à 0,1 % masse et qui sont destinées au grand public doivent porter la mention suivante: «Les personnes déjà sensibilisées aux diisocyanates peuvent développer des réactions allergiques en utilisant ce produit. – Il est conseillé aux personnes souffrant d’asthme, d’eczéma ou de réactions cutanées d’éviter le contact, y compris cutané, avec ce produit. – Ce produit ne peut pas être utilisé dans les lieux insuffisamment ventilés, sauf avec un masque de protection équipé d’un filtre antigaz adapté (de type A1 répondant à la norme EN 14387).».
 
-<sup>2</sup> L’interdiction d’employer au sens du ch. 2, al. 1, let. c, ne s’applique pas à l’emploi de mousses synthétiques fabriquées avec des substances stables dans l’air ni à l’emploi d’objets contenant des mousses de ce type, si ces mousses et ces objets ont été remis avant le 1<sup>er</sup> janvier 2004.
+### 4.3 Emballage spécial
 
-<sup>3</sup> Les interdictions au sens du ch. 2, al. 1, let. d, s’appliquent à la mise sur le marché et à l’emploi d’huiles de dilution pour la fabrication de pneumatiques et de pièces de pneumatiques à partir du 1<sup>er</sup> janvier 2010.
+L’emballage des préparations dont la teneur en diisocyanate de méthylènediphényle est égale ou supérieure à 0,1 % masse et qui sont destinées au grand public doit contenir des gants de protection pour protéger les utilisateurs contre les risques de catégorie III énumérés à l’annexe I du règlement (UE) 2016/425[^157]. Cette règle ne s’applique pas aux adhésifs thermofusibles.
 
-<sup>4</sup> L’interdiction au sens du ch. 2, al. 1, let. e, ne s’applique pas à la mise sur le marché de pneumatiques et de chapes de rechapage qui ont été fabriqués avant le 1<sup>er</sup> janvier 2010.
+## 5 Additifs contenant des métaux lourds
 
-<sup>5</sup> L’interdiction au sens du ch. 2, al. 1, let. e<sup>bis</sup>, ne s’applique pas aux objets qui ont été mis sur le marché pour la première fois avant le 1<sup>er</sup> septembre 2016.
+### 5.1 Définition
 
-<sup>6</sup> Les interdictions au sens du ch. 2, al. 1, let. e<sup>ter</sup>, ne s’appliquent pas à la mise sur le marché et à l’emploi de granulés ou de copeaux de matières plastiques qui sont destinés à être employés jusqu’au 1<sup>er</sup> avril 2023 sur des terrains en gazon artificiel et des terrains de sports et de loisirs.
+Les polymères et les copolymères du chlorure de vinyle sont considérés comme du PVC.
 
-<sup>7</sup> Les interdictions au sens du ch. 2, al. 1, let. g, ne s’appliquent pas à la mise sur le marché et à l’emploi de matières plastiques oxodégradables qui ont été mises sur le marché pour la première fois avant le 1<sup>er</sup> octobre 2022.
+#### 5.2.1 Emballages en matières plastiques contenant des métaux lourds
 
-<sup>8</sup> Les mousses synthétiques et les objets contenant de telles mousses auxquels le ch. 3, al. 3<sup>bis</sup>, ne s’applique plus en raison de l’apparition d’un substitut à la suite d’une modification de l’état de la technique peuvent encore être fabriqués et importés à titre professionnel ou commercial pendant six mois et remis à des tiers durant six autres mois.
+L’annexe 2.16, ch. 4, s’applique aux emballages en matières plastiques contenant des métaux lourds.
+
+#### 5.2.2. Interdictions
+
+<sup>1</sup> Il est interdit de fabriquer et de mettre sur le marché des préparations contenant des matières plastiques dont la teneur en cadmium est égale ou supérieure à 0,01 % masse et des objets contenant des matières plastiques dont la teneur en cadmium est égale ou supérieure à 0,01 % masse dans les matières plastiques.
+
+<sup>2</sup> Il est interdit de fabriquer et de mettre sur le marché des préparations contenant du PVC dont la teneur en plomb est égale ou supérieure à 0,1 % masse et des objets contenant du PVC dont la teneur en plomb est égale ou supérieure à 0,1 % masse dans le PVC.
+
+### 5.3 Exceptions
+
+Les interdictions au sens du ch. 5.2.2 ne s’appliquent pas:
+
+- a.
+  au PVC récupéré si:
+  - 1. le cadmium et le plomb sont exclusivement dus à la valorisation des déchets de PVC et ne sont pas ajoutés, en tant que constituant, au cours du processus de fabrication,
+  - 2. le PVC récupéré est destiné à la fabrication d’objets en PVC pouvant être mis sur le marché;
+- b.
+  aux objets contenant du PVC récupéré dont la teneur en cadmium ne dépasse pas 0,1 % masse dans le matériau homogène dans les usages suivants du PVC rigide:
+  - 1. profilés et plaques en PVC rigide destinés au secteur du bâtiment,
+  - 2. portes, fenêtres, volets, murs, jalousies, clôtures et gouttières,
+  - 3. revêtements extérieurs et terrasses,
+  - 4. gaines de câbles,
+  - 5. canalisations d’eau non potable, si le PVC récupéré est employé dans la couche intermédiaire d’un tuyau multicouches et est entièrement recouvert d’une couche de PVC neuf.
+
+### 5.4 Obligation d’informer les autorités d’exécution
+
+Toute personne qui met sur le marché un objet visé au ch. 5.3, let. b, doit fournir à l’autorité cantonale, à sa demande, les documents prouvant la quantité et l’origine du PVC récupéré et le respect des conditions applicables à la mise sur le marché de l’objet, notamment un certificat se fondant sur les spécifications techniques de la norme SN EN 15343:2008[^158].
+
+## 6 Hydrocarbures aromatiques polycycliques comme sous-produits dans des matières plastiques
+
+### 6.1 Définition
+
+<sup>1</sup> Les pneumatiques au sens du ch. 6 sont des pneumatiques destinés à l’équipement de véhicules des catégories suivantes:
+
+- a. catégories M, N ou O au sens de l’art. 4, par. 1, du règlement (UE) 2018/858[^159];
+- b. catégories T, R ou S au sens de l’art. 4 du règlement (UE) n<sup>o</sup> 167/2013[^160];
+- c. catégories L1e à L7e au sens de l’art. 4 du règlement (UE) n<sup>o</sup> 168/2013[^161].
+
+#### 6.2.1 Jouets et objets destinés aux nourrissons ou aux enfants en bas âge
+
+L’ODAlOUs[^162] s’applique aux hydrocarbures aromatiques polycycliques visés au ch. 6.2.2, al. 1, let. b, contenus dans les jouets et les objets destinés aux nourrissons ou aux enfants en bas âge.
+
+#### 6.2.2 Interdictions
+
+<sup>1</sup> Il est interdit de mettre sur le marché et d’employer des huiles de dilution pour la fabrication de pneumatiques ou de pièces de pneumatiques, si ces huiles contiennent:
+
+- a. plus de 1 mg de benzo[a]pyrène par kilogramme;
+- b.
+  plus de 10 mg des hydrocarbures aromatiques polycycliques suivants, au total, par kilogramme:
+  - – benzo[a]pyrène (n<sup>o</sup> CAS 50-32-8),
+  - – benzo[e]pyrène (n<sup>o</sup> CAS 192-97-2),
+  - – benzo[a]anthracène (n<sup>o</sup> CAS 56-55-3),
+  - – chrysène (n<sup>o</sup> CAS 218-01-9),
+  - – benzo[b]fluoranthène (n<sup>o</sup> CAS 205-99-2),
+  - – benzo[j]fluoranthène (n<sup>o</sup> CAS 205-82-3),
+  - – benzo[k]fluoranthène (n<sup>o</sup> CAS 207-08-9),
+  - – dibenzo[a,h]anthracène (n<sup>o</sup> CAS 53-70-3).
+
+<sup>2</sup> Il est interdit de mettre sur le marché des pneumatiques et des chapes de rechapage contenant des huiles de dilution qui dépassent les valeurs limites mentionnées à l’al. 1.
+
+<sup>3</sup> Les méthodes d’essai et d’analyse visant à contrôler le respect des valeurs limites mentionnées aux al. 1 et 2 sont régies par l’annexe XVII, entrée 50, du règlement (CE) n<sup>o</sup> 1907/2006.
+
+<sup>4</sup> Il est interdit de mettre sur le marché des objets constitués entièrement ou en partie de matières plastiques contenant plus de 1 mg d’un hydrocarbure aromatique polycyclique visé à l’al. 1, let. b, par kilogramme de matière plastique:
+
+- a. si ces objets sont destinés au grand public, et
+- b.
+  si une pièce contenant des hydrocarbures aromatiques polycycliques entre en contact direct et prolongé ou en contact direct, bref et répété avec la peau humaine ou la cavité buccale, dans des conditions normales ou raisonnablement prévisibles d’utilisation; cette règle concerne notamment:
+  - – les équipements de sport tels que les bicyclettes, les clubs de golf et les raquettes,
+  - – les ustensiles ménagers, les chariots et les déambulateurs,
+  - – les outils à usage domestique,
+  - – les vêtements, les chaussures, les gants et les vêtements de sport,
+  - – les bracelets de montres, les bracelets, les masques, les serre-tête.
+
+<sup>5</sup> Il est interdit de mettre sur le marché et d’employer des granulés ou des copeaux de matières plastiques qui contiennent au total plus de 20 mg par kilogramme d’hydrocarbure aromatique polycyclique visé à l’al. 1, let. b, s’ils sont destinés à être employés comme matériau de remplissage sur des terrains en gazon artificiel ou en vrac sur des terrains de sports ou de loisirs.
+
+### 6.3 Étiquetage spécial
+
+Les granulés ou copeaux de matières plastiques mis sur le marché à des fins d’emploi comme matériau de remplissage sur des terrains en gazon artificiel ou en vrac sur des terrains de sports ou de loisirs doivent être munis d’un numéro permettant d’identifier le lot. Le numéro de lot doit être indiqué sur l’emballage ou communiqué sous une autre forme appropriée.
+
+## 7 Dispositions transitoires
+
+<sup>1</sup> L’interdiction de mise sur le marché au sens du ch. 1.2 ne s’applique pas:
+
+- a. aux produits suivants mis sur le marché pour la première fois avant les dates citées ci-après:
+
+| Numéro | Produits | Date |
+|---|---|---|
+| 1 | Produits cosmétiques au sens de l’art. 53 ODAlOUs[^163] pouvant être rincés, à l’exception des produits contenant des microperles à des fins de gommage, de polissage ou de nettoyage et des produits relevant du numéro 5 | 17 octobre 2027 |
+| 2 | Lessives, produits de nettoyage, cire, brillants et désodorisants, à l’exception des produits contenant des microperles ou des produits relevant du numéro 5 | 17 octobre 2028 |
+| 3 | Engrais au sens de l’annexe 2.6, ch. 1 | 17 octobre 2028 |
+| 4 | Produits utilisés à des fins agricoles ou horticoles ne relevant pas des numéros 3 ou 8 | 17 octobre 2028 |
+| 5 | Produits contenant des microplastiques à des fins d’encapsulage de substances odorantes | 17 octobre 2029 |
+| 6 | Produits cosmétiques au sens de l’art. 53 ODAlOUs en contact prolongé avec la peau ou les cheveux, à l’exception des produits relevant du numéro 10 | 17 octobre 2029 |
+| 7 | Dispositifs médicaux au sens de l’art. 4, al. 1, let. b, LPTh[^164], à l’exception des produits contenant des microperles | 17 octobre 2029 |
+| 8 | Produits phytosanitaires au sens de l’art. 2, al. 1, OPPh[^165] et semences traitées avec ces produits, ainsi que produits biocides au sens de l’art. 2, al. 1, let. a, de l’ordonnance du 18 mai 2005 sur les produits biocides (OPBio)[^166] | 17 octobre 2031 |
+| 9 | Granulés de remplissage pour les sols synthétiques de terrains de sports | 17 octobre 2031 |
+| 10 | Rouges à lèvres, vernis à ongles et produits de maquillage au sens de l’art. 53 ODAlOUs, à l’exception des produits contenant des microperles ou des produits relevant des numéros 1 ou 5 | 17 octobre 2035 |
+
+- b. à tous les autres produits mis sur le marché pour la première fois avant le 1<sup>er</sup> juin 2026.
+
+<sup>2</sup> Toute personne qui met sur le marché une préparation au sens de l’al. 1, let. a, doit fournir à l’autorité cantonale, à sa demande, les documents prouvant la fonction des microplastiques dans la préparation et le respect des conditions applicables à la mise sur le marché de la préparation.
+
+<sup>3</sup> Les interdictions au sens du ch. 2.2 ne s’appliquent pas à la mise sur le marché et à l’emploi de matières plastiques oxodégradables qui ont été mises sur le marché pour la première fois avant le 1<sup>er</sup> octobre 2022.
+
+<sup>4</sup> Si on connaît, pour les mousses synthétiques et les objets contenant de telles mousses pouvant être utilisés en vertu du ch. 3.3, al. 1, 2 ou 4, un substitut en raison d’une modification de l’état de la technique, ces mousses et ces objets peuvent encore être fabriqués et importés à titre professionnel ou commercial pendant douze mois et remis à des tiers durant six mois supplémentaires.
+
+<sup>5</sup> L’étiquetage au sens du ch. 4, al. 1, de l’ancien droit reste autorisé jusqu’au 30 novembre 2026 à la place de l’étiquetage au sens du ch. 3.4.
+
+<sup>6</sup> Les interdictions au sens du ch. 5.2.2, al. 2, ne s’appliquent pas à la fabrication et à la mise sur le marché:
+
+- a.
+  des objets suivants contenant du PVC rigide récupéré dont la teneur en plomb ne dépasse pas 1,5 % masse et qui ont été mis sur le marché pour la première fois avant le 29 mai 2033, dans la mesure où le plomb est dû à la récupération du PVC:
+  - 1. profilés et plaques destinés à un usage extérieur dans le secteur du bâtiment et dans le cadre de travaux de génie civil, à l’exception des revêtements extérieurs et des terrasses,
+  - 2. profilés et plaques destinés à être utilisés dans des revêtements extérieurs et des terrasses, dans la mesure où le PVC récupéré est utilisé dans une couche intermédiaire et est entièrement recouvert d’une couche de PVC ou d’un autre matériau dont la teneur en plomb est inférieure à 0,1 % masse,
+  - 3. profilés et plaques destinés à être utilisés dans des espaces dissimulés ou des vides dans le secteur du bâtiment ou dans le cadre de travaux de génie civil, dans la mesure où ils sont inaccessibles lors d’un usage normal, à l’exclusion des travaux de maintenance,
+  - 4. profilés et plaques destinés à un usage intérieur dans le secteur du bâtiment, dans la mesure où la totalité de la surface du profilé ou de la plaque faisant face aux zones occupées d’un bâtiment après installation est fabriquée au moyen de PVC ou d’un autre matériau dont la teneur en plomb est inférieure à 0,1 % masse,
+  - 5. tuyaux multicouches à l’exception des canalisations d’eau potable, dans la mesure où le PVC récupéré est employé dans une couche intermédiaire et est entièrement recouvert d’une couche de PVC ou d’un autre matériau dont la teneur en plomb est inférieure à 0,1 % masse et dans la mesure où le PVC récupéré après le 31 octobre 2027 ne provient pas des profilés et plaques visés aux ch. 1 à 4 dont la teneur en plomb est supérieure ou égale à 0,1 % masse,
+  - 6. raccords, à l’exception des raccords pour les canalisations d’eau potable, pour autant que le PVC récupéré après le 31 octobre 2027 ne provienne pas des profilés et plaques visés aux ch. 1 à 4 dont la teneur en plomb est supérieure ou égale à 0,1 % masse;
+- b. des séparateurs en PVC et en silice dans les batteries au plomb mis sur le marché pour la première fois avant le 29 mai 2033;
+- c. de tous les autres objets et préparations mis sur le marché pour la première fois avant le 1<sup>er</sup> décembre 2026.
+
+<sup>7</sup> La disposition transitoire visée à l’al. 6, let. a, ne s’applique que si les objets portent, à partir du 1<sup>er</sup> décembre 2026, la mention suivante: «Contient ≥ 0,1 % de plomb.». Lorsque le marquage ne peut être apposé sur l’objet en raison de sa nature, il est apposé sur l’emballage de l’objet.
+
+<sup>8</sup> Toute personne qui met sur le marché un objet visé à l’al. 6, let. a, doit fournir à l’autorité cantonale, à sa demande, les documents prouvant la quantité et l’origine du PVC récupéré et le respect des conditions applicables à la mise sur le marché de l’objet, notamment des certificats se fondant sur les spécifications techniques de la norme SN EN 15343:2008[^167].
 
 Annexe 2.10
 
@@ -3948,7 +4132,7 @@ Annexe 2.10
 <sup>4ter</sup> L’interdiction au sens du ch. 2.1, al. 4, let. c, ne s’applique pas si:
 
 - a.
-  l’état de la technique ne permet pas, sans l’utilisation d’un fluide frigorigène stable dans l’air ayant un potentiel d’effet de serre égal ou supérieur à 150, de respecter les normes suivantes[^149]:
+  l’état de la technique ne permet pas, sans l’utilisation d’un fluide frigorigène stable dans l’air ayant un potentiel d’effet de serre égal ou supérieur à 150, de respecter les normes suivantes[^168]:
   - 1. SN EN 378-1:2017+A1:2021, SN EN 378-2:2017 et SN EN 378-3:2017+A1:2021,
   - 2. SN EN IEC 60335-2-89:2022/A11:2022 et SN EN IEC 60335-2-89:2022/AC:2023,
   - 3. IEC 60335-2-40:2022 ED 7.0;
@@ -3981,7 +4165,7 @@ Annexe 2.10
 
 ### 2.3 Obligation de l’exploitant et obligation d’informer en ce qui concerne l’obtention d’une dérogation
 
-<sup>1</sup> Une installation qui ne peut être mise sur le marché que si une dérogation au sens du ch. 2.2, al. 8[^150], a été octroyée ne peut être utilisée que si son exploitant s’est assuré au préalable qu’une telle dérogation existe.
+<sup>1</sup> Une installation qui ne peut être mise sur le marché que si une dérogation au sens du ch. 2.2, al. 8[^169], a été octroyée ne peut être utilisée que si son exploitant s’est assuré au préalable qu’une telle dérogation existe.
 
 <sup>2</sup> Toute personne qui met une telle installation sur le marché doit fournir gratuitement à l’exploitant une copie de la dérogation obtenue.
 
@@ -3989,7 +4173,7 @@ Annexe 2.10
 
 <sup>1</sup> Les fabricants d’appareils et d’installations doivent signaler sans équivoque, sur l’appareil ou l’installation, les types et les quantités de fluides frigorigènes employés.
 
-<sup>2</sup> Les appareils et les installations qui contiennent ou sont destinés à contenir des fluides frigorigènes figurant à l’annexe I du règlement (UE) n<sup>o</sup> 517/2014[^151] doivent porter les indications suivantes:
+<sup>2</sup> Les appareils et les installations qui contiennent ou sont destinés à contenir des fluides frigorigènes figurant à l’annexe I du règlement (UE) n<sup>o</sup> 517/2014[^170] doivent porter les indications suivantes:
 
 - a. la mention «contient des gaz à effet de serre fluorés»;
 - b. les noms chimiques abrégés des fluides frigorigènes qui sont ou seront contenus dans les appareils et les installations, selon une norme de la nomenclature reconnue dans l’industrie pour le domaine d’application prévu;
@@ -4024,7 +4208,7 @@ Il est interdit de remplir des appareils ou des installations de fluides frigori
 
 <sup>1</sup> L’interdiction au sens du ch. 3.2.1 ne s’applique pas au remplissage dans des installations qui ont été mises sur le marché sur la base de l’exception mentionnée au ch. 2.2, al. 6.
 
-<sup>2</sup> Dans la mesure où la sécurité d’une centrale nucléaire ou d’une autre installation particulièrement complexe l’exige, une dérogation au sens de l’annexe 2.10, ch. 3.2.2, de l’ORRChim dans sa version du 1<sup>er</sup> juillet 2015[^152] peut être prolongée, si:
+<sup>2</sup> Dans la mesure où la sécurité d’une centrale nucléaire ou d’une autre installation particulièrement complexe l’exige, une dérogation au sens de l’annexe 2.10, ch. 3.2.2, de l’ORRChim dans sa version du 1<sup>er</sup> juillet 2015[^171] peut être prolongée, si:
 
 - a. des raisons techniques, économiques ou liées à l’exploitation empêchent de respecter l’interdiction dans les délais, et que
 - b. le requérant a acquis avant le 1<sup>er</sup> janvier 2015 la quantité de fluides frigorigènes contenant des chlorofluorocarbures partiellement halogénés régénérés nécessaire au remplissage.
@@ -4035,7 +4219,7 @@ Il est interdit de remplir des appareils ou des installations de fluides frigori
 
 Il est interdit de remplir des installations avec des fluides frigorigènes stables dans l’air dont le potentiel d’effet de serre est égal ou supérieur à 2500.
 
-#### 3.3.2[^153] Exceptions
+#### 3.3.2[^172] Exceptions
 
 L’interdiction visée au ch. 3.3.1 ne s’applique pas au remplissage:
 
@@ -4075,7 +4259,7 @@ L’interdiction visée au ch. 3.3.1 ne s’applique pas au remplissage:
 
 ## 4 Élimination
 
-<sup>1</sup> Les fluides frigorigènes retirés d’appareils ou d’installations qui ne peuvent plus être remplis en vertu du ch. 3.2 ou 3.3 sont considérés comme des déchets spéciaux au sens de la liste des déchets établie par le DETEC en vertu de l’art. 2 de l’ordonnance du 22 juin 2005 sur les mouvements de déchets[^154].
+<sup>1</sup> Les fluides frigorigènes retirés d’appareils ou d’installations qui ne peuvent plus être remplis en vertu du ch. 3.2 ou 3.3 sont considérés comme des déchets spéciaux au sens de la liste des déchets établie par le DETEC en vertu de l’art. 2 de l’ordonnance du 22 juin 2005 sur les mouvements de déchets[^173].
 
 <sup>2</sup> Toute personne qui prend en charge, en vue de leur élimination, des appareils ou des installations contenant des fluides frigorigènes doit retirer les fluides frigorigènes qui s’y trouvent et les éliminer séparément de manière appropriée.
 
@@ -4122,9 +4306,9 @@ Après avoir consulté la branche concernée, l’OFEV édicte des recommandatio
 
 <sup>1</sup> Les interdictions au sens du ch. 2.1, al. 2, concernant la mise sur le marché et l’importation à titre privé ne s’appliquent pas aux appareils ménagers de réfrigération et de congélation, aux déshumidificateurs et aux climatiseurs fabriqués avant le 1<sup>er</sup> janvier 2005.
 
-<sup>2</sup> Si une autorisation a été octroyée pour la mise en place d’une installation stationnaire contenant plus de 3 kg de fluides frigorigènes stables dans l’air avant le 1<sup>er</sup> décembre 2013 conformément au ch. 3.3 de la version du 18 mai 2005[^155], l’installation concernée ne peut être mise en place que jusqu’au 31 décembre 2016.
+<sup>2</sup> Si une autorisation a été octroyée pour la mise en place d’une installation stationnaire contenant plus de 3 kg de fluides frigorigènes stables dans l’air avant le 1<sup>er</sup> décembre 2013 conformément au ch. 3.3 de la version du 18 mai 2005[^174], l’installation concernée ne peut être mise en place que jusqu’au 31 décembre 2016.
 
-<sup>3</sup> L’étiquetage au sens du ch. 2.3<sup>bis</sup> dans la version du 10 décembre 2010 de l’ORRChim[^156] reste autorisé jusqu’au 31 mai 2020 pour les appareils et installations qui contiennent ou sont destinés à contenir des fluides frigorigènes stables dans l’air figurant à l’annexe A du Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations Unies sur les changements climatiques (protocole de Kyoto)[^157].
+<sup>3</sup> L’étiquetage au sens du ch. 2.3<sup>bis</sup> dans la version du 10 décembre 2010 de l’ORRChim[^175] reste autorisé jusqu’au 31 mai 2020 pour les appareils et installations qui contiennent ou sont destinés à contenir des fluides frigorigènes stables dans l’air figurant à l’annexe A du Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations Unies sur les changements climatiques (protocole de Kyoto)[^176].
 
 <sup>4</sup> Les appareils et installations auxquels le ch. 2.2, al. 2 à 4 et 6, ne s’applique pas, car il existe un substitut en raison d’une modification de l’état de la technique, peuvent encore être fabriqués, importés à des fins professionnelles ou commerciales pendant six mois et remis à des tiers durant six mois supplémentaires.
 
@@ -4194,14 +4378,14 @@ Il est interdit d’exporter:
 - c.
   pour chaque agent d’extinction appauvrissant la couche d’ozone devant être exporté:
   - 1. son nom chimique selon une nomenclature reconnue au niveau international,
-  - 2. sa position tarifaire selon les annexes de la LTaD[^158],
+  - 2. sa position tarifaire selon les annexes de la LTaD[^177],
   - 3. le nom et l’adresse du détenteur précédent,
   - 4. la quantité prévue pour l’exportation, en kilogrammes,
   - 5. la confirmation au sens de l’al. 3, let. b.
 
 <sup>3</sup> Une autorisation d’exportation est octroyée si:
 
-- a. l’exportation se fait vers des pays qui respectent les dispositions approuvées par la Suisse du Protocole de Montréal du 16 septembre 1987 relatif à des substances qui appauvrissent la couche d’ozone (protocole de Montréal)[^159] et des amendements au protocole des 29 juin 1990[^160], 25 novembre 1992[^161], 17 septembre 1997[^162] et 3 décembre 1999[^163], et que
+- a. l’exportation se fait vers des pays qui respectent les dispositions approuvées par la Suisse du Protocole de Montréal du 16 septembre 1987 relatif à des substances qui appauvrissent la couche d’ozone (protocole de Montréal)[^178] et des amendements au protocole des 29 juin 1990[^179], 25 novembre 1992[^180], 17 septembre 1997[^181] et 3 décembre 1999[^182], et que
 - b. le destinataire a confirmé à l’exportateur qu’il destine ces agents d’extinction exclusivement aux usages mentionnés au ch. 3.2, al. 1, pour lesquels, selon l’état de la technique en matière de prévention des incendies, aucun substitut n’est disponible dans le pays destinataire; cette confirmation doit indiquer l’emplacement, le type et l’usage prévu de l’installation dans laquelle l’agent d’extinction doit être employé.
 
 <sup>4</sup> L’OFEV peut exiger d’autres informations sur l’origine des agents d’extinction appauvrissant la couche d’ozone et sur l’usage qu’il est prévu d’en faire. Il prend une décision sur la base de la demande complète, dans un délai de deux mois.
@@ -4269,7 +4453,7 @@ Les détenteurs d’appareils contenant plus de 8 kg d’agents d’extinction a
 
 ## 8 Étiquetage spécial
 
-<sup>1</sup> Les fabricants doivent inclure dans l’étiquetage des appareils et installations d’extinction qui contiennent ou sont destinés à contenir des agents d’extinction figurant à l’annexe I du règlement (UE) n<sup>o</sup> 517/2014[^164] les indications suivantes:
+<sup>1</sup> Les fabricants doivent inclure dans l’étiquetage des appareils et installations d’extinction qui contiennent ou sont destinés à contenir des agents d’extinction figurant à l’annexe I du règlement (UE) n<sup>o</sup> 517/2014[^183] les indications suivantes:
 
 - a. la mention «contient des gaz à effet de serre fluorés»;
 - b. les noms chimiques abrégés des gaz à effet de serre fluorés qui sont ou seront contenus dans ces équipements, selon une norme de la nomenclature reconnue dans l’industrie pour le domaine d’application prévu;
@@ -4279,7 +4463,7 @@ Les détenteurs d’appareils contenant plus de 8 kg d’agents d’extinction a
 
 ## 9 Disposition transitoire
 
-L’étiquetage au sens du ch. 8 dans la version du 10 décembre 2010 de l’ORRChim[^165] reste autorisé jusqu’au 31 mai 2020 pour les appareils et installations d’extinction qui contiennent ou sont destinés à contenir des agents d’extinction stables dans l’air figurant à l’annexe A du Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations Unies sur les changements climatiques (protocole de Kyoto<sup>)</sup>[^166].
+L’étiquetage au sens du ch. 8 dans la version du 10 décembre 2010 de l’ORRChim[^184] reste autorisé jusqu’au 31 mai 2020 pour les appareils et installations d’extinction qui contiennent ou sont destinés à contenir des agents d’extinction stables dans l’air figurant à l’annexe A du Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations Unies sur les changements climatiques (protocole de Kyoto<sup>)</sup>[^185].
 
 Annexe 2.12
 
@@ -4312,7 +4496,7 @@ Annexe 2.12
 
 - a. du chlorure de vinyle, ou
 - b.
-  des bases ou des acides en phase liquide ou des solvants, et qui doivent, en vertu de l’annexe III de la directive 67/548/CEE[^167] ou de l’annexe III du règlement (CE) n<sup>o</sup> 1272/2008[^168] porter l’une des mentions suivantes:
+  des bases ou des acides en phase liquide ou des solvants, et qui doivent, en vertu de l’annexe III de la directive 67/548/CEE[^186] ou de l’annexe III du règlement (CE) n<sup>o</sup> 1272/2008[^187] porter l’une des mentions suivantes:
   - 1. R23, R26,
   - 2. H330, H331.
 
@@ -4339,7 +4523,7 @@ Annexe 2.12
 - a. selon l’état de la technique, il n’existe pas de substitut aux substances stables dans l’air, ni aux préparations et aux objets contenant ces substances, et que
 - b. la quantité et le potentiel d’effet de serre des substances stables dans l’air auxquelles il est fait recours ne dépassent pas ce qui est nécessaire selon l’état de la technique pour atteindre le but visé.
 
-<sup>3</sup> L’interdiction de remise au grand public au sens du ch. 2, al. 3, ne s’applique pas aux générateurs d’aérosols qui sont mentionnés à l’art. 8, par. 1*bis,* de la directive 75/324/CEE du Conseil du 20 mai 1975 concernant le rapprochement des législations des États membres relatives aux générateurs d’aérosolss[^169] et qui remplissent les exigences définies dans cet article.
+<sup>3</sup> L’interdiction de remise au grand public au sens du ch. 2, al. 3, ne s’applique pas aux générateurs d’aérosols qui sont mentionnés à l’art. 8, par. 1*bis,* de la directive 75/324/CEE du Conseil du 20 mai 1975 concernant le rapprochement des législations des États membres relatives aux générateurs d’aérosolss[^188] et qui remplissent les exigences définies dans cet article.
 
 ## 4 Étiquetage spécial
 
@@ -4372,7 +4556,7 @@ On entend par additifs pour combustibles des substances ou des préparations qui
 
 ## 3 Ajout aux combustibles
 
-L’ajout d’additifs aux combustibles est régi par l’annexe 5 de l’ordonnance du 16 décembre 1985 sur la protection de l’air[^170].
+L’ajout d’additifs aux combustibles est régi par l’annexe 5 de l’ordonnance du 16 décembre 1985 sur la protection de l’air[^189].
 
 Annexe 2.14
 
@@ -4400,7 +4584,7 @@ Annexe 2.14
 
 ## 3 Contrôle
 
-<sup>1</sup> Les organes de contrôle désignés à l’art. 26, al. 1, de l’ordonnance du 7 novembre 2001 sur les installations électriques à basse tension[^171] vérifient également, dans le cadre des tâches d’exécution qui leur assignées, si des condensateurs d’un poids total de plus de 1 kg contenant des polluants sont utilisés.
+<sup>1</sup> Les organes de contrôle désignés à l’art. 26, al. 1, de l’ordonnance du 7 novembre 2001 sur les installations électriques à basse tension[^190] vérifient également, dans le cadre des tâches d’exécution qui leur assignées, si des condensateurs d’un poids total de plus de 1 kg contenant des polluants sont utilisés.
 
 <sup>2</sup> Si les organes de contrôle suspectent ou constatent une utilisation de ce type, ils informent le propriétaire de l’installation et les autorités du canton sur le territoire duquel est sise l’installation.
 
@@ -4431,7 +4615,7 @@ Annexe 2.15
 
 <sup>5</sup> Sont considérées comme des piles industrielles les piles conçues à des fins exclusivement industrielles ou professionnelles ou utilisées pour la propulsion de tout type de véhicule électrique, ainsi que d’autres piles qui ne sont considérées ni comme des piles portables, ni comme des piles automobiles.
 
-<sup>6</sup> Sont considérés comme des appareils les équipements électriques et électroniques au sens de l’art. 3, par. 1, let. a, de la directive 2012/19/UE[^172] que l’on fait ou que l’on peut faire fonctionner entièrement ou en partie à l’aide de piles.
+<sup>6</sup> Sont considérés comme des appareils les équipements électriques et électroniques au sens de l’art. 3, par. 1, let. a, de la directive 2012/19/UE[^191] que l’on fait ou que l’on peut faire fonctionner entièrement ou en partie à l’aide de piles.
 
 ## 2 Interdictions
 
@@ -4455,11 +4639,11 @@ Annexe 2.15
 
 <sup>1</sup> Les fabricants de piles et de véhicules ou d’appareils contenant des piles doivent s’assurer qu’une mention concernant la filière d’élimination par collecte sélective figure sur la pile de manière visible, bien lisible et indélébile. Le symbole chimique Hg, Cd ou Pb doit en outre figurer, pour le métal concerné, sur les piles contenant plus de 5 mg de mercure, 20 mg de cadmium ou 40 mg de plomb par kilogramme.
 
-<sup>2</sup> La manière d’apporter les indications au sens de l’al. 1 est régie par l’art. 21 de la Directive 2006/66/CE[^173].
+<sup>2</sup> La manière d’apporter les indications au sens de l’al. 1 est régie par l’art. 21 de la Directive 2006/66/CE[^192].
 
 <sup>3</sup> Les fabricants de piles automobiles et de piles portables rechargeables, ainsi que de véhicules et d’appareils qui en contiennent, doivent s’assurer que la capacité de la pile figure de manière visible, lisible et indélébile sur celles-ci.
 
-<sup>4</sup> L’al. 3 ne s’applique pas aux piles portables rechargeables énumérées à l’annexe I du règlement (UE) n<sup>o</sup> 1103/2010[^174].
+<sup>4</sup> L’al. 3 ne s’applique pas aux piles portables rechargeables énumérées à l’annexe I du règlement (UE) n<sup>o</sup> 1103/2010[^193].
 
 <sup>5</sup> La détermination de la capacité au sens de l’al. 3 et l’aspect de l’étiquette indiquant la capacité sont régies par les art. 2 à 4 du règlement (UE) n<sup>o</sup> 1103/2010.
 
@@ -4477,7 +4661,7 @@ Annexe 2.15
 
 ### 5.1 Obligation de rapporter
 
-Les consommateurs sont tenus de remettre les piles à éliminer à un commerçant ou un fabricant obligé à les reprendre, de les confier à une collecte sélective ou de les déposer dans un centre de collecte de piles. Les piles automobiles peuvent également être remises à des entreprises d’élimination disposant d’une autorisation au sens de l’art. 10 de l’ordonnance du 22 juin 2005 sur les mouvements de déchets[^175] dans la mesure où ces entreprises acceptent de les reprendre.
+Les consommateurs sont tenus de remettre les piles à éliminer à un commerçant ou un fabricant obligé à les reprendre, de les confier à une collecte sélective ou de les déposer dans un centre de collecte de piles. Les piles automobiles peuvent également être remises à des entreprises d’élimination disposant d’une autorisation au sens de l’art. 10 de l’ordonnance du 22 juin 2005 sur les mouvements de déchets[^194] dans la mesure où ces entreprises acceptent de les reprendre.
 
 ### 5.2 Obligation de reprendre
 
@@ -4635,7 +4819,7 @@ Les interdictions au sens du ch. 1.1 ne s’appliquent ni à la mise sur le marc
 
 <sup>1</sup> Le ciment et les préparations renfermant du ciment qui contiennent du chrome(VI) soluble à raison de plus de 0,0002 % masse de la matière sèche du ciment doivent porter la mention: «Contient du chrome(VI). Peut provoquer des réactions allergiques.»
 
-<sup>2</sup> L’al. 1 ne s’applique ni au ciment, ni aux préparations contenant du ciment qui sont classés comme sensibilisants selon les critères de l’annexe I du règlement (CE) n<sup>o</sup> 1272/2008[^176] ou selon les critères de l’annexe II, partie A, de la directive 1999/45/CE[^177] et qui doivent porter la mention H317 conformément à l’annexe III du règlement (CE) n<sup>o</sup> 1272/2008 ou la mention R43 conformément à l’appendice III de la directive 67/548/CEE[^178].
+<sup>2</sup> L’al. 1 ne s’applique ni au ciment, ni aux préparations contenant du ciment qui sont classés comme sensibilisants selon les critères de l’annexe I du règlement (CE) n<sup>o</sup> 1272/2008[^195] ou selon les critères de l’annexe II, partie A, de la directive 1999/45/CE[^196] et qui doivent porter la mention H317 conformément à l’annexe III du règlement (CE) n<sup>o</sup> 1272/2008 ou la mention R43 conformément à l’appendice III de la directive 67/548/CEE[^197].
 
 <sup>3</sup> Les ciments et les préparations renfermant du ciment qui contiennent des agents réducteurs doivent porter sur l’emballage les indications suivantes:
 
@@ -4729,7 +4913,7 @@ L’interdiction au sens du ch. 3<sup>bis</sup>.2 ne s’applique pas aux métau
 
 <sup>2</sup> La mise sur le marché d’emballages, d’objets peints ou vernis, de matériaux en bois ou d’équipements électriques ou électroniques contenant du plomb ou des composés de plomb est régie par le ch. 4 ainsi que par les annexes 2.8, 2.17 et 2.18.
 
-### 3<sup>ter</sup>.3 Rapport avec l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)[^179]
+### 3<sup>ter</sup>.3 Rapport avec l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels (ODAlOUs)[^198]
 
 La mise sur le marché d’objets usuels, de jouets, de bijoux et de mèches de bougies contenant du plomb ou des composés du plomb, destinés au grand public et qui pourraient ou dont des parties accessibles pourraient être mis en bouche par des enfants dans des conditions normales ou raisonnablement prévisibles d’utilisation est régie par l’ODAlOUs.
 
@@ -4737,7 +4921,7 @@ La mise sur le marché d’objets usuels, de jouets, de bijoux et de mèches de 
 
 <sup>1</sup> L’interdiction au sens du ch. 3<sup>ter</sup>.2 ne s’applique pas:
 
-- a. au cristal, conformément à l’annexe I (catégories 1, 2, 3 et 4) de la directive 69/493/CEE[^180];
+- a. au cristal, conformément à l’annexe I (catégories 1, 2, 3 et 4) de la directive 69/493/CEE[^199];
 - b. aux pierres précieuses ou semi-précieuses non synthétiques ou reconstituées (numéro de tarif douanier 7103), sauf si elles ont été traitées avec du plomb, des composés du plomb ou des préparations contenant ces substances;
 - c. aux émaux, définis comme des mélanges vitrifiables résultant de la fusion, de la vitrification ou du frittage d’un minéral fondu à une température minimale de 500 °C;
 - d. aux clefs et serrures, y compris les cadenas;
@@ -4778,13 +4962,13 @@ Il est interdit au fabricant de mettre sur le marché des emballages ou des comp
   - 3. si l’ajout d’autres substances que celles mentionnées au ch. 2 de cette lettre se limite aux quantités minimales nécessaires du point de vue technique, mais ne dépasse pas 20 % masse, et
   - 4. si des métaux lourds n’ont pas été ajoutés intentionnellement lors du recyclage.
 
-<sup>2</sup> D’entente avec l’OFSP, l’OFEV peut, sur demande motivée, octroyer des dérogations pour d’autres emballages. Il tient compte des décisions prises par la Commission européenne en vertu de l’art. 11, par. 3, de la Directive 94/62/CE du Parlement européen et du Conseil, du 20 décembre 1994, relative aux emballages et aux déchets d’emballages[^181], ainsi que de l’état de la technique.
+<sup>2</sup> D’entente avec l’OFSP, l’OFEV peut, sur demande motivée, octroyer des dérogations pour d’autres emballages. Il tient compte des décisions prises par la Commission européenne en vertu de l’art. 11, par. 3, de la Directive 94/62/CE du Parlement européen et du Conseil, du 20 décembre 1994, relative aux emballages et aux déchets d’emballages[^200], ainsi que de l’état de la technique.
 
 ## 5 Métaux lourds dans des véhicules
 
 ### 5.1 Définitions
 
-On entend par véhicules les voitures de tourisme et les véhicules utilitaires légers selon la directive 2000/53/CE[^182] qui relèvent des catégories M<sub>1</sub> ou N<sub>1</sub> définies à l’annexe II, partie A, section 1, de la directive 2007/46/CE[^183].
+On entend par véhicules les voitures de tourisme et les véhicules utilitaires légers selon la directive 2000/53/CE[^201] qui relèvent des catégories M<sub>1</sub> ou N<sub>1</sub> définies à l’annexe II, partie A, section 1, de la directive 2007/46/CE[^202].
 
 ### 5.2 Interdictions
 
@@ -4796,7 +4980,7 @@ On entend par véhicules les voitures de tourisme et les véhicules utilitaires 
 
 <sup>1</sup> L’interdiction au sens du ch. 5.2, al. 1, ne s’applique pas:
 
-- a. aux matériaux et composants pour véhicules mentionnés sans limitation de durée à l’annexe II de la directive 2000/53/CE[^184], aux conditions qui y sont précisées;
+- a. aux matériaux et composants pour véhicules mentionnés sans limitation de durée à l’annexe II de la directive 2000/53/CE[^203], aux conditions qui y sont précisées;
 - b.
   aux pièces de rechange pour véhicules qui ont été mises sur le marché pour la première fois avant le 1<sup>er</sup> août 2006, à l’exception:
   - 1. des masses d’équilibrage des roues,
@@ -4807,11 +4991,11 @@ On entend par véhicules les voitures de tourisme et les véhicules utilitaires 
 
 ### 5.4 Étiquetage spécial
 
-Les matériaux et composants pour véhicules doivent être étiquetés ou désignés par d’autres moyens appropriés conformément à l’annexe II de la directive 2000/53/CE[^185].
+Les matériaux et composants pour véhicules doivent être étiquetés ou désignés par d’autres moyens appropriés conformément à l’annexe II de la directive 2000/53/CE[^204].
 
 ### 5.5 Adaptation des exceptions et étiquetage
 
-<sup>1</sup> En accord avec l’OFSP, l’OFEV peut adapter les ch. 5.3, al. 1, 5.4 et 7, al. 2, à la version en vigueur de l’annexe II de la directive 2000/53/CE[^186].
+<sup>1</sup> En accord avec l’OFSP, l’OFEV peut adapter les ch. 5.3, al. 1, 5.4 et 7, al. 2, à la version en vigueur de l’annexe II de la directive 2000/53/CE[^205].
 
 <sup>2</sup> Si, à l’annexe II de la directive 2000/53/CE, la date d’expiration d’un matériau ou d’un composant pour véhicules est antérieure au 1<sup>er</sup> août 2006, la disposition du ch. 5.3, al. 1, let. b, s’applique à la mise sur le marché de celui-ci en tant que pièce de rechange.
 
@@ -4823,7 +5007,7 @@ Les matériaux et composants pour véhicules doivent être étiquetés ou désig
 
 <sup>1bis</sup> L’interdiction au sens du ch. 3<sup>ter</sup>.2, al. 1, ne s’applique pas aux objets mis sur le marché pour la première fois avant le 1<sup>er</sup> janvier 2019.
 
-<sup>2</sup> L’interdiction au sens du ch. 5.2, al. 1, ne s’applique pas aux matériaux et composants pour véhicules si ceux-ci figurent à l’annexe II de la directive 2000/53/CE[^187] et qu’ils ont été mis sur le marché pour la première fois dans les délais mentionnés à cette annexe et aux conditions qui y sont précisées.
+<sup>2</sup> L’interdiction au sens du ch. 5.2, al. 1, ne s’applique pas aux matériaux et composants pour véhicules si ceux-ci figurent à l’annexe II de la directive 2000/53/CE[^206] et qu’ils ont été mis sur le marché pour la première fois dans les délais mentionnés à cette annexe et aux conditions qui y sont précisées.
 
 <sup>3</sup> L’interdiction au sens du ch. 5.2, al. 2, ne s’applique pas aux véhicules qui ont été mis sur le marché pour la première fois en Suisse ou dans un pays membre de l’UE ou de l’AELE et qui contiennent des matériaux ou composants qui peuvent être mis sur le marché en vertu de l’al. 2.
 
@@ -4831,39 +5015,59 @@ Annexe 2.17
 
 (art. 3)
 
-# Matériaux en bois
+# Objets à base de bois et autres objets contenant de la résine
 
-## 1 Définitions
+## 1 Interdictions
 
-<sup>1</sup> On entend par matériaux en bois des objets façonnés avec des copeaux de bois ou des fibres de bois, notamment les panneaux d’aggloméré et les panneaux de fibres non traités ou pourvus d’un revêtement.
+<sup>1</sup> Il est interdit au fabricant de mettre sur le marché des matériaux en particules de bois ou en fibres de bois, en particulier les panneaux agglomérés et les panneaux de fibres sous forme brute ou avec revêtement, qui contiennent les substances figurant ci-dessous à raison d’un titre massique dépassant dans le matériau les valeurs limites suivantes:
 
-<sup>2</sup> On entend par matière première secondaire le bois usé (vieux bois) employé dans la fabrication de matériaux en bois.
-
-## 2 Interdictions
-
-Il est interdit au fabricant de mettre sur le marché des matériaux en bois qui contiennent les substances figurant ci-dessous à raison d’un titre massique dépassant les valeurs limites suivantes:
-
-| Substance | Valeur limite en milligrammes par kilogramme de matière sèche |
+| Substance | Valeur limite en milligrammes par kilogramme de matière sèche (mg/kg MS) |
 |---|---|
 | Arsenic (As) | 25 |
-| Benzo[a]pyrène (n<sup>o</sup> CAS 50-32-8) | 0,5 |
+| Plomb (Pb) | 90 |
 | Cadmium (Cd) | 50 |
 | Mercure (Hg) | 25 |
+| Benzo[a]pyrène (n<sup>o</sup> CAS 50-32-8) | 0,5 |
 | Pentachlorophénol (PCP, n<sup>o</sup> CAS 87-86-5) | 5 |
-| Plomb (Pb) | 90 |
 
-## 3 Exceptions
+<sup>2</sup> Il est interdit de mettre sur le marché les objets suivants si, dans les conditions d’essai spécifiées à l’annexe XVII, appendice 14, point 1, du règlement (CE) n<sup>o</sup> 1907/2006[^207], la concentration du formaldéhyde (n<sup>o</sup> CAS 50-00-0) libéré par ces objets dans l’enceinte d’essai dépasse les valeurs limites suivantes:
 
-<sup>1</sup> Les interdictions au sens du ch. 2 ne s’appliquent pas à l’importation de matériaux en bois qui sont uniquement affinés ou emballés différemment en Suisse et sont ensuite entièrement réexportés.
+| Objet | Valeur limite applicable au formaldéhyde en milligramme par mètre cube (mg/m<sup>3</sup>) |
+|---|---|
+| Objets à base de bois, en particulier meubles | 0,062 |
+| Autres objets, à l’exception des véhicules routiers | 0,080 |
 
-<sup>2</sup> D’entente avec l’OFSP, l’OFEV peut, sur demande motivée, octroyer des dérogations aux interdictions au sens du ch. 2:
+<sup>3</sup> Il est interdit de mettre sur le marché des véhicules routiers qui contiennent des objets si, dans les conditions d’essai spécifiées à l’annexe XVII, appendice 14, point 2, du règlement (CE) n<sup>o</sup> 1907/2006, la concentration du formaldéhyde libéré par ces objets dans le véhicule dépasse 0,062 mg/m<sup>3</sup>.
 
-- a. si les dépassements des valeurs limites ne sont pas dus à la matière première secondaire, et
-- b. si les matériaux en bois ne contiennent pas les substances mentionnées en plus grande quantité que ce qui est techniquement requis pour leur fabrication ou nécessaire pour les employer conformément à l’usage prévu.
+## 2 Exceptions
 
-## 4 Disposition transitoire
+<sup>1</sup> L’interdiction au sens du ch. 1, al. 2, ne s’applique pas à la mise sur le marché:
 
-Les interdictions au sens du ch. 2 entrent en vigueur le 1<sup>er</sup> août 2006.
+- a. d’objets considérés comme des produits biocides au sens de l’art. 2, al. 1, let. a, OPBio[^208];
+- b. de dispositifs médicaux au sens de l’art. 4, al. 1, let. b, LPTh[^209];
+- c. des objets et matériaux au sens de l’art. 48 ODAlOUs[^210];
+- d. d’équipements de protection individuelle au sens de l’art. 3, point 1, du règlement (UE) 2016/425[^211];
+- e. de produits textiles et articles en cuir pour lesquels des restrictions de teneur en formaldéhyde ont été fixées en vertu de l’art. 64, al. 2, ODAlOUs;
+- f. d’objet d’occasion.
+
+<sup>2</sup> L’interdiction au sens du ch. 1, al. 2, ne s’applique pas à la mise sur le marché si:
+
+- a. le formaldéhyde ou les substances libérant du formaldéhyde sont exclusivement présents naturellement dans les matériaux à partir desquels les objets sont fabriqués;
+- b. les objets sont exclusivement destinés à une utilisation à l’extérieur;
+- c. les objets sont exclusivement destinés à une utilisation à l’extérieur de l’enveloppe ou du pare-vapeur d’un bâtiment et ne libèrent pas de formaldéhyde dans l’air intérieur;
+- d. les objets sont destinés exclusivement à une utilisation industrielle ou professionnelle et le formaldéhyde qu’ils libèrent n’entraîne pas d’exposition du grand public dans des conditions d’utilisation prévisibles.
+
+<sup>3</sup> L’interdiction au sens du ch. 1, al. 3, ne s’applique pas à la mise sur le marché:
+
+- a. de véhicules routiers destinés exclusivement à une utilisation industrielle ou professionnelle, si la concentration de formaldéhyde à l’intérieur de ces véhicules n’entraîne pas d’exposition du grand public dans des conditions d’utilisation prévisibles;
+- b. de véhicules d’occasion.
+
+## 3 Dispositions transitoires
+
+Les interdictions au sens du ch. 1, al. 2 et 3, ne s’appliquent pas à la mise sur le marché:
+
+- a. d’objets qui ont été mis sur le marché pour la première fois en Suisse ou dans un pays membre de l’Union européenne (UE) ou de l’Association européenne de libre-échange (AELE) avant le 1<sup>er</sup> juin 2027;
+- b. de véhicules routiers qui ont été mis sur le marché pour la première fois en Suisse ou dans un pays membre de l’UE ou de l’AELE avant le 6 août 2027.
 
 Annexe 2.18
 
@@ -4873,7 +5077,7 @@ Annexe 2.18
 
 ## 1 Définitions
 
-<sup>1</sup> On entend par équipements électriques et électroniques les équipements au sens de l’art. 3, par. 1, en relation avec le par. 2, de la directive 2011/65/UE[^188] qui relèvent des catégories figurant à l’annexe I de cette directive. Les équipements nécessaires à la protection des intérêts essentiels de sécurité de la Suisse, y compris les armes, les munitions et le matériel de guerre destinés à des fins militaires, de même que les équipements, gros outils, grosses installations, moyens de transport, engins, dispositifs, panneaux photovoltaïques et orgues à tuyaux mentionnés à l’art. 2, par. 4, let. b à k, de la directive 2011/65/UE selon les définitions mentionnées à l’art. 3 de cette directive, ne sont pas considérés comme des équipements électriques et électroniques.
+<sup>1</sup> On entend par équipements électriques et électroniques les équipements au sens de l’art. 3, par. 1, en relation avec le par. 2, de la directive 2011/65/UE[^212] qui relèvent des catégories figurant à l’annexe I de cette directive. Les équipements nécessaires à la protection des intérêts essentiels de sécurité de la Suisse, y compris les armes, les munitions et le matériel de guerre destinés à des fins militaires, de même que les équipements, gros outils, grosses installations, moyens de transport, engins, dispositifs, panneaux photovoltaïques et orgues à tuyaux mentionnés à l’art. 2, par. 4, let. b à k, de la directive 2011/65/UE selon les définitions mentionnées à l’art. 3 de cette directive, ne sont pas considérés comme des équipements électriques et électroniques.
 
 <sup>2</sup> On entend par câbles tous les câbles d’une tension nominale inférieure à 250 volts qui ont une fonction de connexion ou de prolongation pour raccorder les équipements électriques ou électroniques au réseau ou pour en raccorder deux ou plusieurs entre eux.
 
@@ -4901,7 +5105,7 @@ Annexe 2.18
 
 ## 2 Interdictions
 
-<sup>1</sup> Il est interdit de mettre sur le marché des équipements électriques et électroniques, des câbles et des pièces détachées si le titre massique des substances suivantes énumérées à l’annexe II de la directive 2011/65/UE[^189] dépasse les valeurs de concentration maximales dans le matériau homogène:
+<sup>1</sup> Il est interdit de mettre sur le marché des équipements électriques et électroniques, des câbles et des pièces détachées si le titre massique des substances suivantes énumérées à l’annexe II de la directive 2011/65/UE[^213] dépasse les valeurs de concentration maximales dans le matériau homogène:
 
 | N<sup>o</sup> | Substances | Concentrations maximales (en poids) |
 |---|---|---|
@@ -4920,7 +5124,7 @@ Annexe 2.18
 
 ## 3 Exceptions
 
-Les interdictions au sens du ch. 2 ne s’appliquent pas aux équipements électriques et électroniques, aux câbles et aux pièces détachées qui contiennent des substances énumérées aux annexes III et IV de la directive 2011/65/UE[^190] pour les applications qui y sont mentionnées.
+Les interdictions au sens du ch. 2 ne s’appliquent pas aux équipements électriques et électroniques, aux câbles et aux pièces détachées qui contiennent des substances énumérées aux annexes III et IV de la directive 2011/65/UE[^214] pour les applications qui y sont mentionnées.
 
 ## 4 Prescriptions pour les opérateurs économiques
 
@@ -4928,11 +5132,11 @@ Les interdictions au sens du ch. 2 ne s’appliquent pas aux équipements élect
 
 <sup>1</sup> Tout fabricant qui met un équipement électrique ou électronique sur le marché s’assure, sous réserve des ch. 3 et 8, que la conception et la fabrication sont conformes aux exigences fixées au ch. 2.
 
-<sup>2</sup> Le fabricant doit élaborer la documentation technique requise et doit mettre ou faire mettre en place une procédure de contrôle interne de la fabrication conformément à l’annexe II, module A, de la Décision n<sup>o</sup> 768/2008/CE[^191].
+<sup>2</sup> Le fabricant doit élaborer la documentation technique requise et doit mettre ou faire mettre en place une procédure de contrôle interne de la fabrication conformément à l’annexe II, module A, de la Décision n<sup>o</sup> 768/2008/CE[^215].
 
 <sup>3</sup> S’il a été démontré, à l’aide de la procédure mentionnée à l’al. 2, que l’équipement électrique ou électronique respecte les exigences fixées au ch. 2, le fabricant établit une déclaration de conformité selon l’al. 4. Si le droit en vigueur en Suisse ou dans l’UE requiert l’application d’une procédure d’évaluation de la conformité au moins aussi stricte, la conformité avec les exigences fixées au ch. 2 peut être démontrée dans le contexte de cette procédure. Une documentation technique unique peut être élaborée.
 
-<sup>4</sup> La déclaration de conformité doit être établie selon le modèle figurant à l’annexe VI de la directive 2011/65/UE[^192]. Elle doit contenir les éléments précisés dans ladite annexe et être mise à jour en permanence. Elle doit être rédigée dans une des langues officielles suisses ou en anglais.
+<sup>4</sup> La déclaration de conformité doit être établie selon le modèle figurant à l’annexe VI de la directive 2011/65/UE[^216]. Elle doit contenir les éléments précisés dans ladite annexe et être mise à jour en permanence. Elle doit être rédigée dans une des langues officielles suisses ou en anglais.
 
 <sup>5</sup> Le fabricant doit s’assurer qu’il existe des procédures garantissant que les exigences de la présente annexe sont respectées lors de la production en série. Il est dûment tenu compte des modifications de la conception ou des caractéristiques de l’équipement ainsi que des modifications des normes harmonisées ou des spécifications techniques par rapport auxquelles la conformité d’un équipement électrique ou électronique est déclarée.
 
@@ -4998,7 +5202,7 @@ Les interdictions au sens du ch. 2 ne s’appliquent pas aux équipements élect
 
 <sup>1</sup> Après entente avec l’OFSP et le SECO, l’OFEV adapte les dispositions de la présente annexe comme suit:
 
-- a. le ch. 2, conformément aux modifications de l’annexe II de la directive 2011/65/UE[^193];
+- a. le ch. 2, conformément aux modifications de l’annexe II de la directive 2011/65/UE[^217];
 - b. le ch. 3 à la version qui fait foi des annexes III et IV de la directive 2011/65/UE.
 
 <sup>2</sup> L’OFEV désigne en outre, dans la Feuille fédérale, le titre et la référence ou la source des normes harmonisées au sens du ch. 5, al. 2, let. b.
@@ -5019,7 +5223,7 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 | Instruments de contrôle et de surveillance | 22 juillet 2014 |
 | Dispositifs médicaux de diagnostic in vitro | 22 juillet 2016 |
 | Instruments de contrôle et de surveillance industriels conçus à des fins exclusivement industrielles ou commerciales | 22 juillet 2017 |
-| Autres équipements qui ne relevaient pas du champ d’application de la directive 2002/95/CE[^194] (art. 4, par. 3, de la directive 2011/65/UE[^195]) | 22 juillet 2019 |
+| Autres équipements qui ne relevaient pas du champ d’application de la directive 2002/95/CE[^218] (art. 4, par. 3, de la directive 2011/65/UE[^219]) | 22 juillet 2019 |
 
 - b. aux autres équipements électriques et électroniques, s’ils ont été mis sur le marché en Suisse ou dans un pays membre de l’UE ou de l’AELE avant le 1<sup>er</sup> juillet 2006.
 
@@ -5058,8 +5262,8 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^13]: Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 6161).
 [^14]: Introduite par l’annexe ch. 2 de l’O du 11 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 220).
 [^15]: Nouvelle teneur selon le ch. I 6 de l’O du 4 sept. 2013 (Réorganisation de la sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014 (RO 2013 3041).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er sept. 2015 (RO 2015 2367).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 3 sept. 2025, en vigueur depuis le 1er oct. 2025 (RO 2025 544).
+[^16]: Nouvelle teneur selon l’annexe 10 ch. II 5 de l’O du 20 août 2025 sur les produits phytosanitaires, en vigueur depuis le 1er déc. 2025 (RO 2025 565).
+[^17]: Nouvelle teneur selon l’annexe 10 ch. II 5 de l’O du 20 août 2025 sur les produits phytosanitaires, en vigueur depuis le 1er déc. 2025 (RO 2025 565).
 [^18]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er sept. 2015 (RO 2015 2367).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er sept. 2015 (RO 2015 2367).
 [^20]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er sept. 2015 (RO 2015 2367).
@@ -5072,169 +5276,193 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^27]: RS 916.171
 [^28]: Nouvelle teneur selon l’annexe 5 ch. II 3 de l’O du 1er nov. 2023 sur les engrais, en vigueur depuis le 1er janv. 2024 (RO 2023 711).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er sept. 2015 (RO 2015 2367).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er sept. 2015 (RO 2015 2367).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er sept. 2015 (RO 2015 2367).
-[^32]: RS 813.11
-[^33]: RS 813.153.1
-[^34]: [RO 1986 1254; 1988 911; 1989 270, 1214, 2420; 1991 1981, 2106; 1992 1749; 1994 678; 1995 1491 art. 440 ch. 2, 4425 annexe 1 ch. II 14, 5505; 1997 697; 1998 2009, 2863 annexe 5 ch. 3; 1999 39, 1362, 2045 annexe 2 ch. 3; 2000 ch. II 9, 1949 art. 22 al. 2; 2001 522 annexe ch. 2, 1758, 3294 ch. II 6; 2003 940, 1345, 5421 ch. II 2;2004 3209, 4037 ch I 7. RO 2005 2695 ch. I 1]
-[^35]: Introduit par l’annexe ch. 2 de l’O du 11 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 220).
-[^36]: RS 817.02
-[^37]: RS 0.814.021
-[^38]: RS 0.814.021.1
-[^39]: RS 0.814.021.2
-[^40]: RS 0.814.021.3
-[^41]: RS 0.814.021.4
-[^42]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
-[^43]: RS 632.10
-[^44]: RS 631.0
-[^45]: Le texte de cette décision peut être téléchargé à l’adresse suivante: www.ozone.unep.org > Les Traités > Le Protocole de Montréal > Décisions adoptées par les réunions des Parties au Protocole de Montréal > Vingt-sixième réunion des Parties > Décision XXVI/5.
-[^46]: RS 0.814.021
-[^47]: La liste des autres composés organiques contenant du fluor les plus usuels peut être consultée sous www.bafu.admin.ch > Produits chimiques > Informations pour spécialistes > Dispositions et procédures > Substances stables dans l’air.
-[^48]: Règlement (UE) no 517/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version du JO L 150 du 20.5.2014, p. 195.
-[^49]: RS 632.10
-[^50]: RS 631.0
-[^51]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^30]: Nouvelle teneur selon l’annexe 10 ch. II 5 de l’O du 20 août 2025 sur les produits phytosanitaires, en vigueur depuis le 1er déc. 2025 (RO 2025 565).
+[^31]: Nouvelle teneur selon l’annexe 10 ch. II 5 de l’O du 20 août 2025 sur les produits phytosanitaires, en vigueur depuis le 1er déc. 2025 (RO 2025 565).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er sept. 2015 (RO 2015 2367).
+[^33]: RS 813.11
+[^34]: RS 813.153.1
+[^35]: [RO 1986 1254; 1988 911; 1989 270, 1214, 2420; 1991 1981, 2106; 1992 1749; 1994 678; 1995 1491 art. 440 ch. 2, 4425 annexe 1 ch. II 14, 5505; 1997 697; 1998 2009, 2863 annexe 5 ch. 3; 1999 39, 1362, 2045 annexe 2 ch. 3; 2000 ch. II 9, 1949 art. 22 al. 2; 2001 522 annexe ch. 2, 1758, 3294 ch. II 6; 2003 940, 1345, 5421 ch. II 2;2004 3209, 4037 ch I 7. RO 2005 2695 ch. I 1]
+[^36]: Introduit par l’annexe ch. 2 de l’O du 11 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 220).
+[^37]: RS 817.02
+[^38]: RS 0.814.021
+[^39]: RS 0.814.021.1
+[^40]: RS 0.814.021.2
+[^41]: RS 0.814.021.3
+[^42]: RS 0.814.021.4
+[^43]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
+[^44]: RS 632.10
+[^45]: RS 631.0
+[^46]: Le texte de cette décision peut être téléchargé à l’adresse suivante: www.ozone.unep.org > Les Traités > Le Protocole de Montréal > Décisions adoptées par les réunions des Parties au Protocole de Montréal > Vingt-sixième réunion des Parties > Décision XXVI/5.
+[^47]: RS 0.814.021
+[^48]: La liste des autres composés organiques contenant du fluor les plus usuels peut être consultée sous www.bafu.admin.ch > Produits chimiques > Informations pour spécialistes > Dispositions et procédures > Substances stables dans l’air.
+[^49]: Règlement (UE) no 517/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version du JO L 150 du 20.5.2014, p. 195.
+[^50]: RS 632.10
+[^51]: RS 631.0
 [^52]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
-[^53]: Règlement (UE) no 517/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version du JO L 150 du 20.5.2014, p. 195.
-[^54]: RO 2011 113
-[^55]: RS 0.814.011
-[^56]: En vigueur depuis le 1er janv. 2021 (RO 2017 5963).
-[^57]: RS 813.12
-[^58]: RS 817.02
-[^59]: Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la directive (UE) 2017/2102, JO L 305 du 21.11.2017, p. 8.
-[^60]: La liste des Parties est disponible sur le site de l’OFEV, sous www.ofev.admin.ch > Thèmes > Produits chimiques > Informations pour spécialistes > Dispositions et procédures > Mercure.
-[^61]: RS 0.814.82
-[^62]: RS 632.10
-[^63]: RS 631.0
-[^64]: La liste des Parties est disponible sur le site de l’OFEV, sous www.ofev.admin.ch > Thèmes > Produits chimiques > Informations pour spécialistes > Dispositions et procédures > Mercure.
-[^65]: RO 2015 2367
-[^66]: La liste des Parties est disponible sur le site de l’OFEV, sous www.ofev.admin.ch > Thèmes > Produits chimiques > Informations pour spécialistes > Dispositions et procédures > Mercure.
-[^67]: RS 817.02
-[^68]: Règlement (UE) 2018/1139 du Parlement européen et du Conseil du 4 juillet 2018 concernant des règles communes dans le domaine de l’aviation civile et instituant une Agence de l’Union européenne pour la sécurité aérienne, et modifiant les règlements (CE) no 2111/2005, (CE) no 1008/2008, (UE) no 996/2010, (UE) no 376/2014 et les directives 2014/30/UE et 2014/53/UE du Parlement européen et du Conseil, et abrogeant les règlements (CE) no 552/2004 et (CE) no 216/2008 du Parlement européen et du Conseil ainsi que le règlement (CEE) no 3922/91 du Conseil, version du JO L 212 du 22.8.2018, p. 1.
-[^69]: RS 0.748.0
-[^70]: La liste des pays concernés peut être consultée sur le site Internet de l’OACI: www.icao.int > Au sujet de l’OACI > Liste – États membres de l’OACI.
-[^71]: Directive 2007/46/CE du Parlement européen et du Conseil du 5 septembre 2007 établissant un cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des composants et des entités techniques destinés à ces véhicules (directive-cadre), JO L 263 du 9.10.2007, p. 1; modifiée en dernier lieu par le règlement (UE) 2017/1347, JO L 192 du 24.7.2017, p. 1.
-[^72]: En vigueur depuis le 1er juin 2021 (RO 2019 1495).
-[^73]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
-[^74]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) no 2025/1731, JO L, 2025/1731, 8.11.2025.
-[^75]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement délégué (UE) no 2024/197, JO L, 2024/197, 5.1.2024.
-[^76]: Voir la note relative au ch. 1, al. 1.
-[^77]: RS 817.02
-[^78]: Règlement (UE) no 2023/1132 du 8 juin 2023 modifiant le règlement (CE) no 1907/2006 du Parlement européen et du Conseil en ce qui concerne les substances cancérogènes, mutagènes ou toxiques pour la reproduction faisant l’objet de restrictions, version du JO L 149 du 9.6.2023, p. 49.
-[^79]: Directive 1999/45/CE du Parlement européen et du Conseil du 31 mai 1999 concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses, JO L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par le R (CE) no 1272/2008, JO L 353 du 31.12.2008, p. 1. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être consultés à l’adresse http://eur-lex.europa.eu .
-[^80]: R (CE) no 1272/2008 du Parlement européen et du Conseil du 16 déc. 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le R (CE) no 1907/2006 (JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le R (UE) no 618/2012, JO L 179 du 11.7.2012, p. 3.
-[^81]: Directive 67/548/CEE du Conseil, du 27 juin 1967, concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.1967, p. 1, modifiée en dernier lieu par la directive 2009/2/CE, JO L 11 du 16.1.2009 p. 6.
-[^82]: Voir la note du ch. 1.
-[^83]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
-[^84]: RS 814.318.142.1
-[^85]: En vigueur depuis le 1er sept. 2008 (RO 2007 111).
-[^86]: RS 817.02
+[^53]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^54]: Règlement (UE) no 517/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version du JO L 150 du 20.5.2014, p. 195.
+[^55]: RO 2011 113
+[^56]: RS 0.814.011
+[^57]: En vigueur depuis le 1er janv. 2021 (RO 2017 5963).
+[^58]: RS 813.12
+[^59]: RS 817.02
+[^60]: Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la directive (UE) 2017/2102, JO L 305 du 21.11.2017, p. 8.
+[^61]: La liste des Parties est disponible sur le site de l’OFEV, sous www.ofev.admin.ch > Thèmes > Produits chimiques > Informations pour spécialistes > Dispositions et procédures > Mercure.
+[^62]: RS 0.814.82
+[^63]: RS 632.10
+[^64]: RS 631.0
+[^65]: La liste des Parties est disponible sur le site de l’OFEV, sous www.ofev.admin.ch > Thèmes > Produits chimiques > Informations pour spécialistes > Dispositions et procédures > Mercure.
+[^66]: RO 2015 2367
+[^67]: La liste des Parties est disponible sur le site de l’OFEV, sous www.ofev.admin.ch > Thèmes > Produits chimiques > Informations pour spécialistes > Dispositions et procédures > Mercure.
+[^68]: RS 817.02
+[^69]: Règlement (UE) 2018/1139 du Parlement européen et du Conseil du 4 juillet 2018 concernant des règles communes dans le domaine de l’aviation civile et instituant une Agence de l’Union européenne pour la sécurité aérienne, et modifiant les règlements (CE) no 2111/2005, (CE) no 1008/2008, (UE) no 996/2010, (UE) no 376/2014 et les directives 2014/30/UE et 2014/53/UE du Parlement européen et du Conseil, et abrogeant les règlements (CE) no 552/2004 et (CE) no 216/2008 du Parlement européen et du Conseil ainsi que le règlement (CEE) no 3922/91 du Conseil, version du JO L 212 du 22.8.2018, p. 1.
+[^70]: RS 0.748.0
+[^71]: La liste des pays concernés peut être consultée sur le site Internet de l’OACI: www.icao.int > Au sujet de l’OACI > Liste – États membres de l’OACI.
+[^72]: Directive 2007/46/CE du Parlement européen et du Conseil du 5 septembre 2007 établissant un cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des composants et des entités techniques destinés à ces véhicules (directive-cadre), JO L 263 du 9.10.2007, p. 1; modifiée en dernier lieu par le règlement (UE) 2017/1347, JO L 192 du 24.7.2017, p. 1.
+[^73]: En vigueur depuis le 1er juin 2021 (RO 2019 1495).
+[^74]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^75]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) no 2025/1731, JO L, 2025/1731, 8.11.2025.
+[^76]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement délégué (UE) no 2024/197, JO L, 2024/197, 5.1.2024.
+[^77]: Voir la note relative au ch. 1, al. 1.
+[^78]: RS 817.02
+[^79]: Règlement (UE) no 2023/1132 du 8 juin 2023 modifiant le règlement (CE) no 1907/2006 du Parlement européen et du Conseil en ce qui concerne les substances cancérogènes, mutagènes ou toxiques pour la reproduction faisant l’objet de restrictions, version du JO L 149 du 9.6.2023, p. 49.
+[^80]: Directive 1999/45/CE du Parlement européen et du Conseil du 31 mai 1999 concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses, JO L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par le R (CE) no 1272/2008, JO L 353 du 31.12.2008, p. 1. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être consultés à l’adresse http://eur-lex.europa.eu .
+[^81]: R (CE) no 1272/2008 du Parlement européen et du Conseil du 16 déc. 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le R (CE) no 1907/2006 (JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le R (UE) no 618/2012, JO L 179 du 11.7.2012, p. 3.
+[^82]: Directive 67/548/CEE du Conseil, du 27 juin 1967, concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.1967, p. 1, modifiée en dernier lieu par la directive 2009/2/CE, JO L 11 du 16.1.2009 p. 6.
+[^83]: Voir la note du ch. 1.
+[^84]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^85]: RS 814.318.142.1
+[^86]: En vigueur depuis le 1er sept. 2008 (RO 2007 111).
 [^87]: RS 817.02
-[^88]: RS 813.12
-[^89]: Valeur limite totale pour les HAP suivants: naphtalène (no CAS 91‑20‑3), acénaphtylène (208‑96‑8), acénaphtène (83‑32‑9), fluorène (86‑73‑7), phénanthrène (85‑01‑8), anthracène (120‑12‑7), fluoranthène (206‑44‑0), pyrène (129‑00‑0), benzo[a]anthracène (56‑55‑3), chrysène (218‑01‑9), benzo[b]fluoranthène (205‑99‑2), benzo[k]fluoranthène (207‑08‑9), benzo[a]pyrène (50‑32‑8), indéno[1,2,3‑cd]pyrène (193‑39‑5), dibenzo[a,h]anthracène (53‑70‑3) et benzo[g,h,i]pérylène (191‑24‑2).
+[^88]: RS 817.02
+[^89]: RS 813.12
 [^90]: Valeur limite totale pour les HAP suivants: naphtalène (no CAS 91‑20‑3), acénaphtylène (208‑96‑8), acénaphtène (83‑32‑9), fluorène (86‑73‑7), phénanthrène (85‑01‑8), anthracène (120‑12‑7), fluoranthène (206‑44‑0), pyrène (129‑00‑0), benzo[a]anthracène (56‑55‑3), chrysène (218‑01‑9), benzo[b]fluoranthène (205‑99‑2), benzo[k]fluoranthène (207‑08‑9), benzo[a]pyrène (50‑32‑8), indéno[1,2,3‑cd]pyrène (193‑39‑5), dibenzo[a,h]anthracène (53‑70‑3) et benzo[g,h,i]pérylène (191‑24‑2).
-[^91]: R (CE) no 1907/2006 du Parlement européen et du Conseil du 18 déc. 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la Directive 1999/45/CE et abrogeant le R (CEE) no 793/93 du Conseil et le R (CE) no 1488/94 de la Commission ainsi que la Directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JOCE L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le R (CE) no 453/2010 de la Commission du 20 mai 2010, JOCE L 133 du 31 mai 2010, p.1. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être téléchargés à l’adresse www.cheminfo.ch .
-[^92]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) 2022/586, JO L 112 du 11.4.2022, p. 6.
-[^93]: RS 813.11
-[^94]: Voir la note relative au titre de la présente annexe.
-[^95]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement (UE) no 2015/491, JO L 78 du 24.3.2015, p. 12.
-[^96]: RS 817.02
-[^97]: RS 812.213
+[^91]: Valeur limite totale pour les HAP suivants: naphtalène (no CAS 91‑20‑3), acénaphtylène (208‑96‑8), acénaphtène (83‑32‑9), fluorène (86‑73‑7), phénanthrène (85‑01‑8), anthracène (120‑12‑7), fluoranthène (206‑44‑0), pyrène (129‑00‑0), benzo[a]anthracène (56‑55‑3), chrysène (218‑01‑9), benzo[b]fluoranthène (205‑99‑2), benzo[k]fluoranthène (207‑08‑9), benzo[a]pyrène (50‑32‑8), indéno[1,2,3‑cd]pyrène (193‑39‑5), dibenzo[a,h]anthracène (53‑70‑3) et benzo[g,h,i]pérylène (191‑24‑2).
+[^92]: R (CE) no 1907/2006 du Parlement européen et du Conseil du 18 déc. 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la Directive 1999/45/CE et abrogeant le R (CEE) no 793/93 du Conseil et le R (CE) no 1488/94 de la Commission ainsi que la Directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JOCE L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le R (CE) no 453/2010 de la Commission du 20 mai 2010, JOCE L 133 du 31 mai 2010, p.1. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être téléchargés à l’adresse www.cheminfo.ch .
+[^93]: RS 817.02
+[^94]: Règlement (UE) 2016/425 du Parlement européen et du Conseil du 9 mars 2016 relatif aux équipements de protection individuelle et abrogeant la directive 89/686/CEE du Conseil, version du JO L 81 du 31.3.2016, p. 51.
+[^95]: RS 812.21
+[^96]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) 2022/586, JO L 112 du 11.4.2022, p. 6.
+[^97]: RS 813.11
 [^98]: Voir la note relative au titre de la présente annexe.
-[^99]: Règlement (UE) 2018/1139 du Parlement européen et du Conseil du 4 juillet 2018 concernant des règles communes dans le domaine de l’aviation civile et instituant une Agence de l’Union européenne pour la sécurité aérienne, et modifiant les règlements (CE) no 2111/2005, (CE) no 1008/2008, (UE) no 996/2010, (UE) no 376/2014 et les directives 2014/30/UE et 2014/53/UE du Parlement européen et du Conseil, et abrogeant les règlements (CE) no 552/2004 et (CE) no 216/2008 du Parlement européen et du Conseil ainsi que le règlement (CEE) no 3922/91 du Conseil, version du JO L 212 du 22.8.2018, p. 1.
-[^100]: RS 0.748.0
-[^101]: La liste des pays concernés peut être consultée sur le site Internet de l’OACI: www.icao.int > Au sujet de l’OACI > Liste – États membres de l’OACI.
-[^102]: Directive 2007/46/CE du Parlement européen et du Conseil du 5 septembre 2007 établissant un cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des composants et des entités techniques destinés à ces véhicules (directive-cadre), JO L 263 du 9.10.2007, p. 1; modifiée en dernier lieu par le règlement (UE) 2017/1347, JO L 192 du 24.7.2017, p. 1.
-[^103]: RS 817.02
-[^104]: Règlement (CE) no 726/2004 du Parlement européen et du Conseil du 31 mars 2004 établissant des procédures communautaires pour l’autorisation et la surveillance en ce qui concerne les médicaments à usage humain et à usage vétérinaire, et instituant une Agence européenne des médicaments, JO L 136 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement (UE) no 1027/2012, JO L 316 du 14.11.2012, p. 38.
-[^105]: Directive 2001/82/CE du Parlement européen et du Conseil du 6 novembre 2001 instituant un code communautaire relatif aux médicaments vétérinaires, JO L 311 du 28.11.2001, p. 1; modifiée en dernier lieu par le règlement (CE) no 596/2009, JO L 188 du 18.7.2009, p. 14.
-[^106]: Directive 2001/83/CE du Parlement européen et du Conseil du 6 novembre 2001 instituant un code communautaire relatif aux médicaments à usage humain, JO L 311 du 28.11.2001, p. 67; modifiée en dernier lieu par le règlement (UE) 2017/745, JO L 117 du 5.5.2017, p. 1.
-[^107]: RS 812.213
-[^108]: RS 812.21
-[^109]: RS 817.02
-[^110]: JOCE L 104 du 8.4.2004, p. 1, modifiée en dernier lieu par le R (CE) no 907/2006 de la Commission, du 20 juin 2006 (JOCE L 168 du 21.6.2006, p. 5). Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être retirés contre acquittement des frais ou consultés gratuitement auprès de l’organe de réception des notifications, 3003 Berne; ils peuvent également être téléchargés à l’adresse www.cheminfo.ch .
-[^111]: Union internationale de chimie pure et appliquée.
-[^112]: International Nomenclature of Cosmetic Ingredients
-[^113]: Règlement (CE) no 1223/2009 du Parlement européen et du Conseil du 30 novembre 2009 relatif aux produits cosmétiques, JO L 342 du 22.12.2009, p. 59; modifié en dernier lieu par le règlement (UE) no 358/2014, JO L 107 du 10.4.2014, p. 5.
-[^114]: RS 813.11
-[^115]: Nomenclature internationale des ingrédients des produits de beauté (International Nomenclature of Cosmetic Ingredients).
-[^116]: RS 813.12
-[^117]: JOCE L 104 du 8.4.2004, p. 1, modifiée en dernier lieu par le Règlement (CE) no 551/2009 de la Commission, du 25 juin 2009 (JOCE L 164 du 26.6.2009, p. 3). Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être retirés contre acquittement des frais ou consultés gratuitement auprès de l’organe de réception des notifications, 3003 Berne; ils peuvent également être téléchargés à l’adresse www.cheminfo.ch .
-[^118]: Union internationale de chimie pure et appliquée.
-[^119]: International Nomenclature of Cosmetic Ingredients
-[^120]: Règlement (CE) no 1223/2009 du Parlement européen et du Conseil du 30 novembre 2009 relatif aux produits cosmétiques, JO L 342 du 22.12.2009, p. 59; modifié en dernier lieu par le règlement (UE) no 358/2014, JO L 107 du 10.4.2014, p. 5.
-[^121]: RS 813.11
-[^122]: Nomenclature internationale des ingrédients des produits de beauté (International Nomenclature of Cosmetic Ingredients).
-[^123]: RS 813.12
-[^124]: RS 812.213
-[^125]: RS 814.318.142.1
-[^126]: Règlement (UE) no 517/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version du JO L 150 du 20.5.2014, p. 195.
-[^127]: RO 2012 6161
-[^128]: RS 0.814.011
-[^129]: RS 813.12
-[^130]: RS 813.11
-[^131]: En vigueur depuis le 1er déc. 2020 (RO 2019 1495).
-[^132]: RS 814.201
-[^133]: La brochure peut être obtenue auprès d’Agridea 1000 Lausanne 6.
-[^134]: RS 916.161
-[^135]: La liste des Parties peut être obtenue contre paiement ou consultée gratuitement auprès de l’OFEV, 3003 Berne; elle peut également être téléchargée à l’adresse www.pic.int > Les pays > État des ratifications.
-[^136]: RS 0.916.21
-[^137]: RS 813.11
-[^138]: RS 631.0
-[^139]: RS 814.82
-[^140]: RS 916.171
-[^141]: RS 814.201
-[^142]: La brochure peut être obtenue auprès d’Agridea 1000 Lausanne 6.
-[^143]: Directive 2007/46/CE du Parlement européen et du Conseil du 5 sept. 2007 établissant un cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des composants et des entités techniques destinés à ces véhicules (directive cadre), JO L 263 du 9.10.2007, p. 1; modifiée en dernier lieu par le R (CE) no 65/2012, JO L 28 du 31.1.2012, p. 24. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être consultés à l’adresse http://eur-lex.e u ropa.eu .
-[^144]: Directive 2003/37/CE du Parlement européen et du Conseil, du 26 mai 2003, concernant la réception par type des tracteurs agricoles ou forestiers, de leurs remorques et de leurs engins interchangeables tractés, ainsi que des systèmes, composants et entités techniques de ces véhicules, et abrogeant la directive 74/150/CEE, JO L 171 du 9.7.2003, p. 1; modifiée en dernier lieu par la directive 2010/62/UE, JO L 238 du 9.9.2010, p. 7.
-[^145]: Directive 2002/24/CE du Parlement européen et du Conseil du 18 mars 2002 relative à la réception des véhicules à moteur à deux ou trois roues et abrogeant la directive 92/61/CEE du Conseil, JO L 124 du 9.5.2002, p. 1; modifiée en dernier lieu par le R (CE) no 1137/2008, JO L 311 du 21.11.2008, p. 1.
-[^146]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) no 2015/326, JO L 58 du 3.3.2015, p. 43.
-[^147]: RS 817.02
-[^148]: RS 930.111
-[^149]: Ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
-[^150]: Le renvoi a été adapté au 1er juin 2019 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^151]: Règlement (UE) no 517/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version du JO L 150 du 20.5.2014, p. 195.
-[^152]: RO 2015 2367
-[^153]: En vigueur jusqu’au 31 déc. 2029 (RO 2020 5125).
-[^154]: RS 814.610
-[^155]: RO 2005 2917
-[^156]: RO 2011 113
-[^157]: RS 0.814.011
-[^158]: RS 632.10
-[^159]: RS 0.814.021
-[^160]: RS 0.814.021.1
-[^161]: RS 0.814.021.2
-[^162]: RS 0.814.021.3
-[^163]: RS 0.814.021.4
-[^164]: Règlement (UE) no 517/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version du JO L 150 du 20.5.2014, p. 195.
-[^165]: RO 2011 113
-[^166]: RS 0.814.011
-[^167]: Directive 67/548/CEE du Conseil du 27 juin 1967 concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.1967, p. 1; modifiée en dernier lieu par la directive 2009/2/CE, JO L 11 du 16.1.2009, p. 6.
-[^168]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16.12.2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; dans la version visée à l’annexe 2, ch. 1, de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim).
-[^169]: JO L 147 du 9.6.1975, p. 40; modifiée en dernier lieu par le R (CE) no 219/2009, JO L 87 du 31.3.2009, p. 109.
-[^170]: RS 814.318.142.1
-[^171]: RS 734.27
-[^172]: Directive 2012/19/UE du Parlement européen et du Conseil du 4 juillet 2012 relative aux déchets d’équipements électriques et électroniques, JO L 197 du 24.7.2012, p. 38. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être téléchargés à l’adresse www.cheminfo.ch .
-[^173]: Directive 2006/66/CE du Parlement européen et du Conseil du 6 sept. 2006 relative aux piles et accumulateurs ainsi qu’aux déchets de piles et d’accumulateurs et abrogeant la directive 91/157/CEE, JOCE L 266 du 26.9.2006, p. 1; modifiée en dernier lieu par la Directive 2008/103/CE, JOCE L 327 du 5.12.2008, p. 7.
-[^174]: R (UE) no 1103/2010 de la Commission du 29 nov. 2010 établissant, conformément à la directive 2006/66/CE du Parlement européen et du Conseil, des règles relatives au marquage de la capacité des piles secondaires (rechargeables) et accumulateurs portables et des piles et accumulateurs automobiles, JO L 313 du 30.11.2010, p. 3.
-[^175]: RS 814.610
-[^176]: R (CE) no 1272/2008 du Parlement européen et du Conseil du 16 déc. 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le R (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le R (UE) no 618/2012, JO L 179 du 11.7.2012, p. 3.
-[^177]: Directive 1999/45/CE du Parlement européen et du Conseil du 31 mai 1999 concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses, JO L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par le R (CE) no 1272/2008, JO L 83 du 30.3.2011, p. 1.
-[^178]: Directive 67/548/CEE du Conseil du 27 juin 1967 concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.1967, p. 1, modifiée en dernier lieu par la directive 2009/2/CE, JO L 11 du 16.1.2009, p. 6.
-[^179]: RS 817.02
-[^180]: Directive 69/493/CEE du Conseil du 15 décembre 1969 concernant le rapprochement des législations des États membres relatives au verre cristal, JO L 326 du 29.12.1969, p. 36; modifiée en dernier lieu par la directive 2006/96/CE, JO L 363 du 20.12.2006, p. 81.
-[^181]: JOCE L 365 du 31.12.1994, p. 10. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être téléchargés à l’adresse www.cheminfo.ch .
-[^182]: Directive 2000/53/CE du Parlement européen et du Conseil du 18 septembre 2000 relative aux véhicules hors d’usage, version du JO L 269 du 21.10.2000, p. 34.
-[^183]: Directive 2007/46/CE du Parlement européen et du Conseil, du 5 septembre 2007 établissant un cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des composants et des entités techniques destinés à ces véhicules, JO L 263 du 9.10.2007, p. 1; modifiée en dernier lieu par le règlement (UE) 2015/45, JO L 9 du 15.1.2015, p. 1.
-[^184]: Directive 2000/53/CE du Parlement européen et du Conseil du 18 septembre 2000 relative aux véhicules hors d’usage, JO L 269 du 21.10.2000, p. 34; modifiée en dernier lieu par la directive déléguée (UE) 2023/544, JO L 73 du 10.3.2023, p. 5.
-[^185]: Voir la note du ch. 5.3, al. 1.
-[^186]: Voir la note du ch. 5.3, al. 1.
-[^187]: Voir la note relative au ch. 5.3, al. 1.
-[^188]: Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la directive (UE) 2017/2102, JO L 305 du 21.11.2017, p. 8.
-[^189]: Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la directive déléguée (UE) 2015/863 de la Commission, JO L 137 du 4.6.2015, p. 10.
-[^190]: Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la directive déléguée (UE) 2023/1526, JO L 185 du 24.7.2023, p. 26.
-[^191]: D no 768/2008/CE du Parlement européen et du Conseil du 9 juil. 2008 relative à un cadre commun pour la commercialisation des produits et abrogeant la D 93/465/CEE du Conseil, JO L 218 du 13.8.2008, p. 82.
-[^192]: Voir la note du ch. 1, al. 1.
-[^193]: Voir la note du ch. 1, al. 1.
-[^194]: Directive 2002/95/CE du Parlement européen et du Conseil du 27 janvier 2003 relative à la limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 37 du 13.2.2003, p. 19; modifiée en dernier lieu par la décision 2011/534/UE, JO L 234 du 10.9.2011, p. 44; abrogée par la directive 2011/65/UE, JO L 174 du 1.7.2011, p. 88.
-[^195]: Voir la note relative au ch. 1, al. 1.
+[^99]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement (UE) no 2015/491, JO L 78 du 24.3.2015, p. 12.
+[^100]: RS 817.02
+[^101]: RS 812.213
+[^102]: Voir la note relative au titre de la présente annexe.
+[^103]: Règlement (UE) 2018/1139 du Parlement européen et du Conseil du 4 juillet 2018 concernant des règles communes dans le domaine de l’aviation civile et instituant une Agence de l’Union européenne pour la sécurité aérienne, et modifiant les règlements (CE) no 2111/2005, (CE) no 1008/2008, (UE) no 996/2010, (UE) no 376/2014 et les directives 2014/30/UE et 2014/53/UE du Parlement européen et du Conseil, et abrogeant les règlements (CE) no 552/2004 et (CE) no 216/2008 du Parlement européen et du Conseil ainsi que le règlement (CEE) no 3922/91 du Conseil, version du JO L 212 du 22.8.2018, p. 1.
+[^104]: RS 0.748.0
+[^105]: La liste des pays concernés peut être consultée sur le site Internet de l’OACI: www.icao.int > Au sujet de l’OACI > Liste – États membres de l’OACI.
+[^106]: Directive 2007/46/CE du Parlement européen et du Conseil du 5 septembre 2007 établissant un cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des composants et des entités techniques destinés à ces véhicules (directive-cadre), JO L 263 du 9.10.2007, p. 1; modifiée en dernier lieu par le règlement (UE) 2017/1347, JO L 192 du 24.7.2017, p. 1.
+[^107]: RS 817.02
+[^108]: Règlement (CE) no 726/2004 du Parlement européen et du Conseil du 31 mars 2004 établissant des procédures communautaires pour l’autorisation et la surveillance en ce qui concerne les médicaments à usage humain et à usage vétérinaire, et instituant une Agence européenne des médicaments, JO L 136 du 30.4.2004, p. 1; modifié en dernier lieu par le règlement (UE) no 1027/2012, JO L 316 du 14.11.2012, p. 38.
+[^109]: Directive 2001/82/CE du Parlement européen et du Conseil du 6 novembre 2001 instituant un code communautaire relatif aux médicaments vétérinaires, JO L 311 du 28.11.2001, p. 1; modifiée en dernier lieu par le règlement (CE) no 596/2009, JO L 188 du 18.7.2009, p. 14.
+[^110]: Directive 2001/83/CE du Parlement européen et du Conseil du 6 novembre 2001 instituant un code communautaire relatif aux médicaments à usage humain, JO L 311 du 28.11.2001, p. 67; modifiée en dernier lieu par le règlement (UE) 2017/745, JO L 117 du 5.5.2017, p. 1.
+[^111]: RS 812.213
+[^112]: RS 812.21
+[^113]: RS 817.02
+[^114]: JOCE L 104 du 8.4.2004, p. 1, modifiée en dernier lieu par le R (CE) no 907/2006 de la Commission, du 20 juin 2006 (JOCE L 168 du 21.6.2006, p. 5). Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être retirés contre acquittement des frais ou consultés gratuitement auprès de l’organe de réception des notifications, 3003 Berne; ils peuvent également être téléchargés à l’adresse www.cheminfo.ch .
+[^115]: Union internationale de chimie pure et appliquée.
+[^116]: International Nomenclature of Cosmetic Ingredients
+[^117]: Règlement (CE) no 1223/2009 du Parlement européen et du Conseil du 30 novembre 2009 relatif aux produits cosmétiques, JO L 342 du 22.12.2009, p. 59; modifié en dernier lieu par le règlement (UE) no 358/2014, JO L 107 du 10.4.2014, p. 5.
+[^118]: RS 813.11
+[^119]: Nomenclature internationale des ingrédients des produits de beauté (International Nomenclature of Cosmetic Ingredients).
+[^120]: RS 813.12
+[^121]: JOCE L 104 du 8.4.2004, p. 1, modifiée en dernier lieu par le Règlement (CE) no 551/2009 de la Commission, du 25 juin 2009 (JOCE L 164 du 26.6.2009, p. 3). Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être retirés contre acquittement des frais ou consultés gratuitement auprès de l’organe de réception des notifications, 3003 Berne; ils peuvent également être téléchargés à l’adresse www.cheminfo.ch .
+[^122]: Union internationale de chimie pure et appliquée.
+[^123]: International Nomenclature of Cosmetic Ingredients
+[^124]: Règlement (CE) no 1223/2009 du Parlement européen et du Conseil du 30 novembre 2009 relatif aux produits cosmétiques, JO L 342 du 22.12.2009, p. 59; modifié en dernier lieu par le règlement (UE) no 358/2014, JO L 107 du 10.4.2014, p. 5.
+[^125]: RS 813.11
+[^126]: Nomenclature internationale des ingrédients des produits de beauté (International Nomenclature of Cosmetic Ingredients).
+[^127]: RS 813.12
+[^128]: RS 812.213
+[^129]: RS 814.318.142.1
+[^130]: Règlement (UE) no 517/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version du JO L 150 du 20.5.2014, p. 195.
+[^131]: RO 2012 6161
+[^132]: RS 0.814.011
+[^133]: RS 813.12
+[^134]: RS 813.11
+[^135]: En vigueur depuis le 1er déc. 2020 (RO 2019 1495).
+[^136]: RS 814.201
+[^137]: La brochure peut être obtenue auprès d’Agridea 1000 Lausanne 6.
+[^138]: RS 916.161
+[^139]: La liste des Parties peut être obtenue contre paiement ou consultée gratuitement auprès de l’OFEV, 3003 Berne; elle peut également être téléchargée à l’adresse www.pic.int > Les pays > État des ratifications.
+[^140]: RS 0.916.21
+[^141]: RS 813.11
+[^142]: RS 631.0
+[^143]: RS 814.82
+[^144]: RS 916.171
+[^145]: RS 814.201
+[^146]: La brochure peut être obtenue auprès d’Agridea 1000 Lausanne 6.
+[^147]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch .
+[^148]: RS 0.741.621
+[^149]: Règlement (UE) 2019/1009 du Parlement européen et du Conseil du 5 juin 2019 établissant les règles relatives à la mise à disposition sur le marché des fertilisants UE, modifiant les règlements (CE) no 1069/2009 et (CE) no 1107/2009 et abrogeant le règlement (CE) no 2003/2003, JO L 170 du 25.6.2019, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2024/2770, JO L, 2024/2770, 28.10.2024.
+[^150]: Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en dernier lieu par le règlement (UE) 2023/2055, JO L 238 du 27.9.2023, p. 67.
+[^151]: RS 817.0
+[^152]: RS 916.307
+[^153]: RS 812.21
+[^154]: Al. 1, 2 et 4: entrent en vigueur le 1er déc. 2026 Al. 3: entre en vigueur le 17 oct. 2031 (RO 2025 747)
+[^155]: Entre en vigueur le 1er janvier 2033 (RO 2025 747).
+[^156]: Voir la note relative à l’annexe 1.4, ch. 3.1, al. 2.
+[^157]: Voir la note relative à l’annexe 1.16, ch. 4.3, al. 1, let. a.
+[^158]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch .
+[^159]: Règlement (UE) 2018/858 du Parlement européen et du Conseil du 30 mai 2018 relatif à la réception et à la surveillance du marché des véhicules à moteur et de leurs remorques, ainsi que des systèmes, composants et entités techniques distinctes destinés à ces véhicules, modifiant les règlements (CE) no 715/2007 et (CE) no 595/2009 et abrogeant la directive 2007/46/CE, JO L 151 du 14.6.2018, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2022/2236, JO L 296 du 16.11.2022, p. 1.
+[^160]: Règlement (UE) no 167/2013 du Parlement européen et du Conseil du 5 février 2013 relatif à la réception et à la surveillance du marché des véhicules agricoles et forestiers, JO L 60 du 2.3.2013, p. 1; modifié en dernier lieu par le règlement (UE) 2019/519, JO L 91 du 29.3.2019, p. 42.
+[^161]: Règlement (UE) no 168/2013 du Parlement européen et du Conseil du 15 janvier 2013 relatif à la réception et à la surveillance du marché des véhicules à deux ou trois roues et des quadricycles, JO L 60 du 2.3.2013, p. 52; modifié en dernier lieu par le règlement (UE) 2020/1694, JO L 381 du 13.11.2020, p. 4.
+[^162]: RS 817.02
+[^163]: RS 817.02
+[^164]: RS 812.21
+[^165]: RS 916.161
+[^166]: RS 813.12
+[^167]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour, www.snv.ch .
+[^168]: Ces normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
+[^169]: Le renvoi a été adapté au 1er juin 2019 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^170]: Règlement (UE) no 517/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version du JO L 150 du 20.5.2014, p. 195.
+[^171]: RO 2015 2367
+[^172]: En vigueur jusqu’au 31 déc. 2029 (RO 2020 5125).
+[^173]: RS 814.610
+[^174]: RO 2005 2917
+[^175]: RO 2011 113
+[^176]: RS 0.814.011
+[^177]: RS 632.10
+[^178]: RS 0.814.021
+[^179]: RS 0.814.021.1
+[^180]: RS 0.814.021.2
+[^181]: RS 0.814.021.3
+[^182]: RS 0.814.021.4
+[^183]: Règlement (UE) no 517/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version du JO L 150 du 20.5.2014, p. 195.
+[^184]: RO 2011 113
+[^185]: RS 0.814.011
+[^186]: Directive 67/548/CEE du Conseil du 27 juin 1967 concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.1967, p. 1; modifiée en dernier lieu par la directive 2009/2/CE, JO L 11 du 16.1.2009, p. 6.
+[^187]: Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16.12.2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; dans la version visée à l’annexe 2, ch. 1, de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim).
+[^188]: JO L 147 du 9.6.1975, p. 40; modifiée en dernier lieu par le R (CE) no 219/2009, JO L 87 du 31.3.2009, p. 109.
+[^189]: RS 814.318.142.1
+[^190]: RS 734.27
+[^191]: Directive 2012/19/UE du Parlement européen et du Conseil du 4 juillet 2012 relative aux déchets d’équipements électriques et électroniques, JO L 197 du 24.7.2012, p. 38. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être téléchargés à l’adresse www.cheminfo.ch .
+[^192]: Directive 2006/66/CE du Parlement européen et du Conseil du 6 sept. 2006 relative aux piles et accumulateurs ainsi qu’aux déchets de piles et d’accumulateurs et abrogeant la directive 91/157/CEE, JOCE L 266 du 26.9.2006, p. 1; modifiée en dernier lieu par la Directive 2008/103/CE, JOCE L 327 du 5.12.2008, p. 7.
+[^193]: R (UE) no 1103/2010 de la Commission du 29 nov. 2010 établissant, conformément à la directive 2006/66/CE du Parlement européen et du Conseil, des règles relatives au marquage de la capacité des piles secondaires (rechargeables) et accumulateurs portables et des piles et accumulateurs automobiles, JO L 313 du 30.11.2010, p. 3.
+[^194]: RS 814.610
+[^195]: R (CE) no 1272/2008 du Parlement européen et du Conseil du 16 déc. 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le R (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le R (UE) no 618/2012, JO L 179 du 11.7.2012, p. 3.
+[^196]: Directive 1999/45/CE du Parlement européen et du Conseil du 31 mai 1999 concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses, JO L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par le R (CE) no 1272/2008, JO L 83 du 30.3.2011, p. 1.
+[^197]: Directive 67/548/CEE du Conseil du 27 juin 1967 concernant le rapprochement des dispositions législatives, réglementaires et administratives relatives à la classification, l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.1967, p. 1, modifiée en dernier lieu par la directive 2009/2/CE, JO L 11 du 16.1.2009, p. 6.
+[^198]: RS 817.02
+[^199]: Directive 69/493/CEE du Conseil du 15 décembre 1969 concernant le rapprochement des législations des États membres relatives au verre cristal, JO L 326 du 29.12.1969, p. 36; modifiée en dernier lieu par la directive 2006/96/CE, JO L 363 du 20.12.2006, p. 81.
+[^200]: JOCE L 365 du 31.12.1994, p. 10. Les textes des actes de l’UE mentionnés dans la présente annexe peuvent être téléchargés à l’adresse www.cheminfo.ch .
+[^201]: Directive 2000/53/CE du Parlement européen et du Conseil du 18 septembre 2000 relative aux véhicules hors d’usage, version du JO L 269 du 21.10.2000, p. 34.
+[^202]: Directive 2007/46/CE du Parlement européen et du Conseil, du 5 septembre 2007 établissant un cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des composants et des entités techniques destinés à ces véhicules, JO L 263 du 9.10.2007, p. 1; modifiée en dernier lieu par le règlement (UE) 2015/45, JO L 9 du 15.1.2015, p. 1.
+[^203]: Directive 2000/53/CE du Parlement européen et du Conseil du 18 septembre 2000 relative aux véhicules hors d’usage, JO L 269 du 21.10.2000, p. 34; modifiée en dernier lieu par la directive déléguée (UE) 2023/544, JO L 73 du 10.3.2023, p. 5.
+[^204]: Voir la note du ch. 5.3, al. 1.
+[^205]: Voir la note du ch. 5.3, al. 1.
+[^206]: Voir la note relative au ch. 5.3, al. 1.
+[^207]: Voir la note relative à l’annexe 2.9, ch. 1.1, al. 6, let. b.
+[^208]: RS 813.12
+[^209]: RS 812.21
+[^210]: RS 817.02
+[^211]: Voir la note relative à l’annexe 1.16, ch. 4.3, al. 1, let. a.
+[^212]: Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la directive (UE) 2017/2102, JO L 305 du 21.11.2017, p. 8.
+[^213]: Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la directive déléguée (UE) 2015/863 de la Commission, JO L 137 du 4.6.2015, p. 10.
+[^214]: Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la directive déléguée (UE) 2023/1526, JO L 185 du 24.7.2023, p. 26.
+[^215]: D no 768/2008/CE du Parlement européen et du Conseil du 9 juil. 2008 relative à un cadre commun pour la commercialisation des produits et abrogeant la D 93/465/CEE du Conseil, JO L 218 du 13.8.2008, p. 82.
+[^216]: Voir la note du ch. 1, al. 1.
+[^217]: Voir la note du ch. 1, al. 1.
+[^218]: Directive 2002/95/CE du Parlement européen et du Conseil du 27 janvier 2003 relative à la limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 37 du 13.2.2003, p. 19; modifiée en dernier lieu par la décision 2011/534/UE, JO L 234 du 10.9.2011, p. 44; abrogée par la directive 2011/65/UE, JO L 174 du 1.7.2011, p. 88.
+[^219]: Voir la note relative au ch. 1, al. 1.
