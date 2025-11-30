@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-350-20250701-fr-xml-1.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2010-350-20251201-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>réglant la mise sur le marché de produits fabriqués selon des p
 
 (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)
 
-du 19 mai 2010 (État le 1<sup>er</sup> juillet 2025)
+du 19 mai 2010 (État le 1<sup>er</sup> décembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -49,7 +49,7 @@ Font exception au principe fixé à l’art. 16*a*, al. 1, LETC:
   - 1. les peintures et les vernis contenant du plomb ainsi que les produits traités avec ces peintures et vernis (annexe 2.8 de l’O du 18 mai 2005 sur la réduction des risques liés aux produits chimiques, ORRChim[^2]),
   - 2.[^3] …
   - 3.[^4] les substances et les préparations dangereuses dont l’étiquette ne fait pas mention du fabricant conformément à l’art. 10, al. 3, let. a, de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)[^5], de même que les substances et les préparations visées à l’art. 19 OChim dont la fiche de données de sécurité n’est pas conforme à l’annexe 2, ch. 3.2, OChim,
-  - 4.[^6] les substances stables dans l’air ainsi que les préparations et les produits qui ne satisfont pas aux exigences énoncées aux annexes 1.5, 2.3, 2.9, 2.10, 2.11 et 2.12 ORRChim,
+  - 4.[^6] les substances stables dans l’air ainsi que les préparations et les produits qui ne satisfont pas aux exigences énoncées aux annexes 1.5, 2.3, 2.9 à 2.12 et 2.19 ORRChim,
   - 5. le bois et les matériaux en bois qui ne satisfont pas aux exigences énoncées aux annexes 2.4, ch. 1, et 2.17 ORRChim,
   - 6. les lessives et les produits de nettoyage contenant des phosphates ou des constituants difficilement dégradables (agents complexants) visés aux annexes 2.1, ch. 2, al. 1, let. a à d, et 2.2, ch. 2, al. 1, let. a et b, ORRChim;
 - b.
@@ -329,7 +329,7 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^3]: Abrogé par le ch. II 2 de l’O du 17 avr. 2019, avec effet au 1er juin 2019 (RO 2019 1495).
 [^4]: Nouvelle teneur selon l’annexe 6 ch. 9 de l’O du 5 juin 2015 sur les produits chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
 [^5]: RS 813.11
-[^6]: Nouvelle teneur selon le ch. II 2 de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
+[^6]: Nouvelle teneur selon le ch. II de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 747).
 [^7]: Abrogé par l’annexe ch. 3 de l’O du 27 mai 2020, avec effet au 1er juil. 2020 (RO 2020 2229).
 [^8]: Abrogé par l’annexe 2 ch. II 12 de l’O du 15 sept. 2017 sur l’alcool, avec effet au 1er janv. 2018 (RO 2017 5161).
 [^9]: Abrogés par l’annexe 4 ch. II 8 de l’O du 28 août 2024 sur les produits du tabac, avec effet au 1er oct. 2024 (RO 2024 491, 509).

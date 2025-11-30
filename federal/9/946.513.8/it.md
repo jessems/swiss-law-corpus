@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)"
 short: "OIPPE"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2010-350-20250701-it-xml-1.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2010-350-20251201-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’immissione in commercio di prodotti fabbricati conf
 
 (Ordinanza sull’immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)
 
-del 19 maggio 2010 (Stato 1° luglio 2025)
+del 19 maggio 2010 (Stato 1° dicembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -49,7 +49,7 @@ Costituiscono deroghe al principio di cui all’articolo 16*a* capoverso 1 LOTC:
   - 1. pitture e lacche al piombo nonché prodotti con esse trattati (all. 2.8 dell’O del 18 mag. 2005[^2] sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim),
   - 2.[^3] ...
   - 3.[^4] sostanze e preparati pericolosi che non recano sull’etichetta l’indicazione del fabbricante secondo l’articolo 10 capoverso 3 lettera a dell’ordinanza del 5 giugno 2015[^5] sui prodotti chimici (OPChim), nonché sostanze e preparati secondo l’articolo 19 OPChim le cui schede di dati di sicurezza non contengono tutti i dati di cui all’allegato 2 numero 3.2 OPChim,
-  - 4.[^6] sostanze stabili nell’aria nonché preparati e prodotti che non soddisfano le esigenze di cui agli allegati 1.5, 2.3, 2.9, 2.10, 2.11 e 2.12 ORRPChim,
+  - 4.[^6] sostanze stabili nell’aria nonché preparati e prodotti che non soddisfano le esigenze di cui agli allegati 1.5, 2.3, 2.9–2.12 e 2.19 ORRPChim,
   - 5. legno e materiali legnosi che non soddisfano le esigenze di cui all’allegato 2.4 numero 1 e all’allegato 2.17 ORRPChim,
   - 6. detersivi e prodotti di pulizia che contengono fosfati o componenti difficilmente degradabili (complessanti) secondo l’allegato 2.1 numero 2 capoverso 1 lettere a–d nonché l’allegato 2.2 numero 2 capoverso 1 lettere a e b ORRPChim;
 - b.
@@ -329,7 +329,7 @@ Le ordinanze qui appresso sono modificate come segue:
 [^3]: Abrogato dalla cifra II n. 2 dell’O del 17 apr. 2019, con effetto dal 1° giu. 2019 (RU 2019 1495).
 [^4]: Nuovo testo giusta l’all. 6 n. 9 dell’O del 5 giu. 2015 sui prodotti chimici in vigore dal 1° lug. 2015 (RU 2015 1903).
 [^5]: RS 813.11
-[^6]: Nuovo testo giusta la cifra II n. 2 dell’O del 17 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1495).
+[^6]: Nuovo testo giusta la cifra II dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 747).
 [^7]: Abrogato dall’all. n. 3 dell’O del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2229).
 [^8]: Abrogato dall’all. 2 cifra II n. 12 dell’O del 15 set. 2017 sull’alcol, con effetto dal 1° gen. 2018 (RU 2017 5161).
 [^9]: Abrogati dall’all. 4 cifra II n. 8 dell’O del 28 ago. 2024 sui prodotti del tabacco, con effetto dal 1° ott. 2024 (RU 2024 491, 509).
