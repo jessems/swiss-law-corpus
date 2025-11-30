@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "130.11"
 title: "Justizreglement"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224277/fr"
+version: "2025-12-01"
+source: "https://www.lexfind.ch/tolv/256359/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6324"
 format: "pdf"
 ---
 
 130.11
 Règlement sur la justice (RJ)
-du 30.11.2010 (version entrée en vigueur le 01.01.2023)
+du 30.11.2010 (version entrée en vigueur le 01.12.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu le code du 19 décembre 2008 de procédure civile (CPC);
@@ -146,7 +146,10 @@ Art. 9
 
 Justice – R
 
-2 Tarifs
+2
+
+Tarifs
+
 2.1
 2.1.1
 
@@ -268,9 +271,10 @@ Ils sont fixés, conformément à la présente section, par le greffe et doivent
 en règle générale, être acquittés immédiatement par les requérants et requérantes; ceux-ci peuvent demander que le montant en soit inscrit sur l'acte.
 3
 Les émoluments encaissés par les greffes sont acquis à l'Etat.
-2.1.2 Tribunal cantonal et autorités judiciaires d'arrondissement
+2.1.2
 2.1.2.1
 
+Tribunal cantonal et autorités judiciaires d'arrondissement
 Emoluments de justice
 
 Art. 18
@@ -580,6 +584,7 @@ Lorsqu'ils effectuent des déplacements en dehors des heures ordinaires de
 travail, ils ont droit à une indemnité forfaitaire supplémentaire:
 a) de 25 francs pour les déplacements entrepris entre 19 et 22 heures ou un
 samedi;
+
 12
 
 130.11
@@ -732,10 +737,11 @@ Art. 61a Recours
 Les décisions de fixation sont susceptibles de recours au Tribunal cantonal,
 conformément aux codes de procédure civile et de procédure pénale.
 2.5
+2.5.1
 
 Dépens en matière civile (art. 124 LJ et 96 CPC)
+Champ d'application
 
-2.5.1 Champ d'application
 Art. 62
 1
 Les dispositions suivantes règlent la fixation des honoraires et débours
@@ -745,6 +751,7 @@ Elles sont applicables par analogie en matière de protection de l'enfant et de
 l'adulte.
 3
 Elles sont également applicables par analogie aux dépens alloués par les organes de la justice civile statuant sur des litiges relevant du droit de la poursuite; les tarifs spéciaux sont réservés.
+
 15
 
 130.11
@@ -771,7 +778,7 @@ nécessaire à la conduite du procès dans des circonstances ordinaires ainsi qu
 des intérêts en jeu.
 4
 Les montants mentionnés dans la présente section ne comprennent pas la
-taxe sur la valeur ajoutée; celle-ci sera indiquée séparément dans la liste présentée par l'avocat ou l'avocate et dans la décision de fixation.
+taxe sur la valeur ajoutée; celle-ci sera indiquée séparément dans la liste pré sentée par l'avocat ou l'avocate et dans la décision de fixation.
 Art. 64
 Fixation globale
 1
@@ -781,7 +788,9 @@ a) les affaires contentieuses de la compétence du ou de la juge unique, à
 l'exception de celles qui lui sont attribuées par l'article 56 de la loi du 28
 février 1986 sur le registre foncier: indemnité maximale de 6000 francs;
 b) les affaires traitées en procédure simplifiée dont la valeur litigieuse ne
-dépasse pas 30'000 francs: indemnité maximale de 6000 francs;
+dépasse pas 30'000 francs, à l'exception des procédures de divorce (art.
+274 ss du code de procédure civile): indemnité maximale de 6000
+francs;
 c) les affaires où l'autorité de protection de l'enfant et de l'adulte alloue des
 dépens: indemnité maximale de 3000 francs;
 d) l'intervention civile au procès pénal:
@@ -797,23 +806,22 @@ les recours contre les jugements rendus en procédure simplifiée: la
 même indemnité maximale qu'en première instance;
 g) les recours au sens des articles 103, 110 et 319 let. b CPC: indemnité
 maximale de 3000 francs;
-h) …
 16
 
 130.11
 
 Justice – R
 
+h) …
+2
 L'autorité de fixation (art. 72) peut augmenter ces montants jusqu'à leur
 double si des circonstances particulières le justifient; l'indemnité globale ne
 peut toutefois être supérieure à celle qui aurait été allouée en cas de fixation
 détaillée.
-2
-
 Art. 65
 Fixation détaillée – Base
 1
-Dans les causes autres que celles qui sont visées à l'article 64 du présent règlement, la fixation des honoraires dus à titre de dépens a lieu sur la base d'un
+Dans les causes autres que celles qui sont visées à l'article 64 du présent rè glement, la fixation des honoraires dus à titre de dépens a lieu sur la base d'un
 tarif horaire de 250 francs. L'article 66 ci-après est réservé.
 Art. 66
 Fixation détaillée – Supplément
@@ -1174,7 +1182,7 @@ l'arrêté du 8 juillet 1986 concernant les cartes de légitimation pour magistr
 11. le tarif du 17 décembre 1991 des frais de procédure et des indemnités
 en matière de juridiction administrative (RSF 150.12);
 12. l'arrêté du 16 août 1989 sur le placement d'enfants (RSF 212.3.85);
-13. l'arrêté du 14 juin 2000 relatif à l'assistance judiciaire en matière de privation de liberté à des fins d'assistance (RSF 212.5.52);
+13. l'arrêté du 14 juin 2000 relatif à l'assistance judiciaire en matière de pri vation de liberté à des fins d'assistance (RSF 212.5.52);
 14. le règlement du 9 décembre 1986 d'exécution de la loi sur le registre
 foncier (RSF 214.5.11);
 15. l'arrêté du 26 septembre 1988 établissant le contrat-type de travail dans
@@ -1193,6 +1201,7 @@ Justice – R
 16.
 
 17.
+
 18.
 19.
 20.
@@ -1207,6 +1216,7 @@ Justice – R
 29.
 30.
 31.
+
 32.
 
 l'arrêté du 25 avril 1972 concernant les personnes compétentes pour former opposition à l'encontre des commandements de payer notifiés à
@@ -1250,16 +1260,20 @@ Justice – R
 33.
 34.
 35.
+
 36.
+
 37.
 38.
 39.
 40.
+
 41.
 42.
 43.
 44.
 45.
+
 46.
 47.
 48.
@@ -1607,6 +1621,7 @@ Elément touché
 06.12.2022
 06.12.2022
 06.12.2022
+10.11.2025
 
 Art. 64
 Art. 22
@@ -1617,6 +1632,7 @@ Art. 52
 Art. 53
 Art. 54
 Art. 55
+Art. 64 al. 1, b)
 
 Type de
 modification
@@ -1629,6 +1645,7 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
 
 Entrée en
 vigueur
@@ -1641,6 +1658,7 @@ vigueur
 01.01.2023
 01.01.2023
 01.01.2023
+01.12.2025
 
 Source (ROF depuis 2002)
 
@@ -1679,7 +1697,6 @@ vigueur
 01.01.2023
 01.01.2023
 01.01.2023
-01.07.2015
 
 Source (ROF depuis 2002)
 
@@ -1692,6 +1709,7 @@ Source (ROF depuis 2002)
 2022_125
 2022_125
 2022_125
+2025_085
 
 Tableau des modifications – Par article
 Elément touché
@@ -1728,7 +1746,6 @@ Art. 52
 Art. 53
 Art. 54
 Art. 55
-Art. 57
 
 Type de
 modification
@@ -1765,7 +1782,6 @@ abrogé
 abrogé
 abrogé
 abrogé
-modifié
 
 Adoption
 30.11.2010
@@ -1801,7 +1817,6 @@ Adoption
 06.12.2022
 06.12.2022
 06.12.2022
-22.06.2015
 
 29
 
@@ -1838,18 +1853,19 @@ Adoption
 2022_125
 2022_125
 2022_125
-2015_057
 
 130.11
 
 Justice – R
 Elément touché
+Art. 57
 Art. 58
 Art. 61a
 Art. 62
 Art. 64
 Art. 64
 Art. 64
+Art. 64 al. 1, b)
 Art. 65
 Art. 68
 Art. 69
@@ -1872,7 +1888,9 @@ Annexe 1
 Type de
 modification
 modifié
+modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -1899,10 +1917,12 @@ contenu modifié
 Adoption
 22.06.2015
 22.06.2015
+22.06.2015
 18.12.2012
 18.12.2012
 22.06.2015
 14.03.2016
+10.11.2025
 22.06.2015
 22.06.2015
 22.06.2015
@@ -1928,10 +1948,12 @@ Entrée en
 vigueur
 01.07.2015
 01.07.2015
+01.07.2015
 01.01.2013
 01.01.2013
 01.07.2015
 01.07.2015
+01.12.2025
 01.07.2015
 01.07.2015
 01.07.2015
@@ -1954,10 +1976,12 @@ vigueur
 Source (ROF depuis 2002)
 2015_057
 2015_057
+2015_057
 2012_129
 2012_129
 2015_057
 2016_038
+2025_085
 2015_057
 2015_057
 2015_057
