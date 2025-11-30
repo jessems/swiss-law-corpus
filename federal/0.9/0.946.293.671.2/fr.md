@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/1073"
 title: "Accord temporaire du 14 décembre 2020 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord sur la mobilité des fournisseurs de services (avec annexes et échange de lettres)"
 short: "AMFS"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1073/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1073-20221201-fr-xml-4.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1073/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1073-20251201-fr-xml.xml"
 format: "akn"
 ---
 
@@ -26,7 +26,7 @@ Appliqué provisoirement dès le 1<sup>er</sup> janvier 2021
 
 Entré en vigueur par échange de notes le 1<sup>er</sup> décembre 2022[^1]
 
-(État le 1<sup>er</sup> décembre 2022)
+(État le 1<sup>er</sup> décembre 2025)
 
 La Confédération suisse (la «Suisse»)<br>et<br>le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord (le «Royaume-Uni»), dénommés collectivement les «Parties»;
 
@@ -486,7 +486,7 @@ Je saisis l’occasion pour vous réitérer, Madame la Ministre, l’assurance d
 [^5]: RS 0.946.293.671
 [^6]: Pour la Suisse, les mesures ayant trait au travail se réfèrent aux mesures en vigueur dans le secteur et le lieu de l’activité et fixées par les lois, réglementations et conventions collectives (en ce qui concerne la rémunération, la durée du travail, etc.).
 [^7]: Le seul fait d’exiger un visa pour les personnes physiques de certains pays et non d’autres n’est pas considéré comme annulant ou compromettant les avantages découlant du présent chapitre.
-[^8]: Par échange de notes des 14 et 17 nov. 2022, en vigueur depuis le 1er déc. 2022, les Parties ont convenu de prolonger l’accord jusqu’au 31 déc. 2025, à moins qu’elles n’en conviennent autrement (RO 2022 717).
+[^8]: L’Ac. a été prolongé jusqu’au 31 déc. 2025 par l’échange de notes des 14 et 17 nov. 2022 (RO 2022 717), puis jusqu’au 31 déc. 2029 par l’échange de notes du 21 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 693).
 [^9]: Le contrat de fourniture de services visé à l’al. (a)(iii) doit être conforme aux exigences prévues par les lois et réglementations en vigueur au lieu de son exécution.
 [^10]: Le contrat de fourniture de services visé à l’al. (b)(iii) doit être conforme aux exigences prévues par les lois et réglementations en vigueur au lieu de son exécution.
 [^11]: Expérience professionnelle obtenue après avoir atteint l’âge de la majorité.
