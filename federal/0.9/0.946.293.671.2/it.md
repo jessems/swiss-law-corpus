@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/1073"
 title: "Accordo temporaneo del 14 dicembre 2020 tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del nord sulla mobilità dei prestatori di servizi (con allegati e scambio de lettere)"
 short: "AMPS"
 lang: "it"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1073/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2020-1073-20221201-it-xml-4.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1073/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2020-1073-20251201-it-xml.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Accordo temporaneo<br>tra la Confederazione Svizzera e il Regno Unito di Gran Br
 
 Concluso il 14 dicembre 2020<br>Applicato provvisoriamente dal 1° gennaio 2021<br>Entrato in vigore mediante scambio di note il 1° dicembre 2022[^1]
 
-(Stato 1° dicembre 2022)
+(Stato 1° dicembre 2025)
 
 La Confederazione Svizzera («Svizzera»)<br>e <br>il Regno Unito di Gran Bretagna e Irlanda del Nord <br>(«Regno Unito»),
 
@@ -481,7 +481,7 @@ Colgo l’occasione, Onorevole Ministra, per rinnovarle l’espressione della mi
 [^5]: RS 0.946.293.671
 [^6]: Per la Svizzera le misure in materia di lavoro si riferiscono alle misure prevalenti nei settori e nei luoghi d’attività previsti dalle leggi, dalle regolamentazioni e dai contratti collettivi (relativamente a remunerazione, orari di lavoro, ecc.).
 [^7]: Il solo fatto di richiedere un visto per le persone fisiche di un determinato Paese, e non per quelle di altri Paesi, non va interpretato nel senso di annullare né compromettere i vantaggi derivanti dalle disposizioni del presente capitolo.
-[^8]: Mediante scambio di note del 14 e 17 nov. 2022, in vigore dal 1° dic. 2022, le parti hanno convenuto di prorogare l’Acc. fino al 31 dic, 2025, a meno che queste non convengano altrimenti (RU 2022 717).
+[^8]: Mediante scambio di note dei 14 e 17 nov. 2022 le parti hanno convenuto di prorogare l’Acc. fino al 31 dic. 2025 (RU 2022 717) e mediante scambio di note del 21 ott. 2025 hanno convenuto di prorogare l’Acc. fino al 31 dic. 2029 (2025 693).
 [^9]: Il contratto di prestazione di servizi di cui alla lettera a) punto iii) deve essere conforme alle prescrizioni legislative e regolamentari applicabili nel luogo in cui il contratto viene eseguito.
 [^10]: Il contratto di prestazione di servizi di cui alla lettera b) punto iii) deve essere conforme alle prescrizioni legislative e regolamentari applicabili nel luogo in cui il contratto viene eseguito.
 [^11]: L’esperienza professionale deve essere stata acquisita dopo aver raggiunto la maggiore età.
