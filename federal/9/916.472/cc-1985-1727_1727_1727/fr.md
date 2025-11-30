@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordonnance du 30 octobre 1985 concernant les émoluments perçus par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l'OSAV)"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20250101-fr-xml-3.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20251201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>concernant les émoluments perçus <br>par l’Office fédéral de
 
 (Ordonnance sur les émoluments de l’OSAV, OEmol-OSAV)[^1]
 
-du 30 octobre 1985 (État le 1<sup>er</sup> janvier 2025)
+du 30 octobre 1985 (État le 1<sup>er</sup> décembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -243,24 +243,45 @@ Pour l’agrément d’un laboratoire de diagnostic, de même que pour la révoc
 
 Pour l’utilisation du système d’information eCert, l’OSAV prélève auprès des exportateurs un émolument de 30 francs par certificat sanitaire établi.
 
-## Section 10[^77] Homologation des produits phytosanitaires
+## Section 10[^77] Homologation de produits phytosanitaires et approbation d’organismes utiles
 
-###### Art. 24c
+###### Art. 24c Émoluments pour l’homologation de produits phytosanitaires, pour les permissions de vente et pour les certificats
 
-L’OSAV prélève les émoluments suivants pour les examens et contrôles visés dans l’ordonnance du 12 mai 2010 sur les produits phytosanitaires (OPPh)[^78]:
+Pour le traitement des demandes portant sur les produits phytosanitaires au sens de l’ordonnance du 20 août 2025 sur les produits phytosanitaires (OPPh)[^78], l’OSAV perçoit les émoluments suivants:
 
-|  | Fr. |
-|---|---|
-| a. Traitement d’une demande d’autorisation d’un produit phytosanitaire pour laquelle les documents visés aux annexes 5 et 6 OPPh doivent être produits (art. 21, al. 1 à 5, OPPh) | <br>2500.– |
-| b. Traitement d’une demande d’autorisation d’un produit phytosanitaire pour laquelle tous les documents visés à l’annexe 6 OPPh doivent être produits (art. 21, al. 1 à 4, OPPh) | <br>1400.– |
-| c. Traitement d’une demande d’autorisation d’un produit phytosanitaire pour laquelle seulement une partie des documents visés à l’annexe 6 OPPh doit être produite (art. 21, al. 7, OPPh) | 400.– à 1000.– |
-| d. Octroi d’une autorisation pour laquelle des informations concernant un produit phytosanitaire identique, provenant d’un précédent requérant, ont été utilisées avec son consentement (art. 22 OPPh) | 400.– |
-| e. Essais et analyses dans le cadre de l’examen d’une demande (art. 24, al. 3, OPPh): |  |
-| 1. analyses chimiques et physico-chimiques | 30.– à 500.– |
-| 2. essais biologiques | 1900.– à 11 000.– |
-| f. Établissement de certificats (art. 20 OPPh) | 60.– |
-| g. Octroi d’une permission de vente (art. 43 OPPh) | 200.– |
-| h. Traitement d’une demande d’homologation de produits phytosanitaires homologués à l’étranger qui correspondent à des produits phytosanitaires autorisés en Suisse (art. 36, al. 3, OPPh) | 50.– |
+|  | **Fr.** |  |
+|---|---|---|
+|  |  | Les substances <br>actives contenues <br>dans le produit <br>phytosanitaire sont des substances actives à faible risque |
+| a. traitement d’une demande d’homologation d’un produit phytosanitaire | 20 000 | 10 000 |
+| b. traitement d’une demande d’homologation simplifiée d’un produit phytosanitaire (art. 16 OPPh) | 12 000 | 6000 |
+| c. traitement d’une demande de modification de l’homologation en raison d’une modification de la composition du produit phytosanitaire homologué: «significant change» | 5000 | 2500 |
+| d. traitement d’une demande de modification de l’homologation simplifiée (art. 16 OPPh) en raison d’une modification de la composition du produit phytosanitaire homologué: «significant change» | 3000 | 1500 |
+| e. traitement d’une demande de modification de l’homologation en raison d’une modification de la composition du produit phytosanitaire homologué: «non-significant change» | 1000 | 500 |
+| f. traitement d’une demande de modification de l’homologation simplifiée (art. 16 OPPh) en raison d’une modification de la composition du produit phytosanitaire homologué: «non‑significant change» | 600 | 300 |
+| g. traitement d’une demande de modification de l’homologation en raison d’une modification de certains domaines d’évaluation comme la modification de la source de la substance active, de la classification ou de l’étiquetage | 600 | 300 |
+| h. traitement d’une demande d’extension de l’homologation à certains domaines d’utilisation, à l’exception de l’extension à des utilisations mineures au sens de l’art. 17 OPPhpar indication | 200 | 100 |
+| i. traitement d’une demande d’extension de l’homologation simplifiée (art. 16 OPPh) à certains domaines d’utilisation, à l’exception de l’extension à des utilisations mineures au sens de l’art. 17 OPPhpar indication | 100 | 50 |
+| j. traitement d’une demande d’extension de l’homologation à une utilisation mineure (art. 17 OPPh)par indication | 100 | 50 |
+| k. traitement d’une demande d’homologation d’urgencepar indication | 100 | 50 |
+| l. traitement d’une demande d’octroi d’une permission de vente | 200 | 200 |
+| m. traitement d’une demande de modification d’une permission de vente | 100 | 100 |
+| n. traitement d’une demande de modification administrative concernant une homologation ou une permission de vente, y compris de transfert de l’homologation à un nouveau titulaire | 100 | 100 |
+| o. contrôle de l’exhaustivité du dossier concernant les substances actives, phytoprotecteurs et synergistes considérés comme approuvés en vertu des art. 5 et 6 OPPh ou dont l’approbation a été renouvelée dans l’UE | 800 | 400 |
+| p. traitement d’une demande de renouvellement de l’homologation d’un produit phytosanitaire | 12 000 | 6000 |
+| q. traitement d’une demande de renouvellement de l’homologation simplifiée d’un produit phytosanitaire (art. 16 OPPh) | 7000 | 3500 |
+| r. traitement d’une demande d’homologation d’un produit phytosanitaire qui a été homologué dans un État membre de l’UE et qui correspond à un produit phytosanitaire homologué en Suisse (art. 48 OPPh)par produit phytosanitaire | 200 | 100 |
+| s. traitement d’une demande d’établissement d’un certificat au sens de l’art. 87 OPPh | 100 | 100 |
+
+###### Art. 24d Émoluments pour les organismes utiles
+
+Pour le traitement des demandes d’approbation d’organismes utiles, de renouvellement de l’approbation ou d’homologation d’urgence d’organismes utiles au sens de l’OPPh[^79], l’OSAV perçoit les émoluments suivants:
+
+|  | **Fr.** |  |
+|---|---|---|
+|  | Organismes utiles | Organismes utiles à faible risque |
+| a. traitement d’une demande d’approbation d’un organisme utile | 2000 | 800 |
+| b. traitement d’une demande de renouvellement de l’approbation d’un organisme utile | 1000 | 400 |
+| c. traitement d’une demande d’homologation d’urgencepar indication | 80 | 50 |
 
 # Chapitre 3 Dispositions finales
 
@@ -268,12 +289,16 @@ L’OSAV prélève les émoluments suivants pour les examens et contrôles visé
 
 Sont abrogés:
 
-- 1. l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral[^79];
-- 2. le tarif des taxes du 1<sup>er</sup> avril 1972 pour les visites vétérinaires à la frontière concernant le bétail d’estivage et d’hivernage exporté temporairement en République fédérale d’Allemagne ou en Autriche[^80].
+- 1. l’ordonnance du 13 juin 1977 concernant les taxes perçues par l’Office vétérinaire fédéral[^80];
+- 2. le tarif des taxes du 1<sup>er</sup> avril 1972 pour les visites vétérinaires à la frontière concernant le bétail d’estivage et d’hivernage exporté temporairement en République fédérale d’Allemagne ou en Autriche[^81].
 
 ###### Art. 26 Disposition transitoire
 
-L’ordonnance du 13 juin 1977[^81] reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
+L’ordonnance du 13 juin 1977[^82] reste applicable aux prestations fournies avant l’entrée en vigueur de la présente ordonnance.
+
+###### Art. 26a[^83] Disposition transitoire relative à la modification du 20 août 2025
+
+L’ancien droit reste applicable aux émoluments perçus pour les examens et contrôles visés à l’art. 24*c* de l’ancien droit[^84] si la demande a été déposée avant l’entrée en vigueur de la modification du 20 août 2025.
 
 ###### Art. 27 Entrée en vigueur
 
@@ -357,8 +382,11 @@ Annexe
 [^74]: Introduit par le ch. II 2 de l’O du 31 mai 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 267).
 [^75]: Nouvelle expression selon le ch. III 2 de l’O du 10 déc. 2021, en vigueur depuis le 1er fév. 2022 (RO 2021 926). Il a été tenu compte de cette mod. dans tout le texte.
 [^76]: Introduit par le ch. II 2 de l’O du 31 mai 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 267).
-[^77]: Introduite par l’annexe ch. 4 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
+[^77]: Introduite par l’annexe ch. 4 de l’O du 17 nov. 2021 (RO 2021 760). Nouvelle teneur selon le ch. I de l’O du 20 août 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 551).
 [^78]: RS 916.161
-[^79]: [RO 1977 1230; 1979 2634 art. 2 ch. 7; 1981 1248 art. 24 ch. 2; 1986 1408 art. 72 ch. 5]
-[^80]: [RO 1972 791]
-[^81]: [RO 1977 1230; 1979 2634 art. 2 ch. 7; 1981 1248 art. 24 ch. 2; 1986 1408 art. 72 ch. 5]
+[^79]: RS 916.161
+[^80]: [RO 1977 1230; 1979 2634 art. 2 ch. 7; 1981 1248 art. 24 ch. 2; 1986 1408 art. 72 ch. 5]
+[^81]: [RO 1972 791]
+[^82]: [RO 1977 1230; 1979 2634 art. 2 ch. 7; 1981 1248 art. 24 ch. 2; 1986 1408 art. 72 ch. 5]
+[^83]: Introduit par le ch. I de l’O du 20 août 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 551).
+[^84]: RO 2021 760
