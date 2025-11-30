@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/891"
 title: "Ordinanza del 4 dicembre 2015 sulla prevenzione e lo smaltimento dei rifiuti (Ordinanza sui rifiuti, OPSR)"
 short: "OPSR"
 lang: "it"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20250801/it/xml/fedlex-data-admin-ch-eli-cc-2015-891-20250801-it-xml-1.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/891/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2015-891-20251201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sulla prevenzione e lo smaltimento dei rifiuti
 
 (Ordinanza sui rifiuti, OPSR)
 
-del 4 dicembre 2015 (Stato 1° agosto 2025)
+del 4 dicembre 2015 (Stato 1° dicembre 2025)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 29, 30*a* lettera c, 30*b*capoverso 1, 30*c* capoverso 3, 30*d*lettera a, 30*h* capoverso 1, 39 capoverso 1, 45 e 46 capoverso 2 della legge del 7 ottobre 1983[^1] sulla protezione dell’ambiente (LPAmb);<br>visti gli articoli 9 capoverso 2 lettera c, 16 lettera c e 47 capoverso 1 della legge federale del 24 gennaio 1991[^2] sulla protezione delle acque,
+visti gli articoli 29, 30*a* lettera c, 30*b* capoverso 1, 30*c* capoverso 3, 30*d* capoversi 4 e 7, 30*h* capoverso 1, 39 capoverso 1, 45 e 46 capoverso 2 della legge del 7 ottobre 1983[^1] sulla protezione dell’ambiente (LPAmb); <br>visti gli articoli 9 capoverso 2 lettera c, 16 lettera c e 47 capoverso 1 della legge federale del 24 gennaio 1991[^2] sulla protezione delle acque,[^3]
 
 ordina:
 
@@ -42,25 +42,25 @@ La presente ordinanza regola la prevenzione e lo smaltimento dei rifiuti nonché
 
 Nella presente ordinanza s’intende per:
 
-- a.[^3]
+- a.[^4]
   *rifiuti urbani:*
   - 1. i rifiuti che provengono dalle economie domestiche,
   - 2. i rifiuti che provengono da imprese con meno di 250 posti di lavoro a tempo pieno aventi una composizione analoga a quelli delle economie domestiche in termini di sostanze contenute e di proporzioni quantitative,
   - 3. i rifiuti che provengono dalle amministrazioni pubbliche aventi una composizione analoga a quelli delle economie domestiche in termini di sostanze contenute e di proporzioni quantitative;
 - b. *impresa:* un’entità giuridica dotata di un proprio numero d’identificazione d’impresa oppure un gruppo di tali entità aventi un sistema di smaltimento dei rifiuti organizzato in comune;
-- c. *rifiuti speciali:* i rifiuti designati come tali nell’elenco dei rifiuti emanato secondo l’articolo 2 dell’ordinanza del 22 giugno 2005[^4] sul traffico di rifiuti (OTRif);
+- c. *rifiuti speciali:* i rifiuti designati come tali nell’elenco dei rifiuti emanato secondo l’articolo 2 dell’ordinanza del 22 giugno 2005[^5] sul traffico di rifiuti (OTRif);
 - d. *rifiuti biogeni:* i rifiuti di origine vegetale, animale o microbica;
 - e. *rifiuti edili:* i rifiuti risultanti da lavori di costruzione, ristrutturazione o demolizione di impianti fissi;
 - f. *materiale di scavo e di sgombero:* il materiale scavato o sgomberato durante lavori di costruzione, fatta eccezione per quello asportato dallo strato superiore e da quello inferiore del suolo;
-- f<sup>bis</sup>.[^5]
+- f<sup>bis</sup>.[^6]
   *rifiuti di mercurio*:
   - 1. rifiuti che contengono mercurio o composti di mercurio,
-  - 2. il mercurio o i composti di mercurio provenienti dal trattamento dei rifiuti di cui al numero 1, eccettuato il mercurio la cui esportazione è stata autorizzata secondo l’allegato 1.7 numeri 2.2.4 o 4.2 dell’ordinanza del 18 maggio 2005[^6] sulla riduzione dei rischi inerenti ai prodotti chimici (ORRPChim),
+  - 2. il mercurio o i composti di mercurio provenienti dal trattamento dei rifiuti di cui al numero 1, eccettuato il mercurio la cui esportazione è stata autorizzata secondo l’allegato 1.7 numeri 2.2.4 o 4.2 dell’ordinanza del 18 maggio 2005[^7] sulla riduzione dei rischi inerenti ai prodotti chimici (ORRPChim),
   - 3. mercurio o composti di mercurio non più richiesti in processi industriali;
 - g. *impianti per i rifiuti:* gli impianti nei quali i rifiuti vengono trattati, riciclati e depositati in modo definitivo o temporaneo, fatta eccezione per i siti di estrazione di materiali nei quali viene riciclato materiale di scavo e di sgombero;
-- h.[^7] *...*
+- h.[^8] *...*
 - i. *impianti di compostaggio:* gli impianti nei quali i rifiuti biogeni vengono decomposti mediante insufflazione d’aria;
-- j.[^8] *impianti di fermentazione:*gli impianti nei quali i rifiuti biogeni sono sottoposti a un procedimento di decomposizione anaerobica;
+- j.[^9] *impianti di fermentazione:*gli impianti nei quali i rifiuti biogeni sono sottoposti a un procedimento di decomposizione anaerobica;
 - k. *discariche:*gli impianti per i rifiuti nei quali questi ultimi vengono depositati in modo controllato;
 - l. *trattamento termico:* il trattamento di rifiuti a una temperatura così elevata che le sostanze dannose per l’ambiente vengono distrutte o legate chimicamente o fisicamente attraverso la mineralizzazione;
 - m.
@@ -81,10 +81,10 @@ I Cantoni allestiscono un piano di gestione dei rifiuti per il proprio territori
 - c. il fabbisogno in termini di impianti per lo smaltimento di rifiuti urbani e altri rifiuti il cui smaltimento compete ai Cantoni;
 - d. il fabbisogno in termini di volume da adibire a discarica e le ubicazioni delle discariche (piano di gestione delle discariche);
 - e. i comprensori di raccolta necessari;
-- f.[^9] le misure per utilizzare il contenuto energetico dei rifiuti derivante dal loro trattamento termico;
-- g.[^10] le misure da adottare in caso d’interruzione dell’esercizio degli impianti d’incenerimento dei rifiuti urbani e dei rifiuti di composizione analoga, in particolare quelle riguardanti lo smaltimento o il deposito intermedio di questi rifiuti; i Cantoni garantiscono assieme agli impianti d’incenerimento dei rifiuti urbani la possibilità di un deposito intermedio per una durata di almeno tre mesi.
+- f.[^10] le misure per utilizzare il contenuto energetico dei rifiuti derivante dal loro trattamento termico;
+- g.[^11] le misure da adottare in caso d’interruzione dell’esercizio degli impianti d’incenerimento dei rifiuti urbani e dei rifiuti di composizione analoga, in particolare quelle riguardanti lo smaltimento o il deposito intermedio di questi rifiuti; i Cantoni garantiscono assieme agli impianti d’incenerimento dei rifiuti urbani la possibilità di un deposito intermedio per una durata di almeno tre mesi.
 
-<sup>2</sup> I Cantoni collaborano tra loro per allestire il piano di gestione dei rifiuti, in particolare per gli ambiti di cui al capoverso 1 lettere c–g, definendo, se necessario, regioni di pianificazione che si estendono al di là dei propri confini territoriali.[^11]
+<sup>2</sup> I Cantoni collaborano tra loro per allestire il piano di gestione dei rifiuti, in particolare per gli ambiti di cui al capoverso 1 lettere c–g, definendo, se necessario, regioni di pianificazione che si estendono al di là dei propri confini territoriali.[^12]
 
 <sup>3</sup> Ogni cinque anni i Cantoni verificano e, se necessario, aggiornano il proprio piano di gestione dei rifiuti.
 
@@ -102,15 +102,15 @@ I Cantoni allestiscono un piano di gestione dei rifiuti per il proprio territori
 
 A scadenza annuale i Cantoni allestiscono elenchi pubblici contenenti le indicazioni seguenti e li sottopongono all’UFAM:
 
-- a. la quantità delle categorie di rifiuti[^12] di cui all’allegato 1 smaltiti sul loro territorio;
-- b.[^13] gli impianti per il trattamento dei rifiuti edili e gli impianti per il trattamento dei rifiuti metallici, presenti sul loro territorio, nei quali sono trattate ogni anno più di 1000 t di rifiuti;
+- a. la quantità delle categorie di rifiuti[^13] di cui all’allegato 1 smaltiti sul loro territorio;
+- b.[^14] gli impianti per il trattamento dei rifiuti edili e gli impianti per il trattamento dei rifiuti metallici, presenti sul loro territorio, nei quali sono trattate ogni anno più di 1000 t di rifiuti;
 - c. gli altri impianti per i rifiuti, presenti sul loro territorio, nei quali vengono smaltite ogni anno più di 100 t di rifiuti.
 
 <sup>2</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni può aggiornare le categorie di rifiuti di cui all’allegato 1 in conformità con lo stato degli sviluppi in ambito tecnico.
 
 <sup>3</sup>
 
-Su richiesta, i Cantoni presentano all’UFAM un rapporto sull’esercizio e sulla situazione delle discariche che si trovano sul loro territorio.[^14] Il rapporto contiene in particolare le informazioni seguenti:
+Su richiesta, i Cantoni presentano all’UFAM un rapporto sull’esercizio e sulla situazione delle discariche che si trovano sul loro territorio.[^15] Il rapporto contiene in particolare le informazioni seguenti:
 
 - a. la quantità e la tipologia di rifiuti depositati e il volume restante delle discariche esistenti;
 - b. in caso di nuove discariche o di modifiche di opere di costruzione relative a discariche, la prova che gli impianti delle opere di costruzione soddisfano i requisiti riportati nell’allegato 2 numeri 2.1–2.4;
@@ -130,7 +130,7 @@ Su richiesta, i Cantoni presentano all’UFAM un rapporto sull’esercizio e sul
 
 In collaborazione con i Cantoni e con le organizzazioni del mondo del lavoro, la Confederazione provvede affinché la formazione e la formazione continua delle persone che svolgono attività legate allo smaltimento dei rifiuti siano conformi allo stato della tecnica.
 
-###### Art. 9[^15] Divieto di mischiare
+###### Art. 9[^16] Divieto di mischiare
 
 I rifiuti non possono essere mischiati con altri rifiuti o con sostanze additive se l’operazione serve essenzialmente a diminuire mediante diluizione il tenore in sostanze nocive o in sostanze estranee nei rifiuti e adempiere così prescrizioni sulla consegna, sul riciclaggio o sul deposito.
 
@@ -168,7 +168,7 @@ Il contenuto energetico o materiale dei rifiuti dev’essere riciclato se il ric
 I Cantoni provvedono affinché siano raccolti e smaltiti separatamente:
 
 - a. i rifiuti speciali provenienti delle economie domestiche;
-- b.[^16] i rifiuti speciali non legati al particolare tipo di attività dell’impresa fino a 20 kg per fornitura da imprese o amministrazioni pubbliche con meno di 10 posti di lavoro a tempo pieno.
+- b.[^17] i rifiuti speciali non legati al particolare tipo di attività dell’impresa fino a 20 kg per fornitura da imprese o amministrazioni pubbliche con meno di 10 posti di lavoro a tempo pieno.
 
 <sup>3</sup> I Cantoni provvedono a predisporre l’infrastruttura necessaria per adempiere quanto prescritto ai capoversi 1 e 2, istituendo in particolare centri di raccolta. Ove necessario, provvedono inoltre a eseguire raccolte a intervalli regolari.
 
@@ -186,19 +186,47 @@ I rifiuti biogeni devono essere riciclati esclusivamente come materiale oppure m
 
 <sup>2</sup> I rifiuti biogeni che non devono essere riciclati secondo quanto disposto nel capoverso 1 devono essere avviati, ove possibile e opportuno, al recupero energetico o sottoposti a trattamento termico in impianti idonei. In tale contesto, ne deve essere sfruttato il contenuto energetico.
 
-###### Art. 14a[^17] Rifiuti di legno
+###### Art. 14a[^18] Rifiuti di legno
 
 <sup>1</sup> I rifiuti di legno che soddisfano i requisiti di cui all’allegato 7 numero 1 possono essere impiegati per essere riciclati nei materiali legnosi.
 
 <sup>2</sup> I rifiuti di legno che soddisfano i requisiti di cui all’allegato 7 numero 2 possono essere valorizzati termicamente negli impianti a combustione alimentati con legname di scarto.
 
-###### Art. 15 Rifiuti contenenti fosforo
+###### Art. 15[^19] Rifiuti contenenti fosforo
 
-<sup>1</sup> Il fosforo contenuto nelle acque di scarico comunali, nei fanghi di depurazione provenienti dagli impianti centrali di depurazione delle acque di scarico o dalle ceneri risultanti dal trattamento termico di tali fanghi di depurazione dev’essere recuperato e riciclato.
+<sup>1</sup> Il fosforo contenuto nelle acque di scarico comunali, nei fanghi di depurazione provenienti dagli impianti centrali di depurazione delle acque di scarico e dalle ceneri risultanti dal trattamento termico di tali fanghi di depurazione dev’essere recuperato e riciclato.
 
 <sup>2</sup> Il fosforo presente nelle farine animali e ossee dev’essere riciclato, sempre che tali farine non siano impiegate come alimenti per animali.
 
-<sup>3</sup> Nel processo di recupero del fosforo dai rifiuti di cui al capoverso 1 o 2 le sostanze nocive contenute in detti rifiuti devono essere eliminate utilizzando le più recenti tecnologie. Se il fosforo recuperato è impiegato per la produzione di un concime devono essere soddisfatti i requisiti di cui all’allegato 2.6 numero 2.2.2.1 ORRPChim.[^18]
+<sup>3</sup> Le disposizioni sul riciclaggio di rifiuti contenenti fosforo si applicano anche ai fanghi di depurazione e alle farine animali e ossee importati.
+
+###### Art. 15a[^20] Recupero del fosforo da rifiuti contenenti fosforo
+
+<sup>1</sup> Nel processo di recupero del fosforo da rifiuti contenenti fosforo, le sostanze nocive contenute in detti rifiuti devono essere eliminate utilizzando le più recenti tecnologie.
+
+<sup>2</sup> Nel processo di recupero del fosforo da acque di scarico comunali, fanghi di depurazione provenienti dagli impianti centrali di depurazione delle acque di scarico e ceneri risultanti dal trattamento termico di tali fanghi di depurazione, per coprire il fabbisogno interno devono essere recuperati almeno 16 kg di fosforo per tonnellata di sostanza secca di fanghi di depurazione.
+
+<sup>3</sup> Il fosforo presente nelle farine animali e ossee deve essere interamente recuperato.
+
+###### Art. 15b[^21] Prova del recupero del fosforo
+
+<sup>1</sup> Chi fornisce rifiuti contenenti fosforo deve fornire all’autorità cantonale la prova che la quantità di fosforo prescritta è recuperata.
+
+<sup>2</sup> Se è fornita la prova che la quantità di fosforo prescritta è recuperata da acque di scarico, dai fanghi di depurazione o dalle ceneri dei fanghi di depurazione, la quantità eccedente di fanghi di depurazione dalla quale non sarà recuperato il fosforo può essere riciclata in via prioritaria dal punto di vista materiale-energetico e in seguito esclusivamente dal punto di vista energetico.
+
+<sup>3</sup> Se le capacità di trattamento per il recupero del fosforo in Svizzera non sono sufficienti per fornire la prova di cui ai capoversi 1 e 2, i fornitori di rifiuti forniscono alle autorità cantonali la prova della capacità di trattamento insufficiente. In questi casi, l’autorità esecutiva può autorizzare in via prioritaria il riciclaggio materiale combinato con quello energetico e secondariamente il solo riciclaggio energetico di fanghi di depurazione o di farine animali e ossee.
+
+###### Art. 15c[^22] Resoconto e verifica del recupero del fosforo
+
+<sup>1</sup>
+
+L’autorità cantonale presenta all’UFAM un rapporto annuale in merito:
+
+- a. alle quantità di sostanza secca di fanghi di depurazione e di farine animali e ossee utilizzate per il recupero del fosforo;
+- b. alla quantità di fosforo recuperata; e
+- c. alle quantità di sostanza secca di fanghi di depurazione e di farine animali e ossee utilizzate per il riciclaggio materiale combinato con quello energetico o per il solo riciclaggio energetico.
+
+<sup>2</sup> Ogni otto–dieci anni, l’UFAM verifica, d’intesa con i Cantoni e i rami interessati, l’adeguatezza della quantità di fosforo da recuperare secondo l’articolo 15*a* capoversi 2 e 3 e propone al DATEC le misure del caso.
 
 ###### Art. 16 Informazioni per lo smaltimento di rifiuti edili
 
@@ -224,7 +252,7 @@ Quando vengono effettuati lavori di costruzione, i rifiuti speciali devono esser
 - e. i rifiuti combustibili che non sono riciclabili;
 - f. altri rifiuti.
 
-<sup>2</sup> Se le condizioni di lavoro non permettono di separare i restanti rifiuti edili sul cantiere, la separazione deve avvenire in impianti idonei.[^19]
+<sup>2</sup> Se le condizioni di lavoro non permettono di separare i restanti rifiuti edili sul cantiere, la separazione deve avvenire in impianti idonei.[^23]
 
 <sup>3</sup> L’autorità può esigere la separazione di ulteriori categorie se, così facendo, è possibile riciclare altre parti dei rifiuti.
 
@@ -235,7 +263,7 @@ Quando vengono effettuati lavori di costruzione, i rifiuti speciali devono esser
 Il suolo asportato dallo strato superiore e da quello inferiore dev’essere riciclato nella misura più completa possibile, se:
 
 - a. in ragione delle sue caratteristiche, si presta al riciclaggio previsto;
-- b. è conforme ai valori indicativi di cui agli allegati 1 e 2 dell’ordinanza del 1° luglio 1998[^20] contro il deterioramento del suolo (O suolo); e
+- b. è conforme ai valori indicativi di cui agli allegati 1 e 2 dell’ordinanza del 1° luglio 1998[^24] contro il deterioramento del suolo (O suolo); e
 - c. non contiene sostanze estranee né organismi alloctoni invasivi.
 
 <sup>2</sup> Il riciclaggio del suolo asportato dallo strato superiore e da quello inferiore dev’essere effettuato conformemente agli articoli 6 e 7 O suolo.
@@ -253,27 +281,27 @@ Il materiale di scavo e di sgombero che risponde ai requisiti di cui all’alleg
 
 <sup>2</sup>
 
-Il materiale di scavo e di sgombero che risponde ai requisiti di cui all’allegato 3 numero 2 dev’essere riciclato nella misura più completa possibile e nel modo seguente:[^21]
+Il materiale di scavo e di sgombero che risponde ai requisiti di cui all’allegato 3 numero 2 dev’essere riciclato nella misura più completa possibile e nel modo seguente:[^25]
 
 - a. come materia prima, per la fabbricazione di materiali da costruzione legati con leganti idraulici o bituminosi;
 - b. come materiale da costruzione in discariche di tipo B−E;
-- c.[^22] come materia prima per la fabbricazione di clinker di cemento;
-- d.[^23] per i lavori del genio civile, nel luogo in cui è prodotto il materiale, a condizione che quest'ultimo sia trattato, se necessario, nel luogo stesso o nelle sue immediate vicinanze; è fatto salvo l’articolo 3 dell’ordinanza del 26 agosto 1998[^24] (OSiti) sui siti contaminati.
+- c.[^26] come materia prima per la fabbricazione di clinker di cemento;
+- d.[^27] per i lavori del genio civile, nel luogo in cui è prodotto il materiale, a condizione che quest'ultimo sia trattato, se necessario, nel luogo stesso o nelle sue immediate vicinanze; è fatto salvo l’articolo 3 dell’ordinanza del 26 agosto 1998[^28] (OSiti) sui siti contaminati.
 
 <sup>3</sup>
 
-Non è ammesso riciclare il materiale di scavo e di sgombero che non soddisfa i requisiti di cui all'allegato 3 numero 2. Fanno eccezione il riciclaggio nei cementifici di cui all’allegato 4 numero 1 e il riciclaggio di materiale di scavo e di sgombero che soddisfa i requisiti di cui all’allegato 5 numero 2.3:[^25]
+Non è ammesso riciclare il materiale di scavo e di sgombero che non soddisfa i requisiti di cui all'allegato 3 numero 2. Fanno eccezione il riciclaggio nei cementifici di cui all’allegato 4 numero 1 e il riciclaggio di materiale di scavo e di sgombero che soddisfa i requisiti di cui all’allegato 5 numero 2.3:[^29]
 
 - a. come materiale da costruzione in discariche di tipo C−E; oppure
-- b.[^26] nell’ambito del risanamento del sito contaminato in cui è prodotto il materiale; se necessario, il trattamento del materiale dev’essere effettuato sul sito stesso o nelle sue immediate vicinanze.
+- b.[^30] nell’ambito del risanamento del sito contaminato in cui è prodotto il materiale; se necessario, il trattamento del materiale dev’essere effettuato sul sito stesso o nelle sue immediate vicinanze.
 
 ###### Art. 20 Rifiuti minerali provenienti dalla demolizione di opere di costruzione
 
-<sup>1</sup> L’asfalto di demolizione con un tenore di PAH fino a 250 mg al kg, il calcestruzzo di demolizione, il materiale proveniente dal rifacimento delle strade, il materiale di demolizione non separato, il materiale di scavo dei binari e i cocci di mattoni devono essere riciclati, nella misura più completa possibile, come materia prima per la fabbricazione di materiali da costruzione.[^27]
+<sup>1</sup> L’asfalto di demolizione con un tenore di PAH fino a 250 mg al kg, il calcestruzzo di demolizione, il materiale proveniente dal rifacimento delle strade, il materiale di demolizione non separato, il materiale di scavo dei binari e i cocci di mattoni devono essere riciclati, nella misura più completa possibile, come materia prima per la fabbricazione di materiali da costruzione.[^31]
 
 <sup>2</sup> L’asfalto di demolizione con un tenore di PAH superiore a 250 mg al kg non dev’essere sottoposto a riciclaggio.
 
-<sup>3</sup> ...[^28]
+<sup>3</sup> ...[^32]
 
 ###### Art. 21 Frazione leggera derivante dalla frantumazione di rifiuti metallici
 
@@ -285,22 +313,22 @@ Dalla frazione più leggera ricavata dalla frantumazione di rottami metallici (f
 
 <sup>2</sup> Le parti restanti dei residui della pulizia stradale di cui al capoverso 1 e altri residui della pulizia stradale che contengono rifiuti urbani, altri rifiuti di composizione analoga o una frazione consistente di materiale biogeno devono essere sottoposti a un trattamento termico in impianti idonei.
 
-###### Art. 23 Scorie di forni elettrici[^29]
+###### Art. 23 Scorie di forni elettrici[^33]
 
-Previa autorizzazione delle autorità cantonali, le scorie di forni elettrici possono essere riciclate soltanto se:[^30]
+Previa autorizzazione delle autorità cantonali, le scorie di forni elettrici possono essere riciclate soltanto se:[^34]
 
 - a. il riciclaggio è effettuato nell’ambito di lavori del genio civile e avviene sotto forma di legante idraulico o bituminoso, oppure al di sotto di una superficie impermeabile;
 - b. le scorie derivano dalla fabbricazione, posteriore al 1989, di acciai non legati o bassolegati.
 
 ###### Art. 24 Riciclaggio di rifiuti nella fabbricazione di cemento e calcestruzzo
 
-<sup>1</sup> I rifiuti possono essere impiegati come materie prime, come sostanze di correzione della farina cruda, come combustibili oppure come costituenti secondari o aggiunte minerali nella fabbricazione di cemento e calcestruzzo, se soddisfano i requisiti di cui all’allegato 4. Non è tuttavia ammesso impiegare come materie prime o combustibili rifiuti urbani misti o rifiuti urbani misti raccolti e separati a posteriori. I residui della separazione risultanti dal trattamento dei rifiuti urbani raccolti separatamente e che non possono essere riciclati come materiale, possono essere utilizzati come combustibile per la produzione di cemento e di calcestruzzo.[^31]
+<sup>1</sup> I rifiuti possono essere impiegati come materie prime, come sostanze di correzione della farina cruda, come combustibili oppure come costituenti secondari o aggiunte minerali nella fabbricazione di cemento e calcestruzzo, se soddisfano i requisiti di cui all’allegato 4. Non è tuttavia ammesso impiegare come materie prime o combustibili rifiuti urbani misti o rifiuti urbani misti raccolti e separati a posteriori. I residui della separazione risultanti dal trattamento dei rifiuti urbani raccolti separatamente e che non possono essere riciclati come materiale, possono essere utilizzati come combustibile per la produzione di cemento e di calcestruzzo.[^35]
 
 <sup>2</sup> Le polveri provenienti dai filtri per la ventilazione di impianti per la fabbricazione di clinker di cemento devono essere riciclate come costituenti secondari nella macinazione di clinker di cemento o come aggiunte minerali nella fabbricazione di cemento. In tale contesto, il tenore di metalli pesanti del cemento prodotto non può superare i valori limite riportati nell’allegato 4 numero 3. 2.
 
 ## Sezione 4: Deposito di rifiuti
 
-###### Art. 25 Prescrizioni generali[^32]
+###### Art. 25 Prescrizioni generali[^36]
 
 <sup>1</sup> I rifiuti possono essere depositati nelle discariche soltanto se soddisfano i requisiti di cui all’allegato 5. Le autorizzazioni di realizzazione e d’esercizio possono contenere ulteriori restrizioni.
 
@@ -308,7 +336,7 @@ Previa autorizzazione delle autorità cantonali, le scorie di forni elettrici po
 
 <sup>3</sup> I rifiuti liquidi, esplosivi, infettivi e combustibili non possono essere depositati in discarica.
 
-###### Art. 25a[^33] Rifiuti di mercurio
+###### Art. 25a[^37] Rifiuti di mercurio
 
 <sup>1</sup> I rifiuti di mercurio di cui all’articolo 3 lettera fbis numeri 1 e 2 devono essere smaltiti in modo rispettoso dell’ambiente e secondo lo stato della tecnica.
 
@@ -334,7 +362,7 @@ I detentori di impianti per i rifiuti devono:
 - b. controllare i rifiuti al momento della ricezione e garantire che negli impianti vengano smaltiti soltanto rifiuti autorizzati;
 - c. smaltire in modo rispettoso dell’ambiente i residui provenienti dagli impianti;
 - d. garantire che, in sede di smaltimento, il contenuto energetico dei rifiuti venga sfruttato il più possibile;
-- e.[^34] tenere un elenco delle quantità di rifiuti smaltite, indicandone l’origine, nonché dei residui e delle emissioni provenienti dagli impianti, e fornire ogni anno tale elenco all’autorità; ne sono esclusi i depositi intermedi di cui agli articoli 29 e 30;
+- e.[^38] tenere un elenco delle quantità di rifiuti smaltite, indicandone l’origine, nonché dei residui e delle emissioni provenienti dagli impianti, e fornire ogni anno tale elenco all’autorità; ne sono esclusi i depositi intermedi di cui agli articoli 29 e 30;
 - f. garantire che essi e il loro personale possiedano le conoscenze necessarie all’esercizio corretto degli impianti e fornire all’autorità, su sua richiesta, i corrispondenti certificati di formazione e formazione continua;
 - g. a intervalli regolari, controllare gli impianti, farvi eseguire i lavori di manutenzione necessari e verificare in particolare, attraverso misurazioni delle emissioni, se vengono rispettati i requisiti della legislazione sulla protezione dell’ambiente e delle acque;
 - h. nel caso di impianti mobili, garantire che vengano trattati soltanto i rifiuti prodotti nel luogo in cui è utilizzato l’impianto.
@@ -349,7 +377,7 @@ I detentori di impianti per i rifiuti devono:
 
 ## Sezione 2: Depositi intermedi
 
-###### Art. 29[^35] Costruzione
+###### Art. 29[^39] Costruzione
 
 <sup>1</sup> La costruzione di depositi intermedi è consentita soltanto se sono rispettati i requisiti in materia di legislazione sulla protezione dell’ambiente e in particolare sulla protezione delle acque.
 
@@ -357,25 +385,25 @@ I detentori di impianti per i rifiuti devono:
 
 <sup>3</sup> Il deposito intermedio di rifiuti deve essere effettuato separatamente dai rifiuti depositati.
 
-###### Art. 30 Esercizio e garanzia finanziaria[^36]
+###### Art. 30 Esercizio e garanzia finanziaria[^40]
 
 <sup>1</sup> I rifiuti possono essere depositati in depositi intermedi per cinque anni al massimo. Alla scadenza di questo termine l’autorità può prolungare una volta il deposito intermedio per altri cinque anni al massimo se si produce la prova che, durante il periodo precedente non è stata trovata una possibilità di smaltimento idonea.
 
-<sup>2</sup> Presso le discariche dei tipi C-E e presso gli impianti per il trattamento termico possono essere depositati in depositi intermedi i rifiuti fermentescibili o putrescibili pressati in balle.[^37]
+<sup>2</sup> Presso le discariche dei tipi C-E e presso gli impianti per il trattamento termico possono essere depositati in depositi intermedi i rifiuti fermentescibili o putrescibili pressati in balle.[^41]
 
-<sup>3</sup> L’autorità cantonale può esigere dai detentori di un deposito intermedio una garanzia finanziaria sotto forma di garanzia bancaria o assicurativa a garanzia delle spese in caso di danni.[^38]
+<sup>3</sup> L’autorità cantonale può esigere dai detentori di un deposito intermedio una garanzia finanziaria sotto forma di garanzia bancaria o assicurativa a garanzia delle spese in caso di danni.[^42]
 
-<sup>4</sup> ...[^39]
+<sup>4</sup> ...[^43]
 
 ## Sezione 3: Impianti per il trattamento termico dei rifiuti
 
 ###### Art. 31 Costruzione
 
-Gli impianti per il trattamento termico dei rifiuti possono essere costruiti o la loro capacità può essere potenziata se le installazioni garantiscono che:[^40]
+Gli impianti per il trattamento termico dei rifiuti possono essere costruiti o la loro capacità può essere potenziata se le installazioni garantiscono che:[^44]
 
 - a. non fuoriescano gas di scarico diffusi;
-- b.[^41] negli impianti in cui sono trattati rifiuti liquidi aventi un punto d’infiammabilità inferiore a 60 °C e rifiuti speciali infettivi, tali rifiuti possano essere separati dagli altri rifiuti e, per quanto possibile, immessi il più direttamente possibile nell’area in cui avviene il trattamento termico;
-- c.[^42] negli impianti in cui vengono inceneriti rifiuti urbani o altri rifiuti di composizione analoga, almeno l’80 per cento del contenuto energetico venga impiegato al di fuori degli impianti; l’utilizzo di energia per la cattura di CO<sub>2</sub> dai fumi è considerato impiego al di fuori degli impianti.
+- b.[^45] negli impianti in cui sono trattati rifiuti liquidi aventi un punto d’infiammabilità inferiore a 60 °C e rifiuti speciali infettivi, tali rifiuti possano essere separati dagli altri rifiuti e, per quanto possibile, immessi il più direttamente possibile nell’area in cui avviene il trattamento termico;
+- c.[^46] negli impianti in cui vengono inceneriti rifiuti urbani o altri rifiuti di composizione analoga, almeno l’80 per cento del contenuto energetico venga impiegato al di fuori degli impianti; l’utilizzo di energia per la cattura di CO<sub>2</sub> dai fumi è considerato impiego al di fuori degli impianti.
 
 ###### Art. 32 Esercizio
 
@@ -385,14 +413,14 @@ Gli impianti per il trattamento termico dei rifiuti possono essere costruiti o l
 
 I detentori degli impianti devono fare in modo che:
 
-- a.[^43] almeno il 55 per cento del contenuto energetico dei rifiuti urbani e dei rifiuti di composizione analoga venga impiegato al di fuori degli impianti; l’utilizzo di energia per la cattura di CO<sub>2</sub> dai fumi è considerato impiego al di fuori degli impianti;
+- a.[^47] almeno il 55 per cento del contenuto energetico dei rifiuti urbani e dei rifiuti di composizione analoga venga impiegato al di fuori degli impianti; l’utilizzo di energia per la cattura di CO<sub>2</sub> dai fumi è considerato impiego al di fuori degli impianti;
 - b. in sede di trattamento, i composti organici alogenati si scompongano per quanto possibile completamente e se ne formi nuovamente una quantità minima;
-- c.[^44] i rifiuti speciali che contengono più dell'uno per cento in peso di composti organici alogenati siano trattati per almeno due secondi a una temperatura minima di 1100 °C; l’autorità può autorizzare altre temperature minime e tempi di permanenza se si fornisce la prova che così non risultano maggiori residui di incenerimento e questi non contengono tenori più elevati di sostanze nocive organiche quali PAH, PCDD, PCDF o PCB;
-- d.[^45] i rifiuti liquidi aventi un punto d'infiammabilità inferiore a 60 °C e i rifiuti speciali infettivi siano separati dagli altri rifiuti e immessi il più direttamente possibile nell'area in cui avviene il trattamento termico;
+- c.[^48] i rifiuti speciali che contengono più dell'uno per cento in peso di composti organici alogenati siano trattati per almeno due secondi a una temperatura minima di 1100 °C; l’autorità può autorizzare altre temperature minime e tempi di permanenza se si fornisce la prova che così non risultano maggiori residui di incenerimento e questi non contengono tenori più elevati di sostanze nocive organiche quali PAH, PCDD, PCDF o PCB;
+- d.[^49] i rifiuti liquidi aventi un punto d'infiammabilità inferiore a 60 °C e i rifiuti speciali infettivi siano separati dagli altri rifiuti e immessi il più direttamente possibile nell'area in cui avviene il trattamento termico;
 - e. le scorie contengano al massimo una frazione non incenerita pari al due per cento del peso misurata come carbonio organico totale (COT);
 - f. nel caso di un difetto di funzionamento, venga portato a termine il trattamento termico dei rifiuti che si trovano nell’area in cui avviene tale trattamento;
 - g. negli impianti in cui vengono inceneriti rifiuti urbani o altri rifiuti di composizione analoga, dalle ceneri dei filtri vengano recuperati i metalli;
-- h.[^46] in caso d’interruzione dell’approvvigionamento con mezzi d’esercizio necessari, sia disponibile una riserva per garantire l’esercizio ordinario per almeno due mesi.
+- h.[^50] in caso d’interruzione dell’approvvigionamento con mezzi d’esercizio necessari, sia disponibile una riserva per garantire l’esercizio ordinario per almeno due mesi.
 
 ## Sezione 4: Impianti di compostaggio e di fermentazione
 
@@ -412,7 +440,7 @@ Le installazioni devono garantire che:
 
 ###### Art. 34 Esercizio
 
-<sup>1</sup> Negli impianti di compostaggio e di fermentazione che prendono in consegna ogni anno più di 100 t di rifiuti possono essere decomposti o fatti fermentare soltanto i rifiuti biogeni che, in ragione delle loro caratteristiche e soprattutto del loro tenore di sostanze nutritive e sostanze nocive, possono essere sottoposti al trattamento in questione e si prestano a essere riciclati come concime ai sensi dell’articolo 5 dell’ordinanza del 10 gennaio 2001[^47] sui concimi (OCon). Non devono soddisfare il requisito dell’idoneità al riciclaggio come concime i rifiuti destinati alla cofermentazione in impianti di depurazione delle acque di scarico.
+<sup>1</sup> Negli impianti di compostaggio e di fermentazione che prendono in consegna ogni anno più di 100 t di rifiuti possono essere decomposti o fatti fermentare soltanto i rifiuti biogeni che, in ragione delle loro caratteristiche e soprattutto del loro tenore di sostanze nutritive e sostanze nocive, possono essere sottoposti al trattamento in questione e si prestano a essere riciclati come concime ai sensi dell’articolo 5 dell’ordinanza del 10 gennaio 2001[^51] sui concimi (OCon). Non devono soddisfare il requisito dell’idoneità al riciclaggio come concime i rifiuti destinati alla cofermentazione in impianti di depurazione delle acque di scarico.
 
 <sup>2</sup>
 
@@ -421,7 +449,7 @@ I rifiuti biogeni imballati possono essere decomposti o fatti fermentare negli i
 - a. è biodegradabile e può essere sottoposto al trattamento in questione; oppure
 - b. può essere rimosso il più completamente possibile prima o durante la decomposizione o la fermentazione.
 
-<sup>3</sup> Per il resto si applicano le prescrizioni dell’OCon e della ORRPChim[^48] concernenti il compost e il digestato.
+<sup>3</sup> Per il resto si applicano le prescrizioni dell’OCon e della ORRPChim[^52] concernenti il compost e il digestato.
 
 ## Sezione 5: Discariche
 
@@ -577,7 +605,7 @@ Durante tutta la fase di manutenzione postoperativa il detentore della discarica
 
 ###### Art. 45 Geoinformazione
 
-L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base secondo la presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^49] sulla geoinformazione.
+L’UFAM stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base secondo la presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^53] sulla geoinformazione.
 
 ###### Art. 46 Aiuto all’esecuzione dell’UFAM
 
@@ -587,7 +615,7 @@ L’UFAM elabora un aiuto all’esecuzione ai fini dell’attuazione della prese
 
 ###### Art. 47
 
-L’ordinanza tecnica del 10 dicembre 1990[^50] sui rifiuti è abrogata.
+L’ordinanza tecnica del 10 dicembre 1990[^54] sui rifiuti è abrogata.
 
 ###### Art. 48
 
@@ -595,19 +623,13 @@ La modifica di altri atti normativi è disciplinata nell’allegato 6.
 
 ## Sezione 3: Disposizioni transitorie
 
-###### Art. 49 Rifiuti urbani
+###### Art. 49 e50[^55]
 
-<sup>1</sup> Gli articoli 3 lettera a e 13 capoverso 4 si applicano dal 1° gennaio 2019.
+###### Art. 51[^56] Rifiuti contenenti fosforo
 
-<sup>2</sup> Fino al 31 dicembre 2018 sono considerati rifiuti urbani quelli che provengono dalle economie domestiche e altri rifiuti di composizione analoga.
+<sup>1</sup> Entro il 1° gennaio 2028, l’autorità cantonale deve integrare, nel piano di smaltimento dei fanghi di depurazione e nel piano di gestione dei rifiuti, il piano per il recupero del fosforo da rifiuti contenenti fosforo e inoltrarlo all’UFAM.
 
-###### Art. 50[^51] Resoconto
-
-L’obbligo di presentare un resoconto secondo l’articolo 6 vige dal 1° gennaio 2021.
-
-###### Art. 51 Rifiuti contenenti fosforo
-
-L’obbligo di recuperare il fosforo dai rifiuti secondo l’articolo 15 vige dal 1° gennaio 2026.
+<sup>2</sup> A partire da tale data, i fornitori di fanghi di depurazione e di farine animali e ossee devono fornire all’autorità cantonale competente la prova di cui all’articolo 15*b*.
 
 ###### Art. 52 Asfalto di demolizione
 
@@ -618,15 +640,15 @@ L’asfalto di demolizione con un tenore di PAH superiore a 250 mg al kg può es
 - a. il tenore di PAH è di massimo 1000 mg PAH al kg e viene miscelato con altri materiali in modo tale da contenere a massimo 250 mg PAH al kg al momento del riciclaggio; oppure
 - b. previa autorizzazione dell’autorità cantonale, l’asfalto di demolizione viene impiegato in modo tale da non produrre emissioni di PAH. L’autorità cantonale registra il tenore esatto di PAH nell’asfalto di demolizione e l’ubicazione in cui avviene il riciclaggio e conserva le informazioni per almeno 25 anni.
 
-<sup>2</sup> L’asfalto di demolizione con un tenore di PAH superiore a 250 mg al kg può essere depositato in una discarica di tipo E fino al 31 dicembre 2027.[^52]
+<sup>2</sup> L’asfalto di demolizione con un tenore di PAH superiore a 250 mg al kg può essere depositato in una discarica di tipo E fino al 31 dicembre 2027.[^57]
 
-<sup>3</sup> L’asfalto di demolizione con un tenore di PAH fino a 250 mg al kg può essere depositato in una discarica di tipo B fino al 31 dicembre 2027.[^53]
+<sup>3</sup> L’asfalto di demolizione con un tenore di PAH fino a 250 mg al kg può essere depositato in una discarica di tipo B fino al 31 dicembre 2027.[^58]
 
-###### Art. 52a[^54] Cenere di legno
+###### Art. 52a[^59] Cenere di legno
 
-Ceneri e polveri dei filtri derivanti dal trattamento termico di legna che secondo l’allegato 5 numero 31 capoverso 2 dell’ordinanza del 16 dicembre 1985[^55] contro l’inquinamento atmosferico (OIAt) non è considerata legna da ardere possono essere depositate presso discariche di tipo D ed E (all. 5 n. 4.1 e 5.1) fino al 31 dicembre 2025.
+Ceneri e polveri dei filtri derivanti dal trattamento termico di legna che secondo l’allegato 5 numero 31 capoverso 2 dell’ordinanza del 16 dicembre 1985[^60] contro l’inquinamento atmosferico (OIAt) non è considerata legna da ardere possono essere depositate presso discariche di tipo D ed E (all. 5 n. 4.1 e 5.1) fino al 31 dicembre 2025.
 
-###### Art. 52b[^56] Diossine e furani
+###### Art. 52b[^61] Diossine e furani
 
 Il tenore di diossine (PCDD) e furani (PCDF) nei residui prodotti dal trattamento termico dei rifiuti deve essere il minimo possibile secondo lo stato della tecnica (all. 5 n. 3.3 e 4.2). Il loro tenore non può superare 3 µg di equivalenti di tossicità (TEQ) al kg fino al 31 dicembre 2026.
 
@@ -636,7 +658,7 @@ Il tenore di diossine (PCDD) e furani (PCDF) nei residui prodotti dal trattament
 
 <sup>2</sup> Entro e non oltre il 31 dicembre 2020 l’autorità cantonale valuta se le discariche e i compartimenti possono avere effetti dannosi o molesti per l’ambiente o se tali effetti possono presumibilmente manifestarsi nell’arco di 50 anni dalla loro chiusura definitiva (valutazione della pericolosità). A tal fine, i detentori delle discariche forniscono all’autorità le basi necessarie.
 
-<sup>3</sup> Le discariche e i compartimenti che secondo la valutazione della pericolosità possono avere effetti dannosi o molesti sull’ambiente o rappresentano un pericolo concreto in tal senso non possono essere mantenuti in esercizio finché non sono stati risanati secondo le prescrizioni dell’OSiti[^57].
+<sup>3</sup> Le discariche e i compartimenti che secondo la valutazione della pericolosità possono avere effetti dannosi o molesti sull’ambiente o rappresentano un pericolo concreto in tal senso non possono essere mantenuti in esercizio finché non sono stati risanati secondo le prescrizioni dell’OSiti[^62].
 
 <sup>4</sup> Le discariche e i compartimenti che secondo la valutazione della pericolosità avranno effetti dannosi o molesti sull’ambiente nell’arco di 50 anni o rappresentano un pericolo concreto in tal senso possono essere mantenuti in esercizio se i potenziali effetti sono prevenuti mediante apposite misure.
 
@@ -646,9 +668,13 @@ Il tenore di diossine (PCDD) e furani (PCDF) nei residui prodotti dal trattament
 
 <sup>1</sup> Gli impianti per i rifiuti diversi da discariche e compartimenti entrati in esercizio prima dell’entrata in vigore della presente ordinanza devono soddisfare i requisiti della presente ordinanza che riguardano adeguamenti edilizi entro e non oltre il 31 dicembre 2020. I requisiti restanti si applicano a partire dall’entrata in vigore della presente ordinanza. Sono fatti salvi i capoversi 2 e 3.
 
-<sup>2</sup> L’obbligo di cui all’articolo 32 capoverso 2 lettera a di impiegare almeno il 55 per cento del contenuto energetico di rifiuti urbani e di rifiuti di composizione analoga in impianti per il trattamento termico vige dal 1° gennaio 2026. Su richiesta, l’UFAM può concedere deroghe al Cantone e ai gestori per gli impianti che saranno disattivati entro il 31 dicembre 2035.[^58]
+<sup>2</sup> L’obbligo di cui all’articolo 32 capoverso 2 lettera a di impiegare almeno il 55 per cento del contenuto energetico di rifiuti urbani e di rifiuti di composizione analoga in impianti per il trattamento termico vige dal 1° gennaio 2026. Su richiesta, l’UFAM può concedere deroghe al Cantone e ai gestori per gli impianti che saranno disattivati entro il 31 dicembre 2035.[^63]
 
-<sup>3</sup> L’obbligo di cui all’articolo 32 capoverso 2 lettera g di recuperare i metalli dalle ceneri dei filtri di impianti in cui vengono inceneriti rifiuti urbani o altri rifiuti di composizione analoga vige dal 1° gennaio 2026. Fino a tal momento le ceneri dei filtri possono essere depositate, senza recupero dei metalli, in discariche o compartimenti di tipo C se legate con leganti idraulici, a condizione che siano state utilizzate tutte le capacità di trattamento disponibili per il recupero.[^59]
+<sup>3</sup> L’obbligo di cui all’articolo 32 capoverso 2 lettera g di recuperare i metalli dalle ceneri dei filtri di impianti in cui vengono inceneriti rifiuti urbani o altri rifiuti di composizione analoga vige dal 1° gennaio 2026. Fino a tal momento le ceneri dei filtri possono essere depositate, senza recupero dei metalli, in discariche o compartimenti di tipo C se legate con leganti idraulici, a condizione che siano state utilizzate tutte le capacità di trattamento disponibili per il recupero.[^64]
+
+###### Art. 54a[^65] Modifica di un altro atto normativo
+
+...[^66]
 
 ## Sezione 4: Entrata in vigore
 
@@ -708,11 +734,11 @@ Allegato 1
 | 4105 | Rifiuti contenenti amianto |
 | 4106 | Altri rifiuti minerali speciali |
 | 4107 | Materiali refrattari |
-| 4201 | Materiale di scavo inquinato non contenente sostanze pericolose[^60] |
+| 4201 | Materiale di scavo inquinato non contenente sostanze pericolose[^67] |
 | 4202 | Asfalto di demolizione con un tenore di PAH al kg compreso tra 250 e 1000 mg |
 | 4203 | Rifiuti edili misti e inquinati non contenenti sostanze pericolose |
-| 4301 | Materiale di scavo non inquinato[^61] |
-| 4302 | Materiale di scavo lievemente inquinato[^62] |
+| 4301 | Materiale di scavo non inquinato[^68] |
+| 4302 | Materiale di scavo lievemente inquinato[^69] |
 | 4303 | Calcestruzzo di demolizione |
 | 4304 | Materiale di demolizione non separato |
 | 4305 | Scarti di mattoni |
@@ -780,9 +806,9 @@ Allegato 2
 - 1.1.1 Le discariche non possono essere sistemate né nelle zone di protezione delle acque sotterranee né nelle aree di protezione delle acque sotterranee.
 - 1.1.2 Le discariche non possono trovarsi in una regione esposta a rischi di inondazione, di caduta di pietre, di smottamenti o d’erosione particolarmente gravi.
 - 1.1.3
-  Le discariche e i compartimenti di tipo B, C, D ed E non possono trovarsi sopra acque sotterranee utilizzabili né nelle zone limitrofe finalizzate alla loro protezione. È fatta salva la realizzazione di una discarica o di un compartimento di tipo B nella zona limitrofa di acque sotterranee utilizzabili. Per l’ampliamento verticale od orizzontale delle discariche di tipo C, D ed E in esercizio e costruite prima del 1° luglio 2007, l’autorità può concedere deroghe secondo l’allegato 4 numero 211 capoverso 1 dell’ordinanza del 28 ottobre 1998[^63] sulla protezione delle acque (OPAc), se è fornita la prova che:
+  Le discariche e i compartimenti di tipo B, C, D ed E non possono trovarsi sopra acque sotterranee utilizzabili né nelle zone limitrofe finalizzate alla loro protezione. È fatta salva la realizzazione di una discarica o di un compartimento di tipo B nella zona limitrofa di acque sotterranee utilizzabili. Per l’ampliamento verticale od orizzontale delle discariche di tipo C, D ed E in esercizio e costruite prima del 1° luglio 2007, l’autorità può concedere deroghe secondo l’allegato 4 numero 211 capoverso 1 dell’ordinanza del 28 ottobre 1998[^70] sulla protezione delle acque (OPAc), se è fornita la prova che:
   - a. nonostante una valutazione integrale delle ubicazioni nella regione di pianificazione che si estende al di là dei confini territoriali dei Cantoni (art. 4 cpv. 2 OPSR), non è possibile, entro un congruo termine, adibire a discarica ulteriore volume al di fuori dell’area delle acque sotterranee utilizzabili e delle zone limitrofe finalizzate alla loro protezione;
-  - b. l’ubicazione non si trova nel bacino imbrifero di una captazione di interesse pubblico d’acqua sotterranea o di un impianto d’interesse pubblico e d’alimentazione delle falde secondo l’articolo 20 della legge del 24 gennaio 1991[^64] sulla protezione delle acque (LPAc) oppure in un’area di protezione delle acque sotterranee secondo l’articolo 21 LPAc; e
+  - b. l’ubicazione non si trova nel bacino imbrifero di una captazione di interesse pubblico d’acqua sotterranea o di un impianto d’interesse pubblico e d’alimentazione delle falde secondo l’articolo 20 della legge del 24 gennaio 1991[^71] sulla protezione delle acque (LPAc) oppure in un’area di protezione delle acque sotterranee secondo l’articolo 21 LPAc; e
   - c. i requisiti relativi alla protezione delle acque sono soddisfatti e possono essere comprovati con la necessaria documentazione (art. 32 cpv. 3 OPAc).
 - 1.1.4 Le discariche e i compartimenti di tipo A e B nonché un ampliamento di discariche esistenti di tipo C, D ed E secondo la deroga di cui al numero 1.1.3 che si trovano al di sopra di acque sotterranee utilizzabili o nelle zone limitrofe finalizzate alla loro protezione devono trovarsi ad almeno 2 m sopra il livello naturale massimo delle acque sotterranee calcolato su un periodo di dieci anni. Se nel caso di un impianto di ravvenamento il livello delle acque sotterranee è più alto, è determinante quest’ultimo livello.
 - 1.1.5 In caso di deroghe secondo il numero 1.1.3, l’ulteriore volume da adibire a discarica deve essere realizzato in primo luogo tramite un ampliamento verticale del corpo della discarica esistente. L’autorità può in secondo luogo autorizzare un ampliamento orizzontale se è fornita la prova che un innalzamento non è in grado di soddisfare l’ulteriore fabbisogno in termini di volume da adibire a discarica.
@@ -973,7 +999,7 @@ Allegato 4
 | **** ∑6BTEX: benzene, toluolo, etilbenzene, *o*-xilolo, *m*-xilolo, *p*-xilolo |  |
 | ***** ∑16 PAH EPA: naftalina, acenaftilene, 1,2-diidroacenaftene, fluorene, fenantrene, antracene, fluorantene, pirene, benzo[*a*]antracene, crisene, benzo[*a*]pirene, benzo[*b*]fluorantene, benzo[*k*]fluorantene, dibenz[*a*,*h*]antracene, ben-zo[*g*,*h*,*i*]perilene, indeno[1,2,3-*c*,*d*]pirene |  |
 
-- 1.2 Nei singoli casi, l’autorità può autorizzare tenori più elevati di sostanze organiche se è provato che, adottando misure idonee, sono rispettati i requisiti concernenti la limitazione delle emissioni della sostanza interessata stabiliti nell’ordinanza del 16 dicembre 1985[^65] contro l’inquinamento atmosferico (OIAt).
+- 1.2 Nei singoli casi, l’autorità può autorizzare tenori più elevati di sostanze organiche se è provato che, adottando misure idonee, sono rispettati i requisiti concernenti la limitazione delle emissioni della sostanza interessata stabiliti nell’ordinanza del 16 dicembre 1985[^72] contro l’inquinamento atmosferico (OIAt).
 - 1.3
   I rifiuti composti prevalentemente da calcio, alluminio, ferro o silicio possono essere utilizzati come sostanza di correzione della farina cruda se:
   - a. contengono al massimo 10 mg di cadmio per kg;
@@ -1011,7 +1037,7 @@ Allegato 4
   - b. il legname di scarto e i rifiuti di legname; se impregnati con prodotti per la protezione del legno mediante un procedimento a getto o ricoperti con un rivestimento contenente composti organo-alogenati oppure trattati in modo intensivo con prodotti per la protezione del legno come il pentaclorofenolo, il legname di scarto e i rifiuti di legname possono essere impiegati soltanto se, in fase di riscaldamento, vengono trattati a una temperatura minima di 1100° C per almeno due secondi;
   - c. i rifiuti di carta, cartone, materie tessili o plastica, selezionati secondo la tipologia, se non è possibile riciclarli secondo metodi conformi allo stato della tecnica;
   - d. i solventi organici e gli oli esausti; se non superano i valori limite prescritti per i PCB e non contengono sostanze organiche alogenate secondo il numero 2.2 lettera a, i solventi organici e gli oli esausti possono essere impiegati soltanto se, in fase di riscaldamento, vengono trattati a una temperatura minima di 1100° C per almeno due secondi;
-  - e. i fanghi di depurazione provenienti dagli impianti di depurazione delle acque di scarico e le farine animali e ossee, se il fosforo è stato precedentemente recuperato conformemente all’articolo 15.
+  - e. i fanghi di depurazione provenienti dagli impianti centrali di depurazione delle acque di scarico e le farine animali e ossee, se sono soddisfatte le prescrizioni di cui agli articoli 15, 15*a* e 15*b*.
 - 2.2
   Nei sistemi d'incenerimento principale e secondario possono essere utilizzati come sostanze combustibili altri rifiuti se il clinker di cemento fabbricato soddisfa i requisiti di cui al numero 1.6 e se:
   - a. non sono superati i valori limite seguenti (tenori totali):
@@ -1034,9 +1060,9 @@ Allegato 4
 | Sostanze organiche alogenate, come il cloruro | 10 000 |
 | * ∑6 congeneri × 4,3 (n. IUPAC): 28, 52, 101, 138, 153, 180 |  |
 
-- b. non contengono rifiuti sanitari;
-- c. non contengono rifiuti pericolosi per la sicurezza, come rifiuti esplosivi o soggetti a combustione spontanea.
-
+-
+  - b. non contengono rifiuti sanitari;
+  - c. non contengono rifiuti pericolosi per la sicurezza, come rifiuti esplosivi o soggetti a combustione spontanea.
 - 2.3
   Nei singoli casi, l’autorità può autorizzare tenori più elevati se è provato che:
   - a. adottando misure idonee, sono rispettati i requisiti concernenti la limitazione delle emissioni della sostanza interessata stabiliti nell’OIAt; e
@@ -1092,7 +1118,7 @@ Allegato 5
   Nelle discariche e nei compartimenti di tipo A è ammesso depositare i rifiuti seguenti, a condizione che non siano inquinati da altri rifiuti:
   - a. il materiale di scavo e di sgombero che soddisfa i requisiti di cui all’allegato 3 numero 1, se sono state precedentemente rimosse le frazioni riciclabili;
   - b. i fanghi di lavaggio della ghiaia provenienti dal trattamento di materiale di scavo e di sgombero secondo la lettera a;
-  - c. il materiale asportato dallo strato superiore e da quello inferiore del suolo, se non supera i valori indicativi di cui agli allegati 1 e 2 O suolo[^66];
+  - c. il materiale asportato dallo strato superiore e da quello inferiore del suolo, se non supera i valori indicativi di cui agli allegati 1 e 2 O suolo[^73];
   - d. i materiali detritici provenienti da bacini di ritenuta.
 
 ## 2 Rifiuti depositabili in discariche e compartimenti di tipo B
@@ -1245,7 +1271,7 @@ Test 2
   - c. i residui vetrificati secondo il numero 2.2;
   - d. le scorie con un tenore massimo di 20 000 mg COT al kg provenienti da impianti nei quali sono sottoposti a trattamento termico i rifiuti speciali;
   - e. le ceneri dei filtri lavate con acidi;
-  - f. le ceneri di griglia e le ceneri residue come pure le ceneri e le polveri dei filtri derivanti dal trattamento termico di legna da ardere secondo l’allegato 5 cifra 31 capoverso 1 dell’ordinanza del 16 dicembre 1985[^67] contro l’inquinamento atmosferico (OIAt);
+  - f. le ceneri di griglia e le ceneri residue come pure le ceneri e le polveri dei filtri derivanti dal trattamento termico di legna da ardere secondo l’allegato 5 cifra 31 capoverso 1 dell’ordinanza del 16 dicembre 1985[^74] contro l’inquinamento atmosferico (OIAt);
   - g. le ceneri di griglia e le ceneri residue derivanti dal trattamento termico di legna che secondo l’allegato 5 cifra 31 capoverso 2 OIAt non è considerata legna da ardere, con un tenore massimo di 20 000 mg COT al kg;
   - h. il materiale minerale non combustibile proveniente da parapalle.
 - 4.2 Il tenore di diossine (PCDD) e furani (PCDF) nei residui prodotti dal trattamento *termico* dei rifiuti deve essere il minimo possibile secondo lo stato della tecnica e in ogni caso non può superare 1 μg di equivalenti di tossicità (TEQ) al kg. Il tenore è calcolato, secondo metodi conformi allo stato della tecnica, sulla base di fattori di tossicità equivalente (FTE).
@@ -1320,9 +1346,9 @@ Test 2
 | Carbonio organico totale liberato fino a 400 °C (COT400) | 50 000 |
 | *, **, ***, ****, ***** cfr. le spiegazioni al numero 2.3 lett. b |  |
 
-- b. la quota di sali solubili nei rifiuti non trattati non supera il cinque per cento in peso;
-- c. nell’eluito dei rifiuti non è superato il valore limite per il cianuro (libero) pari a 0,3 mg CN/l. A tal fine, per 24 ore va eseguito un test di eluizione dei rifiuti in acqua distillata.
-
+-
+  - b. la quota di sali solubili nei rifiuti non trattati non supera il cinque per cento in peso;
+  - c. nell’eluito dei rifiuti non è superato il valore limite per il cianuro (libero) pari a 0,3 mg CN/l. A tal fine, per 24 ore va eseguito un test di eluizione dei rifiuti in acqua distillata.
 - 5.3 Nei singoli casi, previa approvazione dell’UFAM, l’autorità cantonale può autorizzare il deposito di rifiuti non menzionati nel numero 5.1 e che non soddisfano i requisiti di cui al numero 5.2, a condizione che, per ragioni di ordine tecnico, non sia possibile smaltirli in altro modo.
 - 5.4 I rifiuti il cui deposito è ammesso nelle discariche e nei compartimenti di tipo A possono essere depositati in discariche e compartimenti di tipo E come strato di livellamento prima che venga ricoperta la superficie, sempre che, per farlo, non possano essere utilizzati rifiuti di cui ai numeri 5.1–5.3.
 
@@ -1339,7 +1365,7 @@ Allegato 6
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^68]
+...[^75]
 
 Allegato 7
 
@@ -1390,69 +1416,76 @@ I rifiuti di legno possono essere valorizzati termicamente negli impianti a comb
 
 [^1]: RS 814.01
 [^2]: RS 814.20
-[^3]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^4]: RS 814.610
-[^5]: Introdotta aalla cifra II n. 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
-[^6]: RS 814.81
-[^7]: Abrogata dalla cifra I dell’O del 12 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 801).
-[^8]: Correzione del 19 lug. 2016 (RU 2016 2629).
-[^9]: Introdotta dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^10]: Introdotta dalla cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 453).
-[^11]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 453).
-[^12]: Nuova espr. giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^13]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 453).
-[^14]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3515).
-[^15]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^16]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^17]: Introdotto dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 778).
-[^18]: Nuovo testo giusta l’all. 5 cifra II n. 2 dell’O del 1° nov. 2023 sui concimi, in vigore dal 1° gen. 2024 (RU 2023 711). La correzione del 22 apr. 2025 concerne soltanto il testo francese (RU 2025 256).
-[^19]: Correzione del 19 lug. 2016 (RU 2016 2629).
-[^20]: RS 814.12
-[^21]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^22]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^23]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^24]: RS 814.680
+[^3]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 745).
+[^4]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^5]: RS 814.610
+[^6]: Introdotta aalla cifra II n. 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
+[^7]: RS 814.81
+[^8]: Abrogata dalla cifra I dell’O del 12 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 801).
+[^9]: Correzione del 19 lug. 2016 (RU 2016 2629).
+[^10]: Introdotta dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^11]: Introdotta dalla cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 453).
+[^12]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 453).
+[^13]: Nuova espr. giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^14]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 453).
+[^15]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3515).
+[^16]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^17]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^18]: Introdotto dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 778).
+[^19]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 745).
+[^20]: Introdotto dalla cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 745).
+[^21]: Introdotto dalla cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 745).
+[^22]: Introdotto dalla cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 745).
+[^23]: Correzione del 19 lug. 2016 (RU 2016 2629).
+[^24]: RS 814.12
 [^25]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^26]: Correzione del 19 lug. 2016 (RU 2016 2629).
-[^27]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 453).
-[^28]: Abrogato dalla cifra I dell’O del 25 giu. 2025, con effetto dal 1° ago. 2025 (RU 2025 453).
-[^29]: La correzione del 3 ott. 2017 concerne soltanto il testo francese (RU 2017 5137).
-[^30]: La correzione del 3 ott. 2017 concerne soltanto il testo francese (RU 2017 5137).
+[^26]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^27]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^28]: RS 814.680
+[^29]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^30]: Correzione del 19 lug. 2016 (RU 2016 2629).
 [^31]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 453).
-[^32]: Introdotta dalla cifra II n. 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
-[^33]: Introdotto dalla cifra II n. 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
-[^34]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 453).
-[^35]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^36]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^37]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^38]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^39]: Abrogato dalla cifra I dell’O del 12 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 801).
-[^40]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^32]: Abrogato dalla cifra I dell’O del 25 giu. 2025, con effetto dal 1° ago. 2025 (RU 2025 453).
+[^33]: La correzione del 3 ott. 2017 concerne soltanto il testo francese (RU 2017 5137).
+[^34]: La correzione del 3 ott. 2017 concerne soltanto il testo francese (RU 2017 5137).
+[^35]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 453).
+[^36]: Introdotta dalla cifra II n. 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
+[^37]: Introdotto dalla cifra II n. 1 dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5963).
+[^38]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 453).
+[^39]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^40]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
 [^41]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^42]: Introdotta dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^43]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^44]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^42]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^43]: Abrogato dalla cifra I dell’O del 12 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 801).
+[^44]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
 [^45]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
-[^46]: Introdotta dalla cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 453).
-[^47]: [RU 2001 522; 2003 940 all. n. 3, 4793 I 7, 4923; 2005 2695 II 18; 2007 6295; 2008 4377 all. 5 n. 12; 2010 2631 all. n. 3; 2011 2403, 2699 all. 8 cifra II n. 3; 2013 3971; 2015 1903 all. 6 n. 7; 2016 277 all. n. 8; 2018 4205; 2020 5125 all.n. 4; 2021 686; 2022 265 all.n. 2. RU 2023 711]. Vedi ora l’O 1° nov. 2023 (RS 916.171).
-[^48]: RS 814.81
-[^49]: RS 510.620
-[^50]: [RU 1991 169, 628, 1370; 1993 3022 cifra IV n. 4; 1996 905; 1998 2261 art. 26; 2000 703 cifra II n. 15; 2004 3079 art. 43 cpv. 2 n. 2; 2005 2695 cifra II n. 11, 4199 all. 3 cifra II n. 6; 2007 2929, 4477 cifra IV n. 32; 2008 2809 all. 2 n. 10, 4771 all. cifra II n. 1; 2009 6259 cifra II, III; 2011 2699 all. 8 cifra II n. 1]
-[^51]: Nuovo testo giusta la cifra I dell’O del 21 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3515).
-[^52]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^53]: Introdotto dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^54]: Introdotto dalla cifra I dell’O del 21 set. 2018 (RU 2018 3515). Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^55]: RS 814.318.142.1
-[^56]: Introdotto dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
-[^57]: RS 814.680
-[^58]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 453).
-[^59]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 6283).
-[^60]: Materiale di scavo e di sgombero che non soddisfa i requisiti di cui all’all. 3 n. 2.
-[^61]: Materiale di scavo e di sgombero che soddisfa i requisiti di cui all’all. 3 n. 1.
-[^62]: Materiale di scavo e di sgombero che soddisfa i requisiti di cui all’all. 3 n. 2.
-[^63]: RS 814.201
-[^64]: RS 814.20
-[^65]: RS 814.318.142.1
-[^66]: RS 814.12
-[^67]: RS 814.318.142.1
-[^68]: Le mod. possono essere consultate alla RU 2015 5699.
+[^46]: Introdotta dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^47]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^48]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^49]: Nuovo testo giusta la cifra I dell’O del 12 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 801).
+[^50]: Introdotta dalla cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 453).
+[^51]: [RU 2001 522; 2003 940 all. n. 3, 4793 I 7, 4923; 2005 2695 II 18; 2007 6295; 2008 4377 all. 5 n. 12; 2010 2631 all. n. 3; 2011 2403, 2699 all. 8 cifra II n. 3; 2013 3971; 2015 1903 all. 6 n. 7; 2016 277 all. n. 8; 2018 4205; 2020 5125 all.n. 4; 2021 686; 2022 265 all.n. 2. RU 2023 711]. Vedi ora l’O 1° nov. 2023 (RS 916.171).
+[^52]: RS 814.81
+[^53]: RS 510.620
+[^54]: [RU 1991 169, 628, 1370; 1993 3022 cifra IV n. 4; 1996 905; 1998 2261 art. 26; 2000 703 cifra II n. 15; 2004 3079 art. 43 cpv. 2 n. 2; 2005 2695 cifra II n. 11, 4199 all. 3 cifra II n. 6; 2007 2929, 4477 cifra IV n. 32; 2008 2809 all. 2 n. 10, 4771 all. cifra II n. 1; 2009 6259 cifra II, III; 2011 2699 all. 8 cifra II n. 1]
+[^55]: Abrogati dalla cifra I dell’O del 29 ott. 2025, con effetto dal 1° dic. 2025 (RU 2025 745).
+[^56]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 745).
+[^57]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^58]: Introdotto dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^59]: Introdotto dalla cifra I dell’O del 21 set. 2018 (RU 2018 3515). Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^60]: RS 814.318.142.1
+[^61]: Introdotto dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 161).
+[^62]: RS 814.680
+[^63]: Nuovo testo giusta la cifra I dell’O del 25 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 453).
+[^64]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 6283).
+[^65]: Introdotto dalla cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 745).
+[^66]: La mod. può essere consultata alla RU 2025 745.
+[^67]: Materiale di scavo e di sgombero che non soddisfa i requisiti di cui all’all. 3 n. 2.
+[^68]: Materiale di scavo e di sgombero che soddisfa i requisiti di cui all’all. 3 n. 1.
+[^69]: Materiale di scavo e di sgombero che soddisfa i requisiti di cui all’all. 3 n. 2.
+[^70]: RS 814.201
+[^71]: RS 814.20
+[^72]: RS 814.318.142.1
+[^73]: RS 814.12
+[^74]: RS 814.318.142.1
+[^75]: Le mod. possono essere consultate alla RU 2015 5699.
