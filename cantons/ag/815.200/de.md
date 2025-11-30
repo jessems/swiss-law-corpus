@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "815.200"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/815.200/versions/787/show_as_json"
+version: "2025-12-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/815.200/versions/3875/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1428"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Familienzulagen
 
 (EG Familienzulagengesetz, EG FamZG)
 
-Vom 24.03.2009 (Stand 01.01.2010)
+Vom 24.03.2009 (Stand 01.12.2025)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -134,7 +134,7 @@ beschliesst:
 
 <sup>2</sup> Familienausgleichskassen haben über ihre Tätigkeit jährlich Bericht zu erstatten und die Rechnung sowie die nach Bundesrecht erforderlichen statistischen Daten einzureichen.
 
-<sup>3</sup> Aufsicht über die kantonale Familienausgleichskasse und Berichterstattung richten sich nach dem Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung (EG AHVG/IVG) vom 15. März 1994[^2].
+<sup>3</sup> Die Aufsicht über die kantonale Familienausgleichskasse und die Berichterstattung richten sich nach dem Gesetz über die SVA Aargau (SVAG) vom 15. März 1994[^2]. \*
 
 <sup>4</sup> Familienausgleichskassen und Arbeitgebende haben alle Auskünfte zu erteilen, welche für die Wahrnehmung der Aufsicht erforderlich sind.
 
@@ -177,12 +177,14 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 24.03.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 282 |
+| 29.04.2025 | 01.12.2025 | § 18 Abs. 3 | geändert | 2025/07-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.03.2009 | 01.01.2010 | Erstfassung | 2009 S. 282 |
+| § 18 Abs. 3 | 29.04.2025 | 01.12.2025 | geändert | 2025/07-02 |
 
 [^1]: SR 836.2
 [^2]: SAR 831.100
