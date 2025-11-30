@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "545"
 title: "Organisationsreglement der Wirtschaftswissenschaftlichen Fakultät der Universität Luzern"
 lang: "de"
-version: "2024-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/545/versions/4238/show_as_json"
+version: "2025-12-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/545/versions/4540/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9853"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Organisationsreglement<br>der Wirtschaftswissenschaftlichen Fakultät der Univer
 
 (Fakultätsreglement WF)
 
-vom 26.06.2024 (Stand 01.08.2024)
+vom 26.06.2024 (Stand 01.12.2025)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -168,11 +168,11 @@ beschliesst:
 
 ###### § 13 Geheimhaltung
 
-<sup>1</sup> Die Sitzungen der Fakultätsorgane sind nicht öffentlich.
+<sup>1</sup> Die Mitglieder der Fakultätsversammlung dürfen der durch sie vertretenen Gruppierung die Beschlüsse der Fakultätsversammlung, deren wesentliche Begründung und die Stimmenverhältnisse der Abstimmungen bekannt geben. \*
 
-<sup>2</sup> Die Teilnehmerinnen und Teilnehmer an den Sitzungen der Fakultätsorgane unterliegen der Geheimhaltungspflicht.
+<sup>2</sup> In den von der Fakultätsleitung bestimmten Ausnahmefällen dürfen die Mitglieder der Fakultätsversammlung mit den Angehörigen der Fakultät und der Gruppierungen traktandierte Geschäfte vorbesprechen. Die Mitglieder können Ausnahmen bei der Dekanin oder beim Dekan beantragen. \*
 
-<sup>3</sup> Von vorstehenden Bestimmungen bleibt unberührt, dass die Fakultätsleitung die Universitätsleitung oder dass einzelne Mitglieder die durch sie vertretene Gruppierung über Beschlüsse oder den Stand der Beratungen, nicht aber über die Beratungen selbst, unterrichten, es sei denn, dies wird ausdrücklich ausgeschlossen.
+<sup>3</sup> Im Übrigen sind sie verpflichtet, über die Gegenstände, die ihnen bei der Ausübung ihrer Funktion zur Kenntnis gelangen, Verschwiegenheit zu bewahren. Nicht informieren dürfen sie insbesondere über persönliche Äusserungen sowie über Tatsachen, die zum Schutz der Persönlichkeit oder aus Rücksicht auf ein hängiges Verfahren geheim zu halten oder vertraulich sind. \*
 
 ###### § 14 Schlichtung
 
@@ -187,12 +187,18 @@ G 2024-045
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 26.06.2024 | 01.08.2024 | Erstfassung | G 2024-045 |
+| § 13 Abs. 1 | 24.10.2025 | 01.12.2025 | geändert | G 2025-080 |
+| § 13 Abs. 2 | 24.10.2025 | 01.12.2025 | geändert | G 2025-080 |
+| § 13 Abs. 3 | 24.10.2025 | 01.12.2025 | geändert | G 2025-080 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 26.06.2024 | 01.08.2024 | Erlass | Erstfassung | G 2024-045 |
+| 24.10.2025 | 01.12.2025 | § 13 Abs. 1 | geändert | G 2025-080 |
+| 24.10.2025 | 01.12.2025 | § 13 Abs. 2 | geändert | G 2025-080 |
+| 24.10.2025 | 01.12.2025 | § 13 Abs. 3 | geändert | G 2025-080 |
 
 [^1]: SRL Nr. 539c
 [^2]: SRL Nr. 539
