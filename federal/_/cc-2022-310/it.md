@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/310"
 title: "Ordinanza del 18 maggio 2022 sulla garanzia delle capacità di fornitura di gas naturale in situazioni di grave penuria"
 lang: "it"
-version: "2024-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/310/20241101/it/xml/fedlex-data-admin-ch-eli-cc-2022-310-20241101-it-xml-2.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/310/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2022-310-20251201-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza<br>sulla garanzia delle capacità di fornitura di gas naturale <br>in situazioni di grave penuria
 
-del 18 maggio 2022 (Stato 1° novembre 2024)
+del 18 maggio 2022 (Stato 1° dicembre 2025)
 
 Il Consiglio federale,
 
@@ -28,15 +28,15 @@ La presente ordinanza si prefigge di garantire nel miglior modo possibile l’ap
 
 <sup>1</sup>
 
-I seguenti gestori regionali della rete del gas sono tenuti ad adottare misure adeguate per garantire alla Svizzera, in situazioni di grave penuria, un approvvigionamento sufficiente di gas naturale nei mesi da ottobre ad aprile dal 2024 al 2026:
+I seguenti gestori regionali della rete del gas sono tenuti ad adottare misure adeguate per garantire alla Svizzera, in situazioni di grave penuria, un approvvigionamento sufficiente di gas naturale nei mesi da ottobre ad aprile dal 2025 al 2028:
 
 - a. Aziende Industriali di Lugano SA;
-- b. Erdgas Ostschweiz AG;
-- c. Erdgas Zentralschweiz AG;
+- b. Erdgas Zentralschweiz AG;
+- c. Ganeos AG;
 - d. Gasverbund Mittelland AG;
 - e. Gaznat SA.
 
-<sup>2</sup> Devono garantire che dal 1° novembre 2024 e dal 1° novembre 2025 sia stoccato in appositi impianti un volume di gas naturale pari ad almeno il 15 per cento del consumo medio annuo svizzero nella qualità usuale commerciale e che questo volume sia disponibile.
+<sup>2</sup> Devono garantire che dal 1° novembre 2025, dal 1° dicembre 2026 e dal 1° dicembre 2027 sia stoccato in appositi impianti un volume di gas naturale pari ad almeno il 15 per cento del consumo medio annuo svizzero nella qualità usuale commerciale e che questo volume sia disponibile.
 
 ###### Art. 3 Misure
 
@@ -46,9 +46,11 @@ Sono considerate misure adeguate ai sensi dell’articolo 2 capoverso 1 segnatam
 - b. la conclusione di accordi di diritto privato con terzi per lo stoccaggio di gas naturale in Svizzera e all’estero destinato ai consumatori svizzeri;
 - c. l’acquisto di ulteriori capacità nei gasdotti transfrontalieri per il trasporto di gas naturale in Svizzera.
 
-###### Art. 4 Computo nei corrispettivi per l’utilizzazione della rete
+###### Art. 4[^3] Costi imputabili della rete di trasporto
 
-I gestori regionali della rete del gas di cui all’articolo 2 capoverso 1 possono computare nei corrispettivi regionali per l’utilizzazione della rete le spese risultanti dall’obbligo di garantire l’approvvigionamento che non possono essere compensate in altro modo.
+<sup>1</sup> I costi sostenuti a seguito delle misure previste dalla presente ordinanza sono considerati costi imputabili della rete di trasporto secondo l’articolo 8*a* della legge federale del 30 settembre 2016[^4] sull’energia.
+
+<sup>2</sup> Essi devono essere indicati separatamente nel corrispettivo per l’utilizzazione della rete.
 
 ###### Art. 5 Obbligo d’informazione
 
@@ -66,14 +68,19 @@ I gestori regionali della rete del gas di cui all’articolo 2 capoverso 1 sono 
 
 <sup>2</sup> Ha effetto sino al 30 settembre 2023.
 
-<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 30 settembre 2024.[^3]
+<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 30 settembre 2024.[^5]
 
-<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 30 settembre 2025.[^4]
+<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 30 settembre 2025.[^6]
 
-<sup>5</sup> La durata di validità della presente ordinanza è prorogata sino al 30 settembre 2026.[^5]
+<sup>5</sup> La durata di validità della presente ordinanza è prorogata sino al 30 settembre 2026.[^7]
+
+<sup>6</sup> La durata di validità della presente ordinanza è prorogata sino al 30 settembre 2028.[^8]
 
 [^1]: RS 531
-[^2]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore dal 1° nov. 2024 (RU 2024 514).
-[^3]: Introdotto dalla cifra I dell’O del 1° feb. 2023, in vigore dal 1° mag. 2023 (RU 2023 52).
-[^4]: Introdotto dalla cifra I dell’O del 29 set. 2023, in vigore dal 1° dic. 2023 (RU 2023 580).
-[^5]: Introdotto dalla cifra I dell’O del 13 set. 2024, in vigore dal 1° nov. 2024 (RU 2024 514).
+[^2]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 631).
+[^3]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 631).
+[^4]: RS 730.0
+[^5]: Introdotto dalla cifra I dell’O del 1° feb. 2023, in vigore dal 1° mag. 2023 (RU 2023 52).
+[^6]: Introdotto dalla cifra I dell’O del 29 set. 2023, in vigore dal 1° dic. 2023 (RU 2023 580).
+[^7]: Introdotto dalla cifra I dell’O del 13 set. 2024, in vigore dal 1° nov. 2024 (RU 2024 514).
+[^8]: Introdotto dalla cifra I dell’O del 15 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 631).
