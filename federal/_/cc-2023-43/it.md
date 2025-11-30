@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/43"
 title: "Ordinanza del 25 gennaio 2023 sulla costituzione di una riserva di energia elettrica per l’inverno (Ordinanza sulla riserva invernale, OREI)"
 short: "OREI"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/43/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2023-43-20250101-it-xml-2.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/43/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2023-43-20251201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza<br>sulla costituzione di una riserva di energia elettrica per l’inve
 
 (Ordinanza sulla riserva invernale, OREI)
 
-del 25 gennaio 2023 (Stato 1° gennaio 2025)
+del 25 gennaio 2023 (Stato 1° dicembre 2025)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 8*a*capoverso 7, 9 e 30 capoverso 2 della legge del 23 marzo 2007[^1] sull’approvvigionamento elettrico (LAEl),[^2]
+visti gli articoli 8*b* capoverso 7, 9 capoverso 2 e 30 capoverso 2 della legge del 23 marzo 2007[^1] sull’approvvigionamento elettrico (LAEl),[^2]
 
 ordina:
 
@@ -43,7 +43,7 @@ La presente ordinanza disciplina:
 
 <sup>1</sup> La Commissione federale dell’energia elettrica (ElCom) determina annualmente i valori di riferimento e ulteriori aspetti della riserva di energia idroelettrica e provvede alla loro pubblicazione.
 
-<sup>2</sup> Dimensiona la riserva di energia idroelettrica in modo tale che la stessa, in abbinamento alla riserva complementare, possa contribuire a garantire l’approvvigionamento elettrico per alcune settimane in inverno o all’inizio della primavera in caso di penuria. A tal fine, la ElCom ipotizza il caso straordinario in cui l’importazione di elettricità sia possibile solo in misura molto limitata e nel contempo la quantità di elettricità prodotta a livello nazionale sia ridotta e il fabbisogno di elettricità elevato.
+<sup>2</sup> Dimensiona la riserva di energia idroelettrica in modo tale che la stessa, in abbinamento alla riserva complementare, possa contribuire a garantire l’approvvigionamen-to elettrico per alcune settimane in inverno o all’inizio della primavera in caso di penuria. A tal fine, la ElCom ipotizza il caso straordinario in cui l’importazione di elettricità sia possibile solo in misura molto limitata e nel contempo la quantità di elettricità prodotta a livello nazionale sia ridotta e il fabbisogno di elettricità elevato.
 
 <sup>3</sup>
 
@@ -113,26 +113,26 @@ L’accordo deve contenere almeno:
 
 <sup>4</sup> In caso di variazione della quantità di energia da conservare o del periodo di conservazione è possibile modificare o risolvere anticipatamente gli accordi pluriennali.
 
-<sup>5</sup> Se la partecipazione alla riserva si basa su una decisione della ElCom (art. 3 cpv. 5), il contenuto uniforme dell’accordo diventa parte integrante di tale obbligo.
+<sup>5</sup> Se la partecipazione alla riserva si basa su una decisione della ElCom (art. 3*a* cpv. 5), il contenuto uniforme dell’accordo diventa parte integrante di tale obbligo.[^11]
 
-###### Art. 5a[^11] Indennizzo forfettario e rimunerazione per la conservazione di potenza
+###### Art. 5a[^12] Indennizzo forfettario e rimunerazione per la conservazione di potenza
 
 <sup>1</sup>
 
 I partecipanti alla riserva ricevono:
 
 - a. per la conservazione di energia: un indennizzo forfettario;
-- b. per l’eventuale conservazione di potenza (art. 3 cpv. 4): una rimunerazione moderata.
+- b.[^13] per un’eventuale conservazione di potenza disposta in via supplementare (art. 3*a* cpv. 4): una rimunerazione moderata.
 
 <sup>2</sup> La ElCom calcola e pubblica ogni anno il tasso per l’indennizzo forfettario per GWh di energia conservata. Per il calcolo di tale tasso adotta come valore di base la differenza di prezzo media tra il primo e il secondo trimestre dell’anno in cui termina il periodo di conservazione dell’energia. Il valore di base viene moltiplicato per un fattore pari a 1,3.
 
 <sup>3</sup> Come base di dati per questo valore di base, la ElCom considera i prezzi di liquidazione pubblicati dei contratti trimestrali del tipo «base» sul mercato a termine svizzero nei 30 giorni precedenti la pubblicazione dei valori di riferimento. Se per l’anno del calcolo i prezzi di liquidazione pubblicati non sono sufficienti, applica una metodologia alternativa adeguata. In particolare, può riferirsi a un altro periodo, utilizzare informazioni storiche sui prezzi o dati dei mercati a termine dei Paesi limitrofi.
 
-<sup>4</sup> In caso di aumento della quantità di energia da conservare (art. 3 cpv. 3), l’indennizzo forfettario viene determinato in ugual modo. Per definire il valore di base per la quantità supplementare da conservare si considera il periodo di 30 giorni di calendario precedente la comunicazione dei valori di riferimento modificati.
+<sup>4</sup> In caso di aumento della quantità di energia elettrica da conservare (art. 3*a* cpv. 3), l’indennizzo forfettario viene determinato in ugual modo. Per definire il valore di base per la quantità supplementare da conservare si considera il periodo di 30 giorni di calendario precedente la comunicazione dei valori di riferimento modificati.[^14]
 
 <sup>5</sup> Per la conservazione di potenza disposta in via supplementare, la ElCom definisce una rimunerazione in funzione della situazione. A tale scopo tiene conto della situazione eccezionale concreta.
 
-###### Art. 5b[^12] Sanzione amministrativa e rimborso dei profitti
+###### Art. 5b[^15] Sanzione amministrativa e rimborso dei profitti
 
 <sup>1</sup> Al partecipante alla riserva che non adempie o non adempie completamente all’obbligo di conservare energia o potenza, la ElCom infligge una sanzione amministrativa che, a seconda della gravità della violazione, può raggiungere il 10 per cento del fatturato annuo.
 
@@ -166,20 +166,15 @@ D’intesa con la ElCom, il DATEC può:
 
 - a. aumentare la potenza di 1000 MW, se si prospetta un fabbisogno più elevato;
 - b. stabilire la priorità e l’entità con cui gli impianti di cui al capoverso 2 sono integrati nella riserva complementare;
-- c.[^13] ordinare alla società di rete di svolgere bandi pubblici per gruppi elettrogeni di emergenza e impianti di cogenerazione (art. 14 cpv. 2). .
+- c.[^16] ordinare alla società di rete di svolgere bandi pubblici per gruppi elettrogeni di emergenza e impianti di cogenerazione (art. 14 cpv. 2). .
 
-<sup>4</sup> La partecipazione alla riserva complementare dura al massimo fino al 31 maggio 2026. È fatta salva un’eventuale proroga della partecipazione a seguito di disposizioni successive alla presente ordinanza.
+<sup>4</sup> La partecipazione alla riserva complementare dura fino al 31 maggio 2030.[^17]
 
 ###### Art. 7 Partecipazione dei gestori di gruppi elettrogeni di emergenza e di impianti di cogenerazione alla riserva complementare
 
-<sup>1</sup> I gestori di gruppi elettrogeni di emergenza e i gestori di impianti di cogenerazione con una potenza inferiore a 5 MW possono partecipare alla riserva soltanto attraverso un aggregatore che raggruppi gli impianti.
+<sup>1</sup> I gestori di gruppi elettrogeni di emergenza e i gestori di impianti di cogenerazione con una potenza inferiore a 30 MW possono partecipare alla riserva soltanto attraverso un aggregatore che raggruppi gli impianti.[^18]
 
-<sup>2</sup>
-
-I gestori di gruppi elettrogeni di emergenza possono partecipare alla riserva complementare fino al 30 aprile 2023 se gli impianti funzionano in isola e non immettono elettricità in rete. Per la partecipazione devono essere adempiute le seguenti condizioni:
-
-- a. l’accesso alla rete è negato per motivi tecnici, non eliminabili a breve termine, secondo l’articolo 13 capoverso 2 LAEl; e
-- b. l’impianto è commutato nella modalità di funzionamento a isola e può funzionare secondo il programma previsionale solamente nel caso di un prelievo dalla riserva o di un guasto di rete.
+<sup>2</sup> ...[^19]
 
 <sup>3</sup>
 
@@ -191,15 +186,15 @@ I gestori di impianti di cogenerazione possono partecipare alla riserva solament
 
 <sup>4</sup> Le emissioni di CO<sub>2</sub> generate dalla produzione di energia elettrica per la riserva complementare attraverso gruppi elettrogeni di emergenza e impianti di cogenerazione con cui i gestori non partecipano al sistema di scambio di quote di emissioni devono essere interamente compensate attraverso la consegna di attestati nazionali o internazionali.
 
-<sup>5</sup> I gestori delle reti di distribuzione, i gruppi di bilancio e i fornitori di energia elettrica sono tenuti a collaborare, nell’ambito delle loro attività usuali, al prelievo di energia elettrica dai gruppi elettrogeni di emergenza o dagli impianti di cogenerazione, preparando e fornendo i dati necessari. [^14]
+<sup>5</sup> I gestori delle reti di distribuzione, i gruppi di bilancio e i fornitori di energia elettrica sono tenuti a collaborare, nell’ambito delle loro attività usuali, al prelievo di energia elettrica dai gruppi elettrogeni di emergenza o dagli impianti di cogenerazione, preparando e fornendo i dati necessari. [^20]
 
-<sup>6</sup> Se la fornitura dei dati comporta costi non coperti sproporzionatamente elevati, essi possono fatturarli all’aggregatore. L’UFE verifica il diritto alla fatturazione di tali costi e, se del caso, aumenta in uguale misura l’importo forfettario corrisposto all’aggregatore.[^15]
+<sup>6</sup> Se la fornitura dei dati comporta costi non coperti sproporzionatamente elevati, essi possono fatturarli all’aggregatore. L’UFE verifica il diritto alla fatturazione di tali costi e, se del caso, aumenta in uguale misura l’importo forfettario corrisposto all’aggregatore.[^21]
 
 ###### Art. 8 Costituzione e ampliamento della riserva complementare con centrali elettriche di riserva
 
 <sup>1</sup> La riserva complementare è costituita con i gestori delle centrali elettriche di riserva con cui il DATEC ha stipulato un accordo in vista della partecipazione alla riserva e della messa in esercizio a partire dal 15 febbraio 2023.
 
-<sup>2</sup> Per il raggiungimento della potenza di cui all’articolo 6 capoverso 1, l’UFE può includere nella riserva complementare, tramite bandi pubblici, ulteriori gestori di centrali elettriche di riserva esistenti. Inoltre può svolgere bandi pubblici per nuove centrali elettriche di riserva, affinché i relativi gestori possano in un secondo tempo, se necessario, essere inclusi nella riserva complementare.[^16]
+<sup>2</sup> Per il raggiungimento della potenza di cui all’articolo 6 capoverso 1, l’UFE può includere nella riserva complementare, tramite bandi pubblici, ulteriori gestori di centrali elettriche di riserva esistenti. Inoltre può svolgere bandi pubblici per nuove centrali elettriche di riserva, affinché i relativi gestori possano in un secondo tempo, se necessario, essere inclusi nella riserva complementare.[^22]
 
 <sup>3</sup>
 
@@ -209,11 +204,11 @@ Per l’aggiudicazione sono considerati in particolare i seguenti criteri:
 - b. tempo necessario affinché un impianto sia convertito e pronto all’impiego;
 - c. ulteriori criteri come la qualità tecnica, l’ammissibilità, gli effetti sull’ambiente, l’ubicazione e l’allacciamento alla rete di un progetto nonché la possibilità di alimentare l’impianto con vettori energetici rinnovabili.
 
-<sup>4</sup> L’UFE può escludere le offerte con compensi per la disponibilità eccessivamente elevati e annullare il bando pubblico.[^17]
+<sup>4</sup> L’UFE può escludere le offerte con compensi per la disponibilità eccessivamente elevati e annullare il bando pubblico.[^23]
 
-<sup>5</sup> Se non è possibile includere nella riserva nuove centrali elettriche di riserva a causa della mancanza di una base legale, ai promotori che avevano in precedenza ottenuto l’aggiudicazione sono rimborsate le spese necessarie per la pianificazione dei progetti e per le necessarie prestazioni preliminari. L’UFE decide in merito su richiesta. Se le prestazioni preliminari e le attività di pianificazione dei progetti mantengono a medio termine un valore per i promotori nonostante la mancata inclusione nella riserva, in sede di rimborso se ne tiene conto in misura adeguata.[^18]
+<sup>5</sup> Se non è possibile includere nella riserva nuove centrali elettriche di riserva a causa della mancanza di una base legale, ai promotori che avevano in precedenza ottenuto l’aggiudicazione sono rimborsate le spese necessarie per la pianificazione dei progetti e per le necessarie prestazioni preliminari. L’UFE decide in merito su richiesta. Se le prestazioni preliminari e le attività di pianificazione dei progetti mantengono a medio termine un valore per i promotori nonostante la mancata inclusione nella riserva, in sede di rimborso se ne tiene conto in misura adeguata.[^24]
 
-###### Art. 9[^19]
+###### Art. 9[^25]
 
 ###### Art. 10 Accordo con i gestori delle centrali idroelettriche di riserva e compenso per la disponibilità
 
@@ -228,14 +223,14 @@ Nell’accordo sono definiti in particolare:
 - c. il compenso per la disponibilità e l’indennizzo per il prelievo corrisposti al gestore;
 - d. test di operatività periodici nonché un lasso di tempo per la revisione e la manutenzione;
 - e. i dettagli operativi in caso di impiego, come il programma previsionale;
-- f.[^20] i contenuti di cui all’articolo 5 capoverso 2 lettere b e d;
-- g.[^21] una pena convenzionale in caso di inosservanza degli obblighi relativi alla riserva.
+- f.[^26] i contenuti di cui all’articolo 5 capoverso 2 lettere b e d;
+- g.[^27] una pena convenzionale in caso di inosservanza degli obblighi relativi alla riserva.
 
 <sup>3</sup> Se obbliga un gestore a partecipare alla riserva complementare, in caso di necessità il DATEC decide anche i contenuti dell’accordo.
 
 <sup>4</sup> Con il compenso per la disponibilità sono compensati i costi fissi della gestione indipendenti dall’impiego come la disponibilità dell’impianto, l’approvvigionamento e l’immagazzinamento dei vettori energetici, i costi del personale e i costi di raccordo alla rete. L’ammontare del compenso deve essere adeguato.
 
-<sup>5</sup> Il compenso per la disponibilità è ridotto pro rata temporis se un gestore utilizza la centrale elettrica di riserva per scopi operativi propri (art. 11 cpv. 2<sup>bis</sup>).[^22]
+<sup>5</sup> Il compenso per la disponibilità è ridotto pro rata temporis se un gestore utilizza la centrale elettrica di riserva per scopi operativi propri (art. 11 cpv. 2<sup>bis</sup>).[^28]
 
 ###### Art. 11 Requisiti operativi e restrizioni d’esercizio delle centrali elettriche di riserva
 
@@ -246,11 +241,11 @@ Nell’accordo sono definiti in particolare:
 Al di fuori del periodo di disponibilità i gestori con centrali elettriche di riserva possono fornire prestazioni di servizio relative al sistema se rispettano i valori limite di emissioni e le prescrizioni cantonali. Il periodo di disponibilità va dal 1° dicembre al 31 maggio; sono fatte salve:
 
 - a. una durata più breve stabilita dalla ElCom per l’inverno in questione;
-- b. una durata diversa se essa è concordata nell’accordo raggiunto prima dell’inizio della riserva complementare secondo l’articolo 8 capoverso 1.[^23]
+- b. una durata diversa se essa è concordata nell’accordo raggiunto prima dell’inizio della riserva complementare secondo l’articolo 8 capoverso 1.[^29]
 
-<sup>2bis</sup> Le centrali di riserva integrate in un’attività aziendale possono essere utilizzate dal gestore per scopi operativi propri durante e al di fuori del periodo di disponibilità e anche in caso di grave penuria, a condizione che vengano rispettati i valori limite di emissioni e le prescrizioni cantonali.[^24]
+<sup>2bis</sup> Le centrali di riserva integrate in un’attività aziendale possono essere utilizzate dal gestore per scopi operativi propri durante e al di fuori del periodo di disponibilità e anche in caso di grave penuria, a condizione che vengano rispettati i valori limite di emissioni e le prescrizioni cantonali.[^30]
 
-<sup>2ter</sup> Sono fatte salve disposizioni derogatorie fondate sulla legge del 17 giugno 2016[^25] sull’approvvigionamento del Paese (LAP).[^26]
+<sup>2ter</sup> Sono fatte salve disposizioni derogatorie fondate sulla legge del 17 giugno 2016[^31] sull’approvvigionamento del Paese (LAP).[^32]
 
 <sup>3</sup>
 
@@ -267,7 +262,7 @@ D’intesa con la ElCom, l’UFE può definire ulteriori requisiti operativi tec
 
 Nel caso le tariffe per l’utilizzo delle condotte di trasporto dei vettori energetici siano inadeguate, l’UFE può stabilire una tariffa basata sui costi.
 
-###### Art. 13[^27]
+###### Art. 13[^33]
 
 ###### Art. 14 Costituzione e ampliamento della riserva complementare con gruppi elettrogeni di emergenza e impianti di cogenerazione
 
@@ -275,15 +270,20 @@ Nel caso le tariffe per l’utilizzo delle condotte di trasporto dei vettori ene
 
 <sup>2</sup> Per raggiungere la potenza di cui all’articolo 6 capoverso 1 possono essere integrati nella riserva complementare ulteriori gestori di gruppi elettrogeni di emergenza e dal 1° gennaio 2024 anche i gestori di impianti di cogenerazione. La società di rete svolge i bandi pubblici necessari a tal fine.
 
-<sup>3</sup> ... [^28]
+<sup>3</sup> ... [^34]
 
 <sup>4</sup> Questo obbligo non può essere impartito per i gruppi elettrogeni di emergenza che appartengono a infrastrutture militari o critiche di altro tipo.
 
 ###### Art. 15 Accordo con gli aggregatori e i gestori di gruppi elettrogeni di emergenza e di impianti di cogenerazione
 
-<sup>1</sup> La società di rete stipula con ogni aggregatore un accordo circa le modalità per la messa a disposizione congiunta dei gruppi elettrogeni di emergenza e degli impianti di cogenerazione per la riserva complementare. Per gli impianti di cogenerazione a partire da una potenza di 5 MW, essa stipula un accordo direttamente con i gestori, sempre che questi ultimi soddisfino i requisiti tecnici della società di rete.[^29]
+<sup>1</sup>
 
-<sup>2</sup> Gli aggregatori ricevono un importo forfettario, formato da un contributo unico per il servizio di aggregazione prestato e da un forfait per ciascun impianto e inverno. L’importo forfettario comprende anche i costi aggiuntivi non coperti di cui all’articolo 7 capoverso 6.[^30]
+La società di rete stipula con i seguenti attori un accordo concernente le modalità per la messa a disposizione dei gruppi elettrogeni di emergenza e degli impianti di cogenerazione per la riserva complementare:
+
+- a. nel caso di gruppi elettrogeni di emergenza e di impianti di cogenerazione aventi una potenza inferiore a 30 MW: con i singoli aggregatori;
+- b. nel caso di impianti di cogenerazione aventi una potenza pari o superiore a 30 MW: con i singoli gestori.[^35]
+
+<sup>2</sup> Gli aggregatori ricevono un importo forfettario, formato da un contributo unico per il servizio di aggregazione prestato e da un forfait per ciascun impianto e inverno. L’importo forfettario comprende anche i costi aggiuntivi non coperti di cui all’articolo 7 capoverso 6.[^36]
 
 <sup>3</sup> Gli aggregatori stipulano con i gestori dei gruppi elettrogeni di emergenza e degli impianti di cogenerazione un accordo volto a garantire un impiego ottimale degli impianti per la riserva.
 
@@ -295,16 +295,16 @@ Nel caso le tariffe per l’utilizzo delle condotte di trasporto dei vettori ene
 
 ###### Art. 16 Condizioni quadro e compenso per la disponibilità per i gestori di gruppi elettrogeni di emergenza e di impianti di cogenerazione
 
-<sup>1</sup> Nel periodo di disponibilità, i gruppi elettrogeni di emergenza e gli impianti di cogenerazione devono potere essere pronti all’impiego in qualsiasi momento per la riserva complementare (art. 17 cpv. 3). Il periodo di disponibilità va dal 15 febbraio al 30 aprile.[^31]
+<sup>1</sup> Nel periodo di disponibilità, i gruppi elettrogeni di emergenza e gli impianti di cogenerazione devono potere essere pronti all’impiego in qualsiasi momento per la riserva complementare (art. 17 cpv. 3). Il periodo di disponibilità va dal 15 febbraio al 30 aprile.[^37]
 
 <sup>2</sup>
 
-Un impiego da parte del gestore durante il periodo di disponibilità al di fuori della riserva è possibile, fatte salve disposizioni derogatorie fondate sulla LAP[^32]:[^33]
+Un impiego da parte del gestore durante il periodo di disponibilità al di fuori della riserva è possibile, fatte salve disposizioni derogatorie fondate sulla LAP[^38]:[^39]
 
-- a.[^34] per scopi operativi propri in caso di interruzione della rete o di grave penuria, a condizione che vengano rispettati i valori limite di emissioni e le prescrizioni cantonali;
+- a.[^40] per scopi operativi propri in caso di interruzione della rete o di grave penuria, a condizione che vengano rispettati i valori limite di emissioni e le prescrizioni cantonali;
 - b. per la messa a disposizione di prestazioni di servizio relative al sistema, se non mette a rischio la capacità di prelievo dalla riserva; la società di rete stabilisce le relative condizioni.
 
-<sup>3</sup> Con il compenso per la disponibilità sono coperti i costi fissi dei gestori indipendenti dall’impiego come la disponibilità del gruppo elettrogeno di emergenza o dell’impianto di cogenerazione e i necessari investimenti nell’impianto. In caso di utilizzo per scopi operativi propri, il compenso per la disponibilità è ridotto pro rata temporis. Se gli impianti sono raggruppati attraverso aggregatori, i gestori ricevono tale compenso in forma forfettaria.[^35]
+<sup>3</sup> Con il compenso per la disponibilità sono coperti i costi fissi dei gestori indipendenti dall’impiego come la disponibilità del gruppo elettrogeno di emergenza o dell’impianto di cogenerazione e i necessari investimenti nell’impianto. In caso di utilizzo per scopi operativi propri, il compenso per la disponibilità è ridotto pro rata temporis. Se gli impianti sono raggruppati attraverso aggregatori, i gestori ricevono tale compenso in forma forfettaria.[^41]
 
 <sup>4</sup> L’UFE può stabilire per gli impianti requisiti operativi tecnici generali analogamente all’articolo 11 capoverso 3.
 
@@ -361,7 +361,7 @@ Nel caso di una mancata compensazione del mercato, alla società di rete sono no
 
 ###### Art. 20 Indennizzo per il prelievo
 
-<sup>1</sup> In caso di prelievo, i gestori ricevono un indennizzo per il prelievo dalla società di rete.[^36]
+<sup>1</sup> In caso di prelievo, i gestori ricevono un indennizzo per il prelievo dalla società di rete.[^42]
 
 <sup>2</sup> Per la riserva di energia idroelettrica la società di rete calcola l’indennizzo secondo i requisiti della ElCom (art. 2 cpv. 3 lett. d).
 
@@ -379,7 +379,7 @@ Per le centrali elettriche di riserva l’indennizzo per il prelievo compensa:
 
 <sup>5</sup> Nel caso dei gruppi elettrogeni di emergenza e degli impianti di cogenerazione, l’indennizzo per il prelievo compensa i costi della gestione dipendenti dall’utilizzo come i costi per i vettori energetici, i diritti di emissione oppure gli attestati nazionali o internazionali, la tassa sul CO<sub>2</sub> e ulteriori mezzi d’esercizio. Il capoverso 4 si applica per analogia.
 
-<sup>6</sup> La tassa sul CO<sub>2</sub> è restituita solamente se il gestore non può far valere alcun diritto di restituzione secondo la legge del 23 dicembre 2011[^37] sul CO<sub>2</sub>. Lo stesso vale per l’imposta sugli oli minerali secondo la legge federale del 21 giugno 1996[^38] sull’imposizione degli oli minerali.
+<sup>6</sup> La tassa sul CO<sub>2</sub> è restituita solamente se il gestore non può far valere alcun diritto di restituzione secondo la legge del 23 dicembre 2011[^43] sul CO<sub>2</sub>. Lo stesso vale per l’imposta sugli oli minerali secondo la legge federale del 21 giugno 1996[^44] sull’imposizione degli oli minerali.
 
 ###### Art. 21 Sovrapprezzo in caso di prelievo e vendita dell’energia
 
@@ -397,37 +397,37 @@ Per le centrali elettriche di riserva l’indennizzo per il prelievo compensa:
 
 I costi per la riserva di energia elettrica sono costituiti da:
 
-- a.[^39] l’indennizzo forfettario per la conservazione di energia e la rimunerazione per la conservazione di potenza disposta in via supplementare versati ai partecipanti alla riserva di energia idroelettrica;
+- a.[^45] l’indennizzo forfettario per la conservazione di energia e la rimunerazione per la conservazione di potenza disposta in via supplementare versati ai partecipanti alla riserva di energia idroelettrica;
 - b. un compenso per la disponibilità corrisposto ai gestori di centrali elettriche di riserva, di gruppi elettrogeni di emergenza e di impianti di cogenerazione;
 - c. un indennizzo per il prelievo corrisposto ai gestori;
 - d. gli importi forfettari corrisposti agli aggregatori per i servizi prestati;
-- e.[^40] la quota dei costi dell’energia di compensazione di cui la Confederazione ha convenuto l’assunzione con i gestori o gli aggregatori;
-- f.[^41] i costi necessari per la riserva complementare di cui la Confederazione ha convenuto l’assunzione con terzi;
-- g.[^42] il rimborso delle spese secondo l’articolo 8 capoverso 5.
+- e.[^46] la quota dei costi dell’energia di compensazione di cui la Confederazione ha convenuto l’assunzione con i gestori o gli aggregatori;
+- f.[^47] i costi necessari per la riserva complementare di cui la Confederazione ha convenuto l’assunzione con terzi;
+- g.[^48] il rimborso delle spese secondo l’articolo 8 capoverso 5.
 
 <sup>2</sup>
 
-Il finanziamento dei costi secondo il capoverso 1 è previsto:[^43]
+Il finanziamento dei costi secondo il capoverso 1 è previsto:[^49]
 
-- a.[^44] come parte del corrispettivo per l’utilizzazione della rete di trasporto (art. 15 cpv. 2 lett. a LAEl); questa parte del corrispettivo per l’utilizzazione della rete figura come voce separata nella fattura, insieme ai costi speciali di cui all’articolo 15*a* LAEl;
+- a.[^50] come parte del corrispettivo per l’utilizzazione della rete di trasporto (art. 15 cpv. 2 lett. a LAEl); questa parte del corrispettivo per l’utilizzazione della rete figura come voce separata nella fattura, insieme ai costi speciali di cui all’articolo 15*a* LAEl;
 - b.
   attraverso le entrate derivanti da:
   - 1. i pagamenti dei gruppi di bilancio di cui all’articolo 21 capoverso 1,
-  - [tab] 1<sup>bis</sup>[^45]le sanzioni amministrative e il rimborso dei profitti di cui all’articolo 5*b*,
-  - 2. [^46] le pene convenzionali di cui all’articolo 10 capoverso 2 lettera g o all’articolo 15 capoverso 4,
-  - 3.[^47] i rimborsi stabiliti negli accordi con i gestori della riserva.
+  - [tab] 1<sup>bis</sup>[^51]le sanzioni amministrative e il rimborso dei profitti di cui all’articolo 5*b*,
+  - 2. [^52] le pene convenzionali di cui all’articolo 10 capoverso 2 lettera g o all’articolo 15 capoverso 4,
+  - 3.[^53] i rimborsi stabiliti negli accordi con i gestori della riserva.
 
-<sup>3</sup> La società di rete tiene per i fondi di cui al capoverso 2 una voce contabile distinta.[^48]
+<sup>3</sup> La società di rete tiene per i fondi di cui al capoverso 2 una voce contabile distinta.[^54]
 
-<sup>4</sup> L’onere di esecuzione, in particolare quello della società di rete, inclusi i lavori preparatori, è pure finanziato con le entrate di cui al capoverso 2. Sino alla fine dell’esercizio 2023 il calcolo si basa sui costi effettivi.[^49]
+<sup>4</sup> L’onere di esecuzione, in particolare quello della società di rete, inclusi i lavori preparatori, è pure finanziato con le entrate di cui al capoverso 2. Sino alla fine dell’esercizio 2023 il calcolo si basa sui costi effettivi.[^55]
 
-<sup>5</sup> A partire dall’esercizio 2024 i costi computabili della riserva di energia elettrica sono calcolati analogamente all’articolo 15 LAEl e le differenze di copertura sono calcolate secondo l’articolo 18*a* capoverso 3 dell’ordinanza del 14 marzo 2008[^50] sull’approvvigionamento elettrico (OAEl). A partire dall’esercizio 2024, ai valori patrimoniali necessari per la riserva di energia elettrica sono applicati interessi al tasso di costo del capitale di terzi secondo l’allegato 1 OAEl.
+<sup>5</sup> A partire dall’esercizio 2024 i costi computabili della riserva di energia elettrica sono calcolati analogamente all’articolo 15 LAEl e le differenze di copertura sono calcolate secondo l’articolo 18*a* capoverso 3 dell’ordinanza del 14 marzo 2008[^56] sull’approvvigionamento elettrico (OAEl). A partire dall’esercizio 2024, ai valori patrimoniali necessari per la riserva di energia elettrica sono applicati interessi al tasso di costo del capitale di terzi secondo l’allegato 1 OAEl.
 
-<sup>6</sup> Se per la riserva di energia elettrica la società di rete sostiene costi di finanziamento effettivi, ad essa non imputabili, che non sono interamente computabili sulla base del capoverso 5, la ElCom può, su richiesta, dichiarare computabili tali costi non coperti e quindi compensarli. Il finanziamento avviene in analogia al capoverso 4.[^51]
+<sup>6</sup> Se per la riserva di energia elettrica la società di rete sostiene costi di finanziamento effettivi, ad essa non imputabili, che non sono interamente computabili sulla base del capoverso 5, la ElCom può, su richiesta, dichiarare computabili tali costi non coperti e quindi compensarli. Il finanziamento avviene in analogia al capoverso 4.[^57]
 
-<sup>7</sup> Per la decisione di cui al capoverso 6, la ElCom si accerta che i costi di finanziamento che la società di rete imputa alla riserva di energia elettrica corrispondano alla relativa quota e siano complessivamente adeguati. Essa include nella valutazione anche gli interessi di cui al capoverso 5 che negli anni precedenti hanno superato i costi di finanziamento effettivi.[^52]
+<sup>7</sup> Per la decisione di cui al capoverso 6, la ElCom si accerta che i costi di finanziamento che la società di rete imputa alla riserva di energia elettrica corrispondano alla relativa quota e siano complessivamente adeguati. Essa include nella valutazione anche gli interessi di cui al capoverso 5 che negli anni precedenti hanno superato i costi di finanziamento effettivi.[^58]
 
-###### Art. 22a[^53] Pagamento ai partecipanti alla riserva, agli aggregatori e ad altri attori
+###### Art. 22a[^59] Pagamento ai partecipanti alla riserva, agli aggregatori e ad altri attori
 
 <sup>1</sup> Per gli accordi stipulati dalla società di rete, i pagamenti ai partecipanti alla riserva, agli aggregatori e ad altri attori collegati alla riserva di energia elettrica sono effettuati dalla società di rete.
 
@@ -451,7 +451,7 @@ Il finanziamento dei costi secondo il capoverso 1 è previsto:[^43]
 
 <sup>2</sup> In caso di prelievo, la ElCom può esigere dai gruppi di bilancio partecipanti la dichiarazione delle transazioni commerciali relative al prelievo. Può esigere la dichiarazione anche da altri commercianti e ulteriori operatori di mercato in merito a transazioni a valle.
 
-<sup>3</sup> I partecipanti alla riserva comunicano tempestivamente all’autorità cantonale preposta al controllo dell’inquinamento atmosferico gli impianti della riserva complementare con cui si sono impegnati a partecipare.[^54]
+<sup>3</sup> I partecipanti alla riserva comunicano tempestivamente all’autorità cantonale preposta al controllo dell’inquinamento atmosferico gli impianti della riserva complementare con cui si sono impegnati a partecipare.[^60]
 
 ###### Art. 25 Sorveglianza e disposizioni da parte della ElCom
 
@@ -461,7 +461,7 @@ Il finanziamento dei costi secondo il capoverso 1 è previsto:[^43]
 
 <sup>3</sup> La ElCom sorveglia la situazione dell’approvvigionamento e coadiuva la società di rete nel monitorare l’andamento delle riserve di energia nelle parti della riserva.
 
-<sup>4</sup> Se si profila la possibilità di un prelievo dalla riserva, informa l’Ufficio federale per l’approvvigionamento economico del Paese e i Cantoni, al fine di permettere il coordinamento con le misure della LAP[^55] e le misure cantonali.
+<sup>4</sup> Se si profila la possibilità di un prelievo dalla riserva, informa l’Ufficio federale per l’approvvigionamento economico del Paese e i Cantoni, al fine di permettere il coordinamento con le misure della LAP[^61] e le misure cantonali.
 
 <sup>5</sup> Se è possibile prevedere che la riserva di energia idroelettrica non è più necessaria nel periodo di tempo per cui è stata costituita, la ElCom ne dispone lo scioglimento anticipato.
 
@@ -471,7 +471,7 @@ La ElCom analizza periodicamente l’andamento della riserva di energia elettric
 
 # Sezione 6: Disposizioni penali e finali
 
-###### Art. 27[^56]
+###### Art. 27[^62]
 
 ###### Art. 28 Abrogazione e modifica di altri atti normativi
 
@@ -491,6 +491,8 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>3</sup> Gli articoli 4, 9 e 14 capoverso 3 si applicano sino al 31 maggio 2024.
 
+<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2030.[^63]
+
 Allegato
 
 (art. 28)
@@ -499,16 +501,16 @@ Allegato
 
 I
 
-L’ordinanza del 7 settembre 2022[^57] sulla costituzione di una riserva di energia idroelettrica è abrogata.
+L’ordinanza del 7 settembre 2022[^64] sulla costituzione di una riserva di energia idroelettrica è abrogata.
 
 II
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^58]
+...[^65]
 
 [^1]: RS 734.7
-[^2]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
+[^2]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 677).
 [^3]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
 [^4]: Introdotta dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
 [^5]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
@@ -517,51 +519,58 @@ I seguenti atti normativi sono modificati come segue:
 [^8]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
 [^9]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
 [^10]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
-[^11]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
+[^11]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 677).
 [^12]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
-[^13]: Introdotta dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^14]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
+[^13]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 677).
+[^14]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 677).
 [^15]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
-[^16]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^17]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^18]: Introdotto dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^19]: In vigore fino al 31 mag. 2024 (vedi art. 30 cpv. 3).
-[^20]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
-[^21]: Introdotta dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
-[^22]: Introdotto dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^16]: Introdotta dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^17]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 677).
+[^18]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 677).
+[^19]: Abrogato dalla cifra I dell’O del 29 ott. 2025, con effetto dal 1° dic. 2025 (RU 2025 677).
+[^20]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
+[^21]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
+[^22]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
 [^23]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
 [^24]: Introdotto dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^25]: RS 531
-[^26]: Introdotto dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^27]: Abrogato dalla cifra I dell’O del 22 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 834).
-[^28]: In vigore fino al 31 mag. 2024 (vedi art. 30 cpv. 3).
-[^29]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
-[^30]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
-[^31]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^32]: RS 531
-[^33]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^34]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^35]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^36]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^37]: RS 641.71
-[^38]: RS 641.61
-[^39]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
-[^40]: Introdotta dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^41]: Introdotta dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^42]: Introdotta dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^43]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
-[^44]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
-[^45]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
-[^46]: Nuovo testo giusta il n. I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
-[^47]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
-[^48]: Nuovo testo giusta il n. I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
-[^49]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^50]: RS 734.71
-[^51]: Introdotto dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^52]: Introdotto dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^25]: In vigore fino al 31 mag. 2024 (vedi art. 30 cpv. 3).
+[^26]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
+[^27]: Introdotta dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
+[^28]: Introdotto dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^29]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^30]: Introdotto dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^31]: RS 531
+[^32]: Introdotto dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^33]: Abrogato dalla cifra I dell’O del 22 dic. 2023, con effetto dal 1° feb. 2024 (RU 2023 834).
+[^34]: In vigore fino al 31 mag. 2024 (vedi art. 30 cpv. 3).
+[^35]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 677).
+[^36]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
+[^37]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^38]: RS 531
+[^39]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^40]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^41]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^42]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^43]: RS 641.71
+[^44]: RS 641.61
+[^45]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
+[^46]: Introdotta dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^47]: Introdotta dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^48]: Introdotta dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^49]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
+[^50]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
+[^51]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
+[^52]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
 [^53]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
-[^54]: Introdotto dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
-[^55]: RS 531
-[^56]: Abrogato dalla cifra I dell’O del 20 nov. 2024, con effetto dal 1° ott. 2025 (RU 2024 693).
-[^57]: [RU 2022 514]
-[^58]: Le mod. possono essere consultate alla RU 2023 43.
+[^54]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
+[^55]: Nuovo testo giusta la cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^56]: RS 734.71
+[^57]: Introdotto dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^58]: Introdotto dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^59]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° ott. 2025 (RU 2024 693).
+[^60]: Introdotto dalla cifra I dell’O del 22 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 834).
+[^61]: RS 531
+[^62]: Abrogato dalla cifra I dell’O del 20 nov. 2024, con effetto dal 1° ott. 2025 (RU 2024 693).
+[^63]: Introdotto dalla cifra I dell’O del 29 ott. 2025, in vigore dal 1° dic. 2025 (RU 2025 677).
+[^64]: [RU 2022 514]
+[^65]: Le mod. possono essere consultate alla RU 2023 43.
