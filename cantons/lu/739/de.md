@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "739"
 title: "Reklameverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/739/versions/3533/show_as_json"
+version: "2025-12-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/739/versions/4542/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11369"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reklameverordnung
 
-vom 03.06.1997 (Stand 01.01.2020)
+vom 03.06.1997 (Stand 01.12.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -51,6 +51,8 @@ beschliesst:
 
 <sup>6</sup> Reklameanschlagstellen sind dauernde Einrichtungen wie Anschlagwände und -säulen zum wechselnden Anschlag von Fremdreklamen auf öffentlichem oder privatem Grund.
 
+<sup>7</sup> Fahnen und Plakate im Sinne dieser Verordnung sind flache, in der Regel quadratische oder rechteckige Gegenstände aus Stoff, Karton, Papier oder ähnlichen Materialien, die der freien Meinungsäusserung dienen. \*
+
 ###### § 4 Kommunale Vorschriften
 
 <sup>1</sup> Die Gemeinden können in ihren Bau- und Zonenreglementen soweit notwendig ergänzende Vorschriften über Reklamen erlassen.
@@ -70,13 +72,17 @@ beschliesst:
 <sup>1</sup> Keiner Bewilligung bedürfen unter dem Vorbehalt der bundesrechtlichen Regelung für Strassenreklamen, insbesondere der Vorschriften zur Verkehrssicherheit, \*
 
 - a. Fremdreklamen an Reklameanschlagstellen,
-- b. unbeleuchtete, flach an der Fassade angebrachte Firmenanschriften von höchstens 0,5 m²,
+- b. \* unbeleuchtete, flach an der Fassade angebrachte Firmenanschriften von höchstens 0,5 m², in Arbeitszonen von höchstens 3,5 m²,
+- b<sup>bis</sup>. \* unbeleuchtete, flach an der Fassade angebrachte Eigenreklamen von höchstens 3,5 m² in Arbeitszonen,
+- b<sup>ter</sup>. \* unbeleuchtete, flach an der Fassade angebrachte Fahnen und Plakate der freien Meinungsäusserung von höchstens 0,75 m², die sich auf privatem Grund befinden und keinen direkten Bezug zu einem bestimmten Wahl- oder Abstimmungstag aufweisen,
 - c. Reklamen für besondere Verkaufs- und Dienstleistungsangebote von höchstens 1,2 m²,
-- d. Reklamen für örtliche Veranstaltungen wie gesellschaftliche oder sportliche Anlässe, Ausstellungen usw. von höchstens 1,2 m² während 6 Wochen vor und 5 Tagen nach der Veranstaltung,
-- e. Reklamen für Wahlen und Abstimmungen von höchstens 3,5 m² während 6 Wochen vor und 5 Tagen nach dem Wahl- oder Abstimmungstag,
+- d. \* Reklamen für örtliche Veranstaltungen wie gesellschaftliche oder sportliche Anlässe, Ausstellungen usw. von höchstens 1,2 m² während 43 Tagen vor und 7 Tagen nach der Veranstaltung,
+- e. \* Reklamen für Wahlen und Abstimmungen von höchstens 3,5 m² während 43 Tagen vor und 7 Tagen nach dem Wahl- oder Abstimmungstag,
 - f. Reklamen, die während der Bauzeit über den Bau, die Bauherrschaft, die am Bau beteiligten oder die vom Bau betroffenen Unternehmungen und Firmen orientieren.
 
 <sup>2</sup> Die Gemeinden können in ihren Bau- und Zonenreglementen vorsehen, dass Reklamen gemäss Absatz 1d bis höchstens 3,5 m² keiner Bewilligung bedürfen. \*
+
+<sup>3</sup> Pro Betrieb oder Firma, die in einem Gebäude ansässig sind, ist in Arbeitszonen je Fassade höchstens eine Firmenanschrift nach Absatz 1b oder eine Eigenreklame nach Absatz 1b<sup>bis</sup> bewilligungsfrei zulässig. Diese sind so anzuordnen, dass sie das Ortsbild nicht stören. \*
 
 ## 2.2 Bewilligungsverfahren
 
@@ -246,9 +252,16 @@ G 1997 149
 | Erlass | 03.06.1997 | 01.07.1997 | Erstfassung | G 1997 149 |
 | Ingress | 10.02.2006 | 01.03.2006 | geändert | G 2006 34 |
 | § 3 Abs. 2 | 10.02.2006 | 01.03.2006 | geändert | G 2006 34 |
+| § 3 Abs. 7 | 11.11.2025 | 01.12.2025 | eingefügt | G 2025-082 |
 | § 6 | 01.02.2011 | 15.02.2011 | geändert | G 2011 74 |
 | § 6 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | G 2015 346 |
+| § 6 Abs. 1, b. | 11.11.2025 | 01.12.2025 | geändert | G 2025-082 |
+| § 6 Abs. 1, b<sup>bis</sup>. | 11.11.2025 | 01.12.2025 | eingefügt | G 2025-082 |
+| § 6 Abs. 1, b<sup>ter</sup>. | 11.11.2025 | 01.12.2025 | eingefügt | G 2025-082 |
+| § 6 Abs. 1, d. | 11.11.2025 | 01.12.2025 | geändert | G 2025-082 |
+| § 6 Abs. 1, e. | 11.11.2025 | 01.12.2025 | geändert | G 2025-082 |
 | § 6 Abs. 2 | 24.11.2015 | 01.01.2016 | eingefügt | G 2015 346 |
+| § 6 Abs. 3 | 11.11.2025 | 01.12.2025 | eingefügt | G 2025-082 |
 | § 7 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | § 8 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
 | § 8 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
@@ -292,6 +305,13 @@ G 1997 149
 | 24.11.2015 | 01.01.2016 | § 6 Abs. 1 | geändert | G 2015 346 |
 | 24.11.2015 | 01.01.2016 | § 6 Abs. 2 | eingefügt | G 2015 346 |
 | 15.10.2019 | 01.01.2020 | § 11 Abs. 1 | geändert | G 2019-044 |
+| 11.11.2025 | 01.12.2025 | § 3 Abs. 7 | eingefügt | G 2025-082 |
+| 11.11.2025 | 01.12.2025 | § 6 Abs. 1, b. | geändert | G 2025-082 |
+| 11.11.2025 | 01.12.2025 | § 6 Abs. 1, b<sup>bis</sup>. | eingefügt | G 2025-082 |
+| 11.11.2025 | 01.12.2025 | § 6 Abs. 1, b<sup>ter</sup>. | eingefügt | G 2025-082 |
+| 11.11.2025 | 01.12.2025 | § 6 Abs. 1, d. | geändert | G 2025-082 |
+| 11.11.2025 | 01.12.2025 | § 6 Abs. 1, e. | geändert | G 2025-082 |
+| 11.11.2025 | 01.12.2025 | § 6 Abs. 3 | eingefügt | G 2025-082 |
 
 [^1]: SR 741.01
 [^2]: SR 741.21. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
