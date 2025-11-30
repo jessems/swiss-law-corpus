@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/253425/de"
+version: "2025-12-01"
+source: "https://www.lexfind.ch/tolv/256350/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 betreffend die Einführung des Schweizerischen Zivilgesetzbuches * (EG
 ZGB)
-vom 28.05.1911 (Stand 01.04.2023)
+vom 28.05.1911 (Stand 01.12.2025)
 
 Der Grosse Rat des Kantons Bern,
 in Vollziehung des Artikels 52 des Schlusstitels des schweizerischen Zivilgesetzbuches1),
@@ -1319,6 +1319,29 @@ Art. 135 *
 
 …
 
+Art. 135a *
+Offenlegung Vormiete
+1
+Im Fall eines Wohnungsmangels erklärt der Regierungsrat für den Abschluss
+von Mietverträgen im gesamten Kantonsgebiet oder in einzelnen Verwaltungskreisen die Verwendung des Formulars gemäss Art. 270 Abs. 2 OR als obligatorisch.
+2
+
+Ein Wohnungsmangel liegt vor, wenn der Leerwohnungsbestand im Kanton
+oder in einzelnen Verwaltungskreisen bei höchstens 1,5 Prozent liegt. Liegt er
+im gesamten Kantonsgebiet oder in einem der Verwaltungskreise neu über
+dem Wert von 1,5 Prozent, hebt der Regierungsrat diese Pflicht wieder auf.
+
+29
+
+211.1
+
+3
+
+Die zuständige Stelle des Kantons Bern erhebt jährlich am 1. Juni den Leerwohnungsstand im gesamten Kantonsgebiet sowie in den Verwaltungskreisen.
+4
+
+Eine entsprechende Änderung der Formularpflicht gilt ab 1. November des
+betreffenden Jahres.
 Art. 136 *
 Hinterlegung von Miet- und Pachtzinsen
 1
@@ -1327,10 +1350,6 @@ Pachtsache zu erfolgen. *
 Art. 137 *
 
 …
-
-29
-
-211.1
 
 Art. 137a *
 Gerichtlich bewilligte Räumung von Liegenschaften (Exmissionen)
@@ -1357,6 +1376,11 @@ Sofern die Eigentümerin oder der Eigentümer die Gegenstände nicht herausverla
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter organisiert die
 Verwertung oder Entsorgung.
+
+211.1
+
+30
+
 Art. 137d *
 4. Kosten und Abrechnung
 1
@@ -1371,11 +1395,6 @@ Art. 137e *
 1
 Die Verfügung der Regierungsstatthalterin oder des Regierungsstatthalters
 kann mit Beschwerde beim Obergericht angefochten werden.
-
-211.1
-
-30
-
 2
 
 Das Verfahren richtet sich nach den Bestimmungen der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)14).
@@ -1412,6 +1431,17 @@ Für den ganzen Kanton besteht ein Handelsregisteramt. *
 
 Die Handelsregisterführerin oder der Handelsregisterführer muss über eine
 abgeschlossene juristische Ausbildung oder einen Hochschul- oder Fachhochschulabschluss im Bereich Betriebswirtschaft verfügen. *
+
+14)
+15)
+
+SR 272
+BSG 153.01
+
+31
+
+211.1
+
 2a
 
 Eine Person, die den Notariatsberuf ausübt und gleichzeitig eine Tätigkeit in
@@ -1427,16 +1457,6 @@ Geschäftsleitung ernennen. *
 
 Die Direktion für Inneres und Justiz ist die kantonale Aufsichtsbehörde über
 das Handelsregisteramt. Sie übt die Aufsicht über dessen administrative, organisatorische und fachliche Führung aus und legt mit ihm die Leistungsvereinbarung fest. *
-14)
-15)
-
-SR 272
-BSG 153.01
-
-31
-
-211.1
-
 5
 
 Gegen Verfügungen des Handelsregisteramtes kann innert 30 Tagen Beschwerde beim Obergericht geführt werden. *
@@ -1463,6 +1483,14 @@ Für die im alten Kantonsteile bestehenden Familienkisten und Familienstiftungen
 
 3.2 Sachenrecht
 Art. 158–159 * …
+16)
+
+BSG 212.225.1
+
+211.1
+
+32
+
 Art. 160 Grundpfandrechte
 1 Neuausfertigung der Pfandtitel
 1.1 Gültbriefe
@@ -1477,14 +1505,6 @@ ZGB) überschreiten, sind Schuldbriefe auszufertigen.
 3
 
 Die Pfandstelle bleibt unverändert.
-
-16)
-
-BSG 212.225.1
-
-211.1
-
-32
 
 Art. 161 1.2 Grundpfandforderung aus Überbund
 1
@@ -1513,6 +1533,11 @@ Die Beteiligten können auf Grund einer schriftlichen Vereinbarung verlangen,
 dass auch in den Fällen des vorbehaltenen Pfandrechtes an Stelle der alten
 Pfandtitel Schuldbriefe des neuen Rechts mit Beibehaltung der Pfandstelle
 ausgestellt werden.
+
+33
+
+211.1
+
 Art. 164 1.5 Gebühren
 1
 Für die Eintragung und die Ausstellung der gemäss den Bestimmungen in Artikel 160 und 161 ausgefertigten neuen Titel darf keine Gebühr erhoben werden.
@@ -1530,23 +1555,17 @@ Art. 165 2 Gleichstellung alter Pfandrechte mit solchen des neuen Rechts
 1
 Mit der Einführung des schweizerischen Grundbuches werden gleichgestellt:
 1.
+2.
+
+3.
 
 Dem Schuldbrief des neuen Rechtes: die Pfandobligationen des alten
 Kantonsteils; die «obligations hypothécaires» für Darlehen im neuen
 Kantonsteil; die Pfandbriefe der Hypothekarkasse.
-
-33
-
-211.1
-
-2.
-
 Der Grundpfandverschreibung des neuen Rechtes: die Titel über vorbehaltene Pfandrechte im alten Kantonsteil, wie Kaufbeilen, Abtretungsbeilen, sowie die Schadlosbriefe; die übrigen «titres hypothécaires» des neuen Kantonsteils.
 Dem gesetzlichen Pfandrecht des Artikels 837 ZGB: im neuen Kantonsteil
 die im Artikel 2103 Ziffern 1, 3 und 4 des französischen Zivilgesetzbuches
 vorgesehenen Vorzugsrechte der Verkäufer, der Miterben und Miteigentümer und der Baumeister, Bauunternehmer, Maurer und anderer Arbeiter.
-
-3.
 
 Art. 166 3 Nachrücken bei amortisationsweiser Rückzahlung
 1
@@ -1560,6 +1579,15 @@ Art. 167 Grundbuch
 Das Grundbuch wird auf Grundlage der Vermessungswerke der Gemeinden
 und der Grundbuchblätter des kantonalen Grundbuches (Gesetz vom 27. Juni
 1909 über die Bereinigung der Grundbücher im Kanton Bern)17) eingeführt. *
+17)
+
+Aufgehoben, jetzt G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft (GSOG); BSG 161.1
+
+211.1
+
+34
+
 2
 
 Es kann gleichzeitig für den ganzen Kanton oder nacheinander für einzelne
@@ -1578,16 +1606,6 @@ Rechts zu.
 Wo das kantonale Grundbuch bis zum Inkrafttreten des Zivilgesetzbuches
 nicht erstellt ist, kommt der Eintragung in das Tagebuch die Grundbuchwirkung
 des neuen Rechtes zu.
-
-17)
-
-Aufgehoben, jetzt G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
-Staatsanwaltschaft (GSOG); BSG 161.1
-
-211.1
-
-34
-
 3
 
 Die Grundeigentümer, die im Zeitpunkt der Einführung des schweizerischen
@@ -1615,6 +1633,10 @@ noch im kantonalen Grundbuch eingetragen werden können und wie die Eintragung d
 eines Grundstückes oder mehrere nicht demselben Eigentümer gehörende
 Grundstücke haften oder der Rang eines Pfandrechtes unsicher ist.
 
+35
+
+211.1
+
 3.3 Verschiedene Bestimmungen
 Art. 172 Zivilgesetzbuch als ergänzendes Recht
 1
@@ -1622,11 +1644,6 @@ Für diejenigen zivilrechtlichen Verhältnisse, deren Ordnung dem kantonalen
 Recht überlassen bleibt, gelten das schweizerische Zivilgesetzbuch und das
 Bundesgesetz vom 30. März 1911 betreffend die Ergänzung desselben (fünfter
 Teil: Obligationenrecht) als ergänzendes Recht.
-
-35
-
-211.1
-
 Art. 173 Innerkantonales Recht
 1
 Das Bundesgesetz vom 25. Juni 1891 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter18) findet entsprechende Anwendung auf die in einem Kantonsteil wohnenden Niedergelassenen und Aufenthalter des andern Kantonsteils (Art. 61 Abs. 119) Schlusstitel ZGB).
@@ -1651,6 +1668,21 @@ Aufgehoben sind namentlich die im Anhang II zu diesem Gesetze aufgezählten gese
 Art. 178 Inkrafttreten des Gesetzes
 1
 Dieses Gesetz tritt auf 1. Januar 1912 in Kraft.
+
+18)
+
+SR 211.435.1
+Jetzt Artikel 59 Absatz 1
+20)
+Hinfällig
+21)
+Hinfällig
+19)
+
+211.1
+
+36
+
 2
 
 Die Bestimmungen in Artikel 2, 3, 9 und 14 dieses Gesetzes, die sich auf das
@@ -1665,19 +1697,6 @@ Die Bestimmungen der Artikel 75 Absatz 2, 82 bis 86, 141, 142, 143, 170 und
 Die in den Artikeln 18, 21, 30, 65, 70, 82, 104, 113, 122, 123, 130, 131, 171,
 175 und 176 dieses Gesetzes vorgesehenen Dekrete des Grossen Rates und
 Verordnungen des Regierungsrates können vom Zeitpunkt der Annahme dieses Gesetzes durch das Volk an erlassen und in Kraft gesetzt werden.
-18)
-
-SR 211.435.1
-Jetzt Artikel 59 Absatz 1
-20)
-Hinfällig
-21)
-Hinfällig
-19)
-
-211.1
-
-36
 
 A1 Anhänge I und II22)
 Bern, 21. März 1911
@@ -2075,8 +2094,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -2304,8 +2323,8 @@ geändert
 geändert
 eingefügt
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2567,8 +2586,8 @@ geändert
 eingefügt
 geändert
 Titel geändert
-geändert
 Titel geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -3287,8 +3306,8 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 geändert
 eingefügt
 
@@ -3733,8 +3752,8 @@ aufgehoben
 aufgehoben
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 aufgehoben
 aufgehoben
 geändert
@@ -3751,8 +3770,8 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3964,8 +3983,8 @@ aufgehoben
 aufgehoben
 Titel geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 Titel geändert
 aufgehoben
@@ -4363,6 +4382,7 @@ Inkrafttreten
 13.09.2022
 13.09.2022
 13.09.2022
+28.09.2025
 
 01.01.2022
 01.01.2023
@@ -4376,6 +4396,7 @@ Inkrafttreten
 01.04.2023
 01.04.2023
 01.04.2023
+01.12.2025
 
 Element
 Art. 122 Abs. 4
@@ -4418,6 +4439,7 @@ Art. 64 Abs. 2
 Art. 74a Abs. 1
 Art. 124 Abs. 2
 Art. 131a Abs. 2
+Art. 135a
 
 Änderung
 geändert
@@ -4489,6 +4511,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 21-121
 22-062
@@ -4502,6 +4525,7 @@ geändert
 23-019
 23-019
 23-019
+25-087
 
 49
 
@@ -5118,8 +5142,8 @@ geändert
 geändert
 Titel geändert
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 geändert
 Titel geändert
 geändert
@@ -6308,8 +6332,8 @@ geändert
 geändert
 Titel geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 eingefügt
 eingefügt
@@ -6796,8 +6820,8 @@ geändert
 aufgehoben
 geändert
 Titel geändert
-Titel geändert
 geändert
+Titel geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -6807,7 +6831,7 @@ geändert
 eingefügt
 geändert
 geändert
-Titel geändert
+geändert
 
 BAG-Fundstelle
 08-134 | 09-90
@@ -6862,6 +6886,7 @@ Art. 132
 Art. 132 Abs. 2
 Art. 132 Abs. 3
 Art. 135
+Art. 135a
 Art. 136
 Art. 136 Abs. 1
 Art. 136 Abs. 1
@@ -6902,7 +6927,6 @@ Art. 139 Abs. 4
 Art. 139 Abs. 4
 Art. 139 Abs. 4
 Art. 139 Abs. 4
-Art. 139 Abs. 5
 
 211.1
 Beschluss
@@ -6910,6 +6934,7 @@ Beschluss
 28.03.2006
 11.06.2009
 05.12.1986
+28.09.2025
 22.11.1989
 14.03.1995
 11.06.2009
@@ -6950,13 +6975,13 @@ Beschluss
 21.09.2007
 11.06.2009
 02.09.2020
-22.11.1989
 
 Inkrafttreten
 01.07.1977
 01.01.2010
 01.01.2010
 01.07.1987
+01.12.2025
 01.01.1991
 01.01.1997
 01.01.2011
@@ -6997,13 +7022,13 @@ Inkrafttreten
 01.12.2007
 01.01.2010
 01.11.2020
-01.01.1991
 
 Änderung
-geändert
+Titel geändert
 geändert
 aufgehoben
 aufgehoben
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -7044,13 +7069,13 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 
 BAG-Fundstelle
 1977 d 42 | f 42
 08-134 | 09-90
 09-148 | 10-5
 1987 d 6 | f 8
+25-087
 1990 d 38 | f 40
 95-64
 09-148 | 10-44
@@ -7091,10 +7116,10 @@ BAG-Fundstelle
 07-101
 09-148 | 10-5
 20-088
-1990 d 38 | f 40
 
 211.1
 Element
+Art. 139 Abs. 5
 Art. 139 Abs. 5
 Art. 139 Abs. 5
 Art. 139 Abs. 5
@@ -7139,6 +7164,7 @@ Art. 177 Abs. 2
 
 60
 Beschluss
+22.11.1989
 14.03.1995
 10.04.2008
 11.06.2009
@@ -7182,6 +7208,7 @@ Beschluss
 21.06.1978
 
 Inkrafttreten
+01.01.1991
 01.01.1997
 01.01.2009
 01.01.2010
@@ -7225,6 +7252,7 @@ Inkrafttreten
 01.01.1979
 
 Änderung
+eingefügt
 aufgehoben
 eingefügt
 aufgehoben
@@ -7268,6 +7296,7 @@ aufgehoben
 geändert
 
 BAG-Fundstelle
+1990 d 38 | f 40
 95-64
 08-109
 09-148 | 10-5

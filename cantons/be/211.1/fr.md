@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "fr"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/253425/fr"
+version: "2025-12-01"
+source: "https://www.lexfind.ch/tolv/256350/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'introduction du Code civil suisse * (LiCCS)
-du 28.05.1911 (état au 01.04.2023)
+du 28.05.1911 (état au 01.12.2025)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 52 du titre final du Code civil suisse1),
@@ -1384,6 +1384,28 @@ Art. 135 *
 
 …
 
+Art. 135a *
+Déclaration du loyer précédent
+1
+En cas de pénurie de logements, le Conseil-exécutif rend obligatoire l’usage
+de la formule officielle en vertu de l’article. 270, alinéa 2 CO pour la conclusion
+d’un bail sur l’ensemble du territoire cantonal ou dans certains arrondissements
+administratifs.
+2
+
+Il y a pénurie de logements, lorsque le taux de logements vacants dans le
+canton ou dans certains arrondissements administratifs se situe à 1,5 pour cent
+au plus. S’il repasse au-dessus de 1,5 pour cent dans le canton ou dans certains arrondissements administratifs, le Conseil-exécutif lève à nouveau cette
+obligation.
+3
+
+Le service compétent du canton de Berne recense chaque année au 1er juin
+le taux de logements vacants sur l’ensemble du territoire cantonal et dans les
+arrondissements administratifs.
+4
+
+Une modification de l’obligation d’user de la formule officielle entre en vigueur
+à partir du 1er novembre de l’année concernée.
 Art. 136 *
 Consignation de loyers ou de fermages
 1
@@ -1400,6 +1422,11 @@ Evacuation d'un bien-fonds ordonnée par un tribunal (expulsion)
 1
 En cas d'évacuation d'un bien-fonds (expulsion) ordonnée par un tribunal, la
 compétence de l'exécution incombe au préfet ou à la préfète de l'arrondissement administratif dans lequel le bien-fonds est situé.
+
+29
+
+211.1
+
 2
 
 Les données nécessaires à l'appréciation de la situation peuvent être demandées aux organes de police compétents.
@@ -1419,10 +1446,6 @@ Si le ou la propriétaire ne récupère pas les objets, ceux-ci peuvent être ve
 3
 
 Le préfet ou la préfète organise la réalisation ou l'élimination.
-
-29
-
-211.1
 
 Art. 137d *
 4. Frais et décompte
@@ -1448,10 +1471,16 @@ Le Conseil-exécutif fixe les modalités d'application par voie d'ordonnance, no
 a
 b
 c
+15)
 
 le traitement de catégories d'objets particuliers,
 l'entreposage,
 la réalisation.
+RS 272
+
+211.1
+
+30
 
 Art. 137g *
 7. Responsabilité
@@ -1475,16 +1504,6 @@ Il y a un office du registre du commerce pour l’ensemble du canton. *
 
 Le préposé ou la préposée au registre du commerce doit avoir suivi une formation juridique complète ou avoir obtenu un titre universitaire ou un diplôme
 d’une haute école spécialisée dans le domaine de l’économie d’entreprise. *
-15)
-16)
-
-RS 272
-RSB 153.01
-
-211.1
-
-30
-
 2a
 
 Toute personne exerçant la profession de notaire et assumant, simultanément, une activité liée à la tenue du registre du commerce, doit se récuser non
@@ -1510,7 +1529,15 @@ recours auprès de la Cour suprême dans un délai de 30 jours. *
 Le Conseil-exécutif règle la surveillance et le pilotage par voie d’ordonnance. *
 Art. 140 *
 
+16)
+
+RSB 153.01
+
 …
+
+31
+
+211.1
 
 Art. 140a *
 3 Publication de l'inscription d'un représentant d'indivision
@@ -1526,14 +1553,6 @@ Art. 157 Biens de famille
 Les dispositions de la loi du 6 mai 183717) demeurent réservées pour les
 caisses et fondations de famille qui existent encore dans l'ancienne partie du
 canton.
-
-17)
-
-RSB 212.225.1
-
-31
-
-211.1
 
 3.2 Des droits réels
 Art. 158–159 * …
@@ -1563,6 +1582,14 @@ ne le sont devenues que par suite d'une délégation acceptée ou d'une assignat
 
 La case hypothécaire ne subira pas de changement.
 
+17)
+
+RSB 212.225.1
+
+211.1
+
+32
+
 Art. 162 1.3 Annotation au registre foncier
 1
 Dans les cas des deux articles précédents, il est interdit d'inscrire les anciens
@@ -1579,11 +1606,6 @@ Art. 163 1.4 Hypothèques réservées
 Dans les cas d'hypothèque réservée, les intéressés peuvent aussi demander,
 moyennant convention écrite, que les anciens titres de gage soient remplacés
 par des cédules hypothécaires du nouveau droit, avec maintien de la case hypothécaire.
-
-211.1
-
-32
-
 Art. 164 1.5 Emoluments
 1
 Il ne sera pas perçu d'émoluments pour l'inscription et la confection des nouveaux titres prévus dans les articles 160 et 161 ci-dessus.
@@ -1604,14 +1626,19 @@ Dès l'introduction du registre foncier fédéral seront assimilés
 
 2.
 
-3.
-
 à la cédule hypothécaire du nouveau droit: les obligations hypothécaires
 de l'ancienne partie du canton; les obligations hypothécaires de la nouvelle partie du canton qui résultent d'un prêt; les obligations hypothécaires
 de la Caisse hypothécaire;
 aux hypothèques du nouveau droit: les titres de l'ancienne partie du canton qui contiennent réserve d'hypothèque, tels que les actes de vente et
 de cession d'immeubles ainsi que les actes de gardance de dam; les
 autres titres hypothécaires de la nouvelle partie du canton;
+
+33
+
+211.1
+
+3.
+
 aux hypothèques légales de l'article 837 du Code civil suisse: dans la
 nouvelle partie du canton, les privilèges prévus par l'article 2103, chiffres
 1, 3 et 4 du Code civil français, en faveur du vendeur, des cohéritiers et
@@ -1626,14 +1653,6 @@ Art. 167 Registre foncier fédéral
 1 Introduction
 1
 Le registre foncier fédéral sera introduit sur la base du cadastre des communes et des feuillets du registre foncier cantonal (loi du 27 juin 190918)). *
-18)
-
-Abrogée, actuellement L du 11. 6. 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM); RSB 161.1
-
-33
-
-211.1
-
 2
 
 Il peut l'être simultanément pour tout le canton ou successivement par districts ou par communes.
@@ -1660,6 +1679,15 @@ qui sera fixé par le Conseil-exécutif.
 
 Ce délai expiré, le conseil municipal requerra d'office l'inscription, aux frais du
 propriétaire.
+
+18)
+
+Abrogée, actuellement L du 11. 6. 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM); RSB 161.1
+
+211.1
+
+34
+
 Art. 169 3 Droits réels inadmissibles
 1
 Les droits réels qui ne peuvent plus être constitués à teneur du Code civil
@@ -1683,10 +1711,6 @@ droits de gage immobilier qui grèvent une partie de l'immeuble seulement ou
 portent sur plusieurs bien-fonds n'appartenant pas au même propriétaire, ou
 bien dont le rang est incertain.
 
-211.1
-
-34
-
 3.3 Dispositions diverses
 Art. 172 Le Code civil suisse applicable comme droit complémentaire
 1
@@ -1698,8 +1722,20 @@ La loi fédérale du 25 juin 1891 sur la condition de droit civil des citoyens �
 du canton qui sont domiciliés dans l'autre (art. 61 1er al.20) du Titre final CCS).
 Art. 174 21)
 Art. 175 22)
+19)
+
+RS 211.435.1
+Actuellement article 59, 1er alinéa
+21)
+Obsolet
+22)
+Obsolet
+20)
+
+35
 Art. 176 *
 
+211.1
 …
 
 Art. 177 Abrogation du droit civil cantonal
@@ -1723,21 +1759,6 @@ La présente loi entrera en vigueur le 1er janvier 1912.
 Les dispositions de ses articles 2, 3, 9 et 14 relatives au droit des obligations
 n'auront force légale que lorsque la loi fédérale du 30 mars 1911 complétant le
 Code civil suisse (livre cinquième: CO) entrera en vigueur.
-
-19)
-
-RS 211.435.1
-Actuellement article 59, 1er alinéa
-21)
-Obsolet
-22)
-Obsolet
-20)
-
-35
-
-211.1
-
 3
 
 Celles de ses articles 75, 2e alinéa, 82 à 86, 141, 142, 143, 170 et 171 entreront en vigueur dès qu'elle aura été acceptée par le peuple.
@@ -1755,7 +1776,6 @@ le président: Morgenthaler
 le chancelier: Kistler
 
 Approuvée par le Conseil fédéral le 4 août 1911.
-
 23)
 
 Les appendices I (Aperçu des dispositions principales du droit public cantonal se rapportant au
@@ -2146,8 +2166,8 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -2374,8 +2394,8 @@ modifié
 modifié
 introduit
 modifié
-titre modifié
 modifié
+titre modifié
 introduit
 introduit
 introduit
@@ -2636,8 +2656,8 @@ modifié
 introduit
 modifié
 titre modifié
-modifié
 titre modifié
+modifié
 modifié
 introduit
 modifié
@@ -3546,8 +3566,8 @@ introduit
 introduit
 titre modifié
 introduit
-titre modifié
 modifié
+titre modifié
 modifié
 introduit
 modifié
@@ -3799,8 +3819,8 @@ abrogé
 abrogé
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 abrogé
 abrogé
 modifié
@@ -3817,8 +3837,8 @@ modifié
 abrogé
 introduit
 introduit
-titre modifié
 modifié
+titre modifié
 introduit
 introduit
 
@@ -4029,8 +4049,8 @@ abrogé
 abrogé
 titre modifié
 modifié
-titre modifié
 modifié
+titre modifié
 modifié
 titre modifié
 abrogé
@@ -4579,6 +4599,7 @@ Décision
 13.09.2022
 13.09.2022
 13.09.2022
+28.09.2025
 
 48
 Entrée en vigueur
@@ -4587,6 +4608,7 @@ Entrée en vigueur
 01.04.2023
 01.04.2023
 01.04.2023
+01.12.2025
 
 Elément
 
@@ -4599,18 +4621,21 @@ Art. 64 al. 2
 Art. 74a al. 1
 Art. 124 al. 2
 Art. 131a al. 2
+Art. 135a
 
 modifié
 modifié
 modifié
 modifié
 modifié
+introduit
 
 23-019
 23-019
 23-019
 23-019
 23-019
+25-087
 
 49
 
@@ -5233,8 +5258,8 @@ modifié
 modifié
 titre modifié
 introduit
-titre modifié
 modifié
+titre modifié
 modifié
 titre modifié
 modifié
@@ -6450,8 +6475,8 @@ modifié
 modifié
 titre modifié
 modifié
-titre modifié
 modifié
+titre modifié
 modifié
 introduit
 introduit
@@ -6926,8 +6951,8 @@ modifié
 abrogé
 modifié
 titre modifié
-titre modifié
 modifié
+titre modifié
 abrogé
 introduit
 introduit
@@ -6996,6 +7021,7 @@ Art. 132
 Art. 132 al. 2
 Art. 132 al. 3
 Art. 135
+Art. 135a
 Art. 136
 Art. 136 al. 1
 Art. 136 al. 1
@@ -7028,7 +7054,6 @@ Art. 139 al. 3
 Art. 139 al. 3
 Art. 139 al. 3
 Art. 139 al. 3
-Art. 139 al. 3
 
 02.09.2020
 02.09.2020
@@ -7041,6 +7066,7 @@ Art. 139 al. 3
 28.03.2006
 11.06.2009
 05.12.1986
+28.09.2025
 22.11.1989
 14.03.1995
 11.06.2009
@@ -7073,7 +7099,6 @@ Art. 139 al. 3
 14.03.1995
 28.03.2006
 21.09.2007
-02.09.2020
 
 Entrée en vigueur
 01.11.2020
@@ -7087,6 +7112,7 @@ Entrée en vigueur
 01.01.2010
 01.01.2010
 01.07.1987
+01.12.2025
 01.01.1991
 01.01.1997
 01.01.2011
@@ -7119,7 +7145,6 @@ Entrée en vigueur
 01.01.1997
 01.09.2007
 01.12.2007
-01.11.2020
 
 Modification
 
@@ -7131,40 +7156,40 @@ modifié
 introduit
 modifié
 modifié
+modifié
+titre modifié
+modifié
+abrogé
+abrogé
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+introduit
+modifié
+abrogé
+modifié
+titre modifié
 titre modifié
 modifié
 modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-abrogé
-introduit
-modifié
-abrogé
-modifié
-titre modifié
-titre modifié
-modifié
-modifié
 modifié
 modifié
 modifié
 modifié
 modifié
 introduit
-modifié
 modifié
 modifié
 modifié
@@ -7181,6 +7206,7 @@ modifié
 08-134 | 09-90
 09-148 | 10-5
 1987 d 6 | f 8
+25-087
 1990 d 38 | f 40
 95-64
 09-148 | 10-44
@@ -7213,7 +7239,6 @@ modifié
 95-64
 08-134 | 07-73
 07-101
-20-088
 
 211.1
 
@@ -7223,6 +7248,7 @@ Elément
 
 Décision
 
+Art. 139 al. 3
 Art. 139 al. 4
 Art. 139 al. 4
 Art. 139 al. 4
@@ -7266,8 +7292,8 @@ Art. 167 al. 3
 Art. 167 al. 3
 Art. 167 al. 3
 Art. 170
-Art. 170
 
+02.09.2020
 10.11.1993
 14.03.1995
 20.11.2002
@@ -7311,9 +7337,9 @@ Art. 170
 10.11.1993
 02.09.2020
 14.03.1995
-28.03.2006
 
 Entrée en vigueur
+01.11.2020
 01.01.1994
 01.01.1997
 01.08.2003
@@ -7357,7 +7383,6 @@ Entrée en vigueur
 01.01.1994
 01.11.2020
 01.01.1997
-01.01.2010
 
 Modification
 
@@ -7370,6 +7395,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 abrogé
 introduit
@@ -7400,7 +7426,6 @@ abrogé
 modifié
 abrogé
 abrogé
-modifié
 modifié
 modifié
 modifié
@@ -7408,6 +7433,7 @@ modifié
 modifié
 modifié
 
+20-088
 1993 d 696 | f 714
 95-64
 03-44
@@ -7451,7 +7477,6 @@ modifié
 1993 d 696 | f 714
 20-088
 95-64
-08-134 | 09-90
 
 61
 
@@ -7462,11 +7487,13 @@ Elément
 Décision
 
 Art. 170
+Art. 170
 Art. 171
 Art. 171 al. 1
 Art. 176
 Art. 177 al. 2
 
+28.03.2006
 16.06.2011
 16.06.2011
 16.06.2011
@@ -7474,6 +7501,7 @@ Art. 177 al. 2
 21.06.1978
 
 Entrée en vigueur
+01.01.2010
 01.01.2012
 01.01.2012
 01.01.2012
@@ -7484,12 +7512,14 @@ Modification
 
 Référence ROB
 
+modifié
 abrogé
 titre modifié
 modifié
 abrogé
 modifié
 
+08-134 | 09-90
 11-116
 11-116
 11-116
