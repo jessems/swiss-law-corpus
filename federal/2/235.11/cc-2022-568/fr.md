@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/568"
 title: "Ordonnance du 31 août 2022 sur la protection des données (OPDo)"
 short: "OPDo"
 lang: "fr"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2022-568-20250401-fr-xml-1.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2022-568-20251201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la protection des données
 
 (OPDo)
 
-du 31 août 2022 (État le 1<sup>er</sup> avril 2025)
+du 31 août 2022 (État le 1<sup>er</sup> décembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -97,11 +97,13 @@ Pour assurer la traçabilité, le responsable du traitement et le sous-traitant 
 
 ###### Art. 4 Journalisation
 
-<sup>1</sup> Lors de traitements automatisés de données sensibles à grande échelle ou de profilage à risque élevé et lorsque les mesures préventives ne suffisent pas à garantir la protection des données, le responsable du traitement privé et son sous-traitant privé journalisent au moins l’enregistrement, la modification, la lecture, la communication, l’effacement et la destruction des données. La journalisation est notamment nécessaire lorsque, sans cette mesure, il n’est pas possible de vérifier a posteriori que les données ont été traitées conformément aux finalités pour lesquelles elles ont été collectées ou communiquées.
+<sup>1</sup> Lors de traitements automatisés de données sensibles à grande échelle ou de profilages à risque élevé et lorsque les mesures préventives ne suffisent pas à garantir la protection des données, le responsable du traitement privé et son sous-traitant privé journalisent au moins l’enregistrement, la modification, la communication, l’effacement et la destruction des données ainsi que l’accès aux données. La journalisation est notamment nécessaire lorsque, sans cette mesure, il n’est pas possible de vérifier a posteriori que les données ont été traitées conformément aux finalités pour lesquelles elles ont été collectées ou communiquées.[^2]
 
-<sup>2</sup> Lors du traitement automatisé de données personnelles, l’organe fédéral responsable et son sous-traitant journalisent au moins l’enregistrement, la modification, la lecture, la communication, l’effacement et la destruction des données.
+<sup>2</sup> Lors de traitements automatisés de données sensibles, de profilages et de traitements automatisés de données soumis à la directive (UE) 2016/680[^3], l’organe fédéral responsable et son sous-traitant journalisent au moins l’enregistrement, la modification, la communication, l’effacement et la destruction des données ainsi que l’accès aux données. Lors d’autres traitements automatisés de données, ils évaluent au préalable le risque pour les droits fondamentaux des personnes concernées. Ils déterminent sur cette base, ainsi qu’en tenant compte de l’état des connaissances et des coûts de mise en œuvre, si et dans quelle mesure les opérations précitées doivent être journalisées. Pour l’évaluation du risque, ils tiennent notamment compte du type de données traitées, ainsi que de la finalité, de la nature, de l’étendue et des circonstances du traitement.[^4]
 
-<sup>3</sup> Pour les données personnelles généralement accessibles au public, l’enregistrement, la modification, l’effacement et la destruction des données doivent au moins être journalisés.
+<sup>2bis</sup> L’examen de la journalisation au sens de l’al. 2 est consigné par écrit. Le résultat et le contenu de l’examen sont communiqués, sur demande, au Préposé fédéral à la protection des données et à la transparence (PFPDT).[^5]
+
+<sup>3</sup> Pour les données personnelles accessibles à tout un chacun, l’enregistrement, la modification, l’effacement et la destruction des données doivent au moins être journalisés dans les cas prévus aux al. 1 et 2, 1<sup>re</sup> phrase.[^6]
 
 <sup>4</sup> La journalisation doit fournir des informations sur l’identité de la personne qui a effectué le traitement, la nature, la date et l’heure du traitement et, cas échéant, l’identité du destinataire des données.
 
@@ -161,7 +163,7 @@ Pour évaluer si un État, un territoire, un secteur déterminé dans un État, 
 - d. la garantie effective des droits des personnes concernées et des voies de droit;
 - e. le fonctionnement effectif d’une ou de plusieurs autorités indépendantes chargées de la protection des données dans l’État concerné, ou auxquelles un organisme international est soumis, et disposant de pouvoirs et de compétences suffisants.
 
-<sup>3</sup> Le Préposé fédéral à la protection des données et à la transparence (PFPDT) est consulté lors de chaque évaluation. Les appréciations effectuées par des organismes internationaux ou des autorités étrangères chargées de la protection des données peuvent être prises en compte.
+<sup>3</sup> Le PFPDT est consulté lors de chaque évaluation. Les appréciations effectuées par des organismes internationaux ou des autorités étrangères chargées de la protection des données peuvent être prises en compte.[^7]
 
 <sup>4</sup> L’adéquation du niveau de protection est réévaluée périodiquement.
 
@@ -461,6 +463,10 @@ Lorsque des données personnelles sont traitées à des fins ne se rapportant pa
 
 <sup>2</sup> Le PFPDT transmet les rapports destinés à l’Assemblée fédérale par l’intermédiaire des Services du Parlement.
 
+###### Art. 37a[^8] Conclusion et modification de déclarations d’intention
+
+Le PFPDT rend compte chaque année au Conseil fédéral des déclarations d’intention relatives à la coopération avec des autorités étrangères chargées de la protection des données qu’il a conclues et modifiées.
+
 ###### Art. 38 Communication des décisions, des directives et des projets
 
 <sup>1</sup> En matière de protection des données, les départements et la Chancellerie fédérale communiquent au PFPDT leurs décisions sous forme anonyme, ainsi que leurs directives.
@@ -475,7 +481,7 @@ Le PFPDT peut traiter les données personnelles, y compris les données sensible
 - b. exercer ses activités de conseil;
 - c. collaborer avec les autorités cantonales, fédérales et étrangères;
 - d. exécuter des tâches dans le cadre des dispositions pénales au sens de la LPD;
-- e. mettre en œuvre des procédures de conciliation et émettre des recommandations au sens de la loi du 17 décembre 2004 sur la transparence (LTrans)[^2];
+- e. mettre en œuvre des procédures de conciliation et émettre des recommandations au sens de la loi du 17 décembre 2004 sur la transparence (LTrans)[^9];
 - f. mettre en œuvre des évaluations au sens de la LTrans;
 - g. mettre en œuvre des procédures de demande d’accès au sens de la LTrans;
 - h. informer la surveillance parlementaire;
@@ -486,9 +492,9 @@ Le PFPDT peut traiter les données personnelles, y compris les données sensible
 
 Le PFPDT établit un règlement pour tous les traitements automatisés; l’art. 6, al. 1, ne s’applique pas.
 
-###### Art. 41[^3] Collaboration avec l’Office fédéral de la cybersécurité
+###### Art. 41[^10] Collaboration avec l’Office fédéral de la cybersécurité
 
-<sup>1</sup> …[^4]
+<sup>1</sup> …[^11]
 
 <sup>2</sup> Le PFPDT invite l’Office fédéral de la cybersécurité à se prononcer avant d’ordonner à l’organe fédéral de prendre les mesures visées à l’art. 8 LPD.
 
@@ -512,7 +518,7 @@ Si un code de conduite est soumis au PFPDT, celui-ci indique dans sa prise de po
 
 <sup>4</sup> Si la prestation du PFPDT peut être réutilisée à des fins commerciales par la personne assujettie à l’émolument, des suppléments pouvant atteindre 100 % de l’émolument prévu à l’al. 2 peuvent être perçus.
 
-<sup>5</sup> L’ordonnance générale du 8 septembre 2004 sur les émoluments[^5] s’applique pour le reste.
+<sup>5</sup> L’ordonnance générale du 8 septembre 2004 sur les émoluments[^12] s’applique pour le reste.
 
 # Chapitre 7 Dispositions finales
 
@@ -522,7 +528,7 @@ L’abrogation et la modification d’autres actes sont réglées à l’annexe 
 
 ###### Art. 46 Dispositions transitoires
 
-<sup>1</sup> Pour les traitements qui ne sont pas soumis à la directive (UE) 2016/680[^6], l’art. 4, al. 2**,** s’applique au plus tard après trois ans à compter de l’entrée en vigueur de la présente ordonnance ou au plus tard à la fin du cycle de vie du système. Dans l’intervalle, ces traitements sont régis par l’art. 4, al. 1.
+<sup>1</sup> Pour les traitements automatisés de données personnelles planifiés ou ayant débuté avant l’entrée en vigueur de la modification du 29 octobre 2025, l’examen de la journalisation au sens de l’art. 4, al. 2, doit être effectué d’ici au 31 décembre 2026. Si la journalisation s’avère nécessaire, elle doit être mise en œuvre d’ici au 31 décembre 2029. Les traitements automatisés de données sensibles, les profilages et les traitements automatisés de données soumis à la directive (UE) 2016/680[^13] ne sont pas visés par la présente disposition.[^14]
 
 <sup>2</sup> L’art. 8, al. 5, ne s’applique pas aux évaluations effectuées avant l’entrée en vigueur de la présente ordonnance.
 
@@ -545,7 +551,7 @@ Annexe 1
 | 4 | Autriche* |  |
 | 5 | Belgique* |  |
 | 6 | Bulgarie*** |  |
-| 7 | Canada*** | Un niveau de protection adéquat est réputé garanti lorsque la loi fédérale canadienne du 13 avril 2000 sur la protection des renseignements personnels et les documents électroniques [^7] ou lorsqu’une loi essentiellement similaire adoptée par une province canadienne s’applique dans le domaine privé. La loi fédérale s’applique aux renseignements personnels recueillis, utilisés ou communiqués dans le cadre d’activités commerciales, que celles-ci relèvent d’organisations telles que des associations, des sociétés de personnes, des personnes individuelles ou des organisations syndicales ou d’entreprises fédérales telles que des installations, des ouvrages, des entreprises ou des secteurs d’activité qui relèvent de la compétence législative du Parlement canadien. Les provinces du Québec, de la Colombie-Britannique et de l’Alberta ont adopté des lois essentiellement similaires à la loi fédérale; l’Ontario, le Nouveau-Brunswick, Terre-Neuve-et-Labrador et la Nouvelle-Écosse ont adopté des lois essentiellement similaires à la loi fédérale dans le domaine des renseignements sur la santé. Dans toutes les provinces du Canada, la loi fédérale s’applique à tous les renseignements personnels recueillis, utilisés ou communiqués par les entreprises fédérales, y compris les renseignements personnels au sujet des employés de celles-ci. La loi fédérale s’applique également aux renseignements personnels qui circulent d’une province ou d’un pays à l’autre dans le cadre d’activités commerciales. |
+| 7 | Canada*** | Un niveau de protection adéquat est réputé garanti lorsque la loi fédérale canadienne du 13 avril 2000 sur la protection des renseignements personnels et les documents électroniques [^15] ou lorsqu’une loi essentiellement similaire adoptée par une province canadienne s’applique dans le domaine privé. La loi fédérale s’applique aux renseignements personnels recueillis, utilisés ou communiqués dans le cadre d’activités commerciales, que celles-ci relèvent d’organisations telles que des associations, des sociétés de personnes, des personnes individuelles ou des organisations syndicales ou d’entreprises fédérales telles que des installations, des ouvrages, des entreprises ou des secteurs d’activité qui relèvent de la compétence législative du Parlement canadien. Les provinces du Québec, de la Colombie-Britannique et de l’Alberta ont adopté des lois essentiellement similaires à la loi fédérale; l’Ontario, le Nouveau-Brunswick, Terre-Neuve-et-Labrador et la Nouvelle-Écosse ont adopté des lois essentiellement similaires à la loi fédérale dans le domaine des renseignements sur la santé. Dans toutes les provinces du Canada, la loi fédérale s’applique à tous les renseignements personnels recueillis, utilisés ou communiqués par les entreprises fédérales, y compris les renseignements personnels au sujet des employés de celles-ci. La loi fédérale s’applique également aux renseignements personnels qui circulent d’une province ou d’un pays à l’autre dans le cadre d’activités commerciales. |
 | 8 | Chypre*** |  |
 | 9 | Croatie*** |  |
 | 10 | Danemark* |  |
@@ -582,9 +588,9 @@ Annexe 1
 | 41 | Slovénie* |  |
 | 42 | Suède* |  |
 | 43 | Uruguay*** |  |
-| 44 | États-Unis*** | Un niveau de protection adéquat est réputé garanti pour les données personnelles traitées par les organisations certifiées conformément aux principes du cadre de protection des données entre la Suisse et les États-Unis[^8], en vertu des garanties octroyées par le décret exécutif 14086 du 7 octobre 2022[^9], par le règlement du 7 octobre 2022 sur la cour d’examen en matière de protection des données du procureur général des États-Unis[^10], par la directive 126 de la communauté du renseignement (procédures de mise en œuvre pour le mécanisme de recours en matière de renseignement selon le décret exécutif 14086) établie par le bureau de la directrice du renseignement national le 6 décembre 2022[^11] et par la désignation de la Suisse le 7 juin 2024 en tant qu’État bénéficiant du mécanisme de recours à deux niveaux comprenant l’accès à la cour d’examen en matière de protection des données[^12]. |
+| 44 | États-Unis*** | Un niveau de protection adéquat est réputé garanti pour les données personnelles traitées par les organisations certifiées conformément aux principes du cadre de protection des données entre la Suisse et les États-Unis[^16], en vertu des garanties octroyées par le décret exécutif 14086 du 7 octobre 2022[^17], par le règlement du 7 octobre 2022 sur la cour d’examen en matière de protection des données du procureur général des États-Unis[^18], par la directive 126 de la communauté du renseignement (procédures de mise en œuvre pour le mécanisme de recours en matière de renseignement selon le décret exécutif 14086) établie par le bureau de la directrice du renseignement national le 6 décembre 2022[^19] et par la désignation de la Suisse le 7 juin 2024 en tant qu’État bénéficiant du mécanisme de recours à deux niveaux comprenant l’accès à la cour d’examen en matière de protection des données[^20]. |
 
-- * L’évaluation du niveau de protection adéquat inclut les transferts de données selon la Directive (UE) 2016/680[^13].
+- * L’évaluation du niveau de protection adéquat inclut les transferts de données selon la Directive (UE) 2016/680[^21].
 - ** L’évaluation du niveau de protection adéquat inclut les transferts de données en vertu d’une décision d’exécution de la Commission européenne constatant le caractère adéquat du niveau de protection des données selon la Directive (UE) 2016/680.
 - *** L’évaluation du niveau de protection adéquat n’inclut pas les transferts de données dans le cadre de la coopération prévue par la Directive (UE) 2016/680.
 
@@ -596,26 +602,34 @@ Annexe 2
 
 I
 
-L’ordonnance du 14 juin 1993 relative à loi fédérale sur la protection des données[^14] est abrogée.
+L’ordonnance du 14 juin 1993 relative à loi fédérale sur la protection des données[^22] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^15]
+…[^23]
 
 [^1]: RS 235.1
-[^2]: RS 152.3
-[^3]: Nouvelle teneur selon le ch. II 7 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
-[^4]: Abrogé par l’annexe ch. 2 de l’O du 7 mars 2025 sur la cybersécurité, avec effet au 1er avr. 2025 (RO 2025 169).
-[^5]: RS 172.041.1
-[^6]: Directive (UE) 2016/680 du Parlement européen et du Conseil du 27 avril 2016 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel par les autorités compétentes à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, et à la libre circulation de ces données, et abrogeant la décision-cadre 2008/977/JAI du Conseil, JO L 119 du 4.5.2016, p. 89.
-[^7]: La loi fédérale canadienne est disponible à l’adresse suivante: https://laws-lois.justice.gc.ca/fra/lois/P-8.6.textecomplet.html
-[^8]: Les principes sont disponibles à l’adresse suivante: www.dataprivacyframework.gov/s/ framework-text?tabset-c1491=3.
-[^9]: Le décret exécutif 14086 est disponible à l’adresse suivante: www.state.gov/executive-order-14086-policy-and-procedures/.
-[^10]: Le règlement est disponible à l’adresse suivante: www.federalregister.gov/documents/ 2022/10/14/2022-22234/data-protection-review-court.
-[^11]: La directive est disponible à l’adresse suivante: www.dni.gov/files/documents/ICD/ ICD_126-Implementation-Procedures-for-SIGINT-Redress-Mechanism.pdf.
-[^12]: La désignation est disponible à l’adresse suivante: www.justice.gov/opcl/media/1355326/ dl?inline.
-[^13]: Directive (UE) 2016/680 du Parlement européen et du Conseil du 27 avril 2016 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel par les autorités compétentes à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, et à la libre circulation de ces données, et abrogeant la décision-cadre 2008/977/JAI du Conseil, JO L 119 du 4.5.2016, p. 89.
-[^14]: [RO 1993 1962; 2000 1227 annexe ch. II 7; 2006 2331 annexe 2 ch. 3, 4705 ch. II 24; 2007 4993; 2008 189; 2010 3399]
-[^15]: Les mod. peuvent être consultées au RO 2022 568 et 585 annexe 6 ch. II 1.
+[^2]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 694).
+[^3]: Directive (UE) 2016/680 du Parlement européen et du Conseil du 27 avril 2016 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel par les autorités compétentes à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, et à la libre circulation de ces données, et abrogeant la décision-cadre 2008/977/JAI du Conseil, version du JO L 119 du 4.5.2016, p. 89.
+[^4]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 694).
+[^5]: Introduit par le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 694).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 694).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 694).
+[^8]: Introduit par le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 694).
+[^9]: RS 152.3
+[^10]: Nouvelle teneur selon le ch. II 7 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^11]: Abrogé par l’annexe ch. 2 de l’O du 7 mars 2025 sur la cybersécurité, avec effet au 1er avr. 2025 (RO 2025 169).
+[^12]: RS 172.041.1
+[^13]: Directive (UE) 2016/680 du Parlement européen et du Conseil du 27 avril 2016 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel par les autorités compétentes à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, et à la libre circulation de ces données, et abrogeant la décision-cadre 2008/977/JAI du Conseil, version du JO L 119 du 4.5.2016, p. 89.
+[^14]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 694).
+[^15]: La loi fédérale canadienne est disponible à l’adresse suivante: https://laws-lois.justice.gc.ca/fra/lois/P-8.6.textecomplet.html
+[^16]: Les principes sont disponibles à l’adresse suivante: www.dataprivacyframework.gov/s/ framework-text?tabset-c1491=3 .
+[^17]: Le décret exécutif 14086 est disponible à l’adresse suivante: www.state.gov/executive-order-14086-policy-and-procedures/ .
+[^18]: Le règlement est disponible à l’adresse suivante: www.federalregister.gov/documents/ 2022/10/14/2022-22234/data-protection-review-court .
+[^19]: La directive est disponible à l’adresse suivante: www.dni.gov/files/documents/ICD/ ICD_126-Implementation-Procedures-for-SIGINT-Redress-Mechanism.pdf .
+[^20]: La désignation est disponible à l’adresse suivante: www.justice.gov/opcl/media/1355326/ dl?inline .
+[^21]: Directive (UE) 2016/680 du Parlement européen et du Conseil du 27 avril 2016 relative à la protection des personnes physiques à l’égard du traitement des données à caractère personnel par les autorités compétentes à des fins de prévention et de détection des infractions pénales, d’enquêtes et de poursuites en la matière ou d’exécution de sanctions pénales, et à la libre circulation de ces données, et abrogeant la décision-cadre 2008/977/JAI du Conseil, JO L 119 du 4.5.2016, p. 89.
+[^22]: [RO 1993 1962; 2000 1227 annexe ch. II 7; 2006 2331 annexe 2 ch. 3, 4705 ch. II 24; 2007 4993; 2008 189; 2010 3399]
+[^23]: Les mod. peuvent être consultées au RO 2022 568 et 585 annexe 6 ch. II 1.
