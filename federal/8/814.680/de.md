@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Verordnung vom 26. August 1998 über die Sanierung von belasteten Standorten (Altlasten-Verordnung, AltlV)"
 short: "AltlV"
 lang: "de"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20250801/de/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20250801-de-xml-2.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20251201/de/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20251201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Sanierung von belasteten Standorten
 
 (Altlasten-Verordnung, AltlV)
 
-vom 26. August 1998 (Stand am 1. August 2025)
+vom 26. August 1998 (Stand am 1. Dezember 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -518,7 +518,7 @@ Anhang 3
 
 (Art. 12 Abs. 1)
 
-# Konzentrationswerte für die Beurteilung<br>der Sanierungsbedürftigkeit von Böden
+# Konzentrationswerte für die Beurteilung <br>der Sanierungsbedürftigkeit von Böden
 
 Für die Beurteilung der Sanierungsbedürftigkeit von Böden gelten die Konzentrationswerte der nachfolgenden Tabellen. Sind für Stoffe, die Böden verunreinigen können und mit denen ein Standort belastet ist, keine Konzentrationswerte festgelegt, so legt die Behörde solche mit Zustimmung des BAFU im Einzelfall nach den Vorschriften der Umweltschutzgesetzgebung fest.
 
@@ -544,7 +544,7 @@ Für die Beurteilung der Sanierungsbedürftigkeit von Böden gelten die Konzentr
 | *Anorganika* |  |
 | Antimon | 50 mg Sb/kg |
 | Arsen | 50 mg As/kg |
-| Blei | 1000 mg Pb/kg |
+| Blei | 300 mg Pb/kg |
 | Cadmium | 20 mg Cd/kg |
 | Chrom (VI) | 100 mg CrVI/kg |
 | Kupfer | 1000 mg Cu/kg |
@@ -556,12 +556,12 @@ Für die Beurteilung der Sanierungsbedürftigkeit von Böden gelten die Konzentr
 | Leichtflüchtige chlorierte Kohlenwasserstoffe (LCKW)* | 1 mg/kg |
 | Polychlorierte Biphenyle (PCB)** | 1 mg/kg |
 | Aliphatische Kohlenwasserstoffe C<sub>5</sub>–C<sub>10</sub>*** | 5 mg/kg |
-| Aliphatische Kohlenwasserstoffe C<sub>11</sub>–C<sub>40</sub> | 500 mg/kg |
-| Monocyclische aromatische Kohlenwasserstoffe (BTEX)**** | 500 mg/kg |
+| Aliphatische Kohlenwasserstoffe C<sub>10</sub>–C<sub>40</sub> | 500 mg/kg |
 | Benzol | 1 mg/kg |
-| Polycyclische aromatische Kohlenwasserstoffe (PAK)***** | 100 mg/kg |
-| Benzo[a]pyren | 10 mg/kg |
-| * ∑7 LCKW: Dichlormethan, Trichlormethan, Tetrachlormethan, cis-1,2-Dichlorethylen, 1,1,1-Trichlorethan, Trichlorethylen (Tri), Tetrachlorethylen (Per) ** ∑6 PCB-Kongenere × 4.3: Nr. 28, 52, 101, 138, 153, 180 *** ∑C<sub>5</sub>- bis C<sub>10</sub>-KW: Fläche FID-Chromatogramm zwischen n-Pentan und n-Decan, multipliziert mitdem Response Faktor von n-Hexan, minus ∑BTEX **** ∑6BTEX: Benzol, Toluol, Ethylbenzol, o-Xylol, m-Xylol, p-Xylol ***** «∑16 EPA-PAK: Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren, Anthracen, Fluoranthen, Pyren, Benz[a]anthracen, Chrysen, Benzo[a]pyren, Benzo[b]fluoranthen, Ben zo[k]fluoranthen, Dibenz[a,h]anthracen, Benzo[g,h,i]perylen, Indeno[1,2,3-c,d]pyren |  |
+| Polycyclische aromatische Kohlenwasserstoffe (PAK)**** | 10 mg/kg |
+| Benzo[a]pyren | 1 mg/kg |
+| Dioxine und dioxinähnliche Substanzen <br>(PCDD, PCDF und dl-PCB)***** | 20 ng TEQ/kg |
+| * ∑7 LCKW: Dichlormethan, Trichlormethan, Tetrachlormethan, cis-1,2-Dichlorethylen, 1,1,1-Trichlorethan, Trichlorethylen (Tri), Tetrachlorethylen (Per) ** ∑6 PCB-Kongenere × 4.3: Nr. 28, 52, 101, 138, 153, 180 *** ∑C<sub>5</sub>- bis C<sub>10</sub>-KW: Fläche FID-Chromatogramm zwischen n-Pentan und n-Decan, multipliziert mitdem Response Faktor von n-Hexan, minus ∑BTEX **** ∑16 EPA-PAK: Naphthalin, Acenaphthylen, Acenaphthen, Fluoren, Phenanthren, Anthracen, Fluoranthen, Pyren, Benz[a]anthracen, Chrysen, Benzo[a]pyren, Benzo[b]fluoranthen, Benzo[k]fluoranthen, Dibenz[a,h]anthracen, Benzo[g,h,i]perylen, Indeno[1,2,3-c,d]pyren ***** ∑29 Kongenere der polychlorierten Dibenzo-p-Dioxine (PCDD), polychlorierten Dibenzofurane (PCDF) und dioxinähnlichen polychlorierten Biphenyle (dl-PCB) gemäss WHO<sub>22</sub>-TEF. |  |
 
 [^1]: SR 814.01
 [^2]: Eingefügt durch Anhang 6 Ziff. 9 der Abfallverordnung vom 4. Dezember 2015, in Kraft seit 1. Januar 2016 (AS 2015 5699).

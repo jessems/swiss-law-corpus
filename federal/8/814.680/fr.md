@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Ordonnance du 26 août 1998 sur l'assainissement des sites pollués (Ordonnance sur les sites contaminés, OSites)"
 short: "OSites"
 lang: "fr"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20250801-fr-xml-2.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20251201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’assainissement des sites pollués
 
 (Ordonnance sur les sites contaminés, OSites[^1])
 
-du 26 août 1998 (État le 1<sup>er</sup> août 2025)
+du 26 août 1998 (État le 1<sup>er</sup> décembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -543,7 +543,7 @@ Pour évaluer le besoin d’assainissement de sols, on se basera sur les valeurs
 | Substances inorganiques |  |
 | Antimoine | 50 mg Sb/kg |
 | Arsenic | 50 mg As/kg |
-| Plomb | 1000 mg Pb/kg |
+| Plomb | 300 mg Pb/kg |
 | Cadmium | 20 mg Cd/kg |
 | Chrome (VI) | 100 mg CrVI/kg |
 | Cuivre | 1000 mg Cu/kg |
@@ -555,12 +555,12 @@ Pour évaluer le besoin d’assainissement de sols, on se basera sur les valeurs
 | Hydrocarbures chlorés volatils* | 1 mg/kg |
 | Biphényles polychlorés (PCB)** | 1 mg/kg |
 | Hydrocarbures aliphatiques C<sub>5</sub> à C<sub>10</sub>*** | 5 mg/kg |
-| Hydrocarbures aliphatiques C<sub>11</sub> à C<sub>40</sub> | 500 mg/kg |
-| Hydrocarbures aromatiques monocycliques (BTEX)**** | 500 mg/kg |
+| Hydrocarbures aliphatiques C<sub>10</sub> à C<sub>40</sub> | 500 mg/kg |
 | Benzène | 1 mg/kg |
-| Hydrocarbures aromatiques polycycliques (HAP)***** | 100 mg/kg |
-| Benzo[a]pyrène | 10 mg/kg |
-| * ∑7 hydrocarbures chlorés volatils: dichlorométhane, trichlorométhane, tétrachlorométhane, cis-1,2-dichloroéthylène, 1,1,1-trichloroéthane, trichloroéthylène (Tri), tétrachloréthylène (Per)** ∑6 congénères de PCB × 4,3: n<sup>o</sup> 28, 52, 101, 138, 153, 180*** ∑HC C<sub>5</sub> à C<sub>10</sub>: surface du chromatogramme FID entre le n-pentane et le n-décane, multipliée par le facteur de réponse du n-hexane, moins ∑BTEX**** ∑6BTEX: benzène, toluène, éthylbenzène, o-xylène, m-xylène, p-xylène***** ∑16 HAP selon EPA: naphtalène, acénaphthylène, acénaphthène, fluorène, phénanthrène, anthracène, fluoranthène, pyrène, benzo[a]anthracène, chrysène, benzo[a]pyrène, benzo[b]fluoranthène, benzo[k]fluoranthène, dibenzo[a,h]anthracène, benzo[g,h,i]pérylène, indéno[1,2,3-c,d]pyrène |  |
+| Hydrocarbures aromatiques polycycliques (HAP)**** | 10 mg/kg |
+| Benzo[a]pyrène | 1 mg/kg |
+| Dioxines et substances de type dioxine <br>(PCDD, PCDF et dl-PCB) ***** | 20 ng TEQ/kg |
+| * ∑7 hydrocarbures chlorés volatils: dichlorométhane, trichlorométhane, tétrachlorométhane, cis-1,2-dichloroéthylène, 1,1,1-trichloroéthane, trichloroéthylène (Tri), tétrachloréthylène (Per)** ∑6 congénères de PCB × 4,3: n<sup>o</sup> 28, 52, 101, 138, 153, 180*** ∑HC C<sub>5</sub> à C<sub>10</sub>: surface du chromatogramme FID entre le n-pentane et le n-décane, multipliée par le facteur de réponse du n-hexane, moins ∑BTEX**** ∑16 HAP selon EPA: naphtalène, acénaphthylène, acénaphthène, fluorène, phénanthrène, anthracène, fluoranthène, pyrène, benzo[a]anthracène, chrysène, benzo[a]pyrène, benzo[b]fluoranthène, benzo[k]fluoranthène, dibenzo[a,h]anthracène, benzo[g,h,i]pérylène, indéno[1,2,3-c,d]pyrène***** ∑29 congénères de dibenzodioxines polychlorées (PCDD), de dibenzofuranes polychlorés (PCDF) et de biphényles polychlorés de type dioxine (dl‑PCB) selon les TEF OMS<sub>22</sub> |  |
 
 [^1]: RO 1998 2828
 [^2]: RS 814.01
