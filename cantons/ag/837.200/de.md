@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.200"
 title: "Gesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2022-11-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.200/versions/3244/show_as_json"
+version: "2025-12-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.200/versions/3878/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1731"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>zum Bundesgesetz über die Krankenversicherung
 
 (KVGG)
 
-Vom 15.12.2015 (Stand 01.11.2022)
+Vom 15.12.2015 (Stand 01.12.2025)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -225,6 +225,8 @@ beschliesst:
 <sup>7</sup> Für die Bestimmung der Berechnungselemente gemäss § 5 stellt die SVA Aargau die Daten der in ihrem System erfassten Beziehenden von Ergänzungsleistungen oder von Sozialhilfe der zuständigen Stelle zu. Als eindeutiges Identifikationsmerkmal dient die AHV-Versichertennummer.
 
 <sup>8</sup> Der Regierungsrat regelt die Einzelheiten, insbesondere zur Stelle gemäss Absatz 7, zum Datenaustausch, zur Selektion der Anspruchsberechtigten und zu den Meldeprozessen, durch Verordnung.
+
+<sup>9</sup> Die SVA Aargau gewährt den kommunalen Sozialbehörden den Zugriff auf die Daten der Prämienverbilligung, soweit dies für die Erfüllung ihrer Aufgaben notwendig ist. \*
 
 # 4. Nichtbezahlung von Prämien und Kostenbeteiligungen
 
@@ -506,6 +508,7 @@ Ommerli
 | 06.09.2022 | 01.11.2022 | § 25 Abs. 1, lit. d) | geändert | 2022/15-06 |
 | 06.09.2022 | 01.11.2022 | § 25 Abs. 1, lit. e) | eingefügt | 2022/15-06 |
 | 06.09.2022 | 01.11.2022 | § 37 Abs. 1 | geändert | 2022/15-06 |
+| 29.04.2025 | 01.12.2025 | § 18 Abs. 9 | eingefügt | 2025/07-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -513,6 +516,7 @@ Ommerli
 |---|---|---|---|---|
 | Erlass | 15.12.2015 | 01.07.2016 | Erstfassung | 2016/3-14 |
 | § 4 Abs. 3 | 06.09.2022 | 01.11.2022 | geändert | 2022/15-06 |
+| § 18 Abs. 9 | 29.04.2025 | 01.12.2025 | eingefügt | 2025/07-02 |
 | § 25 Abs. 1, lit. d) | 06.09.2022 | 01.11.2022 | geändert | 2022/15-06 |
 | § 25 Abs. 1, lit. e) | 06.09.2022 | 01.11.2022 | eingefügt | 2022/15-06 |
 | § 28 Abs. 1 | 15.12.2015 | 01.01.2018 | geändert | 2016/3-14 |
