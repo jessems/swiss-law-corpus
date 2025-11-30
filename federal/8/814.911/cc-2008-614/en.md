@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/614"
 title: "Ordinance of 10 September 2008 on the Handling of Organisms in the Environment (Release Ordinance, RO)"
 short: "RO"
 lang: "en"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20240901/en/xml/fedlex-data-admin-ch-eli-cc-2008-614-20240901-en-xml-2.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20251201/en/xml/fedlex-data-admin-ch-eli-cc-2008-614-20251201-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Ordinance<br>on the Handling of Organisms in the Environment
 
 (Release Ordinance, RO)
 
-of 10 September 2008 (Status as of 1 September 2024)
+of 10 September 2008 (Status as of 1 December 2025)
 
 The Swiss Federal Council,
 
-in accordance with Article 29*c* paragraphs 2 and 3, 29*d* paragraphs 2 and 4, 29*f*, 38 paragraph 3, 39 paragraph 1, 41 paragraphs 2 and 3, 44 paragraph 3, 46 paragraphs 2 and 3, 48 paragraph 2 and 59*b* of the Environmental Protection Act of 7 October 1983[^1] (EPA),<br>with Article 11 paragraph 2, 12 paragraph 2, 14, 17 paragraphs 1, 2, 4 and 5, 19, 20 paragraphs 1–3, 24 paragraphs 2 and 3, 25 and 34 of the Gene Technology Act of 21 March 2003[^2] (GTA),<br>and Article 29*a* paragraphs 2 and 3 as well as 29*d* of the Epidemics Act of 18 December 1970[^3],<br>as well as in implementation of Articles 8 and 19 of the Convention on Biological Diversity of 5 June 1992[^4],
+in accordance with Article 29*c* paragraphs 2 and 3, 29*d* paragraphs 2 and 4, 29*f*, 38 paragraph 3, 39 paragraph 1, 41 paragraphs 2 and 3, 44 paragraph 3, 46 paragraphs 2 and 3, 48 paragraph 2 and 59*b* of the Environmental Protection Act of 7 October 1983[^1] (EPA),<br>with Article 11 paragraph 2, 12 paragraph 2, 14, 17 paragraphs 1, 2, 4 and 5, 19, 20 paragraphs 1–3, 24 paragraphs 2 and 3, 25 and 34 of the Gene Technology Act of 21 March 2003[^2] ( GTA ),<br>and Article 29*a* paragraphs 2 and 3 as well as 29*d* of the Epidemics Act of 18 December 1970[^3],<br>as well as in implementation of Articles 8 and 19 of the Convention on Biological Diversity of 5 June 1992[^4],
 
 ordains:
 
@@ -46,18 +46,18 @@ ordains:
 
 Putting pathogenic organisms into circulation is regulated by:
 
-- a. the Plant Protection Products Ordinance of 18 May 2005[^8], where the organisms are used as plant protection products in agriculture
-- b. the Biocidal Products Ordinance of 18 May 2005[^9],where the organisms are used as biocidal products,
+- a.[^8] the Plant Protection Products Ordinance of 20 August 2025[^9] (PlantPPO), where the organisms are used as plant protection products in agriculture
+- b. the Biocidal Products Ordinance of 18 May 2005[^10],where the organisms are used as biocidal products,
 
-<sup>5</sup> Putting alien insects, mites and nematodes in circulation for use as plant protection products in agriculture, and the experimental release of such organisms is governed by the Ordinance of 18 May 2005 on Plant Protection Products.
+<sup>5</sup> Putting beneficial organisms as defined in Article 4 paragraph 2 letter b of the PlantPPO into circulation for the purposes specified in Article 3 paragraph 1 of the PlantPPO and the experimental release of such organisms is regulated by the PlantPPO.[^11]
 
 <sup>6</sup>
 
 This Ordinance does not apply to handling organisms:
 
 - a. in clinical trials on human beings;
-- b.[^10] listed in the Ordinance issued by the Federal Department of Economic Affairs, Education and Research and the Federal Department of the Environment, Transport, Energy and Communications based on Articles 4 paragraph 3 of the Plant Health Ordinance of 31 October 2018[^11], or for which the two aforementioned departments have designated a protected area based on Article 24 paragraph 2 of the Plant Health Ordinance;
-- c.[^12] that are listed as potential quarantine organisms in the ordinance issued by the Federal Office for Agriculture (FOAG) and the Federal Office for the Environment (FOEN) based on Article 5 paragraph 2 of the Plant Health Ordinance.
+- b.[^12] listed in the Ordinance issued by the Federal Department of Economic Affairs, Education and Research and the Federal Department of the Environment, Transport, Energy and Communications based on Articles 4 paragraph 3 of the Plant Health Ordinance of 31 October 2018[^13], or for which the two aforementioned departments have designated a protected area based on Article 24 paragraph 2 of the Plant Health Ordinance;
+- c.[^14] that are listed as potential quarantine organisms in the ordinance issued by the Federal Office for Agriculture (FOAG) and the Federal Office for the Environment (FOEN) based on Article 5 paragraph 2 of the Plant Health Ordinance.
 
 ###### Art. 3 Definitions
 
@@ -66,15 +66,15 @@ This Ordinance does not apply to handling organisms:
 In this Ordinance:
 
 - a. *organisms* means cellular or non-cellular biological entities capable of replication or of transferring genetic material. Mixtures and articles and products containing such entities are also regarded as organisms;
-- [tab] b.[^13]*microorganisms* means microbiological entities, in particular bacteria, algae, fungi, protozoa, viruses and viroids; cell cultures, parasites, prions and biologically active genetic material are also regarded as microorganisms;
+- [tab] b.[^15]*microorganisms* means microbiological entities, in particular bacteria, algae, fungi, protozoa, viruses and viroids; cell cultures, parasites, prions and biologically active genetic material are also regarded as microorganisms;
 - c. *small invertebrates* means arthropods, annelids, nematodes and flatworms;
 - d. *genetically modified organisms* means organisms in which the genetic material has been altered by methods of gene technology in accordance with Annex 1 in a way that does not occur under natural conditions by crossing or natural recombination, as well as pathogenic or alien organisms that have also been genetically modified;
-- e.[^14] *pathogenic organisms* means organisms that can cause diseases in human beings, livestock and useful plants, in wild flora or fauna or other organisms, as well as alien organisms that are also pathogenic;
-- f.[^15]
+- e.[^16] *pathogenic organisms* means organisms that can cause diseases in human beings, livestock and useful plants, in wild flora or fauna or other organisms, as well as alien organisms that are also pathogenic;
+- f.[^17]
   *alien organisms* means organisms of a species, sub-species or lower taxonomic level that:
   - 1. do not naturally occur in Switzerland or in other EFTA and EU member states (not including overseas areas), and
   - 2. have not undergone selection for use in agriculture or horticultural production to such an extent that their viability in the wild is reduced;
-- g.[^16] *…*
+- g.[^18] *…*
 - h. *invasive alien organisms* means alien organisms of which it is known or must be assumed that they will spread in Switzerland and could achieve such a high population density that biological diversity or its sustainable use could be harmed or human beings, animals and the environment could be endangered;
 - i. *handling of organisms in the environment*means any deliberate activity using organisms that takes place outside a contained system, in particular culturing, processing, multiplication, modification, experimental release, putting into circulation, transport, storage or disposal;
 - j. *direct handling of organisms in the environment* means handling organisms in the environment, not including the handling of therapeutic products, foodstuffs and animal feedstuffs;
@@ -142,7 +142,7 @@ The handling of genetically modified organisms in the environment must be carrie
 
 Genetically modified organisms may not be directly handled in the environment, if:
 
-- [tab] a.[^17] they are classified into Group 3 or 4 in accordance with Article 6 ContainO[^18];
+- [tab] a.[^19] they are classified into Group 3 or 4 in accordance with Article 6 ContainO[^20];
 - b. they contain genes resistant to antibiotics inserted by gene technology that are authorised for use in human and veterinary medicine;
 - c. the recipient organisms used for the genetic modification are invasive.
 
@@ -156,9 +156,9 @@ Habitats and landscapes that are particularly sensitive or worthy of protection 
 
 - a. areas that are designated nature reserves, on the basis of federal or cantonal law;
 - b. surface waters and a strip 3 m wide along or around them;
-- c.[^19] subterranean waters and catchment areas S1 and, for microorganisms, catchment areas S2 and S<sub>h</sub> of groundwater protection zones;
+- c.[^21] subterranean waters and catchment areas S1 and, for microorganisms, catchment areas S2 and S<sub>h</sub> of groundwater protection zones;
 - d. forests;
-- e. protected areas in accordance with Article 11 of the Hunting Act of 20 June 1986[^20];
+- e. protected areas in accordance with Article 11 of the Hunting Act of 20 June 1986[^22];
 - f. areas under landscape protection in accordance with federal or cantonal law.
 
 ###### Art. 9 Protection of production that does not use genetically modified organisms
@@ -188,7 +188,7 @@ Any person who puts genetically modified organisms into circulation must have an
 
 Any person who puts genetically modified organisms or products made from such organisms into circulation must:
 
-- a. provide written information of the corresponding unique identifier, in accordance with the Annex to the Commission Regulation (EC) No 65/2004 of 14 January 2004[^21] establishing a system for the development and assignment of unique identifiers for genetically modified organisms, or, if this is lacking, the identity of the organisms, giving the essential characteristics, if the organisms and products require labelling in accordance with Article 10;
+- a. provide written information of the corresponding unique identifier, in accordance with the Annex to the Commission Regulation (EC) No 65/2004 of 14 January 2004[^23] establishing a system for the development and assignment of unique identifiers for genetically modified organisms, or, if this is lacking, the identity of the organisms, giving the essential characteristics, if the organisms and products require labelling in accordance with Article 10;
 - b. provide the name and address of the person from whom further information can be obtained;
 - c. forward all further relevant information that comes from their own supplier, in particular such information about the properties of the organisms, if it is significant for the protection of production that does not use genetically modified organisms, and information about the handling in the environment, to prevent the provisions on the protection of production that does not use genetically modified organisms being contravened.
 
@@ -225,15 +225,15 @@ Labelling may be waived for mixtures, articles and products that contain genetic
 
 Any person who intends to release genetically modified organisms that require authorisation for experimental purposes must guarantee legal liability:
 
-- a. of 10 million Swiss francs to cover damage to persons or property (Art. 30 GTA); and
-- b. of 1 million Swiss francs to cover damage to the environment (Art. 31 GTA).
+- a. of 10 million Swiss francs to cover damage to persons or property (Art. 30 GTA ); and
+- b. of 1 million Swiss francs to cover damage to the environment (Art. 31 GTA ).
 
 <sup>3</sup>
 
 Any person who intends to put organisms into circulation for direct handling in the environment for the first time must guarantee legal liability:
 
-- a. of 20 million Swiss francs to cover damage to persons or property (Art. 30 GTA); and
-- b. of 2 million Swiss francs to cover damage to the environment (Art. 31 GTA).
+- a. of 20 million Swiss francs to cover damage to persons or property (Art. 30 GTA ); and
+- b. of 2 million Swiss francs to cover damage to the environment (Art. 31 GTA ).
 
 <sup>4</sup>
 
@@ -249,9 +249,9 @@ The following are exempt from this guarantee of liability:
 - a. the Confederation, its public corporations and institutions;
 - b. the cantons and their public corporations and institutions, where the cantons cover their liabilities.
 
-<sup>6</sup> The person who guarantees liability must notify the competent executive authority of the start, suspension and termination of the guarantee.[^22]
+<sup>6</sup> The person who guarantees liability must notify the competent executive authority of the start, suspension and termination of the guarantee.[^24]
 
-<sup>7</sup> The suspension and termination of the guarantee, unless previously replaced by a different guarantee, become effective 60 days after receipt of notification by the competent executive authority.[^23]
+<sup>7</sup> The suspension and termination of the guarantee, unless previously replaced by a different guarantee, become effective 60 days after receipt of notification by the competent executive authority.[^25]
 
 ## Section 3 Requirements for Handling Pathogenic Organisms
 
@@ -268,7 +268,7 @@ The handling of pathogenic organisms in the environment must be carried out in s
 - e. the material balance of the environment is not severely or permanently harmed;
 - f. important functions of the ecosystem in question, in particular the fertility of the soil, are not severely or permanently harmed.
 
-<sup>2</sup> Pathogenic organisms which are classified into Groups 3 or 4 in accordance with Article 6 ContainO[^24], or which are invasive, may not be handled directly in the environment; the foregoing does not apply to their primary detection in accordance with Article 5*a* ContainO.[^25]
+<sup>2</sup> Pathogenic organisms which are classified into Groups 3 or 4 in accordance with Article 6 ContainO[^26], or which are invasive, may not be handled directly in the environment; the foregoing does not apply to their primary detection in accordance with Article 5*a* ContainO.[^27]
 
 ###### Art. 13 Protecting habitats that are particularly sensitive or worthy of protection against pathogenic organisms
 
@@ -308,9 +308,9 @@ The following are exempt from this guarantee of liability:
 - a. the Federal Government, its public corporations and institutions;
 - b. the cantons as well as their public corporations and institutions, where the cantons cover their liabilities.
 
-<sup>6</sup> The person who guarantees liability must notify the competent executive authority of the start, suspension and termination of the guarantee.[^26]
+<sup>6</sup> The person who guarantees liability must notify the competent executive authority of the start, suspension and termination of the guarantee.[^28]
 
-<sup>7</sup> The suspension and termination of the guarantee, unless previously replaced by a different guarantee, shall become effective 60 days after receipt of notification by the competent executive authority.[^27]
+<sup>7</sup> The suspension and termination of the guarantee, unless previously replaced by a different guarantee, shall become effective 60 days after receipt of notification by the competent executive authority.[^29]
 
 ## Section 4 Requirements for Handling Alien Organisms
 
@@ -327,13 +327,13 @@ The handling of alien organisms in the environment must be carried out in such a
 - e. the material balance of the environment is not severely or permanently harmed;
 - f. important functions of the ecosystem in question, in particular the fertility of the soil, are not severely or permanently harmed.
 
-<sup>2</sup> Invasive alien organisms in accordance with Annex 2.1 may not be handled directly in the environment, other than in the case of measures to control them. The FOEN may in exceptional cases grant authorisation for direct handling in the environment if the applicant can prove that he or she has taken all the measures required to observe paragraph 1.[^28]
+<sup>2</sup> Invasive alien organisms in accordance with Annex 2.1 may not be handled directly in the environment, other than in the case of measures to control them. The FOEN may in exceptional cases grant authorisation for direct handling in the environment if the applicant can prove that he or she has taken all the measures required to observe paragraph 1.[^30]
 
-<sup>2bis</sup> Invasive alien organisms in accordance with Annex 2.2 may not be put into circulation for direct handling in the environment.[^29]
+<sup>2bis</sup> Invasive alien organisms in accordance with Annex 2.2 may not be put into circulation for direct handling in the environment.[^31]
 
-<sup>3</sup> Soil that has been removed that is contaminated with invasive alien organisms in accordance with Annex 2.1 must be used only at the place of excavation or disposed of so as to prevent the spread of such organisms.[^30]
+<sup>3</sup> Soil that has been removed that is contaminated with invasive alien organisms in accordance with Annex 2.1 must be used only at the place of excavation or disposed of so as to prevent the spread of such organisms.[^32]
 
-<sup>4</sup> The provisions in the legislation on forests, hunting and fishing are reserved.[^31]
+<sup>4</sup> The provisions in the legislation on forests, hunting and fishing are reserved.[^33]
 
 ###### Art. 16 Protecting habitats and landscapes that are particularly sensitive or worthy of protection against alien organisms
 
@@ -345,7 +345,7 @@ The handling of alien organisms in the environment must be carried out in such a
 
 ## Section 1 Experimental Releases
 
-###### Art. 17[^32] Licensing requirement
+###### Art. 17[^34] Licensing requirement
 
 Any person who intends to release the following organisms for experimental purposes shall require authorisation from the FOEN:
 
@@ -379,7 +379,7 @@ The application must contain the following documents, in particular:
   - 1. details of the objective and context of the experiment,
   - 2. reasons why the information sought cannot be obtained through experiments in contained systems,
   - 3. a presentation of the anticipated new scientific results in terms of the impacts on human beings, animals or the environment, biological diversity and the sustainable use thereof and the efficacy of safety measures which can be gained thanks to the experiment;
-- b. a technical dossier with the information in accordance with Annexes IIIA or IIIB of Directive 2001/18/EC of the European Parliament and of the Council of 12 March 2001[^33] on the deliberate release into the environment of genetically modified organisms and repealing Council Directive 90/220/EEC, but without details of the monitoring plans;
+- b. a technical dossier with the information in accordance with Annexes IIIA or IIIB of Directive 2001/18/EC of the European Parliament and of the Council of 12 March 2001[^35] on the deliberate release into the environment of genetically modified organisms and repealing Council Directive 90/220/ EEC , but without details of the monitoring plans;
 - c.
   the results of previous experiments, in particular:
   - 1. results of preliminary experiments in contained systems to determine biological safety,
@@ -508,7 +508,7 @@ The authorisation holder must submit a report to the FOEN within 4 months of com
 
 ## Section 2 Putting Organisms into Circulation
 
-###### Art. 25[^34] Licensing requirement
+###### Art. 25[^36] Licensing requirement
 
 Any person who intends to put the following organisms into circulation for use in the environment either for the first time or for a new use shall require authorisation from the FOEN:
 
@@ -522,25 +522,25 @@ Authorisation in accordance with Article 25 shall be issued by one of the follow
 
 | Application | Competent authority | Applicable licensing procedure |
 |---|---|---|
-| a.therapeutic products | Swiss Agency for Therapeutic Products | Therapeutic Products Ordinance of 21 September 2018[^35] |
-| b.foodstuffs, additives and processing aids | Federal Food Safety and Veterinary Office (FSVO)[^36] | Foodstuffs and Utility Articles Ordinance of 23 November 2005[^37] |
+| a.therapeutic products | Swiss Agency for Therapeutic Products | Therapeutic Products Ordinance of 21 September 2018[^37] |
+| b.foodstuffs, additives and processing aids | Federal Food Safety and Veterinary Office (FSVO)[^38] | Foodstuffs and Utility Articles Ordinance of 23 November 2005[^39] |
 | c.plant propagation material exclusively for use in forests | FOEN | Release Ordinance of 10 September 2008 |
-| d.[^38]plant propagation material for all other uses | Federal Office for Agriculture (FOAG) | Seeds Ordinance of 7 December 1998[^39] |
-| [tab]e.[^40]plant protection products | FSVO | Plant Protection Products Ordinance of 12 May 2010[^41] |
-| f.fertilisers | FOAG | Fertilisers Ordinance of 10 January 2001[^42] |
-| g.animal feedstuffs | FOAG | Feedstuffs Ordinance of 26 May 1999[^43] |
-| [tab]h.[^44]... |  |  |
-| [tab]i.[^45]... |  |  |
-| j. biocidal products | FOPH | Biocidal Products Ordinance of 18 May 2005[^46] |
+| d.[^40]plant propagation material for all other uses | Federal Office for Agriculture (FOAG) | Seeds Ordinance of 7 December 1998[^41] |
+| e.<sup>[^42]</sup> plant protection products and beneficial organisms | FSVO | PlantPPO[^43] |
+| f.fertilisers | FOAG | Fertilisers Ordinance of 10 January 2001[^44] |
+| g.animal feedstuffs | FOAG | Feedstuffs Ordinance of 26 May 1999[^45] |
+| h.[^46]... |  |  |
+| i.[^47]... |  |  |
+| j. biocidal products | FOPH | Biocidal Products Ordinance of 18 May 2005[^48] |
 | k.all other uses | FOEN | Release Ordinance of 10 September 2008 |
 
 ###### Art. 27 Exceptions from the licensing requirement
 
 Authorisation is not required for putting the following into circulation:
 
-- a. plant reproductive material in accordance with Article 14*a* of the Seeds Ordinance of 7 December 1998[^47];
-- b. animal feedstuffs in accordance with Article 21*b* Feedstuffs Ordinance of 26 May 1999[^48];
-- c. foodstuffs, if the requirements of Article 23 of the Foodstuffs and Utility Articles Ordinance of 23 November 2005[^49] have been fulfilled.
+- a. plant reproductive material in accordance with Article 14*a* of the Seeds Ordinance of 7 December 1998[^49];
+- b. animal feedstuffs in accordance with Article 21*b* Feedstuffs Ordinance of 26 May 1999[^50];
+- c. foodstuffs, if the requirements of Article 23 of the Foodstuffs and Utility Articles Ordinance of 23 November 2005[^51] have been fulfilled.
 
 ###### Art. 28 Applications for authorisation to put genetically modified organisms into circulation
 
@@ -550,7 +550,7 @@ Authorisation is not required for putting the following into circulation:
 
 The application must contain the following documents, in particular:
 
-- a. a technical dossier with the information in accordance with Annexes IIIA or IIIB and IV of the Directive 2001/18/EC of the European Parliament and of the Council of 12 March 2001[^50] on the deliberate release into the environment of genetically modified organisms and repealing Council Directive 90/220/EEC;
+- a. a technical dossier with the information in accordance with Annexes IIIA or IIIB and IV of the Directive 2001/18/EC of the European Parliament and of the Council of 12 March 2001[^52] on the deliberate release into the environment of genetically modified organisms and repealing Council Directive 90/220/ EEC ;
 - b. the results of previous experiments using the same organisms concerning hazards to human beings or the environment, or impairments caused to the same, in particular, experiments in contained systems or, possibly, field trials;
 - c. if available, any authorisations and evaluations from Swiss and foreign authorities for the experimental release and putting into circulation of the same organisms;
 - d. a risk determination and assessment in accordance with Annex 4;
@@ -561,7 +561,7 @@ The application must contain the following documents, in particular:
 - f. an evaluation of interests in accordance with Article 8 GTA that shows that the genetic modification of the genetic material of animals or plants has not failed to respect the dignity of living beings;
 - g. a proposal for the labelling (Art. 10), informing the recipients (Art. 5), and for any packaging of the organisms;
 - h. proof that the liability guarantee has been fulfilled;
-- i.[^51] in respect of organisms that are used genetic resources or whose development is based on used genetic resources or on traditional knowledge based thereon, the register number in accordance with Article 4 paragraph 3 or 8 paragraph 5 of the Nagoya Ordinance of 11 December 2015[^52].
+- i.[^53] in respect of organisms that are used genetic resources or whose development is based on used genetic resources or on traditional knowledge based thereon, the register number in accordance with Article 4 paragraph 3 or 8 paragraph 5 of the Nagoya Ordinance of 11 December 2015[^54].
 
 <sup>3</sup> The documentation of the results of previous experiments in accordance with paragraph 2 letter b may refer to data or results from another applicant, if this person has given written permission.
 
@@ -583,7 +583,7 @@ The application must contain the following documents, in particular:
   - 2. the duration and frequency of the monitoring;
 - f. a proposal for informing the recipients (Art. 5), and for any packaging of the organisms;
 - g. proof that the liability guarantee has been fulfilled;
-- h.[^53] in respect of organisms that are used genetic resources or whose development is based on used genetic resources or on traditional knowledge based thereon, the register number in accordance with Article 4 paragraph 3 or 8 paragraph 5 of the Nagoya Ordinance of 11 December 2015<sup>[^54]</sup>.
+- h.[^55] in respect of organisms that are used genetic resources or whose development is based on used genetic resources or on traditional knowledge based thereon, the register number in accordance with Article 4 paragraph 3 or 8 paragraph 5 of the Nagoya Ordinance of 11 December 2015<sup>[^56]</sup>.
 
 <sup>3</sup> The documentation of the results of previous experiments in accordance with paragraph 2 letter b may refer to data or results from another applicant, if this person has given written permission.
 
@@ -604,9 +604,9 @@ The application must contain the following documents, in particular:
   - 1. the type, specificity, sensitivity and reliability of the methods,
   - 2. the duration and frequency of the monitoring;
 - f. a proposal for informing the recipients (Art. 5), and for any packaging of the organisms;
-- g.[^55] in respect of organisms that are used genetic resources or whose development is based on used genetic resources or on traditional knowledge based thereon, the register number in accordance with Article 4 paragraph 3 or 8 paragraph 5 of the Nagoya Ordinance of 11 December 2015<sup>[^56]</sup>.
+- g.[^57] in respect of organisms that are used genetic resources or whose development is based on used genetic resources or on traditional knowledge based thereon, the register number in accordance with Article 4 paragraph 3 or 8 paragraph 5 of the Nagoya Ordinance of 11 December 2015<sup>[^58]</sup>.
 
-<sup>3</sup> <sup></sup>The documentation of the results of previous experiments in accordance with paragraph 2 letter b may refer to data or results from another applicant, if this person has given written permission.
+<sup>3<sup></sup></sup> The documentation of the results of previous experiments in accordance with paragraph 2 letter b may refer to data or results from another applicant, if this person has given written permission.
 
 ###### Art. 31 New findings
 
@@ -623,7 +623,7 @@ The application must contain the following documents, in particular:
 Any person who releases directly in the environment genetically modified organisms that are authorised for being put into circulation must notify the FOEN by two weeks after the release at the latest of:
 
 - a. his or her name and address;
-- b. the unique identifier of the genetically modified organisms, in accordance with the Annex to the Commission Regulation (EC) No 65/2004 of 14 January 2004[^57] establishing a system for the development and assignment of unique identifiers for genetically modified organisms, or, if this is lacking, the identity of the organisms, giving the essential characteristics;
+- b. the unique identifier of the genetically modified organisms, in accordance with the Annex to the Commission Regulation (EC) No 65/2004 of 14 January 2004[^59] establishing a system for the development and assignment of unique identifiers for genetically modified organisms, or, if this is lacking, the identity of the organisms, giving the essential characteristics;
 - c. the sites on which the organisms are being released;
 - d. the timeframe, in particular the beginning and end of the release of the organisms;
 - e. the type of use and release of the organisms.
@@ -665,7 +665,7 @@ It shall give notice of receipt of the application in the Federal Gazette, when 
 - a. at the FOEN;
 - b. in the local commune where the experimental release will take place.
 
-<sup>3</sup> Any person who claims party rights in accordance with the the Federal Act of 20 December 1968[^58] on Administrative Procedure must object in writing during the display period, giving details of their party status.
+<sup>3</sup> Any person who claims party rights in accordance with the the Federal Act of 20 December 1968[^60] on Administrative Procedure must object in writing during the display period, giving details of their party status.
 
 <sup>4</sup> During the display period all further persons may submit a written statement on the files.
 
@@ -700,7 +700,7 @@ The FOEN shall authorise the experimental release, taking into consideration the
 - c.
   in the case of genetically modified organisms, additionally:
   - 1. production that does not use genetically modified organisms and consumers’ freedom of choice are not harmed (Art. 9),
-  - 2. the assessment of the application, in particular based on the evaluation of interests in accordance with Article 8 GTA, leads to the conclusion that the genetic modification has not failed to respect the dignity of living beings in the animals or plants used,
+  - 2. the assessment of the application, in particular based on the evaluation of interests in accordance with Article 8 GTA , leads to the conclusion that the genetic modification has not failed to respect the dignity of living beings in the animals or plants used,
   - 3. it has been shown that in terms of direct handling in the environment, the experimental release contributes to researching the biosafety of genetically modified organisms;
 - d. based on the assessment of the application, in particular based on the risk assessment, the experimental release is permissible under the laws enforced by the FOPH, FSVO and FOAG, and if these offices approve carrying out the experimental release.
 
@@ -796,9 +796,9 @@ The licensing authority shall authorise putting the organisms into circulation, 
 - c.
   in the case of genetically modified organisms, additionally:
   - 1. production that does not use genetically modified organisms (Art. 9) and consumers’ freedom of choice are not impaired,
-  - 2. the assessment of the application, in particular based on the evaluation of interests in accordance with Article 8 GTA, leads to the conclusion that the genetic modification has not failed to respect the dignity of living beings in the animals or plants used;
+  - 2. the assessment of the application, in particular based on the evaluation of interests in accordance with Article 8 GTA , leads to the conclusion that the genetic modification has not failed to respect the dignity of living beings in the animals or plants used;
 - d. putting the organisms into circulation is permissible under the laws enforced by the FOPH and FOEN, and if applicable the FSVO and FOAG, and these offices therefore approve putting the organisms into circulation;
-- e.[^59] in respect of organisms that are used genetic resources or whose development is based on used genetic resources or on traditional knowledge based thereon, the duty to register in terms of Article 4 or 8 paragraph 3 of the Nagoya Ordinance of 11 December 2015<sup>[^60]</sup> has been complied with.
+- e.[^61] in respect of organisms that are used genetic resources or whose development is based on used genetic resources or on traditional knowledge based thereon, the duty to register in terms of Article 4 or 8 paragraph 3 of the Nagoya Ordinance of 11 December 2015<sup>[^62]</sup> has been complied with.
 
 <sup>2</sup>
 
@@ -845,16 +845,16 @@ The FOEN may:
 
 Subsequent monitoring (supervising the market) shall be carried out:
 
-- a. for therapeutic products in accordance with the Therapeutic Products Act of 15 December 2000[^61];
-- b. for foodstuffs and utensils in accordance with the Foodstuffs Act of 9 October 1992[^62];
-- c. for plant propagation materials exclusively for use in forests in accordance with the Forests Ordinance of 30 November 1992[^63];
-- d. for plant propagation materials for all other uses in accordance with the Seeds Ordinance of 7 December 1998[^64];
-- e. for plant protection products in accordance with the Plant Protection Products Ordinance of 18 May 2005[^65];
-- f. for fertilisers in accordance with the Fertilisers Ordinance of 10 January 2001[^66];
-- g. for animal feedstuffs in accordance with the Feedstuffs Ordinance of 26 May 1999[^67];
+- a. for therapeutic products in accordance with the Therapeutic Products Act of 15 December 2000[^63];
+- b. for foodstuffs and utensils in accordance with the Foodstuffs Act of 9 October 1992[^64];
+- c. for plant propagation materials exclusively for use in forests in accordance with the Forests Ordinance of 30 November 1992[^65];
+- d. for plant propagation materials for all other uses in accordance with the Seeds Ordinance of 7 December 1998[^66];
+- e.[^67] for plant protection products in accordance with the PlantPPO[^68];
+- f. for fertilisers in accordance with the Fertilisers Ordinance of 10 January 2001[^69];
+- g. for animal feedstuffs in accordance with the Feedstuffs Ordinance of 26 May 1999[^70];
 - h. for immunological products for veterinary use in accordance with the Therapeutic Products Act of 15 December 2000;
-- i.[^68] …
-- j. for biocidal products in accordance with the Biocidal Products Ordinance of 18 May 2005[^69].
+- i.[^71] ...
+- j. for biocidal products in accordance with the Biocidal Products Ordinance of 18 May 2005[^72].
 
 <sup>2</sup> The responsible authority shall inform the FOEN and FOPH about orders it has issued, if the requirements of this Ordinance are affected.
 
@@ -873,7 +873,7 @@ The cantonal authorities shall monitor by spot checks or at the request of the F
 - a. the regulations regarding the informing of recipients (Art. 5) are being observed;
 - b. the putting of genetically modified or pathogenic organisms into circulation has been authorised;
 - c. the handling of particular organisms is not prohibited;
-- c<sup>bis</sup>.[^70] the putting of specific organisms into circulation is not prohibited;
+- c<sup>bis</sup>.[^73] the putting of specific organisms into circulation is not prohibited;
 - d. the conditions and stipulations linked to the authorisation for putting the organisms into circulation are being observed;
 - e. genetically modified organisms are correctly labelled (Art. 10);
 - f. the measures prescribed by the FOEN in accordance with paragraph 4 are being implemented.
@@ -886,7 +886,7 @@ The cantonal authorities shall monitor by spot checks or at the request of the F
 
 <sup>6</sup> If the monitoring shows that requirements in this Ordinance are being contravened, the persons responsible shall pay the costs of the monitoring. The monitoring authorities shall issue an invoice directly to these persons.
 
-###### Art. 48a[^71] Enforcement by the Federal Office for Customs and Border Security in relation to prohibited invasive alien organisms
+###### Art. 48a[^74] Enforcement by the Federal Office for Customs and Border Security in relation to prohibited invasive alien organisms
 
 <sup>1</sup> The Federal Office for Customs and Border Security (FOCBS) shall monitor whether the import of organisms complies with the obligations in Article 15 paragraphs 2 and 2<sup>bis</sup>; to this end it shall in consultation with the FOEN conduct physical checks for limited periods of time.
 
@@ -923,7 +923,7 @@ For this purpose it shall ensure, as required:
 
 <sup>3</sup> For the monitoring, it shall use, as far as possible, data from existing monitoring systems in the environmental and agricultural sector, and shall also examine particular observations of third parties.
 
-<sup>4</sup> The federal and cantonal authorities responsible for enforcing this Ordinance shall provide the FOEN with the necessary information on request; in particular the FOAG shall supply the data on the basis of the Ordinance of 23 October 2013[^72] on Information Systems in the Agriculture Sector, the Direct Subsidies Ordinance of 23 October 2013[^73], the Organic Farming Ordinance of 22 September 1997[^74] and the Ordinance of 7 December 1998[^75] on the Evaluation of Sustainability in Agriculture.[^76]
+<sup>4</sup> The federal and cantonal authorities responsible for enforcing this Ordinance shall provide the FOEN with the necessary information on request; in particular the FOAG shall supply the data on the basis of the Ordinance of 23 October 2013[^75] on Information Systems in the Agriculture Sector, the Direct Subsidies Ordinance of 23 October 2013[^76], the Organic Farming Ordinance of 22 September 1997[^77] and the Ordinance of 7 December 1998[^78] on the Evaluation of Sustainability in Agriculture.[^79]
 
 <sup>5</sup>
 
@@ -1003,9 +1003,9 @@ Any person submitting documents to the authorities must:
 
 ###### Art. 57
 
-<sup>1</sup> Fees shall be charged for orders and services provided by the FOEN in accordance with the Ordinance of 3 June 2005[^77] on the Fees charged by the FOEN.
+<sup>1</sup> Fees shall be charged for orders and services provided by the FOEN in accordance with the Ordinance of 3 June 2005[^80] on the Fees charged by the FOEN.
 
-<sup>2</sup> A fee shall be charged for statements from federal agencies that submit a statement as part of the issuing of orders and the provision of services by the FOEN in accordance with Article 8 of the General Ordinance on Charges of 8 September 2004[^78].
+<sup>2</sup> A fee shall be charged for statements from federal agencies that submit a statement as part of the issuing of orders and the provision of services by the FOEN in accordance with Article 8 of the General Ordinance on Charges of 8 September 2004[^81].
 
 ## Section 7 Further Duties of the FOEN and of DETEC
 
@@ -1015,7 +1015,7 @@ Any person submitting documents to the authorities must:
 
 <sup>2</sup> The FOEN together with the FOPH shall ensure basic and continuing professional education events are held regularly for persons who carry out duties under this Ordinance.
 
-###### Art. 59[^79] Modification of the lists in Annexes2.1 and 2.2
+###### Art. 59[^82] Modification of the lists in Annexes2.1 and 2.2
 
 The DETEC shall modify the lists in Annex 2.1 and 2.2 after consulting the federal agencies concerned, the cantons and other stakeholders concerned if it comes into possession of new findings about the invasiveness of alien organisms.
 
@@ -1023,7 +1023,7 @@ The DETEC shall modify the lists in Annex 2.1 and 2.2 after consulting the feder
 
 ###### Art. 60 Repeal of current legislation
 
-The Release Ordinance of 25 August 1999[^80] is repealed.
+The Release Ordinance of 25 August 1999[^83] is repealed.
 
 ###### Art. 61 Amendment of current legislation
 
@@ -1609,17 +1609,17 @@ in the case of genetically modified organisms, the long-term preservation of pro
 
 <sup>2</sup> To protect human beings, animals and the environment, as well as biological diversity and the sustainable use thereof, the following damage scenarios, at least, must be examined:
 
-- a. *Endangerment to human health caused by the organisms or their gene products*: the type (allergenicity, pathogenicity, toxicity etc.) and the severity of possible effects must be indicated;
-- b. *Establishment and spread of the organisms*: the paths of escape from the site of use, the conditions for establishment in the environment, the development of population density, the extent of displacement of other organisms (single individuals, whole populations, whole species) and the species affected (cultivated or wild organisms, endangered or useful species) must be indicated;
+- *Endangerment to human health caused by the organisms or their gene products*: the type (allergenicity, pathogenicity, toxicity etc.) and the severity of possible effects must be indicated;
+- *Establishment and spread of the organisms*: the paths of escape from the site of use, the conditions for establishment in the environment, the development of population density, the extent of displacement of other organisms (single individuals, whole populations, whole species) and the species affected (cultivated or wild organisms, endangered or useful species) must be indicated;
 - c. *Gene transfer:* the paths for a transmission of genetic material, the mechanisms of crossing out or recombination and the possible crossing partners, the fertility of the offspring and their selective advantages must be indicated;
 - d. *Impairment of other organisms (non-target organisms):* the type of direct effects (e.g. through toxic gene products) or indirect effects (e.g. through an alteration of soil cultivation) and the duration (acute, chronic) and severity of the effects must be indicated;
 - e. *Endangerment of material cycles*: the type of alteration of pollutants and nutrients in the soil or in water and the degree of the alteration must be indicated and must be evaluated in terms of the disturbance of important ecosystem functions (nitrogen fixation, soil respiration etc.);
 - f. *Development of resistance*: the type of resistance developed, the consequences for control strategies and the ecological impacts of alternative control strategies must be indicated.
 - [tab] <sup>3</sup> In the case of genetically modified organisms, to protect production that does not use genetically modified organisms the following damage scenarios, at least, must be examined:
-- a. *Contamination of production areas through vertical gene transfer:*gene transfer through sexual recombination (e.g. crossing-out mechanisms, pollen flight distances, possible crossing partners within the species cultivated or used, fertility of offspring and their selective advantages) must be indicated;
-- b. *Contamination of products without genetically modified organisms through the use of equipment:* the use of equipment to release and process the organisms (e.g. sowing or harvesting machines), customary usage (e.g. one’s own machines and those borrowed from cooperatives), as well as cleaning procedures must be indicated;
-- c. *Contamination of products without genetically modified organisms through unintentional losses:*possible escape paths (e.g. second growth, drift of plant protection products, losses in transport), as well as the establishment and spread of the organisms (e.g. conditions for establishment in the environment, development of population density) must be indicated;
-- d. *Contamination of products without genetically modified organisms in processing:* the usual processing paths, steps and locations at which mixtures and ambiguities could occur must be indicated.
+- *Contamination of production areas through vertical gene transfer:*gene transfer through sexual recombination (e.g. crossing-out mechanisms, pollen flight distances, possible crossing partners within the species cultivated or used, fertility of offspring and their selective advantages) must be indicated;
+- *Contamination of products without genetically modified organisms through the use of equipment:* the use of equipment to release and process the organisms (e.g. sowing or harvesting machines), customary usage (e.g. one’s own machines and those borrowed from cooperatives), as well as cleaning procedures must be indicated;
+- *Contamination of products without genetically modified organisms through unintentional losses:*possible escape paths (e.g. second growth, drift of plant protection products, losses in transport), as well as the establishment and spread of the organisms (e.g. conditions for establishment in the environment, development of population density) must be indicated;
+- *Contamination of products without genetically modified organisms in processing:* the usual processing paths, steps and locations at which mixtures and ambiguities could occur must be indicated.
 - [tab] <sup>4</sup> The probability that damage could occur during handling in the environment must be determined for all damage scenarios.
 
 <sup>5</sup> The information must be quantified as far as possible.
@@ -1652,7 +1652,7 @@ Annex 5
 
 # Amendments to existing ordinances
 
-…[^81]
+…[^84]
 
 [^1]: SR 814.01
 [^2]: SR 814.91
@@ -1661,77 +1661,80 @@ Annex 5
 [^5]: SR 814.912
 [^6]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
 [^7]: SR 832.321
-[^8]: [AS 2005 3035; 4097; 5211; 2006 4851; 2007 821 No III; 1469 Annex 4 No 54; 1843 4541; 6291; 2008 2155; 4377 Annex 5 No 11; 5271; 2009 401 Annex No 3; 2845; 2010 2101; 3845. AS 2010 2331 Art. 84]. See now: Ordinance of 12 May 2010 (SR 916.161).
-[^9]: SR 813.12
-[^10]: Amended by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, in force since 1 Jan. 2020 (AS 2018 4209).
-[^11]: SR 916.20
-[^12]: Inserted by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, in force since 1 Jan. 2020 (AS 2018 4209).
-[^13]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
-[^14]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
+[^8]: Amended by Annex 10 No II 6 of the Plant Protection Products Ordinance of 20 Aug. 2025, in force since 1 Dec. 2025 (AS 2025 565).
+[^9]: SR 916.161
+[^10]: SR 813.12
+[^11]: Amended by Annex 10 No II 6 of the Plant Protection Products Ordinance of 20 Aug. 2025, in force since 1 Dec. 2025 (AS 2025 565).
+[^12]: Amended by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, in force since 1 Jan. 2020 (AS 2018 4209).
+[^13]: SR 916.20
+[^14]: Inserted by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, in force since 1 Jan. 2020 (AS 2018 4209).
 [^15]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
-[^16]: Repealed by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, with effect from 1 June 2012 (AS 2012 2777).
+[^16]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
 [^17]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
-[^18]: SR 814.912
-[^19]: Amended by Annex No 3 of the Ordinance of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
-[^20]: SR 922.0
-[^21]: OJ. L 10 of 16.1.2004, p. 5; the text of the Regulation can be obtained from FOEN, 3003 Bern.
-[^22]: Inserted by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
-[^23]: Inserted by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
-[^24]: SR 814.912
-[^25]: Amended by Annex No 2 of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
-[^26]: Inserted by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
-[^27]: Inserted by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
-[^28]: Amended by No I of the O of 1 March 2024, in force since 1 Sept. 2024 (AS 2024 116).
-[^29]: Inserted by No I of the O of 1 March 2024, in force since 1 Sept. 2024 (AS 2024 116).
+[^18]: Repealed by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, with effect from 1 June 2012 (AS 2012 2777).
+[^19]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
+[^20]: SR 814.912
+[^21]: Amended by Annex No 3 of the Ordinance of 4 Nov. 2015, in force since 1 Jan. 2016 (AS 2015 4791).
+[^22]: SR 922.0
+[^23]: OJ. L 10 of 16.1.2004, p. 5; the text of the Regulation can be obtained from FOEN, 3003 Bern.
+[^24]: Inserted by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
+[^25]: Inserted by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
+[^26]: SR 814.912
+[^27]: Amended by Annex No 2 of the O of 27 Sept. 2019, in force since 1 Jan. 2020 (AS 2019 3131).
+[^28]: Inserted by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
+[^29]: Inserted by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
 [^30]: Amended by No I of the O of 1 March 2024, in force since 1 Sept. 2024 (AS 2024 116).
-[^31]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
-[^32]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
-[^33]: OJ. L 106 of 17.4.2001, p. 1; the text of the Directive can be obtained from the FOEN, 3003 Bern.
+[^31]: Inserted by No I of the O of 1 March 2024, in force since 1 Sept. 2024 (AS 2024 116).
+[^32]: Amended by No I of the O of 1 March 2024, in force since 1 Sept. 2024 (AS 2024 116).
+[^33]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
 [^34]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
-[^35]: SR 812.212.21.The reference has been modified as of 1 Jan. 2019 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512). The change has been made throughout the text.
-[^36]: The name of this administrative unit was changed in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2014. The change has been made throughout the text.
-[^37]: [AS 2005 5451; 2006 4909; 2007 1469 Annex 4 No 47; 2008 789 4377 Annex 5 No 8 5167 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37 5803 Annex 2 No II 3; 2012 4713 6809; 2013 3041 No I 7 3669; 2014 1691 Annex 3 No II 4 2073 Annex 11 No 3; 2015 5201 Annex No II 2; 2016 277 Annex No 5. AS 2017 283 Art. 94para. 1]. See now the O of 16 Dec. 2016 (SR 817.02).
-[^38]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
-[^39]: SR 916.151
-[^40]: Amended by Annex No 2 of the O of 17 Nov. 2021, in force since 1 Jan. 2022 (AS 2021 760).
-[^41]: SR 916.161
-[^42]: [AS 2001 522; 2003 940 Annex No 3, 4793 No I 7, 4923; 2005 2695 No II 18; 2007 6295; 2008 4377 Annex 5 No 12; 2010 2631 Annex No 3; 2011 2403, 2699 Annex 8 No II 3; 2013 3971; 2015 1903Annex 6 No 7; 2016 277 Annex No 8; 2018 4205; 2020 5125 Annex No 4; 2021 686; 2022 265 Annex No 2. AS 2023 711]. See now: O of 1. Nov. 2023 (SR 916.171).
-[^43]: [AS 1999 1780 2748 Annex 5 No 6, 2001 3294 No II 14, 2002 4065, 2003 4927, 2005 973 2695 No II 19 5555, 2007 4477 No IV 70, 2008 3655 4377 Annex 5 No 14, 2009 2599, 2011 2405. AS 2011 5409 Art. 77]. See now: O of 26 Oct. 2011 (SR 916.307).
-[^44]: Repealed by Annex No 3 of the O of 23 Nov. 2022, with effect from 1 Jan. 2023 (AS 2022 723).
-[^45]: Repealed by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, with effect since 1 Jan. 2020 (AS 2018 4209).
-[^46]: SR 813.12
-[^47]: SR 916.151
-[^48]: [AS 1999 1780; 2748 Annex 5 No 6; 2001 3294 No II 14; 2002 4065; 2003 4927; 2005 973; 2695 No II 19; 5555; 2007 4477 No IV 70; 2008 3655; 4377 Annex 5 No 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. See now: O of 26 Oct. 2011 (SR 916.307).
-[^49]: [AS 2005 5451; 2006 4909; 2007 1469 Annex 4 No 47; 2008 789 4377 Annex 5 No 8 5167 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37 5803 Annex 2 No II 3; 2012 4713 6809; 2013 3041 No I 7 3669; 2014 1691 Annex 3 No II 4 2073 Annex 11 No 3; 2015 5201 Annex No II 2; 2016 277 Annex No 5. AS 2017 283 Art. 94para. 1]. See now the O of 16 Dec. 2016 (SR 817.02).
-[^50]: OJ. L 106 of 17.4.2001, p. 1; the text of the Directive can be obtained from the FOEN, 3003 Bern.
-[^51]: Inserted by Annex No 4 of the Nagoya Ordinance of 11 Dec. 2015, in force since 1 Feb. 2016 (AS 2016 277).
-[^52]: SR 451.61
+[^35]: OJ. L 106 of 17.4.2001, p. 1; the text of the Directive can be obtained from the FOEN, 3003 Bern.
+[^36]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
+[^37]: SR 812.212.21.The reference has been modified as of 1 Jan. 2019 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512). The change has been made throughout the text.
+[^38]: The name of this administrative unit was changed in application of Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2014. The change has been made throughout the text.
+[^39]: [AS 2005 5451; 2006 4909; 2007 1469 Annex 4 No 47; 2008 789 4377 Annex 5 No 8 5167 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37 5803 Annex 2 No II 3; 2012 4713 6809; 2013 3041 No I 7 3669; 2014 1691 Annex 3 No II 4 2073 Annex 11 No 3; 2015 5201 Annex No II 2; 2016 277 Annex No 5. AS 2017 283 Art. 94para. 1]. See now the O of 16 Dec. 2016 (SR 817.02).
+[^40]: Amended by Annex 5 No 10 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777).
+[^41]: SR 916.151
+[^42]: Amended by Annex 10 No II 6 of the Plant Protection Products Ordinance of 20 Aug. 2025, in force since 1 Dec. 2025 (AS 2025 565).
+[^43]: SR 916.161
+[^44]: [AS 2001 522; 2003 940 Annex No 3, 4793 No I 7, 4923; 2005 2695 No II 18; 2007 6295; 2008 4377 Annex 5 No 12; 2010 2631 Annex No 3; 2011 2403, 2699 Annex 8 No II 3; 2013 3971; 2015 1903Annex 6 No 7; 2016 277 Annex No 8; 2018 4205; 2020 5125 Annex No 4; 2021 686; 2022 265 Annex No 2. AS 2023 711]. See now: O of 1. Nov. 2023 (SR 916.171).
+[^45]: [AS 1999 1780 2748 Annex 5 No 6, 2001 3294 No II 14, 2002 4065, 2003 4927, 2005 973 2695 No II 19 5555, 2007 4477 No IV 70, 2008 3655 4377 Annex 5 No 14, 2009 2599, 2011 2405. AS 2011 5409 Art. 77]. See now: O of 26 Oct. 2011 (SR 916.307).
+[^46]: Repealed by Annex No 3 of the O of 23 Nov. 2022, with effect from 1 Jan. 2023 (AS 2022 723).
+[^47]: Repealed by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, with effect since 1 Jan. 2020 (AS 2018 4209).
+[^48]: SR 813.12
+[^49]: SR 916.151
+[^50]: [AS 1999 1780; 2748 Annex 5 No 6; 2001 3294 No II 14; 2002 4065; 2003 4927; 2005 973; 2695 No II 19; 5555; 2007 4477 No IV 70; 2008 3655; 4377 Annex 5 No 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. See now: O of 26 Oct. 2011 (SR 916.307).
+[^51]: [AS 2005 5451; 2006 4909; 2007 1469 Annex 4 No 47; 2008 789 4377 Annex 5 No 8 5167 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37 5803 Annex 2 No II 3; 2012 4713 6809; 2013 3041 No I 7 3669; 2014 1691 Annex 3 No II 4 2073 Annex 11 No 3; 2015 5201 Annex No II 2; 2016 277 Annex No 5. AS 2017 283 Art. 94para. 1]. See now the O of 16 Dec. 2016 (SR 817.02).
+[^52]: OJ. L 106 of 17.4.2001, p. 1; the text of the Directive can be obtained from the FOEN, 3003 Bern.
 [^53]: Inserted by Annex No 4 of the Nagoya Ordinance of 11 Dec. 2015, in force since 1 Feb. 2016 (AS 2016 277).
 [^54]: SR 451.61
 [^55]: Inserted by Annex No 4 of the Nagoya Ordinance of 11 Dec. 2015, in force since 1 Feb. 2016 (AS 2016 277).
 [^56]: SR 451.61
-[^57]: OJ. L 10 of 16.1.2004, p. 5; the text of the Regulation can be obtained from the FOEN, 3003 Bern.
-[^58]: SR 172.021
-[^59]: Inserted by Annex No 4 of the Nagoya Ordinance of 11 Dec. 2015, in force since 1 Feb. 2016 (AS 2016 277).
-[^60]: SR 451.61
-[^61]: SR 812.21
-[^62]: [AS 1995 1469; 1996 1725 Annex No 3; 1998 3033 Annex No 5; 2001 2790 Annex No 5; 2002 775; 2003 4803 Annex No 6; 2005 971; 2006 2197 Annex No 94 2363 No II; 2008 785; 2011 5227 No I 2.8; 2013 3095 Annex 1 No 3. AS 2017 249 Annex No I]. See now: the FA of 20 June 2014 (SR 817.0).
-[^63]: SR 921.01
-[^64]: SR 916.151
-[^65]: [AS 2005 3035; 4097; 5211; 2006 4851; 2007 821 No III; 1469 Annex 4 No 54; 1843 4541; 6291; 2008 2155; 4377 Annex 5 No 11; 5271; 2009 401 Annex No 3; 2845; 2010 2101; 3845. AS 2010 2331 Art. 84]. See now: O of 12 May 2010 (SR 916.161).
-[^66]: SR 916.171
-[^67]: [AS 1999 1780; 2748 Annex 5 No 6; 2001 3294 No II 14; 2002 4065; 2003 4927; 2005 973; 2695 No II 19; 5555; 2007 4477 No IV 70; 2008 3655; 4377 Annex 5 No 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. See now: O of 26 Oct. 2011 (SR 916.307).
-[^68]: Repealed by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, with effect from 1 Jan. 2020 (AS 2018 4209).
-[^69]: SR 813.12
-[^70]: Inserted by No I of the O of 1 March 2024, in force since 1 Sept. 2024 (AS 2024 116).
-[^71]: Inserted by No I of the O of 1 March 2024, in force since 1 Sept. 2024 (AS 2024 116).
-[^72]: SR 919.117.71
-[^73]: SR 910.13
-[^74]: SR 910.18
-[^75]: SR 919.118
-[^76]: Amended by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, in force since 1 Jan. 2020 (AS 2018 4209).
-[^77]: SR 814.014
-[^78]: SR 172.041.1
-[^79]: Amended by No I of the O of 1 March 2024, in force since 1 Sept. 2024 (AS 2024 116).
-[^80]: [AS 1999 2748; 2001 522 Annex No 4 1191 Art. 51 No 2 3294 No II 9; 2003 4793 No I 2; 2004 4801 Art. 14; 2005 973 No II 2603 Art. 8 No 1 2695 No II 14 3035 Art. 69 No 2; 2006 4705 No II 81]
-[^81]: The amendments may be consulted under AS 2008 4377.
+[^57]: Inserted by Annex No 4 of the Nagoya Ordinance of 11 Dec. 2015, in force since 1 Feb. 2016 (AS 2016 277).
+[^58]: SR 451.61
+[^59]: OJ. L 10 of 16.1.2004, p. 5; the text of the Regulation can be obtained from the FOEN, 3003 Bern.
+[^60]: SR 172.021
+[^61]: Inserted by Annex No 4 of the Nagoya Ordinance of 11 Dec. 2015, in force since 1 Feb. 2016 (AS 2016 277).
+[^62]: SR 451.61
+[^63]: SR 812.21
+[^64]: [AS 1995 1469; 1996 1725 Annex No 3; 1998 3033 Annex No 5; 2001 2790 Annex No 5; 2002 775; 2003 4803 Annex No 6; 2005 971; 2006 2197 Annex No 94 2363 No II; 2008 785; 2011 5227 No I 2.8; 2013 3095 Annex 1 No 3. AS 2017 249 Annex No I]. See now: the FA of 20 June 2014 (SR 817.0).
+[^65]: SR 921.01
+[^66]: SR 916.151
+[^67]: Amended by Annex 10 No II 6 of the Plant Protection Products Ordinance of 20 Aug. 2025, in force since 1 Dec. 2025 (AS 2025 565).
+[^68]: SR 916.171
+[^69]: [AS 2001 522; 2003 940 Annex No 3, 4793 No I 7, 4923; 2005 2695 No II 18; 2007 6295; 2008 4377 Annex 5 No 12; 2010 2631 Annex No 3; 2011 2403, 2699 Annex 8 No II 3; 2013 3971; 2015 1903Annex 6 No 7; 2016 277 Annex No 8; 2018 4205; 2020 5125 Annex No 4; 2021 686; 2022 265 Annex No 2. AS 2023 711]. See now: O of 1 Nov. 2023 (SR 916.171).
+[^70]: [AS 1999 1780; 2748 Annex 5 No 6; 2001 3294 No II 14; 2002 4065; 2003 4927; 2005 973; 2695 No II 19; 5555; 2007 4477 No IV 70; 2008 3655; 4377 Annex 5 No 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. See now: O of 26 Oct. 2011 (SR 916.307).
+[^71]: Repealed by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, with effect from 1 Jan. 2020 (AS 2018 4209).
+[^72]: SR 813.12
+[^73]: Inserted by No I of the O of 1 March 2024, in force since 1 Sept. 2024 (AS 2024 116).
+[^74]: Inserted by No I of the O of 1 March 2024, in force since 1 Sept. 2024 (AS 2024 116).
+[^75]: SR 919.117.71
+[^76]: SR 910.13
+[^77]: SR 910.18
+[^78]: SR 919.118
+[^79]: Amended by Annex 8 No 3 of the Plant Health Ordinance of 31 Oct. 2018, in force since 1 Jan. 2020 (AS 2018 4209).
+[^80]: SR 814.014
+[^81]: SR 172.041.1
+[^82]: Amended by No I of the O of 1 March 2024, in force since 1 Sept. 2024 (AS 2024 116).
+[^83]: [AS 1999 2748; 2001 522 Annex No 4 1191 Art. 51 No 2 3294 No II 9; 2003 4793 No I 2; 2004 4801 Art. 14; 2005 973 No II 2603 Art. 8 No 1 2695 No II 14 3035 Art. 69 No 2; 2006 4705 No II 81]
+[^84]: The amendments may be consulted under AS 2008 4377.
