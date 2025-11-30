@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV)"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20250101-de-xml-3.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20251201/de/xml/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20251201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren des Bundesamtes <br>für Lebensmittelsicherhei
 
 (Gebührenverordnung BLV)<sup>[^1]</sup>
 
-vom 30. Oktober 1985 (Stand am 1. Januar 2025)
+vom 30. Oktober 1985 (Stand am 1. Dezember 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -242,24 +242,45 @@ Für die Anerkennung eines diagnostischen Labors sowie für den Widerruf der Ane
 
 Das BLV erhebt für die Benutzung des Informationssystems E-Cert von den Exporteuren eine Gebühr von 30 Franken pro Gesundheitsbescheinigung.
 
-## 10. Abschnitt:[^79] Zulassung von Pflanzenschutzmitteln
+## 10. Abschnitt:[^79] Zulassung von Pflanzenschutzmitteln und Genehmigung von Nützlingen
 
-###### Art. 24c
+###### Art. 24c Gebühren für die Zulassung von Pflanzenschutzmitteln, für Verkaufserlaubnisse und für Zertifikate
 
-Das BLV erhebt für die Prüfungen und die Kontrollen nach der Pflanzenschutzmittelverordnung vom 12. Mai 2010<sup>[^80]</sup> (PSMV) folgende Gebühren:
+Das BLV erhebt für die Behandlung von Gesuchen und Anträgen für Pflanzenschutzmittel nach der Pflanzenschutzmittelverordnung vom 20. August 2025[^80] (PSMV) folgende Gebühren:
 
-|  | Fr. |
-|---|---|
-| a. Behandlung eines Gesuchs um Bewilligung eines Pflanzen-schutzmittels, für das Unterlagen nach den Anhängen 5 und 6 PSMV eingereicht werden müssen (Art. 21 Abs. 1–5 PSMV) | <br>2500.– |
-| b. Behandlung eines Gesuchs um Bewilligung eines Pflanzen-schutzmittels, für das sämtliche Unterlagen nach Anhang 6 PSMV eingereicht werden müssen (Art. 21 Abs. 1–4 PSMV) | <br>1400.– |
-| c. Behandlung eines Gesuchs um Bewilligung eines Pflanzen-schutzmittels, für das nur ein Teil der Unterlagen nach Anhang 6 PSMV eingereicht werden muss (Art. 21 Abs. 7 PSMV) | 400.– bis 1000.– |
-| d. Erteilung einer Bewilligung unter Verwendung von Daten einer früheren Gesuchstellerin für ein identisches Pflanzen-schutzmittel mit Zustimmung der früheren Gesuchstellerin (Art. 22 PSMV) | 400.– |
-| e. Versuche und Analysen im Rahmen der Prüfung eines Gesuchs (Art. 24 Abs. 3 PSMV): |  |
-| 1. chemische und physikalisch-chemische Analysen | 30.– bis 500.– |
-| 2. biologische Versuche | 1900.– bis 11 000.– |
-| f. Ausstellung von Zertifikaten (Art. 20 PSMV) | 60.– |
-| g. Erteilung einer Verkaufserlaubnis (Art. 43 PSMV) | 200.– |
-| h. Bearbeitung eines Zulassungsgesuches für im Ausland zugelassene Pflanzenschutzmittel, die in der Schweiz bewilligten Pflanzenschutzmitteln entsprechen (Art. 36 Abs. 3 PSMV) | 50.– |
+|  | Fr. |  |
+|---|---|---|
+|  |  | Die im Pflanzenschutzmittel enthaltenen Wirkstoffe sind Wirkstoffe mit geringem Risiko sind |
+| a. Behandlung eines Gesuchs um Zulassung eines Pflanzenschutzmittels | 20 000 | 10 000 |
+| b. Behandlung eines Gesuchs um vereinfachte Zulassung eines Pflanzenschutzmittels (Art. 16 PSMV) | 12 000 | 6000 |
+| c. Behandlung eines Gesuchs um Änderung der Zulassung aufgrund einer geänderten Zusammensetzung des zugelassenen Pflanzenschutzmittels: «significant change» | 5000 | 2500 |
+| d. Behandlung eines Gesuchs um Änderung der vereinfachten Zulassung (Art. 16 PSMV) aufgrund einer geänderten Zusammensetzung des zugelassenen Pflanzenschutzmittels: «significant change» | 3000 | 1500 |
+| e. Behandlung eines Gesuchs um Änderung der Zulassung aufgrund einer geänderten Zusammensetzung des zugelassenen Pflanzenschutzmittels: «non-significant change» | 1000 | 500 |
+| f. Behandlung eines Gesuchs um Änderung der vereinfachten Zulassung (Art. 16 PSMV) aufgrund einer geänderten Zusammensetzung des zugelassenen Pflanzenschutzmittels: «non‑significant change» | 600 | 300 |
+| g. Behandlung eines Gesuchs um Änderung der Zulassung aufgrund einer Änderung in bestimmten Beurteilungsbereichen, wie Änderung der Wirkstoffquelle oder der Einstufung und Kennzeichnung | 600 | 300 |
+| h. Behandlung eines Gesuchs um Erweiterung der Zulassung um Verwendungsbereiche mit Ausnahme der Erweiterung um geringfügigen Verwendungen nach Artikel 17 PSMVpro Indikation | 200 | 100 |
+| i. Behandlung eines Gesuchs um Erweiterung der vereinfachten Zulassung (Art. 16 PSMV) um Verwendungsbereiche mit Ausnahme der Erweiterung um geringfügigen Verwendungen nach Artikel 17 PSMVpro Indikation | 100 | 50 |
+| j. Behandlung eines Gesuchs um Erweiterung der Zulassung um eine geringfügige Verwendung (Art. 17 PSMV)pro Indikation | 100 | 50 |
+| k. Behandlung eines Gesuchs um Notfallzulassungpro Indikation | 100 | 50 |
+| l. Behandlung eines Gesuchs um Erteilung einer Verkaufserlaubnis | 200 | 200 |
+| m. Behandlung eines Gesuchs um Anpassung einer Verkaufserlaubnis | 100 | 100 |
+| n. Behandlung eines Gesuchs um administrative Anpassung einer Zulassung oder Verkaufserlaubnis, einschliesslich um Übertragung der Zulassung auf eine neue Zulassungsinhaberin | 100 | 100 |
+| o. Prüfung auf Vollständigkeit des Dossiers von Wirkstoffen, Safenern und Synergisten, die nach den Artikeln 5 und 6 PSMV als genehmigt gelten oder deren Genehmigung in der EU erneuert wurde | 800 | 400 |
+| p. Behandlung eines Gesuchs um Erneuerung der Zulassung eines Pflanzenschutzmittels | 12 000 | 6000 |
+| q. Behandlung eines Gesuchs um Erneuerung der vereinfachten Zulassung eines Pflanzenschutzmittels (Art. 16 PSMV) | 7000 | 3500 |
+| r. Behandlung eines Gesuchs um Zulassung eines in einem EU-Mitgliedstaat zugelassenen Pflanzenschutzmittels, das einem in der Schweiz zugelassenen Pflanzenschutzmittel entspricht (Art. 48 PSMV)pro Pflanzenschutzmittel | 200 | 100 |
+| s. Behandlung eines Gesuchs um Ausstellung eines Zertifikats nach Artikel 87 PSMV | 100 | 100 |
+
+###### Art. 24d Gebühren für Nützlinge
+
+Das BLV erhebt für die Behandlung von Gesuchen um Genehmigung von Nützlingen, um Erneuerung der Genehmigung oder um Notfallzulassung nach der PSMV[^81] folgende Gebühren:
+
+|  | Fr. |  |
+|---|---|---|
+|  | Nützlinge | Nützlinge mit geringem Risiko |
+| a. Behandlung eines Gesuchs um Genehmigung eines Nützlings | 2000 | 800 |
+| b. Behandlung eines Gesuchs um Erneuerung der Genehmigung eines Nützlings | 1000 | 400 |
+| c. Behandlung eines Gesuchs um Notfallzulassungpro Indikation | 80 | 50 |
 
 # 3. Kapitel: Schlussbestimmungen
 
@@ -267,12 +288,16 @@ Das BLV erhebt für die Prüfungen und die Kontrollen nach der Pflanzenschutzmit
 
 Es werden aufgehoben:
 
-- 1. die Gebührenverordnung des Bundesamtes für Veterinärwesen vom 13. Juni 1977[^81];
-- 2. der Gebührentarif vom 1. April 1972[^82] für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach Österreich ausgeführtem Sömmerungs- und Winterungsvieh.
+- 1. die Gebührenverordnung des Bundesamtes für Veterinärwesen vom 13. Juni 1977[^82];
+- 2. der Gebührentarif vom 1. April 1972[^83] für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach Österreich ausgeführtem Sömmerungs- und Winterungsvieh.
 
 ###### Art. 26 Übergangsbestimmung
 
-Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden sind, gilt die bisherige Gebührenverordnung[^83].
+Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden sind, gilt die bisherige Gebührenverordnung[^84].
+
+###### Art. 26a[^85] Übergangsbestimmung zur Änderung vom 20. August 2025
+
+Die Erhebung der Gebühren für die Prüfungen und die Kontrollen nach Artikel 24*c* in der Fassung gemäss bisherigem Recht[^86] richtet sich nach bisherigem Recht, wenn das Gesuch vor Inkrafttreten der Änderung vom 20. August 2025 eingereicht wurde.
 
 ###### Art. 27 Inkrafttreten
 
@@ -358,8 +383,11 @@ Anhang
 [^76]: Eingefügt durch Ziff. II 2 der V vom 31. Mai 2024, in Kraft seit 1. Jan. 2025 (AS 2024 267).
 [^77]: Ausdruck gemäss Ziff. III 2 der V vom 10. Dez. 2021, in Kraft seit 1. Febr. 2022 (AS 2021 926). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^78]: Eingefügt durch Ziff. II 2 der V vom 31. Mai 2024, in Kraft seit 1. Jan. 2025 (AS 2024 267).
-[^79]: Eingefügt durch Anhang Ziff. 4 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
+[^79]: Eingefügt durch Anhang Ziff. 4 der V vom 17. Nov. 2021 (AS 2021 760). Fassung gemäss Ziff. I der V vom 20. Aug. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 551).
 [^80]: SR 916.161
-[^81]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
-[^82]: [AS 1972 783]
-[^83]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
+[^81]: SR 916.161
+[^82]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
+[^83]: [AS 1972 783]
+[^84]: [AS 1977 1230;1979 2634 Art. 2 Ziff. 7; 1981 1248 Art. 24 Ziff. 2; 1986 1408 Art. 72 Ziff. 5]
+[^85]: Eingefügt durch Ziff. I der V vom 20. Aug. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 551).
+[^86]: AS 2021 760
