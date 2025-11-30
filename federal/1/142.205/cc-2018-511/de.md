@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/511"
 title: "Verordnung vom 15. August 2018 über die Integration von Ausländerinnen und Ausländern (VIntA)"
 short: "VIntA"
 lang: "de"
-version: "2023-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/511/20230301/de/xml/fedlex-data-admin-ch-eli-cc-2018-511-20230301-de-xml-3.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/511/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2018-511-20251201-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Integration von Ausländerinnen und Ausländern
 
 (VIntA)
 
-vom 15. August 2018 (Stand am 1. März 2023)
+vom 15. August 2018 (Stand am 1. Dezember 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -118,7 +118,7 @@ Die Kantone erstatten dem SEM jährlich Bericht über die Meldungen. Die Bericht
 
 ###### Art. 10
 
-<sup>1</sup> Flüchtlinge und vorläufig aufgenommene Personen, die Sozialhilfe beziehen, können zur Teilnahme an Integrations- oder Beschäftigungsprogrammen verpflichtet werden; die Verpflichtung von vorläufig aufgenommenen Personen kann in Form einer Integrationsvereinbarung erfolgen.
+<sup>1</sup> Flüchtlinge, Schutzbedürftige und vorläufig aufgenommene Personen, die Sozialhilfe beziehen, können zur Teilnahme an Massnahmen mit dem Ziel der beruflichen Ein- oder Wiedereingliederung verpflichtet werden; die Verpflichtung von vorläufig aufgenommenen Personen kann in Form einer Integrationsvereinbarung erfolgen.[^4]
 
 <sup>2</sup> Kommen sie dieser Verpflichtung ohne entschuldbaren Grund nicht nach, so können die Sozialhilfeleistungen nach kantonalem Recht oder nach Artikel 83 Absatz 1 Buchstabe d AsylG gekürzt werden.
 
@@ -158,9 +158,9 @@ Finanzielle Beiträge können insbesondere gewährt werden, um:
 
 ###### Art. 14 Kantonale Integrationsprogramme (Art. 58 Abs. 2 und 3 AIG)
 
-<sup>1</sup> Die vom Bund und von den Kantonen vereinbarten strategischen Ziele der Integrationsförderung werden in einer Programmvereinbarung nach Artikel 20*a* des Subventionsgesetzes vom 5. Oktober 1990[^4] (SuG) festgelegt; sie werden mit kantonalen Integrationsprogrammen umgesetzt.
+<sup>1</sup> Die vom Bund und von den Kantonen vereinbarten strategischen Ziele der Integrationsförderung werden in einer Programmvereinbarung nach Artikel 20*a* des Subventionsgesetzes vom 5. Oktober 1990[^5] (SuG) festgelegt; sie werden mit kantonalen Integrationsprogrammen umgesetzt.
 
-<sup>2</sup> Die Programmvereinbarung beinhaltet insbesondere die strategischen Ziele, die Leistungs- und Wirkungsziele, die Massnahmen zur Förderung der Erstintegration, die Beitragsleistung des Bundes sowie Indikatoren für die Messung der Zielerreichung. Die Dauer einer Programmvereinbarung beträgt vier Jahre; in begründeten Fällen kann eine kürzere Dauer vereinbart werden.[^5]
+<sup>2</sup> Die Programmvereinbarung beinhaltet insbesondere die strategischen Ziele, die Leistungs- und Wirkungsziele, die Massnahmen zur Förderung der Erstintegration, die Beitragsleistung des Bundes sowie Indikatoren für die Messung der Zielerreichung. Die Dauer einer Programmvereinbarung beträgt vier Jahre; in begründeten Fällen kann eine kürzere Dauer vereinbart werden. Laufende Programmvereinbarungen können verlängert werden.[^6]
 
 <sup>3</sup> Die Gemeinden sind an der Ausgestaltung der kantonalen Integrationsprogramme angemessen zu beteiligen.
 
@@ -168,9 +168,9 @@ Finanzielle Beiträge können insbesondere gewährt werden, um:
 
 <sup>5</sup> Das SEM arbeitet mit den Kantonen bei der Umsetzung der Integrationsprogramme eng zusammen.
 
-<sup>6</sup> Die Verwendung der Beitragsleistung des Bundes nach den Artikeln 15 und 16 ist in den kantonalen Integrationsprogrammen aufzuzeigen.[^6]
+<sup>6</sup> Die Verwendung der Beitragsleistung des Bundes nach den Artikeln 15 und 16 ist in den kantonalen Integrationsprogrammen aufzuzeigen.[^7]
 
-###### Art. 14a[^7] Förderung der Erstintegration (Art. 58 Abs. 2 und 3 AIG)
+###### Art. 14a[^8] Förderung der Erstintegration (Art. 58 Abs. 2 und 3 AIG)
 
 <sup>1</sup> Zur Förderung der Erstintegration von anerkannten Flüchtlingen und vorläufig aufgenommenen Personen werden Massnahmen in den Förderbereichen nach Artikel 12 umgesetzt und die spezifische Integrationsförderung mit der Integrationsförderung der Regelstrukturen koordiniert (Art. 17).
 
@@ -187,13 +187,13 @@ Im Hinblick auf die Förderung der Erstintegration von anerkannten Flüchtlingen
 - e. Sprache und Bildung in der frühen Kindheit;
 - f. Zusammenleben.
 
-###### Art. 15[^8] Integrationspauschale (Art. 58 Abs. 2 AIG)
+###### Art. 15[^9] Integrationspauschale (Art. 58 Abs. 2 AIG)
 
 <sup>1</sup> Der Bund zahlt den Kantonen pro vorläufig aufgenommene Person, pro anerkannten Flüchtling und pro schutzbedürftige Person mit Aufenthaltsbewilligung eine einmalige Integrationspauschale von 18 000 Franken.
 
 <sup>2</sup> Die Pauschale basiert auf dem Stand des Landesindexes der Konsumentenpreise vom 31. Oktober 2018. Das SEM passt diese Pauschale jeweils per Ende des Jahres für das folgende Kalenderjahr an diesen Index an.
 
-<sup>2bis</sup> Bei vorläufig aufgenommenen Personen, anerkannten Flüchtlingen und schutzbedürftigen Personen mit Aufenthaltsbewilligung, denen zuvor vorübergehender Schutz ohne Aufenthaltsbewilligung gewährt wurde, wird die Pauschale pro Person um die Beiträge gekürzt, die im Rahmen von Programmen des Bundes für Unterstützungsmassnahmen zugunsten dieser Person ausbezahlt wurden.[^9]
+<sup>2bis</sup> Bei vorläufig aufgenommenen Personen, anerkannten Flüchtlingen und schutzbedürftigen Personen mit Aufenthaltsbewilligung, denen zuvor vorübergehender Schutz ohne Aufenthaltsbewilligung gewährt wurde, wird die Pauschale pro Person um die Beiträge gekürzt, die im Rahmen von Programmen des Bundes für Unterstützungsmassnahmen zugunsten dieser Person ausbezahlt wurden.[^10]
 
 <sup>3</sup> Das SEM richtet die Pauschale auf der Grundlage der Programmvereinbarungen zugunsten der kantonalen Integrationsprogramme aus.
 
@@ -201,13 +201,13 @@ Im Hinblick auf die Förderung der Erstintegration von anerkannten Flüchtlingen
 
 <sup>5</sup> Die Kantone können die Pauschale auch für Massnahmen nach Artikel 14*a* Absatz 3 Buchstaben c und e zur Förderung der Integration von Asylsuchenden einsetzen, deren Gesuch im erweiterten Verfahren behandelt wird.
 
-<sup>6</sup> Sie können die Pauschale auch für Integrationsmassnahmen zugunsten von vorläufig aufgenommenen Personen, anerkannten Flüchtlingen und schutzbedürftigen Personen mit Aufenthaltsbewilligung einsetzen, die im Rahmen der Regelstrukturen der kantonalen Sozialhilfe umgesetzt werden und als Unterstützungen im Sinne von Artikel 3 des Zuständigkeitsgesetzes vom 24. Juni 1977[^10] gelten.
+<sup>6</sup> Sie können die Pauschale auch für Integrationsmassnahmen zugunsten von vorläufig aufgenommenen Personen, anerkannten Flüchtlingen und schutzbedürftigen Personen mit Aufenthaltsbewilligung einsetzen, die im Rahmen der Regelstrukturen der kantonalen Sozialhilfe umgesetzt werden und als Unterstützungen im Sinne von Artikel 3 des Zuständigkeitsgesetzes vom 24. Juni 1977[^11] gelten.
 
 ###### Art. 16 Übrige Beiträge zugunsten kantonaler Integrationsprogramme (Art. 58 Abs. 3 AIG)
 
 <sup>1</sup> Das EJPD legt nach Anhörung der Kantone die Verteilung derjenigen finanziellen Beiträge nach Artikel 58 Absatz 3 AIG fest, die zugunsten der kantonalen Integrationsprogramme an die Kantone ausgerichtet werden.
 
-<sup>2</sup> Das SEM richtet die Beiträge auf der Grundlage einer Programmvereinbarung nach Artikel 20*a*SuG[^11] aus. Ausnahmsweise können die Beiträge auch in Leistungsvereinbarungen vorgesehen oder durch Verfügung gewährt werden.
+<sup>2</sup> Das SEM richtet die Beiträge auf der Grundlage einer Programmvereinbarung nach Artikel 20*a*SuG[^12] aus. Ausnahmsweise können die Beiträge auch in Leistungsvereinbarungen vorgesehen oder durch Verfügung gewährt werden.
 
 <sup>3</sup> Die jeweiligen Aufwendungen der Kantone für die kantonalen Integrationsprogramme müssen mindestens der Höhe des Bundesbeitrags nach Artikel 58 Absatz 3 AIG entsprechen.
 
@@ -217,7 +217,7 @@ Im Hinblick auf die Förderung der Erstintegration von anerkannten Flüchtlingen
 
 <sup>2</sup> Die Kantone können im Rahmen von kantonalen Integrationsprogrammen Anschubfinanzierungen zur Förderung von Innovationen in den Regelstrukturen leisten. Die Institutionen der Regelstrukturen beteiligen sich grundsätzlich zu mindestens gleichen Teilen an den Kosten.
 
-<sup>2bis</sup> Die Kantone können im Rahmen von kantonalen Integrationsprogrammen Massnahmen zur konzeptionellen und qualitativen Weiterentwicklung der Programme sowie deren Evaluationen finanzieren, um die Erreichung der strategischen Ziele sicherzustellen.[^12]
+<sup>2bis</sup> Die Kantone können im Rahmen von kantonalen Integrationsprogrammen Massnahmen zur konzeptionellen und qualitativen Weiterentwicklung der Programme sowie deren Evaluationen finanzieren, um die Erreichung der strategischen Ziele sicherzustellen.[^13]
 
 <sup>3</sup> Nicht anrechenbar sind allgemeine Verwaltungsaufgaben, namentlich die Aufgaben der für Integrationsfragen zuständigen Stellen sowie der kantonalen Ansprechstellen für Integrationsfragen nach den Artikeln 4 und 5.
 
@@ -234,7 +234,7 @@ Die Berichterstattung beinhaltet namentlich:
 - c. die wichtigen Kennzahlen zu den umgesetzten Massnahmen;
 - d. die Koordination der kantonalen Integrationsmassnahmen sowie die Zusammenarbeit der für Integrationsfragen zuständigen Stellen und Organisationen.
 
-<sup>3</sup> Das SEM übt seine Kontrollfunktion gestützt auf ein Konzept zu einer risikoorientierten Finanzaufsicht über die kantonalen Integrationsprogramme aus. Dieses richtet sich nach den Bestimmungen des SuG[^13].
+<sup>3</sup> Das SEM übt seine Kontrollfunktion gestützt auf ein Konzept zu einer risikoorientierten Finanzaufsicht über die kantonalen Integrationsprogramme aus. Dieses richtet sich nach den Bestimmungen des SuG[^14].
 
 <sup>4</sup> Jeder Kanton muss über ein Konzept zu einer risikoorientierten Finanzaufsicht über sein kantonales Integrationsprogramm verfügen. Er informiert das SEM über seine Finanzaufsichtstätigkeit.
 
@@ -308,7 +308,7 @@ Die Mitglieder der EKM unterstehen bezüglich ihrer Beratungen der Geheimhaltung
 
 # 6. Abschnitt: Schlussbestimmungen
 
-###### Art. 29a[^14] Übergangsbestimmung zur Änderung vom 10. April 2019
+###### Art. 29a[^15] Übergangsbestimmung zur Änderung vom 10. April 2019
 
 <sup>1</sup> Das SEM richtet die volle Pauschale von 18 000 Franken für die nach dem 1. Mai 2019 ergangenen Entscheide pro Person nach Artikel 15 Absatz 1 aus, wenn die bestehenden Programmvereinbarungen mit den Massnahmen zur Förderung der Erstintegration (Art. 14*a* Abs. 3) bis spätestens 30. November 2019 ergänzt und mittels einer Zusatzvereinbarung abgeschlossen worden sind. Ohne Zusatzvereinbarung wird weiterhin eine Integrationspauschale von 6000 Franken ausbezahlt.
 
@@ -320,7 +320,7 @@ Die Mitglieder der EKM unterstehen bezüglich ihrer Beratungen der Geheimhaltung
 
 ###### Art. 30 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 24. Oktober 2007[^15] über die Integration von Ausländerinnen und Ausländern wird aufgehoben.
+Die Verordnung vom 24. Oktober 2007[^16] über die Integration von Ausländerinnen und Ausländern wird aufgehoben.
 
 ###### Art. 31 Inkrafttreten
 
@@ -329,15 +329,16 @@ Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 [^1]: SR 142.20
 [^2]: SR 142.31
 [^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^4]: SR 616.1
-[^5]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
-[^6]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
+[^4]: Fassung gemäss Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 670).
+[^5]: SR 616.1
+[^6]: Fassung gemäss Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 670).
 [^7]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
-[^8]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
-[^9]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 1. März 2023 (AS 2023 46).
-[^10]: SR 851.1
-[^11]: SR 616.1
-[^12]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
-[^13]: SR 616.1
-[^14]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
-[^15]: [AS 2007 5551; 2013 5351; 2017 6543; 2018 745]
+[^8]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
+[^9]: Fassung gemäss Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
+[^10]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 1. März 2023 (AS 2023 46).
+[^11]: SR 851.1
+[^12]: SR 616.1
+[^13]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
+[^14]: SR 616.1
+[^15]: Eingefügt durch Ziff. I der V vom 10. April 2019, in Kraft seit 1. Mai 2019 (AS 2019 1229).
+[^16]: [AS 2007 5551; 2013 5351; 2017 6543; 2018 745]
