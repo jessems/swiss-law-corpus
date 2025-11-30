@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordinanza del 3 giugno 2005 sugli emolumenti dell'Ufficio federale dell'ambiente (Ordinanza sugli emolumenti dell'UFAM, OE-UFAM)"
 short: "OE-UFAM"
 lang: "it"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250801/it/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250801-it-xml.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2005-449-20251201-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti dell’Ufficio federale dell’ambiente
 
 (Ordinanza sugli emolumenti dell’UFAM; OE-UFAM)[^1]
 
-del 3 giugno 2005 (Stato 1° agosto 2025)
+del 3 giugno 2005 (Stato 1° dicembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -119,7 +119,7 @@ Allegato
 | – legge del 21 marzo 2003 sull’ingegneria genetica<br>(art. 21 cpv. 1) |  |
 | – ordinanza del 10 settembre 2008[^19] sull’emissione deliberata nell’ambiente<br>(art. 44 cpv. 1) |  |
 | – ordinanza del 9 maggio 2012[^20] sull’impiego confinato<br>(art. 19 cpv. 1 e 2, 20 cpv. 1 nonché 21 cpv. 1) |  |
-| – ordinanza del 18 maggio 2005[^21] sui prodotti fitosanitari<br>(art. 56 cpv. 1–4) |  |
+| – ordinanza del 20 agosto 2025[^21] sui prodotti fitosanitari<br>(art. 143) |  |
 | – ordinanza del 10 gennaio 2001[^22] sui concimi<br>(art. 18 cpv. 3 e 30 cpv. 1 e 2) |  |
 | – ordinanza del 26 maggio 1999[^23] sugli alimenti per animali<br>(art. 26 cpv. 2 e 3) |  |
 | – ordinanza del 27 giugno 1995[^24] sulle epizozie<br>(art. 279 cpv. 1) |  |
@@ -226,7 +226,7 @@ Allegato
 [^18]: RS 814.011
 [^19]: RS 814.911
 [^20]: RS 814.912
-[^21]: [RU 2005 3035, 4097, 5211; 2006 4851; 2007 821 cifra III, 1469 all. 4 n. 54, 1843, 4541, 6291; 2008 2155, 4377 all. 5 n. 11, 5271; 2009 401 all. n. 3, 2845; 2010 2101. RU 2010 2331 art. 84]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
+[^21]: RS 916.161
 [^22]: RS 916.171
 [^23]: [RU 1999 1780, 2748 all. 5 n. 6; 2001 3294 cifra II 14; 2002 4065; 2003 4927; 2005 973, 2695 cifra II 19, 5555; 2007 4477 cifra IV 70; 2008 3655, 4377 all. 5 n. 14; 2009 2599; 2011 2405]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
 [^24]: RS 916.401

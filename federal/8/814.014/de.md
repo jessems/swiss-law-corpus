@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Verordnung vom 3. Juni 2005 über die Gebühren des Bundesamtes für Umwelt (Gebührenverordnung BAFU, GebV-BAFU)"
 short: "GebV-BAFU"
 lang: "de"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20250801/de/xml/fedlex-data-admin-ch-eli-cc-2005-449-20250801-de-xml.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2005-449-20251201-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren des Bundesamtes für Umwelt
 
 (Gebührenverordnung BAFU, GebV-BAFU)[^1]
 
-vom 3. Juni 2005 (Stand am 1. August 2025)
+vom 3. Juni 2005 (Stand am 1. Dezember 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -117,7 +117,7 @@ Anhang
 | – Gentechnikgesetz vom 21. März 2003<br>(Art. 21 Abs. 1) |  |
 | – Freisetzungsverordnung vom 10. September 2008[^19] <br>(Art. 44 Abs. 1) |  |
 | – Einschliessungsverordnung vom 9. Mai 2012[^20]<br>(Art. 19 Abs. 1 und 2, 20 Abs. 1 sowie 21 Abs. 1) |  |
-| – Pflanzenschutzmittelverordnung vom 18. Mai 2005[^21] <br>(Art. 56 Abs. 1–4) |  |
+| – Pflanzenschutzmittelverordnung vom 20. August 2025[^21] (Art. 143) |  |
 | – Dünger-Verordnung vom 10. Januar 2001[^22] <br>(Art. 18 Abs. 3 und 30 Abs. 1 und 2) |  |
 | – Futtermittel-Verordnung vom 26. Mai 1999[^23] <br>(Art. 26 Abs. 2 und 3) |  |
 | – Tierseuchenverordnung vom 27. Juni 1995[^24] <br>(Art. 279 Abs. 1) |  |
@@ -224,7 +224,7 @@ Anhang
 [^18]: SR 814.011
 [^19]: SR 814.911
 [^20]: SR 814.912
-[^21]: [AS 2005 3035, 4097, 5211; 2006 4851; 2007 821 Ziff. III, 1469 Anhang 4 Ziff. 54, 1843, 4541, 6291; 2008 2155, 4377 Anhang 5 Ziff. 11, 5271; 2009 401 Anhang Ziff. 3, 2845; 2010 2101, 3845. AS 2010 2331 Art. 84]. Siehe heute: die V vom 12. Mai 2010 (SR 916.161).
+[^21]: SR 916.161
 [^22]: SR 916.171
 [^23]: [AS 1999 1780, 2748 Anhang 5 Ziff. 6; 2001 3294 Ziff. II 14; 2002 4065; 2003 4927; 2005 973, 2695 Ziff. II 19, 5555; 2007 4477 Ziff. IV 70; 2008 3655, 4377 Anhang 5 Ziff. 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011 (SR 916.307).
 [^24]: SR 916.401
