@@ -4,8 +4,8 @@ sr: "0.741.826.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/49"
 title: "Kooperationsabkommen vom 18. Dezember 2013 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Union und ihren Mitgliedstaaten andererseits über die europäischen Satellitennavigationsprogramme (mit Anhängen)"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/49/20140101/de/xml/fedlex-data-admin-ch-eli-cc-2014-49-20140101-de-xml-2.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/49/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2014-49-20251201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,13 +21,15 @@ Abgeschlossen in Brüssel am 18. Dezember 2013
 
 Von der Schweiz und der Europäischen Union provisorisch angewendet <br>ab 1. Januar 2014
 
-(Stand am 1. Januar 2014)
+In Kraft getreten am 1. Dezember 2025[^1]
+
+(Stand am 1. Dezember 2025)
 
 Die Schweizerische Eidgenossenschaft,
 
 im Folgenden die «Schweiz», einerseits,
 
-und<br>die Europäische Union<br>und<br>das Königreich Belgien, die Republik Bulgarien, die Tschechische Republik,<br>das Königreich Dänemark, die Bundesrepublik Deutschland, die Republik Estland,<br>Irland, die Hellenische Republik, das Königreich Spanien, die Französische <br>Republik, die Republik Kroatien, die Italienische Republik, die Republik Zypern,<br>die Republik Lettland, die Republik Litauen, das Grossherzogtum Luxemburg,<br>Ungarn, die Republik Malta, das Königreich der Niederlande, die Republik <br>Österreich, die Republik Polen, die Portugiesische Republik, Rumänien, <br>die Republik Slowenien, die Slowakische Republik, die Republik Finnland, <br>das Königreich Schweden, das Vereinigte Königreich Grossbritannien <br>und Nordirland,
+und <br>die Europäische Union <br>und <br>das Königreich Belgien, die Republik Bulgarien, die Tschechische Republik, <br>das Königreich Dänemark, die Bundesrepublik Deutschland, die Republik Estland, <br>Irland, die Hellenische Republik, das Königreich Spanien, die Französische <br>Republik, die Republik Kroatien, die Italienische Republik, die Republik Zypern, <br>die Republik Lettland, die Republik Litauen, das Grossherzogtum Luxemburg, <br>Ungarn, die Republik Malta, das Königreich der Niederlande, die Republik <br>Österreich, die Republik Polen, die Portugiesische Republik, Rumänien, <br>die Republik Slowenien, die Slowakische Republik, die Republik Finnland, <br>das Königreich Schweden, das Vereinigte Königreich Grossbritannien <br>und Nordirland,
 
 Vertragsparteien des Vertrags über die Europäische Union und des Vertrags über die Arbeitsweise der Europäischen Union, im Folgenden die «Mitgliedstaaten», andererseits,
 
@@ -51,19 +53,19 @@ in dem Wunsch, eine formelle Grundlage für eine Zusammenarbeit in allen Aspekte
 
 in Anerkennung des Interesses der Schweiz an allen GNSS-Diensten, wie sie durch EGNOS und Galileo bereitgestellt werden, einschliesslich des öffentlichen regulierten Dienstes (im Folgenden «PRS»),
 
-in Anbetracht des Abkommens vom 25. Juni 2007[^1] über wissenschaftlich-technische Zusammenarbeit zwischen der Europäischen Gemeinschaft und der Europäischen Atomgemeinschaft einerseits und der Schweizerischen Eidgenossenschaft andererseits,
+in Anbetracht des Abkommens vom 25. Juni 2007[^2] über wissenschaftlich-technische Zusammenarbeit zwischen der Europäischen Gemeinschaft und der Europäischen Atomgemeinschaft einerseits und der Schweizerischen Eidgenossenschaft andererseits,
 
-in Anerkennung des Abkommens vom 28. April 2008[^2] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union über die Sicherheitsverfahren für den Austausch von Verschlusssachen (im Folgenden «Sicherheitsabkommen»),
+in Anerkennung des Abkommens vom 28. April 2008[^3] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Union über die Sicherheitsverfahren für den Austausch von Verschlusssachen (im Folgenden «Sicherheitsabkommen»),
 
 angesichts der Vorteile eines gleichwertigen Schutzes der europäischen GNSS und dazugehörigen Dienste in den Gebieten der Vertragsparteien,
 
 in Anerkennung der völkerrechtlichen Verpflichtungen der Vertragsparteien, insbesondere der Verpflichtungen der Schweiz als dauerhaft neutraler Staat,
 
-in Anerkennung der Tatsache, dass gemäss der Verordnung (EG) Nr. 683/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008[^3] über die weitere Durchführung der europäischen Satellitenprogramme (EGNOS und Galileo) die Europäische Gemeinschaft Eigentümerin aller materiellen und immateriellen Vermögenswerte ist, die im Rahmen der europäischen GNSS-Programme entstehen oder entwickelt werden, so wie dies in der genannten Verordnung festgelegt ist,
+in Anerkennung der Tatsache, dass gemäss der Verordnung (EG) Nr. 683/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008[^4] über die weitere Durchführung der europäischen Satellitenprogramme (EGNOS und Galileo) die Europäische Gemeinschaft Eigentümerin aller materiellen und immateriellen Vermögenswerte ist, die im Rahmen der europäischen GNSS-Programme entstehen oder entwickelt werden, so wie dies in der genannten Verordnung festgelegt ist,
 
-in Anbetracht der Verordnung (EU) Nr. 912/2010 des Europäischen Parlaments und des Rates vom 22. September 2010[^4] über die Errichtung der Agentur für das Europäische GNSS,
+in Anbetracht der Verordnung (EU) Nr. 912/2010 des Europäischen Parlaments und des Rates vom 22. September 2010[^5] über die Errichtung der Agentur für das Europäische GNSS,
 
-in Anbetracht des Beschlusses Nr. 1104/2011/EU des Europäischen Parlaments und des Rates vom 25. Oktober 2011[^5] über die Regelung des Zugangs zum öffentlichen regulierten Dienst, der von dem weltweiten Satellitennavigationssystem bereitgestellt wird, das durch das Programm Galileo eingerichtet wurde,
+in Anbetracht des Beschlusses Nr. 1104/2011/EU des Europäischen Parlaments und des Rates vom 25. Oktober 2011[^6] über die Regelung des Zugangs zum öffentlichen regulierten Dienst, der von dem weltweiten Satellitennavigationssystem bereitgestellt wird, das durch das Programm Galileo eingerichtet wurde,
 
 sind wie folgt übereingekommen:
 
@@ -87,7 +89,7 @@ Für die Zwecke dieses Abkommens bezeichnet der Ausdruck:
 - 6. «öffentlicher regulierter Dienst» (PRS) einen Dienst, der durch das im Rahmen des Programms Galileo errichtete System bereitgestellt wird und ausschliesslich staatlich autorisierten Nutzern für sensible Anwendungen, die eine wirksame Zugangskontrolle und hochgradige Dienstkontinuität verlangen, vorbehalten ist;
 - 7. «Regelungsmassnahme» ein Gesetz, eine Verordnung, eine Massnahme, eine Regelung, ein Verfahren, eine Entscheidung oder einen Beschluss oder eine ähnliche Verwaltungsmassnahme einer Vertragspartei;
 - 8. «Interoperabilität» die Eignung globaler und regionaler Satellitennavigationssysteme und Verstärkungen sowie der von ihnen bereitgestellten Dienste dafür, gemeinsam eingesetzt zu werden, so dass sich für die Nutzer eine grössere Leistungsfähigkeit ergibt, als dies der Fall wäre, wenn lediglich auf den offenen Dienst eines einzigen Systems zurückgegriffen würde;
-- 9. «geistiges Eigentum» Eigentum im Sinne der Begriffsbestimmung in Artikel 2 Ziffer viii des am 14. Juli 1967[^6] in Stockholm unterzeichneten Übereinkommens zur Errichtung der Weltorganisation für geistiges Eigentum;
+- 9. «geistiges Eigentum» Eigentum im Sinne der Begriffsbestimmung in Artikel 2 Ziffer viii des am 14. Juli 1967[^7] in Stockholm unterzeichneten Übereinkommens zur Errichtung der Weltorganisation für geistiges Eigentum;
 - 10. «Verschlusssache» Informationen in jeglicher Form, die vor einer unbefugten Weitergabe geschützt werden müssen, welche grundlegenden Interessen der Vertragsparteien oder einzelner Mitgliedstaaten einschliesslich nationaler Sicherheitsinteressen, in unterschiedlichem Masse schaden könnte. Der Vertraulichkeitsgrad wird durch eine besondere Einstufungskennzeichnung angegeben. Solche Informationen werden von den Vertragsparteien nach Massgabe der geltenden Rechts- und Verwaltungsvorschriften als vertraulich eingestuft und sind gegen jeglichen Verlust der Vertraulichkeit, der Integrität und der Verfügbarkeit zu schützen.
 
 ###### Art. 3 Grundsätze für die Kooperation
@@ -113,7 +115,7 @@ Die Vertragsparteien wenden folgende Grundsätze auf die Kooperationsmassnahmen 
 
 ###### Art. 5 Funkfrequenzspektrum
 
-<sup>(1)</sup> Die Vertragsparteien setzen die Zusammenarbeit und gegenseitige Unterstützung in Fragen des Funkfrequenzspektrums im Rahmen der Internationalen Fernmeldeunion (im Folgenden «ITU») fort und tragen dabei der Vereinbarung über die Verwaltung der ITU-Frequenzzuweisungen für das Galileo-Satellitennavigationssystem vom 5. November 2004[^7] («Memorandum of Understanding on the Management of ITU filings of the Galileo radio-navigation satellite service system») Rechnung.
+<sup>(1)</sup> Die Vertragsparteien setzen die Zusammenarbeit und gegenseitige Unterstützung in Fragen des Funkfrequenzspektrums im Rahmen der Internationalen Fernmeldeunion (im Folgenden «ITU») fort und tragen dabei der Vereinbarung über die Verwaltung der ITU-Frequenzzuweisungen für das Galileo-Satellitennavigationssystem vom 5. November 2004[^8] («Memorandum of Understanding on the Management of ITU filings of the Galileo radio-navigation satellite service system») Rechnung.
 
 <sup>(2)</sup> Die Vertragsparteien tauschen Informationen über beantragte Frequenzen aus und schützen adäquate Frequenzzuweisungen für Galileo, damit die Verfügbarkeit von Galileo-Diensten für Nutzer in aller Welt und insbesondere in der Schweiz und in der Europäischen Union sichergestellt wird.
 
@@ -129,7 +131,7 @@ Die Vertragsparteien wenden folgende Grundsätze auf die Kooperationsmassnahmen 
 
 ###### Art. 7 Beschaffungswesen
 
-<sup>(1)</sup> Bei Beschaffungsvorgängen im Zusammenhang mit den europäischen GNSS-Programmen gelten für die Vertragsparteien die Verpflichtungen, die sie im Rahmen des Übereinkommens über das öffentliche Beschaffungswesen (im Folgenden «GPA») der Welthandelsorganisation (im Folgenden «WTO») und im Rahmen des Abkommens zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über bestimmte Aspekte des öffentlichen Beschaffungswesens vom 21. Juni 1999[^8] eingegangen sind.
+<sup>(1)</sup> Bei Beschaffungsvorgängen im Zusammenhang mit den europäischen GNSS-Programmen gelten für die Vertragsparteien die Verpflichtungen, die sie im Rahmen des Übereinkommens über das öffentliche Beschaffungswesen (im Folgenden «GPA») der Welthandelsorganisation (im Folgenden «WTO») und im Rahmen des Abkommens zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über bestimmte Aspekte des öffentlichen Beschaffungswesens vom 21. Juni 1999[^9] eingegangen sind.
 
 <sup>(2)</sup> Unbeschadet des Artikels XXIII des GPA (Art. III der Neufassung des GPA) haben Schweizer Stellen das Recht, an Beschaffungsvorgängen mitzuwirken, die die Erbringung von Diensten im Zusammenhang mit den europäischen GNSS-Programmen betreffen.
 
@@ -139,7 +141,7 @@ Die Vertragsparteien fördern und unterstützen die Kooperation ihrer Industrien
 
 ###### Art. 9 Rechte des geistigen Eigentums
 
-Zur Erleichterung der industriellen Kooperation gewähren und gewährleisten die Vertragsparteien einen angemessenen und wirksamen Schutz der Rechte des geistigen Eigentums in den für die Entwicklung und den Betrieb der europäischen GNSS relevanten Bereichen und Branchen nach den höchsten internationalen Standards gemäss dem «Übereinkommen über handelsbezogene Aspekte der Rechte des geistigen Eigentums (TRIPS)» der WTO[^9], einschliesslich wirksamer Mittel zur Durchsetzung dieser Standards.
+Zur Erleichterung der industriellen Kooperation gewähren und gewährleisten die Vertragsparteien einen angemessenen und wirksamen Schutz der Rechte des geistigen Eigentums in den für die Entwicklung und den Betrieb der europäischen GNSS relevanten Bereichen und Branchen nach den höchsten internationalen Standards gemäss dem «Übereinkommen über handelsbezogene Aspekte der Rechte des geistigen Eigentums (TRIPS)» der WTO[^10], einschliesslich wirksamer Mittel zur Durchsetzung dieser Standards.
 
 ###### Art. 10 Ausfuhrkontrolle
 
@@ -155,7 +157,7 @@ Zur Erleichterung der industriellen Kooperation gewähren und gewährleisten die
 
 <sup>(3)</sup> Rechtspersonen der Vertragsparteien können auf das künftige GNSS-Nutzerforum zurückgreifen, um den Bedarf der Nutzer zu ermitteln und effektiv darauf zu reagieren.
 
-<sup>(4)</sup> Dieses Abkommen lässt die Rechte und Pflichten der Vertragsparteien aus dem Übereinkommen zur Errichtung der WTO[^10] unberührt.
+<sup>(4)</sup> Dieses Abkommen lässt die Rechte und Pflichten der Vertragsparteien aus dem Übereinkommen zur Errichtung der WTO[^11] unberührt.
 
 ###### Art. 12 Normen, Zertifizierung und Regelungsmassnahmen
 
@@ -303,7 +305,7 @@ Anhang II
 
 Für den Zeitraum ab 2014 wird der Beitrag der Schweiz jährlich entrichtet.
 
-(2) Es gelten die Haushaltsordnung für den Gesamthaushaltsplan der Union[^11] und deren Anwendungsbestimmungen[^12], insbesondere für die Verwaltung des finanziellen Beitrags der Schweiz.
+(2) Es gelten die Haushaltsordnung für den Gesamthaushaltsplan der Union[^12] und deren Anwendungsbestimmungen[^13], insbesondere für die Verwaltung des finanziellen Beitrags der Schweiz.
 
 (3) Die Reise- und Aufenthaltskosten der Vertreter und Sachverständigen der Schweiz im Rahmen ihrer Teilnahme an Sitzungen, die die Kommission in Verbindung mit der Durchführung der Programme veranstaltet, werden von der Kommission auf derselben Grundlage wie bei den Sachverständigen der Mitgliedstaaten und gemäss den für diese jeweils geltenden Verfahren erstattet.
 
@@ -319,15 +321,16 @@ Dieser Beitrag wird in Euro ausgedrückt und ist auf ein Euro-Bankkonto der Komm
 
 Bei verspäteter Zahlung des Beitrags werden der Schweiz ab dem Fälligkeitstag Zinsen für den offenstehenden Betrag berechnet. Dabei wird der von der Europäischen Zentralbank für ihre Hauptrefinanzierungsgeschäfte zugrunde gelegte und am ersten Kalendertag des Fälligkeitsmonats geltende Zinssatz, der im Amtsblatt der Europäischen Union, Reihe C, veröffentlicht wird, zuzüglich 3,5 Prozentpunkten, angewandt.
 
-[^1]: SR 0.420.513.1
-[^2]: SR 0.514.126.81
-[^3]: ABl. EU L 196 vom 24.7.2008, S. 1.
-[^4]: ABl. EU L 276 vom 20.10.2010, S. 11.
-[^5]: ABl. EU L 287 vom 4.11.2011, S. 1.
-[^6]: SR 0.230
-[^7]: Nicht in der AS veröffentlicht.
-[^8]: SR 0.172.052.68
-[^9]: SR 0.632.20, Anhang 1C
-[^10]: SR 0.632.20
-[^11]: Verordnung (EU, Euratom) Nr. 966/2012 des Europäischen Parlaments und des Rates vom 25. Okt. 2012 über die Haushaltsordnung für den Gesamthaushaltsplan der Union und zur Aufhebung der Verordnung (EG, Euratom) Nr. 1605/2002 des Rates (ABl. EU L 298 vom 26.10.2012, S. 1).
-[^12]: Delegierte Verordnung (EU) Nr. 1268/2012 der Kommission vom 29. Okt. 2012 über die Anwendungsbestimmungen für die Verordnung (EU, Euratom) Nr. 966/2012 des Europäischen Parlaments und des Rates über die Haushaltsordnung für den Gesamthaushaltsplan der Union (ABl. EU L 362 vom 31.12.2012, S. 1).
+[^1]: Notifikationen vom 7. Juli 2015 und 17. Okt. 2025 (AS 2025 757).
+[^2]: SR 0.420.513.1
+[^3]: SR 0.514.126.81
+[^4]: ABl. EU L 196 vom 24.7.2008, S. 1.
+[^5]: ABl. EU L 276 vom 20.10.2010, S. 11.
+[^6]: ABl. EU L 287 vom 4.11.2011, S. 1.
+[^7]: SR 0.230
+[^8]: Nicht in der AS veröffentlicht.
+[^9]: SR 0.172.052.68
+[^10]: SR 0.632.20, Anhang 1C
+[^11]: SR 0.632.20
+[^12]: Verordnung (EU, Euratom) Nr. 966/2012 des Europäischen Parlaments und des Rates vom 25. Okt. 2012 über die Haushaltsordnung für den Gesamthaushaltsplan der Union und zur Aufhebung der Verordnung (EG, Euratom) Nr. 1605/2002 des Rates (ABl. EU L 298 vom 26.10.2012, S. 1).
+[^13]: Delegierte Verordnung (EU) Nr. 1268/2012 der Kommission vom 29. Okt. 2012 über die Anwendungsbestimmungen für die Verordnung (EU, Euratom) Nr. 966/2012 des Europäischen Parlaments und des Rates über die Haushaltsordnung für den Gesamthaushaltsplan der Union (ABl. EU L 362 vom 31.12.2012, S. 1).
