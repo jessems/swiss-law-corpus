@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/614"
 title: "Verordnung vom 10. September 2008 über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV)"
 short: "FrSV"
 lang: "de"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2008-614-20240901-de-xml-3.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2008-614-20251201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Umgang mit Organismen in der Umwelt
 
 (Freisetzungsverordnung, FrSV)
 
-vom 10. September 2008 (Stand am 1. September 2024)
+vom 10. September 2008 (Stand am 1. Dezember 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -44,18 +44,18 @@ verordnet:
 
 Für das Inverkehrbringen pathogener Organismen:
 
-- a. zur Verwendung als Pflanzenschutzmittel in der Landwirtschaft gilt die Pflanzenschutzmittelverordnung vom 18. Mai 2005[^8];
-- b. zur Verwendung als Biozidprodukt gilt die Biozidprodukteverordnung vom 18. Mai 2005[^9].
+- a.[^8] zur Verwendung als Pflanzenschutzmittel in der Landwirtschaft gilt die Pflanzenschutzmittelverordnung vom 20. August 2025[^9] (PSMV);
+- b. zur Verwendung als Biozidprodukt gilt die Biozidprodukteverordnung vom 18. Mai 2005[^10].
 
-<sup>5</sup> Für das Inverkehrbringen gebietsfremder Insekten, Milben und Fadenwürmer zur Verwendung als Pflanzenschutzmittel in der Landwirtschaft sowie für Freisetzungsversuche mit solchen Organismen gilt die Pflanzenschutzmittelverordnung vom 18. Mai 2005.
+<sup>5</sup> Für das Inverkehrbringen von Nützlingen im Sinne von Artikel 4 Absatz 2 Buchstabe b der PSMV zu den Zwecken nach Artikel 3 Absatz 1 der PSMV sowie für Freisetzungsversuche mit solchen Organismen gilt die PSMV.[^11]
 
 <sup>6</sup>
 
 Diese Verordnung gilt nicht für den Umgang mit Organismen:
 
 - a. im Rahmen klinischer Versuche am Menschen;
-- b.[^10] die in der Verordnung aufgeführt sind, die das Eidgenössische Departement für Wirtschaft, Bildung und Forschung und das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) gestützt auf Artikel 4 Absatz 3 der Pflanzengesundheitsverordnung vom 31. Oktober 2018[^11] erlassen haben, oder für die die zwei genannten Departemente gestützt auf Artikel 24 Absatz 2 der Pflanzengesundheitsverordnung ein Schutzgebiet ausgeschieden haben;
-- c.[^12] die in der Verordnung, die das Bundesamt für Landwirtschaft (BLW) beziehungsweise das Bundesamt für Umwelt (BAFU) gestützt auf Artikel 5 Absatz 2 der Pflanzengesundheitsverordnung erlassen hat, als potenzielle Quarantäneorganismen festgelegt worden sind.
+- b.[^12] die in der Verordnung aufgeführt sind, die das Eidgenössische Departement für Wirtschaft, Bildung und Forschung und das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) gestützt auf Artikel 4 Absatz 3 der Pflanzengesundheitsverordnung vom 31. Oktober 2018[^13] erlassen haben, oder für die die zwei genannten Departemente gestützt auf Artikel 24 Absatz 2 der Pflanzengesundheitsverordnung ein Schutzgebiet ausgeschieden haben;
+- c.[^14] die in der Verordnung, die das Bundesamt für Landwirtschaft (BLW) beziehungsweise das Bundesamt für Umwelt (BAFU) gestützt auf Artikel 5 Absatz 2 der Pflanzengesundheitsverordnung erlassen hat, als potenzielle Quarantäneorganismen festgelegt worden sind.
 
 ###### Art. 3 Begriffe
 
@@ -64,15 +64,15 @@ Diese Verordnung gilt nicht für den Umgang mit Organismen:
 Im Sinne dieser Verordnung gelten als:
 
 - a. *Organismen*: zelluläre oder nichtzelluläre biologische Einheiten, die fähig sind, sich zu vermehren oder genetisches Material zu übertragen, insbesondere Tiere, Pflanzen und Mikroorganismen; ihnen gleichgestellt sind Gemische, Gegenstände und Erzeugnisse, die solche Einheiten enthalten;
-- b.[^13] *Mikroorganismen*: mikrobiologische Einheiten, insbesondere Bakterien, Algen, Pilze, Protozoen, Viren und Viroide; ihnen gleichgestellt sind Zellkulturen, Prionen und biologisch aktives genetisches Material;
+- b.[^15] *Mikroorganismen*: mikrobiologische Einheiten, insbesondere Bakterien, Algen, Pilze, Protozoen, Viren und Viroide; ihnen gleichgestellt sind Zellkulturen, Prionen und biologisch aktives genetisches Material;
 - c. *wirbellose* *Kleintiere:* Gliederfüsser, Ringel-, Faden- und Plattwürmer;
 - d. *gentechnisch veränderte Organismen*: Organismen, deren genetisches Material durch gentechnische Verfahren nach Anhang 1 so verändert worden ist, wie dies unter natürlichen Bedingungen durch Kreuzen oder natürliche Rekombination nicht vorkommt, sowie pathogene oder gebietsfremde Organismen, die zugleich gentechnisch verändert sind;
-- e.[^14] *pathogene Organismen*: Organismen, die beim Menschen, bei domestizierten Tieren und Pflanzen, bei der Wildflora oder -fauna oder bei anderen Organismen Krankheiten verursachen können, sowie gebietsfremde Organismen, die zugleich pathogen sind;
-- f.[^15]
+- e.[^16] *pathogene Organismen*: Organismen, die beim Menschen, bei domestizierten Tieren und Pflanzen, bei der Wildflora oder -fauna oder bei anderen Organismen Krankheiten verursachen können, sowie gebietsfremde Organismen, die zugleich pathogen sind;
+- f.[^17]
   *gebietsfremde Organismen*: Organismen einer Art, Unterart oder tieferen taxonomischen Einheit, wenn:
   - 1. deren natürliches Verbreitungsgebiet weder in der Schweiz noch in den übrigen EFTA- und den EU-Mitgliedstaaten (ohne Überseegebiete) liegt, und
   - 2. sie nicht für die Verwendung in der Landwirtschaft oder dem produzierenden Gartenbau derart gezüchtet worden sind, dass ihre Überlebensfähigkeit in der Natur vermindert ist;
-- g.[^16] …
+- g.[^18] …
 - h. *invasive gebietsfremde Organismen*: gebietsfremde Organismen, von denen bekannt ist oder angenommen werden muss, dass sie sich in der Schweiz ausbreiten und eine so hohe Bestandesdichte erreichen können, dass dadurch die biologische Vielfalt und deren nachhaltige Nutzung beeinträchtigt oder Mensch, Tier oder Umwelt gefährdet werden können;
 - i. *Umgang mit Organismen in der Umwelt*: jede beabsichtigte Tätigkeit mit Organismen, die ausserhalb eines geschlossenen Systems stattfindet, insbesondere das Verwenden, Verarbeiten, Vermehren, Verändern, das Durchführen von Freisetzungsversuchen, das Inverkehrbringen, Transportieren, Lagern oder Entsorgen;
 - j. *direkter Umgang mit Organismen in der Umwelt*: der Umgang mit Organismen in der Umwelt, ausgenommen der Umgang mit Arznei-, Lebens- und Futtermitteln;
@@ -140,7 +140,7 @@ Der Umgang mit gentechnisch veränderten Organismen in der Umwelt muss so erfolg
 
 Mit gentechnisch veränderten Organismen darf nicht direkt in der Umwelt umgegangen werden, wenn:
 
-- a.[^17] sie nach Artikel 6 ESV[^18] der Gruppe 3 oder 4 zugeordnet sind;
+- a.[^19] sie nach Artikel 6 ESV[^20] der Gruppe 3 oder 4 zugeordnet sind;
 - b. sie gentechnisch eingebrachte Resistenzgene gegen Antibiotika enthalten, die zur Verwendung in der Human- und Veterinärmedizin zugelassen sind;
 - c. die für die gentechnische Veränderung verwendeten Empfängerorganismen invasiv sind.
 
@@ -154,9 +154,9 @@ Besonders empfindliche oder schützenswerte Lebensräume und Landschaften sind:
 
 - a. Gebiete, die nach eidgenössischem oder kantonalem Recht unter Naturschutz stehen;
 - b. oberirdische Gewässer und ein 3 m breiter Streifen entlang solcher Gewässer;
-- c.[^19] unterirdische Gewässer und die Zone S1 sowie für Mikroorganismen die Zonen S2 und S<sub>h</sub> von Grundwasserschutzzonen;
+- c.[^21] unterirdische Gewässer und die Zone S1 sowie für Mikroorganismen die Zonen S2 und S<sub>h</sub> von Grundwasserschutzzonen;
 - d. Wald;
-- e. Schutzgebiete nach Artikel 11 des Jagdgesetzes vom 20. Juni 1986[^20];
+- e. Schutzgebiete nach Artikel 11 des Jagdgesetzes vom 20. Juni 1986[^22];
 - f. Gebiete, die nach eidgenössischem oder kantonalem Recht unter Landschaftsschutz stehen.
 
 ###### Art. 9 Schutz der Produktion von Erzeugnissen ohne gentechnisch <br>veränderte Organismen
@@ -186,7 +186,7 @@ Wer gentechnisch veränderte Organismen in Verkehr bringt, muss über ein geeign
 
 Wer gentechnisch veränderte Organismen oder Erzeugnisse, die aus solchen hergestellt wurden, in Verkehr bringt, muss:
 
-- a. schriftlich den entsprechenden Erkennungsmarker nach dem Anhang der Verordnung (EG) Nr. 65/2004 der Kommission vom 14. Januar 2004[^21] über ein System für die Entwicklung und Zuweisung spezifischer Erkennungsmarker für genetisch veränderte Organismen oder, wenn dieser fehlt, die Identität der Organismen unter Angabe der wesentlichen Eigenschaften und Merkmale mitteilen, sofern die Organismen und die Erzeugnisse nach Artikel 10 zu kennzeichnen sind;
+- a. schriftlich den entsprechenden Erkennungsmarker nach dem Anhang der Verordnung (EG) Nr. 65/2004 der Kommission vom 14. Januar 2004[^23] über ein System für die Entwicklung und Zuweisung spezifischer Erkennungsmarker für genetisch veränderte Organismen oder, wenn dieser fehlt, die Identität der Organismen unter Angabe der wesentlichen Eigenschaften und Merkmale mitteilen, sofern die Organismen und die Erzeugnisse nach Artikel 10 zu kennzeichnen sind;
 - b. den Namen und die Adresse der Person, bei der weitere Informationen verlangt werden können, angeben;
 - c. alle weiteren relevanten Informationen, die von der eigenen Lieferantin oder vom eigenen Lieferanten stammen, weitergeben, insbesondere solche über die Eigenschaften der Organismen, soweit sie für den Schutz der Produktion von Erzeugnissen ohne gentechnisch veränderte Organismen von Bedeutung sind, und solche über den Umgang in der Umwelt, damit die Vorschriften über den Schutz der Produktion von Erzeugnissen ohne gentechnisch veränderte Organismen nicht verletzt werden.
 
@@ -247,9 +247,9 @@ Von der Sicherstellungspflicht sind befreit:
 - a. der Bund sowie seine öffentlich-rechtlichen Körperschaften und Anstalten;
 - b. die Kantone sowie ihre öffentlich-rechtlichen Körperschaften und Anstalten, sofern die Kantone für deren Verbindlichkeiten haften.
 
-<sup>6</sup> Die Person, welche die Haftpflicht sicherstellt, muss Beginn, Aussetzen und Aufhören der Sicherstellung der zuständigen Vollzugsbehörde melden.[^22]
+<sup>6</sup> Die Person, welche die Haftpflicht sicherstellt, muss Beginn, Aussetzen und Aufhören der Sicherstellung der zuständigen Vollzugsbehörde melden.[^24]
 
-<sup>7</sup> Aussetzen und Aufhören der Sicherstellung werden, sofern diese nicht vorher durch eine andere Sicherstellung ersetzt wurde, erst 60 Tage nach Eingang der Meldung bei der zuständigen Vollzugsbehörde wirksam.[^23]
+<sup>7</sup> Aussetzen und Aufhören der Sicherstellung werden, sofern diese nicht vorher durch eine andere Sicherstellung ersetzt wurde, erst 60 Tage nach Eingang der Meldung bei der zuständigen Vollzugsbehörde wirksam.[^25]
 
 ## 3. Abschnitt: Anforderungen an den Umgang mit pathogenen Organismen
 
@@ -266,7 +266,7 @@ Der Umgang mit pathogenen Organismen in der Umwelt muss so erfolgen, dass dadurc
 - e. der Stoffhaushalt der Umwelt nicht schwerwiegend oder dauerhaft beeinträchtigt wird;
 - f. wichtige Funktionen des betroffenen Ökosystems, insbesondere die Fruchtbarkeit des Bodens, nicht schwerwiegend oder dauerhaft beeinträchtigt werden.
 
-<sup>2</sup> Mit pathogenen Organismen, die nach Artikel 6 ESV[^24] der Gruppe 3 oder 4 zugeordnet werden oder die invasiv sind, darf in der Umwelt nicht direkt umgegangen werden; vorbehalten bleibt ihr primärer Nachweis nach Artikel 5*a* ESV.[^25]
+<sup>2</sup> Mit pathogenen Organismen, die nach Artikel 6 ESV[^26] der Gruppe 3 oder 4 zugeordnet werden oder die invasiv sind, darf in der Umwelt nicht direkt umgegangen werden; vorbehalten bleibt ihr primärer Nachweis nach Artikel 5*a* ESV.[^27]
 
 ###### Art. 13 Schutz besonders empfindlicher oder schützenswerter Lebensräume vor pathogenen Organismen
 
@@ -306,9 +306,9 @@ Von der Sicherstellungspflicht sind befreit:
 - a. der Bund sowie seine öffentlich-rechtlichen Körperschaften und Anstalten;
 - b. die Kantone sowie ihre öffentlich-rechtlichen Körperschaften und Anstalten, sofern die Kantone für deren Verbindlichkeiten haften.
 
-<sup>6</sup> Die Person, welche die Haftpflicht sicherstellt, muss Beginn, Aussetzen und Aufhören der Sicherstellung der zuständigen Vollzugsbehörde melden.[^26]
+<sup>6</sup> Die Person, welche die Haftpflicht sicherstellt, muss Beginn, Aussetzen und Aufhören der Sicherstellung der zuständigen Vollzugsbehörde melden.[^28]
 
-<sup>7</sup> Aussetzen und Aufhören der Sicherstellung werden, sofern diese nicht vorher durch eine andere Sicherstellung ersetzt wurde, erst 60 Tage nach Eingang der Meldung bei der zuständigen Vollzugsbehörde wirksam.[^27]
+<sup>7</sup> Aussetzen und Aufhören der Sicherstellung werden, sofern diese nicht vorher durch eine andere Sicherstellung ersetzt wurde, erst 60 Tage nach Eingang der Meldung bei der zuständigen Vollzugsbehörde wirksam.[^29]
 
 ## 4. Abschnitt: Anforderungen an den Umgang mit gebietsfremden Organismen
 
@@ -325,13 +325,13 @@ Der Umgang mit gebietsfremden Organismen in der Umwelt muss so erfolgen, dass da
 - e. der Stoffhaushalt der Umwelt nicht schwerwiegend oder dauerhaft beeinträchtigt wird;
 - f. wichtige Funktionen des betroffenen Ökosystems, insbesondere die Fruchtbarkeit des Bodens, nicht schwerwiegend oder dauerhaft beeinträchtigt werden.
 
-<sup>2</sup> Mit invasiven gebietsfremden Organismen nach Anhang 2.1 darf in der Umwelt nicht direkt umgegangen werden; ausgenommen sind Massnahmen, die deren Bekämpfung dienen. Das BAFU kann im Einzelfall eine Ausnahmebewilligung für den direkten Umgang in der Umwelt erteilen, wenn die Gesuchstellerin oder der Gesuchsteller nachweist, dass sie oder er alle erforderlichen Massnahmen zur Einhaltung von Absatz 1 ergriffen hat.[^28]
+<sup>2</sup> Mit invasiven gebietsfremden Organismen nach Anhang 2.1 darf in der Umwelt nicht direkt umgegangen werden; ausgenommen sind Massnahmen, die deren Bekämpfung dienen. Das BAFU kann im Einzelfall eine Ausnahmebewilligung für den direkten Umgang in der Umwelt erteilen, wenn die Gesuchstellerin oder der Gesuchsteller nachweist, dass sie oder er alle erforderlichen Massnahmen zur Einhaltung von Absatz 1 ergriffen hat.[^30]
 
-<sup>2bis</sup> Invasive gebietsfremde Organismen nach Anhang 2.2 dürfen nicht für den direkten Umgang in der Umwelt in Verkehr gebracht werden.[^29]
+<sup>2bis</sup> Invasive gebietsfremde Organismen nach Anhang 2.2 dürfen nicht für den direkten Umgang in der Umwelt in Verkehr gebracht werden.[^31]
 
-<sup>3</sup> Abgetragener Boden, der mit invasiven gebietsfremden Organismen nach Anhang 2.1 belastet ist, muss am Entnahmeort verwertet oder so entsorgt werden, dass eine Weiterverbreitung dieser Organismen ausgeschlossen ist.[^30]
+<sup>3</sup> Abgetragener Boden, der mit invasiven gebietsfremden Organismen nach Anhang 2.1 belastet ist, muss am Entnahmeort verwertet oder so entsorgt werden, dass eine Weiterverbreitung dieser Organismen ausgeschlossen ist.[^32]
 
-<sup>4</sup> Vorbehalten bleiben die Regelungen der Wald-, Fischerei- und Jagdgesetzgebung.[^31]
+<sup>4</sup> Vorbehalten bleiben die Regelungen der Wald-, Fischerei- und Jagdgesetzgebung.[^33]
 
 ###### Art. 16 Schutz besonders empfindlicher oder schützenswerter Lebensräume vor gebietsfremden Organismen
 
@@ -343,7 +343,7 @@ Der Umgang mit gebietsfremden Organismen in der Umwelt muss so erfolgen, dass da
 
 ## 1. Abschnitt: Freisetzungsversuche
 
-###### Art. 17[^32] Bewilligungspflicht
+###### Art. 17[^34] Bewilligungspflicht
 
 Eine Bewilligung des BAFU benötigt, wer folgende Organismen im Versuch freisetzen will:
 
@@ -377,7 +377,7 @@ Das Gesuch muss insbesondere folgende Unterlagen enthalten:
   - 1. Angaben zum Ziel und zum Kontext des Versuchs,
   - 2. Begründung, warum die angestrebten Erkenntnisse nicht durch Versuche im geschlossenen System gewonnen werden können,
   - 3. Darstellung der zu erwartenden neuen wissenschaftlichen Ergebnisse über die Auswirkungen auf Menschen, Tiere, Umwelt, biologische Vielfalt und deren nachhaltige Nutzung sowie über die Wirksamkeit von Sicherheitsmassnahmen, die dank dem Versuch gewonnen werden können;
-- b. ein technisches Dossier mit den Angaben nach Anhang IIIA oder IIIB der Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001[^33] über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates, jedoch ohne Ausführungen zu den Überwachungsplänen;
+- b. ein technisches Dossier mit den Angaben nach Anhang IIIA oder IIIB der Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001[^35] über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates, jedoch ohne Ausführungen zu den Überwachungsplänen;
 - c.
   die Ergebnisse früherer Versuche, insbesondere:
   - 1. Ergebnisse von Vorversuchen im geschlossenen System, die der Abklärung der biologischen Sicherheit dienten,
@@ -507,7 +507,7 @@ Die Bewilligungsinhaberin oder der Bewilligungsinhaber muss dem BAFU spätestens
 
 ## 2. Abschnitt: Inverkehrbringen
 
-###### Art. 25[^34] Bewilligungspflicht
+###### Art. 25[^36] Bewilligungspflicht
 
 Eine Bewilligung benötigt, wer folgende Organismen für den Umgang in der Umwelt erstmals oder für eine neue Verwendung in Verkehr bringen will:
 
@@ -521,25 +521,25 @@ Die Bewilligung nach Artikel 25 wird, je nach Produkt, von einer der folgenden B
 
 | Produkt | Bewilligungsbehörde | massgebliches Bewilligungsverfahren |
 |---|---|---|
-| a.Arzneimittel | Schweizerisches <br>Heilmittelinstitut | Arzneimittelverordnung vom <br>21. September 2018[^35] |
-| b.Lebensmittel, Zusatzstoffe <br>und Verarbeitungshilfsstoffe | Bundesamt für <br>Lebensmittelsicherheit und Veterinär-<br>wesen (BLV)[^36] | Lebensmittel- und Gebrauchsgegenständeverordnung vom <br>23. November 2005[^37] |
+| a.Arzneimittel | Schweizerisches <br>Heilmittelinstitut | Arzneimittelverordnung vom <br>21. September 2018[^37] |
+| b.Lebensmittel, Zusatzstoffe <br>und Verarbeitungshilfsstoffe | Bundesamt für <br>Lebensmittelsicherheit und Veterinär-<br>wesen (BLV)[^38] | Lebensmittel- und Gebrauchsgegenständeverordnung vom <br>23. November 2005[^39] |
 | c.pflanzliches <br>Vermehrungsmaterial für <br>ausschliesslich <br>forstwirtschaftliche <br>Verwendungen | BAFU | Freisetzungsverordnung vom <br>10. September 2008 |
-| d.[^38]pflanzliches Vermehrungsmaterial für alle übrigen Verwendungen | BLW | Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^39] |
-| e.[^40]Pflanzenschutzmittel | BLV | Pflanzenschutzmittelverordnung vom 12. Mai 2010[^41] |
-| f.Dünger | BLW | Dünger-Verordnung vom <br>10. Januar 2001[^42] |
-| g.Futtermittel | BLW | Futtermittel-Verordnung vom <br>26. Mai 1999[^43] |
-| h.[^44]… |  |  |
-| i.[^45]… |  |  |
-| j. Biozidprodukte | BAG | Biozidprodukteverordnung vom 18. Mai 2005[^46] |
+| d.[^40]pflanzliches Vermehrungsmaterial für alle übrigen Verwendungen | BLW | Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^41] |
+| e.[^42] Pflanzenschutzmittel <br>und Nützlinge | BLV | PSMV[^43] |
+| f.Dünger | BLW | Dünger-Verordnung vom <br>10. Januar 2001[^44] |
+| g.Futtermittel | BLW | Futtermittel-Verordnung vom <br>26. Mai 1999[^45] |
+| h.[^46]… |  |  |
+| i.[^47]… |  |  |
+| j. Biozidprodukte | BAG | Biozidprodukteverordnung vom 18. Mai 2005[^48] |
 | k.alle übrigen Produkte | BAFU | Freisetzungsverordnung vom 10. September 2008 |
 
 ###### Art. 27 Ausnahmen von der Bewilligungspflicht
 
 Keine Bewilligung ist erforderlich für das Inverkehrbringen von:
 
-- a. pflanzlichem Vermehrungsmaterial nach Artikel 14*a* der Saatgut-Verordnung vom 7. Dezember 1998[^47];
-- b. Futtermitteln nach Artikel 21*b* der Futtermittel-Verordnung vom 26. Mai 1999[^48];
-- c. Lebensmitteln, sofern die Voraussetzungen nach Artikel 23 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005[^49] erfüllt sind.
+- a. pflanzlichem Vermehrungsmaterial nach Artikel 14*a* der Saatgut-Verordnung vom 7. Dezember 1998[^49];
+- b. Futtermitteln nach Artikel 21*b* der Futtermittel-Verordnung vom 26. Mai 1999[^50];
+- c. Lebensmitteln, sofern die Voraussetzungen nach Artikel 23 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005[^51] erfüllt sind.
 
 ###### Art. 28 Bewilligungsgesuch für das Inverkehrbringen gentechnisch <br>veränderter Organismen
 
@@ -549,7 +549,7 @@ Keine Bewilligung ist erforderlich für das Inverkehrbringen von:
 
 Das Gesuch muss insbesondere folgende Angaben enthalten:
 
-- a. ein technisches Dossier mit den Angaben nach den Anhängen IIIA beziehungsweise IIIB und IV der Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001[^50] über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates;
+- a. ein technisches Dossier mit den Angaben nach den Anhängen IIIA beziehungsweise IIIB und IV der Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001[^52] über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates;
 - b. die Ergebnisse früherer Untersuchungen mit den gleichen Organismen betreffend Gefährdungen oder Beeinträchtigungen des Menschen oder der Umwelt, insbesondere solche Untersuchungen in geschlossenen Systemen und allenfalls im Freiland;
 - c. soweit verfügbar, allfällige Bewilligungen und Beurteilungen schweizerischer und ausländischer Behörden zu Freisetzungsversuchen und zum Inverkehrbringen bezüglich der gleichen Organismen;
 - d. eine Risikoermittlung und -bewertung nach Anhang 4;
@@ -560,9 +560,9 @@ Das Gesuch muss insbesondere folgende Angaben enthalten:
 - f. eine Interessenabwägung nach Artikel 8 GTG, die zeigt, dass durch die gentechnische Veränderung des Erbmaterials bei Tieren und Pflanzen die Würde der Kreatur nicht missachtet worden ist;
 - g. einen Vorschlag für die Kennzeichnung (Art. 10), die Information der Abnehmerinnen und Abnehmer (Art. 5) sowie für die allfällige Verpackung der Organismen;
 - h. den Nachweis, dass die Sicherstellungspflichten erfüllt sind;
-- i.[^51] für Organismen, die genutzte genetische Ressourcen sind oder deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, die Registernummer gemäss Artikel 4 Absatz 3 oder 8 Absatz 5 der Nagoya-Verordnung vom 11. Dezember 2015[^52].
+- i.[^53] für Organismen, die genutzte genetische Ressourcen sind oder deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, die Registernummer gemäss Artikel 4 Absatz 3 oder 8 Absatz 5 der Nagoya-Verordnung vom 11. Dezember 2015[^54].
 
-<sup>3</sup> <sup></sup>In der Dokumentation der Ergebnisse früherer Untersuchungen nach Absatz 2 Buchstabe b kann auf Daten oder Ergebnisse einer anderen Gesuchstellerin oder eines anderen Gesuchstellers verwiesen werden, sofern diese oder dieser schriftlich zugestimmt hat.
+<sup>3<sup></sup></sup> In der Dokumentation der Ergebnisse früherer Untersuchungen nach Absatz 2 Buchstabe b kann auf Daten oder Ergebnisse einer anderen Gesuchstellerin oder eines anderen Gesuchstellers verwiesen werden, sofern diese oder dieser schriftlich zugestimmt hat.
 
 ###### Art. 29 Bewilligungsgesuch für das Inverkehrbringen <br>pathogener Organismen
 
@@ -582,7 +582,7 @@ Das Gesuch muss insbesondere folgende Angaben enthalten:
   - 2. Dauer und Häufigkeit der Überwachung;
 - f. einen Vorschlag für die Information der Abnehmerinnen und Abnehmer (Art. 5) sowie für die allfällige Verpackung der Organismen;
 - g. den Nachweis, dass die Sicherstellungspflichten erfüllt sind;
-- h.[^53] für Organismen, die genutzte genetische Ressourcen sind oder deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, die Registernummer gemäss Artikel 4 Absatz 3 oder 8 Absatz 5 der Nagoya-Verordnung vom 11. Dezember 2015<sup>[^54]</sup>.
+- h.[^55] für Organismen, die genutzte genetische Ressourcen sind oder deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, die Registernummer gemäss Artikel 4 Absatz 3 oder 8 Absatz 5 der Nagoya-Verordnung vom 11. Dezember 2015<sup>[^56]</sup>.
 
 <sup>3</sup> In der Dokumentation der Ergebnisse früherer Untersuchungen nach Absatz 2 Buchstabe b kann auf Daten oder Ergebnisse einer anderen Gesuchstellerin oder eines anderen Gesuchstellers verwiesen werden, sofern diese oder dieser schriftlich zugestimmt hat.
 
@@ -603,7 +603,7 @@ Das Gesuch muss insbesondere folgende Angaben enthalten:
   - 1. Art, Spezifität, Empfindlichkeit und Verlässlichkeit der Methoden,
   - 2. Dauer und Häufigkeit der Überwachung;
 - f. einen Vorschlag für die Information der Abnehmerinnen und Abnehmer (Art. 5) sowie für die allfällige Verpackung der Organismen;
-- g.[^55] für Organismen, die genutzte genetische Ressourcen sind oder deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, die Registernummer gemäss Artikel 4 Absatz 3 oder 8 Absatz 5 der Nagoya-Verordnung vom 11. Dezember 2015<sup>[^56]</sup>.
+- g.[^57] für Organismen, die genutzte genetische Ressourcen sind oder deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, die Registernummer gemäss Artikel 4 Absatz 3 oder 8 Absatz 5 der Nagoya-Verordnung vom 11. Dezember 2015<sup>[^58]</sup>.
 
 <sup>3</sup> In der Dokumentation der Ergebnisse früherer Untersuchungen nach Absatz 2 Buchstabe b kann auf Daten oder Ergebnisse einer anderen Gesuchstellerin oder eines anderen Gesuchstellers verwiesen werden, sofern diese oder dieser schriftlich zugestimmt hat.
 
@@ -622,7 +622,7 @@ Das Gesuch muss insbesondere folgende Angaben enthalten:
 Wer gentechnisch veränderte Organismen, die zum Inverkehrbringen zugelassen sind, direkt in die Umwelt ausbringt, muss dem BAFU spätestens zwei Wochen nach dem Ausbringen melden:
 
 - a. Namen und Adresse;
-- b. den Erkennungsmarker des gentechnisch veränderten Organismus nach dem Anhang der Verordnung (EG) Nr. 65/2004 der Kommission vom 14. Januar 2004[^57] über ein System für die Entwicklung und Zuweisung spezifischer Erkennungsmarker für genetisch veränderte Organismen oder, wenn dieser fehlt, die Identität des Organismus unter Angabe der wesentlichen Eigenschaften und Merkmale;
+- b. den Erkennungsmarker des gentechnisch veränderten Organismus nach dem Anhang der Verordnung (EG) Nr. 65/2004 der Kommission vom 14. Januar 2004[^59] über ein System für die Entwicklung und Zuweisung spezifischer Erkennungsmarker für genetisch veränderte Organismen oder, wenn dieser fehlt, die Identität des Organismus unter Angabe der wesentlichen Eigenschaften und Merkmale;
 - c. die Grundstücke, wo die Organismen ausgebracht werden;
 - d. den Zeitrahmen, insbesondere Beginn und Ende des Ausbringens der Organismen;
 - e. die Art der Verwendung und des Ausbringens der Organismen.
@@ -664,7 +664,7 @@ Es publiziert den Eingang des Gesuchs im Bundesblatt, sobald das Gesuch vollstä
 - a. am Sitz des BAFU;
 - b. in der Gemeinde, in welcher der Freisetzungsversuch stattfinden soll.
 
-<sup>3</sup> Wer nach den Vorschriften des Bundesgesetzes vom 20. Dezember 1968[^58] über das Verwaltungsverfahren Parteirechte beansprucht, muss während der Auflagefrist schriftlich, mit Angaben zur Parteistellung, Einsprache erheben.
+<sup>3</sup> Wer nach den Vorschriften des Bundesgesetzes vom 20. Dezember 1968[^60] über das Verwaltungsverfahren Parteirechte beansprucht, muss während der Auflagefrist schriftlich, mit Angaben zur Parteistellung, Einsprache erheben.
 
 <sup>4</sup> Während der Auflagefrist kann zudem jede weitere Person zu den Akten schriftlich Stellung nehmen.
 
@@ -797,7 +797,7 @@ Die Bewilligungsbehörde bewilligt das Inverkehrbringen unter Berücksichtigung 
   - 1. die Produktion von Erzeugnissen ohne gentechnisch veränderte Organismen (Art. 9) sowie die Wahlfreiheit der Konsumentinnen und Konsumenten nicht beeinträchtigt werden,
   - 2. die Beurteilung des Gesuchs, insbesondere aufgrund der Interessenabwägung nach Artikel 8 GTG, ergibt, dass die Würde der Kreatur bei den verwendeten Tieren oder Pflanzen durch die gentechnische Veränderung nicht missachtet worden ist;
 - d. das Inverkehrbringen nach den vom BAG und vom BAFU sowie gegebenenfalls nach den vom BLV und vom BLW zu vollziehenden Gesetzen zulässig ist und diese Ämter deshalb dem Inverkehrbringen zustimmen;
-- e.[^59] für Organismen, die genutzte genetische Ressourcen sind oder deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, die Meldepflicht gemäss Artikel 4 oder 8 Absatz 3 der Nagoya-Verordnung vom 11. Dezember 2015<sup>[^60]</sup> eingehalten worden ist.
+- e.[^61] für Organismen, die genutzte genetische Ressourcen sind oder deren Entwicklung auf genutzten genetischen Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, die Meldepflicht gemäss Artikel 4 oder 8 Absatz 3 der Nagoya-Verordnung vom 11. Dezember 2015<sup>[^62]</sup> eingehalten worden ist.
 
 <sup>2</sup>
 
@@ -844,16 +844,16 @@ Es kann:
 
 Die nachträgliche Kontrolle (Marktüberwachung) wird durchgeführt:
 
-- a. bei Arzneimitteln nach dem Heilmittelgesetz vom 15. Dezember 2000[^61];
-- b. bei Lebensmitteln und Gebrauchsgegenständen nach dem Lebensmittelgesetz vom 9. Oktober 1992[^62];
-- c. bei pflanzlichem Vermehrungsmaterial für ausschliesslich forstwirtschaftliche Verwendungen nach der Waldverordnung vom 30. November 1992[^63];
-- d. bei pflanzlichem Vermehrungsmaterial für alle übrigen Verwendungen nach der Saatgut-Verordnung vom 7. Dezember 1998[^64];
-- e. bei Pflanzenschutzmitteln nach der Pflanzenschutzmittelverordnung vom 18. Mai 2005[^65];
-- f. bei Düngern nach der Dünger-Verordnung vom 10. Januar 2001[^66];
-- g. bei Futtermitteln nach der Futtermittel-Verordnung vom 26. Mai 1999[^67];
+- a. bei Arzneimitteln nach dem Heilmittelgesetz vom 15. Dezember 2000[^63];
+- b. bei Lebensmitteln und Gebrauchsgegenständen nach dem Lebensmittelgesetz vom 9. Oktober 1992[^64];
+- c. bei pflanzlichem Vermehrungsmaterial für ausschliesslich forstwirtschaftliche Verwendungen nach der Waldverordnung vom 30. November 1992[^65];
+- d. bei pflanzlichem Vermehrungsmaterial für alle übrigen Verwendungen nach der Saatgut-Verordnung vom 7. Dezember 1998[^66];
+- e.[^67] bei Pflanzenschutzmitteln nach der PSMV[^68];
+- f. bei Düngern nach der Dünger-Verordnung vom 10. Januar 2001[^69];
+- g. bei Futtermitteln nach der Futtermittel-Verordnung vom 26. Mai 1999[^70];
 - h. bei immunologischen Arzneimitteln für den tierärztlichen Gebrauch nach dem Heilmittelgesetz vom 15. Dezember 2000;
-- i.[^68] …
-- j. bei Biozidprodukten nach der Biozidprodukteverordnung vom 18. Mai 2005[^69].
+- i.[^71] …
+- j. bei Biozidprodukten nach der Biozidprodukteverordnung vom 18. Mai 2005[^72].
 
 <sup>2</sup> Die zuständige Behörde informiert das BAFU und das BAG über die von ihr erlassenen Verfügungen, falls Bestimmungen dieser Verordnung betroffen sind.
 
@@ -872,7 +872,7 @@ Sie kontrollieren anhand von Stichproben oder auf Ersuchen des BAFU insbesondere
 - a. die Vorschriften über die Information der Abnehmerinnen und Abnehmer (Art. 5) eingehalten werden;
 - b. das Inverkehrbringen gentechnisch veränderter oder pathogener Organismen bewilligt ist;
 - c. der Umgang mit bestimmten Organismen nicht verboten ist;
-- c<sup>bis</sup>.[^70] das Inverkehrbringen bestimmter Organismen nicht verboten ist;
+- c<sup>bis</sup>.[^73] das Inverkehrbringen bestimmter Organismen nicht verboten ist;
 - d. die mit der Bewilligung für das Inverkehrbringen verknüpften Bedingungen und Auflagen eingehalten werden;
 - e. gentechnisch veränderte Organismen richtig gekennzeichnet sind (Art. 10);
 - f. die vom BAFU nach Absatz 4 angeordneten Massnahmen befolgt werden.
@@ -885,7 +885,7 @@ Sie kontrollieren anhand von Stichproben oder auf Ersuchen des BAFU insbesondere
 
 <sup>6</sup> Ergibt die Kontrolle, dass Bestimmungen dieser Verordnung verletzt werden, so muss die verantwortliche Person die Kosten der Kontrolle tragen. Die kontrollierende Behörde stellt ihr die Rechnung direkt zu.
 
-###### Art. 48a[^71] Vollzug durch das Bundesamt für Zoll und Grenzsicherheit bei verbotenen invasiven gebietsfremden Organismen
+###### Art. 48a[^74] Vollzug durch das Bundesamt für Zoll und Grenzsicherheit bei verbotenen invasiven gebietsfremden Organismen
 
 <sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) überwacht, ob bei der Einfuhr von Organismen die Pflichten nach Artikel 15 Absätze 2 und 2<sup>bis</sup> eingehalten werden; es führt zu diesem Zweck in Absprache mit dem BAFU zeitlich befristete physische Kontrollen durch.
 
@@ -922,7 +922,7 @@ Zu diesem Zweck sorgt es bei Bedarf für:
 
 <sup>3</sup> Es verwendet für das Monitoring so weit wie möglich Daten bestehender Monitoringsysteme im Umwelt- und Landwirtschaftsbereich und prüft zudem besondere Beobachtungen Dritter.
 
-<sup>4</sup> Die für den Vollzug dieser Verordnung zuständigen eidgenössischen und kantonalen Stellen teilen dem BAFU auf Anfrage die erforderlichen Daten mit; insbesondere teilt das BLW die Daten aufgrund der Verordnung vom 23. Oktober 2013[^72] über Informationssysteme im Bereich der Landwirtschaft, der Direktzahlungsverordnung vom 23. Oktober 2013[^73], der Bio-Verordnung vom 22. September 1997[^74] und der Verordnung vom 7. Dezember 1998[^75] über die Beurteilung der Nachhaltigkeit in der Landwirtschaft mit.[^76]
+<sup>4</sup> Die für den Vollzug dieser Verordnung zuständigen eidgenössischen und kantonalen Stellen teilen dem BAFU auf Anfrage die erforderlichen Daten mit; insbesondere teilt das BLW die Daten aufgrund der Verordnung vom 23. Oktober 2013[^75] über Informationssysteme im Bereich der Landwirtschaft, der Direktzahlungsverordnung vom 23. Oktober 2013[^76], der Bio-Verordnung vom 22. September 1997[^77] und der Verordnung vom 7. Dezember 1998[^78] über die Beurteilung der Nachhaltigkeit in der Landwirtschaft mit.[^79]
 
 <sup>5</sup>
 
@@ -1002,9 +1002,9 @@ Wer den Behörden Gesuchsunterlagen einreicht, muss:
 
 ###### Art. 57
 
-<sup>1</sup> Für Verfügungen und Dienstleistungen des BAFU werden Gebühren nach der Gebührenverordnung BAFU vom 3. Juni 2005[^77] erhoben.
+<sup>1</sup> Für Verfügungen und Dienstleistungen des BAFU werden Gebühren nach der Gebührenverordnung BAFU vom 3. Juni 2005[^80] erhoben.
 
-<sup>2</sup> Für Stellungnahmen von Bundesämtern, die im Rahmen des Erlasses von Verfügungen und der Erbringung von Dienstleistungen durch das BAFU diesem eine Stellungnahme einreichen, wird eine Gebühr nach Artikel 8 der Allgemeinen Gebührenverordnung vom 8. September 2004[^78] erhoben.
+<sup>2</sup> Für Stellungnahmen von Bundesämtern, die im Rahmen des Erlasses von Verfügungen und der Erbringung von Dienstleistungen durch das BAFU diesem eine Stellungnahme einreichen, wird eine Gebühr nach Artikel 8 der Allgemeinen Gebührenverordnung vom 8. September 2004[^81] erhoben.
 
 ## 7. Abschnitt: Weitere Aufgaben des BAFU und des UVEK
 
@@ -1014,7 +1014,7 @@ Wer den Behörden Gesuchsunterlagen einreicht, muss:
 
 <sup>2</sup> Es sorgt zusammen mit dem BAG dafür, dass periodisch Veranstaltungen zur Aus- und Weiterbildung von Personen durchgeführt werden, die Aufgaben nach dieser Verordnung erfüllen.
 
-###### Art. 59[^79] Änderung der Listen der Anhänge 2.1 und 2.2
+###### Art. 59[^82] Änderung der Listen der Anhänge 2.1 und 2.2
 
 Das UVEK passt nach Anhörung der betroffenen Bundesstellen, der Kantone sowie der weiteren betroffenen Kreise die Listen der Anhänge 2.1 und 2.2 an, wenn es zu neuen Erkenntnissen über die Invasivität gebietsfremder Organismen gelangt.
 
@@ -1022,7 +1022,7 @@ Das UVEK passt nach Anhörung der betroffenen Bundesstellen, der Kantone sowie d
 
 ###### Art. 60 Aufhebung bisherigen Rechts
 
-Die Freisetzungsverordnung vom 25. August 1999[^80] wird aufgehoben.
+Die Freisetzungsverordnung vom 25. August 1999[^83] wird aufgehoben.
 
 ###### Art. 61 Änderung bisherigen Rechts
 
@@ -1492,7 +1492,7 @@ Anhang 5
 
 # Änderung bisherigen Rechts
 
-…[^81]
+…[^84]
 
 [^1]: SR 814.01
 [^2]: SR 814.91
@@ -1501,77 +1501,80 @@ Anhang 5
 [^5]: SR 814.912
 [^6]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
 [^7]: SR 832.321
-[^8]: [AS 2005 3035, 4097, 5211; 2006 4851; 2007 821 Ziff. III, 1469 Anhang 4 Ziff. 54, 1843, 4541, 6291; 2008 2155, 4377 Anhang 5 Ziff. 11, 5271; 2009 401 Anhang Ziff. 3 2845; 2010 2101, 3845. AS 2010 2331 Art. 84]. Siehe heute: die V vom 12. Mai 2010 (SR 916.161).
-[^9]: SR 813.12
-[^10]: Fassung gemäss Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
-[^11]: SR 916.20
-[^12]: Eingefügt durch Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
-[^13]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
-[^14]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
+[^8]: Fassung gemäss Anhang 10 Ziff. II 6 der Pflanzenschutzmittelverordnung vom 20. Aug. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 565).
+[^9]: SR 916.161
+[^10]: SR 813.12
+[^11]: Fassung gemäss Anhang 10 Ziff. II 6 der Pflanzenschutzmittelverordnung vom 20. Aug. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 565).
+[^12]: Fassung gemäss Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
+[^13]: SR 916.20
+[^14]: Eingefügt durch Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
 [^15]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
-[^16]: Aufgehoben durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, mit Wirkung seit 1. Juni 2012 (AS 2012 2777).
+[^16]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
 [^17]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
-[^18]: SR 814.912
-[^19]: Fassung gemäss Anhang Ziff. 3 der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4791).
-[^20]: SR 922.0
-[^21]: ABl. L 10 vom 16.1.2004, S. 5; der Text der Verordnung kann beim BAFU, 3003 Bern bezogen werden.
-[^22]: Eingefügt durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
-[^23]: Eingefügt durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
-[^24]: SR 814.912
-[^25]: Fassung gemäss Anhang Ziff. 2 der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
-[^26]: Eingefügt durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
-[^27]: Eingefügt durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
-[^28]: Fassung gemäss Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
-[^29]: Eingefügt durch Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
+[^18]: Aufgehoben durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, mit Wirkung seit 1. Juni 2012 (AS 2012 2777).
+[^19]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
+[^20]: SR 814.912
+[^21]: Fassung gemäss Anhang Ziff. 3 der V vom 4. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4791).
+[^22]: SR 922.0
+[^23]: ABl. L 10 vom 16.1.2004, S. 5; der Text der Verordnung kann beim BAFU, 3003 Bern bezogen werden.
+[^24]: Eingefügt durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
+[^25]: Eingefügt durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
+[^26]: SR 814.912
+[^27]: Fassung gemäss Anhang Ziff. 2 der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3131).
+[^28]: Eingefügt durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
+[^29]: Eingefügt durch Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
 [^30]: Fassung gemäss Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
-[^31]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
-[^32]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
-[^33]: ABl. L 106 vom 17.4.2001, S. 1; der Text der Richtlinie kann beim BAFU, 3003 Bern bezogen werden.
+[^31]: Eingefügt durch Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
+[^32]: Fassung gemäss Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
+[^33]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
 [^34]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
-[^35]: SR 812.212.21. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^36]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^37]: [AS 2005 5451; 2006 4909; 2007 1469 Anhang 4 Ziff. 47; 2008 789, 4377 Anhang 5 Ziff. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37, 5803 Anhang 2 Ziff. II 3; 2012 4713, 6809; 2013 3041 Ziff. I 7, 3669; 2014 1691 Anhang 3 Ziff. II 4, 2073 Anhang 11 Ziff. 3; 2015 5201 Anhang Ziff. II 2; 2016 277 Anhang Ziff. 5. AS 2017 283 Art. 94 Abs. 1]. Siehe heute die V vom 16. Dezember 2016 (SR 817.02).
-[^38]: Fassung gemäss Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
-[^39]: SR 916.151
-[^40]: Fassung gemäss Anhang Ziff. 2 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 760).
-[^41]: SR 916.161
-[^42]: [AS 2001 522; 2003 940 Anhang Ziff. 3, 4793 Ziff. I 7, 4923; 2005 2695 Ziff. II 18; 2007 6295; 2008 4377 Anhang 5 Ziff. 12; 2010 2631 Anhang Ziff. 3; 2011 2403, 2699 Anhang 8 Ziff. II 3; 2013 3971; 2015 1903Anhang 6 Ziff. 7; 2016 277 Anhang Ziff. 8; 2018 4205; 2020 5125 Anhang Ziff. 4; 2021 686; 2022 265 Anhang Ziff. 2. AS 2023 711]. Siehe heute: die V vom 1. November 2023 (SR 916.171).
-[^43]: [AS 1999 1780, 2748 Anhang 5 Ziff. 6; 2001 3294 Ziff. II 14; 2002 4065; 2003 4927; 2005 973, 2695 Ziff. II 19, 5555; 2007 4477 Ziff. IV 70; 2008 3655, 4377 Anhang 5 Ziff. 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011 (SR 916.307).
-[^44]: Aufgehoben durch Anhang Ziff. 3 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 723).
-[^45]: Aufgehoben durch Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 4209).
-[^46]: SR 813.12
-[^47]: SR 916.151
-[^48]: [AS 1999 1780, 2748 Anhang 5 Ziff. 6; 2001 3294 Ziff. II 14; 2002 4065; 2003 4927; 2005 973, 2695 Ziff. II 19, 5555; 2007 4477 Ziff. IV 70; 2008 3655, 4377 Anhang 5 Ziff. 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011 (SR 916.307).
-[^49]: [AS 2005 5451; 2006 4909; 2007 1469 Anhang 4 Ziff. 47; 2008 789, 4377 Anhang 5 Ziff. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37, 5803 Anhang 2 Ziff. II 3; 2012 4713, 6809; 2013 3041 Ziff. I 7, 3669; 2014 1691 Anhang 3 Ziff. II 4, 2073 Anhang 11 Ziff. 3; 2015 5201 Anhang Ziff. II 2; 2016 277 Anhang Ziff. 5. AS 2017 283 Art. 94 Abs. 1]. Siehe heute die V vom 16. Dezember 2016 (SR 817.02).
-[^50]: ABl. L 106 vom 17.4.2001, S. 1; der Text der Richtlinie kann beim BAFU, 3003 Bern bezogen werden.
-[^51]: Eingefügt durch Anhang Ziff. 4 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 277).
-[^52]: SR 451.61
+[^35]: ABl. L 106 vom 17.4.2001, S. 1; der Text der Richtlinie kann beim BAFU, 3003 Bern bezogen werden.
+[^36]: Fassung gemäss Anhang 5 Ziff. 10 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
+[^37]: SR 812.212.21. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^38]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^39]: [AS 2005 5451; 2006 4909; 2007 1469 Anhang 4 Ziff. 47; 2008 789, 4377 Anhang 5 Ziff. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37, 5803 Anhang 2 Ziff. II 3; 2012 4713, 6809; 2013 3041 Ziff. I 7, 3669; 2014 1691 Anhang 3 Ziff. II 4, 2073 Anhang 11 Ziff. 3; 2015 5201 Anhang Ziff. II 2; 2016 277 Anhang Ziff. 5. AS 2017 283 Art. 94 Abs. 1]. Siehe heute die V vom 16. Dezember 2016 (SR 817.02).
+[^40]: Fassung gemäss Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
+[^41]: SR 916.151
+[^42]: Fassung gemäss Anhang 10 Ziff. II 6 der Pflanzenschutzmittelverordnung vom 20. Aug. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 565).
+[^43]: SR 916.161
+[^44]: [AS 2001 522; 2003 940 Anhang Ziff. 3, 4793 Ziff. I 7, 4923; 2005 2695 Ziff. II 18; 2007 6295; 2008 4377 Anhang 5 Ziff. 12; 2010 2631 Anhang Ziff. 3; 2011 2403, 2699 Anhang 8 Ziff. II 3; 2013 3971; 2015 1903Anhang 6 Ziff. 7; 2016 277 Anhang Ziff. 8; 2018 4205; 2020 5125 Anhang Ziff. 4; 2021 686; 2022 265 Anhang Ziff. 2. AS 2023 711]. Siehe heute: die V vom 1. November 2023 (SR 916.171).
+[^45]: [AS 1999 1780, 2748 Anhang 5 Ziff. 6; 2001 3294 Ziff. II 14; 2002 4065; 2003 4927; 2005 973, 2695 Ziff. II 19, 5555; 2007 4477 Ziff. IV 70; 2008 3655, 4377 Anhang 5 Ziff. 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011 (SR 916.307).
+[^46]: Aufgehoben durch Anhang Ziff. 3 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 723).
+[^47]: Aufgehoben durch Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 4209).
+[^48]: SR 813.12
+[^49]: SR 916.151
+[^50]: [AS 1999 1780, 2748 Anhang 5 Ziff. 6; 2001 3294 Ziff. II 14; 2002 4065; 2003 4927; 2005 973, 2695 Ziff. II 19, 5555; 2007 4477 Ziff. IV 70; 2008 3655, 4377 Anhang 5 Ziff. 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011 (SR 916.307).
+[^51]: [AS 2005 5451; 2006 4909; 2007 1469 Anhang 4 Ziff. 47; 2008 789, 4377 Anhang 5 Ziff. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 Art. 37, 5803 Anhang 2 Ziff. II 3; 2012 4713, 6809; 2013 3041 Ziff. I 7, 3669; 2014 1691 Anhang 3 Ziff. II 4, 2073 Anhang 11 Ziff. 3; 2015 5201 Anhang Ziff. II 2; 2016 277 Anhang Ziff. 5. AS 2017 283 Art. 94 Abs. 1]. Siehe heute die V vom 16. Dezember 2016 (SR 817.02).
+[^52]: ABl. L 106 vom 17.4.2001, S. 1; der Text der Richtlinie kann beim BAFU, 3003 Bern bezogen werden.
 [^53]: Eingefügt durch Anhang Ziff. 4 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 277).
 [^54]: SR 451.61
 [^55]: Eingefügt durch Anhang Ziff. 4 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 277).
 [^56]: SR 451.61
-[^57]: ABl. L 10 vom 16.1.2004, S. 5; der Text der Verordnung kann beim BAFU, 3003 Bern bezogen werden.
-[^58]: SR 172.021
-[^59]: Eingefügt durch Anhang Ziff. 4 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 277).
-[^60]: SR 451.61
-[^61]: SR 812.21
-[^62]: [AS 1995 1469; 1996 1725 Anhang Ziff. 3; 1998 3033 Anhang Ziff. 5; 2001 2790 Anhang Ziff. 5; 2002 775; 2003 4803 Anhang Ziff. 6; 2005 971; 2006 2197 Anhang Ziff. 94, 2363 Ziff. II; 2008 785; 2011 5227 Ziff. I 2.8; 2013 3095 Anhang 1 Ziff. 3. AS 2017 249 Anhang Ziff. I]. Siehe heute: das BG vom 20. Juni 2014 (SR 817.0).
-[^63]: SR 921.01
-[^64]: SR 916.151
-[^65]: [AS 2005 3035, 4097, 5211; 2006 4851; 2007 821 Ziff. III, 1469 Anhang 4 Ziff. 54, 1843, 4541, 6291; 2008 2155, 4377 Anhang 5 Ziff. 11, 5271; 2009 401 Anhang Ziff. 3, 2845; 2010 2101, 3845. AS 2010 2331 Art. 84]. Siehe heute: die V vom 12. Mai 2010 (SR 916.161).
-[^66]: [AS 2001 522; 2003 940 Anhang Ziff. 3, 4793 Ziff. I 7, 4923; 2005 2695 Ziff. II 18; 2007 6295; 2008 4377 Anhang 5 Ziff. 12; 2010 2631 Anhang Ziff. 3; 2011 2403, 2699 Anhang 8 Ziff. II 3; 2013 3971; 2015 1903Anhang 6 Ziff. 7; 2016 277 Anhang Ziff. 8; 2018 4205; 2020 5125 Anhang Ziff. 4; 2021 686; 2022 265 Anhang Ziff. 2. AS 2023 711]. Siehe heute: die V vom 1. November 2023 (SR 916.171).
-[^67]: [AS 1999 1780, 2748 Anhang 5 Ziff. 6; 2001 3294 Ziff. II 14; 2002 4065; 2003 4927; 2005 973, 2695 Ziff. II 19, 5555; 2007 4477 Ziff. IV 70; 2008 3655, 4377 Anhang 5 Ziff. 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011 (SR 916.307).
-[^68]: Aufgehoben durch Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 4209).
-[^69]: SR 813.12
-[^70]: Eingefügt durch Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
-[^71]: Eingefügt durch Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
-[^72]: SR 919.117.71
-[^73]: SR 910.13
-[^74]: SR 910.18
-[^75]: SR 919.118
-[^76]: Fassung gemäss Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
-[^77]: SR 814.014
-[^78]: SR 172.041.1
-[^79]: Fassung gemäss Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
-[^80]: [AS 1999 2748; 2001 522 Anhang Ziff. 4, 1191 Art. 51 Ziff. 2, 3294 Ziff. II 9; 2003 4793 Ziff. I 2; 2004 4801 Art. 14; 2005 973 Ziff. II, 2603 Art. 8 Ziff. 1, 2695 Ziff. II 14, 3035 Art. 69 Ziff. 2; 2006 4705 Ziff. II 81]
-[^81]: Die Änderungen können unter AS 2008 4377 konsultiert werden.
+[^57]: Eingefügt durch Anhang Ziff. 4 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 277).
+[^58]: SR 451.61
+[^59]: ABl. L 10 vom 16.1.2004, S. 5; der Text der Verordnung kann beim BAFU, 3003 Bern bezogen werden.
+[^60]: SR 172.021
+[^61]: Eingefügt durch Anhang Ziff. 4 der Nagoya-Verordnung vom 11. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 277).
+[^62]: SR 451.61
+[^63]: SR 812.21
+[^64]: [AS 1995 1469; 1996 1725 Anhang Ziff. 3; 1998 3033 Anhang Ziff. 5; 2001 2790 Anhang Ziff. 5; 2002 775; 2003 4803 Anhang Ziff. 6; 2005 971; 2006 2197 Anhang Ziff. 94, 2363 Ziff. II; 2008 785; 2011 5227 Ziff. I 2.8; 2013 3095 Anhang 1 Ziff. 3. AS 2017 249 Anhang Ziff. I]. Siehe heute: das BG vom 20. Juni 2014 (SR 817.0).
+[^65]: SR 921.01
+[^66]: SR 916.151
+[^67]: Fassung gemäss Anhang 10 Ziff. II 6 der Pflanzenschutzmittelverordnung vom 20. Aug. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 565).
+[^68]: SR 916.161
+[^69]: [AS 2001 522; 2003 940 Anhang Ziff. 3, 4793 Ziff. I 7, 4923; 2005 2695 Ziff. II 18; 2007 6295; 2008 4377 Anhang 5 Ziff. 12; 2010 2631 Anhang Ziff. 3; 2011 2403, 2699 Anhang 8 Ziff. II 3; 2013 3971; 2015 1903Anhang 6 Ziff. 7; 2016 277 Anhang Ziff. 8; 2018 4205; 2020 5125 Anhang Ziff. 4; 2021 686; 2022 265 Anhang Ziff. 2. AS 2023 711]. Siehe heute: die V vom 1. November 2023 (SR 916.171).
+[^70]: [AS 1999 1780, 2748 Anhang 5 Ziff. 6; 2001 3294 Ziff. II 14; 2002 4065; 2003 4927; 2005 973, 2695 Ziff. II 19, 5555; 2007 4477 Ziff. IV 70; 2008 3655, 4377 Anhang 5 Ziff. 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011 (SR 916.307).
+[^71]: Aufgehoben durch Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 4209).
+[^72]: SR 813.12
+[^73]: Eingefügt durch Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
+[^74]: Eingefügt durch Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
+[^75]: SR 919.117.71
+[^76]: SR 910.13
+[^77]: SR 910.18
+[^78]: SR 919.118
+[^79]: Fassung gemäss Anhang 8 Ziff. 3 der Pflanzengesundheitsverordnung vom 31. Okt. 2018, in Kraft seit 1. Jan. 2020 (AS 2018 4209).
+[^80]: SR 814.014
+[^81]: SR 172.041.1
+[^82]: Fassung gemäss Ziff. I der V vom 1. März 2024, in Kraft seit 1. Sept. 2024 (AS 2024 116).
+[^83]: [AS 1999 2748; 2001 522 Anhang Ziff. 4, 1191 Art. 51 Ziff. 2, 3294 Ziff. II 9; 2003 4793 Ziff. I 2; 2004 4801 Art. 14; 2005 973 Ziff. II, 2603 Art. 8 Ziff. 1, 2695 Ziff. II 14, 3035 Art. 69 Ziff. 2; 2006 4705 Ziff. II 81]
+[^84]: Die Änderungen können unter AS 2008 4377 konsultiert werden.

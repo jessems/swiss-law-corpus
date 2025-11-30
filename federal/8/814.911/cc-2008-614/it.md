@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/614"
 title: "Ordinanza del 10 settembre 2008 sull'utilizzazione di organismi nell'ambiente (Ordinanza sull'emissione deliberata nell'ambiente, OEDA)"
 short: "OEDA"
 lang: "it"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2008-614-20240901-it-xml-3.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/614/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2008-614-20251201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’utilizzazione di organismi nell’ambiente
 
 (Ordinanza sull’emissione deliberata nell’ambiente, OEDA)
 
-del 10 settembre 2008 (Stato 1° settembre 2024)
+del 10 settembre 2008 (Stato 1° dicembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -44,18 +44,18 @@ ordina:
 
 Per la messa in commercio di organismi patogeni:
 
-- a. destinati ad essere impiegati come prodotti fitosanitari nell’agricoltura si applica l’ordinanza del 18 maggio 2005[^8] concernente l’emissione sul mercato di prodotti fitosanitari;
-- b. destinati ad essere impiegati come biocidi si applica l’ordinanza del 18 maggio 2005[^9] concernente l’emissione sul mercato e l’utilizzazione di biocidi.
+- a.[^8] destinati ad essere impiegati come prodotti fitosanitari nell’agricoltura si applica l’ordinanza del 20 agosto 2025[^9] sui prodotti fitosanitari (OPF);
+- b. destinati ad essere impiegati come biocidi si applica l’ordinanza del 18 maggio 2005[^10] concernente l’emissione sul mercato e l’utilizzazione di biocidi.
 
-<sup>5</sup> Per la messa in commercio di insetti, acari e nematodi alloctoni destinati ad essere impiegati come prodotti fitosanitari nell’agricoltura e per le emissioni sperimentali con tali organismi si applica l’ordinanza del 18 maggio 2005 sui prodotti fitosanitari.
+<sup>5</sup> Per la messa in commercio di organismi ausiliari ai sensi dell’articolo 4 capoverso 2 lettera b OPF per gli usi di cui all’articolo 3 capoverso 1 OPF e per le emissioni sperimentali con tali organismi si applica l’OPF.[^11]
 
 <sup>6</sup>
 
 La presente ordinanza non si applica all’utilizzazione di organismi:
 
 - a. negli esperimenti clinici sull’uomo;
-- b.[^10] menzionati nell’ordinanza emanata dal Dipartimento federale dell’economia, della formazione e della ricerca e dal Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) in virtù dell’articolo 4 capoverso 3 dell’ordinanza del 31 ottobre 2018[^11] sulla salute dei vegetali o per i quali i due citati Dipartimenti hanno delimitato una zona protetta in virtù dell’articolo 24 capoverso 2 dell’ordinanza sulla salute dei vegetali;
-- c.[^12] stabiliti come organismi da quarantena potenziali nell’ordinanza emanata dall’Ufficio federale dell’agricoltura (UFAG) o dall’Ufficio federale dell’ambiente (UFAM) in virtù dell’articolo 5 capoverso 2 dell’ordinanza sulla salute dei vegetali.
+- b.[^12] menzionati nell’ordinanza emanata dal Dipartimento federale dell’economia, della formazione e della ricerca e dal Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) in virtù dell’articolo 4 capoverso 3 dell’ordinanza del 31 ottobre 2018[^13] sulla salute dei vegetali o per i quali i due citati Dipartimenti hanno delimitato una zona protetta in virtù dell’articolo 24 capoverso 2 dell’ordinanza sulla salute dei vegetali;
+- c.[^14] stabiliti come organismi da quarantena potenziali nell’ordinanza emanata dall’Ufficio federale dell’agricoltura (UFAG) o dall’Ufficio federale dell’ambiente (UFAM) in virtù dell’articolo 5 capoverso 2 dell’ordinanza sulla salute dei vegetali.
 
 ###### Art. 3 Definizioni
 
@@ -64,15 +64,15 @@ La presente ordinanza non si applica all’utilizzazione di organismi:
 Ai sensi della presente ordinanza si intende per:
 
 - a. *organismi:* entità biologiche cellulari o non cellulari capaci di moltiplicarsi o di trasmettere materiale genetico, in particolare animali, piante e microrganismi; sono loro equiparati anche le miscele, gli oggetti e i prodotti che contengono tali entità;
-- b.[^13] *microrganismi*: entità microbiologiche, in particolare batteri, alghe, funghi, protozoi, virus e viroidi; sono loro equiparati le colture cellulari, i prioni e il materiale genetico biologicamente attivo;
+- b.[^15] *microrganismi*: entità microbiologiche, in particolare batteri, alghe, funghi, protozoi, virus e viroidi; sono loro equiparati le colture cellulari, i prioni e il materiale genetico biologicamente attivo;
 - c. *piccoli invertebrati:* artropodi, anellidi, nematodi e platelminti;
 - d. *organismi geneticamente modificati:*organismi il cui materiale genetico è stato modificato con tecniche di modificazione genetica secondo l’allegato 1 in un modo non riscontrabile in condizioni naturali in seguito a incrocio o a ricombinazione naturale, nonché organismi patogeni o alloctoni che sono al contempo geneticamente modificati;
-- e.[^14] *organismi patogeni*: organismi che possono causare malattie nell’uomo, negli animali e nelle piante addomesticati, nella flora e nella fauna selvatiche o in altri organismi, nonché organismi alloctoni che sono nel contempo patogeni;
-- f.[^15]
+- e.[^16] *organismi patogeni*: organismi che possono causare malattie nell’uomo, negli animali e nelle piante addomesticati, nella flora e nella fauna selvatiche o in altri organismi, nonché organismi alloctoni che sono nel contempo patogeni;
+- f.[^17]
   *organismi alloctoni*: organismi di una specie, sottospecie o unità tassonomica inferiore se:
   - 1. la loro area di diffusione naturale non comprende né la Svizzera né gli altri Stati membri dell’AELS e i Paesi membri dell’UE (senza territori d’oltremare), e
   - 2. non sono stati coltivati per un’utilizzazione nell’agricoltura o nell’orticoltura produttiva, al punto tale da ridurne le capacità di sopravvivenza in natura;
-- g.[^16] *...*
+- g.[^18] *...*
 - h. *organismi alloctoni invasivi*: organismi alloctoni che, notoriamente o presumibilmente, possono diffondersi in Svizzera e raggiungere una densità di popolazione tale da pregiudicare la diversità biologica e la sua utilizzazione sostenibile o mettere in pericolo l’uomo, gli animali o l’ambiente;
 - i. *utilizzazione degli organismi nell’ambiente*: qualsiasi attività intenzionale con organismi condotta all’esterno di ambienti confinati, in particolare l’impiego, la lavorazione, la moltiplicazione, la modificazione, l’attuazione di emissioni sperimentali, la messa in commercio, il trasporto, il deposito o lo smaltimento;
 - j. *utilizzazione diretta di organismi nell’ambiente*: qualsiasi utilizzazione di organismi nell’ambiente, ad eccezione dell’utilizzazione di medicamenti, generi alimentari e alimenti animali;
@@ -140,7 +140,7 @@ L’utilizzazione nell’ambiente di organismi geneticamente modificati deve avv
 
 Gli organismi geneticamente modificati non possono essere utilizzati direttamente nell’ambiente se:
 
-- a.[^17] sono classificati nei gruppi 3 o 4 secondo l’articolo 6 dell’ordinanza del 9 maggio 2012[^18] sull’impiego confinato;
+- a.[^19] sono classificati nei gruppi 3 o 4 secondo l’articolo 6 dell’ordinanza del 9 maggio 2012[^20] sull’impiego confinato;
 - b. contengono geni di resistenza agli antibiotici inseriti mediante tecniche di ingegneria genetica e la cui utilizzazione è autorizzata nella medicina umana e veterinaria;
 - c. gli organismi riceventi impiegati per la modificazione genetica sono invasivi.
 
@@ -154,9 +154,9 @@ Sono considerati spazi vitali e paesaggi particolarmente sensibili o degni di pr
 
 - a. le zone in cui la natura è protetta in base al diritto federale o cantonale;
 - b. le acque superficiali e una striscia larga tre metri lungo tali acque;
-- c.[^19] le acque sotterranee e la zona S1 nonché, per i microrganismi, le zone S2 e S<sub>h</sub> delle zone di protezione delle acque sotterranee;
+- c.[^21] le acque sotterranee e la zona S1 nonché, per i microrganismi, le zone S2 e S<sub>h</sub> delle zone di protezione delle acque sotterranee;
 - d. i boschi;
-- e. le zone protette secondo l’articolo 11 della legge del 20 giugno 1986[^20] sulla caccia;
+- e. le zone protette secondo l’articolo 11 della legge del 20 giugno 1986[^22] sulla caccia;
 - f. le zone in cui il paesaggio è protetto in base al diritto federale o cantonale.
 
 ###### Art. 9 Protezione della produzione senza organismi geneticamente modificati
@@ -186,7 +186,7 @@ Chi mette in commercio organismi geneticamente modificati deve disporre di un si
 
 Chi mette in commercio organismi geneticamente modificati o prodotti fabbricati con tali organismi deve:
 
-- a. comunicare per iscritto l’identificatore unico secondo l’allegato del regolamento (CE) n. 65/2004 della Commissione del 14 gennaio 2004[^21] che stabilisce un sistema per la determinazione e l’assegnazione di identificatori unici per gli organismi geneticamente modificati o, in assenza dell’identificatore, l’identità degli organismi con indicazione delle proprietà e delle caratteristiche fondamentali se gli organismi e i prodotti devono essere etichettati secondo l’articolo 10;
+- a. comunicare per iscritto l’identificatore unico secondo l’allegato del regolamento (CE) n. 65/2004 della Commissione del 14 gennaio 2004[^23] che stabilisce un sistema per la determinazione e l’assegnazione di identificatori unici per gli organismi geneticamente modificati o, in assenza dell’identificatore, l’identità degli organismi con indicazione delle proprietà e delle caratteristiche fondamentali se gli organismi e i prodotti devono essere etichettati secondo l’articolo 10;
 - b. indicare il nome e l’indirizzo della persona a cui chiedere ulteriori informazioni;
 - c. comunicare tutte le altre informazioni rilevanti ottenute dal proprio fornitore, in particolare quelle concernenti le proprietà degli organismi, purché siano importanti per la protezione della produzione senza organismi geneticamente modificati, e quelle relative all’utilizzazione nell’ambiente, per evitare che vengano violate le prescrizioni relative alla protezione della produzione senza organismi geneticamente modificati.
 
@@ -247,9 +247,9 @@ Sono esentati dall’obbligo di fornire garanzie:
 - a. la Confederazione e i suoi enti e istituti di diritto pubblico;
 - b. i Cantoni e i loro enti e istituti di diritto pubblico, purché i Cantoni rispondano degli obblighi di tali enti e istituti.
 
-<sup>6</sup> La persona che garantisce la responsabilità civile deve annunciare l’inizio, la sospensione e la cessazione della garanzia all’autorità esecutiva competente.[^22]
+<sup>6</sup> La persona che garantisce la responsabilità civile deve annunciare l’inizio, la sospensione e la cessazione della garanzia all’autorità esecutiva competente.[^24]
 
-<sup>7</sup> La sospensione e la cessazione della garanzia, se quest’ultima non è stata previamente sostituita con un’altra garanzia, diventano effettive soltanto 60 giorni dopo il ricevimento della notifica da parte dell’autorità esecutiva competente.[^23]
+<sup>7</sup> La sospensione e la cessazione della garanzia, se quest’ultima non è stata previamente sostituita con un’altra garanzia, diventano effettive soltanto 60 giorni dopo il ricevimento della notifica da parte dell’autorità esecutiva competente.[^25]
 
 ## Sezione 3: Esigenze relative all’utilizzazione di organismi patogeni
 
@@ -266,7 +266,7 @@ L’utilizzazione nell’ambiente di organismi patogeni deve avvenire in modo ta
 - e. non pregiudicare in maniera grave o duratura l’equilibrio delle sostanze nell’ambiente;
 - f. non pregiudicare in maniera grave o duratura funzioni importanti dell’ecosistema interessato, in particolare la fertilità del suolo.
 
-<sup>2</sup> Gli organismi patogeni che secondo l’articolo 6 dell’ordinanza del 9 maggio 2012[^24] sull’impiego confinato sono classificati nei gruppi 3 o 4 o sono invasivi non possono essere utilizzati direttamente nell’ambiente; è fatta salva la loro rilevazione primaria secondo l’articolo 5*a* di detta ordinanza.[^25]
+<sup>2</sup> Gli organismi patogeni che secondo l’articolo 6 dell’ordinanza del 9 maggio 2012[^26] sull’impiego confinato sono classificati nei gruppi 3 o 4 o sono invasivi non possono essere utilizzati direttamente nell’ambiente; è fatta salva la loro rilevazione primaria secondo l’articolo 5*a* di detta ordinanza.[^27]
 
 ###### Art. 13 Protezione di spazi vitali particolarmente sensibili o degni di protezione da organismi patogeni
 
@@ -306,9 +306,9 @@ Sono esentati dall’obbligo di fornire garanzie:
 - a. la Confederazione e i suoi enti e istituti di diritto pubblico;
 - b. i Cantoni e i loro enti e istituti di diritto pubblico, purché i Cantoni rispondano degli obblighi di tali enti e istituti.
 
-<sup>6</sup> La persona che garantisce la responsabilità civile deve annunciare l’inizio, la sospensione e la cessazione della garanzia all’autorità esecutiva competente.[^26]
+<sup>6</sup> La persona che garantisce la responsabilità civile deve annunciare l’inizio, la sospensione e la cessazione della garanzia all’autorità esecutiva competente.[^28]
 
-<sup>7</sup> La sospensione e la cessazione della garanzia, se quest’ultima non è stata previamente sostituita con un’altra garanzia, diventano effettive soltanto 60 giorni dopo il ricevimento della notifica da parte dell’autorità esecutiva competente.[^27]
+<sup>7</sup> La sospensione e la cessazione della garanzia, se quest’ultima non è stata previamente sostituita con un’altra garanzia, diventano effettive soltanto 60 giorni dopo il ricevimento della notifica da parte dell’autorità esecutiva competente.[^29]
 
 ## Sezione 4: Esigenze relative all’utilizzazione di organismi alloctoni
 
@@ -325,13 +325,13 @@ L’utilizzazione nell’ambiente di organismi alloctoni deve avvenire in modo t
 - e. non pregiudicare in maniera grave o duratura l’equilibrio delle sostanze nell’ambiente;
 - f. non pregiudicare in maniera grave o duratura funzioni importanti dell’ecosistema interessato, in particolare la fertilità del suolo.
 
-<sup>2</sup> Gli organismi alloctoni invasivi secondo l’allegato 2.1 non possono essere utilizzati direttamente nell’ambiente; fanno eccezione le misure intese a combattere tali organismi. Nel singolo caso, l’UFAM può concedere una deroga per l’utilizzazione diretta se il richiedente prova che ha adottato tutte le misure necessarie per adempiere quanto disposto dal capoverso 1.[^28]
+<sup>2</sup> Gli organismi alloctoni invasivi secondo l’allegato 2.1 non possono essere utilizzati direttamente nell’ambiente; fanno eccezione le misure intese a combattere tali organismi. Nel singolo caso, l’UFAM può concedere una deroga per l’utilizzazione diretta se il richiedente prova che ha adottato tutte le misure necessarie per adempiere quanto disposto dal capoverso 1.[^30]
 
-<sup>2bis</sup> Gli organismi alloctoni invasivi secondo l’allegato 2.2 non possono essere messi in commercio ai fini dell’utilizzazione diretta nell’ambiente.[^29]
+<sup>2bis</sup> Gli organismi alloctoni invasivi secondo l’allegato 2.2 non possono essere messi in commercio ai fini dell’utilizzazione diretta nell’ambiente.[^31]
 
-<sup>3</sup> Se è inquinato da organismi alloctoni invasivi di cui all’allegato 2.1, il suolo asportato deve essere riciclato o smaltito nel luogo in cui viene prelevato in modo tale da escludere l’ulteriore diffusione di tali organismi.[^30]
+<sup>3</sup> Se è inquinato da organismi alloctoni invasivi di cui all’allegato 2.1, il suolo asportato deve essere riciclato o smaltito nel luogo in cui viene prelevato in modo tale da escludere l’ulteriore diffusione di tali organismi.[^32]
 
-<sup>4</sup> Sono fatte salve le disposizioni della legislazione sulle foreste, sulla caccia e sulla pesca.[^31]
+<sup>4</sup> Sono fatte salve le disposizioni della legislazione sulle foreste, sulla caccia e sulla pesca.[^33]
 
 ###### Art. 16 Protezione di spazi vitali particolarmente sensibili o degni di protezione da organismi alloctoni
 
@@ -343,7 +343,7 @@ L’utilizzazione nell’ambiente di organismi alloctoni deve avvenire in modo t
 
 ## Sezione 1: Emissioni sperimentali
 
-###### Art. 17[^32] Obbligo di autorizzazione
+###### Art. 17[^34] Obbligo di autorizzazione
 
 Necessita di un’autorizzazione dell’UFAM chi intende immettere nell’ambiente a titolo sperimentale:
 
@@ -377,7 +377,7 @@ La domanda deve in particolare comprendere i seguenti documenti:
   - 1. indicazioni sullo scopo e sul contesto dell’emissione sperimentale,
   - 2. motivo per cui le conoscenze che si vogliono acquisire non possono essere ottenute mediante esperimenti in sistemi chiusi,
   - 3. illustrazione dei nuovi risultati scientifici previsti che possono essere ottenuti con l’esperimento in questione, relativi alle ripercussioni sull’uomo, sugli animali, sull’ambiente, sulla diversità biologica e sulla sua utilizzazione sostenibile, nonché all’efficacia delle misure di sicurezza;
-- b. un dossier tecnico con i dati secondo l’allegato IIIA o IIIB della direttiva 2001/18/CE del Parlamento europeo e del Consiglio, del 12 marzo 2001[^33], sull’emissione deliberata nell’ambiente di organismi geneticamente modificati e sull’abrogazione della direttiva 90/220/CEE del Consiglio, ma senza informazioni relative ai piani di sorveglianza;
+- b. un dossier tecnico con i dati secondo l’allegato IIIA o IIIB della direttiva 2001/18/CE del Parlamento europeo e del Consiglio, del 12 marzo 2001[^35], sull’emissione deliberata nell’ambiente di organismi geneticamente modificati e sull’abrogazione della direttiva 90/220/CEE del Consiglio, ma senza informazioni relative ai piani di sorveglianza;
 - c.
   i risultati di esperimenti precedenti, in particolare:
   - 1. i risultati di esperimenti preliminari in sistemi chiusi che sono serviti all’accertamento della sicurezza biologica,
@@ -507,7 +507,7 @@ Al più tardi entro quattro mesi dalla conclusione dell’emissione sperimentale
 
 ## Sezione 2: Messa in commercio
 
-###### Art. 25[^34] Obbligo di autorizzazione
+###### Art. 25[^36] Obbligo di autorizzazione
 
 Necessita di un’autorizzazione chi intende mettere in commercio per la prima volta per un’utilizzazione diretta nell’ambiente o per una nuova utilizzazione:
 
@@ -521,25 +521,25 @@ A seconda del prodotto, l’autorizzazione di cui all’articolo 25 è rilasciat
 
 | Prodotto | Autorità competente per il rilascio dell’autorizzazione | Atto che stabilisce la procedura di autorizzazione determinante |
 |---|---|---|
-| a.Medicamenti | Istituto svizzero per gli agenti terapeutici | ordinanza del 21 settembre 2018[^35] sui medicamenti |
-| b. Derrate alimentari, additivi e<br> materie ausiliarie per la <br>lavorazione | Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^36] | ordinanza del 23 novembre 2005[^37] sulle derrate alimentari e gli oggetti d’uso |
+| a.Medicamenti | Istituto svizzero per gli agenti terapeutici | ordinanza del 21 settembre 2018[^37] sui medicamenti |
+| b. Derrate alimentari, additivi e<br> materie ausiliarie per la <br>lavorazione | Ufficio federale della sicurezza alimentare e di veterinaria (USAV)[^38] | ordinanza del 23 novembre 2005[^39] sulle derrate alimentari e gli oggetti d’uso |
 | c.Materiale vegetale di moltiplicazione destinato a un impiego esclusivamente forestale | UFAM | ordinanza del 10 settembre 2008 sull’emissione deliberata nell’ambiente |
-| d.[^38]Materiale vegetale di moltiplicazione destinato a tutti gli altri impieghi | UFAG | ordinanza del 7 dicembre 1998[^39] sul materiale di moltiplicazione |
-| e.[^40] Prodotti fitosanitari | USAV | ordinanza del 12 maggio 2010[^41] sui prodotti fitosanitari |
-| f. Concimi | UFAG | ordinanza del 10 gennaio 2001[^42] sui concimi |
-| g. Alimenti per animali | UFAG | ordinanza del 26 maggio 1999[^43] sugli alimenti per animali |
-| h.[^44] ... |  |  |
-| i.[^45]... |  |  |
-| j. Biocidi | UFSP | ordinanza del 18 maggio 2005[^46] sui biocidi |
+| d.[^40]Materiale vegetale di moltiplicazione destinato a tutti gli altri impieghi | UFAG | ordinanza del 7 dicembre 1998[^41] sul materiale di moltiplicazione |
+| e.[^42] Prodotti fitosanitari <br>e organismi ausiliari | USAV | OPF[^43] |
+| f. Concimi | UFAG | ordinanza del 10 gennaio 2001[^44] sui concimi |
+| g. Alimenti per animali | UFAG | ordinanza del 26 maggio 1999[^45] sugli alimenti per animali |
+| h.[^46] ... |  |  |
+| i.[^47]... |  |  |
+| j. Biocidi | UFSP | ordinanza del 18 maggio 2005[^48] sui biocidi |
 | k.Tutti gli altri prodotti | UFAM | ordinanza del 10 settembre 2008 sull’emissione deliberata nell’ambiente |
 
 ###### Art. 27 Deroghe all’obbligo di autorizzazione
 
 Non necessita di un’autorizzazione la messa in commercio di:
 
-- a. materiale vegetale di moltiplicazione secondo l’articolo 14*a* dell’ordinanza del 7 dicembre 1998[^47] sulle sementi;
-- b. alimenti per animali secondo l’articolo 21*b* dell’ordinanza del 26 maggio 1999[^48] sugli alimenti per animali;
-- c. derrate alimentari, sempre che siano soddisfatte le condizioni di cui all’articolo 23 dell’ordinanza del 23 novembre 2005[^49] sulle derrate alimentari e gli oggetti d’uso.
+- a. materiale vegetale di moltiplicazione secondo l’articolo 14*a* dell’ordinanza del 7 dicembre 1998[^49] sulle sementi;
+- b. alimenti per animali secondo l’articolo 21*b* dell’ordinanza del 26 maggio 1999[^50] sugli alimenti per animali;
+- c. derrate alimentari, sempre che siano soddisfatte le condizioni di cui all’articolo 23 dell’ordinanza del 23 novembre 2005[^51] sulle derrate alimentari e gli oggetti d’uso.
 
 ###### Art. 28 Domanda di autorizzazione per la messa in commercio di organismi geneticamente modificati
 
@@ -549,7 +549,7 @@ Non necessita di un’autorizzazione la messa in commercio di:
 
 La domanda deve comprendere in particolare i seguenti dati:
 
-- a. un dossier tecnico con i dati di cui all’allegato IIIA o IIIB e IV della direttiva 2001/18/CE del Parlamento europeo e del Consiglio del 12 marzo 2001[^50] sull’emissione deliberata nell’ambiente di organismi geneticamente modificati e sull’abrogazione della direttiva 90/220/CEE del Consiglio;
+- a. un dossier tecnico con i dati di cui all’allegato IIIA o IIIB e IV della direttiva 2001/18/CE del Parlamento europeo e del Consiglio del 12 marzo 2001[^52] sull’emissione deliberata nell’ambiente di organismi geneticamente modificati e sull’abrogazione della direttiva 90/220/CEE del Consiglio;
 - b. i risultati di ricerche precedenti con gli stessi organismi relative ai pericoli e ai pregiudizi per l’uomo o l’ambiente, in particolare le ricerche in sistemi chiusi ed eventualmente in pieno campo;
 - c. eventuali autorizzazioni e valutazioni di autorità svizzere o estere relative a emissioni sperimentali e alla messa in commercio degli stessi organismi;
 - d. un’analisi e una valutazione del rischio secondo l’allegato 4;
@@ -560,7 +560,7 @@ La domanda deve comprendere in particolare i seguenti dati:
 - f. una ponderazione degli interessi secondo l’articolo 8 LIG che mostri che la modificazione del materiale genetico di animali e piante mediante tecniche d’ingegneria genetica non ha leso la dignità della creatura;
 - g. una proposta per l’etichettatura (art. 10), l’informazione degli acquirenti (art. 5) e l’eventuale imballaggio degli organismi;
 - h. la prova che l’obbligo di fornire garanzie è adempiuto;
-- i.[^51] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^52].
+- i.[^53] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^54].
 
 <sup>3</sup> Nella documentazione relativa ai risultati di ricerche precedenti secondo il capoverso 2 lettera b è possibile fare riferimento a dati o a risultati di un altro richiedente, sempre che quest’ultimo abbia dato il proprio consenso scritto.
 
@@ -582,7 +582,7 @@ La domanda deve in particolare comprendere i seguenti dati:
   - 2. durata e frequenza della sorveglianza;
 - f. una proposta per l’informazione degli acquirenti (art. 5) e per l’eventuale imballaggio degli organismi;
 - g. la prova che l’obbligo di fornire garanzie è adempiuto;
-- h.[^53] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^54].
+- h.[^55] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^56].
 
 <sup>3</sup> Nella documentazione relativa ai risultati di esperimenti precedenti secondo il capoverso 2 lettera b è possibile fare riferimento a dati o a risultati di un altro richiedente, sempre che quest’ultimo abbia dato il proprio consenso scritto.
 
@@ -603,7 +603,7 @@ La domanda deve in particolare comprendere i seguenti dati:
   - 1. tipo, specificità, sensibilità e attendibilità dei metodi;
   - 2. durata e frequenza della sorveglianza;
 - f. una proposta per l’informazione degli acquirenti (art. 5) e per l’eventuale imballaggio degli organismi;
-- g.[^55] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^56].
+- g.[^57] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, il numero di registro di cui all’articolo 4 capoverso 3 o 8 capoverso 5 dell’ordinanza di Nagoya dell’11 dicembre 2015[^58].
 
 <sup>3</sup> Nella documentazione relativa ai risultati di ricerche precedenti secondo il capoverso 2 lettera b è possibile fare riferimento a dati o a risultati di un altro richiedente, sempre che quest’ultimo abbia dato il proprio consenso scritto.
 
@@ -622,7 +622,7 @@ La domanda deve in particolare comprendere i seguenti dati:
 Chi emette direttamente nell’ambiente organismi geneticamente modificati la cui messa in commercio è autorizzata deve comunicare all’UFAM al più tardi due settimane dopo l’emissione:
 
 - a. il nome e l’indirizzo;
-- b. l’identificatore unico ai sensi dell’allegato del regolamento (CE) n. 65/2004 della Commissione, del 14 gennaio 2004[^57], che stabilisce un sistema per la determinazione e l’assegnazione di identificatori unici per gli organismi geneticamente modificati o, in mancanza dell’identificatore, l’identità degli organismi con indicazione delle proprietà e delle caratteristiche fondamentali;
+- b. l’identificatore unico ai sensi dell’allegato del regolamento (CE) n. 65/2004 della Commissione, del 14 gennaio 2004[^59], che stabilisce un sistema per la determinazione e l’assegnazione di identificatori unici per gli organismi geneticamente modificati o, in mancanza dell’identificatore, l’identità degli organismi con indicazione delle proprietà e delle caratteristiche fondamentali;
 - c. i terreni su cui avviene l’emissione degli organismi;
 - d. il periodo in cui è prevista l’emissione degli organismi, in particolare l’inizio e la fine;
 - e. il tipo di utilizzazione e di emissione degli organismi.
@@ -664,7 +664,7 @@ L’UFAM pubblica sul Foglio federale il deposito della domanda appena questa è
 - a. presso la sede dell’UFAM;
 - b. nel Comune in cui è prevista l’emissione sperimentale.
 
-<sup>3</sup> Chi, secondo le prescrizioni della legge federale del 20 dicembre 1968[^58] sulla procedura amministrativa, fa valere i propri diritti di parte deve presentare ricorso per scritto durante il termine di esposizione pubblica indicando la qualità di parte.
+<sup>3</sup> Chi, secondo le prescrizioni della legge federale del 20 dicembre 1968[^60] sulla procedura amministrativa, fa valere i propri diritti di parte deve presentare ricorso per scritto durante il termine di esposizione pubblica indicando la qualità di parte.
 
 <sup>4</sup> Durante il termine di esposizione pubblica, inoltre, qualsiasi altra persona può esprimersi per scritto in merito agli atti.
 
@@ -797,7 +797,7 @@ L’autorità competente per il rilascio dell’autorizzazione autorizza la mess
   - 1. non vengono pregiudicate né la produzione senza organismi geneticamente modificati (art. 9) né la libertà di scelta dei consumatori,
   - 2. dalla valutazione della domanda, e in particolare in base alla ponderazione degli interessi secondo l’articolo 8 LIG, risulta che negli animali o nelle piante impiegati la modificazione genetica non ha leso la dignità della creatura;
 - d. la messa in commercio è ammissibile secondo le leggi per la cui esecuzione sono competenti l’UFSP, l’UFAM, nonché eventualmente l’USAV e l’UFAG, e tali Uffici acconsentono pertanto alla messa in commercio;
-- e.[^59] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, è stato adempiuto l’obbligo di notifica di cui all’articolo 4 o 8 capoverso 3 dell’ordinanza di Nagoya dell’11 dicembre 2015[^60].
+- e.[^61] per organismi derivanti dall’utilizzazione di risorse genetiche o il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, è stato adempiuto l’obbligo di notifica di cui all’articolo 4 o 8 capoverso 3 dell’ordinanza di Nagoya dell’11 dicembre 2015[^62].
 
 <sup>2</sup>
 
@@ -844,16 +844,16 @@ L’UFAM può:
 
 Il controllo successivo (sorveglianza del mercato) è effettuato:
 
-- a. per i medicamenti, secondo la legge del 15 dicembre 2000[^61] sugli agenti terapeutici;
-- b. per le derrate alimentari e gli oggetti d’uso, secondo la legge del 9 ottobre 1992[^62] sulle derrate alimentari;
-- c. per il materiale vegetale di moltiplicazione destinato a un impiego esclusivamente forestale, secondo l’ordinanza del 30 novembre 1992[^63] sulle foreste;
-- d. per il materiale vegetale di moltiplicazione destinato a tutti gli altri impieghi, secondo l’ordinanza del 7 dicembre 1998[^64] sulle sementi;
-- e. per i prodotti fitosanitari che contengono organismi geneticamente modificati, secondo l’ordinanza del 18 maggio 2005[^65] sui prodotti fitosanitari;
-- f. per i concimi, secondo l’ordinanza del 10 gennaio 2001[^66] sui concimi;
-- g. per gli alimenti per animali, secondo l’ordinanza del 26 maggio 1999[^67] sugli alimenti per animali;
-- h. per i medicamenti immunologici per uso veterinario, secondo la legge del 15 dicembre 2000[^68] sugli agenti terapeutici;
-- i.[^69] ...
-- j. per i biocidi, secondo l’ordinanza del 18 maggio 2005[^70] sui biocidi.
+- a. per i medicamenti, secondo la legge del 15 dicembre 2000[^63] sugli agenti terapeutici;
+- b. per le derrate alimentari e gli oggetti d’uso, secondo la legge del 9 ottobre 1992[^64] sulle derrate alimentari;
+- c. per il materiale vegetale di moltiplicazione destinato a un impiego esclusivamente forestale, secondo l’ordinanza del 30 novembre 1992[^65] sulle foreste;
+- d. per il materiale vegetale di moltiplicazione destinato a tutti gli altri impieghi, secondo l’ordinanza del 7 dicembre 1998[^66] sulle sementi;
+- e.[^67] per i prodotti fitosanitari che contengono organismi geneticamente modificati, secondo l’OPF[^68];
+- f. per i concimi, secondo l’ordinanza del 10 gennaio 2001[^69] sui concimi;
+- g. per gli alimenti per animali, secondo l’ordinanza del 26 maggio 1999[^70] sugli alimenti per animali;
+- h. per i medicamenti immunologici per uso veterinario, secondo la legge del 15 dicembre 2000[^71] sugli agenti terapeutici;
+- i.[^72] ...
+- j. per i biocidi, secondo l’ordinanza del 18 maggio 2005[^73] sui biocidi.
 
 <sup>2</sup> L’autorità competente informa l’UFAM e l’UFSP riguardo alle decisioni da essa emanate, se si rifanno a disposizioni della presente ordinanza.
 
@@ -872,7 +872,7 @@ I Cantoni controllano, sulla base di campioni o su richiesta dell’UFAM, in par
 - a. sono rispettate le prescrizioni sull’informazione degli acquirenti (art. 5);
 - b. la messa in commercio di organismi geneticamente modificati o patogeni è autorizzata;
 - c. l’utilizzazione di determinati organismi non è vietata;
-- c<sup>bis</sup>.[^71] la messa in commercio di determinati organismi non è vietata;
+- c<sup>bis</sup>.[^74] la messa in commercio di determinati organismi non è vietata;
 - d. sono rispettati gli oneri e le condizioni connessi all’autorizzazione per la messa in commercio;
 - e. gli organismi geneticamente modificati sono etichettati correttamente (art. 10);
 - f. sono osservate le misure ordinate dall’UFAM secondo il capoverso 4.
@@ -885,7 +885,7 @@ I Cantoni controllano, sulla base di campioni o su richiesta dell’UFAM, in par
 
 <sup>6</sup> Se dal controllo emerge che sono violate le disposizioni della presente ordinanza, la persona responsabile deve farsi carico delle spese del controllo. L’autorità incaricata del controllo le presenta direttamente la fattura.
 
-###### Art. 48a[^72] Esecuzione da parte dell’Ufficio federale della dogana e della sicurezza dei confini in materia di organismi alloctoni invasivi vietati
+###### Art. 48a[^75] Esecuzione da parte dell’Ufficio federale della dogana e della sicurezza dei confini in materia di organismi alloctoni invasivi vietati
 
 <sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) sorveglia l’osservanza degli obblighi di cui all’articolo 15 capoversi 2 e 2<sup>bis</sup> al momento dell’importazione di organismi; a tal fine effettua, d’intesa con l’UFAM, controlli fisici limitati nel tempo.
 
@@ -922,7 +922,7 @@ A tale scopo provvede se necessario affinché:
 
 <sup>3</sup> Ai fini del monitoraggio impiega, nella misura del possibile, i dati di sistemi di monitoraggio già esistenti nei settori dell’ambiente e dell’agricoltura ed esamina inoltre osservazioni particolari effettuate da terzi.
 
-<sup>4</sup> I servizi federali e cantonali competenti per l’esecuzione della presente ordinanza comunicano all’UFAM, su richiesta, i dati necessari; in particolare l’UFAG comunica i dati secondo l’ordinanza del 23 ottobre 2013[^73] sui sistemi d’informazione nel campo dell’agricoltura, l’ordinanza del 23 ottobre 2013[^74] sui pagamenti diretti, l’ordinanza del 22 settembre 1997[^75] sull’agricoltura biologica e l’ordinanza del 7 dicembre 1998[^76] concernente l’analisi della sostenibilità nell’agricoltura.[^77]
+<sup>4</sup> I servizi federali e cantonali competenti per l’esecuzione della presente ordinanza comunicano all’UFAM, su richiesta, i dati necessari; in particolare l’UFAG comunica i dati secondo l’ordinanza del 23 ottobre 2013[^76] sui sistemi d’informazione nel campo dell’agricoltura, l’ordinanza del 23 ottobre 2013[^77] sui pagamenti diretti, l’ordinanza del 22 settembre 1997[^78] sull’agricoltura biologica e l’ordinanza del 7 dicembre 1998[^79] concernente l’analisi della sostenibilità nell’agricoltura.[^80]
 
 <sup>5</sup>
 
@@ -1002,9 +1002,9 @@ Chi inoltra alle autorità documenti relativi alla domanda deve:
 
 ###### Art. 57
 
-<sup>1</sup> Per le decisioni e le prestazioni dell’UFAM sono riscossi emolumenti secondo l’ordinanza del 3 giugno 2005[^78] sugli emolumenti dell’UFAM.
+<sup>1</sup> Per le decisioni e le prestazioni dell’UFAM sono riscossi emolumenti secondo l’ordinanza del 3 giugno 2005[^81] sugli emolumenti dell’UFAM.
 
-<sup>2</sup> Per i pareri presentati da Uffici federali nell’ambito di decisioni o prestazioni da parte dell’UFAM è riscosso un emolumento secondo l’articolo 8 dell’ordinanza generale dell’8 settembre 2004[^79] sugli emolumenti.
+<sup>2</sup> Per i pareri presentati da Uffici federali nell’ambito di decisioni o prestazioni da parte dell’UFAM è riscosso un emolumento secondo l’articolo 8 dell’ordinanza generale dell’8 settembre 2004[^82] sugli emolumenti.
 
 ## Sezione 7: Altri compiti dell’UFAM e del DATEC
 
@@ -1014,7 +1014,7 @@ Chi inoltra alle autorità documenti relativi alla domanda deve:
 
 <sup>2</sup> In collaborazione con l’UFSP, l’UFAM provvede affinché siano organizzate periodicamente manifestazioni destinate alla formazione e al perfezionamento di persone che svolgono compiti che rientrano nel campo d’applicazione della presente ordinanza.
 
-###### Art. 59[^80] Modifica degli elenchi di cui agli allegati 2.1 e 2.2
+###### Art. 59[^83] Modifica degli elenchi di cui agli allegati 2.1 e 2.2
 
 Dopo aver consultato i servizi federali, i Cantoni e gli altri ambienti interessati, il DATEC aggiorna gli elenchi di cui agli allegati 2.1 e 2.2 ogni qualvolta giunge a nuove conoscenze sull’invasività degli organismi alloctoni.
 
@@ -1022,7 +1022,7 @@ Dopo aver consultato i servizi federali, i Cantoni e gli altri ambienti interess
 
 ###### Art. 60 Diritto previgente: abrogazione
 
-L’ordinanza del 25 agosto 1999[^81] sull’emissione deliberata nell’ambiente è abrogata.
+L’ordinanza del 25 agosto 1999[^84] sull’emissione deliberata nell’ambiente è abrogata.
 
 ###### Art. 61 Modifica del diritto vigente
 
@@ -1492,87 +1492,90 @@ Allegato 5
 
 # Modifica del diritto vigente
 
-...[^82]
+...[^85]
 
 [^1]: RS 814.01
 [^2]: RS 814.91
-[^3]: [RU 1974 1071; 1985 1992 n. I 2; 1991 362 n. II 405; 1997 1155 all. n. 5; 2000 1891 n. III 2; 2001 2790 all. n. 6; 2003 4803 all. n. 7; 2004 4763 all. n. II 3; 2005 2293; 2006 2197 all. n. 95, 4137; 2008 3437 n. II 34; 2012 7281. RU 2015 1435 art. 85 n.1]. Vedi ora la L del 28 set. 2012 (RS 818.101).
+[^3]: [RU 1974 1071; 1985 1992 cifra I n. 2; 1991 362 cifra II n. 405; 1997 1155 all. n. 5; 2000 1891 cifra III n. 2; 2001 2790 all. n. 6; 2003 4803 all. n. 7; 2004 4763 all. cifra II n. 3; 2005 2293; 2006 2197 all. n. 95, 4137; 2008 3437 cifra II n. 34; 2012 7281. RU 2015 1435 art. 85 n.1]. Vedi ora la L del 28 set. 2012 (RS 818.101).
 [^4]: RS 0.451.43
 [^5]: RS 814.912
 [^6]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
 [^7]: RS 832.321
-[^8]: [RU 2005 3035, 4097, 5211; 2006 4851; 2007 821 n. III, 1469 all. 4 n. 54, 1843, 4541, 6291; 2008 2155, 4377 all. 5 n. 11, 5271; 2009 401 all. n. 3, 2845; 2010 2101. RU 2010 2331 art. 84]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
-[^9]: RS 813.12
-[^10]: Nuovo testo giusta l’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
-[^11]: RS 916.20
-[^12]: Introdotta dall’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
-[^13]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
-[^14]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
+[^8]: Nuovo testo giusta l’all. 10 cifra II n. 6 dell’O del 20 ago. 2025 sui prodotti fitosanitari, in vigore dal 1° dic. 2025 (RU 2025 565).
+[^9]: RS 916.161
+[^10]: RS 813.12
+[^11]: Nuovo testo giusta l’all. 10 cifra II n. 6 dell’O del 20 ago. 2025 sui prodotti fitosanitari, in vigore dal 1° dic. 2025 (RU 2025 565).
+[^12]: Nuovo testo giusta l’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
+[^13]: RS 916.20
+[^14]: Introdotta dall’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
 [^15]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
-[^16]: Abrogata dall’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, con effetto dal 1° giu. 2012 (RU 2012 2777).
+[^16]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
 [^17]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
-[^18]: RS 814.912
-[^19]: Nuovo testo giusta l’all. n. 3 dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
-[^20]: RS 922.0
-[^21]: GU L 10 del 16 gen. 2004, pag. 5; il testo del R è ottenibile presso: UFAM, 3003 Berna.
-[^22]: Introdotto dall’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
-[^23]: Introdotto dall’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
-[^24]: RS 814.912
-[^25]: Nuovo testo giusta l’all. n. 2 dell’O del 27 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3131).
-[^26]: Introdotto dall’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
-[^27]: Introdotto dall’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
-[^28]: Nuovo testo giusta il n. I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
-[^29]: Introdotto dal n. I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
-[^30]: Nuovo testo giusta il n. I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
-[^31]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
-[^32]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
-[^33]: GU L 106 del 17 apr. 2001, pag. 1; il testo della direttiva è ottenibile presso l’UFAM, 3003 Berna.
+[^18]: Abrogata dall’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, con effetto dal 1° giu. 2012 (RU 2012 2777).
+[^19]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
+[^20]: RS 814.912
+[^21]: Nuovo testo giusta l’all. n. 3 dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4791).
+[^22]: RS 922.0
+[^23]: GU L 10 del 16 gen. 2004, pag. 5; il testo del R è ottenibile presso: UFAM, 3003 Berna.
+[^24]: Introdotto dall’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
+[^25]: Introdotto dall’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
+[^26]: RS 814.912
+[^27]: Nuovo testo giusta l’all. n. 2 dell’O del 27 set. 2019, in vigore dal 1° gen. 2020 (RU 2019 3131).
+[^28]: Introdotto dall’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
+[^29]: Introdotto dall’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
+[^30]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
+[^31]: Introdotto dalla cifra I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
+[^32]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
+[^33]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
 [^34]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
-[^35]: RS 812.212.21. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sul-le pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019. Di detto adeguamento è tenuto conto in tutto il presente testo.
-[^36]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
-[^37]: [RU 2005 5451; 2006 4909; 2007 1469 all. 4 n. 47; 2008 789, 4377 all. 5 n. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 art. 37, 5803 all. 2 n. II 3; 2012 4713, 6809; 2013 3041 n. I 7, 3669; 2014 1691 all. 3 n. II 4, 2073 all. 11 n. 3; 2015 5201 all. n. II 2; 2016 277 all. n. 5. RU 2017 283 art. 94 ]. Vedi ora l’O del 16 dic. 2016 (RS 817.02).
-[^38]: Nuovo testo giusta l’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
-[^39]: RS 916.151
-[^40]: Nuovo testo giusta l’all. n. 2 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
-[^41]: RS 916.161
-[^42]: [RU 2001 522; 2003 940 all. n. 3, 4793 n. I 7, 4923; 2005 2695 n. II 18; 2007 6295; 2008 4377 all. 5 n. 12; 2010 2631 all. n. 3; 2011 2403, 2699 all. 8 n. II 3; 2013 3971; 2015 1903 all. 6 n. 7; 2016 277 all. n. 8; 2018 4205; 2020 5125 all. n. 4; 2021 686; 2022 265 all. n. 2. RU 2023 711 all. 5 n. I]. Vedi ora l’O del 1° nov. 2023 (RS 916.171).
-[^43]: [RU 1999 1780, 2748 all. 5 n. 6; 2001 3294 II 14; 2002 4065; 2003 4927; 2005 973, 2695 II 19, 5555; 2007 4477 IV 70; 2008 3655, 4377 all. 5 n. 14; 2009 2599; 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
-[^44]: Abrogata dall’all. n. 3 dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 723).
-[^45]: Abrogata dall’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, con effetto dal 1° gen. 2020 (RU 2018 4209).
-[^46]: RS 813.12
-[^47]: RS 916.151
-[^48]: [RU 1999 1780, 2748 all. 5 n. 6; 2001 3294 II 14; 2002 4065; 2003 4927; 2005 973, 2695 II 19, 5555; 2007 4477 IV 70; 2008 3655, 4377 all. 5 n. 14; 2009 2599; 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
-[^49]: [RU 2005 5451; 2006 4909; 2007 1469 all. 4 n. 47; 2008 789, 4377 all. 5 n. 8, 5167 6025; 2009 1611; 2010 4611; 2011 5273 art. 37, 5803 all. 2 n. II 3; 2012 4713, 6809; 2013 3041 n. I 7, 3669; 2014 1691 all. 3 n. II 4, 2073 all. 11 n. 3; 2015 5201 all. n. II 2; 2016 277 all. n. 5. RU 2017 283 art. 94 ]. Vedi ora l’O del 16 dic. 2016 (RS 817.02).
-[^50]: GU L 106 del 17 apr. 2001, pag. 1; il testo della direttiva è ottenibile presso l’UFAM, 3003 Berna.
-[^51]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
-[^52]: RS 451.61
+[^35]: GU L 106 del 17 apr. 2001, pag. 1; il testo della direttiva è ottenibile presso l’UFAM, 3003 Berna.
+[^36]: Nuovo testo giusta l’all. 5 n. 10 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
+[^37]: RS 812.212.21. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sul-le pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019. Di detto adeguamento è tenuto conto in tutto il presente testo.
+[^38]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
+[^39]: [RU 2005 5451; 2006 4909; 2007 1469 all. 4 n. 47; 2008 789, 4377 all. 5 n. 8, 5167, 6025; 2009 1611; 2010 4611; 2011 5273 art. 37, 5803 all. 2 cifra II n. 3; 2012 4713, 6809; 2013 3041 cifra I n. 7, 3669; 2014 1691 all. 3 cifra II n. 4, 2073 all. 11 n. 3; 2015 5201 all. cifra II n. 2; 2016 277 all. n. 5. RU 2017 283 art. 94 ]. Vedi ora l’O del 16 dic. 2016 (RS 817.02).
+[^40]: Nuovo testo giusta l’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
+[^41]: RS 916.151
+[^42]: Nuovo testo giusta l’all. 10 cifra II n. 3 dell’O del 20 ago. 2025 sui prodotti fitosanitari, in vigore dal 1° dic. 2025 (RU 2025 565).
+[^43]: RS 916.161
+[^44]: [RU 2001 522; 2003 940 all. n. 3, 4793 cifra I n. 7, 4923; 2005 2695 cifra II n. 18; 2007 6295; 2008 4377 all. 5 n. 12; 2010 2631 all. n. 3; 2011 2403, 2699 all. 8 cifra II n. 3; 2013 3971; 2015 1903 all. 6 n. 7; 2016 277 all. n. 8; 2018 4205; 2020 5125 all. n. 4; 2021 686; 2022 265 all. n. 2. RU 2023 711 all. 5 cifra I]. Vedi ora l’O del 1° nov. 2023 (RS 916.171).
+[^45]: [ RU 1999 1780 , 2748 all. 5 n. 6; 2001 3294 II 14; 2002 4065; 2003 4927; 2005 973, 2695 II 19, 5555; 2007 4477 IV 70; 2008 3655, 4377 all. 5 n. 14; 2009 2599; 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
+[^46]: Abrogata dall’all. n. 3 dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 723).
+[^47]: Abrogata dall’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, con effetto dal 1° gen. 2020 (RU 2018 4209).
+[^48]: RS 813.12
+[^49]: RS 916.151
+[^50]: [ RU 1999 1780 , 2748 all. 5 n. 6; 2001 3294 II 14; 2002 4065; 2003 4927; 2005 973, 2695 II 19, 5555; 2007 4477 IV 70; 2008 3655, 4377 all. 5 n. 14; 2009 2599; 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
+[^51]: [RU 2005 5451; 2006 4909; 2007 1469 all. 4 n. 47; 2008 789, 4377 all. 5 n. 8, 5167 6025; 2009 1611; 2010 4611; 2011 5273 art. 37, 5803 all. 2 cifra II n. 3; 2012 4713, 6809; 2013 3041 cifra I n. 7, 3669; 2014 1691 all. 3 cifra II n. 4, 2073 all. 11 n. 3; 2015 5201 all. cifra II n. 2; 2016 277 all. n. 5. RU 2017 283 art. 94 ]. Vedi ora l’O del 16 dic. 2016 (RS 817.02).
+[^52]: GU L 106 del 17 apr. 2001, pag. 1; il testo della direttiva è ottenibile presso l’UFAM, 3003 Berna.
 [^53]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
 [^54]: RS 451.61
 [^55]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
 [^56]: RS 451.61
-[^57]: GU L 10 del 16 gen. 2004, pag. 5; il testo del R è ottenibile presso: UFAM, 3003 Berna.
-[^58]: RS 172.021
-[^59]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
-[^60]: RS 451.61
-[^61]: RS 812.21
-[^62]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 n. II; 2008 785; 2011 5227 n. I 2.8; 2013 3095 all. 1 n. 3. RU 2017 249 all. I]. Vedi ora la LF del 20 giu. 2014 (RS 817.0).
-[^63]: RS 921.01
-[^64]: RS 916.151
-[^65]: [RU 2005 3035, 4097, 5211; 2006 4851; 2007 821 n. III, 1469 all. 4 n. 54, 1843, 4541 6291; 2008 2155, 4377 all. 5 n. 11, 5271; 2009 401 all. n. 3, 2845; 2010 2101. RU 2010 2331 art. 84]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
-[^66]: [RU 2001 522; 2003 940 all. n. 3, 4793 n. I 7, 4923; 2005 2695 n. II 18; 2007 6295; 2008 4377 all. 5 n. 12; 2010 2631 all. n. 3; 2011 2403, 2699 all. 8 n. II 3; 2013 3971; 2015 1903 all. 6 n. 7; 2016 277 all. n. 8; 2018 4205; 2020 5125 all. n. 4; 2021 686; 2022 265 all. n. 2. RU 2023 711 all. 5 n. I]. Vedi ora l’O del 1° nov. 2023 (RS 916.171).
-[^67]: [RU 1999 1780, 2748 all. 5 n. 6; 2001 3294 II 14; 2002 4065; 2003 4927; 2005 973, 2695 II 19, 5555; 2007 4477 IV 70; 2008 3655, 4377 all. 5 n. 14; 2009 2599; 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
-[^68]: RS 812.21
-[^69]: Abrogata dall’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, con effetto dal 1° gen. 2020 (RU 2018 4209).
-[^70]: RS 813.12
-[^71]: Introdotta dal n. I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
-[^72]: Introdotto dal n. I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
-[^73]: RS 919.117.71
-[^74]: RS 910.13
-[^75]: RS 910.18
-[^76]: RS 919.118
-[^77]: Nuovo testo giusta l’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
-[^78]: RS 814.014
-[^79]: RS 172.041.1
-[^80]: Nuovo testo giusta il n. I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
-[^81]: [RU 1999 2748; 2001 522 all. n. 4, 1191 art. 51 n. 2, 3294 n. II 9; 2003 4793 n. I 2; 2004 4801 art. 14; 2005 973 n. II, 2603 art. 8 n. 1, 2695 n. II 14, 3035 art. 69 n. 2; 2006 4705 n. II 81]
-[^82]: Le mod. possono essere consultate alla RU 2008 4377
+[^57]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
+[^58]: RS 451.61
+[^59]: GU L 10 del 16 gen. 2004, pag. 5; il testo del R è ottenibile presso: UFAM, 3003 Berna.
+[^60]: RS 172.021
+[^61]: Introdotta dall’all. n. 4 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
+[^62]: RS 451.61
+[^63]: RS 812.21
+[^64]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 cifra II; 2008 785; 2011 5227 cifra I n. 2.8; 2013 3095 all. 1 n. 3. RU 2017 249 all. I]. Vedi ora la LF del 20 giu. 2014 (RS 817.0).
+[^65]: RS 921.01
+[^66]: RS 916.151
+[^67]: Nuovo testo giusta l’all. 10 cifra II n. 3 dell’O del 20 ago. 2025 sui prodotti fitosanitari, in vigore dal 1° dic. 2025 (RU 2025 565).
+[^68]: RS 916.161
+[^69]: [RU 2001 522; 2003 940 all. n. 3, 4793 cifra I n. 7, 4923; 2005 2695 cifra II n. 18; 2007 6295; 2008 4377 all. 5 n. 12; 2010 2631 all. n. 3; 2011 2403, 2699 all. 8 cifra II n. 3; 2013 3971; 2015 1903 all. 6 n. 7; 2016 277 all. n. 8; 2018 4205; 2020 5125 all. n. 4; 2021 686; 2022 265 all. n. 2. RU 2023 711 all. 5 cifra I]. Vedi ora l’O del 1° nov. 2023 (RS 916.171).
+[^70]: [ RU 1999 1780 , 2748 all. 5 n. 6; 2001 3294 II 14; 2002 4065; 2003 4927; 2005 973, 2695 II 19, 5555; 2007 4477 IV 70; 2008 3655, 4377 all. 5 n. 14; 2009 2599; 2011 2405. RU 2011 5409 art. 77]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
+[^71]: RS 812.21
+[^72]: Abrogata dall’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, con effetto dal 1° gen. 2020 (RU 2018 4209).
+[^73]: RS 813.12
+[^74]: Introdotta dalla cifra I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
+[^75]: Introdotto dalla cifra I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
+[^76]: RS 919.117.71
+[^77]: RS 910.13
+[^78]: RS 910.18
+[^79]: RS 919.118
+[^80]: Nuovo testo giusta l’all. 8 n. 3 dell’O del 31 ott. 2018 sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2018 4209).
+[^81]: RS 814.014
+[^82]: RS 172.041.1
+[^83]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2024, in vigore dal 1° set. 2024 (RU 2024 116).
+[^84]: [RU 1999 2748; 2001 522 all. n. 4, 1191 art. 51 n. 2, 3294 cifra II n. 9; 2003 4793 cifra I n. 2; 2004 4801 art. 14; 2005 973 cifra II, 2603 art. 8 n. 1, 2695 cifra II n. 14, 3035 art. 69 n. 2; 2006 4705 cifra II n. 81]
+[^85]: Le mod. possono essere consultate alla RU 2008 4377
