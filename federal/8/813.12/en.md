@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordinance of 18 May 2005 on the Placing on the Market and Handling of Biocidal Products (Ordinance on Biocidal Products, OBP)"
 short: "OBP"
 lang: "en"
-version: "2025-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20250901/en/xml/fedlex-data-admin-ch-eli-cc-2005-468-20250901-en-xml-1.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20251201/en/xml/fedlex-data-admin-ch-eli-cc-2005-468-20251201-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Placing on the Market and Handling of Biocidal Products
 
 (Ordinance on Biocidal Products, OBP)
 
-of 18 May 2005 (Status as of 1 September 2025)
+of 18 May 2005 (Status as of 1 December 2025)
 
 The Swiss Federal Council,
 
@@ -1089,7 +1089,7 @@ After authorisation has been granted, the following information shall not be tre
 
 <sup>1</sup>
 
-Biocidal products and active substances for use in biocidal products must be packaged in accordance with Article 8 of the ChemO[^180] *mutatis mutandis*. Where the ChemO refers:[^181]
+Biocidal products and active substances for use in biocidal products must be packaged in accordance with Articles 8 and 9 of the ChemO[^180] *mutatis mutandis*. Where the ChemO refers:[^181]
 
 - a. to the manufacturer, this shall be understood for the purposes of this Ordinance as the authorisation holder;
 - b. to dangerous substances and preparations, this shall be understood for the purposes of this Ordinance as all biocidal products and active substances for use in biocidal products.
@@ -1112,7 +1112,7 @@ Biocidal products and active substances for use in biocidal products must be lab
 
 - a. in accordance with the summary of the biocidal product characteristics referred to in Article 20 paragraph 2 letter b; and
 - b.
-  in accordance with Articles 10 and 93 paragraph 1 letter b of the ChemO[^187] *mutatis mutandis*; where the ChemO refers:[^188]
+  in accordance with Articles 10, 11 and 93 paragraph 1 letter b of the ChemO[^187] *mutatis mutandis*; where the ChemO refers:[^188]
   - 1. to the manufacturer, this shall be understood for the purposes of this Ordinance as the authorisation holder,
   - 2. to dangerous substances and preparations, this shall be understood for the purposes of this Ordinance as all biocidal products and active substances for use in biocidal products.
 
@@ -2082,15 +2082,15 @@ Products used for the disinfection and preservation of human or animal corpses, 
 [^177]: Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
 [^178]: [AS 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 No I 3; 2014 2073 Annex 11 No 1, 3857. AS 2015 1903 Art. 91]. See now: the O of 5 June 2015 (SR 813.11).
 [^179]: Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
-[^180]: [AS 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 No I 3; 2014 2073 Annex 11 No 1, 3857. AS 2015 1903 Art. 91]. See now: the O of 5 June 2015 (SR 813.11).
-[^181]: Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+[^180]: SR 813.11
+[^181]: Amended by Annex 10 No II 3 of the Plant Protection Products Ordinance of 20 Aug. 2025, in force since 1 Dec. 2025 (AS 2025 565).
 [^182]: SR 817.0. The reference was amended on 1 May 2017 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512).
 [^183]: [AS 1999 1780, 2748 Annex 5 No 6; 2001 3294 No II 14; 2002 4065; 2003 4927; 2005 973, 2695 No II 19, 5555; 2007 4477 No IV 70; 2008 3655, 4377 Annex 5 No 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. See now: the O of 26 Oct. 2011 (SR 916.307).
 [^184]: Correction of 23 Dec. 2014 (AS 2014 4719).
 [^185]: Amended by No I of the O of 20 June 2014, in force since 15 July 2014 (AS 2014 2073).
 [^186]: Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
-[^187]: [AS 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 No I 3; 2014 2073 Annex 11 No 1, 3857. AS 2015 1903 Art. 91]. See now: the O of 5 June 2015 (SR 813.11).
-[^188]: Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
+[^187]: SR 813.11
+[^188]: Amended by Annex 10 No II 3 of the Plant Protection Products Ordinance of 20 Aug. 2025, in force since 1 Dec. 2025 (AS 2025 565).
 [^189]: Amended by No I of the O of 18 Nov. 2020, in force since 15 Dec. 2020 (AS 2020 5125).
 [^190]: Amended by No I of the O of 5 June 2015, in force since 1 July 2015 (AS 2015 1985).
 [^191]: Directive 2000/54/EC of the European Parliament and of the Council of 18 September 2000 on the protection of workers from risks related to exposure to biological agents at work, OJ L 262 of 17 October 2000, p. 21.
