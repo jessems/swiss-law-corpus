@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/417"
 title: "Ordonnance de l'OFAG du 12 juin 2013 sur les catalogues et les listes de variétés végétales utilisées à des fins agricoles (Ordonnance sur les variétés)"
 lang: "fr"
-version: "2024-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20241201/fr/xml/fedlex-data-admin-ch-eli-cc-2013-417-20241201-fr-xml-2.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2013-417-20251201-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance de l’OFAG <br>sur les catalogues et les listes de variétés végé
 
 (Ordonnance sur les variétés)
 
-du 12 juin 2013 (État le 1<sup>er</sup> décembre 2024)
+du 12 juin 2013 (État le 1<sup>er</sup> décembre 2025)
 
 L’Office fédéral de l’agriculture (OFAG),
 
@@ -29,7 +29,7 @@ Les annexes de la présente ordonnance comprennent les catalogues et listes suiv
 
 | Catalogue / liste | Annexe |
 |---|---|
-| a. Variétés de céréales | [tab] |
+| a. Variétés de céréales |  |
 | 1. dont la production, la certification et la commercialisation des semences en tant que matériel certifié sont autorisées | Annexe 1, liste A |
 | 2. dont la production et la certification des semences, mais non leur commercialisation, sont autorisées | Annexe 1, liste B |
 | b. Variétés de pommes de terre dont la certification et la commercialisation des plants en tant que matériel certifié sont autorisées | [tab]Annexe 2 |
@@ -38,7 +38,7 @@ Les annexes de la présente ordonnance comprennent les catalogues et listes suiv
 | e. Variétés de betteraves dont la certification et la commercialisation des semences en tant que matériel certifié sont autorisées | [tab]Annexe 5 |
 | f. Variétés de légumes dont la certification et la commercialisation des semences en tant que matériel certifié et que matériel standard sont autorisées | [tab]Annexe 6 |
 | g. Variétés de fruits dont la certification et la commercialisation du matériel de multiplication en tant que matériel certifié sont autorisées | [tab]Annexe 7 |
-| h. Variétés de cépages | [tab] |
+| h. Variétés de cépages |  |
 | 1. dont la certification et la commercialisation du matériel de multiplication en tant que matériel certifié sont autorisées | Annexe 8, liste A |
 | 2. dont la production et la commercialisation du matériel de multiplication en tant que matériel standard sont autorisées | Annexe 8, liste B |
 | i. Variétés qui ont été supprimées du catalogue, mais dont la commercialisation des semences est encore autorisée jusqu’à la date indiquée | [tab]Annexe 9 |
@@ -80,10 +80,13 @@ Annexe 1
 | Altare | 2010 | Forme de printemps | 41 |
 | Arina | 1981 | Forme d’automne | 41 |
 | Arpille | 2021 | Forme de printemps | 41 |
+| Arpitteta | 2025 | Forme d’automne | 41 |
 | Ataro | 2004 | Forme d’automne | 56 |
 | Axen | 2020 | Forme d’automne | 41 |
 | Balbalera | 2024 | Forme d’automne | 41 |
 | Baretta | 2016 | Forme d’automne | 41 |
+| Barillette | 2025 | Forme de printemps | 41 |
+| Barme | 2025 | Forme de printemps | 41 |
 | Bimis | 2021 | Forme d’automne | 41 |
 | Bishorn | 2021 | Forme d’automne | 41 |
 | Bodeli | 2021 | Forme d’automne | 41 |
@@ -93,7 +96,7 @@ Annexe 1
 | Caminada | 2022 | Forme d’automne | 41 |
 | Campello | 2016 | Forme d’automne | 41 |
 | Campanile | 2019 | Forme d’automne | 41 |
-| Carasso | 2005 | Forme de printemps | 41 |
+| Cardinello | 2025 | Forme d’automne | 41 |
 | Caroti | 2010 | Forme d’automne | 266 |
 | Cassagno | 2019 | Forme de printemps | 41 |
 | CH 211.14074 | 2023 | Forme d’automne, variété composante | 41 |
@@ -108,6 +111,7 @@ Annexe 1
 | Cian | 2022 | Forme d’automne | 56 |
 | Colinta | 2021 | Forme d’automne | 41 |
 | Diavel | 2018 | Forme de printemps et d’automne | 41 |
+| Dicava | 2025 | Forme de printemps | 41 |
 | Digana | 2011 | Forme de printemps | 41 |
 | Dilago | 2017 | Forme d’automne | 41 |
 | Diribia | 2022 | Forme d’automne | 41 |
@@ -138,7 +142,6 @@ Annexe 1
 | Molinera | 2010 | Forme d’automne | 41 |
 | Montalbano | 2016 | Forme d’automne | 41 |
 | Montalto | 2014 | Forme d’automne | 41 |
-| Montdor | 2015 | Forme d’automne | 41 |
 | Mossette | 2020 | Forme d’automne | 41 |
 | Nufenen | 2018 | Forme de printemps | 41 |
 | Ometto | 2024 | Forme de printemps | 41 |
@@ -156,7 +159,6 @@ Annexe 1
 | Royal | 2016 | Forme d’automne | 56 |
 | Runal | 1995 | Forme d’automne | 41 |
 | Russi | 2019 | Forme d’automne | 41 |
-| Scaletta | 2005 | Forme d’automne | 41 |
 | Scaro | 2006 | Forme d’automne | 56 |
 | Schilthorn | 2021 | Forme d’automne | 41 |
 | Segor | 2003 | Forme d’automne | 41 |
@@ -198,7 +200,6 @@ Annexe 1
 | Raisa | 2018 |  | 56 |
 | Selun | 2019 |  | 41 |
 | Serpentin | 2018 |  | 56 |
-| Titan | 2005 |  | 56 |
 | Zürcher Oberländer Rotkorn | 2012 |  | 56 |
 | 6. Triticale/*X Triticosecale*Wittm. |  |  |  |
 | Balino | 2018 | Forme d’automne | 41 |
@@ -213,8 +214,8 @@ Annexe 1
 | Dénomination de la variété | Inscription | Type d’utilisation* | Région d’examen** | Précocité | Responsable de la sélection conservatrice |
 |---|---|---|---|---|---|
 | 7. Maïs/*Zea mays* L. |  |  |  |  |  |
+| Bajeno | 2025 | M.E. | N | mi-précoce | 78 |
 | Delcampo | 2011 | M.G. | N | mi-tardive | 41 |
-| Gedeo | 2023 | M.E. | N | mi-précoce | 78 |
 | KWS Chiasso | 2023 | M.G., M.E. | N | mi-précoce | 78 |
 | Poya | 2010 | M.E. | N | précoce | 41 |
 | Pralinia | 2008 | M.E. | N | précoce | 41 |
@@ -280,14 +281,13 @@ Annexe 3
 | Preval | 1993 |  | 162 |
 | Tetrax | 2013 |  | 162 |
 | Fétuque rouge/*Festuca rubra* L. |  |  |  |
-| – |  |  |  |
+| Rotuma | 2024 | octoploïde | 162 |
 | Festulolium/*x Festulolium braunii* |  |  |  |
 | Felimare | 2018 |  | 162 |
 | Felovia | 2009 |  | 162 |
 | Ray-grass d’Italie/Ray-Grass Westerwold/*Lolium multiflorum* Lam. |  |  |  |
 | Ray-grass d’Italie: |  |  |  |
 | Bipes | 2021 |  | 162 |
-| Caribu | 2005 |  | 162 |
 | Elvis | 2012 |  | 263 |
 | Midas | 2011 |  | 162 |
 | Morunga | 2010 |  | 162 |
@@ -327,7 +327,6 @@ Annexe 3
 | Soronia | 2017 | tardive | 162 |
 | Vidalia | 2014 | tardive | 162 |
 | Ray-grass hybride/*Lolium x hybridum* Hausskn. |  |  |  |
-| Antilope | 1995 |  | 162 |
 | Bobak | 2016 |  | 162 |
 | Daboya | 2010 |  | 162 |
 | Dorcas | 1995 |  | 162 |
@@ -416,16 +415,17 @@ Annexe 4
 | Alambix | 2023 | 41 |
 | Amandine | 2012 | 41 |
 | Arnold | 2023 | 41 |
-| Aveline | 2005 | 41 |
 | Bagera | 2007 | 41 |
 | Cataline | 2007 | 41 |
 | Coraline | 2014 | 41 |
+| Elgin | 2025 | 41 |
 | Farmosa | 2024 | 41 |
 | Galice | 2015 | 41 |
 | Gallec | 2000 | 41 |
 | Kalinka | 2017 | 41 |
 | Miraculix | 2024 | 41 |
 | Navaro | 2020 | 41 |
+| Noa | 2025 | 41 |
 | Obélix | 2014 | 41 |
 | Odalix | 2024 | 41 |
 | Opaline | 2009 | 41 |
@@ -438,8 +438,6 @@ Annexe 4
 | Tamarix | 2022 | 41 |
 | Tequila | 2014 | 41 |
 | Tourmaline | 2013 | 41 |
-| Toutatis | 2015 | 41 |
-| Vanessa | 2005 | 41 |
 | Xena | 2018 | 41 |
 | 3. Colza/*Brassica napus* L. (partim) |  |  |
 | – |  |  |
@@ -456,10 +454,14 @@ Annexe 5
 |---|---|---|
 | Agueda KWS | 2020 | 78 |
 | Antonica KWS | 2023 | 78 |
+| BTS 1715 | 2025 | 992 |
 | BTS 2030 | 2023 | 992 |
 | BTS 2725 | 2020 | 992 |
+| BTS 4780 | 2025 | 992 |
 | BTS 8735 | 2024 | 992 |
+| BTS Smart 2040 N | 2025 | 992 |
 | BTS Smart 4825 | 2022 | 992 |
+| BTS Smart 4960 N | 2025 | 992 |
 | Caroll | 2020 | 990 |
 | Chevrolet | 2021 | 990 |
 | Contra KWS | 2024 | 78 |
@@ -470,9 +472,12 @@ Annexe 5
 | Michelangelo | 2023 | 990 |
 | Monteverdi | 2023 | 990 |
 | Novalina KWS | 2020 | 78 |
+| Novatessa KWS | 2025 | 78 |
+| Patrizia KWS | 2025 | 78 |
 | Smart Arosa KWS | 2022 | 78 |
 | Smart Belamia KWS | 2020 | 78 |
 | Smart Beppina KWS | 2024 | 78 |
+| Smart Edytka KWS | 2025 | 78 |
 | Smart Manja KWS | 2020 | 78 |
 | St Gotthard | 2023 | 990 |
 | Tesla | 2020 | 990 |
@@ -1193,8 +1198,7 @@ Annexe 9
 | Pollux | 30 novembre 2026 |
 | Épeautre/*Triticum aestivum*L. subsp.*spelta*(L.) Thell. |  |
 | Tauro | 30 novembre 2026 |
-| Ray-grass anglais/*Lolium perenne* L. |  |
-| Vercade | 31 décembre 2025 |
+| Titan | 30 novembre 2027 |
 
 Annexe 10
 
