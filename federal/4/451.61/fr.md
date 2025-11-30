@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/39"
 title: "Ordonnance du 11 décembre 2015 sur l'accès aux ressources génétiques et le partage juste et équitable des avantages découlant de leur utilisation (Ordonnance de Nagoya, ONag)"
 short: "ONag"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/39/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-39-20170101-fr-xml-6.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/39/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2016-39-20251201-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’accès aux ressources génétiques et le partage juste 
 
 (Ordonnance de Nagoya, ONag)
 
-du 11 décembre 2015 (État le 1<sup>er</sup> janvier 2017)
+du 11 décembre 2015 (État le 1<sup>er</sup> décembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -179,13 +179,13 @@ L’OFEV est l’autorité compétente et le correspondant national pour le Prot
 | a. médicaments (à usage humain ou vétérinaire) | Institut suisse des produits thérapeutiques (Swissmedic) | Ordonnance du 21 septembre 2018 sur les médicaments[^7] |
 | b. médicaments immunologiques à usage vétérinaire | Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) | Ordonnance du 21 septembre 2018 sur les médicaments |
 | c. denrées alimentaires, additifs, auxiliaires technologiques | OSAV | Ordonnance du 23 novembre 2005 sur les denrées alimentaires et les objets usuels[^8] |
-| d. produits phytosanitaires | Office fédéral de l’agriculture (OFAG) | Ordonnance du 12 mai 2010 sur les produits phytosanitaires[^9] |
-| e. engrais | OFAG | Ordonnance du 10 janvier 2001 sur les engrais[^10] |
-| f. aliments pour animaux | OFAG | Ordonnance du 26 octobre 2011 sur les aliments pour animaux[^11] |
-| g. matériel végétal de multiplication pour emplois sylvicoles uniquement | OFEV | Ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^12] |
-| h. matériel végétal de multiplication pour tout autre emploi | OFAG | Ordonnance du 7 décembre 1998 sur le matériel de multiplication[^13] |
-| i. produits biocides | Office fédéral de la santé publique (OFSP) | Ordonnance du 18 mai 2005 sur les produits biocides[^14] |
-| j. produits chimiques | OFSP | Ordonnance du 5 juin 2015 sur les produits chimiques[^15] |
+| d.[^9] produits phytosanitaires | OSAV | Ordonnance du 20 août 2025 sur les produits phytosanitaires[^10] |
+| e. engrais | OFAG | Ordonnance du 10 janvier 2001 sur les engrais[^11] |
+| f. aliments pour animaux | OFAG | Ordonnance du 26 octobre 2011 sur les aliments pour animaux[^12] |
+| g. matériel végétal de multiplication pour emplois sylvicoles uniquement | OFEV | Ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement[^13] |
+| h. matériel végétal de multiplication pour tout autre emploi | OFAG | Ordonnance du 7 décembre 1998 sur le matériel de multiplication[^14] |
+| i. produits biocides | Office fédéral de la santé publique (OFSP) | Ordonnance du 18 mai 2005 sur les produits biocides[^15] |
+| j. produits chimiques | OFSP | Ordonnance du 5 juin 2015 sur les produits chimiques[^16] |
 | k. autres produits | OFEV | Ordonnance du 10 septembre 2008 sur la dissémination dans l’environnement |
 
 <sup>2</sup> S’il n’est pas prouvé, au début de la procédure d’autorisation, que l’obligation de notifier a été respectée, les autorités compétentes demandent à l’utilisateur d’en apporter la preuve avant la fin de la procédure.
@@ -212,7 +212,7 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^16]
+…[^17]
 
 [^1]: RS 451
 [^2]: RS 0.451.432
@@ -220,13 +220,14 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^4]: Règlement (UE) no 511/2014 du Parlement européen et du Conseil du 16 avril 2014 relatif aux mesures concernant le respect par les utilisateurs dans l’Union du protocole de Nagoya sur l’accès aux ressources génétiques et le partage juste et équitable des avantages découlant de leur utilisation, JO L 150 du 20 mai 2014, p. 59.
 [^5]: Cf. note de bas de page relative à l’art. 4, al. 4.
 [^6]: RS 0.451.43
-[^7]: RS 812.212.21. Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+[^7]: RS 812.212.21. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
 [^8]: RS 817.02
-[^9]: RS 916.161
-[^10]: RS 916.171
-[^11]: RS 916.307
-[^12]: RS 814.911
-[^13]: RS 916.151
-[^14]: RS 813.12
-[^15]: RS 813.11
-[^16]: Les mod. peuvent être consultées au RO 2016 277.
+[^9]: Nouvelle teneur selon l’annexe 10 ch. II 1 de l’O du 20 août 2025 sur les produits phytosanitaires, en vigueur depuis le 1er déc. 2025 (RO 2025 565).
+[^10]: RS 916.161
+[^11]: RS 916.171
+[^12]: RS 916.307
+[^13]: RS 814.911
+[^14]: RS 916.151
+[^15]: RS 813.12
+[^16]: RS 813.11
+[^17]: Les mod. peuvent être consultées au RO 2016 277.

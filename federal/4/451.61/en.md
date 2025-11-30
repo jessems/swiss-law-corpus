@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/39"
 title: "Ordinance of 11 December 2015 on the Nagoya Protocol on Access to Genetic Resources and the Fair and Equitable Sharing of Benefits Arising from their Utilization (Nagoya Ordinance, NagO)"
 short: "NagO"
 lang: "en"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/39/20170101/en/xml/fedlex-data-admin-ch-eli-cc-2016-39-20170101-en-xml-6.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/39/20251201/en/xml/fedlex-data-admin-ch-eli-cc-2016-39-20251201-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Access to Genetic Resources and the Fair and Equitable Sharing o
 
 (Nagoya Ordinance, NagO)
 
-of 11 December 2015 (Status as of 1 January 2017)
+of 11 December 2015 (Status as of 1 December 2025)
 
 The Swiss Federal Council,
 
@@ -181,13 +181,13 @@ The FOEN is the competent authority and focal point for the Nagoya Protocol. It 
 | a. Therapeutic products (Human and animal therapeutic products) | Swiss Agency for Therapeutic Products (Swissmedic) | Ordinance of 21 September 2018[^7] on Therapeutic Products |
 | b. Immunological therapeutic products for use by veterinaries | Federal Food Safety and Veterinary Office (FSVO) | Ordinance of 21 September 2018[^8] on Therapeutic Products |
 | c. Foodstuffs, additives, processing aids | FSVO | Ordinance of 23 November 2005[^9] on Foodstuffs and Utility Articles |
-| d. Plant protection products | Federal Office for Agriculture (FOAG) | Ordinance of 12 May 2010[^10] on Plant Protection Products |
-| e. Fertilisers | FOAG | Ordinance of 10 January 2001[^11] on the Placing on the Market of Fertilisers |
-| f. Animal feedstuffs | FOAG | Ordinance of 26 October 2011[^12] on the Production and Marketing of Feedstuffs |
-| g. Plant propagation material exclusively for use in forests | FOEN | Ordinance of 10 September 2008[^13] on the Handling of Organisms in the Environment |
-| h. Plant propagation material for all other uses | FOAG | Ordinance of 7 December 1998[^14] on the Production and Placement on the Market of Plant Propagation Material |
-| i. Biocide products | Federal Office of Public Health (FOPH) | Ordinance of 18 May 2005[^15] on Biocide Products |
-| j. Chemicals | FOPH | Ordinance of 5 June 2015[^16] on Protection against Dangerous Substances and Preparations |
+| [tab]d.[^10] Plant protection products | FSVO | Ordinance of 20 August 2025[^11] on Plant Protection Products |
+| e. Fertilisers | Federal Office for Agriculture (FOAG) | Ordinance of 10 January 2001[^12] on the Placing on the Market of Fertilisers |
+| f. Animal feedstuffs | FOAG | Ordinance of 26 October 2011[^13] on the Production and Marketing of Feedstuffs |
+| g. Plant propagation material exclusively for use in forests | FOEN | Ordinance of 10 September 2008[^14] on the Handling of Organisms in the Environment |
+| h. Plant propagation material for all other uses | FOAG | Ordinance of 7 December 1998[^15] on the Production and Placement on the Market of Plant Propagation Material |
+| i. Biocide products | Federal Office of Public Health (FOPH) | Ordinance of 18 May 2005[^16] on Biocide Products |
+| j. Chemicals | FOPH | Ordinance of 5 June 2015[^17] on Protection against Dangerous Substances and Preparations |
 | k. Other products | FOEN | Ordinance of 10 September 2008 on the Handling of Organisms in the Environment |
 
 <sup>2</sup> If no evidence of compliance with the notification requirement is submitted at the beginning of the process, the competent authorities require users to submit evidence of compliance before the authorisation process is completed.
@@ -208,14 +208,6 @@ The amendment of other legislation is specified in the Annex.
 
 <sup>2</sup> Article 8 comes into force on 1 January 2017.
 
-Annex
-
-# Amendments of other legislation
-
-The legislation below is amended as follows:
-
-...[^17]
-
 [^1]: SR 451
 [^2]: SR 0.451.432
 [^3]: SR 0.451.43
@@ -225,11 +217,11 @@ The legislation below is amended as follows:
 [^7]: SR 812.212.21.The reference was adjusted to 1 Jan. 2019 in application of Art. 12 para. 2 of the Publication Act of 18 June 2004 (SR 170.512).
 [^8]: SR 812.212.21.The reference was adjusted to 1 Jan. 2019 in application of Art. 12 para. 2 of the Publication Act of 18 June 2004 (SR 170.512).
 [^9]: SR 817.02
-[^10]: SR 916.161
-[^11]: SR 916.171
-[^12]: SR 916.307
-[^13]: SR 814.911
-[^14]: SR 916.151
-[^15]: SR 813.12
-[^16]: SR 813.11
-[^17]: The amendments may be consulted under AS 2016 277.
+[^10]: Amended by Annex 10 No II 1 of the O of 20 Aug. 2025 on Plant Protection Products, in force since 1 Dec. 2025 (AS 2025 565).
+[^11]: SR 916.161
+[^12]: SR 916.171
+[^13]: SR 916.307
+[^14]: SR 814.911
+[^15]: SR 916.151
+[^16]: SR 813.12
+[^17]: SR 813.11
