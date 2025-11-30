@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/1073"
 title: "Befristetes Abkommen vom 14. Dezember 2020 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Mobilität von Dienstleistungserbringern (mit Anhängen und Briefwechsel)"
 short: "SMA"
 lang: "de"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1073/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2020-1073-20221201-de-xml-4.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1073/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2020-1073-20251201-de-xml.xml"
 format: "akn"
 ---
 
@@ -24,7 +24,7 @@ Vorläufig angewendet ab 1. Januar 2021
 
 Inkrafttreten durch Notenaustausch am 1. Dezember 2022[^1]
 
-(Stand am 1. Dezember 2022)
+(Stand am 1. Dezember 2025)
 
 Die Schweizerische Eidgenossenschaft (die «Schweiz») <br>und <br>das Vereinigte Königreich von Grossbritannien und Nordirland <br>(das «Vereinigte Königreich»),
 
@@ -483,7 +483,7 @@ Ich benutze diesen Anlass, um Sie, Frau Ministerin, meiner ausgezeichneten Hocha
 [^5]: SR 0.946.293.671
 [^6]: In Bezug auf die Schweiz bezieht sich der Begriff «Arbeitsmassnahmen» auf im Sektor und am Ort der Tätigkeit bestehende Massnahmen, die in Gesetzen, Vorschriften und Gesamtarbeitsverträgen (in Bezug auf Entlöhnung, Arbeitszeit usw.) vorgesehen sind.
 [^7]: Allein die Tatsache, dass für natürliche Personen eines bestimmten Landes im Gegensatz zu natürlichen Personen anderer Länder ein Visum gefordert wird, wird nicht als Zunichtemachung oder Schmälerung von Vorteilen aus diesem Kapitel betrachtet.
-[^8]: Mit Notenaustausch vom 14. und 17. Nov. 2022, in Kraft seit 1. Dez 2022 haben die Vertragsparteien vereinbart, das Abk. bis zum 31. Dez. 2025 zu verlängern, sofern die Parteien nichts anders vereinbaren (AS 2022 717).
+[^8]: Das Abk. wurde verlängert bis zum 31. Dez. 2025 durch Notenaustausch vom 14. und 17. Nov. 2022 (AS 2022 717) und bis zum 31. Dez. 2029 durch Notenaustausch vom 21. Okt. 2025, in Kraft seit 1. Dez 2025 (AS 2025 693).
 [^9]: Der in Unterabsatz (a)(iii) genannte Vertrag über die Erbringung von Dienstleistungen muss den Anforderungen der Gesetze und Vorschriften genügen, die am Ort der Vertragsausführung gelten.
 [^10]: Der in Unterabsatz (b)(iii) genannte Vertrag über die Erbringung von Dienstleistungen muss den Anforderungen der Gesetze und Vorschriften genügen, die am Ort der Vertragsausführung gelten.
 [^11]: Die Berufserfahrung muss nach Erreichen der Volljährigkeit erworben werden.
