@@ -4,8 +4,8 @@ sr: "0.741.826.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/49"
 title: "Accordo di cooperazione del 18 dicembre 2013 tra la Confederazione svizzera, da una parte, e l'Unione europea e i suoi Stati membri, dall'altra, sui programmi europei di navigazione satellitare (con allegati)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/49/20140101/it/xml/fedlex-data-admin-ch-eli-cc-2014-49-20140101-it-xml-2.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/49/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2014-49-20251201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,9 @@ Testo originale
 
 Accordo di cooperazione<br>tra la Confederazione svizzera, da una parte, e <br>l’Unione europea e i suoi Stati membri, dall’altra, <br>sui programmi europei di navigazione satellitare
 
-Concluso a Bruxelles il 18 dicembre 2013
+Concluso a Bruxelles il 18 dicembre 2013<br>Applicato provvisoriamente dalla Svizzera e dallʼUnione europea dal 1° gennaio 2014<br>Entrato in vigore il 1° dicembre 2025[^1]
 
-Applicato provvisoriamente dalla Svizzera e dallʼUnione europea dal 1° gennaio 2014
-
-(Stato 1° gennaio 2014)
+(Stato 1° dicembre 2025)
 
 La Confederazione svizzera,
 
@@ -51,19 +49,19 @@ desiderando stabilire formalmente una collaborazione in tutti gli aspetti dei pr
 
 riconoscendo l’interesse manifestato dalla Svizzera per tutti i servizi GNSS, come forniti da EGNOS e Galileo, incluso il servizio pubblico regolamentato («PRS»);
 
-considerando l’accordo del 25 giugno 2007[^1] di cooperazione scientifica e tecnologica tra la Comunità europea e la Comunità europea dell’energia atomica, da una parte, e la Confederazione svizzera, dall’altra;
+considerando l’accordo del 25 giugno 2007[^2] di cooperazione scientifica e tecnologica tra la Comunità europea e la Comunità europea dell’energia atomica, da una parte, e la Confederazione svizzera, dall’altra;
 
-riconoscendo l’accordo del 28 aprile 2008[^2] tra la Confederazione svizzera e l’Unione europea sulle procedure di sicurezza per lo scambio di informazioni classificate («accordo sulla sicurezza»);
+riconoscendo l’accordo del 28 aprile 2008[^3] tra la Confederazione svizzera e l’Unione europea sulle procedure di sicurezza per lo scambio di informazioni classificate («accordo sulla sicurezza»);
 
 considerando i vantaggi di un livello equivalente di protezione dei GNSS europei e dei relativi servizi nei territori delle parti;
 
 riconoscendo gli obblighi delle parti discendenti dal diritto internazionale, in particolare gli obblighi della Svizzera in quanto stato neutrale permanente;
 
-riconoscendo che il regolamento (CE) n. 683/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008[^3], concernente il proseguimento dell’attuazione dei programmi europei di navigazione satellitare (EGNOS e Galileo), assegna alla Comunità europea la proprietà di tutti i beni materiali e immateriali creati o sviluppati nell’ambito dei programmi europei GNSS, come definiti in tale regolamento;
+riconoscendo che il regolamento (CE) n. 683/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008[^4], concernente il proseguimento dell’attuazione dei programmi europei di navigazione satellitare (EGNOS e Galileo), assegna alla Comunità europea la proprietà di tutti i beni materiali e immateriali creati o sviluppati nell’ambito dei programmi europei GNSS, come definiti in tale regolamento;
 
-considerando il regolamento (UE) n. 912/2010 del Parlamento europeo e del Consiglio, del 22 settembre 2010[^4], che istituisce l’Agenzia del GNSS europeo;
+considerando il regolamento (UE) n. 912/2010 del Parlamento europeo e del Consiglio, del 22 settembre 2010[^5], che istituisce l’Agenzia del GNSS europeo;
 
-considerando la decisione n. 1104/2011/UE del Parlamento europeo e del Consiglio, del 25 ottobre 2011[^5], relativa alle regole di accesso al servizio pubblico regolamentato offerto dal sistema globale di navigazione satellitare istituito dal programma Galileo,
+considerando la decisione n. 1104/2011/UE del Parlamento europeo e del Consiglio, del 25 ottobre 2011[^6], relativa alle regole di accesso al servizio pubblico regolamentato offerto dal sistema globale di navigazione satellitare istituito dal programma Galileo,
 
 hanno convenuto quanto segue:
 
@@ -87,7 +85,7 @@ Ai fini del presente accordo si intende per:
 - 6. «servizio pubblico regolamentato» (PRS), un servizio fornito dal sistema introdotto nel quadro del programma Galileo, riservato agli utenti autorizzati dai governi per applicazioni sensibili che richiedono un efficace controllo dell’accesso e una grande continuità di servizio;
 - 7. «misura di regolamentazione», qualsiasi legge, regolamento, politica, norma, procedura, decisione o altro provvedimento amministrativo adottato da una delle parti;
 - 8. «interoperabilità», l’attitudine dei sistemi globali e regionali di navigazione satellitare e di potenziamento dei segnali, nonché dei servizi da essi forniti, ad essere utilizzati insieme per ottenere migliori prestazioni al livello dell’utenza rispetto a quelle che si otterrebbero basandosi unicamente sul servizio aperto di un solo sistema;
-- 9. «proprietà intellettuale», il significato corrispondente alla definizione di cui all’articolo 2, punto viii), della Convenzione istitutiva dell’Organizzazione mondiale della proprietà intellettuale, sottoscritta a Stoccolma il 14 luglio 1967[^6];
+- 9. «proprietà intellettuale», il significato corrispondente alla definizione di cui all’articolo 2, punto viii), della Convenzione istitutiva dell’Organizzazione mondiale della proprietà intellettuale, sottoscritta a Stoccolma il 14 luglio 1967[^7];
 - 10. «informazioni classificate», informazioni, sotto qualsiasi forma, che devono essere protette da una divulgazione non autorizzata che potrebbe arrecare un pregiudizio, di vario grado, ad interessi fondamentali, tra i quali la sicurezza nazionale, delle parti o di singoli Stati membri. La classificazione delle informazioni è indicata da un contrassegno di classificazione. Un’informazione di questo tipo è classificata dalle parti conformemente alla normativa e alla regolamentazione applicabili e deve essere protetta per impedirne l’eventuale perdita di riservatezza, integrità e disponibilità.
 
 ###### Art. 3 Principi della cooperazione
@@ -113,7 +111,7 @@ Le parti svolgono le attività di cooperazione contemplate dal presente accordo 
 
 ###### Art. 5 Spettro radio
 
-<sup>1.</sup> Le parti convengono di proseguire la cooperazione e il mutuo sostegno nelle questioni relative allo spettro radio nell’ambito dell’Unione internazionale delle telecomunicazioni («UIT»), tenendo conto del «Memorandum of Understanding on the Management of ITU filings of the Galileo radio-navigation satellite service system», del 5 novembre 2004[^7].
+<sup>1.</sup> Le parti convengono di proseguire la cooperazione e il mutuo sostegno nelle questioni relative allo spettro radio nell’ambito dell’Unione internazionale delle telecomunicazioni («UIT»), tenendo conto del «Memorandum of Understanding on the Management of ITU filings of the Galileo radio-navigation satellite service system», del 5 novembre 2004[^8].
 
 <sup>2.</sup> Le parti si scambiano informazioni sulle domande di frequenza e tutelano le frequenze assegnate a Galileo, allo scopo di assicurare la disponibilità dei servizi di Galileo a beneficio degli utenti di tutto il mondo, e in particolare della Svizzera e dell’Unione europea.
 
@@ -129,7 +127,7 @@ Le parti svolgono le attività di cooperazione contemplate dal presente accordo 
 
 ###### Art. 7 Appalti
 
-<sup>1.</sup> Per gli acquisti relativi ai programmi europei GNSS, le parti applicano i propri impegni nel quadro dell’accordo sugli appalti pubblici («GPA») dell’Organizzazione mondiale del commercio («OMC») e dell’accordo del 21 giugno 1999[^8] tra la Comunità europea e la Confederazione svizzera su alcuni aspetti relativi agli appalti pubblici.
+<sup>1.</sup> Per gli acquisti relativi ai programmi europei GNSS, le parti applicano i propri impegni nel quadro dell’accordo sugli appalti pubblici («GPA») dell’Organizzazione mondiale del commercio («OMC») e dell’accordo del 21 giugno 1999[^9] tra la Comunità europea e la Confederazione svizzera su alcuni aspetti relativi agli appalti pubblici.
 
 <sup>2.</sup> Fatto salvo l’articolo XXIII del GPA (articolo III del GPA riveduto), le entità svizzere hanno diritto di partecipare alle procedure di appalto per la fornitura di servizi connessi ai programmi europei GNSS.
 
@@ -139,7 +137,7 @@ Le parti incoraggiano e sostengono la cooperazione tra le rispettive industrie, 
 
 ###### Art. 9 Diritti di proprietà intellettuale
 
-Per agevolare la cooperazione industriale, le parti accordano e garantiscono la protezione adeguata ed efficace dei diritti di proprietà intellettuale nei campi e nei settori connessi allo sviluppo e all’utilizzo del GNSS europeo, conformemente alle norme internazionali più rigorose stabilite dall’«Accordo sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio (TRIPS)» dell’OMC[^9], ivi compresi mezzi efficaci per garantirne l’osservanza.
+Per agevolare la cooperazione industriale, le parti accordano e garantiscono la protezione adeguata ed efficace dei diritti di proprietà intellettuale nei campi e nei settori connessi allo sviluppo e all’utilizzo del GNSS europeo, conformemente alle norme internazionali più rigorose stabilite dall’«Accordo sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio (TRIPS)» dell’OMC[^10], ivi compresi mezzi efficaci per garantirne l’osservanza.
 
 ###### Art. 10 Controllo delle esportazioni
 
@@ -155,7 +153,7 @@ Per agevolare la cooperazione industriale, le parti accordano e garantiscono la 
 
 <sup>3.</sup> Per individuare e rispondere efficacemente alle esigenze degli utenti, le entità delle parti possono utilizzare il futuro forum degli utenti GNSS.
 
-<sup>4.</sup> Il presente accordo non pregiudica i diritti e gli obblighi delle parti discendenti dall’accordo che istituisce l’OMC[^10].
+<sup>4.</sup> Il presente accordo non pregiudica i diritti e gli obblighi delle parti discendenti dall’accordo che istituisce l’OMC[^11].
 
 ###### Art. 12 Norme, certificazione e misure di regolamentazione
 
@@ -303,7 +301,7 @@ Allegato II
 
 Per il periodo dal 2014 in poi, il contributo svizzero è versato annualmente.
 
-2. Il regolamento finanziario applicabile al bilancio generale dell’Unione[^11] e le relative modalità di applicazione[^12] si applicano, in particolare, alla gestione del contributo della Svizzera.
+2. Il regolamento finanziario applicabile al bilancio generale dell’Unione[^12] e le relative modalità di applicazione[^13] si applicano, in particolare, alla gestione del contributo della Svizzera.
 
 3. Le spese di viaggio e di soggiorno sostenute dai rappresentanti e dagli esperti della Svizzera per la partecipazione a riunioni organizzate dalla Commissione e legate all’attuazione dei programmi saranno rimborsate dalla Commissione sulla stessa base e conformemente alle procedure attualmente in vigore per gli esperti degli Stati membri.
 
@@ -319,15 +317,16 @@ Il contributo è espresso in euro ed è versato su un conto bancario della Commi
 
 Eventuali ritardi nel pagamento del contributo daranno luogo a un pagamento di interessi, da parte della Svizzera, sull’importo dovuto a decorrere dalla data di scadenza. Il tasso d’interesse è il tasso applicato dalla Banca centrale europea alle sue principali operazioni di rifinanziamento, come pubblicato nella Gazzetta ufficiale dell’Unione europea, serie C, in vigore il primo giorno di calendario del mese di scadenza, maggiorato di 3,5 punti percentuali.
 
-[^1]: RS 0.420.513.1
-[^2]: RS 0.514.126.81
-[^3]: GUUE L 196 del 24.7.2008, pag. 1.
-[^4]: GUUE L 276 del 20.10.2010, pag. 11.
-[^5]: GUUE L 287 del 4.11.2011, pag. 1.
-[^6]: RS 0.230
-[^7]: Non pubblicato nella RU.
-[^8]: RS 0.172.052.68
-[^9]: RS 0.632.20, allegato 1C
-[^10]: RS 0.632.20
-[^11]: Regolamento (UE, Euratom) n. 966/2012 del Parlamento europeo e del Consiglio, del 25 ottobre 2012, che stabilisce le regole finanziarie applicabili al bilancio generale dell’Unione e che abroga il regolamento (CE, Euratom) n. 1605/2002 del Consiglio (GUUE L 298 del 26.10.2012, pag. 1).
-[^12]: Regolamento delegato (UE) n. 1268/2012 della Commissione, del 29 ottobre 2012, recante le modalità di applicazione del regolamento (UE, Euratom) n. 966/2012 del Parlamento europeo e del Consiglio che stabilisce le regole finanziarie applicabili al bilancio generale dell’Unione (GUUE L 362 del 31.12.2012, pag. 1).
+[^1]: Notifica del 7 lug. 2015 e 17 ott. 2025 (RU 2025 757).
+[^2]: RS 0.420.513.1
+[^3]: RS 0.514.126.81
+[^4]: GUUE L 196 del 24.7.2008, pag. 1.
+[^5]: GUUE L 276 del 20.10.2010, pag. 11.
+[^6]: GUUE L 287 del 4.11.2011, pag. 1.
+[^7]: RS 0.230
+[^8]: Non pubblicato nella RU.
+[^9]: RS 0.172.052.68
+[^10]: RS 0.632.20, allegato 1C
+[^11]: RS 0.632.20
+[^12]: Regolamento (UE, Euratom) n. 966/2012 del Parlamento europeo e del Consiglio, del 25 ottobre 2012, che stabilisce le regole finanziarie applicabili al bilancio generale dell’Unione e che abroga il regolamento (CE, Euratom) n. 1605/2002 del Consiglio (GUUE L 298 del 26.10.2012, pag. 1).
+[^13]: Regolamento delegato (UE) n. 1268/2012 della Commissione, del 29 ottobre 2012, recante le modalità di applicazione del regolamento (UE, Euratom) n. 966/2012 del Parlamento europeo e del Consiglio che stabilisce le regole finanziarie applicabili al bilancio generale dell’Unione (GUUE L 362 del 31.12.2012, pag. 1).
