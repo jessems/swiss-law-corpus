@@ -1,21 +1,21 @@
 ---
 jurisdiction: "AG"
 number: "831.100"
-title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung"
+title: "Gesetz über die SVA Aargau"
 lang: "de"
-version: "2016-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.100/versions/2255/show_as_json"
+version: "2025-12-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.100/versions/3874/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/70"
 format: "lexwork"
 ---
 
 831.100
 
-Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung
+Gesetz<br>über die SVA Aargau \*
 
-(EG AHVG/IVG)
+(SVAG)
 
-Vom 15.03.1994 (Stand 01.07.2016)
+Vom 15.03.1994 (Stand 01.12.2025)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -41,63 +41,79 @@ beschliesst:
 
 ###### § 4 Organe
 
-<sup>1</sup> Die Organe der SVA Aargau sind: \*
+<sup>1</sup> Die Organe der SVA Aargau sind die: \*
 
-- a) die Verwaltungskommission;
-- b) die Direktorin oder der Direktor;
-- c) die Revisionsstelle.
+- a) \* Verwaltungskommission;
+- b) \* Geschäftsleitung;
+- c) \* Revisionsstelle.
 
 ###### § 5 Verwaltungskommission
 
 <sup>1</sup> Die Verwaltungskommission ist das oberste Organ der SVA Aargau. \*
 
-<sup>2</sup> Die Verwaltungskommission besteht aus fünf bis sieben Mitgliedern. Der Regierungsrat wählt die Präsidentin oder den Präsidenten und die übrigen Mitglieder. \*
+<sup>2</sup> Sie besteht aus fünf bis sieben Mitgliedern. Der Regierungsrat wählt die Präsidentin oder den Präsidenten und die übrigen Mitglieder. \*
 
 <sup>2<sup>bis</sup></sup> Wählbar sind Personen, die bei Amtsantritt das 70. Altersjahr noch nicht vollendet und noch nicht 16 Jahre der Verwaltungskommission angehört haben. \*
+
+<sup>2<sup>ter</sup></sup> Mitglieder des Grossen Rats, des Regierungsrats oder Verwaltungsangestellte können nicht der Verwaltungskommission angehören. \*
 
 <sup>3</sup> Der Regierungsrat setzt die Entschädigungen für die Mitglieder der Verwaltungskommission fest.
 
 ###### § 6 Aufgaben
 
-<sup>1</sup> Der Verwaltungskommission obliegen namentlich:
+<sup>1</sup> … \*
 
-- a) die Wahl der Vizepräsidentin oder des Vizepräsidenten und der Protokollführerin oder des Protokollführers;
-- b) die grundsätzliche Leitung und Überwachung der Geschäftsführung von Sozialversicherungsanstalt[^3] und Gemeindezweigstellen;
-- c) der Erlass des Geschäftsreglementes;
-- d) der Erlass personalrechtlicher Vorschriften im Rahmen der Personalgesetzgebung;
-- e) die Wahl der Revisionsstelle für die Sozialversicherungsanstalt[^4] und die Arbeitgeberkontrolle;
-- f) die Festsetzung der Verwaltungskostenbeiträge;
-- g) die Festsetzung der Vergütungen an die Gemeinden;
-- h) die Verabschiedung der Jahresrechnung und des Jahresberichtes.
+<sup>2</sup> Die Verwaltungskommission nimmt die strategische Führung der SVA Aargau wahr und stellt die Funktionsfähigkeit der Geschäftsführung sicher. \*
+
+<sup>3</sup> Ihr obliegen namentlich: \*
+
+- a) die Wahl der Vizepräsidentin oder des Vizepräsidenten und der Sekretärin oder des Sekretärs;
+- b) die Ernennung und Abberufung der Geschäftsleitung und der Vorsitzenden oder des Vorsitzenden;
+- c) der Erlass des Organisationsreglements der SVA Aargau[^3] unter Vorbehalt der Genehmigung des Regierungsrats;
+- d) der Erlass von Vorschriften über die Gewähr für eine einwandfreie Geschäftstätigkeit gemäss Art 132<sup>septies</sup> der Verordnung über die Alters- und Hinterlassenenversicherung (AHVV) vom 31. Oktober 1947[^4];
+- e) der Erlass des Personalreglements unter Vorbehalt der Genehmigung des Regierungsrats;
+- f) der Erlass des Vergütungsreglements unter Vorbehalt der Genehmigung des Regierungsrats;
+- g) die Wahl einer Revisionsstelle, welche die bundesrechtlichen Zulassungsbedingungen erfüllt, und die Bezeichnung der Stelle, welche die Arbeitgeberkontrolle durchführt;
+- h) die Festsetzung der Verwaltungskostenbeiträge;
+- i) das Erheben der Interessenbindungen gemäss Art. 132<sup>octies</sup> AHVV;
+- j) die Sorge für ein angemessenes Risiko- und Qualitätsmanagement und ein internes Kontrollsystem zur Überwachung der Geschäftstätigkeit;
+- k) die Verabschiedung des Budgets unter Vorbehalt von Art. 67 IVG;
+- l) die Verabschiedung der Jahresrechnung und des Geschäftsberichts, die vom Regierungsrat zu genehmigen sind.
 
 ###### § 7 Amtsdauer
 
 <sup>1</sup> Die Amtsdauer der Verwaltungskommission und der Revisionsstelle beträgt ein Jahr. \*
 
-###### § 8 Direktion
+###### § 8 Geschäftsleitung \*
 
-<sup>1</sup> Die Verwaltungskommission stellt die Direktorin oder den Direktor der SVA Aargau an. \*
+<sup>1</sup> Die Geschäftsleitung ist das operative Organ. Sie steht unter der Leitung einer Vorsitzenden oder eines Vorsitzenden. \*
 
-<sup>2</sup> Die Direktorin oder der Direktor
+<sup>2</sup> … \*
 
-- a) wohnt den Sitzungen der Verwaltungskommission mit beratender Stimme und dem Recht der Antragsstellung bei;
-- b) \* leitet die SVA Aargau nach Massgabe der gesetzlichen Bestimmungen und den Weisungen der Verwaltungskommission für die interne Organisation;
-- c) \* vertritt die SVA Aargau nach aussen;
-- d) nimmt gegenüber den Bundesbehörden die Rechte und Pflichten der Leiterin oder des Leiters der Ausgleichskasse wahr und trifft alle für den Vollzug der bundesrechtlichen Aufgaben erforderlichen Massnahmen.
+<sup>3</sup> Die Geschäftsleitung setzt sich zusammen aus \*
+
+- a) der Vorsitzenden oder dem Vorsitzenden;
+- b) der Leiterin oder dem Leiter der Ausgleichskasse;
+- c) der Leiterin oder dem Leiter der IV-Stelle;
+- d) weiteren von der Verwaltungskommission bezeichneten Mitgliedern gemäss Organisationsreglement der SVA Aargau.
+
+<sup>4</sup> Die Leiterin oder der Leiter der Ausgleichskasse und die Leiterin oder der Leiter der IV-Stelle nehmen gegenüber den Bundesbehörden ihre Rechte und Pflichten wahr, treffen alle für den Vollzug der bundesrechtlichen Aufgaben erforderlichen Massnahmen und vertreten in diesem Rahmen die Ausgleichskasse beziehungsweise die IV-Stelle nach aussen. \*
 
 ###### § 9 Revisionsstelle
 
-<sup>1</sup> Die Revisionsstelle prüft das Rechnungswesen der SVA Aargau. \*
+<sup>1</sup> Die Revisionsstelle prüft das Rechnungswesen und die Geschäftsführung der SVA Aargau. \*
 
-<sup>2</sup> Sie erfüllt die Revisionsaufgaben nach den bundesrechtlichen Vorschriften, soweit die SVA Aargau Bundesrecht vollzieht. \*
+<sup>2</sup> Soweit es um den Vollzug von Bundesrecht geht, erfüllt sie zudem die Revisionsaufgaben gemäss Bundesgesetzgebung. Vorbehalten bleiben Revisionen des Bundes. \*
 
-<sup>3</sup> Sie berichtet der Verwaltungskommission und der Direktion über das Ergebnis ihrer Prüfung.
+<sup>3</sup> Sie berichtet der Verwaltungskommission und der Geschäftsleitung über das Ergebnis ihrer Prüfung. \*
+
+<sup>4</sup> Der Regierungsrat kann die Modalitäten der Revision und die Berichterstattung über die übertragenen Aufgaben gemäss § 3 durch Verordnung festlegen. \*
 
 ###### § 10 Verwaltungskosten
 
 <sup>1</sup> Die Kosten der SVA Aargau werden nach Massgabe des Aufwandes auf die verschiedenen Zweige aufgeteilt und wie folgt gedeckt: \*
 
-- a) für die Ausgleichskasse und die Gemeindezweigstellenbeiträge durch Beiträge gemäss Art. 69 AHVG;
+- a) \* für die Ausgleichskasse durch Beiträge gemäss Art. 69 AHVG;
 - b) für die IV-Stelle durch Kostenvergütungen gemäss Art. 67 IVG;
 - c) für die übertragenen Aufgaben durch Vergütungen der Auftraggeber.
 
@@ -107,15 +123,31 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden errichten Zweigstellen der SVA Aargau. Mit Zustimmung des Regierungsrates können zwei oder mehrere Gemeinden eine gemeinsame Zweigstelle führen. \*
 
-<sup>2</sup> Die Aufgaben und Befugnisse der Gemeindezweigstellen werden durch Beschluss des Regierungsrates festgesetzt, soweit sie nicht in Art. 116 der Verordnung über die Alters- und Hinterlassenenversicherung[^5] geregelt sind.
+<sup>2</sup> Die Aufgaben der Gemeindezweigstellen im Vollzug der Alters- und Hinterlassenenversicherung sind die \*
 
-<sup>3</sup> An die Kosten der Errichtung und Führung von Gemeindezweigstellen richtet die Ausgleichskasse den Gemeinden aus den Verwaltungskostenbeiträgen Vergütungen aus. Die Verwaltungskommission setzt den verhältnismässigen Anteil an den Verwaltungskostenbeiträgen sowie die Vergütung an jede Gemeinde fest.
+- a) \* Auskunftserteilung;
+- b) \* Zurverfügungstellung von Informationsmaterial;
+- c) \* Weiterleitung von Mitteilungen, Anfragen und Anträgen;
+- d) \* Unterstützung bei der Antragstellung;
+- e) \* Unterstützung bei der Erfassung von Beitragspflichtigen.
+
+<sup>2<sup>bis</sup></sup> Bezüglich der Aufgaben gemäss Absatz 2 ist die Ausgleichskasse der SVA Aargau gegenüber den Gemeindezweigstellen weisungsbefugt. Sie stellt den direkten Geschäftsverkehr zwischen ihr und den Gemeindezweigstellen sicher. \*
+
+<sup>2<sup>ter</sup></sup> Die Gemeindezweigstellen unterstützen die zuständigen kommunalen Stellen bei Sachverhaltsabklärungen in der Sozialhilfe und im Kindes- und Erwachsenenschutz. Der Regierungsrat erlässt Ausführungsbestimmungen und kann den Gemeindezweigstellen durch Verordnung weitere Aufgaben zuweisen. \*
+
+<sup>3</sup> Die Kosten der Errichtung und Führung der Gemeindezweigstellen tragen die Gemeinden. \*
+
+<sup>4</sup> Die SVA Aargau gewährt den Gemeindezweigstellen den für die Erfüllung ihrer Aufgaben notwendigen Datenzugriff. \*
 
 ###### § 12 IV-Stelle
 
 <sup>1</sup> Die IV-Stelle kann zum Vollzug ihrer Aufgaben Aussenstellen errichten und mit IV-Stellen anderer Kantone zusammenarbeiten.
 
 <sup>2</sup> Die Leitung der IV-Stelle verkehrt bei der Aufgabenerfüllung direkt mit den Bundesbehörden.
+
+###### § 12c \* Kooperationen
+
+<sup>1</sup> Zur Erfüllung der übertragenen Aufgaben gemäss § 3 kann die SVA Aargau mit Durchführungsstellen anderer Kantone zusammenarbeiten. Es braucht die vorgängige Zustimmung des Regierungsrats.
 
 # 1<sup>bis</sup>. … \*
 
@@ -127,7 +159,7 @@ beschliesst:
 
 ###### § 13 Rückgriffsrecht des Kantons
 
-<sup>1</sup> Wird der Kanton auf Grund von Art. 70 AHVG oder Art. 66 IVG ersatzpflichtig, steht ihm der Rückgriff zu auf die Organe und das Personal der Sozialversicherungsanstalt[^6] oder der Gemeinde, die den Schaden verursacht haben.
+<sup>1</sup> Wird der Kanton gemäss Art. 78 Abs. 1 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000[^5], Art. 70 AHVG oder Art. 66 IVG ersatzpflichtig, steht ihm der Rückgriff zu auf die Organe und das Personal der SVA Aargau oder der Gemeinde, die den Schaden verursacht haben. \*
 
 ###### § 14 \* Beitragserlass
 
@@ -145,20 +177,18 @@ beschliesst:
 
 <sup>1</sup> Es sind aufgehoben:
 
-- a) das Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 6. Dezember 1947[^7];
-- b) das Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung vom 12. April 1960[^8];
-- c) die Vollziehungsverordnung zum Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 26. Oktober 1956[^9];
-- d) der Regierungsbeschluss über die Errichtung einer Regionalstelle der Invalidenversicherung vom 15. Juni 1962[^10].
+- a) das Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 6. Dezember 1947[^6];
+- b) das Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung vom 12. April 1960[^7];
+- c) die Vollziehungsverordnung zum Einführungsgesetz zum Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 26. Oktober 1956[^8];
+- d) der Regierungsbeschluss über die Errichtung einer Regionalstelle der Invalidenversicherung vom 15. Juni 1962[^9].
 
 ###### § 18 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Dekret über die Geschäftsführung des Grossen Rates (Geschäftsordnung [GO]) vom 4. Juni 1991[^11] wird wie folgt geändert:
+<sup>1</sup> Das Dekret über die Geschäftsführung des Grossen Rates (Geschäftsordnung [GO]) vom 4. Juni 1991[^10] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
-###### § 19 Übergangsbestimmungen
-
-<sup>1</sup> Der Regierungsrat erlässt Übergangsbestimmungen, welche die rechtzeitige Inbetriebnahme der Sozialversicherungsanstalt[^12] sicherstellen und die Übernahme der Ausgleichskasse des Kantons Aargau durch die Sozialversicherungsanstalt[^13] regeln.
+###### § 19 \* …
 
 ###### § 20 Inkrafttreten
 
@@ -178,7 +208,7 @@ i.V. Meier
 
 *Genehmigt durch den Bund: 14. November 1994.*
 
-*Inkrafttreten: 1. Januar 1995*[^14]
+*Inkrafttreten: 1. Januar 1995*[^11]
 
 Bd. 14 S. 685
 
@@ -213,50 +243,113 @@ Bd. 14 S. 685
 | 15.12.2015 | 01.07.2016 | Titel 1<sup>bis</sup>. | aufgehoben | 2016/3-14 |
 | 15.12.2015 | 01.07.2016 | § 12a | aufgehoben | 2016/3-14 |
 | 15.12.2015 | 01.07.2016 | § 12b | aufgehoben | 2016/3-14 |
+| 29.04.2025 | 01.12.2025 | Erlasstitel | geändert | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 4 Abs. 1 | geändert | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 4 Abs. 1, lit. a) | geändert | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 4 Abs. 1, lit. b) | geändert | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 4 Abs. 1, lit. c) | geändert | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 5 Abs. 2 | geändert | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 5 Abs. 2<sup>ter</sup> | eingefügt | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 6 Abs. 1 | aufgehoben | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 6 Abs. 2 | eingefügt | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 6 Abs. 3 | eingefügt | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 8 | Titel geändert | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 8 Abs. 1 | geändert | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 8 Abs. 2 | aufgehoben | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 8 Abs. 3 | eingefügt | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 8 Abs. 4 | eingefügt | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 9 Abs. 1 | geändert | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 9 Abs. 2 | geändert | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 9 Abs. 3 | geändert | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 9 Abs. 4 | eingefügt | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 10 Abs. 1, lit. a) | geändert | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 11 Abs. 2 | geändert | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 11 Abs. 2, lit. a) | eingefügt | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 11 Abs. 2, lit. b) | eingefügt | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 11 Abs. 2, lit. c) | eingefügt | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 11 Abs. 2, lit. d) | eingefügt | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 11 Abs. 2, lit. e) | eingefügt | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 11 Abs. 2<sup>bis</sup> | eingefügt | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 11 Abs. 2<sup>ter</sup> | eingefügt | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 11 Abs. 3 | geändert | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 11 Abs. 4 | eingefügt | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 12c | eingefügt | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 13 Abs. 1 | geändert | 2025/07-02 |
+| 29.04.2025 | 01.12.2025 | § 19 | aufgehoben | 2025/07-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.03.1994 | 01.01.1995 | Erstfassung | Bd. 14 S. 685 |
+| Erlasstitel | 29.04.2025 | 01.12.2025 | geändert | 2025/07-02 |
 | § 1 | 30.10.2007 | 01.01.2008 | totalrevidiert | 2008 S. 34 |
 | § 2 | 30.10.2007 | 01.01.2008 | totalrevidiert | 2008 S. 34 |
 | § 3 | 30.10.2007 | 01.01.2008 | totalrevidiert | 2008 S. 34 |
 | § 4 Abs. 1 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
+| § 4 Abs. 1 | 29.04.2025 | 01.12.2025 | geändert | 2025/07-02 |
+| § 4 Abs. 1, lit. a) | 29.04.2025 | 01.12.2025 | geändert | 2025/07-02 |
+| § 4 Abs. 1, lit. b) | 29.04.2025 | 01.12.2025 | geändert | 2025/07-02 |
+| § 4 Abs. 1, lit. c) | 29.04.2025 | 01.12.2025 | geändert | 2025/07-02 |
 | § 5 Abs. 1 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
 | § 5 Abs. 2 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
+| § 5 Abs. 2 | 29.04.2025 | 01.12.2025 | geändert | 2025/07-02 |
 | § 5 Abs. 2<sup>bis</sup> | 30.06.2015 | 01.01.2016 | eingefügt | 2015/6-10 |
+| § 5 Abs. 2<sup>ter</sup> | 29.04.2025 | 01.12.2025 | eingefügt | 2025/07-02 |
+| § 6 Abs. 1 | 29.04.2025 | 01.12.2025 | aufgehoben | 2025/07-02 |
+| § 6 Abs. 2 | 29.04.2025 | 01.12.2025 | eingefügt | 2025/07-02 |
+| § 6 Abs. 3 | 29.04.2025 | 01.12.2025 | eingefügt | 2025/07-02 |
 | § 7 Abs. 1 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
+| § 8 | 29.04.2025 | 01.12.2025 | Titel geändert | 2025/07-02 |
 | § 8 Abs. 1 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
 | § 8 Abs. 1 | 30.06.2015 | 01.01.2016 | geändert | 2015/6-10 |
+| § 8 Abs. 1 | 29.04.2025 | 01.12.2025 | geändert | 2025/07-02 |
+| § 8 Abs. 2 | 29.04.2025 | 01.12.2025 | aufgehoben | 2025/07-02 |
 | § 8 Abs. 2, lit. b) | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
 | § 8 Abs. 2, lit. c) | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
+| § 8 Abs. 3 | 29.04.2025 | 01.12.2025 | eingefügt | 2025/07-02 |
+| § 8 Abs. 4 | 29.04.2025 | 01.12.2025 | eingefügt | 2025/07-02 |
 | § 9 Abs. 1 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
+| § 9 Abs. 1 | 29.04.2025 | 01.12.2025 | geändert | 2025/07-02 |
 | § 9 Abs. 2 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
+| § 9 Abs. 2 | 29.04.2025 | 01.12.2025 | geändert | 2025/07-02 |
+| § 9 Abs. 3 | 29.04.2025 | 01.12.2025 | geändert | 2025/07-02 |
+| § 9 Abs. 4 | 29.04.2025 | 01.12.2025 | eingefügt | 2025/07-02 |
 | § 10 Abs. 1 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
+| § 10 Abs. 1, lit. a) | 29.04.2025 | 01.12.2025 | geändert | 2025/07-02 |
 | § 10 Abs. 2 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
 | § 11 Abs. 1 | 30.10.2007 | 01.01.2008 | geändert | 2008 S. 35 |
+| § 11 Abs. 2 | 29.04.2025 | 01.12.2025 | geändert | 2025/07-02 |
+| § 11 Abs. 2, lit. a) | 29.04.2025 | 01.12.2025 | eingefügt | 2025/07-02 |
+| § 11 Abs. 2, lit. b) | 29.04.2025 | 01.12.2025 | eingefügt | 2025/07-02 |
+| § 11 Abs. 2, lit. c) | 29.04.2025 | 01.12.2025 | eingefügt | 2025/07-02 |
+| § 11 Abs. 2, lit. d) | 29.04.2025 | 01.12.2025 | eingefügt | 2025/07-02 |
+| § 11 Abs. 2, lit. e) | 29.04.2025 | 01.12.2025 | eingefügt | 2025/07-02 |
+| § 11 Abs. 2<sup>bis</sup> | 29.04.2025 | 01.12.2025 | eingefügt | 2025/07-02 |
+| § 11 Abs. 2<sup>ter</sup> | 29.04.2025 | 01.12.2025 | eingefügt | 2025/07-02 |
+| § 11 Abs. 3 | 29.04.2025 | 01.12.2025 | geändert | 2025/07-02 |
+| § 11 Abs. 4 | 29.04.2025 | 01.12.2025 | eingefügt | 2025/07-02 |
+| § 12c | 29.04.2025 | 01.12.2025 | eingefügt | 2025/07-02 |
 | Titel 1<sup>bis</sup>. | 04.12.2007 | 01.01.2009 | eingefügt | 2008 S. 371 |
 | Titel 1<sup>bis</sup>. | 15.12.2015 | 01.07.2016 | aufgehoben | 2016/3-14 |
 | § 12a | 04.12.2007 | 01.01.2009 | eingefügt | 2008 S. 371 |
 | § 12a | 15.12.2015 | 01.07.2016 | aufgehoben | 2016/3-14 |
 | § 12b | 04.12.2007 | 01.01.2009 | eingefügt | 2008 S. 371 |
 | § 12b | 15.12.2015 | 01.07.2016 | aufgehoben | 2016/3-14 |
+| § 13 Abs. 1 | 29.04.2025 | 01.12.2025 | geändert | 2025/07-02 |
 | § 14 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 572 |
 | § 15 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 371 |
 | § 16 | 26.06.2007 | 01.01.2008 | aufgehoben | 2007 S. 336 |
+| § 19 | 29.04.2025 | 01.12.2025 | aufgehoben | 2025/07-02 |
 
 [^1]: SR 831.10
 [^2]: SR 831.20
-[^3]: Heute: SVA Aargau
-[^4]: Heute: SVA Aargau
-[^5]: SR 831.101
-[^6]: Heute: SVA Aargau
-[^7]: AGS Bd. 3 S. 545; Bd. 9 S. 119
-[^8]: AGS Bd. 4 S. 803
-[^9]: AGS Bd. 4 S. 471
-[^10]: AGS Bd. 5 S. 329
-[^11]: SAR 152.210
-[^12]: Heute: SVA Aargau
-[^13]: Heute: SVA Aargau
-[^14]: RRB vom 6. Juli 1994 (AGS Bd. 14 S. 691).
+[^3]: SAR 831.921
+[^4]: SR 831.101
+[^5]: SR 830.1
+[^6]: AGS Bd. 3 S. 545; Bd. 9 S. 119
+[^7]: AGS Bd. 4 S. 803
+[^8]: AGS Bd. 4 S. 471
+[^9]: AGS Bd. 5 S. 329
+[^10]: SAR 152.210
+[^11]: RRB vom 6. Juli 1994 (AGS Bd. 14 S. 691).
