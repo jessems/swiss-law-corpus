@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordonnance du 18 mai 2005 concernant la mise sur le marché et l'utilisation des produits biocides (Ordonnance sur les produits biocides, OPBio)"
 short: "OPBio"
 lang: "fr"
-version: "2025-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20250901/fr/xml/fedlex-data-admin-ch-eli-cc-2005-468-20250901-fr-xml-2.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2005-468-20251201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la mise sur le marché et l’utilisation<br>des produi
 
 (Ordonnance sur les produits biocides, OPBio)
 
-du 18 mai 2005 (État le 1<sup>er</sup> septembre 2025)
+du 18 mai 2005 (État le 1<sup>er</sup> décembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -1088,7 +1088,7 @@ Une fois l’autorisation accordée, la confidentialité ne s’applique en aucu
 
 <sup>1</sup>
 
-L’art. 8 OChim[^182] s’applique par analogie à l’emballage des produits biocides et à celui des substances actives destinées à être incorporées dans les produits biocides. Lorsque l’OChim parle:[^183]
+Les art. 8 et 9 OChim[^182] s’appliquent par analogie à l’emballage des produits biocides et à celui des substances actives destinées à être incorporées dans les produits biocides. Lorsque l’OChim parle:[^183]
 
 - a. de fabricant, il faut entendre le titulaire de l’autorisation au sens de la présente ordonnance;
 - b. de substances et de préparations dangereuses, il faut entendre, au sens de la présente ordonnance, tous les produits biocides et les substances actives destinées à être incorporées dans les produits biocides.
@@ -1111,7 +1111,7 @@ Les produits biocides et les substances actives destinées à être incorporées
 
 - a. conformément au résumé des caractéristiques du produit biocide décidé selon l’art. 20, al. 2, let. b, et
 - b.
-  par analogie selon les art. 10 et 93, al. 1, let. b, OChim[^189]; à cet égard, lorsque l’OChim parle:[^190]
+  par analogie selon les art. 10, 11 et 93, al. 1, let. b, OChim[^189]; à cet égard, lorsque l’OChim parle:[^190]
   - 1. de fabricant, il faut entendre le titulaire de l’autorisation au sens de la présente ordonnance,
   - 2. de substances et de préparations dangereuses, il faut entendre, au sens de la présente ordonnance, tous les produits biocides et les substances actives destinées à être incorporées dans les produits biocides.
 
@@ -2104,15 +2104,15 @@ Produits utilisés pour désinfecter et préserver la totalité ou certaines par
 [^179]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1985).
 [^180]: [RO 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013 201 2673 3041 ch. I 3, 2014 2073 annexe 11 ch. 1 3857. RO 2015 1903 art. 91]. Voir actuellement l’O du 5 juin 2015 (RS 813.11).
 [^181]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 15 juil. 2014 (RO 2014 2073).
-[^182]: [RO 2005 2721; 2007 821; 2009 401, 805; 2010 5223, 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 ch. I 3; 2014 2073 annexe 11 ch. 1, 3857. RO 2015 1903 art. 91]. Voir actuellement l’O du 5 juin 2015 (RS 813.11).
-[^183]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1985).
+[^182]: RS 813.11
+[^183]: Nouvelle teneur selon l’annexe 10 ch. II 3 de l’O du 20 août 2025 sur les produits phytosanitaires, en vigueur depuis le 1er déc. 2025 (RO 2025 565).
 [^184]: RS 817.0.Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er mai 2017.
 [^185]: [RO 1999 1780, 2748 annexe 5 ch. 6; 2001 3294 II 14; 2002 4065; 2003 4927; 2005 973, 2695 II 19, 5555; 2007 4477 IV 70; 2008 3655, 4377 annexe 5 ch. 14; 2009 2599; 2011 2405. RO 2011 5409 art. 77]. Voir actuellement l’O du 26 oct. 2011 (RS 916.307).
 [^186]: Erratum du 23 déc. 2014 (RO 2014 4719).
 [^187]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2014, en vigueur depuis le 15 juil. 2014 (RO 2014 2073).
 [^188]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1985).
-[^189]: [RO 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013 201 2673 3041 ch. I 3, 2014 2073 annexe 11 ch. 1 3857. RO 2015 1903 art. 91]. Voir actuellement l’O du 5 juin 2015 (RS 813.11).
-[^190]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1985).
+[^189]: RS 813.11
+[^190]: Nouvelle teneur selon l’annexe 10 ch. II 3 de l’O du 20 août 2025 sur les produits phytosanitaires, en vigueur depuis le 1er déc. 2025 (RO 2025 565).
 [^191]: Nouvelle teneur selon le ch. I de l’O du 5 juin 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1985).
 [^192]: Directive 2000/54/CE du Parlement européen et du Conseil, du 18 sept. 2000, concernant la protection des travailleurs contre les risques liés à l’exposition à des agents biologiques au travail, JO L 262 du 17.10.2000, p. 21.
 [^193]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 15 déc. 2020 (RO 2020 5125).

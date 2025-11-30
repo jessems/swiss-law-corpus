@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Verordnung vom 18. Mai 2005 über das Inverkehrbringen von und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP)"
 short: "VBP"
 lang: "de"
-version: "2025-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20250901/de/xml/fedlex-data-admin-ch-eli-cc-2005-468-20250901-de-xml-2.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2005-468-20251201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Inverkehrbringen von und den Umgang <br>mit Biozidproduk
 
 (Biozidprodukteverordnung, VBP)
 
-vom 18. Mai 2005 (Stand am 1. September 2025)
+vom 18. Mai 2005 (Stand am 1. Dezember 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1091,7 +1091,7 @@ Nach der Zulassung sind folgende Angaben in keinem Fall vertraulich:
 
 <sup>1</sup>
 
-Biozidprodukte und Wirkstoffe zur Verwendung in Biozidprodukten müssen sinngemäss nach Artikel 8 ChemV[^180] verpackt sein. Dabei entsprechen:[^181]
+Biozidprodukte und Wirkstoffe zur Verwendung in Biozidprodukten müssen sinngemäss nach den Artikeln 8 und 9 ChemV[^180] verpackt sein. Dabei entsprechen:[^181]
 
 - a. der Herstellerin nach der ChemV, die Inhaberin der Zulassung nach dieser Verordnung;
 - b. den gefährlichen Stoffen und Zubereitungen nach der ChemV, sämtliche Biozidprodukte und Wirkstoffe zur Verwendung in Biozidprodukten nach dieser Verordnung.
@@ -1114,7 +1114,7 @@ Biozidprodukte und Wirkstoffe zur Verwendung in Biozidprodukten müssen gekennze
 
 - a. im Einklang mit der verfügten Zusammenfassung der Eigenschaften des Biozidprodukts nach Artikel 20 Absatz 2 Buchstabe b; und
 - b.
-  sinngemäss nach den Artikeln 10 und 93 Absatz 1 Buchstabe b ChemV[^187]; dabei entsprechen:[^188]
+  sinngemäss nach den Artikeln 10, 11 und 93 Absatz 1 Buchstabe b ChemV[^187]; dabei entsprechen:[^188]
   - 1. der Herstellerin nach der ChemV, die Inhaberin der Zulassung nach dieser Verordnung,
   - 2. den gefährlichen Stoffen und Zubereitungen nach der ChemV, sämtliche Biozidprodukte und Wirkstoffe zur Verwendung in Biozidprodukten nach dieser Verordnung.
 
@@ -2105,15 +2105,15 @@ Produkte zur Desinfektion und Konservierung von Leichen oder Tierkadavern oder v
 [^177]: Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 [^178]: [AS 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 Ziff. I 3; 2014 2073 Anhang 11 Ziff. 1, 3857. AS 2015 1903 Art. 91]. Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
 [^179]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014 (AS 2014 2073).
-[^180]: [AS 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 Ziff. I 3; 2014 2073 Anhang 11 Ziff. 1, 3857. AS 2015 1903 Art. 91]. Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
-[^181]: Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+[^180]: SR 813.11
+[^181]: Fassung gemäss Anhang 10 Ziff. II 3 der Pflanzenschutzmittelverordnung vom 20. Aug. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 565).
 [^182]: SR 817.0. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Mai 2017 angepasst.
 [^183]: [AS 1999 1780, 2748 Anhang 5 Ziff. 6; 2001 3294 Ziff. II 14; 2002 4065; 2003 4927; 2005 973, 2695 Ziff. II 19, 5555; 2007 4477 Ziff. IV 70; 2008 3655, 4377 Anhang 5 Ziff. 14; 2009 2599; 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom 26. Okt. 2011 (SR 916.307).
 [^184]: Berichtigung vom 23. Dez. 2014 (AS 2014 4719).
 [^185]: Fassung gemäss Ziff. I der V vom 20. Juni 2014, in Kraft seit 15. Juli 2014 (AS 2014 2073).
 [^186]: Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
-[^187]: [AS 2005 2721; 2007 821; 2009 401, 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 Ziff. I 3; 2014 2073 Anhang 11 Ziff. 1, 3857. AS 2015 1903 Art. 91]. Siehe heute: die V vom 5. Juni 2015 (SR 813.11).
-[^188]: Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
+[^187]: SR 813.11
+[^188]: Fassung gemäss Anhang 10 Ziff. II 3 der Pflanzenschutzmittelverordnung vom 20. Aug. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 565).
 [^189]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 15. Dez. 2020 (AS 2020 5125).
 [^190]: Fassung gemäss Ziff. I der V vom 5. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 1985).
 [^191]: Richtlinie 2000/54/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über den Schutz der Arbeitnehmer gegen Gefährdung durch biologische Arbeitsstoffe bei der Arbeit, ABl. L 262 vom 17.10.2000, S. 21.
