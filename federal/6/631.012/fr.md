@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2025-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20251101-fr-xml.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20251201-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les marchandises bénéficiant d’allégements douanie
 
 (Ordonnance sur les allégements douaniers, OADou)
 
-du 4 avril 2007 (État le 1<sup>er</sup> novembre 2025)
+du 4 avril 2007 (État le 1<sup>er</sup> décembre 2025)
 
 Le Département fédéral des finances (DFF),
 
@@ -374,7 +374,7 @@ Annexe 1
 | 1003. 90 49 | Orge | pour la fabrication d’extraits de malt pour denrées alimentaires | 1.85 |
 | 1004. 10 00 | *Avena Strigosa* Schreb. | pour l’enrichissement par engrais verts | —.10 |
 | 1005. 90 29 | Grains de maïs | pour la fabrication de pop-corn pour l’alimentation humaine | —.50 |
-| 1007. 90 29 | Sorgho à grains | pour la fabrication <br>de denrées alimentaires <br>avec résidus pour <br>l’affouragement | 4.00 |
+| 1007. 90 29 | Sorgho à grains | pour la fabrication <br>de denrées alimentaires <br>avec résidus pour <br>l’affouragement | 5.00 |
 | 1008. 10 29 | Sarrasin | pour la fabrication de denrées alimentaires sans résidus pour l’affouragement | —.60 |
 | 1008. 10 29 | Sarrasin | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
 | 1008. 29 29 | Millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
@@ -403,7 +403,7 @@ Annexe 1
 | 1104. 19 29 | Grains aplatis ou en flocons d’orge | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 19 99 | Grains aplatis ou en flocons d’autres céréales | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 22 20 | Autres grains travaillés d’avoine | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
-| 1104.<br> 22 20 | Autres grains travaillés d’avoine | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 15.00 |
+| 1104.<br> 22 20 | Autres grains travaillés d’avoine | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 15.60 |
 | 1104. 22 20 | Avoine de mouture, décortiquée, contenant environ 10 % de grains non décortiqués | pour la fabrication de produits de mouture finis pour l’alimentation humaine | —.60 |
 | 1104. 23 90 | Autres grains travaillés de maïs | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 23 90 | Gruaux de maïs, c.-à-d. grains de maïs grossièrement cassés (concassés) dégermés et mondés | pour la fabrication de corn flakes | —.20 |
