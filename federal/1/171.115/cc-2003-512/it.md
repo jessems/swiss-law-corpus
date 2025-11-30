@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/512"
 title: "Ordinanza dell'Assemblea federale del 3 ottobre 2003 relativa alla legge sul Parlamento e all'amministrazione parlamentare (Ordinanza sull'amministrazione parlamentare, Oparl)"
 short: "Oparl"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2003-512-20220701-it-xml-6.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/512/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2003-512-20251201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’Assemblea federale<br>relativa alla legge sul Parlamento<br>e a
 
 (Ordinanza sull’amministrazione parlamentare, Oparl)
 
-del 3 ottobre 2003 (Stato 1° luglio 2022)
+del 3 ottobre 2003 (Stato 1° dicembre 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -238,7 +238,9 @@ I Servizi del Parlamento mettono a disposizione delle emittenti radiotelevisive 
 
 ###### Art. 14[^34] Trasmissione in diretta
 
-I dibattiti delle Camere e dell’Assemblea federale plenaria sono trasmessi in diretta pubblicamente. Le riprese sono messe a disposizione dei terzi e possono essere da questi ritrasmesse in diretta.
+<sup>1</sup> I dibattiti delle Camere e dell’Assemblea federale plenaria sono trasmessi in diretta pubblicamente. Le riprese sono messe a disposizione dei terzi e possono essere da questi ritrasmesse in diretta.
+
+<sup>2</sup> Le trasmissioni in diretta ai sensi del capoverso 1 sono sottotitolate al fine di garantirne l’accessibilità.[^35]
 
 ###### Art. 15 Altre registrazioni
 
@@ -254,11 +256,11 @@ I servizi del Parlamento allestiscono brevi biografie dei membri dell’Assemble
 
 - a. cognomi e nomi;
 - b. data e luogo di nascita;
-- c.[^35] luogo d’origine e luogo di domicilio, nonché eventuali altre cittadinanze;
+- c.[^36] luogo d’origine e luogo di domicilio, nonché eventuali altre cittadinanze;
 - d. formazione, titoli e attività professionale;
 - e. cariche politiche e altri mandati;
 - f. attività nelle commissioni;
-- g.[^36] indirizzo per gli invii di servizio o indirizzo di posta elettronica;
+- g.[^37] indirizzo per gli invii di servizio o indirizzo di posta elettronica;
 - h. grado militare;
 - i. fotografia.
 
@@ -267,13 +269,13 @@ I servizi del Parlamento allestiscono brevi biografie dei membri dell’Assemble
 I dati seguenti possono essere pubblicati soltanto con il consenso scritto dell’interessato:
 
 - a. indirizzo privato (abitazione e recapito postale);
-- b.[^37] ...
+- b.[^38] ...
 - c. stato civile;
 - d. numero dei figli.
 
 <sup>3</sup> Le biografie sono pubblicate in un manuale; possono essere diffuse anche via Internet.
 
-## Sezione 7:[^38] Diritto di polizia
+## Sezione 7:[^39] Diritto di polizia
 
 ###### Art. 16a Tessere di accesso
 
@@ -325,11 +327,11 @@ I dati di cui ai capoversi 1 e 3 sono conservati dal servizio incaricato della s
 
 <sup>7</sup> Il segretario generale dell’Assemblea federale può permettere che la tessera di accesso del personale dei Servizi del Parlamento sia impiegata per altri scopi, in particolare per la registrazione delle ore lavorative.
 
-## Sezione 8:[^39] Trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica
+## Sezione 8:[^40] Trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica
 
 ###### Art. 16c Basi legali e competenze
 
-<sup>1</sup> L’ordinanza del 22 febbraio 2012[^40] sul trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione si applica per analogia anche ai membri dell’Assemblea federale e ai collaboratori delle segreterie dei gruppi parlamentari, salvo disposizioni contrarie della presente ordinanza.
+<sup>1</sup> L’ordinanza del 22 febbraio 2012[^41] sul trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione si applica per analogia anche ai membri dell’Assemblea federale e ai collaboratori delle segreterie dei gruppi parlamentari, salvo disposizioni contrarie della presente ordinanza.
 
 <sup>2</sup> Le competenze che l’ordinanza sul trattamento di dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica della Confederazione attribuisce al servizio previsto dal piano di protezione dei dati di un organo federale sono assunte, per quanto concerne l’Assemblea federale e le segreterie dei gruppi parlamentari, dall’incaricato della sicurezza dell’Assemblea federale.
 
@@ -355,7 +357,7 @@ Se non vi è il consenso della persona interessata, l’analisi deve essere auto
 
 <sup>5</sup> I Servizi del Parlamento trasmettono il risultato dell’analisi all’incaricato della sicurezza dell’Assemblea federale. Quest’ultimo ne informa la persona interessata e la Delegazione amministrativa o il presidente del gruppo parlamentare interessato.
 
-## Sezione 9:[^41] Sistemi d’informazione e valutazioni
+## Sezione 9:[^42] Sistemi d’informazione e valutazioni
 
 ###### Art. 16e Sistemi d’informazione
 
@@ -370,7 +372,7 @@ Nei sistemi d’informazione di cui al capoverso 1, i seguenti dati provenienti 
 - a. dati dell’Amministrazione federale, sempre che ciò sia consentito conformemente alle disposizioni vigenti nell’Amministrazione federale in materia di protezione dei dati e delle informazioni e l’unità amministrativa competente accordi l’accesso a questi dati;
 - b. dati provenienti da informazioni pubbliche di organizzazioni statali e private.
 
-<sup>4</sup> Se sono trattate informazioni classificate quali verbali e altri documenti delle commissioni, i diritti d’accesso a tali informazioni sono limitati conformemente agli articoli 6*a*–6*c*.[^42]
+<sup>4</sup> Se sono trattate informazioni classificate quali verbali e altri documenti delle commissioni, i diritti d’accesso a tali informazioni sono limitati conformemente agli articoli 6*a*–6*c*.[^43]
 
 ###### Art. 16f Valutazioni, comunicazione dei dati e accesso da parte dell’Amministrazione federale
 
@@ -444,15 +446,15 @@ Il delegato:
 
 <sup>1</sup> Il segretario del Consiglio degli Stati ne dirige la segreteria. È nel contempo segretario generale aggiunto dell’Assemblea federale.
 
-<sup>2</sup> Assume la supplenza del segretario generale nell’Assemblea federale plenaria e nella direzione dei Servizi del Parlamento secondo l’articolo 22 capoverso 1.[^43]
+<sup>2</sup> Assume la supplenza del segretario generale nell’Assemblea federale plenaria e nella direzione dei Servizi del Parlamento secondo l’articolo 22 capoverso 1.[^44]
 
 ###### Art. 24 Direzione
 
-<sup>1</sup> La composizione della Direzione è definita nel regolamento interno dei Servizi del Parlamento.[^44]
+<sup>1</sup> La composizione della Direzione è definita nel regolamento interno dei Servizi del Parlamento.[^45]
 
 <sup>2</sup>
 
-La Direzione coadiuva il segretario generale dell’Assemblea federale nell’adempimento dei compiti seguenti:[^45]
+La Direzione coadiuva il segretario generale dell’Assemblea federale nell’adempimento dei compiti seguenti:[^46]
 
 - a. emanazione del regolamento relativo all’organizzazione e ai compiti dei Servizi del Parlamento;
 - b. attuazione della politica del personale e governo delle risorse;
@@ -465,7 +467,7 @@ La Direzione coadiuva il segretario generale dell’Assemblea federale nell’ad
 
 ###### Art. 25 Principio
 
-Il personale dei Servizi del Parlamento soggiace alla legge del 24 marzo 2000[^46] sul personale federale. Sempre che la presente ordinanza non disponga altrimenti, sono pure applicabili le disposizioni emanate in esecuzione di tale legge.
+Il personale dei Servizi del Parlamento soggiace alla legge del 24 marzo 2000[^47] sul personale federale. Sempre che la presente ordinanza non disponga altrimenti, sono pure applicabili le disposizioni emanate in esecuzione di tale legge.
 
 ###### Art. 26 Segretario generale dell’Assemblea federale
 
@@ -481,13 +483,13 @@ Il personale dei Servizi del Parlamento soggiace alla legge del 24 marzo 2000[^4
 
 La Delegazione amministrativa è competente per la costituzione, la modifica e la risoluzione dei rapporti di lavoro:
 
-- a.[^47] ...
+- a.[^48] ...
 - b. del segretario del Consiglio degli Stati; l’Ufficio del Consiglio degli Stati è previamente sentito;
-- b<sup>bis</sup>.[^48] dei capisettore;
+- b<sup>bis</sup>.[^49] dei capisettore;
 - c. del segretario delle Commissioni della gestione e della Delegazione della gestione;
-- d.[^49] del segretario delle Commissioni delle finanze e della Delegazione delle finanze.
+- d.[^50] del segretario delle Commissioni delle finanze e della Delegazione delle finanze.
 
-<sup>1bis</sup> La Delegazione amministrativa nomina un incaricato della sicurezza dell’Assemblea federale. Questi è competente, in tutti i settori della sicurezza, della pianificazione e dell’organizzazione di misure di protezione per deputati e collaboratori dei Servizi del Parlamento.[^50]
+<sup>1bis</sup> La Delegazione amministrativa nomina un incaricato della sicurezza dell’Assemblea federale. Questi è competente, in tutti i settori della sicurezza, della pianificazione e dell’organizzazione di misure di protezione per deputati e collaboratori dei Servizi del Parlamento.[^51]
 
 <sup>2</sup> Il segretario generale è competente per la costituzione, la modifica e la risoluzione dei rapporti di lavoro del personale rimanente.
 
@@ -505,7 +507,7 @@ Sono competenti per le decisioni in materia di personale che non ricadono negli 
   - 2. il personale la cui assunzione spetta alla Delegazione amministrativa;
 - b. il segretario generale dell’Assemblea federale per tutti gli altri casi.
 
-<sup>2</sup> Nei casi in cui l’ordinanza del 3 luglio 2001[^51] sul personale federale (Opers) subordini una decisione in materia di personale all’accordo o all’informazione del Dipartimento federale delle finanze, il segretario generale dell’Assemblea federale si rivolge, invece che al Dipartimento, alla Delegazione amministrativa.
+<sup>2</sup> Nei casi in cui l’ordinanza del 3 luglio 2001[^52] sul personale federale (Opers) subordini una decisione in materia di personale all’accordo o all’informazione del Dipartimento federale delle finanze, il segretario generale dell’Assemblea federale si rivolge, invece che al Dipartimento, alla Delegazione amministrativa.
 
 ###### Art. 29 Commissione del personale
 
@@ -526,7 +528,7 @@ Sono competenti per le decisioni in materia di personale che non ricadono negli 
 Le seguenti funzioni sono riservate a persone di cittadinanza svizzera:
 
 - a. segretario generale dell’Assemblea federale;
-- b.<sup></sup>[^52] ...
+- b. [^53] ...
 - c. segretario del Consiglio degli Stati;
 - d. segretario delle Commissioni della gestione e della Delegazione della gestione;
 - e. segretario delle Commissioni delle finanze e della Delegazione delle finanze.
@@ -537,7 +539,7 @@ Le seguenti funzioni sono riservate a persone di cittadinanza svizzera:
 
 <sup>2</sup> Il servizio competente in materia di personale elabora una raccomandazione in merito.
 
-<sup>3</sup> Sono applicabili per analogia i criteri di valutazione di cui all’Opers[^53] e le direttive del Dipartimento federale delle finanze. Possono essere consultati gli organi di valutazione competenti secondo l’articolo 53 lettere a e b Opers.
+<sup>3</sup> Sono applicabili per analogia i criteri di valutazione di cui all’Opers[^54] e le direttive del Dipartimento federale delle finanze. Possono essere consultati gli organi di valutazione competenti secondo l’articolo 53 lettere a e b Opers.
 
 <sup>4</sup> Prima di assegnare una funzione alle classi di stipendio 32–38, la Delegazione amministrativa consulta la Delegazione delle finanze.
 
@@ -547,11 +549,11 @@ Per le esigenze specifiche del funzionamento del Parlamento, il segretario gener
 
 ###### Art. 34 Altre prestazioni del datore di lavoro
 
-Per le esigenze specifiche dei Servizi del Parlamento, il segretario generale dell’Assemblea federale può adeguare o completare le disposizioni esecutive del Dipartimento federale delle finanze <sup>1</sup> I collaboratori dei Servizi del Parlamento che, nell’ambito dell’articolo 96 Opers[^54], concernenti le altre prestazioni del datore di lavoro.
+Per le esigenze specifiche dei Servizi del Parlamento, il segretario generale dell’Assemblea federale può adeguare o completare le disposizioni esecutive del Dipartimento federale delle finanze <sup>1</sup> I collaboratori dei Servizi del Parlamento che, nell’ambito dell’articolo 96 Opers[^55], concernenti le altre prestazioni del datore di lavoro.
 
 ###### Art. 35 Limitazione del diritto di sciopero
 
-<sup>1</sup> I collaboratori dei Servizi del Parlamento che, nell’ambito dell’articolo 96 Opers[^55], adempiono compiti essenziali per garantire il funzionamento delle commissioni e lo svolgimento delle sessioni dell’Assemblea federale non possono scioperare.
+<sup>1</sup> I collaboratori dei Servizi del Parlamento che, nell’ambito dell’articolo 96 Opers[^56], adempiono compiti essenziali per garantire il funzionamento delle commissioni e lo svolgimento delle sessioni dell’Assemblea federale non possono scioperare.
 
 <sup>2</sup> Il delegato della Delegazione amministrativa designa nel caso concreto le persone a cui è negato l’esercizio del diritto di sciopero.
 
@@ -563,70 +565,71 @@ Le regolamentazioni amministrative applicabili all’Amministrazione federale si
 
 ###### Art. 37 Diritto previgente: abrogazione
 
-L’ordinanza dell’Assemblea federale del 7 ottobre 1988[^56] sui Servizi del Parlamento è abrogata.
+L’ordinanza dell’Assemblea federale del 7 ottobre 1988[^57] sui Servizi del Parlamento è abrogata.
 
 ###### Art. 38 Entrata in vigore
 
 Eccettuato l’articolo 23 capoverso 2, la presente ordinanza entra in vigore il 1° dicembre 2003. La Conferenza di coordinamento determina l’entrata in vigore dell’articolo 23 capoverso 2.
 
-# Disposizione transitoria della modifica del 22 giugno 2007[^57]
+# Disposizione transitoria della modifica del 22 giugno 2007[^58]
 
 Gli attuali segretari generali aggiunti conservano tale titolo sino alla risoluzione del rapporto di lavoro..
 
 [^1]: RS 171.10
 [^2]: FF 2003 4384
 [^3]: FF 2003 4408
-[^4]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
-[^5]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
-[^6]: Nuovo testo giusta il n. I dell’O dell’AF del 20 mar. 2009, in vigore dal 1° lug. 2009 (RU 2009 2795; FF 2008 7181 7189).
-[^7]: Abrogato dal n. I dell’O dell’AF del 15 giu. 2018, con effetto dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
-[^8]: Introdotto dal n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2008 47; FF 2006 6899 6907).
-[^9]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^4]: Nuovo testo giusta la cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^5]: Introdotto dalla cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^6]: Nuovo testo giusta la cifra I dell’O dell’AF del 20 mar. 2009, in vigore dal 1° lug. 2009 (RU 2009 2795; FF 2008 7181 7189).
+[^7]: Abrogato dalla cifra I dell’O dell’AF del 15 giu. 2018, con effetto dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^8]: Introdotto dalla cifra I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2008 47; FF 2006 6899 6907).
+[^9]: Nuovo testo giusta la cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
 [^10]: RS 171.13
 [^11]: RS 171.14
-[^12]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
-[^13]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
-[^14]: Abrogato dal n. I dell’O dell’AF del 15 giu. 2018, con effetto dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
-[^15]: Introdotto dal n. I dell’O dell’AF del 20 mar. 2009, in vigore dal 1° lug. 2009 (RU 2009 2795; FF 2008 7181 7189).
-[^16]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2019 (RU 2018 3467; FF 2007 5807 5873).
-[^17]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
+[^12]: Introdotto dalla cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^13]: Introdotto dalla cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^14]: Abrogato dalla cifra I dell’O dell’AF del 15 giu. 2018, con effetto dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^15]: Introdotto dalla cifra I dell’O dell’AF del 20 mar. 2009, in vigore dal 1° lug. 2009 (RU 2009 2795; FF 2008 7181 7189).
+[^16]: Nuovo testo giusta la cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^17]: Nuovo testo giusta la cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
 [^18]: RS 171.13
 [^19]: RS 171.14
-[^20]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^20]: Introdotto dalla cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
 [^21]: Dal 1° gen. 2022: numero AVS.
-[^22]: Nuovo testo giusta il n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2008 47; FF 2006 6899 6907).
-[^23]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
-[^24]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
-[^25]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
-[^26]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
-[^27]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
-[^28]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
-[^29]: Introdotto dal n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
-[^30]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
-[^31]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
+[^22]: Nuovo testo giusta la cifra I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2008 47; FF 2006 6899 6907).
+[^23]: Nuovo testo giusta la cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
+[^24]: Nuovo testo giusta la cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
+[^25]: Introdotto dalla cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^26]: Introdotto dalla cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^27]: Introdotto dalla cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^28]: Introdotto dalla cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^29]: Introdotto dalla cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873).
+[^30]: Nuovo testo giusta la cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
+[^31]: Nuovo testo giusta la cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
 [^32]: [RU 1991 210. RU 2007 7011 art. 16]
-[^33]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
-[^34]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
-[^35]: Nuovo testo giusta il n. I dell’O dell’AF del 17 dic. 2021 (Cittadinanze dei membri dell’Assemblea federale e del Consiglio federale), in vigore dal 1° lug. 2022 (RU 2022 140; FF 2020 8249).
-[^36]: Nuovo testo giusta il n. I dell’O dell’AF del 17 dic. 2021 (Cittadinanze dei membri dell’Assemblea federale e del Consiglio federale), in vigore dal 1° lug. 2022 (RU 2022 140; FF 2020 8249).
-[^37]: Abrogata dal n. I dell’O dell’AF del 17 dic. 2021 (Cittadinanze dei membri dell’Assemblea federale e del Consiglio federale), con effetto dal 1° lug. 2022 (RU 2022 140; FF 2020 8249).
-[^38]: Introdotta dal n. I dell’O dell’AF del 18 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 2993; FF 2004 1415 1421).
-[^39]: Introdotta dal n. I dell’O dell’AF del 19 giu. 2015, in vigore dal 7 set. 2015 (RU 2015 2889; FF 2015 913 923).
-[^40]: RS 172.010.442
-[^41]: Introdotta dal n. I O dell’AF del 16 mar. 2018, in vigore dal 26 ott. 2018 (RU 2018 3549; FF 2017 5885 5897).
-[^42]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
-[^43]: Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
-[^44]: Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
-[^45]: Nuovo testo giusta il n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
-[^46]: RS 172.220.1
-[^47]: Abrogata n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), con effetto dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
-[^48]: Introdotta dal n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
-[^49]: Nuovo testo giusta il n. I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
-[^50]: Introdotto dal n. I dell’O dell’AF del 19 giu. 2015, in vigore dal 7 set. 2015 (RU 2015 2889; FF 2015 913 923).
-[^51]: RS 172.220.111.3
-[^52]: Abrogata dal n. I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), con effetto dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
-[^53]: RS 172.220.111.3
+[^33]: Nuovo testo giusta la cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
+[^34]: Nuovo testo giusta la cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
+[^35]: Introdotto dalla cifra I dell’O dell’AF del 14 giu. 2024, in vigore dal 1° dic. 2025 (RO 2025 781; FF 2024 6).
+[^36]: Nuovo testo giusta la cifra I dell’O dell’AF del 17 dic. 2021 (Cittadinanze dei membri dell’Assemblea federale e del Consiglio federale), in vigore dal 1° lug. 2022 (RU 2022 140; FF 2020 8249).
+[^37]: Nuovo testo giusta la cifra I dell’O dell’AF del 17 dic. 2021 (Cittadinanze dei membri dell’Assemblea federale e del Consiglio federale), in vigore dal 1° lug. 2022 (RU 2022 140; FF 2020 8249).
+[^38]: Abrogata dalla cifra I dell’O dell’AF del 17 dic. 2021 (Cittadinanze dei membri dell’Assemblea federale e del Consiglio federale), con effetto dal 1° lug. 2022 (RU 2022 140; FF 2020 8249).
+[^39]: Introdotta dalla cifra I dell’O dell’AF del 18 giu. 2004, in vigore dal 1° lug. 2004 (RU 2004 2993; FF 2004 1415 1421).
+[^40]: Introdotta dalla cifra I dell’O dell’AF del 19 giu. 2015, in vigore dal 7 set. 2015 (RU 2015 2889; FF 2015 913 923).
+[^41]: RS 172.010.442
+[^42]: Introdotta dalla cifra I O dell’AF del 16 mar. 2018, in vigore dal 26 ott. 2018 (RU 2018 3549; FF 2017 5885 5897).
+[^43]: Nuovo testo giusta la cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 2 dic. 2019 (RU 2018 3467; FF 2007 5807 5873
+[^44]: Nuovo testo giusta la cifra I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+[^45]: Nuovo testo giusta la cifra I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+[^46]: Nuovo testo giusta la cifra I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+[^47]: RS 172.220.1
+[^48]: Abrogata cifra I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), con effetto dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+[^49]: Introdotta dalla cifra I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), in vigore dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
+[^50]: Nuovo testo giusta la cifra I dell’O dell’AF del 15 giu. 2018, in vigore dal 26 nov. 2018 (RU 2018 3467; FF 2007 5807 5873).
+[^51]: Introdotto dalla cifra I dell’O dell’AF del 19 giu. 2015, in vigore dal 7 set. 2015 (RU 2015 2889; FF 2015 913 923).
+[^52]: RS 172.220.111.3
+[^53]: Abrogata dalla cifra I dell’O dell’AF del 22 giu. 2007 (Modifica delle strutture di direzione), con effetto dal 1° ago. 2007 (RU 2007 3475; FF 2007 3917).
 [^54]: RS 172.220.111.3
 [^55]: RS 172.220.111.3
-[^56]: [RU 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
-[^57]: RU 2007 3475; FF 2007 3917
+[^56]: RS 172.220.111.3
+[^57]: [RU 1989 334, 1991 482, 1993 3, 1995 4880, 2000 284, 2001 3590]
+[^58]: RU 2007 3475; FF 2007 3917
