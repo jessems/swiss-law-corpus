@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "842.111.1"
 title: "Kantonale Krankenversicherungsverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/253680/de"
+version: "2025-12-01"
+source: "https://www.lexfind.ch/tolv/256351/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19920"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 842.111.1
 
 Kantonale Krankenversicherungsverordnung (KKVV)
-vom 25.10.2000 (Stand 01.01.2023)
+vom 25.10.2000 (Stand 01.12.2025)
 
 Der Regierungsrat des Kantons Bern
 gestützt auf das Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze über die Kranken-, Unfall- und die Militärversicherung (EG
@@ -818,7 +818,7 @@ Anspruchsberechtigten fallen würde.
 
 4 Zusammenarbeit mit Dritten
 Art. 19 * Gemeinden
-1. Zur-Verfügung- Stellung von Daten *
+1. Zur-Verfügung-Stellung von Daten *
 1
 Die zuständigen Stellen der Gemeinden stellen dem ASV kostenlos alle zur
 Durchführung der Versicherungspflicht und der Prämienverbilligung notwendigen Daten über ihre Einwohnerinnen und Einwohner sowie über die Personen,
@@ -832,15 +832,15 @@ die Leistungen der Sozialhilfe beziehen, zur Verfügung. *
 
 Sie haben dem ASV innerhalb einer Woche, seitdem sie davon Kenntnis erhalten haben, jede wesentliche Änderung in den für die Prämienverbilligung
 massgebenden Verhältnissen und Daten von Personen, die Leistungen der
-Sozialhilfe beziehen, zu melden. *
+Sozialhilfe beziehen, über den dafür vorgesehenen elektronischen Datenaustausch nach einem einheitlichen Standard bekanntzugeben. *
 3
 
-Der Datenaustausch zwischen den zuständigen Stellen der Gemeinden und
-dem ASV hat für alle Meldungen nach Absatz 2 nach einem einheitlichen Standard und unter Nutzung der vom ASV dafür zur Verfügung gestellten elektronischen Plattform zu erfolgen. *
+…*
+
 Art. 19a *
 2. Abrechnung
 1
-Das ASV erstellt jährlich eine Abrechnung über die von den zuständigen Stellen der Gemeinden erstatteten Meldungen (Art. 19 Abs. 2). *
+Das ASV erstellt jährlich eine Abrechnung über die von den zuständigen Stellen der Gemeinden bekanntgegebenen Daten (Art. 19 Abs. 2). *
 2
 
 Die zuständigen Stellen der Gemeinden haben die Abrechnung auf ihre Vollständigkeit und Richtigkeit zu überprüfen und allfällige Korrekturen innerhalb
@@ -860,20 +860,20 @@ ASV kostenlos alle zur Durchführung der Prämienverbilligung notwendigen Daten 
 auf Prämienverbilligung nach Artikel 65 KVG haben, zur Verfügung.
 2
 
-Artikel 19 Absatz 2 und 3 sowie Artikel 19a und 19b gelten sinngemäss.
+Artikel 19 Absatz 2 sowie Artikel 19a und 19b gelten sinngemäss. *
 
 Art. 20 Kantonale Steuerverwaltung
 1
 Die kantonale Steuerverwaltung stellt dem ASV für den Vollzug der Versicherungspflicht die folgenden Daten aller im Kanton steuerpflichtigen natürlichen Personen in einem Abrufverfahren zur Verfügung:
+Name, Vorname, Adresse, Geburtsdatum, kantonale Identifikationsnummer,
+AHV-Nummer, Zivilstand, Datum des Zuzugs in bzw. des Wegzugs aus dem
+Kanton, Haushaltsstruktur sowie Angaben über Kinder, die ausserhalb des
+Kantons wohnen. *
 
 17
 
 842.111.1
 
-Name, Vorname, Adresse, Geburtsdatum, kantonale Identifikationsnummer,
-AHV-Nummer, Zivilstand, Datum des Zuzugs in bzw. des Wegzugs aus dem
-Kanton, Haushaltsstruktur sowie Angaben über Kinder, die ausserhalb des
-Kantons wohnen. *
 2
 
 Die kantonale Steuerverwaltung stellt dem ASV für den Vollzug der Prämienverbilligung zusätzlich Informationen über die Einkommens- und Vermögensverhältnisse aller im Kanton steuerpflichtigen natürlichen Personen in einem
@@ -907,25 +907,26 @@ des Versicherungsbeginns und des Austritts. *
 Sie sind verpflichtet, dem ASV im Rahmen des Datenaustauschs nach Artikel
 65 Absatz 2 KVG folgende Daten mitzuteilen: *
 a
+b
+c
+d
 
 die Daten nach Artikel 105g KVV,
+die monatliche Tarifprämie,
+die Information, ob das Versicherungsverhältnis eine Unfalldeckung beinhaltet,
+den Beginn des Versicherungsverhältnisses und
 
 842.111.1
 
 18
 
-b
-c
-
-die monatliche Tarifprämie,
-die Information, ob das Versicherungsverhältnis eine Unfalldeckung beinhaltet,
-d
-den Beginn des Versicherungsverhältnisses und
 e
+
 das Ende des Versicherungsverhältnisses, falls es beendet worden ist.
-4
 Sie teilen die Daten nach Absatz 3 von all ihren Versicherten dem ASV auf
 Anfrage mit. *
+4
+
 5
 
 Sie teilen dem ASV auf Anfrage mit, ob und in welchem Zeitraum eine bestimmte Person bei ihnen versichert ist oder war. Das ASV kann eine solche
@@ -953,6 +954,12 @@ Art. 22c *
 1
 Die Revisionsstelle nach Artikel 64a Absatz 3 KVG ist in der Regel die externe Revisionsstelle des Krankenversicherers nach Artikel 86 KVV. Liegen besondere Umstände vor, so kann eine andere Revisionsstelle bestimmt werden.
 
+5 Persönlichkeitsschutz
+Art. 23 Schutz der Persönlichkeit
+1
+Zum Schutz der Persönlichkeitsrechte der Betroffenen unterhält das ASV ein
+Datenschutzmanagementsystem. *
+
 8)
 
 SR 281.1
@@ -961,11 +968,6 @@ SR 281.1
 
 842.111.1
 
-5 Persönlichkeitsschutz
-Art. 23 Schutz der Persönlichkeit
-1
-Zum Schutz der Persönlichkeitsrechte der Betroffenen unterhält das ASV ein
-Datenschutzmanagementsystem. *
 2
 
 Eine unabhängige Kontrollstelle prüft periodisch die Umsetzung dieses Systems und erstattet der Direktion für Inneres und Justiz über die erfolgten
@@ -993,15 +995,6 @@ werden. *
 4
 
 Veränderungen, die sich aus dem Systemwechsel von der zweijährigen Vergangenheitsbemessung zur einjährigen Gegenwartsbemessung ergeben, insbesondere ausserordentliche Aufwände und Erträge, werden nicht berücksichtigt.
-
-9)
-
-BSG 842.114
-
-842.111.1
-
-20
-
 Art. 26 Änderung eines Erlasses
 1
 Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung10) (Gebührenverordnung; GebV) wird wie folgt geändert:
@@ -1009,7 +1002,16 @@ Art. 27 Inkrafttreten
 1
 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2001 in
 Kraft.
+9)
+10)
+
+BSG 842.114
+BSG 154.21
+
+842.111.1
 2
+
+20
 
 Der Artikel 6 tritt erst am 1. Januar 2002 in Kraft.
 
@@ -1036,10 +1038,6 @@ Buchstabe a1 und Artikel 13 Absatz 2 Buchstabe b sind ab dem 1. Januar
 2022 anwendbar.
 
 Bern, 25. Oktober 2000
-
-10)
-
-BSG 154.21
 
 Im Namen des Regierungsrates
 Die Präsidentin: Andres
@@ -1451,14 +1449,14 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
-geändert
-geändert
 Titel geändert
-Titel geändert
-geändert
 
 BAG-Fundstelle
 07-106
@@ -1654,8 +1652,8 @@ Art. 19 Abs. 2
 geändert
 geändert
 eingefügt
-geändert
 Titel geändert
+geändert
 eingefügt
 eingefügt
 Titel geändert
@@ -3970,6 +3968,16 @@ Beschluss
 23.08.2023
 23.08.2023
 23.08.2023
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
+22.10.2025
 
 40
 Inkrafttreten
@@ -3979,6 +3987,16 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.12.2025
+01.12.2025
+01.12.2025
+01.12.2025
+01.12.2025
+01.12.2025
+01.12.2025
+01.12.2025
+01.12.2025
+01.12.2025
 
 Element
 Art. 10d Abs. 1
@@ -3987,12 +4005,32 @@ Art. 10f Abs. 1, d
 Art. 10g Abs. 2b
 Art. 10g Abs. 3, c
 Art. 10g Abs. 4, c
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 17a Abs. 2
+Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 2
+Art. 19 Abs. 3
+Art. 19a Abs. 1
+Art. 19c Abs. 2
 
 Änderung
 geändert
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 
@@ -4003,6 +4041,16 @@ BAG-Fundstelle
 23-049
 23-049
 23-049
+25-090
+25-090
+25-090
+25-090
+25-090
+25-090
+25-090
+25-090
+25-090
+25-090
 
 41
 
@@ -5046,8 +5094,8 @@ BAG-Fundstelle
 
 eingefügt
 eingefügt
-geändert
 Titel geändert
+geändert
 geändert
 Titel geändert
 geändert
@@ -5639,8 +5687,8 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 Titel geändert
@@ -6142,8 +6190,11 @@ Art. 11
 Art. 11
 Art. 11
 Art. 11
+Art. 11
 Art. 11 Abs. 1
 Art. 11 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 2
 Art. 11 Abs. 2
 Art. 11 Abs. 2
 Art. 11 Abs. 3
@@ -6154,9 +6205,6 @@ Art. 12 Abs. 1
 Art. 12 Abs. 2
 Art. 12 Abs. 2
 Art. 12 Abs. 3
-Art. 12 Abs. 3
-Art. 12 Abs. 4
-Art. 12 Abs. 5
 
 842.111.1
 Beschluss
@@ -6191,10 +6239,13 @@ BAG-Fundstelle
 14.09.2011
 16.08.2017
 03.11.2021
+22.10.2025
 14.09.2011
 16.08.2017
+22.10.2025
 14.09.2011
 16.08.2017
+22.10.2025
 24.06.2009
 14.09.2011
 03.11.2021
@@ -6203,9 +6254,6 @@ BAG-Fundstelle
 17.10.2007
 14.09.2011
 17.10.2007
-14.09.2011
-30.10.2013
-16.09.2015
 
 01.01.2014
 01.07.2016
@@ -6227,10 +6275,13 @@ BAG-Fundstelle
 01.01.2012
 01.01.2018
 08.11.2021
+01.12.2025
 01.01.2012
 01.01.2018
+01.12.2025
 01.01.2012
 01.01.2018
+01.12.2025
 01.01.2010
 01.01.2012
 08.11.2021
@@ -6239,9 +6290,6 @@ BAG-Fundstelle
 01.01.2008
 01.01.2012
 01.01.2008
-01.01.2012
-01.01.2014
-01.01.2016
 
 aufgehoben
 eingefügt
@@ -6263,6 +6311,9 @@ geändert
 Titel geändert
 Titel geändert
 Titel geändert
+Titel geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -6274,9 +6325,6 @@ Titel geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-aufgehoben
 eingefügt
 
 13-96
@@ -6299,10 +6347,13 @@ eingefügt
 11-106
 17-039
 21-098
+25-090
 11-106
 17-039
+25-090
 11-106
 17-039
+25-090
 09-72
 11-106
 21-098
@@ -6311,12 +6362,12 @@ eingefügt
 07-106
 11-106
 07-106
-11-106
-13-96
-15-70
 
 842.111.1
 Element
+Art. 12 Abs. 3
+Art. 12 Abs. 4
+Art. 12 Abs. 5
 Art. 12 Abs. 6
 Titel 3.6
 Art. 13 Abs. 1
@@ -6359,12 +6410,12 @@ Art. 17
 Art. 17 Abs. 1
 Art. 17 Abs. 1, a
 Art. 17 Abs. 1, a
-Art. 17 Abs. 1, a
-Art. 17 Abs. 1, b
-Art. 17 Abs. 1, c
 
 58
 Beschluss
+14.09.2011
+30.10.2013
+16.09.2015
 16.08.2017
 29.06.2022
 14.09.2011
@@ -6407,11 +6458,11 @@ Beschluss
 16.09.2015
 30.08.2006
 03.11.2021
-29.06.2022
-16.09.2015
-26.10.2011
 
 Inkrafttreten
+01.01.2012
+01.01.2014
+01.01.2016
 01.01.2018
 01.01.2023
 01.01.2012
@@ -6454,11 +6505,11 @@ Inkrafttreten
 01.01.2016
 01.01.2007
 08.11.2021
-01.01.2023
-01.01.2016
-01.01.2012
 
 Änderung
+geändert
+aufgehoben
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -6500,12 +6551,12 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
-aufgehoben
 geändert
 
 BAG-Fundstelle
+11-106
+13-96
+15-70
 17-039
 22-066
 11-106
@@ -6548,15 +6599,16 @@ BAG-Fundstelle
 15-70
 06-92
 21-098
-22-066
-15-70
-11-129
 
 59
 Element
+Art. 17 Abs. 1, a
+Art. 17 Abs. 1, b
+Art. 17 Abs. 1, c
 Art. 17 Abs. 1, c
 Art. 17 Abs. 1, d
 Art. 17a
+Art. 17a Abs. 2
 Art. 17a Abs. 2
 Art. 17a Abs. 3
 Titel 3.8
@@ -6569,43 +6621,43 @@ Art. 18a
 Art. 18a
 Art. 19
 Art. 19
+Art. 19
 Art. 19 Abs. 1
 Art. 19 Abs. 1
+Art. 19 Abs. 1
+Art. 19 Abs. 2
 Art. 19 Abs. 2
 Art. 19 Abs. 2
 Art. 19 Abs. 2
 Art. 19 Abs. 3
 Art. 19 Abs. 3
+Art. 19 Abs. 3
 Art. 19a
 Art. 19a
+Art. 19a Abs. 1
 Art. 19a Abs. 1
 Art. 19a Abs. 2
 Art. 19b
 Art. 19b
 Art. 19b Abs. 1
 Art. 19c
+Art. 19c Abs. 2
 Art. 20 Abs. 1
 Art. 20 Abs. 2
 Art. 20a
 Art. 21 Abs. 1
 Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 22
-Art. 22 Abs. 1
-Art. 22 Abs. 2
-Art. 22 Abs. 3
-Art. 22 Abs. 3
-Art. 22 Abs. 4
-Art. 22 Abs. 4
-Art. 22 Abs. 4
-Art. 22 Abs. 5
 
 842.111.1
 Beschluss
+29.06.2022
+16.09.2015
+26.10.2011
 03.11.2021
 03.11.2021
 16.08.2017
 03.11.2021
+22.10.2025
 03.11.2021
 29.06.2022
 21.03.2018
@@ -6617,42 +6669,42 @@ Beschluss
 21.03.2018
 17.10.2007
 24.06.2009
+22.10.2025
 24.06.2009
 26.10.2011
-24.06.2009
-14.09.2011
-26.10.2011
-14.09.2011
-26.10.2011
+22.10.2025
 24.06.2009
 14.09.2011
 26.10.2011
+22.10.2025
+14.09.2011
+26.10.2011
+22.10.2025
+24.06.2009
+14.09.2011
+26.10.2011
+22.10.2025
 26.10.2011
 24.06.2009
 14.09.2011
 26.10.2011
 03.11.2021
+22.10.2025
 26.10.2011
 26.10.2011
 03.11.2021
 26.10.2011
 16.08.2017
-26.10.2011
-12.09.2012
-26.10.2011
-26.10.2011
-26.10.2011
-12.09.2012
-14.09.2011
-26.10.2011
-12.09.2012
-12.09.2012
 
 Inkrafttreten
+01.01.2023
+01.01.2016
+01.01.2012
 08.11.2021
 08.11.2021
 01.01.2018
 08.11.2021
+01.12.2025
 08.11.2021
 01.01.2023
 01.05.2018
@@ -6664,41 +6716,41 @@ Inkrafttreten
 01.05.2018
 01.01.2008
 01.01.2010
+01.12.2025
 01.01.2010
 01.01.2012
-01.01.2010
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
+01.12.2025
 01.01.2010
 01.01.2012
 01.01.2012
+01.12.2025
+01.01.2012
+01.01.2012
+01.12.2025
+01.01.2010
+01.01.2012
+01.01.2012
+01.12.2025
 01.01.2012
 01.01.2010
 01.01.2012
 01.01.2012
 08.11.2021
+01.12.2025
 01.01.2012
 01.01.2012
 08.11.2021
 01.01.2012
 01.01.2018
-01.01.2012
-01.01.2013
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2012
-01.01.2012
-01.01.2013
-01.01.2013
 
 Änderung
 geändert
+aufgehoben
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
@@ -6711,27 +6763,6 @@ eingefügt
 Titel geändert
 geändert
 Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 Titel geändert
 geändert
 geändert
@@ -6740,13 +6771,34 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
+22-066
+15-70
+11-129
 21-098
 21-098
 17-039
 21-098
+25-090
 21-098
 22-066
 18-032
@@ -6758,39 +6810,45 @@ BAG-Fundstelle
 18-032
 07-106
 09-72
+25-090
 09-72
 11-129
-09-72
-11-106
-11-129
-11-106
-11-129
+25-090
 09-72
 11-106
 11-129
+25-090
+11-106
+11-129
+25-090
+09-72
+11-106
+11-129
+25-090
 11-129
 09-72
 11-106
 11-129
 21-098
+25-090
 11-129
 11-129
 21-098
 11-129
 17-039
-11-129
-12-70
-11-129
-11-129
-11-129
-12-70
-11-106
-11-129
-12-70
-12-70
 
 842.111.1
 Element
+Art. 21 Abs. 2
+Art. 22
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22 Abs. 3
+Art. 22 Abs. 3
+Art. 22 Abs. 4
+Art. 22 Abs. 4
+Art. 22 Abs. 4
+Art. 22 Abs. 5
 Art. 22a
 Art. 22b
 Art. 22b Abs. 1, a
@@ -6820,6 +6878,16 @@ Art. T2-1
 
 60
 Beschluss
+26.10.2011
+12.09.2012
+26.10.2011
+26.10.2011
+26.10.2011
+12.09.2012
+14.09.2011
+26.10.2011
+12.09.2012
+12.09.2012
 12.09.2012
 12.09.2012
 14.09.2022
@@ -6848,6 +6916,16 @@ Beschluss
 03.11.2021
 
 Inkrafttreten
+01.01.2012
+01.01.2013
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2023
@@ -6876,6 +6954,16 @@ Inkrafttreten
 08.11.2021
 
 Änderung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -6904,6 +6992,16 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+11-129
+12-70
+11-129
+11-129
+11-129
+12-70
+11-106
+11-129
+12-70
+12-70
 12-70
 12-70
 22-082
