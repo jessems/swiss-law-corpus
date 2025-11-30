@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "130.11"
 title: "Justizreglement"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224277/de"
+version: "2025-12-01"
+source: "https://www.lexfind.ch/tolv/256359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6324"
 format: "pdf"
 ---
 
 130.11
 Justizreglement (JR)
-vom 30.11.2010 (Fassung in Kraft getreten am 01.01.2023)
+vom 30.11.2010 (Fassung in Kraft getreten am 01.12.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Schweizerische Zivilprozessordnung vom 19. Dezember
@@ -24,8 +24,7 @@ Vormundschaftswesens;
 gestützt auf das Gesetz vom 25. November 1994 über den Datenschutz
 (DSchG);
 gestützt auf das Ausführungsgesetz vom 8. Oktober 1992 zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten (AGOHG);
-gestützt auf das Gesetz vom 12. Dezember 2002 über den Anwaltsberuf
-(AnwG);
+gestützt auf das Gesetz vom 12. Dezember 2002 über den Anwaltsberuf (AnwG);
 auf Antrag der Sicherheits- und Justizdirektion,
 
 beschliesst:
@@ -46,6 +45,7 @@ Mit den Aufgaben, die das Justizgesetz den Offizierinnen und Offizieren der
 Gerichtspolizei überträgt, werden beauftragt:
 a) die Kommandantin oder der Kommandant der Kantonspolizei und ihre
 oder seine Adjunktin oder ihr oder sein Adjunkt;
+
 1
 
 130.11
@@ -161,10 +161,12 @@ weiteren für den Vollzug der Massnahme relevanten Dokumente übermittelt.
 3
 
 Art. 9
+2
 
 …
 
-2 Tarife
+Tarife
+
 2.1
 2.1.1
 
@@ -296,7 +298,10 @@ Staat.
 
 Justizreglement
 
-2.1.2 Kantonsgericht und Gerichtsbehörden der Bezirke
+2.1.2
+
+Kantonsgericht und Gerichtsbehörden der Bezirke
+
 2.1.2.1
 
 Gerichtsgebühren
@@ -457,8 +462,7 @@ werden.
 3
 Für die Registrierung und Aufbewahrung von Wertschriften und Wertsachen wird jährlich eine Gebühr von 1/2 ‰ des Werts erhoben.
 4
-Für jede andere Amtshandlung wird je nach Bedeutung und Zeitaufwand
-eine Gebühr von 15 bis 40 Franken erhoben.
+Für jede andere Amtshandlung wird je nach Bedeutung und Zeitaufwand eine Gebühr von 15 bis 40 Franken erhoben.
 2.1.4
 
 …
@@ -815,8 +819,8 @@ Ausnahme derjenigen, die ihm nach Artikel 56 des Gesetzes vom
 28. Februar 1986 über das Grundbuch übertragen sind: Höchstbetrag
 der Entschädigung: 6000 Franken;
 b) bei Streitigkeiten, die im vereinfachten Verfahren behandelt werden,
-wenn der Streitwert 30'000 Franken nicht übersteigt: Höchstbetrag der
-Entschädigung: 6000 Franken;
+wenn der Streitwert 30'000 Franken nicht übersteigt, ausser in Scheidungsverfahren (Art. 274 ff. der Zivilprozessordnung): Höchstbetrag
+der Entschädigung: 6000 Franken;
 c) bei Streitigkeiten, in denen die Kindes- und Erwachsenenschutzbehörde
 eine Parteientschädigung zuspricht: Höchstbetrag der Entschädigung:
 3000 Franken;
@@ -831,7 +835,6 @@ e) bei Beschwerden gegen die Urteile des Einzelgerichts gemäss Buchstabe a: Hö
 f)
 bei Beschwerden gegen Urteile in vereinfachten Verfahren: derselbe
 Höchstbetrag der Entschädigung wie in erster Instanz;
-
 17
 
 130.11
@@ -874,6 +877,7 @@ nächsttieferen 500'000 Franken abgerundet;
 e) um 350% für einen Streitwert von 17'000'000 Franken und mehr.
 3
 Der Streitwert nach Absatz 2 ist der nach den Artikeln 91 ff. ZPO berechnete Streitwert.
+
 18
 
 130.11
@@ -995,7 +999,10 @@ Art. 75
 Festsetzung – Verfahren
 1
 Das Verfahren richtet sich nach der Zivilprozessordnung.
-2.5a Entschädigung in Strafsachen (Art.124 JG und 429 ff. StPO)
+2.5a
+
+Entschädigung in Strafsachen (Art.124 JG und 429 ff. StPO)
+
 Art. 75a
 1
 Der Staat übernimmt die Kosten der Verteidigung unter den Bedingungen
@@ -1050,11 +1057,13 @@ Anwältinnen und Anwälte aus andern Kantonen
 Die Reiseentschädigungen für Anwältinnen und Anwälte aus andern Kantonen werden gemäss Artikel 77 dieses Reglements festgesetzt.
 2
 Die Entschädigungen gehen zu Lasten der Klientin oder des Klienten, sofern die Richterin oder der Richter sie nicht ausdrücklich im Rahmen von Artikel 104 ff. ZPO teilweise oder ganz der Gegenpartei auferlegt.
-2a Entschädigung der Mitglieder der Gerichtsbehörden
+2a
+
+Entschädigung der Mitglieder der Gerichtsbehörden
+
 Art. 79a Sitzungsgelder – Nichtständige Mitglieder
 1
-Die nebenberuflichen Richterinnen und Richter erhalten 190 Franken für
-eine ganztägige und 125 Franken für eine halbtägige Sitzung.
+Die nebenberuflichen Richterinnen und Richter erhalten 190 Franken für eine ganztägige und 125 Franken für eine halbtägige Sitzung.
 2
 Die Entschädigung für einen ganzen Tag wird ausgerichtet, wenn die Sitzung vier Stunden und mehr dauert, und für einen halben Tag, wenn die Sitzung weniger als vier, aber mindestens zwei Stunden dauert. Sie beträgt 60
 Franken, wenn die Sitzung weniger als zwei Stunden dauert.
@@ -1112,7 +1121,10 @@ Kraft.
 
 Justizreglement
 
-3 Schlussbestimmungen
+3
+
+Schlussbestimmungen
+
 Art. 80
 Übergangsbestimmung
 1
@@ -1155,6 +1167,7 @@ der Beschluss vom 4. September 1920 zwecks Festsetzung von Massnahmen zur Aufrec
 Justizreglement
 
 m)
+
 n)
 
 die Verordnung vom 31. März 2008 über die Überwachung des Fernmeldeverkehrs bei der Suche nach einer vermissten Person (SGF
@@ -1211,10 +1224,12 @@ Justizreglement
 16.
 
 17.
+
 18.
 19.
 20.
 21.
+
 22.
 23.
 24.
@@ -1264,17 +1279,23 @@ der Beschluss vom 9. Juni 1998 über das Sammeln von Pilzen (SGF
 Justizreglement
 
 31.
+
 32.
 33.
 34.
 35.
+
 36.
+
 37.
 38.
 39.
 40.
+
 41.
+
 42.
+
 43.
 44.
 45.
@@ -1627,6 +1648,7 @@ Beschluss
 06.12.2022
 06.12.2022
 06.12.2022
+10.11.2025
 
 Berührtes Element
 Art. 22
@@ -1637,6 +1659,7 @@ Art. 52
 Art. 53
 Art. 54
 Art. 55
+Art. 64 Abs. 1, b)
 
 Änderungstyp
 geändert
@@ -1647,6 +1670,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 Inkrafttreten
 01.01.2018
@@ -1657,6 +1681,7 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.12.2025
 
 Quelle (ASF seit 2002)
 2017_076
@@ -1667,6 +1692,7 @@ Quelle (ASF seit 2002)
 2022_125
 2022_125
 2022_125
+2025_085
 
 Inkrafttreten
 01.01.2011
@@ -1705,7 +1731,6 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.07.2015
-01.01.2013
 
 Quelle (ASF seit 2002)
 2010_153
@@ -1744,7 +1769,6 @@ Quelle (ASF seit 2002)
 2015_057
 2015_057
 2015_057
-2012_129
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1784,7 +1808,6 @@ Art. 55
 Art. 57
 Art. 58
 Art. 61a
-Art. 62
 
 Änderungstyp
 Grunderlass
@@ -1823,7 +1846,6 @@ aufgehoben
 geändert
 geändert
 eingefügt
-geändert
 
 Beschluss
 30.11.2010
@@ -1862,7 +1884,6 @@ Beschluss
 22.06.2015
 22.06.2015
 22.06.2015
-18.12.2012
 
 30
 
@@ -1870,9 +1891,11 @@ Beschluss
 
 Justizreglement
 Berührtes Element
+Art. 62
 Art. 64
 Art. 64
 Art. 64
+Art. 64 Abs. 1, b)
 Art. 65
 Art. 68
 Art. 69
@@ -1902,6 +1925,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -1917,8 +1942,10 @@ Inhalt geändert
 
 Beschluss
 18.12.2012
+18.12.2012
 22.06.2015
 14.03.2016
+10.11.2025
 22.06.2015
 22.06.2015
 22.06.2015
@@ -1942,8 +1969,10 @@ Beschluss
 
 Inkrafttreten
 01.01.2013
+01.01.2013
 01.07.2015
 01.07.2015
+01.12.2025
 01.07.2015
 01.07.2015
 01.07.2015
@@ -1965,8 +1994,10 @@ Inkrafttreten
 
 Quelle (ASF seit 2002)
 2012_129
+2012_129
 2015_057
 2016_038
+2025_085
 2015_057
 2015_057
 2015_057
