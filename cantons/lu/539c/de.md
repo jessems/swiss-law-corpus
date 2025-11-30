@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539c"
 title: "Statut der Universität Luzern"
 lang: "de"
-version: "2024-02-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/539c/versions/4168/show_as_json"
+version: "2025-12-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/539c/versions/4534/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9909"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Statut<br>der Universität Luzern
 
 (Universitätsstatut)
 
-vom 13.12.2023 (Stand 01.02.2024)
+vom 13.12.2023 (Stand 01.12.2025)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -217,7 +217,8 @@ beschliesst:
 - g. verabschiedet Strategien von gesamtuniversitärer Bedeutung sowie das Qualitätshandbuch,
 - h. entscheidet über die Errichtung und Aufhebung von Kommissionen zur Erarbeitung und Wahrnehmung gesamtuniversitärer Aufgaben,
 - i. wählt Angehörige der Universität in wissenschafts- und hochschulpolitische Gremien sowie Kommissionen und Delegationen auf Universitätsebene,
-- k. verleiht folgende akademische Titel: Titular-, Honorar- und ständige Gastprofessuren, Professuren für medizinische Wissenschaften, Titel eines Ehrensenators oder einer Ehrensenatorin der Universität Luzern.
+- k. \* verleiht folgende akademische Titel: Titular-, Honorar- und ständige Gastprofessuren, Professuren für medizinische Wissenschaften, Titel einer Ehrensenatorin oder eines Ehrensenators der Universität Luzern,
+- l. \* genehmigt die Verleihung des Titels einer Klinischen Dozentin oder eines Klinischen Dozenten.
 
 <sup>3</sup> Der Senat versammelt sich auf Anordnung der Rektorin oder des Rektors oder auf Verlangen von mindestens drei stimmberechtigten Mitgliedern. Die Rektorin oder der Rektor leitet die Senatssitzung.
 
@@ -268,7 +269,7 @@ beschliesst:
 - e. Verabschiedung der Strukturberichte im Hinblick auf die Neuschaffung, Änderung, Wiederbesetzung oder Aufhebung von Professuren,
 - f. Anträge auf Berufung oder Umwandlung von Professuren zuhanden des Senats,
 - g. Anträge auf Verleihung und Entzug von Titular-, Honorar-, ständigen Gastprofessuren sowie Professuren für medizinische Wissenschaften zuhanden des Senats,
-- h. Verleihung und Entzug des Titels einer Ehrendoktorin oder eines Ehrendoktors,
+- h. \* Verleihung und Entzug des Titels einer Ehrendoktorin oder eines Ehrendoktors sowie des Titels einer Klinischen Dozentin oder eines Klinischen Dozenten,
 - i. Durchführung von Habilitationsverfahren,
 - k. Erteilung von Lehr- und Forschungsaufträgen,
 - l. Errichtung, Neuausrichtung und Aufhebung von fakultären Organisationseinheiten, namentlich von Instituten, Zentren und Seminaren, sowie Zuordnung von extern getragenen Instituten zur Fakultät (§ 28),
@@ -798,12 +799,18 @@ G 2023-104
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 13.12.2023 | 01.02.2024 | Erstfassung | G 2023-104 |
+| § 18 Abs. 2, k. | 24.10.2025 | 01.12.2025 | geändert | G 2025-074 |
+| § 18 Abs. 2, l. | 24.10.2025 | 01.12.2025 | eingefügt | G 2025-074 |
+| § 21 Abs. 4, h. | 24.10.2025 | 01.12.2025 | geändert | G 2025-074 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 13.12.2023 | 01.02.2024 | Erlass | Erstfassung | G 2023-104 |
+| 24.10.2025 | 01.12.2025 | § 18 Abs. 2, k. | geändert | G 2025-074 |
+| 24.10.2025 | 01.12.2025 | § 18 Abs. 2, l. | eingefügt | G 2025-074 |
+| 24.10.2025 | 01.12.2025 | § 21 Abs. 4, h. | geändert | G 2025-074 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539
