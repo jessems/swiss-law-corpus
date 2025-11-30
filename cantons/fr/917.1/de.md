@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "de"
-version: "2024-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.1/versions/7957/show_as_json"
+version: "2025-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.1/versions/8314/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Bodenverbesserungen
 
 (BVG)
 
-vom 30.05.1990 (Fassung in Kraft getreten am 01.03.2024)
+vom 30.05.1990 (Fassung in Kraft getreten am 01.12.2025)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -1488,7 +1488,7 @@ beschliesst:
 
 ###### Art. 210 Entscheide der Grundbuchverwalter
 
-<sup>1</sup> Die Entscheide der Grundbuchverwalter können bei der Aufsichtsbehörde über das Grundbuch angefochten werden, soweit die Spezialgesetzgebung dies vorsieht.
+<sup>1</sup> Die Entscheide der Grundbuchverwalter können bei der Rekurskommission für das Grundbuch angefochten werden, soweit die Spezialgesetzgebung dies vorsieht.
 
 ###### Art. 211 Streitigkeiten über im Grundbuch eingetragene Rechte
 
@@ -1564,7 +1564,9 @@ beschliesst:
 
 **Genehmigung**
 
-Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeidepartement am 21.12.2011 genehmigt worden.
+1. Die Änderung vom 08.09.2011 ist vom Eidgenössischen Justiz- und Polizeidepartement am 21.12.2011 genehmigt worden.
+
+2. Die Änderung vom 02.09.2025 ist vom Eidgenössischen Justiz- und Polizeidepartement am 24.11.2025 genehmigt worden.
 
 BL/AGS 1990 f 241 / d 242
 
@@ -1721,6 +1723,7 @@ BL/AGS 1990 f 241 / d 242
 | 24.11.2023 | Art. 148 Abs. 1 | geändert | 01.03.2024 | 2023_113 |
 | 24.11.2023 | Art. 149 | Titel geändert | 01.03.2024 | 2023_113 |
 | 24.11.2023 | Art. 149 Abs. 1 | geändert | 01.03.2024 | 2023_113 |
+| 02.09.2025 | Art. 210 Abs. 1 | geändert | 01.12.2025 | 2025_069 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1872,6 +1875,7 @@ BL/AGS 1990 f 241 / d 242
 | Art. 209 | geändert | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
 | Art. 209 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 210 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| Art. 210 Abs. 1 | geändert | 02.09.2025 | 01.12.2025 | 2025_069 |
 | Art. 211 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Abschnitt 6.4 | aufgehoben | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 212-222 | aufgehoben | 25.09.1991 | 01.01.1992 | BL/AGS 1990 f 448 / d 455 |

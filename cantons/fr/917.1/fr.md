@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.1"
 title: "Gesetz über die Bodenverbesserungen"
 lang: "fr"
-version: "2024-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.1/versions/7957/show_as_json"
+version: "2025-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.1/versions/8314/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5893"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les améliorations foncières
 
 (LAF)
 
-du 30.05.1990 (version entrée en vigueur le 01.03.2024)
+du 30.05.1990 (version entrée en vigueur le 01.12.2025)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -1488,7 +1488,7 @@ Décrète:
 
 ###### Art. 210 Décisions des conservateurs du registre foncier
 
-<sup>1</sup> Les décisions des conservateurs du registre foncier peuvent être attaquées auprès de l'Autorité de surveillance du registre foncier, dans la mesure où la législation spéciale le prévoit.
+<sup>1</sup> Les décisions des conservateurs du registre foncier peuvent être attaquées auprès de la Commission de recours en matière de registre foncier, dans la mesure où la législation spéciale le prévoit.
 
 ###### Art. 211 Contestations concernant les droits inscrits au registre foncier
 
@@ -1564,7 +1564,9 @@ Décrète:
 
 **Approbation**
 
-La modification du 08.09.2011 a été approuvée par le Département fédéral de justice et police le 21.12.2011.
+1. La modification du 08.09.2011 a été approuvée par le Département fédéral de justice et police le 21.12.2011.
+
+2. La modification du 02.09.2025 a été approuvée par le Département fédéral de justice et police le 24.11.2025.
 
 BL/AGS 1990 f 241 / d 242
 
@@ -1721,6 +1723,7 @@ BL/AGS 1990 f 241 / d 242
 | 24.11.2023 | Art. 148 al. 1 | modifié | 01.03.2024 | 2023_113 |
 | 24.11.2023 | Art. 149 | titre modifié | 01.03.2024 | 2023_113 |
 | 24.11.2023 | Art. 149 al. 1 | modifié | 01.03.2024 | 2023_113 |
+| 02.09.2025 | Art. 210 al. 1 | modifié | 01.12.2025 | 2025_069 |
 
 # Tableau des modifications – Par article
 
@@ -1872,6 +1875,7 @@ BL/AGS 1990 f 241 / d 242
 | Art. 209 | modifié | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
 | Art. 209 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 210 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
+| Art. 210 al. 1 | modifié | 02.09.2025 | 01.12.2025 | 2025_069 |
 | Art. 211 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Section 6.4 | abrogé | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 212-222 | abrogé | 25.09.1991 | 01.01.1992 | BL/AGS 1990 f 448 / d 455 |
