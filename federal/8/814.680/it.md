@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Ordinanza del 26 agosto 1998 sul risanamento dei siti inquinati (Ordinanza sui siti contaminati, OSiti)"
 short: "OSiti"
 lang: "it"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20250801/it/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20250801-it-xml-2.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20251201/it/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20251201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul risanamento dei siti inquinati
 
 (Ordinanza sui siti contaminati, OSiti)
 
-del 26 agosto 1998 (Stato 1° agosto 2025)
+del 26 agosto 1998 (Stato 1° dicembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -550,19 +550,19 @@ Per valutare la necessità di risanamento di suoli fanno testo i valori di conce
 | Cromo (VI) | 100 mg CrVI/kg |
 | Mercurio | 2 mg Hg/kg |
 | Nichel | 1000 mg Ni/kg |
-| Piombo | 1000 mg Pb/kg |
+| Piombo | 300 mg Pb/kg |
 | Rame | 1000 mg Cu/kg |
 | Zinco | 2000 mg Zn/kg |
 | Organiche |  |
 | Benzene | 1 mg/kg |
-| Benzo(a)pirene | 10 mg/kg |
+| Benzo(a)pirene | 1 mg/kg |
 | Bifenili policlorurati (PCB)** | 1 mg/kg |
-| Idrocarburi alifatici C<sub>11</sub>–C<sub>40</sub> | 500 mg/kg |
+| Diossine e sostanze diossina-simili <br>(PCDD, PCDF e dl-PCB)***** | 20 ng TEQ/kg |
+| Idrocarburi alifatici C<sub>10</sub>–C<sub>40</sub> | 500 mg/kg |
 | Idrocarburi alifatici da C<sub>5</sub> fino a C<sub>10</sub>*** | 5 mg/kg |
 | Idrocarburi clorurati volatili (VCHC)* | 1 mg/kg |
-| Idrocarburi monociclici aromatici (BTEX)**** | 500 mg/kg |
-| Idrocarburi policiclici aromatici (PAH)***** | 100 mg/kg |
-| * ∑7 VCHC: Diclorometano, triclorometano, tetraclorometano, cis-1,2-dicloroetilene, 1,1,1-tricloroetano, tricloroetilene (Tri), tetracloroetilene (Per).** ∑6 congeneri di PCB × 4.3: n. 28, 52, 101, 138, 153, 180.*** Idrocarburi da ∑C<sub>5</sub> a C<sub>10</sub>: superficie cromatogramma FID tra n-pentano e n-decano, moltiplicata per il fattore di risposta dell’n-esano, meno ∑BTEX.**** ∑6BTEX: benzene, toluolo, etilbenzene, o-xilolo, m-xilolo, p-xilolo.***** ∑16 PAH dell’EPA: naftalina, acenaftilene, acenaftene, fluorene, fenantrene,<br>antracene, fluorantene, pirene, benzo[a]antracene, crisene, benzo[a]pirene, benzo[b]fluorantene, benzo[k]fluorantene, dibenz[a,h]antracene, benzo[g,h,i]perilene, indeno[1,2,3-c,d]pirene. |  |
+| Idrocarburi policiclici aromatici (PAH)**** | 10 mg/kg |
+| * ∑7 VCHC: Diclorometano, triclorometano, tetraclorometano, cis-1,2-dicloroetilene, 1,1,1-tricloroetano, tricloroetilene (Tri), tetracloroetilene (Per).** ∑6 congeneri di PCB × 4.3: n. 28, 52, 101, 138, 153, 180.*** Idrocarburi da ∑C<sub>5</sub> a C<sub>10</sub>: superficie cromatogramma FID tra n-pentano e n-decano, moltiplicata per il fattore di risposta dell’n-esano, meno ∑BTEX.**** ∑16 PAH dell’EPA: naftalina, acenaftilene, acenaftene, fluorene, fenantrene, antracene, fluorantene, pirene, benzo[a]antracene, crisene, benzo[a]pirene, benzo[b]fluorantene, benzo[k]fluorantene, dibenz[a,h]antracene, benzo[g,h,i]perilene, indeno[1,2,3-c,d]pirene.***** ∑29 congeneri delle dibenzo-p-diossine policlorurate (PCDD), policlorodibenzofurani (PCDF) e bifenili policlorurati diossina-simili (dl-PCB) secondo il fattore di equivalenza tossica dell’OMS (WHO<sub>22</sub>-TEF). |  |
 
 [^1]: RS 814.01
 [^2]: RU 1999 2251

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261"
 title: "Ordinance of 26 August 1998 on the Remediation of Polluted Sites (Contaminated Sites Ordinance, CSO)"
 short: "CSO"
 lang: "en"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20250801/en/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20250801-en-xml.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2261_2261_2261/20251201/en/xml/fedlex-data-admin-ch-eli-cc-1998-2261_2261_2261-20251201-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Remediation of Polluted Sites
 
 (Contaminated Sites Ordinance, CSO)
 
-of 26 August 1998 (Status as of 1 August 2025)
+of 26 August 1998 (Last amended on 1 December 2025)
 
 The Swiss Federal Council,
 
@@ -550,7 +550,7 @@ The concentration values in the table below apply in the assessment of the need 
 | Inorganic substances |  |
 | Antimony | 50 mg Sb/kg |
 | Arsenic | 50 mg As/kg |
-| Lead | 1000 mg Pb/kg |
+| Lead | 300 mg Pb/kg |
 | Cadmium | 20 mg Cd/kg |
 | Chromium (VI) | 100 mg CrVI/kg |
 | Copper | 1000 mg Cu/kg |
@@ -563,15 +563,16 @@ The concentration values in the table below apply in the assessment of the need 
 | Polychlorinated biphenyls (PCBs)** | 1 mg/kg |
 | Aliphatic hydrocarbons C<sub>5</sub>–C<sub>10</sub>*** | 5 mg/kg |
 | Aliphatic hydrocarbons C<sub>11</sub>–C<sub>40</sub> | 500 mg/kg |
-| Monocyclic aromatic hydrocarbons (BTEX)**** | 500 mg/kg |
 | Benzene | 1 mg/kg |
-| Polycyclic aromatic hydrocarbons (PAHs)***** | 100 mg/kg |
-| Benzo[a]pyrene | 10 mg/kg |
+| Polycyclic aromatic hydrocarbons (PAHs)**** | 10 mg/kg |
+| Benzo[a]pyrene | 1 mg/kg |
+| Dioxins and dioxin-like substances <br>(PCDDs, PCDFs and dl-PCBs)***** 20 ng TEQ/kg | 20 ng TEQ/kg |
+| Dioxins and dioxin-like substances <br>(PCDDs, PCDFs and dl-PCBs)***** | 20 ng TEQ/kg |
 | * ∑7 volatile chlorinated hydrocarbons: dichloromethane, trichloromethane, tetrachloromethane, cis-1,2-dichloroethylene, 1,1,1-trichloroethane, trichloroethylene (TCE), tetrachlorethylene (PERC) |  |
 | ** ∑6 PCB congeners × 4.3: no. 28, 52, 101, 138, 153, 180 |  |
 | *** ∑C<sub>5</sub>- to C<sub>10</sub> hydrocarbons: area of the FID-chromatogram between n-pentane and n‑decane, multiplied by the response factor of n-hexane, minus ∑BTEX |  |
-| **** ∑6 BTEX: benzene, toluene, ethylbenzene, o-xylene, m-xylene, p-xylene |  |
 | ***** ∑16 EPA PAHs: napthalene, acenaphthylene, acenaphthene, fluorene, phenanthrene, anthracene, fluoranthene, pyrene, benz-a-anthracene, chrysene, benzo[a]pyrene, benzo[b]fluoranthene, benzo[k]fluoranthene, dibenz[a,h]anthracene, benzo[g,h,i]perylene, indeno[1,2,3-c,d]pyrene |  |
+| ***** ∑29 Congeners of polychlorinated dibenzo-p-dioxins (PCDD), polychlorinated dibenzofurans (PCDF) and dioxin-like polychlorinated biphenyls (dl-PCB) according to WHO22-TEF |  |
 
 [^1]: SR 814.01
 [^2]: Inserted by Annex 6 No 9 of the Waste Management Ordinance of 4 Dec. 2015, in force since 1 Jan. 2016 (AS 2015 5699).
