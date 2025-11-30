@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "541w"
 title: "Reglement zum Weiterbildungsangebot «MAS Leadership & Purpose» der Theologischen Fakultät der Universität Luzern"
 lang: "de"
-version: "2024-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/541w/versions/4221/show_as_json"
+version: "2025-12-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/541w/versions/4537/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34733"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Reglement<br>zum Weiterbildungsangebot «MAS Leadership & Purpose» der Theologi
 
 (Reglement MAS LeadPurp)
 
-vom 27.03.2024 (Stand 01.08.2024)
+vom 27.03.2024 (Stand 01.12.2025)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^1],
+gestützt auf § 12 Absatz 2b des Statuts der Universität Luzern vom 13. Dezember 2023 (Universitätsstatut[^1]),
 
-auf Antrag des Senats,
+auf Antrag des Senats, \*
 
 beschliesst:
 
@@ -29,7 +29,7 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Der «MAS Leadership & Purpose» (MAS LeadPurp) ist ein modulares Weiterbildungsangebot der Theologischen Fakultät der Universität Luzern. Es beinhaltet drei Zertifikatslehrgänge (Certificate of Advanced Studies, CAS), nämlich den CAS Reflective Leadership[^2], den CAS Leadership & Purpose[^3] und einen Zertifikatslehrgang (Wahlmodul) aus einem verwandten Fachgebiet einer anderen Fakultät oder Hochschule/Universität, sowie ein Masterprogramm (Master of Advanced Studies, MAS) der Theologischen Fakultät. Die Wahlmodule sind in einer Wegleitung geregelt. Über die Anrechenbarkeit von Wahlmodulen entscheidet die Studienleitung. Die Anrechenbarkeit wird nach von der Studienleitung festgelegten einheitlichen und transparenten Kriterien geprüft.
+<sup>1</sup> Der «MAS Leadership & Purpose» (MAS LeadPurp) ist ein modulares Weiterbildungsangebot der Theologischen Fakultät der Universität Luzern. Es beinhaltet drei Zertifikatslehrgänge (Certificate of Advanced Studies, CAS), nämlich den CAS Reflective Leadership[^2], den CAS Leadership & Purpose[^3] und einen Zertifikatslehrgang (Wahlzertifikatslehrgang) aus einem verwandten Fachgebiet der Theologischen Fakultät oder einer anderen Fakultät oder Hochschule/Universität, sowie ein Masterprogramm (Master of Advanced Studies, MAS) der Theologischen Fakultät. Die Wahlzertifikatslehrgänge sind in einer Wegleitung geregelt. Über die Anrechenbarkeit von Wahlzertifikatslehrgängen entscheidet die Studienleitung. Die Anrechenbarkeit wird nach von der Studienleitung festgelegten einheitlichen und transparenten Kriterien geprüft. \*
 
 <sup>2</sup> Der erfolgreiche Abschluss befähigt Absolvierende, kirchliche und nichtkirchliche Organisationseinheiten in anspruchsvollen Situationen wirkungsvoll zu führen und weiterzuentwickeln. Das Weiterbildungsprogramm richtet sich an aktuelle und angehende Führungskräfte im kirchlichen Umfeld sowie an aktuelle und zukünftige Führungskräfte aus Wirtschaft, Nonprofit-Organisationen und Verwaltung, die sich mit Blick auf die persönlich und institutionell zunehmenden Sinnfragen vertieft mit Leadership, Purpose, Wirkung und theologischer Fundierung auseinandersetzen möchten.
 
@@ -124,7 +124,7 @@ beschliesst:
 
 <sup>1</sup> Für den Erwerb des «Master of Advanced Studies in Leadership & Purpose der Universität Luzern» bedarf es des erfolgreichen Abschlusses der Zertifikatslehrgänge gemäss § 1 Absatz 1 und des Masterprogramms (§ 6 Abs. 1).
 
-<sup>2</sup> Die Schlussnote des MAS LeadPurp berechnet sich aus dem arithmetischen Mittel der Noten der drei Zertifikatslehrgänge und der Note des Masterprogramms.
+<sup>2</sup> Sofern die Bewertung der Zertifikatslehrgänge in Noten erfolgt, wird die Schlussnote des MAS LeadPurp aus dem arithmetischen Mittel der vier Einzelnoten gebildet: aus den Noten der drei Zertifikatslehrgänge und der Note des Masterprogramms. Jede Note wird gleich gewichtet. \*
 
 <sup>3</sup> Ein Diploma Supplement gibt Aufschluss über Inhalt und Umfang des Studiengangs sowie über die Thematik der schriftlichen Arbeit.
 
@@ -155,14 +155,20 @@ G 2024-016
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 27.03.2024 | 01.08.2024 | Erstfassung | G 2024-016 |
+| Ingress | 24.10.2025 | 01.12.2025 | geändert | G 2025-077 |
+| § 1 Abs. 1 | 24.10.2025 | 01.12.2025 | geändert | G 2025-077 |
+| § 11 Abs. 2 | 24.10.2025 | 01.12.2025 | geändert | G 2025-077 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 27.03.2024 | 01.08.2024 | Erlass | Erstfassung | G 2024-016 |
+| 24.10.2025 | 01.12.2025 | Ingress | geändert | G 2025-077 |
+| 24.10.2025 | 01.12.2025 | § 1 Abs. 1 | geändert | G 2025-077 |
+| 24.10.2025 | 01.12.2025 | § 11 Abs. 2 | geändert | G 2025-077 |
 
-[^1]: SRL Nr. 539
+[^1]: SRL Nr. 539c
 [^2]: SRL Nr. 541u
 [^3]: SRL Nr. 541v
 [^4]: SRL Nr. 539i
