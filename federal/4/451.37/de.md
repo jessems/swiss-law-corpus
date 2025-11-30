@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/38"
 title: "Verordnung vom 13. Januar 2010 über den Schutz der Trockenwiesen und -weiden von nationaler Bedeutung (Trockenwiesenverordnung, TwwV)"
 short: "TwwV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/38/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2010-38-20210101-de-xml-6.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/38/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2010-38-20251201-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Schutz der Trockenwiesen und -weiden <br>von nationaler 
 
 (Trockenwiesenverordnung, TwwV)
 
-vom 13. Januar 2010 (Stand am 1. Januar 2021)
+vom 13. Januar 2010 (Stand am 1. Dezember 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -169,60 +169,62 @@ Anhang 1
 | Nr. | Lokalität | Gemeinde(n)[^13] | Aufnahme | Revisionen |
 |---|---|---|---|---|
 |  | Kanton Zürich |  |  |  |
-| 3527 | Schlatt | Unterstammheim | 2010 | 2017 |
+| 3527 | Schlatt | Stammheim | 2010 | 2017/25 |
+| 3559 | Weid | Fischenthal | 2025 |  |
 | 3650 | Lindenhof | Glattfelden | 2010 |  |
 | 3672 | Huser | Glattfelden | 2017 |  |
+| 3701 | Summerlust | Hochfelden | 2025 |  |
+| 3703 | Rebacher | Freienstein-Teufen | 2025 |  |
+| 3710 | Leuholz | Bauma | 2025 |  |
+| 3715 | Berg | Glattfelden | 2025 |  |
 | 3725 | Stallikon | Stallikon | 2010 |  |
-| 3727 | Nübrächten | Dättlikon | 2010 |  |
+| 3727 | Nübrächten | Dättlikon | 2010 | 2025 |
 | 3728 | Gartentobel | Zell | 2010 |  |
 | 3730 | Beschtentobel | Fischenthal | 2010 |  |
-| 3731 | Hörnen | Bauma | 2010 |  |
-| 3732 | Hard | Bülach | 2010 |  |
-| 3733 | Stampfi | Eglisau | 2010 |  |
+| 3731 | Hörnen | Bauma | 2010 | 2025 |
+| 3732 | Hard | Bülach | 2010 | 2025 |
+| 3733 | Stampfi | Eglisau | 2010 | 2025 |
 | 3734 | Schluechtächer | Turbenthal | 2010 |  |
+| 3736 | Tobelweid | Bauma | 2025 |  |
 | 3737 | Matt | Bauma | 2010 |  |
 | 3738 | Vogelsang | Bülach | 2010 |  |
-| 3743 | Brütten | Fischenthal | 2010 |  |
-| 3746 | Stigenweid | Turbenthal | 2010 |  |
+| 3743 | Brütten | Fischenthal | 2010 | 2025 |
+| 3746 | Stigenweid | Turbenthal | 2010 | 2025 |
 | 3747 | Brand | Wasterkingen | 2010 |  |
-| 3748 | Hard | Bülach | 2010 |  |
 | 3749 | Vorder Tobel | Bauma | 2010 |  |
-| 3750 | Eglisgrund | Eglisau | 2010 |  |
+| 3750 | Eglisgrund | Eglisau | 2010 | 2025 |
 | 3751 | Wolfenzädel | Bauma | 2010 |  |
-| 3752 | Weid | Bauma | 2010 |  |
-| 3753 | Halden | Bäretswil | 2010 |  |
-| 3754 | Bifig | Weiach | 2010 |  |
+| 3752 | Weid | Bauma | 2010 | 2025 |
+| 3753 | Halden | Bäretswil | 2010 | 2025 |
+| 3754 | Bifig | Weiach | 2010 | 2025 |
 | 3755 | Underäntschberg | Bassersdorf | 2010 |  |
 | 3757 | Fuchsloch | Fischenthal | 2010 |  |
-| 3758 | Lätten | Bauma | 2010 |  |
+| 3758 | Lätten | Bauma | 2010 | 2025 |
 | 3760 | Felsen | Embrach | 2010 |  |
 | 3761 | Lochacker | Kleinandelfingen | 2010 |  |
 | 3762 | Rüedi | Freienstein-Teufen | 2010 |  |
-
-| Nr. | Lokalität | Gemeinde(n) | Aufnahme | Revisionen |
-|---|---|---|---|---|
 | 3764 | Auenriet | Rorbas | 2010 |  |
 | 3765 | Tobel | Turbenthal | 2010 |  |
 | 3766 | Nideltobel | Bauma | 2010 |  |
 | 3767 | Oberberg | Fischenthal | 2010 |  |
-| 3771 | Landbüel | Hüntwangen | 2010 |  |
-| 3772 | Büel | Wasterkingen | 2010 |  |
-| 3773 | Halden | Bauma | 2010 |  |
-| 3774 | Berenberg | Winterthur | 2010 |  |
+| 3771 | Landbüel | Hüntwangen | 2010 | 2025 |
+| 3772 | Büel | Wasterkingen | 2010 | 2025 |
+| 3773 | Halden | Bauma | 2010 | 2025 |
+| 3774 | Berenberg | Winterthur | 2010 | 2025 |
 | 3776 | Schlossbuck | Rafz | 2010 |  |
-| 3777 | Talmüli | Bachs | 2010 |  |
+| 3777 | Talmüli | Bachs | 2010 | 2025 |
 | 3778 | Cheibenacher | Dielsdorf | 2010 |  |
-| 3780 | Forbuck | Oberglatt | 2010 |  |
-| 3781 | Edelmann | Wasterkingen | 2010 |  |
+| 3780 | Forbuck | Oberglatt | 2010 | 2025 |
+| 3781 | Edelmann | Wasterkingen | 2010 | 2025 |
 | 3782 | Schnäggen | Glattfelden | 2010 |  |
 | 3783 | Beschten | Fischenthal | 2010 |  |
 | 3784 | Frohberg | Dättlikon | 2010 |  |
-| 3785 | Ganeten | Benken | 2010 |  |
+| 3785 | Ganeten | Benken | 2010 | 2025 |
 | 3786 | Bleiki | Boppelsen | 2010 |  |
-| 3788 | Widmen | Stäfa | 2010 |  |
+| 3788 | Widmen | Stäfa | 2010 | 2025 |
 | 3790 | Froacher | Weisslingen | 2010 |  |
 | 3791 | Blumetshalde | Dättlikon | 2010 |  |
-| 3792 | Lindirain | Glattfelden | 2010 |  |
+| 3792 | Lindirain | Glattfelden | 2010 | 2025 |
 | 3794 | Dürrspitz | Wald | 2010 |  |
 | 3795 | Hinter Stig | Adliswil | 2010 |  |
 | 3796 | Ober Ror | Fischenthal | 2010 |  |
@@ -234,79 +236,102 @@ Anhang 1
 | 3802 | Moos | Waltalingen | 2010 |  |
 | 3803 | Letzibode | Bauma | 2010 |  |
 | 3804 | Leh | Freienstein-Teufen | 2010 |  |
-| 3805 | Oberholz | Dachsen | 2010 |  |
-| 3806 | Eich Köngistal | Zell | 2010 |  |
+| 3805 | Oberholz | Dachsen | 2010 | 2025 |
+| 3806 | Eich Köngistal | Zell | 2010 | 2025 |
 | 3808 | Rüteren | Weiach | 2010 | 2017 |
 | 3809 | Hinterfeld | Maschwanden | 2010 |  |
 | 3810 | Bachacker | Dinhard | 2010 |  |
+| 3811 | Metteli | Glattfelden | 2025 |  |
 | 3812 | Tössallmend | Pfungen | 2010 |  |
 | 3813 | Chöpfi | Winterthur | 2010 |  |
 | 3814 | Diebis | Stallikon | 2010 |  |
-| 3815 | Talgrueb | Freienstein-Teufen | 2010 |  |
-| 3817 | Stigenweid | Turbenthal | 2010 |  |
+| 3815 | Talgrueb | Freienstein-Teufen | 2010 | 2025 |
+| 3817 | Stigenweid | Turbenthal | 2010 | 2025 |
 | 3818 | Wigarten | Knonau | 2010 |  |
-| 3819 | Hegi | Turbenthal | 2010 |  |
+| 3819 | Hegi | Turbenthal | 2010 | 2025 |
 | 3821 | Ober Emmetschloo | Wetzikon | 2010 |  |
 | 3822 | Klarenwisen | Hochfelden | 2010 |  |
 | 3826 | Leutobel | Fischenthal | 2010 |  |
-| 3828 | Batzenegg | Bauma | 2010 |  |
-| 3830 | Rüti | Birmensdorf | 2010 |  |
+| 3828 | Batzenegg | Bauma | 2010 | 2025 |
+| 3830 | Rüti | Birmensdorf | 2010 | 2025 |
 | 3832 | Stutz | Elgg | 2010 |  |
 | 3834 | Zelg | Oberembrach | 2010 |  |
 | 3836 | Ebnet | Andelfingen | 2010 |  |
 | 3837 | Edlibuck | Oberembrach | 2010 |  |
-| 3838 | Chräenbüel | Elsau | 2010 |  |
-| 3839 | Burgweid | Zell | 2010 |  |
-| 3842 | Langgraben | Bülach | 2010 |  |
+| 3838 | Chräenbüel | Elsau | 2010 | 2025 |
+| 3839 | Burgweid | Zell | 2010 | 2025 |
+| 3842 | Langgraben | Bülach | 2010 | 2025 |
 | 3845 | Untergries | Flaach | 2010 |  |
-| 3848 | Bahndamm Chrützstrass | Glattfelden | 2010 |  |
+| 3848 | Bahndamm Chrützstrass | Glattfelden | 2010 | 2025 |
 | 3849 | Falletsche | Zürich | 2010 |  |
-| 3850 | Büel | Bauma | 2010 |  |
-| 3851 | Rotengübel | Fischenthal | 2010 |  |
+| 3850 | Büel | Bauma | 2010 | 2025 |
+| 3851 | Rotengübel | Fischenthal | 2010 | 2025 |
 | 3853 | Langweid | Adliswil | 2010 |  |
-| 3859 | Lätten | Bauma | 2010 |  |
-| 3860 | Dättnau | Winterthur | 2010 |  |
+| 3859 | Lätten | Bauma | 2010 | 2025 |
+| 3860 | Dättnau | Winterthur | 2010 | 2025 |
 | 3861 | Wydenchlösterli | Rüti | 2010 |  |
-| 3862 | Berghof | Pfungen | 2010 |  |
+| 3862 | Berghof | Pfungen | 2010 | 2025 |
 | 3863 | Tägerst | Stallikon | 2010 |  |
 | 3864 | Rotlauben | Freienstein-Teufen | 2010 |  |
-| 3867 | Lätten Felsenhof | Weiach | 2010 |  |
+| 3867 | Lätten Felsenhof | Weiach | 2010 | 2025 |
 | 3868 | Wolfen | Stallikon | 2010 |  |
 | 3869 | Fröschen | Volketswil | 2010 |  |
 | 3870 | Alt Landenberg | Bauma | 2010 |  |
-| 3871 | Hochwacht | Trüllikon | 2010 |  |
+| 3871 | Hochwacht | Trüllikon | 2010 | 2025 |
 | 3872 | Streuweid | Hirzel | 2010 |  |
 | 3874 | Alp | Oetwil an der Limmat | 2010 |  |
 | 3876 | Holberg | Kloten | 2010 |  |
 | 3877 | Rossweg | Adliswil | 2010 |  |
 | 3878 | Brueder | Bachenbülach | 2010 |  |
 | 3879 | Heiletsegg | Bauma | 2010 |  |
-| 3880 | Langfuri | Elsau | 2010 |  |
-| 3881 | Wissen | Zell | 2010 |  |
+| 3880 | Langfuri | Elsau | 2010 | 2025 |
+| 3881 | Wissen | Zell | 2010 | 2025 |
 | 3882 | Tüfmatt | Oberglatt | 2010 |  |
 | 3883 | Allmend | Zürich | 2010 |  |
 | 3885 | Uerchen | Fischenthal | 2010 |  |
 | 3886 | Vorrain | Meilen | 2010 |  |
 | 3887 | Hoh Wülflingen | Winterthur | 2010 |  |
-| 3888 | Gentner | Eglisau, Hüntwangen | 2010 |  |
+| 3888 | Gentner | Eglisau, Hüntwangen | 2010 | 2025 |
 | 3889 | Rötelibuck | Wasterkingen | 2010 |  |
 | 3890 | Schwendli | Glattfelden | 2010 |  |
-| 3894 | Buchenhof | Flaach | 2010 |  |
+| 3894 | Buchenhof | Flaach | 2010 | 2025 |
 | 3895 | Tal | Zürich | 2010 |  |
 | 3897 | Oberschwendli | Glattfelden | 2010 |  |
-| 3898 | Breiti | Wildberg | 2010 |  |
-| 3900 | Dübendorf | Wallisellen | 2010 |  |
-| 3922 | Eichhalden | Eglisau | 2010 |  |
-| 3934 | Linden | Hüntwangen | 2017 |  |
+| 3898 | Breiti | Wildberg | 2010 | 2025 |
+| 3900 | Dübendorf | Wallisellen | 2010 | 2025 |
+| 3922 | Eichhalden | Eglisau | 2010 | 2025 |
+| 3934 | Linden | Hüntwangen | 2017 | 2025 |
 | 3935 | Summerhalden | Flurlingen | 2017 |  |
 | 3936 | Ifang | Kloten | 2017 |  |
 | 3938 | Glatt | Glattfelden | 2017 |  |
 | 3939 | Underäntschberg | Kloten | 2017 |  |
+| 3947 | Au | Rheinau | 2025 |  |
+| 3948 | Breiti | Wildberg | 2025 |  |
+| 3949 | Brunau | Zürich | 2025 |  |
+| 3950 | Im Bruni | Pfungen | 2025 |  |
+| 3951 | Chellerhals | Bülach | 2025 |  |
+| 3952 | Chrader | Andelfingen | 2025 |  |
+| 3954 | Weier | Stallikon | 2025 |  |
+| 3955 | Gäuschen | Rheinau | 2025 |  |
+| 3956 | Goggelswald | Fischenthal | 2025 |  |
+| 3959 | Güetli | Birmensdorf | 2025 |  |
+| 3960 | Lindirain | Glattfelden | 2025 |  |
+| 3962 | Neuhus | Glattfelden | 2025 |  |
+| 3963 | Risigrund | Fischenthal | 2025 |  |
+| 3964 | Rüteren | Weiach | 2025 |  |
+| 3965 | Rüti | Bülach | 2025 |  |
+| 3967 | Huswis | Wildberg | 2025 |  |
+| 3968 | Schübel | Küsnacht | 2025 |  |
+| 3969 | Talau | Wila | 2025 |  |
+| 3970 | Untergries | Kleinandelfingen | 2025 |  |
+| 3971 | Werd | Hochfelden | 2025 |  |
+| 3972 | Zelgli | Glattfelden | 2025 |  |
 |  | Kanton Bern |  |  |  |
 | 5004 | Graggen-Rächtli | Ringgenberg | 2010 |  |
 | 5007 | Weidli | Ringgenberg | 2010 |  |
 | 5010 | Widi | Niederried bei Interlaken, Ringgenberg | 2010 | 2017 |
 | 5016 | Rüppi | Ringgenberg | 2010 | 2017 |
+| 5017 | Weid | Iseltwald | 2025 |  |
 | 5018 | Am Hubel | Niederried bei Interlaken | 2010 |  |
 | 5019 | Schreielberg | Ringgenberg | 2010 |  |
 | 5029 | Bärenloch | Ringgenberg | 2010 |  |
@@ -322,17 +347,17 @@ Anhang 1
 | 5065 | Gempelebärgli | Frutigen | 2010 | 2017 |
 | 5066 | Meise | Frutigen | 2010 |  |
 | 5068 | Halte | Frutigen | 2010 |  |
-| 5071 | Wildi | Frutigen | 2010 |  |
+| 5071 | Wildi | Frutigen | 2010 | 2025 |
 | 5073 | La Belle Etoile | Petit-Val | 2010 |  |
 | 5075 | Ryschere | Reichenbach im Kandertal | 2010 |  |
 | 5076 | Waachli | Oberwil im Simmental | 2010 | 2017 |
 | 5077 | Oberarni | Hasliberg | 2010 |  |
-| 5078 | Gummenalp | Hofstetten bei Brienz | 2010 |  |
+| 5078 | Gummenalp | Hofstetten bei Brienz | 2010 | 2025 |
 | 5079 | Brüch | Lauterbrunnen | 2010 |  |
 | 5080 | Thierachern-Allmid | Thierachern, Thun | 2010 |  |
 | 5081 | Chratzi | Reichenbach im Kandertal | 2010 |  |
 | 5082 | Reidige | Boltigen | 2010 |  |
-| 5083 | Underchlusi | Erlenbach im Simmental | 2010 | 2017 |
+| 5083 | Underchlusi | Erlenbach im Simmental | 2017 |  |
 | 5084 | Mittelweid | Därstetten | 2010 | 2017 |
 | 5085 | Albristhubel | St. Stephan | 2010 |  |
 | 5086 | Obersteinberg | Lauterbrunnen | 2010 | 2017 |
@@ -340,32 +365,34 @@ Anhang 1
 | 5088 | Bunderspitz | Adelboden | 2010 |  |
 | 5090 | Le Gibet | La Neuveville | 2010 |  |
 | 5091 | Mosbielen | Hasliberg | 2010 |  |
-| 5093 | Matte | Lauenen, Lenk | 2010 | 2017 |
+| 5093 | Matte | Lauenen, Lenk | 2017 |  |
 | 5094 | Reckholderli | Saanen | 2010 | 2017 |
-| 5095 | Färmelmeder | St. Stephan | 2010 |  |
+| 5095 | Färmelmeder | St. Stephan | 2010 | 2025 |
 | 5097 | Wilervorsess | Brienzwiler | 2010 | 2017 |
 | 5098 | Egritz | Grindelwald | 2010 |  |
 | 5099 | Laubwang | Hasliberg | 2010 |  |
-| 5100 | Ällmereweide | Erlenbach im Simmental | 2010 | 2017 |
-| 5101 | Schilt | Lütschental | 2010 | 2017 |
+| 5100 | Ällmereweide | Erlenbach im Simmental | 2017 |  |
+| 5101 | Schilt | Lütschental | 2017 |  |
 | 5102 | Hintere Walop | Boltigen | 2010 | 2017 |
 | 5103 | Zind | Reichenbach im Kandertal | 2010 |  |
 | 5104 | Underste Gurbs | Diemtigen | 2010 |  |
-| 5106 | Höhi Egg | Ringgenberg | 2010 | 2017 |
+| 5106 | Höhi Egg | Ringgenberg | 2017 |  |
 | 5107 | Aabeberg | Reichenbach im Kandertal | 2010 |  |
 | 5108 | Räbersegg | Erlenbach im Simmental | 2010 | 2017 |
 | 5109 | Galm | St. Stephan | 2010 |  |
 | 5111 | Pfaffebergmäder | Saanen | 2010 |  |
 | 5112 | Im Aabe | Reichenbach im Kandertal | 2010 | 2017 |
 | 5113 | Grümberg | Gsteig | 2010 |  |
-| 5114 | Meielsgrund | Saanen | 2010 | 2017 |
+| 5114 | Meielsgrund | Saanen | 2017 |  |
 | 5116 | Tschingel | Grindelwald, Lütschental | 2010 | 2017 |
 | 5117 | Chuelouenen | Därstetten | 2010 | 2017 |
 | 5118 | Pavillon | Biel/Bienne | 2010 |  |
 | 5120 | Tschäggere | Reichenbach im Kandertal | 2010 |  |
 | 5124 | Fangweid | Boltigen | 2010 |  |
 | 5125 | Riggis | Frutigen | 2010 |  |
+| 5126 | Rinderbiel | Brienz | 2025 |  |
 | 5127 | Weng | Innertkirchen | 2010 |  |
+| 5128 | Fallbachhubel | Stocken-Höfen | 2025 |  |
 | 5129 | Linterbärgli | Frutigen | 2010 |  |
 | 5130 | Blankenburg | Zweisimmen | 2010 |  |
 | 5131 | Geeristei | Därstetten, Erlenbach im Simmental | 2010 | 2017 |
@@ -376,7 +403,7 @@ Anhang 1
 | 5138 | Halte | St. Stephan | 2010 | 2017 |
 | 5139 | Bort | Grindelwald | 2010 |  |
 | 5140 | Arisberg | Reichenbach im Kandertal | 2010 |  |
-| 5143 | Tüüchtelwengli | Sigriswil | 2010 |  |
+| 5143 | Tüüchtelwengli | Sigriswil | 2010 | 2025 |
 | 5145 | In de Brüche | Lenk | 2010 |  |
 | 5147 | Allmi | Reichenbach im Kandertal | 2010 |  |
 | 5148 | Leitereweideni | Oberwil im Simmental | 2010 |  |
@@ -385,7 +412,7 @@ Anhang 1
 | 5158 | Gugger | Reichenbach im Kandertal | 2010 |  |
 | 5159 | Gläckmeder | St. Stephan | 2010 |  |
 | 5163 | Wenden | Innertkirchen | 2010 |  |
-| 5164 | Muri | St. Stephan | 2010 |  |
+| 5164 | Muri | St. Stephan | 2010 | 2025 |
 | 5167 | Nüjeberg | Boltigen | 2010 |  |
 | 5168 | Unders Gälmi | Reichenbach im Kandertal | 2010 |  |
 | 5170 | Obri Ammerta | Lauterbrunnen | 2010 |  |
@@ -394,10 +421,10 @@ Anhang 1
 | 5175 | Wolfsgruebeweid | Oberwil im Simmental | 2010 |  |
 | 5176 | Sengg | Lütschental | 2010 |  |
 | 5177 | Houete | Oberwil im Simmental | 2010 |  |
-| 5179 | Tannersgrabe | Reichenbach im Kandertal | 2010 |  |
+| 5179 | Tannersgrabe | Reichenbach im Kandertal | 2010 | 2025 |
 | 5182 | Wanne | Kandergrund | 2010 |  |
 | 5183 | Bielenweid | Innertkirchen | 2010 |  |
-| 5186 | Albristmeder | St. Stephan | 2010 |  |
+| 5186 | Albristmeder | St. Stephan | 2010 | 2025 |
 | 5190 | Otteremeder | Adelboden, Frutigen | 2010 | 2017 |
 | 5194 | Schauenegg | Zweisimmen | 2010 | 2017 |
 | 5195 | Chöldrist | Lenk | 2010 |  |
@@ -407,8 +434,10 @@ Anhang 1
 | 5210 | Teller | Erlenbach im Simmental | 2010 |  |
 | 5214 | Scharte | Gsteigwiler | 2010 |  |
 | 5215 | Stafel | Iseltwald | 2010 | 2017 |
+| 5216 | Färrichstetten | Innertkirchen | 2025 |  |
 | 5217 | Gütsch | Sigriswil | 2010 |  |
 | 5219 | Chäleweid | Zweisimmen | 2017 |  |
+| 5221 | Chalchofe | Aeschi bei Spiez | 2025 |  |
 | 5224 | Albristmeder | St. Stephan | 2010 |  |
 | 5225 | Sali | Oberwil im Simmental | 2010 |  |
 | 5226 | Chanderbrüggallmi | Frutigen | 2010 |  |
@@ -419,11 +448,13 @@ Anhang 1
 | 5238 | Linterbärgli | Frutigen | 2010 |  |
 | 5242 | Buechistock | Boltigen | 2010 | 2017 |
 | 5243 | Schwanderbärgli | Schwanden bei Brienz | 2010 |  |
-| 5247 | Schwendi | Wilderswil | 2010 |  |
+| 5247 | Schwendi | Wilderswil | 2010 | 2025 |
 | 5248 | Senggi | Kandergrund | 2010 |  |
 | 5249 | Farniweid | Oberwil im Simmental | 2010 | 2017 |
 | 5251 | Steinacher | Därstetten | 2010 |  |
+| 5256 | Sagiweidli | Diemtigen | 2025 |  |
 | 5258 | Im Stutz | Erlenbach im Simmental | 2010 |  |
+| 5261 | Schlattegg | Schwanden bei Brienz | 2025 |  |
 | 5262 | Rosenegg | Erlenbach im Simmental | 2010 |  |
 | 5265 | Undri Hagweid | Iseltwald | 2010 |  |
 | 5267 | Sytiweidleni | Wilderswil | 2010 |  |
@@ -467,7 +498,7 @@ Anhang 1
 | 5364 | Obermad | Brienz | 2010 |  |
 | 5367 | Chalberstall | Krattigen | 2010 |  |
 | 5369 | Rond Bois | Ligerz | 2010 |  |
-| 5370 | Staldi | Innertkirchen | 2010 |  |
+| 5370 | Staldi | Innertkirchen | 2010 | 2025 |
 | 5371 | Obwang | Brienz | 2010 |  |
 | 5381 | Holestei | Twann-Tüscherz | 2010 |  |
 | 5384 | Gwiggi | Hasliberg | 2010 |  |
@@ -476,6 +507,7 @@ Anhang 1
 | 5402 | Weidboden | Grindelwald | 2010 |  |
 | 5406 | Schwanderbärgli | Schwanden bei Brienz | 2010 |  |
 | 5407 | Wiler | Sigriswil | 2010 |  |
+| 5415 | Kritz | Hofstetten bei Brienz | 2025 |  |
 | 5417 | Bärenegg | Sigriswil | 2010 | 2017 |
 | 5420 | Ruine Festi | Oberwil im Simmental | 2010 |  |
 | 5424 | Chasseral | Nods, Villeret | 2010 |  |
@@ -488,7 +520,7 @@ Anhang 1
 | 5435 | Le Piémont | Courtelary | 2010 |  |
 | 5436 | Lengachere | Reichenbach im Kandertal | 2010 | 2017 |
 | 5437 | Pâturage des Esserts | Sauge | 2010 |  |
-| 5438 | Pâturage aux Vaches | Péry-La Heutte | 2010 | 2017 |
+| 5438 | Pâturage aux Vaches | Péry-La Heutte | 2017 |  |
 | 5439 | Le Brahon | Sonceboz-Sombeval | 2010 |  |
 | 5440 | La Citerne | Nods | 2010 |  |
 | 5442 | Grencheberg | Guggisberg | 2010 |  |
@@ -525,7 +557,7 @@ Anhang 1
 | 5504 | Geissbach | Eggiwil | 2010 |  |
 | 5505 | Winteregg | Kandersteg | 2010 |  |
 | 5510 | Le Grimm | Tavannes | 2010 |  |
-| 5511 | Brenggenmeder | Lenk | 2010 |  |
+| 5511 | Brenggenmeder | Lenk | 2010 | 2025 |
 | 5513 | Louweid | Reichenbach im Kandertal | 2010 |  |
 | 5516 | Schöneberg | Schelten | 2010 |  |
 | 5522 | Imihubel | Niedermuhlern | 2010 |  |
@@ -544,13 +576,14 @@ Anhang 1
 | 5560 | Laupenau | Laupen | 2010 |  |
 | 5562 | Gampelen | Gampelen | 2010 |  |
 | 5563 | Pâturage de Sagne | Sauge | 2010 |  |
-| 5567 | Gümmenenau | Ferenbalm, Laupen | 2010 |  |
-| 5571 | Bir länge Stude | Müntschemier | 2010 |  |
+| 5567 | Gümmenenau | Ferenbalm, Laupen | 2010 | 2025 |
+| 5570 | Schmalzgruben | Kirchdorf | 2025 |  |
+| 5571 | Bir länge Stude | Ins, Müntschemier | 2010 | 2025 |
 | 5572 | Golsenrainacher | Bargen | 2010 |  |
-| 5574 | Blatteree | Müntschemier | 2010 |  |
-| 5576 | Laupenau | Laupen | 2010 |  |
+| 5574 | Blatteree | Müntschemier | 2010 | 2025 |
+| 5576 | Laupenau | Laupen | 2010 | 2025 |
 | 5577 | Müligrien | Lyss | 2010 |  |
-| 5579 | Blatteree | Müntschemier | 2010 |  |
+| 5579 | Blatteree | Müntschemier | 2010 | 2025 |
 | 5582 | Schafberg | Lenk | 2010 |  |
 | 5583 | Im Wengen | Innertkirchen | 2010 |  |
 | 5584 | Alpligen | Innertkirchen | 2010 |  |
@@ -559,7 +592,7 @@ Anhang 1
 | 5591 | Schopf | Erlenbach im Simmental | 2010 | 2017 |
 | 5592 | Biglera | Reichenbach im Kandertal | 2010 |  |
 | 5593 | Lusbüel | Reichenbach im Kandertal | 2010 |  |
-| 5596 | Oberberg | Lauterbrunnen | 2010 |  |
+| 5596 | Oberberg | Lauterbrunnen | 2010 | 2025 |
 | 5597 | Unterniesen | Reichenbach im Kandertal | 2010 |  |
 | 5598 | Undrem Tritt | Innertkirchen | 2010 |  |
 | 5602 | Chlus | Boltigen | 2010 |  |
@@ -567,7 +600,7 @@ Anhang 1
 | 5605 | Louweli | Kandergrund | 2010 | 2017 |
 | 5606 | Sandey | Innertkirchen | 2010 |  |
 | 5607 | Ladholzgrabe | Frutigen | 2010 |  |
-| 5608 | Gümmenenau | Ferenbalm | 2010 |  |
+| 5608 | Gümmenenau | Ferenbalm | 2010 | 2025 |
 | 5612 | Müllersbode | Erlenbach im Simmental | 2010 |  |
 | 5615 | Tussweid | Frutigen | 2010 |  |
 | 5616 | Husallmi | Erlenbach im Simmental | 2010 |  |
@@ -633,7 +666,7 @@ Anhang 1
 | 5710 | Wyssebachgrabe | Oberwil im Simmental | 2017 |  |
 | 5711 | Unders Chirgeli | Diemtigen | 2017 |  |
 | 5713 | Bärgli | Boltigen | 2017 |  |
-| 5714 | Houete | Diemtigen | 2017 |  |
+| 5714 | Houete | Diemtigen | 2017 | 2025 |
 | 5716 | Oberried | Boltigen | 2017 |  |
 | 5718 | Flüeschwand | Diemtigen | 2017 |  |
 | 5719 | Schlatti | Diemtigen | 2017 |  |
@@ -664,7 +697,7 @@ Anhang 1
 | 5758 | Hürliwald | Därstetten | 2017 |  |
 | 5762 | Dähli | Diemtigen | 2017 |  |
 | 5763 | Aspi | Därstetten | 2017 |  |
-| 5764 | Schönbüel | Diemtigen | 2017 |  |
+| 5764 | Schönbüel | Diemtigen | 2017 | 2025 |
 | 5767 | Im Bode | Sigriswil | 2017 |  |
 | 5768 | Blasi | Gündlischwand | 2017 |  |
 | 5769 | Grossdorf | Erlenbach im Simmental | 2017 |  |
@@ -703,7 +736,7 @@ Anhang 1
 | 5810 | Hasli | Saanen | 2017 |  |
 | 5811 | Underenegg | Boltigen | 2017 |  |
 | 5812 | Riedbode | Zweisimmen | 2017 |  |
-| 5813 | Undere Giesene | Kandergrund | 2017 |  |
+| 5813 | Undere Giesene | Kandergrund | 2017 | 2025 |
 | 5814 | Seiberg | Saanen | 2017 |  |
 | 5815 | Erle | St. Stephan | 2017 |  |
 | 5817 | Nüschlete | Boltigen | 2017 |  |
@@ -722,7 +755,7 @@ Anhang 1
 | 5833 | Schrind | Grindelwald | 2017 |  |
 | 5834 | Wilde Bode | Saanen | 2017 |  |
 | 5835 | Rittmal | Saanen | 2017 |  |
-| 5836 | Port | Boltigen | 2017 |  |
+| 5836 | Port | Boltigen | 2017 | 2025 |
 | 5837 | Tschärzis | Gsteig | 2017 |  |
 | 5840 | Ischboden | Grindelwald | 2017 |  |
 | 5841 | Spycheren | Oberried am Brienzersee | 2017 |  |
@@ -733,7 +766,7 @@ Anhang 1
 | 5847 | Rote Wang | Innertkirchen | 2017 |  |
 | 5850 | Rotschalp | Brienz | 2017 |  |
 | 5852 | Eggeschwand | Kandersteg | 2017 |  |
-| 5853 | Horlaui | Innertkirchen | 2017 |  |
+| 5853 | Horlaui | Innertkirchen | 2017 | 2025 |
 | 5856 | Loos | Boltigen | 2017 |  |
 | 5857 | Tristli | Kandergrund | 2017 |  |
 | 5858 | Stotzweid | Grindelwald | 2017 |  |
@@ -753,7 +786,7 @@ Anhang 1
 | 5877 | Saass | Hasliberg | 2017 |  |
 | 5878 | Schafweidli | Lenk | 2017 |  |
 | 5879 | Fürholz | Saanen | 2017 |  |
-| 5881 | Obers Holaas | Zweisimmen | 2017 |  |
+| 5881 | Obers Holaas | Zweisimmen | 2017 | 2025 |
 | 5883 | Gibel | Saanen | 2017 |  |
 | 5884 | Moosläger | Boltigen | 2017 |  |
 | 5885 | Rotschalp | Brienz | 2017 |  |
@@ -769,7 +802,7 @@ Anhang 1
 | 5900 | Reeji | Gsteig | 2017 |  |
 | 5902 | Undere Stutz | Saanen | 2017 |  |
 | 5903 | Unders Dürri | Saanen | 2017 |  |
-| 5904 | Louene | Aeschi bei Spiez | 2017 |  |
+| 5904 | Louene | Aeschi bei Spiez | 2017 | 2025 |
 | 5907 | Ufem Port | Lenk | 2017 |  |
 | 5908 | Loch | Lauenen | 2017 |  |
 | 5909 | Roti Vorschess | Saanen | 2017 |  |
@@ -867,14 +900,14 @@ Anhang 1
 | 12150 | Bützi | Lauenen | 2017 |  |
 | 12153 | Acherli | Oberried am Brienzersee | 2017 |  |
 | 12158 | Fangmatte | Lauenen | 2017 |  |
-| 12161 | Egg | Gsteig | 2017 |  |
+| 12161 | Egg | Gsteig | 2017 | 2025 |
 | 12163 | Leiteri | Boltigen | 2017 |  |
 | 12164 | Under der Flüö | Grindelwald | 2017 |  |
 | 12165 | Port | Lenk | 2017 |  |
 | 12171 | Usserfeld | Saxeten | 2017 |  |
 | 12176 | Husmatta | Oberried am Brienzersee | 2017 |  |
-| 12177 | Richige Weid | Frutigen | 2017 |  |
-| 12180 | Dörfli | Reichenbach im Kandertal | 2017 |  |
+| 12177 | Richige Weid | Frutigen | 2017 | 2025 |
+| 12180 | Dörfli | Reichenbach im Kandertal | 2017 | 2025 |
 | 12183 | Zälg | Frutigen | 2017 |  |
 | 12184 | Glawematte | Gsteig | 2017 |  |
 | 12185 | Zwüschebäch | Frutigen | 2017 |  |
@@ -898,7 +931,7 @@ Anhang 1
 | 12238 | Chäle | Saanen | 2017 |  |
 | 12241 | Schadauli | Lenk | 2017 |  |
 | 12249 | Raufmatte | Adelboden | 2017 |  |
-| 12250 | Oppersgaden | Hasliberg | 2017 |  |
+| 12250 | Oppersgaden | Hasliberg | 2017 | 2025 |
 | 12253 | Landgrichtsweid | Adelboden | 2017 |  |
 | 12255 | Schore | Beatenberg | 2017 |  |
 | 12259 | Erle | Gsteig | 2017 |  |
@@ -929,11 +962,12 @@ Anhang 1
 | 12404 | Graben | Riggisberg | 2017 |  |
 | 12406 | Ebligen | Oberried am Brienzersee | 2017 |  |
 | 12438 | Bergacher | Freimettigen | 2017 |  |
+| 12439 | Ägertli | Ringgenberg | 2025 |  |
 | 12889 | Brääch | Brienzwiler, Meiringen | 2017 |  |
 | 12962 | Gürmschi | Reichenbach im Kandertal | 2017 |  |
-| 12964 | Hohwang | Kandersteg | 2017 |  |
+| 12964 | Hohwang | Kandersteg | 2017 | 2025 |
 | 12965 | Pâturage du Raimeux | Crémines | 2017 |  |
-| 12966 | Les Coperies | Orvin | 2017 |  |
+| 12966 | Les Coperies | Orvin | 2017 | 2025 |
 | 12967 | Les Ordons | Court | 2017 |  |
 | 12968 | Malvaux | Tavannes | 2017 |  |
 | 12969 | Rosslaueni | Kandergrund | 2017 |  |
@@ -952,7 +986,7 @@ Anhang 1
 | 12988 | Le Pendant | Sonceboz-Sombeval | 2017 |  |
 | 12989 | Flüeberg | Därstetten | 2017 |  |
 | 12990 | Fromberg | Reichenbach im Kandertal | 2017 |  |
-| 12991 | Tschingel | Reichenbach im Kandertal | 2017 |  |
+| 12991 | Tschingel | Reichenbach im Kandertal | 2017 | 2025 |
 | 12993 | Hengst | Rüschegg | 2017 |  |
 | 12994 | Bündiegg | Reichenbach im Kandertal | 2017 |  |
 | 12995 | Chamalle | Péry-La Heutte | 2017 |  |
@@ -993,7 +1027,8 @@ Anhang 1
 | 13041 | Eggmatti | Reichenbach im Kandertal | 2017 |  |
 | 13042 | Crêt sor Neuchâtel | Orvin | 2017 |  |
 | 13043 | Wandgrabe | Seehof | 2017 |  |
-| 13045 | Montoz | Péry-La Heutte | 2017 |  |
+| 13044 | Höchst | Adelboden | 2025 |  |
+| 13045 | Montoz | Péry-La Heutte, Tavannes | 2017 | 2025 |
 | 13046 | Dos les Creux | Reconvilier | 2017 |  |
 | 13047 | Pâturage aux Bœufs | Saicourt | 2017 |  |
 | 13048 | Jäggeli | Guggisberg | 2017 |  |
@@ -1040,16 +1075,89 @@ Anhang 1
 | 13201 | Mont Bijou | Twann-Tüscherz | 2017 |  |
 | 13202 | Gumme | Rumisberg | 2017 |  |
 | 13208 | Mittleri Hell | Seehof | 2017 |  |
-| 13220 | Lochacher | Moosseedorf, Münchenbuchsee | 2017 |  |
 | 13224 | Chatzehubel | Adelboden | 2017 |  |
+| 13233 | Schindel-Ise | Kandergrund | 2025 |  |
 | 13266 | Hoschbach | Walkringen | 2017 |  |
 | 13270 | Ober Langenegg | Langnau im Emmental | 2017 |  |
 | 13275 | Äntscherz | Tschugg | 2017 |  |
 | 13277 | Burghubel | Walperswil | 2017 |  |
 | 13283 | Mittlere Breitebode | Trub | 2017 |  |
 | 13284 | Chräbsloch | Krauchthal | 2017 |  |
-| 13285 | Hoschbach | Walkringen | 2017 |  |
+| 13285 | Hoschbach | Walkringen | 2017 | 2025 |
 | 13286 | Blaseflue | Signau | 2017 |  |
+| 13415 | Eggschwand | Reichenbach im Kandertal | 2025 |  |
+| 13416 | Doregg | Brienz | 2025 |  |
+| 13419 | Birchirain | Bremgarten bei Bern | 2025 |  |
+| 13420 | Trogweidli-Chäle | Frutigen | 2025 |  |
+| 13421 | Le Clos | Moutier | 2025 |  |
+| 13422 | Wegscheidi | Kandersteg | 2025 |  |
+| 13423 | Chratzwald | Innertkirchen | 2025 |  |
+| 13424 | Dälihubel | Gampelen | 2025 |  |
+| 13426 | Loosplatte | Reichenbach im Kandertal | 2025 |  |
+| 13431 | Uf de Hofstette | Boltigen | 2025 |  |
+| 13433 | Haberen | Innertkirchen | 2025 |  |
+| 13435 | Rumpfweidli | Beatenberg | 2025 |  |
+| 13436 | Under Chaltebrunne | Boltigen | 2025 |  |
+| 13437 | Gritteli | Gsteig | 2025 |  |
+| 13438 | Site | Zweisimmen | 2025 |  |
+| 13439 | I Wengen | Brienz | 2025 |  |
+| 13440 | Eggezun | Lenk | 2025 |  |
+| 13441 | Underi Niderwürfi | Zweisimmen | 2025 |  |
+| 13446 | Droit des Convers | Renan | 2025 |  |
+| 13447 | Jolimont | Renan | 2025 |  |
+| 13449 | Hächlere | Kandergrund | 2025 |  |
+| 13451 | Hubelweidli | Reichenbach im Kandertal | 2025 |  |
+| 13452 | Bodehus | Kandergrund | 2025 |  |
+| 13453 | Filzenäbi | Reichenbach im Kandertal | 2025 |  |
+| 13454 | Bachbergheuwberg | Saanen | 2025 |  |
+| 13457 | Stäfelti | Innertkirchen | 2025 |  |
+| 13458 | Domeren | Oberwil im Simmental | 2025 |  |
+| 13459 | Métairie de Bois Raiguel | Cortébert | 2025 |  |
+| 13461 | Ällebärgli | Saanen | 2025 |  |
+| 13462 | Les Rocs | Orvin | 2025 |  |
+| 13465 | Untere Muolte | Schelten | 2025 |  |
+| 13466 | Nesselboden | Hasliberg | 2025 |  |
+| 13467 | Haberen | Innertkirchen | 2025 |  |
+| 13469 | Stotzige Stutz | Zweisimmen | 2025 |  |
+| 13473 | Wandeli | Innertkirchen | 2025 |  |
+| 13476 | Riten | Oberwil im Simmental | 2025 |  |
+| 13477 | Eggboden | Grindelwald | 2025 |  |
+| 13479 | Zismas | Frutigen | 2025 |  |
+| 13481 | Spissli | Frutigen | 2025 |  |
+| 13483 | Uf de Pfaffe | Lenk | 2025 |  |
+| 13484 | Tschingel | Reichenbach im Kandertal | 2025 |  |
+| 13485 | Hindermenige | Diemtigen | 2025 |  |
+| 13486 | Ritz | Lenk | 2025 |  |
+| 13488 | Ritzlimad | Lenk | 2025 |  |
+| 13489 | La Combe Chopin | Roches | 2025 |  |
+| 13490 | Lädiwald | Gsteig | 2025 |  |
+| 13493 | Hagenacker | Erlenbach im Simmental | 2025 |  |
+| 13494 | Chiematten | Lütschental | 2025 |  |
+| 13495 | Honegg | Zweisimmen | 2025 |  |
+| 13496 | Pierrefeu | Cortébert | 2025 |  |
+| 13497 | Chäälerböde | Oberwil im Simmental | 2025 |  |
+| 13498 | Gumm | Hasliberg | 2025 |  |
+| 13499 | Wartacher | Oberbalm | 2025 |  |
+| 13501 | Pâturage du Droit | Moutier | 2025 |  |
+| 13503 | Möösli | Biel/Bienne | 2025 |  |
+| 13505 | Bigelti | Gsteigwiler | 2025 |  |
+| 13506 | Im Kürz | Frutigen | 2025 |  |
+| 13507 | Aabeweid | Brienz | 2025 |  |
+| 13508 | Alleschwendi | Innertkirchen | 2025 |  |
+| 13509 | Roggera | Wilderswil | 2025 |  |
+| 13512 | Stääfelti | Schattenhalb | 2025 |  |
+| 13513 | Lengg | Gsteigwiler | 2025 |  |
+| 13514 | Tschingel | Reichenbach im Kandertal | 2025 |  |
+| 13515 | Plan du Droit | Tramelan | 2025 |  |
+| 13517 | Mad | Schattenhalb | 2025 |  |
+| 13520 | Baumgarten | Schangnau | 2025 |  |
+| 13521 | Pâturage de la Joux devant | Romont | 2025 |  |
+| 13522 | Les Ordons | Court | 2025 |  |
+| 13523 | Les Ordons | Court | 2025 |  |
+| 13527 | Äglisbol | Rumisberg | 2025 |  |
+| 13529 | Hägemäder | Gsteig | 2025 |  |
+| 13530 | Davidsvorschess | Gsteig | 2025 |  |
+| 13538 | Belpmoos | Belp | 2025 |  |
 |  | Kanton Luzern |  |  |  |
 | 4800 | Bachtalen | Schongau | 2010 |  |
 | 4801 | Bonsbrig | Dagmersellen | 2010 |  |
@@ -1084,7 +1192,7 @@ Anhang 1
 | 4870 | Napf | Luthern | 2010 |  |
 | 4871 | Napf | Hergiswil bei Willisau, Luthern, Romoos | 2010 |  |
 |  | Kanton Uri |  |  |  |
-| 10012 | Weid | Seelisberg | 2010 |  |
+| 10012 | Weid | Seelisberg | 2010 | 2025 |
 | 10025 | Hell | Sisikon | 2010 |  |
 | 10028 | Ober Axen | Flüelen | 2010 |  |
 | 10033 | Ober Bärchi | Isenthal | 2010 |  |
@@ -1100,25 +1208,25 @@ Anhang 1
 | 10056 | Hüenderegg | Bürglen | 2010 | 2017 |
 | 10059 | Chäserberg | Altdorf | 2010 |  |
 | 10060 | Fruttwald | Bürglen | 2010 |  |
-| 10061 | Schartihöreli | Isenthal | 2010 |  |
-| 10068 | Gietisflue | Isenthal | 2010 | 2017 |
+| 10061 | Schartihöreli | Isenthal | 2010 | 2025 |
+| 10068 | Gietisflue | Isenthal | 2017 |  |
 | 10072 | Läcki | Spiringen | 2017 |  |
-| 10074 | Obflüeweid | Spiringen | 2010 |  |
+| 10074 | Obflüeweid | Spiringen | 2010 | 2025 |
 | 10082 | Sidenplangg | Spiringen | 2010 |  |
-| 10086 | Rosegg | Isenthal | 2010 | 2017 |
+| 10086 | Rosegg | Isenthal | 2017 |  |
 | 10105 | Gorplanggen | Spiringen | 2010 |  |
 | 10107 | Sassigrat | Isenthal | 2010 | 2017 |
 | 10117 | Butzlichöpf | Unterschächen | 2010 | 2017 |
 | 10118 | Trudelingen | Bürglen | 2010 |  |
-| 10124 | Wilischwand | Spiringen | 2010 |  |
+| 10124 | Wilischwand | Spiringen | 2010 | 2025 |
 | 10127 | Schiffnossen | Unterschächen | 2017 |  |
-| 10134 | Platti | Bürglen | 2010 |  |
+| 10134 | Platti | Bürglen | 2010 | 2025 |
 | 10138 | Biwaldalp | Isenthal | 2010 | 2017 |
 | 10141 | In den Arven | Unterschächen | 2010 | 2017 |
 | 10150 | Hangbaum | Isenthal | 2017 |  |
-| 10151 | Spälten | Attinghausen | 2010 |  |
-| 10155 | Wettmatt | Attinghausen | 2010 |  |
-| 10156 | Ribi | Attinghausen | 2010 |  |
+| 10151 | Spälten | Attinghausen | 2010 | 2025 |
+| 10155 | Wettmatt | Attinghausen | 2010 | 2025 |
+| 10156 | Ribi | Attinghausen | 2010 | 2025 |
 | 10157 | Gross Pfaffen | Seedorf | 2010 |  |
 | 10167 | Rossboden | Attinghausen | 2010 |  |
 | 10168 | Gampelen | Unterschächen | 2010 |  |
@@ -1136,10 +1244,10 @@ Anhang 1
 | 10202 | Gross Planggen | Attinghausen | 2010 |  |
 | 10211 | Seechälen | Silenen | 2010 |  |
 | 10212 | Fryetal | Silenen | 2010 |  |
-| 10232 | Chüenossen | Wassen | 2010 |  |
+| 10232 | Chüenossen | Wassen | 2010 | 2025 |
 | 10233 | Rieter | Wassen | 2010 |  |
-| 10234 | Langsimatten | Wassen | 2010 |  |
-| 10237 | Planggen | Wassen | 2010 |  |
+| 10234 | Langsimatten | Wassen | 2010 | 2025 |
+| 10237 | Planggen | Wassen | 2010 | 2025 |
 | 10240 | Geren | Wassen | 2010 |  |
 | 10253 | Börtli | Göschenen | 2010 |  |
 | 10254 | Oberer Nätschen | Andermatt | 2010 |  |
@@ -1152,10 +1260,10 @@ Anhang 1
 | 10267 | Haltenen | Seelisberg | 2010 |  |
 | 10268 | Bol | Seelisberg | 2010 |  |
 | 10272 | Hinter Bergli | Seelisberg | 2010 |  |
-| 10275 | Gartli | Bauen | 2010 |  |
+| 10275 | Gartli | Seedorf | 2010 | 2025 |
 | 10279 | Baberg | Isenthal | 2010 |  |
 | 10283 | Bärchi | Isenthal | 2010 |  |
-| 10286 | Gandi | Isenthal | 2010 | 2017 |
+| 10286 | Gandi | Isenthal | 2017 |  |
 | 10288 | Zur Gand | Bürglen | 2010 |  |
 | 10289 | Gletti | Spiringen | 2010 |  |
 | 10290 | Oberen Hütten | Spiringen | 2010 | 2017 |
@@ -1166,22 +1274,22 @@ Anhang 1
 | 10308 | Hinteren Hütten | Spiringen | 2010 | 2017 |
 | 10315 | Ligmanig | Bürglen | 2010 |  |
 | 10327 | Horlachen | Isenthal | 2010 |  |
-| 10338 | Stein | Bürglen | 2010 | 2017 |
+| 10338 | Stein | Bürglen | 2017 |  |
 | 10339 | Chessel | Bürglen | 2010 |  |
 | 10341 | Uf den Oberschwänden | Bürglen | 2010 |  |
 | 10342 | Äbnet | Bürglen | 2010 |  |
 | 10345 | Äbnet | Spiringen | 2010 |  |
-| 10351 | Schmidigberg | Spiringen | 2010 |  |
-| 10353 | Razismatt | Spiringen | 2010 |  |
-| 10356 | Graggi | Bürglen | 2010 |  |
-| 10362 | Eierschwand | Bürglen | 2010 |  |
+| 10351 | Schmidigberg | Spiringen | 2010 | 2025 |
+| 10353 | Razismatt | Spiringen | 2010 | 2025 |
+| 10356 | Graggi | Bürglen | 2010 | 2025 |
+| 10362 | Eierschwand | Bürglen | 2010 | 2025 |
 | 10366 | Gorplanggen | Spiringen | 2010 |  |
-| 10370 | Rüteli | Bürglen | 2010 |  |
+| 10370 | Rüteli | Bürglen | 2010 | 2025 |
 | 10372 | Ob den Hegen | Unterschächen | 2010 |  |
 | 10374 | Platten | Isenthal | 2010 | 2017 |
 | 10376 | Friteren | Unterschächen | 2010 |  |
 | 10377 | Windeggen | Unterschächen | 2010 |  |
-| 10378 | Gitschenberg | Seedorf | 2010 |  |
+| 10378 | Gitschenberg | Seedorf | 2010 | 2025 |
 | 10381 | Ahöri | Unterschächen | 2010 | 2017 |
 | 10389 | Honegg | Seedorf | 2010 |  |
 | 10397 | Vorderen Bänder | Erstfeld | 2010 |  |
@@ -1190,14 +1298,14 @@ Anhang 1
 | 10401 | Uf der Lauwi | Attinghausen | 2010 | 2017 |
 | 10402 | Oberberg | Erstfeld | 2010 |  |
 | 10403 | Wischflüe | Erstfeld | 2010 |  |
-| 10404 | Schützen | Silenen | 2010 |  |
+| 10404 | Schützen | Silenen | 2010 | 2025 |
 | 10406 | Buechholz | Silenen | 2010 |  |
 | 10407 | Oberchäseren | Silenen | 2010 | 2017 |
 | 10409 | Hanenspil | Silenen | 2010 |  |
 | 10417 | Trätter | Silenen | 2010 |  |
 | 10427 | Halten | Silenen | 2010 |  |
-| 10428 | Städeli | Wassen | 2010 |  |
-| 10433 | Balmen | Wassen | 2010 |  |
+| 10428 | Städeli | Wassen | 2010 | 2025 |
+| 10433 | Balmen | Wassen | 2010 | 2025 |
 | 10436 | Holderen | Wassen | 2010 |  |
 | 10439 | Altchilch | Andermatt | 2010 | 2017 |
 | 10441 | Rotboden | Hospental | 2010 |  |
@@ -1208,7 +1316,7 @@ Anhang 1
 | 10467 | Bodmi | Flüelen | 2010 |  |
 | 10471 | Chilcherbergen | Silenen | 2010 |  |
 | 10478 | Saum | Isenthal | 2017 |  |
-| 10479 | Chlus | Spiringen | 2017 |  |
+| 10479 | Chlus | Spiringen | 2017 | 2025 |
 | 10480 | Usser Baberg | Isenthal | 2017 |  |
 | 10485 | Honegg | Schattdorf | 2017 |  |
 | 10487 | Alt Stafel | Isenthal | 2017 |  |
@@ -1221,6 +1329,7 @@ Anhang 1
 | 10496 | Scharberg | Attinghausen | 2017 |  |
 | 10497 | Hoftersmatt | Isenthal | 2017 |  |
 | 10498 | Rotenbalm | Sisikon | 2017 |  |
+| 11822 | Furkablick | Realp | 2025 |  |
 | 11833 | Chälen | Bürglen, Unterschächen | 2017 |  |
 |  | Kanton Schwyz |  |  |  |
 | 11500 | Goldauer Bergsturz | Arth | 2010 | 2017 |
@@ -1256,7 +1365,7 @@ Anhang 1
 | 11558 | Gängigerhof | Arth | 2017 |  |
 |  | Kanton Obwalden |  |  |  |
 | 4002 | Ämsigenplanggen | Alpnach | 2010 |  |
-| 4003 | Obere Ruessi | Alpnach | 2010 | 2017 |
+| 4003 | Obere Ruessi | Alpnach | 2017 |  |
 | 4005 | Rieden | Alpnach | 2010 |  |
 | 4006 | Laui | Alpnach | 2010 |  |
 | 4007 | Choleren | Kerns | 2010 |  |
@@ -1299,7 +1408,7 @@ Anhang 1
 | 4057 | Chruteren | Sachseln | 2010 |  |
 | 4058 | Schwibbalm | Sachseln | 2010 |  |
 | 4063 | Turnacher | Lungern | 2010 |  |
-| 4064 | Obstollen | Lungern | 2010 | 2017 |
+| 4064 | Obstollen | Lungern | 2017 |  |
 | 4066 | Breitmatt | Lungern | 2010 |  |
 | 4067 | Tristelderen | Lungern | 2010 |  |
 | 4069 | Turren | Lungern | 2010 |  |
@@ -1314,7 +1423,7 @@ Anhang 1
 | 4090 | Huggeten | Sachseln | 2010 |  |
 | 4091 | Hüttmatt | Sachseln | 2010 |  |
 | 4092 | Walsli | Sachseln | 2010 |  |
-| 4097 | Rütinen | Giswil, Lungern | 2010 | 2017 |
+| 4097 | Rütinen | Giswil, Lungern | 2017 |  |
 | 4103 | Stäbnet | Lungern | 2010 |  |
 | 4105 | Lippeten | Sachseln | 2010 |  |
 |  | Kanton Nidwalden |  |  |  |
@@ -1324,7 +1433,7 @@ Anhang 1
 | 473 | Platten | Beckenried | 2010 |  |
 | 476 | Laucheren | Emmetten | 2010 |  |
 | 479 | Klewenstock | Beckenried | 2010 |  |
-| 481 | Muetergotteswald | Dallenwil | 2010 | 2017 |
+| 481 | Muetergotteswald | Dallenwil | 2017 |  |
 | 484 | Stanserhorn | Dallenwil | 2010 |  |
 | 485 | Lang Hütte | Emmetten | 2010 |  |
 | 489 | Wigerts | Oberdorf | 2010 |  |
@@ -1342,7 +1451,7 @@ Anhang 1
 | 518 | Vorderer Rossboden | Wolfenschiessen | 2010 |  |
 | 521 | Ober Alpeli | Wolfenschiessen | 2010 | 2017 |
 | 523 | Zingeli | Wolfenschiessen | 2010 |  |
-| 526 | Flüemattli | Wolfenschiessen | 2010 | 2017 |
+| 526 | Flüemattli | Wolfenschiessen | 2017 |  |
 | 527 | Hüethütte | Wolfenschiessen | 2010 |  |
 | 529 | Rosswang | Wolfenschiessen | 2010 |  |
 | 533 | Stalden | Wolfenschiessen | 2010 |  |
@@ -1351,7 +1460,7 @@ Anhang 1
 | 536 | Vorder Stäckenmatt | Emmetten | 2010 |  |
 | 537 | Stöckmatt | Stans, Stansstad | 2010 |  |
 | 538 | Geissholz | Oberdorf | 2010 |  |
-| 540 | Schwandenberg | Oberdorf | 2010 | 2017 |
+| 540 | Schwandenberg | Oberdorf | 2017 |  |
 | 541 | Ligg | Oberdorf | 2010 |  |
 | 542 | Niderhusen | Ennetmoos | 2010 | 2017 |
 | 556 | Brändlisweid | Wolfenschiessen | 2010 |  |
@@ -1366,7 +1475,7 @@ Anhang 1
 | 1805 | Bergli | Glarus Nord | 2010 |  |
 | 1807 | Chammteil | Glarus Nord | 2010 |  |
 | 1809 | Stäfeli | Glarus Nord | 2010 |  |
-| 1811 | Ahornen | Glarus Nord | 2010 | 2017 |
+| 1811 | Ahornen | Glarus Nord | 2017 |  |
 | 1813 | Fachtegg | Glarus Nord | 2010 |  |
 | 1818 | Schafplänggen | Glarus Nord | 2010 |  |
 | 1820 | Gumen | Glarus | 2010 |  |
@@ -1381,10 +1490,10 @@ Anhang 1
 | 1837 | Ober Längenegg | Glarus | 2010 |  |
 | 1838 | Schwämmli | Glarus | 2010 |  |
 | 1839 | Chängelboden | Glarus | 2010 |  |
-| 1840 | Sturmigen | Glarus | 2010 | 2017 |
+| 1840 | Sturmigen | Glarus | 2017 |  |
 | 1841 | Chämmenen | Glarus | 2010 |  |
 | 1842 | Ober Herberig | Glarus | 2010 |  |
-| 1843 | Widen | Glarus | 2010 | 2017 |
+| 1843 | Widen | Glarus | 2017 |  |
 | 1844 | Rhodannenberg | Glarus | 2010 |  |
 | 1845 | Ober Rueggis | Glarus | 2010 |  |
 | 1846 | Unter Herberig | Glarus | 2010 |  |
@@ -1396,7 +1505,7 @@ Anhang 1
 | 1860 | Holzbort | Glarus Süd | 2010 |  |
 | 1861 | Schaft | Glarus Süd | 2010 |  |
 | 1862 | Schlattbergli | Glarus Süd | 2010 |  |
-| 1866 | Ochsenbüel | Glarus Süd | 2010 |  |
+| 1866 | Ochsenbüel | Glarus Süd | 2010 | 2025 |
 | 1869 | Baumgarten | Glarus Süd | 2010 |  |
 | 1873 | Bruch | Glarus Süd | 2010 |  |
 | 1877 | Durlaui | Glarus Süd | 2010 |  |
@@ -1406,7 +1515,7 @@ Anhang 1
 | 1890 | Rufiberg | Glarus Süd | 2010 |  |
 | 1891 | Trügglisrus | Glarus Süd | 2010 |  |
 | 1892 | Linthkanal | Glarus Nord | 2010 |  |
-| 1895 | Boggenberg | Glarus Nord | 2010 |  |
+| 1895 | Boggenberg | Glarus Nord | 2010 | 2025 |
 | 1897 | Hintere Facht | Glarus Nord | 2010 |  |
 | 1898 | Mullerenplanggen | Glarus Nord | 2010 |  |
 | 1900 | Grund | Glarus Nord | 2010 |  |
@@ -1527,8 +1636,8 @@ Anhang 1
 | 1171 | Joux Verte Dessus | Châtel-Saint-Denis | 2010 |  |
 | 1172 | Les Ontanettes | Grandvillard | 2010 |  |
 | 1173 | Col de Lys | Châtel-Saint-Denis | 2010 |  |
-| 1177 | Les Planeys du Milieu | Jaun | 2010 | 2017 |
-| 1178 | Jorat d’Amont | Haut-Intyamon | 2010 | 2017 |
+| 1177 | Les Planeys du Milieu | Jaun | 2017 |  |
+| 1178 | Jorat d’Amont | Haut-Intyamon | 2017 |  |
 | 1179 | Pierra Derrey | Haut-Intyamon | 2010 |  |
 |  | Kanton Solothurn |  |  |  |
 | 10600 | Vorderer Brandberg | Herbetswil | 2010 |  |
@@ -1690,6 +1799,10 @@ Anhang 1
 | 10848 | Lindenmatt | Mümliswil-Ramiswil | 2017 |  |
 | 10849 | Meltingerbrücke | Zullwil | 2017 |  |
 | 10850 | Allmend | Aedermannsdorf | 2017 |  |
+| 10855 | Nesselboden | Oberdorf | 2025 |  |
+| 10856 | Hinteres Hofbergli | Günsberg | 2025 |  |
+| 10857 | Güggel | Aedermannsdorf | 2025 |  |
+| 10858 | Bruggmatt | Hauenstein-Ifenthal | 2025 |  |
 |  | Kanton Basel-Stadt |  |  |  |
 | 222 | Wiesengriener | Riehen | 2010 |  |
 | 224 | Elsässer Bahn | Basel | 2010 |  |
@@ -1707,16 +1820,16 @@ Anhang 1
 | 30 | Rehhagweid | Eptingen, Langenbruck | 2010 |  |
 | 33 | Wald | Langenbruck | 2010 |  |
 | 34 | Dürstel | Langenbruck | 2010 |  |
-| 36 | Mälste | Eptingen | 2010 | 2017 |
+| 36 | Mälste | Eptingen | 2017 |  |
 | 39 | Bächle | Eptingen | 2010 | 2017 |
 | 51 | Bälweid | Tenniken | 2010 | 2017 |
 | 57 | Hagnau | Birsfelden | 2010 |  |
 | 61 | Arten | Oberdorf | 2010 |  |
 | 67 | Vogelberg | Reigoldswil | 2010 |  |
 | 68 | Bärengraben | Reigoldswil | 2010 |  |
-| 70 | Emlis | Reigoldswil | 2010 | 2017 |
+| 70 | Emlis | Reigoldswil | 2017 |  |
 | 74 | Wasserfallen | Waldenburg | 2010 |  |
-| 78 | Richtacher | Waldenburg | 2010 | 2017 |
+| 78 | Richtacher | Waldenburg | 2017 |  |
 | 90 | Häxenblätz | Bretzwil | 2010 | 2017 |
 | 92 | Rüti | Lausen | 2010 |  |
 | 100 | Rüti | Lausen | 2010 |  |
@@ -1729,8 +1842,8 @@ Anhang 1
 | 124 | Brügglingen | Münchenstein | 2010 |  |
 | 128 | Rumpel | Oltingen | 2010 |  |
 | 133 | Ried | Oltingen | 2010 |  |
-| 135 | Hag | Dittingen | 2010 | 2017 |
-| 136 | Dittinger Weide | Dittingen | 2010 | 2017 |
+| 135 | Hag | Dittingen | 2017 |  |
+| 136 | Dittinger Weide | Dittingen | 2017 |  |
 | 148 | Holingen | Rothenfluh | 2010 |  |
 | 150 | Horn | Rothenfluh | 2010 |  |
 | 154 | Leimet | Rothenfluh | 2010 |  |
@@ -1747,7 +1860,7 @@ Anhang 1
 | 200 | Wildenstein | Bubendorf | 2010 | 2017 |
 | 206 | Chilpen | Diegten | 2010 | 2017 |
 | 211 | Langenrain | Röschenz | 2010 | 2017 |
-| 215 | Rain | Sissach | 2010 | 2017 |
+| 215 | Rain | Sissach | 2017 |  |
 | 218 | Bogental | Lauwil | 2010 |  |
 | 219 | Hinter Geissberg | Lauwil | 2010 |  |
 | 237 | Wizleste | Röschenz | 2017 |  |
@@ -1755,14 +1868,14 @@ Anhang 1
 | 3211 | Ramsen | Rüdlingen | 2010 |  |
 | 3214 | Oberriet | Buchberg | 2010 |  |
 | 3219 | Talhof | Löhningen | 2010 |  |
-| 3220 | Stig | Schaffhausen | 2010 |  |
+| 3220 | Stig | Schaffhausen | 2010 | 2025 |
 | 3221 | Uf der Gräte | Merishausen | 2010 |  |
-| 3223 | Randen | Schaffhausen | 2010 |  |
+| 3223 | Randen | Schaffhausen | 2010 | 2025 |
 | 3225 | Halde | Siblingen | 2010 |  |
 | 3226 | Hasedel | Schleitheim | 2010 |  |
 | 3228 | Buechberghus | Merishausen | 2010 |  |
 | 3229 | Hinderranden | Schaffhausen, Siblingen | 2010 |  |
-| 3230 | Herbsttal | Schaffhausen | 2010 |  |
+| 3230 | Herbsttal | Schaffhausen | 2010 | 2025 |
 | 3231 | Hinter Freudental | Büttenhardt | 2010 |  |
 | 3232 | Randenhorn | Merishausen | 2010 |  |
 | 3233 | Eichhalde | Merishausen | 2010 |  |
@@ -1773,33 +1886,33 @@ Anhang 1
 | 3242 | Leuengründli | Merishausen | 2010 |  |
 | 3243 | Chälen | Beggingen | 2010 |  |
 | 3244 | Bachmüli | Schleitheim | 2010 |  |
-| 3245 | Heerenbuck | Lohn | 2010 |  |
+| 3245 | Heerenbuck | Lohn | 2010 | 2025 |
 | 3246 | Hohberg | Schaffhausen | 2010 |  |
 | 3247 | Mooshalde | Stetten | 2010 |  |
 | 3250 | Blaasen | Merishausen | 2010 |  |
-| 3251 | Mösli | Schaffhausen | 2010 |  |
+| 3251 | Mösli | Schaffhausen | 2010 | 2025 |
 | 3253 | Lattweienacker | Bargen | 2010 |  |
 | 3254 | Götzenhalde | Schaffhausen | 2010 |  |
-| 3256 | Buck | Merishausen | 2010 |  |
+| 3256 | Buck | Merishausen | 2010 | 2025 |
 | 3257 | Ägistel | Schleitheim | 2010 |  |
 | 3258 | Seigen | Bargen | 2010 |  |
 | 3259 | Vitzboden | Siblingen | 2010 |  |
 | 3260 | Attenberg | Merishausen | 2010 |  |
 | 3262 | Dostental | Merishausen | 2010 |  |
-| 3263 | Barmen | Merishausen | 2010 |  |
+| 3263 | Barmen | Merishausen | 2010 | 2025 |
 | 3264 | Chleebuck | Thayngen | 2010 |  |
 | 3266 | Braaten | Merishausen | 2010 |  |
 | 3267 | Uf der Tüele | Merishausen | 2010 |  |
 | 3268 | Geisshalde | Beringen | 2010 |  |
 | 3269 | Rietwisen | Beringen | 2010 |  |
 | 3270 | Chälen | Beggingen | 2010 |  |
-| 3272 | Hohrainchäpfli | Schaffhausen | 2010 |  |
-| 3273 | Talmüli | Schleitheim | 2010 | 2017 |
+| 3272 | Hohrainchäpfli | Schaffhausen | 2010 | 2025 |
+| 3273 | Talmüli | Schleitheim | 2017 |  |
 | 3274 | Staufenberg | Schleitheim | 2010 |  |
 | 3275 | Lyten | Merishausen | 2010 |  |
 | 3276 | Haartel | Wilchingen | 2010 |  |
 | 3279 | Merishausen | Merishausen | 2010 |  |
-| 3280 | Uf der Stig | Schaffhausen | 2010 |  |
+| 3280 | Uf der Stig | Schaffhausen | 2010 | 2025 |
 | 3281 | Heidenbomm | Beggingen, Merishausen | 2010 |  |
 | 3282 | Tenterenberg | Siblingen | 2010 |  |
 | 3283 | Winkelacker | Schaffhausen | 2010 |  |
@@ -1820,6 +1933,7 @@ Anhang 1
 | 3319 | Hagenturm | Merishausen | 2010 |  |
 | 3323 | Staanenbergli | Merishausen | 2010 |  |
 | 3327 | Hanesbüel | Thayngen | 2010 |  |
+| 3331 | Galgebuck | Neuhausen am Rheinfall | 2025 |  |
 |  | Kanton Appenzell Ausserrhoden |  |  |  |
 | 1705 | Giger | Gais | 2010 |  |
 | 1708 | Nusshalden | Hundwil | 2010 |  |
@@ -1864,7 +1978,7 @@ Anhang 1
 | 365 | Faren | Amden | 2010 |  |
 | 372 | Buechlet | Quarten | 2010 |  |
 | 375 | Schilt | Quarten | 2010 |  |
-| 377 | Landig | Schänis, Weesen | 2010 | 2017 |
+| 377 | Landig | Schänis, Weesen | 2017 |  |
 | 381 | Major | Wartau | 2010 |  |
 | 383 | Danggabünt | Wartau | 2010 |  |
 | 384 | Plattis-Chopf | Wartau | 2010 |  |
@@ -1906,10 +2020,10 @@ Anhang 1
 | 728 | Falggelen | Walenstadt | 2010 |  |
 | 739 | Halden | Uzwil | 2010 |  |
 | 742 | Grund | Jonschwil | 2010 |  |
-| 748 | Silberbüel | Mosnang | 2010 | 2017 |
+| 748 | Silberbüel | Mosnang | 2017 |  |
 | 752 | Neuau | Oberriet | 2010 |  |
 | 759 | Rüfenen | Mosnang | 2010 |  |
-| 771 | Chapf | Wattwil | 2010 | 2017 |
+| 771 | Chapf | Wattwil | 2017 |  |
 | 778 | Küeschtewasen | Altstätten | 2010 |  |
 | 779 | Vordere Better | Altstätten | 2010 |  |
 | 782 | Better | Altstätten, Sennwald | 2010 |  |
@@ -1985,7 +2099,7 @@ Anhang 1
 | 8119 | Laschein | Felsberg | 2010 | 2021 |
 | 8125 | Muris Halden | Tamins | 2010 | 2021 |
 | 8134 | Munt Sut | Tamins, Trin | 2010 | 2021 |
-| 8135 | Cartschitscha | Tamins | 2010 | 2021 |
+| 8135 | Cartschitscha | Tamins | 2021 |  |
 | 8139 | Monhämmerli | Tamins | 2010 | 2021 |
 | 8149 | Tignuppa | Trin | 2010 | 2021 |
 | 8157 | Fatschis | Tamins, Trin | 2010 | 2021 |
@@ -2121,7 +2235,7 @@ Anhang 1
 | 8567 | Planezzas-Sura | Sagogn | 2010 | 2021 |
 | 8571 | Vitg Dado | Sagogn | 2010 | 2021 |
 | 8573 | S.Bistgaun | Ilanz/Glion | 2010 | 2021 |
-| 8576 | Gadastatt | Safiental | 2010 | 2021 |
+| 8576 | Gadastatt | Safiental | 2021 |  |
 | 8577 | Scansins | Lumnezia | 2010 | 2021 |
 | 8580 | Sum Bual | Lumnezia | 2010 | 2021 |
 | 8581 | Piz Plauncas | Lumnezia | 2010 | 2021 |
@@ -2152,7 +2266,7 @@ Anhang 1
 | 8646 | Mons | Lumnezia | 2010 | 2021 |
 | 8647 | Mittel-Feistenberg | Vals | 2010 | 2021 |
 | 8649 | Montaschg | Vals | 2010 | 2021 |
-| 8651 | Val Tui | Lumnezia | 2010 | 2021 |
+| 8651 | Val Tui | Lumnezia | 2021 |  |
 | 8653 | Hasagada | Vals | 2010 | 2021 |
 | 8656 | Plansch | Vals | 2010 | 2021 |
 | 8658 | Carnalta | Rossa | 2010 | 2021 |
@@ -2174,7 +2288,7 @@ Anhang 1
 | 8721 | Studenberg | Untervaz | 2010 | 2021 |
 | 8722 | Cyprianspitz | Trimmis | 2010 | 2021 |
 | 8724 | Pardätsch | Trimmis | 2010 | 2021 |
-| 8730 | Batänja | Haldenstein | 2010 | 2021 |
+| 8730 | Batänja | Haldenstein | 2021 |  |
 | 8732 | Martschällis | Trimmis | 2021 |  |
 | 8733 | Sasserdunt | Haldenstein | 2021 |  |
 | 8734 | Berg | Haldenstein | 2010 | 2021 |
@@ -2198,7 +2312,7 @@ Anhang 1
 | 8782 | Plattas | Albula/Alvra | 2010 | 2021 |
 | 8783 | Rundandagls | Albula/Alvra | 2010 | 2021 |
 | 8784 | God Davos | Bergün Filisur | 2010 | 2021 |
-| 8786 | Muntatsch | Zuoz | 2010 | 2021 |
+| 8786 | Muntatsch | Zuoz | 2021 |  |
 | 8789 | Studamatt | Vals | 2010 | 2021 |
 | 8791 | Nassel | Mesocco | 2010 | 2021 |
 | 8792 | Soliva | Mesocco | 2010 | 2021 |
@@ -2282,14 +2396,14 @@ Anhang 1
 | 8963 | Chaclauet | Bergün Filisur | 2010 | 2021 |
 | 8964 | Blais Torta | Bergün Filisur | 2010 | 2021 |
 | 8971 | Pro d’Men | Bergün Filisur | 2010 | 2021 |
-| 8977 | Latschs | Bergün Filisur | 2010 | 2021 |
+| 8977 | Latschs | Bergün Filisur | 2021 |  |
 | 8978 | Quedras | S-chanf, Zuoz | 2010 | 2021 |
 | 8979 | Rischeili | Vals | 2010 | 2021 |
 | 8982 | Güngel | Vals | 2010 | 2021 |
 | 8983 | Dri Tachli | Vals | 2010 | 2021 |
 | 8985 | Peiler Bärga | Vals | 2010 | 2021 |
 | 8986 | Glarr | Vals | 2010 | 2021 |
-| 8988 | Pradatsch Grand | Madulain, Zuoz | 2010 | 2021 |
+| 8988 | Pradatsch Grand | Madulain, Zuoz | 2021 |  |
 | 8991 | Pradatsch | Madulain | 2010 | 2021 |
 | 8994 | Balmschli | Vals | 2010 | 2021 |
 | 8995 | Balmatachli | Vals | 2010 | 2021 |
@@ -2381,11 +2495,11 @@ Anhang 1
 | 9276 | Motta da Parpi | Surses | 2010 | 2021 |
 | 9277 | Salaschigns | Surses | 2010 | 2021 |
 | 9280 | Glignia | Surses | 2010 | 2021 |
-| 9281 | La Badogna | Surses | 2010 | 2021 |
+| 9281 | La Badogna | Surses | 2021 |  |
 | 9282 | Pro Barlegn | Surses | 2010 | 2021 |
 | 9283 | Crap Barnagn | Surses | 2010 | 2021 |
 | 9285 | Fops | Surses | 2010 | 2021 |
-| 9286 | Talvangas | Surses | 2010 | 2021 |
+| 9286 | Talvangas | Surses | 2021 |  |
 | 9289 | Pro Lung | Surses | 2010 | 2021 |
 | 9292 | Rudnal | Surses | 2010 | 2021 |
 | 9293 | Monas | Surses | 2010 | 2021 |
@@ -2401,7 +2515,7 @@ Anhang 1
 | 9308 | Foppa | Surses | 2010 | 2021 |
 | 9314 | Tigia | Surses | 2010 | 2021 |
 | 9316 | Tscheppa | Surses | 2010 | 2021 |
-| 9317 | Clavo Soura | Surses | 2010 | 2021 |
+| 9317 | Clavo Soura | Surses | 2021 |  |
 | 9318 | Amodeus | Surses | 2010 | 2021 |
 | 9320 | Campsut | Avers | 2010 | 2021 |
 | 9321 | Macsur | Avers | 2010 | 2021 |
@@ -2455,7 +2569,7 @@ Anhang 1
 | 9444 | Aschüel | Luzein | 2010 | 2021 |
 | 9447 | Hundmeder | Luzein | 2010 | 2021 |
 | 9450 | Meder | Luzein | 2010 | 2021 |
-| 9457 | Rufinetia | Klosters-Serneus | 2010 | 2021 |
+| 9457 | Rufinetia | Klosters-Serneus | 2021 |  |
 | 9458 | Leidwang | Klosters-Serneus | 2010 | 2021 |
 | 9462 | Arensa | Klosters-Serneus | 2010 | 2021 |
 | 9464 | Rafailis | Klosters-Serneus | 2010 | 2021 |
@@ -2595,7 +2709,7 @@ Anhang 1
 | 9806 | Prada Bella | Zernez | 2010 | 2021 |
 | 9809 | Padnal | Zernez | 2010 | 2021 |
 | 9811 | Chaschinas | Zernez | 2010 | 2021 |
-| 9812 | Ils Chomps | Scuol | 2010 | 2021 |
+| 9812 | Ils Chomps | Scuol | 2010 | 2021/25 |
 | 9814 | Plattas | Zernez | 2010 | 2021 |
 | 9815 | Gondas | Zernez | 2010 | 2021 |
 | 9816 | Umblin | Zernez | 2010 | 2021 |
@@ -2606,7 +2720,7 @@ Anhang 1
 | 9827 | Bruschgaläschg | Safiental | 2010 | 2021 |
 | 9828 | Muttner Berge | Thusis | 2010 | 2021 |
 | 9830 | Spedlas-Vduogn | Zernez | 2010 | 2021 |
-| 9831 | Chadench | Zernez | 2010 | 2021 |
+| 9831 | Chadench | Zernez | 2021 |  |
 | 9832 | Breitenberg | Zillis-Reischen | 2010 | 2021 |
 | 9834 | Samest Sura | Zillis-Reischen | 2010 | 2021 |
 | 9835 | Badér | Zillis-Reischen | 2010 | 2021 |
@@ -2658,7 +2772,7 @@ Anhang 1
 | 9951 | Botta Sassella | Celerina/Schlarigna | 2010 | 2021 |
 | 9953 | Foppa | Ferrera | 2010 | 2021 |
 | 9954 | Stgavatsch | Ferrera | 2010 | 2021 |
-| 9959 | Plaz | Surses | 2010 | 2021 |
+| 9959 | Plaz | Surses | 2021 |  |
 | 9960 | Cresta | Avers | 2021 |  |
 | 9961 | Avers | Avers | 2010 | 2021 |
 | 9965 | Mottas | Surses | 2010 | 2021 |
@@ -2735,7 +2849,7 @@ Anhang 1
 | 11129 | Alat | Arosa | 2010 | 2021 |
 | 11130 | Sapün | Arosa | 2010 | 2021 |
 | 11131 | Alpwisli | Davos | 2010 | 2021 |
-| 11136 | Rungs | Arosa | 2010 | 2021 |
+| 11136 | Rungs | Arosa | 2021 |  |
 | 11137 | In den Stöcken | Davos | 2010 | 2021 |
 | 11138 | Palüda | Davos | 2010 | 2021 |
 | 11139 | Pfaffenbarga | Churwalden | 2010 | 2021 |
@@ -2850,7 +2964,6 @@ Anhang 1
 | 11355 | Heuberge | Chur | 2021 |  |
 | 11360 | Lächersch Tolen | Luzein | 2021 |  |
 | 11362 | Schurli | Luzein | 2021 |  |
-| 11363 | Maiensässe | Luzein | 2021 |  |
 | 11366 | Güger | Grüsch | 2021 |  |
 | 11368 | Wal | Grüsch | 2021 |  |
 | 11369 | Rueboden | Grüsch | 2021 |  |
@@ -3043,14 +3156,14 @@ Anhang 1
 | 4531 | Bauertacher | Mettauertal | 2010 |  |
 | 4532 | Müsler | Mettauertal | 2010 |  |
 | 4539 | Nassberg | Villigen | 2010 |  |
-| 4540 | Hörndlihau | Endingen | 2010 |  |
+| 4540 | Hörndlihau | Endingen | 2010 | 2025 |
 | 4541 | Altenberg | Zeiningen | 2010 |  |
 | 4542 | Hasenberg | Mettauertal | 2010 |  |
 | 4543 | Eikerberg | Obermumpf | 2010 |  |
 | 4544 | Hämmenägerten | Remigen | 2010 |  |
 | 4545 | Schemel | Elfingen | 2010 |  |
 | 4546 | Schlatt | Untersiggenthal | 2010 |  |
-| 4548 | Stroppel | Untersiggenthal | 2010 |  |
+| 4548 | Stroppel | Untersiggenthal | 2010 | 2025 |
 | 4551 | Rüteli | Untersiggenthal | 2010 |  |
 | 4554 | Ärfematt | Wegenstetten | 2010 |  |
 | 4555 | Rieden | Ehrendingen | 2010 |  |
@@ -3063,9 +3176,9 @@ Anhang 1
 | 4566 | Egghübel | Küttigen | 2010 |  |
 | 4567 | Buhalden | Biberstein | 2010 |  |
 | 4569 | Zetzwil | Gontenschwil, Zetzwil | 2010 |  |
-| 4573 | Altrüti | Mettauertal | 2010 |  |
+| 4573 | Altrüti | Mettauertal | 2010 | 2025 |
 | 4574 | Chilhalde | Mettauertal | 2010 |  |
-| 4575 | Ritterhalde | Mettauertal | 2010 |  |
+| 4575 | Ritterhalde | Mettauertal | 2010 | 2025 |
 | 4579 | Chänebüel | Böttstein | 2010 |  |
 | 4580 | Eichhalden | Böttstein | 2010 |  |
 | 4581 | Besseberg | Mandach, Mettauertal | 2010 |  |
@@ -3081,13 +3194,13 @@ Anhang 1
 | 4599 | Bernet | Zeiningen | 2010 |  |
 | 4600 | Bürersteig | Remigen | 2010 |  |
 | 4601 | Unterem Berg | Obermumpf | 2010 |  |
-| 4602 | Chatzehalde | Zuzgen | 2010 |  |
+| 4602 | Chatzehalde | Zuzgen | 2010 | 2025 |
 | 4603 | Hüslimatt | Oeschgen | 2010 |  |
-| 4604 | Schlossberg | Villigen | 2010 |  |
+| 4604 | Schlossberg | Villigen | 2010 | 2025 |
 | 4609 | Grossmatt | Villigen | 2010 |  |
 | 4610 | Walledal | Zuzgen | 2010 |  |
-| 4612 | Zelg | Hellikon | 2010 |  |
-| 4614 | Zelg | Hellikon | 2010 |  |
+| 4612 | Zelg | Hellikon | 2010 | 2025 |
+| 4614 | Zelg | Hellikon | 2010 | 2025 |
 | 4615 | Schönenbüel | Schupfart | 2010 |  |
 | 4617 | Wolftel | Hornussen | 2010 |  |
 | 4618 | Langenacher | Hornussen | 2010 |  |
@@ -3167,11 +3280,11 @@ Anhang 1
 | 1404 | Fornéi | Blenio | 2010 |  |
 | 1405 | Ronchetto | Blenio | 2010 |  |
 | 1407 | Camperio | Blenio | 2010 |  |
-| 1408 | M. di Vento | Airolo | 2010 | 2017 |
+| 1408 | M. di Vento | Airolo | 2017 |  |
 | 1409 | Soz | Airolo | 2010 |  |
 | 1410 | Orello | Bedretto | 2010 |  |
-| 1411 | Predèlp | Faido | 2010 | 2017 |
-| 1412 | Pianezza | Blenio | 2010 | 2017 |
+| 1411 | Predèlp | Faido | 2017 |  |
+| 1412 | Pianezza | Blenio | 2017 |  |
 | 1416 | Bidré | Faido | 2010 |  |
 | 1418 | Ticiall | Acquarossa | 2010 |  |
 | 1419 | Tortengo | Faido | 2010 | 2017 |
@@ -3182,19 +3295,20 @@ Anhang 1
 | 1430 | Bedrin | Personico | 2010 |  |
 | 1433 | Brione | Brione (Verzasca) | 2010 |  |
 | 1436 | Monte | Onsernone | 2010 |  |
-| 1451 | Canedo | Monteceneri | 2010 | 2017 |
+| 1447 | Vellano | Bellinzona | 2025 |  |
+| 1451 | Canedo | Monteceneri | 2017 |  |
 | 1454 | Canscei | Capriasca | 2010 |  |
 | 1455 | Colla | Lugano | 2010 |  |
-| 1456 | Fescoggia | Alto Malcantone | 2010 | 2017 |
+| 1456 | Fescoggia | Alto Malcantone | 2017 | 2025 |
 | 1457 | Rovadé | Lugano | 2010 |  |
-| 1459 | S. Evasio | Arogno | 2010 | 2017 |
+| 1459 | S. Evasio | Arogno | 2017 |  |
 | 1460 | Pinca Zuccone | Arogno | 2010 | 2017 |
 | 1462 | Berretta | Arogno | 2010 |  |
 | 1463 | Lunghi | Rovio | 2010 |  |
 | 1465 | Orsàira di Fuori | Blenio | 2010 |  |
 | 1467 | Töira | Blenio | 2010 |  |
-| 1471 | Cassina | Airolo | 2010 | 2017 |
-| 1472 | Croce | Airolo | 2010 | 2017 |
+| 1471 | Cassina | Airolo | 2017 |  |
+| 1472 | Croce | Airolo | 2017 |  |
 | 1473 | Campra di Qua | Blenio | 2010 |  |
 | 1474 | Fontana | Airolo | 2010 |  |
 | 1476 | Soria Sopra | Bedretto | 2010 |  |
@@ -3202,31 +3316,31 @@ Anhang 1
 | 1484 | Rossinengo | Faido | 2010 |  |
 | 1486 | Gorda di Sotto | Blenio | 2010 |  |
 | 1487 | Gorda di Sopra | Blenio | 2010 |  |
-| 1489 | Chingéi | Faido | 2010 | 2017 |
+| 1489 | Chingéi | Faido | 2017 |  |
 | 1491 | Premesti | Acquarossa | 2010 |  |
-| 1493 | Trascis | Acquarossa | 2010 |  |
+| 1493 | Trascis | Acquarossa | 2010 | 2025 |
 | 1495 | San Lorenzo | Faido | 2010 | 2017 |
 | 1498 | Suréi | Acquarossa | 2010 |  |
 | 1507 | Ciossera | Acquarossa | 2010 |  |
 | 1508 | Ca del Cucco | Serravalle | 2010 |  |
 | 1511 | Tros | Serravalle | 2010 |  |
 | 1512 | Pianzei | Serravalle | 2010 |  |
-| 1514 | Solgone | Biasca | 2010 | 2017 |
+| 1514 | Solgone | Biasca | 2017 |  |
 | 1515 | Tasbèi | Serravalle | 2010 |  |
-| 1516 | Tücc nev | Biasca | 2010 | 2017 |
+| 1516 | Tücc nev | Biasca | 2017 |  |
 | 1517 | Grotti di Loderio | Biasca | 2010 |  |
 | 1521 | Iragna | Iragna | 2010 | 2017 |
-| 1525 | Aurigeno | Maggia | 2010 |  |
+| 1525 | Aurigeno | Maggia | 2010 | 2025 |
 | 1528 | Torbeccio | Maggia | 2010 |  |
 | 1531 | Prou | Onsernone | 2010 | 2017 |
 | 1532 | Cortone | Onsernone | 2010 | 2017 |
 | 1537 | Monte di Comino | Centovalli | 2010 |  |
-| 1538 | Melera | Sant’Antonio | 2010 | 2017 |
-| 1543 | Carena | Sant Antonio | 2010 | 2017 |
+| 1538 | Melera | Sant’Antonio | 2017 |  |
+| 1543 | Carena | Sant Antonio | 2017 |  |
 | 1544 | Monte di Comino | Centovalli | 2010 |  |
-| 1548 | Sasséll | Ronco sopra Ascona | 2010 | 2017 |
+| 1548 | Sasséll | Ronco sopra Ascona | 2017 |  |
 | 1550 | Castra | Lugano | 2010 |  |
-| 1551 | Arogno | Arogno | 2010 | 2017 |
+| 1551 | Arogno | Arogno | 2017 |  |
 | 1553 | A. Vicania | Vico Morcote | 2010 |  |
 | 1573 | Ex Aeroporto | Ascona | 2017 |  |
 | 1574 | Guasto | Breggia | 2010 |  |
@@ -3257,19 +3371,19 @@ Anhang 1
 | 1639 | Grotto del Lauro | Castel San Pietro | 2010 |  |
 | 1640 | Pianche | Blenio | 2010 |  |
 | 1642 | Coleta | Onsernone | 2010 |  |
-| 1644 | Ronco | Quinto | 2010 | 2017 |
+| 1644 | Ronco | Quinto | 2017 |  |
 | 1645 | Liràn | Quinto | 2010 |  |
-| 1646 | Grumascòi | Blenio | 2010 | 2017 |
+| 1646 | Grumascòi | Blenio | 2017 |  |
 | 1648 | S. Giorgio | Acquarossa | 2010 |  |
 | 1650 | Margonègia | Lavizzara | 2010 |  |
 | 1652 | Selna | Centovalli | 2010 | 2017 |
 | 1654 | Prato di Ce | Airolo | 2010 |  |
-| 1655 | Cima del Bosco | Airolo | 2010 | 2017 |
+| 1655 | Cima del Bosco | Airolo | 2017 |  |
 | 1656 | Busnengo | Quinto | 2010 |  |
 | 1657 | Deggio | Quinto | 2010 |  |
 | 1660 | Pradóir | Blenio | 2010 |  |
 | 1665 | Monte di Cima | Lavizzara | 2010 |  |
-| 1666 | Gropp | Terre di Pedemonte | 2010 | 2017 |
+| 1666 | Gropp | Terre di Pedemonte | 2017 |  |
 | 1667 | Gerre | Losone, Terre di Pedemonte | 2010 |  |
 | 1669 | Andirö | Blenio | 2010 |  |
 | 1673 | Sasso Guidà | Sant’Antonio | 2010 |  |
@@ -3332,7 +3446,7 @@ Anhang 1
 | 6083 | Chaux Ronde | Ollon | 2010 | 2012 |
 | 6084 | Marche de Retaud | Ormont-Dessus | 2010 |  |
 | 6086 | Marnex d’en Haut | Ormont-Dessus | 2010 |  |
-| 6087 | Les Cernets Dessous | Bullet | 2010 |  |
+| 6087 | Les Cernets Dessous | Bullet | 2010 | 2025 |
 | 6088 | Dru aux Boyards | Bex | 2010 |  |
 | 6091 | La Calame | Fontaines-sur-Grandson | 2010 |  |
 | 6092 | Le Vey | Ormont-Dessus | 2010 |  |
@@ -3343,7 +3457,7 @@ Anhang 1
 | 6101 | Euzanne | Bex | 2010 |  |
 | 6105 | Joux d’Aï | Leysin | 2010 |  |
 | 6106 | La Motte | Bex | 2010 |  |
-| 6111 | Sonna | Ormont-Dessous | 2010 |  |
+| 6111 | Sonna | Ormont-Dessous | 2010 | 2025 |
 | 6112 | Rochers de Naye | Villeneuve | 2010 |  |
 | 6113 | Planachaux | Château-d’Oex | 2010 |  |
 | 6114 | Planex Dessous | Château-d’Oex, Rougemont | 2010 |  |
@@ -3354,20 +3468,20 @@ Anhang 1
 | 6119 | Paray Dorénaz | Château-d’Oex | 2010 |  |
 | 6120 | Mont Dessous | Rossinière | 2010 |  |
 | 6122 | Le Linderrey | Château-d’Oex | 2010 |  |
-| 6126 | Le Lévanchy | Rossinière | 2010 |  |
+| 6126 | Le Lévanchy | Rossinière | 2010 | 2025 |
 | 6127 | Les Planards | Rossinière | 2010 |  |
 | 6128 | Prélan | Leysin | 2010 |  |
 | 6129 | Ruble | Rougemont | 2010 |  |
 | 6130 | Sassalas d’en Bas | Rougemont | 2010 |  |
 | 6132 | Le Chalotet | Château-d’Oex | 2010 |  |
-| 6133 | L’Orgeolet | Bex | 2010 |  |
+| 6133 | L’Orgeolet | Bex | 2010 | 2025 |
 | 6134 | Les Chenolettes | Château-d’Oex | 2010 |  |
 | 6135 | Dent des Bimis | Rougemont | 2010 |  |
 | 6136 | La Videman Dessus | Château-d’Oex, Rougemont | 2010 |  |
 | 6137 | Les Rayes | Rougemont | 2010 |  |
 | 6138 | La Chanette d’en Haut | Château-d’Oex | 2010 |  |
 | 6139 | Veyges | Leysin | 2010 |  |
-| 6140 | La Boule de Gomme | Leysin | 2010 | 2012 |
+| 6140 | La Boule de Gomme | Leysin | 2010 | 2012/25 |
 | 6143 | La Forcla | Rougemont | 2010 |  |
 | 6149 | L’Etivaz | Château-d’Oex | 2010 |  |
 | 6150 | Mont Derrière | Rossinière | 2010 |  |
@@ -3383,7 +3497,7 @@ Anhang 1
 | 6161 | Les Riz | Rossinière | 2010 |  |
 | 6162 | Paray Dorénaz | Château-d’Oex | 2010 |  |
 | 6163 | Plan de l’Etalle | Château-d’Oex | 2010 |  |
-| 6164 | Les Posses | Bex, Gryon | 2010 | 2012/17 |
+| 6164 | Les Posses | Bex, Gryon | 2010 | 2012/17/25 |
 | 6165 | Combette | Rougemont | 2010 |  |
 | 6166 | Petit Jable | Château-d’Oex | 2010 |  |
 | 6167 | Au Devin | Rossinière | 2010 |  |
@@ -3394,7 +3508,7 @@ Anhang 1
 | 6176 | Le Praude | Château-d’Oex | 2010 |  |
 | 6177 | La Montagnette | Château-d’Oex | 2010 | 2017 |
 | 6178 | Sisounette | Rougemont | 2010 |  |
-| 6179 | Crête d’Auliens | Ollon | 2010 | 2012/17 |
+| 6179 | Crête d’Auliens | Ollon | 2010 | 2012/<br>17/25 |
 | 6181 | Paray Charbon | Château-d’Oex | 2010 |  |
 | 6182 | Pâquier Martin | Château-d’Oex | 2010 |  |
 | 6185 | La Ville | Ormont-Dessous | 2010 |  |
@@ -3427,7 +3541,7 @@ Anhang 1
 | 6267 | Huémoz | Ollon | 2010 | 2012 |
 | 6279 | Genièvre | Bex | 2010 |  |
 | 6280 | La Combe | Bex | 2010 |  |
-| 6281 | Gotale | Villeneuve | 2010 |  |
+| 6281 | Gotale | Villeneuve | 2010 | 2025 |
 | 6284 | Ponty | Leysin | 2010 |  |
 | 6285 | Les Afforets | Aigle | 2010 |  |
 | 6289 | Eslex | Lavey-Morcles | 2010 |  |
@@ -3453,7 +3567,7 @@ Anhang 1
 | 6326 | Chalet Neuf du Mont Tendre | Montricher | 2010 |  |
 | 6329 | Le Suchet | Baulmes, Rances | 2010 |  |
 | 6330 | Dent de Vaulion | Vaulion | 2010 |  |
-| 6331 | Bois de Chênes | Arzier-Le Muids, Coinsins, Genolier, Vich | 2010 | 2017 |
+| 6331 | Bois de Chênes | Arzier-Le Muids, Coinsins, Genolier, Vich | 2010 | 2017/25 |
 | 6333 | L’Etang | Le Lieu | 2010 |  |
 | 6334 | Rochey | Premier | 2010 |  |
 | 6335 | Plaine à Gallay | Arzier-Le Muids | 2010 |  |
@@ -3466,7 +3580,7 @@ Anhang 1
 | 6346 | Grand Essert du Vent | L’Abbaye | 2010 |  |
 | 6347 | Sonloup | Montreux | 2010 | 2017 |
 | 6348 | Le Planet | Bassins | 2010 |  |
-| 6349 | Bugnaux | Essertines-sur-Rolle | 2010 | 2012 |
+| 6349 | Bugnaux | Essertines-sur-Rolle | 2010 | 2012/25 |
 | 6350 | Chalet du Crêt à Chatron Vieux | Le Lieu | 2010 |  |
 | 6351 | Les Plainoz | Le Lieu | 2010 |  |
 | 6352 | Le Rosset | Saint-Cergue | 2010 |  |
@@ -3544,7 +3658,7 @@ Anhang 1
 | 6453 | Baule | Mont-la-Ville | 2010 |  |
 | 6458 | La Palud | Montreux | 2010 |  |
 | 6459 | Vy de Vugelles | Bullet | 2010 |  |
-| 6460 | Le Signal | Cossonay | 2010 | 2012 |
+| 6460 | Le Signal | Cossonay | 2010 | 2012/25 |
 | 6462 | Les Vaux | Fiez, Fontaines-sur-Grandson | 2010 |  |
 | 6464 | La Daille | Bretonnières | 2010 |  |
 | 6466 | Bucley | La Rippe | 2010 | 2017 |
@@ -3571,7 +3685,7 @@ Anhang 1
 | 6513 | Chemin d’Aubonne | Dizy | 2010 |  |
 | 6519 | Les Vaux | Arnex-sur-Orbe | 2010 |  |
 | 6524 | La Vaux | Aubonne | 2010 | 2012 |
-| 6525 | Le Signal | Blonay | 2010 |  |
+| 6525 | Le Signal | Blonay – Saint-Légier | 2010 | 2025 |
 | 6527 | Le Mont | Puidoux | 2010 |  |
 | 6528 | Pré Defour | Cossonay | 2010 |  |
 | 6529 | Sur Crause | Orny | 2010 | 2012 |
@@ -3582,7 +3696,7 @@ Anhang 1
 | 6536 | Chermet | Moudon | 2012 |  |
 | 6539 | Maconnex | Jongny | 2010 |  |
 | 6540 | La Condemine | Coinsins | 2010 |  |
-| 6541 | La Scie | Aubonne | 2010 |  |
+| 6541 | La Scie | Aubonne | 2010 | 2025 |
 | 6546 | Sur le Mont | Orny | 2010 |  |
 | 6547 | Chentres | Essertines-sur-Rolle | 2010 | 2017 |
 | 6552 | La Pièce | Curtilles | 2010 |  |
@@ -3593,7 +3707,7 @@ Anhang 1
 | 6565 | Sur Pévraz | Eclépens | 2010 |  |
 | 6572 | Les Eterpis | Gollion | 2010 |  |
 | 6575 | Les Allévays | Arzier-Le Muids | 2010 |  |
-| 6577 | Vuichime | Cuarnens | 2010 |  |
+| 6577 | Vuichime | Cuarnens | 2010 | 2025 |
 | 6585 | Ondallaz | Blonay | 2010 |  |
 | 6587 | Champ Courbe | Pompaples | 2010 |  |
 | 6591 | Bois Guyot | Bière | 2010 |  |
@@ -3603,7 +3717,7 @@ Anhang 1
 | 6600 | Sur Crause | Pompaples | 2010 |  |
 | 6601 | Maconnex | Corsier-sur-Vevey | 2010 |  |
 | 6603 | Trembley | Vufflens-la-Ville | 2010 |  |
-| 6605 | Champ Cherdon | Concise | 2010 |  |
+| 6605 | Champ Cherdon | Concise | 2010 | 2025 |
 | 6609 | Les Bessonnes | Tévenon | 2010 |  |
 | 6610 | Bochat | Chavornay | 2010 |  |
 | 6611 | Les Râpes | Ollon | 2010 |  |
@@ -3613,11 +3727,11 @@ Anhang 1
 | 6625 | Grenive | Corsier-sur-Vevey | 2010 |  |
 | 6629 | Criblet | Ollon | 2010 |  |
 | 6631 | Chât. | Bioley-Magnoux | 2010 |  |
-| 6632 | Plan | Aubonne | 2010 |  |
+| 6632 | Plan | Aubonne | 2010 | 2025 |
 | 6633 | Jugny | Arnex-sur-Orbe | 2010 |  |
 | 6635 | Maupas | Lucens | 2010 |  |
 | 6636 | Oulens-sur-Lucens | Lucens | 2010 |  |
-| 6637 | Givrins | Givrins | 2010 |  |
+| 6637 | Givrins | Givrins | 2010 | 2025 |
 | 6638 | Chât. de la Motte | Ecublens | 2010 | 2012 |
 | 6639 | Clin. La Joy | Genolier | 2010 |  |
 | 6651 | La Vaux | Arnex-sur-Orbe, Pompaples | 2010 |  |
@@ -3643,12 +3757,13 @@ Anhang 1
 | 6734 | Col de la Croix | Ollon | 2012 |  |
 | 6740 | La Crause | Puidoux | 2017 |  |
 | 6741 | Bois de la Glaive | Ollon | 2017 |  |
+| 6743 | Buchillon | Buchillon | 2025 |  |
 |  | Kanton Wallis |  |  |  |
-| 7003 | Suen-Trogne | Saint-Martin | 2010 | 2017 |
+| 7003 | Suen-Trogne | Saint-Martin | 2017 |  |
 | 7005 | La Crêta | Mont-Noble | 2010 |  |
 | 7006 | La Daille | Mont-Noble | 2010 | 2017 |
-| 7007 | Fontany | Mont-Noble | 2010 | 2017 |
-| 7015 | Tatz | Niedergesteln | 2010 | 2017 |
+| 7007 | Fontany | Mont-Noble | 2017 |  |
+| 7015 | Tatz | Niedergesteln | 2017 |  |
 | 7016 | Erschmatt | Gampel-Bratsch, Leuk | 2010 |  |
 | 7018 | Milachra | Ausserberg | 2010 |  |
 | 7021 | Warbfliewildi | Naters | 2010 |  |
@@ -3663,7 +3778,7 @@ Anhang 1
 | 7034 | Turand | Wiler (Lötschen) | 2010 |  |
 | 7035 | Rufinu | Kippel | 2010 |  |
 | 7039 | Biela | Niedergesteln | 2010 |  |
-| 7040 | Niedergesteln | Niedergesteln, Raron, Steg-Hohtenn | 2010 | 2017 |
+| 7040 | Niedergesteln | Niedergesteln, Raron, Steg-Hohtenn | 2017 |  |
 | 7042 | Sädol | Ausserberg | 2010 |  |
 | 7046 | Gurru | Steg-Hohtenn | 2010 |  |
 | 7047 | Tännji | Gampel-Bratsch | 2010 |  |
@@ -3673,8 +3788,8 @@ Anhang 1
 | 7054 | Chleis Bärgji | Gampel-Bratsch | 2010 |  |
 | 7057 | Lengmüra | Ausserberg, Baltschieder | 2010 |  |
 | 7058 | Chumma | Naters | 2010 |  |
-| 7060 | Eggen | Eggerberg | 2010 | 2017 |
-| 7063 | Heidnischbiel | Raron | 2010 | 2017 |
+| 7060 | Eggen | Eggerberg | 2017 |  |
+| 7063 | Heidnischbiel | Raron | 2017 |  |
 | 7064 | Giblatt | Ausserberg, Baltschieder | 2010 |  |
 | 7065 | Stadelgufer | Eggerberg | 2010 |  |
 | 7066 | Unneri Brich | Brig-Glis, Eggerberg, Naters | 2010 |  |
@@ -3691,9 +3806,9 @@ Anhang 1
 | 7082 | Widum | Zeneggen | 2010 |  |
 | 7083 | Kapittol | Visperterminen | 2010 |  |
 | 7087 | Märufälli | Zeneggen | 2010 |  |
-| 7089 | Chrachilbode | Visperterminen | 2010 | 2017 |
+| 7089 | Chrachilbode | Visperterminen | 2017 |  |
 | 7091 | Ze Stubjine | Stalden | 2010 |  |
-| 7094 | Burg | Goms | 2010 | 2017 |
+| 7094 | Burg | Goms | 2017 |  |
 | 7096 | Chumme | Blatten | 2010 |  |
 | 7097 | Ritzmad | Blatten | 2010 |  |
 | 7099 | Arbächnubel | Wiler (Lötschen) | 2010 |  |
@@ -3711,7 +3826,7 @@ Anhang 1
 | 7116 | Alpage des Génissons | Crans-Montana | 2010 |  |
 | 7117 | Trämel | Naters | 2010 |  |
 | 7118 | Hori | Naters | 2010 |  |
-| 7119 | L’Aprîli | Crans-Montana | 2010 | 2017 |
+| 7119 | L’Aprîli | Crans-Montana | 2017 |  |
 | 7120 | La Comalire | Icogne | 2010 |  |
 | 7121 | Les Caves | Crans-Montana | 2010 |  |
 | 7123 | Groggrü | Salgesch | 2010 |  |
@@ -3725,20 +3840,20 @@ Anhang 1
 | 7136 | Granges | Sierre | 2010 |  |
 | 7139 | Chelin | Lens | 2010 |  |
 | 7140 | Crête Longue | Sierre | 2010 |  |
-| 7141 | Lac Souterrain | Lens, Saint-Léonard | 2010 | 2017 |
+| 7141 | Lac Souterrain | Lens, Saint-Léonard | 2017 |  |
 | 7144 | Cochetta | Sion | 2010 |  |
 | 7145 | Chât. de la Soie | Savièse | 2010 |  |
 | 7147 | Tourbillon | Sion | 2010 |  |
 | 7149 | Pramilon | Mont-Noble | 2010 |  |
 | 7150 | Mont d’Orge | Sion | 2010 |  |
-| 7151 | Crête des Maladaires | Sion | 2010 | 2017 |
+| 7151 | Crête des Maladaires | Sion | 2017 |  |
 | 7153 | Saut du Chien | Vex | 2010 |  |
 | 7154 | Plan des Biolles | Mont-Noble | 2010 |  |
 | 7155 | Les Crêtes | Vex | 2010 |  |
 | 7157 | Häüschbiele | Staldenried | 2010 |  |
 | 7158 | Les Bioleys | Vex | 2010 |  |
 | 7159 | Undri Läger | St. Niklaus | 2010 |  |
-| 7160 | Mase | Mont-Noble, Saint-Martin | 2010 | 2017 |
+| 7160 | Mase | Mont-Noble, Saint-Martin | 2017 |  |
 | 7162 | Siwibode | Eisten | 2010 |  |
 | 7164 | Chalchofe | Saas-Grund | 2010 |  |
 | 7165 | Mayens de Cotter | Evolène | 2010 |  |
@@ -3751,28 +3866,28 @@ Anhang 1
 | 7178 | Bréona | Evolène | 2010 |  |
 | 7179 | Bréona | Evolène | 2010 |  |
 | 7180 | Les Lattes | Evolène | 2010 |  |
-| 7182 | Zermatt | Zermatt | 2010 | 2017 |
-| 7183 | Eggen | Zermatt | 2010 | 2017 |
+| 7182 | Zermatt | Zermatt | 2017 |  |
+| 7183 | Eggen | Zermatt | 2017 |  |
 | 7184 | Mittelzug | Zermatt | 2010 |  |
 | 7185 | Tschampenmatt | Grengiols | 2010 |  |
 | 7186 | Obers Nussböüm | Bettmeralp | 2010 |  |
-| 7187 | Halte | Mörel-Filet, Riederalp | 2010 | 2017 |
+| 7187 | Halte | Mörel-Filet, Riederalp | 2017 |  |
 | 7188 | Egga | Riederalp | 2010 |  |
 | 7190 | Bisterli | Mörel-Filet, Riederalp | 2010 |  |
 | 7192 | Wyde | Riederalp | 2010 |  |
 | 7193 | Salzgäbchnubel | Mörel-Filet, Riederalp | 2010 |  |
 | 7195 | Fure | Bitsch | 2010 |  |
-| 7197 | Sattel | Bitsch | 2010 | 2017 |
+| 7197 | Sattel | Bitsch | 2017 |  |
 | 7199 | Wasen | Bitsch | 2010 |  |
 | 7201 | Blatte | Crans-Montana, Salgesch | 2010 | 2012 |
 | 7202 | Massegga | Naters | 2010 |  |
 | 7204 | Im undere Schitter | Naters | 2010 |  |
-| 7206 | Bärde | Varen | 2010 | 2017 |
-| 7207 | Comogne | Crans-Montana | 2010 | 2017 |
+| 7206 | Bärde | Varen | 2017 |  |
+| 7207 | Comogne | Crans-Montana | 2017 |  |
 | 7209 | Baletscha | Naters | 2010 |  |
 | 7210 | Oberbann | Leuk | 2010 |  |
-| 7211 | Ober Rotafen | Guttet-Feschel, Leuk | 2010 | 2017 |
-| 7213 | Bodma | Naters | 2010 | 2017 |
+| 7211 | Ober Rotafen | Guttet-Feschel, Leuk | 2017 |  |
+| 7213 | Bodma | Naters | 2017 |  |
 | 7215 | Varen | Varen | 2010 |  |
 | 7218 | Tschachtela | Salgesch | 2010 |  |
 | 7222 | Balme | Salgesch, Varen | 2010 |  |
@@ -3780,10 +3895,10 @@ Anhang 1
 | 7227 | Dorbon | Arbaz | 2010 |  |
 | 7228 | Darnona d’en Haut | Crans-Montana | 2010 |  |
 | 7229 | Milljere | Salgesch | 2010 |  |
-| 7230 | Les Evouettes | Arbaz | 2010 | 2017 |
+| 7230 | Les Evouettes | Arbaz | 2017 |  |
 | 7231 | Seillon | Arbaz | 2010 |  |
 | 7233 | Les Condémines | Lens | 2010 | 2017 |
-| 7234 | Lens | Lens | 2010 | 2017 |
+| 7234 | Lens | Lens | 2017 |  |
 | 7235 | Rnes du Chât. d’Ayent | Ayent | 2010 |  |
 | 7239 | Ste-Madeleine | Ayent | 2010 |  |
 | 7240 | Argnoud d’en Haut | Ayent, Grimisuat | 2010 |  |
@@ -3794,7 +3909,7 @@ Anhang 1
 | 7246 | Bina | Törbel | 2010 |  |
 | 7247 | Oberi Site | Visperterminen | 2010 |  |
 | 7248 | Burgachra | Stalden, Törbel | 2010 |  |
-| 7249 | Wasserschloss | Stalden | 2010 | 2017 |
+| 7249 | Wasserschloss | Stalden | 2017 |  |
 | 7250 | Hofmatte | Törbel | 2010 |  |
 | 7253 | Coma | Mont-Noble | 2010 |  |
 | 7254 | Wäng | Törbel | 2010 |  |
@@ -3802,12 +3917,12 @@ Anhang 1
 | 7259 | Roti Flüe | Embd | 2010 |  |
 | 7260 | Bärgji | Grächen | 2010 |  |
 | 7261 | Ze Zimmeru | Staldenried | 2010 |  |
-| 7263 | Windstadel | Staldenried | 2010 | 2017 |
+| 7263 | Windstadel | Staldenried | 2017 |  |
 | 7264 | La Pirra | Vex | 2010 |  |
 | 7265 | Le Bioley | Mont-Noble | 2010 |  |
-| 7271 | Clèbes | Nendaz | 2010 | 2017 |
+| 7271 | Clèbes | Nendaz | 2017 |  |
 | 7275 | Riedwäng | St. Niklaus | 2010 |  |
-| 7277 | Prarion | Saint-Martin | 2010 | 2017 |
+| 7277 | Prarion | Saint-Martin | 2017 |  |
 | 7282 | La Crêta | Saint-Martin | 2010 | 2017 |
 | 7296 | Hannig | Saas-Grund | 2010 |  |
 | 7298 | Volovron | Evolène | 2010 |  |
@@ -3815,7 +3930,7 @@ Anhang 1
 | 7301 | Les Crouyes | Evolène | 2010 |  |
 | 7309 | La Niva | Evolène | 2010 |  |
 | 7311 | La Giette | Evolène | 2010 |  |
-| 7313 | Schalubärg | Randa | 2010 | 2017 |
+| 7313 | Schalubärg | Randa | 2017 |  |
 | 7314 | Les Chottes de l’Etoile | Evolène | 2010 |  |
 | 7315 | Les Haudères | Evolène | 2010 |  |
 | 7317 | Les Saulesses | Evolène | 2010 |  |
@@ -3844,55 +3959,55 @@ Anhang 1
 | 7380 | Dorbu | Albinen, Inden | 2010 |  |
 | 7381 | Plan de l’Ortie | Vouvry | 2010 |  |
 | 7382 | Isérables | Isérables | 2010 |  |
-| 7383 | Chanlevon | Crans-Montana, Lens | 2010 | 2017 |
-| 7384 | Ze Brunnu | Ried-Brig | 2010 | 2017 |
-| 7386 | Plan Cernet | Conthey | 2010 | 2017 |
+| 7383 | Chanlevon | Crans-Montana, Lens | 2017 |  |
+| 7384 | Ze Brunnu | Ried-Brig | 2017 |  |
+| 7386 | Plan Cernet | Conthey | 2017 |  |
 | 7387 | Oberdeisch | Lax | 2010 |  |
-| 7388 | Jaminta | Conthey | 2010 | 2017 |
+| 7388 | Jaminta | Conthey | 2017 |  |
 | 7389 | Montbas Dessus | Conthey | 2010 |  |
 | 7390 | Engi | Simplon | 2010 |  |
 | 7391 | Oberwald | Guttet-Feschel | 2010 |  |
 | 7392 | Obri Eist | Ried-Brig | 2010 | 2017 |
-| 7393 | Monteiller | Savièse | 2010 | 2017 |
-| 7395 | Dugny | Leytron | 2010 | 2017 |
+| 7393 | Monteiller | Savièse | 2017 |  |
+| 7395 | Dugny | Leytron | 2017 |  |
 | 7396 | Villette | Bagnes | 2010 |  |
 | 7397 | Mittleri Hellela | Zeneggen | 2010 |  |
 | 7399 | Sous Roux | Vouvry | 2010 |  |
 | 7400 | Faldumalp | Ferden | 2010 |  |
 | 7401 | Sengg | Ernen | 2010 |  |
-| 7402 | Rosset | Orsières | 2010 | 2017 |
+| 7402 | Rosset | Orsières | 2017 |  |
 | 7403 | Tignousa | Anniviers | 2010 |  |
 | 7405 | Rne du Chât. du Crest | Ardon | 2010 |  |
 | 7406 | Pâturage de Chanso | Troistorrents | 2010 |  |
 | 7407 | Alti Gadme | Ried-Brig | 2010 |  |
 | 7408 | Les Salaux | Fully | 2010 |  |
 | 7409 | Chanton de Reppaz | Orsières | 2010 |  |
-| 7411 | Ruchily | Arbaz, Grimisuat | 2010 | 2017 |
+| 7411 | Ruchily | Arbaz, Grimisuat | 2017 |  |
 | 7413 | Trionna | Lens | 2010 |  |
 | 7414 | Hegi | Bettmeralp | 2010 |  |
 | 7415 | Montbas Dessus | Conthey | 2010 |  |
 | 7416 | Wyssus Löüb | Ried-Brig | 2010 |  |
 | 7417 | L’Infloria | Savièse | 2010 |  |
 | 7418 | Sex de Gru | Ardon | 2010 |  |
-| 7419 | Martisbergeralp | Bettmeralp, Lax | 2010 | 2017 |
+| 7419 | Martisbergeralp | Bettmeralp, Lax | 2017 |  |
 | 7420 | Le Châtelard | Vollèges | 2010 |  |
-| 7421 | Les Maretses | Savièse | 2010 | 2017 |
+| 7421 | Les Maretses | Savièse | 2017 |  |
 | 7422 | Combère | Sembrancher | 2010 |  |
 | 7424 | Ritti | Bettmeralp | 2010 |  |
 | 7425 | Alamont | Vouvry | 2010 |  |
 | 7426 | Oberu | Guttet-Feschel | 2010 |  |
-| 7427 | La Tour | Conthey | 2010 | 2017 |
+| 7427 | La Tour | Conthey | 2017 |  |
 | 7428 | Meiggera | Lax | 2010 | 2017 |
 | 7429 | Le Nez | Conthey | 2010 |  |
 | 7430 | Pfaffmatte | Goms | 2010 |  |
 | 7434 | Sämsu | Guttet-Feschel | 2010 |  |
 | 7435 | Pro Paron | Chamoson | 2010 |  |
-| 7436 | Glarey | Savièse | 2010 | 2017 |
+| 7436 | Glarey | Savièse | 2017 |  |
 | 7437 | Guggina | Simplon | 2010 |  |
 | 7438 | Les Cleives | Chamoson | 2010 |  |
 | 7442 | Fiou | Crans-Montana | 2010 | 2017 |
 | 7443 | Les Troncs | Troistorrents | 2010 |  |
-| 7444 | Nan | Crans-Montana, Lens | 2010 | 2017 |
+| 7444 | Nan | Crans-Montana, Lens | 2017 |  |
 | 7446 | Lousine | Fully | 2010 |  |
 | 7447 | Les Cadraux | Troistorrents | 2010 |  |
 | 7448 | L’Aiguille | Saint-Maurice | 2010 |  |
@@ -3908,9 +4023,9 @@ Anhang 1
 | 7466 | Sal | Simplon | 2010 |  |
 | 7467 | Heji | Simplon | 2010 |  |
 | 7469 | Cleusette | Saillon | 2010 |  |
-| 7472 | La Lui Dessous | Conthey | 2010 | 2017 |
+| 7472 | La Lui Dessous | Conthey | 2017 |  |
 | 7473 | Les Fourches | Sembrancher | 2010 |  |
-| 7474 | Bulle | Isérables | 2010 | 2017 |
+| 7474 | Bulle | Isérables | 2017 |  |
 | 7475 | Les Foillêts | Orsières | 2010 |  |
 | 7476 | Lirschigrabu | Albinen | 2010 |  |
 | 7477 | Balma | Simplon | 2010 |  |
@@ -3918,25 +4033,25 @@ Anhang 1
 | 7481 | Les Vernasses | Icogne | 2010 |  |
 | 7483 | Champlong | Conthey, Vétroz | 2010 |  |
 | 7484 | Holzerehischer | Binn | 2010 |  |
-| 7485 | La Bâtiaz | Martigny, Martigny-Combe | 2010 | 2017 |
-| 7486 | Champroux | Isérables | 2010 | 2017 |
+| 7485 | La Bâtiaz | Martigny, Martigny-Combe | 2017 |  |
+| 7486 | Champroux | Isérables | 2017 |  |
 | 7488 | Unnerfäld | Leuk | 2010 |  |
 | 7489 | Wäng | Guttet-Feschel | 2010 |  |
 | 7490 | Les Planches | Conthey | 2010 |  |
 | 7491 | Binnegga | Ernen | 2010 |  |
-| 7492 | Rudet | Conthey | 2010 | 2017 |
+| 7492 | Rudet | Conthey | 2017 |  |
 | 7493 | Commeire | Orsières | 2010 |  |
-| 7495 | La Lui Dessus | Conthey | 2010 | 2017 |
+| 7495 | La Lui Dessus | Conthey | 2017 |  |
 | 7496 | Randonne | Fully | 2010 |  |
-| 7497 | Montbas Dessous | Conthey | 2010 | 2017 |
+| 7497 | Montbas Dessous | Conthey | 2017 |  |
 | 7499 | Chälmatta | Binn | 2010 |  |
-| 7502 | Toules | Conthey | 2010 | 2017 |
+| 7502 | Toules | Conthey | 2017 |  |
 | 7505 | Haselleen | Ferden | 2010 |  |
 | 7507 | Et. Lombardon | Ayent | 2010 |  |
-| 7508 | Le Châtelard | Crans-Montana | 2010 | 2017 |
+| 7508 | Le Châtelard | Crans-Montana | 2017 |  |
 | 7509 | Sur le Mont | Martigny-Combe | 2010 |  |
 | 7512 | Genièvre | Savièse | 2010 |  |
-| 7515 | Undre Schallberg | Ried-Brig | 2010 | 2017 |
+| 7515 | Undre Schallberg | Ried-Brig | 2017 |  |
 | 7516 | Les Planches | Saillon | 2010 |  |
 | 7518 | Schwenni | Goms | 2010 |  |
 | 7519 | Châtelard | Isérables | 2010 |  |
@@ -3950,7 +4065,7 @@ Anhang 1
 | 7536 | Levron | Vollèges | 2010 |  |
 | 7539 | Rappe | Ernen | 2010 |  |
 | 7541 | Fracette | Vionnaz | 2010 |  |
-| 7542 | Saxonne | Ayent | 2010 | 2017 |
+| 7542 | Saxonne | Ayent | 2017 |  |
 | 7543 | Cheseule | Vouvry | 2010 |  |
 | 7545 | Les Planches | Liddes | 2010 |  |
 | 7549 | La Couronne | Ardon | 2010 |  |
@@ -3964,18 +4079,18 @@ Anhang 1
 | 7561 | Les Clèves | Saxon | 2010 |  |
 | 7562 | Le Poyou | Anniviers | 2010 |  |
 | 7565 | Charmex | Dorénaz | 2010 |  |
-| 7566 | Le Sadillon | Dorénaz | 2010 | 2017 |
-| 7569 | Le Clou | Liddes | 2010 | 2017 |
+| 7566 | Le Sadillon | Dorénaz | 2017 |  |
+| 7569 | Le Clou | Liddes | 2017 |  |
 | 7572 | Plex | Collonges | 2010 |  |
 | 7574 | Les Barmes | Liddes | 2010 |  |
-| 7576 | Miex | Vouvry | 2010 | 2017 |
-| 7578 | Buitonnaz | Fully | 2010 | 2017 |
+| 7576 | Miex | Vouvry | 2017 |  |
+| 7578 | Buitonnaz | Fully | 2017 |  |
 | 7579 | Mayen | Vionnaz | 2010 |  |
 | 7581 | Ayer | Anniviers | 2010 |  |
 | 7582 | Palasuit | Liddes | 2010 |  |
 | 7584 | La Gîte | Charrat | 2010 |  |
 | 7585 | Pont de Tsarevesse | Bourg-Saint-Pierre | 2010 |  |
-| 7588 | Charrat Vison | Charrat | 2010 | 2017 |
+| 7588 | Charrat Vison | Charrat | 2017 |  |
 | 7601 | Saxé | Fully | 2010 |  |
 | 7614 | Creux Devant | Fully | 2010 |  |
 | 7617 | St-Maurice | Vérossaz | 2010 |  |
@@ -3983,7 +4098,7 @@ Anhang 1
 | 7621 | Usser Gornerli | Zermatt | 2010 |  |
 | 7626 | Liggi | Saas-Almagell | 2010 |  |
 | 7627 | Sex Riond | Conthey | 2010 |  |
-| 7629 | Oberdorf | Grengiols | 2010 | 2017 |
+| 7629 | Oberdorf | Grengiols | 2017 |  |
 | 7637 | Pas de Braye | Vionnaz | 2010 |  |
 | 7638 | Schipfe | Bitsch | 2010 |  |
 | 7639 | Lovenex | Saint-Gingolph | 2010 |  |
@@ -4016,10 +4131,10 @@ Anhang 1
 | 2764 | Mét. de Dombresson | Val-de-Ruz | 2010 |  |
 | 2765 | Le Crosat | Val-de-Ruz | 2010 |  |
 | 2767 | La Chaux d’Amin | Val-de-Ruz | 2010 |  |
-| 2773 | Les Monts Orientaux | Le Locle | 2010 |  |
+| 2773 | Les Monts Orientaux | Le Locle | 2010 | 2025 |
 | 2776 | Monthey du Haut | Le Landeron | 2010 |  |
 | 2778 | Le Chanet | Le Landeron | 2017 |  |
-| 2801 | Combes | Cressier, Le Landeron | 2010 |  |
+| 2801 | Combes | Cressier, Le Landeron | 2010 | 2025 |
 | 2806 | Brisecou | Enges | 2010 |  |
 | 2812 | La Serment | Val-de-Ruz | 2010 |  |
 | 2814 | Rochers Bruns | Val-de-Ruz | 2010 |  |
@@ -4028,7 +4143,7 @@ Anhang 1
 | 2821 | Les Rièdes | Cornaux | 2010 |  |
 | 2823 | La Goulette | Saint-Blaise | 2010 |  |
 | 2825 | Pré aux Planes | Neuchâtel | 2010 |  |
-| 2829 | La Goulette | Saint-Blaise | 2010 |  |
+| 2829 | La Goulette | Laténa | 2010 | 2025 |
 | 2835 | Petite Sagneule | Rochefort | 2010 |  |
 | 2836 | Roches de l’Ermitage | Neuchâtel | 2010 |  |
 | 2839 | Les Grattes de Vent | Rochefort | 2010 | 2017 |
@@ -4043,7 +4158,7 @@ Anhang 1
 | 2873 | Les Fontenettes Dessus | La Brévine, Val-de-Travers | 2010 |  |
 | 2885 | Petite Charbonnière | Val-de-Travers | 2010 |  |
 | 2886 | Le Loclat | Val-de-Travers | 2010 |  |
-| 2903 | Côte Bertin | Val-de-Travers | 2010 | 2017 |
+| 2903 | Côte Bertin | Val-de-Travers | 2010 | 2017/25 |
 | 2904 | Les Replans | Val-de-Travers | 2010 |  |
 | 2905 | Les Replans | Val-de-Travers | 2010 |  |
 | 2911 | La Benette | Gorgier | 2010 |  |
@@ -4089,9 +4204,11 @@ Anhang 1
 | 983 | Bois de la Pesse | Aire-la-Ville | 2010 |  |
 |  | Kanton Jura |  |  |  |
 | 3002 | Beurnevésin | Beurnevésin | 2010 |  |
+| 3003 | Pâturage des Grands Bois | Basse-Allaine | 2025 |  |
 | 3005 | Hallen | Ederswiler | 2010 |  |
 | 3006 | Pâturage de Bavelier | Movelier | 2010 |  |
 | 3008 | Vies de Roggenburg | Movelier | 2010 |  |
+| 3009 | Cras de la Bouloie | Courtedoux, Porrentruy | 2025 |  |
 | 3012 | La Réselle de Soyhières | Soyhières | 2010 |  |
 | 3014 | En Bouec | Soyhières | 2010 |  |
 | 3015 | Côte de Mai | Bourrignon, Pleigne | 2010 |  |
@@ -4100,13 +4217,16 @@ Anhang 1
 | 3020 | Creugenat | Haute-Ajoie | 2010 |  |
 | 3021 | La Grosse Fin | Soyhières | 2010 |  |
 | 3022 | Sur le Pré | Mettembert | 2010 |  |
+| 3026 | Sous la Craie | Haute-Ajoie | 2025 |  |
 | 3027 | La Ferouse | Grandfontaine | 2010 |  |
+| 3028 | Grand Bois | Haute-Ajoie | 2025 |  |
 | 3030 | Jetti | Soyhières | 2010 |  |
 | 3032 | Grangiéron | La Baroche | 2010 |  |
 | 3033 | Deuxième Vorbourg | Delémont | 2010 |  |
 | 3034 | Montgremay | La Baroche | 2010 |  |
 | 3035 | La Combe | La Baroche | 2010 |  |
 | 3037 | Haut de la Côte | Boécourt | 2010 |  |
+| 3040 | Calabri | Fontenais | 2025 |  |
 | 3041 | Roc de l’Autel | Clos du Doubs | 2010 |  |
 | 3042 | Combe Chavat Dessus | Clos du Doubs | 2010 |  |
 | 3046 | Le Moulin | Boécourt | 2010 |  |
@@ -4118,7 +4238,7 @@ Anhang 1
 | 3054 | Ocourt | Clos du Doubs | 2010 |  |
 | 3055 | Les Longennes | Boécourt | 2010 |  |
 | 3057 | St-Jean | Mervelier | 2010 |  |
-| 3058 | La Motte | Clos du Doubs | 2010 |  |
+| 3058 | La Motte | Clos du Doubs | 2010 | 2025 |
 | 3060 | Grands Prés | Courtételle | 2010 |  |
 | 3062 | La Neuve Vie | Mervelier | 2010 |  |
 | 3063 | Pâturage du Droit | Haute-Sorne | 2010 |  |
@@ -4135,7 +4255,7 @@ Anhang 1
 | 3082 | Schöneberg | Val Terbi | 2010 |  |
 | 3084 | Soubey | Soubey | 2010 |  |
 | 3087 | Chez Renaud | Val Terbi | 2010 |  |
-| 3088 | Grand Finage | Soubey | 2010 |  |
+| 3088 | Grand Finage | Soubey | 2010 | 2025 |
 | 3089 | La Boiraderie | Haute-Sorne | 2010 |  |
 | 3090 | Haut du Droit | Haute-Sorne | 2010 |  |
 | 3092 | Fin de Charrère | Haute-Sorne | 2010 |  |
@@ -4147,7 +4267,16 @@ Anhang 1
 | 3105 | Fin de la Madeleine | Les Genevez | 2010 |  |
 | 3111 | Paquoille | Clos du Doubs | 2010 |  |
 | 3112 | Hint. Rohrberg | Courroux | 2010 |  |
-| 3114 | Le Banné | Fontenais | 2017 |  |
+| 3114 | Le Banné | Fontenais | 2017 | 2025 |
+| 3123 | Grand Bois | Haute-Ajoie | 2025 |  |
+| 3125 | La Clef | Haute-Ajoie | 2025 |  |
+| 3126 | Sous les Champs Morlat | Fontenais | 2025 |  |
+| 3129 | La Côtatte | Basse-Vendline | 2025 |  |
+| 3130 | Le Pâturage de la Côte | Boncourt | 2025 |  |
+| 3131 | Sur la Côte | Fontenais | 2025 |  |
+| 3132 | Le Chandé | Coeuve, Damphreux-Lugnez | 2025 |  |
+| 3134 | Cras des Côtays | Fontenais | 2025 |  |
+| 3137 | Le Poirtchet | Haute-Ajoie | 2025 |  |
 
 Anhang 2
 
@@ -4162,6 +4291,7 @@ Anhang 2
 |  | Kanton Bern |  |  |  |
 | 5074 | Rinderberg | St. Stephan | 2010 |  |
 | 5434 | Noire Combe | Orvin, Plateau de Diesse | 2010 |  |
+| 13526 | Brächbüel | Oberbipp | 2025 |  |
 |  | Kanton Luzern |  |  |  |
 |  | *Keine Objekte* |  |  |  |
 |  | Kanton Uri |  |  |  |
@@ -4179,9 +4309,6 @@ Anhang 2
 | 1919 | Bischof | Glarus Süd | 2010 | 2017 |
 |  | Kanton Zug |  |  |  |
 |  | *Keine Objekte* |  |  |  |
-
-| Nr. | Lokalität | Gemeinde(n) | Aufnahme | Revisionen |
-|---|---|---|---|---|
 |  | Kanton Freiburg |  |  |  |
 |  | *Keine Objekte* |  |  |  |
 |  | Kanton Solothurn |  |  |  |
@@ -4205,10 +4332,12 @@ Anhang 2
 |  | Kanton Thurgau |  |  |  |
 |  | *Keine Objekte* |  |  |  |
 |  | Kanton Tessin |  |  |  |
+| 1385 | Mairano | Riviera | 2025 |  |
 | 1434 | Giovastia | Maggia | 2010 |  |
 | 1447 | Vellano | Sant’Antonio | 2010 |  |
 | 1450 | Beredo | Brissago | 2010 |  |
 | 1494 | Pré | Faido | 2010 |  |
+| 1641 | Ronco Sacch | Blenio | 2025 |  |
 |  | Kanton Waadt |  |  |  |
 |  | *Keine Objekte* |  |  |  |
 |  | Kanton Wallis |  |  |  |
@@ -4245,7 +4374,7 @@ Anhang 2
 [^2]: Eingefügt durch Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5409).
 [^3]: Fassung gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5409).
 [^4]: SR 170.512
-[^5]: www.bafu.admin.ch > Themen > Biodiversität > Fachinformationen > Massnahmen > Ökologische Infrastruktur > Biotope von nationaler Bedeutung > Trockenwiesen und -weiden
+[^5]: www.bafu.admin.ch > Themen > Biodiversität > Ökologisch wertvolle Lebensräume fördern und vernetzen > Biotope von nationaler Bedeutung > Trockenwiesen und -weiden
 [^6]: Fassung gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5409).
 [^7]: SR 451.1
 [^8]: SR 910.13
@@ -4253,5 +4382,5 @@ Anhang 2
 [^10]: Die Änderungen können unter AS 2010 283 konsultiert werden.
 [^11]: SR 451.1
 [^12]: www.bafu.admin.ch/tww
-[^13]: Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 16. Dezember 2016
-[^14]: Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 16. Dezember 2016
+[^13]: Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 6. April 2025
+[^14]: Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 6. April 2025
