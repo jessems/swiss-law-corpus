@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "406.150"
 title: "Regolamento sull'onere d'insegnamento dei docenti"
 lang: "it"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/231376/it"
+version: "2025-12-01"
+source: "https://www.lexfind.ch/tolv/256428/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19753"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 406.150
 Regolamento
 sull'onere d'insegnamento dei docenti
-(del 23 maggio 2018)
+del 23 maggio 2018 (stato 5 dicembre 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 (LORD),
@@ -428,9 +428,8 @@ Saldo orario alla fine del rapporto di impiego
 1Alla fine del rapporto d’impiego il saldo orario del docente è di regola nullo.
 Art. 11
 2Nel caso in cui il saldo fosse positivo il docente ha diritto al relativo pagamento.
-3Nel caso in cui il saldo fosse negativo il docente deve compensarlo tramite le gratifiche per
-anzianità di servizio ancora valide ma non utilizzate, il rimborso finanziario allo Stato o altre modalità
-da concordare con l’istanza designata dal Dipartimento.
+3Nel caso in cui il saldo fosse negativo il docente deve compensarlo tramite il rimborso finanziario
+allo Stato o altre modalità da concordare con l’istanza designata dal Dipartimento.4
 Rimborso spese per abilitazione scuole professionali
 1Il rimborso delle spese richiesto ai docenti che hanno beneficiato di una riduzione
 Art. 12
@@ -466,3 +465,7 @@ il 1° agosto 2018.
 Pubblicato nel BU 2018, 183.
 
 4
+
+4
+
+Cpv. modificato dal R 3.12.2025; in vigore dal 5.12.2025 - BU 2025, 332.
