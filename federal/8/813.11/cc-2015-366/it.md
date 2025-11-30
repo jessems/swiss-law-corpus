@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Ordinanza del 5 giugno 2015 sulla protezione contro le sostanze e i preparati pericolosi (Ordinanza sui prodotti chimici, OPChim)"
 short: "OPChim"
 lang: "it"
-version: "2025-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20250901/it/xml/fedlex-data-admin-ch-eli-cc-2015-366-20250901-it-xml-1.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2015-366-20251201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione contro le sostanze e i preparati pericolosi
 
 (Ordinanza sui prodotti chimici, OPChim)
 
-del 5 giugno 2015 (Stato 1° settembre 2025)
+del 5 giugno 2015 (Stato 1° dicembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -37,13 +37,13 @@ La presente ordinanza disciplina:
 - c. l’utilizzazione di sostanze e preparati che potrebbero mettere in pericolo l’essere umano o l’ambiente;
 - d. il trattamento di dati su sostanze e preparati da parte delle autorità d’esecuzione.
 
-<sup>2</sup> La presente ordinanza si applica ai biocidi e ai loro principi attivi nonché ai prodotti fitosanitari, ai loro principi attivi e ai loro coformulanti quando alla stessa rinvia l’ordinanza del 18 maggio 2005[^7] sui biocidi o l’ordinanza del 12 maggio 2010[^8] sui prodotti fitosanitari.
+<sup>2</sup> La presente ordinanza si applica ai biocidi e alle loro sostanze attive nonché ai prodotti fitosanitari, alle loro sostanze attive e ai loro coformulanti quando alla stessa rinvia l’ordinanza del 18 maggio 2005[^7] sui biocidi o l’ordinanza del 20 agosto 2025[^8] sui prodotti fitosanitari.[^9]
 
-<sup>2bis</sup> La presente ordinanza si applica ai prodotti del tabacco e alle sigarette elettroniche ai sensi dell’articolo 3 lettere a–f della legge del 1° ottobre 2021[^9] sui prodotti del tabacco nonché ai prodotti simili ad essi equiparati in virtù dell’articolo 3 dell’ordinanza del 28 agosto 2024[^10] sui prodotti del tabacco (OPTab) quando alla stessa rinvia l’OPTab.[^11]
+<sup>2bis</sup> La presente ordinanza si applica ai prodotti del tabacco e alle sigarette elettroniche ai sensi dell’articolo 3 lettere a–f della legge del 1° ottobre 2021[^10] sui prodotti del tabacco nonché ai prodotti simili ad essi equiparati in virtù dell’articolo 3 dell’ordinanza del 28 agosto 2024[^11] sui prodotti del tabacco (OPTab) quando alla stessa rinvia l’OPTab.[^12]
 
 <sup>3</sup> La presente ordinanza si applica a sostanze e preparati radioattivi per quanto non si tratti di effetti dovuti alla loro radiazione radioattiva.
 
-<sup>4</sup> Ai prodotti cosmetici ai sensi dell’articolo 53 capoverso 1 dell’ordinanza del 16 dicembre 2016[^12] sulle derrate alimentari e gli oggetti d’uso sotto forma di prodotti finiti destinati a utilizzatori privati o professionali si applicano esclusivamente gli articoli 5–7 e 81, ma solo per quanto concerne la protezione dell’ambiente nonché la classificazione e la valutazione circa la pericolosità per l’ambiente.[^13]
+<sup>4</sup> Ai prodotti cosmetici ai sensi dell’articolo 53 capoverso 1 dell’ordinanza del 16 dicembre 2016[^13] sulle derrate alimentari e gli oggetti d’uso sotto forma di prodotti finiti destinati a utilizzatori privati o professionali si applicano esclusivamente gli articoli 5–7 e 81, ma solo per quanto concerne la protezione dell’ambiente nonché la classificazione e la valutazione circa la pericolosità per l’ambiente.[^14]
 
 <sup>5</sup>
 
@@ -52,16 +52,16 @@ La presente ordinanza non si applica:
 - a. al trasporto di sostanze e preparati su strada, per ferrovia, per via navigabile o aerea e attraverso impianti di trasporto in condotta, eccettuato l’articolo 10 capoverso 1 lettera b;
 - b. al transito di sostanze e preparati sotto controllo doganale, sempre che non siano oggetto di lavorazione o trasformazione durante il transito;
 - c.
-  alle sostanze e ai preparati sotto forma dei seguenti prodotti finiti destinati agli utilizzatori privati e professionali: [^14]
-  - 1.[^15] derrate alimentari secondo l’articolo 4 della legge del 20 giugno 2014[^16] sulle derrate alimentari (LDerr),
-  - 2. medicamenti secondo l’articolo 4 capoverso 1 lettera a e dispositivi medici secondo l’articolo 4 capoverso 1 lettera b della legge del 15 dicembre 2000[^17] sugli agenti terapeutici,
-  - 3. alimenti per animali ai sensi dell’articolo 3 capoverso 1 dell’ordinanza del 26 ottobre 2011[^18] sugli alimenti per animali;
-- d. alle armi e alle munizioni secondo l’articolo 4 capoversi 1 e 5 della legge del 20 giugno 1997[^19] sulle armi;
+  alle sostanze e ai preparati sotto forma dei seguenti prodotti finiti destinati agli utilizzatori privati e professionali: [^15]
+  - 1.[^16] derrate alimentari secondo l’articolo 4 della legge del 20 giugno 2014[^17] sulle derrate alimentari (LDerr),
+  - 2. medicamenti secondo l’articolo 4 capoverso 1 lettera a e dispositivi medici secondo l’articolo 4 capoverso 1 lettera b della legge del 15 dicembre 2000[^18] sugli agenti terapeutici,
+  - 3. alimenti per animali ai sensi dell’articolo 3 capoverso 1 dell’ordinanza del 26 ottobre 2011[^19] sugli alimenti per animali;
+- d. alle armi e alle munizioni secondo l’articolo 4 capoversi 1 e 5 della legge del 20 giugno 1997[^20] sulle armi;
 - e. alle sostanze, ai preparati e agli oggetti considerati rifiuti ai sensi dell’articolo 7 capoverso 6 LPAmb.
 
-<sup>6</sup> Alle sostanze e ai preparati importati che sono esclusivamente rietichettati ed esportati senza altre modifiche si applicano gli articoli 57, 62 e 67.[^20]
+<sup>6</sup> Alle sostanze e ai preparati importati che sono esclusivamente rietichettati ed esportati senza altre modifiche si applicano gli articoli 57, 62 e 67.[^21]
 
-<sup>7</sup> Alle sostanze e ai preparati pericolosi esportati si applica inoltre l’ordinanza PIC del 10 novembre 2004[^21].[^22]
+<sup>7</sup> Alle sostanze e ai preparati pericolosi esportati si applica inoltre l’ordinanza PIC del 10 novembre 2004[^22].[^23]
 
 ###### Art. 2 Definizioni e diritto applicabile
 
@@ -73,14 +73,14 @@ Ai fini di una precisazione rispetto alla LPChim, nella presente ordinanza si in
 - b.
   *fabbricante*:
   - 1. ogni persona fisica o giuridica avente il domicilio, la sede sociale o una succursale in Svizzera che, a titolo professionale o commerciale, fabbrica, ottiene o importa sostanze, preparati od oggetti,
-  - 2.[^23]
+  - 2.[^24]
     per fabbricante si intende anche chi acquista sostanze, preparati od oggetti in Svizzera e, a titolo commerciale, li fornisce in una composizione invariata:
     - – con un nome proprio e senza indicare il nome del fabbricante originario,
     - – con un nome commerciale proprio,
     - – in un imballaggio diverso da quello previsto dal fabbricante originario,
     - – per un altro impiego, oppure
     - – in un luogo, la cui lingua ufficiale non è stata utilizzata dal fabbricante originario per formulare l’etichettatura secondo l’articolo 10 capoverso 3 lettera b,
-  - 3.[^24] è fabbricante esclusivo la persona che fa fabbricare una sostanza, un preparato o un oggetto da un terzo in Svizzera e ha il domicilio, la sede sociale o una succursale in Svizzera; se tale persona non ha il domicilio, la sede sociale o una succursale in Svizzera, il fabbricante esclusivo è il terzo.
+  - 3.[^25] è fabbricante esclusivo la persona che fa fabbricare una sostanza, un preparato o un oggetto da un terzo in Svizzera e ha il domicilio, la sede sociale o una succursale in Svizzera; se tale persona non ha il domicilio, la sede sociale o una succursale in Svizzera, il fabbricante esclusivo è il terzo.
 
 <sup>2</sup>
 
@@ -97,9 +97,9 @@ Nella presente ordinanza si intende inoltre per:
 - c. *commerciante*: ogni persona fisica o giuridica che acquista sostanze, preparati od oggetti in Svizzera e, a titolo commerciale, li fornisce invariati;
 - d. *rappresentante esclusivo:* una persona fisica o giuridica autorizzata da un fabbricante con domicilio o sede sociale all’estero a notificare una sostanza in Svizzera e che rappresenta più importatori da essa nominati;
 - e. *oggetto:* prodotto composto di una o più sostanze o preparati che durante la fabbricazione riceve una forma specifica, una superficie specifica o un aspetto specifico che ne determina la funzione finale in misura maggiore rispetto alla composizione chimica;
-- f. [^25]
-  *vecchia sostanza*: sostanza registrata ai sensi dell’articolo 5 del regolamento (CE) n. 1907/2006 (regolamento UE-REACH)[^26], fatta eccezione per le sostanze che:
-  - 1.[^27] sono immesse sul mercato in quantità superiori rispetto a quelle registrate nello Spazio economico europeo (SEE), oppure
+- f. [^26]
+  *vecchia sostanza*: sostanza registrata ai sensi dell’articolo 5 del regolamento (CE) n. 1907/2006 (regolamento UE-REACH)[^27], fatta eccezione per le sostanze che:
+  - 1.[^28] sono immesse sul mercato in quantità superiori rispetto a quelle registrate nello Spazio economico europeo (SEE), oppure
   - 2. sono registrate esclusivamente come sostanze intermedie sempreché non siano sostanze monomeriche;
 - g.
   *polimero:* una sostanza composta di molecole caratterizzate dalla sequenza di uno o più tipi di unità monomeriche che:
@@ -115,17 +115,17 @@ Nella presente ordinanza si intende inoltre per:
 - o. *scenario d’esposizione:* l’insieme delle condizioni, comprese le condizioni d’impiego e le misure di gestione dei rischi, che descrivono il modo in cui la sostanza è fabbricata o impiegata durante il suo ciclo di vita e il modo in cui il fabbricante controlla o raccomanda agli utilizzatori professionali di controllare l’esposizione dell’essere umano e dell’ambiente; uno scenario d’esposizione può anche coprire un processo o un impiego specifico o più processi o impieghi specifici, se del caso;
 - p. *classe di pericolo:* la natura del pericolo fisico, del pericolo per la salute dell’essere umano o del pericolo per l’ambiente;
 - q. *nanomateriale:* materiale contenente particelle allo stato libero, aggregato o agglomerato, in cui una o più dimensioni esterne siano comprese fra 1 nm e 100 nm o un materiale che presenta un rapporto superficie specifica-volume superiore a 60 m<sup>2</sup>/cm<sup>3</sup>; un materiale è considerato nanomateriale soltanto quando è fabbricato specificatamente per sfruttarne le proprietà risultanti dalle dette dimensioni esterne della particella contenuta o dal rapporto superficie specifica-volume del materiale; i fullereni, i fiocchi di grafene e i nanotubi di carbonio a parete singola con una o più dimensioni esterne inferiori a 1 nm sono considerati nanomateriali;
-- r.[^28] *sostanze coloranti:* sostanze e preparati che contengono essenzialmente coloranti, pigmenti coloranti e pigmenti a effetto aggiunti esclusivamente ai fini della colorazione o della creazione di effetti.
+- r.[^29] *sostanze coloranti:* sostanze e preparati che contengono essenzialmente coloranti, pigmenti coloranti e pigmenti a effetto aggiunti esclusivamente ai fini della colorazione o della creazione di effetti.
 
 <sup>3</sup> Per il rimanente, nella presente ordinanza si utilizzano ai sensi della LPChim i termini impiegati in maniera divergente nelle leggi che reggono la presente ordinanza.
 
-<sup>4</sup> Si applicano le equivalenze terminologiche tra il regolamento UE-REACH, il regolamento (CE) n. 1272/2008 (regolamento UE-CLP)[^29], la direttiva 75/324/CEE[^30] e la presente ordinanza conformemente all’allegato 1 numero 1.[^31]
+<sup>4</sup> Si applicano le equivalenze terminologiche tra il regolamento UE-REACH, il regolamento (CE) n. 1272/2008 (regolamento UE-CLP)[^30], la direttiva 75/324/CEE[^31] e la presente ordinanza conformemente all’allegato 1 numero 1.[^32]
 
-<sup>5</sup> Là dove la presente ordinanza rinvia a disposizioni del regolamento UE-REACH, del regolamento UE-CLP o della direttiva 75/324/CEE che, a loro volta, rinviano ad altre disposizioni dei suddetti atti normativi, si applicano anche queste altre disposizioni; in tal caso si applica la versione stabilita nella nota a piè di pagina del capoverso 2 lettera f rispettivamente del capoverso 4 dell’atto normativo UE interessato o, in caso di rimando agli allegati del regolamento UE-CLP o del regolamento UE-REACH, si applica la versione stabilita nell’allegato 2 numero 1 rispettivamente nell’allegato 4 numero 3. Fanno eccezione i rinvii successivi alle disposizioni del regolamento UE-REACH e del regolamento UE-CLP secondo l’allegato 1 numero 2; in questo caso si applicano le disposizioni svizzere menzionate nell’allegato 1 numero 2.[^32]
+<sup>5</sup> Là dove la presente ordinanza rinvia a disposizioni del regolamento UE-REACH, del regolamento UE-CLP o della direttiva 75/324/CEE che, a loro volta, rinviano ad altre disposizioni dei suddetti atti normativi, si applicano anche queste altre disposizioni; in tal caso si applica la versione stabilita nella nota a piè di pagina del capoverso 2 lettera f rispettivamente del capoverso 4 dell’atto normativo UE interessato o, in caso di rimando agli allegati del regolamento UE-CLP o del regolamento UE-REACH, si applica la versione stabilita nell’allegato 2 numero 1 rispettivamente nell’allegato 4 numero 3. Fanno eccezione i rinvii successivi alle disposizioni del regolamento UE-REACH e del regolamento UE-CLP secondo l’allegato 1 numero 2; in questo caso si applicano le disposizioni svizzere menzionate nell’allegato 1 numero 2.[^33]
 
 <sup>6</sup> Là dove la presente ordinanza rinvia a disposizioni del regolamento UE-REACH o del regolamento UE-CLP che, a loro volta, rinviano ad altre disposizioni del diritto dell’UE, al posto di queste disposizioni del diritto dell’UE si applica il diritto svizzero menzionato nell’allegato 1 numero 3 si applica.
 
-<sup>7</sup> Per l’immissione sul mercato di sostanze e preparati il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, sono fatte salve le disposizioni dell’ordinanza di Nagoya dell’11 dicembre 2015[^33].[^34]
+<sup>7</sup> Per l’immissione sul mercato di sostanze e preparati il cui sviluppo si basa sull’utilizzazione di risorse genetiche o sulle conoscenze tradizionali a esse associate, sono fatte salve le disposizioni dell’ordinanza di Nagoya dell’11 dicembre 2015[^34].[^35]
 
 ###### Art. 3 Sostanze e preparati pericolosi
 
@@ -133,7 +133,7 @@ Le sostanze e i preparati sono considerati pericolosi se soddisfano i criteri di
 
 ###### Art. 4 Persistenza, bioaccumulo e tossicità
 
-<sup>1</sup> Sono considerate *persistenti, bioaccumulabili e tossiche (PBT)* le sostanze che soddisfano i criteri definiti nell’allegato XIII punti 1.1.1–1.1.3 del regolamento UE-REACH[^35].
+<sup>1</sup> Sono considerate *persistenti, bioaccumulabili e tossiche (PBT)* le sostanze che soddisfano i criteri definiti nell’allegato XIII punti 1.1.1–1.1.3 del regolamento UE-REACH[^36].
 
 <sup>2</sup> Sono considerate *molto* *persistenti e molto bioaccumulabili (vPvB)* le sostanze che soddisfano i criteri definiti nell’allegato XIII punti 1.2.1–1.2.2 del regolamento UE-REACH.
 
@@ -159,7 +159,7 @@ Le sostanze e i preparati sono considerati pericolosi se soddisfano i criteri di
 
 ###### Art. 6 Classificazione delle sostanze
 
-<sup>1</sup> Il fabbricante di una sostanza procede alla classificazione secondo gli articoli 5, 7–13 e 15 del regolamento UE-CLP[^36].
+<sup>1</sup> Il fabbricante di una sostanza procede alla classificazione secondo gli articoli 5, 7–13 e 15 del regolamento UE-CLP[^37].
 
 <sup>2</sup> Se per una sostanza è stabilita una classificazione armonizzata in base alla versione determinante dell’allegato VI del regolamento UE-CLP di cui all’allegato 2 numero 1, il fabbricante deve procedere alla classificazione di questa sostanza anche secondo l’articolo 4 capoverso 3 del regolamento UE-CLP.
 
@@ -168,23 +168,23 @@ Le sostanze e i preparati sono considerati pericolosi se soddisfano i criteri di
 La classificazione ha luogo:
 
 - a. per le vecchie sostanze: in base ai dati acquisiti secondo l’articolo 5 capoverso 4;
-- b.[^37] per le nuove sostanze: in base ai dati di cui all’articolo 5 capoverso 4 e ai dati del fascicolo tecnico secondo l’articolo 27 capoverso 2 lettera b.
+- b.[^38] per le nuove sostanze: in base ai dati di cui all’articolo 5 capoverso 4 e ai dati del fascicolo tecnico secondo l’articolo 27 capoverso 2 lettera b.
 
 <sup>4</sup> Il Dipartimento federale dell’interno (DFI) può, d’intesa con il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) e il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR), stabilire una classificazione armonizzata di determinate classi di pericolo di una sostanza e la corrispondente etichettatura, se l’allegato VI del regolamento UE-CLP nella versione determinante di cui all’allegato 2 numero 1, non contiene una classificazione armonizzata delle classi di pericolo in questione.
 
 ###### Art. 7 Classificazione di preparati
 
-Il fabbricante di un preparato procede alla classificazione secondo gli articoli 6–15 del regolamento UE-CLP[^38].
+Il fabbricante di un preparato procede alla classificazione secondo gli articoli 6–15 del regolamento UE-CLP[^39].
 
 ### Sezione 3: Imballaggio ed etichettatura di sostanze e preparati
 
 ###### Art. 8 Imballaggio
 
-Il fabbricante che mette a disposizione o fornisce a terzi sostanze pericolose o preparati pericolosi deve imballarli secondo l’articolo 35 del regolamento UE-CLP[^39].
+Il fabbricante che mette a disposizione o fornisce a terzi sostanze pericolose o preparati pericolosi deve imballarli secondo l’articolo 35 del regolamento UE-CLP[^40].
 
 ###### Art. 9 Imballaggio di generatori aerosol
 
-Ai generatori aerosol che non rientrano nel campo d’applicazione della LDerr[^40] si applicano, oltre alle prescrizioni d’imballaggio della presente ordinanza, gli articoli 1 e 2, nonché i punti 2.1, 2.3, 3, 4, 5 e 6 dell’allegato della direttiva 75/324/CEE[^41].
+Ai generatori aerosol che non rientrano nel campo d’applicazione della LDerr[^41] si applicano, oltre alle prescrizioni d’imballaggio della presente ordinanza, gli articoli 1 e 2, nonché i punti 2.1, 2.3, 3, 4, 5 e 6 dell’allegato della direttiva 75/324/CEE[^42].
 
 ###### Art. 10 Etichettatura
 
@@ -192,7 +192,7 @@ Ai generatori aerosol che non rientrano nel campo d’applicazione della LDerr[^
 
 Il fabbricante che mette a disposizione o fornisce a terzi sostanze pericolose o preparati pericolosi deve etichettarli secondo le seguenti disposizioni:
 
-- a.[^42] gli articoli 17 paragrafo 1, 18 salvo il paragrafo 2 ultimo periodo, 19–23, 25 paragrafi 1, 3 e 4, 26–28, 29 paragrafi 1–4, 31 e 32 paragrafi 1–5 del regolamento UE-CLP[^43];
+- a.[^43] gli articoli 17 paragrafo 1, 18 salvo il paragrafo 2 ultimo periodo, 19–23, 25 paragrafi 1, 3 e 4, 26–28, 29 paragrafi 1–4, 31 e 32 paragrafi 1–5 del regolamento UE-CLP[^44];
 - b. le prescrizioni di etichettatura degli imballaggi esterni, degli imballaggi interni e degli imballaggi unici secondo l’articolo 33 del regolamento <br> UE-CLP.
 
 <sup>2</sup> I preparati che presentano rischi particolari menzionati nell’articolo 4 paragrafo 7 del regolamento UE-CLP devono essere etichettati anche secondo l’articolo 25 paragrafo 6 del regolamento UE-CLP.
@@ -202,29 +202,29 @@ Il fabbricante che mette a disposizione o fornisce a terzi sostanze pericolose o
 Oltre ai capoversi 1 e 2, l’etichettatura deve adempiere i seguenti requisiti:
 
 - a. deve recare il nome, l’indirizzo e il numero di telefono del fabbricante;
-- b.[^44] deve essere formulata in almeno una lingua ufficiale del luogo in cui la sostanza o il preparato è fornito a utilizzatori privati o professionali: d’intesa con singoli utilizzatori professionali, le sostanze o i preparati loro forniti possono essere etichettati in un’altra lingua ufficiale o in inglese;
-- c. se si utilizzano più lingue di quelle prescritte alla lettera b, le informazioni devono essere riportate in tutte le lingue utilizzate.[^45]
+- b.[^45] deve essere formulata in almeno una lingua ufficiale del luogo in cui la sostanza o il preparato è fornito a utilizzatori privati o professionali: d’intesa con singoli utilizzatori professionali, le sostanze o i preparati loro forniti possono essere etichettati in un’altra lingua ufficiale o in inglese;
+- c. se si utilizzano più lingue di quelle prescritte alla lettera b, le informazioni devono essere riportate in tutte le lingue utilizzate.[^46]
 
 <sup>3bis</sup>
 
-Qualora le sostanze o i preparati siano importati da uno Stato membro dello SEE, sull’etichetta il nome del fabbricante può essere sostituito dal nome della persona responsabile dell’immissione sul mercato nello SEE, se tali sostanze o preparati:[^46]
+Qualora le sostanze o i preparati siano importati da uno Stato membro dello SEE, sull’etichetta il nome del fabbricante può essere sostituito dal nome della persona responsabile dell’immissione sul mercato nello SEE, se tali sostanze o preparati:[^47]
 
 - a. non sono destinati a essere forniti a utilizzatori privati; oppure
-- b. sono forniti a utilizzatori privati, sono contenuti in un imballaggio interno in porzioni non superiori a 125 ml o g e l’imballaggio esterno reca il nome, l’indirizzo e il numero di telefono del fabbricante.[^47]
+- b. sono forniti a utilizzatori privati, sono contenuti in un imballaggio interno in porzioni non superiori a 125 ml o g e l’imballaggio esterno reca il nome, l’indirizzo e il numero di telefono del fabbricante.[^48]
 
 <sup>4</sup> Se sono necessari ulteriori elementi dell’etichettatura che risultano dalle prescrizioni di altri atti legislativi, essi sono indicati nella sezione riservata alle informazioni supplementari secondo l’articolo 25 del regolamento UE-CLP.
 
-<sup>5</sup> Se il nome della nomenclatura IUPAC[^48] supera i 100 caratteri, può essere impiegato uno degli altri nomi, purché l’annuncio di cui all’articolo 49 contenga sia il nome figurante nella nomenclatura IUPAC sia l’altro nome impiegato.
+<sup>5</sup> Se il nome della nomenclatura IUPAC[^49] supera i 100 caratteri, può essere impiegato uno degli altri nomi, purché l’annuncio di cui all’articolo 49 contenga sia il nome figurante nella nomenclatura IUPAC sia l’altro nome impiegato.
 
 <sup>6</sup> I requisiti di cui al capoverso 1 sono considerati adempiuti se gli imballaggi interni sono etichettati prima o immediatamente dopo la rimozione dell’imballaggio per il trasporto. La responsabilità per l’imballaggio e l’etichettatura permane al fabbricante.
 
-###### Art. 10a[^49] Lingue ufficiali
+###### Art. 10a[^50] Lingue ufficiali
 
 Sono lingue ufficiali il tedesco, il francese e l’italiano.
 
 ###### Art. 11 Etichettatura di generatori aerosol
 
-<sup>1</sup> Ai generatori aerosol che non rientrano nel campo d’applicazione della LDerr[^50] si applicano, oltre alle prescrizioni di etichettatura della presente ordinanza, gli articoli 1, 2 e 8 paragrafi 1 e 1*a*, nonché i punti 1.8, 1.9 e 1.10, la disposizione introduttiva del punto 2 e i punti 2.2 e 2.3 dell’allegato della direttiva 75/324/CEE[^51].[^52]
+<sup>1</sup> Ai generatori aerosol che non rientrano nel campo d’applicazione della LDerr[^51] si applicano, oltre alle prescrizioni di etichettatura della presente ordinanza, gli articoli 1, 2 e 8 paragrafi 1 e 1*a*, nonché i punti 1.8, 1.9 e 1.10, la disposizione introduttiva del punto 2 e i punti 2.2 e 2.3 dell’allegato della direttiva 75/324/CEE[^52].[^53]
 
 <sup>2</sup> Sui generatori di aerosol considerati non pericolosi ai sensi dell’articolo 3 della presente ordinanza devono figurare il nome e l’indirizzo del fabbricante. Se un tale generatore aerosol è importato da uno Stato membro dello SEE, il nome del fabbricante può essere sostituito dal nome della persona responsabile dell’immissione sul mercato nello SEE.
 
@@ -236,13 +236,13 @@ L’organo di notifica può, d’intesa con i servizi di valutazione, concedere 
 
 - a. gli imballaggi sono troppo piccoli o altrimenti non adatti a un’etichettatura conforme all’articolo 10;
 - b. le sostanze o i preparati sono forniti in una quantità talmente piccola che tenendo conto delle caratteristiche di pericolo non presentano alcun rischio per l’essere umano o l’ambiente; oppure
-- c. le sostanze o i preparati non rientrano nel campo d’applicazione del regolamento UE-CLP[^53].
+- c. le sostanze o i preparati non rientrano nel campo d’applicazione del regolamento UE-CLP[^54].
 
 <sup>2</sup> Emana una decisione su domanda motivata o una decisione di portata generale.
 
 <sup>3</sup> Stabilisce un elenco di deroghe ammesse e lo pubblica nel suo sito Internet.
 
-###### Art. 13[^54]
+###### Art. 13[^55]
 
 ###### Art. 14 Impiego di un nome chimico alternativo
 
@@ -260,9 +260,9 @@ Il fabbricante di un preparato può impiegare un nome chimico alternativo per un
 Qualora l’Agenzia europea per le sostanze chimiche abbia autorizzato una denominazione chimica alternativa secondo l’articolo 24 del regolamento UE-CLP, il suo impiego è considerato autorizzato in Svizzera dal momento in cui l’organo di notifica ha preso atto dei seguenti documenti e dati:
 
 - a. decisione dell’Agenzia europea per le sostanze chimiche;
-- b. dati relativi all’identità della sostanza conformemente all’articolo 49 lettera c numeri 1–3.[^55]
+- b. dati relativi all’identità della sostanza conformemente all’articolo 49 lettera c numeri 1–3.[^56]
 
-<sup>3bis</sup> Qualora nell’uso della denominazione chimica vengano utilizzati secondo l’articolo 18 paragrafo 2 lettera b del regolamento UE-CLP la denominazione e il numero di identificazione che figurano nell’inventario delle classificazioni e delle etichettature secondo l’articolo 42 del regolamento UE-CLP deve essere presentata, su richiesta dell’organo di notifica, l’identità della sostanza conformemente all’allegato VI sezioni 2.1–2.3 del regolamento UE-REACH[^56].[^57]
+<sup>3bis</sup> Qualora nell’uso della denominazione chimica vengano utilizzati secondo l’articolo 18 paragrafo 2 lettera b del regolamento UE-CLP la denominazione e il numero di identificazione che figurano nell’inventario delle classificazioni e delle etichettature secondo l’articolo 42 del regolamento UE-CLP deve essere presentata, su richiesta dell’organo di notifica, l’identità della sostanza conformemente all’allegato VI sezioni 2.1–2.3 del regolamento UE-REACH[^57].[^58]
 
 <sup>4</sup>
 
@@ -279,9 +279,9 @@ L’impiego di un nome chimico alternativo di una sostanza può essere richiesta
 Il fabbricante e gli utilizzatori professionali della stessa catena di distribuzione possono impiegare senza autorizzazione un nome chimico alternativo durante i primi sei anni successivi:
 
 - a. all’annuncio, alla comunicazione o alla notifica di una nuova sostanza;
-- b. alla registrazione di una sostanza che rientra nel disciplinamento dell’articolo 119 paragrafo 2 lettera f del regolamento UE-REACH e per la quale all’organo di notifica vengono presentati la prova dell’avvenuta registrazione e i dati relativi all’identità della sostanza conformemente all’articolo 49 lettera c numeri 1–3.[^58]
+- b. alla registrazione di una sostanza che rientra nel disciplinamento dell’articolo 119 paragrafo 2 lettera f del regolamento UE-REACH e per la quale all’organo di notifica vengono presentati la prova dell’avvenuta registrazione e i dati relativi all’identità della sostanza conformemente all’articolo 49 lettera c numeri 1–3.[^59]
 
-<sup>7</sup> Se entro il periodo di cui al capoverso 6 non è stata presentata una domanda per l’impiego di un nome chimico alternativo, né una decisione dell’Agenzia europea per le sostanze chimiche e i dati di cui al capoverso 3, dopo la scadenza di tale periodo deve essere utilizzata la denominazione chimica di cui all’articolo 18 paragrafo 2 del regolamento UE-CLP.[^59]
+<sup>7</sup> Se entro il periodo di cui al capoverso 6 non è stata presentata una domanda per l’impiego di un nome chimico alternativo, né una decisione dell’Agenzia europea per le sostanze chimiche e i dati di cui al capoverso 3, dopo la scadenza di tale periodo deve essere utilizzata la denominazione chimica di cui all’articolo 18 paragrafo 2 del regolamento UE-CLP.[^60]
 
 ###### Art. 15 Domanda di impiego di un nome chimico alternativo
 
@@ -295,7 +295,7 @@ La domanda deve recare:
 - b.
   i seguenti dati relativi alle sostanze la cui identità deve essere mantenuta segreta nel quadro dell’etichettatura:
   - 1. il nome chimico,
-  - 2. il numero stabilito dal Chemical Abstract Service (n. CAS)[^60],
+  - 2. il numero stabilito dal Chemical Abstract Service (n. CAS)[^61],
   - 3. il numero CE;
 - c. il nome sostitutivo della sostanza;
 - d. i motivi della domanda;
@@ -309,11 +309,11 @@ La domanda deve recare:
 
 <sup>3</sup> L’organo di notifica decide in merito alla domanda d’intesa con i servizi di valutazione.
 
-###### Art. 15a[^61] Identificatore unico di formula
+###### Art. 15a[^62] Identificatore unico di formula
 
 <sup>1</sup> Quando immette sul mercato un preparato classificato come pericoloso a causa dei pericoli fisici o per la salute che comporta, il fabbricante deve attribuirgli un identificatore unico di formula (UFI).
 
-<sup>2</sup> Il fabbricante deve generare l’UFI con il sistema elettronico messo a disposizione dall’organo di notifica. La generazione dell’UFI nel sistema elettronico non è necessaria se risulta che il preparato è già provvisto di un UFI generato in base al regolamento (UE) CLP[^62].
+<sup>2</sup> Il fabbricante deve generare l’UFI con il sistema elettronico messo a disposizione dall’organo di notifica. La generazione dell’UFI nel sistema elettronico non è necessaria se risulta che il preparato è già provvisto di un UFI generato in base al regolamento (UE) CLP[^63].
 
 <sup>3</sup>
 
@@ -330,7 +330,7 @@ L’UFI deve essere stampato o apposto in modo chiaramente visibile, leggibile e
 
 ###### Art. 16 Obbligo di elaborare uno scenario di esposizione
 
-<sup>1</sup> Il fabbricante di una vecchia sostanza[^63] che soddisfa i criteri di cui all’articolo 14 paragrafo 4 del regolamento UE-REACH[^64] e che è fornita in quanto tale a terzi in una quantità pari o superiore a 10 tonnellate all’anno deve elaborare per ogni impiego identificato della sostanza uno scenario d’esposizione.
+<sup>1</sup> Il fabbricante di una vecchia sostanza[^64] che soddisfa i criteri di cui all’articolo 14 paragrafo 4 del regolamento UE-REACH[^65] e che è fornita in quanto tale a terzi in una quantità pari o superiore a 10 tonnellate all’anno deve elaborare per ogni impiego identificato della sostanza uno scenario d’esposizione.
 
 <sup>2</sup> Chi acquista una sostanza per la quale sono stati elaborati scenari d’esposizione e la fornisce a terzi a titolo commerciale, in quanto tale o in un preparato, in una quantità pari o superiore a una tonnellata all’anno, per un impiego non descritto nella scheda di dati di sicurezza, deve elaborare uno scenario d’esposizione per questo impiego.
 
@@ -344,7 +344,7 @@ Il capoverso 2 non si applica se:
 
 ###### Art. 17 Requisiti per l’elaborazione degli scenari d’esposizione
 
-Gli scenari d’esposizione devono essere elaborati secondo le disposizioni dell’allegato I sezione 5.1 del regolamento UE-REACH[^65].
+Gli scenari d’esposizione devono essere elaborati secondo le disposizioni dell’allegato I sezione 5.1 del regolamento UE-REACH[^66].
 
 ###### Art. 18 Scopo della scheda di dati di sicurezza
 
@@ -355,14 +355,14 @@ La scheda di dati di sicurezza serve a fare in modo che gli utilizzatori profess
 Se vi è un obbligo di consegna secondo l’articolo 21, il fabbricante deve redigere una scheda di dati di sicurezza per le sostanze e i preparati seguenti:
 
 - a. sostanze e preparati pericolosi;
-- b.[^66] sostanze PBT o vPvB;
+- b.[^67] sostanze PBT o vPvB;
 - c. sostanze che figurano nell’allegato 3;
 - d.
   preparati che non sono pericolosi ai sensi dell’articolo 3 e che contengono almeno una delle sostanze seguenti:
   - 1. una sostanza pericolosa per la salute o per l’ambiente in un’unica concentrazione pari o superiore all’1,0 per cento del peso (preparati non gassosi) o allo 0,2 per cento del volume (preparati gassosi),
-  - 2.[^67] una sostanza cancerogena di categoria 2, una sostanza tossica per la riproduzione di categoria 1A, 1B o 2, un sensibilizzante della pelle di categoria 1, un sensibilizzante delle vie respiratorie di categoria 1, una sostanza avente effetti sull’allattamento o attraverso l’allattamento oppure una sostanza PBT o vPvB in una concentrazione individuale pari o superiore allo 0,1 per cento in peso,
+  - 2.[^68] una sostanza cancerogena di categoria 2, una sostanza tossica per la riproduzione di categoria 1A, 1B o 2, un sensibilizzante della pelle di categoria 1, un sensibilizzante delle vie respiratorie di categoria 1, una sostanza avente effetti sull’allattamento o attraverso l’allattamento oppure una sostanza PBT o vPvB in una concentrazione individuale pari o superiore allo 0,1 per cento in peso,
   - 3. una sostanza che figura nell’allegato 3 in un’unica concentrazione pari o superiore allo 0,1 per cento del peso,
-  - 4.[^68] una sostanza per la quale è stabilito un valore limite d’esposizione sul luogo di lavoro nelle direttive 2000/39/CE[^69], 2006/15/CE[^70], 2009/161/<br> UE[^71], (UE) 2017/164[^72] o (UE) 2019/1831[^73].
+  - 4.[^69] una sostanza per la quale è stabilito un valore limite d’esposizione sul luogo di lavoro nelle direttive 2000/39/CE[^70], 2006/15/CE[^71], 2009/161/<br> UE[^72], (UE) 2017/164[^73] o (UE) 2019/1831[^74].
 
 ###### Art. 20 Requisiti per la stesura della scheda di dati di sicurezza
 
@@ -421,9 +421,9 @@ Il fabbricante di una nuova sostanza o il rappresentante esclusivo deve notifica
 
 <sup>3</sup> L’organo di notifica può esigere la notifica di una nuova sostanza contenuta in un oggetto se ha motivo di ritenere che tale sostanza possa essere liberata al momento dell’impiego dell’oggetto.
 
-###### Art. 25[^74] Sostanze non più registrate
+###### Art. 25[^75] Sostanze non più registrate
 
-Se una sostanza diventa soggetta all’obbligo di notifica perché non è più registrata ai sensi dell’articolo 5 del regolamento UE-REACH[^75], il fabbricante può immetterla sul mercato senza notificarla ancora fino alla fine dell’anno civile che segue il cambiamento dello stato di registrazione. L’organo di notifica può prorogare il termine su domanda motivata al massimo di due anni.
+Se una sostanza diventa soggetta all’obbligo di notifica perché non è più registrata ai sensi dell’articolo 5 del regolamento UE-REACH[^76], il fabbricante può immetterla sul mercato senza notificarla ancora fino alla fine dell’anno civile che segue il cambiamento dello stato di registrazione. L’organo di notifica può prorogare il termine su domanda motivata al massimo di due anni.
 
 ###### Art. 26 Deroghe all’obbligo di notifica
 
@@ -432,7 +432,7 @@ Se una sostanza diventa soggetta all’obbligo di notifica perché non è più r
 Una notifica non è necessaria per:
 
 - a. polimeri e sostanze contenute in un polimero come unità monometriche o legate chimicamente al polimero in concentrazione inferiore al 2 per cento del peso;
-- b.[^76] ...
+- b.[^77] ...
 - c. le sostanze immesse sul mercato in quantità inferiori a una tonnellata all’anno;
 - d.
   le sostanze che un fabbricante immette sul mercato:
@@ -442,16 +442,16 @@ Una notifica non è necessaria per:
 - e. le sostanze esclusivamente impiegate come sostanze di partenza, principi attivi o additivi nelle derrate alimentari, negli agenti terapeutici e negli alimenti per animali;
 - f. le sostanze acquistate in Svizzera;
 - g. i prodotti intermedi sempreché non siano sostanze monomeriche;
-- h.[^77] le sostanze elencate nell’allegato IV o nell’allegato V del regolamento <br> UE-REACH[^78];
+- h.[^78] le sostanze elencate nell’allegato IV o nell’allegato V del regolamento <br> UE-REACH[^79];
 - i.
   le sostanze che sono già state notificate ed esportate da un fabbricante e reimportate dallo stesso o da un altro fabbricante della medesima catena di distribuzione, se questo può provare che:
   - 1. si tratta della stessa sostanza;
   - 2. per la sostanza esportata, ove vi sia un obbligo secondo l’articolo 19, gli è stata trasmessa una scheda di dati di sicurezza secondo l’articolo 20;
-- j.[^79] le sostanze elencate nell’allegato 7 fino alla quantità massima ivi indicata.
+- j.[^80] le sostanze elencate nell’allegato 7 fino alla quantità massima ivi indicata.
 
 <sup>2</sup> Se vi è motivo di ritenere che una determinata sostanza non assoggettata all’obbligo di notifica secondo il capoverso 1 possa costituire un pericolo per l’essere umano o l’ambiente, l’organo di notifica esige dal fabbricante, su richiesta di un servizio di valutazione, che presenti determinati rapporti d’esame. Per tali rapporti d’esame non è possibile esigere dati che vadano al di là di quelli richiesti per il fascicolo tecnico di cui all’allegato 4 numero 8 lettera a, numero 9 lettera a e numero 10 lettera a.
 
-<sup>3</sup> Le sostanze pericolose, nonché le sostanze PBT e vPvB non assoggettate all’obbligo di notifica secondo il capoverso 1 lettere a, c, g, h e j, sono assoggettate all’obbligo di annuncio secondo l’articolo 48.[^80]
+<sup>3</sup> Le sostanze pericolose, nonché le sostanze PBT e vPvB non assoggettate all’obbligo di notifica secondo il capoverso 1 lettere a, c, g, h e j, sono assoggettate all’obbligo di annuncio secondo l’articolo 48.[^81]
 
 ###### Art. 27 Forma e contenuto della notifica
 
@@ -461,7 +461,7 @@ Una notifica non è necessaria per:
 
 La notifica deve comprendere i seguenti dati e documenti:
 
-- a.[^81] la quantità che il notificante intende immettere sul mercato;
+- a.[^82] la quantità che il notificante intende immettere sul mercato;
 - b.
   un fascicolo tecnico contenente le informazioni seguenti, precisate nell’allegato 4:
   - 1. l’identità del notificante,
@@ -473,24 +473,24 @@ La notifica deve comprendere i seguenti dati e documenti:
   - 7. sommari esaurienti d’esame e ulteriori dati sulle proprietà fisico-chimiche,
   - 8. sommari esaurienti d’esame con riferimento alle proprietà pericolose per la salute,
   - 9. sommari esaurienti d’esame con riferimento alle proprietà pericolose per l’ambiente;
-- c. se la quantità immessa sul mercato[^82] è pari o superiore a 10 tonnellate all’anno: una relazione sulla sicurezza chimica secondo l’articolo 28;
+- c. se la quantità immessa sul mercato[^83] è pari o superiore a 10 tonnellate all’anno: una relazione sulla sicurezza chimica secondo l’articolo 28;
 - d. una proposta di scheda di dati di sicurezza nel caso di sostanze pericolose, sostanze PBT o vPvB;
-- e.[^83] tutti i documenti e le informazioni disponibili concernenti le proprietà, l’esposizione e gli effetti nocivi della sostanza sull’essere umano e l’ambiente, sempre che tali aspetti non siano già trattati nel fascicolo tecnico di cui alla lettera b.
+- e.[^84] tutti i documenti e le informazioni disponibili concernenti le proprietà, l’esposizione e gli effetti nocivi della sostanza sull’essere umano e l’ambiente, sempre che tali aspetti non siano già trattati nel fascicolo tecnico di cui alla lettera b.
 
 <sup>3</sup>
 
 Il capoverso 2 lettera c non si applica alle nuove sostanze immesse sul mercato sotto forma di preparati se la concentrazione della sostanza è inferiore:
 
-- a. al valore soglia di cui all’articolo 11 paragrafo 3 del regolamento UE-CLP[^84]; oppure
+- a. al valore soglia di cui all’articolo 11 paragrafo 3 del regolamento UE-CLP[^85]; oppure
 - b. allo 0,1 per cento del peso in caso di sostanze PBT o vPvB.
 
-<sup>4</sup> ...[^85]
+<sup>4</sup> ...[^86]
 
 <sup>5</sup> L’organo di notifica può esigere dal notificante rapporti d’esame che esulano dal fascicolo tecnico e pertinenti ai fini della valutazione della sostanza, sempreché siano disponibili e possano essere procurati con un onere sopportabile.
 
 ###### Art. 28 Relazione sulla sicurezza chimica
 
-La relazione sulla sicurezza chimica contiene la valutazione della sicurezza chimica conformemente alle disposizioni dell’allegato I del regolamento UE-REACH[^86]. Tale valutazione comprende:
+La relazione sulla sicurezza chimica contiene la valutazione della sicurezza chimica conformemente alle disposizioni dell’allegato I del regolamento UE-REACH[^87]. Tale valutazione comprende:
 
 - a. un accertamento degli effetti nocivi per la salute dell’essere umano;
 - b. un accertamento degli effetti nocivi costituiti dalle proprietà fisico-chimiche;
@@ -505,14 +505,14 @@ La relazione sulla sicurezza chimica contiene la valutazione della sicurezza chi
 
 ###### Art. 29 Impiego di dati di precedenti notificanti
 
-<sup>1</sup> Se l’organo di notifica constata che una nuova sostanza è già notificata in Svizzera, comunica al notificante i nomi e gli indirizzi dei precedenti notificanti.[^87]
+<sup>1</sup> Se l’organo di notifica constata che una nuova sostanza è già notificata in Svizzera, comunica al notificante i nomi e gli indirizzi dei precedenti notificanti.[^88]
 
 <sup>1bis</sup>
 
 L’organo di notifica rinuncia ai dati del notificante e si avvale di quelli di un precedente notificante se:
 
 - a. il nuovo notificante prova che il precedente notificante, mediante un attestato di accesso, è d’accordo che l’organo di notifica utilizzi i suoi dati; oppure
-- b. la durata di protezione dei dati è scaduta.[^88]
+- b. la durata di protezione dei dati è scaduta.[^89]
 
 <sup>2</sup>
 
@@ -525,13 +525,13 @@ Il notificante non può avvalersi dei seguenti dati di precedenti notificanti:
 
 ###### Art. 30 Durata di protezione dei dati
 
-<sup>1</sup> La durata di protezione dei dati è di 12 anni.[^89]
+<sup>1</sup> La durata di protezione dei dati è di 12 anni.[^90]
 
 <sup>2</sup> Per i dati che devono essere presentati successivamente secondo l’articolo 47, la durata di protezione è di 5 anni. Se la durata di protezione dei dati presentati secondo il capoverso 1 non è ancora scaduta, la durata di protezione dei dati presentati successivamente è prorogata di conseguenza.
 
-###### Art. 31[^90] Obbligo di domanda cautelativa per esperimenti previsti su vertebrati
+###### Art. 31[^91] Obbligo di domanda cautelativa per esperimenti previsti su vertebrati
 
-<sup>1</sup> Chi, ai fini di una notifica, prevede di eseguire esperimenti su vertebrati deve domandare all’organo di notifica se sono già disponibili dati relativi a tali esperimenti. La domanda deve essere presentata nella forma richiesta dall’organo di notifica.[^91]
+<sup>1</sup> Chi, ai fini di una notifica, prevede di eseguire esperimenti su vertebrati deve domandare all’organo di notifica se sono già disponibili dati relativi a tali esperimenti. La domanda deve essere presentata nella forma richiesta dall’organo di notifica.[^92]
 
 <sup>2</sup>
 
@@ -549,7 +549,7 @@ Se dispone di sufficienti dati di precedenti esperimenti su vertebrati e nessuno
 
 <sup>4</sup> La ripetizione di studi che implicano esperimenti su vertebrati non è consentita.
 
-###### Art. 32[^92] Diritto d’indennizzo per la condivisione di dati di precedenti esperimenti su vertebrati
+###### Art. 32[^93] Diritto d’indennizzo per la condivisione di dati di precedenti esperimenti su vertebrati
 
 <sup>1</sup> I precedenti notificanti hanno diritto a un congruo indennizzo da parte del nuovo notificante per l’impiego dei loro dati di precedenti esperimenti su vertebrati, se la durata di protezione di tali dati non è ancora scaduta.
 
@@ -559,12 +559,12 @@ Se dispone di sufficienti dati di precedenti esperimenti su vertebrati e nessuno
 
 <sup>4</sup>
 
-L’organo di notifica emana la decisione sull’ammontare dell’indennizzo al più tardi 60 giorni dopo il ricevimento della domanda di cui al capoverso 3. Se gli viene presentata una perizia di un arbitratore, è vincolato a quest’ultima, salvo che entro 30 giorni le parti sollevino obiezioni ai sensi dell’articolo 189 capoverso 3 del codice di procedura civile[^93]. In mancanza di una perizia di un arbitratore, nella sua decisione l’organo di notifica tiene conto in particolare:
+L’organo di notifica emana la decisione sull’ammontare dell’indennizzo al più tardi 60 giorni dopo il ricevimento della domanda di cui al capoverso 3. Se gli viene presentata una perizia di un arbitratore, è vincolato a quest’ultima, salvo che entro 30 giorni le parti sollevino obiezioni ai sensi dell’articolo 189 capoverso 3 del codice di procedura civile[^94]. In mancanza di una perizia di un arbitratore, nella sua decisione l’organo di notifica tiene conto in particolare:
 
 - a. dei giustificativi delle spese sostenute dai precedenti notificanti per ottenere i risultati degli esperimenti;
 - b. della durata di protezione rimanente per i dati in questione.
 
-###### Art. 33[^94] Impiego di dati di precedenti esperimenti su vertebrati
+###### Art. 33[^95] Impiego di dati di precedenti esperimenti su vertebrati
 
 L’organo di notifica impiega i dati di precedenti esperimenti su vertebrati per la notifica secondo l’articolo 24, fatti salvi altri accordi fra i notificanti, non appena:
 
@@ -656,7 +656,7 @@ Una sostanza assoggettata all’obbligo di comunicazione può essere immessa sul
 
 <sup>1</sup> Il fabbricante assicura che l’esecuzione degli esami necessari alla valutazione dei rischi e dei pericoli di sostanze e preparati e i metodi applicati, nonché la valutazione dei risultati degli esami corrispondano allo stato della scienza e della tecnica.
 
-<sup>1bis</sup> Il fabbricante non può eseguire esperimenti su vertebrati se i pericoli possono essere valutati con altri metodi o se l’esperimento non è necessario dal punto di vista scientifico.[^95]
+<sup>1bis</sup> Il fabbricante non può eseguire esperimenti su vertebrati se i pericoli possono essere valutati con altri metodi o se l’esperimento non è necessario dal punto di vista scientifico.[^96]
 
 <sup>2</sup> Il DFI, il DATEC e il DEFR possono disciplinare dettagli tecnici nei rispettivi settori.
 
@@ -670,7 +670,7 @@ Possono essere applicati altri metodi di prova se:
 
 - a. non è prescritto alcun metodo secondo il capoverso 1;
 - b. il fabbricante può motivare che un metodo prescritto non è adeguato per determinare una proprietà fisico-chimica; o
-- c. il metodo è riconosciuto nell’UE secondo l’articolo 13 paragrafo 3 del regolamento UE-REACH[^96].
+- c. il metodo è riconosciuto nell’UE secondo l’articolo 13 paragrafo 3 del regolamento UE-REACH[^97].
 
 <sup>3</sup>
 
@@ -679,7 +679,7 @@ Se applica altri metodi di prova, il fabbricante deve comprovare che tali metodi
 - a. conducono a risultati validi; e
 - b. in caso di esperimenti su animali si tiene debitamente conto della loro protezione.
 
-<sup>4</sup> Gli esami non clinici intesi a determinare le proprietà pericolose per la salute o per l’ambiente devono essere eseguiti nel rispetto dei principi della buona prassi di laboratorio (BPL) secondo l’ordinanza del 18 maggio 2005[^97] sulla buona prassi di laboratorio.
+<sup>4</sup> Gli esami non clinici intesi a determinare le proprietà pericolose per la salute o per l’ambiente devono essere eseguiti nel rispetto dei principi della buona prassi di laboratorio (BPL) secondo l’ordinanza del 18 maggio 2005[^98] sulla buona prassi di laboratorio.
 
 <sup>5</sup> Se in alcuni esami non sono rispettati i principi della BPL o lo sono solo parzialmente, la persona che presenta i rapporti d’esame deve darne una motivazione. L’organo di notifica decide, d’intesa con i servizi di valutazione, se accettare i risultati degli esami.
 
@@ -735,7 +735,7 @@ A seconda della quantità immessa sul mercato*,* il notificante deve presentare 
 - b. per quantità pari o superiori a 100 tonnellate all’anno: le informazioni di cui all’allegato 4 numero 8 lettera b, numero 9 lettera c e numero 10 lettera c, nonché una relazione sulla sicurezza chimica secondo l’articolo 28;
 - c. per quantità pari o superiori a 1000 tonnellate all’anno: le informazioni di cui all’allegato 4 numero 9 lettera d e numero 10 lettera d, nonché una relazione sulla sicurezza chimica secondo l’articolo 28.
 
-<sup>2</sup> Dopo aver ricevuto l’informazione di cui all’articolo 46 capoverso 1 lettera b, l’organo di notifica informa il notificante, conformemente all’articolo 31 capoverso 3[^98], sui dati di cui già dispone.
+<sup>2</sup> Dopo aver ricevuto l’informazione di cui all’articolo 46 capoverso 1 lettera b, l’organo di notifica informa il notificante, conformemente all’articolo 31 capoverso 3[^99], sui dati di cui già dispone.
 
 <sup>3</sup> Se i pericoli connessi con una sostanza non possono essere valutati in modo sufficiente, l’organo di notifica esige dal notificante, su richiesta di un servizio di valutazione, ulteriori informazioni o esami in relazione alla sostanza o ai suoi prodotti di trasformazione.
 
@@ -745,7 +745,7 @@ A seconda della quantità immessa sul mercato*,* il notificante deve presentare 
 
 ## Capitolo 3: Obbligo di annuncio
 
-###### Art. 48[^99] Sostanze e preparati assoggettati all’obbligo di annuncio
+###### Art. 48[^100] Sostanze e preparati assoggettati all’obbligo di annuncio
 
 <sup>1</sup>
 
@@ -763,7 +763,7 @@ Il fabbricante deve annunciare all’organo di notifica entro tre mesi dalla lor
 L’annuncio deve contenere i seguenti dati:
 
 - a. il nome e l’indirizzo del fabbricante;
-- b. il nome della persona responsabile dell’immissione sul mercato nello SEE conformemente all’articolo 17 paragrafo 1 lettera a del regolamento UE-CLP[^100] se l’etichettatura non reca l’identità del fabbricante;
+- b. il nome della persona responsabile dell’immissione sul mercato nello SEE conformemente all’articolo 17 paragrafo 1 lettera a del regolamento UE-CLP[^101] se l’etichettatura non reca l’identità del fabbricante;
 - c.
   per le sostanze:
   - 1. il nome chimico secondo l’articolo 18 paragrafo 2 lettere a–d del regolamento UE-CLP,
@@ -772,7 +772,7 @@ L’annuncio deve contenere i seguenti dati:
   - 4. la classificazione e l’etichettatura,
   - 5. gli impieghi previsti,
   - 6. per le sostanze pericolose per l’ambiente: la prevista quantità annuale immessa sul mercato secondo le seguenti categorie: meno di 1 tonnellata, tra 1 e 10 tonnellate, tra 10 e 100 tonnellate, oltre 100 tonnellate,
-  - 7.[^101]
+  - 7.[^102]
     per i nanomateriali:
     - – la composizione, la forma delle particelle e la grandezza media dei granuli, nonché, se disponibili, la distribuzione dimensionale numerica, il rapporto superficie specifica-volume, la struttura cristallina, lo stato di aggregazione, il rivestimento e la funzionalizzazione di superficie, nonché
     - – la quantità annuale immessa sul mercato prevista secondo le categorie seguenti: meno di 1 chilogrammo, tra 1 e 10 chilogrammi, tra 10 e 100 chilogrammi, tra 100 e 1000 chilogrammi, tra 1 e 10 tonnellate, tra 10 e 100 tonnellate, oltre 100 tonnellate,
@@ -781,13 +781,13 @@ L’annuncio deve contenere i seguenti dati:
 - d.
   per i preparati:
   - 1. il nome commerciale,
-  - 1*a*.[^102] l’UFI,
+  - 1*a*.[^103] l’UFI,
   - 2. le indicazioni circa le sostanze contenute secondo le disposizioni relative alla scheda di dati di sicurezza,
   - 3. la classificazione e l’etichettatura,
   - 4. gli impieghi previsti,
   - 5. lo stato dell’aggregato,
   - 6. per i preparati pericolosi per l’ambiente: la prevista quantità annuale immessa sul mercato secondo le categorie seguenti: meno di 1 tonnellata, tra 1 e 10 tonnellate, tra 10 e 100 tonnellate, oltre 100 tonnellate,
-  - 7*.*[^103] per i preparati che contengono nanomateriali: i seguenti dati, se sono indicati nella scheda di dati di sicurezza: la composizione dei nanomateriali, la forma delle particelle e la grandezza media dei granuli, nonché la distribuzione dimensionale numerica, il rapporto superficie specifica-volume, la struttura cristallina, lo stato di aggregazione, il rivestimento e la funzionalizzazione di superficie.
+  - 7*.*[^104] per i preparati che contengono nanomateriali: i seguenti dati, se sono indicati nella scheda di dati di sicurezza: la composizione dei nanomateriali, la forma delle particelle e la grandezza media dei granuli, nonché la distribuzione dimensionale numerica, il rapporto superficie specifica-volume, la struttura cristallina, lo stato di aggregazione, il rivestimento e la funzionalizzazione di superficie.
 
 <sup>2</sup>
 
@@ -797,9 +797,9 @@ Se le sostanze contenute conformemente al capoverso 1 lettera d numero 2 che son
   non sono superate le seguenti concentrazioni:
   - 1. per i profumi: complessivamente il 5 per cento del peso,
   - 2. per le sostanze coloranti: complessivamente il 25 per cento del peso;
-- b. le sostanze estremamente preoccupanti secondo l’allegato 3 in un’unica concentrazione pari o superiore allo 0,1 per cento del peso sono indicate nell’annuncio.[^104]
+- b. le sostanze estremamente preoccupanti secondo l’allegato 3 in un’unica concentrazione pari o superiore allo 0,1 per cento del peso sono indicate nell’annuncio.[^105]
 
-###### Art. 50[^105] Annuncio esaustivo
+###### Art. 50[^106] Annuncio esaustivo
 
 Per i preparati pericolosi accessibili a utilizzatori privati è necessario annunciare la composizione completa all’organo di notifica. I componenti non pericolosi ai sensi dell’articolo 3 possono essere denominati con un nome che designa i principali gruppi funzionali.
 
@@ -814,11 +814,11 @@ L’annuncio e l’annuncio esaustivo devono essere trasmessi come segue:
 
 <sup>1</sup> Le modifiche dei dati di cui agli articoli 49 e 50 devono essere annunciati entro tre mesi.
 
-<sup>2</sup> Se, nel caso di sostanze e preparati pericolosi per l’ambiente, la quantità annuale effettivamente fornita diverge dalla categoria annunciata della quantità immessa sul mercato, occorre annunciare entro il 31 marzo dell’anno successivo la quantità immessa sul mercato l’anno precedente secondo le categorie menzionate nell’articolo 49 capoverso 1[^106] lettera c numero 6 e lettera d numero 6.
+<sup>2</sup> Se, nel caso di sostanze e preparati pericolosi per l’ambiente, la quantità annuale effettivamente fornita diverge dalla categoria annunciata della quantità immessa sul mercato, occorre annunciare entro il 31 marzo dell’anno successivo la quantità immessa sul mercato l’anno precedente secondo le categorie menzionate nell’articolo 49 capoverso 1[^107] lettera c numero 6 e lettera d numero 6.
 
 ###### Art. 53 Forma particolare dell’adempimento dell’obbligo di annuncio
 
-L’obbligo di annuncio per preparati secondo l’articolo 48 è considerato adempiuto se è stata presentata una domanda di impiego di un nome chimico alternativo (art. 15) e l’organo di notifica dispone delle informazioni richieste nell’articolo 49 capoverso 1[^107] lettere a, b e d, nonché, all’occorrenza, nell’articolo 50.
+L’obbligo di annuncio per preparati secondo l’articolo 48 è considerato adempiuto se è stata presentata una domanda di impiego di un nome chimico alternativo (art. 15) e l’organo di notifica dispone delle informazioni richieste nell’articolo 49 capoverso 1[^108] lettere a, b e d, nonché, all’occorrenza, nell’articolo 50.
 
 ###### Art. 54 Deroghe all’obbligo di annuncio
 
@@ -826,37 +826,37 @@ L’obbligo di annuncio per preparati secondo l’articolo 48 è considerato ade
 
 Sono esentati dall’obbligo di annuncio secondo il presente capitolo:
 
-- a.[^108]
+- a.[^109]
   i prodotti intermedi che:
   - 1. non sono forniti a terzi,
   - 2. non lasciano lo stabilimento, o
   - 3. sono immessi sul mercato in quantità inferiori a 100 kg all’anno;
-- b.[^109] le sostanze e i preparati immessi sul mercato esclusivamente per scopi di analisi, ricerca o sviluppo;
-- b<sup>bis</sup>.[^110] le sostanze immesse sul mercato esclusivamente per scopi di formazione;
+- b.[^110] le sostanze e i preparati immessi sul mercato esclusivamente per scopi di analisi, ricerca o sviluppo;
+- b<sup>bis</sup>.[^111] le sostanze immesse sul mercato esclusivamente per scopi di formazione;
 - c. le sostanze e i preparati impiegati esclusivamente nelle derrate alimentari, negli agenti terapeutici e negli alimenti per animali;
-- d.[^111] ...
-- e. gli esplosivi e i pezzi pirotecnici che sottostanno all’obbligo d’autorizzazione secondo l’ordinanza del 27 novembre 2000[^112] sugli esplosivi;
+- d.[^112] ...
+- e. gli esplosivi e i pezzi pirotecnici che sottostanno all’obbligo d’autorizzazione secondo l’ordinanza del 27 novembre 2000[^113] sugli esplosivi;
 - f. le sostanze acquistate in Svizzera;
 - g.
   i preparati acquistati in Svizzera e forniti in un imballaggio diverso da quello previsto dal fabbricante originario, se:
-  - 1.[^113] il nome commerciale, la composizione, l’UFI e gli impieghi previsti sono invariati, e
+  - 1.[^114] il nome commerciale, la composizione, l’UFI e gli impieghi previsti sono invariati, e
   - 2. il nome del fabbricante originario è pure indicato;
 - h. le miscele di gas composte esclusivamente di gas annunciati;
-- h<sup>bis</sup>.[^114] i gas e le miscele di gas classificati esclusivamente nella categoria di pericolo «Gas sotto pressione»;
+- h<sup>bis</sup>.[^115] i gas e le miscele di gas classificati esclusivamente nella categoria di pericolo «Gas sotto pressione»;
 - i. i preparati non pericolosi ai sensi dell’articolo 3 e confezionati in imballaggi che non superano 200 ml di contenuto, se sono fabbricati in Svizzera e forniti direttamente dal fabbricante all’utilizzatore professionale o privato;
 - j. i preparati immessi sul mercato in quantità inferiori a 100 kg all’anno ed esclusivamente per utilizzatori professionali;
-- k.[^115] le sostanze notificate dal fabbricante secondo l’articolo 24;
-- l.[^116] le pitture formulate in quantità limitate e su richiesta per un singolo consumatore o utilizzatore commerciale presso il punto vendita mediante sfumatura o miscelazione di colori, se
-  - 1. sono rispettati i requisiti di cui all’articolo 25 paragrafo 8 del regolamento UE-CLP[^117], oppure se
+- k.[^116] le sostanze notificate dal fabbricante secondo l’articolo 24;
+- l.[^117] le pitture formulate in quantità limitate e su richiesta per un singolo consumatore o utilizzatore commerciale presso il punto vendita mediante sfumatura o miscelazione di colori, se
+  - 1. sono rispettati i requisiti di cui all’articolo 25 paragrafo 8 del regolamento UE-CLP[^118], oppure se
   - 2. le possibili sostanze coloranti pericolose per la salute nella concentrazione massima nella quale sono aggiunte alla miscela sono indicate nell’annuncio del colore di base; in questo caso il prodotto va etichettato con l’UFI del colore di base;
-- m.[^118] il calcestruzzo fresco e preconfezionato, il gesso e il cemento conformi alle formule standard di cui all’allegato VIII parte D del regolamento UE-CLP e provvisti dell’UFI prescritto dall’organo di notifica.
+- m.[^119] il calcestruzzo fresco e preconfezionato, il gesso e il cemento conformi alle formule standard di cui all’allegato VIII parte D del regolamento UE-CLP e provvisti dell’UFI prescritto dall’organo di notifica.
 
 <sup>2</sup>
 
 Non sono esentati dall’obbligo di annuncio secondo il presente capitolo:
 
 - a. i prodotti intermedi di cui al capoverso 1 lettera a che si presentano sotto forma di monomeri e sono sostanze nuove;
-- b. i preparati di cui al capoverso 1 lettere b, c, h, i e j provvisti di un UFI.[^119]
+- b. i preparati di cui al capoverso 1 lettere b, c, h, i e j provvisti di un UFI.[^120]
 
 # Titolo quarto: Regole di comportamento per l’utilizzazione di sostanze, preparati e oggetti
 
@@ -900,7 +900,7 @@ Le sostanze e i preparati pericolosi possono essere travasati e conservati solta
 
 - a. non devono poter essere confusi con imballaggi di derrate alimentari, prodotti cosmetici, agenti terapeutici o alimenti per animali;
 - b. il nome della sostanza o del preparato deve essere indicato nell’etichettatura del contenitore;
-- c. devono essere conformi ai requisiti secondo l’articolo 35 paragrafi 1 e 3 del regolamento UE-CLP[^120];
+- c. devono essere conformi ai requisiti secondo l’articolo 35 paragrafi 1 e 3 del regolamento UE-CLP[^121];
 - d. devono avere una aspetto tale da non risvegliare o incoraggiare la curiosità dei bambini.
 
 ###### Art. 58 Obblighi particolari in caso di fornitura di sostanze e preparati
@@ -923,7 +923,7 @@ Chi fornisce una sostanza o un preparato a titolo commerciale e deve consegnare 
 
 <sup>3</sup> Chi fa pubblicità per sostanze o preparati pericolosi acquistabili da utilizzatori privati senza averne visto in precedenza l’etichettatura deve indicarne le proprietà pericolose, in una forma comprensibile a tutti e ben leggibile o udibile.
 
-<sup>4</sup> Il capoverso 3 si applica anche ai preparati etichettati secondo l’articolo 25 paragrafo 6 del regolamento UE-CLP[^121].
+<sup>4</sup> Il capoverso 3 si applica anche ai preparati etichettati secondo l’articolo 25 paragrafo 6 del regolamento UE-CLP[^122].
 
 <sup>5</sup> Le sostanze e i preparati non possono essere pubblicizzati per un impiego per il quale non possono essere immessi sul mercato.
 
@@ -935,7 +935,7 @@ Chi fornisce una sostanza o un preparato a titolo commerciale e deve consegnare 
 
 Per sostanze e preparati del gruppo 1 si intendono le sostanze e i preparati:
 
-- a. la cui etichettatura secondo il regolamento UE-CLP[^122] reca almeno un elemento di cui all’allegato 5 numero 1.1 della presente ordinanza; oppure
+- a. la cui etichettatura secondo il regolamento UE-CLP[^123] reca almeno un elemento di cui all’allegato 5 numero 1.1 della presente ordinanza; oppure
 - b. che non sono ancora etichettati secondo il regolamento UE-CLP e la cui etichettatura reca almeno un elemento di cui all’allegato 5 numero 2.1 della presente ordinanza.
 
 <sup>2</sup>
@@ -995,7 +995,7 @@ Il DFI può disciplinare:
 - a. in che modo i requisiti per le conoscenze specifiche debbano essere adempiuti; a tal fine tiene conto della formazione professionale e dell’esperienza professionale;
 - b. il contenuto, la durata e l’organizzazione di corsi per l’acquisizione delle conoscenze specifiche.
 
-<sup>3</sup> Gli articoli 10 e 11 dell’ordinanza del 18 maggio 2005[^123] sulla riduzione dei rischi inerenti ai prodotti chimici(ORRPChim) si applicano per analogia.
+<sup>3</sup> Gli articoli 10 e 11 dell’ordinanza del 18 maggio 2005[^124] sulla riduzione dei rischi inerenti ai prodotti chimici(ORRPChim) si applicano per analogia.
 
 <sup>4</sup> Il capoverso 1 non si applica ai carburanti.
 
@@ -1026,13 +1026,13 @@ Le sostanze e i preparati dei gruppi 1 e 2 possono essere forniti a scopi pubbli
 
 <sup>2</sup> Le sostanze e i preparati destinati all’autodifesa non possono essere offerti nella vendita a libero servizio.
 
-## Capitolo 3: Utilizzazione di sostanze estremamente preoccupanti [^124]
+## Capitolo 3: Utilizzazione di sostanze estremamente preoccupanti [^125]
 
 ###### Art. 70 Elenco delle sostanze estremamente preoccupanti
 
-<sup>1</sup> Le sostanze di cui all’articolo 57 del regolamento UE-REACH[^125] sono considerate estremamente preoccupanti se figurano nell’allegato 3 (elenco delle sostanze candidate).
+<sup>1</sup> Le sostanze di cui all’articolo 57 del regolamento UE-REACH[^126] sono considerate estremamente preoccupanti se figurano nell’allegato 3 (elenco delle sostanze candidate).
 
-<sup>2</sup> L’Ufficio federale dell’ambiente (UFAM) decide, d’intesa con l’Ufficio federale della sanità pubblica (UFSP) e la Segreteria di Stato dell’economia (SECO), se una sostanza dell’elenco delle sostanze candidate che figura nell’allegato XIV del regolamento UE-REACH deve essere inserita nell’allegato 1.17 dell’ORRPChim[^126].
+<sup>2</sup> L’Ufficio federale dell’ambiente (UFAM) decide, d’intesa con l’Ufficio federale della sanità pubblica (UFSP) e la Segreteria di Stato dell’economia (SECO), se una sostanza dell’elenco delle sostanze candidate che figura nell’allegato XIV del regolamento UE-REACH deve essere inserita nell’allegato 1.17 dell’ORRPChim[^127].
 
 ###### Art. 71 Oggetti contenenti sostanze estremamente preoccupanti
 
@@ -1059,18 +1059,18 @@ Deve fornire le informazioni gratuitamente:
 L’organo di notifica tiene un registro delle sostanze e dei preparati che rientrano nel campo di applicazione di una delle seguenti ordinanze:
 
 - a. la presente ordinanza;
-- b. l’ORRPChim[^127];
-- c. l’ordinanza del 18 maggio 2005[^128] sui biocidi;
-- d. l’ordinanza del 12 maggio 2010[^129] sui prodotti fitosanitari;
-- e.[^130] l’ordinanza del 1° novembre 2023[^131] sui concimi.
+- b. l’ORRPChim[^128];
+- c. l’ordinanza del 18 maggio 2005[^129] sui biocidi;
+- d.[^130] l’ordinanza del 20 agosto 2025[^131] sui prodotti fitosanitari;
+- e.[^132] l’ordinanza del 1° novembre 2023[^133] sui concimi.
 
-<sup>1bis</sup> I dati concernenti i preparati, rilevati ai sensi dell’articolo 27 capoverso 1 OPTab, sono anch’essi inclusi nel registro dei prodotti.[^132]
+<sup>1bis</sup> I dati concernenti i preparati, rilevati ai sensi dell’articolo 27 capoverso 1 OPTab, sono anch’essi inclusi nel registro dei prodotti.[^134]
 
 <sup>2</sup>
 
 Il registro è allestito sulla base di dati:
 
-- a.[^133] rilevati o elaborati da un’autorità svizzera nel quadro di una delle ordinanze di cui al capoverso 1 o 1<sup>bis</sup>;
+- a.[^135] rilevati o elaborati da un’autorità svizzera nel quadro di una delle ordinanze di cui al capoverso 1 o 1<sup>bis</sup>;
 - b. messi a disposizione da autorità estere o da organizzazioni internazionali.
 
 ###### Art. 73 Dati confidenziali
@@ -1086,7 +1086,7 @@ Il registro è allestito sulla base di dati:
 - a. le indicazioni concernenti l’identità dei prodotti intermedi;
 - b. la composizione completa di un preparato;
 - c. le quantità di una sostanza o di un preparato immesse sul mercato;
-- d. le informazioni sui nanomateriali secondo l’articolo 49 capoverso 1[^134] lettera c numero 7 e lettera d numero 7.[^135]
+- d. le informazioni sui nanomateriali secondo l’articolo 49 capoverso 1[^136] lettera c numero 7 e lettera d numero 7.[^137]
 
 <sup>4</sup> Se l’organo di notifica viene a conoscenza del fatto che dati designati come confidenziali sono stati successivamente resi noti lecitamente, tali dati non devono più essere trattati in modo confidenziale.
 
@@ -1101,25 +1101,27 @@ Non sono considerati in alcun caso confidenziali:
 - e. la sintesi dei risultati degli esami tossicologici ed ecotossicologici;
 - f. il grado di purezza di una sostanza e l’identità delle impurezze e degli additivi rilevanti ai fini della classificazione;
 - g. le raccomandazioni relative alle misure precauzionali durante l’impiego e alle misure d’urgenza in caso di incidenti;
-- h.[^136] le informazioni contenute nella scheda di dati di sicurezza, fatta eccezione per l’identità dei prodotti intermedi;
+- h.[^138] le informazioni contenute nella scheda di dati di sicurezza, fatta eccezione per l’identità dei prodotti intermedi;
 - i. i metodi d’analisi appropriati per stabilire l’esposizione dell’essere umano e la presenza nell’ambiente.
 
 <sup>6</sup> L’organo di notifica e i servizi di valutazione possono pubblicare i dati del registro dei prodotti che non sono considerati in alcun caso confidenziali.
 
 ###### Art. 74 Trasmissione di dati all’organo di notifica e ai servizi di valutazione
 
-Se necessario ai fini dell’esecuzione della presente ordinanza e su loro richiesta, all’organo di notifica e ai servizi di valutazione devono essere trasmessi i seguenti dati relativi a sostanze, preparati e oggetti:[^137]
+Se necessario ai fini dell’esecuzione della presente ordinanza e su loro richiesta, all’organo di notifica, al Servizio di omologazione dei prodotti fitosanitari e ai servizi di valutazione devono essere trasmessi i seguenti dati relativi a sostanze, preparati e oggetti:[^139]
 
-- a.
+- a.[^140]
   i dati rilevati dall’UFAG in base a:
-  - 1. l’ordinanza del 10 gennaio 2001[^138] sui concimi,
-  - 2. l’ordinanza del 26 ottobre 2011[^139] sugli alimenti per animali,
-  - 3. l’ordinanza del 12 maggio 2010[^140] sui prodotti fitosanitari;
-- b.[^141] i dati relativi a sostanze estranee e componenti di derrate alimentari e a sostanze contenute in oggetti d’uso, che sono stati rilevati dall’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) in base all’ordinanza del 27 maggio 2020[^142] sull’esecuzione della legislazione sulle derrate alimentari;
-- c. i dati dell’Ufficio federale della dogana e della sicurezza dei confini[^143] provenienti dalle dichiarazioni doganali;
+  - 1. l’ordinanza del 1° novembre 2023[^141] sui concimi;
+  - 2. l’ordinanza del 26 ottobre 2011[^142] sugli alimenti per animali;
+- b.[^143]
+  i dati rilevati dall’USAV in base a:
+  - 1. l’ordinanza del 20 agosto 2025[^144] sui prodotti fitosanitari,
+  - 2. l’ordinanza del 27 maggio 2020[^145] sull’esecuzione della legislazione sulle derrate alimentari;
+- c. i dati dell’Ufficio federale della dogana e della sicurezza dei confini[^146] provenienti dalle dichiarazioni doganali;
 - d. i dati rilevati dalla SECO, dall’Istituto nazionale svizzero di assicurazione contro gli infortuni (SUVA) o dagli ispettorati cantonali del lavoro sulla base della legislazione in materia di protezione dei lavoratori;
 - e. i dati rilevati dal Centro d’informazione tossicologica (art. 79);
-- f. i dati rilevati dagli organi d’esame secondo l’articolo 12 capoverso 3 dell’ORRPChim[^144];
+- f. i dati rilevati dagli organi d’esame secondo l’articolo 12 capoverso 3 dell’ORRPChim[^147];
 - g. i dati rilevati dai Cantoni nel quadro dell’esecuzione della presente ordinanza o di altri atti normativi che disciplinano la protezione dell’essere umano o dell’ambiente da sostanze, preparati od oggetti.
 
 ###### Art. 75 Scambio di informazioni e di dati
@@ -1147,7 +1149,7 @@ Sempre che si tratti di dati confidenziali concernenti la composizione di prepar
   la trasmissione alle autorità e ai servizi di cui ai capoversi 2, 3 e 4 è ammessa soltanto se:
   - 1. è richiesta da un’autorità preposta al perseguimento penale,
   - 2. serve a rispondere a quesiti di carattere medico, in particolare nei casi d’urgenza, oppure
-  - 3. serve a far fronte a un pericolo che minaccia direttamente la vita o la salute dell’essere umano o l’ambiente.[^145]
+  - 3. serve a far fronte a un pericolo che minaccia direttamente la vita o la salute dell’essere umano o l’ambiente.[^148]
 
 <sup>6</sup> I Cantoni informano l’UFSP circa i risultati di rilevamenti e chiarimenti relativi alla qualità dell’aria all’interno di locali e gli trasmettono i dati pertinenti a loro disposizione.
 
@@ -1180,7 +1182,7 @@ Per l’organo di notifica è istituito un comitato di direzione. Questo è comp
 - b. UFAG;
 - c. UFAM;
 - d. SECO;
-- e.[^146] USAV.
+- e.[^149] USAV.
 
 <sup>3</sup>
 
@@ -1214,7 +1216,7 @@ I servizi di valutazione sono:
 
 I servizi di valutazione possono verificare le vecchie sostanze che:
 
-- a.[^147] possono costituire un rischio particolare per la vita o la salute dell’essere umano o per l’ambiente a causa delle quantità fabbricate o immesse sul mercato, della loro pericolosità o di quella dei loro prodotti derivati o rifiuti; oppure
+- a.[^150] possono costituire un rischio particolare per la vita o la salute dell’essere umano o per l’ambiente a causa delle quantità fabbricate o immesse sul mercato, della loro pericolosità o di quella dei loro prodotti derivati o rifiuti; oppure
 - b. sono oggetto di un programma internazionale di beni potenzialmente riciclabili.
 
 <sup>2</sup>
@@ -1265,7 +1267,7 @@ Su richiesta di un servizio di valutazione, l’organo di notifica esige dal fab
 
 <sup>6</sup> Se il fabbricante non ottempera a una decisione, l’organo di notifica vieta, su richiesta di un servizio di valutazione, l’ulteriore fornitura delle sostanze, dei preparati o degli oggetti in questione.
 
-<sup>7</sup> Per i prodotti cosmetici e le sostanze di partenza e gli additivi esclusivamente destinati a tal fine, il servizio competente per tali prodotti decide le misure necessarie. La partecipazione dell’UFAM è retta dagli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^148] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>7</sup> Per i prodotti cosmetici e le sostanze di partenza e gli additivi esclusivamente destinati a tal fine, il servizio competente per tali prodotti decide le misure necessarie. La partecipazione dell’UFAM è retta dagli articoli 62*a* e 62*b* della legge del 21 marzo 1997[^151] sull’organizzazione del Governo e dell’Amministrazione.
 
 ###### Art. 82 Sorveglianza in relazione alla difesa nazionale
 
@@ -1287,12 +1289,12 @@ D’intesa con l’UFAM e la SECO, l’UFSP adegua i seguenti allegati:
 
 - a.
   allegato 2:
-  - 1. definisce la versione determinante degli allegati del regolamento UE-CLP[^149],
-  - 2.[^150] prende in considerazione le modifiche delle direttive sui test per i prodotti chimici dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE) e definisce la versione determinante del regolamento (CE) n. 440/2008[^151] e del manuale dell’ONU sulle prove e sui criteri per la classificazione dei pericoli fisici (*UN Manual of Tests and Criteria*)[^152],
-  - 3. definisce la versione determinante dell’allegato II del regolamento <br> UE-REACH[^153];
+  - 1. definisce la versione determinante degli allegati del regolamento UE-CLP[^152],
+  - 2.[^153] prende in considerazione le modifiche delle direttive sui test per i prodotti chimici dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE) e definisce la versione determinante del regolamento (CE) n. 440/2008[^154] e del manuale dell’ONU sulle prove e sui criteri per la classificazione dei pericoli fisici (*UN Manual of Tests and Criteria*)[^155],
+  - 3. definisce la versione determinante dell’allegato II del regolamento <br> UE-REACH[^156];
 - b. allegato 3 (elenco delle sostanze candidate): prende in considerazione le modifiche dell’«elenco di sostanze candidate all’eventuale inclusione nell’allegato XIV del regolamento (CE) n. 1907/2006» secondo l’articolo 59 paragrafo 1 del regolamento UE-REACH;
 - c. allegato 4: prende in considerazione le modifiche agli allegati III e VII–XI del regolamento UE-REACH;
-- d.[^154] allegato 7: prende in considerazione gli sviluppi europei.
+- d.[^157] allegato 7: prende in considerazione gli sviluppi europei.
 
 ### Sezione 5: Delega di compiti e competenze a terzi
 
@@ -1313,9 +1315,9 @@ Per quanto concerne l’esecuzione della protezione della salute, la delega è l
 
 ###### Art. 86
 
-Il regime e il calcolo degli emolumenti per atti amministrativi delle autorità esecutive federali secondo la presente ordinanza sono retti dall’ordinanza del 18 maggio 2005[^155] sugli emolumenti in materia di prodotti chimici.
+Il regime e il calcolo degli emolumenti per atti amministrativi delle autorità esecutive federali secondo la presente ordinanza sono retti dall’ordinanza del 18 maggio 2005[^158] sugli emolumenti in materia di prodotti chimici.
 
-## Capitolo 2: Cantoni[^156]
+## Capitolo 2: Cantoni[^159]
 
 ###### Art. 87 Compiti delle autorità esecutive cantonali
 
@@ -1327,7 +1329,7 @@ Nel quadro di tali controlli le autorità esecutive cantonali verificano se:
 
 - a. gli obblighi di notifica, di comunicazione e di annuncio (art. 24, 34, 48, 52 e 53), nonché le disposizioni relative alle informazioni ulteriori (art. 46) sono stati adempiuti;
 - b. l’imballaggio è conforme alle disposizioni pertinenti (art. 8 e 9);
-- c.[^157] l’etichettatura e l’UFI sono conformi alle disposizioni pertinenti (art. 10–13 e 15*a*);
+- c.[^160] l’etichettatura e l’UFI sono conformi alle disposizioni pertinenti (art. 10–13 e 15*a*);
 - d. le prescrizioni relative alla messa a disposizione, all’aggiornamento e alla conservazione della scheda di dati di sicurezza (art. 21–23) sono rispettate e se le indicazioni figuranti sulla scheda non sono manifestamente scorrette;
 - e. le prescrizioni sulla pubblicità (art. 60) e i campioni (art. 68) sono rispettate;
 - f. l’obbligo di fornire informazioni al momento della consegna di oggetti contenenti sostanze estremamente preoccupanti (art. 71) è adempiuto.
@@ -1338,19 +1340,19 @@ Nel quadro di tali controlli le autorità esecutive cantonali verificano se:
 
 <sup>2</sup> Le autorità esecutive cantonali rilevano campioni su richiesta dell’organo di notifica.
 
-<sup>3</sup> Se i controlli danno adito a contestazioni di rilievo, l’autorità preposta al controllo ne informa l’organo di notifica e le autorità competenti per le decisioni secondo l’articolo 90*a*.[^158]
+<sup>3</sup> Se i controlli danno adito a contestazioni di rilievo, l’autorità preposta al controllo ne informa l’organo di notifica e le autorità competenti per le decisioni secondo l’articolo 90*a*.[^161]
 
 <sup>4</sup> Se vi è il fondato sospetto che una classificazione sia scorretta, ne informa l’organo di notifica.
 
-###### Art. 89[^159]
+###### Art. 89[^162]
 
-###### Art. 90 Sorveglianza dell’utilizzazione e promozione del comportamento ecologico[^160]
+###### Art. 90 Sorveglianza dell’utilizzazione e promozione del comportamento ecologico[^163]
 
 <sup>1</sup> Le autorità esecutive cantonali sorvegliano se sono rispettate le disposizioni particolari relative all’utilizzazione (art. 55–59, 61–67 e 69). L’articolo 25 capoverso 1 secondo periodo LPChim si applica per analogia.
 
 <sup>2</sup> I Cantoni promuovono il comportamento ecologico.
 
-###### Art. 90a[^161] Misure delle autorità esecutive cantonali
+###### Art. 90a[^164] Misure delle autorità esecutive cantonali
 
 Se dal controllo risulta che sono violate le disposizioni di cui agli articoli 87 capoverso 2, 88 capoverso 1 e 90 capoverso 1, le misure necessarie sono decise dall’autorità del Cantone in cui gli assoggettati hanno il domicilio o la sede sociale. In caso di violazioni delle disposizioni dell’articolo 90 capoverso 1, può anche decidere l’autorità competente del Cantone in cui le violazioni sono state commesse. I Cantoni coordinano le misure necessarie
 
@@ -1360,7 +1362,7 @@ Se dal controllo risulta che sono violate le disposizioni di cui agli articoli 8
 
 ###### Art. 91 Abrogazione di un altro atto normativo
 
-L’ordinanza del 18 maggio 2005[^162] sui prodotti chimici è abrogata.
+L’ordinanza del 18 maggio 2005[^165] sui prodotti chimici è abrogata.
 
 ###### Art. 92 Modifica di altri atti normativi
 
@@ -1372,32 +1374,32 @@ La modifica di altri atti normativi è disciplinata nell’allegato 6.
 
 <sup>1</sup>
 
-Per i preparati che sono stati imballati ed etichettati prima dell’entrata in vigore della presente ordinanza secondo le disposizioni degli articoli 35–50 dell’ordinanza del 18 maggio 2005[^163] sui prodotti chimici, si applicano le seguenti disposizioni transitorie:
+Per i preparati che sono stati imballati ed etichettati prima dell’entrata in vigore della presente ordinanza secondo le disposizioni degli articoli 35–50 dell’ordinanza del 18 maggio 2005[^166] sui prodotti chimici, si applicano le seguenti disposizioni transitorie:
 
-- a. possono essere forniti fino al 31 maggio 2017 se è stata redatta una scheda di dati di sicurezza secondo l’articolo 19 della presente ordinanza e se sono stati annunciati secondo l’articolo 48 della presente ordinanza; se si tratta di detersivi liquidi destinati agli utilizzatori privati e confezionati in imballaggi solubili che non soddisfano i requisiti del regolamento (UE) n. 1297/2014[^164], possono essere ancora forniti solo fino al 31 dicembre 2015;
+- a. possono essere forniti fino al 31 maggio 2017 se è stata redatta una scheda di dati di sicurezza secondo l’articolo 19 della presente ordinanza e se sono stati annunciati secondo l’articolo 48 della presente ordinanza; se si tratta di detersivi liquidi destinati agli utilizzatori privati e confezionati in imballaggi solubili che non soddisfano i requisiti del regolamento (UE) n. 1297/2014[^167], possono essere ancora forniti solo fino al 31 dicembre 2015;
 - b. non è consentita una doppia etichettatura secondo gli articoli 35–50 dell’ordinanza del 18 maggio 2005 sui prodotti chimici e secondo l’articolo 10 della presente ordinanza;
 - c. per l’utilizzazione si applicano le disposizioni secondo il titolo quarto della presente ordinanza.
 
-<sup>2</sup> I generatori aerosol imballati ed etichettati prima dell’entrata in vigore della presente ordinanza, che non rientrano nel campo d’applicazione della LDerr[^165] e che non adempiono i requisiti degli articoli 9 e 11, possono essere forniti fino al 31 maggio 2017.
+<sup>2</sup> I generatori aerosol imballati ed etichettati prima dell’entrata in vigore della presente ordinanza, che non rientrano nel campo d’applicazione della LDerr[^168] e che non adempiono i requisiti degli articoli 9 e 11, possono essere forniti fino al 31 maggio 2017.
 
 <sup>3</sup> Se è travasato dall’imballaggio originale in imballaggi più piccoli senza che ne sia modificata la composizione o gli impieghi previsti, un preparato etichettato prima dell’entrata in vigore della presente ordinanza secondo le disposizioni degli articoli 39–50 dell’ordinanza del 18 maggio 2005 sui prodotti chimici nella versione del 1° dicembre 2012 può essere anche fornito in questi imballaggi più piccoli fino al 31 maggio 2017 con l’etichettatura vecchia.
 
 <sup>4</sup> Il fabbricante deve adempiere, fino al 1° giugno 2018, l’obbligo di cui all’articolo 16 di elaborare scenari di esposizione per le sostanze che sono immesse sul mercato in quantità da 10 a 100 tonnellate all’anno.
 
-###### Art. 93a[^166] Disposizioni transitorie della modifica del 31 gennaio 2018
+###### Art. 93a[^169] Disposizioni transitorie della modifica del 31 gennaio 2018
 
 <sup>1</sup> I fabbricanti di sostanze, preparati, prodotti intermedi e nanomateriali di cui all’articolo 48 che sono stati già immessi sul mercato all’entrata in vigore della modifica del 31 gennaio 2018 e che vengono reimmessi sul mercato dopo l’entrata in vigore della modifica del 31 gennaio 2018 devono adempiere l’obbligo di annuncio di cui agli articoli 48–54 entro tre mesi al massimo dalla data di reimmissione sul mercato.
 
-<sup>2</sup> ...[^167]
+<sup>2</sup> ...[^170]
 
-###### Art. 93b[^168] Disposizione transitoria della modifica del 18 novembre 2020
+###### Art. 93b[^171] Disposizione transitoria della modifica del 18 novembre 2020
 
 Fino al 31 dicembre 2025 al più tardi, i fabbricanti possono immettere sul mercato senza indicare l’UFI secondo l’articolo 15*a*i seguenti preparati, se non dispongono di un UFI al 1° gennaio 2022:
 
 - a. preparati destinati a utilizzatori professionali;
 - b. preparati destinati a utilizzatori privati e immessi sul mercato prima del 1° gennaio 2022.
 
-###### Art. 93c[^169] Disposizioni transitorie della modifica del 11 marzo 2022
+###### Art. 93c[^172] Disposizioni transitorie della modifica del 11 marzo 2022
 
 <sup>1</sup> Le sostanze e i preparati possono essere forniti a terzi con l’etichettatura vecchia fino al 31 dicembre 2025.
 
@@ -1407,9 +1409,9 @@ Fino al 31 dicembre 2025 al più tardi, i fabbricanti possono immettere sul merc
 
 <sup>4</sup>
 
-Alle vecchie sostanze notificate prima dell’entrata in vigore della presente modifica si applica quanto segue:[^170]
+Alle vecchie sostanze notificate prima dell’entrata in vigore della presente modifica si applica quanto segue:[^173]
 
-- a.[^171] il notificante è esonerato dagli obblighi di cui agli articoli 46 e 47, il rappresentante esclusivo e l’importatore sono esonerati dall’obbligo di cui all’articolo 46;
+- a.[^174] il notificante è esonerato dagli obblighi di cui agli articoli 46 e 47, il rappresentante esclusivo e l’importatore sono esonerati dall’obbligo di cui all’articolo 46;
 - b. la deroga di cui all’articolo 54 capoverso 1 lettera k non si applica.
 
 ## Capitolo 3: Entrata in vigore
@@ -1426,7 +1428,7 @@ Allegato 1
 
 ## 1
 
-Ai fini della corretta interpretazione delle espressioni che figurano nel regolamento UE-REACH[^172], nel regolamento UE-CLP[^173] e nella direttiva 75/324/CEE[^174], ai quali la presente ordinanza rimanda, si applicano le seguenti equivalenze:
+Ai fini della corretta interpretazione delle espressioni che figurano nel regolamento UE-REACH[^175], nel regolamento UE-CLP[^176] e nella direttiva 75/324/CEE[^177], ai quali la presente ordinanza rimanda, si applicano le seguenti equivalenze:
 
 | UE | Svizzera |
 |---|---|
@@ -1474,21 +1476,21 @@ Là dove la presente ordinanza rimanda a disposizioni del regolamento UE-REACH o
 
 | Diritto UE | Diritto svizzero |
 |---|---|
-| Direttiva 86/609/CEE del Consiglio, del 24 novembre 1986, concernente il ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati Membri relative alla protezione degli animali utilizzati a fini sperimentali o ad altri fini scientifici, GU L 358 del 18.12.1986, pag. 1 | Legge del 16 dicembre 2005[^175] sulla protezione degli animali |
-| Regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio, del 22 maggio 2012, relativo alla messa a disposizione sul mercato e all’uso dei biocidi, GU L 167 del 27.6.2012, pag. 1 | Ordinanza del 18 maggio 2005[^176] sui biocidi |
-| Regolamento (CE) n. 1107/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, relativo all’immissione sul mercato dei prodotti fitosanitari e che abroga le direttive del Consiglio 79/117/CEE e 91/414/CEE, GU L 309 del 24.11.2009, pag. 1 | Ordinanza del 12 maggio 2010[^177] sui prodotti fitosanitari |
+| Direttiva 86/609/CEE del Consiglio, del 24 novembre 1986, concernente il ravvicinamento delle disposizioni legislative, regolamentari e amministrative degli Stati Membri relative alla protezione degli animali utilizzati a fini sperimentali o ad altri fini scientifici, GU L 358 del 18.12.1986, pag. 1 | Legge del 16 dicembre 2005[^178] sulla protezione degli animali |
+| Regolamento (UE) n. 528/2012 del Parlamento europeo e del Consiglio, del 22 maggio 2012, relativo alla messa a disposizione sul mercato e all’uso dei biocidi, GU L 167 del 27.6.2012, pag. 1 | Ordinanza del 18 maggio 2005[^179] sui biocidi |
+| Regolamento (CE) n. 1107/2009 del Parlamento europeo e del Consiglio, del 21 ottobre 2009, relativo all’immissione sul mercato dei prodotti fitosanitari e che abroga le direttive del Consiglio 79/117/CEE e 91/414/CEE, GU L 309 del 24.11.2009, pag. 1 | Ordinanza del 20 agosto 2025[^180] sui prodotti fitosanitari |
 | Prescrizioni per il trasporto di merci pericolose | Disposizioni sul trasporto per posta, per ferrovia, su strada, per via aerea o navigabile e attraverso gli impianti di trasporto in condotta |
-| Decisione della Commissione, del 12 luglio 1995, che istituisce un Comitato scientifico per i limiti dell’esposizione professionale agli agenti chimici, GU L 188 del 9.8.1995, pag. 14 | Articolo 50 cpv. 3 dell’ordinanza del 19 dicembre 1983[^178] sulla prevenzione degli infortuni |
+| Decisione della Commissione, del 12 luglio 1995, che istituisce un Comitato scientifico per i limiti dell’esposizione professionale agli agenti chimici, GU L 188 del 9.8.1995, pag. 14 | Articolo 50 cpv. 3 dell’ordinanza del 19 dicembre 1983[^181] sulla prevenzione degli infortuni |
 | Direttiva 98/24/CE del Consiglio, del 7 aprile 1998, sulla protezione della salute e della sicurezza dei lavoratori contro i rischi derivanti da agenti chimici durante il lavoro, GU L 131 del 5.5.1998, pag. 11 | Legislazione sulla protezione dei lavoratori |
 | Direttiva 2004/37/CE del Parlamento europeo e del Consiglio, del 29 aprile 2004, sulla protezione dei lavoratori contro i rischi derivanti da un’esposizione ad agenti cancerogeni o mutageni durante il lavoro, GU L 158 del 30.4.2004, pag. 50 | Legislazione sulla protezione dei lavoratori |
-| Valori limite nazionali di esposizione professionale | Elenco dei valori limite di esposizione sui posti di lavoro della SUVA[^179] |
-| Direttiva 89/686/CEE del Consiglio, del 21 dicembre 1989, concernente il ravvicinamento delle legislazioni degli Stati Membri relative ai dispositivi di protezione individuale, GU L 399 del 30.12.1989, pag. 18 | Ordinanza del 19 maggio 2010[^180] sulla sicurezza dei prodotti |
-| Direttiva 2008/98/CE del Parlamento europeo e del Consiglio, del 19 novembre 2008, relativa ai rifiuti e che abroga alcune direttive, GU L 312 del 22.11.2008, pag. 3 | Ordinanza del 4 dicembre 2015[^181] sui rifiuti e ordinanza del 22 giugno 2005[^182] sul traffico di rifiuti |
-| Regolamento (CE) n. 1005/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, sulle sostanze che riducono lo strato di ozono, GU L 286 del 31.10.2009, pag. 1 | Allegato 1.4 ORRPChim[^183] |
+| Valori limite nazionali di esposizione professionale | Elenco dei valori limite di esposizione sui posti di lavoro della SUVA[^182] |
+| Direttiva 89/686/CEE del Consiglio, del 21 dicembre 1989, concernente il ravvicinamento delle legislazioni degli Stati Membri relative ai dispositivi di protezione individuale, GU L 399 del 30.12.1989, pag. 18 | Ordinanza del 19 maggio 2010[^183] sulla sicurezza dei prodotti |
+| Direttiva 2008/98/CE del Parlamento europeo e del Consiglio, del 19 novembre 2008, relativa ai rifiuti e che abroga alcune direttive, GU L 312 del 22.11.2008, pag. 3 | Ordinanza del 4 dicembre 2015[^184] sui rifiuti e ordinanza del 22 giugno 2005[^185] sul traffico di rifiuti |
+| Regolamento (CE) n. 1005/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, sulle sostanze che riducono lo strato di ozono, GU L 286 del 31.10.2009, pag. 1 | Allegato 1.4 ORRPChim[^186] |
 | Regolamento (CE) n. 850/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo agli inquinanti organici persistenti e che modifica la direttiva 79/117/CEE, GU L 158 del 30.4.2004, pag. 7 | Allegati 1.1, 1.9 e 1.16 ORRPChim |
-| Regolamento (UE) n. 649/2012 del Parlamento europeo e del Consiglio, del 4 luglio 2012, sull’esportazione e importazione di sostanze chimiche pericolose, GU L 201 del 27.7.2012, pag. 60 | Ordinanza PIC del 10 novembre 2004[^184] |
-| Direttiva 2012/18/UE del Parlamento europeo e del Consiglio, del 4 luglio 2012, sul controllo del pericolo di incidenti rilevanti connessi con sostanze pericolose, recante modifica e successiva abrogazione della direttiva 96/82/CE del Consiglio, GU L 197 del 24.7.2012, pag. 1 | Ordinanza del 27 febbraio 1991[^185] sulla protezione contro gli incidenti rilevanti |
-| Direttiva 80/181/CEE del Consiglio, del 20 dicembre 1979, per il ravvicinamento delle legislazioni degli Stati Membri relative alle unità di misura che abroga la direttiva 71/354/CEE, GU L 39 del 15.2.1980, pag. 40 | Legge del 17 giugno 2011[^186] sulla metrologia e relative ordinanze nell’ambito dei pesi e delle misure |
+| Regolamento (UE) n. 649/2012 del Parlamento europeo e del Consiglio, del 4 luglio 2012, sull’esportazione e importazione di sostanze chimiche pericolose, GU L 201 del 27.7.2012, pag. 60 | Ordinanza PIC del 10 novembre 2004[^187] |
+| Direttiva 2012/18/UE del Parlamento europeo e del Consiglio, del 4 luglio 2012, sul controllo del pericolo di incidenti rilevanti connessi con sostanze pericolose, recante modifica e successiva abrogazione della direttiva 96/82/CE del Consiglio, GU L 197 del 24.7.2012, pag. 1 | Ordinanza del 27 febbraio 1991[^188] sulla protezione contro gli incidenti rilevanti |
+| Direttiva 80/181/CEE del Consiglio, del 20 dicembre 1979, per il ravvicinamento delle legislazioni degli Stati Membri relative alle unità di misura che abroga la direttiva 71/354/CEE, GU L 39 del 15.2.1980, pag. 40 | Legge del 17 giugno 2011[^189] sulla metrologia e relative ordinanze nell’ambito dei pesi e delle misure |
 | Regolamento (CE) n. 648/2004 del Parlamento europeo e del Consiglio, del 31 marzo 2004, relativo ai detergenti, GU L 104 dell’8.4.2004, pag. 1 | Allegati 2.1 e 2.2 ORRPChim |
 
 Allegato 2
@@ -1499,7 +1501,7 @@ Allegato 2
 
 ## 1 Prescrizioni tecniche per la classificazione, l’etichettatura e l’imballaggio di sostanze e preparati
 
-Alla classificazione, all’etichettatura e all’imballaggio di sostanze e preparati si applicano gli allegati I–VII del regolamento UE-CLP[^187]. Le seguenti modifiche del regolamento UE-CLP sono determinanti per la Svizzera:
+Alla classificazione, all’etichettatura e all’imballaggio di sostanze e preparati si applicano gli allegati I–VII del regolamento UE-CLP[^190]. Le seguenti modifiche del regolamento UE-CLP sono determinanti per la Svizzera:
 
 | Modifiche del regolamento UE-CLP determinanti <br>per la Svizzera | Fonte nella Gazzetta ufficiale <br>dell’Unione europea | Sommario |
 |---|---|---|
@@ -1536,89 +1538,89 @@ Alla classificazione, all’etichettatura e all’imballaggio di sostanze e prep
 
 Per determinare le proprietà di sostanze e preparati è necessario eseguire esami:
 
-- a. secondo i metodi di prova stabiliti nel regolamento (CE) n. 440/2008[^188];
-- b. secondo le linee guida dell’OCSE sui test per prodotti chimici («OECD Guidelines for the Testing of Chemicals») nella versione del 25 giugno 2025[^189]; oppure
-- c. secondo i metodi di prova del manuale delle Nazioni Unite sui test e i criteri per la classificazione dei pericoli fisici («UN Manual of Tests and Criteria»)[^190].
+- a. secondo i metodi di prova stabiliti nel regolamento (CE) n. 440/2008[^191];
+- b. secondo le linee guida dell’OCSE sui test per prodotti chimici («OECD Guidelines for the Testing of Chemicals») nella versione del 25 giugno 2025[^192]; oppure
+- c. secondo i metodi di prova del manuale delle Nazioni Unite sui test e i criteri per la classificazione dei pericoli fisici («UN Manual of Tests and Criteria»)[^193].
 
 ## 3 Requisiti per la scheda di dati di sicurezza
 
-3.1 La scheda di dati di sicurezza deve adempiere i requisiti secondo l’allegato II del regolamento UE-REACH[^191], ad eccezione dei requisiti relativi ai nanomateriali e alle nanoforme.
+3.1 La scheda di dati di sicurezza deve adempiere i requisiti secondo l’allegato II del regolamento UE-REACH[^194], ad eccezione dei requisiti relativi ai nanomateriali e alle nanoforme.
 
 3.2 Laddove conformemente all’allegato II del regolamento UE-REACH nei punti 1, 7, 8, 13 e 15 della scheda di dati di sicurezza debba essere fatto riferimento al diritto nazionale, devono essere indicate le disposizioni pertinenti del diritto svizzero. Il produttore svizzero e il numero di telefono di Tox Info Svizzera devono essere indicati al punto 1.
 
 ## 4 Disposizioni transitorie
 
-4.1 I preparati che non adempiono i requisiti del regolamento (UE) n. 286/2011[^192] (2° adattamento del regolamento UE-CLP al progresso tecnico [ATP]) possono essere forniti fino al 31 maggio 2017 se sono stati imballati ed etichettati prima dell’entrata in vigore della presente ordinanza.
+4.1 I preparati che non adempiono i requisiti del regolamento (UE) n. 286/2011[^195] (2° adattamento del regolamento UE-CLP al progresso tecnico [ATP]) possono essere forniti fino al 31 maggio 2017 se sono stati imballati ed etichettati prima dell’entrata in vigore della presente ordinanza.
 
-4.2 I preparati che non adempiono i requisiti del regolamento (UE) n. 487/2013[^193] [4° ATP] e dell’allegato I del regolamento (UE) n. 944/2013[^194] [5° ATP] possono essere forniti fino al 31 maggio 2017 se sono stati imballati ed etichettati prima dell’entrata in vigore della presente ordinanza.
+4.2 I preparati che non adempiono i requisiti del regolamento (UE) n. 487/2013[^196] [4° ATP] e dell’allegato I del regolamento (UE) n. 944/2013[^197] [5° ATP] possono essere forniti fino al 31 maggio 2017 se sono stati imballati ed etichettati prima dell’entrata in vigore della presente ordinanza.
 
 ## 5 Disposizioni transitorie della modifica del 2 novembre 2015
 
-5.1 Le sostanze elencate nel regolamento (UE) 2015/1221[^195] (7° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 31 dicembre 2016.
+5.1 Le sostanze elencate nel regolamento (UE) 2015/1221[^198] (7° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 31 dicembre 2016.
 
 5.2 Per le sostanze e i preparati, per i quali è stata redatta una scheda di dati di sicurezza secondo il diritto anteriore prima dell’entrata in vigore della modifica del 2 novembre 2015, deve essere redatta al più tardi entro il 1° giugno 2017 una scheda di dati di sicurezza secondo le prescrizioni dell’allegato II del regolamento UE-REACH.
 
 ## 6 Disposizioni transitorie della modifica del 1° novembre 2016
 
-6.1 Le sostanze e i preparati che non adempiono i requisiti del regolamento (UE) 2016/918[^196] [8° ATP] possono essere forniti fino al 31 gennaio 2020 se sono stati imballati ed etichettati prima del 31 gennaio 2018.
+6.1 Le sostanze e i preparati che non adempiono i requisiti del regolamento (UE) 2016/918[^199] [8° ATP] possono essere forniti fino al 31 gennaio 2020 se sono stati imballati ed etichettati prima del 31 gennaio 2018.
 
-6.2 Le sostanze elencate nel regolamento (UE) 2016/1179[^197] (9° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 28 febbraio 2018.
+6.2 Le sostanze elencate nel regolamento (UE) 2016/1179[^200] (9° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 28 febbraio 2018.
 
 ## 7 Disposizione transitoria della modifica del 5 febbraio 2018
 
-Le sostanze nuovamente classificate o nuovamente elencate nell’allegato VI del regolamento UE-CLP dal regolamento (UE) 2017/776[^198] (10° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 30 novembre 2018.
+Le sostanze nuovamente classificate o nuovamente elencate nell’allegato VI del regolamento UE-CLP dal regolamento (UE) 2017/776[^201] (10° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 30 novembre 2018.
 
 ## 8 Disposizioni transitorie della modifica del 31 ottobre 2018
 
-Per le sostanze e i preparati per i quali il nome della sostanza deve essere indicato sull’etichetta conformemente all’articolo 18 paragrafi 2 e 3 del regolamento UE-CLP (art. 10 cpv. 1 lett. a), i nomi delle sostanze che differiscono dai nomi ufficiali delle sostanze e che sono inclusi nell’allegato VI del regolamento UE-CLP in virtù del regolamento (UE) 2018/669[^199] (11° ATP), possono essere utilizzati fino al 31 maggio 2020.
+Per le sostanze e i preparati per i quali il nome della sostanza deve essere indicato sull’etichetta conformemente all’articolo 18 paragrafi 2 e 3 del regolamento UE-CLP (art. 10 cpv. 1 lett. a), i nomi delle sostanze che differiscono dai nomi ufficiali delle sostanze e che sono inclusi nell’allegato VI del regolamento UE-CLP in virtù del regolamento (UE) 2018/669[^202] (11° ATP), possono essere utilizzati fino al 31 maggio 2020.
 
 ## 9 Disposizioni transitorie della modifica del 23 maggio 2019
 
-9.1 Le sostanze e i preparati che non adempiono i requisiti del regolamento (UE) 2019/521[^200] [12° ATP] possono essere forniti fino al 31 dicembre 2020.
+9.1 Le sostanze e i preparati che non adempiono i requisiti del regolamento (UE) 2019/521[^203] [12° ATP] possono essere forniti fino al 31 dicembre 2020.
 
-9.2 Le sostanze elencate nel regolamento (UE) 2018/1480[^201] (13° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 30 aprile 2020.
+9.2 Le sostanze elencate nel regolamento (UE) 2018/1480[^204] (13° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 30 aprile 2020.
 
 ## 10 Disposizione transitoria della modifica del 21 febbraio 2020
 
-Le sostanze elencate nel regolamento (UE) 2020/217[^202] (14° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 30 settembre 2021.
+Le sostanze elencate nel regolamento (UE) 2020/217[^205] (14° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 30 settembre 2021.
 
 ## 11 Disposizione transitoria della modifica del 19 novembre 2020
 
-11.1 Le sostanze elencate nel regolamento (UE) 2020/1182[^203] (15° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 28 febbraio 2022.
+11.1 Le sostanze elencate nel regolamento (UE) 2020/1182[^206] (15° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 28 febbraio 2022.
 
 11.2 Per le sostanze e i preparati, per i quali è stata redatta una scheda di dati di sicurezza secondo il diritto anteriore prima dell’entrata in vigore della modifica del 19 novembre 2020, deve essere redatta al più tardi entro il 31 dicembre 2022 una scheda di dati di sicurezza secondo le prescrizioni dell’allegato II del regolamento UE‑REACH.
 
 ## 12 Disposizione transitoria della modifica del 4 agosto 2021
 
-Le sostanze elencate nel regolamento (UE) 2021/849[^204] (17° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 16 dicembre 2022.
+Le sostanze elencate nel regolamento (UE) 2021/849[^207] (17° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 16 dicembre 2022.
 
 ## 13 Disposizione transitoria della modifica del 9 agosto 2022
 
-Le sostanze elencate nel regolamento delegato (UE) 2022/692[^205] (18° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 30 novembre 2023.
+Le sostanze elencate nel regolamento delegato (UE) 2022/692[^208] (18° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 30 novembre 2023.
 
 ## 14 Disposizione transitoria della modifica del 5 settembre 2023
 
-Le sostanze elencate nel regolamento delegato (UE) 2023/1435[^206] (20° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 31 gennaio 2025.
+Le sostanze elencate nel regolamento delegato (UE) 2023/1435[^209] (20° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 31 gennaio 2025.
 
 ## 15 Disposizione transitoria della modifica del 22 luglio 2024
 
-15.1 Le sostanze che non adempiono i requisiti del regolamento delegato (UE) 2023/707[^207] (ATP Nuove classi di pericoli) possono essere fornite fino al 31 ottobre 2026.
+15.1 Le sostanze che non adempiono i requisiti del regolamento delegato (UE) 2023/707[^210] (ATP Nuove classi di pericoli) possono essere fornite fino al 31 ottobre 2026.
 
 15.2 I preparati che non adempiono i requisiti del regolamento delegato (UE) 2023/707 (ATP Nuove classi di pericoli) possono essere forniti fino al 30 aprile 2028.
 
-15.3 Le sostanze elencate nel regolamento delegato (UE) 2024/197[^208] (21° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 31 agosto 2025.
+15.3 Le sostanze elencate nel regolamento delegato (UE) 2024/197[^211] (21° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 31 agosto 2025.
 
 ## 16 Disposizione transitoria della modifica del 31 luglio 2025
 
-16.1 Le sostanze elencate nel regolamento delegato (UE) 2024/2564[^209] (22° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 30 aprile 2026.
+16.1 Le sostanze elencate nel regolamento delegato (UE) 2024/2564[^212] (22° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 30 aprile 2026.
 
-16.2 Le sostanze elencate nel regolamento delegato (UE) 2025/1222[^210] (23° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 31 gennaio 2027.
+16.2 Le sostanze elencate nel regolamento delegato (UE) 2025/1222[^213] (23° ATP) e i preparati che le contengono, la cui classificazione ed etichettatura non adempiono i requisiti del suddetto regolamento, possono essere forniti fino al 31 gennaio 2027.
 
 Allegato 3
 
 (art. 5 cpv. 2 e 3, 19 lett. c e d, 70 cpv. 1 e 84 lett. b)
 
-# Elenco delle sostanze estremamente problematiche (elenco delle sostanze candidate)[^211]
+# Elenco delle sostanze estremamente problematiche (elenco delle sostanze candidate)[^214]
 
 Allegato 4
 
@@ -1632,7 +1634,7 @@ Allegato 4
 
 1.2 Se sono necessarie le informazioni di cui ai numeri 7–10 dipende dalla quantità immessa sul mercato.
 
-1.3 Nei rimandi agli allegati VII–XI del regolamento UE-REACH[^212] i requisiti relativi ai nanomateriali e alle nanoforme non devono essere adempiuti.
+1.3 Nei rimandi agli allegati VII–XI del regolamento UE-REACH[^215] i requisiti relativi ai nanomateriali e alle nanoforme non devono essere adempiuti.
 
 ## 2 Informazioni generali sul notificante
 
@@ -1672,7 +1674,7 @@ Occorre fornire le seguenti informazioni sulla sostanza:
 
 Occorre indicare:
 
-- a. la classificazione della sostanza secondo l’articolo 6 capoverso 1 della presente ordinanza per tutte le classi e le categorie di pericolo del regolamento UE-CLP[^213]; se non è stata effettuata una classificazione per una classe di pericolo o una differenziazione di una classe di pericolo, occorre indicarne i motivi;
+- a. la classificazione della sostanza secondo l’articolo 6 capoverso 1 della presente ordinanza per tutte le classi e le categorie di pericolo del regolamento UE-CLP[^216]; se non è stata effettuata una classificazione per una classe di pericolo o una differenziazione di una classe di pericolo, occorre indicarne i motivi;
 - b. l’etichettatura della sostanza secondo l’articolo 10;
 - c. gli eventuali limiti di concentrazione specifici risultanti dall’applicazione dell’articolo 10 del regolamento UE-CLP.
 
@@ -1752,14 +1754,14 @@ Allegato 5
 
 # Sostanze e preparati dei gruppi 1 e 2
 
-## 1 Sostanze e preparati etichettati secondo<br>il regolamento UE-CLP[^214]
+## 1 Sostanze e preparati etichettati secondo<br>il regolamento UE-CLP[^217]
 
 ### 1.1 Gruppo 1
 
-| a. | [Bild] in combinazione con | H300[^215]: Letale se ingerito, o H310: Letale a contatto con la pelle, o H330: Letale se inalato, o combinazioni delle suddette indicazioni di pericolo |
+| a. | [Bild] in combinazione con | H300[^218]: Letale se ingerito, o H310: Letale a contatto con la pelle, o H330: Letale se inalato, o combinazioni delle suddette indicazioni di pericolo |
 |---|---|---|
 | b. | [Bild] |  |
-| c. | Sostanze e preparati secondo l’allegato 1.10 ORRPChim[^216] etichettati con: |  |
+| c. | Sostanze e preparati secondo l’allegato 1.10 ORRPChim[^219] etichettati con: |  |
 |  | [Bild] in combinazione con | H340: Può provocare alterazioni genetiche, o H350: Può provocare il cancro (*se inalato*), o H360: Può nuocere alla fertilità / al feto |
 
 ### 1.2 Gruppo 2
@@ -1777,7 +1779,7 @@ Allegato 5
 
 ### 2.1 Gruppo 1
 
-| a. | [Bild] in combinazione con | R28[^217]: Molto tossico per ingestione, o R27: Molto tossico a contatto con la pelle, o R26: Molto tossico per inalazione, o combinazioni delle suddette frasi R. |
+| a. | [Bild] in combinazione con | R28[^220]: Molto tossico per ingestione, o R27: Molto tossico a contatto con la pelle, o R26: Molto tossico per inalazione, o combinazioni delle suddette frasi R. |
 |---|---|---|
 | b. | [Bild] |  |
 | c. | Sostanze e preparati secondo l’allegato 1.10 ORRPChim etichettati con: |  |
@@ -1802,17 +1804,17 @@ Allegato 6
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^218]
+...[^221]
 
 Allegato 7
 
 (art. 26 cpv. 1 lett. j e 84 lett. d)
 
-# Elenco delle nuove sostanze per le quali non è necessaria una notifica<sup>[^219]</sup>
+# Elenco delle nuove sostanze per le quali non è necessaria una notifica<sup>[^222]</sup>
 
 ## Disposizione transitoria della modifica del 9 agosto 2022
 
-Le sostanze «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» e «FSM-004Y», rimosse dall’allegato 7[^220] in seguito alla modifica del 9 agosto 2022, possono essere immesse sul mercato senza notifica sino al 31 dicembre 2023.
+Le sostanze «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» e «FSM-004Y», rimosse dall’allegato 7[^223] in seguito alla modifica del 9 agosto 2022, possono essere immesse sul mercato senza notifica sino al 31 dicembre 2023.
 
 [^1]: RS 455
 [^2]: RS 813.1
@@ -1822,215 +1824,218 @@ Le sostanze «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» e «FSM-
 [^6]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^7]: RS 813.12
 [^8]: RS 916.161
-[^9]: RS 818.32
+[^9]: Nuovo testo giusta l’all. 10 cifra II n. 2 dell’O del 20 ago. 2025 sui prodotti fitosanitari, in vigore dal 1° dic. 2025 (RU 2025 565).
 [^10]: RS 818.32
-[^11]: Introdotto dall’all. 4 cifra II n. 5 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
-[^12]: RS 817.02
-[^13]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^11]: RS 818.32
+[^12]: Introdotto dall’all. 4 cifra II n. 5 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
+[^13]: RS 817.02
 [^14]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^15]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^16]: RS 817.0
-[^17]: RS 812.21
-[^18]: RS 916.307
-[^19]: RS 514.54
-[^20]: Nuovo testo giusta la cifra III n. 1 dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
-[^21]: RS 814.82
-[^22]: Introdotto dalla cifra III n. 1 dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
-[^23]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^24]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801). La correzione del 4 ott. 2024 concerne soltanto il testo francese (RU 2024 536).
-[^25]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^26]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) 2021/2204, GU L 446 del 14.12.2021, pag. 34.
-[^27]: La correzione del 5 mag. 2022 concerne soltanto il testo francese (RU 2022 273).
-[^28]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^29]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2021/1962, GU L 400 del 12.11.2021, pag. 16.
-[^30]: Direttiva 75/324/CEE del Consiglio, del 20 maggio 1975, per il ravvicinamento delle legislazioni degli Stati membri relative agli aerosol, GU L 147 del 9.6.1975, pag. 40; modificata da ultimo dalla direttiva (UE) 2016/2037, GU L 314 del 22.11.2016, pag. 11.
-[^31]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^32]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
-[^33]: RS 451.61
-[^34]: Introdotto dall’all. n. 2 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
-[^35]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f. Nuova espressione giusta l’all. 5 cifra II n. 1 dell’O del 1° nov. 2023 sui concimi, in vigore dal 1° gen. 2024 (RU 2023 711). Di questa mod. è tenuto conto unicamente nelle disp. menzionate nella RU.
-[^36]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^37]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^38]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^16]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^17]: RS 817.0
+[^18]: RS 812.21
+[^19]: RS 916.307
+[^20]: RS 514.54
+[^21]: Nuovo testo giusta la cifra III n. 1 dell’O del 22 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 2593).
+[^22]: RS 814.82
+[^23]: Introdotto dalla cifra III n. 1 dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
+[^24]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^25]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801). La correzione del 4 ott. 2024 concerne soltanto il testo francese (RU 2024 536).
+[^26]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^27]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) 2021/2204, GU L 446 del 14.12.2021, pag. 34.
+[^28]: La correzione del 5 mag. 2022 concerne soltanto il testo francese (RU 2022 273).
+[^29]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^30]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2021/1962, GU L 400 del 12.11.2021, pag. 16.
+[^31]: Direttiva 75/324/CEE del Consiglio, del 20 maggio 1975, per il ravvicinamento delle legislazioni degli Stati membri relative agli aerosol, GU L 147 del 9.6.1975, pag. 40; modificata da ultimo dalla direttiva (UE) 2016/2037, GU L 314 del 22.11.2016, pag. 11.
+[^32]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^33]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^34]: RS 451.61
+[^35]: Introdotto dall’all. n. 2 dell’O di Nagoya dell’11 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 277).
+[^36]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f. Nuova espressione giusta l’all. 5 cifra II n. 1 dell’O del 1° nov. 2023 sui concimi, in vigore dal 1° gen. 2024 (RU 2023 711). Di questa mod. è tenuto conto unicamente nelle disp. menzionate nella RU.
+[^37]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^38]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^39]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^40]: RS 817.0
-[^41]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^42]: Correzione del 24 apr. 2023 (RU 2023 193).
-[^43]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^44]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^45]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^46]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^47]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^48]: Sistema di denominazione delle sostanze chimiche secondo l’Unione internazionale di chimica pura e applicata (IUPAC): https://iupac.org
-[^49]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^50]: RS 817.0
-[^51]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^52]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^53]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^54]: Abrogato dalla cifra III n. 1 dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
-[^55]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
-[^56]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
-[^57]: Introdotto dall’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
-[^58]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
-[^59]: Introdotto dall’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
-[^60]: Il numero CAS può essere consultato gratuitamente nel sito Internet dell’Agenzia europea delle sostanze chimiche (ECHA) all’indirizzo www.echa.europa.eu > Informazioni sulle sostanze chimiche > EC Inventory.
-[^61]: Introdotto dalla cifra I dell’O del 31 gen. 2018 (RU 2018 801). Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
-[^62]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^63]: Nuova espressione giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801). Di detta mod. è tenuto conto in tutto il testo.
-[^64]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
+[^40]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^41]: RS 817.0
+[^42]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^43]: Correzione del 24 apr. 2023 (RU 2023 193).
+[^44]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^45]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^46]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^47]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^48]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^49]: Sistema di denominazione delle sostanze chimiche secondo l’Unione internazionale di chimica pura e applicata (IUPAC): https://iupac.org
+[^50]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^51]: RS 817.0
+[^52]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^53]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^54]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^55]: Abrogato dalla cifra III n. 1 dell’O del 22 mar. 2017, con effetto dal 1° mag. 2017 (RU 2017 2593).
+[^56]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^57]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
+[^58]: Introdotto dall’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^59]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^60]: Introdotto dall’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^61]: Il numero CAS può essere consultato gratuitamente nel sito Internet dell’Agenzia europea delle sostanze chimiche (ECHA) all’indirizzo www.echa.europa.eu > Informazioni sulle sostanze chimiche > EC Inventory.
+[^62]: Introdotto dalla cifra I dell’O del 31 gen. 2018 (RU 2018 801). Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
+[^63]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^64]: Nuova espressione giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801). Di detta mod. è tenuto conto in tutto il testo.
 [^65]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
-[^66]: La mod. del 4 giu. 2019 concerne soltanto il testo tedesco (RU 2019 1647).
-[^67]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^68]: Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^69]: Direttiva 2000/39/CE della Commissione, dell’8 giugno 2000, relativa alla messa a punto di un primo elenco di valori limite indicativi in applicazione della direttiva 98/24/CE del Consiglio sulla protezione dei lavoratori contro i rischi derivanti dall’esportazione ad agenti chimici sul luogo di lavoro, GU L 142 del 16.6.2000, pag. 47; modificata da ultimo dalla direttiva 2009/161/UE, GU L 338 del 19.12.2009, pag. 87.
-[^70]: Direttiva 2006/15/CE della Commissione, del 7 febbraio 2006, che definisce un secondo elenco di valori indicativi di esposizione professionale in attuazione della direttiva 98/24/CE del Consiglio e che modifica le direttive 91/322/CEE e 2000/39/CE, versione della GU L 38 del 9.2.2006, pag. 36.
-[^71]: Direttiva 2009/161/UE della Commissione, del 17 dicembre 2009, che definisce un terzo elenco di valori indicativi di esposizione professionale in attuazione della direttiva 98/24/CE del Consiglio e che modifica la direttiva 2000/39/CE della Commissione, versione della GU L 338 del 19.12.2009, pag. 87.
-[^72]: Direttiva (UE) 2017/164 della Commissione, del 31 gennaio 2017, che definisce un quarto elenco di valori indicativi di esposizione professionale in attuazione della direttiva 98/24/CE del Consiglio e che modifica le direttive 91/322/CEE, 2000/39/CE e 2009/161/UE della Commissione, versione della GU L 27 dell’1.2.2017, pag. 115.
-[^73]: Direttiva (UE) 2019/1831 della Commissione, del 24 ottobre 2019, che definisce un quinto elenco di valori limite indicativi di esposizione professionale in attuazione della direttiva 98/24/CE del Consiglio e che modifica la direttiva 2000/39/CE della Commissione, versione della GU L 279 del 31.10.2019, pag. 31.
-[^74]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220). La correzione del 5 mag. 2022 concerne soltanto il testo francese (RU 2022 273).
-[^75]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
-[^76]: Abrogata dalla cifra I dell’O dell’11 mar. 2022, con effetto dal 1° mag. 2022 (RU 2022 220).
-[^77]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^78]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
-[^79]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^80]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^81]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^82]: Nuova espressione giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801). Di detta mod. è tenuto conto in tutto il testo.
-[^83]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^84]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^85]: Abrogato dalla cifra I dell’O del 31 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 801).
-[^86]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
-[^87]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^88]: Originario cpv. 1.
-[^89]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^90]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^91]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^92]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^93]: RS 272
-[^94]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^95]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^96]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
-[^97]: RS 813.112.1
-[^98]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mar. 2018.
-[^99]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^100]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^101]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^102]: Introdotto dalla cifra I dell’O del 31 gen. 2018 (RU 2018 801). Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
-[^103]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
-[^104]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^105]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^106]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mag. 2022.
+[^66]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
+[^67]: La mod. del 4 giu. 2019 concerne soltanto il testo tedesco (RU 2019 1647).
+[^68]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^69]: Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^70]: Direttiva 2000/39/CE della Commissione, dell’8 giugno 2000, relativa alla messa a punto di un primo elenco di valori limite indicativi in applicazione della direttiva 98/24/CE del Consiglio sulla protezione dei lavoratori contro i rischi derivanti dall’esportazione ad agenti chimici sul luogo di lavoro, GU L 142 del 16.6.2000, pag. 47; modificata da ultimo dalla direttiva 2009/161/UE, GU L 338 del 19.12.2009, pag. 87.
+[^71]: Direttiva 2006/15/CE della Commissione, del 7 febbraio 2006, che definisce un secondo elenco di valori indicativi di esposizione professionale in attuazione della direttiva 98/24/CE del Consiglio e che modifica le direttive 91/322/CEE e 2000/39/CE, versione della GU L 38 del 9.2.2006, pag. 36.
+[^72]: Direttiva 2009/161/UE della Commissione, del 17 dicembre 2009, che definisce un terzo elenco di valori indicativi di esposizione professionale in attuazione della direttiva 98/24/CE del Consiglio e che modifica la direttiva 2000/39/CE della Commissione, versione della GU L 338 del 19.12.2009, pag. 87.
+[^73]: Direttiva (UE) 2017/164 della Commissione, del 31 gennaio 2017, che definisce un quarto elenco di valori indicativi di esposizione professionale in attuazione della direttiva 98/24/CE del Consiglio e che modifica le direttive 91/322/CEE, 2000/39/CE e 2009/161/UE della Commissione, versione della GU L 27 dell’1.2.2017, pag. 115.
+[^74]: Direttiva (UE) 2019/1831 della Commissione, del 24 ottobre 2019, che definisce un quinto elenco di valori limite indicativi di esposizione professionale in attuazione della direttiva 98/24/CE del Consiglio e che modifica la direttiva 2000/39/CE della Commissione, versione della GU L 279 del 31.10.2019, pag. 31.
+[^75]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220). La correzione del 5 mag. 2022 concerne soltanto il testo francese (RU 2022 273).
+[^76]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
+[^77]: Abrogata dalla cifra I dell’O dell’11 mar. 2022, con effetto dal 1° mag. 2022 (RU 2022 220).
+[^78]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^79]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
+[^80]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^81]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^82]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^83]: Nuova espressione giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801). Di detta mod. è tenuto conto in tutto il testo.
+[^84]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^85]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^86]: Abrogato dalla cifra I dell’O del 31 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 801).
+[^87]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
+[^88]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^89]: Originario cpv. 1.
+[^90]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^91]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^92]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^93]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^94]: RS 272
+[^95]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^96]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^97]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
+[^98]: RS 813.112.1
+[^99]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mar. 2018.
+[^100]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^101]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^102]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^103]: Introdotto dalla cifra I dell’O del 31 gen. 2018 (RU 2018 801). Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
+[^104]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^105]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^106]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^107]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mag. 2022.
-[^108]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^109]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^110]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^111]: Abrogata dall’all. 5 n. II n. 1 dell’O del 1° nov. 2023 sui concimi, con effetto dal 1° gen. 2024 (RU 2023 711).
-[^112]: RS 941.411
-[^113]: Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^114]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^115]: Introdotta dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^116]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^117]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^118]: Introdotta dalla cifra I dell’O dell’11 mar. 2022 (RU 2022 220). Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
-[^119]: Introdotto dalla cifra I dell’O del 31 gen. 2018 (RU 2018 801). Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^120]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^108]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mag. 2022.
+[^109]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^110]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^111]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^112]: Abrogata dall’all. 5 cifra II n. 1 dell’O del 1° nov. 2023 sui concimi, con effetto dal 1° gen. 2024 (RU 2023 711).
+[^113]: RS 941.411
+[^114]: Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^115]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^116]: Introdotta dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^117]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^118]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^119]: Introdotta dalla cifra I dell’O dell’11 mar. 2022 (RU 2022 220). Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^120]: Introdotto dalla cifra I dell’O del 31 gen. 2018 (RU 2018 801). Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
 [^121]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
 [^122]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^123]: RS 814.81
-[^124]: Nuova espressione giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801). Di detta mod. è tenuto conto in tutto il testo.
-[^125]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
-[^126]: RS 814.81
+[^123]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^124]: RS 814.81
+[^125]: Nuova espressione giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801). Di detta mod. è tenuto conto in tutto il testo.
+[^126]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
 [^127]: RS 814.81
-[^128]: RS 813.12
-[^129]: RS 916.161
-[^130]: Introdotta dall’all. 5 cifra II n. 1 dell’O del 1° nov. 2023 sui concimi, in vigore dal 1° gen. 2024 (RU 2023 711).
-[^131]: RS 916.171
-[^132]: Introdotto dall’all. 4 cifra II n. 5 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
-[^133]: Nuovo testo giusta l’all. 4 cifra II n. 5 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
-[^134]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mag. 2022.
-[^135]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^136]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^137]: Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^138]: RS 916.171
-[^139]: RS 916.307
-[^140]: RS 916.161
-[^141]: Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^142]: RS 817.042
-[^143]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022.
-[^144]: RS 814.81
-[^145]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
-[^146]: Introdotta dall’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^147]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^148]: RS 172.010
-[^149]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^150]: Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
-[^151]: Regolamento (CE) n. 440/2008 della Commissione, del 30 maggio 2008, che istituisce dei metodi di prova ai sensi del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), GU L 142 del 31.5.2008, pag. 1.
-[^152]: Il manuale può essere consultato gratuitamente sul sito Internet dell’ONU all’indirizzo Internet: www.unece.org > Our work > Transport > Dangerous Goods > Legal Instruments and Recommendations > UN Manual of Tests and Criteria.
-[^153]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
-[^154]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^155]: RS 813.153.1
-[^156]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^157]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^158]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^159]: Abrogato dalla cifra I dell’O dell’11 mar. 2022, con effetto dal 1° mag. 2022 (RU 2022 220).
-[^160]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^161]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^162]: [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013 201 2673 3041 cifra I n. 3, 2014 2073 all. 11 n. 1 3857]
-[^163]: [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013 201 2673 3041 cifra I n.3, 2014 2073 all. 11 n. 1 3857]
-[^164]: Regolamento (UE) n. 1297/2014 della Commissione, del 5 dicembre 2014, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 350 del 6.12.2014, pag. 1.
-[^165]: RS 817.0
-[^166]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
-[^167]: Abrogato dall’all. n. 1 dell’O del 18 nov. 2020, con effetto dal 1° gen. 2022 (RU 2020 5125).
-[^168]: Introdotto dall’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
-[^169]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^170]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
-[^171]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
-[^172]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^173]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
-[^174]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^175]: RS 455
-[^176]: RS 813.12
-[^177]: RS 916.161
-[^178]: RS 832.30
-[^179]: L’elenco dei valori limite sui posti di lavoro può essere scaricato dal sito Internet della SUVA: www.suva.ch > Prevenzione > Lavoro > Medicina del lavoro «Valori limite sui posti di lavoro».
-[^180]: RS 930.111
-[^181]: RS 814.600
-[^182]: RS 814.610
-[^183]: RS 814.81
-[^184]: RS 814.82
-[^185]: RS 814.012
-[^186]: RS 941.20
-[^187]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1.
-[^188]: Regolamento (CE) n. 440/2008 della Commissione, del 30 maggio 2008, che istituisce dei metodi di prova ai sensi del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), GU L 142 del 31.5.2008, pag. 1; modificato da ultimo dal regolamento (UE) 2024/2492, GU L, 2024/2492, 24.9.2024.
-[^189]: Le linee guida dell’OCSE sui test per i prodotti chimici possono essere consultate gratuitamente all’indirizzo: www.oecd.org/en/topics/sub-issues/testing-of-chemicals/test-guidelines.html.
-[^190]: Il manuale («eighth revised edition 2023 and amendment 1 2025») è disponibile gratuitamente sul sito Internet delle Nazioni Unite al seguente indirizzo: www.unece.org/transport/standards/transport/dangerous-goods/un-manual-tests-and-criteria-rev8-2023 e www.unece.org/transport/documents/2025/02/reports/amendments-eighth-revised-edition-manual-tests-and-criteria
-[^191]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1, modificato da ultimo dal regolamento (UE) 2020/878, GU L 203 del 26.6.2020, pag. 28.
-[^192]: Regolamento (UE) n. 286/2011 della Commissione, del 10 marzo 2011, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 83 del 30.3.2011, pag. 1.
-[^193]: Regolamento (UE) n. 487/2013 della Commissione, dell’8 maggio 2013, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 149 del 1.6.2013, pag. 1.
-[^194]: Regolamento (UE) n. 944/2013 della Commissione, del 2 ottobre 2013, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 261 del 3.10.2013, pag. 1.
-[^195]: Regolamento (UE) 2015/1221 della Commissione, del 24 luglio 2015, che modifica il regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele ai fini dell’adeguamento al progresso tecnico e scientifico, versione della GU L 197 del 25.7.2015, pag. 10.
-[^196]: Regolamento (UE) 2016/918 della Commissione, del 19 maggio 2016, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 156 del 14.6.2016, pag. 1.
-[^197]: Regolamento (UE) 2016/1179 della Commissione, del 19 luglio 2016, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 195 del 20.7.2016, pag. 11.
-[^198]: Regolamento (UE) 2017/776 della Commissione, del 4 maggio 2017, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 116 del 5.5.2017, pag. 1.
-[^199]: Regolamento (UE) 2018/669 della Commissione del 16 aprile 2018 recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 115 del 4.5.2018, pag. 1.
-[^200]: Regolamento (UE) 2019/521 della Commissione, del 27 marzo 2019, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 86 del 28.3.2019, pag. 1.
-[^201]: Regolamento (UE) 2018/1480 della Commissione, del 4 ottobre 2018, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele e che corregge il regolamento (UE) 2017/776 della Commissione, versione della GU L 251 del 5.10.2018, pag. 1.
-[^202]: Regolamento delegato (UE) 2020/217 della Commissione, del 4 ottobre 2019 che modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, il regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele e che rettifica il regolamento (UE) 2017/776 della Commissione, versione della GU L 44 del 18.2.2020, pag. 1.
-[^203]: Regolamento delegato (UE) 2020/1182 della Commissione del 19 maggio 2020 recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, dell’allegato VI, parte 3, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 261 dell’11.8.2020, pag. 2.
-[^204]: Regolamento delegato (UE) 2021/849 della Commissione, dell’11 marzo 2021, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, dell’allegato VI, parte 3, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 188 del 28.5.2021, pag. 27.
-[^205]: Regolamento delegato (UE) 2022/692 della Commissione, del 16 febbraio 2022, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 129 del 3.5.2022, pag. 1.
-[^206]: Regolamento delegato (UE) 2023/1435 della Commissione, del 2 maggio 2023, che modifica il regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele per quanto riguarda la modifica delle voci dell’allegato VI, parte 3, dell’acido 2-etilesanoico e suoi sali; dell’acido borico; del triossido di diboro; dell’eptaossido di tetraboro e disodio, idrato; del tetraborato di disodio, anidro; dell’acido ortoborico, sale sodico; del tetraborato di disodio decaidrato e del tetraborato di disodio pentaidrato, versione della GU L 176 dell’11.7.2023, pag. 6.
-[^207]: Regolamento delegato (UE) 2023/707 della Commissione del 19 dicembre 2022 che modifica il regolamento (CE) n. 1272/2008 per quanto riguarda i criteri e le classi di pericolo per la classificazione, l’etichettatura e l’imballaggio delle sostanze e delle miscele, versione della GU L 93 del 31.3.2023, pag. 7.
-[^208]: Regolamento delegato (UE) 2024/197 della Commissione, del 19 ottobre 2023, che modifica il regolamento (CE) n. 1272/2008 per quanto riguarda la classificazione e l’etichettatura armonizzate di determinate sostanze, versione della GU L, 2024/197, 5.1.2024.
-[^209]: Regolamento delegato (UE) 2024/2564 della Commissione, del 19 giugno 2024, che modifica il regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio per quanto riguarda la classificazione e l’etichettatura armonizzate di determinate sostanze, versione della GU L, 2024/2564, 30.9.2024.
-[^210]: Regolamento delegato (UE) 2025/1222 della Commissione, del 2 aprile 2025 che modifica il regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio per quanto riguarda la classificazione e l’etichettatura armonizzate di determinate sostanze, versione della GU L, 2025/1222, 20.6.2025.
-[^211]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/506 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Fa stato la versione del 1° settembre 2025, che contiene 247 sostanze e gruppi di sostanze.
-[^212]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) 2022/477, GU L 98 del 25.3.2022, pag. 38.
-[^213]: Cfr. nota a piè di pagina relativa all’all. 2 n. 1.
-[^214]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
-[^215]: Il numero della frase H non deve figurare nell’etichettatura.
-[^216]: RS 814.81
-[^217]: Il numero della frase R non deve figurare nell’etichettatura.
-[^218]: Le mod. possono essere consultate alla RU 2015 1903.
-[^219]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/444 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Fa stato la versione del 1° set. 2022, che contiene 0 sostanze.
-[^220]: Precedentemente l’elenco poteva essere consultato all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui prodotti chimici. Sino all’entrata in vigore della mod. del 9 ago. 2022 ha fatto stato la versione del 1° mag. 2022, che conteneva 3 sostanze.
+[^128]: RS 814.81
+[^129]: RS 813.12
+[^130]: Nuovo testo giusta l’all. 10 cifra II n. 2 dell’O del 20 ago. 2025 sui prodotti fitosanitari, in vigore dal 1° dic. 2025 (RU 2025 565).
+[^131]: RS 916.161
+[^132]: Introdotta dall’all. 5 cifra II n. 1 dell’O del 1° nov. 2023 sui concimi, in vigore dal 1° gen. 2024 (RU 2023 711).
+[^133]: RS 916.171
+[^134]: Introdotto dall’all. 4 cifra II n. 5 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
+[^135]: Nuovo testo giusta l’all. 4 cifra II n. 5 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
+[^136]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° mag. 2022.
+[^137]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^138]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^139]: Nuovo testo giusta l’all. 10 cifra II n. 2 dell’O del 20 ago. 2025 sui prodotti fitosanitari, in vigore dal 1° dic. 2025 (RU 2025 565).
+[^140]: Nuovo testo giusta l’all. 10 cifra II n. 2 dell’O del 20 ago. 2025 sui prodotti fitosanitari, in vigore dal 1° dic. 2025 (RU 2025 565).
+[^141]: RS 916.171
+[^142]: RS 916.307
+[^143]: Nuovo testo giusta l’all. 10 cifra II n. 2 dell’O del 20 ago. 2025 sui prodotti fitosanitari, in vigore dal 1° dic. 2025 (RU 2025 565).
+[^144]: RS 916.161
+[^145]: RS 817.042
+[^146]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022.
+[^147]: RS 814.81
+[^148]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^149]: Introdotta dall’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^150]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^151]: RS 172.010
+[^152]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^153]: Nuovo testo giusta l’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 15 dic. 2020 (RU 2020 5125).
+[^154]: Regolamento (CE) n. 440/2008 della Commissione, del 30 maggio 2008, che istituisce dei metodi di prova ai sensi del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), GU L 142 del 31.5.2008, pag. 1.
+[^155]: Il manuale può essere consultato gratuitamente sul sito Internet dell’ONU all’indirizzo Internet: www.unece.org > Our work > Transport > Dangerous Goods > Legal Instruments and Recommendations > UN Manual of Tests and Criteria.
+[^156]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
+[^157]: Introdotta dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^158]: RS 813.153.1
+[^159]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^160]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^161]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^162]: Abrogato dalla cifra I dell’O dell’11 mar. 2022, con effetto dal 1° mag. 2022 (RU 2022 220).
+[^163]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^164]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^165]: [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013 201 2673 3041 cifra I n. 3, 2014 2073 all. 11 n. 1 3857]
+[^166]: [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013 201 2673 3041 cifra I n.3, 2014 2073 all. 11 n. 1 3857]
+[^167]: Regolamento (UE) n. 1297/2014 della Commissione, del 5 dicembre 2014, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 350 del 6.12.2014, pag. 1.
+[^168]: RS 817.0
+[^169]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^170]: Abrogato dall’all. n. 1 dell’O del 18 nov. 2020, con effetto dal 1° gen. 2022 (RU 2020 5125).
+[^171]: Introdotto dall’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2022 (RU 2020 5125).
+[^172]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
+[^173]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^174]: Nuovo testo giusta l’all. n. 1 dell’O del 15 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 709).
+[^175]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^176]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 2 lett. f.
+[^177]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^178]: RS 455
+[^179]: RS 813.12
+[^180]: RS 916.161
+[^181]: RS 832.30
+[^182]: L’elenco dei valori limite sui posti di lavoro può essere scaricato dal sito Internet della SUVA: www.suva.ch > Prevenzione > Lavoro > Medicina del lavoro «Valori limite sui posti di lavoro».
+[^183]: RS 930.111
+[^184]: RS 814.600
+[^185]: RS 814.610
+[^186]: RS 814.81
+[^187]: RS 814.82
+[^188]: RS 814.012
+[^189]: RS 941.20
+[^190]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1.
+[^191]: Regolamento (CE) n. 440/2008 della Commissione, del 30 maggio 2008, che istituisce dei metodi di prova ai sensi del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), GU L 142 del 31.5.2008, pag. 1; modificato da ultimo dal regolamento (UE) 2024/2492, GU L, 2024/2492, 24.9.2024.
+[^192]: Le linee guida dell’OCSE sui test per i prodotti chimici possono essere consultate gratuitamente all’indirizzo: www.oecd.org/en/topics/sub-issues/testing-of-chemicals/test-guidelines.html.
+[^193]: Il manuale («eighth revised edition 2023 and amendment 1 2025») è disponibile gratuitamente sul sito Internet delle Nazioni Unite al seguente indirizzo: www.unece.org/transport/standards/transport/dangerous-goods/un-manual-tests-and-criteria-rev8-2023 e www.unece.org/transport/documents/2025/02/reports/amendments-eighth-revised-edition-manual-tests-and-criteria
+[^194]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1, modificato da ultimo dal regolamento (UE) 2020/878, GU L 203 del 26.6.2020, pag. 28.
+[^195]: Regolamento (UE) n. 286/2011 della Commissione, del 10 marzo 2011, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 83 del 30.3.2011, pag. 1.
+[^196]: Regolamento (UE) n. 487/2013 della Commissione, dell’8 maggio 2013, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 149 del 1.6.2013, pag. 1.
+[^197]: Regolamento (UE) n. 944/2013 della Commissione, del 2 ottobre 2013, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 261 del 3.10.2013, pag. 1.
+[^198]: Regolamento (UE) 2015/1221 della Commissione, del 24 luglio 2015, che modifica il regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele ai fini dell’adeguamento al progresso tecnico e scientifico, versione della GU L 197 del 25.7.2015, pag. 10.
+[^199]: Regolamento (UE) 2016/918 della Commissione, del 19 maggio 2016, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 156 del 14.6.2016, pag. 1.
+[^200]: Regolamento (UE) 2016/1179 della Commissione, del 19 luglio 2016, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 195 del 20.7.2016, pag. 11.
+[^201]: Regolamento (UE) 2017/776 della Commissione, del 4 maggio 2017, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 116 del 5.5.2017, pag. 1.
+[^202]: Regolamento (UE) 2018/669 della Commissione del 16 aprile 2018 recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 115 del 4.5.2018, pag. 1.
+[^203]: Regolamento (UE) 2019/521 della Commissione, del 27 marzo 2019, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 86 del 28.3.2019, pag. 1.
+[^204]: Regolamento (UE) 2018/1480 della Commissione, del 4 ottobre 2018, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele e che corregge il regolamento (UE) 2017/776 della Commissione, versione della GU L 251 del 5.10.2018, pag. 1.
+[^205]: Regolamento delegato (UE) 2020/217 della Commissione, del 4 ottobre 2019 che modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, il regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele e che rettifica il regolamento (UE) 2017/776 della Commissione, versione della GU L 44 del 18.2.2020, pag. 1.
+[^206]: Regolamento delegato (UE) 2020/1182 della Commissione del 19 maggio 2020 recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, dell’allegato VI, parte 3, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 261 dell’11.8.2020, pag. 2.
+[^207]: Regolamento delegato (UE) 2021/849 della Commissione, dell’11 marzo 2021, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, dell’allegato VI, parte 3, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 188 del 28.5.2021, pag. 27.
+[^208]: Regolamento delegato (UE) 2022/692 della Commissione, del 16 febbraio 2022, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 129 del 3.5.2022, pag. 1.
+[^209]: Regolamento delegato (UE) 2023/1435 della Commissione, del 2 maggio 2023, che modifica il regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele per quanto riguarda la modifica delle voci dell’allegato VI, parte 3, dell’acido 2-etilesanoico e suoi sali; dell’acido borico; del triossido di diboro; dell’eptaossido di tetraboro e disodio, idrato; del tetraborato di disodio, anidro; dell’acido ortoborico, sale sodico; del tetraborato di disodio decaidrato e del tetraborato di disodio pentaidrato, versione della GU L 176 dell’11.7.2023, pag. 6.
+[^210]: Regolamento delegato (UE) 2023/707 della Commissione del 19 dicembre 2022 che modifica il regolamento (CE) n. 1272/2008 per quanto riguarda i criteri e le classi di pericolo per la classificazione, l’etichettatura e l’imballaggio delle sostanze e delle miscele, versione della GU L 93 del 31.3.2023, pag. 7.
+[^211]: Regolamento delegato (UE) 2024/197 della Commissione, del 19 ottobre 2023, che modifica il regolamento (CE) n. 1272/2008 per quanto riguarda la classificazione e l’etichettatura armonizzate di determinate sostanze, versione della GU L, 2024/197, 5.1.2024.
+[^212]: Regolamento delegato (UE) 2024/2564 della Commissione, del 19 giugno 2024, che modifica il regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio per quanto riguarda la classificazione e l’etichettatura armonizzate di determinate sostanze, versione della GU L, 2024/2564, 30.9.2024.
+[^213]: Regolamento delegato (UE) 2025/1222 della Commissione, del 2 aprile 2025 che modifica il regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio per quanto riguarda la classificazione e l’etichettatura armonizzate di determinate sostanze, versione della GU L, 2025/1222, 20.6.2025.
+[^214]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/506 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Fa stato la versione del 1° settembre 2025, che contiene 247 sostanze e gruppi di sostanze.
+[^215]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) 2022/477, GU L 98 del 25.3.2022, pag. 38.
+[^216]: Cfr. nota a piè di pagina relativa all’all. 2 n. 1.
+[^217]: Cfr. nota a piè di pagina relativa all’art. 2 cpv. 4.
+[^218]: Il numero della frase H non deve figurare nell’etichettatura.
+[^219]: RS 814.81
+[^220]: Il numero della frase R non deve figurare nell’etichettatura.
+[^221]: Le mod. possono essere consultate alla RU 2015 1903.
+[^222]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/444 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando. Fa stato la versione del 1° set. 2022, che contiene 0 sostanze.
+[^223]: Precedentemente l’elenco poteva essere consultato all’indirizzo www.anmeldestelle.admin.ch > Temi > Diritto in materia di prodotti chimici e guide > Diritto in materia di prodotti chimici > Ordinanza sui prodotti chimici. Sino all’entrata in vigore della mod. del 9 ago. 2022 ha fatto stato la versione del 1° mag. 2022, che conteneva 3 sostanze.
