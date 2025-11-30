@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2025-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/4520/show_as_json"
+version: "2025-12-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/351/versions/4545/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Luzerner Polizei \*
 
 (PolV)
 
-vom 06.04.2004 (Stand 01.09.2025)
+vom 06.04.2004 (Stand 01.12.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -203,9 +203,9 @@ beschliesst:
 - a. \* Polizeiregion Stadt Luzern
 - b. \* Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
   -  …
-  -  Ebikon: Ebikon, Buchrain, Dierikon
+  -  Ebikon: Ebikon, Buchrain, Dierikon, Gisikon, Root
   -  Meggen: Meggen, Adligenswil, Meierskappel, Udligenswil
-  -  Root: Root, Gisikon
+  -  …
   -  Weggis: Weggis, Greppen, Vitznau
 - c. \* Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden und Gemeindeteilen:
   -  Reussbühl: Ortsteil Littau von Luzern
@@ -374,8 +374,10 @@ G 2004 293
 | § 9 Abs. 1, a. | 10.11.2009 | 01.01.2010 | eingefügt | G 2009 369 |
 | § 9 Abs. 1, b. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
 | § 9 Abs. 1, b., 1. | 10.11.2020 | 01.01.2021 | aufgehoben | G 2020-085 |
+| § 9 Abs. 1, b., 2. | 18.08.2025 | 01.12.2025 | geändert | G 2025-073 |
 | § 9 Abs. 1, b., 3. | 10.11.2020 | 01.01.2021 | geändert | G 2020-085 |
 | § 9 Abs. 1, b., 4. | 07.01.2025 | 01.01.2025 | geändert | G 2025-002 |
+| § 9 Abs. 1, b., 4. | 18.08.2025 | 01.12.2025 | aufgehoben | G 2025-073 |
 | § 9 Abs. 1, c. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
 | § 9 Abs. 1, c., 3. | 15.12.2009 | 01.01.2010 | geändert | G 2009 460 |
 | § 9 Abs. 1, c., 3. | 22.03.2016 | 01.06.2016 | geändert | G 2016 69 |
@@ -481,6 +483,8 @@ G 2004 293
 | 25.04.2023 | 01.09.2023 | § 9 Abs. 1, h., 3. | aufgehoben | G 2023-040 |
 | 07.01.2025 | 01.01.2025 | § 9 Abs. 1, b., 4. | geändert | G 2025-002 |
 | 18.08.2025 | 01.09.2025 | § 8 Abs. 1, e. | aufgehoben | G 2025-066 |
+| 18.08.2025 | 01.12.2025 | § 9 Abs. 1, b., 2. | geändert | G 2025-073 |
+| 18.08.2025 | 01.12.2025 | § 9 Abs. 1, b., 4. | aufgehoben | G 2025-073 |
 | 18.08.2025 | 01.09.2025 | § 9 Abs. 1, g., 1. | geändert | G 2025-066 |
 | 18.08.2025 | 01.09.2025 | § 9 Abs. 1, g., 3. | aufgehoben | G 2025-066 |
 
