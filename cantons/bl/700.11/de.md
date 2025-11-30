@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "700.11"
 title: "Verordnung zum Polizeigesetz"
 lang: "de"
-version: "2025-04-01"
-source: "https://www.lexfind.ch/tolv/252289/de"
+version: "2025-12-01"
+source: "https://www.lexfind.ch/tolv/256901/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3630"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Polizeigesetz * (Polizeiverordnung, PolV)
-Vom 9. Februar 1999 (Stand 1. April 2025)
+Vom 9. Februar 1999 (Stand 1. Dezember 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und auf das Polizeigesetz vom 28.11.19962), *
@@ -2489,6 +2489,16 @@ aufgehoben
 
 GS 2024.075
 
+25.11.2025
+
+01.12.2025
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2025.063
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
@@ -4334,14 +4344,27 @@ Inhalt geändert
 
 GS 2024.025
 
+Anhang 1
+
+25.11.2025
+
+01.12.2025
+
+Inhalt geändert
+
+GS 2025.063
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
 
-SGS 700.11 - 01.07.2024
+SGS 700.11
+
+Stand: 01.12.2025
 Anhang 1: Zuständigkeiten der Gemeinden gemäss § 6c
 § 7 Abs. 1 Bst. a Polizeigesetz
 § 7 Abs. 1 Bst. b Polizeigesetz
+
 § 7f ff. Polizeigesetz
 
 Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren
@@ -4537,10 +4560,13 @@ NEIN
 
 1/2
 
-SGS 700.11 - 01.07.2024
+SGS 700.11
+
+Stand: 01.12.2025
 Anhang 1: Zuständigkeiten der Gemeinden gemäss § 6c
 § 7 Abs. 1 Bst. a Polizeigesetz
 § 7 Abs. 1 Bst. b Polizeigesetz
+
 § 7f ff. Polizeigesetz
 
 Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren
@@ -4671,7 +4697,7 @@ NEIN
 NEIN
 NEIN
 NEIN
-NEIN
+JA
 NEIN
 NEIN
 NEIN
