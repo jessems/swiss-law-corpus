@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/328"
 title: "Verordnung vom 15. Juni 2001 über den Schutz der Amphibienlaichgebiete von nationaler Bedeutung (Amphibienlaichgebiete-Verordnung; AlgV)"
 short: "AlgV"
 lang: "de"
-version: "2017-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20171101/de/xml/fedlex-data-admin-ch-eli-cc-2001-328-20171101-de-xml-5.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/328/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2001-328-20251201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über den Schutz der Amphibienlaichgebiete<br>von nationaler Bedeu
 
 (Amphibienlaichgebiete-Verordnung; AlgV)
 
-vom 15. Juni 2001 (Stand am 1. November 2017)
+vom 15. Juni 2001 (Stand am 1. Dezember 2025)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 18*a* Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 1966[^1]<br>über den Natur- und Heimatschutz (NHG),
+gestützt auf Artikel 18*a* Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 1966[^1] <br>über den Natur- und Heimatschutz (NHG),
 
 verordnet:
 
@@ -181,9 +181,6 @@ Anhang 1
 | ZH342 | Kiesgrube Eggholz | Hagenbuch | 2017 |  |
 | ZH352 | Kiesgrube Ebertswil | Hausen am Albis | 2001 |  |
 | ZH358 | Weiher Fromoos (Gerhauweiher) | Hedingen | 2001 |  |
-
-| Nr. | Lokalität | Gemeinde(n) | Aufnahme | Revisionen |
-|---|---|---|---|---|
 | ZH367 | Mittelfeld-Kiesgrube | Hettlingen | 2007 |  |
 | ZH403 | Kiesgrube Hasel | Hittnau | 2001 |  |
 | ZH444 | Örmis | Illnau-Effretikon | 2001 |  |
@@ -252,7 +249,7 @@ Anhang 1
 | TG276 | Bichelsee | Turbenthal[^22] | 2007 |  |
 | ZG46 | Steinhauser Weiher | Kappel am Albis, Knonau[^23] | 2001 |  |
 |  | Kanton Bern |  |  |  |
-| BE10 | Büeltigen-Weiher | Bargen, Kallnach | 2001 |  |
+| BE4 | Mülau – Radelfingenau | Aarberg, Radelfingen | 2025 |  |
 | BE16 | Tannholz-Chatzestiel-Sibirie | Kappelen, Lyss | 2001 | 2017 |
 | BE20 | Grube Hardern | Lyss | 2003 |  |
 | BE47 | Mumenthaler Weiher | Aarwangen, Roggwil, Wynau | 2001 |  |
@@ -277,7 +274,7 @@ Anhang 1
 | BE174 | Tümpel bei Alter Aare Meienried | Dotzigen, Meienried | 2003 |  |
 | BE181 | Wengimoos | Wengi | 2001 |  |
 | BE183 | Bermoos | Bäriswil, Mattstetten, Urtenen-Schönbühl | 2001 |  |
-| BE184 | Ziegelei Fischermätteli | Burgdorf | 2001 | 2017 |
+| BE184 | Ziegelei Fischermätteli | Burgdorf | 2017 |  |
 | BE189 | Oberburger Schachen | Burgdorf, Heimiswil | 2017 |  |
 | BE199 | Bärmatten | Hindelbank | 2007 |  |
 | BE206 | Ziegeleigrube Oberburg | Oberburg | 2001 | 2017 |
@@ -288,6 +285,7 @@ Anhang 1
 | BE262 | Etang de Sagne | Sauge | 2001 |  |
 | BE269 | Lätti Gals | Gals | 2001 |  |
 | BE274 | Fanel | Gampelen, Ins | 2001 | 2017 |
+| BE275 | Ziegelmoos – Islerendüne | Gampelen, Ins | 2025 |  |
 | BE281 | Leuschelzmoos | Ins | 2001 |  |
 | BE283 | Inser-Weiher | Ins | 2001 |  |
 | BE323 | Hahnenmoosbergli | Adelboden, Lenk |  |  |
@@ -349,12 +347,14 @@ Anhang 1
 | BE1127 | Muttli | Müntschemier | 2001 |  |
 | BE1135 | Cornez de la Mairie | Sorvilier | 2001 |  |
 | BE1136 | Vieille Birse | Court, Sorvilier | 2001 |  |
+| BE1138 | Gravière + STEP | Loveresse | 2025 |  |
 | BE1139 | Biaufond | La Ferrière[^26] | 2001 |  |
 | BE1189 | Weihermatt | Ostermundigen | 2017 |  |
 | BE1206 | Chrümpelhütte | Trubschachen | 2017 |  |
 | BE1237 | Chnuchelhusgrube | Diessbach bei Büren, Grossaffoltern | 2017 |  |
 | BE1239 | Hirschigraben | Oberlangenegg, Unterlangenegg | 2017 |  |
 | BE1522 | Stängelacher | Bargen | 2017 |  |
+| BE1938 | Fraubrunnenmoos | Fraubrunnen | 2025 |  |
 |  | Kanton Luzern |  |  |  |
 | LU3 | Staldenmoos | Alberswil, Willisau | 2001 | 2017 |
 | LU5 | Schlossweiher Altishofen | Altishofen | 2001 |  |
@@ -400,21 +400,23 @@ Anhang 1
 | LU486 | Grueb Grossfeld | Triengen | 2001 |  |
 | LU491 | Wagenmoos | Udligenswil | 2001 |  |
 | LU512 | Ostergau | Grosswangen, Willisau | 2001 | 2017 |
-| LU519 | Grube Stoos Hüswil | Ufhusen, Zell | 2001 |  |
+| LU519 | Grube Stoos Hüswil | Ufhusen, Zell | 2001 | 2025 |
 | LU523 | Forenmoos | Adligenswil, Meggen | 2001 |  |
 | LU524 | Moosweiher | Adligenswil, Udligenswil | 2001 |  |
 | LU532 | Chänzeli/Schachen | Buchrain, Emmen | 2001 | 2017 |
 | LU582 | Grisigen | Horw | 2017 |  |
 | LU606 | Wannenholz | Inwil | 2001 |  |
-| LU669 | Lättloch | Gettnau | 2001 |  |
+| LU669 | Lättloch | Willisau | 2001 | 2025 |
 | LU746 | Zihlmatt Allmend | Horw, Luzern | 2017 |  |
+| LU765 | Sagerhüsli | Dagmersellen | 2025 |  |
 | LU983 | Buttenberg | Rickenbach | 2017 |  |
+| LU1107 | Venedig | Sursee | 2025 |  |
 |  | Kanton Uri |  |  |  |
 | UR59 | Bi den Seelenen | Isenthal | 2001 |  |
 | UR76 | Schlossried | Seedorf | 2001 |  |
 | UR77 | Reussdelta | Altdorf, Flüelen, Seedorf | 2001 |  |
 | UR104 | Alpler See | Sisikon | 2001 |  |
-| UR106 | Bodenwald | Attinghausen | 2017 |  |
+| UR106 | Bodenwald | Attinghausen | 2017 | 2025 |
 |  | Kanton Schwyz |  |  |  |
 | SZ2 | Breitried/Schützenried | Einsiedeln, Unteriberg | 2001 |  |
 | SZ3 | Oberer Sihlsee Euthal | Einsiedeln | 2001 |  |
@@ -422,13 +424,13 @@ Anhang 1
 | SZ5 | Sihlsee Steinbach (Lukasrank) | Einsiedeln | 2001 |  |
 | SZ7 | Klosterweiher | Einsiedeln | 2001 |  |
 | SZ10 | Trachslauerweiher | Einsiedeln | 2001 |  |
-| SZ30 | Schindellegi | Feusisberg | 2001 | 2017 |
+| SZ30 | Schindellegi | Feusisberg | 2017 |  |
 | SZ34 | Dreiwässern | Feusisberg | 2001 |  |
 | SZ60 | Reumeren | Reichenburg | 2001 |  |
 | SZ68 | Sägel, Schutt, Lauerzersee | Arth, Lauerz, Steinen | 2001 |  |
 | SZ72 | Grosswijer | Arth | 2017 |  |
 | SZ77 | Klosterried Ingenbohl | Ingenbohl | 2001 |  |
-| SZ131 | Hinter Ibach | Schwyz | 2001 | 2017 |
+| SZ131 | Hinter Ibach | Schwyz | 2017 |  |
 | SZ138 | Aazopf | Lauerz, Steinen | 2001 |  |
 | SZ152 | Bätzimatt | Tuggen | 2001 |  |
 | SZ171 | Pfaffenhaut | Küssnacht | 2017 |  |
@@ -441,7 +443,7 @@ Anhang 1
 | OW47 | Jänzimatt | Giswil | 2007 |  |
 | OW63 | Usser Allmend | Giswil, Sarnen | 2007 |  |
 | OW78 | Gerzensee, Blindseeli | Kerns | 2001 |  |
-| OW109 | Lungerer See Nordende | Lungern | 2001 | 2017 |
+| OW109 | Lungerer See Nordende | Lungern | 2017 |  |
 | OW123 | Hanenriet | Sachseln | 2001 |  |
 | OW127 | Sachsler Seefeld | Sachseln | 2001 |  |
 | OW167 | Sewenseeli | Sarnen | 2001 |  |
@@ -451,7 +453,7 @@ Anhang 1
 |  | Kanton Nidwalden |  |  |  |
 | NW59 | Gnappiried | Stans | 2001 |  |
 | NW61 | Vierwaldstättersee Hüttenort | Stansstad | 2001 |  |
-| NW62 | Stansstader Ried/Rotzloch | Ennetmoos, Stansstad | 2001 |  |
+| NW62 | Stansstader Ried/Rotzloch | Ennetmoos, Stansstad | 2001 | 2025 |
 | NW69 | Chrotteseeli Obbürgen | Stansstad | 2001 |  |
 |  | Kanton Glarus |  |  |  |
 | GL2 | Niederriet | Glarus Nord | 2001 |  |
@@ -466,15 +468,17 @@ Anhang 1
 | ZG43 | Binzmüli | Risch | 2001 |  |
 | ZG46 | Steinhauser Weiher | Baar, Steinhausen[^27] | 2001 |  |
 |  | Kanton Freiburg |  |  |  |
-| FR5 | Les Grèves, Gletterens-Portalban | Delley-Portalban, Gletterens | 2001 |  |
-| FR10 | La Russille, Vers les Gours | Montagny, Prez-vers-Noréaz | 2001 | 2017 |
+| FR5 | Les Grèves, Gletterens‑Portalban | Delley-Portalban, Gletterens | 2001 | 2025 |
+| FR10 | La Russille, Vers les Gours | Montagny, Prez-vers-Noréaz | 2017 |  |
 | FR35 | Poutes Paluds | Val-de-Charmey | 2001 |  |
 | FR43 | Le Liti | Bas-Intyamon | 2001 |  |
 | FR52 | Gros Chadoua | Grandvillard | 2001 |  |
 | FR53 | Le Mongeron | Gruyères | 2001 |  |
 | FR59 | Le Lity | Haut-Intyamon | 2001 |  |
+| FR69 | Les Auges | Bas-Intyamon | 2001 | 2017/25 |
 | FR88 | Le Taconnet | Ependes, Ferpicloz, Le Mouret | 2001 | 2017 |
 | FR89 | Le Mouret | Ferpicloz, Le Mouret | 2001 |  |
+| FR96 | Contramont | Gibloux | 2025 |  |
 | FR99 | La Tuilerie | Autigny, Cottens, La Brillaz | 2001 |  |
 | FR100 | Les Nex | La Brillaz | 2001 |  |
 | FR102 | Les Dailles | Gibloux | 2001 |  |
@@ -486,20 +490,21 @@ Anhang 1
 | FR147 | Düdingermoos | Düdingen | 2001 | 2017 |
 | FR161 | Rohrmoos | Plaffeien | 2001 |  |
 | FR166 | Nümatt | Plasselb | 2001 |  |
-| FR170 | Entenmoos | Rechthalten | 2001 |  |
-| FR200 | Rathvel | Châtel-Saint-Denis | 2001 | 2017 |
-| FR201 | Lac des Joncs | Châtel-Saint-Denis | 2001 |  |
-| FR210 | La Grève, La Grande Gouille | Estavayer | 2001 |  |
-| FR211 | La Grève, Autavaux, Forel | Estavayer | 2001 |  |
-| FR214 | Les Grèves, Cheyres sud | Cheyres-Châbles | 2001 |  |
-| FR215 | Les Grèves, Cheyres-Font | Cheyres-Châbles, Estavayer | 2001 |  |
+| FR170 | Entenmoos | Rechthalten | 2001 | 2025 |
+| FR200 | Rathvel | Châtel-Saint-Denis | 2017 |  |
+| FR201 | Lac des Joncs | Châtel-Saint-Denis | 2001 | 2025 |
+| FR210 | La Grève, La Grande Gouille | Estavayer | 2001 | 2025 |
+| FR211 | La Grève, Autavaux, Forel | Estavayer | 2001 | 2025 |
+| FR214 | Les Grèves, Cheyres sud | Cheyres-Châbles | 2001 | 2025 |
+| FR215 | Les Grèves, Cheyres-Font | Cheyres-Châbles, Estavayer | 2001 | 2025 |
 | FR216 | Ancienne carrière Les Saus | Cheyres-Châbles | 2003 |  |
-| FR217 | Pra-les-Bous | Belmont-Broye, Montagny | 2001 | 2017 |
+| FR217 | Pra-les-Bous | Belmont-Broye, Montagny | 2001 | 2017/25 |
 | FR218 | Overesses | Courtepin | 2001 |  |
 | FR220 | Petite Sarine | Arconciel, Gibloux, Hauterive, Marly, Pont‑la‑Ville, Treyvaux | 2001 | 2017 |
 | FR224 | Pré aux Boeufs | Mont-Vully | 2017 |  |
 | FR276 | Vuibroye | Ecublens, Rue | 2001 |  |
 | FR411 | Krümmi | Ried bei Kerzers | 2017 |  |
+| FR430 | La Léchire | Marly | 2017 | 2025 |
 | FR503 | Ärgera | Giffers, Marly, Pierrafortscha, Plasselb, St. Silvester, Tentlingen, Villarsel-sur-Marly | 2017 |  |
 | FR541 | Hinterem Horn | Galmiz, Mont-Vully | 2017 |  |
 | BE100 | Sense- und Schwarzwassergraben | Alterswil, Heitenried, Plaffeien, St. Antoni, Ueberstorf[^28] | 2017 |  |
@@ -517,11 +522,14 @@ Anhang 1
 | SO117 | Sumpfwiese Neuhüsli | Beinwil | 2017 |  |
 | SO137 | Höchweidli | Hägendorf | 2017 |  |
 | SO143 | Lobiseiweiher | Balsthal, Mümliswil-Ramiswil | 2017 |  |
+| SO160 | Olten Gheid | Olten | 2025 |  |
 | SO177 | Grenchner Witi | Grenchen | 2017 |  |
+| SO216 | Herrenmatt | Selzach | 2025 |  |
 |  | Kanton Basel-Stadt |  |  |  |
-| BS4 | Eisweiher und Wiesenmatten | Riehen | 2001 |  |
-| BS10 | Autal | Riehen | 2001 |  |
+| BS4 | Eisweiher und Wiesenmatten | Riehen | 2001 | 2025 |
+| BS10 | Autal | Riehen | 2001 | 2025 |
 |  | Kanton Basel-Landschaft |  |  |  |
+| BL3 | Ziegelei Allschwil | Allschwil | 2025 |  |
 | BL45 | Ziegelei Oberwil | Oberwil | 2001 | 2007 |
 | BL62 | Buechloch | Reinach, Therwil | 2001 |  |
 | BL64 | Mooswasen | Therwil | 2001 |  |
@@ -535,24 +543,31 @@ Anhang 1
 | BL620 | Holi Gass | Reinach, Therwil | 2017 |  |
 | BL623 | Klingenthal-Lachmatt | Muttenz, Pratteln | 2017 |  |
 |  | Kanton Schaffhausen |  |  |  |
+| SH20 | Rudolfensee | Thayngen | 2025 |  |
 | SH21 | Morgetshofsee | Thayngen | 2001 |  |
 | SH31 | Bohnerzgruben Färberwiesli | Beringen | 2001 |  |
-| SH43 | Eschheimer Weiher | Beringen, Schaffhausen | 2001 |  |
-| SH69 | Lehmlöcher Rüti | Lohn | 2001 |  |
-| SH70 | Lehmlöcher Dicki | Büttenhardt, Lohn | 2001 |  |
+| SH43 | Eschheimer Weiher | Beringen, Schaffhausen | 2001 | 2025 |
+| SH69 | Lehmlöcher Rüti | Lohn | 2001 | 2025 |
+| SH70 | Lehmlöcher Dicki | Büttenhardt, Lohn | 2001 | 2025 |
 | SH401 | Feuchtgebiet Widen | Neunkirch | 2001 |  |
+| SH402 | Bohnerzlöcher Winterihau | Neunkirch | 2025 |  |
 | SH1501 | Bachtelli/Seeli | Dörflingen | 2001 |  |
+| SH1502 | Zwing | Dörflingen | 2025 |  |
+| SH1701 | Zementi Wippel West | Lohn | 2025 |  |
 | SH1901 | Rohrenbüeli-Stritholz | Schaffhausen, Stetten | 2001 |  |
-| SH3201 | Bohnerzgruben Chäferhölzli | Beringen | 2001 |  |
+| SH2006 | Riedgebiet Schliffenhalde | Thayngen | 2025 |  |
+| SH3201 | Bohnerzgruben Chäferhölzli | Beringen | 2001 | 2025 |
 | SH3902 | Moos-Buck Herblingen | Schaffhausen, Stetten | 2001 |  |
 | SH3933 | Spitzwisen | Schaffhausen | 2017 |  |
 | SH6203 | Alte Biberschleife | Hemishofen, Ramsen | 2001 |  |
 | SH6301 | Ried/Lehmgrueb Hofenacker | Ramsen | 2001 |  |
 | SH6401 | Egelsee Degerfeld Wagenhausen | Stein am Rhein | 2001 |  |
 | SH7101 | Weiher Lochgraben | Hallau | 2001 |  |
+| SH7103 | Becken Rüti | Hallau | 2025 |  |
+| SH7403 | Bohnerzgruben Stockerhau | Wilchingen | 2025 |  |
 |  | Kanton Appenzell Ausserrhoden |  |  |  |
 | AR1 | Saumweiher | Herisau | 2017 |  |
-| AR44 | Grub AR/Dorfweiher | Grub | 2001 | 2017 |
+| AR44 | Grub AR/Dorfweiher | Grub | 2017 |  |
 | AR118 | Wissenbachschlucht | Herisau[^30] | 2001 |  |
 |  | Kanton Appenzell Innerrhoden |  |  |  |
 |  | Keine Objekte |  |  |  |
@@ -562,7 +577,7 @@ Anhang 1
 | SG21 | Ochsenweid | Gaiserwald, St. Gallen | 2001 |  |
 | SG27 | Ziegelei Bruggwald | Wittenbach | 2001 |  |
 | SG30 | Huebermoos | Berg, Wittenbach | 2001 |  |
-| SG33 | Kiesgrube Schuppis | Goldach | 2001 | 2017 |
+| SG33 | Kiesgrube Schuppis | Goldach, Tübach | 2001 | 2017/25 |
 | SG42 | Goldachtobel | Goldach, Mörschwil, St. Gallen, Untereggen | 2017 |  |
 | SG59 | Schlossweiher | Untereggen | 2001 |  |
 | SG70 | Höchstern | Balgach, Widnau | 2017 |  |
@@ -575,7 +590,7 @@ Anhang 1
 | SG170 | Alte Lehmgrube Hilpert | Oberriet | 2001 |  |
 | SG177 | Wichenstein | Oberriet | 2001 |  |
 | SG179 | Spitzmäder | Altstätten, Oberriet | 2001 |  |
-| SG190 | Au Büchel | Rüthi | 2001 | 2017 |
+| SG190 | Au Büchel | Rüthi | 2017 |  |
 | SG201 | Wiesenfurt | Buchs, Sennwald | 2001 |  |
 | SG205 | Retentionsbecken Ceres Rhein-Au | Buchs | 2001 |  |
 | SG236 | Burstried, Galgenmad | Sennwald | 2001 |  |
@@ -610,12 +625,12 @@ Anhang 1
 | AR118 | Wissenbachschlucht | Flawil[^31] | 2001 |  |
 | TG40 | Hudelmoos | Muolen[^32] | 2001 |  |
 |  | Kanton Graubünden |  |  |  |
-| GR37 | Flaz Golfweiher | Celerina/Schlarigna, Samedan | 2001 | 2017 |
+| GR37 | Flaz Golfweiher | Celerina/Schlarigna, Samedan | 2017 |  |
 | GR43 | Palüds-Agnas | Bever | 2001 |  |
 | GR82 | Cavloc | Bregaglia | 2001 |  |
 | GR102 | Lais da Pesch | Scuol | 2001 |  |
 | GR106 | Lai da Tarasp | Scuol | 2001 |  |
-| GR111 | Duigls | Scuol | 2001 |  |
+| GR111 | Duigls | Scuol | 2001 | 2025 |
 | GR118 | Plan da Chomps | Valsot | 2001 |  |
 | GR120 | Craistas | Valsot | 2001 |  |
 | GR121 | Ischlas da Strada | Valsot |  |  |
@@ -644,7 +659,7 @@ Anhang 1
 | GR457 | Pro Niev | Domleschg | 2001 |  |
 | GR470 | Sayser See | Trimmis | 2001 |  |
 | GR567 | Punt Planet | Val Müstair | 2001 |  |
-| GR568 | Flin | S-chanf | 2001 |  |
+| GR568 | Flin | S-chanf | 2001 | 2025 |
 | GR569 | Lag Miert | Cazis, Rhäzüns | 2001 |  |
 | GR570 | Tola | Fläsch | 2001 | 2017 |
 | GR572 | Fröschaboda Val Madris | Bregaglia | 2001 |  |
@@ -657,15 +672,15 @@ Anhang 1
 | AG96 | Moos | Boniswil, Seengen | 2001 |  |
 | AG102 | Feldenmoos | Boswil, Kallern | 2001 |  |
 | AG104 | Niedermoos | Boswil | 2001 |  |
-| AG120 | Fischergrien | Böttstein | 2001 |  |
+| AG120 | Fischergrien | Böttstein | 2001 | 2025 |
 | AG128 | Eichholz-Hegnau | Bremgarten, Fischbach-Göslikon | 2001 | 2017 |
 | AG129 | Schwand | Bremgarten | 2001 |  |
-| AG139 | Haldengutweiher | Brittnau | 2001 |  |
+| AG139 | Haldengutweiher | Brittnau | 2001 | 2025 |
 | AG149 | Auschachen | Brugg, Windisch | 2001 |  |
 | AG159 | Lostorf | Buchs, Suhr | 2001 |  |
 | AG163 | Burger Weiher | Burg | 2001 |  |
 | AG176 | Kiesgrube Egg | Dürrenäsch | 2001 |  |
-| AG181 | Mattenplätz | Eiken | 2001 |  |
+| AG181 | Mattenplätz | Eiken | 2001 | 2025 |
 | AG183 | Weiher im Tal | Eiken | 2001 |  |
 | AG201 | Dickhölzli | Bremgarten, Fischbach-Göslikon | 2001 |  |
 | AG202 | Zelgli/Höll | Fischbach-Göslikon, Niederwil | 2001 |  |
@@ -675,8 +690,8 @@ Anhang 1
 | AG233 | Mättenfeld | Gontenschwil, Oberkulm | 2001 |  |
 | AG254 | Wolfshüsli | Hägglingen, Wohlen | 2001 |  |
 | AG260 | Binsenweiher | Habsburg, Hausen | 2001 | 2017 |
-| AG268 | Steinrüti | Bremgarten, Rottenschwil | 2001 |  |
-| AG276 | Kohlschwärzi | Hirschthal, Muhen | 2001 |  |
+| AG268 | Steinrüti | Bremgarten, Rottenschwil | 2001 | 2025 |
+| AG276 | Kohlschwärzi | Muhen | 2001 | 2025 |
 | AG279 | Schümel | Holderbank | 2001 |  |
 | AG284 | Graströchni Hard | Holziken | 2001 |  |
 | AG294 | Rüssmatten | Jonen | 2001 |  |
@@ -684,19 +699,19 @@ Anhang 1
 | AG304 | Ankematt | Eiken, Kaisten | 2001 |  |
 | AG305 | Heuberg | Kaisten, Laufenburg | 2001 |  |
 | AG307 | Tägerhau | Kaisten | 2001 |  |
-| AG340 | Giriz | Koblenz | 2001 |  |
-| AG344 | Hof | Kölliken | 2001 |  |
+| AG340 | Giriz | Koblenz | 2001 | 2025 |
+| AG344 | Hof | Kölliken | 2001 | 2025 |
 | AG348 | Grossmoos | Kölliken | 2001 |  |
-| AG349 | Walisgraben | Kölliken | 2001 |  |
+| AG349 | Walisgraben | Kölliken | 2001 | 2025 |
 | AG350 | Zopfmatt | Kölliken | 2001 |  |
 | AG367 | Alte Reuss | Eggenwil, Künten | 2001 |  |
 | AG368 | Ägerten-Matteneich | Künten, Stetten | 2001 | 2017 |
 | AG404 | Gippinger Grien | Leuggern | 2001 |  |
 | AG407 | Sagenmülitäli | Bözberg, Effingen | 2001 |  |
 | AG416 | Talweiher | Magden | 2001 |  |
-| AG436 | Äbereich | Mellingen, Stetten | 2001 |  |
+| AG436 | Äbereich | Mellingen, Stetten | 2001 | 2025 |
 | AG439 | Burgergrube | Burg, Menziken | 2001 |  |
-| AG440 | Schmulzenchopf | Menziken | 2001 |  |
+| AG440 | Schmulzenchopf | Menziken | 2001 | 2025 |
 | AG449 | Oberschachen | Merenschwand | 2001 |  |
 | AG453 | Birri-Weiher | Aristau, Merenschwand | 2001 |  |
 | AG454 | Schorengrindel | Merenschwand | 2001 |  |
@@ -705,14 +720,14 @@ Anhang 1
 | AG468 | Breitsee | Möhlin | 2001 |  |
 | AG469 | Wolfhöhli/Chüelespitz | Möhlin | 2007 |  |
 | AG471 | Haumättli | Möhlin | 2001 |  |
-| AG493 | Schoren Schachen | Mühlau | 2001 |  |
+| AG493 | Schoren Schachen | Mühlau | 2001 | 2025 |
 | AG522 | Torfmoos | Niederrohrdorf | 2001 |  |
 | AG523 | Egelmoos | Niederrohrdorf | 2001 |  |
 | AG525 | Rütermoos | Niederwil, Wohlen | 2001 |  |
-| AG526 | Löliweiher | Niederwil, Tägerig | 2001 |  |
+| AG526 | Löliweiher | Niederwil, Tägerig | 2001 | 2025 |
 | AG527 | Chlosteräcker | Niederwil, Tägerig | 2001 |  |
 | AG530 | Hard | Niederwil | 2001 |  |
-| AG533 | Krähhübel | Niederwil | 2001 |  |
+| AG533 | Krähhübel | Niederwil | 2001 | 2025 |
 | AG534 | Breiti | Niederwil | 2001 |  |
 | AG569 | Schachen | Oberrüti | 2001 |  |
 | AG582 | Looweiher/Heidenloch | Aarburg, Oftringen | 2001 |  |
@@ -727,35 +742,36 @@ Anhang 1
 | AG669 | Heftihof | Jonen, Rottenschwil | 2001 |  |
 | AG671 | Stille Reuss | Rottenschwil | 2001 |  |
 | AG681 | Langenmoos | Meisterschwanden, Sarmenstorf | 2001 |  |
+| AG695 | Tongrube Eriwis | Schinznach | 2001 | 2017/25 |
 | AG734 | Töniweiher | Sins | 2001 |  |
 | AG742 | Franzosenweiher und Altes Bad | Spreitenbach[^34] | 2001 |  |
 | AG749 | Kaltacker | Staffelbach | 2001 |  |
-| AG759 | Wildenau | Stetten | 2001 |  |
+| AG759 | Wildenau | Stetten | 2001 | 2025 |
 | AG765 | Ramoos | Strengelbach, Vordemwald | 2001 |  |
 | AG766 | Ziegelmatt | Strengelbach | 2001 |  |
 | AG780 | Schwarzrain | Laufenburg | 2001 |  |
-| AG799 | Schwarzmatt | Bözberg | 2001 |  |
+| AG799 | Schwarzmatt | Bözberg | 2001 | 2025 |
 | AG815 | Rottenschwiler Moos | Bremgarten, Rottenschwil | 2001 |  |
-| AG820 | Breitmoos | Untersiggenthal | 2001 | 2017 |
+| AG820 | Breitmoos | Untersiggenthal | 2001 | 2017/25 |
 | AG821 | Hard | Untersiggenthal, Würenlingen | 2017 |  |
 | AG843 | Umiker Schachen | Brugg, Villnachern | 2001 |  |
 | AG881 | Windischer Schachen | Windisch | 2001 |  |
 | AG882 | Fröschegräbe | Windisch | 2001 |  |
-| AG910 | Ägelmoos | Mellingen, Wohlenschwil | 2001 |  |
-| AG925 | Lochmatt | Zeihen | 2001 |  |
+| AG910 | Ägelmoos | Mellingen, Wohlenschwil | 2001 | 2025 |
+| AG925 | Lochmatt | Zeihen | 2001 | 2025 |
 | AG931 | Ägelsee | Zeiningen | 2001 |  |
 | AG941 | Bärenmoosweiher | Zofingen | 2001 |  |
-| AG960 | Im See | Bad Zurzach | 2001 |  |
+| AG960 | Im See | Zurzach | 2001 | 2025 |
 | AG2002 | Butzenmoos | Aristau | 2001 |  |
 | AG2003 | Bremengrien | Aristau, Merenschwand | 2001 |  |
 | AG2005 | Folenweid | Bremgarten | 2001 |  |
-| AG2008 | Lindimatt | Möriken-Wildegg | 2001 |  |
+| AG2008 | Lindimatt | Möriken-Wildegg | 2001 | 2025 |
 | AG2011 | Eggimoos | Niederwil | 2001 |  |
 | AG2012 | Friedgraben | Oberlunkhofen, Rottenschwil, Unterlunkhofen | 2001 |  |
 | AG2015 | Bösimoos | Niederrohrdorf, Remetschwil, Stetten | 2001 |  |
 | AG2016 | Unterzelg | Villmergen | 2001 |  |
 | AG2150 | Zollester | Reinach | 2001 |  |
-| AG2230 | Buech/Steiacher | Schafisheim, Staufen | 2007 |  |
+| AG2230 | Buech/Steiacher | Schafisheim, Staufen | 2007 | 2025 |
 | AG2409 | Dorfrüti | Aristau, Merenschwand | 2001 |  |
 | AG2419 | Forenmoos | Bremgarten, Bünzen | 2001 |  |
 | AG2725 | Maiholz | Muri | 2001 |  |
@@ -766,21 +782,23 @@ Anhang 1
 | AG3431 | Schlaufe | Niederwil | 2007 |  |
 | AG3432 | Foort | Eggenwil | 2007 |  |
 | AG3433 | Eriwis | Schinznach | 2017 |  |
+| AG4514 | Paradis | Hägglingen, Niederwil | 2025 |  |
 |  | Kanton Thurgau |  |  |  |
 | TG7 | Kiesgrube Atzenholz | Egnach |  |  |
 | TG34 | Biessenhofer Weiher | Amriswil, Erlen | 2001 |  |
 | TG40 | Hudelmoos | Amriswil, Zihlschlacht-Sitterdorf[^35] | 2001 |  |
 | TG49 | Hauptwiler Weiher | Hauptwil-Gottshaus |  |  |
-| TG62 | Kiesgrube Freudenberg | Hohentannen | 2001 |  |
+| TG62 | Kiesgrube Freudenberg | Hohentannen | 2001 | 2025 |
 | TG69 | Langstuden Befang | Sulgen | 2007 |  |
 | TG72 | Wiimoos | Erlen, Sulgen |  |  |
 | TG82 | Sürch | Basadingen-Schlattingen |  |  |
 | TG89 | Schaarenwies/Schaarenwald | Diessenhofen, Schlatt | 2007 |  |
 | TG93 | Bächli-Gishalde | Schlatt |  |  |
-| TG94 | Riet | Schlatt |  |  |
+| TG94 | Riet | Schlatt | 2003 | 2025 |
+| TG98 | Kiesgruben Steig | Aadorf | 2001 | 2025 |
 | TG104 | Luggeseeli | Aadorf | 2003 |  |
-| TG116 | Baggersee Chasperäcker | Frauenfeld | 2001 |  |
-| TG117 | Ägelsee | Gachnang | 2001 |  |
+| TG116 | Baggersee Chasperäcker | Frauenfeld | 2001 | 2025 |
+| TG117 | Ägelsee | Gachnang | 2001 | 2025 |
 | TG127 | Allmend | Felben-Wellhausen, Frauenfeld | 2001 |  |
 | TG165 | Mösliweiher | Neunforn | 2003 |  |
 | TG166 | Müliweier | Neunforn | 2003 |  |
@@ -788,7 +806,7 @@ Anhang 1
 | TG177 | Kiesgrube Bärg | Stettfurt | 2003 |  |
 | TG179 | Grüt-Bietenhart-Wolfsbüel | Hüttlingen, Thundorf | 2001 |  |
 | TG197 | Kiesweiher Weidacker | Uesslingen-Buch[^36] | 2001 |  |
-| TG200 | Googlete | Uesslingen-Buch | 2003 |  |
+| TG200 | Googlete | Uesslingen-Buch | 2003 | 2025 |
 | TG213 | Bommer Weiher | Kemmental | 2003 |  |
 | TG231 | Espen Riet | Ermatingen, Gottlieben | 2007 | 2017 |
 | TG242 | Lengwiler Weiher | Kreuzlingen, Lengwil | 2001 |  |
@@ -798,21 +816,22 @@ Anhang 1
 | TG276 | Bichelsee | Bichelsee-Balterswil[^37] | 2007 |  |
 | TG294 | Lommiser Riet | Lommis |  |  |
 | TG316 | Ägelsee | Sirnach, Wilen | 2007 |  |
-| TG349 | Grütriet | Wängi | 2007 |  |
+| TG349 | Grütriet | Wängi | 2007 | 2025 |
 | TG367 | Kiesgruben Neuhus-Bälisteig | Eschenz, Wagenhausen | 2001 |  |
+| TG376 | Böckler | Homburg | 2025 |  |
 | TG386 | Bächler | Homburg |  |  |
-| TG387 | Grube Trubeschloo | Homburg | 2001 |  |
+| TG387 | Grube Trubeschloo | Homburg | 2001 | 2025 |
 | TG388 | Hüttwiler Seen | Hüttwilen, Uesslingen-Buch | 2001 |  |
 | TG413 | Schoren Riet | Uesslingen-Buch, Warth-Weiningen |  |  |
-| TG424 | Ägelsee | Salenstein |  |  |
+| TG424 | Ägelsee | Salenstein | 2003 | 2025 |
 | TG425 | Grube Gündelhart | Homburg | 2007 |  |
-| TG429 | Wolfsgrueb | Homburg | 2007 |  |
+| TG429 | Wolfsgrueb | Homburg | 2007 | 2025 |
 | TG432 | Waldriet Grosswis | Homburg | 2001 |  |
 | TG438 | Heeristobel | Berlingen, Steckborn | 2003 | 2007 |
 | TG440 | Etzwilerriet | Wagenhausen | 2001 |  |
-| TG443 | Reservat Schule Kaltenbach | Wagenhausen |  |  |
-| TG462 | Grube Moos N Weerswilen | Weinfelden |  |  |
-| TG466 | Sangen-Mülifang | Bürglen, Weinfelden | 2001 | 2003/17 |
+| TG443 | Reservat Schule Kaltenbach | Wagenhausen | 2003 | 2025 |
+| TG462 | Grube Moos N Weerswilen | Weinfelden | 2003 | 2025 |
+| TG466 | Sangen-Mülifang | Bürglen, Weinfelden | 2001 | 2003/<br>17/25 |
 | TG472 | Lehmgrube Opfershofen | Bürglen | 2001 |  |
 | TG488 | Kiesgrube Schürliwiesen | Kemmental | 2001 |  |
 | TG494 | Pflanzgarten Tätsch | Weinfelden |  |  |
@@ -835,7 +854,7 @@ Anhang 1
 | TI114 | Cassina di Lago | Quinto | 2001 |  |
 | TI127 | Belladrum | Ascona, Losone | 2007 |  |
 | TI139 | Pescicoltura Golino | Centovalli | 2001 | 2017 |
-| TI147 | Lanche Al Pizzante | Cugnasco-Gerra, Locarno | 2001 | 2017 |
+| TI147 | Lanche Al Pizzante | Cugnasco-Gerra, Locarno | 2017 |  |
 | TI152 | Bolle di Magadino | Gambarogno, Gordola, Locarno, Tenero-Contra | 2001 | 2017 |
 | TI153 | Barbescio-Bolletina Lunga | Losone | 2001 | 2007 |
 | TI158 | Piano di Arbigo | Losone | 2001 |  |
@@ -849,6 +868,7 @@ Anhang 1
 | TI201 | Lago di Lugano a Cantonetto | Caslano | 2001 |  |
 | TI202 | Cava Gere Croglio | Croglio | 2001 | 2017 |
 | TI209 | Ressiga | Monteggio | 2001 | 2017 |
+| TI210 | Lago di Muzzano | Collina d’Oro, Muzzano, Sorengo | 2025 |  |
 | TI211 | Bosco Agnuzzo | Collina d’Oro, Muzzano | 2001 |  |
 | TI212 | Palude San Giorgio | Agno, Neggio | 2007 |  |
 | TI215 | Lago d’Origlio | Origlio | 2007 | 2017 |
@@ -878,81 +898,87 @@ Anhang 1
 | TI337 | Basciocca (ovest) | Giubiasco, Sementina | 2001 | 2017 |
 | TI339 | Stagni San Giorgio | Morbio Inferiore | 2007 |  |
 | TI343 | Stagno Guana | Mendrisio | 2001 | 2017 |
+| TI344 | Pozza Pavü Ronco | Mendrisio | 2025 |  |
 | TI345 | Gole della Breggia | Castel San Pietro | 2017 |  |
 | TI347 | Pre Murin | Mendrisio | 2001 |  |
 | TI352 | Valle della Motta/Ai Prati | Novazzano | 2001 |  |
 | TI362 | Rompiga | Grancia, Lugano | 2001 |  |
 | TI373 | Santa Maria | Gudo | 2007 | 2017 |
+| TI474 | Ulcellina/Peschiera | Stabio | 2025 |  |
 | TI375 | Delta della Maggia | Ascona, Locarno | 2001 |  |
 | TI376 | Vigna | Mendrisio | 2001 | 2017 |
 | TI378 | Torrazza-Pra Signora | Novazzano | 2001 |  |
 | TI379 | Dosso dell’Ora-Dosso Bello | Castel San Pietro | 2001 |  |
 | TI387 | Canton del Marcio | Locarno | 2007 | 2017 |
 | TI464 | Ca del Boscat | Stabio | 2007 |  |
+| TI484 | Cava d’argilla | Novazzano | 2025 |  |
+| TI496 | Pastura | Comano | 2025 |  |
+| TI524 | Porcino | Stabio | 2025 |  |
 |  | Kanton Waadt |  |  |  |
 | VD6 | Grand Marais | Bex | 2001 |  |
-| VD21 | Les Grangettes | Noville | 2001 | 2017 |
+| VD21 | Les Grangettes | Noville | 2017 |  |
 | VD67 | Les Mossières | Bière, Saint-Livres | 2001 |  |
 | VD69 | Borire, Corjon | Saubraz | 2001 |  |
-| VD78 | Les Monod | Apples, Ballens, Mollens, Montricher, Pampigny | 2001 | 2017 |
-| VD89 | La Grève (Chabrey) | Cudrefin, Vully-les-Lacs | 2001 | 2017 |
-| VD90 | Les Grèves (Cudrefin) | Cudrefin | 2001 | 2017 |
+| VD78 | Les Monod | Apples, Ballens, Mollens, Montricher, Pampigny | 2017 |  |
+| VD89 | La Grève (Chabrey) | Cudrefin, Vully-les-Lacs | 2017 | 2025 |
+| VD90 | Les Grèves (Cudrefin) | Cudrefin | 2017 | 2025 |
 | VD93 | Lac Coffy, Bois Ramel | Bettens, Bioley-Orjulaz, Boussens |  |  |
 | VD100 | Étang de Vigny | Cossonay, La Chaux (Cossonay), Senarclens | 2001 |  |
 | VD101 | Étang du Sépey | Cossonay | 2001 |  |
-| VD124 | Bois de Vaux | Lussery-Villars, Penthalaz | 2001 | 2017 |
+| VD124 | Bois de Vaux | Lussery-Villars, Penthalaz | 2017 |  |
 | VD133 | Étang du Buron, Les Bioles | Penthéréaz | 2001 |  |
 | VD140 | Étang de la Scie | Fiez, Fontaines-sur-Grandson | 2001 |  |
-| VD142 | Corcelettes | Grandson | 2001 | 2017 |
+| VD142 | Corcelettes | Grandson | 2017 |  |
 | VD145 | La Combaz, L’Abbaye | Provence, Tévenon | 2001 |  |
-| VD171 | Bois Pourri | Buchillon | 2001 | 2017 |
+| VD171 | Bois Pourri | Buchillon | 2017 |  |
 | VD177 | Arborex | Lavigny, Villars-sous-Yens | 2001 |  |
 | VD213 | Les Bidonnes | Bogis-Bossey, Chavannes-de-Bogis, Crassier | 2001 |  |
-| VD224 | Bois de Porte, Les Dailles | Chavannes-des-Bois, Commugny, Mies, Tannay | 2001 | 2007 |
+| VD224 | Bois de Porte, Les Dailles | Chavannes-des-Bois, Commugny, Mies, Tannay | 2001 |  |
 | VD225 | Grand Bataillard, Marais de la Versoix | Chavannes-de-Bogis, Chavannes-des-Bois, Commugny | 2001 |  |
 | VD229 | Bois de Chênes, Lac Vert | Coinsins, Genolier, Vich | 2007 |  |
 | VD232 | Ballastière | Gland | 2001 | 2017 |
-| VD244 | Bois de Ban | Trélex | 2001 | 2017 |
+| VD244 | Bois de Ban | Trélex | 2017 |  |
 | VD251 | Bioute, Étang d’Arnex | Arnex-sur-Orbe, Bofflens | 2001 |  |
 | VD253 | Entremur | Baulmes | 2001 |  |
 | VD265 | Pré Bernard, Creux-de-Terre | Chavornay, Orbe | 2001 |  |
-| VD274 | Vy des Buissons, Creux du Lavoir | Rances | 2001 | 2017 |
+| VD274 | Vy des Buissons, Creux du Lavoir | Rances | 2017 |  |
 | VD275 | Planches de Sergey, Chassagne | Les Clées, Montcherand, Sergey, Valeyres-sous-Rances | 2001 |  |
 | VD286 | Les Mosses de la Rogivue | Maracon | 2001 | 2007 |
-| VD290 | Les Grèves (Chevroux) | Chevroux | 2001 | 2017 |
+| VD290 | Les Grèves (Chevroux) | Chevroux | 2017 | 2025 |
 | VD292 | Prés de Rosex | Corcelles-près-Payerne, Payerne | 2001 |  |
 | VD299 | Vernez-de-Chaux, La Coula | Payerne | 2001 |  |
 | VD300 | Ancienne Broye | Payerne | 2001 |  |
 | VD357 | Bendes | Saint-Légier-La Chiésaz | 2001 |  |
 | VD362 | Les Echelettes, La Léchère | Chamblon | 2001 |  |
-| VD366 | Champ Pittet, Châble Perron | Cheseaux-Noréaz, Yverdon-les-Bains | 2001 | 2017 |
-| VD374 | Les Vernes | Grandson, Montagny-près-Yverdon, Yverdon-les-Bains | 2001 | 2017 |
-| VD375 | Les Grèves (Yvonand) | Yvonand | 2001 | 2017 |
-| VD377 | Le Moulin | Yvonand | 2001 | 2017 |
-| VD379 | Le Gottau | Yvonand | 2001 | 2017 |
-| VD381 | Le Vursis | Yvonand | 2001 | 2017 |
+| VD366 | Champ Pittet, Châble Perron | Cheseaux-Noréaz, Yverdon‑les-Bains | 2017 | 2025 |
+| VD374 | Les Vernes | Grandson, Montagny-près-Yverdon, Yverdon-les-Bains | 2017 |  |
+| VD375 | Les Grèves (Yvonand) | Yvonand | 2017 | 2025 |
+| VD377 | Le Moulin | Yvonand | 2017 |  |
+| VD379 | Le Gottau | Yvonand | 2017 |  |
+| VD381 | Le Vursis | Yvonand | 2017 |  |
 | VD463 | Canal de la Tuilière | Bex | 2007 |  |
 |  | Kanton Wallis |  |  |  |
 | VS26 | Pfyn West | Salgesch | 2001 |  |
 | VS28 | Pfyn Ost, Rosensee | Leuk, Salgesch | 2001 |  |
 | VS50 | Canal de Ceinture | Ardon, Chamoson | 2001 | 2007/17 |
 | VS66 | Poutafontana | Grône, Sierre | 2001 |  |
-| VS75 | Le Rosel | Dorénaz | 2001 | 2003 |
-| VS120 | Châtelet | Port-Valais | 2001 | 2017 |
-| VS121 | Grand-Blettay | Fully, Saillon | 2001 | 2017 |
+| VS75 | Le Rosel | Dorénaz | 2001 | 2003/25 |
+| VS120 | Châtelet | Port-Valais | 2017 |  |
+| VS121 | Grand-Blettay | Fully, Saillon | 2017 |  |
 | VS136 | Lac de Tanay | Vouvry | 2001 |  |
 | VS142 | Montagne de l’Au | Vouvry | 2001 |  |
 | VS269 | Lac de Mont d’Orge | Sion | 2001 |  |
+| VS273 | Lac Noir | Isérables, Nendaz | 2025 |  |
 | VS349 | Bonigersee | Törbel | 2001 |  |
 | VS417 | Bettmeralp | Bettmeralp | 2001 |  |
 | VS427 | Chiebodenstafel | Fiesch | 2001 |  |
 | VS432 | Lüsga | Naters | 2001 |  |
 | VS476 | Le Malévoz | Collombey-Muraz, Monthey | 2001 |  |
-| VS477 | Fontaine de la Combe | Collombey-Muraz | 2001 | 2017 |
+| VS477 | Fontaine de la Combe | Collombey-Muraz | 2017 |  |
 |  | Kanton Neuenburg |  |  |  |
 | NE1 | Marnière du Plan du Bois | Milvignes | 2001 | 2017 |
-| NE2 | Planeyse | Boudry, Milvignes | 2007 | 2017 |
-| NE3 | Merdasson | Boudry, Milvignes, Rochefort | 2017 |  |
+| NE2 | Planeyse | Boudry, Milvignes | 2017 |  |
+| NE3 | Merdasson | Boudry, Milvignes, Rochefort | 2017 | 2025 |
 | NE5 | La Gare | Boudry |  |  |
 | NE12 | Le Pélard | La Chaux-de-Fonds | 2017 |  |
 | NE13 | Les Eplatures | La Chaux-de-Fonds |  |  |
@@ -961,7 +987,7 @@ Anhang 1
 | NE58 | Le Loclat | Saint-Blaise | 2001 |  |
 | NE68 | La Paulière | Val-de-Ruz | 2001 | 2017 |
 | NE71 | Les Sagnettes | Val-de-Ruz | 2017 |  |
-| NE99 | Le Foulet | La Chaux-de-Fonds | 2001 |  |
+| NE99 | Le Foulet | La Chaux-de-Fonds | 2001 | 2025 |
 | NE106 | Les Goudebas | Les Brenets |  |  |
 | NE107 | La Fabrique | Cortaillod | 2001 |  |
 | NE108 | Pointe du Grain | Bevaix, Cortaillod | 2001 |  |
@@ -995,12 +1021,14 @@ Anhang 1
 | JU200 | Les Esserts | Boécourt, Haute-Sorne | 2001 |  |
 | JU701 | Sous Bâme | Haute-Sorne | 2001 |  |
 | JU703 | En Cortio | Haute-Sorne | 2001 |  |
+| JU800 | Le Tayment | Courrendlin, Delémont | 2001 | 2025 |
 | JU902 | Le Colliard | Courroux | 2001 |  |
 | JU1002 | Bois de Chaux | Courtételle | 2001 |  |
 | JU1400 | Combe Tabeillon | Haute-Sorne | 2001 |  |
 | JU1405 | Combe du Bez | Haute-Sorne | 2001 |  |
 | JU1406 | Foradrai | Haute-Sorne | 2001 |  |
 | JU1600 | Les Charbonnières | Mettembert | 2001 |  |
+| JU1602 | Etang de Sainte-Anne | Mettembert | 2025 |  |
 | JU1902 | Moulin de Bavelier | Pleigne | 2001 |  |
 | JU2400 | La Réselle | Soyhières | 2001 |  |
 | JU4200 | Le Refrain-La Bouège | Le Noirmont, Les Bois | 2001 |  |
@@ -1013,7 +1041,7 @@ Anhang 1
 | JU5413 | La Bouège-La Goule | Le Noirmont | 2001 |  |
 | JU5600 | Bois Banal-Moulin Jeannotat | Saignelégier | 2001 |  |
 | JU5606 | Les Pommerats | Saignelégier | 2001 |  |
-| JU5701 | La Gruère | Le Bémont, Montfaucon, Saignelégier | 2001 |  |
+| JU5701 | La Gruère | Le Bémont, Montfaucon, Saignelégier | 2001 | 2025 |
 | JU5702 | Les Royes | Le Bémont, Saignelégier | 2001 |  |
 | JU5800 | Côte d’Oye | Lajoux, Saint-Brais | 2001 |  |
 | JU6400 | Étangs de Vendlincourt | Vendlincourt | 2001 |  |
@@ -1022,11 +1050,18 @@ Anhang 1
 | JU7000 | Étang Corbat | Porrentruy | 2003 |  |
 | JU7500 | Étangs Rougeat | Bonfol, Vendlincourt | 2001 |  |
 | JU7501 | Étangs de Bonfol | Bonfol, Vendlincourt | 2001 |  |
+| JU7505 | Combe Guerri | Basse-Vendline | 2025 |  |
 | JU7508 | Les Queues de Chats | Bonfol | 2001 |  |
-| JU7801 | Place d’armes, le Nalé | Bure, Fahy | 2001 | 2017 |
+| JU8400 | Le Martinet | Courgenay | 2001 | 2025 |
+| JU7801 | Place d’armes, le Nalé | Bure, Fahy | 2017 |  |
 | JU8101 | La Coeuvatte | Coeuve |  |  |
 | JU8400 | Le Martinet | Courgenay | 2001 |  |
+| JU8403 | Etangs de La Nods | Courgenay | 2025 |  |
+| JU8408 | Vacherie Mouillard | Courgenay | 2025 |  |
 | JU8700 | Les Coeudres | Damphreux | 2003 |  |
+| JU9000 | En Vâ Béchat | Fontenais | 2025 |  |
+| JU9001 | Etang de Villars‑sur‑Fontenais | Fontenais | 2025 |  |
+| JU9301 | La Voivre Nord | Damphreux-Lugnez | 2025 |  |
 | BE1139 | Biaufond | Les Bois[^40] | 2001 |  |
 
 Anhang 2
@@ -1062,9 +1097,6 @@ Anhang 2
 |  | Kanton Luzern |  |  |  |
 | LU12 | Gruben Pfannenstil/ Morgenhalden/Höchi | Ballwil | 2001 |  |
 | LU118 | Kiesgrube Eschenbach (Rüchlig) | Eschenbach | 2001 |  |
-
-| Nr. | Lokalität | Gemeinde(n) | Aufnahme | Revisionen |
-|---|---|---|---|---|
 | LU234 | Lehmgrube Pfaffwil | Inwil | 2001 |  |
 | LU240 | Grube Utigen | Inwil | 2001 |  |
 | LU268 | Kiesgrube Hombrig | Triengen | 2001 |  |
@@ -1077,7 +1109,7 @@ Anhang 2
 |  | Kanton Uri |  |  |  |
 |  | Keine Objekte |  |  |  |
 |  | Kanton Schwyz |  |  |  |
-| SZ150 | Grube Bachtellen | Tuggen | 2001 | 2017 |
+| SZ150 | Grube Bachtellen | Tuggen | 2017 |  |
 | SZ153 | Unterschönenbuch | Ingenbohl | 2001 |  |
 | SZ163 | Bändertongrube | Tuggen | 2017 |  |
 | SZ167 | Steinbruch Nägeli | Schwyz | 2017 |  |
@@ -1085,7 +1117,7 @@ Anhang 2
 | SZ181 | Grube Girendorf | Tuggen | 2017 |  |
 |  | Kanton Obwalden |  |  |  |
 | OW8 | Steinbruch Guber | Alpnach | 2001 |  |
-| OW9 | Kiesgrube Zelgenwald | Alpnach | 2001 | 2017 |
+| OW9 | Kiesgrube Zelgenwald | Alpnach | 2017 |  |
 |  | Kanton Nidwalden |  |  |  |
 | NW36 | Kiesgrube Juch | Ennetmoos | 2017 |  |
 | NW48 | Ennerberg | Oberdorf | 2001 |  |
@@ -1098,23 +1130,28 @@ Anhang 2
 | ZG106 | Grube Bethlehem | Menzingen | 2017 |  |
 |  | Kanton Freiburg |  |  |  |
 | FR64 | Le Villaret | La Roche | 2001 |  |
-| FR69 | Les Auges | Bas-Intyamon | 2001 | 2017 |
 | FR80 | Côte à Bourgeois | Hauterive | 2001 |  |
-| FR110 | Froideville | Hauterive | 2007 | 2017 |
+| FR110 | Froideville | Hauterive | 2017 |  |
 | FR142 | Les Baumes |  | 2001 |  |
 | FR221 | Le Chaney | Gibloux | 2001 |  |
 | FR222 | Monteynan | Arconciel | 2001 |  |
-| FR430 | La Léchire | Marly | 2017 |  |
 |  | Kanton Solothurn |  |  |  |
+| SO3 | Härkingen, Untere Allmend | Härkingen | 2025 |  |
 | SO9 | Äbisholzgrube | Oensingen | 2001 |  |
 | SO101 | Allmend-Forenban | Gunzgen | 2001 |  |
+| SO163 | Birch | Erlinsbach | 2025 |  |
+| SO164 | Studenweid | Däniken | 2025 |  |
 |  | Kanton Basel-Stadt |  |  |  |
 |  | Keine Objekte |  |  |  |
 |  | Kanton Basel-Landschaft |  |  |  |
 | BL593 | Uf Sal Tonwarenfabrik | Laufen | 2001 | 2017 |
 |  | Kanton Schaffhausen |  |  |  |
+| SH1 | Deponie Hintere Pflumm | Gächlingen | 2025 |  |
 | SH1301 | Lättgrueb | Thayngen | 2001 |  |
+| SH2003 | Zementi Wippel Ost | Thayngen | 2025 |  |
+| SH3212 | Kiesgrube Hardau | Beringen | 2025 |  |
 | SH3907 | Kiesgrube Solenberg | Schaffhausen |  |  |
+| SH5301 | Deponie Birchbüel | Siblingen | 2025 |  |
 | SH7402 | Kiesgrube Bannen | Wilchingen | 2001 |  |
 |  | Kanton Appenzell Ausserrhoden |  |  |  |
 | AR2 | Kiesgrube List | Stein | 2001 |  |
@@ -1136,7 +1173,6 @@ Anhang 2
 | AG378 | Galmet | Küttigen | 2001 |  |
 | AG432 | Steinbruch Mellikon | Mellikon | 2001 |  |
 | AG498 | Kiesgrube Eichrüteli | Mülligen | 2001 |  |
-| AG695 | Tongrube Eriwis | Schinznach | 2001 | 2017 |
 | AG710 | Am Schöftler | Schöftland | 2001 |  |
 | AG750 | Stolten | Staffelbach | 2001 |  |
 | AG755 | Kiesgrube Ägerten/Steinächer | Stetten | 2001 |  |
@@ -1146,7 +1182,6 @@ Anhang 2
 |  | Kanton Thurgau |  |  |  |
 | TG78 | Kiesgrube HEVA Dietenboden | Diessenhofen | 2001 |  |
 | TG90 | Tongrube Paradies | Schlatt | 2001 |  |
-| TG98 | Kiesgruben Steig | Aadorf | 2001 |  |
 | TG211 | Kiesgrube Lätten | Warth-Weiningen | 2001 |  |
 | TG455 | Lehmgrube Bergerwilen | Berg | 2001 |  |
 | TG468 | Kiesgrube Mayer Grossfeld | Bürglen | 2001 |  |
@@ -1157,8 +1192,8 @@ Anhang 2
 |  | Kanton Tessin |  |  |  |
 | TI472 | ESR interna | Novazzano | 2007 |  |
 |  | Kanton Waadt |  |  |  |
-| VD105 | Côtes de Vaux, Les Esserts | Eclépens | 2001 | 2017 |
-| VD158 | Le Taulard, Bois Genoud | Lausanne | 2001 | 2017 |
+| VD105 | Côtes de Vaux, Les Esserts | Eclépens | 2017 |  |
+| VD158 | Le Taulard, Bois Genoud | Lausanne | 2017 |  |
 |  | Kanton Wallis |  |  |  |
 |  | Keine Objekte |  |  |  |
 |  | Kanton Neuenburg |  |  |  |
@@ -1166,7 +1201,7 @@ Anhang 2
 |  | Kanton Genf |  |  |  |
 |  | Keine Objekte |  |  |  |
 |  | Kanton Jura |  |  |  |
-| JU800 | Le Tayment | Courrendlin | 2001 |  |
+|  | Keine Objekte |  |  |  |
 
 Anhang 3
 
@@ -1183,12 +1218,9 @@ Anhang 3
 | BE567 | Kiesgrube Oppligen | Oppligen |
 | BE835 | Junzlensee | Meiringen |
 | BE991 | Kiesgrube Oechtlen | Riggisberg |
-| BE1137 | Gravière sous Graitery | Court |
-| BE1138 | Gravière + STEP | Loveresse |
 |  | Kanton Luzern |  |
-|  | Keine Objekte |  |
 |  | Kanton Uri |  |
-| UR79 | Weidbach | Seedorf |
+|  | Keine Objekte |  |
 |  | Kanton Schwyz |  |
 | SZ154 | Stausee Rempen | Schübelbach |
 |  | Kanton Obwalden |  |
@@ -1199,13 +1231,9 @@ Anhang 3
 |  | Keine Objekte |  |
 |  | Kanton Zug |  |
 |  | Keine Objekte |  |
-
-| Nr. | Lokalität | Gemeinde(n) |
-|---|---|---|
 |  | Kanton Freiburg |  |
 | FR68 | Verchaux | Botterens |
 | FR95 | Le Chaney | Gibloux |
-| FR96 | Contramont | Gibloux |
 | FR181 | Galmisgrube Filistorf | Düdingen |
 | FR402 | Verchaux | Corbières |
 |  | Kanton Solothurn |  |
@@ -1213,7 +1241,7 @@ Anhang 3
 |  | Kanton Basel-Stadt |  |
 |  | Keine Objekte |  |
 |  | Kanton Basel-Landschaft |  |
-| BL3 | Ziegelei Allschwil | Allschwil |
+|  | Keine Objekte |  |
 |  | Kanton Schaffhausen |  |
 |  | Keine Objekte |  |
 |  | Kanton Appenzell Ausserrhoden |  |
@@ -1242,7 +1270,6 @@ Anhang 3
 | VS132 | Mont Culet | Troistorrents |
 | VS175 | Ripaille | Val-d’Illiez |
 | VS185 | L’Arpille | Martigny-Combe |
-| VS273 | Lac Noir | Nendaz |
 | VS308 | Les Briesses |  |
 |  | Kanton Neuenburg |  |
 | NE109 | Grandes Crosettes | La Chaux-de-Fonds |
@@ -1258,7 +1285,7 @@ Anhang 4
 [^3]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5367).
 [^4]: Fassung gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5367).
 [^5]: SR 170.512
-[^6]: www.bafu.admin.ch> Themen > Biodiversität > Fachinformationen > Massnahmen > Ökologische Infrastruktur > Biotope von nationaler Bedeutung > Amphibienlaichgebiete
+[^6]: www.bafu.admin.ch > Themen > Biodiversität > Fachinformationen > Massnahmen > Ökologische Infrastruktur > Biotope von nationaler Bedeutung > Amphibienlaichgebiete
 [^7]: Fassung gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5367).
 [^8]: SR 814.20
 [^9]: SR 814.680
@@ -1271,7 +1298,7 @@ Anhang 4
 [^16]: SR 451.1
 [^17]: Fassung gemäss Ziff. I der V vom 29. Sept. 2017, in Kraft seit 1. Nov. 2017 (AS 2017 5367).
 [^18]: In der AS nicht veröffentlicht.
-[^19]: Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 16. Dezember 2016.
+[^19]: Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 6. April 2025
 [^20]: Das Objekt liegt in den Gemeinden Dietikon ZH/Spreitenbach AG.
 [^21]: Das Objekt liegt in den Gemeinden Altikon ZH/Uesslingen-Buch TG.
 [^22]: Das Objekt liegt in den Gemeinden Turbenthal ZH/Bichelsee-Balterswil TG.
@@ -1293,5 +1320,5 @@ Anhang 4
 [^38]: Das Objekt liegt in den Gemeinden Lumino TI/San Vittore GR.
 [^39]: Das Objekt liegt in den Gemeinden La Chaux-de-Fonds NE/Les Bois JU/La Ferrière BE.
 [^40]: Das Objekt liegt in den Gemeinden Les Bois JU/La Ferrière BE/La Chaux-de-Fonds NE.
-[^41]: Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 16. Dezember 2016.
-[^42]: Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 16. Dezember 2016.
+[^41]: Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 6. April 2025
+[^42]: Amtliches Gemeindeverzeichnis der Schweiz, Ausgabe 6. April 2025
