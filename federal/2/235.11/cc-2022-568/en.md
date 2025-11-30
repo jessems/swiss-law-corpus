@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/568"
 title: "Ordinance of 31 August 2022 on Data Protection (Data Protection Ordinance, DPO)"
 short: "DPO"
 lang: "en"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20250401/en/xml/fedlex-data-admin-ch-eli-cc-2022-568-20250401-en-xml.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/568/20251201/en/xml/fedlex-data-admin-ch-eli-cc-2022-568-20251201-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on Data Protection
 
 (Data Protection Ordinance, DPO)
 
-of 31 August 2022 (Status as of 1 April 2025)
+of 31 August 2022 (Status as of 1 December 2025)
 
 The Swiss Federal Council,
 
@@ -99,11 +99,13 @@ In order to guarantee traceability, the controller and the processor must take a
 
 ###### Art. 4 Logging
 
-<sup>1</sup> If a large volume of sensitive personal data is processed by automated means or if high-risk profiling is carried out and if preventive measures are unable to guarantee data protection, the private controller and its private processor must as a minimum / log the storage, alteration, reading, disclosure, deletion and destruction of the data. A log file must in particular be kept if otherwise it would not be possible to establish whether the data has been processed for the purposes for which it was collected or disclosed.
+<sup>1</sup> If a large volume of sensitive personal data is processed by automated means or if high-risk profiling is carried out and if preventive measures are unable to guarantee data protection, the private controller and its private processor must as a minimum / log the storage, alteration, disclosure, deletion and destruction of the data and any access to the data. A log file must in particular be kept if otherwise it would not be possible to establish whether the data has been processed for the purposes for which it was collected or disclosed.[^2]
 
-<sup>2</sup> The responsible federal body and its processor shall in the case of automated processing of personal data log as a minimum the storage, alteration, reading, disclosure, deletion and destruction of the data.
+<sup>2</sup> The responsible federal body and its processor shall when carrying out automated processing of sensitive personal data, profiling and automated processing that falls within the scope of Directive (EU) 2016/680[^3], log as a minimum the storage, alteration, disclosure, deletion and destruction of the data, as well as any access to the data. For other forms of automated data processing, they shall assess in advance the risk to the fundamental rights of the data subjects. On this basis, and taking account of the state of the art and the costs of implementation, they shall determine whether and to what extent they log the aforementioned forms of processing. When assessing the risk, they shall take particular account of the nature of the data processed and the purpose, nature, scope and circumstances of the processing.[^4]
 
-<sup>3</sup> In the case of personal data that are generally accessible to the public, logs shall be kept as a minimum of the storage, alteration, deletion and destruction of the data.
+<sup>2bis</sup> The assessment of the need for logging referred to in paragraph 2 shall be recorded in writing. The results and content of the assessment shall be communicated to the Federal Data Protection and Information Commissioner (FDPIC) on request.[^5]
+
+<sup>3</sup> In the case of personal data that are generally accessible, logs shall in the case of paragraphs 1 and 2 first sentence as a minimum be kept of the storage, alteration, deletion and destruction of the data.[^6]
 
 <sup>4</sup> The log file must provide information about the identity of the person that carried out the processing, the form, date and time of processing, and, if applicable, the identity of the recipient of the data.
 
@@ -163,7 +165,7 @@ When assessing whether a State, a territory, a specified sector in a State or an
 - d. that data subjects’ rights and redress are effectively guaranteed;
 - e. the effective functioning of one or more independent authorities in the State concerned that are responsible for data protection or to which an international body is accountable and that have sufficient powers and responsibilities.
 
-<sup>3</sup> The Federal Data Protection and Information Commissioner (FDPIC) shall be consulted in the course of each assessment. The assessments of international bodies or foreign authorities responsible for data protection may be taken into account.
+<sup>3</sup> The FDPIC shall be consulted in the course of each assessment. The assessments of international bodies or foreign authorities responsible for data protection may be taken into account.[^7]
 
 <sup>4</sup> The adequacy of the data protection shall be reassessed periodically.
 
@@ -463,6 +465,10 @@ If personal data are processed for purposes not related to specific persons, in 
 
 <sup>2</sup> The FDPIC shall submit reports to the Federal Assembly via the Parliamentary Services.
 
+###### Art. 37a[^8] Conclusion and amendment of declarations of intent
+
+The FDPIC shall report annually to the Federal Council on the declarations of intent that it has concluded and amended regarding its cooperation with foreign data protection authorities.
+
 ###### Art. 38 Notice of decisions, guidelines and projects
 
 <sup>1</sup> The departments and the Federal Chancellery shall notify the FDPIC of their decisions in anonymised form and of their guidelines relating to data protection.
@@ -477,7 +483,7 @@ The FDPIC may process personal data, including sensitive personal data, for the 
 - b. in order to carry out its advisory activities;
 - c. in order to cooperate with federal, cantonal and foreign authorities;
 - d. in order to fulfil tasks in terms of the criminal provisions in the FADP;
-- e. in order to conduct mediation proceedings and to issue recommendations under the Freedom of Information Act of 17 December 2004[^2] (FoIA);
+- e. in order to conduct mediation proceedings and to issue recommendations under the Freedom of Information Act of 17 December 2004[^9] (FoIA);
 - f. in order to conduct evaluations under the FoIA;
 - g. in order to conduct proceedings for access to official documents under the FoIA;
 - h. in order to provide information to the parliamentary supervisory authorities;
@@ -488,9 +494,9 @@ The FDPIC may process personal data, including sensitive personal data, for the 
 
 The FDPIC shall issue processing regulations for all automated processing; Article 6 paragraph 1 does not apply.
 
-###### Art. 41[^3] Cooperation with the National Cybersecurity Centre
+###### Art. 41[^10] Cooperation with the National Cybersecurity Centre
 
-<sup>1</sup> …[^4]
+<sup>1</sup> …[^11]
 
 <sup>2</sup> The FDPIC shall invite the NCSC to comment before it orders the federal body to take measures under Article 8 FADP.
 
@@ -514,7 +520,7 @@ If a code of conduct is submitted to the FDPIC, the FDPIC shall confirm in its o
 
 <sup>4</sup> If the service provided by the FDPIC can be commercially exploited by the person liable to pay the fee, a surcharge of up to 100 per cent of the fee under paragraph 2 may be added.
 
-<sup>5</sup> The General Fees Ordinance of 8 September 2004[^5] also applies.
+<sup>5</sup> The General Fees Ordinance of 8 September 2004[^12] also applies.
 
 # Chapter 7 Final Provisions
 
@@ -524,7 +530,7 @@ The repeal and the amendment of other legislation are regulated in Annex 2.
 
 ###### Art. 46 Transitional provisions
 
-<sup>1</sup> For data processing that does not fall within the scope of Directive (EU) 2016/680[^6], Article 4 paragraph 2 starts to apply at the latest three years after this Ordinance comes into force or at the latest at the end of the system’s lifecycle. In the intervening period, processing is governed by Article 4 paragraph 1.
+<sup>1</sup> In the case of automated processing of personal data that was planned or started before the amendment of 29 October 2025 came into force, the assessment of the need for logging under Article 4 paragraph 2 must be carried out by 31 December 2026. If logging proves to be necessary, it must be implemented by 31 December 2029. The foregoing does not apply to the automated processing of sensitive personal data, profiling and automated data processing that falls within the scope of Directive (EU) 2016/680[^13].[^14]
 
 <sup>2</sup> Article 8 paragraph 5 does not apply to assessments carried out before this Ordinance comes into force.
 
@@ -547,7 +553,7 @@ Annex 1
 | 4 | Austria* |  |
 | 5 | Belgium* |  |
 | 6 | Bulgaria*** |  |
-| 7 | Canada*** | An adequate level of data protection is guaranteed if the Canadian Federal Act on Personal Information Protection and Electronic Documents of 13 April 2000[^7] or the act of a Canadian province that largely corresponds to this Federal Act applies to the private sphere. The Federal Act applies to personal data that is collected, processed or disclosed in the course of commercial activities, irrespective of whether it relates to organisations such as associations, partnerships, individuals or trade unions or undertakings regulated by federal law such as facilities, works, undertakings or business activities that fall within the legislative authority of the Canadian Parliament. The provinces of Quebec, British Columbia and Alberta have issued an act that largely corresponds to the Federal Act; the provinces of Ontario, New Brunswick, Newfoundland and Labrador and Nova Scotia have issued an act that largely corresponds to this act in relation to health data. In all Canadian provinces, the Federal Act applies to all personal data that are collected, processed or disclosed by undertakings regulated by federal law, including data on employees of these undertakings. The Federal Act also applies to personal data transferred to another province or another country in the course of commercial activities. |
+| 7 | Canada*** | An adequate level of data protection is guaranteed if the Canadian Federal Act on Personal Information Protection and Electronic Documents of 13 April 2000[^15] or the act of a Canadian province that largely corresponds to this Federal Act applies to the private sphere. The Federal Act applies to personal data that is collected, processed or disclosed in the course of commercial activities, irrespective of whether it relates to organisations such as associations, partnerships, individuals or trade unions or undertakings regulated by federal law such as facilities, works, undertakings or business activities that fall within the legislative authority of the Canadian Parliament. The provinces of Quebec, British Columbia and Alberta have issued an act that largely corresponds to the Federal Act; the provinces of Ontario, New Brunswick, Newfoundland and Labrador and Nova Scotia have issued an act that largely corresponds to this act in relation to health data. In all Canadian provinces, the Federal Act applies to all personal data that are collected, processed or disclosed by undertakings regulated by federal law, including data on employees of these undertakings. The Federal Act also applies to personal data transferred to another province or another country in the course of commercial activities. |
 | 8 | Cyprus*** |  |
 | 9 | Croatia*** |  |
 | 10 | Denmark* |  |
@@ -584,9 +590,9 @@ Annex 1
 | 41 | Slovenia* |  |
 | 42 | Sweden* |  |
 | 43 | Uruguay*** |  |
-| 44 | United States*** | For personal data processed by organisations certified under the Principles of the Swiss-US Privacy Framework[^8], an adequate level of protection is deemed to be guaranteed based on the safeguards provided by Executive Order 14086 of 7 October 2022[^9], the Rule on the United States Attorney General's Data Protection Review Court of 7 October 2022[^10] and Intelligence Community Directive 126 (Implementation Procedures for the Signals Intelligence Redress Mechanism under Executive Order 14086) issued by the Office of the Director of National Intelligence on 6 December 2022[^11] and the Designation of Switzerland on 7 June 2024[^12] as a country covered by the two-layer redress mechanism, including access to the Data Protection Review Court. |
+| 44 | United States*** | For personal data processed by organisations certified under the Principles of the Swiss-US Privacy Framework[^16], an adequate level of protection is deemed to be guaranteed based on the safeguards provided by Executive Order 14086 of 7 October 2022[^17], the Rule on the United States Attorney General's Data Protection Review Court of 7 October 2022[^18] and Intelligence Community Directive 126 (Implementation Procedures for the Signals Intelligence Redress Mechanism under Executive Order 14086) issued by the Office of the Director of National Intelligence on 6 December 2022[^19] and the Designation of Switzerland on 7 June 2024[^20] as a country covered by the two-layer redress mechanism, including access to the Data Protection Review Court. |
 
-- * The assessment of the adequacy of data protection includes the disclosure of personal data in accordance with Directive (EU) 2016/680[^13].
+- * The assessment of the adequacy of data protection includes the disclosure of personal data in accordance with Directive (EU) 2016/680[^21].
 - ** The assessment of the adequacy of data protection includes the disclosure of personal data in accordance with an implementing decision of the European Commission in which the adequacy of data protection is established in accordance with Directive (EU) 2016/680.
 - *** The assessment of the adequacy of data protection does not include the disclosure of personal data in terms of the cooperation provided for under Directive (EU) 2016/680.
 
@@ -598,26 +604,34 @@ Annex 2
 
 I
 
-The Ordinance to the Federal Data Protection Act of 14 June 1993[^14] is repealed.
+The Ordinance to the Federal Data Protection Act of 14 June 1993[^22] is repealed.
 
 II
 
 The enactments below are amended as follows:
 
-…[^15]
+…[^23]
 
 [^1]: SR 235.1
-[^2]: SR 152.3
-[^3]: Amended by No II 7 of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 746).
-[^4]: Repealed by Annex No 2 of the Cybersecurity Ordinance of 7 March 2025, with effect from 1 April 2025 (AS 2025 169).
-[^5]: SR 172.041.1
-[^6]: Directive (EU) 2016/680 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, and on the free movement of such data, and repealing Council Framework Decision 2008/977/JHA, last amended by OJ L 119 of 4.5.2016, p. 89.
-[^7]: The text of the Canadian Federal Act is available at https://laws-lois.justice.gc.ca/eng/acts/p-8.6/FullText.html.
-[^8]: The principles are available at: www.dataprivacyframework.gov/s/framework-text?tabset-c1491=3.
-[^9]: The Executive Order 14086 is available at: www.state.gov/executive-order-14086-policy-and-procedures/.
-[^10]: The Rule is available at: www.federalregister.gov/documents/2022/10/14/2022-22234/data-protection-review-court.
-[^11]: The Directive is available at: www.dni.gov/files/documents/ICD/ICD_126-Implementation-Procedures-for-SIGINT-Redress-Mechanism.pdf.
-[^12]: The list is available at: www.justice.gov/opcl/media/1355326/dl?inline.
-[^13]: Directive (EU) 2016/680 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, and on the free movement of such data, and repealing Council Framework Decision 2008/977/JHA, last amended by OJ. L 119 of 4.5.2016, p. 89.
-[^14]: [AS 1993 1962; 2000 1227 Annex No II 7; 2006 2331 Annex 2 No 3, 4705 No II 24; 2007 4993; 2008 189; 2010 3399]
-[^15]: The amendments may be consulted under AS 2022 568.
+[^2]: Amended by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 694).
+[^3]: Directive (EU) 2016/680 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, and on the free movement of such data, and repealing Council Framework Decision 2008/977/JHA, last amended by OJ. L 119 of 4.5.2016, p. 89.
+[^4]: Amended by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 694).
+[^5]: Inserted by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 694).
+[^6]: Amended by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 694).
+[^7]: Amended by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 694).
+[^8]: Inserted by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 694).
+[^9]: SR 152.3
+[^10]: Amended by No II 7 of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 746).
+[^11]: Repealed by Annex No 2 of the Cybersecurity Ordinance of 7 March 2025, with effect from 1 April 2025 (AS 2025 169).
+[^12]: SR 172.041.1
+[^13]: Directive (EU) 2016/680 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, and on the free movement of such data, and repealing Council Framework Decision 2008/977/JHA, last amended by OJ L 119 of 4.5.2016, p. 89.
+[^14]: Amended by No I of the O of 29 Oct. 2025, in force since 1 Dec. 2025 (AS 2025 694).
+[^15]: The text of the Canadian Federal Act is available at https://laws-lois.justice.gc.ca/eng/acts/p-8.6/FullText.html.
+[^16]: The principles are available at: www.dataprivacyframework.gov/s/framework-text?tabset-c1491=3 .
+[^17]: The Executive Order 14086 is available at: www.state.gov/executive-order-14086-policy-and-procedures/ .
+[^18]: The Rule is available at: www.federalregister.gov/documents/2022/10/14/2022-22234/data-protection-review-court .
+[^19]: The Directive is available at: www.dni.gov/files/documents/ICD/ICD_126-Implementation-Procedures-for-SIGINT-Redress-Mechanism.pdf .
+[^20]: The list is available at: www.justice.gov/opcl/media/1355326/dl?inline .
+[^21]: Directive (EU) 2016/680 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, and on the free movement of such data, and repealing Council Framework Decision 2008/977/JHA, last amended by OJ. L 119 of 4.5.2016, p. 89.
+[^22]: [AS 1993 1962; 2000 1227 Annex No II 7; 2006 2331 Annex 2 No 3, 4705 No II 24; 2007 4993; 2008 189; 2010 3399]
+[^23]: The amendments may be consulted under AS 2022 568.
