@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/39"
 title: "Ordinanza dell' 11 dicembre 2015 sull'accesso alle risorse genetiche e la giusta ed equa condivisione dei benefici derivanti dalla loro utilizzazione (Ordinanza di Nagoya, ONag)"
 short: "ONag"
 lang: "it"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/39/20170101/it/xml/fedlex-data-admin-ch-eli-cc-2016-39-20170101-it-xml-6.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/39/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2016-39-20251201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’accesso alle risorse genetiche e la giusta ed equa<br>condiv
 
 (Ordinanza di Nagoya, ONag)
 
-dell’11 dicembre 2015 (Stato 1° gennaio 2017)
+dell’11 dicembre 2015 (Stato 1° dicembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -179,13 +179,13 @@ L’UFAM è l’autorità competente e il centro di contatto per il Protocollo d
 | a. medicamenti (per uso umano e veterinario) | Istituto svizzero per gli agenti terapeutici (Swissmedic) | Ordinanza del 21 settembre 2018[^7] sui medicamenti |
 | b. medicamenti immunologici per uso veterinario | Ufficio federale della sicurezza alimentare e di veterinaria (USAV) | Ordinanza del 21 settembre 2018 sui medicamenti |
 | c. derrate alimentari, additivi, coadiuvanti tecnologici | USAV | Ordinanza del 23 novembre 2005[^8] sulle derrate alimentari e gli oggetti d’uso |
-| d. prodotti fitosanitari | Ufficio federale dell’agricoltura (UFAG) | Ordinanza del 12 maggio 2010[^9] sui prodotti fitosanitari |
-| e. concimi | UFAG | Ordinanza del 10 gennaio 2001[^10] sui concimi |
-| f. alimenti per animali | UFAG | Ordinanza del 26 ottobre 2011[^11] sugli alimenti per animali |
-| g. materiale vegetale di moltiplicazione destinato a un impiego esclusivamente forestale | UFAM | Ordinanza del 10 settembre 2008[^12] sull’emissione deliberata nell’ambiente |
-| h. materiale vegetale di moltiplicazione destinato a tutti gli altri impieghi | UFAG | Ordinanza del 7 dicembre 1998[^13] sul materiale di moltiplicazione |
-| i. biocidi | Ufficio federale della sanità pubblica (UFSP) | Ordinanza del 18 maggio 2005[^14] sui biocidi |
-| j. prodotti chimici | UFSP | Ordinanza del 5 giugno 2015[^15] sui prodotti chimici |
+| d.[^9] prodotti fitosanitari | USAV | Ordinanza del 20 agosto 2025[^10] sui prodotti fitosanitari |
+| e. concimi | UFAG | Ordinanza del 10 gennaio 2001[^11] sui concimi |
+| f. alimenti per animali | UFAG | Ordinanza del 26 ottobre 2011[^12] sugli alimenti per animali |
+| g. materiale vegetale di moltiplicazione destinato a un impiego esclusivamente forestale | UFAM | Ordinanza del 10 settembre 2008[^13] sull’emissione deliberata nell’ambiente |
+| h. materiale vegetale di moltiplicazione destinato a tutti gli altri impieghi | UFAG | Ordinanza del 7 dicembre 1998[^14] sul materiale di moltiplicazione |
+| i. biocidi | Ufficio federale della sanità pubblica (UFSP) | Ordinanza del 18 maggio 2005[^15] sui biocidi |
+| j. prodotti chimici | UFSP | Ordinanza del 5 giugno 2015[^16] sui prodotti chimici |
 | k. altri prodotti | UFAM | Ordinanza del 10 settembre 2008 sull’emissione deliberata nell’ambiente |
 
 <sup>2</sup> Se all’inizio della procedura non sussiste la prova dell’adempimento dell’obbligo di notifica, le autorità competenti esortano l’utente a fornirla entro la conclusione della procedura di autorizzazione.
@@ -212,7 +212,7 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^16]
+...[^17]
 
 [^1]: RS 451
 [^2]: RS 0.451.432
@@ -220,13 +220,14 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^4]: Regolamento (UE) n. 511/2014 del Parlamento europeo e del Consiglio, del 16 aprile 2014, sulle misure di conformità per gli utilizzatori risultanti dal protocollo di Nagoya relativo all’accesso alle risorse genetiche e alla giusta ed equa ripartizione dei benefici derivanti dalla loro utilizzazione nell’Unione, GU L 150 del 20.5.2014, pag. 59.
 [^5]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 4.
 [^6]: RS 0.451.43
-[^7]: RS 812.212.21. Il rimando è stato adeguato in applicazione dell'art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019.
+[^7]: RS 812.212.21. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512 ), con effetto dal 1° gen. 2019.
 [^8]: RS 817.02
-[^9]: RS 916.161
-[^10]: RS 916.171
-[^11]: RS 916.307
-[^12]: RS 814.911
-[^13]: RS 916.151
-[^14]: RS 813.12
-[^15]: RS 813.11
-[^16]: Le mod. possono essere consultate alla RU 2016 277.
+[^9]: Nuovo testo giusta l’all. 10 cifra II n. 1 dell’O del 20 ago. 2025 sui prodotti fitosanitari, in vigore dal 1° dic. 2025 (RU 2025 565).
+[^10]: RS 916.161
+[^11]: RS 916.171
+[^12]: RS 916.307
+[^13]: RS 814.911
+[^14]: RS 916.151
+[^15]: RS 813.12
+[^16]: RS 813.11
+[^17]: Le mod. possono essere consultate alla RU 2016 277.

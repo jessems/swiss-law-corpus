@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/39"
 title: "Verordnung vom 11. Dezember 2015 über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile (Nagoya-Verordnung, NagV)"
 short: "NagV"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/39/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2016-39-20170101-de-xml-6.xml"
+version: "2025-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/39/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2016-39-20251201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Zugang zu genetischen Ressourcen und <br>die ausgewogene
 
 (Nagoya-Verordnung, NagV)
 
-vom 11. Dezember 2015 (Stand am 1. Januar 2017) (Stand am 1. Januar 2017)
+vom 11. Dezember 2015 (Stand am 1. Dezember 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -179,13 +179,13 @@ Das BAFU ist die zuständige Behörde und Kontaktstelle für das Nagoya-Protokol
 | a. Arzneimittel (Human- und Tierarzneimittel) | Schweizerisches Heilmittelinstitut (Swissmedic) | Arzneimittelverordnung vom 21. September 2018[^7] |
 | b. immunologische Arzneimittel für den tierärztlichen Gebrauch | Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) | Arzneimittelverordnung vom 21. September 2018[^8] |
 | c. Lebensmittel, Zusatzstoffe, Verarbeitungshilfsstoffe | BLV | Lebensmittel-und Gebrauchsgegenständeverordnung vom 23. November 2005[^9] |
-| d. Pflanzenschutzmittel | Bundesamt für Landwirtschaft (BLW) | Pflanzenschutzmittelverordnung vom 12. Mai 2010[^10] |
-| e. Dünger | BLW | Dünger-Verordnung vom 10. Januar 2001[^11] |
-| f. Futtermittel | BLW | Futtermittel-Verordnung vom 26. Oktober 2011[^12] |
-| g. pflanzliches Vermehrungsmaterial für ausschliesslich forstwirtschaftliche Verwendungen | BAFU | Freisetzungsverordnung vom 10. September 2008[^13] |
-| h. pflanzliches Vermehrungsmaterial für alle übrigen Verwendungen | BLW | Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^14] |
-| i. Biozidprodukte | Bundesamt für Gesundheit (BAG) | Biozidprodukteverordnung vom 18. Mai 2005[^15] |
-| j. Chemikalien | BAG | Chemikalienverordnung vom 5. Juni 2015[^16] |
+| d.[^10] Pflanzenschutzmittel | BLV | Pflanzenschutzmittelverordnung vom 20. August 2025[^11] |
+| e. Dünger | BLW | Dünger-Verordnung vom 10. Januar 2001[^12] |
+| f. Futtermittel | BLW | Futtermittel-Verordnung vom 26. Oktober 2011[^13] |
+| g. pflanzliches Vermehrungsmaterial für ausschliesslich forstwirtschaftliche Verwendungen | BAFU | Freisetzungsverordnung vom 10. September 2008[^14] |
+| h. pflanzliches Vermehrungsmaterial für alle übrigen Verwendungen | BLW | Vermehrungsmaterial-Verordnung vom 7. Dezember 1998[^15] |
+| i. Biozidprodukte | Bundesamt für Gesundheit (BAG) | Biozidprodukteverordnung vom 18. Mai 2005[^16] |
+| j. Chemikalien | BAG | Chemikalienverordnung vom 5. Juni 2015[^17] |
 | k. übrige Produkte | BAFU | Freisetzungsverordnung vom 10. September 2008 |
 
 <sup>2</sup> Liegt der Nachweis der Erfüllung der Meldepflicht beim Verfahrensbeginn nicht vor, so fordern die zuständigen Behörden den Nutzenden oder die Nutzende auf, den Nachweis bis zum Abschluss des Zulassungsverfahrens nachzureichen.
@@ -212,7 +212,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^17]
+…[^18]
 
 [^1]: SR 451
 [^2]: SR 0.451.432
@@ -223,11 +223,12 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^7]: SR 812.212.21. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
 [^8]: SR 812.212.21. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
 [^9]: SR 817.02
-[^10]: SR 916.161
-[^11]: SR 916.171
-[^12]: SR 916.307
-[^13]: SR 814.911
-[^14]: SR 916.151
-[^15]: SR 813.12
-[^16]: SR 813.11
-[^17]: Die Änderungen können unter AS 2016 277 konsultiert werden.
+[^10]: Fassung gemäss Anhang 10 Ziff. II 1 der Pflanzenschutzmittelverordnung vom 20. Aug. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 565).
+[^11]: SR 916.161
+[^12]: SR 916.171
+[^13]: SR 916.307
+[^14]: SR 814.911
+[^15]: SR 916.151
+[^16]: SR 813.12
+[^17]: SR 813.11
+[^18]: Die Änderungen können unter AS 2016 277 konsultiert werden.
