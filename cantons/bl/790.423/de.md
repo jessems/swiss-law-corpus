@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "790.423"
 title: "Verordnung über das Naturschutzgebiet «Dürrain», Muttenz"
 lang: "de"
-version: "2024-09-28"
-source: "https://www.lexfind.ch/tolv/252667/de"
+version: "2025-12-02"
+source: "https://www.lexfind.ch/tolv/259678/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3910"
 format: "pdf"
 ---
@@ -15,8 +15,12 @@ format: "pdf"
 
 Verordnung
 über das Naturschutzgebiet «Dürrain», Muttenz
-Vom 15. Dezember 1998 (Stand 28. September 2024)
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 19911) betreffend den Natur- und Landschaftsschutz, beschliesst:
+Vom 11. November 2025 (Stand 2. Dezember 2025)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und das Gesetz über den Natur- und Landschaftsschutz vom
+20. November 19912),
+beschliesst:
 § 1
 Schutzgebiet
 1
@@ -25,9 +29,7 @@ Das Gebiet «Dürrain», Muttenz, bestehend aus einem Anteil der Parzelle Nr.
 Bedeutung in das Inventar der geschützten Naturobjekte des Kantons BaselLandschaft aufgenommen.
 2
 Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, der bei
-der kantonalen Naturschutzfachstelle eingesehen werden kann.
-3
-Die Gesamtfläche des Naturschutzgebietes beträgt 2.27 ha.
+der kantonalen Naturschutzfachstelle eingesehen werden kann. Die Gesamtfläche des Naturschutzgebietes besteht aus Wald und beträgt 2,42 ha.
 § 2
 Schutzziel
 1
@@ -36,91 +38,99 @@ a.
 Erhaltung des Kerbtales mit dem natürlichen Bachverlauf;
 b.
 Erhaltung und Förderung der standortgemässen Waldgesellschaften mit
-ihrer typischen Fauna und Flora;
+ihren typischen Faunen und Floren;
 c.
-Erhaltung des Altholzbestandes als Altholzinsel im Altholzverbundsystem
-mit Rütihard-Rothallen und Fröschenegg;
+Erhaltung des Altholzbestandes im Altholzverbundsystem mit RütihardRothallen und Fröschenegg;
 d.
 Erhaltung als Lebensraum für störungsempfindliche sowie für Alt- und
 Totholz bewohnende Arten;
 e.
 Erhaltung der Schutzfunktion der Waldbestände in den siedlungsnahen
 Bereichen.
+
+1) SGS 100
+2) SGS 790
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2025.065
+
+2
+
+790.423
+
 § 3
 Schutzmassnahmen
 1
 Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der
 Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
-
-1) GS 31.59, SGS 790
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0467
-
 2
-
-790.423
-
 Verboten sind insbesondere:
 a.
 Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
 jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
 b.
-Campieren, Lagern in Gruppen;
+Campieren und Lagern in Gruppen sowie Entfachen von Feuer;
 c.
-Durchführen von sportlichen Veranstaltungen abseits der Wege;
+Durchführen von Veranstaltungen abseits der Wege;
 d.
 Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
 e.
-Entfachen von Feuer ohne Bewilligung;
+Betreten, Laufenlassen von Hunden, Reiten sowie Befahren mit Mountainbikes abseits der erlaubten Wege;
 f.
-Betreten, Laufenlassen von Hunden, Reiten sowie Befahren mit Mountainbikes abseits der bezeichneten Wege;
+Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln jeglicher Art sowie Ausbringen von Düngemitteln;
 g.
-Verwenden von Schädlingsbekämpfungs- oder Pflanzenschutzmitteln;
-h.
 Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
-i.
+h.
 Erstellen neuer Wald- und Maschinenwege;
-j. * Entfernen von Gehölzen, soweit dies im Nutzungs- und Pflegeplan nicht
+i.
+Entfernen von Gehölzen, soweit dies nicht im Nutz- und Schutzkonzept
 vorgesehen ist;
-k. * Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit
+j.
+Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit
 Modellflugzeugen oder Drohnen.
 3
-Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutzungsund Pflegekonzept.
+Vorbehalten bleiben sämtliche Eingriffe und Massnahmen zur Pflege und Aufwertung des Naturschutzgebiets gemäss den Schutzzielen, zur Gewährleistung der Sicherheit sowie zur Bekämpfung von Problemarten.
 4
-Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. k bleibt das Befliegen mit
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. j bleibt das Befliegen mit
 Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
-gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. *
-2
-
-§ 4
-Aufsicht, Pflege und Unterhalt
-1
-Aufsicht, Pflege und Unterhalt obliegen den Grundeigentümern in enger Zusammenarbeit mit der kantonalen Naturschutzfachstelle und dem Forstamt beider Basel. §§ 17, 27 und 28 des Gesetzes vom 20.November 1991 2) über den
-Natur- und Landschaftsschutz bleiben massgebend.
-2
-Die Grundeigentümer können Pflege und Aufsicht auch geeigneten Dritten
-übertragen. Im Waldareal erfolgt die Aufsicht durch den Forstdienst.
-3
-Das von der Einwohnergemeinde Muttenz, der Grundeigentümerin, der
-kantonalen Naturschutzfachstelle und dem Forstamt gemeinsam erarbeitete
-Pflege- und Nutzungskonzept bildet die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
-4
-Das Pflege- und Nutzungskonzept ist nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
-2) GS 31.59, SGS 790
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen.
+5
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle, des Amts für Wald und Wild
+beider Basel und der Grundeigentümerschaft vorgenommen werden.
+6
+Die kantonale Naturschutzfachstelle kann in begründeten Fällen nach Absprache mit dem Amt für Wald und Wild beider Basel weitere Ausnahmen von
+den Schutzbestimmungen bewilligen.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 33.0467
+GS 2025.065
 
 3
 
 790.423
 
-Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden.
-5
-
+§ 4
+Aufsicht, Pflege und Unterhalt
+1
+Die kantonale Naturschutzfachstelle sorgt in Zusammenarbeit mit der Bürgergemeinde Muttenz als Grundeigentümerschaft, dem Amt für Wald und Wild
+beider Basel und den Bewirtschaftern für die Betreuung und Pflege des Naturschutzgebiets gemäss §§ 17, 27 und 28 des Gesetzes über den Natur- und
+Landschaftsschutz vom 20. November 19913). Die verantwortlichen Stellen
+können je in ihrem Zuständigkeitsbereich diese Aufgaben oder Teile davon
+Dritten übertragen. Der Kanton behält dabei die Oberaufsicht.
+2
+Im Waldareal erfolgen Pflege und Aufsicht durch den Forstdienst. In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten
+übertragen werden.
+3
+Das Nutz- und Schutzkonzept vom 24. Oktober 2024 für die Wald-Naturschutzgebiete Wartenberg, Rütihard-Rothallen, Dürrain und Fröschenegg sowie die zugehörige Abgeltungsberechnung bilden die Grundlage für Nutzung,
+Pflege und Unterhalt des geschützten Gebiets. Die Schutzziele sind nach
+25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit der Grundeigentümerschaft zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen
+anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge
+neu zu ermitteln und für die nächste Periode zu entrichten. Für die Reservatsflächen mit Nutzungsverzicht (Altholzinsel) gelten die Schutzziele mindestens
+50 Jahre.
+4
+Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
 § 5
 Haftung
 1
@@ -131,49 +141,38 @@ Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verurs
 § 6
 Waldareal
 1
-Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze
-des naturnahen Waldbaus.
-2
-Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Waldwirtschaftsplanes in die forstliche Planung zu integrieren.
-3
-Für sämtliche Massnahmen, insbesondere für die Holznutzung gelten die Bestimmungen der Waldgesetzgebung.
+Im Waldareal gelten für sämtliche Massnahmen die Bestimmungen der Waldgesetzgebung.
 § 7
 Jagd
 1
 Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägigen gesetzlichen Bestimmungen.
-2
-Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
-verjüngt werden können.
-§ 8
-Veränderungen im Schutzgebiet
-1
-Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
-Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
-§ 9
-Übertretungen
-1
-Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. *
-2
-Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
-Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
-Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+3) SGS 790
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 33.0467
+GS 2025.065
 
 4
 
 790.423
 
-§ 10
-Inkrafttreten
+Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
+verjüngt werden können.
+2
+
+§ 8
+Übertretungen
 1
-Diese Verordnung tritt am 1. Februar 1999 in Kraft.
+Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
+2
+Bei Missachtung der Schutzvorschriften kann die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist
+verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige
+Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren
+durchführen zu lassen.
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 33.0467
+GS 2025.065
 
 790.423
 
@@ -190,59 +189,19 @@ Wirkung
 
 Publiziert mit
 
-15.12.1998
+11.11.2025
 
-01.02.1999
+02.12.2025
 
 Erlass
 
 Erstfassung
 
-GS 33.0467
-
-19.12.2006
-
-01.01.2007
-
-§ 9 Abs. 1
-
-geändert
-
-GS 35.1119
-
-27.08.2024
-
-28.09.2024
-
-§ 3 Abs. 2, Bst. j.
-
-geändert
-
-GS 2024.057
-
-27.08.2024
-
-28.09.2024
-
-§ 3 Abs. 2, Bst. k.
-
-eingefügt
-
-GS 2024.057
-
-27.08.2024
-
-28.09.2024
-
-§ 3 Abs. 4
-
-eingefügt
-
-GS 2024.057
+GS 2025.065
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 33.0467
+GS 2025.065
 
 790.423
 
@@ -261,54 +220,51 @@ Publiziert mit
 
 Erlass
 
-15.12.1998
+11.11.2025
 
-01.02.1999
+02.12.2025
 
 Erstfassung
 
-GS 33.0467
-
-§ 3 Abs. 2, Bst. j.
-
-27.08.2024
-
-28.09.2024
-
-geändert
-
-GS 2024.057
-
-§ 3 Abs. 2, Bst. k.
-
-27.08.2024
-
-28.09.2024
-
-eingefügt
-
-GS 2024.057
-
-§ 3 Abs. 4
-
-27.08.2024
-
-28.09.2024
-
-eingefügt
-
-GS 2024.057
-
-§ 9 Abs. 1
-
-19.12.2006
-
-01.01.2007
-
-geändert
-
-GS 35.1119
+GS 2025.065
 
 * Änderungstabellen am Schluss des Erlasses
 
-GS 33.0467
+GS 2025.065
+
+Vom Regierungsrat des Kantons Basel-Landschaft
+genehmigt
+
+2025-1621
+
+11. November 2025
+
+mit Beschluss Nr. _____ vom ______
+Die Landschreiberin:
+
+Naturschutzgebiet "Dürrain". Muttenz
+
+Legende
+
+EZ3 211 Naturwaldreservat (>Sha)
+E3 212 Altholzinsel ( <Sha)
+0
+
+20
+
+40
+
+60
+
+80
+
+100 m
+
+BASELP
+LANDSCHAFT.
+Format: A4
+1:2'000
+
+A
+
+VGD, Ebenrain, Abt. NL, 05.05.2025 / rp
