@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.1"
 title: "Gesetz über die Gerichte und die Justizbehörden"
 lang: "de"
-version: "2025-07-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/261.1/versions/1387/show_as_json"
+version: "2025-12-02"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/261.1/versions/1463/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gerichte und die Justizbehörden
 
 (Gerichtsgesetz, GerG)
 
-vom 09.06.2010 (Stand 01.07.2025)
+vom 09.06.2010 (Stand 02.12.2025)
 
 Der Landrat von Nidwalden,
 
@@ -84,7 +84,7 @@ beschliesst:
 
 ###### Art. 7 Zusammensetzung
 
-<sup>1</sup> Das Kantonsgericht besteht aus drei bis fünf Präsidentinnen oder Präsidenten (Präsidien) und sechs weiteren Mitgliedern. \*
+<sup>1</sup> Das Kantonsgericht besteht aus fünf bis neun Präsidentinnen oder Präsidenten (Präsidien) und sechs weiteren Mitgliedern. \*
 
 <sup>2</sup> Der Landrat legt den Gesamtbeschäftigungsgrad der Präsidien in einem Beschluss fest.
 
@@ -102,6 +102,8 @@ beschliesst:
 - 2. führt den Vorsitz im Gesamtgericht und in der Präsidentenkonferenz;
 - 3. vertritt das Kantonsgericht nach aussen;
 - 4. \* …
+
+<sup>3</sup> Das Kantonsgericht kann im Reglement über Organisation und Verwaltung einzelne Aufgaben der allgemeinen Geschäftsleitung der Stellvertretung des geschäftsleitenden Präsidiums übertragen. Dies ist bei der Geschäftsverteilung zu berücksichtigen. \*
 
 ###### Art. 10 Präsidentenkonferenz
 
@@ -1112,6 +1114,8 @@ A 2010,1031, 1575
 | 19.02.2025 | 01.07.2025 | Art. 100a | aufgehoben | 2025-026 |
 | 19.02.2025 | 01.07.2025 | Art. 100b | aufgehoben | 2025-026 |
 | 19.02.2025 | 01.07.2025 | Art. 101 | aufgehoben | 2025-026 |
+| 24.09.2025 | 02.12.2025 | Art. 7 Abs. 1 | geändert | 2026-001 |
+| 24.09.2025 | 02.12.2025 | Art. 9 Abs. 3 | eingefügt | 2026-003 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1120,7 +1124,9 @@ A 2010,1031, 1575
 | Erlass | 09.06.2010 | 01.01.2011 | Erstfassung | A 2010,1031, 1575 |
 | Art. 5 Abs. 1 | 27.10.2021 | 01.02.2022 | geändert | A 2021, 1944, A 2022, 104 |
 | Art. 7 Abs. 1 | 22.10.2014 | 30.12.2014 | geändert | A 2014, 1851, A 2015, 52 |
+| Art. 7 Abs. 1 | 24.09.2025 | 02.12.2025 | geändert | 2026-001 |
 | Art. 9 Abs. 2, 4. | 29.06.2016 | 01.01.2017 | aufgehoben | A 2016, 1180, 1604 |
+| Art. 9 Abs. 3 | 24.09.2025 | 02.12.2025 | eingefügt | 2026-003 |
 | Art. 12 Abs. 1, 1. | 29.06.2016 | 01.01.2017 | geändert | A 2016, 1180, 1604 |
 | Art. 12 Abs. 2 | 26.08.2020 | 01.01.2021 | geändert | A 2020, 1761, 2456 |
 | Art. 17 Abs. 2 | 29.06.2016 | 01.01.2017 | geändert | A 2016, 1180, 1604 |
