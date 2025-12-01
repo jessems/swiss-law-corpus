@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.1"
 title: "Gesetz über die Gerichte und die Justizbehörden"
 lang: "de"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254071/de"
+version: "2025-12-02"
+source: "https://www.lexfind.ch/tolv/258172/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13058"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz
 über die Gerichte und die Justizbehörden
 (Gerichtsgesetz, GerG)
-vom 9. Juni 2010 (Stand 1. Juli 2025)
+vom 9. Juni 2010 (Stand 2. Dezember 2025)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 41 Abs. 5, Art. 44 Abs. 2, Art. 60 und Art. 66–69a der
@@ -150,7 +150,8 @@ Art. 7
 
 Zusammensetzung
 
-Das Kantonsgericht besteht aus drei bis fünf Präsidentinnen oder Präsidenten (Präsidien) und sechs weiteren Mitgliedern. *
+Das Kantonsgericht besteht aus fünf bis neun Präsidentinnen oder
+Präsidenten (Präsidien) und sechs weiteren Mitgliedern. *
 1
 
 Der Landrat legt den Gesamtbeschäftigungsgrad der Präsidien in einem Beschluss fest.
@@ -184,6 +185,10 @@ vertritt das Kantonsgericht nach aussen;
 3
 
 261.1
+Das Kantonsgericht kann im Reglement über Organisation und Verwaltung einzelne Aufgaben der allgemeinen Geschäftsleitung der Stellvertretung des geschäftsleitenden Präsidiums übertragen. Dies ist bei
+der Geschäftsverteilung zu berücksichtigen. *
+3
+
 Art. 10
 
 Präsidentenkonferenz
@@ -235,18 +240,16 @@ ff. ZPO);
 die Vollstreckung (Art. 335 ff. ZPO).
 1
 
-Das Kantonsgericht ist als Einzelgericht zuständig für die Durchführung des Schlichtungsversuchs gemäss Art. 197 ff. ZPO11) bei familienrechtlichen Streitigkeiten in Kinderbelangen. *
-2
-
 10)
-11)
 
 4
 
 SR 272
-SR 272
 
 261.1
+Das Kantonsgericht ist als Einzelgericht zuständig für die Durchführung des Schlichtungsversuchs gemäss Art. 197 ff. ZPO11) bei familienrechtlichen Streitigkeiten in Kinderbelangen. *
+2
+
 Art. 13
 
 Kollegialgericht
@@ -288,35 +291,35 @@ Art. 15
 Das Kantonsgericht als Einzelgericht beurteilt erstinstanzlich:
 1.
 Übertretungen;
+1
+
+SR 272
+SR 151.1
+13)
+SR 822.14
+14)
+SR 312.0
+15)
+SR 312.1
+11)
+12)
+
+5
+
+261.1
 2.
+
+3.
+
 Verbrechen und Vergehen, ausser die Staatsanwaltschaft beantragt:
 a)
 eine Freiheitsstrafe von mehr als einem Jahr;
 b)
 eine Verwahrung gemäss Art. 64 des Schweizerischen
 Strafgesetzbuches (StGB)16);
-1
-
-SR 151.1
-SR 822.14
-14)
-SR 312.0
-15)
-SR 312.1
-16)
-SR 311.0
-12)
-13)
-
-5
-
-261.1
 c)
-d)
-
-3.
-
 eine stationäre Massnahme gemäss Art. 59 Abs. 3 StGB;
+d)
 eine Massnahme für junge Erwachsene gemäss Art. 61
 StGB;
 e)
@@ -366,6 +369,15 @@ Das Einzelgericht behandelt Rechtshilfebegehren in Zivilsachen.
 
 Die Rechtshilfe in Strafsachen richtet sich nach Art. 83.
 
+16)
+17)
+
+6
+
+SR 311.0
+SR 312.1
+
+261.1
 Art. 19
 
 Amtshilfe an Schiedsgerichte
@@ -375,21 +387,10 @@ Das Einzelgericht ist zuständig für:
 die Amtshilfe gemäss Art. 183 Abs. 2, Art. 184 Abs. 2 und
 Art. 185 des Bundesgesetzes über das Internationale Privatrecht
 (IPRG)18);
-1
-
-17)
-18)
-
-6
-
-SR 312.1
-SR 291
-
-261.1
 2.
-
 die Unterstützung des Schiedsgerichts bei Verfahrenshandlungen
 (Art. 356 Abs. 2 ZPO19)).
+1
 
 2.3 Obergericht
 2.3.1 Stellung und Organisation
@@ -434,17 +435,21 @@ Die Präsidentin oder der Präsident:
 besorgt die allgemeine Geschäftsleitung;
 2.
 führt den Vorsitz im Gesamtgericht und in der Verwaltungskommission;
-3.
-vertritt das Obergericht nach aussen.
 1
 
+18)
 19)
 
+SR 291
 SR 272
 
 7
 
 261.1
+3.
+
+vertritt das Obergericht nach aussen.
+
 Art. 24
 
 Verwaltungskommission
@@ -486,6 +491,9 @@ die Koordination der Rechtsprechung zwischen den Abteilungen;
 die Verabschiedung des Geschäftsberichts.
 1
 
+8
+
+261.1
 2.3.2 Zuständigkeiten
 Art. 26
 
@@ -495,19 +503,10 @@ Zivilsachen
 Das Obergericht entscheidet in Zivilsachen als einzige Instanz:
 1.
 Streitigkeiten gemäss Art. 5 und 8 ZPO20);
-1
-
-20)
-
-8
-
-SR 272
-
-261.1
 2.
-
 Streitigkeiten, in denen ein Bundesgesetz eine einzige kantonale
 Instanz vorschreibt und das kantonale Recht keine andere Zuständigkeit bestimmt.
+1
 
 Art. 27
 
@@ -548,6 +547,20 @@ Stellung
 Das Verwaltungsgericht ist das Gericht für verwaltungs- und sozialversicherungsrechtliche Streitigkeiten.
 1
 
+SR 272
+SR 272
+22)
+SR 272
+23)
+SR 312.0
+24)
+SR 312.1
+20)
+21)
+
+9
+
+261.1
 Art. 32 *
 
 Zusammensetzung
@@ -556,18 +569,6 @@ Das Verwaltungsgericht besteht aus einer Präsidentin oder einem Präsidenten, e
 weiteren Mitgliedern.
 1
 
-SR 272
-SR 272
-23)
-SR 312.0
-24)
-SR 312.1
-21)
-22)
-
-9
-
-261.1
 Die Präsidentin oder der Präsident des Obergerichts ist von Amtes wegen Präsidentin oder Präsident des Verwaltungsgerichts; die Vizepräsidentin oder der Vizepräsident des Obergerichts ist von Amtes wegen Vizepräsidentin oder Vizepräsident des Verwaltungsgerichts.
 2
 
@@ -612,12 +613,6 @@ sowie einem weiteren Mitglied des Verwaltungsgerichts. *
 Sie ist zuständig für:
 1.
 die Verabschiedung des Budgets und der Rechnung des Verwaltungsgerichts an das Obergericht zuhanden des Landrates;
-2.
-die Anstellung der Gerichtsschreiberinnen und Gerichtsschreiber
-sowie des weiteren juristischen und administrativen Personals;
-3.
-den Erlass von Weisungen sowie von einheitlichen Regeln für die
-Gestaltung der Verfahren und Urteile.
 2
 
 25)
@@ -627,6 +622,14 @@ SR 210
 10
 
 261.1
+2.
+3.
+
+die Anstellung der Gerichtsschreiberinnen und Gerichtsschreiber
+sowie des weiteren juristischen und administrativen Personals;
+den Erlass von Weisungen sowie von einheitlichen Regeln für die
+Gestaltung der Verfahren und Urteile.
+
 Art. 36
 
 Gesamtgericht
@@ -673,26 +676,22 @@ Die Abteilung für Sozialversicherungsstreitigkeiten des Verwaltungsgerichts ist
 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)26).
 1
 
-Sie entscheidet im Weiteren über:
-1.
-Streitigkeiten in sozialversicherungsrechtlichen Angelegenheiten
-nach kantonalem Recht27);
-2
-
 26)
-27)
 
 SR 830.1
-NG 742.1, Art. 30 Krankenversicherungsgesetz; NG 762.1, Art. 5 kFamZG
 
 11
 
 261.1
+Sie entscheidet im Weiteren über:
+1.
+Streitigkeiten in sozialversicherungsrechtlichen Angelegenheiten
+nach kantonalem Recht27);
 2.
-3.
-
 Streitigkeiten im Bereich der beruflichen Vorsorge28);
+3.
 Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz über die Krankenversicherung (KVG)29) gemäss Art. 7 ZPO30) als einzige Instanz.
+2
 
 3 Schlichtungsbehörde in Zivilsachen
 Art. 40
@@ -728,13 +727,7 @@ Sie ist Rechtsberatungsstelle gemäss Art. 201 Abs. 2 ZPO. Die Beratung ist unen
 Sie erfüllt die weiteren ihr durch die Gesetzgebung zugewiesenen Aufgaben.
 3
 
-Art. 42
-1
-
-Besetzung
-
-Die Schlichtungsbehörde tagt in Einerbesetzung.
-
+NG 742.1, Art. 30 Krankenversicherungsgesetz; NG 762.1, Art. 5 kFamZG
 SR 831.40, Art. 73 BVG; SR 210, Art. 89bis Abs. 4 und 5, Art. 142 ZGB; SR 831.42,
 Art. 25 und 25a FZG; NG 741.42, § 4 Berufliche Vorsorgeverordnung
 29)
@@ -743,11 +736,19 @@ SR 832.10
 SR 272
 31)
 SR 272
+27)
 28)
 
 12
 
 261.1
+Art. 42
+1
+
+Besetzung
+
+Die Schlichtungsbehörde tagt in Einerbesetzung.
+
 Bei Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen wird sie ergänzt mit je einer Vertreterin oder einem Vertreter der
 Vermieter- und Mieterseite.
 2
@@ -797,9 +798,6 @@ Die Oberstaatsanwältin oder der Oberstaatsanwalt bezeichnet für sich
 eine Stellvertretung. *
 3
 
-Die Staatsanwältinnen, Staatsanwälte, Jugendanwältinnen sowie Jugendanwälte vertreten sich gegenseitig. *
-4
-
 32)
 
 SR 151.1
@@ -807,6 +805,9 @@ SR 151.1
 13
 
 261.1
+Die Staatsanwältinnen, Staatsanwälte, Jugendanwältinnen sowie Jugendanwälte vertreten sich gegenseitig. *
+4
+
 Art. 45
 
 Wahl
@@ -2864,6 +2865,26 @@ aufgehoben
 
 2025-026
 
+24.09.2025
+
+02.12.2025
+
+Art. 7 Abs. 1
+
+geändert
+
+2026-001
+
+24.09.2025
+
+02.12.2025
+
+Art. 9 Abs. 3
+
+eingefügt
+
+2026-003
+
 40
 
 261.1
@@ -2909,6 +2930,16 @@ geändert
 
 A 2014, 1851, A 2015, 52
 
+Art. 7 Abs. 1
+
+24.09.2025
+
+02.12.2025
+
+geändert
+
+2026-001
+
 Art. 9 Abs. 2, 4.
 
 29.06.2016
@@ -2918,6 +2949,16 @@ Art. 9 Abs. 2, 4.
 aufgehoben
 
 A 2016, 1180, 1604
+
+Art. 9 Abs. 3
+
+24.09.2025
+
+02.12.2025
+
+eingefügt
+
+2026-003
 
 Art. 12 Abs. 1, 1.
 
@@ -3209,6 +3250,19 @@ geändert
 
 A 2021, 1944, A 2022, 104
 
+41
+
+261.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Art. 79
 
 29.06.2016
@@ -3228,19 +3282,6 @@ Art. 83a
 eingefügt
 
 A 2014, 1085, 1578
-
-41
-
-261.1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 Art. 85 Abs. 3, 3.
 
