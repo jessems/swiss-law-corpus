@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "568.10"
 title: "Concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2025-01-04"
-source: "https://www.lexfind.ch/tolv/260099/fr"
+version: "2025-12-02"
+source: "https://www.lexfind.ch/tolv/259469/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10868"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Concordat
 sur les entreprises de sécurité
 
 Etat au
-4 janvier 2025
+2 décembre 2024
 
 Les cantons de Fribourg, Vaud, Valais, Neuchâtel, Genève et Jura,
 considérant
@@ -293,7 +293,7 @@ d'aptitudes ou autorisations déjà délivrées au maître-chien. Elle détermin
 
 Teneur selon convention du 3 juillet 2003 (FO 2004 N° 24), la convention modificatrice du 5
 octobre 2012 avec effet au 1er avril 2014 et la convention modificatrice du 30 mars 2023 (FO
-2024 N° 43) avec effet au 4 janvier 2025
+2024 N° 43) avec effet au 2 décembre 2024
 Teneur selon convention du 3 juillet 2003 (FO 2004 N° 24) et la convention modificatrice du 5
 octobre 2012 avec effet au 1er avril 2014
 Introduit par convention du 3 juillet 2003 (FO 2004 N° 24) et modifié par la convention
