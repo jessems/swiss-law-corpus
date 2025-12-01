@@ -3,135 +3,295 @@ jurisdiction: "BL"
 number: "790.425"
 title: "Verordnung über das Naturschutzgebiet «Wartenberg», Muttenz"
 lang: "de"
-version: "2024-09-28"
-source: "https://bl.clex.ch/api/de/texts_of_law/790.425/versions/4034/show_as_json"
+version: "2025-12-02"
+source: "https://www.lexfind.ch/tolv/259680/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3938"
-format: "lexwork"
+format: "pdf"
 ---
+
+1
 
 790.425
 
-Verordnung<br>über das Naturschutzgebiet «Wartenberg», Muttenz
+Verordnung
+über das Naturschutzgebiet «Wartenberg», Muttenz
+Vom 11. November 2025 (Stand 2. Dezember 2025)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und das Gesetz über den Natur- und Landschaftsschutz vom
+20. November 19912),
+beschliesst:
+§ 1
+Schutzgebiet
+1
+Das Gebiet «Wartenberg», Muttenz, bestehend ganz oder anteilig aus den
+Parzellen Nr. 2031, 2033, 2034, 2142, 2491, 2582, 2867, 2885, 2990 und
+2991, alle im Eigentum der Bürgergemeinde Muttenz, wird als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons
+Basel-Landschaft aufgenommen.
+2
+Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, der bei
+der kantonalen Naturschutzfachstelle eingesehen werden kann. Die Gesamtfläche des Naturschutzgebietes besteht aus Wald und beträgt 27,40 ha.
+§ 2
+Schutzziel
+1
+Für das Naturschutzgebiet gelten folgende Schutzziele:
+a.
+Erhaltung und Förderung der standortgemässen Waldgesellschaften mit
+ihren typischen Faunen und Floren;
+b.
+Erhaltung der Schutzfunktion der Waldbestände in den siedlungsnahen
+Bereichen;
+c.
+Erhaltung unerschlossener und ungenutzter Waldgebiete als Lebensraum
+für störungsempfindliche sowie für Alt- und Totholz bewohnende Arten
+und als Rückzugsgebiete für Wildtiere;
+d.
+Förderung und Erhaltung von Alt- und Totholz sowie von extensiv bewirtschafteten, strukturreichen und stufig aufgebauten Waldbeständen;
+e.
+Erhaltung der Steinbrüche und geologischen Aufschlüsse mit ihren charakteristischen Lebensgemeinschaften;
+f.
+Erhaltung und Förderung von naturnahen, stufig aufgebauten Waldrändern;
+1) SGS 100
+2) SGS 790
 
-Vom 15.12.1998 (Stand 28.09.2024)
+* Änderungstabellen am Schluss des Erlasses
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 12 des Gesetzes vom 20. November 1991[^1] betreffend den Natur- und Landschaftsschutz, beschliesst:
+GS 2025.065
 
-###### § 1 Schutzgebiet
+2
 
-<sup>1</sup> Das Gebiet «Wartenberg», Muttenz, bestehend ganz oder anteilig aus den Parzellen Nr. 2031, 2033, 2034, 2142, 2290, 2291, 2491, 2582, 2867, 2885, 2991 alle im Eigentum der Bürgergemeinde Muttenz, wird als Objekt von regionaler Bedeutung in das Inventar der geschützten Naturobjekte des Kantons Basel-Landschaft aufgenommen.
+790.425
 
-<sup>2</sup> Der Perimeter des Naturschutzgebietes ist in einem Plan eingetragen, der bei der kantonalen Naturschutzfachstelle eingesehen werden kann.
+g.
 
-<sup>3</sup> Die Gesamtfläche des Naturschutzgebietes beträgt 27.14 ha.
+Erhaltung und Förderung der seltenen und der geschützten Arten der Roten Liste, insbesondere Eichen und verschiedene Vogelarten (u. a. Mittelspecht, Kleinspecht, Hohltaube, Pirol, Berglaubsänger) sowie der Reptilien;
+Erhaltung des Landschaftsbildes.
 
-###### § 2 Schutzziel
+h.
 
-<sup>1</sup> Für das Naturschutzgebiet gelten folgende Schutzziele:
+§ 3
+Schutzmassnahmen
+1
+Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der
+Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
+2
+Verboten sind insbesondere:
+a.
+Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen
+jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
+b.
+Campieren, Lagern in Gruppen ausserhalb der bezeichneten Bereiche
+sowie Open-Air-Veranstaltungen;
+c.
+Durchführen von nicht bewilligten Veranstaltungen mit mehr als 50 Personen im Wald sowie von sportlichen Veranstaltungen abseits der Wege;
+d.
+Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
+e.
+Entfachen von Feuer ausserhalb der erlaubten Feuerstellen;
+f.
+Laufenlassen von Hunden, Reiten sowie Befahren mit Mountainbikes abseits der erlaubten Wege;
+g.
+Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln jeder Art sowie Ausbringen von Düngemitteln;
+h.
+Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
+i.
+Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutz- und
+Schutzkonzept nicht enthalten sind;
+j.
+Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neuanpflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen,
+soweit dies im Nutzungs- und Pflegeplan nicht vorgesehen ist;
+k.
+Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit
+Modellflugzeugen oder Drohnen.
+3
+Vorbehalten bleiben sämtliche Eingriffe und Massnahmen zur Pflege und Aufwertung des Naturschutzgebiets gemäss den Schutzzielen, zur Gewährleistung der Sicherheit sowie zur Bekämpfung von Problemarten.
+4
+Der Unterhalt rechtmässig bestehender Wald- und Maschinenwege bleibt
+gewährleistet.
 
-- a. Erhaltung und Förderung der standortgemässen Waldgesellschaften mit ihrer typischen Fauna und Flora;
-- b. Erhaltung der Schutzfunktion der Waldbestände in den siedlungsnahen Bereichen;
-- c. Erhaltung unerschlossener und ungenutzter Waldgebiete als Lebensraum für störungsempfindliche sowie für Alt- und Totholz bewohnende Arten;
-- d. Förderung und Erhaltung von Alt- und Totholz sowie von extensiv bewirtschafteten, strukturreichen und stufig aufgebauten Waldbeständen;
-- e. Förderung lichter Waldbestände als Lebensräume licht- und wärmeliebender Tier- und Pflanzenarten, insbesondere von Reptilien;
-- f. Erhaltung der Steinbrüche und geologischen Aufschlüsse mit ihren charakteristischen Lebensgemeinschaften;
-- g. Förderung von stufig aufgebauten Waldrändern;
-- h. Erhaltung und Förderung der Arten der Roten Listen;
-- i. Erhaltung des Landschaftsbildes.
+* Änderungstabellen am Schluss des Erlasses
 
-###### § 3 Schutzmassnahmen
+GS 2025.065
 
-<sup>1</sup> Massnahmen, Veränderungen, Eingriffe und Störungen, welche einem der Schutzziele widersprechen, sind untersagt. Es ist verboten, das Naturschutzgebiet in seinem Bestand zu gefährden sowie in seinem Wert oder seiner Wirkung zu beeinträchtigen.
+3
 
-<sup>2</sup> Verboten sind insbesondere:
+790.425
 
-- a. Bauten, Anlagen, Einrichtungen sowie Boden- und Terrainveränderungen jeglicher Art, sofern diese nicht im Nutzungs- und Pflegekonzept vorgesehen sind;
-- b. Campieren, Lagern in Gruppen ausserhalb der bezeichneten Bereiche sowie Open-Air-Veranstaltungen;
-- c. Durchführen von sportlichen Veranstaltungen abseits der Wege;
-- d. Wegwerfen, Ablagern oder Einleiten von Abfällen, Materialien und Flüssigkeiten aller Art;
-- e. Entfachen von Feuer ausserhalb der bezeichneten Feuerstellen;
-- f. Laufenlassen von Hunden, Reiten sowie Befahren mit Mountainbikes abseits der bezeichneten Wege;
-- g. Verwenden von chemischen Schädlingsbekämpfungs- oder Pflanzenschutzmitteln;
-- h. Pflücken, Ausgraben oder Ansiedeln von Pflanzen und Pilzen sowie Sammeln, Fangen, Aussetzen oder Stören von Tieren;
-- i. Erstellen neuer Wald- und Maschinenwege, sofern diese im Nutzungs- und Pflegeplan nicht enthalten sind;
-- j. \* Veränderung der Wald-Offenland-Verteilung durch Aufforstungen, Neuanpflanzungen von Bäumen und Sträuchern oder Entfernen von Gehölzen, soweit dies im Nutzungs- und Pflegeplan nicht vorgesehen ist;
-- k. \* Landen mit Helikoptern (ausser in Notfallsituationen) sowie Befliegen mit Modellflugzeugen oder Drohnen.
+Traditionelle kommunale Veranstaltungen (1.-Augustfeuer, Fasnachtsfeuer,
+Wartenbergfest) bleiben im Rahmen der Schutzziele gewährleistet.
+6
+Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. k bleibt das Befliegen mit
+Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke
+gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen.
+7
+Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter
+Aufsicht der kantonalen Naturschutzfachstelle, des Amts für Wald und Wild
+beider Basel und der Grundeigentümerschaft vorgenommen werden.
+8
+Die kantonale Naturschutzfachstelle kann in begründeten Fällen nach Absprache mit dem Amt für Wald und Wild beider Basel weitere Ausnahmen von
+den Schutzbestimmungen bewilligen.
+5
 
-<sup>3</sup> Vorbehalten bleiben sämtliche Eingriffe und Massnahmen gemäss Nutzungs- und Pflegekonzept.
+§ 4
+Aufsicht, Pflege und Unterhalt
+1
+Die kantonale Naturschutzfachstelle sorgt in Zusammenarbeit mit der Bürgergemeinde Muttenz als Grundeigentümerschaft, dem Amt für Wald und Wild
+beider Basel und den Bewirtschaftern für die Betreuung und Pflege des Naturschutzgebiets gemäss §§ 17, 27 und 28 des Gesetzes über den Natur- und
+Landschaftsschutz vom 20. November 19913). Die verantwortlichen Stellen
+können je in ihrem Zuständigkeitsbereich diese Aufgaben oder Teile davon
+Dritten übertragen. Der Kanton behält dabei die Oberaufsicht.
+2
+Im Waldareal erfolgen Pflege und Aufsicht durch den Forstdienst. In gegenseitigem Einverständnis können Pflege und Aufsicht auch geeigneten Dritten
+übertragen werden.
+3
+Das Nutz- und Schutzkonzept vom 24. Oktober 2024 für die Wald-Naturschutzgebiete Wartenberg, Rütihard-Rothallen, Dürrain und Fröschenegg sowie die zugehörige Abgeltungsberechnung bilden die Grundlage für Nutzung,
+Pflege und Unterhalt des geschützten Gebiets. Die Schutzziele sind nach
+25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit der Grundeigentümerschaft zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen
+anzupassen. Gleichzeitig ist die finanzielle Abgeltung allfälliger Mindererträge
+neu zu ermitteln und für die nächste Periode zu entrichten. Für die Reservatsflächen mit Nutzungsverzicht (Totalwaldreservat) gelten die Schutzziele mindestens 50 Jahre.
+4
+Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden. Um Gewässerverunreinigungen zu vermeiden, sind durch die Bewirtschafter jeweils die erforderlichen Vorsichtsmassnahmen zu treffen.
 
-<sup>4</sup> Der Unterhalt rechtmässig bestehender Wald- und Maschinenwege bleibt gewährleistet.
+3) SGS 790
 
-<sup>5</sup> Traditionelle kommunale Veranstaltungen (1.-Augustfeuer, Fasnachtsfeuer, Wartenbergfest) bleiben im Rahmen der Schutzziele gewährleistet.
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>6</sup> Als Ausnahme vom Verbot gemäss § 3 Abs. 2 Bst. k bleibt das Befliegen mit Modellflugzeugen oder Drohnen für behördliche und wissenschaftliche Zwecke gewährleistet. Vorgängig ist zwingend eine Bewilligung bei der kantonalen Naturschutzfachstelle einzuholen. \*
+GS 2025.065
 
-###### § 4 Aufsicht, Pflege und Unterhalt
+4
 
-<sup>1</sup> Aufsicht, Pflege und Unterhalt obliegt den Grundeigentümerin in enger Zusammenarbeit mit der kantonalen Naturschutzfachstelle und dem Forstamt beider Basel. §§ 17, 27 und 28 des Gesetzes vom 20.November 1991[^2] über den Natur- und Landschaftsschutz bleiben massgebend.
+790.425
 
-<sup>2</sup> Die Grundeigentümerin kann Pflege und Aufsicht auch geeigneten Dritten übertragen. Im Waldareal erfolgt die Aufsicht durch den Forstdienst.
+§ 5
+Bewilligungen
+1
+Alle Veranstaltungen im Wald mit mehr als 50 Personen unterliegen der Bewilligungspflicht. Bewilligungen können unter Beachtung der Schutzziele erteilt
+werden, soweit dadurch keine Beeinträchtigungen des Naturschutzgebiets entstehen. Das Bewilligungsverfahren richtet sich nach den kantonalen waldrechtlichen Bestimmungen.
+2
+Für Bewilligungen von Veranstaltungen im Wald sind der Gemeinderat oder,
+wenn mehrere Einwohnergemeinden betroffen sind, das Amt für Wald und Wild
+beider Basel zuständig.
+§ 6
+Haftung
+1
+Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine
+sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+2
+Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+§ 7
+Waldareal
+1
+Im Waldareal gelten für sämtliche Massnahmen die Bestimmungen der Waldgesetzgebung.
+§ 8
+Jagd
+1
+Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägigen gesetzlichen Bestimmungen.
+2
+Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich
+verjüngt werden können.
+§ 9
+Übertretungen
+1
+Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft.
+2
+Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das
+Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen
+Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
 
-<sup>3</sup> Das von der Einwohnergemeinde Muttenz, der Grundeigentümerin, der kantonalen Naturschutzfachstelle und dem Forstamt gemeinsam erarbeitete Pflege- und Nutzungskonzept bildet die Grundlage für Nutzung, Pflege und Unterhalt des geschützten Gebietes.
+* Änderungstabellen am Schluss des Erlasses
 
-<sup>4</sup> Das Pflege- und Nutzungskonzept ist nach 25 Jahren von den beiden kantonalen Fachstellen gemeinsam mit den betroffenen Grundeigentümern zu überprüfen und bei Bedarf in gegenseitigem Einvernehmen anzupassen.
+GS 2025.065
 
-<sup>5</sup> Die Pflegearbeiten dürfen nur bei trockenem Wetter und bei trockenen Bodenverhältnissen ausgeführt werden.
+790.425
 
-###### § 5 Haftung
+5
 
-<sup>1</sup> Die Bewirtschafter oder Auftragnehmer tragen die Verantwortung für eine sachgerechte, sorgfältige Pflege der Naturobjekte sowie für die Einhaltung erforderlicher Schutzvorkehrungen.
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
-<sup>2</sup> Der jeweilige Bewirtschafter oder Auftragnehmer ist haftbar bei durch ihn verursachten Schädigungen der Naturobjekte oder bei Gewässerverunreinigungen.
+Inkraft seit
 
-###### § 6 Waldareal
+Element
 
-<sup>1</sup> Bei der forstwirtschaftlichen Nutzung des Waldareales gelten die Grundsätze des naturnahen Waldbaus.
+Wirkung
 
-<sup>2</sup> Die Naturschutzziele sowie die sich daraus ergebenden Massnahmen sind jeweils bei Revisionen des Waldwirtschaftsplanes in die forstliche Planung zu integrieren.
+Publiziert mit
 
-<sup>3</sup> Für sämtliche Massnahmen, insbesondere für die Holznutzung gelten die Bestimmungen der Waldgesetzgebung.
+11.11.2025
 
-###### § 7 Jagd
+02.12.2025
 
-<sup>1</sup> Die Jagd bleibt im bisherigen Rahmen gewährleistet. Es gelten die einschlägigen gesetzlichen Bestimmungen.
+Erlass
 
-<sup>2</sup> Der Wildbestand ist so zu regulieren, dass die Waldungen mit standortgerechten Baumarten und ohne aufwendige Wildschutzmassnahmen natürlich verjüngt werden können.
+Erstfassung
 
-###### § 8 Veränderungen im Schutzgebiet
+GS 2025.065
 
-<sup>1</sup> Veränderungen im Schutzgebiet, Änderungen der Nutzung sowie das Ansiedeln von Pflanzen und Tieren dürfen nur mit dem Einverständnis und unter Aufsicht der kantonalen Naturschutzfachstelle vorgenommen werden.
+* Änderungstabellen am Schluss des Erlasses
 
-###### § 9 Übertretungen
+GS 2025.065
 
-<sup>1</sup> Widerhandlungen gegen die Schutzvorschriften werden mit Busse bestraft. \*
+790.425
 
-<sup>2</sup> Bei Missachtung der Schutzvorschriften kann je nach Zuständigkeit das Forstamt oder die kantonale Naturschutzfachstelle die Herstellung des rechtmässigen Zustandes innert angemessener Frist verfügen. Wird eine solche Anordnung nicht befolgt, so ist die zuständige Fachstelle befugt, die notwendigen Massnahmen auf Kosten der Fehlbaren durchführen zu lassen.
+6
 
-###### § 10 Inkrafttreten
+Änderungstabelle - Nach Paragraf
+Element
 
-<sup>1</sup> Diese Verordnung tritt am 1. Februar 1999 in Kraft.
+Beschlussdatum
 
-GS 33.0476
+Inkraft seit
 
-# Änderungstabelle - Nach Beschlussdatum
+Wirkung
 
-| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
-|---|---|---|---|---|
-| 15.12.1998 | 01.02.1999 | Erlass | Erstfassung | GS 33.0476 |
-| 19.12.2006 | 01.01.2007 | § 9 Abs. 1 | geändert | GS 35.1119 |
-| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. j. | geändert | GS 2024.057 |
-| 27.08.2024 | 28.09.2024 | § 3 Abs. 2, Bst. k. | eingefügt | GS 2024.057 |
-| 27.08.2024 | 28.09.2024 | § 3 Abs. 6 | eingefügt | GS 2024.057 |
+Publiziert mit
 
-# Änderungstabelle - Nach Paragraf
+Erlass
 
-| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
-|---|---|---|---|---|
-| Erlass | 15.12.1998 | 01.02.1999 | Erstfassung | GS 33.0476 |
-| § 3 Abs. 2, Bst. j. | 27.08.2024 | 28.09.2024 | geändert | GS 2024.057 |
-| § 3 Abs. 2, Bst. k. | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
-| § 3 Abs. 6 | 27.08.2024 | 28.09.2024 | eingefügt | GS 2024.057 |
-| § 9 Abs. 1 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1119 |
+11.11.2025
 
-[^1]: GS 31.59, SGS 790
-[^2]: GS 31.59, SGS 790
+02.12.2025
+
+Erstfassung
+
+GS 2025.065
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2025.065
+
+Vom Regierungsrat des Kantons Basel-Landschaft
+genehmigt
+
+11. November 2025
+
+2025-1621
+
+mit Beschluss Nr. ------vom -------Die Landschreiberin:
+
+Naturschutzgebiet "Wartenberg", Muttenz
+
+Legende
+
+� 211 Naturwaldreservat (>Sha)
+E:I 212 Altholzinsel ( <Sha)
+0
+
+100
+
+200
+
+300
+
+BASELP
+LANDSCHAFT 1
+Format: A4
+1:5'000
+
+400
+
+500 m
+
+A
+
+VGD, Ebenrain, Abt. NL, 5.5.2025 / rp
