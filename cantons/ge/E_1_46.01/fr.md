@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 46.01"
 title: "Règlement sur la géoinformation"
 lang: "fr"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/250514/fr"
+version: "2025-12-03"
+source: "https://www.lexfind.ch/tolv/261961/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34978"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 1 46.01: Règlement sur la géoinformation (RGéo-GE)
 
 Source SILGENEVE PUBLIC
 
-Nouveau règlement
+Dernières modifications au 3 décembre 2025
 
 Règlement sur la géoinformation
 (RGéo-GE)
@@ -163,8 +163,8 @@ compétentes, le catalogue les indique et mentionne celle qui en assumera la res
 4 Les entités compétentes sont responsables de fournir à la direction les données du catalogue et leur
 documentation ainsi que leurs mises à jour, dans les délais prescrits et conformément aux exigences
 qualitatives et techniques fixées.
-5 A défaut, la saisie, la mise à jour et la gestion d'une donnée d'intérêt cantonal incombe à son service spécialisé
-au sens de l'article 7.
+5 A défaut, la saisie, la mise à jour et la gestion d'une donnée d'intérêt cantonal incombent à son service
+spécialisé au sens de l'article 7.
 6 Les entités compétentes désignent en leur sein une référente ou un référent en matière de géoinformation.
 Art. 7
 Services spécialisés
@@ -203,7 +203,7 @@ les stratégies, démarches, principes d'interopérabilité et normes en la mati
 international.
 3 Il est composé :
 a) de la directrice ou du directeur de la direction, qui le préside;
-b) de la déléguée ou du délégué au développement de la géoinformation;
+b) de la déléguée ou du délégué au développement de la géoinformation ;
 c) de la directrice générale ou du directeur général de l'office cantonal des systèmes d'information et du
 numérique;
 d) de la directrice ou du directeur de l'unité chargée de l'organisation et de la sécurité de l'information pour le
@@ -1255,8 +1255,8 @@ utilisables, ainsi que toutes autres dispositions utiles.
 
 Titre VIII
 
-Financement, émoluments, commercialisation, formation, recherche et
-innovation
+Financement, émoluments, commercialisation, formation, recherche
+et innovation
 
 Chapitre I
 
@@ -1372,21 +1372,13 @@ ANNEXE 1 :
 Géodonnées de base relevant du droit fédéral pour lesquelles le canton ou les communes sont
 compétents
 
-ANNEXE 2 :
-
-Géodonnées de base relevant du droit cantonal et données géoliées inscrites au catalogue
-
+ANNEXE 2(1) : Géodonnées de base relevant du droit cantonal et données géoliées inscrites au catalogue
 ANNEXE 3 :
 
 Géodonnées et données géoliées d'intérêt général collectées par des milieux privés
 
-ANNEXE 4 :
-
-Géoproduits
-
-ANNEXE 5 :
-
-Liste des restrictions de droit public à la propriété foncière et leurs caractéristiques
+ANNEXE 4(1) : Géoproduits
+ANNEXE 5(1) : Liste des restrictions de droit public à la propriété foncière et leurs caractéristiques
 
 RSG
 
@@ -1401,10 +1393,15 @@ Source SILGENEVE PUBLIC, 20
 
 rsGE E 1 46.01: Règlement sur la géoinformation (RGéo-GE)
 E 1 46.01 R sur la géoinformation
-Modification : néant
+Modifications :
+1. n.t. : annexe 2, annexe 4, annexe 5
 
 15.01.2025
 
 01.02.2025
+
+26.11.2025
+
+03.12.2025
 
 Source SILGENEVE PUBLIC, 21
