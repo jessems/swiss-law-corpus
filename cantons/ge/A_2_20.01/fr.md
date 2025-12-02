@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2025-10-31"
-source: "https://www.lexfind.ch/tolv/256142/fr"
+version: "2025-12-03"
+source: "https://www.lexfind.ch/tolv/256407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 octobre 2025
+Dernières modifications au 3 décembre 2025
 
 Règlement sur les commissions
 officielles
@@ -32,13 +32,15 @@ Chapitre I
 
 Rattachement des commissions
 
-Art. 1(53) Chancellerie d’Etat
+Art. 1(53)
+Chancellerie d’Etat
 Dépendent de la chancellerie d’Etat :
 a) la commission électorale centrale;
 b) la commission d’examen des traducteurs-jurés;
 c) la commission consultative en matière de protection des données, de transparence et d'archives
 publiques.(53)
-Art. 2(44) Département des finances, des ressources humaines et des affaires extérieures (70)
+Art. 2(44)
+Département des finances, des ressources humaines et des affaires extérieures (70)
 Dépendent du département des finances, des ressources humaines et des affaires extérieures :(70)
 a) la commission d'experts pour la détermination des taux de capitalisation pour les immeubles locatifs; (73)
 b) la commission consultative en matière d'impôt à la source;(73)
@@ -49,7 +51,8 @@ f) la commission consultative sur les thématiques liées à l'orientation sexue
 de genre et les caractéristiques sexuelles;(73)
 g) la commission consultative de la solidarité internationale;(73)
 h) la commission consultative pour l’accompagnement de l’évolution de la plateforme aéroportuaire. (73)
-Art. 3(44) Département de l’instruction publique, de la formation et de la jeunesse
+Art. 3(44)
+Département de l’instruction publique, de la formation et de la jeunesse
 Dépendent du département de l’instruction publique, de la formation et de la jeunesse :
 a) la commission consultative de l'école et de la formation;(71)
 b) la plateforme pour l'accueil préscolaire;(62)
@@ -66,7 +69,8 @@ l) la commission de formation professionnelle technique;
 m) la commission d'examen pour l'obtention du brevet professionnel de clerc;
 n) la commission de l’enfance, de la jeunesse et du soutien à la parentalité; (59)
 o) la commission pluridisciplinaire de recommandation sur les mesures de pédagogie spécialisée. (60)
-Art. 4(70) Département des institutions et du numérique
+Art. 4(70)
+Département des institutions et du numérique
 Dépendent du département des institutions et du numérique :
 Source SILGENEVE PUBLIC, 1
 
@@ -89,7 +93,8 @@ n) la commission de surveillance des notaires;
 o) la commission de surveillance des huissiers judiciaires;
 p) la commission de taxation des agents intermédiaires;
 q) la commission de surveillance des agents en fonds de commerce.
-Art. 5(44) Département du territoire
+Art. 5(44)
+Département du territoire
 Dépendent du département du territoire :
 a) le conseil du développement durable;
 b) la commission consultative cantonale pour l'aménagement du territoire;
@@ -126,7 +131,8 @@ cc) la commission d’attribution de subventions en faveur du développement d'u
 dd) la commission consultative de prévention des accidents;(81)
 ee) le conseil stratégique de la géoinformation institué par l'article 33 de la loi sur la géoinformation, du 21 juin
 2024.(81)
-Art. 6(70) Département de la santé et des mobilités
+Art. 6(70)
+Département de la santé et des mobilités
 Dépendent du département de la santé et des mobilités :
 a) la commission consultative en matière de planification hospitalière;
 b) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée;
@@ -134,21 +140,21 @@ c) la commission de coordination du réseau de soins;
 Source SILGENEVE PUBLIC, 2
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
-d) la commission consultative en matière d'addictions;
-e) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de
-prestations à pratiquer à la charge de l'assurance-maladie obligatoire;
-f) la commission de surveillance des professions de la santé et des droits des patients;
-g) la commission chargée de statuer sur les demandes de levée du secret professionnel;
-h) la commission de surveillance en matière d’assistance au suicide;
-i) la commission cantonale d’éthique de la recherche;
-j) la commission de contrôle du fonds des épizooties;
-k) la commission consultative en matière de gestion des chiens;
-l) la commission cantonale pour la protection des animaux;
-m) la commission cantonale pour les expériences sur les animaux;
-n) la commission cantonale d’évaluation des équipements médico-techniques lourds;
-o) le conseil des déplacements;
-p) le conseil du transport privé professionnel de marchandises.
-Art. 7(49) Département de l’économie, de l’emploi et de l’énergie(81)
+d) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de
+prestations à pratiquer à la charge de l'assurance-maladie obligatoire;(82)
+e) la commission de surveillance des professions de la santé et des droits des patients; (82)
+f) la commission chargée de statuer sur les demandes de levée du secret professionnel; (82)
+g) la commission de surveillance en matière d’assistance au suicide;(82)
+h) la commission cantonale d’éthique de la recherche;(82)
+i) la commission de contrôle du fonds des épizooties;(82)
+j) la commission consultative en matière de gestion des chiens;(82)
+k) la commission cantonale pour la protection des animaux;(82)
+l) la commission cantonale pour les expériences sur les animaux;(82)
+m) la commission cantonale d’évaluation des équipements médico-techniques lourds;(82)
+n) le conseil des déplacements;(82)
+o) le conseil du transport privé professionnel de marchandises. (82)
+Art. 7(49)
+Département de l’économie, de l’emploi et de l’énergie(81)
 Dépendent du département de l’économie, de l’emploi et de l’énergie :(81)
 a) le conseil stratégique de la promotion économique;
 b) la commission consultative du tourisme;
@@ -173,7 +179,8 @@ p) la commission d’attribution des deux fonds pour le développement des éner
 économies d’énergie;(81)
 q) la commission consultative du réseau de distribution de chaleur à partir de l'usine des Cheneviers; (81)
 r) la commission consultative sur les réseaux thermiques structurants. (81)
-Art. 8(44) Département de la cohésion sociale
+Art. 8(44)
+Département de la cohésion sociale
 Dépendent du département de la cohésion sociale :
 a) la commission cantonale de la famille;
 b) la commission cantonale d'indication;
@@ -684,6 +691,7 @@ n.t. : 25/4, 28/3
 81. n. : 7/n, 7/o, 7/p, 7/q, 7/r;
 n.t. : 7 (note), 7 phr. 1;
 a. : 5/i, 5/j, 5/k, 5/l, 5/hh (d. : 5/m-jj >> 5/iee)
+82. a. : 6/d (d. : 6/e-p >> 6/d-o)
 
 17.10.2018
 28.11.2018
@@ -768,5 +776,9 @@ a. : 5/i, 5/j, 5/k, 5/l, 5/hh (d. : 5/m-jj >> 5/iee)
 01.02.2025
 14.05.2025
 31.10.2025
+
+26.11.2025
+
+03.12.2025
 
 Source SILGENEVE PUBLIC, 9
