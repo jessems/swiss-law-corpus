@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.04"
 title: "Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées"
 lang: "fr"
-version: "2025-01-31"
-source: "https://www.lexfind.ch/tolv/250427/fr"
+version: "2025-12-03"
+source: "https://www.lexfind.ch/tolv/256409/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30920"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 50.04: Règlement sur le régime intérieur de la prison et le statut d
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 janvier 2025
+Dernières modifications au 3 décembre 2025
 
 Règlement sur le régime intérieur
 de la prison et le statut des
@@ -55,22 +55,29 @@ b) des condamnés autres que les personnes mentionnées à l’alinéa 2, lettre
 c) des détenus à la demande de l’autorité d’un autre canton et avec l’accord du directeur.
 4 Demeurent réservées les dispositions sur l’exécution des arrêts répressifs et sur l’exécution des peines sous
 forme de semi-détention.(13)
-Art. 2(12) Titre de détention
+Art. 2(12)
+Titre de détention
 Nul ne peut être incarcéré s'il ne fait l'objet d'une décision exécutoire émanant d'une autorité judiciaire ou
 administrative compétente.
-Art. 3(12) Liste des détenus
+Art. 2A(16) Régime de la détention
+1 L'autorité judiciaire compétente fixe le régime de la détention.
+2 Lorsque l’autorité judiciaire compétente ne donne aucune instruction particulière, la personne détenue est
+soumise au régime ordinaire de la détention.
+Art. 3(12)
+Liste des détenus
 1 L’établissement tient à jour la liste des détenus sous forme électronique et en assure la conservation.
 2 Lors de l'entrée d'un détenu dans l'établissement, ainsi qu'au cours de son incarcération, le titre de détention
 doit se trouver en possession de l'établissement.
 3 L’établissement enregistre le titre de détention dans le dossier informatique du détenu.
-Art. 4(12) Libération
-1 A l'expiration de la validité du titre de détention au sens de l'article 2, le directeur a l'obligation de libérer le
-détenu, à moins que ce dernier ne soit retenu pour une autre cause.
 Source SILGENEVE PUBLIC, 1
 
 rsGE F 1 50.04: Règlement sur le régime intérieur de la prison et le statut des personnes ...
-2 En dehors des cas prévus à l'alinéa 1, la libération ne peut avoir lieu que sur ordre écrit et signé d'une autorité
 
+Art. 4(12)
+Libération
+1 A l'expiration de la validité du titre de détention au sens de l'article 2, le directeur a l'obligation de libérer le
+détenu, à moins que ce dernier ne soit retenu pour une autre cause.
+2 En dehors des cas prévus à l'alinéa 1, la libération ne peut avoir lieu que sur ordre écrit et signé d'une autorité
 judiciaire ou administrative compétente.
 Art. 5
 Accès aux différents quartiers
@@ -92,7 +99,7 @@ quant au comportement à l’égard des détenus, et aux ordres de la direction.
 Art. 8
 Secret de fonction et secret professionnel
 1 Les aumôniers et leurs auxiliaires, les membres du service de la réinsertion et du suivi pénal, du service
-médical et le personnel de la bibliothèque respectent la règle énoncée à l’article 7, alinéa 2.(15)
+médical et le personnel de la bibliothèque respectent la règle énoncée à l’article 7, alinéa 2. (15)
 2 Ils sont tenus au secret.
 Art. 9
 Horaires
@@ -109,10 +116,11 @@ de la population et des migrations et au Ministère public.
 
 Titre II
 
-Régime normal de la détention
+(16)
 
 Chapitre I
 
+Régime ordinaire de la détention
 Conditions d’incarcération
 
 Art. 11(12) Fouille et interrogatoire
@@ -128,19 +136,16 @@ Art. 13
 Répartition des détenus
 1 Les détenus sont séparés en raison de leur sexe.
 2 Sont, dans la mesure du possible, placés dans des cellules distinctes :
-a) les prévenus;
-b) les condamnés;
-c) les adolescents.
 Source SILGENEVE PUBLIC, 2
 
 rsGE F 1 50.04: Règlement sur le régime intérieur de la prison et le statut des personnes ...
-Art. 14
-Classement
-1 La direction donne au personnel les ordres relatifs au classement des détenus. Demeurent réservées les
-instructions spéciales émanant de la direction générale de l'office cantonal de la détention ou de l'autorité
-judiciaire.(8)
+a) les prévenus;
+b) les condamnés;
+c) les adolescents.
+Art. 14(16) Classement
+1 La direction donne au personnel les ordres relatifs au classement des personnes détenues.
 2 En règle générale et indépendamment des dispositions de l’article 13, le classement s’effectue d’après l’âge
-des détenus, la gravité et la nature des actes qui leur sont imputés.
+des personnes détenues, la gravité et la nature des actes qui leur sont imputés.
 Art. 15
 Locaux de détention
 1 Chaque cellule est équipée de manière à permettre une vie décente et conforme aux exigences de la salubrité.
@@ -199,19 +204,20 @@ Art. 25
 Autorisations spéciales
 Les aumôniers doivent être au bénéfice d’une autorisation spéciale pour visiter les détenus qui dépendent d’une
 autorité fédérale.
-Art. 26
+Art. 26(16)
+
 Entretiens et offices religieux
-1 Le détenu peut s’entretenir avec un aumônier, librement et sans témoin.
 Source SILGENEVE PUBLIC, 3
 
 rsGE F 1 50.04: Règlement sur le régime intérieur de la prison et le statut des personnes ...
-2 Dans la mesure du possible, il est pourvu aux besoins spirituels des détenus appartenant à des confessions
+1 La personne détenue peut s’entretenir avec un aumônier, librement et sans témoin.
+2 Dans la mesure du possible, il est pourvu aux besoins spirituels des personnes détenues appartenant à des
 
-différentes.
-3 Sauf ordre contraire de l’autorité dont il dépend ou de la direction, le détenu a la faculté d’assister aux services
-religieux.
-4 Les détenus mis au secret ou en régime d’isolement ne peuvent assister ni aux services religieux, ni aux
-autres réunions.(1)
+confessions différentes.
+3 Sauf ordre contraire de l’autorité dont elle dépend ou de la direction, la personne détenue a la faculté d’assister
+aux services religieux.
+4 Les personnes détenues séparées ou placées en isolement ne peuvent assister ni aux services religieux ni
+aux autres réunions.
 
 Chapitre V
 
@@ -229,7 +235,7 @@ Service médical
 
 Art. 29
 Fonctionnement et responsabilité du service médical
-1 Le service médical est assuré par la division de médecine pénitentiaire.(3)
+1 Le service médical est assuré par la division de médecine pénitentiaire. (3)
 2 Il prodigue des soins en permanence.
 Art. 30
 Contrôle médical et hospitalisation
@@ -273,13 +279,13 @@ Entretiens et visites
 1 Les avocats et les avocats-stagiaires inscrits au tableau officiel dressé par la commission du barreau sont
 autorisés à conférer librement et sans témoin avec les détenus pour lesquels ils sont constitués. (7)
 2 Ils peuvent rendre visite à leurs clients du lundi au vendredi.
+Source SILGENEVE PUBLIC, 4
+
+rsGE F 1 50.04: Règlement sur le régime intérieur de la prison et le statut des personnes ...
 
 Chapitre IX
 
 Contacts avec l’extérieur
-Source SILGENEVE PUBLIC, 4
-
-rsGE F 1 50.04: Règlement sur le régime intérieur de la prison et le statut des personnes ...
 
 Art. 37
 Visites
@@ -297,10 +303,9 @@ Parloirs
 Les visites ont lieu aux parloirs et sont interdites en tout autre endroit. Pendant leur durée, elles sont contrôlées
 par un membre du personnel pénitentiaire qui ne doit en aucun cas s’absenter. (12) Les autorisations sont
 conservées aux archives.
-Art. 39
-Visites interdites
-1 Les visites sont interdites pour tous les prévenus au secret.
-2 Est réservé l’article 56, alinéa 2.
+Art. 39(16) Visites interdites
+Les visites sont interdites pour toutes les personnes prévenues placées à l'isolement, à l'exception de celle de
+leur avocate ou de leur avocat.
 Art. 40
 Correspondance
 1 Sous réserve de dispositions particulières de l’autorité compétente, la correspondance des détenus n’est, en
@@ -337,10 +342,11 @@ pénale, l'usage du téléphone peut être restreint par la direction de l'étab
 informée.
 
 Chapitre X
+Art. 42(12)
 
 Discipline et sanctions
 
-Art. 42(12) Devoir général
+Devoir général
 Source SILGENEVE PUBLIC, 5
 
 rsGE F 1 50.04: Règlement sur le régime intérieur de la prison et le statut des personnes ...
@@ -365,33 +371,20 @@ h) d’une façon générale, de troubler l’ordre et la tranquillité de l’�
 Art. 46
 Fouilles et inspection
 En tout temps, la direction peut ordonner des fouilles corporelles et une inspection des locaux.
-Art. 47(12) Sanctions
-1 Si un détenu enfreint le présent règlement, une sanction proportionnée à sa faute, ainsi qu’à la nature et à la
-gravité de l’infraction, lui est infligée.
-2 Avant le prononcé de la sanction, le détenu doit être informé des faits qui lui sont reprochés et être entendu.
-3 Le directeur ou, en son absence, son suppléant sont compétents pour prononcer les sanctions suivantes :
-a) suppression de visite pour 15 jours au plus;
-b) suppression des promenades collectives;
-c) suppression des activités sportives;
-d) suppression d’achat pour 15 jours au plus;
-e) suppression de l’usage des moyens audiovisuels pour 15 jours au plus;
-f) privation de travail;
-g) placement en cellule forte pour 10 jours au plus.
-4 Les sanctions prévues à l’alinéa 3, lettres a à g, peuvent être cumulées.
-5 L'exécution de la sanction peut être prononcée avec sursis ou un sursis partiel de 6 mois au maximum.
-6 Le sursis à l'exécution peut être révoqué lorsque la personne détenue fait l'objet d'une nouvelle sanction durant
-le délai d'épreuve.
-7 Le directeur peut déléguer la compétence de prononcer les sanctions prévues à l'alinéa 3 à d'autres membres
-du personnel gradé. Les modalités de la délégation sont prévues dans un ordre de service.
-8 Le placement d'une personne détenue en cellule forte pour une durée supérieure à 5 jours est impérativement
-prononcé par le directeur ou, en son absence, par son suppléant ou un membre du conseil de direction chargé
-de la permanence.
-9 Lorsqu'il existe un cas de récusation au sens de l'article 15 de la loi sur la procédure administrative, du 12
-septembre 1985, la sanction est prononcée par l'autorité hiérarchique du collaborateur concerné.
-10 Le détenu placé en cellule forte peut en tout temps faire appel au service médical.
-11 La direction tient un registre des sanctions, lequel doit être consultable en tout temps par la direction générale
-de l'office cantonal de la détention.
-12 Demeure réservée l'application des lois pénales en cas de crime, délit ou contravention.
+Art. 47(16) Sanctions
+1 Si une personne détenue enfreint le présent règlement, une sanction proportionnée à sa faute, ainsi qu’à la
+nature et à la gravité de l’infraction, lui est infligée.
+2 Avant le prononcé de la sanction, la personne détenue doit être informée des faits qui lui sont reprochés et
+être entendue.
+3 La directrice ou le directeur ou, en son absence, la personne qui le supplée sont compétents pour prononcer
+les sanctions suivantes :
+a) suppression, complète ou partielle, des loisirs, des visites et de la possibilité de disposer des ressources
+financières, pour une durée maximum de 90 jours;
+b) suppression de l’usage des moyens audiovisuels pour 15 jours au plus;
+c) privation de travail;
+d) amende jusqu'à 1 000 francs;
+e) placement en cellule forte pour 10 jours au plus.
+4 Les sanctions prévues à l’alinéa 3, lettres a à e, peuvent être cumulées.
 
 Titre III
 
@@ -401,20 +394,26 @@ Chapitre I
 
 Prévenus
 
-Art. 48(7) Isolement
-Tant que le prévenu n’a pas été entendu par le Ministère public, et sauf ordre contraire de ce dernier, il reste
-isolé en cellule.
-Source SILGENEVE PUBLIC, 6
-
-rsGE F 1 50.04: Règlement sur le régime intérieur de la prison et le statut des personnes ...
-Art. 49(7) Régime normal
-Après avoir été entendu par le Ministère public, et sauf ordre contraire de ce dernier, le prévenu est soumis au
-régime normal de la détention.
+Art. 48(16) Séparation
+1 La direction de la procédure peut ordonner la séparation de 2 ou de plusieurs personnes détenues. Chacune
+d'elles est alors placée dans un secteur carcéral différent.
+2 Si, faute de place, la séparation n'est pas possible, l'établissement en informe immédiatement la direction de
+la procédure. Celle-ci décide alors s'il est nécessaire de placer ces personnes ou l’une d’elles dans un autre
+établissement.
+Art. 49(16) Isolement
+1 A titre exceptionnel, la direction de la procédure peut demander l'isolement d'une personne détenue. Celle-ci
+est alors placée seule en cellule et ne peut avoir de contact avec d'autres personnes détenues.
+2 Si, faute de place, l'isolement n'est pas possible, l'établissement en informe immédiatement la direction de la
+procédure. Celle-ci décide alors s'il est nécessaire de placer la personne détenue dans un autre établissement.
 Art. 50(1) Sécurité renforcée
 1 Le procureur général, le directeur général de l'office cantonal de la détention et le directeur de la prison sont
 compétents pour interdire la détention en commun si elle présente des inconvénients ou des risques,
-notamment pour ce qui concerne la sauvegarde de la sécurité collective. (8)
+notamment pour ce qui concerne la sauvegarde de la sécurité collective.(8)
+Source SILGENEVE PUBLIC, 6
+
+rsGE F 1 50.04: Règlement sur le régime intérieur de la prison et le statut des personnes ...
 2 La décision de placement en régime de sécurité renforcée peut être ordonnée pour une durée de 6 mois au
+
 maximum; elle peut être renouvelée aux mêmes conditions.
 Art. 51
 Travail et rémunération
@@ -433,12 +432,12 @@ Chapitre II
 Condamnés
 
 Art. 52(1) Régime
-1 Les condamnés sont soumis au régime normal de la détention et bénéficient, sous réserve de la place
-disponible, d’une cellule individuelle.
-2 Le directeur général de l'office cantonal de la détention ou le directeur de la prison sont compétents pour
-ordonner le placement du condamné en régime de sécurité renforcée lorsque le régime normal de la détention
-présente des inconvénients ou des risques, notamment pour ce qui concerne la sauvegarde de la sécurité
-collective.(8)
+1 Les personnes condamnées sont soumises au régime ordinaire de la détention et bénéficient, sous réserve
+de la place disponible, d’une cellule individuelle.(16)
+2 La directrice générale ou le directeur général de l'office cantonal de la détention ou la directrice ou le directeur
+de la prison sont compétents pour ordonner le placement de la personne condamnée en régime de sécurité
+renforcée lorsque le régime ordinaire de la détention présente des inconvénients ou des risques, notamment
+pour ce qui concerne la sauvegarde de la sécurité collective.(16)
 3 La décision de placement en régime de sécurité renforcée peut être ordonnée pour une durée de 6 mois au
 maximum; elle peut être renouvelée aux mêmes conditions.
 Art. 53
@@ -464,36 +463,26 @@ Dispositions applicables aux autres catégories de détenus
 Les détenus d’autres catégories sont soumis au présent règlement, sous réserve des dispositions spéciales de
 l’autorité dont ils dépendent.
 
-Chapitre V
-
-Secret
-
-Art. 56
-Effet
-1 Le détenu mis au secret ne peut communiquer avec aucune personne étrangère à l’administration de
-l’établissement, sauf autorisation expresse du Ministère public.(7)
-2 Il peut toutefois conférer avec son avocat.
-
 Titre IV
 
 Droit de plainte et recours
-Source SILGENEVE PUBLIC, 7
 
-rsGE F 1 50.04: Règlement sur le régime intérieur de la prison et le statut des personnes ...
-
-Art. 57
-Appel d’urgence
+Art. 56(16) Appel d’urgence
 1 En cas d’urgence, le détenu peut, de jour ou de nuit, appeler les membres du personnel pénitentiaire préposés
-à la surveillance, en utilisant l’appel électrique placé dans chaque cellule.(12)
+à la surveillance, en utilisant l’appel électrique placé dans chaque cellule. (12)
 2 Tout abus est sanctionné.
-Art. 58
-Requêtes
+Art. 57(16) Requêtes
 1 Lorsqu’un détenu a une requête ou une remarque à formuler, il s’adresse au personnel.
 2 Si un différend subsiste, la direction en est saisie.
-Art. 59(12) Dénonciation et pétition
+Art. 58(16)
+
+Dénonciation et pétition
 En général
 1 En tout temps, la personne détenue peut adresser, sous pli fermé, une dénonciation ou une pétition au
 directeur de la prison, à l'autorité de placement, au directeur général de l'office cantonal de la détention, ou
+Source SILGENEVE PUBLIC, 7
+
+rsGE F 1 50.04: Règlement sur le régime intérieur de la prison et le statut des personnes ...
 encore au chef du département. L'autorité saisie est compétente pour connaître de la dénonciation ou de la
 plainte, sous réserve des alinéas 3 et 4 du présent article.
 2 Est réservée la possibilité de s'adresser à la commission des visiteurs officiels du Grand Conseil, aux instances
@@ -513,7 +502,7 @@ impératifs organisationnels ou sécuritaires, ou si elle est abusive. L’autor
 ou les pétitionnaires de son refus.
 7 Le dénonciateur et les pétitionnaires n'ont pas la qualité de partie à la procédure. Néanmoins, ils sont informés
 par écrit des suites données à la dénonciation ou à la pétition.
-Art. 60(12) Recours
+Art. 59(16) Recours
 1 Un recours peut être formé auprès de la chambre administrative de la Cour de justice contre toute décision
 prise par le directeur général de l'office cantonal de la détention, le directeur de la prison ou leur suppléant
 délégué.
@@ -525,13 +514,11 @@ Titre V
 
 Grâce et libération conditionnelle
 
-Art. 61
-Recours en grâce
+Art. 60(16) Recours en grâce
 1 Si le condamné veut recourir en grâce, il en informe la direction ou le service de la réinsertion et du suivi pénal,
 qui lui donne tous les renseignements utiles.(15)
 2 Le directeur transmet sans retard le recours en grâce au président du Grand Conseil.
-Art. 62
-Libération conditionnelle
+Art. 61(16) Libération conditionnelle
 1 Si le condamné veut solliciter sa libération conditionnelle, il en informe le service de la réinsertion et du suivi
 pénal.(15)
 2 Le département veille à ce que tout condamné qui remplit les conditions légales présente sa demande à la
@@ -540,20 +527,13 @@ prépare le dossier nécessaire à l’examen du cas.
 3 Le directeur est tenu de signaler au chef du département tout cas qui n’aurait pas été examiné dans le délai
 prescrit par le code pénal suisse, du 21 décembre 1937.
 
-Source SILGENEVE PUBLIC, 8
-
-rsGE F 1 50.04: Règlement sur le régime intérieur de la prison et le statut des personnes ...
-
 Titre VI
 
 Dispositions finales et transitoires
 
-Art. 63(12)
-Art. 64
-Clause abrogatoire
+Art. 62(16) Clause abrogatoire
 Le règlement sur le régime intérieur de la prison de Champ-Dollon, du 28 novembre 1977, est abrogé.
-Art. 65
-Entrée en vigueur
+Art. 63(16) Entrée en vigueur
 Le présent règlement entre en vigueur le 15 octobre 1985.
 
 RSG
@@ -563,6 +543,20 @@ Intitulé
 F 1 50.04 R sur le régime intérieur de la
 prison et le statut des
 personnes incarcérées
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+30.09.1985
+
+15.10.1985
+
+Source SILGENEVE PUBLIC, 8
+
+rsGE F 1 50.04: Règlement sur le régime intérieur de la prison et le statut des personnes ...
 Modifications :
 1. n.t. : 8/1, 10/1, 12/1, 26/4, 28, 30/2, 50,
 52;
@@ -581,7 +575,7 @@ a. : 27/2
 10. n.t. : 30/2
 11. n. : 47/8, 47/9, 47/10;
 n.t. : 47/3f, 47/5, 47/6, 47/7
-12. n. : 10A
+12. n. : 10A;
 n.t. : 3°cons., 2, 3, 4, 6/2 phr. 1, 10, 11,
 12/1 phr. 2, 37/2, 38 phr. 2, 42, 44, 47,
 51/2, 57/1, 59, 60;
@@ -589,18 +583,13 @@ a. : 17, 63
 13. n.t. : 1/4, 37/3; a. : 25/2
 14. n. : 41A
 15. n.t. : 8/1, 10A, 27, 28, 31/1, 37/3, 61/1,
-62/1
+62/1;
 a. : 4°cons.
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-30.09.1985
-
-15.10.1985
+16. n. : 2A;
+n.t. : titre II, 14, 26, 39, 47, 48, 49, 52/1,
+52/2;
+a. : chap. V du titre III, 56 (d. : 57-65 >>
+56-63)
 
 31.07.1996
 
@@ -645,5 +634,9 @@ vigueur
 01.01.2018
 30.03.2022
 31.01.2025
+
+26.11.2025
+
+03.12.2025
 
 Source SILGENEVE PUBLIC, 9
