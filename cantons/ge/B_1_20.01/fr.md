@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 20.01"
 title: "Règlement concernant la retraite des membres du Conseil d'Etat, de la chancelière ou du chancelier d'Etat et des magistrates et magistrats de la Cour des comptes"
 lang: "fr"
-version: "2024-12-04"
-source: "https://www.lexfind.ch/tolv/248009/fr"
+version: "2025-12-10"
+source: "https://www.lexfind.ch/tolv/256440/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31580"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 1 20.01: Règlement concernant la retraite des membres du Conseil d'Etat,
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 4 décembre 2024
+Dernières modifications au 10 décembre 2025
 
 Règlement concernant la retraite
 des membres du Conseil d'Etat,
@@ -124,29 +124,26 @@ Genève.
 Modification du 27 novembre 2024
 6 En dérogation à l'alinéa 1, la durée maximale de l'assurance temporaire par la caisse de prévoyance est
 prolongée jusqu'au 31 décembre 2025.(6)
+Modification du 3 décembre 2025
+7 En dérogation à l'alinéa 1, la durée maximale de l'assurance temporaire par la caisse de prévoyance est
+prolongée jusqu'au 31 décembre 2026.(7)
 
 RSG
 
 Intitulé
-
-B 1 20.01 R concernant la retraite des
-membres du Conseil d'Etat, de
-la chancelière ou du chancelier
-d'Etat et des magistrates et
 
 Date
 d'adoption
 
 Entrée en
 vigueur
-
-10.02.1988
-
-01.01.1985
-
 Source SILGENEVE PUBLIC, 2
 
 rsGE B 1 20.01: Règlement concernant la retraite des membres du Conseil d'Etat, de la chancelière ...
+B 1 20.01 R concernant la retraite des
+membres du Conseil d'Etat, de
+la chancelière ou du chancelier
+d'Etat et des magistrates et
 magistrats de la Cour des
 comptes
 Modifications :
@@ -159,6 +156,11 @@ n.t. : intitulé du règlement, 1, 2 (note),
 2/1, 3 (note), 4;
 a. : 3/1
 6. n. : 8/6
+7. n. : 8/7
+
+10.02.1988
+
+01.01.1985
 
 22.07.2009
 26.07.2017
@@ -173,7 +175,9 @@ a. : 3/1
 01.06.2023
 
 27.11.2024
+03.12.2025
 
 04.12.2024
+10.12.2025
 
 Source SILGENEVE PUBLIC, 3
