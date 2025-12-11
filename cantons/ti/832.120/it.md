@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "832.120"
 title: "Regolamento di applicazione dell’ordinanza sul traffico di rifiuti"
 lang: "it"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233615/it"
+version: "2025-12-12"
+source: "https://www.lexfind.ch/tolv/256466/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22682"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 di applicazione dell’ordinanza sul traffico di rifiuti
 (ROTRif)
-del 10 luglio 2007 (stato 1° gennaio 2024)
+del 10 luglio 2007 (stato 12 dicembre 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamati:
@@ -35,18 +35,18 @@ Capitolo secondo
 Autorità competenti
 Dipartimento
 Art. 2
-Il Dipartimento del territorio (in seguito Dipartimento):
+Il Dipartimento del territorio:
 a) coordina i rapporti con l’Autorità federale (art. 10 cpv. 4, 19 cpv. 3, 25 cpv. 2 OTRif);
 b) emette i pareri richiesti dall’Ufficio federale dell’ambiente (UFAM) in merito alla compatibilità
 ambientale dello smaltimento di rifiuti edili esportati verso paesi limitrofi (art. 17 cpv. 3 OTRif) e
 in merito all’importazione di rifiuti (art. 23 cpv. 2 OTRif).1
 Divisione dell’ambiente
 Art. 3
-La Divisione dell’ambiente (in seguito Divisione) rilascia le autorizzazioni alle imprese di
-smaltimento che ricevono rifiuti speciali o altri rifiuti soggetti a controllo (art. 8 OTRif).
+La Divisione dell’ambiente rilascia le autorizzazioni alle imprese di smaltimento che
+ricevono rifiuti speciali o altri rifiuti soggetti a controllo (art. 8 OTRif).
 Sezione della protezione dell’aria, dell’acqua e del suolo
 Art. 4
-La Sezione della protezione dell’aria, dell’acqua e del suolo (in seguito SPAAS):
+La Sezione della protezione dell’aria, dell’acqua e del suolo (SPAAS):
 a) esamina la domanda di rilascio di autorizzazione per lo smaltimento di rifiuti speciali e di altri rifiuti
 soggetti a controllo, cura la relativa procedura istruttoria e formula all’indirizzo della Divisione la
 relativa proposta di decisione;
@@ -78,6 +78,7 @@ i)
 j)
 
 k)
+l)
 
 verifica l’adempimento dell’obbligo di notifica delle imprese di smaltimento che gestiscono unità
 locali nel Cantone (art. 40 cpv. 2 OTRif);
@@ -90,7 +91,9 @@ qualora il trasportatore non può consegnare i rifiuti importati all’impresa d
 smaltimento non può essere eseguito conformemente alla notifica o solo con notevole ritardo, ed
 ordina i provvedimenti necessari (art. 11 cpv. 3 e 27 OTRif);
 nell’ambito del campo di applicazione del presente regolamento, adotta i provvedimenti e prende
-le decisioni non altrimenti attribuite per competenza ad altre autorità.
+le decisioni non altrimenti attribuite per competenza ad altre autorità;
+rilascia le autorizzazioni all’esportazione di materiale di scavo e di sgombero non inquinato
+nella regione di confine (art. 15 cpv. 1bis OTRif).4
 
 Municipi
 Art. 5
@@ -99,7 +102,7 @@ sullo smaltimento dei rifiuti e segnalano alla stessa gli eventuali abusi.
 Capitolo terzo
 Autorizzazioni per la gestione di impianti di smaltimento
 Principio
-Art. 64
+Art. 65
 Possono ricevere rifiuti speciali o altri rifiuti soggetti a controllo soltanto le imprese che
 beneficiano di un’autorizzazione cantonale ai sensi dell’art. 8 OTRif e rilasciata conformemente agli
 art. 7 e seguenti del presente regolamento. A tal fine fa stato l’elenco pubblicato dalla
@@ -128,26 +131,28 @@ oppure
 b) un’attestazione municipale sulla conformità delle costruzioni e degli impianti alle prescrizioni del
 diritto edilizio e pianificatorio.
 3Negli altri casi, la domanda di autorizzazione deve essere inoltrata quando la licenza edilizia è
-cresciuta in giudicato.5
+cresciuta in giudicato.6
 4La SPAAS può in ogni tempo richiedere informazioni supplementari.
 Contenuto e durata dell’autorizzazione
 1L’autorizzazione definisce in particolare:
 Art. 8
 a) i rifiuti che possono essere ricevuti con i relativi codici ai sensi dell’ordinanza del DATEC sulle
 liste per il traffico dei rifiuti (OLTRif);
-b) la quantità massima, per ogni categoria di rifiuti, autorizzata in deposito;
-c) le modalità di smaltimento di ogni categoria di rifiuti;
+Lett. introdotta dal R 11.12.2025; in vigore dal 12.12.2025 - BU 2025, 345.
+Art. modificato dal R 22.11.2023; in vigore dal 1.1.2024 - BU 2023, 315.
+6 Cpv. modificato dal R 22.11.2023; in vigore dal 1.1.2024 - BU 2023, 315.
 4
 5
 
 2
 
-Art. modificato dal R 22.11.2023; in vigore dal 1.1.2024 - BU 2023, 315.
-Cpv. modificato dal R 22.11.2023; in vigore dal 1.1.2024 - BU 2023, 315.
-
 832.120
+b)
+c)
 d)
 
+la quantità massima, per ogni categoria di rifiuti, autorizzata in deposito;
+le modalità di smaltimento di ogni categoria di rifiuti;
 le condizioni da osservare per smaltire i rifiuti in modo rispettoso dell’ambiente, in particolare per
 quanto riguarda le limitazioni delle quantità, l’impiego di determinati impianti e infrastrutture
 nonché il ricorso a personale specializzato;
@@ -158,7 +163,7 @@ ecologiche.
 3Essa è personale e non trasferibile.
 Art. 9
 
-…6
+…7
 
 Obblighi del beneficiario dell’autorizzazione
 1Il beneficiario dell’autorizzazione è tenuto in particolare:
@@ -187,7 +192,7 @@ Garanzia
 1A garanzia della copertura dei costi di smaltimento dei rifiuti in caso di cessazione
 Art. 11
 dell’attività o di estinzione dell’autorizzazione, l’impresa di smaltimento è tenuta a costituire a favore
-dello Stato delle adeguate garanzie sotto forma di garanzia bancaria a prima richiesta.7
+dello Stato delle adeguate garanzie sotto forma di garanzia bancaria a prima richiesta.8
 2L’importo della somma garantita è fissato nell’atto di autorizzazione tenuto conto del tipo e della
 quantità dei rifiuti smaltiti e stoccati.
 Responsabilità
@@ -201,20 +206,20 @@ Art. 13
 di ogni trimestre le notifiche di ricezione dei rifiuti speciali ed entro trenta giorni lavorativi dalla fine di
 un anno di esercizio le notifiche di ricezione e di consegna a terzi degli altri rifiuti soggetti a controllo.
 2Le notifiche devono essere inoltrate tramite iscrizione diretta nell’apposita banca dati elettronica
-della Confederazione.8
+della Confederazione.9
 Rinnovo dell’autorizzazione
-1La domanda di rinnovo dell’autorizzazione va inoltrata alla SPAAS almeno tre mesi prima
-Art. 14
-della scadenza.
 Art. abrogato dal R 18.12.2019; in vigore dal 1.1.2020 - BU 2019, 453; precedente modifica: BU 2014,
 120.
-7 Cpv. modificato dal R 22.11.2023; in vigore dal 1.1.2024 - BU 2023, 315.
 8 Cpv. modificato dal R 22.11.2023; in vigore dal 1.1.2024 - BU 2023, 315.
-6
+9 Cpv. modificato dal R 22.11.2023; in vigore dal 1.1.2024 - BU 2023, 315.
+7
 
 3
 
 832.120
+1La domanda di rinnovo dell’autorizzazione va inoltrata alla SPAAS almeno tre mesi prima
+Art. 14
+della scadenza.
 2La domanda deve essere corredata da una relazione tecnica aggiornata e stilata conformemente
 all’art. 7 cpv. 1 nonché da un’attestazione municipale sulla conformità delle costruzioni e degli impianti
 alle prescrizioni del diritto edilizio e pianificatorio.
@@ -246,19 +251,18 @@ a) una descrizione dei vantaggi derivanti dalla miscelazione o diluizione;
 b) il consenso scritto dell’impresa che smaltirà i rifiuti speciali miscelati o diluiti.
 Art. 17
 
-…9
+…10
 
 Entrata in vigore
 Art. 18
-Ottenuta l’approvazione federale10, il presente regolamento è pubblicato nel Bollettino
-ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.11
+Ottenuta l’approvazione federale11, il presente regolamento è pubblicato nel Bollettino
+ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.12
 Pubblicato nel BU 2007, 591.
 
 Art. abrogato dal R 22.11.2023; in vigore dal 1.1.2024 - BU 2023, 315.
 Approvazione federale: 20 agosto 2007 - BU 2007, 595.
-11 Entrata in vigore: 28 agosto 2007 - BU 2007, 595.
-9
-
+12 Entrata in vigore: 28 agosto 2007 - BU 2007, 595.
 10
+11
 
 4
