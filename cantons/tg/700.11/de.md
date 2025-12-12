@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700.11"
 title: "Weisung des Regierungsrates über die Abwicklung von Baugesuchs- und Planungsgeschäften in der kantonalen Verwaltung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234803/de"
+version: "2025-12-13"
+source: "https://www.lexfind.ch/tolv/256465/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34526"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Weisung des Regierungsrates über die Abwicklung von
 Baugesuchs- und Planungsgeschäften in der kantonalen
 Verwaltung (BOA-Weisung)
-vom 19. Dezember 2023 (Stand 1. Januar 2024)
+vom 19. Dezember 2023 (Stand 13. Dezember 2025)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -48,17 +48,15 @@ Schweizerische Bundesbahnen SBB
 1
 
 700.11
-§ 4
 
 BOA-Weisung
 
+§ 4
 Prozessverantwortung
-
-Das GS DBU ist verantwortlich für die Prozesse zur Abwicklung von Baugesuchsund Planungsgeschäften.
+1 Das GS DBU ist verantwortlich für die Prozesse zur Abwicklung von Baugesuchsund Planungsgeschäften.
 2 Es kann Weisungen betreffend die formelle Prozessabwicklung erlassen und für die
 Institutionen obligatorische Schulungen durchführen.
 3 Die Institutionen stellen sicher, dass ihre internen Prozesse und Qualitätssicherungsmassnahmen eine weisungsgemässe Abwicklung der Geschäfte gewährleisten.
-1
 
 2. Abwicklung der Baugesuchs- und Planungsgeschäfte
 § 5
@@ -134,18 +132,15 @@ retourniert wird.
 3
 
 700.11
-§ 12
 
 BOA-Weisung
 
+§ 12
 Umgang mit Einsprachen
-
-Erhält die BGZ Kenntnis von Einspracheverfahren im Zusammenhang mit hängigen Gesuchen, erfasst sie die Einsprache in BOA und informiert die betroffenen Institutionen per E-Mail über den Eingang.
+1 Erhält die BGZ Kenntnis von Einspracheverfahren im Zusammenhang mit hängigen Gesuchen, erfasst sie die Einsprache in BOA und informiert die betroffenen Institutionen per E-Mail über den Eingang.
 2 Wird eine Institution im Rahmen eines Einspracheverfahrens im Zusammenhang
 mit hängigen Gesuchen zur Stellungnahme aufgefordert, sorgt die BGZ dafür, dass
 die betreffende Institution das Geschäft in BOA bearbeiten kann.
-1
-
 § 13
 Monitoring der Bearbeitungsfristen
 1 Die BGZ wertet die Fristeinhaltung gemäss § 9 in Form von Monats- und Jahresberichten aus.
@@ -204,7 +199,7 @@ BOA-Support
 1 Das GS DBU stellt den First-Level-Support von BOA sicher. Kann das Problem
 nicht gelöst werden, wird die Anfrage an den Second-Level-Support weitergeleitet.
 2 Das Amt für Informatik (AFI) stellt den Second-Level-Support von BOA sicher.
-Kann das Problem nicht gelöst werden, wird die Anfrage an den Third-Level-Sup port des Herstellers weitergeleitet.
+Kann das Problem nicht gelöst werden, wird die Anfrage an den Third-Level-Support des Herstellers weitergeleitet.
 § 19
 Betriebskommission BOA
 1 Die Betriebskommission BOA (BK BOA) koordiniert den Betrieb und die Weiterentwicklung von BOA, stellt die Einhaltung der Grundsätze nach § 20 sicher und
@@ -263,6 +258,31 @@ Budgetverantwortung
 
 RB 172.31
 
+BOA-Weisung
+
+700.11
+
+4. Elektronische Gesuche (eBau) *
+§ 24 *
+Signatur
+1 Wird eBau eingesetzt, sind folgende Dokumente mit einer qualifizierten elektronischen Signatur im Sinne des Bundesgesetzes über die elektronische Signatur
+(ZertES)1) zu versehen:
+1.
+Entscheide
+2.
+Stellungnahmen
+§ 25 *
+Digitalisierte Formulare
+1 Wer ein in eBau verwendetes Formular ändert, hat dies dem Product Owner (PO)
+eBau mitzuteilen.
+2 Änderungen werden an den offiziellen Releaseterminen ausgerollt.
+
+1)
+
+SR 943.03
+
+7
+
 700.11
 
 BOA-Weisung
@@ -270,20 +290,35 @@ BOA-Weisung
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Titel 4.
+§ 24
+§ 25
+
+8
 
 Beschluss
 19.12.2023
+09.12.2025
+09.12.2025
+09.12.2025
 
 Inkrafttreten
 01.01.2024
+13.12.2025
+13.12.2025
+13.12.2025
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
 
 Amtsblatt
 51/2023
-
-7
+50/2025
+50/2025
+50/2025
 
 700.11
 
