@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/188"
 title: "Verordnung der Eidgenössischen Revisionsaufsichtsbehörde vom 17. März 2008 über die Beaufsichtigung von Revisionsunternehmen (Aufsichtsverordnung RAB, ASV-RAB)"
 short: "ASV-RAB"
 lang: "de"
-version: "2022-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/188/20221215/de/xml/fedlex-data-admin-ch-eli-cc-2008-188-20221215-de-xml-6.xml"
+version: "2025-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/188/20251215/de/xml/fedlex-data-admin-ch-eli-cc-2008-188-20251215-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>der Eidgenössischen Revisionsaufsichtsbehörde <br>über die Beau
 
 (Aufsichtsverordnung RAB, ASV-RAB)
 
-vom 17. März 2008 (Stand am 15. Dezember 2022)
+vom 17. März 2008 (Stand am 15. Dezember 2025)
 
 Die Eidgenössische Revisionsaufsichtsbehörde (RAB),
 
@@ -62,23 +62,23 @@ Jahres- und Konzernrechnungen, die nach den Bestimmungen des Obligationenrechts 
 
 ###### Art. 4 Spezialprüfungen
 
-<sup>1</sup> Revisionsdienstleistungen nach Artikel 2 Buchstabe a Ziffer 1 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^10] (RAG) von Gesellschaften mit Sitz in der Schweiz, die nicht die Prüfung einer Jahres- oder Konzernrechnung zum Gegenstand haben (Spezialprüfungen), müssen nach den SA-CH und den Schweizer Prüfungsstandards von «Expertsuisse» (PS) geprüft werden.[^11]
+<sup>1</sup> Revisionsdienstleistungen nach Artikel 2 Buchstabe a Ziffer 1 RAG von Gesellschaften mit Sitz in der Schweiz, die nicht die Prüfung einer Jahres- oder Konzernrechnung zum Gegenstand haben (Spezialprüfungen), müssen nach den SA-CH und den Schweizer Prüfungsstandards von «Expertsuisse» (PS) geprüft werden.[^10]
 
 <sup>2</sup> Alle gesetzlich vorgeschriebenen Revisionsdienstleistungen von Gesellschaften mit Sitz im Ausland, die nicht die Prüfung einer Jahres- oder Konzernrechnung zum Gegenstand haben (Spezialprüfungen), müssen sinngemäss nach den ausländischen Prüfungsstandards gemäss Artikel 3 Absätze 1 und 2 geprüft werden.
 
-###### Art. 5[^12] Unternehmensbezogene Massnahmen zur Qualitätssicherung
+###### Art. 5[^11] Unternehmensbezogene Massnahmen zum Qualitätsmanagement
 
-<sup>1</sup> Revisionsunternehmen, die bei der Erbringung von Revisionsdienstleistungen nach Artikel 2 Buchstabe a Ziffer 1 RAG[^13] die SA-CH und die PS anwenden, müssen die Qualität ihrer Revisionsdienstleistungen nach den Vorschriften des Schweizer Standards zur Qualitätssicherung 1 (ISQC-CH 1) sichern.
+<sup>1</sup> Revisionsunternehmen, die bei der Erbringung von Revisionsdienstleistungen nach Artikel 2 Buchstabe a Ziffer 1 des RAG die SA-CH anwenden, haben die Qualität ihrer Revisionsdienstleistungen nach den Vorschriften der Schweizer Standards zum Qualitätsmanagement 1 und 2 (ISQM-CH 1 und 2) zu gewährleisten.
 
-<sup>2</sup> Revisionsunternehmen, die bei der Prüfung von Jahres- und Konzernrechnungen die Prüfungsstandards des IAASB anwenden, müssen die Qualität ihrer Revisionsdienstleistungen sowohl nach ISQC-CH 1 als auch nach den internationalen Standards zur Qualitätssicherung «International Standards on Quality Management 1 und 2» (ISQM 1 und 2) sichern.
+<sup>2</sup> Revisionsunternehmen, die bei der Prüfung von Jahres- und Konzernrechnungen die Prüfungsstandards des IAASB anwenden, haben die Qualität ihrer Revisionsdienstleistungen sowohl nach ISQM-CH 1 und 2 als auch nach den internationalen Standards zum Qualitätsmanagement «International Standards on Quality Management 1 und 2» (ISQM 1 und 2) zu gewährleisten.
 
-###### Art. 6[^14] Veröffentlichung der anerkannten Standards zur Prüfung und zur Qualitätssicherung
+###### Art. 6[^12] Veröffentlichung der anerkannten Standards zur Prüfung und zum Qualitätsmanagement
 
-Die Aufsichtsbehörde veröffentlicht eine Liste der anerkannten Standards zur Prüfung und zur Qualitätssicherung.
+Die Aufsichtsbehörde veröffentlicht eine Liste der anerkannten Standards zur Prüfung und zum Qualitätsmanagement.
 
-###### Art. 6a[^15] Prüfungsstandards für die Prüfung nach den Finanzmarktgesetzen
+###### Art. 6a[^13] Prüfungsstandards für die Prüfung nach den Finanzmarktgesetzen
 
-Bei der Erbringung von Revisionsdienstleistungen nach Artikel 2 Buchstabe a Ziffer 2 RAG[^16] müssen die Prüfgesellschaften die von der FINMA erlassenen oder anerkannten Prüfungsgrundsätze einhalten.
+Bei der Erbringung von Revisionsdienstleistungen nach Artikel 2 Buchstabe a Ziffer 2 RAG müssen die Prüfgesellschaften die von der FINMA erlassenen oder anerkannten Prüfungsgrundsätze einhalten.
 
 # 3. Abschnitt: Verfahren zur Überprüfung der staatlich beaufsichtigten <br>Revisionsunternehmen (Inspektionen)
 
@@ -89,7 +89,7 @@ Bei der Erbringung von Revisionsdienstleistungen nach Artikel 2 Buchstabe a Ziff
 Die Aufsichtsbehörde überprüft insbesondere, ob:
 
 - a. die Zulassungsunterlagen und der jährliche Bericht an die Aufsichtsbehörde vollständig und richtig sind;
-- b. das staatlich beaufsichtigte Revisionsunternehmen die Vorschriften und Standards zur Unabhängigkeit, zur internen Qualitätssicherung und zu den erbrachten Revisionsdienstleistungen einhält.
+- b.[^14] das staatlich beaufsichtigte Revisionsunternehmen die Vorschriften und Standards zur Unabhängigkeit, zum Qualitätsmanagement und zu den erbrachten Revisionsdienstleistungen einhält.
 
 <sup>2</sup> Sofern in der vorangehenden Überprüfung Massnahmen vereinbart oder Anweisungen zur Wiederherstellung des ordnungsgemässen Zustands erteilt wurden, prüft sie zudem deren Umsetzung und Einhaltung.
 
@@ -101,31 +101,31 @@ Die Überprüfung der Einhaltung der anwendbaren Vorschriften und Standards erfo
 
 Die Überprüfung wird dem Revisionsunternehmen in der Regel angekündigt. Wenn der Zweck der Überprüfung es verlangt, kann auf die Ankündigung verzichtet werden.
 
-###### Art. 10[^17] Anforderungen an die Prüfungsdokumentation und <br>die Dokumentation der Massnahmen zur Qualitätssicherung
+###### Art. 10[^15] Anforderungen an die Prüfungsdokumentation und die Dokumentation der Massnahmen zum Qualitätsmanagement[^16]
 
-<sup>1</sup> Die Prüfungsdokumentation muss so umfassend und detailliert sein, dass sich die Aufsichtsbehörde ein genaues Bild der durchgeführten Prüfung machen kann (Art. 730*c* OR[^18]).
+<sup>1</sup> Die Prüfungsdokumentation muss so umfassend und detailliert sein, dass sich die Aufsichtsbehörde ein genaues Bild der durchgeführten Prüfung machen kann (Art. 730*c* OR[^17]).
 
 <sup>2</sup> Als Prüfungsdokumentation gelten alle Aufzeichnungen, welche die Art, den Zeitpunkt und den Umfang der durchgeführten Prüfungshandlungen sowie deren Ergebnisse und die daraus gezogenen Schlussfolgerungen dokumentieren.
 
-<sup>3</sup> Die Dokumentation der Massnahmen zur Qualitätssicherung im Sinne von Artikel 12 RAG[^19] muss so umfassend und detailliert sein, dass sich die Aufsichtsbehörde ein genaues Bild über die getroffenen Massnahmen und deren Umsetzung machen kann.
+<sup>3</sup> Die Dokumentation der Massnahmen zum Qualitätsmanagement im Sinne von Artikel 12 RAG muss so umfassend und detailliert sein, dass sich die Aufsichtsbehörde ein genaues Bild über die getroffenen Massnahmen und deren Umsetzung machen kann.[^18]
 
 <sup>4</sup> Im Übrigen gelten die Dokumentationsvorschriften der anwendbaren Prüfungsstandards.
 
-###### Art. 11[^20] Überprüfung der Nachkontrollen
+###### Art. 11[^19] Überprüfung des Nachschau- und Verbesserungsprozesses
 
-Die Aufsichtsbehörde überprüft aufgrund der Dokumentation zu den vom Unternehmen durchgeführten Nachkontrollen insbesondere:
+Die Aufsichtsbehörde überprüft aufgrund der Dokumentation zum Nachschau- und Verbesserungsprozess des Revisionsunternehmens insbesondere:
 
-- a. das Verfahren der Nachkontrollen;
-- b. die Zusammensetzung und die Qualifikation des Teams, das die Nachkontrolle durchführt;
+- a. das Verfahren zur Nachschau und den Verbesserungsmassnahmen;
+- b. die Zusammensetzung und die Qualifikation des Teams, das die Nachschau durchführt;
 - c. die Kriterien für die Auswahl der kontrollierten Revisionsdienstleistungen;
 - d. die Anzahl der in einem Geschäftsjahr kontrollierten Revisionsdienstleistungen;
-- e. die Ergebnisse der Nachkontrollen.
+- e. die Ergebnisse der Nachschau.
 
 ###### Art. 12 Überprüfung der Qualität der erbrachten Revisionsdienstleistungen
 
-<sup>1</sup> Die Aufsichtsbehörde überprüft die Qualität der erbrachten Revisionsdienstleistungen insbesondere anhand der Prüfungsdokumentation des Revisionsunternehmens.[^21]
+<sup>1</sup> Die Aufsichtsbehörde überprüft die Qualität der erbrachten Revisionsdienstleistungen insbesondere anhand der Prüfungsdokumentation des Revisionsunternehmens.[^20]
 
-<sup>2</sup> Sind die unternehmensinternen Nachkontrollen des Revisionsunternehmens angemessen und von der Aufsichtsbehörde überprüfbar (Art. 11), so berücksichtigt die Aufsichtsbehörde dies bei ihrer Überprüfung.
+<sup>2</sup> Ist der unternehmensinterne Nachschau- und Verbesserungsprozess des Revisionsunternehmens angemessen und von der Aufsichtsbehörde überprüfbar (Art. 11), so berücksichtigt die Aufsichtsbehörde dies bei ihrer Überprüfung.[^21]
 
 ###### Art. 13 Überprüfungsbericht
 
@@ -133,7 +133,7 @@ Die Aufsichtsbehörde überprüft aufgrund der Dokumentation zu den vom Unterneh
 
 <sup>2</sup> Sie gibt dem Revisionsunternehmen Gelegenheit, zum Entwurf des Überprüfungsberichts Stellung zu nehmen.
 
-<sup>3</sup> Sie setzt dazu eine angemessene Frist, in der Regel 30 Tage, an.
+<sup>3</sup> Sie setzt dazu eine angemessene Frist an.[^22]
 
 ###### Art. 14 Kenntnisnahme des Überprüfungsberichts
 
@@ -146,7 +146,7 @@ Die Aufsichtsbehörde überprüft aufgrund der Dokumentation zu den vom Unterneh
 Die Aufsichtsbehörde kann jederzeit ein Verfahren durchführen und Verfügungen erlassen, insbesondere über:
 
 - a. die Feststellung von Verstössen gegen anwendbare Vorschriften und Standards;
-- b. die Wiederherstellung des ordnungsgemässen Zustands (Art. 16 Abs. 4 RAG[^22]);
+- b. die Wiederherstellung des ordnungsgemässen Zustands (Art. 16 Abs. 4 RAG);
 - c. die Verhängung von Sanktionen.
 
 ###### Art. 16 Einhaltung von Massnahmen und Anweisungen zur<br>Wiederherstellung des ordnungsgemässen Zustands
@@ -170,16 +170,16 @@ Diese Verordnung tritt am 1. April 2008 in Kraft.
 [^7]: SR 952.02
 [^8]: SR 951.31
 [^9]: Fassung gemäss Ziff. I der V der RAB vom 18. Nov. 2022, in Kraft seit 15. Dez. 2022 (AS 2022 724).
-[^10]: SR 221.302
-[^11]: Fassung gemäss Ziff. I der V der RAB vom 18. Nov. 2022, in Kraft seit 15. Dez. 2022 (AS 2022 724).
-[^12]: Fassung gemäss Ziff. I der V der RAB vom 18. Nov. 2022, in Kraft seit 15. Dez. 2022 (AS 2022 724).
-[^13]: SR 221.302
-[^14]: Fassung gemäss Ziff. I der V der RAB vom 18. Nov. 2022, in Kraft seit 15. Dez. 2022 (AS 2022 724).
-[^15]: Eingefügt durch Ziff. I der V der RAB vom 10. Nov. 2014 (AS 2014 4093). Fassung gemäss Ziff. I der V der RAB vom 18. Nov. 2022, in Kraft seit 15. Dez. 2022 (AS 2022 724).
-[^16]: SR 221.302
-[^17]: Fassung gemäss Ziff. I der V der RAB vom 10. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4093).
-[^18]: SR 220
-[^19]: SR 221.302
+[^10]: Fassung gemäss Ziff. I der V der RAB vom 18. Nov. 2022, in Kraft seit 15. Dez. 2022 (AS 2022 724).
+[^11]: Fassung gemäss Ziff. I der V der RAB vom 19. Sept. 2025, in Kraft seit 15. Dez. 2025 (AS 2025 752).
+[^12]: Fassung gemäss Ziff. I der V der RAB vom 19. Sept. 2025, in Kraft seit 15. Dez. 2025 (AS 2025 752).
+[^13]: Eingefügt durch Ziff. I der V der RAB vom 10. Nov. 2014 (AS 2014 4093). Fassung gemäss Ziff. I der V der RAB vom 18. Nov. 2022, in Kraft seit 15. Dez. 2022 (AS 2022 724).
+[^14]: Fassung gemäss Ziff. I der V der RAB vom 19. Sept. 2025, in Kraft seit 15. Dez. 2025 (AS 2025 752).
+[^15]: Fassung gemäss Ziff. I der V der RAB vom 10. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4093).
+[^16]: Fassung gemäss Ziff. I der V der RAB vom 19. Sept. 2025, in Kraft seit 15. Dez. 2025 (AS 2025 752).
+[^17]: SR 220
+[^18]: Fassung gemäss Ziff. I der V der RAB vom 19. Sept. 2025, in Kraft seit 15. Dez. 2025 (AS 2025 752).
+[^19]: Fassung gemäss Ziff. I der V der RAB vom 19. Sept. 2025, in Kraft seit 15. Dez. 2025 (AS 2025 752).
 [^20]: Fassung gemäss Ziff. I der V der RAB vom 10. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4093).
-[^21]: Fassung gemäss Ziff. I der V der RAB vom 10. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4093).
-[^22]: SR 221.302
+[^21]: Fassung gemäss Ziff. I der V der RAB vom 19. Sept. 2025, in Kraft seit 15. Dez. 2025 (AS 2025 752).
+[^22]: Fassung gemäss Ziff. I der V der RAB vom 19. Sept. 2025, in Kraft seit 15. Dez. 2025 (AS 2025 752).
