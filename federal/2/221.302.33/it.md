@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/188"
 title: "Ordinanza dell'Autorità federale di sorveglianza dei revisori del 17 marzo 2008 concernente la sorveglianza delle imprese di revisione (Ordinanza sulla sorveglianza ASR, OS-ASR)"
 short: "OS-ASR"
 lang: "it"
-version: "2022-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/188/20221215/it/xml/fedlex-data-admin-ch-eli-cc-2008-188-20221215-it-xml-6.xml"
+version: "2025-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/188/20251215/it/xml/fedlex-data-admin-ch-eli-cc-2008-188-20251215-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>dell’Autorità federale di sorveglianza dei revisori<br>concernen
 
 (Ordinanza sulla sorveglianza ASR, OS-ASR)
 
-del 17 marzo 2008 (Stato 15 dicembre 2022)
+del 17 marzo 2008 (Stato 15 dicembre 2025)
 
 L’Autorità federale di sorveglianza dei revisori (ASR),
 
@@ -62,23 +62,23 @@ I conti annuali e i conti di gruppo allestiti in conformità al Codice delle obb
 
 ###### Art. 4 Revisioni speciali
 
-<sup>1</sup> I servizi di revisione secondo l’articolo 2 lettera a numero 1 della legge federale del 16 dicembre 2005[^10] sull’abilitazione e la sorveglianza dei revisori (LSR) di società con sede in Svizzera che non hanno per oggetto la verifica di un conto annuale o di un conto di gruppo (revisioni speciali) sono verificati secondo gli SR-CH e gli standard svizzeri di revisione di Expertsuisse (SR).[^11]
+<sup>1</sup> I servizi di revisione secondo l’articolo 2 lettera a numero 1 della LSR di società con sede in Svizzera che non hanno per oggetto la verifica di un conto annuale o di un conto di gruppo (revisioni speciali) sono verificati secondo gli SR-CH e gli standard svizzeri di revisione di Expertsuisse (SR).[^10]
 
 <sup>2</sup> Tutti i servizi di revisione previsti dalla legge forniti da società con sede all’estero che non hanno per oggetto la verifica di un conto annuale o di un conto di gruppo (revisioni speciali) devono essere sottoposti a verifica per analogia secondo gli standard di revisione esteri di cui all’articolo 3 capoversi 1 e 2.
 
-###### Art. 5[^12] Misure di assicurazione della qualità interna all’impresa
+###### Art. 5[^11] Misure di gestione della qualità attinenti all’impresa
 
-<sup>1</sup> Le imprese di revisione che effettuano servizi di revisione secondo l’articolo 2 lettera a numero 1 LSR[^13] e applicano gli SR-CH e gli SR assicurano la qualità dei loro servizi di revisione secondo le disposizioni dello Standard svizzero di controllo della qualità 1 (ISQC-CH 1).
+<sup>1</sup> Le imprese di revisione che effettuano servizi di revisione secondo l’articolo 2 lettera a numero 1 LSR e applicano gli SR-CH devono garantire la qualità dei loro servizi di revisione in conformità alle disposizioni degli standard svizzeri di gestione della qualità 1 e 2 (ISQM‑CH 1 e 2).
 
-<sup>2</sup> Le imprese di revisione che applicano gli standard di revisione dell’IAASB per la verifica di conti annuali e conti di gruppo assicurano la qualità dei loro servizi di revisione sia secondo lo ISQC-CH 1 sia secondo gli standard internazionali di gestione della qualità «International Standards on Quality Management 1 e 2» (ISQM 1 e 2).
+<sup>2</sup> Le imprese di revisione che applicano gli standard di revisione dell’IAASB per la verifica di conti annuali e conti di gruppo devono garantire la qualità dei loro servizi di revisione sia secondo gli ISQM-CH 1 e 2 sia secondo gli standard internazionali di gestione della qualità «International Standards on Quality Management 1 e 2» (ISQM 1 e 2).
 
-###### Art. 6[^14] Pubblicazione degli standard riconosciuti per la revisione e l’assicurazione della qualità
+###### Art. 6[^12] Pubblicazione degli standard riconosciuti per la revisione e la gestione della qualità
 
-L’autorità di sorveglianza pubblica un elenco degli standard riconosciuti per la revisione e l’assicurazione della qualità.
+L’autorità di sorveglianza pubblica un elenco degli standard riconosciuti per la revisione e la gestione della qualità.
 
-###### Art. 6a[^15] Standard di revisione per la verifica secondo le leggi sui mercati finanziari
+###### Art. 6a[^13] Standard di revisione per la verifica secondo le leggi sui mercati finanziari
 
-Quando forniscono servizi di revisione secondo l’articolo 2 lettera a numero 2 LSR[^16], le società di audit si attengono ai principi di verifica emanati o riconosciuti dalla FINMA.
+Quando forniscono servizi di revisione secondo l’articolo 2 lettera a numero 2 LSR, le società di audit si attengono ai principi di verifica emanati o riconosciuti dalla FINMA.
 
 # Sezione 3: Procedura per il controllo delle imprese di revisione sotto sorveglianza statale (ispezioni)
 
@@ -89,7 +89,7 @@ Quando forniscono servizi di revisione secondo l’articolo 2 lettera a numero 2
 L’autorità di sorveglianza controlla in particolare se:
 
 - a. i documenti d’abilitazione e il rapporto annuale presentatole sono completi e corretti;
-- b. l’impresa di revisione sotto sorveglianza statale rispetta le prescrizioni e gli standard in materia di indipendenza e per quanto concerne l’assicurazione della qualità interna e i servizi di revisione forniti.
+- b.[^14] l’impresa di revisione sotto sorveglianza statale rispetta le prescrizioni e gli standard in materia di indipendenza e per quanto concerne la gestione della qualità e i servizi di revisione forniti.
 
 <sup>2</sup> Se in occasione del controllo precedente sono state concordate misure o impartite istruzioni per regolarizzare la situazione, l’autorità di sorveglianza verifica inoltre il rispetto e l’attuazione delle stesse.
 
@@ -101,31 +101,31 @@ In linea di principio, il controllo circa il rispetto delle prescrizioni e degli
 
 Il controllo è di regola annunciato all’impresa di revisione. È possibile rinunciare all’annuncio se ciò è funzionale allo scopo del controllo stesso.
 
-###### Art. 10[^17] Esigenze relative alla documentazione concernente la verifica e le misure di assicurazione della qualità
+###### Art. 10[^15] Esigenze concernenti la documentazione di verifica e la documentazione relativa alle misure di gestione della qualità[^16]
 
-<sup>1</sup> La documentazione di verifica deve presentare un grado di completezza e dettaglio tale da fornire all’autorità di sorveglianza un quadro esatto della revisione effettuata (art. 730*c* CO[^18]).
+<sup>1</sup> La documentazione di verifica deve presentare un grado di completezza e dettaglio tale da fornire all’autorità di sorveglianza un quadro esatto della revisione effettuata (art. 730*c* CO[^17]).
 
 <sup>2</sup> Per documentazione di verifica s’intendono tutte le annotazioni che documentano il tipo, il momento e l’ampiezza delle procedure di verifica eseguite, nonché i relativi risultati e le conclusioni su tali procedure.
 
-<sup>3</sup> La documentazione relativa alle misure di assicurazione della qualità ai sensi dell’articolo 12 LSR[^19] deve presentare un grado di completezza e dettaglio tale da fornire all’autorità di sorveglianza un quadro esatto delle misure prese e dell’attuazione delle stesse.
+<sup>3</sup> La documentazione relativa alle misure di gestione della qualità ai sensi dell’articolo 12 LSR deve presentare un grado di completezza e dettaglio tale da fornire all’autorità di sorveglianza un quadro esatto delle misure prese e dell’attuazione delle stesse.[^18]
 
 <sup>4</sup> Per il resto si applicano le prescrizioni in materia di documentazione sancite dagli standard di revisione applicabili.
 
-###### Art. 11[^20] Controllo sui controlli effettuati dall’impresa
+###### Art. 11[^19] Controllo sul processo di monitoraggio e di miglioramento
 
-Sulla base della documentazione relativa ai controlli effettuati dall’impresa, l’autorità di sorveglianza controlla in particolare:
+Sulla base della documentazione relativa al processo di monitoraggio e di miglioramento effettuato dall’impresa di revisione, l’autorità di sorveglianza controlla in particolare:
 
-- a. la procedura del controllo;
-- b. la composizione e la qualifica del team che effettua il controllo;
+- a. la procedura di monitoraggio e di adozione di misure correttive;
+- b. la composizione e la qualifica del team che effettua il monitoraggio;
 - c. i criteri adottati per la selezione dei servizi di revisione controllati;
 - d. il numero dei servizi di revisione sottoposti a controllo nell’arco di un esercizio annuale;
-- e. i risultati dei controlli.
+- e. i risultati del monitoraggio.
 
 ###### Art. 12 Controllo della qualità dei servizi di revisione forniti
 
-<sup>1</sup> L’autorità di sorveglianza controlla la qualità dei servizi di revisione forniti in particolare attraverso la documentazione di verifica dell’impresa di revisione.[^21]
+<sup>1</sup> L’autorità di sorveglianza controlla la qualità dei servizi di revisione forniti in particolare attraverso la documentazione di verifica dell’impresa di revisione.[^20]
 
-<sup>2</sup> Se i controlli interni effettuati dall’impresa di revisione risultano adeguati e verificabili da parte dell’autorità di sorveglianza (art. 11), quest’ultima ne tiene conto all’atto del controllo.
+<sup>2</sup> Se il processo interno di monitoraggio e di miglioramento effettuato dall’impresa di revisione risulta adeguato e verificabile da parte dell’autorità di sorveglianza (art. 11), quest’ultima ne tiene conto all’atto del controllo.[^21]
 
 ###### Art. 13 Rapporto di controllo
 
@@ -133,7 +133,7 @@ Sulla base della documentazione relativa ai controlli effettuati dall’impresa,
 
 <sup>2</sup> Essa concede all’impresa di revisione la possibilità di pronunciarsi in merito al progetto di rapporto di controllo.
 
-<sup>3</sup> A tale scopo l’autorità di sorveglianza fissa un termine adeguato, di norma 30 giorni.
+<sup>3</sup> A tale scopo l’autorità di sorveglianza fissa un termine adeguato.[^22]
 
 ###### Art. 14 Presa d’atto del rapporto di controllo
 
@@ -146,14 +146,14 @@ Sulla base della documentazione relativa ai controlli effettuati dall’impresa,
 L’autorità di sorveglianza può in qualsiasi momento porre in atto un procedimento ed emanare decisioni, in particolare riguardo agli aspetti seguenti:
 
 - a. la constatazione di infrazioni a prescrizioni e standard applicabili;
-- b. il ripristino della situazione regolare (art. 16 cpv. 4 LSR[^22]);
+- b. il ripristino della situazione regolare (art. 16 cpv. 4 LSR);
 - c. l'irrogazione di sanzioni.
 
 ###### Art. 16 Rispetto di misure concordate e istruzioni impartite per regolarizzare la situazione
 
 <sup>1</sup> Su richiesta dell’autorità di sorveglianza, l’organo superiore di direzione o di amministrazione dell’impresa di revisione è tenuto a fornire in qualsiasi momento indicazioni circa lo stato di attuazione delle misure concordate e delle istruzioni impartite per regolarizzare la situazione.
 
-<sup>1</sup> Per verificare il rispetto e l’attuazione delle misure concordate o delle istruzioni impartite per regolarizzare la situazione, l’autorità di sorveglianza può disporre in qualsiasi momento una verifica successiva. Si applicano per analogia le disposizioni della sezione 3.
+<sup>2</sup> Per verificare il rispetto e l’attuazione delle misure concordate o delle istruzioni impartite per regolarizzare la situazione, l’autorità di sorveglianza può disporre in qualsiasi momento una verifica successiva. Si applicano per analogia le disposizioni della sezione 3.
 
 # Sezione 4: Entrata in vigore
 
@@ -164,22 +164,22 @@ La presente ordinanza entra in vigore il 1° aprile 2008.
 [^1]: RS 221.302
 [^2]: RS 221.302.3
 [^3]: Nuovo testo giusta l’art. 4 dell’O dell’ASR del 23 ago. 2017 sulla comunicazione ASR, in vigore dal 1° ott. 2017 (RU 2017 4867).
-[^4]: Nuovo testo giusta il n. I dell’O dell’ASR del 10 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4093).
-[^5]: Nuovo testo giusta il n. I dell’O dell’ASR del 18 nov. 2022, in vigore dal 15 dic. 2022 (RU 2022 724).
+[^4]: Nuovo testo giusta la cifra I dell’O dell’ASR del 10 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4093).
+[^5]: Nuovo testo giusta la cifra I dell’O dell’ASR del 18 nov. 2022, in vigore dal 15 dic. 2022 (RU 2022 724).
 [^6]: RS 220
 [^7]: RS 952.02
 [^8]: RS 951.31
-[^9]: Nuovo testo giusta il n. I dell’O dell’ASR del 18 nov. 2022, in vigore dal 15 dic. 2022 (RU 2022 724).
-[^10]: RS 221.302
-[^11]: Nuovo testo giusta il n. I dell’O dell’ASR del 18 nov. 2022, in vigore dal 15 dic. 2022 (RU 2022 724).
-[^12]: Nuovo testo giusta il n. I dell’O dell’ASR del 18 nov. 2022, in vigore dal 15 dic. 2022 (RU 2022 724).
-[^13]: RS 221.302
-[^14]: Nuovo testo giusta il n. I dell’O dell’ASR del 18 nov. 2022, in vigore dal 15 dic. 2022 (RU 2022 724).
-[^15]: Introdotto dal n. I dell’O dell’ASR del 10 nov. 2014 (RU 2014 4093). Nuovo testo giusta il n. I dell’O dell’ASR del 18 nov. 2022, in vigore dal 15 dic. 2022 (RU 2022 724).
-[^16]: RS 221.302
-[^17]: Nuovo testo giusta il n. I dell’O dell’ASR del 10 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4093).
-[^18]: RS 220
-[^19]: RS 221.302
-[^20]: Nuovo testo giusta il n. I dell’O dell’ASR del 10 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4093).
-[^21]: Nuovo testo giusta il n. I dell’O dell’ASR del 10 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4093).
-[^22]: RS 221.302
+[^9]: Nuovo testo giusta la cifra I dell’O dell’ASR del 18 nov. 2022, in vigore dal 15 dic. 2022 (RU 2022 724).
+[^10]: Nuovo testo giusta la cifra I dell’O dell’ASR del 18 nov. 2022, in vigore dal 15 dic. 2022 (RU 2022 724).
+[^11]: Nuovo testo giusta la cifra I dell’O dell’ASR del 19 set. 2025, in vigore dal 15 dic. 2025 (RU 2025 752).
+[^12]: Nuovo testo giusta la cifra I dell’O dell’ASR del 19 set. 2025, in vigore dal 15 dic. 2025 (RU 2025 752).
+[^13]: Introdotto dalla cifra I dell’O dell’ASR del 10 nov. 2014 (RU 2014 4093). Nuovo testo giusta la cifra I dell’O dell’ASR del 18 nov. 2022, in vigore dal 15 dic. 2022 (RU 2022 724).
+[^14]: Nuovo testo giusta la cifra I dell’O dell’ASR del 19 set. 2025, in vigore dal 15 dic. 2025 (RU 2025 752).
+[^15]: Nuovo testo giusta la cifra I dell’O dell’ASR del 10 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4093).
+[^16]: Nuovo testo giusta la cifra I dell’O dell’ASR del 19 set. 2025, in vigore dal 15 dic. 2025 (RU 2025 752).
+[^17]: RS 220
+[^18]: Nuovo testo giusta la cifra I dell’O dell’ASR del 19 set. 2025, in vigore dal 15 dic. 2025 (RU 2025 752).
+[^19]: Nuovo testo giusta la cifra I dell’O dell’ASR del 19 set. 2025, in vigore dal 15 dic. 2025 (RU 2025 752).
+[^20]: Nuovo testo giusta la cifra I dell’O dell’ASR del 10 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4093).
+[^21]: Nuovo testo giusta la cifra I dell’O dell’ASR del 19 set. 2025, in vigore dal 15 dic. 2025 (RU 2025 752).
+[^22]: Nuovo testo giusta la cifra I dell’O dell’ASR del 19 set. 2025, in vigore dal 15 dic. 2025 (RU 2025 752).
