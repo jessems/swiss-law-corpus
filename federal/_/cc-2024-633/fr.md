@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/633"
 title: "Ordonnance du 22 octobre 2024 sur la limitation de l’admission à l’École polytechnique fédérale de Lausanne"
 lang: "fr"
-version: "2024-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/633/20241201/fr/xml/fedlex-data-admin-ch-eli-cc-2024-633-20241201-fr-xml-1.xml"
+version: "2025-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/633/20251215/fr/xml/fedlex-data-admin-ch-eli-cc-2024-633-20251215-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance <br>sur la limitation de l’admission à l’École polytechnique fédérale de Lausanne
 
-du 22 octobre 2024 (État le 1<sup>er</sup> décembre 2024)
+du 22 octobre 2024 (État le 15 décembre 2025)
 
 La Direction de l’École polytechnique fédérale de Lausanne (EPFL),
 
@@ -28,10 +28,10 @@ La présente ordonnance régit la limitation de l’admission au premier semestr
 
 <sup>1</sup>
 
-La présente ordonnance s’applique aux candidats étrangers qui ne disposent pas d’une autorisation d’établissement en Suisse ni d’un droit de séjour en tant que travailleur salarié ou indépendant ou en tant que membre de la famille d’un tel travailleur au sens de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^2] ou de de la Convention du 4 janvier 1960 instituant l’Association Européenne de Libre-Échange[^3] et qui:
+La présente ordonnance s’applique aux candidats étrangers qui ne disposent pas d’une autorisation d’établissement en Suisse ni d’un droit de séjour en tant que travailleur salarié ou indépendant ou en tant que membre de la famille d’un tel travailleur au sens de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^2] ou de de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^3] et qui:
 
-- a. sont admissibles selon les art. 2 à 4 et 10 de l’ordonnance du 8 mai 1995 concernant l’admission à l’École polytechnique fédérale de Lausanne[^4];
-- b. sont candidats à l’examen d’admission selon les art. 5 à 8 de l’ordonnance concernant l’admission à l’École polytechnique fédérale de Lausanne.
+- a. sont admissibles selon les art. 6, 7 et 11, al. 1, de l’ordonnance du 14 octobre 2025 sur l’admission à l’EPFL[^4];
+- b. sont candidats à l’examen d’admission selon les art. 9 et 10 de l’ordonnance sur l’admission à l’EPFL.[^5]
 
 <sup>2</sup> La présente ordonnance ne s’applique pas aux étudiants de l’EPFL qui répètent le premier semestre d’études ni aux candidats qui, ayant été admis à passer l’examen d’admission ou l’examen du Cours de mathématiques spéciales, l’ont réussi.
 
@@ -39,12 +39,11 @@ La présente ordonnance s’applique aux candidats étrangers qui ne disposent p
 
 <sup>1</sup>
 
-En dérogation aux art. 2 à 8 et 10 de l’ordonnance du 8 mai 1995 concernant l’admission à l’École polytechnique fédérale de Lausanne[^5], les personnes suivantes sont admises uniquement dans la limite des places d’études disponibles:
+En dérogation aux art. 6, 7 et 9 à 11, al. 1, de l’ordonnance du 14 octobre 2025 sur l’admission à l’EPFL[^6], les personnes suivantes sont admises uniquement dans la limite des places d’études disponibles:
 
-- a. les titulaires d’un certificat de fin d’études secondaires supérieures délivré selon la réglementation d’un pays étranger visés à l’art. 2 de l’ordonnance concernant l’admission à l’École polytechnique fédérale de Lausanne;
-- b. les titulaires d’un diplôme universitaire délivré selon la réglementation d’un pays étranger visés à l’art. 3 de l’ordonnance concernant l’admission à l’École polytechnique fédérale de Lausanne;
-- c. les étudiants d’une autre haute école qui sont titulaires d’un certificat de fin d’études secondaires supérieures délivré selon la réglementation d’un pays étranger et qui désirent entamer des études à l’EPFL visés à l’art. 10 de l’ordonnance concernant l’admission à l’École polytechnique fédérale de Lausanne;
-- d. les personnes ayant réussi un examen d’admission dans le premier semestre de l’École polytechnique fédérale de Zurich visées à l’art. 4 de l’ordonnance concernant l’admission à l’École polytechnique fédérale de Lausanne, si elles seraient admissibles à l’examen d’admission visé aux art. 5 à 8 de l’ordonnance concernant l’admission à l’École polytechnique fédérale de Lausanne en application de l’art. 5 de la présente ordonnance.
+- a. les titulaires d’un certificat de fin d’études secondaires supérieures délivré selon la réglementation d’un pays étranger visés à l’art. 6 de l’ordonnance sur l’admission à l’EPFL;
+- b. les titulaires d’un diplôme universitaire délivré selon la réglementation d’un pays étranger visés à l’art. 7, let. b, de l’ordonnance sur l’admission à l’EPFL;
+- c. les personnes ayant réussi un examen d’admission au premier semestre de l’École polytechnique fédérale de Zurich visées à l’art. 11, al. 1, de l’ordonnance sur l’admission à l’EPFL, si elles seraient admissibles à l’examen d’admission visé aux art. 9 et 10 de l’ordonnance sur l’admission à l’EPFL en application de l’art. 5 de la présente ordonnance.[^7]
 
 <sup>2</sup> Le nombre de places d’études disponibles pour l’entrée au premier semestre des personnes visées à l’al. 1 est déterminé par le nombre total de places d’études au premier semestre diminué du nombre escompté de personnes qui étudieront au premier semestre sans être concernées par la limitation.
 
@@ -58,12 +57,12 @@ Si le nombre de places d’études disponibles au sens de l’art. 3, al. 2, est
 - d. afin de tenir compte de la diversité des types de notation, le taux de sélection déterminé par section est appliqué séparément à chaque groupe de candidats constitué par pays et par type de certificats; le nombre qui en résulte, arrondi à l’unité supérieure, constitue le nombre de places d’études disponibles par section pour chacun des groupes;
 - e. les places disponibles déterminées de la sorte pour chaque section sont attribuées aux candidats de chacun des groupes par ordre décroissant des moyennes générales finales aux examens du certificat de fin d’études secondaires supérieures.
 
-###### Art. 5 Règles d’admission aux examens d’admission
+###### Art. 5[^8] Règles d’admission aux examens d’admission
 
-Les examens d’admission visés aux art. 5 à 8 de l’ordonnance du 8 mai 1995 concernant l’admission à l’École polytechnique fédérale de Lausanne[^6] sont ouverts uniquement:
+Les examens d’admission visés aux art. 9 et 10 de l’ordonnance du 14 octobre 2025 sur l’admission à l’EPFL[^9] sont ouverts uniquement:
 
 - a. aux titulaires d’un certificat de fin d’études post-obligatoire suisse qui ne leur permet pas d’être admis au bachelor;
-- b. aux titulaires d’un certificat de fin d’études secondaires supérieures d’un pays autre que les pays visés à l’art. 2, al. 1, let. a, ch. 1, de l’ordonnance concernant l’admission à l’École polytechnique fédérale de Lausanne.
+- b. aux titulaires d’un certificat de fin d’études secondaires supérieures d’un pays autre que les pays visés à l’art. 6, al. 1, let. a, ch. 1, de l’ordonnance sur l’admission à l’EPFL.
 
 ###### Art. 6 Entrée en vigueur
 
@@ -72,6 +71,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> décembre 2024.
 [^1]: RS 414.110
 [^2]: RS 0.142.112.681
 [^3]: RS 0.632.31
-[^4]: RS 414.110.422.3
-[^5]: RS 414.110.422.3
-[^6]: RS 414.110.422.3
+[^4]: RS 414.131.53
+[^5]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 oct. 2025 sur l’admission à l’EPFL, en vigueur depuis le 15 déc. 2025 (RO 2025 782).
+[^6]: RS 414.131.53
+[^7]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 oct. 2025 sur l’admission à l’EPFL, en vigueur depuis le 15 déc. 2025 (RO 2025 782).
+[^8]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 14 oct. 2025 sur l’admission à l’EPFL, en vigueur depuis le 15 déc. 2025 (RO 2025 782).
+[^9]: RS 414.131.53
