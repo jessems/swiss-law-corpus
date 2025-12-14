@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/484"
 title: "Ordinanza del Politecnico federale di Losanna del 2 agosto 2021 sulle borse di studio (Ordinanza del PFL sulle borse di studio)"
 lang: "it"
-version: "2025-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/484/20250915/it/xml/fedlex-data-admin-ch-eli-cc-2021-484-20250915-it-xml.xml"
+version: "2025-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/484/20251215/it/xml/fedlex-data-admin-ch-eli-cc-2021-484-20251215-it-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza <br>del Politecnico federale di Losanna sulle borse di studio
 
 (Ordinanza del PFL sulle borse di studio)
 
-del 2 agosto 2021 (Stato 15 settembre 2025)
+del 2 agosto 2021 (Stato 15 dicembre 2025)
 
 La direzione del Politecnico federale di Losanna,
 
@@ -67,14 +67,14 @@ Le borse sociali sono attribuite a partire dal primo semestre di studio presso i
 
 - a. sono di nazionalità svizzera o titolari di un permesso C;
 - b. dispongono in Svizzera dello statuto di rifugiato o di apolide;
-- c. sono titolari di un certificato di cui all’articolo 1 dell’ordinanza dell’8 maggio 1995[^2] sull’ammissione al Politecnico federale di Losanna;
+- c.[^2] sono titolari di un attestato di cui all’articolo 5 dell’ordinanza del 14 ottobre 2025[^3] sull’ammissione al PFL;
 - d. hanno conseguito un diploma di livello secondario II in Svizzera mentre erano domiciliati in Svizzera.
 
 <sup>3</sup>
 
 Sono in seguito attribuite a partire dal terzo semestre di studio presso il PFL secondo il seguente ordine di priorità:
 
-- a. agli studenti che, prima di iniziare gli studi presso il PFL, risiedevano in un Paese beneficiario dell’aiuto pubblico allo sviluppo secondo l’elenco redatto dall’Organizzazione per la cooperazione e lo sviluppo economico (OCSE)[^3];
+- a. agli studenti che, prima di iniziare gli studi presso il PFL, risiedevano in un Paese beneficiario dell’aiuto pubblico allo sviluppo secondo l’elenco redatto dall’Organizzazione per la cooperazione e lo sviluppo economico (OCSE)[^4];
 - b. agli altri studenti.
 
 ###### Art. 7 Aiuto transitorio
@@ -105,7 +105,7 @@ Per attribuire le borse sociali, il vicepresidente per gli affari accademici si 
 
 <sup>1</sup> Il PFL determina ogni anno l’importo totale messo a disposizione per l’attribuzione delle borse sociali.
 
-<sup>2</sup> L’importo massimo mensile attribuito a un beneficiario ammonta a 2600 franchi.[^4]
+<sup>2</sup> L’importo massimo mensile attribuito a un beneficiario ammonta a 2600 franchi.[^5]
 
 <sup>3</sup> Il vicepresidente per gli affari accademici fissa l’importo in funzione della situazione sociale, famigliare e finanziaria del beneficiario e delle persone tenute al suo mantenimento.
 
@@ -136,7 +136,7 @@ Le persone che hanno richiesto l’ammissione a un ciclo di studio bachelor del 
 
 - a. sono di nazionalità svizzera o titolari di un permesso C;
 - b. dispongono in Svizzera dello statuto di rifugiato o di apolide;
-- c. sono titolari di un certificato di cui all’articolo 1 dell’ordinanza dell’8 maggio 1995[^5] sull’ammissione al Politecnico federale di Losanna;
+- c.[^6] sono titolari di un attestato di cui all’articolo 5 dell’ordinanza del 14 ottobre 2025[^7] sull’ammissione al PFL.
 - d. hanno conseguito il diploma di livello secondario II in Svizzera mentre erano domiciliati in Svizzera.
 
 <sup>2</sup> Le persone che hanno richiesto l’ammissione a un ciclo di studio master del PFL possono candidarsi a una borsa d’eccellenza per tale ciclo.
@@ -188,7 +188,9 @@ Le borse d’eccellenza per il ciclo di studio bachelor sono attribuite a partir
 La presente ordinanza entra in vigore il 15 settembre 2021.
 
 [^1]: RS 414.110.37
-[^2]: RS 414.110.422.3
-[^3]: L’elenco può essere consultato al seguente indirizzo: www.oecd.org > Thèmes > Eligibilité et conditions de l’APD > Bénéficiaires de l’APD: pays, territoires et organisations internationales > Liste du CAS des bénéficiaires de l’APD.
-[^4]: Nuovo testo giusta la cifra I dell’O del Direzione dell’PFL del 12 ago. 2025 sulle borse di studio, in vigore dal 15 set. 2025 (RU 2025 519).
-[^5]: RS 414.110.422.3
+[^2]: Nuovo testo giusta l’all. n. 3 dell’O del 14 ott. 2025 sull’ammissione al PFL, in vigore dal 15 dic. 2025 (RU 2025 782).
+[^3]: RS 414.131.53
+[^4]: L’elenco può essere consultato al seguente indirizzo: www.oecd.org > Thèmes > Eligibilité et conditions de l’APD > Bénéficiaires de l’APD: pays, territoires et organisations internationales > Liste du CAS des bénéficiaires de l’APD.
+[^5]: Nuovo testo giusta la cifra I dell’O del Direzione dell’PFL del 12 ago. 2025 sulle borse di studio, in vigore dal 15 set. 2025 (RU 2025 519).
+[^6]: Nuovo testo giusta l’all. n. 3 dell’O del 14 ott. 2025 sull’ammissione al PFL, in vigore dal 15 dic. 2025 (RU 2025 782).
+[^7]: RS 414.131.53
