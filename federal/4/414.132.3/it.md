@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordinanza del 14 giugno 2004 sulla formazione che porta al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla formazione al PFL)"
 lang: "it"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2004-653-20240901-it-xml-2.xml"
+version: "2025-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20251215/it/xml/fedlex-data-admin-ch-eli-cc-2004-653-20251215-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulla formazione che porta al bachelor e al master<br>presso il Pol
 
 (Ordinanza sulla formazione al PFL)
 
-del 14 giugno 2004 (Stato 1° settembre 2024)
+del 14 giugno 2004 (Stato 15 dicembre 2025)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 
@@ -31,22 +31,22 @@ ordina:
 
 <sup>2</sup> Gli studi di bachelor e master costituiscono le due fasi di questa formazione.
 
-###### Art. 2 Ammissione
+###### Art. 2[^2] Ammissione
 
-L’ammissione alla formazione che porta al bachelor e al master è retta dall’ordinanza dell’8 maggio 1995[^2] sull’ammissione al Politecnico federale di Losanna.
+L’ammissione alla formazione che porta al bachelor e al master è retta dall’ordinanza del 14 ottobre 2025[^3] sull’ammissione al PFL.
 
 ###### Art. 3 Titoli
 
 <sup>1</sup>
 
-Nei suoi campi di studio (sezioni o campi) il PFL rilascia i titoli seguenti:[^3]
+Nei suoi campi di studio (sezioni o campi) il PFL rilascia i titoli seguenti:[^4]
 
 - a. il bachelor;
 - b. il master.
 
-<sup>2</sup> I titoli sono muniti del sigillo del PFL e recano il nome del titolare. Recano la firma del presidente del PFL, del vicepresidente per gli affari accademici e del direttore di sezione. Sono accompagnati dal «diploma supplement» nel quale sono specificati il livello, il contesto, il contenuto e lo statuto degli studi portati a termine con successo. Nei titoli è indicato il campo di studio e, per il master, la designazione professionale del titolare come pure un eventuale indirizzo particolare.[^4]
+<sup>2</sup> I titoli sono muniti del sigillo del PFL e recano il nome del titolare. Recano la firma del presidente del PFL, del vicepresidente per gli affari accademici e del direttore di sezione. Sono accompagnati dal «diploma supplement» nel quale sono specificati il livello, il contesto, il contenuto e lo statuto degli studi portati a termine con successo. Nei titoli è indicato il campo di studio e, per il master, la designazione professionale del titolare come pure un eventuale indirizzo particolare.[^5]
 
-<sup>3</sup> ...[^5]
+<sup>3</sup> ...[^6]
 
 <sup>4</sup> I titolari di un diploma del PFL (art. 15 cpv. 1) sono autorizzati a qualificarsi come titolari di un master del PFL (allegato I).
 
@@ -60,13 +60,13 @@ Nei suoi campi di studio (sezioni o campi) il PFL rilascia i titoli seguenti:[^3
 
 <sup>1</sup> Per le prestazioni di studio verificate, il PFL assegna dei crediti in conformità al sistema europeo di accumulazione e trasferimento dei crediti (European Credit Transfer System, ECTS). Il numero di crediti ECTS per le singole materie è definito in funzione del carico di lavoro richiesto per conseguire l’obiettivo formativo.
 
-<sup>2</sup> I crediti ECTS sono acquisiti in modo cumulativo secondo le condizioni definite nell’ordinanza del 30 giugno 2015[^6] sulla verifica degli studi al PFL. Nei regolamenti di applicazione di verifica degli studi di cui all’articolo 5 della suddetta ordinanza è specificato il numero di crediti ECTS previsto per i singoli campi di studio.[^7]
+<sup>2</sup> I crediti ECTS sono acquisiti in modo cumulativo secondo le condizioni definite nell’ordinanza del 30 giugno 2015[^7] sulla verifica degli studi al PFL. Nei regolamenti di applicazione di verifica degli studi di cui all’articolo 5 della suddetta ordinanza è specificato il numero di crediti ECTS previsto per i singoli campi di studio.[^8]
 
-<sup>3</sup> I piani di studio di cui all’articolo 5 dell’ordinanza 30 giugno 2015 sulla verifica degli studi al PFL sono concepiti in modo da consentire l’acquisizione di 60 crediti ECTS per anno accademico.[^8]
+<sup>3</sup> I piani di studio di cui all’articolo 5 dell’ordinanza 30 giugno 2015 sulla verifica degli studi al PFL sono concepiti in modo da consentire l’acquisizione di 60 crediti ECTS per anno accademico.[^9]
 
-###### Art. 5[^9] Crediti ECTS richiesti
+###### Art. 5[^10] Crediti ECTS richiesti
 
-<sup>1</sup> Conseguono il bachelor gli studenti che hanno acquisito 180 crediti ECTS in conformità all’ordinanza del 30 giugno 2015[^10] sulla verifica degli studi al PFL e ai regolamenti di applicazione di cui all’articolo 5 della suddetta ordinanza.
+<sup>1</sup> Conseguono il bachelor gli studenti che hanno acquisito 180 crediti ECTS in conformità all’ordinanza del 30 giugno 2015[^11] sulla verifica degli studi al PFL e ai regolamenti di applicazione di cui all’articolo 5 della suddetta ordinanza.
 
 <sup>2</sup> Conseguono il master gli studenti che, oltre al bachelor, hanno acquisito 60 crediti ECTS, nelle sezioni in cui sono richiesti secondo l’allegato I, 90 crediti ECTS e hanno portato a termine con successo il progetto di master equivalente a 30 crediti ECTS, in conformità all’ordinanza sulla verifica degli studi al PFL e ai regolamenti di applicazione.
 
@@ -81,11 +81,11 @@ Il bachelor del PFL si suddivide in due tappe formative:
 - a. il ciclo propedeutico;
 - b. il ciclo bachelor.
 
-<sup>2</sup> ...[^11]
+<sup>2</sup> ...[^12]
 
 ###### Art. 7 Ciclo propedeutico
 
-<sup>1</sup> Il ciclo propedeutico si articola su due semestri.[^12]
+<sup>1</sup> Il ciclo propedeutico si articola su due semestri.[^13]
 
 <sup>2</sup> Gli obiettivi perseguiti con il ciclo propedeutico sono la verifica delle conoscenze di base, l’acquisizione delle competenze necessarie per proseguire la formazione in scienze naturali e un’introduzione alle scienze umane e sociali.
 
@@ -99,9 +99,9 @@ Il bachelor del PFL si suddivide in due tappe formative:
 
 <sup>2</sup> Gli obiettivi perseguiti con il ciclo bachelor sono l’acquisizione delle basi scientifiche generali e specifiche relative al settore di studio e a un settore delle scienze umane e sociali.
 
-<sup>3</sup> Deve essere superato al più tardi quattro anni dopo il superamento del ciclo propedeutico o, in caso di ammissione a un semestre superiore, entro un periodo che corrisponde al doppio del numero di semestri da svolgere.[^13]
+<sup>3</sup> Deve essere superato al più tardi quattro anni dopo il superamento del ciclo propedeutico o, in caso di ammissione a un semestre superiore, entro un periodo che corrisponde al doppio del numero di semestri da svolgere.[^14]
 
-<sup>4</sup> Il ciclo bachelor è considerato superato con l’acquisizione di 120 crediti ECTS. Il superamento del ciclo bachelor è la condizione per passare al ciclo master. È fatto salvo l’articolo 29 capoverso 1 dell’ordinanza del 30 giugno 2015[^14] sulla verifica degli studi al PFL.[^15]
+<sup>4</sup> Il ciclo bachelor è considerato superato con l’acquisizione di 120 crediti ECTS. Il superamento del ciclo bachelor è la condizione per passare al ciclo master. È fatto salvo l’articolo 29 capoverso 1 dell’ordinanza del 30 giugno 2015[^15] sulla verifica degli studi al PFL.[^16]
 
 # Sezione 3: Master
 
@@ -114,7 +114,7 @@ Il master si suddivide in due tappe formative:
 - a. il ciclo master;
 - b. il progetto di master.
 
-<sup>2</sup> ...[^16]
+<sup>2</sup> ...[^17]
 
 ###### Art. 10 Ciclo master
 
@@ -124,19 +124,19 @@ Il master si suddivide in due tappe formative:
 
 <sup>3</sup> Il ciclo master è considerato superato con l’acquisizione di 60 o 90 crediti ECTS.
 
-###### Art. 11[^17] Progetto di master
+###### Art. 11[^18] Progetto di master
 
 <sup>1</sup> Il progetto di master si articola su un semestre e permette di acquisire 30 crediti ECTS.
 
-<sup>1bis</sup> Deve essere iniziato al più tardi entro un anno dal superamento del ciclo di master.[^18]
+<sup>1bis</sup> Deve essere iniziato al più tardi entro un anno dal superamento del ciclo di master.[^19]
 
-<sup>2</sup> Deve essere portato a termine al più tardi entro tre anni dal passaggio al ciclo di master di 60 crediti ECTS e al più tardi entro quattro anni dal passaggio al ciclo di master di 90 crediti ECTS.[^19]
+<sup>2</sup> Deve essere portato a termine al più tardi entro tre anni dal passaggio al ciclo di master di 60 crediti ECTS e al più tardi entro quattro anni dal passaggio al ciclo di master di 90 crediti ECTS.[^20]
 
 <sup>3</sup> Per avviare il progetto di master è necessario dapprima portare a termine con successo il ciclo master. È fatto salvo l’articolo 29 capoverso 3 dell’ordinanza del 30 giugno 2015 sulla verifica degli studi al PFL; in caso di applicazione di tale articolo, il superamento del ciclo master è condizione essenziale per concludere con successo il progetto di master.
 
 # Sezione 4: Durata della formazione
 
-###### Art. 12[^20] Condizioni legate alla durata
+###### Art. 12[^21] Condizioni legate alla durata
 
 <sup>1</sup> I crediti ECTS richiesti devono essere acquisiti entro la durata massima prevista dalla presente ordinanza per i singoli cicli di formazione.
 
@@ -148,7 +148,7 @@ Il master si suddivide in due tappe formative:
 
 <sup>1</sup> Nel quadro del promovimento della mobilità, il PFL può autorizzare gli studenti iscritti al PFL a studiare durante un semestre o un anno presso un’altra scuola universitaria oppure a realizzare il progetto di master presso un’altra scuola universitaria, nel settore pubblico o nell’industria. Le verifiche delle prestazioni superate con successo presso un’altra scuola universitaria sono prese in considerazione se il programma di studio è stato precedentemente concordato con il responsabile del campo di studio del PFL.
 
-<sup>2</sup> Si applicano le direttive della scuola.[^21]
+<sup>2</sup> Si applicano le direttive della scuola.[^22]
 
 ###### Art. 14 Modifica del diritto vigente
 
@@ -226,27 +226,28 @@ Allegato II
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^22]
+...[^23]
 
 [^1]: RS 414.110.37
-[^2]: RS 414.110.422.3
-[^3]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 12 giu. 2006, in vigore dal 23 ott. 2006 (RU 2006 3307).
-[^4]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 17 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 397).
-[^5]: Abrogato dal n. I dell’O della Direzione del PFL del 30 giu. 2015, con effetto dal 1° set. 2016 (RU 2015 2539).
-[^6]: RS 414.132.2
-[^7]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
-[^8]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
-[^9]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
-[^10]: RS 414.132.2
-[^11]: Abrogato dal n. I dell’O della Direzione del PFL del 30 giu. 2015, con effetto dal 1° set. 2016 (RU 2015 2539).
-[^12]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
-[^13]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
-[^14]: RS 414.132.2
-[^15]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
-[^16]: Abrogato dal n. I dell’O della Direzione del PFL del 30 giu. 2015, con effetto dal 1° set. 2016 (RU 2015 2539).
-[^17]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
-[^18]: Introdotto dal n. I dell’O della Direzione del PFL del 17 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 397).
-[^19]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 17 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 397).
-[^20]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
-[^21]: Nuovo testo giusta il n. I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
-[^22]: Le mod. possono essere consultate alla RU 2004 4335.
+[^2]: Nuovo testo giusta l’all. n. 2 dell’O del 14 ott. 2025 sull’ammissione al PFL, in vigore dal 15 dic. 2025 (RU 2025 782).
+[^3]: RS 414.131.53
+[^4]: Nuovo testo giusta la cifra I dell’O della Direzione del PFL del 12 giu. 2006, in vigore dal 23 ott. 2006 (RU 2006 3307).
+[^5]: Nuovo testo giusta la cifra I dell’O della Direzione del PFL del 17 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 397).
+[^6]: Abrogato dalla cifra I dell’O della Direzione del PFL del 30 giu. 2015, con effetto dal 1° set. 2016 (RU 2015 2539).
+[^7]: RS 414.132.2
+[^8]: Nuovo testo giusta la cifra I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
+[^9]: Nuovo testo giusta la cifra I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
+[^10]: Nuovo testo giusta la cifra I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
+[^11]: RS 414.132.2
+[^12]: Abrogato dalla cifra I dell’O della Direzione del PFL del 30 giu. 2015, con effetto dal 1° set. 2016 (RU 2015 2539).
+[^13]: Nuovo testo giusta la cifra I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
+[^14]: Nuovo testo giusta la cifra I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
+[^15]: RS 414.132.2
+[^16]: Nuovo testo giusta la cifra I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
+[^17]: Abrogato dalla cifra I dell’O della Direzione del PFL del 30 giu. 2015, con effetto dal 1° set. 2016 (RU 2015 2539).
+[^18]: Nuovo testo giusta la cifra I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
+[^19]: Introdotto dalla cifra I dell’O della Direzione del PFL del 17 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 397).
+[^20]: Nuovo testo giusta la cifra I dell’O della Direzione del PFL del 17 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 397).
+[^21]: Nuovo testo giusta la cifra I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
+[^22]: Nuovo testo giusta la cifra I dell’O della Direzione del PFL del 30 giu. 2015, in vigore dal 1° set. 2016 (RU 2015 2539).
+[^23]: Le mod. possono essere consultate alla RU 2004 4335.

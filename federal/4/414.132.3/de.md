@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Verordnung der ETH Lausanne vom 14. Juni 2004 über das Bachelor- und das Masterstudium (Ausbildungsverordnung ETHL)"
 lang: "de"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2004-653-20240901-de-xml-2.xml"
+version: "2025-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20251215/de/xml/fedlex-data-admin-ch-eli-cc-2004-653-20251215-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der ETH Lausanne <br>über das Bachelor- und das Masterstudium
 
 (Ausbildungsverordnung ETHL)
 
-vom 14. Juni 2004 (Stand am 1. September 2024)
+vom 14. Juni 2004 (Stand am 15. Dezember 2025)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Lausanne (ETHL),
 
@@ -31,22 +31,22 @@ verordnet:
 
 <sup>2</sup> Die Bachelor- und die Masterprogramme stellen die zwei aufeinander aufbauenden Stufen dieses Studiums dar.
 
-###### Art. 2 Zulassung
+###### Art. 2[^2] Zulassung
 
-Die Zulassung zum Bachelor- und zum Masterstudium richtet sich nach der Verordnung vom 8. Mai 1995[^2] über die Zulassung zur Eidgenössischen Technischen Hochschule Lausanne.
+Die Zulassung zum Bachelor- und zum Masterstudium richtet sich nach der Zulassungsverordnung ETHL vom 14. Oktober 2025[^3].
 
 ###### Art. 3 Titel
 
 <sup>1</sup>
 
-Die ETHL verleiht in ihren Lehrgebieten (Sektionen oder Lehrgebieten) die folgenden akademischen Titel:[^3]
+Die ETHL verleiht in ihren Lehrgebieten (Sektionen oder Lehrgebieten) die folgenden akademischen Titel:[^4]
 
 - a. Bachelor;
 - b. Master.
 
-<sup>2</sup> Die Urkunde trägt das Siegel der ETHL und den Namen des Inhabers oder der Inhaberin. Sie trägt die Unterschrift des Präsidenten oder der Präsidentin der ETHL, des Vizepräsidenten oder der Vizepräsidentin für akademische Angelegenheiten und des Vorstehers oder der Vorsteherin der Sektion. Sie wird ergänzt durch das «Diploma Supplement», das Auskunft gibt über Stufe, Einbettung, Inhalt und Status des erfolgreich absolvierten Studiengangs. Die Urkunde nennt das Fachgebiet und für den Master die Berufsbezeichnung des Inhabers oder der Inhaberin sowie gegebenenfalls die besondere thematische Ausrichtung.[^4]
+<sup>2</sup> Die Urkunde trägt das Siegel der ETHL und den Namen des Inhabers oder der Inhaberin. Sie trägt die Unterschrift des Präsidenten oder der Präsidentin der ETHL, des Vizepräsidenten oder der Vizepräsidentin für akademische Angelegenheiten und des Vorstehers oder der Vorsteherin der Sektion. Sie wird ergänzt durch das «Diploma Supplement», das Auskunft gibt über Stufe, Einbettung, Inhalt und Status des erfolgreich absolvierten Studiengangs. Die Urkunde nennt das Fachgebiet und für den Master die Berufsbezeichnung des Inhabers oder der Inhaberin sowie gegebenenfalls die besondere thematische Ausrichtung.[^5]
 
-<sup>3</sup> …[^5]
+<sup>3</sup> …[^6]
 
 <sup>4</sup> Inhaberinnen und Inhaber eines ETHL-Diploms (Art. 15 Abs. 1) sind befugt, sich Inhaberin oder Inhaber eines Masters der ETHL zu nennen (Anhang I).
 
@@ -60,13 +60,13 @@ Die ETHL verleiht in ihren Lehrgebieten (Sektionen oder Lehrgebieten) die folgen
 
 <sup>1</sup> Die ETHL vergibt Kreditpunkte für kontrollierte Studienleistungen, entsprechend dem europäischen Kredittransfer- und Akkumulationssystem (European Credit Transfer and Accumulation System, im Folgenden: ECTS). Die vorgegebene Anzahl Kreditpunkte pro Lehrstoff richtet sich nach der studentischen Arbeitsleistung, die zur Erreichung des Lernziels erbracht werden muss.
 
-<sup>2</sup> Die ECTS-Kreditpunkte werden entsprechend den Bestimmungen der Studienkontrollverordnung ETHL vom 30. Juni 2015[^6] angesammelt. Die in Artikel 5 besagter Verordnung erwähnten Vollzugsreglemente über die Studienkontrolle definieren die jedem Studienbereich zugewiesene Anzahl Kreditpunkte.[^7]
+<sup>2</sup> Die ECTS-Kreditpunkte werden entsprechend den Bestimmungen der Studienkontrollverordnung ETHL vom 30. Juni 2015[^7] angesammelt. Die in Artikel 5 besagter Verordnung erwähnten Vollzugsreglemente über die Studienkontrolle definieren die jedem Studienbereich zugewiesene Anzahl Kreditpunkte.[^8]
 
-<sup>3</sup> Die Studienpläne nach Artikel 5 der Studienkontrollverordnung ETHL sind so konzipiert, dass pro Studienjahr 60 ECTS-Kreditpunkte erzielt werden können.[^8]
+<sup>3</sup> Die Studienpläne nach Artikel 5 der Studienkontrollverordnung ETHL sind so konzipiert, dass pro Studienjahr 60 ECTS-Kreditpunkte erzielt werden können.[^9]
 
-###### Art. 5[^9] Erforderliche Anzahl ECTS-Kreditpunkte
+###### Art. 5[^10] Erforderliche Anzahl ECTS-Kreditpunkte
 
-<sup>1</sup> Das Bachelorstudium hat erfolgreich durchlaufen, wer die 180 ECTS-Kreditpunkte gemäss der Studienkontrollverordnung ETHL vom 30. Juni 2015[^10] und den Vollzugsreglementen nach Artikel 5 besagter Verordnung erworben hat.
+<sup>1</sup> Das Bachelorstudium hat erfolgreich durchlaufen, wer die 180 ECTS-Kreditpunkte gemäss der Studienkontrollverordnung ETHL vom 30. Juni 2015[^11] und den Vollzugsreglementen nach Artikel 5 besagter Verordnung erworben hat.
 
 <sup>2</sup> Das Masterstudium hat erfolgreich durchlaufen, wer, entsprechend der Studienkontrollverordnung ETHL vom 30. Juni 2015 und den Vollzugsreglementen, zusätzlich zum Bachelor 60 ECTS-Kreditpunkte beziehungsweise in den Bereichen, welche dies gemäss Anhang I verlangen, 90 ECTS-Kreditpunkte erworben sowie die Masterarbeit, für die 30 Kreditpunkte vergeben werden, erfolgreich abgeschlossen hat.
 
@@ -81,11 +81,11 @@ Das Bachelorprogramm an der ETHL besteht aus zwei aufeinander folgenden Studiena
 - a. der Grundstufe;
 - b. der Bachelorstufe.
 
-<sup>2</sup> …[^11]
+<sup>2</sup> …[^12]
 
 ###### Art. 7 Grundstufe
 
-<sup>1</sup> Die Grundstufe dauert zwei Semester.[^12]
+<sup>1</sup> Die Grundstufe dauert zwei Semester.[^13]
 
 <sup>2</sup> Sie dient dazu, die grundlegenden Kenntnisse zu überprüfen, die notwendigen Fähigkeiten für das weitere Studium der Naturwissenschaften zu vermitteln und eine Einführung in die Geistes- und Sozialwissenschaften zu geben.
 
@@ -99,9 +99,9 @@ Das Bachelorprogramm an der ETHL besteht aus zwei aufeinander folgenden Studiena
 
 <sup>2</sup> Sie dient der Vermittlung der allgemeinen und fachspezifischen wissenschaftlichen Grundkenntnisse, ergänzt durch Kenntnisse in einem Bereich der Geistes- und Sozialwissenschaften.
 
-<sup>3</sup> Sie muss spätestens vier Jahre nach bestandener Grundstufe oder bei einer Zulassung zu einem höheren Semester innert einer Frist, die der doppelten Anzahl der zu absolvierenden Semester entspricht, erfolgreich abgeschlossen werden.[^13]
+<sup>3</sup> Sie muss spätestens vier Jahre nach bestandener Grundstufe oder bei einer Zulassung zu einem höheren Semester innert einer Frist, die der doppelten Anzahl der zu absolvierenden Semester entspricht, erfolgreich abgeschlossen werden.[^14]
 
-<sup>4</sup> Die Bachelorstufe gilt mit dem Erwerb von 120 ECTS-Kreditpunkten als bestanden. Der erfolgreiche Abschluss der Bachelorstufe ist die Voraussetzung für die Zulassung zum Masterprogramm. Artikel 29 Absatz 1 der Studienkontrollverordnung ETHL vom 30. Juni 2015[^14] bleibt vorbehalten.[^15]
+<sup>4</sup> Die Bachelorstufe gilt mit dem Erwerb von 120 ECTS-Kreditpunkten als bestanden. Der erfolgreiche Abschluss der Bachelorstufe ist die Voraussetzung für die Zulassung zum Masterprogramm. Artikel 29 Absatz 1 der Studienkontrollverordnung ETHL vom 30. Juni 2015[^15] bleibt vorbehalten.[^16]
 
 # 3. Abschnitt: Master
 
@@ -114,7 +114,7 @@ Das Masterprogramm besteht aus zwei aufeinander folgenden Abschnitten:
 - a. der Masterstufe;
 - b. der Masterarbeit.
 
-<sup>2</sup> …[^16]
+<sup>2</sup> …[^17]
 
 ###### Art. 10 Masterstufe
 
@@ -124,19 +124,19 @@ Das Masterprogramm besteht aus zwei aufeinander folgenden Abschnitten:
 
 <sup>3</sup> Mit dem Erwerb von 60 beziehungsweise 90 ECTS-Kreditpunkten gilt die Masterstufe als bestanden.
 
-###### Art. 11[^17] Masterarbeit
+###### Art. 11[^18] Masterarbeit
 
 <sup>1</sup> Die Masterarbeit dauert ein Semester; wer sie erfolgreich abschliesst, erwirbt 30 ECTS-Kreditpunkte.
 
-<sup>1bis</sup> Sie muss spätestens ein Jahr nach bestandener Masterstufe angefangen werden.[^18]
+<sup>1bis</sup> Sie muss spätestens ein Jahr nach bestandener Masterstufe angefangen werden.[^19]
 
-<sup>2</sup> Sie muss spätestens drei Jahre nach Eintritt in die Masterstufe mit 60 ECTS-Kreditpunkten und spätestens vier Jahre nach Eintritt in die Masterstufe mit 90 ECTS-Kreditpunkten erfolgreich abgeschlossen werden.[^19]
+<sup>2</sup> Sie muss spätestens drei Jahre nach Eintritt in die Masterstufe mit 60 ECTS-Kreditpunkten und spätestens vier Jahre nach Eintritt in die Masterstufe mit 90 ECTS-Kreditpunkten erfolgreich abgeschlossen werden.[^20]
 
 <sup>3</sup> Die bestandene Masterstufe ist Voraussetzung für die Inangriffnahme der Masterarbeit. Artikel 29 Absatz 3 der Studienkontrollverordnung ETHL vom 30. Juni 2015 bleibt vorbehalten; ist dieser anwendbar, so kann die Masterarbeit nur dann erfolgreiche abgeschlossen werden, wenn zuvor die Masterstufe bestanden ist.
 
 # 4. Abschnitt: Studiendauer
 
-###### Art. 12[^20] An die Studiendauer geknüpfte Bedingungen
+###### Art. 12[^21] An die Studiendauer geknüpfte Bedingungen
 
 <sup>1</sup> Die nötigen Kreditpunkte sind innert den in dieser Verordnung für die einzelnen Studienabschnitte festgesetzten Fristen zu erwerben.
 
@@ -148,7 +148,7 @@ Das Masterprogramm besteht aus zwei aufeinander folgenden Abschnitten:
 
 <sup>1</sup> Um die Mobilität zu fördern, kann die ETHL den Studierenden die Erlaubnis erteilen, ein Semester oder ein Jahr an einer anderen Hochschule zu studieren oder die Masterarbeit an einer anderen Hochschule, in der öffentlichen Verwaltung oder in der Industrie zu verfassen und während dieser Zeit an der ETHL immatrikuliert zu bleiben. Die an der Gasthochschule absolvierten Studienleistungen werden angerechnet, sofern das Studienprogramm vorgängig mit dem zuständigen Studienbereichsleiter oder der zuständigen Studienbereichsleiterin an der ETHL festgelegt wurde.
 
-<sup>2</sup> Die Richtlinien der Schule sind anwendbar.[^21]
+<sup>2</sup> Die Richtlinien der Schule sind anwendbar.[^22]
 
 ###### Art. 14 Änderung bisherigen Rechts
 
@@ -226,27 +226,28 @@ Anhang II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^22]
+…[^23]
 
 [^1]: SR 414.110.37
-[^2]: SR 414.110.422.3
-[^3]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 12. Juni 2006, in Kraft seit 23. Okt. 2006 (AS 2006 3307).
-[^4]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 17. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 397).
-[^5]: Aufgehoben durch Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, mit Wirkung seit 1. Sept. 2016 (AS 2015 2539).
-[^6]: SR 414.132.2
-[^7]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
+[^2]: Fassung gemäss Anhang Ziff. 2 der Zulassungsverordnung ETHL vom 14. Okt. 2025, in Kraft seit 15. Dez. 2025 (AS 2025 782).
+[^3]: SR 414.131.53
+[^4]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 12. Juni 2006, in Kraft seit 23. Okt. 2006 (AS 2006 3307).
+[^5]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 17. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 397).
+[^6]: Aufgehoben durch Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, mit Wirkung seit 1. Sept. 2016 (AS 2015 2539).
+[^7]: SR 414.132.2
 [^8]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
 [^9]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
-[^10]: SR 414.132.2
-[^11]: Aufgehoben durch Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, mit Wirkung seit 1. Sept. 2016 (AS 2015 2539).
-[^12]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
+[^10]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
+[^11]: SR 414.132.2
+[^12]: Aufgehoben durch Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, mit Wirkung seit 1. Sept. 2016 (AS 2015 2539).
 [^13]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
-[^14]: SR 414.132.2
-[^15]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
-[^16]: Aufgehoben durch Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, mit Wirkung seit 1. Sept. 2016 (AS 2015 2539).
-[^17]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
-[^18]: Eingefügt durch Ziff. I der V der ETHL-Schulleitung vom 17. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 397).
-[^19]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 17. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 397).
-[^20]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
+[^14]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
+[^15]: SR 414.132.2
+[^16]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
+[^17]: Aufgehoben durch Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, mit Wirkung seit 1. Sept. 2016 (AS 2015 2539).
+[^18]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
+[^19]: Eingefügt durch Ziff. I der V der ETHL-Schulleitung vom 17. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 397).
+[^20]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 17. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 397).
 [^21]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
-[^22]: Die Änderungen können unter AS 2004 4335 konsultiert werden.
+[^22]: Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 30. Juni 2015, in Kraft seit 1. Sept. 2016 (AS 2015 2539).
+[^23]: Die Änderungen können unter AS 2004 4335 konsultiert werden.
