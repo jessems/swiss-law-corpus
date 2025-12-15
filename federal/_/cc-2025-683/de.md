@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/683"
 title: "Verordnung des BLV vom 6. November 2025 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza"
 lang: "de"
-version: "2025-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20251125/de/xml/fedlex-data-admin-ch-eli-cc-2025-683-20251125-de-xml.xml"
+version: "2025-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20251216/de/xml/fedlex-data-admin-ch-eli-cc-2025-683-20251216-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza
 
-vom 6. November 2025 (Stand am 25. November 2025)
+vom 6. November 2025 (Stand am 16. Dezember 2025)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -91,7 +91,7 @@ Sie müssen:
 
 ###### Art. 9 Massnahmen der Tierhalterinnen und Tierhalter in den Beobachtungsgebieten
 
-In den Beobachtungsgebieten müssen die Tierhalterinnen und Tierhalter, die 50 oder mehr Vögel halten, von denen mindestens ein Tier der Ordnungen Hühnervögel (*Galliformes*), Gänsevögel (*Anseriformes*) oder Laufvögel (S*truthioniformes*) gehört, die Massnahmen nach Artikel 7 treffen.
+In den Beobachtungsgebieten müssen die Tierhalterinnen und Tierhalter, die 50 oder mehr Vögel halten, von denen mindestens ein Tier der Ordnungen Hühnervögel (*Gal**liformes*), Gänsevögel (*Anseriformes*) oder Laufvögel (S*truthioniformes*) gehört, die Massnahmen nach Artikel 7 treffen.
 
 ###### Art. 10 Märkte und Ausstellungen in den Beobachtungsgebieten
 
@@ -146,54 +146,7 @@ Anhang 1
 
 # Schutz-, Überwachungs- und Zwischenzonen
 
-In den folgenden Kantonen sind die folgenden Schutz-, Überwachungs- und Zwischenzonen festgelegt:
-
-## 1. Kanton St. Gallen
-
-Schutzzonen
-
-- – Stadtweier Wil
-
-Überwachungszonen
-
-- – Gemeinde Wil
-
-Zwischenzonen
-
-Folgende Gemeinden:
-
-- – Jonschwil
-- – Kirchberg
-- – Lütisburg
-- – Niederhelfenschwil
-- – Oberbüren
-- – Oberuzwil
-- – Uzwil
-- – Zuzwil
-
-## 2. Kanton Thurgau
-
-Zwischenzonen
-
-Folgende Gemeinden:
-
-- – Affeltrangen
-- – Bettwiesen
-- – Bichelsee-Balterswil
-- – Braunau
-- – Bussnang
-- – Eschlikon
-- – Fischingen
-- – Lommis
-- – Münchwilen
-- – Rickenbach bei Wil
-- – Schönholzerswilen
-- – Sirnach
-- – Stettfurt
-- – Tobel-Tägerschen
-- – Wängi
-- – Wilen bei Wil
-- – Wuppenau
+Dieser Anhang enthält zurzeit keine Einträge.
 
 Anhang 2
 
