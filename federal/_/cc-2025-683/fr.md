@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/683"
 title: "Ordonnance de l’OSAV du 6 novembre 2025 instituant des mesures destinées à prévenir la propagation de l’influenza aviaire"
 lang: "fr"
-version: "2025-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20251125/fr/xml/fedlex-data-admin-ch-eli-cc-2025-683-20251125-fr-xml.xml"
+version: "2025-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20251216/fr/xml/fedlex-data-admin-ch-eli-cc-2025-683-20251216-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures destinées à prévenir la propagation de l’influenza aviaire
 
-du 6 novembre 2025 (État le 25 novembre 2025)
+du 6 novembre 2025 (État le 16 décembre 2025)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -146,54 +146,7 @@ Annexe 1
 
 # Zones de protection et de surveillance et zones intermédiaires
 
-Des zones de protection et de surveillance et des zones intermédiaires ont été délimitées dans les cantons suivants:
-
-## 1. Canton de Saint-Gall
-
-Zone de protection
-
-- – Stadtweier Wil (étang municipal de Wil)
-
-Zone de surveillance
-
-- – commune de Wil
-
-Zones intermédiaires
-
-Les communes suivantes:
-
-- – Jonschwil
-- – Kirchberg
-- – Lütisburg
-- – Niederhelfenschwil
-- – Oberbüren
-- – Oberuzwil
-- – Uzwil
-- – Zuzwil
-
-## 2. Canton de Thurgovie
-
-Zones intermédiaires
-
-Les communes suivantes:
-
-- – Affeltrangen
-- – Bettwiesen
-- – Bichelsee-Balterswil
-- – Braunau
-- – Bussnang
-- – Eschlikon
-- – Fischingen
-- – Lommis
-- – Münchwilen
-- – Rickenbach bei Wil
-- – Schönholzerswilen
-- – Sirnach
-- – Stettfurt
-- – Tobel-Tägerschen
-- – Wängi
-- – Wilen bei Wil
-- – Wuppenau
+La présente annexe ne comporte actuellement aucune entrée.
 
 Annexe 2
 

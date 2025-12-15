@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/683"
 title: "Ordinanza dell’USAV del 6 novembre 2025 che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria"
 lang: "it"
-version: "2025-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20251125/it/xml/fedlex-data-admin-ch-eli-cc-2025-683-20251125-it-xml.xml"
+version: "2025-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20251216/it/xml/fedlex-data-admin-ch-eli-cc-2025-683-20251216-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria
 
-del 6 novembre 2025 (Stato 25 novembre 2025)
+del 6 novembre 2025 (Stato 16 dicembre 2025)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -146,54 +146,7 @@ Allegato 1
 
 # Zone di protezione, di sorveglianza e intermedie
 
-Nei seguenti Cantoni sono stabilite le zone di protezione, di sorveglianza e intermedie elencate di seguito:
-
-## 1. Cantone di San Gallo
-
-Zone di protezione
-
-- – Stadtweier Wil (stagno comunale di Wil)
-
-Zone di sorveglianza
-
-- – Comune di Wil
-
-Zone intermedie
-
-I seguenti Comuni:
-
-- – Jonschwil
-- – Kirchberg
-- – Lütisburg
-- – Niederhelfenschwil
-- – Oberbüren
-- – Oberuzwil
-- – Uzwil
-- – Zuzwil
-
-## 2. Cantone di Turgovia
-
-Zone intermedie
-
-I seguenti Comuni:
-
-- – Affeltrangen
-- – Bettwiesen
-- – Bichelsee-Balterswil
-- – Braunau
-- – Bussnang
-- – Eschlikon
-- – Fischingen
-- – Lommis
-- – Münchwilen
-- – Rickenbach bei Wil
-- – Schönholzerswilen
-- – Sirnach
-- – Stettfurt
-- – Tobel-Tägerschen
-- – Wängi
-- – Wilen bei Wil
-- – Wuppenau
+*Il presente allegato attualmente non contiene voci.*
 
 Allegato 2
 
