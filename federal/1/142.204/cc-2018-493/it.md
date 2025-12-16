@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordinanza del 15 agosto 2018 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20250801/it/xml/fedlex-data-admin-ch-eli-cc-2018-493-20250801-it-xml.xml"
+version: "2025-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20251217/it/xml/fedlex-data-admin-ch-eli-cc-2018-493-20251217-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’entrata e il rilascio del visto
 
 (OEV)
 
-del 15 agosto 2018 (Stato 1° agosto 2025)
+del 15 agosto 2018 (Stato 17 dicembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -1090,8 +1090,8 @@ Allegato 5
 [^47]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
 [^48]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
 [^49]: RS 0.748.0
-[^50]: Regolamento (UE) 2018/1806 del Parlamento europeo e del Consiglio, del 14 novembre 2018, che adotta l’elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all’atto dell’attraversamento delle frontiere esterne e l’elenco dei paesi terzi i cui cittadini sono esenti da tale obbligo, GU L 303 del 28.11.2018, pag. 39; modificato da ultimo dal regolamento (UE) 2025/11, GU L, 2025/11, 14.1.2025.
-[^51]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2025, in vigore dal 4 feb. 2025 (RU 2025 45).
+[^50]: Regolamento (UE) 2018/1806 del Parlamento europeo e del Consiglio, del 14 novembre 2018, che adotta l’elenco dei paesi terzi i cui cittadini devono essere in possesso del visto all’atto dell’attraversamento delle frontiere esterne e l’elenco dei paesi terzi i cui cittadini sono esenti da tale obbligo, GU L 303 del 28.11.2018, pag. 39; modificato da ultimo dal regolamento (UE) 2025/2441, GU L, 2025/2441, 10.12.2025.
+[^51]: Nuovo testo giusta la cifra I dell’O del 5 dic. 2025, in vigore dal 17 dic. 2025 (RU 2025 804).
 [^52]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
 [^53]: Decisione del Consiglio, del 30 nov. 1994, relativa a un’azione comune adottata dal Consiglio sulla base dell’art. K.3, par. 2, lett. b) del trattato sull’Unione europea in materia di agevolazioni per i viaggi compiuti da scolari di paesi terzi residenti in uno Stato membro (94/795/GAI), versione della GU L 327 del 19.12.1994, pag. 1.
 [^54]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6415).

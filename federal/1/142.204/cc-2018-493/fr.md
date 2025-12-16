@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordonnance du 15 août 2018 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20250801/fr/xml/fedlex-data-admin-ch-eli-cc-2018-493-20250801-fr-xml.xml"
+version: "2025-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20251217/fr/xml/fedlex-data-admin-ch-eli-cc-2018-493-20251217-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’entrée et l’octroi de visas
 
 (OEV)
 
-du 15 août 2018 (État le 1<sup>er</sup> août 2025)
+du 15 août 2018 (État le 17 décembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -1089,8 +1089,8 @@ Actuellement, cette liste ne contient aucune entrée.
 [^46]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2023, en vigueur depuis le 15 oct. 2023 (RO 2023 549).
 [^47]: Nouvelle teneur selon le ch. I de l’O du 10 nov. 2021, en vigueur depuis le 1er mai 2022 (RO 2021 733).
 [^48]: RS 0.748.0
-[^49]: Règlement (UE) 2018/1806 du Parlement européen et du Conseil du 14 novembre 2018 fixant la liste des pays tiers dont les ressortissants sont soumis à l’obligation de visa pour franchir les frontières extérieures des États membres et la liste de ceux dont les ressortissants sont exemptés de cette obligation, JO L 303 du 28.11.2018, p. 39; modifié en dernier lieu par le règlement (UE) 2025/11, JO L, 2025/11, 14.1.2025.
-[^50]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2025, en vigueur depuis le 4 fév. 2025 (RO 2025 45).
+[^49]: Règlement (UE) 2018/1806 du Parlement européen et du Conseil du 14 novembre 2018 fixant la liste des pays tiers dont les ressortissants sont soumis à l’obligation de visa pour franchir les frontières extérieures des États membres et la liste de ceux dont les ressortissants sont exemptés de cette obligation, JO L 303 du 28.11.2018, p. 39; modifié en dernier lieu par le règlement (UE) 2025/2441, JO L, 2025/2441, 10.12.2025.
+[^50]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2025, en vigueur depuis le 17 déc. 2025 (RO 2025 804).
 [^51]: Cf. note de bas de page relative à l’art. 3, al. 1.
 [^52]: Décision du Conseil du 30 novembre 1994 relative à une action commune adoptée par le Conseil sur la base de l’article K.3 paragraphe 2 point b) du traité sur l’Union européenne en ce qui concerne les facilités de déplacement des écoliers ressortissants de pays tiers résidant dans un État membre (94/795/JAI), version du JO L 327 du 19.12.1994, p. 1.
 [^53]: Nouvelle teneur selon le ch. I de l’O du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6415).
