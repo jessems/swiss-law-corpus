@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Verordnung vom 15. August 2018 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2025-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20250801/de/xml/fedlex-data-admin-ch-eli-cc-2018-493-20250801-de-xml.xml"
+version: "2025-12-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20251217/de/xml/fedlex-data-admin-ch-eli-cc-2018-493-20251217-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Einreise und die Visumerteilung
 
 (VEV)
 
-vom 15. August 2018 (Stand am 1. August 2025)
+vom 15. August 2018 (Stand am 17. Dezember 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -1090,8 +1090,8 @@ Diese Liste enthält zurzeit keine Einträge.
 [^47]: Fassung gemäss Ziff. I der V vom 15. Sept. 2023, in Kraft seit 15. Okt. 2023 (AS 2023 549).
 [^48]: Fassung gemäss Ziff. I der V vom 10. Nov. 2021, in Kraft seit 1. Mai 2022 (AS 2021 733).
 [^49]: SR 0.748.0
-[^50]: Verordnung (EU) 2018/1806 des Europäischen Parlaments und des Rates vom 14. November 2018 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz eines Visums sein müssen, sowie der Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind, ABl. L 303 vom 28.11.2018, S. 39; zuletzt geändert durch Verordnung (EU) 2025/11, ABl. L, 2025/11, 14.1.2025.
-[^51]: Fassung gemäss Ziff. I der V vom 15. Jan. 2025, in Kraft seit 4. Febr. 2025 (AS 2025 45).
+[^50]: Verordnung (EU) 2018/1806 des Europäischen Parlaments und des Rates vom 14. November 2018 zur Aufstellung der Liste der Drittländer, deren Staatsangehörige beim Überschreiten der Aussengrenzen im Besitz eines Visums sein müssen, sowie der Liste der Drittländer, deren Staatsangehörige von dieser Visumpflicht befreit sind, ABl. L 303 vom 28.11.2018, S. 39; zuletzt geändert durch Verordnung (EU) 2025/2441, ABl L, 2025/2441, 10.12.2025.
+[^51]: Fassung gemäss Ziff. I der V vom 5. Dez. 2025, in Kraft seit 17. Dez. 2025 (AS 2025 804).
 [^52]: Siehe Fussnote zu Art. 3 Abs. 1.
 [^53]: Beschluss 94/795/JI des Rates vom 30. November 1994 über die vom Rat aufgrund von Artikel K.3 Absatz 2 Buchstabe b) des Vertrages über die Europäische Union beschlossene gemeinsame Massnahme über Reiseerleichterungen für Schüler von Drittstaaten mit Wohnsitz in einem Mitgliedstaat, Fassung gemäss ABl. L 327 vom 19.12.1994, S. 1.
 [^54]: Fassung gemäss Ziff. I der V vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6415).
