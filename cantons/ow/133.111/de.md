@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2025-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1926/show_as_json"
+version: "2025-12-18"
+source: "https://gdb.ow.ch/api/de/texts_of_law/133.111/versions/1961/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Aufgaben und Gliederung der Departemente
 
-vom 04.06.2002 (Stand 01.01.2025)
+vom 04.06.2002 (Stand 18.12.2025)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -172,8 +172,8 @@ beschliesst:
   -  Aussenbeziehungen: Konferenz der Kantonsregierungen (KdK), Zentralschweizer Regierungskonferenz (ZRK), Europa,
   -  Koordinationsstelle für Wirtschaftsfragen,
   -  …
-  -  Sozialversicherungen der Ausgleichskasse (AHV, IV, EO, eingeschlossen Ergänzungsleistungen und Familienausgleichskasse sowie ÜLG),
-  -  Prämienverbilligung in der Krankenversicherung;
+  -  Sozialversicherungen der Ausgleichskasse (AHV, IV, EO, eingeschlossen Ergänzungsleistungen und Familienausgleichskasse sowie ÜLG), Prämienverbilligung in der Krankenversicherung,
+  -  …
 - b. Volkswirtschaftsamt:
   -  Wirtschaftsförderung: Neue Regionalpolitik und Bürgschaftsgenossenschaft für KMU,
   -  Binnenmarkt und WTO (Welthandelsabkommen GATT/GATS/TRIPS), Submissionsvorschriften,
@@ -223,7 +223,7 @@ beschliesst:
 
 <sup>2</sup> Dem Volkswirtschaftsdepartement ist zugewiesen:
 
-- a. \* Ausgleichskasse;
+- a. \* Ausgleichskasse (mit Vollzug Prämienverbilligung in der Krankenversicherung);
 - b. \* …
 
 ###### Art. 5 Bildungs- und Kulturdepartement
@@ -349,7 +349,8 @@ geändert durch:
 - Nachtrag vom 21. Juni 2022, in Kraft seit 1. Juli 2022 (OGS 2022, 20),
 - Nachtrag vom 8. November 2022, in Kraft seit 1. Januar 2023 (OGS 2022, 25),
 - Nachtrag vom 15. Oktober 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 24),
-- Nachtrag zu den AB über das Interne Kontrollsystem IKS vom 17. Dezember 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 44)
+- Nachtrag zu den AB über das Interne Kontrollsystem IKS vom 17. Dezember 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 44),
+- Nachtrag vom 16. September 2025, in Kraft seit 18. Dezember 2025 (OGS 2025, 32)
 
 OGS 2002, 33
 
@@ -590,6 +591,9 @@ OGS 2002, 33
 | 17.12.2024 | 01.01.2025 | Art. 2 Abs. 1, a., 2. | geändert | OGS 2024, 44 |
 | 17.12.2024 | 01.01.2025 | Art. 2 Abs. 1, a., 3. | eingefügt | OGS 2024, 44 |
 | 17.12.2024 | 01.01.2025 | Art. 2 Abs. 1, c., 1a. | aufgehoben | OGS 2024, 44 |
+| 16.12.2025 | 18.12.2025 | Art. 4 Abs. 1, a., 5. | geändert | OGS 2025, 32 |
+| 16.12.2025 | 18.12.2025 | Art. 4 Abs. 1, a., 6. | aufgehoben | OGS 2025, 32 |
+| 16.12.2025 | 18.12.2025 | Art. 4 Abs. 2, a. | geändert | OGS 2025, 32 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -706,7 +710,9 @@ OGS 2002, 33
 | Art. 4 Abs. 1, a., 4. | 10.06.2008 | 01.07.2008 | geändert | OGS 2008, 49 |
 | Art. 4 Abs. 1, a., 4. | 11.08.2009 | 01.07.2009 | aufgehoben | OGS 2009, 41 |
 | Art. 4 Abs. 1, a., 5. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 4 Abs. 1, a., 5. | 16.12.2025 | 18.12.2025 | geändert | OGS 2025, 32 |
 | Art. 4 Abs. 1, a., 6. | 21.06.2022 | 01.07.2022 | eingefügt | OGS 2022, 20 |
+| Art. 4 Abs. 1, a., 6. | 16.12.2025 | 18.12.2025 | aufgehoben | OGS 2025, 32 |
 | Art. 4 Abs. 1, b., 1. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 4 Abs. 1, b., 2. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
 | Art. 4 Abs. 1, b., 5. | 10.06.2008 | 01.07.2008 | aufgehoben | OGS 2008, 49 |
@@ -752,6 +758,7 @@ OGS 2002, 33
 | Art. 4 Abs. 1, d., 9. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
 | Art. 4 Abs. 1, d., 10. | 10.04.2018 | 01.05.2018 | eingefügt | OGS 2018, 7 |
 | Art. 4 Abs. 2, a. | 21.06.2022 | 01.07.2022 | geändert | OGS 2022, 20 |
+| Art. 4 Abs. 2, a. | 16.12.2025 | 18.12.2025 | geändert | OGS 2025, 32 |
 | Art. 4 Abs. 2, a., 1. | 21.06.2022 | 01.07.2022 | aufgehoben | OGS 2022, 20 |
 | Art. 4 Abs. 2, b. | 18.10.2005 | 01.01.2006 | geändert | OGs 2005, 70 |
 | Art. 4 Abs. 2, b. | 10.06.2008 | 01.07.2008 | aufgehoben | OGS 2008, 49 |
