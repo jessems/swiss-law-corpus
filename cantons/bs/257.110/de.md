@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.110"
 title: "Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen"
 lang: "de"
-version: "2025-05-15"
-source: "https://www.lexfind.ch/tolv/252111/de"
+version: "2025-12-18"
+source: "https://www.lexfind.ch/tolv/256488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3060"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Strafprozess / Rechtshilfe / Opferhilfe
 
 Verordnung über die Durchführung des polizeilichen
 Ermittlungsverfahrens bei Vergehen und Übertretungen
-Vom 21. Dezember 2010 (Stand 15. Mai 2025)
+Vom 21. Dezember 2010 (Stand 18. Dezember 2025)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 14 Abs. 4 und Art. 17 Abs. 1 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007 1) sowie §§ 7, 12, 19 und 28 des Gesetzes über die Einführung der Schweizerischen Strafprozessordnung (EG StPO) vom 13. Oktober 2010 2),
 beschliesst:
@@ -231,6 +231,16 @@ Inhalt geändert
 
 KB 10.05.2025
 
+09.12.2025
+
+18.12.2025
+
+Anhang 2
+
+Inhalt geändert
+
+KB 13.12.2025
+
 3
 
 257.110
@@ -317,6 +327,16 @@ Anhang 2
 Inhalt geändert
 
 KB 10.05.2025
+
+Anhang 2
+
+09.12.2025
+
+18.12.2025
+
+Inhalt geändert
+
+KB 13.12.2025
 
 Anhang 3
 
@@ -487,9 +507,13 @@ JSD
 
 JSD
 
-282bis
+Bundeserlasse
+Ausländer- und Integrationsgesetz
+(SR 142.20)
 
-PD
+282
+
+bis
 
 292
 
@@ -511,18 +535,16 @@ Konkursamt)
 
 Stawa
 
-Bundeserlasse
-Ausländer- und Integrationsgesetz
-(SR 142.20)
-
 Bundesgesetz
 3
 über das Verbot der Verhüllung des Gesichts (SR 311.6)
 1)
 
+PD
+
 JSD
 
-Fassung vom 6. Mai 2025, in Kraft seit 15. Mai 2025 (KB 10.05.2025)
+Fassung vom 9.12.2025, in Kraft seit 18.12.2025 (KB 13.12.2025)
 
 1
 
@@ -587,7 +609,7 @@ Alkoholgesetz (SR 680)
 
 57
 
-JSD, BVD
+JSD, BVD, GD
 
 Strassenverkehrsgesetz (SR 741.01)
 und zugehörige Verordnungen
@@ -740,6 +762,11 @@ Bundesgesetz zum Schutz vor Passivrauchen (SR 818.31)
 
 JSD, BVD
 
+Bundesgesetz über Tabakprodukte und 45
+elektronische Zigaretten (SR 818.32)
+
+GD
+
 Bundesgesetz über die Produktesicherheit (SR 930.11)
 
 17
@@ -834,13 +861,6 @@ Geldspielgesetz (SR 935.51)
 JSD, unter Vorbehalt der
 Zuständigkeit der ESBK
 (Art. 134 BGS)
-
-Psychologieberufegesetz (SR 935.81)
-
-45
-
-GD
-
 3
 
 Anhang 2 257.110
@@ -852,6 +872,12 @@ Erlass
 Artikel / §
 
 Zuständige Behörde
+
+Psychologieberufegesetz (SR 935.81)
+
+45
+
+GD
 
 Sprengstoffgesetz (SR 941.41)
 
@@ -959,10 +985,6 @@ JSD
 
 JSD
 
-14 Abs. 1 lit. a
-
-JSD, BVD, WSU
-
 Kantonale Erlasse
 
 4
@@ -976,6 +998,10 @@ Erlass
 Artikel / §
 
 Zuständige Behörde
+
+14 Abs. 1 lit. a
+
+JSD, BVD, WSU
 
 14 Abs. 1 lit. b
 
@@ -1238,12 +1264,10 @@ Basel-Stadt (SG 912.500)
 JSD, WSU
 
 Strassenverkehrsverordnung
-(SG 952.200)
 
 25
 
 JSD
-
 6
 
 Anhang 2 257.110
@@ -1256,8 +1280,6 @@ Artikel / §
 
 Zuständige Behörde
 
-Zufahrtsverordnung (SG 952.300)
-
 11
 
 JSD
@@ -1265,6 +1287,9 @@ JSD
 Parkraumbewirtschaftung (SG 952.560) 20
 
 JSD
+
+(SG 952.200)
+Zufahrtsverordnung (SG 952.300)
 
 Interkantonale Vereinbarungen (Konkordate)
 Interkantonale Vereinbarung über die
@@ -1302,8 +1327,15 @@ Systematische Gesetzessammlung des Kantons Basel-Stadt
 SR
 Systematische Sammlung des Bundesrechts
 Stawa Staatsanwaltschaft des Kantons Basel-Stadt
-WSU Departement für Wirtschaft, Soziales und Umwelt
 7
+
+Durchführung des polizeilichen Ermittlungsverfahrens: Verordnung
+
+Anhang 2 257.110
+
+WSU Departement für Wirtschaft, Soziales und Umwelt
+
+8
 
 Anhang 3 257.110
 
