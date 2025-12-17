@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.110"
 title: "Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2025-11-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/6676/show_as_json"
+version: "2025-12-18"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/152.110/versions/6716/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rate
 
 (AB)
 
-Vom 29. Juni 2006 (Stand 1. November 2025)
+Vom 29. Juni 2006 (Stand 18. Dezember 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -111,7 +111,7 @@ Für jede halbtägige Sitzung im Plenum:
 - b) Statthalterin oder Statthalter
 - c) übrige Ratsmitglieder
 
-<sup>2</sup> Die Mitglieder des Grossen Rates erhalten pro Amtsjahr einen Grundbetrag von CHF 6'000. Die Präsidentin oder der Präsident erhält zudem eine einmalige Repräsentations- und Aufwandentschädigung von CHF 12'000.
+<sup>2</sup> Die Mitglieder des Grossen Rates erhalten pro Amtsjahr einen Grundbetrag von CHF 6'000. Die Präsidentin oder der Präsident erhält zudem eine einmalige Repräsentations- und Aufwandentschädigung von CHF 20'000. \*
 
 <sup>3</sup> Die Mitglieder der Finanzkommission und der Geschäftsprüfungskommission erhalten zusätzlich pro Amtsjahr eine Aufwandentschädigung von CHF 2'000.
 
@@ -121,7 +121,7 @@ Für jede halbtägige Sitzung im Plenum:
 - b) protokollführendes Ratsmitglied
 - c) übrige Ratsmitglieder
 
-<sup>5</sup> Die genannten Ansätze sind die netto ausbezahlten Beträge.
+<sup>5</sup> Auf die genannten Ansätze werden die Beiträge für die berufliche Vorsorge abgezogen, nicht aber die Beiträge an die Ausgleichskasse. \*
 
 ###### § 11a \* Zuständigkeiten berufliche Vorsorge
 
@@ -151,7 +151,7 @@ Für jede halbtägige Sitzung im Plenum:
 
 <sup>1</sup> Den Fraktionen werden folgende Beiträge ausgerichtet:
 
-- a) Grundbetrag für jede Fraktion pro Amtsjahr CHF 10'000;
+- a) \* Grundbetrag für jede Fraktion pro Amtsjahr CHF 15'000;
 - b) Zusatzbetrag für jedes Mitglied pro Amtsjahr CHF 500.
 
 ###### § 15 Offenlegung der Interessenbindungen, Umfang
@@ -585,6 +585,9 @@ KB 05.07.2006
 | 08.02.2023 | 01.08.2023 | § 52 Abs. 1 | geändert | KB 11.02.2023 |
 | 26.03.2025 | 01.11.2025 | § 11a | eingefügt | KB 29.03.2025 |
 | 26.03.2025 | 01.11.2025 | § 11b | eingefügt | KB 29.03.2025 |
+| 10.12.2025 | 18.12.2025 | § 11 Abs. 2 | geändert | KB 13.12.2025 |
+| 10.12.2025 | 18.12.2025 | § 11 Abs. 5 | geändert | KB 13.12.2025 |
+| 10.12.2025 | 18.12.2025 | § 14 Abs. 1, lit. a) | geändert | KB 13.12.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -608,6 +611,8 @@ KB 05.07.2006
 | § 9 Abs. 2 | 13.10.2010 | 17.10.2010 | geändert | - |
 | § 9 Abs. 3 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 11 | 07.12.2011 | 01.02.2012 | totalrevidiert | - |
+| § 11 Abs. 2 | 10.12.2025 | 18.12.2025 | geändert | KB 13.12.2025 |
+| § 11 Abs. 5 | 10.12.2025 | 18.12.2025 | geändert | KB 13.12.2025 |
 | § 11a | 26.03.2025 | 01.11.2025 | eingefügt | KB 29.03.2025 |
 | § 11b | 26.03.2025 | 01.11.2025 | eingefügt | KB 29.03.2025 |
 | § 12 | 17.10.2012 | 01.02.2013 | totalrevidiert | - |
@@ -615,6 +620,7 @@ KB 05.07.2006
 | § 13 Abs. 2 | 09.09.2015 | 13.09.2015 | geändert | - |
 | § 13 Abs. 2 | 08.02.2023 | 01.08.2023 | geändert | KB 11.02.2023 |
 | § 14 | 05.12.2007 | 01.02.2009 | totalrevidiert | - |
+| § 14 Abs. 1, lit. a) | 10.12.2025 | 18.12.2025 | geändert | KB 13.12.2025 |
 | § 20 | 17.10.2012 | 01.02.2013 | Titel geändert | - |
 | § 20 Abs. 1 | 17.10.2012 | 01.02.2013 | geändert | - |
 | § 21 Abs. 2 | 29.06.2016 | 03.07.2016 | geändert | KB 02.07.2016 |
