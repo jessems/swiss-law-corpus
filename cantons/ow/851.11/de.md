@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.11"
 title: "Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/251360/de"
+version: "2025-12-18"
+source: "https://www.lexfind.ch/tolv/256504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12794"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Einführungsgesetz zum
 Krankenversicherungsgesetz
 (EV KVG)
-vom 28. Januar 1999 (Stand 1. Januar 2022)
+vom 28. Januar 1999 (Stand 18. Dezember 2025)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 7 des Einführungsgesetzes zum Krankenversicherungsgesetz vom 28. Januar 19991),
 beschliesst:
@@ -39,7 +39,7 @@ d. * bei Bedarf eine Liste säumiger Prämienzahlerinnen und Prämienzahler (Art
 
 Er bestimmt die für die Prämienverbilligung in der Krankenversicherung
 und für die Koordination gemäss Art. 64a KVG zuständigen kantonalen
-Amtsstellen. *
+Stellen. *
 
 1)
 2)
@@ -56,10 +56,9 @@ b. Zuständiges Departement
 
 1
 
-Das zuständige Departement vollzieht dieses Gesetz im Zuständigkeitsbereich des Kantons, soweit keine andere Vollzugsbehörde bestimmt ist.
-Ihm obliegen insbesondere folgende Aufgaben:
-a.
-die Bevölkerung über die Versicherungspflicht und die Prämienverbilligung allgemein zu informieren;
+Das Sicherheits- und Sozialdepartement vollzieht dieses Gesetz im Zuständigkeitsbereich des Kantons, soweit keine andere Vollzugsbehörde
+bestimmt ist. Ihm obliegen insbesondere folgende Aufgaben: *
+a. * die Bevölkerung über die Versicherungspflicht und die Prämienverbilligung3) allgemein zu informieren;
 b.
 Ausnahmen von der Versicherungspflicht zu bewilligen (Art. 3 Abs. 2
 KVG);
@@ -76,11 +75,11 @@ nach KVG nicht erbringen, entgegenzunehmen (Art. 44 Abs. 2
 KVG).
 Art. 3
 
-c. Zuständige kantonale Stelle für die Prämienverbilligung
+c. Zuständige kantonale Stelle für den Vollzug der Prämienverbilligung (Vollzugsstelle) *
 
 1
 
-Der zuständigen kantonalen Stelle obliegt insbesondere:
+Der Vollzugsstelle obliegen insbesondere: *
 a.
 die Information der Bevölkerung über die Möglichkeit der Prämienverbilligung in der Krankenversicherung;
 b.
@@ -90,7 +89,7 @@ der Erlass der Verfügungen und die Mitwirkung im Rechtsmittelverfahren;
 d. * die Rückforderung unrechtmässig ausbezahlter Prämienbeiträge
 mittels Verfügung;
 e. * die Koordination zwischen Versicherern, Kanton, Gemeinden und
-Ausgleichskassen gemäss Art. 65 KVG.
+Ausgleichskassen gemäss Art. 64a und 65 KVG.
 Art. 4
 
 Aufgaben der Einwohnergemeinden
@@ -98,6 +97,14 @@ Aufgaben der Einwohnergemeinden
 1
 
 Die Einwohnergemeinden kontrollieren die Einhaltung der Versicherungspflicht; sie bezeichnen eine Gemeindestelle für Krankenversicherung.
+
+3)
+
+2
+
+Die Information bzgl. Prämienverbilligung liegt in der Zuständigkeit des Volkswirtschafsdepartements (vgl. GDB 133.111)
+
+851.11
 2
 
 Sie unterstützen den Kanton beim Vollzug der Prämienverbilligung in der
@@ -105,12 +112,8 @@ Krankenversicherung insbesondere durch:
 a.
 allgemeine Auskünfte im Einzelfall;
 b. * …
-2
-
-851.11
 c. * die Mitwirkung bei der Überprüfung der wirtschaftlichen Leistungsfähigkeit der Antragsteller im Einzelfall;
-d.
-die Mitwirkung bei der Information der Bevölkerung über die Möglichkeit der Prämienverbilligung in der Krankenversicherung zusammen mit der zuständigen kantonalen Stelle.
+d. * die Mitwirkung bei der Information der Bevölkerung über die Möglichkeit der Prämienverbilligung in der Krankenversicherung zusammen mit der Vollzugsstelle.
 3
 
 Die Einwohnergemeinden übernehmen uneinbringliche Prämien- und
@@ -145,7 +148,6 @@ Die Richtprämien bei Personen, welche Ergänzungsleistungen zur
 AHV/IV beziehen oder Empfänger von Unterstützungsleistungen der
 Gemeinden sind, richten sich nach den entsprechenden Bestimmungen
 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG). *
-
 3
 
 851.11
@@ -174,7 +176,7 @@ Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch auf Prämie
 
 Bei nicht gemeinsam besteuerten Eltern hat jener Elternteil Anspruch
 auf Prämienverbilligung für Kinder, welchem der Abzug gemäss Art. 37
-Abs. 1 Bst. a des Steuergesetzes (StG)3) zusteht. Massgebend für die Beurteilung ist der 31. Dezember des Jahres, welches dem Anspruchsjahr
+Abs. 1 Bst. a des Steuergesetzes (StG)4) zusteht. Massgebend für die Beurteilung ist der 31. Dezember des Jahres, welches dem Anspruchsjahr
 vorausgeht. *
 Art. 7 *
 
@@ -188,13 +190,13 @@ beträgt. *
 2
 
 Für Personen, welche Anspruch auf eine Prämienverbilligung für Kinder
-haben, erhöht sich das anrechenbare Einkommen um Fr. 20 000.–. *
+haben, erhöht sich das anrechenbare Einkommen um Fr. 25 000.–. *
 3
 
 Junge Erwachsene in Ausbildung, welche über ein anrechenbares Einkommen von weniger als Fr. 25 000.– verfügen, erhalten mindestens eine
 Prämienverbilligung von 50 Prozent der kantonalen Richtprämie (Mindestanspruch). *
 
-3)
+4)
 
 4
 
@@ -312,8 +314,8 @@ von Doppelbezügen und zur Auszahlung der Beiträge an den Versicherer
 sowie eine Rechtsmittelbelehrung. *
 2
 
-Die zuständige kantonale Stelle veranlasst im Einzelfall notwendige Zusatzabklärungen. Sie hat dabei auf die Folge der Anspruchsverwirkung
-hinzuweisen, wenn verlangte Angaben nicht fristgerecht eingereicht werden. *
+Die Vollzugsstelle veranlasst im Einzelfall notwendige Zusatzabklärungen. Sie hat dabei auf die Folgen der Anspruchsverwirkung hinzuweisen,
+wenn verlangte Angaben nicht fristgerecht eingereicht werden. *
 3
 
 …*
@@ -324,11 +326,12 @@ Antragstellung und Fristen
 
 1
 
-Die zuständige kantonale Stelle stellt allen voraussichtlich anspruchsberechtigten Personen bis Mitte Dezember des dem Anspruchsjahr vorangehenden Jahr ein vorgedrucktes Anmeldeformular zu. *
+Die Vollzugsstelle stellt allen voraussichtlich anspruchsberechtigten Personen bis Ende Dezember des dem Anspruchsjahr vorangehenden
+Jahres die Zugangsdaten zur Antragstellung zu. *
 2
 
-Versicherte, welche kein vorgedrucktes Anmeldeformular erhalten haben, können bei der zuständigen kantonalen Stelle ein Antragsformular
-verlangen. *
+Versicherte, welche keine Zugangsdaten erhalten haben, können diese
+bei der Vollzugsstelle verlangen. *
 3
 
 Die ausgefüllten Anmelde- oder Antragsformulare sind zusammen mit
@@ -345,15 +348,15 @@ können sie erst im Folgejahr berücksichtigt werden. *
 6
 
 Die zuständigen Stellen der Einwohnergemeinden haben die Antragsformulare für sozialhilfeberechtigte Personen und für Personen, welche Ereignisse im Sinne von Art. 8 Abs. 4 dieser Verordnung geltend machen,
-bis 30. November bei der zuständigen kantonalen Stelle einzureichen. *
+bis 30. November bei der Vollzugsstelle einzureichen. *
 7
 
 Werden Ansprüche nicht fristgerecht geltend gemacht oder die erforderlichen Angaben nicht fristgerecht eingereicht und liegen dafür keine besonderen Gründe vor, so gelten die Ansprüche auf Prämienverbilligung
 als verwirkt. *
+Art. 11–12 * …
 7
 
 851.11
-Art. 11–12 * …
 Art. 13
 
 Einsprache
@@ -361,13 +364,14 @@ Einsprache
 1
 
 Die anspruchsberechtigten Personen können innert 30 Tagen seit Erhalt
-der Verfügung bei der zuständigen kantonalen Stelle schriftlich und begründet Einsprache erheben. Die Einwendungen sind zu belegen. *
+der Verfügung bei der Vollzugsstelle schriftlich und begründet Einsprache
+erheben. Die Einwendungen sind zu belegen. *
 2
 
-Die kantonale Stelle überprüft ihre Verfügung auf Grund der Einsprache.
+Die Vollzugsstelle überprüft ihre Verfügung auf Grund der Einsprache.
 Sie kann weitere Abklärungen veranlassen und die Einsprecherin oder
 den Einsprecher mündlich anhören. Auf Grund ihrer Beurteilung erlässt
-sie einen begründeten Einspracheentscheid mit Rechtsmittelbelehrung.
+sie einen begründeten Einspracheentscheid mit Rechtsmittelbelehrung. *
 Art. 14
 
 Auszahlung
@@ -396,22 +400,24 @@ Für Leistungen nach dieser Verordnung sind weder Vergütungs- noch
 Verzugszinsen geschuldet. *
 6
 
-8
-
 Beiträge unter Fr. 100.– werden nicht ausbezahlt. *
 
-851.11
 Art. 15
+1
 
 Auskunftspflicht *
 
-1
-
 Wer Anspruch auf Prämienverbilligung geltend macht, hat alle erforderlichen Auskünfte zu erteilen und Unterlagen vorzulegen sowie eingetretene
-Änderungen in der Anspruchsberechtigung sofort der zuständigen kantonalen Stelle zu melden. *
+Änderungen in der Anspruchsberechtigung sofort der Vollzugsstelle zu
+melden. *
+
+8
+
+851.11
 2
 
-Die Versicherer sind gegenüber der kantonalen Stelle für die Prämienverbilligung zu unentgeltlichen Auskunftserteilung verpflichtet. *
+Die Versicherer sind gegenüber der Vollzugsstelle zur unentgeltlichen
+Auskunftserteilung verpflichtet. *
 Art. 15a *
 
 Amts- und Rechtshilfe
@@ -419,20 +425,19 @@ Amts- und Rechtshilfe
 1
 
 Die Behörden und Amtsstellen des Kantons und der Gemeinden sowie
-die Ausgleichskassen erteilen der zuständigen kantonalen Stelle für die
-Prämienverbilligung gemäss Art. 3 dieser Verordnung auf Ersuchen hin
-kostenlos alle erforderlichen Auskünfte. Sie können die kantonale Stelle
-von sich aus darauf aufmerksam machen, wenn sie vermuten, dass die
-Prämienverbilligung unrechtmässig ausbezahlt wird. Die gleiche Pflicht
-zur Amtshilfe haben Organe von Körperschaften und Anstalten, soweit sie
-die Aufgaben der öffentlichen Verwaltung wahrnehmen.
+die Ausgleichskassen erteilen der Vollzugsstelle gemäss Art. 3 dieser
+Verordnung auf Ersuchen hin kostenlos alle erforderlichen Auskünfte. Sie
+können die Vollzugsstelle von sich aus darauf aufmerksam machen, wenn
+sie vermuten, dass die Prämienverbilligung unrechtmässig ausbezahlt
+wird. Die gleiche Pflicht zur Amtshilfe haben Organe von Körperschaften
+und Anstalten, soweit sie die Aufgaben der öffentlichen Verwaltung wahrnehmen. *
 2
 
-Die Steuerverwaltung hat der zuständigen kantonalen Stelle für die Prämienverbilligung die notwendigen Daten zugänglich zu machen. Sie kann
-dies durch ein Abrufeverfahren regeln.
+Die Steuerverwaltung hat der Vollzugsstelle die notwendigen Daten zugänglich zu machen. Sie kann dies durch ein Abrufverfahren regeln. *
 3
 
-Im Übrigen sind die Bestimmungen des kantonalen Datenschutzgesetzes4) sinngemäss anwendbar.
+…*
+
 Art. 15b *
 
 Datenaustausch
@@ -444,23 +449,12 @@ den Datenaustausch für die Prämienverbilligung, insbesondere nach der
 Verordnung des EDI über den Datenaustausch für die Prämienverbilligung (VDPV-EDI)5).
 2
 
-Die Versicherer melden der zuständigen kantonalen Stelle den gesamten Versichertenbestand per 1. Januar bis spätestens am 15. Februar
-jedes Jahres. Die Meldung hat die Personendaten gemäss Art. 105g der
-Verordnung über die Krankenversicherung (KVV)6) zu enthalten.
+Die Versicherer melden der Vollzugsstelle den gesamten Versichertenbestand per 1. Januar bis spätestens am 15. Februar jedes Jahres. Die
+Meldung hat die Personendaten gemäss Art. 105g der Verordnung über
+die Krankenversicherung (KVV)6) zu enthalten. *
 3
 
-Die zuständige kantonale Stelle meldet den Versicherern den gesamten
-Verfügungsbestand per 31. Dezember jedes Jahres.
-4)
-5)
-6)
-
-GDB 137.1
-SR 832.102.2
-SR 832.102
-9
-
-851.11
+Die Vollzugsstelle meldet den Versicherern den gesamten Verfügungsbestand per 31. Dezember jedes Jahres. *
 4
 
 Auf Anfrage der zuständigen kantonalen Stelle hat der Versicherer Auskunft zu erteilen, ob eine bestimmte Person bei ihm KVG-versichert ist
@@ -470,12 +464,21 @@ der zuständigen kantonalen Stelle zu melden.
 
 Der Versicherer erstellt die Jahresrechnung gemäss Art. 106c Abs. 3
 KVV jeweils bis zum 31. März des darauffolgenden Jahres.
+
+5)
+6)
+
+SR 832.102.2
+SR 832.102
+9
+
+851.11
 6
 
-Die Ausgleichskasse meldet der zuständigen kantonalen Stelle in der
-ersten Arbeitswoche des Kalenderjahres alle Personen, welche Ergänzungsleistungen zur AHV/IV beziehen (Bestandesliste). Am Anfang jeden
-Monats meldet die Ausgleichskasse alle Zu- und Abgänge sowie weitere
-Mutationen des vergangenen Monats. Die Meldung hat die Personendaten gemäss Art. 105g KVV zu enthalten.
+Die Ausgleichskasse meldet der Vollzugsstelle in der ersten Arbeitswoche des Kalenderjahres alle Personen, welche Ergänzungsleistungen zur
+AHV/IV beziehen (Bestandesliste). Am Anfang jedes Monats meldet die
+Ausgleichskasse alle Zu- und Abgänge sowie weitere Mutationen des vergangenen Monats. Die Meldung hat die Personendaten gemäss Art. 105g
+KVV zu enthalten. *
 Art. 16
 
 Rückerstattungspflicht
@@ -507,21 +510,21 @@ Gegen den Rückerstattungsentscheid kann Einsprache im Sinne von
 Art. 13 dieser Verordnung erhoben werden. *
 2.4. Rechtsschutz
 Art. 17
-1
 
 Rechtsschutz bei der Prämienverbilligung
 
+1
+
 Gegen Einspracheentscheide gemäss Art. 13 dieser Verordnung kann
 innert 30 Tagen schriftlich und begründet beim kantonalen Verwaltungsgericht Beschwerde erhoben werden. *
-
-10
-
-851.11
 3. Spital- und Pflegeheimplanung *
 Art. 17a *
 
+10
+
 …
 
+851.11
 Art. 17b *
 
 Spitalplanung
@@ -564,10 +567,6 @@ Ergänzende Vorschriften
 
 Der Regierungsrat regelt die Einzelheiten der Spital- und Pflegeheimplanung, insbesondere zu den Voraussetzungen für die Aufnahme von Einrichtungen auf die Spital- und die Pflegeheimliste und zum Verfahren, in
 Ausführungsbestimmungen.
-
-11
-
-851.11
 Art. 17f *
 
 Förderung von ambulanten Behandlungen
@@ -577,6 +576,9 @@ Förderung von ambulanten Behandlungen
 Der Regierungsrat kann zusätzlich zu den bundesrechtlichen Vorgaben
 einen Katalog jener Untersuchungen und Behandlungen festlegen, bei
 denen die ambulante Durchführung in aller Regel wirksamer, zweckmässiger oder wirtschaftlicher ist als die stationäre.
+11
+
+851.11
 2
 
 Es leistet, sobald ein entsprechender Katalog festgelegt worden ist, den
@@ -618,15 +620,13 @@ die Rechnungskontrolle im Zusammenhang mit Referenz- und
 Standorttarifen;
 e.
 die Prüfung des Kantonsanteils gemäss Art. 49a Abs. 1 KVG;
+f.
+die Ausübung des Rückgriffsrechts des Kantons gemäss Art. 79a
+KVG.
 
 12
 
 851.11
-f.
-
-die Ausübung des Rückgriffsrechts des Kantons gemäss Art. 79a
-KVG.
-
 Art. 17h *
 
 Datenbearbeitung und -veröffentlichung
@@ -670,27 +670,19 @@ die Vollziehungsverordnung zum Krankenversicherungsgesetz vom
 b.
 die Ausführungsbestimmungen über die Prämienverbilligung in der
 Krankenversicherung vom 27. Februar 19968).
-
-7)
-8)
-
-OGS 1995, 102, OGS 1997, 53, OGS 1999, 7
-OGS 1997, 4, OGS 1997, 62, OGS 1999, 14
-13
-
-851.11
 Art. 19
 1
+7)
+8)
+9)
 
 Inkrafttreten
 
 Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.9)
-
-9)
-
-14
-
+OGS 1995, 102, OGS 1997, 53, OGS 1999, 7
+OGS 1997, 4, OGS 1997, 62, OGS 1999, 14
 Vom Regierungsrat rückwirkend auf 1. Januar 1999 in Kraft gesetzt
+13
 
 851.11
 Informationen zum Erlass
@@ -730,15 +722,17 @@ und 28. Juni 2019 (23.19.05), in Kraft seit 1. Januar 2020 (OGS 2019,
 29),
 - Nachtrag zum Gesundheitsgesetz vom 25. Juni 2021 (OGS 2021, 23),
 Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar
-2022 (OGS 2021, 41)
-15
+2022 (OGS 2021, 41),
+- Nachtrag vom 20. März 2025, Botschaft und Vorlage des Regierungsra14
 
 851.11
+tes vom 14. Januar 2025, Kantonsratssitzung vom 20. März 2025
+(22.25.01 und 23.25.01), in Kraft seit 18. Dezember 2025 (OGS 2025, 33)
 Die Änderung der Verordnung durch den Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 28. Januar 2016 (OGS 2016,
 9 und OGS 2016, 18 und 26) wurde an der Volksabstimmung vom 25.
 September 2016 (OGS 2016, 15, 52, 53 und 54) abgelehnt.
 
-16
+15
 
 851.11
 
@@ -947,7 +941,8 @@ OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
-17
+
+16
 
 851.11
 
@@ -1170,8 +1165,7 @@ OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
 OGS 2013, 27
-
-18
+17
 
 851.11
 
@@ -1305,6 +1299,8 @@ OGS 2021, 23
 25.06.2021
 25.06.2021
 25.06.2021
+20.03.2025
+20.03.2025
 
 01.01.2022
 01.01.2022
@@ -1318,6 +1314,8 @@ OGS 2021, 23
 01.01.2022
 01.01.2022
 01.01.2022
+18.12.2025
+18.12.2025
 
 Art. 16 Abs. 5
 Art. 6 Abs. 2
@@ -1358,6 +1356,8 @@ Art. 17g
 Art. 17h
 Titel 5.
 Art. 17i
+Art. 1 Abs. 2
+Art. 2 Abs. 1
 
 geändert
 aufgehoben
@@ -1371,6 +1371,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
 
 OGS 2021, 23
 OGS 2021, 23
@@ -1384,6 +1386,127 @@ OGS 2021, 23
 OGS 2021, 23
 OGS 2021, 23
 OGS 2021, 23
+OGS 2025, 4
+OGS 2025, 4
+
+18
+
+851.11
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+20.03.2025
+
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+18.12.2025
+
+Art. 2 Abs. 1, a.
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 1, e.
+Art. 4 Abs. 2, d.
+Art. 7 Abs. 2
+Art. 9 Abs. 2
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 6
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 15a Abs. 1
+Art. 15a Abs. 2
+Art. 15a Abs. 3
+Art. 15b Abs. 2
+Art. 15b Abs. 3
+Art. 15b Abs. 6
+
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
 
 19
 
@@ -1407,13 +1530,20 @@ Art. 1 Abs. 1, c.
 Art. 1 Abs. 1, d.
 Art. 1 Abs. 2
 Art. 1 Abs. 2
+Art. 1 Abs. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a.
 Art. 2 Abs. 1,
 b1.
+Art. 3
+Art. 3 Abs. 1
 Art. 3 Abs. 1, d.
+Art. 3 Abs. 1, e.
 Art. 3 Abs. 1, e.
 Art. 3 Abs. 1, e.
 Art. 4 Abs. 2, b.
 Art. 4 Abs. 2, c.
+Art. 4 Abs. 2, d.
 Art. 4 Abs. 3
 Art. 4 Abs. 3
 Art. 4 Abs. 3
@@ -1431,13 +1561,6 @@ Art. 6 Abs. 2
 Art. 6 Abs. 2
 Art. 6 Abs. 2
 Art. 6 Abs. 4
-Art. 7
-Art. 7
-Art. 7
-Art. 7 Abs. 1
-Art. 7 Abs. 1
-Art. 7 Abs. 1
-Art. 7 Abs. 1
 
 28.01.1999
 25.06.2021
@@ -1446,6 +1569,9 @@ Art. 7 Abs. 1
 25.04.2013
 16.12.1999
 06.12.2017
+20.03.2025
+20.03.2025
+20.03.2025
 25.06.2021
 
 01.01.1999
@@ -1455,6 +1581,9 @@ Art. 7 Abs. 1
 01.01.2014
 01.01.2000
 01.01.2018
+18.12.2025
+18.12.2025
+18.12.2025
 01.01.2022
 
 Erstfassung
@@ -1462,6 +1591,9 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -1473,13 +1605,20 @@ OGS 2013, 27
 OGS 2013, 27
 OGS 1999, 125
 OGS 2017, 64
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
 OGS 2021, 23
 
+20.03.2025
+20.03.2025
 25.04.2013
 25.04.2013
 06.12.2017
+20.03.2025
 02.12.2005
 02.12.2005
+20.03.2025
 02.12.2005
 25.04.2013
 06.12.2017
@@ -1497,19 +1636,16 @@ OGS 2021, 23
 02.12.2005
 12.03.2015
 25.04.2013
-18.01.2005
-26.01.2007
-25.04.2013
-16.12.1999
-27.01.2000
-25.01.2008
-25.04.2013
 
+18.12.2025
+18.12.2025
 01.01.2014
 01.01.2014
 01.01.2018
+18.12.2025
 01.01.2007
 01.01.2007
+18.12.2025
 01.01.2006
 01.01.2014
 01.01.2018
@@ -1527,18 +1663,15 @@ OGS 2021, 23
 01.01.2006
 01.04.2015
 01.01.2014
-01.01.2005
-01.01.2007
-01.01.2014
-01.01.2000
-01.01.2000
-01.01.2008
-01.01.2014
 
+Titel geändert
+geändert
 geändert
 eingefügt
 geändert
+geändert
 aufgehoben
+geändert
 geändert
 eingefügt
 geändert
@@ -1557,19 +1690,16 @@ geändert
 geändert
 geändert
 eingefügt
-totalrevidiert
-totalrevidiert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
 
+OGS 2025, 4
+OGS 2025, 4
 OGS 2013, 27
 OGS 2013, 27
 OGS 2017, 64
+OGS 2025, 4
 OGS 2005, 85
 OGS 2005, 85
+OGS 2025, 4
 OGS 2005, 85
 OGS 2013, 27
 OGS 2017, 64
@@ -1587,13 +1717,6 @@ OGS 1999, 125
 OGS 2005, 85
 OGS 2015, 10
 OGS 2013, 27
-OGS 2005, 12
-OGS 2007, 6
-OGS 2013, 27
-OGS 1999, 125
-OGS 2000, 15
-OGS 2008, 13
-OGS 2013, 27
 
 20
 
@@ -1609,9 +1732,17 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 7
+Art. 7
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 1
 Art. 7 Abs. 1, a.
 Art. 7 Abs. 1, b.
 Art. 7 Abs. 1, b.
+Art. 7 Abs. 2
 Art. 7 Abs. 2
 Art. 7 Abs. 2
 Art. 7 Abs. 3
@@ -1640,22 +1771,22 @@ Art. 9
 Art. 9 Abs. 1
 Art. 9 Abs. 1
 Art. 9 Abs. 2
+Art. 9 Abs. 2
 Art. 9 Abs. 3
-Art. 10
-Art. 10 Abs. 1
-Art. 10 Abs. 2
-Art. 10 Abs. 3
-Art. 10 Abs. 4
-Art. 10 Abs. 5
-Art. 10 Abs. 5
-Art. 10 Abs. 6
-Art. 10 Abs. 6
 
+18.01.2005
+26.01.2007
+25.04.2013
+16.12.1999
+27.01.2000
+25.01.2008
+25.04.2013
 25.04.2013
 01.07.2011
 25.04.2013
 25.01.2008
 25.04.2013
+20.03.2025
 02.12.2005
 25.04.2013
 25.04.2013
@@ -1668,11 +1799,19 @@ Art. 10 Abs. 6
 25.04.2013
 28.06.2019
 
+01.01.2005
+01.01.2007
+01.01.2014
+01.01.2000
+01.01.2000
+01.01.2008
+01.01.2014
 01.01.2014
 01.01.2012
 01.01.2014
 01.01.2008
 01.01.2014
+18.12.2025
 01.01.2006
 01.01.2014
 01.01.2014
@@ -1685,9 +1824,17 @@ Art. 10 Abs. 6
 01.01.2014
 01.01.2020
 
+totalrevidiert
+totalrevidiert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1702,11 +1849,19 @@ eingefügt
 eingefügt
 geändert
 
+OGS 2005, 12
+OGS 2007, 6
+OGS 2013, 27
+OGS 1999, 125
+OGS 2000, 15
+OGS 2008, 13
+OGS 2013, 27
 OGS 2013, 27
 OGS 2011, 86
 OGS 2013, 27
 OGS 2008, 13
 OGS 2013, 27
+OGS 2025, 4
 OGS 2005, 85
 OGS 2013, 27
 OGS 2013, 27
@@ -1733,16 +1888,8 @@ OGS 2019, 29
 18.01.2005
 25.04.2013
 25.04.2013
+20.03.2025
 25.04.2013
-02.12.2005
-25.04.2013
-25.04.2013
-25.04.2013
-25.04.2013
-25.04.2013
-28.06.2019
-25.04.2013
-28.06.2019
 
 01.01.2014
 01.01.2014
@@ -1758,16 +1905,8 @@ OGS 2019, 29
 01.01.2005
 01.01.2014
 01.01.2014
+18.12.2025
 01.01.2014
-01.01.2007
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2020
-01.01.2014
-01.01.2020
 
 geändert
 geändert
@@ -1783,16 +1922,8 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
 
 OGS 2013, 27
 OGS 2013, 27
@@ -1808,16 +1939,8 @@ OGS 2005, 85
 OGS 2005, 12
 OGS 2013, 27
 OGS 2013, 27
+OGS 2025, 4
 OGS 2013, 27
-OGS 2005, 85
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
-OGS 2019, 29
-OGS 2013, 27
-OGS 2019, 29
 21
 
 851.11
@@ -1832,10 +1955,24 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 4
+Art. 10 Abs. 5
+Art. 10 Abs. 5
+Art. 10 Abs. 6
+Art. 10 Abs. 6
+Art. 10 Abs. 6
 Art. 10 Abs. 7
 Art. 11
 Art. 12
 Art. 13 Abs. 1
+Art. 13 Abs. 1
+Art. 13 Abs. 2
 Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
@@ -1848,9 +1985,200 @@ Art. 14 Abs. 5
 Art. 14 Abs. 6
 Art. 15
 Art. 15 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 2
 Art. 15 Abs. 2
 Art. 15a
+Art. 15a Abs. 1
+Art. 15a Abs. 2
+Art. 15a Abs. 3
 Art. 15b
+Art. 15b Abs. 2
+Art. 15b Abs. 3
+Art. 15b Abs. 6
+
+02.12.2005
+25.04.2013
+20.03.2025
+25.04.2013
+20.03.2025
+25.04.2013
+25.04.2013
+25.04.2013
+28.06.2019
+25.04.2013
+28.06.2019
+20.03.2025
+25.04.2013
+02.12.2005
+02.12.2005
+02.12.2005
+20.03.2025
+20.03.2025
+02.12.2005
+26.01.2007
+25.04.2013
+12.03.2015
+25.04.2013
+25.04.2013
+25.04.2013
+16.12.1999
+25.04.2013
+25.04.2013
+25.04.2013
+25.04.2013
+20.03.2025
+25.04.2013
+20.03.2025
+25.04.2013
+20.03.2025
+20.03.2025
+20.03.2025
+25.04.2013
+20.03.2025
+20.03.2025
+20.03.2025
+
+01.01.2007
+01.01.2014
+18.12.2025
+01.01.2014
+18.12.2025
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2020
+01.01.2014
+01.01.2020
+18.12.2025
+01.01.2014
+01.01.2007
+01.01.2007
+01.01.2006
+18.12.2025
+18.12.2025
+01.01.2007
+01.01.2007
+01.01.2014
+01.04.2015
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2000
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+18.12.2025
+01.01.2014
+18.12.2025
+01.01.2014
+18.12.2025
+18.12.2025
+18.12.2025
+01.01.2014
+18.12.2025
+18.12.2025
+18.12.2025
+
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+
+OGS 2005, 85
+OGS 2013, 27
+OGS 2025, 4
+OGS 2013, 27
+OGS 2025, 4
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2019, 29
+OGS 2013, 27
+OGS 2019, 29
+OGS 2025, 4
+OGS 2013, 27
+OGS 2005, 85
+OGS 2005, 85
+OGS 2005, 85
+OGS 2025, 4
+OGS 2025, 4
+OGS 2005, 85
+OGS 2007, 6
+OGS 2013, 27
+OGS 2015, 10
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 1999, 125
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2013, 27
+OGS 2025, 4
+OGS 2013, 27
+OGS 2025, 4
+OGS 2013, 27
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+OGS 2013, 27
+OGS 2025, 4
+OGS 2025, 4
+OGS 2025, 4
+
+22
+
+851.11
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Art. 16 Abs. 2
 Art. 16 Abs. 2
 Art. 16 Abs. 3
@@ -1873,25 +2201,6 @@ Titel 5.
 Art. 17i
 
 25.04.2013
-02.12.2005
-02.12.2005
-02.12.2005
-02.12.2005
-26.01.2007
-25.04.2013
-12.03.2015
-25.04.2013
-25.04.2013
-25.04.2013
-16.12.1999
-25.04.2013
-25.04.2013
-25.04.2013
-25.04.2013
-25.04.2013
-25.04.2013
-25.04.2013
-25.04.2013
 28.06.2019
 25.04.2013
 25.04.2013
@@ -1913,25 +2222,6 @@ Art. 17i
 25.06.2021
 
 01.01.2014
-01.01.2007
-01.01.2007
-01.01.2006
-01.01.2007
-01.01.2007
-01.01.2014
-01.04.2015
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2000
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 01.01.2020
 01.01.2014
 01.01.2014
@@ -1952,25 +2242,6 @@ Art. 17i
 01.01.2022
 01.01.2022
 
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 aufgehoben
 geändert
@@ -1992,25 +2263,6 @@ eingefügt
 eingefügt
 eingefügt
 
-OGS 2013, 27
-OGS 2005, 85
-OGS 2005, 85
-OGS 2005, 85
-OGS 2005, 85
-OGS 2007, 6
-OGS 2013, 27
-OGS 2015, 10
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
-OGS 1999, 125
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
-OGS 2013, 27
 OGS 2013, 27
 OGS 2019, 29
 OGS 2013, 27
@@ -2032,4 +2284,4 @@ OGS 2021, 23
 OGS 2021, 23
 OGS 2021, 23
 
-22
+23
