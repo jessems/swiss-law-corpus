@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "152.110"
 title: "Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2025-11-01"
-source: "https://www.lexfind.ch/tolv/256135/de"
+version: "2025-12-18"
+source: "https://www.lexfind.ch/tolv/256487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2820"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
 Ausführungsbestimmungen zum Gesetz über die Geschäftsordnung des
 Grossen Rates
 (AB)
-Vom 29. Juni 2006 (Stand 1. November 2025)
+Vom 29. Juni 2006 (Stand 18. Dezember 2025)
 Der Grosse Rat des Kantons Basel-Stadt,
 gestützt auf § 86 des Gesetzes über die Geschäftsordnung des Grossen Rates (GO) vom 29. Juni
 2006 1), nach Einsichtnahme in den Bericht der Spezialkommission für die Umsetzung der neuen Ver fassung Nr. 06.5165.02, vom 23. Mai 2006, *
@@ -186,7 +186,7 @@ c)
 CHF 200.
 
 Die Mitglieder des Grossen Rates erhalten pro Amtsjahr einen Grundbetrag von CHF 6'000. Die Präsidentin oder der Präsident erhält zudem eine einmalige Repräsentations- und Aufwandentschädigung
-von CHF 12'000.
+von CHF 20'000. *
 3
 Die Mitglieder der Finanzkommission und der Geschäftsprüfungskommission erhalten zusätzlich pro
 Amtsjahr eine Aufwandentschädigung von CHF 2'000.
@@ -203,9 +203,9 @@ c)
 CHF 200.
 2
 
+Auf die genannten Ansätze werden die Beiträge für die berufliche Vorsorge abgezogen, nicht aber
+die Beiträge an die Ausgleichskasse. *
 5
-
-Die genannten Ansätze sind die netto ausbezahlten Beträge.
 
 § 11a *
 
@@ -252,8 +252,8 @@ sind. *
 1
 
 Den Fraktionen werden folgende Beiträge ausgerichtet:
-a)
-Grundbetrag für jede Fraktion pro Amtsjahr CHF 10'000;
+a) *
+Grundbetrag für jede Fraktion pro Amtsjahr CHF 15'000;
 b)
 Zusatzbetrag für jedes Mitglied pro Amtsjahr CHF 500.
 
@@ -267,17 +267,17 @@ Offenlegung der Interessenbindungen, Umfang
 Jedes Ratsmitglied unterrichtet das Büro über:
 a)
 seine berufliche Tätigkeit und seinen Arbeitgeber unter Angabe der Branche;
-b)
-die Organstellung in in- und ausländischen Unternehmen, Körperschaften, Anstalten und
-Stiftungen des privaten und öffentlichen Rechts;
 3
 
 Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
 
+b)
 c)
 
 152.110
 
+die Organstellung in in- und ausländischen Unternehmen, Körperschaften, Anstalten und
+Stiftungen des privaten und öffentlichen Rechts;
 Mitgliedschaft in Kommissionen und anderen Organen der Eidgenossenschaft, von
 Kantonen und Gemeinden.
 
@@ -351,25 +351,24 @@ Wort erteilt werden. *
 Die Referierenden sind befugt, Personen aus der Verwaltung und Sachverständige zur Auskunftserteilung beizuziehen.
 1
 
+4
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
 § 22
+
+152.110
 
 Zweite Lesung; Schlussabstimmung
 
 Der Grosse Rat kann eine zweite Lesung der zur Beratung stehenden Vorlage oder einzelner Teile
 davon beschliessen. Nach ihrer Durchführung oder bei Verzicht auf eine solche erfolgt die Schlussab stimmung.
-1
-
-4
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
-152.110
-
+2
 Beschlüsse des Grossen Rates zu partnerschaftlichen Geschäften bedürfen einer zweiten Lesung.
+3
 Die zweite Lesung kann unterbleiben, wenn weder der Landrat zu einem vorhergehenden Beschluss
 des Grossen Rates noch dieser bei seiner Beschlussfassung nach derjenigen des Landrates eine Differenz geschaffen hat.
-2
-3
+1
 
 § 22a *
 
@@ -431,20 +430,20 @@ Die Redezeit für die Beantwortung von Interpellationen durch ein Mitglied des R
 auf zehn Minuten beschränkt. *
 1
 
+5
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
 § 27
+
+152.110
 
 Schliessung der Redeliste *
 
 Mit zwei Dritteln der Stimmen kann der Grosse Rat einen Ordnungsantrag auf Schliessung der Redeliste annehmen. Bereits für Voten eingeschriebenen Ratsmitgliedern ist das Wort noch zu erteilen. *
 1
 
-5
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
 § 28
-
-152.110
 
 Voten der Mitglieder des Regierungsrates und der Gerichte *
 
@@ -509,25 +508,24 @@ die Authentifizierung der betreffenden Ratsmitglieder und die korrekte Ermittlun
 Abstimmungen werden nicht wiederholt, wenn abwesende Ratsmitglieder ihre Stimme aus technischen Gründen nicht abgeben konnten.
 1
 
+6
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
 § 31
+
+152.110
 
 Wahlen
 
 Wahlvorschläge werden dem Parlamentsdienst schriftlich eingereicht. Wahlvorschläge, die sich auf
 Personen beziehen, die nicht dem Grossen Rat angehören, sollen Angaben zur Person (insbesondere
 Geburtsjahr, Beruf, Ausbildung) enthalten.
-1
-
-6
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
 2
-3
-
-152.110
-
 Bei Wahlen bezeichnet die Präsidentin oder der Präsident das Wahlbüro aus der Mitte des Rates.
+3
 Das Wahlergebnis wird vom Wahlbüro ermittelt und vom Ratspräsidium dem Rat mitgeteilt.
+1
 
 § 32
 
@@ -583,21 +581,20 @@ Ablehnung vorliegt. Die Motionärin oder der Motionär hat nach einer Diskussion
 Der Grosse Rat entscheidet anhand der Stellungnahme des Regierungsrates, ob die Motion ganz, teil weise oder nicht überwiesen werden soll. Der Grosse Rat kann die Motion auch als Anzug überweisen.
 1
 
+7
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+
 § 37
+
+152.110
 
 Anzug
 
 Anzüge sind schriftlich einzureichen. Anzugstellerin oder Anzugsteller ist das Ratsmitglied, das als
 erstes unterzeichnet. Die Kommissionen bezeichnen für die von ihnen eingereichten Anzüge aus ihrer
 Mitte eine Anzugstellerin oder einen Anzugsteller.
-1
-
-7
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-
-152.110
-
+2
 Nach der Einreichung darf ein Anzug materiell nicht mehr abgeändert werden. Zieht die Anzugstellerin oder der Anzugsteller den Anzug vor oder während der Beratung zurück, so kann er von einer
 anderen Mitunterzeichnerin oder einem anderen Mitunterzeichner aufgenommen werden. Ein Anzug
 einer Kommission kann von der Anzugstellerin oder vom Anzugsteller nur gemäss deren Beschluss
@@ -611,7 +608,7 @@ Ein Anzug ist erledigt, wenn er vom Grossen Rat abgeschrieben worden ist.
 Schreiben zu Anzügen, die der Regierungsrat beantragt stehenzulassen, werden gesamthaft unter den
 neuen Geschäften traktandiert. Ein solcher Anzug ist zur späteren Traktandierung vorzusehen, wenn es
 ein Ratsmitglied bei der Behandlung der neuen Geschäfte verlangt.
-2
+1
 
 § 38
 
@@ -663,22 +660,23 @@ Eine dringliche Interpellation muss in der gleichen Session mündlich beantworte
 Schriftliche Anfrage
 
 Die Schriftliche Anfrage wird dem Regierungsrat durch den Parlamentsdienst direkt überwiesen. Eine mündliche Begründung oder eine Diskussion findet nicht statt.
-2
-Die Antwort des Regierungsrates erfolgt schriftlich. Das anfragende Mitglied des Grossen Rates hat
-das Recht, eine Replikerklärung von nicht mehr als ungefähr 2000 Zeichen schriftlich zu Protokoll zu
-geben.
-3
-Die Schriftliche Anfrage ist mit der Antwort des Regierungsrates und der allfälligen Replikerklärung
-des anfragenden Ratsmitglieds erledigt.
 1
 
 8
 
 Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
 
-§ 42
-
 152.110
+
+Die Antwort des Regierungsrates erfolgt schriftlich. Das anfragende Mitglied des Grossen Rates hat
+das Recht, eine Replikerklärung von nicht mehr als ungefähr 2000 Zeichen schriftlich zu Protokoll zu
+geben.
+3
+Die Schriftliche Anfrage ist mit der Antwort des Regierungsrates und der allfälligen Replikerklärung
+des anfragenden Ratsmitglieds erledigt.
+2
+
+§ 42
 
 Resolution
 
@@ -746,16 +744,18 @@ Die Zusatzsitze der Fraktionen ohne Basissitze und mit Basissitzen werden getren
 d)
 Die Fraktionen ohne Basissitze belegen ihre Zusatzsitze im Turnus der Reihenfolge des
 Rests des Bruchzahlverfahrens bei der Berechnung des Anspruches pro Kommission.
-e)
-Die Fraktionen mit Basissitzen belegen anschliessend ihre Zusatzsitze anhand einer Liste,
-die gemäss lit. d erstellt wurde. Diese Liste wird in umgekehrter Reihenfolge abgearbei tet.
 1
 
 9
 
 Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
 
+e)
+
 152.110
+
+Die Fraktionen mit Basissitzen belegen anschliessend ihre Zusatzsitze anhand einer Liste,
+die gemäss lit. d erstellt wurde. Diese Liste wird in umgekehrter Reihenfolge abgearbei tet.
 
 Bei Unklarheiten können die verbleibenden Sitze in Absprache zwischen den beteiligten Fraktionen
 verteilt werden. Ansonsten entscheidet der Grosse Rat mit zwei Dritteln der Stimmen auf Antrag des
@@ -1597,6 +1597,36 @@ eingefügt
 
 KB 29.03.2025
 
+10.12.2025
+
+18.12.2025
+
+§ 11 Abs. 2
+
+geändert
+
+KB 13.12.2025
+
+10.12.2025
+
+18.12.2025
+
+§ 11 Abs. 5
+
+geändert
+
+KB 13.12.2025
+
+10.12.2025
+
+18.12.2025
+
+§ 14 Abs. 1, lit. a)
+
+geändert
+
+KB 13.12.2025
+
 14
 
 152.110
@@ -1794,6 +1824,26 @@ totalrevidiert
 
 -
 
+§ 11 Abs. 2
+
+10.12.2025
+
+18.12.2025
+
+geändert
+
+KB 13.12.2025
+
+§ 11 Abs. 5
+
+10.12.2025
+
+18.12.2025
+
+geändert
+
+KB 13.12.2025
+
 § 11a
 
 26.03.2025
@@ -1863,6 +1913,16 @@ KB 11.02.2023
 totalrevidiert
 
 -
+
+§ 14 Abs. 1, lit. a)
+
+10.12.2025
+
+18.12.2025
+
+geändert
+
+KB 13.12.2025
 
 § 20
 
@@ -2054,6 +2114,21 @@ geändert
 
 KB 11.02.2023
 
+15
+
+152.110
+
+Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 39 Abs. 3
 
 08.02.2023
@@ -2083,21 +2158,6 @@ KB 11.02.2023
 geändert
 
 KB 11.02.2023
-
-15
-
-152.110
-
-Geschäftsordnung des Grossen Rates: Ausführungsbestimmungen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 40 Abs. 2
 
