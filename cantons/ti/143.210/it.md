@@ -3,206 +3,171 @@ jurisdiction: "TI"
 number: "143.210"
 title: "Regolamento della legge cantonale di applicazione delle norme federali concernenti le misure coercitive in materia di diritto degli stranieri"
 lang: "it"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/109907/it"
+version: "2025-12-19"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/867"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20598"
-format: "pdf"
+format: "portal-html"
 ---
 
-143.210
 Regolamento
-della legge cantonale di applicazione delle norme
-federali concernenti le misure coercitive in materia
-di diritto degli stranieri
-(RLamc)1
-(del 28 maggio 1997)
+
+della legge cantonale di applicazione delle norme federali concernenti le misure coercitive in materia di diritto degli stranieri
+
+(RLAMC)
+
+del 17 dicembre 2025 (stato 19 dicembre 2025)
+
 IL CONSIGLIO DI STATO
+
 DELLA REPUBBLICA E CANTONE TICINO
-richiamato l’art. 3 della Legge cantonale di applicazione delle norme federali concernenti le misure
-coercitive in materia di diritto degli stranieri, del 17 aprile 1997,2
+
+visto l’articolo 3 della legge cantonale di applicazione delle norme federali concernenti le misure coercitive in materia di diritto degli stranieri del 17 aprile 1997 (Lamc),
+
 decreta:
-TITOLO I
-Autorità e competenze
-Sezione della popolazione
-Ufficio della migrazione3
-Art. 14
-L’Ufficio della migrazione della Sezione della popolazione è l’autorità competente per
-dare l’ordine scritto di carcerazione preliminare (art. 75 LStr), di carcerazione in vista di rinvio
-coatto (art. 76 LStr), di carcerazione nell’ambito della procedura Dublino (art. 76a LStr), di
-carcerazione in vista di rinvio coatto per carente collaborazione nel procurare i documenti di
-viaggio (art. 77 LStr), di carcerazione cautelativa (art. 78 LStr) e di proroga della stessa, di divieto
-di abbandonare un territorio (art. 74 LStr) e di divieto di accesso ad un territorio (art. 74 LStr).
-Polizia cantonale
-Art. 25
+
+# Capitolo primo Autorità e competenze
+
+###### Art. 1 Autorità competente
+
+L’Ufficio della migrazione della Sezione della popolazione è l’autorità competente per dare l’ordine scritto di carcerazione preliminare (art. 75 della legge federale sugli stranieri e la loro integrazione del 16 dicembre 2005; LStrI), di carcerazione in vista di rinvio coatto (art. 76 LStrI), di carcerazione nell’ambito della procedura Dublino (art. 76a LStrI), di carcerazione in vista di rinvio coatto per carente collaborazione nel procurare i documenti di viaggio (art. 77 LStrI), di carcerazione cautelativa e di proroga della stessa (art. 78 LStrI), di divieto di abbandonare un territorio e di divieto di accesso ad un territorio (art. 74 LStrI).
+
+###### Art. 2 Polizia cantonale
+
 La Polizia cantonale:
-a) sente la persona straniera;
-b) esegue gli ordini della Sezione della popolazione e del Giudice delle misure coercitive (in
-seguito Giudice);6
-c) decide i provvedimenti sostitutivi giusta l’art. 2 della legge cantonale di applicazione;
-d) informa la persona designata dalla persona incarcerata a norma dell’art. 81 cpv. 1 LStr;
-e) ordina ed esegue la perquisizione personale di cui all’art. 70 cpv. 1 LStr;
-f) collabora d’intesa con le altre autorità al reperimento dei necessari certificati;
-g) trasmette gli atti al giudice;
-h) ordina il fermo ai sensi dell’art. 73 LStr;
-i)
-può ordinare il divieto di accesso o di abbandono del territorio (art. 74 LStr).
-Sezione della popolazione
-Ufficio della migrazione7
-Art. 38
-La Sezione della popolazione, Ufficio della migrazione:9
-10
-a) …
 
-Titolo modificato dal R 19.8.2008; in vigore dal 22.8.2008 - BU 2008, 510.
-Ingresso modificato dal R 19.8.2008; in vigore dal 22.8.2008 - BU 2008, 510.
-3 Denominazione modificata in «Ufficio della migrazione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU
-2014, 455; precedenti modifiche: BU 2004, 211; BU 2008, 510; BU 2009, 197; BU 2009, 461; BU 2011,
-74.
-4 Art. modificato dal R 23.6.2015; in vigore dal 1.7.2015 - BU 2015, 354; precedenti modifiche: BU 2008,
-510; BU 2009, 197; BU 2009, 461; BU 2011, 74; BU 2014, 455.
-5 Art. modificato dal R 19.8.2008; in vigore dal 22.8.2008 - BU 2008, 510; precedente modifica: BU
-2004, 211.
-6 Lett. modificata dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 461.
-7 Denominazione modificata in «Ufficio della migrazione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU
-2014, 455; precedenti modifiche: BU 1998, 431; BU 2009, 197; BU 2009, 461; BU 2011, 74.
-8 Art. modificato dal R 20.10.2009; in vigore dal 1.11.2009 - BU 2009, 461; precedente modifica: BU
-1998, 431.
-9 Denominazione modificata in «Ufficio della migrazione» dal R 16.9.2014; in vigore dal 1.10.2014 - BU
-2014, 455; precedenti modifiche: BU 2004, 211; BU 2009, 197; BU 2011, 74.
-10 Lett. abrogata dal R 4.5.2004; in vigore dal 7.5.2004 - BU 2004, 211.
-1
-2
+- a) sente la persona straniera;
+- b) esegue gli ordini della Sezione della popolazione e del Giudice delle misure coercitive;
+- c) decide i provvedimenti sostitutivi (art. 2 Lamc);
+- d) informa la persona designata dalla persona incarcerata (art. 81 cpv. 1 LStrI);
+- e) ordina ed esegue la perquisizione personale (art. 70 cpv. 1 LStrI);
+- f) collabora d’intesa con le altre autorità al reperimento dei necessari certificati;
+- g) trasmette gli atti al Giudice delle misure coercitive;
+- h) ordina il fermo (art. 73 LStrI);
+- i) può ordinare il divieto di accesso o di abbandono del territorio (art. 74 LStrI).
 
-1
+###### Art. 3 Ufficio della migrazione
 
-143.210
-b)
-c)
-d)
-e)
-f)
+La Sezione della popolazione, Ufficio della migrazione:
 
-…11
-cura i contatti con le preposte autorità federali;
-collabora con la Polizia cantonale al reperimento dei necessari certificati;
-informa l’Ufficio sociale se la persona è minorenne;
-invia gli atti in suo possesso al Giudice.
+- a) cura i contatti con le preposte autorità cantonali e federali;
+- b) collabora con la Polizia cantonale al reperimento dei necessari certificati;
+- c) informa l’Autorità regionale di protezione competente se la persona è minorenne;
+- d) sottopone al Giudice delle misure coercitive per esame ed approvazione gli ordini di carcerazione e di proroga con i relativi atti.
 
-Sezione dell'esecuzione delle pene e delle misure
-Art. 4
-La Sezione dell'esecuzione delle pene e delle misure è l'autorità preposta in merito al
-regime di carcerazione.
-Ufficio del servizio sociale12
-1L’Ufficio del servizio sociale vaglia i provvedimenti a favore delle persone minorenni
-Art. 5
-che si trovano in Ticino.13
-2È applicabile la legge per la protezione della maternità, dell’infanzia, della fanciullezza e
-dell’adolescenza del 15 gennaio 1963.
-TITOLO II
-Carcerazione, locali e regime
-Locali (art. 14 LCant.)
-1La carcerazione viene eseguita in locali adeguati allo scopo delle misure coercitive
-Art. 614
-sotto l'egida della Sezione dell'esecuzione delle pene e delle misure.15
-2L’ordinamento del comparto LMC o di altre strutture è fissato da un regolamento interno emanato
-dal Dipartimento delle istituzioni.
-Informazione (art. 16 LCant.)
-1Ogni persona straniera carcerata è informata sull'organizzazione e il funzionamento
-Art. 7
-del comparto LMC, nonché sulle regole che devono essere rispettate per il buon funzionamento
-del comparto LMC.
-2L'informazione è fatta in una lingua che la persona straniera capisce; negli altri casi la Direzione
-del penitenziario (in seguito Direzione) può ricorrere ad un interprete.
-Colloquio d'entrata
-Art. 8
-Entro 5 giorni dal suo arrivo, la persona straniera carcerata ha un colloquio con un
-operatore sociale.
-Assistenza medica (art. 17 LCant.)
-Art. 9
-La persona straniera carcerata beneficia dell'assistenza medica da parte del servizio
-Medico del Penitenziario cantonale.
-Assistenza sociale
-Art. 10
-La persona straniera carcerata può beneficiare dell'assistenza sociale fornita dall'Ufficio
-di patronato.
-Assistenza spirituale
-1Ad ogni persona straniera carcerata è salvaguardato il diritto di praticare liberamente
-Art. 11
-la propria confessione religiosa compatibilmente con la struttura del comparto LMC.
-2La persona straniera carcerata può usufruire dell'assistenza spirituale da parte dei ministri
-incaricati.
-Lavoro (art. 18 LCant.)
-1La persona straniera carcerata ha la possibilità di svolgere un'attività lavorativa
-Art. 12
-remunerata.
-2Per quanto possibile, la Direzione fornisce un'occupazione lavorativa alla persona straniera
-carcerata tenendo conto delle sue capacità, dei suoi bisogni nonché delle esigenze del comparto
-LMC e quelle relative all'allontanamento.
-3Per l'attività lucrativa è assegnata una remunerazione il cui ammontare giornaliero è stabilito dalla
-Sezione dell'esecuzione delle pene e delle misure.
+###### Art. 4 Autorità competente per il carcere amministrativo
 
-Lett. abrogata dal R 4.5.2004; in vigore dal 7.5.2004 - BU 2004, 211.
-Nota marginale modificata dal R 4.5.2004; in vigore dal 7.5.2004 - BU 2004, 211.
-13 Cpv. modificato dal R 4.5.2004; in vigore dal 7.5.2004 - BU 2004, 211.
-14 Art. modificato dal R 6.6.2000; in vigore dal 9.6.2000 - BU 2000, 208.
-15 Cpv. modificato dal R 4.5.2004; in vigore dal 7.5.2004 - BU 2004, 211.
-11
-12
+L’autorità competente del luogo in cui si trova il carcere amministrativo è l'autorità preposta in merito al regime di carcerazione, anche conformemente a quanto previsto dalla convenzione cantonale concernente il carcere amministrativo di Kloten del 1° gennaio 2023 (di seguito convenzione cantonale).
 
-2
+###### Art. 5 Autorità regionale di protezione
 
-143.210
-Passeggio e esercizio fisico (art. 19 LCant.)
-Art. 13
-Oltre al diritto quotidiano al passeggio, la persona straniera carcerata ha la possibilità di
-praticare degli esercizi fisici all'aria aperta negli appositi spazi riservati al passeggio.
-Corrispondenza (art. 20 LCant.)
-1La corrispondenza epistolare in arrivo e in partenza non è limitata e di regola non è
-Art. 14
-controllata.
-2La corrispondenza telefonica, a spese della persona straniera carcerata, è regolata da
-disposizioni interne.
-Visite (art. 21 LCant.)
-Art. 15
+<sup>1</sup> L’Autorità regionale di protezione competente per il luogo di soggiorno vaglia i provvedimenti a favore delle persone minorenni che si trovano in Ticino.
+
+<sup>2</sup> È applicabile la legge sul sostegno delle attività delle famiglie e di protezione dei minorenni del 15 settembre 2003.
+
+# Capitolo secondo
+
+## Procedura e diritti
+
+###### Art. 6 Audizione mediante videoconferenza (art. 7 Lamc)
+
+<sup>1</sup> La Polizia cantonale e il giudice delle misure coercitive possono svolgere interrogatori e audizioni relative a misure coercitive mediante videoconferenza o altri strumenti elettronici di trasmissione audiovisiva.
+
+<sup>2</sup> Gli interrogatori e le audizioni sono registrate in audio e video. Inoltre, deve essere redatto un verbale. Le persone non autorizzate non possono consultare, trasmettere, modificare, memorizzare o cancellare la registrazione.
+
+<sup>3</sup> Una dichiarazione orale della persona interessata dalla misura coercitiva, con cui essa attesta di aver preso conoscenza del verbale, sostituisce la firma. La dichiarazione è riportata nel verbale.
+
+# Capitolo terzo
+
+## Carcerazione, locali e regime
+
+###### Art. 7 Locali (art. 14 Lamc)
+
+<sup>1</sup> La carcerazione viene eseguita in locali adeguati allo scopo delle misure coercitive sotto l'egida dell’autorità competente del luogo in cui si trova il carcere amministrativo, anche conformemente a quanto previsto dalla convenzione cantonale.
+
+<sup>2</sup> L’ordinamento del carcere amministrativo o di altre strutture è fissato da un regolamento interno emanato dall’autorità competente del luogo in cui esse si trovano.
+
+<sup>3</sup> In attesa di trasferimento in un’altra struttura, le persone oggetto di fermo o di altra misura coercitiva ai sensi della LStrI possono essere temporaneamente ed eccezionalmente collocate nella struttura La Farera conformemente al regolamento delle strutture carcerarie del Cantone Ticino del 15 dicembre 2010. In tal caso, la struttura è da intendersi come carcere amministrativo ai sensi del presente regolamento.
+
+###### Art. 8 Informazione (art. 16 Lamc)
+
+<sup>1</sup> Ogni persona straniera carcerata è informata sull'organizzazione e il funzionamento del carcere amministrativo, nonché sulle regole che devono essere rispettate per il buon funzionamento del carcere amministrativo.
+
+<sup>2</sup> L'informazione è fatta in una lingua che la persona straniera comprende; in caso contrario, la Direzione del carcere amministrativo può avvalersi di un interprete.
+
+###### Art. 9 Colloquio d'entrata
+
+Entro cinque giorni dall’ingresso in carcere, la persona straniera carcerata ha un colloquio con un operatore sociale.
+
+###### Art. 10 Assistenza medica (art. 17 Lamc)
+
+La persona straniera carcerata beneficia dell'assistenza medica da parte del Servizio medico del carcere amministrativo.
+
+###### Art. 11 Assistenza sociale
+
+La persona straniera carcerata può beneficiare dell'assistenza sociale fornita dal servizio sociale competente per il luogo in cui si trova il carcere amministrativo.
+
+###### Art. 12 Assistenza spirituale
+
+<sup>1</sup> Ad ogni persona straniera carcerata è garantito il diritto di praticare liberamente la propria confessione religiosa nel rispetto delle condizioni strutturali e organizzative del carcere amministrativo.
+
+<sup>2</sup> La persona straniera carcerata può usufruire dell'assistenza spirituale da parte dei ministri incaricati.
+
+###### Art. 13 Lavoro (art. 18 Lamc)
+
+<sup>1</sup> La persona straniera carcerata ha la possibilità di svolgere un'attività lavorativa remunerata.
+
+<sup>2</sup> Per quanto possibile, la Direzione del carcere amministrativo fornisce un'occupazione lavorativa alla persona straniera carcerata tenendo conto delle sue capacità, dei suoi bisogni nonché delle esigenze del carcere amministrativo e di quelle relative all'allontanamento.
+
+<sup>3</sup> Per l'attività lucrativa svolta è prevista una remunerazione giornaliera il cui ammontare è stabilito dall’autorità competente del luogo in cui si trova il carcere amministrativo conformemente a quanto previsto dalla convenzione cantonale.
+
+###### Art. 14 Passeggio ed esercizio fisico (art. 19 Lamc)
+
+Oltre al diritto quotidiano al passeggio, la persona straniera carcerata ha la possibilità di praticare degli esercizi fisici all'aria aperta negli appositi spazi riservati al passeggio.
+
+###### Art. 15 Corrispondenza (art. 20 Lamc)
+
+<sup>1</sup> La corrispondenza epistolare ed elettronica in arrivo e in partenza non è di principio limitata, nel rispetto delle condizioni legali e organizzative del carcere amministrativo.
+
+<sup>2</sup> La corrispondenza telefonica ed elettronica, a spese della persona straniera carcerata, è regolata da disposizioni interne.
+
+###### Art. 16 Visite (art. 21 Lamc)
+
 Gli orari e la durata delle visite sono stabiliti dal regolamento interno.
-Disciplina
-1La persona straniera carcerata osserva le norme del presente regolamento e gli altri
-Art. 16
-disposti di legge che la concernono.
-2Essa è sottoposta alla disciplina del comparto LMC e si conforma alle disposizioni e agli ordini
-che le vengono impartiti.
-Sanzioni (art. 24 LCant.)
-Art. 17
-In caso di inosservanza delle regole disciplinari la Sezione dell'esecuzione delle pene e
-delle misure applica le seguenti sanzioni:
-a) il richiamo;
-b) l'ammonizione scritta;
-c) la soppressione delle agevolazioni ottenute;
-d) la limitazione totale o parziale, cumulativa o meno, dei diritti di cui agli art. 14-21 della legge
-cantonale di applicazione;
-e) l'isolamento cellulare per la durata massima di 5 giorni.
-Reclamo (art. 25 LCant.)
-1La persona straniera carcerata può rivolgere istanze o reclami alla Sezione
-Art. 18
-dell'esecuzione delle pene e delle misure.
-2Il reclamo contro le sanzioni di cui all'art. 17 è inoltrato alla Sezione dell'esecuzione delle pene e
-delle misure.
-3Il reclamo deve essere evaso entro due giorni lavorativi.
-Scarcerazione
-1Nessuna persona straniera può essere scarcerata senza un ordine scritto datato e
-Art. 19
-firmato dall'autorità competente.
-2Rimangono riservati i casi in cui la data della scarcerazione fosse già stata prevista.
-TITOLO III
-Disposizioni finali
-Entrata in vigore
-Art. 20
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-esecutivi del Cantone Ticino ed entra immediatamente in vigore.16
 
-Pubblicato nel BU 1997, 299.
+###### Art. 17 Disciplina
 
-16
+<sup>1</sup> La persona straniera carcerata osserva le norme del presente regolamento e gli altri disposti di legge che la concernono.
 
-Entrata in vigore: 24 giugno 1997 - BU 1997, 299.
-3
+<sup>2</sup> Essa è sottoposta alla disciplina del carcere amministrativo e si conforma alle disposizioni e agli ordini che le vengono impartiti.
+
+###### Art. 18 Sanzioni (art. 24 Lamc)
+
+In caso di inosservanza delle regole disciplinari, l’autorità competente del luogo in cui si trova il carcere amministrativo, anche conformemente a quanto previsto dalla convenzione cantonale applica le sanzioni disciplinari previste dal regolamento interno della struttura.
+
+###### Art. 19 Reclamo (art. 25 Lamc)
+
+<sup>1</sup> La persona straniera carcerata può rivolgere istanze o reclami all’autorità competente del luogo in cui si trova il carcere amministrativo, anche conformemente a quanto previsto dalla convenzione cantonale.
+
+<sup>2</sup> Il reclamo contro le sanzioni di cui all'articolo 18 è inoltrato all’autorità competente del luogo in cui si trova il carcere amministrativo, anche conformemente a quanto previsto dalla convenzione cantonale.
+
+<sup>3</sup> La procedura di reclamo soggiace alle norme procedurali in vigore presso il luogo in cui si trova il carcere amministrativo, anche conformemente a quanto previsto dalla convenzione cantonale.
+
+###### Art. 20 Scarcerazione
+
+<sup>1</sup> Nessuna persona straniera può essere scarcerata senza un ordine scritto datato e firmato dall'autorità competente.
+
+<sup>2</sup> Rimangono riservati i casi in cui la data della scarcerazione fosse già stata prevista.
+
+# Capitolo quarto
+
+## Disposizioni finali
+
+###### Art. 21 Abrogazione
+
+Il regolamento della legge cantonale di applicazione delle norme federali concernenti le misure coercitive in materia di diritto degli stranieri del 28 maggio 1997 (RLamc) è abrogato.
+
+###### Art. 22 Entrata in vigore
+
+Il presente regolamento entra in vigore immediatamente.
+
+Pubblicato nel BU **2025**, 378.
