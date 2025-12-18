@@ -3,78 +3,69 @@ jurisdiction: "NE"
 number: "410.241"
 title: "Arrêté concernant le contrôle de l'enseignement privé"
 lang: "fr"
-version: "2025-05-27"
-source: "https://www.lexfind.ch/tolv/254293/fr"
+version: "2025-12-19"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/410.241.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11605"
-format: "pdf"
+format: "portal-html"
 ---
 
-410.241
-19
-février
-1986
+19 février 1986
 
-Arrêté
-concernant le contrôle de l'enseignement privé
+Arrêté concernant le contrôle de l'enseignement privé
 
-Etat au
-27 mai 2025
+[^1]
+
+Etat au 19 décembre 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation scolaire, du 28 mars 19841);
-vu la loi concernant les autorités scolaires, du 18 octobre 19832);
-sur la proposition du conseiller d'Etat, chef du département de l'Instruction
-publique,
+
+vu la loi sur l'organisation scolaire, du 28 mars 1984[^2];
+
+vu la loi concernant les autorités scolaires, du 18 octobre 1983[^3];
+
+sur la proposition du conseiller d'Etat, chef du département de l'Instruction publique,
+
 arrête:
 
-Article premier3) 1Tout établissement d'enseignement privé ayant son siège
-dans le canton de Neuchâtel et dispensant un enseignement au niveau de la
-scolarité obligatoire est soumis au contrôle général du Département de la
-formation et des finances (ci-après: le département).
-2
+###### Article premier[^4]
 
-L'enseignement privé dispensé à domicile fait également l'objet d'un contrôle.
+<sup>1</sup> Tout établissement d'enseignement privé ayant son siège dans le canton de Neuchâtel et dispensant un enseignement au niveau de la scolarité obligatoire est soumis au contrôle général du Département de la formation et des finances[^5] (ci-après: le département).
 
-Art. 24) Les parents qui décident de donner à leur enfant un enseignement
-privé en informent l’autorité scolaire communale ou intercommunale.
-Art. 35) L'autorité scolaire compétente signale au département tout enfant
-fréquentant une école privée ou suivant un enseignement dispensé à domicile.
-Art. 46) 1Sous réserve de circonstances particulières, les mutations d'enfants
-de l'école publique à l'enseignement privé ont lieu lors d'un changement d'année
-scolaire.
-2
+<sup>2</sup> *Abrogé*.
 
-Au début de chaque année scolaire, les établissements d'enseignement privé
-sont tenus d'adresser au département la liste nominative de leurs élèves en âge
-de scolarité obligatoire.
-Art. 5 Les enfants fréquentant un établissement d'enseignement privé hors du
-canton sont l'objet d'un contrôle annuel de leur présence dans ledit
-établissement.
+###### Art. 2[^6]
 
-RLN XI 348
-1) RSN 410.10
-2) RSN 410.23
-3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
-immédiat.
-4) Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet au 25 janvier 2019
-5) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-6) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Les représentants légaux qui décident de scolariser leur enfant dans un établissement d’enseignement privé en informent l’autorité scolaire communale, voire intercommunale, du cercle scolaire de la commune dans laquelle est domicilié-e l’enfant concerné-e.
 
-1
+###### Art. 3[^7]
 
-410.241
-Art. 6 Lorsqu'il passe de l'enseignement privé à l'enseignement public, l'enfant
-est soumis à une évaluation de ses connaissances scolaires pour déterminer
-son intégration.
-Art. 77) Le département est chargé de l'application du présent arrêté qui entre
-immédiatement en vigueur, est publié dans la Feuille officielle et inséré au
-Recueil de la législation neuchâteloise.
+Les autorités scolaires communales ou intercommunales signalent au service cantonal en charge de l’enseignement obligatoire tout-e enfant fréquentant un établissement d’enseignement privé.
 
-7)
+###### Art. 4[^8]
 
-2
+<sup>1</sup> Sous réserve de circonstances particulières, les mutations d'enfants de l'école publique à des établissements d’enseignement privé ont lieu lors d'un changement d'année scolaire.
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+<sup>2</sup> Au début de chaque année scolaire, les établissements d'enseignement privé sont tenus d'adresser au département la liste nominative de leurs élèves en âge de scolarité obligatoire.
+
+###### Art. 5
+
+Les enfants fréquentant un établissement d'enseignement privé hors du canton sont l'objet d'un contrôle annuel de leur présence dans ledit établissement.
+
+###### Art. 6[^9]
+
+Lorsqu'il ou elle passe d’un établissement d'enseignement privé à l'enseignement public, l'enfant est soumis-e à une évaluation de ses connaissances scolaires pour déterminer son intégration.
+
+###### Art. 7[^10]
+
+Le département est chargé de l'application du présent arrêté qui entre immédiatement en vigueur, est publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: RLN XI 348
+[^2]: RSN 410.10
+[^3]: RSN 410.23
+[^4]: Teneur selon A du 17 décembre 2025 (FO 2025 N° 51) avec effet au 19 décembre 2025
+[^5]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^6]: Teneur selon A du 17 décembre 2025 (FO 2025 N° 51) avec effet au 19 décembre 2025
+[^7]: Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 17 décembre 2025 (FO 2025 N° 51) avec effet au 19 décembre 2025
+[^8]: Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 17 décembre 2025 (FO 2025 N° 51) avec effet au 19 décembre 2025
+[^9]: Teneur selon A du 17 décembre 2025 (FO 2025 N° 51) avec effet au 19 décembre 2025
+[^10]: Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
