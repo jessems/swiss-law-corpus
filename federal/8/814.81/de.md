@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20251201-de-xml-8.xml"
+version: "2025-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20251223/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20251223-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zur Reduktion von Risiken beim Umgang <br>mit bestimmten besonders
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
 
-vom 18. Mai 2005 (Stand am 1. Dezember 2025)
+vom 18. Mai 2005 (Stand am 23. Dezember 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -92,7 +92,7 @@ Für folgende Anwendungen ist eine Bewilligung der nachstehenden Behörden nöti
 |---|---|
 | a. die berufliche oder gewerbliche Anwendung von Mitteln zum Schutz von Pflanzen gegen Nagetiere (Rodentizide) bei überbetrieblichem oder maschinellem Einsatz | kantonale Behörde; für regionale und überregionale Anwendungen im Einvernehmen mit dem Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV), dem Bundesamt für Landwirtschaft (BLW) und dem <br>Bundesamt für Umwelt (BAFU) |
 | b.[^17] das Versprühen und Ausstreuen <br>von Pflanzenschutzmitteln, <br>Grundstoffen, Biozidprodukten und Düngern aus der Luft | Bundesamt für Zivilluftfahrt im Einvernehmen mit dem Bundesamt für Gesundheit (BAG), dem BLV, dem BLW, dem Staatssekretariat für Wirtschaft (SECO) und dem BAFU |
-| c.[^18] die Anwendung von Pflanzenschutzmitteln, Grundstoffen <br>und Düngern im Wald, soweit <br>sie nicht in eine Bewilligung nach Buchstabe a oder b eingeschlossen ist | kantonale Behörde |
+| c.[^18] die Anwendung von Biozidprodukten, Pflanzenschutzmitteln, Grundstoffen und Düngern im Wald, soweit sie nicht in eine Bewilligung nach Buchstabe a oder b eingeschlossen ist | kantonale Behörde |
 
 ###### Art. 4a[^19] Bewilligungsfreie Anwendungen
 
@@ -5264,7 +5264,7 @@ Für Batterien in Elektro- und Elektronikgeräten gilt Anhang 2.15.
 [^15]: Eingefügt durch Anhang Ziff. 2 der V vom 11. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 220).
 [^16]: Fassung gemäss Ziff. I 6 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
 [^17]: Fassung gemäss Anhang 10 Ziff. II 5 der Pflanzenschutzmittelverordnung vom 20. Aug. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 565).
-[^18]: Fassung gemäss Anhang 10 Ziff. II 5 der Pflanzenschutzmittelverordnung vom 20. Aug. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 565).
+[^18]: Fassung gemäss Anhang 10 Ziff. II 5 der Pflanzenschutzmittelverordnung vom 20. Aug. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 565). Berichtigung vom 23. Dez. 2025 (AS 2025 864).
 [^19]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Sept. 2015 (AS 2015 2367).
 [^20]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Sept. 2015 (AS 2015 2367).
 [^21]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Sept. 2015 (AS 2015 2367).
@@ -5416,7 +5416,7 @@ Für Batterien in Elektro- und Elektronikgeräten gilt Anhang 2.15.
 [^167]: SR 812.21
 [^168]: SR 916.161
 [^169]: SR 813.12
-[^170]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch.
+[^170]: Die Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch .
 [^171]: Diese Normen können kostenlos eingesehen oder gegen Bezahlung bezogen werden bei der Schweizerischen Normenvereinigung (SNV), Sulzeralle 70, 8404 Winterthur, www.snv.ch
 [^172]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juni 2019 angepasst.
 [^173]: Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG) Nr. 842/2006, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 195.

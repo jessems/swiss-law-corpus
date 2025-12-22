@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinance of 18 May 2005 on the Reduction of Risks relating to the Use of Certain Particularly Dangerous Substances, Preparations and Articles (Chemical Risk Reduction Ordinance, ORRChem)"
 short: "ORRChem"
 lang: "en"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20251201/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20251201-en-xml-6.xml"
+version: "2025-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20251223/en/xml/fedlex-data-admin-ch-eli-cc-2005-478-20251223-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Reduction of Risks relating to the Use of Certain Particula
 
 (Chemical Risk Reduction Ordinance, ORRChem)
 
-of 18 May 2005 (Last amended on 1 December 2025)
+of 18 May 2005 (Last amended on 23 December 2025)
 
 The Swiss Federal Council,
 
@@ -94,7 +94,7 @@ The following applications require an authorisation granted by the authorities m
 |---|---|
 | a. application, on a professional or commercial basis, of products intended to protect plants against rodents (rodenticides), if applied on more than one farm or by machine | cantonal authority; with the agreement of the Federal Food Safety and Veterinary Office (FSVO), the Federal Office for Agriculture (FOAG) and the Federal Office for the Environment (FOEN) in the case of regional or supra-regional applications |
 | b.[^17] aerial spraying and spreading of plant protection products, basic substances, biocidal products and fertilisers | Federal Office of Civil Aviation, with the agreement of the Federal Office of Public Health (FOPH), the FSVO, the FOAG, the State Secretariat for Economic Affairs (SECO) and the FOEN |
-| c.[^18] application of plant protection products, basic substances and fertilisers in forests, unless covered by an authorisation under letter a or b | cantonal authority |
+| c.[^18] application of biocidal products, plant protection products, basic substances and fertilisers in forests, unless covered by an authorisation under letter a or b | cantonal authority |
 
 ###### Art. 4a[^19] Applications that do not require authorisation
 
@@ -5268,7 +5268,7 @@ For batteries in electrical and electronic equipment, Annex 2.15 applies.
 [^15]: Inserted by Annex No 2 of the O of 11 March 2022, in force since 1 May 2022 (AS 2022 220).
 [^16]: Amended by No I 6 of the O of 4 Sept. 2013 (Reorganisation in the field of Food Safety and Veterinary Medicine), in force since 1 Jan. 2014 (AS 2013 3041).
 [^17]: Amended by Annex 10 No II 5 of the Plant Protection Products Ordinance of 20 Aug. 2025, in force since 1 Dec. 2025 (AS 2025 565).
-[^18]: Amended by Annex 10 No II 5 of the Plant Protection Products Ordinance of 20 Aug. 2025, in force since 1 Dec. 2025 (AS 2025 565).
+[^18]: Amended by Annex 10 No II 5 of the Plant Protection Products Ordinance of 20 Aug. 2025, in force since 1 Dec. 2025 (AS 2025 565). Correction of 23 Dec. 2025 (AS 2025 864).
 [^19]: Inserted by No I of the O of 1 July 2015, in force since 1 Sept. 2015 (AS 2015 2367).
 [^20]: Amended by No I of the O of 1 July 2015, in force since 1 Sept. 2015 (AS 2015 2367).
 [^21]: Inserted by No I of the O of 1 July 2015, in force since 1 Sept. 2015 (AS 2015 2367).
