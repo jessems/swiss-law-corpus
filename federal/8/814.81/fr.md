@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20251201-fr-xml-8.xml"
+version: "2025-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20251223/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20251223-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la réduction des risques liés à l’utilisation <br>de subs
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)
 
-du 18 mai 2005 (État le 1<sup>er</sup> décembre 2025)
+du 18 mai 2005 (État le 23 décembre 2025)
 
 Le Conseil fédéral suisse,
 
@@ -92,7 +92,7 @@ Les usages suivants requièrent une autorisation délivrée par les autorités m
 |---|---|
 | a. l’usage, à titre professionnel ou commercial, de produits destinés à protéger les plantes contre les rongeurs (rodenticides), appliqués mécaniquement ou dans le cadre d’actions inter-entreprises | les autorités cantonales, d’entente avec l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV), l’Office fédéral de l’agriculture (OFAG) et l’Office fédéral de l’environnement (OFEV) en cas d’usage régional ou suprarégional |
 | b.[^16] la pulvérisation et l’épandage de produits phytosanitaires, de substances de base, de produits biocides et d’engrais par voie aérienne | l’Office fédéral de l’aviation civile, accord avec l’Office fédéral de la santé publique (OFSP), l’OSAV, l’OFAG, le Secrétariat d’État à l’économie (SECO) et l’OFEV |
-| c.[^17] l’usage de produits phytosanitaires, de substances de base, et d’engrais en forêt, s’il n’est pas inclus dans une autorisation au sens de la let. a ou b | les autorités cantonales |
+| c.[^17] l’usage de produits biocides, de produits phytosanitaires, de substances de base, et d’engrais en forêt, s’il n’est pas inclus dans une autorisation au sens de la let. a ou b | les autorités cantonales |
 
 ###### Art. 4a[^18] Usage non soumis à autorisation
 
@@ -5263,7 +5263,7 @@ Les piles des équipements électriques et électroniques sont régies par l’a
 [^14]: Introduite par l’annexe ch. 2 de l’O du 11 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 220).
 [^15]: Nouvelle teneur selon le ch. I 6 de l’O du 4 sept. 2013 (Réorganisation de la sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014 (RO 2013 3041).
 [^16]: Nouvelle teneur selon l’annexe 10 ch. II 5 de l’O du 20 août 2025 sur les produits phytosanitaires, en vigueur depuis le 1er déc. 2025 (RO 2025 565).
-[^17]: Nouvelle teneur selon l’annexe 10 ch. II 5 de l’O du 20 août 2025 sur les produits phytosanitaires, en vigueur depuis le 1er déc. 2025 (RO 2025 565).
+[^17]: Nouvelle teneur selon l’annexe 10 ch. II 5 de l’O du 20 août 2025 sur les produits phytosanitaires, en vigueur depuis le 1er déc. 2025 (RO 2025 565). Erratum du 23 déc. 2025 (RO 2025 864).
 [^18]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er sept. 2015 (RO 2015 2367).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er sept. 2015 (RO 2015 2367).
 [^20]: Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er sept. 2015 (RO 2015 2367).
