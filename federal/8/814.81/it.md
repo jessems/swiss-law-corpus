@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20251201-it-xml-8.xml"
+version: "2025-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20251223/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20251223-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la riduzione dei rischi nell’utilizzazione di determi
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)
 
-del 18 maggio 2005 (Stato 1° dicembre 2025)
+del 18 maggio 2005 (Stato 23 dicembre 2025)
 
 Il Consiglio federale svizzero,
 
@@ -92,7 +92,7 @@ Per i seguenti impieghi è necessaria lʼautorizzazione delle autorità sottoind
 |---|---|
 | a. lʼimpiego a titolo professionale o commerciale di prodotti fitosanitari per la lotta contro i roditori (rodenticidi) a livello interaziendale o con lʼuso di macchine | autorità cantonale; per impieghi regionali e transregionali, dʼintesa con lʼUfficio federale della sicurezza alimentare e di veterinaria (USAV), lʼUfficio federale dellʼagricoltura (UFAG) e lʼUfficio federale dellʼambiente (UFAM) |
 | b.[^18] lo spruzzamento e lo spargimento di prodotti fitosanitari, sostanze di base, biocidi e concimi dall’aria | Ufficio federale dell’aviazione civile d’intesa con l’Ufficio federale della <br>sanità pubblica (UFSP), l’USAV, l’UFAG, la Segreteria di Stato <br>dell’economia (SECO) e l’UFAM |
-| c.[^19] l’impiego di prodotti fitosanitari, di sostanze di base e di concimi nel bosco se essi non sono inclusi in un’autorizzazione secondo le lettere a o b | autorità cantonale |
+| c.[^19] l’impiego di biocidi, prodotti fitosanitari, di sostanze di base e di concimi nel bosco se essi non sono inclusi in un’autorizzazione secondo le lettere a o b | autorità cantonale |
 
 ###### Art. 4a[^20] Impieghi non soggetti ad autorizzazione
 
@@ -3440,7 +3440,7 @@ Il tenore di inquinanti nell’ammendante inorganico non deve superare i seguent
 |---|---|
 | Idrocarburi aromatici policiclici (PAH) | 4 milligrammi per chilogrammo di sostanza secca<sup>1</sup> |
 | Diossine (PCDD) e furani (PCDF) | 20 nanogrammi OMS<sub>2005</sub>-TEQ<sup>2</sup>per chilogrammo di sostanza secca |
-| <sup>1</sup> Somma dei seguenti 16 composti PAH prioritari dell’EPA (Priority pollutants list): naftalina, acenaftilene, acenaftene, fluorene, fenantrene, antracene, fluorantene, pirene,<br>benzo(a)antracene, crisene, benzo(b)fluorantene, benzo(k)fluorantene, benzo(a)pirene,<br>indeno(1,2,3-cd)pirene, dibenz(a,h)antracene e benzo(ghi)perilene.<sup>2</sup> Equivalenti tossici secondo le raccomandazioni dell’Organizzazione mondiale della sanità (OMS) a seguito di una consultazione di esperti nel 2005. Riferimento: Martin van den Berg et al. (2006) The 2005 World Health Organization Re-evaluation of Human and Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-like Compounds. Toxicological sciences 93(2):223-241. http://doi.org/10.1093/toxsci/kfl055. |  |
+| <sup>1</sup> Somma dei seguenti 16 composti PAH prioritari dell’EPA (Priority pollutants list): naftalina, acenaftilene, acenaftene, fluorene, fenantrene, antracene, fluorantene, pirene,<br>benzo(a)antracene, crisene, benzo(b)fluorantene, benzo(k)fluorantene, benzo(a)pirene,<br>indeno(1,2,3-cd)pirene, dibenz(a,h)antracene e benzo(ghi)perilene.<sup>2</sup> Equivalenti tossici secondo le raccomandazioni dell’Organizzazione mondiale della sanità (OMS) a seguito di una consultazione di esperti nel 2005. Riferimento: Martin van den Berg et al. (2006) The 2005 World Health Organization Re-evaluation of Human and Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-like Compounds. Toxicological sciences 93(2):223-241. http://doi.org/10.1093/toxsci/kfl055 . |  |
 
 ##### 2.2.1.9 Biostimolante delle piante PFC 6
 
@@ -3483,7 +3483,7 @@ Il tenore di inquinanti nel biostimolante delle piante non deve superare i segue
 |---|---|
 | Idrocarburi aromatici policiclici (PAH) | 4 milligrammi per chilogrammo di sostanza secca<sup>1</sup> |
 | Diossine (PCDD) e furani (PCDF) | 20 nanogrammi OMS<sub>2005</sub>-TEQ<sup>2</sup>per chilogrammo di sostanza secca |
-| <sup>1</sup> Somma dei seguenti 16 composti PAH prioritari dell’EPA (Priority pollutants list): naftalina, acenaftilene, acenaftene, fluorene, fenantrene, antracene, fluorantene, pirene, benzo(a)antracene, crisene, benzo(b)fluorantene, benzo(k)fluorantene, benzo(a)pirene, indeno(1,2,3-cd)pirene, dibenz(a,h)antracene e benzo(ghi)perilene.<sup>2</sup> Equivalenti tossici secondo le raccomandazioni dell’Organizzazione mondiale della sanità (OMS) a seguito di una consultazione di esperti nel 2005. Riferimento: Martin van den Berg et al. (2006) The 2005 World Health Organization Re-evaluation of Human and Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-like Compounds. Toxicological sciences 93(2):223-241. http://doi.org/10.1093/toxsci/kfl055. |  |
+| <sup>1</sup> Somma dei seguenti 16 composti PAH prioritari dell’EPA (Priority pollutants list): naftalina, acenaftilene, acenaftene, fluorene, fenantrene, antracene, fluorantene, pirene, benzo(a)antracene, crisene, benzo(b)fluorantene, benzo(k)fluorantene, benzo(a)pirene, indeno(1,2,3-cd)pirene, dibenz(a,h)antracene e benzo(ghi)perilene.<sup>2</sup> Equivalenti tossici secondo le raccomandazioni dell’Organizzazione mondiale della sanità (OMS) a seguito di una consultazione di esperti nel 2005. Riferimento: Martin van den Berg et al. (2006) The 2005 World Health Organization Re-evaluation of Human and Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-like Compounds. Toxicological sciences 93(2):223-241. http://doi.org/10.1093/toxsci/kfl055 . |  |
 
 <sup>4</sup> Le disposizioni di cui al capoverso 1 non si applicano ai concimi aziendali destinati ad essere utilizzati nella propria azienda né a quelli forniti da un’azienda detentrice di animali da reddito direttamente al consumatore finale. Sono fatte salve parimenti le disposizioni di cui all’articolo 10 OCon.
 
@@ -3515,7 +3515,7 @@ I compost e digestati presenti in un concime devono rispettare i valori limite d
 | Idrocarburi aromatici policiclici (PAH) | 25 milligrammi per chilogrammo di fosforo (P)<sup>1</sup> |
 | Bifenili policlorurati (PCB) | 0,5 milligrammi per chilogrammo di fosforo (P)<sup>2</sup> |
 | Diossine (PCDD) e furani (PCDF) | 120 nanogrammi OMC<sub>2005</sub>-TEQ per chilogrammo di fosforo (P)<sup>3</sup> |
-| <sup>1</sup> Somma dei seguenti 16 composti PAH prioritari dell’EPA (Priority pollutants list): naftalina, acenaftilene, acenaftene, fluorene, fenantrene, antracene, fluorantene, pirene, benzo(a)antracene, crisene, benzo(b)fluorantene, benzo(k)fluorantene, benzo(a)pirene, indeno(1,2,3-cd)pirene, dibenz(a,h)antracene e benzo(ghi)perilene.<sup>2</sup> Somma dei 7 isomeri secondo l’IRMM (Institute for Reference Materials and Measurements), IUPAC n<sup>.</sup> 28, 52, 101, 118, 138, 153 e 180<sup>3</sup> Equivalenti tossici secondo le raccomandazioni dell’Organizzazione mondiale della sanità (OMS) a seguito di una consultazione di esperti nel 2005. Riferimento: Martin van den Berg et al. (2006) The 2005 World Health Organization Re-evaluation of Human and Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-like Compounds. Toxicological sciences 93(2):223-241. http://doi.org/10.1093/toxsci/kfl055. |  |
+| <sup>1</sup> Somma dei seguenti 16 composti PAH prioritari dell’EPA (Priority pollutants list): naftalina, acenaftilene, acenaftene, fluorene, fenantrene, antracene, fluorantene, pirene, benzo(a)antracene, crisene, benzo(b)fluorantene, benzo(k)fluorantene, benzo(a)pirene, indeno(1,2,3-cd)pirene, dibenz(a,h)antracene e benzo(ghi)perilene.<sup>2</sup> Somma dei 7 isomeri secondo l’IRMM (Institute for Reference Materials and Measurements), IUPAC n<sup>.</sup> 28, 52, 101, 118, 138, 153 e 180<sup>3</sup> Equivalenti tossici secondo le raccomandazioni dell’Organizzazione mondiale della sanità (OMS) a seguito di una consultazione di esperti nel 2005. Riferimento: Martin van den Berg et al. (2006) The 2005 World Health Organization Re-evaluation of Human and Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-like Compounds. Toxicological sciences 93(2):223-241. http://doi.org/10.1093/toxsci/kfl055 . |  |
 
 ##### 2.2.2.3 Materiali di pirolisi e gassificazione (CMC 14)
 
@@ -3539,7 +3539,7 @@ I compost e digestati presenti in un concime devono rispettare i valori limite d
 | Idrocarburi aromatici policiclici (PAH) | 4 milligrammi per chilogrammo di sostanza secca<sup>1</sup> |
 | Bifenili policlorurati (PCB) | 0,2 milligrammi per chilogrammo di sostanza secca<sup>2</sup> |
 | Diossine (PCDD) e furani (PCDF) | 20 nanogrammi OMS<sub>2005</sub>-TEQ<sup>2</sup> per chilogrammo di sostanza secca<sup>3</sup> |
-| <sup>1</sup> Somma dei seguenti 16 composti PAH prioritari dell’EPA (Priority pollutants list): naftalina, acenaftilene, acenaftene, fluorene, fenantrene, antracene, fluorantene, pirene, benzo(a)antracene, crisene, benzo(b)fluorantene, benzo(k)fluorantene, benzo(a)pirene, indeno(1,2,3-cd)pirene, dibenz(a,h)antracene e benzo(ghi)perilene. <br>Determinazione mediante estrazione a reflusso di 2 ore con tuolene.<sup>2</sup> Somma dei 7 isomeri secondo l’IRMM (Institute for Reference Materials and Measurements), IUPAC n<sup>.</sup> 28, 52, 101, 118, 138, 153 e 180. <br>Determinazione mediante estrazione Soxhlet di 6 ore con tuolene o mediante estrazione con solvente accelerato.<sup>3</sup> Equivalenti tossici secondo le raccomandazioni dell’Organizzazione mondiale della sanità (OMS) a seguito di una consultazione di esperti nel 2005. Riferimento: Martin van den Berg et al. (2006) The 2005 World Health Organization Re-evaluation of Human and Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-like Compounds. Toxicological sciences 93(2):223-241. http://doi.org/10.1093/toxsci/kfl055. |  |
+| <sup>1</sup> Somma dei seguenti 16 composti PAH prioritari dell’EPA (Priority pollutants list): naftalina, acenaftilene, acenaftene, fluorene, fenantrene, antracene, fluorantene, pirene, benzo(a)antracene, crisene, benzo(b)fluorantene, benzo(k)fluorantene, benzo(a)pirene, indeno(1,2,3-cd)pirene, dibenz(a,h)antracene e benzo(ghi)perilene. <br>Determinazione mediante estrazione a reflusso di 2 ore con tuolene.<sup>2</sup> Somma dei 7 isomeri secondo l’IRMM (Institute for Reference Materials and Measurements), IUPAC n<sup>.</sup> 28, 52, 101, 118, 138, 153 e 180. <br>Determinazione mediante estrazione Soxhlet di 6 ore con tuolene o mediante estrazione con solvente accelerato.<sup>3</sup> Equivalenti tossici secondo le raccomandazioni dell’Organizzazione mondiale della sanità (OMS) a seguito di una consultazione di esperti nel 2005. Riferimento: Martin van den Berg et al. (2006) The 2005 World Health Organization Re-evaluation of Human and Mammalian Toxic Equivalency Factors for Dioxins and Dioxin-like Compounds. Toxicological sciences 93(2):223-241. http://doi.org/10.1093/toxsci/kfl055 . |  |
 
 ## 3 Utilizzazione
 
@@ -5312,7 +5312,7 @@ Per le pile incorporate nelle apparecchiature elettriche ed elettroniche si appl
 [^16]: Introdotta dall’all. n. 2 dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^17]: Nuovo testo giusta la cifra I n. 6 dell’O del 4 set. 2013 (Riorganizzazione del settore della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
 [^18]: Nuovo testo giusta l’all. 10 cifra II n. 5 dell’O del 20 ago. 2025 sui prodotti fitosanitari, in vigore dal 1° dic. 2025 (RU 2025 565).
-[^19]: Nuovo testo giusta l’all. 10 cifra II n. 5 dell’O del 20 ago. 2025 sui prodotti fitosanitari, in vigore dal 1° dic. 2025 (RU 2025 565).
+[^19]: Nuovo testo giusta l’all. 10 cifra II n. 5 dell’O del 20 ago. 2025 sui prodotti fitosanitari, in vigore dal 1° dic. 2025 (RU 2025 565). Correzione del 23 dic. 2025 (RU 2025 864).
 [^20]: Introdotto dalla cifra I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015 (RU 2015 2367).
 [^21]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015 (RU 2015 2367).
 [^22]: Introdotto dalla cifra I dell’O del 1° lug. 2015, in vigore dal 1° set. 2015 (RU 2015 2367).
@@ -5374,7 +5374,7 @@ Per le pile incorporate nelle apparecchiature elettriche ed elettroniche si appl
 [^78]: Cfr. nota al n. 1 cpv. 1.
 [^79]: RS 817.02
 [^80]: Regolamento (UE) 2023/1132 della Commissione, dell’8 giugno 2023, recante modifica del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio per quanto riguarda le sostanze cancerogene, mutagene o tossiche per la riproduzione soggette a restrizioni, versione della GU L 149 del 9.6.2023, pag. 49.
-[^81]: Direttiva 1999/45/CE del Parlamento europeo e del Consiglio, del 31 maggio 1999, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati membri relative alla classificazione, all’imballaggio e all’etichettatura dei preparati pericolosi, GU L 200 del 30.7.1999, pag. 1; modificata l’ultima volta dal regolamento (CE) n. 1272/2008, GU L 353 del 31.12.2008, pag. 1. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo http://eur-lex.europa.eu/.
+[^81]: Direttiva 1999/45/CE del Parlamento europeo e del Consiglio, del 31 maggio 1999, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati membri relative alla classificazione, all’imballaggio e all’etichettatura dei preparati pericolosi, GU L 200 del 30.7.1999, pag. 1; modificata l’ultima volta dal regolamento (CE) n. 1272/2008, GU L 353 del 31.12.2008, pag. 1. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo http://eur-lex.europa.eu/ .
 [^82]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato l’ultima volta dal regolamento (UE) n. 618/2012, GU L 179 dell’11.7.2012, pag. 3.
 [^83]: Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.8.1967, pag. 1; modificata l’ultima volta dalla direttiva 2009/2/CE, GU L 11 del 16.1.2009, pag. 6.
 [^84]: Cfr. nota al n. 1.
@@ -5386,7 +5386,7 @@ Per le pile incorporate nelle apparecchiature elettriche ed elettroniche si appl
 [^90]: RS 813.12
 [^91]: Valore limite addizionato per i seguenti PAH: Naftalina (n. CAS 91-20-3), Acenaftilene (208-96-8), Acenaftene (83-32-9), Fluorene (86-73-7), Fenantrene (85-01-8), Antracene (120-12-7), Fluorantene (206-44-0), Pirene (129-00-0), Benzo[a]antracene (56-55-3), Crisene (218-01-9), Benzo[b]fluorantene (205-99-2), Benzo[k]fluorantene (207-08-9), Benzo[a]pirene (50-32-8), Indeno[1,2,3-cd]pirene (193-39-5), Dibenzo[a,h]antracene (53-70-3) e Benzo[g,h,i]perilene (191-24-2).
 [^92]: Valore limite addizionato per i seguenti PAH: Naftalina (n. CAS 91-20-3), Acenaftilene (208-96-8), Acenaftene (83-32-9), Fluorene (86-73-7), Fenantrene (85-01-8), Antracene (120-12-7), Fluorantene (206-44-0), Pirene (129-00-0), Benzo[a]antracene (56-55-3), Crisene (218-01-9), Benzo[b]fluorantene (205-99-2), Benzo[k]fluorantene (207-08-9), Benzo[a]pirene (50-32-8), Indeno[1,2,3-cd]pirene (193-39-5), Dibenzo[a,h]antracene (53-70-3) e Benzo[g,h,i]perilene (191-24-2).
-[^93]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificata dal regolamento (CE) n. 453/2010 della Commissione del 20 maggio 2010, GU L 133 del 31.5.2010, pag. 1. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo www.cheminfo.ch.
+[^93]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificata dal regolamento (CE) n. 453/2010 della Commissione del 20 maggio 2010, GU L 133 del 31.5.2010, pag. 1. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo www.cheminfo.ch .
 [^94]: RS 817.02
 [^95]: Regolamento (UE) 2016/425 del Parlamento europeo e del Consiglio, del 9 marzo 2016, sui dispositivi di protezione individuale e che abroga la direttiva 89/686/CEE del Consiglio, versione della GU L 81 del 31.3.2016, pag. 51.
 [^96]: RS 812.21
@@ -5416,7 +5416,7 @@ Per le pile incorporate nelle apparecchiature elettriche ed elettroniche si appl
 [^120]: RS 813.11
 [^121]: International Nomenclature of Cosmetic Ingredients.
 [^122]: RS 813.12
-[^123]: GU L 104 dell’8/4/2004, pag. 1, modificato da ultimo dal regolamento (CE) n. 551/2009 della Commissione, del 25 giugno 2009 (GU L 164 del 26.6.2009, pag. 3). I testi degli atti giuridici dell’UE citati nel presente allegato possono essere ordinati contro pagamento o visionati gratuitamente presso l’Organo di notifica per i prodotti chimici, 3003 Berna, oppure consultati al sito internet www.cheminfo.ch.
+[^123]: GU L 104 dell’8/4/2004, pag. 1, modificato da ultimo dal regolamento (CE) n. 551/2009 della Commissione, del 25 giugno 2009 (GU L 164 del 26.6.2009, pag. 3). I testi degli atti giuridici dell’UE citati nel presente allegato possono essere ordinati contro pagamento o visionati gratuitamente presso l’Organo di notifica per i prodotti chimici, 3003 Berna, oppure consultati al sito internet www.cheminfo.ch .
 [^124]: International Union of Pure and Applied Chemistry.
 [^125]: International Nomenclature of Cosmetic Ingredients.
 [^126]: Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio, del 30 novembre 2009, sui prodotti cosmetici, GU L 342 del 22.12.2009, pag. 59; modificato da ultimo dal regolamento (UE) n. 358/2014, GU L 107 del 10.4.2014, pag. 5.
@@ -5488,7 +5488,7 @@ Per le pile incorporate nelle apparecchiature elettriche ed elettroniche si appl
 [^192]: Direttiva 75/324/CEE del Consiglio del 20 mag. 1975 per il ravvicinamento delle legislazioni degli Stati membri relative agli aerosol, GU L 147 del 9.6.1975, pag. 40; modificata l’ultima volta dal regolamento (CE) n. 219/2009, GU L 87 del 31.3.2009, pag. 109.
 [^193]: RS 814.318.142.1
 [^194]: RS 734.27
-[^195]: Direttiva 2012/19/UE del Parlamento europeo e del Consiglio, del 4 luglio 2012, sui rifiuti di apparecchiature elettriche ed elettroniche, GU L 197 del 24.7.12, pag. 38. I testi degli atti giuridici dell’UE menzionati in questo allegato possono essere consultati sul sito www.cheminfo.ch.
+[^195]: Direttiva 2012/19/UE del Parlamento europeo e del Consiglio, del 4 luglio 2012, sui rifiuti di apparecchiature elettriche ed elettroniche, GU L 197 del 24.7.12, pag. 38. I testi degli atti giuridici dell’UE menzionati in questo allegato possono essere consultati sul sito www.cheminfo.ch .
 [^196]: Direttiva 2006/66/CE del Parlamento europeo e del Consiglio, del 6 settembre 2006, relativa a pile e accumulatori e ai rifiuti di pile e accumulatori e che abroga la direttiva 91/157/CEE, GU L 266 del 26.9.2006, pag. 1; modificata da ultimo dalla direttiva 2008/103/CE, GU L 327 del 5.12.2008, pag. 7.
 [^197]: Regolamento (UE) n. 1103/2010 della Commissione, del 29 novembre 2010, che stabilisce, secondo la direttiva 2006/66/CE del Parlamento europeo e del Consiglio, norme relative all’etichettatura indicante la capacità di pile e accumulatori portatili secondari (ricaricabili) e per autoveicoli, GU L 313 del 30.11.2010, pag. 3.
 [^198]: RS 814.610
@@ -5497,7 +5497,7 @@ Per le pile incorporate nelle apparecchiature elettriche ed elettroniche si appl
 [^201]: Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.8.1967, pag. 1; modificata l’ultima volta dalla direttiva 2009/2/CE, GU L 11 del 16.1.2009, pag. 6.
 [^202]: RS 817.02
 [^203]: Direttiva 69/493/CEE del Consiglio, del 15 dicembre 1969, sul ravvicinamento delle legislazioni degli Stati membri relative al vetro cristallo, GU L 326 del 29.12.1969, pag. 36; modificata da ultimo dalla direttiva 2006/96/CE, GU L 363 del 20.12.2006, pag. 81.
-[^204]: GU L 365 del 31.12.1994, pag. 10. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo www.cheminfo.ch.
+[^204]: GU L 365 del 31.12.1994, pag. 10. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo www.cheminfo.ch .
 [^205]: Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000, relativa ai veicoli fuori uso, versione della GU L 269 del 21.10.2000, pag. 34.
 [^206]: Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, componenti ed entità tecniche destinati a tali veicoli («direttiva quadro»), GU L 263 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento (UE) 2015/45, GU L 9 del 15.1.2015, pag. 1.
 [^207]: Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000, relativa ai veicoli fuori uso, GU L 269 del 21.10.2000, pag. 34; modificata da ultimo dalla direttiva delegata (UE) 2023/544, GU L 73 del 10.3.2023, pag. 5.
