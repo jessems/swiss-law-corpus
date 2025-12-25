@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.32"
 title: "Kantonaler Richtplan, Richtplankarte"
 lang: "de"
-version: "2025-07-11"
-source: "https://www.lexfind.ch/tolv/256457/de"
+version: "2025-12-26"
+source: "https://www.lexfind.ch/tolv/259455/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21527"
 format: "pdf"
 ---
@@ -61,7 +61,7 @@ Wildtierkorridor
 
 Bewegungsachse regional/überregional
 
-Teilkarte M 4.2: Langfristiges Kantonsstrassennetz
+Teilkarte M 4.3: Langfristiges Kantonsstrassennetz
 
 Massstab 1:150'000
 
@@ -83,12 +83,10 @@ Hauptnetz
 
 Kantonaler Richtplan
 Richtplankarte
-Kantonsratsbeschlüsse bis: 3. Juli 2025
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 3. Juli 2025*
+Kantonsratsbeschlüsse bis: 18. Dezember 2025
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 3. Juli 2025
 
 C
-
-* ausgenommen Kapitel S. 2.1, Siedlungsbegrenzungslinie Unterägeri
 
 D
 D
@@ -150,6 +148,8 @@ Velobahn
 
 Freizeitnetz
 
+Veloweg geplant
+
 Risch
 
 Oberägeri
@@ -166,8 +166,6 @@ E
 1 230 000
 
 Kanton Zug
-
-Ausgangslage
 
 Richtplaninhalt
 
@@ -303,16 +301,6 @@ J
 
 24
 
-Amt für Raum und Verkehr
-
-Siedlung
-
-G
-
-S
-
-G
-
 25
 
 K
@@ -339,23 +327,21 @@ L
 
 M 4.2/3 National-/Kantonsstrasse (offene Strecke / Tunnel)
 
-O
-
-O
-
-Landschaft
-
-F
-
-M 4.4/5 Bahnverkehr/Grob- und Mittelverteiler (offene Strecke / Tunnel)
-
-Mobilität
-
-F
-
-M 4.4/5 Bahnhof/Station / Abstellanlage
-
 P
+
+M 4.3
+
+Tunnelportal Kantonsstrasse
+
+M 4.4/5
+
+Bahnverkehr/Grob- und Mittelverteiler (offene Strecke / Tunnel)
+
+M 4.4/5
+
+Bahnhof/Station / Abstellanlage
+
+M 4.6
 
 Busverkehr/Feinverteiler, u.a. auf Eigentrassee
 
@@ -423,19 +409,27 @@ E 15
 
 Raumfreihaltung Erdverlegung Hochspannungsleitung (Stollen)
 
-M
+E 15
+
+Gewässerstrecke, für die Nutzung von Wasserkraft geeignet
+
+E 15
+
+Kraftwerk
 
 P
 
-M 4.6
+1 220 000
+
+1 220 000
+
+Q
 
 Q
 
 R
 
 R
-
-1
 
 2
 
@@ -454,16 +448,21 @@ S
 
 S
 
-T
-
-T
-
 Wanderweg geplant
 
-Daten der Nachbarkantone (Stand 2013): © Kantone Aargau, Luzern, Schwyz, Zürich
-Die dargestellten Inhalte der Nachbarkantone dienen zur Information und entsprechen sinngemäss etwa den Bezeichnungen
-in der Richtplankarte des Kantons Zug. Die genauen Definitionen sind den kantonalen und regionalen Richtplänen der Nachbarkantone zu entnehmen. Die Richtplaninhalte der Nachbarkantone sind nicht vollständig dargestellt.
-Alle Angaben ohne Gewähr.
+T
+
+M
+
+O
+
+E
+
+O
+
+1
+
+T
 
 Kartendaten: SMR25, SMR100; reproduziert mit Bewilligung von swisstopo (BA100134).
 
@@ -511,7 +510,7 @@ V
 
 1000
 
-© Amt für Raum und Verkehr | Druckdatum 03.12.2025| wa
+© Amt für Raum und Verkehr | Druckdatum 02.03.2026| wa
 
 5
 
@@ -561,18 +560,30 @@ V
 
 24
 
+Siedlung
+
+Ausgangslage
+
+Amt für Raum und Verkehr
+
+S
+
+G
+
 25
+
+Landschaft
+
+G
+
+Mobilität
+
+F
+
+Ver- und Entsorgung
+
+F
 
 2000
 
 3000m
-
-E
-
-Q
-
-Ver- und Entsorgung
-
-1 220 000
-
-1 220 000
