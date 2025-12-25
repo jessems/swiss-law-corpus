@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.31"
 title: "Kantonaler Richtplan, Richtplantext"
 lang: "de"
-version: "2025-07-11"
-source: "https://www.lexfind.ch/tolv/256456/de"
+version: "2025-12-26"
+source: "https://www.lexfind.ch/tolv/259456/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21522"
 format: "pdf"
 ---
@@ -13,9 +13,8 @@ BGS 711.31
 
 Kantonaler Richtplan
 Richtplantext
-Kantonsratsbeschlüsse bis: 3. Juli 2025
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 3. Juli 2025*
-* ausgenommen Kapitel S 2.1 Siedlungsbegrenzungslinie Unterägeri
+Kantonsratsbeschlüsse bis: 18. Dezember 2025
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 3. Juli 2025
 
 Amt für Raum und Verkehr
 
@@ -29,10 +28,9 @@ T +41 41 594 54 80
 info.arv@zg.ch
 
 Stand der Nachführung:
-Kantonsratsbeschlüsse bis 3. Juli 2025
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis 3. Juli 2025 (ausgenommen ist das
-Kapitel S 2.1 Siedlungsbegrenzungslinie Unterägeri)
-Erstellt am 3. Dezember 2025
+Kantonsratsbeschlüsse bis 18. Dezember 2025
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis 3. Juli 2025
+Erstellt am 2. März 2026
 
 Vorwort
 Im Januar 2004 beschloss der Zuger Kantonsrat den kantonalen Richtplan (Kantonsratsbeschluss
@@ -2430,18 +2428,18 @@ Planungsgrundsätze
 Mobilität.
 
 Richtplankarte
-Teilkarte M 4.2
+Teilkarte M 4.3
 
 Richtplankarte
 Teilkarte M 4.6
 
 Richtplankarte
-Teilkarten M 4.9
+Teilkarte M 4.9
 
 2. Die Infrastruktur im Kanton Zug basiert auf folgenden Hauptnetzen des motorisierten und
 öffentlichen Verkehrs:
 2.1 Das Nationalstrassennetz als Hauptverteilnetz und das heutige Kantonsstrassennetz
-ergänzt mit den Umfahrungen Unterägeri und Zug.
+ergänzt mit der Umfahrung Unterägeri.
 2.2 Das Schienennetz mit den im Sachplan Verkehr festgesetzten Ausbauten bis 2035 (Zimmerbergbasistunnel II mit den Ausbauten zwischen Litti und Rotkreuz).
 2.3 Das Netz des Feinverteilers für den öffentlichen Verkehr.
 2.4 Unter Berücksichtigung der Sachpläne des Bundes findet eine umfassende Prüfung aller
@@ -2571,6 +2569,8 @@ Der Kanton setzt sich beim Bund und dem Kanton Schwyz für die Realisierung des 
 
 M 4.3
 
+Teilkarte M 4.3
+
 Kantonsstrassen
 
 M 4.3.1
@@ -2645,21 +2645,13 @@ Neubau Umfahrung Unterägeri
 
 5.1
 
-Der Kanton sichert die Räume für die Umfahrung mit Baulinien.
+Bis spätestens 2032 unterbreitet der Regierungsrat dem Kantonsrat einen Antrag zur Weiterentwicklung der
 
-5.2
+Zwischenergebnis
 
-Mit dem Abschluss des Bauprojekts werden die folgenden Strassen an die Gemeinde abgetreten:
-- KS 381 Zuger- und Seestrasse vom Anschluss Umfahrung Neuägeri–Anschluss Umfahrung Theresiaplatz
+N 14 & O 16
 
-Festsetzung
-
-2
-
-N 14–
-O 16
-
-an die Gemeinde Unterägeri.
+Verkehrsinfrastruktur im Ägerital. Zwischenzeitlich sichert der Kanton die Räume für die Portale in Unterägeri. Der Kanton bezieht die betroffenen Gemeinden Unterägeri und Oberägeri ein.
 
 6
 
@@ -2698,23 +2690,15 @@ Bund und die betroffenen Gemeinden sowie die betroffenen Grundeigentümerschafte
 
 Neubau Umfahrung Zug
 
+Zwischenergebnis
+
+L 10
+
 8.1
 
-Der Kanton sichert die Räume für die Umfahrung mit Baulinien.
-
-Festsetzung
-
-2
-
-K 10–L 11
-
-8.2
-
-Mit dem Abschluss des Bauprojekts werden die folgenden Strassen abgetreten oder durch den Kanton übernommen:
-- KS 25 Chamerstrasse von Aabachstrasse bis Vorstadt und Alpenstrasse/Bundesplatz/Bahnhofstrasse/
-Vorstadt/Neugasse/Grabenstrasse und Artherstrasse von Casino bis Tunnelportal an die Gemeinde Zug;
-- KS 381 Ägeristrasse von Kolinplatz bis Kreisel Talacher an die Gemeinden Zug und Baar.
-- Der Kanton übernimmt die Gubelstrasse von Baarerstrasse bis Aabachstrasse.
+Bis spätestens 2032 unterbreitet der Regierungsrat dem Kantonsrat einen Antrag zur Weiterentwicklung der
+Verkehrsinfrastruktur in der Stadt Zug. Zwischenzeitlich sichert der Kanton den Raum für das Südportal im
+Gebiet Frauensteinmatt. Der Kanton bezieht die betroffenen Gemeinden ein.
 
 M 4.4
 
@@ -3066,7 +3050,7 @@ Angebot
 1. Das neue Velowegnetz ist räumlich abgestimmt und wird festgesetzt. Kleinräumige Anpassungen, welche die Netzfunktion nicht tangieren, brauchen keine Anpassung des Richtplans.
 
 Richtplankarte
-Teilkarten M 4.9
+Teilkarte M 4.9
 
 2. Der Kanton Zug realisiert und vervollständigt in Zusammenarbeit mit den Gemeinden das
 festgesetzte Velowegnetz etappenweise bis 2042.
@@ -3671,10 +3655,48 @@ Der Kanton und die Gemeinden setzen sich für den Erhalt und die Steigerung der 
 bestehenden Wasserkraftwerke ein. Bei einer Steigerung der Leistung der Wasserkraftwerke sind
 die Interessen des Natur- und Landschaftsschutzes und des Gewässerschutzes angemessen zu
 berücksichtigen.
+E 15.3.2
+Folgende Gewässerstrecken sind für die Nutzung der Wasserkraft geeignet und werden in den
+Richtplan aufgenommen (Stand 2024):
+Nr.
+1
+
+Gemeinde
+Baar, Menzingen
+
+Gewässername
+Lorze (KW 2–Fassung Herrenmatt)
+
+Stand
+Festsetzung
+
+Gemeinde
+Baar
+
 E 15.4
+
+Vorhaben
+KW Lorzentobel
+
+Richtplankarte E 15
+
+Planquadrat
+K 14–L 14
+
+E 15.3.3
+Folgende Vorhaben werden in den Richtplan aufgenommen:
+Nr.
+1
 
 Richtplantext
 Kap. L 5, L 7, L 8
+
+Richtplankarte E 15
+Stand
+Festsetzung
+
+Planquadrat
+J 13
 
 Windkraft
 
@@ -3690,6 +3712,9 @@ a. Eingliederung in die Landschaft;
 b. Auswirkungen auf Mensch und Umwelt;
 c. Windpotential und Einspeisemöglichkeiten.
 Mit einer optimalen Wahl des kleinräumigen Standortes sind allfällige Auswirkungen zu minimieren.
+
+51
+
 E 15.5
 
 Gasleitungen
@@ -3701,9 +3726,6 @@ ist die Festsetzung im Richtplan vor der Erteilung der Plangenehmigung durchzuf�
 Verfahren sind zu koordinieren.
 E 15.5.2
 Bei Rohrleitungen von weniger als 5 bar Betriebsdruck koordiniert der Kanton das Bewilligungsverfahren mit der allfälligen Anpassung des Richtplanes.
-
-51
-
 E 15.5.3
 Eine Anpassung des Richtplanes benötigen nur übergeordnete Leitungen. Das Betriebsnetz für
 die Haushaltungen braucht keinen Richtplaneintrag.
@@ -3751,7 +3773,7 @@ Die Grundzüge der räumlichen Entwicklung und die verschiedenen Beschlüsse des
 P 1.2
 
 Richtplankarte
-Teilkarte G 1.1
+Teilkarte G 9
 
 Gremium für die Agglomeration Zug
 
