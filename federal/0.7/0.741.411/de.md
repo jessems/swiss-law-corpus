@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Übereinkommen vom 20. März 1958 der Vereinten Nationen über die Annahme harmonisierter technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Regelungen erteilt wurden (mit R und Anhängen)"
 lang: "de"
-version: "2025-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20250706/de/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20250706-de-xml.xml"
+version: "2025-12-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20251227/de/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20251227-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **2017**5085
 
 Abgeschlossen in Genf am 20. März 1958 <br>Geändert am 10. November 1967 <br>Von der Bundesversammlung genehmigt um 15. März 1973[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 29. Juni 1973 <br>In Kraft getreten für die Schweiz am 28. August 1973 <br>Änderungen angenommen am 18. August 1994 <br>In Kraft getreten am 16. Oktober 1995 <br>Änderungen angenommen am 25. September 2015 <br>In Kraft getreten am 14. September 2017
 
-(Stand am 6. Juli 2025)
+(Stand am 27. Dezember 2025)
 
 *Präambel*
 
@@ -628,7 +628,7 @@ Anhang 5
 
 2. Die in der sicheren Internetdatenbank gespeicherten Dokumente umfassen mindestens die in der jeweiligen UN-Regelung festgelegten Unterlagen. Diese beinhalten Dokumente, mit denen den Vertragsparteien Genehmigungen, Erweiterungen, Versagungen bzw. Zurücknahmen von Genehmigungen angezeigt werden bzw. die definitive Einstellung der Produktion eines Typs von Radfahrzeugen, Ausrüstungsgegenständen oder Teilen nach der UN-Regelung mitgeteilt wird.
 
-3. Sind die Typengenehmigungen für Radfahrzeuge, Ausrüstungsgegenstände oder Teile in der sicheren Internetdatenbank gespeichert, können die durch UN-Regelungen vorgeschriebenen Genehmigungszeichen durch eine eindeutige Kennung, einen sogenannten Unique Identifier (UI), dem das Symbol vorangestellt wird, ersetzt werden, sofern die UN-Regelungen nichts anderes vorschreiben. Die Unique Identifier werden automatisch durch die Datenbank generiert.
+3. Sind die Typengenehmigungen für Radfahrzeuge, Ausrüstungsgegenstände oder Teile in der sicheren Internetdatenbank gespeichert, können die nach den betreffenden UN-Regelungen vorgeschriebenen Genehmigungszeichen durch eine eindeutige Kennung, einen sogenannten Unique Identifier (UI), dem das Symbol vorangestellt wird, ersetzt werden, sofern dies in den genannten UN-Regelungen ausdrücklich festgelegt und diese Möglichkeit in der sicheren Internetdatenbank vorgesehen ist. Die UI werden automatisch durch die Datenbank generiert.
 
 4. Alle Vertragsparteien, die eine UN-Regelung anwenden, erhalten unter Nutzung des Unique Identifier Zugang zu den in der Datenbank enthaltenen Informationen zur betreffenden UN-Regelung und werden so zu den massgeblichen Informationen bezüglich der jeweiligen Genehmigung(en) geleitet.
 

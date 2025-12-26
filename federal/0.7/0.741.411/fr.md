@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accord du 20 mars 1958 concernant l'adoption de règlements techniques harmonisé de l'ONU applicables aux véhicules à roues, aux équipements et pièces susceptibles d'être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces règlements (avec règlements et annexes)"
 lang: "fr"
-version: "2025-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20250706/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20250706-fr-xml.xml"
+version: "2025-12-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20251227/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20251227-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>concernant l’adoption de Règlements techniques harmonisés de l’O
 
 Conclu à Genève le 20 mars 1958<br>Amendé le 10 novembre 1967<br>Approuvé par l’Assemblée fédérale le 15 mars 1973[^1]<br>Instrument d’adhésion déposé par la Suisse le 29 juin 1973<br>Entré en vigueur pour la Suisse le 28 août 1973<br>Amendements adoptés le 18 août 1994<br>Entrés en vigueur le 16 octobre 1995<br>Amendements adoptés le 25 septembre 2015<br>Entrés en vigueur le 14 septembre 2017
 
-(État le 6 juillet 2025)
+(État le 27 décembre 2025)
 
 *Préambule*
 
@@ -624,7 +624,7 @@ Annexe 5
 
 2. Parmi les documents stockés dans la base de données en ligne sécurisée doivent figurer au moins les documents spécifiés dans chaque Règlement de l’ONU, à savoir les documents informant les Parties contractantes d’une homologation, d’une extension, d’un refus ou d’un retrait d’homologation, ou encore d’un arrêt définitif de la production d’un type de véhicule, d’un équipement ou d’une pièce conformément audit Règlement.
 
-3. Si les homologations de type applicable à un véhicule à roues, un équipement ou une pièce sont enregistrées dans la base de données en ligne sécurisée de la CEE, les marques d’homologation requises en vertu du Règlement de l’ONU peuvent être remplacées par un identifiant unique (UI) précédé du symbol (sauf dispositions contraires dans le Règlement). Cet identifiant unique doit être produit automatiquement par le logiciel de la base de données.
+3. Si les homologations de type applicables à un véhicule à roues, un équipement ou une pièce sont enregistrées dans la base de données en ligne sécurisée, les marques d’homologation requises au titre des Règlements ONU concernés peuvent être remplacées par un identifiant unique (UI) précédé du symbole <sub>[Bild]</sub>, si cela est explicitement spécifié dans lesdits Règlements ONU et sous réserve que cette possibilité soit offerte dans la base de données en ligne sécurisée. Cet identifiant unique doit être produit automatiquement par le logiciel de la base de données.
 
 4. Toutes les Parties contractantes appliquant un Règlement de l’ONU doivent avoir accès, au moyen de l’identifiant unique, à l’information concernant ce Règlement qui est enregistrée dans la base de données. Elles auront ainsi accès à l’information pertinente concernant une ou plusieurs homologations.
 
