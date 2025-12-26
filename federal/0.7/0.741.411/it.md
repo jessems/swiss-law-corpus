@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accordo del 20 marzo 1958 concernente l'adozione di regolamenti tecnici armonizzati delle Nazioni Unite per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni concesse sulla base di tali regolamenti delle Nazioni Unite (con R e All.)"
 lang: "it"
-version: "2025-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20250706/it/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20250706-it-xml.xml"
+version: "2025-12-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20251227/it/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20251227-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>concernente l’adozione di regolamenti tecnici armonizzati delle Naz
 
 Conchiuso a Ginevra il 20 marzo 1958<br>Emendato il 10 novembre 1967<br>Approvato dall’Assemblea federale il 15 marzo 1973[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 29 giugno 1973<br>Entrato in vigore per la Svizzera il 28 agosto 1973<br>Emendamenti adottati il 18 agosto 1994<br>Entrata in vigore il 16 ottobre 1995<br>Emendamenti adottati il 25 settembre 2015<br>Entrata in vigore il 14 settembre 2017
 
-(Stato 6 luglio 2025)
+(Stato 27 dicembre 2025)
 
 *Preambolo*
 
@@ -624,7 +624,7 @@ Allegato 5
 
 2. Nella banca dati online protetta sono archiviati almeno i documenti specificati nei singoli regolamenti ONU. Essi comprendono la documentazione con la quale si comunicano alle Parti contraenti l’omologazione, l’estensione, il rifiuto o la revoca dell’omologazione oppure la cessazione definitiva della produzione di un tipo di veicolo a ruote, equipaggiamento o pezzo in virtù del regolamento ONU.
 
-3. Se le omologazioni di tipo applicabili a veicoli a ruote, equipaggiamenti o pezzi sono archiviate nella banca dati online protetta, salvo indicazioni contrarie contenute nei regolamenti ONU, le marche di omologazione richieste da questi ultimi possono essere sostituite con un identificatore unico, preceduto dal simbolo . L’identificatore unico è generato automaticamente dalla banca dati.
+3. Se le omologazioni di tipo applicabili a veicoli a ruote, equipaggiamenti o pezzi sono archiviate nella banca dati online protetta, le marche di omologazione richieste a titolo dei regolamenti ONU interessati possono essere sostituite con un identificatore unico preceduto dal simbolo <sub>[Bild]</sub>, se esplicitamente previsto nei regolamenti ONU in questione e a condizione che tale possibilità sia offerta nella banca dati online protetta. L’identificatore unico è generato automaticamente dalla banca dati.
 
 4. Tutte le Parti contraenti che applicano un regolamento ONU devono avere accesso alle informazioni concernenti tale regolamento contenute nella banca dati utilizzando l’identificatore unico, con il quale è dato accesso alle informazioni rilevanti in merito alle omologazioni in questione.
 
