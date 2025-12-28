@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.140"
 title: "Grossratsbeschluss über den kantonalen Richtplan"
 lang: "de"
-version: "2025-10-30"
-source: "https://www.lexfind.ch/tolv/256115/de"
+version: "2025-12-29"
+source: "https://www.lexfind.ch/tolv/256902/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1544"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 713.140
 
 Grossratsbeschluss über den kantonalen Richtplan
-Vom 20. September 2011 (Stand 30. Oktober 2025)
+Vom 20. September 2011 (Stand 29. Dezember 2025)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 79 der Kantonsverfassung sowie § 9 Abs. 4 des Gesetzes über Raum entwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1),
@@ -129,6 +129,7 @@ Beschluss
 11.06.2024
 10.09.2024
 26.08.2025
+09.09.2025
 
 Inkrafttreten
 26.12.2011
@@ -188,11 +189,13 @@ Inkrafttreten
 28.10.2024
 27.04.2025
 30.10.2025
+29.12.2025
 
 Element
 Erlass
 Anhang 01
 Anhang 01
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -306,6 +309,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2011/6-13
@@ -365,6 +369,7 @@ AGS Fundstelle
 2024/08-03
 2025/02-03
 2025/06-12
+2025/08-07
 
 3
 
@@ -375,6 +380,7 @@ Element
 Erlass
 Anhang 01
 Anhang 01
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -490,6 +496,7 @@ Beschluss
 11.06.2024
 10.09.2024
 26.08.2025
+09.09.2025
 
 Inkrafttreten
 26.12.2011
@@ -549,12 +556,14 @@ Inkrafttreten
 28.10.2024
 27.04.2025
 30.10.2025
+29.12.2025
 
 Änderung
 Erstfassung
 eingefügt
 aufgehoben
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -667,9 +676,10 @@ AGS Fundstelle
 2024/08-03
 2025/02-03
 2025/06-12
+2025/08-07
 
 713.140
-Anhang 1) (Stand 30. Oktober 2025)
+Anhang 1) (Stand 29. Dezember 2025)
 
 Anpassungen des kantonalen Richtplans
 AGS 2012/1-2
@@ -729,6 +739,7 @@ AGS 2024/01-06
 AGS 2024/08-03
 AGS 2025/02-03
 AGS 2025/06-12
+AGS 2025/08-07
 
 Anhang zum Grossratsbeschluss über den kantonalen Richtplan vom 20. September 2011
 (SAR 713.140)
