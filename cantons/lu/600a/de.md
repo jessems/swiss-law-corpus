@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249255/de"
+version: "2025-12-31"
+source: "https://www.lexfind.ch/tolv/259594/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11784"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Steuerung der Finanzen und
 Leistungen
 (FLV)
-vom 17. Dezember 2010 (Stand 1. Januar 2025)
+vom 17. Dezember 2010 (Stand 31. Dezember 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9 Absatz 1, 20f Absatz 2, 20h Absatz 3, 20i Absatz 5, 23 Absatz 2,
@@ -1032,17 +1032,19 @@ Der in der Erfolgsrechnung des Jahres n ausgewiesene Staatssteuerertrag setzt si
 Die zu veranlagenden und in der Erfolgsrechnung n auszuweisenden Staatssteuern setzen sich zusammen aus
 a. * den im Jahr n den natürlichen und juristischen Personen für die Steuerperiode n in
 Rechnung gestellten Einkommens-, Vermögens-, Gewinn- und Kapitalsteuern,
-b. * den in den Jahren n+1 bis n+4 zu erwartenden Nach- und Rückträgen für die Steuerperiode n,
-bbis. * allfälligen Korrekturen der in den Jahresrechnungen n–3 bis n–1 vorgenommenen
-Schätzungen der erwarteten Nach- und Rückträge,
-c.
-der Differenz zwischen den in der Jahresrechnung n–4 berücksichtigten Nachund Rückträgen für die Steuerperiode n–4 und den tatsächlichen Nach- und Rückträgen für die Steuerperiode n–4 in den Jahren n–3 bis n,
-d. * den tatsächlichen Nach- und Rückträgen für Steuerperioden vor dem Jahr n–4,
+b. * den in den Jahren n+1 bis n+3 zu erwartenden Nach- und Rückträgen für die Steuerperiode n,
+bbis. * …
+c. * der Differenz zwischen den in der Jahresrechnung n–3 berücksichtigten Nachund Rückträgen für die Steuerperiode n–3 und den tatsächlichen Nach- und Rückträgen für die Steuerperiode n–3 in den Jahren n–2 bis n,
+d. * den tatsächlichen Nach- und Rückträgen für Steuerperioden vor dem Jahr n–3,
 e. * den im Jahr n in Rechnung gestellten Nach- und Strafsteuern sowie den Sondersteuern auf Kapitalauszahlungen.
 3
-Die gemäss Absatz 2b zu erwartenden Nach- und Rückträge für die Steuerperiode n ergeben sich aus dem Durchschnitt der tatsächlichen Nach- und Rückträge in den Jahren
-n–7 bis n. Die zu erwartenden Nach- und Rückträge sind tiefer anzusetzen, wenn das geschätzte Wachstum des nationalen Bruttoinlandprodukts im Jahr n mindestens 0,5 Prozentpunkte unter dem Durchschnitt der Jahre n–8 bis n–1 liegt. Ist infolge Änderungen
-des Steuergesetzes oder der Staatssteuereinheiten mit einer erheblichen Ab- oder Zunahme der Nach- und Rückträge zu rechnen, sind diese entsprechend anzupassen. *
+Die gemäss Absatz 2b zu erwartenden Nach- und Rückträge für die Steuerperiode n
+werden als relativer Zuschlag in Bezug auf die gemäss Absatz 2a ausgewiesenen Erträge
+berechnet. Die Höhe dieses Zuschlagswertes entspricht dem Medianwert des relativen
+Verhältnisses von effektiven Nachträgen zu den Einnahmen der Kalenderjahre aus sechs
+Steuerperioden der Vergangenheit. Ist aufgrund von Änderungen des Steuergesetzes mit
+einer erheblichen Ab- oder Zunahme der Nach- und Rückträge zu rechnen, können diese
+entsprechend angepasst werden. *
 
 § 53
 
@@ -1155,6 +1157,14 @@ Equity-Methode konsolidiert.
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
 
+§ 59 *
+
+Übergangsbestimmung zur Änderung vom 18. März 2025
+Beim Ausweis der Staatssteuererträge in der Erfolgsrechnung gemäss § 52 werden im
+ersten Jahresabschluss nach dem Inkrafttreten der Änderung vom 18. März 2025 die bestehenden Abgrenzungen der Jahre n−4 und n−3 gleichzeitig aufgelöst und die bestehenden Abgrenzungen der Jahre n−2 und n−1 in Absprache mit der Finanzkontrolle auf ihre
+Werthaltigkeit überprüft.
+1
+
 Nr. 600a
 
 21
@@ -1207,19 +1217,20 @@ Titel 2.6
 § 52 Abs. 1
 § 52 Abs. 2, a.
 § 52 Abs. 2, b.
+§ 52 Abs. 2, b.
 § 52 Abs. 2, bbis.
+§ 52 Abs. 2, bbis.
+§ 52 Abs. 2, c.
+§ 52 Abs. 2, d.
 § 52 Abs. 2, d.
 § 52 Abs. 2, e.
 § 52 Abs. 3
+§ 52 Abs. 3
 § 53 Abs. 2
 § 55 Abs. 1, f.
+§ 59
 Anhang 1
 Anhang 1
-Anhang 1
-Anhang 2
-Anhang 2
-Anhang 2
-Anhang 2
 
 Beschlussdatum
 17.12.2010
@@ -1268,19 +1279,20 @@ Beschlussdatum
 27.09.2022
 27.09.2022
 15.12.2015
+18.03.2025
 15.12.2015
+18.03.2025
+18.03.2025
 27.09.2022
+18.03.2025
 27.09.2022
 15.12.2015
+18.03.2025
 30.04.2013
 19.12.2017
+18.03.2025
 19.12.2017
 27.09.2022
-10.12.2024
-21.05.2013
-27.11.2015
-23.05.2023
-10.12.2024
 
 Inkrafttreten
 01.01.2011
@@ -1329,19 +1341,20 @@ Inkrafttreten
 01.11.2022
 01.11.2022
 31.12.2015
+31.12.2025
 31.12.2015
+31.12.2025
+31.12.2025
 01.11.2022
+31.12.2025
 01.11.2022
 31.12.2015
+31.12.2025
 01.06.2013
 30.12.2017
+31.12.2025
 30.12.2017
 01.11.2022
-01.01.2025
-01.08.2013
-01.01.2016
-01.09.2023
-01.01.2025
 
 Änderung
 Erstfassung
@@ -1390,17 +1403,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+aufgehoben
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 aufgehoben
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
 
@@ -1451,23 +1465,61 @@ G 2013 187
 G 2022-054
 G 2022-054
 G 2015 369
+G 2025-028
 G 2015 369
+G 2025-028
+G 2025-028
 G 2022-054
+G 2025-028
 G 2022-054
 G 2015 369
+G 2025-028
 G 2013 187
 G 2017-119
+G 2025-028
 G 2017-119
 G 2022-054
+
+22
+Element
+Anhang 1
+Anhang 2
+Anhang 2
+Anhang 2
+Anhang 2
+
+Nr. 600a
+Beschlussdatum
+10.12.2024
+21.05.2013
+27.11.2015
+23.05.2023
+10.12.2024
+
+Inkrafttreten
+01.01.2025
+01.08.2013
+01.01.2016
+01.09.2023
+01.01.2025
+
+Änderung
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+Fundstelle G
 G 2024-098
 G 2013 266
 G 2015 348
 G 2023-061
 G 2024-098
 
-22
-
 Nr. 600a
+
+23
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1530,6 +1582,7 @@ Beschlussdatum
 10.12.2024
 10.12.2024
 10.12.2024
+18.03.2025
 
 Inkrafttreten
 01.01.2011
@@ -1591,6 +1644,7 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2025
+31.12.2025
 
 Element
 Erlass
@@ -1652,6 +1706,7 @@ Anhang 2
 § 41 Abs. 1
 Anhang 1
 Anhang 2
+§ 52 Abs. 2, b.
 
 Änderung
 Erstfassung
@@ -1713,6 +1768,7 @@ geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+geändert
 
 Fundstelle G
 G 2010 371
@@ -1774,10 +1830,44 @@ G 2023-079
 G 2024-098
 G 2024-098
 G 2024-098
+G 2025-028
+
+24
+Beschlussdatum
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
+18.03.2025
 
 Nr. 600a
+Inkrafttreten
+31.12.2025
+31.12.2025
+31.12.2025
+31.12.2025
+31.12.2025
 
-23
+Element
+§ 52 Abs. 2, bbis.
+§ 52 Abs. 2, c.
+§ 52 Abs. 2, d.
+§ 52 Abs. 3
+§ 59
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+
+Fundstelle G
+G 2025-028
+G 2025-028
+G 2025-028
+G 2025-028
+G 2025-028
 
 Nr. 600a-A1
 
