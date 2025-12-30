@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.11"
 title: "Vollzugsverordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/229433/de"
+version: "2025-12-31"
+source: "https://www.lexfind.ch/tolv/256915/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32145"
 format: "pdf"
 ---
@@ -13,13 +13,14 @@ format: "pdf"
 Vollzugsverordnung
 zum Gesundheitsgesetz
 (Gesundheitsverordnung, GesV)
-vom 3. Februar 2009 (Stand 1. Januar 2020)
+vom 3. Februar 2009 (Stand 31. Dezember 2025)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 21–
 23, 40, 62, 78 und 91 des Gesetzes vom 30. Mai 2007 zur Erhaltung
 und Förderung der Gesundheit (Gesundheitsgesetz, GesG)1),
 beschliesst:
+
 1 Berufe im Gesundheitswesen
 1.1 Bewilligungspflichtige Berufe
 § 1
@@ -235,8 +236,8 @@ SR 811.21
 
 Voraussetzungen
 
-Eine Bewilligung als weiterer Leistungserbringer gemäss KVG 15) erhält,
-wer die in der Verordnung über die Krankenversicherung (KVV) 16) genannten Voraussetzungen erfüllt.
+Eine Bewilligung als weiterer Leistungserbringer gemäss KVG15) erhält,
+wer die in der Verordnung über die Krankenversicherung (KVV)16) genannten Voraussetzungen erfüllt.
 1
 
 1.4.3 Weitere Berufe mit besonderem Gefährdungspotenzial
@@ -506,8 +507,8 @@ Nachweis über den Einsatz von fachlich hinreichend ausgebildetem Personal;
 Pläne der Räumlichkeiten und Einrichtungen unter Angabe der
 beabsichtigten Nutzung;
 4.
-bei den Organisationen und Einrichtungen gemäss KVG 18) ist das
-Genügen der Anforderungen gemäss KVV 19) schriftlich nachzuweisen.
+bei den Organisationen und Einrichtungen gemäss KVG18) ist das
+Genügen der Anforderungen gemäss KVV19) schriftlich nachzuweisen.
 1
 
 2
@@ -529,7 +530,9 @@ SR 832.102
 Meldung von Änderungen
 
 Jede Änderung der Voraussetzungen, unter denen die Bewilligung erteilt wurde, ist der Bewilligungsinstanz binnen 30 Tagen zu melden.
-Dies gilt insbesondere für wesentliche Änderungen der Betriebsräumlichkeiten und -einrichtungen, Schliessung und Wiedereröffnung der Institution, Handänderungen und Wechsel der fachtechnisch verantwortlichen Person.
+Dies gilt insbesondere für wesentliche Änderungen der Betriebsräumlichkeiten und -einrichtungen sowie des Betriebskonzepts, Schliessung
+und Wiedereröffnung der Institution, Handänderungen und Wechsel der
+fachtechnisch verantwortlichen Person. *
 1
 
 2.2 Spezielle Bewilligungsvoraussetzungen
@@ -656,8 +659,7 @@ Mengen.
 2
 
 Apothekerinnen und Apotheker dürfen im Bereich der Gesundheitsvorsorge klinisch-chemische Analysen mittels Kapillarblutentnahmen sowie
-unblutige Körperfunktionsmessungen durchführen, sofern sie in der
-Lage sind, die bezeichneten Tätigkeiten nach dem aktuellen Stand der
+unblutige Körperfunktionsmessungen durchführen, sofern sie in der Lage sind, die bezeichneten Tätigkeiten nach dem aktuellen Stand der
 Wissenschaft auszuführen. Die Bewilligung hierzu ist in der Berufsausübungsbewilligung enthalten. Bei pathologischen Werten ist die Kundschaft auf die nötige ärztliche Beurteilung hinzuweisen.
 3
 
@@ -839,7 +841,7 @@ Heimapotheken dürfen Heilmittel nicht direkt an Patientinnen und Patienten abge
 Meldepflicht
 
 Spitäler und Heime, die keine Spital- oder Heimapotheke führen,
-sondern lediglich Heilmittel für ihre Patientinnen und Patienten verwalten oder auf ärztliches Rezept hin in einer öffentlichen Apotheke beschaffen, haben diese Tätigkeit gemäss Art. 23 GesG 22) der Bewilligungsinstanz zu melden.
+sondern lediglich Heilmittel für ihre Patientinnen und Patienten verwalten oder auf ärztliches Rezept hin in einer öffentlichen Apotheke beschaffen, haben diese Tätigkeit gemäss Art. 23 GesG22) der Bewilligungsinstanz zu melden.
 1
 
 2.3.4 Privatapotheken
@@ -847,7 +849,7 @@ sondern lediglich Heilmittel für ihre Patientinnen und Patienten verwalten oder
 
 Verantwortung
 
-Die Abgabe von Heilmitteln in Privatapotheken gemäss Art. 84 GesG 23)
+Die Abgabe von Heilmitteln in Privatapotheken gemäss Art. 84 GesG23)
 hat unter der unmittelbaren Aufsicht und Verantwortung der Medizinalperson zu erfolgen.
 1
 
@@ -1093,7 +1095,7 @@ Vollzug weiterer ihnen vom Kanton übertragenen Aufgaben.
 
 Gebühren
 
-Die Gebühren richten sich nach der Gebührengesetzgebung 35).
+Die Gebühren richten sich nach der Gebührengesetzgebung35).
 
 § 48a *
 
@@ -1166,6 +1168,7 @@ A 1949, 564
 20
 
 711.11
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -1457,9 +1460,20 @@ eingefügt
 
 A 2019, 2218
 
+02.09.2025
+
+31.12.2025
+
+§ 24 Abs. 1
+
+geändert
+
+2025-034
+
 21
 
 711.11
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -1660,6 +1674,16 @@ A 2019, 2218
 totalrevidiert
 
 A 2019, 2218
+
+§ 24 Abs. 1
+
+02.09.2025
+
+31.12.2025
+
+geändert
+
+2025-034
 
 Titel 2.2a
 
