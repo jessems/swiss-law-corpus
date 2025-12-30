@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/742.1/versions/1284/show_as_json"
+version: "2025-12-31"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.1/versions/1409/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12283"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Einführungsgesetz<br>zum Bundesgesetz über die Krankenversicherung \*
 
 (Krankenversicherungsgesetz, kKVG)
 
-vom 25.10.2006 (Stand 01.07.2024)
+vom 25.10.2006 (Stand 31.12.2025)
 
 Der Landrat von Nidwalden,
 
-gestützt auf Art. 28 und 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG)[^1],
+gestützt auf Art. 28 und 60 Abs. 1 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG)[^1], \*
 
 beschliesst:
 
@@ -380,7 +380,8 @@ beschliesst:
 <sup>2</sup> Der Regierungsrat bestimmt:
 
 - 1. bei ambulanten Pflegeleistungen der Pflegefachpersonen sowie der Organisationen der Krankenpflege und Hilfe zu Hause für jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a–c KLV[^18] eine Norm-Pflegetaxe. Die Vergütung richtet sich nach dem Zeitaufwand;
-- 2. bei ambulanten Pflegeleistungen der Pflegeheime, die als Organisationen der Krankenpflege und Hilfe zu Hause anerkannt sind, für jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a–c KLV eine Norm-Pflegetaxe, die nicht höher als 90 Prozent derjenigen gemäss Ziff. 1 sein darf. Die Vergütung richtet sich nach dem Zeitaufwand;
+- 2. \* bei ambulanten Pflegeleistungen der Pflegeheime, die als Organisationen der Krankenpflege und Hilfe zu Hause anerkannt sind, für jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a–c KLV eine Norm-Pflegetaxe, die nicht höher als 85 Prozent derjenigen gemäss Ziff. 1 sein darf. Die Vergütung richtet sich nach dem Zeitaufwand;
+- 2a. \* bei ambulanten Pflegeleistungen, die durch Organisationen der Krankenpflege und Hilfe zu Hause erbracht werden, bei denen Pflegende zum Einsatz kommen, die im selben Haushalt wie die versicherte Person leben oder deren Angehörige sind, für Leistungen gemäss Art. 7 Abs. 2 lit. c KLV eine Norm-Pflegetaxe, die nicht höher als 70 Prozent derjenigen gemäss Ziff. 1 sein darf. Die Vergütung richtet sich nach dem Zeitaufwand;
 - 3. bei ambulanten Pflegeleistungen der Pflegefachpersonen sowie der Organisationen der Krankenpflege und Hilfe zu Hause für jede zuschlagsberechtigte Leistung eine Taxe; der Regierungsrat kann in einer Verordnung für bestimmte Leistungen nicht pauschalisierte Vergütungen (Einzelvergütungen) vorsehen, wenn dies sachlich notwendig ist.
 
 <sup>3</sup> Die Pflegefachpersonen sowie Organisationen der Krankenpflege und Hilfe zu Hause dürfen für ambulante Pflegeleistungen keine die Pflegetaxe übersteigenden Vergütungen in Rechnung stellen.
@@ -397,7 +398,7 @@ beschliesst:
 
 ###### Art. 28k \* 3. Verfahren
 
-<sup>1</sup> Die Leistungserbringer haben der Direktion ihre Kostenrechnung und Leistungsstatistik einzureichen. Die Organisationen der Krankenpflege und Hilfe zu Hause sowie die Pflegefachpersonen können einen Antrag zur Höhe der Norm-Pflegetaxe stellen. Der Regierungsrat legt den Termin für die Einreichung in einer Verordnung fest.
+<sup>1</sup> Die Leistungserbringer haben dem Amt ihre Kostenrechnung und Leistungsstatistik einzureichen. Die Organisationen der Krankenpflege und Hilfe zu Hause sowie die Pflegefachpersonen können einen Antrag zur Höhe der Norm-Pflegetaxe stellen. Der Regierungsrat legt den Termin für die Einreichung in einer Verordnung fest. \*
 
 <sup>2</sup> Der Regierungsrat legt jeweils spätestens drei Monate vor Beginn des Kalenderjahres die Höhe der Pflegetaxe und der Zuschläge mittels Verfügung fest.
 
@@ -405,20 +406,22 @@ beschliesst:
 
 <sup>4</sup> Die Rechtsmittel gegen den Entscheid über die Höhe der Pflegetaxe und der Zuschläge haben keine aufschiebende Wirkung, sofern diese durch die Rechtsmittelinstanz oder dessen Präsidium nicht gewährt wird.
 
-###### Art. 28l \* Beiträge an Pflegeleistungen 1. Geltendmachung, Erlöschen des Anspruchs
+###### Art. 28l \* Beiträge an Pflegeleistungen 1. Verfahren \*
 
-<sup>1</sup> Will die versicherte Person Beiträge an die Kosten der Pflegeleistungen in Anspruch nehmen, hat sie beim Amt einen Antrag zu stellen.
+<sup>1</sup> Der Regierungsrat regelt das Verfahren zur Abrechnung und Auszahlung der Beiträge an die Kosten der Pflegeleistungen in einer Verordnung. \*
 
-<sup>2</sup> Die Verwirkung des Anspruchs auf Rückvergütung der Pflegeleistungen richtet sich nach den Bestimmungen des ATSG[^19].
+<sup>2</sup> Er kann vorsehen, dass die versicherten Personen beziehungsweise die Leistungserbringer beim Kanton einen Antrag auf Gewährung von Beiträgen stellen müssen. Die Antragspflicht kann auf bestimmte Personengruppen beschränkt sein. \*
 
-###### Art. 28m \* 2. Verfahren
+<sup>3</sup> Die Abrechnung erfolgt über eine elektronische Kommunikationsplattform, wenn der Regierungsrat dies in einer Verordnung vorsieht. \*
 
-<sup>1</sup> Der Regierungsrat regelt in einer Verordnung insbesondere:
+<sup>4</sup> Die elektronische Kommunikationsplattform hat den Datenschutz sowie die Informationssicherheit zu gewährleisten. Es ist insbesondere sicherzustellen, dass die Personendaten: \*
 
-- 1. die Antragsstellung durch die versicherte Person;
-- 2. die Rechnungsstellung und die Abrechnung durch die Leistungserbringer;
-- 3. den Zeitpunkt und die Form des Entscheids über kantonale Beiträge durch das Amt;
-- 4. die Auszahlung der kantonalen Beiträge.
+- 1. nur den mit der Durchführung, der Kontrolle und der Beaufsichtigung der Durchführung der Pflegefinanzierung betrauten Organen zugänglich gemacht werden;
+- 2. durch angemessene organisatorische und technische Massnahmen gegen unbefugte Bearbeitung geschützt werden.
+
+###### Art. 28m \* 2. Erlöschen, Rückerstattung \*
+
+<sup>1</sup> Das Erlöschen des Anspruchs auf Beiträge an Pflegeleistungen sowie die Rückerstattung unrechtmässig bezogener Beiträge richtet sich nach den Bestimmungen des ATSG[^19]. \*
 
 ###### Art. 28n \* Führungsinstrumente
 
@@ -510,6 +513,10 @@ beschliesst:
 
 <sup>2</sup> Pflegeleistungen, die vor der Festlegung erbracht werden, sind gestützt auf provisorische Pflegetaxen zu vergüten.
 
+###### Art. 38c \* Übergangsbestimmung zur Änderung vom 9. April 2025
+
+<sup>1</sup> Die neuen Höchstansätze bei den Norm-Taxen gemäss Art. 28i Abs. 2 und 2a sind erstmals im ersten Kalenderjahr nach Inkrafttreten der Änderung vom 9. April 2025 anwendbar.
+
 ###### Art. 39 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
@@ -598,6 +605,22 @@ A 2006, 1761; A 2007, 5
 | 29.03.2023 | 01.07.2023 | Titel 3.3 | eingefügt | 2023-022 |
 | 29.03.2023 | 01.07.2023 | Art. 9b | eingefügt | 2023-022 |
 | 24.04.2024 | 01.07.2024 | Art. 5 Abs. 1, 8. | eingefügt | 2024-018 |
+| 09.04.2025 | 31.12.2025 | Ingress | geändert | 2025-038 |
+| 09.04.2025 | 31.12.2025 | Art. 28i Abs. 2, 2. | geändert | 2025-038 |
+| 09.04.2025 | 31.12.2025 | Art. 28i Abs. 2, 2a. | eingefügt | 2025-038 |
+| 09.04.2025 | 31.12.2025 | Art. 28k Abs. 1 | geändert | 2025-038 |
+| 09.04.2025 | 31.12.2025 | Art. 28l | Titel geändert | 2025-038 |
+| 09.04.2025 | 31.12.2025 | Art. 28l Abs. 1 | geändert | 2025-038 |
+| 09.04.2025 | 31.12.2025 | Art. 28l Abs. 2 | geändert | 2025-038 |
+| 09.04.2025 | 31.12.2025 | Art. 28l Abs. 3 | eingefügt | 2025-038 |
+| 09.04.2025 | 31.12.2025 | Art. 28l Abs. 4 | eingefügt | 2025-038 |
+| 09.04.2025 | 31.12.2025 | Art. 28m | Titel geändert | 2025-038 |
+| 09.04.2025 | 31.12.2025 | Art. 28m Abs. 1 | geändert | 2025-038 |
+| 09.04.2025 | 31.12.2025 | Art. 28m Abs. 1, 1. | aufgehoben | 2025-038 |
+| 09.04.2025 | 31.12.2025 | Art. 28m Abs. 1, 2. | aufgehoben | 2025-038 |
+| 09.04.2025 | 31.12.2025 | Art. 28m Abs. 1, 3. | aufgehoben | 2025-038 |
+| 09.04.2025 | 31.12.2025 | Art. 28m Abs. 1, 4. | aufgehoben | 2025-038 |
+| 09.04.2025 | 31.12.2025 | Art. 38c | eingefügt | 2025-038 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -605,6 +628,7 @@ A 2006, 1761; A 2007, 5
 |---|---|---|---|---|
 | Erlass | 25.10.2006 | 01.01.2007 | Erstfassung | A 2006, 1761; A 2007, 5 |
 | Erlasstitel | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1093, 1575 |
+| Ingress | 09.04.2025 | 31.12.2025 | geändert | 2025-038 |
 | Art. 2 Abs. 3 | 04.09.2013 | 01.01.2014 | geändert | A 2013, 1462, 1931 |
 | Art. 4 Abs. 1, 2. | 19.10.2011 | 31.12.2011 | aufgehoben | A 2011, 1357; A 2012, 100 |
 | Art. 4 Abs. 1, 3. | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1093, 1575 |
@@ -656,12 +680,26 @@ A 2006, 1761; A 2007, 5
 | Art. 28h | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
 | Art. 28h | 21.10.2020 | 01.01.2021 | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
 | Art. 28i | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 28i Abs. 2, 2. | 09.04.2025 | 31.12.2025 | geändert | 2025-038 |
+| Art. 28i Abs. 2, 2a. | 09.04.2025 | 31.12.2025 | eingefügt | 2025-038 |
 | Art. 28j | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
 | Art. 28k | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
+| Art. 28k Abs. 1 | 09.04.2025 | 31.12.2025 | geändert | 2025-038 |
 | Art. 28l | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
 | Art. 28l | 21.10.2020 | 01.01.2021 | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
+| Art. 28l | 09.04.2025 | 31.12.2025 | Titel geändert | 2025-038 |
+| Art. 28l Abs. 1 | 09.04.2025 | 31.12.2025 | geändert | 2025-038 |
+| Art. 28l Abs. 2 | 09.04.2025 | 31.12.2025 | geändert | 2025-038 |
+| Art. 28l Abs. 3 | 09.04.2025 | 31.12.2025 | eingefügt | 2025-038 |
+| Art. 28l Abs. 4 | 09.04.2025 | 31.12.2025 | eingefügt | 2025-038 |
 | Art. 28m | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
 | Art. 28m | 21.10.2020 | 01.01.2021 | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
+| Art. 28m | 09.04.2025 | 31.12.2025 | Titel geändert | 2025-038 |
+| Art. 28m Abs. 1 | 09.04.2025 | 31.12.2025 | geändert | 2025-038 |
+| Art. 28m Abs. 1, 1. | 09.04.2025 | 31.12.2025 | aufgehoben | 2025-038 |
+| Art. 28m Abs. 1, 2. | 09.04.2025 | 31.12.2025 | aufgehoben | 2025-038 |
+| Art. 28m Abs. 1, 3. | 09.04.2025 | 31.12.2025 | aufgehoben | 2025-038 |
+| Art. 28m Abs. 1, 4. | 09.04.2025 | 31.12.2025 | aufgehoben | 2025-038 |
 | Art. 28n | 21.10.2020 | 01.01.2021 | eingefügt | A 2020, 2109, 2456; 2021, 124 |
 | Art. 28n | 21.10.2020 | 01.01.2021 | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
 | Art. 28o | 21.10.2020 | 01.01.2021 | eingefügt | A 2020, 2109, 2456; 2021, 124 |
@@ -679,6 +717,7 @@ A 2006, 1761; A 2007, 5
 | Titel 8 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1093, 1575 |
 | Art. 38a | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
 | Art. 38b | 21.10.2020 | 01.01.2021 | eingefügt | A 2020, 2109, 2456; 2021, 124 |
+| Art. 38c | 09.04.2025 | 31.12.2025 | eingefügt | 2025-038 |
 
 [^1]: SR 832.10
 [^2]: SR 832.10
