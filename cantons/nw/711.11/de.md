@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.11"
 title: "Vollzugsverordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/711.11/versions/756/show_as_json"
+version: "2025-12-31"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/711.11/versions/1404/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32145"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Gesundheitsgesetz
 
 (Gesundheitsverordnung, GesV)
 
-vom 03.02.2009 (Stand 01.01.2020)
+vom 03.02.2009 (Stand 31.12.2025)
 
 Der Regierungsrat von Nidwalden,
 
@@ -261,7 +261,7 @@ beschliesst:
 
 ###### § 24 Meldung von Änderungen
 
-<sup>1</sup> Jede Änderung der Voraussetzungen, unter denen die Bewilligung erteilt wurde, ist der Bewilligungsinstanz binnen 30 Tagen zu melden. Dies gilt insbesondere für wesentliche Änderungen der Betriebsräumlichkeiten und ‑einrichtungen, Schliessung und Wiedereröffnung der Institution, Handänderungen und Wechsel der fachtechnisch verantwortlichen Person.
+<sup>1</sup> Jede Änderung der Voraussetzungen, unter denen die Bewilligung erteilt wurde, ist der Bewilligungsinstanz binnen 30 Tagen zu melden. Dies gilt insbesondere für wesentliche Änderungen der Betriebsräumlichkeiten und ‑einrichtungen sowie des Betriebskonzepts, Schliessung und Wiedereröffnung der Institution, Handänderungen und Wechsel der fachtechnisch verantwortlichen Person. \*
 
 ## 2.2 Spezielle Bewilligungsvoraussetzungen
 
@@ -598,6 +598,7 @@ A 2009, 201
 | 10.12.2019 | 01.01.2020 | § 19a | totalrevidiert | A 2019, 2218 |
 | 10.12.2019 | 01.01.2020 | § 45a | eingefügt | A 2019, 2218 |
 | 10.12.2019 | 01.01.2020 | § 48b | eingefügt | A 2019, 2218 |
+| 02.09.2025 | 31.12.2025 | § 24 Abs. 1 | geändert | 2025-034 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -622,6 +623,7 @@ A 2009, 201
 | § 18 | 10.12.2019 | 01.01.2020 | aufgehoben | A 2019, 2218 |
 | § 19 Abs. 3 | 10.12.2019 | 01.01.2020 | aufgehoben | A 2019, 2218 |
 | § 19a | 10.12.2019 | 01.01.2020 | totalrevidiert | A 2019, 2218 |
+| § 24 Abs. 1 | 02.09.2025 | 31.12.2025 | geändert | 2025-034 |
 | Titel 2.2a | 16.12.2014 | 01.01.2015 | eingefügt | A 2014, 2365 |
 | § 26a | 16.12.2014 | 01.01.2015 | eingefügt | A 2014, 2365 |
 | § 26b | 16.12.2014 | 01.01.2015 | eingefügt | A 2014, 2365 |
