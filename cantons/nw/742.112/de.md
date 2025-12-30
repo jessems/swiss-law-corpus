@@ -3,698 +3,188 @@ jurisdiction: "NW"
 number: "742.112"
 title: "Verordnung zur Pflegefinanzierung"
 lang: "de"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245501/de"
+version: "2025-12-31"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.112/versions/1405/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13518"
-format: "pdf"
+format: "lexwork"
 ---
 
 742.112
-Verordnung
-zur Pflegefinanzierung
+
+Verordnung<br>zur Pflegefinanzierung
+
 (Pflegefinanzierungsverordnung, PFV)
-vom 21. Dezember 2010 (Stand 1. September 2024)
+
+vom 02.09.2025 (Stand 31.12.2025)
 
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 28i,
-28k, 28m und 37 des Einführungsgesetzes vom 25. Oktober 2006 zum
-Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)1), *
+
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 28i, 28j, 28k, 28l, 28p und 37 des Einführungsgesetzes vom 25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)[^1],
+
 beschliesst:
 
-1 Beiträge an Pflegeleistungen
-§ 1
+# 1 Beiträge an Pflegeleistungen
 
-Information
+## 1.1 Allgemeine Bestimmungen
 
-Das Amt informiert die Bevölkerung periodisch über die kantonalen
-Beiträge. *
-1
+###### § 1 Information
 
-§ 2
+<sup>1</sup> Das Amt informiert die Bevölkerung regelmässig über die kantonalen Beiträge an die Kosten von Pflegeleistungen.
 
-Antrag
+###### § 2 Kostenübernahmezusicherung 1. Gesuch
 
-Die versicherte Person hat den Antrag für kantonale Beiträge auf dem
-amtlichen Formular beim Amt einzureichen. *
-1
+<sup>1</sup> Versicherte Personen, die Beiträge für Pflegeleistungen in einem ausserkantonalen Pflegeheim in Anspruch nehmen wollen, haben vorgängig ein Gesuch um Kostenübernahme beim Amt einzureichen.
 
-Das Amt kontrolliert den Wohnsitz der versicherten Person, prüft den
-Antrag auf Vollständigkeit und veranlasst die notwendigen Ergänzungen.
-2
+<sup>2</sup> Das Amt kann von anderen versicherten Personen ein Gesuch um Kostenübernahme verlangen, wenn dies zur Beurteilung des Anspruchs erforderlich erscheint.
 
-§ 3
+<sup>3</sup> Das Gesuch ist auf dem amtlichen Formular einzureichen.
 
-Grundsatzentscheid bei Abweisung
+###### § 3 2. Entscheid
 
-Wird der Antrag abgewiesen, ist der antragsstellenden Person ein
-formloser Entscheid zuzustellen. Auf Verlangen der betroffenen Person
-eröffnet das Amt seinen Entscheid in Form einer Verfügung.
-1
+<sup>1</sup> Das Amt prüft insbesondere den Wohnsitz der versicherten Person und bei interkantonalen Verhältnissen die massgebenden Pflegetaxen.
 
-2
+<sup>2</sup> Es erlässt eine formlose Kostenübernahmezusicherung. Auf Verlangen der versicherten Person eröffnet das Amt die Kostenübernahmezusicherung in Form einer Verfügung.
 
-Die Leistungserbringer sind über den Entscheid zu informieren.
+<sup>3</sup> Die Leistungserbringer sind über die Kostenübernahmezusicherung zu informieren.
 
-1)
+###### § 4 Rechnungsstellung 1. Grundsatz
 
-NG 742.1
+<sup>1</sup> Die kantonalen Beiträge an die Kosten der Pflegeleistungen sind beim Amt monatlich in Rechnung zu stellen.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Die Rechnungsstellung erfolgt grundsätzlich durch die Leistungserbringer. Die versicherten Personen können eigenständig Rechnung stellen, wenn für den jeweiligen Leistungserbringer das System Tiers garant gilt.
 
-1
+###### § 5 2. elektronische Abwicklung durch Leistungserbringer
 
-742.112
-§ 4
+<sup>1</sup> Die Leistungserbringer haben die Rechnungsstellung über eine elektronische Kommunikationsplattform abzuwickeln.
 
-Rechnungsstellung
+<sup>2</sup> Das Amt legt in Richtlinien fest, welche Vorgaben die Leistungserbringer bei der Nutzung der elektronischen Kommunikationsplattform zu beachten haben.
 
-Der Leistungserbringer stellt den kantonalen Beitrag der versicherten
-Person in Rechnung.
-1
+<sup>3</sup> Das Amt kann auf begründete Anfrage hin die Leistungserbringer ermächtigen, die Rechnung nach Vorgabe des Amtes in anderer Form einzureichen.
 
-Er stellt den kantonalen Beitrag direkt beim Amt in Rechnung, wenn:
-1.
-die Krankenversicherer und die Leistungserbringer das System
-Tiers payant vereinbart haben; oder
-2.
-die versicherte Person auf dem Antragsformular den Leistungserbringer mit dem Inkasso der kantonalen Beiträge beauftragt hat.
-2
+###### § 6 3. Verbesserung von Mängeln
 
-Einzelvergütungen sind durch diejenige Person, welche die zuschlagsberechtigte Leistung bezahlt hat, beim Amt in Rechnung zu stellen. *
-3
+<sup>1</sup> Ist die Rechnungsstellung fehlerhaft, fordert das Amt formlos zur Verbesserung auf.
 
-§ 4a *
+<sup>2</sup> Es kann bei Bedarf eine Verfügung erlassen.
 
-Zuschlagsberechtigte Leistungen
-1. Zuschläge mit Taxen *
+###### § 7 Auszahlung, Weiterleitung und Rückzahlung von Beiträgen
 
-Zuschlagsberechtigte Leistungen, die gestützt auf eine pauschalisierte
-Taxe vergütet werden, sind: *
-1.
-die Pflege von akut oder chronisch kranken, behinderten und
-sterbenden Minderjährigen;
-2.
-die Pflegeleistungen bis 30 Minuten (Kurzeinsatz).
-1
+<sup>1</sup> Das Amt zahlt die Beiträge an die rechnungsstellende Person aus, wenn die Rechnung ordnungsgemäss eingereicht wurde und die Anspruchsvoraussetzungen erfüllt sind.
 
-Bei ambulanten Pflegeleistungen der Pflegeheime, die als Organisationen der Krankenpflege und Hilfe zu Hause anerkannt sind, wird kein Zuschlag gemäss Abs. 1 Ziff. 2 entrichtet.
-2
+<sup>2</sup> Leistungserbringer, denen kantonale Beiträge ausbezahlt wurden und die dem System tiers garant unterstehen, haben die Beiträge der versicherten Person weiterzugeben. Anderenfalls erlässt das Amt gegenüber dem Leistungserbringer eine Rückerstattungsverfügung.
 
-Die Direktion führt die zuschlagsberechtigten Leistungen in einer
-Richtlinie aus.
-3
+<sup>3</sup> Zahlen die Krankenversicherer für Leistungen, die dem Kanton in Rechnung gestellt wurden, keine Beiträge aus, hat dies die rechnungsstellende Person spätestens mit der nächsten Rechnungsstellung dem Amt zu melden. Das Amt verlangt bereits ausbezahlte Beiträge zurück. Es kann Kontrollen durchführen und bei den versicherten oder rechnungsstellenden Personen Abrechnungen der Krankenversicherer einfordern.
 
-§ 4b *
+###### § 8 Abweisung
 
-2. Einzelverfügungen2)
+<sup>1</sup> Das Amt informiert die versicherte Person und den Leistungserbringer, wenn kein Anspruch auf Beiträge besteht.
 
-Für Kosten für Mittel und Gegenstände besteht ein Anspruch auf eine
-Einzelvergütung, wenn:
-1.
-sie vom Arzt verordnet wurden;
-2.
-sie im Rahmen von Pflegeleistungen der Pflegefachperson oder
-der Organisation der Krankenpflege und Hilfe zu Hause verwendet wurden;
-3.
-sie eine Produktegruppe gemäss der Mittel- und GegenständeListe3) betreffen, deren Produkte in der Regel direkt an der Patientin oder am Patienten angebracht oder verwendet werden;
-4.
-mit dem Gesuch um Einzelvergütung die Bezahlung der Kosten
-glaubhaft gemacht wird; und
-1
+<sup>2</sup> Es eröffnet auf Verlangen hin der versicherten Person eine anfechtbare Verfügung und informiert den Leistungserbringer.
 
-2)
-3)
-
-2
-
-befristet bis 30. September 2021
-SR 832.112.31 (Anhang 2)
-
-742.112
-5.
-
-der Leistungserbringer die Einhaltung der Ziff. 1-3 schriftlich bestätigt.
-
-Die Direktion bezeichnet die anerkannten Produktegruppen gemäss
-Abs. 1 Ziff. 3 in einer Richtlinie.
-2
-
-§ 5
-
-Pflegeleistungen der Pflegeheime
-1. Abrechnung
-
-Die Pflegeheime reichen beim Amt eine Abrechnung je versicherte
-Person und Kalenderjahr mit insbesondere folgenden Angaben ein:
-1.
-Personalien;
-2.
-Wohnsitzgemeinde;
-3.
-Anzahl Pflegetage im Pflegeheim je Pflegebedarfsstufe;
-4.
-Pflegetaxe je Pflegebedarfsstufe;
-5.
-Beiträge des Krankenversicherers an die Pflegeleistungen;
-6.
-Beiträge der versicherten Person je Pflegetag;
-7.
-auszurichtende Beiträge des Kantons an die Pflegeleistungen.
-1
-
-§ 6
-
-2. Entscheid
-
-Das Amt entscheidet über die Beiträge:
-1.
-je Kalenderjahr gestützt auf die Abrechnung gemäss § 5, wenn
-eine Voraussetzung gemäss § 4 Abs. 2 erfüllt ist;
-2.
-je Monat gestützt auf die durch die versicherte Person eingereichte Abrechnung des Krankenversicherers und die Rechnung des
-Leistungserbringers.
-1
-
-Es stellt der versicherten Person einen formlosen Entscheid zu. Diese
-kann den Erlass einer Verfügung verlangen.
-2
-
-§ 7
-
-3. Auszahlung
-
-Das Amt leistet an die Pflegeheime quartalsweise Akontozahlungen für
-die kantonalen Beiträge und gestützt auf den Entscheid gemäss § 6
-Abs. 1 Ziff. 1 eine jährliche Schlusszahlung.
-1
-
-Im Falle von § 4 Abs. 1 zahlt das Amt die Beiträge gestützt auf den
-Entscheid gemäss § 6 Abs. 1 Ziff. 2 an die versicherte Person.
-2
-
-3
-
-742.112
-§ 8
-
-Pflegeleistungen der Pflegefachpersonen sowie der
-Organisationen der Krankenpflege und Hilfe zu Hause
-1. Abrechnung
-
-Die Pflegefachpersonen sowie die Organisationen der Krankenpflege
-und Hilfe zu Hause reichen beim Amt eine Abrechnung je versicherte
-Person mit insbesondere folgenden Angaben ein:
-1.
-Personalien;
-2.
-Wohnsitzgemeinde;
-3. * erbrachte Pflegeleistungen und zuschlagsberechtigte Leistungen
-in Minuten je Tag nach Art der Leistung;
-4.
-Pflegetaxe je Art der Leistung;
-5.
-voraussichtliche Beiträge des Krankenversicherers an die Pflegeleistungen;
-6.
-Beiträge der versicherten Person je Pflegetag;
-7.
-voraussichtlich auszurichtende kantonale Beiträge an die Pflegeleistungen.
-1
+###### § 9 Rückerstattung an die versicherte Person
 
-Die ärztlichen Anordnungen sind jeweils der ersten Abrechnung nach
-erfolgter Bedarfsabklärung beizulegen.
-2
+<sup>1</sup> Die versicherte Person, die für Pflegeleistungen am selben Pflegetag neben der Kostenbeteiligung gemäss Art. 64 KVG[^2] insgesamt mehr als 20 Prozent des höchsten vom Bundesrat festgelegten Pflegebeitrages bezahlte, hat Anspruch auf Rückerstattung durch den Kanton.
 
-Die Abrechnung ist je Monat einzureichen. Das Amt bestimmt die Pflegefachpersonen sowie die Organisationen der Krankenpflege und Hilfe
-zu Hause, welche die Abrechnung je Kalenderjahr einzureichen haben.
-3
+<sup>2</sup> Der Antrag auf Rückerstattung ist mit folgenden Unterlagen beim Amt einzureichen:
 
-Für Einzelvergütungen für zuschlagsberechtigte Leistungen können
-die Leistungserbringer mit Zustimmung des Amtes monatlich Sammelabrechnungen für mehrere versicherte Personen einreichen. *
-4
+- 1. rechtskräftige Abrechnungen des Krankenversicherers;
+- 2. Abrechnungen der Leistungserbringer.
 
-§ 9
+<sup>3</sup> Das Amt entscheidet über die Rückerstattung je Kalenderjahr. Der Entscheid stützt sich auf die rechtskräftigen Abrechnungen des Krankenversicherers.
 
-2. Entscheid
+<sup>4</sup> Es stellt der versicherten Person einen formlosen Entscheid zu. Diese kann den Erlass einer Verfügung verlangen.
 
-Das Amt hat je Abrechnung einen formlosen Entscheid zu erlassen.
-Die versicherte Person kann eine Verfügung verlangen. *
-1
+## 1.2 Pflegeheime
 
-Zu Einzelvergütungen für zuschlagsberechtigte Leistungen werden
-keine formlosen Entscheide erlassen. Versicherte Personen können zu
-Einzelvergütungen gestützt auf den formlosen Entscheid gemäss Abs. 1
-eine Verfügung verlangen. *
-2
+###### § 10 Angaben bei der Rechnungsstellung
 
-§ 10
+<sup>1</sup> Die Pflegeheime reichen beim Amt eine Abrechnung je versicherte Person mit folgenden Angaben ein:
 
-3. Auszahlung
+- 1. Name und Vorname;
+- 2. Geburtsdatum;
+- 3. Wohnadresse;
+- 4. AHV-Nummer;
+- 5. Wohnsitzgemeinde;
+- 6. Behandlungsort;
+- 7. Behandlungszeitraum;
+- 8. Anzahl Pflegetage im Pflegeheim je Pflegebedarfsstufe;
+- 9. Pflegetaxe je Pflegebedarfsstufe;
+- 10. Beiträge der versicherten Person je Pflegetag;
+- 11. auszurichtende Beiträge des Kantons an die Pflegeleistungen;
+- 12. die massgebenden Rechtsgrundlagen, auf die sich der Anspruch stützt.
 
-Das Amt zahlt die kantonalen Beiträge gestützt auf den Entscheid gemäss § 9 an:
-1.
-die Leistungserbringer; oder
-2.
-die versicherte Person im Falle von § 4 Abs. 1.
-1
+<sup>2</sup> Das Amt kann weitere Angaben verlangen.
 
-4
+## 1.3 Pflegefachpersonen und Organisationen der Krankenpflege und Hilfe zu Hause
 
-742.112
-An jene Leistungserbringer, die jährlich abrechnen, leistet das Amt
-quartalsweise Akontozahlungen und eine jährliche Schlusszahlung. Einzelvergütungen für zuschlagsberechtigte Leistungen werden monatlich
-ausbezahlt. *
-2
+###### § 11 Zuschlagsberechtigte Leistungen
 
-§ 11
+<sup>1</sup> Zuschlagsberechtigte Leistungen, die Pflegefachpersonen, Organisationen der Krankenpflege und Hilfe zu Hause gestützt auf eine pauschalisierte Taxe vergütet werden, sind:
 
-Rückerstattung
+- 1. die Pflege von akut oder chronisch kranken, behinderten und sterbenden Minderjährigen;
+- 2. die Pflegeleistungen bis 30 Minuten (Kurzeinsatz).
 
-Die versicherte Person, die für Pflegeleistungen am selben Pflegetag
-neben der Kostenbeteiligung gemäss Art. 64 KVG4) insgesamt mehr als
-20 Prozent des höchsten vom Bundesrat festgelegten Pflegebeitrages
-bezahlte, hat Anspruch auf Rückerstattung.
-1
+<sup>2</sup> Kein Anspruch auf einen Zuschlag gemäss Abs. 1 Ziff. 2 besteht für ambulante Pflegeleistungen, die erbracht werden durch:
 
-Der Antrag ist mit folgenden Unterlagen beim Amt einzureichen:
-1.
-rechtskräftige Abrechnungen des Krankenversicherers;
-2.
-Abrechnungen der Leistungserbringer.
-2
+- 1. Pflegeheime, die als Organisationen der Krankenpflege und Hilfe zu Hause anerkannt sind;
+- 2. Organisationen der Krankenpflege und Hilfe zu Hause, bei denen Pflegende zum Einsatz kommen, die im selben Haushalt wie die versicherte Person leben oder deren Angehörige sind.
 
-Das Amt entscheidet über die Rückerstattung. Der Entscheid stützt
-sich auf die rechtskräftigen Abrechnungen des Krankenversicherers.
-3
+<sup>3</sup> Die Direktion erlässt Richtlinien zu den zuschlagsberechtigten Leistungen.
 
-Es stellt der versicherten Person einen formlosen Entscheid zu. Diese
-kann den Erlass einer Verfügung verlangen.
-4
+###### § 12 Angaben bei der Rechnungsstellung
 
-1A FESTLEGUNG DER PFLEGETAXE *
-§ 11a *
+<sup>1</sup> Die Pflegefachpersonen sowie die Organisationen der Krankenpflege und Hilfe zu Hause reichen beim Amt eine Abrechnung je versicherte Person mit folgenden Angaben ein:
 
-Einreichung der Führungsinstrumente und Anträge
+- 1. Name und Vorname;
+- 2. Geburtsdatum;
+- 3. Wohnadresse;
+- 4. AHV-Nummer;
+- 5. Wohnsitzgemeinde;
+- 6. Behandlungsort;
+- 7. Behandlungszeitraum;
+- 8. erbrachte Pflegeleistungen und zuschlagsberechtigte Leistungen in Minuten je Tag nach Art der Leistung;
+- 9. Einsatz von Pflegenden, die im selben Haushalt leben wie die versicherte Person oder deren Angehörige sind;
+- 10. Pflegetaxe je Art der Leistung;
+- 11. Beiträge der versicherten Person je Pflegetag;
+- 12. voraussichtlich auszurichtende kantonale Beiträge an die Pflegeleistungen;
+- 13. die massgebenden Rechtsgrundlagen, auf die sich der Anspruch stützt.
 
-Die Leistungserbringer haben ihre Kostenrechnung und Leistungsstatistik sowie allfällige Anträge zur Höhe der Pflegetaxen gemäss Art. 28k
-kKVG5) bis spätestens am 30. April bei der Direktion einzureichen.
-1
+<sup>2</sup> Sind für die Pflegeleistungen ärztliche Anordnungen notwendig, sind diese der ersten Rechnungsstellung nach erfolgter Bedarfsabklärung beizulegen. Nach Ablauf der Gültigkeit ist eine neue Anordnung einzureichen.
 
-2 Akut- und Übergangspflege
-§ 12
+<sup>3</sup> Das Amt kann weitere Angaben verlangen.
 
-Verfahren
+## 2. Festlegung der Pflegetaxe
 
-Der Leistungserbringer stellt dem Amt den kantonalen Anteil an der
-Abgeltung der Akut- und Übergangspflege in Rechnung.
-1
+###### § 13 Einreichung der Führungsinstrumente und Anträge
 
-Das Amt prüft die Rechnung und kontrolliert insbesondere die Dauer
-der Akut- und Übergangspflege sowie das Vorliegen der entsprechenden ärztlichen Anordnung.
-2
+<sup>1</sup> Die Leistungserbringer haben ihre Kostenrechnung und Leistungsstatistik (Führungsinstrumente) sowie allfällige Anträge zur Höhe der Pflegetaxen gemäss Art. 28k kKVG[^3] bis spätestens am 30. April beim Amt einzureichen.
 
-3
+## 3. Akut- und Übergangspflege
 
-Es legt den kantonalen Betrag fest und zahlt ihn aus.
+###### § 14 Verfahren
 
-4)
+<sup>1</sup> Der Leistungserbringer stellt dem Amt den kantonalen Anteil an der Abgeltung der Akut- und Übergangspflege in Rechnung.
 
-SR 832.10
-NG 742.1
+<sup>2</sup> Das Amt prüft die Rechnung und insbesondere die Dauer der Akut- und Übergangspflege sowie das Vorliegen der entsprechenden ärztlichen Anordnung.
 
-5)
+<sup>3</sup> Es legt den kantonalen Betrag fest und zahlt ihn aus.
 
-5
+<sup>4</sup> Es informiert die versicherte Person und den Leistungserbringer, wenn kein Anspruch auf Beiträge besteht. Es eröffnet auf Verlangen hin der versicherten Person eine anfechtbare Verfügung und informiert den Leistungserbringer.
 
-742.112
-3 Schlussbestimmungen
-§ 13
+2025-034
 
-Änderung der Regierungsratsverordnung
+# Änderungstabelle - Nach Beschluss
 
-Der Anhang der Vollzugsverordnung vom 7. Juli 1998 zum Gesetz
-über die Organisation des Regierungsrates und der Verwaltung (Regierungsratsverordnung)6) wird wie folgt geändert: …
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 02.09.2025 | 31.12.2025 | Erlass | Erstfassung | 2025-034 |
 
-§ 14
+# Änderungstabelle - Nach Artikel
 
-Inkrafttreten
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.09.2025 | 31.12.2025 | Erstfassung | 2025-034 |
 
-1
-
-Diese Verordnung tritt rückwirkend auf den 1. Januar 2011 in Kraft.
-
-6)
-
-NG 152.11
-
-6
-
-742.112
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-21.12.2010
-
-01.01.2011
-
-Erlass
-
-Erstfassung
-
-A 2011, 14
-
-24.09.2018
-
-01.01.2019
-
-§ 4a
-
-eingefügt
-
-A 2018, 1662
-
-24.09.2018
-
-01.01.2019
-
-§ 8 Abs. 1, 3.
-
-geändert
-
-A 2018, 1662
-
-14.12.2021
-
-01.01.2021
-
-Ingress
-
-geändert
-
-A 2021, 2299
-
-14.12.2021
-
-01.01.2021
-
-§ 4 Abs. 3
-
-eingefügt
-
-A 2021, 2299
-
-14.12.2021
-
-01.01.2021
-
-§ 4a
-
-Titel geändert
-
-A 2021, 2299
-
-14.12.2021
-
-01.01.2021
-
-§ 4a Abs. 1
-
-geändert
-
-A 2021, 2299
-
-14.12.2021
-
-01.01.2021
-
-§ 4b
-
-eingefügt
-
-A 2021, 2299
-
-14.12.2021
-
-01.01.2021
-
-§ 8 Abs. 4
-
-eingefügt
-
-A 2021, 2299
-
-14.12.2021
-
-01.01.2021
-
-§ 9 Abs. 1
-
-geändert
-
-A 2021, 2299
-
-14.12.2021
-
-01.01.2021
-
-§ 9 Abs. 2
-
-geändert
-
-A 2021, 2299
-
-14.12.2021
-
-01.01.2021
-
-§ 10 Abs. 2
-
-geändert
-
-A 2021, 2299
-
-14.12.2021
-
-01.01.2021
-
-Titel 1A
-
-eingefügt
-
-A 2021, 2299
-
-14.12.2021
-
-01.01.2021
-
-§ 11a
-
-eingefügt
-
-A 2021, 2299
-
-25.06.2024
-
-01.09.2024
-
-§ 1 Abs. 1
-
-geändert
-
-2024-021
-
-25.06.2024
-
-01.09.2024
-
-§ 2 Abs. 1
-
-geändert
-
-2024-021
-
-7
-
-742.112
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-21.12.2010
-
-01.01.2011
-
-Erstfassung
-
-A 2011, 14
-
-Ingress
-
-14.12.2021
-
-01.01.2021
-
-geändert
-
-A 2021, 2299
-
-§ 1 Abs. 1
-
-25.06.2024
-
-01.09.2024
-
-geändert
-
-2024-021
-
-§ 2 Abs. 1
-
-25.06.2024
-
-01.09.2024
-
-geändert
-
-2024-021
-
-§ 4 Abs. 3
-
-14.12.2021
-
-01.01.2021
-
-eingefügt
-
-A 2021, 2299
-
-§ 4a
-
-24.09.2018
-
-01.01.2019
-
-eingefügt
-
-A 2018, 1662
-
-§ 4a
-
-14.12.2021
-
-01.01.2021
-
-Titel geändert
-
-A 2021, 2299
-
-§ 4a Abs. 1
-
-14.12.2021
-
-01.01.2021
-
-geändert
-
-A 2021, 2299
-
-§ 4b
-
-14.12.2021
-
-01.01.2021
-
-eingefügt
-
-A 2021, 2299
-
-§ 8 Abs. 1, 3.
-
-24.09.2018
-
-01.01.2019
-
-geändert
-
-A 2018, 1662
-
-§ 8 Abs. 4
-
-14.12.2021
-
-01.01.2021
-
-eingefügt
-
-A 2021, 2299
-
-§ 9 Abs. 1
-
-14.12.2021
-
-01.01.2021
-
-geändert
-
-A 2021, 2299
-
-§ 9 Abs. 2
-
-14.12.2021
-
-01.01.2021
-
-geändert
-
-A 2021, 2299
-
-§ 10 Abs. 2
-
-14.12.2021
-
-01.01.2021
-
-geändert
-
-A 2021, 2299
-
-Titel 1A
-
-14.12.2021
-
-01.01.2021
-
-eingefügt
-
-A 2021, 2299
-
-§ 11a
-
-14.12.2021
-
-01.01.2021
-
-eingefügt
-
-A 2021, 2299
-
-8
+[^1]: NG 742.1
+[^2]: SR 832.10
+[^3]: NG 742.1
