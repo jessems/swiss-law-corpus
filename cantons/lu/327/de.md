@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "327"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2024-10-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/327/versions/4263/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/327/versions/4578/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10258"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Justizvollzug
 
 (JVV)
 
-vom 24.03.2016 (Stand 01.10.2024)
+vom 24.03.2016 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -371,7 +371,7 @@ beschliesst:
 
 <sup>2</sup> Er sorgt dafür, dass der Vollzug der ambulanten Behandlung in die Vollzugsplanung der verurteilten Person aufgenommen wird.
 
-###### § 45 Wahl der Fachperson
+###### § 45 Bestimmung der Fachperson \*
 
 <sup>1</sup> Der Vollzugs- und Bewährungsdienst bestimmt die geeignete Fachperson zur Durchführung der angeordneten Therapie.
 
@@ -564,7 +564,7 @@ nicht vollzogen werden kann.
 
 <sup>2</sup> Die Dienststelle Militär, Zivilschutz und Justizvollzug sorgt in den Justizvollzugsanstalten Wauwilermoos und Grosshof für die seelsorgerische Betreuung der eingewiesenen Personen. Sie kann Leistungsvereinbarungen mit Dritten abschliessen. \*
 
-<sup>3</sup> Sie wählt je einen Seelsorger oder eine Seelsorgerin der katholischen sowie der reformierten Konfession, die mit den eingewiesenen Personen frei verkehren können.
+<sup>3</sup> Sie bestimmt je einen Seelsorger oder eine Seelsorgerin der katholischen sowie der reformierten Konfession, die mit den eingewiesenen Personen frei verkehren können. \*
 
 <sup>4</sup> Seelsorgerinnen und Seelsorger anderer Bekenntnisse können von der Leitung der Vollzugsanstalt zugelassen werden.
 
@@ -828,6 +828,7 @@ G 2016 42
 | § 35 | 01.12.2017 | 01.01.2018 | aufgehoben | G 2017-111 |
 | § 36 | 01.12.2017 | 01.01.2018 | aufgehoben | G 2017-111 |
 | § 37 | 01.12.2017 | 01.01.2018 | aufgehoben | G 2017-111 |
+| § 45 | 18.11.2025 | 01.01.2026 | Titel geändert | G 2025-084 |
 | Titel 5.5 | 01.12.2017 | 01.01.2018 | geändert | G 2017-111 |
 | § 51<sup>bis</sup> | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-111 |
 | § 53 | 01.12.2017 | 01.01.2018 | Titel geändert | G 2017-111 |
@@ -843,6 +844,7 @@ G 2016 42
 | § 56 Abs. 2, c. | 27.08.2024 | 01.10.2024 | geändert | G 2024-053 |
 | § 68 Abs. 1 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
 | § 69 Abs. 2 | 15.06.2021 | 01.07.2021 | geändert | G 2021-042 |
+| § 69 Abs. 3 | 18.11.2025 | 01.01.2026 | geändert | G 2025-084 |
 | § 71 Abs. 1 | 27.08.2024 | 01.10.2024 | geändert | G 2024-053 |
 | § 71 Abs. 3 | 27.08.2024 | 01.10.2024 | geändert | G 2024-053 |
 | § 71 Abs. 4 | 27.08.2024 | 01.10.2024 | eingefügt | G 2024-053 |
@@ -945,6 +947,8 @@ G 2016 42
 | 27.08.2024 | 01.10.2024 | § 79 Abs. 1, e<sup>bis</sup>. | eingefügt | G 2024-053 |
 | 27.08.2024 | 01.10.2024 | § 87 Abs. 2 | geändert | G 2024-053 |
 | 27.08.2024 | 01.10.2024 | § 88 Abs. 1 | geändert | G 2024-053 |
+| 18.11.2025 | 01.01.2026 | § 45 | Titel geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | § 69 Abs. 3 | geändert | G 2025-084 |
 
 [^1]: G 2016 21 (SRL Nr. 305)
 [^2]: SRL Nr. 305. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
