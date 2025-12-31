@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.200"
 title: "Ausführungsverordnung zum Bundesgesetz über die Verrechnungssteuer und der eidgenössischen Verordnung über die Anrechnung ausländischer Quellensteuern"
 lang: "fr"
-version: "2022-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/642.200/versions/3190/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/642.200/versions/3546/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19043"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>d'application de la loi fédérale sur l'impôt anticipé et de l'
 
 (OALIA)
 
-du 26.11.2003 (état 01.01.2022)
+du 26.11.2003 (état 01.01.2026)
 
 Le Conseil d'Etat du Canton du Valais
 
@@ -76,7 +76,7 @@ ordonne:
 
 <sup>1</sup> Le remboursement aux personnes physiques est effectué sous la forme d’imputation sur l’impôt cantonal dû sur le revenu et la fortune ou sur la dépense. Pour les gains de loterie, l’imputation est effectuée sur l’impôt cantonal et l’impôt communal sur ces gains. \*
 
-<sup>2</sup> Pour les acomptes, les règles concernant la prise en compte de l'impôt anticipé sont celles fixées par l'article 9 de l'ordonnance sur la perception par acomptes des impôts cantonaux et communaux et du remboursement de l'impôt anticipé.
+<sup>2</sup> … \*
 
 <sup>3</sup> La mise en compte définitive de l'impôt anticipé s'opère dans le décompte final des impôts cantonaux sur le revenu et la fortune, notifiés au contribuable. Le surplus peut être imputé sur des éventuels arriérés d'impôts cantonaux et des actes de défaut de biens relatifs à d'anciennes créances fiscales ou est remboursé en espèces aux intéressés.
 
@@ -177,6 +177,7 @@ RCV BO/AGS 2004 f 181 | d 189
 | 26.10.2022 | 01.01.2022 | Art. 9 al. 3 | modifié | RO/AGS 2022-079 |
 | 26.10.2022 | 01.01.2022 | Art. 9 al. 4 | modifié | RO/AGS 2022-079 |
 | 26.10.2022 | 01.01.2022 | Art. 9 al. 5 | abrogé | RO/AGS 2022-079 |
+| 26.11.2025 | 01.01.2026 | Art. 5 al. 2 | abrogé | RO/AGS 2025-120 |
 
 # Tableau des modifications par disposition
 
@@ -186,6 +187,7 @@ RCV BO/AGS 2004 f 181 | d 189
 | Titre de l'acte législatif | 26.10.2022 | 01.01.2022 | modifié | RO/AGS 2022-079 |
 | Préambule | 26.10.2022 | 01.01.2022 | modifié | RO/AGS 2022-079 |
 | Art. 5 al. 1 | 16.05.2012 | 20.07.2012 | modifié | BO/Abl. 29/2012 |
+| Art. 5 al. 2 | 26.11.2025 | 01.01.2026 | abrogé | RO/AGS 2025-120 |
 | Art. 6 al. 1 | 13.02.2008 | 01.01.2007 | modifié | BO/Abl. 24/2008 |
 | Art. 6 al. 1 | 16.05.2012 | 20.07.2012 | modifié | BO/Abl. 29/2012 |
 | Art. 6 al. 2 | 13.02.2008 | 01.01.2007 | modifié | BO/Abl. 24/2008 |
