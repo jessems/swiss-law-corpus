@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/441"
 title: "Ordinanza della SEFRI sulla formazione professionale di base delle professioni con AFC nel campo professionale «Progettazione nella tecnica della costruzione»"
 lang: "it"
-version: "2025-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/441/20250904/it/xml/fedlex-data-admin-ch-eli-cc-2024-441-20250904-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/441/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2024-441-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base delle professioni con AFC nel campo professionale «Progettazione nella tecnica della costruzione»
 
-del 6 agosto 2024 (Stato 4 settembre 2025)
+del 6 agosto 2024 (Stato 1° gennaio 2026)
 
 | 64619 | Progettista nella tecnica della costruzione riscaldamento AFC |
 |---|---|
@@ -154,7 +154,7 @@ Nei campi di competenze operative di cui al capoverso 1 lettere c–e competenze
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^6].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale nella variante standard del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -180,7 +180,7 @@ Nei campi di competenze operative di cui al capoverso 1 lettere c–e competenze
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^6] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -284,7 +284,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Campo di competenze operative specifico della professione | 40 % |
 | 3 | Colloquio professionale | 20 % |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.[^8]
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].[^10]
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -399,7 +399,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 6 ottobre 2009[^9] sulla formazione professionale di base campo professionale «Progettazione nella tecnica della costruzione» con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 6 ottobre 2009[^11] sulla formazione professionale di base campo professionale «Progettazione nella tecnica della costruzione» con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -420,7 +420,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2025.
 [^3]: RS 822.115
 [^4]: Correzione del 18 dic. 2024 (RU 2024 780).
 [^5]: RS 412.101.241
-[^6]: Il piano del 6 ago. 2024 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^7]: RS 412.101.241
-[^8]: Correzione del 4 set. 2025 (RU 2025 542).
-[^9]: [RU 2009 6597; 2017 7331 cifra I n. 89, II 89; 2018 2899; 2024 156]
+[^6]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^7]: Il piano del 6 ago. 2024 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^8]: RS 412.101.241
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: Correzione del 4 set. 2025 (RU 2025 542).
+[^11]: [RU 2009 6597; 2017 7331 cifra I n. 89, cifra II n. 89; 2018 2899; 2024 156]
