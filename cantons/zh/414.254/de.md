@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.254"
 title: "Professurenreglement der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2024-08-01"
-source: "https://zh.odat.ch/cc/414.254-127.html"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/414.254-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34843"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -227,5 +227,5 @@ Bei schwerwiegenden Verstössen gegen die wissenschaftliche Integrität oder geg
 [^2]: Inkrafttreten: 1. August 2024 (ABl 2024-11-08).
 [^3]: LS 414.10.
 [^4]: LS 414.112.
-[^5]: Noch nicht in Kraft.
+[^5]: Inkrafttreten: 1. Januar 2026 (OS 81, 14).
 [^6]: LS 177.10 ff.
