@@ -3,3238 +3,1407 @@ jurisdiction: "UR"
 number: "2.3121"
 title: "Geschäftsordnung des Landrats"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/256533/de"
+version: "2026-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.3121/versions/1113/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17929"
-format: "pdf"
+format: "lexwork"
 ---
 
 2.3121
 
-Kanton Uri
-
 Geschäftsordnung des Landrats
+
 (GO)
-Vom 4. April 2012 (Stand 1. Januar 2022)
+
+Vom 04.04.2012 (Stand 01.01.2026)
+
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 89 Absatz 2 der Verfassung des Kantons Uri
-(RB 1.1101),
+
+gestützt auf Artikel 89 Absatz 2 der Verfassung des Kantons Uri (RB 1.1101),
+
 beschliesst:
 
-1 Anwendbares Recht
-Artikel 1
-1
+# 1 Anwendbares Recht
 
-Massgebliche Rechtsgrundlagen
+###### Artikel 1 Massgebliche Rechtsgrundlagen
 
-Die Arbeiten des Landrats und seiner Organe richten sich nach:
+<sup>1</sup> Die Arbeiten des Landrats und seiner Organe richten sich nach:
 
-a)
-b)
-c)
-d)
+- a) den einschlägigen Bestimmungen der Kantonsverfassung
+- b) den einschlägigen Bestimmungen der Gesetzgebung
+- c) der Verordnung über den Landrat (RB 2.3111)
+- d) dieser Geschäftsordnung
 
-den einschlägigen Bestimmungen der Kantonsverfassung
-den einschlägigen Bestimmungen der Gesetzgebung
-der Verordnung über den Landrat (RB 2.3111)
-dieser Geschäftsordnung
+# 2 Konstituierung
 
-2 Konstituierung
-2.1 Nach der Gesamterneuerung
-Artikel 2
+## 2.1 Nach der Gesamterneuerung
 
-Einberufung und Wahlerwahrung
+###### Artikel 2 Einberufung und Wahlerwahrung
 
-Der Regierungsrat lädt die gewählten Mitglieder des Landrats nach der Gesamterneuerung zur konstituierenden Sitzung ein.
-1
+<sup>1</sup> Der Regierungsrat lädt die gewählten Mitglieder des Landrats nach der Gesamterneuerung zur konstituierenden Sitzung ein.
 
-In der konstituierenden Sitzung leitet der Landammann, bei dessen Verhinderung der Landesstatthalter bzw. nach diesem das den Regierungsvorsitz
-führende Regierungsmitglied die Verhandlungen, bis das Landratspräsidium
-gewählt ist.
-2
+<sup>2</sup> In der konstituierenden Sitzung leitet der Landammann, bei dessen Verhinderung der Landesstatthalter bzw. nach diesem das den Regierungsvorsitz führende Regierungsmitglied die Verhandlungen, bis das Landratspräsidium gewählt ist.
 
-1
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Der Landrat stellt aufgrund eines schriftlichen Berichts des Regierungsrats die Gültigkeit der Mandate seiner Mitglieder fest (Validierung). Er entscheidet über bestrittene Wahlen.
 
-2.3121
+<sup>4</sup> Der Landweibel amtet als Stimmenzähler oder Stimmenzählerin, bis die Ratsleitung bestellt ist.
 
-Kanton Uri
+###### Artikel 3 Feierliche Vereidigung
 
-Der Landrat stellt aufgrund eines schriftlichen Berichts des Regierungsrats
-die Gültigkeit der Mandate seiner Mitglieder fest (Validierung). Er entscheidet über bestrittene Wahlen.
-3
+<sup>1</sup> Nach der Wahlvalidierung begeben sich der Landrat und der Regierungsrat unter dem Geläute der Glocken in die Pfarrkirche zur feierlichen Eidesleistung und zum Ablegen des Gelübdes. \*
 
-Der Landweibel amtet als Stimmenzähler oder Stimmenzählerin, bis die
-Ratsleitung bestellt ist.
-4
+<sup>2</sup> Nach Rückkehr in den Sitzungssaal wird die Wahl des Landratspräsidiums vorgenommen, das hierauf unverzüglich den Vorsitz übernimmt und zur Wahl des Vizepräsidiums des Landrats sowie der weiteren Mitglieder der Ratsleitung schreitet. \*
 
-Artikel 3
+<sup>3</sup> Ratsmitglieder, die an der Eröffnungssitzung nicht teilgenommen haben, und solche, die erst im Laufe der Amtsdauer in den Rat einziehen, haben zu Beginn der ersten Sitzung, an der sie teilnehmen, den Eid zu leisten oder das Gelübde abzulegen.
 
-Feierliche Vereidigung
+## 2.2 Während der Amtsdauer
 
-Nach der Wahlvalidierung begeben sich der Landrat und der Regierungsrat
-unter dem Geläute der Glocken in die Pfarrkirche zur feierlichen Eidesleistung und zum Ablegen des Gelübdes. *
-1
+###### Artikel 4 Während der Amtsdauer
 
-Nach Rückkehr in den Sitzungssaal wird die Wahl des Landratspräsidiums
-vorgenommen, das hierauf unverzüglich den Vorsitz übernimmt und zur
-Wahl des Vizepräsidiums des Landrats sowie der weiteren Mitglieder der
-Ratsleitung schreitet. *
-2
+<sup>1</sup> Als erster Zusammentritt eines Amtsjahres gilt die erste Sitzung im Juni.
 
-Ratsmitglieder, die an der Eröffnungssitzung nicht teilgenommen haben,
-und solche, die erst im Laufe der Amtsdauer in den Rat einziehen, haben zu
-Beginn der ersten Sitzung, an der sie teilnehmen, den Eid zu leisten oder
-das Gelübde abzulegen.
-3
+<sup>2</sup> Bei diesem Zusammentritt wählt der Rat nach mündlichem Vorschlag auf einjährige Amtsdauer das Landratspräsidium, das Vizepräsidium und die weiteren Mitglieder der Ratsleitung.
 
-2.2 Während der Amtsdauer
-Artikel 4
-1
+## 2.3 Eid und Gelübde
 
-Während der Amtsdauer
+###### Artikel 5 Eid und Gelübde: Allgemeines
 
-Als erster Zusammentritt eines Amtsjahres gilt die erste Sitzung im Juni.
+<sup>1</sup> Ein Mitglied, das weder den Eid leistet noch das Gelübde ablegt, darf an den Verhandlungen nicht teilnehmen.
 
-Bei diesem Zusammentritt wählt der Rat nach mündlichem Vorschlag auf
-einjährige Amtsdauer das Landratspräsidium, das Vizepräsidium und die
-weiteren Mitglieder der Ratsleitung.
-2
+<sup>2</sup> Bei der Leistung des Eides oder des Gelübdes erheben sich alle im Saal Anwesenden von den Sitzen.
 
-2.3 Eid und Gelübde
-Artikel 5
+###### Artikel 6 Eid und Gelübde: Eid
 
-Eid und Gelübde: Allgemeines
+<sup>1</sup> Der Protokollführer oder die Protokollführerin verliest die Eidesformel, die wie folgt lautet: «Ich schwöre zu Gott, dem Vaterlande getreu zu sein, die Verfassung und Gesetze zu halten, die Amtspflichten nach bestem Wissen und Gewissen zu erfüllen, die Rechte und Freiheiten des Volkes zu achten, das Recht und die guten Sitten, die Ehre und Wohlfahrt des Landes zu fördern, Unrecht, Schaden und Schande aber zu wenden.»
 
-Ein Mitglied, das weder den Eid leistet noch das Gelübde ablegt, darf an
-den Verhandlungen nicht teilnehmen.
-1
+<sup>2</sup> Die Schwörenden erheben hierauf die drei Schwurfinger der rechten Hand und sprechen dem Landratspräsidium die Worte nach: «Ich habe gehört und verstanden – was mir soeben vorgelesen wurde – Ich schwöre, dies alles zu halten – so wahr mir Gott helfe.»
 
-Bei der Leistung des Eides oder des Gelübdes erheben sich alle im Saal
-Anwesenden von den Sitzen.
-2
+###### Artikel 7 Eid und Gelübde: Gelübde
 
-2
+<sup>1</sup> Anstelle des Eides kann das Ratsmitglied das Handgelübde ablegen. In diesem Fall verliest der Protokollführer oder die Protokollführerin folgende Gelöbnisformel: «Ich gelobe, dem Vaterlande getreu zu sein, die Verfassung und Gesetze zu halten, die Amtspflichten nach bestem Wissen und Gewissen zu erfüllen, die Rechte und Freiheiten des Volkes zu achten, das Recht und die guten Sitten, die Ehre und Wohlfahrt des Landes zu fördern, Unrecht, Schaden und Schande aber zu wenden.»
 
-2.3121
+<sup>2</sup> Nach dem Verlesen dieser Gelöbnisformel sprechen die Gelobenden dem Präsidium die Worte nach: «Ich habe gehört und verstanden – was mir soeben vorgelesen wurde – Ich gelobe – dies alles zu halten.»
 
-Kanton Uri
-Artikel 6
+<sup>3</sup> Ratsmitglieder, die das Handgelübde abzulegen wünschen, sollen dies vor Beginn der Sitzung dem Präsidium melden.
 
-Eid und Gelübde: Eid
+# 3 Allgemeine Bestimmungen
 
-Der Protokollführer oder die Protokollführerin verliest die Eidesformel, die
-wie folgt lautet: «Ich schwöre zu Gott, dem Vaterlande getreu zu sein, die
-Verfassung und Gesetze zu halten, die Amtspflichten nach bestem Wissen
-und Gewissen zu erfüllen, die Rechte und Freiheiten des Volkes zu achten,
-das Recht und die guten Sitten, die Ehre und Wohlfahrt des Landes zu fördern, Unrecht, Schaden und Schande aber zu wenden.»
-1
+## 3.1 Die Ratsmitglieder
 
-Die Schwörenden erheben hierauf die drei Schwurfinger der rechten Hand
-und sprechen dem Landratspräsidium die Worte nach: «Ich habe gehört und
-verstanden – was mir soeben vorgelesen wurde – Ich schwöre, dies alles zu
-halten – so wahr mir Gott helfe.»
-2
+###### Artikel 8 Amtsdauer und Amtsantritt
 
-Artikel 7
+<sup>1</sup> Die Mitglieder des Landrats werden für eine Amtsdauer von vier Jahren gewählt. Sie treten ihr Amt am 1. Juni an[^1].
 
-Eid und Gelübde: Gelübde
+###### Artikel 9 Rechte
 
-Anstelle des Eides kann das Ratsmitglied das Handgelübde ablegen. In
-diesem Fall verliest der Protokollführer oder die Protokollführerin folgende
-Gelöbnisformel: «Ich gelobe, dem Vaterlande getreu zu sein, die Verfassung
-und Gesetze zu halten, die Amtspflichten nach bestem Wissen und Gewissen zu erfüllen, die Rechte und Freiheiten des Volkes zu achten, das Recht
-und die guten Sitten, die Ehre und Wohlfahrt des Landes zu fördern, Unrecht, Schaden und Schande aber zu wenden.»
-1
+<sup>1</sup> Jedes Ratsmitglied kann:
 
-Nach dem Verlesen dieser Gelöbnisformel sprechen die Gelobenden dem
-Präsidium die Worte nach: «Ich habe gehört und verstanden – was mir soeben vorgelesen wurde – Ich gelobe – dies alles zu halten.»
-2
+- a) sich zu jedem traktandierten Geschäft zu Wort melden
+- b) zu jedem traktandierten Geschäft und zum Verfahren Anträge stellen
+- c) parlamentarische Vorstösse einbringen
+- d) die im Rahmen der Landratsverordnung (RB 2.3111) und der Geschäftsordnung eingeräumten Informationsrechte wahrnehmen
+- e) zur Abwehr von Angriffen gegen sich eine kurze persönliche Erklärung abgeben
 
-Ratsmitglieder, die das Handgelübde abzulegen wünschen, sollen dies vor
-Beginn der Sitzung dem Präsidium melden.
-3
+<sup>2</sup> Die Informationsrechte der Ratsmitglieder richten sich nach der Verordnung über den Landrat (RB 2.3111)[^2].
 
-3 Allgemeine Bestimmungen
-3.1 Die Ratsmitglieder
-Artikel 8
+###### Artikel 10 Immunität
 
-Amtsdauer und Amtsantritt
+<sup>1</sup> Die Mitglieder des Landrats und des Regierungsrats sind für ihre Äusserungen bei den Ratssitzungen niemandem verantwortlich als dem Landrat selbst.
 
-Die Mitglieder des Landrats werden für eine Amtsdauer von vier Jahren
-gewählt. Sie treten ihr Amt am 1. Juni an1).
-1
+<sup>2</sup> Sie dürfen wegen solchen Äusserungen nur dann gerichtlich verfolgt werden, wenn der Rat die Ermächtigung hierzu erteilt.
 
-1)
+###### Artikel 11 Teilnahmepflicht
 
-Art. 83 und 84 Kantonsverfassung (RB 1.1101).
+<sup>1</sup> Jedes Ratsmitglied ist verpflichtet, den Sitzungen des Landrats und der Kommissionen, deren Mitglied es ist, beizuwohnen.
 
-3
+<sup>2</sup> Wer an der Teilnahme verhindert ist, hat sich rechtzeitig beim Präsidium zu entschuldigen.
 
-2.3121
-Artikel 9
-1
+<sup>3</sup> Die Namen der abwesenden Mitglieder werden protokolliert.
 
-Kanton Uri
-Rechte
+###### Artikel 11a \* Offenlegung der Interessenbindungen
 
-Jedes Ratsmitglied kann:
+<sup>1</sup> Die Ratsmitglieder unterrichten zu Beginn der Amtsdauer, bei Neueintritt und bei Veränderungen schriftlich die Standeskanzlei über die Interessenbindungen, die das Amt betreffen könnten.
 
-a)
-b)
-c)
-d)
-e)
+<sup>2</sup> Offenzulegen sind insbesondere:
 
-sich zu jedem traktandierten Geschäft zu Wort melden
-zu jedem traktandierten Geschäft und zum Verfahren Anträge stellen
-parlamentarische Vorstösse einbringen
-die im Rahmen der Landratsverordnung (RB 2.3111) und der Geschäftsordnung eingeräumten Informationsrechte wahrnehmen
-zur Abwehr von Angriffen gegen sich eine kurze persönliche Erklärung abgeben
+- a) Berufliche Tätigkeiten sowie Arbeitgeberin und Arbeitgeber
+- b) Tätigkeiten in Führungs- und Aufsichtsgremien von Unternehmungen, Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen Rechts
+- c) Mehrheitsbeteiligungen an juristischen Personen des Privatrechts
+- d) andauernde Leitungs- und Beratungsfunktionen in kommunalen, kantonalen, nationalen oder internationalen Organisationen, Interessengruppen, Verbänden und Vereinen sowie
+- e) andere politische Ämter
 
-Die Informationsrechte der Ratsmitglieder richten sich nach der Verordnung über den Landrat (RB 2.3111)2).
-2
+<sup>3</sup> Die Standeskanzlei erstellt ein öffentliches Register über die Angaben der Ratsmitglieder. Sie veröffentlicht die Interessenbindungen im Internet[^3].
 
-Artikel 10 Immunität
-Die Mitglieder des Landrats und des Regierungsrats sind für ihre Äusserungen bei den Ratssitzungen niemandem verantwortlich als dem Landrat
-selbst.
-1
+<sup>4</sup> Das Berufsgeheimnis im Sinne des Schweizerischen Strafgesetzbuchs[^4] bleibt vorbehalten.
 
-Sie dürfen wegen solchen Äusserungen nur dann gerichtlich verfolgt werden, wenn der Rat die Ermächtigung hierzu erteilt.
-2
+###### Artikel 12 Ausstand
 
-Artikel 11 Teilnahmepflicht
-Jedes Ratsmitglied ist verpflichtet, den Sitzungen des Landrats und der
-Kommissionen, deren Mitglied es ist, beizuwohnen.
-1
+<sup>1</sup> Die Ausstandspflicht der Mitglieder des Landrats und des Regierungsrats richtet sich nach dem Gesetz über den Ausstand (RB 2.2321)[^5].
 
-Wer an der Teilnahme verhindert ist, hat sich rechtzeitig beim Präsidium zu
-entschuldigen.
-2
+###### Artikel 13 Entschädigung
 
-3
+<sup>1</sup> Die Entschädigung der Ratsmitglieder richtet sich nach der Nebenamtsverordnung (RB 2.2251).
 
-Die Namen der abwesenden Mitglieder werden protokolliert.
+<sup>2</sup> Zu den entschädigungsberechtigten Verrichtungen gehört auch die Teilnahme an den Fraktionssitzungen. Im Zweifelsfall entscheidet die Ratsleitung, ob eine Sitzung entschädigungsberechtigt ist.
 
-Artikel 12 Ausstand
-Die Ausstandspflicht der Mitglieder des Landrats und des Regierungsrats
-richtet sich nach dem Gesetz über den Ausstand (RB 2.2321)3).
-1
-
-Redaktionelle Änderung gemäss Beschluss der Ratsleitung vom 17. Dezember
-2020.
-3)
-Redaktionelle Änderung gemäss Beschluss der Ratsleitung vom 17. Dezember
-2020.
-2)
-
-4
+## 3.2 Die Fraktionen
 
-Kanton Uri
+###### Artikel 14 Fraktionsbildung
 
-2.3121
+<sup>1</sup> Fünf Mitglieder des Rats können eine Fraktion bilden.
 
-Artikel 13 Entschädigung
-Die Entschädigung der Ratsmitglieder richtet sich nach der Nebenamtsverordnung (RB 2.2251).
-1
+<sup>2</sup> Die Fraktionen haben der Ratsleitung den Namen der Fraktion und des Fraktionspräsidiums sowie die Mitglieder der Fraktion schriftlich bekanntzugeben.
 
-Zu den entschädigungsberechtigten Verrichtungen gehört auch die Teilnahme an den Fraktionssitzungen. Im Zweifelsfall entscheidet die Ratsleitung, ob eine Sitzung entschädigungsberechtigt ist.
-2
+###### Artikel 15 Berücksichtigung
 
-3.2 Die Fraktionen
-Artikel 14 Fraktionsbildung
-1
+<sup>1</sup> Im Rahmen der Geschäftsordnung sind die Fraktionen bei Wahlen angemessen zu berücksichtigen.
 
-Fünf Mitglieder des Rats können eine Fraktion bilden.
+###### Artikel 16 Entschädigung
 
-Die Fraktionen haben der Ratsleitung den Namen der Fraktion und des
-Fraktionspräsidiums sowie die Mitglieder der Fraktion schriftlich bekanntzugeben.
-2
+<sup>1</sup> Die Entschädigung der Fraktionen richtet sich nach der Nebenamtsverordnung (RB 2.2251).
 
-Artikel 15 Berücksichtigung
-Im Rahmen der Geschäftsordnung sind die Fraktionen bei Wahlen angemessen zu berücksichtigen.
-1
+# 4 Organisation
 
-Artikel 16 Entschädigung
-Die Entschädigung der Fraktionen richtet sich nach der Nebenamtsverordnung (RB 2.2251).
-1
+## 4.1 Organe des Landrats
 
-4 Organisation
-4.1 Organe des Landrats
-Artikel 17 Organe
-1
+###### Artikel 17 Organe
 
-Die Organe des Landrats sind:
+<sup>1</sup> Die Organe des Landrats sind:
 
-a)
-b)
-c)
+- a) das Landratspräsidium
+- b) die Ratsleitung
+- c) die Kommissionen
 
-das Landratspräsidium
-die Ratsleitung
-die Kommissionen
+## 4.2 Landratspräsidium
 
-5
+###### Artikel 18 Wahl
 
-2.3121
+<sup>1</sup> Der Landrat wählt das Präsidium in der ersten Sitzung nach der Gesamterneuerung bzw. jährlich in der ersten Sitzung im Juni[^6].
 
-Kanton Uri
+###### Artikel 19 Aufgaben
 
-4.2 Landratspräsidium
-Artikel 18 Wahl
-Der Landrat wählt das Präsidium in der ersten Sitzung nach der Gesamterneuerung bzw. jährlich in der ersten Sitzung im Juni4).
-1
+<sup>1</sup> Das Landratspräsidium hat:
 
-Artikel 19 Aufgaben
-1
+- a) die Sitzungen des Landrats zu eröffnen und zu schliessen
+- b) die Verhandlungen und den Geschäftsgang des Landrats und der Ratsleitung zu leiten
+- c) bei Sachentscheiden den Stichentscheid zu geben, soweit die Geschäftsordnung nichts anderes bestimmt
+- d) die Rechte des Landrats, die Einhaltung der Geschäftsordnung und die Sitzungs- und Saaldisziplin zu überwachen
+- e) die Bestimmungen über den Ausstand zu handhaben
+- f) das Wort nach Massgabe dieser Geschäftsordnung zu erteilen, zu verweigern oder zu entziehen
+- g) parlamentarische Vorstösse entgegenzunehmen und dem Rat zur Kenntnis zu bringen
+- h) die eingegangenen Schriftstücke dem Rat zu eröffnen
+- i) die Verordnungen und die vom Rat oder von der Ratsleitung ausgehenden Schriftstücke zusammen mit dem Ratssekretariat zu unterzeichnen
+- j) die Protokollführung zu überwachen
+- k) das Ratssekretariat zu beaufsichtigen
+- l) den Voranschlag für die Ratsleitung und das Ratssekretariat zu erstellen
+- m) weitere Aufgaben zu erfüllen, die die Geschäftsordnung ihm überträgt
 
-Das Landratspräsidium hat:
+###### Artikel 20 Stellvertretung
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
-m)
+<sup>1</sup> Das Vizepräsidium des Landrats vertritt das Präsidium, wenn dieses an der Ausübung seines Amts verhindert ist.
 
-die Sitzungen des Landrats zu eröffnen und zu schliessen
-die Verhandlungen und den Geschäftsgang des Landrats und der
-Ratsleitung zu leiten
-bei Sachentscheiden den Stichentscheid zu geben, soweit die Geschäftsordnung nichts anderes bestimmt
-die Rechte des Landrats, die Einhaltung der Geschäftsordnung und
-die Sitzungs- und Saaldisziplin zu überwachen
-die Bestimmungen über den Ausstand zu handhaben
-das Wort nach Massgabe dieser Geschäftsordnung zu erteilen, zu
-verweigern oder zu entziehen
-parlamentarische Vorstösse entgegenzunehmen und dem Rat zur
-Kenntnis zu bringen
-die eingegangenen Schriftstücke dem Rat zu eröffnen
-die Verordnungen und die vom Rat oder von der Ratsleitung ausgehenden Schriftstücke zusammen mit dem Ratssekretariat zu unterzeichnen
-die Protokollführung zu überwachen
-das Ratssekretariat zu beaufsichtigen
-den Voranschlag für die Ratsleitung und das Ratssekretariat zu erstellen
-weitere Aufgaben zu erfüllen, die die Geschäftsordnung ihm überträgt
+<sup>2</sup> Ist auch das Vizepräsidium verhindert, so amtet in der Reihenfolge:
 
-Artikel 20 Stellvertretung
-Das Vizepräsidium des Landrats vertritt das Präsidium, wenn dieses an der
-Ausübung seines Amts verhindert ist.
-1
+- a) das nächstfolgende Mitglied der Ratsleitung
+- b) das Ratsmitglied, das zuletzt das Ratspräsidium innehatte
+- c) und schliesslich das amtsälteste anwesende Ratsmitglied
 
-2
+## 4.3 Ratsleitung
 
-Ist auch das Vizepräsidium verhindert, so amtet in der Reihenfolge:
+### 4.3.1 Allgemeine Bestimmungen
 
-a)
-4)
+###### Artikel 21 Zusammensetzung
 
-6
+<sup>1</sup> Die Ratsleitung besteht aus:
 
-das nächstfolgende Mitglied der Ratsleitung
+- a) dem Präsidium
+- b) dem Vizepräsidium
+- c) dem ersten Stimmenzähler oder der ersten Stimmenzählerin
+- d) je einer Vertretung der Fraktionen, die mit den Funktionen nach Buchstabe a bis c noch nicht in der Ratsleitung vertreten sind. Aus diesen Vertretungen ist der zweite Stimmenzähler oder die zweite Stimmenzählerin zu wählen
 
-Siehe Art. 89 Kantonsverfassung (RB 1.1101).
+###### Artikel 22 Wahl
 
-Kanton Uri
-b)
-c)
+<sup>1</sup> Der Landrat wählt die Ratsleitung in der ersten Sitzung nach der Gesamterneuerung bzw. jährlich in der ersten Sitzung im Juni[^7].
 
-2.3121
+###### Artikel 23 Vorsitz
 
-das Ratsmitglied, das zuletzt das Ratspräsidium innehatte
-und schliesslich das amtsälteste anwesende Ratsmitglied
+<sup>1</sup> Der Landratspräsident oder die Landratspräsidentin führt den Vorsitz.
 
-4.3 Ratsleitung
-4.3.1 Allgemeine Bestimmungen
-Artikel 21 Zusammensetzung
-1
+###### Artikel 24 Beschlussfähigkeit und Abstimmungen
 
-Die Ratsleitung besteht aus:
+<sup>1</sup> Die Ratsleitung ist beschlussfähig, wenn wenigstens drei Mitglieder anwesend sind.
 
-a)
-b)
-c)
-d)
+<sup>2</sup> Bei Stimmengleichheit gilt derjenige Entscheid als angenommen, der die Stimme des oder der Vorsitzenden erhalten hat.
 
-dem Präsidium
-dem Vizepräsidium
-dem ersten Stimmenzähler oder der ersten Stimmenzählerin
-je einer Vertretung der Fraktionen, die mit den Funktionen nach
-Buchstabe a bis c noch nicht in der Ratsleitung vertreten sind. Aus
-diesen Vertretungen ist der zweite Stimmenzähler oder die zweite
-Stimmenzählerin zu wählen
+###### Artikel 25 Aufgaben
 
-Artikel 22 Wahl
-Der Landrat wählt die Ratsleitung in der ersten Sitzung nach der Gesamterneuerung bzw. jährlich in der ersten Sitzung im Juni5).
-1
+<sup>1</sup> Die Ratsleitung vertritt den Rat nach aussen.
 
-Artikel 23 Vorsitz
-1
+<sup>2</sup> Sie hat:
 
-Der Landratspräsident oder die Landratspräsidentin führt den Vorsitz.
+- a) jene Kommissionen zu bestellen, die nicht vom Landrat selbst gewählt werden
+- b) Fragen der Geschäftsführung zu behandeln und entsprechende Aufträge des Landrats zu erledigen
+- c) das Landratsprotokoll zu genehmigen und Einsprachen dagegen zu erledigen
+- d) die vom Landrat verabschiedeten Beschlüsse und Rechtserlasse unter Beizug der Standeskanzlei redaktionell zu bereinigen. Das entsprechende Kommissionspräsidium wird orientiert und kann ebenfalls beigezogen werden. In einfachen Fällen kann die Ratsleitung die redaktionelle Bereinigung dem Ratssekretariat übertragen
 
-Artikel 24 Beschlussfähigkeit und Abstimmungen
-Die Ratsleitung ist beschlussfähig, wenn wenigstens drei Mitglieder anwesend sind.
-1
+<sup>3</sup> Im Rahmen dieser Zuständigkeit kann die Ratsleitung dem Landrat Anträge stellen. Sie ist ferner befugt, Empfehlungen an den Landrat und an den Regierungsrat zu formulieren.
 
-Bei Stimmengleichheit gilt derjenige Entscheid als angenommen, der die
-Stimme des oder der Vorsitzenden erhalten hat.
-2
+<sup>4</sup> Die Ratsleitung pflegt die Zusammenarbeit mit den Fraktionen und Kommissionspräsidien, insbesondere hinsichtlich der Termin- und der Geschäftsplanung des Landrats.
 
-Artikel 25 Aufgaben
-1
+<sup>5</sup> Darüber hinaus hat die Ratsleitung die Ratsarbeit zu koordinieren, insbesondere die Zusammenarbeit der Kommissionen und deren gegenseitige Information zu gewährleisten. Sie hat namentlich:
 
-Die Ratsleitung vertritt den Rat nach aussen.
+- a) bei Unklarheiten die Geschäfte zur Vorbereitung an die entsprechende Kommission zuzuweisen
+- b) die Verbindung zwischen dem Landrat und der Regierung sicherzustellen
+- c) besondere Anlässe des Landrats zu organisieren
+- d) weitere Aufgaben zu erfüllen, die ihr die Landratsverordnung (RB 2.3111) und diese Geschäftsordnung übertragen
 
-5)
+###### Artikel 25a \* Notsituationen
 
-Siehe Art. 89 Kantonsverfassung (RB 1.1101).
+<sup>1</sup> Zur Sicherstellung und Gewährleistung des Ratsbetriebs in Notsituationen ist die Ratsleitung ermächtigt, Abweichungen von der Geschäftsordnung des Landrats zu beschliessen. Dies betrifft insbesondere:
 
-7
+- a) Fristen und Termine
+- b) Örtlichkeiten
+- c) Zugang der Öffentlichkeit und der Medien zu Sitzungen des Landrats
+- d) Anwesenheitspflichten
+- e) Zuständigkeiten
 
-2.3121
-2
+<sup>2</sup> Für dringende Fälle kann die Ratsleitung für die landrätlichen Kommissionen ausserordentliche Verfahren vorsehen, wie Zirkulationsbeschlüsse, Telefonkonferenzen, Videokonferenzen und anderes. Für die Durchführung dieser Verfahren erlässt die Ratsleitung die erforderlichen Weisungen.
 
-Kanton Uri
+###### Artikel 26 Weitere Sitzungsteilnehmer und ‑teilnehmerinnen, Protokoll
 
-Sie hat:
+<sup>1</sup> Das Ratssekretariat und der Kanzleidirektor oder die Kanzleidirektorin nehmen an den Sitzungen der Ratsleitung mit beratender Stimme teil. Das Ratssekretariat führt das Protokoll.
 
-a)
-b)
-c)
-d)
+<sup>2</sup> Die Ratsleitung kann bei Bedarf weitere Personen zu ihrer Sitzung einladen, namentlich die Präsidien der Kommissionen, Mitglieder des Regierungsrats oder das Präsidium des Obergerichts. Diese haben beratende Stimme.
 
-jene Kommissionen zu bestellen, die nicht vom Landrat selbst
-gewählt werden
-Fragen der Geschäftsführung zu behandeln und entsprechende Aufträge des Landrats zu erledigen
-das Landratsprotokoll zu genehmigen und Einsprachen dagegen zu
-erledigen
-die vom Landrat verabschiedeten Beschlüsse und Rechtserlasse unter Beizug der Standeskanzlei redaktionell zu bereinigen. Das entsprechende Kommissionspräsidium wird orientiert und kann ebenfalls
-beigezogen werden. In einfachen Fällen kann die Ratsleitung die redaktionelle Bereinigung dem Ratssekretariat übertragen
+###### Artikel 27 Öffentlichkeit
 
-Im Rahmen dieser Zuständigkeit kann die Ratsleitung dem Landrat Anträge stellen. Sie ist ferner befugt, Empfehlungen an den Landrat und an den
-Regierungsrat zu formulieren.
-3
+<sup>1</sup> Die Sitzungen der Ratsleitung sind nicht öffentlich.
 
-Die Ratsleitung pflegt die Zusammenarbeit mit den Fraktionen und Kommissionspräsidien, insbesondere hinsichtlich der Termin- und der Geschäftsplanung des Landrats.
-4
+<sup>2</sup> Die Mitglieder der Ratsleitung sind berechtigt, ihre Fraktion oder ihre Gruppierung über den Gang der Verhandlungen im Allgemeinen und über die Beschlüsse der Ratsleitung zu orientieren. Das gleiche Recht steht den weiteren Sitzungsteilnehmern und ‑teilnehmerinnen gegenüber ihrer Behörde zu.
 
-Darüber hinaus hat die Ratsleitung die Ratsarbeit zu koordinieren, insbesondere die Zusammenarbeit der Kommissionen und deren gegenseitige Information zu gewährleisten. Sie hat namentlich:
-5
+### 4.3.2 Stimmenzähler und Stimmenzählerin
 
-a)
-b)
-c)
-d)
+###### Artikel 28 Aufgaben, Ersatz
 
-bei Unklarheiten die Geschäfte zur Vorbereitung an die entsprechende Kommission zuzuweisen
-die Verbindung zwischen dem Landrat und der Regierung sicherzustellen
-besondere Anlässe des Landrats zu organisieren
-weitere Aufgaben zu erfüllen, die ihr die Landratsverordnung
-(RB 2.3111) und diese Geschäftsordnung übertragen
+<sup>1</sup> Die Stimmenzähler oder Stimmenzählerinnen ermitteln die Abstimmungsresultate zuhanden des Präsidiums. Sie stehen dem Präsidium bei der Feststellung des erforderlichen Mehrs zur Verfügung und wirken mit bei der Losziehung in Wahlgeschäften.
 
-Artikel 25a *
+<sup>2</sup> Bei Abwesenheit oder Verhinderung eines Stimmenzählers oder einer Stimmenzählerin bezeichnet das Ratspräsidium bei Bedarf einen Ersatz. \*
 
-Notsituationen
+<sup>3</sup> Die Ratsleitung kann das Vizepräsidium beauftragen, wie die beiden Stimmenzähler oder Stimmenzählerinnen einen Teil des Abstimmungsergebnisses im Landrat zu ermitteln.
 
-Zur Sicherstellung und Gewährleistung des Ratsbetriebs in Notsituationen
-ist die Ratsleitung ermächtigt, Abweichungen von der Geschäftsordnung des
-Landrats zu beschliessen. Dies betrifft insbesondere:
-1
+## 4.4 Die Kommissionen
 
-a)
-b)
-c)
-d)
-e)
-8
+### 4.4.1 Allgemeine Bestimmungen
 
-Fristen und Termine
-Örtlichkeiten
-Zugang der Öffentlichkeit und der Medien zu Sitzungen des Landrats
-Anwesenheitspflichten
-Zuständigkeiten
+###### Artikel 29 Aufgaben und Antragsrecht
 
-Kanton Uri
+<sup>1</sup> Die Kommissionen haben die ihnen überwiesenen Geschäfte so vorzubereiten, dass der Landrat aufgrund ihrer Berichterstattung die Geschäfte sachgerecht entscheiden kann.
 
-2.3121
+<sup>2</sup> Bei der Änderung von Rechtserlassen ist ihr Prüfungs- und Antragsrecht nicht auf jene Bestimmungen beschränkt, die der Regierungsrat zur Änderung vorschlägt.
 
-Für dringende Fälle kann die Ratsleitung für die landrätlichen Kommissionen ausserordentliche Verfahren vorsehen, wie Zirkulationsbeschlüsse, Telefonkonferenzen, Videokonferenzen und anderes. Für die Durchführung
-dieser Verfahren erlässt die Ratsleitung die erforderlichen Weisungen.
-2
+###### Artikel 30 Arbeitsweise
 
-Artikel 26 Weitere Sitzungsteilnehmer und -teilnehmerinnen, Protokoll
-Das Ratssekretariat und der Kanzleidirektor oder die Kanzleidirektorin nehmen an den Sitzungen der Ratsleitung mit beratender Stimme teil. Das Ratssekretariat führt das Protokoll.
-1
+<sup>1</sup> Die Kommissionen regeln ihre Verhandlungsmethode, die Art und den Umfang der Protokollierung und der Berichterstattung sowie die Antragstellung im Landrat selbstständig.
 
-Die Ratsleitung kann bei Bedarf weitere Personen zu ihrer Sitzung einladen, namentlich die Präsidien der Kommissionen, Mitglieder des Regierungsrats oder das Präsidium des Obergerichts. Diese haben beratende
-Stimme.
-2
+<sup>2</sup> Sie können insbesondere Unterkommissionen bilden.
 
-Artikel 27 Öffentlichkeit
-1
+###### Artikel 31 Amtszwang
 
-Die Sitzungen der Ratsleitung sind nicht öffentlich.
+<sup>1</sup> Jedes Mitglied des Rats ist verpflichtet, Wahlen in Kommissionen anzunehmen.
 
-Die Mitglieder der Ratsleitung sind berechtigt, ihre Fraktion oder ihre Gruppierung über den Gang der Verhandlungen im Allgemeinen und über die Beschlüsse der Ratsleitung zu orientieren. Das gleiche Recht steht den weiteren Sitzungsteilnehmern und -teilnehmerinnen gegenüber ihrer Behörde zu.
-2
+###### Artikel 32 Wahl und Veröffentlichung
 
-4.3.2 Stimmenzähler und Stimmenzählerin
-Artikel 28 Aufgaben, Ersatz
-Die Stimmenzähler oder Stimmenzählerinnen ermitteln die Abstimmungsresultate zuhanden des Präsidiums. Sie stehen dem Präsidium bei der Feststellung des erforderlichen Mehrs zur Verfügung und wirken mit bei der Losziehung in Wahlgeschäften.
-1
+<sup>1</sup> Der Landrat wählt zu Beginn der Amtsdauer die ständigen Kommissionen.
 
-Bei Abwesenheit oder Verhinderung eines Stimmenzählers oder einer
-Stimmenzählerin bezeichnet das Ratspräsidium bei Bedarf einen Ersatz. *
-2
+<sup>2</sup> Bei der Bestellung der Kommissionen ist auf die Vertretung der einzelnen Fraktionen im Verhältnis zu ihrem Mitgliederbestand, jedoch unter gebührender Beachtung der Minderheiten, bestmöglich Rücksicht zu nehmen.
 
-Die Ratsleitung kann das Vizepräsidium beauftragen, wie die beiden Stimmenzähler oder Stimmenzählerinnen einen Teil des Abstimmungsergebnisses im Landrat zu ermitteln.
-3
+<sup>3</sup> Das Ratssekretariat veröffentlicht die Zusammensetzung der landrätlichen Kommissionen im Amtsblatt.
 
-9
+###### Artikel 33 Ersatz
 
-2.3121
+<sup>1</sup> Die Ratsleitung nimmt Ersatzwahlen in die ständigen und nicht ständigen Kommissionen vor.
 
-Kanton Uri
+<sup>2</sup> Vorübergehend verhinderte Mitglieder ständiger Kommissionen werden nur ersetzt, wenn die Verhinderung wahrscheinlich längere Zeit dauert.
 
-4.4 Die Kommissionen
-4.4.1 Allgemeine Bestimmungen
-Artikel 29 Aufgaben und Antragsrecht
-Die Kommissionen haben die ihnen überwiesenen Geschäfte so vorzubereiten, dass der Landrat aufgrund ihrer Berichterstattung die Geschäfte
-sachgerecht entscheiden kann.
-1
+###### Artikel 34 Aufgaben des Präsidiums und des Vizepräsidiums
 
-Bei der Änderung von Rechtserlassen ist ihr Prüfungs- und Antragsrecht
-nicht auf jene Bestimmungen beschränkt, die der Regierungsrat zur Änderung vorschlägt.
-2
+<sup>1</sup> Das Kommissionspräsidium veranlasst im Einvernehmen mit dem Vorsteher oder der Vorsteherin der zuständigen regierungsrätlichen Direktion bzw. mit dem Obergerichtspräsidium die Einberufung der Kommission, kontrolliert, ob die Unterlagen den Kommissionsmitgliedern rechtzeitig zugestellt worden sind, leitet die Kommissionstätigkeit und sorgt für die Berichterstattung und Antragstellung im Landrat. \*
 
-Artikel 30 Arbeitsweise
-Die Kommissionen regeln ihre Verhandlungsmethode, die Art und den Umfang der Protokollierung und der Berichterstattung sowie die Antragstellung
-im Landrat selbstständig.
-1
+<sup>2</sup> Bei Verhinderung des Kommissionspräsidiums handelt das Vizepräsidium.
 
-2
+###### Artikel 35 Sitzungsplanung
 
-Sie können insbesondere Unterkommissionen bilden.
+<sup>1</sup> Jede Kommission erarbeitet für sich eine Jahresplanung der Sitzungen, die sie durchzuführen gedenkt. Dabei orientiert sie sich an der Geschäftsplanung der Ratsleitung.
 
-Artikel 31 Amtszwang
-Jedes Mitglied des Rats ist verpflichtet, Wahlen in Kommissionen anzunehmen.
-1
+###### Artikel 36 Teilnahme der Regierung, des Obergerichtspräsidiums und der Verwaltung: im Allgemeinen \*
 
-Artikel 32 Wahl und Veröffentlichung
-1
+<sup>1</sup> Das zuständige Regierungsmitglied nimmt in der Regel an den Kommissionssitzungen teil. Es hat beratende Stimme und kann Anträge stellen. Die Kommission kann die Vertretung des Regierungsrats jedoch ohne Begründung für die ganze Sitzung oder für Teile davon ausschliessen.
 
-Der Landrat wählt zu Beginn der Amtsdauer die ständigen Kommissionen.
+<sup>2</sup> Dem teilnehmenden Mitglied des Regierungsrats steht es frei, bei den Kommissionsverhandlungen Sachbearbeiter oder Sachbearbeiterinnen mitzunehmen.
 
-Bei der Bestellung der Kommissionen ist auf die Vertretung der einzelnen
-Fraktionen im Verhältnis zu ihrem Mitgliederbestand, jedoch unter gebührender Beachtung der Minderheiten, bestmöglich Rücksicht zu nehmen.
-2
+<sup>3</sup> Mit Zustimmung des Kommissionspräsidiums kann das zuständige Regierungsmitglied an seiner Stelle ausnahmsweise einen Sachbearbeiter oder eine Sachbearbeiterin zur Kommissionssitzung delegieren. Absatz 1 gilt in diesem Fall sinngemäss. Die Kommissionen haben indessen das Recht, die persönliche Anwesenheit des Vorstehers oder der Vorsteherin der zuständigen Direktion zu verlangen.
 
-Das Ratssekretariat veröffentlicht die Zusammensetzung der landrätlichen
-Kommissionen im Amtsblatt.
-3
+<sup>4</sup> Die Absätze 1, 2 und 3 gelten sinngemäss für die Organe selbstständiger juristischer Personen, für die dem Regierungsrat nach den massgebenden Rechtsgrundlagen die Vertretung vor dem Landrat nicht zukommt. \*
 
-Artikel 33 Ersatz
-Die Ratsleitung nimmt Ersatzwahlen in die ständigen und nicht ständigen
-Kommissionen vor.
-1
+<sup>5</sup> Die Absätze 1, 2 und 3 geltend sinngemäss für das Obergerichtspräsidium. Das Obergerichtspräsidium vertritt die Geschäfte der Justizverwaltung in der zuständigen Kommission. Das Obergerichtspräsidium nimmt in der Regel an diesen Kommissionssitzungen teil. Es hat beratende Stimme und kann Anträge stellen. \*
 
-10
+###### Artikel 37 Teilnahme der Regierung, des Obergerichtspräsidiums und der Verwaltung: bei Aufsichtskommissionen \*
 
-Kanton Uri
+<sup>1</sup> Die Staatspolitische Kommission und die Finanzkommission tagen bei der Ausübung ihrer Aufsichtstätigkeit grundsätzlich ohne Mitglieder des Regierungsrats und der Verwaltung und ohne Obergerichtspräsidium. Sie laden diese bei Bedarf ein.
 
-2.3121
+<sup>2</sup> Im Übrigen gelten die allgemeinen Regeln über die Teilnahme der Regierung und der Verwaltung bzw. des Obergerichtspräsidiums an Kommissionssitzungen.
 
-Vorübergehend verhinderte Mitglieder ständiger Kommissionen werden nur
-ersetzt, wenn die Verhinderung wahrscheinlich längere Zeit dauert.
-2
+###### Artikel 38 Einberufung durch Kommissionsmitglieder
 
-Artikel 34 Aufgaben des Präsidiums und des Vizepräsidiums
-Das Kommissionspräsidium veranlasst im Einvernehmen mit dem Vorsteher oder der Vorsteherin der zuständigen regierungsrätlichen Direktion bzw.
-mit dem Obergerichtspräsidium die Einberufung der Kommission,
-kontrolliert, ob die Unterlagen den Kommissionsmitgliedern rechtzeitig zugestellt worden sind, leitet die Kommissionstätigkeit und sorgt für die Berichterstattung und Antragstellung im Landrat. *
-1
+<sup>1</sup> Mitglieder einer Kommission haben das Recht, eine Kommissionssitzung einberufen zu lassen, wenn folgende Voraussetzungen erfüllt sind:
 
-2
+- a) bei Kommissionen, denen sieben oder weniger Mitglieder angehören, müssen mindestens zwei Mitglieder, die nicht der gleichen Fraktion angehören, das Begehren gemeinsam stellen
+- b) bei Kommissionen mit mehr als sieben Mitgliedern müssen mindestens drei Mitglieder, die nicht der gleichen Fraktion angehören, das Begehren gemeinsam stellen
 
-Bei Verhinderung des Kommissionspräsidiums handelt das Vizepräsidium.
+<sup>2</sup> Das Begehren ist schriftlich und begründet dem Kommissionspräsidium einzureichen.
 
-Artikel 35 Sitzungsplanung
-Jede Kommission erarbeitet für sich eine Jahresplanung der Sitzungen, die
-sie durchzuführen gedenkt. Dabei orientiert sie sich an der Geschäftsplanung der Ratsleitung.
-1
+###### Artikel 39 Verhandlungen
 
-Artikel 36 Teilnahme der Regierung, des Obergerichtspräsidiums und der
-Verwaltung: im Allgemeinen *
-Das zuständige Regierungsmitglied nimmt in der Regel an den Kommissionssitzungen teil. Es hat beratende Stimme und kann Anträge stellen. Die
-Kommission kann die Vertretung des Regierungsrats jedoch ohne Begründung für die ganze Sitzung oder für Teile davon ausschliessen.
-1
+<sup>1</sup> Soweit diese Vorschrift oder die Kommission nicht ausdrücklich etwas anderes bestimmen, sind die Regeln anzuwenden, die für die Verhandlungen im Landrat gelten. Abweichend davon gilt Folgendes:
 
-Dem teilnehmenden Mitglied des Regierungsrats steht es frei, bei den
-Kommissionsverhandlungen Sachbearbeiter oder Sachbearbeiterinnen mitzunehmen.
-2
+- a) die Einschränkung, dass niemand mehr als zweimal zum selben Gegenstand sprechen darf, gilt nicht
+- b) Beschlüsse werden stets mit dem einfachen Mehr der Stimmenden gefasst
 
-Mit Zustimmung des Kommissionspräsidiums kann das zuständige Regierungsmitglied an seiner Stelle ausnahmsweise einen Sachbearbeiter oder
-eine Sachbearbeiterin zur Kommissionssitzung delegieren. Absatz 1 gilt in
-diesem Fall sinngemäss. Die Kommissionen haben indessen das Recht, die
-persönliche Anwesenheit des Vorstehers oder der Vorsteherin der zuständigen Direktion zu verlangen.
-3
+###### Artikel 40 Stimmrecht des Präsidiums
 
-Die Absätze 1, 2 und 3 gelten sinngemäss für die Organe selbstständiger
-juristischer Personen, für die dem Regierungsrat nach den massgebenden
-Rechtsgrundlagen die Vertretung vor dem Landrat nicht zukommt. *
-4
+<sup>1</sup> Das Präsidium nimmt sein Stimmrecht folgendermassen wahr:
 
-11
+- a) bei offenen Sachabstimmungen stimmt das Präsidium nicht; bei Stimmengleichheit gibt es den Stichentscheid
+- b) hingegen stimmt das Präsidium bei Wahlen und geheimen Abstimmungen mit; bei Stimmengleichheit entscheidet das Los
+- c) bei der Abstimmung über Minderheitsanträge stimmt das Präsidium mit
 
-2.3121
+###### Artikel 41 Beschlüsse
 
-Kanton Uri
+<sup>1</sup> Kommissionen sind verhandlungs- und beschlussfähig, wenn die Mehrheit ihrer Mitglieder anwesend ist.
 
-Die Absätze 1, 2 und 3 geltend sinngemäss für das Obergerichtspräsidium.
-Das Obergerichtspräsidium vertritt die Geschäfte der Justizverwaltung in der
-zuständigen Kommission. Das Obergerichtspräsidium nimmt in der Regel an
-diesen Kommissionssitzungen teil. Es hat beratende Stimme und kann Anträge stellen. *
-5
+<sup>2</sup> Die Kommissionsanträge sind den Mitgliedern des Landrats und des Regierungsrats schriftlich zuzustellen; Minderheitsanträge sind, sofern dies ausdrücklich verlangt wird, wie folgt aufzunehmen:
 
-Artikel 37 Teilnahme der Regierung, des Obergerichtspräsidiums und der
-Verwaltung: bei Aufsichtskommissionen *
-Die Staatspolitische Kommission und die Finanzkommission tagen bei der
-Ausübung ihrer Aufsichtstätigkeit grundsätzlich ohne Mitglieder des Regierungsrats und der Verwaltung und ohne Obergerichtspräsidium. Sie laden
-diese bei Bedarf ein.
-1
+- a) bei Kommissionen, denen sieben oder weniger Mitglieder angehören, wenn der Minderheitsantrag zwei Stimmen erhält
+- b) bei Kommissionen, denen mehr als sieben Mitglieder angehören, wenn der Minderheitsantrag wenigstens drei Stimmen erhält
 
-Im Übrigen gelten die allgemeinen Regeln über die Teilnahme der Regierung und der Verwaltung bzw. des Obergerichtspräsidiums an Kommissionssitzungen.
-2
+###### Artikel 42 Informationsrechte
 
-Artikel 38 Einberufung durch Kommissionsmitglieder
-Mitglieder einer Kommission haben das Recht, eine Kommissionssitzung
-einberufen zu lassen, wenn folgende Voraussetzungen erfüllt sind:
-1
+<sup>1</sup> Die Informationsrechte der Kommissionen richten sich nach der Verordnung über den Landrat (RB 2.3111)[^8].
 
-a)
-b)
+###### Artikel 43 Auskunftsrecht
 
-bei Kommissionen, denen sieben oder weniger Mitglieder angehören,
-müssen mindestens zwei Mitglieder, die nicht der gleichen Fraktion
-angehören, das Begehren gemeinsam stellen
-bei Kommissionen mit mehr als sieben Mitgliedern müssen mindestens drei Mitglieder, die nicht der gleichen Fraktion angehören, das
-Begehren gemeinsam stellen
+<sup>1</sup> Die Kommissionen haben Anspruch darauf, vom zuständigen Regierungsratsmitglied periodisch, mindestens aber zweimal pro Jahr, orientiert zu werden.
 
-Das Begehren ist schriftlich und begründet dem Kommissionspräsidium
-einzureichen.
-2
+###### Artikel 44 \* Konkordatsgeschäfte
 
-Artikel 39 Verhandlungen
-Soweit diese Vorschrift oder die Kommission nicht ausdrücklich etwas
-anderes bestimmen, sind die Regeln anzuwenden, die für die Verhandlungen im Landrat gelten. Abweichend davon gilt Folgendes:
-1
+<sup>1</sup> Das zuständige Regierungsmitglied informiert die zuständige Sachkommission regelmässig über wichtige interkantonale Entwicklungen.
 
-a)
-b)
+<sup>2</sup> Beabsichtigt der Regierungsrat, mit einem oder mehreren Kantonen formelle Vertragsverhandlungen aufzunehmen oder eine entsprechende Anfrage eines anderen Kantons abzulehnen, hört er die zuständige Sachkommission vorher an.
 
-12
+<sup>3</sup> Ersuchen ein oder mehrere Kantone den Regierungsrat um Vertragsverhandlungen, hört dieser die zuständige Sachkommission an, sobald er zum ersten Mal zu einem ausformulierten Entwurf oder zu zentralen Einzelfragen Stellung nimmt.
 
-die Einschränkung, dass niemand mehr als zweimal zum selben Gegenstand sprechen darf, gilt nicht
-Beschlüsse werden stets mit dem einfachen Mehr der Stimmenden
-gefasst
+<sup>4</sup> Darüber hinaus hört der Regierungsrat die zuständige Sachkommission vor wichtigen Verhandlungen und Entscheidungen zu interkantonalen Verträgen an.
 
-Kanton Uri
+<sup>5</sup> Die zuständige Sachkommission hat das Recht, dem Regierungsrat auch ausserhalb einer Anhörung Empfehlungen zu interkantonalen Verträgen zu erteilen. Der Regierungsrat informiert die zuständige Kommission über das Ergebnis ihrer Empfehlungen.
 
-2.3121
+<sup>6</sup> Diese Bestimmung gilt nur für rechtsetzende interkantonale Verträge.
 
-Artikel 40 Stimmrecht des Präsidiums
-1
+###### Artikel 45 Geheimhaltungspflicht
 
-Das Präsidium nimmt sein Stimmrecht folgendermassen wahr:
+<sup>1</sup> Die Kommissionssitzungen sind nicht öffentlich.
 
-a)
-b)
-c)
+<sup>2</sup> Verhandlungen in den Kommissionen und die Kommissionsprotokolle sind vertraulich zu behandeln.
 
-bei offenen Sachabstimmungen stimmt das Präsidium nicht; bei Stimmengleichheit gibt es den Stichentscheid
-hingegen stimmt das Präsidium bei Wahlen und geheimen Abstimmungen mit; bei Stimmengleichheit entscheidet das Los
-bei der Abstimmung über Minderheitsanträge stimmt das Präsidium
-mit
+<sup>3</sup> Die Kommission bestimmt, wem die Protokolle zur Verfügung gestellt werden. Ausnahmsweise kann das Kommissionspräsidium darüber entscheiden; es hat die Kommission nachträglich über seinen Entscheid zu orientieren.
 
-Artikel 41 Beschlüsse
-Kommissionen sind verhandlungs- und beschlussfähig, wenn die Mehrheit
-ihrer Mitglieder anwesend ist.
-1
+<sup>4</sup> Die Kommissionsmitglieder sind berechtigt, ihre Fraktion oder ihre Gruppierung über den Gang der Verhandlungen im Allgemeinen und über die Beschlüsse der Kommission zu orientieren.
 
-Die Kommissionsanträge sind den Mitgliedern des Landrats und des Regierungsrats schriftlich zuzustellen; Minderheitsanträge sind, sofern dies
-ausdrücklich verlangt wird, wie folgt aufzunehmen:
-2
+<sup>5</sup> Soweit das Amtsgeheimnis betroffen ist, richtet sich die Geheimhaltungspflicht nach der Verordnung über den Landrat (RB 2.3111)[^9].
 
-a)
-b)
+<sup>6</sup> Nach Erledigung der Arbeit in der Kommission sind vertrauliche Kommissionsakten geheim zu halten. Sie können der Standeskanzlei abgeliefert werden.
 
-bei Kommissionen, denen sieben oder weniger Mitglieder angehören,
-wenn der Minderheitsantrag zwei Stimmen erhält
-bei Kommissionen, denen mehr als sieben Mitglieder angehören,
-wenn der Minderheitsantrag wenigstens drei Stimmen erhält
+###### Artikel 46 Zusammenwirken
 
-Artikel 42 Informationsrechte
-Die Informationsrechte der Kommissionen richten sich nach der Verordnung über den Landrat (RB 2.3111)6).
-1
+<sup>1</sup> Die Präsidien der ständigen Kommissionen besprechen Abgrenzungen und gegenseitige Ergänzungen der Kommissionstätigkeit. \*
 
-Artikel 43 Auskunftsrecht
-Die Kommissionen haben Anspruch darauf, vom zuständigen Regierungsratsmitglied periodisch, mindestens aber zweimal pro Jahr, orientiert zu werden.
-1
+<sup>2</sup> Das Landratspräsidium lädt die Kommissionspräsidien bei Bedarf zu einer Sitzung ein, jährlich jedoch mindestens einmal.
 
-Artikel 44 *Konkordatsgeschäfte
-Das zuständige Regierungsmitglied informiert die zuständige Sachkommission regelmässig über wichtige interkantonale Entwicklungen.
-1
+<sup>3</sup> Das Ratspräsidium führt den Vorsitz und entscheidet allfällige Streitigkeiten nach Absatz 1. Es sorgt für die Koordination der Aufgaben, die den Kommissionen einerseits und der Ratsleitung anderseits übertragen sind.
 
-6)
+###### Artikel 47 Sekretariat
 
-Redaktionelle Änderung gemäss Beschluss der Ratsleitung vom 17. Dezember
-2020.
+<sup>1</sup> Das Ratssekretariat nimmt an den Kommissionssitzungen mit beratender Stimme teil.
 
-13
+<sup>2</sup> Es führt das Protokoll, sofern die Kommission nach Absprache mit dem zuständigen Regierungsratsmitglied hiefür nicht das Sekretariat der sachbezogenen Direktion beansprucht.
 
-2.3121
+### 4.4.2 Ständige Kommissionen: Arten und allgemeine Regeln
 
-Kanton Uri
+###### Artikel 48 Arten
 
-Beabsichtigt der Regierungsrat, mit einem oder mehreren Kantonen formelle Vertragsverhandlungen aufzunehmen oder eine entsprechende Anfrage eines anderen Kantons abzulehnen, hört er die zuständige Sachkommission vorher an.
-2
+<sup>1</sup> Der Landrat wählt das Präsidium, das Vizepräsidium und die Mitglieder der folgenden ständigen Kommissionen:
 
-Ersuchen ein oder mehrere Kantone den Regierungsrat um Vertragsverhandlungen, hört dieser die zuständige Sachkommission an, sobald er zum
-ersten Mal zu einem ausformulierten Entwurf oder zu zentralen Einzelfragen
-Stellung nimmt.
-3
+- a) Aufsichtskommissionen:
+  -  Staatspolitische Kommission
+  -  Finanzkommission
+- b) Sachkommissionen:
+  -  Baukommission
+  -  Bildungs- und Kulturkommission
+  -  Gesundheits-, Sozial- und Umweltkommission
+  -  Justizkommission
+  -  Sicherheitskommission
+  -  Volkswirtschaftskommission
 
-Darüber hinaus hört der Regierungsrat die zuständige Sachkommission vor
-wichtigen Verhandlungen und Entscheidungen zu interkantonalen Verträgen
-an.
-4
+###### Artikel 49 Zusammensetzung
 
-Die zuständige Sachkommission hat das Recht, dem Regierungsrat auch
-ausserhalb einer Anhörung Empfehlungen zu interkantonalen Verträgen zu
-erteilen. Der Regierungsrat informiert die zuständige Kommission über das
-Ergebnis ihrer Empfehlungen.
-5
+<sup>1</sup> Die Staatspolitische Kommission und die Finanzkommission bestehen aus je elf Mitgliedern, die übrigen sechs ständigen Kommissionen aus je sieben Mitgliedern.
 
-6
+###### Artikel 50 Amtsdauer
 
-Diese Bestimmung gilt nur für rechtsetzende interkantonale Verträge.
+<sup>1</sup> Die Amtsdauer der ständigen Kommissionen beträgt vier Jahre, jene der Präsidien und Vizepräsidien zwei Jahre. Nach Ablauf der Amtsdauer sind Wiederwahlen möglich.
 
-Artikel 45 Geheimhaltungspflicht
-1
+###### Artikel 51 Berichterstattung an den Landrat
 
-Die Kommissionssitzungen sind nicht öffentlich.
+<sup>1</sup> Die Präsidien der Staatspolitischen Kommission und der Finanzkommission erstatten dem Landrat nach Bedarf, mindestens aber einmal im Jahr, schriftlich Bericht über ihre Tätigkeit.
 
-Verhandlungen in den Kommissionen und die Kommissionsprotokolle sind
-vertraulich zu behandeln.
-2
+<sup>2</sup> Diese Berichte werden zur Diskussion im Landrat traktandiert.
 
-Die Kommission bestimmt, wem die Protokolle zur Verfügung gestellt werden. Ausnahmsweise kann das Kommissionspräsidium darüber entscheiden; es hat die Kommission nachträglich über seinen Entscheid zu orientieren.
-3
+<sup>3</sup> Der Vorsteher oder die Vorsteherin der Finanzdirektion orientiert den Rat zudem jährlich mindestens einmal über den Finanzplan des Regierungsrats und über dessen Entwicklung.
 
-Die Kommissionsmitglieder sind berechtigt, ihre Fraktion oder ihre Gruppierung über den Gang der Verhandlungen im Allgemeinen und über die Beschlüsse der Kommission zu orientieren.
-4
+###### Artikel 52 Mitbericht anderer Kommissionen
 
-Soweit das Amtsgeheimnis betroffen ist, richtet sich die Geheimhaltungspflicht nach der Verordnung über den Landrat (RB 2.3111)7).
-5
+<sup>1</sup> Kommissionen, die von einem Sachgeschäft einer anderen Kommission mitbetroffen sind, können das Geschäft ebenfalls prüfen und der federführenden Kommission einen Mitbericht zustellen.
 
-Nach Erledigung der Arbeit in der Kommission sind vertrauliche Kommissionsakten geheim zu halten. Sie können der Standeskanzlei abgeliefert werden.
-6
+<sup>2</sup> Um die Rechte der mitbetroffenen Kommissionen nach Absatz 1 zu gewährleisten, führt das Ratssekretariat eine Liste sämtlicher zugeordneter Sachgeschäfte. Es stellt diese Liste sämtlichen Kommissionen rechtzeitig zu.
 
-7)
+<sup>3</sup> Kommissionen, die von ihrem Recht nach dieser Bestimmung Gebrauch machen wollen, teilen das unverzüglich der federführenden Kommission und dem Ratspräsidium mit.
 
-14
+<sup>4</sup> Darüber hinaus kann die federführende Kommission die mitbetroffene Kommission von sich aus zu einem Mitbericht einladen.
 
-Redaktionelle Änderung gemäss Beschluss der Ratsleitung vom 17. Dezember
-2020.
+### 4.4.3 Ständige Kommissionen: Die einzelnen Kommissionen
 
-Kanton Uri
+###### Artikel 53 Staatspolitische Kommission
 
-2.3121
+<sup>1</sup> Die Staatspolitische Kommission:
 
-Artikel 46 Zusammenwirken
-Die Präsidien der ständigen Kommissionen besprechen Abgrenzungen und
-gegenseitige Ergänzungen der Kommissionstätigkeit. *
-1
+- a) überwacht im Rahmen der Oberaufsicht die Geschäftsführung des Regierungsrats und der Kantonsverwaltung
+- b) bearbeitet übergeordnete politische Ziele und Leitsätze des Landrats
+- c) berät die regierungsrätlichen Planungen, die dem Landrat zur Kenntnis zu bringen sind, namentlich das Regierungsprogramm, soweit nicht ausdrücklich eine andere Kommission dafür zuständig ist
+- d) überwacht im Rahmen der Oberaufsicht den Geschäftsgang der Gerichte
+- e) prüft den Rechenschaftsbericht des Regierungsrats über die Kantonsverwaltung und jenen des Obergerichts über die Rechtspflege im Kanton Uri
+- f) prüft Aufsichtsbeschwerden gegen den Regierungsrat, gegen das Obergericht sowie gegen deren Mitglieder, soweit die Gesetzgebung den Landrat als zuständig erklärt
+- g) überwacht die Geschäftsführung des Kantonsspitals
+- h) bearbeitet weitere Geschäfte, die mit der allgemeinen Oberaufsicht des Landrats zusammenhängen
+- i) \* prüft den Antrag zur Wahl des Bankrats
 
-Das Landratspräsidium lädt die Kommissionspräsidien bei Bedarf zu einer
-Sitzung ein, jährlich jedoch mindestens einmal.
-2
+<sup>2</sup> Zudem übernimmt die Staatspolitische Kommission die Aufgaben der Sachkommission für das Landammannamt.
 
-Das Ratspräsidium führt den Vorsitz und entscheidet allfällige Streitigkeiten
-nach Absatz 1. Es sorgt für die Koordination der Aufgaben, die den Kommissionen einerseits und der Ratsleitung anderseits übertragen sind.
-3
+###### Artikel 54 Finanzkommission
 
-Artikel 47 Sekretariat
-Das Ratssekretariat nimmt an den Kommissionssitzungen mit beratender
-Stimme teil.
-1
+<sup>1</sup> Die Finanzkommission:
 
-Es führt das Protokoll, sofern die Kommission nach Absprache mit dem zuständigen Regierungsratsmitglied hiefür nicht das Sekretariat der sachbezogenen Direktion beansprucht.
-2
+- a) überwacht im Rahmen der Oberaufsicht den gesamten Finanzhaushalt
+- b) \* prüft das Budget und die Rechnung der Kantonsverwaltung sowie der Justizverwaltung
+- c) prüft sämtliche Vorschuss- und Nachtragskreditbegehren
+- d) prüft den Finanzhaushalt des Kantonsspitals
+- e) \* berät den Finanzplan der Kantonsverwaltung und Justizverwaltung
+- f) \* prüft alle Geschäfte, die sich auf die Gesetzgebung über die Urner Kantonalbank stützen und für die nicht ausdrücklich eine andere Kommission als zuständig bezeichnet wird
 
-4.4.2 Ständige Kommissionen: Arten und allgemeine Regeln
-Artikel 48 Arten
-Der Landrat wählt das Präsidium, das Vizepräsidium und die Mitglieder der
-folgenden ständigen Kommissionen:
-1
+<sup>2</sup> Zudem übernimmt die Finanzkommission die Aufgaben der Sachkommission für die Finanzdirektion.
 
-a)
+###### Artikel 55 Sachkommissionen: Aufgaben im Allgemeinen
 
-b)
+<sup>1</sup> Die Sachkommissionen prüfen alle Sachgeschäfte, die der Regierungsrat dem Landrat vorlegt und die nicht zum Aufgabenbereich der Staatspolitischen oder der Finanzkommission gehören. Als Sachgeschäfte gelten auch schriftliche Berichte, die der Regierungsrat dem Landrat vorlegt.
 
-Aufsichtskommissionen:
-1.
-Staatspolitische Kommission
-2.
-Finanzkommission
-Sachkommissionen:
-1.
-Baukommission
-2.
-Bildungs- und Kulturkommission
-3.
-Gesundheits-, Sozial- und Umweltkommission
-4.
-Justizkommission
-5.
-Sicherheitskommission
-6.
-Volkswirtschaftskommission
+<sup>2</sup> Jede Sachkommission prüft jene Geschäfte, die ihrer sachverwandten regierungsrätlichen Direktion entstammen.
 
-15
+###### Artikel 56 Sachkommissionen: Besondere Aufgaben
 
-2.3121
+<sup>1</sup> Die Justizkommission prüft neben den allgemeinen Aufgaben die folgenden Angelegenheiten:
 
-Kanton Uri
+- a) Begnadigungsgesuche
+- b) Petitionen, die das Präsidium nicht selbstständig dem Landrat zur Kenntnis bringt oder für die der Landrat eine Weiterbehandlung beschliesst
 
-Artikel 49 Zusammensetzung
-Die Staatspolitische Kommission und die Finanzkommission bestehen aus
-je elf Mitgliedern, die übrigen sechs ständigen Kommissionen aus je sieben
-Mitgliedern.
-1
+<sup>2</sup> Die Gesundheits-, Sozial- und Umweltkommission prüft neben den allgemeinen Aufgaben die Geschäfte des Kantonsspitals, die sich auf die Gesetzgebung über das Kantonsspital Uri stützen und für die nicht ausdrücklich eine andere Kommission als zuständig bezeichnet wird. \*
 
-Artikel 50 Amtsdauer
-Die Amtsdauer der ständigen Kommissionen beträgt vier Jahre, jene der
-Präsidien und Vizepräsidien zwei Jahre. Nach Ablauf der Amtsdauer sind
-Wiederwahlen möglich.
-1
+###### Artikel 57 \* …
 
-Artikel 51 Berichterstattung an den Landrat
-Die Präsidien der Staatspolitischen Kommission und der Finanzkommission erstatten dem Landrat nach Bedarf, mindestens aber einmal im Jahr,
-schriftlich Bericht über ihre Tätigkeit.
-1
+### 4.4.4 Nichtständige Kommissionen
 
-2
+###### Artikel 58 Wahl
 
-Diese Berichte werden zur Diskussion im Landrat traktandiert.
+<sup>1</sup> Ausnahmsweise kann der Landrat zur Behandlung eines Geschäfts nichtständige landrätliche Prüfungskommissionen einsetzen.
 
-Der Vorsteher oder die Vorsteherin der Finanzdirektion orientiert den Rat
-zudem jährlich mindestens einmal über den Finanzplan des Regierungsrats
-und über dessen Entwicklung.
-3
+<sup>2</sup> Gestützt auf den Grundsatzbeschluss des Landrats wählt die Ratsleitung die Kommissionen und bestimmt die Anzahl Mitglieder. Der Landrat kann im Einzelfall beschliessen, die Mitgliederzahl selbst festzulegen oder die Kommissionsmitglieder selbst zu wählen.
 
-Artikel 52 Mitbericht anderer Kommissionen
-Kommissionen, die von einem Sachgeschäft einer anderen Kommission
-mitbetroffen sind, können das Geschäft ebenfalls prüfen und der federführenden Kommission einen Mitbericht zustellen.
-1
+<sup>3</sup> Ausnahmsweise kann die Ratsleitung von sich aus landrätliche Kommissionen ernennen oder auf deren Ernennung verzichten.
 
-Um die Rechte der mitbetroffenen Kommissionen nach Absatz 1 zu
-gewährleisten, führt das Ratssekretariat eine Liste sämtlicher zugeordneter
-Sachgeschäfte. Es stellt diese Liste sämtlichen Kommissionen rechtzeitig
-zu.
-2
+<sup>4</sup> Die Wahlinstanz bestimmt das Präsidium der Kommission, das Vizepräsidium und die übrigen Mitglieder.
 
-Kommissionen, die von ihrem Recht nach dieser Bestimmung Gebrauch
-machen wollen, teilen das unverzüglich der federführenden Kommission und
-dem Ratspräsidium mit.
-3
+###### Artikel 59 Aufgabe und Amtsdauer
 
-Darüber hinaus kann die federführende Kommission die mitbetroffene
-Kommission von sich aus zu einem Mitbericht einladen.
-4
+<sup>1</sup> Die nicht ständige Kommission erfüllt den Auftrag, für den sie gewählt worden ist.
 
-16
+<sup>2</sup> Ihre Amtsdauer erlischt mit der Erledigung des bezüglichen Auftrags.
 
-Kanton Uri
+### 4.4.5 Vertretung in interparlamentarischen Geschäftsprüfungskommissionen
 
-2.3121
+###### Artikel 60 Wahl, Amtsdauer und Berichterstattung
 
-4.4.3 Ständige Kommissionen: Die einzelnen Kommissionen
-Artikel 53 Staatspolitische Kommission
-1
+<sup>1</sup> Die entsprechende Sachkommission wählt aus ihren Reihen die Vertretung in jene interparlamentarische Geschäftsprüfungskommissionen, die ihr Sachgebiet betreffen. Die Namen der Gewählten sind umgehend der Standeskanzlei zu melden.
 
-Die Staatspolitische Kommission:
+<sup>2</sup> Soweit das übergeordnete Recht nichts anderes bestimmt, werden diese Vertretungen für die Dauer der laufenden Amtsperiode des Landrats gewählt.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i) *
+<sup>3</sup> Die Vertretung in interparlamentarischen Geschäftsprüfungskommissionen erstattet dem Landrat nach Bedarf, mindestens aber einmal im Jahr, schriftlich Bericht über ihre Tätigkeit. Sie bestimmt die Form und die Art der Berichterstattung.
 
-überwacht im Rahmen der Oberaufsicht die Geschäftsführung des
-Regierungsrats und der Kantonsverwaltung
-bearbeitet übergeordnete politische Ziele und Leitsätze des Landrats
-berät die regierungsrätlichen Planungen, die dem Landrat zur Kenntnis zu bringen sind, namentlich das Regierungsprogramm, soweit
-nicht ausdrücklich eine andere Kommission dafür zuständig ist
-überwacht im Rahmen der Oberaufsicht den Geschäftsgang der Gerichte
-prüft den Rechenschaftsbericht des Regierungsrats über die
-Kantonsverwaltung und jenen des Obergerichts über die Rechtspflege im Kanton Uri
-prüft Aufsichtsbeschwerden gegen den Regierungsrat, gegen das
-Obergericht sowie gegen deren Mitglieder, soweit die Gesetzgebung
-den Landrat als zuständig erklärt
-überwacht die Geschäftsführung des Kantonsspitals
-bearbeitet weitere Geschäfte, die mit der allgemeinen Oberaufsicht
-des Landrats zusammenhängen
-prüft den Antrag zur Wahl des Bankrats
+<sup>4</sup> Die Berichte der Vertretungen werden zur Diskussion im Landrat traktandiert.
 
-Zudem übernimmt die Staatspolitische Kommission die Aufgaben der
-Sachkommission für das Landammannamt.
-2
+### 4.4.6 Parlamentarische Untersuchungskommission
 
-Artikel 54 Finanzkommission
-1
+###### Artikel 61 Parlamentarische Untersuchungskommission (PUK)
 
-Die Finanzkommission:
+<sup>1</sup> Der Landrat kann nach den Bestimmungen der Landratsverordnung (RB 2.3111) eine parlamentarische Untersuchungskommission einsetzen.
 
-a)
-b) *
-c)
-d)
-e) *
-f) *
+## 4.5 Ratsdienste
 
-überwacht im Rahmen der Oberaufsicht den gesamten Finanzhaushalt
-prüft das Budget und die Rechnung der Kantonsverwaltung sowie der
-Justizverwaltung
-prüft sämtliche Vorschuss- und Nachtragskreditbegehren
-prüft den Finanzhaushalt des Kantonsspitals
-berät den Finanzplan der Kantonsverwaltung und Justizverwaltung
-prüft alle Geschäfte, die sich auf die Gesetzgebung über die Urner
-Kantonalbank stützen und für die nicht ausdrücklich eine andere
-Kommission als zuständig bezeichnet wird
-17
+### 4.5.1 Ratssekretariat
 
-2.3121
+###### Artikel 62 Wahl und Unterstellung
 
-Kanton Uri
+<sup>1</sup> Der Landrat wählt auf Antrag der Ratsleitung das Ratssekretariat[^10], das ausschliesslich dem Landrat, der Ratsleitung, dem Landratspräsidium und den Kommissionen zur Verfügung steht.
 
-Zudem übernimmt die Finanzkommission die Aufgaben der Sachkommission für die Finanzdirektion.
-2
+<sup>2</sup> Das Ratssekretariat wird im Auftragsverhältnis nach der Nebenamtsverordnung (RB 2.2251) beschäftigt oder nach der Personalverordnung (RB 2.4211) angestellt.
 
-Artikel 55 Sachkommissionen: Aufgaben im Allgemeinen
-Die Sachkommissionen prüfen alle Sachgeschäfte, die der Regierungsrat
-dem Landrat vorlegt und die nicht zum Aufgabenbereich der Staatspolitischen oder der Finanzkommission gehören. Als Sachgeschäfte gelten auch
-schriftliche Berichte, die der Regierungsrat dem Landrat vorlegt.
-1
+<sup>3</sup> Das Ratssekretariat ist fachlich dem Landratspräsidium unterstellt. Administrativ ist es der Standeskanzlei angegliedert.
 
-Jede Sachkommission prüft jene Geschäfte, die ihrer sachverwandten regierungsrätlichen Direktion entstammen.
-2
+###### Artikel 63 Aufgaben
 
-Artikel 56 Sachkommissionen: Besondere Aufgaben
-Die Justizkommission prüft neben den allgemeinen Aufgaben die folgenden Angelegenheiten:
-1
+<sup>1</sup> Im Rahmen der Geschäftsordnung des Landrats bestimmt die Ratsleitung die Aufgaben, die das Ratssekretariat zu erfüllen hat.
 
-a)
-b)
+<sup>2</sup> Das Ratssekretariat hat namentlich:
 
-Begnadigungsgesuche
-Petitionen, die das Präsidium nicht selbstständig dem Landrat zur
-Kenntnis bringt oder für die der Landrat eine Weiterbehandlung beschliesst
+- a) das Protokoll im Ratsplenum zu führen
+- b) die Kommissionssitzungen zu planen, zu organisieren und zu koordinieren
+- c) die Sekretariatsarbeit für die ständigen und nicht ständigen Kommissionen zu besorgen, sofern die Kommission nach Absprache mit dem zuständigen Regierungsratsmitglied hiefür nicht das Sekretariat der sachbezogenen Direktion beansprucht
+- d) Dokumentationsaufträge und weitere Aufträge des Landratspräsidiums, der Ratsleitung oder einzelner Kommissionspräsidien zu erfüllen. Umfangreiche Aufträge einzelner Kommissionspräsidien sind vorgängig vom Landratspräsidium zu genehmigen
+- e) den Landrat, die Ratsleitung und das Landratspräsidium in Rechts- und Verfahrensfragen zu beraten, soweit hiefür nicht der Rechts- und Beschwerdedienst beansprucht wird
 
-Die Gesundheits-, Sozial- und Umweltkommission prüft neben den allgemeinen Aufgaben die Geschäfte des Kantonsspitals, die sich auf die Gesetzgebung über das Kantonsspital Uri stützen und für die nicht ausdrücklich eine andere Kommission als zuständig bezeichnet wird. *
-2
+### 4.5.2 Landweibel
 
-Artikel 57 *…
-4.4.4 Nichtständige Kommissionen
-Artikel 58 Wahl
-Ausnahmsweise kann der Landrat zur Behandlung eines Geschäfts nichtständige landrätliche Prüfungskommissionen einsetzen.
-1
+###### Artikel 64 Aufgaben
 
-Gestützt auf den Grundsatzbeschluss des Landrats wählt die Ratsleitung
-die Kommissionen und bestimmt die Anzahl Mitglieder. Der Landrat kann im
-Einzelfall beschliessen, die Mitgliederzahl selbst festzulegen oder die Kommissionsmitglieder selbst zu wählen.
-2
+<sup>1</sup> Der Landweibel bedient den Landrat, das Landratspräsidium, die Ratsleitung und die landrätlichen Kommissionen.
 
-18
+<sup>2</sup> Er erstellt die Sitzgeld- und Spesenliste und besorgt die Auszahlung, soweit diese nicht auf anderem Weg erfolgt.
 
-Kanton Uri
+### 4.5.3 Standeskanzlei
 
-2.3121
+###### Artikel 65 Aufgaben
 
-Ausnahmsweise kann die Ratsleitung von sich aus landrätliche Kommissionen ernennen oder auf deren Ernennung verzichten.
-3
+<sup>1</sup> Die Standeskanzlei besorgt die administrativen Sekretariatsarbeiten des Landrats, soweit sie nicht dem Ratssekretariat oder dem Landweibel obliegen.
 
-Die Wahlinstanz bestimmt das Präsidium der Kommission, das Vizepräsidium und die übrigen Mitglieder.
-4
+# 5 Sitzungen Des Landrats
 
-Artikel 59 Aufgabe und Amtsdauer
-Die nicht ständige Kommission erfüllt den Auftrag, für den sie gewählt worden ist.
-1
+## 5.1 Sessionen
 
-2
+###### Artikel 66 Sessionsplanung
 
-Ihre Amtsdauer erlischt mit der Erledigung des bezüglichen Auftrags.
+<sup>1</sup> Der Landrat tagt regelmässig in eintägigen Sessionen. Wenn es die Anzahl oder die Art der Geschäfte erfordern, kann die Ratsleitung mehrtägige Sessionen anordnen.
 
-4.4.5 Vertretung in interparlamentarischen
-Geschäftsprüfungskommissionen
-Artikel 60 Wahl, Amtsdauer und Berichterstattung
-Die entsprechende Sachkommission wählt aus ihren Reihen die Vertretung
-in jene interparlamentarische Geschäftsprüfungskommissionen, die ihr
-Sachgebiet betreffen. Die Namen der Gewählten sind umgehend der Standeskanzlei zu melden.
-1
+<sup>2</sup> Die Ratsleitung legt die Termine für die Sessionen im Verlauf des ersten Semesters des Vorjahres fest. Sie berücksichtigt dabei ihre Geschäftsplanung. Bevor sie die Sessionstermine festlegt, hört sie den Regierungsrat an.
 
-Soweit das übergeordnete Recht nichts anderes bestimmt, werden diese
-Vertretungen für die Dauer der laufenden Amtsperiode des Landrats
-gewählt.
-2
+<sup>3</sup> Das Ratssekretariat teilt diese Termine den Ratsmitgliedern mit und veröffentlicht sie anschliessend im Amtsblatt.
 
-Die Vertretung in interparlamentarischen Geschäftsprüfungskommissionen
-erstattet dem Landrat nach Bedarf, mindestens aber einmal im Jahr, schriftlich Bericht über ihre Tätigkeit. Sie bestimmt die Form und die Art der Be richterstattung.
-3
+###### Artikel 67 Ort und Dauer der Sessionen \*
 
-Die Berichte der Vertretungen werden zur Diskussion im Landrat traktandiert.
-4
+<sup>1</sup> Die Sitzungen des Landrats finden in der Regel im Landratssaal zu Altdorf statt.
 
-4.4.6 Parlamentarische Untersuchungskommission
-Artikel 61 Parlamentarische Untersuchungskommission (PUK)
-Der Landrat kann nach den Bestimmungen der Landratsverordnung
-(RB 2.3111) eine parlamentarische Untersuchungskommission einsetzen.
-1
+<sup>2</sup> Jede Session beginnt in der Regel um 8:00 Uhr und endigt um 18:00 Uhr. In besonderen Fällen kann das Landratspräsidium davon abweichen.
 
-19
+###### Artikel 68 Einberufung zur einzelnen Session
 
-2.3121
+<sup>1</sup> Der Landrat soll spätestens 14 Tage vor Sessionsbeginn einberufen werden.
 
-Kanton Uri
+<sup>2</sup> Die Ratsleitung beruft den Landrat zur Session ein, indem sie den Zeitpunkt, den Ort und die Traktanden für die Session festlegt. Dazu hört sie den Regierungsrat vorher an.
 
-4.5 Ratsdienste
-4.5.1 Ratssekretariat
-Artikel 62 Wahl und Unterstellung
-Der Landrat wählt auf Antrag der Ratsleitung das Ratssekretariat 8), das
-ausschliesslich dem Landrat, der Ratsleitung, dem Landratspräsidium und
-den Kommissionen zur Verfügung steht.
-1
+<sup>3</sup> Eine ausserordentliche Session ist einzuberufen, wenn das Landratspräsidium das anordnet oder wenn 15 Ratsmitglieder oder der Regierungsrat das verlangen und die zu behandelnden Geschäfte nennen. Gestützt darauf verfährt die Ratsleitung nach Absatz 1.
 
-Das Ratssekretariat wird im Auftragsverhältnis nach der Nebenamtsverordnung (RB 2.2251) beschäftigt oder nach der Personalverordnung
-(RB 2.4211) angestellt.
-2
+<sup>4</sup> Das Ratssekretariat veröffentlicht die Einberufung mit der Traktandenliste im Amtsblatt, nachdem der Landrat damit bedient ist.
 
-Das Ratssekretariat ist fachlich dem Landratspräsidium unterstellt.
-Administrativ ist es der Standeskanzlei angegliedert.
-3
+## 5.2 Geschäfte
 
-Artikel 63 Aufgaben
-Im Rahmen der Geschäftsordnung des Landrats bestimmt die Ratsleitung
-die Aufgaben, die das Ratssekretariat zu erfüllen hat.
-1
+###### Artikel 69 Geschäftsplanung
 
-2
+<sup>1</sup> Die Ratsleitung erarbeitet eine Jahresplanung der zu behandelnden Landratsgeschäfte. Sie passt diese Planung regelmässig an und bedient die Fraktionspräsidien und die Präsidien der ständigen Kommissionen damit.
 
-Das Ratssekretariat hat namentlich:
+<sup>2</sup> Grundlage für die Geschäftsplanung sind:
 
-a)
-b)
-c)
+- a) die nach der Gesetzgebung vorgesehenen, wiederkehrenden Landratsgeschäfte
+- b) die Botschaften des Regierungsrats, die regelmässig einen Bericht zur Sache und einen Antrag dazu enthalten
+- c) besondere Berichte des Regierungsrats, die in der Geschäftsordnung vorgesehen sind
+- d) die eingereichten, aber noch nicht erledigten parlamentarischen Vorstösse
+- e) weitere Geschäfte, die der Landrat nach der Geschäftsordnung zu erledigen hat, wie Wahlen und dergleichen
 
-d)
+<sup>3</sup> Als Grundlage für die Geschäftsplanung unterbreitet der Regierungsrat der Ratsleitung rechtzeitig eine Übersicht über die geplanten Landratsgeschäfte.
 
-e)
+###### Artikel 70 Geschäftsverzeichnis
 
-8)
+<sup>1</sup> Das Ratssekretariat führt ein Verzeichnis der Geschäfte, die beim Landrat hängig sind. Das Geschäftsverzeichnis ist in geeigneter Weise zu veröffentlichen.
 
-20
+<sup>2</sup> Es arbeitet dabei mit der Standeskanzlei zusammen.
 
-das Protokoll im Ratsplenum zu führen
-die Kommissionssitzungen zu planen, zu organisieren und zu koordinieren
-die Sekretariatsarbeit für die ständigen und nicht ständigen Kommissionen zu besorgen, sofern die Kommission nach Absprache mit dem
-zuständigen Regierungsratsmitglied hiefür nicht das Sekretariat der
-sachbezogenen Direktion beansprucht
-Dokumentationsaufträge und weitere Aufträge des Landratspräsidiums, der Ratsleitung oder einzelner Kommissionspräsidien zu erfüllen. Umfangreiche Aufträge einzelner Kommissionspräsidien sind
-vorgängig vom Landratspräsidium zu genehmigen
-den Landrat, die Ratsleitung und das Landratspräsidium in Rechtsund Verfahrensfragen zu beraten, soweit hiefür nicht der Rechts- und
-Beschwerdedienst beansprucht wird
+###### Artikel 71 \* Unterlagen: Im Allgemeinen
 
-Vom Landrat gewählt wird «Ratssekretärin bzw. Ratssekretär»; Beschluss der GOKommission vom 15. Mai 2012.
+<sup>1</sup> Die Beratungsunterlagen sind den Ratsmitgliedern so frühzeitig zugänglich zu machen, dass die Zeit für die Kommissionsberatungen ausreicht.
 
-Kanton Uri
+<sup>2</sup> Botschaften und Berichte des Regierungsrats bzw. des Obergerichts sollen den Mitgliedern des Landrats spätestens drei Wochen, umfangreiche Geschäfte spätestens sechs Wochen, Anträge der Kommissionen spätestens zwei Wochen vor Sessionsbeginn zugänglich gemacht werden. \*
 
-2.3121
+<sup>3</sup> Die Standeskanzlei bedient den Landrat mit diesen Unterlagen, indem sie diese den Ratsmitgliedern auf einem geschützten Informatiksystem zugänglich macht. Die Ratsleitung bestimmt die Fälle, in denen Unterlagen zusätzlich in Papierform zugestellt werden. Jedes Ratsmitglied kann zudem jeweils auf Beginn des Kalenderjahrs oder eines Amtsjahrs verlangen, dass ihm die Unterlagen in Papierform zugestellt werden. Eine Genehmigung der Ratsleitung ist nicht erforderlich. \*
 
-4.5.2 Landweibel
-Artikel 64 Aufgaben
-Der Landweibel bedient den Landrat, das Landratspräsidium, die Ratsleitung und die landrätlichen Kommissionen.
-1
+<sup>4</sup> Verzichtet ein Ratsmitglied auf die Zustellung der Unterlagen in Papierform, wird pro Halbjahr eine Entschädigung von 100 Franken ausgerichtet. \*
 
-Er erstellt die Sitzgeld- und Spesenliste und besorgt die Auszahlung, soweit diese nicht auf anderem Weg erfolgt.
-2
+###### Artikel 72 Unterlagen: Bei Rechtserlassen
 
-4.5.3 Standeskanzlei
-Artikel 65 Aufgaben
-Die Standeskanzlei besorgt die administrativen Sekretariatsarbeiten des
-Landrats, soweit sie nicht dem Ratssekretariat oder dem Landweibel obliegen.
-1
+<sup>1</sup> Jedes Mitglied des Landrats erhält ohne Weiteres die Liste der Behörden und Organisationen, die zur Vernehmlassung eingeladen wurden, und die Liste der eingegangenen Vernehmlassungen.
 
-5 Sitzungen Des Landrats
-5.1 Sessionen
-Artikel 66 Sessionsplanung
-Der Landrat tagt regelmässig in eintägigen Sessionen. Wenn es die Anzahl
-oder die Art der Geschäfte erfordern, kann die Ratsleitung mehrtägige Sessionen anordnen.
-1
+<sup>2</sup> Zudem hat jedes Mitglied des Landrats das Recht, die Vernehmlassungen zu einem Geschäft, das im Landrat behandelt wird, bei der zuständigen Direktion einzusehen oder zu bestellen.
 
-Die Ratsleitung legt die Termine für die Sessionen im Verlauf des ersten
-Semesters des Vorjahres fest. Sie berücksichtigt dabei ihre Geschäftsplanung. Bevor sie die Sessionstermine festlegt, hört sie den Regierungsrat an.
-2
+<sup>3</sup> Bei umfangreichen Änderungen eines Rechtserlasses sind die Änderungen im Zusammenhang mit dem gesamten Erlass anschaulich darzustellen.
 
-Das Ratssekretariat teilt diese Termine den Ratsmitgliedern mit und veröffentlicht sie anschliessend im Amtsblatt.
-3
+###### Artikel 73 Archivierung
 
-Artikel 67 Ort und Dauer der Sessionen *
-Die Sitzungen des Landrats finden in der Regel im Landratssaal zu Altdorf
-statt.
-1
+<sup>1</sup> Die Standeskanzlei und danach das Staatsarchiv archivieren die Akten des Landrats.
 
-21
+<sup>2</sup> Jede Landratskommission hat zu diesem Zweck dokumentarisch bedeutsame Akten abzuliefern.
 
-2.3121
+<sup>3</sup> Jedes Ratsmitglied kann seine persönlichen Ratsakten der Standeskanzlei zur Entsorgung übergeben.
 
-Kanton Uri
+## 5.3 Kleidung, Sitzordnung, Teilnehmende, Öffentlichkeit und Medien
 
-Jede Session beginnt in der Regel um 8:00 Uhr und endigt um 18:00 Uhr.
-In besonderen Fällen kann das Landratspräsidium davon abweichen.
-2
+###### Artikel 74 Kleidung
 
-Artikel 68 Einberufung zur einzelnen Session
-Der Landrat soll spätestens 14 Tage vor Sessionsbeginn einberufen werden.
-1
+<sup>1</sup> Zur konstituierenden Sitzung einer jeden Legislaturperiode erscheinen die Ratsmitglieder in festlicher, zu den übrigen Sitzungen in gepflegter Kleidung.
 
-Die Ratsleitung beruft den Landrat zur Session ein, indem sie den Zeitpunkt, den Ort und die Traktanden für die Session festlegt. Dazu hört sie
-den Regierungsrat vorher an.
-2
+###### Artikel 75 Sitzordnung
 
-Eine ausserordentliche Session ist einzuberufen, wenn das Landratspräsidium das anordnet oder wenn 15 Ratsmitglieder oder der Regierungsrat das
-verlangen und die zu behandelnden Geschäfte nennen. Gestützt darauf verfährt die Ratsleitung nach Absatz 1.
-3
+<sup>1</sup> Das Ratspräsidium, das Vizepräsidium, die Stimmenzähler oder Stimmenzählerinnen, das jeweilige Kommissionspräsidium, die Mitglieder des Regierungsrats und der Protokollführer oder die Protokollführerin nehmen die für sie bestimmten Sitzplätze ein.
 
-Das Ratssekretariat veröffentlicht die Einberufung mit der Traktandenliste
-im Amtsblatt, nachdem der Landrat damit bedient ist.
-4
+<sup>2</sup> Die übrigen Ratsmitglieder sitzen entsprechend ihrer Fraktionszugehörigkeit. Die Ratsleitung legt die Sitzordnung auf Vorschlag des Ratssekretariats fest. \*
 
-5.2 Geschäfte
-Artikel 69 Geschäftsplanung
-Die Ratsleitung erarbeitet eine Jahresplanung der zu behandelnden Landratsgeschäfte. Sie passt diese Planung regelmässig an und bedient die
-Fraktionspräsidien und die Präsidien der ständigen Kommissionen damit.
-1
+<sup>3</sup> Für die konstituierende Sitzung bestimmt das Ratssekretariat die Sitzordnung. Dabei sind die Bestimmungen dieses Artikels möglichst zu beachten.
 
-2
+<sup>4</sup> Ratsmitglieder, die einen parlamentarischen Vorstoss zu begründen haben, nehmen den für das Kommissionspräsidium bestimmten Platz ein.
 
-Grundlage für die Geschäftsplanung sind:
+###### Artikel 76 Teilnahme der Regierungsmitglieder
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Die Mitglieder des Regierungsrats nehmen an den Sitzungen des Landrats mit beratender Stimme teil.
 
-die nach der Gesetzgebung vorgesehenen, wiederkehrenden Landratsgeschäfte
-die Botschaften des Regierungsrats, die regelmässig einen Bericht
-zur Sache und einen Antrag dazu enthalten
-besondere Berichte des Regierungsrats, die in der Geschäftsordnung
-vorgesehen sind
-die eingereichten, aber noch nicht erledigten parlamentarischen Vorstösse
-weitere Geschäfte, die der Landrat nach der Geschäftsordnung zu erledigen hat, wie Wahlen und dergleichen
+###### Artikel 77 Teilnahme des Obergerichtspräsidiums
 
-Als Grundlage für die Geschäftsplanung unterbreitet der Regierungsrat der
-Ratsleitung rechtzeitig eine Übersicht über die geplanten Landratsgeschäfte.
-3
+<sup>1</sup> Das Obergerichtspräsidium hat die Geschäfte des Gerichts, namentlich den Rechenschaftsbericht über die Rechtspflege und die Finanzgeschäfte der Justizverwaltung, im Landrat selbst zu vertreten. \*
 
-22
+<sup>2</sup> Das Landratspräsidium kann das Obergerichtspräsidium zur Teilnahme verpflichten.
 
-Kanton Uri
+###### Artikel 78 Öffentlichkeit
 
-2.3121
+<sup>1</sup> Die Verhandlungen des Landrats sind öffentlich, sofern diese Geschäftsordnung nichts anderes bestimmt.
 
-Artikel 70 Geschäftsverzeichnis
-Das Ratssekretariat führt ein Verzeichnis der Geschäfte, die beim Landrat
-hängig sind. Das Geschäftsverzeichnis ist in geeigneter Weise zu veröffentlichen.
-1
+<sup>2</sup> Begnadigungsgesuche werden stets unter Ausschluss der Öffentlichkeit behandelt.
 
-2
+<sup>3</sup> Aus wichtigen Gründen kann der Landrat die Öffentlichkeit auch in anderen Fällen ausschliessen. Derartige Anträge werden unter Ausschluss der Öffentlichkeit beraten und beschlossen.
 
-Es arbeitet dabei mit der Standeskanzlei zusammen.
+###### Artikel 79 Besucherinnen und Besucher
 
-Artikel 71 *Unterlagen: Im Allgemeinen
-Die Beratungsunterlagen sind den Ratsmitgliedern so frühzeitig zugänglich
-zu machen, dass die Zeit für die Kommissionsberatungen ausreicht.
-1
+<sup>1</sup> Die Besucher und Besucherinnen haben den öffentlichen Verhandlungen von der Tribüne aus zu folgen. Sie dürfen die Verhandlungen nicht stören und haben sich jeder Äusserung zu enthalten.
 
-Botschaften und Berichte des Regierungsrats bzw. des Obergerichts sollen
-den Mitgliedern des Landrats spätestens drei Wochen, umfangreiche Geschäfte spätestens sechs Wochen, Anträge der Kommissionen spätestens
-zwei Wochen vor Sessionsbeginn zugänglich gemacht werden. *
-2
+<sup>2</sup> Wer sich nicht an Ordnung und Anstand hält, wird auf Anordnung des Landratspräsidiums aus dem Saal gewiesen.
 
-Die Standeskanzlei bedient den Landrat mit diesen Unterlagen, indem sie
-diese den Ratsmitgliedern auf einem geschützten Informatiksystem zugänglich macht. Die Ratsleitung bestimmt die Fälle, in denen Unterlagen zusätzlich in Papierform zugestellt werden. Jedes Ratsmitglied kann zudem jeweils
-auf Beginn des Kalenderjahrs oder eines Amtsjahrs verlangen, dass ihm die
-Unterlagen in Papierform zugestellt werden. Eine Genehmigung der Ratsleitung ist nicht erforderlich. *
-3
+<sup>3</sup> Bei allgemeiner Unordnung auf der Tribüne oder bei beharrlicher Störung kann das Landratspräsidium die Tribüne gänzlich räumen lassen.
 
-Verzichtet ein Ratsmitglied auf die Zustellung der Unterlagen in Papierform, wird pro Halbjahr eine Entschädigung von 100 Franken ausgerichtet. *
-4
+###### Artikel 80 Medien
 
-Artikel 72 Unterlagen: Bei Rechtserlassen
-Jedes Mitglied des Landrats erhält ohne Weiteres die Liste der Behörden
-und Organisationen, die zur Vernehmlassung eingeladen wurden, und die
-Liste der eingegangenen Vernehmlassungen.
-1
+<sup>1</sup> Medienberichterstatter und Medienberichterstatterinnen, die bei der Standeskanzlei gemeldet sind, erhalten im Sitzungssaal einen Platz zugewiesen.
 
-Zudem hat jedes Mitglied des Landrats das Recht, die Vernehmlassungen
-zu einem Geschäft, das im Landrat behandelt wird, bei der zuständigen Direktion einzusehen oder zu bestellen.
-2
+<sup>2</sup> Die Standeskanzlei stellt ihnen die Einladungen, Traktandenlisten, Vorlagen und Berichte, die an die Ratsmitglieder gehen und in öffentlicher Sitzung verhandelt werden, ebenfalls zur Verfügung.
 
-Bei umfangreichen Änderungen eines Rechtserlasses sind die Änderungen
-im Zusammenhang mit dem gesamten Erlass anschaulich darzustellen.
-3
+###### Artikel 81 Bild- und Tonaufnahmen
 
-Artikel 73 Archivierung
-Die Standeskanzlei und danach das Staatsarchiv archivieren die Akten des
-Landrats.
-1
+<sup>1</sup> Bildaufnahmen sind nur mit Bewilligung des Landratspräsidiums zulässig.
 
-23
+<sup>2</sup> Tonaufnahmen sind grundsätzlich gestattet. Das Landratspräsidium kann Tonaufnahmen ausnahmsweise untersagen.
 
-2.3121
+## 5.4 Verhandlungsordnung
 
-Kanton Uri
+### 5.4.1 Vorfragen
 
-Jede Landratskommission hat zu diesem Zweck dokumentarisch bedeutsame Akten abzuliefern.
-2
+###### Artikel 82 Traktandenliste
 
-Jedes Ratsmitglied kann seine persönlichen Ratsakten der Standeskanzlei
-zur Entsorgung übergeben.
-3
+<sup>1</sup> Bei der Eröffnung der Sitzung unterbreitet das Landratspräsidium dem Landrat die Traktandenliste zur Genehmigung.
 
-5.3 Kleidung, Sitzordnung, Teilnehmende, Öffentlichkeit und Medien
-Artikel 74 Kleidung
-Zur konstituierenden Sitzung einer jeden Legislaturperiode erscheinen die
-Ratsmitglieder in festlicher, zu den übrigen Sitzungen in gepflegter Kleidung.
-1
+<sup>2</sup> Die Aufnahme neuer Geschäfte vor erfolgter Genehmigung und die Veränderung der Traktandenliste nach der Genehmigung bedürfen des absoluten Mehrs.
 
-Artikel 75 Sitzordnung
-Das Ratspräsidium, das Vizepräsidium, die Stimmenzähler oder Stimmenzählerinnen, das jeweilige Kommissionspräsidium, die Mitglieder des Regierungsrats und der Protokollführer oder die Protokollführerin nehmen die für
-sie bestimmten Sitzplätze ein.
-1
+###### Artikel 83 Beschlussfähigkeit
 
-Die übrigen Ratsmitglieder sitzen entsprechend ihrer Fraktionszugehörigkeit. Die Ratsleitung legt die Sitzordnung auf Vorschlag des Ratssekretariats
-fest. *
-2
+<sup>1</sup> Der Landrat ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist[^11].
 
-Für die konstituierende Sitzung bestimmt das Ratssekretariat die Sitzordnung. Dabei sind die Bestimmungen dieses Artikels möglichst zu beachten.
-3
+<sup>2</sup> Das Landratspräsidium und die Stimmenzähler oder Stimmenzählerinnen wachen darüber, dass die Beschlussfähigkeit gegeben ist.
 
-Ratsmitglieder, die einen parlamentarischen Vorstoss zu begründen haben, nehmen den für das Kommissionspräsidium bestimmten Platz ein.
-4
+### 5.4.2 Beratung der einzelnen Geschäfte
 
-Artikel 76 Teilnahme der Regierungsmitglieder
-Die Mitglieder des Regierungsrats nehmen an den Sitzungen des Landrats
-mit beratender Stimme teil.
-1
+###### Artikel 84 Einleitung
 
-Artikel 77 Teilnahme des Obergerichtspräsidiums
-Das Obergerichtspräsidium hat die Geschäfte des Gerichts, namentlich
-den Rechenschaftsbericht über die Rechtspflege und die Finanzgeschäfte
-der Justizverwaltung, im Landrat selbst zu vertreten. *
-1
+<sup>1</sup> Das Landratspräsidium erklärt die Behandlung des zur Beratung stehenden Ratsgeschäftes als eröffnet. Es erteilt das Wort zur Eintretensfrage.
 
-Das Landratspräsidium kann das Obergerichtspräsidium zur Teilnahme
-verpflichten.
-2
+###### Artikel 85 Eintretensfrage
 
-24
+<sup>1</sup> Bei allen Geschäften ist zuerst die Eintretensfrage zu entscheiden.
 
-Kanton Uri
+<sup>2</sup> Auf gesonderte Beratung und Entscheidung der Eintretensfrage kann verzichtet werden, wenn das Geschäft aus einem nicht teilbaren Antrag besteht.
 
-2.3121
+<sup>3</sup> Nach Beginn der Beratung in der Sache kann kein Antrag auf Nichteintreten mehr gestellt werden. Das Recht, die Ablehnung des Geschäfts zu beantragen, bleibt davon unberührt.
 
-Artikel 78 Öffentlichkeit
-Die Verhandlungen des Landrats sind öffentlich, sofern diese Geschäftsordnung nichts anderes bestimmt.
-1
+###### Artikel 86 Detailberatung
 
-Begnadigungsgesuche werden stets unter Ausschluss der Öffentlichkeit
-behandelt.
-2
+<sup>1</sup> Gliedert sich eine Vorlage in mehrere Artikel oder Abschnitte, so wird nach Erledigung der Eintretensfrage die artikel- bzw. abschnittweise Beratung eröffnet.
 
-Aus wichtigen Gründen kann der Landrat die Öffentlichkeit auch in anderen
-Fällen ausschliessen. Derartige Anträge werden unter Ausschluss der Öffentlichkeit beraten und beschlossen.
-3
+<sup>2</sup> Anträge aus der Ratsmitte sind nur zulässig zu Bestimmungen, die der Regierungsrat oder die zuständige landrätliche Prüfungskommission zur Änderung oder Ergänzung vorschlagen oder die mit solchen Bestimmungen in einem engen Sachzusammenhang stehen.
 
-Artikel 79 Besucherinnen und Besucher
-Die Besucher und Besucherinnen haben den öffentlichen Verhandlungen
-von der Tribüne aus zu folgen. Sie dürfen die Verhandlungen nicht stören
-und haben sich jeder Äusserung zu enthalten.
-1
+<sup>3</sup> Nach Schluss der Detailberatung beschliesst der Landrat über das Rückkommen auf einzelne Artikel bzw., falls abschnittweise Detailberatung stattgefunden hat, auf einzelne Abschnitte.
 
-Wer sich nicht an Ordnung und Anstand hält, wird auf Anordnung des
-Landratspräsidiums aus dem Saal gewiesen.
-2
+<sup>4</sup> Danach wird die Schlussabstimmung über das Ganze vorgenommen.
 
-Bei allgemeiner Unordnung auf der Tribüne oder bei beharrlicher Störung
-kann das Landratspräsidium die Tribüne gänzlich räumen lassen.
-3
+###### Artikel 87 Worterteilung
 
-Artikel 80 Medien
-Medienberichterstatter und Medienberichterstatterinnen, die bei der Standeskanzlei gemeldet sind, erhalten im Sitzungssaal einen Platz zugewiesen.
-1
+<sup>1</sup> Das Wort wird vom Landratspräsidium erteilt, und zwar nach der Reihenfolge der Anmeldungen.
 
-Die Standeskanzlei stellt ihnen die Einladungen, Traktandenlisten, Vorlagen und Berichte, die an die Ratsmitglieder gehen und in öffentlicher Sitzung
-verhandelt werden, ebenfalls zur Verfügung.
-2
+<sup>2</sup> Mit Ausnahme der Kommissionsberichterstatter oder ‑berichterstatterinnen und der Mitglieder des Regierungsrats darf niemand mehr als zweimal zum selben Gegenstand sprechen. Das Landratspräsidium kann ausnahmsweise erneut das Wort erteilen.
 
-Artikel 81 Bild- und Tonaufnahmen
-1
+<sup>3</sup> Kein Redner und keine Rednerin darf unterbrochen werden. Vorbehalten bleibt das Recht des Landratspräsidiums, nach der Bestimmung über die Rededisziplin einzugreifen.
 
-Bildaufnahmen sind nur mit Bewilligung des Landratspräsidiums zulässig.
+<sup>4</sup> Will sich das Landratspräsidium an der Beratung beteiligen oder einen Antrag stellen, so führt während dieser Zeit das Vizepräsidium den Vorsitz.
 
-Tonaufnahmen sind grundsätzlich gestattet. Das Landratspräsidium kann
-Tonaufnahmen ausnahmsweise untersagen.
-2
+###### Artikel 88 Rededisziplin
 
-25
+<sup>1</sup> Weicht ein sprechendes Ratsmitglied vom Gegenstand der Verhandlungen ab, hat das Landratspräsidium es zur Sache zu mahnen.
 
-2.3121
+<sup>2</sup> Verletzt ein sprechendes Ratsmitglied den parlamentarischen Anstand, insbesondere durch beleidigende Äusserungen, ruft das Landratspräsidium es zur Ordnung.
 
-Kanton Uri
+<sup>3</sup> Fruchtet die Mahnung nichts, entzieht das Landratspräsidium dem fehlbaren Ratsmitglied das Wort. Über Einsprachen gegen den Entzug entscheidet der Landrat.
 
-5.4 Verhandlungsordnung
-5.4.1 Vorfragen
-Artikel 82 Traktandenliste
-Bei der Eröffnung der Sitzung unterbreitet das Landratspräsidium dem
-Landrat die Traktandenliste zur Genehmigung.
-1
+<sup>4</sup> In besonders schweren Fällen, z.B. bei fortgesetzten Schmähungen, Zwischenrufen, Unruhe und Tätlichkeiten, kann das Landratspräsidium die Wegweisung des fehlbaren Ratsmitgliedes beantragen. Der Landrat stimmt über diesen Antrag sofort ohne Diskussion ab.
 
-Die Aufnahme neuer Geschäfte vor erfolgter Genehmigung und die Veränderung der Traktandenliste nach der Genehmigung bedürfen des absoluten
-Mehrs.
-2
+<sup>5</sup> Weigert sich das weggewiesene Ratsmitglied, den Saal zu verlassen, so unterbricht das Landratspräsidium die Sitzung und verschafft dem Beschluss auf geeignete Weise Nachachtung.
 
-Artikel 83 Beschlussfähigkeit
-Der Landrat ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder
-anwesend ist9).
-1
+###### Artikel 89 Form der Voten
 
-Das Landratspräsidium und die Stimmenzähler oder Stimmenzählerinnen
-wachen darüber, dass die Beschlussfähigkeit gegeben ist.
-2
+<sup>1</sup> Die Anredeformel lautet: «Herr Präsident, meine Damen und Herren» bzw. «Frau Präsidentin, meine Damen und Herren.»
 
-5.4.2 Beratung der einzelnen Geschäfte
-Artikel 84 Einleitung
-Das Landratspräsidium erklärt die Behandlung des zur Beratung stehenden Ratsgeschäftes als eröffnet. Es erteilt das Wort zur Eintretensfrage.
-1
+<sup>2</sup> Die Redner und Rednerinnen sollen sich möglichst kurz fassen.
 
-Artikel 85 Eintretensfrage
-1
+###### Artikel 90 Anträge
 
-Bei allen Geschäften ist zuerst die Eintretensfrage zu entscheiden.
+<sup>1</sup> Jedes Mitglied des Landrats und des Regierungsrats hat das Recht, Anträge und Anfragen zu stellen. Das Obergerichtspräsidium hat das Recht, Anträge zu stellen, soweit sie die Justizverwaltung betreffen. \*
 
-Auf gesonderte Beratung und Entscheidung der Eintretensfrage kann verzichtet werden, wenn das Geschäft aus einem nicht teilbaren Antrag besteht.
-2
+<sup>2</sup> Der Antragsteller oder die Antragstellerin hat den Antrag zu formulieren. Bei Unklarheit oder bei schwierigen Anträgen kann das Landratspräsidium anordnen, dass der Antrag schriftlich eingereicht wird.
 
-Nach Beginn der Beratung in der Sache kann kein Antrag auf Nichteintreten mehr gestellt werden. Das Recht, die Ablehnung des Geschäfts zu beantragen, bleibt davon unberührt.
-3
+<sup>3</sup> Ist ein Antrag vom Antragsteller oder von der Antragstellerin zurückgezogen worden, so kann er von einem anderen Ratsmitglied wieder aufgenommen werden.
 
-9)
+###### Artikel 91 Schluss der Beratung
 
-26
+<sup>1</sup> Wird das Wort in der offenen Beratung nicht mehr verlangt oder ist der Ratsentscheid auf Schluss der Diskussion wirksam geworden, so erklärt das Landratspräsidium die Beratung als abgeschlossen. Nach dieser Erklärung darf niemand mehr das Wort zur Sache ergreifen.
 
-Art. 80 Abs. 1 Kantonsverfassung (RB 1.1101).
+###### Artikel 92 Rückkommen
 
-Kanton Uri
+<sup>1</sup> Der Rat kann innerhalb der Session mit einem Ordnungsantrag auf schon gefasste Beschlüsse zurückkommen.
 
-2.3121
+<sup>2</sup> Der Antragsteller oder die Antragstellerin hat den Rückkommensantrag kurz zu erläutern. Eine Diskussion findet nicht statt.
 
-Artikel 86 Detailberatung
-Gliedert sich eine Vorlage in mehrere Artikel oder Abschnitte, so wird nach
-Erledigung der Eintretensfrage die artikel- bzw. abschnittweise Beratung eröffnet.
-1
+<sup>3</sup> Erforderlich ist die Zweidrittelsmehrheit sowohl für den Beschluss auf Rückkommen als auch für den Beschluss, einen bereits getroffenen Entscheid in der Sache zu ändern.
 
-Anträge aus der Ratsmitte sind nur zulässig zu Bestimmungen, die der Regierungsrat oder die zuständige landrätliche Prüfungskommission zur Änderung oder Ergänzung vorschlagen oder die mit solchen Bestimmungen in einem engen Sachzusammenhang stehen.
-2
+<sup>4</sup> Nicht als Rückkommen im Sinne dieser Vorschrift gilt das Rückkommen im Rahmen der Detailberatung.
 
-Nach Schluss der Detailberatung beschliesst der Landrat über das Rückkommen auf einzelne Artikel bzw., falls abschnittweise Detailberatung stattgefunden hat, auf einzelne Abschnitte.
-3
+###### Artikel 93 \* Zweite Lesung
 
-4
+<sup>1</sup> Verfassungsänderungen und Rechtsvorlagen auf Gesetzesstufe werden in zwei Lesungen beraten, sofern der Landrat nichts anderes beschliesst.
 
-Danach wird die Schlussabstimmung über das Ganze vorgenommen.
+<sup>2</sup> Alle andern Rechtsvorlagen, die der Landrat behandelt, können einer zweiten Lesung unterstellt werden. Der Antrag auf eine zweite Lesung muss vor der Schlussabstimmung gestellt werden.
 
-Artikel 87 Worterteilung
-Das Wort wird vom Landratspräsidium erteilt, und zwar nach der Reihenfolge der Anmeldungen.
-1
+<sup>3</sup> Auf Antrag sind dem Rat für die zweite Lesung zusätzliche Unterlagen zur Verfügung zu stellen und weitere Abklärungen vorzunehmen.
 
-Mit Ausnahme der Kommissionsberichterstatter oder -berichterstatterinnen
-und der Mitglieder des Regierungsrats darf niemand mehr als zweimal zum
-selben Gegenstand sprechen. Das Landratspräsidium kann ausnahmsweise
-erneut das Wort erteilen.
-2
+### 5.4.3 Abstimmungsordnung
 
-Kein Redner und keine Rednerin darf unterbrochen werden. Vorbehalten
-bleibt das Recht des Landratspräsidiums, nach der Bestimmung über die
-Rededisziplin einzugreifen.
-3
+###### Artikel 94 Einleitung und Schluss des Abstimmungsverfahrens
 
-Will sich das Landratspräsidium an der Beratung beteiligen oder einen Antrag stellen, so führt während dieser Zeit das Vizepräsidium den Vorsitz.
-4
+<sup>1</sup> Anträge, die unbestritten sind, werden vom Landratspräsidium ohne Abstimmung als angenommen erklärt. Jedes Ratsmitglied kann jedoch eine Abstimmung verlangen.
 
-Artikel 88 Rededisziplin
-Weicht ein sprechendes Ratsmitglied vom Gegenstand der Verhandlungen
-ab, hat das Landratspräsidium es zur Sache zu mahnen.
-1
+<sup>2</sup> Ist eine Abstimmungsfrage teilbar, so hat jedes Ratsmitglied das Recht, die getrennte Abstimmung zu verlangen.
 
-Verletzt ein sprechendes Ratsmitglied den parlamentarischen Anstand, insbesondere durch beleidigende Äusserungen, ruft das Landratspräsidium es
-zur Ordnung.
-2
+<sup>3</sup> Vor der Abstimmung wiederholt das Landratspräsidium die eingegangenen Anträge und nennt deren Antragsteller oder Antragstellerin. Alsdann erläutert es die Art und Reihenfolge der Abstimmung. Über Einwendungen entscheidet der Landrat, bevor zur Abstimmung geschritten wird.
 
-Fruchtet die Mahnung nichts, entzieht das Landratspräsidium dem fehlbaren Ratsmitglied das Wort. Über Einsprachen gegen den Entzug entscheidet
-der Landrat.
-3
+<sup>4</sup> Nach erfolgter Abstimmung hält das Landratspräsidium den Antrag fest, den der Landrat beschlossen hat.
 
-27
+###### Artikel 95 Vorgehen bei Abstimmungen
 
-2.3121
+<sup>1</sup> Das Landratspräsidium stellt zunächst fest, welche Anträge als Hauptanträge, welche als Abänderungsanträge zu Hauptanträgen und gegebenenfalls welche als Unterabänderungsanträge zu Abänderungsanträgen gelten.
 
-Kanton Uri
+<sup>2</sup> Alsdann nimmt es die Abstimmung nach folgenden Grundsätzen vor:
 
-In besonders schweren Fällen, z.B. bei fortgesetzten Schmähungen, Zwischenrufen, Unruhe und Tätlichkeiten, kann das Landratspräsidium die
-Wegweisung des fehlbaren Ratsmitgliedes beantragen. Der Landrat stimmt
-über diesen Antrag sofort ohne Diskussion ab.
-4
+- a) Unterabänderungsanträge sind vor den Abänderungsanträgen und diese vor den Hauptanträgen zur Abstimmung zu bringen
+- b) stehen sich dabei auf der Stufe der Unterabänderungsanträge, der Abänderungsanträge oder der Hauptanträge je mehr als zwei Anträge gegenüber, so sind jeweils nur zwei Anträge in eine Abstimmung zu nehmen, und zwar so:
+  -  zuerst werden die Anträge einzelner Ratsmitglieder, je zu zweien, einander gegenübergestellt
+  -  der obsiegende Antrag wird dem Antrag der Kommissionsminderheit gegenübergestellt
+  -  der obsiegende Antrag wird dem Antrag der Kommissionsmehrheit gegenübergestellt
+  -  der obsiegende Antrag wird dem Antrag in der regierungsrätlichen Botschaft gegenübergestellt. Erklärt sich der Regierungsrat mit dem obsiegenden Antrag einverstanden, entfällt die Gegenüberstellung mit dem regierungsrätlichen Antrag
 
-Weigert sich das weggewiesene Ratsmitglied, den Saal zu verlassen, so
-unterbricht das Landratspräsidium die Sitzung und verschafft dem Beschluss
-auf geeignete Weise Nachachtung.
-5
+<sup>3</sup> Die Zustimmung zu einem erledigten Antrag verpflichtet nicht zur Zustimmung zu einem gleichen Antrag, der später zur Abstimmung gelangt.
 
-Artikel 89 Form der Voten
-Die Anredeformel lautet: «Herr Präsident, meine Damen und Herren» bzw.
-«Frau Präsidentin, meine Damen und Herren.»
-1
+###### Artikel 96 Art der Stimmabgabe
 
-2
+<sup>1</sup> Die Abstimmung erfolgt:
 
-Die Redner und Rednerinnen sollen sich möglichst kurz fassen.
+- a) durch offenes Handmehr. Kann das Landratspräsidium dabei das Mehr nicht eindeutig feststellen, hat es eine Zählung der Stimmen oder eine Wiederholung der Abstimmung anzuordnen. Die Stimmen sind zudem zu zählen, wenn der Landrat das auf Antrag eines Ratsmitglieds beschliesst. Derartige Anträge müssen vor der Bekanntgabe des Abstimmungsergebnisses gestellt werden
+- b) durch geheime Abstimmung in den vorgeschriebenen Fällen oder wenn 15 Ratsmitglieder einem solchen Antrag zustimmen. Bei geheimen Abstimmungen zählen die Stimmenzähler und Stimmenzählerinnen die ausgeteilten und eingegangenen Stimmzettel, ermitteln das erforderliche Mehr und teilen das Ergebnis dem Landratspräsidium mit, das es dem Rat zur Kenntnis bringt
+- c) durch Namensaufruf, wenn 15 Mitglieder einem solchen Antrag zustimmen, jedoch nur in Sachgeschäften und sofern nicht geheime Abstimmung stattfindet. Dabei gilt Folgendes:
+  -  das Landratspräsidium setzt den Wortlaut der Stimmabgabe fest
+  -  die Stimmabgabe oder Stimmenthaltung der einzelnen Mitglieder wird in das Protokoll eingetragen
+  -  als Stimmende dürfen nur diejenigen Mitglieder gezählt werden, welche die Stimme unmittelbar nach dem Aufruf ihres Namens abgegeben haben
 
-Artikel 90 Anträge
-Jedes Mitglied des Landrats und des Regierungsrats hat das Recht, Anträge und Anfragen zu stellen. Das Obergerichtspräsidium hat das Recht, Anträge zu stellen, soweit sie die Justizverwaltung betreffen. *
-1
+<sup>2</sup> Bei Wahlen ist der Namensaufruf unzulässig.
 
-Der Antragsteller oder die Antragstellerin hat den Antrag zu formulieren.
-Bei Unklarheit oder bei schwierigen Anträgen kann das Landratspräsidium
-anordnen, dass der Antrag schriftlich eingereicht wird.
-2
+<sup>3</sup> Über Begnadigungsgesuche wird stets geheim abgestimmt.
 
-Ist ein Antrag vom Antragsteller oder von der Antragstellerin zurückgezogen worden, so kann er von einem anderen Ratsmitglied wieder aufgenommen werden.
-3
+### 5.4.4 Beschlussfassung
 
-Artikel 91 Schluss der Beratung
-Wird das Wort in der offenen Beratung nicht mehr verlangt oder ist der
-Ratsentscheid auf Schluss der Diskussion wirksam geworden, so erklärt das
-Landratspräsidium die Beratung als abgeschlossen. Nach dieser Erklärung
-darf niemand mehr das Wort zur Sache ergreifen.
-1
+###### Artikel 97 Begriffe der verschiedenen Mehrheiten
 
-Artikel 92 Rückkommen
-Der Rat kann innerhalb der Session mit einem Ordnungsantrag auf schon
-gefasste Beschlüsse zurückkommen.
-1
+<sup>1</sup> Es bedeuten:
 
-Der Antragsteller oder die Antragstellerin hat den Rückkommensantrag
-kurz zu erläutern. Eine Diskussion findet nicht statt.
-2
+- a) einfaches Mehr: Mehrheit der Stimmenden
+- b) absolutes Mehr: Mehrheit der anwesenden Ratsmitglieder. Dabei wird die Person des Landratspräsidenten oder der Landratspräsidentin mitgezählt
+- c) Zweidrittelsmehr: zwei Drittel der anwesenden Ratsmitglieder
 
-28
+###### Artikel 98 Erforderliches Mehr
 
-Kanton Uri
+<sup>1</sup> Der Landrat fasst seine Beschlüsse mit einfachem Mehr, sofern die Geschäftsordnung oder die besondere Gesetzgebung nichts anderes bestimmt.
 
-2.3121
+<sup>2</sup> Verfassungs- und Gesetzesvorlagen verabschiedet er mit absolutem Mehr.
 
-Erforderlich ist die Zweidrittelsmehrheit sowohl für den Beschluss auf
-Rückkommen als auch für den Beschluss, einen bereits getroffenen Entscheid in der Sache zu ändern.
-3
+<sup>3</sup> Wenn für einen Beschluss das absolute Mehr oder das Zweidrittelsmehr erforderlich ist, teilt das Landratspräsidium bei der Bekanntgabe des Abstimmungsergebnisses mit:
 
-Nicht als Rückkommen im Sinne dieser Vorschrift gilt das Rückkommen im
-Rahmen der Detailberatung.
-4
+- a) die Zahl der anwesenden Ratsmitglieder
+- b) die Zahl der abgegebenen Stimmen
+- c) das absolute Mehr bzw. die Zweidrittelsmehrheit und
+- d) die Zahl der dafür und dagegen abgegebenen Stimmen
 
-Artikel 93 *Zweite Lesung
-Verfassungsänderungen und Rechtsvorlagen auf Gesetzesstufe werden in
-zwei Lesungen beraten, sofern der Landrat nichts anderes beschliesst.
-1
+###### Artikel 99 Stimme des Landratspräsidiums
 
-Alle andern Rechtsvorlagen, die der Landrat behandelt, können einer zweiten Lesung unterstellt werden. Der Antrag auf eine zweite Lesung muss vor
-der Schlussabstimmung gestellt werden.
-2
+<sup>1</sup> Bei offenen Abstimmungen stimmt das Landratspräsidium nicht. Stattdessen gibt es bei Stimmengleichheit den Stichentscheid.
 
-Auf Antrag sind dem Rat für die zweite Lesung zusätzliche Unterlagen zur
-Verfügung zu stellen und weitere Abklärungen vorzunehmen.
-3
+<sup>2</sup> Bei Wahlen und bei geheimen Abstimmungen stimmt das Landratspräsidium mit. Seine Stimme wird zur Berechnung des Mehrs mitgezählt. Bei Stimmengleichheit entscheidet das Los.
 
-5.4.3 Abstimmungsordnung
-Artikel 94 Einleitung und Schluss des Abstimmungsverfahrens
-Anträge, die unbestritten sind, werden vom Landratspräsidium ohne Abstimmung als angenommen erklärt. Jedes Ratsmitglied kann jedoch eine
-Abstimmung verlangen.
-1
+###### Artikel 100 Elektronische Abstimmung
 
-Ist eine Abstimmungsfrage teilbar, so hat jedes Ratsmitglied das Recht, die
-getrennte Abstimmung zu verlangen.
-2
+<sup>1</sup> Bei Abstimmungen im Landratssaal werden die Stimmen in der Regel elektronisch ausgezählt. \*
 
-Vor der Abstimmung wiederholt das Landratspräsidium die eingegangenen
-Anträge und nennt deren Antragsteller oder Antragstellerin. Alsdann erläutert es die Art und Reihenfolge der Abstimmung. Über Einwendungen entscheidet der Landrat, bevor zur Abstimmung geschritten wird.
-3
+<sup>2</sup> Bei offenen Abstimmungen wird das Abstimmungsverhalten der einzelnen Landratsmitglieder aufgezeigt. Bei geheimen Abstimmungen dagegen wird das Abstimmungsergebnis nur als Summe dargestellt.
 
-Nach erfolgter Abstimmung hält das Landratspräsidium den Antrag fest,
-den der Landrat beschlossen hat.
-4
+<sup>3</sup> Abstimmungen mit Namensaufruf werden nicht elektronisch ausgezählt.
 
-Artikel 95 Vorgehen bei Abstimmungen
-Das Landratspräsidium stellt zunächst fest, welche Anträge als Hauptanträge, welche als Abänderungsanträge zu Hauptanträgen und gegebenenfalls
-welche als Unterabänderungsanträge zu Abänderungsanträgen gelten.
-1
+### 5.4.5 Ordnungsanträge
 
-29
+###### Artikel 101 Arten
 
-2.3121
-2
+<sup>1</sup> Als Ordnungsanträge gelten:
 
-Kanton Uri
+- a) Anträge zur Handhabung der Geschäftsordnung
+- b) Anträge zur Form der Beratung, namentlich solche auf geheime Verhandlung
+- c) Rückkommensanträge
+- d) Rückweisungsanträge, d.h. Anträge, ein Geschäft an den Regierungsrat, an die vorberatende Kommission oder an eine neu zu wählende Kommission zurückzuweisen. Die Rückweisung kann mit Direktiven verbunden werden
+- e) Anträge auf Unterbruch der Verhandlung, Verschiebung des Geschäftes, Abbruch der Sitzung oder Vertagung der Session
+- f) Anträge auf Schluss der Diskussion
 
-Alsdann nimmt es die Abstimmung nach folgenden Grundsätzen vor:
+###### Artikel 102 Behandlung
 
-a)
-b)
+<sup>1</sup> Ordnungsanträge können jederzeit gestellt werden, soweit sich nicht aus der Geschäftsordnung eine Einschränkung ergibt.
 
-Unterabänderungsanträge sind vor den Abänderungsanträgen und
-diese vor den Hauptanträgen zur Abstimmung zu bringen
-stehen sich dabei auf der Stufe der Unterabänderungsanträge, der
-Abänderungsanträge oder der Hauptanträge je mehr als zwei Anträge gegenüber, so sind jeweils nur zwei Anträge in eine Abstimmung
-zu nehmen, und zwar so:
-1.
-zuerst werden die Anträge einzelner Ratsmitglieder, je zu
-zweien, einander gegenübergestellt
-2.
-der obsiegende Antrag wird dem Antrag der Kommissionsminderheit gegenübergestellt
-3.
-der obsiegende Antrag wird dem Antrag der Kommissionsmehrheit gegenübergestellt
-4.
-der obsiegende Antrag wird dem Antrag in der regierungsrätlichen Botschaft gegenübergestellt. Erklärt sich der Regierungsrat mit dem obsiegenden Antrag einverstanden, entfällt
-die Gegenüberstellung mit dem regierungsrätlichen Antrag
+<sup>2</sup> Sie sind vor jedem anderen Antrag zu beraten und zu erledigen. Diskussionen und Beschlüsse haben sich in diesen Fällen auf den Ordnungsantrag zu beschränken.
 
-Die Zustimmung zu einem erledigten Antrag verpflichtet nicht zur Zustimmung zu einem gleichen Antrag, der später zur Abstimmung gelangt.
-3
+<sup>3</sup> Der Antrag auf Schluss der Diskussion wird ohne Begründung und ohne Beratung sofort zur Abstimmung gebracht. Zur Annahme ist die Zweidrittelsmehrheit erforderlich. Ist der Antrag angenommen, darf das Wort nicht mehr erteilt werden.
 
-Artikel 96 Art der Stimmabgabe
-1
+<sup>4</sup> Über Anträge auf geheime Verhandlung wird geheim abgestimmt.
 
-Die Abstimmung erfolgt:
+### 5.4.6 Das Landratsprotokoll
 
-a)
+###### Artikel 103 Allgemeine Bestimmungen
 
-b)
+<sup>1</sup> Das Ratssekretariat führt das Protokoll des Landrats. Die Ratsleitung ordnet die Stellvertretung. In Ausnahmefällen und nach Absprache mit dem Regierungsrat kann die Ratsleitung auf Mitarbeitende der Standeskanzlei zurückgreifen.
 
-c)
+<sup>2</sup> Die Ratsleitung genehmigt das Protokoll der Session so rasch als möglich.
 
-30
+<sup>3</sup> Das Protokoll wird periodisch dem Staatsarchiv abgeliefert.
 
-durch offenes Handmehr. Kann das Landratspräsidium dabei das
-Mehr nicht eindeutig feststellen, hat es eine Zählung der Stimmen
-oder eine Wiederholung der Abstimmung anzuordnen. Die Stimmen
-sind zudem zu zählen, wenn der Landrat das auf Antrag eines Ratsmitglieds beschliesst. Derartige Anträge müssen vor der Bekanntgabe des Abstimmungsergebnisses gestellt werden
-durch geheime Abstimmung in den vorgeschriebenen Fällen oder
-wenn 15 Ratsmitglieder einem solchen Antrag zustimmen. Bei geheimen Abstimmungen zählen die Stimmenzähler und Stimmenzählerinnen die ausgeteilten und eingegangenen Stimmzettel, ermitteln das
-erforderliche Mehr und teilen das Ergebnis dem Landratspräsidium
-mit, das es dem Rat zur Kenntnis bringt
-durch Namensaufruf, wenn 15 Mitglieder einem solchen Antrag zustimmen, jedoch nur in Sachgeschäften und sofern nicht geheime
-Abstimmung stattfindet. Dabei gilt Folgendes:
-1.
-das Landratspräsidium setzt den Wortlaut der Stimmabgabe
-fest
+###### Artikel 104 Einwendungen
 
-2.3121
+<sup>1</sup> Einwendungen gegen die Abfassung des Protokolls sind bis zur übernächsten Session schriftlich beim Landratspräsidium anzubringen.
 
-Kanton Uri
-2.
-3.
+<sup>2</sup> Die Ratsleitung entscheidet darüber vor Beginn der nächstfolgenden Sitzung des Landrats.
 
-die Stimmabgabe oder Stimmenthaltung der einzelnen Mitglieder wird in das Protokoll eingetragen
-als Stimmende dürfen nur diejenigen Mitglieder gezählt werden, welche die Stimme unmittelbar nach dem Aufruf ihres
-Namens abgegeben haben
+<sup>3</sup> Die Erledigung wird zu Beginn der Sitzung dem Landrat bekannt gegeben. Bei Einspruch entscheidet der Landrat sofort, wobei sich an der Verhandlung nur diejenigen Ratsmitglieder beteiligen dürfen, die an der protokollierten Verhandlung teilgenommen haben.
 
-2
+<sup>4</sup> Die Berichtigung des Protokolls darf sich nur auf die Redaktion, auf Auslassungen und auf offenkundige Irrtümer beziehen. Sie darf keine Änderung der Beschlüsse bewirken.
 
-Bei Wahlen ist der Namensaufruf unzulässig.
+###### Artikel 105 Inhalt und Beilagen
 
-3
+<sup>1</sup> Das Landratsprotokoll enthält:
 
-Über Begnadigungsgesuche wird stets geheim abgestimmt.
+- a) Ort, Datum und Zeit der Sitzung
+- b) die Namen des oder der Vorsitzenden, des Protokollführers oder der Protokollführerin und der abwesenden Mitglieder
+- c) die Beratungsgegenstände
+- d) die zur Abstimmung gelangten Anträge und die Namen der Antragsteller und Antragstellerinnen
+- e) die Beschlüsse, gegebenenfalls mit summarischer Wiedergabe der Motive
+- f) bei Auszählung die Abstimmungsergebnisse
+- g) bei Abstimmungen unter Namensaufruf die Namen der Stimmenden und ihr Votum
+- h) die Handhabung der Ausstandspflicht
+- i) die Erklärungen zu Protokoll, sofern sie unmittelbar bei der Behandlung des betreffenden Geschäftes, spätestens unmittelbar nach Fassung eines Beschlusses abgegeben werden
+- j) sonstige durch die Geschäftsordnung oder anderweitige Vorschrift verlangte oder durch Ratsbeschluss angeordnete Angaben
+- k) Anregungen einzelner Ratsmitglieder im Zusammenhang mit Rückweisungsanträgen oder mit einer zweiten Lesung
+- l) die Unterschrift des Landratspräsidiums und des Protokollführers oder der Protokollführerin
 
-5.4.4 Beschlussfassung
-Artikel 97 Begriffe der verschiedenen Mehrheiten
-1
+<sup>2</sup> Dem Protokoll sind beizuheften:
 
-Es bedeuten:
+- a) die Anträge des Regierungsrats und der Kommissionen sowie die Botschaften und Berichte zu jedem Geschäft
+- b) die schriftlich abgegebenen Anträge
+- c) die schriftliche Begründung parlamentarischer Vorstösse
+- d) \* die Namenslisten von allen offenen Abstimmungen, wenn sie über die im Landratssaal installierte elektronische Abstimmungsanlage erstellt werden können
+- e) \* allfällige weitere Dokumente
 
-a)
-b)
-c)
+###### Artikel 106 Tonaufzeichnung
 
-einfaches Mehr: Mehrheit der Stimmenden
-absolutes Mehr: Mehrheit der anwesenden Ratsmitglieder. Dabei
-wird die Person des Landratspräsidenten oder der Landratspräsidentin mitgezählt
-Zweidrittelsmehr: zwei Drittel der anwesenden Ratsmitglieder
+<sup>1</sup> Die öffentlichen Verhandlungen des Landrats werden mit einem geeigneten Tonträger vollständig aufgezeichnet.
 
-Artikel 98 Erforderliches Mehr
-Der Landrat fasst seine Beschlüsse mit einfachem Mehr, sofern die Geschäftsordnung oder die besondere Gesetzgebung nichts anderes bestimmt.
-1
+<sup>2</sup> Das Staatsarchiv bewahrt diese Tonträger auf. Sie können dort von jeder Person abgehört werden. Vorbehalten bleiben Landratsprotokolle über nicht öffentliche Landratsgeschäfte.
 
-2
+###### Artikel 107 Veröffentlichung
 
-Verfassungs- und Gesetzesvorlagen verabschiedet er mit absolutem Mehr.
+<sup>1</sup> Das Ratssekretariat veröffentlicht im Amtsblatt einen Auszug aus dem Landratsprotokoll.
 
-Wenn für einen Beschluss das absolute Mehr oder das Zweidrittelsmehr
-erforderlich ist, teilt das Landratspräsidium bei der Bekanntgabe des Abstimmungsergebnisses mit:
-3
+<sup>2</sup> Die Standeskanzlei veröffentlicht die genehmigten Landratsprotokolle sowie die Namenslisten von allen offenen Abstimmungen im Internet, wenn sich die Namenslisten über die im Landratssaal installierte elektronische Abstimmungsanlage erstellen lassen. Diese Unterlagen können zudem von jedermann bei der Standeskanzlei eingesehen werden. Vorbehalten bleiben Landratsprotokolle über nicht öffentliche Landratsgeschäfte. \*
 
-a)
-b)
-c)
-d)
+# 6 Parlamentarische Vorstösse
 
-die Zahl der anwesenden Ratsmitglieder
-die Zahl der abgegebenen Stimmen
-das absolute Mehr bzw. die Zweidrittelsmehrheit und
-die Zahl der dafür und dagegen abgegebenen Stimmen
+## 6.1 Allgemeine Bestimmungen
 
-Artikel 99 Stimme des Landratspräsidiums
-Bei offenen Abstimmungen stimmt das Landratspräsidium nicht. Stattdessen gibt es bei Stimmengleichheit den Stichentscheid.
-1
+###### Artikel 108 Einreichung und Unterzeichnung
 
-31
+<sup>1</sup> Jedes Ratsmitglied, jede landrätliche Kommission und jede Fraktion kann während der Session beim Landratspräsidium parlamentarische Vorstösse einreichen.
 
-2.3121
+<sup>2</sup> Vorstösse sind vom einreichenden und von einem zweiten Ratsmitglied zu unterzeichnen. Bei Vorstössen einer landrätlichen Kommission oder einer Fraktion gilt deren Präsidium oder Stellvertretung als erstunterzeichnetes Ratsmitglied. Es handelt im Namen der Kommission oder der Fraktion.
 
-Kanton Uri
+<sup>3</sup> Das Landratspräsidium gibt dem Rat die eingereichten Vorstösse bekannt. Vorbehalten bleibt die Regelung der Kleinen Anfrage.
 
-Bei Wahlen und bei geheimen Abstimmungen stimmt das Landratspräsidium mit. Seine Stimme wird zur Berechnung des Mehrs mitgezählt. Bei Stimmengleichheit entscheidet das Los.
-2
+###### Artikel 109 Mündliche Begründung
 
-Artikel 100 Elektronische Abstimmung
-Bei Abstimmungen im Landratssaal werden die Stimmen in der Regel elektronisch ausgezählt. *
-1
+<sup>1</sup> Das Ratsmitglied, das den Vorstoss einreicht, übergibt den Text zu Beginn der Sitzung dem Präsidium.
 
-Bei offenen Abstimmungen wird das Abstimmungsverhalten der einzelnen
-Landratsmitglieder aufgezeigt. Bei geheimen Abstimmungen dagegen wird
-das Abstimmungsergebnis nur als Summe dargestellt.
-2
+<sup>2</sup> Es begründet gemäss der Traktandenliste den Vorstoss mündlich vor dem Landrat. Dabei hat es sich kurz und klar zu fassen. Ist die Begründung weitschweifig, ermahnt das Landratspräsidium das vortragende Ratsmitglied zu Kürze. Hält sich dieses nicht daran, wird ihm das Wort entzogen.
 
-3
+<sup>3</sup> Das Ratsmitglied kann eine schriftliche Zusammenfassung der Begründung zuhanden des Protokolls abgeben.
 
-Abstimmungen mit Namensaufruf werden nicht elektronisch ausgezählt.
+###### Artikel 110 Beantwortung durch den Regierungsrat
 
-5.4.5 Ordnungsanträge
-Artikel 101 Arten
-1
+<sup>1</sup> Der Regierungsrat beantwortet den Vorstoss in der Regel frühestens in der nächstfolgenden Session.
 
-Als Ordnungsanträge gelten:
+<sup>2</sup> Er stellt seine schriftliche Antwort allen Mitgliedern des Landrats spätestens zwei Wochen vor dem Beginn der Session zu, in der der Vorstoss behandelt wird.
 
-a)
-b)
-c)
-d)
+<sup>3</sup> Vorbehalten bleiben die besonderen Vorschriften der Geschäftsordnung, namentlich jene für die dringlich erklärte Interpellation, die Kleine Anfrage und die Fragestunde.
 
-e)
-f)
+###### Artikel 111 Vorstoss zur Änderung der Geschäftsordnung
 
-Anträge zur Handhabung der Geschäftsordnung
-Anträge zur Form der Beratung, namentlich solche auf geheime Verhandlung
-Rückkommensanträge
-Rückweisungsanträge, d.h. Anträge, ein Geschäft an den Regierungsrat, an die vorberatende Kommission oder an eine neu zu wählende Kommission zurückzuweisen. Die Rückweisung kann mit Direktiven verbunden werden
-Anträge auf Unterbruch der Verhandlung, Verschiebung des Geschäftes, Abbruch der Sitzung oder Vertagung der Session
-Anträge auf Schluss der Diskussion
+<sup>1</sup> Wenn ein Vorstoss beantragt, die Geschäftsordnung des Landrats (RB 2.3121) zu ändern, übernimmt die Ratsleitung die Aufgaben, die die Geschäftsordnung (RB 2.3121) dem Regierungsrat zuweist.
 
-Artikel 102 Behandlung
-Ordnungsanträge können jederzeit gestellt werden, soweit sich nicht aus
-der Geschäftsordnung eine Einschränkung ergibt.
-1
+<sup>2</sup> Es gelten folgende Verfahrensregeln:
 
-Sie sind vor jedem anderen Antrag zu beraten und zu erledigen. Diskussionen und Beschlüsse haben sich in diesen Fällen auf den Ordnungsantrag zu
-beschränken.
-2
+- a) der Vorstoss geht an die Ratsleitung, die dem Rat dazu eine Botschaft vorlegt, nachdem sie den Regierungsrat angehört hat
+- b) der Landrat entscheidet über den Antrag der Ratsleitung nach den Regeln, die für den betreffenden Vorstoss gelten
+- c) lehnt der Landrat den Antrag ab, ist das Geschäft erledigt. Andernfalls geht es wieder an die Ratsleitung, die eine Vorlage ausarbeitet und dem Landrat zum Beschluss vorlegt, nachdem sie den Regierungsrat angehört hat
 
-32
+###### Artikel 112 Abweichungen im Einzelfall
 
-Kanton Uri
+<sup>1</sup> Der Landrat kann im Einzelfall beschliessen, ausnahmsweise von den allgemeinen Verfahrensregeln dieses Abschnitts abzuweichen.
 
-2.3121
+## 6.2 Die einzelnen Vorstösse
 
-Der Antrag auf Schluss der Diskussion wird ohne Begründung und ohne
-Beratung sofort zur Abstimmung gebracht. Zur Annahme ist die Zweidrittelsmehrheit erforderlich. Ist der Antrag angenommen, darf das Wort nicht mehr
-erteilt werden.
-3
+### 6.2.1 Initiative
 
-4
+###### Artikel 113 Gegenstand und Anzahl nötiger Unterschriften
 
-Über Anträge auf geheime Verhandlung wird geheim abgestimmt.
+<sup>1</sup> Eine Initiative kann ergriffen werden, um:
 
-5.4.6 Das Landratsprotokoll
-Artikel 103 Allgemeine Bestimmungen
-Das Ratssekretariat führt das Protokoll des Landrats. Die Ratsleitung ordnet die Stellvertretung. In Ausnahmefällen und nach Absprache mit dem Regierungsrat kann die Ratsleitung auf Mitarbeitende der Standeskanzlei zurückgreifen.
-1
+- a) eine formulierte Vorlage einzureichen für einen Rechtserlass der Verfassungs-, Gesetzes- oder Verordnungsstufe
+- b) den Entscheid des Landrats darüber zu erwirken, ob die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte ausgeübt werden sollen[^12], namentlich das Recht, ein fakultatives Gesetzesreferendum zu unterstützen[^13] oder eine Standesinitiative einzureichen[^14]
 
-2
+<sup>2</sup> Die Initiative muss von mindestens 15 Ratsmitgliedern unterzeichnet sein.
 
-Die Ratsleitung genehmigt das Protokoll der Session so rasch als möglich.
+###### Artikel 114 Behandlung
 
-3
+<sup>1</sup> Nach der Begründung im Landrat bestellt die Ratsleitung eine Prüfungskommission, die die Initiative prüft und dem Landrat Antrag stellt. Sie kann das Geschäft einer bestehenden Kommission zur Prüfung und Antragstellung überweisen.
 
-Das Protokoll wird periodisch dem Staatsarchiv abgeliefert.
+<sup>2</sup> Der Regierungsrat nimmt zur Initiative in einem schriftlichen Bericht an die Kommission und an den Landrat Stellung. Ihm steht das Recht zu, einen Gegenvorschlag zu unterbreiten.
 
-Artikel 104 Einwendungen
-Einwendungen gegen die Abfassung des Protokolls sind bis zur übernächsten Session schriftlich beim Landratspräsidium anzubringen.
-1
+<sup>3</sup> Das Geschäft geht nach der Behandlung durch die Kommission an den Landrat. Dieser behandelt die parlamentarische Initiative wie eine Vorlage zu einem Rechtserlass.
 
-Die Ratsleitung entscheidet darüber vor Beginn der nächstfolgenden Sitzung des Landrats.
-2
+### 6.2.2 Motion
 
-Die Erledigung wird zu Beginn der Sitzung dem Landrat bekannt gegeben.
-Bei Einspruch entscheidet der Landrat sofort, wobei sich an der Verhandlung nur diejenigen Ratsmitglieder beteiligen dürfen, die an der protokollierten Verhandlung teilgenommen haben.
-3
+###### Artikel 115 Begriff
 
-Die Berichtigung des Protokolls darf sich nur auf die Redaktion, auf Auslassungen und auf offenkundige Irrtümer beziehen. Sie darf keine Änderung
-der Beschlüsse bewirken.
-4
+<sup>1</sup> Mit der Erheblicherklärung der Motion wird der Regierungsrat verpflichtet, dem Landrat einen Entwurf zu einem Rechtserlass des Landrats oder des Volks oder zu einem Beschluss vorzulegen, zu dem der Landrat zuständig ist.
 
-Artikel 105 Inhalt und Beilagen
-1
+###### Artikel 116 Einreichung und Behandlung
 
-Das Landratsprotokoll enthält:
+<sup>1</sup> Jedes Ratsmitglied, jede landrätliche Kommission und jede Fraktion hat das Recht, eine Motion einzureichen. Für die Unterzeichnung ist Artikel 108 Absatz 2 zu beachten.
 
-a)
-b)
-c)
+<sup>2</sup> Wenn eine Kommission mit ihrem Antrag eine Motion verbindet, erfolgt deren Begründung sofort nach der Behandlung dieses Geschäfts.
 
-Ort, Datum und Zeit der Sitzung
-die Namen des oder der Vorsitzenden, des Protokollführers oder der
-Protokollführerin und der abwesenden Mitglieder
-die Beratungsgegenstände
-33
+<sup>3</sup> Zur Behandlung der Motion erhält das erstunterzeichnete Ratsmitglied oder, wenn es verhindert ist, das nächstfolgende, das Wort, um zur schriftlichen Antwort des Regierungsrats Stellung zu nehmen. Danach erfolgt die allgemeine Beratung. Anschliessend stimmt der Landrat darüber ab, ob er die Motion ganz oder teilweise erheblich erklären will.
 
-2.3121
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
-2
+<sup>4</sup> Ist die Motion inhaltlich teilbar, kann über die einzelnen Punkte getrennt beraten und abgestimmt werden.
 
-Kanton Uri
+###### Artikel 117 Rückzug und Umwandlung
 
-die zur Abstimmung gelangten Anträge und die Namen der Antragsteller und Antragstellerinnen
-die Beschlüsse, gegebenenfalls mit summarischer Wiedergabe der
-Motive
-bei Auszählung die Abstimmungsergebnisse
-bei Abstimmungen unter Namensaufruf die Namen der Stimmenden
-und ihr Votum
-die Handhabung der Ausstandspflicht
-die Erklärungen zu Protokoll, sofern sie unmittelbar bei der Behandlung des betreffenden Geschäftes, spätestens unmittelbar nach Fassung eines Beschlusses abgegeben werden
-sonstige durch die Geschäftsordnung oder anderweitige Vorschrift
-verlangte oder durch Ratsbeschluss angeordnete Angaben
-Anregungen einzelner Ratsmitglieder im Zusammenhang mit Rückweisungsanträgen oder mit einer zweiten Lesung
-die Unterschrift des Landratspräsidiums und des Protokollführers
-oder der Protokollführerin
+<sup>1</sup> Das erstunterzeichnete Ratsmitglied kann die Motion ganz oder teilweise zurückziehen oder deren Umwandlung in ein Postulat erklären. Handelt es sich um eine Motion einer Kommission, steht dieses Recht dem Kommissionspräsidium, bei einer Motion einer Fraktion dem Fraktionssprecher oder der Fraktionssprecherin zu. Motionen, die so in ein Postulat umgewandelt wurden, gelten als Postulat und sind als solches zu behandeln.
 
-Dem Protokoll sind beizuheften:
+<sup>2</sup> Jedes Ratsmitglied kann beantragen, eine zurückgezogene Motion wieder aufzunehmen.
 
-a)
-b)
-c)
-d) *
-e) *
+###### Artikel 118 \* Abschreibung
 
-die Anträge des Regierungsrats und der Kommissionen sowie die
-Botschaften und Berichte zu jedem Geschäft
-die schriftlich abgegebenen Anträge
-die schriftliche Begründung parlamentarischer Vorstösse
-die Namenslisten von allen offenen Abstimmungen, wenn sie über
-die im Landratssaal installierte elektronische Abstimmungsanlage erstellt werden können
-allfällige weitere Dokumente
+<sup>1</sup> Erheblich erklärte Motionen, die erfüllt sind, erklärt der Landrat mit dem entsprechenden Sachgeschäft oder mit dem Beschluss zum periodischen Rechenschaftsbericht als erledigt.
 
-Artikel 106 Tonaufzeichnung
-Die öffentlichen Verhandlungen des Landrats werden mit einem geeigneten Tonträger vollständig aufgezeichnet.
-1
+<sup>2</sup> Der Regierungsrat kann die Abschreibung auch beantragen, wenn der Auftrag zwar nicht erfüllt ist, aber nicht aufrechterhalten werden soll. Der Antrag ist mit einem besonderen Bericht zu der abzuschreibenden Motion zu begründen.
 
-Das Staatsarchiv bewahrt diese Tonträger auf. Sie können dort von jeder
-Person abgehört werden. Vorbehalten bleiben Landratsprotokolle über nicht
-öffentliche Landratsgeschäfte.
-2
+### 6.2.3 Postulat
 
-Artikel 107 Veröffentlichung
-Das Ratssekretariat veröffentlicht im Amtsblatt einen Auszug aus dem
-Landratsprotokoll.
-1
+###### Artikel 119 Begriff
 
-34
+<sup>1</sup> Mit der Überweisung eines Postulates wird der Regierungsrat verpflichtet:
 
-Kanton Uri
+- a) Bericht zu erstatten, ob dem Landrat ein Entwurf zu einem Rechtserlass des Landrats oder des Volkes oder zu einem Beschluss, zu dem der Landrat zuständig ist, vorgelegt werden soll
+- b) einen bestimmt umschriebenen Gegenstand zu prüfen und dem Rat darüber Bericht zu erstatten sowie zutreffendenfalls Antrag zu stellen oder eine Vorlage zu unterbreiten
 
-2.3121
+###### Artikel 120 Einreichung und Behandlung
 
-Die Standeskanzlei veröffentlicht die genehmigten Landratsprotokolle sowie die Namenslisten von allen offenen Abstimmungen im Internet, wenn
-sich die Namenslisten über die im Landratssaal installierte elektronische Abstimmungsanlage erstellen lassen. Diese Unterlagen können zudem von jedermann bei der Standeskanzlei eingesehen werden. Vorbehalten bleiben
-Landratsprotokolle über nicht öffentliche Landratsgeschäfte. *
-2
+<sup>1</sup> Jedes Ratsmitglied, jede landrätliche Kommission und jede Fraktion hat das Recht, ein Postulat einzureichen. Für die Unterzeichnung ist Artikel 108 Absatz 2 zu beachten.
 
-6 Parlamentarische Vorstösse
-6.1 Allgemeine Bestimmungen
-Artikel 108 Einreichung und Unterzeichnung
-Jedes Ratsmitglied, jede landrätliche Kommission und jede Fraktion kann
-während der Session beim Landratspräsidium parlamentarische Vorstösse
-einreichen.
-1
+<sup>2</sup> Wenn eine Kommission mit ihrem Antrag ein Postulat verbindet, erfolgt dessen Begründung sofort nach der Behandlung dieses Geschäfts.
 
-Vorstösse sind vom einreichenden und von einem zweiten Ratsmitglied zu
-unterzeichnen. Bei Vorstössen einer landrätlichen Kommission oder einer
-Fraktion gilt deren Präsidium oder Stellvertretung als erstunterzeichnetes
-Ratsmitglied. Es handelt im Namen der Kommission oder der Fraktion.
-2
+<sup>3</sup> Zur Behandlung des Postulats erhält das erstunterzeichnete Ratsmitglied oder, wenn es verhindert ist, das nächstfolgende, das Wort, um zur schriftlichen Antwort des Regierungsrats Stellung zu nehmen. Danach erfolgt die allgemeine Beratung. Anschliessend stimmt der Landrat darüber ab, ob er das Postulat ganz oder teilweise überweisen will. \*
 
-Das Landratspräsidium gibt dem Rat die eingereichten Vorstösse bekannt.
-Vorbehalten bleibt die Regelung der Kleinen Anfrage.
-3
+<sup>4</sup> Ist das Postulat inhaltlich teilbar, kann über die einzelnen Punkte getrennt beraten und abgestimmt werden.
 
-Artikel 109 Mündliche Begründung
-Das Ratsmitglied, das den Vorstoss einreicht, übergibt den Text zu Beginn
-der Sitzung dem Präsidium.
-1
+###### Artikel 121 Rückzugsverbot
 
-Es begründet gemäss der Traktandenliste den Vorstoss mündlich vor dem
-Landrat. Dabei hat es sich kurz und klar zu fassen. Ist die Begründung weitschweifig, ermahnt das Landratspräsidium das vortragende Ratsmitglied zu
-Kürze. Hält sich dieses nicht daran, wird ihm das Wort entzogen.
-2
+<sup>1</sup> Das eingereichte Postulat kann weder ganz noch teilweise zurückgezogen werden.
 
-Das Ratsmitglied kann eine schriftliche Zusammenfassung der Begründung zuhanden des Protokolls abgeben.
-3
+###### Artikel 122 Abschreibung
 
-Artikel 110 Beantwortung durch den Regierungsrat
-Der Regierungsrat beantwortet den Vorstoss in der Regel frühestens in der
-nächstfolgenden Session.
-1
+<sup>1</sup> Überwiesene Postulate, die erfüllt oder nicht mehr weiterzubearbeiten sind, erklärt der Landrat mit dem entsprechenden Sachgeschäft oder mit dem Beschluss zum periodischen Rechenschaftsbericht als erledigt.
 
-35
+### 6.2.4 Parlamentarische Empfehlung
 
-2.3121
+###### Artikel 123 Begriff
 
-Kanton Uri
+<sup>1</sup> Die vom Landrat beschlossene Empfehlung lädt die Regierung oder die Gerichte ein, Massnahmen zu treffen, die ausschliesslich in ihrem Zuständigkeitsbereich liegen.
 
-Er stellt seine schriftliche Antwort allen Mitgliedern des Landrats spätestens zwei Wochen vor dem Beginn der Session zu, in der der Vorstoss behandelt wird.
-2
+###### Artikel 124 Einreichung und Behandlung
 
-Vorbehalten bleiben die besonderen Vorschriften der Geschäftsordnung,
-namentlich jene für die dringlich erklärte Interpellation, die Kleine Anfrage
-und die Fragestunde.
-3
+<sup>1</sup> Jedes Ratsmitglied, jede landrätliche Kommission und jede Fraktion hat das Recht, eine parlamentarische Empfehlung einzureichen. Für die Unterzeichnung ist Artikel 108 Absatz 2 zu beachten.
 
-Artikel 111 Vorstoss zur Änderung der Geschäftsordnung
-Wenn ein Vorstoss beantragt, die Geschäftsordnung des Landrats
-(RB 2.3121) zu ändern, übernimmt die Ratsleitung die Aufgaben, die die Geschäftsordnung (RB 2.3121) dem Regierungsrat zuweist.
-1
+<sup>2</sup> Wenn eine Kommission mit ihrem Antrag eine parlamentarische Empfehlung verbindet, erfolgt deren Begründung sofort nach der Behandlung dieses Geschäfts.
 
-2
+<sup>3</sup> Zur Behandlung der parlamentarischen Empfehlung erhält das erstunterzeichnete Ratsmitglied oder, wenn es verhindert ist, das nächstfolgende, das Wort, um zur schriftlichen Antwort des Regierungsrats Stellung zu nehmen. Danach erfolgt die allgemeine Beratung. Anschliessend stimmt der Landrat darüber ab, ob er die parlamentarische Empfehlung[^15] ganz oder teilweise überweisen will. \*
 
-Es gelten folgende Verfahrensregeln:
+<sup>4</sup> Ist die parlamentarische Empfehlung inhaltlich teilbar, kann über die einzelnen Punkte getrennt beraten und abgestimmt werden.
 
-a)
-b)
-c)
+###### Artikel 125 Rückzugsverbot
 
-der Vorstoss geht an die Ratsleitung, die dem Rat dazu eine Botschaft vorlegt, nachdem sie den Regierungsrat angehört hat
-der Landrat entscheidet über den Antrag der Ratsleitung nach den
-Regeln, die für den betreffenden Vorstoss gelten
-lehnt der Landrat den Antrag ab, ist das Geschäft erledigt. Andernfalls geht es wieder an die Ratsleitung, die eine Vorlage ausarbeitet
-und dem Landrat zum Beschluss vorlegt, nachdem sie den Regierungsrat angehört hat
+<sup>1</sup> Die eingereichte parlamentarische Empfehlung kann weder ganz noch teilweise zurückgezogen werden.
 
-Artikel 112 Abweichungen im Einzelfall
-Der Landrat kann im Einzelfall beschliessen, ausnahmsweise von den allgemeinen Verfahrensregeln dieses Abschnitts abzuweichen.
-1
+###### Artikel 126 Abschreibung
 
-6.2 Die einzelnen Vorstösse
-6.2.1 Initiative
-Artikel 113 Gegenstand und Anzahl nötiger Unterschriften
-1
+<sup>1</sup> Überwiesene parlamentarische Empfehlungen, die erfüllt oder nicht mehr weiterzubearbeiten sind, erklärt der Landrat mit dem entsprechenden Sachgeschäft oder mit dem Beschluss zum periodischen Rechenschaftsbericht als erledigt.
 
-Eine Initiative kann ergriffen werden, um:
+### 6.2.5 Interpellation
 
-a)
+###### Artikel 127 Begriff
 
-36
+<sup>1</sup> Mit der Interpellation wird der Regierungsrat ersucht, dem Landrat Auskunft zu erteilen zu irgendeinem Gegenstand, der unter der verfassungsmässigen Oberaufsicht des Landrats steht.
 
-eine formulierte Vorlage einzureichen für einen Rechtserlass der Verfassungs-, Gesetzes- oder Verordnungsstufe
+###### Artikel 128 Einreichung und Behandlung
 
-Kanton Uri
-b)
+<sup>1</sup> Jedes Ratsmitglied, jede landrätliche Kommission und jede Fraktion haben das Recht, eine Interpellation einzubringen. Für die Unterzeichnung ist Artikel 108 Absatz 2 zu beachten.
 
-2
+<sup>2</sup> Das erstunterzeichnete Ratsmitglied oder, wenn es verhindert ist, das nächstfolgende, erhält das Wort, um zu erklären, ob es von der schriftlichen Antwort des Regierungsrats befriedigt ist oder nicht. Es kann das begründen. Danach erfolgt die allgemeine Beratung. \*
 
-2.3121
+###### Artikel 129 Dringliche Interpellation
 
-den Entscheid des Landrats darüber zu erwirken, ob die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte ausgeübt werden sollen10), namentlich das Recht, ein
-fakultatives Gesetzesreferendum zu unterstützen11) oder eine Standesinitiative einzureichen12)
+<sup>1</sup> Ist eine Interpellation als dringlich bezeichnet, befindet der Rat am Tag der Begründung über die Dringlichkeit des Vorstosses.
 
-Die Initiative muss von mindestens 15 Ratsmitgliedern unterzeichnet sein.
+<sup>2</sup> Dringlich erklärte Interpellationen beantwortet der Regierungsrat innert fünf Arbeitstagen. In begründeten Ausnahmefällen kann das Landratspräsidium diese Frist geringfügig erstrecken.
 
-Artikel 114 Behandlung
-Nach der Begründung im Landrat bestellt die Ratsleitung eine Prüfungskommission, die die Initiative prüft und dem Landrat Antrag stellt. Sie kann
-das Geschäft einer bestehenden Kommission zur Prüfung und Antragstellung überweisen.
-1
+<sup>3</sup> Die schriftlich beantwortete Interpellation wird für die folgende Session traktandiert.
 
-Der Regierungsrat nimmt zur Initiative in einem schriftlichen Bericht an die
-Kommission und an den Landrat Stellung. Ihm steht das Recht zu, einen
-Gegenvorschlag zu unterbreiten.
-2
+### 6.2.6 Kleine Anfrage
 
-Das Geschäft geht nach der Behandlung durch die Kommission an den
-Landrat. Dieser behandelt die parlamentarische Initiative wie eine Vorlage
-zu einem Rechtserlass.
-3
+###### Artikel 130 Begriff
 
-6.2.2 Motion
-Artikel 115 Begriff
-Mit der Erheblicherklärung der Motion wird der Regierungsrat verpflichtet,
-dem Landrat einen Entwurf zu einem Rechtserlass des Landrats oder des
-Volks oder zu einem Beschluss vorzulegen, zu dem der Landrat zuständig
-ist.
-1
+<sup>1</sup> Mit der Kleinen Anfrage wird der Regierungsrat ersucht, dem Landrat Aufschluss zu erteilen über irgendeinen Gegenstand, der unter der verfassungsmässigen Oberaufsicht des Landrats steht.
 
-Artikel 116 Einreichung und Behandlung
-Jedes Ratsmitglied, jede landrätliche Kommission und jede Fraktion hat
-das Recht, eine Motion einzureichen. Für die Unterzeichnung ist Artikel 108
-Absatz 2 zu beachten.
-1
+###### Artikel 131 Einreichung und Behandlung
 
-Wenn eine Kommission mit ihrem Antrag eine Motion verbindet, erfolgt deren Begründung sofort nach der Behandlung dieses Geschäfts.
-2
+<sup>1</sup> Jedes Ratsmitglied, jede landrätliche Kommission und jede Fraktion kann jederzeit schriftlich und ohne Begründung eine Kleine Anfrage einreichen.
 
-Siehe dazu Art. 93 Buchstabe c Kantonsverfassung (RB 1.1101).
-Siehe dazu Art. 141 der Bundesverfassung (BV, SR 101).
-12)
-Siehe dazu Art. 160 der Bundesverfassung (BV, SR 101).
-10)
-11)
+<sup>2</sup> Die Kleine Anfrage ist schriftlich und von mindestens einem Ratsmitglied unterzeichnet beim Ratspräsidium mit Kopie an die Standeskanzlei einzureichen.
 
-37
+<sup>3</sup> Die Beantwortung erfolgt innert zwei Monaten durch den Regierungsrat schriftlich an alle Ratsmitglieder, ausnahmsweise mündlich an den Landrat.
 
-2.3121
+<sup>4</sup> Diskussion, Beratung und Abstimmung sind ausgeschlossen.
 
-Kanton Uri
+### 6.2.7 Fragestunde
 
-Zur Behandlung der Motion erhält das erstunterzeichnete Ratsmitglied
-oder, wenn es verhindert ist, das nächstfolgende, das Wort, um zur schriftlichen Antwort des Regierungsrats Stellung zu nehmen. Danach erfolgt die
-allgemeine Beratung. Anschliessend stimmt der Landrat darüber ab, ob er
-die Motion ganz oder teilweise erheblich erklären will.
-3
+###### Artikel 132 Begriff
 
-Ist die Motion inhaltlich teilbar, kann über die einzelnen Punkte getrennt beraten und abgestimmt werden.
-4
+<sup>1</sup> Jedes Ratsmitglied kann dem Regierungsrat Fragen zu einem Gegenstand stellen, der unter der verfassungsmässigen Oberaufsicht des Landrats steht.
 
-Artikel 117 Rückzug und Umwandlung
-Das erstunterzeichnete Ratsmitglied kann die Motion ganz oder teilweise
-zurückziehen oder deren Umwandlung in ein Postulat erklären. Handelt es
-sich um eine Motion einer Kommission, steht dieses Recht dem Kommissionspräsidium, bei einer Motion einer Fraktion dem Fraktionssprecher oder
-der Fraktionssprecherin zu. Motionen, die so in ein Postulat umgewandelt
-wurden, gelten als Postulat und sind als solches zu behandeln.
-1
+###### Artikel 133 Vorgehen und Behandlung
 
-Jedes Ratsmitglied kann beantragen, eine zurückgezogene Motion wieder
-aufzunehmen.
-2
+<sup>1</sup> Für jede Session wird eine Fragestunde traktandiert.
 
-Artikel 118 *
+<sup>2</sup> Das Ratsmitglied, dessen Fragen in der Fragestunde beantwortet werden sollen, muss seine Fragen schriftlich bei der Standeskanzlei einreichen, und zwar bis spätestens 07:30 Uhr des letzten Werktages vor der Sitzung mit der traktandierten Fragestunde. Gleichzeitig ist das Landratspräsidium mit einer Kopie zu bedienen.
 
-Abschreibung
+<sup>3</sup> Die Fragen sind kurz und klar zu formulieren. Das Landratspräsidium kann zu umfangreiche oder zu weitschweifige Fragen zur Verbesserung bzw. zur Kürzung zurückweisen.
 
-Erheblich erklärte Motionen, die erfüllt sind, erklärt der Landrat mit dem
-entsprechenden Sachgeschäft oder mit dem Beschluss zum periodischen
-Rechenschaftsbericht als erledigt.
-1
+<sup>4</sup> Das zuständige Regierungsratsmitglied beantwortet die gestellten Fragen mündlich und kurz während der Fragestunde. Diskussion, Beratung und Abstimmung sind ausgeschlossen.
 
-Der Regierungsrat kann die Abschreibung auch beantragen, wenn der Auftrag zwar nicht erfüllt ist, aber nicht aufrechterhalten werden soll. Der Antrag
-ist mit einem besonderen Bericht zu der abzuschreibenden Motion zu begründen.
-2
+# 7 Berichte des Regierungsrats
 
-6.2.3 Postulat
-Artikel 119 Begriff
-1
+###### Artikel 134 Schriftliche Berichte des Regierungsrats
 
-Mit der Überweisung eines Postulates wird der Regierungsrat verpflichtet:
+<sup>1</sup> Schriftliche Berichte, die der Regierungsrat gestützt auf ein überwiesenes Postulat oder von sich aus vorlegt, werden zur Diskussion im Rat traktandiert.
 
-a)
-b)
+<sup>2</sup> Die zuständige Kommission hat den Bericht vorzuberaten. Sie beantragt dem Rat, den Bericht «zustimmend», «ablehnend» oder «ohne Wertung» zur Kenntnis zu nehmen. Sie kann damit einen sachbezogenen parlamentarischen Vorstoss verbinden.
 
-38
+###### Artikel 135 Mündliche Berichterstattung des Regierungsrats
 
-Bericht zu erstatten, ob dem Landrat ein Entwurf zu einem Rechtserlass des Landrats oder des Volkes oder zu einem Beschluss, zu dem
-der Landrat zuständig ist, vorgelegt werden soll
-einen bestimmt umschriebenen Gegenstand zu prüfen und dem Rat
-darüber Bericht zu erstatten sowie zutreffendenfalls Antrag zu stellen
-oder eine Vorlage zu unterbreiten
+<sup>1</sup> Der Regierungsrat kann den Landrat über wichtige Geschäfte mündlich informieren, indem er das Geschäft für eine bestimmte Session traktandieren lässt. Die Ratsleitung kann ihn dazu von sich aus oder auf Begehren einer Fraktion einladen.
 
-Kanton Uri
+<sup>2</sup> Wird die mündliche Berichterstattung durch den Regierungsrat im Rat traktandiert, findet nach der Information dazu eine Diskussion im Rat statt.
 
-2.3121
+<sup>3</sup> Beschlüsse werden keine gefasst.
 
-Artikel 120 Einreichung und Behandlung
-Jedes Ratsmitglied, jede landrätliche Kommission und jede Fraktion hat
-das Recht, ein Postulat einzureichen. Für die Unterzeichnung ist Artikel 108
-Absatz 2 zu beachten.
-1
+# 8 Wahlen
 
-Wenn eine Kommission mit ihrem Antrag ein Postulat verbindet, erfolgt
-dessen Begründung sofort nach der Behandlung dieses Geschäfts.
-2
+###### Artikel 136 Grundsatz der geheimen Wahl
 
-Zur Behandlung des Postulats erhält das erstunterzeichnete Ratsmitglied
-oder, wenn es verhindert ist, das nächstfolgende, das Wort, um zur schriftlichen Antwort des Regierungsrats Stellung zu nehmen. Danach erfolgt die
-allgemeine Beratung. Anschliessend stimmt der Landrat darüber ab, ob er
-das Postulat ganz oder teilweise überweisen will. *
-3
+<sup>1</sup> Die Wahlen sind geheim durchzuführen.
 
-Ist das Postulat inhaltlich teilbar, kann über die einzelnen Punkte getrennt
-beraten und abgestimmt werden.
-4
+<sup>2</sup> Sofern die Geschäftsordnung nicht zwingend geheime Wahl vorsieht, kann der Landrat offene Wahl beschliessen.
 
-Artikel 121 Rückzugsverbot
-Das eingereichte Postulat kann weder ganz noch teilweise zurückgezogen
-werden.
-1
+###### Artikel 137 Vorgehen bei geheimen Wahlen
 
-Artikel 122 Abschreibung
-Überwiesene Postulate, die erfüllt oder nicht mehr weiterzubearbeiten sind,
-erklärt der Landrat mit dem entsprechenden Sachgeschäft oder mit dem Beschluss zum periodischen Rechenschaftsbericht als erledigt.
-1
+<sup>1</sup> Der Landweibel teilt die Stimmzettel aus und sammelt sie wieder ein.
 
-6.2.4 Parlamentarische Empfehlung
-Artikel 123 Begriff
-Die vom Landrat beschlossene Empfehlung lädt die Regierung oder die
-Gerichte ein, Massnahmen zu treffen, die ausschliesslich in ihrem Zuständigkeitsbereich liegen.
-1
+<sup>2</sup> Die Stimmenzähler oder Stimmenzählerinnen stellen die Zahl der ausgeteilten und der eingegangenen Zettel fest, ermitteln das Resultat des Wahlganges, halten es schriftlich fest und bringen es dem Landratspräsidium, das es dem Rat zur Kenntnis bringt.
 
-Artikel 124 Einreichung und Behandlung
-Jedes Ratsmitglied, jede landrätliche Kommission und jede Fraktion hat
-das Recht, eine parlamentarische Empfehlung einzureichen. Für die Unterzeichnung ist Artikel 108 Absatz 2 zu beachten.
-1
+###### Artikel 138 Massgebliches Mehr
 
-39
+<sup>1</sup> Die dem Rat obliegenden Wahlen werden nach dem Grundsatz des absoluten Mehrs vorgenommen.
 
-2.3121
+<sup>2</sup> Zur Berechnung des absoluten Mehrs sind folgende Regeln zu beachten:
 
-Kanton Uri
+- a) die Stimmenthaltungen und die ungültigen Stimmen fallen ausser Betracht
+- b) die Stimme des oder der Vorsitzenden wird für die Berechnung des absoluten Mehrs mitgezählt
+- c) bei geheimen Wahlen werden leere Stimmzettel zur Berechnung des absoluten Mehrs mitgezählt
 
-Wenn eine Kommission mit ihrem Antrag eine parlamentarische Empfehlung verbindet, erfolgt deren Begründung sofort nach der Behandlung dieses
-Geschäfts.
-2
+<sup>3</sup> Kommt eine Wahl bei zwei und mehr Vorschlägen im ersten Wahlgang nicht zustande, so fällt jedes Mal jene kandidierende Person aus der Wahl, die die wenigsten Stimmen auf sich vereinigt. Stehen sich nur noch zwei Kandidaten oder Kandidatinnen gegenüber, entscheidet das einfache Mehr.
 
-Zur Behandlung der parlamentarischen Empfehlung erhält das erstunterzeichnete Ratsmitglied oder, wenn es verhindert ist, das nächstfolgende,
-das Wort, um zur schriftlichen Antwort des Regierungsrats Stellung zu nehmen. Danach erfolgt die allgemeine Beratung. Anschliessend stimmt der
-Landrat darüber ab, ob er die parlamentarische Empfehlung 13) ganz oder
-teilweise überweisen will. *
-3
+###### Artikel 139 Wahl von Angestellten und Beauftragten
 
-Ist die parlamentarische Empfehlung inhaltlich teilbar, kann über die einzelnen Punkte getrennt beraten und abgestimmt werden.
-4
+<sup>1</sup> Die Wahl der Angestellten und Beauftragten, die durch Rechtsvorschrift dem Landrat vorbehalten ist, ist immer geheim durchzuführen.
 
-Artikel 125 Rückzugsverbot
-Die eingereichte parlamentarische Empfehlung kann weder ganz noch teilweise zurückgezogen werden.
-1
+<sup>2</sup> Dabei gelten folgende Wahlregeln:
 
-Artikel 126 Abschreibung
-Überwiesene parlamentarische Empfehlungen, die erfüllt oder nicht mehr
-weiterzubearbeiten sind, erklärt der Landrat mit dem entsprechenden
-Sachgeschäft oder mit dem Beschluss zum periodischen Rechenschaftsbericht als erledigt.
-1
+- a) kommt eine Wahl bei einem Einzelvorschlag im ersten Wahlgang nicht zustande, so wird ein zweiter Wahlgang durchgeführt. Bleibt es auch im zweiten Wahlgang beim Einzelvorschlag und erreicht die kandidierende Person die absolute Mehrheit nicht, so ist die Wahl nicht zustande gekommen und das Wahlgeschäft wird für dieses Mal abgeschrieben
+- b) kommt eine Wahl bei zwei und mehr Vorschlägen im ersten Wahlgang nicht zustande, so fällt jedes Mal jene kandidierende Person aus der Abstimmung, die die wenigsten Stimmen auf sich vereinigt. Erreicht keine kandidierende Person das absolute Mehr, so ist die Wahl nicht zustande gekommen und das Geschäft wird für dieses Mal abgeschrieben
+- c) Stimmen für Kandidaten und Kandidatinnen, die nicht spätestens vor dem zweiten Wahlgang vorgeschlagen wurden, sind ungültig
+- d) bei Gleichheit der Stimmen entscheidet das Los darüber, welche kandidierende Person aus der Wahl fällt. Stehen bei der Losziehung nur noch zwei Kandidaten oder Kandidatinnen in der Wahl, so entscheidet das Los endgültig über die Wahl – ohne Rücksicht auf das absolute Mehr. Das gezogene Los bestimmt die gewählte Person. Die Losziehung erfolgt durch das Landratspräsidium. Die Stimmenzähler oder Stimmenzählerinnen sowie der Protokollführer oder die Protokollführerin unterstützen das Landratspräsidium bei der Vorbereitung
+- e) das Resultat eines jeden Wahlganges ist im Protokoll festzuhalten
 
-6.2.5 Interpellation
-Artikel 127 Begriff
-Mit der Interpellation wird der Regierungsrat ersucht, dem Landrat Auskunft
-zu erteilen zu irgendeinem Gegenstand, der unter der verfassungsmässigen
-Oberaufsicht des Landrats steht.
-1
+<sup>3</sup> Das Ratssekretariat stellt dem oder der Gewählten eine Wahlanzeige zu, die den Namen, die Funktion und die Amtsdauer nennt.
 
-Artikel 128 Einreichung und Behandlung
-Jedes Ratsmitglied, jede landrätliche Kommission und jede Fraktion haben
-das Recht, eine Interpellation einzubringen. Für die Unterzeichnung ist Artikel 108 Absatz 2 zu beachten.
-1
+<sup>4</sup> Für die Wahl der Angestellten bleibt im Übrigen das geltende Personalrecht vorbehalten.
 
-13)
+###### Artikel 140 Behördenwahl
 
-40
+<sup>1</sup> Mehrere gleichartige Wahlen werden als Behördenwahlen vorgenommen, wenn der Rat nichts anderes beschliesst.
 
-Redaktionelle Änderung.
+<sup>2</sup> Das absolute Mehr wird nach der Zahl der Stimmzettel ermittelt, die wenigstens einen gültigen Namen enthalten.
 
-Kanton Uri
+<sup>3</sup> Überzählige Namen sind von unten nach oben zu streichen. Der gleiche Name wird nur einmal gezählt.
 
-2.3121
+<sup>4</sup> Erreichen mehr Personen, als zu wählen sind, das absolute Mehr, so fällt der Kandidat oder die Kandidatin mit der geringsten Stimmenzahl aus der Wahl. Bei Stimmengleichheit entscheidet das Los. Das gezogene Los bestimmt die gewählte Person.
 
-Das erstunterzeichnete Ratsmitglied oder, wenn es verhindert ist, das
-nächstfolgende, erhält das Wort, um zu erklären, ob es von der schriftlichen
-Antwort des Regierungsrats befriedigt ist oder nicht. Es kann das begründen. Danach erfolgt die allgemeine Beratung. *
-2
+<sup>5</sup> Ist nur ein Behördenmitglied zu wählen (Ersatz oder Nachwahl), gelten der Grundsatz der geheimen Wahl sowie die allgemeinen Regeln für Einzelwahlen.
 
-Artikel 129 Dringliche Interpellation
-Ist eine Interpellation als dringlich bezeichnet, befindet der Rat am Tag der
-Begründung über die Dringlichkeit des Vorstosses.
-1
+# 9 Aufsichtsbeschwerden, Petitionen, Begnadigungen
 
-Dringlich erklärte Interpellationen beantwortet der Regierungsrat innert fünf
-Arbeitstagen. In begründeten Ausnahmefällen kann das Landratspräsidium
-diese Frist geringfügig erstrecken.
-2
+## 9.1 Aufsichtsbeschwerden
 
-Die schriftlich beantwortete Interpellation wird für die folgende Session
-traktandiert.
-3
+###### Artikel 141 Zulässigkeit
 
-6.2.6 Kleine Anfrage
-Artikel 130 Begriff
-Mit der Kleinen Anfrage wird der Regierungsrat ersucht, dem Landrat Aufschluss zu erteilen über irgendeinen Gegenstand, der unter der verfassungsmässigen Oberaufsicht des Landrats steht.
-1
+<sup>1</sup> Soweit die Gesetzgebung das vorsieht, beurteilt der Landrat Aufsichtsbeschwerden gegen den Regierungsrat, gegen das Obergericht sowie solche gegen deren Mitglieder.
 
-Artikel 131 Einreichung und Behandlung
-Jedes Ratsmitglied, jede landrätliche Kommission und jede Fraktion kann
-jederzeit schriftlich und ohne Begründung eine Kleine Anfrage einreichen.
-1
+###### Artikel 142 Verfahrensregeln
 
-Die Kleine Anfrage ist schriftlich und von mindestens einem Ratsmitglied
-unterzeichnet beim Ratspräsidium mit Kopie an die Standeskanzlei einzureichen.
-2
+<sup>1</sup> Die Aufsichtsbeschwerde ist an keine Frist gebunden. Sie ist dem Landratspräsidium zuhanden der Staatspolitischen Kommission einzureichen. Diese prüft die Anzeige und stellt dem Landrat Antrag.
 
-Die Beantwortung erfolgt innert zwei Monaten durch den Regierungsrat
-schriftlich an alle Ratsmitglieder, ausnahmsweise mündlich an den Landrat.
-3
+<sup>2</sup> Der Anzeiger oder die Anzeigerin hat nicht die Rechte eines oder einer Beteiligten. Er oder sie hat jedoch Anspruch darauf, dass ihm oder ihr die Art der Erledigung mitgeteilt wird, sofern die Anzeige nicht haltlos oder mutwillig ist.
 
-4
+<sup>3</sup> Im Übrigen ist die Verordnung über die Verwaltungsrechtspflege (RB 2.2345) sinngemäss anzuwenden.
 
-Diskussion, Beratung und Abstimmung sind ausgeschlossen.
+## 9.2 Petitionen
 
-41
+###### Artikel 143 Vorgehen
 
-2.3121
+<sup>1</sup> Petitionen, die das Landratspräsidium dem Landrat nicht bloss zur Kenntnis bringt, und solche, für die der Landrat eine Weiterbehandlung beschliesst, werden der Justizkommission zur Prüfung und Antragstellung an den Landrat überwiesen.
 
-Kanton Uri
+## 9.3 Begnadigungen
 
-6.2.7 Fragestunde
-Artikel 132 Begriff
-Jedes Ratsmitglied kann dem Regierungsrat Fragen zu einem Gegenstand
-stellen, der unter der verfassungsmässigen Oberaufsicht des Landrats steht.
-1
+###### Artikel 144 Vorgehen
 
-Artikel 133 Vorgehen und Behandlung
-1
+<sup>1</sup> Der Regierungsrat hat dem Landrat zum Begnadigungsgesuch eine Botschaft vorzulegen.
 
-Für jede Session wird eine Fragestunde traktandiert.
+<sup>2</sup> Gestützt darauf hat die Justizkommission das Begnadigungsgesuch zu prüfen und dem Landrat Antrag zu stellen.
 
-Das Ratsmitglied, dessen Fragen in der Fragestunde beantwortet werden
-sollen, muss seine Fragen schriftlich bei der Standeskanzlei einreichen, und
-zwar bis spätestens 07:30 Uhr des letzten Werktages vor der Sitzung mit der
-traktandierten Fragestunde. Gleichzeitig ist das Landratspräsidium mit einer
-Kopie zu bedienen.
-2
+# 10 Veröffentlichung von Rechtserlassen und Beschlüssen des Landrats \*
 
-Die Fragen sind kurz und klar zu formulieren. Das Landratspräsidium kann
-zu umfangreiche oder zu weitschweifige Fragen zur Verbesserung bzw. zur
-Kürzung zurückweisen.
-3
+###### Artikel 145 \* Veröffentlichung
 
-Das zuständige Regierungsratsmitglied beantwortet die gestellten Fragen
-mündlich und kurz während der Fragestunde. Diskussion, Beratung und Abstimmung sind ausgeschlossen.
-4
+<sup>1</sup> Das Ratssekretariat veröffentlicht im Amtsblatt diejenigen Erlasse und Beschlüsse des Landrats, die nach Verfassung des Kantons Uri (RB 1.1101) der obligatorischen oder fakultativen Volksabstimmung unterliegen.
 
-7 Berichte des Regierungsrats
-Artikel 134 Schriftliche Berichte des Regierungsrats
-Schriftliche Berichte, die der Regierungsrat gestützt auf ein überwiesenes
-Postulat oder von sich aus vorlegt, werden zur Diskussion im Rat traktandiert.
-1
+###### Artikel 146–147 \* …
 
-Die zuständige Kommission hat den Bericht vorzuberaten. Sie beantragt
-dem Rat, den Bericht «zustimmend», «ablehnend» oder «ohne Wertung»
-zur Kenntnis zu nehmen. Sie kann damit einen sachbezogenen parlamentarischen Vorstoss verbinden.
-2
+# 11 Schlussbestimmungen
 
-42
+###### Artikel 148 Aufhebung bisherigen Rechts
 
-Kanton Uri
+<sup>1</sup> Die Geschäftsordnung des Landrats vom 22. April 1998 wird aufgehoben.
 
-2.3121
+###### Artikel 149 Inkrafttreten
 
-Artikel 135 Mündliche Berichterstattung des Regierungsrats
-Der Regierungsrat kann den Landrat über wichtige Geschäfte mündlich informieren, indem er das Geschäft für eine bestimmte Session traktandieren
-lässt. Die Ratsleitung kann ihn dazu von sich aus oder auf Begehren einer
-Fraktion einladen.
-1
-
-Wird die mündliche Berichterstattung durch den Regierungsrat im Rat traktandiert, findet nach der Information dazu eine Diskussion im Rat statt.
-2
-
-3
-
-Beschlüsse werden keine gefasst.
-
-8 Wahlen
-Artikel 136 Grundsatz der geheimen Wahl
-1
-
-Die Wahlen sind geheim durchzuführen.
-
-Sofern die Geschäftsordnung nicht zwingend geheime Wahl vorsieht, kann
-der Landrat offene Wahl beschliessen.
-2
-
-Artikel 137 Vorgehen bei geheimen Wahlen
-1
-
-Der Landweibel teilt die Stimmzettel aus und sammelt sie wieder ein.
-
-Die Stimmenzähler oder Stimmenzählerinnen stellen die Zahl der ausgeteilten und der eingegangenen Zettel fest, ermitteln das Resultat des Wahlganges, halten es schriftlich fest und bringen es dem Landratspräsidium,
-das es dem Rat zur Kenntnis bringt.
-2
-
-Artikel 138 Massgebliches Mehr
-Die dem Rat obliegenden Wahlen werden nach dem Grundsatz des absoluten Mehrs vorgenommen.
-1
-
-2
-
-Zur Berechnung des absoluten Mehrs sind folgende Regeln zu beachten:
-
-a)
-b)
-c)
-
-die Stimmenthaltungen und die ungültigen Stimmen fallen ausser
-Betracht
-die Stimme des oder der Vorsitzenden wird für die Berechnung des
-absoluten Mehrs mitgezählt
-bei geheimen Wahlen werden leere Stimmzettel zur Berechnung des
-absoluten Mehrs mitgezählt
-
-43
-
-2.3121
-
-Kanton Uri
-
-Kommt eine Wahl bei zwei und mehr Vorschlägen im ersten Wahlgang
-nicht zustande, so fällt jedes Mal jene kandidierende Person aus der Wahl,
-die die wenigsten Stimmen auf sich vereinigt. Stehen sich nur noch zwei
-Kandidaten oder Kandidatinnen gegenüber, entscheidet das einfache Mehr.
-3
-
-Artikel 139 Wahl von Angestellten und Beauftragten
-Die Wahl der Angestellten und Beauftragten, die durch Rechtsvorschrift
-dem Landrat vorbehalten ist, ist immer geheim durchzuführen.
-1
-
-2
-
-Dabei gelten folgende Wahlregeln:
-
-a)
-
-b)
-
-c)
-d)
-
-e)
-
-kommt eine Wahl bei einem Einzelvorschlag im ersten Wahlgang
-nicht zustande, so wird ein zweiter Wahlgang durchgeführt. Bleibt es
-auch im zweiten Wahlgang beim Einzelvorschlag und erreicht die
-kandidierende Person die absolute Mehrheit nicht, so ist die Wahl
-nicht zustande gekommen und das Wahlgeschäft wird für dieses Mal
-abgeschrieben
-kommt eine Wahl bei zwei und mehr Vorschlägen im ersten Wahlgang nicht zustande, so fällt jedes Mal jene kandidierende Person
-aus der Abstimmung, die die wenigsten Stimmen auf sich vereinigt.
-Erreicht keine kandidierende Person das absolute Mehr, so ist die
-Wahl nicht zustande gekommen und das Geschäft wird für dieses
-Mal abgeschrieben
-Stimmen für Kandidaten und Kandidatinnen, die nicht spätestens vor
-dem zweiten Wahlgang vorgeschlagen wurden, sind ungültig
-bei Gleichheit der Stimmen entscheidet das Los darüber, welche kandidierende Person aus der Wahl fällt. Stehen bei der Losziehung nur
-noch zwei Kandidaten oder Kandidatinnen in der Wahl, so entscheidet das Los endgültig über die Wahl – ohne Rücksicht auf das absolute Mehr. Das gezogene Los bestimmt die gewählte Person. Die
-Losziehung erfolgt durch das Landratspräsidium. Die Stimmenzähler
-oder Stimmenzählerinnen sowie der Protokollführer oder die Protokollführerin unterstützen das Landratspräsidium bei der Vorbereitung
-das Resultat eines jeden Wahlganges ist im Protokoll festzuhalten
-
-Das Ratssekretariat stellt dem oder der Gewählten eine Wahlanzeige zu,
-die den Namen, die Funktion und die Amtsdauer nennt.
-3
-
-Für die Wahl der Angestellten bleibt im Übrigen das geltende Personalrecht vorbehalten.
-4
-
-44
-
-Kanton Uri
-
-2.3121
-
-Artikel 140 Behördenwahl
-Mehrere gleichartige Wahlen werden als Behördenwahlen vorgenommen,
-wenn der Rat nichts anderes beschliesst.
-1
-
-Das absolute Mehr wird nach der Zahl der Stimmzettel ermittelt, die wenigstens einen gültigen Namen enthalten.
-2
-
-Überzählige Namen sind von unten nach oben zu streichen. Der gleiche
-Name wird nur einmal gezählt.
-3
-
-Erreichen mehr Personen, als zu wählen sind, das absolute Mehr, so fällt
-der Kandidat oder die Kandidatin mit der geringsten Stimmenzahl aus der
-Wahl. Bei Stimmengleichheit entscheidet das Los. Das gezogene Los bestimmt die gewählte Person.
-4
-
-Ist nur ein Behördenmitglied zu wählen (Ersatz oder Nachwahl), gelten der
-Grundsatz der geheimen Wahl sowie die allgemeinen Regeln für Einzelwahlen.
-5
-
-9 Aufsichtsbeschwerden, Petitionen, Begnadigungen
-9.1 Aufsichtsbeschwerden
-Artikel 141 Zulässigkeit
-Soweit die Gesetzgebung das vorsieht, beurteilt der Landrat Aufsichtsbeschwerden gegen den Regierungsrat, gegen das Obergericht sowie solche
-gegen deren Mitglieder.
-1
-
-Artikel 142 Verfahrensregeln
-Die Aufsichtsbeschwerde ist an keine Frist gebunden. Sie ist dem Landratspräsidium zuhanden der Staatspolitischen Kommission einzureichen.
-Diese prüft die Anzeige und stellt dem Landrat Antrag.
-1
-
-Der Anzeiger oder die Anzeigerin hat nicht die Rechte eines oder einer Beteiligten. Er oder sie hat jedoch Anspruch darauf, dass ihm oder ihr die Art
-der Erledigung mitgeteilt wird, sofern die Anzeige nicht haltlos oder mutwillig
-ist.
-2
-
-Im Übrigen ist die Verordnung über die Verwaltungsrechtspflege
-(RB 2.2345) sinngemäss anzuwenden.
-3
-
-45
-
-2.3121
-
-Kanton Uri
-
-9.2 Petitionen
-Artikel 143 Vorgehen
-Petitionen, die das Landratspräsidium dem Landrat nicht bloss zur Kenntnis bringt, und solche, für die der Landrat eine Weiterbehandlung beschliesst, werden der Justizkommission zur Prüfung und Antragstellung an
-den Landrat überwiesen.
-1
-
-9.3 Begnadigungen
-Artikel 144 Vorgehen
-Der Regierungsrat hat dem Landrat zum Begnadigungsgesuch eine Botschaft vorzulegen.
-1
-
-Gestützt darauf hat die Justizkommission das Begnadigungsgesuch zu
-prüfen und dem Landrat Antrag zu stellen.
-2
-
-10 Veröffentlichung von Rechtserlassen und Beschlüssen des
-Landrats *
-Artikel 145 *
-
-Veröffentlichung
-
-Das Ratssekretariat veröffentlicht im Amtsblatt diejenigen Erlasse und Beschlüsse des Landrats, die nach Verfassung des Kantons Uri (RB 1.1101)
-der obligatorischen oder fakultativen Volksabstimmung unterliegen.
-1
-
-Artikel 146–147 *
-
-…
-
-11 Schlussbestimmungen
-Artikel 148 Aufhebung bisherigen Rechts
-1
-
-46
-
-Die Geschäftsordnung des Landrats vom 22. April 1998 wird aufgehoben.
-
-Kanton Uri
-
-2.3121
-
-Artikel 149 Inkrafttreten
-1
-
-Diese Geschäftsordnung des Landrats tritt auf den 1. Juni 2012 in Kraft.
-
-47
-
-2.3121
-
-Kanton Uri
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-CRS Fundstelle
-
-04.04.2012
-
-01.06.2012
-
-Erlass
-
-Erstfassung
+<sup>1</sup> Diese Geschäftsordnung des Landrats tritt auf den 1. Juni 2012 in Kraft.
 
 AB 13.04.2012
 
-26.03.2014
-
-01.07.2014
-
-Artikel 93
-
-totalrevidiert
-
-AB 04.04.2014
-
-18.03.2015
-
-01.01.2015
-
-Artikel 46 Abs. 1
-
-geändert
-
-AB 27.03.2015
-
-18.03.2015
-
-01.01.2015
-
-Artikel 53 Abs. 1, i) eingefügt
-
-AB 27.03.2015
-
-18.03.2015
-
-01.01.2015
-
-Artikel 54 Abs. 1, f) eingefügt
-
-AB 27.03.2015
-
-18.03.2015
-
-01.01.2015
-
-Artikel 57
-
-aufgehoben
-
-AB 27.03.2015
-
-25.05.2016
-
-01.06.2016
-
-Artikel 44
-
-totalrevidiert
-
-AB 03.06.2016
-
-25.05.2016
-
-01.06.2016
-
-Artikel 67
-
-Titel geändert
-
-AB 03.06.2016
-
-25.05.2016
-
-01.06.2016
-
-Artikel 71
-
-totalrevidiert
-
-AB 03.06.2016
-
-24.05.2017
-
-01.06.2017
-
-Artikel 3 Abs. 1
-
-geändert
-
-AB 02.06.2017
-
-24.05.2017
-
-01.06.2017
-
-Artikel 3 Abs. 2
-
-geändert
-
-AB 02.06.2017
-
-24.05.2017
-
-01.06.2017
-
-Artikel 28 Abs. 2
-
-geändert
-
-AB 02.06.2017
-
-24.05.2017
-
-01.06.2017
-
-Artikel 71 Abs. 3
-
-geändert
-
-AB 02.06.2017
-
-24.05.2017
-
-01.06.2017
-
-Artikel 71 Abs. 4
-
-eingefügt
-
-AB 02.06.2017
-
-24.05.2017
-
-01.06.2017
-
-Artikel 120 Abs. 3
-
-geändert
-
-AB 02.06.2017
-
-24.05.2017
-
-01.06.2017
-
-Artikel 124 Abs. 3
-
-geändert
-
-AB 02.06.2017
-
-24.05.2017
-
-01.06.2017
-
-Artikel 128 Abs. 2
-
-geändert
-
-AB 02.06.2017
-
-04.09.2019
-
-01.10.2019
-
-Artikel 34 Abs. 1
-
-geändert
-
-AB 13.09.2019
-
-04.09.2019
-
-01.10.2019
-
-Artikel 36
-
-Titel geändert
-
-AB 13.09.2019
-
-04.09.2019
-
-01.10.2019
-
-Artikel 36 Abs. 4
-
-geändert
-
-AB 13.09.2019
-
-04.09.2019
-
-01.10.2019
-
-Artikel 36 Abs. 5
-
-eingefügt
-
-AB 13.09.2019
-
-04.09.2019
-
-01.10.2019
-
-Artikel 37
-
-Titel geändert
-
-AB 13.09.2019
-
-04.09.2019
-
-01.10.2019
-
-Artikel 54 Abs. 1,
-b)
-
-geändert
-
-AB 13.09.2019
-
-04.09.2019
-
-01.10.2019
-
-Artikel 54 Abs. 1,
-e)
-
-geändert
-
-AB 13.09.2019
-
-04.09.2019
-
-01.10.2019
-
-Artikel 56 Abs. 2
-
-geändert
-
-AB 13.09.2019
-
-04.09.2019
-
-01.10.2019
-
-Artikel 71 Abs. 2
-
-geändert
-
-AB 13.09.2019
-
-04.09.2019
-
-01.10.2019
-
-Artikel 77 Abs. 1
-
-geändert
-
-AB 13.09.2019
-
-04.09.2019
-
-01.10.2019
-
-Artikel 90 Abs. 1
-
-geändert
-
-AB 13.09.2019
-
-04.09.2019
-
-01.10.2019
-
-Artikel 105 Abs. 2,
-e)
-
-eingefügt
-
-AB 13.09.2019
-
-30.09.2020
-
-30.09.2020
-
-Artikel 100 Abs. 1
-
-geändert
-
-AB 09.10.2020
-
-48
-
-2.3121
-
-Kanton Uri
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-CRS Fundstelle
-
-30.09.2020
-
-30.09.2020
-
-Artikel 105 Abs. 2,
-d)
-
-geändert
-
-AB 09.10.2020
-
-30.09.2020
-
-30.09.2020
-
-Artikel 107 Abs. 2
-
-geändert
-
-AB 09.10.2020
-
-24.03.2021
-
-01.04.2021
-
-Artikel 25a
-
-eingefügt
-
-AB 01.04.2021
-
-24.03.2021
-
-01.04.2021
-
-Artikel 75 Abs. 2
-
-geändert
-
-AB 01.04.2021
-
-24.03.2021
-
-01.04.2021
-
-Artikel 118
-
-totalrevidiert
-
-AB 01.04.2021
-
-30.06.2021
-
-01.01.2022
-
-Titel 10
-
-geändert
-
-AB 09.07.2021
-
-30.06.2021
-
-01.01.2022
-
-Artikel 145
-
-totalrevidiert
-
-AB 09.07.2021
-
-30.06.2021
-
-01.01.2022
-
-Artikel 146
-
-aufgehoben
-
-AB 09.07.2021
-
-30.06.2021
-
-01.01.2022
-
-Artikel 147
-
-aufgehoben
-
-AB 09.07.2021
-
-49
-
-2.3121
-
-Kanton Uri
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-CRS Fundstelle
-
-Erlass
-
-04.04.2012
-
-01.06.2012
-
-Erstfassung
-
-AB 13.04.2012
-
-Artikel 3 Abs. 1
-
-24.05.2017
-
-01.06.2017
-
-geändert
-
-AB 02.06.2017
-
-Artikel 3 Abs. 2
-
-24.05.2017
-
-01.06.2017
-
-geändert
-
-AB 02.06.2017
-
-Artikel 25a
-
-24.03.2021
-
-01.04.2021
-
-eingefügt
-
-AB 01.04.2021
-
-Artikel 28 Abs. 2
-
-24.05.2017
-
-01.06.2017
-
-geändert
-
-AB 02.06.2017
-
-Artikel 34 Abs. 1
-
-04.09.2019
-
-01.10.2019
-
-geändert
-
-AB 13.09.2019
-
-Artikel 36
-
-04.09.2019
-
-01.10.2019
-
-Titel geändert
-
-AB 13.09.2019
-
-Artikel 36 Abs. 4
-
-04.09.2019
-
-01.10.2019
-
-geändert
-
-AB 13.09.2019
-
-Artikel 36 Abs. 5
-
-04.09.2019
-
-01.10.2019
-
-eingefügt
-
-AB 13.09.2019
-
-Artikel 37
-
-04.09.2019
-
-01.10.2019
-
-Titel geändert
-
-AB 13.09.2019
-
-Artikel 44
-
-25.05.2016
-
-01.06.2016
-
-totalrevidiert
-
-AB 03.06.2016
-
-Artikel 46 Abs. 1
-
-18.03.2015
-
-01.01.2015
-
-geändert
-
-AB 27.03.2015
-
-Artikel 53 Abs. 1, i) 18.03.2015
-
-01.01.2015
-
-eingefügt
-
-AB 27.03.2015
-
-Artikel 54 Abs. 1,
-b)
-
-04.09.2019
-
-01.10.2019
-
-geändert
-
-AB 13.09.2019
-
-Artikel 54 Abs. 1,
-e)
-
-04.09.2019
-
-01.10.2019
-
-geändert
-
-AB 13.09.2019
-
-Artikel 54 Abs. 1, f) 18.03.2015
-
-01.01.2015
-
-eingefügt
-
-AB 27.03.2015
-
-Artikel 56 Abs. 2
-
-04.09.2019
-
-01.10.2019
-
-geändert
-
-AB 13.09.2019
-
-Artikel 57
-
-18.03.2015
-
-01.01.2015
-
-aufgehoben
-
-AB 27.03.2015
-
-Artikel 67
-
-25.05.2016
-
-01.06.2016
-
-Titel geändert
-
-AB 03.06.2016
-
-Artikel 71
-
-25.05.2016
-
-01.06.2016
-
-totalrevidiert
-
-AB 03.06.2016
-
-Artikel 71 Abs. 2
-
-04.09.2019
-
-01.10.2019
-
-geändert
-
-AB 13.09.2019
-
-Artikel 71 Abs. 3
-
-24.05.2017
-
-01.06.2017
-
-geändert
-
-AB 02.06.2017
-
-Artikel 71 Abs. 4
-
-24.05.2017
-
-01.06.2017
-
-eingefügt
-
-AB 02.06.2017
-
-Artikel 75 Abs. 2
-
-24.03.2021
-
-01.04.2021
-
-geändert
-
-AB 01.04.2021
-
-Artikel 77 Abs. 1
-
-04.09.2019
-
-01.10.2019
-
-geändert
-
-AB 13.09.2019
-
-Artikel 90 Abs. 1
-
-04.09.2019
-
-01.10.2019
-
-geändert
-
-AB 13.09.2019
-
-Artikel 93
-
-26.03.2014
-
-01.07.2014
-
-totalrevidiert
-
-AB 04.04.2014
-
-Artikel 100 Abs. 1
-
-30.09.2020
-
-30.09.2020
-
-geändert
-
-AB 09.10.2020
-
-Artikel 105 Abs. 2,
-d)
-
-30.09.2020
-
-30.09.2020
-
-geändert
-
-AB 09.10.2020
-
-50
-
-2.3121
-
-Kanton Uri
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-CRS Fundstelle
-
-Artikel 105 Abs. 2,
-e)
-
-04.09.2019
-
-01.10.2019
-
-eingefügt
-
-AB 13.09.2019
-
-Artikel 107 Abs. 2
-
-30.09.2020
-
-30.09.2020
-
-geändert
-
-AB 09.10.2020
-
-Artikel 118
-
-24.03.2021
-
-01.04.2021
-
-totalrevidiert
-
-AB 01.04.2021
-
-Artikel 120 Abs. 3
-
-24.05.2017
-
-01.06.2017
-
-geändert
-
-AB 02.06.2017
-
-Artikel 124 Abs. 3
-
-24.05.2017
-
-01.06.2017
-
-geändert
-
-AB 02.06.2017
-
-Artikel 128 Abs. 2
-
-24.05.2017
-
-01.06.2017
-
-geändert
-
-AB 02.06.2017
-
-Titel 10
-
-30.06.2021
-
-01.01.2022
-
-geändert
-
-AB 09.07.2021
-
-Artikel 145
-
-30.06.2021
-
-01.01.2022
-
-totalrevidiert
-
-AB 09.07.2021
-
-Artikel 146
-
-30.06.2021
-
-01.01.2022
-
-aufgehoben
-
-AB 09.07.2021
-
-Artikel 147
-
-30.06.2021
-
-01.01.2022
-
-aufgehoben
-
-AB 09.07.2021
-
-51
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 04.04.2012 | 01.06.2012 | Erlass | Erstfassung | AB 13.04.2012 |
+| 26.03.2014 | 01.07.2014 | Artikel 93 | totalrevidiert | AB 04.04.2014 |
+| 18.03.2015 | 01.01.2015 | Artikel 46 Abs. 1 | geändert | AB 27.03.2015 |
+| 18.03.2015 | 01.01.2015 | Artikel 53 Abs. 1, i) | eingefügt | AB 27.03.2015 |
+| 18.03.2015 | 01.01.2015 | Artikel 54 Abs. 1, f) | eingefügt | AB 27.03.2015 |
+| 18.03.2015 | 01.01.2015 | Artikel 57 | aufgehoben | AB 27.03.2015 |
+| 25.05.2016 | 01.06.2016 | Artikel 44 | totalrevidiert | AB 03.06.2016 |
+| 25.05.2016 | 01.06.2016 | Artikel 67 | Titel geändert | AB 03.06.2016 |
+| 25.05.2016 | 01.06.2016 | Artikel 71 | totalrevidiert | AB 03.06.2016 |
+| 24.05.2017 | 01.06.2017 | Artikel 3 Abs. 1 | geändert | AB 02.06.2017 |
+| 24.05.2017 | 01.06.2017 | Artikel 3 Abs. 2 | geändert | AB 02.06.2017 |
+| 24.05.2017 | 01.06.2017 | Artikel 28 Abs. 2 | geändert | AB 02.06.2017 |
+| 24.05.2017 | 01.06.2017 | Artikel 71 Abs. 3 | geändert | AB 02.06.2017 |
+| 24.05.2017 | 01.06.2017 | Artikel 71 Abs. 4 | eingefügt | AB 02.06.2017 |
+| 24.05.2017 | 01.06.2017 | Artikel 120 Abs. 3 | geändert | AB 02.06.2017 |
+| 24.05.2017 | 01.06.2017 | Artikel 124 Abs. 3 | geändert | AB 02.06.2017 |
+| 24.05.2017 | 01.06.2017 | Artikel 128 Abs. 2 | geändert | AB 02.06.2017 |
+| 04.09.2019 | 01.10.2019 | Artikel 34 Abs. 1 | geändert | AB 13.09.2019 |
+| 04.09.2019 | 01.10.2019 | Artikel 36 | Titel geändert | AB 13.09.2019 |
+| 04.09.2019 | 01.10.2019 | Artikel 36 Abs. 4 | geändert | AB 13.09.2019 |
+| 04.09.2019 | 01.10.2019 | Artikel 36 Abs. 5 | eingefügt | AB 13.09.2019 |
+| 04.09.2019 | 01.10.2019 | Artikel 37 | Titel geändert | AB 13.09.2019 |
+| 04.09.2019 | 01.10.2019 | Artikel 54 Abs. 1, b) | geändert | AB 13.09.2019 |
+| 04.09.2019 | 01.10.2019 | Artikel 54 Abs. 1, e) | geändert | AB 13.09.2019 |
+| 04.09.2019 | 01.10.2019 | Artikel 56 Abs. 2 | geändert | AB 13.09.2019 |
+| 04.09.2019 | 01.10.2019 | Artikel 71 Abs. 2 | geändert | AB 13.09.2019 |
+| 04.09.2019 | 01.10.2019 | Artikel 77 Abs. 1 | geändert | AB 13.09.2019 |
+| 04.09.2019 | 01.10.2019 | Artikel 90 Abs. 1 | geändert | AB 13.09.2019 |
+| 04.09.2019 | 01.10.2019 | Artikel 105 Abs. 2, e) | eingefügt | AB 13.09.2019 |
+| 30.09.2020 | 30.09.2020 | Artikel 100 Abs. 1 | geändert | AB 09.10.2020 |
+| 30.09.2020 | 30.09.2020 | Artikel 105 Abs. 2, d) | geändert | AB 09.10.2020 |
+| 30.09.2020 | 30.09.2020 | Artikel 107 Abs. 2 | geändert | AB 09.10.2020 |
+| 24.03.2021 | 01.04.2021 | Artikel 25a | eingefügt | AB 01.04.2021 |
+| 24.03.2021 | 01.04.2021 | Artikel 75 Abs. 2 | geändert | AB 01.04.2021 |
+| 24.03.2021 | 01.04.2021 | Artikel 118 | totalrevidiert | AB 01.04.2021 |
+| 30.06.2021 | 01.01.2022 | Titel 10 | geändert | AB 09.07.2021 |
+| 30.06.2021 | 01.01.2022 | Artikel 145 | totalrevidiert | AB 09.07.2021 |
+| 30.06.2021 | 01.01.2022 | Artikel 146 | aufgehoben | AB 09.07.2021 |
+| 30.06.2021 | 01.01.2022 | Artikel 147 | aufgehoben | AB 09.07.2021 |
+| 24.09.2025 | 01.01.2026 | Artikel 11a | eingefügt | AB 03.10.2025 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.04.2012 | 01.06.2012 | Erstfassung | AB 13.04.2012 |
+| Artikel 3 Abs. 1 | 24.05.2017 | 01.06.2017 | geändert | AB 02.06.2017 |
+| Artikel 3 Abs. 2 | 24.05.2017 | 01.06.2017 | geändert | AB 02.06.2017 |
+| Artikel 11a | 24.09.2025 | 01.01.2026 | eingefügt | AB 03.10.2025 |
+| Artikel 25a | 24.03.2021 | 01.04.2021 | eingefügt | AB 01.04.2021 |
+| Artikel 28 Abs. 2 | 24.05.2017 | 01.06.2017 | geändert | AB 02.06.2017 |
+| Artikel 34 Abs. 1 | 04.09.2019 | 01.10.2019 | geändert | AB 13.09.2019 |
+| Artikel 36 | 04.09.2019 | 01.10.2019 | Titel geändert | AB 13.09.2019 |
+| Artikel 36 Abs. 4 | 04.09.2019 | 01.10.2019 | geändert | AB 13.09.2019 |
+| Artikel 36 Abs. 5 | 04.09.2019 | 01.10.2019 | eingefügt | AB 13.09.2019 |
+| Artikel 37 | 04.09.2019 | 01.10.2019 | Titel geändert | AB 13.09.2019 |
+| Artikel 44 | 25.05.2016 | 01.06.2016 | totalrevidiert | AB 03.06.2016 |
+| Artikel 46 Abs. 1 | 18.03.2015 | 01.01.2015 | geändert | AB 27.03.2015 |
+| Artikel 53 Abs. 1, i) | 18.03.2015 | 01.01.2015 | eingefügt | AB 27.03.2015 |
+| Artikel 54 Abs. 1, b) | 04.09.2019 | 01.10.2019 | geändert | AB 13.09.2019 |
+| Artikel 54 Abs. 1, e) | 04.09.2019 | 01.10.2019 | geändert | AB 13.09.2019 |
+| Artikel 54 Abs. 1, f) | 18.03.2015 | 01.01.2015 | eingefügt | AB 27.03.2015 |
+| Artikel 56 Abs. 2 | 04.09.2019 | 01.10.2019 | geändert | AB 13.09.2019 |
+| Artikel 57 | 18.03.2015 | 01.01.2015 | aufgehoben | AB 27.03.2015 |
+| Artikel 67 | 25.05.2016 | 01.06.2016 | Titel geändert | AB 03.06.2016 |
+| Artikel 71 | 25.05.2016 | 01.06.2016 | totalrevidiert | AB 03.06.2016 |
+| Artikel 71 Abs. 2 | 04.09.2019 | 01.10.2019 | geändert | AB 13.09.2019 |
+| Artikel 71 Abs. 3 | 24.05.2017 | 01.06.2017 | geändert | AB 02.06.2017 |
+| Artikel 71 Abs. 4 | 24.05.2017 | 01.06.2017 | eingefügt | AB 02.06.2017 |
+| Artikel 75 Abs. 2 | 24.03.2021 | 01.04.2021 | geändert | AB 01.04.2021 |
+| Artikel 77 Abs. 1 | 04.09.2019 | 01.10.2019 | geändert | AB 13.09.2019 |
+| Artikel 90 Abs. 1 | 04.09.2019 | 01.10.2019 | geändert | AB 13.09.2019 |
+| Artikel 93 | 26.03.2014 | 01.07.2014 | totalrevidiert | AB 04.04.2014 |
+| Artikel 100 Abs. 1 | 30.09.2020 | 30.09.2020 | geändert | AB 09.10.2020 |
+| Artikel 105 Abs. 2, d) | 30.09.2020 | 30.09.2020 | geändert | AB 09.10.2020 |
+| Artikel 105 Abs. 2, e) | 04.09.2019 | 01.10.2019 | eingefügt | AB 13.09.2019 |
+| Artikel 107 Abs. 2 | 30.09.2020 | 30.09.2020 | geändert | AB 09.10.2020 |
+| Artikel 118 | 24.03.2021 | 01.04.2021 | totalrevidiert | AB 01.04.2021 |
+| Artikel 120 Abs. 3 | 24.05.2017 | 01.06.2017 | geändert | AB 02.06.2017 |
+| Artikel 124 Abs. 3 | 24.05.2017 | 01.06.2017 | geändert | AB 02.06.2017 |
+| Artikel 128 Abs. 2 | 24.05.2017 | 01.06.2017 | geändert | AB 02.06.2017 |
+| Titel 10 | 30.06.2021 | 01.01.2022 | geändert | AB 09.07.2021 |
+| Artikel 145 | 30.06.2021 | 01.01.2022 | totalrevidiert | AB 09.07.2021 |
+| Artikel 146 | 30.06.2021 | 01.01.2022 | aufgehoben | AB 09.07.2021 |
+| Artikel 147 | 30.06.2021 | 01.01.2022 | aufgehoben | AB 09.07.2021 |
+
+[^1]: Art. 83 und 84 Kantonsverfassung (RB 1.1101).
+[^2]: Redaktionelle Änderung gemäss Beschluss der Ratsleitung vom 17. Dezember 2020.
+[^3]: Die bestehenden Interessenbindungen sind innerhalb von sechs Monaten ab Inkrafttreten des neuen Rechts offenzulegen.
+[^4]: Artikel 321 StGB, SR 311.0
+[^5]: Redaktionelle Änderung gemäss Beschluss der Ratsleitung vom 17. Dezember 2020.
+[^6]: Siehe Art. 89 Kantonsverfassung (RB 1.1101).
+[^7]: Siehe Art. 89 Kantonsverfassung (RB 1.1101).
+[^8]: Redaktionelle Änderung gemäss Beschluss der Ratsleitung vom 17. Dezember 2020.
+[^9]: Redaktionelle Änderung gemäss Beschluss der Ratsleitung vom 17. Dezember 2020.
+[^10]: Vom Landrat gewählt wird «Ratssekretärin bzw. Ratssekretär»; Beschluss der GO-Kommission vom 15. Mai 2012.
+[^11]: Art. 80 Abs. 1 Kantonsverfassung (RB 1.1101).
+[^12]: Siehe dazu Art. 93 Buchstabe c Kantonsverfassung (RB 1.1101).
+[^13]: Siehe dazu Art. 141 der Bundesverfassung (BV, SR 101).
+[^14]: Siehe dazu Art. 160 der Bundesverfassung (BV, SR 101).
+[^15]: Redaktionelle Änderung.
