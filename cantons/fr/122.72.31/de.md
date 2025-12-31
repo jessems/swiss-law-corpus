@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Lohnskalen des Staatspersonals für das Jahr 2025"
+title: "Verordnung über die Festsetzung der Lohnskalen des Staatspersonals für das Jahr 2026"
 lang: "de"
-version: "2025-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.31/versions/8107/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.31/versions/8323/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "lexwork"
 ---
 
 122.72.31
 
-Verordnung über die Festsetzung der Lohnskalen des Staatspersonals für das Jahr 2025
+Verordnung über die Festsetzung der Lohnskalen des Staatspersonals für das Jahr 2026
 
-vom 10.12.2024 (Fassung in Kraft getreten am 01.01.2025)
+vom 09.12.2025 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -21,7 +21,13 @@ gestützt auf Artikel 81 des Gesetzes vom 17. Oktober 2001 über das Staatsperso
 
 in Erwägung:
 
-Der Staatsrat hat im Rahmen des Staatsvoranschlags 2025 beschlossen, die Löhne nicht an die Teuerung anzupassen. Damit werden die 2024 geltenden Lohnskalen 2025 unverändert beibehalten.
+Gemäss Gesetz zur Sanierung der Kantonsfinanzen (SKfG) wäre der Staatsrat in den Jahren 2026 und 2027 zu keiner Teuerungsanpassung der Löhne verpflichtet gewesen, solange der als Referenz dienende Konsumentenpreisindex 117 Punkte (Basis Mai 2000 = 100 Punkte) nicht erreicht hat.
+
+Da das SKfG nach der Einreichung eines Referendumsbegehrens nicht in Kraft gesetzt werden kann, bleiben die derzeit geltenden Bestimmungen des StPG und des StPR anwendbar.
+
+Nach diesen Bestimmungen muss der Arbeitgeber Staat die Löhne nicht an die Teuerung anpassen, wenn die finanzielle Situation dies nicht zulässt.
+
+Demzufolge werden die für 2025 geltenden Lohnskalen für 2026 unverändert beibehalten.
 
 Auf Antrag der Finanzdirektion,
 
@@ -29,11 +35,13 @@ beschliesst:
 
 ###### Art. 1 Anpassung der Lohnskalen
 
-<sup>1</sup> Die 2024 geltenden Lohnskalen werden 2025 unverändert beibehalten.
+<sup>1</sup> Die allgemeine Lohnskala und die Sonderlohnskala (Lohnskalen) bleiben auf dem Stand nach dem Index von November 2023, also bei 114,2 Punkten (Mai 2000 = 100 Pkt.).
 
-###### Art. 2 Allgemeine Lohnskala per 1. Januar 2025
+<sup>2</sup> Die für 2025 geltenden Lohnskalen werden 2026 beibehalten.
 
-<sup>1</sup> Für die Festsetzung des Grundlohns des Staatspersonals per 1. Januar 2025 gilt folgende allgemeine Lohnskala:
+###### Art. 2 Allgemeine Lohnskala per 1. Januar 2026
+
+<sup>1</sup> Für die Festsetzung des Grundlohns des Staatspersonals per 1. Januar 2026 gilt folgende allgemeine Lohnskala:
 
 | Klasse | Minimum in Fr. | Minimum in Fr. (einschl. 13. Monatslohn) | Maximum in Fr. | Maximum in Fr. (einschl. 13. Monatslohn) |
 |---|---|---|---|---|
@@ -74,11 +82,11 @@ beschliesst:
 | 35 | 143'647.80 | 155'618.45 | 203'233.20 | 220'169.30 |
 | 36 | 148'999.20 | 161'415.80 | 210'147.00 | 227'659.25 |
 
-<sup>2</sup> Die Lohnskala entspricht dem Landesindex der Konsumentenpreise von November 2023, d, h. 114,2 Punkten (Mai 2000 = 100 Punkte).
+<sup>2</sup> Die Lohnskala entspricht dem Landesindex der Konsumentenpreise von November 2023, also 114,2 Punkten (Mai 2000 = 100 Punkte).
 
-###### Art. 3 Sonderlohnskala per 1. Januar 2025
+###### Art. 3 Sonderlohnskala per 1. Januar 2026
 
-<sup>1</sup> Für die Festsetzung des Grundlohns gewisser Personalkategorien per 1. Januar 2025 gilt folgende Sonderlohnskala:
+<sup>1</sup> Für die Festsetzung des Grundlohns gewisser Personalkategorien per 1. Januar 2026 gilt folgende Sonderlohnskala:
 
 | Klasse | Minimum in Fr. | Minimum in Fr. (einschl. 13. Monatslohn) | Maximum | Maximum in Fr. (einschl. 13. Monatslohn) |
 |---|---|---|---|---|
@@ -87,22 +95,22 @@ beschliesst:
 | H03 | 166'119.00 | 179'962.25 | 231'816.00 | 251'134.00 |
 | H04 | 172'132.80 | 186'477.20 | 239'419.20 | 259'370.80 |
 
-<sup>2</sup> Die Lohnskala entspricht dem Landesindex der Konsumentenpreise von November 2023, d. h. 114,2 Punkten (Mai 2000 = 100 Punkte).
+<sup>2</sup> Die Lohnskala entspricht dem Landesindex der Konsumentenpreise von November 2023, also 114,2 Punkten (Mai 2000 = 100 Punkte).
 
 ###### Art. 4 Subventionierte Sektoren
 
 <sup>1</sup> Subventioniert der Staat die Lohnkosten gewisser Sektoren, so werden die entsprechenden Subventionen im gleichen Verhältnis wie die Löhne des Staatspersonals angepasst.
 
-2025_001
+2025_097
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 10.12.2024 | Erlass | Grunderlass | 01.01.2025 | 2025_001 |
+| 09.12.2025 | Erlass | Grunderlass | 01.01.2026 | 2025_097 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 10.12.2024 | 01.01.2025 | 2025_001 |
+| Erlass | Grunderlass | 09.12.2025 | 01.01.2026 | 2025_097 |
