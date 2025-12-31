@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/153"
 title: "Ordinanza del DFI del 16 dicembre 2016 sull'acqua potabile e sull'acqua per piscine e docce accessibili al pubblico (OPPD)"
 short: "OPPD"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-153-20240201-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/153/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2017-153-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sull’acqua potabile e sull’acqua per piscine e docce ac
 
 (OPPD)
 
-del 16 dicembre 2016 (Stato 1° febbraio 2024)
+del 16 dicembre 2016 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -134,9 +134,9 @@ Gli impianti di trattamento delle acque e gli impianti per docce devono essere a
 
 ###### Art. 14 Requisiti per il personale degli impianti di balneazione accessibili al pubblico
 
-<sup>1</sup> In ogni impianto di balneazione accessibile al pubblico deve esserci almeno un dipendente che dispone dell’autorizzazione prevista dall’ordinanza del DFI del 28 giugno 2005[^15] concernente l’autorizzazione speciale per la disinfezione dell’acqua negli impianti di balneazione accessibili al pubblico, ad eccezione degli impianti di balneazione con rigenerazione biologica dell’acqua.
+<sup>1</sup> In ogni impianto di balneazione accessibile al pubblico deve esserci almeno un dipendente che dispone dell’autorizzazione prevista dall’ordinanza del DFI del 28 novembre 2025[^15] concernente l’autorizzazione speciale per la disinfezione dell’acqua nelle piscine collettive, ad eccezione degli impianti di balneazione con rigenerazione biologica dell’acqua.[^16]
 
-<sup>2</sup> e <sup>3</sup> …[^16]
+<sup>2 e <sup>3</sup></sup> …[^17]
 
 # Sezione 4: Adeguamento degli allegati
 
@@ -167,7 +167,7 @@ Allegato 1
 | Posizione | Prodotto | Parametro | Valori massimi <br>UFC * | Metodo di analisi <br>di riferimento ** | Note |
 |---|---|---|---|---|---|
 | 1 | Acqua potabile |  |  |  |  |
-| 1.1 | alla captazione, non trattata | Germi aerobi mesofili Escherichia coli Enterococchi | 100/ml nr[^17]/100 ml nr/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Temperatura d’incubazione: 30 °C Durata d’incubazione: 72 ore |
+| 1.1 | alla captazione, non trattata | Germi aerobi mesofili Escherichia coli Enterococchi | 100/ml nr[^18]/100 ml nr/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Temperatura d’incubazione: 30 °C Durata d’incubazione: 72 ore |
 | 1.2 | dopo il trattamento | Escherichia coli Enterococchi | nr/100 ml nr/100 ml | EN ISO 9308-1 EN ISO 7899-2 |  |
 | 1.3 | nella rete di distribuzione, trattata o non trattata | Germi aerobi mesofili Escherichia coli Enterococchi | 300/ml nr/100 ml nr/100 ml | EN ISO 6222 EN ISO 9308-1 EN ISO 7899-2 | Temperatura d’incubazione: 30 °C Durata d’incubazione: 72 ore |
 | 1.4 | nell’impianto domestico | Escherichia coli Enterococchi | nr/100 ml nr/100 ml | EN ISO 9308-1 EN ISO 7899-2 |  |
@@ -241,13 +241,13 @@ Allegato 2
 | Perfluoroesano sulfonato (PFHxS) | 0,3 | µg/l |  |
 | Perfluoroottanoato (PFOA) | 0,5 | µg/l |  |
 | Perfluorottano sulfonato (PFOS) | 0,3 | µg/l |  |
-| Pesticidi | 0,1 | µg/l | Per «pesticidi» si intendono le sostanze attive definite all’articolo 2 capoverso 1 lettera a dell’ordinanza del DFI del 16 dicembre 2016[^18] concernente i livelli massimi di residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA), nonché i metaboliti rilevanti per l’acqua potabile. Il valore massimo si applica a ogni singolo pesticida. Per quanto riguarda l’aldrina, la dieldrina, l’eptacloro e l’eptacloreposside, il valore massimo è di 0,030 µg/l. |
+| Pesticidi | 0,1 | µg/l | Per «pesticidi» si intendono le sostanze attive definite all’articolo 2 capoverso 1 lettera a dell’ordinanza del DFI del 16 dicembre 2016[^19] concernente i livelli massimi di residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA), nonché i metaboliti rilevanti per l’acqua potabile. Il valore massimo si applica a ogni singolo pesticida. Per quanto riguarda l’aldrina, la dieldrina, l’eptacloro e l’eptacloreposside, il valore massimo è di 0,030 µg/l. |
 | Pesticidi (totale) | 0,5 | µg/l | Per «pesticidi» si intendono le sostanze attive definite all’articolo 2 capoverso 1 OAOVA, nonché i metaboliti rilevanti per l’acqua potabile. Per «Pesticidi (totale)» si intende l’insieme di tutti i pesticidi rilevati e quantificati nel quadro della procedura di controllo. |
 | Piombo | 10 | µg/l | Per le analisi dagli impianti domestici vengono prelevati campioni da un litro senza aver fatto scorrere l’acqua. |
 | Rame | 1 | mg/l | Per le analisi dagli impianti domestici vengono prelevati campioni da un litro senza aver fatto scorrere l’acqua. |
 | Selenio | 10 | µg/l |  |
 | Sodio | 200 | mg/l |  |
-| Sostanze di cui agli allegati 2, 9 e 13 dell’ordinanza del 16 dicembre 2016[^19] sui materiali e gli oggetti | LMS/20 | mg/l | Le concentrazioni delle sostanze per la fabbricazione di materiali e oggetti in plastica e silicone nonché delle sostanze provenienti da vernici e rivestimenti non devono superare i valori limite di migrazione specifica (LMS) indicati negli allegati 2, 9 e 13 dell’ordinanza del DFI sui materiali e gli oggetti divisi per 20 (LMS<sub>acqua</sub>=LMS/20), e in ogni caso non devono superare i 0,5 mg/l espressi come carbonio organico totale (v. all. 3, carbonio organico totale). Tale valore (0,5 mg/l) si applica anche alle sostanze per le quali gli allegati 2, 9 e 13 dell’ordinanza sui materiali e gli oggetti non prevedono valori limite di migrazione specifica. |
+| Sostanze di cui agli allegati 2, 9 e 13 dell’ordinanza del 16 dicembre 2016[^20] sui materiali e gli oggetti | LMS/20 | mg/l | Le concentrazioni delle sostanze per la fabbricazione di materiali e oggetti in plastica e silicone nonché delle sostanze provenienti da vernici e rivestimenti non devono superare i valori limite di migrazione specifica (LMS) indicati negli allegati 2, 9 e 13 dell’ordinanza del DFI sui materiali e gli oggetti divisi per 20 (LMS<sub>acqua</sub>=LMS/20), e in ogni caso non devono superare i 0,5 mg/l espressi come carbonio organico totale (v. all. 3, carbonio organico totale). Tale valore (0,5 mg/l) si applica anche alle sostanze per le quali gli allegati 2, 9 e 13 dell’ordinanza sui materiali e gli oggetti non prevedono valori limite di migrazione specifica. |
 | Tetra- e tricloroetilene | 10 | µg/l | Totale delle concentrazioni dei parametri specificati. |
 | Tetraclorometano | 2 | µg/l |  |
 | Trialometani (totale) THM | 50 | µg/l | Somma di cloroformio, bromoformio, dibromoclorometano e bromodiclorometano. Se al termine del trattamento la concentrazione di THM non è superiore a 10 μg/l, non è necessaria un’analisi dell’acqua potabile nella rete di distribuzione. |
@@ -268,7 +268,7 @@ Allegato 3
 | 2 Radioattività |  |  | Il controllo del radon, del trizio o del valore della dose totale indicativa (DTI) non è necessario se si può dimostrare, mediante un altro programma di controllo rappresentativo o indagini affidabili, che questi valori per il radon, il trizio o la DTI non sono superati. |
 | Radon | ≤100 | Bq/l |  |
 | Trizio | ≤100 | Bq/l | Livelli elevati di trizio possono indicare la presenza di altri radionuclidi artificiali. Se la concentrazione di trizio è superiore al relativo valore parametrico, occorre effettuare un’analisi volta ad accertare l’eventuale presenza di altri radionuclidi artificiali. |
-| Valore indicativo per la dose totale secondo l’articolo 1*a* dell’ordinanza del 16 dicembre 2016[^20] sui contaminanti | ≤ 0,1 | mSv/anno | Dose efficace impegnata (per un anno di ingestione) risultante da tutti i radionuclidi naturali e artificiali la cui presenza è rilevata nell’acqua potabile, a eccezione del trizio, del potassio-40, del radon e dei prodotti di disintegrazione del radon di vita breve. |
+| Valore indicativo per la dose totale secondo l’articolo 1*a* dell’ordinanza del 16 dicembre 2016[^21] sui contaminanti | ≤ 0,1 | mSv/anno | Dose efficace impegnata (per un anno di ingestione) risultante da tutti i radionuclidi naturali e artificiali la cui presenza è rilevata nell’acqua potabile, a eccezione del trizio, del potassio-40, del radon e dei prodotti di disintegrazione del radon di vita breve. |
 
 Allegato 4
 
@@ -475,7 +475,7 @@ Allegato 5
 | Posizione | Categoria | Criteri di analisi | Valori massimi<br>UFC* | Metodo di analisi di riferimento** |
 |---|---|---|---|---|
 | 1 | Acqua per piscine | Germi aerobi mesofili | 1000/ml | EN ISO 6222 Temperatura d’incubazione: 30 °C Durata d’incubazione: 72 ore |
-|  |  | *Escherichia coli* | nr[^21]/100 ml | EN ISO 9308-1 |
+|  |  | *Escherichia coli* | nr[^22]/100 ml | EN ISO 9308-1 |
 |  |  | *Pseudomonas aeruginosa* | nr/100 ml | EN ISO 16266 |
 | 2 | Acqua per impianti di balneazione con rigenerazione biologica dell’acqua | Enterococchi | 50/100 ml | EN ISO 7899-2 |
 |  |  | *Escherichia coli* | 100/100 ml | EN ISO 9308-1 |
@@ -543,7 +543,7 @@ Allegato 7
 | Posizione | Categoria | Criteri di analisi | Valori massimi |
 |---|---|---|---|
 | 1 | Acqua per stabilimenti accessibili al pubblico |  |  |
-|  | Tutti gli stabilimenti | Bromato | 0,2 mg/l[^22] |
+|  | Tutti gli stabilimenti | Bromato | 0,2 mg/l[^23] |
 |  | Tutti gli stabilimenti | Clorato | 10 mg/l |
 |  | Tutti gli stabilimenti | Ozono | 0,02 mg/l |
 |  | Piscine all’aperto | Urea | 3 mg/l |
@@ -560,23 +560,24 @@ Allegato 7
 
 [^1]: RS 817.02SR ...
 [^2]: RS 817.0
-[^3]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
-[^4]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^3]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^4]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
 [^5]: RS 814.20
-[^6]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
-[^7]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^6]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^7]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
 [^8]: RS 813.12
-[^9]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
-[^10]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
-[^11]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
-[^12]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^9]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^10]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^11]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^12]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
 [^13]: RS 813.12
-[^14]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
+[^14]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 843).
 [^15]: RS 814.812.31
-[^16]: Abrogati dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2287).
-[^17]: nr: non rilevato
-[^18]: RS 817.023.21
+[^16]: Nuovo testo giusta l’all. 5 cifra II dell’O del DFI del 28 nov. 2025 concernente l’autorizzazione speciale per la disinfezione dell’acqua nelle piscine collettive, in vigore dal 1° gen. 2026 (RU 2025 793).
+[^17]: Abrogati dalla cifra I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2287).
+[^18]: nr: non rilevato
 [^19]: RS 817.023.21
-[^20]: RS 817.022.15
-[^21]: nr: non rilevato
-[^22]: Proveniente dal trattamento dell’acqua per piscine, senza compromettere la disinfezione.
+[^20]: RS 817.023.21
+[^21]: RS 817.022.15
+[^22]: nr: non rilevato
+[^23]: Proveniente dal trattamento dell’acqua per piscine, senza compromettere la disinfezione.
