@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/821"
 title: "Verordnung vom 16. November 2016 über technische Anforderungen an Traktoren und deren Anhänger (TAFV 2)"
 short: "TAFV 2"
 lang: "de"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/821/20190201/de/xml/fedlex-data-admin-ch-eli-cc-2016-821-20190201-de-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/821/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2016-821-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über technische Anforderungen an Traktoren und deren Anhänger
 
 (TAFV 2)
 
-vom 16. November 2016 (Stand am 1. Februar 2019)
+vom 16. November 2016 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -32,17 +32,17 @@ verordnet:
 
 ###### Art. 2 Fahrzeugprüfung und Abgaswartung
 
-Die Zulassungsprüfung, die Nachprüfung und die Abgaswartung von Fahrzeugen nach Artikel 1 Absatz 2 richten sich nach der VTS[^3].
+Die Zulassungsprüfung, die Nachprüfung und die Abgaswartung von Fahrzeugen nach Artikel 1 Absatz 2 richten sich nach der VTS[^3].[^4]
 
 ###### Art. 3 Begriffe
 
-Es gelten die Begriffsbestimmungen der Verordnung vom 19. Juni 1995[^4] über die Typengenehmigung von Strassenfahrzeugen.
+Es gelten die Begriffsbestimmungen der Verordnung vom 19. Juni 1995[^5] über die Typengenehmigung von Strassenfahrzeugen.
 
 ###### Art. 4 Internationale Regelungen
 
-<sup>1</sup> Die in dieser Verordnung aufgeführten Rechtsakte der Europäischen Union (EU) gelten in der in Anhang 2 VTS[^5] festgelegten Fassung.
+<sup>1</sup> Die in dieser Verordnung aufgeführten Rechtsakte der Europäischen Union (EU) gelten in der in Anhang 2 VTS[^6] festgelegten Fassung.
 
-<sup>2</sup> Verweisen diese EU-Rechtsakte ihrerseits auf Bestimmungen anderer EU-Rechtsakte oder auf Bestimmungen von UNECE-Reglementen[^6], so gelten auch diese Bestimmungen; massgebend ist dabei die in Anhang 2 VTS festgelegte Fassung.
+<sup>2</sup> Verweisen diese EU-Rechtsakte ihrerseits auf Bestimmungen anderer EU-Rechtsakte oder auf Bestimmungen von UNECE-Reglementen[^7], so gelten auch diese Bestimmungen; massgebend ist dabei die in Anhang 2 VTS festgelegte Fassung.
 
 <sup>3</sup> Für die Anwendung der in Anhang 2 VTS aufgeführten internationalen Regelungen gelten die in den jeweiligen Regelungen enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf den Zeitpunkt der Einfuhr oder der Herstellung in der Schweiz abgestellt wird.
 
@@ -52,7 +52,7 @@ In Anhang 1 ist festgelegt, welchen Schweizer Fahrzeugkategorien die EU-Fahrzeug
 
 ###### Art. 6 Anerkennung von EU-Genehmigungen und ‑Bescheinigungen
 
-Die Anerkennung von EU-Gesamtgenehmigungen, EU-Teilgenehmigungen und EU‑Übereinstimmungsbescheinigungen ist in Artikel 1 Absatz 2 und Anhang 1 Kapitel 13 des Abkommens vom 21. Juni 1999[^7] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die gegenseitige Anerkennung von Konformitätsbewertungen geregelt. Vorbehalten bleibt Artikel 4 Absatz 3.
+Die Anerkennung von EU-Gesamtgenehmigungen, EU-Teilgenehmigungen und EU‑Übereinstimmungsbescheinigungen ist in Artikel 1 Absatz 2 und Anhang 1 Kapitel 13 des Abkommens vom 21. Juni 1999[^8] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die gegenseitige Anerkennung von Konformitätsbewertungen geregelt. Vorbehalten bleibt Artikel 4 Absatz 3.
 
 ###### Art. 7 Technische Anforderungen
 
@@ -68,7 +68,7 @@ Absatz 1 gilt nicht für:
 
 ###### Art. 8 Verhältnis zu den technischen Anforderungen nach der VTS
 
-Für Fahrzeuge, für die keine EU-Genehmigungen nach Artikel 6 oder entsprechende Konformitätserklärungen des Herstellers oder der Herstellerin vorliegen, gelten die technischen Anforderungen der VTS[^8].
+Für Fahrzeuge, für die keine EU-Genehmigungen nach Artikel 6 oder entsprechende Konformitätserklärungen des Herstellers oder der Herstellerin vorliegen, gelten die technischen Anforderungen der VTS[^9].
 
 ###### Art. 9 Aufhebung und Änderung anderer Erlasse
 
@@ -86,7 +86,7 @@ Anhang 1
 
 | EU | Schweiz |
 |---|---|
-| Zugmaschine auf Rädern (T) | Traktor (Art. 11 Abs. 2 Bst. h VTS[^9]) |
+| Zugmaschine auf Rädern (T) | Traktor (Art. 11 Abs. 2 Bst. h VTS[^10]) |
 | Zugmaschine auf Gleisketten (C) | Raupenfahrzeug (Art. 26 Abs. 1 VTS) |
 | Anhänger (R) | Sachentransportanhänger (Art. 20 Abs. 2 Bst. a VTS) |
 | gezogenes auswechselbares Gerät (S) | Arbeitsanhänger (Art. 22 VTS) |
@@ -112,20 +112,21 @@ Anhang 3
 
 I
 
-Die Verordnung vom 19. Juni 1995[^10] über technische Anforderungen an landwirtschaftliche Traktoren und deren Anhänger wird aufgehoben.
+Die Verordnung vom 19. Juni 1995[^11] über technische Anforderungen an landwirtschaftliche Traktoren und deren Anhänger wird aufgehoben.
 
 II
 
-…[^11]
+…[^12]
 
 [^1]: SR 741.01
 [^2]: SR 741.41
 [^3]: SR 741.41
-[^4]: SR 741.511
-[^5]: SR 741.41
-[^6]: Textausgaben der UNECE-Reglemente können beim Bundesministerium für Verkehr und digitale Infrastruktur der Bundesrepublik Deutschland kostenlos abgerufen werden unter www.bmvi.de > Verkehr und Mobilität > Verkehrsteilnehmer > Fahrzeuge > KfZ‑technische Vorschriften > UN/ECE-Regelungen, oder sie können gegen Bezahlung bezogen werden beim Bundesamt für Strassen, Abteilung Strassenverkehr, 3003 Bern.
-[^7]: SR 0.946.526.81
-[^8]: SR 741.41
+[^4]: Die Änderung vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 betrifft nur den italienischen Text (AS 2025 648).
+[^5]: SR 741.511
+[^6]: SR 741.41
+[^7]: Textausgaben der UNECE-Reglemente können beim Bundesministerium für Verkehr und digitale Infrastruktur der Bundesrepublik Deutschland kostenlos abgerufen werden unter: www.bmvi.de > Verkehr und Mobilität > Verkehrsteilnehmer > Fahrzeuge > KfZ‑technische Vorschriften > UN/ECE-Regelungen, oder sie können gegen Bezahlung bezogen werden beim Bundesamt für Strassen, Abteilung Strassenverkehr, 3003 Bern.
+[^8]: SR 0.946.526.81
 [^9]: SR 741.41
-[^10]: [AS 1995 4171, 1998 1796 Art. 1 Ziff. 9 2475, 2000 2398, 2002 3182, 2005 4181, 2007 2181, 2009 5797, 2012 1915]
-[^11]: Die Änd. können unter AS 2016 5197 konsultiert werden.
+[^10]: SR 741.41
+[^11]: [AS 1995 4171; 1998 1796 Art. 1 Ziff. 9, 2475; 2000 2398; 2002 3182; 2005 4181; 2007 2181; 2009 5797; 2012 1915]
+[^12]: Die Änd. können unter AS 2016 5197 konsultiert werden.
