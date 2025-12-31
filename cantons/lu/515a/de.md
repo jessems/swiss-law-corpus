@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "515a"
 title: "Personalverordnung der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2022-08-01"
-source: "https://www.lexfind.ch/tolv/219787/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257275/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33997"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ Nr. 515a
 Personalverordnung
 der Pädagogischen Hochschule Luzern
 (PVO PH Luzern)
-vom 31. Mai 2022 (Stand 1. August 2022)
+vom 31. Mai 2022 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 21 Absatz 3 des Gesetzes über die Lehrerinnen- und Lehrerbildung und
-die Pädagogische Hochschule Luzern (PH-Gesetz) vom 10. Dezember 2012 1 und § 2
+die Pädagogische Hochschule Luzern (PH-Gesetz) vom 10. Dezember 20121 und § 2
 Absatz 3 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste (BOL) vom 2. Mai 20052,
 auf Antrag des Rates der Pädagogischen Hochschule Luzern,
 beschliesst:
@@ -188,8 +188,8 @@ Die Rektorin oder der Rektor entscheidet auf Antrag der Bereichsleiterin oder de
 5 Zuständigkeit
 § 11
 
-Wahl, Beendigung und Umgestaltung des Arbeitsverhältnisses
-Zuständig für die Wahl, die Beendigung und die Umgestaltung des Arbeitsverhältnisses ist
+Begründung, Änderung und Beendigung des Arbeitsverhältnisses *
+Zuständig für die Begründung, die Änderung und die Beendigung des Arbeitsverhältnisses ist *
 a.
 der Rat der Pädagogischen Hochschule für die Rektorin oder den Rektor,
 b.
@@ -209,18 +209,28 @@ Nr. 515a
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 11
+§ 11 Abs. 1
 
 Beschlussdatum
 31.05.2022
+18.11.2025
+18.11.2025
 
 Inkrafttreten
 01.08.2022
+01.01.2026
+01.01.2026
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
 
 Fundstelle G
 G 2022-034
+G 2025-084
+G 2025-084
 
 6
 
@@ -229,18 +239,28 @@ Nr. 515a
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 31.05.2022
+18.11.2025
+18.11.2025
 
 Inkrafttreten
 01.08.2022
+01.01.2026
+01.01.2026
 
 Element
 Erlass
+§ 11
+§ 11 Abs. 1
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
 
 Fundstelle G
 G 2022-034
+G 2025-084
+G 2025-084
 
 Nr. 515a-A1
 
