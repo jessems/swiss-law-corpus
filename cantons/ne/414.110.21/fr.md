@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.21"
 title: "Règlement concernant la filière créateur, créatrice de vêtements CFC à plein temps en trois ans"
 lang: "fr"
-version: "2025-05-27"
-source: "https://www.lexfind.ch/tolv/254315/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258620/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12137"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la filière créateur, créatrice de vêtements CFC
 à plein temps en trois ans
 
 État au
-27 mai 2025
+1er janvier 2026
 
 La conseillère d’État, cheffe du Département de la formation, de la digitalisation
 et des sports,
@@ -351,8 +351,8 @@ Les décisions prises dans le cadre de l'examen de fin de formation peuvent
 faire l'objet d'un recours auprès du Département de la formation et des finances.
 3
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19796),
-s'applique pour le surplus.
+La loi sur la procédure administrative (LPA), du 18 mars 20256), s'applique pour
+le surplus.
 Abrogation
 
 Art. 22 Le présent règlement abroge le règlement des études pour la formation
