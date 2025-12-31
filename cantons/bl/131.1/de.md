@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131.1"
 title: "Dekret zum Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2024-06-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/131.1/versions/3914/show_as_json"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/131.1/versions/4367/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3212"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>zum Gesetz über die Organisation und die Geschäftsführung des Landr
 
 (Geschäftsordnung des Landrats)
 
-Vom 21.11.1994 (Stand 01.06.2024)
+Vom 21.11.1994 (Stand 01.01.2026)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -223,6 +223,10 @@ beschliesst:
 - b. \* …
 - c. \* den Mitgliedern der Geschäftsleitung auf deren Verlangen;
 - d. je einem Vertreter oder einer Vertreterin jener Parteien, die nicht Fraktionsgrösse erreichen, auf dessen oder deren Verlangen.
+
+<sup>1<sup>bis</sup></sup> Von den Kommissionssitzungen wird für die Protokollierung eine Tonaufzeichnung angefertigt. Die Tonaufzeichnung kann automatisch in ein Textformat transkribiert werden. \*
+
+<sup>1<sup>ter</sup></sup> Die Tonaufzeichnung ist zu keinem anderen Zweck zu verwenden und wird nach 90 Tagen gelöscht, ausser die Genehmigung des Protokolls liegt nicht vor. In diesem Fall erfolgt die Löschung der Tonaufzeichnung unmittelbar nach erfolgter Genehmigung des Protokolls. \*
 
 <sup>2</sup> Die übrigen Ratsmitglieder können die Protokolle jederzeit einsehen und im Einzelfall beziehen.
 
@@ -897,7 +901,7 @@ GS 32.77
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/21054)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/25487)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1158,6 +1162,8 @@ GS 32.77
 | 21.03.2024 | 01.06.2024 | § 83 Abs. 2 | geändert | GS 2024.015 |
 | 21.03.2024 | 01.06.2024 | § 83 Abs. 2<sup>bis</sup> | eingefügt | GS 2024.015 |
 | 21.03.2024 | 01.06.2024 | Anhang 1 | Inhalt geändert | GS 2024.015 |
+| 27.11.2025 | 01.01.2026 | § 26 Abs. 1<sup>bis</sup> | eingefügt | GS 2025.064 |
+| 27.11.2025 | 01.01.2026 | § 26 Abs. 1<sup>ter</sup> | eingefügt | GS 2025.064 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1239,6 +1245,8 @@ GS 32.77
 | § 26 Abs. 1, Bst. b. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
 | § 26 Abs. 1, Bst. b. | 15.06.2017 | 01.07.2017 | aufgehoben | GS 2017.035 |
 | § 26 Abs. 1, Bst. c. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
+| § 26 Abs. 1<sup>bis</sup> | 27.11.2025 | 01.01.2026 | eingefügt | GS 2025.064 |
+| § 26 Abs. 1<sup>ter</sup> | 27.11.2025 | 01.01.2026 | eingefügt | GS 2025.064 |
 | § 26 Abs. 3 | 15.06.2017 | 01.07.2017 | geändert | GS 2017.035 |
 | § 26a Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
 | § 26a Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.100 |
