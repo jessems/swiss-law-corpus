@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI A/1/2"
 title: "Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/1/2/versions/2322/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20A/1/2/versions/2588/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7242"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über den Finanzhaushalt des Kantons Glarus und seiner Gemeinden \*
 
 (Finanzhaushaltgesetz, FHG)
 
-Vom 03.05.2009 (Stand 01.01.2023)
+Vom 03.05.2009 (Stand 01.01.2026)
 
 Die Landsgemeinde,
 
@@ -159,7 +159,7 @@ erlässt:
 
 <sup>1</sup> Der Regierungsrat bzw. der Gemeinderat erstellt jährlich den Budgetentwurf und legt ihn der Budgetbehörde zur Genehmigung vor. \*
 
-<sup>2</sup> Das Budget des Kantons wird jeweils bis zum 31. Dezember des dem Rechnungsjahr vorausgehenden Jahres festgelegt, das Budget der Gemeinde bis zu den in der Gemeindegesetzgebung vorgesehenen Daten. Liegt am 1. Januar noch kein rechtskräftiges Budget vor, ist der Regierungsrat bzw. der Gemeinderat ermächtigt, die für die ordentliche Staatstätigkeit notwendigen Ausgaben zu tätigen.
+<sup>2</sup> Das Budget des Kantons und der Gemeinden wird jeweils bis zum 31. Dezember des dem Rechnungsjahr vorausgehenden Jahres festgelegt. Liegt am 1. Januar noch kein rechtskräftiges Budget vor, ist der Regierungsrat bzw. der Gemeinderat ermächtigt, die für die ordentliche Staatstätigkeit notwendigen Ausgaben zu tätigen. \*
 
 <sup>3</sup> … \*
 
@@ -421,7 +421,7 @@ erlässt:
 
 <sup>3</sup> Der Rahmenkredit gibt die Ermächtigung, für mehrere in einem Programm zusammengefasste Einzelvorhaben bis zum bewilligten Betrag Verpflichtungen einzugehen.
 
-<sup>4</sup> Bedürfen Verpflichtungskredite aufgrund der Kantonsverfassung bzw. der Gemeindeordnung der besonderen Bewilligung durch die Landsgemeinde (Art. 69 KV) oder den Landrat (Art. 90 KV) bzw. durch die Gemeindeversammlung oder das Gemeindeparlament, so sind sie dem zuständigen Organ mit einem erläuternden Bericht zu unterbreiten.
+<sup>4</sup> Bedürfen Verpflichtungskredite aufgrund der Kantonsverfassung bzw. der Gemeindeordnung der besonderen Bewilligung durch die Landsgemeinde (Art. 69 KV) oder den Landrat (Art. 90 KV) bzw. durch die Stimmberechtigten oder das Gemeindeparlament, so sind sie dem zuständigen Organ mit einem erläuternden Bericht zu unterbreiten. \*
 
 ###### Art. 43 Bemessung
 
@@ -1072,6 +1072,8 @@ SBE XI/3 211
 | 01.05.2022 | 01.01.2023 | Art. 79 Abs. 1, e. | geändert | SBE 2022 30 |
 | 01.05.2022 | 01.01.2023 | Art. 81 Abs. 1 | geändert | SBE 2022 30 |
 | 01.05.2022 | 01.01.2023 | Art. 98a | eingefügt | SBE 2022 30 |
+| 04.05.2025 | 01.01.2026 | Art. 15 Abs. 2 | geändert | SBE 2025 30 |
+| 04.05.2025 | 01.01.2026 | Art. 42 Abs. 4 | geändert | SBE 2025 30 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1109,6 +1111,7 @@ SBE XI/3 211
 | Art. 14 Abs. 1, g. | 01.05.2022 | 01.07.2022 | aufgehoben | SBE 2022 30 |
 | Art. 14 Abs. 1, h. | 01.05.2022 | 01.07.2022 | aufgehoben | SBE 2022 30 |
 | Art. 15 Abs. 1 | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 30 |
+| Art. 15 Abs. 2 | 04.05.2025 | 01.01.2026 | geändert | SBE 2025 30 |
 | Art. 15 Abs. 3 | 01.05.2022 | 01.07.2022 | aufgehoben | SBE 2022 30 |
 | Art. 17 Abs. 1 | 01.05.2022 | 01.07.2022 | geändert | SBE 2022 30 |
 | Art. 17 Abs. 2 | 01.05.2022 | 01.07.2022 | aufgehoben | SBE 2022 30 |
@@ -1155,6 +1158,7 @@ SBE XI/3 211
 | Art. 40 Abs. 3 | 01.05.2022 | 01.01.2023 | aufgehoben | SBE 2022 30 |
 | Art. 40 Abs. 4 | 01.05.2022 | 01.01.2023 | geändert | SBE 2022 30 |
 | Art. 41 | 01.05.2022 | 01.01.2023 | aufgehoben | SBE 2022 30 |
+| Art. 42 Abs. 4 | 04.05.2025 | 01.01.2026 | geändert | SBE 2025 30 |
 | Art. 46 | 01.05.2022 | 01.01.2023 | Sachüberschrift geänd. | SBE 2022 30 |
 | Art. 46 Abs. 1 | 01.05.2022 | 01.01.2023 | geändert | SBE 2022 30 |
 | Art. 47 | 01.05.2022 | 01.01.2023 | Sachüberschrift geänd. | SBE 2022 30 |
