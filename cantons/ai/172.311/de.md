@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.311"
 title: "Standeskommissionsbeschluss zur Personalverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253082/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1188"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss zur
 Personalverordnung *
 (StKB PeV)
-vom 13. April 1999 (Stand 1. Januar 2025)
+vom 13. April 1999 (Stand 1. Januar 2026)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 3 Abs. 3 der Personalverordnung (PeV) vom 30. November
 1998, *
@@ -36,14 +36,13 @@ Art. 1a *
 
 Anstellungen durch Departementsvorsteher
 
-Die Departementsvorsteher stellen in ihrem Bereich Mitarbeitende bis zur
-Funktionsstufe 5 sowie Aushilfskräfte und Praktikanten an.
+Der Departementsvorsteher stellt die Mitarbeitenden seines Departements
+an. Mitarbeitende, die direkt dem Departementsvorsteher oder dem Ratschreiber unterstellt sind, werden von der Standeskommission gewählt. *
 1
 
-Der Landesfähnrich stellt die Lehrpersonen der Fachstelle Integration an,
-der Vorsteher des Erziehungsdepartements die für das Departement tätigen
-pädagogischen oder therapeutischen Fachpersonen ohne festes Pensum. *
 2
+
+…*
 
 Für die Festlegung der Löhne ist die Stellungnahme des Personalamts einzuholen. Bei Differenzen zwischen Departementsvorsteher und Personalamt
 entscheidet die Standeskommission.
@@ -207,7 +206,7 @@ Art. 5a *
 
 Lernende
 
-Das Personalamt stellt für die Verwaltung jährlich mindestens drei Lernende an. Die Ausbildungsplätze werden in Zusammenarbeit mit dem Ratschreiber und den Departementssekretären festgelegt.
+Das Personalamt stellt für die Verwaltung Lernende an. Die Ausbildungsplätze werden in Zusammenarbeit mit dem Ratschreiber und den Departementssekretären festgelegt. *
 1
 
 Das Personalamt legt im Rahmen der Personalgesetzgebung Inhalt und
@@ -221,10 +220,7 @@ Ablauf der Ausbildung fest.
 I.B. Stellenausschreibung
 Art. 6 *
 
-Ausschreibung
-
-Die Ausschreibung erfolgt wahlweise im Internet, im amtlichen Publikationsorgan oder in weiteren Medien.
-1
+…
 
 Art. 7 *
 
@@ -294,8 +290,7 @@ die Grundlagen.
 Grundlage für das Arbeitszeugnis bilden im Wesentlichen die Stellenbeschreibung und die jährlichen Mitarbeitergespräche.
 2
 
-Das Arbeitszeugnis wird vom Departementsvorsteher und dem Leiter des
-Personalamtes unterzeichnet.
+Das Arbeitszeugnis wird vom Departementsvorsteher, dem direkten Vorgesetzten und einem Mitarbeitenden des Personalamts unterzeichnet. *
 3
 
 5
@@ -323,14 +318,20 @@ Kündigungsschreiben
 Die Mitarbeitenden richten ihr Kündigungsschreiben an das Personalamt.
 
 Art. 14a * Auflösung von Arbeitsverhältnissen durch den Arbeitgeber
-Für die Auflösung von Arbeitsverhältnissen ist seitens des Kantons die
-Standeskommission zuständig, sofern nicht andere Zuständigkeiten festgelegt sind.
+Für die Auflösung von Arbeitsverhältnissen seitens des Kantons ist zuständig: *
 1
 
-Für die Auflösung von Arbeitsverhältnissen befristeter Angestellter wie
-Aushilfen oder Praktikanten sind die Departementsvorstehenden zuständig,
-im Falle von Lehrverhältnissen das Personalamt.
+a) *
+b) *
+c) *
 2
+
+während der Probezeit und bei befristet Angestellten wie Aushilfen
+und Praktikanten: der Departementsvorsteher;
+bei Lehrverhältnissen: das Personalamt;
+in den übrigen Fällen: die Standeskommission.
+
+…*
 
 I.H. Annahme von Geld, geldwerten Leistungen und Geschenken
 Art. 15 *
@@ -388,10 +389,12 @@ Die Stellenbeschreibungen werden jährlich überprüft und gegebenenfalls
 aktualisiert.
 1
 
-Der Vorgesetzte erarbeitet die Aktualisierung unter Einbezug des Stelleninhabers. Das Personalamt berät und unterstützt die Vorgesetzten.
+Der direkte Vorgesetzte erarbeitet die Aktualisierung unter Einbezug des
+Stelleninhabers. Das Personalamt berät und unterstützt die Vorgesetzten. *
 2
 
-Der Departementsvorsteher visiert die aktualisierten Stellenbeschreibungen und lässt sie dem Personalamt zukommen.
+Der direkte Vorgesetzte visiert die aktualisierten Stellenbeschreibungen
+und lässt sie dem Personalamt zukommen *
 3
 
 Art. 20 *
@@ -647,7 +650,7 @@ Ende des laufenden Monats, in der Regel am 25. auf ein Bank- oder Postkonto der 
 
 2
 
-Der 13. Monatslohn wird im November ausbezahlt.
+Der 13. Monatslohn wird hälftig im Juni und im November ausbezahlt. *
 
 Art. 33
 
@@ -688,7 +691,7 @@ den Beginn des Kalenderjahrs angepasst, in welchem der Anspruch auf
 mehr Ferien entsteht. *
 3
 
-IV.D. Lohnzulagen und -rückzahlung *
+IV.D. Lohnzulagen *
 Art. 33b * Zulagen für Pikettdienst und besondere Funktionen *
 Mitarbeitende, die sich auf Anordnung der vorgesetzten Person ausserhalb
 der ordentlichen Arbeitszeit für Arbeitseinsätze bereithalten (Pikettdienst),
@@ -729,14 +732,7 @@ Die Standeskommission kann für besondere Funktionen weitere Zulagen
 festlegen. Im Übrigen können besondere Funktionen im Rahmen der individuellen Lohnfestsetzung berücksichtigt werden. *
 4
 
-Art. 33c * Rückzahlung des Dienstlohnes
-Wird das Anstellungsverhältnis auf Veranlassung des Mitarbeitenden während eines Militär-, Rotkreuz-, Zivil- oder Zivilschutzdienstes oder bis 12 Monate danach aufgelöst, ist dem Kanton ein Teil des während der Dienstzeit
-erhaltenen Lohnes zurückzuzahlen.
-1
-
-Die Mitarbeitenden zahlen die Differenz zwischen dem erhaltenen Bruttolohn und den EO-Leistungen zurück, Mitarbeitende mit Unterstützungspflichten die Hälfte dieser Differenz.
-2
-
+Art. 33c * …
 IV.E. Treueprämie *
 Art. 33d * Voraussetzungen
 Der Kanton richtet Mitarbeitenden nach Erreichen von 10, 20, 30 und 40
@@ -763,17 +759,18 @@ Kanton geleistete Anstellungszeit vor dem Austritt angerechnet.
 Bei einem Wechsel direkt aus einer Anstellung bei einer Schulgemeinde oder einem Bezirk des Kantons Appenzell I.Rh. werden die
 dort geleisteten Jahre angerechnet. Über die Anrechnung von Anstellungsjahren bei weiteren Arbeitgebern, mit denen der Kanton besonders eng zusammenarbeitet, entscheidet der Departementsvorsteher
 in Rücksprache mit dem Personalamt.
-13
-
-172.311
-
-Kanton Appenzell Innerrhoden
 
 Art. 33e * Bezug
 Die Treueprämie kann mit Einwilligung des Departementsvorstehers
 höchstens zur Hälfte in Ferien umgewandelt werden, wobei eine Ferienwoche einem Viertel eines Monatsgehalts entspricht. Eine Umwandlung ist nur
 mit ganzen Ferienwochen möglich.
 1
+
+13
+
+172.311
+
+Kanton Appenzell Innerrhoden
 
 Die Auszahlung erfolgt zusammen mit dem Lohn für den Monat, in dem die
 geforderte Dienstzeit vollendet wird.
@@ -825,21 +822,26 @@ durchgeführt.
 Die Mitarbeiterbeurteilung basiert auf der Beurteilung durch den Vorgesetzten und der Selbstbeurteilung der Mitarbeitenden. Sie dient der Einschätzung der Leistungen und bildet die Grundlage für die Zielsetzung.
 2
 
+Der Departementsvorsteher entscheidet endgültig über strittige Mitarbeiterbeurteilungen.
+3
+
 14
 
 Kanton Appenzell Innerrhoden
 
 172.311
 
-Der Departementsvorsteher entscheidet endgültig über strittige Mitarbeiterbeurteilungen.
-3
+Art. 37a * Ausserordentliche Mitarbeitergespräche
+Sind die Leistungen oder das Verhalten ungenügend, sind zusätzliche Gespräche zu führen und eine enge Begleitung des Mitarbeitenden vorzunehmen.
+1
 
 Art. 38 *
 
 Schriftlichkeit
 
-Die Mitarbeitergespräche sind schriftlich festzuhalten, in der Regel auf dem
-von der Standeskommission genehmigten Formular.
+Die Mitarbeitendengespräche sind schriftlich festzuhalten, in der Regel auf
+dem von der Standeskommission genehmigten Formular. Bei ausserordentlichen Mitarbeitendengesprächen ist auch die Begleitung in geeigneter Form
+zu dokumentieren. *
 1
 
 Der Vorgesetzte füllt das Formular aus und bespricht gemeinsam mit den
@@ -855,10 +857,7 @@ Der Departementsvorsteher kann eine längere Frist festlegen und meldet
 diese dem Personalamt.
 4
 
-Art. 38a * Ausserordentliche Mitarbeitergespräche
-Sind die Leistungen oder das Verhalten ungenügend, sind zusätzliche Gespräche zu führen und eine enge Begleitung des Mitarbeitenden vorzunehmen.
-1
-
+Art. 38a * …
 Art. 38b * Probezeit- und Austrittsgespräch
 Spätestens 14 Tage vor Ablauf der Probezeit ist ein Mitarbeitergespräch zu
 führen. Das Ergebnis des Gesprächs ist schriftlich festzuhalten.
@@ -915,7 +914,8 @@ Kosten übernimmt oder sich an diesen beteiligt.
 1
 
 Der Kanton trägt die Kosten für die obligatorische Aus- und Weiterbildung
-und stellt die erforderliche Arbeitszeit zur Verfügung. *
+und stellt die erforderliche Arbeitszeit zur Verfügung, ohne dass ein Antrag
+zu stellen ist. *
 2
 
 Er kann für die interne Aus- und Weiterbildung Arbeitszeit zur Verfügung
@@ -937,8 +937,8 @@ Zweckmässigkeit sowohl für die berufliche Entwicklung der Mitarbeitenden
 als auch für den Kanton geprüft. *
 2
 
-Beteiligt sich der Kanton unter Berücksichtigung der zur Verfügung gestellten Arbeitszeit mit mehr als Fr. 1‘500.-- an den Kosten, wird eine Vereinbarung abgeschlossen, worin die finanziellen und zeitlichen Eigenleistungen
-des Mitarbeitenden sowie eine allfällige Rückzahlungspflicht geregelt werden. *
+Beteiligt sich der Kanton unter Berücksichtigung der zur Verfügung gestellten Arbeitszeit mit mehr als Fr. 4’000.-- an den Kosten, wird eine Vereinbarung abgeschlossen, worin die finanziellen und zeitlichen Eigenleistungen
+des Mitarbeitenden geregelt werden. *
 3
 
 16
@@ -952,14 +952,13 @@ Bei selbstverschuldetem Nichtantritt oder Abbruch einer freiwilligen Ausoder Wei
 Auflösung des Anstellungsverhältnisses sind die vom Kanton aufgewendeten Leistungen samt den Kosten für bezahlte Arbeitszeit zurückzuerstatten. *
 1
 
-Keine Rückzahlungspflicht gilt bei Leistungen und Kosten, die insgesamt
-weniger als Fr. 3‘000.-- ausmachen. *
 2
 
+Die Rückzahlungspflicht gilt bei Leistungen und Kosten ab Fr. 4‘000.--. *
+
 Die Rückzahlung umfasst bei einer Auflösung des Anstellungsverhältnisses
-während der Aus- oder Weiterbildung und im ersten Jahr danach die vollen
-Kosten, im zweiten Jahr zwei Drittel der Kosten und im dritten Jahr ein Drittel
-der Kosten. Ab dem vierten Jahr entfällt die Rückzahlungspflicht. *
+während der Aus- oder Weiterbildung und im ersten Monat nach ihrem Abschluss die vollen Kosten. Danach verringert sie sich monatlich um 1/36 der
+vollen Kosten. *
 3
 
 Der Departementsvorsteher kann die Rückzahlung teilweise oder ganz erlassen. *
@@ -987,12 +986,6 @@ Das Personalamt bereitet die Vereinbarungen vor, seitens des Kantons
 werden sie vom Departementsvorsteher unterzeichnet.
 3
 
-17
-
-172.311
-
-Kanton Appenzell Innerrhoden
-
 VII. Ferien und Urlaub
 VII.A. Ferien
 Art. 45 *
@@ -1003,6 +996,12 @@ Der Zeitpunkt der Ferien wird in gegenseitiger Absprache zwischen dem
 Vorgesetzten und den Mitarbeitenden bestimmt, wobei auf die Bedürfnisse
 der Amtsstelle sowie der Kolleginnen und Kollegen Rücksicht zu nehmen ist.
 1
+
+17
+
+172.311
+
+Kanton Appenzell Innerrhoden
 
 Ergibt sich keine Einigung, entscheidet der Departementsvorsteher oder eine durch diesen hierfür bestimmte Person.
 2
@@ -1044,12 +1043,6 @@ Die Standeskommission kann in Einzelfällen Ferienüberträge von mehr als
 10 Tagen bewilligen.
 3
 
-18
-
-Kanton Appenzell Innerrhoden
-
-172.311
-
 Für Mitarbeitende, die keine elektronische Stundenerfassung vornehmen,
 sind dem Personalamt die Ferienstände per Ende Jahr schriftlich zu melden. *
 4
@@ -1069,7 +1062,12 @@ Bei einer altersbedingten Erhöhung des Ferienanspruchs gilt der neue Ferienansp
 
 ... *
 
+18
+
+Kanton Appenzell Innerrhoden
 Art. 48 *
+
+172.311
 
 Arbeitsunfähigkeit während Ferien
 
@@ -1102,6 +1100,10 @@ a)
 
 b)
 
+c)
+
+d)
+
 3 Tage:
 1.
 Todesfälle von Ehepartnern, eingetragenen Partnern, Lebenspartnern und Kindern
@@ -1112,16 +1114,6 @@ Teilnahme an der Rekrutierung und an Orientierungstagen
 Eigene Heirat oder Eintragung der Partnerschaft
 2.
 Todesfälle von Eltern
-
-19
-
-172.311
-c)
-
-d)
-
-Kanton Appenzell Innerrhoden
-
 1 Tag:
 1.
 Teilnahme an der Hochzeit oder der Beurkundung einer eingetragenen Partnerschaft von Kindern, Geschwistern, Eltern
@@ -1136,6 +1128,12 @@ Teilnahme an der Jungbürgerfeier
 ½ Tag:
 1.
 Entlassung aus der Militärdienstpflicht
+
+19
+
+172.311
+
+Kanton Appenzell Innerrhoden
 
 Arztbesuche, Therapien und ähnliche Verrichtungen sind nach Möglichkeit
 auf eine Zeit ausserhalb der individuell geltenden Arbeitszeit zu legen. Muss
@@ -1153,9 +1151,9 @@ Der Urlaub ist dem Vorgesetzten vorab zu melden und zeitnah zum Ereignis zu bezi
 4
 
 Art. 50a * Öffentliches Amt oder Mithilfe an sozialen Veranstaltungen
-Zur unmittelbaren Ausübung eines öffentlichen Amts im Kanton besteht
-das Recht auf bezahlten Urlaub von bis zu fünf Tagen. Kein Anspruch besteht für Tätigkeiten, die ausserhalb der Arbeitszeit erledigt werden können,
-insbesondere für Vor- und Nachbereitungen. *
+Zur unmittelbaren Ausübung eines öffentlichen Amts besteht das Recht auf
+bezahlten Urlaub von bis zu fünf Tagen. Kein Anspruch besteht für Tätigkeiten, die ausserhalb der Arbeitszeit erledigt werden können, insbesondere für
+Vor- und Nachbereitungen. *
 1
 
 Zudem besteht das Recht auf Bezug von unbezahltem Urlaub für Jugendarbeit nach Art. 329e des Schweizerischen Obligationenrechts. Für die Absprache des Zeitpunkts und der Dauer ist der Vorgesetzte zuständig. *
@@ -1173,12 +1171,7 @@ Der Departementsvorsteher kann unbezahlten Urlaub gewähren, wenn es
 die betrieblichen Verhältnisse erlauben. *
 1
 
-20
-
-Kanton Appenzell Innerrhoden
 2
-
-172.311
 
 Für die Zeit von unbezahltem Urlaub gilt: *
 
@@ -1198,7 +1191,13 @@ Für die Ermittlung der Dienstjahre wird die Dauer eines unbezahlten Urlaubs nic
 
 4
 
+20
+
 Weitere Details werden im Einzelfall vereinbart.
+
+Kanton Appenzell Innerrhoden
+
+172.311
 
 VIII. Arbeitszeit und Überstunden *
 VIII.A. Arbeitszeit
@@ -1240,12 +1239,6 @@ Die Teilzeitbeschäftigung ist in Amtsstellen und Departementen, in welchen
 die Dienstleistungen dies zulassen, möglich.
 1
 
-21
-
-172.311
-
-Kanton Appenzell Innerrhoden
-
 Die Entlöhnung entspricht dem Beschäftigungsgrad und wird über die Abweichung von der ordentlichen Arbeitszeit ermittelt.
 2
 
@@ -1261,8 +1254,15 @@ Die wöchentliche Arbeitszeit kann mit Zustimmung des Departementsvorstehers um 
 um fünf Tage.
 1
 
+21
+
+172.311
+
+Kanton Appenzell Innerrhoden
+
 Die wöchentliche Sollarbeitszeit kann in besonderen Fällen, namentlich bei
-saisonalen Schwankungen und zum Ausgleich von Zeitguthaben, in einzelnen Departementen oder Amtsstellen angepasst werden, wobei die Büroöffnungszeiten, die Blockzeiten sowie allfällige Schalteröffnungszeiten zu berücksichtigen sind. Zuständig dafür ist der Departementsvorsteher. *
+saisonalen Schwankungen und zum Ausgleich von Zeitguthaben, in einzelnen Departementen oder Amtsstellen angepasst werden. Zuständig dafür ist
+der Departementsvorsteher. *
 2
 
 Abweichungen von der wöchentlichen Sollarbeitszeit und die damit zusammenhängende Regelung sind schriftlich festzulegen und dem Personalamt
@@ -1273,27 +1273,7 @@ zu melden.
 
 …*
 
-Art. 54a * Bandbreitenmodell
-Die Mitarbeitenden der Funktionsstufen 1 bis 14 können als Sollarbeitszeit
-43.5 oder 44.5 Stunden pro Woche wählen. Bei der Erhöhung der wöchentlichen Sollarbeitszeit um eine Stunde erhalten die Mitarbeitenden eine Entschädigung in Form einer Barvergütung pro Kalenderjahr von 1% des
-Jahreslohns; die Entschädigung beträgt bei zwei zusätzlichen Stunden zur
-wöchentlichen Sollarbeitszeit 2% des Jahreslohns. *
-1
-
-Das gewählte Modell ist bis Ende März für das folgende Jahr festzulegen
-und kann während des Jahres nicht abgeändert werden.
-2
-
-Die Wahl des Modells bedarf der Bewilligung des Departementsvorstehers.
-Es besteht kein Anspruch auf eine Bewilligung.
-3
-
-22
-
-Kanton Appenzell Innerrhoden
-
-172.311
-
+Art. 54a * …
 Art. 54b * Vertrauensarbeitszeit
 Mitarbeitende mit Vertrauensarbeitszeit können Überstunden und Gleitzeit
 weder generieren noch kompensieren. Sie sind von der Erfassung der
@@ -1303,10 +1283,8 @@ Arbeitszeit befreit, ausser für Absenzen und angeordnete projekt- oder aufgaben
 Mitarbeitende der Funktionsstufen 15 und 16 haben Vertrauensarbeitszeit. *
 2
 
-Amtsleiter können jährlich bis Ende März für das folgende Jahr Vertrauensarbeitszeit wählen. Der Departementsvorsteher bewilligt die Vertrauensarbeitszeit im Einzelfall, es besteht kein Anspruch auf eine Bewilligung. Die
-Vertrauensarbeitszeit ist während eines Kalenderjahres beizubehalten. Wird
-das Modell der Vertrauensarbeit gewählt, steht das Bandbreitenmodell nicht
-zur Verfügung.
+Amtsleiter können jährlich bis Ende November für das folgende Jahr Vertrauensarbeitszeit wählen. Der Departementsvorsteher bewilligt die Vertrauensarbeitszeit im Einzelfall, es besteht kein Anspruch auf eine Bewilligung.
+Die Vertrauensarbeitszeit ist während eines Kalenderjahres beizubehalten. *
 3
 
 Anstelle der Kompensationsmöglichkeit für Überstunden und Gleitzeit kann
@@ -1318,7 +1296,7 @@ Art. 55 *
 
 Arbeitszeitregelung
 
-Die Mitarbeitenden können in Absprache mit dem Vorgesetzten ihre täglichen Arbeitszeiten im Rahmen der Geschäfts- und Blockzeit individuell festlegen.
+Die Mitarbeitenden können in Absprache mit dem Vorgesetzten ihre täglichen Arbeitszeiten im Rahmen der Geschäftszeiten individuell festlegen. *
 1
 
 Der Departementsvorsteher kann für bestimmte Funktionen, Amts- und
@@ -1328,6 +1306,12 @@ Dienststellen einheitliche Arbeitszeiten anordnen.
 Bei der Kantonspolizei ist der Polizeikommandant für die Festlegung der
 Arbeitszeitregelung zuständig.
 3
+
+22
+
+Kanton Appenzell Innerrhoden
+
+172.311
 
 Art. 55a * Besondere Bestimmungen
 Es muss eine Mittagspause von mindestens 30 Minuten eingelegt werden. *
@@ -1339,12 +1323,6 @@ zu Lasten der Arbeitszeit eine Pause von je 15 Minuten machen. *
 
 Die tägliche Arbeitszeit darf 10.5 Stunden grundsätzlich nicht überschreiten. Der Vorgesetzte kann Ausnahmen in besonderen Situationen genehmigen.
 3
-
-23
-
-172.311
-
-Kanton Appenzell Innerrhoden
 
 Stillenden Müttern wird die für das Stillen oder für das Abpumpen von Milch
 erforderliche Zeit freigegeben. Davon wird im ersten Lebensjahr des Kinds
@@ -1359,22 +1337,24 @@ c)
 60 Minuten bei einer täglichen Arbeitszeit von mehr als 4 Stunden;
 90 Minuten bei einer täglichen Arbeitszeit von mehr als 7 Stunden.
 
-Art. 55b * Geschäftszeiten und Blockzeiten
+Art. 55b * Geschäftszeiten *
 Als Geschäftszeit wird die Zeit zwischen dem frühestmöglichen Arbeitsbeginn und dem spätestmöglichen Arbeitsschluss bezeichnet. Sie gilt für Werktage und umfasst die Zeit von 06.00 Uhr bis 20.00 Uhr.
 1
 
-Während der Blockzeit müssen grundsätzlich alle Mitarbeitenden anwesend sein. Sie gilt für Werktage und umfasst die Zeit von 08.30 Uhr bis
-11.30 Uhr und von 14.00 Uhr bis 16.30 Uhr.
 2
 
-Die innerhalb der Geschäftszeit, aber ausserhalb der Blockzeit liegende
-Arbeitszeit wird als Gleitzeit bezeichnet.
+…*
+
+Die innerhalb der Geschäftszeit liegende Arbeitszeit wird als Gleitzeit bezeichnet. *
 3
 
-In Ausnahmefällen kann mit Bewilligung des Vorgesetzten von den Geschäfts- und Blockzeiten abgewichen werden. Für dauerhafte Einzelabweichungen ist die Bewilligung des Departementsvorstehers erforderlich, für
-Abweichungen, die sich auf ganze Ämter und Dienststellen beziehen, die
-Standeskommission.
+In Ausnahmefällen kann mit Bewilligung des Vorgesetzten von den Geschäftszeiten abgewichen werden. Für dauerhafte Einzelabweichungen ist
+die Bewilligung des Departementsvorstehers erforderlich. *
 4
+
+Mitarbeitende können mit Bewilligung des Departementsvorstehers von zu
+Hause aus arbeiten (Home Office). Näheres regelt die Weisung der Standeskommission zum Home Office. *
+5
 
 Art. 55c * Arbeitszeitsaldo
 Die Differenz zwischen der Sollarbeitszeit und der geleisteten Arbeitszeit
@@ -1385,24 +1365,23 @@ Liegt ein positiver Arbeitszeitsaldo vor, wird von Zeitguthaben gesprochen,
 im Falle eines negativen Arbeitszeitsaldos von Zeitdefizit.
 2
 
-Art. 56 *
-
-Schalteröffnungszeiten
-
-Die Schalteröffnungszeiten dauern von 08.00 Uhr bis 12.00 Uhr und von
-13.30 Uhr bis 17.00 Uhr. Die Standeskommission legt den Schalterschluss
-vor Feiertagen fest.
-1
-
-Sie gelten für die Schalter folgender Amtsstellen: Verwaltungspolizei, Zivilstandsamt, Strassenverkehrsamt, Handelsregisteramt und Betreibungsamt. *
-2
-
-24
-
-Kanton Appenzell Innerrhoden
-3
+23
 
 172.311
+Art. 56 *
+
+Kanton Appenzell Innerrhoden
+Schalteröffnungszeiten
+
+Die Schalteröffnungszeiten dauern von 08.00 Uhr bis 11.30 Uhr und von
+14.00 Uhr bis 17.00 Uhr. Die Standeskommission legt den Schalterschluss
+vor Feiertagen fest. *
+1
+
+Sie gelten für die Schalter folgender Amtsstellen: Bevölkerungsdienste, Zivilstandsamt, Strassenverkehrsamt, Handelsregisteramt und Betreibungsamt. *
+2
+
+3
 
 …*
 
@@ -1412,23 +1391,7 @@ die Öffnungszeiten fest. *
 
 Art. 57 *
 
-Büroöffnungszeiten
-
-Während der Büroöffnungszeiten sind die Büros der kantonalen Verwaltung telefonisch erreichbar und stehen für Besuche offen, für individuelle Beratungen auf Voranmeldung.
-1
-
-Die Bürozeiten umfassen an Werktagen die Zeiten von 08.00 Uhr bis 12.00
-Uhr und von 13.30 Uhr bis 17.00 Uhr. Ausgenommen sind Werktage, an denen die Verwaltung als geschlossen gilt.
-2
-
-In besonderen Fällen, beispielsweise bei ferienbedingten Abwesenheiten in
-kleinen Ämtern, können sich Einschränkungen ergeben, wobei während der
-zeitlichen Lücken zur Kontaktnahme ein anderes Büro zu bezeichnen ist.
-3
-
-Für die Polizei, das Spital und die Heime gelten die dortigen Regelungen
-über die Erreichbarkeit und die Öffnungszeiten.
-4
+…
 
 Art. 58 *
 
@@ -1452,12 +1415,13 @@ eine beglaubigte Übersetzung in die deutsche Sprache verlangen.
 
 4
 
-…
-25
+24
 
-172.311
+…
 
 Kanton Appenzell Innerrhoden
+
+172.311
 
 Art. 58a * Änderung geplanter Arbeitszeiten
 Wird die Arbeitskraft für geplante Zeiten nicht benötigt, kann der Vorgesetzte Änderungen im Arbeitsplan anordnen, wenn erforderlich auch kurzfristig.
@@ -1487,14 +1451,14 @@ Mitarbeitende, die Nacht-, Samstagsdienst oder Arbeit an Ruhetagen leisten, erha
 
 a)
 b)
+2
 
 Der nicht kumulierbare Zeitzuschlag beträgt: *
 25% bei Arbeitseinsätzen zwischen 23.00 und 06.00 Uhr oder am
 Samstag;
 50% bei Arbeitseinsätzen an öffentlichen Ruhetagen.
 
-Der Departementsvorsteher visiert die angeordneten und tatsächlich geleisteten Überstunden.
-2
+Die vorgesetzte Person visiert die geleisteten Überstunden. *
 
 Art. 61 *
 
@@ -1508,19 +1472,17 @@ Soweit kein Ausgleich möglich ist, können Überstunden mit Genehmigung
 des Departementsvorstehers und des Finanzdepartementes ausbezahlt werden. *
 2
 
-26
-
-Kanton Appenzell Innerrhoden
-
-172.311
-
 Der Departementsvorsteher kann im Einzelfall für Mitarbeitende einzelner
 Ämter und Dienststellen abweichende Regelungen festlegen. Sie sind vom
 Finanzdepartement zu genehmigen.
 3
 
+25
+
+172.311
 Art. 62 *
 
+Kanton Appenzell Innerrhoden
 Übertrag Zeitguthaben
 
 Es können höchstens folgende Zeitguthaben auf das nächste Jahr übertragen werden:
@@ -1539,14 +1501,12 @@ Zeitpunkt als den Anfang eines Kalenderjahres festlegen.
 2
 
 Art. 62a * Abbau Überstunden und Zeitguthaben
-Der Abbau eines Überhangs bei den Überstunden oder von Zeitguthaben
-ist im Voraus mit dem Vorgesetzten abzusprechen.
+Der Abbau eines Überhangs von Zeitguthaben ist im Voraus mit dem Vorgesetzten abzusprechen. *
 1
 
-Die Kompensation von ganzen Tagen ist auf sechs pro Jahr begrenzt, jene
-von halben Tagen auf 12. Kompensationstage und -halbtage dürfen nicht
-zusammenhängend bezogen werden.
 2
+
+…*
 
 Art. 62b * Verrechnung von Zeitdefizit
 Ein Zeitdefizit muss grundsätzlich innerhalb der ersten drei Monate des
@@ -1568,16 +1528,16 @@ haben keinen Anspruch auf Sitzungsgelder; allfällige durch Dritte geleistete
 Sitzungsgelder gehören dem Kanton. *
 1
 
-27
-
-172.311
-
-Kanton Appenzell Innerrhoden
-
 Finden Sitzungen ausserhalb der Geschäftszeit statt, kompensieren die
 Mitarbeitenden die entsprechende Zeit nach Möglichkeit. Ist eine Kompensation nicht möglich, erhalten sie mit Einwilligung des Departementsvorstehers
 ein Sitzungsgeld gemäss Behördenverordnung und zugehörigem Standeskommissionsbeschluss. Mit der Auszahlung sind die Überstunden abgegolten. *
 2
+
+26
+
+Kanton Appenzell Innerrhoden
+
+172.311
 
 Mitarbeitende mit Vertrauensarbeitszeit können weder ein Sitzungsgeld
 noch eine Kompensation beanspruchen. *
@@ -1611,19 +1571,19 @@ Art. 65 *
 Art. 65a * …
 Art. 65b *
 Art. 66 *
-Art. 67 *
-Art. 68 *
-
-28
 
 …
 
-Kanton Appenzell Innerrhoden
+Art. 67 *
+Art. 68 *
+Art. 68a *
+Art. 69 *
+
+27
 
 172.311
 
-Art. 68a *
-Art. 69 *
+Kanton Appenzell Innerrhoden
 
 IXa. Besondere Regelungen für Lehrpersonen Integration *
 Art. 69a * Anstellung
@@ -1671,15 +1631,15 @@ organisatorische Arbeiten, Teamarbeit und Weiterbildung gemäss
 dem Stellenbeschrieb;
 Feiertags- und Ferienentschädigungen.
 
-29
-
-172.311
-
-Kanton Appenzell Innerrhoden
-
 Fällt eine Lektion aus Gründen, die in der Person der Lehrperson liegen,
 ohne ihr Verschulden aus, oder hatte die Lehrperson Mutterschafts-, Vaterschafts- oder Betreuungsurlaub, wird ihr der Lohn für eine nachgeholte Lektion zusätzlich bezahlt.
 2
+
+28
+
+Kanton Appenzell Innerrhoden
+
+172.311
 
 X. Schlussbestimmungen *
 Art. 70 *
@@ -1722,14 +1682,38 @@ Antrag.
 Mitarbeitende, deren Löhne über dem Maximum der jeweiligen Funktionsstufe liegen, geniessen eine Besitzstandswahrung.
 3
 
-30
+Löhne, die unter dem Minimum der jeweiligen Funktionsstufe liegen, werden auf das Minimum angehoben, ausser die Voraussetzungen für die Funktion sind noch nicht oder nicht vollständig erfüllt.
+4
 
-Kanton Appenzell Innerrhoden
+29
 
 172.311
 
-Löhne, die unter dem Minimum der jeweiligen Funktionsstufe liegen, werden auf das Minimum angehoben, ausser die Voraussetzungen für die Funktion sind noch nicht oder nicht vollständig erfüllt.
-4
+Kanton Appenzell Innerrhoden
+
+Art. 73b * Übergangsbestimmungen zur Revision der Personalverordnung
+vom 20. Oktober 2025
+Wer zum Zeitpunkt des Inkrafttretens der Revision der Personalverordnung
+vom 20. Oktober 2025 im ersten Dienstjahr steht, kann das Anstellungsverhältnis bis zum Ende des ersten Dienstjahrs, höchstens aber während drei
+Monaten nach dem Inkrafttreten der Revision mit einer Frist von einem Monat kündigen.
+1
+
+Für Mitarbeiterinnen, die zum Zeitpunkt des Inkrafttretens der Revision der
+Personalverordnung vom 20. Oktober 2025 bezahlten Mutterschaftsurlaub
+beziehen, gilt das neue Recht.
+2
+
+Ist bei einem Todesfall von Mitarbeitenden im Zeitpunkt des Inkrafttretens
+der Revision vom 20. Oktober 2025 der Anspruch auf volle Besoldung nach
+neuem Recht noch nicht erschöpft, gilt das neue Recht.
+3
+
+Art. 73c * Übergangsbestimmungen zur Revision des Standeskommissionsbeschlusses zur Personalverordnung vom 4. November
+2025
+Besteht im Zeitpunkt des Inkrafttretens der Revision des Standeskommissionsbeschlusses zur Personalverordnung eine Rückzahlungspflicht für Leistungen und Kosten aus einer Aus- und Weiterbildung, die insgesamt weniger
+als Fr. 4'000.-- ausmachen, entfällt die Rückzahlungspflicht für die noch
+nicht zurückbezahlten Kosten.
+1
 
 Art. 74 *
 
@@ -1739,7 +1723,7 @@ Dieser Beschluss tritt nach Annahme durch die Standeskommission in
 Kraft.
 1
 
-31
+30
 
 172.311
 
@@ -2066,11 +2050,12 @@ eingefügt
 
 -
 
-32
+31
 
 172.311
 
 Kanton Appenzell Innerrhoden
+
 Beschluss
 
 Inkrafttreten
@@ -2421,12 +2406,11 @@ geändert
 
 -
 
-33
+32
 
 172.311
 
 Kanton Appenzell Innerrhoden
-
 Beschluss
 
 Inkrafttreten
@@ -2777,11 +2761,12 @@ eingefügt
 
 -
 
-34
+33
 
 172.311
 
 Kanton Appenzell Innerrhoden
+
 Beschluss
 
 Inkrafttreten
@@ -3132,12 +3117,11 @@ geändert
 
 -
 
-35
+34
 
 172.311
 
 Kanton Appenzell Innerrhoden
-
 Beschluss
 
 Inkrafttreten
@@ -3488,11 +3472,12 @@ geändert
 
 2020-56
 
-36
+35
 
 172.311
 
 Kanton Appenzell Innerrhoden
+
 Beschluss
 
 Inkrafttreten
@@ -3843,12 +3828,11 @@ eingefügt
 
 2020-56
 
-37
+36
 
 172.311
 
 Kanton Appenzell Innerrhoden
-
 Beschluss
 
 Inkrafttreten
@@ -4199,11 +4183,12 @@ aufgehoben
 
 2022-9
 
-38
+37
 
 172.311
 
 Kanton Appenzell Innerrhoden
+
 Beschluss
 
 Inkrafttreten
@@ -4554,12 +4539,11 @@ eingefügt
 
 2022-9
 
-39
+38
 
 172.311
 
 Kanton Appenzell Innerrhoden
-
 Beschluss
 
 Inkrafttreten
@@ -4870,7 +4854,438 @@ Inhalt geändert
 
 2025-17
 
+04.11.2025
+
+01.01.2026
+
+Art. 1a Abs. 1
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 1a Abs. 2
+
+aufgehoben
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 5a Abs. 1
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 6
+
+aufgehoben
+
+2025-32
+
+39
+
+172.311
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+04.11.2025
+
+01.01.2026
+
+Art. 12 Abs. 3
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 14a Abs. 1
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 14a Abs. 1, a)
+
+eingefügt
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 14a Abs. 1, b)
+
+eingefügt
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 14a Abs. 1, c)
+
+eingefügt
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 14a Abs. 2
+
+aufgehoben
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 19 Abs. 2
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 19 Abs. 3
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 32 Abs. 2
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Titel IV.D.
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 33c
+
+aufgehoben
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 37a
+
+eingefügt
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 38 Abs. 1
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 38a
+
+aufgehoben
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 41 Abs. 2
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 42 Abs. 3
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 42a Abs. 2
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 42a Abs. 3
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 50a Abs. 1
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 54 Abs. 2
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 54a
+
+aufgehoben
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 54b Abs. 3
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 55 Abs. 1
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 55b
+
+Titel geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 55b Abs. 2
+
+aufgehoben
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 55b Abs. 3
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 55b Abs. 4
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 55b Abs. 5
+
+eingefügt
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 56 Abs. 1
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 56 Abs. 2
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 57
+
+aufgehoben
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 60 Abs. 2
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 62a Abs. 1
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 62a Abs. 2
+
+aufgehoben
+
+2025-32
+
 40
+
+172.311
+
+Kanton Appenzell Innerrhoden
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+04.11.2025
+
+01.01.2026
+
+Art. 73b
+
+eingefügt
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 73c
+
+eingefügt
+
+2025-32
+
+41
 
 172.311
 
@@ -4967,6 +5382,16 @@ eingefügt
 
 2022-9
 
+Art. 1a Abs. 1
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
+
 Art. 1a Abs. 2
 
 11.04.2023
@@ -4976,6 +5401,16 @@ Art. 1a Abs. 2
 geändert
 
 2023-5
+
+Art. 1a Abs. 2
+
+04.11.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-32
 
 Art. 2
 
@@ -5177,6 +5612,21 @@ aufgehoben
 
 2022-9
 
+42
+
+172.311
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 5
 
 02.02.2010
@@ -5197,21 +5647,15 @@ eingefügt
 
 -
 
-41
+Art. 5a Abs. 1
 
-172.311
+04.11.2025
 
-Kanton Appenzell Innerrhoden
+01.01.2026
 
-Element
+geändert
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
+2025-32
 
 Art. 5a Abs. 3
 
@@ -5242,6 +5686,16 @@ Art. 6
 geändert
 
 -
+
+Art. 6
+
+04.11.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-32
 
 Art. 7
 
@@ -5313,6 +5767,16 @@ geändert
 
 -
 
+Art. 12 Abs. 3
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
+
 Art. 12 Abs. 4
 
 01.07.2003
@@ -5362,6 +5826,56 @@ Art. 14a
 eingefügt
 
 2022-9
+
+Art. 14a Abs. 1
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
+
+Art. 14a Abs. 1, a)
+
+04.11.2025
+
+01.01.2026
+
+eingefügt
+
+2025-32
+
+Art. 14a Abs. 1, b)
+
+04.11.2025
+
+01.01.2026
+
+eingefügt
+
+2025-32
+
+Art. 14a Abs. 1, c)
+
+04.11.2025
+
+01.01.2026
+
+eingefügt
+
+2025-32
+
+Art. 14a Abs. 2
+
+04.11.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-32
 
 Art. 15
 
@@ -5423,6 +5937,26 @@ geändert
 
 -
 
+Art. 19 Abs. 2
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
+
+Art. 19 Abs. 3
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
+
 Art. 20
 
 06.12.2016
@@ -5432,6 +5966,22 @@ Art. 20
 geändert
 
 -
+
+43
+
+172.311
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Titel III.
 
@@ -5552,21 +6102,6 @@ Art. 23 Abs. 1
 geändert
 
 2020-56
-
-42
-
-172.311
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 23 Abs. 2
 
@@ -5788,6 +6323,21 @@ geändert
 
 2020-56
 
+44
+
+172.311
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 27 Abs. 3
 
 03.11.2020
@@ -5908,22 +6458,6 @@ geändert
 
 2020-56
 
-43
-
-172.311
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
 Art. 29 Abs. 2, a)
 
 03.11.2020
@@ -5983,6 +6517,16 @@ Art. 32
 geändert
 
 -
+
+Art. 32 Abs. 2
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
 
 Art. 33a
 
@@ -6054,6 +6598,16 @@ geändert
 
 2024-29
 
+Titel IV.D.
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
+
 Art. 33b
 
 02.02.2010
@@ -6124,6 +6678,22 @@ eingefügt
 
 2024-29
 
+45
+
+172.311
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 33b Abs. 3
 
 03.12.2024
@@ -6173,6 +6743,16 @@ Art. 33c
 geändert
 
 -
+
+Art. 33c
+
+04.11.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-32
 
 Titel IV.E.
 
@@ -6264,21 +6844,6 @@ geändert
 
 -
 
-44
-
-172.311
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
 Art. 37
 
 06.12.2016
@@ -6299,6 +6864,16 @@ geändert
 
 -
 
+Art. 37a
+
+04.11.2025
+
+01.01.2026
+
+eingefügt
+
+2025-32
+
 Art. 38
 
 06.12.2016
@@ -6309,6 +6884,16 @@ geändert
 
 -
 
+Art. 38 Abs. 1
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
+
 Art. 38a
 
 06.12.2016
@@ -6318,6 +6903,16 @@ Art. 38a
 eingefügt
 
 -
+
+Art. 38a
+
+04.11.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-32
 
 Art. 38b
 
@@ -6389,6 +6984,16 @@ geändert
 
 -
 
+Art. 41 Abs. 2
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
+
 Art. 41 Abs. 3
 
 21.11.2017
@@ -6429,6 +7034,21 @@ geändert
 
 2022-9
 
+46
+
+172.311
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 42 Abs. 2
 
 15.02.2022
@@ -6458,6 +7078,16 @@ Art. 42 Abs. 3
 geändert
 
 -
+
+Art. 42 Abs. 3
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
 
 Art. 42 Abs. 4
 
@@ -6519,6 +7149,16 @@ geändert
 
 2022-9
 
+Art. 42a Abs. 2
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
+
 Art. 42a Abs. 3
 
 15.02.2022
@@ -6528,6 +7168,16 @@ Art. 42a Abs. 3
 geändert
 
 2022-9
+
+Art. 42a Abs. 3
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
 
 Art. 42a Abs. 4
 
@@ -6618,22 +7268,6 @@ Art. 46 Abs. 4
 eingefügt
 
 2022-9
-
-45
-
-172.311
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 46 Abs. 5
 
@@ -6755,6 +7389,22 @@ geändert
 
 2022-9
 
+47
+
+172.311
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 49 Abs. 2
 
 15.02.2022
@@ -6804,6 +7454,16 @@ Art. 50a Abs. 1
 geändert
 
 2022-9
+
+Art. 50a Abs. 1
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
 
 Art. 50a Abs. 2
 
@@ -6975,21 +7635,6 @@ eingefügt
 
 2022-46
 
-46
-
-172.311
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
 Art. 53 Abs. 3
 
 21.11.2017
@@ -7030,6 +7675,16 @@ geändert
 
 -
 
+Art. 54 Abs. 2
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
+
 Art. 54 Abs. 4
 
 01.07.2003
@@ -7049,6 +7704,16 @@ Art. 54a
 eingefügt
 
 -
+
+Art. 54a
+
+04.11.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-32
 
 Art. 54a Abs. 1
 
@@ -7080,6 +7745,21 @@ geändert
 
 2022-46
 
+48
+
+172.311
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 54b Abs. 2
 
 03.11.2020
@@ -7089,6 +7769,16 @@ Art. 54b Abs. 2
 geändert
 
 2020-56
+
+Art. 54b Abs. 3
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
 
 Art. 54b Abs. 4
 
@@ -7129,6 +7819,16 @@ Art. 55
 geändert
 
 -
+
+Art. 55 Abs. 1
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
 
 Art. 55a
 
@@ -7180,6 +7880,56 @@ eingefügt
 
 -
 
+Art. 55b
+
+04.11.2025
+
+01.01.2026
+
+Titel geändert
+
+2025-32
+
+Art. 55b Abs. 2
+
+04.11.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-32
+
+Art. 55b Abs. 3
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
+
+Art. 55b Abs. 4
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
+
+Art. 55b Abs. 5
+
+04.11.2025
+
+01.01.2026
+
+eingefügt
+
+2025-32
+
 Art. 55c
 
 06.12.2016
@@ -7200,6 +7950,16 @@ geändert
 
 -
 
+Art. 56 Abs. 1
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
+
 Art. 56 Abs. 2
 
 21.11.2017
@@ -7209,6 +7969,16 @@ Art. 56 Abs. 2
 geändert
 
 -
+
+Art. 56 Abs. 2
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
 
 Art. 56 Abs. 3
 
@@ -7259,6 +8029,16 @@ Art. 57
 geändert
 
 -
+
+Art. 57
+
+04.11.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-32
 
 Art. 58
 
@@ -7320,17 +8100,7 @@ geändert
 
 -
 
-Art. 60
-
-06.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-47
+49
 
 172.311
 
@@ -7345,6 +8115,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 60
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+-
 
 Art. 60
 
@@ -7385,6 +8165,16 @@ Art. 60 Abs. 1b
 eingefügt
 
 2024-29
+
+Art. 60 Abs. 2
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
 
 Art. 61
 
@@ -7485,6 +8275,26 @@ Art. 62a
 eingefügt
 
 -
+
+Art. 62a Abs. 1
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
+
+Art. 62a Abs. 2
+
+04.11.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-32
 
 Art. 62b
 
@@ -7646,6 +8456,21 @@ aufgehoben
 
 -
 
+50
+
+172.311
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 66
 
 21.11.2017
@@ -7685,21 +8510,6 @@ Art. 68
 geändert
 
 -
-
-48
-
-172.311
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 68
 
@@ -7931,6 +8741,26 @@ eingefügt
 
 2020-56
 
+Art. 73b
+
+04.11.2025
+
+01.01.2026
+
+eingefügt
+
+2025-32
+
+Art. 73c
+
+04.11.2025
+
+01.01.2026
+
+eingefügt
+
+2025-32
+
 Art. 74
 
 01.07.2003
@@ -7981,6 +8811,22 @@ Inhalt geändert
 
 2023-1
 
+51
+
+172.311
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Anhang 2
 
 19.12.2023
@@ -8001,7 +8847,7 @@ Inhalt geändert
 
 2025-17
 
-49
+52
 
 172.311-A2
 
