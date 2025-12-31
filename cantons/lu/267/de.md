@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "267"
 title: "Kantonsratsbeschluss über die Zahl und den Beschäftigungsgrad der Mitglieder des Kantonsgerichtes"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/267/versions/2444/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/267/versions/4720/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10452"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss<br>über die Zahl und den Beschäftigungsgrad der Mitglieder des Kantonsgerichtes
 
-vom 14.05.2012 (Stand 01.06.2013)
+vom 14.05.2012 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -25,10 +25,10 @@ beschliesst:
 
 ###### § 1 Zahl und Beschäftigungsgrad der Richterinnen und Richter
 
-<sup>1</sup> Die Zahl und der Beschäftigungsgrad der Richterinnen und Richter des Kantonsgerichtes wird wie folgt festgesetzt:
+<sup>1</sup> Die Zahl und der Beschäftigungsgrad der Richterinnen und Richter des Kantonsgerichtes werden wie folgt festgesetzt: \*
 
-- a. 17 vollamtliche Richterinnen und Richter,
-- b. 7 hauptamtliche Richterinnen und Richter mit einem Beschäftigungsgrad von je 50 Prozent,
+- a. \* 20 vollamtliche Richterinnen und Richter,
+- b. \* 9 hauptamtliche Richterinnen und Richter mit einem Beschäftigungsgrad von je 50 Prozent,
 - c. 10–20 Ersatzrichterinnen und -richter,
 - d. 20–25 Fachrichterinnen und -richter.
 
@@ -50,12 +50,18 @@ K 2012 1529 | G 2012 203
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 14.05.2012 | 01.06.2013 | Erstfassung | K 2012 1529 \| G 2012 203 |
+| § 1 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-011 |
+| § 1 Abs. 1, a. | 20.10.2025 | 01.01.2026 | geändert | G 2026-011 |
+| § 1 Abs. 1, b. | 20.10.2025 | 01.01.2026 | geändert | G 2026-011 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 14.05.2012 | 01.06.2013 | Erlass | Erstfassung | K 2012 1529 \| G 2012 203 |
+| 20.10.2025 | 01.01.2026 | § 1 Abs. 1 | geändert | G 2026-011 |
+| 20.10.2025 | 01.01.2026 | § 1 Abs. 1, a. | geändert | G 2026-011 |
+| 20.10.2025 | 01.01.2026 | § 1 Abs. 1, b. | geändert | G 2026-011 |
 
 [^1]: SRL Nr. 260
 [^2]: KR 2012 213
