@@ -4,8 +4,8 @@ sr: "412.101.221.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/867"
 title: "Ordonnance du SEFRI du 27 octobre 2010 sur la formation professionnelle initiale de boulangère-pâtissière-confiseuse/boulanger-pâtissier-confiseur avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/867/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2010-867-20240401-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/867/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-867-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de boulangère‑pâtissière‑confiseuse/boulanger-pâtissier-confiseur avec attestation fédérale de formation professionnelle (AFP)[^1]*
 
-du 27 octobre 2010 (État le 1<sup>er</sup> avril 2024)
+du 27 octobre 2010 (État le 1<sup>er</sup> janvier 2026)
 
 | 21107 | Boulangère-pâtissière-confiseuse AFP/ Boulanger-pâtissier-confiseur AFP Bäckerin-Konditorin-Confiseurin EBA/ Bäcker-Konditor-Confiseur EBA Panettiera-pasticciera-confettiera CFP/ Panettiere-pasticciere-confettiere CFP |
 |---|---|
@@ -130,13 +130,13 @@ Le plan de formation:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^13] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^14].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
-###### Art. 12 Exigences posées aux formateurs[^14]
+###### Art. 12 Exigences posées aux formateurs[^15]
 
-Les personnes ci-après remplissent les exigences posées aux formateurs:[^15]
+Les personnes ci-après remplissent les exigences posées aux formateurs:[^16]
 
 - a. les boulangers-pâtissiers-confiseurs CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les boulangers-pâtissiers qualifiés justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
@@ -145,25 +145,25 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:[^15]
 
 ###### Art. 13 Nombre maximal de personnes en formation
 
-<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.[^16]
+<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.[^17]
 
-<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.[^17]
+<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.[^18]
 
-<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité ou d’une qualification équivalente dans le domaine de la personne en formation.[^18]
+<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité ou d’une qualification équivalente dans le domaine de la personne en formation.[^19]
 
-<sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.[^19]
+<sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.[^20]
 
 <sup>5</sup> Dans des cas particuliers, les autorités cantonales peuvent autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation, rapport de formation et dossier des prestations[^20]
+# Section 7 Dossier de formation, rapport de formation et dossier des prestations[^21]
 
-###### Art. 14[^21] Dossier de formation
+###### Art. 14[^22] Dossier de formation
 
 <sup>1</sup> Pendant la formation à la pratique professionnelle, la personne en formation tient un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
 
 <sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation et en discute avec la personne en formation.
 
-###### Art. 14a[^22] Rapport de formation
+###### Art. 14a[^23] Rapport de formation
 
 <sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
@@ -173,7 +173,7 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:[^15]
 
 <sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 15 Dossier des prestations fournies dans la formation scolaire et dans la formation initiale en école[^23]
+###### Art. 15 Dossier des prestations fournies dans la formation scolaire et dans la formation initiale en école[^24]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
@@ -188,8 +188,8 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 - c.
   dans un autre cadre que celui d’une filière de formation réglementée et qui:
   - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
-  - 2.[^24] a effectué 2 ans au minimum de cette expérience dans le domaine d’activité des boulangers-pâtissiers-confiseurs AFP, et
-  - 3.[^25] démontre qu’elle satisfait aux exigences des procédures de qualification.
+  - 2.[^25] a effectué 2 ans au minimum de cette expérience dans le domaine d’activité des boulangers-pâtissiers-confiseurs AFP, et
+  - 3.[^26] démontre qu’elle satisfait aux exigences des procédures de qualification.
 
 ###### Art. 17 Objet des procédures de qualification
 
@@ -203,7 +203,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 6 à 8 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 2 à 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 30 minutes au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^26].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^27] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^28].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -218,7 +218,7 @@ La procédure de qualification avec examen final est réussie si:
 
 <sup>2</sup> La note globale correspond à la moyenne, arrondie à la première décimale, des notes pondérées des domaines de qualification de l’examen final ainsi que de la note d’expérience pondérée.
 
-<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 4 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels.[^27]
+<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 4 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels.[^29]
 
 <sup>4</sup>
 
@@ -253,7 +253,7 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 <sup>1</sup> La personne qui a réussi une procédure de qualification reçoit l’attestation fédérale de formation professionnelle (AFP).
 
-<sup>2</sup> L’AFP autorise ses titulaires à porter le titre légalement protégé de «boulangère-pâtissière-confiseuse AFP»/«boulanger-pâtissier-confiseur AFP».[^28]
+<sup>2</sup> L’AFP autorise ses titulaires à porter le titre légalement protégé de «boulangère-pâtissière-confiseuse AFP»/«boulanger-pâtissier-confiseur AFP».[^30]
 
 <sup>3</sup>
 
@@ -262,7 +262,7 @@ Si l’attestation a été obtenue par le biais de la procédure de qualificatio
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 21, al. 1, la note d’expérience.
 
-# Section 10 Commission suisse pour le développement de la profession et la qualité de la formation des professions de production de la boulangerie-pâtisserie-confiserie[^29]
+# Section 10 Commission suisse pour le développement de la profession et la qualité de la formation des professions de production de la boulangerie-pâtisserie-confiserie[^31]
 
 ###### Art. 23
 
@@ -274,7 +274,7 @@ La Commission suisse pour le développement de la profession et la qualité de l
 - b. un représentant de l’École professionnelle Richemont;
 - c. un représentant des enseignants des connaissances professionnelles;
 - d. un représentant de l’Association suisse du personnel de la boulangerie, pâtisserie et confiserie (aspbpc);
-- e. au moins un représentant de la Confédération et au moins un représentant des cantons.[^30]
+- e. au moins un représentant de la Confédération et au moins un représentant des cantons.[^32]
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
@@ -290,7 +290,7 @@ Elle est notamment chargée des tâches suivantes:
 - d.
   prendre position sur:
   - 1. les instruments de validation des acquis de l’expérience,
-  - 2. les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives aux procédures de qualification avec examen final.[^31]
+  - 2. les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives aux procédures de qualification avec examen final.[^33]
 
 # Section 11 Dispositions finales
 
@@ -312,8 +312,8 @@ Elle est notamment chargée des tâches suivantes:
 [^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
 [^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
 [^12]: Abrogé par le ch. I de l’O du SEFRI du 1er nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6575).
-[^13]: RS 412.101.241
-[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
+[^13]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^14]: RS 412.101.241
 [^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
 [^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
 [^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
@@ -321,13 +321,15 @@ Elle est notamment chargée des tâches suivantes:
 [^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
 [^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
 [^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
-[^22]: Introduit par le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
-[^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
+[^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
+[^23]: Introduit par le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
 [^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
 [^25]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
-[^26]: RS 412.101.241
-[^27]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
-[^28]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
+[^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
+[^27]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^28]: RS 412.101.241
 [^29]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
 [^30]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
 [^31]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
+[^32]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
+[^33]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6575).
