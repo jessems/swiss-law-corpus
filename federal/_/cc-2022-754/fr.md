@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/754"
 title: "Ordonnance du 2 novembre 2022 sur les améliorations structurelles dans l’agriculture (Ordonnance sur les améliorations structurelles, OAS)"
 short: "OAS"
 lang: "fr"
-version: "2025-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-754-20251101-fr-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-754-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les améliorations structurelles<br>dans l’agriculture
 
 (Ordonnance sur les améliorations structurelles, OAS)
 
-du 2 novembre 2022 (État le 1<sup>er</sup> novembre 2025)
+du 2 novembre 2022 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1393,10 +1393,12 @@ Les installations d’épuration des effluents gazeux et d’acidification du li
 | Couverture des aires de remplissage et de nettoyage par m<sup>2</sup> | fr. | 25 | 25 | – | – |
 | Installation de stockage de l’eau de nettoyage des aires de remplissage et de nettoyage par m<sup>3</sup> de volume stocké | fr. | 250 | 250 | – | – |
 | Installation pour l’évaporation de l’eau de lavage des aires de remplissage et de nettoyage par m<sup>2</sup> de surface d’évaporation | fr. | 250 | 250 | – | – |
-| Plantation de variétés robustes d’arbres fruitiers à noyau et à pépins par ha | fr. | 7 000 | 7 000 | 7 000 | 2030 |
+| Plantation de variétés robustes d’arbres fruitiers à noyau et à pépins par ha | fr. | 7000 | 7000 | 7000 | 2030 |
 | Plantation de variétés robustes de plants de vigne (cépages) par ha | fr. | 10 000 | 10 000 | 10 000 | 2030 |
 | Assainissement des bâtiments d’exploitation pollués par des biphényles polychlorés (PCB) | % | 25 | 50 | 25 | 2026 |
-| Nouveaux robots utilisés dans les champs | % | 10 | – | – | – |
+| Nouveaux robots utilisés dans les champs |  | 10 | – | – | – |
+| Arrachage de vignesdéclivité i <br>nférieure à 30 % par ha | fr. | 2000 | – | 3000 | 2027 |
+| Arrachage de vignes déclivité supérieure à 30 % par ha | fr. | 6000 | – | 3000 | 2027 |
 
 #### 3.2.2 Dispositions particulières
 
@@ -1407,11 +1409,13 @@ Les installations d’épuration des effluents gazeux et d’acidification du li
 - e. Les exigences en matière de technique de construction et d’exploitation des aires de remplissage et de lavage doivent être remplies conformément aux indications du service cantonal de protection des végétaux ou du service cantonal de protection des eaux.
 - f. L’OFAG détermine des variétés donnant droit à une aide financière, les publie et met à jour la liste en continu en fonction des dernières connaissances issues de la recherche.
 - g. La plantation des variétés d’arbres fruitiers à noyau et à pépins n’est soutenue que s’il s’agit de cultures au sens de l’art. 22, al. 2, de l’ordonnance du 7 décembre 1998 sur la terminologie agricole[^73].
-- h. La surface minimum pour la plantation est de 25 ares.
+- h. La surface minimale pour la plantation et l’arrachage est de 25 ares.
 - i. Dans le cas de l’assainissement des bâtiments d’exploitation contaminés par les PCB, les coûts d’échantillonnage des polluants, d’assainissement des bâtiments et d’élimination sont imputables.
 - j. Les mesures en relation avec les aires de remplissage et de nettoyage font l’objet d’un encouragement jusqu’à la fin 2028.
 - k. Les variétés robustes font l’objet d’un encouragement jusqu’à la fin 2034.
 - l. Les robots utilisés dans les champs font l’objet d’un encouragement jusqu’à la fin 2030.
+- m. L’arrachage de vignes fait l’objet d’un encouragement jusqu’à la fin 2027.
+- n. L’arrachage de vignes n’est soutenu que si aucune nouvelle vigne n’est plantée au cours des 10 années qui suivent.
 
 ### 3.3 Mesures de protection du patrimoine et du paysage
 
