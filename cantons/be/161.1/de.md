@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.1"
 title: "Gesetz über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/253385/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22285"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft
 (GSOG)
-vom 11.06.2009 (Stand 01.01.2024)
+vom 11.06.2009 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -1712,6 +1712,20 @@ oder der Pächter- und Verpächterseite. *
 Bei Streitigkeiten nach dem Gleichstellungsgesetz fällt die Schlichtungsbehörde ihre Entscheide in Fünferbesetzung. Der Spruchkörper besteht aus einer
 oder einem Vorsitzenden und einer paritätischen Vertretung der Arbeitgeberund Arbeitnehmerseite und des öffentlichen und privaten Bereichs; die Geschlechter müssen paritätisch vertreten sein.
 
+10.5 Vorübergehende Unterbringung der Aussenstellen der regionalen
+Gerichtsbehörden des Berner Juras im Verwaltungskreis Biel/Bienne *
+Art. 88a *
+1
+Im Zuge des Wechsels der Gemeinde Moutier zum Kanton Jura können die
+Aussenstelle des Regionalgerichts Berner Jura-Seeland (Art. 81 Abs. 1) und
+die Aussenstelle der Schlichtungsbehörde Berner Jura-Seeland (Art. 84 Abs. 4)
+für eine begrenzte Zeit im Verwaltungskreis Biel/Bienne untergebracht werden,
+bis die notwendigen Räumlichkeiten für ihre definitive Ansiedlung im Berner Jura zur Verfügung stehen.
+
+37
+
+161.1
+
 11 Staatsanwaltschaft
 Art. 89 Zusammensetzung
 1
@@ -1731,11 +1745,6 @@ f
 Jugendanwältinnen und Jugendanwälten.
 2
 Die beiden Amtssprachen müssen angemessen vertreten sein.
-
-37
-
-161.1
-
 Art. 90 Generalstaatsanwaltschaft
 1
 Die Generalstaatsanwaltschaft besteht aus der Generalstaatsanwältin oder
@@ -1765,9 +1774,15 @@ Art. 91 Kantonale Staatsanwaltschaften
 1
 Für das ganze Kantonsgebiet besteht je eine Staatsanwaltschaft
 a
-b
 
 für die Verfolgung von Wirtschaftsdelikten,
+
+161.1
+
+38
+
+b
+
 für besondere Aufgaben, namentlich für die Verfolgung überregionaler
 oder deliktsübergreifender Kriminalität,
 c
@@ -1775,6 +1790,13 @@ für Jugendstrafsachen (Jugendanwaltschaft).
 2
 Die Jugendanwaltschaft verfügt über Dienststellen mit Sozialdiensten in den
 vier Gerichtsregionen. Die Dienststelle Berner Jura-Seeland führt eine Aussenstelle im Berner Jura.
+3
+
+Im Zuge des Wechsels der Gemeinde Moutier zum Kanton Jura kann die
+Aussenstelle der Dienststelle Berner Jura-Seeland der Jugendanwaltschaft
+(Abs. 2) für eine begrenzte Zeit im Verwaltungskreis Biel/Bienne untergebracht
+werden, bis die notwendigen Räumlichkeiten für ihre definitive Ansiedlung im
+Berner Jura zur Verfügung stehen. *
 Art. 92 Regionale Staatsanwaltschaften
 1
 Es bestehen die folgenden vier regionalen Staatsanwaltschaften:
@@ -1787,19 +1809,19 @@ Berner Jura-Seeland,
 Emmental-Oberaargau,
 Bern-Mittelland,
 Oberland.
-
-161.1
-
-38
-
 2
-
 Die Staatsanwaltschaft Berner Jura-Seeland ist zuständig für das Gebiet der
 Verwaltungsregionen Berner Jura und Seeland, die übrigen regionalen Staatsanwaltschaften sind je zuständig für das Gebiet der gleich bezeichneten Verwaltungsregion.
 3
 
 Die regionale Staatsanwaltschaft Berner Jura-Seeland führt eine Aussenstelle
 im Berner Jura.
+4
+
+Im Zuge des Wechsels der Gemeinde Moutier zum Kanton Jura kann die
+Aussenstelle der regionalen Staatsanwaltschaft Berner Jura-Seeland (Abs. 3)
+für eine begrenzte Zeit im Verwaltungskreis Biel/Bienne untergebracht werden,
+bis die notwendigen Räumlichkeiten für ihre definitive Ansiedlung im Berner Jura zur Verfügung stehen. *
 Art. 93 Leitende Staatsanwältinnen und Staatsanwälte
 1
 Jede kantonale und jede regionale Staatsanwaltschaft steht unter der Leitung
@@ -1811,6 +1833,11 @@ und effiziente Strafverfolgung verantwortlich.
 3
 
 Sie sind gegenüber den ihnen zugeordneten Staatsanwältinnen und Staatsanwälten weisungsbefugt.
+
+39
+
+161.1
+
 4
 
 Sie können die Fälle der ihnen zugeordneten Staatsanwältinnen und Staatsanwälte an sich ziehen, einem anderen Mitglied ihrer Staatsanwaltschaft zuteilen oder ein Team von Staatsanwältinnen und Staatsanwälten bilden.
@@ -1831,13 +1858,6 @@ Leiter der regionalen Dienststellen sowie deren Stellvertretung.
 Art. 95
 1
 Gegen Verfügungen des Verwaltungsgerichts in Angelegenheiten der Justizverwaltung kann beim Obergericht und gegen solche Verfügungen des Obergerichts und der Generalstaatsanwaltschaft beim Verwaltungsgericht Beschwerde nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)8) geführt werden.
-8)
-
-BSG 155.21
-
-39
-
-161.1
 
 13 Übergangs- und Schlussbestimmungen
 Art. 96 Arbeitsverhältnisse der bisherigen Behördenmitglieder
@@ -1850,12 +1870,20 @@ Erfährt das Arbeitsverhältnis eines hauptamtlichen Behördenmitglieds mit
 dem Inkrafttreten dieses Gesetzes eine Änderung in Bezug auf die Funktion,
 den Arbeitsbereich oder die organisatorische Einordnung, so finden die Vorschriften der Personalgesetzgebung betreffend die Folgen einer unverschuldeten Nichtwiederwahl keine Anwendung, wenn die betroffene Person
 a
+b
+8)
 
 vom Grossen Rat als Richterin oder Richter gewählt oder von der Generalstaatsanwaltschaft als Staatsanwältin oder Staatsanwalt oder Jugendanwältin oder Jugendanwalt angestellt wird und
-b
 ihre neue Funktion in Bezug auf die Art der Tätigkeit und das Gehalt mit
 der bisherigen vergleichbar ist.
+BSG 155.21
+
+161.1
+
+40
+
 3
+
 Sind die Voraussetzungen von Absatz 2 nicht erfüllt, so gilt bei einer Nichtwiederwahl grundsätzlich die Personalgesetzgebung. Der Regierungsrat kann in
 Einzelfällen von dieser Regelung abweichen.
 Art. 97 Jugendgerichtsschreiberinnen und Jugendgerichtsschreiber
@@ -1874,16 +1902,6 @@ Art. 99 Änderung von Erlassen
 Folgende Erlasse werden geändert:
 1.
 2.
-9)
-10)
-
-Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR)9)
-Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
-und der Verwaltung (Organisationsgesetz; OrG)10)
-Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
-BSG 152.01
-
-161.1
 3.
 4.
 5.
@@ -1891,19 +1909,11 @@ BSG 152.01
 7.
 8.
 9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
+9)
 
-11)
-
-40
-
+Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR)9)
+Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
+und der Verwaltung (Organisationsgesetz; OrG)10)
 Datenschutzgesetz vom 19. Februar 1986 (KDSG)11)
 Gesetz vom 28. März 2006 über die Regierungsstatthalterinnen und Regierungsstatthalter (RStG)12)
 Personalgesetz vom 16. September 2004 (PG)13)
@@ -1912,18 +1922,12 @@ Gemeindegesetz vom 16. März 1998 (GG)15)
 Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG)16)
 Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug
 (SMVG)17)
-Gesetz vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG)18)
-Gesetz vom 23. November 1999 über die Steuerrekurskommission
-(StRKG)19)
-Gesetz vom 3. Oktober 1965 über die Enteignung20)
-Kantonales Strassenverkehrsgesetz vom 27. März 2006 (KSVG)21)
-Gesetz vom 16. November 1989 zur Reinhaltung der Luft (Lufthygienegesetz, LHG)22)
-Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze
-über die Kranken-, die Unfall- und die Militärversicherung (EG KUMV)23)
-Gesetz vom 16. Juni 1997 über das Verfahren bei Boden- und Waldverbesserungen (VBWG)24)
-Einführungsgesetz vom 20. Januar 2009 zum Ausländer- und zum Asylgesetz (EG AuG und AsylG)25)
 
+Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
+BSG 152.01
+11)
 BSG 152.04
+12)
 BSG 152.321
 13)
 BSG 153.01
@@ -1935,28 +1939,22 @@ BSG 170.11
 Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
 17)
 BSG 341.1
-18)
-BSG 620.0
-19)
-BSG 661.611
-20)
-BSG 711.0
-21)
-BSG 761.11
-22)
-BSG 823.1
-23)
-BSG 842.11
-24)
-BSG 913.1
-25)
-BSG 122.20
-12)
+10)
 
 41
 
 161.1
 
+10. Gesetz vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG)18)
+11. Gesetz vom 23. November 1999 über die Steuerrekurskommission
+(StRKG)19)
+12. Gesetz vom 3. Oktober 1965 über die Enteignung20)
+13. Kantonales Strassenverkehrsgesetz vom 27. März 2006 (KSVG)21)
+14. Gesetz vom 16. November 1989 zur Reinhaltung der Luft (Lufthygienegesetz, LHG)22)
+15. Gesetz vom 6. Juni 2000 betreffend die Einführung der Bundesgesetze
+über die Kranken-, die Unfall- und die Militärversicherung (EG KUMV)23)
+16. Gesetz vom 16. Juni 1997 über das Verfahren bei Boden- und Waldverbesserungen (VBWG)24)
+17. Einführungsgesetz vom 20. Januar 2009 zum Ausländer- und zum Asylgesetz (EG AuG und AsylG)25)
 Art. 100 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
@@ -1973,6 +1971,24 @@ Art. 101 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Bern, 11. Juni 2009
+
+18)
+
+BSG 620.0
+BSG 661.611
+20)
+BSG 711.0
+21)
+BSG 761.11
+22)
+BSG 823.1
+23)
+BSG 842.11
+24)
+BSG 913.1
+25)
+BSG 122.20
+19)
 
 Im Namen des Grossen Rates
 Die Präsidentin: Bornoz Flück
@@ -2399,8 +2415,8 @@ Art. 17 Abs. 2a
 Änderung
 geändert
 aufgehoben
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -2785,6 +2801,16 @@ Inkrafttreten
 
 01.01.2023
 
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
 Element
 Art. 66 Abs. 3
 Art. 67 Abs. 5
@@ -2812,6 +2838,10 @@ Art. 18 Abs. 1, h,
 1.
 Art. 18 Abs. 1, h,
 2.
+Titel 10.5
+Art. 88a
+Art. 91 Abs. 3
+Art. 92 Abs. 4
 
 Änderung
 aufgehoben
@@ -2866,6 +2896,16 @@ BAG-Fundstelle
 eingefügt
 
 22-098
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+25-014
+25-014
+25-014
+25-014
 
 47
 
@@ -3426,8 +3466,8 @@ geändert
 geändert
 geändert
 aufgehoben
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 geändert
 geändert
@@ -3588,8 +3628,12 @@ Art. 85 Abs. 1
 Art. 86 Abs. 2
 Art. 87
 Art. 88 Abs. 3
+Titel 10.5
+Art. 88a
 Art. 89 Abs. 1, e
 Art. 90 Abs. 5
+Art. 91 Abs. 3
+Art. 92 Abs. 4
 
 50
 Beschluss
@@ -3617,8 +3661,12 @@ Beschluss
 20.11.2012
 14.06.2022
 20.11.2012
+03.09.2024
+03.09.2024
 14.06.2022
 14.06.2022
+03.09.2024
+03.09.2024
 
 Inkrafttreten
 01.06.2013
@@ -3645,8 +3693,12 @@ Inkrafttreten
 01.06.2013
 01.01.2024
 01.06.2013
+01.01.2026
+01.01.2026
 01.01.2024
 01.01.2024
+01.01.2026
+01.01.2026
 
 Änderung
 geändert
@@ -3673,8 +3725,12 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 13-23
@@ -3701,5 +3757,9 @@ BAG-Fundstelle
 13-23
 23-061
 13-23
+25-014
+25-014
 23-061
 23-061
+25-014
+25-014
