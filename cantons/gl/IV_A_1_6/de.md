@@ -3,19 +3,17 @@ jurisdiction: "GL"
 number: "IV A/1/6"
 title: "Verfassung des Verbandes der römisch-katholischen Kirchgemeinden des Kantons Glarus (römisch-katholische Landeskirche)"
 lang: "de"
-version: "2003-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/1/6/versions/823/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/1/6/versions/2623/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6720"
 format: "lexwork"
 ---
 
 IV A/1/6
 
-Verfassung des Verbandes der römisch-katholischen Kirchgemeinden des Kantons Glarus
+Verfassung des Verbandes der römisch-katholischen Kirchgemeinden des Kantons Glarus (römisch-katholische Landeskirche)
 
-(römisch-katholische Landeskirche)
-
-Vom 27.06.1990 (Stand 01.01.2003)
+Vom 27.06.1990 (Stand 01.01.2026)
 
 (Angenommen in den römisch-katholischen Kirchgemeinden im Verlaufe des Jahres 1989)
 
@@ -200,11 +198,21 @@ Vom 27.06.1990 (Stand 01.01.2003)
 
 <sup>1</sup> Die Kirchgemeinden umfassen die innerhalb des Kirchgemeindegebietes wohnhaften Angehörigen der römisch-katholischen Konfession, die nicht gegenüber ihrer Kirchgemeinde schriftlich den Austritt oder die Nichtzugehörigkeit erklärt haben.
 
-###### Art. 27 Stimm- und Wahlrecht
+###### Art. 26a \* Stimm- und Wahlrecht
+
+<sup>1</sup> Das Stimm- und Wahlrecht in kirchlichen Angelegenheiten steht allen Mitgliedern der Kirchgemeinde zu, welche das Schweizer Bürgerrecht besitzen und das 16. Altersjahr zurückgelegt haben.
+
+<sup>2</sup> Als Mitglied einer Kirchenbehörde sind alle Mitglieder der Kirchgemeinde wählbar, welche das Schweizer Bürgerrecht besitzen und das 18. Altersjahr zurückgelegt haben.
+
+<sup>3</sup> Ausländerinnen und Ausländer mit Niederlassungsbewilligung, die sich zur römisch-katholischen Kirche zählen, sind gemäss den Absätzen 1 und 2 stimmberechtigt und wählbar.
+
+<sup>4</sup> Im Übrigen richtet sich das Stimm- und Wahlrecht nach dem kantonalen Recht.
+
+###### Art. 27 Kompetenzen \*
 
 <sup>1</sup> Die Kompetenzen der Stimmberechtigten sowie der übrigen Kirchgemeindeorgane ergeben sich aus dem kantonalen Recht und aus der Kirchgemeindeordnung.
 
-<sup>2</sup> Stimmberechtigt in Kirchgemeindeangelegenheiten sind die nach kantonalem Recht stimmberechtigten Mitglieder der römisch-katholischen Kirchgemeinden.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Stimmberechtigten wählen die von der zuständigen kirchlichen Stelle wahlfähig erklärten Geistlichen und Laientheologen. Ebenso wählen sie die Vorsteherschaft, die Rechnungsrevisoren, die Kirchenbediensteten sowie die übrigen Organe der Kirchgemeinde auf eine Amtsdauer, soweit deren Wahl nicht der Vorsteherschaft übertragen ist.
 
@@ -240,6 +248,9 @@ SBE IV/4 327
 | 01.06.2002 | 01.01.2003 | Art. 9 Abs. 3 | geändert | SBE VIII/6 359 |
 | 01.06.2002 | 01.01.2003 | Art. 14 | totalrevidiert | SBE VIII/6 359 |
 | 01.06.2002 | 01.01.2003 | Art. 27 Abs. 4 | geändert | SBE VIII/6 359 |
+| 12.11.2024 | 01.01.2026 | Art. 26a | eingefügt | SBE 2026 01 |
+| 12.11.2024 | 01.01.2026 | Art. 27 | Sachüberschrift geänd. | SBE 2026 01 |
+| 12.11.2024 | 01.01.2026 | Art. 27 Abs. 2 | aufgehoben | SBE 2026 01 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -250,4 +261,7 @@ SBE IV/4 327
 | Art. 9 Abs. 2 | 01.06.2002 | 01.01.2003 | geändert | SBE VIII/6 359 |
 | Art. 9 Abs. 3 | 01.06.2002 | 01.01.2003 | geändert | SBE VIII/6 359 |
 | Art. 14 | 01.06.2002 | 01.01.2003 | totalrevidiert | SBE VIII/6 359 |
+| Art. 26a | 12.11.2024 | 01.01.2026 | eingefügt | SBE 2026 01 |
+| Art. 27 | 12.11.2024 | 01.01.2026 | Sachüberschrift geänd. | SBE 2026 01 |
+| Art. 27 Abs. 2 | 12.11.2024 | 01.01.2026 | aufgehoben | SBE 2026 01 |
 | Art. 27 Abs. 4 | 01.06.2002 | 01.01.2003 | geändert | SBE VIII/6 359 |
