@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.111"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254018/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256935/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1454"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Gesundheitsgesetz (GesV)
-Vom 11. November 2009 (Stand 1. Juli 2025)
+Vom 11. November 2009 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 8 des Bundesgesetzes über den Schutz vor Gefährdungen durch
@@ -573,6 +573,10 @@ SR 832.112.31
 11
 
 301.111
+4
+
+Die Definition und Festlegung der nicht formalisierten Ausbildungsleistung (nfA)
+richtet sich nach Anhang 4. *
 § 29d * Berechnung der durchschnittlichen Punktedifferenz
 1
 Es wird die durchschnittliche Punktedifferenz der letzten drei Jahre zwischen IstAusbildungspunkten gemäss § 29c Abs. 1 und Soll-Ausbildungspunkten gemäss
@@ -614,16 +618,15 @@ weitere Beiträge im Rahmen des Zwecks gemäss § 40b Abs. 1 GesG.
 5
 Das Departement Gesundheit und Soziales entscheidet über die Ausrichtung des
 Bonus und weiterer Beiträge pro Kalenderjahr.
-§ 29g * Steuergruppe
-1
-Die Abteilung Gesundheit setzt eine Steuergruppe mit maximal acht Mitgliedern
-ein. *
 
 12
 
 301.111
+§ 29g * Steuergruppe
+1
+Die Abteilung Gesundheit setzt eine Steuergruppe mit maximal acht Mitgliedern
+ein. *
 1bis
-
 Die Mitglieder werden von der Abteilung Gesundheit bestimmt. Bei der Zusammensetzung und bei der Stimmverteilung ist auf eine ausgewogene Vertretung der
 Interessengruppen (wie zum Beispiel der stationären und ambulanten Leistungserbringer) zu achten. Das Departement Bildung, Kultur und Sport und das Departement Gesundheit und Soziales sind je mit einer Person vertreten. *
 1ter
@@ -658,7 +661,6 @@ Berechnung nach pflichtgemässem Ermessen vorgenommen. Dabei können Erfahrungsz
 1
 Das Departement Gesundheit und Soziales kann für die Erhebung und Bearbeitung
 von Daten der Leistungserbringer Dritte beauftragen. Es schliesst mit dem Dritten eine Leistungsvereinbarung ab.
-
 13
 
 301.111
@@ -1050,6 +1052,10 @@ Beschluss
 02.04.2025
 02.04.2025
 02.04.2025
+02.04.2025
+02.04.2025
+02.04.2025
+02.04.2025
 
 16
 
@@ -1080,6 +1086,10 @@ Inkrafttreten
 01.07.2025
 01.07.2025
 01.07.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 § 29g Abs. 2, lit. c)
@@ -1108,6 +1118,10 @@ Ingress
 § 24
 § 24 Abs. 1
 § 24 Abs. 3
+§ 29c Abs. 4
+Anhang 1
+Anhang 2
+Anhang 4
 
 Änderung
 geändert
@@ -1136,6 +1150,10 @@ eingefügt
 Titel geändert
 geändert
 geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2021/02-07
@@ -1143,6 +1161,10 @@ AGS 2021/02-07
 AGS 2021/02-07
 2023/09-05
 2023/09-05
+2025/04-08
+2025/04-08
+2025/04-08
+2025/04-08
 2025/04-08
 2025/04-08
 2025/04-08
@@ -1489,6 +1511,7 @@ AGS 2021/02-07
 Element
 § 29b
 § 29c
+§ 29c Abs. 4
 § 29d
 § 29d Abs. 3
 § 29e
@@ -1509,16 +1532,20 @@ Element
 § 29j
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 2
 Anhang 3
 Anhang 3
+Anhang 4
 
 18
 
 Beschluss
 28.10.2015
 28.10.2015
+02.04.2025
 28.10.2015
 17.02.2021
 28.10.2015
@@ -1539,14 +1566,18 @@ Beschluss
 08.11.2017
 28.10.2015
 15.01.2020
+02.04.2025
 28.10.2015
 15.01.2020
+02.04.2025
 28.10.2015
 15.01.2020
+02.04.2025
 
 Inkrafttreten
 01.01.2016
 01.01.2016
+01.01.2026
 01.01.2016
 01.03.2021
 01.01.2016
@@ -1567,12 +1598,16 @@ Inkrafttreten
 01.01.2018
 01.01.2016
 01.03.2020
+01.01.2026
 01.01.2016
 01.03.2020
+01.01.2026
 01.01.2016
 01.03.2020
+01.01.2026
 
 Änderung
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1595,14 +1630,18 @@ eingefügt
 eingefügt
 eingefügt
 Inhalt geändert
-eingefügt
 Inhalt geändert
 eingefügt
 Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+eingefügt
 
 AGS Fundstelle
 2015/6-19
 2015/6-19
+2025/04-08
 2015/6-19
 AGS 2021/02-07
 2015/6-19
@@ -1623,13 +1662,16 @@ AGS 2021/02-07
 2017/9-25
 2015/6-19
 2020/1-11
+2025/04-08
 2015/6-19
 2020/1-11
+2025/04-08
 2015/6-19
 2020/1-11
+2025/04-08
 
 301.111
-Anhang 1 1 (Stand 1. März 2020)
+Anhang 1 1 (Stand 1. Januar 2026)
 Gesundheitsberufe mit Ausbildungsverpflichtung; Berechnungswerte pro Gesundheitsberuf
 Nr.
 
@@ -1676,17 +1718,17 @@ Fachfrau/Fachmann Betreuung Fachrichtung Betagtenbetreuung (FaBe) EFZ
 5
 6
 
- Spitäler: 11.5
+− Spitäler: 11.5
 (Ausnahme:
 Psychiatrie 7.9)
- stationäre Pflegeeinrichtungen: 11.5
- Spitex: 5.9 3
+− stationäre Pflegeeinrichtungen: 11.5
+− Spitex: 5.9 3
 
 24.4
 
 1.0
 
-Fr. 378.70
+Fr. 201.00
 
 31.6
 
@@ -1696,13 +1738,13 @@ FaBe mit BM EFZ
 
 24.4
 
-Fr. 378.70
+Fr. 201.00
 
-FaGe/FaBe Erwachsene
+FaGe/FaBe Erwachsene 6
 
 34.3
 
-Fr. 87.00
+Fr. 143.00
 
 Spitex: Sonderregelung vgl. § 29b Abs. 4
 
@@ -1726,43 +1768,44 @@ Dipl. Rettungssanitäter HF
 9
 
 Dipl. biomedizinische Analytikerin HF /
+Dipl. biomedizinischer Analytiker HF
 
 5.0
 
-Dipl. biomedizinischer Analytiker HF
-10
-
-Dipl. Fachfrau Operationstechnik HF /
-
 Anzahl
 effektive
-Praktikumswochen 6
+Praktikumswochen 7
 
 1.0
 
 Fr. 300.00
 
-6.2
-
-Dipl. Fachmann Operationstechnik HF
-
 1
 
-Anhang 1 zur Verordnung zum Gesundheitsgesetz (GesV) vom 11. November 2009 (SAR 301.111)
+Anhang 1 zur Verordnung zum Gesundheitsgesetz (GesV) vom 11. November 2009 (SAR 301.111).
 Eidgenössisches Berufsattest (EBA).
 3
-Inklusive ambulante Pflegeeinrichtungen mit dem Angebot von Tages- und Nachtstrukturen
+Inklusive ambulante Pflegeeinrichtungen mit dem Angebot von Tages- und Nachtstrukturen.
 4
 Eidgenössisches Fähigkeitszeugnis (EFZ).
 5
 Berufsmatura (BM).
 6
-Effektiv im Betrieb des Leistungserbringers verbrachte Ausbildungszeit, d.h. insbesondere ohne Ferientage sowie ohne Schul- und Kurstage.
+Bei einer 100 %-Anstellung im Betrieb.
+7
+Effektiv im Betrieb des Leistungserbringers verbrachte Ausbildungszeit, d.h. insbesondere ohne Ferientage sowie ohne Schul- und Kurstage. Trainings- und Transfertage (Lernbereich Praxis) gemäss Rahmenlehrplan für
 2
 
 1
 
 301.111
+10
+
+Dipl. Fachfrau Operationstechnik HF /
+
+6.2
+
+Dipl. Fachmann Operationstechnik HF
 11
 
 Dipl. Radiologiefachfrau HF /
@@ -1796,15 +1839,17 @@ Hebamme FH (BSc) /
 
 Anzahl
 effektive
-Praktikumswochen1
+Praktikumswochen 8
 1.0
 
 Geburtshelfer FH (BSc)
-
-Fr. 300.00
 15
 
-Physiotherapeutin FH (BSC) /
+Physiotherapeutin FH (BSc) /
+
+Spitex: Sonderregelung vgl. § 29b Abs. 4
+
+Fr. 300.00
 
 8.0
 
@@ -1848,16 +1893,15 @@ Dipl. Expertin/dipl. Experte
 
 Notfallpflege NDS HF
 
-1
+Bildungsgänge der höheren Fachschulen "Pflege" können die Studierenden auch ausserhalb des eigenen Ausbildungsbetriebs absolvieren. Solche ausserhalb des Betriebs absolvierte Trainings- und Transfertage werden ebenfalls
+als betriebliche Ausbildungszeit anerkannt.
+8
+Effektiv im Betrieb des Leistungserbringers verbrachte Ausbildungszeit, d.h. insbesondere ohne Ferientage sowie ohne Schul- und Kurstage.
 
 2
 
-Effektiv im Betrieb des Leistungserbringers verbrachte Ausbildungszeit, d.h. insbesondere ohne Ferientage sowie ohne Schul- und Kurstage.
-
-Spitex: Sonderregelung vgl. § 29b Abs. 4
-
 301.111
-Anhang 2 1 (Stand 1. März 2020)
+Anhang 2 1 (Stand 1. Januar 2026)
 Gesundheitsberufe und Praktika in Gesundheitsberufen ohne Ausbildungsverpflichtung, aber mit anrechenbaren Ausbildungsleistungen;
 Berechnungswerte pro Gesundheitsberuf
 Nr.
@@ -1873,81 +1917,62 @@ Ausbildungskosten (Normansatz)
 Sekundarstufe II
 1
 
-Medizinische Praxisassistentin/
-Medizinischer Praxisassistent (MPA) EFZ
+Praktika in den Gesundheitsberufen
+Nr. 1–6 gemäss Anhang 1 im Rahmen der
+Validierung von Bildungsleistungen
 
-31.6
+Gemäss Anhang 1 Nr. 1–6
 
-Fr. 155.30
+Anzahl effektive
+Praktikumswochen 2
 
+Höhere Fachschule HF (Tertiärstufe)
 2
 
-MPA mit BM EFZ
-
-24.4
-
-Fr. 378.70
-
-3
-
-MPA Erwachsene
-
-34.3
-
-4
-
-Praktika in den Gesundheitsberufen
-Nr. 1–6 gemäss Anhang 1 sowie Nr. 1–3
-gemäss Anhang 2 im Rahmen der
-Validierung von Bildungsleistungen
+Dipl. Aktivierungsfachfrau HF /
+Dipl. Aktivierungsfachmann HF
 
 Anzahl effektive
 Praktikumswochen 2
 
 1.0
 
-Fr. 87.00
-Gemäss Anhang 1 Nr. 1–6 bzw. Anhang 2 Nr. 1–3
-
-Höhere Fachschule HF (Tertiärstufe)
-5
-
-Dipl. Aktivierungsfachfrau HF /
-Dipl. Aktivierungsfachmann HF
-
-Anzahl effektive
-Praktikumswochen1
-1.0
-
-6
-
 Fr. 300.00
 
-Dipl. Sozialpädagogin HF /
-Dipl. Sozialpädagoge HF
-
 Fachhochschule FH (Tertiärstufe)
-7
+3
+
+4
 
 Logopädin FH (BA) /
+
+1.0
+
 Logopäde FH (BA)
 
 Anzahl effektive
-Praktikumswochen1
+Praktikumswochen 2
+
+Pflegeexpertin / Pflegeexperte Advanced
+Practice Nurse (APN) FH (MSc)
+
+Anzahl effektive
+Praktikumswochen 2 und 3
 
 1.0
+
 Fr. 300.00
-
-8
-
-Sozialpädagogin FH (BA/BSc) /
-Sozialpädagoge FH (BA/BSc)
+Fr. 225.00
 
 1
-2
 
-Anhang 2 zur Verordnung zum Gesundheitsgesetz (GesV) vom 11. November 2009 (SAR 301.111)
-Effektiv im Betrieb des Leistungserbringers verbrachte Ausbildungszeit, d.h. insbesondere ohne Ferientage sowie ohne Schul- und Kurstage.
+Anhang 2 zur Verordnung zum Gesundheitsgesetz (GesV) vom 11. November 2009 (SAR 301.111).
+Effektiv im Betrieb des Leistungserbringers verbrachte Ausbildungszeit, d.h. insbesondere ohne Ferientage sowie ohne Schul- und Kurstage. Trainings- und Transfertage (Lernbereich Praxis) gemäss Rahmenlehrplan für
+Bildungsgänge der höheren Fachschulen "Pflege" können die Studierenden auch ausserhalb des eigenen Ausbildungsbetriebs absolvieren. Solche ausserhalb des Betriebs absolvierte Trainings- und Transfertage werden ebenfalls
+als betriebliche Ausbildungszeit anerkannt.
+3
+Maximal 10 Praktikumswochen anrechenbar.
+2
 
 1
 
@@ -2031,5 +2056,100 @@ Total
 Anhang 3 zur Verordnung zum Gesundheitsgesetz (GesV) vom 11. November 2009
 (SAR 301.111)
 Inklusive ambulante Pflegeeinrichtungen mit dem Angebot von Tages- oder Nachtstrukturen
+
+1
+
+301.111
+Anhang 4 1 (Stand 1. Januar 2026)
+Nicht formalisierte Ausbildungsleistung (nfA); anrechenbare Ausbildungspunkte
+Nr.
+
+Nicht formalisierte Ausbildungsleistung 2
+
+Dauer
+
+Ausbildungspunkte 3
+
+1
+
+Schnuppertag (Einblickstag)
+
+1 Tag
+
+30 Punkte pro Tag und Person
+(max. 3 Tage pro Person)
+
+2
+
+Eignungspraktikum Pflegestudiengang HF 4
+
+2 Tage
+
+30 Punkte pro Tag und Person
+(max. 2 Tage pro Person)
+
+3
+
+Selektionspraktikum Assistentin / Assistent Gesundheit und Soziales EBA 5
+
+2 Tage
+
+Fachfrau / Fachmann Gesundheit (FaGe) EFZ 6
+
+30 Punkte pro Tag und Person
+(max. 2 Tage pro Person)
+
+Fachfrau / Fachmann Betreuung Fachrichtung Betagtenbetreuung (FaBe) EFZ
+4
+
+Berufswahlpraktikum 7
+
+2 bis 5 Tage
+
+30 Punkte pro Tag und Person
+(mind. 2 bis max. 5 Tage pro Person)
+
+5
+
+Berufspraktikum Fachmaturität 8 Fachrichtung Gesundheit 9
+
+24 Wochen
+
+150 Punkte pro Woche und Person
+
+6
+
+Aargauische Berufsschau
+
+6 Tage 10
+
+Dienstag bis Freitag:
+30 Punkte pro Tag und teilnehmende
+bzw. gestellte Person (max. 360 Punkte pro Betrieb)
+Samstag und Sonntag:
+40 Punkte pro Tag und teilnehmende bzw. gestellte Person
+(max. 160 Punkte pro Betrieb)
+
+1
+
+Anhang 4 zur Verordnung zum Gesundheitsgesetz (GesV) vom 11. November 2009 (SAR 301.111).
+Die Soll-Ausbildungspunkte der Gesundheitsberufe im Bereich der Pflege und Betreuung gemäss Nummer 1–7 und 12 im Anhang 1 zur GesV werden pauschal um 5 % erhöht (vgl. § 29b Abs. 2 und 3 GesV).
+3
+Die nfA der Berufsgruppe Pflege und Betreuung wird nur Betrieben angerechnet, die ihrer Ausbildungspflicht nachkommen und selbst ausbilden.
+4
+Bestandteil der Eignungsabklärung zur Aufnahme in den Pflegestudiengang HF an der höheren Fachschule Gesundheit und Soziales (HFGS) Aarau.
+5
+Eidgenössisches Berufsattest (EBA).
+6
+Eidgenössisches Fähigkeitszeugnis (EFZ).
+7
+Schülerinnen und Schüler der Sekundarstufe l.
+8
+Fachmaturität (FMS).
+9
+Inklusive Einführungswoche der Organisation der Arbeitswelt Gesundheit und Soziales Aargau AG.
+10
+Alle zwei Jahre.
+2
 
 1
