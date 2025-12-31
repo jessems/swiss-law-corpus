@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "730.110"
 title: "Regolamento di applicazione della legge sulle commesse pubbliche e del concordato intercantonale sugli appalti pubblici"
 lang: "it"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254083/it"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258342/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22459"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Regolamento
 di applicazione della legge sulle commesse pubbliche e del concordato
 intercantonale sugli appalti pubblici
 (RLCPubb/CIAP)1
-del 12 settembre 2006 (stato 1° luglio 2025)
+del 12 settembre 2006 (stato 1° gennaio 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sulle commesse pubbliche del 20 febbraio 2001 e l’art. 2 del decreto legislativo
@@ -311,20 +311,21 @@ non rispondere a determinate domande, motivandolo.
 3Se necessario, il committente può prorogare il periodo utile per la presentazione dell’offerta, una
 sola volta e per un massimo di 60 giorni, nelle forme previste per la pubblicazione del bando.
 Rapporto sulle procedure su invito e per incarico diretto e pubblicazione
-Art. 1320 1Al momento della delibera, i committenti tenuti alla pubblicazione redigono una
-decisione, che motivi la scelta della procedura, per ogni commessa aggiudicata mediante incarico
-diretto o invito di importo superiore a 5’000 franchi (IVA esclusa).
-2La pubblicazione annuale della lista delle commesse aggiudicate con decisione cresciuta in
-giudicato deve contenere le seguenti informazioni:
+Art. 1320 1Al momento della delibera, i committenti redigono una decisione, che motivi la scelta
+della procedura, per ogni commessa aggiudicata mediante incarico diretto o invito di importo
+superiore a 5'000 franchi (IVA esclusa).
+2La lista annuale delle commesse aggiudicate con decisione cresciuta in giudicato deve contenere
+le seguenti informazioni:
 a) nome del committente;
 b) data dell’aggiudicazione;
-c) oggetto e entità della commessa;
-d) genere di commessa (edile, di fornitura, di servizio);
+c) oggetto ed entità della commessa;
+d) genere di commessa (edile principale o secondario, fornitura, servizio);
 e) genere di procedura applicata e base legale dell’incarico diretto o dell’invito;
 f) nome dell’aggiudicatario, suo domicilio o sede;
 g) importo deliberato.
-3La pubblicazione avviene sui siti internet del Cantone e dei Comuni in formato elettronico (Excel o
-equivalente) che permetta l’ordinamento personalizzato delle informazioni di cui al cpv. 2.
+3La lista va messa a disposizione in formato elettronico (Excel o equivalente) che permetta
+l’ordinamento personalizzato delle informazioni di cui al cpv. 2.
+4Per i soggetti obbligati alla pubblicazione, la stessa avviene sul proprio sito internet.
 Appalto generale e appalto totale
 Art. 13a21 1L’appalto generale e l’appalto totale sono ammessi solo a titolo eccezionale per
 prestazioni di importanza rilevante, per motivi tecnici e organizzativi, e previa autorizzazione del
@@ -339,8 +340,8 @@ diversa disposizione del bando, alle pertinenti norme della categoria profession
 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedente modifica: BU 2012,
 354.
 19 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
-20 Art. modificato dal R 6.11.2019; in vigore dal 1.1.2020 - BU 2019, 376; precedenti modifiche: BU 2003,
-292; BU 2006, 457; BU 2007, 732; BU 2008, 685; BU 2009, 548; BU 2010, 424.
+20 Art. modificato dal R 25.6.2025; in vigore dal 1.1.2026 - BU 2025, 140; precedenti modifiche: BU 2003,
+292; BU 2006, 457; BU 2007, 732; BU 2008, 685; BU 2009, 548; BU 2010, 424; BU 2019, 376.
 21 Art. introdotto dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
 22 Art. introdotto dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
 18
@@ -348,6 +349,7 @@ Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; preceden
 5
 
 730.110
+
 Incarico diretto e incarico diretto con più offerte
 Art. 13c23 1Nell’incarico diretto con più offerte, il committente può sollecitare, una per volta o
 contemporaneamente, fino a un massimo di tre offerte. L’aggiudicazione avviene con l’accettazione.
@@ -392,8 +394,7 @@ Capitolo IV
 Offerente
 
 Idoneità degli offerenti
-Art. 3433 1Gli offerenti devono essere iscritti nel rispettivo albo o registro professionale, se
-obbligatorio per l’esecuzione della prestazione.34
+
 Art. introdotto dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
 Cpv. modificato dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
 25 Art. modificato dal R 31.5.2023; in vigore dal 2.6.2023 - BU 2023, 192; precedente modifica: BU 2019,
@@ -405,14 +406,14 @@ Cpv. modificato dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
 30 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
 31 Capitolo abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
 32 Art. abrogati dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
-33 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedenti modifiche: BU 2009,
-157 e 208; BU 2015, 381.
 23
 24
 
 6
 
 730.110
+Art. 3433 1Gli offerenti devono essere iscritti nel rispettivo albo o registro professionale, se
+obbligatorio per l’esecuzione della prestazione.34
 2In assenza di albi o registri professionali obbligatori, l’offerente deve possedere qualifiche almeno
 corrispondenti al relativo attestato federale di capacità (AFC) oppure al titolo necessario nello
 specifico ramo professionale per l’esecuzione della prestazione. Laddove non esistessero questi
@@ -433,7 +434,6 @@ svizzero.36
 5Gli offerenti con titoli esteri sono tenuti a dimostrare il rispetto dei requisiti del presente articolo
 tramite attestazione ufficiale riconosciuta.
 6I documenti di idoneità devono essere allegati all’offerta.
-
 Preimplicazione
 Art. 3537 1Gli offerenti che hanno partecipato alla preparazione della commessa non sono
 autorizzati a presentare un’offerta se il vantaggio concorrenziale che ne hanno tratto non può essere
@@ -460,23 +460,27 @@ commesse pubbliche.
 2La richiesta di ricusa deve essere presentata immediatamente dopo la scoperta del motivo di
 ricusa.
 3Sulle richieste di ricusa statuisce il committente, con l’esclusione della persona interessata.
-4Nei concorsi e nei mandati di studio in parallelo, il committente può prevedere nel bando
-l’esclusione dalla procedura di aggiudicazione degli offerenti che presentano un motivo di ricusa in
-relazione a un membro della giuria.39
-Consorzio
-Cpv. modificato dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
-Cpv. modificato dal R 31.5.2023; in vigore dal 2.6.2023 - BU 2023, 192; precedente modifica: BU 2022,
+
+Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedenti modifiche: BU 2009,
+157 e 208; BU 2015, 381.
+34 Cpv. modificato dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
+35 Cpv. modificato dal R 31.5.2023; in vigore dal 2.6.2023 - BU 2023, 192; precedente modifica: BU 2022,
 31.
 36 Cpv. introdotto dal R 31.5.2023; in vigore dal 2.6.2023 - BU 2023, 192.
 37 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
 38 Art. introdotto dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
-39 Cpv. introdotto dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
-34
-35
+33
 
 7
 
 730.110
+4Nei
+
+concorsi e nei mandati di studio in parallelo, il committente può prevedere nel bando
+l’esclusione dalla procedura di aggiudicazione degli offerenti che presentano un motivo di ricusa in
+relazione a un membro della giuria.39
+
+Consorzio
 Art. 3640 1Le prove della costituzione del consorzio e l’indicazione delle persone fisiche o
 giuridiche che lo costituiscono devono essere prodotti contestualmente all’inoltro dell’offerta.
 2La partecipazione a più consorzi con un ruolo non manifestamente subalterno deve essere
@@ -523,13 +527,7 @@ g) Imposte sul valore aggiunto (IVA);
 h) Pensionamento anticipato (PEAN);
 i)
 Contributi professionali.
-2Il rispetto di un contratto collettivo di lavoro, di un contratto nazionale mantello o di un contratto
-normale di lavoro, deve essere comprovato con l’attestazione del competente organo di vigilanza,
-del cantone di domicilio o sede. La prova dell’equivalenza con i contratti non decretati di
-obbligatorietà generale è a carico dell’offerente.
-3Deve essere prodotta anche l’autocertificazione, quale documento di portata giuridica accresciuta
-ai sensi dell’art. 110 cpv. 4 del Codice penale svizzero, del rispetto della parità di trattamento tra
-uomo e donna.
+Cpv. introdotto dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedenti modifiche: BU 2012,
 106 e 354.
 41 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218 e 377 e BU 2021, 142; precedente
@@ -539,17 +537,24 @@ dal 30.4.2021 - BU 2019, 218 e 377 e BU 2021, 142.
 43 Art. abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
 44 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedente modifica: BU 2016,
 383.
+39
 40
 
 8
 
 730.110
+2Il rispetto di un contratto collettivo di lavoro, di un contratto nazionale mantello o di un contratto
+
+normale di lavoro, deve essere comprovato con l’attestazione del competente organo di vigilanza,
+del cantone di domicilio o sede. La prova dell’equivalenza con i contratti non decretati di
+obbligatorietà generale è a carico dell’offerente.
+3Deve essere prodotta anche l’autocertificazione, quale documento di portata giuridica accresciuta
+ai sensi dell’art. 110 cpv. 4 del Codice penale svizzero, del rispetto della parità di trattamento tra
+uomo e donna.
 4Le dichiarazioni sono valide per 6 mesi a contare dal giorno determinante per il loro emittente.
 5Le dilazioni di pagamento degli oneri sociali e delle imposte non sono ammesse e comportano
-
 l’esclusione dell’offerta.
 6Il concorrente, su richiesta del committente, deve comprovare di non trovarsi in una procedura di
-
 fallimento, di liquidazione, di cessazione di attività, di concordato, secondo la legislazione Svizzera,
 presentando un certificato rilasciato dall’ufficio di esecuzione e fallimenti in cui ha sede la ditta.
 7Per i concorrenti con domicilio o sede in uno Stato estero si applica inoltre l’art. 7a.
@@ -589,12 +594,6 @@ pianificazione e statistica, nel rispetto delle disposizioni concernenti la prot
 Consultazione del Portale offerenti e tassa
 Art. 39c49 1La consultazione del portale, limitatamente alla valutazione d’idoneità degli offerenti che
 lo utilizzano, è pubblica e gratuita.
-2L’offerente che fa uso del portale è soggetto a una tassa annua di 200 franchi, da versare
-anticipatamente.50
-3L’abilitazione alla valutazione dell’idoneità da parte di soggetti esterni all’Amministrazione
-cantonale è soggetta alla partecipazione ai costi.
-Capitolo V
-Offerte
 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedente modifica: BU 2016,
 383.
 46 Cpv. modificato dal R 25.6.2025; in vigore dal 1.7.2025 - BU 2025, 141; precedente modifica: BU 2022,
@@ -602,13 +601,18 @@ Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; preceden
 47 Cpv. modificato dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
 48 Art. introdotto dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
 49 Art. introdotto dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
-50 Cpv. reintrodotto dal R 2.2.2022; in vigore dal 1.11.2022 - BU 2022, 31 e 236.
 45
 
 9
 
 730.110
+2L’offerente che fa uso del portale è soggetto a una tassa annua di 200 franchi, da versare
+anticipatamente.50
+3L’abilitazione alla valutazione dell’idoneità da parte di soggetti esterni all’Amministrazione
+cantonale è soggetta alla partecipazione ai costi.
 
+Capitolo V
+Offerte
 Contenuto e verifica dell’offerta
 Art. 4051 1L’offerta, allestita in forma scritta, chiara ed univoca, deve essere compilata in ogni sua
 parte.
@@ -649,14 +653,9 @@ contemporanea e alla presenza del committente o di un suo rappresentante.58
 2Nelle procedure su invito la partecipazione all’apertura è limitata agli invitati.
 3Il committente verbalizza l’oggetto dell’offerta, l’ora, il nome del rappresentante del committente,
 delle altre persone presenti e quello degli offerenti, gli importi delle offerte, l’importo dell’eventuale
-preventivo di riferimento annunciato nel bando, eventuali totali parziali dei lotti, eventuali varianti
-delle offerte e le irregolarità già manifestatesi al momento dell’apertura.
-Varianti
-Art. 4659 1La presentazione di varianti è ammessa solo se consentita dal bando e quale alternativa
-all’offerta di base, la cui presentazione resta obbligatoria.
-2Il committente non è tenuto ad entrare in materia della variante.
+Cpv. reintrodotto dal R 2.2.2022; in vigore dal 1.11.2022 - BU 2022, 31 e 236.
 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
-Cpv. modificato dal R 25.5.2022; in vigore dal 1.6.2022 - BU 2022, 135.
+52 Cpv. modificato dal R 25.5.2022; in vigore dal 1.6.2022 - BU 2022, 135.
 53 Art. abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedenti modifiche: BU 2012,
 106 e 354.
 54 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
@@ -664,13 +663,18 @@ Cpv. modificato dal R 25.5.2022; in vigore dal 1.6.2022 - BU 2022, 135.
 56 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
 57 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
 58 Cpv. modificato dal R 2.2.2022; in vigore dal 1.3.2022 - BU 2022, 31.
-59 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
+50
 51
-52
 
 10
 
 730.110
+preventivo di riferimento annunciato nel bando, eventuali totali parziali dei lotti, eventuali varianti
+delle offerte e le irregolarità già manifestatesi al momento dell’apertura.
+Varianti
+Art. 4659 1La presentazione di varianti è ammessa solo se consentita dal bando e quale alternativa
+all’offerta di base, la cui presentazione resta obbligatoria.
+2Il committente non è tenuto ad entrare in materia della variante.
 Art. 47
 
 …60
@@ -713,6 +717,21 @@ d) le offerte presentate non sono economicamente sostenibili oppure superano il 
 riferimento annunciato nel bando o, per gli enti pubblici, i crediti allocati;
 e) esistono indizi sufficienti di accordi in materia di concorrenza tra gli offerenti;
 f) si rende necessaria una modifica sostanziale delle prestazioni richieste.
+
+Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
+Art. abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
+61 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
+62 Capitolo abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
+63 Art. abrogati dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
+64 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
+65 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
+66 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
+59
+60
+
+11
+
+730.110
 Art. 56-57
 
 …67
@@ -722,22 +741,6 @@ Contratto e sue condizioni
 Conclusione del contratto
 Art. 5868 Il contratto deve essere stipulato in forma scritta, riservata l’eccezione di cui all’art. 13c
 cpv. 2.
-Art. abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
-Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
-62 Capitolo abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
-63 Art. abrogati dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
-64 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
-65 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
-66 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
-67 Art. abrogati dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
-68 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
-60
-61
-
-11
-
-730.110
-
 Pagamenti
 Art. 5969 1Il pagamento della mercede deve avvenire in valuta, e di regola in CHF (franchi
 svizzeri).
@@ -775,6 +778,22 @@ ed ai soggetti alla legge.
 3L’UVCP assicura la formazione generale, tramite la pubblicazione di direttive, schede informative,
 circolari e raccomandazioni. Organizza inoltre corsi base e di aggiornamento.
 Pubblicazione delle decisioni di esclusione
+
+Art. abrogati dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
+Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
+69 Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354.
+70 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedente modifica: BU 2016,
+383.
+71 Art. abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedente modifica: BU 2016,
+383.
+72 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedente modifica: BU 2016,
+383.
+67
+68
+
+12
+
+730.110
 Art. 6273 Le decisioni cresciute in giudicato di esclusione dalla partecipazione a commesse
 pubbliche ai sensi dell’art. 45a della legge sono comunicate tramite pubblicazione sul Foglio ufficiale
 (FU) e, per la durata del periodo della sospensione, sul sito internet dell’autorità di vigilanza.
@@ -785,22 +804,6 @@ Art. 63
 …74
 
 Archiviazione
-Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354.
-Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedente modifica: BU 2016,
-383.
-71 Art. abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedente modifica: BU 2016,
-383.
-72 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedente modifica: BU 2016,
-383.
-73 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedente modifica: BU 2011,
-103.
-74 Art. abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
-69
-70
-
-12
-
-730.110
 Art. 6475 1È ammessa la conservazione anche in forma esclusivamente elettronica.
 2L’autorità di vigilanza ha sempre diritto di ottenerne la trasmissione gratuita.
 Art. 64a
@@ -835,6 +838,21 @@ Cliniche private
 Servizi di soccorso pre-ospedaliero (ambulanze)
 Istituti per anziani finanziati per l’intera gestione
 Istituti per anziani finanziati per il costo residuo delle cure sottoposte alla legge federale
+73 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedente modifica: BU 2011,
+103.
+74 Art. abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
+75 Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedente modifica: BU 2013,
+437.
+76 Art. abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedenti modifiche: BU 2009,
+157; BU 2013, 437; BU 2015, 137.
+77 Entrata in vigore: 15 settembre 2006 - BU 2006, 326.
+78 Allegato modificato dal R 31.5.2023; in vigore dal 2.6.2023 - BU 2023, 192; precedenti modifiche: BU
+2019, 218; BU 2022, 31.
+
+13
+
+730.110
+Committenti
 sull’assicurazione malattie del 18 marzo 1994 (LAMal)
 Istituti per invalidi finanziati con contratto di prestazione ai sensi della legge sull’integrazione
 sociale e professionale degli invalidi del 14 marzo 1979
@@ -847,19 +865,6 @@ Infermieri indipendenti finanziati con contratto di prestazione ai sensi della l
 sull’assistenza e cura a domicilio del 30 novembre 2010 (LACD)
 Servizi d’appoggio riconosciuti ai sensi della legge sull’assistenza e cura a domicilio del 30
 novembre 2010 (LACD); servizi di trasporto, servizi per anziani, servizi per ammalati, servizi
-Art. modificato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedente modifica: BU 2013,
-437.
-76 Art. abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218; precedenti modifiche: BU 2009,
-157; BU 2013, 437; BU 2015, 137.
-77 Entrata in vigore: 15 settembre 2006 - BU 2006, 326.
-78 Allegato modificato dal R 31.5.2023; in vigore dal 2.6.2023 - BU 2023, 192; precedenti modifiche: BU
-2019, 218; BU 2022, 31.
-75
-
-13
-
-730.110
-Committenti
 per invalidi, servizi per alcolisti
 Centri educativi minorili
 Asili nido di protezione
@@ -893,6 +898,16 @@ Leggi
 Decreti legislativi che concedono sussidi o ne prevedono la concessione
 DECS
 Legge sull’orientamento scolastico e professionale e sulla formazione professionale e continua
+Allegati abrogati dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
+Allegato modificato dal R 24.1.2024; in vigore dal 1.1.2024 - BU 2024, 24; precedenti modifiche: BU
+2019, 218; BU 2023, 192.
+79
+80
+
+14
+
+730.110
+Leggi
 del 4 febbraio 1998 (Lorform)
 Legge sul sostegno alla cultura del 16 dicembre 2013 e regolamento della legge sul sostegno
 alla cultura del 16 dicembre 2014
@@ -905,16 +920,6 @@ DFE
 Legge federale sull’assicurazione obbligatoria contro la disoccupazione e l’indennità per
 insolvenza del 25 giugno 1982 (LADI) e ordinanza sull’assicurazione obbligatoria contro la
 disoccupazione e l’indennità per insolvenza del 31 agosto 1983 (OADI)
-Allegati abrogati dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
-Allegato modificato dal R 24.1.2024; in vigore dal 1.1.2024 - BU 2024, 24; precedenti modifiche: BU
-2019, 218; BU 2023, 192.
-79
-80
-
-14
-
-730.110
-Leggi
 Legge sul raggruppamento e la permuta dei terreni del 23 novembre 1970 e regolamento della
 legge sul raggruppamento e la permuta dei terreni del 20 giugno 2012
 Legge sul rilancio dell’occupazione e sul sostegno ai disoccupati del 13 ottobre 1997 (L-rilocc)
@@ -953,6 +958,10 @@ Legge sul finanziamento della rinaturazione dei corsi d’acqua e delle rive lac
 2005
 Legge cantonale sull’energia dell’8 febbraio 1994 (Len)
 Legge d’applicazione della legge federale contro l’inquinamento delle acque del 2 aprile 1975
+15
+
+730.110
+
 Committenti assoggettati ai sensi dell’art. 2 lett. c della legge
 Allegato 381
 Lista esemplificativa dei committenti assoggettati ai sensi dell’art. 2 lett. c della legge (committenti,
@@ -962,15 +971,6 @@ riservato l’assoggettamento ad altro titolo.
 Committenti al beneficio di concessioni
 Impianti turistici e di risalita (ferrovie, funicolari, filovie, funivie, teleferiche e sciovie)
 Esempi:
-Allegato modificato dal R 31.5.2023; in vigore dal 2.6.2023 - BU 2023, 192; precedente modifica: BU
-2019, 218.
-
-81
-
-15
-
-730.110
-Committenti al beneficio di concessioni
 – Bosco Gurin (impianti di risalita)
 – Società Funicolare Locarno - Madonna del Sasso SA (FLMS)
 Autolinee e trasporti pubblici
@@ -984,10 +984,11 @@ Esempi:
 Aziende che esercitano nel settore delle telecomunicazioni
 Allegato 4
 
-82
-
-16
-
 …82
 
-Allegato abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
+Allegato modificato dal R 31.5.2023; in vigore dal 2.6.2023 - BU 2023, 192; precedente modifica: BU
+2019, 218.
+82 Allegato abrogato dal R 12.6.2019; in vigore dal 1.1.2020 - BU 2019, 218.
+81
+
+16
