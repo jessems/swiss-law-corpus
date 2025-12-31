@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.21"
 title: "Verordnung über die sozialen Leistungsangebote"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253885/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257040/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33702"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les programmes d’action sociale (OPASoc)
-du 24.11.2021 (état au 01.01.2025)
+du 24.11.2021 (état au 01.01.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 8, alinéa 3, l’article 16, alinéa 2, l’article 19, alinéa 3, l’article 20, alinéa 3, l’article 29, alinéa 2, l’article 80, alinéa 3, l’article 83, alinéa 4, l’article 84, alinéa 4, l’article 85, alinéa 5, l’article 89, alinéa 2, l’article 92, alinéa 2,
@@ -277,35 +277,26 @@ CHF 0.00 par jour
 b
 Degré de soins 2
 CHF 0.00 par jour
-c
-Degré de soins 3
-CHF 6.95 par jour
-d
-Degré de soins 4
-CHF 20.85 par jour
-e
-Degré de soins 5
-CHF 34.75 par jour
-f
-Degré de soins 6
-CHF 48.65 par jour
-g
-Degré de soins 7
-CHF 62.55 par jour
-h
-Degré de soins 8
-CHF 76.45 par jour
-i
-Degré de soins 9
-CHF 90.35 par jour
-k
-Degré de soins 10
-CHF 104.25 par jour
-l
-Degré de soins 11
-CHF 118.15 par jour
-m Degré de soins 12
-CHF 132.05 par jour
+c * Degré de soins 3
+CHF 7.45 par jour
+d * Degré de soins 4
+CHF 21.55 par jour
+e * Degré de soins 5
+CHF 35.65 par jour
+f * Degré de soins 6
+CHF 49.75 par jour
+g * Degré de soins 7
+CHF 63.85 par jour
+h * Degré de soins 8
+CHF 77.95 par jour
+i * Degré de soins 9
+CHF 92.05 par jour
+k * Degré de soins 10
+CHF 106.15 par jour
+l * Degré de soins 11
+CHF 120.25 par jour
+m * Degré de soins 12
+CHF 134.35 par jour
 3
 En cas de recours à des soins résidentiels dans un autre canton, l’Office de la
 santé rémunère les coûts conformément à l’article 25a, alinéa 5 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)2).
@@ -550,28 +541,28 @@ a
 
 Services de maintien à domicile déterminants
 1. * Évaluation, conseils et coordination:
+CHF 24.80 par heure
 2. * Examens et traitements:
+CHF 39.30 par heure
 3. * Soins de base:
+CHF 41.30 par heure
+4. * Soins de base fournis par des proches employés par ces services:
+CHF 14.50 par heure
 b * Infirmières et infirmiers exerçant à titre indépendant
 1. * Évaluation, conseils et coordination:
+CHF 18.80 par heure
 2. * Examens et traitements:
+CHF 33.30 par heure
 3. * Soins de base:
+CHF 35.80 par heure
 c
 Prestataires proposant des appartements protégés
 1. * Évaluation, conseils et coordination:
+CHF 12.60 par heure
 2. * Examens et traitements:
+CHF 27.10 par heure
 3. * Soins de base:
-
-CHF 37.90 par heure
-CHF 38.10 par heure
-CHF 40.50 par heure
-CHF 31.10 par heure
-CHF 32.20 par heure
-CHF 35.00 par heure
-CHF 25.60 par heure
-CHF 25.90 par heure
-CHF 28.20 par heure
-
+CHF 29.10 par heure
 Art. 30 Autres rétributions
 1
 En complément au financement des coûts résiduels selon l’article 29, les partenaires contractuels mandatés par le canton pour garantir la couverture des
@@ -586,33 +577,35 @@ Les coûts normatifs supplémentaires définis pour la fourniture de l’ensembl
 des prestations prévues à l’article 27 s’élèvent aux montants suivants pour les
 soins avant déduction de la participation de la patientèle:
 1. * Évaluation, conseils et coordination:
-CHF 5.80 par heure
+CHF 3.60 par heure
 2. * Examens et traitements:
-CHF 3.50 par heure
+CHF 3.70 par heure
 3. * Soins de base:
-CHF 2.00 par heure
+CHF 2.20 par heure
 3
 Les services de maintien à domicile bénéficiant d’un contrat de prestations se
 voient donc allouer au total l’indemnisation suivante pour les soins:
 1. * Évaluation, conseils et coordination:
-CHF 43.70 par heure
+CHF 28.40 par heure
 2. * Examens et traitements:
-CHF 41.60 par heure
+CHF 43.00 par heure
 3. * Soins de base:
-CHF 42.50 par heure
-4
-Les coûts normatifs pour l’indemnité de déplacement accordée aux partenaires contractuels s’élèvent aux montants suivants:
-a
-
-frais matériels effectifs: 0,70 franc par kilomètre (max. 5 km par heure de
-soins selon l’OPAS en moyenne trimestrielle);
+CHF 43.50 par heure
+4. * Soins de base fournis par des proches employés par ces services: CHF
+14.50 par heure
 
 860.21
 
 12
 
-b
+4
 
+Les coûts normatifs pour l’indemnité de déplacement accordée aux partenaires contractuels s’élèvent aux montants suivants:
+a
+
+frais matériels effectifs: 0,70 franc par kilomètre (max. 5 km par heure de
+soins selon l’OPAS en moyenne trimestrielle);
+b
 frais effectifs de personnel: 0,726 franc par minute (max. 15 min. par
 heure de soins selon l’OPAS en moyenne trimestrielle).
 5
@@ -647,21 +640,22 @@ le calcul de la densité de l’offre et des services selon l’article 22.
 De plus, ils lui communiquent périodiquement et séparément les informations
 suivantes:
 a
+b
+c
+d
 
 coûts des soins par catégorie de prestations selon l’article 7, alinéa 2
 OPAS,
-b
 part à la charge des assureurs-maladie,
-c
 part à la charge du canton découlant du financement résiduel selon l’article 29,
-d
 participation des bénéficiaires.
-3
-L’Office de la santé fixe la périodicité de chaque remise de données.
 
 13
+3
 
 860.21
+
+L’Office de la santé fixe la périodicité de chaque remise de données.
 
 3 Autorisation et surveillance
 3.1 Généralités
@@ -2004,6 +1998,41 @@ Décision
 16.10.2024
 16.10.2024
 16.10.2024
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+12.11.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
 
 36
 Entrée en vigueur
@@ -2016,6 +2045,41 @@ Entrée en vigueur
 01.01.2025
 01.01.2025
 01.01.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Elément
 
@@ -2032,6 +2096,41 @@ Art. 30 al. 2, 2.
 Art. 30 al. 3, 1.
 Art. 30 al. 3, 2.
 Art. 30 al. 3, 3.
+Art. 15 al. 2, c
+Art. 15 al. 2, d
+Art. 15 al. 2, e
+Art. 15 al. 2, f
+Art. 15 al. 2, g
+Art. 15 al. 2, h
+Art. 15 al. 2, i
+Art. 15 al. 2, k
+Art. 15 al. 2, l
+Art. 15 al. 2, m
+Art. 29 al. 3, a, 1.
+Art. 29 al. 3, a, 2.
+Art. 29 al. 3, a, 3.
+Art. 29 al. 3, a, 4.
+Art. 29 al. 3, b, 1.
+Art. 29 al. 3, b, 2.
+Art. 29 al. 3, b, 3.
+Art. 29 al. 3, c, 1.
+Art. 29 al. 3, c, 2.
+Art. 29 al. 3, c, 3.
+Art. 30 al. 2, 1.
+Art. 30 al. 2, 2.
+Art. 30 al. 2, 3.
+Art. 30 al. 3, 1.
+Art. 30 al. 3, 2.
+Art. 30 al. 3, 3.
+Art. 30 al. 3, 4.
+Art. 15 al. 2, c
+Art. 15 al. 2, d
+Art. 15 al. 2, e
+Art. 15 al. 2, f
+Art. 15 al. 2, g
+Art. 15 al. 2, h
+Art. 15 al. 2, i
+Art. 15 al. 2, k
 
 modifié
 modifié
@@ -2042,6 +2141,41 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 24-046
 24-046
@@ -2052,10 +2186,70 @@ modifié
 24-046
 24-046
 24-046
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-095
+25-135
+25-135
+25-135
+25-135
+25-135
+25-135
+25-135
+25-135
 
 37
+Décision
+10.12.2025
+10.12.2025
 
 860.21
+Entrée en vigueur
+01.01.2026
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 15 al. 2, l
+Art. 15 al. 2, m
+
+modifié
+modifié
+
+25-135
+25-135
+
+860.21
+
+38
 
 Tableau des modifications par disposition
 Elément
@@ -2064,129 +2258,129 @@ Décision
 
 Texte législatif
 Art. 15 al. 2
+Art. 15 al. 2, c
+Art. 15 al. 2, c
+Art. 15 al. 2, d
+Art. 15 al. 2, d
+Art. 15 al. 2, e
+Art. 15 al. 2, e
+Art. 15 al. 2, f
+Art. 15 al. 2, f
+Art. 15 al. 2, g
+Art. 15 al. 2, g
+Art. 15 al. 2, h
+Art. 15 al. 2, h
+Art. 15 al. 2, i
+Art. 15 al. 2, i
+Art. 15 al. 2, k
+Art. 15 al. 2, k
+Art. 15 al. 2, l
+Art. 15 al. 2, l
+Art. 15 al. 2, m
+Art. 15 al. 2, m
+Art. 29 al. 3, a, 1.
 Art. 29 al. 3, a, 1.
 Art. 29 al. 3, a, 1.
 Art. 29 al. 3, a, 1.
 Art. 29 al. 3, a, 2.
 Art. 29 al. 3, a, 2.
 Art. 29 al. 3, a, 2.
+Art. 29 al. 3, a, 2.
 Art. 29 al. 3, a, 3.
 Art. 29 al. 3, a, 3.
 Art. 29 al. 3, a, 3.
+Art. 29 al. 3, a, 3.
+Art. 29 al. 3, a, 4.
 Art. 29 al. 3, b
 Art. 29 al. 3, b, 1.
 Art. 29 al. 3, b, 1.
 Art. 29 al. 3, b, 1.
+Art. 29 al. 3, b, 1.
 Art. 29 al. 3, b, 2.
-Art. 29 al. 3, b, 2.
-Art. 29 al. 3, b, 2.
-Art. 29 al. 3, b, 3.
-Art. 29 al. 3, b, 3.
-Art. 29 al. 3, b, 3.
-Art. 29 al. 3, c, 1.
-Art. 29 al. 3, c, 1.
-Art. 29 al. 3, c, 1.
-Art. 29 al. 3, c, 2.
-Art. 29 al. 3, c, 2.
-Art. 29 al. 3, c, 2.
-Art. 29 al. 3, c, 3.
-Art. 29 al. 3, c, 3.
-Art. 29 al. 3, c, 3.
-Art. 30 al. 2, 1.
-Art. 30 al. 2, 1.
-Art. 30 al. 2, 2.
-Art. 30 al. 2, 2.
-Art. 30 al. 2, 2.
-Art. 30 al. 2, 3.
-Art. 30 al. 2, 3.
-Art. 30 al. 3, 1.
-Art. 30 al. 3, 1.
-Art. 30 al. 3, 1.
-Art. 30 al. 3, 2.
 
 24.11.2021
 16.10.2024
+12.11.2025
+10.12.2025
+12.11.2025
+10.12.2025
+12.11.2025
+10.12.2025
+12.11.2025
+10.12.2025
+12.11.2025
+10.12.2025
+12.11.2025
+10.12.2025
+12.11.2025
+10.12.2025
+12.11.2025
+10.12.2025
+12.11.2025
+10.12.2025
+12.11.2025
+10.12.2025
 19.10.2022
 25.10.2023
 16.10.2024
+12.11.2025
 19.10.2022
 25.10.2023
 16.10.2024
+12.11.2025
 19.10.2022
 25.10.2023
 16.10.2024
-25.10.2023
-19.10.2022
-25.10.2023
-16.10.2024
-19.10.2022
-25.10.2023
-16.10.2024
-19.10.2022
-25.10.2023
-16.10.2024
-19.10.2022
-25.10.2023
-16.10.2024
-19.10.2022
-25.10.2023
-16.10.2024
-19.10.2022
-25.10.2023
-16.10.2024
-19.10.2022
+12.11.2025
+12.11.2025
 25.10.2023
 19.10.2022
 25.10.2023
 16.10.2024
-19.10.2022
-25.10.2023
-19.10.2022
-25.10.2023
-16.10.2024
+12.11.2025
 19.10.2022
 
 Entrée en vigueur
 01.01.2022
 01.01.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2023
 01.01.2024
 01.01.2025
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2025
-01.01.2023
-01.01.2024
-01.01.2025
-01.01.2023
-01.01.2024
-01.01.2025
-01.01.2023
-01.01.2024
-01.01.2025
-01.01.2023
-01.01.2024
-01.01.2025
-01.01.2023
-01.01.2024
-01.01.2025
-01.01.2023
+01.01.2026
+01.01.2026
 01.01.2024
 01.01.2023
 01.01.2024
 01.01.2025
-01.01.2023
-01.01.2024
-01.01.2023
-01.01.2024
-01.01.2025
+01.01.2026
 01.01.2023
 
 Modification
@@ -2227,7 +2421,7 @@ modifié
 modifié
 modifié
 modifié
-modifié
+introduit
 modifié
 modifié
 modifié
@@ -2237,84 +2431,189 @@ modifié
 
 21-122
 24-046
+25-095
+25-135
+25-095
+25-135
+25-095
+25-135
+25-095
+25-135
+25-095
+25-135
+25-095
+25-135
+25-095
+25-135
+25-095
+25-135
+25-095
+25-135
+25-095
+25-135
 22-087
 23-067
 24-046
+25-095
 22-087
 23-067
 24-046
+25-095
 22-087
 23-067
 24-046
-23-067
-22-087
-23-067
-24-046
-22-087
-23-067
-24-046
-22-087
-23-067
-24-046
-22-087
-23-067
-24-046
-22-087
-23-067
-24-046
-22-087
-23-067
-24-046
-22-087
+25-095
+25-095
 23-067
 22-087
 23-067
 24-046
+25-095
 22-087
-23-067
-22-087
-23-067
-24-046
-22-087
+
+39
 
 860.21
-
-38
 
 Elément
 
 Décision
 
+Art. 29 al. 3, b, 2.
+Art. 29 al. 3, b, 2.
+Art. 29 al. 3, b, 2.
+Art. 29 al. 3, b, 3.
+Art. 29 al. 3, b, 3.
+Art. 29 al. 3, b, 3.
+Art. 29 al. 3, b, 3.
+Art. 29 al. 3, c, 1.
+Art. 29 al. 3, c, 1.
+Art. 29 al. 3, c, 1.
+Art. 29 al. 3, c, 1.
+Art. 29 al. 3, c, 2.
+Art. 29 al. 3, c, 2.
+Art. 29 al. 3, c, 2.
+Art. 29 al. 3, c, 2.
+Art. 29 al. 3, c, 3.
+Art. 29 al. 3, c, 3.
+Art. 29 al. 3, c, 3.
+Art. 29 al. 3, c, 3.
+Art. 30 al. 2, 1.
+Art. 30 al. 2, 1.
+Art. 30 al. 2, 1.
+Art. 30 al. 2, 2.
+Art. 30 al. 2, 2.
+Art. 30 al. 2, 2.
+Art. 30 al. 2, 2.
+Art. 30 al. 2, 3.
+Art. 30 al. 2, 3.
+Art. 30 al. 2, 3.
+Art. 30 al. 3, 1.
+Art. 30 al. 3, 1.
+Art. 30 al. 3, 1.
+Art. 30 al. 3, 1.
+Art. 30 al. 3, 2.
+Art. 30 al. 3, 2.
 Art. 30 al. 3, 2.
 Art. 30 al. 3, 2.
 Art. 30 al. 3, 3.
 Art. 30 al. 3, 3.
 Art. 30 al. 3, 3.
+Art. 30 al. 3, 3.
+Art. 30 al. 3, 4.
 Art. 30 al. 6
 Art. 54 al. 1
-Art. 54 al. 2
-Art. 87 al. 3
 
 25.10.2023
 16.10.2024
+12.11.2025
 19.10.2022
 25.10.2023
 16.10.2024
+12.11.2025
+19.10.2022
+25.10.2023
+16.10.2024
+12.11.2025
+19.10.2022
+25.10.2023
+16.10.2024
+12.11.2025
+19.10.2022
+25.10.2023
+16.10.2024
+12.11.2025
+19.10.2022
+25.10.2023
+12.11.2025
+19.10.2022
+25.10.2023
+16.10.2024
+12.11.2025
+19.10.2022
+25.10.2023
+12.11.2025
+19.10.2022
+25.10.2023
+16.10.2024
+12.11.2025
+19.10.2022
+25.10.2023
+16.10.2024
+12.11.2025
+19.10.2022
+25.10.2023
+16.10.2024
+12.11.2025
+12.11.2025
 25.10.2023
 25.10.2023
-25.10.2023
-11.01.2023
 
 Entrée en vigueur
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2026
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2026
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2026
+01.01.2023
+01.01.2024
+01.01.2026
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2026
+01.01.2023
+01.01.2024
+01.01.2026
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2026
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2026
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2026
+01.01.2026
 01.01.2024
 01.01.2024
-01.01.2024
-01.03.2023
 
 Modification
 
@@ -2329,13 +2628,111 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
 
 23-067
 24-046
+25-095
 22-087
 23-067
 24-046
+25-095
+22-087
+23-067
+24-046
+25-095
+22-087
+23-067
+24-046
+25-095
+22-087
+23-067
+24-046
+25-095
+22-087
+23-067
+25-095
+22-087
+23-067
+24-046
+25-095
+22-087
+23-067
+25-095
+22-087
+23-067
+24-046
+25-095
+22-087
+23-067
+24-046
+25-095
+22-087
+23-067
+24-046
+25-095
+25-095
 23-067
 23-067
+
+860.21
+
+40
+
+Elément
+
+Décision
+
+Art. 54 al. 2
+Art. 87 al. 3
+
+25.10.2023
+11.01.2023
+
+Entrée en vigueur
+01.01.2024
+01.03.2023
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+
 23-067
 23-006
