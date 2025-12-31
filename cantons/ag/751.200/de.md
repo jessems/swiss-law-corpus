@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "751.200"
 title: "Gesetz über das kantonale Strassenwesen"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/751.200/versions/3106/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/751.200/versions/3880/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33685"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das kantonale Strassenwesen
 
 (Strassengesetz, StrG)
 
-Vom 15.06.2021 (Stand 01.01.2022)
+Vom 15.06.2021 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -220,7 +220,7 @@ beschliesst:
 
 <sup>1</sup> Zu Gunsten der Strassenrechnung gehen
 
-- a) der Ertrag der Motorfahrzeugabgaben,
+- a) \* der Ertrag der Verkehrssteuern,
 - b) drei Viertel des Kantonsanteils aus der leistungsabhängigen Schwerverkehrsabgabe,
 - c) Kantonsanteile aus der Mineralölsteuer und der Nationalstrassenabgabe sowie andere, allgemein für Strassen bestimmte Mittel des Bundes,
 - d) Gemeindebeiträge,
@@ -323,12 +323,14 @@ Inkrafttreten: 1. Januar 2022[^5]
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 15.06.2021 | 01.01.2022 | Erlass | Erstfassung | 2021/18-04 |
+| 25.06.2024 | 01.01.2026 | § 25 Abs. 1, lit. a) | geändert | 2025/08-01 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.06.2021 | 01.01.2022 | Erstfassung | 2021/18-04 |
+| § 25 Abs. 1, lit. a) | 25.06.2024 | 01.01.2026 | geändert | 2025/08-01 |
 
 [^1]: SAR 713.100
 [^2]: SAR 612.300
