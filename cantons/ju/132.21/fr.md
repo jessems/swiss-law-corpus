@@ -1,194 +1,77 @@
 ---
 jurisdiction: "JU"
 number: "132.21"
-title: "Loi concernant la circonscription de la République et Canton du Jura en trois districts"
+title: "Loi concernant la circonscription de la République et Canton du Jura en quatre districts"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234677/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258190/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8435"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-132.21
+Loi concernant la circonscription de la République et Canton du Jura en quatre districts[^1]
 
-Loi
-concernant la circonscription de la République et Canton
-du Jura en trois districts
 du 11 septembre 1996
 
 Le Parlement de la République et Canton du Jura,
-vu l’article 109 de la Constitution cantonale1),
+
+vu l’article 109 de la Constitution cantonale[^2],
+
 arrête :
 
-Article premier Pour le service administratif de district, le territoire de la
-République et Canton du Jura est divisé en trois districts, à savoir2) :
-1.3)4)5) Le district de Delémont, ayant pour chef-lieu Delémont et
-comprenant les communes suivantes :
-1. Commune municipale
-2. Commune municipale
-3. Commune municipale
-4. Commune mixte
-5. Commune mixte
-6. Commune mixte
-7. Commune mixte
-8. Commune municipale
-9. Commune mixte
-10. Commune mixte
-11. Commune mixte
-12. Commune mixte
-13. Commune mixte
-14. Commune mixte
-15. Commune mixte
-16. Commune mixte
-17. Commune mixte
-18. Commune municipale
-19. Commune mixte
-2.2)6)
+###### Article premier
 
-de Boécourt
-de Bourrignon
-de Châtillon
-de Courchapoix
-de Courrendlin
-de Courroux
-de Courtételle
-de Delémont
-de Develier
-d'Ederswiler
-de Haute-Sorne
-de Mervelier
-de Mettembert
-de Movelier
-de Pleigne
-de Rossemaison
-de Saulcy
-de Soyhières
-de Val Terbi
+Pour le service administratif de district, le territoire de la République et Canton du Jura est divisé en quatre districts, à savoir[^3] :
 
-Le district des Franches-Montagnes, ayant pour chef-lieu
-Saignelégier et comprenant les communes suivantes :
-1. Commune municipale
-2. Commune municipale
-3. Commune mixte
-4. Commune municipale
-5. Commune mixte
-6. Commune municipale
-7. Commune mixte
+1.[^4][^5][^6] Le district de Delémont, ayant pour chef-lieu Delémont et comprenant les communes suivantes :
 
-du Bémont
-des Bois
-des Breuleux
-des Enfers
-des Genevez
-de Lajoux
-de Montfaucon
-1
+| 1.<br>2.<br>3.<br>4.<br>5.<br>6.<br>7.<br>8.<br>9.<br>10.<br>11.<br>12.<br>13.<br>14.<br>15.<br>16.<br>17.<br>18.<br>19. | Commune municipale<br>Commune municipale<br>Commune municipale<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune municipale<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune municipale<br>Commune mixte | de Boécourt<br>de Bourrignon<br>de Châtillon<br>de Courchapoix<br>de Courrendlin<br>de Courroux<br>de Courtételle<br>de Delémont<br>de Develier<br>d'Ederswiler<br>de Haute-Sorne<br>de Mervelier<br>de Mettembert<br>de Movelier<br>de Pleigne<br>de Rossemaison<br>de Saulcy<br>de Soyhières<br>de Val Terbi |
+|---|---|---|
 
-132.21
-8. Commune mixte
-9. Commune municipale
-10. Commune mixte
-11. Commune municipale
-12. Commune municipale
-3.2)3)4)7)8)
+2.[^7][^8] Le district des Franches-Montagnes, ayant pour chef-lieu Saignelégier et comprenant les communes suivantes :
 
-de Muriaux
-du Noirmont
-de Saignelégier
-de Saint-Brais
-de Soubey
+| 1.<br>2.<br>3. | Commune municipale<br>Commune municipale<br>Commune mixte | du Bémont<br>des Bois<br>des Breuleux |
+|---|---|---|
+| 4.<br>5.<br>6.<br>7. | Commune municipale<br>Commune mixte<br>Commune municipale<br>Commune mixte | des Enfers<br>des Genevez<br>de Lajoux<br>de Montfaucon |
 
-Le district de Porrentruy, ayant pour chef-lieu Porrentruy et
-comprenant les communes suivantes :
-1. Commune mixte
-2. Commune mixte
-3. Commune mixte
-4. Commune mixte
-5. Commune mixte
-6. Commune mixte
-7. Commune mixte
-8. Commune mixte
-9. Commune mixte
-10. Commune mixte
-11. Commune mixte
-12. Commune mixte
-13. Commune mixte
-14. Commune mixte
-15. Commune mixte
-16. Commune mixte
-17. Commune mixte
-18. Commune municipale
-19. Commune mixte
+| 8.<br>9.<br>10.<br>11.<br>12. | Commune mixte<br>Commune municipale<br>Commune mixte<br>Commune municipale<br>Commune municipale | de Muriaux<br>du Noirmont<br>de Saignelégier<br>de Saint-Brais<br>de Soubey |
+|---|---|---|
 
-d'Alle
-de La Baroche
-de Basse-Allaine
-de Basse-Vendline
-de Boncourt
-de Bure
-de Clos du Doubs
-de Coeuve
-de Cornol
-de Courchavon
-de Courgenay
-de Courtedoux
-de Damphreux-Lugnez
-de Fahy
-de Fontenais
-de Grandfontaine
-de Haute-Ajoie
-de Porrentruy
-de Vendlincourt
+3.[^7][^4][^5][^9][^10] Le district de Porrentruy, ayant pour chef-lieu Porrentruy et comprenant les communes suivantes :
 
-Art. 2 Le territoire des diverses communes est déterminé par leurs
-plans cadastraux.
-Art. 3 Le décret du 6 décembre 1978 concernant la circonscription de la
-République et Canton du Jura en trois districts est abrogé.
-Art. 4 La présente loi est soumise au référendum facultatif.
-Art. 5 La présente loi entre en vigueur le 1er juillet 1996.
+| 1.<br>2.<br>3.<br>4.<br>5.<br>6.<br>7.<br>8.<br>9.<br>10.<br>11.<br>12.<br>13.<br>14.<br>15.<br>16.<br>17.<br>18.<br>19. | Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune mixte<br>Commune municipale<br>Commune mixte | d'Alle<br>de La Baroche<br>de Basse-Allaine<br>de Basse-Vendline<br>de Boncourt<br>de Bure<br>de Clos du Doubs<br>de Coeuve<br>de Cornol<br>de Courchavon<br>de Courgenay<br>de Courtedoux<br>de Damphreux-Lugnez<br>de Fahy<br>de Fontenais<br>de Grandfontaine<br>de Haute-Ajoie<br>de Porrentruy<br>de Vendlincourt |
+|---|---|---|
+
+4.[^11] Le district de Moutier ayant pour chef-lieu Moutier et comprenant la commune municipale de Moutier.
+
+###### Art. 2
+
+Le territoire des diverses communes est déterminé par leurs plans cadastraux.
+
+###### Art. 3
+
+Le décret du 6 décembre 1978 concernant la circonscription de la République et Canton du Jura en trois districts est abrogé.
+
+###### Art. 4
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 5
+
+La présente loi entre en vigueur le 1er juillet 1996.
+
 Delémont, le 11 septembre 1996
 
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Hubert Ackermann
-Le vice-chancelier : Jean-Claude Montavon
-2
+AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Hubert Ackermann Le vice-chancelier : Jean-Claude Montavon
 
-132.21
-
-1)
-2)
-
-3)
-
-4)
-
-5)
-
-6)
-
-7)
-
-8)
-
-RSJU 101
-Nouvelle teneur selon le ch. l de la loi du 17 septembre 2008, en vigueur depuis le
-1er janvier 2009
-Nouvelle teneur selon le ch. l de la loi du 5 septembre 2012, en vigueur depuis le
-1er janvier 2013
-Nouvelle teneur selon le ch. I de la loi du 6 septembre 2017, en vigueur depuis le
-1er janvier 2018
-Nouvelle teneur selon le ch. I de la loi du 5 septembre 2018, en vigueur depuis le
-1er janvier 2019
-Nouvelle teneur selon le ch. I de la loi du 9 décembre 2020, en vigueur depuis le
-1er janvier 2023
-Nouvelle teneur selon le ch. I de la loi du 18 mai 2022, en vigueur depuis le
-1er janvier 2023
-Nouvelle teneur selon le ch. I de la loi du 29 mars 2023, en vigueur depuis le
-1er janvier 2024
-
-3
-
-132.21
-
-4
+[^1]: Nouvelle teneur du titre selon le ch. I de la loi du 11 décembre 2024 portant modification des actes législatifs liés à la création du district de Moutier, en vigueur depuis le 1er janvier 2026
+[^2]: RSJU 101
+[^3]: Nouvelle teneur selon le ch. I de la loi du 11 décembre 2024 portant modification des actes législatifs liés à la création du district de Moutier, en vigueur depuis le 1er janvier 2026
+[^4]: Nouvelle teneur selon le ch. l de la loi du 5 septembre 2012, en vigueur depuis le 1er janvier 2013
+[^5]: Nouvelle teneur selon le ch. I de la loi du 6 septembre 2017, en vigueur depuis le 1er janvier 2018
+[^6]: Nouvelle teneur selon le ch. I de la loi du 5 septembre 2018, en vigueur depuis le 1er janvier 2019
+[^7]: Nouvelle teneur selon le ch. l de la loi du 17 septembre 2008, en vigueur depuis le 1er janvier 2009
+[^8]: Nouvelle teneur selon le ch. I de la loi du 9 décembre 2020, en vigueur depuis le 1er janvier 2023
+[^9]: Nouvelle teneur selon le ch. I de la loi du 18 mai 2022, en vigueur depuis le 1er janvier 2023
+[^10]: Nouvelle teneur selon le ch. I de la loi du 29 mars 2023, en vigueur depuis le 1er janvier 2024
+[^11]: Introduit par le ch. I de la loi du 11 décembre 2024 portant modification des actes législatifs liés à la création du district de Moutier, en vigueur depuis le 1er janvier 2026
