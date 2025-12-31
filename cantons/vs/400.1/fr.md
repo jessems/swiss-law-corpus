@@ -3,5109 +3,1432 @@ jurisdiction: "VS"
 number: "400.1"
 title: "Gesetz über das öffentliche Unterrichtswesen"
 lang: "fr"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/244702/fr"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.1/versions/3597/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19129"
-format: "pdf"
+format: "lexwork"
 ---
 
 400.1
 
-Loi
-sur l'instruction publique
+Loi<br>sur l'instruction publique
+
 (LIP)
-du 04.07.1962 (état 01.08.2021)
+
+du 04.07.1962 (état 01.01.2026)
 
 Le Grand Conseil du canton du Valais
+
 voulant promouvoir l'éducation et l'instruction de la jeunesse;
+
 considérant la nécessité d'organiser les diverses parties de l'enseignement;
+
 vu les articles 2, 13, 15 et 18 de la Constitution cantonale;
+
 sur la proposition du Conseil d'Etat,
+
 ordonne:
 
-1 Organisation de l'enseignement
-1.1 Dispositions générales
-Art. 1
+# 1 Organisation de l'enseignement
 
-But de la présente loi
+## 1.1 Dispositions générales
 
-La présente loi organise l'instruction publique et établit les règles applicables au fonctionnement de l'enseignement privé.
-1
+###### Art. 1 But de la présente loi
 
-Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme. *
-2
+<sup>1</sup> La présente loi organise l'instruction publique et établit les règles applicables au fonctionnement de l'enseignement privé.
 
-Art. 2
+<sup>2</sup> Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme. \*
 
-Organes de direction et de surveillance
+###### Art. 2 Organes de direction et de surveillance
 
-La direction supérieure de l'instruction publique et la surveillance générale
-de l'enseignement privé relèvent du Conseil d'Etat qui les exerce par l'intermédiaire du Département de l'instruction publique (ci-après: Département).
-1
+<sup>1</sup> La direction supérieure de l'instruction publique et la surveillance générale de l'enseignement privé relèvent du Conseil d'Etat qui les exerce par l'intermédiaire du Département de l'instruction publique (ci-après: Département).
 
-2
+<sup>2</sup> … \*
 
-…*
+###### Art. 2a \* Plans d'études
 
-* Tableaux des modifications à la fin du document
+<sup>1</sup> Les plans d'études garantissent l'enseignement de base des matières scolaires.
 
-1
+<sup>2</sup> La priorité est accordée aux branches principales. Ils sont élaborés et évalués par le Département, en veillant à assurer une harmonieuse continuité entre les divisions et degrés d'enseignement et prennent en compte l'évolution des divers besoins.
 
-400.1
-Art. 2a *
+<sup>3</sup> Par des structures appropriées, le Département sollicite la participation des enseignants pour l'élaboration et la réforme des plans d'études. Les parents peuvent être consultés.
 
-Plans d'études
+<sup>4</sup> Les plans d'études sont soumis à l'approbation du Conseil d'Etat.
 
-Les plans d'études garantissent l'enseignement de base des matières scolaires.
-1
+###### Art. 3 Mission générale de l'école
 
-La priorité est accordée aux branches principales. Ils sont élaborés et évalués par le Département, en veillant à assurer une harmonieuse continuité
-entre les divisions et degrés d'enseignement et prennent en compte l'évolution des divers besoins.
-2
+<sup>1</sup> L'école valaisanne a la mission générale de seconder la famille dans l'éducation et l'instruction de la jeunesse.
 
-Par des structures appropriées, le Département sollicite la participation des
-enseignants pour l'élaboration et la réforme des plans d'études. Les parents
-peuvent être consultés.
-3
+<sup>2</sup> A cet effet, elle recherche la collaboration des Eglises reconnues de droit public (ci-après: Eglises). \*
 
-4
+<sup>3</sup> Elle s'efforce de développer le sens moral, les facultés intellectuelles et physiques de l'élève, de le préparer à sa tâche de personne humaine et de chrétien. \*
 
-Les plans d'études sont soumis à l'approbation du Conseil d'Etat.
+###### Art. 3a \* Information - Consultation - Participation
 
-Art. 3
+<sup>1</sup> Les autorités scolaires maintiennent les relations nécessaires par l'information, la consultation, la participation, ou par d'autres moyens, avec les parents, les enseignants, leurs associations respectives, ainsi qu'avec les Eglises et les milieux concernés.
 
-Mission générale de l'école
+<sup>2</sup> L'école peut solliciter des collaborations diverses de la part des milieux religieux, culturels, économiques, politiques et sociaux.
 
-L'école valaisanne a la mission générale de seconder la famille dans l'éducation et l'instruction de la jeunesse.
-1
+###### Art. 3b \* Réserve de la loi sur les subventions
 
-A cet effet, elle recherche la collaboration des Eglises reconnues de droit
-public (ci-après: Eglises). *
-2
+<sup>1</sup> Les dispositions de la loi cantonale sur les subventions du 13 novembre 1995 sont applicables directement et dans leur intégralité aux subventions prévues par le présent texte légal. Les dispositions de ce dernier demeurent applicables dans la mesure où elles ne sont pas contraires à la loi sur les subventions.
 
-Elle s'efforce de développer le sens moral, les facultés intellectuelles et
-physiques de l'élève, de le préparer à sa tâche de personne humaine et de
-chrétien. *
-3
+## 1.2 L'enseignement public
 
-Art. 3a *
+### 1.2.1 Les divisions de l'enseignement public
 
-Information - Consultation - Participation
+###### Art. 4 Divisions
 
-Les autorités scolaires maintiennent les relations nécessaires par l'information, la consultation, la participation, ou par d'autres moyens, avec les parents, les enseignants, leurs associations respectives, ainsi qu'avec les
-Eglises et les milieux concernés.
-1
+<sup>1</sup> L'enseignement public comporte:
 
-L'école peut solliciter des collaborations diverses de la part des milieux religieux, culturels, économiques, politiques et sociaux.
-2
+- a) l'enseignement primaire;
+- b) l'enseignement secondaire du premier degré;
+- c) l'enseignement secondaire du deuxième degré;
+- d) \* l'enseignement tertiaire.
 
-Art. 3b *
+###### Art. 5 Enseignement primaire
 
-Réserve de la loi sur les subventions
+<sup>1</sup> L'enseignement primaire est assuré par:
 
-Les dispositions de la loi cantonale sur les subventions du 13 novembre
-1995 sont applicables directement et dans leur intégralité aux subventions
-prévues par le présent texte légal. Les dispositions de ce dernier demeurent
-applicables dans la mesure où elles ne sont pas contraires à la loi sur les
-subventions.
-1
+- a) \* l'école primaire;
+- b) \* l'enseignement prévu dans la loi sur l'enseignement spécialisé.
+- c) \* …
+- d) \* …
 
-2
+<sup>2</sup> … \*
 
-400.1
-1.2 L'enseignement public
-1.2.1 Les divisions de l'enseignement public
-Art. 4
-1
+###### Art. 6 Enseignement secondaire du premier degré
 
-L'enseignement public comporte:
+<sup>1</sup> L'enseignement secondaire du premier degré est donné par les écoles du cycle d'orientation, sous réserve des dispositions de l'article 8. \*
 
-a)
-b)
-c)
-d)
+###### Art. 7 Enseignement secondaire du deuxième degré et enseignement tertiaire \*
 
-l'enseignement primaire;
-l'enseignement secondaire du premier degré;
-l'enseignement secondaire du deuxième degré;
-l'enseignement supérieur.
+<sup>1</sup> L'enseignement secondaire du deuxième degré est donné par:
 
-Art. 5
-1
+- a) \* …
+- b) les établissements d'instruction ayant des sections littéraire, scientifique et commerciale.
 
-Enseignement primaire
+<sup>2</sup> Le Grand Conseil peut créer par décret d'autres divisions de l'enseignement. \*
 
-L'enseignement primaire est assuré par:
+<sup>3</sup> Le Grand Conseil peut charger le Conseil d'Etat de passer convention avec des collectivités publiques ou des établissements pour organiser en commun certaines divisions de l'enseignement.
 
-a) *
-b) *
-c) *
-d) *
-2
+### 1.2.2 Organes chargés de l'enseignement public
 
-Divisions
+###### Art. 8 Enseignement primaire et secondaire du premier degré
 
-l'école primaire;
-l'enseignement prévu dans la loi sur l'enseignement spécialisé.
-…
-…
+<sup>1</sup> L'enseignement primaire et l'enseignement secondaire du premier degré incombent: \*
 
-…*
+- a) \* à l'Etat pour la partie pédagogique;
+- b) \* aux communes pour les questions d'organisation et de proximité (lien avec les parents, transports, repas, journées scolaires, locaux, etc.).
 
-Art. 6
+<sup>2</sup> Avec l'accord du Département, une commune peut passer convention avec un établissement public ou une institution privée pour lui confier cet enseignement.
 
-Enseignement secondaire du premier degré
+<sup>3</sup> Plusieurs communes peuvent s'unir pour résoudre les problèmes scolaires et créer des écoles intercommunales. La collaboration intercommunale est régie par la loi sur le régime communal, sous réserve des dispositions particulières contenues dans la présente loi. \*
 
-L'enseignement secondaire du premier degré est donné par les écoles du
-cycle d'orientation, sous réserve des dispositions de l'article 8. *
-1
+<sup>4</sup> Le décret du Grand Conseil arrête les dispositions applicables à la création d'une école intercommunale. Le Conseil d'Etat peut, au besoin, décider la création d'une telle école et en fixer le siège et le rayon. Sur la proposition du Département, le Conseil d'Etat approuve les statuts ou les conventions concernant l'organisation des écoles intercommunales. \*
 
-Art. 7
-1
+<sup>5</sup> Au niveau communal, l'autorité politique de décision est le conseil municipal; au niveau intercommunal, le conseil d'administration, dans les limites fixées par les statuts ou la convention. Demeurent réservées les compétences constitutionnelles ou légales respectivement de l'assemblée primaire ou du conseil général. \*
 
-Enseignement secondaire du deuxième degré et enseignement
-supérieur
+<sup>6</sup> Le conseil municipal ou le conseil d'administration peut déléguer une partie de ses compétences à une commission scolaire communale ou intercommunale. Le règlement du Conseil d'Etat arrête les prescriptions concernant la composition du conseil d'administration. \*
 
-L'enseignement secondaire du deuxième degré est donné par:
+###### Art. 9 Enseignement secondaire du deuxième degré
 
-a) * …
-b)
-les établissements d'instruction ayant des sections littéraire, scientifique et commerciale.
-Le Grand Conseil peut créer par décret d'autres divisions de l'enseignement. Il peut, en particulier, ouvrir une ou plusieurs sections d'un technicum
-et de l'enseignement universitaire.
-2
+<sup>1</sup> L'enseignement secondaire du deuxième degré est assuré par les établissements cantonaux et par les écoles communales, régionales ou privées reconnues par l'Etat.
 
-3
+<sup>2</sup> Les écoles communales ou régionales sont subventionnées. Le règlement fixe les conditions et la quotité de la subvention.
 
-400.1
-Le Grand Conseil peut charger le Conseil d'Etat de passer convention avec
-des collectivités publiques ou des établissements pour organiser en commun certaines divisions de l'enseignement.
-3
+### 1.2.3 Organisation des classes
 
-1.2.2 Organes chargés de l'enseignement public
-Art. 8
+###### Art. 10 \* Formation et mixité
 
-Enseignement primaire et secondaire du premier degré
+<sup>1</sup> Les mêmes possibilités de formation sont offertes aux filles et aux garçons.
 
-L'enseignement primaire et l'enseignement secondaire du premier degré
-incombent: *
-1
+<sup>2</sup> En règle générale, l'enseignement est donné dans des classes mixtes.
 
-a) * à l'Etat pour la partie pédagogique;
-b) * aux communes pour les questions d'organisation et de proximité (lien
-avec les parents, transports, repas, journées scolaires, locaux, etc.).
-Avec l'accord du Département, une commune peut passer convention avec
-un établissement public ou une institution privée pour lui confier cet enseignement.
-2
+### 1.2.4 Prestations sociales
 
-Plusieurs communes peuvent s'unir pour résoudre les problèmes scolaires
-et créer des écoles intercommunales. La collaboration intercommunale est
-régie par la loi sur le régime communal, sous réserve des dispositions particulières contenues dans la présente loi. *
-3
+###### Art. 11 Gratuité de l'enseignement
 
-Le décret du Grand Conseil arrête les dispositions applicables à la création
-d'une école intercommunale. Le Conseil d'Etat peut, au besoin, décider la
-création d'une telle école et en fixer le siège et le rayon. Sur la proposition
-du Département, le Conseil d'Etat approuve les statuts ou les conventions
-concernant l'organisation des écoles intercommunales. *
-4
+<sup>1</sup> L'enseignement primaire et l'enseignement secondaire du premier degré sont gratuits dans les écoles publiques pour les élèves domiciliés dans le canton. Un règlement du Conseil d’Etat fixe la subvention cantonale et les modalités de prise en charge financière des communes. \*
 
-Au niveau communal, l'autorité politique de décision est le conseil municipal; au niveau intercommunal, le conseil d'administration, dans les limites
-fixées par les statuts ou la convention. Demeurent réservées les compétences constitutionnelles ou légales respectivement de l'assemblée primaire
-ou du conseil général. *
-5
+<sup>2</sup> L'enseignement secondaire du deuxième degré est gratuit dans les écoles publiques pour les élèves dont le représentant légal est domicilié dans le canton. \*
 
-Le conseil municipal ou le conseil d'administration peut déléguer une partie
-de ses compétences à une commission scolaire communale ou intercommunale. Le règlement du Conseil d'Etat arrête les prescriptions concernant la
-composition du conseil d'administration. *
-6
+<sup>3</sup> Le règlement fixe les conditions d'admission aux écoles secondaires du deuxième degré des élèves non domiciliés dans le canton. \*
 
-4
+###### Art. 12 Transports, repas scolaire et logement \*
 
-400.1
-Art. 9
+<sup>1</sup> Les communes sont responsables, pour les élèves de la scolarité obligatoire, des missions liées aux transports publics ou autorisés, au repas et au logement. A ce titre, elles organisent, à leurs frais, aux conditions fixées par le règlement, le transport des élèves de la scolarité obligatoire qui ont de grandes distances à parcourir pour se rendre à l’école. \*
 
-Enseignement secondaire du deuxième degré
+<sup>2</sup> Le cas échéant, elles organisent des repas scolaires à l'intention des enfants de la scolarité obligatoire, à leur frais, sous réserve de la participation des parents. Elles prennent également en charge les frais de logement indispensables pour assurer aux élèves la fréquentation des écoles de la scolarité obligatoire. \*
 
-L'enseignement secondaire du deuxième degré est assuré par les établissements cantonaux et par les écoles communales, régionales ou privées reconnues par l'Etat.
-1
+<sup>3</sup> Pour les apprentis et les étudiants du secondaire du deuxième degré général, les frais de déplacement en transports publics, entre les lieux de domicile et de cours dans le canton sont pris en charge à parts égales par le canton et les communes de domicile des apprentis et des étudiants, déduction faite de la participation parentale. Les formations suivies hors canton et autorisées par le Département sont incluses. \*
 
-Les écoles communales ou régionales sont subventionnées. Le règlement
-fixe les conditions et la quotité de la subvention.
-2
+###### Art. 13 \* …
 
-1.2.3 Organisation des classes
-Art. 10 *
+## 1.3 La scolarité obligatoire
 
-Formation et mixité
+###### Art. 14 \* Durée de la scolarité obligatoire
 
-1
+<sup>1</sup> La durée de la scolarité obligatoire est de onze ans. En règle générale, elle comprend huit années d'école primaire et trois années de cycle d'orientation. \*
 
-Les mêmes possibilités de formation sont offertes aux filles et aux garçons.
+<sup>2</sup> Demeurent réservées les exceptions prévues par la loi. \*
 
-2
+<sup>3</sup> …
 
-En règle générale, l'enseignement est donné dans des classes mixtes.
+<sup>4</sup> …
 
-1.2.4 Prestations sociales
-Art. 11
+<sup>5</sup> …
 
-Gratuité de l'enseignement
+###### Art. 15 \* …
 
-L'enseignement primaire et l'enseignement secondaire du premier degré
-sont gratuits dans les écoles publiques pour les élèves domiciliés dans le
-canton. Un règlement du Conseil d’Etat fixe la subvention cantonale et les
-modalités de prise en charge financière des communes. *
-1
+###### Art. 16 \* …
 
-L'enseignement secondaire du deuxième degré est gratuit dans les écoles
-publiques pour les élèves dont le représentant légal est domicilié dans le
-canton. *
-2
+## 1.4 L'enseignement privé
 
-Le règlement fixe les conditions d'admission aux écoles secondaires du
-deuxième degré des élèves non domiciliés dans le canton. *
-3
+### 1.4.1 Dispositions générales applicables aux écoles privées
 
-Art. 12
+###### Art. 17 Surveillance de l'Etat
 
-Transports, repas scolaire et logement *
+<sup>1</sup> L'enseignement privé est soumis à la haute surveillance du Conseil d'Etat qui l'exerce par le Département.
 
-Les communes sont responsables, pour les élèves de la scolarité obligatoire, des missions liées aux transports publics ou autorisés, au repas et au
-logement. A ce titre, elles organisent, à leurs frais, aux conditions fixées par
-le règlement, le transport des élèves de la scolarité obligatoire qui ont de
-grandes distances à parcourir pour se rendre à l’école. *
-1
+<sup>2</sup> Le Département veille au respect de l'ordre et de la sécurité publics, de l'hygiène et des bonnes moeurs. Il peut en tout temps se renseigner sur le plan d'études, les méthodes et moyens d'enseignement. Il fait respecter les dispositions de la loi relatives aux locaux scolaires et aux mesures sanitaires. \*
 
-5
+<sup>3</sup> En cas de contravention grave, le Département peut ordonner la fermeture de l'école. Le recours au Conseil d'Etat est réservé.
 
-400.1
-Le cas échéant, elles organisent des repas scolaires à l'intention des enfants de la scolarité obligatoire, à leur frais, sous réserve de la participation
-des parents. Elles prennent également en charge les frais de logement indispensables pour assurer aux élèves la fréquentation des écoles de la scolarité obligatoire. *
-2
+###### Art. 18 Ouverture de l'école
 
-Pour les apprentis et les étudiants du secondaire du deuxième degré général, les frais de déplacement en transports publics, entre les lieux de domicile et de cours dans le canton sont pris en charge à parts égales par le canton et les communes de domicile des apprentis et des étudiants, déduction
-faite de la participation parentale. Les formations suivies hors canton et autorisées par le Département sont incluses. *
-3
+<sup>1</sup> Quiconque entend tenir une école privée en informe le Département. Celui-ci s'assure de la moralité et des compétences du requérant.
 
-Art. 13 *
+### 1.4.2 Dispositions particulières à l'école primaire privée
 
-…
+###### Art. 19 Autorisation
 
-1.3 La scolarité obligatoire
-Art. 14 *
+<sup>1</sup> L'ouverture de toute école primaire privée est subordonnée à une autorisation du Département.
 
-Durée de la scolarité obligatoire
+<sup>2</sup> Celui-ci s'assure de la moralité et des qualités d'éducateur du requérant et de ses collaborateurs. Il exige que ces derniers soient porteurs des diplômes prévus par la loi ou de diplômes reconnus équivalents.
 
-La durée de la scolarité obligatoire est de onze ans. En règle générale, elle
-comprend huit années d'école primaire et trois années de cycle d'orientation. *
-1
+<sup>3</sup> L'école primaire privée est placée sous la surveillance de l'inspecteur scolaire. La commission scolaire communale est représentée de droit dans la commission scolaire de chaque école privée.
 
-2
+<sup>4</sup> Le Département peut soumettre l'école privée au contrôle de la commission scolaire communale.
 
-Demeurent réservées les exceptions prévues par la loi. *
+<sup>5</sup> Le règlement organise le contrôle; il prévoit les dispositions utiles pour la surveillance de la scolarité obligatoire.
 
-3
+###### Art. 20 Scolarité
 
-…
+<sup>1</sup> La période de scolarité et la durée de l'année scolaire sont au moins égales à celles des écoles publiques de la même localité.
 
-4
+<sup>2</sup> Le Département peut accorder des dispenses pour de justes motifs qui seront précisés dans le règlement.
 
-…
+###### Art. 21 Retrait de l'autorisation
 
-5
+<sup>1</sup> Le Département retire son autorisation à l'école primaire privée lorsqu'il constate que l'enseignement y est insuffisant, comparé au plan d'études de l'école publique, ou lorsque l'école ne se conforme pas aux dispositions du présent chapitre. \*
 
-…
+<sup>2</sup> En cas de retrait de l'autorisation, les parents ou les tuteurs des enfants sont mis en demeure de les envoyer dans une autre école.
 
-Art. 15 *
+<sup>3</sup> Les décisions du Département concernant l'école primaire privée peuvent faire l'objet d'un recours au Conseil d'Etat.
 
-…
+### 1.4.3 Dispositions applicables aux écoles secondaires privées
 
-Art. 16 *
+#### 1.4.3.1 Dispositions communes
 
-…
+###### Art. 22 Reconnaissance
 
-6
+<sup>1</sup> Une école secondaire privée peut solliciter du Conseil d'Etat la reconnaissance officielle de son enseignement.
 
-400.1
-1.4 L'enseignement privé
-1.4.1 Dispositions générales applicables aux écoles privées
-Art. 17
+<sup>2</sup> Le Conseil d'Etat apprécie l'opportunité de la reconnaissance. Il en prévoit dans un règlement les conditions et les effets. Il retire la reconnaissance lorsqu'il constate que l'enseignement est insuffisant.
 
-Surveillance de l'Etat
+###### Art. 23 Subsides
 
-L'enseignement privé est soumis à la haute surveillance du Conseil d'Etat
-qui l'exerce par le Département.
-1
+<sup>1</sup> Le Conseil d'Etat peut octroyer une subvention à l'école secondaire reconnue, si la situation financière de cette école et son utilité publique le justifient.
 
-Le Département veille au respect de l'ordre et de la sécurité publics, de
-l'hygiène et des bonnes moeurs. Il peut en tout temps se renseigner sur le
-plan d'études, les méthodes et moyens d'enseignement. Il fait respecter les
-dispositions de la loi relatives aux locaux scolaires et aux mesures sanitaires. *
-2
+<sup>2</sup> Les conditions à remplir pour bénéficier d'une subvention sont arrêtées par un règlement.
 
-En cas de contravention grave, le Département peut ordonner la fermeture
-de l'école. Le recours au Conseil d'Etat est réservé.
-3
+###### Art. 24 Officialité des diplômes
 
-Art. 18
+<sup>1</sup> Le Département peut munir de son sceau et contresigner les diplômes délivrés par une école secondaire reconnue, lorsqu'elle soumet ses plans d'études et ses examens au contrôle de l'Etat. \*
 
-Ouverture de l'école
+###### Art. 25 Déclaration d'utilité publique
 
-Quiconque entend tenir une école privée en informe le Département. Celuici s'assure de la moralité et des compétences du requérant.
-1
+<sup>1</sup> Le Conseil d'Etat peut déclarer d'utilité publique une école secondaire reconnue et l'exonérer de tout impôt cantonal et communal. Les communes seront entendues.
 
-1.4.2 Dispositions particulières à l'école primaire privée
-Art. 19
+#### 1.4.3.2 Dispositions particulières à l'école secondaire privée du premier degré
 
-Autorisation
+###### Art. 26 Autorisation
 
-L'ouverture de toute école primaire privée est subordonnée à une autorisation du Département.
-1
+<sup>1</sup> Aussi longtemps que leur plan d'études s'étend sur la période de scolarité obligatoire, les écoles secondaires privées du premier degré peuvent être soumises au régime de l'autorisation, par le Conseil d'Etat agissant d'office ou à la requête de la commune. Les articles 19 à 21 sont applicables par analogie. \*
 
-Celui-ci s'assure de la moralité et des qualités d'éducateur du requérant et
-de ses collaborateurs. Il exige que ces derniers soient porteurs des diplômes
-prévus par la loi ou de diplômes reconnus équivalents.
-2
+### 1.4.3a Dispositions applicables aux institutions tertiaires privées \*
 
-L'école primaire privée est placée sous la surveillance de l'inspecteur scolaire. La commission scolaire communale est représentée de droit dans la
-commission scolaire de chaque école privée.
-3
+###### Art. 26a \* Institutions tertiaires privées offrant des formations conduisant à l'obtention de diplômes de niveau haute école
 
-Le Département peut soumettre l'école privée au contrôle de la commission scolaire communale.
-4
+<sup>1</sup> L'article 16 de la loi sur l’encouragement des hautes écoles et de la recherche (LEHER) s’applique aux institutions tertiaires privées offrant des formations conduisant à l'obtention de diplômes de niveau haute école.
 
-Le règlement organise le contrôle; il prévoit les dispositions utiles pour la
-surveillance de la scolarité obligatoire.
-5
+### 1.4.4 Ecoles de l'Eglise réformée
 
-7
+###### Art. 27 Subvention des écoles de l'Eglise réformée
 
-400.1
-Art. 20
+<sup>1</sup> L'Etat et les communes allouent pour l'enseignement dans les écoles de l'Eglise réformée les mêmes prestations qu'aux écoles publiques.
 
-Scolarité
+<sup>2</sup> Les communes peuvent, ou mettre à disposition les locaux nécessaires, ou subventionner les constructions privées érigées par cette Eglise.
 
-La période de scolarité et la durée de l'année scolaire sont au moins
-égales à celles des écoles publiques de la même localité.
-1
+<sup>3</sup> Si les communes ne sont pas en mesure de fournir les locaux requis, l'Etat subventionne les constructions nécessaires à ces écoles dans la même mesure que celles des écoles publiques.
 
-Le Département peut accorder des dispenses pour de justes motifs qui seront précisés dans le règlement.
-2
+<sup>4</sup> Sur requête conjointe d'une commune et de l'Eglise réformée, le Conseil d'Etat assimile les écoles protestantes aux écoles publiques.
 
-Art. 21
+<sup>5</sup> Pour le surplus, les écoles de l'Eglise réformée sont soumises aux mêmes dispositions que les écoles privées des degrés primaire et secondaire (art. 17 à 26).
 
-Retrait de l'autorisation
+<sup>6</sup> Le Conseil d'Etat fixe dans un règlement les modalités d'application.
 
-Le Département retire son autorisation à l'école primaire privée lorsqu'il
-constate que l'enseignement y est insuffisant, comparé au plan d'études de
-l'école publique, ou lorsque l'école ne se conforme pas aux dispositions du
-présent chapitre. *
-1
+## 1.5 Enseignements divers
 
-En cas de retrait de l'autorisation, les parents ou les tuteurs des enfants
-sont mis en demeure de les envoyer dans une autre école.
-2
+###### Art. 28 Enseignement de la religion
 
-Les décisions du Département concernant l'école primaire privée peuvent
-faire l'objet d'un recours au Conseil d'Etat.
-3
+<sup>1</sup> L'enseignement de la religion constitue une partie du plan d'études des écoles publiques. Les élèves en sont dispensés par le maître de classe, sur demande écrite de leurs parents ou du tuteur. \*
 
-1.4.3 Dispositions applicables aux écoles secondaires privées
-1.4.3.1 Dispositions communes
-Art. 22
+<sup>2</sup> L'ecclésiastique désigné et contrôlé par l'autorité religieuse compétente a libre accès aux écoles publiques pour y donner les cours de religion prévus au programme. Les contestations relatives à l'horaire de cet enseignement sont tranchées par le Département.
 
-Reconnaissance
+###### Art. 29 \* …
 
-Une école secondaire privée peut solliciter du Conseil d'Etat la reconnaissance officielle de son enseignement.
-1
+###### Art. 30 Enseignement agricole et professionnel
 
-Le Conseil d'Etat apprécie l'opportunité de la reconnaissance. Il en prévoit
-dans un règlement les conditions et les effets. Il retire la reconnaissance
-lorsqu'il constate que l'enseignement est insuffisant.
-2
+<sup>1</sup> L'enseignement professionnel de l'agriculture est régi par la législation fédérale et cantonale.
 
-Art. 23
+<sup>2</sup> L'enseignement relatif à la formation professionnelle est organisé sur la base de la législation fédérale.
 
-Subsides
+###### Art. 31 Enfants inaptes à suivre l'enseignement officiel
 
-Le Conseil d'Etat peut octroyer une subvention à l'école secondaire reconnue, si la situation financière de cette école et son utilité publique le justifient.
-1
+<sup>1</sup> L'enfant éducable qui ne peut suivre l'école primaire ordinaire est placé, autant que possible, dans un établissement approprié. \*
 
-Les conditions à remplir pour bénéficier d'une subvention sont arrêtées par
-un règlement.
-2
+<sup>2</sup> A cette fin, l'Etat peut passer convention avec des établissements privés ou publics; en cas de besoin, l'Etat doit créer les établissements nécessaires.
 
-8
+<sup>3</sup> L'article 27, dernier alinéa, de la constitution cantonale est réservé.
 
-400.1
-Art. 24
+###### Art. 32 Enseignement à domicile
 
-Officialité des diplômes
+<sup>1</sup> Le Département peut autoriser un enfant à recevoir l'enseignement primaire à domicile. Le règlement précise les conditions.
 
-Le Département peut munir de son sceau et contresigner les diplômes délivrés par une école secondaire reconnue, lorsqu'elle soumet ses plans
-d'études et ses examens au contrôle de l'Etat. *
-1
+# 2 L'enseignement primaire
 
-Art. 25
+## 2.1 … \*
 
-Déclaration d'utilité publique
+###### Art. 33 \* …
 
-Le Conseil d'Etat peut déclarer d'utilité publique une école secondaire reconnue et l'exonérer de tout impôt cantonal et communal. Les communes
-seront entendues.
-1
+## 2.2 L'école primaire
 
-1.4.3.2 Dispositions particulières à l'école secondaire privée du
-premier degré
-Art. 26
+### 2.2.1 Dispositions générales
 
-Autorisation
+###### Art. 34 \* …
 
-Aussi longtemps que leur plan d'études s'étend sur la période de scolarité
-obligatoire, les écoles secondaires privées du premier degré peuvent être
-soumises au régime de l'autorisation, par le Conseil d'Etat agissant d'office
-ou à la requête de la commune. Les articles 19 à 21 sont applicables par
-analogie. *
-1
+###### Art. 35 \* …
 
-1.4.4 Ecoles de l'Eglise réformée
-Art. 27
+###### Art. 36 \* …
 
-Subvention des écoles de l'Eglise réformée
+###### Art. 37 \* …
 
-L'Etat et les communes allouent pour l'enseignement dans les écoles de
-l'Eglise réformée les mêmes prestations qu'aux écoles publiques.
-1
+###### Art. 38 \* …
 
-Les communes peuvent, ou mettre à disposition les locaux nécessaires, ou
-subventionner les constructions privées érigées par cette Eglise.
-2
+###### Art. 39 \* …
 
-Si les communes ne sont pas en mesure de fournir les locaux requis, l'Etat
-subventionne les constructions nécessaires à ces écoles dans la même mesure que celles des écoles publiques.
-3
+###### Art. 40 Absences - Permissions - Congés
 
-Sur requête conjointe d'une commune et de l'Eglise réformée, le Conseil
-d'Etat assimile les écoles protestantes aux écoles publiques.
-4
+<sup>1</sup> Les parents, les tuteurs et les tiers chez qui demeurent les enfants sont tenus de les envoyer à l'école et de justifier toute absence.
 
-Pour le surplus, les écoles de l'Eglise réformée sont soumises aux mêmes
-dispositions que les écoles privées des degrés primaire et secondaire (art.
-17 à 26).
-5
+<sup>2</sup> Les permissions et les congés sont accordés dans les limites de l'ordonnance. \*
 
-9
+<sup>3</sup> Les parents qui n'envoient pas leurs enfants à l'école publique sont tenus de le justifier à la direction. \*
 
-400.1
-6
+###### Art. 41 \* …
 
-Le Conseil d'Etat fixe dans un règlement les modalités d'application.
+### 2.2.2 Enseignement spécialisé \*
 
-1.5 Enseignements divers
-Art. 28
+###### Art. 42 \*
 
-Enseignement de la religion
+<sup>1</sup> La loi sur l'enseignement spécialisé règle le fonctionnement et l'organisation des diverses mesures à l'intention des élèves ayant des besoins éducatifs particuliers.
 
-L'enseignement de la religion constitue une partie du plan d'études des
-écoles publiques. Les élèves en sont dispensés par le maître de classe, sur
-demande écrite de leurs parents ou du tuteur. *
-1
+###### Art. 43 \* …
 
-L'ecclésiastique désigné et contrôlé par l'autorité religieuse compétente a
-libre accès aux écoles publiques pour y donner les cours de religion prévus
-au programme. Les contestations relatives à l'horaire de cet enseignement
-sont tranchées par le Département.
-2
+###### Art. 44 \* …
 
-Art. 29 *
+###### Art. 45 \* …
 
-…
+# 3 L'enseignement secondaire \*
 
-Art. 30
+## 3.1 Le cycle d'orientation \*
 
-Enseignement agricole et professionnel
+### 3.1.1 … \*
 
-L'enseignement professionnel de l'agriculture est régi par la législation fédérale et cantonale.
-1
+###### Art. 46 \* …
 
-L'enseignement relatif à la formation professionnelle est organisé sur la
-base de la législation fédérale.
-2
+###### Art. 47 \*
 
-Art. 31
+###### Art. 48 \*
 
-Enfants inaptes à suivre l'enseignement officiel
+### 3.1.2 … \*
 
-L'enfant éducable qui ne peut suivre l'école primaire ordinaire est placé,
-autant que possible, dans un établissement approprié. *
-1
+###### Art. 49 \* …
 
-A cette fin, l'Etat peut passer convention avec des établissements privés
-ou publics; en cas de besoin, l'Etat doit créer les établissements nécessaires.
-2
+###### Art. 50 \*
 
-3
+###### Art. 51 \*
 
-L'article 27, dernier alinéa, de la constitution cantonale est réservé.
+###### Art. 52 \* …
 
-Art. 32
+###### Art. 53 \* …
 
-Enseignement à domicile
+###### Art. 54 \* …
 
-Le Département peut autoriser un enfant à recevoir l'enseignement primaire à domicile. Le règlement précise les conditions.
-1
+###### Art. 55 \* …
 
-10
+###### Art. 56 \* …
 
-400.1
-2 L'enseignement primaire
-2.1 … *
-Art. 33 *
+### 3.1.3 Enseignement religieux \*
 
-…
+###### Art. 57 \* Principes
 
-2.2 L'école primaire
-2.2.1 Dispositions générales
-Art. 34 *
+<sup>1</sup> Les Eglises sont responsables de l'enseignement religieux et de l'animation spirituelle dans les écoles, pour les membres de leur confession. L'Etat et les communes apportent leur concours.
 
-…
+<sup>2</sup> L'enseignement religieux des Eglises fait partie du plan d'études. Il est donné dans le cadre de l'horaire scolaire. L'élève en est dispensé sur communication écrite. La signature des parents est nécessaire pour l'élève qui n'a pas 16 ans révolus. \*
 
-Art. 35 *
+<sup>3</sup> Si une Eglise n'est pas en mesure d'assumer sa tâche dans le cadre de l'école, l'Etat subventionne l'enseignement religieux donné en dehors de l'horaire scolaire.
 
-…
+###### Art. 58 \* Compétences
 
-Art. 36 *
+<sup>1</sup> Il appartient aux Eglises:
 
-…
+- a) \* de définir les objectifs, les plans d'études, les moyens pédagogiques et didactiques de l'enseignement religieux, dans les limites de la présente loi;
+- b) de former et de conférer l'habilitation aux professeurs de l'enseignement religieux;
+- c) de nommer les animateurs spirituels ou aumôniers, sous réserve de l'approbation de l'autorité scolaire compétente.
 
-Art. 37 *
+<sup>2</sup> Les Eglises exercent leurs compétences par le délégué de l'évêque et par le délégué du conseil synodal de l'Eglise réformée évangélique du Valais.
 
-…
+###### Art. 59 \* Personnel
 
-Art. 38 *
+<sup>1</sup> Les professeurs chargés de l'enseignement religieux sont nommés par l'autorité scolaire compétente après avoir obtenu l'habilitation des Eglises concernées.
 
-…
+<sup>2</sup> L'Etat peut nommer des conseillers-coordinateurs pour l'enseignement religieux, sur proposition des Eglises concernées.
 
-Art. 39 *
+<sup>3</sup> Les modalités d'application sont fixées par le règlement.
 
-…
+###### Art. 60 \* …
 
-Art. 40
+## 3.2 Les écoles secondaires du deuxième degré
 
-Absences - Permissions - Congés
+### 3.2.1 Dispositions générales
 
-Les parents, les tuteurs et les tiers chez qui demeurent les enfants sont tenus de les envoyer à l'école et de justifier toute absence.
-1
+#### 3.2.1.1 But et accès
 
-Les permissions et les congés sont accordés dans les limites de l'ordonnance. *
-2
+###### Art. 61
 
-Les parents qui n'envoient pas leurs enfants à l'école publique sont tenus
-de le justifier à la direction. *
-3
+<sup>1</sup> Tout élève qui a suivi avec succès le cycle d'enseignement d'une école secondaire du premier degré ou qui justifie d'une autre préparation suffisante peut accéder, aux conditions fixées par la loi sur le cycle d'orientation, à l'une des écoles secondaires du deuxième degré. \*
 
-Art. 41 *
+<sup>2</sup> L'enseignement secondaire du deuxième degré prépare aux carrières professionnelles ou aux études supérieures, selon le caractère propre de chaque école.
 
-…
+<sup>3</sup> La loi sur le cycle d'orientation prévoit notamment les conditions de promotion et les équivalences relatives à l'enseignement reçu dans d'autres écoles. Il organise, en outre, le programme d'enseignement et fixe les mesures disciplinaires. \*
 
-11
+#### 3.2.1.2 … \*
 
-400.1
-2.2.2 Enseignement spécialisé *
-Art. 42 *
-La loi sur l'enseignement spécialisé règle le fonctionnement et l'organisation des diverses mesures à l'intention des élèves ayant des besoins éducatifs particuliers.
-1
+###### Art. 62 \* …
 
-Art. 43 *
+###### Art. 63 \* …
 
-…
+###### Art. 64 \* …
 
-Art. 44 *
+###### Art. 65 \* …
 
-…
+### 3.2.2 … \*
 
-Art. 45 *
+###### Art. 66 \* …
 
-…
+###### Art. 67 \*
 
-3 L'enseignement secondaire *
-3.1 Le cycle d'orientation *
-3.1.1 … *
-Art. 46 *
+###### Art. 68 \* …
 
-…
+###### Art. 69 \* …
 
-Art. 47 *
-Art. 48 *
-3.1.2 … *
-Art. 49 *
-Art. 50 *
-Art. 51 *
-12
+### 3.2.3 Les collèges cantonaux
 
-…
+###### Art. 70 Buts et accès
 
-400.1
-Art. 52 *
+<sup>1</sup> Les collèges cantonaux préparent les élèves aux études supérieures ainsi qu'aux carrières commerciales et administratives.
 
-…
+<sup>2</sup> L'accès aux sections littéraire et générale des collèges est réglé conformément aux articles 55, 56 et 61.
 
-Art. 53 *
+###### Art. 71 Organisation et statut
 
-…
+<sup>1</sup> Sont reconnus comme collèges cantonaux: les collèges de l'Etat, de Sion et de Brigue, le collège de l'abbaye à Saint-Maurice.
 
-Art. 54 *
+<sup>2</sup> Le Conseil d'Etat règle, par convention avec l'abbaye, la contribution de l'Etat aux frais d'enseignement, de construction, d'aménagement des locaux et d'exploitation du collège.
 
-…
+<sup>3</sup> Le Conseil d'Etat ouvre dans les collèges cantonaux les sections d'enseignement nécessaires.
 
-Art. 55 *
+<sup>4</sup> Le Grand Conseil peut créer ou reconnaître d'autres établissements cantonaux d'instruction, notamment pour dispenser aux filles l'enseignement secondaire du deuxième degré.
 
-…
+###### Art. 72 Diplômes
 
-Art. 56 *
+<sup>1</sup> Les sections littéraire, scientifique et commerciale délivrent des certificats cantonaux de maturité.
 
-…
+<sup>2</sup> D'autres certificats et diplômes pourront être délivrés si de nouvelles sections ou de nouveaux établissements sont créés.
 
-3.1.3 Enseignement religieux *
-Art. 57 *
+###### Art. 73 Plan d'études \*
 
-Principes
+<sup>1</sup> Un règlement organise les collèges cantonaux et prévoit le plan d'études et d'examens de chaque section. Ce plan d'études tient compte notamment des exigences minimales posées par la législation fédérale pour la reconnaissance par l'autorité fédérale des certificats de maturité et des diplômes. \*
 
-Les Eglises sont responsables de l'enseignement religieux et de l'animation spirituelle dans les écoles, pour les membres de leur confession. L'Etat
-et les communes apportent leur concours.
-1
+<sup>2</sup> Le règlement fixe au surplus la durée de l'année scolaire et des congés et prévoit les mesures disciplinaires.
 
-L'enseignement religieux des Eglises fait partie du plan d'études. Il est donné dans le cadre de l'horaire scolaire. L'élève en est dispensé sur communication écrite. La signature des parents est nécessaire pour l'élève qui n'a
-pas 16 ans révolus. *
-2
+# 4 Le corps enseignant et les autorités scolaires
 
-Si une Eglise n'est pas en mesure d'assumer sa tâche dans le cadre de
-l'école, l'Etat subventionne l'enseignement religieux donné en dehors de
-l'horaire scolaire.
-3
+## 4.1 Le corps enseignant
 
-Art. 58 *
-1
+### 4.1.1 Personnel de l'enseignement primaire - Formation \*
 
-Compétences
+###### Art. 74 \* Formation de base et formation professionnelle
 
-Il appartient aux Eglises:
+<sup>1</sup> Les candidats à la formation d'enseignant pour les classes de l'école primaire doivent être titulaires d'un certificat de maturité reconnu par la Confédération. Le Département peut reconnaître d'autres titres qu'il juge équivalents. \*
 
-a) * de définir les objectifs, les plans d'études, les moyens pédagogiques et
-didactiques de l'enseignement religieux, dans les limites de la présente
-loi;
-b)
-de former et de conférer l'habilitation aux professeurs de l'enseignement religieux;
-c)
-de nommer les animateurs spirituels ou aumôniers, sous réserve de
-l'approbation de l'autorité scolaire compétente.
-Les Eglises exercent leurs compétences par le délégué de l'évêque et par
-le délégué du conseil synodal de l'Eglise réformée évangélique du Valais.
-2
+<sup>2</sup> Il peut en outre exiger des aptitudes et des dispositions spécifiques à la formation d'enseignant des classes primaires. \*
 
-13
+<sup>3</sup> L'admission peut être soumise à un concours d'entrée.
 
-400.1
-Art. 59 *
+<sup>4</sup> La formation professionnelle s'acquiert dans une institution de niveau tertiaire: la Haute Ecole pédagogique (HEP). \*
 
-Personnel
+###### Art. 74a \* Organisation
 
-Les professeurs chargés de l'enseignement religieux sont nommés par
-l'autorité scolaire compétente après avoir obtenu l'habilitation des Eglises
-concernées.
-1
+<sup>1</sup> La formation des enseignants pour les classes de l'école primaire relève du canton qui en assure l'organisation. \*
 
-L'Etat peut nommer des conseillers-coordinateurs pour l'enseignement religieux, sur proposition des Eglises concernées.
-2
+###### Art. 74b \* Compétences
 
-3
+<sup>1</sup> La création des structures nécessaires à la formation des enseignants des classes primaires est régie par la législation spéciale qui arrête notamment la durée de la formation professionnelle. \*
 
-Les modalités d'application sont fixées par le règlement.
+<sup>2</sup> Le Grand Conseil peut, par décision, charger le Conseil d'Etat de passer convention avec des collectivités ou des établissements publics ou privés en vue de leur confier la formation des candidats à l'enseignement dans les classes de l'école primaire. \*
 
-Art. 60 *
+###### Art. 74c \* Encadrement pédagogique
 
-…
+<sup>1</sup> L'encadrement pédagogique des enseignants, spécialement des débutants, est assuré par les directeurs, les inspecteurs et par les maîtres spécialement formés à cet effet, en collaboration avec la HEP. \*
 
-3.2 Les écoles secondaires du deuxième degré
-3.2.1 Dispositions générales
-3.2.1.1 But et accès
-Art. 61
-Tout élève qui a suivi avec succès le cycle d'enseignement d'une école secondaire du premier degré ou qui justifie d'une autre préparation suffisante
-peut accéder, aux conditions fixées par la loi sur le cycle d'orientation, à
-l'une des écoles secondaires du deuxième degré. *
-1
+###### Art. 74d \* Formation et statut des formateurs
 
-L'enseignement secondaire du deuxième degré prépare aux carrières professionnelles ou aux études supérieures, selon le caractère propre de
-chaque école.
-2
+<sup>1</sup> La formation et le statut des formateurs de la HEP sont régies par la législation spéciale. \*
 
-La loi sur le cycle d'orientation prévoit notamment les conditions de promotion et les équivalences relatives à l'enseignement reçu dans d'autres
-écoles. Il organise, en outre, le programme d'enseignement et fixe les mesures disciplinaires. *
-3
+###### Art. 74e \* Ordonnance
 
-3.2.1.2 … *
-Art. 62 *
+<sup>1</sup> Les mesures particulières relatives à l'admission des candidats à la HEP, à l'encadrement pédagogique des enseignants, débutants, à la création de nouvelles sections ou de cours spéciaux sont régies par une ordonnance du Conseil d'Etat. \*
 
-…
+<sup>2</sup> Ce dernier règle les cas particuliers.
 
-Art. 63 *
+###### Art. 75 \* …
 
-…
+###### Art. 76 \* …
 
-14
+###### Art. 77 \* …
 
-400.1
-Art. 64 *
+###### Art. 78 \*
 
-…
+###### Art. 79 \* …
 
-Art. 65 *
+###### Art. 80 \* …
 
-…
+###### Art. 81 Litiges
 
-3.2.2 … *
-Art. 66 *
+<sup>1</sup> Toute difficulté relative à l'école, survenant entre les élèves, les parents, les tuteurs ou les tiers et le personnel enseignant est tranchée par la commission scolaire, sous réserve de recours à l'inspecteur scolaire.
 
-…
+<sup>2</sup> Toute difficulté survenant entre le personnel enseignant ou les parents et l'autorité locale est du ressort de l'inspecteur scolaire, sous réserve de recours au Département.
 
-Art. 67 *
-Art. 68 *
+###### Art. 82 \* …
 
-…
+### 4.1.2 … \*
 
-Art. 69 *
+#### 4.1.2.1 … \*
 
-…
+###### Art. 83 \* …
 
-3.2.3 Les collèges cantonaux
-Art. 70
+###### Art. 84 \* …
 
-Buts et accès
+###### Art. 84a \*
 
-Les collèges cantonaux préparent les élèves aux études supérieures ainsi
-qu'aux carrières commerciales et administratives.
-1
+###### Art. 84b \*
 
-L'accès aux sections littéraire et générale des collèges est réglé conformément aux articles 55, 56 et 61.
-2
+###### Art. 85 \* …
 
-Art. 71
+#### 4.1.2.2 … \*
 
-Organisation et statut
+###### Art. 86 \* …
 
-Sont reconnus comme collèges cantonaux: les collèges de l'Etat, de Sion
-et de Brigue, le collège de l'abbaye à Saint-Maurice.
-1
+###### Art. 87 \* …
 
-Le Conseil d'Etat règle, par convention avec l'abbaye, la contribution de
-l'Etat aux frais d'enseignement, de construction, d'aménagement des locaux
-et d'exploitation du collège.
-2
+###### Art. 88 \* …
 
-Le Conseil d'Etat ouvre dans les collèges cantonaux les sections d'enseignement nécessaires.
-3
+### 4.1.3 Dispositions communes
 
-Le Grand Conseil peut créer ou reconnaître d'autres établissements cantonaux d'instruction, notamment pour dispenser aux filles l'enseignement secondaire du deuxième degré.
-4
+#### 4.1.3.1 … \*
 
-15
+###### Art. 89 \* …
 
-400.1
-Art. 72
+#### 4.1.3.1a Formation spéciale \*
 
-Diplômes
+###### Art. 89a \* Economie familiale - Travaux manuels - Activités créatrices manuelles
 
-Les sections littéraire, scientifique et commerciale délivrent des certificats
-cantonaux de maturité.
-1
+<sup>1</sup> Les enseignants d'économie familiale, de travaux manuels, d'activités créatrices manuelles et autres disciplines de nature analogue doivent justifier d'une bonne formation générale, d'une formation psychopédagogique et d'une formation spécifique attestée dans la branche enseignée.
 
-D'autres certificats et diplômes pourront être délivrés si de nouvelles sections ou de nouveaux établissements sont créés.
-2
+<sup>2</sup> Le Département précise les exigences requises.
 
-Art. 73
+<sup>3</sup> Ces formations peuvent être organisées sur le plan intercantonal.
 
-Plan d'études *
+###### Art. 89b \* Education artistique
 
-Un règlement organise les collèges cantonaux et prévoit le plan d'études et
-d'examens de chaque section. Ce plan d'études tient compte notamment
-des exigences minimales posées par la législation fédérale pour la reconnaissance par l'autorité fédérale des certificats de maturité et des diplômes. *
-1
+<sup>1</sup> Les enseignants des disciplines artistiques doivent justifier d'une bonne formation générale, d'une formation psychopédagogique et d'une formation spécifique dispensée par les institutions officielles habilitées à décerner ces titres d'enseignement.
 
-Le règlement fixe au surplus la durée de l'année scolaire et des congés et
-prévoit les mesures disciplinaires.
-2
+###### Art. 89c \* Education physique
 
-4 Le corps enseignant et les autorités scolaires
-4.1 Le corps enseignant
-4.1.1 Personnel de l'enseignement primaire - Formation *
-Art. 74 *
+<sup>1</sup> Les maîtres d'éducation physique sont formés selon les dispositions fédérales ou universitaires en la matière.
 
-Formation de base et formation professionnelle
+###### Art. 89d \* …
 
-Les candidats à la formation d'enseignant pour les classes de l'école primaire doivent être titulaires d'un certificat de maturité reconnu par la Confédération. Le Département peut reconnaître d'autres titres qu'il juge équivalents. *
-1
+###### Art. 89e \* Titres de formation spéciale
 
-Il peut en outre exiger des aptitudes et des dispositions spécifiques à la formation d'enseignant des classes primaires. *
-2
+<sup>1</sup> L'ordonnance du Conseil d'Etat précise, par division de l'enseignement, par école et par discipline, les titres requis pour pouvoir enseigner notamment les disciplines spéciales prévues aux articles 89a à 89c de la présente loi ainsi que les arts visuels, l'informatique et la musique.
 
-3
+#### 4.1.3.2 … \*
 
-L'admission peut être soumise à un concours d'entrée.
+###### Art. 90 \* …
 
-La formation professionnelle s'acquiert dans une institution de niveau tertiaire: la Haute Ecole pédagogique (HEP). *
-4
+###### Art. 90a \* …
 
-16
+###### Art. 90b \* …
 
-400.1
-Art. 74a * Organisation
-La formation des enseignants pour les classes de l'école primaire relève du
-canton qui en assure l'organisation. *
-1
+###### Art. 90c \* …
 
-Art. 74b * Compétences
-La création des structures nécessaires à la formation des enseignants des
-classes primaires est régie par la législation spéciale qui arrête notamment
-la durée de la formation professionnelle. *
-1
+#### 4.1.3.3 Traitement
 
-Le Grand Conseil peut, par décision, charger le Conseil d'Etat de passer
-convention avec des collectivités ou des établissements publics ou privés en
-vue de leur confier la formation des candidats à l'enseignement dans les
-classes de l'école primaire. *
-2
+###### Art. 91 a) Personnel de l'enseignement primaire et secondaire du premier degré
 
-Art. 74c * Encadrement pédagogique
-L'encadrement pédagogique des enseignants, spécialement des débutants, est assuré par les directeurs, les inspecteurs et par les maîtres spécialement formés à cet effet, en collaboration avec la HEP. *
-1
+<sup>1</sup> Le traitement et le mode de rétribution du personnel de l'enseignement primaire et secondaire du premier degré sont fixés par la loi. L'article 54 est réservé. \*
 
-Art. 74d * Formation et statut des formateurs
-La formation et le statut des formateurs de la HEP sont régies par la législation spéciale. *
-1
+###### Art. 92 Dispositions réglementaires
 
-Art. 74e * Ordonnance
-Les mesures particulières relatives à l'admission des candidats à la HEP, à
-l'encadrement pédagogique des enseignants, débutants, à la création de
-nouvelles sections ou de cours spéciaux sont régies par une ordonnance du
-Conseil d'Etat. *
-1
+<sup>1</sup> Le règlement fixe les modalités de paiement des traitements. Il prévoit le mode de répartition des charges des écoles régionales entre les communes intéressées.
 
-2
+###### Art. 93 b) Personnel enseignant des établissements cantonaux
 
-Ce dernier règle les cas particuliers.
+<sup>1</sup> Le traitement du personnel enseignant des collèges et des autres établissements cantonaux est fixé par la loi. Les conventions avec l'autorité ecclésiastique et les congrégations religieuses sont réservées.
 
-Art. 75 *
+<sup>2</sup> Le Département est chargé de l'exécution de la présente loi. \*
 
-…
+###### Art. 94 Contribution communale
 
-Art. 76 *
+<sup>1</sup> Les communes du siège des collèges et établissements cantonaux peuvent être appelées à contribuer aux dépenses d'exploitation.
 
-…
+<sup>2</sup> Cette contribution est fixée par le Grand Conseil.
 
-Art. 77 *
+#### 4.1.3.4 … \*
 
-…
+###### Art. 95 \* …
 
-17
+###### Art. 96 \* …
 
-400.1
-Art. 78 *
-Art. 79 *
+###### Art. 97 \* …
 
-…
+#### 4.1.3.5 … \*
 
-Art. 80 *
+###### Art. 98 \* …
 
-…
+## 4.2 Les autorités scolaires
 
-Art. 81
+### 4.2.1 Commissions et inspecteurs scolaires
 
-Litiges
+#### 4.2.1.1 Commissions scolaires locales et régionales
 
-Toute difficulté relative à l'école, survenant entre les élèves, les parents,
-les tuteurs ou les tiers et le personnel enseignant est tranchée par la commission scolaire, sous réserve de recours à l'inspecteur scolaire.
-1
+###### Art. 99 \* Organisation de la commission scolaire
 
-Toute difficulté survenant entre le personnel enseignant ou les parents et
-l'autorité locale est du ressort de l'inspecteur scolaire, sous réserve de recours au Département.
-2
+<sup>1</sup> Le Conseil communal ou le conseil d'administration, sur proposition des conseils communaux respectifs, nomme la commission scolaire pour la durée de la période administrative. Dans la commission scolaire des écoles intercommunales, les communes concernées sont représentées équitablement.
 
-Art. 82 *
+<sup>2</sup> Lors de délibérations sur des questions d'enseignement ou d'organisation scolaire, le directeur et un délégué des enseignants assistent à la séance de la commission scolaire avec voix consultative.
 
-…
+<sup>3</sup> Lors de délibérations sur l'enseignement religieux, un délégué de chaque Eglise concernée assiste à la séance avec voix délibérative si elle n'a pas de représentant permanent.
 
-4.1.2 … *
-4.1.2.1 … *
-Art. 83 *
+<sup>4</sup> Les parents sont représentés dans la commission scolaire.
 
-…
+<sup>5</sup> Les dispositions d'exécution concernant la composition de la commission scolaire communale ou intercommunale sont déterminées par une ordonnance du Conseil d'Etat. \*
 
-Art. 84 *
+###### Art. 100 \* Attributions de la commission scolaire
 
-…
+<sup>1</sup> La commission scolaire s'assure de l'exécution des dispositions légales ainsi que des directives du Département et des inspecteurs scolaires et celles des autorités communales et régionales compétentes.
 
-Art. 84a *
-Art. 84b *
-Art. 85 *
+<sup>2</sup> Elle a notamment les attributions suivantes:
 
-…
+- a) elle donne son préavis pour l'engagement de l'enseignant et la résiliation de son contrat, pour les mesures disciplinaires et pour l'établissement du plan de scolarité;
+- b) \* …
+- c) elle informe et consulte les parents et leurs associations sur les questions scolaires importantes.
 
-4.1.2.2 … *
-Art. 86 *
-18
+<sup>3</sup> Le règlement communal ou intercommunal peut confier d'autres attributions à la commission scolaire.
 
-…
+<sup>4</sup> Le Conseil communal ou le conseil d'administration veillent à l'exécution des obligations de la commission scolaire. En cas de négligence, le Département prend les mesures nécessaires.
 
-400.1
-Art. 87 *
+###### Art. 101 Directeur des écoles
 
-…
+<sup>1</sup> Les communes peuvent confier une partie des attributions de la commission scolaire à un directeur d'école, aux conditions prévues par le règlement communal ou intercommunal y relatif. \*
 
-Art. 88 *
+<sup>2</sup> Le Conseil d'Etat édicte une ordonnance concernant les directeurs de la scolarité obligatoire. \*
 
-…
+<sup>3</sup> L'Etat subventionne le traitement du directeur d'école. \*
 
-4.1.3 Dispositions communes
-4.1.3.1 … *
-Art. 89 *
+###### Art. 102 Contestations
 
-…
+<sup>1</sup> Tout différend dans lequel est impliqué le directeur des écoles est tranché par l'inspecteur, sous réserve de recours au Département, s'il s'agit de tâches pédagogiques. \*
 
-4.1.3.1a Formation spéciale *
-Art. 89a * Economie familiale - Travaux manuels - Activités créatrices manuelles
-Les enseignants d'économie familiale, de travaux manuels, d'activités créatrices manuelles et autres disciplines de nature analogue doivent justifier
-d'une bonne formation générale, d'une formation psychopédagogique et
-d'une formation spécifique attestée dans la branche enseignée.
-1
+<sup>2</sup> Tout différend dans lequel est impliqué le directeur des écoles est tranché par la commission scolaire, sous réserve de recours au Conseil communal, s'il s'agit de tâches de proximité. \*
 
-2
+#### 4.2.1.2 Inspecteurs scolaires
 
-Le Département précise les exigences requises.
+###### Art. 103 \* …
 
-3
+###### Art. 104 \* …
 
-Ces formations peuvent être organisées sur le plan intercantonal.
+###### Art. 105 \* …
 
-Art. 89b * Education artistique
-Les enseignants des disciplines artistiques doivent justifier d'une bonne
-formation générale, d'une formation psychopédagogique et d'une formation
-spécifique dispensée par les institutions officielles habilitées à décerner ces
-titres d'enseignement.
-1
+###### Art. 106 Contestations
 
-Art. 89c * Education physique
-Les maîtres d'éducation physique sont formés selon les dispositions fédérales ou universitaires en la matière.
-1
+<sup>1</sup> Les différends dans lesquels est impliqué l'inspecteur sont tranchés par le Département. Le recours au Conseil d'Etat est réservé.
 
-Art. 89d * …
+#### 4.2.1.3 Commissions cantonales de l'enseignement
 
-19
+###### Art. 107 Composition - Nomination
 
-400.1
-Art. 89e * Titres de formation spéciale
-L'ordonnance du Conseil d'Etat précise, par division de l'enseignement, par
-école et par discipline, les titres requis pour pouvoir enseigner notamment
-les disciplines spéciales prévues aux articles 89a à 89c de la présente loi
-ainsi que les arts visuels, l'informatique et la musique.
-1
+<sup>1</sup> Il est constitué une commission cantonale de l'enseignement primaire et une commission cantonale de l'enseignement secondaire.
 
-4.1.3.2 … *
-Art. 90 *
+<sup>2</sup> Ces commissions sont nommées par le Conseil d'Etat.
 
-…
+###### Art. 108 Tâches et organisation
 
-Art. 90a * …
-Art. 90b * …
-Art. 90c * …
-4.1.3.3 Traitement
-Art. 91
+<sup>1</sup> Les commissions cantonales conseillent le Département dans l'élaboration des plans d'études et le choix des manuels de l'enseignement primaire et secondaire. \*
 
-a) Personnel de l'enseignement primaire et secondaire du premier degré
+<sup>2</sup> Les membres des commissions font partie du jury des examens.
 
-Le traitement et le mode de rétribution du personnel de l'enseignement primaire et secondaire du premier degré sont fixés par la loi. L'article 54 est réservé. *
-1
+<sup>3</sup> Le règlement organise les commissions et leurs sections. Il fixe leurs autres attributions.
 
-Art. 92
+### 4.2.2 Conseil de l'instruction publique
 
-Dispositions réglementaires
+###### Art. 109 Composition - Nomination
 
-Le règlement fixe les modalités de paiement des traitements. Il prévoit le
-mode de répartition des charges des écoles régionales entre les communes
-intéressées.
-1
+<sup>1</sup> Un conseil de l'instruction publique, nommé par le Conseil d'Etat, est constitué. Il est présidé par le chef du Département.
 
-Art. 93
+<sup>2</sup> Les commissions cantonales de l'enseignement y sont représentées.
 
-b) Personnel enseignant des établissements cantonaux
+###### Art. 110 Attributions
 
-Le traitement du personnel enseignant des collèges et des autres établissements cantonaux est fixé par la loi. Les conventions avec l'autorité ecclésiastique et les congrégations religieuses sont réservées.
-1
+<sup>1</sup> Le conseil est l'organe consultatif du Département pour les questions relatives à l'instruction et à l'éducation.
 
-2
+<sup>2</sup> Un règlement fixe l'effectif de ce conseil et ses autres attributions.
 
-20
+# 5 Dispositions administratives, financières, pénales et diverses
 
-Le Département est chargé de l'exécution de la présente loi. *
+## 5.1 Edifices, locaux et matériel scolaires
 
-400.1
-Art. 94
+###### Art. 111 Obligation des communes
 
-Contribution communale
+<sup>1</sup> Chaque commune doit être pourvue des édifices, locaux, places de récréation, de gymnastique, ainsi que du mobilier et du matériel nécessaires à l'application de la loi.
 
-Les communes du siège des collèges et établissements cantonaux
-peuvent être appelées à contribuer aux dépenses d'exploitation.
-1
+<sup>2</sup> En cas d'inexécution des ordres du Département relatifs à cette obligation, celui-ci ordonne et surveille la construction ou la réparation des édifices scolaires, aux frais de la commune intéressée. Le recours au Conseil d'Etat est réservé.
 
-2
+###### Art. 112 Approbation des plans et emplacements
 
-Cette contribution est fixée par le Grand Conseil.
+<sup>1</sup> Les plans de construction, de transformation ou de réparation sont soumis à l'approbation du Département.
 
-4.1.3.4 … *
-Art. 95 *
+<sup>2</sup> L'approbation est également nécessaire pour le choix de l'emplacement ou l'acquisition d'un bâtiment destiné à l'école.
 
-…
+###### Art. 113 Règlement des constructions et de l'entretien
 
-Art. 96 *
+<sup>1</sup> Le Conseil d'Etat fixe dans un règlement les conditions que doivent remplir les constructions scolaires pour être conformes aux exigences de l'hygiène et satisfaire aux besoins de l'école. Il prévoit les dispositions à prendre par les communes et par l'Etat pour isoler l'école de tout établissement public et lui garantir sa destination.
 
-…
+<sup>2</sup> Le règlement arrête, en outre, les mesures à prendre par les communes pour l'entretien des édifices, des locaux, des places de récréation et de gymnastique et du matériel scolaire. Les charges qui en résultent, de même que l'éclairage et le chauffage, incombent aux communes.
 
-Art. 97 *
+<sup>3</sup> Le Département s'assure, par des contrôles réguliers, de l'exécution correcte de toutes ces obligations.
 
-…
+###### Art. 114 \* …
 
-4.1.3.5 … *
-Art. 98 *
+###### Art. 115 Achat de manuels scolaires \*
 
-…
+<sup>1</sup> Les communes font l'acquisition des manuels en usage dans les classes primaires et secondaires du premier degré auprès de l'organisme responsable des moyens d'enseignement. \*
 
-4.2 Les autorités scolaires
-4.2.1 Commissions et inspecteurs scolaires
-4.2.1.1 Commissions scolaires locales et régionales
-Art. 99 *
+<sup>2</sup> Les manuels scolaires livrés par l'organisme ou par les déposants attitrés sont subventionnés par l'Etat à hauteur de 30 pour cent. \*
 
-Organisation de la commission scolaire
+<sup>3</sup> … \*
 
-Le Conseil communal ou le conseil d'administration, sur proposition des
-conseils communaux respectifs, nomme la commission scolaire pour la durée de la période administrative. Dans la commission scolaire des écoles intercommunales, les communes concernées sont représentées équitablement.
-1
+<sup>4</sup> … \*
 
-Lors de délibérations sur des questions d'enseignement ou d'organisation
-scolaire, le directeur et un délégué des enseignants assistent à la séance de
-la commission scolaire avec voix consultative.
-2
+<sup>5</sup> … \*
 
-21
+<sup>6</sup> … \*
 
-400.1
-Lors de délibérations sur l'enseignement religieux, un délégué de chaque
-Eglise concernée assiste à la séance avec voix délibérative si elle n'a pas
-de représentant permanent.
-3
+<sup>7</sup> Le Grand Conseil peut, par décret, introduire la gratuité des manuels scolaires pour toutes les communes, dans le cadre du présent article. \*
 
-4
+## 5.2 Hygiène et service sanitaire
 
-Les parents sont représentés dans la commission scolaire.
+###### Art. 116 Service sanitaire
 
-Les dispositions d'exécution concernant la composition de la commission
-scolaire communale ou intercommunale sont déterminées par une ordonnance du Conseil d'Etat. *
-5
+<sup>1</sup> La surveillance médicale des écoles publiques et privées et le contrôle de l'hygiène des locaux scolaires incombent à un service sanitaire.
 
-Art. 100 * Attributions de la commission scolaire
-La commission scolaire s'assure de l'exécution des dispositions légales
-ainsi que des directives du Département et des inspecteurs scolaires et
-celles des autorités communales et régionales compétentes.
-1
+<sup>2</sup> Le service est assuré par les médecins et dentistes scolaires, les infirmières visiteuses, le service radio-photographique et le service médico-pédagogique ou psychologique.
 
-2
+<sup>3</sup> Le personnel du service sanitaire est nommé par le Conseil d'Etat. Le service est organisé par un règlement qui détermine ses attributions, son mode de rémunération et qui définit son statut par rapport au Département de l'instruction publique et au Département de la santé publique.
 
-Elle a notamment les attributions suivantes:
+<sup>4</sup> Le règlement fixe la nature et l'étendue des prestations sanitaires dont les frais incombent à l'Etat.
 
-a)
+###### Art. 117 Collaboration du personnel enseignant et de la commission scolaire
 
-elle donne son préavis pour l'engagement de l'enseignant et la résiliation de son contrat, pour les mesures disciplinaires et pour l'établissement du plan de scolarité;
-b) * …
-c)
-elle informe et consulte les parents et leurs associations sur les questions scolaires importantes.
-Le règlement communal ou intercommunal peut confier d'autres attributions à la commission scolaire.
-3
+<sup>1</sup> Le personnel enseignant, les commissions scolaires et l'inspecteur signalent au service sanitaire toute anomalie physique ou psychique et tout retard manifeste des élèves.
 
-Le Conseil communal ou le conseil d'administration veillent à l'exécution
-des obligations de la commission scolaire. En cas de négligence, le Département prend les mesures nécessaires.
-4
+<sup>2</sup> Le service détermine les mesures à prendre. Il en informe la commission scolaire.
 
-Art. 101
+<sup>3</sup> La commission scolaire avise les parents, le tuteur ou la chambre pupillaire, et s'assure de l'exécution des mesures proposées. Au besoin, elle s'adresse au Département.
 
-Directeur des écoles
+## 5.3 Subventions de l'Etat
 
-Les communes peuvent confier une partie des attributions de la commission scolaire à un directeur d'école, aux conditions prévues par le règlement
-communal ou intercommunal y relatif. *
-1
+###### Art. 118 \* Bâtiments scolaires et places
 
-Le Conseil d'Etat édicte une ordonnance concernant les directeurs de la
-scolarité obligatoire. *
-2
+<sup>1</sup> L’Etat subventionne l’achat, la construction, l’agrandissement des édifices et des locaux scolaires destinés à l’enseignement public de la scolarité obligatoire. L’Etat subventionne également les rénovations qui touchent la structure, l’enveloppe des bâtiments et la location des locaux mis temporairement à la disposition des communes. Il subventionne dans la même proportion l’aménagement de places de récréation ou de gymnastique.
 
-3
+<sup>2</sup> …
 
-22
+###### Art. 118a \*
 
-L'Etat subventionne le traitement du directeur d'école. *
+<sup>1</sup> Les dépenses et subventions cantonales découlant de cette loi et de ses dispositions d'exécution sont décidées par le Conseil d'Etat lorsque le montant devisé ne dépasse pas 500'000 francs. Dans le cas contraire, elles le sont par un décret du Grand Conseil.
 
-400.1
-Art. 102
+<sup>2</sup> Le Grand Conseil peut modifier ce montant pour lequel le Conseil d'Etat est compétent.
 
-Contestations
+###### Art. 119 Calcul de la subvention
 
-Tout différend dans lequel est impliqué le directeur des écoles est tranché
-par l'inspecteur, sous réserve de recours au Département, s'il s'agit de
-tâches pédagogiques. *
-1
+<sup>1</sup> La subvention de base s'élève à 30 pour cent de la dépense admise. \*
 
-Tout différend dans lequel est impliqué le directeur des écoles est tranché
-par la commission scolaire, sous réserve de recours au Conseil communal,
-s'il s'agit de tâches de proximité. *
-2
+###### Art. 120 \* Autres subventions cantonales
 
-4.2.1.2 Inspecteurs scolaires
-Art. 103 * …
-Art. 104 * …
-Art. 105 * …
-Art. 106
+<sup>1</sup> Lorsque les dispositions de la loi prévoient une subvention cantonale, seule la dépense admise est prise en considération. \*
 
-Contestations
+<sup>2</sup> Lorsque la loi prévoit la possibilité d'une subvention cantonale, l'octroi d'une aide est notamment subordonné à l'existence d'un intérêt public et, en règle générale, à une contribution appropriée d'une collectivité publique ou de tiers. Conformément aux dispositions d'un règlement, l'Etat peut subventionner à 30 pour cent notamment: \*
 
-Les différends dans lesquels est impliqué l'inspecteur sont tranchés par le
-Département. Le recours au Conseil d'Etat est réservé.
-1
+- a) les communes qui créent et gèrent des bibliothèques;
+- b) …
+- c) …
+- d) l'acquisition de livres, d'appareils et d'instruments nécessaires à l'enseignement;
+- e) les échanges linguistiques et l'enseignement en immersion dans les classes du cycle d'orientation.
 
-4.2.1.3 Commissions cantonales de l'enseignement
-Art. 107
+<sup>3</sup> L'Etat peut subventionner les associations poursuivant un but scientifique, artistique ou littéraire. Il peut subventionner ou créer des foyers d'étudiants dans le canton et hors de celui-ci. \*
 
-Composition - Nomination
+<sup>4</sup> … \*
 
-Il est constitué une commission cantonale de l'enseignement primaire et
-une commission cantonale de l'enseignement secondaire.
-1
+<sup>5</sup> … \*
 
-2
+<sup>6</sup> … \*
 
-Ces commissions sont nommées par le Conseil d'Etat.
+###### Art. 120a \* Foyers culturels
 
-Art. 108
+<sup>1</sup> L'Etat encourage les initiatives qui, dans un souci de complémentarité, visent à donner à un centre scolaire un rayonnement culturel communal ou régional.
 
-Tâches et organisation
+<sup>2</sup> Il favorise notamment, par l'octroi de subventions:
 
-Les commissions cantonales conseillent le Département dans l'élaboration
-des plans d'études et le choix des manuels de l'enseignement primaire et
-secondaire. *
-1
+- a) la création et la gestion de bibliothèques scolaires et/ou de lecture publique;
+- b) l'équipement à l'intérieur des centres scolaires de salles permettant l'organisation de conférences, de concerts, de manifestations théâtrales et d'expositions.
 
-2
+<sup>3</sup> Des décharges peuvent être accordées à des enseignants du centre scolaire pour assurer la gestion et l'animation de ces activités. Si nécessaire une formation spécifique peut être exigée. Les communes peuvent toutefois engager du personnel spécialisé dont le salaire est subventionné conformément à la loi.
 
-Les membres des commissions font partie du jury des examens.
+<sup>4</sup> Les locaux et équipements des centres scolaires sont ouverts au public.
 
-Le règlement organise les commissions et leurs sections. Il fixe leurs
-autres attributions.
-3
+###### Art. 120b \* Activités parascolaires
 
-23
+<sup>1</sup> L'Etat encourage les activités parascolaires organisées dans le cadre d'un centre scolaire en vue du développement harmonieux de la jeunesse et de l'utilisation du temps de loisir, notamment dans les domaines des activités créatrices, des manifestations artistiques et du sport. Ces activités peuvent être ouvertes au public.
 
-400.1
-4.2.2 Conseil de l'instruction publique
-Art. 109
+<sup>2</sup> A cet effet, l'Etat peut accorder des subventions et des décharges. Des facilités sont offertes aux jeunes pour l'exercice de leurs activités parascolaires.
 
-Composition - Nomination
+<sup>3</sup> En outre, l'Etat peut subventionner les activités religieuses parascolaires (animation spirituelle). Ces activités sont organisées par les Eglises en complément de l'enseignement religieux.
 
-Un conseil de l'instruction publique, nommé par le Conseil d'Etat, est
-constitué. Il est présidé par le chef du Département.
-1
+###### Art. 121 \* …
 
-2
+## 5.4 Mesures disciplinaires et pénales applicables dans les limites de la scolarité obligatoire
 
-Les commissions cantonales de l'enseignement y sont représentées.
+###### Art. 122 \* …
 
-Art. 110
+###### Art. 123 \* …
 
-Attributions
+###### Art. 124 \* …
 
-Le conseil est l'organe consultatif du Département pour les questions relatives à l'instruction et à l'éducation.
-1
+###### Art. 125 \* …
 
-2
+###### Art. 126 Sanctions contre les autorités
 
-Un règlement fixe l'effectif de ce conseil et ses autres attributions.
+<sup>1</sup> Les membres des autorités scolaires, ainsi que les membres de l'autorité ou de l'administration communale qui manquent gravement aux obligations leur incombant en vertu de la présente loi, sont passibles, en cas de négligence grave, des amendes prévues par l'ordonnance. \*
 
-5 Dispositions administratives, financières, pénales et diverses
-5.1 Edifices, locaux et matériel scolaires
-Art. 111
+<sup>2</sup> Les amendes sont prononcées par le Département sous réserve de recours au Conseil d'Etat.
 
-Obligation des communes
+###### Art. 127 \* Ordonnance
 
-Chaque commune doit être pourvue des édifices, locaux, places de récréation, de gymnastique, ainsi que du mobilier et du matériel nécessaires à l'application de la loi.
-1
+<sup>1</sup> L'ordonnance prévoit la procédure applicable en matière de sanctions disciplinaires et pénales; elle organise les voies de recours et décide de l'affectation des amendes, dans les limites de la loi.
 
-En cas d'inexécution des ordres du Département relatifs à cette obligation,
-celui-ci ordonne et surveille la construction ou la réparation des édifices scolaires, aux frais de la commune intéressée. Le recours au Conseil d'Etat est
-réservé.
-2
+## 5.5 Dispositions transitoires et finales
 
-Art. 112
+###### Art. 128 \* …
 
-Approbation des plans et emplacements
+###### Art. 129 Recours
 
-Les plans de construction, de transformation ou de réparation sont soumis
-à l'approbation du Département.
-1
+<sup>1</sup> Les décisions administratives des autorités sont susceptibles de recours. Les dispositions de la loi sur la procédure et la juridiction administratives sont applicables. \*
 
-L'approbation est également nécessaire pour le choix de l'emplacement ou
-l'acquisition d'un bâtiment destiné à l'école.
-2
+###### Art. 129a \* Décret
 
-24
+<sup>1</sup> Un décret du Grand Conseil fixe les modalités et/ou critères relatifs:
 
-400.1
-Art. 113
+- a) aux conditions d'admission au cycle d'orientation;
+- b) à l'organisation des trois années du cycle d'orientation;
+- c) aux effectifs des classes du cycle d'orientation;
+- d) à l'accès à l'enseignement secondaire du deuxième degré.
 
-Règlement des constructions et de l'entretien
+###### Art. 130 \* …
 
-Le Conseil d'Etat fixe dans un règlement les conditions que doivent remplir
-les constructions scolaires pour être conformes aux exigences de l'hygiène
-et satisfaire aux besoins de l'école. Il prévoit les dispositions à prendre par
-les communes et par l'Etat pour isoler l'école de tout établissement public et
-lui garantir sa destination.
-1
+###### Art. 131 Abrogation
 
-Le règlement arrête, en outre, les mesures à prendre par les communes
-pour l'entretien des édifices, des locaux, des places de récréation et de gymnastique et du matériel scolaire. Les charges qui en résultent, de même que
-l'éclairage et le chauffage, incombent aux communes.
-2
+<sup>1</sup> Sont abrogées dès l'entrée en vigueur de la présente loi:
 
-Le Département s'assure, par des contrôles réguliers, de l'exécution correcte de toutes ces obligations.
-3
+- a) la loi sur l'enseignement primaire et ménager du 16 novembre 1946;
+- b) la loi sur l'enseignement secondaire du 25 novembre 1910;
+- c) la loi concernant les conditions d'engagement du personnel enseignant des écoles primaires et des cours complémentaires du 15 novembre 1930;
+- d) \* la loi concernant l'organisation de l'école valaisanne du 12 mai 1971;
+- e) \* le décret concernant l'introduction du cycle d'orientation du 16 mai 1972.
 
-Art. 114 * …
-Art. 115
+<sup>2</sup> Est également abrogée toute autre disposition contraire à la présente loi.
 
-Achat de manuels scolaires *
+###### Art. 132 \* Règlements, conventions et statuts intercommunaux - Entrée en vigueur
 
-Les communes font l'acquisition des manuels en usage dans les classes
-primaires et secondaires du premier degré auprès de l'organisme responsable des moyens d'enseignement. *
-1
+<sup>1</sup> Les règlements communaux et intercommunaux prévus par la présente loi devront au besoin être édictés ou adaptés, conformément aux dispositions révisées, jusqu'au 31 mars 1990. Les statuts ou les conventions concernant l'organisation des écoles intercommunales devront faire l'objet des mêmes mesures jusqu'au 31 mars 1990.
 
-Les manuels scolaires livrés par l'organisme ou par les déposants attitrés
-sont subventionnés par l'Etat à hauteur de 30 pour cent. *
-2
+<sup>2</sup> Le Conseil d'Etat élabore des règlements, statuts et conventions types à l'intention des communes.
 
-3
+<sup>3</sup> Le Conseil d'Etat arrête la date d'entrée en vigueur de la présente loi.
 
-…*
+RCV RO/AGS 1962 f 196 | d 196, 1963 f 100 | d 98
 
-4
+# Tableau des modifications par date de décision
 
-…*
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 04.07.1962 | 01.09.1963 | Acte législatif | première version | RO/AGS 1962 f 196 \| d 196, 1963 f 100 \| d 98 |
+| 24.06.1980 | 01.05.1981 | Art. 118a | introduit | RO/AGS 1980 f 9, 22 \| d 11, 24 |
+| 16.05.1986 | 01.09.1987 | Art. 2 al. 2 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 2a | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 3 al. 2 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 3 al. 3 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 3a | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 5 al. 1, c) | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 5 al. 1, d) | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 5 al. 2 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 6 al. 1 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 8 al. 3 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 8 al. 4 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 8 al. 5 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 8 al. 6 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 10 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 11 al. 1 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 11 al. 2 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 11 al. 3 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 14 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 16 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 35 al. 1 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 36 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Titre 3 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Titre 3.1 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Titre 3.1.1 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 46 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 47 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 48 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Titre 3.1.2 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 49 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 50 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 51 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 52 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 53 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 54 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 55 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 56 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Titre 3.1.3 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 57 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 58 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 59 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 60 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 75 al. 1 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 75 al. 2 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 86 al. 1 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 86 al. 2 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 99 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 100 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 101 al. 1 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 101 al. 2 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 101 al. 3 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 104 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 105 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 120 al. 1 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 120 al. 2 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 120 al. 3 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 120 al. 4 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 120 al. 5 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 120 al. 6 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 120a | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 120b | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 128 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 129 al. 1 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 129a | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 130 al. 3 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 130 al. 4 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 131 al. 1, d) | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 131 al. 1, e) | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 16.05.1986 | 01.09.1987 | Art. 132 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| 17.11.1988 | 01.01.1990 | Art. 13 al. 1 | abrogé | RO/AGS 1989 f 23, 176 \| d 23, 179 |
+| 17.11.1988 | 01.01.1990 | Art. 13 al. 2 | abrogé | RO/AGS 1989 f 23, 176 \| d 23, 179 |
+| 17.11.1988 | 01.01.1990 | Art. 13 al. 3 | abrogé | RO/AGS 1989 f 23, 176 \| d 23, 179 |
+| 17.11.1988 | 01.01.1990 | Art. 120 al. 4, d) | abrogé | RO/AGS 1989 f 23, 176 \| d 23, 179 |
+| 28.06.1989 | 01.01.1991 | Art. 114 | abrogé | RO/AGS 1990 f 6 \| d 6 |
+| 17.11.1994 | 01.07.1997 | Art. 1 al. 2 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 7 al. 1, a) | abrogé | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Titre 3.2.2 | abrogé | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 66 | abrogé | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 67 | abrogé | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 68 | abrogé | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 69 | abrogé | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Titre 4.1.1 | modifié | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 74 | révisé totalement | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 74a | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 74b | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 74c | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 74d | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 74e | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Titre 4.1.2 | modifié | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Titre 4.1.2.1 | modifié | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 83 | révisé totalement | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 84 | révisé totalement | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 84a | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 84b | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 85 | abrogé | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 87 al. 1 | modifié | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Titre 4.1.3.1a | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 89a | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 89b | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 89c | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 89d | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 89e | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Titre 4.1.3.2 | modifié | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 90 | révisé totalement | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 90a | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 90b | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 17.11.1994 | 01.07.1997 | Art. 90c | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| 20.06.1995 | 01.01.1996 | Art. 91 al. 1 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176 |
+| 20.06.1995 | 01.01.1996 | Art. 93 al. 2 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176 |
+| 13.11.1995 | 01.05.1996 | Art. 3b | introduit | RO/AGS 1996 f 54 \| d 55 |
+| 04.10.1996 | 01.07.1997 | Art. 74 al. 4 | modifié | RO/AGS 1997 f 52, 339 \| d 54, 347 |
+| 04.10.1996 | 01.07.1997 | Art. 74c al. 1 | modifié | RO/AGS 1997 f 52, 339 \| d 54, 347 |
+| 04.10.1996 | 01.07.1997 | Art. 74d al. 1 | modifié | RO/AGS 1997 f 52, 339 \| d 54, 347 |
+| 04.10.1996 | 01.07.1997 | Art. 74e al. 1 | modifié | RO/AGS 1997 f 52, 339 \| d 54, 347 |
+| 04.10.1996 | 01.07.1997 | Art. 90c al. 1 | modifié | RO/AGS 1997 f 52, 339 \| d 54, 347 |
+| 15.11.1996 | 01.07.1997 | Art. 29 | abrogé | RO/AGS 1997 f 43, 336 \| d 45, 344 |
+| 15.11.1996 | 01.07.1997 | Art. 121 | abrogé | RO/AGS 1997 f 43, 336 \| d 45, 344 |
+| 12.10.2006 | 01.01.2007 | Art. 95 al. 1 | modifié | BO/Abl. 43/2006, 6/2007 |
+| 12.10.2006 | 01.01.2007 | Art. 95 al. 2 | abrogé | BO/Abl. 43/2006, 6/2007 |
+| 12.10.2006 | 01.01.2007 | Art. 96 al. 1 | modifié | BO/Abl. 43/2006, 6/2007 |
+| 12.10.2006 | 01.01.2007 | Art. 97 | abrogé | BO/Abl. 43/2006, 6/2007 |
+| 12.10.2006 | 01.01.2007 | Art. 130 al. 2 | modifié | BO/Abl. 43/2006, 6/2007 |
+| 14.02.2008 | 01.03.2008 | Art. 83 | révisé totalement | BO/Abl. 10/2008, 40/2008 |
+| 14.02.2008 | 01.03.2008 | Art. 84 | révisé totalement | BO/Abl. 10/2008, 40/2008 |
+| 14.02.2008 | 01.03.2008 | Art. 89e | révisé totalement | BO/Abl. 10/2008, 40/2008 |
+| 10.09.2009 | 01.01.2010 | Art. 95 al. 1 | modifié | BO/Abl. 38/2009 |
+| 10.09.2009 | 01.01.2010 | Art. 96 al. 1 | modifié | BO/Abl. 38/2009 |
+| 10.09.2009 | 01.09.2013 | Art. 16 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| 10.09.2009 | 01.09.2013 | Titre 3.1.1 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| 10.09.2009 | 01.09.2013 | Art. 46 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| 10.09.2009 | 01.09.2013 | Art. 47 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| 10.09.2009 | 01.09.2013 | Art. 48 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| 10.09.2009 | 01.09.2013 | Titre 3.1.2 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| 10.09.2009 | 01.09.2013 | Art. 49 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| 10.09.2009 | 01.09.2013 | Art. 50 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| 10.09.2009 | 01.09.2013 | Art. 51 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| 10.09.2009 | 01.09.2013 | Art. 52 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| 10.09.2009 | 01.09.2013 | Art. 53 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| 10.09.2009 | 01.09.2013 | Art. 54 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| 10.09.2009 | 01.09.2013 | Art. 55 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| 10.09.2009 | 01.09.2013 | Art. 56 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| 18.11.2010 | 01.07.2011 | Titre 3.2.1.2 | abrogé | BO/Abl. 48/2010, 27/2011 |
+| 18.11.2010 | 01.07.2011 | Art. 62 | abrogé | BO/Abl. 48/2010, 27/2011 |
+| 18.11.2010 | 01.07.2011 | Art. 63 | abrogé | BO/Abl. 48/2010, 27/2011 |
+| 18.11.2010 | 01.07.2011 | Art. 64 | abrogé | BO/Abl. 48/2010, 27/2011 |
+| 18.11.2010 | 01.07.2011 | Art. 65 | abrogé | BO/Abl. 48/2010, 27/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 13 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 75 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 76 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 77 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 78 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 79 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 80 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 82 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Titre 4.1.2 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Titre 4.1.2.1 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 83 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 84 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 84a | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 84b | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Titre 4.1.2.2 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 86 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 87 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 88 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 89d | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Titre 4.1.3.2 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 90 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 90a | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 90b | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 90c | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Titre 4.1.3.4 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 95 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 96 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Titre 4.1.3.5 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 98 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 103 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 104 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 14.09.2011 | 01.09.2012 | Art. 105 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 8 al. 1 | modifié | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 8 al. 1, a) | introduit | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 8 al. 1, b) | introduit | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 12 | titre modifié | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 12 al. 1 | modifié | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 12 al. 2 | modifié | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.09.2012 | Art. 12 al. 3 | modifié | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 118 | révisé totalement | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 119 al. 1 | modifié | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 120 | révisé totalement | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.01.2012 | Art. 130 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| 15.11.2013 | 01.08.2015 | Art. 2a | révisé totalement | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 5 al. 1, a) | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 5 al. 1, b) | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 11 al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 14 al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 14 al. 2 | remis en vigueur | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 15 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 17 al. 2 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 21 al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 24 al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 26 al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 28 al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 31 al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Titre 2.1 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 33 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 34 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 35 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 37 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 38 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 39 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 40 al. 2 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 40 al. 3 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 41 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Titre 2.2.2 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 42 | révisé totalement | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 43 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 44 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 45 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 57 al. 2 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 58 al. 1, a) | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 61 al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 61 al. 3 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 73 | titre modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 73 al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Titre 4.1.1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 74 al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 74 al. 2 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 74a al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 74b al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 74b al. 2 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Titre 4.1.3.1 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 89 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 99 al. 5 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 100 al. 2, b) | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 101 al. 2 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 102 al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 102 al. 2 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 108 al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 115 al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 115 al. 2 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 115 al. 3 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 122 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 123 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 124 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 125 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 126 al. 1 | modifié | BO/Abl. 51/2013, 8/2015 |
+| 15.11.2013 | 01.08.2015 | Art. 127 | révisé totalement | BO/Abl. 51/2013, 8/2015 |
+| 10.09.2020 | 01.08.2021 | Art. 11 al. 1 | modifié | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 | titre modifié | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 al. 2 | modifié | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 al. 3 | abrogé | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 al. 4 | abrogé | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 al. 5 | abrogé | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 al. 6 | abrogé | RO/AGS 2021-111, 2021-112 |
+| 10.09.2020 | 01.08.2021 | Art. 115 al. 7 | modifié | RO/AGS 2021-111, 2021-112 |
+| 15.05.2024 | 01.01.2026 | Art. 4 al. 1, d) | modifié | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 7 | titre modifié | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 7 al. 2 | modifié | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Titre 1.4.3a | introduit | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 26a | introduit | RO/AGS 2024-107 |
 
-5
+# Tableau des modifications par disposition
 
-…*
-
-6
-
-…*
-
-Le Grand Conseil peut, par décret, introduire la gratuité des manuels scolaires pour toutes les communes, dans le cadre du présent article. *
-7
-
-5.2 Hygiène et service sanitaire
-Art. 116
-
-Service sanitaire
-
-La surveillance médicale des écoles publiques et privées et le contrôle de
-l'hygiène des locaux scolaires incombent à un service sanitaire.
-1
-
-25
-
-400.1
-Le service est assuré par les médecins et dentistes scolaires, les infirmières visiteuses, le service radio-photographique et le service médico-pédagogique ou psychologique.
-2
-
-Le personnel du service sanitaire est nommé par le Conseil d'Etat. Le service est organisé par un règlement qui détermine ses attributions, son mode
-de rémunération et qui définit son statut par rapport au Département de l'instruction publique et au Département de la santé publique.
-3
-
-Le règlement fixe la nature et l'étendue des prestations sanitaires dont les
-frais incombent à l'Etat.
-4
-
-Art. 117
-
-Collaboration du personnel enseignant et de la commission scolaire
-
-Le personnel enseignant, les commissions scolaires et l'inspecteur signalent au service sanitaire toute anomalie physique ou psychique et tout
-retard manifeste des élèves.
-1
-
-Le service détermine les mesures à prendre. Il en informe la commission
-scolaire.
-2
-
-La commission scolaire avise les parents, le tuteur ou la chambre pupillaire, et s'assure de l'exécution des mesures proposées. Au besoin, elle
-s'adresse au Département.
-3
-
-5.3 Subventions de l'Etat
-Art. 118 * Bâtiments scolaires et places
-L’Etat subventionne l’achat, la construction, l’agrandissement des édifices
-et des locaux scolaires destinés à l’enseignement public de la scolarité obligatoire. L’Etat subventionne également les rénovations qui touchent la structure, l’enveloppe des bâtiments et la location des locaux mis temporairement
-à la disposition des communes. Il subventionne dans la même proportion
-l’aménagement de places de récréation ou de gymnastique.
-1
-
-2
-
-…
-
-Art. 118a *
-Les dépenses et subventions cantonales découlant de cette loi et de ses
-dispositions d'exécution sont décidées par le Conseil d'Etat lorsque le montant devisé ne dépasse pas 500'000 francs. Dans le cas contraire, elles le
-sont par un décret du Grand Conseil.
-1
-
-26
-
-400.1
-Le Grand Conseil peut modifier ce montant pour lequel le Conseil d'Etat
-est compétent.
-2
-
-Art. 119
-1
-
-Calcul de la subvention
-
-La subvention de base s'élève à 30 pour cent de la dépense admise. *
-
-Art. 120 * Autres subventions cantonales
-Lorsque les dispositions de la loi prévoient une subvention cantonale,
-seule la dépense admise est prise en considération. *
-1
-
-Lorsque la loi prévoit la possibilité d'une subvention cantonale, l'octroi
-d'une aide est notamment subordonné à l'existence d'un intérêt public et, en
-règle générale, à une contribution appropriée d'une collectivité publique ou
-de tiers. Conformément aux dispositions d'un règlement, l'Etat peut subventionner à 30 pour cent notamment: *
-2
-
-a)
-b)
-c)
-d)
-e)
-
-les communes qui créent et gèrent des bibliothèques;
-…
-…
-l'acquisition de livres, d'appareils et d'instruments nécessaires à l'enseignement;
-les échanges linguistiques et l'enseignement en immersion dans les
-classes du cycle d'orientation.
-
-L'Etat peut subventionner les associations poursuivant un but scientifique,
-artistique ou littéraire. Il peut subventionner ou créer des foyers d'étudiants
-dans le canton et hors de celui-ci. *
-3
-
-4
-
-…*
-
-5
-
-…*
-
-6
-
-…*
-
-Art. 120a * Foyers culturels
-L'Etat encourage les initiatives qui, dans un souci de complémentarité,
-visent à donner à un centre scolaire un rayonnement culturel communal ou
-régional.
-1
-
-2
-
-Il favorise notamment, par l'octroi de subventions:
-
-a)
-
-la création et la gestion de bibliothèques scolaires et/ou de lecture publique;
-27
-
-400.1
-b)
-
-l'équipement à l'intérieur des centres scolaires de salles permettant
-l'organisation de conférences, de concerts, de manifestations théâtrales et d'expositions.
-
-Des décharges peuvent être accordées à des enseignants du centre scolaire pour assurer la gestion et l'animation de ces activités. Si nécessaire
-une formation spécifique peut être exigée. Les communes peuvent toutefois
-engager du personnel spécialisé dont le salaire est subventionné conformément à la loi.
-3
-
-4
-
-Les locaux et équipements des centres scolaires sont ouverts au public.
-
-Art. 120b * Activités parascolaires
-L'Etat encourage les activités parascolaires organisées dans le cadre d'un
-centre scolaire en vue du développement harmonieux de la jeunesse et de
-l'utilisation du temps de loisir, notamment dans les domaines des activités
-créatrices, des manifestations artistiques et du sport. Ces activités peuvent
-être ouvertes au public.
-1
-
-A cet effet, l'Etat peut accorder des subventions et des décharges. Des facilités sont offertes aux jeunes pour l'exercice de leurs activités parascolaires.
-2
-
-En outre, l'Etat peut subventionner les activités religieuses parascolaires
-(animation spirituelle). Ces activités sont organisées par les Eglises en complément de l'enseignement religieux.
-3
-
-Art. 121 * …
-5.4 Mesures disciplinaires et pénales applicables dans les limites de la
-scolarité obligatoire
-Art. 122 * …
-Art. 123 * …
-Art. 124 * …
-Art. 125 * …
-
-28
-
-400.1
-Art. 126
-
-Sanctions contre les autorités
-
-Les membres des autorités scolaires, ainsi que les membres de l'autorité
-ou de l'administration communale qui manquent gravement aux obligations
-leur incombant en vertu de la présente loi, sont passibles, en cas de négligence grave, des amendes prévues par l'ordonnance. *
-1
-
-Les amendes sont prononcées par le Département sous réserve de recours au Conseil d'Etat.
-2
-
-Art. 127 * Ordonnance
-L'ordonnance prévoit la procédure applicable en matière de sanctions disciplinaires et pénales; elle organise les voies de recours et décide de l'affectation des amendes, dans les limites de la loi.
-1
-
-5.5 Dispositions transitoires et finales
-Art. 128 * …
-Art. 129
-
-Recours
-
-Les décisions administratives des autorités sont susceptibles de recours.
-Les dispositions de la loi sur la procédure et la juridiction administratives
-sont applicables. *
-1
-
-Art. 129a * Décret
-1
-
-Un décret du Grand Conseil fixe les modalités et/ou critères relatifs:
-
-a)
-b)
-c)
-d)
-
-aux conditions d'admission au cycle d'orientation;
-à l'organisation des trois années du cycle d'orientation;
-aux effectifs des classes du cycle d'orientation;
-à l'accès à l'enseignement secondaire du deuxième degré.
-
-Art. 130 * …
-Art. 131
-1
-
-Abrogation
-
-Sont abrogées dès l'entrée en vigueur de la présente loi:
-
-a)
-
-la loi sur l'enseignement primaire et ménager du 16 novembre 1946;
-29
-
-400.1
-b)
-c)
-
-la loi sur l'enseignement secondaire du 25 novembre 1910;
-la loi concernant les conditions d'engagement du personnel enseignant
-des écoles primaires et des cours complémentaires du 15 novembre
-1930;
-d) * la loi concernant l'organisation de l'école valaisanne du 12 mai 1971;
-e) * le décret concernant l'introduction du cycle d'orientation du 16 mai
-1972.
-2
-
-Est également abrogée toute autre disposition contraire à la présente loi.
-
-Art. 132 * Règlements, conventions et statuts intercommunaux - Entrée en
-vigueur
-Les règlements communaux et intercommunaux prévus par la présente loi
-devront au besoin être édictés ou adaptés, conformément aux dispositions
-révisées, jusqu'au 31 mars 1990. Les statuts ou les conventions concernant
-l'organisation des écoles intercommunales devront faire l'objet des mêmes
-mesures jusqu'au 31 mars 1990.
-1
-
-Le Conseil d'Etat élabore des règlements, statuts et conventions types à
-l'intention des communes.
-2
-
-3
-
-30
-
-Le Conseil d'Etat arrête la date d'entrée en vigueur de la présente loi.
-
-400.1
-
-Tableau des modifications par date de décision
-Adoption
-Entrée en vigueur Elément
-04.07.1962 01.09.1963
-Acte législatif
-24.06.1980 01.05.1981
-
-Art. 118a
-
-16.05.1986 01.09.1987
-
-Art. 2 al. 2
-
-16.05.1986 01.09.1987
-
-Art. 2a
-
-16.05.1986 01.09.1987
-
-Art. 3 al. 2
-
-16.05.1986 01.09.1987
-
-Art. 3 al. 3
-
-16.05.1986 01.09.1987
-
-Art. 3a
-
-16.05.1986 01.09.1987
-
-Art. 5 al. 1, c)
-
-16.05.1986 01.09.1987
-
-Art. 5 al. 1, d)
-
-16.05.1986 01.09.1987
-
-Art. 5 al. 2
-
-16.05.1986 01.09.1987
-
-Art. 6 al. 1
-
-16.05.1986 01.09.1987
-
-Art. 8 al. 3
-
-16.05.1986 01.09.1987
-
-Art. 8 al. 4
-
-16.05.1986 01.09.1987
-
-Art. 8 al. 5
-
-16.05.1986 01.09.1987
-
-Art. 8 al. 6
-
-16.05.1986 01.09.1987
-
-Art. 10
-
-16.05.1986 01.09.1987
-
-Art. 11 al. 1
-
-16.05.1986 01.09.1987
-
-Art. 11 al. 2
-
-16.05.1986 01.09.1987
-
-Art. 11 al. 3
-
-16.05.1986 01.09.1987
-
-Art. 14
-
-16.05.1986 01.09.1987
-
-Art. 16
-
-16.05.1986 01.09.1987
-
-Art. 35 al. 1
-
-16.05.1986 01.09.1987
-
-Art. 36
-
-16.05.1986 01.09.1987
-
-Titre 3
-
-16.05.1986 01.09.1987
-
-Titre 3.1
-
-Modification
-première version
-
-Source publication
-RO/AGS 1962 f 196 | d
-196, 1963 f 100 | d 98
-introduit
-RO/AGS 1980 f 9, 22 | d
-11, 24
-abrogé
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-abrogé
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-abrogé
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-abrogé
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-révisé totalement RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-révisé totalement RO/AGS 1986 f 1, 225 |
-d 1, 239
-révisé totalement RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-abrogé
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-
-31
-
-400.1
-Adoption
-Entrée en vigueur Elément
-16.05.1986 01.09.1987
-Titre 3.1.1
-
-Modification
-modifié
-
-16.05.1986 01.09.1987
-
-Art. 46
-
-révisé totalement
-
-16.05.1986 01.09.1987
-
-Art. 47
-
-révisé totalement
-
-16.05.1986 01.09.1987
-
-Art. 48
-
-révisé totalement
-
-16.05.1986 01.09.1987
-
-Titre 3.1.2
-
-modifié
-
-16.05.1986 01.09.1987
-
-Art. 49
-
-révisé totalement
-
-16.05.1986 01.09.1987
-
-Art. 50
-
-révisé totalement
-
-16.05.1986 01.09.1987
-
-Art. 51
-
-révisé totalement
-
-16.05.1986 01.09.1987
-
-Art. 52
-
-révisé totalement
-
-16.05.1986 01.09.1987
-
-Art. 53
-
-révisé totalement
-
-16.05.1986 01.09.1987
-
-Art. 54
-
-révisé totalement
-
-16.05.1986 01.09.1987
-
-Art. 55
-
-révisé totalement
-
-16.05.1986 01.09.1987
-
-Art. 56
-
-révisé totalement
-
-16.05.1986 01.09.1987
-
-Titre 3.1.3
-
-modifié
-
-16.05.1986 01.09.1987
-
-Art. 57
-
-révisé totalement
-
-16.05.1986 01.09.1987
-
-Art. 58
-
-révisé totalement
-
-16.05.1986 01.09.1987
-
-Art. 59
-
-révisé totalement
-
-16.05.1986 01.09.1987
-
-Art. 60
-
-abrogé
-
-16.05.1986 01.09.1987
-
-Art. 75 al. 1
-
-modifié
-
-16.05.1986 01.09.1987
-
-Art. 75 al. 2
-
-abrogé
-
-16.05.1986 01.09.1987
-
-Art. 86 al. 1
-
-modifié
-
-16.05.1986 01.09.1987
-
-Art. 86 al. 2
-
-modifié
-
-16.05.1986 01.09.1987
-
-Art. 99
-
-révisé totalement
-
-16.05.1986 01.09.1987
-
-Art. 100
-
-révisé totalement
-
-16.05.1986 01.09.1987
-
-Art. 101 al. 1
-
-modifié
-
-16.05.1986 01.09.1987
-
-Art. 101 al. 2
-
-introduit
-
-16.05.1986 01.09.1987
-
-Art. 101 al. 3
-
-introduit
-
-16.05.1986 01.09.1987
-
-Art. 104
-
-révisé totalement
-
-32
-
-Source publication
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-
-400.1
-Adoption
-Entrée en vigueur Elément
-16.05.1986 01.09.1987
-Art. 105
-16.05.1986 01.09.1987
-16.05.1986 01.09.1987
-16.05.1986 01.09.1987
-16.05.1986 01.09.1987
-16.05.1986 01.09.1987
-16.05.1986 01.09.1987
-16.05.1986 01.09.1987
-16.05.1986 01.09.1987
-16.05.1986 01.09.1987
-16.05.1986 01.09.1987
-16.05.1986 01.09.1987
-16.05.1986 01.09.1987
-16.05.1986 01.09.1987
-16.05.1986 01.09.1987
-16.05.1986 01.09.1987
-16.05.1986 01.09.1987
-17.11.1988 01.01.1990
-17.11.1988 01.01.1990
-17.11.1988 01.01.1990
-17.11.1988 01.01.1990
-28.06.1989 01.01.1991
-17.11.1994 01.07.1997
-17.11.1994 01.07.1997
-17.11.1994 01.07.1997
-17.11.1994 01.07.1997
-17.11.1994 01.07.1997
-17.11.1994 01.07.1997
-
-Modification
-Source publication
-révisé totalement RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 120 al. 1
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 120 al. 2
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 120 al. 3
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 120 al. 4
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 120 al. 5
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 120 al. 6
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 120a
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 120b
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 128
-abrogé
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 129 al. 1
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 129a
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 130 al. 3
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 130 al. 4
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 131 al. 1, d) introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 131 al. 1, e) introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 132
-révisé totalement RO/AGS 1986 f 1, 225 |
-d 1, 239
-Art. 13 al. 1
-abrogé
-RO/AGS 1989 f 23, 176
-| d 23, 179
-Art. 13 al. 2
-abrogé
-RO/AGS 1989 f 23, 176
-| d 23, 179
-Art. 13 al. 3
-abrogé
-RO/AGS 1989 f 23, 176
-| d 23, 179
-Art. 120 al. 4, d) abrogé
-RO/AGS 1989 f 23, 176
-| d 23, 179
-Art. 114
-abrogé
-RO/AGS 1990 f 6 | d 6
-Art. 1 al. 2
-introduit
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-Art. 7 al. 1, a)
-abrogé
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-Titre 3.2.2
-abrogé
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-Art. 66
-abrogé
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-Art. 67
-abrogé
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-Art. 68
-abrogé
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-
-33
-
-400.1
-Adoption
-Entrée en vigueur Elément
-17.11.1994 01.07.1997
-Art. 69
-
-Modification
-abrogé
-
-17.11.1994 01.07.1997
-
-Titre 4.1.1
-
-modifié
-
-17.11.1994 01.07.1997
-
-Art. 74
-
-révisé totalement
-
-17.11.1994 01.07.1997
-
-Art. 74a
-
-introduit
-
-17.11.1994 01.07.1997
-
-Art. 74b
-
-introduit
-
-17.11.1994 01.07.1997
-
-Art. 74c
-
-introduit
-
-17.11.1994 01.07.1997
-
-Art. 74d
-
-introduit
-
-17.11.1994 01.07.1997
-
-Art. 74e
-
-introduit
-
-17.11.1994 01.07.1997
-
-Titre 4.1.2
-
-modifié
-
-17.11.1994 01.07.1997
-
-Titre 4.1.2.1
-
-modifié
-
-17.11.1994 01.07.1997
-
-Art. 83
-
-révisé totalement
-
-17.11.1994 01.07.1997
-
-Art. 84
-
-révisé totalement
-
-17.11.1994 01.07.1997
-
-Art. 84a
-
-introduit
-
-17.11.1994 01.07.1997
-
-Art. 84b
-
-introduit
-
-17.11.1994 01.07.1997
-
-Art. 85
-
-abrogé
-
-17.11.1994 01.07.1997
-
-Art. 87 al. 1
-
-modifié
-
-17.11.1994 01.07.1997
-
-Titre 4.1.3.1a
-
-introduit
-
-17.11.1994 01.07.1997
-
-Art. 89a
-
-introduit
-
-17.11.1994 01.07.1997
-
-Art. 89b
-
-introduit
-
-17.11.1994 01.07.1997
-
-Art. 89c
-
-introduit
-
-17.11.1994 01.07.1997
-
-Art. 89d
-
-introduit
-
-17.11.1994 01.07.1997
-
-Art. 89e
-
-introduit
-
-17.11.1994 01.07.1997
-
-Titre 4.1.3.2
-
-modifié
-
-17.11.1994 01.07.1997
-
-Art. 90
-
-révisé totalement
-
-17.11.1994 01.07.1997
-
-Art. 90a
-
-introduit
-
-17.11.1994 01.07.1997
-
-Art. 90b
-
-introduit
-
-17.11.1994 01.07.1997
-
-Art. 90c
-
-introduit
-
-20.06.1995 01.01.1996
-
-Art. 91 al. 1
-
-modifié
-
-34
-
-Source publication
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1995 f 34, 171
-| d 36, 176
-
-400.1
-Adoption
-Entrée en vigueur Elément
-20.06.1995 01.01.1996
-Art. 93 al. 2
-13.11.1995 01.05.1996
-
-Art. 3b
-
-04.10.1996 01.07.1997
-
-Art. 74 al. 4
-
-04.10.1996 01.07.1997
-
-Art. 74c al. 1
-
-04.10.1996 01.07.1997
-
-Art. 74d al. 1
-
-04.10.1996 01.07.1997
-
-Art. 74e al. 1
-
-04.10.1996 01.07.1997
-
-Art. 90c al. 1
-
-15.11.1996 01.07.1997
-
-Art. 29
-
-15.11.1996 01.07.1997
-
-Art. 121
-
-12.10.2006
-12.10.2006
-12.10.2006
-12.10.2006
-12.10.2006
-14.02.2008
-
-Art. 95 al. 1
-Art. 95 al. 2
-Art. 96 al. 1
-Art. 97
-Art. 130 al. 2
-Art. 83
-
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.03.2008
-
-14.02.2008 01.03.2008
-
-Art. 84
-
-14.02.2008 01.03.2008
-
-Art. 89e
-
-10.09.2009 01.01.2010
-10.09.2009 01.01.2010
-10.09.2009 01.09.2013
-
-Art. 95 al. 1
-Art. 96 al. 1
-Art. 16
-
-10.09.2009 01.09.2013
-
-Titre 3.1.1
-
-10.09.2009 01.09.2013
-
-Art. 46
-
-10.09.2009 01.09.2013
-
-Art. 47
-
-10.09.2009 01.09.2013
-
-Art. 48
-
-10.09.2009 01.09.2013
-
-Titre 3.1.2
-
-10.09.2009 01.09.2013
-
-Art. 49
-
-10.09.2009 01.09.2013
-
-Art. 50
-
-10.09.2009 01.09.2013
-
-Art. 51
-
-10.09.2009 01.09.2013
-
-Art. 52
-
-10.09.2009 01.09.2013
-
-Art. 53
-
-10.09.2009 01.09.2013
-
-Art. 54
-
-Modification
-introduit
-
-Source publication
-RO/AGS 1995 f 34, 171
-| d 36, 176
-introduit
-RO/AGS 1996 f 54 | d
-55
-modifié
-RO/AGS 1997 f 52, 339
-| d 54, 347
-modifié
-RO/AGS 1997 f 52, 339
-| d 54, 347
-modifié
-RO/AGS 1997 f 52, 339
-| d 54, 347
-modifié
-RO/AGS 1997 f 52, 339
-| d 54, 347
-modifié
-RO/AGS 1997 f 52, 339
-| d 54, 347
-abrogé
-RO/AGS 1997 f 43, 336
-| d 45, 344
-abrogé
-RO/AGS 1997 f 43, 336
-| d 45, 344
-modifié
-BO/Abl. 43/2006, 6/2007
-abrogé
-BO/Abl. 43/2006, 6/2007
-modifié
-BO/Abl. 43/2006, 6/2007
-abrogé
-BO/Abl. 43/2006, 6/2007
-modifié
-BO/Abl. 43/2006, 6/2007
-révisé totalement BO/Abl. 10/2008,
-40/2008
-révisé totalement BO/Abl. 10/2008,
-40/2008
-révisé totalement BO/Abl. 10/2008,
-40/2008
-modifié
-BO/Abl. 38/2009
-modifié
-BO/Abl. 38/2009
-abrogé
-BO/Abl. 39/2009,
-37/2010
-abrogé
-BO/Abl. 39/2009,
-37/2010
-abrogé
-BO/Abl. 39/2009,
-37/2010
-abrogé
-BO/Abl. 39/2009,
-37/2010
-abrogé
-BO/Abl. 39/2009,
-37/2010
-abrogé
-BO/Abl. 39/2009,
-37/2010
-abrogé
-BO/Abl. 39/2009,
-37/2010
-abrogé
-BO/Abl. 39/2009,
-37/2010
-abrogé
-BO/Abl. 39/2009,
-37/2010
-abrogé
-BO/Abl. 39/2009,
-37/2010
-abrogé
-BO/Abl. 39/2009,
-37/2010
-abrogé
-BO/Abl. 39/2009,
-37/2010
-
-35
-
-400.1
-Adoption
-Entrée en vigueur Elément
-10.09.2009 01.09.2013
-Art. 55
-
-Modification
-abrogé
-
-10.09.2009 01.09.2013
-
-Art. 56
-
-abrogé
-
-18.11.2010 01.07.2011
-
-Titre 3.2.1.2
-
-abrogé
-
-18.11.2010 01.07.2011
-
-Art. 62
-
-abrogé
-
-18.11.2010 01.07.2011
-
-Art. 63
-
-abrogé
-
-18.11.2010 01.07.2011
-
-Art. 64
-
-abrogé
-
-18.11.2010 01.07.2011
-
-Art. 65
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 13
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 75
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 76
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 77
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 78
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 79
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 80
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 82
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Titre 4.1.2
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Titre 4.1.2.1
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 83
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 84
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 84a
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 84b
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Titre 4.1.2.2
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 86
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 87
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 88
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 89d
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Titre 4.1.3.2
-
-abrogé
-
-14.09.2011 01.09.2012
-
-Art. 90
-
-abrogé
-
-36
-
-Source publication
-BO/Abl. 39/2009,
-37/2010
-BO/Abl. 39/2009,
-37/2010
-BO/Abl. 48/2010,
-27/2011
-BO/Abl. 48/2010,
-27/2011
-BO/Abl. 48/2010,
-27/2011
-BO/Abl. 48/2010,
-27/2011
-BO/Abl. 48/2010,
-27/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-
-400.1
-Adoption
-Entrée en vigueur Elément
-14.09.2011 01.09.2012
-Art. 90a
-14.09.2011 01.09.2012
-
-Art. 90b
-
-14.09.2011 01.09.2012
-
-Art. 90c
-
-14.09.2011 01.09.2012
-
-Titre 4.1.3.4
-
-14.09.2011 01.09.2012
-
-Art. 95
-
-14.09.2011 01.09.2012
-
-Art. 96
-
-14.09.2011 01.09.2012
-
-Titre 4.1.3.5
-
-14.09.2011 01.09.2012
-
-Art. 98
-
-14.09.2011 01.09.2012
-
-Art. 103
-
-14.09.2011 01.09.2012
-
-Art. 104
-
-14.09.2011 01.09.2012
-
-Art. 105
-
-15.09.2011 01.01.2012
-
-Art. 8 al. 1
-
-15.09.2011 01.01.2012
-
-Art. 8 al. 1, a)
-
-15.09.2011 01.01.2012
-
-Art. 8 al. 1, b)
-
-15.09.2011 01.01.2012
-
-Art. 12
-
-15.09.2011 01.01.2012
-
-Art. 12 al. 1
-
-15.09.2011 01.01.2012
-
-Art. 12 al. 2
-
-15.09.2011 01.09.2012
-
-Art. 12 al. 3
-
-15.09.2011 01.01.2012
-
-Art. 118
-
-15.09.2011 01.01.2012
-
-Art. 119 al. 1
-
-15.09.2011 01.01.2012
-
-Art. 120
-
-15.09.2011 01.01.2012
-
-Art. 130
-
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-
-Art. 2a
-Art. 5 al. 1, a)
-Art. 5 al. 1, b)
-Art. 11 al. 1
-Art. 14 al. 1
-Art. 14 al. 2
-Art. 15
-Art. 17 al. 2
-Art. 21 al. 1
-Art. 24 al. 1
-Art. 26 al. 1
-Art. 28 al. 1
-
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-
-Modification
-abrogé
-
-Source publication
-BO/Abl. 38/2011,
-52/2011
-abrogé
-BO/Abl. 38/2011,
-52/2011
-abrogé
-BO/Abl. 38/2011,
-52/2011
-abrogé
-BO/Abl. 38/2011,
-52/2011
-abrogé
-BO/Abl. 38/2011,
-52/2011
-abrogé
-BO/Abl. 38/2011,
-52/2011
-abrogé
-BO/Abl. 38/2011,
-52/2011
-abrogé
-BO/Abl. 38/2011,
-52/2011
-abrogé
-BO/Abl. 38/2011,
-52/2011
-abrogé
-BO/Abl. 38/2011,
-52/2011
-abrogé
-BO/Abl. 38/2011,
-52/2011
-modifié
-BO/Abl. 38/2011,
-52/2011
-introduit
-BO/Abl. 38/2011,
-52/2011
-introduit
-BO/Abl. 38/2011,
-52/2011
-titre modifié
-BO/Abl. 38/2011,
-52/2011
-modifié
-BO/Abl. 38/2011,
-52/2011
-modifié
-BO/Abl. 38/2011,
-52/2011
-modifié
-BO/Abl. 38/2011,
-52/2011
-révisé totalement BO/Abl. 38/2011,
-52/2011
-modifié
-BO/Abl. 38/2011,
-52/2011
-révisé totalement BO/Abl. 38/2011,
-52/2011
-abrogé
-BO/Abl. 38/2011,
-52/2011
-révisé totalement BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-remis en vigueur BO/Abl. 51/2013, 8/2015
-abrogé
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-
-37
-
-400.1
-Adoption
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-10.09.2020
-
-Elément
-Art. 31 al. 1
-Titre 2.1
-Art. 33
-Art. 34
-Art. 35
-Art. 37
-Art. 38
-Art. 39
-Art. 40 al. 2
-Art. 40 al. 3
-Art. 41
-Titre 2.2.2
-Art. 42
-Art. 43
-Art. 44
-Art. 45
-Art. 57 al. 2
-Art. 58 al. 1, a)
-Art. 61 al. 1
-Art. 61 al. 3
-Art. 73
-Art. 73 al. 1
-Titre 4.1.1
-Art. 74 al. 1
-Art. 74 al. 2
-Art. 74a al. 1
-Art. 74b al. 1
-Art. 74b al. 2
-Titre 4.1.3.1
-Art. 89
-Art. 99 al. 5
-Art. 100 al. 2, b)
-Art. 101 al. 2
-Art. 102 al. 1
-Art. 102 al. 2
-Art. 108 al. 1
-Art. 115 al. 1
-Art. 115 al. 2
-Art. 115 al. 3
-Art. 122
-Art. 123
-Art. 124
-Art. 125
-Art. 126 al. 1
-Art. 127
-Art. 11 al. 1
-
-Modification
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-abrogé
-modifié
-révisé totalement
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-révisé totalement
-modifié
-
-10.09.2020 01.08.2021
-
-Art. 115
-
-titre modifié
-
-10.09.2020 01.08.2021
-
-Art. 115 al. 2
-
-modifié
-
-10.09.2020 01.08.2021
-
-Art. 115 al. 3
-
-abrogé
-
-10.09.2020 01.08.2021
-
-Art. 115 al. 4
-
-abrogé
-
-38
-
-Entrée en vigueur
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2021
-
-Source publication
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-RO/AGS 2021-111,
-2021-112
-RO/AGS 2021-111,
-2021-112
-RO/AGS 2021-111,
-2021-112
-RO/AGS 2021-111,
-2021-112
-RO/AGS 2021-111,
-2021-112
-
-400.1
-Adoption
-Entrée en vigueur Elément
-10.09.2020 01.08.2021
-Art. 115 al. 5
-
-Modification
-abrogé
-
-10.09.2020 01.08.2021
-
-Art. 115 al. 6
-
-abrogé
-
-10.09.2020 01.08.2021
-
-Art. 115 al. 7
-
-modifié
-
-Source publication
-RO/AGS 2021-111,
-2021-112
-RO/AGS 2021-111,
-2021-112
-RO/AGS 2021-111,
-2021-112
-
-39
-
-400.1
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-
-Adoption
-Entrée en vigueur Modification
-04.07.1962 01.09.1963
-première version
-
-Art. 1 al. 2
-
-17.11.1994 01.07.1997
-
-Art. 2 al. 2
-
-16.05.1986 01.09.1987
-
-Art. 2a
-
-16.05.1986 01.09.1987
-
-Art. 2a
-Art. 3 al. 2
-
-15.11.2013 01.08.2015
-16.05.1986 01.09.1987
-
-Art. 3 al. 3
-
-16.05.1986 01.09.1987
-
-Art. 3a
-
-16.05.1986 01.09.1987
-
-Art. 3b
-
-13.11.1995 01.05.1996
-
-Art. 5 al. 1, a)
-Art. 5 al. 1, b)
-Art. 5 al. 1, c)
-
-15.11.2013 01.08.2015
-15.11.2013 01.08.2015
-16.05.1986 01.09.1987
-
-Art. 5 al. 1, d)
-
-16.05.1986 01.09.1987
-
-Art. 5 al. 2
-
-16.05.1986 01.09.1987
-
-Art. 6 al. 1
-
-16.05.1986 01.09.1987
-
-Art. 7 al. 1, a)
-
-17.11.1994 01.07.1997
-
-Art. 8 al. 1
-
-15.09.2011 01.01.2012
-
-Art. 8 al. 1, a)
-
-15.09.2011 01.01.2012
-
-Art. 8 al. 1, b)
-
-15.09.2011 01.01.2012
-
-Art. 8 al. 3
-
-16.05.1986 01.09.1987
-
-Art. 8 al. 4
-
-16.05.1986 01.09.1987
-
-Art. 8 al. 5
-
-16.05.1986 01.09.1987
-
-Art. 8 al. 6
-
-16.05.1986 01.09.1987
-
-Art. 10
-
-16.05.1986 01.09.1987
-
-Art. 11 al. 1
-
-16.05.1986 01.09.1987
-
-Art. 11 al. 1
-Art. 11 al. 1
-
-15.11.2013 01.08.2015
-10.09.2020 01.08.2021
-
-40
-
-Source publication
-RO/AGS 1962 f 196 | d
-196, 1963 f 100 | d 98
-introduit
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-abrogé
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-révisé totalement BO/Abl. 51/2013, 8/2015
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1996 f 54 | d
-55
-modifié
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-abrogé
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-abrogé
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-abrogé
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-abrogé
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-modifié
-BO/Abl. 38/2011,
-52/2011
-introduit
-BO/Abl. 38/2011,
-52/2011
-introduit
-BO/Abl. 38/2011,
-52/2011
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-révisé totalement RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-BO/Abl. 51/2013, 8/2015
-modifié
-RO/AGS 2021-111,
-2021-112
-
-400.1
-Elément
-Art. 11 al. 2
-
-Adoption
-Entrée en vigueur Modification
-16.05.1986 01.09.1987
-modifié
-
-Art. 11 al. 3
-
-16.05.1986 01.09.1987
-
-Art. 12
-
-15.09.2011 01.01.2012
-
-Art. 12 al. 1
-
-15.09.2011 01.01.2012
-
-Art. 12 al. 2
-
-15.09.2011 01.01.2012
-
-Art. 12 al. 3
-
-15.09.2011 01.09.2012
-
-Art. 13
-
-14.09.2011 01.09.2012
-
-Art. 13 al. 1
-
-17.11.1988 01.01.1990
-
-Art. 13 al. 2
-
-17.11.1988 01.01.1990
-
-Art. 13 al. 3
-
-17.11.1988 01.01.1990
-
-Art. 14
-
-16.05.1986 01.09.1987
-
-Art. 14 al. 1
-Art. 14 al. 2
-Art. 15
-Art. 16
-
-15.11.2013
-15.11.2013
-15.11.2013
-16.05.1986
-
-Art. 16
-
-10.09.2009 01.09.2013
-
-Art. 17 al. 2
-Art. 21 al. 1
-Art. 24 al. 1
-Art. 26 al. 1
-Art. 28 al. 1
-Art. 29
-
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.1996
-
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.07.1997
-
-Art. 31 al. 1
-Titre 2.1
-Art. 33
-Art. 34
-Art. 35
-Art. 35 al. 1
-
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-16.05.1986
-
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.09.1987
-
-Art. 36
-
-16.05.1986 01.09.1987
-
-Art. 37
-Art. 38
-Art. 39
-Art. 40 al. 2
-Art. 40 al. 3
-Art. 41
-Titre 2.2.2
-Art. 42
-Art. 43
-Art. 44
-Art. 45
-
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-
-01.08.2015
-01.08.2015
-01.08.2015
-01.09.1987
-
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-
-Source publication
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-titre modifié
-BO/Abl. 38/2011,
-52/2011
-modifié
-BO/Abl. 38/2011,
-52/2011
-modifié
-BO/Abl. 38/2011,
-52/2011
-modifié
-BO/Abl. 38/2011,
-52/2011
-abrogé
-BO/Abl. 38/2011,
-52/2011
-abrogé
-RO/AGS 1989 f 23, 176
-| d 23, 179
-abrogé
-RO/AGS 1989 f 23, 176
-| d 23, 179
-abrogé
-RO/AGS 1989 f 23, 176
-| d 23, 179
-révisé totalement RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-BO/Abl. 51/2013, 8/2015
-remis en vigueur BO/Abl. 51/2013, 8/2015
-abrogé
-BO/Abl. 51/2013, 8/2015
-révisé totalement RO/AGS 1986 f 1, 225 |
-d 1, 239
-abrogé
-BO/Abl. 39/2009,
-37/2010
-modifié
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-abrogé
-RO/AGS 1997 f 43, 336
-| d 45, 344
-modifié
-BO/Abl. 51/2013, 8/2015
-abrogé
-BO/Abl. 51/2013, 8/2015
-abrogé
-BO/Abl. 51/2013, 8/2015
-abrogé
-BO/Abl. 51/2013, 8/2015
-abrogé
-BO/Abl. 51/2013, 8/2015
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-abrogé
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-abrogé
-BO/Abl. 51/2013, 8/2015
-abrogé
-BO/Abl. 51/2013, 8/2015
-abrogé
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-abrogé
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-révisé totalement BO/Abl. 51/2013, 8/2015
-abrogé
-BO/Abl. 51/2013, 8/2015
-abrogé
-BO/Abl. 51/2013, 8/2015
-abrogé
-BO/Abl. 51/2013, 8/2015
-
-41
-
-400.1
-Elément
-Titre 3
-
-Adoption
-Entrée en vigueur Modification
-16.05.1986 01.09.1987
-modifié
-
-Titre 3.1
-
-16.05.1986 01.09.1987
-
-modifié
-
-Titre 3.1.1
-
-16.05.1986 01.09.1987
-
-modifié
-
-Titre 3.1.1
-
-10.09.2009 01.09.2013
-
-abrogé
-
-Art. 46
-
-16.05.1986 01.09.1987
-
-révisé totalement
-
-Art. 46
-
-10.09.2009 01.09.2013
-
-abrogé
-
-Art. 47
-
-16.05.1986 01.09.1987
-
-révisé totalement
-
-Art. 47
-
-10.09.2009 01.09.2013
-
-abrogé
-
-Art. 48
-
-16.05.1986 01.09.1987
-
-révisé totalement
-
-Art. 48
-
-10.09.2009 01.09.2013
-
-abrogé
-
-Titre 3.1.2
-
-16.05.1986 01.09.1987
-
-modifié
-
-Titre 3.1.2
-
-10.09.2009 01.09.2013
-
-abrogé
-
-Art. 49
-
-16.05.1986 01.09.1987
-
-révisé totalement
-
-Art. 49
-
-10.09.2009 01.09.2013
-
-abrogé
-
-Art. 50
-
-16.05.1986 01.09.1987
-
-révisé totalement
-
-Art. 50
-
-10.09.2009 01.09.2013
-
-abrogé
-
-Art. 51
-
-16.05.1986 01.09.1987
-
-révisé totalement
-
-Art. 51
-
-10.09.2009 01.09.2013
-
-abrogé
-
-Art. 52
-
-16.05.1986 01.09.1987
-
-révisé totalement
-
-Art. 52
-
-10.09.2009 01.09.2013
-
-abrogé
-
-Art. 53
-
-16.05.1986 01.09.1987
-
-révisé totalement
-
-Art. 53
-
-10.09.2009 01.09.2013
-
-abrogé
-
-Art. 54
-
-16.05.1986 01.09.1987
-
-révisé totalement
-
-Art. 54
-
-10.09.2009 01.09.2013
-
-abrogé
-
-Art. 55
-
-16.05.1986 01.09.1987
-
-révisé totalement
-
-Art. 55
-
-10.09.2009 01.09.2013
-
-abrogé
-
-Art. 56
-
-16.05.1986 01.09.1987
-
-révisé totalement
-
-Art. 56
-
-10.09.2009 01.09.2013
-
-abrogé
-
-42
-
-Source publication
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 39/2009,
-37/2010
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 39/2009,
-37/2010
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 39/2009,
-37/2010
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 39/2009,
-37/2010
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 39/2009,
-37/2010
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 39/2009,
-37/2010
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 39/2009,
-37/2010
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 39/2009,
-37/2010
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 39/2009,
-37/2010
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 39/2009,
-37/2010
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 39/2009,
-37/2010
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 39/2009,
-37/2010
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 39/2009,
-37/2010
-
-400.1
-Elément
-Titre 3.1.3
-
-Adoption
-Entrée en vigueur Modification
-16.05.1986 01.09.1987
-modifié
-
-Art. 57
-
-16.05.1986 01.09.1987
-
-révisé totalement
-
-Art. 57 al. 2
-Art. 58
-
-15.11.2013 01.08.2015
-16.05.1986 01.09.1987
-
-modifié
-révisé totalement
-
-Art. 58 al. 1, a)
-Art. 59
-
-15.11.2013 01.08.2015
-16.05.1986 01.09.1987
-
-modifié
-révisé totalement
-
-Art. 60
-
-16.05.1986 01.09.1987
-
-abrogé
-
-Art. 61 al. 1
-Art. 61 al. 3
-Titre 3.2.1.2
-
-15.11.2013 01.08.2015
-15.11.2013 01.08.2015
-18.11.2010 01.07.2011
-
-modifié
-modifié
-abrogé
-
-Art. 62
-
-18.11.2010 01.07.2011
-
-abrogé
-
-Art. 63
-
-18.11.2010 01.07.2011
-
-abrogé
-
-Art. 64
-
-18.11.2010 01.07.2011
-
-abrogé
-
-Art. 65
-
-18.11.2010 01.07.2011
-
-abrogé
-
-Titre 3.2.2
-
-17.11.1994 01.07.1997
-
-abrogé
-
-Art. 66
-
-17.11.1994 01.07.1997
-
-abrogé
-
-Art. 67
-
-17.11.1994 01.07.1997
-
-abrogé
-
-Art. 68
-
-17.11.1994 01.07.1997
-
-abrogé
-
-Art. 69
-
-17.11.1994 01.07.1997
-
-abrogé
-
-Art. 73
-Art. 73 al. 1
-Titre 4.1.1
-
-15.11.2013 01.08.2015
-15.11.2013 01.08.2015
-17.11.1994 01.07.1997
-
-titre modifié
-modifié
-modifié
-
-Titre 4.1.1
-Art. 74
-
-15.11.2013 01.08.2015
-17.11.1994 01.07.1997
-
-modifié
-révisé totalement
-
-Art. 74 al. 1
-Art. 74 al. 2
-Art. 74 al. 4
-
-15.11.2013 01.08.2015
-15.11.2013 01.08.2015
-04.10.1996 01.07.1997
-
-modifié
-modifié
-modifié
-
-Art. 74a
-
-17.11.1994 01.07.1997
-
-introduit
-
-Art. 74a al. 1
-Art. 74b
-
-15.11.2013 01.08.2015
-17.11.1994 01.07.1997
-
-modifié
-introduit
-
-Art. 74b al. 1
-Art. 74b al. 2
-Art. 74c
-
-15.11.2013 01.08.2015
-15.11.2013 01.08.2015
-17.11.1994 01.07.1997
-
-modifié
-modifié
-introduit
-
-Art. 74c al. 1
-
-04.10.1996 01.07.1997
-
-modifié
-
-Source publication
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 51/2013, 8/2015
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 51/2013, 8/2015
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 48/2010,
-27/2011
-BO/Abl. 48/2010,
-27/2011
-BO/Abl. 48/2010,
-27/2011
-BO/Abl. 48/2010,
-27/2011
-BO/Abl. 48/2010,
-27/2011
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-BO/Abl. 51/2013, 8/2015
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-RO/AGS 1997 f 52, 339
-| d 54, 347
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-BO/Abl. 51/2013, 8/2015
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 52, 339
-| d 54, 347
-
-43
-
-400.1
-Elément
-Art. 74d
-
-Adoption
-Entrée en vigueur Modification
-17.11.1994 01.07.1997
-introduit
-
-Art. 74d al. 1
-
-04.10.1996 01.07.1997
-
-modifié
-
-Art. 74e
-
-17.11.1994 01.07.1997
-
-introduit
-
-Art. 74e al. 1
-
-04.10.1996 01.07.1997
-
-modifié
-
-Art. 75
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Art. 75 al. 1
-
-16.05.1986 01.09.1987
-
-modifié
-
-Art. 75 al. 2
-
-16.05.1986 01.09.1987
-
-abrogé
-
-Art. 76
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Art. 77
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Art. 78
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Art. 79
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Art. 80
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Art. 82
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Titre 4.1.2
-
-17.11.1994 01.07.1997
-
-modifié
-
-Titre 4.1.2
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Titre 4.1.2.1
-
-17.11.1994 01.07.1997
-
-modifié
-
-Titre 4.1.2.1
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Art. 83
-
-17.11.1994 01.07.1997
-
-révisé totalement
-
-Art. 83
-
-14.02.2008 01.03.2008
-
-révisé totalement
-
-Art. 83
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Art. 84
-
-17.11.1994 01.07.1997
-
-révisé totalement
-
-Art. 84
-
-14.02.2008 01.03.2008
-
-révisé totalement
-
-Art. 84
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Art. 84a
-
-17.11.1994 01.07.1997
-
-introduit
-
-Art. 84a
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Art. 84b
-
-17.11.1994 01.07.1997
-
-introduit
-
-Art. 84b
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Art. 85
-
-17.11.1994 01.07.1997
-
-abrogé
-
-44
-
-Source publication
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 52, 339
-| d 54, 347
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-RO/AGS 1997 f 52, 339
-| d 54, 347
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-BO/Abl. 10/2008,
-40/2008
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-BO/Abl. 10/2008,
-40/2008
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-
-400.1
-Elément
-Titre 4.1.2.2
-
-Adoption
-Entrée en vigueur Modification
-14.09.2011 01.09.2012
-abrogé
-
-Source publication
-BO/Abl. 38/2011,
-52/2011
-abrogé
-BO/Abl. 38/2011,
-52/2011
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-abrogé
-BO/Abl. 38/2011,
-52/2011
-modifié
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-abrogé
-BO/Abl. 38/2011,
-52/2011
-abrogé
-BO/Abl. 51/2013, 8/2015
-abrogé
-BO/Abl. 51/2013, 8/2015
-introduit
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-introduit
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-introduit
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-introduit
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-introduit
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-abrogé
-BO/Abl. 38/2011,
-52/2011
-introduit
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-révisé totalement BO/Abl. 10/2008,
-40/2008
-modifié
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-abrogé
-BO/Abl. 38/2011,
-52/2011
-révisé totalement RO/AGS 1997 f 2, 338 |
-d 3, 346
-abrogé
-BO/Abl. 38/2011,
-52/2011
-introduit
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-abrogé
-BO/Abl. 38/2011,
-52/2011
-introduit
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-abrogé
-BO/Abl. 38/2011,
-52/2011
-introduit
-RO/AGS 1997 f 2, 338 |
-d 3, 346
-abrogé
-BO/Abl. 38/2011,
-52/2011
-modifié
-RO/AGS 1997 f 52, 339
-| d 54, 347
-modifié
-RO/AGS 1995 f 34, 171
-| d 36, 176
-
-Art. 86
-
-14.09.2011 01.09.2012
-
-Art. 86 al. 1
-
-16.05.1986 01.09.1987
-
-Art. 86 al. 2
-
-16.05.1986 01.09.1987
-
-Art. 87
-
-14.09.2011 01.09.2012
-
-Art. 87 al. 1
-
-17.11.1994 01.07.1997
-
-Art. 88
-
-14.09.2011 01.09.2012
-
-Titre 4.1.3.1
-Art. 89
-Titre 4.1.3.1a
-
-15.11.2013 01.08.2015
-15.11.2013 01.08.2015
-17.11.1994 01.07.1997
-
-Art. 89a
-
-17.11.1994 01.07.1997
-
-Art. 89b
-
-17.11.1994 01.07.1997
-
-Art. 89c
-
-17.11.1994 01.07.1997
-
-Art. 89d
-
-17.11.1994 01.07.1997
-
-Art. 89d
-
-14.09.2011 01.09.2012
-
-Art. 89e
-
-17.11.1994 01.07.1997
-
-Art. 89e
-
-14.02.2008 01.03.2008
-
-Titre 4.1.3.2
-
-17.11.1994 01.07.1997
-
-Titre 4.1.3.2
-
-14.09.2011 01.09.2012
-
-Art. 90
-
-17.11.1994 01.07.1997
-
-Art. 90
-
-14.09.2011 01.09.2012
-
-Art. 90a
-
-17.11.1994 01.07.1997
-
-Art. 90a
-
-14.09.2011 01.09.2012
-
-Art. 90b
-
-17.11.1994 01.07.1997
-
-Art. 90b
-
-14.09.2011 01.09.2012
-
-Art. 90c
-
-17.11.1994 01.07.1997
-
-Art. 90c
-
-14.09.2011 01.09.2012
-
-Art. 90c al. 1
-
-04.10.1996 01.07.1997
-
-Art. 91 al. 1
-
-20.06.1995 01.01.1996
-
-45
-
-400.1
-Elément
-Art. 93 al. 2
-
-Adoption
-Entrée en vigueur Modification
-20.06.1995 01.01.1996
-introduit
-
-Titre 4.1.3.4
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Art. 95
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Art. 95 al. 1
-Art. 95 al. 1
-Art. 95 al. 2
-Art. 96
-
-12.10.2006
-10.09.2009
-12.10.2006
-14.09.2011
-
-01.01.2007
-01.01.2010
-01.01.2007
-01.09.2012
-
-modifié
-modifié
-abrogé
-abrogé
-
-Art. 96 al. 1
-Art. 96 al. 1
-Art. 97
-Titre 4.1.3.5
-
-12.10.2006
-10.09.2009
-12.10.2006
-14.09.2011
-
-01.01.2007
-01.01.2010
-01.01.2007
-01.09.2012
-
-modifié
-modifié
-abrogé
-abrogé
-
-Art. 98
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Art. 99
-
-16.05.1986 01.09.1987
-
-révisé totalement
-
-Art. 99 al. 5
-Art. 100
-
-15.11.2013 01.08.2015
-16.05.1986 01.09.1987
-
-modifié
-révisé totalement
-
-Art. 100 al. 2, b) 15.11.2013 01.08.2015
-Art. 101 al. 1
-16.05.1986 01.09.1987
-
-abrogé
-modifié
-
-Art. 101 al. 2
-
-16.05.1986 01.09.1987
-
-introduit
-
-Art. 101 al. 2
-Art. 101 al. 3
-
-15.11.2013 01.08.2015
-16.05.1986 01.09.1987
-
-modifié
-introduit
-
-Art. 102 al. 1
-Art. 102 al. 2
-Art. 103
-
-15.11.2013 01.08.2015
-15.11.2013 01.08.2015
-14.09.2011 01.09.2012
-
-modifié
-modifié
-abrogé
-
-Art. 104
-
-16.05.1986 01.09.1987
-
-révisé totalement
-
-Art. 104
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Art. 105
-
-16.05.1986 01.09.1987
-
-révisé totalement
-
-Art. 105
-
-14.09.2011 01.09.2012
-
-abrogé
-
-Art. 108 al. 1
-Art. 114
-Art. 115
-
-15.11.2013 01.08.2015
-28.06.1989 01.01.1991
-10.09.2020 01.08.2021
-
-modifié
-abrogé
-titre modifié
-
-Art. 115 al. 1
-Art. 115 al. 2
-Art. 115 al. 2
-
-15.11.2013 01.08.2015
-15.11.2013 01.08.2015
-10.09.2020 01.08.2021
-
-modifié
-modifié
-modifié
-
-Art. 115 al. 3
-Art. 115 al. 3
-
-15.11.2013 01.08.2015
-10.09.2020 01.08.2021
-
-modifié
-abrogé
-
-Art. 115 al. 4
-
-10.09.2020 01.08.2021
-
-abrogé
-
-46
-
-Source publication
-RO/AGS 1995 f 34, 171
-| d 36, 176
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 43/2006, 6/2007
-BO/Abl. 38/2009
-BO/Abl. 43/2006, 6/2007
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 43/2006, 6/2007
-BO/Abl. 38/2009
-BO/Abl. 43/2006, 6/2007
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 51/2013, 8/2015
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 51/2013, 8/2015
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 51/2013, 8/2015
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 38/2011,
-52/2011
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-BO/Abl. 38/2011,
-52/2011
-BO/Abl. 51/2013, 8/2015
-RO/AGS 1990 f 6 | d 6
-RO/AGS 2021-111,
-2021-112
-BO/Abl. 51/2013, 8/2015
-BO/Abl. 51/2013, 8/2015
-RO/AGS 2021-111,
-2021-112
-BO/Abl. 51/2013, 8/2015
-RO/AGS 2021-111,
-2021-112
-RO/AGS 2021-111,
-2021-112
-
-400.1
-Elément
-Art. 115 al. 5
-
-Adoption
-Entrée en vigueur Modification
-10.09.2020 01.08.2021
-abrogé
-
-Art. 115 al. 6
-
-10.09.2020 01.08.2021
-
-Art. 115 al. 7
-
-10.09.2020 01.08.2021
-
-Art. 118
-
-15.09.2011 01.01.2012
-
-Art. 118a
-
-24.06.1980 01.05.1981
-
-Art. 119 al. 1
-
-15.09.2011 01.01.2012
-
-Art. 120
-
-15.09.2011 01.01.2012
-
-Art. 120 al. 1
-
-16.05.1986 01.09.1987
-
-Art. 120 al. 2
-
-16.05.1986 01.09.1987
-
-Art. 120 al. 3
-
-16.05.1986 01.09.1987
-
-Art. 120 al. 4
-
-16.05.1986 01.09.1987
-
-Art. 120 al. 4, d) 17.11.1988 01.01.1990
-Art. 120 al. 5
-
-16.05.1986 01.09.1987
-
-Art. 120 al. 6
-
-16.05.1986 01.09.1987
-
-Art. 120a
-
-16.05.1986 01.09.1987
-
-Art. 120b
-
-16.05.1986 01.09.1987
-
-Art. 121
-
-15.11.1996 01.07.1997
-
-Art. 122
-Art. 123
-Art. 124
-Art. 125
-Art. 126 al. 1
-Art. 127
-Art. 128
-
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-15.11.2013
-16.05.1986
-
-Art. 129 al. 1
-
-16.05.1986 01.09.1987
-
-Art. 129a
-
-16.05.1986 01.09.1987
-
-Art. 130
-
-15.09.2011 01.01.2012
-
-Art. 130 al. 2
-Art. 130 al. 3
-
-12.10.2006 01.01.2007
-16.05.1986 01.09.1987
-
-Art. 130 al. 4
-
-16.05.1986 01.09.1987
-
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.08.2015
-01.09.1987
-
-Art. 131 al. 1, d) 16.05.1986 01.09.1987
-
-Source publication
-RO/AGS 2021-111,
-2021-112
-abrogé
-RO/AGS 2021-111,
-2021-112
-modifié
-RO/AGS 2021-111,
-2021-112
-révisé totalement BO/Abl. 38/2011,
-52/2011
-introduit
-RO/AGS 1980 f 9, 22 | d
-11, 24
-modifié
-BO/Abl. 38/2011,
-52/2011
-révisé totalement BO/Abl. 38/2011,
-52/2011
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-abrogé
-RO/AGS 1989 f 23, 176
-| d 23, 179
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-abrogé
-RO/AGS 1997 f 43, 336
-| d 45, 344
-abrogé
-BO/Abl. 51/2013, 8/2015
-abrogé
-BO/Abl. 51/2013, 8/2015
-abrogé
-BO/Abl. 51/2013, 8/2015
-abrogé
-BO/Abl. 51/2013, 8/2015
-modifié
-BO/Abl. 51/2013, 8/2015
-révisé totalement BO/Abl. 51/2013, 8/2015
-abrogé
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-modifié
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-abrogé
-BO/Abl. 38/2011,
-52/2011
-modifié
-BO/Abl. 43/2006, 6/2007
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-introduit
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-
-47
-
-400.1
-Elément
-Adoption
-Entrée en vigueur Modification
-Art. 131 al. 1, e) 16.05.1986 01.09.1987
-introduit
-Art. 132
-
-48
-
-16.05.1986 01.09.1987
-
-Source publication
-RO/AGS 1986 f 1, 225 |
-d 1, 239
-révisé totalement RO/AGS 1986 f 1, 225 |
-d 1, 239
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 04.07.1962 | 01.09.1963 | première version | RO/AGS 1962 f 196 \| d 196, 1963 f 100 \| d 98 |
+| Art. 1 al. 2 | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 2 al. 2 | 16.05.1986 | 01.09.1987 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 2a | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 2a | 15.11.2013 | 01.08.2015 | révisé totalement | BO/Abl. 51/2013, 8/2015 |
+| Art. 3 al. 2 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 3 al. 3 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 3a | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 3b | 13.11.1995 | 01.05.1996 | introduit | RO/AGS 1996 f 54 \| d 55 |
+| Art. 4 al. 1, d) | 15.05.2024 | 01.01.2026 | modifié | RO/AGS 2024-107 |
+| Art. 5 al. 1, a) | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 5 al. 1, b) | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 5 al. 1, c) | 16.05.1986 | 01.09.1987 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 5 al. 1, d) | 16.05.1986 | 01.09.1987 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 5 al. 2 | 16.05.1986 | 01.09.1987 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 6 al. 1 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 7 | 15.05.2024 | 01.01.2026 | titre modifié | RO/AGS 2024-107 |
+| Art. 7 al. 1, a) | 17.11.1994 | 01.07.1997 | abrogé | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 7 al. 2 | 15.05.2024 | 01.01.2026 | modifié | RO/AGS 2024-107 |
+| Art. 8 al. 1 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
+| Art. 8 al. 1, a) | 15.09.2011 | 01.01.2012 | introduit | BO/Abl. 38/2011, 52/2011 |
+| Art. 8 al. 1, b) | 15.09.2011 | 01.01.2012 | introduit | BO/Abl. 38/2011, 52/2011 |
+| Art. 8 al. 3 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 8 al. 4 | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 8 al. 5 | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 8 al. 6 | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 10 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 11 al. 1 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 11 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 11 al. 1 | 10.09.2020 | 01.08.2021 | modifié | RO/AGS 2021-111, 2021-112 |
+| Art. 11 al. 2 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 11 al. 3 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 12 | 15.09.2011 | 01.01.2012 | titre modifié | BO/Abl. 38/2011, 52/2011 |
+| Art. 12 al. 1 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
+| Art. 12 al. 2 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
+| Art. 12 al. 3 | 15.09.2011 | 01.09.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
+| Art. 13 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 13 al. 1 | 17.11.1988 | 01.01.1990 | abrogé | RO/AGS 1989 f 23, 176 \| d 23, 179 |
+| Art. 13 al. 2 | 17.11.1988 | 01.01.1990 | abrogé | RO/AGS 1989 f 23, 176 \| d 23, 179 |
+| Art. 13 al. 3 | 17.11.1988 | 01.01.1990 | abrogé | RO/AGS 1989 f 23, 176 \| d 23, 179 |
+| Art. 14 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 14 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 14 al. 2 | 15.11.2013 | 01.08.2015 | remis en vigueur | BO/Abl. 51/2013, 8/2015 |
+| Art. 15 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Art. 16 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 16 | 10.09.2009 | 01.09.2013 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| Art. 17 al. 2 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 21 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 24 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 26 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Titre 1.4.3a | 15.05.2024 | 01.01.2026 | introduit | RO/AGS 2024-107 |
+| Art. 26a | 15.05.2024 | 01.01.2026 | introduit | RO/AGS 2024-107 |
+| Art. 28 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 29 | 15.11.1996 | 01.07.1997 | abrogé | RO/AGS 1997 f 43, 336 \| d 45, 344 |
+| Art. 31 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Titre 2.1 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Art. 33 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Art. 34 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Art. 35 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Art. 35 al. 1 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 36 | 16.05.1986 | 01.09.1987 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 37 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Art. 38 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Art. 39 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Art. 40 al. 2 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 40 al. 3 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 41 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Titre 2.2.2 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 42 | 15.11.2013 | 01.08.2015 | révisé totalement | BO/Abl. 51/2013, 8/2015 |
+| Art. 43 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Art. 44 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Art. 45 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Titre 3 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Titre 3.1 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Titre 3.1.1 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Titre 3.1.1 | 10.09.2009 | 01.09.2013 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| Art. 46 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 46 | 10.09.2009 | 01.09.2013 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| Art. 47 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 47 | 10.09.2009 | 01.09.2013 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| Art. 48 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 48 | 10.09.2009 | 01.09.2013 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| Titre 3.1.2 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Titre 3.1.2 | 10.09.2009 | 01.09.2013 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| Art. 49 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 49 | 10.09.2009 | 01.09.2013 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| Art. 50 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 50 | 10.09.2009 | 01.09.2013 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| Art. 51 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 51 | 10.09.2009 | 01.09.2013 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| Art. 52 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 52 | 10.09.2009 | 01.09.2013 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| Art. 53 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 53 | 10.09.2009 | 01.09.2013 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| Art. 54 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 54 | 10.09.2009 | 01.09.2013 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| Art. 55 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 55 | 10.09.2009 | 01.09.2013 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| Art. 56 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 56 | 10.09.2009 | 01.09.2013 | abrogé | BO/Abl. 39/2009, 37/2010 |
+| Titre 3.1.3 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 57 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 57 al. 2 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 58 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 58 al. 1, a) | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 59 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 60 | 16.05.1986 | 01.09.1987 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 61 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 61 al. 3 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Titre 3.2.1.2 | 18.11.2010 | 01.07.2011 | abrogé | BO/Abl. 48/2010, 27/2011 |
+| Art. 62 | 18.11.2010 | 01.07.2011 | abrogé | BO/Abl. 48/2010, 27/2011 |
+| Art. 63 | 18.11.2010 | 01.07.2011 | abrogé | BO/Abl. 48/2010, 27/2011 |
+| Art. 64 | 18.11.2010 | 01.07.2011 | abrogé | BO/Abl. 48/2010, 27/2011 |
+| Art. 65 | 18.11.2010 | 01.07.2011 | abrogé | BO/Abl. 48/2010, 27/2011 |
+| Titre 3.2.2 | 17.11.1994 | 01.07.1997 | abrogé | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 66 | 17.11.1994 | 01.07.1997 | abrogé | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 67 | 17.11.1994 | 01.07.1997 | abrogé | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 68 | 17.11.1994 | 01.07.1997 | abrogé | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 69 | 17.11.1994 | 01.07.1997 | abrogé | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 73 | 15.11.2013 | 01.08.2015 | titre modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 73 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Titre 4.1.1 | 17.11.1994 | 01.07.1997 | modifié | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Titre 4.1.1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 74 | 17.11.1994 | 01.07.1997 | révisé totalement | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 74 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 74 al. 2 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 74 al. 4 | 04.10.1996 | 01.07.1997 | modifié | RO/AGS 1997 f 52, 339 \| d 54, 347 |
+| Art. 74a | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 74a al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 74b | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 74b al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 74b al. 2 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 74c | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 74c al. 1 | 04.10.1996 | 01.07.1997 | modifié | RO/AGS 1997 f 52, 339 \| d 54, 347 |
+| Art. 74d | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 74d al. 1 | 04.10.1996 | 01.07.1997 | modifié | RO/AGS 1997 f 52, 339 \| d 54, 347 |
+| Art. 74e | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 74e al. 1 | 04.10.1996 | 01.07.1997 | modifié | RO/AGS 1997 f 52, 339 \| d 54, 347 |
+| Art. 75 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 75 al. 1 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 75 al. 2 | 16.05.1986 | 01.09.1987 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 76 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 77 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 78 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 79 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 80 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 82 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Titre 4.1.2 | 17.11.1994 | 01.07.1997 | modifié | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Titre 4.1.2 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Titre 4.1.2.1 | 17.11.1994 | 01.07.1997 | modifié | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Titre 4.1.2.1 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 83 | 17.11.1994 | 01.07.1997 | révisé totalement | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 83 | 14.02.2008 | 01.03.2008 | révisé totalement | BO/Abl. 10/2008, 40/2008 |
+| Art. 83 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 84 | 17.11.1994 | 01.07.1997 | révisé totalement | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 84 | 14.02.2008 | 01.03.2008 | révisé totalement | BO/Abl. 10/2008, 40/2008 |
+| Art. 84 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 84a | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 84a | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 84b | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 84b | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 85 | 17.11.1994 | 01.07.1997 | abrogé | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Titre 4.1.2.2 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 86 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 86 al. 1 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 86 al. 2 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 87 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 87 al. 1 | 17.11.1994 | 01.07.1997 | modifié | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 88 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Titre 4.1.3.1 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Art. 89 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Titre 4.1.3.1a | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 89a | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 89b | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 89c | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 89d | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 89d | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 89e | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 89e | 14.02.2008 | 01.03.2008 | révisé totalement | BO/Abl. 10/2008, 40/2008 |
+| Titre 4.1.3.2 | 17.11.1994 | 01.07.1997 | modifié | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Titre 4.1.3.2 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 90 | 17.11.1994 | 01.07.1997 | révisé totalement | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 90 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 90a | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 90a | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 90b | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 90b | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 90c | 17.11.1994 | 01.07.1997 | introduit | RO/AGS 1997 f 2, 338 \| d 3, 346 |
+| Art. 90c | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 90c al. 1 | 04.10.1996 | 01.07.1997 | modifié | RO/AGS 1997 f 52, 339 \| d 54, 347 |
+| Art. 91 al. 1 | 20.06.1995 | 01.01.1996 | modifié | RO/AGS 1995 f 34, 171 \| d 36, 176 |
+| Art. 93 al. 2 | 20.06.1995 | 01.01.1996 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176 |
+| Titre 4.1.3.4 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 95 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 95 al. 1 | 12.10.2006 | 01.01.2007 | modifié | BO/Abl. 43/2006, 6/2007 |
+| Art. 95 al. 1 | 10.09.2009 | 01.01.2010 | modifié | BO/Abl. 38/2009 |
+| Art. 95 al. 2 | 12.10.2006 | 01.01.2007 | abrogé | BO/Abl. 43/2006, 6/2007 |
+| Art. 96 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 96 al. 1 | 12.10.2006 | 01.01.2007 | modifié | BO/Abl. 43/2006, 6/2007 |
+| Art. 96 al. 1 | 10.09.2009 | 01.01.2010 | modifié | BO/Abl. 38/2009 |
+| Art. 97 | 12.10.2006 | 01.01.2007 | abrogé | BO/Abl. 43/2006, 6/2007 |
+| Titre 4.1.3.5 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 98 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 99 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 99 al. 5 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 100 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 100 al. 2, b) | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Art. 101 al. 1 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 101 al. 2 | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 101 al. 2 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 101 al. 3 | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 102 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 102 al. 2 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 103 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 104 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 104 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 105 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 105 | 14.09.2011 | 01.09.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 108 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 114 | 28.06.1989 | 01.01.1991 | abrogé | RO/AGS 1990 f 6 \| d 6 |
+| Art. 115 | 10.09.2020 | 01.08.2021 | titre modifié | RO/AGS 2021-111, 2021-112 |
+| Art. 115 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 115 al. 2 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 115 al. 2 | 10.09.2020 | 01.08.2021 | modifié | RO/AGS 2021-111, 2021-112 |
+| Art. 115 al. 3 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 115 al. 3 | 10.09.2020 | 01.08.2021 | abrogé | RO/AGS 2021-111, 2021-112 |
+| Art. 115 al. 4 | 10.09.2020 | 01.08.2021 | abrogé | RO/AGS 2021-111, 2021-112 |
+| Art. 115 al. 5 | 10.09.2020 | 01.08.2021 | abrogé | RO/AGS 2021-111, 2021-112 |
+| Art. 115 al. 6 | 10.09.2020 | 01.08.2021 | abrogé | RO/AGS 2021-111, 2021-112 |
+| Art. 115 al. 7 | 10.09.2020 | 01.08.2021 | modifié | RO/AGS 2021-111, 2021-112 |
+| Art. 118 | 15.09.2011 | 01.01.2012 | révisé totalement | BO/Abl. 38/2011, 52/2011 |
+| Art. 118a | 24.06.1980 | 01.05.1981 | introduit | RO/AGS 1980 f 9, 22 \| d 11, 24 |
+| Art. 119 al. 1 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
+| Art. 120 | 15.09.2011 | 01.01.2012 | révisé totalement | BO/Abl. 38/2011, 52/2011 |
+| Art. 120 al. 1 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 120 al. 2 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 120 al. 3 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 120 al. 4 | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 120 al. 4, d) | 17.11.1988 | 01.01.1990 | abrogé | RO/AGS 1989 f 23, 176 \| d 23, 179 |
+| Art. 120 al. 5 | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 120 al. 6 | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 120a | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 120b | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 121 | 15.11.1996 | 01.07.1997 | abrogé | RO/AGS 1997 f 43, 336 \| d 45, 344 |
+| Art. 122 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Art. 123 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Art. 124 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Art. 125 | 15.11.2013 | 01.08.2015 | abrogé | BO/Abl. 51/2013, 8/2015 |
+| Art. 126 al. 1 | 15.11.2013 | 01.08.2015 | modifié | BO/Abl. 51/2013, 8/2015 |
+| Art. 127 | 15.11.2013 | 01.08.2015 | révisé totalement | BO/Abl. 51/2013, 8/2015 |
+| Art. 128 | 16.05.1986 | 01.09.1987 | abrogé | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 129 al. 1 | 16.05.1986 | 01.09.1987 | modifié | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 129a | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 130 | 15.09.2011 | 01.01.2012 | abrogé | BO/Abl. 38/2011, 52/2011 |
+| Art. 130 al. 2 | 12.10.2006 | 01.01.2007 | modifié | BO/Abl. 43/2006, 6/2007 |
+| Art. 130 al. 3 | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 130 al. 4 | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 131 al. 1, d) | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 131 al. 1, e) | 16.05.1986 | 01.09.1987 | introduit | RO/AGS 1986 f 1, 225 \| d 1, 239 |
+| Art. 132 | 16.05.1986 | 01.09.1987 | révisé totalement | RO/AGS 1986 f 1, 225 \| d 1, 239 |
