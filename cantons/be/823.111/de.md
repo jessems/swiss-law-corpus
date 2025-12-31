@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "823.111"
 title: "Verordnung zur Reinhaltung der Luft"
 lang: "de"
-version: "2025-04-01"
-source: "https://www.lexfind.ch/tolv/253490/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257038/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20040"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zur Reinhaltung der Luft (Lufthygieneverordnung, LHV)
-vom 22.11.2023 (Stand 01.04.2025)
+vom 22.11.2023 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 7 Absatz 1 Buchstabe d des Gesetzes vom 16. November
@@ -340,71 +340,89 @@ A1 Anhang 1 zu Artikel 18 Absatz 1
 Art. A1-1
 Ausbildungsmodule
 1
-Die Ausbildungsmodule entsprechen der Prüfungsordnung vom 12. September 2012 über die Berufsprüfung für Feuerungskontrolleurinnen und
-Feuerungskontrolleure9) der Trägerschaft gemäss Ziffer 1.2 dieser Prüfungsordnung.
-2
-
+Die Ausbildungsmodule entsprechen *
+a * der Prüfungsordnung vom 12. September 2012 über die Berufsprüfung für
+Feuerungskontrolleurinnen und Feuerungskontrolleure (Prüfungsordnung
+2012)9) oder
+b * der Prüfungsordnung vom 9. Dezember 2024 über die Berufsprüfung für
+Feuerungskontrolleurin/ Feuerungskontrolleur in den Fachrichtungen Holz
+sowie Öl und Gas (Prüfungsordnung 2026)10).
 7)
-8)
-9)
 
 BSG 823.111
 BSG 823.215.1
-https://www.kaminfeger.ch/files/dokumente/downloads/po-feuerungskontrolleur-2012.pdf
+9)
+https://www.becc.admin.ch/becc/public/bvz/beruf/download/2798
+10)
+https://www.becc.admin.ch/becc/public/bvz/beruf/download/15465
+8)
 
 823.111
 
 8
+
+2
 
 Person
 
 Kategorie
 
 Ausbildungsmodule
+gemäss Prüfungsordnung 2012 *
+
+Ausbildungsmodule
+gemäss Prüfungsordnung 2026 *
 
 Verantwortliche Messperson
 
-Feuerungsanlagen mit Heizöl
-«Extra leicht» und Gas mit einer Feuerungswärmeleistung
+Feuerungsanlagen mit
+Heizöl «Extra leicht»
+und Gas mit einer Feuerungswärmeleistung
 bis zu einem Megawatt
 
-AT1, MT1, MT2, BV1, AB1,
-AB2, LZ1, LZ2 und die modulübergreifende Abschlussprüfung
+AT1, MT1, MT2, BV1, BP1, BP2, BP3, OG1
+AB1, AB2, LZ1, LZ2
+und die modulübergreiund die modulübergrei- fende Abschlussprüfende Abschlussprüfung
+fung
 
 Verantwortliche Messperson
 
-Holzfeuerungen bis 70 Kilowatt AT1, MT1, MT2, BV1, AB1,
-Feuerungswärmeleistung
-AB2, LZ1, LZ2, AT3, MT3, AB3
-und die modulübergreifende
-Abschlussprüfung
+Holzfeuerungen bis 70 AT1, MT1, MT2, BV1,
+Kilowatt FeuerungsAB1, AB2, LZ1, LZ2,
+wärmeleistung
+AT3, MT3, AB3 und
+die modulübergreifende Abschlussprüfung
 
-Weitere Messpersonen
+BP1, BP2, BP3, H1
+und die modulübergreifende Abschlussprüfung
 
-Feuerungsanlagen mit Heizöl
-«Extra leicht» und Gas mit einer Feuerungswärmeleistung
+Weitere Messpersonen Feuerungsanlagen mit AT1, MT1 und MT2
+Heizöl «Extra leicht»
+und Gas mit einer Feuerungswärmeleistung
 bis zu einem Megawatt
 
-Weitere Messpersonen
+BP1 und OG1
 
-Holzfeuerungen bis 70 Kilowatt AT3, MT3 und VK1
-Feuerungswärmeleistung
+Weitere Messpersonen Holzfeuerungen bis 70 AT3, MT3 und VK1
+Kilowatt Feuerungswärmeleistung
 
-Konzessionierte Kaminfegerinnen und Kaminfeger gemäss
-Artikel 10 Absatz 2 des Feuerschutz- und Feuerwehrgesetz
-vom 20. Januar 1994 (FFG)10)
+BP1, H1 und H2
 
-Nichtmesspflichtige
-Feuerungsanlagen mit festen
-Brennstoffen
+Konzessionierte KaNichtmesspflichtige
+minfegerinnen und Ka- Feuerungsanlagen mit
+minfeger gemäss Arti- festen Brennstoffen
+kel 10 Absatz 2 des
+Feuerschutz- und Feuerwehrgesetzes vom
+20. Januar 1994
+(FFG)11) *
+
+H2
 
 Bern, 22. November 2023
 
-10)
+11)
 
 BSG 871.11
-
-AT1, MT1 und MT2
 
 VK1
 
@@ -419,18 +437,73 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 22.11.2023
+05.11.2025
+05.11.2025
 
 Inkrafttreten
 01.04.2025
+01.01.2026
+01.01.2026
+
+05.11.2025
+
+01.01.2026
+
+05.11.2025
+
+01.01.2026
+
+05.11.2025
+
+01.01.2026
+
+05.11.2025
+
+01.01.2026
 
 Element
 Erlass
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1,
+a
+Art. A1-1 Abs. 1,
+b
+Art. A1-1 Abs. 2,
+Tabelle, "Ausbildungsmodule gemäss Prüfungsordnung 2012"
+Art. A1-1 Abs. 2,
+Tabelle, "Ausbildungsmodule gemäss Prüfungsordnung 2026"
+Art. A1-1 Abs. 2,
+Tabelle, "Konzessionierte Kaminfegerinnen und Kaminfeger gemäss
+Artikel 10 Absatz
+2 des Feuerschutz- und Feuerwehrgesetzes
+vom 20. Januar
+1994 (FFG)"
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 BAG-Fundstelle
 23-081
+25-094
+25-094
+
+eingefügt
+
+25-094
+
+umbenannt
+
+25-094
+
+eingefügt
+
+25-094
+
+umbenannt
+
+25-094
 
 823.111
 
@@ -439,15 +512,70 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. A1-1 Abs. 1
+Art. A1-1 Abs. 1,
+a
+Art. A1-1 Abs. 1,
+b
+Art. A1-1 Abs. 2,
+Tabelle, "Ausbildungsmodule gemäss Prüfungsordnung 2012"
+Art. A1-1 Abs. 2,
+Tabelle, "Ausbildungsmodule gemäss Prüfungsordnung 2026"
+Art. A1-1 Abs. 2,
+Tabelle, "Konzessionierte Kaminfegerinnen und Kaminfeger gemäss
+Artikel 10 Absatz
+2 des Feuerschutz- und Feuerwehrgesetzes
+vom 20. Januar
+1994 (FFG)"
 
 Beschluss
 22.11.2023
+05.11.2025
+05.11.2025
 
 Inkrafttreten
 01.04.2025
+01.01.2026
+01.01.2026
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 BAG-Fundstelle
 23-081
+25-094
+25-094
+
+05.11.2025
+
+01.01.2026
+
+eingefügt
+
+25-094
+
+05.11.2025
+
+01.01.2026
+
+umbenannt
+
+25-094
+
+05.11.2025
+
+01.01.2026
+
+eingefügt
+
+25-094
+
+05.11.2025
+
+01.01.2026
+
+umbenannt
+
+25-094
