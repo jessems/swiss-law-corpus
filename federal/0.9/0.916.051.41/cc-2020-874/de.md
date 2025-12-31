@@ -4,8 +4,8 @@ sr: "0.916.051.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/874"
 title: "Vereinbarung vom 28. September 2020 zwischen der Schweiz und Liechtenstein zur Regelung der Beteiligung Liechtensteins an Markt- und Preisstützungsmassnahmen der schweizerischen Landwirtschaftspolitik (mit Anhängen)"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/874/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2020-874-20250101-de-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/874/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2020-874-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 28. September 2020
 
 Rückwirkend in Kraft getreten am 1. Januar 2020
 
-(Stand am 1. Januar 2025)
+(Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung des Fürstentums Liechtenstein
 
@@ -74,7 +74,7 @@ Für die verwaltungstechnische Abwicklung der Massnahmen (Verfahren), insbesonde
 
 <sup>1</sup> In Bezug auf die Beteiligung Liechtensteins an den Massnahmen gemäss Anhang 1 ist das Bundesgesetz über die Landwirtschaft[^2] in dem gemäss Anlage festgelegten Umfang anwendbar.
 
-<sup>2</sup> Art. 166 Abs. 2 LwG ist nicht anwendbar, soweit die liechtensteinischen Behörden eigene gleichwertige Massnahmen treffen. Verwaltungsmassnahmen werden durch das liechtensteinische Amt für Umwelt gestützt auf Art. 169 LwG getroffen, soweit Liechtenstein keine eigenen gleichwertigen Vorschriften hat.
+<sup>2</sup> Art. 166 Abs. 2 LwG ist nicht anwendbar, soweit die liechtensteinischen Behörden eigene gleichwertige Massnahmen treffen. Verwaltungsmassnahmen werden durch das liechtensteinische Amt für Umwelt[^3] gestützt auf Art. 169 LwG getroffen, soweit Liechtenstein keine eigenen gleichwertigen Vorschriften hat.
 
 ###### Art. 7 Eigene Massnahmen Liechtensteins
 
@@ -174,7 +174,7 @@ Diese Vereinbarung kann von jeder Partei jederzeit mit einer Frist von einem Jah
 
 <sup>1</sup> Diese Vereinbarung tritt, unter Vorbehalt des Abschlusses des für das Inkrafttreten erforderlichen innerstaatlichen liechtensteinischen Verfahrens rückwirkend am 1. Januar 2020 in Kraft. Das Fürstentum Liechtenstein teilt der Schweizerischen Eidgenossenschaft den Abschluss des Verfahrens auf diplomatischem Weg mit.
 
-<sup>2</sup> Diese Vereinbarung ersetzt mit ihrem Inkrafttreten die Vereinbarung in Form eines Notenaustauschs vom 31. Januar 2003[^3] zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein zur Regelung der Beteiligung Liechtensteins an Markt- und Preisstützungsmassnahmen der schweizerischen Landwirtschaftspolitik.
+<sup>2</sup> Diese Vereinbarung ersetzt mit ihrem Inkrafttreten die Vereinbarung in Form eines Notenaustauschs vom 31. Januar 2003[^4] zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein zur Regelung der Beteiligung Liechtensteins an Markt- und Preisstützungsmassnahmen der schweizerischen Landwirtschaftspolitik.
 
 Geschehen zu Bern, am 28. September 2020, in zwei Originalen in deutscher Sprache.
 
@@ -183,7 +183,7 @@ Geschehen zu Bern, am 28. September 2020, in zwei Originalen in deutscher Sprach
 
 Anlage
 
-# Rechtsgrundlagen der schweizerischen Massnahmen, an welchen Liechtenstein beteiligt ist[^4]
+# Rechtsgrundlagen der schweizerischen Massnahmen, an welchen Liechtenstein beteiligt ist[^5]
 
 Anhang 1
 
@@ -265,7 +265,7 @@ Die in der folgenden Tabelle aufgeführten Massnahmen werden durch Liechtenstein
 
 | Liechtensteinische Budgetrubrik | Massnahme |
 |---|---|
-| Produktgebundene Zulagen[^5] |  |
+| Produktgebundene Zulagen[^6] |  |
 | Zulage für Verkehrsmilch |  |
 | 805.366.00.01 | Zulage für Verkehrsmilch |
 | Zulage für Getreide |  |
@@ -283,7 +283,7 @@ Das liechtensteinische Amt für Umwelt erhebt die notwendigen Grundlagen und Dat
 
 # 2. Gesuchseinreichung von liechtensteinischen Antragstellern
 
-Die Gesuche von liechtensteinischen Antragsstellern um Ausrichtung der Zulage für verkäste Milch und die Zulage für silofreie Milch müssen bei der Administrationsstelle gemäss Artikel 3 und 4*a* MSV[^6] eingereicht werden.
+Die Gesuche von liechtensteinischen Antragsstellern um Ausrichtung der Zulage für verkäste Milch und die Zulage für silofreie Milch müssen bei der Administrationsstelle gemäss Artikel 3 und 4*a* MSV[^7] eingereicht werden.
 
 Die Gesuche von liechtensteinischen Antragsstellern um Ausrichtung der Zulage für Verkehrsmilch müssen beim liechtensteinischen Amt für Umwelt eingereicht werden.
 
@@ -295,12 +295,13 @@ Die Auszahlung allfälliger Beiträge an liechtensteinische Antragsteller kann d
 
 - – Die Auszahlung der Zulage für verkäste Milch und die Zulage für silofreie Milch erfolgen durch das Bundesamt für Landwirtschaft (gemäss Art. 5 MSV).
 - – Die Auszahlung der Zulage für Verkehrsmilch erfolgt durch das liechtensteinische Amt für Umwelt (analog Art. 5 MSV).
-- – Die Auszahlung der Zulage für Getreide erfolgt durch das liechtensteinische Amt für Umwelt (analog Art. 11 EKBV[^7]) gemäss den Fristen nach Artikel 26 der liechtensteinischen Landwirtschafts-Einkommensbeitrags-Verordnung.
+- – Die Auszahlung der Zulage für Getreide erfolgt durch das liechtensteinische Amt für Umwelt (analog Art. 11 EKBV[^8]) gemäss den Fristen nach Artikel 26 der liechtensteinischen Landwirtschafts-Einkommensbeitrags-Verordnung.
 
 [^1]: SR 0.631.112.514
 [^2]: Bundesgesetz vom 29. April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG), SR 910.1.
-[^3]: [AS 2004 905, 903; 2011 6541; 2019 1041]
-[^4]: Diese Anlage wird in der AS nicht publiziert. Sie kann auf der Internetseite www.gesetze.li: LR-Nr. 0.631.112.3 konsultiert werden.
-[^5]: Ab 2021; im Jahr 2020 sind die Zulage für Verkehrsmilch und die Zulage für Getreide unter Konto 805.367.00 «Entschädigung gemeinsamer Agrarmarkt mit der Schweiz» budgetiert.
-[^6]: Schweizerische Milchpreisstützungsverordnung vom 25. Juni 2008; SR 916.350.2
-[^7]: Schweizerische Einzelkulturbeitragsverordnung vom 23. Oktober 2013; SR 910.17
+[^3]: Seit dem 1. Aug. 2026: Amt für Wald, Natur und Landwirtschaft.
+[^4]: [AS 2004 905, 903; 2011 6541; 2019 1041]
+[^5]: Diese Anlage wird in der AS nicht publiziert. Sie kann auf der Internetseite: www.gesetze.li : LGBl-Nr 2025.575 konsultiert werden.
+[^6]: Ab 2021; im Jahr 2020 sind die Zulage für Verkehrsmilch und die Zulage für Getreide unter Konto 805.367.00 «Entschädigung gemeinsamer Agrarmarkt mit der Schweiz» budgetiert.
+[^7]: Schweizerische Milchpreisstützungsverordnung vom 25. Juni 2008; SR 916.350.2
+[^8]: Schweizerische Einzelkulturbeitragsverordnung vom 23. Oktober 2013; SR 910.17
