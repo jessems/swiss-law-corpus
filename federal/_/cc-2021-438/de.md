@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/438"
 title: "Verordnung des SBFI vom 5. Juli 2021 über die berufliche Grundbildung Fachfrau/Fachmann Information und Dokumentation mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/438/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-438-20220101-de-xml-14.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/438/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2021-438-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Fachfrau/Fachmann Information und Dokumentation <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 5. Juli 2021 (Stand am 1. Januar 2022)
+vom 5. Juli 2021 (Stand am 1. Januar 2026)
 
 | 70508 | Fachfrau Information und Dokumentation EFZ / Fachmann Information und Dokumentation EFZ Agente en information documentaire CFC / Agent en information documentaire CFC Gestrice dell’informazione e della documentazione AFC / Gestore dell’informazione e della documentazione AFC |
 |---|---|
@@ -120,7 +120,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst:
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^3] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^3] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^4].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -152,7 +152,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst:
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^4] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^5] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -257,7 +257,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | Präsentation | 15 % |
 | 4 | Fachgespräch | 20 % |
 
-- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^5] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -369,7 +369,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 19. September 2008<sup>[^6]</sup> über die berufliche Grundbildung Fachfrau Information und Dokumentation / Fachmann Information und Dokumentation mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 19. September 2008<sup>[^8]</sup> über die berufliche Grundbildung Fachfrau Information und Dokumentation / Fachmann Information und Dokumentation mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -386,6 +386,8 @@ Diese Verordnung tritt am 1. Januar 2022 in Kraft.
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: SR 412.101.241
-[^4]: Der Bildungsplan vom 5. Juli 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^5]: SR 412.101.241
-[^6]: [AS 2008 5487;2014 4339]
+[^4]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^5]: Der Bildungsplan vom 5. Juli 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^6]: SR 412.101.241
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: [AS 2008 5487;2014 4339]

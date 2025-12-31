@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/438"
 title: "Ordinanza della SEFRI del 5 luglio 2021 sulla formazione professionale di base Gestrice/Gestore dell’informazione e della documentazione con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/438/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-438-20220101-it-xml-14.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/438/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2021-438-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Gestrice/ Gestore dell’informazione e della documentazione <br>con attestato federale di capacità (AFC)
 
-del 5 luglio 2021 (Stato 1° gennaio 2022)
+del 5 luglio 2021 (Stato 1° gennaio 2026)
 
 | 70508 | Gestrice dell’informazione e della documentazione AFC / Gestore dell’informazione e della documentazione AFC Fachfrau Information und Dokumentation EFZ / Fachmann Information und Dokumentation EFZ Agente en information documentaire CFC / Agent en information documentaire CFC |
 |---|---|
@@ -120,7 +120,7 @@ La formazione professionale pratica in azienda comprende:
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^3] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^3] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^4].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -149,7 +149,7 @@ La formazione professionale pratica in azienda comprende:
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^4] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^5] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -254,7 +254,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 3 | Presentazione | 15 % |
 | 4 | Colloquio professionale | 20 % |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -366,7 +366,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 19 settembre 2008<sup>[^6]</sup> sulla formazione professionale di base Gestrice dell’informazione e della documentazione / Gestore dell’informazione e della documentazione con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 19 settembre 2008<sup>[^8]</sup> sulla formazione professionale di base Gestrice dell’informazione e della documentazione / Gestore dell’informazione e della documentazione con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -383,6 +383,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2022.
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 412.101.241
-[^4]: Il piano del 5 luglio 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
-[^5]: RS 412.101.241
-[^6]: [RU 2008 5487;2014 4339]
+[^4]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^5]: Il piano del 5 luglio 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
+[^6]: RS 412.101.241
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: [RU 2008 5487;2014 4339]
