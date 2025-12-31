@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 10"
 title: "Loi sur l'occupation des eaux publiques"
 lang: "fr"
-version: "2012-02-21"
-source: "https://www.lexfind.ch/tolv/247076/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258098/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31801"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 2 10: Loi sur l'occupation des eaux publiques (LOEP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 21 février 2012
+Dernières modifications au 1er janvier 2026
 
 Loi sur l'occupation des eaux
 publiques
@@ -37,8 +37,8 @@ Champ d'application
 publiques.
 2 Les eaux publiques figurent sur la carte des cours d'eau du canton de Genève, annexée à la loi sur les eaux,
 du 5 juillet 1961.
-3 Les amarrages, dépôts, stationnements et louages de bateaux sur les eaux publiques ou à terre sont régis
-par la loi sur la navigation dans les eaux genevoises, du 17 mars 2006.
+3 Les amarrages, dépôts, stationnements et activités professionnelles sur les eaux publiques ou à terre sont
+régis par la loi sur la navigation dans les eaux genevoises, du 14 février 2025. (3)
 4 L'utilisation de l'eau et de son lit, notamment par pompage, captage ou dérivation à des fins hydrauliques,
 hydrothermiques, industrielles ou agricoles, est régie par les dispositions de la loi sur les eaux, du 5 juillet 1961.
 Art. 2
@@ -195,7 +195,7 @@ Confédération.
 Art. 19
 Tarif des redevances pour l'occupation des eaux publiques
 Le tarif des redevances annuelles relatives à l'occupation des eaux publiques et de leurs rives varie entre
-2 francs et 500 francs le mètre carré (m 2) ou le mètre linéaire (ml).
+2 francs et 500 francs le mètre carré (m2) ou le mètre linéaire (ml).
 Art. 20
 Indexation
 1 Le tarif des redevances annuelles est indexé tous les 2 ans selon l’indice genevois des prix à la consommation,
@@ -310,7 +310,7 @@ Recours
 Art. 33
 Recours au Tribunal administratif de première instance(2)
 Les décisions prises en vertu de la présente loi ou de ses règlements d'application peuvent faire l'objet d'un
-recours auprès du Tribunal administratif de première instance(2).
+recours auprès du Tribunal administratif de première instance (2).
 Art. 34
 Recours à la chambre administrative de la Cour de justice(1)
 Au surplus, le recours à la chambre administrative de la Cour de justice (1) est régi par l’article 132 de la loi sur
@@ -343,6 +343,7 @@ Modifications :
 (34 (note), 34)
 2. n.t. : rectification selon 7C/1, B 2 05
 (33 (note), 33)
+3. n.t. : 1/3
 
 Date
 d'adoption
@@ -361,5 +362,9 @@ vigueur
 21.02.2012
 
 21.02.2012
+
+14.02.2025
+
+01.01.2026
 
 Source SILGENEVE PUBLIC, 5
