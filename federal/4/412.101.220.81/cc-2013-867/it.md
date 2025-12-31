@@ -4,8 +4,8 @@ sr: "412.101.220.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/867"
 title: "Ordinanza della SEFRI del 1° novembre 2013 sulla formazione professionale di base Campo professionale «Costruzione delle vie di traffico» con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/867/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2013-867-20240401-it-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/867/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2013-867-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Campo professionale «Costruzione delle vie di traffico» <br>con certificato federale di formazione pratica (CFP)
 
-del 1° novembre 2013 (Stato 1° aprile 2024)
+del 1° novembre 2013 (Stato 1° gennaio 2026)
 
 | 51422 | Addetta alla costruzione di binari CFP/ Addetto alla costruzione di binari CFP Gleisbaupraktikerin EBA/Gleisbaupraktiker EBA Assistante-constructrice de voies ferrées AFP/ Assistant-constructeur de voies ferrées AFP |
 |---|---|
@@ -163,7 +163,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 <sup>4</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
 
@@ -200,7 +200,6 @@ Le giornate e i contenuti sono ripartiti su 4–6 corsi interaziendali:
 | Corso | Campi di competenze operative | Contenuti | Anno | Giornate |
 |---|---|---|---|---|
 | GRBP1 | esecuzione di lavori da sondatore | – abbassamenti e captazioni di falda– sostegni per gli scavi, sbadacchiature e lavori con calcestruzzo proiettato | 1 | 5 |
-|  |  | [tab] |  |  |
 | GRBP2 | esecuzione di lavori da sondatore | – lavori di ancoraggio, chiodatura e iniezione – lavori di palificazione e jetting | 2 | 5 |
 | Totale giornate | 10 |  |  |  |
 
@@ -352,7 +351,7 @@ Nella procedura di qualificazione con esame finale vengono esaminate le competen
 | 1 | organizzazione del lavoro e garanzia della sicurezza sul lavoro, protezione della salute e dell’ambiente esecuzione di lavori generici nel campo «Costruzione delle vie di traffico» | 30 min. |  | 30 % |
 | 2 | esecuzione di lavori specifici per la professione | 30 min. | 30 min. | 70 % |
 
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^11].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -478,7 +477,7 @@ Essa ha in particolare i seguenti compiti:
 
 ###### Art. 25 Diritto previgente: abrogazione
 
-<sup>1</sup> È abrogata l’ordinanza della SEFRI del 18 dicembre 2007**[^10]** sulla formazione professionale di base nel campo professionale «Costruzione delle vie di traffico».
+<sup>1</sup> È abrogata l’ordinanza della SEFRI del 18 dicembre 2007[^12] sulla formazione professionale di base nel campo professionale «Costruzione delle vie di traffico».
 
 <sup>2</sup> È revocata l’approvazione del piano di formazione del 18 dicembre 2007 nel campo professionale «Costruzione delle vie di traffico».
 
@@ -498,9 +497,11 @@ Essa ha in particolare i seguenti compiti:
 [^2]: RS 412.101
 [^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^4]: RS 822.115
-[^5]: Nuovo testo giusta il n. I 56 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: Nuovo testo giusta il n. II 56 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta la cifra I n. 56 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta la cifra II n. 56 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: RS 412.101.241
-[^10]: RS 412.101.220.81
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: RS 412.101.241
+[^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^12]: RS 412.101.220.81
