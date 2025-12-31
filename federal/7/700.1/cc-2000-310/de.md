@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Raumplanungsverordnung vom 28. Juni 2000 (RPV)"
 short: "RPV"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2000-310-20220701-de-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2000-310-20260101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Raumplanungsverordnung
 
 (RPV)
 
-vom 28. Juni 2000 (Stand am 1. Juli 2022)
+vom 28. Juni 2000 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -250,6 +250,14 @@ Um allfällige Konflikte im Rahmen der Planung rechtzeitig erkennen und partners
 
 <sup>4</sup> Der Entwurf des Konzepts oder Sachplans ist während mindestens 20 Tagen öffentlich aufzulegen. Das Anhörungsverfahren dauert in der Regel 3 Monate. Bei Anpassungen von Konzepten und Sachplänen wird diese Frist angemessen verkürzt.
 
+###### Art. 19a[^13] Einbezug der Bundesversammlung
+
+<sup>1</sup> Wird zum Entwurf des Konzept- oder Programmteils eines Sachplans ein Anhörungsverfahren nach Artikel 19 eingeleitet, so stellt der Bundesrat gleichzeitig diesen Entwurf der Bundesversammlung mit der Anfrage zu, ob ihr dieser zur Konsultation unterbreitet werden soll.
+
+<sup>2</sup> Verlangt die zuständige Kommission eine solche Konsultation, so leitet ihr der Bundesrat den Bericht über das Ergebnis des Anhörungsverfahrens zu. Der Bundesrat lädt die Kommission gleichzeitig ein, ihm die Stellungnahme innerhalb von drei Monaten zukommen zu lassen.
+
+<sup>3</sup> Der Bundesrat berücksichtigt bei seinem Entscheid über den Konzept- oder Programmteil des Sachplans die Stellungnahme der Kommission. Weicht er von deren Anträgen ab, so teilt er dies der Kommission mit und begründet die Abweichungen.
+
 ###### Art. 20 Bereinigung
 
 <sup>1</sup> Vor der Verabschiedung des Konzepts oder Sachplans durch den Bundesrat erhalten die Kantone Gelegenheit, noch vorhandene Widersprüche zur kantonalen Richtplanung festzustellen.
@@ -272,7 +280,7 @@ Er stellt in Wahrnehmung seines planerischen Ermessens insbesondere sicher, dass
 
 <sup>3</sup> Er genehmigt entsprechende Anpassungen kantonaler Richtpläne wenn möglich gleichzeitig mit der Verabschiedung des Konzepts oder Sachplans.
 
-<sup>4</sup> Soweit Anpassungen geltender Sachpläne weder zu neuen Konflikten führen noch erhebliche Auswirkungen auf Raum und Umwelt haben, können sie vom zuständigen Departement verabschiedet werden.[^13]
+<sup>4</sup> Soweit Anpassungen geltender Sachpläne weder zu neuen Konflikten führen noch erhebliche Auswirkungen auf Raum und Umwelt haben, können sie vom zuständigen Departement verabschiedet werden.[^14]
 
 ###### Art. 22 Verbindlichkeit
 
@@ -312,7 +320,7 @@ Der Bund erstellt zuhanden der Kantone periodisch eine Übersicht über die Konz
 
 ###### Art. 27 Richtwerte des Bundes
 
-<sup>1</sup> Das UVEK legt mit Zustimmung des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung Richtwerte für den Mindestumfang der Fruchtfolgeflächen und für deren Aufteilung auf die Kantone fest; die Verfügung wird im Bundesblatt veröffentlicht.[^14]
+<sup>1</sup> Das UVEK legt mit Zustimmung des Eidgenössischen Departements für Wirtschaft, Bildung und Forschung Richtwerte für den Mindestumfang der Fruchtfolgeflächen und für deren Aufteilung auf die Kantone fest; die Verfügung wird im Bundesblatt veröffentlicht.[^15]
 
 <sup>2</sup> Das Bundesamt für Landwirtschaft unterrichtet die Kantone über Untersuchungen und Planungen, die den Richtwerten zu Grunde liegen.
 
@@ -335,9 +343,9 @@ Der Bund legt im Sachplan Fruchtfolgeflächen den Mindestumfang der Fruchtfolgef
 Fruchtfolgeflächen dürfen nur eingezont werden, wenn:
 
 - a. ein auch aus der Sicht des Kantons wichtiges Ziel ohne die Beanspruchung von Fruchtfolgeflächen nicht sinnvoll erreicht werden kann; und
-- b. sichergestellt wird, dass die beanspruchten Flächen nach dem Stand der Erkenntnisse optimal genutzt werden.[^15]
+- b. sichergestellt wird, dass die beanspruchten Flächen nach dem Stand der Erkenntnisse optimal genutzt werden.[^16]
 
-<sup>2</sup> Die Kantone stellen sicher, dass ihr Anteil am Mindestumfang der Fruchtfolgeflächen (Art. 29) dauernd erhalten bleibt.[^16] Soweit dieser Anteil nicht ausserhalb der Bauzonen gesichert werden kann, bestimmen sie Planungszonen (Art. 27 RPG) für unerschlossene Gebiete in Bauzonen.
+<sup>2</sup> Die Kantone stellen sicher, dass ihr Anteil am Mindestumfang der Fruchtfolgeflächen (Art. 29) dauernd erhalten bleibt.[^17] Soweit dieser Anteil nicht ausserhalb der Bauzonen gesichert werden kann, bestimmen sie Planungszonen (Art. 27 RPG) für unerschlossene Gebiete in Bauzonen.
 
 <sup>3</sup> Der Bundesrat kann zur Sicherung von Fruchtfolgeflächen in Bauzonen vorübergehende Nutzungszonen bestimmen (Art. 37 RPG).
 
@@ -345,7 +353,7 @@ Fruchtfolgeflächen dürfen nur eingezont werden, wenn:
 
 # 5. Kapitel: Nutzungspläne
 
-## 1. Abschnitt:[^17] Gesamtgrösse der Bauzonen im Kanton
+## 1. Abschnitt:[^18] Gesamtgrösse der Bauzonen im Kanton
 
 ###### Art. 30a
 
@@ -355,7 +363,7 @@ Fruchtfolgeflächen dürfen nur eingezont werden, wenn:
 
 <sup>3</sup> Das UVEK ist zuständig für die Erarbeitung der Richtlinien nach Artikel 15 Absatz 5 RPG mit den Kantonen.
 
-## 2. Abschnitt: Erschliessung[^18]
+## 2. Abschnitt: Erschliessung[^19]
 
 ###### Art. 31 Übersicht über den Stand der Erschliessung
 
@@ -367,7 +375,7 @@ Fruchtfolgeflächen dürfen nur eingezont werden, wenn:
 
 <sup>4</sup> Die Übersicht kann von jeder Person eingesehen werden.
 
-###### Art. 32[^19] Massnahmen der Kantone
+###### Art. 32[^20] Massnahmen der Kantone
 
 <sup>1</sup> Die kantonale Behörde wacht darüber, dass das Gemeinwesen seine Erschliessungsaufgaben erfüllt und bei Bedarf die Erschliessung etappiert.
 
@@ -375,18 +383,24 @@ Fruchtfolgeflächen dürfen nur eingezont werden, wenn:
 
 <sup>3</sup> Die kantonale Behörde prüft, ob in den Fällen, in denen die Bauzonen durch das Gemeinwesen nicht innerhalb der im Erschliessungsprogramm vorgesehenen Frist erschlossen werden, die Nutzungspläne angepasst werden müssen.
 
-## 3. Abschnitt:[^20] Solaranlagen
+## 3. Abschnitt:[^21] Energieerzeugungs- und Infrastrukturanlagen[^22]
 
-###### Art. 32a Bewilligungsfreie Solaranlagen
+###### Art. 32 <sup>bi</sup><sup>s</sup>[^23]Bündelung von Infrastrukturanlagen (Art. 24<sup>bis</sup> Abs. 1 RPG)
+
+<sup>1</sup> Infrastrukturanlagen sind soweit möglich und zweckmässig zu bündeln oder zusammenzulegen und an möglichst unempfindlichen Standorten vorzusehen. Kulturland ist zu schonen.
+
+<sup>2</sup> Wenn Boden für Infrastrukturanlagen beansprucht werden soll, ist zu prüfen, mit welchen anderen Nutzungen diese Beanspruchung verbunden werden könnte.
+
+###### Art. 32a Bewilligungsfreie Solaranlagen auf Dächern (Art. 18a RPG)[^24]
 
 <sup>1</sup>
 
-Solaranlagen auf einem Dach gelten als genügend angepasst (Art. 18*a* Abs. 1 RPG), wenn sie:[^21]
+Solaranlagen auf einem Dach gelten als genügend angepasst (Art. 18*a* Abs. 1 RPG), wenn sie:[^25]
 
 - a. die Dachfläche im rechten Winkel um höchstens 20 cm überragen;
-- b.[^22] von oben gesehen nicht über die Dachfläche hinausragen;
+- b.[^26] von oben gesehen nicht über die Dachfläche hinausragen;
 - c. nach dem Stand der Technik reflexionsarm ausgeführt werden; und
-- d.[^23] kompakt angeordnet sind; technisch bedingte Auslassungen oder eine versetzte Anordnung aufgrund der verfügbaren Fläche sind zulässig.
+- d.[^27] kompakt angeordnet sind; technisch bedingte Auslassungen oder eine versetzte Anordnung aufgrund der verfügbaren Fläche sind zulässig.
 
 <sup>1bis</sup>
 
@@ -394,46 +408,124 @@ Solaranlagen auf einem Flachdach gelten auch dann als genügend angepasst, wenn 
 
 - a. die Oberkante des Dachrandes um höchstens einen Meter überragen;
 - b. von der Dachkante so weit zurückversetzt sind, dass sie, von unten in einem Winkel von 45 Grad betrachtet, nicht sichtbar sind; und
-- c. nach dem Stand der Technik reflexionsarm ausgeführt werden.[^24]
+- c. nach dem Stand der Technik reflexionsarm ausgeführt werden.[^28]
 
 <sup>2</sup> Konkrete Gestaltungsvorschriften des kantonalen Rechts sind anwendbar, wenn sie zur Wahrung berechtigter Schutzanliegen verhältnismässig sind und die Nutzung der Sonnenenergie nicht stärker einschränken als Absatz 1.
 
 <sup>3</sup> Bewilligungsfreie Vorhaben sind vor Baubeginn der Baubewilligungsbehörde oder einer anderen vom kantonalen Recht für zuständig erklärten Behörde zu melden. Das kantonale Recht legt die Frist sowie die Pläne und Unterlagen, die der Meldung beizulegen sind, fest.
 
+###### Art. 32a<sup>bis</sup>[^29] Bewilligungsfreie Solaranlagen an Fassaden (Art. 18a RPG)
+
+<sup>1</sup>
+
+Solaranlagen an einer Fassade gelten als genügend angepasst, wenn sie mindestens eine der folgenden Voraussetzungen erfüllen:
+
+- a. Sie sind als eine zusammenhängende kompakte rechteckige Fläche oder als mehrere sich gleichmässig wiederholende rechteckige Flächen angeordnet.
+- b. Sie ersetzen bisher einheitlich gestaltete Fassadenelemente oder Bauteile einheitlich.
+- c. Sie decken Giebelflächen von Schrägdächern vollständig ab.
+- d. Sie weisen eine möglichst ähnliche Farbgebung wie nicht mit Solarmodulen abgedeckte anschliessende Fassadenflächen auf.
+- e. Sie befinden sich in einer Arbeitszone.
+- f. Sie liegen im Geltungsbereich von gebietsbezogenen, Bauzonen betreffenden, kantonalen oder kommunalen Gestaltungsvorschriften zu Solaranlagen an Fassaden und entsprechen diesen.
+- g. Sie erfüllen eine entsprechende Voraussetzung, die im kantonalen Recht für Solaranlagen an Fassaden innerhalb von Bauzonen vorgesehen ist.
+
+<sup>2</sup>
+
+Soweit das kantonale Recht nichts anderes vorsieht, müssen sie zusätzlich folgende Voraussetzungen erfüllen:
+
+- a. Sie überdecken vorhandene Gliederungs- oder Schmuckelemente nicht.
+- b. Sie ragen von vorne betrachtet nicht über die Fassadenkanten hinaus.
+- c. Sie sind in einem maximalen Abstand von 20 cm zur Fassade und parallel zu dieser angeordnet.
+- d. Sie sind in einheitlicher Farbgebung und Materialisierung sowie nach dem Stand der Technik reflexionsarm ausgeführt.
+
+<sup>3</sup> Allfällige weitergehende Einpassungsanforderungen von gebietsbezogenen kantonalen oder kommunalen Gestaltungsvorschriften müssen eingehalten werden, es sei denn, die Nutzung der Sonnenenergie wird dadurch übermässig eingeschränkt.
+
+<sup>4</sup> Das Meldeverfahren richtet sich sinngemäss nach Artikel 32*a* Absatz 3.
+
 ###### Art. 32b Solaranlagen auf Kulturdenkmälern
 
 Als Kulturdenkmäler von kantonaler oder nationaler Bedeutung (Art. 18*a* Abs. 3 RPG) gelten:
 
-- a.[^25] Kulturgüter gemäss Artikel 1 Buchstaben a und b der Verordnung vom 29. Oktober 2014<sup>[^26]</sup> über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen;
-- b. Gebiete, Baugruppen und Einzelelemente gemäss Bundesinventar der schützenswerten Ortsbilder von nationaler Bedeutung mit Erhaltungsziel A[^27];
-- c. Kulturgüter von nationaler oder regionaler Bedeutung, die in einem anderen Inventar verzeichnet sind, das der Bund gestützt auf das Bundesgesetz vom 1. Juli 1966[^28] über den Natur- und Heimatschutz (NHG) beschlossen hat;
+- a.[^30] Kulturgüter gemäss Artikel 1 Buchstaben a und b der Verordnung vom 29. Oktober 2014<sup>[^31]</sup> über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen;
+- b. Gebiete, Baugruppen und Einzelelemente gemäss Bundesinventar der schützenswerten Ortsbilder von nationaler Bedeutung mit Erhaltungsziel A[^32];
+- c. Kulturgüter von nationaler oder regionaler Bedeutung, die in einem anderen Inventar verzeichnet sind, das der Bund gestützt auf das Bundesgesetz vom 1. Juli 1966[^33] über den Natur- und Heimatschutz (NHG) beschlossen hat;
 - d. Kulturgüter von nationaler oder regionaler Bedeutung, für die Bundesbeiträge im Sinne von Artikel 13 NHG zugesprochen wurden;
 - e. Bauten und Anlagen, die aufgrund ihres Schutzes unter Artikel 24*d* Absatz 2 RPG oder unter Artikel 39 Absatz 2 dieser Verordnung fallen;
 - f. Objekte, die im vom Bund genehmigten Richtplan als Kulturdenkmäler von kantonaler Bedeutung im Sinn von Artikel 18*a* Absatz 3 RPG bezeichnet werden.
 
-###### Art. 32c[^29] Standortgebundene Solaranlagen ausserhalb der Bauzonen
+###### Art. 32c[^34] Nicht freistehende Solaranlagen ausserhalb der Bauzonen (Art. 24 RPG)[^35]
 
-<sup>1</sup>
+<sup>1</sup> Nicht freistehende Solaranlagen, die ausserhalb der Bauzonen liegen und ans Stromnetz angeschlossen sind, können insbesondere dann als standortgebunden bewilligt werden, wenn sie optisch eine Einheit mit Bauten oder Anlagen bilden, die rechtmässig sind und voraussichtlich längerfristig bestehen.[^36]
 
-Solaranlagen mit Anschluss ans Stromnetz können ausserhalb der Bauzonen insbesondere dann standortgebunden sein, wenn sie:
-
-- a. optisch eine Einheit bilden mit Bauten oder Anlagen, die voraussichtlich längerfristig rechtmässig bestehen;
-- b. schwimmend auf einem Stausee oder auf anderen künstlichen Gewässerflächen angebracht werden; oder
-- c. in wenig empfindlichen Gebieten Vorteile für die landwirtschaftliche Produktion bewirken oder entsprechenden Versuchs- und Forschungszwecken dienen.
-
-<sup>2</sup> Besteht für die Anlage eine Planungspflicht, so bedarf das Vorhaben einer entsprechenden Grundlage.
+<sup>2</sup> Besteht für die Solaranlage eine Planungspflicht, so bedarf das Vorhaben einer entsprechenden Grundlage.[^37]
 
 <sup>3</sup> In jedem Fall bedarf es einer umfassenden Interessenabwägung.
 
 <sup>4</sup> Fallen die Bewilligungsvoraussetzungen dahin, so müssen die entsprechenden Anlagen und Anlageteile zurückgebaut werden.
 
-## 4. Abschnitt: Kleinsiedlungen ausserhalb der Bauzone[^30]
+###### Art. 32d[^38] Freistehende Solaranlagen nicht von nationalem Interesse ausserhalb der Bauzonen (Art. 24<sup>ter</sup> RPG)
+
+<sup>1</sup> Die Standortgebundenheit von freistehenden Solaranlagen nicht von nationalem Interesse ausserhalb der Bauzonen richtet sich nach Artikel 24<sup>ter</sup> RPG.
+
+<sup>2</sup> Besteht für die Solaranlage eine Planungspflicht, so bedarf das Vorhaben einer entsprechenden Grundlage.
+
+<sup>3</sup> In jedem Fall bedarf es einer umfassenden Interessenabwägung.
+
+<sup>4</sup> Das kantonale Recht regelt Zuständigkeiten und Verfahren zur Ersatzvornahme in Bezug auf die Rückbaupflicht nach Artikel 24<sup>ter</sup> Absatz 3 RPG.
+
+###### Art. 32e[^39] Anlagen zur Nutzung der Energie aus Biomasse (Art. 24<sup>quater</sup> RPG)
+
+<sup>1</sup>
+
+Anlagen zur Nutzung der Energie aus vergärbarer Biomasse, die ausserhalb der Bauzonen liegen, können insbesondere dann als standortgebunden bewilligt werden, wenn:
+
+- a. der Standort in einem wenig empfindlichen Gebiet liegt oder an rechtmässig bestehende Infrastrukturanlagen wie Abwasserreinigungsanlagen oder elektrische Umspannwerke angrenzt;
+- b. eine Leitung in der Nähe ist, in die das gewonnene Gas eingespeist werden kann, oder wenn eine Einspeisemöglichkeit für den erzeugten Strom und eine effiziente Verwendungsmöglichkeit für die anfallende Wärme besteht; und
+- c. bereits eine genügende strassenmässige Erschliessung besteht.
+
+<sup>2</sup>
+
+Die Zwischenlagerung von Ausgangsmaterial oder Endprodukten ausserhalb der Bauzonen kann als standortgebunden bewilligt werden, wenn nachgewiesen wird, dass:
+
+- a. für diese Zwischenlagerung ein Bedarf besteht; und
+- b. der betreffende Standort ausserhalb der Bauzonen wesentlich vorteilhafter ist als ein Standort innerhalb von Bau- oder Spezialzonen.
+
+<sup>3</sup> Besteht für die Anlage eine Planungspflicht, so bedarf das Vorhaben einer entsprechenden Grundlage. Nicht planungspflichtig sind Anlagen bis zu einer verarbeiteten Substratmenge an vergärbarer Biomasse von 45 000 Tonnen pro Jahr.
+
+<sup>4</sup> In jedem Fall bedarf es einer umfassenden Interessenabwägung.
+
+###### Art. 32f[^40] Anlagen zur Umwandlung von erneuerbarer Energie in Wasserstoff, Methan oder andere synthetische Kohlenwasserstoffe (Art. 24<sup>quater</sup> RPG)
+
+<sup>1</sup>
+
+Anlagen zur Umwandlung von erneuerbarer Energie in Wasserstoff, Methan oder andere synthetische Kohlenwasserstoffe, die ausserhalb der Bauzonen liegen, können insbesondere dann als standortgebunden bewilligt werden, wenn sie:
+
+- a. in wenig empfindlichen oder in vorbelasteten Gebieten liegen;
+- b. an Anlagen zur Produktion von Elektrizität aus erneuerbaren Energien anschliessen; und
+- c. zum Abtransport des Wasserstoffs und der synthetisch erzeugten Energieträger erschlossen sind.
+
+<sup>2</sup> Solche Anlagen bedürfen einer Planung, wenn sie mehr als 5000 m<sup>2</sup> Boden beanspruchen. Eine Planungspflicht besteht auch dann, wenn eine neue Anlage zur Produktion von Elektrizität aus erneuerbaren Energien und die daran angeschlossene Anlage zur Umwandlung nach Artikel 24<sup>quater</sup> RPG zusammen mehr als 5000 m<sup>2</sup>beanspruchen.
+
+<sup>3</sup> In jedem Fall bedarf es einer umfassenden Interessenabwägung.
+
+###### Art. 32g[^41] Leitungen thermischer Netze (Art. 24<sup>quinquies</sup> RPG)
+
+<sup>1</sup> Leitungen thermischer Netze ausserhalb der Bauzonen können insbesondere dann als standortgebunden bewilligt werden, wenn die Linienführung möglichst direkt ist und die Energie dadurch effizienter genutzt werden kann.
+
+<sup>2</sup> In jedem Fall bedarf es einer umfassenden Interessenabwägung.
+
+###### Art. 32h[^42] Mobilfunkanlagen (Art. 24<sup>bis</sup> Abs. 1 zweiter Satz RPG)
+
+<sup>1</sup> Notwendige Mobilfunkanlagen sind ergänzend zu den Fällen nach Artikel 24<sup>bis</sup> Absätze 2 und 3 RPG standortgebunden, wenn sie in einen Hochspannungsmast integriert oder anderweitig innerhalb der Silhouette einer bestehenden oder neuen Infrastrukturanlage realisiert werden. Die Bewilligung ist vom Bestand der Anlage abhängig zu machen, in welche die Mobilfunkanlage integriert wird.
+
+<sup>2</sup> In jedem Fall bedarf es einer umfassenden Interessenabwägung.
+
+## 4. Abschnitt: Kleinsiedlungen ausserhalb der Bauzone[^43]
 
 ###### Art. 33
 
 Zur Erhaltung bestehender Kleinsiedlungen ausserhalb der Bauzonen können besondere Zonen nach Artikel 18 RPG, beispielsweise Weiler- oder Erhaltungszonen, bezeichnet werden, wenn der kantonale Richtplan (Art. 8 RPG) dies in der Karte oder im Text vorsieht.
 
-## 5. Abschnitt: Zonenkonformität in der Landwirtschaftszone[^31]
+## 5. Abschnitt: Zonenkonformität in der Landwirtschaftszone[^44]
 
 ###### Art. 34 Allgemeine Zonenkonformität von Bauten und Anlagen in der Landwirtschaftszone (Art. 16a Abs. 1–3 RPG)
 
@@ -464,7 +556,7 @@ Die Bewilligung darf nur erteilt werden, wenn:
 
 <sup>5</sup> Bauten und Anlagen für die Freizeitlandwirtschaft gelten nicht als zonenkonform.
 
-###### Art. 34a[^32] Bauten und Anlagen zur Energiegewinnung aus Biomasse (Art. 16a Abs. 1<sup>bis</sup> RPG)
+###### Art. 34a[^45] Bauten und Anlagen zur Energiegewinnung aus Biomasse (Art. 16a Abs. 1<sup>bis</sup> RPG)
 
 <sup>1</sup>
 
@@ -472,7 +564,7 @@ Zulässig sind Bauten und Anlagen, welche benötigt werden für:
 
 - a. die Gewinnung von Brenn- oder Treibstoffen;
 - b. die wärmegekoppelte Produktion von Strom aus den gewonnenen Brenn- oder Treibstoffen;
-- c.[^33] …
+- c.[^46] …
 - d. Leitungen für den Transport der Energie zu geeigneten Abnehmern sowie für die Zuführung der Biomasse und den Abtransport der nach der Energiegewinnung anfallenden Stoffe;
 - e. die Aufbereitung der zugeführten Biomasse und der nach der Energiegewinnung anfallenden Stoffe.
 
@@ -481,23 +573,23 @@ Zulässig sind Bauten und Anlagen, welche benötigt werden für:
 Zulässig sind ferner Bauten und Anlagen, die benötigt werden für die Produktion von Wärme aus verholzter Biomasse und die Verteilung dieser Wärme, wenn:
 
 - a. die notwendigen Installationen in bestehenden, landwirtschaftlich nicht mehr benötigten Bauten innerhalb des Hofbereichs des Standortbetriebs untergebracht werden; und
-- b. die einzelnen Anlageteile den jeweils aktuellen Standards hoher Energieeffizienz entsprechen.[^34]
+- b. die einzelnen Anlageteile den jeweils aktuellen Standards hoher Energieeffizienz entsprechen.[^47]
 
 <sup>2</sup> Die verarbeiteten Substrate müssen zu mehr als der Hälfte ihrer Masse vom Standortbetrieb oder aus Landwirtschaftsbetrieben stammen, die innerhalb einer Fahrdistanz von in der Regel 15 km liegen. Dieser Teil muss mindestens 10 Prozent des Energieinhalts der gesamten verarbeiteten Substrate ausmachen. Die Quellen der restlichen Substrate müssen innerhalb einer Fahrdistanz von in der Regel 50 km liegen. Ausnahmsweise können längere Fahrdistanzen bewilligt werden.
 
-<sup>3</sup> Die ganze Anlage muss sich dem Landwirtschaftsbetrieb unterordnen und einen Beitrag dazu leisten, dass die erneuerbaren Energien effizient genutzt werden.
+<sup>3</sup> Die ganze Anlage muss Teil eines Landwirtschaftsbetriebs sein und einen Beitrag dazu leisten, dass die erneuerbaren Energien effizient genutzt werden.[^48]
 
 <sup>4</sup> Die Voraussetzungen von Artikel 34 Absatz 4 müssen erfüllt sein.
 
-###### Art. 34b[^35] Bauten und Anlagen für die Haltung und Nutzung von Pferden (Art. 16a<sup>bis</sup> RPG)
+###### Art. 34b[^49] Bauten und Anlagen für die Haltung und Nutzung von Pferden (Art. 16a<sup>bis</sup> RPG)
 
-<sup>1</sup> Als landwirtschaftliche Gewerbe gelten Gewerbe im Sinne von Artikel 5 oder 7 des Bundesgesetzes vom 4. Oktober 1991[^36] über das bäuerliche Bodenrecht (BGBB).
+<sup>1</sup> Als landwirtschaftliche Gewerbe gelten Gewerbe im Sinne von Artikel 5 oder 7 des Bundesgesetzes vom 4. Oktober 1991[^50] über das bäuerliche Bodenrecht (BGBB).
 
 <sup>2</sup> Auf bestehenden Landwirtschaftsbetrieben, welche die Voraussetzungen nach Artikel 5 oder 7 BGBB hinsichtlich der Standardarbeitskräfte nicht erfüllen, können bauliche Massnahmen für die Haltung von Pferden in bestehenden Bauten und Anlagen sowie die für eine tiergerechte Haltung notwendigen Aussenanlagen bewilligt werden, wenn eine überwiegend betriebseigene Futtergrundlage und Weiden für die Pferdehaltung vorhanden sind.
 
 <sup>3</sup>
 
-Das für den täglichen Auslauf wettertauglich eingerichtete Gehege nach Artikel 2 Absatz 3 Buchstabe f der Tierschutzverordnung vom 23. April 2008[^37] (Allwetterauslauf) muss folgende Voraussetzungen erfüllen:
+Das für den täglichen Auslauf wettertauglich eingerichtete Gehege nach Artikel 2 Absatz 3 Buchstabe f der Tierschutzverordnung vom 23. April 2008[^51] (Allwetterauslauf) muss folgende Voraussetzungen erfüllen:
 
 - a. Der Allwetterauslauf muss unmittelbar an den Stall angrenzen. Wo dies nicht möglich ist, dient ein allfälliger Platz für die Nutzung der Pferde zugleich als Allwetterauslauf. Verlangt die Anzahl Pferde eine zusätzliche Auslauffläche, so darf diese vom Stall abgesetzt sein.
 - b. Soweit der Allwetterauslauf die Mindestfläche gemäss Tierschutzgesetzgebung überschreitet, muss die Bodenbefestigung ohne grossen Aufwand wieder entfernt werden können. Der Allwetterauslauf darf jedoch die empfohlene Fläche gemäss Tierschutzgesetzgebung nicht überschreiten.
@@ -523,7 +615,7 @@ Die Plätze für die Nutzung der Pferde wie beispielsweise Reitplätze, Longierz
 
 Bauten und Anlagen für die Tierhaltung, die im Alleineigentum einer natürlichen Person stehen, können für mehrere Betriebe gemeinsam erstellt werden, wenn:
 
-- a.[^38] die Betriebe eine von der zuständigen kantonalen Amtsstelle anerkannte Betriebs- oder Betriebszweiggemeinschaft bilden;
+- a.[^52] die Betriebe eine von der zuständigen kantonalen Amtsstelle anerkannte Betriebs- oder Betriebszweiggemeinschaft bilden;
 - b. dem Gesuch der von allen Mitgliedern unterzeichnete Gemeinschaftsvertrag beiliegt; und
 - c. der Gemeinschaftsvertrag zum Zeitpunkt der Baubewilligung noch für mindestens zehn Jahre Gültigkeit hat.
 
@@ -531,7 +623,7 @@ Bauten und Anlagen für die Tierhaltung, die im Alleineigentum einer natürliche
 
 <sup>1</sup>
 
-Als innere Aufstockung (Art. 16*a* Abs. 2 RPG) gilt die Errichtung von Bauten und Anlagen für die bodenunabhängige Tierhaltung, wenn:[^39]
+Als innere Aufstockung (Art. 16*a* Abs. 2 RPG) gilt die Errichtung von Bauten und Anlagen für die bodenunabhängige Tierhaltung, wenn:[^53]
 
 - a. der Deckungsbeitrag der bodenunabhängigen Produktion kleiner ist als jener der bodenabhängigen Produktion; oder
 - b. das Trockensubstanzpotenzial des Pflanzenbaus einem Anteil von mindestens 70 Prozent des Trockensubstanzbedarfs des Tierbestandes entspricht.
@@ -542,7 +634,7 @@ Als innere Aufstockung (Art. 16*a* Abs. 2 RPG) gilt die Errichtung von Bauten un
 
 ###### Art. 37 Innere Aufstockungen im Bereich des Gemüsebaus und des produzierenden Gartenbaus
 
-<sup>1</sup> Als innere Aufstockung (Art. 16*a* Abs. 2 RPG) gilt die Errichtung von Bauten und Anlagen für den bodenunabhängigen Gemüse- und Gartenbau, wenn die bodenunabhängig bewirtschaftete Fläche 35 Prozent der gemüse- oder gartenbaulichen Anbaufläche des Betriebs nicht übersteigt und nicht mehr als 5000 m<sup>2</sup> beträgt.[^40]
+<sup>1</sup> Als innere Aufstockung (Art. 16*a* Abs. 2 RPG) gilt die Errichtung von Bauten und Anlagen für den bodenunabhängigen Gemüse- und Gartenbau, wenn die bodenunabhängig bewirtschaftete Fläche 35 Prozent der gemüse- oder gartenbaulichen Anbaufläche des Betriebs nicht übersteigt und nicht mehr als 5000 m<sup>2</sup> beträgt.[^54]
 
 <sup>2</sup> Als bodenunabhängig gilt die Bewirtschaftung, wenn kein hinreichend enger Bezug zum natürlichen Boden besteht.
 
@@ -550,16 +642,36 @@ Als innere Aufstockung (Art. 16*a* Abs. 2 RPG) gilt die Errichtung von Bauten un
 
 Der Kanton legt im Rahmen seiner Richtplanung oder auf dem Wege der Gesetzgebung die Anforderungen fest, die bei der Ausscheidung von Zonen nach Artikel 16*a* Absatz 3 RPG zu beachten sind; massgebend sind dabei die Ziele und Grundsätze nach den Artikeln 1 und 3 RPG.
 
-## 6. Abschnitt:[^41] Ausnahmen für Bauten und Anlagen ausserhalb der Bauzonen
+## 5a. Abschnitt:[^55] Vorrang der Landwirtschaft in der Landwirtschaftszone (Art. 16 Abs. 5 RPG)
 
-###### Art. 39 Bauten in Streusiedlungsgebieten und landschaftsprägende Bauten
+###### Art. 38a
 
-<sup>1</sup>
+<sup>1</sup> Die zuständige Behörde gewährt innerhalb der Landwirtschaftszone umweltschutzrechtliche Erleichterungen, soweit die Interessen der Landwirtschaft das Interesse an der Einhaltung des Mindestabstandes zum Schutz vor Gerüchen oder der Bestimmungen zum Schutz vor Lärm überwiegen.
 
-In Gebieten mit traditioneller Streubauweise, die im kantonalen Richtplan räumlich festgelegt sind und in denen die Dauerbesiedlung im Hinblick auf die anzustrebende räumliche Entwicklung gestärkt werden soll, können die Kantone als standortgebunden (Art. 24 Bst. a RPG) bewilligen:
+<sup>2</sup>
 
-- a. die Änderung der Nutzung bestehender Bauten, die Wohnungen enthalten, zu landwirtschaftsfremden Wohnzwecken, wenn sie nach der Änderung ganzjährig bewohnt werden;
-- b. die Änderung der Nutzung bestehender Bauten oder Gebäudekomplexe, die Wohnungen enthalten, zu Zwecken des örtlichen Kleingewerbes (beispielsweise Käsereien, holzverarbeitende Betriebe, mechanische Werkstätten, Schlossereien, Detailhandelsläden, Wirtshäuser); der Gewerbeteil darf in der Regel nicht mehr als die Hälfte der Baute oder des Gebäudekomplexes beanspruchen.
+Die Interessen der Landwirtschaft überwiegen insbesondere, wenn:
+
+- a. die betroffene Wohnnutzung nach der landwirtschaftlichen Nutzung entstanden ist;
+- b. der betroffene Wohnraum als landwirtschaftlich bedingt bewilligt wurde; oder
+- c. der betroffene Wohnraum zum Landwirtschaftsbetrieb gehört, von dem die Immissionen ausgehen.
+
+<sup>3</sup> Stimmen die von den Geruchs- oder Lärmimmissionen betroffenen Personen den Erleichterungen zu, so gewichtet dies die zuständige Behörde bei der Interessenabwägung als Indiz dafür, dass die Interessen der Landwirtschaft überwiegen.
+
+<sup>4</sup>
+
+Bei Geruchs- oder Lärmklagen, bei einer möglichen Nichteinhaltung von Geruchs- oder Lärmbestimmungen oder bei in Aussicht genommenen Erleichterungen ist zunächst insbesondere zu prüfen, ob:
+
+- a. die Nutzungen, die miteinander in Konflikt geraten, rechtmässig bestehen; und
+- b. keine Revisionsgründe für die Bewilligung der nicht landwirtschaftlichen Nutzung vorliegen.
+
+<sup>5</sup> Eine Baubewilligung, die einen höheren umweltrechtlichen Schutzbedarf ausgelöst hat, fällt dahin, wenn sich später ein Konflikt mit Geruchs- oder Lärmemissionen aus der Landwirtschaft ergibt.
+
+## 6. Abschnitt:[^56] Ausnahmen für Bauten und Anlagen ausserhalb der Bauzonen
+
+###### Art. 39 Landschaftsprägende Bauten[^57]
+
+<sup>1</sup> …[^58]
 
 <sup>2</sup>
 
@@ -570,13 +682,13 @@ Die Kantone können die Änderung der Nutzung bestehender, als landschaftspräge
 - c. die dauernde Erhaltung der Bauten nur durch eine Umnutzung sichergestellt werden kann; und
 - d. der kantonale Richtplan die Kriterien enthält, nach denen die Schutzwürdigkeit der Landschaften und Bauten zu beurteilen ist.
 
-<sup>3</sup> Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn die äussere Erscheinung und die bauliche Grundstruktur im Wesentlichen unverändert bleiben.[^42]
+<sup>3</sup> Bewilligungen nach diesem Artikel dürfen nur erteilt werden, wenn die äussere Erscheinung, die bauliche Grundstruktur und die Umgebung in ihren wesentlichen Merkmalen erhalten bleiben.[^59]
 
-<sup>4</sup> Bewilligungen nach Absatz 2 fallen dahin, wenn die Schutzwürdigkeit der Baute oder, soweit dies im Verantwortungsbereich der Grundeigentümerin oder des Grundeigentümers liegt, der sie umgebenden Landschaft nicht mehr gegeben ist.[^43]
+<sup>4</sup> Bewilligungen nach Absatz 2 fallen dahin, wenn die Schutzwürdigkeit der Baute oder, soweit dies im Verantwortungsbereich der Grundeigentümerin oder des Grundeigentümers liegt, der sie umgebenden Landschaft nicht mehr gegeben ist.[^60]
 
-<sup>5</sup> Bei rechtswidrigen Veränderungen in Landschaften nach Absatz 2 sorgt eine kantonale Behörde dafür, dass die Wiederherstellung des rechtmässigen Zustandes verfügt und vollzogen wird.[^44]
+<sup>5</sup> Bei rechtswidrigen Veränderungen in Landschaften nach Absatz 2 sorgt eine kantonale Behörde dafür, dass die Wiederherstellung des rechtmässigen Zustandes verfügt und vollzogen wird.[^61]
 
-###### Art. 40[^45] Nichtlandwirtschaftliche Nebenbetriebe (Art. 24b RPG)
+###### Art. 40[^62] Nichtlandwirtschaftliche Nebenbetriebe (Art. 24b RPG)
 
 <sup>1</sup>
 
@@ -585,7 +697,7 @@ Die Bewilligung eines nichtlandwirtschaftlichen Nebenbetriebs setzt voraus, dass
 - a. dieser innerhalb des Hofbereichs des landwirtschaftlichen Gewerbes liegt;
 - b. dieser so beschaffen ist, dass die Bewirtschaftung des landwirtschaftlichen Gewerbes gewährleistet bleibt;
 - c. der Hofcharakter im Wesentlichen unverändert bleibt;
-- d. es sich um ein Gewerbe im Sinne von Artikel 5 oder 7 BGBB [^46] handelt.
+- d. es sich um ein Gewerbe im Sinne von Artikel 5 oder 7 BGBB [^63] handelt.
 
 <sup>2</sup> Der Nachweis, dass ein Betrieb auf ein Zusatzeinkommen angewiesen ist (Art. 24*b* Abs. 1 RPG), ist mit einem Betriebskonzept zu erbringen.
 
@@ -600,62 +712,64 @@ Als Nebenbetrieb mit einem engen sachlichen Bezug zum landwirtschaftlichen Gewer
 
 <sup>5</sup> Sind die Voraussetzungen für eine Bewilligung nach Artikel 24*b* RPG nicht mehr erfüllt, so fällt die Bewilligung dahin. Die zuständige Behörde stellt dies durch Verfügung fest. Auf Gesuch hin ist in einem neuen Bewilligungsverfahren zu entscheiden, ob der nichtlandwirtschaftliche Nebenbetrieb gestützt auf eine andere Bestimmung bewilligt werden kann.
 
-###### Art. 41[^47] Anwendungsbereich von Artikel 24c RPG
+###### Art. 41[^64] Anwendungsbereich von Artikel 24c RPG
 
 <sup>1</sup> Artikel 24*c* RPG ist anwendbar auf Bauten und Anlagen, die rechtmässig erstellt oder geändert worden sind, bevor das betreffende Grundstück Bestandteil des Nichtbaugebiets im Sinne des Bundesrechts wurde (altrechtliche Bauten und Anlagen).
 
 <sup>2</sup> Er ist nicht anwendbar auf allein stehende, unbewohnte landwirtschaftliche Bauten und Anlagen.
 
-###### Art. 42 Änderung altrechtlicher Bauten und Anlagen[^48]
+###### Art. 42 Änderung altrechtlicher Bauten und Anlagen[^65]
 
-<sup>1</sup> Eine Änderung gilt als teilweise und eine Erweiterung als massvoll, wenn die Identität der Baute oder Anlage einschliesslich ihrer Umgebung in den wesentlichen Zügen gewahrt bleibt. Verbesserungen gestalterischer Art sind zulässig.[^49]
+<sup>1</sup> Eine Änderung gilt als teilweise und eine Erweiterung als massvoll, wenn die Identität der Baute oder Anlage einschliesslich ihrer Umgebung in den wesentlichen Zügen gewahrt bleibt. Verbesserungen gestalterischer Art sind zulässig.[^66]
 
-<sup>2</sup> Massgeblicher Vergleichszustand für die Beurteilung der Identität ist der Zustand, in dem sich die Baute oder Anlage im Zeitpunkt der Zuweisung zum Nichtbaugebiet befand.[^50]
+<sup>2</sup> Massgeblicher Vergleichszustand für die Beurteilung der Identität ist der Zustand, in dem sich die Baute oder Anlage im Zeitpunkt der Zuweisung zum Nichtbaugebiet befand.[^67]
 
 <sup>3</sup>
 
 Ob die Identität der Baute oder Anlage im Wesentlichen gewahrt bleibt, ist unter Würdigung der gesamten Umstände zu beurteilen. In jedem Fall gelten folgende Regeln:
 
-- a. Innerhalb des bestehenden Gebäudevolumens darf die anrechenbare Bruttogeschossfläche nicht um mehr als 60 Prozent erweitert werden, wobei das Anbringen einer Aussenisolation als Erweiterung innerhalb des bestehenden Gebäudevolumens gilt.
+- a.[^68] Innerhalb des bestehenden Gebäudevolumens darf die anrechenbare Bruttogeschossfläche nicht um mehr als 60 Prozent erweitert werden; dieser Wert darf überschritten werden, soweit dies nötig ist, um in Bauten mit altrechtlicher Erstwohnung insgesamt eine anrechenbare Bruttogeschossfläche von 100 m<sup>2</sup> zu erreichen, und sofern die Baute voll erschlossen ist und sichergestellt wird, dass der Wohnraum als Erstwohnung genutzt wird.
 - b. Unter den Voraussetzungen von Artikel 24*c* Absatz 4 RPG kann eine Erweiterung ausserhalb des bestehenden Gebäudevolumens erfolgen; die gesamte Erweiterung darf in diesem Fall sowohl bezüglich der anrechenbaren Bruttogeschossfläche als auch bezüglich der Gesamtfläche (Summe von anrechenbarer Bruttogeschossfläche und Brutto-Nebenfläche) weder 30 Prozent noch 100 m<sup>2</sup> überschreiten; die Erweiterungen innerhalb des bestehenden Gebäudevolumens werden nur halb angerechnet.
-- c. Bauliche Veränderungen dürfen keine wesentlich veränderte Nutzung ursprünglich bloss zeitweise bewohnter Bauten ermöglichen.[^51]
+- c. Bauliche Veränderungen dürfen keine wesentlich veränderte Nutzung ursprünglich bloss zeitweise bewohnter Bauten ermöglichen.[^69]
 
-<sup>4</sup> Eine Baute oder Anlage darf nur wieder aufgebaut werden, wenn sie im Zeitpunkt der Zerstörung oder des Abbruchs noch bestimmungsgemäss nutzbar war und an ihrer Nutzung ein ununterbrochenes Interesse besteht. Das Gebäudevolumen darf nur so weit wieder aufgebaut werden, dass es die nach Absatz 3 zulässige Fläche umfassen kann. Absatz 3 Buchstabe a ist nicht anwendbar. Sofern dies objektiv geboten erscheint, darf der Standort der Ersatzbaute oder -anlage von demjenigen der früheren Baute oder Anlage geringfügig abweichen.[^52]
+<sup>4</sup> Eine Baute oder Anlage darf nur wieder aufgebaut werden, wenn sie im Zeitpunkt der Zerstörung oder des Abbruchs noch bestimmungsgemäss nutzbar war und an ihrer Nutzung ein ununterbrochenes Interesse besteht. Das Gebäudevolumen darf nur so weit wieder aufgebaut werden, dass es die nach Absatz 3 Buchstabe b zulässige Fläche umfassen kann. Der Standort der Ersatzbaute oder -anlage darf von demjenigen der früheren Baute oder Anlage geringfügig abweichen, wenn es dafür objektive Gründe gibt.[^70]
 
-<sup>5</sup> Solaranlagen nach Artikel 18*a* Absatz 1 RPG sind bei der Beurteilung nach Artikel 24*c* Absatz 4 RPG unbeachtlich.[^53]
+<sup>5</sup> Solaranlagen nach Artikel 18*a* Absatz 1 RPG sind bei der Beurteilung nach Artikel 24*c* RPG unbeachtlich. Eine für eine energetische Sanierung notwendige Aussenisolation oder eine für die Isolierung notwendige Anhebung des Daches darf samt allfälliger Solaranlage bewilligt werden, auch wenn damit die Grenzen nach Absatz 3 Buchstabe a oder b überschritten werden. Sie allein führen nicht dazu, dass Absatz 3 Buchstabe b statt Absatz 3 Buchstabe a anzuwenden wäre[^71]
 
-###### Art. 42a[^54] Änderung neurechtlicher landwirtschaftlicher Wohnbauten (Art. 24d Abs. 1 RPG)[^55]
+###### Art. 42a[^72] Änderung neurechtlicher landwirtschaftlicher Wohnbauten (Art. 24d Abs. 1 RPG)[^73]
 
-<sup>1</sup> Im Rahmen von Artikel 24*d* Absätze 1 und 3 RPG sind Erweiterungen zulässig, welche für eine zeitgemässe Wohnnutzung unumgänglich sind.
+<sup>1</sup> Im Rahmen von Artikel 24*d* Absätze 1 und 3 RPG sind Erweiterungen zulässig, welche für eine zeitgemässe Wohnnutzung oder für eine energetische Sanierung notwendig sind.[^74]
 
-<sup>2</sup> …[^56]
+<sup>2</sup> …[^75]
 
-<sup>3</sup> Der Wiederaufbau kann nach Zerstörung durch höhere Gewalt zugelassen werden.[^57]
+<sup>3</sup> Der Wiederaufbau kann nach Zerstörung durch höhere Gewalt zugelassen werden.[^76]
 
-###### Art. 42b[^58] Hobbymässige Tierhaltung (Art. 24e RPG)[^59]
+###### Art. 42b[^77] Hobbymässige Tierhaltung (Art. 24e RPG)[^78]
 
-<sup>1</sup> Die hobbymässige Tierhaltung gilt als Erweiterung der Wohnnutzung der nahe gelegenen Wohnbaute.
+<sup>1</sup> Die hobbymässige Tierhaltung gilt als Erweiterung der Wohnnutzung der nahe gelegenen Wohnbaute. Sie ist nur in den Fällen von Artikel 42 Absatz 3 Buchstabe b und nur als Brutto-Nebenfläche anzurechnen.[^79]
 
-<sup>2</sup> Sie ist an allfällige Möglichkeiten zur Erweiterung der Wohnbaute nach Artikel 42 Absatz 3 anzurechnen.[^60]
+<sup>2</sup> …[^80]
 
-<sup>3</sup> Es dürfen nur so viele Tiere gehalten werden, wie die Bewohnerinnen und Bewohner der nahe gelegenen Wohnbaute selber betreuen können.[^61]
+<sup>3</sup> Es dürfen nur so viele Tiere gehalten werden, wie die Bewohnerinnen und Bewohner der nahe gelegenen Wohnbaute selber betreuen können.[^81]
 
-<sup>4</sup> Wo das Bundesrecht über die Tierschutzgesetzgebung hinausgehende Anforderungen an eine tierfreundliche Haltung festlegt, müssen die Einrichtungen in den Gebäuden diese Anforderungen erfüllen. Davon ausgenommen ist die in Anhang 6 Buchstabe A Ziffer 2.1 Buchstabe a der Direktzahlungsverordnung vom 23. Oktober 2013[^62] vorgesehene Gruppenhaltung von Pferden.[^63]
+<sup>4</sup> Wo das Bundesrecht über die Tierschutzgesetzgebung hinausgehende Anforderungen an eine tierfreundliche Haltung festlegt, müssen die Einrichtungen in den Gebäuden diese Anforderungen erfüllen. Davon ausgenommen ist die in Anhang 6 Buchstabe A Ziffer 2.1 Buchstabe a der Direktzahlungsverordnung vom 23. Oktober 2013[^82] vorgesehene Gruppenhaltung von Pferden.[^83]
 
 <sup>5</sup>
 
 Als Aussenanlagen gelten Anlagen, die für eine tiergerechte Haltung notwendig und weder überdacht noch umwandet sind, namentlich Allwetterausläufe, Mistlager oder Zäune. Nicht darunter fallen insbesondere:
 
 - a. Anlagen, die ausschliesslich der hobbymässigen Beschäftigung mit den Tieren dienen, wie Reit- oder Übungsplätze;
-- b. Weideunterstände.[^64]
+- b. Weideunterstände.[^84]
 
-<sup>6</sup> Der Allwetterauslauf darf nur aus zwingenden Gründen abgesetzt vom Stall errichtet werden. Für die zulässige Fläche gilt Artikel 34*b* Absatz 3 Buchstabe b.[^65]
+<sup>6</sup> Der Allwetterauslauf darf nur aus zwingenden Gründen abgesetzt vom Stall errichtet werden. Für die zulässige Fläche gilt Artikel 34*b* Absatz 3 Buchstabe b.[^85]
 
-<sup>7</sup> Sind die Voraussetzungen für eine Bewilligung nach Artikel 24*e* RPG nicht mehr erfüllt, so fällt die Bewilligung dahin. Die zuständige Behörde stellt dies durch Verfügung fest.[^66]
+<sup>6bis</sup> Kleintierställe, die rechtmässig bestanden und durch höhere Gewalt zerstört worden sind, dürfen wiederaufgebaut werden.[^86]
 
-###### Art. 42c[^67]
+<sup>7</sup> Sind die Voraussetzungen für eine Bewilligung nach Artikel 24*e* RPG nicht mehr erfüllt, so fällt die Bewilligung dahin. Die zuständige Behörde stellt dies durch Verfügung fest.[^87]
 
-###### Art. 43 Altrechtliche gewerbliche Bauten und Anlagen (Art. 37a RPG)[^68]
+###### Art. 42c[^88]
+
+###### Art. 43 Altrechtliche gewerbliche Bauten und Anlagen (Art. 37a RPG)[^89]
 
 <sup>1</sup>
 
@@ -664,13 +778,15 @@ Zweckänderungen und Erweiterungen von zonenwidrig gewordenen gewerblichen Baute
 - a. die Baute oder Anlage rechtmässig erstellt oder geändert worden ist;
 - b. keine wesentlichen neuen Auswirkungen auf Raum und Umwelt entstehen;
 - c. die neue Nutzung nach keinem anderen Bundeserlass unzulässig ist;
-- [tab] d.–f.[^69]…
+- [tab] d.–f.[^90]…
 
 <sup>2</sup> Die zonenwidrig genutzte Fläche darf um 30 Prozent erweitert werden; Erweiterungen innerhalb des bestehenden Gebäudevolumens werden nur zur Hälfte angerechnet.
 
 <sup>3</sup> Soll die zonenwidrig genutzte Fläche ausserhalb des bestehenden Gebäudevolumens um mehr als 100 m<sup>2</sup> erweitert werden, so darf dies nur dann bewilligt werden, wenn die Erweiterung für die Fortführung des Betriebs erforderlich ist.
 
-###### Art. 43a[^70] Gemeinsame Bestimmungen
+###### Art. 43a[^91] Gemeinsame Bestimmungen
+
+<sup>1</sup>
 
 Bewilligungen nach diesem Abschnitt dürfen nur erteilt werden, wenn:
 
@@ -680,7 +796,9 @@ Bewilligungen nach diesem Abschnitt dürfen nur erteilt werden, wenn:
 - d. die landwirtschaftliche Bewirtschaftung der umliegenden Grundstücke nicht gefährdet ist;
 - e. keine überwiegenden Interessen entgegenstehen.
 
-## 7. Abschnitt:[^71] Anmerkung im Grundbuch
+<sup>2</sup> Energetische Sanierungen, an denen ein überwiegendes öffentliches Interesse besteht, können gestützt auf eine Beurteilung im Einzelfall bewilligt werden, soweit dieser Abschnitt keine speziellen Regelungen enthält.[^92]
+
+## 7. Abschnitt:[^93] Anmerkung im Grundbuch
 
 ###### Art. 44
 
@@ -696,7 +814,7 @@ Die zuständige kantonale Behörde lässt bei Bewilligungen im Zusammenhang mit 
 
 <sup>3</sup> Das Grundbuchamt löscht eine Anmerkung von Amtes wegen, wenn das Grundstück rechtskräftig in eine Bauzone einbezogen wurde. In den anderen Fällen darf das Grundbuchamt die Anmerkung nur löschen, wenn die zuständige Behörde verfügt hat, dass die Voraussetzungen für die Anmerkung dahingefallen sind.
 
-## 8. Abschnitt:[^72] Raumbeobachtung und Berichterstattung
+## 8. Abschnitt:[^94] Raumbeobachtung und Berichterstattung
 
 ###### Art. 45 Raumbeobachtung
 
@@ -704,7 +822,7 @@ Die zuständige kantonale Behörde lässt bei Bewilligungen im Zusammenhang mit 
 
 <sup>2</sup> Die Kantone erteilen dem ARE die zu diesem Zweck erforderlichen Auskünfte.
 
-###### Art. 46[^73] Mitteilungen der Kantone
+###### Art. 46[^95] Mitteilungen der Kantone
 
 <sup>1</sup>
 
@@ -715,13 +833,13 @@ Die Kantone eröffnen dem ARE Entscheide betreffend Genehmigung von Nutzungsplä
 
 <sup>2</sup> Das ARE kann in einzelnen Kantonen die Eröffnung von Entscheiden zu bestimmten Sachbereichen verlangen.
 
-<sup>3</sup> Die Kantone eröffnen dem Bundesamt für Landwirtschaft Entscheide betreffend Genehmigung von Nutzungsplänen nach Artikel 26 RPG und Beschwerdeentscheide unterer Instanzen, wenn sie Änderungen von Nutzungsplänen betreffen, welche die Fruchtfolgeflächen um mehr als drei Hektaren vermindern.[^74]
+<sup>3</sup> Die Kantone eröffnen dem Bundesamt für Landwirtschaft Entscheide betreffend Genehmigung von Nutzungsplänen nach Artikel 26 RPG und Beschwerdeentscheide unterer Instanzen, wenn sie Änderungen von Nutzungsplänen betreffen, welche die Fruchtfolgeflächen um mehr als drei Hektaren vermindern.[^96]
 
 ###### Art. 47 Berichterstattung gegenüber der kantonalen Genehmigungsbehörde
 
 <sup>1</sup> Die Behörde, welche die Nutzungspläne erlässt, erstattet der kantonalen Genehmigungsbehörde (Art. 26 Abs. 1 RPG) Bericht darüber, wie die Nutzungspläne die Ziele und Grundsätze der Raumplanung (Art. 1 und 3 RPG), die Anregungen aus der Bevölkerung (Art. 4 Abs. 2 RPG), die Sachpläne und Konzepte des Bundes (Art. 13 RPG) und den Richtplan (Art. 8 RPG) berücksichtigen und wie sie den Anforderungen des übrigen Bundesrechts, insbesondere der Umweltschutzgesetzgebung, Rechnung tragen.
 
-<sup>2</sup> Insbesondere legt sie dar, welche Nutzungsreserven in den bestehenden Bauzonen bestehen und welche notwendigen Massnahmen in welcher zeitlichen Folge ergriffen werden, um diese Reserven zu mobilisieren oder die Flächen einer zonenkonformen Überbauung zuzuführen.[^75]
+<sup>2</sup> Insbesondere legt sie dar, welche Nutzungsreserven in den bestehenden Bauzonen bestehen und welche notwendigen Massnahmen in welcher zeitlichen Folge ergriffen werden, um diese Reserven zu mobilisieren oder die Flächen einer zonenkonformen Überbauung zuzuführen.[^97]
 
 # 6. Kapitel: Schlussbestimmungen
 
@@ -733,27 +851,27 @@ Die Kantone eröffnen dem ARE Entscheide betreffend Genehmigung von Nutzungsplä
 
 <sup>3</sup> Es leitet das vom Bundesrat eingesetzte bundesinterne Koordinationsorgan.
 
-<sup>4</sup> Es ist im Bereich der Raumplanung zur Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege berechtigt.[^76]
+<sup>4</sup> Es ist im Bereich der Raumplanung zur Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege berechtigt.[^98]
 
 ###### Art. 49 Verfahrenskoordination
 
-Die Pflicht zur Verfahrenskoordination durch die für den Entscheid über Bauvorhaben ausserhalb der Bauzonen zuständige kantonale Behörde (Art. 25 Abs. 2 RPG) besteht sinngemäss nach Artikel 4*a* der Verordnung vom 4. Oktober 1993[^77] über das bäuerliche Bodenrecht, wenn sie nicht ausschliessen kann, dass die Bewilligung einer Ausnahme vom Realteilungs- und Zerstückelungsverbot nach Artikel 60 BGBB[^78] oder der Erlass einer Feststellungsverfügung nötig ist, wonach das betroffene Grundstück nicht dem Geltungsbereich des BGBB untersteht.
+Die Pflicht zur Verfahrenskoordination durch die für den Entscheid über Bauvorhaben ausserhalb der Bauzonen zuständige kantonale Behörde (Art. 25 Abs. 2 RPG) besteht sinngemäss nach Artikel 4*a* der Verordnung vom 4. Oktober 1993[^99] über das bäuerliche Bodenrecht, wenn sie nicht ausschliessen kann, dass die Bewilligung einer Ausnahme vom Realteilungs- und Zerstückelungsverbot nach Artikel 60 BGBB[^100] oder der Erlass einer Feststellungsverfügung nötig ist, wonach das betroffene Grundstück nicht dem Geltungsbereich des BGBB untersteht.
 
 ###### Art. 50 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 2. Oktober 1989[^79] über die Raumplanung wird aufgehoben.
+Die Verordnung vom 2. Oktober 1989[^101] über die Raumplanung wird aufgehoben.
 
 ###### Art. 51 Änderung bisherigen Rechts
 
-…[^80]
+…[^102]
 
 ###### Art. 52 Übergangsbestimmungen
 
-<sup>1</sup> Verfahren, die bei Inkrafttreten dieser Verordnung und der RPG-Änderung vom 20. März 1998[^81] hängig sind, werden nach neuem Recht beurteilt.
+<sup>1</sup> Verfahren, die bei Inkrafttreten dieser Verordnung und der RPG-Änderung vom 20. März 1998[^103] hängig sind, werden nach neuem Recht beurteilt.
 
 <sup>2</sup> Hängige Beschwerdeverfahren werden nach bisherigem Recht zu Ende geführt, sofern das neue Recht für den Gesuchsteller oder die Gesuchstellerin nicht günstiger ist.
 
-###### Art. 52a[^82] Übergangsbestimmungen zur Änderung vom 2. April 2014
+###### Art. 52a[^104] Übergangsbestimmungen zur Änderung vom 2. April 2014
 
 <sup>1</sup> Ist im Zeitpunkt des Inkrafttretens der Änderung vom 2. April 2014 eine Beschwerde hängig gegen den Entscheid der kantonalen Behörde nach Artikel 26 RPG über die Genehmigung einer Einzonung, so ist Artikel 38*a* Absatz 2 RPG auf die Einzonung nicht anwendbar, wenn die Beschwerde weder zu einer Überprüfung noch zu einer materiellen Teilkorrektur des Genehmigungsentscheids führt oder wenn sie mutwillig erhoben worden ist.
 
@@ -802,73 +920,95 @@ In folgenden Kantonen ist die Ausscheidung neuer Bauzonen gestützt auf Artikel 
 [^10]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
 [^11]: Ausdruck gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^12]: Fassung gemäss Ziff. II 1 der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009 (AS 2009 3507).
-[^13]: Eingefügt durch Ziff. II 1 der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009 (AS 2009 3507).
-[^14]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^15]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^16]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^17]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^18]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^13]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^14]: Eingefügt durch Ziff. II 1 der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009 (AS 2009 3507).
+[^15]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^16]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^17]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^18]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
 [^19]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^20]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^21]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 357).
-[^22]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 357).
-[^23]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 357).
-[^24]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 357).
-[^25]: Fassung gemäss Anhang Ziff. II 3 der V vom 29. Okt. 2014 über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen, in Kraft seit 1. Jan. 2015 (AS 2014 3555).
-[^26]: SR 520.31
-[^27]: Die einzelnen Objekte können beim Koordinationsorgan für Geoinformation des Bundes kostenlos abgerufen werden unter map.geo.admin.ch > Geokatalog > Bevölkerung und Wirtschaft > Gesellschaft, Kultur > Bundesinventar ISOS.
-[^28]: SR 451
-[^29]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 357).
-[^30]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^31]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^32]: Eingefügt durch Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
-[^33]: Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012 (AS 2012 5537).
-[^34]: Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
-[^35]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^36]: SR 211.412.11
-[^37]: SR 455.1
-[^38]: Fassung gemäss Ziff. III der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4873).
-[^39]: Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
-[^40]: Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
-[^41]: Ursprünglich: 4. Abschn.
-[^42]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
-[^43]: Eingefügt durch Art. 7 der V vom 22. Aug. 2012 über Zweitwohnungen (AS 2012 4583). Fassung gemäss Art. 12 Ziff. 1 der Zweitwohnungsverordnung vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5669).
-[^44]: Eingefügt durch Art. 7 der V vom 22. Aug. 2012 über Zweitwohnungen (AS 2012 4583). Fassung gemäss Art. 12 Ziff. 1 der Zweitwohnungsverordnung vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5669).
-[^45]: Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
-[^46]: SR 211.412.11
-[^47]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
-[^48]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
-[^49]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
-[^50]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
-[^51]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
-[^52]: Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
-[^53]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 357).
-[^54]: Eingefügt durch Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1489).
-[^55]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
-[^56]: Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012 (AS 2012 5537).
-[^57]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
-[^58]: Eingefügt durch Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
-[^59]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^60]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
-[^61]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^62]: SR 910.13
-[^63]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^64]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^65]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^66]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^67]: Eingefügt durch Ziff. I der V vom 4. Juli 2007 (AS 2007 3641). Aufgehoben durch Ziff. I der V vom 2. April 2014, mit Wirkung seit 1. Mai 2014 (AS 2014 909).
-[^68]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
-[^69]: Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012 (AS 2012 5537).
-[^70]: Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
-[^71]: Ursprünglich: 5. Abschn.
-[^72]: Ursprünglich: 6. Abschn.
-[^73]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^74]: Eingefügt durch Ziff. III der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
-[^75]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
-[^76]: Fassung gemäss Ziff. II 57 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^77]: SR 211.412.110
-[^78]: SR 211.412.11
-[^79]: [AS 1989 1985; 1996 1534]
-[^80]: Die Änderung kann unter AS 2000 2047 konsultiert werden.
-[^81]: AS 2000 2042
-[^82]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^20]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^21]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^22]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^23]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^24]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^25]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 357).
+[^26]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 357).
+[^27]: Fassung gemäss Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 357).
+[^28]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 357).
+[^29]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^30]: Fassung gemäss Anhang Ziff. II 3 der V vom 29. Okt. 2014 über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen, in Kraft seit 1. Jan. 2015 (AS 2014 3555).
+[^31]: SR 520.31
+[^32]: Die einzelnen Objekte können beim Koordinationsorgan für Geoinformation des Bundes kostenlos abgerufen werden unter: map.geo.admin.ch > Geokatalog > Bevölkerung und Wirtschaft > Gesellschaft, Kultur > Bundesinventar ISOS.
+[^33]: SR 451
+[^34]: Eingefügt durch Ziff. I der V vom 3. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 357).
+[^35]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^36]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^37]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^38]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^39]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^40]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^41]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^42]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^43]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^44]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^45]: Eingefügt durch Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
+[^46]: Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012 (AS 2012 5537).
+[^47]: Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^48]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^49]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^50]: SR 211.412.11
+[^51]: SR 455.1
+[^52]: Fassung gemäss Ziff. III der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4873).
+[^53]: Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
+[^54]: Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
+[^55]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^56]: Ursprünglich: 4. Abschn.
+[^57]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^58]: Aufgehoben durch Ziff. I der V vom 15. Okt. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 659).
+[^59]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^60]: Eingefügt durch Art. 7 der V vom 22. Aug. 2012 über Zweitwohnungen (AS 2012 4583). Fassung gemäss Art. 12 Ziff. 1 der Zweitwohnungsverordnung vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5669).
+[^61]: Eingefügt durch Art. 7 der V vom 22. Aug. 2012 über Zweitwohnungen (AS 2012 4583). Fassung gemäss Art. 12 Ziff. 1 der Zweitwohnungsverordnung vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5669).
+[^62]: Fassung gemäss Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
+[^63]: SR 211.412.11
+[^64]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^65]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^66]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^67]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^68]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^69]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^70]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^71]: Eingefügt durch Ziff. I der V vom 3. Juni 2022 (AS 2022 357). Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^72]: Eingefügt durch Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1489).
+[^73]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^74]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^75]: Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012 (AS 2012 5537).
+[^76]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^77]: Eingefügt durch Ziff. I der V vom 4. Juli 2007, in Kraft seit 1. Sept. 2007 (AS 2007 3641).
+[^78]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^79]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^80]: Aufgehoben durch Ziff. I der V vom 15. Okt. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 659).
+[^81]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^82]: SR 910.13
+[^83]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^84]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^85]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^86]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^87]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^88]: Eingefügt durch Ziff. I der V vom 4. Juli 2007 (AS 2007 3641). Aufgehoben durch Ziff. I der V vom 2. April 2014, mit Wirkung seit 1. Mai 2014 (AS 2014 909).
+[^89]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^90]: Aufgehoben durch Ziff. I der V vom 10. Okt. 2012, mit Wirkung seit 1. Nov. 2012 (AS 2012 5537).
+[^91]: Eingefügt durch Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
+[^92]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^93]: Ursprünglich: 5. Abschn.
+[^94]: Ursprünglich: 6. Abschn.
+[^95]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^96]: Eingefügt durch Ziff. III der V vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 3909).
+[^97]: Fassung gemäss Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
+[^98]: Fassung gemäss Ziff. II 57 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^99]: SR 211.412.110
+[^100]: SR 211.412.11
+[^101]: [AS 1989 1985; 1996 1534]
+[^102]: Die Änderung kann unter AS 2000 2047 konsultiert werden.
+[^103]: AS 2000 2042
+[^104]: Eingefügt durch Ziff. I der V vom 2. April 2014, in Kraft seit 1. Mai 2014 (AS 2014 909).
