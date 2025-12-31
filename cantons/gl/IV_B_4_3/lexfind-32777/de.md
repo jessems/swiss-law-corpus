@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/4/3"
 title: "Reglement über den Bildungsgang Fachmittelschule der Kantonsschule Glarus"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249144/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257191/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32777"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ IV B/4/3
 Reglement über den Bildungsgang Fachmittelschule
 der Kantonsschule Glarus
 (Reglement Fachmittelschule, RFMS)
-Vom 12. Juni 2020 (Stand 1. Januar 2025)
+Vom 12. Juni 2020 (Stand 1. Januar 2026)
 
 Der Kantonsschulrat,
 gestützt auf Artikel 8 der Schulorganisationsverordnung (SOV)1),
@@ -61,6 +61,8 @@ Die Aufnahme erfolgt nach bestandener Aufnahmeprüfung definitiv.
 4
 Die Schulleitung erlässt eine Weisung zur Aufnahmeprüfung, in welcher sie
 insbesondere Anmeldung, Durchführung und Bestehen der Prüfung regelt.
+5
+…*
 1
 2
 
@@ -73,17 +75,16 @@ SBE 2020 27
 1
 
 IV B/4/3
-Bei Lernenden von ausserkantonalen Schulen zählen die Beurteilungen
-durch die abgebende Schule bei der Aufnahmeprüfung nicht.
 6
+
 Für ausserkantonale Lernende wird eine Prüfungsgebühr erhoben.
-5
 
 Art. 5
 
 Ausserordentliche Aufnahme
 
-Lernende aus ausserkantonalen, staatlich anerkannten Mittelschulen werden gemäss ihrem Promotionsstand in die Fachmittelschule aufgenommen.
+Lernende aus ausserkantonalen, staatlich anerkannten Mittelschulen können gemäss ihrem Promotionsstand in die Fachmittelschule aufgenommen
+werden. *
 2
 Die Schulleitung kann einer Aufnahme auch zustimmen, wenn eine gleichwertige Vorbildung nachgewiesen ist.
 3
@@ -282,12 +283,12 @@ Art. 14
 
 Promotionsrhythmus
 
-Die Promotionen fallen für die ersten und zweiten Klassen auf das Ende
-des Schuljahres.
+Die Promotionstermine fallen für die ersten und zweiten Klassen auf das
+Ende des Schuljahres. *
 2
 Lernende der ersten und zweiten Klassen, welche die Promotionsbedingungen nicht erfüllen, werden nicht promoviert.
 3
-Für die dritte Klasse gibt es keine Promotionsentscheide, sondern die Abschlussprüfung
+Für die dritte Klasse gibt es keine Promotionsentscheide, sondern die Abschlussprüfung. *
 1
 
 4
@@ -716,6 +717,46 @@ eingefügt
 
 SBE 2024 43
 
+12.06.2025
+
+01.01.2026
+
+Art. 4 Abs. 5
+
+aufgehoben
+
+SBE 2025 32
+
+12.06.2025
+
+01.01.2026
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE 2025 32
+
+12.06.2025
+
+01.01.2026
+
+Art. 14 Abs. 1
+
+geändert
+
+SBE 2025 32
+
+12.06.2025
+
+01.01.2026
+
+Art. 14 Abs. 3
+
+geändert
+
+SBE 2025 32
+
 8
 
 IV B/4/3
@@ -740,6 +781,26 @@ Art. 4 Abs. 2
 geändert
 
 SBE 2024 43
+
+Art. 4 Abs. 5
+
+12.06.2025
+
+01.01.2026
+
+aufgehoben
+
+SBE 2025 32
+
+Art. 5 Abs. 1
+
+12.06.2025
+
+01.01.2026
+
+geändert
+
+SBE 2025 32
 
 Art. 11 Abs. 1, b., 1.
 
@@ -810,6 +871,26 @@ Art. 12 Abs. 2
 geändert
 
 SBE 2024 43
+
+Art. 14 Abs. 1
+
+12.06.2025
+
+01.01.2026
+
+geändert
+
+SBE 2025 32
+
+Art. 14 Abs. 3
+
+12.06.2025
+
+01.01.2026
+
+geändert
+
+SBE 2025 32
 
 Art. 17 Abs. 3
 
