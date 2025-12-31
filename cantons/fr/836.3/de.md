@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.3"
 title: "Gesetz über die Mutterschaftsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/836.3/versions/6315/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/836.3/versions/8266/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5414"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Mutterschaftsbeiträge
 
 (MBG)
 
-vom 09.09.2010 (Fassung in Kraft getreten am 01.01.2013)
+vom 09.09.2010 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -34,7 +34,7 @@ beschliesst:
 <sup>1</sup> Es wird ein Beitragssystem geschaffen mit dem Zweck, die materielle Sicherheit bei der Geburt oder Adoption eines Kindes zu gewährleisten. Folgende Beiträge werden ausgerichtet:
 
 - a) ein ergänzender Mutterschaftsbeitrag zur eidgenössischen Mutterschaftsversicherung;
-- b) ein Mutterschaftsbeitrag im Bedarfsfall;
+- b) …
 - c) ein Adoptionsbeitrag.
 
 # 2 Ergänzender Mutterschaftsbeitrag
@@ -64,37 +64,17 @@ beschliesst:
 
 <sup>1</sup> Der Anspruch auf den ergänzenden Mutterschaftsbeitrag erlischt am 98. Tag nach dem Tag seiner Gewährung. Er endet vorher, wenn die Mutter aus dem Kanton wegzieht oder wenn die Leistungen der eidgenössischen Mutterschaftsversicherung den Betrag nach Artikel 4 überschreiten.
 
-# 3 Mutterschaftsbeitrag im Bedarfsfall
+# 3 …
 
-###### Art. 6 Grundsätze
+###### Art. 6 …
 
-<sup>1</sup> Der Mutterschaftsbeitrag im Bedarfsfall wird während höchstens einem Jahr ausgerichtet.
+###### Art. 7 …
 
-<sup>2</sup> Der Beitrag ist unabtretbar, unpfändbar und der Zwangsvollstreckung entzogen. Der Artikel 20 bleibt vorbehalten.
+###### Art. 8 …
 
-###### Art. 7 Anspruchsberechtigte
+###### Art. 9 …
 
-<sup>1</sup> Anspruch auf einen Mutterschaftsbeitrag im Bedarfsfall haben Frauen, die bei der Geburt ihres Kindes seit mindestens einem Jahr ihren Wohnsitz im Kanton haben und sich hier aufhalten (Datum der Anmeldung bei der Einwohnerkontrolle), wenn sie in wirtschaftlich bescheidenen Verhältnissen leben, d.h. wenn ihr massgebendes Einkommen und Vermögen – sowohl das eigene als auch das der Familie – unter den anwendbaren Grenzen liegt.
-
-<sup>2</sup> Der Anspruch auf den Mutterschaftsbeitrag im Bedarfsfall entsteht am ersten Tag des Monats, in dem die wirtschaftlichen Voraussetzungen erfüllt sind, frühestens jedoch am ersten Tag des Geburtsmonats des Kindes.
-
-###### Art. 8 Berechnung des massgebenden Einkommens und Vermögens und der anwendbaren Grenzen
-
-<sup>1</sup> Die Berechnung des Einkommens und Vermögens zur Bestimmung von wirtschaftlich bescheidenen Verhältnissen und die anwendbaren Grenzen werden im Ausführungsreglement geregelt.
-
-###### Art. 9 Höhe des Beitrags
-
-<sup>1</sup> Die Höhe des Mutterschaftsbeitrags im Bedarfsfall entspricht der Differenz zwischen der anwendbaren Einkommensgrenze und dem massgebenden Einkommen.
-
-<sup>2</sup> Das Ausführungsreglement setzt einen Mindest- und einen Höchstbetrag fest.
-
-###### Art. 10 Erlöschen des Anspruchs
-
-<sup>1</sup> Der Anspruch auf den Mutterschaftsbeitrag im Bedarfsfall erlischt am Ende des Monats, in dem die wirtschaftlichen Voraussetzungen nicht mehr erfüllt sind, spätestens aber am Ende des elften Monats nach dem Geburtsmonat des Kindes.
-
-<sup>2</sup> Zieht die anspruchsberechtigte Person aus dem Kanton weg, so erlischt der Beitragsanspruch am Ende des Monats des Wohnsitzwechsels.
-
-<sup>3</sup> Stirbt das Kind vor Ablauf der maximalen Beitragsdauer von zwölf Monaten, so erhält die anspruchsberechtigte Person den Beitrag bis zum Ende des auf den Todestag folgenden Monats. Stirbt die Mutter, so wird der Beitrag zugunsten des Kindes bis zum Ende des ursprünglichen Anspruchs ausgerichtet.
+###### Art. 10 …
 
 # 4 Adoptionsbeitrag
 
@@ -221,12 +201,26 @@ beschliesst:
 | 17.06.2011 | Art. 14 | geändert | 01.07.2011 | 2010_093a |
 | 15.06.2012 | Art. 17 | geändert | 01.01.2013 | 2012_052 |
 | 15.06.2012 | Art. 20 | geändert | 01.01.2013 | 2012_052 |
+| 08.02.2024 | Art. 1 Abs. 1, b) | aufgehoben | 01.01.2026 | 2024_024 |
+| 08.02.2024 | Abschnitt 3 | aufgehoben | 01.01.2026 | 2024_024 |
+| 08.02.2024 | Art. 6 | aufgehoben | 01.01.2026 | 2024_024 |
+| 08.02.2024 | Art. 7 | aufgehoben | 01.01.2026 | 2024_024 |
+| 08.02.2024 | Art. 8 | aufgehoben | 01.01.2026 | 2024_024 |
+| 08.02.2024 | Art. 9 | aufgehoben | 01.01.2026 | 2024_024 |
+| 08.02.2024 | Art. 10 | aufgehoben | 01.01.2026 | 2024_024 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.09.2010 | 01.07.2011 | 2010_093 |
+| Art. 1 Abs. 1, b) | aufgehoben | 08.02.2024 | 01.01.2026 | 2024_024 |
+| Abschnitt 3 | aufgehoben | 08.02.2024 | 01.01.2026 | 2024_024 |
+| Art. 6 | aufgehoben | 08.02.2024 | 01.01.2026 | 2024_024 |
+| Art. 7 | aufgehoben | 08.02.2024 | 01.01.2026 | 2024_024 |
+| Art. 8 | aufgehoben | 08.02.2024 | 01.01.2026 | 2024_024 |
+| Art. 9 | aufgehoben | 08.02.2024 | 01.01.2026 | 2024_024 |
+| Art. 10 | aufgehoben | 08.02.2024 | 01.01.2026 | 2024_024 |
 | Art. 14 | geändert | 17.06.2011 | 01.07.2011 | 2010_093a |
 | Art. 17 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 20 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
