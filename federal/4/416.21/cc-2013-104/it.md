@@ -4,8 +4,8 @@ sr: "416.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/104"
 title: "Ordinanza del 30 gennaio 2013 sulle borse di studio a studenti e artisti stranieri in Svizzera"
 lang: "it"
-version: "2018-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/104/20180901/it/xml/fedlex-data-admin-ch-eli-cc-2013-104-20180901-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/104/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2013-104-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza*<br>*sulle borse di studio a studenti e artisti stranieri in Svizzera
 
-del 30 gennaio 2013 (Stato 1° settembre 2018)
+del 30 gennaio 2013 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -77,9 +77,12 @@ Le borse assegnate possono essere rinnovate. La durata del rinnovo è:
 
 Gli importi base mensili delle borse sono di:
 
-- a. 1920 franchi per chi prepara un dottorato in Svizzera (art. 3 cpv. 2 lett. a n. 1) o svolge uno stage di ricerca in Svizzera (art. 3 cpv. 2 lett. a n. 2);
+- a.[^2]
+  2450 franchi per chi:
+  - 1. prepara un dottorato in Svizzera (art. 3 cpv. 2 lett. a n. 1), o
+  - 2. svolge uno stage di ricerca in Svizzera (art. 3 cpv. 2 lett. a n. 2);
 - b. 3500 franchi per i titolari di un dottorato (art. 3 cpv. 2 lett. b);
-- c. 1920 franchi per gli artisti (art. 3 cpv. 3).
+- c.[^3] 2450 franchi per gli artisti (art. 3 cpv. 3).
 
 ###### Art. 8 Genere e ammontare degli assegni
 
@@ -87,10 +90,10 @@ Gli importi base mensili delle borse sono di:
 
 Il DEFR concede ai borsisti i seguenti assegni:
 
-- a. un assegno unico per l’alloggio di 300 franchi;
+- a.[^4] un assegno unico per l’alloggio di 600 franchi;
 - b. i premi dell’assicurazione malattie e infortuni per i borsisti cittadini di uno Stato non membro dell’UE o dell’AELS.
 
-<sup>2</sup> Dietro presentazione di una domanda motivata, il DEFR può inoltre concedere assegni per il finanziamento di spese straordinarie, segnatamente per il volo di ritorno finale di borsisti nel loro Paese d’origine. Non sono concessi assegni per i viaggi di ricerca dei borsisti.[^2]
+<sup>2</sup> Dietro presentazione di una domanda motivata, il DEFR può inoltre concedere assegni per il finanziamento di spese straordinarie, segnatamente per il volo di ritorno finale di borsisti nel loro Paese d’origine. Non sono concessi assegni per i viaggi di ricerca dei borsisti.[^5]
 
 <sup>3</sup> Gli assegni di cui al capoverso 2 sono concessi in funzione della situazione economica del borsista.
 
@@ -102,12 +105,15 @@ Il DEFR versa ai servizi delle scuole universitarie che si occupano dell’assis
 
 ###### Art. 10 Diritto previgente: abrogazione
 
-L’ordinanza del 14 dicembre 1987[^3] sulle borse di studio a studenti e artisti stranieri in Svizzera è abrogata.
+L’ordinanza del 14 dicembre 1987[^6] sulle borse di studio a studenti e artisti stranieri in Svizzera è abrogata.
 
 ###### Art. 11 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2013.
 
 [^1]: RS 416.2
-[^2]: Nuovo testo giusta il n. I dell’O del 20 giu. 2018, in vigore dal 1° set. 2018 (RU 2018 2543).
-[^3]: [RU 1988 165, 2007 2413]
+[^2]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2025 (RU 2025 783).
+[^3]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2025 (RU 2025 783).
+[^4]: Nuovo testo giusta la cifra I dell’O del 19 nov. 2025, in vigore dal 1° gen. 2025 (RU 2025 783).
+[^5]: Nuovo testo giusta il n. I dell’O del 20 giu. 2018, in vigore dal 1° set. 2018 (RU 2018 2543).
+[^6]: [RU 1988 165, 2007 2413]
