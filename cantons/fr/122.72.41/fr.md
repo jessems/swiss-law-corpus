@@ -3,166 +3,114 @@ jurisdiction: "FR"
 number: "122.72.41"
 title: "Verordnung über die Anerkennungsprämien für das Staatspersonal"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224258/fr"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.41/versions/8302/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34125"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.72.41
-Ordonnance sur les primes de reconnaissance pour le
-personnel de l'Etat
-du 12.12.2022 (version entrée en vigueur le 01.01.2023)
+
+Ordonnance sur les primes de reconnaissance pour le personnel de l'Etat
+
+du 12.12.2022 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
+
 Vu l'article 94a de la loi sur le personnel de l'Etat (LPers);
+
 Considérant:
-La révision de la loi sur le personnel, entrée en vigueur le 1 er janvier 2022,
-permet l'introduction de primes récompensant les prestations exceptionnelles
-individuelles ou de groupes
-Le projet Politique RH adopté par le Conseil d'Etat en 2020 a pour mandat
-d'introduire un système de primes récompensant les prestations extraordinaires.
+
+La révision de la loi sur le personnel, entrée en vigueur le 1<sup>er</sup> janvier 2022, permet l'introduction de primes récompensant les prestations exceptionnelles individuelles ou de groupes
+
+Le projet Politique RH adopté par le Conseil d'Etat en 2020 a pour mandat d'introduire un système de primes récompensant les prestations extraordinaires.
+
 Sur la proposition de la Direction des finances,
 
 Arrête:
-Art. 1
-Champ d'application
-1
-La présente ordonnance s'applique à l'ensemble du personnel de l'Etat soumis à la LPers ainsi qu'aux stagiaires et apprenti-e-s.
-Art. 2
-Principes
-1
-Les autorités d'engagement peuvent attribuer des primes aux collaborateurs
-et collaboratrices dont les prestations sont exceptionnelles.
-2
-La prime peut récompenser une prestation individuelle ou une prestation
-collective d'équipe.
-3
-Une équipe désigne un groupe d'au moins deux collaborateurs ou collaboratrices, ayant reçu un mandat clairement défini de l'autorité compétente.
-Art. 3
-Critères
-1
-Une prime est versée pour récompenser des prestations qui, du fait de leur
-nature, leur ampleur et leur qualité, dépassent nettement les prestations attendues du poste.
 
-1
+###### Art. 1 Champ d'application
 
-Personnel de l'Etat, primes de reconnaissance – O
+<sup>1</sup> La présente ordonnance s'applique à l'ensemble du personnel de l'Etat soumis à la LPers[^1] ainsi qu'aux stagiaires et apprenti-e-s.
 
-122.72.41
+###### Art. 2 Principes
 
-Les performances qui peuvent donner lieu à une prime comprennent notamment:
-a) un volume de travail accompli ou une qualité du travail effectuée hors
-norme;
-b) des prestations réalisées dans un contexte exceptionnel;
-c) un accomplissement déterminant.
-3
-Les autorités d'engagement peuvent édicter d'autres critères que ceux cités à
-l'alinéa 2 en fonction des besoins spécifiques de leur personnel. Dans la mesure nécessaire, les Directions approuvent les critères édictés par les établissements personnalisés qui leur sont rattachés.
-2
+<sup>1</sup> Les autorités d'engagement peuvent attribuer des primes aux collaborateurs et collaboratrices dont les prestations sont exceptionnelles.
 
-Art. 4
-Modalités
-1
-Le montant de la prime individuelle s'élève au minimum à 500 francs et au
-maximum à 2'500 francs par personne et par année. Le montant est à déterminer en fonction de la contribution du collaborateur ou de la collaboratrice.
-2
-Le montant de la prime d'équipe est répartie équitablement entre les
-membres de l'équipe. Le montant s'élève au minimum à 200 francs et au
-maximum à 2'500 francs par personne et par année.
-3
-Les montants ne sont pas proratisés en fonction du taux d'activité du collaborateur ou de la collaboratrice.
-4
-La prime est versée avec le salaire du mois d'avril suivant la décision d'octroi.
-Art. 5
-Caractère discrétionnaire de la prime
-1
-Il n'existe pas de droit du collaborateur ou de la collaboratrice à percevoir
-une prime.
-Art. 6
-Procédure d'octroi
-1
-Les unités administratives déposent les demandes de prime pour les collaborateurs et collaboratrices ou équipes concerné-e-s auprès de l'autorité d'engagement compétente, jusqu'à la date fixée par celle-ci.
-2
-Pour chaque demande, les motifs d'octroi doivent être énoncés avec précision ainsi que le montant de la prime proposé; les motifs d'octroi doivent reposer sur des éléments matériellement vérifiables.
-3
-Sur la base des demandes motivées, les autorités d'engagement décident de
-l'attribution des primes à leur personnel.
-4
-Les primes sont versées aux collaborateurs et collaboratrices par le centre de
-paie compétent conformément à l'annonce des autorités d'engagement.
+<sup>2</sup> La prime peut récompenser une prestation individuelle ou une prestation collective d'équipe.
 
-2
+<sup>3</sup> Une équipe désigne un groupe d'au moins deux collaborateurs ou collaboratrices, ayant reçu un mandat clairement défini de l'autorité compétente.
 
-Personnel de l'Etat, primes de reconnaissance – O
-5
+###### Art. 3 Critères
 
-122.72.41
+<sup>1</sup> Une prime est versée pour récompenser des prestations qui, du fait de leur nature, leur ampleur et leur qualité, dépassent nettement les prestations attendues du poste.
 
-Les Directions sont responsables de la bonne application de la procédure.
+<sup>2</sup> Les performances qui peuvent donner lieu à une prime comprennent notamment:
 
-Art. 7
-Budget
-1
-Le Conseil d'Etat fixe chaque année un montant global destiné au versement
-des primes. Sur cette base, un montant est attribué à chaque Direction en
-fonction du nombre de collaborateurs et collaboratrices.
-2
-Les Directions veillent à la répartition du budget entre les unités administratives et les établissements personnalisés qui leur sont rattachés.
-Art. 8
-Pilotage et information au Conseil d'Etat
-1
-Le Service du personnel et d'organisation établit une brève synthèse annuelle à l'intention du Conseil d'Etat, contenant des statistiques sur la manière
-dont les primes sont attribuées.
-Art. 9
-Droit transitoire
-1
-Lors de l'entrée en vigueur de la présente ordonnance, le versement des
-primes peut être reporté de quelques mois.
+- a) un volume de travail accompli ou une qualité du travail effectuée hors norme;
+- b) des prestations réalisées dans un contexte exceptionnel;
+- c) un accomplissement déterminant.
 
-3
+<sup>3</sup> Les autorités d'engagement peuvent édicter d'autres critères que ceux cités à l'alinéa 2 en fonction des besoins spécifiques de leur personnel. Dans la mesure nécessaire, les Directions approuvent les critères édictés par les établissements personnalisés qui leur sont rattachés.
 
-122.72.41
+###### Art. 4 Modalités
 
-Personnel de l'Etat, primes de reconnaissance – O
-Tableau des modifications – Par date d'adoption
-Adoption
+<sup>1</sup> Le montant de la prime individuelle s'élève au minimum à 500 francs et au maximum à 2'500 francs par personne et par année. Le montant est à déterminer en fonction de la contribution du collaborateur ou de la collaboratrice.
 
-Elément touché
+<sup>2</sup> Le montant de la prime d'équipe est répartie équitablement entre les membres de l'équipe. Le montant s'élève au minimum à 200 francs et au maximum à 2'500 francs par personne et par année.
 
-12.12.2022
+<sup>3</sup> Les montants ne sont pas proratisés en fonction du taux d'activité du collaborateur ou de la collaboratrice.
 
-Acte
+<sup>4</sup> La prime est versée avec le salaire du mois d'avril suivant la décision d'octroi.
 
-Type de
-modification
-acte de base
+###### Art. 5 Caractère discrétionnaire de la prime
 
-Entrée en
-vigueur
-01.01.2023
+<sup>1</sup> Il n'existe pas de droit du collaborateur ou de la collaboratrice à percevoir une prime.
 
-Source (ROF depuis 2002)
+###### Art. 6 Procédure d'octroi
 
-Entrée en
-vigueur
-01.01.2023
+<sup>1</sup> Les unités administratives déposent les demandes de prime pour les collaborateurs et collaboratrices ou équipes concerné-e-s auprès de l'autorité d'engagement compétente, jusqu'à la date fixée par celle-ci.
 
-Source (ROF depuis 2002)
+<sup>2</sup> Pour chaque demande, les motifs d'octroi doivent être énoncés avec précision ainsi que le montant de la prime proposé; les motifs d'octroi doivent reposer sur des éléments matériellement vérifiables.
+
+<sup>3</sup> Sur la base des demandes motivées, les autorités d'engagement décident de l'attribution des primes à leur personnel.
+
+<sup>4</sup> Les primes sont versées aux collaborateurs et collaboratrices par le centre de paie compétent conformément à l'annonce des autorités d'engagement.
+
+<sup>5</sup> Les Directions sont responsables de la bonne application de la procédure.
+
+###### Art. 7 Budget
+
+<sup>1</sup> Le Conseil d'Etat fixe chaque année un montant global destiné au versement des primes. Sur cette base, un montant est attribué à chaque Direction en fonction du nombre de collaborateurs et collaboratrices.
+
+<sup>2</sup> Les Directions veillent à la répartition du budget entre les unités administratives et les établissements personnalisés qui leur sont rattachés.
+
+###### Art. 8 Pilotage et information au Conseil d'Etat
+
+<sup>1</sup> Le Service du personnel et d'organisation établit une brève synthèse annuelle à l'intention du Conseil d'Etat, contenant des statistiques sur la manière dont les primes sont attribuées.
+
+###### Art. 9 Droit transitoire
+
+<sup>1</sup> Lors de l'entrée en vigueur de la présente ordonnance, le versement des primes peut être reporté de quelques mois.
+
+###### Art. 10 Mesures d'assainissement des finances de l'Etat 2026-2028
+
+<sup>1</sup> Durant les années 2026, 2027 et 2028, le Conseil d'Etat ne fixe aucun montant destiné au versement des primes. Tout versement de prime est suspendu.
 
 2022_133
 
-Tableau des modifications – Par article
-Elément touché
-Acte
+# Tableau des modifications – Par date d'adoption
 
-Type de
-modification
-acte de base
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 12.12.2022 | Acte | acte de base | 01.01.2023 | 2022_133 |
+| 01.09.2025 | Art. 10 | introduit | 01.01.2026 | 2025_063 |
 
-Adoption
-12.12.2022
+# Tableau des modifications – Par article
 
-4
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 12.12.2022 | 01.01.2023 | 2022_133 |
+| Art. 10 | introduit | 01.09.2025 | 01.01.2026 | 2025_063 |
 
-2022_133
+[^1]: RSF 122.70.1

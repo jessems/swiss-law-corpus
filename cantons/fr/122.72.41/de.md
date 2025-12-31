@@ -3,157 +3,114 @@ jurisdiction: "FR"
 number: "122.72.41"
 title: "Verordnung über die Anerkennungsprämien für das Staatspersonal"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224258/de"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.41/versions/8302/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34125"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.72.41
-Verordnung über die Anerkennungsprämien für das
-Staatspersonal
-vom 12.12.2022 (Fassung in Kraft getreten am 01.01.2023)
+
+Verordnung über die Anerkennungsprämien für das Staatspersonal
+
+vom 12.12.2022 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf den Artikel 94a des Gesetzes vom 17. Oktober 2001 über das
-Staatspersonal (StPG);
+
+gestützt auf den Artikel 94a des Gesetzes vom 17. Oktober 2001 über das Staatspersonal (StPG);
+
 in Erwägung:
-Mit der am 1. Januar 2022 in Kraft getretenen Revision des Gesetzes über das
-Staatspersonal können Prämien zur Belohnung von aussergewöhnlichen Einzel- oder Gruppenleistungen eingeführt werden.
-Die vom Staatsrat 2020 verabschiedete Personalpolitik hat den Auftrag, ein
-Prämiensystem zur Belohnung von aussergewöhnlichen Leistungen einzuführen.
+
+Mit der am 1. Januar 2022 in Kraft getretenen Revision des Gesetzes über das Staatspersonal können Prämien zur Belohnung von aussergewöhnlichen Einzel- oder Gruppenleistungen eingeführt werden.
+
+Die vom Staatsrat 2020 verabschiedete Personalpolitik hat den Auftrag, ein Prämiensystem zur Belohnung von aussergewöhnlichen Leistungen einzuführen.
+
 Auf Antrag der Finanzdirektion,
 
 beschliesst:
-Art. 1
-Geltungsbereich
-1
-Diese Verordnung gilt für das gesamte Personal, das dem StPG unterstellt
-ist, sowie für die Praktikantinnen und Praktikanten und für die Lernenden.
-Art. 2
-Grundsätze
-1
-Die Anstellungsbehörden können Prämien an Mitarbeiterinnen und Mitarbeiter vergeben, die aussergewöhnliche Leistungen erbringen.
-2
-Mit der Prämie kann eine Einzelleistung oder eine Teamleistung belohnt
-werden.
-3
-Ein Team bezeichnet eine Gruppe von mindestens zwei Mitarbeiterinnen
-oder Mitarbeitern, die von der zuständigen Behörde einen klar definierten
-Auftrag erhalten haben.
 
-1
+###### Art. 1 Geltungsbereich
 
-122.72.41
+<sup>1</sup> Diese Verordnung gilt für das gesamte Personal, das dem StPG[^1] unterstellt ist, sowie für die Praktikantinnen und Praktikanten und für die Lernenden.
 
-Staatspersonal, Anerkennungsprämien – V
+###### Art. 2 Grundsätze
 
-Art. 3
-Kriterien
-1
-Eine Prämie wird zur Belohnung von Leistungen ausgerichtet, die in Art,
-Umfang und Qualität deutlich über die von der Stelle erwarteten Leistungen
-hinausgehen.
-2
-Eine Prämie kann namentlich ausgerichtet werden für:
-a) eine quantitativ oder qualitativ überdurchschnittliche Arbeitsleistung;
-b) in einem aussergewöhnlichen Kontext erbrachte Leistungen;
-c) eine entscheidende Leistung.
-3
-Die Anstellungsbehörden können je nach spezifischem Bedarf ihres Personals andere Kriterien als die in Absatz 2 genannten aufstellen. Soweit erforderlich, genehmigen die Direktionen die Kriterien, die von den ihnen
-administrativ zugewiesenen Anstalten mit eigener Rechtspersönlichkeit aufgestellt werden.
-Art. 4
-Modalitäten
-1
-Die Einzelprämie beträgt mindestens 500 Franken und höchstens 2500
-Franken pro Person und Jahr. Die Höhe der Prämie ist nach Massgabe des
-Beitrags der Mitarbeiterin oder des Mitarbeiters zu bestimmen.
-2
-Die Gruppenprämie wird unter den Teammitgliedern gerecht aufgeteilt. Die
-Prämie beträgt mindestens 200 Franken und höchstens 2500 Franken pro Person und Jahr.
-3
-Die Beträge werden nicht anteilsmässig im Verhältnis zum Beschäftigungsgrad der Mitarbeiterin oder des Mitarbeiters angepasst.
-4
-Die Prämie wird jährlich mit dem auf den Gewährungsentscheid folgenden
-Aprillohn ausbezahlt.
-Art. 5
-Ermessenscharakter der Prämie
-1
-Für die Mitarbeiterinnen und Mitarbeiter besteht kein Rechtsanspruch auf
-eine Prämie.
-Art. 6
-Modalitäten der Gewährung
-1
-Die Verwaltungseinheiten reichen die Prämienanträge für die betreffenden
-Mitarbeiterinnen und Mitarbeiter oder Teams bei der zuständigen Anstellungsbehörde bis zu dem von ihr festgelegten Datum ein.
-2
-Für jeden Antrag müssen die Gründe für die Gewährung der Prämie und der
-vorgeschlagene Prämienbetrag genau angegeben werden; die Gründe für die
-Gewährung müssen auf materiell nachprüfbaren Elementen beruhen.
+<sup>1</sup> Die Anstellungsbehörden können Prämien an Mitarbeiterinnen und Mitarbeiter vergeben, die aussergewöhnliche Leistungen erbringen.
 
-2
+<sup>2</sup> Mit der Prämie kann eine Einzelleistung oder eine Teamleistung belohnt werden.
 
-122.72.41
+<sup>3</sup> Ein Team bezeichnet eine Gruppe von mindestens zwei Mitarbeiterinnen oder Mitarbeitern, die von der zuständigen Behörde einen klar definierten Auftrag erhalten haben.
 
-Staatspersonal, Anerkennungsprämien – V
+###### Art. 3 Kriterien
 
-Die Anstellungsbehörden entscheiden auf der Grundlage der begründeten
-Anträge über die Prämienvergabe an ihr Personal.
-4
-Die Lohnberechnungsstelle zahlt die Prämien den Mitarbeiterinnen und
-Mitarbeitern entsprechend der Meldung der Anstellungsbehörden aus.
-5
-Die Direktionen sind für die richtige Durchführung des Verfahrens zuständig.
-3
+<sup>1</sup> Eine Prämie wird zur Belohnung von Leistungen ausgerichtet, die in Art, Umfang und Qualität deutlich über die von der Stelle erwarteten Leistungen hinausgehen.
 
-Art. 7
-Budget
-1
-Der Staatsrat setzt jedes Jahr einen Gesamtbetrag für die Auszahlung der
-Prämien fest. Ausgehend von diesem Betrag wird jeder Direktion ein Betrag
-nach Massgabe der Anzahl Mitarbeiterinnen und Mitarbeiter zugewiesen.
-2
-Die Direktionen sorgen für die Aufteilung des Budgets unter den Verwaltungseinheiten und den ihnen administrativ zugewiesenen Anstalten mit eigener Rechtspersönlichkeit.
-Art. 8
-Steuerung und Information an den Staatsrat
-1
-Das POA erstellt zuhanden des Staatsrats eine kurze jährliche Zusammenfassung mit statistischen Angaben, wie die Prämien vergeben werden.
-Art. 9
-Übergangsrecht
-1
-Beim Inkraftrteten dieser Verordnung, kann die Prämienzahlung einige Monate später erfolgen.
+<sup>2</sup> Eine Prämie kann namentlich ausgerichtet werden für:
 
-3
+- a) eine quantitativ oder qualitativ überdurchschnittliche Arbeitsleistung;
+- b) in einem aussergewöhnlichen Kontext erbrachte Leistungen;
+- c) eine entscheidende Leistung.
 
-122.72.41
+<sup>3</sup> Die Anstellungsbehörden können je nach spezifischem Bedarf ihres Personals andere Kriterien als die in Absatz 2 genannten aufstellen. Soweit erforderlich, genehmigen die Direktionen die Kriterien, die von den ihnen administrativ zugewiesenen Anstalten mit eigener Rechtspersönlichkeit aufgestellt werden.
 
-Staatspersonal, Anerkennungsprämien – V
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-12.12.2022
+###### Art. 4 Modalitäten
 
-Berührtes Element
-Erlass
+<sup>1</sup> Die Einzelprämie beträgt mindestens 500 Franken und höchstens 2500 Franken pro Person und Jahr. Die Höhe der Prämie ist nach Massgabe des Beitrags der Mitarbeiterin oder des Mitarbeiters zu bestimmen.
 
-Änderungstyp
-Grunderlass
+<sup>2</sup> Die Gruppenprämie wird unter den Teammitgliedern gerecht aufgeteilt. Die Prämie beträgt mindestens 200 Franken und höchstens 2500 Franken pro Person und Jahr.
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2023
+<sup>3</sup> Die Beträge werden nicht anteilsmässig im Verhältnis zum Beschäftigungsgrad der Mitarbeiterin oder des Mitarbeiters angepasst.
+
+<sup>4</sup> Die Prämie wird jährlich mit dem auf den Gewährungsentscheid folgenden Aprillohn ausbezahlt.
+
+###### Art. 5 Ermessenscharakter der Prämie
+
+<sup>1</sup> Für die Mitarbeiterinnen und Mitarbeiter besteht kein Rechtsanspruch auf eine Prämie.
+
+###### Art. 6 Modalitäten der Gewährung
+
+<sup>1</sup> Die Verwaltungseinheiten reichen die Prämienanträge für die betreffenden Mitarbeiterinnen und Mitarbeiter oder Teams bei der zuständigen Anstellungsbehörde bis zu dem von ihr festgelegten Datum ein.
+
+<sup>2</sup> Für jeden Antrag müssen die Gründe für die Gewährung der Prämie und der vorgeschlagene Prämienbetrag genau angegeben werden; die Gründe für die Gewährung müssen auf materiell nachprüfbaren Elementen beruhen.
+
+<sup>3</sup> Die Anstellungsbehörden entscheiden auf der Grundlage der begründeten Anträge über die Prämienvergabe an ihr Personal.
+
+<sup>4</sup> Die Lohnberechnungsstelle zahlt die Prämien den Mitarbeiterinnen und Mitarbeitern entsprechend der Meldung der Anstellungsbehörden aus.
+
+<sup>5</sup> Die Direktionen sind für die richtige Durchführung des Verfahrens zuständig.
+
+###### Art. 7 Budget
+
+<sup>1</sup> Der Staatsrat setzt jedes Jahr einen Gesamtbetrag für die Auszahlung der Prämien fest. Ausgehend von diesem Betrag wird jeder Direktion ein Betrag nach Massgabe der Anzahl Mitarbeiterinnen und Mitarbeiter zugewiesen.
+
+<sup>2</sup> Die Direktionen sorgen für die Aufteilung des Budgets unter den Verwaltungseinheiten und den ihnen administrativ zugewiesenen Anstalten mit eigener Rechtspersönlichkeit.
+
+###### Art. 8 Steuerung und Information an den Staatsrat
+
+<sup>1</sup> Das POA erstellt zuhanden des Staatsrats eine kurze jährliche Zusammenfassung mit statistischen Angaben, wie die Prämien vergeben werden.
+
+###### Art. 9 Übergangsrecht
+
+<sup>1</sup> Beim Inkraftrteten dieser Verordnung, kann die Prämienzahlung einige Monate später erfolgen.
+
+###### Art. 10 Massnahmen zur Sanierung der Kantonsfinanzen 2026-2028
+
+<sup>1</sup> In den Jahren 2026, 2027 und 2028 setzt der Staatsrat keinen Betrag für die Prämienzahlung fest. Jegliche Prämienzahlung wird sistiert.
+
 2022_133
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
+# Änderungstabelle – Nach Beschlussdatum
 
-Änderungstyp
-Grunderlass
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 12.12.2022 | Erlass | Grunderlass | 01.01.2023 | 2022_133 |
+| 01.09.2025 | Art. 10 | eingefügt | 01.01.2026 | 2025_063 |
 
-Beschluss
-12.12.2022
+# Änderungstabelle – Nach Artikel
 
-4
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 12.12.2022 | 01.01.2023 | 2022_133 |
+| Art. 10 | eingefügt | 01.09.2025 | 01.01.2026 | 2025_063 |
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2023
-2022_133
+[^1]: SGF 122.70.1
