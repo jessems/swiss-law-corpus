@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "111.1"
 title: "Verfassung des Kantons Zug"
 lang: "de"
-version: "2024-09-27"
-source: "https://bgs.zg.ch/api/de/texts_of_law/111.1/versions/2638/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/111.1/versions/2966/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19965"
 format: "lexwork"
 ---
@@ -15,7 +15,11 @@ Verfassung<br>des Kantons Zug \*
 
 (Kantonsverfassung, KV)
 
-Vom 31. Januar 1894 (Stand 27. September 2024)
+Vom 31. Januar 1894 (Stand 1. Januar 2026)
+
+Der Kantonsrat des Kantons Zug,
+
+gestützt auf § 41 Abs. 1 Bst. b und § 79 der Kantonsverfassung[^1], \*
 
 # 1. Allgemeine Grundsätze
 
@@ -23,7 +27,7 @@ Vom 31. Januar 1894 (Stand 27. September 2024)
 
 <sup>1</sup> Der Kanton Zug ist ein demokratischer Freistaat.
 
-<sup>2</sup> Er ist als solcher, soweit die Kantonalsouveränität durch die Bundesverfassung[^1] nicht beschränkt wird, ein souveränes Bundesglied der Schweizerischen Eidgenossenschaft.
+<sup>2</sup> Er ist als solcher, soweit die Kantonalsouveränität durch die Bundesverfassung[^2] nicht beschränkt wird, ein souveränes Bundesglied der Schweizerischen Eidgenossenschaft.
 
 ###### § 2
 
@@ -31,7 +35,7 @@ Vom 31. Januar 1894 (Stand 27. September 2024)
 
 ###### § 3
 
-<sup>1</sup> Die Glaubens- und Gewissensfreiheit sowie die freie Ausübung gottesdienstlicher Handlungen werden nach Massgabe der Art. 49 bis 53 der Bundesverfassung vom 29. Mai 1874[^2] gewährleistet.
+<sup>1</sup> Die Glaubens- und Gewissensfreiheit sowie die freie Ausübung gottesdienstlicher Handlungen werden nach Massgabe der Art. 49 bis 53 der Bundesverfassung vom 29. Mai 1874[^3] gewährleistet.
 
 ###### § 4
 
@@ -73,7 +77,7 @@ Vom 31. Januar 1894 (Stand 27. September 2024)
 
 ###### § 10
 
-<sup>1</sup> Die freie Meinungsäusserung durch Wort und Schrift, das Petitions-, Vereins- und Versammlungsrecht sind gewährleistet. Der Missbrauch dieser Rechte unterliegt den Bestimmungen des Strafgesetzes[^3].
+<sup>1</sup> Die freie Meinungsäusserung durch Wort und Schrift, das Petitions-, Vereins- und Versammlungsrecht sind gewährleistet. Der Missbrauch dieser Rechte unterliegt den Bestimmungen des Strafgesetzes[^4].
 
 ###### § 11
 
@@ -115,7 +119,7 @@ Vom 31. Januar 1894 (Stand 27. September 2024)
 
 <sup>1</sup> Jeder Stimmberechtigte ist pflichtig, an den Gemeindeversammlungen zu erscheinen und an den Verhandlungen teilzunehmen.
 
-<sup>2</sup> Wahlbestechungen und Wahleinschüchterungen sind verboten. Das korrektionelle Strafgesetz[^4] wird die Strafe auf Zuwiderhandlung bestimmen.
+<sup>2</sup> Wahlbestechungen und Wahleinschüchterungen sind verboten. Das korrektionelle Strafgesetz[^5] wird die Strafe auf Zuwiderhandlung bestimmen.
 
 ###### § 18 \*
 
@@ -193,9 +197,9 @@ Vom 31. Januar 1894 (Stand 27. September 2024)
 
 <sup>1</sup> Das Stimmrecht für kantonale Wahlen und Abstimmungen wird ausschliesslich in der Wohngemeinde ausgeübt.
 
-<sup>2</sup> Das Recht, zu stimmen und zu wählen sowie die Wählbarkeit besitzen: Alle Kantonsbürger und -bürgerinnen und im Kanton gesetzlich niedergelassenen Schweizer Bürger und Bürgerinnen, welche das 18. Altersjahr zurückgelegt haben und sich nicht in einem der unten aufgeführten Ausnahmefälle befinden. \*
+<sup>2</sup> Das Recht, zu stimmen und zu wählen, sowie die Wählbarkeit besitzen: alle Kantonsbürgerinnen und -bürger und alle im Kanton gesetzlich niedergelassenen Schweizer Bürgerinnen und Bürger, die das 18. Altersjahr zurückgelegt haben. \*
 
-<sup>3</sup> Personen, die wegen dauerhafter Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden, haben kein Stimmrecht. \*
+<sup>3</sup> … \*
 
 ###### § 28 \*
 
@@ -345,7 +349,7 @@ Vom 31. Januar 1894 (Stand 27. September 2024)
 
 ###### § 44
 
-<sup>1</sup> Um gültig verhandeln zu können, ist die Anwesenheit der absoluten Mehrheit der Mitglieder des Kantonsrates erforderlich. Kein Gesetzesvorschlag kann definitiv angenommen werden, bevor derselbe in zwei Sitzungen, zwischen welchen ein Zeitraum von wenigstens zwei Monaten liegen soll, durchberaten worden ist. Das Nähere bestimmt das Reglement[^5].
+<sup>1</sup> Um gültig verhandeln zu können, ist die Anwesenheit der absoluten Mehrheit der Mitglieder des Kantonsrates erforderlich. Kein Gesetzesvorschlag kann definitiv angenommen werden, bevor derselbe in zwei Sitzungen, zwischen welchen ein Zeitraum von wenigstens zwei Monaten liegen soll, durchberaten worden ist. Das Nähere bestimmt das Reglement[^6].
 
 ## 3.3. Verwaltende und vollziehende Gewalt
 
@@ -378,7 +382,7 @@ Vom 31. Januar 1894 (Stand 27. September 2024)
 
 ###### § 48
 
-<sup>1</sup> Die Geschäftsordnung des Regierungsrates wird durch ein vom Kantonsrate aufzustellendes Reglement[^6] bestimmt.
+<sup>1</sup> Die Geschäftsordnung des Regierungsrates wird durch ein vom Kantonsrate aufzustellendes Reglement[^7] bestimmt.
 
 ## 3.4. Richterliche Gewalt
 
@@ -624,7 +628,7 @@ Vom 31. Januar 1894 (Stand 27. September 2024)
 
 <sup>1</sup> Wo die Verfassung oder ein Gesetz von Personen männlichen Geschlechtes spricht, fallen auch Personen weiblichen Geschlechtes unter diese Bestimmung, soweit sich nicht ausdrücklich oder aus dem Zweck etwas anderes ergibt.
 
-###### § Ueb4 [^7]
+###### § Ueb4 [^8]
 
 ###### § Ueb5
 
@@ -632,7 +636,7 @@ Vom 31. Januar 1894 (Stand 27. September 2024)
 
 <sup>2</sup> Es sollen die Wahlen der politischen und gerichtlichen Behörden nicht zur gleichen Zeit stattfinden.
 
-###### § Ueb6 [^8]
+###### § Ueb6 [^9]
 
 ###### § Ueb7 \*
 
@@ -780,6 +784,9 @@ GS 7, 362 (SH I, 3)
 | 29.03.2018 | 23.06.2018 | § 27 Abs. 3 | geändert | GS 2018/022 |
 | 30.11.2023 | 27.09.2024 | Erlasstitel | geändert | GS 2024/065 |
 | 30.11.2023 | 27.09.2024 | § 29a | eingefügt | GS 2024/065 |
+| 05.06.2025 | 01.01.2026 | Ingress | geändert | GS 2025/065 |
+| 05.06.2025 | 01.01.2026 | § 27 Abs. 2 | geändert | GS 2025/065 |
+| 05.06.2025 | 01.01.2026 | § 27 Abs. 3 | aufgehoben | GS 2025/065 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -787,6 +794,7 @@ GS 7, 362 (SH I, 3)
 |---|---|---|---|---|
 | Erlass | 31.01.1894 | 28.07.1894 | Erstfassung | GS 7, 362 (SH I, 3) |
 | Erlasstitel | 30.11.2023 | 27.09.2024 | geändert | GS 2024/065 |
+| Ingress | 05.06.2025 | 01.01.2026 | geändert | GS 2025/065 |
 | § 5 | 28.06.1990 | 01.01.1991 | unbekannt | GS 24, 179 |
 | § 6 Abs. 1 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 741 |
 | § 9 Abs. 1 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 741 |
@@ -809,9 +817,11 @@ GS 7, 362 (SH I, 3)
 | § 21 Abs. 5 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 745 |
 | § 24 Abs. 1 | 04.09.1980 | 01.01.1982 | geändert | GS 22, 91 |
 | § 27 Abs. 2 | 24.04.1980 | 01.08.1981 | unbekannt | GS 22, 87 |
+| § 27 Abs. 2 | 05.06.2025 | 01.01.2026 | geändert | GS 2025/065 |
 | § 27 Abs. 3 | 04.09.1980 | 01.01.1982 | unbekannt | GS 22, 91 |
 | § 27 Abs. 3 | 28.09.2006 | 30.06.2007 | unbekannt | GS 29, 233 |
 | § 27 Abs. 3 | 29.03.2018 | 23.06.2018 | geändert | GS 2018/022 |
+| § 27 Abs. 3 | 05.06.2025 | 01.01.2026 | aufgehoben | GS 2025/065 |
 | § 28 | 04.09.1980 | 01.01.1982 | unbekannt | GS 22, 91 |
 | § 29 | 25.10.1954 | 01.07.1955 | unbekannt | GS 17, 192 |
 | § 29a | 30.11.2023 | 27.09.2024 | eingefügt | GS 2024/065 |
@@ -916,11 +926,12 @@ GS 7, 362 (SH I, 3)
 | § Ueb7 | 28.09.2006 | 30.06.2007 | totalrevidiert | GS 29, 235, 237 |
 | § Ueb8 | 28.09.2006 | 30.06.2007 | totalrevidiert | GS 29, 235, 237 |
 
-[^1]: SR 101.
-[^2]: Die Art. 51 und 52 BV sind heute aufgehoben.
-[^3]: Heute des StGB.
-[^4]: Heute StGB.
-[^5]: Vgl. § 55 des KRB vom 1. Dez. 1932 über die Geschäftsordnung des Kantonsrates (BGS 141.1).
-[^6]: Siehe KRB vom 25. April 1949 über die Geschäftsordnung des Regierungsrates und der Direktionen (BGS 151.1).
-[^7]: Gegenstandslose UeB.
+[^1]: BGS 111.1
+[^2]: SR 101.
+[^3]: Die Art. 51 und 52 BV sind heute aufgehoben.
+[^4]: Heute des StGB.
+[^5]: Heute StGB.
+[^6]: Vgl. § 55 des KRB vom 1. Dez. 1932 über die Geschäftsordnung des Kantonsrates (BGS 141.1).
+[^7]: Siehe KRB vom 25. April 1949 über die Geschäftsordnung des Regierungsrates und der Direktionen (BGS 151.1).
 [^8]: Gegenstandslose UeB.
+[^9]: Gegenstandslose UeB.
