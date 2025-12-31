@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2025-09-05"
-source: "https://www.lexfind.ch/tolv/255485/it"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257481/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.220
 Regolamento
 sulle deleghe di competenze decisionali
-del 24 agosto 1994 (stato 5 settembre 2025)
+del 24 agosto 1994 (stato 1° gennaio 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l'art. 4 della legge concernente le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del 25 giugno 1928, giusta la modifica
@@ -4228,78 +4228,6 @@ Ufficio delle domande di costruzione no
 
 L
 
-722.100
-
-20 cpv. 1
-
-autorizzazione all’inizio anticipato dei lavori (IAL) ai
-sensi dell’art. 10 cpv. 2 LSuss per progetti esecutivi
-sussidiabili
-
-CdS
-
-SPAAS
-
-no
-
-L
-
-722.300
-
-16
-
-concessione per captazione acque sotterranee
-
-CdS
-
-DA
-
-no
-
-L
-
-722.300
-
-25
-
-autorizzazione per captazione acque sotterranee
-
-DT
-
-DA
-
-no
-
-L
-
-722.300
-
-31
-
-autorizzazione ad eseguire sondaggi, trivellazioni, scavi, DT
-nelle zone in cui sono presenti acque sotterranee
-
-DA
-
-no
-
-L
-
-722.300
-
-33
-
-multe in materia di acque sotterranee sino a 20'000
-franchi
-
-DT
-
-DA
-
-no
-
-L
-
 723.100
 
 19
@@ -4417,9 +4345,6 @@ Sezione della mobilità
 
 no
 
-30
-
-172.220
 L
 
 726.100
@@ -4474,12 +4399,15 @@ R
 autorizzazione a svolgere la commessa nella forma
 dell’appalto generale o dell’appalto totale
 
-CdS
-
 Divisione delle costruzioni
 
 no
 
+30
+
+CdS
+
+172.220
 L
 
 752.100
@@ -4511,345 +4439,6 @@ CdS
 Sezione della mobilità
 
 no
-
-L
-
-833.100
-
-3 cpv. 4
-
-addebito al perturbatore dei costi d’intervento in caso
-d’inquinamento
-
-CdS
-
-Sezione della protezione dell’aria
-dell’acqua e del suolo
-
-sì
-
-L
-
-833.100
-
-4 lett. b
-
-autorizzazioni alle imprese per revisioni di impianti di
-deposito idrocarburi
-
-DT
-
-Sezione della protezione dell’aria
-dell’acqua e del suolo
-
-no
-
-L
-
-833.100
-
-20
-
-approvazione PGS
-
-DT
-
-no
-
-L
-
-833.100
-
-36
-
-approvazione piani di protezione delle captazioni acqua DT
-potabile
-
-Sezione della protezione dell’aria
-dell’acqua e del suolo
-Ufficio della protezione delle acque
-e dell’approvigionamento idrico
-
-L
-
-833.100
-
-44 e segg.
-
-L
-
-833.100
-
-45-50
-
-autorizzazione preventiva a costruire impianti di
-fognatura
-ordini di allacciamento alla rete delle canalizzazioni o
-per sistemi speciali di evacuazione e depurazione
-
-DT
-Dipartimento
-
-no
-
-Sezione della protezione dell’aria
-no
-dell’acqua e del suolo
-Ufficio competente della Sezione
-no
-della protezione dell’aria dell’acqua
-e del suolo
-
-31
-
-172.220
-L
-
-833.100
-
-53
-
-approvazione impianti comunali o consortili per
-l’evacuazione o depurazione delle acque
-
-DA
-
-a) Ufficio della protezione delle
-no
-acque e dell’approvigionamento
-idrico per singoli collettori quali
-elementi di un Piano generale di
-smaltimento approvato;
-b) SPAAS per collettori al di fuori
-del criterio a), per impianti di
-depurazione pubblici, e per progetti
-generali consortili equiparabili ad un
-Piano generale di smaltimento
-
-L
-
-833.100
-
-58-73
-
-ordini risanamento aziende (pretrattamento acque,
-deposito ed eliminazione rifiuti speciali)
-
-DT
-
-DA
-
-sì
-
-L
-
-833.100
-
-59
-
-ordine di esecuzione di impianti privati comuni di
-evacuazione o depurazione
-
-DT
-
-Sezione della protezione dell’aria
-dell’acqua e del suolo
-
-sì
-
-L
-
-833.100
-
-60 cpv. 3
-
-decisioni riguardanti l’obbligo di tollerare un
-allacciamento
-
-DT
-
-Ufficio della protezione delle acque
-e dell’approvigionamento idrico
-
-no
-
-L
-
-833.100
-
-61 cpv. 3 e
-4
-
-esecuzione di allacciamenti e determinazione di termini
-e approvazione preventiva
-
-DT
-
-Ufficio della protezione delle acque
-e dell’approvigionamento idrico
-
-no
-
-L
-
-833.100
-
-61 cpv. 5 e
-126
-
-decisioni di sospensione attività o d’esecuzione
-sostitutiva
-
-DT
-
-DA
-
-sì
-
-L
-
-833.100
-
-65 cpv. 3
-
-ordine di rimozione discariche
-
-DT
-
-sì
-
-L
-
-833.100
-
-69 cpv. 2
-
-approvazione impianti pubblici o privati per
-l’eliminazione o il riciclaggio rifiuti
-
-DT
-
-Sezione della protezione dell’aria
-dell’acqua e del suolo
-DA
-
-L
-
-833.100
-
-71
-
-autorizzazione alle imprese per il servizio di pulizia e
-manutenzione separatori idrocarburi
-
-DT
-
-Ufficio della protezione delle acque
-e dell’approvigionamento idrico
-
-no
-
-L
-
-833.100
-
-75 e 77
-
-ordini di risanamento e revisione impianti
-
-DT
-
-Ufficio della protezione delle acque
-e dell’approvigionamento idrico
-
-sì
-
-L
-
-833.100
-
-112
-
-concessione sussidi per impianti di evacuazione e
-depurazione delle acque e di smaltimento dei rifiuti
-
-CdS
-
-fino a fr. 100’000: DA
-
-no
-
-32
-
-no
-
-172.220
-L
-
-833.100
-
-112-120
-
-concessione sussidi per le spese di allestimento PGS,
-piani di protezione delle captazioni di acqua potabile
-
-CdS
-
-- fino a fr. 30’000: Sezione della
-protezione dell’aria dell’acqua e
-del suolo
-- fino a fr. 100’000: DA
-
-no
-
-L
-
-833.100
-
-126
-
-provvedimenti coattivi
-
-DT
-
-- fino a fr. 10’000: Sezione
-protezione aria acqua e suolo
-- fino a fr. 50’000: DA
-
-no
-
-L
-
-833.100
-
-127
-
-esecuzione a spese dell’obbligato
-
-CdS
-
-- fino a fr. 10’000: Sezione
-protezione aria acqua e suolo
-- fino a fr. 50’000: DA
-
-no
-
-L
-DL
-
-833.100
-831.200
-
-130 e 8
-
-multe in materia di protezione aria e acqua
-
-DT
-
-Ufficio competente della Sezione
-sì
-della protezione dell’aria dell’acqua
-e del suolo
 
 L
 
@@ -4994,9 +4583,6 @@ Ufficio della caccia e della pesca
 
 no
 
-33
-
-172.220
 L
 
 922.100
@@ -5043,6 +4629,9 @@ caccia e della pesca
 
 no
 
+31
+
+172.220
 L
 
 922.100
@@ -5178,18 +4767,12 @@ L
 
 173.100
 
-prolungamento e anticipo scadenza dell’incarico di
-apprendisti
-
 CdS
 
 SRU e Direzione IAS
 
 no
 
-34
-
-172.220
 L
 
 173.100
@@ -5197,6 +4780,8 @@ L
 18 cpv. 2 e
 cpv. 3
 
+prolungamento e anticipo scadenza dell’incarico di
+apprendisti
 disdetta in periodo di prova e prolungo del periodo di
 prova
 
@@ -5235,9 +4820,14 @@ SRU e Direzione IAS
 
 sì
 
+32
+
+172.220
 L
 
 173.100
+
+L
 
 59
 
@@ -5247,8 +4837,6 @@ classe 16
 SRU e Direzione IAS
 
 no
-
-L
 
 173.100
 
@@ -5347,13 +4935,6 @@ assicurazioni e Direzione IAS
 
 sì
 
-CdS
-
-CdS
-
-35
-
-172.220
 L
 
 173.300
@@ -5397,20 +4978,16 @@ assicurazioni e Direzione IAS
 
 sì
 
-L
-
-173.300
-
-40 cpv. 1
-
-compensazione in denaro di ore straordinarie o
-supplementari accumulate e di vacanze, congedo
-anzianità o congedi mensili non goduti a fine impiego
+CdS
 
 CdS
 
-SRU, Sezione amministrativa DECS no
-e Direzione IAS
+33
+
+172.220
+L
+
+173.300
 
 L
 
@@ -5513,9 +5090,6 @@ SL e CSI
 - fino a fr. 100'000: (valore
 d’acquisto) DR
 
-36
-
-172.220
 L
 
 600.100
@@ -5542,6 +5116,20 @@ CdS
 
 sì
 
+34
+
+40 cpv. 1
+
+compensazione in denaro di ore straordinarie o
+supplementari accumulate e di vacanze, congedo
+anzianità o congedi mensili non goduti a fine impiego
+
+CdS
+
+SRU, Sezione amministrativa DECS no
+e Direzione IAS
+
+172.220
 L
 
 600.100
@@ -5633,17 +5221,12 @@ fuoco
 contro gli incendi
 - fino a fr. 50’000: DR
 
-37
-
-172.220
 L
 
 600.100
 
 aggiudicazione di lavori e forniture nell’ambito della
 costruzione
-
-CdS
 
 - fino a fr. 5000: SL / Direttori di
 cantiere
@@ -5652,8 +5235,13 @@ costruzione / capi progetto
 - fino a fr. 30’000: SL
 - fino a fr. 50’000: DR
 
+CdS
+
 no
 
+35
+
+172.220
 L
 
 600.100
@@ -5776,95 +5364,6 @@ SF
 
 no
 
-38
-
-172.220
-L
-
-721.100
-
-5
-
-ricezione domanda di concessione
-
-CdS
-
-Ufficio dell’energia
-
-no
-
-L
-
-721.100
-
-24
-
-competenza autorizzazione per utilizzazione acqua
-
-Dipartimento
-
-Ufficio dell’energia
-
-no
-
-L
-
-721.100
-
-25 cpv. 1
-
-ricezione domanda d’autorizzazione
-
-Dipartimento
-
-Ufficio dell’energia
-
-no
-
-L
-
-721.100
-
-25 cpv. 3
-
-rilascio autorizzazione
-
-Dipartimento
-
-Ufficio dell’energia
-
-no
-
-L
-
-721.100
-
-28 cpv. 3
-
-notifica di modifiche o domande di rinnovo
-dell’autorizzazione
-
-Dipartimento
-
-Ufficio dell’energia
-
-no
-
-L
-
-721.100
-
-31
-
-contravvenzioni
-
-CdS
-
-- fino a fr. 5000: Ufficio dell’energia
-- da fr. 5000 a fr. 10'000: DR
-
-no
-
 L
 
 841.100
@@ -5889,8 +5388,14 @@ istruzione delle domande
 
 CdS
 
+Ufficio per la sorveglianza del
+mercato del lavoro
+
 no
 
+36
+
+172.220
 L
 
 842.100
@@ -5906,8 +5411,8 @@ CdS
 
 Ufficio per la sorveglianza del
 mercato del lavoro
-Ufficio per la sorveglianza del
-mercato del lavoro
+
+no
 
 L
 
@@ -6003,12 +5508,6 @@ controlling
 
 no
 
-no
-
-39
-
-172.220
-
 Pubblicato nel BU 2000, 167.
 Modifiche: BU 1994, 483; BU 1995, 1; BU 1995, 180; BU 1995, 186; BU 1995, 362; BU 1995, 587; BU 1996, 186; BU 1997, 71; BU 1997, 164; BU 1997,
 284; BU 1997, 308; BU 1997, 470; BU 1997, 518; BU 1998, 57; BU 1998, 65; BU 1998, 113; BU 1998, 145; BU 1998, 268; BU 1998, 433; BU 1999, 65; BU
@@ -6022,10 +5521,13 @@ BU 2009, 107; BU 2009, 168; BU 2009, 254; BU 2009, 284-285; BU 2009, 370-371; BU
 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 101; BU 2011, 127; BU 2011, 168; BU 2011, 188; BU 2011, 285; BU 2011, 461;
 BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU 2013, 117; BU 2013, 138;
 BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301; BU 2014, 366; BU 2014, 440;
+37
+
+172.220
 BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU 2016, 19; BU 2016, 54-55;
 BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017, 337;
 BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453; BU
 2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360; BU 2022, 43; BU 2022, 124; BU 2023, 65; BU 2023,
-71; BU 2023, 188; BU 2023, 317; BU 2023, 361; BU 2023, 385; BU 2024, 140; BU 2025, 18; BU 2025, 175.
+71; BU 2023, 188; BU 2023, 317; BU 2023, 361; BU 2023, 385; BU 2024, 140; BU 2025, 18; BU 2025, 175; BU 2025, 270.
 
-40
+38
