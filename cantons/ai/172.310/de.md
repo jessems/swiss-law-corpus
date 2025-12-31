@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.310"
 title: "Personalverordnung"
 lang: "de"
-version: "2022-04-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.310/versions/2025/show_as_json"
+version: "2026-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.310/versions/2411/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/824"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalverordnung \*
 
 (PeV)
 
-vom 30.11.1998 (Stand 01.04.2022)
+vom 30.11.1998 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -50,6 +50,8 @@ beschliesst:
 <sup>3</sup> … \*
 
 <sup>4</sup> Unter den Begriff des Departements gemäss dieser Verordnung und den darauf beruhenden Ausführungserlassen fällt auch die vom Ratschreiber geleitete Ratskanzlei. \*
+
+<sup>5</sup> Die Gerichtspräsidenten nehmen in ihrem Bereich die in den Personalerlassen des Kantons den Departementsvorstehern zugeschiedenen personalrechtlichen Pflichten und Rechte wahr. \*
 
 ###### Art. 4 \* Personalamt
 
@@ -157,7 +159,7 @@ beschliesst:
 
 ###### Art. 18 \* Dienstleistung
 
-<sup>1</sup> Die Mitarbeitenden sind zur persönlichen Dienstleistung verpflichtet. Sie haben ihre volle Arbeitskraft ihrem Dienst zu widmen und die Obliegenheiten treu und gewissenhaft zu erfüllen. Sie haben alles zu tun, was die Interessen des Arbeitgebers fördert, und alles zu unterlassen, was sie beeinträchtigt.
+<sup>1</sup> Die Mitarbeitenden sind zur persönlichen Dienstleistung verpflichtet. Sie haben ihre volle Arbeitskraft ihrem Dienst zu widmen und die Obliegenheiten treu, sorgfältig und gewissenhaft zu erfüllen. Sie haben innerhalb und ausserhalb des Dienstes die Interessen des Arbeitgebers zu wahren. \*
 
 ###### Art. 19 \* Verhaltensregeln
 
@@ -169,7 +171,7 @@ beschliesst:
 
 ###### Art. 20 \* Sorgfalt und Interessenwahrung
 
-<sup>1</sup> Die Mitarbeitenden haben die ihnen übertragene Arbeit sorgfältig auszuführen und die Interessen des Arbeitgebers inner- und ausserhalb des Dienstes in guten Treuen zu wahren.
+<sup>1</sup> … \*
 
 ###### Art. 21 \* Arbeitszeit und Überstunden
 
@@ -235,18 +237,9 @@ beschliesst:
 
 ###### Art. 29 Lohnfortzahlung bei Krankheit und Unfall
 
-<sup>1</sup> Werden Mitarbeitende aus Gründen, die in ihrer Person liegen, wie Krankheit, Unfall oder die Erfüllung gesetzlicher Pflichten ohne ihr Verschulden an der Arbeitsleistung verhindert, so hat der Arbeitgeber für eine beschränkte Zeit den darauf entfallenden Lohn zu entrichten, samt einer angemessenen Vergütung für ausfallenden Naturallohn, sofern das Arbeitsverhältnis mehr als drei Monate gedauert hat oder für mehr als drei Monate eingegangen worden ist. \*
+<sup>1</sup> Werden Mitarbeitende aus Gründen, die in ihrer Person liegen, wie Krankheit, Unfall oder die Erfüllung gesetzlicher Pflichten ohne ihr Verschulden an der Arbeitsleistung verhindert, so hat der Arbeitgeber für sechs Monate den darauf entfallenden Nettolohn zu entrichten, samt einer angemessenen Vergütung für ausfallenden Naturallohn, sofern das Arbeitsverhältnis mehr als drei Monate gedauert hat oder für mehr als drei Monate eingegangen worden ist. \*
 
-<sup>2</sup> Bei unverschuldeter Arbeitsverhinderung beträgt die Dauer der Fortzahlung der Besoldung
-
-- a) im 1. und 2. Dienstjahr:
-- b) ab dem 3. Dienstjahr:
-- c) ab dem 5. Dienstjahr:
-- d) ab dem 11. Dienstjahr:
-- e) ab dem 15. Dienstjahr:
-- f) ab dem 20. Dienstjahr:
-
-jeweils innert 12 aufeinanderfolgender Monate.
+<sup>2</sup> … \*
 
 <sup>3</sup> Ist die Krankheit oder der Unfall auf grobes Selbstverschulden zurückzuführen, kann die Standeskommission die Lohnfortzahlung nach freiem Ermessen kürzen oder entziehen.
 
@@ -256,12 +249,12 @@ jeweils innert 12 aufeinanderfolgender Monate.
 
 <sup>1</sup> Hinsichtlich des Lohnes bei obligatorischem Militärdienst, Rotkreuzdienst, Zivilschutz und Zivildienst gilt:
 
-- 1. Bei der Rekrutierung sowie bei Dienstleistungen von bis zu vier Wochen pro Jahr wird der Lohn vollständig ausgezahlt.
-- 2. \* Bei Dienstleistungen, welche vier Wochen pro Jahr übersteigen, wird der Lohnanteil zu 70% ausbezahlt. Mitarbeitende mit Unterstützungspflichten erhalten 90%.
+- 1. \* Bei der Rekrutierung sowie bei Dienstleistungen von bis zu 16 Wochen pro Jahr wird der Lohn vollständig ausgezahlt.
+- 2. \* Bei Dienstleistungen, welche 16 Wochen pro Jahr übersteigen, wird der Lohnanteil zu 70% ausbezahlt. Mitarbeitende mit Unterstützungspflichten erhalten 90%.
 
 <sup>2</sup> Die Entschädigung der Erwerbsersatzordnung fällt dem Arbeitgeber zu, soweit sie die Lohnzahlung während der Dienstzeit nicht übersteigt. Dies gilt auch für Dienstleistungen während Ferien, arbeitsfreien Tagen oder bezahltem Urlaub.
 
-<sup>3</sup> Die Standeskommission regelt die Rückvergütung bei Auflösung des Anstellungsverhältnisses während der Dienstzeit oder vor Ablauf von 12 Monaten nach Wiederaufnahme der Arbeit.
+<sup>3</sup> … \*
 
 ###### Art. 30a \* Freiwilliger Dienst
 
@@ -273,11 +266,11 @@ jeweils innert 12 aufeinanderfolgender Monate.
 
 ###### Art. 31 \* Mutterschaftsurlaub
 
-<sup>1</sup> Mitarbeiterinnen haben ab dem Tag der Niederkunft einen bezahlten Mutterschaftsurlaub von 14 Wochen. \*
+<sup>1</sup> Mitarbeiterinnen haben ab dem Tag der Niederkunft einen bezahlten Mutterschaftsurlaub von 16 Wochen. \*
 
 <sup>2</sup> Bei einer Hospitalisierung des Neugeborenen verlängert sich der Mutterschaftsurlaub um die Zeit, während welcher die Mutterschaftsversicherung zusätzliche Entschädigungen ausrichtet. \*
 
-<sup>3</sup> Nach fünf Dienstjahren hat die Mutter Anspruch auf Verlängerung des Mutterschaftsurlaubes um drei Monate unbezahlten Urlaub, sofern die betrieblichen Verhältnisse dies zulassen und das Anstellungsverhältnis danach fortgesetzt wird.
+<sup>3</sup> … \*
 
 ###### Art. 31a \* Vaterschaftsurlaub
 
@@ -291,9 +284,9 @@ jeweils innert 12 aufeinanderfolgender Monate.
 
 ###### Art. 32 Lohnfortzahlung im Todesfall
 
-<sup>1</sup> Im Todesfall von Mitarbeitenden besteht für den Sterbemonat Anspruch auf die volle Besoldung. \*
+<sup>1</sup> Im Todesfall von Mitarbeitenden besteht für den Sterbemonat und zwei weitere Monate Anspruch auf die volle Besoldung. \*
 
-<sup>2</sup> Sind minderjährige Kinder oder andere unterstützungsbedürftige Personen vorhanden, wird für weitere zwei Monate die Rente der Pensionskasse auf die Höhe des bisherigen Lohnes ergänzt.
+<sup>2</sup> Sind minderjährige Kinder oder andere unterstützungsbedürftige Personen vorhanden, wird für weitere drei Monate die Rente der Pensionskasse auf die Höhe des bisherigen Lohnes ergänzt. \*
 
 <sup>3</sup> Von den Sozialversicherungen ausgerichtete Renten und Leistungen im Todesfall werden an die Lohnfortzahlung im Todesfall angerechnet, so dass den Angehörigen der Mitarbeitenden höchstens 100% des letzten Lohnes ausgerichtet wird. \*
 
@@ -359,10 +352,10 @@ jeweils innert 12 aufeinanderfolgender Monate.
 <sup>1</sup> Die Kündigungsfrist beträgt:
 
 - a) während der Probezeit 7 Tage;
-- b) im ersten Dienstjahr einen Monat;
-- c) ab dem 2. Dienstjahr drei Monate.
+- b) \* nach der Probezeit drei Monate.
+- c) \* …
 
-<sup>2</sup> Die Standeskommission kann für bestimmte Funktionen oder Personen längere Kündigungsfristen festlegen. \*
+<sup>2</sup> Die Standeskommission kann für bestimmte Funktionen oder Personen andere Kündigungsfristen festlegen. \*
 
 <sup>3</sup> Nach Beendigung der Probezeit ist die Kündigung jeweils auf das Ende eines Monats auszusprechen.
 
@@ -505,6 +498,21 @@ cGS -
 | 07.02.2022 | 01.04.2022 | Art. 40 Abs. 1 | aufgehoben | 2022-3 |
 | 07.02.2022 | 01.04.2022 | Art. 40 Abs. 2 | aufgehoben | 2022-3 |
 | 07.02.2022 | 01.04.2022 | Art. 40 Abs. 3 | eingefügt | 2022-3 |
+| 20.10.2025 | 01.01.2026 | Art. 3 Abs. 5 | eingefügt | 2025-31 |
+| 20.10.2025 | 01.01.2026 | Art. 18 Abs. 1 | geändert | 2025-31 |
+| 20.10.2025 | 01.01.2026 | Art. 20 Abs. 1 | aufgehoben | 2025-31 |
+| 20.10.2025 | 01.01.2026 | Art. 29 Abs. 1 | geändert | 2025-31 |
+| 20.10.2025 | 01.01.2026 | Art. 29 Abs. 2 | aufgehoben | 2025-31 |
+| 20.10.2025 | 01.01.2026 | Art. 30 Abs. 1, 1. | geändert | 2025-31 |
+| 20.10.2025 | 01.01.2026 | Art. 30 Abs. 1, 2. | geändert | 2025-31 |
+| 20.10.2025 | 01.01.2026 | Art. 30 Abs. 3 | aufgehoben | 2025-31 |
+| 20.10.2025 | 01.01.2026 | Art. 31 Abs. 1 | geändert | 2025-31 |
+| 20.10.2025 | 01.01.2026 | Art. 31 Abs. 3 | aufgehoben | 2025-31 |
+| 20.10.2025 | 01.01.2026 | Art. 32 Abs. 1 | geändert | 2025-31 |
+| 20.10.2025 | 01.01.2026 | Art. 32 Abs. 2 | geändert | 2025-31 |
+| 20.10.2025 | 01.01.2026 | Art. 38 Abs. 1, b) | geändert | 2025-31 |
+| 20.10.2025 | 01.01.2026 | Art. 38 Abs. 1, c) | aufgehoben | 2025-31 |
+| 20.10.2025 | 01.01.2026 | Art. 38 Abs. 2 | geändert | 2025-31 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -521,6 +529,7 @@ cGS -
 | Art. 3 Abs. 1 | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 3 Abs. 3 | 24.10.2016 | 01.01.2017 | aufgehoben | - |
 | Art. 3 Abs. 4 | 07.02.2022 | 01.04.2022 | eingefügt | 2022-3 |
+| Art. 3 Abs. 5 | 20.10.2025 | 01.01.2026 | eingefügt | 2025-31 |
 | Art. 4 | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 4 Abs. 1 | 07.02.2022 | 01.04.2022 | geändert | 2022-3 |
 | Art. 4 Abs. 2 | 07.02.2022 | 01.04.2022 | eingefügt | 2022-3 |
@@ -549,8 +558,10 @@ cGS -
 | Art. 17 | 24.10.2016 | 01.01.2017 | geändert | - |
 | Titel IV. | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 18 | 24.10.2016 | 01.01.2017 | geändert | - |
+| Art. 18 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | 2025-31 |
 | Art. 19 | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 20 | 24.10.2016 | 01.01.2017 | geändert | - |
+| Art. 20 Abs. 1 | 20.10.2025 | 01.01.2026 | aufgehoben | 2025-31 |
 | Art. 21 | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 22 | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 22 Abs. 1 | 07.02.2022 | 01.04.2022 | geändert | 2022-3 |
@@ -566,18 +577,27 @@ cGS -
 | Art. 27 | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 28 | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 29 Abs. 1 | 24.10.2016 | 01.01.2017 | geändert | - |
+| Art. 29 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | 2025-31 |
+| Art. 29 Abs. 2 | 20.10.2025 | 01.01.2026 | aufgehoben | 2025-31 |
 | Art. 30 | 24.10.2016 | 01.01.2017 | geändert | - |
+| Art. 30 Abs. 1, 1. | 20.10.2025 | 01.01.2026 | geändert | 2025-31 |
 | Art. 30 Abs. 1, 2. | 20.11.2006 | 01.01.2007 | geändert | - |
+| Art. 30 Abs. 1, 2. | 20.10.2025 | 01.01.2026 | geändert | 2025-31 |
+| Art. 30 Abs. 3 | 20.10.2025 | 01.01.2026 | aufgehoben | 2025-31 |
 | Art. 30a | 24.10.2016 | 01.01.2017 | eingefügt | - |
 | Art. 31 | 27.06.2005 | 01.07.2005 | geändert | - |
 | Art. 31 | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 31 Abs. 1 | 07.02.2022 | 01.04.2022 | geändert | 2022-3 |
+| Art. 31 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | 2025-31 |
 | Art. 31 Abs. 2 | 07.02.2022 | 01.04.2022 | geändert | 2022-3 |
+| Art. 31 Abs. 3 | 20.10.2025 | 01.01.2026 | aufgehoben | 2025-31 |
 | Art. 31a | 24.10.2016 | 01.01.2017 | eingefügt | - |
 | Art. 31a Abs. 1 | 08.02.2021 | 01.01.2021 | geändert | 2021-2 |
 | Art. 31b | 08.02.2021 | 01.01.2021 | eingefügt | 2021-2 |
 | Art. 31b Abs. 2 | 08.02.2021 | 01.07.2021 | eingefügt | 2021-2 |
 | Art. 32 Abs. 1 | 24.10.2016 | 01.01.2017 | geändert | - |
+| Art. 32 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | 2025-31 |
+| Art. 32 Abs. 2 | 20.10.2025 | 01.01.2026 | geändert | 2025-31 |
 | Art. 32 Abs. 3 | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 32a | 24.10.2016 | 01.01.2017 | eingefügt | - |
 | Art. 33 | 24.10.2016 | 01.01.2017 | geändert | - |
@@ -596,7 +616,10 @@ cGS -
 | Art. 37 Abs. 3 | 07.02.2022 | 01.04.2022 | geändert | 2022-3 |
 | Art. 37 Abs. 4 | 07.02.2022 | 01.04.2022 | geändert | 2022-3 |
 | Art. 37a | 07.02.2022 | 01.04.2022 | eingefügt | 2022-3 |
+| Art. 38 Abs. 1, b) | 20.10.2025 | 01.01.2026 | geändert | 2025-31 |
+| Art. 38 Abs. 1, c) | 20.10.2025 | 01.01.2026 | aufgehoben | 2025-31 |
 | Art. 38 Abs. 2 | 24.10.2016 | 01.01.2017 | geändert | - |
+| Art. 38 Abs. 2 | 20.10.2025 | 01.01.2026 | geändert | 2025-31 |
 | Titel VIII. | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 39 | 23.06.2003 | 23.06.2003 | aufgehoben | - |
 | Art. 39 | 24.10.2016 | 01.01.2017 | geändert | - |
