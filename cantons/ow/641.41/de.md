@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.41"
 title: "Vollziehungsverordnung zum Steuergesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.41/versions/1905/show_as_json"
+version: "2026-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.41/versions/1949/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12910"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung<br>zum Steuergesetz
 
 (StV)
 
-vom 18.11.1994 (Stand 01.01.2025)
+vom 18.11.1994 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
@@ -287,7 +287,7 @@ Der anwendbare Eigenmietwert beträgt 70 Prozent des durch Marktvergleich bestim
 
 ###### Art. 37 Ausführungsbestimmungen (Art. 49, 165, 244 und 248 Abs. 3 StG sowie Art. 10 StV) \*
 
-<sup>1</sup> Die vom Regierungsrat für jede Steuerperiode zu erlassenden Ausführungsbestimmungen (Art. 165 Abs. 2 StG) sind im Amtsblatt zu veröffentlichen. Darin werden insbesondere geregelt:
+<sup>1</sup> Der Regierungsrat erlässt für jede Steuerperiode Ausführungsbestimmungen (Art. 165 Abs. 2 StG). Darin werden insbesondere geregelt: \*
 
 - a. \* die Frist für die allgemeine Zustellung der Mitteilung zur Einreichung der Steuererklärung sowie die Frist für die Einreichung der Steuererklärung durch die Steuerpflichtigen;
 - b. \* Fälligkeiten, Zahlungsfristen und die Höhe des Verzugs- und Ausgleichszinses;
@@ -569,7 +569,8 @@ geändert durch
 - Nachtrag zum Steuergesetz vom 5. Dezember 2018 (OGS 2018, 42), Botschaft und Vorlage des Regierungsrats vom 12. Juni 2018, Kantonsratssitzungen vom 6. September und 5. Dezember 2018 (22.18.05), in Kraft seit 1. Januar 2019 (OGS 2019, 2),
 - Nachtrag zum Steuergesetz vom 28. Juni 2019 (Abstimmungserläuterungen zur kantonalen Volksabstimmung vom 22. September 2019, OGS 2019, 43), Botschaft und Vorlage des Regierungsrat vom 9. April 2019, Kantonsratsprotokolle vom 23. Mai und 28. Juni 2019 (22.19.01), Abstimmungsergebnis der Volksabstimmung vom 22. September 2019 (OGS 2019, 44 und 47), in Kraft seit 1. Januar 2020 (OGS 2019, 43 und 47),
 - Nachtrag zum Steuergesetz vom 3. Dezember 2020 (OGS 2020, 51), Botschaft und Vorlage des Regierungsrats vom 3. Juli 2020, Kantonsratssitzungen vom 22. Oktober und 3. Dezember 2020 (22.20.06), in Kraft seit 1. Januar 2021 (OGS 2021, 6),
-- Nachtrag zum Gesetz über die amtliche Schätzung der Grundstücke und das Grundpfandrecht (Schätzungs- und Grundpfandgesetz) vom 23. Mai 2024 (OGS 2024 36), Botschaft und Vorlage des Regierungsrats vom 28. Januar 2024, Kantonsratssitzungen vom 14. März und 23. Mai 2024 (22.24.01), angenommen an der Volksabstimmung vom 24. November 2024 (ABl 2024, 1697), in Kraft seit 1. Januar 2025 (OGS 2024, 37)
+- Nachtrag zum Gesetz über die amtliche Schätzung der Grundstücke und das Grundpfandrecht (Schätzungs- und Grundpfandgesetz) vom 23. Mai 2024 (OGS 2024 36), Botschaft und Vorlage des Regierungsrats vom 28. Januar 2024, Kantonsratssitzungen vom 14. März und 23. Mai 2024 (22.24.01), angenommen an der Volksabstimmung vom 24. November 2024 (ABl 2024, 1697), in Kraft seit 1. Januar 2025 (OGS 2024, 37),
+- das Gesetz über das Amtsblatt und die Gesetzessammlungen vom 23. Oktober 2025 (OGS 2025, 18), Botschaft und Vorlage des Regierungsrats vom 3. Juni 2005, Kantonsratssitzungen vom 11. September und 23. Oktober 2025 (22.25.04), in Kraft seit 1. Januar 2026 (OGS 2025, 23)
 
 OGS 1995, 42
 
@@ -712,6 +713,7 @@ OGS 1995, 42
 | 23.05.2024 | 01.01.2025 | Art. 10 Abs. 1a | eingefügt | OGS 2024, 36 |
 | 23.05.2024 | 01.01.2025 | Art. 10 Abs. 5 | eingefügt | OGS 2024, 36 |
 | 23.05.2024 | 01.01.2025 | Art. 23 Abs. 2 | geändert | OGS 2024, 36 |
+| 23.10.2025 | 01.01.2026 | Art. 37 Abs. 1 | geändert | OGS 2025, 18 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -782,6 +784,7 @@ OGS 1995, 42
 | Art. 35 | 28.10.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 65 |
 | Art. 35a | 01.07.2011 | 01.01.2012 | eingefügt | OGS 2011, 86 |
 | Art. 37 | 25.06.1999 | 01.01.2001 | Titel geändert | OGS 1999, 88 |
+| Art. 37 Abs. 1 | 23.10.2025 | 01.01.2026 | geändert | OGS 2025, 18 |
 | Art. 37 Abs. 1, a. | 05.09.1996 | 01.01.1997 | geändert | OGS 1997, 27 |
 | Art. 37 Abs. 1, a. | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 43 |
 | Art. 37 Abs. 1, b. | 25.06.1999 | 01.01.2001 | geändert | OGS 1999, 88 |
