@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/256283/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257430/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Schaffhausen
 
 Verordnung über den Vollzug des
 Krankenversicherungsgesetzes
-Vom 9. Juli 1996 (Stand 1. Januar 2025)
+Vom 9. Juli 1996 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf das Dekret über den Vollzug des Krankenversicherungsgesetzes vom 10. Juni 19961),
 beschliesst:
@@ -557,7 +557,7 @@ Kanton Schaffhausen
 832.111
 
 A1 Anhang 1: Durchführung der Prämienverbilligung im Jahre
-2025 *
+2026 *
 § A1-0.1 * Schwellenwert für den Bezug der Steuer- und Personendaten
 gemäss § 14 Abs. 1 und 1bis des Dekrets
 1
@@ -584,13 +584,13 @@ a) *
 b) *
 c) *
 
-Personen der Jahrgänge 1999 und älter:
-Personen der Jahrgänge 2000–2006:
-Kinder (Jahrgänge 2007 und jünger):
+Personen der Jahrgänge 2000 und älter:
+Personen der Jahrgänge 2001 – 2007:
+Kinder (Jahrgänge 2008 und jünger):
 
-Fr. 5'773.00
-Fr. 3'807.00
-Fr. 1'326.00
+Fr. 5'947.00
+Fr. 3'879.00
+Fr. 1'387.00
 
 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden)
 gelten folgende Richtprämien:
@@ -600,16 +600,16 @@ a) *
 b) *
 c) *
 
-Personen der Jahrgänge 1999 und älter:
-Personen der Jahrgänge 2000–2006:
-Kinder (Jahrgänge 2007 und jünger):
+Personen der Jahrgänge 2000 und älter:
+Personen der Jahrgänge 2001 – 2007:
+Kinder (Jahrgänge 2008 und jünger):
 
-Fr. 5'406.00
-Fr. 3'528.00
-Fr. 1'234.00
+Fr. 5'620.00
+Fr. 3'618.00
+Fr. 1'295.00
 
 Zur Bestimmung des anrechenbaren Einkommens im Sinne von § 12 des
-Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2025 verfügbar sind. *
+Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2026 verfügbar sind. *
 3
 
 § A1-2 *
@@ -625,35 +625,35 @@ b) *
 c) *
 d) *
 
-Alleinstehende Jahrgang 1999 und älter:
-Alleinstehende Jahrgang 2000 bis 2004:
+Alleinstehende Jahrgang 2000 und älter:
+Alleinstehende Jahrgang 2001 bis 2005:
 Verheiratete (gemeinsam besteuert):
-Zuschlag pro Kind Jahrgang 2007 und jünger:
+Zuschlag pro Kind Jahrgang 2008 und jünger:
 
-Fr. 38'487.00
-Fr. 25'380.00
-Fr. 76'973.00
-Fr. 8'840.00
+Fr. 39'647.00
+Fr. 25'860.00
+Fr. 79'294.00
+Fr. 9'247.00
 11
 
 832.111
 e) *
 2
 
-Zuschlag pro Kind Jahrgang 2005 / 2006:
-Alleinstehende Jahrgang 1999 und älter:
-Alleinstehende Jahrgang 2000 bis 2004:
+Zuschlag pro Kind Jahrgang 2006 / 2007:
+Alleinstehende Jahrgang 2000 und älter:
+Alleinstehende Jahrgang 2001 bis 2005:
 Verheiratete (gemeinsam besteuert):
-Zuschlag pro Kind Jahrgang 2007 und jünger:
-Zuschlag pro Kind Jahrgang 2005 / 2006:
+Zuschlag pro Kind Jahrgang 2008 und jünger:
+Zuschlag pro Kind Jahrgang 2006 / 2007:
 
 § A1-3 *
 
-Fr. 36'040.00
-Fr. 23'520.00
-Fr. 72'080.00
-Fr. 8'227.00
-Fr. 23'520.00
+Fr. 37'467.00
+Fr. 24'120.00
+Fr. 74'934.00
+Fr. 8'634.00
+Fr. 24'120.00
 
 Fristen
 
@@ -665,7 +665,7 @@ c) *
 
 12
 
-Fr. 25'380.00
+Fr. 25'860.00
 
 Für die Prämienregion 2 gelten folgende Grenzwerte:
 
@@ -681,12 +681,12 @@ Kanton Schaffhausen
 
 Versand der Antragsformulare an ordentlich besteuerte
 Personen:
-bis 31. Januar 2025
+bis 31. Januar 2026
 ordentliche Frist zur Einreichung der Anträge:
-30. April 2025
+30. April 2026
 letzte Nachfrist bei wichtigen Gründen gemäss § 15
 Abs. 2:
-15. Juni 2025
+15. Juni 2026
 
 832.111
 
@@ -1628,7 +1628,233 @@ geändert
 
 2024-12
 
+18.11.2025
+
+01.01.2026
+
+Titel A1
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-1 Abs. 1, a)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-1 Abs. 1, b)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-1 Abs. 1, c)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-1 Abs. 2, a)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-1 Abs. 2, b)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-1 Abs. 2, c)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-1 Abs. 3
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-2 Abs. 1, a)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-2 Abs. 1, b)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-2 Abs. 1, c)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-2 Abs. 1, d)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-2 Abs. 1, e)
+
+geändert
+
+2025-25
+
 15
+
+832.111
+
+Kanton Schaffhausen
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+18.11.2025
+
+01.01.2026
+
+§ A1-2 Abs. 2, a)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-2 Abs. 2, b)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-2 Abs. 2, c)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-2 Abs. 2, d)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-2 Abs. 2, e)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-3 Abs. 1, a)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-3 Abs. 1, b)
+
+geändert
+
+2025-25
+
+18.11.2025
+
+01.01.2026
+
+§ A1-3 Abs. 1, c)
+
+geändert
+
+2025-25
+
+16
 
 832.111
 
@@ -1965,11 +2191,12 @@ aufgehoben
 
 Abl. 2011, S. 1736
 
-16
+17
 
 832.111
 
 Kanton Schaffhausen
+
 Element
 
 Beschluss
@@ -2300,6 +2527,16 @@ geändert
 
 2024-12
 
+Titel A1
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
+
 § A1-0.1
 
 17.12.2024
@@ -2320,22 +2557,11 @@ totalrevidiert
 
 Abl. 2023, S. 2187
 
-§ A1-1 Abs. 1
-
-17.12.2024
-
-01.01.2025
-
-geändert
-
-2024-12
-
-17
+18
 
 832.111
 
 Kanton Schaffhausen
-
 Element
 
 Beschluss
@@ -2345,6 +2571,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+§ A1-1 Abs. 1
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
 
 § A1-1 Abs. 1, a)
 
@@ -2356,6 +2592,16 @@ geändert
 
 2024-12
 
+§ A1-1 Abs. 1, a)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
+
 § A1-1 Abs. 1, b)
 
 17.12.2024
@@ -2365,6 +2611,16 @@ geändert
 geändert
 
 2024-12
+
+§ A1-1 Abs. 1, b)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
 
 § A1-1 Abs. 1, c)
 
@@ -2376,6 +2632,16 @@ geändert
 
 2024-12
 
+§ A1-1 Abs. 1, c)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
+
 § A1-1 Abs. 2, a)
 
 17.12.2024
@@ -2385,6 +2651,16 @@ geändert
 geändert
 
 2024-12
+
+§ A1-1 Abs. 2, a)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
 
 § A1-1 Abs. 2, b)
 
@@ -2396,7 +2672,37 @@ geändert
 
 2024-12
 
+§ A1-1 Abs. 2, b)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
+
 § A1-1 Abs. 2, c)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-1 Abs. 2, c)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
+
+§ A1-1 Abs. 3
 
 17.12.2024
 
@@ -2408,13 +2714,13 @@ geändert
 
 § A1-1 Abs. 3
 
-17.12.2024
+18.11.2025
 
-01.01.2025
+01.01.2026
 
 geändert
 
-2024-12
+2025-25
 
 § A1-2
 
@@ -2436,6 +2742,16 @@ geändert
 
 2024-12
 
+§ A1-2 Abs. 1, a)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
+
 § A1-2 Abs. 1, b)
 
 17.12.2024
@@ -2445,6 +2761,16 @@ geändert
 geändert
 
 2024-12
+
+§ A1-2 Abs. 1, b)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
 
 § A1-2 Abs. 1, c)
 
@@ -2456,6 +2782,16 @@ geändert
 
 2024-12
 
+§ A1-2 Abs. 1, c)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
+
 § A1-2 Abs. 1, d)
 
 17.12.2024
@@ -2465,6 +2801,16 @@ geändert
 geändert
 
 2024-12
+
+§ A1-2 Abs. 1, d)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
 
 § A1-2 Abs. 1, e)
 
@@ -2476,6 +2822,16 @@ geändert
 
 2024-12
 
+§ A1-2 Abs. 1, e)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
+
 § A1-2 Abs. 2, a)
 
 17.12.2024
@@ -2485,6 +2841,16 @@ geändert
 geändert
 
 2024-12
+
+§ A1-2 Abs. 2, a)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
 
 § A1-2 Abs. 2, b)
 
@@ -2496,6 +2862,16 @@ geändert
 
 2024-12
 
+§ A1-2 Abs. 2, b)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
+
 § A1-2 Abs. 2, c)
 
 17.12.2024
@@ -2505,6 +2881,16 @@ geändert
 geändert
 
 2024-12
+
+§ A1-2 Abs. 2, c)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
 
 § A1-2 Abs. 2, d)
 
@@ -2516,6 +2902,16 @@ geändert
 
 2024-12
 
+§ A1-2 Abs. 2, d)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
+
 § A1-2 Abs. 2, e)
 
 17.12.2024
@@ -2525,6 +2921,32 @@ geändert
 geändert
 
 2024-12
+
+19
+
+832.111
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ A1-2 Abs. 2, e)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
 
 § A1-3
 
@@ -2546,6 +2968,16 @@ geändert
 
 2024-12
 
+§ A1-3 Abs. 1, a)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
+
 § A1-3 Abs. 1, b)
 
 17.12.2024
@@ -2555,6 +2987,16 @@ geändert
 geändert
 
 2024-12
+
+§ A1-3 Abs. 1, b)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
 
 § A1-3 Abs. 1, c)
 
@@ -2566,4 +3008,14 @@ geändert
 
 2024-12
 
-18
+§ A1-3 Abs. 1, c)
+
+18.11.2025
+
+01.01.2026
+
+geändert
+
+2025-25
+
+20
