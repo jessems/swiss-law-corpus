@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "781.500"
 title: "Verordnung zur kurzfristigen Bekämpfung übermässiger Luftschadstoff-Immissionen infolge austauscharmer Wetterlagen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/781.500/versions/3976/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/781.500/versions/6776/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4618"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zur kurzfristigen Bekämpfung übermässiger Luftschadstoff-Immission
 
 (Smog-Verordnung)
 
-Vom 13. Februar 2007 (Stand 1. Januar 2009)
+Vom 13. Februar 2007 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -74,7 +74,7 @@ beschliesst:
 
 ###### § 6 Zuständigkeiten und Verfahren
 
-<sup>1</sup> Das Lufthygieneamt beider Basel
+<sup>1</sup> Das Amt für Umwelt und Energie: \*
 
 - a) stellt fest, ob die Voraussetzungen für das Inkrafttreten und die Anordnung oder die Aufhebung der Massnahmen erfüllt sind;
 - b) stellt die diesbezügliche Koordination mit den Lufthygienefachstellen der Nachbarkantone sicher;
@@ -100,12 +100,14 @@ KB 10.03.2007
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 13.02.2007 | 11.03.2007 | Erlass | Erstfassung | KB 10.03.2007 |
+| 03.02.2026 | 01.01.2026 | § 6 Abs. 1 | geändert | KB 07.02.2026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.02.2007 | 11.03.2007 | Erstfassung | KB 10.03.2007 |
+| § 6 Abs. 1 | 03.02.2026 | 01.01.2026 | geändert | KB 07.02.2026 |
 
 [^1]: Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 90 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Verordnung an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 4 Abs. 1 lit. a; 6 Abs. 1 lit. c und 2; 7).
 [^2]: SR 814.01.
