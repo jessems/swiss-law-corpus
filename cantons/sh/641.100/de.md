@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "641.100"
 title: "Gesetz über die direkten Steuern"
 lang: "de"
-version: "2025-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/641.100/versions/2022/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/641.100/versions/2078/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32115"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die direkten Steuern
 
-Vom 20.03.2000 (Stand 01.01.2025)
+Vom 20.03.2000 (Stand 01.01.2026)
 
 Der Kantonsrat Schaffhausen,
 
@@ -93,13 +93,14 @@ beschliesst:
 
 <sup>1</sup> Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz sind aufgrund wirtschaftlicher Zugehörigkeit steuerpflichtig, wenn sie:
 
-- a) im Kanton eine Erwerbstätigkeit ausüben
+- a) \* im Kanton eine selbstständige oder unselbstständige Erwerbstätigkeit ausüben
 - b) \* als Mitglieder der Verwaltung oder Geschäftsführung von juristischen Personen mit Sitz oder Betriebsstätte im Kanton Tantiemen, Sitzungsgelder, feste Entschädigungen, Mitarbeiterbeteiligungen oder ähnliche Vergütungen beziehen
 - c) Gläubiger bzw. Gläubigerinnen oder Nutzniesser bzw. Nutzniesserinnen von Forderungen sind, die durch Grund- oder Faustpfand auf Grundstücken im Kanton gesichert sind
 - d) im Kanton gelegene Grundstücke vermitteln oder damit handeln
 - e) Pensionen, Ruhegehälter oder andere Leistungen erhalten, die aufgrund eines früheren öffentlich-rechtlichen Arbeitsverhältnisses von einem Arbeitgeber bzw. einer Arbeitgeberin oder einer Vorsorgeeinrichtung mit Sitz im Kanton ausgerichtet werden
 - f) Leistungen aus schweizerischen privatrechtlichen Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge mit Sitz oder Betriebsstätten im Kanton erhalten
-- g) \* für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber bzw. einer Arbeitgeberin mit Sitz oder Betriebsstätte im Kanton erhalten; davon ausgenommen bleibt die Besteuerung der Seeleute für Arbeit an Bord eines Hochseeschiffes
+- g) \* für Arbeit im internationalen Verkehr an Bord eines Schiffs oder eines Luftfahrzeugs oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einer Arbeitgeberin oder einem Arbeitgeber mit Sitz, tatsächlicher Verwaltung oder Betriebsstätte im Kanton erhalten; davon ausgenommen bleibt die Besteuerung von Seeleuten für die Erwerbstätigkeit an Bord eines von einer solchen Arbeitgeberin oder einem solchen Arbeitgeber unter Schweizer Flagge betriebenen Seeschiffs
+- h) \* eine unselbstständige Erwerbstätigkeit für eine Arbeitgeberin oder einen Arbeitgeber mit Sitz, tatsächlicher Verwaltung oder Betriebsstätte im Kanton ausüben und der Schweiz nach dem anwendbaren internationalen Abkommen im Steuerbereich mit dem jeweiligen Nachbarstaat ein Besteuerungsrecht betreffend die im Ausland ausgeübte Erwerbstätigkeit eingeräumt wird.
 
 <sup>2</sup> Kommen die Vergütungen nicht den genannten Personen, sondern Dritten zu, so sind diese dafür steuerpflichtig.
 
@@ -733,9 +734,11 @@ Eine wesentliche Änderung der betrieblichen Tätigkeit kann einer Neueröffnung
 - b) 1.9‰ für die weiteren Fr. 400'000.00
 - c) 2.95‰ für die weiteren Fr. 1'000'000.00
 
+Für Vermögen über Fr. 1'750'000.00 beträgt der Steuersatz einheitlich 2.3‰.
+
 <sup>2b</sup> … \*
 
-<sup>3</sup> Für Vermögen über Fr. 1'750'000.00 beträgt der Steuersatz einheitlich 2.3‰. \*
+<sup>3</sup> Massgebend für die Bestimmung des Steuersatzes ist das Gesamtvermögen der steuerpflichtigen Person, auch wenn nur ein Teil des Vermögens unter die Steuerhoheit des Kantons fällt. \*
 
 ### 1.2.4 Personalsteuer
 
@@ -810,7 +813,7 @@ Eine wesentliche Änderung der betrieblichen Tätigkeit kann einer Neueröffnung
 - a) die Kapitalgesellschaften (Aktiengesellschaften, Kommanditaktiengesellschaften und Gesellschaften mit beschränkter Haftung) und Genossenschaften
 - b) \* die Vereine, Stiftungen und die übrigen juristischen Personen
 
-<sup>2</sup> Den übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz nach Art. 58 KAG. Die Investementgesellschaften mit festem Kapital nach Art. 110 KAG werden wie Kapitalgesellschaften besteuert. \*
+<sup>2</sup> Den übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz nach Art. 58 oder 118a KAG[^1]. Die Investementgesellschaften mit festem Kapital nach Art. 110 KAG[^2] werden wie Kapitalgesellschaften besteuert. \*
 
 <sup>3</sup> Ausländische juristische Personen sowie die gemäss Art. 12 steuerpflichtigen ausländischen Handelsgesellschaften und Personengesamtheiten werden jenen inländischen juristischen Personen gleichgestellt, denen sie nach ihrer rechtlichen Natur und tatsächlichen Gestalt am ähnlichsten sind.
 
@@ -950,6 +953,8 @@ Eine wesentliche Änderung der betrieblichen Tätigkeit kann einer Neueröffnung
 - c) \* den der Erfolgsrechnung nicht gutgeschriebenen Erträgen, mit Einschluss der Kapital-, Aufwertungs- und Liquidationsgewinne, vorbehältlich Art. 71
 
 <sup>2</sup> Der steuerbare Reingewinn juristischer Personen, die keine Erfolgsrechnung erstellen, bestimmt sich sinngemäss nach Abs. 1.
+
+<sup>3</sup> Leistungen, welche gemischtwirtschaftliche, im öffentlichen Interesse tätige Unternehmen überwiegend an nahestehende Personen erbringen, sind zum jeweiligen Marktpreis, zu den jeweiligen Gestehungskosten zuzüglich eines angemessenen Aufschlages oder zum jeweiligen Endverkaufspreis abzüglich einer angemessenen Gewinnmarge zu bewerten; das Ergebnis eines jeden Unternehmens ist entsprechend zu berichtigen. \*
 
 ###### Art. 65a \* Erfolg aus Patenten und vergleichbaren Rechten
 
@@ -1333,9 +1338,16 @@ Eine wesentliche Änderung der betrieblichen Tätigkeit kann einer Neueröffnung
 
 ###### Art. 96 \* Der Quellensteuer unterworfene Arbeitnehmer und Arbeitnehmerinnen
 
-<sup>1</sup> Im Ausland wohnhafte Grenzgänger und Grenzgängerinnen, Wochenaufenthalter und Wochenaufenthalterinnen sowie Kurzaufenthalter und Kurzaufenthalterinnen unterliegen für ihr in der Schweiz erzieltes Einkommen aus unselbständiger Erwerbstätigkeit der Quellensteuer nach den Art. 92 und 93. Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach Art. 39b unterstehen.
+<sup>1</sup> Im Ausland wohnhafte Arbeitnehmerinnen und Arbeitnehmer unterliegen für ihr in der Schweiz erzieltes Einkommen aus unselbstständiger Erwerbstätigkeit der Quellensteuer nach den Art. 92 und 93. \*
 
-<sup>2</sup> Ebenfalls der Quellensteuer nach den Art. 92 und 93 unterliegen im Ausland wohnhafte Arbeitnehmer und Arbeitnehmerinnen, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber oder einer Arbeitgeberin mit Sitz oder Betriebsstätte in der Schweiz erhalten; davon ausgenommen bleibt die Besteuerung der Seeleute für Arbeit an Bord eines Hochseeschiffes.
+<sup>2</sup> In einem Nachbarstaat wohnhafte Arbeitnehmerinnen und Arbeitnehmer unterliegen für ihr im Ausland erzieltes Einkommen aus unselbstständiger Erwerbstätigkeit für eine Arbeitgeberin oder einen Arbeitgeber mit Sitz, tatsächlicher Verwaltung oder Betriebsstätte in der Schweiz der Quellensteuer nach den Art. 92 und 93, sofern der Schweiz nach dem anwendbaren internationalen Abkommen im Steuerbereich mit dem jeweiligen Nachbarstaat ein Besteuerungsrecht betreffend die im Ausland ausgeübte Erwerbstätigkeit eingeräumt wird. \*
+
+<sup>3</sup> Ebenfalls der Quellensteuer nach den Art. 92 und 93 unterliegen im Ausland wohnhafte Arbeitnehmerinnen und Arbeitnehmer, die für Arbeit im internationalen Verkehr an Bord eines Schiffs oder eines Luftfahrzeugs oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einer Arbeitgeberin oder einem Arbeitgeber mit Sitz, tatsächlicher Verwaltung oder Betriebsstätte in der Schweiz erhalten. \*
+
+<sup>4</sup> Von der Quellensteuer ausgenommen bleiben Einkommen: \*
+
+- 1. von Seeleuten aus unselbstständiger Erwerbstätigkeit an Bord eines von einer solchen Arbeitgeberin oder einem solchen Arbeitgeber unter Schweizer Flagge betriebenen Seeschiffs
+- 2. die der Besteuerung im vereinfachten Abrechnungsverfahren nach Art. 39b unterstehen
 
 ###### Art. 97 \* …
 
@@ -1871,6 +1883,8 @@ Eine wesentliche Änderung der betrieblichen Tätigkeit kann einer Neueröffnung
 
 <sup>2</sup> Reicht die steuerpflichtige Person trotz Mahnung die nötigen Bescheinigungen nicht ein, so können diese von der Steuerbehörde von Dritten eingefordert werden. Das gesetzlich geschützte Berufsgeheimnis bleibt vorbehalten.
 
+<sup>3</sup> Bei einem unterjährigen Austritt muss die bisherige Arbeitgeberin oder der bisherige Arbeitgeber der Arbeitnehmerin oder dem Arbeitnehmer nach Art. 96 Abs. 1 und 2 im Zeitpunkt der Beendigung des Arbeitsverhältnisses auf deren oder dessen Verlangen eine Bescheinigung mit den relevanten Angaben über die unselbstständige Erwerbstätigkeit ausstellen, die für die Umsetzung des jeweiligen internationalen Abkommens im Steuerbereich erforderlich sind. \*
+
 ##### 1.6.3.2.4 Auskunftspflicht Dritter und Erbberechtigter
 
 ###### Art. 146
@@ -1889,6 +1903,7 @@ Eine wesentliche Änderung der betrieblichen Tätigkeit kann einer Neueröffnung
 - b) Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge über die den Begünstigten erbrachten Leistungen
 - c) einfache Gesellschaften und Personengesellschaften über alle Verhältnisse, die für die Veranlagung der Beteiligten von Bedeutung sind, insbesondere über ihren Anteil an Einkommen und Vermögen der Gesellschaft
 - d) \* die Arbeitgeber über die geldwerten Vorteile aus echten Mitarbeiterbeteiligungen sowie über die Zuteilung und die Ausübung von Mitarbeiteroptionen
+- e) \* die Arbeitgeberinnen und Arbeitgeber über die Lohndaten zu Arbeitnehmerinnen und Arbeitnehmern nach Art. 96 Abs. 1 und 2, für die ein internationales Abkommen im Steuerbereich den automatischen Austausch von Informationen über diese Daten vorsieht
 
 <sup>2</sup> Den Steuerpflichtigen ist ein Doppel der Bescheinigung zuzustellen.
 
@@ -2101,6 +2116,18 @@ Eine wesentliche Änderung der betrieblichen Tätigkeit kann einer Neueröffnung
 <sup>3</sup> Die vereinfachte Nachbesteuerung ist ausgeschlossen, wenn die Erbschaft amtlich oder konkursamtlich liquidiert wird.
 
 <sup>4</sup> Auch der Willensvollstrecker oder der Erbschaftsverwalter kann um eine vereinfachte Nachbesteuerung ersuchen.
+
+### 1.6.6a Inventar \*
+
+###### Art. 171b \*
+
+<sup>1</sup> Nach dem Tode einer steuerpflichtigen Person wird ein amtliches Inventar aufgenommen. Die Inventaraufnahme kann unterbleiben, wenn anzunehmen ist, dass kein Vermögen vorhanden ist.
+
+<sup>2</sup> In das Inventar wird das am Todestag bestehende Vermögen der Erblasserin oder des Erblassers, ihres respektive seines in ungetrennter Ehe lebenden Ehegatten und der unter ihrer oder seiner elterlichen Sorge stehenden minderjährigen Kinder aufgenommen.
+
+<sup>3</sup> Tatsachen, die für die Steuerveranlagung von Bedeutung sind, werden festgestellt und im Inventar vorgemerkt.
+
+<sup>4</sup> Für das Verfahren und die behördliche Zuständigkeit gelten die Bestimmungen zum Inventar bei der direkten Bundessteuer.
 
 ### 1.6.7 Bezug und Sicherung der Steuer
 
@@ -2516,9 +2543,9 @@ wird mit Busse bestraft.
 
 ## 4.2 Änderung bisherigen Rechtes
 
-###### Art. 216 Einführungsgesetz zum ZGB[^1]
+###### Art. 216 Einführungsgesetz zum ZGB[^3]
 
-###### Art. 217 Verwaltungsrechtspflegegesetz[^2]
+###### Art. 217 Verwaltungsrechtspflegegesetz[^4]
 
 ## 4.3 Übergangsbestimmungen
 
@@ -2621,7 +2648,7 @@ wird mit Busse bestraft.
 
 <sup>1</sup> Dieses Gesetz tritt nach der Annahme durch das Volk am 1. Januar 2001 in Kraft.
 
-<sup>2</sup> Es ist im Amtsblatt zu veröffentlichen[^3] und in die kantonale Gesetzessammlung aufzunehmen.
+<sup>2</sup> Es ist im Amtsblatt zu veröffentlichen[^5] und in die kantonale Gesetzessammlung aufzunehmen.
 
 ## 4.5 Änderung vom 5. September 2005 \*
 
@@ -3030,6 +3057,9 @@ Abl. 2000, S. 1243
 | 08.11.2021 | 01.01.2022 | Art. 37 Abs. 1, d) | geändert | Abl. 2021, S. 2025, 2022, S. 349 |
 | 08.11.2021 | 01.01.2022 | Titel 4.8 | eingefügt | Abl. 2021, S. 2025, 2022, S. 349 |
 | 08.11.2021 | 01.01.2022 | Art. 240 | eingefügt | Abl. 2021, S. 2025, 2022, S. 349 |
+| 08.11.2021 | 01.01.2022 | Art. 37 Abs. 1, d) | geändert | Abl. 2021, S. 2025, Abl. 2022, S. 349 |
+| 08.11.2021 | 01.01.2022 | Titel 4.8 | eingefügt | Abl. 2021, S. 2025, Abl. 2022, S. 349 |
+| 08.11.2021 | 01.01.2022 | Art. 240 | eingefügt | Abl. 2021, S. 2025, Abl. 2022, S. 349 |
 | 11.09.2023 | 01.01.2024 | Art. 74a Abs. 1 | geändert | Abl. 2023, S. 1599, S. 2118 |
 | 11.09.2023 | 01.01.2024 | Art. 75 Abs. 1 | geändert | Abl. 2023, S. 1599, S. 2118 |
 | 11.09.2023 | 01.01.2024 | Art. 234 Abs. 1, b) | geändert | Abl. 2023, S. 1599, S. 2118 |
@@ -3062,6 +3092,21 @@ Abl. 2000, S. 1243
 | 14.05.2024 | 01.01.2025 | Art. 74a Abs. 2, 3. | eingefügt | Abl. 17.5.2024, S. 9 |
 | 05.05.2025 | 01.01.2025 | Art. 239 Abs. 1 | geändert | Abl. 9.5.2025, S. 10, Abl. 3.10.2025, S. 10 |
 | 05.05.2025 | 01.01.2025 | Art. 239 Abs. 3 | geändert | Abl. 9.5.2025, S. 10, Abl. 3.10.2025, S. 10 |
+| 15.12.2025 | 01.01.2026 | Art. 6 Abs. 1, a) | geändert | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| 15.12.2025 | 01.01.2026 | Art. 6 Abs. 1, g) | geändert | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| 15.12.2025 | 01.01.2026 | Art. 6 Abs. 1, h) | eingefügt | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| 15.12.2025 | 01.01.2026 | Art. 49 Abs. 2 | geändert | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| 15.12.2025 | 01.01.2026 | Art. 49 Abs. 3 | geändert | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| 15.12.2025 | 01.01.2026 | Art. 55 Abs. 2 | geändert | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| 15.12.2025 | 01.01.2026 | Art. 65 Abs. 3 | eingefügt | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| 15.12.2025 | 01.01.2026 | Art. 96 Abs. 1 | geändert | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| 15.12.2025 | 01.01.2026 | Art. 96 Abs. 2 | geändert | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| 15.12.2025 | 01.01.2026 | Art. 96 Abs. 3 | eingefügt | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| 15.12.2025 | 01.01.2026 | Art. 96 Abs. 4 | eingefügt | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| 15.12.2025 | 01.01.2026 | Art. 145 Abs. 3 | eingefügt | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| 15.12.2025 | 01.01.2026 | Art. 147 Abs. 1, e) | eingefügt | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| 15.12.2025 | 01.01.2026 | Titel 1.6.6a | eingefügt | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| 15.12.2025 | 01.01.2026 | Art. 171b | eingefügt | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -3077,8 +3122,11 @@ Abl. 2000, S. 1243
 | Art. 3b | 03.07.2006 | 01.01.2007 | eingefügt | Abl. 2006, S. 929, S. 1547 |
 | Art. 4 Abs. 4... | 05.09.2005 | 01.01.2006 | aufgehoben | Abl. 2005, S. 1157, S. 1710 |
 | Art. 5 Abs. 1, c) | 19.08.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1405, 1993 |
+| Art. 6 Abs. 1, a) | 15.12.2025 | 01.01.2026 | geändert | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
 | Art. 6 Abs. 1, b) | 05.12.2011 | 01.01.2013 | geändert | Abl. 2011, S. 1669, 2012, S. 382 |
 | Art. 6 Abs. 1, g) | 19.08.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1405, 1993 |
+| Art. 6 Abs. 1, g) | 15.12.2025 | 01.01.2026 | geändert | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| Art. 6 Abs. 1, h) | 15.12.2025 | 01.01.2026 | eingefügt | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
 | Art. 7 Abs. 3 | 17.09.2007 | 01.01.2008 | aufgehoben | Abl. 2007, S. 1383, 2008, S. 33 |
 | Art. 9 Abs. 3 | 15.09.2003 | 01.01.2004 | geändert | Abl. 2003, S. 1821, S. 1820 |
 | Art. 10 Abs. 3 | 21.11.2011 | 01.01.2013 | geändert | Abl. 2011, S. 1591, 2012, S. 320 |
@@ -3161,6 +3209,7 @@ Abl. 2000, S. 1243
 | Art. 37 Abs. 1, b) | 05.12.2011 | 01.01.2012 | geändert | Abl. 2011, S. 1669, 2012, S. 382 |
 | Art. 37 Abs. 1, c) | 05.12.2011 | 01.01.2012 | geändert | Abl. 2011, S. 1669, 2012, S. 382 |
 | Art. 37 Abs. 1, d) | 08.11.2021 | 01.01.2022 | geändert | Abl. 2021, S. 2025, 2022, S. 349 |
+| Art. 37 Abs. 1, d) | 08.11.2021 | 01.01.2022 | geändert | Abl. 2021, S. 2025, Abl. 2022, S. 349 |
 | Art. 37 Abs. 1, e) | 05.12.2011 | 01.01.2012 | aufgehoben | Abl. 2011, S. 1669, 2012, S. 382 |
 | Titel 1.2.2.5.1 | 05.09.2005 | 01.01.2006 | geändert | Abl. 2005, S. 1157, S. 1710 |
 | Art. 38 Abs. 1 | 16.03.2009 | 01.01.2010 | geändert | Abl. 2009, S. 442 |
@@ -3184,14 +3233,17 @@ Abl. 2000, S. 1243
 | Art. 46 | 27.10.2008 | 01.01.2009 | aufgehoben | Abl. 2009, S. 282, S. 283 |
 | Art. 48 Abs. 1, c) | 15.09.2003 | 01.01.2004 | eingefügt | Abl. 2003, S. 1821, S. 1820 |
 | Art. 49 Abs. 2 | 13.09.2021 | 01.01.2022 | geändert | Abl. 2021, S. 1704, Abl. 2022, S. 350 |
+| Art. 49 Abs. 2 | 15.12.2025 | 01.01.2026 | geändert | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
 | Art. 49 Abs. 2b | 15.09.2003 | 01.01.2004 | eingefügt | Abl. 2003, S. 1821, S. 1820 |
 | Art. 49 Abs. 2b | 05.12.2011 | 01.01.2012 | aufgehoben | Abl. 2011, S. 1669, 2012, S. 382 |
 | Art. 49 Abs. 3 | 13.09.2021 | 01.01.2022 | geändert | Abl. 2021, S. 1704, Abl. 2022, S. 350 |
+| Art. 49 Abs. 3 | 15.12.2025 | 01.01.2026 | geändert | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
 | Art. 50 Abs. 3 | 21.11.2011 | 01.01.2013 | geändert | Abl. 2011, S. 1591, 2012, S. 320 |
 | Titel 1.2.5.4 | 21.11.2011 | 01.01.2013 | geändert | Abl. 2011, S. 1591, 2012, S. 320 |
 | Art. 54 Abs. 1 | 21.11.2011 | 01.01.2013 | geändert | Abl. 2011, S. 1591, 2012, S. 320 |
 | Art. 55 Abs. 1, b) | 17.09.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1383, 2008, S. 33 |
 | Art. 55 Abs. 2 | 17.09.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1383, 2008, S. 33 |
+| Art. 55 Abs. 2 | 15.12.2025 | 01.01.2026 | geändert | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
 | Art. 57 Abs. 1, d) | 19.08.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1405, 1993 |
 | Art. 57 Abs. 2, b) | 19.08.2019 | 01.01.2020 | geändert | Abl. 2019, S. 1405, 1993 |
 | Art. 58 Abs. 4 | 12.03.2024 | 01.01.2025 | geändert | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
@@ -3202,6 +3254,7 @@ Abl. 2000, S. 1243
 | Art. 62 Abs. 1, k) | 05.12.2011 | 01.01.2012 | eingefügt | Abl. 2011, S. 1669, 2012, S. 382 |
 | Art. 62 Abs. 2 | 17.09.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1383, 2008, S. 33 |
 | Art. 65 Abs. 1, c) | 01.07.2019 | 01.01.2020 | geändert | Abl. 2019, S. 1135, S. 1734 |
+| Art. 65 Abs. 3 | 15.12.2025 | 01.01.2026 | eingefügt | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
 | Art. 65a | 01.07.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1135, S. 1734 |
 | Art. 65a Abs. 3 | 14.05.2024 | 01.01.2025 | geändert | Abl. 17.5.2024, S. 9 |
 | Art. 66 Abs. 1, a) | 05.07.2021 | 01.01.2022 | geändert | Abl. 2021, S. 1296, S. 2246 |
@@ -3267,6 +3320,10 @@ Abl. 2000, S. 1243
 | Art. 95b | 07.09.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 1531, S. 2242 |
 | Titel 1.4.2 | 07.09.2020 | 01.01.2021 | geändert | Abl. 2020, S. 1531, S. 2242 |
 | Art. 96 | 07.09.2020 | 01.01.2021 | totalrevidiert | Abl. 2020, S. 1531, S. 2242 |
+| Art. 96 Abs. 1 | 15.12.2025 | 01.01.2026 | geändert | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| Art. 96 Abs. 2 | 15.12.2025 | 01.01.2026 | geändert | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| Art. 96 Abs. 3 | 15.12.2025 | 01.01.2026 | eingefügt | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| Art. 96 Abs. 4 | 15.12.2025 | 01.01.2026 | eingefügt | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
 | Art. 97 | 17.09.2007 | 01.01.2008 | aufgehoben | Abl. 2007, S. 1383, 2008, S. 33 |
 | Art. 98 | 07.09.2020 | 01.01.2021 | totalrevidiert | Abl. 2020, S. 1531, S. 2242 |
 | Art. 99 | 07.09.2020 | 01.01.2021 | Titel geändert | Abl. 2020, S. 1531, S. 2242 |
@@ -3327,7 +3384,9 @@ Abl. 2000, S. 1243
 | Art. 144 Abs. 3 | 26.10.2015 | 01.01.2016 | geändert | Abl. 2015, S. 1505, 2016, S. 210 |
 | Art. 144a | 07.09.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 1531, S. 2242 |
 | Art. 145 Abs. 1, c) | 12.03.2024 | 01.01.2025 | geändert | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
+| Art. 145 Abs. 3 | 15.12.2025 | 01.01.2026 | eingefügt | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
 | Art. 147 Abs. 1, d) | 05.12.2011 | 01.01.2013 | eingefügt | Abl. 2011, S. 1669, 2012, S. 382 |
+| Art. 147 Abs. 1, e) | 15.12.2025 | 01.01.2026 | eingefügt | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
 | Art. 147 Abs. 3 | 17.09.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1383, 2008, S. 33 |
 | Art. 149 Abs. 2 | 01.07.2013 | 01.01.2014 | geändert | Abl. 2013, S. 956, S. 1870 |
 | Art. 150 Abs. 2 | 27.10.2008 | 01.01.2009 | geändert | Abl. 2009, S. 282, S. 283 |
@@ -3347,6 +3406,8 @@ Abl. 2000, S. 1243
 | Art. 169 | 05.12.2011 | 01.01.2012 | Titel geändert | Abl. 2011, S. 1669, 2012, S. 382 |
 | Art. 171 Abs. 1a | 27.10.2008 | 01.01.2009 | eingefügt | Abl. 2009, S. 282, S. 283 |
 | Art. 171a | 05.12.2011 | 01.01.2012 | eingefügt | Abl. 2011, S. 1669, 2012, S. 382 |
+| Titel 1.6.6a | 15.12.2025 | 01.01.2026 | eingefügt | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
+| Art. 171b | 15.12.2025 | 01.01.2026 | eingefügt | Abl. 19.12.2025, S. 12, Abl. 27.03.2026, S. 12 |
 | Art. 172 Abs. 2 | 15.09.2003 | 01.01.2004 | geändert | Abl. 2003, S. 1821, S. 1820 |
 | Art. 175 Abs. 2 | 19.08.2019 | 01.01.2020 | geändert | Abl. 2019, S. 1405, 1993 |
 | Art. 175 Abs. 3 | 05.12.2011 | 01.01.2012 | eingefügt | Abl. 2011, S. 1669, 2012, S. 382 |
@@ -3414,7 +3475,9 @@ Abl. 2000, S. 1243
 | Art. 239 Abs. 2 | 26.02.2020 | 01.01.2020 | geändert | Abl. 2020, S. 383 |
 | Art. 239 Abs. 3 | 05.05.2025 | 01.01.2025 | geändert | Abl. 9.5.2025, S. 10, Abl. 3.10.2025, S. 10 |
 | Titel 4.8 | 08.11.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 2025, 2022, S. 349 |
+| Titel 4.8 | 08.11.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 2025, Abl. 2022, S. 349 |
 | Art. 240 | 08.11.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 2025, 2022, S. 349 |
+| Art. 240 | 08.11.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 2025, Abl. 2022, S. 349 |
 | Art. 240 Abs. 2 | 11.09.2023 | 01.01.2024 | geändert | Abl. 2023, S. 1599, S. 2118 |
 | Art. 240 Abs. 3 | 11.09.2023 | 01.01.2024 | geändert | Abl. 2023, S. 1599, S. 2118 |
 | Art. 240 Abs. 4 | 11.09.2023 | 01.01.2024 | geändert | Abl. 2023, S. 1599, S. 2118 |
@@ -3422,6 +3485,8 @@ Abl. 2000, S. 1243
 | Art. 241 | 11.09.2023 | 01.01.2024 | eingefügt | Abl. 2023, S. 1599, S. 2118 |
 | Art. 242 | 11.09.2023 | 01.01.2024 | eingefügt | Abl. 2023, S. 1599, S. 2118 |
 
-[^1]: Gegenstandslos
-[^2]: Gegenstandslos
-[^3]: Amtsblatt 2000, S. 1243.
+[^1]: SR 951.31.
+[^2]: SR 951.31.
+[^3]: Gegenstandslos
+[^4]: Gegenstandslos
+[^5]: Amtsblatt 2000, S. 1243.
