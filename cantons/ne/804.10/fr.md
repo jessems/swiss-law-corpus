@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "804.10"
 title: "Règlement sur les produits thérapeutiques, les pharmacies et les drogueries"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250225/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11711"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les produits thérapeutiques, les pharmacies et les
 drogueries
 
 État au
-1er janvier 2025
+1er janvier 2026
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les médicaments et les dispositifs médicaux (loi sur les
@@ -215,16 +215,18 @@ gros
 Art. 12 1Les pharmacies publiques, les pharmacies d’institution et les
 drogueries doivent annoncer au ou à la pharmacien-ne cantonal-e leurs actes
 occasionnels de commerce de gros (art. 20, al. 2 et 4, OAMéd).
+2
+
 Les règles des bonnes pratiques de distribution (BPD) figurant à l’annexe 4, de
 l’OAMéd sont applicables.
-2
 
 3
 
 804.10
 Importation de
 Art. 13 1Tout-e professionnel-le autorisé-e par le département à remettre des
-médicaments prêts médicaments peut importer en petites quantités des médicaments nonà l'emploi non
+médicaments prêts
+médicaments peut importer en petites quantités des médicaments nonà l'emploi non
 autorisés selon les exigences de l'article 49, de l’OAMéd.
 autorisés
 2
@@ -286,10 +288,10 @@ prescrite doit en plus être répétée en toutes lettres.
 
 La durée du traitement prescrit ne doit pas dépasser 12 mois, sauf dans des
 cas exceptionnellement justifiés.
-Si le ou la médecin n’autorise pas la substitution d’un médicament original par
-un générique, il doit le mentionner clairement sur l’ordonnance.
 7
 
+Si le ou la médecin n’autorise pas la substitution d’un médicament original par
+un générique, il doit le mentionner clairement sur l’ordonnance.
 8
 
 Lorsque l'ordonnance est munie d'une signature électronique qualifiée, celle-ci
@@ -322,10 +324,10 @@ autorisation du département sont habilités à remettre les médicaments pour l
 
 Lors de la remise des médicaments pour la « contraception d'urgence », ils
 assurent un conseil personnalisé.
-L’autorisation du département est délivrée au centre de planification familiale à
-condition que :
 3
 
+L’autorisation du département est délivrée au centre de planification familiale à
+condition que :
 a) son personnel justifie d'une formation adéquate ;
 b) un médecin assure la surveillance de l'activité du centre ;
 c) il dispose d’un local agencé garantissant la confidentialité des conseils
@@ -352,11 +354,11 @@ d) les prescriptions d'utilisation ;
 e) les conditions de conservation ;
 f) la date de remise du médicament ;
 g) le numéro du livre d'ordonnances s’il y a lieu.
+4
+
 Les ordonnances ne sont restituées aux patient-e-s qu’après la remise des
 médicaments et dès lors que la date de la remise, le timbre de la pharmacie et
 le visa du ou de la pharmacien-ne y ont été apposés.
-4
-
 b) validation
 
 Art. 19 1Les pharmacien-ne-s sont tenu-e-s de valider les ordonnances avant
@@ -413,10 +415,10 @@ c) lorsqu'il ou elle constate une incompatibilité ou relève une interaction
 médicamenteuse notoire ou importante, voir une contre-indication ;
 d) lorsque l'ordonnance n'est pas clairement rédigée ou contient une anomalie ;
 e) lorsqu’il ou elle soupçonne être en présence d’une fausse ordonnance.
-En cas de fausse ordonnance, elle n’est pas exécutée et est transmise au
-pharmacien ou à la pharmacienne cantonal-e dans les plus brefs délais.
 2
 
+En cas de fausse ordonnance, elle n’est pas exécutée et est transmise au
+pharmacien ou à la pharmacienne cantonal-e dans les plus brefs délais.
 d) renouvellement
 
 Art. 21 1À l'exception d'une mention spécifique du médecin, la validité d'une
@@ -537,9 +539,10 @@ Seule une pharmacie publique est habilitée à présenter une telle requête (ar
 
 L'autorisation est délivrée par le département après inspection.
 
+4
+
 L’autorisation est limitée à cinq ans et peut être renouvelée sur la base d'une
 inspection, au moyen d'une demande préalable formulée six mois à l'avance.
-4
 
 Section 2 : Remise de médicaments non soumis à ordonnance
 Remise de
@@ -866,10 +869,10 @@ mutation survenue dans le personnel soumis à une autorisation de pratiquer.
 
 Il ou elle signale également les changements de nom ou d'adresse ainsi que
 toute modification significative de situations professionnelles.
-En cas de manquement à ce devoir d’annonce, le service est en droit de
-facturer des émoluments pour les démarches qu’il aura dû entreprendre.
 3
 
+En cas de manquement à ce devoir d’annonce, le service est en droit de
+facturer des émoluments pour les démarches qu’il aura dû entreprendre.
 Service de garde
 a) définition
 
@@ -909,20 +912,20 @@ Autorisations
 
 Art. 52 1Les pharmacies d'hôpitaux et de cliniques doivent être au bénéfice
 d'une autorisation d'exploitation délivrée par le département.
+2
+
 Toutes les autres institutions au sens de l’article 78, de la LS doivent être au
 bénéfice d’une autorisation du département de tenir une pharmacie d’institution.
 Elles ne sont autorisées à stocker que des médicaments attribués
 nominativement à leurs bénéficiaires.
-2
-
 3
 
 L'autorisation est octroyée sans limite de temps.
 
-Le service vérifie tous les cinq ans que les conditions de l’autorisation sont
-toujours remplies.
 4
 
+Le service vérifie tous les cinq ans que les conditions de l’autorisation sont
+toujours remplies.
 5
 
 Le ou la responsable doit annoncer immédiatement tout changement qui
@@ -999,9 +1002,9 @@ stockage
 
 Art. 55 1Toute personne autorisée à stocker des produits thérapeutiques doit
 répondre aux exigences de l’article 53, du présent règlement.
-Un système d’assurance qualité doit être mise en place.
-
 2
+
+Un système d’assurance qualité doit être mise en place.
 
 Procédure de
 qualité
@@ -1186,10 +1189,10 @@ le nom du ou des droguistes responsables.
 
 L'autorisation d'exploitation est intransmissible.
 
-L’autorisation d’exploitation et l’inspection y relative sont soumises à
-émoluments.
 3
 
+L’autorisation d’exploitation et l’inspection y relative sont soumises à
+émoluments.
 Durée de
 l’autorisation
 
@@ -1259,9 +1262,10 @@ pharmacienne cantonal-e, dans les quinze jours, toute mutation du personnel
 soumis à une autorisation de pratiquer. Il ou elle lui signale également les
 changements de nom ou d'adresse ainsi que toute modification significative de
 situations professionnelles.
+2
+
 En cas de manquement à ce devoir d’annonce, le service est en droit de
 facturer des émoluments pour les démarches qu’il aura dû effectuer lui- même.
-2
 
 CHAPITRE 5
 Dispositions particulières applicables au sang et autres produits
@@ -1313,9 +1317,10 @@ L'autorisation est limitée à cinq ans au maximum.
 
 Son renouvellement doit faire l'objet d'une demande préalable auprès du ou de
 la pharmacien-ne cantonal-e qui procédera à une nouvelle inspection.
+4
+
 L’autorisation, son renouvellement et les inspections y relatives sont soumis à
 émoluments.
-4
 
 CHAPITRE 6
 Dispositions particulières concernant l'utilisation des dispositifs
@@ -1488,8 +1493,8 @@ présenter un calendrier de mesures destiné à remédier aux écarts observés.
 3
 
 En cas de contestation, l'intéressé-e peut requérir une décision motivée
-susceptible de recours, au sens de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19795).
+susceptible de recours, au sens de la loi sur la procédure administrative (LPA),
+du 18 mars 20255).
 
 Section 3 : Inspections extraordinaires
 Principe
@@ -1501,7 +1506,6 @@ dispositions de la LPTh ou de ses ordonnances d'application.
 
 Si les soupçons se révèlent avérés, il peut prendre toutes mesures
 administratives visées par l'article 66, alinéas 2 et 3, de la LPTh. Il est en outre
-
 5)
 
 20
