@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Beschluss über die Pflegeheimliste"
 lang: "de"
-version: "2025-10-01"
-source: "https://www.lexfind.ch/tolv/256109/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 381.181
 
 Beschluss über die Pflegeheimliste*
-vom 20. Dezember 2011 (Stand 1. Oktober 2025)
+vom 20. Dezember 2011 (Stand 1. Januar 2026)
 
 Die Regierung des Kantons St.Gallen1
 erlässt
@@ -127,10 +127,12 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -189,6 +191,7 @@ nGS-Fundstelle
 2024-032
 2024-053
 2025-035
+2025-074
 
 Erlassdatum
 20.12.2011
@@ -220,6 +223,7 @@ Erlassdatum
 03.09.2024
 26.11.2024
 01.09.2025
+08.12.2025
 
 Vollzugsbeginn
 01.01.2012
@@ -251,10 +255,10 @@ Vollzugsbeginn
 01.10.2024
 01.01.2025
 01.10.2025
+01.01.2026
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -266,7 +270,6 @@ nGS-Fundstelle
 2015-036
 2015-048
 2016-011
-2016-066
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -275,7 +278,6 @@ Erlassdatum
 09.12.2014
 27.01.2015
 08.09.2015
-05.04.2016
 
 Vollzugsbeginn
 01.01.2012
@@ -283,11 +285,9 @@ Vollzugsbeginn
 01.02.2015
 01.03.2015
 01.09.2015
-01.05.2016
 
 Bestimmung
 Erlass
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -297,6 +297,7 @@ Anhang 1
 
 381.181
 Erlassdatum
+05.04.2016
 10.01.2017
 20.06.2017
 12.09.2017
@@ -320,10 +321,12 @@ Erlassdatum
 26.11.2024
 01.09.2025
 01.09.2025
+08.12.2025
 
 4
 
 Vollzugsbeginn
+01.05.2016
 01.02.2017
 01.07.2017
 01.10.2017
@@ -347,8 +350,10 @@ Vollzugsbeginn
 01.01.2025
 01.10.2025
 01.10.2025
+01.01.2026
 
 Bestimmung
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -372,6 +377,7 @@ Anhang 1
 Anhang 1
 Erlasstitel
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Inhalt geändert
@@ -395,10 +401,13 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2016-066
 2017-026
 2017-048
 2017-065
@@ -422,6 +431,7 @@ nGS-Fundstelle
 2024-053
 2025-035
 2025-035
+2025-074
 
 381.181
 Anhang
@@ -435,33 +445,33 @@ Name der Einrichtung
 1 Wahlkreis St.Gallen
 1.011
 Wohn- und Pflegezentrum Wiborada
-1.022
+1.021
 Gesundheits- und Seniorenzentrum AG
-1.033
+1.032
 Altersheim Abendruh
-1.044
+1.043
 …
-1.05 3
+1.05 2
 SanaFürstenland AG, Betagtenzentrum
 Schwalbe
-1.06 3
+1.06 2
 VitaTertia
-1.07 5
+1.07 4
 Altersheim Rotmonten
-1.08 6
+1.08 5
 Wohnen am Singenberg,
 Haus Singenberg
-1.09 3
+1.09 2
 Wohnen am Singenberg,
 Haus Bürgerspital
 1.10
 Alters- und Pflegeheim Hof Riedern
-1.113
+1.112
 Lindenhof Betreuen Pflegen Wohnen
-1.127
+1.126
 Notkerianum Betreuen Pflegen
 Wohnen
-1.138
+1.137
 Alterswohnheim Raphael
 1.14
 Alterszentrum am Schäflisberg
@@ -469,13 +479,13 @@ Alterszentrum am Schäflisberg
 Betagtenheim Halden
 1.16
 Evang. Pflegeheim Bruggen
-1.171
+1.178
 Evang. Pflegeheim Heiligkreuz
 1.18 9
 …
 1.19 9
 …
-1.20 3
+1.20 2
 Tertianum Am Spisertor
 
 1
@@ -498,8 +508,8 @@ Gossau
 …
 Gossau
 
-63
-25
+66
+26
 80
 …
 123
@@ -542,14 +552,14 @@ St.Gallen
 …
 64
 
-Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
-Geändert durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
+Geändert durch XXX. Nachtrag vom 8. Dezember 2025, nGS 2025-074.
 Geändert durch XXIX. Nachtrag vom 1. September 2025, nGS 2025-035.
 Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
+Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Aufgehoben durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 
 381.181
@@ -683,12 +693,12 @@ Lebensraum Gartenhof
 Altersheim Trüeterhof
 2.108
 Alters- und Pflegeheim Hächleren AG
-2.113
+2.119
 Pflegewohnheim Thal-Rheineck
 GHG Maurini
-2.12 9
+2.12 10
+2.1311
 HPV Rorschach
-2.1310
 
 1
 2
@@ -700,6 +710,7 @@ HPV Rorschach
 8
 9
 10
+11
 
 Standort
 
@@ -733,7 +744,7 @@ Rorschach
 56
 31
 49
-32
+42
 65
 16
 
@@ -745,6 +756,7 @@ Geändert durch XXIX. Nachtrag vom 1. September 2025, nGS 2025-035.
 Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
+Geändert durch XXX. Nachtrag vom 8. Dezember 2025, nGS 2025-074.
 Eingefügt durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
 Eingefügt durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 
@@ -783,6 +795,8 @@ Alters- und Pflegeheim Fahr
 Alters- und Pflegezentrum Zehntfeld
 3.149
 Verein RHYBOOT
+3.1510
+Pflegezentrum Blumenfeld
 
 1
 2
@@ -793,6 +807,7 @@ Verein RHYBOOT
 7
 8
 9
+10
 
 Standort
 
@@ -810,6 +825,7 @@ Rheineck
 St.Margrethen
 Widnau
 Altstätten
+Altstätten
 
 Aufgehoben durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
 Geändert durch XXIX. Nachtrag vom 1. September 2025, nGS 2025-035.
@@ -818,8 +834,9 @@ Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
 Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
 Geändert durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
-Geändert durch XXIV. Nachtrag vom 29. August 2023, nGS 2023-058.
+Geändert durch XXX. Nachtrag vom 8. Dezember 2025, nGS 2025-074.
 Eingefügt durch XVIII. Nachtrag vom 25. Mai 2021, nGS 2021-044.
+Eingefügt durch XXX. Nachtrag vom 8. Dezember 2025, nGS 2025-074.
 
 Plätze
 
@@ -835,8 +852,9 @@ Plätze
 24
 26
 85
-102
+110
 38
+19
 
 381.181
 Nr.
@@ -884,7 +902,7 @@ Trübbach/Grabs
 
 46
 107
-38
+37
 88
 70
 5
@@ -899,7 +917,7 @@ Sevelen
 1
 Geändert durch XXIX. Nachtrag vom 1. September 2025, nGS 2025-035.
 2
-Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
+Geändert durch XXX. Nachtrag vom 8. Dezember 2025, nGS 2025-074.
 3
 Geändert durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
 4
@@ -1024,8 +1042,8 @@ RaJoVita Pflegewohnung Porthof
 …
 6.08 7
 1
-RaJoVita Pflegezentrum Bühl
 6.09
+RaJoVita Pflegezentrum Bühl
 (einschliesslich Tagesstätte Grünfels)
 6.10
 RaJoVita Pflegezentrum Meienberg
