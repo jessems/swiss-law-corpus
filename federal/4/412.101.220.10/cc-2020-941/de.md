@@ -4,8 +4,8 @@ sr: "412.101.220.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/941"
 title: "Verordnung des SBFI vom 19. November 2020 über die berufliche Grundbildung Informatikerin/Informatiker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/941/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-941-20210101-de-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/941/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2020-941-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung<br>Informatikerin/Informatiker<br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 19. November 2020 (Stand am 1. Januar 2021)
+vom 19. November 2020 (Stand am 1. Januar 2026)
 
 | 88611 | Informatikerin EFZ / Informatiker EFZ Informaticienne CFC / Informaticien CFC Informatica AFC / Informatico AFC |
 |---|---|
@@ -195,7 +195,7 @@ Der Unterricht im Unterrichtsbereich «erweiterte Grundkompetenzen» umfasst fol
 
 <sup>4</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>5</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>5</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^5].
 
 <sup>6</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -213,7 +213,7 @@ Der Unterricht im Unterrichtsbereich «erweiterte Grundkompetenzen» umfasst fol
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^5] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^6] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -330,7 +330,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 
 - 5. die Präsentation und das Fachgespräch dauern gesamthaft höchstens eine Stunde.
 
-- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^8].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -439,7 +439,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 1. November 2013[^7] über die berufliche Grundbildung Informatikerin und Informatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 1. November 2013[^9] über die berufliche Grundbildung Informatikerin und Informatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -457,6 +457,8 @@ Diese Verordnung tritt am 1. Januar 2021 in Kraft.
 [^2]: SR 412.101
 [^3]: www.ict-berufsbildung.ch > Berufsbildung > ICT Competence Framework
 [^4]: SR 412.101.241
-[^5]: Der Bildungsplan vom 19. November 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^6]: SR 412.101.241
-[^7]: [AS 2013 5381]
+[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^6]: Der Bildungsplan vom 19. November 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^7]: SR 412.101.241
+[^8]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^9]: [AS 2013 5381]

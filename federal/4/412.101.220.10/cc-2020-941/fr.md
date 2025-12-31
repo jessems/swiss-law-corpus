@@ -4,8 +4,8 @@ sr: "412.101.220.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/941"
 title: "Ordonnance du SEFRI du 19 novembre 2020 sur la formation professionnelle initiale d'informaticienne / informaticien avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/941/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-941-20210101-fr-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/941/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-941-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale<br>d’informaticienne/informaticien<br>avec certificat fédéral de capacité (CFC)
 
-du 19 novembre 2020 (État le 1<sup>er</sup> janvier 2021)
+du 19 novembre 2020 (État le 1<sup>er</sup> janvier 2026)
 
 | 88611 | Informaticienne CFC / Informaticien CFC Informatikerin EFZ / Informatiker EFZ Informatica AFC / Informatico AFC |
 |---|---|
@@ -195,7 +195,7 @@ L’enseignement dans le domaine d’enseignement «compétences de base élargi
 
 <sup>4</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>5</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+<sup>5</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^4] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
 
 <sup>6</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -213,7 +213,7 @@ L’enseignement dans le domaine d’enseignement «compétences de base élargi
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^5] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^6] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -330,7 +330,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 
 - 5. la présentation et l’entretien professionnel durent en tout 1 heure au maximum.
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^7] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -439,7 +439,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI 1<sup>er</sup> novembre 2013 sur la formation professionnelle initiale d’informaticien avec certificat fédéral de capacité (CFC)<sup>[^7]</sup> est abrogée.
+L’ordonnance du SEFRI 1<sup>er</sup> novembre 2013 sur la formation professionnelle initiale d’informaticien avec certificat fédéral de capacité (CFC)<sup>[^9]</sup> est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -456,7 +456,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2021.
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: www.ict-formationprofessionnelle.ch > Formation professionnelle > ICT Competence Framework.
-[^4]: RS 412.101.241
-[^5]: Le plan de formation du 19 novembre 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^6]: RS 412.101.241
-[^7]: [RO 2013 5381]
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^5]: RS 412.101.241
+[^6]: Le plan de formation du 19 novembre 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^7]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^8]: RS 412.101.241
+[^9]: [RO 2013 5381]
