@@ -4,8 +4,8 @@ sr: "412.101.220.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/42"
 title: "Ordinanza della SEFRI del 20 dicembre 2006 sulla formazione professionale di base Disegnatrice-metalcostruttrice/Disegnatore-metalcostruttore con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/42/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2007-42-20240401-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/42/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2007-42-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Disegnatrice-metalcostruttrice/ <br>Disegnatore-metalcostruttore con <br>attestato federale di capacità (AFC)
 
-del 20 dicembre 2006 (Stato 1° aprile 2024)
+del 20 dicembre 2006 (Stato 1° gennaio 2026)
 
 | 64404 | Disegnatrice-metalcostruttrice AFC/ Disegnatore-metalcostruttore AFC |
 |---|---|
@@ -163,7 +163,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 # Sezione 6: Requisiti per gli operatori della formazione nell’azienda di tirocinio
 
@@ -231,7 +231,7 @@ Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati n
 - a. «lavoro di base» della durata da sette a otto ore. La documentazione dell’apprendimento può essere consultata come ausilio;
 - b. «lavoro pratico individuale» della durata da 24 a 80 ore. La documentazione dell’apprendimento può essere consultata come ausilio;
 - c. conoscenze professionali della durata da tre a quattro ore. L’esame è scritto.
-- d. cultura generale. Per l’esame finale nel campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 27 aprile 2006 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- d. cultura generale. Per l’esame finale nel campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 9 aprile 2025[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^11].
 
 ###### Art. 18 Superamento
 
@@ -296,7 +296,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità nel campo de
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^9] sulle commissioni. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^12] sulle commissioni. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -313,8 +313,8 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 27 novembre 1998[^10] concernente il tirocinio e l’esame finale di tirocinio per disegnatori-metalcostruttori;
-- b. il programma del 27 novembre 1998[^11] per l’insegnamento professionale dei disegnatori-metalcostruttori.
+- a. il regolamento del 27 novembre 1998[^13] concernente il tirocinio e l’esame finale di tirocinio per disegnatori-metalcostruttori;
+- b. il programma del 27 novembre 1998[^14] per l’insegnamento professionale dei disegnatori-metalcostruttori.
 
 <sup>2</sup> L’approvazione del regolamento del 1° dicembre 1998 concernente i corsi d’introduzione per disegnatori-metalcostruttori è revocata.
 
@@ -334,10 +334,13 @@ Sono abrogati:
 [^2]: RS 412.101
 [^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^4]: RS 822.115
-[^5]: Nuovo testo giusta il n. I 30 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: Nuovo testo giusta il n. II 30 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta la cifra I n. 30 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta la cifra II n. 30 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: RS 172.31
-[^10]: FF 1999 II 1232
-[^11]: FF 1999 II 1232
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: RS 412.101.241
+[^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^12]: RS 172.31
+[^13]: FF 1999 II 1232
+[^14]: FF 1999 II1232
