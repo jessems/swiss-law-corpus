@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau- und Verkehrsdirektion"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/253372/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Bau- und Verkehrsdirektion *
 (Organisationsverordnung BVD, OrV BVD)
-vom 18.10.1995 (Stand 01.01.2020)
+vom 18.10.1995 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 1b, Artikel 25 Absatz 2a, Artikel 25a Absatz 2
@@ -77,17 +77,15 @@ h * Amt für Grundstücke und Gebäude (AGG).
 Das Generalsekretariat und die Ämter werden nach Bedarf in Stäbe, Abteilungen, Unterabteilungen und Dienststellen gegliedert.
 3
 
-Das Tiefbauamt wird für die Erfüllung seiner Aufgaben in eine Zentralverwaltung und in dezentrale Oberingenieurkreise mit einer Dienststelle im Berner Jura gegliedert.
+Das Tiefbauamt wird für die Erfüllung seiner Aufgaben in eine Zentralverwaltung, in dezentrale Oberingenieurkreise mit einer Dienststelle im Berner Jura
+und in den Betrieb Nationalstrassen gegliedert. *
 Art. 3 Kommissionen
 1
 Der Bau- und Verkehrsdirektion sind die folgenden, durch die besondere Gesetzgebung eingesetzten ständigen Kommissionen zugeordnet: *
-a
-kantonale Fluglärmkommission,
-b
-kantonale Ölwehrkommission,
-c–f * …
 2
-Der Regierungsrat und die Bau- und Verkehrsdirektion können weitere, nichtständige beratende Kommissionen einsetzen. *
+
+Der Regierungsrat und die Bau- und Verkehrsdirektion können nichtständige
+beratende Kommissionen einsetzen. *
 3
 
 Die Direktion kann zur Bearbeitung bestimmter Fragen Fachleute beiziehen.
@@ -98,23 +96,24 @@ Art. 4 Direktorin oder Direktor
 Die Direktorin oder der Direktor führt die Direktion und entscheidet alle Fragen im Aufgabengebiet der Direktion, soweit die Entscheidungsbefugnis nicht
 durch die Gesetzgebung oder die Geschäftsordnung dem Generalsekretariat,
 einem Amt oder einer anderen Organisationseinheit übertragen ist.
-
-3
-
-152.221.191
-
 2
 
 Sie oder er erlässt eine Geschäftsordnung und regelt die Organisation der Direktion im einzelnen. Mögliche Regelungsgegenstände sind insbesondere:
 a
 b
 c
-d
-e
 
 die Gliederung der Ämter in Stäbe und Abteilungen;
 die Zuweisung der einzelnen Aufgaben an die Stäbe und Abteilungen;
 die Vertretungsbefugnisse und die Unterschriftsberechtigung;
+
+3
+
+152.221.191
+
+d
+e
+
 die Stellvertretung;
 die Information nach innen und aussen.
 3
@@ -147,26 +146,27 @@ Das Generalsekretariat
 a
 b
 c
+d
+
+e
 
 berät, unterstützt und entlastet die Direktorin oder den Direktor bei der Erfüllung der Aufgaben;
 befasst sich mit der Aufgabenplanung;
 koordiniert die amtsübergreifenden Tätigkeiten innerhalb der Direktion
 und weist die Geschäfte zu, welche keinem andern Amt übertragen sind,
 soweit es sie nicht selbst behandelt;
+vermittelt den Verkehr mit den Organen des Grossen Rates, dem Regierungsrat, der Staatskanzlei und den Direktionen sowie den Behörden des
+Bundes, der Kantone und der Gemeinden, soweit er nicht einem Amt
+übertragen ist;
+informiert die Öffentlichkeit in Zusammenarbeit mit den zuständigen
+kantonalen Stellen;
 
 152.221.191
 
 4
 
-d
-
-vermittelt den Verkehr mit den Organen des Grossen Rates, dem Regierungsrat, der Staatskanzlei und den Direktionen sowie den Behörden des
-Bundes, der Kantone und der Gemeinden, soweit er nicht einem Amt
-übertragen ist;
-e
-informiert die Öffentlichkeit in Zusammenarbeit mit den zuständigen
-kantonalen Stellen;
 f
+
 betreut und koordiniert das Finanz-, Rechnungs- und Personalwesen, die
 Organisation, die Zweisprachigkeit, die Informatik, das Controlling und
 andere Querschnittsaufgaben der Direktion;
@@ -202,11 +202,6 @@ c
 hat die Aufsicht im Gewässerschutz und in der Abfallwirtschaft;
 d
 untersucht die ober- und unterirdischen Gewässer;
-
-5
-
-152.221.191
-
 e * ermittelt und beurteilt Gewässergefährdungen und -verunreinigungen sowie belastete Standorte und trifft die erforderlichen Massnahmen;
 f
 prüft Projekte und behandelt Bewilligungs- und Beitragsgesuche;
@@ -214,7 +209,13 @@ g
 verwaltet den Wasser-, den Abwasser- und den Abfallfonds;
 h
 ist zuständig für die Belange der Wassernutzung und der Wasserversorgung;
+
+5
+
+152.221.191
+
 i
+
 behandelt geologische Fragen und beschafft die nötigen hydrogeologischen und hydrometrischen Grundlagen;
 k
 überwacht und reguliert die Wasserstände der Hauptflüsse und Seen des
@@ -246,15 +247,19 @@ f
 verfügt und vollzieht signalisations- und verkehrstechnische Massnahmen
 auf Kantonsstrassen,
 g * analysiert die Kantonsstrassen auf Unfallschwerpunkte und Gefahrenstellen hin und plant die Massnahmen,
+h * bezeichnet die für den Verkehrssicherheitsbereich verantwortliche Ansprechperson (Sicherheitsbeauftragte oder Sicherheitsbeauftragter gemäss Art. 6a Abs. 4 des Strassenverkehrsgesetzes vom 19. Dezember
+1958 [SVG]2)),
+i * verwaltet die Grundstücke in seinem Geschäftsbereich, schliesst im Namen des Kantons die damit verbundenen Verträge ab und vertritt den
+Kanton als Eigentümer.
+
+2)
+
+SR 741.01
 
 152.221.191
 
 6
 
-h * bezeichnet die für den Verkehrssicherheitsbereich verantwortliche Ansprechperson (Sicherheitsbeauftragte oder Sicherheitsbeauftragter gemäss Art. 6a Abs. 4 des Strassenverkehrsgesetzes vom 19. Dezember
-1958 [SVG]2)),
-i * verwaltet die Grundstücke in seinem Geschäftsbereich, schliesst im Namen des Kantons die damit verbundenen Verträge ab und vertritt den
-Kanton als Eigentümer.
 Art. 13 * Amt für öffentlichen Verkehr und Verkehrskoordination (AÖV)
 1
 Das Amt für öffentlichen Verkehr und Verkehrskoordination
@@ -289,20 +294,17 @@ d* …
 e
 erteilt Bewilligungen und Konzessionen für Nutzungen von unter kantonaler Hoheit stehenden Sachen, soweit nicht eine andere Organisationseinheit zuständig ist;
 f * ist zuständig für zentrale Beschaffungen von Facility Management-Leistungen für den Gebäudebetrieb und Büromobiliar;
-2)
-
-SR 741.01
-
-7
-
-152.221.191
-
 g * erteilt die Bewilligung zur Übertragung von herrenlosem Land zu
 Eigentum.
 Art. 15 * Prozessvertretung
 1
 Ämter mit eigenem Rechtsdienst vertreten die Direktion sowie den Regierungsrat im Geschäftsbereich der Bau- und Verkehrsdirektion vor kantonalen
 und eidgenössischen Verwaltungsjustizbehörden und Gerichten. *
+
+7
+
+152.221.191
+
 2
 
 Das Amt für Grundstücke und Gebäude vertritt die Direktion sowie den Regierungsrat in seinem Geschäftsbereich vor Schlichtungsbehörden. *
@@ -478,8 +480,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 geändert
 geändert
@@ -798,6 +800,10 @@ Beschluss
 23.10.2019
 23.10.2019
 23.10.2019
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
 
 10
 Inkrafttreten
@@ -806,6 +812,10 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Art. 10 Abs. 1, e
@@ -813,6 +823,10 @@ Art. 15 Abs. 1
 Art. 16 Abs. 1, b
 Art. 16 Abs. 1, c
 Anhang 1
+Art. 2 Abs. 3
+Art. 3 Abs. 1, a
+Art. 3 Abs. 1, b
+Art. 3 Abs. 2
 
 Änderung
 geändert
@@ -820,6 +834,10 @@ geändert
 geändert
 geändert
 Inhalt geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 
 BAG-Fundstelle
 19-057
@@ -827,6 +845,10 @@ BAG-Fundstelle
 19-057
 19-057
 19-057
+25-110
+25-110
+25-110
+25-110
 
 11
 
@@ -862,7 +884,10 @@ Art. 2 Abs. 1, d
 Art. 2 Abs. 1, e
 Art. 2 Abs. 1, g
 Art. 2 Abs. 1, h
+Art. 2 Abs. 3
 Art. 3 Abs. 1
+Art. 3 Abs. 1, a
+Art. 3 Abs. 1, b
 Art. 3 Abs. 1, c
 Art. 3 Abs. 1, d
 Art. 3 Abs. 1, e
@@ -871,11 +896,8 @@ Art. 3 Abs. 1, e1
 Art. 3 Abs. 1, f
 Art. 3 Abs. 1, f
 Art. 3 Abs. 2
+Art. 3 Abs. 2
 Art. 4 Abs. 4
-Art. 6
-Art. 6
-Art. 6 Abs. 1, g
-Art. 7
 
 Beschluss
 18.10.1995
@@ -906,7 +928,10 @@ Beschluss
 29.10.2008
 29.10.2014
 20.10.2004
+26.11.2025
 23.10.2019
+26.11.2025
+26.11.2025
 23.10.2019
 23.10.2019
 23.01.2013
@@ -915,11 +940,8 @@ Beschluss
 15.09.2010
 23.10.2019
 23.10.2019
+26.11.2025
 10.11.1999
-02.07.1997
-23.10.2019
-29.10.2014
-23.10.2019
 
 Inkrafttreten
 01.01.1996
@@ -950,7 +972,10 @@ Inkrafttreten
 01.01.2009
 01.01.2015
 01.01.2005
+01.01.2026
 01.01.2020
+01.01.2026
+01.01.2026
 01.01.2020
 01.01.2020
 01.04.2013
@@ -959,11 +984,8 @@ Inkrafttreten
 01.01.2011
 01.01.2020
 01.01.2020
+01.01.2026
 01.02.2000
-01.01.1998
-01.01.2020
-01.01.2015
-01.01.2020
 
 Änderung
 Erstfassung
@@ -995,6 +1017,9 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1003,11 +1028,8 @@ aufgehoben
 eingefügt
 aufgehoben
 geändert
-aufgehoben
 geändert
-Titel geändert
-eingefügt
-Titel geändert
+aufgehoben
 
 BAG-Fundstelle
 95-96
@@ -1038,7 +1060,10 @@ BAG-Fundstelle
 08-125
 14-100
 04-86
+25-110
 19-057
+25-110
+25-110
 19-057
 19-057
 13-10
@@ -1047,14 +1072,15 @@ BAG-Fundstelle
 10-70
 19-057
 19-057
+25-110
 00-1
-97-54
-19-057
-14-100
-19-057
 
 152.221.191
 Element
+Art. 6
+Art. 6
+Art. 6 Abs. 1, g
+Art. 7
 Art. 7 Abs. 1, b
 Art. 7 Abs. 1, c
 Art. 7 Abs. 1, c
@@ -1096,13 +1122,13 @@ Art. 14 Abs. 1, d
 Art. 14 Abs. 1, f
 Art. 14 Abs. 1, f
 Art. 14 Abs. 1, g
-Art. 15
-Art. 15 Abs. 1
-Art. 15 Abs. 2
-Art. 16 Abs. 1, b
 
 12
 Beschluss
+02.07.1997
+23.10.2019
+29.10.2014
+23.10.2019
 17.12.2003
 17.12.2003
 23.10.2019
@@ -1144,12 +1170,12 @@ Beschluss
 05.11.2014
 17.02.2016
 17.02.2016
-26.10.2005
-23.10.2019
-18.01.2017
-02.07.1997
 
 Inkrafttreten
+01.01.1998
+01.01.2020
+01.01.2015
+01.01.2020
 01.03.2004
 01.03.2004
 01.01.2020
@@ -1191,12 +1217,12 @@ Inkrafttreten
 01.01.2015
 01.04.2016
 01.04.2016
-01.01.2006
-01.01.2020
-01.03.2017
-01.01.1998
 
 Änderung
+geändert
+Titel geändert
+eingefügt
+Titel geändert
 geändert
 geändert
 geändert
@@ -1238,12 +1264,12 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
-geändert
-geändert
-eingefügt
-geändert
 
 BAG-Fundstelle
+97-54
+19-057
+14-100
+19-057
 04-4
 04-4
 19-057
@@ -1285,13 +1311,13 @@ BAG-Fundstelle
 14-109
 16-019
 16-019
-05-129
-19-057
-17-004
-97-54
 
 13
 Element
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 16 Abs. 1, b
 Art. 16 Abs. 1, b
 Art. 16 Abs. 1, c
 Art. 16 Abs. 1, c
@@ -1300,6 +1326,10 @@ Anhang 1
 
 152.221.191
 Beschluss
+26.10.2005
+23.10.2019
+18.01.2017
+02.07.1997
 23.10.2019
 29.10.2008
 23.10.2019
@@ -1307,6 +1337,10 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.01.2006
+01.01.2020
+01.03.2017
+01.01.1998
 01.01.2020
 01.01.2009
 01.01.2020
@@ -1316,11 +1350,19 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+05-129
+19-057
+17-004
+97-54
 19-057
 08-125
 19-057
