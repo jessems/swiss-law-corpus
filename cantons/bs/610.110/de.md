@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.110"
 title: "Verordnung zum Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/253980/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258836/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4572"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Finanzordnung
 
 Verordnung zum Gesetz über den kantonalen Finanzhaushalt
 (Finanzhaushaltverordnung)
-Vom 22. Mai 2012 (Stand 1. Januar 2025)
+Vom 22. Mai 2012 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 14. März
 2012 1),
@@ -576,7 +576,9 @@ g) *
 die Bildung von Rückstellungen für wesentliche, zusätzliche künftige NFA-Zahlungen
 aufgrund ausserordentlicher, einmaliger Steuererträge,
 h) *
-die Bewertung aller Positionen des Finanzvermögens zu Verkehrswerten und aller Positionen des Verwaltungsvermögens zu Anschaffungswerten gemäss § 44 des Finanzhaushaltgesetzes.
+die Bewertung aller Positionen des Finanzvermögens zu Verkehrswerten und aller Positionen des Verwaltungsvermögens zu Anschaffungswerten gemäss § 44 des Finanzhaushaltgesetzes,
+i) *
+die bilanzielle Erfassung des operativen Leasings.
 
 § 33
 
@@ -1185,6 +1187,26 @@ Inhalt geändert
 
 KB 21.06.2025
 
+27.01.2026
+
+01.01.2026
+
+§ 32 Abs. 1, lit. i)
+
+eingefügt
+
+KB 31.01.2026
+
+27.01.2026
+
+01.01.2026
+
+Anhang 610.110
+
+Inhalt geändert
+
+KB 31.01.2026
+
 14
 
 610.110
@@ -1272,6 +1294,16 @@ eingefügt
 
 KB 05.02.2022
 
+§ 32 Abs. 1, lit. i)
+
+27.01.2026
+
+01.01.2026
+
+eingefügt
+
+KB 31.01.2026
+
 § 37 Abs. 1, lit. b)
 
 04.11.2014
@@ -1332,6 +1364,16 @@ Inhalt geändert
 
 KB 21.06.2025
 
+Anhang 610.110
+
+27.01.2026
+
+01.01.2026
+
+Inhalt geändert
+
+KB 31.01.2026
+
 15
 
 Anhang 610.110
@@ -1357,8 +1399,8 @@ Presentation of Financial Statements
 2017
 
 Generelle Abweichung: Die konsolidierte
-Rechnung des Kantons Basel-Stadt ist Für die politischen Gremien ist die Stammhausnach den Grundsätzen der IPSAS erstellt, rechnung die „Hauptrechnung“, daher wird diese
-enthält im Anhang jedoch nur eine Aus- mit einem vollständigen Anhang erstellt.
+Rechnung des Kantons Basel-Stadt ist Für die politischen Gremien ist die Stammhausnach den Grundsätzen der IPSAS erstellt, rechnung die «Hauptrechnung», daher wird
+enthält im Anhang jedoch nur eine Aus- diese mit einem vollständigen Anhang erstellt.
 wahl der verlangten Offenlegungen.
 
 IPSAS 2
@@ -1408,16 +1450,12 @@ IPSAS 6 wurde ersetzt durch IPSAS 34,
 IPSAS 35 und IPSAS 38. IPSAS 6 ist nicht mehr
 anwendbar und wurde entfernt.
 
-1)
-
-Fassung vom 17. Juni 2025, rückwirkend in Kraft seit 1. Januar 2025 (KB 21.06.2025)
-
+1) Fassung vom 27. Januar 2026, rückwirkend in Kraft seit 1. Januar 2026 (KB 31.01.2026)
 2)
+3)
 
 Die Bezeichnungen werden in der englischen Originalsprache geführt, da keine offizielle deutsche Übersetzung besteht. Die Standards können unter www.ipsasb.org eingesehen werden.
-Die in der Spalte aufgeführten Jahreszahlen entsprechen dem gegenwärtigen Stand der Umsetzung der einzelnen IPSAS im Kanton Basel-Stadt. Sie entsprechen zum Zeitpunkt der Überarbeitung dem letzten Publikationsdatum („Effective Date“).
-
-3)
+Die in der Spalte aufgeführten Jahreszahlen entsprechen dem gegenwärtigen Stand der Umsetzung der einzelnen IPSAS im Kanton Basel-Stadt. Sie entsprechen zum Zeitpunkt der Überarbeitung dem letzten Publikationsdatum («Effective Date»).
 
 1
 
@@ -1523,6 +1561,8 @@ and Presentation (Finanzinstrumente: Offenlegung und Darstellung)
 
 keine
 
+IPSAS 13 wurde ersetzt durch IPSAS 43.
+
 IPSAS 15 wurde ersetzt durch IPSAS 28 bis 30.
 IPSAS 15 ist nicht mehr anwendbar und wurde
 entfernt.
@@ -1624,7 +1664,8 @@ keine
 
 IPSAS 21
 
-Impairment of Non-Cash-Generating Assets (Dauernde Wertminderung von nicht Einnahmen generierenden Vermögenswerten)
+Impairment of Non-Cash-Generating Assets (Wertminderung nicht
+zahlungsmittelgenerierender Vermögenswerte)
 
 2017
 
@@ -1637,7 +1678,7 @@ about the General Government Sector (Ausweis von Finanzinformationen über den a
 
 2016
 
-Keine Anwendung vorgesehen. Anwendung nicht bindend
+Keine Anwendung vorgesehen. Anwendung nicht bindend.
 
 Abweichung
 
@@ -1658,11 +1699,15 @@ Transferzahlungen])
 Erklärung
 
 Die periodischen Steuererträge werden erst im
-dem Steuerjahr folgenden Jahr verbucht. Bei
-Basel-Stadt fallen Veranlagungs- und Bezugsperiode ins Jahr nach Eintritt des steuerbaren
-Ereignisses (Steuerperiode). Aus diesem Grund
-werden die Steuererträge erst im dem Steuerjahr
-folgenden Jahr fällig. Diese Methode wird konsequent auf alle periodischen Steuern angewandt. Die im Rahmen der Abgrenzungen geschätzten Beträge basieren auf objektiven Faktoren. Der Schätzungsalgorithmus ist dokumentiert.
+dem Steuerjahr folgenden Jahr verbucht. Beim
+Kanton Basel-Stadt fallen Veranlagungs- und
+Bezugsperiode ins Jahr nach Eintritt des steuerbaren Ereignisses (Steuerperiode). Aus diesem
+Grund werden die Steuererträge erst im dem
+Steuerjahr folgenden Jahr fällig. Diese Methode
+wird konsequent auf alle periodischen Steuern
+angewandt. Die im Rahmen der Abgrenzungen
+geschätzten Beträge basieren auf objektiven
+Faktoren. Der Schätzungsalgorithmus ist dokumentiert.
 
 4
 
@@ -1684,9 +1729,11 @@ Abweichung zu IPSAS 23.61: Die Transfererträge aus der eidgenössischen Ergänz
 Kassaprinzip verbucht.
 
 Die eidgenössische Ergänzungssteuer ist eine
-Bundessteuer, die erst 15 Monate (bei Erstanwendung 18 Monate) nach dem steuerbaren Ereignis fällig wird. Bei Basel-Stadt werden die
-Transfererträge aus der eidgenössischen Ergänzungssteuer im Jahr nach Eintritt des steuerbaren Ereignisses (Steuerperiode) verbucht. Damit
-wird die gleiche Praxis wie bei den periodischen kantonalen Steuereinnahmen angewendet.
+Bundessteuer, die erst 15 Monate (bei Erstanwendung 18 Monate) nach dem steuerbaren Ereignis fällig wird. Beim Kanton Basel-Stadt
+werden die Transfererträge aus der eidgenössischen Ergänzungssteuer im Jahr nach Eintritt
+des steuerbaren Ereignisses (Steuerperiode) verbucht. Damit wird die gleiche Praxis wie bei
+den periodischen kantonalen Steuereinnahmen
+angewendet.
 
 IPSAS 24
 
@@ -1694,10 +1741,14 @@ Presentation of Budget Information
 in Financial Statements (Darstellung
 von Budget Informationen in Jahresabschlüssen)
 
+2016
+
+keine
+
 IPSAS 25
 
 Employee Benefits (Leistungen an
-Arbeitnehmer)
+Arbeitnehmende)
 
 2010
 
@@ -1742,10 +1793,6 @@ keine
 IPSAS 28 bis 30 haben IPSAS 15 ersetzt.
 IPSAS 29 wurde ersetzt durch IPSAS 41.
 
-2016
-
-keine
-
 IPSAS 25 wurde ersetzt durch IPSAS 39.
 IPSAS 25 ist nicht mehr anwendbar und wurde
 entfernt.
@@ -1788,7 +1835,7 @@ keine
 IPSAS 32
 
 Service Concession Arrangements:
-Grantor (Dienstleistungskonzessionsvereinbarungen: Konzessionsgeber)
+Grantor (Dienstleistungskonzessionsvereinbarungen: Konzessionsgebende)
 
 2016
 
@@ -1883,18 +1930,12 @@ Erklärung
 keine
 
 IPSAS 38 hat IPSAS 6 bis 8 teilweise ersetzt.
-IPSAS 39 hat IPSAS 25 ersetzt. Die Pensionskasse (PKBS) legt eine Swiss GAAP FER-konforme Rechnung vor. Die Zahlen in der Bilanz
-des Kantons stimmen somit mit den Zahlen der
-Pensionskasse überein, da beide in diesem Bereich Swiss GAAP FER anwenden (die gleiche
-Über- oder Unterdeckung wird kommuniziert).
-Es werden keine Rückstellungen auf Basis von
-dynamischen Berechnungen vorgenommen, da
-der Aufwand den Nutzen nicht rechtfertigt.
+IPSAS 39 hat IPSAS 25 ersetzt.
 
 IPSAS 39
 
 Employee Benefits (Leistungen an
-Arbeitnehmer)
+Arbeitnehmende)
 
 2016
 
@@ -1910,6 +1951,16 @@ Public Sector Combinations (Zusammenschlüsse im öffentlichen Sektor)
 2017
 
 keine
+
+Die Pensionskasse (PKBS) legt eine Swiss
+GAAP FER-konforme Rechnung vor. Die Zahlen in der Bilanz des Kantons stimmen somit mit
+den Zahlen der Pensionskasse überein, da beide
+in diesem Bereich Swiss GAAP FER anwenden
+(die gleiche Über- oder Unterdeckung wird kommuniziert).
+Es werden keine Rückstellungen auf Basis von
+dynamischen Berechnungen vorgenommen, da
+der Aufwand den Nutzen nicht rechtfertigt.
+
 IPSAS 41 hat IPSAS 29 ersetzt.
 
 IPSAS 41
@@ -1918,19 +1969,12 @@ Financial Instruments (Finanzinstrumente)
 
 2021
 
-IPSAS 42
-
-Social Benefits (Sozialleistungen)
-
-2022
-
 Die unter IPSAS 41 fallenden Bilanzpositionen
 des Finanzvermögens werden zum VerkehrsAbweichung zu IPSAS 41: Die Bewer- wert, diejenigen des Verwaltungsvermögens
 tungsgrundsätze richten sich nach dem Fi- zum Anschaffungswert abzüglich Abschreibunnanzhaushaltgesetz.
 gen oder – wenn tiefer liegend – zum Verkehrswert bewertet. Bei einigen Bilanzpositionen gibt
 IPSAS 41 eine andere Bewertungsmethode vor,
 was zu Abweichungen zum Finanzhaushaltgesetz führen würde.
-keine
 
 7
 
@@ -1942,18 +1986,46 @@ Standard
 
 Bezeichnung 2)
 
+IPSAS 42
+
+Social Benefits (Sozialleistungen)
+
+Stand 3)
+2022
+
+Abweichung
+
+Erklärung
+
+keine
+IPSAS 43 hat IPSAS 13 ersetzt.
+Unter IPSAS 43 werden Anmieten und weitere,
+bisher in der Erfolgsrechnung verbuchte LeaIPSAS 43 wird nicht angewendet. Die sings in der Anlagebuchhaltung als NutzungsVerbuchung erfolgt weiterhin nach den rechte aktiviert und die entsprechenden Verbindbisherigen Regeln.
+lichkeiten passiviert. Der Kanton Basel-Stadt erfasst die Leasingraten des operativen Leasings
+weiterhin im Sach- und Betriebsaufwand. Die
+Leasingverpflichtungen werden im Anhang ausgewiesen.
+
+IPSAS 43
+
+Leasing
+
+2025
+
+IPSAS 44
+
+Zur Veräusserung gehaltene langfristige Vermögenswerte und aufgegebene Geschäftsbereiche
+
+2025
+
+keine
+
 Swiss
 GAAP FER
 16
 
 Vorsorgeverpflichtungen
 
-Stand 3)
 2010
-
-Abweichung
-
-Erklärung
 
 keine
 
