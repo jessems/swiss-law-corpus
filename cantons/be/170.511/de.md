@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.511"
 title: "Direktionsverordnung über den Finanzhaushalt der Gemeinden"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/253741/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22101"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Direktionsverordnung
 über den Finanzhaushalt der Gemeinden (FHDV)
-vom 23.02.2005 (Stand 01.07.2019)
+vom 23.02.2005 (Stand 01.01.2026)
 
 Die Justiz-, Gemeinde- und Kirchendirektion des Kantons Bern,
 gestützt auf Artikel 161 des Gemeindegesetzes vom 16. März 1998 (GG) 1) und
@@ -387,27 +387,22 @@ Art. 24 Tabelle «Ergebnisse der Finanzplanung»
 Die Tabelle «Ergebnisse der Finanzplanung» stellt die Entwicklung für das
 Basisjahr und die Prognoseperiode von mindestens folgenden Werten dar: *
 a * Bilanzüberschuss oder Bilanzfehlbetrag,
-b * Reserven,
-c * Bilanzüberschuss oder Bilanzfehlbetrag einschliesslich zusätzliche
-Abschreibungen,
+b–c *
+…
 d * Jahresergebnis (Allgemeiner Haushalt),
-e * Einlage in finanzpolitische Reserve oder Entnahme aus finanzpolitischer
-Reserve,
-
-170.511
-
-8
-
-f*
-
-Jahresergebnis vor Einlage in finanzpolitische Reserve oder Entnahme
-aus finanzpolitischer Reserve,
+e–f * …
 g * Steuerertrag Natürliche Personen,
 h * Steuerertrag Juristische Personen,
 i * Bruttoschulden,
 k * Nettoinvestitionen (Allgemeiner Haushalt).
+
+170.511
 2
+
+8
+
 Sie enthält zudem folgende Kennzahlen: *
+
 a
 b
 c
@@ -442,16 +437,15 @@ b * die Bilanz keinen Bilanzfehlbetrag aufweist und
 c
 der Gemeinderat während der nächsten fünf Jahre keine Investitionen
 ausserhalb seiner Ausgabenkompetenz plant.
+2
+Plant eine Kleinstkörperschaft in den nächsten fünf Jahren Investitionen, welche die Finanzkompetenz des Gemeinderates überschreiten, oder weist sie
+einen Bilanzfehlbetrag auf, muss sie einen einfachen Finanzplan in Tabellenform erstellen. Dieser muss vom zuständigen Organ beschlossen werden und
+besteht wenigstens aus Vorbericht, Prognose der Erfolgsrechnung und Folgekostentabelle der Investitionen. *
 
 9
 
 170.511
 
-2
-
-Plant eine Kleinstkörperschaft in den nächsten fünf Jahren Investitionen, welche die Finanzkompetenz des Gemeinderates überschreiten, oder weist sie
-einen Bilanzfehlbetrag auf, muss sie einen einfachen Finanzplan in Tabellenform erstellen. Dieser muss vom zuständigen Organ beschlossen werden und
-besteht wenigstens aus Vorbericht, Prognose der Erfolgsrechnung und Folgekostentabelle der Investitionen. *
 Art. 28 Finanzplan mit Sanierungsmassnahmen
 1
 Der Finanzplan mit Sanierungsmassnahmen enthält zusätzlich zu den Finanzplanunterlagen eine tabellarische Beilage zum Vorbericht, bezeichnet als
@@ -487,14 +481,13 @@ bei Einwohner- und gemischten Gemeinden zusätzlich die Übersicht über
 das Budget.
 2
 Diese Vorgaben gelten nicht für Gemeinden, die ganz oder teilweise nach einem wirkungsorientierten Steuerungsmodell geführt werden; diese beschliessen ihr Budget oder Teile davon als Produktbudget.
+3
+
+Das Budget ist jeweils vergleichend mit den Daten des Budgets des laufenden Jahres und der Jahresrechnung des Vorjahres darzustellen.
 
 170.511
 
 10
-
-3
-
-Das Budget ist jeweils vergleichend mit den Daten des Budgets des laufenden Jahres und der Jahresrechnung des Vorjahres darzustellen.
 
 5 Jahresrechnung *
 Art. 30 * Positionen und Reihenfolge
@@ -529,14 +522,14 @@ b–c *
 …
 d * Zusammenzüge von Erfolgsrechnung (sofern nur eine Funktion geführt
 wird), Investitionsrechnung und Bilanz.
+Art. 32 Aufbewahrung
+1
+Die gebundene oder geheftete Jahresrechnung ist dauernd und gesichert gemäss Absatz 3 aufzubewahren. *
 
 11
 
 170.511
 
-Art. 32 Aufbewahrung
-1
-Die gebundene oder geheftete Jahresrechnung ist dauernd und gesichert gemäss Absatz 3 aufzubewahren. *
 2
 
 Die übrigen Buchhaltungsunterlagen (wie Belege, Kontenblätter, Journale, Inventare, Verzeichnisse und Hilfsbücher), Einnahmekontrollen, Bezugslisten,
@@ -572,16 +565,12 @@ Art. 32c *
 1
 Das Regelwerk für die Rechnungslegung ist das Harmonisierte Rechnungslegungsmodell 2 (HRM2).
 2
-3
 
 Abweichungen von HRM2 sind im Anhang zur Jahresrechnung auszuweisen.
 
+3
+
 Das Amt für Gemeinden und Raumordnung (AGR) erstellt eine Liste der Abweichungen der bernischen Gesetzgebung von HRM2 sowie eine Musterformulierung für die Aufnahme in die Jahresrechnung.
-
-170.511
-
-12
-
 Art. 32d *
 3. Grundsätze der Bilanzierung und Bewertung
 1
@@ -593,6 +582,10 @@ b
 die Aktivierungsgrenzen gemäss Artikel 79a GV und
 die Neubewertung der Arten des Finanzvermögens gemäss Anhang 1
 GV.
+
+170.511
+
+12
 
 Art. 32e *
 4. Eigenkapitalnachweis
@@ -643,10 +636,6 @@ den Stand der Rückstellungen am Ende des laufenden Jahres in Franken,
 den Kommentar zur Veränderung der Rückstellung und
 die Begründung des Weiterbestandes der Rückstellung.
 
-13
-
-170.511
-
 Art. 32g *
 6. Beteiligungsspiegel
 1
@@ -656,7 +645,13 @@ b
 
 die gemeindeeigenen Unternehmen (Anstalten) gemäss Artikel 64 GG,
 Beteiligungen an öffentlich-rechtlichen Organisationen der interkommunalen Zusammenarbeit (Gemeindeverbände, Anstalten usw.),
+
+13
+
+170.511
+
 c
+
 Mitgliedschaften in und Beteiligungen an juristischen Personen des Privatrechts,
 d
 Mitgliedschaften in einfachen Gesellschaften, Kollektiv- und Kommanditgesellschaften und
@@ -695,29 +690,29 @@ Art. 32h *
 1
 Der Gewährleistungsspiegel umfasst insbesondere
 a
-b
 
 Eventualverpflichtungen, bei denen die Gemeinde zugunsten Dritter eine
 Verpflichtung eingeht, insbesondere Bürgschaften, Garantieverpflichtungen und Defizitgarantien, sowie
+b
 sonstige Sachverhalte mit Eventualcharakter, falls diese nicht als Rückstellungen verbucht sind.
-
-170.511
 2
-
+Der Gewährleistungsspiegel enthält pro Verbindlichkeit
 a
 b
 c
 d
-e
 
-14
-
-Der Gewährleistungsspiegel enthält pro Verbindlichkeit
 die Namen der Empfängerinnen und Empfänger, der Vertragspartnerin
 oder des Vertragspartners,
 die Bezeichnung der Rechtsbeziehung,
 die Zahlungsströme im Rechnungsjahr zwischen Gemeinde und Empfängerinnen und Empfängern,
 die Angaben zu den mit der Gewährleistung gesicherten Leistungen (Betrag) sowie
+
+170.511
+e
+
+14
+
 andere zusätzliche Angaben.
 
 Art. 32i *
@@ -768,10 +763,6 @@ die Verpflichtungskreditkontrolle,
 die Nachkredittabelle und
 weitere massgebende Angaben.
 
-15
-
-170.511
-
 6 Konsolidierung *
 Art. 33 * Grundsatz
 1
@@ -785,6 +776,11 @@ Vollkonsolidierung.
 
 Die freiwillige Konsolidierung nach Artikel 95 Absatz 3 GV kann nach der
 Equity-Methode oder nach der Methode der Vollkonsolidierung erfolgen.
+
+15
+
+170.511
+
 4
 
 Die nachfolgenden Bestimmungen gelten für die Konsolidierung nach den Absätzen 2 und 3.
@@ -829,14 +825,13 @@ Art. 37–39 *
 Art. 40 * Beschlüsse
 1
 Das zuständige Organ der Gemeinde beschliesst über das konsolidierte Budget und die konsolidierte Jahresrechnung.
+Art. 41 * Art und Umfang der Konsolidierung
+1
+Über Art und Umfang der Konsolidierung ist in den Vorberichten zu orientieren.
 
 170.511
 
 16
-
-Art. 41 * Art und Umfang der Konsolidierung
-1
-Über Art und Umfang der Konsolidierung ist in den Vorberichten zu orientieren.
 
 7 Rechnungsprüfung
 Art. 42 Rechnungsprüfungskurs
@@ -870,15 +865,15 @@ Art. 45 Prüfungsplanung
 Mit Ausnahme der Kleinstkörperschaften (Art. 64a Abs. 2 GV) ist in allen
 gemeinderechtlichen Körperschaften eine Jahres- und Mehrjahresplanung der
 Rechnungsprüfungstätigkeiten zu erstellen und laufend, mindestens aber jährlich, nachzuführen.
+Art. 46 Bestätigungsbericht
+1
+Der Bestätigungsbericht hat dem amtlichen Formular zu entsprechen. Vom
+Normalwortlaut des Bestätigungsberichts darf nur in begründeten Fällen abgewichen werden.
 
 17
 
 170.511
 
-Art. 46 Bestätigungsbericht
-1
-Der Bestätigungsbericht hat dem amtlichen Formular zu entsprechen. Vom
-Normalwortlaut des Bestätigungsberichts darf nur in begründeten Fällen abgewichen werden.
 2
 
 Ausserhalb des Bestätigungsberichts kann das Rechnungsprüfungsorgan
@@ -919,30 +914,27 @@ e
 Bestätigung über die Durchführung der Zwischenrevision,
 f
 Bestätigung über die Durchführung der Revision und Erstellung des Bestätigungsberichts,
-g * Angabe zusätzlicher Abschreibungen einschliesslich Höhe ordentlicher
-Abschreibungen und Nettoinvestitionen für die Berechnung,
+g* …
 h * Bestand Bilanzüberschuss, bzw. Bilanzfehlbetrag,
 i
 Bestand der Vorschüsse Spezialfinanzierung,
 k * Entnahmen aus den Spezialfinanzierungen nach Artikel 85a Absatz 5 GV,
+l * Bescheinigung des Beschlusses der Jahresrechnung durch das zuständige Organ,
+m * Bemerkungen und
+n * Unterschrift des Gemeinderats und des Rechnungsprüfungsorgans.
 
 170.511
 
 18
 
-l*
-
-Bescheinigung des Beschlusses der Jahresrechnung durch das zuständige Organ,
-m * Bemerkungen und
-n * Unterschrift des Gemeinderats und des Rechnungsprüfungsorgans.
 2
+
 Die Bescheinigung der Gesamtkirchgemeinden und Kirchgemeinden enthält
 zusätzlich verschiedene Positionen aus der Jahresrechnung. *
 3
 
 Die Bescheinigung der übrigen gemeinderechtlichen Körperschaften enthält
-die Punkte gemäss Absatz 1, jedoch anstelle der Angaben gemäss Buchstabe
-g Aussagen zur Finanzplanung. *
+die Punkte gemäss Absatz 1 und Aussagen zur Finanzplanung. *
 4
 
 Die Bescheinigung erfolgt mit dem amtlichen Formular des AGR. *
@@ -1814,6 +1806,14 @@ Beschluss
 21.05.2019
 21.05.2019
 21.05.2019
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
+13.11.2024
 
 170.511
 Inkrafttreten
@@ -1833,6 +1833,14 @@ Inkrafttreten
 01.07.2019
 01.07.2019
 01.07.2019
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Art. 24 Abs. 1, d
@@ -1851,6 +1859,14 @@ Anhang 1
 Anhang 2
 Anhang 3
 Anhang 4
+Art. 24 Abs. 1, b
+Art. 24 Abs. 1, c
+Art. 24 Abs. 1, e
+Art. 24 Abs. 1, f
+Art. 46a Abs. 1, g
+Art. 46a Abs. 3
+Anhang 1
+Anhang 3
 
 Änderung
 geändert
@@ -1867,6 +1883,14 @@ geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -1887,6 +1911,14 @@ BAG-Fundstelle
 19-034
 19-034
 19-034
+24-053
+24-053
+24-053
+24-053
+24-053
+24-053
+24-053
+24-053
 
 170.511
 
@@ -2124,10 +2156,14 @@ Art. 24 Abs. 1
 Art. 24 Abs. 1, a
 Art. 24 Abs. 1, b
 Art. 24 Abs. 1, b
+Art. 24 Abs. 1, b
+Art. 24 Abs. 1, c
 Art. 24 Abs. 1, c
 Art. 24 Abs. 1, c
 Art. 24 Abs. 1, d
 Art. 24 Abs. 1, e
+Art. 24 Abs. 1, e
+Art. 24 Abs. 1, f
 Art. 24 Abs. 1, f
 Art. 24 Abs. 1, g
 Art. 24 Abs. 1, h
@@ -2156,10 +2192,6 @@ Art. 30 Abs. 1, h
 Art. 30 Abs. 1, i
 Art. 30 Abs. 1, k
 Art. 30 Abs. 1, l
-Art. 30 Abs. 1, n
-Art. 31 Abs. 1
-Art. 31 Abs. 1, a
-Art. 31 Abs. 1, b
 
 170.511
 Beschluss
@@ -2172,11 +2204,15 @@ Beschluss
 19.06.2018
 18.10.2012
 19.06.2018
+13.11.2024
 18.10.2012
 19.06.2018
+13.11.2024
 19.06.2018
 19.06.2018
+13.11.2024
 19.06.2018
+13.11.2024
 19.06.2018
 19.06.2018
 19.06.2018
@@ -2187,27 +2223,23 @@ Beschluss
 18.10.2012
 18.10.2012
 18.10.2012
-18.10.2012
-17.03.2016
-18.10.2012
-18.10.2012
-17.03.2016
-17.03.2016
-17.03.2016
-19.06.2018
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
-19.06.2018
-17.03.2016
-17.03.2016
-17.03.2016
-17.03.2016
 18.10.2012
 17.03.2016
 18.10.2012
+18.10.2012
+17.03.2016
+17.03.2016
+17.03.2016
+19.06.2018
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+17.03.2016
+19.06.2018
+17.03.2016
+17.03.2016
+17.03.2016
 
 Inkrafttreten
 01.01.2013
@@ -2219,11 +2251,15 @@ Inkrafttreten
 01.01.2019
 01.01.2013
 01.01.2019
+01.01.2026
 01.01.2013
 01.01.2019
+01.01.2026
 01.01.2019
 01.01.2019
+01.01.2026
 01.01.2019
+01.01.2026
 01.01.2019
 01.01.2019
 01.01.2019
@@ -2234,27 +2270,23 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.05.2016
-01.01.2013
-01.01.2013
-01.05.2016
-01.05.2016
-01.05.2016
-01.01.2019
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.01.2019
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
 01.01.2013
 01.05.2016
 01.01.2013
+01.01.2013
+01.05.2016
+01.05.2016
+01.05.2016
+01.01.2019
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.01.2019
+01.05.2016
+01.05.2016
+01.05.2016
 
 Änderung
 geändert
@@ -2266,11 +2298,15 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
+aufgehoben
 geändert
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -2298,10 +2334,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-aufgehoben
 
 BAG-Fundstelle
 12-95
@@ -2313,11 +2345,15 @@ BAG-Fundstelle
 18-051
 12-95
 18-051
+24-053
 12-95
 18-051
+24-053
 18-051
 18-051
+24-053
 18-051
+24-053
 18-051
 18-051
 18-051
@@ -2328,30 +2364,30 @@ BAG-Fundstelle
 12-95
 12-95
 12-95
-12-95
-16-028
-12-95
-12-95
-16-028
-16-028
-16-028
-18-051
-16-028
-16-028
-16-028
-16-028
-16-028
-18-051
-16-028
-16-028
-16-028
-16-028
 12-95
 16-028
 12-95
+12-95
+16-028
+16-028
+16-028
+18-051
+16-028
+16-028
+16-028
+16-028
+16-028
+18-051
+16-028
+16-028
+16-028
 
 170.511
 Element
+Art. 30 Abs. 1, n
+Art. 31 Abs. 1
+Art. 31 Abs. 1, a
+Art. 31 Abs. 1, b
 Art. 31 Abs. 1, c
 Art. 31 Abs. 1, d
 Art. 32 Abs. 1
@@ -2387,19 +2423,19 @@ Art. 46a
 Art. 46a Abs. 1
 Art. 46a Abs. 1
 Art. 46a Abs. 1, g
+Art. 46a Abs. 1, g
 Art. 46a Abs. 1, h
 Art. 46a Abs. 1, k
 Art. 46a Abs. 1, l
 Art. 46a Abs. 1, m
 Art. 46a Abs. 1, n
-Art. 46a Abs. 2
-Art. 46a Abs. 3
-Art. 46a Abs. 4
-Art. 55
-Titel T1
 
 28
 Beschluss
+17.03.2016
+18.10.2012
+17.03.2016
+18.10.2012
 18.10.2012
 18.10.2012
 18.10.2012
@@ -2435,18 +2471,18 @@ Beschluss
 18.10.2012
 17.03.2016
 17.03.2016
+13.11.2024
 18.10.2012
 18.10.2012
 18.10.2012
 18.10.2012
-18.10.2012
-17.03.2016
-17.03.2016
-17.03.2016
-26.08.2010
 18.10.2012
 
 Inkrafttreten
+01.05.2016
+01.01.2013
+01.05.2016
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2482,18 +2518,18 @@ Inkrafttreten
 01.01.2013
 01.05.2016
 01.05.2016
+01.01.2026
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.05.2016
-01.05.2016
-01.05.2016
-01.11.2010
 01.01.2013
 
 Änderung
+geändert
+geändert
+geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -2529,18 +2565,18 @@ Titel geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 eingefügt
 
 BAG-Fundstelle
+16-028
+12-95
+16-028
+12-95
 12-95
 12-95
 12-95
@@ -2576,15 +2612,11 @@ BAG-Fundstelle
 12-95
 16-028
 16-028
+24-053
 12-95
 12-95
 12-95
 12-95
-12-95
-16-028
-16-028
-16-028
-10-69
 12-95
 
 29
@@ -2592,8 +2624,15 @@ BAG-Fundstelle
 170.511
 
 Element
+Art. 46a Abs. 2
+Art. 46a Abs. 3
+Art. 46a Abs. 3
+Art. 46a Abs. 4
+Art. 55
+Titel T1
 Art. T1-1
 Art. T1-2
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -2604,11 +2643,18 @@ Anhang 3
 Anhang 3
 
 Beschluss
+17.03.2016
+17.03.2016
+13.11.2024
+17.03.2016
+26.08.2010
+18.10.2012
 18.10.2012
 18.10.2012
 18.10.2012
 17.03.2016
 21.05.2019
+13.11.2024
 18.10.2012
 17.03.2016
 21.05.2019
@@ -2616,11 +2662,18 @@ Beschluss
 17.03.2016
 
 Inkrafttreten
+01.05.2016
+01.05.2016
+01.01.2026
+01.05.2016
+01.11.2010
+01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 01.05.2016
 01.07.2019
+01.01.2026
 01.01.2013
 01.05.2016
 01.07.2019
@@ -2628,14 +2681,17 @@ Inkrafttreten
 01.05.2016
 
 Anhang 3
+Anhang 3
 Anhang 4
 Anhang 4
 
 21.05.2019
+13.11.2024
 18.10.2012
 17.03.2016
 
 01.07.2019
+01.01.2026
 01.01.2013
 01.05.2016
 
@@ -2646,8 +2702,15 @@ Anhang 4
 01.07.2019
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 eingefügt
+eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2657,6 +2720,7 @@ Inhalt geändert
 Inhalt geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Name und Inhalt
@@ -2664,17 +2728,25 @@ geändert
 Inhalt geändert
 
 BAG-Fundstelle
+16-028
+16-028
+24-053
+16-028
+10-69
 12-95
 12-95
+12-95
+12-95
+16-028
+19-034
+24-053
 12-95
 16-028
 19-034
 12-95
 16-028
 19-034
-12-95
-16-028
-19-034
+24-053
 12-95
 16-028
 19-034
@@ -2684,7 +2756,7 @@ BAG-Fundstelle
 170.511-A1
 
 Anhang 1
-(Stand 01.07.2019)
+(Stand 01.01.2026)
 
 Kontenrahmen der Bilanz
 Kontenstruktur: 5+2 Stellen; Muster 99999.99
@@ -3213,9 +3285,6 @@ Konto
 14692
 14693
 14694
-148
-1489
-14890
 2
 20
 200
@@ -3256,6 +3325,9 @@ Konto
 2013
 20130
 2014
+20140
+20142
+20143
 
 Bezeichnung
 Elektrizität
@@ -3265,9 +3337,6 @@ Wasserversorgung
 Abwasserentsorgung
 Abfall
 Elektrizität
-Kumulierte zusätzliche Abschreibungen
-Nicht zugeteilte kumulierte zusätzliche Abschreibungen
-Nicht zugeteilte kumulierte zusätzliche Abschreibungen
 Passiven
 Fremdkapital
 Laufende Verbindlichkeiten
@@ -3308,14 +3377,14 @@ Kurzfristige Verbindlichkeiten gegenüber konsolidierten Einheiten
 Verbindlichkeiten gegenüber selbständigen Einheiten
 Kurzfristige Verbindlichkeiten gegenüber selbständigen Einheiten
 Kurzfristiger Anteil langfristiger Verbindlichkeiten
+Kurzfristiger Anteil von Hypotheken
+Kurzfristiger Anteil von Kassascheinen
+Kurzfristiger Anteil von Anleihen
 
 7
 
 170.511-A1
 Konto
-20140
-20142
-20143
 20144
 20148
 2015
@@ -3365,11 +3434,11 @@ Konto
 2084
 2085
 2086
+2087
+2088
+20880
 
 Bezeichnung
-Kurzfristiger Anteil von Hypotheken
-Kurzfristiger Anteil von Kassascheinen
-Kurzfristiger Anteil von Anleihen
 Kurzfristiger Anteil von langfristigen Darlehen
 Kurzfristiger Anteil langfristiger Verbindlichkeiten ans Ausland
 Kurzfristiger Anteil langfristiger Leasingverbindlichkeiten
@@ -3419,14 +3488,14 @@ Langfristige Rückstellungen für nicht versicherte Schäden
 Langfristige Rückstellungen für Bürgschaften und Garantieleistungen
 Langfristige Rückstellungen aus übriger betrieblicher Tätigkeit
 Langfristige Rückstellungen für Vorsorgeverpflichtungen
+Langfristige Rückstellungen für Finanzaufwand
+Langfristige Rückstellungen der Investitionsrechnung
+Langfristige Rückstellungen für Sachanlagen der Investitionsrechnung
 
 8
 
 170.511-A1
 Konto
-2087
-2088
-20880
 20881
 20882
 20886
@@ -3454,9 +3523,6 @@ Konto
 29302
 29303
 29304
-294
-2940
-29400
 296
 2960
 29600
@@ -3469,9 +3535,6 @@ Konto
 2999
 
 Bezeichnung
-Langfristige Rückstellungen für Finanzaufwand
-Langfristige Rückstellungen der Investitionsrechnung
-Langfristige Rückstellungen für Sachanlagen der Investitionsrechnung
 Langfristige Rückstellungen für Investitionen auf Rechnung Dritter
 Langfristige Rückstellungen für immaterielle Anlagen
 Langfristige Rückstellungen für Investitionsbeiträge
@@ -3500,9 +3563,6 @@ Wasserversorgung Werterhalt
 Abwasserentsorgung Werterhalt
 Abfall Werterhalt
 Elektrizität Werterhalt
-Reserven
-Finanzpolitische Reserve
-Zusätzliche Abschreibungen
 Neubewertungsreserve Finanzvermögen
 Neubewertungsreserve Finanzvermögen
 Neubewertungsreserve Finanzvermögen
@@ -4580,7 +4640,7 @@ Abschluss
 170.511-A3
 
 Anhang 3
-(Stand 01.07.2019)
+(Stand 01.01.2026)
 
 Kontenrahmen der Erfolgsrechnung nach Sachgruppen
 Kontenstruktur: 4 + 2 Stellen; Muster: 9999.99
@@ -5118,7 +5178,6 @@ Ausserordentlicher Aufwand
 Einlagen in das Eigenkapital
 Einlagen in Rücklagen der Globalbudgetbereiche
 Einlagen in Vorfinanzierungen des EK
-Einlagen in finanzpolitische Reserven
 Einlagen in Neubewertungsreserven
 Einlagen übriges Eigenkapital
 Abtragung Bilanzfehlbetrag
@@ -5146,6 +5205,7 @@ Interne Übertragungen
 4000
 4000.0
 4000.2
+4000.4
 
 Ertrag
 Fiskalertrag
@@ -5153,6 +5213,7 @@ Direkte Steuern natürliche Personen
 Einkommenssteuern natürliche Personen
 Einkommenssteuern
 Nachsteuern und Bussen
+Aktive Steuerausscheidungen Einkommen
 
 3661.7
 3661.8
@@ -5174,7 +5235,6 @@ Nachsteuern und Bussen
 389
 3892
 3893
-3894
 3896
 3898
 3899
@@ -5196,7 +5256,6 @@ Nachsteuern und Bussen
 
 170.511-A3
 Sachgruppe
-4000.4
 4000.5
 4000.6
 4000.7
@@ -5248,9 +5307,9 @@ Sachgruppe
 4220
 4221
 423
+4230
 
 Bezeichnung
-Aktive Steuerausscheidungen Einkommen
 Passive Steuerausscheidungen Einkommen
 Pauschale Steueranrechnung
 Rückstellungen Steuerteilungen
@@ -5302,12 +5361,12 @@ Spital- und Heimtaxen, Kostgelder
 Taxen und Kostgelder
 Vergütung für besondere Leistungen
 Schul- und Kursgelder
+Schulgelder
 
 8
 
 170.511-A3
 Sachgruppe
-4230
 4231
 424
 4240
@@ -5359,9 +5418,9 @@ Sachgruppe
 443
 4430
 4431
+4432
 
 Bezeichnung
-Schulgelder
 Kursgelder
 Benützungsgebühren und Dienstleistungen
 Benützungsgebühren und Dienstleistungen
@@ -5413,12 +5472,12 @@ Dividenden
 Liegenschaftenertrag FV
 Pacht- und Mietzinse Liegenschaften FV
 Vergütung für Dienstwohnungen FV
+Vergütung für Benützungen Liegenschaften FV
 
 9
 
 170.511-A3
 Sachgruppe
-4432
 4439
 444
 4440
@@ -5468,9 +5527,9 @@ Sachgruppe
 4611
 4612
 4613
+4614
 
 Bezeichnung
-Vergütung für Benützungen Liegenschaften FV
 Übriger Liegenschaftenertrag FV
 Wertberichtigungen Anlagen FV
 Marktwertanpassungen Wertschriften
@@ -5520,10 +5579,10 @@ Entschädigungen vom Bund
 Entschädigungen von Kantonen und Konkordaten
 Entschädigungen von Gemeinden und Gemeindeverbänden
 Entschädigungen von öffentlichen Sozialversicherungen
+Entschädigungen von öffentlichen Unternehmungen
 
 10
 Sachgruppe
-4614
 462
 4621
 4621.5
@@ -5562,7 +5621,6 @@ Sachgruppe
 489
 4892
 4893
-4894
 4896
 4898
 49
@@ -5575,10 +5633,11 @@ Sachgruppe
 493
 4930
 494
+4940
+495
 
 170.511-A3
 Bezeichnung
-Entschädigungen von öffentlichen Unternehmungen
 Finanz- und Lastenausgleich
 Finanz- und Lastenausgleich von Kantonen und Konkordaten
 Vertikaler Finanzausgleich
@@ -5617,7 +5676,6 @@ Ausserordentliche Entnahmen aus Fonds und Spezialfinanzierungen
 Entnahmen aus dem Eigenkapital
 Entnahmen aus Rücklagen der Globalbudgetbereiche
 Entnahmen aus Vorfinanzierungen des EK
-Entnahmen aus finanzpolitischen Reserven
 Entnahmen aus Neubewertungsreserven
 Entnahmen übriges Eigenkapital
 Interne Verrechnungen
@@ -5630,11 +5688,11 @@ Interne Verrechnung von Pacht, Mieten, Benützungskosten
 Betriebs- und Verwaltungskosten
 Interne Verrechnung von Betriebs- und Verwaltungskosten
 Kalk. Zinsen und Finanzaufwand
+Interne Verrechnung von kalk. Zinsen und Finanzaufwand
+Planmässige und ausserplanmässige Abschreibungen
 
 11
 Sachgruppe
-4940
-495
 4950
 
 170.511-A3
@@ -5645,8 +5703,6 @@ Sachgruppe
 4990
 
 Bezeichnung
-Interne Verrechnung von kalk. Zinsen und Finanzaufwand
-Planmässige und ausserplanmässige Abschreibungen
 Interne Verrechnung von planmässigen und ausserplanmässigen Abschreibungen
 Übertragungen
 Interne Übertragungen
