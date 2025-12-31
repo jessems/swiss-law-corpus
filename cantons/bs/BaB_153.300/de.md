@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 153.300"
 title: "Reglement für die Einbürgerungskommission"
 lang: "de"
-version: "2019-03-18"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20153.300/versions/4633/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20153.300/versions/6671/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5192"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 153.300
 
 Reglement für die Einbürgerungskommission
 
-Vom 13. Mai 2014 (Stand 18. März 2019)
+Vom 13. Mai 2014 (Stand 1. Januar 2026)
 
 Der Bürgerrat der Stadt Basel
 
@@ -61,6 +61,24 @@ erlässt in Ausführung von § 14 Abs. 2 Ziff. 9 sowie von § 16 der Gemeindeord
 
 <sup>3</sup> Sind für die Beurteilung eines Einbürgerungsgesuchs zusätzliche Abklärungen notwendig, so kann die Einbürgerungskommission respektive eine ihrer Kammern ihren Entscheid aufschieben und den Zentralen Diensten einen entsprechenden Abklärungsauftrag erteilen. \*
 
+###### § 5 \* Offenlegung von Interessenbindungen
+
+<sup>1</sup> Die Mitglieder der Einbürgerungskommission beraten und stimmen ohne Instruktion.
+
+<sup>2</sup> Sie geben bei Amtsantritt ihre Interessenbindungen schriftlich bekannt und machen Angaben zu:
+
+- a) ihrer beruflichen Tätigkeit;
+- b) Tätigkeiten in Führungs- und Aufsichtsgremien in in- und ausländischen Unternehmungen, Körperschaften, Genossenschaften, Anstalten und Stiftungen des privaten und öffentlichen Rechts;
+- c) Tätigkeiten in Kommissionen oder anderen Organen des Staates (Bund, Kanton, Gemeinde), sofern die Wahl nicht durch den Bürgerrat oder den Bürgergemeinderat erfolgt.
+
+<sup>3</sup> Änderungen sind der Kanzlei des Bürgergemeinderates laufend bekanntzugeben.
+
+<sup>4</sup> Die Kanzlei des Bürgergemeinderates führt aufgrund der Angaben ein Verzeichnis, welches veröffentlicht und laufend aktualisiert wird.
+
+###### § 6 \* Ausstand
+
+<sup>1</sup> Die Ausstandspflicht der Mitglieder der Einbürgerungskommission gilt für die Gesprächsführung, die Beratung und die Beschlussfassung.
+
 Schlussbestimmung
 
 Dieses Reglement ist zu publizieren und wird am 1. August 2014 wirksam.
@@ -81,6 +99,8 @@ KB 12.06.2014
 | 26.02.2019 | 18.03.2019 | § 4 Abs. 1 | geändert | KB 13.03.2019 |
 | 26.02.2019 | 18.03.2019 | § 4 Abs. 2 | geändert | KB 13.03.2019 |
 | 26.02.2019 | 18.03.2019 | § 4 Abs. 3 | geändert | KB 13.03.2019 |
+| 14.10.2025 | 01.01.2026 | § 5 | eingefügt | KB 18.10.2025 |
+| 14.10.2025 | 01.01.2026 | § 6 | eingefügt | KB 18.10.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -96,5 +116,7 @@ KB 12.06.2014
 | § 4 Abs. 1 | 26.02.2019 | 18.03.2019 | geändert | KB 13.03.2019 |
 | § 4 Abs. 2 | 26.02.2019 | 18.03.2019 | geändert | KB 13.03.2019 |
 | § 4 Abs. 3 | 26.02.2019 | 18.03.2019 | geändert | KB 13.03.2019 |
+| § 5 | 14.10.2025 | 01.01.2026 | eingefügt | KB 18.10.2025 |
+| § 6 | 14.10.2025 | 01.01.2026 | eingefügt | KB 18.10.2025 |
 
 [^1]: BaB 111.100.
