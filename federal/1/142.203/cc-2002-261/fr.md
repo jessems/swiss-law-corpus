@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordonnance du 22 mai 2002 sur la libre circulation des personnes entre la Suisse et l'Union européenne et ses États membres, entre la Suisse et le Royaume-Uni, ainsi qu'entre les États membres de l'Association européenne de libre-échange (Ordonnance sur la libre circulation des personnes, OLCP)"
 short: "OLCP"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-261-20250101-fr-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-261-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la libre circulation des personnes entre la Suisse et l’Unio
 
 (Ordonnance sur la libre circulation des personnes, OLCP)[^1]
 
-du 22 mai 2002 (État le 1<sup>er</sup> janvier 2025)
+du 22 mai 2002 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -66,81 +66,83 @@ arrête:
 
 <sup>2</sup> Sauf disposition contraire du droit fédéral, les autorisations de séjour de courte durée et de séjour UE/AELE sont valables sur tout le territoire suisse.[^26]
 
-<sup>3</sup> L’autorisation frontalière UE/AELE délivrée aux ressortissants de l’UE et de l’AELE est valable sur toute le territoire suisse.[^27]
+<sup>3</sup> L’autorisation frontalière UE/AELE délivrée aux ressortissants de l’UE et de l’AELE est valable sur tout le territoire suisse.[^27]
 
 <sup>3bis</sup> …[^28]
 
-<sup>4</sup> Les ressortissants de l’UE et de l’AELE qui exercent une activité lucrative en Suisse dont la durée ne dépasse pas trois mois au total par année civile n’ont pas besoin d’une autorisation de de séjour de courte durée UE/AELE.[^29]
+<sup>4</sup> Les ressortissants de l’UE et de l’AELE qui exercent une activité lucrative en Suisse dont la durée ne dépasse pas trois mois au total par année civile n’ont pas besoin d’une autorisation de séjour de courte durée UE/AELE.[^29]
 
-###### Art. 5[^30] Autorisation d’établissement UE/AELE
+<sup>5</sup> En cas de travail temporaire au sens de l’art. 27, al. 2, de l’ordonnance du 16 janvier 1991 sur le service de l’emploi[^30] d’une durée supérieure à trois mois et inférieure à une année par l’intermédiaire d’un bailleur de services établi en Suisse, les ressortissants de l’UE et de l’AELE reçoivent une autorisation de séjour de courte durée UE/AELE pour la durée de la mission dans l’entreprise locataire de services établie en Suisse.[^31]
 
-Les ressortissants de l’UE et de l’AELE ainsi que les membres de leur famille reçoivent une autorisation d’établissement UE/AELE de durée indéterminée sur la base de l’art. 34 LEI[^31] et des art. 60 à 63 OASA[^32] ainsi qu’en conformité avec les conventions d’établissement conclues par la Suisse.
+###### Art. 5[^32] Autorisation d’établissement UE/AELE
 
-###### Art. 6[^33] Titres pour étrangers
+Les ressortissants de l’UE et de l’AELE ainsi que les membres de leur famille reçoivent une autorisation d’établissement UE/AELE de durée indéterminée sur la base de l’art. 34 LEI[^33] et des art. 60 à 63 OASA[^34] ainsi qu’en conformité avec les conventions d’établissement conclues par la Suisse.
+
+###### Art. 6[^35] Titres pour étrangers
 
 <sup>1</sup> Les ressortissants de l’UE et de l’AELE, les membres de leur famille, ainsi que les prestataires de services visés à l’art. 2, al. 3, qui sont au bénéfice d’une autorisation en vertu de l’accord sur la libre circulation des personnes ou de la Convention instituant l’AELE reçoivent un titre pour étrangers.
 
 <sup>2</sup> Le titre pour étrangers attestant l’autorisation d’établissement UE/AELE est établi à des fins de contrôle pour une période de cinq ans. Son détenteur le remettra à l’autorité compétente en vue de sa prolongation deux semaines avant l’échéance de ce délai.
 
-<sup>3</sup> L’établissement et la présentation des titres pour étrangers sont régis par les art. 71 à 72 OASA[^34].
+<sup>3</sup> L’établissement et la présentation des titres pour étrangers sont régis par les art. 71 à 72 OASA[^36].
 
 # Section 3 Entrée, procédures de déclaration et d’autorisation
 
-###### Art. 7[^35] Procédure de visas (art. 1 de l’annexe I de l’Ac. sur la libre circulation des personnes et art. 1 de l’annexe K de la Conv. instituant l’AELE)
+###### Art. 7[^37] Procédure de visas (art. 1 de l’annexe I de l’Ac. sur la libre circulation des personnes et art. 1 de l’annexe K de la Conv. instituant l’AELE)
 
-Les membres de la famille d’un ressortissant de l’UE ou de l’AELE et les prestataires de services selon l’art. 2, al. 3, qui ne sont pas ressortissants d’un État membre de l’UE ou de l’AELE, sont soumis aux dispositions relatives à l’obligation du visa prévues aux art. 8 et 9 de l’ordonnance du 15 août 2018 sur l’entrée et l’octroi de visas[^36]. Le visa leur est octroyé si les conditions requises pour l’octroi d’une autorisation de séjour de courte durée ou de séjour UE/AELE selon l’accord sur la libre circulation des personnes ou selon la Convention instituant l’AELE sont remplies.
+Les membres de la famille d’un ressortissant de l’UE ou de l’AELE et les prestataires de services selon l’art. 2, al. 3, qui ne sont pas ressortissants d’un État membre de l’UE ou de l’AELE, sont soumis aux dispositions relatives à l’obligation du visa prévues aux art. 8 et 9 de l’ordonnance du 15 août 2018 sur l’entrée et l’octroi de visas[^38]. Le visa leur est octroyé si les conditions requises pour l’octroi d’une autorisation de séjour de courte durée ou de séjour UE/AELE selon l’accord sur la libre circulation des personnes ou selon la Convention instituant l’AELE sont remplies.
 
-###### Art. 8[^37]
+###### Art. 8[^39]
 
-###### Art. 9 Procédures de déclaration d’arrivée et d’autorisation[^38] (art. 2, par. 4, de l’annexe I de l’Ac. sur la libre circulation des personnes et art. 2, par. 4, de l’app. 1 de l’annexe K de la Conv. instituant l’AELE)[^39]
+###### Art. 9 Procédures de déclaration d’arrivée et d’autorisation[^40] (art. 2, par. 4, de l’annexe I de l’Ac. sur la libre circulation des personnes et art. 2, par. 4, de l’app. 1 de l’annexe K de la Conv. instituant l’AELE)[^41]
 
-<sup>1</sup> Les procédures de déclaration d’arrivée et d’autorisation sont régies par les art. 10 à 15 LEI et 9, 10, 12, 13, 15 et 16 OASA[^40].[^41]
+<sup>1</sup> Les procédures de déclaration d’arrivée et d’autorisation sont régies par les art. 10 à 15 LEI et 9, 10, 12, 13, 15 et 16 OASA[^42].[^43]
 
-<sup>1bis</sup> En cas de prise d’emploi sur le territoire suisse ne dépassant pas trois mois par année civile ou de services fournis par un prestataire indépendant pendant 90 jours ouvrables au plus par année civile, la procédure de déclaration d’arrivée (obligation d’annonce, procédure, éléments, délais) au sens de l’art. 6 de la loi du 8 octobre 1999 sur les travailleurs détachés[^42] et de l’art. 6 de l’ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse[^43] s’applique par analogie. Le salaire ne doit pas être annoncé. En cas de prise d’emploi sur le territoire suisse ne dépassant pas trois mois par année civile, l’annonce doit s’effectuer au plus tard la veille du jour marquant le début de l’activité.[^44]
+<sup>1bis</sup> En cas de prise d’emploi sur le territoire suisse ne dépassant pas trois mois par année civile ou de services fournis par un prestataire indépendant pendant 90 jours ouvrables au plus par année civile, la procédure de déclaration d’arrivée (obligation d’annonce, procédure, éléments, délais) au sens de l’art. 6 de la loi du 8 octobre 1999 sur les travailleurs détachés[^44] et de l’art. 6 de l’ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse[^45] s’applique par analogie. Le salaire ne doit pas être annoncé. En cas de prise d’emploi sur le territoire suisse ne dépassant pas trois mois par année civile, l’annonce doit s’effectuer au plus tard la veille du jour marquant le début de l’activité.[^46]
 
-<sup>1ter</sup> L’art. 6, al. 4, de la loi du 8 octobre 1999 sur les travailleurs détachés s’applique par analogie à la transmission de l’annonce à la commission tripartite cantonale ainsi que, le cas échéant, à la Commission paritaire instituée par la convention collective de travail déclarée de force obligatoire (art. 9, al. 1<sup>bis</sup>, 1<sup>re</sup> phrase, OLCP).[^45]
+<sup>1ter</sup> L’art. 6, al. 4, de la loi du 8 octobre 1999 sur les travailleurs détachés s’applique par analogie à la transmission de l’annonce à la commission tripartite cantonale ainsi que, le cas échéant, à la Commission paritaire instituée par la convention collective de travail déclarée de force obligatoire (art. 9, al. 1<sup>bis</sup>, 1<sup>re</sup> phrase, OLCP).[^47]
 
-<sup>2</sup> L’art. 5 de l’ordonnance SYMIC du 12 avril 2006[^46] régit l’annonce des données personnelles par les cantons et les communes.[^47]
+<sup>2</sup> L’art. 5 de l’ordonnance SYMIC du 12 avril 2006[^48] régit l’annonce des données personnelles par les cantons et les communes.[^49]
 
-<sup>3</sup> Les frontaliers sont tenus d’annoncer tout changement d’emploi à l’autorité compétente de leur lieu de travail. L’annonce est effectuée avant la prise d’emploi.[^48]
+<sup>3</sup> Les frontaliers sont tenus d’annoncer tout changement d’emploi à l’autorité compétente de leur lieu de travail. L’annonce est effectuée avant la prise d’emploi.[^50]
 
 <sup>4</sup> Les frontaliers qui séjournent en Suisse durant la semaine sont tenus de s’annoncer à l’autorité compétente de leur lieu de résidence. L’al. 1 est applicable par analogie.
 
-# Section 4 Séjour avec exercice d’une activité lucrative[^49]
+# Section 4 Séjour avec exercice d’une activité lucrative[^51]
 
-###### Art. 10 et 11[^50]
+###### Art. 10 et 11[^52]
 
-###### Art. 12[^51] Exceptions aux nombres maximums[^52]
+###### Art. 12[^53] Exceptions aux nombres maximums[^54]
 
-<sup>1</sup> à <sup>3</sup> …[^53]
+<sup>1 à <sup>3</sup></sup> …[^55]
 
 <sup>4</sup> Les citoyens liechtensteinois ne sont pas imputés sur les nombres maximums.
 
 # Section 5 Prestations de services transfrontaliers
 
-###### Art. 13[^54] Services fournis dans le cadre d’un accord sur les services (art. 5 de l’Ac. sur la libre circulation des personnes et art. 5 de l’annexe K de la Conv. instituant l’AELE)
+###### Art. 13[^56] Services fournis dans le cadre d’un accord sur les services (art. 5 de l’Ac. sur la libre circulation des personnes et art. 5 de l’annexe K de la Conv. instituant l’AELE)
 
-Les personnes qui fournissent des services transfrontaliers dans le cadre d’un accord sur les services passé entre la Suisse et l’UE[^55] ou entre les États membres de l’AELE n’ont pas besoin d’une autorisation de séjour de courte durée UE/AELE si leur séjour n’excède pas 90 jours ouvrables par année civile. Si la prestation de services dépasse 90 jours ouvrables, elles obtiennent une autorisation de séjour de courte durée ou de séjour UE/AELE pour la durée de la prestation de services.
+Les personnes qui fournissent des services transfrontaliers dans le cadre d’un accord sur les services passé entre la Suisse et l’UE[^57] ou entre les États membres de l’AELE n’ont pas besoin d’une autorisation de séjour de courte durée UE/AELE si leur séjour n’excède pas 90 jours ouvrables par année civile. Si la prestation de services dépasse 90 jours ouvrables, elles obtiennent une autorisation de séjour de courte durée ou de séjour UE/AELE pour la durée de la prestation de services.
 
-###### Art. 14[^56] Prestations de services de 90 jours ouvrables au maximum
+###### Art. 14[^58] Prestations de services de 90 jours ouvrables au maximum
 
-<sup>1</sup> En l’absence d’accord sur les services, les ressortissants de l’UE/AELE et les prestataires de services visés à l’art. 2, al. 3, n’ont pas besoin, pour fournir des services transfrontaliers, d’une autorisation de séjour de courte durée UE/AELE, si leur séjour n’excède pas 90 jours ouvrables par année civile.[^57]
+<sup>1</sup> En l’absence d’accord sur les services, les ressortissants de l’UE/AELE et les prestataires de services visés à l’art. 2, al. 3, n’ont pas besoin, pour fournir des services transfrontaliers, d’une autorisation de séjour de courte durée UE/AELE, si leur séjour n’excède pas 90 jours ouvrables par année civile.[^59]
 
-<sup>2</sup> …[^58]
+<sup>2</sup> …[^60]
 
 ###### Art. 15 Prestations de services de plus de 90 jours ouvrables (art. 20 de l’annexe I de l’Ac. sur la libre circulation des personnes et art. 19 de l’app. 1 de l’annexe K de la Conv. instituant l’AELE)
 
-<sup>1</sup> En l’absence d’accord sur les services et dans la mesure où la durée de la prestation de services dépasse 90 jours ouvrables, une autorisation de séjour de courte durée ou de séjour UE/AELE, au sens de l’art. 4, peut être accordée à des ressortissants de l’UE et de l’AELE et aux personnes visées par l’art. 2, al. 3, pour la durée de la prestation de services.[^59]
+<sup>1</sup> En l’absence d’accord sur les services et dans la mesure où la durée de la prestation de services dépasse 90 jours ouvrables, une autorisation de séjour de courte durée ou de séjour UE/AELE, au sens de l’art. 4, peut être accordée à des ressortissants de l’UE et de l’AELE et aux personnes visées par l’art. 2, al. 3, pour la durée de la prestation de services.[^61]
 
-<sup>2</sup> L’admission est régie par les dispositions de la LEI et de l’OASA[^60].[^61]
+<sup>2</sup> L’admission est régie par les dispositions de la LEI et de l’OASA[^62].[^63]
 
 # Section 6 Séjour sans exercice d’une activité lucrative
 
 ###### Art. 16 Moyens financiers (art. 24 de l’annexe I de l’Ac. sur la libre circulation des personnes et art. 23 de l’app. 1 de l’annexe K de la Conv. instituant l’AELE)
 
-<sup>1</sup> Les moyens financiers des ressortissants de l’UE et de l’AELE ainsi que des membres de leur famille sont réputés suffisants s’ils dépassent les prestations d’assistance qui seraient allouées en fonction des directives «Aide sociale: concepts et normes de calcul» (directives CSIAS)[^62], à un ressortissant suisse, éventuellement aux membres de sa famille, suite à la demande de l’intéressé et compte tenu de sa situation personnelle.
+<sup>1</sup> Les moyens financiers des ressortissants de l’UE et de l’AELE ainsi que des membres de leur famille sont réputés suffisants s’ils dépassent les prestations d’assistance qui seraient allouées en fonction des directives «Aide sociale: concepts et normes de calcul» (directives CSIAS)[^64], à un ressortissant suisse, éventuellement aux membres de sa famille, suite à la demande de l’intéressé et compte tenu de sa situation personnelle.
 
-<sup>2</sup> Les moyens financiers d’un ayant droit à une rente, ressortissant de l’UE ou de l’AELE ainsi que les membres de sa famille, sont réputés suffisants s’ils dépassent le montant donnant droit à un ressortissant suisse qui en fait la demande, éventuellement aux membres de sa famille, à des prestations complémentaires au sens de la loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité[^63].
+<sup>2</sup> Les moyens financiers d’un ayant droit à une rente, ressortissant de l’UE ou de l’AELE ainsi que les membres de sa famille, sont réputés suffisants s’ils dépassent le montant donnant droit à un ressortissant suisse qui en fait la demande, éventuellement aux membres de sa famille, à des prestations complémentaires au sens de la loi fédérale du 19 mars 1965 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité[^65].
 
 ###### Art. 17 Renouvellement de l’autorisation de séjour UE/AELE (art. 24 de l’annexe I de l’Ac. sur la libre circulation des personnes et art. 23 de l’app. 1 de l’annexe K de la Conv. instituant l’AELE)
 
@@ -150,7 +152,7 @@ En cas de séjour sans activité lucrative, les autorités compétentes peuvent,
 
 <sup>1</sup> Les ressortissants de l’UE et de l’AELE n’ont pas besoin d’autorisation s’ils séjournent en Suisse moins de trois mois pour y chercher un emploi.
 
-<sup>2</sup> Si la recherche d’un emploi prend plus de trois mois, ils obtiennent une autorisation de séjour de courte durée UE/AELE d’une durée de validité de trois mois par année civile, pour autant qu’ils disposent des moyens financiers nécessaires à leur entretien.[^64]
+<sup>2</sup> Si la recherche d’un emploi prend plus de trois mois, ils obtiennent une autorisation de séjour de courte durée UE/AELE d’une durée de validité de trois mois par année civile, pour autant qu’ils disposent des moyens financiers nécessaires à leur entretien.[^66]
 
 <sup>3</sup> Cette autorisation peut être prolongée jusqu’à une année au plus pour autant qu’ils soient en mesure de prouver les efforts déployés à cet effet et qu’il existe une réelle perspective d’engagement.
 
@@ -166,7 +168,7 @@ Si les conditions d’admission sans activité lucrative ne sont pas remplies au
 
 # Section 7 …
 
-###### Art. 21[^65]
+###### Art. 21[^67]
 
 # Section 8 Droit de demeurer (art. 4 de l’annexe I de l’Ac. sur la libre circulation des personnes et art. 4 de l’app. 1 de l’annexe K de la Conv. instituant l’AELE)
 
@@ -176,13 +178,13 @@ Les ressortissants de l’UE, de l’AELE ou les membres de leur famille qui ont
 
 # Section 9 Fin du séjour, mesures d’éloignement
 
-###### Art. 23 Disparition des conditions nécessaires à l’octroi du droit au séjour (art. 6, par. 6, de l’annexe I de l’Ac. sur la libre circulation des personnes et art. 6, par. 6, de l’app. 1 de l’annexe K de la Conv. instituant l’AELE)[^66]
+###### Art. 23 Disparition des conditions nécessaires à l’octroi du droit au séjour (art. 6, par. 6, de l’annexe I de l’Ac. sur la libre circulation des personnes et art. 6, par. 6, de l’app. 1 de l’annexe K de la Conv. instituant l’AELE)[^68]
 
 <sup>1</sup> Les autorisations de séjour de courte durée, de séjour et frontalières UE/AELE peuvent être révoquées ou ne pas être prolongées, si les conditions requises pour leur délivrance ne sont plus remplies.
 
-<sup>2</sup> L’art. 63 LEI est applicable lors de la délivrance d’une autorisation d’établissement UE/AELE.[^67]
+<sup>2</sup> L’art. 63 LEI est applicable lors de la délivrance d’une autorisation d’établissement UE/AELE.[^69]
 
-###### Art. 24[^68] Mesures d’éloignement (art. 5 de l’annexe I de l’Ac. sur la libre circulation des personnes et art. 5 de l’app. 1 de l’annexe K de la Convention instituant l’AELE)
+###### Art. 24[^70] Mesures d’éloignement (art. 5 de l’annexe I de l’Ac. sur la libre circulation des personnes et art. 5 de l’app. 1 de l’annexe K de la Convention instituant l’AELE)
 
 Les mesures d’éloignement arrêtées par les autorités compétentes en vertu des art. 60 à 68 LEI s’appliquent à l’ensemble du territoire suisse.
 
@@ -196,32 +198,32 @@ En cas de changement de canton, le nouveau canton est compétent en matière de 
 
 Les autorités cantonales compétentes délivrent les autorisations visées par la présente ordonnance.
 
-###### Art. 27[^69]
+###### Art. 27[^71]
 
-###### Art. 28[^70] Contrôle des autorisations
+###### Art. 28[^72] Contrôle des autorisations
 
-Le contrôle par le Secrétariat d’État aux migrations (SEM)[^71] des autorisations octroyées à des ressortissants de l’UE et de l’AELE est régi, par analogie, par l’art. 99 LEI ainsi que par les art. 83 et 85 OASA[^72].
+Le contrôle par le Secrétariat d’État aux migrations (SEM)[^73] des autorisations octroyées à des ressortissants de l’UE et de l’AELE est régi, par analogie, par l’art. 99 LEI ainsi que par les art. 83 et 85 OASA[^74].
 
-###### Art. 29[^73] Compétence du SEM
+###### Art. 29[^75] Compétence du SEM
 
 Le SEM est compétent pour:
 
 - a. approuver les autorisations de séjour initiales accordées aux ressortissants de l’UE et de l’AELE qui n’exercent pas d’activité lucrative au sens de l’art. 20, ainsi que leur prolongation;
 - b. contrôler les autorisations conformément à l’art. 28.
 
-###### Art. 30[^74]
+###### Art. 30[^76]
 
 # Section 11 …
 
-###### Art. 31[^75]
+###### Art. 31[^77]
 
-# Section 12 Dispositions pénales et sanctions administratives[^76]
+# Section 12 Dispositions pénales et sanctions administratives[^78]
 
-###### Art. 32[^77] Sanctions administratives[^78]
+###### Art. 32[^79] Sanctions administratives[^80]
 
 Les sanctions administratives sont régies par l’art. 122 LEI.
 
-###### Art. 32a[^79] Dispositions pénales
+###### Art. 32a[^81] Dispositions pénales
 
 <sup>1</sup> Est puni d’une amende de 5000 francs au plus quiconque contrevient, intentionnellement ou par négligence, aux obligations d’annonce prévues à l’art. 9, al. 1<sup>bis</sup>.
 
@@ -237,7 +239,7 @@ Le SEM surveille l’exécution de la présente ordonnance.
 
 ###### Art. 34
 
-L’ordonnance du 23 mai 2001 sur l’introduction de la libre circulation des personnes[^80] est abrogée.
+L’ordonnance du 23 mai 2001 sur l’introduction de la libre circulation des personnes[^82] est abrogée.
 
 # Section 15 Modifications du droit en vigueur
 
@@ -245,7 +247,7 @@ L’ordonnance du 23 mai 2001 sur l’introduction de la libre circulation des p
 
 Les actes législatifs mentionnés ci-après sont modifiés comme suit:
 
-…[^81]
+…[^83]
 
 # Section 16 Dispositions transitoires
 
@@ -259,7 +261,7 @@ Les actes législatifs mentionnés ci-après sont modifiés comme suit:
 
 Le nouveau droit s’applique aux procédures pendantes au moment de l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 38[^82]
+###### Art. 38[^84]
 
 # Section 17 Entrée en vigueur
 
@@ -293,59 +295,61 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juin 2002.
 [^24]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 827).
 [^26]: Nouvelle teneur selon le ch. I de l’O du 30 avr. 2014, en vigueur depuis le 1er juin 2014 (RO 2014 1099).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 827).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 839).
 [^28]: Introduit par le ch. I de l’O du 2 mai 2007 (RO 2007 2231). Abrogé par le ch. I de l’O du 3 déc. 2021, avec effet au 1er janv. 2022 (RO 2021 827).
-[^29]: Introduit par le ch. I de l’O du 18 fév. 2004 (RO 2004 1569). Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 827).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5533).
-[^31]: Nouvelle expression selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4565). Il a été tenu compte de cette mod. dans tout le texte.
-[^32]: RS 142.201
-[^33]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
+[^29]: Introduit par le ch. I de l’O du 18 fév. 2004 (RO 2004 1569). Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 839).
+[^30]: RS 823.111
+[^31]: Introduit par le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 839).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5533).
+[^33]: Nouvelle expression selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4565). Il a été tenu compte de cette mod. dans tout le texte.
 [^34]: RS 142.201
-[^35]: Nouvelle teneur selon l’art. 69 al. 2 ch. 1 de l’O du 15 août 2018 sur l’entrée et l’octroi de visas, en vigueur depuis le 15 sept. 2018 (RO 2018 3087).
-[^36]: RS 142.204
-[^37]: Abrogé par le ch. I de l’O du 27 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 748).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1825).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1371).
-[^40]: RS 142.201
-[^41]: Nouvelle teneur selon le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1825).
-[^42]: RS 823.20
-[^43]: RS 823.201
-[^44]: Introduit par le ch. I de l’O du 13 mars 2009 (RO 2009 1825). Nouvelle teneur selon l’annexe ch. 1 de l’O du 16 avr. 2013, en vigueur depuis le 15 mai 2013 (RO 2013 1259).
-[^45]: Introduit par le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1825).
-[^46]: RS 142.513
-[^47]: Nouvelle teneur selon l’annexe 3 ch. 2 de l’O du 12 avr. 2006 sur le système d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RO 2006 1945).
-[^48]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 24 avr. 2013 (Maintien du contingent de permis B UE-8), en vigueur depuis le 1er mai 2013 (RO 2013 1247).
-[^50]: Abrogé par le ch. I de l’O du 27 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 748).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 722).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 748).
-[^53]: Abrogés par le ch. I de l’O du 27 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 748).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er juin 2004 (RO 2004 1569).
-[^55]: Etats membres au moment de la signature de l’Ac. du 21 juin 1999 sur la libre circulation des personnes.
-[^56]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avr. 2006 (RO 2006 923).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 722).
-[^58]: Abrogé par le ch. I de l’O du 3 déc. 2021, avec effet au 1er janv. 2022 (RO 2021 827).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1371).
-[^60]: RS 142.201
-[^61]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5533).
-[^62]: Disponibles auprès de la Conférence suisse des institutions d’action sociale (CSIAS), Mühlenplatz 3, 3000 Berne 13.
-[^63]: [RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017, 1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6 3371 annexe ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV. RO 2007 6055 art. 35]. Voir actuellement la loi du 6 oct. 2006 sur les prestations complémentaires (RS 831.30).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 13 mars 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 849).
-[^65]: Abrogé par le ch. I de l’O du 3 déc. 2021, avec effet au 1er janv. 2022 (RO 2021 827).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1371).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5533).
-[^68]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5533).
-[^69]: Abrogé par le ch. I de l’O du 3 déc. 2021, avec effet au 1er janv. 2022 (RO 2021 827).
+[^35]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
+[^36]: RS 142.201
+[^37]: Nouvelle teneur selon l’art. 69 al. 2 ch. 1 de l’O du 15 août 2018 sur l’entrée et l’octroi de visas, en vigueur depuis le 15 sept. 2018 (RO 2018 3087).
+[^38]: RS 142.204
+[^39]: Abrogé par le ch. I de l’O du 27 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 748).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1825).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1371).
+[^42]: RS 142.201
+[^43]: Nouvelle teneur selon le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1825).
+[^44]: RS 823.20
+[^45]: RS 823.201
+[^46]: Introduit par le ch. I de l’O du 13 mars 2009 (RO 2009 1825). Nouvelle teneur selon l’annexe ch. 1 de l’O du 16 avr. 2013, en vigueur depuis le 15 mai 2013 (RO 2013 1259).
+[^47]: Introduit par le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1825).
+[^48]: RS 142.513
+[^49]: Nouvelle teneur selon l’annexe 3 ch. 2 de l’O du 12 avr. 2006 sur le système d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RO 2006 1945).
+[^50]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 24 avr. 2013 (Maintien du contingent de permis B UE-8), en vigueur depuis le 1er mai 2013 (RO 2013 1247).
+[^52]: Abrogé par le ch. I de l’O du 27 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 748).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 722).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 748).
+[^55]: Abrogés par le ch. I de l’O du 27 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 748).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er juin 2004 (RO 2004 1569).
+[^57]: Etats membres au moment de la signature de l’Ac. du 21 juin 1999 sur la libre circulation des personnes.
+[^58]: Nouvelle teneur selon le ch. I de l’O du 2 nov. 2005, en vigueur depuis le 1er avr. 2006 (RO 2006 923).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 722).
+[^60]: Abrogé par le ch. I de l’O du 3 déc. 2021, avec effet au 1er janv. 2022 (RO 2021 827).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1371).
+[^62]: RS 142.201
+[^63]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5533).
+[^64]: Disponibles auprès de la Conférence suisse des institutions d’action sociale (CSIAS), Mühlenplatz 3, 3000 Berne 13.
+[^65]: [RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017, 1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6 3371 annexe ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV. RO 2007 6055 art. 35]. Voir actuellement la loi du 6 oct. 2006 sur les prestations complémentaires (RS 831.30).
+[^66]: Nouvelle teneur selon le ch. I de l’O du 13 mars 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 849).
+[^67]: Abrogé par le ch. I de l’O du 3 déc. 2021, avec effet au 1er janv. 2022 (RO 2021 827).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 30 mars 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1371).
+[^69]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5533).
 [^70]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5533).
-[^71]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16, al. 3, de l’O du 17 nov. 2014 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^72]: RS 142.201
-[^73]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 827).
-[^74]: Abrogé par le ch. II de l’O du 20 nov. 2002, avec effet au 1er janv. 2003 (RO 2002 3985)
-[^75]: Abrogé par le ch. II 3 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
-[^76]: Nouvelle teneur selon le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1825).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5533).
-[^78]: Introduit par l’annexe ch. 1 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
-[^79]: Introduit par le ch. I de l’O du 13 mars 2009 (RO 2009 1825). Nouvelle teneur selon l’annexe ch. 1 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
-[^80]: [RO 2002 1729]
-[^81]: Les mod. peuvent être consultées au RO 2002 1741.
-[^82]: Abrogé par le ch. I de l’O du 27 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 748).
+[^71]: Abrogé par le ch. I de l’O du 3 déc. 2021, avec effet au 1er janv. 2022 (RO 2021 827).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5533).
+[^73]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16, al. 3, de l’O du 17 nov. 2014 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^74]: RS 142.201
+[^75]: Nouvelle teneur selon le ch. I de l’O du 3 déc. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 827).
+[^76]: Abrogé par le ch. II de l’O du 20 nov. 2002, avec effet au 1er janv. 2003 (RO 2002 3985)
+[^77]: Abrogé par le ch. II 3 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007 (RO 2006 4705).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 13 mars 2009, en vigueur depuis le 1er juin 2009 (RO 2009 1825).
+[^79]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5533).
+[^80]: Introduit par l’annexe ch. 1 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
+[^81]: Introduit par le ch. I de l’O du 13 mars 2009 (RO 2009 1825). Nouvelle teneur selon l’annexe ch. 1 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
+[^82]: [RO 2002 1729]
+[^83]: Les mod. peuvent être consultées au RO 2002 1741.
+[^84]: Abrogé par le ch. I de l’O du 27 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 748).

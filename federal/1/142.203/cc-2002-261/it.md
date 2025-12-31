@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordinanza del 22 maggio 2002 concernente la libera circolazione delle persone tra la Svizzera e l'Unione europea e i suoi Stati membri, tra la Svizzera e il Regno Unito e tra gli Stati membri dell'Associazione europea di libero scambio (Ordinanza sulla libera circolazione delle persone, OLCP)"
 short: "OLCP"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2002-261-20250101-it-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2002-261-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la libera circolazione delle persone tra la Svizzera e 
 
 (Ordinanza sulla libera circolazione delle persone, OLCP)[^1]
 
-del 22 maggio 2002 (Stato 1° gennaio 2025)
+del 22 maggio 2002 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -72,75 +72,77 @@ ordina:
 
 <sup>4</sup> I cittadini dell’UE e dell’AELS che svolgono un’attività lucrativa in Svizzera per un massimo di tre mesi complessivi per anno civile non necessitano di un permesso di soggiorno di breve durata UE/AELS.[^30]
 
-###### Art. 5[^31] Permesso di domicilio UE/AELS
+<sup>5</sup> In caso di lavoro temporaneo ai sensi dell’articolo 27 capoverso 2 dell’ordinanza del 16 gennaio 1991[^31] sul collocamento, di una durata superiore a tre mesi e inferiore a un anno, svolto per il tramite di un fornitore di personale a prestito con sede in Svizzera, i cittadini dell’UE e dell’AELS ottengono un permesso di soggiorno di breve durata UE/AELS per la durata dell’impiego presso l’impresa acquisitrice con sede in Svizzera.[^32]
 
-Ai cittadini dell’UE e dell’AELS e ai loro familiari è rilasciato un permesso di domicilio UE/AELS illimitato in virtù dell’articolo 34 LStrI e gli articoli 60–63 della OASA[^32], nonché in conformità degli accordi di domicilio conclusi dalla Svizzera.
+###### Art. 5[^33] Permesso di domicilio UE/AELS
 
-###### Art. 6[^33] Carta di soggiorno[^34]
+Ai cittadini dell’UE e dell’AELS e ai loro familiari è rilasciato un permesso di domicilio UE/AELS illimitato in virtù dell’articolo 34 LStrI e gli articoli 60–63 della OASA[^34], nonché in conformità degli accordi di domicilio conclusi dalla Svizzera.
+
+###### Art. 6[^35] Carta di soggiorno[^36]
 
 <sup>1</sup> Ai cittadini dell’UE e dell’AELS e ai loro familiari, nonché ai prestatori di servizi secondo l’articolo 2 capoverso 3 titolari di un permesso secondo l’Accordo sulla libera circolazione delle persone o la Convenzione AELS, è rilasciata una carta di soggiorno per stranieri.
 
 <sup>2</sup> La carta di soggiorno per stranieri quale prova del permesso di domicilio UE/AELS è rilasciata a fini di controllo con una durata di validità di cinque anni. Due settimane prima della scadenza, la stessa deve essere presentata per proroga all’autorità competente.
 
-<sup>3</sup> Il rilascio e la presentazione delle carte di soggiorno per stranieri sono retti dagli articoli 71–72 OASA[^35].[^36]
+<sup>3</sup> Il rilascio e la presentazione delle carte di soggiorno per stranieri sono retti dagli articoli 71–72 OASA[^37].[^38]
 
 # Sezione 3: Entrata, procedura di notificazione e di permesso
 
-###### Art. 7[^37] Procedura di rilascio del visto (art. 1 all. I dell’Acc. sulla libera circolazione delle persone e art. 1 all. K della Conv. AELS)
+###### Art. 7[^39] Procedura di rilascio del visto (art. 1 all. I dell’Acc. sulla libera circolazione delle persone e art. 1 all. K della Conv. AELS)
 
-Per i familiari di cittadini dell’UE o dell’AELS e per i prestatori di servizi di cui all’articolo 2 capoverso 3, che non possiedono la cittadinanza di uno Stato membro dell’UE o dell’AELS, sono applicabili le disposizioni in materia di obbligo del visto degli articoli 8 e 9 dell’ordinanza del 15 agosto 2018[^38] concernente l’entrata e il rilascio del visto. Il visto è rilasciato allorquando sono adempiute le condizioni per il rilascio di un permesso di soggiorno di breve durata UE/AELS o di un permesso di dimora UE/AELS secondo le disposizioni dell’Accordo sulla libera circolazione delle persone o della Convenzione AELS.
+Per i familiari di cittadini dell’UE o dell’AELS e per i prestatori di servizi di cui all’articolo 2 capoverso 3, che non possiedono la cittadinanza di uno Stato membro dell’UE o dell’AELS, sono applicabili le disposizioni in materia di obbligo del visto degli articoli 8 e 9 dell’ordinanza del 15 agosto 2018[^40] concernente l’entrata e il rilascio del visto. Il visto è rilasciato allorquando sono adempiute le condizioni per il rilascio di un permesso di soggiorno di breve durata UE/AELS o di un permesso di dimora UE/AELS secondo le disposizioni dell’Accordo sulla libera circolazione delle persone o della Convenzione AELS.
 
-###### Art. 8[^39]
+###### Art. 8[^41]
 
-###### Art. 9 Procedure di notificazione e di permesso[^40] (all. I art. 2 par. 4 dell’Acc. sulla libera circolazione delle persone e all. K app. 1 art. 2 par. 4 della Conv. AELS)[^41]
+###### Art. 9 Procedure di notificazione e di permesso[^42] (all. I art. 2 par. 4 dell’Acc. sulla libera circolazione delle persone e all. K app. 1 art. 2 par. 4 della Conv. AELS)[^43]
 
-<sup>1</sup> Le procedure di notificazione e di permesso sono rette dagli articoli 10–15 LStrI e dagli articoli 9, 10, 12, 13, 15 e 16 OASA[^42].[^43]
+<sup>1</sup> Le procedure di notificazione e di permesso sono rette dagli articoli 10–15 LStrI e dagli articoli 9, 10, 12, 13, 15 e 16 OASA[^44].[^45]
 
-<sup>1bis</sup> In caso di assunzione d’impiego sul territorio svizzero per una durata che non superi tre mesi per anno civile oppure in caso di prestazioni di servizi per il conto di un fornitore indipendente della durata massima di 90 giorni per anno civile, è applicabile per analogia la procedura di notificazione (obbligo di notificazione, procedura, elementi, termini) di cui all’articolo 6 della legge dell’8 ottobre 1999[^44] sui lavoratori distaccati in Svizzera e all’articolo 6 dell’ordinanza del 21 maggio 2003[^45] sui lavoratori distaccati in Svizzera. Non occorre notificare lo stipendio. In caso di assunzione d’impiego sul territorio svizzero per una durata che non superi tre mesi per anno civile, la notificazione avviene al più tardi la vigilia del giorno in cui ha inizio l’attività.[^46]
+<sup>1bis</sup> In caso di assunzione d’impiego sul territorio svizzero per una durata che non superi tre mesi per anno civile oppure in caso di prestazioni di servizi per il conto di un fornitore indipendente della durata massima di 90 giorni per anno civile, è applicabile per analogia la procedura di notificazione (obbligo di notificazione, procedura, elementi, termini) di cui all’articolo 6 della legge dell’8 ottobre 1999[^46] sui lavoratori distaccati in Svizzera e all’articolo 6 dell’ordinanza del 21 maggio 2003[^47] sui lavoratori distaccati in Svizzera. Non occorre notificare lo stipendio. In caso di assunzione d’impiego sul territorio svizzero per una durata che non superi tre mesi per anno civile, la notificazione avviene al più tardi la vigilia del giorno in cui ha inizio l’attività.[^48]
 
-<sup>1ter</sup> L’articolo 6 capoverso 4 della legge dell’8 ottobre 1999 sui lavoratori distaccati in Svizzera è applicabile per analogia alla trasmissione della notificazione alla Commissione tripartita cantonale nonché, se del caso, alla Commissione paritetica istituita da contratti collettivi di obbligatorietà generale (art. 9 cpv. 1<sup>bis</sup>primo periodo OLCP).[^47]
+<sup>1ter</sup> L’articolo 6 capoverso 4 della legge dell’8 ottobre 1999 sui lavoratori distaccati in Svizzera è applicabile per analogia alla trasmissione della notificazione alla Commissione tripartita cantonale nonché, se del caso, alla Commissione paritetica istituita da contratti collettivi di obbligatorietà generale (art. 9 cpv. 1<sup>bis</sup>primo periodo OLCP).[^49]
 
-<sup>2</sup> Per le notificazioni dei Cantoni e dei Comuni si applica l’articolo 5 dell’ordinanza SIMIC del 12 aprile 2006[^48].[^49]
+<sup>2</sup> Per le notificazioni dei Cantoni e dei Comuni si applica l’articolo 5 dell’ordinanza SIMIC del 12 aprile 2006[^50].[^51]
 
-<sup>3</sup> I frontalieri sono tenuti a notificare il cambiamento di posto di lavoro all’autorità competente nel luogo di lavoro. La notificazione dev’essere effettuata prima dell’assunzione d’impiego.[^50]
+<sup>3</sup> I frontalieri sono tenuti a notificare il cambiamento di posto di lavoro all’autorità competente nel luogo di lavoro. La notificazione dev’essere effettuata prima dell’assunzione d’impiego.[^52]
 
 <sup>4</sup> I frontalieri che durante la settimana dimorano in Svizzera sono tenuti a notificarsi presso l’autorità competente nel luogo di dimora. Il capoverso 1 si applica per analogia.
 
-# Sezione 4: Dimora con attività lucrativa[^51]
+# Sezione 4: Dimora con attività lucrativa[^53]
 
-###### Art. 10 e 11[^52]
+###### Art. 10 e 11[^54]
 
-###### Art. 12[^53] Deroghe ai contingenti massimi[^54]
+###### Art. 12[^55] Deroghe ai contingenti massimi[^56]
 
-<sup>1</sup> a <sup>3</sup> ... [^55]
+<sup>1 a <sup>3</sup></sup> ... [^57]
 
 <sup>4</sup> I contingenti massimi non si applicano ai cittadini del Liechtenstein.
 
 # Sezione 5: Prestazione transfrontaliera di servizi
 
-###### Art. 13[^56] Prestazione di servizi nel contesto di un pertinente accordo (art. 5 dell’Acc. sulla libera circolazione delle persone e art. 5 all. K della Conv. AELS)
+###### Art. 13[^58] Prestazione di servizi nel contesto di un pertinente accordo (art. 5 dell’Acc. sulla libera circolazione delle persone e art. 5 all. K della Conv. AELS)
 
-Le persone che forniscono un servizio transfrontaliero nel contesto di un accordo di prestazione di servizi tra la Svizzera e l’UE[^57] o l’AELS non necessitano di un permesso di soggiorno di breve durata per i soggiorni fino a 90 giorni lavorativi per anno civile. Se il servizio supera i 90 giorni lavorativi, è rilasciato un permesso di soggiorno di breve durata UE/AELS o un permesso di dimora UE/AELS per la durata del servizio.
+Le persone che forniscono un servizio transfrontaliero nel contesto di un accordo di prestazione di servizi tra la Svizzera e l’UE[^59] o l’AELS non necessitano di un permesso di soggiorno di breve durata per i soggiorni fino a 90 giorni lavorativi per anno civile. Se il servizio supera i 90 giorni lavorativi, è rilasciato un permesso di soggiorno di breve durata UE/AELS o un permesso di dimora UE/AELS per la durata del servizio.
 
-###### Art. 14[^58] Prestazioni di servizi fino a 90 giorni lavorativi
+###### Art. 14[^60] Prestazioni di servizi fino a 90 giorni lavorativi
 
 <sup>1</sup> In assenza di un accordo sulla prestazione di servizi, i cittadini dell’UE e dell’AELS e i prestatori di servizi giusta l’articolo 2 capoverso 3 non necessitano di un permesso di soggiorno di breve durata UE/AELS per la prestazione transfrontaliera di servizi fino a 90 giorni lavorativi per anno civile.
 
-<sup>2</sup> ...[^59]
+<sup>2</sup> ...[^61]
 
 ###### Art. 15 Prestazioni di servizi di oltre 90 giorni lavorativi (art. 20 all. I dell’Acc. sulla libera circolazione delle persone e art. 19 all. K appendice 1 della Conv. AELS)
 
-<sup>1</sup> In assenza di un accordo sulla prestazione di servizi e se la durata del servizio supera i 90 giorni lavorativi, ai cittadini dell’UE e dell’AELS e alle persone di cui all’articolo 2 capoverso 3 può essere rilasciato, per la durata del servizio, un permesso di soggiorno di breve durata UE/AELS o un permesso di dimora UE/AELS giusta l’articolo 4.[^60]
+<sup>1</sup> In assenza di un accordo sulla prestazione di servizi e se la durata del servizio supera i 90 giorni lavorativi, ai cittadini dell’UE e dell’AELS e alle persone di cui all’articolo 2 capoverso 3 può essere rilasciato, per la durata del servizio, un permesso di soggiorno di breve durata UE/AELS o un permesso di dimora UE/AELS giusta l’articolo 4.[^62]
 
-<sup>2</sup> Per l’ammissione sono applicabili le disposizioni della LStrI e dell’OASA[^61].[^62]
+<sup>2</sup> Per l’ammissione sono applicabili le disposizioni della LStrI e dell’OASA[^63].[^64]
 
 # Sezione 6: Dimora senza attività lucrativa
 
 ###### Art. 16 Mezzi finanziari (art. 24 all. I dell’Acc. sulla libera circolazione delle persone e art. 23 all. K della Conv. AELS)
 
-<sup>1</sup> I mezzi finanziari di cui dispongono un cittadino dell’UE o dell’AELS e i suoi familiari sono considerati sufficienti se superiori alle prestazioni d’assistenza concesse a un richiedente svizzero e se del caso ai suoi familiari, tenuto conto della loro situazione personale conformemente alle direttive CSIAS sull’impostazione e sul calcolo dell’aiuto sociale[^63].
+<sup>1</sup> I mezzi finanziari di cui dispongono un cittadino dell’UE o dell’AELS e i suoi familiari sono considerati sufficienti se superiori alle prestazioni d’assistenza concesse a un richiedente svizzero e se del caso ai suoi familiari, tenuto conto della loro situazione personale conformemente alle direttive CSIAS sull’impostazione e sul calcolo dell’aiuto sociale[^65].
 
-<sup>2</sup> I mezzi finanziari a disposizione di un cittadino dell’UE o dell’AELS avente diritto a una rendita o dei suoi familiari sono considerati sufficienti se superano l’importo che autorizzerebbe un richiedente svizzero e se del caso i suoi familiari a percepire le prestazioni complementari giusta la legge federale del 19 marzo 1965[^64] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità.
+<sup>2</sup> I mezzi finanziari a disposizione di un cittadino dell’UE o dell’AELS avente diritto a una rendita o dei suoi familiari sono considerati sufficienti se superano l’importo che autorizzerebbe un richiedente svizzero e se del caso i suoi familiari a percepire le prestazioni complementari giusta la legge federale del 19 marzo 1965[^66] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità.
 
 ###### Art. 17 Rinnovo del permesso di dimora UE/AELS (art. 24 all. I dell’Acc. sulla libera circolazione delle persone e art. 23 all. K appendice 1 della Conv. AELS)
 
@@ -150,7 +152,7 @@ Già dopo i primi due anni, le autorità competenti possono, se lo ritengono nec
 
 <sup>1</sup> Per la ricerca di un impiego, i cittadini dell’UE e dell’AELS non necessitano di un permesso se il soggiorno non supera tre mesi.
 
-<sup>2</sup> Se il soggiorno per la ricerca di un impiego si protrae oltre i primi tre mesi è rilasciato loro un permesso di soggiorno di breve durata UE/AELS della validità di tre mesi per anno civile, purché dispongano dei mezzi finanziari necessari al loro sostentamento.[^65]
+<sup>2</sup> Se il soggiorno per la ricerca di un impiego si protrae oltre i primi tre mesi è rilasciato loro un permesso di soggiorno di breve durata UE/AELS della validità di tre mesi per anno civile, purché dispongano dei mezzi finanziari necessari al loro sostentamento.[^67]
 
 <sup>3</sup> Questo permesso può essere prorogato fino a un anno purché i cittadini dell’UE e dell’AELS dimostrino i loro sforzi di ricerca e sussista una prospettiva reale di impiego.
 
@@ -166,7 +168,7 @@ Se non sono adempite le condizioni per l’ammissione in vista di un soggiorno s
 
 # Sezione 7: ...
 
-###### Art. 21[^66]
+###### Art. 21[^68]
 
 # Sezione 8: Diritto di rimanere in Svizzera (art. 4 all. I dell’Acc. sulla libera circolazione delle persone e art. 4 all. K appendice 1 della Conv. AELS)
 
@@ -176,13 +178,13 @@ Ai cittadini dell’UE e dell’AELS o ai loro familiari che possono prevalersi 
 
 # Sezione 9: Fine del soggiorno, misure di allontanamento e di respingimento
 
-###### Art. 23 Cessazione delle condizioni per il diritto di soggiorno (all. I art. 6 par. 6 dell’Acc. sulla libera circolazione delle persone e all. K app. 1 art. 6 par. 6 della Conv. AELS)[^67]
+###### Art. 23 Cessazione delle condizioni per il diritto di soggiorno (all. I art. 6 par. 6 dell’Acc. sulla libera circolazione delle persone e all. K app. 1 art. 6 par. 6 della Conv. AELS)[^69]
 
 <sup>1</sup> I permessi di soggiorno di breve durata UE/AELS, i permessi di dimora UE/AELS e i permessi per frontalieri UE/AELS possono essere revocati o non essere prorogati se non sono più adempite le condizioni per il loro rilascio.
 
-<sup>2</sup> Per quanto concerne il permesso di domicilio UE/AELS si applica l’articolo 63 LStrI.[^68]
+<sup>2</sup> Per quanto concerne il permesso di domicilio UE/AELS si applica l’articolo 63 LStrI.[^70]
 
-###### Art. 24[^69] Misure di allontanamento o di respingimento (art. 5 all. I dell’Acc. sulla libera circolazione delle persone e art. 5 all. K appendice I della Conv. AELS)
+###### Art. 24[^71] Misure di allontanamento o di respingimento (art. 5 all. I dell’Acc. sulla libera circolazione delle persone e art. 5 all. K appendice I della Conv. AELS)
 
 Le misure di allontanamento o di respingimento disposte dalle competenti autorità federali o cantonali secondo gli articoli 60–68 LStrI valgono per tutto il territorio della Svizzera.
 
@@ -196,32 +198,32 @@ Dopo il cambiamento di Cantone, il nuovo Cantone è competente in materia di mis
 
 I permessi giusta la presente ordinanza sono rilasciati dalle autorità cantonali competenti.
 
-###### Art. 27[^70]
+###### Art. 27[^72]
 
-###### Art. 28[^71] Controllo dei permessi
+###### Art. 28[^73] Controllo dei permessi
 
-Il controllo dei permessi dei cittadini dell’UE e dell’AELS da parte della Segreteria di Stato della migrazione (SEM)[^72] è retto dall’articolo 99 LStrI e dagli articoli 83 e 85 OASA[^73].
+Il controllo dei permessi dei cittadini dell’UE e dell’AELS da parte della Segreteria di Stato della migrazione (SEM)[^74] è retto dall’articolo 99 LStrI e dagli articoli 83 e 85 OASA[^75].
 
-###### Art. 29[^74] Competenza della SEM
+###### Art. 29[^76] Competenza della SEM
 
 La SEM è competente per:
 
 - a. l’approvazione dei primi permessi di dimora e delle proroghe per i cittadini dell’UE e dell’AELS non esercitanti attività lucrativa secondo l’articolo 20;
 - b. il controllo dei permessi giusta l’articolo 28.
 
-###### Art. 30[^75]
+###### Art. 30[^77]
 
 # Sezione 11: ...
 
-###### Art. 31[^76]
+###### Art. 31[^78]
 
-# Sezione 12: Disposizioni penali e sanzioni amministrative[^77]
+# Sezione 12: Disposizioni penali e sanzioni amministrative[^79]
 
-###### Art. 32[^78] Sanzioni amministrative [^79]
+###### Art. 32[^80] Sanzioni amministrative [^81]
 
 Le sanzioni amministrative sono rette dall’articolo 122 LStrI.
 
-###### Art. 32a[^80] Disposizioni penali
+###### Art. 32a[^82] Disposizioni penali
 
 <sup>1</sup> È punito con una multa fino a 5000 franchi chiunque, intenzionalmente o per negligenza, viola l’obbligo di notificazione previsto all’articolo 9 capoverso 1<sup>bis</sup>.
 
@@ -237,7 +239,7 @@ La SEM sorveglia l’esecuzione della presente ordinanza.
 
 ###### Art. 34
 
-L’ordinanza del 23 maggio 2001[^81] sull’introduzione della libera circolazione delle persone è abrogata.
+L’ordinanza del 23 maggio 2001[^83] sull’introduzione della libera circolazione delle persone è abrogata.
 
 # Sezione 15: Modifica del diritto vigente
 
@@ -245,7 +247,7 @@ L’ordinanza del 23 maggio 2001[^81] sull’introduzione della libera circolazi
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^82]
+...[^84]
 
 # Sezione 16: Disposizioni transitorie
 
@@ -259,7 +261,7 @@ Le seguenti ordinanze sono modificate come segue:
 
 Per le procedure pendenti al momento dell’entrata in vigore della presente ordinanza è applicabile il nuovo diritto.
 
-###### Art. 38[^83]
+###### Art. 38[^85]
 
 # Sezione 17: Entrata in vigore
 
@@ -267,7 +269,7 @@ Per le procedure pendenti al momento dell’entrata in vigore della presente ord
 
 La presente ordinanza entra in vigore il 1° giugno 2002.
 
-[^1]: Nuovo testo giusta la cifra III 1 dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^1]: Nuovo testo giusta la cifra III n. 1 dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
 [^2]: RS 142.20
 [^3]: RS 0.142.112.681
 [^4]: RU 2016 5251
@@ -297,56 +299,58 @@ La presente ordinanza entra in vigore il 1° giugno 2002.
 [^28]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 827).
 [^29]: Introdotto dalla cifra I dell’O del 2 mag. 2007 (RU 2007 2231). Abrogato dalla cifra I dell’O del 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 827).
 [^30]: Introdotto dalla cifra I dell’O del 18 feb. 2004 (RU 2004 1569). Nuovo testo giusta la cifra I dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 827).
-[^31]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
-[^32]: RS 142.201
+[^31]: RS 823.111
+[^32]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 839).
 [^33]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
-[^34]: Nuovo testo giusta l’all. n. 1 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^35]: RS 142.201
-[^36]: Nuovo testo giusta la cifra I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014 (RU 2014 1099).
-[^37]: Nuovo testo giusta l’art. 69 cpv. 2 n. 1 dell’O del 15 ago. 2018 concernente l’entrata e il rilascio del visto, in vigore dal 15 set. 2018 (RU 2018 3087).
-[^38]: RS 142.204
-[^39]: Abrogato dalla cifra I dell’O del 27 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 748).
-[^40]: Nuovo testo giusta la cifra I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
-[^41]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011 (RU 2011 1371).
-[^42]: RS 142.201
-[^43]: Nuovo testo giusta la cifra I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
-[^44]: RS 823.20
-[^45]: RS 823.201
-[^46]: Introdotto dalla cifra I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta l’all. n. 1 dell’O del 16 apr. 2013, in vigore dal 15 mag. 2013 (RU 2013 1259).
-[^47]: Introdotto dalla cifra I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
-[^48]: RS 142.513
-[^49]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RU 2006 1945).
-[^50]: Nuovo testo giusta l’all. n. 1 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^51]: Nuovo testo giusta la cifra I dell’O del 24 apr. 2013 (Mantenimento dei contingenti di permessi B nei confronti degli Stati dell’UE-8), in vigore dal 1° mag. 2013 (RU 2013 1247).
-[^52]: Abrogati dalla cifra I dell’O del 27 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 748).
-[^53]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 722).
-[^54]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 748).
-[^55]: Abrogati dalla cifra I dell’O del 27 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 748).
-[^56]: Nuovo testo giusta la cifra I dell’O del 18 feb. 2004, in vigore dal 1° giu. 2004 (RU 2004 1569).
-[^57]: Stati membri al momento della firma dell’Acc. del 21 giu. 1999 sulla libera circolazione delle persone.
-[^58]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2005, in vigore dal 1° apr. 2006 (RU 2006 923).
-[^59]: Abrogato dalla cifra I dell’O del 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 827).
-[^60]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011 (RU 2011 1371).
-[^61]: RS 142.201
-[^62]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
-[^63]: Queste direttive possono essere ordinate presso la Conferenza svizzera delle istituzioni dell’azione sociale (CSIAS), Mühlenplatz 3, 3000 Berna 13.
-[^64]: [RU 1965 535;1972 2314 cifra III; 1974 1589; 1978 391 cifra II n. 2; 1985 2017; 1986 699;1996 2466 all. n. 4; 1997 2952; 2000 2687; 2002 701 cifra I n. 6, 3371 all. n. 9, 3453; 2003 3837 all. n. 4; 2006 979 art. 2 n. 8; 2007 5259 cifra IV. RU 2007 6055 art. 35]. Vedi ora la LF del 6 ott. 2006 (RS 831.30).
-[^65]: Nuovo testo giusta la cifra I dell’O del 13 mar. 2015, in vigore dal 1° apr. 2015 (RU 2015 849).
-[^66]: Abrogato dalla cifra I dell’O del 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 827).
-[^67]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011 (RU 2011 1371).
-[^68]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
-[^69]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
-[^70]: Abrogato dalla cifra I dell’O del 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 827).
+[^34]: RS 142.201
+[^35]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
+[^36]: Nuovo testo giusta l’all. n. 1 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^37]: RS 142.201
+[^38]: Nuovo testo giusta la cifra I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014 (RU 2014 1099).
+[^39]: Nuovo testo giusta l’art. 69 cpv. 2 n. 1 dell’O del 15 ago. 2018 concernente l’entrata e il rilascio del visto, in vigore dal 15 set. 2018 (RU 2018 3087).
+[^40]: RS 142.204
+[^41]: Abrogato dalla cifra I dell’O del 27 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 748).
+[^42]: Nuovo testo giusta la cifra I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
+[^43]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011 (RU 2011 1371).
+[^44]: RS 142.201
+[^45]: Nuovo testo giusta la cifra I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
+[^46]: RS 823.20
+[^47]: RS 823.201
+[^48]: Introdotto dalla cifra I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta l’all. n. 1 dell’O del 16 apr. 2013, in vigore dal 15 mag. 2013 (RU 2013 1259).
+[^49]: Introdotto dalla cifra I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
+[^50]: RS 142.513
+[^51]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RU 2006 1945).
+[^52]: Nuovo testo giusta l’all. n. 1 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^53]: Nuovo testo giusta la cifra I dell’O del 24 apr. 2013 (Mantenimento dei contingenti di permessi B nei confronti degli Stati dell’UE-8), in vigore dal 1° mag. 2013 (RU 2013 1247).
+[^54]: Abrogati dalla cifra I dell’O del 27 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 748).
+[^55]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 722).
+[^56]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 748).
+[^57]: Abrogati dalla cifra I dell’O del 27 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 748).
+[^58]: Nuovo testo giusta la cifra I dell’O del 18 feb. 2004, in vigore dal 1° giu. 2004 (RU 2004 1569).
+[^59]: Stati membri al momento della firma dell’Acc. del 21 giu. 1999 sulla libera circolazione delle persone.
+[^60]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2005, in vigore dal 1° apr. 2006 (RU 2006 923).
+[^61]: Abrogato dalla cifra I dell’O del 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 827).
+[^62]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011 (RU 2011 1371).
+[^63]: RS 142.201
+[^64]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
+[^65]: Queste direttive possono essere ordinate presso la Conferenza svizzera delle istituzioni dell’azione sociale (CSIAS), Mühlenplatz 3, 3000 Berna 13.
+[^66]: [RU 1965 535;1972 2314 cifra III; 1974 1589; 1978 391 cifra II n. 2; 1985 2017; 1986 699;1996 2466 all. n. 4; 1997 2952; 2000 2687; 2002 701 cifra I n. 6, 3371 all. n. 9, 3453; 2003 3837 all. n. 4; 2006 979 art. 2 n. 8; 2007 5259 cifra IV. RU 2007 6055 art. 35]. Vedi ora la LF del 6 ott. 2006 (RS 831.30).
+[^67]: Nuovo testo giusta la cifra I dell’O del 13 mar. 2015, in vigore dal 1° apr. 2015 (RU 2015 849).
+[^68]: Abrogato dalla cifra I dell’O del 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 827).
+[^69]: Nuovo testo giusta la cifra I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011 (RU 2011 1371).
+[^70]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
 [^71]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
-[^72]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-[^73]: RS 142.201
-[^74]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 827).
-[^75]: Abrogato dalla cifra II dell’O del 20 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3985).
-[^76]: Abrogato dalla cifra II n. 3 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
-[^77]: Nuovo testo giusta la cifra I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
-[^78]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
-[^79]: Introdotta dall’all. n. 1 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^80]: Introdotto dalla cifra I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta l’all. n. 1 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^81]: [RU 2002 1729]
-[^82]: Le mod. possono essere consultate alla RU 2002 1741.
-[^83]: Abrogato dalla cifra I dell’O del 27 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 748).
+[^72]: Abrogato dalla cifra I dell’O del 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 827).
+[^73]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
+[^74]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+[^75]: RS 142.201
+[^76]: Nuovo testo giusta la cifra I dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 827).
+[^77]: Abrogato dalla cifra II dell’O del 20 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3985).
+[^78]: Abrogato dalla cifra II n. 3 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^79]: Nuovo testo giusta la cifra I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
+[^80]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
+[^81]: Introdotta dall’all. n. 1 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^82]: Introdotto dalla cifra I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta l’all. n. 1 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^83]: [RU 2002 1729]
+[^84]: Le mod. possono essere consultate alla RU 2002 1741.
+[^85]: Abrogato dalla cifra I dell’O del 27 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 748).
