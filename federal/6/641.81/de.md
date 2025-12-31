@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Bundesgesetz vom 19. Dezember 1997 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabegesetz, SVAG)"
 short: "SVAG"
 lang: "de"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20250301/de/xml/fedlex-data-admin-ch-eli-cc-2000-24-20250301-de-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2000-24-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über eine leistungsabhängige Schwerverkehrsabgabe
 
 (Schwerverkehrsabgabegesetz, SVAG)
 
-vom 19. Dezember 1997 (Stand am 1. März 2025)
+vom 19. Dezember 1997 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -53,7 +53,7 @@ Die Abgabe wird auf den im In- und Ausland immatrikulierten (in- und ausländisc
 
 <sup>2</sup> Für den Personentransport wird die Abgabe pauschal erhoben. Sie beträgt höchstens 5000 Franken pro Jahr. Der Bundesrat kann die Abgabe nach Fahrzeugkategorien abstufen.
 
-<sup>3</sup> Für Fahrten im unbegleiteten kombinierten Verkehr besteht Anspruch auf eine pauschale Rückerstattung. Der Bundesrat regelt die Einzelheiten.[^7]
+<sup>3</sup> …[^7]
 
 ###### Art. 5 Abgabepflichtige Personen
 
@@ -374,7 +374,7 @@ Datum des Inkrafttretens: 1. Januar 2001[^43] <br>Artikel 11 Absatz 2: 1. Februa
 [^4]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
 [^5]: Aufgehoben durch Ziff. I des BG vom 17. März 2023, mit Wirkung seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
 [^6]: Aufgehoben durch Ziff. I des BG vom 17. März 2023, mit Wirkung seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
-[^7]: Eingefügt durch Art. 6 Ziff. 1 des Verkehrsverlagerungsgesetzes vom 8. Okt. 1999, in Kraft seit 1. Jan. 2001 (AS 2000 2864; BBl 1999 6128).
+[^7]: Eingefügt durch Art. 6 Ziff. 1 des Verkehrsverlagerungsgesetzes vom 8. Okt. 1999 (AS 2000 2864; BBl 1999 6128). Aufgehoben durch Anhang Ziff. II 1 des Gütertransportgesetzes vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 749; BBl 2024 300).
 [^8]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
 [^9]: Eingefügt durch Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
 [^10]: Fassung gemäss Ziff. I des BG vom 17. März 2023, in Kraft seit 1. Mai 2024 (AS 2024 131; BBl 2022 2323).
