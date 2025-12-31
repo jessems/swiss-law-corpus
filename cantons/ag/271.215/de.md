@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "271.215"
 title: "Verordnung über die elektronische Übermittlung in Verfahren vor Verwaltungs- und Verwaltungsjustizbehörden"
 lang: "de"
-version: "2025-06-01"
-source: "https://www.lexfind.ch/tolv/253104/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256934/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1573"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die elektronische Übermittlung in Verfahren vor
 Verwaltungs- und Verwaltungsjustizbehörden *
 (Übermittlungsverordnung, ÜmV)
-Vom 9. Mai 2012 (Stand 1. Juni 2025)
+Vom 9. Mai 2012 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 7 Abs. 5 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1),
@@ -34,8 +34,8 @@ Kanton für Eingaben gemäss § 4a verfügt. *
 § 2
 Qualifizierte elektronische Zugänge *
 1
-Als qualifizierte elektronische Zugänge gelten die vom Bund gestützt auf die Verordnung über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren (VeÜ-ZSSV) vom 18.
-Juni 2010 2) anerkannten Zustellplattformen (Zustellplattformen). *
+Als qualifizierte elektronische Zugänge gelten die vom Bund gestützt auf die Verordnung über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren (VeÜ-ZSSV) vom
+18. Juni 2010 2) anerkannten Zustellplattformen (Zustellplattformen). *
 
 1)
 2)
@@ -425,12 +425,15 @@ Anhang 1
 
 23.04.2025
 23.04.2025
+26.11.2025
 
 01.06.2025
 01.06.2025
+01.01.2026
 
 § 2 Abs. 2bis
 Anhang 2
+Anhang 1
 
 Änderung
 Erstfassung
@@ -490,6 +493,7 @@ eingefügt
 Name und Inhalt geändert
 geändert
 eingefügt
+Inhalt geändert
 
 AGS Fundstelle
 2012/3-13
@@ -549,6 +553,7 @@ AGS Fundstelle
 2022/12-08
 2025/03-01
 2025/03-01
+2025/08-20
 
 7
 
@@ -729,10 +734,13 @@ Inkrafttreten
 01.07.2019
 01.07.2022
 
+Anhang 1
 Anhang 2
 
+26.11.2025
 23.04.2025
 
+01.01.2026
 01.06.2025
 
 8
@@ -794,6 +802,7 @@ eingefügt
 eingefügt
 eingefügt
 Name und Inhalt geändert
+Inhalt geändert
 eingefügt
 
 AGS Fundstelle
@@ -853,10 +862,11 @@ AGS Fundstelle
 2022/12-08
 2019/3-13
 2022/12-08
+2025/08-20
 2025/03-01
 
 271.215
-Anhang 1 1 (Stand 1. Juli 2022)
+Anhang 1 1 (Stand 1. Januar 2026)
 
 Behördenportale ohne Zustellfunktion gemäss § 2 Abs. 2
 Kantonale
@@ -885,17 +895,26 @@ Aufgabenbereichs
 Gesuche um Beiträge für
 Sportbauten, -anlagen, -geräte
 und -veranstaltungen
+Baugesuche
 
 Kultur macht Schule
 Swisslos-Fonds-Unterstützungsbeiträge im Bereich Kultur
 
 Swisslos-Sportfonds Aargau
 
+BVU
+
 1
+
+2
+
+Digitale Baugesuchsabwicklung
+(DIBA [eBau by Inosca]) 2
 
 Anhang 1 zur Verordnung über die elektronische Übermittlung in Verfahren vor
 Verwaltungs- und Verwaltungsjustizbehörden (Übermittlungsverordnung, ÜmV) vom
 9. Mai 2012 (SAR 271.215)
+Diese Anerkennung gilt befristet bis 30. Juni 2026.
 
 1
 
