@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III A/5"
 title: "Verordnung zu den Kosten im Zivil- und Strafprozess"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20A/5/versions/709/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20A/5/versions/2688/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7057"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zu den Kosten im Zivil- und Strafprozess
 
 (Zivil- und Strafprozesskostenverordnung)
 
-Vom 22.12.2010 (Stand 01.01.2011)
+Vom 22.12.2010 (Stand 01.01.2026)
 
 Der Landrat,
 
@@ -78,12 +78,12 @@ verordnet:
 <sup>1</sup> Im Strafuntersuchungsverfahren betragen die Gebühren:
 
 - a. bei Erledigung ohne Untersuchungsverfahren:
-  -  mit Nichtanhandnahmeverfügung: 50 bis 1000 Franken,
-  -  mit Strafbefehl: 50 bis 1500 Franken;
+  -  mit Nichtanhandnahmeverfügung: 200 bis 1000 Franken,
+  -  mit Strafbefehl: 200 bis 1500 Franken;
 - b. bei Durchführung des Untersuchungsverfahrens:
-  -  mit Einstellungsverfügung: 100 bis 40'000 Franken,
-  -  mit Strafbefehl: 100 bis 40'000 Franken,
-  -  mit Anklageerhebung: 100 bis 80'000 Franken.
+  -  mit Einstellungsverfügung: 200 bis 40'000 Franken,
+  -  mit Strafbefehl: 200 bis 40'000 Franken,
+  -  mit Anklageerhebung: 200 bis 80'000 Franken.
 
 ###### Art. 8 Gebühren für das Gerichtsverfahren
 
@@ -156,13 +156,23 @@ SBE XI/8 534
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 22.12.2010 | 01.01.2011 | Erlass | Erstfassung | SBE XI/8 534 |
+| 18.02.2026 | 01.01.2026 | Art. 7 Abs. 1, a., 1. | geändert | SBE 2026 08 |
+| 18.02.2026 | 01.01.2026 | Art. 7 Abs. 1, a., 2. | geändert | SBE 2026 08 |
+| 18.02.2026 | 01.01.2026 | Art. 7 Abs. 1, b., 1. | geändert | SBE 2026 08 |
+| 18.02.2026 | 01.01.2026 | Art. 7 Abs. 1, b., 2. | geändert | SBE 2026 08 |
+| 18.02.2026 | 01.01.2026 | Art. 7 Abs. 1, b., 3. | geändert | SBE 2026 08 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.12.2010 | 01.01.2011 | Erstfassung | SBE XI/8 534 |
+| Art. 7 Abs. 1, a., 1. | 18.02.2026 | 01.01.2026 | geändert | SBE 2026 08 |
+| Art. 7 Abs. 1, a., 2. | 18.02.2026 | 01.01.2026 | geändert | SBE 2026 08 |
+| Art. 7 Abs. 1, b., 1. | 18.02.2026 | 01.01.2026 | geändert | SBE 2026 08 |
+| Art. 7 Abs. 1, b., 2. | 18.02.2026 | 01.01.2026 | geändert | SBE 2026 08 |
+| Art. 7 Abs. 1, b., 3. | 18.02.2026 | 01.01.2026 | geändert | SBE 2026 08 |
 
-[^1]: GS III A/2
+[^1]: GS III A/2; GOG vom 5. September 2021 Art. 48
 [^2]: GS III C/1
 [^3]: GS III F/1
