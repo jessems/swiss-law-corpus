@@ -4,8 +4,8 @@ sr: "412.101.221.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/4"
 title: "Ordonnance du SEFRI du 27 novembre 2012 sur la formation professionnelle initiale de mouleuse de fonderie/mouleur de fonderie avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/4/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2013-4-20240401-fr-xml-10.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/4/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-4-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de mouleuse de fonderie/mouleur de fonderie avec certificat fédéral de capacité (CFC)[^1]*
 
-du 27 novembre 2012 (État le 1<sup>er</sup> avril 2024)
+du 27 novembre 2012 (État le 1<sup>er</sup> janvier 2026)
 
 | 41208 | Mouleuse de fonderie CFC/Mouleur de fonderie CFC Gussformerin EFZ/Gussformer EFZ Formatrice di fonderia AFC/Formatore di fonderia AFC |
 |---|---|
@@ -148,13 +148,13 @@ En outre, le plan de formation fixe:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
-###### Art. 10 Exigences posées aux formateurs[^10]
+###### Art. 10 Exigences posées aux formateurs[^11]
 
-Les exigences posées aux formateurs sont remplies par:[^11]
+Les exigences posées aux formateurs sont remplies par:[^12]
 
 - a. les mouleurs de fonderie CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les mouleurs de fonderie qualifiés justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
@@ -165,7 +165,7 @@ Les exigences posées aux formateurs sont remplies par:[^11]
 - g. les personnes titulaires d’un diplôme correspondant d’une haute école spécialisée et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - h. les personnes titulaires d’un diplôme correspondant d’une haute école universitaire et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation.
 
-###### Art. 11[^12] Nombre maximal de personnes en formation
+###### Art. 11[^13] Nombre maximal de personnes en formation
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -177,19 +177,19 @@ Les exigences posées aux formateurs sont remplies par:[^11]
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation, rapport de stage, rapport de formation et dossier des prestations[^13]
+# Section 7 Dossier de formation, rapport de stage, rapport de formation et dossier des prestations[^14]
 
-###### Art. 12 Dossier de formation et rapport de stage[^14]
+###### Art. 12 Dossier de formation et rapport de stage[^15]
 
 <sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
 
 <sup>2</sup> Une fois par semestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
 
-<sup>3</sup> …[^15]
+<sup>3</sup> …[^16]
 
 <sup>4</sup> À la fin du stage, l’entreprise de stage établit un rapport de stage.
 
-###### Art. 12a[^16] Rapport de formation
+###### Art. 12a[^17] Rapport de formation
 
 <sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
@@ -199,7 +199,7 @@ Les exigences posées aux formateurs sont remplies par:[^11]
 
 <sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 13 Dossier des prestations fournies pendant la formation scolaire et la formation en école[^17]
+###### Art. 13 Dossier des prestations fournies pendant la formation scolaire et la formation en école[^18]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
@@ -229,7 +229,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 16 à 24 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 3 à 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^18].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^19] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^20].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -249,7 +249,7 @@ La procédure de qualification avec examen final est réussie si:
 La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes ci-après:
 
 - a. la moyenne, arrondie à une note entière ou à une demi-note, des 6 notes semestrielles du domaine d’enseignement «technique de coulée»;
-- b. la moyenne, arrondie à une note entière ou à une demi-note, des 6 notes semestrielles du domaine d’enseignement «mécanique».[^19]
+- b. la moyenne, arrondie à une note entière ou à une demi-note, des 6 notes semestrielles du domaine d’enseignement «mécanique».[^21]
 
 <sup>4</sup>
 
@@ -336,7 +336,7 @@ Sont abrogés:
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2017 l’examen de fin d’apprentissage de mouleur de fonderie verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 23a[^20] Dispositions transitoires relatives à la modification du 12 octobre 2017
+###### Art. 23a[^22] Dispositions transitoires relatives à la modification du 12 octobre 2017
 
 <sup>1</sup> Les personnes qui ont commencé leur formation de mouleur de fonderie CFC avant l’entrée en vigueur de la modification du 12 octobre 2017 l’achèvent selon l’ancien droit, au plus tard toutefois d’ici au 31 décembre 2021.
 
@@ -356,15 +356,17 @@ Sont abrogés:
 [^6]: Nouvelle teneur selon le ch. I 140 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 140 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
-[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5815).
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
 [^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5815).
 [^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5815).
 [^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5815).
 [^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5815).
-[^15]: Abrogé par le ch. I de l’O du SEFRI du 12 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 5815).
-[^16]: Introduit par le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5815).
-[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5815).
-[^18]: RS 412.101.241
-[^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5815).
-[^20]: Introduit par le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5815).
+[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5815).
+[^16]: Abrogé par le ch. I de l’O du SEFRI du 12 oct. 2017, avec effet au 1er janv. 2018 (RO 2017 5815).
+[^17]: Introduit par le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5815).
+[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5815).
+[^19]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^20]: RS 412.101.241
+[^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5815).
+[^22]: Introduit par le ch. I de l’O du SEFRI du 12 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5815).
