@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/11"
 title: "Accordo del 17 novembre 2022tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord sul reciproco riconoscimento in materia di valutazione della conformità"
 lang: "it"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/11/20230201/it/xml/fedlex-data-admin-ch-eli-cc-2023-11-20230201-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/11/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2023-11-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Accordo<br>tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Ir
 
 Concluso il 17 novembre 2022<br>Applicato provvisoriamente dal 1° gennaio 2023<br>Entrato in vigore mediante scambio di note il 1° febbraio 2023[^1]
 
-(Stato 1° febbraio 2023)
+(Stato 1° gennaio 2026)
 
 La Confederazione Svizzera («Svizzera»)<br>e<br>il Regno Unito di Gran Bretagna e Irlanda del Nord («Regno Unito»),
 
@@ -332,7 +332,7 @@ Se una Parte constata che l’altra Parte non rispetta i termini del presente Ac
 
 <sup>1</sup> Il presente Accordo è ratificato o approvato dalle Parti conformemente alle loro rispettive procedure. Esso entra in vigore il 1° gennaio 2023 o il giorno della ricezione dell’ultima notifica trasmessa dalle Parti a conferma del completamento delle procedure interne, se posteriore.
 
-<sup>2</sup> Il presente Accordo è concluso per un periodo iniziale di tre anni. Ciascuna Parte può richiederne l’estensione per scritto almeno 6 mesi prima della scadenza del periodo iniziale.
+<sup>2</sup> Il presente Accordo è concluso per un periodo iniziale di tre anni[^7]. Ciascuna Parte può richiederne l’estensione per scritto almeno 6 mesi prima della scadenza del periodo iniziale.
 
 <sup>3</sup> In deroga al paragrafo 2, il Regno Unito o la Svizzera possono denunciare il presente accordo integralmente o in parte informando l’altra Parte per scritto con un preavviso di sei mesi.
 
@@ -568,3 +568,4 @@ Allegato III
 [^4]: RS 0.632.20 all. 1A.6
 [^5]: International Organization for Standardization
 [^6]: Commissione elettrotecnica internazionale
+[^7]: Mediante scambio di note dell’11 dic. 2025, la Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord hanno convenuto di prorogare l’Acc. fino al 31 dic. 2026. Lo scambio di note è entrato in vigore il 1° gen. 2026 (RU 2026 6).
