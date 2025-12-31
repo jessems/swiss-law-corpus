@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2025-04-01"
-source: "https://www.lexfind.ch/tolv/251556/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13123"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz
 über die Einführung des Schweizerischen
 Zivilgesetzbuches *
 (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB)
-vom 24. April 1988 (Stand 1. April 2025)
+vom 24. April 1988 (Stand 1. Januar 2026)
 
 Die Landsgemeinde,
 gestützt auf Art. 52 der Kantonsverfassung, in Ausführung von Art. 52
@@ -1135,10 +1135,13 @@ Teilungsbehörde
 Die im Schweizerischen Zivilgesetzbuch vorgeschriebene amtliche Mitwirkung bei der Sicherung und Teilung einer Erbschaft obliegt der kommunalen Teilungsbehörde; vorbehalten bleibt die Zuständigkeit der Justiz- und Sicherheitsdirektion und der Abteilung für öffentliche Inventarisationen.
 1
 
-Die kommunale Teilungsbehörde besteht aus einem Mitglied des
-Gemeinderates und der Gemeindeschreiberin oder dem Gemeindeschreiber; die Aufgaben der kommunalen Teilungsbehörde können
-durch Beschluss der Gemeindeversammlung einer Amtsstelle übertragen werden.
+Die kommunale Teilungsbehörde besteht aus mindestens zwei Mitgliedern. *
 2
+
+Der Gemeinderat wählt die kommunale Teilungsbehörde und regelt die
+Unterschriftsberechtigung. Er kann auch Mitglieder des Gemeinderates
+wählen. *
+3
 
 26)
 
@@ -2068,6 +2071,15 @@ vom 24. Oktober 2018
 Das kantonale Amtsnotariat übergibt die bei ihm hinterlegten Verfügungen von Todes wegen auf den Zeitpunkt des Inkrafttretens der Änderung vom 24. Oktober 2018 der jeweils zuständigen Wohnsitzgemeinde.
 1
 
+Art. 128c * Übergangsbestimmung zur Änderung
+vom 23. Oktober 2024
+Der Gemeinderat hat binnen eines Jahres seit Inkrafttreten dieser Änderung die Teilungsbehörde zu wählen. Bis zu diesem Zeitpunkt besteht
+die Teilungsbehörde aus den bisherigen Mitgliedern.
+1
+
+35
+
+211.1
 5 Schlussbestimmungen
 Art. 129
 
@@ -2077,9 +2089,6 @@ Art. 123 und 124 bleiben bis zu jenem Zeitpunkt in Kraft, bis neue gesetzliche B
 Bestimmungen über Reklamen in Kraft getreten sind.
 1
 
-35
-
-211.1
 Art. 130
 
 Flurgenossenschaften
@@ -3881,6 +3890,36 @@ eingefügt
 
 2023-002
 
+23.10.2024
+
+01.01.2026
+
+Art. 65 Abs. 2
+
+geändert
+
+2025-052
+
+23.10.2024
+
+01.01.2026
+
+Art. 65 Abs. 3
+
+eingefügt
+
+2025-052
+
+23.10.2024
+
+01.01.2026
+
+Art. 128c
+
+eingefügt
+
+2025-052
+
 27.11.2024
 
 01.04.2025
@@ -5215,6 +5254,26 @@ totalrevidiert
 
 A 1999, 1481, A 2000, 75
 
+Art. 65 Abs. 2
+
+23.10.2024
+
+01.01.2026
+
+geändert
+
+2025-052
+
+Art. 65 Abs. 3
+
+23.10.2024
+
+01.01.2026
+
+eingefügt
+
+2025-052
+
 Art. 67
 
 24.10.2018
@@ -5415,6 +5474,19 @@ geändert
 
 A 2014, 874, 2227, 2228
 
+45
+
+211.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Art. 83e
 
 29.04.1990
@@ -5434,19 +5506,6 @@ Titel 3.6.1b
 eingefügt
 
 A 1996, 550
-
-45
-
-211.1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 Art. 83f
 
@@ -5637,6 +5696,16 @@ Art. 128b
 eingefügt
 
 A 2018,1817, 2182
+
+Art. 128c
+
+23.10.2024
+
+01.01.2026
+
+eingefügt
+
+2025-052
 
 Art. 132
 
