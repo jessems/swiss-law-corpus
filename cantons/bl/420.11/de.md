@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "420.11"
 title: "Verordnung zum Einführungsgesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2024-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/420.11/versions/3755/show_as_json"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/420.11/versions/4434/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2474"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zur Interkantonalen Vereinbarung über das 
 
 (Vo EG IVöB)
 
-Vom 14.11.2023 (Stand 01.01.2024)
+Vom 14.11.2023 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -111,7 +111,7 @@ beschliesst:
 
 ###### § 8 Umweltschutz
 
-<sup>1</sup> Die zuständigen Fachstellen der Bau- und Umweltschutzdirektion[^15] haben folgende Aufgaben und Kompetenzen:
+<sup>1</sup> Die zuständigen Fachstellen der Bau- und Umweltschutzdirektion[^15] haben folgende Aufgaben und Kompetenzen: \*
 
 - a. Sie können kontrollieren, ob die Auftragnehmenden die auftragsrelevante Umweltschutzgesetzgebung gemäss ihrer Selbstdeklaration einhalten.
 - b. Sie können Auftragnehmenden, die gegen die relevanten Bestimmungen der Umweltschutzgesetzgebung verstossen, die Kontroll- und Behebungskosten in Rechnung stellen.
@@ -181,12 +181,14 @@ GS 2023.075
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 14.11.2023 | 01.01.2024 | Erlass | Erstfassung | GS 2023.075 |
+| 27.01.2026 | 01.01.2026 | § 8 Abs. 1 | geändert | 2026.009 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 14.11.2023 | 01.01.2024 | Erstfassung | GS 2023.075 |
+| § 8 Abs. 1 | 27.01.2026 | 01.01.2026 | geändert | 2026.009 |
 
 [^1]: SGS 100
 [^2]: SGS 420
@@ -202,5 +204,5 @@ GS 2023.075
 [^12]: https://www.ebg.admin.ch/ebg/de/home/dienstleistungen/logib-triage.html
 [^13]: SGS 814
 [^14]: SR 151.1
-[^15]: Amt für Umweltschutz und Energie, Lufthygieneamt beider Basel, Fachstelle Lärmschutz des Amts für Raumplanung.
+[^15]: Amt für Umweltschutz und Energie, Fachstelle Lärmschutz des Amts für Raumplanung.
 [^16]: https://simap.ch/shabforms/COMMON/application/applicationGrid.jsp?template=1&view=1&page=/MULTILANGUAGE/simap/content/start.jsp&language=DE
