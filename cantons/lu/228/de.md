@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "228"
 title: "Verordnung über die Grundbuchgebühren"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/237018/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10515"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 228
 Verordnung
 über die Grundbuchgebühren
 (Grundbuchgebührentarif, GBGT)
-vom 18. Mai 2015 (Stand 1. Januar 2023)
+vom 18. Mai 2015 (Stand 1. Januar 2026)
 
 Das Kantonsgericht des Kantons Luzern,
 gestützt auf Artikel 954 des Schweizerischen Zivilgesetzbuches vom 10. Dezember
@@ -322,7 +322,7 @@ Es werden die folgenden Gebühren erhoben:
 1. * Für telefonische, mündliche, schriftliche und elektronische Auskünfte und sonstige Verrichtungen, die in diesem Tarif nicht aufgeführt sind, z.B. Vorprüfungen,
 Abweisungen, Nachforschungen, je nach Zeitaufwand Fr. 20.– bis Fr. 1000.–.
 1a. * Für Zugriffe auf Informationssysteme, welche Grundbuchdaten anbieten, pro Benutzer oder Benutzerin zwischen Fr. 0.10 und Fr. 100.– für Einrichtungskosten,
-Lizenzen und einzelne Datenabfragen.
+Lizenzen und Datenabfragen.
 1b. * Für Zugriffe auf das Grundstückdateninformationssystem Gravis gemäss Anhang
 1 dieser Verordnung.
 1c. * Für Zugriffe auf das Grundstückdateninformationssystem Terravis gemäss Anhang 2 dieser Verordnung.
@@ -364,7 +364,7 @@ Bei amtlichen Verrichtungen ausserhalb des Büros werden den Parteien die Auslag
 in Rechnung gestellt.
 3
 
-Ab der zweiten Mahnung wird eine Gebühr von Fr. 40.– erhoben.
+Mahnkosten können in Rechnung gestellt werden. *
 
 § 17
 
@@ -416,14 +416,17 @@ Element
 Erlass
 § 14 Abs. 1, 1.
 § 14 Abs. 1, 1a.
+§ 14 Abs. 1, 1a.
 § 14 Abs. 1, 1b.
 § 14 Abs. 1, 1c.
 § 14 Abs. 1, 2.
 § 14 Abs. 1, 2a.
 § 14 Abs. 1, 2b.
 § 14 Abs. 1, 3.
+§ 16 Abs. 3
 § 17
 § 17 Abs. 1
+Anhang 1
 Anhang 1
 Anhang 2
 
@@ -431,60 +434,72 @@ Beschlussdatum
 18.05.2015
 08.02.2022
 08.02.2022
+11.11.2025
 08.02.2022
 08.02.2022
 08.02.2022
 08.02.2022
 08.02.2022
 08.02.2022
+11.11.2025
 19.09.2016
 19.09.2016
 08.02.2022
+11.11.2025
 08.02.2022
 
 Inkrafttreten
 01.06.2015
 01.01.2023
 01.01.2023
+01.01.2026
 01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2026
 01.10.2016
 01.10.2016
 01.01.2023
+01.01.2026
 01.01.2023
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 Titel geändert
 geändert
 eingefügt
+Inhalt geändert
 eingefügt
 
 Fundstelle G
 G 2015 174
 G 2023-016
 G 2023-016
+G 2025-088
 G 2023-016
 G 2023-016
 G 2023-016
 G 2023-016
 G 2023-016
 G 2023-016
+G 2025-088
 G 2016-44
 G 2016-44
 G 2023-016
+G 2025-088
 G 2023-016
 
 Nr. 228
@@ -506,6 +521,9 @@ Beschlussdatum
 08.02.2022
 08.02.2022
 08.02.2022
+11.11.2025
+11.11.2025
+11.11.2025
 
 Inkrafttreten
 01.06.2015
@@ -521,6 +539,9 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Erlass
@@ -536,6 +557,9 @@ Erlass
 § 14 Abs. 1, 3.
 Anhang 1
 Anhang 2
+§ 14 Abs. 1, 1a.
+§ 16 Abs. 3
+Anhang 1
 
 Änderung
 Erstfassung
@@ -551,6 +575,9 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+Inhalt geändert
 
 Fundstelle G
 G 2015 174
@@ -566,6 +593,9 @@ G 2023-016
 G 2023-016
 G 2023-016
 G 2023-016
+G 2025-088
+G 2025-088
+G 2025-088
 
 Nr. 228-A1
 
@@ -588,7 +618,7 @@ A1-2
 
 Einrichtungskosten pro Benutzer
 Lizenzkosten pro Benutzer
-Kosten für einzelne Abfragen
+Kosten für Abfragen
 Gebührenansätze
 
 Die Gebühren für die Leistungen im Sinne von A1-1 betragen inklusive Mehrwertsteuer:
@@ -646,7 +676,8 @@ Die Basisabfrage beinhaltet folgende Daten: Eigentum, Erwerbsart, Bodenbedeckung
 Die erweiterte Abfrage beinhaltet maximal folgende Daten: Dienstbarkeiten,
 Anmerkungen, Vormerkungen, Grundstückschatzungen, Gebäudewert und
 Pfandrechte.
-Die Gebühren gemäss Buchstabe c) werden monatlich in Rechnung gestellt.
+Die Gebühren gemäss Buchstabe c) werden jährlich in Rechnung gestellt. In
+jedem Fall wird eine Mindestgebühr von Fr. 100.– für die Abfragen erhoben.
 
 A1-3
 Das Grundbuch kann auf die Veranlagung von Gebühren ganz oder teilweise verzichten,
