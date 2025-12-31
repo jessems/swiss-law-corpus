@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Ordonnance de l'OFCOM du 18 novembre 2020 sur l'utilisation du spectre des fréquences de radiocommunication (OOUS)"
 short: "OOUS"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-914-20250101-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-914-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFCOM <br>sur l’utilisation du spectre des fréquences <br>d
 
 (OOUS)
 
-du 18 novembre 2020 (État le 1<sup>er</sup> janvier 2025)
+du 18 novembre 2020 (État le 1<sup>er</sup> janvier 2026)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -140,9 +140,9 @@ Annexe 1
 
 (art. 1, al. 1)
 
-# Utilisations de fréquences qui, en vertu de l’art. 8, al. 2, let. a, b et d, OUS, ne requièrent aucune concession, ni annonce préalable, ni certificat de capacité[^9]
+# Utilisations de fréquences qui, en vertu de l’art. 8, al. 2, let. a, b et d, OUS, ne requièrent aucune concession, ni annonce préalable, ni certificat de capacité<sup>[^9]</sup>
 
-Version 7 du 12 novembre 2024
+Version 8 du 12 novembre 2025
 
 Annexe 2
 
@@ -193,7 +193,7 @@ Annexe 4
 
 ## 1. Domaines de fréquences utilisables par les titulaires d’un certificat de capacité selon l’art. 44, al. 1, let. a, ch. 1 à 3, OUS
 
-| Domaine de fréquences |  |  | Statut pour les liaisons terrestres | Statut pour les liaisons de radioamateurs par satellite | Puissance maximale d’émission<sup>a</sup> |
+| Domaine de fréquences | Statut pour <br>les liaisons <br>terrestres | Statut pour <br>les liaisons <br>de radioamateurs <br>par satellite | Puissance <br>maximale <br>d’émission<sup>a</sup> |  |  |
 |---|---|---|---|---|---|
 | 135,700 | – | 137,800 kHz | secondaire<sup>b</sup> | non admis | 1 W ERP<sup>e</sup> |
 | 472,000 | – | 479,000 kHz | secondaire<sup>b</sup> | non admis | 5 W EIRP<sup>f</sup> |
@@ -216,18 +216,15 @@ Annexe 4
 | 430,000 | – | 435,000 MHz | secondaire<sup>b</sup> | non admis | 1000 W |
 | 435,000 | – | 438,000 MHz | primaire | secondaire<sup>b</sup> | 1000 W |
 | 438,000 | – | 440,000 MHz | secondaire<sup>b</sup> | non admis | 1000 W |
-| 1240,000 | – | 1260,000 MHz | secondaire<sup>c</sup> | non admis | 1000 W |
-| 1260,000 | – | 1270,000 MHz | secondaire<sup>b</sup> | secondaire<sup>b,</sup> <sup>d</sup> | 1000 W |
+| 1240,000 | – | 1260,000 MHz | secondaire<sup>b,</sup><sup>c</sup> | non admis | 1000 W |
+| 1260,000 | – | 1270,000 MHz | secondaire<sup>b</sup> | secondaire<sup>b,d</sup> | 1000 W |
 | 1270,000 | – | 1300,000 MHz | secondaire<sup>b</sup> | non admis | 1000 W |
-| 2300,000 | – | 2308,000 MHz | secondaire<sup>c</sup> | non admis | 100 W |
-| 2308,000 | – | 2312,000 MHz | secondaire<sup>b</sup> | non admis | 100 W |
-| 2312,000 | – | 2400,000 MHz | secondaire<sup>c</sup> | non admis | 100 W |
-| 2400,000 | – | 2450,000 MHz | secondaire<sup>c</sup> | secondaire<sup>c</sup> | 100 W |
-| 5650,000 | – | 5670,000 MHz | secondaire<sup>c</sup> | secondaire<sup>c,</sup> <sup>d</sup> | 100 W |
-| 5670,000 | – | 5725,000 MHz | secondaire<sup>c</sup> | non admis | 100 W |
-| 5725,000 | – | 5850,000 MHz | secondaire<sup>b</sup> | non admis | 100 W |
+| 2300,000 | – | 2400,000 MHz | secondaire<sup>b,g</sup> | non admis | 100 W |
+| 2400,000 | – | 2450,000 MHz | secondaire<sup>b,g</sup> | secondaire<sup>b,g</sup> | 100 W |
+| 5650,000 | – | 5670,000 MHz | secondaire<sup>b</sup> | secondaire<sup>b,</sup><sup>d</sup> | 100 W |
+| 5670,000 | – | 5850,000 MHz | secondaire<sup>b</sup> | non admis | 100 W |
 | 10000,000 | – | 10450,000 MHz | secondaire<sup>b</sup> | non admis | 100 W |
-| 10450,000 | – | 10500,000 MHz | secondaire<sup>b</sup> | secondaire | 100 W |
+| 10450,000 | – | 10500,000 MHz | secondaire<sup>b</sup> | secondaire<sup>b</sup> | 100 W |
 | 24000,000 | – | 24050,000 MHz | primaire | primaire | 10 W |
 | 24050,000 | – | 24250,000 MHz | secondaire<sup>b</sup> | non admis | 10 W |
 | 47,000 | – | 47,200 GHz | primaire | primaire | 10 W |
@@ -240,20 +237,20 @@ Annexe 4
 | 241,000 | – | 248,000 GHz | secondaire<sup>b</sup> | secondaire<sup>b</sup> | 10 W |
 | 248,000 | – | 250,000 GHz | primaire | primaire | 10 W |
 
-## 2. Domaines de fréquences utilisables par les titulaires d’un certificat <br>de capacité selon l’art. 44, al. 1, let. a, ch. 4, OUS
+## 2. Domaines de fréquences utilisables par les titulaires d’un certificat de capacité selon l’art. 44, al. 1, let. a, ch. 4, OUS
 
-| Domaine de fréquences |  |  | Statut pour les liaisons terrestres | Statut pour les liaisons de radioamateurs par satellite | Puissance maximale d’émission<sup>a</sup> |
+| Domaine de fréquences | Statut pour <br>les liaisons <br>terrestres | Statut pour <br>les liaisons <br>de radioamateurs <br>par satellite | Puissance <br>maximale <br>d’émission<sup>a</sup> |  |  |
 |---|---|---|---|---|---|
-| 144,000 | – | 146,000 MHz | primaire | primaire | 50 W |
-| 430,000 | – | 435,000 MHz | secondaire<sup>b</sup> | non admis | 50 W |
-| 435,000 | – | 438,000 MHz | primaire | secondaire<sup>b</sup> | 50 W |
-| 438,000 | – | 440,000 MHz | secondaire<sup>b</sup> | non admis | 50 W |
 | 1810,000 | – | 1850,000 kHz | primaire | non admis | 100 W |
 | 1850,000 | – | 2000,000 kHz | secondaire<sup>b</sup> | non admis | 100 W |
 | 3500,000 | – | 3800,000 kHz | secondaire<sup>b</sup> | non admis | 100 W |
 | 21000,000 | – | 21450,000 kHz | primaire | primaire | 100 W |
 | 28000,000 | – | 29700,000 kHz | primaire | primaire | 100 W |
-| a La puissance de crête à la sortie d’un émetteur est la moyenne de la puissance qu’un émetteur peut fournir au cours d’un cycle de radiofréquence correspondant à l’amplitude maximale de l’enveloppe de modulation (PEP).b Domaine de fréquences également disponible pour d’autres usagers qui peuvent l’utiliser en priorité.c Domaine de fréquences qui ne peut être utilisé qu’une fois l’annonce faite auprès de l’OFCOM conformément à l’art 33, al. 1, let. d, OUS.d Uniquement pour les liaisons de la Terre au satellite.e Effective Radiated Power.f Effective Isotropically Radiated Power. |  |  |  |  |  |
+| 144,000 | – | 146,000 MHz | primaire | primaire | 50 W |
+| 430,000 | – | 435,000 MHz | secondaire<sup>b</sup> | non admis | 50 W |
+| 435,000 | – | 438,000 MHz | primaire | secondaire<sup>b</sup> | 50 W |
+| 438,000 | – | 440,000 MHz | secondaire<sup>b</sup> | non admis | 50 W |
+| <sup>a</sup> La puissance de crête à la sortie d’un émetteur est la moyenne de la puissance qu’un émetteur peut fournir au cours d’un cycle de radiofréquence correspondant à l’amplitude maximale de l’enveloppe de modulation (PEP).<sup>b</sup> Domaine de fréquences également disponible pour d’autres usagers qui peuvent l’utiliser en priorité.<sup>c</sup> Domaine de fréquences qui ne peut être utilisé que si son utilisation a été préalablement annoncée à l’OFCOM conformément à l’art. 33, al. 1, let. d, OUS.<sup>d</sup> Uniquement pour les liaisons de la Terre au satellite.<sup>e</sup> Effective Radiated Power.<sup>f</sup> Effective Isotropically Radiated Power.<sup>g</sup> Domaine de fréquences qui ne peut être utilisé avec une puissance d’émission supérieure à 20 W que si son utilisation a été préalablement annoncée à l’OFCOM conformément à l’art. 33, al. 1, let. d, OUS. |  |  |  |  |  |
 
 Annexe 5
 
@@ -276,5 +273,5 @@ Annexe 5
 [^6]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 18 avr. 2024, en vigueur depuis le 1er juin 2024 (RO 2024 179).
 [^7]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 18 avr. 2024, en vigueur depuis le 1er juin 2024 (RO 2024 179).
 [^8]: [RO 2007 1023, 7087; 2009 1089, 4231; 2011 5267; 2012 6573; 2015 2775, 4979; 2016 1685; 2017 3203, 7145; 2018 2689; 2019 989, 2573, 4247; 2020 1223, 3565]
-[^9]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/695 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. Des tirés à part peuvent être obtenus contre paiement auprès de l’OFCL, Vente des publications fédérales, 3003 Berne (www.bundespublikationen.admin.ch).
+[^9]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/736 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. Des tirés à part peuvent être obtenus contre paiement auprès de l’OFCL, Vente des publications fédérales, 3003 Berne ( www.publicationsfederales.admin.ch ).
 [^10]: Le texte des prescriptions d’examen peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou à l’adresse Internet www.ofcom.admin.ch > Fréquences et antennes > Examens de radiocommunication.
