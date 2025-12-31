@@ -3,126 +3,61 @@ jurisdiction: "ZG"
 number: "154.26"
 title: "Regierungsratsbeschluss über die Ausrichtung einer Teuerungszulage an das Staatspersonal"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249531/de"
+version: "2026-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.26/versions/2949/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19916"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 154.26
 
-Regierungsratsbeschluss über die Ausrichtung einer
-Teuerungszulage an das Staatspersonal
-Vom 10. Oktober 2024 (Stand 1. Januar 2025)
+Regierungsratsbeschluss über die Ausrichtung einer Teuerungszulage an das Staatspersonal
+
+Vom 21. Oktober 2025 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 5 Abs. 2 des Gesetzes über die Rechtsstellung der Mitglieder
-des Regierungsrats vom 1. Februar 19901), § 51 des Gesetzes über das
-Arbeitsverhältnis des Staatspersonals (Personalgesetz, PG) vom 1. September 19942), § 3 Abs. 3 des Gesetzes über das Dienstverhältnis und die Besoldung der Lehrpersonen an den gemeindlichen Schulen (Lehrpersonalgesetz)
-vom 21. Oktober 19763), § 9 Abs. 2 des Gesetzes über die Entschädigung
-der nebenamtlichen Behördenmitglieder (Nebenamtsgesetz) vom 27. Januar
-19944), § 78 Abs. 1 und 2 des Schulgesetzes (SchulG) vom 27. September
-1990 5) sowie § 4 Abs. 2 der Verordnung betreffend Pauschalbeträge an die
-Besoldung des gemeindlichen Lehrpersonals (Schulsubventions-Verordnung) vom 25. November 2008 6),
+
+gestützt auf § 5 Abs. 2 des Gesetzes über die Rechtsstellung der Mitglieder des Regierungsrats vom 1. Februar 1990[^1], § 51 des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz, PG) vom 1. September 1994[^2], § 3 Abs. 3 des Gesetzes über das Dienstverhältnis und die Besoldung der Lehrpersonen an den gemeindlichen Schulen (Lehrpersonalgesetz) vom 21. Oktober 1976[^3], § 9 Abs. 2 des Gesetzes über die Entschädigung der nebenamtlichen Behördenmitglieder (Nebenamtsgesetz) vom 27. Januar 1994[^4], § 43 Abs. 7 sowie § 78 Abs. 1 und 2 des Schulgesetzes (SchulG) vom 27. September 1990[^5] sowie § 4 Abs. 2 der Verordnung betreffend Pauschalbeträge an die Besoldung des gemeindlichen Lehrpersonals (Schulsubventions-Verordnung) vom 25. November 2008[^6],
+
 beschliesst:
-§ 1
-1
-Ab 1. Januar 2025 wird auf die Jahreslöhne gemäss Personalgesetz vom
-1. September 19947) eine Teuerungszulage von 0,86% ausgerichtet.
 
-1)
-2)
-3)
-4)
-5)
-6)
-7)
+###### § 1
 
-BGS 151.2
-BGS 154.21
-BGS 412.31
-BGS 154.25
-BGS 412.11
-BGS 412.312
-BGS 154.21
+<sup>1</sup> Ab 1. Januar 2026 wird die Teuerungszulage gemäss § 40 Abs. 1 des Personalgesetzes[^7] um den Teuerungsausgleich von 0.29 % auf 5.08 % erhöht.
 
-GS 2024/068
+<sup>2</sup> Eine analog zu Abs. 1 angepasste Teuerungszulage wird zudem ausgerichtet auf:
 
-1
+- a) die Pauschalen bzw. Kantonsbeiträge gemäss § 3 Abs. 1 und 2 des Lehrpersonalgesetzes[^8], gemäss § 1 und § 3 Abs. 1 der Verordnung betreffend Pauschalbeiträge an die Besoldung des gemeindlichen Lehrpersonals[^9] sowie gemäss § 43 Abs. 7 und § 78 Abs. 1 und 2 des Schulgesetzes[^10];
+- b) das Regierungratsgehalt gemäss § 5 Abs. 1 des Gesetzes über die Rechtsstellung der Mitglieder des Regierungsrats[^11];
+- c) die in den §§ 4 bis 8 des Nebenamtsgesetzes[^12]enthaltenen Entschädigungsansätze.
 
-154.26
-2
+###### § 2
 
-Eine analog zu Abs. 1 angepasste Teuerungszulage wird zudem ausgerichtet auf:
-a) die Pauschalen bzw. Kantonsbeiträge gemäss § 3 Abs. 1 und 2 des
-Lehrpersonalgesetzes vom 21. Oktober 19768), gemäss § 1 und § 3
-Abs. 1 der Verordnung betreffend Pauschalbeiträge an die Besoldung
-des gemeindlichen Lehrpersonals vom 25. November 20089) sowie gemäss § 78 Abs. 1 und 2 des Schulgesetzes (SchulG) vom 27. September 199010) ;
-b) das Regierungratsgehalt gemäss § 5 Abs. 1 des Gesetzes über die
-Rechtsstellung der Mitglieder des Regierungsrats vom 1. Februar
-199011);
-c) die in den §§ 4 bis 8 des Nebenamtsgesetzes vom 27. Januar
-199412)enthaltenen Entschädigungsansätze.
-§ 2
-1
-Mit der Ausrichtung dieser Teuerungszulage auf die seit dem 1. Januar
-2024 geltenden Jahreslöhne und Entschädigungen, welche auf einem
-Landesindex der Konsumentenpreise von 104,3 Punkten basieren, ist ein
-Stand von 105,2 Indexpunkten (September 2024) ausgeglichen (Dezember
-2010 = 100).
+<sup>1</sup> Mit der Ausrichtung dieser Teuerungszulage auf die seit dem 1. Januar 2025 geltenden Jahreslöhne und Entschädigungen, welche auf einem Landesindex der Konsumentenpreise von 105,2 Punkten basieren, ist ein Stand von 105,5 Indexpunkten (September 2025) ausgeglichen (Dezember 2010 = 100).
 
-8)
+GS 2025/055
 
-BGS 412.31
-BGS 412.312
-10)
-BGS 412.11
-11)
-BGS 151.2
-12)
-BGS 154.25
-9)
+# Änderungstabelle - Nach Beschluss
 
-2
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 21.10.2025 | 01.01.2026 | Erlass | Erstfassung | GS 2025/055 |
 
-154.26
+# Änderungstabelle - Nach Artikel
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-10.10.2024
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.10.2025 | 01.01.2026 | Erstfassung | GS 2025/055 |
 
-Inkrafttreten
-01.01.2025
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-GS Fundstelle
-GS 2024/068
-
-3
-
-154.26
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-4
-
-Beschluss
-10.10.2024
-
-Inkrafttreten
-01.01.2025
-
-Änderung
-Erstfassung
-
-GS Fundstelle
-GS 2024/068
+[^1]: BGS 151.2
+[^2]: BGS 154.21
+[^3]: BGS 412.31
+[^4]: BGS 154.25
+[^5]: BGS 412.11
+[^6]: BGS 412.312
+[^7]: BGS 154.21
+[^8]: BGS 412.31
+[^9]: BGS 412.312
+[^10]: BGS 412.11
+[^11]: BGS 151.2
+[^12]: BGS 154.25
