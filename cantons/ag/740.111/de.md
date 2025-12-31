@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "740.111"
 title: "Verordnung über die Geoinformation im Kanton Aargau"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249003/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256953/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1559"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Geoinformation im Kanton Aargau (Kantonale
 Geoinformationsverordnung, KGeoIV)
-Vom 16. November 2011 (Stand 1. Januar 2025)
+Vom 16. November 2011 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 3 Abs. 3, 5, 7, 8 Abs. 3, 9 Abs. 3 und 4, 11 Abs. 2, 13, 16 Abs. 3,
@@ -251,7 +251,7 @@ Einwilligung nachträglich von Amtes wegen durchgeführt.
 § 18
 Pflichten der Nutzerinnen und Nutzer
 1 Nutzerinnen und Nutzer der Geobasisdaten des kantonalen Rechts und der übrigen
-Geobasisdaten
+Geodaten *
 a)
 sind für die Einhaltung der Vorschriften über den Datenschutz verantwortlich,
 b)
@@ -644,22 +644,13 @@ Prozentsatz gemäss § 21 KGeoIG
 
 …
 
-§ 52
-Übergangsbestimmungen
-1 Die Geobasisdaten des kantonalen Rechts entsprechen ab 1. Januar 2022 vollumfänglich den qualitativen und technischen Anforderungen des KGeoIG und dieser
-Verordnung. *
+§ 52 *
+
+…
 
 15
 
 740.111
-2 Das AGIS-Board beschliesst innert 12 Monaten nach Inkrafttreten dieser Verord-
-
-nung einen verbindlichen Umsetzungsplan. *
-3 An die Kosten, die den Gemeinden auf der Grundlage des Umsetzungsplans wegen
-zwingender Anpassungen der IT-Infrastruktur, der Software und der Modellierungen
-an die neuen qualitativen und technischen Anforderungen entstehen, bezahlt der Kanton 20 %.
-4 Die Gemeinden reichen ein Gesuch um Kostenerstattung mit einer Schlussabrechnung und den Belegen bis spätestens zum 31. Dezember 2021 beim AGIS-Servicecenter ein. *
-5 Die Tragung der Kosten der amtlichen Vermessung richtet sich nach dem beim Beginn der Vermessungsvorhaben geltenden Recht.
 § 53
 Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar
@@ -1028,6 +1019,10 @@ Beschluss
 13.11.2024
 13.11.2024
 13.11.2024
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
 
 18
 
@@ -1053,6 +1048,10 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Anhang 03
@@ -1076,6 +1075,10 @@ Anhang 01
 § 51
 Anhang 01
 Anhang 02
+§ 18 Abs. 1
+§ 52
+Anhang 01
+Anhang 03
 
 Änderung
 Inhalt geändert
@@ -1095,6 +1098,10 @@ geändert
 aufgehoben
 eingefügt
 geändert
+geändert
+aufgehoben
+Inhalt geändert
+Inhalt geändert
 geändert
 aufgehoben
 Inhalt geändert
@@ -1122,6 +1129,10 @@ AGS Fundstelle
 2024/10-18
 2024/10-18
 2024/10-18
+2025/06-14
+2025/06-14
+2025/06-14
+2025/06-14
 
 740.111
 Änderungstabelle - Nach Paragraph
@@ -1129,6 +1140,7 @@ Element
 Erlass
 Ingress
 § 16a
+§ 18 Abs. 1
 § 21 Abs. 1, lit. b)
 § 21 Abs. 1, lit. b)
 § 21 Abs. 1, lit. c)
@@ -1180,6 +1192,7 @@ Titel 3bis.
 § 45 Abs. 1, lit. a)
 § 47 Abs. 1, lit. e)
 § 51
+§ 52
 § 52 Abs. 1
 § 52 Abs. 2
 § 52 Abs. 4
@@ -1189,6 +1202,7 @@ Beschluss
 16.11.2011
 13.09.2017
 18.10.2023
+03.09.2025
 31.10.2012
 10.04.2019
 31.10.2012
@@ -1240,6 +1254,7 @@ Beschluss
 13.11.2024
 18.10.2023
 13.11.2024
+03.09.2025
 16.09.2020
 31.10.2012
 31.10.2012
@@ -1249,6 +1264,7 @@ Inkrafttreten
 01.01.2012
 01.01.2018
 01.01.2024
+01.01.2026
 01.01.2013
 01.07.2019
 01.01.2013
@@ -1300,6 +1316,7 @@ Inkrafttreten
 01.01.2025
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2021
 01.01.2013
 01.01.2013
@@ -1312,16 +1329,10 @@ Anhang 01
 01.01.2014
 
 Anhang 01
-Anhang 01
-Anhang 01
 
 05.11.2014
-19.10.2016
-26.10.2016
 
 01.01.2015
-01.01.2017
-01.01.2017
 
 Änderung
 Erstfassung
@@ -1333,6 +1344,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 Titel geändert
@@ -1376,6 +1388,7 @@ geändert
 geändert
 eingefügt
 geändert
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
@@ -1383,14 +1396,13 @@ geändert
 geändert
 Name und Inhalt geändert
 Name und Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
 2011/6-27
 2017/8-05
 2023/10-13
+2025/06-14
 2012/7-27
 2019/3-08
 2012/7-27
@@ -1442,14 +1454,13 @@ AGS Fundstelle
 2024/10-18
 2023/10-13
 2024/10-18
+2025/06-14
 2020/14-08
 2012/7-27
 2012/7-27
 2012/7-27
 2013/7-27
 2014/6-16
-2016/7-24
-2016/7-35
 
 19
 
@@ -1464,6 +1475,9 @@ Anhang 01
 Anhang 01
 Anhang 01
 Anhang 01
+Anhang 01
+Anhang 01
+Anhang 01
 Anhang 02
 Anhang 02
 Anhang 02
@@ -1472,6 +1486,7 @@ Anhang 02
 Anhang 02
 Anhang 02
 Anhang 02
+Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
@@ -1480,6 +1495,8 @@ Anhang 03
 20
 
 Beschluss
+19.10.2016
+26.10.2016
 17.05.2017
 18.10.2017
 22.08.2018
@@ -1489,6 +1506,7 @@ Beschluss
 01.09.2021
 18.10.2023
 13.11.2024
+03.09.2025
 31.10.2012
 05.11.2014
 19.10.2016
@@ -1501,8 +1519,11 @@ Beschluss
 06.11.2013
 19.10.2016
 16.09.2020
+03.09.2025
 
 Inkrafttreten
+01.01.2017
+01.01.2017
 01.07.2017
 01.01.2018
 01.01.2019
@@ -1512,6 +1533,7 @@ Inkrafttreten
 01.01.2022
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2013
 01.01.2015
 01.01.2017
@@ -1524,6 +1546,7 @@ Inkrafttreten
 01.01.2014
 01.01.2017
 01.01.2021
+01.01.2026
 
 Änderung
 Inhalt geändert
@@ -1547,8 +1570,14 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
+2016/7-24
+2016/7-35
 2017/5-30
 2017/9-18
 2018/6-05
@@ -1558,6 +1587,7 @@ AGS Fundstelle
 2021/12-26
 2023/10-13
 2024/10-18
+2025/06-14
 2012/7-27
 2014/6-16
 2016/7-24
@@ -1570,9 +1600,10 @@ AGS Fundstelle
 2013/7-27
 2016/7-24
 2020/14-08
+2025/06-14
 
 740.111
-Anhang 1 1 (Stand 1. Januar 2025)
+Anhang 1 1 (Stand 1. Januar 2026)
 Katalog der Geobasisdaten nach kantonalem Recht
 
 Kanton
@@ -1693,6 +1724,9 @@ A
 
 740.111
 14-AG Aufgehoben.
+15-AG Archäologische
+Fundstellen
+
 SAR 495.200 §§ 23 lit. c,
 24 lit. b, 40
 SAR 495.211 §§ 23
@@ -1739,9 +1773,6 @@ C
 AGV
 
 A
-
-15-AG Archäologische
-Fundstellen
 
 16-AG Bevölkerungsschutzregionen
 
@@ -2038,8 +2069,6 @@ Erdwärmenutzung
 
 8
 
-•
-
 SAR 773.200 § 14 Abs. 1
 
 [BVU AE]
@@ -2070,6 +2099,8 @@ A
 
 SAR 781.211 § 30
 
+•
+
 A
 
 •
@@ -2085,9 +2116,9 @@ SAR 781.200 §§ 19, 22
 
 •
 
-•
-
 A
+
+•
 
 SAR 781.211 § 33 Abs. 1
 65-AG Aufgehoben.
@@ -2163,8 +2194,6 @@ SAR 915.712 §§ 13-14
 9
 
 740.111
-•
-
 74-AG Rodungen
 
 SAR 931.100 § 7
@@ -2188,33 +2217,25 @@ A
 
 •
 
+SAR 931.111 § 31 Abs. 3
+SAR 931.100 § 3
+
 BVU AW
 
 A
 
 •
 
-A
-
-•
-
-76-AG Forstkreise und Forstreviere
-77-AG Waldareal
-
-SAR 931.111 § 31 Abs. 3
-SAR 931.100 § 3
-
-•
-
-A
-
 78-AG Plan der Waldstrassen und
 Waldwege
 
-SAR 931.111 § 22
+SAR 931.100 §12
 
-[BVU AW
-KFA]
+[BVU AW]
+
+A
+
+•
 
 79-AG Jagdreviere
 
@@ -2239,6 +2260,9 @@ BVU ATB
 
 B
 
+76-AG Forstkreise und Forstreviere
+77-AG Waldareal
+
 80-AG Fischereireviere
 (Fischenzen)
 81-AG Verkehrsanordnungen und
@@ -2247,6 +2271,14 @@ Strassenverkehr
 (Kantonsstrassen)
 
 10
+
+•
+
+•
+
+A
+
+SAR 931.111 § 22
 
 SAR 935.211 § 3 Abs. 1
 SAR 991.100 §§ 1, 4
@@ -2284,9 +2316,9 @@ B
 90-AG Aufgehoben.
 91-AG Geotope
 
-•
-
 A
+
+•
 
 11
 
@@ -2774,7 +2806,7 @@ DVI ARP VA
 5
 
 740.111
-Anhang 3 1 (Stand 1. Januar 2021)
+Anhang 3 1 (Stand 1. Januar 2026)
 Abkürzungsverzeichnis zu den Anhängen 1 und 2
 
 Abkürzung
@@ -2842,7 +2874,6 @@ JB
 JV
 KA
 KAPO
-KFA
 LWAG
 LZL
 NL
@@ -2859,7 +2890,6 @@ Justizbehörden
 Justizverwaltung
 Kantonsarchäologie
 Kantonspolizei
-Kreisforstämter
 Landwirtschaft Aargau
 Landwirtschaftliches Zentrum Liebegg
 Natur und Landschaft
