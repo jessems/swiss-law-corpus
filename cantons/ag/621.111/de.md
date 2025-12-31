@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "621.111"
 title: "Verordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2025-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/621.111/versions/3704/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/621.111/versions/3899/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz über die direkte Bundessteuer
 
-Vom 07.12.1994 (Stand 01.01.2025)
+Vom 07.12.1994 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -37,17 +37,15 @@ beschliesst:
 - d) dem Verwaltungsgericht;
 - e) den Gemeinderäten.
 
-# 2. Ordentliches Veranlagungsverfahren
+# 2. Veranlagungsverfahren \*
 
-###### § 2a \* Zeitliche Bemessung bei den natürlichen Personen
-
-<sup>1</sup> Die direkte Bundessteuer wird ab der Steuerperiode 2001 in Anwendung von Art. 41 und 208 ff. DBG veranlagt und erhoben.
-
-<sup>2</sup> Die im Durchschnitt der Jahre 1999 und 2000 angefallenen ausserordentlichen Aufwendungen im Sinne von Art. 218 Abs. 5 DBG werden von den für die Steuerperiode 1999/2000 zu Grunde gelegten steuerbaren Einkommen abgezogen. Bereits rechtskräftige Veranlagungen werden zu Gunsten der steuerpflichtigen Person revidiert.
+###### § 2a \* …
 
 ###### § 3 Veranlagung der natürlichen Personen
 
 <sup>1</sup> Die natürlichen Personen werden von den Steuerkommissionen der Gemeinden veranlagt.
+
+<sup>2</sup> ​Für die Durchführung von Nachsteuerverfahren ist die gleiche Behörde zuständig wie für das Nachsteuerverfahren bei den Kantons- und Gemeindesteuern. \*
 
 ###### § 4 Veranlagung der juristischen Personen
 
@@ -213,6 +211,9 @@ Bd. 14 S. 721
 | 20.11.2024 | 01.01.2025 | § 17 | aufgehoben | 2024/10-20 |
 | 20.11.2024 | 01.01.2025 | § 18 Abs. 1 | geändert | 2024/10-20 |
 | 20.11.2024 | 01.01.2025 | § 22 Abs. 2 | aufgehoben | 2024/10-20 |
+| 29.10.2025 | 01.01.2026 | Titel 2. | geändert | 2025/08-14 |
+| 29.10.2025 | 01.01.2026 | § 2a | aufgehoben | 2025/08-14 |
+| 29.10.2025 | 01.01.2026 | § 3 Abs. 2 | eingefügt | 2025/08-14 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -222,7 +223,10 @@ Bd. 14 S. 721
 | Ingress | 18.11.1998 | 01.01.1999 | geändert | 1998 S.315 |
 | Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | § 2 Abs. 1, lit. c) | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| Titel 2. | 29.10.2025 | 01.01.2026 | geändert | 2025/08-14 |
 | § 2a | 28.06.2000 | 01.01.2001 | eingefügt | 2000 S.157 |
+| § 2a | 29.10.2025 | 01.01.2026 | aufgehoben | 2025/08-14 |
+| § 3 Abs. 2 | 29.10.2025 | 01.01.2026 | eingefügt | 2025/08-14 |
 | § 4 Abs. 1 | 20.11.2024 | 01.01.2025 | geändert | 2024/10-20 |
 | § 5 Abs. 2 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 6 | 27.06.2012 | 01.01.2013 | Titel geändert | 2012/5-09 |
