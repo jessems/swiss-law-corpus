@@ -3,726 +3,518 @@ jurisdiction: "NE"
 number: "214.10"
 title: "Loi sur le traitement des actes à cause de mort et actes similaires"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/225819/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/214.10.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12279"
-format: "pdf"
+format: "portal-html"
 ---
 
-214.10
-2
-novembre
-2010
+2 novembre 2010
 
 Loi
-sur le traitement des actes à cause de mort et actes similaires
-(LACDM)
 
-Etat au
-1er janvier 2011
+sur le traitement des actes à cause de mort et actes similaires (LACDM)
+
+[^1]
+
+Etat au 1<sup>er</sup> janvier 2026
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu l’article 55 de la Constitution de la République et du Canton de Neuchâtel (Cst.NE), du 24
-septembre 20001);
-vu les articles 505, 555 à 559, 580 à 592 du code civil suisse (CC), du 10 décembre 19072);
-vu les articles 20 et 25 de la loi fédérale sur le partenariat enregistré entre personnes du
-même sexe (loi sur le partenariat, LPart), du 18 juin 20043);
+
+vu l’article 55 de la Constitution de la République et du Canton de Neuchâtel (Cst.NE), du 24 septembre 2000[^2];
+
+vu les articles 505, 555 à 559, 580 à 592 du code civil suisse (CC), du 10 décembre 1907[^3];
+
+vu les articles 20 et 25 de la loi fédérale sur le partenariat enregistré entre personnes du même sexe (loi sur le partenariat, LPart), du 18 juin 2004[^4];
+
 sur la proposition du Conseil d'Etat, du 30 août 2010,
+
 décrète:
 
-TITRE PREMIER
-Dispositions générales
-But
+# TITRE PREMIER Dispositions générales
 
-Article premier 1La présente loi règle le dépôt et la conservation des actes à cause de mort et
-actes similaires.
-2
+###### Article premier But
 
-Elle règle également l’ouverture des actes à cause de mort et actes similaires.
+<sup>1</sup> La présente loi règle le dépôt et la conservation des actes à cause de mort et actes similaires.
 
-3
+<sup>2</sup> Elle règle également l’ouverture des actes à cause de mort et actes similaires.
 
-Elle règle enfin les compétences et les procédures en matière:
+<sup>3</sup> Elle règle enfin les compétences et les procédures en matière:
 
-a) de bénéfice d’inventaire des articles 580 et suivants CC;
-b) de délivrance des certificats d’hérédité prévue à l’article 559 CC.
-Champ
-d’application
+- a) de bénéfice d’inventaire des articles 580 et suivants CC;
+- b) de délivrance des certificats d’hérédité prévue à l’article 559 CC.
 
-Art. 2 La présente loi s’applique à toutes les successions ouvertes dans le canton.
+###### Art. 2 Champ d’application
 
-TITRE II
-Dépôt et retrait des actes à cause de mort et actes similaires
-CHAPITRE PREMIER
-Testaments olographes
-Dépôt
+La présente loi s’applique à toutes les successions ouvertes dans le canton.
 
-Art. 3 1Le notaire est seul compétent pour recevoir les testaments olographes en dépôt au
-sens de l’article 505 alinéa 2 CC.
-2
+# TITRE II Dépôt et retrait des actes à cause de mort et actes similaires
 
-Le notaire établit, à la demande du testateur ou de son représentant qui le souhaite, une
-attestation de dépôt sous seing privé; il lui remet cette attestation.
-3
+## CHAPITRE premier Testaments olographes
 
-Il en garde une copie qu'il conserve au répertoire alphabétique des actes à cause de mort et
-actes similaires qu'il reçoit en dépôt.
+###### Art. 3 Dépôt
 
-FO 2010 No 45
-1)
-RSN 101
-2)
-RS 210
-3)
-RS 211.231
+<sup>1</sup> Le notaire est seul compétent pour recevoir les testaments olographes en dépôt au sens de l’article 505 alinéa 2 CC.
 
-1
+<sup>2</sup> Le notaire établit, à la demande du testateur ou de son représentant qui le souhaite, une attestation de dépôt sous seing privé; il lui remet cette attestation.
 
-214.10
-Retrait
+<sup>3</sup> Il en garde une copie qu'il conserve au répertoire alphabétique des actes à cause de mort et actes similaires qu'il reçoit en dépôt.
 
-Art. 4 1Seul le testateur peut retirer son testament olographe.
-2
+###### Art. 4 Retrait
 
-Ce retrait peut avoir lieu par procuration ou déclaration écrite, munie de la signature légalisée
-du testateur.
-3
+<sup>1</sup> Seul le testateur peut retirer son testament olographe.
 
-Le notaire établit une attestation de retrait sous seing privé qu’il remet au testateur ou à son
-représentant.
-4
+<sup>2</sup> Ce retrait peut avoir lieu par procuration ou déclaration écrite, munie de la signature légalisée du testateur.
 
-Il en garde une copie qu'il conserve au répertoire alphabétique des actes à cause de mort et
-actes similaires qu’il reçoit en dépôt.
+<sup>3</sup> Le notaire établit une attestation de retrait sous seing privé qu’il remet au testateur ou à son représentant.
 
-CHAPITRE 2
-Autres actes à cause de mort et actes similaires
-Section 1: Généralité
-Énumération
+<sup>4</sup> Il en garde une copie qu'il conserve au répertoire alphabétique des actes à cause de mort et actes similaires qu’il reçoit en dépôt.
 
-Art. 5 Sont des autres actes à cause de mort et actes similaires:
-a) les testaments authentiques (art. 499 CC);
-b) les pactes successoraux (art. 512 CC);
-c) les inventaires authentiques (art. 195a CC et 20 LPart);
-d) les contrats de mariage (art. 182 CC);
-e) les conventions sur les biens (art. 25 LPart);
-f) les pactes sur succession non ouverte (art. 636 CC).
+## CHAPITRE 2 Autres actes à cause de mort et actes similaires
 
-Section 2: Actes à cause de mort et actes similaires instrumentés en la forme
-authentique
-Renvoi à la loi sur le Art. 6 La conservation et la délivrance des actes à cause de mort et actes similaires
-notariat
-instrumentés en la forme authentique sont soumises aux dispositions de la loi sur le notariat
+### Section 1: Généralité
 
-(LN), du 26 août 19964).
-Dépôt
+###### Art. 5 Énumération
 
-Art. 7 1Le notaire établit une expédition des actes énumérés à l’article 5 lettres a à e destinée
-au dépôt.
-2
+Sont des autres actes à cause de mort et actes similaires:
 
-L'expédition est traitée comme les testaments olographes.
+- a) les testaments authentiques (art. 499 CC);
+- b) les pactes successoraux (art. 512 CC);
+- c) les inventaires authentiques (art. 195a CC et 20 LPart);
+- d) les contrats de mariage (art. 182 CC);
+- e) les conventions sur les biens (art. 25 LPart);
+- f) les pactes sur succession non ouverte (art. 636 CC).
 
-Retrait
+### Section 2: Actes à cause de mort et actes similaires instrumentés en la forme authentique
 
-Art. 8 Seul le notaire et le notaire commissaire peuvent retirer l'expédition déposée.
+###### Art. 6 Renvoi à la loi sur le notariat
 
-Section 3: Pactes sur succession non ouverte
-Dépôt
+La conservation et la délivrance des actes à cause de mort et actes similaires instrumentés en la forme authentique sont soumises aux dispositions de la loi sur le notariat (LN), du 26 août 1996[^5].
 
-Art. 9 1Le notaire est compétent pour recevoir en dépôt les pactes sur successions non
-ouvertes.
-2
+###### Art. 7 Dépôt
 
-Le notaire établit, à la demande du testateur ou de son représentant qui le souhaite, une
-attestation de dépôt sous seing privé; il lui remet cette attestation.
-3
+<sup>1</sup> Le notaire établit une expédition des actes énumérés à l’article 5 lettres a à e destinée au dépôt.
 
-Il en garde une copie qu'il conserve au répertoire alphabétique des actes à cause de mort et
-actes similaires qu'il reçoit en dépôt.
-Retrait
+<sup>2</sup> L'expédition est traitée comme les testaments olographes.
 
-Art. 10 1Seul le déposant peut retirer le pacte sur succession non ouverte.
-2
+###### Art. 8 Retrait
 
-Ce retrait peut avoir lieu par procuration ou déclaration écrite, munie de la signature légalisée
-du déposant.
+Seul le notaire et le notaire commissaire peuvent retirer l'expédition déposée.
 
-4)
+### Section 3: Pactes sur succession non ouverte
 
-2
+###### Art. 9 Dépôt
 
-RSN 166.10
+<sup>1</sup> Le notaire est compétent pour recevoir en dépôt les pactes sur successions non ouvertes.
 
-214.10
-3
+<sup>2</sup> Le notaire établit, à la demande du testateur ou de son représentant qui le souhaite, une attestation de dépôt sous seing privé; il lui remet cette attestation.
 
-Le notaire établit une attestation de retrait sous seing privé qu’il remet au déposant ou à son
-représentant.
-4
+<sup>3</sup> Il en garde une copie qu'il conserve au répertoire alphabétique des actes à cause de mort et actes similaires qu'il reçoit en dépôt.
 
-Il en garde une copie qu'il conserve au répertoire alphabétique des actes à cause de mort et
-actes similaires qu’il reçoit en dépôt.
+###### Art. 10 Retrait
 
-TITRE III
-Conservation des actes à cause de mort et actes similaires
-Principe
+<sup>1</sup> Seul le déposant peut retirer le pacte sur succession non ouverte.
 
-Art. 11 Les actes à cause de mort et actes similaires sont conservés par le notaire sous sa
-responsabilité.
+<sup>2</sup> Ce retrait peut avoir lieu par procuration ou déclaration écrite, munie de la signature légalisée du déposant.
 
-Lieu de conservation Art. 12 Les actes à cause de mort et actes similaires doivent être déposés au nom du notaire
+<sup>3</sup> Le notaire établit une attestation de retrait sous seing privé qu’il remet au déposant ou à son représentant.
 
-auprès d’un établissement bancaire soumis à la loi fédérale sur les banques et les caisses
-d’épargne (loi sur les banques, LB) du 8 novembre 19345).
-Inscription au
-registre central des
-testaments
+<sup>4</sup> Il en garde une copie qu'il conserve au répertoire alphabétique des actes à cause de mort et actes similaires qu’il reçoit en dépôt.
 
-Art. 13 Les actes à cause de mort et actes similaires doivent être annoncés dans les dix jours
-dès leur dépôt au registre central des testaments tenu par la Fédération Suisse des Notaires.
+# TITRE III Conservation des actes à cause de mort et actes similaires
 
-Répertoire
+###### Art. 11 Principe
 
-Art. 14 1Le notaire tient un répertoire alphabétique de tous les actes à cause de mort et actes
-similaires qu’il reçoit en dépôt.
-2
+Les actes à cause de mort et actes similaires sont conservés par le notaire sous sa responsabilité.
 
-Ce répertoire contient le nom, le nom de jeune fille, le prénom, la date de naissance, l’origine
-ou la nationalité et le lieu de naissance pour les ressortissants étrangers, le domicile du
-testateur et des parties à l’acte, ainsi que la date d’inscription au registre central des
-testaments et l'attestation de retrait du dépôt.
-Retrait
+###### Art. 12 Lieu de conservation
 
-Art. 15 Le retrait d’un acte à cause de mort ou d’un acte similaire doit être annoncé sans
-délai par le notaire au registre central des testaments.
+Les actes à cause de mort et actes similaires doivent être déposés au nom du notaire auprès d’un établissement bancaire soumis à la loi fédérale sur les banques et les caisses d’épargne (loi sur les banques, LB) du 8 novembre 1934[^6].
 
-Cessation de
-fonction Responsabilité
+###### Art. 13 Inscription au registre central des testaments
 
-Art. 16 En cas de cessation de fonction, le notaire qui reprend le traitement des actes à cause
-de mort et actes similaires n'est pas responsable civilement des dommages qui pourraient
-résulter de l'activité antérieure du notaire auquel il se substitue.
+Les actes à cause de mort et actes similaires doivent être annoncés dans les dix jours dès leur dépôt au registre central des testaments tenu par la Fédération Suisse des Notaires.
 
-TITRE IV
-Mesures de sûreté
-CHAPITRE 1
-Ouverture des actes à cause de mort et actes similaires
-Autorité
-compétente
+###### Art. 14 Répertoire
 
-Art. 17 1Le notaire est l’autorité compétente pour la remise et l’ouverture des testaments au
-sens des articles 556 et 557 CC.
-2
+<sup>1</sup> Le notaire tient un répertoire alphabétique de tous les actes à cause de mort et actes similaires qu’il reçoit en dépôt.
 
-Il est également l’autorité compétente pour la remise et l’ouverture des autres actes à cause
-de mort et actes similaires.
-Inscription sur les
-systèmes
-d'informations
+<sup>2</sup> Ce répertoire contient le nom, le nom de jeune fille, le prénom, la date de naissance, l’origine ou la nationalité et le lieu de naissance pour les ressortissants étrangers, le domicile du testateur et des parties à l’acte, ainsi que la date d’inscription au registre central des testaments et l'attestation de retrait du dépôt.
 
-Art. 18 Les actes à cause de mort et actes similaires déposés chez le notaire doivent être
-inscrits sur les systèmes d'informations (ci-après: le fichier) dans les dix jours qui suivent
-l'inscription du décès sur le fichier.
+###### Art. 15 Retrait
 
-5)
+Le retrait d’un acte à cause de mort ou d’un acte similaire doit être annoncé sans délai par le notaire au registre central des testaments.
 
-RS 952.0
+###### Art. 16 Cessation de fonction - Responsabilité
 
-3
+En cas de cessation de fonction, le notaire qui reprend le traitement des actes à cause de mort et actes similaires n'est pas responsable civilement des dommages qui pourraient résulter de l'activité antérieure du notaire auquel il se substitue.
 
-214.10
-Avis à l'exécuteur
-testamentaire
+# TITRE IV Mesures de sûreté
 
-Art. 19 1Le notaire avise par écrit l’exécuteur testamentaire du mandat qui lui a été conféré
-par le défunt.
-2
+## CHAPITRE 1 Ouverture des actes à cause de mort et actes similaires
 
-L'exécuteur testamentaire peut refuser ce mandat par déclaration écrite faite au notaire.
+###### Art. 17 Autorité compétente
 
-Appel à l’ouverture
+<sup>1</sup> Le notaire est l’autorité compétente pour la remise et l’ouverture des testaments au sens des articles 556 et 557 CC.
 
-Art. 20 1Sont convoqués à l’ouverture des actes à cause de mort et autres actes similaires les
-héritiers dont les noms y figurent.
-2
+<sup>2</sup> Il est également l’autorité compétente pour la remise et l’ouverture des autres actes à cause de mort et actes similaires.
 
-La convocation se limite aux héritiers dont les adresses sont connues.
+###### Art. 18 Inscription sur les systèmes d'informations
 
-3
+Les actes à cause de mort et actes similaires déposés chez le notaire doivent être inscrits sur les systèmes d'informations (ci-après: le fichier) dans les dix jours qui suivent l'inscription du décès sur le fichier.
 
-Le notaire peut convoquer d’autres héritiers connus de lui-même.
+###### Art. 19 Avis à l'exécuteur testamentaire
 
-4
+<sup>1</sup> Le notaire avise par écrit l’exécuteur testamentaire du mandat qui lui a été conféré par le défunt.
 
-L’exécuteur testamentaire est également convoqué.
+<sup>2</sup> L'exécuteur testamentaire peut refuser ce mandat par déclaration écrite faite au notaire.
 
-Envoi en possession Art. 21 1Le notaire peut envoyer les héritiers légaux en possession provisoire des biens de la
-provisoire
-succession si le Tribunal d'instance n'ordonne pas l'administration d'office de la succession ou
+###### Art. 20 Appel à l’ouverture
 
-s'il n’y a pas d’exécuteur testamentaire.
-2
+<sup>1</sup> Sont convoqués à l’ouverture des actes à cause de mort et autres actes similaires les héritiers dont les noms y figurent.
 
-Le notaire et le Tribunal d'instance se concertent si nécessaire.
+<sup>2</sup> La convocation se limite aux héritiers dont les adresses sont connues.
 
-Communication aux Art. 22 1Le notaire envoie aux héritiers légaux et institués ainsi qu'à l’exécuteur
-ayants droits
-testamentaire copie de tous les actes à cause de mort et actes similaires ouverts.
-2
+<sup>3</sup> Le notaire peut convoquer d’autres héritiers connus de lui-même.
 
-Les légataires reçoivent du notaire copie des seules dispositions les concernant.
+<sup>4</sup> L’exécuteur testamentaire est également convoqué.
 
-3
+###### Art. 21 Envoi en possession provisoire
 
-Le notaire appose son sceau sur chaque copie.
+<sup>1</sup> Le notaire peut envoyer les héritiers légaux en possession provisoire des biens de la succession si le Tribunal d'instance n'ordonne pas l'administration d'office de la succession ou s'il n’y a pas d’exécuteur testamentaire.
 
-Certificat
-d'exécuteur
-testamentaire
+<sup>2</sup> Le notaire et le Tribunal d'instance se concertent si nécessaire.
 
-Art. 23 A la demande de l'exécuteur testamentaire, le notaire lui délivre un certificat
-d'exécuteur testamentaire.
+###### Art. 22 Communication aux ayants droits
 
-Dépôts chez
-plusieurs notaires
+<sup>1</sup> Le notaire envoie aux héritiers légaux et institués ainsi qu'à l’exécuteur testamentaire copie de tous les actes à cause de mort et actes similaires ouverts.
 
-Art. 24 1Si plusieurs notaires gardent en dépôt des actes à cause de mort et actes similaires
-établis par la même personne, le notaire compétent pour procéder aux mesures de sûreté est
-celui qui détient l'acte le plus récent inscrit dans le délai de l'article 18.
-2
+<sup>2</sup> Les légataires reçoivent du notaire copie des seules dispositions les concernant.
 
-Si aucune inscription n'intervient dans ce délai, le notaire compétent est alors celui qui a
-inscrit le premier acte.
-3
+<sup>3</sup> Le notaire appose son sceau sur chaque copie.
 
-Les autres actes en dépôt lui sont transmis sans délai et d'office par les notaires qui les
-détiennent.
+###### Art. 23 Certificat d'exécuteur testamentaire
 
-CHAPITRE 2
-Bénéfice d’inventaire
-Autorité
-compétente
+A la demande de l'exécuteur testamentaire, le notaire lui délivre un certificat d'exécuteur testamentaire.
 
-Art. 25 1Le notaire est l’autorité compétente au sens des art. 580 et suivants CC.
+###### Art. 24 Dépôts chez plusieurs notaires
 
-Règle de conflit
+<sup>1</sup> Si plusieurs notaires gardent en dépôt des actes à cause de mort et actes similaires établis par la même personne, le notaire compétent pour procéder aux mesures de sûreté est celui qui détient l'acte le plus récent inscrit dans le délai de l'article 18.
 
-Art. 26 S'il existe des actes à cause de mort ou actes similaires, le notaire compétent pour
-procéder aux opérations de bénéfice d'inventaire est celui qui a procédé à leur ouverture.
+<sup>2</sup> Si aucune inscription n'intervient dans ce délai, le notaire compétent est alors celui qui a inscrit le premier acte.
 
-Décisions
+<sup>3</sup> Les autres actes en dépôt lui sont transmis sans délai et d'office par les notaires qui les détiennent.
 
-Art. 27 Le notaire rend les décisions que la procédure de bénéfice d'inventaire implique et
-que le code civil attribue à l'autorité.
+## CHAPITRE 2 Bénéfice d’inventaire
 
-Registre des
-bénéfices
-d’inventaire
+###### Art. 25 Autorité compétente
 
-Art. 28 Le notaire tient un registre des bénéfices d’inventaire.
+<sup>1</sup> Le notaire est l’autorité compétente au sens des art. 580 et suivants CC.
 
-4
+<sup>2</sup> Il reçoit la requête de bénéfice d’inventaire et dresse l’inventaire.
 
-2
+###### Art. 26 Règle de conflit
 
-Il reçoit la requête de bénéfice d’inventaire et dresse l’inventaire.
+S'il existe des actes à cause de mort ou actes similaires, le notaire compétent pour procéder aux opérations de bénéfice d'inventaire est celui qui a procédé à leur ouverture.
 
-214.10
-Avance de frais
+###### Art. 27 Décisions
 
-Art. 29 Le notaire fixe l'avance de frais dont il demande paiement au requérant.
+Le notaire rend les décisions que la procédure de bénéfice d'inventaire implique et que le code civil attribue à l'autorité.
 
-Mesures
-conservatoires
+###### Art. 28 Registre des bénéfices d’inventaire
 
-Art. 30 1Le notaire prend les mesures nécessaires pour que les valeurs et les objets exposés
-soient gardés en lieu sûr.
-2
+Le notaire tient un registre des bénéfices d’inventaire.
 
-Les objets dont la conservation est dispendieuse sont vendues par le notaire aux enchères
-publiques ou, si cela se justifie, de gré à gré.
-3
+###### Art. 29 Avance de frais
 
-Si les circonstances l'exigent, notamment s'il y a lieu de continuer l'exploitation commerciale,
-industrielle ou agricole du défunt, le notaire peut demander au Tribunal d'instance la
-nomination d'un curateur.
-Procédure:
-1. Publication
+Le notaire fixe l'avance de frais dont il demande paiement au requérant.
 
-Art. 31 1Le notaire pourvoit à la sommation publique qui a lieu par deux insertions dans la
-Feuille officielle de la République et Canton de Neuchâtel, sans préjudice d'une publicité plus
-étendue lorsqu'elle lui paraît nécessaire.
+###### Art. 30 Mesures conservatoires
+
+<sup>1</sup> Le notaire prend les mesures nécessaires pour que les valeurs et les objets exposés soient gardés en lieu sûr.
+
+<sup>2</sup> Les objets dont la conservation est dispendieuse sont vendues par le notaire aux enchères publiques ou, si cela se justifie, de gré à gré.
+
+<sup>3</sup> Si les circonstances l'exigent, notamment s'il y a lieu de continuer l'exploitation commerciale, industrielle ou agricole du défunt, le notaire peut demander au Tribunal d'instance la nomination d'un curateur.
+
+###### Art. 31 Procédure: – 1. Publication
+
+1Le notaire pourvoit à la sommation publique qui a lieu par deux insertions dans la Feuille officielle de la République et Canton de Neuchâtel, sans préjudice d'une publicité plus étendue lorsqu'elle lui paraît nécessaire.
+
 2Le Conseil notarial règle le contenu de la publication.
 
-2. Détermination de Art. 32 A l’échéance du délai de sommation et, cas échéant, après liquidation du régime
-l’actif et du passif matrimonial, le notaire dresse l’inventaire de l'actif et du passif successoral, conformément
-successoral
+###### Art. 32 2. Détermination de l’actif et du passif successoral
 
-aux dispositions de la loi concernant l'introduction du code civil suisse (LI-CC), du 22 mars
-19106), relatives aux inventaires.
+A l’échéance du délai de sommation et, cas échéant, après liquidation du régime matrimonial, le notaire dresse l’inventaire de l'actif et du passif successoral, conformément aux dispositions de la loi concernant l'introduction du code civil suisse (LI-CC), du 22 mars 1910[^7], relatives aux inventaires.
 
-3. Avis
+###### Art. 33 3. Avis
 
-Art. 33 1Le notaire communique l’inventaire à chacun des héritiers ainsi qu’à l’exécuteur
-testamentaire.
+1Le notaire communique l’inventaire à chacun des héritiers ainsi qu’à l’exécuteur testamentaire.
+
 2Cette communication fait partir le délai pour prendre parti.
 
-4. Consultation
+###### Art. 34 4. Consultation
 
-Art. 34 Le notaire informe les intéressés de la clôture de l’inventaire et leur fixe un délai pour
-le consulter.
+Le notaire informe les intéressés de la clôture de l’inventaire et leur fixe un délai pour le consulter.
 
-5. Délais
+###### Art. 35 5. Délais
 
-Art. 35 Le notaire est compétent pour restituer ou proroger les délais en matière de bénéfice
-d'inventaire.
+Le notaire est compétent pour restituer ou proroger les délais en matière de bénéfice d'inventaire.
 
-6. Détermination
+###### Art. 36 6. Détermination
 
-Art. 36 Les héritiers prennent parti:
-a) auprès du Tribunal d'instance en cas de répudiation ou de demande de liquidation officielle
-de la succession;
-b) auprès du notaire dans les autre cas.
+Les héritiers prennent parti:
 
-CHAPITRE 3
-Délivrance du certificat d’hérédité
-Autorité
-compétente
+- a) auprès du Tribunal d'instance en cas de répudiation ou de demande de liquidation officielle de la succession;
+- b) auprès du notaire dans les autre cas.
 
-Art. 37 1Le notaire est l’autorité compétente pour la délivrance du certificat d’hérédité.
-2Cette attestation de la qualité d’héritier peut être demandée par les héritiers légaux et
+## CHAPITRE 3 Délivrance du certificat d’hérédité
 
-institués.
-Opposition à la
-délivrance
+###### Art. 37 Autorité compétente
 
-Art. 38 1Les personnes qui sont habilitées à le faire peuvent s'opposer à la délivrance du
-certificat d'hérédité par déclaration écrite faite au notaire.
-2
+1Le notaire est l’autorité compétente pour la délivrance du certificat d’hérédité.
 
-Le notaire statue sur l'opposition.
+2Cette attestation de la qualité d’héritier peut être demandée par les héritiers légaux et institués.
 
-6)
+###### Art. 38 Opposition à la délivrance
 
-RSN 211.1
+<sup>1</sup> Les personnes qui sont habilitées à le faire peuvent s'opposer à la délivrance du certificat d'hérédité par déclaration écrite faite au notaire.
 
-5
+<sup>2</sup> Le notaire statue sur l'opposition.
 
-214.10
-3
+<sup>3</sup> Le notaire notifie sa décision aux personnes ayant reçu communication des actes.
 
-Le notaire notifie sa décision aux personnes ayant reçu communication des actes.
+###### Art. 39 Forme authentique
 
-Forme authentique
+Le certificat d’hérédité est établi en la forme authentique.
 
-Art. 39 Le certificat d’hérédité est établi en la forme authentique.
+###### Art. 40 Délivrance
 
-Délivrance
+<sup>1</sup> Le Conseil d’Etat désigne les autorités administratives destinataires du certificat d’hérédité.
 
-Art. 40 1Le Conseil d’Etat désigne les autorités administratives destinataires du certificat
-d’hérédité.
-2
+<sup>2</sup> Il leur est délivré une expédition.
 
-Il leur est délivré une expédition.
+## CHAPITRE 4 Récusation – Secret de fonction
 
-CHAPITRE 4
-Récusation – Secret de fonction
-Récusation
+###### Art. 41 Récusation
 
-Art. 41 1La récusation d'un notaire a lieu conformément aux dispositions du Code de
-procédure civile (CPC), du 19 décembre 2008 7), lorsque celui-ci agit comme autorité dans le
-cadre des mesures de sûreté qui sont de sa compétence (chapitres 1 à 3 ci-dessus
-exclusivement).
-2
+<sup>1</sup> La récusation d'un notaire a lieu conformément aux dispositions du Code de procédure civile (CPC), du 19 décembre 2008[^8], lorsque celui-ci agit comme autorité dans le cadre des mesures de sûreté qui sont de sa compétence (chapitres 1 à 3 ci-dessus exclusivement).
 
-Constitue un cas de récusation obligatoire, sa désignation comme exécuteur testamentaire.
+<sup>2</sup> Constitue un cas de récusation obligatoire, sa désignation comme exécuteur testamentaire.
 
-Transmission des
-actes
+###### Art. 42 Transmission des actes
 
-Art. 42 En cas de récusation, les actes sont transmis immédiatement et d'office à un autre
-notaire compétent pour les traiter.
+En cas de récusation, les actes sont transmis immédiatement et d'office à un autre notaire compétent pour les traiter.
 
-Secret de fonction
+###### Art. 43[^9] Secret de fonction
 
-Art. 43 1Le notaire est soumis au secret de fonction lorsqu'il agit comme autorité.
-2
+<sup>1</sup> Le notaire est soumis au secret de fonction lorsqu'il agit comme autorité.
 
-Le notaire ne peut déposer en justice en qualité de partie, de témoin ou d'expert sur des faits
-dont il a eu connaissance comme autorité qu'avec l'autorisation écrite du Conseil d'Etat.
-3
+<sup>2</sup> Le notaire ne peut déposer en justice en qualité de partie, de témoin ou d'expert sur des faits dont il a eu connaissance comme autorité qu'avec l'autorisation écrite du Conseil d'Etat.
 
-Cette autorisation reste nécessaire pour le notaire qui cesse d'exercer sa profession en
-qualité d’officier public.
-4L'autorisation ne peut être refusée qu'aux conditions fixées à l'article 23, alinéa 1, de la loi sur
+<sup>3</sup> Cette autorisation reste nécessaire pour le notaire qui cesse d'exercer sa profession en qualité d’officier public.
 
-la procédure et la juridiction administratives (LPJA), du 27 juin 19798).
+<sup>4</sup> L’autorisation peut être refusée si des intérêts publics ou privés importants l’exigent.
+
 5Les mêmes règles s'appliquent à la production de pièces et à la remise d'attestations.
 
-TITRE V
-Mesures d’organisation
-Section 1: Traitement des données personnelles
-Principes
+# TITRE V Mesures d’organisation
 
-Art. 44 Les notaires, les autorités judiciaires et les services administratifs désignés par le
-Conseil d'Etat peuvent, dans la mesure nécessaire à l'accomplissement de leurs tâches légales:
-a) traiter des données sensibles et des profils de la personnalité (ci-après: données) et, en
-particulier les rendre accessibles en ligne dans la mesure où la présente loi ou un arrêté du
-Conseil d'Etat le prévoit expressément;
-b) communiquer sous forme électronique les données, pour autant qu'un niveau de
-protection adéquat contre tout traitement non autorisé soit assuré.
+## Section 1: Traitement des données personnelles
 
-Données dont le
-traitement est
-interdit
+###### Art. 44 Principes
 
-Art. 45 Il est interdit de traiter les données sur :
-a) les opinions ou les activités religieuses, à l'exception de la confession;
-b) les opinions ou les activités philosophiques, politiques ou syndicales;
-7)
-8)
+Les notaires, les autorités judiciaires et les services administratifs désignés par le Conseil d'Etat peuvent, dans la mesure nécessaire à l'accomplissement de leurs tâches légales:
 
-6
+- a) traiter des données sensibles et des profils de la personnalité (ci-après: données) et, en particulier les rendre accessibles en ligne dans la mesure où la présente loi ou un arrêté du Conseil d'Etat le prévoit expressément;
+- b) communiquer sous forme électronique les données, pour autant qu'un niveau de protection adéquat contre tout traitement non autorisé soit assuré.
 
-RS 272
-RSN 152.130
+###### Art. 45 Données dont le traitement est interdit
 
-214.10
-c) l'appartenance à une race.
-Données dont le
-traitement est
-restreint
+Il est interdit de traiter les données sur :
 
-Art. 46 Les données sensibles et les profils de personnalité ne peuvent être conservés plus de
-dix ans.
+- a) les opinions ou les activités religieuses, à l'exception de la confession;
+- b) les opinions ou les activités philosophiques, politiques ou syndicales;
+- c) l'appartenance à une race.
 
-Gratuité
+###### Art. 46 Données dont le traitement est restreint
 
-Art. 47 1Les notaires et les services administratifs auprès desquels les données peuvent être
-récoltées sont tenus de les communiquer gratuitement.
-2
+Les données sensibles et les profils de personnalité ne peuvent être conservés plus de dix ans.
 
-Les exceptions à la gratuité sont définies par le Conseil d'Etat.
+###### Art. 47 Gratuité
 
-Exploitation des
-fichiers
+<sup>1</sup> Les notaires et les services administratifs auprès desquels les données peuvent être récoltées sont tenus de les communiquer gratuitement.
 
-Art. 48 Les fichiers sont exploités en tant qu'applications autonomes ou sur la plateforme du
-guichet sécurisé unique de l'Etat.
+<sup>2</sup> Les exceptions à la gratuité sont définies par le Conseil d'Etat.
 
-Conservation,
-effacement,
-archivage et
-destruction des
-données
+###### Art. 48 Exploitation des fichiers
 
-Art. 49 1Les données sont conservées tant qu'elles sont nécessaires.
-2
+Les fichiers sont exploités en tant qu'applications autonomes ou sur la plateforme du guichet sécurisé unique de l'Etat.
 
-Les données qui ne sont plus nécessaires sont effacées.
+###### Art. 49 Conservation, effacement, archivage et destruction des données
 
-3
+<sup>1</sup> Les données sont conservées tant qu'elles sont nécessaires.
 
-Les données visées à l'alinéa 2 sont proposées aux archives de l'Etat avec les documents qui
-s'y rattachent.
-4
+<sup>2</sup> Les données qui ne sont plus nécessaires sont effacées.
 
-Les données que les archives de l'Etat jugent sans valeur archivistique sont détruites.
+<sup>3</sup> Les données visées à l'alinéa 2 sont proposées aux archives de l'Etat avec les documents qui s'y rattachent.
 
-Maître des fichiers
+<sup>4</sup> Les données que les archives de l'Etat jugent sans valeur archivistique sont détruites.
 
-Art. 50 Le département désigné par le Conseil d'Etat (ci-après: le département) est le maître
-des fichiers constitués pour accomplir les tâches résultant de la présente loi.
+###### Art. 50 Maître des fichiers
 
-Fichiers
+Le département désigné par le Conseil d'Etat (ci-après: le département) est le maître des fichiers constitués pour accomplir les tâches résultant de la présente loi.
 
-Art. 51 Le département exploite les fichiers qui contiennent les données permettant la
-constitution de:
-1. la liste des décès des personnes domiciliées dans le canton;
-2. la liste des actes à cause de mort et actes similaires ouverts dans le canton;
-3. la liste des bénéfices d’inventaire requis dans le canton;
-4. la liste des certificats d’hérédité établis par les notaires du canton.
+###### Art. 51 Fichiers
 
-Dispositions
-d'exécution
+Le département exploite les fichiers qui contiennent les données permettant la constitution de:
 
-Art. 52 Pour chaque fichier, le Conseil d'Etat définit:
-a) la responsabilité pour les traitements de données;
-b) le catalogue des données traitées;
-c) les organes habilités à traiter ces données et les modalités d'accès;
-d) les mesures nécessaires pour garantir la protection et la sécurité des données;
-e) la durée et les modalités de conservation des données;
-f) leur archivage et leur destruction.
+- 1. la liste des décès des personnes domiciliées dans le canton;
+- 2. la liste des actes à cause de mort et actes similaires ouverts dans le canton;
+- 3. la liste des bénéfices d’inventaire requis dans le canton;
+- 4. la liste des certificats d’hérédité établis par les notaires du canton.
 
-Section 2: Autres mesures
-Formulaires
+###### Art. 52 Dispositions d'exécution
 
-Art. 53 1Le Conseil notarial établit les formulaires nécessaires à l’exécution de la présente loi.
-2
+Pour chaque fichier, le Conseil d'Etat définit:
 
-L’usage de ces formulaires est obligatoire.
+- a) la responsabilité pour les traitements de données;
+- b) le catalogue des données traitées;
+- c) les organes habilités à traiter ces données et les modalités d'accès;
+- d) les mesures nécessaires pour garantir la protection et la sécurité des données;
+- e) la durée et les modalités de conservation des données;
+- f) leur archivage et leur destruction.
 
-TITRE VI
-Archivage des actes à cause de mort et actes similaires
-Conservation
+## Section 2: Autres mesures
 
-Art. 54 1Les minutes des actes à cause de mort et des actes similaires sont conservées dans
-les minutaires.
-2
+###### Art. 53 Formulaires
 
-Elles suivent le sort des archives notariales.
+<sup>1</sup> Le Conseil notarial établit les formulaires nécessaires à l’exécution de la présente loi.
 
-7
+<sup>2</sup> L’usage de ces formulaires est obligatoire.
 
-214.10
-Reprenant
-1. Désignation
+# TITRE VI Archivage des actes à cause de mort et actes similaires
 
-Art. 55 1En cas de cessation de l’activité du notaire, le traitement des actes à cause de mort
-et actes similaires dont il assumait la gestion est repris par un autre notaire.
-2
+###### Art. 54 Conservation
 
-En même temps qu'il appose sa signature sur le registre, le notaire communique à la
-chancellerie le nom du notaire reprenant.
-3
+<sup>1</sup> Les minutes des actes à cause de mort et des actes similaires sont conservées dans les minutaires.
 
-Le notaire peut désigner en cours de fonction un autre notaire reprenant en informant la
-chancellerie de ce changement.
-2. Refus ou
-impossibilité
+<sup>2</sup> Elles suivent le sort des archives notariales.
 
-Art. 56 1Le notaire a 10 jours dès la communication par la chancellerie d'une cessation
-d'activité notariale pour refuser cette reprise.
-2
+###### Art. 55 Reprenant – 1. Désignation
 
-En cas de refus à elle communiquée ou d’impossibilité, la chancellerie charge le notaire qui a
-reçu en dernier son sceau de reprendre le traitement des actes à cause de mort et actes
-similaires du notaire ayant cessé son activité.
-3
+<sup>1</sup> En cas de cessation de l’activité du notaire, le traitement des actes à cause de mort et actes similaires dont il assumait la gestion est repris par un autre notaire.
 
-Ce notaire ne peut refuser.
+<sup>2</sup> En même temps qu'il appose sa signature sur le registre, le notaire communique à la chancellerie le nom du notaire reprenant.
 
-Répertoires et
-registres
+<sup>3</sup> Le notaire peut désigner en cours de fonction un autre notaire reprenant en informant la chancellerie de ce changement.
 
-Art. 57 1Les répertoires alphabétiques des actes à cause de mort et actes similaires sont
-transmis au notaire reprenant.
-2
+###### Art. 56 2. Refus ou impossibilité
 
-Les registres des bénéfices d'inventaire suivent le sort des archives notariales.
+<sup>1</sup> Le notaire a 10 jours dès la communication par la chancellerie d'une cessation d'activité notariale pour refuser cette reprise.
 
-Archivage des
-répertoires
+<sup>2</sup> En cas de refus à elle communiquée ou d’impossibilité, la chancellerie charge le notaire qui a reçu en dernier son sceau de reprendre le traitement des actes à cause de mort et actes similaires du notaire ayant cessé son activité.
 
-Art. 58 1Le notaire transmet aux archives de l'Etat les répertoires alphabétiques qu'il a repris
-dès que tous les actes à cause de mort et actes similaires qui y sont répertoriés ont fait l'objet
-d'une procédure de retrait ou d'ouverture.
+<sup>3</sup> Ce notaire ne peut refuser.
 
-Archives de l'Etat
+###### Art. 57 Répertoires et registres
 
-Art. 59 1Pour les archives notariales qui sont déjà déposées aux archives de l'Etat, le
-répertoire des actes à cause de mort est conservé par le service désigné par le Conseil d’Etat.
-2En cas de décès, celui-ci communique aux archives de l'Etat l'existence des dispositions à
+1Les répertoires alphabétiques des actes à cause de mort et actes similaires sont transmis au notaire reprenant.
 
-cause de mort contenues dans les archives notariales déposées aux archives de l'Etat.
-3Les archives de l'Etat en déposent une copie conforme aux frais de la succession auprès d'un
+<sup>2</sup> Les registres des bénéfices d'inventaire suivent le sort des archives notariales.
 
-notaire choisi selon un tournus alphabétique.
+###### Art. 58 Archivage des répertoires
 
-TITRE VII
-Émoluments et honoraires principaux
-Renvoi à la loi sur le Art. 60 Les émoluments et les honoraires principaux relatifs au traitement des actes à cause
-notariat
-de mort et actes similaires sont soumis aux dispositions de la LN.
+1Le notaire transmet aux archives de l'Etat les répertoires alphabétiques qu'il a repris dès que tous les actes à cause de mort et actes similaires qui y sont répertoriés ont fait l'objet d'une procédure de retrait ou d'ouverture.
 
-TITRE VIII
-Droit supplétif - Voies de droit
-Droit supplétif
+###### Art. 59 Archives de l'Etat
 
-Art. 61 Les dispositions de la LN sont applicables à titre de droit supplétif aux notaires
-agissant comme autorité au sens de la présente loi.
+1Pour les archives notariales qui sont déjà déposées aux archives de l'Etat, le répertoire des actes à cause de mort est conservé par le service désigné par le Conseil d’Etat.
 
-Recours
+2En cas de décès, celui-ci communique aux archives de l'Etat l'existence des dispositions à cause de mort contenues dans les archives notariales déposées aux archives de l'Etat.
 
-Art. 62 1Les décisions du notaire agissant comme autorité au sens de la présente loi peuvent
-faire l'objet d'un recours en appel au Tribunal cantonal.
+3Les archives de l'Etat en déposent une copie conforme aux frais de la succession auprès d'un notaire choisi selon un tournus alphabétique.
+
+# TITRE VIi Émoluments et honoraires principaux
+
+###### Art. 60 Renvoi à la loi sur le notariat
+
+Les émoluments et les honoraires principaux relatifs au traitement des actes à cause de mort et actes similaires sont soumis aux dispositions de la LN.
+
+# TITRE VIII Droit supplétif - Voies de droit
+
+###### Art. 61 Droit supplétif
+
+Les dispositions de la LN sont applicables à titre de droit supplétif aux notaires agissant comme autorité au sens de la présente loi.
+
+###### Art. 62 Recours
+
+1Les décisions du notaire agissant comme autorité au sens de la présente loi peuvent faire l'objet d'un recours en appel au Tribunal cantonal.
+
 2La procédure de recours est régie par le CPC.
 
-8
+# TITRE IX Dispositions transitoires et finales
 
-214.10
-TITRE IX
-Dispositions transitoires et finales
-Archives en dépôt
-Art. 63 1Le notaire qui a été autorisé à conserver les archives notariales d'un autre notaire
-auprès d'un notaire doit, dans un délai de deux ans à compter de l'entrée en vigueur de la présente loi, tirer une
+###### Art. 63 Archives en dépôt auprès d'un notaire
 
-copie certifiée conforme de chaque acte à cause de mort ou acte similaire contenu dans les
-minutaires dont il a la garde.
+1Le notaire qui a été autorisé à conserver les archives notariales d'un autre notaire doit, dans un délai de deux ans à compter de l'entrée en vigueur de la présente loi, tirer une copie certifiée conforme de chaque acte à cause de mort ou acte similaire contenu dans les minutaires dont il a la garde.
+
 2Il traite ces copies certifiées conformes comme des testaments olographes.
 
-Minutaires du
-notaire
+###### Art. 64 Minutaires du notaire
 
-Art. 64 Le notaire en fait de même et dans le même délai avec les actes à cause de mort et
-actes similaires contenus dans ses propres minutaires.
+Le notaire en fait de même et dans le même délai avec les actes à cause de mort et actes similaires contenus dans ses propres minutaires.
 
-Information au
-Conseil notarial
+###### Art. 65 Information au Conseil notarial
 
-Art. 65 1Le notaire doit au moins exécuter chaque semestre un quart du travail d'adaptation
-des actes à cause de mort et actes similaires au nouveau droit.
-2Le notaire adresse tous les six mois au Conseil notarial un bref rapport sur l'avancement de
+1Le notaire doit au moins exécuter chaque semestre un quart du travail d'adaptation des actes à cause de mort et actes similaires au nouveau droit.
 
-ces travaux.
-Désignation d'un
-reprenant
+2Le notaire adresse tous les six mois au Conseil notarial un bref rapport sur l'avancement de ces travaux.
 
-Art. 66 Le notaire en fonction doit dans les trois mois qui suivent l'entrée en vigueur de la
-présente loi communiquer à la chancellerie le nom du notaire reprenant.
+###### Art. 66 Désignation d'un reprenant
 
-Greffe du Tribunal
-Art. 67 1Le greffe du Tribunal d'instance, dans un délai de deux ans à compter de l'entrée en
-d’instance
-vigueur de la présente loi, doit transmettre les actes qu'il détient en dépôt au notaire choisi
-a) Transmission des par chaque déposant.
-actes
-2Si, dans le délai imparti, un déposant ne donne pas suite, le greffe du Tribunal d'instance
+Le notaire en fonction doit dans les trois mois qui suivent l'entrée en vigueur de la présente loi communiquer à la chancellerie le nom du notaire reprenant.
 
-transmet les actes en dépôt à un notaire choisi selon un tournus alphabétique.
-b) Gestion
-intermédiaire
+###### Art. 67 Greffe du Tribunal d’instance – a) Transmission des actes
 
-Art. 68 Jusqu'à ce que le transfert des actes soit terminé, le greffe du Tribunal d'instance
-continue de gérer les dépôts restants et, en cas de décès, transmet les actes à un notaire
-choisi selon un tournus alphabétique.
+1Le greffe du Tribunal d'instance, dans un délai de deux ans à compter de l'entrée en vigueur de la présente loi, doit transmettre les actes qu'il détient en dépôt au notaire choisi par chaque déposant.
 
-c) Inscription au
-registre central
-des testaments
+2Si, dans le délai imparti, un déposant ne donne pas suite, le greffe du Tribunal d'instance transmet les actes en dépôt à un notaire choisi selon un tournus alphabétique.
 
-Art. 69 1Avant de transmettre les actes en dépôt aux notaires, le greffe du Tribunal d'instance
-doit les annoncer au registre central des testaments tenu par la Fédération Suisse des
-Notaires.
+###### Art. 68 b) Gestion intermédiaire
+
+Jusqu'à ce que le transfert des actes soit terminé, le greffe du Tribunal d'instance continue de gérer les dépôts restants et, en cas de décès, transmet les actes à un notaire choisi selon un tournus alphabétique.
+
+###### Art. 69 c) Inscription au registre central des testaments
+
+1Avant de transmettre les actes en dépôt aux notaires, le greffe du Tribunal d'instance doit les annoncer au registre central des testaments tenu par la Fédération Suisse des Notaires.
+
 2Les frais qui en résultent sont à la charge de l'Etat.
 
-d) Successions
-ouvertes au 31
-décembre 2010
+###### Art. 70 d) Successions ouvertes au 31 décembre 2010
 
-Art. 70 1Le Tribunal d'instance est l'autorité compétente pour prendre les mesures
-nécessaires pour assurer la dévolution de l'hérédité des successions qui se seront ouvertes
-dans le canton jusqu'au 31 décembre 2010.
-2Dès le 1er janvier 2011, il n'est plus compétent pour délivrer des certificats d'hérédité.
+1Le Tribunal d'instance est l'autorité compétente pour prendre les mesures nécessaires pour assurer la dévolution de l'hérédité des successions qui se seront ouvertes dans le canton jusqu'au 31 décembre 2010.
 
-e) Référendum Promulgation
+2Dès le 1<sup>er</sup> janvier 2011, il n'est plus compétent pour délivrer des certificats d'hérédité.
 
-Art. 71 1La présente loi est soumise au référendum facultatif.
+###### Art. 71 e) Référendum - Promulgation
+
+1La présente loi est soumise au référendum facultatif.
+
 2Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+
 3Il fixe la date de son entrée en vigueur.
 
 Loi promulguée par le Conseil d'Etat le 15 décembre 2010.
-L'entrée en vigueur est fixée avec effet au 1er janvier 2011.
 
-9
+L'entrée en vigueur est fixée avec effet au 1<sup>er</sup> janvier 2011.
+
+[^1]: FO 2010 No 45
+[^2]: RSN 101
+[^3]: RS 210
+[^4]: RS 211.231
+[^5]: RSN 166.10
+[^6]: RS 952.0
+[^7]: RSN 211.1
+[^8]: RS 272
+[^9]: Teneur selon L du 18 mars 2025 (RSN 152.130; FO 2025 N° 13) avec effet au 1<sup>er</sup> janvier 2026
