@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess"
 lang: "de"
-version: "2025-07-01"
-source: "https://zh.odat.ch/cc/211.1-129.html"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/211.1-131.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,13 +12,11 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess (GOG)
 
-(vom 10. Mai 2010)<sup>1, 2</sup>
+(vom 10. Mai 2010)[^1][^2]
 
 Der Kantonsrat,
 
-nach Einsichtnahme in den Antrag des Regierungsrates vom 1. Juli 2009<sup>3</sup>
-
-und in den geänderten Antrag der Kommission für Justiz und öffentliche Sicherheit vom 18. März 2010<sup>4</sup>,
+nach Einsichtnahme in den Antrag des Regierungsrates vom 1. Juli 2009[^3] und in den geänderten Antrag der Kommission für Justiz und öffentliche Sicherheit vom 18. März 2010[^4],
 
 beschliesst:
 
@@ -29,9 +27,9 @@ beschliesst:
 Dieses Gesetz
 
 - a. regelt die Organisation der Behörden und deren Zuständigkeit in Zivil- und Strafverfahren,
-- b. enthält die zur Ausführung der Schweizerischen Zivilprozessordnung (ZPO) vom 19. Dezember 2008 <sup>28</sup> , der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^1] und der Schweizerischen Jugendstrafprozessordnung (JStPO) vom 20. März 2009[^2] notwendigen Verfahrensvorschriften,
-- c. bestimmt die zuständigen Gerichte in besonderen Verfahren gestützt auf das ZGB <sup>25</sup> und regelt das von diesen anzuwendende Verfahren,
-- d. regelt die Zuständigkeit der Gerichte für Anordnungen der freiwilligen Gerichtsbarkeit (Art. 1 Bst.[^3] b ZPO),
+- b. enthält die zur Ausführung der Schweizerischen Zivilprozessordnung (ZPO) vom 19. Dezember 2008[^5], der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^6] und der Schweizerischen Jugendstrafprozessordnung (JStPO) vom 20. März 2009[^7] notwendigen Verfahrensvorschriften,
+- c. bestimmt die zuständigen Gerichte in besonderen Verfahren gestützt auf das ZGB[^8] und regelt das von diesen anzuwendende Verfahren,
+- d. regelt die Zuständigkeit der Gerichte für Anordnungen der freiwilligen Gerichtsbarkeit (Art. 1 Bst.[^9] b ZPO),
 - e. bestimmt die zuständigen Gerichte bei Zwangsmassnahmen in bestimmten Bereichen des Verwaltungsrechts,
 - f. regelt die Justizverwaltung der obersten kantonalen Gerichte.
 
@@ -60,9 +58,7 @@ Der Sitz der Bezirksgerichte befindet sich am Bezirkshauptort. Das Obergericht h
 
 ###### § 5 Wahl
 
-Das Gesetz über die politischen Rechte vom 1. September 2003 (GPR)<sup>6</sup>
-
-regelt das Wahlverfahren, die Wählbarkeit, den Amtszwang und die Amtsdauer der Richterinnen und Richter, soweit dieses Gesetz nichts anderes bestimmt.
+Das Gesetz über die politischen Rechte vom 1. September 2003 (GPR)[^10] regelt das Wahlverfahren, die Wählbarkeit, den Amtszwang und die Amtsdauer der Richterinnen und Richter, soweit dieses Gesetz nichts anderes bestimmt.
 
 ###### § 6 Nebenbeschäftigungen der Richter
 
@@ -74,7 +70,7 @@ regelt das Wahlverfahren, die Wählbarkeit, den Amtszwang und die Amtsdauer der 
 
 <sup>2</sup> Die voll- und teilamtlichen Mitglieder des Obergerichts dürfen nur mit Bewilligung des Kantonsrates der Verwaltung oder Geschäftsführung einer Handelsgesellschaft oder einer Genossenschaft, die wirtschaftliche Zwecke verfolgt, angehören.
 
-###### § 7[^4] Offenlegung von Interessenbindungen
+###### § 7[^11] Offenlegung von Interessenbindungen
 
 <sup>1</sup> Bei Amtsantritt unterrichten alle Mitglieder und Ersatzmitglieder der Bezirksgerichte und des Obergerichts, Beisitzende eines Arbeits- oder Mietgerichts sowie Handelsrichterinnen und -richter das Gericht, dem sie angehören, schriftlich über
 
@@ -96,13 +92,13 @@ regelt das Wahlverfahren, die Wählbarkeit, den Amtszwang und die Amtsdauer der 
 
 <sup>1</sup> Jedes Bezirksgericht besteht aus einer vollamtlichen Präsidentin oder einem vollamtlichen Präsidenten sowie vollamtlichen und teilamtlichen Mitgliedern.
 
-<sup>2</sup> Wählbar als Mitglied ist, wer ein juristisches Studium gemäss Art. 7 Abs. 1 Bst.[^3] a des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000 (BGFA)[^5] abgeschlossen hat.[^6]
+<sup>2</sup> Wählbar als Mitglied ist, wer ein juristisches Studium gemäss Art. 7 Abs. 1 Bst.[^9] a des Bundesgesetzes über die Freizügigkeit der Anwältinnen und Anwälte vom 23. Juni 2000 (BGFA)[^12] abgeschlossen hat.[^13]
 
 <sup>3</sup> Der Kantonsrat legt auf Antrag des Obergerichts für jedes Bezirksgericht die Stellenprozente und die Mindestzahl der Mitglieder fest.
 
 <sup>4</sup> Das Obergericht bestimmt jeweils vor den Wahlen für jedes Bezirksgericht nach dessen Anhörung die Zahl der voll- und teilamtlichen Mitglieder und legt die Beschäftigungsgrade für die Teilämter fest. Dies gilt auch bei Ersatzwahlen.
 
-<sup>5</sup> Die Bezirksgerichte können den Beschäftigungsgrad einzelner Mitglieder mit deren Einverständnis im Rahmen der gesamten Stellenprozente verändern. Mit dem Ausscheiden eines betroffenen Mitglieds oder mit dem Ablauf der Amtsdauer erlischt die Veränderung.[^7]
+<sup>5</sup> Die Bezirksgerichte können den Beschäftigungsgrad einzelner Mitglieder mit deren Einverständnis im Rahmen der gesamten Stellenprozente verändern. Mit dem Ausscheiden eines betroffenen Mitglieds oder mit dem Ablauf der Amtsdauer erlischt die Veränderung.[^14]
 
 ###### § 9 Vizepräsidien und Einzelrichter
 
@@ -122,7 +118,7 @@ Das Bezirksgericht wählt nach seiner Gesamterneuerung auf seine Amtsdauer aus s
 
 <sup>1</sup> Das Obergericht kann auf Antrag eines Bezirksgerichts Ersatzmitglieder ernennen. Es bestimmt deren Befugnisse.
 
-<sup>2</sup> Als Ersatzmitglied kann ernannt werden, wer in der Schweiz politischen Wohnsitz gemäss Art. 3 des Bundesgesetzes über die politischen Rechte vom 17. Dezember 1976<sup>24</sup> hat und ein juristisches Studium gemäss Art. 7 Abs. 1 Bst.[^3] a BGFA[^5] abgeschlossen hat.[^8]
+<sup>2</sup> Als Ersatzmitglied kann ernannt werden, wer in der Schweiz politischen Wohnsitz gemäss Art. 3 des Bundesgesetzes über die politischen Rechte vom 17. Dezember 1976[^15] hat und ein juristisches Studium gemäss Art. 7 Abs. 1 Bst.[^9] a BGFA[^12] abgeschlossen hat.[^16]
 
 ###### § 12 Wahl der Beisitzenden der Arbeitsgerichte
 
@@ -195,8 +191,8 @@ Das Bezirksgericht entscheidet erstinstanzlich Streitigkeiten, für die das orde
 - a. Streitigkeiten aus dem Arbeitsverhältnis zwischen Arbeitgebenden und Arbeitnehmenden,
 - b. Streitigkeiten zwischen Verleihenden und Arbeitnehmenden,
 - c. Streitigkeiten aus dem Vermittlungsverhältnis zwischen Vermittlerinnen oder Vermittlern und Stellensuchenden,
-- d. Klagen von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes vom 24. März 1995 <sup>23</sup>,
-- e. Streitigkeiten nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^9] (Art. 243 Abs. 2 Bst.[^3] e ZPO).
+- d. Klagen von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes vom 24. März 1995[^17],
+- e. Streitigkeiten nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^18] (Art. 243 Abs. 2 Bst.[^9] e ZPO).
 
 <sup>2</sup> Ist für eine Streitigkeit auch ein anderes Gericht zuständig, können die Parteien schriftlich dessen Zuständigkeit vereinbaren. Der Ausschluss des Arbeitsgerichts darf nicht im Voraus vereinbart werden.
 
@@ -204,10 +200,8 @@ Das Bezirksgericht entscheidet erstinstanzlich Streitigkeiten, für die das orde
 
 <sup>1</sup> Das Mietgericht entscheidet erstinstanzlich Streitigkeiten
 
-- a. aus Miet- (Art. 253 a OR <sup>26</sup> ) und aus Pachtverhältnissen (Art. 276 OR <sup>26</sup> ) für Wohn- und Geschäftsräume,
-- b. aus landwirtschaftlicher Pacht gemäss Art. 17 Abs. 2, 26 und 28 des Bundesgesetzes vom 4. Oktober 1985 über die landwirtschaftliche Pacht
-
-<sup>27</sup>.
+- a. aus Miet- (Art. 253 a OR[^19]) und aus Pachtverhältnissen (Art. 276 OR[^19]) für Wohn- und Geschäftsräume,
+- b. aus landwirtschaftlicher Pacht gemäss Art. 17 Abs. 2, 26 und 28 des Bundesgesetzes vom 4. Oktober 1985 über die landwirtschaftliche Pacht[^20].
 
 <sup>2</sup> Ist für eine Streitigkeit auch ein anderes Gericht zuständig, können die Parteien schriftlich dessen Zuständigkeit vereinbaren. Der Ausschluss des Mietgerichts darf nicht im Voraus vereinbart werden.
 
@@ -226,7 +220,7 @@ Das Bezirksgericht entscheidet als Jugendgericht gemäss JStPO.
 Das Einzelgericht entscheidet erstinstanzlich über:
 
 - a. Streitigkeiten im vereinfachten Verfahren gemäss Art. 243 ZPO, die nicht einer anderen Instanz zugewiesen sind,
-- b. Klagen aus dem SchKG <sup>29</sup> gemäss Art. 198 Bst.[^3] e Ziff. 2–8 ZPO,
+- b. Klagen aus dem SchKG[^21] gemäss Art. 198 Bst.[^9] e Ziff. 2–8 ZPO,
 - c. Angelegenheiten und Streitigkeiten im summarischen Verfahren (2. Teil, 5. Titel ZPO, Art. 248 ff. ZPO), die keiner anderen Instanz zugewiesen sind,
 - d. besondere eherechtliche Verfahren, Kinderbelange in familienrechtlichen Angelegenheiten, Verfahren bei eingetragener Partnerschaft (2. Teil 6.–8. Titel ZPO, Art. 271 ff. ZPO) und Klagen aus Verwandtenunterstützung,
 - e. die Vollstreckung (2. Teil 10. Titel ZPO), insbesondere die Anerkennung, Vollstreckbarerklärung und Vollstreckung ausländischer Entscheide.
@@ -244,14 +238,14 @@ Die Präsidentin oder der Präsident des Mietgerichts entscheidet als Einzelgeri
 <sup>1</sup> Das Einzelgericht beurteilt erstinstanzlich:
 
 - a. Übertretungen,
-- b. [^10] Verbrechen und Vergehen, ausser die Staatsanwaltschaft beantragt:
+- b. [^22] Verbrechen und Vergehen, ausser die Staatsanwaltschaft beantragt:
   - 1. eine Freiheitsstrafe von mehr als einem Jahr,
-  - 2. eine Verwahrung nach Art. 64 StGB <sup>31</sup>,
-- 3. eine Behandlung von psychischen Störungen nach Art. 59 StGB <sup>31</sup>,
-- 4. eine Massnahme für junge Erwachsene nach Art. 61 StGB <sup>31</sup>,
-- 5. einen Freiheitsentzug von mehr als einem Jahr bei gleichzeitig zu widerrufenden bedingten Sanktionen oder
-- 6. eine Landesverweisung von mehr als zehn Jahren,
-  - c. [^3] Einsprachen gegen Straf- und Einziehungsbefehle sowie gegen Entscheide auf Einziehung in Einstellungsverfügungen.
+  - 2. eine Verwahrung nach Art. 64 StGB[^23],
+  - 3. eine Behandlung von psychischen Störungen nach Art. 59 StGB[^23],
+  - 4. eine Massnahme für junge Erwachsene nach Art. 61 StGB[^23],
+  - 5. einen Freiheitsentzug von mehr als einem Jahr bei gleichzeitig zu widerrufenden bedingten Sanktionen oder
+  - 6. eine Landesverweisung von mehr als zehn Jahren,
+- c. [^9] Einsprachen gegen Straf- und Einziehungsbefehle sowie gegen Entscheide auf Einziehung in Einstellungsverfügungen.
 
 <sup>2</sup> Hält das Einzelgericht eine Strafe oder Massnahme für angezeigt, welche die Staatsanwaltschaft bei ihm nicht hätte beantragen können, so überweist es die Akten entsprechend Art. 334 StPO dem Kollegialgericht. Eine Rückweisung findet nicht statt.
 
@@ -261,25 +255,23 @@ Die Präsidentin oder der Präsident des Jugendgerichts beurteilt als Einzelgeri
 
 ###### § 29 c. Zwangsmassnahmengericht
 
-<sup>1</sup> Das Einzelgericht eines Bezirksgerichts im örtlichen Zuständigkeitsbereich der Staatsanwaltschaft, der Jugendanwaltschaft oder der Übertretungsstrafbehörde ist Zwangsmassnahmengericht gemäss StPO[^1] und JStPO[^2][^3]
+<sup>1</sup> Das Einzelgericht eines Bezirksgerichts im örtlichen Zuständigkeitsbereich der Staatsanwaltschaft, der Jugendanwaltschaft oder der Übertretungsstrafbehörde ist Zwangsmassnahmengericht gemäss StPO[^6] und JStPO[^7][^9]
 
 - a. in Haftverfahren,
 - b. im Anwendungsbereich
   - 1. der stationären Begutachtung (Art. 186 StPO),
   - 2. des Verkehrs zwischen Verteidigung und inhaftierter Person (Art. 235 Abs. 4 StPO),
-  - 3. [^3] der Entsiegelung im Vorverfahren und im Verfahren vor dem erstinstanzlichen Gericht (Art. 248 a Abs. 1 Bst. a StPO),
+  - 3. [^9] der Entsiegelung im Vorverfahren und im Verfahren vor dem erstinstanzlichen Gericht (Art. 248 a Abs. 1 Bst. a StPO),
   - 4. der Friedensbürgschaft (Art. 373 StPO),
-  - 5. [^11] der gerichtlichen Genehmigung von internationalen Rechtshilfeersuchen um Zwangsmassnahmen im Ausland (Art. 55 a StPO).
+  - 5. [^24] der gerichtlichen Genehmigung von internationalen Rechtshilfeersuchen um Zwangsmassnahmen im Ausland (Art. 55 a StPO).
 
 <sup>2</sup> Die Mitglieder der Bezirksgerichte sind für diese Funktion im ganzen Kantonsgebiet einsetzbar. Das Obergericht kann für dieselbe Funktion Ersatzmitglieder für das ganze Kantonsgebiet einsetzen.
 
 <sup>3</sup> Das Obergericht regelt den Einsatz in einer Verordnung.
 
-###### § 30[^12] Weitere Zuständigkeiten – a. Fürsorgerische Unterbringung
+###### § 30[^25] Weitere Zuständigkeiten – a. Fürsorgerische Unterbringung
 
-Das Einzelgericht entscheidet gemäss § 62 des Einführungsgesetzes zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (EG KESR)<sup>16</sup>
-
-über Beschwerden betreffend fürsorgerische Unterbringung (Art. 426 ff. ZGB<sup>25</sup>).
+Das Einzelgericht entscheidet gemäss § 62 des Einführungsgesetzes zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (EG KESR)[^26] über Beschwerden betreffend fürsorgerische Unterbringung (Art. 426 ff. ZGB[^8]).
 
 ###### § 31 b. Rechtshilfe
 
@@ -287,27 +279,25 @@ Das Einzelgericht entscheidet gemäss § 62 des Einführungsgesetzes zum Kindes-
 
 <sup>2</sup> Zuständig ist das Einzelgericht am Ort, an dem die Verfahrenshandlung durchgeführt werden soll.
 
-<sup>3</sup> Die interkantonale Rechtshilfe in Strafsachen richtet sich nach § 150 dieses Gesetzes und nach Art. 43 ff. StPO, die internationale Rechtshilfe nach § 29 Abs. 1 lit. b Ziff. 5 dieses Gesetzes, Art. 54 ff. StPO und dem Bundesgesetz vom 20. März 1981 über internationale Rechtshilfe in Strafsachen[^13].[^3]
+<sup>3</sup> Die interkantonale Rechtshilfe in Strafsachen richtet sich nach § 150 dieses Gesetzes und nach Art. 43 ff. StPO, die internationale Rechtshilfe nach § 29 Abs. 1 lit. b Ziff. 5 dieses Gesetzes, Art. 54 ff. StPO und dem Bundesgesetz vom 20. März 1981 über internationale Rechtshilfe in Strafsachen[^27].[^9]
 
 ###### § 32 c. Amtshilfe an Schiedsgerichte
 
-Dem Einzelgericht obliegen die Amtshilfe gemäss Art. 183 Abs. 2, Art. 184 Abs. 2 und Art. 185 des Bundesgesetzes vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)<sup>30</sup>
+Dem Einzelgericht obliegen die Amtshilfe gemäss Art. 183 Abs. 2, Art. 184 Abs. 2 und Art. 185 des Bundesgesetzes vom 18. Dezember 1987 über das Internationale Privatrecht (IPRG)[^28] sowie die Unterstützung des Schiedsgerichts bei den Verfahrenshandlungen (Art. 356 Abs. 2 Bst.[^9]
 
-sowie die Unterstützung des Schiedsgerichts bei den Verfahrenshandlungen (Art. 356 Abs. 2 Bst.[^3] c ZPO).
+c ZPO).
 
 ###### § 33 d. Zwangsmassnahmen des Verwaltungsrechts
 
-<sup>1</sup> Das Einzelgericht ist Haftrichterin oder -richter gemäss Gewaltschutzgesetz vom 19. Juni 2006<sup>17</sup> und gemäss Polizeigesetz vom 23. April 2007<sup>18</sup>.
+<sup>1</sup> Das Einzelgericht ist Haftrichterin oder -richter gemäss Gewaltschutzgesetz vom 19. Juni 2006[^29] und gemäss Polizeigesetz vom 23. April 2007[^30].
 
 <sup>2</sup> Die Mitglieder der Bezirksgerichte sind für die Funktion als Haftrichterin und -richter im ganzen Kantonsgebiet einsetzbar. Das Obergericht kann für dieselbe Funktion Ersatzmitglieder für das ganze Kantonsgebiet einsetzen.
 
 <sup>3</sup> Das Einzelgericht am Bezirksgericht Zürich
 
 - a. entscheidet, wenn das Bundesrecht die richterliche Anordnung oder Überprüfung ausländerrechtlicher Zwangsmassnahmen vorsieht,
-- b. ist Haftrichterin oder -richter gemäss Gesetz über den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 18. Mai 2009 <sup>21</sup>,
-- c. [^14] ist zuständig für die Verlängerung der Löschungsfrist in Fällen erheblicher Wiederholungsgefahr gemäss Art. 13 Abs. 1 lit. b der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009 (ViCLAS-Konkordat)
-
-<sup>20</sup>.
+- b. ist Haftrichterin oder -richter gemäss Gesetz über den Beitritt zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 18. Mai 2009[^31],
+- c. [^32] ist zuständig für die Verlängerung der Löschungsfrist in Fällen erheblicher Wiederholungsgefahr gemäss Art. 13 Abs. 1 lit. b der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009 (ViCLAS-Konkordat)[^33].
 
 ## 3. Abschnitt: Das Obergericht
 
@@ -317,13 +307,13 @@ sowie die Unterstützung des Schiedsgerichts bei den Verfahrenshandlungen (Art. 
 
 <sup>1</sup> Das Obergericht besteht aus einer vollamtlichen Präsidentin oder einem vollamtlichen Präsidenten sowie vollamtlichen und teilamtlichen Mitgliedern. Diese bilden die Plenarversammlung.
 
-<sup>2</sup> Wählbar als Mitglied ist, wer ein juristisches Studium gemäss Art. 7 Abs. 1 Bst. a BGFA[^5] abgeschlossen hat.[^15]
+<sup>2</sup> Wählbar als Mitglied ist, wer ein juristisches Studium gemäss Art. 7 Abs. 1 Bst. a BGFA[^12] abgeschlossen hat.[^34]
 
 <sup>3</sup> Der Kantonsrat legt nach Anhörung des Obergerichts die gesamten Stellenprozente der Mitglieder fest.
 
 <sup>4</sup> Mit der Wahl setzt er den Beschäftigungsgrad fest.
 
-<sup>5</sup> Das Obergericht kann den Beschäftigungsgrad einzelner Mitglieder mit deren Einverständnis im Rahmen der gesamten Stellenprozente verändern. Mit dem Ausscheiden eines betroffenen Mitglieds oder mit dem Ablauf der Amtsdauer erlischt die Veränderung.[^7]
+<sup>5</sup> Das Obergericht kann den Beschäftigungsgrad einzelner Mitglieder mit deren Einverständnis im Rahmen der gesamten Stellenprozente verändern. Mit dem Ausscheiden eines betroffenen Mitglieds oder mit dem Ablauf der Amtsdauer erlischt die Veränderung.[^14]
 
 ###### § 35 Ersatzmitglieder
 
@@ -333,9 +323,9 @@ Der Kantonsrat legt die Zahl der Ersatzmitglieder fest. Für die Wahl der Hälft
 
 <sup>1</sup> Der Kantonsrat legt die Zahl der Handelsrichterinnen und -richter fest.
 
-<sup>2</sup> Die Kantonsratskommission gemäss Art. 75 Abs. 1 Satz 2 KV<sup>5</sup> schreibt die Stellen öffentlich aus und prüft die Kandidaturen.
+<sup>2</sup> Die Kantonsratskommission gemäss Art. 75 Abs. 1 Satz 2 KV schreibt die Stellen öffentlich aus und prüft die Kandidaturen.
 
-<sup>3</sup> ...[^16]
+<sup>3</sup> ...[^35]
 
 ###### § 37 Präsidien
 
@@ -376,7 +366,7 @@ Das Obergericht stellt die Generalsekretärin oder den Generalsekretär, die ste
 
 Das Obergericht entscheidet als einzige Instanz:
 
-- a. Streitigkeiten gemäss Art. 5 Abs. 1 Bst.[^3] f ZPO,
+- a. Streitigkeiten gemäss Art. 5 Abs. 1 Bst.[^9] f ZPO,
 - b. Streitigkeiten gemäss Art. 8 ZPO,
 - c. Streitigkeiten, in denen ein Bundesgesetz eine einzige kantonale Instanz vorschreibt und das kantonale Recht keine andere Zuständigkeit bestimmt.
 
@@ -384,29 +374,29 @@ Das Obergericht entscheidet als einzige Instanz:
 
 Das Handelsgericht entscheidet als einzige Instanz Streitigkeiten gemäss
 
-- a. Art. 5 Abs. 1 Bst.[^3] a–e und h ZPO,
-- b. Art. 6 Abs. 2, 3 und 4 Bst.[^3] b ZPO, deren Streitwert mindestens Fr. 30 000 beträgt.
+- a. Art. 5 Abs. 1 Bst.[^9] a–e und h ZPO,
+- b. Art. 6 Abs. 2, 3 und 4 Bst.[^9] b ZPO, deren Streitwert mindestens Fr. 30 000 beträgt.
 
 ###### § 45 c. Einzelgericht des Handelsgerichts
 
 Die Präsidentin oder der Präsident des Handelsgerichts oder ein von dieser oder diesem bezeichnetes Mitglied des Handelsgerichts entscheidet als einzige Instanz und Einzelgericht
 
-- a. Streitigkeiten gemäss Art. 5 Abs. 1 Bst.[^3] g ZPO,
+- a. Streitigkeiten gemäss Art. 5 Abs. 1 Bst.[^9] g ZPO,
 - b. über Anordnungen gemäss Art. 5 Abs. 2 und Art. 6 Abs. 5 ZPO,
-- c. Streitigkeiten gemäss Art. 250 Bst.[^3] c ZPO, deren Streitwert mindestens Fr. 30 000 beträgt,
+- c. Streitigkeiten gemäss Art. 250 Bst.[^9] c ZPO, deren Streitwert mindestens Fr. 30 000 beträgt,
 - d. über den Rechtsschutz in klaren Fällen (Art. 257 ZPO) im Zuständigkeitsbereich des Handelsgerichts.
 
 ###### § 46 In Schiedssachen
 
-Das Obergericht ist das zuständige Gericht gemäss Art. 356 Abs. 1 und Abs. 2 Bst.[^3] a und b ZPO.
+Das Obergericht ist das zuständige Gericht gemäss Art. 356 Abs. 1 und Abs. 2 Bst.[^9] a und b ZPO.
 
 ###### § 47 Als Zwangsmassnahmengericht
 
 Ein Mitglied des Obergerichts
 
-- a. [^17] ist unter Vorbehalt der Zuständigkeit von §§ 29 und 33 Zwangsmassnahmengericht gemäss StPO, JStPO, Polizeiorganisationsgesetz vom 29. November 2004 <sup>19</sup> und Polizeigesetz<sup>18</sup>,
-- b. entscheidet ausserhalb von Strafverfahren über die invasive Probenahme und die Analyse der Probe zur Erstellung eines DNA-Profils gemäss Art. 7 Abs. 3 Bst.[^3] b\* des DNA-Profil-Gesetzes vom 20. Juni 2003,
-- c. [^18] ist Genehmigungsbehörde gemäss Art. 37 Abs. 3 des Bundesgesetzes vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)[^19]. \*Heute: Art. 6 Abs. 1.
+- a. [^36] ist unter Vorbehalt der Zuständigkeit von §§ 29 und 33 Zwangsmassnahmengericht gemäss StPO, JStPO, Polizeiorganisationsgesetz vom 29. November 2004[^37] und Polizeigesetz[^30],
+- b. entscheidet ausserhalb von Strafverfahren über die invasive Probenahme und die Analyse der Probe zur Erstellung eines DNA-Profils gemäss Art. 7 Abs. 3 Bst.[^9] b\* des DNA-Profil-Gesetzes vom 20. Juni 2003,
+- c. [^38] ist Genehmigungsbehörde gemäss Art. 37 Abs. 3 des Bundesgesetzes vom 18. März 2016 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF)[^39]. \*Heute: Art. 6 Abs. 1.
 
 ###### § 48 Als Rechtsmittelinstanz – a. In Zivilsachen
 
@@ -418,11 +408,11 @@ Das Obergericht ist Berufungsgericht und Beschwerdeinstanz gemäss StPO und JStP
 
 ###### § 50 c. In besonderen Verfahren gestützt auf das ZGB
 
-Das Obergericht entscheidet Rechtsmittel gegen[^12]
+Das Obergericht entscheidet Rechtsmittel gegen[^25]
 
 - a. Entscheide des Einzelgerichts gemäss § 30 (fürsorgerische Unterbringung),
-- b. Entscheide des Bezirksrates als Beschwerdeinstanz gegen Entscheide der Kindes- und Erwachsenenschutzbehörde (KESB; § 63 EG KESR <sup>16</sup>),
-- c. Entscheide der zuständigen Direktion des Regierungsrates über Namensänderungen (§ 45 EG zum ZGB <sup>15</sup>).
+- b. Entscheide des Bezirksrates als Beschwerdeinstanz gegen Entscheide der Kindes- und Erwachsenenschutzbehörde (KESB; § 63 EG KESR[^26]),
+- c. Entscheide der zuständigen Direktion des Regierungsrates über Namensänderungen (§ 45 EG zum ZGB[^40]).
 
 ###### § 51 d. In verwaltungsrechtlichen Verfahren
 
@@ -430,7 +420,7 @@ Das Obergericht entscheidet Rechtsmittel gegen[^12]
 
 <sup>2</sup> Entscheide gemäss § 47 lit. b können beim Obergericht mit Beschwerde nach den Bestimmungen des VRG8 angefochten werden.
 
-<sup>3</sup> Das Obergericht ist Beschwerdeinstanz gemäss Art. 37 Abs. 3 BÜPF[^19]. Auf das Verfahren finden die Bestimmungen des VRG<sup>8</sup> ergänzend Anwendung.[^18]
+<sup>3</sup> Das Obergericht ist Beschwerdeinstanz gemäss Art. 37 Abs. 3 BÜPF[^39]. Auf das Verfahren finden die Bestimmungen des VRG[^41] ergänzend Anwendung.[^38]
 
 # 3. Teil: Schlichtungsbehörden
 
@@ -446,13 +436,21 @@ Schlichtungsbehörden gemäss ZPO sind:
 
 ## 2. Abschnitt: Friedensrichterinnen und Friedensrichter
 
-###### § 53 Amtskreis
+###### § 53[^42] Amtskreis – a. im Allgemeinen
 
-<sup>1</sup> Jede politische Gemeinde hat mindestens eine Friedensrichterin oder einen Friedensrichter. Mehrere Gemeinden desselben Bezirks können die Aufgaben der Friedensrichterin oder des Friedensrichters gemeinsam besorgen lassen.
+<sup>1</sup> Jede politische Gemeinde bildet einen Friedensrichterkreis mit mindestens einer Friedensrichterin oder einem Friedensrichter.
 
-<sup>2</sup> Schliessen sich mehrere Gemeinden zu einem Friedensrichterkreis (Zweckverband) zusammen, holt der Regierungsrat vor der Genehmigung einen Bericht des Obergerichts ein.
+<sup>2</sup> Besteht das Gemeindegebiet aus mehreren Kreisen gemäss § 3 Abs. 4 des Gemeindegesetzes vom 20. April 2015[^43], bilden diese Friedensrichterkreise. Die Gemeinden können in der Gemeindeordnung mehrere Friedensrichterkreise zusammenschliessen.
 
-<sup>3</sup> Besteht das Gemeindegebiet aus mehreren Verwaltungskreisen, kann der Regierungsrat auf Antrag des Gemeindevorstands und nach Anhörung des Obergerichts Friedensrichterkreise zusammenschliessen.[^20]
+###### § 53a[^44] b. Zusammenschluss mehrerer Gemeinden
+
+<sup>1</sup> Mehrere Gemeinden desselben Bezirks können sich mittels Anschlussvertrag, Zusammenarbeitsvertrag oder Zweckverband zu einem Friedensrichterkreis zusammenschliessen.
+
+<sup>2</sup> Die Wahl der Friedensrichterin oder des Friedensrichters erfolgt durch die Stimmberechtigten des Friedensrichterkreises.
+
+<sup>3</sup> Schliessen die Gemeinden einen Zusammenarbeitsvertrag ab, legen sie darin die Sitzgemeinde fest.
+
+<sup>4</sup> Schliessen sich die Gemeinden zu einem Zweckverband zusammen, holt der Regierungsrat vor der Genehmigung einen Bericht des Obergerichts ein.
 
 ###### § 54 Wahl
 
@@ -476,7 +474,7 @@ Die Friedensrichterin oder der Friedensrichter ist Schlichtungsbehörde gemäss 
 
 ###### § 58 Amtskreis
 
-Im Kanton besteht eine Paritätische Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995<sup>23</sup>.
+Im Kanton besteht eine Paritätische Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^17].
 
 ###### § 59 Organisation, Wahl
 
@@ -496,7 +494,7 @@ Die Schlichtungsbehörde wird für jede Verhandlung mit der oder dem Vorsitzende
 
 ###### § 62 Zuständigkeit
 
-Die Schlichtungsbehörde ist zuständig für Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995<sup>23</sup>.
+Die Schlichtungsbehörde ist zuständig für Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^17].
 
 ## 4. Abschnitt: Paritätische Schlichtungsbehörden in Miet- und Pachtsachen
 
@@ -525,7 +523,7 @@ Jeder Bezirk hat eine Paritätische Schlichtungsbehörde in Miet- und Pachtsache
 
 <sup>1</sup> Die Schlichtungsbehörde ist zuständig für Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen.
 
-<sup>2</sup> Sie behandelt Gesuche um Hinterlegung von Miet- und Pachtzinsen gestützt auf Art. 259 g und 288 OR<sup>26</sup> . Hinterlegungsstelle ist die Kasse des Bezirksgerichts.
+<sup>2</sup> Sie behandelt Gesuche um Hinterlegung von Miet- und Pachtzinsen gestützt auf Art. 259 g und 288 OR[^19]. Hinterlegungsstelle ist die Kasse des Bezirksgerichts.
 
 # 4. Teil: Justizverwaltung sowie Aufsicht über Gerichte, Schlichtungsbehörden und weitere Behörden
 
@@ -589,12 +587,12 @@ Die gerichtsübergreifenden Justizverwaltungsorgane sind für die Justizverwaltu
 
 <sup>1</sup> Der Plenarausschuss erlässt Verordnungen
 
-- a. gemäss § 56 Abs. 3 des Personalgesetzes vom 27. September 1998 <sup>9</sup>,
-- b. über die Entschädigung der Zeuginnen, Zeugen, Auskunftspersonen und Sachverständigen <sup>10</sup>,
-- c. über die Gerichtsauditorinnen und -auditoren <sup>13</sup>,
-- d. betreffend die Information über Gerichtsverfahren und die Akteneinsicht Dritter <sup>11</sup>.
+- a. gemäss § 56 Abs. 3 des Personalgesetzes vom 27. September 1998[^45],
+- b. über die Entschädigung der Zeuginnen, Zeugen, Auskunftspersonen und Sachverständigen[^46],
+- c. über die Gerichtsauditorinnen und -auditoren[^47],
+- d. betreffend die Information über Gerichtsverfahren und die Akteneinsicht Dritter[^48].
 
-<sup>2</sup> Der Plenarausschuss und der Regierungsrat können über das Dolmetscherwesen eine Verordnung<sup>12</sup> erlassen.
+<sup>2</sup> Der Plenarausschuss und der Regierungsrat können über das Dolmetscherwesen eine Verordnung[^49] erlassen.
 
 ###### § 74 c. Verwaltungskommission
 
@@ -606,11 +604,11 @@ Die gerichtsübergreifenden Justizverwaltungsorgane sind für die Justizverwaltu
 
 ###### § 75 Controlling und Rechnungslegung, Ausgabenbewilligung
 
-<sup>1</sup> Die Gerichte sind dem Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 2006<sup>22</sup> und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
+<sup>1</sup> Die Gerichte sind dem Gesetz über Controlling und Rechnungslegung (CRG) vom 9. Januar 2006[^50] und den Ausführungserlassen des Regierungsrates zu diesem Gesetz unterstellt.
 
 <sup>2</sup> Das Obergericht, das Verwaltungsgericht und das Sozialversicherungsgericht führen je eine eigene Rechnung. Sie unterbreiten dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Leistungen und Finanzen, einen Budgetentwurf sowie einen Bericht über ihre Tätigkeit mit Einschluss der Rechnung.
 
-<sup>3</sup> Sie sind bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 CRG<sup>22</sup> gelten sinngemäss.
+<sup>3</sup> Sie sind bezüglich Ausgabenkompetenzen dem Regierungsrat gleichgestellt. §§ 19–25 CRG[^50] gelten sinngemäss.
 
 ### C. Obergericht und Bezirksgerichte
 
@@ -721,20 +719,20 @@ Der Kanton kann die Staatsanwältinnen und -anwälte sowie die Oberstaatsanwält
 
 Oberstaatsanwältinnen und -anwälten, Oberjugendanwältinnen und -anwälten, Staatsanwältinnen und -anwälten sowie Jugendanwältinnen und -anwälten ist die berufsmässige Vertretung von Parteien vor Strafverfolgungsbehörden und Gerichten untersagt.
 
-###### § 88a[^21] Offenlegung von Interessenbindungen
+###### § 88a[^51] Offenlegung von Interessenbindungen
 
 <sup>1</sup> Für die Offenlegung von Interessenbindungen gilt § 7 sinngemäss für Oberstaatsanwältinnen und -anwälte, Staatsanwältinnen und -anwälte, Oberjugendanwältinnen und -anwälte sowie Jugendanwältinnen und -anwälte.
 
 <sup>2</sup> Die Oberstaatsanwaltschaft erstellt das Register für sich und die Staatsanwaltschaften, die Oberjugendanwaltschaft für sich und die Jugendanwaltschaften. Sie wachen über die Einhaltung der Offenlegungspflichten.
 
-###### § 88b[^22] Datenschutzberatung
+###### § 88b[^52] Datenschutzberatung
 
 <sup>1</sup> Die Oberstaatsanwaltschaft, die Oberjugendanwaltschaft und die Statthalterämter bezeichnen je eine für die Datenschutzberatung zuständige Person.
 
 <sup>2</sup> Diese hat folgende Aufgaben:
 
 - a. Sie berät und unterstützt die Strafverfolgungsbehörden (Oberstaatsanwaltschaft und Staatsanwaltschaften, Oberjugendanwaltschaft und Jugendanwaltschaften sowie Statthalterämter) bei der Bearbeitung von Personendaten.
-- b. Sie nimmt Datenschutz-Folgenabschätzungen gemäss § 10 Abs. 1 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007 <sup>7</sup> vor.
+- b. Sie nimmt Datenschutz-Folgenabschätzungen gemäss § 10 Abs. 1 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^53] vor.
 - c. Sie ist Ansprechperson der oder des Beauftragten für den Datenschutz und arbeitet mit dieser oder diesem zusammen.
 
 ## 2. Abschnitt: Verfahren gegen Erwachsene
@@ -747,7 +745,7 @@ Oberstaatsanwältinnen und -anwälten, Oberjugendanwältinnen und -anwälten, St
 
 <sup>2</sup> Der Regierungsrat kann die Verfolgung und Beurteilung von Übertretungen auf Gesuch hin einer Gemeinde übertragen, wenn diese sicherstellt, dass sie dazu fachlich und organisatorisch in der Lage ist. Vorbehalten bleiben besondere gesetzliche Regelungen, welche die ausschliessliche Zuständigkeit der Statthalterämter vorsehen.
 
-<sup>3</sup> Die Strafbefugnis der Gemeinde beträgt höchstens Fr. 500 Busse. Die anzuordnende Ersatzfreiheitsstrafe darf zehn Tage nicht übersteigen.[^18]
+<sup>3</sup> Die Strafbefugnis der Gemeinde beträgt höchstens Fr. 500 Busse. Die anzuordnende Ersatzfreiheitsstrafe darf zehn Tage nicht übersteigen.[^38]
 
 ###### § 90 Überweisung
 
@@ -781,7 +779,7 @@ Bussen, die von einer Gemeindebehörde ausgefällt und eingetrieben werden, fall
 - a. die Verteilung der erfassten Straftaten auf die Bezirke,
 - b. den Einwohnerbestand und die Bevölkerungsentwicklung in den Bezirken.
 
-<sup>3</sup> Das Gesetz über die politischen Rechte<sup>6</sup> regelt das Wahlverfahren, die Wählbarkeit, den Amtszwang und die Amtsdauer der ordentlichen Staatsanwältinnen und -anwälte.
+<sup>3</sup> Das Gesetz über die politischen Rechte[^10] regelt das Wahlverfahren, die Wählbarkeit, den Amtszwang und die Amtsdauer der ordentlichen Staatsanwältinnen und -anwälte.
 
 ###### § 95 Ausserordentliche Staatsanwälte und stellvertretende Staatsanwälte
 
@@ -801,7 +799,7 @@ Der Regierungsrat ernennt aus dem Kreis der ordentlichen und ausserordentlichen 
 
 <sup>1</sup> Die Oberstaatsanwaltschaft erteilt das Wahlfähigkeitszeugnis an Bewerberinnen oder Bewerber, die
 
-- a. ein juristisches Studium gemäss Art. 7 Abs. 1 Bst.[^3] a BGFA[^5][^8] abgeschlossen haben,
+- a. ein juristisches Studium gemäss Art. 7 Abs. 1 Bst.[^9] a BGFA[^12][^16] abgeschlossen haben,
 - b. über mehrjährige Berufstätigkeit in Rechtspflege oder Advokatur in der Schweiz verfügen und
 - c. sich während einer einjährigen Kandidatur bei einer Staatsanwaltschaft bewährt oder eine Fähigkeitsprüfung bestanden haben.
 
@@ -809,7 +807,7 @@ Der Regierungsrat ernennt aus dem Kreis der ordentlichen und ausserordentlichen 
 
 <sup>3</sup> In besonderen Fällen kann die Oberstaatsanwaltschaft der Bewerberin oder dem Bewerber die Kandidatur oder die Fähigkeitsprüfung ganz oder teilweise erlassen, wenn diese oder dieser auf gleichwertige andere Weise den Nachweis für die Fähigkeit und Eignung zur pflichtgemässen Amtsführung erbringt.
 
-<sup>4</sup> Die für das Justizwesen zuständige Direktion entzieht einer Staatsanwältin oder einem Staatsanwalt das Wahlfähigkeitszeugnis vorübergehend oder dauernd, wenn diese oder dieser gestützt auf §§ 19 oder 22 des Personalgesetzes<sup>9</sup> entlassen wird. Eine Wiedererteilung ist möglich.
+<sup>4</sup> Die für das Justizwesen zuständige Direktion entzieht einer Staatsanwältin oder einem Staatsanwalt das Wahlfähigkeitszeugnis vorübergehend oder dauernd, wenn diese oder dieser gestützt auf §§ 19 oder 22 des Personalgesetzes[^45] entlassen wird. Eine Wiedererteilung ist möglich.
 
 ###### § 99 c. Gebühren
 
@@ -821,7 +819,7 @@ Der Regierungsrat ernennt aus dem Kreis der ordentlichen und ausserordentlichen 
 
 Der Regierungsrat regelt durch Verordnung folgende Bereiche näher:
 
-- a. Erteilung und Entzug des Wahlfähigkeitszeugnisses <sup>14</sup> , insbesondere hinsichtlich Kandidatur und Fähigkeitsprüfung sowie der Verfahren,
+- a. Erteilung und Entzug des Wahlfähigkeitszeugnisses[^54], insbesondere hinsichtlich Kandidatur und Fähigkeitsprüfung sowie der Verfahren,
 - b. Zusammensetzung, Organisation und Besetzung der Prüfungskommission.
 
 ###### § 101 Assistenzstaatsanwälte
@@ -898,9 +896,9 @@ Der Regierungsrat legt den Amtskreis der Jugendanwaltschaften fest und bestimmt 
 
 ###### § 110 Zuständigkeit – a. Jugendanwälte
 
-<sup>1</sup> Die Jugendanwältinnen und -anwälte üben die durch die JStPO und Art. 3 Abs. 2 des Jugendstrafgesetzes (JStG)[^23] der Untersuchungsbehörde übertragenen Aufgaben aus.
+<sup>1</sup> Die Jugendanwältinnen und -anwälte üben die durch die JStPO und Art. 3 Abs. 2 des Jugendstrafgesetzes (JStG)[^55] der Untersuchungsbehörde übertragenen Aufgaben aus.
 
-<sup>2</sup> Führt die Jugendanwältin oder der Jugendanwalt ein Verfahren gemäss Art. 3 Abs. 2 JStG[^23], richten sich die Kompetenzen nach Art. 352 StPO.
+<sup>2</sup> Führt die Jugendanwältin oder der Jugendanwalt ein Verfahren gemäss Art. 3 Abs. 2 JStG[^55], richten sich die Kompetenzen nach Art. 352 StPO.
 
 <sup>3</sup> Die stellvertretenden Jugendanwältinnen und -anwälte können keine
 
@@ -969,15 +967,13 @@ Die Aufsichtsbehörde bezeichnet ausserordentliche Stellvertreterinnen oder Stel
 - a. ein Gericht auch durch den Beizug von Ersatzmitgliedern nicht besetzt werden kann, oder
 - b. der Beizug von Ersatzmitgliedern nicht angebracht ist.
 
-###### § 118[^24] Direkter Datenzugriff auf Steuerdaten
+###### § 118[^56] Direkter Datenzugriff auf Steuerdaten
 
 Die Strafverfolgungsbehörden gemäss § 86 Abs. 1 lit. b und c, die Strafgerichte und das Einzelgericht in Geschäften gemäss § 137 können in hängigen Verfahren Daten über das steuerbare Einkommen und Vermögen durch direkten elektronischen Zugriff von den Gemeindesteuerämtern erheben.
 
 <sup>2</sup> Die zugriffsberechtigte Behörde beschränkt die Zahl der Zugriffsberechtigten.
 
-<sup>3</sup> Sie schützt den Zugriff und sorgt für dessen Protokollierung.
-
-§§ 119 und 120.[^25]
+<sup>3</sup> Sie schützt den Zugriff und sorgt für dessen Protokollierung. §§ 119 und 120.[^57]
 
 ###### § 121 Zustellung
 
@@ -1012,7 +1008,7 @@ Die Medien sind verpflichtet, eine vom Gericht angeordnete und formulierte Beric
 
 ### A. Allgemeine Bestimmungen
 
-###### § 125a[^26] Anwendbares Verfahrensrecht
+###### § 125a[^58] Anwendbares Verfahrensrecht
 
 Weist das kantonale Recht eine Aufgabe einem Zivilgericht zu, richtet sich das Verfahren unter Vorbehalt einer abweichenden Regelung nach der ZPO und den für den Zivilprozess geltenden Bestimmungen dieses Gesetzes.
 
@@ -1024,7 +1020,7 @@ Weist das kantonale Recht eine Aufgabe einem Zivilgericht zu, richtet sich das V
 
 ###### § 127 Entscheid über Ausstandsbegehren
 
-Über streitige Ausstandsbegehren gemäss Art. 50 ZPO entscheidet[^27]
+Über streitige Ausstandsbegehren gemäss Art. 50 ZPO entscheidet[^59]
 
 - a. das Gericht, dem die betroffene Person angehört, wenn eine Gerichtsschreiberin oder ein Gerichtsschreiber betroffen ist,
 - b. das Obergericht, wenn Mitglieder der Paritätischen Schlichtungsbehörde für Streitigkeiten nach dem Gleichstellungsgesetz betroffen sind,
@@ -1032,7 +1028,7 @@ Weist das kantonale Recht eine Aufgabe einem Zivilgericht zu, richtet sich das V
 - d. das Obergericht, wenn Mitglieder oder Ersatzmitglieder des Obergerichts oder Handelsrichterinnen oder -richter betroffen sind,
 - e. das Verwaltungsgericht, wenn das Obergericht für den Entscheid gemäss lit. d auch durch Zuzug der Ersatzmitglieder nicht mehr gehörig besetzt werden kann.
 
-###### § 128[^27] Unentgeltliche Rechtspflege vor Klageeinreichung
+###### § 128[^59] Unentgeltliche Rechtspflege vor Klageeinreichung
 
 Das Einzelgericht des in der Hauptsache örtlich zuständigen Bezirksgerichts entscheidet über Gesuche um unentgeltliche Rechtspflege vor Einreichung der Klage beim Gericht.
 
@@ -1099,7 +1095,7 @@ Bild- und Tonaufnahmen innerhalb von Gerichtsgebäuden sowie Aufnahmen von Verfa
 
 Endentscheide in der Sache unterzeichnen im ordentlichen und vereinfachten Verfahren ein Mitglied des Gerichts und die Gerichtsschreiberin oder der Gerichtsschreiber. Andere Entscheide unterzeichnet ein Mitglied des Gerichts oder die Gerichtsschreiberin oder der Gerichtsschreiber.
 
-###### § 136a[^28] Amtliche Meldepflichten
+###### § 136a[^60] Amtliche Meldepflichten
 
 Die Gerichte melden Regelungen betreffend die elterliche Sorge über minderjährige Personen unentgeltlich der Gemeinde, in der diese Personen als niedergelassen gemeldet sind. Die Meldung umfasst Namen und Adressen der sorgeberechtigten Personen.
 
@@ -1109,8 +1105,8 @@ Die Gerichte melden Regelungen betreffend die elterliche Sorge über minderjähr
 
 Das Einzelgericht gemäss § 24 ist die zuständige Behörde für
 
-- a. die Anordnung des Inventars und die Sicherstellung bei Nacherbeneinsetzung (Art. 490 ZGB <sup>25</sup>),
-- b. [^12] Massregeln zur Sicherung des Erbganges (Art. 551 ZGB), soweit dies nicht Sache der KESB ist (§ 125 Abs. 2 EG ZGB <sup>15</sup> ), sowie die Anordnung von Erbschaftsverwaltung und Erbenaufruf (Art. 554 und 555 ZGB),
+- a. die Anordnung des Inventars und die Sicherstellung bei Nacherbeneinsetzung (Art. 490 ZGB[^8]),
+- b. [^25] Massregeln zur Sicherung des Erbganges (Art. 551 ZGB), soweit dies nicht Sache der KESB ist (§ 125 Abs. 2 EG ZGB[^40]), sowie die Anordnung von Erbschaftsverwaltung und Erbenaufruf (Art. 554 und 555 ZGB),
 - c. die Eröffnung von letztwilligen Verfügungen und Erbverträgen sowie die Benachrichtigung der Willensvollstreckerin oder des Willensvollstreckers (Art. 556–558 und 517 ZGB),
 - d. die Ausstellung des Erbscheines an gesetzliche und eingesetzte Erbinnen und Erben (Art. 559 ZGB),
 - e. die Entgegennahme von Ausschlagungserklärungen und die erforderlichen Anordnungen (Art. 570 und 574–576 ZGB),
@@ -1120,7 +1116,7 @@ Das Einzelgericht gemäss § 24 ist die zuständige Behörde für
 - i. die Mitwirkung bei der Teilung der Erbschaft und die Losbildung (Art. 609 und 611 ZGB),
 - j. die Versteigerungs- oder Teilungsart vor Anhebung des Erbteilungsprozesses (Art. 612 und 613 ZGB),
 - k. die Bestellung von Sachverständigen für die Feststellung des Anrechnungswertes von Grundstücken nach Art. 618 ZGB,
-- l. [^12] Streitigkeiten gemäss § 271 EG ZGB.
+- l. [^25] Streitigkeiten gemäss § 271 EG ZGB.
 
 ###### § 138 b. Beauftragung Dritter
 
@@ -1138,7 +1134,7 @@ Das Einzelgericht gemäss § 24 ist die zuständige Behörde für
 
 Das Einzelgericht gemäss § 24 ist die zuständige Behörde für
 
-- a. das Vorverfahren bei Gewährleistung im Viehhandel (Art. 202 OR <sup>26</sup>),
+- a. das Vorverfahren bei Gewährleistung im Viehhandel (Art. 202 OR[^19]),
 - b. den Verkauf bei Beanstandung übersandter Kaufgegenstände (Art. 204 OR),
 - c. den Verkauf und die Versteigerung von Kommissionsgut (Art. 427 und 435 OR),
 - d. den Verkauf und die Hinterlegung von Frachtgut (Art. 444, 445 und 453 OR),
@@ -1154,7 +1150,7 @@ Das Einzelgericht gemäss § 24 ist die zuständige Behörde für
 
 Das Einzelgericht gemäss § 24 nimmt vor Rechtshängigkeit vorsorglich Beweise ab (Art. 158 ZPO).
 
-###### § 142a[^26] Verfahrensart
+###### § 142a[^58] Verfahrensart
 
 Auf die Verfahren gemäss §§ 137, 139, 140 und 141 ist das summarische Verfahren anwendbar.
 
@@ -1189,11 +1185,11 @@ Die Annahme einer amtlich zugestellten Erklärung darf nicht verweigert werden. 
 <sup>1</sup> Der Gemeindeammann kann vom Gericht beauftragt werden mit
 
 - a. Bekanntmachungen nach Art. 259 ZPO,
-- b. der Vollstreckung von Anordnungen gemäss Art. 343 Abs. 1 Bst.[^3] d und e ZPO.
+- b. der Vollstreckung von Anordnungen gemäss Art. 343 Abs. 1 Bst.[^9] d und e ZPO.
 
 <sup>2</sup> Er kann den Vollzug von einem Kostenvorschuss abhängig machen und nötigenfalls die Hilfe der Polizei beanspruchen.
 
-###### § 147a[^20] Organisation
+###### § 147a[^61] Organisation
 
 Die Aufgaben des Gemeindeammanns werden von der Betreibungsbeamtin oder vom Betreibungsbeamten erfüllt.
 
@@ -1201,7 +1197,7 @@ Die Aufgaben des Gemeindeammanns werden von der Betreibungsbeamtin oder vom Betr
 
 ### A. Grundsätze, Zuständigkeiten
 
-###### § 148[^27] Strafverfahren gegen Beamte
+###### § 148[^59] Strafverfahren gegen Beamte
 
 Das Obergericht entscheidet über die Ermächtigung zur Strafverfolgung von Beamten gemäss Art. 110 Abs. 3 StGB wegen im Amt begangener Verbrechen oder Vergehen. Vorbehalten bleibt die Zuständigkeit des Kantonsrates.
 
@@ -1214,7 +1210,7 @@ Das Obergericht entscheidet über die Ermächtigung zur Strafverfolgung von Beam
 
 <sup>2</sup> Streitigkeiten über die Trennung von Verfahren gemäss Art. 11 JStPO entscheidet das Obergericht als Beschwerdeinstanz.
 
-### B. Rechtshilfe, Datenschutz und Akteneinsicht[^29]
+### B. Rechtshilfe, Datenschutz und Akteneinsicht[^62]
 
 ###### § 150 Interkantonale Rechtshilfe
 
@@ -1231,11 +1227,11 @@ Das Obergericht entscheidet über die Ermächtigung zur Strafverfolgung von Beam
 
 ###### § 151 Mitteilungsrechte und -pflichten
 
-<sup>1</sup> Strafbehörden dürfen andere Behörden über von ihnen geführte Verfahren informieren, wenn die Voraussetzungen von § 17 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007<sup>7</sup> erfüllt sind.
+<sup>1</sup> Strafbehörden dürfen andere Behörden über von ihnen geführte Verfahren informieren, wenn die Voraussetzungen von § 17 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^53] erfüllt sind.
 
 <sup>2</sup> Mitteilungsrechte und -pflichten nach besonderen Bestimmungen bleiben vorbehalten.
 
-###### § 151a[^30] Zugriff auf Daten der Staatsanwaltschaften und Jugendanwaltschaften – a. Zugriffsberechtigte
+###### § 151a[^63] Zugriff auf Daten der Staatsanwaltschaften und Jugendanwaltschaften – a. Zugriffsberechtigte
 
 <sup>1</sup> Staatsanwaltschaften und Jugendanwaltschaften gewähren sich gegenseitig direkten elektronischen Zugriff auf Daten, einschliesslich Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren.
 
@@ -1245,7 +1241,7 @@ Das Obergericht entscheidet über die Ermächtigung zur Strafverfolgung von Beam
 - b. der für den Justizvollzug zuständigen Amtsstelle,
 - c. der für das Bürgerrechtswesen zuständigen kantonalen Amtsstelle.
 
-###### § 151b[^30] b. Voraussetzungen und Umfang des Zugriffs
+###### § 151b[^63] b. Voraussetzungen und Umfang des Zugriffs
 
 <sup>1</sup> Der Zugriff ist zulässig, wenn die Daten der berechtigten Amtsstelle wesentliche Aufschlüsse geben können.
 
@@ -1256,13 +1252,13 @@ Das Obergericht entscheidet über die Ermächtigung zur Strafverfolgung von Beam
 
 <sup>3</sup> Er regelt die Einzelheiten des Zugriffs auf die Daten, erlässt Datensicherheitsvorschriften und regelt die Zugriffsrechte. Für Amtsstellen gemäss § 151 a Abs. 2 lit. b und c beschränkt sie den Zugriff auf Findmittel.
 
-###### § 151c[^30] Aktenaufbewahrung
+###### § 151c[^63] Aktenaufbewahrung
 
 <sup>1</sup> Staatsanwaltschaften und Jugendanwaltschaften bewahren ihre Akten nach Abschluss des Verfahrens während mindestens 15 Jahren auf. Längere Fristen gemäss Art. 103 StPO bleiben vorbehalten.
 
 <sup>2</sup> Der Regierungsrat beschränkt durch Verordnung die Zugriffsrechte auf die Akten für die Zeit nach Ablauf von zehn Jahren.
 
-###### § 151d[^31] Akteneinsicht
+###### § 151d[^64] Akteneinsicht
 
 <sup>1</sup> Die Akten abgeschlossener Strafverfahren können eingesehen werden:
 
@@ -1274,7 +1270,7 @@ Das Obergericht entscheidet über die Ermächtigung zur Strafverfolgung von Beam
 - a. sie ein wissenschaftliches oder ein anderes schützenswertes Interesse geltend machen und
 - b. der Einsichtnahme keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
 
-###### § 151e[^32] Zugriff auf Daten der Statthalterämter, Übertretungsstrafbehörden der Gemeinden und Polizeien
+###### § 151e[^65] Zugriff auf Daten der Statthalterämter, Übertretungsstrafbehörden der Gemeinden und Polizeien
 
 Die Statthalterämter und die Polizeien sowie die Übertretungsstrafbehörden der Gemeinden und die Polizeien gewähren sich gegenseitig direkten elektronischen Zugriff auf Daten, einschliesslich Personendaten und besonderer Personendaten, von hängigen und abgeschlossenen Verfahren. Der Zugriff der berechtigten Amtsstelle ist auf die für ihre Aufgabenerfüllung notwendigen Daten beschränkt.
 
@@ -1331,7 +1327,7 @@ Behörden und Amtsstellen, die in Wahrung der ihrem Schutz anvertrauten Interess
 
 <sup>2</sup> Die Oberstaatsanwaltschaft, im Jugendstrafverfahren die Oberjugendanwaltschaft, bezeichnen im Einvernehmen mit den Polizeikommandos diejenigen Mitarbeitenden der Polizei, die Zeuginnen und Zeugen einvernehmen können.
 
-###### § 157a[^30] Aufbewahrung und Verwendung von Beweismitteln
+###### § 157a[^63] Aufbewahrung und Verwendung von Beweismitteln
 
 <sup>1</sup> Die Verwaltung, Aufbewahrung und weitere Verwendung von Beweismitteln und beschlagnahmten Gegenständen oder Vermögenswerten können der Kantonspolizei übertragen werden.
 
@@ -1391,7 +1387,7 @@ Der Regierungsrat regelt die personalrechtliche Stellung der verdeckten Ermittle
 
 ###### § 168 Antragsrecht bei Vernachlässigung von Unterhaltspflichten
 
-Bei Vernachlässigung von Unterhaltspflichten können gemäss Art. 217 Abs. 2 StGB Strafantrag stellen:[^12]
+Bei Vernachlässigung von Unterhaltspflichten können gemäss Art. 217 Abs. 2 StGB Strafantrag stellen:[^25]
 
 - a. die zuständige KESB,
 - b. die kostentragende Fürsorgebehörde,
@@ -1406,53 +1402,55 @@ Staatsanwältinnen und -anwälte sowie Jugendanwältinnen und -anwälte, die gem
 
 ## 4. Abschnitt: Ordnungsbussenverfahren
 
-###### § 170[^33] Bundesrechtliche Ordnungsbussen
+###### § 170[^66] Bundesrechtliche Ordnungsbussen
 
 Der Regierungsrat übt die Befugnisse aus, welche die Bundesgesetzgebung bei durch Ordnungsbussen zu ahndenden Delikten den Kantonen zuweist.
 
-###### § 171[^33] Kantonalrechtliche Ordnungsbussen
+###### § 171[^66] Kantonalrechtliche Ordnungsbussen
 
 <sup>1</sup> Der Regierungsrat bezeichnet die Übertretungen des kantonalen Rechts, bei denen das Ordnungsbussenverfahren angewendet wird, und bestimmt den Bussenbetrag.
 
-<sup>2</sup> Die Vorschriften des Ordnungsbussengesetzes vom 18. März 2016[^34] finden im kantonalrechtlichen Ordnungsbussenverfahren sinngemäss Anwendung.
+<sup>2</sup> Die Vorschriften des Ordnungsbussengesetzes vom 18. März 2016[^67] finden im kantonalrechtlichen Ordnungsbussenverfahren sinngemäss Anwendung.
 
-###### § 172[^33] Erhebung der bundes- und kantonalrechtlichen Ordnungsbussen
+###### § 172[^66] Erhebung der bundes- und kantonalrechtlichen Ordnungsbussen
 
 <sup>1</sup> Der Regierungsrat bezeichnet die für die Erhebung von Ordnungsbussen zuständigen Organe des Kantons und der Gemeinden.
 
-<sup>2</sup> Er kann Gemeinden ohne eigenes Polizeikorps zur Erhebung von Ordnungsbussen betreffend ruhenden Verkehr im Bereich des Strassenverkehrsgesetzes vom 19. Dezember 1958[^35] auf ihrem Gebiet ermächtigen.
+<sup>2</sup> Er kann Gemeinden ohne eigenes Polizeikorps zur Erhebung von Ordnungsbussen betreffend ruhenden Verkehr im Bereich des Strassenverkehrsgesetzes vom 19. Dezember 1958[^68] auf ihrem Gebiet ermächtigen.
 
 <sup>3</sup> Er regelt die Anforderungen an die für die Erhebung von Ordnungsbussen zuständigen Organe und dazu ermächtigten Gemeinden sowie die Zulässigkeit der Beauftragung von Dritten. Er kann eine Bewilligungspflicht vorsehen.
 
-###### § 173[^33] Verwendung der bundes- und kantonalrechtlichen Ordnungsbussen
+###### § 173[^66] Verwendung der bundes- und kantonalrechtlichen Ordnungsbussen
 
 Die Ordnungsbussen fallen demjenigen Gemeinwesen zu, dessen Organ sie erhoben hat. Wird das ordentliche Strafverfahren durchgeführt, gilt § 92.
 
-###### § 174[^36]
+###### § 174[^69]
 
 ###### § 175 Gemeinderechtliche Ordnungsbussen
 
-<sup>1</sup> Für gemeinderechtliche Übertretungen gelten §§ 171 f. sinngemäss. An die Stelle des Regierungsrates tritt der Gemeindevorstand. Die Ordnungsbussen fallen den Gemeinden zu.[^33]
+<sup>1</sup> Für gemeinderechtliche Übertretungen gelten §§ 171f. sinngemäss. An die Stelle des Regierungsrates tritt der Gemeindevorstand. Die Ordnungsbussen fallen den Gemeinden zu.[^66]
 
-<sup>2</sup> Von den Gemeindevorständen[^37] aufgestellte Bussenlisten werden durch das Statthalteramt auf ihre Recht- und Zweckmässigkeit überprüft und genehmigt.
+<sup>2</sup> Von den Gemeindevorständen[^70] aufgestellte Bussenlisten werden durch das Statthalteramt auf ihre Recht- und Zweckmässigkeit überprüft und genehmigt.
 
-###### § 175a[^38] Übertragung der Abwicklung des Ordnungsbussenverfahrens
+###### § 175a[^71] Übertragung der Abwicklung des Ordnungsbussenverfahrens
 
 Organe des Kantons und der Gemeinden können der Kantonspolizei gegen Verrechnung der Kosten die Abwicklung des Ordnungsbussenverfahrens übertragen.
 
 ## 5. Abschnitt: Besondere Verfahren gestützt auf das ZGB
 
-###### § 176[^12] Entscheide betreffend Namensänderungen
+###### § 176[^25] Entscheide betreffend Namensänderungen
 
 <sup>1</sup> Gegen Entscheide der zuständigen Direktion des Regierungsrates betreffend Namensänderungen sind die Rechtsmittel der ZPO zulässig.
 
-<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen der ZPO und den für den Zivilprozess geltenden Verfahrensbestimmungen dieses Gesetzes. §§ 177–198.42
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen der ZPO und den für den Zivilprozess geltenden Verfahrensbestimmungen dieses Gesetzes.
+
+§§ 177–198.[^72]
 
 # 7. Teil: Verfahrenskosten, Rechnungswesen
 
 ###### § 199 Gebührenverordnungen
 
-<sup>1</sup> Das Obergericht erlässt Gebührenverordnungen für die Gerichte und die Schlichtungsbehörden sowie für die Aufgaben des Gemeindeammanns. Es legt die Verordnungen dem Kantonsrat zur Genehmigung vor.[^39]
+<sup>1</sup> Das Obergericht erlässt Gebührenverordnungen für die Gerichte und die Schlichtungsbehörden sowie für die Aufgaben des Gemeindeammanns. Es legt die Verordnungen dem Kantonsrat zur Genehmigung vor.[^73]
 
 <sup>2</sup> Der Regierungsrat erlässt für die Oberstaatsanwaltschaft, die Staatsanwaltschaften, die Oberjugendanwaltschaft, die Jugendanwaltschaften und die Statthalterämter Gebührenverordnungen.
 
@@ -1564,47 +1562,82 @@ Die Bestimmungen über das Geschworenengericht, seine Mitglieder und sein Person
 
 Wer im Zeitpunkt des Inkrafttretens der Änderung vom 30. November 2015 als Mitglied eines Bezirksgerichts gewählt ist, kann wiedergewählt werden, auch wenn diese Person die Voraussetzung gemäss § 8 Abs. 2 nicht erfüllt.
 
-| <sup>2</sup>Inkrafttreten: 1. Januar 2011. <sup>3</sup>ABl 2009, 1489 . <sup>4</sup>ABl 2010, 513 . <sup>5</sup>LS 101 . <sup>6</sup>LS 161 . <sup>7</sup>LS 170.4 . <sup>8</sup>LS 175.2 . <sup>9</sup>LS 177.10 . <sup>10</sup>LS 211.12 . <sup>11</sup>LS 211.15 . <sup>12</sup>LS 211.17 . <sup>13</sup>LS 211.23 . <sup>14</sup>LS 213.23 . <sup>15</sup>LS 230 . <sup>16</sup>LS 232.3 . <sup>17</sup>LS 351 . <sup>18</sup>LS 550.1 . <sup>19</sup>LS 551.1 . <sup>20</sup>LS 551.104 . <sup>21</sup>LS 551.19 . <sup>22</sup>LS 611 . <sup>23</sup>SR 151.1 . <sup>24</sup>SR 161.1 . <sup>25</sup>SR 210 . <sup>26</sup>SR 220 . <sup>27</sup>SR 221.213.2 . <sup>28</sup>SR 272 . <sup>29</sup>SR 281.1 . <sup>30</sup>SR 291 . <sup>31</sup>SR 311.0 . |
-|---|
+# Übergangsbestimmung zur Änderung vom 12. Mai 2025
 
-[^1]: SR 312.0.
-[^2]: SR 312.1.
-[^3]: Fassung gemäss G vom 25. September 2023 (OS 78, 463; ABl 2023-03-17). In Kraft seit 1. Januar 2024.
-[^4]: Fassung gemäss G vom 27. Oktober 2014 (OS 70, 110; ABl 2014-02-14). In Kraft seit 1. Juni 2015.
-[^5]: SR 935.61.
-[^6]: Eingefügt durch G vom 30. November 2015 (OS 71, 439; ABl 2015-04-24). In Kraft seit 1. Januar 2017.
-[^7]: Eingefügt durch G vom 30. November 2020 (OS 76, 198; ABl 2020-02-28). In Kraft seit 1. Juli 2021.
-[^8]: Fassung gemäss G vom 30. November 2015 (OS 71, 439; ABl 2015-04-24). In Kraft seit 1. Januar 2017.
-[^9]: SR 822.14.
-[^10]: Fassung gemäss G vom 7. November 2016 (OS 71, 459; ABl 2016-06-24). In Kraft seit 7. November 2016 (ABl 2016-11-18).
-[^11]: Eingefügt durch G vom 25. September 2023 (OS 78, 463; ABl 2023-03-17). In Kraft seit 1. Januar 2024.
-[^12]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
-[^13]: SR 351.1.
-[^14]: Eingefügt durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
-[^15]: Eingefügt durch Gesetz über die Anpassung der Wählbarkeitsvoraussetzungen für die obersten kantonalen Gerichte vom 25. September 2023 (OS 79, 217). In Kraft seit 1. Juli 2025.
-[^16]: Aufgehoben durch G vom 27. Oktober 2014 (OS 70, 107; ABl 2014-02-14). In Kraft seit 1. Juni 2015.
-[^17]: Fassung gemäss Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
-[^18]: Fassung gemäss G vom 26. Februar 2018 (OS 73, 113; ABl 2017-07-14). In Kraft seit 1. März 2018.
-[^19]: SR 780.1.
-[^20]: Eingefügt durch Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013- 04-19). In Kraft seit 1. Januar 2018.
-[^21]: Eingefügt durch G vom 27. Oktober 2014 (OS 70, 110; ABl 2014-02-14). In Kraft seit 1. Juni 2015.
-[^22]: Eingefügt durch G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
-[^23]: SR 311.1.
-[^24]: Fassung gemäss Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2021.
-[^25]: Aufgehoben durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2021.
-[^26]: Eingefügt durch G vom 27. Oktober 2014 (OS 70, 107; ABl 2014-02-14). In Kraft seit 1. Juni 2015.
-[^27]: Fassung gemäss G vom 27. Oktober 2014 (OS 70, 107; ABl 2014-02-14). In Kraft seit 1. Juni 2015.
-[^28]: Eingefügt durch G über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016. §§ 118–120 werden auf den 1. Januar 2021 geändert.
-[^29]: Fassung gemäss G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11-15). In Kraft seit 1. Juli 2016.
-[^30]: Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11-15). In Kraft seit 1. Juli 2016.
-[^31]: Fassung gemäss G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
-[^32]: Eingefügt durch G vom 28. Oktober 2019 (OS 75, 236; ABl 2018-06-01). In Kraft seit 1. Mai 2020.
-[^33]: Fassung gemäss G vom 9. Dezember 2019 (OS 74, 593; ABl 2019-07-05). In Kraft seit 1. Januar 2020.
-[^34]: SR 741.03.
-[^35]: SR 741.01.
-[^36]: Aufgehoben durch G vom 9. Dezember 2019 (OS 74, 593; ABl 2019-07-05). In Kraft seit 1. Januar 2020.
-[^37]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
-[^38]: Eingefügt durch G vom 9. Dezember 2019 (OS 74, 593; ABl 2019-07-05). In Kraft seit 1. Januar 2020.
-[^39]: Fassung gemäss G vom 26. Februar 2018 (OS 74, 148; ABl 2017-09-15). In Kraft seit 4. März 2019.
-[^40]: OS 65, 520.
-[^41]: Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+(OS 80, 289)
+
+Hat der Regierungsrat mehrere Kreise einer Gemeinde zu einem Friedensrichterkreis zusammengeschlossen, bleibt dieser bis zur nächsten Änderung der Gemeindeordnung bestehen. Die Gemeinde legt die Friedensrichterkreise mit der nächsten Änderung der Gemeindeordnung in dieser fest.
+
+[^1]: OS 65, 520.
+[^2]: Inkrafttreten: 1. Januar 2011.
+[^3]: ABl 2009, 1489.
+[^4]: ABl 2010, 513.
+[^5]: SR 272.
+[^6]: SR 312.0.
+[^7]: SR 312.1.
+[^8]: SR 210.
+[^9]: Fassung gemäss G vom 25. September 2023 (OS 78, 463; ABl 2023-03-17). In Kraft seit 1. Januar 2024.
+[^10]: LS 161.
+[^11]: Fassung gemäss G vom 27. Oktober 2014 (OS 70, 110; ABl 2014-02-14). In Kraft seit 1. Juni 2015.
+[^12]: SR 935.61.
+[^13]: Eingefügt durch G vom 30. November 2015 (OS 71, 439; ABl 2015-04-24). In Kraft seit 1. Januar 2017.
+[^14]: Eingefügt durch G vom 30. November 2020 (OS 76, 198; ABl 2020-02-28). In Kraft seit 1. Juli 2021.
+[^15]: SR 161.1.
+[^16]: Fassung gemäss G vom 30. November 2015 (OS 71, 439; ABl 2015-04-24). In Kraft seit 1. Januar 2017.
+[^17]: SR 151.1.
+[^18]: SR 822.14.
+[^19]: SR 220.
+[^20]: SR 221.213.2.
+[^21]: SR 281.1.
+[^22]: Fassung gemäss G vom 7. November 2016 (OS 71, 459; ABl 2016-06-24). In Kraft seit 7. November 2016 (ABl 2016-11-18).
+[^23]: SR 311.0.
+[^24]: Eingefügt durch G vom 25. September 2023 (OS 78, 463; ABl 2023-03-17). In Kraft seit 1. Januar 2024.
+[^25]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^26]: LS 232.3.
+[^27]: SR 351.1.
+[^28]: SR 291.
+[^29]: LS 351.
+[^30]: LS 550.1.
+[^31]: LS 551.19.
+[^32]: Eingefügt durch Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
+[^33]: LS 551.104.
+[^34]: Eingefügt durch Gesetz über die Anpassung der Wählbarkeitsvoraussetzungen für die obersten kantonalen Gerichte vom 25. September 2023 (OS 79, 217). In Kraft seit 1. Juli 2025.
+[^35]: Aufgehoben durch G vom 27. Oktober 2014 (OS 70, 107; ABl 2014-02-14). In Kraft seit 1. Juni 2015.
+[^36]: Fassung gemäss Polizeigesetz vom 5. November 2012 (OS 68, 79; ABl 2012, 655). In Kraft seit 1. März 2013.
+[^37]: LS 551.1.
+[^38]: Fassung gemäss G vom 26. Februar 2018 (OS 73, 113; ABl 2017-07-14). In Kraft seit 1. März 2018.
+[^39]: SR 780.1.
+[^40]: LS 230.
+[^41]: LS 175.2.
+[^42]: Fassung gemäss G vom 12. Mai 2025 (OS 80, 289; ABl 2023-11-10). In Kraft seit 1. Januar 2026.
+[^43]: LS 131.1.
+[^44]: Eingefügt durch G vom 12. Mai 2025 (OS 80, 289; ABl 2023-11-10). In Kraft seit 1. Januar 2026.
+[^45]: LS 177.10.
+[^46]: LS 211.12.
+[^47]: LS 211.23.
+[^48]: LS 211.15.
+[^49]: LS 211.17.
+[^50]: LS 611.
+[^51]: Eingefügt durch G vom 27. Oktober 2014 (OS 70, 110; ABl 2014-02-14). In Kraft seit 1. Juni 2015.
+[^52]: Eingefügt durch G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
+[^53]: LS 170.4.
+[^54]: LS 213.23.
+[^55]: SR 311.1.
+[^56]: Fassung gemäss Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2021.
+[^57]: Aufgehoben durch Gesetz über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2021.
+[^58]: Eingefügt durch G vom 27. Oktober 2014 (OS 70, 107; ABl 2014-02-14). In Kraft seit 1. Juni 2015.
+[^59]: Fassung gemäss G vom 27. Oktober 2014 (OS 70, 107; ABl 2014-02-14). In Kraft seit 1. Juni 2015.
+[^60]: Eingefügt durch G über das Meldewesen und die Einwohnerregister vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016. §§ 118–120 werden auf den 1. Januar 2021 geändert.
+[^61]: Eingefügt durch Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^62]: Fassung gemäss G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11-15). In Kraft seit 1. Juli 2016.
+[^63]: Eingefügt durch G über die in der Direktion der Justiz und des Innern verwendeten Personendaten vom 27. Oktober 2014 (OS 71, 163; ABl 2013-11-15). In Kraft seit 1. Juli 2016.
+[^64]: Fassung gemäss G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
+[^65]: Eingefügt durch G vom 28. Oktober 2019 (OS 75, 236; ABl 2018-06-01). In Kraft seit 1. Mai 2020.
+[^66]: Fassung gemäss G vom 9. Dezember 2019 (OS 74, 593; ABl 2019-07-05). In Kraft seit 1. Januar 2020.
+[^67]: SR 741.03.
+[^68]: SR 741.01.
+[^69]: Aufgehoben durch G vom 9. Dezember 2019 (OS 74, 593; ABl 2019-07-05). In Kraft seit 1. Januar 2020.
+[^70]: Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 2013-04-19). In Kraft seit 1. Januar 2018.
+[^71]: Eingefügt durch G vom 9. Dezember 2019 (OS 74, 593; ABl 2019-07-05). In Kraft seit 1. Januar 2020.
+[^72]: Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^73]: Fassung gemäss G vom 26. Februar 2018 (OS 74, 148; ABl 2017-09-15). In Kraft seit 4. März 2019.
