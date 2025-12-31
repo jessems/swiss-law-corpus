@@ -3,396 +3,260 @@ jurisdiction: "LU"
 number: "687"
 title: "Verordnung über den Gebührenbezug der Gemeinden"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/237074/de"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/687/versions/4609/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11580"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 687
-Verordnung
-über den Gebührenbezug der Gemeinden
-vom 23. November 2010 (Stand 1. Juli 2014)
+687
+
+Verordnung<br>über den Gebührenbezug der Gemeinden
+
+vom 23.11.2010 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 19931 und § 194
-Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19722,
+
+gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^1] und § 194 Absatz 1 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^2],
+
 auf Antrag des Finanzdepartementes,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-§ 1
+# 1 Allgemeine Bestimmungen
 
-Inhalt
-Die Verordnung regelt die Gebühren und den Ersatz von Auslagen für Amtshandlungen der Einwohner-, der Korporations- und der Kirchgemeinden. Sonderregelungen
-bleiben vorbehalten.
-1
+###### § 1 Inhalt
 
-2
+<sup>1</sup> Die Verordnung regelt die Gebühren und den Ersatz von Auslagen für Amtshandlungen der Einwohner-, der Korporations- und der Kirchgemeinden. Sonderregelungen bleiben vorbehalten.
 
-Sie regelt auch die Gebühren und den Ersatz von Auslagen für Amtshandlungen der
-Kindes- und Erwachsenenschutzbehörden. *
+<sup>2</sup> Sie regelt auch die Gebühren und den Ersatz von Auslagen für Amtshandlungen der Kindes- und Erwachsenenschutzbehörden. \*
 
-§ 2
+###### § 2 Bezugsberechtigung
 
-Bezugsberechtigung
-Die Berechtigung zum Bezug von Gebühren steht den Gemeinden zu. Alle Gebühren
-und der Ersatz von Auslagen fallen in die Gemeindekasse.
-1
+<sup>1</sup> Die Berechtigung zum Bezug von Gebühren steht den Gemeinden zu. Alle Gebühren und der Ersatz von Auslagen fallen in die Gemeindekasse.
 
-1
-2
+###### § 3 Gebühr nach Zeitaufwand
 
-*
+<sup>1</sup> Bemisst sich die Gebühr nach dem Zeitaufwand, kommt grundsätzlich ein Stundenansatz von 60 bis 200 Franken zur Anwendung. Dieser ist von der Qualifikation und der Erfahrung der eingesetzten Mitarbeiterinnen und Mitarbeiter abhängig. \*
 
-SRL Nr. 680
-SRL Nr. 40
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+# 2 Gebühren
+
+###### § 4 Allgemeine Gebühren und Auslagen
+
+<sup>1</sup> Es werden folgende Gebühren bezogen:
+
+- 1. \* Erlass eines Entscheids, Spruchgebühr Fr. 300.– bis Fr. 15 000.–; wenn grosse wirtschaftliche Interessen auf dem Spiel stehen bis Fr. 25 000.–
+- 2. \* Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand: nach Zeitaufwand
+- 3. \* Ausfertigung von Schriftstücken wie Entscheiden, Beschlüssen, Eingaben, Inventaren, Protokollen, Briefen, Meldungen u. Ä.: nach Zeitaufwand zuzüglich Portokosten
+- 4. Kopien pro Stück: Fr. –.50, Farbkopien pro Stück: Fr. –.70
+- 5. \* …
+- 6. \* Ausstellung von Zeugnissen, Bestätigungen oder Bescheinigungen: Fr. 13.–
+- 7. \* Erstellung Publikation (für Zeitung, Anschlag, Internet): nach Zeitaufwand
+- 8. Teilnahme an einer Sitzung, Augenschein, Einvernahme, Inventarisation, Dienstreise und dergleichen, wenn keine Gebühr für ein Rechtsgeschäft erhoben wird: nach Zeitaufwand. Bei Dienstreisen werden zusätzlich die Fahrtauslagen und übrigen Spesen verrechnet.
+- 9. Aktenstudium, Vorbereitung von Sitzungen oder Beschlüssen, Entwurf von Entscheiden oder Vernehmlassungen, Nachschlagen in Protokollen und Registern usw., wenn keine Gebühr für ein Rechtsgeschäft erhoben wird: nach Zeitaufwand
+- 10. \* …
+- 11. \* …
+- 12. \* …
+
+###### § 5 Gebühren im Niederlassungswesen
+
+<sup>1</sup> Es werden folgende Gebühren bezogen:
+
+- 1. \* Anmeldung bei der Einwohnerkontrolle, für Familie oder Einzelperson: Fr. 40.–; die Abmeldung ist unentgeltlich
+- 2. \* Aufforderung zur Abgabe, Erneuerung oder Vorweisung von Schriften, zur Anmeldung oder zur Meldung eines Adresswechsels, je Fr. 24.–
+- 3. \* Ausstellung eines Interimsausweises, inbegriffen Kontrolle: Fr. 24.–; Erneuerung Interimsausweis: Fr. 13.–
+- 4. \* Ausstellung einer Wohnsitzbestätigung: Fr. 13.–
+- 5. \* Versenden nicht abgeholter Ausweisschriften an den Inhaber oder die Inhaberin: Fr. 24.–
+
+###### § 6 Gebühren im Zivilstandswesen
+
+<sup>1</sup> Bestattungsbewilligung / Kremationsbewilligung: Fr. 25.–
+
+###### § 7 \* Gebühren und Auslagen der Kindes- und Erwachsenenschutzbehörde
+
+<sup>1</sup> Es werden folgende Gebühren bezogen:
+
+- 1. \* Genehmigung der Rechnung und Prüfung des Berichts eines Vormunds, einer Vormundin, eines Beistands oder einer Beiständin: Die Gebühr beträgt generell 3 ‰, mindestens Fr. 300.–, höchstens Fr. 2650.–. Massgebend ist das Reinvermögen. In besonders umfangreichen und zeitaufwendigen Fällen kann die generelle Gebühr bis zum anderthalbfachen Betrag erhöht werden: mindestens Fr. 450.–, höchstens Fr. 4000.–.
+  -  …
+  -  Kopien: gemäss § 4 Ziffer 4
+- 2. \* Entgegennahme und Registrierung der Erklärung über die gemeinsame elterliche Sorge: Fr. 100.–
+- 2.<sup>bis</sup> \* Ausstellung eines Handlungsfähigkeitszeugnisses: Fr. 24.–
+- 3. \* Übrige Verrichtungen der Kindes- und Erwachsenenschutzbehörde: gemäss § 4
+
+###### § 8 Gebühren und Auslagen der Teilungsbehörde
+
+<sup>1</sup> Es werden folgende Gebühren bezogen:
+
+- 1. \* Aufbewahrung Verfügungen von Todes wegen und Eheverträge: Grundgebühr pro Dokument: Fr. 100.– zuzüglich Zeitaufwand für Registrierung, Herausgabe, Auswechseln, Einlage Ergänzungen
+- 2. Aufnahme, Prüfung und Auflage von Sicherungsinventar, Steuerinventar und öffentlichem Inventar: nach Zeitaufwand
+  -  …
+  -  Kopien: gemäss § 4 Ziffer 4
+- 3. Entgegennahme und Aufbewahrung von Erbschaftsguthaben, davon 1 ‰, mindestens Fr. 60.–, höchstens Fr. 600.–
+- 4. Erbenverzeichnis: nach Zeitaufwand
+  -  …
+  -  Kopien: gemäss § 4 Ziffer 4
+- 5. \* Anzeigen, Mitteilungen an die Erbinnen und Erben, Vermächtnisnehmerinnen und -nehmer: nach Zeitaufwand zuzüglich Portokosten; Kopien der Mitteilung: gemäss § 4 Ziffer 4
+- 6. Erbverhandlung: nach Zeitaufwand
+  -  …
+  -  Kopien des Protokolls: gemäss § 4 Ziffer 4
+- 7. \* Eröffnung von letztwilligen Verfügungen: nach Zeitaufwand
+  -  …
+  -  …
+  -  Kopien: gemäss § 4 Ziffer 4
+- 8. Erstellung und Auflage Teilungsplan: nach Zeitaufwand
+  -  …
+  -  Kopien: gemäss § 4 Ziffer 4
+- 9. \* Schuldenzahlung: nach Zeitaufwand
+- 10. \* Zustimmung zum Teilungsplan, pro Erbe und Erbin: Fr. 13.–
+- 11. \* Aushändigung von Erbteilen oder Vermächtnissen: je Fr. 19.–, zuzüglich Auslagen
+- 12. Anstelle der Gebühren gemäss den Ziffern 8–11 kann bei Teilungen eine Gebühr von 1 bis 4 Prozent des teilbaren Nachlassvermögens erhoben werden. Die Höhe richtet sich nach dem Zeitaufwand und der Höhe des Nachlasses.
+- 13. \* Erbenbescheinigung gemäss Artikel 559 des Schweizerischen Zivilgesetzbuches[^3] und Bescheinigung für Willensvollstreckerinnen und -vollstrecker gemäss Artikel 517f. des Schweizerischen Zivilgesetzbuches[^4]:
+  -  Gebührenrahmen: Fr. 63.– bis Fr. 500.–; bei sehr komplexen Fällen nach Zeitaufwand
+  -  …
+  -  Kopien: gemäss § 4 Ziffer 4
+- 14. Führen des Verfahrensprotokolls: nach Zeitaufwand
+- 15. Archivierung der Erbschaftsakten: nach Zeitaufwand
+
+###### § 9 Gebühren und Auslagen der Steigerungsbehörde
+
+<sup>1</sup> Es werden folgende Gebühren bezogen:
+
+- 1. Bekanntmachung einer Steigerung in den Zeitungen: nach Zeitaufwand
+  -  …
+  -  Kopien: gemäss § 4 Ziffer 4
+- 2. \* Ausfertigung des Gantrodels, inbegriffen Zusammenstellung der Ausstände: nach Zeitaufwand; Kopien: gemäss § 4 Ziffer 4
+- 3. Mitwirkung an einer Versteigerung: nach Zeitaufwand
+- 4. \* Ausfertigung Steigerungsverzeichnis und Steigerungsprotokoll: nach Zeitaufwand; Kopien: gemäss § 4 Ziffer 4
+- 5. \* Anstelle der Gebühren gemäss den Ziffern 1–4 kann eine prozentuale Gebühr erhoben werden, bei Liegenschaftssteigerungen 2 Prozent des Zuschlagspreises, höchstens jedoch Fr. 20 000. –, und bei Fahrnissteigerungen 10 Prozent des Zuschlagspreises, höchstens jedoch Fr. 10 000. –.
+- 6. Inkassogebühren:
+  -  bei Fahrnissteigerung: bis Fr. 50 000.–: 1 %, von Fr. 50 001.– bis Fr. 100 000.–: 0,6 %, ab Fr. 100 001.–: 0,4 %
+  -  bei Liegenschafts- und Werttitelsteigerungen: 1 ‰
+  -  in allen Fällen mindestens Fr. 120.–
+
+# 3 Schlussbestimmungen
+
+###### § 10 Aufhebung eines Erlasses
+
+<sup>1</sup> Die Verordnung über den Gebührenbezug der Gemeinden vom 16. Dezember 2003[^5] wird aufgehoben.
+
+###### § 11 Änderung eines Erlasses[^6]
+
+###### § 12 Änderung weiterer Erlasse
+
+<sup>1</sup> In den folgenden Erlassen werden die Verweise auf diese Verordnung angepasst (Beschlussdatum):
+
+- a. Verordnung zum Bürgerrechtsgesetz vom 9. Mai 1995[^7],
+- b. Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz vom 27. November 2009[^8],
+- c. Verordnung über die Gebühren im Schatzungswesen vom 24. Juni 1983[^9].
+
+###### § 13 Inkrafttreten
+
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
 
 G 2010 296
 
-2
+# Änderungstabelle - nach Paragraf
 
-Nr. 687
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 23.11.2010 | 01.01.2011 | Erstfassung | G 2010 296 |
+| § 1 Abs. 2 | 04.12.2012 | 01.01.2013 | eingefügt | G 2012 353 |
+| § 3 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 4 Abs. 1, 1. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 4 Abs. 1, 2. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 4 Abs. 1, 3. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 4 Abs. 1, 5. | 25.11.2025 | 01.01.2026 | aufgehoben | G 2025-094 |
+| § 4 Abs. 1, 6. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 4 Abs. 1, 7. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 4 Abs. 1, 10. | 25.11.2025 | 01.01.2026 | aufgehoben | G 2025-094 |
+| § 4 Abs. 1, 11. | 25.11.2025 | 01.01.2026 | aufgehoben | G 2025-094 |
+| § 4 Abs. 1, 12. | 25.11.2025 | 01.01.2026 | aufgehoben | G 2025-094 |
+| § 5 Abs. 1, 1. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 5 Abs. 1, 2. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 5 Abs. 1, 3. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 5 Abs. 1, 4. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 5 Abs. 1, 5. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 7 | 04.12.2012 | 01.01.2013 | geändert | G 2012 353 |
+| § 7 Abs. 1, 1. | 15.10.2013 | 01.01.2014 | geändert | G 2013 478 |
+| § 7 Abs. 1, 1. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 7 Abs. 1, 1., a. | 25.11.2025 | 01.01.2026 | aufgehoben | G 2025-094 |
+| § 7 Abs. 1, 2. | 13.05.2014 | 01.07.2014 | geändert | G 2014 250 |
+| § 7 Abs. 1, 2.<sup>bis</sup> | 25.11.2025 | 01.01.2026 | eingefügt | G 2025-094 |
+| § 7 Abs. 1, 3. | 13.05.2014 | 01.07.2014 | eingefügt | G 2014 250 |
+| § 8 Abs. 1, 1. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 8 Abs. 1, 2., a. | 25.11.2025 | 01.01.2026 | aufgehoben | G 2025-094 |
+| § 8 Abs. 1, 4., a. | 25.11.2025 | 01.01.2026 | aufgehoben | G 2025-094 |
+| § 8 Abs. 1, 5. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 8 Abs. 1, 6., a. | 25.11.2025 | 01.01.2026 | aufgehoben | G 2025-094 |
+| § 8 Abs. 1, 7. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 8 Abs. 1, 7., a. | 25.11.2025 | 01.01.2026 | aufgehoben | G 2025-094 |
+| § 8 Abs. 1, 7., b. | 25.11.2025 | 01.01.2026 | aufgehoben | G 2025-094 |
+| § 8 Abs. 1, 8., a. | 25.11.2025 | 01.01.2026 | aufgehoben | G 2025-094 |
+| § 8 Abs. 1, 9. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 8 Abs. 1, 10. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 8 Abs. 1, 11. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 8 Abs. 1, 13. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 8 Abs. 1, 13., a. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 8 Abs. 1, 13., b. | 25.11.2025 | 01.01.2026 | aufgehoben | G 2025-094 |
+| § 9 Abs. 1, 1., a. | 25.11.2025 | 01.01.2026 | aufgehoben | G 2025-094 |
+| § 9 Abs. 1, 2. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 9 Abs. 1, 4. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
+| § 9 Abs. 1, 5. | 25.11.2025 | 01.01.2026 | geändert | G 2025-094 |
 
-§ 3
+# Änderungstabelle - nach Beschlussdatum
 
-Gebühr nach Zeitaufwand
-Bemisst sich die Gebühr nach dem Zeitaufwand, kommt grundsätzlich ein Stundenansatz von 60 bis 175 Franken zur Anwendung. Dieser ist von der Qualifikation und der
-Erfahrung der eingesetzten Mitarbeiterinnen und Mitarbeiter abhängig.
-1
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 23.11.2010 | 01.01.2011 | Erlass | Erstfassung | G 2010 296 |
+| 04.12.2012 | 01.01.2013 | § 1 Abs. 2 | eingefügt | G 2012 353 |
+| 04.12.2012 | 01.01.2013 | § 7 | geändert | G 2012 353 |
+| 15.10.2013 | 01.01.2014 | § 7 Abs. 1, 1. | geändert | G 2013 478 |
+| 13.05.2014 | 01.07.2014 | § 7 Abs. 1, 2. | geändert | G 2014 250 |
+| 13.05.2014 | 01.07.2014 | § 7 Abs. 1, 3. | eingefügt | G 2014 250 |
+| 25.11.2025 | 01.01.2026 | § 3 Abs. 1 | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 4 Abs. 1, 1. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 4 Abs. 1, 2. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 4 Abs. 1, 3. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 4 Abs. 1, 5. | aufgehoben | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 4 Abs. 1, 6. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 4 Abs. 1, 7. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 4 Abs. 1, 10. | aufgehoben | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 4 Abs. 1, 11. | aufgehoben | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 4 Abs. 1, 12. | aufgehoben | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 5 Abs. 1, 1. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 5 Abs. 1, 2. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 5 Abs. 1, 3. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 5 Abs. 1, 4. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 5 Abs. 1, 5. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 7 Abs. 1, 1. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 7 Abs. 1, 1., a. | aufgehoben | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 7 Abs. 1, 2.<sup>bis</sup> | eingefügt | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 8 Abs. 1, 1. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 8 Abs. 1, 2., a. | aufgehoben | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 8 Abs. 1, 4., a. | aufgehoben | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 8 Abs. 1, 5. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 8 Abs. 1, 6., a. | aufgehoben | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 8 Abs. 1, 7. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 8 Abs. 1, 7., a. | aufgehoben | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 8 Abs. 1, 7., b. | aufgehoben | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 8 Abs. 1, 8., a. | aufgehoben | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 8 Abs. 1, 9. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 8 Abs. 1, 10. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 8 Abs. 1, 11. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 8 Abs. 1, 13. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 8 Abs. 1, 13., a. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 8 Abs. 1, 13., b. | aufgehoben | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 9 Abs. 1, 1., a. | aufgehoben | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 9 Abs. 1, 2. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 9 Abs. 1, 4. | geändert | G 2025-094 |
+| 25.11.2025 | 01.01.2026 | § 9 Abs. 1, 5. | geändert | G 2025-094 |
 
-2 Gebühren
-§ 4
-
-Allgemeine Gebühren und Auslagen
-Es werden folgende Gebühren bezogen:
-1.
-Erlass eines Entscheids, Spruchgebühr Fr. 200.– bis Fr. 15 000.–; wenn grosse
-wirtschaftliche Interessen auf dem Spiel stehen bis Fr. 25 000.–
-2.
-Schriftliche Auskunftserteilung und Stellungnahmen mit erheblichem Aufwand, je
-nach Aufwand und wirtschaftlicher Bedeutung des Geschäfts, sofern ein Privater
-gebührenpflichtig ist: Fr. 120.– bis Fr. 3450.–
-3.
-Ausfertigung (inkl. Zustellung) von Schriftstücken wie Entscheiden, Beschlüssen,
-Eingaben, Inventaren, Protokollen, Briefen, Meldungen u. Ä., pro Seite: Fr. 23.–,
-bei Verwendung von Formularen pro Stück Fr. 12.–
-4.
-Kopien pro Stück: Fr. –.50, Farbkopien pro Stück: Fr. –.70
-5.
-Erstellen einer Abschrift oder eines Auszugs, inklusive amtlicher Bescheinigung
-derselben, für die Seite: Fr. 23.–
-6.
-Ausstellung eines Leumunds- oder Handlungsfähigkeitszeugnisses: Fr. 23.–; Ausstellung von anderen Zeugnissen, Bestätigungen oder Bescheinigungen: Fr. 12.–
-7.
-Erstellung Publikation (für Zeitung, Anschlag, Internet), pro Seite: Fr. 23.–
-8.
-Teilnahme an einer Sitzung, Augenschein, Einvernahme, Inventarisation, Dienstreise und dergleichen, wenn keine Gebühr für ein Rechtsgeschäft erhoben wird:
-nach Zeitaufwand. Bei Dienstreisen werden zusätzlich die Fahrtauslagen und übrigen Spesen verrechnet.
-9.
-Aktenstudium, Vorbereitung von Sitzungen oder Beschlüssen, Entwurf von Entscheiden oder Vernehmlassungen, Nachschlagen in Protokollen und Registern
-usw., wenn keine Gebühr für ein Rechtsgeschäft erhoben wird: nach Zeitaufwand
-10. Einlegen der Akten eines erledigten Falles in das Archiv, Scanning externer Dokumente, inbegriffen Registrierung usw.: nach Zeitaufwand
-11. Versenden eines Telefax (inkl. Übertragungsgebühr), je Seite: Fr. 2.50
-12. Entgegennahme von Geld und Wertsachen zur Hinterlegung, inbegriffen Quittung
-und Kontrolle des hinterlegten Vermögenswertes: 1 ‰, mindestens Fr. 60.–
-1
-
-§ 5
-
-Gebühren im Niederlassungswesen
-Es werden folgende Gebühren bezogen:
-1.
-Anmeldung bei der Einwohnerkontrolle, für Familie oder Einzelperson: Fr. 35.–;
-die Abmeldung ist unentgeltlich
-1
-
-Nr. 687
-2.
-3.
-4.
-5.
-
-3
-
-Aufforderung zur Abgabe, Erneuerung oder Vorweisung von Schriften, zur Anmeldung oder zur Meldung eines Adresswechsels, je Fr. 23.–
-Ausstellung eines Interimsausweises, inbegriffen Kontrolle: Fr. 23.–; Erneuerung
-Interimsausweis: Fr. 12.–
-Ausstellung einer Wohnsitzbestätigung: Fr. 12.–
-Versenden nicht abgeholter Ausweisschriften an den Inhaber oder die Inhaberin:
-Fr. 23.–
-
-§ 6
-1
-
-Gebühren im Zivilstandswesen
-Bestattungsbewilligung / Kremationsbewilligung: Fr. 25.–
-
-§ 7*
-
-Gebühren und Auslagen der Kindes- und Erwachsenenschutzbehörde
-Es werden folgende Gebühren bezogen:
-1. * Genehmigung der Rechnung und Prüfung des Berichts eines Vormunds, einer
-Vormundin, eines Beistands oder einer Beiständin: Die Gebühr beträgt generell
-3 ‰, mindestens Fr. 200.–, höchstens Fr. 2500.–. Massgebend ist das Reinvermögen. In besonders umfangreichen und zeitaufwendigen Fällen kann die generelle
-Gebühr bis zum anderthalbfachen Betrag erhöht werden: mindestens Fr. 300.–,
-höchstens Fr. 3750.–.
-a.
-Ausfertigung: gemäss § 4 Ziffer 3
-b.
-Kopien: gemäss § 4 Ziffer 4
-2. * Entgegennahme und Registrierung der Erklärung über die gemeinsame elterliche
-Sorge: Fr. 100.–
-3. * Übrige Verrichtungen der Kindes- und Erwachsenenschutzbehörde: gemäss § 4
-1
-
-§ 8
-
-Gebühren und Auslagen der Teilungsbehörde
-Es werden folgende Gebühren bezogen:
-1.
-Aufbewahrung Verfügungen von Todes wegen (inkl. Registereintrag und Herausgabe), einmalige Gebühr: Fr. 95.–
-2.
-Aufnahme, Prüfung und Auflage von Sicherungsinventar, Steuerinventar und öffentlichem Inventar: nach Zeitaufwand
-a.
-Ausfertigung: gemäss § 4 Ziffer 3
-b.
-Kopien: gemäss § 4 Ziffer 4
-3.
-Entgegennahme und Aufbewahrung von Erbschaftsguthaben, davon 1 ‰, mindestens Fr. 60.–, höchstens Fr. 600.–
-4.
-Erbenverzeichnis: nach Zeitaufwand
-a.
-Ausfertigung: gemäss § 4 Ziffer 3
-b.
-Kopien: gemäss § 4 Ziffer 4
-5.
-Anzeigen, Mitteilungen an die Erben, Vermächtnisnehmer, für das Stück: Fr.
-23.–. Kopien der Mitteilung: gemäss § 4 Ziffer 4.
-6.
-Erbverhandlung: nach Zeitaufwand
-a.
-Ausfertigung des Protokolls: gemäss § 4 Ziffer 3
-b.
-Kopien des Protokolls: gemäss § 4 Ziffer 4
-1
-
-4
-
-Nr. 687
-
-7.
-
-Eröffnung von Testamenten
-a.
-Gebührenrahmen: Fr. 60.– bis Fr. 230.–
-b.
-Ausfertigung: gemäss § 4 Ziffer 3
-c.
-Kopien: gemäss § 4 Ziffer 4
-Erstellung und Auflage Teilungsplan: nach Zeitaufwand
-a.
-Ausfertigung: gemäss § 4 Ziffer 3
-b.
-Kopien: gemäss § 4 Ziffer 4
-Schuldenzahlung, inbegriffen Quittung und Kontrolle, für den Posten: Fr. 12.–
-Zustimmung zum Teilungsplan, pro Erbe: Fr. 12.–
-Aushändigung von Erbteilen oder Vermächtnissen: je Fr. 18.–, zuzüglich Auslagen
-Anstelle der Gebühren gemäss den Ziffern 8–11 kann bei Teilungen eine Gebühr
-von 1 bis 4 Prozent des teilbaren Nachlassvermögens erhoben werden. Die Höhe
-richtet sich nach dem Zeitaufwand und der Höhe des Nachlasses.
-Erbgangsbescheinigung gemäss Artikel 559 des Schweizerischen Zivilgesetzbuches3:
-a.
-Gebührenrahmen: Fr. 60.– bis Fr. 800.–
-b.
-Ausfertigung: gemäss § 4 Ziffer 3
-c.
-Kopien: gemäss § 4 Ziffer 4
-Führen des Verfahrensprotokolls: nach Zeitaufwand
-Archivierung der Erbschaftsakten: nach Zeitaufwand
-
-8.
-9.
-10.
-11.
-12.
-13.
-
-14.
-15.
-
-§ 9
-
-Gebühren und Auslagen der Steigerungsbehörde
-Es werden folgende Gebühren bezogen:
-1.
-Bekanntmachung einer Steigerung in den Zeitungen: nach Zeitaufwand
-a.
-Ausfertigung: gemäss § 4 Ziffer 3
-b.
-Kopien: gemäss § 4 Ziffer 4
-2.
-Ausfertigung des Gantrodels, inbegriffen Zusammenstellung der Ausstände: gemäss § 4 Ziffer 3. Kopien: gemäss § 4 Ziffer 4.
-3.
-Mitwirkung an einer Versteigerung: nach Zeitaufwand
-4.
-Ausfertigung Steigerungsverzeichnis und Steigerungsprotokoll: gemäss § 4 Ziffer
-3. Kopien: gemäss § 4 Ziffer 4.
-5.
-Anstelle der Gebühren gemäss den Ziffern 1–4 kann eine prozentuale Gebühr erhoben werden, bei Liegenschaftssteigerungen 2 Prozent des Zuschlagspreises,
-mindestens jedoch Fr. 5300. –, und bei Fahrnissteigerungen 10 Prozent des Zuschlagspreises, mindestens jedoch Fr. 106. –, höchstens Fr. 2120. –.
-6.
-Inkassogebühren:
-a.
-bei Fahrnissteigerung: bis Fr. 50 000.–: 1 %, von Fr. 50 001.– bis
-Fr. 100 000.–: 0,6 %, ab Fr. 100 001.–: 0,4 %
-b.
-bei Liegenschafts- und Werttitelsteigerungen: 1 ‰
-c.
-in allen Fällen mindestens Fr. 120.–
-1
-
-3
-
-SR 210
-
-Nr. 687
-
-5
-
-3 Schlussbestimmungen
-§ 10
-
-Aufhebung eines Erlasses
-
-Die Verordnung über den Gebührenbezug der Gemeinden vom 16. Dezember 20034
-wird aufgehoben.
-1
-
-§ 11
-
-Änderung eines Erlasses5
-
-§ 12
-
-Änderung weiterer Erlasse
-In den folgenden Erlassen werden die Verweise auf diese Verordnung angepasst (Beschlussdatum):
-a.
-Verordnung zum Bürgerrechtsgesetz vom 9. Mai 19956,
-b.
-Verordnung zum Einführungsgesetz zum Bundesgesetz über die Ausländerinnen
-und Ausländer und zum Asylgesetz vom 27. November 20097,
-c.
-Verordnung über die Gebühren im Schatzungswesen vom 24. Juni 19838.
-1
-
-§ 13
-1
-
-4
-5
-
-6
-7
-8
-
-Inkrafttreten
-Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
-
-G 2003 430 (SRL Nr. 687)
-Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
-betreffend Fremdänderungen aus dem Erlass entfernt.
-SRL Nr. 3
-SRL Nr. 8
-SRL Nr. 686
-
-6
-
-Nr. 687
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-§ 1 Abs. 2
-§7
-§ 7 Abs. 1, 1.
-§ 7 Abs. 1, 2.
-§ 7 Abs. 1, 3.
-
-Beschlussdatum
-23.11.2010
-04.12.2012
-04.12.2012
-15.10.2013
-13.05.2014
-13.05.2014
-
-Inkrafttreten
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2014
-01.07.2014
-01.07.2014
-
-Änderung
-Erstfassung
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-
-Fundstelle G
-G 2010 296
-G 2012 353
-G 2012 353
-G 2013 478
-G 2014 250
-G 2014 250
-
-Nr. 687
-
-7
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-23.11.2010
-04.12.2012
-04.12.2012
-15.10.2013
-13.05.2014
-13.05.2014
-
-Inkrafttreten
-01.01.2011
-01.01.2013
-01.01.2013
-01.01.2014
-01.07.2014
-01.07.2014
-
-Element
-Erlass
-§ 1 Abs. 2
-§7
-§ 7 Abs. 1, 1.
-§ 7 Abs. 1, 2.
-§ 7 Abs. 1, 3.
-
-Änderung
-Erstfassung
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-
-Fundstelle G
-G 2010 296
-G 2012 353
-G 2012 353
-G 2013 478
-G 2014 250
-G 2014 250
+[^1]: SRL Nr. 680
+[^2]: SRL Nr. 40
+[^3]: SR 210
+[^4]: SR 210
+[^5]: G 2003 430 (SRL Nr. 687)
+[^6]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^7]: SRL Nr. 3
+[^8]: SRL Nr. 8
+[^9]: SRL Nr. 686
