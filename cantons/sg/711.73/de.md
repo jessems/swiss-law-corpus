@@ -1,144 +1,59 @@
 ---
 jurisdiction: "SG"
 number: "711.73"
-title: "Verordnung über den Erlass der Motorfahrzeugsteuer für emissionsarme Motorfahrzeuge"
+title: "Verordnung über die Strassenverkehrsabgaben"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192862/de"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/711.73/versions/3764/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16858"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
-
 711.73
 
-Verordnung
-über den Erlass der Motorfahrzeugsteuer für emissionsarme
-Motorfahrzeuge
-vom 9. Dezember 2008 (Stand 1. Januar 2021)
+Verordnung<br>über die Strassenverkehrsabgaben
+
+(SVAV)
+
+vom 04.03.2025 (Stand 01.01.2026)
 
 Die Regierung des Kantons St.Gallen
+
 erlässt
-gestützt auf Art. 12bis des Gesetzes über die Strassenverkehrsabgaben vom 5. Januar
-19781
-als Verordnung:2
-Art. 1
 
-Steuererlass
-a) Grundsatz
+in Ausführung von Art. 12<sup>bis</sup> Abs. 3 des Gesetzes über die Strassenverkehrsabgaben vom 5. Januar 1978[^1]
 
-Die einfache Steuer wird für leichte Motorwagen der Energieeffizienzklasse A erlassen.
-1
+als Verordnung:[^2]
 
-Art. 2
+###### Art. 1 Anreizmodell Personenwagen
 
-b) Ausnahmen
+<sup>1</sup> Für Personenwagen, die bei ihrer ersten Inverkehrsetzung im Kanton St.Gallen der besten oder zweitbesten Energieeffizienz-Kategorie nach den bundesrechtlichen Vorschriften[^3] angehören, wird die einfache Steuer im Jahr der ersten Inverkehrsetzung und in den drei folgenden Jahren für die beste Energieeffizienz-Kategorie um 50 Prozent und für die zweitbeste Energieeffizienz-Kategorie um 25 Prozent reduziert.
 
-Vom Steuererlass ausgenommen sind:
-a)* leichte Motorwagen, die mehr als 95 g CO₂ je km, berechnet nach dem Europäischen Fahrzyklus (NEFZ), oder mehr als 118 g CO₂ je km, berechnet nach
-der Worldwide Harmonized Light Vehicles Test Procedure (WLTP), ausstossen;
-b) Dieselfahrzeuge, die über keinen serienmässig eingebauten Dieselpartikelfilter
-verfügen.
-1
+<sup>2</sup> Für Personenwagen, die den beiden besten Energieeffizienz-Kategorien angehören und in einem anderen Kanton oder im Ausland erstmals in Verkehr gesetzt wurden und innerhalb der Frist nach Abs. 1 dieser Bestimmung im Kanton St.Gallen besteuert werden, wird die einfache Steuer ab Beginn der Steuerpflicht im Kanton St.Gallen für den Rest dieser Frist reduziert.
 
-Für leichte Motorwagen, die vor dem 1. Januar 2021 in Verkehr gesetzt wurden,
-gilt ein Grenzwert von 130 g CO₂ je km, berechnet nach NEFZ.*
-2
+<sup>3</sup> Für Personenwagen, die erstmals vor dem 1. Oktober 2002 in Verkehr gesetzt wurden, über keine Energieeffizienz-Etikette verfügen oder der schlechtesten Energieeffizienz-Kategorie angehören, wird die einfache Steuer um 25 Prozent erhöht. Für Personenwagen, die der zweitschlechtesten Energieeffizienz-Kategorie angehören, wird die einfache Steuer um 12,5 Prozent erhöht.
 
-Art. 3
+###### Art. 2 Anreizmodell andere Fahrzeuge
 
-Massgebender Zeitpunkt
+<sup>1</sup> Bei anderen Fahrzeugen, die beim Betrieb kein CO₂ ausstossen, insbesondere elektrisch oder mit Wasserstoff angetrieben werden, wird die einfache oder allenfalls ermässigte[^4] Steuer im Jahr der ersten Inverkehrsetzung und in den drei folgenden Jahren um 25 Prozent reduziert.
 
-Für die Zugehörigkeit eines leichten Motorwagens zur Energieeffizienzklasse A
-ist der Zeitpunkt der ersten Inverkehrsetzung massgebend.
-1
+<sup>2</sup> Für Fahrzeuge, die in einem anderen Kanton oder im Ausland erstmals in Verkehr gesetzt wurden und innerhalb der Frist nach Abs. 1 dieser Bestimmung im Kanton St.Gallen besteuert werden, wird die einfache oder die ermässigte Steuer ab Beginn der Steuerpflicht im Kanton St.Gallen für den Rest dieser Frist reduziert.
 
-1
-2
+nGS 2025-010
 
-sGS 711.70
-Im Amtsblatt veröffentlicht am 22. Dezember 2008, ABl 2008, 3973; in Vollzug ab 1. Januar
-2009.
+# \* Änderungstabelle - Nach Bestimmung
 
-nGS 44–25
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2025-010 | 04.03.2025 | 01.01.2026 |
 
-711.73
-2
+# \* Änderungstabelle - Nach Erlassdatum
 
-…*
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 04.03.2025 | 01.01.2026 | Erlass | Grunderlass | 2025-010 |
 
-Art. 4
-1
-
-2
-
-Vollzugsbeginn
-
-Dieser Erlass wird ab 1. Januar 2009 angewendet.
-
-711.73
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-Art. 2, Abs. 1, a)
-Art. 2, Abs. 2
-Art. 3, Abs. 2
-
-Änderungstyp
-Grunderlass
-geändert
-eingefügt
-aufgehoben
-
-nGS-Fundstelle
-44–25
-2020-098
-2020-098
-2020-098
-
-Erlassdatum
-09.12.2008
-10.11.2020
-10.11.2020
-10.11.2020
-
-Vollzugsbeginn
-01.01.2009
-01.01.2021
-01.01.2021
-01.01.2021
-
-Änderungstyp
-Grunderlass
-geändert
-eingefügt
-aufgehoben
-
-nGS-Fundstelle
-44–25
-2020-098
-2020-098
-2020-098
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-09.12.2008
-10.11.2020
-10.11.2020
-10.11.2020
-
-Vollzugsbeginn
-01.01.2009
-01.01.2021
-01.01.2021
-01.01.2021
-
-Bestimmung
-Erlass
-Art. 2, Abs. 1, a)
-Art. 2, Abs. 2
-Art. 3, Abs. 2
-
-3
+[^1]: sGS 711.70.
+[^2]: Abgekürzt SVAV. In Vollzug ab 1. Januar 2026.
+[^3]: Vgl. Anhang 4.1 der eidg Energieeffizienzverordnung vom 1. November 2017, SR 730.02.
+[^4]: Vgl. Art. 12 des Gesetzes über die Strassenverkehrsabgaben vom 5. Januar 1978, sGS 711.70.
