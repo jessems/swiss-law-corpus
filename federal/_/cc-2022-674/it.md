@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/674"
 title: "Ordinanza della SEFRI del 28 ottobre 2022 sulla formazione professionale di base Sviluppatrice business digitale / Sviluppatore business digitale con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/674/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2022-674-20230101-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/674/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2022-674-20260101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base<br>Sviluppatrice business digitale / Sviluppatore business digitale<br>con attestato federale di capacità (AFC)
 
-del 28 ottobre 2022 (Stato 1° gennaio 2023)
+del 28 ottobre 2022 (Stato 1° gennaio 2026)
 
 | 69201 | Sviluppatrice business digitale AFC /<br>Sviluppatore business digitale AFC Entwicklerin digitales Business EFZ / <br>Entwickler digitales Business EFZ Developpeuse de business numérique CFC /<br>Developpeur de business numérique CFC |
 |---|---|
@@ -134,7 +134,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 <sup>3</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>4</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>4</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^5].
 
 <sup>5</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -152,7 +152,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^5] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^6] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -267,9 +267,9 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Documentazione | 20 % |
 | 3 | Presentazione e colloquio professionale | 30 % |
 
-- 5. la presentazione e il colloquio professionale durano complessivamente un’ora;
-
-- b. il campo di qualificazione «cultura generale» è esaminato secondo l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+-
+  - 5. la presentazione e il colloquio professionale durano complessivamente un’ora;
+- b. il campo di qualificazione «cultura generale» è esaminato secondo l’ordinanza della SEFRI del 9 aprile 2025[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^8].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -384,5 +384,7 @@ Essa svolge in particolare i compiti seguenti:
 [^2]: RS 412.101
 [^3]: Consultabile sul sito www.modulbaukasten.ch
 [^4]: RS 412.101.241
-[^5]: Il piano del 28 ott. 2022 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^6]: RS 412.101.241
+[^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^6]: Il piano del 28 ott. 2022 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^7]: RS 412.101.241
+[^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
