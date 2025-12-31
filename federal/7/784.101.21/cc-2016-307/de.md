@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Verordnung des BAKOM vom 26. Mai 2016 über Fernmeldeanlagen (VFAV)"
 short: "VFAV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2016-307-20250101-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2016-307-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM<br>über Fernmeldeanlagen
 
 (VFAV)
 
-vom 26. Mai 2016 (Stand am 1. Januar 2025)
+vom 26. Mai 2016 (Stand am 1. Januar 2026)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -170,7 +170,7 @@ Anhang 2
 | RIR0203 | Funkanwendungen für Programmerstellung und bei Veranstaltungen (PMSE) | 23 |
 | RIR0301 | Punkt-zu-Multipunkt-Richtfunkanlagen | 12 |
 | RIR0302 | Punkt-zu-Punkt-Richtfunkanlagen | 31 |
-| RIR0501 | Digitale zellulare Telefonie | 20 |
+| RIR0501 | Digitale zellulare Telefonie | 21 |
 | RIR0503 | Drahtlose Telefone | 9 |
 | RIR0504 | Funkanlagen für Notfalldienste | 11 |
 | RIR0506 | Personensuchanlagen (Pager) | 9 |
@@ -186,22 +186,22 @@ Anhang 2
 | RIR0806 | Terrestrische stationäre Satellitenfunkanlagen (FSS) | 18 |
 | RIR0808 | Terrestrische bewegliche Satellitenfunkanlagen (MSS) | 19 |
 | RIR0809 | Satellitennavigationssysteme (RNSS) | 4 |
-| RIR1001 | Alarmanlagen | 12 |
+| RIR1001 | Alarmanlagen | 13 |
 | RIR1002 | Eisenbahnanwendungen | 12 |
-| RIR1003 | Suchen, Verfolgen und Erfassen von Daten | 18 |
-| RIR1004 | Funkortung | 18 |
-| RIR1005 | Induktive Anwendungen | 13 |
+| RIR1003 | Suchen, Verfolgen und Erfassen von Daten | 19 |
+| RIR1004 | Funkortung | 19 |
+| RIR1005 | Induktive Anwendungen | 14 |
 | RIR1006 | Drahtlose Anwendungen im Gesundheitswesen | 19 |
 | RIR1007 | Modell-Fernsteuerungen | 9 |
-| RIR1008 | Allgemeiner Kurzstreckenfunk | 23 |
-| RIR1009 | Drahtlose Mikrofonanlagen | 26 |
+| RIR1008 | Allgemeiner Kurzstreckenfunk | 24 |
+| RIR1009 | Drahtlose Mikrofonanlagen | 27 |
 | RIR1010 | Breitband-Datenübertragungssysteme | 19 |
 | RIR1011 | Hochfrequenz-Identifikationsanlagen (RFID) | 12 |
 | RIR1012 | Transport- und Verkehrstelematik (TTT) | 16 |
-| RIR1013 | Drahtlose Audioanlagen | 17 |
+| RIR1013 | Drahtlose Audioanlagen | 18 |
 | RIR1021 | Fernsteuern, Fernmessen und Datenübertragung mit höheren Leistungen | 12 |
 | RIR1023 | Ultra-Breitband-Anwendungen (UWB) | 12 |
-| RIR1101 | Amateurfunkanlagen | 14 |
+| RIR1101 | Amateurfunkanlagen | 15 |
 | RIR1102 | CB-Funkanlagen | 9 |
 | RIR1108 | Funkortung (zivil) | 9 |
 
@@ -240,7 +240,8 @@ Anhang 4
 ## 4 Dauer der Zulassung
 
 - 4.1 In der Regel wird die Zulassung auf unbestimmte Zeit erteilt.
-- 4.2 Sie endet insbesondere:
+- 4.2
+  Sie endet insbesondere:
   - a. mit dem Widerruf nach Ziffer 4*a*;
   - b. nach Ablauf ihrer Gültigkeitsdauer, wenn diese befristet ist;
   - c. mit dem Tod der Zulassungsinhaberin oder des Zulassungsinhabers oder, wenn die Zulassung auf eine juristische Person ausgestellt ist, mit deren Auflösung.
@@ -272,9 +273,9 @@ Anhang 5
 | Nr. | Titel der technischen Anforderung | Ausgabe |
 |---|---|---|
 | TAV 5.1 (Art. 6) | Technische und administrative Vorschriften betreffend die leitungsgebundenen Fernmeldeanlagen mit Powerline-Communication-Technologie (PLC) | 5 |
-| TAV 5.2 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Fest installierte störende Anlagen | 5 |
-| TAV 5.3 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Mobile störende Anlagen | 5 |
-| TAV 5.4 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Ortungs- und Überwachungssysteme sowie Daten- und Sprechfunkanlagen | 4 |
+| TAV 5.2 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Fest installierte störende Anlagen | 6 |
+| TAV 5.3 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Mobile störende Anlagen | 6 |
+| TAV 5.4 (Art. 4 Abs. 2) | Technische und administrative Vorschriften betreffend die Funkanlagen, die dazu bestimmt sind, zur Wahrung der öffentlichen Sicherheit von Behörden betrieben zu werden: Ortungs- und Überwachungssysteme sowie Daten- und Sprechfunkanlagen | 5 |
 
 Anhang 6
 
@@ -390,7 +391,7 @@ Anhang 7
 [^15]: Eingefügt durch Ziff. I der V des BAKOM vom 12. Nov. 2019 (AS 2019 4241). Fassung gemäss Ziff. I der V des BAKOM vom 27. Juli 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3563).
 [^16]: Eingefügt durch Ziff. I der V des BAKOM vom 21. Juli 2022 (AS 2022 437). Fassung gemäss Ziff. I der V des BAKOM vom 23. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 721).
 [^17]: Eingefügt durch Ziff. I der V des BAKOM vom 23. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 721). Berichtigung vom 15. Aug. 2024 (AS 2024 416).
-[^18]: Der Text der Vereinbarung kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, gegen Bezahlung bezogen oder kostenlos unter www.rainwat.bipt.be > Arrangement abgerufen werden.
+[^18]: Der Text der Vereinbarung kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, gegen Bezahlung bezogen oder kostenlos unter: www.rainwat.bipt.be > Arrangement abgerufen werden.
 [^19]: 2000/637/EG: Entscheidung der Kommission vom 22. September 2000 über die Anwendung von Artikel 3 Absatz 3 Buchstabe e der Richtlinie 1999/5/EG auf Funkanlagen, die der Regionalen Vereinbarung über den Binnenschifffahrtsfunk unterliegen, Fassung gemäss ABl. L 269 vom 21.10.2000, S. 50.
 [^20]: SR 0.747.363.33
 [^21]: 2013/638/EU: Beschluss der Kommission vom 12. August 2013 über grundlegende Anforderungen an Seefunkanlagen, die auf nicht dem SOLAS-Übereinkommen unterliegenden Schiffen eingesetzt werden und am weltweiten Seenot- und Sicherheitsfunksystem (GMDSS) teilnehmen sollen, Fassung gemäss ABl. L 296 vom 7.11.2013, S. 22.
