@@ -4,8 +4,8 @@ sr: "412.101.221.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/474"
 title: "Ordinanza della SEFRI del 5 giugno 2020 sulla formazione professionale di base Scalpellina/Scalpellino con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/474/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2020-474-20240401-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/474/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-474-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Scalpellina/Scalpellino<br>con attestato federale di capacità (AFC)
 
-del 5 giugno 2020 (Stato 1° aprile 2024)
+del 5 giugno 2020 (Stato 1° gennaio 2026)
 
 | 39207 | Scalpellina AFC/Scalpellino AFC |
 |---|---|
@@ -163,7 +163,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -198,7 +198,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -307,7 +307,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1 | Elaborazione di schizzi, piani e documenti<br>Realizzazione di manufatti<br>Campo di competenze operative o competenze operative specifico/specifiche dell’indirizzo professionale |  | 80 % |
 | 2 | Colloquio professionale |  | 20 % |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -332,8 +332,8 @@ La nota complessiva è data dalla media, arrotondata a un decimale, della somma 
 
 Per nota dei luoghi di formazione si intende la media arrotondata a un decimale della somma delle note sottoelencate con la ponderazione seguente:
 
-- a. nota relativa all’insegnamento delle conoscenze professionali: 70 per cento;
-- b. nota relativa ai corsi interaziendali: 30 per cento.
+- nota relativa all’insegnamento delle conoscenze professionali: 70 per cento;
+- nota relativa ai corsi interaziendali: 30 per cento.
 
 <sup>4</sup> Per nota relativa all’insegnamento delle conoscenze professionali si intende la media arrotondata al punto o al mezzo punto della somma delle otto note delle pagelle semestrali.
 
@@ -421,11 +421,11 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 16 ottobre 2009[^9] sulla formazione professionale di base campo professionale «operatore della pietra naturale» con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 16 ottobre 2009[^11] sulla formazione professionale di base campo professionale «operatore della pietra naturale» con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
 
-<sup>1</sup> Le persone che hanno iniziato la formazione secondo l’ordinanza della SEFRI del 16 ottobre 2009[^10] sulla formazione professionale di base campo professionale «operatore della pietra naturale» con attestato federale di capacità (AFC) la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2026.
+<sup>1</sup> Le persone che hanno iniziato la formazione secondo l’ordinanza della SEFRI del 16 ottobre 2009[^12] sulla formazione professionale di base campo professionale «operatore della pietra naturale» con attestato federale di capacità (AFC) la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2026.
 
 <sup>2</sup> I candidati che ripetono la procedura di qualificazione con esame finale per le professioni disciplinate nell’ordinanza di cui al capoverso 1 entro il 31 dicembre 2026 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.
 
@@ -441,7 +441,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2021.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano del 5 giugno 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^8]: RS 412.101.241
-[^9]: [RU 2009 6599, 2017 7331 n. I 90 e II 90]
-[^10]: RU 2009 6599, 2017 7331
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Il piano del 5 giugno 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: RS 412.101.241
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: [RU 2009 6599; 2017 7331 cifra I n. 90, cifra II n. 90]
+[^12]: RU 2009 6599, 2017 7331
