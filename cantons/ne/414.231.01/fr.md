@@ -3,240 +3,149 @@ jurisdiction: "NE"
 number: "414.231.01"
 title: "Règlement d'organisation du Centre neuchâtelois d'intégration professionnelle (CNIP)"
 lang: "fr"
-version: "2025-05-27"
-source: "https://www.lexfind.ch/tolv/254326/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/414.231.01.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10846"
-format: "pdf"
+format: "portal-html"
 ---
 
-414.231.01
-15
-janvier
-2010
+15 janvier 2010
 
-Règlement
-d'organisation du Centre neuchâtelois d'intégration
-professionnelle (CNIP)
+Règlement<br>d'organisation du Centre neuchâtelois d'intégration professionnelle (CNIP)
 
-Etat au
-27 mai 2025
+[^1]
+
+Etat au<br>1<sup>er</sup> janvier 2026
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur le Centre neuchâtelois d’intégration professionnelle (LCNIP), du
-1er avril 20091);
+
+vu la loi sur le Centre neuchâtelois d’intégration professionnelle (LCNIP), du 1<sup>er</sup> avril 2009[^2];
+
 sur la proposition du conseiller d'Etat, chef du Département de l’Economie,
+
 arrête:
 
-CHAPITRE PREMIER
-Dispositions générales
-But
+# Chapitre premier Dispositions générales
 
-Article premier Le présent règlement a pour but d’organiser et de régir
-l’activité du Centre neuchâtelois d'intégration professionnelle (ci-après: CNIP),
-établissement reconnu comme entreprise formatrice au sens de l’article 50 de
-la loi cantonale sur la formation professionnelle (LFP), du 22 février 20052).
+###### Article premier But
 
-CHAPITRE 2
-Structure de l’établissement
-Structure
+Le présent règlement a pour but d’organiser et de régir l’activité du Centre neuchâtelois d'intégration professionnelle (ci-après: CNIP), établissement reconnu comme entreprise formatrice au sens de l’article 50 de la loi cantonale sur la formation professionnelle (LFP), du 22 février 2005[^3].
 
-Art. 2
+# Chapitre 2 Structure de l’établissement
 
-1
+###### Art. 2 Structure
 
-Le CNIP est organisé en secteurs principaux d'activités:
+<sup>1</sup> Le CNIP est organisé en secteurs principaux d'activités:
 
-a) le secteur formation, dont le but est d'assurer une mission pédagogique
-favorisant l’acquisition de connaissances et de compétences;
-b) le secteur d'aide à l'insertion, dont le but est d'apporter l'encadrement
-socioprofessionnel nécessaire au maintien de l'employabilité sur le marché
-du travail;
-c) le secteur production industrielle, dont le but est de développer les
-compétences acquises dans un cadre organisé de manière professionnelle;
-d) le secteur administratif, dont le but est d’organiser l'ensemble des ressources
-nécessaires à l’activité du centre.
-2
+- a) le secteur formation, dont le but est d'assurer une mission pédagogique favorisant l’acquisition de connaissances et de compétences;
+- b) le secteur d'aide à l'insertion, dont le but est d'apporter l'encadrement socioprofessionnel nécessaire au maintien de l'employabilité sur le marché du travail;
+- c) le secteur production industrielle, dont le but est de développer les compétences acquises dans un cadre organisé de manière professionnelle;
+- d) le secteur administratif, dont le but est d’organiser l'ensemble des ressources nécessaires à l’activité du centre.
 
-Chaque secteur est placé sous la conduite d'un responsable nommé par le
-directeur.
-Comité de
-direction
+<sup>2</sup> Chaque secteur est placé sous la conduite d'un responsable nommé par le directeur.
 
-Art. 3
+###### Art. 3 Comité de direction
 
-1
+<sup>1</sup> Le directeur du CNIP s'appuie sur un comité de direction qu'il préside.
 
-Le directeur du CNIP s'appuie sur un comité de direction qu'il préside.
+<sup>2</sup> Le comité de direction est composé des responsables des secteurs principaux d’activités énumérés à l'article 2, alinéa 1.
 
-2
+# CHAPITRE 3 Organisation et compétence
 
-Le comité de direction est composé des responsables des secteurs principaux
-d’activités énumérés à l'article 2, alinéa 1.
+###### Art. 4[^4] Le département
 
-FO 2010 No 3
-1) RSN 414.231.0
-2) RSN 414.10
+Le Département de l’économie et de la cohésion sociale est le département désigné par le Conseil d'Etat pour exercer la surveillance du CNIP.
 
-1
+###### Art. 5 Directeur
 
-414.231.01
-CHAPITRE 3
-Organisation et compétence
-Le département
+Le directeur exerce les compétences qui sont dévolues au Conseil d’Etat par la loi sur le statut de la fonction publique (LSt), du 28 juin 1995[^5], et par ses dispositions d’exécution, sous réserve des compétences du Conseil.
 
-Art. 43) Le Département de l’économie et de la cohésion sociale est le
-département désigné par le Conseil d'Etat pour exercer la surveillance du CNIP.
+# Chapitre 4 Le Conseil
 
-Directeur
+###### Art. 6[^6] Organisation
 
-Art. 5 Le directeur exerce les compétences qui sont dévolues au Conseil d’Etat
-par la loi sur le statut de la fonction publique (LSt), du 28 juin 19954), et par ses
-dispositions d’exécution, sous réserve des compétences du Conseil.
+<sup>1</sup> Le Conseil se réunit aussi souvent qu'il le juge nécessaire pour assurer la bonne marche du CNIP mais au minimum deux fois par année.
 
-CHAPITRE 4
-Le Conseil
-Organisation
+<sup>2</sup> Il désigne en son sein un président, un vice-président et un secrétaire qui constituent son bureau.
 
-Art. 65) 1Le Conseil se réunit aussi souvent qu'il le juge nécessaire pour assurer
-la bonne marche du CNIP mais au minimum deux fois par année.
-2
+###### Art. 7 Attributions
 
-Il désigne en son sein un président, un vice-président et un secrétaire qui
-constituent son bureau.
-Attributions
+Comme organe supérieur du CNIP, le Conseil a notamment les attributions suivantes:
 
-Art. 7 Comme organe supérieur du CNIP, le Conseil a notamment les
-attributions suivantes:
-a) veiller au respect, par le CNIP, des objectifs fixés par le contrat de prestations
-passé avec l'Etat;
-b) approuver le budget et les comptes du CNIP;
-c) approuver les règlements internes du CNIP;
-d) fixer l'organisation générale du CNIP;
-e) régler, dans le cadre des prescriptions sur le statut de la fonction publique et
-après avoir consulté le personnel, les conditions générales d'engagement et
-de rémunération du personnel;
-f) proposer l'engagement du directeur;
-g) approuver les engagements par le directeur des responsables de secteurs et
-octroyer les droits de signature;
-h) exercer la surveillance sur le directeur;
-i) fixer les principes de la comptabilité et du contrôle financier ainsi que choisir
-le cadre de référence.
+- a) veiller au respect, par le CNIP, des objectifs fixés par le contrat de prestations passé avec l'Etat;
+- b) approuver le budget et les comptes du CNIP;
+- c) approuver les règlements internes du CNIP;
+- d) fixer l'organisation générale du CNIP;
+- e) régler, dans le cadre des prescriptions sur le statut de la fonction publique et après avoir consulté le personnel, les conditions générales d'engagement et de rémunération du personnel;
+- f) proposer l'engagement du directeur;
+- g) approuver les engagements par le directeur des responsables de secteurs et octroyer les droits de signature;
+- h) exercer la surveillance sur le directeur;
+- i) fixer les principes de la comptabilité et du contrôle financier ainsi que choisir le cadre de référence.
 
-Réunions et
-décisions
+###### Art. 8 Réunions et décisions
 
-Art. 8 Le Conseil est convoqué par son président ou son vice-président. Il peut
-l'être également à la demande motivée par écrit de 3 de ses membres.
-Art. 9 1Le Conseil est habilité à décider lorsque la majorité absolue de ses
-membres sont présents.
-3)
+Le Conseil est convoqué par son président ou son vice-président. Il peut l'être également à la demande motivée par écrit de 3 de ses membres.
 
-4)
-5)
+###### Art. 9
 
-2
+<sup>1</sup> Le Conseil est habilité à décider lorsque la majorité absolue de ses membres sont présents.
 
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
-immédiat.
-RSN 152.510
-Teneur selon A du 29 août 2012 (FO 2012 N° 35) avec effet immédiat
+<sup>2</sup> Il prend ses décisions et procède aux nominations à la majorité des voix émises. En cas d’égalité des voix, celle du président est prépondérante et, en cas de nomination, il est procédé par tirage au sort.
 
-414.231.01
-2
+<sup>3</sup> A la requête du président ou du vice-président, les décisions du Conseil peuvent aussi être prises par voie de circulation, à moins que des délibérations orales ne soient demandées par l’un de ses membres.
 
-Il prend ses décisions et procède aux nominations à la majorité des voix émises.
-En cas d’égalité des voix, celle du président est prépondérante et, en cas de
-nomination, il est procédé par tirage au sort.
-3
+###### Art. 10 Procès-verbal
 
-A la requête du président ou du vice-président, les décisions du Conseil
-peuvent aussi être prises par voie de circulation, à moins que des délibérations
-orales ne soient demandées par l’un de ses membres.
-Procès-verbal
+<sup>1</sup> Les décisions mais également les délibérations et les nominations sont consignées dans un procès-verbal.
 
-Art. 10 1Les décisions mais également les délibérations et les nominations
-sont consignées dans un procès-verbal.
-2
+<sup>2</sup> Il mentionne les membres présents et est signé par le président et le secrétaire.
 
-Il mentionne les membres présents et est signé par le président et le secrétaire.
+###### Art. 11 Droit aux renseignements et à la consultation
 
-Droit aux
-renseignements et
-à la consultation
+<sup>1</sup> Chaque membre du Conseil a le droit d’obtenir des renseignements sur toutes les affaires du CNIP.
 
-Art. 11 1Chaque membre du Conseil a le droit d’obtenir des renseignements
-sur toutes les affaires du CNIP.
-2
+<sup>2</sup> Pendant les séances, chaque membre du Conseil peut exiger des renseignements des autres membres ainsi que du directeur.
 
-Pendant les séances, chaque membre du Conseil peut exiger des
-renseignements des autres membres ainsi que du directeur.
-3
+<sup>3</sup> En dehors des séances, chaque membre du Conseil peut exiger du directeur des renseignements sur la marche du CNIP et, avec l’autorisation du président, sur des affaires déterminées.
 
-En dehors des séances, chaque membre du Conseil peut exiger du directeur
-des renseignements sur la marche du CNIP et, avec l’autorisation du président,
-sur des affaires déterminées.
-Indemnités
+###### Art. 12[^7] Indemnités
 
-Art. 126) 1Pour leur activité, les membres du Conseil reçoivent les indemnités
-de présence et de déplacement prévues par l'arrêté concernant les indemnités
-de présence et de déplacement des membres des commissions administratives,
-consultatives, d'examens ou d'experts, du 26 décembre 19727).
-2
+<sup>1</sup> Pour leur activité, les membres du Conseil reçoivent les indemnités de présence et de déplacement prévues par l'arrêté concernant les indemnités de présence et de déplacement des membres des commissions administratives, consultatives, d'examens ou d'experts, du 26 décembre 1972[^8].
 
-Le président et le vice-président reçoivent un supplément annuel fixe déterminé
-comme suit:
-- Supplément annuel fixe du ou de la président-e
+<sup>2</sup> Le président et le vice-président reçoivent un supplément annuel fixe déterminé comme suit:
 
-3.000.-
+| - Supplément annuel fixe du ou de la président-e | 3.000.- |
+|---|---|
+| - Supplément annuel fixe du ou de la vice-président-e | 1.000.- |
 
-- Supplément annuel fixe du ou de la vice-président-e
+# CHAPITRE 5 Dispositions transitoires et finales
 
-1.000.-
+###### Art. 13
 
-CHAPITRE 5
-Dispositions transitoires et finales
-Art. 13 Le règlement du Centre neuchâtelois d'intégration professionnelle
-(CNIP), du 4 juillet 19948) est abrogé.
-Voies de recours
+Le règlement du Centre neuchâtelois d'intégration professionnelle (CNIP), du 4 juillet 1994[^9] est abrogé.
 
-Art. 149) Toute décision prise par le directeur en application du présent
-règlement concernant la situation d’un collaborateur peut faire l’objet d’un
-recours au Conseil, puis au Tribunal cantonal, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 197910).
+###### Art. 14[^10] Voies de recours
 
-Dispositions
-transitoires
+Toute décision prise par le directeur en application du présent règlement concernant la situation d’un collaborateur peut faire l’objet d’un recours au Conseil, puis au Tribunal cantonal, conformément à la loi sur la procédure administrative (LPA), du 18 mars 2025[^11].
 
-Art. 15 Dès l’entrée en vigueur du présent arrêté, les rapports de service
-existants se poursuivent conformément au nouveau droit.
+###### Art. 15 Dispositions transitoires
 
-6)
+Dès l’entrée en vigueur du présent arrêté, les rapports de service existants se poursuivent conformément au nouveau droit.
 
-Teneur selon A du 12 décembre (FO 2012 N° 50) avec effet au 1er janvier 2013 et A du 14 mai
-2013 (FO 2013 N° 20) avec effet au 28 mai 2013
-7) RSN 151.10
-8) FO 1994 N° 52
-9) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-10) RSN 152.130
+###### Art. 16 Entrée en vigueur et publication
 
-3
+<sup>1</sup> Le présent arrêté entre en vigueur avec effet rétroactif au 1<sup>er</sup> janvier 2010.
 
-414.231.01
-Entrée en vigueur
-et publication
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Art. 16
-2010.
-2
-
-1
-
-Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-4
+[^1]: FO 2010 No 3
+[^2]: RSN 414.231.0
+[^3]: RSN 414.10
+[^4]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^5]: RSN 152.510
+[^6]: Teneur selon A du 29 août 2012 (FO 2012 N° 35) avec effet immédiat
+[^7]: Teneur selon A du 12 décembre (FO 2012 N° 50) avec effet au 1<sup>er</sup> janvier 2013 et A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
+[^8]: RSN 151.10
+[^9]: FO 1994 N° 52
+[^10]: Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1<sup>er</sup> janvier 2011
+[^11]: RSN 152.130
