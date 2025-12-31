@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/228"
 title: "Ordinanza del 5 aprile 2006 sulle finanze della Confederazione (OFC)"
 short: "OFC"
 lang: "it"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20250501/it/xml/fedlex-data-admin-ch-eli-cc-2006-228-20250501-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2006-228-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle finanze della Confederazione
 
 (OFC)
 
-del 5 aprile 2006 (Stato 1° maggio 2025)
+del 5 aprile 2006 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -671,19 +671,9 @@ L’Amministrazione delle finanze emana istruzioni in merito:
 
 ## Sezione 3: Generi di finanziamento particolari
 
-###### Art. 61[^74] Fondi speciali (art. 52 LFC)
+###### Art. 61 e 62[^74]
 
-<sup>1</sup> I fondi speciali sono iscritti a bilancio sotto il capitale proprio se l’unità amministrativa competente può influenzare il tipo o il momento dell’utilizzazione dei mezzi.
-
-<sup>2</sup> Negli altri casi l’iscrizione a bilancio è effettuata sotto il capitale di terzi.
-
-###### Art. 62[^75] Finanziamenti speciali (art. 53 LFC)
-
-<sup>1</sup> I finanziamenti speciali sono iscritti a bilancio sotto il capitale proprio se l’unità amministrativa competente può influenzare il tipo o il momento dell’utilizzazione dei mezzi.
-
-<sup>2</sup> Negli altri casi l’iscrizione a bilancio è effettuata sotto il capitale di terzi.
-
-###### Art. 63[^76]
+###### Art. 63[^75]
 
 ###### Art. 64 Liberalità
 
@@ -701,11 +691,11 @@ Riguardo alle liberalità di cui il Dipartimento delle finanze non è competente
 
 ## Sezione 4: ...
 
-###### Art. 64a[^77]
+###### Art. 64a[^76]
 
-###### Art. 64a<sup>bis</sup> [^78]
+###### Art. 64a<sup>bis</sup> [^77]
 
-###### Art. 64b a 64d[^79]
+###### Art. 64b a 64d[^78]
 
 # Capitolo 5: Compiti e competenze dell’Amministrazione federale
 
@@ -715,11 +705,11 @@ Riguardo alle liberalità di cui il Dipartimento delle finanze non è competente
 
 <sup>1</sup> L’intero traffico dei pagamenti della Confederazione si svolge per il tramite dell’Amministrazione delle finanze. Questa può autorizzare eccezioni.
 
-<sup>2</sup> ...[^80]
+<sup>2</sup> ...[^79]
 
 <sup>3</sup> Le unità amministrative sono tenute ad adempiere tempestivamente i loro obblighi di pagamento.
 
-###### Art. 65a[^81]
+###### Art. 65a[^80]
 
 ###### Art. 66 Gestione della cassa (art. 57 e 59 cpv. 1 LFC)
 
@@ -733,7 +723,7 @@ Riguardo alle liberalità di cui il Dipartimento delle finanze non è competente
 
 ###### Art. 67 Termini di pagamento e diffide (art. 57 LFC)
 
-I termini di pagamento e le diffide sono retti dall’articolo 12 capoversi 2–4 dell’ordinanza generale dell’8 settembre 2004[^82] sugli emolumenti.
+I termini di pagamento e le diffide sono retti dall’articolo 12 capoversi 2–4 dell’ordinanza generale dell’8 settembre 2004[^81] sugli emolumenti.
 
 ###### Art. 68 Servizio centrale d’incasso (art. 59 LFC)
 
@@ -759,7 +749,7 @@ I termini di pagamento e le diffide sono retti dall’articolo 12 capoversi 2–
 
 <sup>2</sup> Essa stabilisce i tassi per la rimunerazione dei fondi speciali e degli altri averi collocati presso la Confederazione, sempre che non siano già stabiliti in leggi, ordinanze o contratti. Al riguardo, tiene conto della situazione del mercato, come anche del tipo e della durata degli averi.
 
-###### Art. 70a[^83] Rischi di cambio (art. 60 LFC)
+###### Art. 70a[^82] Rischi di cambio (art. 60 LFC)
 
 <sup>1</sup>
 
@@ -783,7 +773,7 @@ Se a causa di un credito d’impegno devono essere effettuati pagamenti in valut
 
 <sup>3</sup> I titoli devono però essere incassati entro 20 anni; i tagliandi d’interesse, entro 10 anni dopo l’esigibilità.
 
-###### Art. 72[^84] Attività della Cassa di risparmio del personale federale (art. 60a cpv. 1 LFC)
+###### Art. 72[^83] Attività della Cassa di risparmio del personale federale (art. 60a cpv. 1 LFC)
 
 <sup>1</sup>
 
@@ -795,7 +785,7 @@ Il Dipartimento delle finanze disciplina in un’ordinanza i principi dell’att
 
 <sup>2</sup> L’Amministrazione delle finanze definisce le condizioni generali della CRPF.
 
-###### Art. 72a[^85] Persone aventi diritto a un conto (art. 60a cpv.. 3 LFC)
+###### Art. 72a[^84] Persone aventi diritto a un conto (art. 60a cpv.. 3 LFC)
 
 <sup>1</sup>
 
@@ -803,7 +793,7 @@ La CRPF può gestire conti per conto di:
 
 - a. impiegati dell’Amministrazione federale, dei Servizi del Parlamento e dei tribunali federali;
 - b. impiegati del Ministero pubblico della Confederazione e della segreteria dell’autorità di vigilanza sul Ministero pubblico della Confederazione;
-- c. magistrati della Confederazione secondo la legge federale del 6 ottobre 1989[^86] concernente la retribuzione e la previdenza professionale dei magistrati;
+- c. magistrati della Confederazione secondo la legge federale del 6 ottobre 1989[^85] concernente la retribuzione e la previdenza professionale dei magistrati;
 - d. altre persone vicine alla Confederazione;
 - e. persone che sulla base di un rapporto con la Confederazione secondo le lettere a–d ricevono una rendita o una pensione da PUBLICA;
 - f. persone che operano nel settore dei mercati finanziari in qualità di decisori di un’autorità federale di vigilanza.
@@ -817,7 +807,7 @@ La CRPF non gestisce conti per conto di:
 - c. persone reclutate e impiegate all’estero;
 - d. persone in congedo di lunga durata;
 - e. persone assunte a tempo determinato;
-- f.[^87] persone domiciliate all’estero.
+- f.[^86] persone domiciliate all’estero.
 
 <sup>2bis</sup>
 
@@ -825,11 +815,11 @@ Le persone di cui al capoverso 2 lettere d ed f continuano ad avere diritto a un
 
 - a. sono impiegate all’estero per conto della Confederazione;
 - b. sono in congedo per un impiego in un’organizzazione internazionale; oppure
-- c. sono in congedo per seguire all’estero una persona di cui alle lettere a o b.[^88]
+- c. sono in congedo per seguire all’estero una persona di cui alle lettere a o b.[^87]
 
 <sup>3</sup> Il Dipartimento delle finanze precisa la cerchia delle persone aventi diritto a un conto.
 
-###### Art. 72b[^89] Scioglimento della relazione di conto (art. 60b LFC)
+###### Art. 72b[^88] Scioglimento della relazione di conto (art. 60b LFC)
 
 <sup>1</sup> La CRPC scioglie la relazione di conto in particolare se una persona non ha più diritto a un conto gestito dalla CRPC.
 
@@ -837,11 +827,11 @@ Le persone di cui al capoverso 2 lettere d ed f continuano ad avere diritto a un
 
 <sup>3</sup> Se la relazione di conto non può essere sciolta, la CRPC procede secondo quanto previsto dall’articolo 60*b* capoverso 4 LFC.
 
-###### Art. 72c[^90] Organo di revisione della CRPC
+###### Art. 72c[^89] Organo di revisione della CRPC
 
 Il Controllo federale delle finanze funge da organo di revisione esterno.
 
-###### Art. 72d[^91] Protezione dei dati nella CRPC (art. 60c cpv. 6 LFC)
+###### Art. 72d[^90] Protezione dei dati nella CRPC (art. 60c cpv. 6 LFC)
 
 <sup>1</sup>
 
@@ -882,33 +872,33 @@ La CRPC tratta in forma cartacea e in un sistema d’informazione i seguenti dat
 Essa emana istruzioni segnatamente:
 
 - a. per la procedura applicabile alle domande per il preventivo (art. 18 cpv. 3);
-- a<sup>bis</sup>.[^92] per la gestione e il rapporto nel settore amministrativo considerato (art. 27*i*);
-- a<sup>ter</sup>.[^93] per la conservazione dei libri di commercio e dei documenti contabili (art. 31);
+- a<sup>bis</sup>.[^91] per la gestione e il rapporto nel settore amministrativo considerato (art. 27*i*);
+- a<sup>ter</sup>.[^92] per la conservazione dei libri di commercio e dei documenti contabili (art. 31);
 - b. per la strutturazione del servizio finanze e contabilità delle unità amministrative (art. 32 cpv. 2);
 - c. per il piano contabile generale (art. 33);
 - d. per la tenuta degli inventari e le eccezioni all’obbligo di inventariazione (art. 34);
 - e. per il sistema di controllo interno (art. 36 cpv. 2);
-- f.[^94] per il disciplinamento della firma (art. 37);
+- f.[^93] per il disciplinamento della firma (art. 37);
 - g. per la rimunerazione tra unità amministrative (art. 41);
-- h.[^95] ...
+- h.[^94] ...
 - i. per i requisiti formali relativi alla costituzione e alla gestione delle garanzie (art. 49);
 - j. per l’assunzione del rischio e la liquidazione dei danni (art. 50 cpv. 3);
-- k.[^96] per la conclusione di contratti di leasing (art. 52 cpv. 2);
-- l.[^97] per i principi d’iscrizione a bilancio e di valutazione, le prescrizioni in materia di pubblicazione e il consuntivo consolidato (art. 53);
-- m. a o.[^98] ...
-- o<sup>bis</sup>.[^99] ...
+- k.[^95] per la conclusione di contratti di leasing (art. 52 cpv. 2);
+- l.[^96] per i principi d’iscrizione a bilancio e di valutazione, le prescrizioni in materia di pubblicazione e il consuntivo consolidato (art. 53);
+- m. a o.[^97] ...
+- o<sup>bis</sup>.[^98] ...
 - p. per l’incasso e l’esecuzione forzata (art. 67–69);
-- q. [^100] per la garanzia dei rischi di cambio (art. 70*a*).
+- q. [^99] per la garanzia dei rischi di cambio (art. 70*a*).
 
 ###### Art. 76 Diritto previgente: abrogazione
 
-L’ordinanza dell’11 giugno 1990[^101] sulle finanze della Confederazione è abrogata.
+L’ordinanza dell’11 giugno 1990[^100] sulle finanze della Confederazione è abrogata.
 
 ###### Art. 77 Modifica del diritto vigente
 
-...[^102]
+...[^101]
 
-###### Art. 78[^103] Disposizione transitoria della modifica del 22 novembre 2017
+###### Art. 78[^102] Disposizione transitoria della modifica del 22 novembre 2017
 
 La CRPF estingue le relazioni di conto dei titolari non domiciliati in Svizzera (art. 72*a* cpv. 2 lett. f) entro un anno dall’entrata in vigore della presente modifica. Se non può estinguere una relazione di conto, al più tardi dopo un anno dall’entrata in vigore della presente modifica la CRPF non fornisce più prestazioni di servizi. Può mantenere il conto senza più rimunerarlo.
 
@@ -942,11 +932,9 @@ Allegato 2
 
 | N. | IPSAS | N. | Deroga |
 |---|---|---|---|
-| 17 | *Requisito per l’iscrizione**all’attivo**:* utilità economica o potenziale di utilità economica per l’adempimento di compiti pubblici*(Service Potential)* | 17 | Materiale d’armamento: sono iscritti all’attivo solo i sistemi principali previsti nei programmi d’armamento. Il rimanente materiale d’armamento iscrivibile all’attivo non viene iscritto a bilancio. |
-| 18 | Presentazione delle informazioni per segmento | 18 | Si rinuncia a fornire una presentazione delle informazioni per segmento. Nel commento al conto annuale le uscite sono esposte per settori di compiti. L’esposizione è tuttavia effettuata nell’ottica del finanziamento e non nell’ottica dei risultati e non fornisce indicazioni sui valori di bilancio. |
-| 23 | Reddito derivante da operazioni non commerciali | 23.1 | I ricavi dell’imposta federale diretta sono contabilizzati secondo il principio che considera il momento in cui sorge il credito e non secondo il principio della conformità temporale. Per ragioni amministrative, i ricavi sono registrati un mese dopo che i Cantoni hanno emesso la fattura al contribuente. |
-|  |  | 23.2 | I ricavi dell’imposta sul valore aggiunto e della tassa sul traffico pesante commisurata alle prestazioni (TTPCP) sono contabilizzati con un differimento di un trimestre. |
+| 17 | *Requisito per l’iscrizione all’attivo:* utilità economica o potenziale di utilità economica per l’adempimento di compiti pubblici (*Service Potential*) | 17 | *Materiale d’armamento:* sono iscritti all’attivo solo i sistemi principali previsti nei programmi d’armamento. Il rimanente materiale d’armamento iscrivibile all’attivo non viene iscritto a bilancio. |
 | 43 | Leasing | 43 | Lo standard non viene applicato. Di conseguenza, nel quadro di operazioni di leasing i diritti d’uso e le obbligazioni derivanti dal contratto di leasing non sono iscritti a bilancio. Per contro, al momento della scadenza le uscite sono addebitate al conto economico. |
+| 47 | Ricavi | 47 | *Registrazione posticipata delle**entrate**:* le entrate dell’imposta sul valore aggiunto sono registrate con un trimestre di ritardo a contare dalla nascita del debito fiscale. Le entrate dell’imposta federale diretta e dell’imposta integrativa sono registrate con la data della fatturazione da parte dei Cantoni, ma con un ritardo di un mese. |
 
 Allegato 3
 
@@ -1023,33 +1011,32 @@ Allegato 3
 [^71]: Nuovo testo giusta la cifra I dell’O del 21 mar. 2025, in vigore dal 1° mag. 2025 (RU 2025 207).
 [^72]: Abrogato dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
 [^73]: Abrogati dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^74]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^75]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^76]: Abrogato dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
-[^77]: Introdotto dalla cifra I dell’O del 5 dic. 2008 (RU 2008 6455). Abrogato dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^78]: Introdotto dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale) (RU 2015 4019). Abrogato dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^79]: Introdotti dalla cifra I dell’O del 5 dic. 2008 (RU 2008 6455). Abrogati dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^80]: Abrogato dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^81]: Introdotto dalla cifra I dell’O del 21 mar. 2012 (RU 2012 1599). Abrogato dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^82]: RS 172.041.1
-[^83]: Introdotto dalla cifra I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
-[^84]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^85]: Introdotto dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^86]: RS 172.121
-[^87]: Introdotta dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
-[^88]: Introdotto dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
+[^74]: Abrogati dalla cifra I dell’O del 21 mar. 2025, con effetto dal 1° gen. 2026 (RU 2025 207).
+[^75]: Abrogato dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
+[^76]: Introdotto dalla cifra I dell’O del 5 dic. 2008 (RU 2008 6455). Abrogato dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^77]: Introdotto dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale) (RU 2015 4019). Abrogato dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^78]: Introdotti dalla cifra I dell’O del 5 dic. 2008 (RU 2008 6455). Abrogati dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^79]: Abrogato dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^80]: Introdotto dalla cifra I dell’O del 21 mar. 2012 (RU 2012 1599). Abrogato dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^81]: RS 172.041.1
+[^82]: Introdotto dalla cifra I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+[^83]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^84]: Introdotto dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^85]: RS 172.121
+[^86]: Introdotta dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
+[^87]: Introdotto dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
+[^88]: Introdotto dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
 [^89]: Introdotto dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
 [^90]: Introdotto dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^91]: Introdotto dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^92]: Introdotta dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
-[^93]: Introdotta dalla cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^94]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^95]: Abrogata dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
+[^91]: Introdotta dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), in vigore dal 1° gen. 2016 (RU 2015 4019).
+[^92]: Introdotta dalla cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^93]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
+[^94]: Abrogata dalla cifra I dell’O del 14 ott. 2015 (Ottimizzazione del Nuovo modello contabile e del Nuovo modello di gestione dell’Amministrazione federale), con effetto dal 1° gen. 2016 (RU 2015 4019).
+[^95]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
 [^96]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^97]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2021, in vigore dal 1° gen 2022 (RU 2021 807).
-[^98]: Abrogate dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^99]: Introdotta dalla cifra I dell’O del 5 dic. 2008 (RU 2008 6455). Abrogata dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
-[^100]: Introdotta dalla cifra I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
-[^101]: [RU 1990 996; 1993 820 all. n. 4; 1995 3204; 1996 2243 I 42, 3043; 1999 1167 all. n. 5; 2000 198 art. 32 n. 1; 2001 267 art. 33 n. 2; 2003 537; 2004 4471 art. 15]
-[^102]: La mod. può essere consultata alla RU 2006 1295.
-[^103]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
+[^97]: Abrogate dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^98]: Introdotta dalla cifra I dell’O del 5 dic. 2008 (RU 2008 6455). Abrogata dalla cifra I dell’O del 10 nov. 2021, con effetto dal 1° gen 2022 (RU 2021 807).
+[^99]: Introdotta dalla cifra I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+[^100]: [RU 1990 996; 1993 820 all. n. 4; 1995 3204; 1996 2243 I 42, 3043; 1999 1167 all. n. 5; 2000 198 art. 32 n. 1; 2001 267 art. 33 n. 2; 2003 537; 2004 4471 art. 15]
+[^101]: La mod. può essere consultata alla RU 2006 1295.
+[^102]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6747).
