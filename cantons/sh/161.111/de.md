@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "161.111"
 title: "Verordnung über die Wahl des Kantonsrates und die Wahl der Einwohnerräte nach dem proportionalen Wahlverfahren"
 lang: "de"
-version: "2023-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/161.111/versions/1107/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/161.111/versions/2012/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14392"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Wahl des Kantonsrates und die Wahl der Einwohnerräte nach 
 
 (Proporzwahlverordnung)
 
-Vom 13.11.1979 (Stand 01.01.2023)
+Vom 13.11.1979 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -91,11 +91,13 @@ beschliesst:
 
 <sup>1</sup> Jeder Wahlvorschlag muss eine zu seiner Unterscheidung von andern Wahlvorschlägen geeignete Bezeichnung tragen.
 
-###### § 15 Unterzeichner
+###### § 15 Unterzeichnung des Wahlvorschlages \*
 
 <sup>1</sup> Jeder Wahlvorschlag muss von mindestens 15 im Wahlkreis wohnhaften Stimmberechtigten handschriftlich unterzeichnet sein.
 
 <sup>2</sup> Ein Stimmberechtigter darf nicht mehr als einen Wahlvorschlag unterzeichnen. Er kann nach der Einreichung des Wahlvorschlages seine Unterschrift nicht mehr zurückziehen.
+
+<sup>3</sup> Für Wahlvorschläge von Parteien, die am Ende des der Kantonsratswahl vorangehenden Jahres bei der Bundeskanzlei ordnungsgemäss registriert waren, gilt das Quorum nach Abs. 1 dieser Bestimmung nicht. \*
 
 ###### § 16 Vertreter des Wahlvorschlages
 
@@ -281,11 +283,11 @@ beschliesst:
 
 ###### § 48 Ergänzungswahl
 
-<sup>1</sup> Kann ein Sitz nicht durch Nachrücken besetzt werden, so hat die Mehrheit der Unterzeichner der Liste, welcher das ausgeschiedene Mitglied des Kantonsrates angehörte, das Recht auf Einreichung eines Wahlvorschlages. \*
+<sup>1</sup> Kann ein Sitz nicht durch Nachrücken besetzt werden, so hat die Mehrheit der Unterzeichner der Liste, welcher das ausgeschiedene Mitglied des Kantonsrates angehörte, das Recht auf Einreichung eines Wahlvorschlages. War die Partei bei der Einreichung des Wahlvorschlags vom Beibringen der Unterschriften dispensiert (§ 15 Abs. 3), so kann der Vorstand der kantonalen Partei , welche die betreffende Liste einreichte, einen Wahlvorschlag unterbreiten. \*
 
-<sup>2</sup> Der von den unterschriftsberechtigten Unterzeichnern einer Liste für die Ergänzungswahl vorgeschlagene Kandidat ist, nach Bereinigung des Wahlvorschlages (§§ 13, 20), vom Regierungsrat ohne Wahlgang als gewählt zu erklären.
+<sup>2</sup> Der vorgeschlagene Kandidat ist, nach Bereinigung des Wahlvorschlages (§§ 13, 20), vom Regierungsrat ohne Wahlgang als gewählt zu erklären. \*
 
-<sup>3</sup> Macht die Mehrheit der Unterzeichner der ursprünglichen Liste vom Vorschlagsrecht keinen Gebrauch oder können sie sich nicht auf einen Vorschlag einigen, so findet eine Volkswahl statt.
+<sup>3</sup> Macht die Mehrheit der Unterzeichner der ursprünglichen Liste oder im Falle von § 15 Abs. 3 der Vorstand der kantonalen Partei vom Vorschlagsrecht keinen Gebrauch oder können sie sich nicht auf einen Vorschlag einigen, so findet eine Volkswahl statt. \*
 
 <sup>4</sup> Sind mehrere Sitze zu besetzen, so finden die Bestimmungen über das proportionale Wahlverfahren (Verhältniswahlverfahren) Anwendung, andernfalls diejenigen über das Mehrheitswahlverfahren. \*
 
@@ -358,6 +360,11 @@ Abl. 1979, S. 901
 | 23.02.2016 | 01.03.2016 | § 21 Abs. 3 | aufgehoben | Abl. 2016, S. 334 |
 | 23.02.2016 | 01.03.2016 | § 48 Abs. 4 | geändert | Abl. 2016, S. 334 |
 | 22.11.2022 | 01.01.2023 | § 33 | totalrevidiert | Abl. 2022, S. 2127 |
+| 09.09.2025 | 01.01.2026 | § 15 | Titel geändert | 2025-21 |
+| 09.09.2025 | 01.01.2026 | § 15 Abs. 3 | eingefügt | 2025-21 |
+| 09.09.2025 | 01.01.2026 | § 48 Abs. 1 | geändert | 2025-21 |
+| 09.09.2025 | 01.01.2026 | § 48 Abs. 2 | geändert | 2025-21 |
+| 09.09.2025 | 01.01.2026 | § 48 Abs. 3 | geändert | 2025-21 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -377,6 +384,8 @@ Abl. 1979, S. 901
 | § 10 | 23.02.2016 | 01.03.2016 | totalrevidiert | Abl. 2016, S. 334 |
 | § 12 Abs. 1 | 23.01.1996 | 02.02.1996 | geändert | Abl. 1996, S. 145 |
 | § 13 Abs. 3 | 23.01.1996 | 02.02.1996 | eingefügt | Abl. 1996, S. 145 |
+| § 15 | 09.09.2025 | 01.01.2026 | Titel geändert | 2025-21 |
+| § 15 Abs. 3 | 09.09.2025 | 01.01.2026 | eingefügt | 2025-21 |
 | § 18 | 23.01.1996 | 02.02.1996 | totalrevidiert | Abl. 1996, S. 145 |
 | § 19 | 23.01.1996 | 02.02.1996 | aufgehoben | Abl. 1996, S. 145 |
 | § 20 Abs. 2 | 23.01.1996 | 02.02.1996 | geändert | Abl. 1996, S. 145 |
@@ -406,6 +415,9 @@ Abl. 1979, S. 901
 | § 46 | 22.04.2008 | 01.05.2008 | totalrevidiert | Abl. 2008, S. 535 |
 | § 47 Abs. 1 | 22.04.2008 | 01.05.2008 | geändert | Abl. 2008, S. 535 |
 | § 48 Abs. 1 | 22.04.2008 | 01.05.2008 | geändert | Abl. 2008, S. 535 |
+| § 48 Abs. 1 | 09.09.2025 | 01.01.2026 | geändert | 2025-21 |
+| § 48 Abs. 2 | 09.09.2025 | 01.01.2026 | geändert | 2025-21 |
+| § 48 Abs. 3 | 09.09.2025 | 01.01.2026 | geändert | 2025-21 |
 | § 48 Abs. 4 | 23.02.2016 | 01.03.2016 | geändert | Abl. 2016, S. 334 |
 | § 49 | 22.04.2008 | 01.05.2008 | totalrevidiert | Abl. 2008, S. 535 |
 
