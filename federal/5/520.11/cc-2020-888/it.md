@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Ordinanza sulla protezione civile (OPCi)"
 short: "OPCi"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2020-888-20240101-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-888-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla protezione civile
 
 (OPCi)
 
-dell’11 novembre 2020 (Stato 1° gennaio 2024)
+dell’11 novembre 2020 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -199,9 +199,7 @@ Le persone che collaborano o che sono presenti alla visita medica o all’apprez
 
 L’obbligo di prestare servizio di protezione civile dura 14 anni.
 
-## Sezione 2:
-
-## Obbligo di prestare servizio di protezione civile <br>per gli Svizzeri all’estero
+## Sezione 2: Obbligo di prestare servizio di protezione civile <br>per gli Svizzeri all’estero
 
 ###### Art. 18
 
@@ -478,13 +476,16 @@ Per «personale degli organi cantonali e comunali responsabili della protezione 
 
 ###### Art. 46 Condizioni
 
+<sup>1</sup>
+
 Gli interventi di pubblica utilità possono essere prestati quando:
 
 - a. i richiedenti non sono in grado di svolgere i compiti con mezzi propri e l’intervento di pubblica utilità è di interesse pubblico;
 - b. l’intervento è compatibile con lo scopo e i compiti della protezione civile e permette di praticare le conoscenze e le capacità acquisite nel corso dell’istruzione;
 - c. l’intervento non fa eccessiva concorrenza alle imprese private; e
 - d. l’evento sostenuto non persegue come obiettivo principale la realizzazione di profitti.
-- [tab] <sup>2</sup> Gli interventi di pubblica utilità a livello nazionale devono essere d’importanza nazionale o internazionale.
+
+<sup>2</sup> Gli interventi di pubblica utilità a livello nazionale devono essere d’importanza nazionale o internazionale.
 
 ## Sezione 2: Interventi di pubblica utilità a livello nazionale
 
@@ -500,7 +501,7 @@ Gli interventi di pubblica utilità possono essere prestati quando:
 
 ###### Art. 48 Personale
 
-### Il Cantone in cui si svolge l’intervento di pubblica utilità deve dimostrare che è in grado di mettere a disposizione il personale necessario o che il personale mancante è messo a disposizione da un altro Cantone.
+Il Cantone in cui si svolge l’intervento di pubblica utilità deve dimostrare che è in grado di mettere a disposizione il personale necessario o che il personale mancante è messo a disposizione da un altro Cantone.
 
 ###### Art. 49 Esame e decisione
 
@@ -568,6 +569,8 @@ L’organo cantonale responsabile della protezione civile decide in merito all�
 
 ###### Art. 58 Contenuto della decisione formale
 
+<sup>1</sup>
+
 L’autorizzazione di un intervento di pubblica utilità deve contenere in particolare le indicazioni seguenti:
 
 - a. designazione quale «autorizzazione»;
@@ -584,7 +587,8 @@ L’autorizzazione di un intervento di pubblica utilità deve contenere in parti
 - l. indicazione dei rimedi giuridici;
 - m. formula di notifica;
 - n. firma dell’autorità che rilascia l’autorizzazione, con luogo e data.
-- [tab] <sup>2</sup> Anche il rifiuto di una domanda di autorizzazione deve essere comunicato sotto forma di decisione formale.
+
+<sup>2</sup> Anche il rifiuto di una domanda di autorizzazione deve essere comunicato sotto forma di decisione formale.
 
 ###### Art. 59 Condizioni e oneri per lo svolgimento degli interventi
 
@@ -671,29 +675,33 @@ Il numero di posti protetti da realizzare in caso di nuove costruzioni è defini
 - a. per abitazioni a partire da 38 locali: due posti protetti ogni tre locali;
 - b. per ospedali, case per anziani e di cura: un posto protetto per letto di paziente.
 
+<sup>1bis</sup> Sono considerate nuove costruzioni anche gli ampliamenti, le sopraelevazioni, le ristrutturazioni e i cambiamenti di destinazione che creano superficie abitativa supplementare o posti letto per pazienti supplementari.[^13]
+
 <sup>2</sup> I mezzi locali non sono presi in considerazione nel calcolo.
 
 <sup>3</sup> Nella determinazione del numero di posti protetti non si tiene conto delle frazioni risultanti dal calcolo dei posti protetti.
 
 <sup>4</sup> I posti protetti eccedenti in rifugi sono tenuti in considerazione nel calcolo a condizione che:
 
-i locali si trovino in un edificio esistente situato sullo stesso terreno della nuova costruzione;
+a. i locali si trovino in un edificio esistente situato sullo stesso terreno della nuova costruzione;
 
-l’edificio esistente appartenga allo stesso proprietario della nuova costruzione; e
+b. l’edificio esistente appartenga allo stesso proprietario della nuova costruzione; e
 
-i locali esistenti soddisfino le esigenze minime secondo l’articolo 104.
+c. i locali esistenti soddisfino le esigenze minime secondo l’articolo 104.
 
 <sup>5</sup> Se il proprietario ha versato dei contributi sostitutivi per edifici esistenti ubicati sullo stesso terreno, nel calcolo si tiene conto anche di questi.
 
 <sup>6</sup> Se le spese supplementari riconosciute derivanti dal rifugio superano del 5 per cento il costo totale della costruzione, il numero di posti protetti va proporzionalmente ridotto. Se, di conseguenza, il loro numero scende al di sotto di 25, il proprietario dell’immobile deve versare contributi sostitutivi secondo l’articolo 61 capoverso 1 LPPC.
 
-<sup>7</sup> Nei Comuni e nelle zone di valutazione (art. 74 cpv. 1) con meno di 1000 abitanti, i Cantoni possono ordinare la realizzazione di rifugi anche per gli edifici abitativi con meno di 38 locali.
+<sup>7</sup> Nei Comuni e nelle zone di valutazione (art. 74 cpv. 1) in cui la copertura di posti protetti è insufficiente, i Cantoni possono disporre la realizzazione di rifugi anche negli edifici abitativi con meno di 38 locali.[^14]
 
 ###### Art. 71 Eccezioni
 
 <sup>1</sup> I Cantoni possono stabilire che, in casi particolari, al posto di realizzare un rifugio debbano essere versati contributi sostitutivi; ciò vale in particolare per edifici ubicati in zone particolarmente minacciate.
 
-<sup>2</sup> Possono inoltre stabilire che in edifici isolati, abitati solo saltuariamente, non siano realizzati rifugi e neppure versati contributi sostitutivi.
+<sup>1bis</sup> Se nel caso di un ampliamento, una sopraelevazione, una ristrutturazione o un cambiamento di destinazione la costruzione di un rifugio risultasse sproporzionata o impossibile, l’obbligo di costruire un rifugio può essere adempiuto con il versamento di un contributo sostitutivo.[^15]
+
+<sup>2</sup> I Cantoni possono stabilire che in edifici isolati, abitati solo saltuariamente, non siano realizzati rifugi e che non vengano versati i corrispondenti contributi sostitutivi.[^16]
 
 <sup>3</sup> L’UFPP può stabilire condizioni quadro per le eccezioni dall’obbligo di costruire rifugi.
 
@@ -711,7 +719,9 @@ i locali esistenti soddisfino le esigenze minime secondo l’articolo 104.
 
 <sup>2</sup> I rifugi realizzati prima del 1° gennaio 1987 e conformi alle esigenze minime devono essere equipaggiati solo su ordine del Consiglio federale.
 
-<sup>3</sup> Se rifugi o posti protetti realizzati prima del 1° gennaio 1987 e conformi alle esigenze minime ma non equipaggiati sono presi in considerazione nel calcolo dei posti protetti in caso di una nuova costruzione sullo stesso terreno, allora devono essere equipaggiati.
+<sup>2bis</sup> I rifugi pubblici che non ne sono ancora dotati devono essere equipaggiati con latrine a secco e letti.[^17]
+
+<sup>3</sup> I rifugi e i posti protetti privati realizzati prima del 1° gennaio 1987 e conformi alle esigenze minime ma non equipaggiati a sufficienza devono essere equipaggiati se sono presi in considerazione nel calcolo dei posti protetti secondo l’articolo 70 capoversi 4 e 5 in caso di una nuova costruzione sullo stesso terreno.[^18]
 
 <sup>4</sup> L’UFPP emana direttive per l’equipaggiamento dei rifugi da parte dei proprietari di ospedali e case per anziani e di cura.
 
@@ -748,7 +758,7 @@ L’UFPP stabilisce le condizioni quadro e la procedura per la gestione della co
 
 <sup>1</sup> I contributi sostitutivi secondo l’articolo 61 LPPC devono essere versati entro tre mesi dall’inizio dei lavori costruzione.
 
-<sup>2</sup> Essi ammontano da un minimo di 400 a un massimo di 800 franchi per ogni posto protetto non realizzato. I Cantoni stabiliscono l’ammontare dei contributi sostitutivi all’interno di questa fascia.
+<sup>2</sup> Essi ammontano a 1400 franchi per ogni posto protetto non realizzato.[^19]
 
 <sup>3</sup> Se un edificio abitativo, un istituto socio-sanitario o un ospedale viene alienato, l’eventuale debito da pagare sul contributo sostitutivo è trasferito al nuovo proprietario.
 
@@ -758,7 +768,7 @@ L’UFPP stabilisce le condizioni quadro e la procedura per la gestione della co
 
 <sup>2</sup>
 
-I contributi sostitutivi possono essere utilizzati per il cambiamento di destinazione per scopi vicini a quelli della protezione civile. Sono considerati cambiamenti di destinazione per scopi legati alla protezione civile:
+I contributi sostitutivi possono essere utilizzati per il cambiamento di destinazione per scopi legati alla protezione civile. Sono considerati cambiamenti di destinazione per scopi legati alla protezione civile:[^20]
 
 - a. l’utilizzo di impianti di protezione soppressi come rifugi pubblici, rifugi di istituti socio-sanitari o rifugi per beni culturali;
 - b. l’utilizzo di impianti di protezione soppressi a favore delle organizzazioni partner della protezione della popolazione mantenendo la funzione protettiva.
@@ -813,7 +823,7 @@ L’UFPP disciplina le condizioni quadro, in particolare:
 
 <sup>4</sup>
 
-I Cantoni trasmettono annualmente all’UFPP un compendio comprendente almeno le seguenti indicazioni:
+Su richiesta, i Cantoni trasmettono all’UFPP un compendio comprendente, per zona di valutazione e tipo di rifugio, almeno le seguenti indicazioni:[^21]
 
 - a. il numero di rifugi e di posti protetti controllati;
 - b. il numero di rifugi e di posti protetti operativi.
@@ -865,7 +875,7 @@ L’UFPP approva il progetto se le seguenti condizioni sono soddisfatte:
 
 <sup>3</sup> Nel caso di eventi più rari con un periodo di ritorno fino a 1000 anni, i danni devono essere limitati al minimo grazie a misure architettoniche e organizzative.
 
-<sup>4</sup> Nell’eventualità di possibili danni causati da eventi dannosi, in particolare anche da pericoli naturali, i rifugi per beni culturali devono essere conformi allo stato attuale della tecnica e realizzati almeno nella classe di costruzione II secondo la norma SIA 261[^13].
+<sup>4</sup> Nell’eventualità di possibili danni causati da eventi dannosi, in particolare anche da pericoli naturali, i rifugi per beni culturali devono essere conformi allo stato attuale della tecnica e realizzati almeno nella classe di costruzione II secondo la norma SIA 261[^22].
 
 <sup>5</sup> L’involucro protettivo deve essere concepito per una durata d’utilizzo di almeno 100 anni.
 
@@ -907,6 +917,15 @@ L’UFPP controlla i rifugi per beni culturali di nuova costruzione e quelli rim
 <sup>1</sup> Conformemente all’articolo 81, i Cantoni provvedono al controllo periodico della prontezza d’esercizio e della manutenzione dei rifugi per beni culturali destinati agli archivi cantonali e alle collezioni d’importanza nazionale.
 
 <sup>2</sup> Nell’ottica della protezione dei beni culturali, l’UFPP può stabilire ulteriori esigenze specifiche per il controllo periodico dei rifugi per beni culturali.
+
+<sup>3</sup>
+
+Su richiesta, i Cantoni trasmettono all’UFPP un compendio di tutti i rifugi per beni culturali destinati ad archivi e collezioni cantonali d’importanza nazionale, che per ogni rifugio comprende le seguenti indicazioni:
+
+- a. l’ultimo controllo eseguito;
+- b. la prontezza d’esercizio;
+- c. la sede, il nome e il gestore;
+- d. il proprietario.[^23]
 
 ###### Art. 89 Soppressione
 
@@ -956,8 +975,6 @@ La categoria, il numero e il tipo degli impianti di protezione si basa sul fabbi
 <sup>4</sup> Gli impianti d’apprestamento previsti come riserva per il caso di conflitto armato possono essere tenuti in un grado di prontezza d’esercizio e d’impiego ridotto. I Cantoni adottano tuttavia almeno i preparativi pianificatori volti ad aumentarne la capacità d’esercizio e d’impiego. La possibilità di realizzare la capacità d’esercizio e d’impiego entro dodici mesi deve essere attestata.
 
 ###### Art. 93 Pianificazione del fabbisogno per gli impianti di protezione del servizio sanitario
-
-<sup>1</sup>
 
 La categoria, il numero e il tipo di impianti di protezione del servizio sanitario si fonda sul fabbisogno di letti per pazienti a livello nazionale per l’intervento in caso di catastrofe e situazioni d’emergenza. Si applicano i principi seguenti:
 
@@ -1041,7 +1058,7 @@ L’UFPP controlla gli impianti di protezione di nuova costruzione o rimodernati
 
 <sup>5</sup> Disciplina i dettagli, in particolare le responsabilità, la procedura, il personale e gli strumenti di controllo.
 
-###### Art. 102 Soppressione, cambiamento di destinazione e dismissione di impianti di protezione
+###### Art. 102 Soppressione, cambiamento di destinazione e dismissione di singoli impianti di protezione[^24]
 
 <sup>1</sup> I Cantoni presentano all’UFPP le loro domande di soppressione o dismissione di impianti di protezione.
 
@@ -1058,6 +1075,26 @@ Nell’ambito della soppressione di un impianto di protezione occorre verificare
 <sup>4</sup> L’UFPP decide in merito alla soppressione o alla dismissione.
 
 <sup>5</sup> Esso può disciplinare le condizioni quadro e emanare le direttive.
+
+###### Art. 102a[^25] Soppressione, cambiamento di destinazione e dismissione di impianti di protezione nell’ambito dell’approvazione della pianificazione del fabbisogno
+
+<sup>1</sup> La domanda di approvazione della pianificazione del fabbisogno vale al contempo come domanda per la soppressione degli impianti di protezione che non sono più previsti nella pianificazione del fabbisogno.
+
+<sup>2</sup> Con l’approvazione della pianificazione del fabbisogno, gli impianti di protezione che non vi sono più previsti vengono soppressi nella loro totalità.
+
+<sup>3</sup> Le domande di dismissione di impianti di protezione devono essere presentate all’UFPP separatamente.
+
+<sup>4</sup>
+
+Nell’ambito della dismissione di un impianto di protezione si deve esaminare quanto segue e comunicare il risultato unitamente alla domanda di cui al capoverso 3:
+
+- a. la possibilità di un cambiamento di destinazione dell’impianto di protezione o di parte di esso a favore della protezione civile;
+- b. la possibilità di un cambiamento di destinazione per scopi legati alla protezione civile (art. 76 cpv. 2);
+- c. la possibilità di un utilizzo per altri scopi.
+
+<sup>5</sup> L’UFPP decide in merito alla dismissione.
+
+<sup>6</sup> Esso può emanare direttive in materia di soppressione e dismissione.
 
 ###### Art. 103 Smantellamento delle installazioni tecniche delle costruzioni di protezione
 
@@ -1091,6 +1128,18 @@ Le costruzioni di protezione devono garantire una protezione di base dagli effet
 ###### Art. 105 Manutenzione e prontezza d’esercizio delle costruzioni di protezione
 
 L’UFPP può disciplinare i dettagli tecnici relativi alla manutenzione e alla prontezza d’esercizio delle costruzioni di protezione.
+
+###### Art. 105a[^26] Salvaguardia del valore
+
+<sup>1</sup> Nelle costruzioni di protezione che hanno 40 anni o più devono essere sostituiti tutti i componenti e l’equipaggiamento, ad eccezione delle chiusure. Si può valutare se rinunciare alla sostituzione di singoli componenti ed equipaggiamenti che sono già stati sostituiti in precedenza.
+
+<sup>2</sup> Nei rifugi la sostituzione deve avvenire entro cinque anni se il rifugio ha 40 anni o più al momento del controllo periodico.
+
+<sup>3</sup> Negli impianti di protezione la sostituzione si basa sulla pianificazione del fabbisogno approvata.
+
+<sup>4</sup> I Cantoni rilevano i dati necessari all’attuazione della salvaguardia del valore di ciascuna costruzione di protezione almeno ogni dieci anni. Essi mettono a disposizione dell’UFPP annualmente i dati di tutte le costruzioni di protezione in forma strutturata.
+
+<sup>5</sup> L’UFPP emette le direttive per l’esecuzione della salvaguardia del valore e il rilevamento dei dati secondo il capoverso 4.
 
 ###### Art. 106 Utilizzazione delle costruzioni di protezione per scopi estranei alla protezione civile
 
@@ -1148,6 +1197,8 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 <sup>2</sup> Fino al trasferimento delle funzioni, come condizioni d’ammissione per l’istruzione dei quadri secondo l’allegato 2 valgono le funzioni equivalenti secondo l’allegato 5 del diritto anteriore.
 
 <sup>3</sup> Le basi per l’istruzione devono essere adeguate entro il 31 dicembre 2022.
+
+<sup>4</sup> Ai Cantoni in cui non esiste una pianificazione del fabbisogno approvata per i posti di comando e gli impianti di apprestamento conformemente all’articolo 69 capoverso 2 LPPC in combinato disposto con gli articoli 91, 92 e 94 della presente ordinanza e con l’articolo 99 capoverso 4 primo periodo LPPC, il contributo forfettario annuo (allegato 4) è versato secondo il diritto anteriore fino al 31 dicembre 2026.[^27]
 
 ###### Art. 113 Entrata in vigore
 
@@ -1298,25 +1349,29 @@ Allegato 4
 
 # Contributo forfettario volto a garantire la prontezza d’esercizio degli impianti di protezione in caso di conflitto armato
 
-## 1. Contributi forfettari annui per impianti di protezione – <br>Gradi di contributo
+## 1. Contributi forfettari annui per impianti di protezione – Gradi di contributo
 
 | Grado di contributo | Tipo di impianto di protezione | Contributo forfettario in fr. |
 |---|---|---|
-| 1 | – IAP II*– IAP II– IAP III– Piccoli centri sanitari protetti senza gruppo elettrogeno 1) | 2550.– |
-| 2 | – PC I– PC II– PC IIrid– IAP I*– IAP I– PC IIrid/IAP II*– PC IIrid/IAP II– PC IIrid/IAP III | 3000.– |
-| 3 | – PC I/IAP I*– PC I/IAP I– PC I/IAP II*– PC I/IAP II– PC II/IAP I*– PC II/IAP I– PC II/IAP II*– PC II/IAP II– PC II/IAP III– Posti di comando governativi 2) | 3500.– |
+| 1 | – Posto di comando del Governo | 7100.– |
+| 2 | – PC I– PC II– IAP I*– IAP I– PC IIrid/IAP II*– PC IIrid/IAP II | 5000.– |
+| 3 | – PC I/IAP I*– PC I/IAP I– PC I/IAP II*– PC I/IAP II– PC II/IAP I*– PC II/IAP I– PC II/IAP II*– PC II/IAP II | 6600.– |
 | 4 | – CSP | 4400.– |
-| 5 | – osp prot 2) 3)– PC I (PC II) / IAP I* (IAP I) / CSP– PC I (PC II) / CSP– IAP I* (IAP I) / CSP | 5800.– |
+| 5 | – osp prot | 5800.– |
+| 6 | – PC I (PC II) / IAP I* (IAP I) / CSP– PC I (PC II) / CSP– IAP I* (IAP I) / CSP | 9000.– |
 
 ## 2. Legenda
 
-| IAP: Impianto d’apprestamento PC: Posto di comando CSP: Centro sanitario protetto osp prot: Ospedale protetto rid: ridotto (più piccolo) *: "asterisco" (più grande) | 1) Vecchi posti sanitari (po san) utilizzati come piccoli centri sanitari protetti2) Nel caso di impianti di protezione di superficie doppia, il contributo forfettario annuo è aumentato del fattore 1.5 3) Nel caso di impianti di protezione di superficie tripla, il contributo forfettario annuo è aumentato del fattore 2 |
-|---|---|
-
-## 3. Definizioni
-
-| 3.1 PC I: predisposti per gli organi cantonali e regionali di condotta della protezione della popolazione; effettivo: 70–80 persone.3.2 PC II: predisposti per elementi d’intervento autonomi in regioni geograficamente discoste, ubicazioni di condotta della protezione civile per l’intervento o il perfezionamento; effettivo: 55 persone.3.3 PC II rid: predisposti per elementi d’intervento autonomi in regioni geograficamente discoste, ubicazioni di condotta della protezione civile per l’intervento o il perfezionamento; effettivo: 30 persone.3.4 IAP / impianti d’apprestamento: basi logistiche della protezione civile per il ricovero protetto del personale e del materiale delle formazioni d’intervento della protezione civile, in particolare dei membri del supporto tecnico; di regola sono utilizzati come ubicazione per l’entrata in servizio, l’organizzazione e la condotta in caso d’intervento o durante i corsi di ripetizione.3.5 IAP I*: predisposti per personale e materiale da 3 a 4 sezioni pionieri; effettivo: 170 persone.3.6 IAP I: predisposti per personale e materiale da 2 a 3 sezioni pionieri; effettivo: 130 persone.3.7 IAP II*: predisposti per personale e materiale da 1 a 2 sezioni pionieri; effettivo: 80 persone.3.8 IAP II: predisposti per personale e materiale per 1 sezione pionieri; effettivo: 45 persone.3.9 IAP III: predisposti per una sezione pionieri; effettivo: 30 persone; di regola in combinazione con PC II e PC IIrid nonché rifugio. 3.10 I CSP costituiscono un ampliamento delle basi logistiche della protezione civile e servono da ricovero protetto per le formazioni d’intervento della protezione civile che non possono essere alloggiate in impianti d’apprestamento, in particolare per i membri del servizio assistenza. Nella misura in cui sono integrati nel dispositivo di catastrofe e d’emergenza cantonale e dispongono di sufficiente personale formato in grado di garantire l’esercizio, possono essere utilizzati come posti d’assistenza per l’alloggio temporaneo di persone in cerca di protezione, come studi medici protetti, come complemento ai punti di raccolta d’urgenza ecc. Inoltre, in caso di conflitto armato possono essere utilizzati per completare e rinforzare i servizi della sanità pubblica. 3.11 Gli ospedali protetti (osp prot) offrono letti supplementari all’infrastruttura ospedaliera in caso di catastrofi e situazioni d’emergenza, nella misura in cui sono adeguatamente equipaggiati, integrati nel dispositivo di catastrofe cantonale e dispongono di sufficiente personale formato per garantirne l’esercizio. |
-|---|
+- 2.1 PC I: posti di comando per gli organi cantonali e regionali di condotta della protezione della popolazione predisposti per un effettivo di 70–80 persone.
+- 2.2 PC II: posti di comando per elementi d’intervento autonomi in regioni discoste che fungono da ubicazioni di condotta della protezione civile per l’intervento o il perfezionamento, predisposti per un effettivo di 55 persone.
+- 2.3 PC II rid: posti di comando per elementi d’intervento autonomi in regioni discoste che fungono da ubicazioni di condotta della protezione civile per l’intervento o il perfezionamento, predisposti per un effettivo di 30 persone.
+- 2.4 IAP: impianti d’apprestamento (art. 90 cpv. 2).
+- 2.5 IAP I*: impianti d’apprestamento predisposti per un effettivo di 170 persone e il materiale di 3–4 sezioni pionieri.
+- 2.6 IAP I: impianti d’apprestamento predisposti per un effettivo di 130 persone e il materiale di 2–3 sezioni pionieri.
+- 2.7 IAP II*: impianti d’apprestamento predisposti per un effettivo di 80 persone e il materiale di 1–2 sezioni pionieri.
+- 2.8 IAP II: impianti d’apprestamento predisposti per un effettivo di 45 persone e il materiale di una sezione pionieri.
+- 2.9 CSP: i centri sanitari protetti costituiscono un ampliamento delle basi logistiche della protezione civile e servono da ricovero protetto per le formazioni d’intervento della protezione civile che non possono essere alloggiate in impianti d’apprestamento, in particolare per i membri del servizio assistenza. Nella misura in cui sono integrati nel dispositivo di catastrofe e d’emergenza cantonale e dispongono di sufficiente personale formato, i CSP possono essere utilizzati in particolare come posti d’assistenza per l’alloggio temporaneo di persone in cerca di protezione, come studi medici protetti, come complemento ai punti di raccolta d’urgenza ecc. Inoltre, in caso di conflitto armato possono essere utilizzati per completare e rinforzare il settore sanitario.
+- 2.10 osp prot: gli ospedali protetti permettono di completare l’offerta di letti supplementari all’infrastruttura ospedaliera in caso di catastrofe o situazione d’emergenza. A tal fine devono essere adeguatamente equipaggiati, integrati nel dispositivo di catastrofe cantonale e disporre di sufficiente personale formato.
 
 Allegato 5
 
@@ -1328,12 +1383,12 @@ Allegato 5
 |---|---|---|
 | Comandante (livello battaglione) | – Comandante di battaglione– Sostituto/a comandante di battaglione | – Comandante di battaglione– Sostituto/a comandante di battaglione |
 | Comandante (livello compagnia) | – Comandante di compagnia– Sostituto/a comandante di compagnia | – Comandante di compagnia– Sostituto/a comandante di compagnia |
-| Aiutante al comando (livello organo di condotta/battaglione) | – Ufficiale dell’organo di condotta[tab][tab][tab][tab][tab][tab][tab][tab][tab][tab]– Capo aiuto alla condotta[tab][tab][tab]– Capo assistenza[tab]– Capo supporto tecnico[tab]– Capo logistica[tab]– Compito supplementare senza cambiamento di funzione[tab]– Incorporazione senza cambiamento di funzione | – Ufficiale a disposizione dell’organo di condottaCapo aiuto alla condottaCapo analisi della situazioneCapo telematicaCapo informazioneCapo protezione NBCCapo coordinamento logisticoCapo protezione dei beni culturaliCapo servizio sanitarioCapo Care– Capo aiuto alla condottaCapo analisi della situazioneCapo telematica[tab]– Capo assistenza[tab]– Capo pionieri[tab]– Capo coordinamento logistico[tab]– Capo del personale<br>[tab]– Ufficiale a disposizione del comandante |
-| Capo sezione | – Ufficiale aiuto alla condotta[tab]– Ufficiale assistenza[tab]– Ufficiale Care– Ufficiale servizio sanitario[tab][tab]– Ufficiale pionieri[tab]– Ufficiale NBC [tab]– Ufficiale logistica[tab]– Ufficiale protezione dei beni culturali[tab][tab]– Compito supplementare senza cambiamento di funzione | – Ufficiale aiuto alla condotta[tab]– Ufficiale assistenza[tab]– Capo Care– Ufficiale servizio sanitarioCapo servizio sanitario[tab]– Ufficiale pionieri[tab]– Capo protezione NBC[tab]– Ufficiale logistica[tab]– Ufficiale protezione dei beni culturaliCapo protezione dei beni culturali[tab]– Ufficiale sicurezza |
+| Aiutante al comando (livello organo di condotta/battaglione) | – Ufficiale dell’organo di condotta– Capo aiuto alla condotta– Capo assistenza– Capo supporto tecnico– Capo logistica– Compito supplementare senza cambiamento di funzione– Incorporazione senza cambiamento di funzione | – Ufficiale a disposizione dell’organo di condottaCapo aiuto alla condottaCapo analisi della situazioneCapo telematicaCapo informazioneCapo protezione NBCCapo coordinamento logisticoCapo protezione dei beni culturaliCapo servizio sanitarioCapo Care– Capo aiuto alla condottaCapo analisi della situazioneCapo telematica– Capo assistenza– Capo pionieri– Capo coordinamento logistico– Capo del personale<br>– Ufficiale a disposizione del comandante |
+| Capo sezione | – Ufficiale aiuto alla condotta– Ufficiale assistenza– Ufficiale Care– Ufficiale servizio sanitario– Ufficiale pionieri– Ufficiale NBC – Ufficiale logistica– Ufficiale protezione dei beni culturali– Compito supplementare senza cambiamento di funzione | – Ufficiale aiuto alla condotta– Ufficiale assistenza– Capo Care– Ufficiale servizio sanitarioCapo servizio sanitario– Ufficiale pionieri– Capo protezione NBC– Ufficiale logistica– Ufficiale protezione dei beni culturaliCapo protezione dei beni culturali– Ufficiale sicurezza |
 | Sergente maggiore | – Sergente maggiore | – Sergente maggiore |
 | Furiere | – Furiere | – Furiere |
-| Capo gruppo | – Sottufficiale aiuto alla condotta[tab][tab]– Sottufficiale assistenza[tab]– Sottufficiale Care[tab]– Sottufficiale servizio sanitario[tab]– Sottufficiale pionieri[tab]– Sottufficiale NBC [tab]– Sottufficiale cucina[tab]– Sottufficiale materiale[tab]– Sottufficiale infrastruttura[tab]– Sottufficiale trasporti[tab]– Sottufficiale protezione dei beni culturali[tab]– Compito supplementare senza cambiamento di funzione | – Sottufficiale telematicaSottufficiale aiuto alla condotta[tab]– Sottufficiale assistenza[tab]– Nessuna funzione equivalente[tab]– Sottufficiale servizio sanitario[tab]– Sottufficiale pionieri[tab]– Nessuna funzione equivalente[tab]– Capocucina[tab]– Sottufficiale materiale[tab]– Sottufficiale impianto[tab]– Sottufficiale trasporto[tab]– Sottufficiale protezione dei beni culturali[tab]– Sottufficiale sicurezza |
-| Specialista (livello truppa) | – Specialista Care[tab][tab][tab]<br>[tab]– Specialista servizio sanitario[tab][tab]– Specialista NBC [tab][tab][tab][tab]– Ordinanza d’ufficio[tab]– Conducente[tab]– Specialista nella protezione dei beni culturali[tab]– Compito supplementare senza cambiamento di funzione[tab] | – Specialista CareAddetto/a all’assistenza psicologica d’urgenzaSpecialista nell’assistenza spirituale d’urgenza[tab]– SanitarioAusiliario/a di trasporto[tab]– Ricercatore/trice NPersona competente in radioprotezioneSpecialista in decontaminazioneSpecialista nella difesa da epizoozie[tab]– Nessuna funzione equivalente[tab]– Conducente[tab]– Specialista nella protezione dei beni culturali[tab]– Specialista PolycomSpecialista cureSpecialista hotlineSpecialista in rifugiBoscaioloSpecialista nella protezione anticadutaSpecialista nel salvataggio in profonditàSpecialista della sicurezza |
+| Capo gruppo | – Sottufficiale aiuto alla condotta– Sottufficiale assistenza– Sottufficiale Care– Sottufficiale servizio sanitario– Sottufficiale pionieri– Sottufficiale NBC – Sottufficiale cucina– Sottufficiale materiale– Sottufficiale infrastruttura– Sottufficiale trasporti– Sottufficiale protezione dei beni culturali– Compito supplementare senza cambiamento di funzione | – Sottufficiale telematicaSottufficiale aiuto alla condotta– Sottufficiale assistenza– Nessuna funzione equivalente– Sottufficiale servizio sanitario– Sottufficiale pionieri– Nessuna funzione equivalente– Capocucina– Sottufficiale materiale– Sottufficiale impianto– Sottufficiale trasporto– Sottufficiale protezione dei beni culturali– Sottufficiale sicurezza |
+| Specialista (livello truppa) | – Specialista Care– Specialista servizio sanitario– Specialista NBC – Ordinanza d’ufficio– Conducente– Specialista nella protezione dei beni culturali– Compito supplementare senza cambiamento di funzione | – Specialista CareAddetto/a all’assistenza psicologica d’urgenzaSpecialista nell’assistenza spirituale d’urgenza– SanitarioAusiliario/a di trasporto– Ricercatore/trice NPersona competente in radioprotezioneSpecialista in decontaminazioneSpecialista nella difesa da epizoozie– Nessuna funzione equivalente– Conducente– Specialista nella protezione dei beni culturali– Specialista PolycomSpecialista cureSpecialista hotlineSpecialista in rifugiBoscaioloSpecialista nella protezione anticadutaSpecialista nel salvataggio in profonditàSpecialista della sicurezza |
 | Funzioni di base (livello truppa) | – Aiutante della condotta– Addetto/a all’assistenza– Pioniere– Cuoco/a– Sorvegliante dell’infrastruttura – Sorvegliante del materiale | – Assistente di stato maggiore– Addetto/a all’assistenza– Pioniere– Cuoco/a– Sorvegliante d’impianto– Sorvegliante del materiale |
 
 Allegato 6
@@ -1346,16 +1401,16 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 5 dicembre 2003[^14] sulla protezione civile;
-- 2. l’ordinanza del DDPS del 9 dicembre 2003[^15] sulle funzioni, i gradi e il soldo nella protezione civile;
-- 3. l’ordinanza del 6 giugno 2008[^16] sugli interventi di pubblica utilità della protezione civile;
-- 4. l’ordinanza del 5 dicembre 2003[^17] concernente l’apprezzamento medico dell’idoneità al servizio di protezione civile e all’idoneità a prestare servizio di protezione civile.
+- 1. l’ordinanza del 5 dicembre 2003[^28] sulla protezione civile;
+- 2. l’ordinanza del DDPS del 9 dicembre 2003[^29] sulle funzioni, i gradi e il soldo nella protezione civile;
+- 3. l’ordinanza del 6 giugno 2008[^30] sugli interventi di pubblica utilità della protezione civile;
+- 4. l’ordinanza del 5 dicembre 2003[^31] concernente l’apprezzamento medico dell’idoneità al servizio di protezione civile e all’idoneità a prestare servizio di protezione civile.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^18]
+...[^32]
 
 [^1]: RS 520.1
 [^2]: RS 511.12
@@ -1363,15 +1418,29 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^4]: RS 510.91
 [^5]: Nuovo testo giusta l’all. n. 8 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
 [^6]: RS 510.301
-[^7]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 647).
-[^8]: Nuovo testo giusta l’all. n. 8 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133)
+[^7]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 647).
+[^8]: Nuovo testo giusta l’all. n. 8 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 ( RU 2023 133 )
 [^9]: RS 510.911
-[^10]: Nuovo testo giusta l’all. 2 n. II 66 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^10]: Nuovo testo giusta l’all. 2 cifra II n. 66 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^11]: RS 834.1
 [^12]: La correzione del 22 gen. 2021 concerne soltanto il testo francese (RU 2021 27).
-[^13]: La Norma SIA 261 è disponibile a pagamento nel sito Internet della Società svizzera degli ingegneri e degli architetti (www.sia.ch> sia-shop > Normenwerk > Architekt > 261).
-[^14]: [RU 2003 5147, 2006 4705 n. II 41, 2008 2887 art. 15, 2009 6667 all. 36 n. 7, 2011 5903, 2012 6493 all. 2 n. 3, 2015 195, 2018 641 n. III]
-[^15]: [RU 2003 5161, 2012 449, 2015 3933]
-[^16]: [RU 2008 2887, 2015 195 all. n. 2]
-[^17]: [RU 2003 5179, 2005 2885 all. n. 6, 2012 6493 all. 2 n. 4]
-[^18]: Le mod. possono essere consultate alla RU 2020 5031.
+[^13]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^14]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^15]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^16]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^17]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^18]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^19]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^20]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^21]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^22]: La Norma SIA 261 è disponibile a pagamento nel sito Internet della Società svizzera degli ingegneri e degli architetti (www.sia.ch> sia-shop > Normenwerk > Architekt > 261).
+[^23]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^24]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^25]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^26]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^27]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^28]: [RU 2003 5147; 2006 4705 cifra II n. 41; 2008 2887 art. 15; 2009 6667 all. 36 n. 7; 2011 5903; 2012 6493 all. 2 n. 3; 2015 195; 2018 641 cifra III]
+[^29]: [RU 2003 5161; 2012 449; 2015 3933]
+[^30]: [RU 2008 2887; 2015 195 all. n. 2]
+[^31]: [RU 2003 5179; 2005 2885 all. n. 6; 2012 6493 all. 2 n. 4]
+[^32]: Le mod. possono essere consultate alla RU 2020 5031.
