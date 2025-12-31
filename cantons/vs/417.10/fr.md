@@ -1,19 +1,21 @@
 ---
 jurisdiction: "VS"
 number: "417.10"
-title: "Gesetz zur Standortbestimmung der kantonalen Bildungs- und Forschungsinstitutionen der Tertiärstufe und über den Beitrag der Standortgemeinden"
+title: "Gesetz über den Beitrag der Standortgemeinden an die Bildungs- und Forschungsinstitutionen der Tertiärstufe"
 lang: "fr"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/417.10/versions/3043/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/417.10/versions/3548/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19039"
 format: "lexwork"
 ---
 
 417.10
 
-Loi<br>fixant la localisation des institutions cantonales de formation et de recherche du degré tertiaire et la contribution des communes sièges \*
+Loi<br>fixant la contribution des communes sièges aux institutions de formation et de recherche du degré tertiaire \*
 
-du 11.11.1999 (état 01.01.2023)
+(LCCS)
+
+du 11.11.1999 (état 01.01.2026)
 
 Le Grand Conseil du canton du Valais
 
@@ -29,78 +31,27 @@ ordonne: [^1]
 
 ###### Art. 1 But et objet \*
 
-<sup>1</sup> La présente loi fixe la localisation: \*
+<sup>1</sup> … \*
 
-- a) \* de la Haute école pédagogique du Valais (HEP-VS);
-- b) \* de la Haute Ecole spécialisée de Suisse occidentale Valais-Wallis (HES-SO Valais-Wallis);
-- c) \* …
-- d) \* …
-- e) \* de la Haute école de musique Vaud Valais Fribourg et du Conservatoire de Lausanne (HEMU-CL);
-- f) \* de la Fernfachhochschule Schweiz (FFHS);
-- g) \* des Ecoles supérieures ES;
-- h) \* des Institutions de formation et de recherche universitaires.
+<sup>2</sup> La présente loi règle la contribution des communes sièges aux dépenses d'investissement et de location des institutions cantonales de formation et de recherche du degré tertiaire sises sur le territoire du canton. \*
 
-<sup>2</sup> La présente loi règle la contribution des communes sièges aux institutions cantonales de formation et de recherche du degré tertiaire sises sur le territoire du canton. \*
+<sup>3</sup> Sont considérées comme institutions cantonales de formation et de recherche du degré tertiaire au sens de la présente loi (ci-après: institutions tertiaires), les institutions subventionnées par l’Etat du Valais qui relèvent de la loi sur l’encouragement des hautes écoles et de la recherche (LEHER) ou de la loi fédérale sur la formation professionnelle (LFPr) et qui offrent un enseignement public au sens de l’article 45 alinéa 3 de la loi sur l'encouragement et la coordination des hautes écoles (LEHE). \*
 
-<sup>3</sup> Sont considérées comme institutions cantonales de formation et de recherche du degré tertiaire au sens de la présente loi (ci-après: institutions tertiaires), les institutions subventionnées par l’Etat du Valais qui relèvent de la loi fédérale sur l'encouragement des hautes écoles et la coordination dans le domaine suisse des hautes écoles (LEHE), de la loi fédérale sur la formation professionnelle (LFPr) ou de la loi cantonale sur la formation et la recherche universitaires (LFRU). \*
-
-###### Art. 2 Localisation de la Haute école pédagogique du Valais (HEP-VS) \*
-
-<sup>1</sup> L'unité germanophone de la HEP-VS est localisée à Brig-Glis. \*
-
-<sup>2</sup> L'unité francophone de la HEP-VS est localisée à Saint-Maurice. \*
+###### Art. 2 \* … \*
 
 ###### Art. 3 \* …
 
-###### Art. 4 Localisation de la Haute Ecole spécialisée de Suisse occidentale Valais-Wallis (HES-SO Valais-Wallis) \*
+###### Art. 4 \* … \*
 
-<sup>1</sup> La HES-SO Valais-Wallis est localisée: \*
+###### Art. 4a \* …
 
-- a) \* à Sion pour les domaines des Sciences de l'ingénieur et de la Santé (filière francophone en Soins infirmiers);
-- b) \* à Sierre pour les domaines de l'Economie et Services, du Travail social et du Design et Arts visuels;
-- c) \* à Loèche-les-Bains pour le domaine de la Santé (filière de Physiothérapie);
-- d) \* à Viège pour le domaine de la Santé (filière germanophone en Soins infirmiers).
+###### Art. 4b \* …
 
-<sup>2</sup> … \*
+###### Art. 4c \* …
 
-<sup>3</sup> … \*
+###### Art. 4d \* …
 
-###### Art. 4a \* Localisation de la Haute école de musique Vaud Valais Fribourg et du Conservatoire de Lausanne (HEMU-CL)
-
-<sup>1</sup> L'HEMU-CL est localisée à Sion.
-
-###### Art. 4b \* Localisation de la Fernfachhochschule Schweiz (FFHS)
-
-<sup>1</sup> La FFHS est localisée à Brig-Glis.
-
-###### Art. 4c \* Localisation des Ecoles supérieures ES
-
-<sup>1</sup> Les Ecoles supérieures ES sont localisées:
-
-- a) à Sion pour les filières ES de l’Ecole supérieure Domaine Social Valais;
-- b) à Viège pour la filière germanophone ES en Soins infirmiers de la Fondation ES Santé Valais-Wallis;
-- c) à Monthey pour la filière francophone ES en Soins infirmiers de la Fondation ES Santé Valais-Wallis.
-
-###### Art. 4d \* Localisation des Institutions de formation et de recherche universitaires
-
-<sup>1</sup> Les Institutions de formation et de recherche universitaires sont localisées:
-
-- a) à Brig-Glis et à Sierre pour FernUni Schweiz-UniDistance Suisse;
-- b) à Brig-Glis pour le Forschungsinstitut zur Geschichte des Alpensraums FGA;
-- c) à Sierre pour Icare, Institut de recherche en informatique;
-- d) à Sion pour l’Institut de recherche en réadaptation‐réinsertion IRR;
-- e) à Sion pour la Fondation Universitaire Kurt Bösch;
-- f) à Martigny pour l'Institut de recherche Idiap;
-- g) à Martigny pour le Centre de recherche Crem;
-- h) à Sembrancher pour le Centre régional d'études des populations alpines CREPA.
-
-###### Art. 4e \* Localisation des institutions considérées comme les cas particuliers au sens de la présente loi
-
-<sup>1</sup> L’antenne valaisanne de l’Université de Genève est localisée à Sion.
-
-<sup>2</sup> L’antenne valaisanne de l’Université de Lausanne est localisée à Sion.
-
-<sup>3</sup> L’EPFL Valais Wallis est localisée à Sion.
+###### Art. 4e \* …
 
 ###### Art. 5 Contribution des communes sièges aux dépenses d'investissement et de location \*
 
@@ -125,7 +76,7 @@ ordonne: [^1]
 
 ###### Art. 6a \* Contribution des communes sièges aux dépenses d'investissement et de location pour les cas particuliers
 
-<sup>1</sup> Sont considérés comme cas particuliers, les institutions tertiaires réunissant de manière cumulative les caractéristiques suivantes:
+<sup>1</sup> Sont considérés comme cas particuliers, les institutions tertiaires réunissant de manière cumulative les caractéristiques suivantes: \*
 
 - a) l'institution est un site décentralisé dont le siège principal est situé hors du canton du Valais, et
 - b) l'Etat du Valais subventionne cette institution sans pouvoir décisionnel sur le pilotage des dépenses d'investissement et de location.
@@ -134,17 +85,17 @@ ordonne: [^1]
 
 ###### Art. 6b \* Nouvelle localisation ou investissement majeur pour une institution tertiaire
 
-<sup>1</sup> En cas de nouvelle localisation d’une institution tertiaire sur leur territoire, la ou les communes concernées doivent donner leur accord préalable à la décision du Grand Conseil relative à sa localisation.
+<sup>1</sup> En cas de nouvelle localisation d’une institution tertiaire sur leur territoire, les communes concernées doivent donner leur accord préalable à la décision du Conseil d'Etat relative à sa localisation. \*
 
-<sup>2</sup> En cas d'investissement majeur d'une institution tertiaire sur leur territoire, la ou les communes concernées donnent leur préavis.
+<sup>2</sup> En cas d'investissement majeur d'une institution tertiaire sur leur territoire, les communes concernées donnent leur préavis. \*
 
 <sup>3</sup> Une rencontre de coordination est organisée régulièrement entre les communes sièges, les institutions tertiaires concernées et le département en charge de la formation.
 
 <sup>4</sup> Un règlement du Conseil d'Etat précise les notions de nouvelle localisation et d’investissement majeur des institutions tertiaires.
 
-###### Art. 7 Modalités de perception et redistribution des contributions des communes sièges par l'Etat \*
+###### Art. 7 Modalités de perception \*
 
-<sup>1</sup> Les contributions annuelles mentionnées aux articles 5 et ​6a de la présente loi sont proposées par les institutions tertiaires à ​l’Etat, qui les vérifie, ​les facture aux communes sièges et les redistribue aux institutions tertiaires concernées. Elles sont calculées et enregistrées sur les comptes de l'année civile des institutions tertiaires, respectivement dans ceux de la ou des communes sièges. \*
+<sup>1</sup> Les contributions annuelles mentionnées aux articles 5 et 6a de la présente loi sont proposées par les institutions tertiaires à l’Etat, qui les vérifie et les valide. Elles sont calculées et enregistrées sur les comptes de l'année civile des institutions tertiaires, respectivement dans ceux des communes sièges. \*
 
 <sup>2</sup> Les contributions des communes sièges aux coûts prévus à l'article 5 alinéa 1 lettre b peuvent être versées selon des modalités financières réglées par une convention établie entre l'Etat et la commune siège. \*
 
@@ -264,6 +215,23 @@ RCV BO/Abl. 52/1999, 14/2000
 | 16.11.2012 | 01.01.2023 | Art. T1-1 | introduit | RO/AFS 2022-046, 2022-047 |
 | 16.11.2012 | 01.01.2023 | Art. T1-2 | introduit | RO/AFS 2022-046, 2022-047 |
 | 16.11.2012 | 01.01.2023 | Art. T1-2<sup>bis</sup> | introduit | RO/AFS 2022-046, 2022-047 |
+| 14.02.2025 | 01.01.2026 | Titre de l'acte législatif | modifié | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 1 al. 1 | abrogé | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 1 al. 2 | modifié | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 1 al. 3 | modifié | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 2 | abrogé | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4 | abrogé | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4a | abrogé | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4b | abrogé | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4c | abrogé | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4d | abrogé | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4e | abrogé | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 5 al. 1 | modifié | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 6a al. 1 | modifié | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 6b al. 1 | modifié | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 6b al. 2 | modifié | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 7 | titre modifié | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 7 al. 1 | modifié | RO/AGS 2025-124 |
 
 # Tableau des modifications par disposition
 
@@ -271,9 +239,11 @@ RCV BO/Abl. 52/1999, 14/2000
 |---|---|---|---|---|
 | Acte législatif | 11.11.1999 | 01.04.2000 | première version | BO/Abl. 52/1999, 14/2000 |
 | Titre de l'acte législatif | 16.11.2012 | 01.01.2023 | modifié | RO/AFS 2022-046, 2022-047 |
+| Titre de l'acte législatif | 14.02.2025 | 01.01.2026 | modifié | RO/AGS 2025-124 |
 | Préambule | 16.11.2012 | 01.01.2023 | modifié | RO/AFS 2022-046, 2022-047 |
 | Art. 1 | 16.11.2012 | 01.01.2023 | titre modifié | RO/AFS 2022-046, 2022-047 |
 | Art. 1 al. 1 | 16.11.2012 | 01.01.2023 | modifié | RO/AFS 2022-046, 2022-047 |
+| Art. 1 al. 1 | 14.02.2025 | 01.01.2026 | abrogé | RO/AGS 2025-124 |
 | Art. 1 al. 1, a) | 16.11.2012 | 01.01.2023 | modifié | RO/AFS 2022-046, 2022-047 |
 | Art. 1 al. 1, b) | 17.06.2010 | 01.10.2010 | modifié | BO/Abl. 28/2010, 49/2010 |
 | Art. 1 al. 1, b) | 16.11.2012 | 01.01.2015 | modifié | BO/Abl. 50/2012, 52/2014 |
@@ -285,13 +255,17 @@ RCV BO/Abl. 52/1999, 14/2000
 | Art. 1 al. 1, g) | 16.11.2012 | 01.01.2023 | introduit | RO/AFS 2022-046, 2022-047 |
 | Art. 1 al. 1, h) | 16.11.2012 | 01.01.2023 | introduit | RO/AFS 2022-046, 2022-047 |
 | Art. 1 al. 2 | 16.11.2012 | 01.01.2023 | modifié | RO/AFS 2022-046, 2022-047 |
+| Art. 1 al. 2 | 14.02.2025 | 01.01.2026 | modifié | RO/AGS 2025-124 |
 | Art. 1 al. 3 | 16.11.2012 | 01.01.2023 | introduit | RO/AFS 2022-046, 2022-047 |
+| Art. 1 al. 3 | 14.02.2025 | 01.01.2026 | modifié | RO/AGS 2025-124 |
 | Art. 2 | 16.11.2012 | 01.01.2023 | titre modifié | RO/AFS 2022-046, 2022-047 |
+| Art. 2 | 14.02.2025 | 01.01.2026 | abrogé | RO/AGS 2025-124 |
 | Art. 2 al. 1 | 16.11.2012 | 01.01.2023 | modifié | RO/AFS 2022-046, 2022-047 |
 | Art. 2 al. 2 | 16.11.2012 | 01.01.2023 | modifié | RO/AFS 2022-046, 2022-047 |
 | Art. 3 | 17.06.2010 | 01.10.2010 | abrogé | BO/Abl. 28/2010, 49/2010 |
 | Art. 4 | 16.11.2012 | 01.01.2015 | titre modifié | BO/Abl. 50/2012, 52/2014 |
 | Art. 4 | 16.11.2012 | 01.01.2023 | titre modifié | RO/AFS 2022-046, 2022-047 |
+| Art. 4 | 14.02.2025 | 01.01.2026 | abrogé | RO/AGS 2025-124 |
 | Art. 4 al. 1 | 16.11.2012 | 01.01.2015 | modifié | BO/Abl. 50/2012, 52/2014 |
 | Art. 4 al. 1 | 16.11.2012 | 01.01.2023 | modifié | RO/AFS 2022-046, 2022-047 |
 | Art. 4 al. 1, a) | 16.11.2012 | 01.01.2015 | modifié | BO/Abl. 50/2012, 52/2014 |
@@ -306,14 +280,20 @@ RCV BO/Abl. 52/1999, 14/2000
 | Art. 4 al. 3 | 16.11.2012 | 01.01.2015 | modifié | BO/Abl. 50/2012, 52/2014 |
 | Art. 4 al. 3 | 16.11.2012 | 01.01.2023 | abrogé | RO/AFS 2022-046, 2022-047 |
 | Art. 4a | 16.11.2012 | 01.01.2023 | introduit | RO/AFS 2022-046, 2022-047 |
+| Art. 4a | 14.02.2025 | 01.01.2026 | abrogé | RO/AGS 2025-124 |
 | Art. 4b | 16.11.2012 | 01.01.2023 | introduit | RO/AFS 2022-046, 2022-047 |
+| Art. 4b | 14.02.2025 | 01.01.2026 | abrogé | RO/AGS 2025-124 |
 | Art. 4c | 16.11.2012 | 01.01.2023 | introduit | RO/AFS 2022-046, 2022-047 |
+| Art. 4c | 14.02.2025 | 01.01.2026 | abrogé | RO/AGS 2025-124 |
 | Art. 4d | 16.11.2012 | 01.01.2023 | introduit | RO/AFS 2022-046, 2022-047 |
+| Art. 4d | 14.02.2025 | 01.01.2026 | abrogé | RO/AGS 2025-124 |
 | Art. 4e | 16.11.2012 | 01.01.2023 | introduit | RO/AFS 2022-046, 2022-047 |
+| Art. 4e | 14.02.2025 | 01.01.2026 | abrogé | RO/AGS 2025-124 |
 | Art. 5 | 15.09.2011 | 01.01.2012 | titre modifié | BO/Abl. 38/2011, 52/2011 |
 | Art. 5 | 16.11.2012 | 01.01.2023 | titre modifié | RO/AFS 2022-046, 2022-047 |
 | Art. 5 al. 1 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
 | Art. 5 al. 1 | 16.11.2012 | 01.01.2023 | modifié | RO/AFS 2022-046, 2022-047 |
+| Art. 5 al. 1 | 14.02.2025 | 01.01.2026 | modifié | RO/AGS 2025-124 |
 | Art. 5 al. 1, a) | 16.11.2012 | 01.01.2023 | introduit | RO/AFS 2022-046, 2022-047 |
 | Art. 5 al. 1, b) | 16.11.2012 | 01.01.2023 | introduit | RO/AFS 2022-046, 2022-047 |
 | Art. 5 al. 1, c) | 16.11.2012 | 01.01.2023 | introduit | RO/AFS 2022-046, 2022-047 |
@@ -330,9 +310,14 @@ RCV BO/Abl. 52/1999, 14/2000
 | Art. 6 | 16.11.2012 | 01.01.2023 | abrogé | RO/AFS 2022-046, 2022-047 |
 | Art. 6 al. 2 | 17.06.2010 | 01.10.2010 | modifié | BO/Abl. 28/2010, 49/2010 |
 | Art. 6a | 16.11.2012 | 01.01.2023 | introduit | RO/AFS 2022-046, 2022-047 |
+| Art. 6a al. 1 | 14.02.2025 | 01.01.2026 | modifié | RO/AGS 2025-124 |
 | Art. 6b | 16.11.2012 | 01.01.2023 | introduit | RO/AFS 2022-046, 2022-047 |
+| Art. 6b al. 1 | 14.02.2025 | 01.01.2026 | modifié | RO/AGS 2025-124 |
+| Art. 6b al. 2 | 14.02.2025 | 01.01.2026 | modifié | RO/AGS 2025-124 |
 | Art. 7 | 16.11.2012 | 01.01.2023 | titre modifié | RO/AFS 2022-046, 2022-047 |
+| Art. 7 | 14.02.2025 | 01.01.2026 | titre modifié | RO/AGS 2025-124 |
 | Art. 7 al. 1 | 16.11.2012 | 01.01.2023 | modifié | RO/AFS 2022-046, 2022-047 |
+| Art. 7 al. 1 | 14.02.2025 | 01.01.2026 | modifié | RO/AGS 2025-124 |
 | Art. 7 al. 2 | 16.11.2012 | 01.01.2023 | modifié | RO/AFS 2022-046, 2022-047 |
 | Art. 7 al. 3 | 16.11.2012 | 01.01.2023 | introduit | RO/AFS 2022-046, 2022-047 |
 | Titre T1 | 16.11.2012 | 01.01.2023 | introduit | RO/AFS 2022-046, 2022-047 |
