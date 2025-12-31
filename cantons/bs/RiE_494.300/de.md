@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 494.300"
 title: "Reglement betreffend die Förderung der Bildenden Kunst durch die Gemeinde Riehen"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20494.300/versions/5509/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20494.300/versions/6691/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4889"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement betreffend die Förderung der Bildenden Kunst durch die Gemeinde Riehe
 
 (Reglement Bildende Kunst)
 
-Vom 29. März 2022 (Stand 1. Mai 2022)
+Vom 29. März 2022 (Stand 1. Januar 2026)
 
 Der Gemeinderat Riehen,
 
@@ -83,6 +83,8 @@ beschliesst:
 
 <sup>2</sup> Bei Stimmengleichheit entscheidet das Präsidium.
 
+<sup>3</sup> Das Sekretariat wird von der zuständigen Verwaltungsabteilung sichergestellt. \*
+
 ###### § 8 Amtszeitbeschränkung und Nachrücken
 
 <sup>1</sup> Die Amtsdauer der Mitglieder beträgt maximal acht Jahre.
@@ -104,11 +106,13 @@ KB 02.04.2022
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 29.03.2022 | 01.05.2022 | Erlass | Erstfassung | KB 02.04.2022 |
+| 11.11.2025 | 01.01.2026 | § 7 Abs. 3 | eingefügt | KB 15.11.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.03.2022 | 01.05.2022 | Erstfassung | KB 02.04.2022 |
+| § 7 Abs. 3 | 11.11.2025 | 01.01.2026 | eingefügt | KB 15.11.2025 |
 
 [^1]: RiE 111.100
