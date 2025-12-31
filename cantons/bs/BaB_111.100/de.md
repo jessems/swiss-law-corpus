@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 111.100"
 title: "Gemeindeordnung der Bürgergemeinde der Stadt Basel"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20111.100/versions/5981/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20111.100/versions/6667/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5028"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BaB 111.100
 
 Gemeindeordnung der Bürgergemeinde der Stadt Basel[^1]
 
-Vom 22. Oktober 1985 (Stand 1. September 2023)
+Vom 22. Oktober 1985 (Stand 1. Januar 2026)
 
 Der Weitere Bürgerrat der Stadt Basel erlässt
 
@@ -394,6 +394,24 @@ folgende Gemeindeordnung:
 
 <sup>1</sup> Die Einbürgerungskommission begutachtet alle Begehren um Aufnahme in das Bürgerrecht der Stadt Basel nach den geltenden Gesetzen und behandelt weitere Geschäfte, die sich auf Bürgerrechtsangelegenheiten beziehen. Sie besorgt die Organisation und die Durchführung von Bürgerkundekursen.
 
+### (III.) 4a Interessenbindungen und Ausstand \*
+
+###### § 20a \* Offenlegung von Interessenbindungen
+
+<sup>1</sup> Die Mitglieder des Bürgergemeinderats und seiner Kommissionen, des Bürgerrats und der Einbürgerungskommission legen, unter Vorbehalt des Berufsgeheimnisses, ihre Interessenbindungen offen.
+
+<sup>2</sup> Die Interessenbindungen werden veröffentlicht.
+
+###### § 20b \* Ausstand
+
+<sup>1</sup> Die Mitglieder des Bürgergemeinderats und seiner Kommissionen, des Bürgerrats und der Einbürgerungskommission sowie Mitarbeitende der Institutionen und der Zentralen Dienste der Bürgergemeinde treten bei Geschäften, an welchen sie oder ihnen nahestehende Personen ein unmittelbares persönliches Interesse haben, in den Ausstand.
+
+<sup>2</sup> Die Ausstandspflicht gilt auch, wenn das Geschäft die unmittelbaren Interessen von natürlichen oder juristischen Personen betrifft, deren gesetzliche, statutarische oder vertragliche Vertretung durch ein Behördenmitglied oder eine Mitarbeitende oder einen Mitarbeitenden wahrgenommen wird.
+
+<sup>3</sup> Die Mitglieder des Bürgerrats treten bei aufsichtsrechtlichen Entscheiden, welche ihr Departement betreffen, in den Ausstand.
+
+<sup>4</sup> Ein Ausstand findet nicht statt bei Behandlung und Entscheid von Geschäften, welche die Bürgergemeinde, ihre Institutionen oder die ihrer Aufsicht unterstellten Stiftungen und Korporationen im Allgemeinen betreffen.
+
 ###### § 21 \* …
 
 ## (III.) 5. Die Departemente \*
@@ -715,6 +733,9 @@ KB 23.11.1985
 | 28.03.2017 | 01.10.2017 | § 27 Abs. 1 | geändert | KB 19.08.2017 |
 | 18.06.2019 | 01.12.2019 | § 12a Abs. 2<sup>bis</sup> | eingefügt | KB 21.09.2019 |
 | 21.03.2023 | 01.09.2023 | § 12e Abs. 1, lit. 3. | geändert | KB 17.06.2023 |
+| 25.03.2025 | 01.01.2026 | Titel (III.) 4a | eingefügt | KB 21.06.2025 |
+| 25.03.2025 | 01.01.2026 | § 20a | eingefügt | KB 21.06.2025 |
+| 25.03.2025 | 01.01.2026 | § 20b | eingefügt | KB 21.06.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -812,6 +833,9 @@ KB 23.11.1985
 | § 18 Abs. 3 | 10.12.2013 | 01.08.2014 | eingefügt | - |
 | § 19 | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
 | § 20 | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
+| Titel (III.) 4a | 25.03.2025 | 01.01.2026 | eingefügt | KB 21.06.2025 |
+| § 20a | 25.03.2025 | 01.01.2026 | eingefügt | KB 21.06.2025 |
+| § 20b | 25.03.2025 | 01.01.2026 | eingefügt | KB 21.06.2025 |
 | § 21 | 02.11.2004 | 06.09.2005 | aufgehoben | - |
 | Titel (III.) 5. | 02.11.2004 | 06.09.2005 | geändert | - |
 | § 21a | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
