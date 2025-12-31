@@ -4,8 +4,8 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/793"
 title: "Verordnung des EFD vom 22. November 2013 über die Steuerbegünstigungen bei der Mineralölsteuer"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/793/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2013-793-20210101-de-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/793/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2013-793-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des EFD <br>über die Steuerbegünstigungen bei der Mineralölsteuer
 
-vom 22. November 2013 (Stand am 1. Januar 2021)
+vom 22. November 2013 (Stand am 1. Januar 2026)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -27,55 +27,15 @@ verordnet:
 
 Die Steuerbegünstigungen werden nach dem Tarif in Anhang 1 gewährt.
 
-# 2. Abschnitt: Steuerrückerstattung an konzessionierte Transportunternehmungen
+# 2. Abschnitt: …
 
-###### Art. 2[^3] Rückerstattung für Fahrten mit Strassenfahrzeugen ohne Partikelfilter oder gleichwertiges System
+###### Art. 2 und 3[^3]
 
-Für Fahrten mit Strassenfahrzeugen ohne Partikelfilter oder gleichwertiges System hat die Transportunternehmung Anspruch auf die Rückerstattung des Mineralölsteuerzuschlags, wenn die Fahrten zum Zweck der Personenbeförderung mit einer Konzession des Bundesamtes für Verkehr (BAV) durchgeführt werden.
-
-###### Art. 3 Rückerstattung für Fahrten mit Strassenfahrzeugen mit Partikelfilter oder gleichwertigem System und für bestimmte EURO‑IV-, EURO‑V- und EEV-Fahrzeuge[^4]
-
-<sup>1</sup>
-
-Für Fahrten mit den folgenden Strassenfahrzeugen hat die Transportunternehmung Anspruch auf die Rückerstattung des Mineralölsteuerzuschlags und die teilweise Rückerstattung der Mineralölsteuer, wenn die Fahrten zum Zweck der Personenbeförderung mit einer Konzession des BAV durchgeführt werden:[^5]
-
-- a. Strassenfahrzeuge mit Partikelfilter oder gleichwertigem System;
-- b. EURO-IV-, EURO-V- und EEV-Fahrzeuge ohne Partikelfilter oder gleichwertiges System, die gemäss Fahrzeugausweis bis zum 31. Dezember 2007 erstmals zum Verkehr zugelassen wurden.
-
-<sup>2</sup> Als Strassenfahrzeuge mit Partikelfilter gelten Fahrzeuge mit Partikelfiltern, welche die in Anhang 4 Ziffer 32 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^6] festgelegten Kriterien erfüllen.
-
-<sup>3</sup>
-
-Als Strassenfahrzeuge mit einem dem Partikelfilter gleichwertigen System gelten Fahrzeuge, die:
-
-- a. im Bus-Zyklus (z. B. Braunschweig-Zyklus gemäss Technischer Universität Graz) eine Partikelmasse von weniger als 0,05 g/km und eine Partikelanzahl von weniger als 10<sup>13</sup>/km aufweisen;
-- b. im Typenprüfzyklus gemäss Richtlinie 88/77/EWG[^7] eine Partikelmasse von weniger als 0,01 g/kWh und eine Partikelanzahl von weniger als 5*10<sup>12</sup>/kWh aufweisen; oder
-- c. die Emissionsgrenzwerte der EURO-Stufe VI gemäss der Verordnung (EU) Nr. 582/2011[^8] einhalten.
-
-<sup>4</sup> Dem Rückerstattungsantrag ist ein entsprechender Nachweis beizulegen. Dieser kann analog zum Nachweis über die Einhaltung der Abgasvorschriften nach den Weisungen des Bundesamts für Strassen vom 17. September 2010[^9] über die Befreiung von der Typengenehmigung erbracht werden.
-
-###### Art. 3a[^10] Rückerstattung für Fahrten mit Schienenfahrzeugen
-
-Für Fahrten mit Schienenfahrzeugen hat die Transportunternehmung Anspruch auf die Rückerstattung des Mineralölsteuerzuschlags und die teilweise Rückerstattung der Mineralölsteuer, wenn die Fahrten zum Zweck der Personenbeförderung mit einer Konzession des BAV durchgeführt werden.
-
-###### Art. 3b[^11] Rückerstattung für Fahrten mit Schiffen
-
-<sup>1</sup>
-
-Für Fahrten mit Schiffen hat die Transportunternehmung Anspruch auf die Rückerstattung des Mineralölsteuerzuschlags und die teilweise Rückerstattung der Mineralölsteuer, wenn die Fahrten:
-
-- a. zum Zweck der Personenbeförderung mit einer Konzession des BAV durchgeführt werden; oder
-- b. zum Zweck der grenzüberschreitenden Personenbeförderung mit einer eidgenössischen Bewilligung durchgeführt werden, sofern nach Artikel 28 des Personenbeförderungsgesetzes vom 20. März 2009[^12] eine Abgeltung der ungedeckten Kosten erfolgt.
-
-<sup>2</sup> Auf Grenzgewässern besteht der Anspruch auf Rückerstattung nach Absatz 1 auch für Fahrten auf Linienabschnitten ausserhalb des schweizerischen Staatsgebiets, wenn mindestens eine der Anlegestellen der Linie auf schweizerischem Staatsgebiet liegt.
-
-###### Art. 3c[^13] Rückerstattung für Ersatz-, Verstärkungs- und Leerfahrten
-
-Der Anspruch auf Rückerstattung nach den Artikeln 2–3*b* gilt auch für Ersatz- und Verstärkungsfahrten sowie für durch den Kursbetrieb bedingte Leerfahrten.
+###### Art. 3a–3c[^4]
 
 # 3. Abschnitt: …
 
-###### Art. 4 und 5[^14]
+###### Art. 4 und 5[^5]
 
 # 4. Abschnitt: Steuerrückerstattung für gasförmige Kohlenwasserstoffe
 
@@ -90,9 +50,9 @@ Die Steuer wird rückerstattet auf:
 
 ###### Art. 7 Berechnung des Normverbrauchs
 
-<sup>1</sup> Für die Berechnung des Normverbrauchs eines landwirtschaftlichen Betriebes wird davon ausgegangen, dass dieser zu 16 Prozent aus Benzin und zu 84 Prozent aus Dieselöl besteht. Petrol, White Spirit und biogene Treibstoffe sind dem Dieselöl gleichgestellt.[^15]
+<sup>1</sup> Für die Berechnung des Normverbrauchs eines landwirtschaftlichen Betriebes wird davon ausgegangen, dass dieser zu 10 Prozent aus Benzin und zu 90 Prozent aus Dieselöl besteht. Petrol, White Spirit und erneuerbare Treibstoffe sind dem Dieselöl gleichgestellt.[^6]
 
-<sup>2</sup> Der Normverbrauch berechnet sich wie folgt: [(Flächenziffer + 0,5) × 130 Liter × 0,16] + [(Flächenziffer + 0,5) × 100 Liter × 0,84].
+<sup>2</sup> Der Normverbrauch berechnet sich wie folgt: [(Flächenziffer + 0,5) × 130 Liter × 0,1] + [(Flächenziffer + 0,5) × 100 Liter × 0,9].[^7]
 
 <sup>3</sup> Beträgt die Flächenziffer 12 oder weniger, so ergibt sich der Normverbrauch aus Anhang 2.
 
@@ -149,7 +109,7 @@ Werden verschiedene Treibstoffarten verwendet, so:
 
 # 7. Abschnitt: Steuerrückerstattung an den Naturwerkstein-Abbau
 
-###### Art. 10[^16]
+###### Art. 10[^8]
 
 <sup>1</sup>
 
@@ -174,11 +134,11 @@ Die Rückerstattung wird für die folgenden mit Maschinen und Fahrzeugen nach Ab
 
 ###### Art. 12 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EFD vom 28. November 1996[^17] über die Steuerbegünstigungen und den Verzugszins bei der Mineralölsteuer wird aufgehoben.
+Die Verordnung des EFD vom 28. November 1996[^9] über die Steuerbegünstigungen und den Verzugszins bei der Mineralölsteuer wird aufgehoben.
 
 ###### Art. 13 Änderung eines anderen Erlasses
 
-…[^18]
+…[^10]
 
 ###### Art. 14
 
@@ -190,11 +150,11 @@ Anhang 1
 
 # Steuerbegünstigungen
 
-| Zolltarifnummer[^19] | Warenbezeichnung | Ermässigter <br>Steuersatz | Verwendung |  |
+| Zolltarifnummer[^11] | Warenbezeichnung | Ermässigter <br>Steuersatz | Verwendung |  |
 |---|---|---|---|---|
 |  |  | Steuer | Steuerzuschlag |  |
 |  |  | je 1000 l <br>bei 15 °C <br>Fr. | je 1000 l <br>bei 15 °C <br>Fr. |  |
-|  | Gruppe 1: öffentlicher Verkehr |  |  |  |
+|  | Gruppe 1: konzessionierte Transportunternehmungen |  |  |  |
 | 2707. |  |  |  |  |
 | 1010 | Benzol | 154.– | 0.00 |  |
 | 2010 | Toluol | 154.– | 0.00 |  |
@@ -209,26 +169,10 @@ Anhang 1
 | 1211 | Benzin und seine Fraktionen | 175.80 | 0.00 |  |
 | 1212 | White Spirit | 161.50 | 0.00 |  |
 | 1219 | Öle dieser Nummer | 172.80 | 0.00 |  |
-| 1911 | Petroleum: |  |  |  |
-|  | – in Strassenfahrzeugen verbraucht: |  |  |  |
-|  | – – nach Artikel 3 | 165.60 | 0.00 |  |
-|  | – – nach Artikel 2 | 439.50 | 0.00 |  |
-|  | – in Schienenfahrzeugen oder Schiffen verbraucht | 165.60 | 0.00 |  |
-| 1912 | Dieselöl: |  |  |  |
-|  | – in Strassenfahrzeugen verbraucht: |  |  |  |
-|  | – – nach Artikel 3 | 195.20 | 0.00 |  |
-|  | – – nach Artikel 2 | 481.10 | 0.00 |  |
-|  | – in Schienenfahrzeugen oder Schiffen verbraucht | 195.20 | 0.00 |  |
-| 1919 | Öle dieser Nummer: |  |  |  |
-|  | – in Strassenfahrzeugen verbraucht: |  |  |  |
-|  | – – nach Artikel 3 | 195.20 | 0.00 |  |
-|  | – – nach Artikel 2 | 481.10 | 0.00 |  |
-|  | – in Schienenahrzeugen oder Schiffen verbraucht | 195.20 | 0.00 |  |
-| 2010 | Mineralölanteil in Mischungen dieser Nummer sowie Biodieselanteil ohne Steuererleichterung |  |  |  |
-|  | – in Strassenfahrzeugen verbraucht: |  |  |  |
-|  | – – nach Artikel 3 | 195.20 | 0.00 |  |
-|  | – – nach Artikel 2 | 481.10 | 0.00 |  |
-|  | – in Schienenahrzeugen oder Schiffen verbraucht | 195.20 | 0.00 |  |
+| 1911 | Petroleum | 165.60 | 0.00 |  |
+| 1912 | Dieselöl | 195.20 | 0.00 |  |
+| 1919 | Öle dieser Nummer: | 195.20 | 0.00 |  |
+| 2010 | Mineralölanteil in Mischungen dieser Nummer sowie Biodieselanteil ohne Steuererleichterung | 195.20 | 0.00 |  |
 |  |  | je 1000 kg<br>Fr. | je 1000 kg<br>Fr. |  |
 | 2711. | Erdgas und andere gasförmige Kohlenwasserstoffe: |  |  |  |
 |  | – verflüssigt: |  |  |  |
@@ -257,11 +201,7 @@ Anhang 1
 | 2905. |  |  |  |  |
 | 1110 | Methanol | 59.90 | 0.00 |  |
 | 3826. |  |  |  |  |
-| 0010 | Mineralölanteil in Mischungen dieser Nummer sowie Biodieselanteil ohne Steuererleichterung |  |  |  |
-|  | – in Strassenfahrzeugen verbraucht: |  |  |  |
-|  | – – nach Artikel 3 | 172.80 | 0.00 |  |
-|  | – – nach Artikel 2 | 458.70 | 0.00 |  |
-|  | – in Schienenfahrzeugen oder Schiffen verbraucht | 172.80 | 0.00 |  |
+| 0010 | Mineralölanteil in Mischungen dieser Nummer sowie Biodieselanteil ohne Steuererleichterung | 172.80 | 0.00 |  |
 |  | Gruppe 2:<br>Landwirtschaft, Forstwirtschaft, Naturwerkstein-Abbau, Berufsfischerei |  |  |  |
 | 2710. |  |  |  | Verwendung für die Tarifnummern 2710.1211–3826.0010: Für die Land- und Forstwirtschaft, den Naturwerkstein-Abbau sowie die Berufsfischerei |
 | 1211 | Benzin und seine Fraktionen | 175.80 | 0.00 |  |
@@ -423,20 +363,12 @@ Anhang 4
 
 [^1]: SR 641.61
 [^2]: SR 641.611
-[^3]: Fassung gemäss Ziff. I der V des EFD vom 18. Sept. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3069).
-[^4]: Fassung gemäss Ziff. I der V des EFD vom 18. Sept. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3069).
-[^5]: Fassung gemäss Ziff. I der V des EFD vom 18. Sept. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3069).
-[^6]: SR 814.318.142.1
-[^7]: Richtlinie 88/77/EWG Richtlinie des Rates vom 3. Dez. 1987 zur Angleichung der Rechtsvorschriften über Massnahmen gegen die Emissionen gasförmiger Schadstoffe aus Dieselmotoren zum Antrieb von Fahrzeugen, ABl. L 36 vom 9.2.1988, S. 33; zuletzt geändert durch die Richtlinie 2001/27/EG, ABl. L 107 vom 18.4.2001, S. 15 sowie Richtlinie 2005/55/EG des europäischen Parlamentes und Rates vom 28. Sept. 2005 zur Anglei-chung der Rechtvorschriften der Mitgliedstaaten über Massnahmen gegen die Emission gasförmiger Schadstoffe und luftverunreinigender Partikel aus Selbstzündungsmotoren zum Antrieb von Fahrzeugen und die Emission gasförmiger Schadstoffe aus mit Flüssiggas oder Erdgas betriebenen Fremdzündungsmotoren zum Antrieb von Fahrzeugen, ABl. L 275 vom 20.10.2005, S. 1; zuletzt geändert durch die Richtlinie 2008/74/EG, ABl. L 192 vom 19.7.2008, S. 51.
-[^8]: Verordnung (EU) Nr. 582/2011 der Kommission vom 25. Mai 2011 zur Durchführung und Änderung der Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und zur Änderung der Anhänge I und III der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates, ABl. L 167 vom 25.6.2011, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 64/2012 der Kommission vom 23. Jan. 2012, ABl. L 28 vom 31.1.2012, S. 1.
-[^9]: Die Weisungen können beim Bundesamt für Strassen unter www.astra.admin.ch > Dokumentation > Gesetzgebung > Downloads > Dokumente zum herunterladen betr. Strassenverkehr > Weisungen abgerufen und bezogen werden.
-[^10]: Eingefügt durch Ziff. I der V des EFD vom 18. Sept. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3069).
-[^11]: Eingefügt durch Ziff. I der V des EFD vom 18. Sept. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3069).
-[^12]: SR 745.1
-[^13]: Eingefügt durch Ziff. I der V des EFD vom 18. Sept. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3069).
-[^14]: Aufgehoben durch Ziff. I der V des EFD vom 25. Mai 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2683).
-[^15]: Fassung gemäss Ziff. I der V des EFD vom 25. Mai 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2683).
-[^16]: Fassung gemäss Ziff. I der V des EFD vom 18. Sept. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3069).
-[^17]: [AS 1997 48, 2001 3383, 2002 3647, 2006 3929, 2007 1819 2697, 2008 693, 2010 3211, 2011 5639]
-[^18]: Die Änderung kann unter AS 2013 4489 konsultiert werden.
-[^19]: Siehe SR 632.10 Anhang
+[^3]: Aufgehoben durch Ziff. I der V des EFD vom 13. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 753).
+[^4]: Eingefügt durch Ziff. I der V des EFD vom 18. Sept. 2019 (AS 2019 3069). Aufgehoben durch Ziff. I der V des EFD vom 13. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 753).
+[^5]: Aufgehoben durch Ziff. I der V des EFD vom 25. Mai 2016, mit Wirkung seit 1. Aug. 2016 (AS 2016 2683).
+[^6]: Fassung gemäss Ziff. I der V des EFD vom 13. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 753).
+[^7]: Fassung gemäss Ziff. I der V des EFD vom 13. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 753).
+[^8]: Fassung gemäss Ziff. I der V des EFD vom 18. Sept. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3069).
+[^9]: [AS 1997 48; 2001 3383; 2002 3647; 2006 3929; 2007 1819, 2697; 2008 693; 2010 3211; 2011 5639]
+[^10]: Die Änderung kann unter AS 2013 4489 konsultiert werden.
+[^11]: Siehe SR 632.10 Anhang

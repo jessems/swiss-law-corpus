@@ -4,8 +4,8 @@ sr: "641.612"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/793"
 title: "Ordinanza del DFF del 22 novembre 2013 sulle agevolazioni fiscali per l'imposta sugli oli minerali"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/793/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2013-793-20210101-it-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/793/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2013-793-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFF <br>sulle agevolazioni fiscali per l’imposta sugli oli minerali
 
-del 22 novembre 2013 (Stato 1° gennaio 2021)
+del 22 novembre 2013 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -27,55 +27,15 @@ ordina:
 
 Le agevolazioni fiscali sono concesse secondo la tariffa di cui all’allegato 1.
 
-# Sezione 2: Restituzione dell’imposta a imprese di trasporto concessionarie
+# Sezione 2: ...
 
-###### Art. 2[^3] Restituzione per corse con veicoli stradali non dotati di filtro antiparticolato o di un sistema equivalente
+###### Art. 2 e 3[^3]
 
-Per le corse con veicoli stradali non dotati di filtro antiparticolato o di un sistema equivalente, l’impresa di trasporto ha diritto alla restituzione del supplemento fiscale sugli oli minerali se le corse sono effettuate per il trasporto di persone con una concessione dell’Ufficio federale dei trasporti (UFT).
-
-###### Art. 3 Restituzione per corse con veicoli stradali dotati di filtro antiparticolato o di un sistema equivalente e con determinati veicoli EURO IV, EURO V ed EEV[^4]
-
-<sup>1</sup>
-
-Per le corse con i seguenti veicoli stradali, l’impresa di trasporto ha diritto alla restituzione del supplemento fiscale sugli oli minerali e alla restituzione parziale dell’imposta sugli oli minerali se le corse sono effettuate per il trasporto di persone con una concessione dell’UFT:[^5]
-
-- a. veicoli stradali dotati di filtro antiparticolato o di un sistema equivalente;
-- b. veicoli EURO IV, EURO V ed EEV non dotati di filtro antiparticolato o di un sistema equivalente e che, secondo la licenza di circolazione, sono stati messi in circolazione per la prima volta entro il 31 dicembre 2007.
-
-<sup>2</sup> Per veicoli stradali con filtro antiparticolato si intendono i veicoli dotati di sistemi di filtro antiparticolato che soddisfano i criteri di cui all’allegato 4 numero 32 dell’ordinanza del 16 dicembre 1985[^6] contro l’inquinamento atmosferico.
-
-<sup>3</sup>
-
-Per veicoli stradali con un sistema equivalente al filtro antiparticolato si intendono i veicoli che:
-
-- a. raggiungono una massa di particelle inferiore a 0,05 g/km e un numero di particelle inferiore a 10<sup>13</sup>/km nel ciclo di bus (p. es. ciclo urbano di Braunschweig definito dall’Università Tecnica di Graz);
-- b. raggiungono una massa di particelle inferiore a 0,01 g/kWh e un numero di particelle inferiore a 5*10<sup>12</sup>/kWh per ciclo di prova definito secondo il tipo nella direttiva 88/77/CEE[^7]; o che
-- c. rispettano i limiti d’emissione Euro VI secondo il regolamento (UE) n. 582/2011[^8].
-
-<sup>4</sup> Alla domanda di restituzione occorre allegare una prova corrispondente. Quest’ultima può essere fornita analogamente a quella relativa all’osservanza delle prescrizioni sui gas di scarico conformemente alle istruzioni dell’Ufficio federale delle strade del 17 settembre 2010[^9] sull’esonero dell’approvazione del tipo.
-
-###### Art. 3a[^10] Restituzione per corse con veicoli su rotaia
-
-Per le corse con veicoli su rotaia, l’impresa di trasporto ha diritto alla restituzione del supplemento fiscale sugli oli minerali e alla restituzione parziale dell’imposta sugli oli minerali se le corse sono effettuate per il trasporto di persone con una concessione dell’UFT.
-
-###### Art. 3b[^11] Restituzione per corse con battelli
-
-<sup>1</sup>
-
-Per le corse con battelli, l’impresa di trasporto ha diritto alla restituzione del supplemento fiscale sugli oli minerali e alla restituzione parziale dell’imposta sugli oli minerali se le corse:
-
-- a. sono effettuate per il trasporto di persone con una concessione dell’UFT; o
-- b. sono effettuate per il trasporto transfrontaliero di persone con autorizzazione federale, a condizione che vi sia un’indennità dei costi non coperti ai sensi dell’articolo 28 della legge del 20 marzo 2009[^12] sul trasporto di viaggiatori.
-
-<sup>2</sup> Sulle acque di confine sussiste il diritto alla restituzione ai sensi del capoverso 1 anche per le corse su tratti di linea al di fuori del territorio nazionale svizzero, se almeno uno degli attracchi della linea si trova nel territorio nazionale svizzero.
-
-###### Art. 3c[^13] Restituzione per corse di sostituzione, di rinforzo e a vuoto
-
-Il diritto alla restituzione ai sensi degli articoli 2–3*b* vale anche per le corse di sostituzione e di rinforzo nonché per le corse a vuoto effettuate per necessità d’esercizio.
+###### Art. 3a a 3c[^4]
 
 # Sezione 3: …
 
-###### Art. 4 e 5[^14]
+###### Art. 4 e 5[^5]
 
 # Sezione 4: Restituzione dell’imposta per gli idrocarburi gassosi
 
@@ -90,9 +50,9 @@ L’imposta è restituita:
 
 ###### Art. 7 Calcolo del consumo secondo norma
 
-<sup>1</sup> Per calcolare il consumo secondo norma di un’azienda agricola si parte dal presupposto che esso sia costituito per il 16 per cento da benzina e per l’84 per cento da olio diesel. Il petrolio, il white spirit e i biocarburanti sono equiparati all’olio diesel.[^15]
+<sup>1</sup> Per calcolare il consumo secondo norma di un’azienda agricola si parte dal presupposto che esso sia costituito per il 10 per cento da benzina e per il 90 per cento da olio diesel. Il petrolio, il white spirit e i carburanti rinnovabili sono equiparati all’olio diesel.[^6]
 
-<sup>2</sup> Il consumo secondo norma è calcolato come segue: [(cifra di superficie + 0,5) × 130 litri × 0,16] + [(cifra di superficie + 0,5) × 100 litri × 0,84].
+<sup>2</sup> Il consumo secondo norma è calcolato come segue: [(cifra di superficie + 0,5) × 130 litri × 0,1] + [(cifra di superficie + 0,5) × 100 litri × 0,9].[^7]
 
 <sup>3</sup> Se la cifra di superficie è uguale o inferiore a 12, il consumo secondo norma è desumibile dall’allegato 2.
 
@@ -149,7 +109,7 @@ Se sono impiegati diversi generi di carburanti:
 
 # Sezione 7: Restituzione dell’imposta per l’estrazione della pietra da taglio naturale
 
-###### Art. 10[^16]
+###### Art. 10[^8]
 
 <sup>1</sup>
 
@@ -174,11 +134,11 @@ La restituzione è concessa per i seguenti lavori effettuati con macchine e veic
 
 ###### Art. 12 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFF del 28 novembre 1996[^17] sulle agevolazioni fiscali e l’interesse di mora per l’imposta sugli oli minerali è abrogata.
+L’ordinanza del DFF del 28 novembre 1996[^9] sulle agevolazioni fiscali e l’interesse di mora per l’imposta sugli oli minerali è abrogata.
 
 ###### Art. 13 Modifica di un altro atto normativo
 
-…[^18]
+...[^10]
 
 ###### Art. 14
 
@@ -190,11 +150,11 @@ Allegato 1
 
 # Agevolazioni fiscali
 
-| Voce <br>di tariffa[^19] | Designazione della merce | Aliquota di favore | Impiego |  |
+| Voce <br>di tariffa[^11] | Designazione della merce | Aliquota di favore | Impiego |  |
 |---|---|---|---|---|
 |  |  | Imposta | Supplemento fiscale |  |
 |  |  | per 1000 l <br>a 15 °C<br>fr. | per 1000 l <br>a 15 °C<br>fr. |  |
-|  | Gruppo 1: Trasporti pubblici |  |  |  |
+|  | Gruppo 1: Imprese di trasporto concessionarie |  |  |  |
 | 2707. |  |  |  |  |
 | 1010 | benzolo | 154.– | 0.00 |  |
 | 2010 | toluolo | 154.– | 0.00 |  |
@@ -209,26 +169,10 @@ Allegato 1
 | 1211 | benzina e sue frazioni | 175.80 | 0.00 |  |
 | 1212 | white spirit | 161.50 | 0.00 |  |
 | 1219 | oli di questa voce | 172.80 | 0.00 |  |
-| 1911 | petrolio: |  |  |  |
-|  | – impiegato nei veicoli stradali: |  |  |  |
-|  | – – secondo l’articolo 3 | 165.60 | 0.00 |  |
-|  | – – secondo l’articolo 2 | 439.50 | 0.00 |  |
-|  | – impiegato nei veicoli su rotaia o nei battelli | 165.60 | 0.00 |  |
-| 1912 | olio diesel: |  |  |  |
-|  | – impiegato nei veicoli stradali: |  |  |  |
-|  | – – secondo l’articolo 3 | 195.20 | 0.00 |  |
-|  | – – secondo l’articolo 2 | 481.10 | 0.00 |  |
-|  | – impiegato nei veicoli su rotaia o nei battelli | 195.20 | 0.00 |  |
-| 1919 | oli in questa voce: |  |  |  |
-|  | – impiegato nei veicoli stradali: |  |  |  |
-|  | – – secondo l’articolo 3 | 195.20 | 0.00 |  |
-|  | – – secondo l’articolo 2 | 481.10 | 0.00 |  |
-|  | – impiegato nei veicoli su rotaia o nei battelli | 195.20 | 0.00 |  |
-| 2010 | quota di oli minerali in miscele di questa voce e quota di biodiesel senza agevolazione fiscale |  |  |  |
-|  | – impiegato nei veicoli stradali: |  |  |  |
-|  | – – secondo l’articolo 3 | 195.20 | 0.00 |  |
-|  | – – secondo l’articolo 2 | 481.10 | 0.00 |  |
-|  | – impiegato nei veicoli su rotaia o nei battelli | 195.20 | 0.00 |  |
+| 1911 | petrolio | 165.60 | 0.00 |  |
+| 1912 | olio diesel | 195.20 | 0.00 |  |
+| 1919 | oli di questa voce | 195.20 | 0.00 |  |
+| 2010 | quota di oli minerali in miscele di questa voce e quota di biodiesel senza agevolazione fiscale | 195.20 | 0.00 |  |
 |  |  | per <br>1000 kg <br>fr. | per <br>1000 kg <br>fr. |  |
 | 2711. | gas di petrolio e altri idrocarburi gassosi: |  |  |  |
 |  | – liquefatti: |  |  |  |
@@ -257,11 +201,7 @@ Allegato 1
 | 2905. |  |  |  |  |
 | 1110 | metanolo | 59.90 | 0.00 |  |
 | 3826. |  |  |  |  |
-| 0010 | quota di oli minerali in miscele di questa voce e quota di biodiesel senza agevolazione fiscale |  |  |  |
-|  | – impiegato nei veicoli stradali: |  |  |  |
-|  | – – secondo l’articolo 3 | 172.80 | 0.00 |  |
-|  | – – secondo l’articolo 2 | 458.70 | 0.00 |  |
-|  | – impiegato nei veicoli su rotaia o nei battelli | 172.80 | 0.00 |  |
+| 0010 | quota di oli minerali in miscele di questa voce e quota di biodiesel senza agevolazione fiscale | 172.80 | 0.00 |  |
 |  | Gruppo 2: Agricoltura, silvicoltura, estrazione della pietra da taglio naturale, pesca professionale |  |  |  |
 | 2710. |  |  |  | Impiego per le voci 2710.1211–3826.0010: Per l’agricoltura, la silvicoltura, l’estrazione della pietra da taglio naturale e la pesca professionale |
 | 1211 | benzina e sue frazioni | 175.80 | 0.00 |  |
@@ -425,20 +365,12 @@ Allegato 4
 
 [^1]: RS 641.61
 [^2]: RS 641.611
-[^3]: Nuovo testo giusta il n. I dell’O del DFF del 18 set. 2019, in vigore dal 1° dic. 2019 (RU 2019 3069).
-[^4]: Nuovo testo giusta il n. I dell’O del DFF del 18 set. 2019, in vigore dal 1° dic. 2019 (RU 2019 3069).
-[^5]: Nuovo testo giusta il n. I dell’O del DFF del 18 set. 2019, in vigore dal 1° dic. 2019 (RU 2019 3069).
-[^6]: RS 814.318.142.1
-[^7]: Direttiva 88/77/CEE del Consiglio, del 3 dicembre 1987, concernente il ravvicinamento delle legislazioni degli Stati Membri relative ai provvedimenti da prendere contro l’emissione di gas inquinanti prodotti dai motori ad accensione spontanea destinati alla propulsione dei veicoli, GU L 36 del 9.2.1988, pag. 33; modificata da ultimo dalla direttiva 2001/27/CE, GU L 107 del 18.4.2001, pag. 15; nonché direttiva 2005/55/CE del Parlamento europeo e del Consiglio, del 28 settembre 2005, concernente il ravvicinamento delle legislazioni degli Stati membri relative ai provvedimenti da prendere contro l’emissione di inquinanti gassosi e di particolato prodotti dai motori ad accensione spontanea destinati alla propulsione di veicoli e contro l’emissione di inquinanti gassosi prodotti dai motori ad accensione comandata alimentati con gas naturale o con gas di petrolio liquefatto destinati alla propulsione di veicoli, GU L 275 del 20.10.2005, pag. 1; modificata da ultimo dalla direttiva 2008/74/CE, GU L 192 del 19.7.2008, pag. 51.
-[^8]: Regolamento (UE) n. 582/2011 della Commissione, del 25 maggio 2011, recante attuazione e modifica del regolamento (CE) n. 595/2009 del Parlamento europeo e del Consiglio per quanto riguarda le emissioni dei veicoli pesanti (Euro VI) e recante modifica degli allegati I e III della direttiva 2007/46/CE del Parlamento europeo e del Consiglio, GU L 167 del 25.6.2011, pag. 1; modificato da ultimo dal regolamento (UE) n. 64/2012 della Commissione del 23 gennaio 2012, GU L 28 del 31.1.2012, pag. 1.
-[^9]: Le istruzioni possono essere consultate e scaricate dal sito dell’Ufficio federale delle strade: www.astra.admin.ch > Documentazione > Legislazione > Prescrizioni > Documenti da scaricare concernenti la circolazione stradale > Istruzioni.
-[^10]: Introdotto dal n. I dell’O del DFF del 18 set. 2019, in vigore dal 1° dic. 2019 (RU 2019 3069).
-[^11]: Introdotto dal n. I dell’O del DFF del 18 set. 2019, in vigore dal 1° dic. 2019 (RU 2019 3069).
-[^12]: RS 745.1
-[^13]: Introdotto dal n. I dell’O del DFF del 18 set. 2019, in vigore dal 1° dic. 2019 (RU 2019 3069).
-[^14]: Abrogati dal n. I dell’O del DFF del 25 mag. 2016, con effetto dal 1° ago. 2016 (RU 2016 2683).
-[^15]: Nuovo testo giusta il n. I dell’O del DFF del 25 mag. 2016, in vigore dal 1° ago. 2016 (RU 2016 2683).
-[^16]: Nuovo testo giusta il n. I dell’O del DFF del 18 set. 2019, in vigore dal 1° dic. 2019 (RU 2019 3069).
-[^17]: [RU 1997 48, 2001 3383, 2002 3647, 2006 3929, 2007 819 2697, 2008 693,2010 3211, 2011 5639]
-[^18]: La mod. può essere consultata alla RU 2013 4489.
-[^19]: Vedi RS 632.10, Allegato
+[^3]: Abrogati dalla cifra I dell’O del DFF del 13 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 753).
+[^4]: Introdotti dalla cifra I delle O del DFF del 18 set. 2019 (RU 2019 3069). Abrogati dalla cifra I dell’O del DFF del 13 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 753).
+[^5]: Abrogati dalla cifra I dell’O del DFF del 25 mag. 2016, con effetto dal 1° ago. 2016 (RU 2016 2683).
+[^6]: Nuovo testo giusta la cifra I dell’O del DFF del 13 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 753).
+[^7]: Nuovo testo giusta la cifra I dell’O del DFF del 13 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 753).
+[^8]: Nuovo testo giusta la cifra I dell’O del DFF del 18 set. 2019, in vigore dal 1° dic. 2019 (RU 2019 3069).
+[^9]: [RU 1997 48; 2001 3383; 2002 3647; 2006 3929; 2007 819, 2697; 2008 693;2010 3211; 2011 5639]
+[^10]: La mod. può essere consultata alla RU 2013 4489.
+[^11]: Vedi RS 632.10, Allegato
