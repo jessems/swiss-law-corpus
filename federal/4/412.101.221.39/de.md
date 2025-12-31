@@ -4,8 +4,8 @@ sr: "412.101.221.39"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/761"
 title: "Verordnung des SBFI vom 28. September 2010 über die berufliche Grundbildung Plattenlegerpraktikerin/Plattenlegerpraktiker mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/761/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2010-761-20240401-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/761/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2010-761-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Plattenlegerpraktikerin/Plattenlegerpraktiker <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 28. September 2010 (Stand am 1. April 2024)
+vom 28. September 2010 (Stand am 1. Januar 2026)
 
 | 51104 | Plattenlegerpraktikerin EBA/Plattenlegerpraktiker EBA Aide-carreleuse AFP/Aide-carreleur AFP Aiuto piastrellista CFP |
 |---|---|
@@ -137,7 +137,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
 
@@ -215,7 +215,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 14–16 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 2 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -323,4 +323,6 @@ Die Kommission hat folgende Aufgaben:
 [^6]: Fassung gemäss Ziff. II 101 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: SR 412.101.241
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
