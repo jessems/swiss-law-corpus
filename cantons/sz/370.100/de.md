@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "370.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/85073/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260359/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17248"
 format: "pdf-layout"
 ---
@@ -77,11 +77,11 @@ Die Unterstellung unter dieses Gesetz richtet sich nach Bundesrecht.
 
 # IV. Zuständigkeiten und Organisation der Familienausgleichskassen
 
-###### § 9 1. Familienausgleichskasse Schwyz
+###### § 9[^8] 1. Familienausgleichskasse Schwyz
 
-<sup>1</sup> Unter dem Namen „Familienausgleichskasse Schwyz“ besteht eine kantonale Familienausgleichskasse als öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit. Ihre Führung ist der Ausgleichskasse Schwyz übertragen.
+<sup>1</sup> Die Familienausgleichskasse Schwyz ist der Ausgleichskasse Schwyz angeschlossen.
 
-<sup>2</sup> Die Bestimmungen des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung[^8] kommen, soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält, sinngemäss zur Anwendung.
+<sup>2</sup> Die Bestimmungen des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung[^9] kommen, soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält, sinngemäss zur Anwendung.
 
 <sup>3</sup> Der Familienausgleichskasse Schwyz obliegt die Kontrolle über die Unterstellung der Arbeitgebenden. Sie ist Verbindungsstelle bei internationalen Verhältnissen. Sie kann Abrechnungsstellen anerkennen.
 
@@ -89,7 +89,7 @@ Die Unterstellung unter dieses Gesetz richtet sich nach Bundesrecht.
 
 Als Familienausgleichskassen sind überdies die von den AHV-Ausgleichskassen geführten Familienausgleichskassen zugelassen (Art. 14 Bst. c FamZG).
 
-###### § 11[^9] 3. Aufgaben und Pflichten der Arbeitgebenden und Selbstständigerwerbenden
+###### § 11[^10] 3. Aufgaben und Pflichten der Arbeitgebenden und Selbstständigerwerbenden
 
 <sup>1</sup> Die diesem Gesetz unterstellten Arbeitgebenden und Selbstständigerwerbenden melden die AHV-pflichtigen Einkommen, entrichten die Beiträge und zahlen die Kinder- und Ausbildungszulagen nach den Weisungen der Familienausgleichskassen an die Berechtigten aus.
 
@@ -105,13 +105,13 @@ Die Auszahlung der Geburtszulage bei allen anspruchsberechtigten Personen erfolg
 
 <sup>2</sup> Die den Familienausgleichskassen angeschlossenen Arbeitgebenden sind periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu prüfen.
 
-###### § 14 6. Aufsicht
+###### § 14[^11] 6. Aufsicht
 
-<sup>1</sup> Der Regierungsrat übt die Aufsicht über die Familienausgleichskassen aus. Er kann diese dem zuständigen Departement übertragen.
+<sup>1</sup> Die Verwaltungskommission der Sozialversicherungsanstalt Schwyz übt die Aufsicht über die Familienausgleichskasse Schwyz aus. Der Regierungsrat übt die Aufsicht über die anderen Familienausgleichskassen aus; er kann die Aufsicht dem zuständigen Departement oder der Verwaltungskommission der Sozialversicherungsanstalt Schwyz übertragen.
 
-<sup>2</sup> Er erlässt Bestimmungen zur Revision der Familienausgleichskassen.
+<sup>2</sup> Der Regierungsrat und die Verwaltungskommission der Sozialversicherungsanstalt Schwyz erlassen Bestimmungen zur Revision der ihrer Aufsicht unterstellten Familienausgleichskassen.
 
-<sup>3</sup> Die Familienausgleichskasse Schwyz erstattet dem Regierungsrat jährlich Bericht und unterbreitet die Jahresrechnung zur Genehmigung.
+<sup>3</sup> Die Familienausgleichskasse Schwyz erstattet der Verwaltungskommission der Sozialversicherungsanstalt Schwyz jährlich Bericht und legt die Jahresrechnung zur Genehmigung vor.
 
 ###### § 15 7. Steuerbefreiung
 
@@ -119,7 +119,7 @@ Die Familienausgleichskassen gemäss diesem Gesetz sind steuerbefreit.
 
 # V. Finanzierung
 
-###### § 16[^10] 1. Zulagen für Arbeitnehmende
+###### § 16[^12] 1. Zulagen für Arbeitnehmende
 
 <sup>1</sup> Die Zulagen für die Arbeitnehmenden werden durch die diesem Gesetz unterstellten Arbeitgebenden finanziert. Der Beitragssatz beträgt höchstens 2.5 Prozent des AHV-pflichtigen Einkommens.
 
@@ -127,7 +127,7 @@ Die Familienausgleichskassen gemäss diesem Gesetz sind steuerbefreit.
 
 <sup>3</sup> Der Kantonsrat legt auf Antrag des Regierungsrates den Beitragssatz für die Familienausgleichskasse Schwyz fest.
 
-###### § 17[^11] 2. Zulagen für Selbstständigerwerbende
+###### § 17[^13] 2. Zulagen für Selbstständigerwerbende
 
 Innerhalb einer Familienausgleichskasse wird auf das AHV-pflichtige Einkommen der Arbeitnehmenden und auf das beitragspflichtige Einkommen der Selbstständigerwerbenden der gleiche Beitragssatz erhoben.
 
@@ -147,11 +147,11 @@ Arbeitnehmende nicht beitragspflichtiger Arbeitgebender gemäss Art. 12 Abs. 3 F
 
 <sup>2</sup> Die Revisionsstelle der Familienausgleichskasse hat zu überprüfen, dass für die Durchführung des Gesetzes nur tatsächliche und angemessene Verwaltungskosten abgerechnet werden.
 
-###### § 21[^12] 6. Lastenausgleich – a) Grundsatz
+###### § 21[^14] 6. Lastenausgleich – a) Grundsatz
 
 Die im Kanton tätigen Familienausgleichskassen beteiligen sich am Lastenausgleich. Darin einbezogen werden die beitragspflichtige jährliche Lohnsumme, das beitragspflichtige Einkommen gemäss Art. 16 FamZG und die jährlich geleisteten Familienzulagen.
 
-###### § 22[^13] b) Berechnungsgrundlagen
+###### § 22[^15] b) Berechnungsgrundlagen
 
 <sup>1</sup> Für den Lastenausgleich ist das Verhältnis zwischen dem durchschnittlichen Risikosatz aller am Lastenausgleich beteiligten Familienausgleichskassen und dem individuellen Risikosatz der einzelnen Familienausgleichskasse massgebend.
 
@@ -159,17 +159,17 @@ Die im Kanton tätigen Familienausgleichskassen beteiligen sich am Lastenausglei
 
 <sup>3</sup> Der Risikosatz der einzelnen Familienausgleichskasse ergibt sich aus dem Quotienten aus den von ihr ausbezahlten Familienzulagen über der beitragspflichtigen Lohnsumme und Einkommen.
 
-###### § 23[^14] c) Verfahren
+###### § 23[^16] c) Verfahren
 
 <sup>1</sup> Weicht der individuelle Risikosatz einer Familienausgleichskasse vom durchschnittlichen Risikosatz aller Familienausgleichskassen ab, so erhält oder zahlt sie einen Ausgleich im Betrag der Differenz dieser beiden Sätze.
 
 <sup>2</sup> Die Familienausgleichskasse Schwyz rechnet mit den Familienausgleichskassen ab. Die Familienausgleichskassen haben ihr bis spätestens 31. März des folgenden Jahres die Angaben über die Lohnsummen, die beitragspflichtigen Einkommen sowie die ausbezahlten Zulagen auszuweisen.
 
-<sup>3</sup> Die Zahlungen in den Lastenausgleich sind innert 30 Tagen nach der Rechnungsstellung fällig. Nach Ablauf der Fälligkeit wird ein Verzugszins gemäss Art. 26 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^15] bzw. Art. 41bis ff. der Verordnung über die Alters- und Hinterlassenenversicherung (AHVV)[^16] in Rechnung gestellt.
+<sup>3</sup> Die Zahlungen in den Lastenausgleich sind innert 30 Tagen nach der Rechnungsstellung fällig. Nach Ablauf der Fälligkeit wird ein Verzugszins gemäss Art. 26 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^17] bzw. Art. 41bis ff. der Verordnung über die Alters- und Hinterlassenenversicherung (AHVV)[^18] in Rechnung gestellt.
 
 <sup>4</sup> Der Regierungsrat bestimmt das Verfahren.
 
-###### § 24[^17] 7. Schwankungsreserve
+###### § 24[^19] 7. Schwankungsreserve
 
 Übersteigen die Reserven der Familienausgleichskasse Schwyz 50% eines durchschnittlichen Jahresaufwandes oder sinken die Reserven auf unter 20% eines Jahresaufwandes, so schlägt der Regierungsrat dem Kantonsrat eine Senkung oder Erhöhung des Beitragssatzes vor.
 
@@ -187,28 +187,28 @@ Die Familienausgleichskassen stellen der Familienausgleichskasse Schwyz unentgel
 
 <sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, gelten sinngemäss die Bestimmungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung, insbesondere für:
 
-- - Beiträge;
-- - Rückerstattungen;
-- - Nachzahlungen;
-- - Verzugszinsen;
-- - Verrechnungen von Beitragsforderungen mit Zulagenzahlungen;
-- - Verjährungen;
-- - Meldungen der Steuerbehörden;
-- - Auskünfte und Mitwirkungspflichten;
-- - Haftung der Arbeitgebenden und Schadenersatz;
-- - Kassenzugehörigkeit;
-- - Kassenwechsel;
-- - Kassenhaftung;
-- - Schweigepflicht;
-- - Strafbestimmungen.
+- – Beiträge;
+- – Rückerstattungen;
+- – Nachzahlungen;
+- – Verzugszinsen;
+- – Verrechnungen von Beitragsforderungen mit Zulagenzahlungen;
+- – Verjährungen;
+- – Meldungen der Steuerbehörden;
+- – Auskünfte und Mitwirkungspflichten;
+- – Haftung der Arbeitgebenden und Schadenersatz;
+- – Kassenzugehörigkeit;
+- – Kassenwechsel;
+- – Kassenhaftung;
+- – Schweigepflicht;
+- – Strafbestimmungen.
 
-<sup>2</sup> Rechtskräftige Verfügungen über die Erhebung von Beiträgen sind nach den Bestimmungen der Bundesgesetzgebung über Schuldbetreibung und Konkurs[^18] vollstreckbaren gerichtlichen Urteilen gleichgestellt.
+<sup>2</sup> Rechtskräftige Verfügungen über die Erhebung von Beiträgen sind nach den Bestimmungen der Bundesgesetzgebung über Schuldbetreibung und Konkurs[^20] vollstreckbaren gerichtlichen Urteilen gleichgestellt.
 
-###### § 28[^19]
+###### § 28[^21]
 
 ###### § 29 3. Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Gesetzes wird das kantonale Gesetz über die Familienzulagen vom 17. April 2002[^20] aufgehoben.
+Mit Inkrafttreten dieses Gesetzes wird das kantonale Gesetz über die Familienzulagen vom 17. April 2002[^22] aufgehoben.
 
 ###### § 30 4. Übergangsbestimmungen
 
@@ -218,7 +218,7 @@ Mit Inkrafttreten dieses Gesetzes wird das kantonale Gesetz über die Familienzu
 
 <sup>3</sup> Der Reservefonds der Familienausgleichskasse Schwyz mit Stand vom 31. Dezember 2008 wird per 1. Januar 2009 in die Eingangsbilanz nach diesem Gesetz übertragen.
 
-###### § 30a[^21] Übergangsbestimmung zur Änderung vom 28. Juni 2012
+###### § 30a[^23] Übergangsbestimmung zur Änderung vom 28. Juni 2012
 
 <sup>1</sup> Leistungen, welche die Zeit vor Inkrafttreten dieses Gesetzes betreffen, werden nach bisherigem Recht nachbezahlt oder zurückgefordert.
 
@@ -228,34 +228,36 @@ Mit Inkrafttreten dieses Gesetzes wird das kantonale Gesetz über die Familienzu
 
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-###### § 32[^22] 6. Referendum, Inkrafttreten
+###### § 32[^24] 6. Referendum, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Es tritt am 1. Januar 2009 in Kraft.[^23]
+<sup>3</sup> Es tritt am 1. Januar 2009 in Kraft.[^25]
 
-[^1]: GS 22-18 mit Änderungen vom 28. Juni 2012 (GS 23-46), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ah) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 22-18 mit Änderungen vom 28. Juni 2012 (GS 23-46), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ah), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 21. Mai 2025 (Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung, GS 27-67e).
 [^2]: Angenommen in der Volksabstimmung vom 28. September 2008 mit 24 266 Ja gegen 6114 Nein (Abl 2008 2036); Änderungen vom 28. Juni 2012 in der Volksabstimmung vom 23. September 2012 mit 31 494 Ja gegen 12 152 Nein (Abl 2012 2261).
 [^3]: SR 836.2.
 [^4]: Bst. b und c in der Fassung vom, Bst. d aufgehoben am 28. Juni 2012.
 [^5]: Fassung vom 28. Juni 2012.
 [^6]: Abs. 2 in der Fassung vom 28. Juni 2012.
 [^7]: Fassung vom 28. Juni 2012.
-[^8]: SRSZ 362.100.
-[^9]: Überschrift und Abs. 1 in der Fassung vom 28. Juni 2012.
-[^10]: Abs. 3 in der Fassung vom 28. Juni 2012.
-[^11]: Fassung vom und Abs. 2, 3 aufgehoben am 28. Juni 2012.
-[^12]: Fassung vom 28. Juni 2012.
-[^13]: Abs. 2 und 3 in der Fassung vom 28. Juni 2012.
-[^14]: Abs. 2 in der Fassung vom 28. Juni 2012.
-[^15]: SR 830.1.
-[^16]: SR 831.101.
-[^17]: Fassung vom 28. Juni 2012.
-[^18]: SR 281.1.
-[^19]: Aufgehoben am 25. September 2013.
-[^20]: GS 20-297.
-[^21]: Neu eingefügt am 28. Juni 2012.
-[^22]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
-[^23]: Abl 2008 1450; Änderungen vom 28. Juni 2012 am 1. Januar 2013 (Abl 2012 1765), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^8]: Abs. 1 in der Fassung vom 21. Mai 2025.
+[^9]: SRSZ 362.100.
+[^10]: Überschrift und Abs. 1 in der Fassung vom 28. Juni 2012.
+[^11]: Abs. 1 bis 3 in der Fassung vom 21. Mai 2025.
+[^12]: Abs. 3 in der Fassung vom 28. Juni 2012.
+[^13]: Fassung vom und Abs. 2, 3 aufgehoben am 28. Juni 2012.
+[^14]: Fassung vom 28. Juni 2012.
+[^15]: Abs. 2 und 3 in der Fassung vom 28. Juni 2012.
+[^16]: Abs. 2 in der Fassung vom 28. Juni 2012.
+[^17]: SR 830.1.
+[^18]: SR 831.101.
+[^19]: Fassung vom 28. Juni 2012.
+[^20]: SR 281.1.
+[^21]: Aufgehoben am 25. September 2013.
+[^22]: GS 20-297.
+[^23]: Neu eingefügt am 28. Juni 2012.
+[^24]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 17. Dezember 2013.
+[^25]: Abl 2008 1450; Änderungen vom 28. Juni 2012 am 1. Januar 2013 (Abl 2012 1765), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Mai 2025 am 1. Januar 2026 (Abl 2025 2274) in Kraft getreten.
