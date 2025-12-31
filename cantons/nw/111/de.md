@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "111"
 title: "Verfassung des Kantons Nidwalden"
 lang: "de"
-version: "2023-03-13"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/111/versions/1270/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/111/versions/1430/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13358"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Nidwalden
 
-vom 10.10.1965 (Stand 13.03.2023)
+vom 10.10.1965 (Stand 01.01.2026)
 
 IM NAMEN GOTTES DES ALLMÄCHTIGEN
 
@@ -360,7 +360,7 @@ in der Absicht, Freiheit und Recht zu schützen, die Wohlfahrt aller zu fördern
 
 <sup>1</sup> Die Aktivbürgerinnen und Aktivbürger üben ihr Stimm- und Wahlrecht in den Politischen Gemeinden aus.
 
-<sup>2</sup> Sie können ihre Stimme persönlich an der Urne oder brieflich abgeben.
+<sup>2</sup> … \*
 
 ###### Art. 51 \* Wahlen
 
@@ -631,7 +631,7 @@ in der Absicht, Freiheit und Recht zu schützen, die Wohlfahrt aller zu fördern
 
 <sup>2</sup> Sie sind im Rahmen der Gesetzgebung befugt:
 
-- 1. die eigene Organisation frei zu bestimmen und ihre Behörden, Beamten und Angestellten selbst zu wählen;
+- 1. \* die eigene Organisation frei zu bestimmen und ihre Behörden sowie Mitarbeitenden selbst zu wählen;
 - 2. die in ihren Wirkungsbereich fallenden Aufgaben nach freiem Ermessen zu erfüllen.
 
 ###### Art. 72 \* Zusammenwirken mit andern Gemeinden
@@ -654,7 +654,7 @@ in der Absicht, Freiheit und Recht zu schützen, die Wohlfahrt aller zu fördern
 
 <sup>1</sup> Die Gemeindeversammlung ist jährlich mindestens zweimal einzuberufen.
 
-<sup>2</sup> Ausserordentliche Gemeindeversammlungen sind einzuberufen, wenn es der administrative Rat beschliesst, oder wenn es ein Zwanzigstel der Stimmberechtigten unter Nennung der zu behandelnden Gegenstände schriftlich verlangt; im letzten Fall hat die Gemeindeversammlung binnen dreier Monaten stattzufinden.
+<sup>2</sup> Ausserordentliche Gemeindeversammlungen sind einzuberufen, wenn es der administrative Rat beschliesst, oder wenn es ein Zwanzigstel der Stimmberechtigten unter Nennung der zu behandelnden Gegenstände schriftlich verlangt; im letzten Fall hat die Gemeindeversammlung binnen vier Monaten stattzufinden. \*
 
 <sup>3</sup> Die Verhandlungen leitet die Präsidentin beziehungsweise der Präsident oder die Vizepräsidentin oder der Vizepräsident oder das in der Wahl nächstfolgende Mitglied des administrativen Rates.
 
@@ -662,28 +662,26 @@ in der Absicht, Freiheit und Recht zu schützen, die Wohlfahrt aller zu fördern
 
 <sup>1</sup> In die Zuständigkeit der Gemeindeversammlung fallen:
 
-- 1. der Erlass von Verordnungen und Reglementen, soweit hiezu nicht durch die Gesetzgebung oder durch Beschluss der Gemeindeversammlung der administrative Rat zuständig erklärt wird;
-- 2. die Wahl der Behörden und der nach Massgabe der Gesetzgebung von der Gemeindeversammlung zu wählenden Beamten; es steht den Gemeinden frei, die Wahl für die administrativen Räte und die Rechnungsrevisoren so festzulegen, dass alle zwei Jahre die Hälfte der Mandatsinhaber zu wählen ist;
-- 3. die Festsetzung des Gemeindesteueransatzes;
+- 1. \* der Erlass der Gemeindeordnung und der Reglemente;
+- 2. \* die Wahl der Behörden und der gemäss der Gesetzgebung von der Gemeindeversammlung zu wählenden Mitarbeitenden; es steht den Gemeinden frei, die Wahl für den administrativen Rat und die für die Rechnungsrevision zuständige Kommission so festzulegen, dass alle zwei Jahre die Hälfte der Mitglieder zu wählen ist;
+- 3. \* die Festsetzung des Gemeindesteuerfusses;
 - 4. \* die Beschlüsse über Ausgaben und finanzielle Verfügungen, welche die Finanzkompetenzen des administrativen Rates übersteigen;
-- 5. \* die Festsetzung des jährlichen Voranschlages;
+- 5. \* die Festsetzung des jährlichen Budgets;
 - 6. die Genehmigung der Gemeinderechnung.
 
-###### Art. 77 Fakultative Abstimmung
-
-<sup>1</sup> Der Gemeindeversammlung sind die vom administrativen Rat erlassenen oder abgeänderten Verordnungen und Reglemente zu unterbreiten, wenn es binnen zweier Monaten seit der Veröffentlichung des Erlasses von einem Zwanzigstel der Stimmberechtigten verlangt wird. \*
-
-<sup>2</sup> Die Abstimmung ist an der nächsten Gemeindeversammlung durchzuführen.
+###### Art. 77 \* …
 
 ###### Art. 78 Antragsrecht
 
 <sup>1</sup> Anträge können als allgemeine Anregung oder als ausgearbeitete Vorlage eingereicht werden; wird eine allgemeine Anregung zum Beschluss erhoben, ist der Gemeindeversammlung binnen Jahresfrist die ausgearbeitete Vorlage zu unterbreiten.
 
+<sup>1a</sup> Das Gesetz kann die Verlängerung dieser Frist vorsehen. \*
+
 <sup>2</sup> Die Anträge dürfen sich nur auf einen einzigen Gegenstand beziehen und müssen eine Begründung enthalten.
 
 <sup>3</sup> Anträge können stellen:
 
-- 1. \* jeder Aktivbürger, jede Kommission und der administrative Rat der zuständigen Gemeinde;
+- 1. \* jede Aktivbürgerin und jeder Aktivbürger, jede Kommission und der administrative Rat der zuständigen Gemeinde;
 - 2. juristische Personen des privaten und öffentlichen Rechts, die in der Gemeinde ihren Sitz haben, sofern es sich um einen Finanzbeschluss zugunsten eines gemeinnützigen oder genossenschaftlichen Zwecks handelt.
 
 <sup>4</sup> Die Anträge dürfen nichts enthalten, was dem Bundesrecht oder dem kantonalen Recht widerspricht.
@@ -702,16 +700,13 @@ in der Absicht, Freiheit und Recht zu schützen, die Wohlfahrt aller zu fördern
 
 <sup>1</sup> Der administrative Rat (Gemeinderat, Schulrat, Kirchenrat oder Kapellrat) besteht aus drei bis elf Mitgliedern.
 
-<sup>2</sup> Aus dessen Mitte wählt die Gemeindeversammlung auf eine Amtsdauer von zwei Jahren den Präsidenten und den Vizepräsidenten.
+<sup>2</sup> Aus dessen Mitte wählt die Gemeindeversammlung das Präsidium und das Vizepräsidium. Das Gesetz regelt die Amtsdauer. \*
 
 <sup>3</sup> Es steht dem administrativen Rat im Rahmen der Gesetzgebung zu, den Aufgabenbereich seiner Mitglieder zu umschreiben sowie Kommissionen zu bilden.
 
 ###### Art. 82 Verordnungsbefugnisse
 
-<sup>1</sup> Der administrative Rat erlässt unter Vorbehalt von Art. 77:
-
-- 1. Verordnungen und Reglemente, zu denen er durch die Gesetzgebung oder durch Beschluss der Gemeindeversammlung zuständig erklärt wird;
-- 2. Reglemente in nebengeordneten Fragen im Rahmen von Art. 83 Ziffer 7.
+<sup>1</sup> Der administrative Rat erlässt Verordnungen, zu denen er durch die Gesetzgebung zuständig erklärt wird. \*
 
 ###### Art. 83 Verwaltungsbefugnisse
 
@@ -722,12 +717,12 @@ in der Absicht, Freiheit und Recht zu schützen, die Wohlfahrt aller zu fördern
 - 1. das Protokoll der Gemeindeversammlung zu genehmigen;
 - 2. die Gesetze, Verordnungen und Reglemente zu vollziehen;
 - 3. die Beschlüsse und Entscheidungen der kantonalen Behörden und der Gemeindeversammlung zu vollziehen, soweit diese Befugnis nicht besondern Organen vorbehalten ist;
-- 4. die Beamten und die Angestellten zu wählen, soweit deren Wahl nicht durch die Gesetzgebung einer andern Instanz übertragen ist;
+- 4. \* die Mitarbeitenden zu wählen, soweit deren Wahl nicht durch die Gesetzgebung einer anderen Instanz übertragen ist;
 - 5. über die verfassungsmässige Zulässigkeit der Anträge an die Gemeindeversammlung gemäss Art. 78 Abs. 4 zu entscheiden;
 - 6. Vernehmlassungen zu erstatten, zu denen der Kanton die Gemeinde auffordert;
 - 7. \* im Rahmen der in der Gesetzgebung der Gemeinde umschriebenen Finanzkompetenzen frei bestimmbare einmalige Ausgaben und jährlich wiederkehrende Ausgaben zu beschliessen, ferner Ausgaben, die der Gemeinde durch die Gesetzgebung verbindlich vorgeschrieben oder für welche durch die Gesetzgebung oder den Beschluss der Gemeindeversammlung dem administrativen Rat weitergehende Vollmachten übertragen sind;
 - 8. das Gemeindevermögen zu verwalten und im Rahmen von Ziffer 7 darüber zu verfügen;
-- 9. Ausgaben für den Unterhalt der im Besitz der Gemeinde stehenden Gebäude und Anlagen ohne Rücksicht auf Ziffer 7 zu beschliessen;
+- 9. \* …
 - 10. alle weitern durch die Gesetzgebung ihm übertragenen Aufgaben zu erfüllen.
 
 ### 4.3.2 Gemeindearten
@@ -962,6 +957,22 @@ A 1965, 1083
 | 02.05.2010 | 02.05.2010 | Art. 100 | aufgehoben | A 2009, 2232, A 2010, 826 |
 | 02.05.2010 | 02.05.2010 | Art. 106 | totalrevidiert | A 2009, 2232, A 2010, 826 |
 | 12.03.2023 | 13.03.2023 | Art. 21a | eingefügt | 2023-014 |
+| 22.09.2024 | 01.01.2026 | Art. 50 Abs. 2 | aufgehoben | 2025-051 |
+| 22.09.2024 | 01.01.2026 | Art. 71 Abs. 2, 1. | geändert | 2025-051 |
+| 22.09.2024 | 01.01.2026 | Art. 75 Abs. 2 | geändert | 2025-051 |
+| 22.09.2024 | 01.01.2026 | Art. 76 Abs. 1, 1. | geändert | 2025-051 |
+| 22.09.2024 | 01.01.2026 | Art. 76 Abs. 1, 2. | geändert | 2025-051 |
+| 22.09.2024 | 01.01.2026 | Art. 76 Abs. 1, 3. | geändert | 2025-051 |
+| 22.09.2024 | 01.01.2026 | Art. 76 Abs. 1, 5. | geändert | 2025-051 |
+| 22.09.2024 | 01.01.2026 | Art. 77 | aufgehoben | 2025-051 |
+| 22.09.2024 | 01.01.2026 | Art. 78 Abs. 1a | eingefügt | 2025-051 |
+| 22.09.2024 | 01.01.2026 | Art. 78 Abs. 3, 1. | geändert | 2025-051 |
+| 22.09.2024 | 01.01.2026 | Art. 81 Abs. 2 | geändert | 2025-051 |
+| 22.09.2024 | 01.01.2026 | Art. 82 Abs. 1 | geändert | 2025-051 |
+| 22.09.2024 | 01.01.2026 | Art. 82 Abs. 1, 1. | aufgehoben | 2025-051 |
+| 22.09.2024 | 01.01.2026 | Art. 82 Abs. 1, 2. | aufgehoben | 2025-051 |
+| 22.09.2024 | 01.01.2026 | Art. 83 Abs. 2, 4. | geändert | 2025-051 |
+| 22.09.2024 | 01.01.2026 | Art. 83 Abs. 2, 9. | aufgehoben | 2025-051 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -984,6 +995,7 @@ A 1965, 1083
 | Art. 49a | 28.04.1974 | 28.04.1974 | eingefügt | A 1974, 854 |
 | Titel 4.2.1 | 01.12.1996 | 01.12.1996 | geändert | A 1996, 889, 2293 |
 | Art. 50 | 01.12.1996 | 01.12.1996 | totalrevidiert | A 1996, 889, 2293 |
+| Art. 50 Abs. 2 | 22.09.2024 | 01.01.2026 | aufgehoben | 2025-051 |
 | Art. 51 | 01.12.1996 | 01.12.1996 | totalrevidiert | A 1996, 889, 2293 |
 | Art. 51 Abs. 1, 4. | 28.11.1999 | 28.11.1999 | aufgehoben | A 1999, 923, 1746 |
 | Art. 51 Abs. 2 | 28.11.1999 | 28.11.1999 | aufgehoben | A 1999, 923, 1746 |
@@ -1024,13 +1036,28 @@ A 1965, 1083
 | Art. 68 | 02.05.2010 | 22.03.2011 | totalrevidiert | A 2009, 2232, A 2010, 826 |
 | Art. 69 Abs. 2, 5. | 01.12.1996 | 01.12.1996 | geändert | A 1996, 889, 2293 |
 | Art. 69a | 02.05.2010 | 02.05.2010 | totalrevidiert | A 2009, 2232, A 2010, 826 |
+| Art. 71 Abs. 2, 1. | 22.09.2024 | 01.01.2026 | geändert | 2025-051 |
 | Art. 72 | 26.04.1992 | 26.04.1992 | totalrevidiert | A 1992, 681 |
 | Art. 75 | 07.06.1998 | 07.06.1998 | totalrevidiert | A 1997, 2102, A 1998, 973 |
+| Art. 75 Abs. 2 | 22.09.2024 | 01.01.2026 | geändert | 2025-051 |
+| Art. 76 Abs. 1, 1. | 22.09.2024 | 01.01.2026 | geändert | 2025-051 |
+| Art. 76 Abs. 1, 2. | 22.09.2024 | 01.01.2026 | geändert | 2025-051 |
+| Art. 76 Abs. 1, 3. | 22.09.2024 | 01.01.2026 | geändert | 2025-051 |
 | Art. 76 Abs. 1, 4. | 28.04.1974 | 28.04.1974 | geändert | A 1974, 854 |
 | Art. 76 Abs. 1, 5. | 28.04.1974 | 28.04.1974 | geändert | A 1974, 854 |
+| Art. 76 Abs. 1, 5. | 22.09.2024 | 01.01.2026 | geändert | 2025-051 |
+| Art. 77 | 22.09.2024 | 01.01.2026 | aufgehoben | 2025-051 |
 | Art. 77 Abs. 1 | 07.06.1998 | 07.06.1998 | geändert | A 1997, 2102, A 1998, 973 |
+| Art. 78 Abs. 1a | 22.09.2024 | 01.01.2026 | eingefügt | 2025-051 |
 | Art. 78 Abs. 3, 1. | 28.04.1974 | 28.04.1974 | geändert | A 1974, 854 |
+| Art. 78 Abs. 3, 1. | 22.09.2024 | 01.01.2026 | geändert | 2025-051 |
+| Art. 81 Abs. 2 | 22.09.2024 | 01.01.2026 | geändert | 2025-051 |
+| Art. 82 Abs. 1 | 22.09.2024 | 01.01.2026 | geändert | 2025-051 |
+| Art. 82 Abs. 1, 1. | 22.09.2024 | 01.01.2026 | aufgehoben | 2025-051 |
+| Art. 82 Abs. 1, 2. | 22.09.2024 | 01.01.2026 | aufgehoben | 2025-051 |
+| Art. 83 Abs. 2, 4. | 22.09.2024 | 01.01.2026 | geändert | 2025-051 |
 | Art. 83 Abs. 2, 7. | 28.04.1974 | 28.04.1974 | geändert | A 1974, 854 |
+| Art. 83 Abs. 2, 9. | 22.09.2024 | 01.01.2026 | aufgehoben | 2025-051 |
 | Art. 84 | 01.12.1996 | 01.12.1996 | totalrevidiert | A 1996, 889, 2293 |
 | Art. 86 Abs. 2 | 26.04.1992 | 26.04.1992 | geändert | A 1992, 681 |
 | Art. 87 | 26.04.1992 | 26.04.1992 | aufgehoben | A 1992, 681 |
