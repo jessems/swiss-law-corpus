@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/164"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui materiali e gli oggetti destinati a entrare in contatto con le derrate alimentari (Ordinanza sui materiali e gli oggetti)"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2017-164-20250701-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2017-164-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI<br>sui materiali e gli oggetti destinati a entrare in contatto
 
 (Ordinanza sui materiali e gli oggetti)
 
-del 16 dicembre 2016 (Stato 1° luglio 2025)
+del 16 dicembre 2016 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -531,11 +531,7 @@ Le autorizzazioni di cui all’articolo 10 dell’ordinanza del DFI del 23 novem
 
 <sup>3</sup> La disposizione transitoria relativa all’uso del bisfenolo A conformemente all’allegato 2 per la fabbricazione di biberon in policarbonato è valida per un anno dallʼentrata in vigore della presente ordinanza.
 
-###### Art. 43a[^35] Disposizioni transitorie della modifica del 23 ottobre 2019
-
-<sup>1</sup> I materiali e gli oggetti non conformi ai requisiti dell’allegato 13 numero 2 della modifica del 23 ottobre 2019 possono essere importati, fabbricati, caratterizzati e consegnati ai consumatori secondo il diritto anteriore fino al 31 maggio 2020.
-
-<sup>2</sup> Gli materiali e oggetti non conformi agli altri requisiti della modifica del 23 ottobre 2019 possono essere importati, fabbricati e caratterizzati secondo il diritto anteriore fino al 30 novembre 2020. Possono essere consegnati ai consumatori fino a esaurimento delle scorte.
+###### Art. 43a[^35]
 
 ###### Art. 43b[^36] Disposizione transitoria della modifica dell’8 dicembre 2023
 
@@ -555,6 +551,10 @@ Le autorizzazioni di cui all’articolo 10 dell’ordinanza del DFI del 23 novem
 
 <sup>5</sup> In deroga al capoverso 4, i materiali e gli oggetti finiti a uso ripetuto utilizzati come apparecchiature professionali di produzione alimentare e non conformi ai requisiti del numero 136 nella tabella 1 dell’allegato 2, degli allegati 13 numero 2 o 14 secondo la modifica del 2 giugno 2025 possono ancora essere importati, fabbricati, caratterizzati e immessi sul mercato secondo il diritto anteriore fino al 20 gennaio 2028. I predetti materiali e oggetti possono essere immessi sul mercato fino al 20 gennaio 2029.
 
+###### Art. 43d[^41] Disposizioni transitorie relative alla modifica del 26 novembre 2025
+
+I materiali e gli oggetti non conformi alla modifica del 26 novembre 2025 possono ancora essere importati, fabbricati, caratterizzati e consegnati ai consumatori secondo il diritto anteriore fino al 1° gennaio 2027.
+
 ###### Art. 44 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2017.
@@ -571,7 +571,7 @@ Allegato 2
 
 (art. 11 cpv. 1, 2 lett. d e g nonché 4, 13 cpv. 1 e 2 lett. a e b, <br>14 cpv. 1 lett. b, 24 cpv. 3, 32 cpv. 1, 35 lett. a e 43 cpv. 3)
 
-# Elenco delle sostanze ammesse per la produzione di strati <br>di plastica di materiali e oggetti di plastica, requisiti in merito[^41]
+# Elenco delle sostanze ammesse per la produzione di strati <br>di plastica di materiali e oggetti di plastica, requisiti in merito[^42]
 
 Allegato 3
 
@@ -586,11 +586,12 @@ La dichiarazione di conformità di cui all’articolo 15 capoverso 2 deve conten
 - c. l’identità dei materiali e degli oggetti, dei prodotti in una fase intermedia della fabbricazione o delle sostanze destinate alla fabbricazione di detti materiali e oggetti;
 - d. la data della dichiarazione;
 - e. la conferma che i materiali e gli oggetti di plastica, i prodotti in una fase intermedia della fabbricazione o le sostanze sopraccitate soddisfano le prescrizioni legali pertinenti;
-- f.
-  informazioni adeguate circa le sostanze impiegate o i prodotti di degradazione per i quali l’allegato 2 stabilisce restrizioni e/o specifiche, così da consentire alle persone responsabili a valle di rispettare l’ordinanza; nella fase intermedia della fabbricazione queste informazioni comprendono il nome e la quantità delle sostanze contenute nella sostanza intermedia:
-  - 1. per le quali si applicano le restrizioni di cui all’allegato 2, o
-  - 2. la cui genotossicità non è stata esclusa e che derivano dall’uso previsto in una fase della fabbricazione di tale materiale intermedio e potrebbero essere presenti in una quantità tale da far prevedere una migrazione dal materiale finito superiore allo 0,00015 mg/kg della derrata alimentare o del simulante alimentare;
-- g. informazioni adeguate circa le sostanze soggette a restrizioni nelle derrate alimentari, ottenute da dati sperimentali o da calcoli teorici sui rispettivi livelli di migrazione specifica e, allʼoccorrenza, criteri di purezza secondo l’OAdd[^42], così da consentire agli utilizzatori di detti materiali od oggetti di rispettare le disposizioni pertinenti applicabili alle derrate alimentari;
+- f. informazioni adeguate così da consentire alle persone responsabili a valle di rispettare la presente ordinanza circa le sostanze impiegate per le quali l’allegato 2 prevede limitazioni e/o specifiche, incluse informazioni adeguate sulla presenza di sostanze aggiunte non intenzionalmente, se sono presenti in una quantità che potrebbe portare a una non conformità con l’articolo 49 ODerr per un materiale finito;
+-
+  nella fase intermedia della fabbricazione queste informazioni comprendono il nome e la quantità delle sostanze contenute nella sostanza intermedia:
+  - 1. per le quali si applicano le restrizioni e/o le specifiche di cui all’allegato 2 numeri 2.3.1 e 2.3.2, o
+  - 2. la cui genotossicità non è stata esclusa e che derivano dall’uso previsto in una fase della fabbricazione di tale materiale intermedio e potrebbero essere presenti in una quantità tale da far prevedere una singola migrazione dal materiale o dell’oggetto di plastica finito superiore allo 0,00015 mg/kg della derrata alimentare;
+- g. informazioni adeguate circa le sostanze soggette a restrizioni nelle derrate alimentari, ottenute da dati sperimentali o da calcoli teorici sui rispettivi livelli di migrazione specifica e, allʼoccorrenza, criteri di purezza secondo l’OAdd[^43], così da consentire agli utilizzatori di detti materiali od oggetti di rispettare le disposizioni pertinenti applicabili alle derrate alimentari;
 - h.
   le specifiche relative all’uso del materiale o dell’oggetto, quali:
   - 1. i tipi di derrate alimentari con cui è destinato a entrare in contatto,
@@ -816,7 +817,7 @@ In deroga al paragrafo 1, il valore della migrazione è espresso in mg/kg sulla 
 - c. fogli e pellicole non ancora a contatto con derrate alimentari;
 - d. fogli e pellicole contenenti quantità inferiori a 500 ml o g o superiori a 10 l.
 
-Il paragrafo 2 non si applica ai materiali e agli oggetti di materia plastica destinati a entrare in contatto o già a contatto con derrate alimentari per lattanti e bambini nella prima infanzia ai sensi dell’ordinanza del DFI del 16 dicembre 2016[^43] sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali.
+Il paragrafo 2 non si applica ai materiali e agli oggetti di materia plastica destinati a entrare in contatto o già a contatto con derrate alimentari per lattanti e bambini nella prima infanzia ai sensi dell’ordinanza del DFI del 16 dicembre 2016[^44] sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali.
 
 In deroga al paragrafo 1, per coperchi, guarnizioni, tappi e altri dispositivi di chiusura il valore di migrazione specifica è espresso in:
 
@@ -894,11 +895,11 @@ Tabella 5 Prove sostitutive per la prova OM7 con il simulante D2
 
 ##### 2.3.3.1 Materiali e oggetti monouso
 
-Al termine del tempo di contatto prescritto, per verificare la conformità è analizzata la migrazione globale nel simulante alimentare secondo un metodo analitico conforme alle prescrizioni all’articolo 34 del regolamento (UE) 2017/625[^44].
+Al termine del tempo di contatto prescritto, per verificare la conformità è analizzata la migrazione globale nel simulante alimentare secondo un metodo analitico conforme alle prescrizioni all’articolo 34 del regolamento (UE) 2017/625[^45].
 
 ##### 2.3.3.2 Materiali e oggetti a uso ripetuto
 
-La prova di migrazione globale applicabile è effettuata tre volte su un unico campione, utilizzando ogni volta un’altra porzione del simulante alimentare. La migrazione va determinata secondo un metodo analitico conforme alle prescrizioni di cui all’articolo 34 del regolamento (CE) 2017/625[^45]. La migrazione globale nella seconda prova deve essere inferiore rispetto alla prima prova e la migrazione globale nella terza prova deve essere inferiore rispetto alla seconda prova. La conformità al limite di migrazione globale viene verificata in base al livello della migrazione globale riscontrato nella terza prova.
+La prova di migrazione globale applicabile è effettuata tre volte su un unico campione, utilizzando ogni volta un’altra porzione del simulante alimentare. La migrazione va determinata secondo un metodo analitico conforme alle prescrizioni di cui all’articolo 34 del regolamento (CE) 2017/625[^46]. La migrazione globale nella seconda prova deve essere inferiore rispetto alla prima prova e la migrazione globale nella terza prova deve essere inferiore rispetto alla seconda prova. La conformità al limite di migrazione globale viene verificata in base al livello della migrazione globale riscontrato nella terza prova.
 
 Se è tecnicamente impossibile sottoporre a prova lo stesso campione per tre volte, ad esempio in caso di prove in olio vegetale, la prova di migrazione globale può essere effettuata utilizzando campioni diversi per tre diversi periodi di durata corrispondenti a uno, due e tre volte il tempo di contatto applicabile. La differenza tra i risultati della terza e della seconda prova sono considerati rappresentativi della migrazione globale. La conformità è verificata in base a tale differenza, che non deve superare il limite di migrazione globale. Inoltre la differenza tra i risultati della seconda e della terza prova deve essere inferiore al primo risultato e la differenza tra i risultati della terza e della seconda prova deve essere inferiore alla differenza tra i risultati della seconda e della prima prova.
 
@@ -930,7 +931,7 @@ La derrata alimentare è trattata conformemente alle istruzioni di cottura indic
 
 ##### 2.4.1.3 Analisi delle sostanze migrate
 
-La migrazione specifica è analizzata nelle derrate alimentari secondo un metodo analitico conforme alle disposizioni dell’articolo 46 dell’ordinanza del 16 dicembre 2016[^46] sull’esecuzione della legislazione sulle derrate alimentari (OELDerr).
+La migrazione specifica è analizzata nelle derrate alimentari secondo un metodo analitico conforme alle disposizioni dell’articolo 46 dell’ordinanza del 16 dicembre 2016[^47] sull’esecuzione della legislazione sulle derrate alimentari (OELDerr).
 
 ##### 2.4.1.4 Considerazione di sostanze provenienti da altre fonti
 
@@ -1039,7 +1040,7 @@ La conformità del materiale o dell’oggetto deve essere verificata in base al 
 
 Tuttavia, in presenza di una prova scientifica irrefutabile che il livello di migrazione diminuisce nella seconda e nella terza prova e se nella prima prova non vengono superati i limiti di migrazione, non sono necessarie altre prove.
 
-In deroga alle disposizioni di cui sopra, un materiale o un oggetto non può in nessun caso essere considerato conforme alla presente ordinanza se nella prima prova viene rilevata una sostanza per il quale il limite di migrazione specifica è fissato come non riscontrabile nell’allegato 2 tabella 1, colonna 8 o nella tabella 2, colonna 4 oppure che non è elencata nella tabella 1 e viene utilizzata dietro una barriera funzionale in plastica secondo l’articolo 14 capoversi 1 e 2 e non dovrebbe migrare in quantità rilevabili.
+In deroga alle disposizioni di cui sopra, un materiale o un oggetto non può in nessun caso essere considerato conforme alla presente ordinanza se nella prima prova viene rilevata una sostanza per la quale il limite di migrazione specifica è fissato come non riscontrabile.
 
 ##### 2.4.2.1.7Analisi delle sostanze che migrano
 
@@ -1281,7 +1282,7 @@ Allegato 8
 | c. utensili per la cottura e il forno nonché contenitori per imballaggio e conservazione il cui volume di riempimento è superiore a tre litri: | piombo cadmio | 1,5 mg/l 0,1 mg/l |
 
 - 2. Se un oggetto si compone di recipiente e coperchio, entrambi sono esaminati alle stesse condizioni. La somma dei due valori di rilascio per il piombo e per il cadmio si riferisce alla superficie (cpv. 1 lett. a) o al volume (cpv. 1 lett. b e c) del solo recipiente. Per la valutazione si applicano i valori limite in mg/dm<sup>2</sup> o in mg/l fissati al capoverso 1 per il recipiente corrispondente.
-- 3. La misurazione della cessione di piombo e di cadmio e i metodi di analisi da utilizzare si basano sugli allegati I e II della direttiva 84/500/CEE[^47].
+- 3. La misurazione della cessione di piombo e di cadmio e i metodi di analisi da utilizzare si basano sugli allegati I e II della direttiva 84/500/CEE[^48].
 
 Allegato 8a
 
@@ -1302,13 +1303,13 @@ Allegato 9
 
 (art. 32 cpv. 1 e 2)
 
-# Elenco delle sostanze ammesse nella fabbricazione di materiali e oggetti di silicone e requisiti in merito[^48]
+# Elenco delle sostanze ammesse nella fabbricazione di materiali e oggetti di silicone e requisiti in merito[^49]
 
 Allegato 10
 
 (art. 35 lett. a e b)
 
-# Elenco delle sostanze autorizzate per la fabbricazione degli inchiostri per imballaggi e requisiti in merito[^49]
+# Elenco delle sostanze autorizzate per la fabbricazione degli inchiostri per imballaggi e requisiti in merito[^50]
 
 Allegato 11
 
@@ -1379,7 +1380,7 @@ Allegato 13
 
 ## 2 Bisfenolo A
 
-- 2.1 Sono vietati l’utilizzo del 2,2-bis(4-idrossifenil)propano (BPA, n. CAS 80-05-7) e dei suoi sali nella fabbricazione di vernici e rivestimenti e l’immissione sul mercato di materiali e oggetti verniciati o rivestiti le cui vernici o i cui rivestimenti sono stati fabbricati utilizzando BPA.
+- 2.1 Il 2,2-bis(4-idrossifenil)propano (BPA, CAS-Nr. 80‑05‑7) e i suoi sali possono essere utilizzati soltanto conformemente alle disposizioni dell’articolo 3 paragrafo 2 e dell’allegato II del regolamento (UE) 2024/3190[^51].
 - 2.2 In deroga al numero 2.1, il BPA può essere utilizzato come monomero o sostanza di partenza nella fabbricazione di resine epossidiche liquide da applicare su materiali o su oggetti autoportanti di capacità superiore a 1000 litri. La migrazione nelle derrate alimentari non deve essere rilevabile. Il limite di rilevazione è fissato a 1 μg/kg di derrate alimentari. Gli oggetti finiti destinati a venire a contatto con le derrate alimentari devono essere puliti e lavati prima di venire a contatto per la prima volta con le derrate alimentari.
 - 2.3 Per verificare che un materiale o un oggetto non contenga BPA, occorre utilizzare un metodo di estrazione. Il limite di rilevazione del metodo deve essere pari a 1 μg/kg.
 
@@ -1393,8 +1394,8 @@ Allegato 13
 | X si riferisce a qualsiasi gruppo ponte che separa i due anelli fenili mediante un unico atomo, ma l’atomo può avere uno o più sostituenti. Le sostanze da R<sub>1</sub> a R<sub>10</sub> si riferiscono a qualsiasi sostituente. Almeno uno dei sostituenti non è un atomo di idrogeno. |  |
 
 - 3.2 I rivestimenti e le vernici di materiali e oggetti fabbricati utilizzando un altro bisfenolo o un derivato di un bisfenolo non possono contenere residui di 2,2-bis(4-idrossifenil)propano (BPA, n. CAS 80-05-7).
-- 3.3 Un bisfenolo pericoloso o un derivato pericoloso di un bisfenolo è un bisfenolo o un derivato di un bisfenolo classificato in modo armonizzato come «mutageno» , «cancerogeno» o «tossico per la riproduzione» di categoria 1A o 1B ai sensi dell’allegato 2 numero 1 OPChim[^50] oppure come «interferente endocrino per la salute umana» di categoria 1 (sostanza CMRED).
-- 3.4 Sono vietati l’utilizzo di bisfenoli pericolosi diversi dal BPA o di derivati pericolosi di bisfenoli nella fabbricazione di vernici e rivestimenti e l’immissione sul mercato di materiali e oggetti verniciati o rivestiti le cui vernici o i cui rivestimenti sono stati fabbricati utilizzando bisfenoli pericolosi diversi dal BPA o derivati pericolosi di bisfenoli.
+- 3.3 Un bisfenolo pericoloso o un derivato pericoloso di un bisfenolo è un bisfenolo o un derivato di un bisfenolo classificato in modo armonizzato come «mutageno» , «cancerogeno» o «tossico per la riproduzione» di categoria 1A o 1B ai sensi dell’allegato 2 numero 1 OPChim[^52] oppure come «interferente endocrino per la salute umana» di categoria 1 (sostanza CMRED).
+- 3.4 I bisfenoli pericolosi diversi dal BPA o di derivati pericolosi di bisfenoli possono essere utilizzati soltanto conformemente alle disposizioni dell’articolo 5 paragrafi 2 e 3 e dell’allegato II del regolamento (UE) 2024/3190[^53].
 - 3.5 Per verificare che un materiale o un oggetto non contenga un bisfenolo pericoloso o un derivato pericoloso di un bisfenolo, occorre utilizzare un metodo di estrazione. Il limite di rilevazione del metodo deve essere pari a 1 μg/kg.
 
 Allegato 14
@@ -1426,7 +1427,7 @@ La dichiarazione di conformità secondo l’articolo 35*a* capoverso 2 deve cont
 - 4. la data della dichiarazione;
 - 5. la conferma che gli strati di inchiostro per imballaggi come componente di materiali e oggetti, gli inchiostri per imballaggi e le sostanze destinate alla fabbricazione degli inchiostri per imballaggi soddisfano le prescrizioni legali pertinenti della sezione 12 della presente ordinanza e dell’ODerr;
 - 6. informazioni adeguate circa le sostanze impiegate o i prodotti di degradazione e di reazione e le impurità, così da consentire alle persone responsabili a valle di rispettare l’ordinanza; queste informazioni includono in particolare la denominazione e la quantità delle sostanze nel materiale della relativa fase intermedia di fabbricazione che possono essere presenti in quantità tali da provocare una migrazione dal materiale finito alla derrata alimentare o al simulante alimentare;
-- 7. informazioni adeguate circa le sostanze il cui uso nelle derrate alimentari è soggetto a restrizioni specifiche, ottenute da dati sperimentali o da calcoli teorici sui rispettivi livelli di migrazione specifica e, all’occorrenza, speciali criteri di purezza secondo l’OAdd[^51], così da consentire alle persone che utilizzano l’oggetto d’uso di rispettare le prescrizioni pertinenti per le derrate alimentari;
+- 7. informazioni adeguate circa le sostanze il cui uso nelle derrate alimentari è soggetto a restrizioni specifiche, ottenute da dati sperimentali o da calcoli teorici sui rispettivi livelli di migrazione specifica e, all’occorrenza, speciali criteri di purezza secondo l’OAdd[^54], così da consentire alle persone che utilizzano l’oggetto d’uso di rispettare le prescrizioni pertinenti per le derrate alimentari;
 - 8. le specifiche relative all’utilizzazione degli inchiostri per imballaggi, quali:
 - 8.1. i gruppi di materiali e oggetti sui quali l’inchiostro per imballaggi può essere utilizzato,
 - 8.2. le derrate alimentari che entrano a contatto con il materiale o l’oggetto stampato:
@@ -1469,20 +1470,23 @@ La dichiarazione di conformità secondo l’articolo 35*a* capoverso 2 deve cont
 [^32]: Introdotta dalla cifra I dell’O del DFI del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3371).
 [^33]: [RU 2005 6363; 2006 4989; 2008 1061, 6047; 2010 977; 2013 899]
 [^34]: RU 2005 6363
-[^35]: Introdotto dalla cifra I dell’O del DFI del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3371).
+[^35]: Introdotto dalla cifra I dell’O del DFI del 23 ott. 2019 (RU 2019 3371). Abrogato dalla cifra I dell’O dell’USAV del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 812).
 [^36]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 836).
 [^37]: Introdotto dalla cifra I dell’O dell’UFAV del 2 giu. 2025, in vigore dal 1° lug. 2025 (RU 2025 395).
 [^38]: RU 2024 755
 [^39]: RU 2024 755
 [^40]: RU 2024 755
-[^41]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/395 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^42]: RS 817.022.31
-[^43]: RS 817.022.104
-[^44]: Regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, del 15 marzo 2017, relativo ai controlli ufficiali e alle altre attività ufficiali effettuati per garantire l’applicazione della legislazione sugli alimenti e sui mangimi, delle norme sulla salute e sul benessere degli animali, sulla sanità delle piante nonché sui prodotti fitosanitari, recante modifica dei regolamenti (CE) n. 999/2001, (CE) n. 396/2005, (CE) n. 1069/2009, (CE) n. 1107/2009, (UE) n. 1151/2012, (UE) n. 652/2014, (UE) 2016/249 e (UE) 2016/3031 del Parlamento europeo e del Consiglio, dei regolamenti (CE) n. 1/2005 e (CE) n. 1099/2009 del Consiglio e delle direttive 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE e 2008/120/CE del Consiglio, e che abroga i regolamenti (CE) n. 854/2004 e (CE) n. 882/2004 del Parlamento europeo e del Consiglio, le direttive 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE del Consiglio e la decisione 92/438/CEE del Consiglio (regolamento sui controlli ufficiali), GU L 95 del 7.4.2017, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2021/1756, GU L 357 dell’8.10.2021, pag. 27.
-[^45]: Vedi nota a piè di pagina all’allegato 4 numero 2.3.3.1.
-[^46]: [RU 2017 359; 2018 1251. RU 2020 2465 art. 116]. Vedi ora: l’O del 27 mag. 2020 (RS 817.042).
-[^47]: Direttiva 84/500CEE del Consiglio, del 15 ottobre 1984, relativa al ravvicinamento delle legislazioni degli Stati membri per quanto riguarda gli oggetti di ceramica destinati ad entrare in contatto con i prodotti alimentari, GU. L 277 del 20.10.1984, pag. 12; modificata da ultimo dalla direttiva 2005/31/CE, GU L 110 del 30.4.2005, pag. 36.
-[^48]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/836 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^49]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/395 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^50]: RS 813.11
-[^51]: RS 817.022.31
+[^41]: Introdotto dalla cifra I dell’O dell’USAV del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 812).
+[^42]: Il contenuto dei presenti all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/812 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^43]: RS 817.022.31
+[^44]: RS 817.022.104
+[^45]: Regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, del 15 marzo 2017, relativo ai controlli ufficiali e alle altre attività ufficiali effettuati per garantire l’applicazione della legislazione sugli alimenti e sui mangimi, delle norme sulla salute e sul benessere degli animali, sulla sanità delle piante nonché sui prodotti fitosanitari, recante modifica dei regolamenti (CE) n. 999/2001, (CE) n. 396/2005, (CE) n. 1069/2009, (CE) n. 1107/2009, (UE) n. 1151/2012, (UE) n. 652/2014, (UE) 2016/249 e (UE) 2016/3031 del Parlamento europeo e del Consiglio, dei regolamenti (CE) n. 1/2005 e (CE) n. 1099/2009 del Consiglio e delle direttive 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE e 2008/120/CE del Consiglio, e che abroga i regolamenti (CE) n. 854/2004 e (CE) n. 882/2004 del Parlamento europeo e del Consiglio, le direttive 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE del Consiglio e la decisione 92/438/CEE del Consiglio (regolamento sui controlli ufficiali), GU L 95 del 7.4.2017, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2021/1756, GU L 357 dell’8.10.2021, pag. 27.
+[^46]: Vedi nota a piè di pagina all’allegato 4 numero 2.3.3.1.
+[^47]: [RU 2017 359; 2018 1251. RU 2020 2465 art. 116]. Vedi ora: l’O del 27 mag. 2020 (RS 817.042).
+[^48]: Direttiva 84/500CEE del Consiglio, del 15 ottobre 1984, relativa al ravvicinamento delle legislazioni degli Stati membri per quanto riguarda gli oggetti di ceramica destinati ad entrare in contatto con i prodotti alimentari, GU. L 277 del 20.10.1984, pag. 12; modificata da ultimo dalla direttiva 2005/31/CE, GU L 110 del 30.4.2005, pag. 36.
+[^49]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/836 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^50]: Il contenuto dei presenti all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/812 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^51]: Regolamento (UE) 2024/3190 della Commissione, del 19 dicembre 2024 relativo all’utilizzo del bisfenolo A (BPA) e di altri bisfenoli e derivati di bisfenoli con classificazione armonizzata per specifiche proprietà pericolose in determinati materiali e oggetti destinati a venire a contatto con i prodotti alimentari, che modifica il regolamento (UE) n. 10/2011 e che abroga il regolamento (UE) 2018/213, GU L 2024/3190, 31.12.2024.
+[^52]: RS 813.11
+[^53]: Regolamento (UE) 2024/3190 della Commissione, del 19 dicembre 2024 relativo all’utilizzo del bisfenolo A (BPA) e di altri bisfenoli e derivati di bisfenoli con classificazione armonizzata per specifiche proprietà pericolose in determinati materiali e oggetti destinati a venire a contatto con i prodotti alimentari, che modifica il regolamento (UE) n. 10/2011 e che abroga il regolamento (UE) 2018/213, GU L 2024/3190, 31.12.2024.
+[^54]: RS 817.022.31
