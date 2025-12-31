@@ -3,323 +3,122 @@ jurisdiction: "BE"
 number: "152.381"
 title: "Verordnung über die Sprachenregelung im Verwaltungskreis Biel/Bienne und für die regionalen Behörden im Verwaltungskreis Seeland"
 lang: "fr"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/253798/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257003/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22611"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur l’usage des langues dans l’arrondissement administratif de Biel/Bienne et, pour les autorités régionales, dans l'arrondissement administratif du Seeland \* (OUL)
 
-152.381
-
-Ordonnance
-sur l’usage des langues dans l’arrondissement administratif de
-Biel/Bienne et, pour les autorités régionales, dans l'arrondissement
-administratif du Seeland * (OUL)
-du 18.10.1995 (état au 01.03.2022)
+du 18.10.1995 (état au 01.01.2026)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 40 et 50, lettre f de la loi du 20 juin 1995 sur l'organisation du
-Conseil-exécutif et de l'administration (loi d'organisation, LOCA)1), sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
+
+vu les articles 40 et 50, lettre f de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA)[^1], sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
+
 arrête:
-Art. 1 Principe
-1
-Le français et l'allemand sont les langues officielles de l’arrondissement administratif de Biel/Bienne. *
-Art. 2–3 *
 
-…
+###### Art. 1 Principe
 
-Art. 4 Registre foncier
-1
-Au sein du bureau du registre foncier du Seeland, les inscriptions concernant
-l’arrondissement administratif de Biel/Bienne s'effectuent et sont publiées en
-français ou en allemand suivant la langue utilisée dans la réquisition d'inscription ou la pièce justificative. *
-Art. 5 Registre du commerce
-1
-Au sein de l’Office du registre du commerce du canton de Berne, les inscriptions concernant l’arrondissement administratif de Biel/Bienne s'effectuent et
-sont publiées en français ou en allemand suivant la langue utilisée dans la réquisition d'inscription ou dans l'acte. *
-Art. 6 Office des poursuites et des faillites *
-1
-Les réquisitions et les écrits concernant l’arrondissement administratif de
-Biel/Bienne peuvent être adressés à l’Office des poursuites et des faillites du
-Seeland dans l'une ou l'autre des deux langues nationales. *
-1)
+<sup>1</sup> Le français et l'allemand sont les langues officielles de l’arrondissement administratif de Biel/Bienne. \*
 
-RSB 152.01
-* Tableaux des modifications à la fin du document
-95-91
+###### Art. 2–3 \*…
 
-152.381
+###### Art. 4 Registre foncier
 
-2
+<sup>1</sup> Au sein du bureau du registre foncier du Seeland, les inscriptions concernant l’arrondissement administratif de Biel/Bienne s'effectuent et sont publiées en français ou en allemand suivant la langue utilisée dans la réquisition d'inscription ou la pièce justificative. \*
 
-2
+###### Art. 5 Registre du commerce
 
-L’office notifie les commandements de payer dans la langue du débiteur ou
-de la débitrice. Il en est de même dans la continuation de la poursuite. *
-3
+<sup>1</sup> Au sein de l’Office du registre du commerce du canton de Berne, les inscriptions concernant l’arrondissement administratif de Biel/Bienne s'effectuent et sont publiées en français ou en allemand suivant la langue utilisée dans la réquisition d'inscription ou dans l'acte. \*
 
-Les plaintes sont jugées dans la langue du débiteur ou de la débitrice.
+###### Art. 6 Office des poursuites et des faillites \*
 
-4
+<sup>1</sup> Les réquisitions et les écrits concernant l’arrondissement administratif de Biel/Bienne peuvent être adressés à l’Office des poursuites et des faillites du Jura bernois–Seeland dans l'une ou l'autre des deux langues nationales. \*
 
-L'article 2, 3e alinéa s'applique par analogie à la procédure de poursuite.
+<sup>2</sup> L’office notifie les commandements de payer dans la langue du débiteur ou de la débitrice. Il en est de même dans la continuation de la poursuite. \*
 
-Art. 7 Procédures de faillite
-1
-La langue nationale dans laquelle se déroule la procédure de faillite est celle
-de la déclaration de faillite.
-Art. 8 Procédures administratives et procédures de justice administrative
-1
-Les procédures administratives se déroulent dans la langue nationale des
-personnes requérantes ou, si elles sont engagées par l'autorité, dans la langue
-des destinataires de la décision.
-2
+<sup>3</sup> Les plaintes sont jugées dans la langue du débiteur ou de la débitrice.
 
-Les autres personnes participant à la procédure peuvent s'exprimer en français ou en allemand.
-3
+<sup>4</sup> L'article 2, 3e alinéa s'applique par analogie à la procédure de poursuite.
 
-Les procédures de recours ont lieu dans la langue de la procédure administrative.
-4
+###### Art. 7 Procédures de faillite
 
-Les décisions et les décisions sur recours ne sont pas traduites.
+<sup>1</sup> La langue nationale dans laquelle se déroule la procédure de faillite est celle de la déclaration de faillite.
 
-Art. 9 * Autorités cantonales et administration
-1
-Les prescriptions de la présente ordonnance s’appliquent par analogie au
-Conseil-exécutif et à ses Directions pour les affaires émanant de l’arrondissement administratif de Biel/Bienne.
-Art. 10 * Publications dans la Feuille officielle *
-1
-Si elles concernent l’arrondissement administratif de Biel/ Bienne, les publications ordonnées par les autorités de cet arrondissement et des régions du Jura
-bernois et du Seeland paraissent en français et en allemand dans la Feuille officielle. *
-Art. 11 Abrogation d'un texte législatif
-1
-L'arrêté du Conseil-exécutif du 25 mars 1955 concernant les inscriptions en
-langue française au registre du commerce de Bienne est abrogé.
-Art. 12 Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 1997.
+###### Art. 8 Procédures administratives et procédures de justice administrative
 
-3
-Berne, le 18 octobre 1995
+<sup>1</sup> Les procédures administratives se déroulent dans la langue nationale des personnes requérantes ou, si elles sont engagées par l'autorité, dans la langue des destinataires de la décision.
 
-152.381
-Au nom du Conseil-exécutif,
-la présidente: Schaer
-le chancelier: Nuspliger
+<sup>2</sup> Les autres personnes participant à la procédure peuvent s'exprimer en français ou en allemand.
 
-152.381
+<sup>3</sup> Les procédures de recours ont lieu dans la langue de la procédure administrative.
 
-4
+<sup>4</sup> Les décisions et les décisions sur recours ne sont pas traduites.
+
+###### Art. 9 \* Autorités cantonales et administration
+
+<sup>1</sup> Les prescriptions de la présente ordonnance s’appliquent par analogie au Conseil-exécutif et à ses Directions pour les affaires émanant de l’arrondissement administratif de Biel/Bienne.
+
+###### Art. 10 \* Publications dans la Feuille officielle \*
+
+<sup>1</sup> Si elles concernent l’arrondissement administratif de Biel/ Bienne, les publications ordonnées par les autorités de cet arrondissement et des régions du Jura bernois et du Seeland paraissent en français et en allemand dans la Feuille officielle. \*
+
+###### Art. 11 Abrogation d'un texte législatif
+
+<sup>1</sup> L'arrêté du Conseil-exécutif du 25 mars 1955 concernant les inscriptions en langue française au registre du commerce de Bienne est abrogé.
+
+###### Art. 12 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1997.
+
+Berne, le 18 octobre 1995 Au nom du Conseil-exécutif, la présidente: Schaer le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
-Décision
-18.10.1995
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-14.10.2009
-27.10.2010
 
-Entrée en vigueur
-01.01.1997
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2011
-
-27.10.2010
-27.10.2010
-27.10.2010
-27.10.2010
-27.10.2010
-27.10.2010
-27.10.2010
-27.10.2010
-02.02.2022
-02.02.2022
-
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.03.2022
-01.03.2022
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. 4 al. 1
-Art. 5 al. 1
-Art. 6
-Art. 6 al. 1
-Art. 6 al. 2
-Titre de l'acte législatif
-Art. 1 al. 1
-Art. 2
-Art. 3
-Art. 4 al. 1
-Art. 5 al. 1
-Art. 6 al. 1
-Art. 9
-Art. 10
-Art. 10
-Art. 10 al. 1
-
-première version
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-
-95-91
-09-119
-09-119
-09-119
-09-119
-09-119
-10-108
-
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-
-10-108
-10-108
-10-108
-10-108
-10-108
-10-108
-10-108
-10-108
-22-010
-22-010
-
-5
-
-152.381
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 18.10.1995 | 01.01.1997 | Texte législatif | première version | 95-91 |
+| 14.10.2009 | 01.01.2010 | Art. 4 al. 1 | modifié | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 5 al. 1 | modifié | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 6 | titre modifié | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 6 al. 1 | modifié | 09-119 |
+| 14.10.2009 | 01.01.2010 | Art. 6 al. 2 | modifié | 09-119 |
+| 27.10.2010 | 01.01.2011 | Titre de l'acte législatif | modifié | 10-108 |
+| 27.10.2010 | 01.01.2011 | Art. 1 al. 1 | modifié | 10-108 |
+| 27.10.2010 | 01.01.2011 | Art. 2 | abrogé | 10-108 |
+| 27.10.2010 | 01.01.2011 | Art. 3 | abrogé | 10-108 |
+| 27.10.2010 | 01.01.2011 | Art. 4 al. 1 | modifié | 10-108 |
+| 27.10.2010 | 01.01.2011 | Art. 5 al. 1 | modifié | 10-108 |
+| 27.10.2010 | 01.01.2011 | Art. 6 al. 1 | modifié | 10-108 |
+| 27.10.2010 | 01.01.2011 | Art. 9 | modifié | 10-108 |
+| 27.10.2010 | 01.01.2011 | Art. 10 | modifié | 10-108 |
+| 02.02.2022 | 01.03.2022 | Art. 10 | titre modifié | 22-010 |
+| 02.02.2022 | 01.03.2022 | Art. 10 al. 1 | modifié | 22-010 |
+| 17.09.2025 | 01.01.2026 | Art. 6 al. 1 | modifié | 25-077 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 18.10.1995 | 01.01.1997 | première version | 95-91 |
+| Titre de l'acte législatif | 27.10.2010 | 01.01.2011 | modifié | 10-108 |
+| Art. 1 al. 1 | 27.10.2010 | 01.01.2011 | modifié | 10-108 |
+| Art. 2 | 27.10.2010 | 01.01.2011 | abrogé | 10-108 |
+| Art. 3 | 27.10.2010 | 01.01.2011 | abrogé | 10-108 |
+| Art. 4 al. 1 | 14.10.2009 | 01.01.2010 | modifié | 09-119 |
+| Art. 4 al. 1 | 27.10.2010 | 01.01.2011 | modifié | 10-108 |
+| Art. 5 al. 1 | 14.10.2009 | 01.01.2010 | modifié | 09-119 |
+| Art. 5 al. 1 | 27.10.2010 | 01.01.2011 | modifié | 10-108 |
+| Art. 6 | 14.10.2009 | 01.01.2010 | titre modifié | 09-119 |
+| Art. 6 al. 1 | 14.10.2009 | 01.01.2010 | modifié | 09-119 |
+| Art. 6 al. 1 | 27.10.2010 | 01.01.2011 | modifié | 10-108 |
+| Art. 6 al. 1 | 17.09.2025 | 01.01.2026 | modifié | 25-077 |
+| Art. 6 al. 2 | 14.10.2009 | 01.01.2010 | modifié | 09-119 |
+| Art. 9 | 27.10.2010 | 01.01.2011 | modifié | 10-108 |
+| Art. 10 | 27.10.2010 | 01.01.2011 | modifié | 10-108 |
+| Art. 10 | 02.02.2022 | 01.03.2022 | titre modifié | 22-010 |
+| Art. 10 al. 1 | 02.02.2022 | 01.03.2022 | modifié | 22-010 |
 
-Modification
-
-Référence ROB
-
-18.10.1995
-27.10.2010
-
-Entrée en vigueur
-01.01.1997
-01.01.2011
-
-Texte législatif
-Titre de l'acte législatif
-Art. 1 al. 1
-Art. 2
-Art. 3
-Art. 4 al. 1
-Art. 4 al. 1
-Art. 5 al. 1
-Art. 5 al. 1
-Art. 6
-Art. 6 al. 1
-Art. 6 al. 1
-Art. 6 al. 2
-Art. 9
-Art. 10
-Art. 10
-Art. 10 al. 1
-
-première version
-modifié
-
-95-91
-10-108
-
-27.10.2010
-27.10.2010
-27.10.2010
-14.10.2009
-27.10.2010
-14.10.2009
-27.10.2010
-14.10.2009
-14.10.2009
-27.10.2010
-14.10.2009
-27.10.2010
-27.10.2010
-02.02.2022
-02.02.2022
-
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2010
-01.01.2011
-01.01.2010
-01.01.2011
-01.01.2010
-01.01.2010
-01.01.2011
-01.01.2010
-01.01.2011
-01.01.2011
-01.03.2022
-01.03.2022
-
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-
-10-108
-10-108
-10-108
-09-119
-10-108
-09-119
-10-108
-09-119
-09-119
-10-108
-09-119
-10-108
-10-108
-22-010
-22-010
+[^1]: RSB 152.01
