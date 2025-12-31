@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.12"
 title: "Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2022-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.12/versions/5224/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.12/versions/5576/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16290"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern[^1]
 
-Vom 28.01.1986 (Stand 01.07.2022)
+Vom 28.01.1986 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -187,7 +187,7 @@ beschliesst:[^3]
 
 <sup>1</sup> Kinder im Sinne von § 43 Absatz 1 Buchstabe a des Gesetzes sind leibliche Kinder, Adoptiv- und Stiefkinder sowie Pflegekinder, die unentgeltlich zu dauernder Pflege und Erziehung aufgenommen werden.\*
 
-<sup>2</sup> Der Steuerpflichtige muss dann für den Unterhalt eines Kindes aufkommen, wenn das steuerbare Einkommen des Kindes 11000 Franken nicht übersteigt.[^5]
+<sup>2</sup> Der Steuerpflichtige muss dann für den Unterhalt eines Kindes aufkommen, wenn das steuerbare Einkommen des Kindes 11'400 Franken nicht übersteigt.[^5]\*
 
 <sup>3</sup> …\*
 
@@ -199,9 +199,9 @@ beschliesst:[^3]
 
 ###### § 25\* Sozialabzug bei ungenügendem Reineinkommen § 43 Abs. 1 Bst. f\*
 
-<sup>1</sup> Ungenügend ist ein Reineinkommen dann, wenn es 32'000 Franken für die in § 44 Absatz 2 des Gesetzes genannten Steuerpflichtigen und 24'000 Franken für die andern Steuerpflichtigen nicht übersteigt.\*
+<sup>1</sup> Ungenügend ist ein Reineinkommen dann, wenn es 38'200 Franken für die in § 44 Absatz 2 des Gesetzes genannten Steuerpflichtigen und 30'000 Franken für die andern Steuerpflichtigen nicht erreicht.\*
 
-<sup>2</sup> Für jede selbständig steuerpflichtige Person, die zum Bezug einer Rente der eidgenössischen Alters- und Hinterlassenen- oder Invalidenversicherung berechtigt ist, und deren Reineinkommen den in Absatz 1 genannten Betrag übersteigt, wird ein Sozialabzug gewährt. Der Abzug beträgt bei einem Reineinkommen von 32’001 beziehungsweise 24’001 Franken 4999 Franken; er vermindert sich um je 1 Franken pro Franken, um den das Reineinkommen 32’001 beziehungsweise 24’001 Franken übersteigt.
+<sup>2</sup> Für jede selbständig steuerpflichtige Person, die zum Bezug einer Rente der eidgenössischen Alters- und Hinterlassenen- oder Invalidenversicherung berechtigt ist, und deren Reineinkommen den in Absatz 1 genannten Betrag nicht erreicht, wird ein Sozialabzug gewährt. Der Abzug beträgt bei einem Reineinkommen von 38’199 beziehungsweise 29’999 Franken 1 Franken; er erhöht sich um je 1 Franken pro Franken, um den das Reineinkommen 38’199 beziehungsweise 29’999 Franken unterschreitet.\*
 
 ###### § 26 Steuersätze der Einkommenssteuer § 44
 
@@ -283,7 +283,7 @@ beschliesst:[^3]
 
 ###### § 36\* Sozialabzüge § 71 Abs. 2
 
-<sup>1</sup> Ungenügend ist ein Reineinkommen dann, wenn es 32‘000 Franken für die in § 71 Absatz 1 Buchstabe a des Gesetzes genannten Steuerpflichtigen und 24'000 Franken für die andern Steuerpflichtigen nicht übersteigt.
+<sup>1</sup> Ungenügend ist ein Reineinkommen dann, wenn es 38‘200 Franken für die in § 71 Absatz 1 Buchstabe a des Gesetzes genannten Steuerpflichtigen und 30'000 Franken für die andern Steuerpflichtigen nicht erreicht.\*
 
 ###### § 37 Personalsteuer § 73
 
@@ -820,6 +820,10 @@ GS 90, 355
 | 27.10.2020 | 01.01.2021 | § 40<sup>bis</sup> Abs. 2 | aufgehoben | GS 2020, 64 |
 | 27.10.2020 | 01.01.2021 | § 40<sup>ter</sup> | eingefügt | GS 2020, 64 |
 | 21.12.2021 | 01.07.2022 | § 50<sup>bis</sup> | eingefügt | GS 2021, 59 |
+| 16.09.2025 | 01.01.2026 | § 23 Abs. 2 | geändert | GS 2025, 40 |
+| 16.09.2025 | 01.01.2026 | § 25 Abs. 1 | geändert | GS 2025, 40 |
+| 16.09.2025 | 01.01.2026 | § 25 Abs. 2 | geändert | GS 2025, 40 |
+| 16.09.2025 | 01.01.2026 | § 36 Abs. 1 | geändert | GS 2025, 40 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -879,12 +883,15 @@ GS 90, 355
 | § 23 | 22.08.2000 | 01.01.2001 | Sachüberschrift geändert | - |
 | § 23 | 19.05.2020 | 01.01.2020 | Sachüberschrift geändert | GS 2020, 26 |
 | § 23 Abs. 1 | 10.01.1995 | 01.01.1995 | geändert | - |
+| § 23 Abs. 2 | 16.09.2025 | 01.01.2026 | geändert | GS 2025, 40 |
 | § 23 Abs. 3 | 10.01.1995 | 01.01.1995 | aufgehoben | - |
 | § 24 | 19.05.2020 | 01.01.2020 | Sachüberschrift geändert | GS 2020, 26 |
 | § 24 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | - |
 | § 25 | 22.10.2002 | 01.01.2003 | totalrevidiert | - |
 | § 25 | 19.05.2020 | 01.01.2020 | Sachüberschrift geändert | GS 2020, 26 |
 | § 25 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | - |
+| § 25 Abs. 1 | 16.09.2025 | 01.01.2026 | geändert | GS 2025, 40 |
+| § 25 Abs. 2 | 16.09.2025 | 01.01.2026 | geändert | GS 2025, 40 |
 | § 26 Abs. 2 | 29.10.2007 | 01.01.2008 | aufgehoben | - |
 | § 28 | 29.10.2007 | 01.01.2008 | totalrevidiert | - |
 | § 29 | 19.05.2020 | 01.01.2020 | Sachüberschrift geändert | GS 2020, 26 |
@@ -904,6 +911,7 @@ GS 90, 355
 | § 34 Abs. 4 | 22.08.2000 | 01.01.2001 | eingefügt | - |
 | § 34 Abs. 5 | 19.05.2020 | 01.01.2020 | eingefügt | GS 2020, 26 |
 | § 36 | 29.10.2007 | 01.01.2008 | totalrevidiert | - |
+| § 36 Abs. 1 | 16.09.2025 | 01.01.2026 | geändert | GS 2025, 40 |
 | § 37 Abs. 1 | 23.09.2003 | 01.01.2004 | geändert | - |
 | § 37 Abs. 2 | 22.08.2000 | 01.01.2001 | geändert | - |
 | § 37 Abs. 2<sup>bis</sup> | 28.09.2010 | 01.01.2011 | eingefügt | - |
