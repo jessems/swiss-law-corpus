@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.170"
 title: "Dekret über die Zivilstandskreise"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/241566/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258399/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/118"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Dekret
 über die Zivilstandskreise
-Vom 4. November 2003 (Stand 1. Juli 2024)
+Vom 4. November 2003 (Stand 1. Januar 2026)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 7 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
@@ -55,6 +55,7 @@ Beschluss
 27.06.2017
 14.09.2021
 26.03.2024
+26.03.2024
 
 2
 
@@ -64,11 +65,13 @@ Inkrafttreten
 01.01.2018
 01.01.2022
 01.07.2024
+01.01.2026
 
 Element
 Erlass
 Anhang 1
 Ingress
+Anhang 1
 Anhang 1
 Anhang 1
 
@@ -78,6 +81,7 @@ Inhalt geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2003 S. 315
@@ -85,6 +89,7 @@ AGS Fundstelle
 2017/9-11
 2021/18-10
 2024/05-03
+2025/06-01
 
 210.170
 
@@ -95,12 +100,14 @@ Ingress
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 04.11.2003
 27.06.2017
 20.08.2013
 14.09.2021
+26.03.2024
 26.03.2024
 
 Inkrafttreten
@@ -109,10 +116,12 @@ Inkrafttreten
 01.01.2014
 01.01.2022
 01.07.2024
+01.01.2026
 
 Änderung
 Erstfassung
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -123,11 +132,12 @@ AGS Fundstelle
 2013/7-07
 2021/18-10
 2024/05-03
+2025/06-01
 
 3
 
 210.170
-Anhang 1) (Stand 1. Juli 2024)
+Anhang 1) (Stand 1. Januar 2026)
 
 Verzeichnis der Zivilstandskreise
 Name
@@ -167,11 +177,11 @@ Brugg
 
 Brugg
 
-Auenstein, Birr, Birrhard, Bözberg, Brugg,
+Auenstein, Birr, Birrhard, Bözberg, Brugg 2,
 Habsburg, Hausen, Lupfig, Mönthal,
 Mülligen, Remigen, Riniken, Rüfenach,
 Schinznach, Thalheim, Veltheim, Villigen,
-Villnachern, Windisch
+Villnachern 3, Windisch
 
 Laufenburg
 
@@ -183,9 +193,15 @@ Oberhof, Oeschgen, Schwaderloch, Sisseln,
 Wittnau, Wölflinswil, Zeihen
 
 1
+2
+
+3
 
 Anhang zum Dekret über die Zivilstandskreise vom 4. November 2003 (SAR 210.170)
-(AGS 2013/7-7)
+Zusammenschluss der Gemeinden Brugg und Villnachern zur Gemeinde Brugg per 1. Januar
+2026, genehmigt durch den Grossen Rat am 23. September 2025 (GRB 2025-0265)
+Zusammenschluss der Gemeinden Brugg und Villnachern zur Gemeinde Brugg per 1. Januar
+2026, genehmigt durch den Grossen Rat am 23. September 2025 (GRB 2025-0265)
 
 1
 
@@ -256,7 +272,7 @@ Schöftland
 Hirschthal, Holziken, Kirchleerau, Kölliken,
 Moosleerau, Muhen, Reitnau, Schlossrued,
 Schmiedrued, Schöftland, Staffelbach,
-Uerkheim, Wiliberg
+Wiliberg
 
 Sins
 
@@ -292,7 +308,7 @@ Zofingen
 
 Aarburg, Bottenwil, Brittnau, Murgenthal,
 Oftringen, Rothrist, Safenwil, Strengelbach,
-Vordemwald, Zofingen
+Uerkheim, Vordemwald, Zofingen
 
 Zurzach
 
