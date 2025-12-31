@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/463"
 title: "Ordonnance du DETEC du 20 juillet 2009 sur les mesures de sûreté dans l'aviation (OMSA)"
 short: "OMSA"
 lang: "fr"
-version: "2016-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/463/20160515/fr/xml/fedlex-data-admin-ch-eli-cc-2009-463-20160515-fr-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/463/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-463-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,13 +16,13 @@ Ordonnance du DETEC <br>sur les mesures de sûreté dans l’aviation
 
 (OMSA)
 
-du 20 juillet 2009 (État le 15 mai 2016)
+du 20 juillet 2009 (État le 1<sup>er</sup> janvier 2026)
 
-Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC),<br>d’entente avec le Département fédéral de justice et police,
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC),<br>en accord avec le Département fédéral de justice et police,
 
-vu les art. 122*a*, al. 4, 122*b*, al. 1, 122*c*, al. 1, et 122*d* de l’ordonnance du 14 novembre 1973 sur l’aviation (OSAv)[^1], <br>vu la version contraignante pour la Suisse du règlement (CE) n<sup>o</sup> 300/2008, des règlements d’exécution (UE) 2015/1998[^2] et (UE) n<sup>o</sup> 1035/2011[^3] conformément aux ch. 4 et 5 de l’annexe de l’accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien[^4],[^5]
+vu les art. 122*a*, al. 4, 122*b*, al. 1, 122*c*, al. 1, et 122*d* <br>de l’ordonnance du 14 novembre 1973 sur l’aviation (OSAv)[^1],<br>en exécution du règlement (CE) n<sup>o</sup> 300/2008[^2], <br>en exécution du règlement d’exécution (UE) 2015/1998[^3], <br>en exécution du règlement d’exécution (UE) 2017/373[^4],
 
-arrête:
+arrête:[^5]
 
 # Section 1 Champ d’application et droit applicable
 
@@ -30,14 +30,14 @@ arrête:
 
 <sup>1</sup>
 
-La présente ordonnance règle, dans le domaine des mesures de sûreté dans l’aviation prises conformément au règlement (CE) n<sup>o</sup> 300/2008 en relation avec les dispositions du règlement d’exécution (UE) 2015/1998 et conformément au règlement d’exécution (UE) n<sup>o</sup> 1035/2011 et aux art. 122*a* à 122*d* OSAv:[^6]
+La présente ordonnance règle, dans le domaine des mesures de sûreté dans l’aviation prises conformément au règlement (CE) n<sup>o</sup> 300/2008 en relation avec les dispositions du règlement d’exécution (UE) 2015/1998 et conformément au règlement d’exécution (UE) 2017/373 et aux art. 122*a* à 122*d* OSAv:[^6]
 
 - a. les tâches de l’Office fédéral de l’aviation civile (OFAC) et du comité national de sûreté de l’aviation;
 - b. les exigences auxquelles sont soumis les programmes de sûreté des exploitants d’aéroports et des entreprises de transport aérien;
 - b<sup>bis</sup>.[^7] les exigences auxquelles est soumis le système de gestion de la sûreté que les prestataires de services de navigation aérienne sont tenus d’établir;
 - c.[^8] la certification par l’OFAC;
-- d. les tâches des organes de contrôle indépendants;
-- d<sup>bis</sup>.[^9] les tâches des organismes de formation externes assurant la formation des responsables de la sûreté ou des instructeurs;
+- d.[^9] les tâches de l’organe de contrôle indépendant;
+- d<sup>bis</sup>.[^10] les tâches de l’organisme de formation externe;
 - e. les mesures en cas de menace particulière;
 - f. le financement des mesures;
 - g. l’assouplissement des mesures dont bénéficient certains exploitants d’aéroports et entreprises de transports aérien.
@@ -46,7 +46,7 @@ La présente ordonnance règle, dans le domaine des mesures de sûreté dans l�
 
 # Section 2 Autorité compétente et comité national de sûreté de l’aviation
 
-###### Art. 2[^10] Autorité compétente
+###### Art. 2[^11] Autorité compétente
 
 L’OFAC est l’autorité, visée à l’art. 9 du règlement (CE) n<sup>o</sup> 300/2008, responsable de la coordination et de la surveillance de la mise en œuvre du programme national de sûreté de l’aviation.
 
@@ -74,8 +74,8 @@ Sont représentés au sein du comité:
 - f. les entreprises suisses de transport aérien concernées;
 - g. les entreprises de services d’assistance en escale;
 - h. les prestataires de services de navigation aérienne concernés;
-- i.[^11] le service scientifique et de recherches de l’institut médico-légal de Zurich («Wissenschaftlicher Forschungsdienst des Forensischen Institutes Zürich»);
-- j.[^12] le secteur du fret aérien.[^13]
+- i.[^12] le service scientifique et de recherches de l’institut médico-légal de Zurich («Wissenschaftlicher Forschungsdienst des Forensischen Institutes Zürich»);
+- j.[^13] le secteur du fret aérien.[^14]
 
 <sup>3</sup> L’OFAC nomme les membres du comité en accord avec l’Office fédéral de la police. Il peut prévoir la participation d’autres personnes en fonction des thématiques traitées.
 
@@ -83,50 +83,50 @@ Sont représentés au sein du comité:
 
 <sup>5</sup> Le comité siège au moins une fois par an.
 
-# Section 3 Obligations des exploitants d’aéroports, des entreprises de transport aérien et des prestataires de services de navigation aérienne[^14]
+# Section 3 Obligations des exploitants d’aéroports, des entreprises de transport aérien et des prestataires de services de navigation aérienne[^15]
 
 ###### Art. 4 Exploitants d’aéroports
 
-<sup>1</sup> Les mesures destinées à garantir la sûreté des aéroports en vertu de l’annexe I du règlement (CE) n<sup>o</sup> 300/2008 et de l’annexe au règlement d’exécution (UE) 2015/1998 sont du ressort de l’exploitant d’aéroport.[^15]
+<sup>1</sup> Les mesures destinées à garantir la sûreté des aéroports en vertu de l’annexe I du règlement (CE) n<sup>o</sup> 300/2008 et de l’annexe au règlement d’exécution (UE) 2015/1998 sont du ressort de l’exploitant d’aéroport.[^16]
 
 <sup>2</sup>
 
-Conformément à l’art. 12 du règlement (CE) n<sup>o</sup> 300/2008 et à l’art. 122*a* OSAv, le programme de sûreté de l’exploitant d’aéroport comprend au moins:[^16]
+Conformément à l’art. 12 du règlement (CE) n<sup>o</sup> 300/2008 et à l’art. 122*a* OSAv, le programme de sûreté de l’exploitant d’aéroport comprend au moins:[^17]
 
 - a. l’organigramme de l’organisation chargée de la sûreté, avec la description des tâches et des responsabilités;
 - b. la description du mandat et de la composition du comité de sûreté de l’aéroport;
-- c.[^17] la description des procédures appliquées pour les mesures de sûreté;
-- c<sup>bis</sup>.[^18] la description des procédures de nomination des fournisseurs connus de fournitures destinées aux aéroports;
+- c.[^18] la description des procédures appliquées pour les mesures de sûreté;
+- c<sup>bis</sup>.[^19] la description des procédures de nomination des fournisseurs connus de fournitures destinées aux aéroports;
 - d. le plan des différentes zones de l’aéroport;
 - e. la description des mesures de contrôle de qualité propres à garantir l’efficacité des dispositions de ce programme;
 - f. les plans d’urgence et les procédures à suivre en cas d’activités criminelles, en particulier en cas de détournement d’un aéronef, de sabotage et de menace d’attentat à la bombe;
 - g. le programme de formation pour les personnes chargées de la mise en œuvre des contrôles de sûreté;
-- h.[^19] une procédure qui permet d’adresser en temps utile à l’autorité compétente des comptes rendus d’incidents liés à la sûreté conformément au programme national de sûreté de l’aviation.
+- h.[^20] une procédure qui permet d’adresser en temps utile à l’autorité compétente des comptes rendus d’incidents liés à la sûreté conformément au programme national de sûreté de l’aviation.
 
-<sup>3</sup> L’exploitant d’aéroport assure l’habilitation de sûreté de l’ensemble du personnel qui exerce une activité dans la zone de sûreté à accès réglementé.[^20]
+<sup>3</sup> L’exploitant d’aéroport assure l’habilitation de sûreté de l’ensemble du personnel qui exerce une activité dans la zone de sûreté à accès réglementé.[^21]
 
 ###### Art. 5 Entreprises de transport aérien
 
-<sup>1</sup> Les mesures destinées à garantir la sûreté des aéronefs en vertu de l’annexe I du règlement (CE) n<sup>o</sup> 300/2008 et de l’annexe au règlement d’exécution (UE) 2015/1998 sont du ressort de l’entreprise de transport aérien.[^21]
+<sup>1</sup> Les mesures destinées à garantir la sûreté des aéronefs en vertu de l’annexe I du règlement (CE) n<sup>o</sup> 300/2008 et de l’annexe au règlement d’exécution (UE) 2015/1998 sont du ressort de l’entreprise de transport aérien.[^22]
 
 <sup>2</sup>
 
-Conformément à l’art. 13 du règlement (CE) n<sup>o</sup> 300/2008 et à l’art. 122*b* OSAv, le programme de sûreté de l’entreprise de transport aérien comprend au moins:[^22]
+Conformément à l’art. 13 du règlement (CE) n<sup>o</sup> 300/2008 et à l’art. 122*b* OSAv, le programme de sûreté de l’entreprise de transport aérien comprend au moins:[^23]
 
-- a.[^23] l’organigramme de l’organisation chargée de la sûreté, avec la description des tâches et des responsabilités; l’organisation chargée de la sûreté est tenue de garantir la disponibilité permanente des responsables en Suisse en cas d’incidents liés à la sûreté;
-- b.[^24] la description des procédures appliquées pour les mesures de sûreté;
+- a.[^24] l’organigramme de l’organisation chargée de la sûreté, avec la description des tâches et des responsabilités; l’organisation chargée de la sûreté est tenue de garantir la disponibilité permanente des responsables en Suisse en cas d’incidents liés à la sûreté;
+- b.[^25] la description des procédures appliquées pour les mesures de sûreté;
 - c. la description des mesures de contrôle de qualité propres à garantir l’efficacité des dispositions de ce programme;
 - d. les plans d’urgence et les procédures à suivre en cas d’activités criminelles, en particulier en cas de détournement d’un aéronef, de sabotage et de menace d’attentat à la bombe;
 - e. le programme de formation pour les personnes chargées d’exécuter les contrôles de sûreté.
-- f.[^25] une procédure qui permet d’adresser en temps utile à l’autorité compétente des comptes rendus d’incidents liés à la sûreté conformément au programme national de sûreté de l’aviation.
+- f.[^26] une procédure qui permet d’adresser en temps utile à l’autorité compétente des comptes rendus d’incidents liés à la sûreté conformément au programme national de sûreté de l’aviation.
 
-###### Art. 5a[^26] Prestataires de services de navigation aérienne
+###### Art. 5a[^27] Prestataires de services de navigation aérienne
 
-<sup>1</sup> Les mesures de sûreté visées à l’annexe I du règlement d’exécution (UE) n<sup>o</sup> 1035/2011 sont du ressort du prestataire de services de navigation aérienne.
+<sup>1</sup> Les mesures de sûreté visées à l’annexe III du règlement d’exécution (UE) 2017/373 sont du ressort du prestataire de services de navigation aérienne.[^28]
 
 <sup>2</sup>
 
-Conformément au chiffre 4 de l’annexe I du règlement d’exécution (UE) n<sup>o</sup> 1035/2011, le système de gestion de la sûreté du prestataire de services de navigation aérienne comprend au moins:
+Conformément à l’annexe III, sous-partie D, point ATM/ANS.OR.D.010 du règlement d’exécution (UE) 2017/373, le système de gestion de la sûreté du prestataire de services de navigation aérienne comprend au moins:[^29]
 
 - a. l’organigramme de son organisation interne chargée de la sûreté, avec la description des tâches et des responsabilités;
 - b. la description des procédures appliquées pour protéger ses installations, son personnel et ses données;
@@ -138,90 +138,118 @@ Conformément au chiffre 4 de l’annexe I du règlement d’exécution (UE) n<s
 
 <sup>3</sup> Le prestataire de services de navigation aérienne assure l’habilitation de sûreté de l’ensemble du personnel qui a accès aux installations, ouvrages ou systèmes critiques.
 
-# Section 4[^27] Certification
+# Section 4[^30] Certification
 
-###### Art. 6
+###### Art. 6[^31]
 
 Il incombe à l’OFAC de certifier:
 
-- a. les agents habilités qui traitent du fret ou du courrier conformément à l’art. 3, par. 26, du règlement (CE) n<sup>o</sup> 300/2008 (ch. 6.3.1 de l’annexe au règlement d’exécution (UE) 2015/1998);
-- b. les chargeurs connus[^28] qui envoient du fret ou du courrier conformément à l’art. 3, par. 27, du règlement (CE) n<sup>o</sup> 300/2008 (ch. 6.4.1 de l’annexe au règlement d’exécution (UE) 2015/1998);
-- c. les fournisseurs habilités ou les fournisseurs connus d’approvisionnements de bord conformément au ch. 8.0.2 de l’annexe au règlement d’exécution (UE) 2015/1998 (ch. 8.1.3 de l’annexe au règlement d’exécution (UE) 2015/1998);
-- d. les organes de contrôle indépendants conformément à l’art. 7;
-- e. les organismes de formation externes conformément à l’art. 9*a*;
-- f.[^29] les personnes qui font fonctionner des équipements d’imagerie radioscopique ou des systèmes de détection d’explosifs (EDS) (ch. 11.3.2 de l’annexe du règlement d’exécution (UE) 2015/1998);
-- g.[^30] les instructeurs (ch. 11.5.1 de l’annexe du règlement d’exécution (UE) 2015/1998).
+- a. les agents habilités qui traitent du fret ou du courrier conformément à l’art. 3, par. 26, du règlement (CE) n<sup>o</sup> 300/2008 (ch. 6.3.1 de l’annexe du règlement d’exécution (UE) 2015/1998);
+- b. les chargeurs connus qui envoient du fret ou du courrier conformément à l’art. 3, par. 27, du règlement (CE) n<sup>o</sup> 300/2008 (ch. 6.4.1 de l’annexe du règlement d’exécution (UE) 2015/1998);
+- c. les fournisseurs habilités ou les fournisseurs connus d’approvisionnements de bord conformément au ch. 8.0.2 de l’annexe du règlement d’exécution (UE) 2015/1998 (ch. 8.1.3 et 8.1.4 de l’annexe du règlement d’exécution (UE) 2015/1998);
+- d. les transporteurs conformément au ch. 6.5.1 de l’annexe du règlement d’exécution (UE) 2015/1998 en tant que transporteurs agréés;
+- e. les organes de contrôle indépendants conformément à l’art. 7;
+- f. les organismes de formation externes conformément à l’art. 9*a*;
+- g. les personnes qui font fonctionner des équipements d’imagerie radioscopique ou des systèmes de détection d’explosifs (EDS) (ch. 11.3.1, point b de l’annexe du règlement d’exécution (UE) 2015/1998);
+- h. les instructeurs (ch. 11.5.1 de l’annexe du règlement d’exécution (UE) 2015/1998);
+- i. les personnes de l’organe de contrôle indépendant chargées des contrôles conformément à l’art. 9, let. a et b;
+- j. les personnes qui effectuent l’inspection/filtrage du fret et du courrier (palpation/fouille manuelle) conformément au ch. 11.2.3.2 de l’annexe du règlement d’exécution (UE) 2015/1998.
 
-# Section 5[^31] Organes de contrôle indépendants
+# Section 5[^32] Organes de contrôle indépendant
 
 ###### Art. 7 Délégation
 
-L’OFAC peut charger des organes de contrôle indépendants d’assumer des tâches de contrôle et de formation.
+<sup>1</sup>
+
+L’OFAC peut charger un organe de contrôle indépendant d’assumer des tâches de contrôle auprès des entités suivantes:
+
+- a. les agents habilités qui traitent du fret ou du courrier conformément à l’art. 6, let. a;
+- b. les chargeurs connus qui envoient du fret ou du courrier, conformément à l’art. 6, let. b;
+- c. les fournisseurs habilités et les fournisseurs connus d’approvisionnements de bord conformément à l’art. 6, let. c;
+- d. les transporteurs agréés conformément à l’art. 6, let. d.
+
+<sup>2</sup> Afin de garantir la sûreté de l’aviation, l’OFAC peut mandater simultanément plusieurs organes de contrôle indépendants.
 
 ###### Art. 8 Tâches et exigences
 
 <sup>1</sup>
 
-Les organes de contrôle indépendants assument les tâches suivantes:
+L’organe de contrôle indépendant assume les tâches suivantes:
 
-- a.[^32] réaliser des contrôles et établir des rapports à l’intention de l’OFAC;
-- b. contrôler et expertiser les programmes de sûreté pour le compte de l’OFAC;
-- c. proposer à l’OFAC la certification des organismes qui ont été contrôlés.
+- a. contrôler les exigences pertinentes auxquelles sont soumises les entités et établir des rapports à l’intention de l’OFAC;
+- b. contrôler et expertiser les programmes de sûreté des entités pour le compte de l’OFAC;
+- c. proposer à l’OFAC des entités contrôlées pour certification;
+- d. délivrer à leur demande une attestation de certification aux entités contrôlées une fois qu’elles ont été certifiées par l’OFAC.
 
-<sup>2</sup> Les organes de contrôle indépendants sont placés sous la surveillance de l’OFAC.
+<sup>2</sup> Il est placé sous la surveillance de l’OFAC.
 
 <sup>3</sup>
 
-L’OFAC mandate uniquement les organes de contrôle qui:
+L’OFAC mandate uniquement un organe de contrôle qui:
 
-- a. en tant que responsables du contrôle des chargeurs connus, sont indépendants de ces derniers et des agents habilités;
-- b.[^33] en tant qu’organe de contrôle des fournisseurs connus d’approvisionnements de bord ou de fournitures destinées aux aéroports, sont indépendants desdits fournisseurs ainsi que des fournisseurs habilités d’approvisionnements de bord;
-- c. exercent leur activité de contrôle sur l’ensemble du territoire suisse en pratiquant des tarifs uniformes;
-- d. disposent de personnel suffisamment formé et expérimenté dans les domaines pertinents de la sûreté de l’aviation;
-- e. disposent au moins d’un responsable d’inspection.
+- a. est indépendant des entités à contrôler;
+- b. exerce son activité de contrôle sur l’ensemble du territoire suisse en pratiquant des tarifs uniformes;
+- c. dispose de personnel suffisamment formé et expérimenté dans les domaines pertinents de la sûreté de l’aviation;
+- d. dispose d’au moins un responsable d’inspection
 
-###### Art. 9 Tâches du responsable d’inspection
+###### Art. 9 Tâches des responsables d’inspection
 
-Le responsable d’inspection répond de l’ensemble des activités de l’organe de contrôle indépendant. En particulier, il:
+Le responsable d’inspection répond de l’ensemble des activités de l’organe de contrôle indépendant. Il est l’interlocuteur auprès de l’OFAC et doit en particulier:
 
-- a. forme et supervise les personnes de l’organe de contrôle indépendant qui sont chargées des contrôles;
-- b. forme le responsable de sûreté de l’organisme à contrôler ou confie cette tâche à des personnes qualifiées;
-- c. s’assure que l’organisme à contrôler observe les prescriptions;
-- d. vérifie le respect des prescriptions de l’OFAC en matière d’inspection des organismes à contrôler.
+- a. sélectionner, former et superviser les personnes de l’organe de contrôle indépendant qui sont chargées des contrôles;
+- b. proposer à l’OFAC des personnes chargées des contrôles pour certification;
+- c. vérifier que l’entité à contrôler observe les prescriptions;
+- d. vérifier que les entités respectent les prescriptions de l’OFAC relatives aux tâches de contrôle
 
-# Section 5a[^34] Organismes de formation externes
+# Section 5a[^33] Organisme de formation externe
 
-###### Art. 9a[^35] Délégation
+###### Art. 9a Délégation
 
-L’OFAC peut charger des organismes de formation externes de former des responsables de la sûreté (ch. 11.2.5 de l’annexe du règlement d’exécution (UE) 2015/1998) ou des instructeurs.
+<sup>1</sup> L’OFAC peut charger un organisme de formation externe de former des responsables de la sûreté des entités de même que des instructeurs.
+
+<sup>2</sup> Afin de garantir la sûreté de l’aviation, l’OFAC peut mandater simultanément plusieurs organismes de formation externes.
 
 ###### Art. 9b Tâches et exigences
 
 <sup>1</sup>
 
-Les organismes de formation externes peuvent en particulier assumer les tâches suivantes:
+L’organisme de formation externe peut en particulier assumer les tâches suivantes:
 
-- a. établir et soumettre à l’approbation de l’OFAC leurs propres documents de formation destinés à la formation des responsables de la sûreté ou des instructeurs;
-- b. instruire, conformément aux prescriptions de l’OFAC, les responsables de la sûreté ou les instructeurs;
-- c. tester, au terme de la formation, les connaissances des responsables de la sûreté ou des instructeurs;
-- d. proposer à l’OFAC la certification des responsables de la sûreté d’agents habilités qui traitent du fret ou du courrier ou la certification des instructeurs.[^36]
+- a. établir conformément aux prescriptions de l’OFAC ses propres documents de formation destinés à la formation des responsables de la sûreté et d’autres collaborateurs de l’entité et les soumettre à l’approbation de l’OFAC;
+- b. instruire, conformément aux prescriptions de l’OFAC, les responsables de la sûreté et d’autres collaborateurs de l’entité;
+- c. tester, au terme de la formation, les connaissances des responsables de la sûreté et des autres collaborateurs de l’entité désignés par l’OFAC pour la formation;
+- d. proposer à l’OFAC des instructeurs pour certification;
+- e. délivrer à leur demande une attestation de certification aux personnes visées à l’art. 6, let. j, une fois qu’elles ont été certifiées par l’OFAC.
 
-<sup>2</sup> Ils sont placés sous la surveillance de l’OFAC.
+<sup>2</sup> Il est placé sous la surveillance de l’OFAC.
 
 <sup>3</sup>
 
-L’OFAC mandate uniquement des organismes de formation externes qui:
+L’OFAC mandate uniquement un organisme de formation externe qui:
 
-- a. disposent de compétences dans la fourniture et l’organisation de formations;
-- b. exercent leur activité de formation sur l’ensemble du territoire suisse en pratiquant des tarifs uniformes.
+- a. est indépendant des entités et n’a pas le statut d’organe de contrôle indépendant;
+- b. dispose de compétences dans la fourniture et l’organisation de formations;
+- c. exerce son activité de formation sur l’ensemble du territoire suisse en pratiquant des tarifs uniformes;
+- d. dispose de personnel suffisamment formé et expérimenté dans les domaines pertinents de la sûreté de l’aviation;
+- e. dispose d’au moins un responsable de la formation.
 
-<sup>4</sup>
+###### Art. 9c Tâches des responsables de la formation et des instructeurs et exigences applicables
+
+<sup>1</sup>
+
+Le responsable de la formation répond de l’ensemble des activités de l’organisme de formation externe. Il est l’interlocuteur auprès de l’OFAC et doit en particulier:
+
+- a. sélectionner, former et superviser les instructeurs de l’organisme de formation externe;
+- b. proposer à l’OFAC des instructeurs pour certification;
+- c. vérifier le respect des exigences de l’OFAC relatives aux tâches de formation.
+
+<sup>2</sup>
 
 Les instructeurs chargés de la formation:
 
 - a. disposent de compétences dans les domaines pertinents de la sûreté de l’aviation;
 - b. disposent de qualifications et de compétences en matière de technique d’enseignement;
-- c. ont suivi un cours de l’OFAC destiné aux instructeurs et réussi l’examen consécutif à ce cours ou sont titulaires d’un certificat de certification équivalent.
+- c. sont certifiés par l’OFAC.
 
 # Section 6 Mesures en cas de menace particulière
 
@@ -267,23 +295,23 @@ Les entreprises de transport aérien auxquelles l’OFAC permet de prendre des m
 
 Ces assouplissements sont accordés par l’OFAC à une entreprise de transport aérien aux conditions suivantes:
 
-- a.[^37] l’entreprise exploite exclusivement des aéronefs d’un poids maximal au décollage inférieur à 15 tonnes ou d’une capacité de moins de 20 sièges;
+- a.[^34] l’entreprise exploite exclusivement des aéronefs d’un poids maximal au décollage inférieur à 15 tonnes ou d’une capacité de moins de 20 sièges;
 - b. l’analyse des risques et des menaces montre qu’elle est exposée à un danger faible qui justifie la dérogation aux règles générales.
 
-# Section 8a[^38] Disposition pénale
+# Section 8a[^35] Disposition pénale
 
-###### Art. 13a[^39]
+###### Art. 13a[^36]
 
-Est puni conformément à l’art. 91, al. 1, let. i, de la loi fédérale du 21 décembre 1948 sur l’aviation[^40]:
+Est puni conformément à l’art. 91, al. 1, let. i, de la loi fédérale du 21 décembre 1948 sur l’aviation[^37]:
 
 - a.
-  quiconque en tant qu’employé d’un exploitant d’aéroport, d’une entreprise de transport aérien, d’une entreprise tierce mandatée par un exploitant d’aéroport ou par une entreprise de transport aérien, d’un prestataire de services de navigation aérienne, d’un agent habilité, d’un chargeur connu ou d’un client en compte qui traite du fret ou du courrier, d’un fournisseur habilité ou d’un fournisseur connu d’approvisionnements de bord, d’un fournisseur connu de fournitures destinées aux aéroports, d’un organe de contrôle indépendant ou d’un organisme de formation externe:[^41]
+  quiconque en tant qu’employé d’un exploitant d’aéroport, d’une entreprise de transport aérien, d’une entreprise tierce mandatée par un exploitant d’aéroport ou par une entreprise de transport aérien, d’un prestataire de services de navigation aérienne, d’un agent habilité, d’un chargeur connu qui traite du fret ou du courrier, d’un fournisseur habilité ou d’un fournisseur connu d’approvisionnements de bord, d’un transporteur agréé, d’un organe de contrôle indépendant ou d’un organisme de formation externe:[^38]
   - 1. enfreint l’une des obligations prévues par les art. 4, al. 2, 5, al. 2, 5*a*, al. 2, 8, al. 1, let. a, 9, 12 ou 13, al. 1,
   - 2. enfreint une obligation d’exécuter des contrôles de sûreté,
-  - 3. enfreint une obligation de protéger ou de superviser les passagers filtrés de même que les bagages de cabine, les bagages de soute, les expéditions de fret ou de courrier, les approvisionnements de bord, les fournitures destinées aux aéroports ou les aéronefs, qui ont été sécurisés,
-  - 4.[^42] n’observe pas une obligation de former du personnel,
-  - 4<sup>bis</sup>.[^43] n’observe pas une obligation de n’employer que du personnel formé et si nécessaire certifié,
-  - 5. enfreint une obligation d’exécuter des contrôles de qualité ou de mettre à jour le programme de sûreté,
+  - 3.[^39] enfreint une obligation de protéger ou de superviser les passagers filtrés de même que les bagages de cabine, les bagages de soute, les expéditions de fret ou de courrier, les approvisionnements de bord ou les aéronefs, qui ont été sécurisés,
+  - 4.[^40] n’observe pas une obligation de former du personnel,
+  - 4<sup>bis</sup>.[^41] n’observe pas une obligation de n’employer que du personnel formé et si nécessaire certifié,
+  - 5.[^42] enfreint une obligation d’exécuter des contrôles de qualité,
   - 6. enfreint une obligation d’adresser un compte rendu d’incidents liés à la sûreté;
 - b. quiconque exerce sans certification une activité pour laquelle une certification est obligatoire en vertu de l’art. 6.
 
@@ -291,53 +319,52 @@ Est puni conformément à l’art. 91, al. 1, let. i, de la loi fédérale du 21
 
 ###### Art. 14 Abrogation du droit en vigueur
 
-L’ordonnance du DETEC du 31 mars 1993 sur les mesures de sûreté dans l’aviation[^44] est abrogée.
+L’ordonnance du DETEC du 31 mars 1993 sur les mesures de sûreté dans l’aviation[^43] est abrogée.
 
 ###### Art. 15 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2009.
 
 [^1]: RS 748.01
-[^2]: Nouvelle expression selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269). Il a été tenu compte de cette mod. dans tout le texte.
-[^3]: Nouvelle expression selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269). Il a été tenu compte de cette mod. dans tout le texte.
-[^4]: RS 0.748.127.192.68
-[^5]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
-[^6]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
+[^2]: Règlement (CE) no 300/2008 du Parlement européen et du Conseil du 11 mars 2008 relatif à l’instauration de règles communes dans le domaine de la sûreté de l’aviation civile et abrogeant le règlement (CE) no 2320/2002, dans la version qui lie la Suisse en vertu du ch. 4 de l’annexe à l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien (RS 0.748.127.192.68).
+[^3]: Règlement d’exécution (UE) 2015/1998 de la Commission du 5 novembre 2015 fixant des mesures détaillées pour la mise en œuvre des normes de base communes dans le domaine de la sûreté de l’aviation civile, dans la version qui lie la Suisse en vertu du ch. 4 de l’annexe à l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien (RS 0.748.127.192.68).
+[^4]: Règlement d’exécution (UE) 2017/373 de la Commission du 1er mars 2017 établissant des exigences communes relatives aux prestataires de services de gestion du trafic aérien et de services de navigation aérienne ainsi que des autres fonctions de réseau de la gestion du trafic aérien, et à leur supervision, abrogeant le règlement (CE) no 482/2008, les règlements d’exécution (UE) no 1034/2011, (UE) no 1035/2011 et (UE) 2016/1377 et modifiant le règlement (UE) no 677/2011, dans la version qui lie la Suisse en vertu du ch. 5 de l’annexe de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien (RS 0.748.127.192.68).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 798).
+[^6]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 798).
 [^7]: Introduite par le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
 [^8]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
-[^9]: Introduite par le ch. I de l’O du DETEC du 16 oct. 2012 (RO 2012 5541). Nouvelle teneur selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
-[^10]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
-[^11]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
-[^12]: Introduite par le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
-[^13]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
+[^9]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 798).
+[^10]: Introduite par le ch. I de l’O du DETEC du 16 oct. 2012 (RO 2012 5541). Nouvelle teneur selon le ch. I de l’O du DETEC du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 798).
+[^11]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
+[^13]: Introduite par le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
 [^14]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
 [^15]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
 [^16]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
-[^17]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
-[^18]: Introduite par le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
+[^17]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
+[^18]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
 [^19]: Introduite par le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
-[^20]: Introduit par le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
-[^21]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
+[^20]: Introduite par le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
+[^21]: Introduit par le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
 [^22]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
 [^23]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
-[^24]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
-[^25]: Introduite par le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
-[^26]: Introduit par le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
-[^27]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
-[^28]: Nouvelle expression selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541). Il a été tenu compte de cette mod. dans tout le texte.
-[^29]: Introduite par le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
-[^30]: Introduite par le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
-[^31]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
-[^32]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
-[^33]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
-[^34]: Introduite par le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
-[^35]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
-[^36]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
-[^37]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
-[^38]: Introduite par le ch. I 1 de l’O du DETEC du 4 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1155).
-[^39]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
-[^40]: RS 748.0
-[^41]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
-[^42]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
-[^43]: Introduit par le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
-[^44]: [RO 1993 1382, 1999 2458, 2005 663 1021]
+[^24]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
+[^25]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
+[^26]: Introduite par le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
+[^27]: Introduit par le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
+[^28]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 798).
+[^29]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 798).
+[^30]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
+[^31]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 798).
+[^32]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 798).
+[^33]: Introduite par le ch. I de l’O du DETEC du 16 oct. 2012 (RO 2012 5541). Nouvelle teneur selon le ch. I de l’O du DETEC du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 798).
+[^34]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
+[^35]: Introduite par le ch. I 1 de l’O du DETEC du 4 mars 2011, en vigueur depuis le 1er avril 2011 (RO 2011 1155).
+[^36]: Nouvelle teneur selon le ch. I de l’O du DETEC du 16 oct. 2012, en vigueur depuis le 1er nov. 2012 (RO 2012 5541).
+[^37]: RS 748.0
+[^38]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 798).
+[^39]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 798).
+[^40]: Nouvelle teneur selon le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
+[^41]: Introduit par le ch. I de l’O du DETEC du 20 avr. 2016, en vigueur depuis le 15 mai 2016 (RO 2016 1269).
+[^42]: Nouvelle teneur selon le ch. I de l’O du DETEC du 21 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 798).
+[^43]: [RO 1993 1382, 1999 2458, 2005 663 1021]
