@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.053"
 title: "LOI sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont"
 lang: "fr"
-version: "2023-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5f222279-8dbb-4c27-97b8-8e9a87afc38f/html"
+version: "2026-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/55c8e201-0c14-48b7-85f5-09059c7f2a14/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24269"
 format: "portal-html"
 ---
@@ -355,7 +355,7 @@ Est assimilé au revenu d'activité lucrative, tout revenu de substitution perç
 
 ###### Art. 25 Prélèvement des cotisations et contrôle[^33]
 
-<sup>1</sup> Le taux unique des cotisations définies à l'article 23 est fixé à 0,06% des salaires et revenus déterminants AVS.
+<sup>1</sup> Le taux unique des cotisations définies à l'article 23 est fixé à 0,09% des salaires et revenus déterminants AVS.
 
 <sup>1bis</sup> ...
 
