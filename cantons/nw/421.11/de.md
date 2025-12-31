@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "421.11"
 title: "Vollzugsverordnung zum kantonalen Zivilschutzgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/421.11/versions/660/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/421.11/versions/1452/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13361"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum kantonalen Zivilschutzgesetz
 
 (Kantonale Zivilschutzverordnung)
 
-vom 26.09.2006 (Stand 01.01.2012)
+vom 26.09.2006 (Stand 01.01.2026)
 
 Der Regierungsrat von Nidwalden,
 
@@ -71,7 +71,7 @@ beschliesst:
 
 ###### § 6 Instandstellungsarbeiten
 
-<sup>1</sup> Begehren für die Unterstützung für Instandstellungsarbeiten sind durch den Gemeinderat jeweils bis Ende Januar an das Amt zu richten.
+<sup>1</sup> Begehren für die Unterstützung für Instandstellungsarbeiten sind durch die Gemeinde jeweils bis Ende Januar an das Amt zu richten. \*
 
 <sup>2</sup> Das Amt prüft das Begehren und stellt Antrag an die Direktion.
 
@@ -248,6 +248,7 @@ A 2006, 1577
 | 26.09.2006 | 15.10.2006 | Erlass | Erstfassung | A 2006, 1577 |
 | 11.03.2008 | 01.09.2008 | § 1 | totalrevidiert | A 2008, 695 |
 | 20.12.2011 | 01.01.2012 | § A1-1 | totalrevidiert | A 2012, 5 |
+| 02.12.2025 | 01.01.2026 | § 6 Abs. 1 | geändert | 2025-054 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -255,6 +256,7 @@ A 2006, 1577
 |---|---|---|---|---|
 | Erlass | 26.09.2006 | 15.10.2006 | Erstfassung | A 2006, 1577 |
 | § 1 | 11.03.2008 | 01.09.2008 | totalrevidiert | A 2008, 695 |
+| § 6 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | 2025-054 |
 | § A1-1 | 20.12.2011 | 01.01.2012 | totalrevidiert | A 2012, 5 |
 
 [^1]: NG 421.1
