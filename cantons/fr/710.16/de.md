@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "710.16"
 title: "Verordnung über den Tarif der Gebühren und Verfahrenskosten im Bereich der Raumplanung und des Bauwesens"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.16/versions/7425/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/710.16/versions/8371/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6572"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Tarif der Gebühren und Verfahrenskosten im Bereich der Raumplanung und des Bauwesens
 
-vom 30.06.2015 (Fassung in Kraft getreten am 01.02.2022)
+vom 30.06.2015 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -52,11 +52,15 @@ beschliesst:
 - c) Ständige Kommissionen gemäss den Artikeln 4–6 RPBG (die Kommissionen):
   -  für die Prüfung der Dossiers, die ihnen zur Begutachtung unterbreitet werden.
 
-<sup>2</sup> Für Leistungen, die infolge eines Auskunftsbegehrens oder eines Vorprüfungsgesuchs im Zusammenhang mit einer Bewilligung erbracht werden, wird keine Gebühr erhoben.
+<sup>2</sup> …
+
+###### Art. 1a
+
+<sup>1</sup> Die Beträge werden jeweils am 1. Januar an den Landesindex der Konsum-entenpreise angepasst, sofern im September der Anstieg des Index seit dem Inkrafttreten der Änderung vom 15. Dezember 2025 dieser Verordnung oder der letzten Anpassung 5 Punkte oder mehr beträgt (Referenzindex: Oktober 2025 = 107,2 Pkt.; Grundlage Dezember 2020 = 100 Pkt.).
 
 ###### Art. 2 Grundgebühr
 
-<sup>1</sup> Die Grundgebühr umfasst die Kosten für die Entgegennahme, die Eröffnung sowie die allgemeine Verwaltung der Dossiers (Auslagen des Sekretariats, Verwaltungs- und Zustellungskosten).
+<sup>1</sup> Die Grundgebühr umfasst die Kosten für den Empfang und die Eröffnung des Dossiers, für die allgemeine Verwaltung der Angelegenheit sowie für die Ausführung der erforderlichen Arbeiten zur Bearbeitung des Dossiers während nicht mehr als einer Arbeitsstunde.
 
 <sup>2</sup> Ihre Höhe hängt vom betroffenen Bereich ab. Sie wird in den nachfolgenden Bestimmungen festgelegt.
 
@@ -80,13 +84,18 @@ beschliesst:
 
 <sup>1</sup> Die Personalkosten werden auf der Grundlage der tatsächlich aufgewendeten Zeit, auf die halbe Stunde aufgerundet, berechnet.
 
-<sup>2</sup> In Abweichung vom Grundsatz nach Absatz 1 werden die Fahrkosten pauschal auf Fr. 0.74 pro Kilometer festgelegt.
+<sup>2</sup> In Abweichung vom Grundsatz des vorangehenden Absatzes werden die Fahrkosten auf Fr. 0.74 pro Kilometer festgelegt.
 
 <sup>3</sup> Die Höhe der Personalkosten wird wie folgt berechnet:
 
-- a) Augenschein je Mitarbeiterin oder Mitarbeiter: .
+- a) Augenschein je Mitarbeiterin oder Mitarbeiter:
 - b) Koordinationssitzung je Mitarbeiterin oder Mitarbeiter:
 - c) Erfassen von Unterlagen für ein Vorprüfungs- oder ein Baugesuch (ordentliches oder vereinfachtes Verfahren) in der Informatikanwendung für das Baubewilligungsverfahren:
+- d) Sekretariatsarbeiten:
+- e) Prüfung des Dossiers durch eine technische Sachbearbeiterin oder einen technischen Sachbearbeiter:
+- f) Prüfung des Dossiers durch eine wissenschaftliche Mitarbeiterin oder einen wissenschaftlichen Mitarbeiter:
+- g) Auskunftserteilung über die Unterstellung eines Grundstücks unter die Mehrwertabgabe: wenn mehr als 30 Minuten aufgewendet wurden, zusätzlich zum Stundentarif pro Mitarbeiterin oder Mitarbeiter:
+- h) Antrag auf Eintretensprüfung zu Bauprojekten: wenn mehr als 30 Minuten aufgewendet wurden, zusätzlich zum Stundentarif pro Mitarbeiterin oder Mitarbeiter:
 
 # 2 Nutzungspläne
 
@@ -123,7 +132,13 @@ beschliesst:
 
 ###### Art. 9 Im Allgemeinen
 
-<sup>1</sup> Mit den Gebühren für Bewilligungsgesuche wird die Prüfung der Bau-, Abbruch- und Standortbewilligungsgesuche entgolten.
+<sup>1</sup> Mit den Gebühren wird die Prüfung der Vorprüfungs-, Bau-, Abbruch- und Standortbewilligungsgesuche entgolten.
+
+###### Art. 9a Vorprüfungsgesuch
+
+<sup>1</sup> Die Gebühren für die Prüfung der Vorprüfungsgesuche betragen:
+
+- a) Grundgebühr pro Dossier:
 
 ###### Art. 10 Ordentliches Bewilligungsverfahren – Im Allgemeinen
 
@@ -213,6 +228,46 @@ beschliesst:
 | 19.06.2017 | Art. 5 | geändert | 01.07.2017 | 2017_054 |
 | 18.03.2022 | Art. 1 Abs. 1, a) | geändert | 01.02.2022 | 2022_032 |
 | 18.03.2022 | Art. 7 Abs. 3 | geändert | 01.02.2022 | 2022_032 |
+| 15.12.2025 | Art. 1 Abs. 2 | aufgehoben | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1a | eingefügt | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 Abs. 1 | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 5 Abs. 2 | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 5 Abs. 3 | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 5 Abs. 3, a) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 5 Abs. 3, b) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 5 Abs. 3, d) | eingefügt | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 5 Abs. 3, e) | eingefügt | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 5 Abs. 3, f) | eingefügt | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 5 Abs. 3, g) | eingefügt | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 5 Abs. 3, h) | eingefügt | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 7 Abs. 1, a), 1. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 7 Abs. 1, a), 2. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 7 Abs. 1, b), 1. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 7 Abs. 1, b), 2. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 7 Abs. 2, a) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 7 Abs. 2, b) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 8 Abs. 1, a) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 8 Abs. 1, b) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 9 Abs. 1 | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 9a | eingefügt | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 10 Abs. 1, a) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 10 Abs. 1, b), 2. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 10 Abs. 1, b), 3. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 10 Abs. 1, c) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 11 Abs. 1, a) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 11 Abs. 1, b), 1. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 11 Abs. 1, b), 2. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 11 Abs. 1, b), 3. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 11 Abs. 1, c) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 12 Abs. 1, b) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 12 Abs. 1, c) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 13 Abs. 1, a) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 13 Abs. 1, b) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 14 Abs. 2, a) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 14 Abs. 2, b) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 15 Abs. 2, a) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 15 Abs. 2, b) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 15 Abs. 2, c) | geändert | 01.01.2026 | 2025_109 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -220,5 +275,45 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 30.06.2015 | 01.07.2015 | 2015_070 |
 | Art. 1 Abs. 1, a) | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 1 Abs. 2 | aufgehoben | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1a | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2 Abs. 1 | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 5 | geändert | 19.06.2017 | 01.07.2017 | 2017_054 |
+| Art. 5 Abs. 2 | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 5 Abs. 3 | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 5 Abs. 3, a) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 5 Abs. 3, b) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 5 Abs. 3, d) | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 5 Abs. 3, e) | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 5 Abs. 3, f) | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 5 Abs. 3, g) | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 5 Abs. 3, h) | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 7 Abs. 1, a), 1. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 7 Abs. 1, a), 2. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 7 Abs. 1, b), 1. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 7 Abs. 1, b), 2. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 7 Abs. 2, a) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 7 Abs. 2, b) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 7 Abs. 3 | geändert | 18.03.2022 | 01.02.2022 | 2022_032 |
+| Art. 8 Abs. 1, a) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 8 Abs. 1, b) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 9 Abs. 1 | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 9a | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 10 Abs. 1, a) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 10 Abs. 1, b), 2. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 10 Abs. 1, b), 3. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 10 Abs. 1, c) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 11 Abs. 1, a) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 11 Abs. 1, b), 1. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 11 Abs. 1, b), 2. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 11 Abs. 1, b), 3. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 11 Abs. 1, c) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 12 Abs. 1, b) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 12 Abs. 1, c) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 13 Abs. 1, a) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 13 Abs. 1, b) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 14 Abs. 2, a) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 14 Abs. 2, b) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 15 Abs. 2, a) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 15 Abs. 2, b) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 15 Abs. 2, c) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
