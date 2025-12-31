@@ -4,8 +4,8 @@ sr: "412.101.220.60"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/585"
 title: "Ordinanza della SEFRI del 9 ottobre 2019 sulla formazione professionale di base Campo professionale «Fabbricazione di strumenti musicali» con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/585/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2019-585-20240401-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/585/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2019-585-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base Campo <br>professionale «Fabbricazione di strumenti musicali» <br>con attestato federale di capacità (AFC)
 
-del 9 ottobre 2019 (Stato 1° aprile 2024)
+del 9 ottobre 2019 (Stato 1° gennaio 2026)
 
 | 54215 | Fabbricante di strumenti a fiato AFC Blasinstrumentenbauerin EFZ / <br>Blasinstrumentenbauer EFZ Factrice d’instruments à vent CFC / <br>Facteur d’instruments à vent CFC |
 |---|---|
@@ -233,7 +233,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>4</sup> L’insegnamento è bilingue, nella lingua nazionale del luogo in cui si trova la scuola professionale e in un’altra lingua nazionale. A seconda delle necessità, i Cantoni rendono possibile l’adozione di misure adeguate per promuovere l’insegnamento in una terza lingua nazionale o in inglese.
 
@@ -332,7 +332,7 @@ Per i corsi specifici fanno stato le tabelle seguenti:
 
 ###### Art. 12
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -437,7 +437,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Fabbricazione e riparazione di strumenti musicali Manutenzione e regolazione di strumenti musicali Messa a punto di strumenti musicali | 80 % |
 | 3 | Colloquio professionale | 10 % |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -557,7 +557,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 28 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI dell’8 agosto 2007[^9] sulla formazione professionale di base Fabbricante di strumenti musicali con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI dell’8 agosto 2007[^11] sulla formazione professionale di base Fabbricante di strumenti musicali con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 29 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -577,6 +577,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2020.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano del 4 aprile 2007 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professione A–Z
-[^8]: RS 412.101.241
-[^9]: [RU 2007 4939, 2017 7331]
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Il piano del 4 aprile 2007 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professione A–Z
+[^9]: RS 412.101.241
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: [RU 2007 4939; 2017 7331]
