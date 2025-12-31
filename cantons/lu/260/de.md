@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "260"
 title: "Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2025-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/260/versions/4400/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/260/versions/4662/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10480"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Gerichte und Behörden in Zivil-, Straf- un
 
 (Justizgesetz, JusG)
 
-vom 10.05.2010 (Stand 01.06.2025)
+vom 10.05.2010 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -296,7 +296,7 @@ beschliesst:
 - a. den Erlass der Geschäftsordnung,
 - b. den Erlass der von der Rechtsordnung vorgesehenen Verordnungen,
 - c. die Wahlvorschläge nach § 7,
-- d. die Wahl des Generalsekretärs oder der Generalsekretärin und des Stellvertreters oder der Stellvertreterin,
+- d. \* die Anstellung des Generalsekretärs oder der Generalsekretärin und des Stellvertreters oder der Stellvertreterin,
 - e. die Konstituierung des Kantonsgerichtes,
 - f. weitere, in der Geschäftsordnung bezeichnete Aufgaben.
 
@@ -1108,6 +1108,7 @@ K 2010 1415 | G 2010 129
 | § 22a | 14.05.2012 | 01.06.2013 | eingefügt | G 2012 189 |
 | § 22b | 14.05.2012 | 01.06.2013 | eingefügt | G 2012 189 |
 | § 22c | 14.05.2012 | 01.06.2013 | eingefügt | G 2012 189 |
+| § 22c Abs. 2, d. | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 22d | 14.05.2012 | 01.06.2013 | eingefügt | G 2012 189 |
 | § 35 Abs. 1, h. | 13.12.2011 | 01.01.2013 | geändert | G 2012 45 |
 | § 35 Abs. 1, k. | 14.05.2012 | 01.06.2013 | geändert | G 2012 207 |
@@ -1206,6 +1207,7 @@ K 2010 1415 | G 2010 129
 | 10.09.2018 | 01.01.2019 | § 79 Abs. 1, d. | geändert | G 2018-063 |
 | 10.09.2018 | 01.01.2019 | § 82 | aufgehoben | G 2018-063 |
 | 21.10.2024 | 01.06.2025 | § 22 Abs. 5 | eingefügt | G 2025-001 |
+| 20.10.2025 | 01.01.2026 | § 22c Abs. 2, d. | geändert | G 2026-004 |
 
 [^1]: KR 2010 534
 [^2]: SR 272 (AS 2010 1739). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
