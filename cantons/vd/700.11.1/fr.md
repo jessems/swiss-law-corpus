@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "700.11.1"
 title: "RÈGLEMENT d'application de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions"
 lang: "fr"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/256102/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258027/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19108"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2023 jusqu'au 31.12.2025 (Actuelle)
-Document généré le : 23.10.2025
+Entrée en vigueur dès le 01.01.2026 (Actuelle)
+Document généré le : 01.01.2026
 
 RÈGLEMENT
 700.11.1
@@ -976,7 +976,7 @@ et entre bâtiments et limites de propriété.
 
 Art. 68c
 
-17
+17, 18
 
 1 L'installation d'une pompe à chaleur air/eau ou air/air à l'intérieur d'un bâtiment existant est dispensé
 
@@ -999,20 +999,19 @@ elle ne porte pas atteinte à d'autres intérêts publics prépondérants ;
 
 d.
 
-le rapport entre sa puissance de chauffe, la puissance acoustique maximale de nuit et la distance
-minimale au récepteur, selon les valeurs déterminées dans les tableaux contenus à l'annexe IV, est
-respecté.
+le rapport entre sa puissance de chauffe, la puissance acoustique et la distance minimale au
+récepteur, selon les valeurs déterminées dans les tableaux contenus à l'annexe IV, est respecté.
 
 3 Les pompes à chaleur air/eau et air/air installées à l'extérieur d'un bâtiment doivent être placées et
 
 orientées de manière à minimiser autant que possible les immissions de bruit auprès des voisins et
 dans le respect du principe de prévention (art. 11 LPE).
 
-10
-17
-
 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
 Modifié par le règlement du 14.06.2023 entré en vigueur le 01.08.2023
+18 Modifié par le règlement du 01.10.2025 entré en vigueur le 01.01.2026
+10
+17
 
 15
 
@@ -1020,17 +1019,12 @@ Modifié par le règlement du 14.06.2023 entré en vigueur le 01.08.2023
 
 formulaire d'annonce mis à disposition par le service en charge de l'environnement en y joignant le plan
 de situation et la fiche technique. L'article 103, alinéas 4 et 5 de la loi, est applicable pour le surplus.
-5 A une altitude de plus de 1'000 mètres, une pompe à chaleur air/eau ou air/air n'est dispensée
-
-d'autorisation que pour un bâtiment existant Minergie ou équivalent. L'équivalence Minergie est admise
-pour un bâtiment dont la performance énergétique correspond au minimum à la classe C de la
-catégorie enveloppe du Certificat énergétique cantonal des bâtiments (CECB). L'installation d'un
-chauffe-eau à pompe à chaleur n'est pas visée par la présente disposition.
+5 ...
 
 Art. 69
 
 Pièces et indications à fournir avec la demande de permis de construire 2, 3, 6, 7,
-9, 10
+9, 10, 18
 
 1 Dans les cas de constructions nouvelles, d'agrandissements, de surélévations, de transformations
 
@@ -1049,8 +1043,7 @@ les noms et prénoms ou la raison sociale des propriétaires voisins;
 
 c.
 
-les coordonnées cartographiques du bâtiment concerné ou projeté avec indication sur le plan
-de leur localisation;
+les coordonnées moyennes du projet;
 
 d.
 
@@ -1086,6 +1079,15 @@ j.
 
 les limites ou l'indication des secteurs de protection des eaux.
 
+-
+
+...
+
+k.
+
+la référence architecte dans chaque nouveau bâtiment, lorsque le projet contient plusieurs
+nouveaux bâtiments;
+
 Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
 Modifié par le règlement du 23.12.1993 entré en vigueur le 01.02.1994
 6
@@ -1095,15 +1097,28 @@ Modifié par le règlement du 16.12.2004 entré en vigueur le 01.12.2004
 9
 Modifié par le règlement du 04.10.2006 entré en vigueur le 01.11.2006
 10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+18 Modifié par le règlement du 01.10.2025 entré en vigueur le 01.01.2026
 2
 3
 
 16
 
+l.
+
+le numéro d'entrée de l'adresse officielle projetée, lorsque déjà attribué par la commune;
+
+m.
+
+la nécessité de mettre à jour le plan du registre foncier une fois le projet réalisé.
 -
 
-L'ingénieur géomètre breveté authentifie la conformité du plan de situation au plan cadastral
-mis à jour et les indications mentionnées.
+L'ingénieur géomètre breveté authentifie la conformité du plan de situation au plan
+cadastral mis à jour et les indications mentionnées.
+
+-
+
+L'ingénieur géomètre breveté transmet les informations relatives aux bâtiments et aux
+adresses projetés au service en charge de la mensuration officielle.
 
 1bis. s'agissant des objets pouvant être dispensés d'enquête publique ou des transformations ou des
 changements d'affectation de constructions ou d'installations conformes aux dispositions légales et
@@ -1174,6 +1189,9 @@ l'environnement;
 
 pour les projets touchant des locaux à usage sensible au bruit au sens de l'article 2, alinéa 6, de
 l'ordonnance sur la protection contre le bruit (OPB ), des pièces renseignant sur:
+
+17
+
 a.
 
 le bruit extérieur, dans la mesure où les valeurs limites d'immissions sont dépassée;
@@ -1185,8 +1203,6 @@ l'affectation des locaux;
 c.
 
 les éléments extérieurs et les éléments de séparation des locaux à usage sensible au bruit;
-
-17
 
 12.
 
@@ -1255,6 +1271,16 @@ d.
 le(s) propriétaire(s) et promettant(s) acquéreur(s) éventuel(s) ou le(s) bénéficiaire(s) d'un droit
 distinct et permanent,
 
+Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
+Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
+3
+Modifié par le règlement du 23.12.1993 entré en vigueur le 01.02.1994
+10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+2
+6
+
+18
+
 e.
 
 l'auteur des plans (personne physique),
@@ -1267,16 +1293,6 @@ g.
 
 les dérogations requises, avec l'indication des dispositions légales ou réglementaires sur lesquelles
 elles sont fondées,
-
-Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
-Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
-3
-Modifié par le règlement du 23.12.1993 entré en vigueur le 01.02.1994
-10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-2
-6
-
-18
 
 h.
 
@@ -1335,6 +1351,15 @@ Numéro de référence et préfixe 2, 6, 10
 1 Chaque demande publiée dans la Feuille des avis officiels portera un numéro de référence,
 
 comportant un préfixe :
+
+Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
+Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
+10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
+2
+6
+
+19
+
 -
 
 A pour une demande d'autorisation préalable d'implantation,
@@ -1346,14 +1371,6 @@ P pour une demande de permis de construire,
 -
 
 C pour une mise à l'enquête complémentaire,
-
-Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
-Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
-10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
-2
-6
-
-19
 
 -
 
@@ -1413,13 +1430,6 @@ Objets pouvant être dispensés d'enquête publique 6, 10
 
 pour autant qu'aucun intérêt public prépondérant ne soit touché et qu'ils ne soient pas susceptibles de
 porter atteinte à des intérêts dignes de protection, en particulier à ceux des voisins :
--
-
-les constructions et installations de minime importance ne servant pas à l'habitation ou à l'activité
-professionnelle, telles que cabane, garage à deux voitures, place de stationnement pour trois
-voitures, chemin d'accès privé pour véhicules motorisés, piscine non couverte, clôture fixe ou mur de
-clôture, ouvrage lié à l'utilisation des énergies renouvelables et antenne réceptrice privée ou
-collective de petites dimensions ;
 
 Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
 Modifié par le règlement du 23.12.1993 entré en vigueur le 01.02.1994
@@ -1430,6 +1440,14 @@ Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
 3
 
 20
+
+-
+
+les constructions et installations de minime importance ne servant pas à l'habitation ou à l'activité
+professionnelle, telles que cabane, garage à deux voitures, place de stationnement pour trois
+voitures, chemin d'accès privé pour véhicules motorisés, piscine non couverte, clôture fixe ou mur de
+clôture, ouvrage lié à l'utilisation des énergies renouvelables et antenne réceptrice privée ou
+collective de petites dimensions ;
 
 -
 
@@ -1485,14 +1503,6 @@ mandataire via le site de la CAMAC ou sur les sites officiels des services conce
 à la commune. Il lui transmet également une version électronique certifiée identique de la demande
 complète.
 
-1quater Le requérant ou son mandataire certifie au moyen d'une formule mise à disposition par le service,
-
-signée et scannée, l'identité de la version électroniques des plans et des pièces annexes à leur version
-papier. En cas de divergence, la version papier fait foi.
-1quinquies La Municipalité contrôle les documents transmis ainsi que l'identité de leur version
-
-électronique.
-
 Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
 Modifié par le règlement du 23.12.1993 entré en vigueur le 01.02.1994
 6
@@ -1505,6 +1515,14 @@ Modifié par le règlement du 21.12.2005 entré en vigueur le 01.02.2006
 3
 
 21
+
+1quater Le requérant ou son mandataire certifie au moyen d'une formule mise à disposition par le service,
+
+signée et scannée, l'identité de la version électroniques des plans et des pièces annexes à leur version
+papier. En cas de divergence, la version papier fait foi.
+1quinquies La Municipalité contrôle les documents transmis ainsi que l'identité de leur version
+
+électronique.
 
 2 La Municipalité transmet la demande complète à la CAMAC par voie électronique par le biais du
 
@@ -1562,10 +1580,6 @@ b.
 l'administration possède l'équipement nécessaire pour assurer un suivi des dossiers, notamment sur
 le plan informatique.
 
-3 La décision de délégation peut contenir des conditions ou restrictions particulières. Le Conseil d'Etat
-
-établit des directives.
-
 Modifié par le règlement du 27.08.1990 entré en vigueur le 01.10.1990
 Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
 10 Modifié par le règlement du 06.02.2008 entré en vigueur le 01.03.2008
@@ -1573,6 +1587,10 @@ Modifié par le règlement du 14.05.2001 entré en vigueur le 14.05.2001
 6
 
 22
+
+3 La décision de délégation peut contenir des conditions ou restrictions particulières. Le Conseil d'Etat
+
+établit des directives.
 
 Art. 74b
 
@@ -1922,7 +1940,7 @@ Autorité chargée de l'exécution du règlement 6
 
 1 Le département est chargé de l'exécution du présent règlement.
 
-Annexes 2, 3, 6, 7, 9, 16, 17
+Annexes 2, 3, 6, 7, 9, 16, 17, 18
 1. Annexe I
 2. Annexe II
 3. Annexe III
@@ -1938,6 +1956,7 @@ Modifié par le règlement du 16.12.2004 entré en vigueur le 01.12.2004
 Modifié par le règlement du 04.10.2006 entré en vigueur le 01.11.2006
 16 Modifié par le règlement du 14.12.2022 entré en vigueur le 01.01.2023
 17 Modifié par le règlement du 14.06.2023 entré en vigueur le 01.08.2023
+18 Modifié par le règlement du 01.10.2025 entré en vigueur le 01.01.2026
 6
 2
 
@@ -2521,60 +2540,66 @@ Chiffres 9 et 10 : inchangés.
 Annexe IV
 
 Annexe IV
-au règle me nt du 19 se pte mbre 1986 d'application de la loi du 4 décembre
-1985 sur l'aménage me nt du te rritoire e t le s constructions (LATC)
-De gré de se nsibilité au bruit du réce pte ur II
 
-Puissance de chauffe
-A-7/W35
-Inférieure à 10 kW
-Entre 10 et 15 kW
-Entre 16 et 20 kW
-Entre 21 et 30 kW
-Supérieure à 30 kW
+Puissance de chauffe A7/W35 [kW]
 
-Puissance acoustique
-maximale de nuit LwA,
-max. nuit [dB(A}]
-49
+Valeur maximale de
+la puissance
+acoustique pour
+une température
+extérieure de 2°C
+LWA2°C [dB(A)]
+
+Distance minimale
+au récepteur le plus
+exposé [m] dans
+une zone de degré
+de sensibilité au
+bruit II
+
+Distance minimale
+au récepteur le
+plus exposé [m]
+dans une zone de
+degré de sensibilité
+au bruit III ou IV
+
+51
+
+8
+
+4
+
 53
+
+10
+
+6
+
+de 15 à moins de 20
+
 57
+
+15
+
+9
+
+de 20 à moins de 30
+
 59
+
+18
+
+11
+
+Supérieure ou égale à 30
+
 61
 
-Distance minimale au
-récepteur le plus
-exposé [m]
-6
-9
-15
-18
 23
 
-Degré de sensibilité au bruit du récepteur III et IV
-Puissance de chauffe Puissance acoustique Distance minimale au
-maximale de nuit LwA, récepteur le plus
-A-7/W35
-exposé [m]
-max. nuit [dB(A}]
-4
-à
-10
-kW
-49
-Inférieure
-6
-53
-Entre 10 et 15 kW
-9
-57
-Entre 16 et 20 kW
-11
-Entre 21 et 30 kW
-59
 14
-Supérieure à 30 kW
-61
-La distance minimale au récepteur le plus exposé doit être mesurée
-entre la source de bruit et le local de réception voisin le plus
-exposé.
+
+Inférieure à 15
+
+2
