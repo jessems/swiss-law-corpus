@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.111"
 title: "Personal- und Lohnverordnung"
 lang: "de"
-version: "2024-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.111/versions/3588/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.111/versions/3850/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1191"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personal- und Lohnverordnung
 
 (PLV)
 
-Vom 25.09.2000 (Stand 01.05.2024)
+Vom 25.09.2000 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -295,7 +295,7 @@ beschliesst:
 - a) Wurden weniger Ferientage bezogen, werden zur Berechnung der Ferientage nach neuem Beschäftigungsgrad die gesamte Sollarbeitszeit der nicht bezogenen Ferientage nach altem Beschäftigungsgrad und der Ferienanspruch nach neuem Beschäftigungsgrad addiert und das Ergebnis durch die tägliche Sollarbeitszeit nach neuem Beschäftigungsgrad dividiert.
 - b) Wurden mehr Ferientage bezogen, wird zur Berechnung der Ferientage nach neuem Beschäftigungsgrad die gesamte Sollarbeitszeit der zu viel bezogenen Ferientage nach altem Beschäftigungsgrad vom Ferienanspruch nach neuem Beschäftigungsgrad subtrahiert und das Ergebnis durch die tägliche Sollarbeitszeit nach neuem Beschäftigungsgrad dividiert.
 
-<sup>3</sup> Die Berechnungen gemäss Absatz 2 erfolgen in Stunden, die Ergebnisse werden mathematisch auf Halbtage aufgerundet.
+<sup>3</sup> Die Berechnungen gemäss Absatz 2 erfolgen in Stunden und Minuten. \*
 
 <sup>4</sup> Die Änderung des Beschäftigungsgrads darf erst dann vollzogen werden, wenn nach den Berechnungen gemäss den Absätzen 2 und 3 der Ferienanspruch gemäss § 28 Abs. 1 gewährleistet ist.
 
@@ -309,7 +309,9 @@ beschliesst:
 
 <sup>1</sup> Feiertage sind den Wochenendtagen gleichgestellt. Als Feiertage gelten Karfreitag, Ostermontag, Auffahrtstag, Pfingstmontag, sowie Neujahr, Berchtoldstag, Weihnachten, Stephanstag, der Bundesfeiertag und der Nachmittag des 1. Mai.
 
-<sup>2</sup> Der Maienzug Aarau, der Rutenzug Brugg, das Jugendfest Lenzburg, das Kinderfest Zofingen sowie der Verenatag Zurzach gelten ebenfalls als Feiertage. An den anderen Arbeitsorten können die Mitarbeitenden individuell einen zusätzlichen freien Tag beziehen.
+<sup>2</sup> Der Maienzug Aarau, der Rutenzug Brugg, das Jugendfest Lenzburg, das Kinderfest Zofingen sowie der Verenatag Zurzach gelten für die Arbeitsorte in den entsprechenden Bezirken ebenfalls als Feiertage. \*
+
+<sup>3</sup> Für die von Absatz 2 abweichenden Arbeitsorte legen die Departemente, die Staatskanzlei und die Gerichte einheitlich pro Arbeitsort fest, welcher Tag als zusätzlicher freier Tag für alle Mitarbeitenden, die dort arbeiten, gilt. \*
 
 ###### § 33 Bezahlter Kurzurlaub \*
 
@@ -661,6 +663,9 @@ Pfirter
 | 02.11.2022 | 01.08.2022 | § 59 Abs. 3 | eingefügt | 2022/16-01 |
 | 28.06.2023 | 01.10.2023 | Ingress | geändert | 2023/07-06 |
 | 28.06.2023 | 01.10.2023 | § 26b | eingefügt | 2023/07-06 |
+| 02.07.2025 | 01.01.2026 | § 30a Abs. 3 | geändert | 2025/05-10 |
+| 02.07.2025 | 01.01.2026 | § 32 Abs. 2 | geändert | 2025/05-10 |
+| 02.07.2025 | 01.01.2026 | § 32 Abs. 3 | eingefügt | 2025/05-10 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -707,7 +712,10 @@ Pfirter
 | § 29 Abs. 2 | 24.10.2012 | 01.01.2013 | geändert | 2012/7-24 |
 | § 30 | 16.08.2006 | 01.01.2007 | totalrevidiert | 2006 S. 166 |
 | § 30a | 16.10.2019 | 01.01.2020 | eingefügt | 2019/7-09 |
+| § 30a Abs. 3 | 02.07.2025 | 01.01.2026 | geändert | 2025/05-10 |
 | § 32 | 23.10.2002 | 01.01.2003 | totalrevidiert | 2002 S. 434 |
+| § 32 Abs. 2 | 02.07.2025 | 01.01.2026 | geändert | 2025/05-10 |
+| § 32 Abs. 3 | 02.07.2025 | 01.01.2026 | eingefügt | 2025/05-10 |
 | § 33 | 24.10.2012 | 01.01.2013 | Titel geändert | 2012/7-24 |
 | § 33 Abs. 1, lit. a) | 16.08.2006 | 01.01.2007 | geändert | 2006 S. 166 |
 | § 33 Abs. 1, lit. b) | 16.08.2006 | 01.01.2007 | geändert | 2006 S. 166 |
