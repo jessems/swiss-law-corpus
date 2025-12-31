@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I D/22/3"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2023-05-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20D/22/3/versions/2421/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20D/22/3/versions/2613/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7673"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung über die politischen Rechte
 
 (VPR)
 
-Vom 21.11.2017 (Stand 01.05.2023)
+Vom 21.11.2017 (Stand 01.01.2026)
 
 Der Regierungsrat,
 
-gestützt auf das Gesetz über die politischen Rechte[^1],
+gestützt auf Artikel 34a Absatz 2, Artikel 59a Absatz 4 und Artikel 60a Absatz 2 des Gesetzes über die politischen Rechte[^1], \*
 
 erlässt:
 
@@ -100,6 +100,10 @@ erlässt:
 
 <sup>5</sup> Für Herstellung und Verteilung der Stimmrechtsausweise für sämtliche übrigen Wahlen und Abstimmungen sind die Gemeinden zuständig. Sie tragen die Kosten. Sie können die Herstellung an den Kanton delegieren.
 
+###### Art. 7a \* Datenbearbeitung
+
+<sup>1</sup> Die Staatskanzlei ist zwecks Herstellung der Stimmrechtsausweise zur Bearbeitung von Personendaten aus dem Stimmregister der Gemeinden berechtigt. Zur Adressierung erhält sie von den Gemeinden Name, Vorname und Adresse der zum massgeblichen Zeitpunkt im Stimmregister der Gemeinde aufgeführten Stimmberechtigten.
+
 ###### Art. 8 Nachträgliche Abgabe
 
 <sup>1</sup> Der Stimmrechtsausweis für die Landsgemeinde wird nachträglich abgegeben, wenn Stimmberechtigte nach dem ordentlichen Versand in das Stimmregister eingetragen werden oder wenn sie den Nichtempfang oder Verlust glaubhaft machen.
@@ -140,6 +144,14 @@ erlässt:
 
 <sup>3</sup> Die Kosten für die Herstellung und Zustellung trägt der Kanton; die Kosten für die Verteilung die Gemeinden.
 
+###### Art. 11a \* Verzicht auf das Landsgemeindememorial
+
+<sup>1</sup> Stimmberechtigte können auf die Zustellung des Landsgemeindememorials in physischer Form verzichten.
+
+<sup>2</sup> Der Verzicht ist der für die Führung des Stimmregisters zuständigen Stelle der Gemeinde mitzuteilen.
+
+<sup>3</sup> Ein Verzicht gilt für alle Stimmberechtigten, die im gleichen Haushalt leben. Davon ausgenommen sind Kollektivhaushalte.
+
 ###### Art. 12 Nachträgliche Abgabe
 
 <sup>1</sup> Das Stimm- und Wahlmaterial wird nachträglich abgegeben, wenn Stimmberechtigte nach dem ordentlichen Versand in das Stimmregister eingetragen werden oder den Nichtempfang oder Verlust der Unterlagen glaubhaft machen.
@@ -178,16 +190,13 @@ erlässt:
 
 <sup>2</sup> Die Ergebnisse der Verteilung sind im Amtsblatt bekannt zu geben.
 
-### 3.1.2 Freiwilliges Anmeldeverfahren bei Wahlen im Mehrheitswahlverfahren
+### 3.1.2 Anmeldeverfahren bei Wahlen im Mehrheitswahlverfahren \*
 
-###### Art. 16 Zeitpunkt
+###### Art. 16 Angaben \*
 
-<sup>1</sup> Für erste Wahlgänge können interessierte Personen ihre Kandidatur bis spätestens am siebten Montag vor dem Abstimmungstag melden: \*
+<sup>1</sup> … \*
 
-- a. bei der Staatskanzlei für die Wahl des Regierungsrates, des Nationalrates und der Ständeräte;
-- b. bei der Gemeindekanzlei bei Gemeindewahlen nach Artikel 30 Absatz 1 Buchstaben b–e des Gesetzes über die politischen Rechte[^2].
-
-<sup>2</sup> Die Mitteilung hat zu enthalten: \*
+<sup>2</sup> Die Anmeldung der Kandidatur hat zu enthalten: \*
 
 - a. \* amtliche Namen und Vornamen;
 - b. \* Namen und Vornamen, unter denen die Person politisch oder im Alltag bekannt ist;
@@ -197,16 +206,12 @@ erlässt:
 - f. \* Heimatorte einschliesslich Kantonszugehörigkeit;
 - g. \* Zugehörigkeit zu einer Partei bzw. einer politischen Gruppierung;
 - h. \* Beruf;
-- i. \* eindeutige Bezeichnung des angestrebten Amtes;
-- j. \* Zusatz «bisher», wenn die Person das Amt innehat.
+- i. \* eindeutige Bezeichnung des angestrebten Amtes.
+- j. \* …
 
-<sup>3</sup> Die Kandidatur ist durch Unterschrift zu bestätigen.
+<sup>3–4</sup> … \*
 
-<sup>4</sup> Bei zweiten Wahlgängen hat die Anmeldung innert drei Tagen seit dem ersten Wahlgang zu erfolgen.
-
-###### Art. 17 Information
-
-<sup>1</sup> Die Staatskanzlei bzw. die Gemeindekanzlei sorgt für eine angemessene Information der Stimmberechtigten über die innert Frist gemeldeten Kandidaturen.
+###### Art. 17 \* …
 
 ### 3.1.3. Wahlvorschläge und Listen bei Wahlen im Verhältniswahlverfahren
 
@@ -224,8 +229,8 @@ erlässt:
 - b. vorgeschlagene Personen, die nicht wahlfähig sind;
 - c. vorgeschlagene Personen, die mehr als zweimal aufgeführt sind;
 - d. vorgeschlagene Personen, die bereits auf einem anderen Wahlvorschlag desselben Wahlkreises aufgeführt sind;
-- e. überzählige vorgeschlagene Personen von unten nach oben und von rechts nach links;
-- f. unterzeichnende Personen, die nicht im Wahlkreis wohnen oder nicht stimmberechtigt sind.
+- e. \* überzählige vorgeschlagene Personen von unten nach oben und von rechts nach links.
+- f. \* …
 
 ###### Art. 19 Ergänzung der Wahlvorschläge
 
@@ -233,7 +238,7 @@ erlässt:
 
 - a. vorgeschlagene Personen gestrichen werden mussten;
 - b. die Unterschrift vorgeschlagener Personen fehlt;
-- c. die Zahl der unterzeichnenden Stimmberechtigten nicht genügt;
+- c. \* …
 - d. die Listenbezeichnung aufgrund von Verwechslungsgefahr angepasst werden muss.
 
 <sup>2</sup> Für die Ergänzung ist der für den Wahlvorschlag verantwortlichen Person eine Frist von drei Tagen anzusetzen.
@@ -306,7 +311,7 @@ erlässt:
 
 <sup>2</sup> Sie schliesst am letzten Vortag vor dem Abstimmungstag um 12.00 Uhr.
 
-<sup>3</sup> Massgebend ist die Schweizer Zeit, das heisst die Mitteleuropäische Zeit (MEZ) unter Berücksichtigung der Sommerzeit gemäss Bundesgesetz über das Messwesen[^3].
+<sup>3</sup> Massgebend ist die Schweizer Zeit, das heisst die Mitteleuropäische Zeit (MEZ) unter Berücksichtigung der Sommerzeit gemäss Bundesgesetz über das Messwesen[^2].
 
 ###### Art. 26 Briefliche Stimmabgabe
 
@@ -390,7 +395,7 @@ erlässt:
 
 <sup>2</sup> Die Streichungen und Markierungen sind als solche erkennbar vorzunehmen.
 
-<sup>3</sup> Zur Prüfung der Wahlfähigkeit nach Absatz 1 Buchstabe b können die kommunalen Wahlbüros auf die kantonale Datenplattform gemäss Artikel 14 des Einführungsgesetzes zum Registerharmonisierungsgesetz[^4] zugreifen.
+<sup>3</sup> Zur Prüfung der Wahlfähigkeit nach Absatz 1 Buchstabe b können die kommunalen Wahlbüros auf die kantonale Datenplattform gemäss Artikel 14 des Einführungsgesetzes zum Registerharmonisierungsgesetz[^3] zugreifen.
 
 ###### Art. 31 Unveränderte und veränderte Listen
 
@@ -483,6 +488,20 @@ erlässt:
 
 <sup>1</sup> Die Einberufung der Landsgemeinde erfolgt durch Bekanntmachung im Amtsblatt.
 
+###### Art. 39a \* Massnahmen für Stimmberechtigte mit Behinderungen
+
+<sup>1</sup> Stimmberechtigte mit Behinderungen oder ihre Vertretung haben ihre Bedürfnisse betreffend die Ausübung ihres Stimmrechts einzureichen:
+
+- a. bis spätestens 14 Tage vor der Landsgemeinde bei der Staatskanzlei;
+- b. bis spätestens 14 Tage vor der Gemeindeversammlung bei der Gemeindekanzlei.
+
+###### Art. 39b \* Massnahmen zur Erleichterung der Teilnahme
+
+<sup>1</sup> Massnahmen zur Erleichterung der Teilnahme sind:
+
+- a. kostenloser öffentlicher Verkehr für Stimmberechtigte sowie Kinder und Jugendliche bis 16 Jahre;
+- b. Hütedienst für die Kinder von Stimmberechtigten für die Dauer der Landsgemeinde.
+
 ###### Art. 40 Ausübung des Stimmrechts
 
 <sup>1</sup> Das Stimmrecht wird durch Hochhalten des Stimmrechtsausweises ausgeübt.
@@ -501,7 +520,7 @@ erlässt:
 
 <sup>1</sup> Die Stimmrechtsbescheinigung wird erteilt, wenn die unterzeichnende Person am Tag, an dem die Unterschriftenliste zur Bescheinigung eingereicht wird, im Stimmregister eingetragen ist.
 
-<sup>2</sup> Wird die Stimmrechtsbescheinigung verweigert, ist dies mit einem der Stichworte gemäss Artikel 19 Absatz 2 der eidgenössischen Verordnung über die politischen Rechte[^5] zu begründen.
+<sup>2</sup> Wird die Stimmrechtsbescheinigung verweigert, ist dies mit einem der Stichworte gemäss Artikel 19 Absatz 2 der eidgenössischen Verordnung über die politischen Rechte[^4] zu begründen.
 
 ###### Art. 44 Einreichung Unterschriftenlisten
 
@@ -537,14 +556,38 @@ SBE 2017 26
 | 25.04.2023 | 01.05.2023 | Art. 16 Abs. 2, i. | eingefügt | SBE 2023 14 |
 | 25.04.2023 | 01.05.2023 | Art. 16 Abs. 2, j. | eingefügt | SBE 2023 14 |
 | 25.04.2023 | 01.05.2023 | Art. 46 | aufgehoben | SBE 2023 14 |
+| 09.12.2025 | 01.01.2026 | Ingress | geändert | SBE 2025 47 |
+| 09.12.2025 | 01.01.2026 | Art. 7a | eingefügt | SBE 2025 47 |
+| 09.12.2025 | 01.01.2026 | Art. 11a | eingefügt | SBE 2025 47 |
+| 09.12.2025 | 01.01.2026 | Titel 3.1.2 | geändert | SBE 2025 47 |
+| 09.12.2025 | 01.01.2026 | Art. 16 | Sachüberschrift geänd. | SBE 2025 47 |
+| 09.12.2025 | 01.01.2026 | Art. 16 Abs. 1 | aufgehoben | SBE 2025 47 |
+| 09.12.2025 | 01.01.2026 | Art. 16 Abs. 2 | geändert | SBE 2025 47 |
+| 09.12.2025 | 01.01.2026 | Art. 16 Abs. 2, i. | geändert | SBE 2025 47 |
+| 09.12.2025 | 01.01.2026 | Art. 16 Abs. 2, j. | aufgehoben | SBE 2025 47 |
+| 09.12.2025 | 01.01.2026 | Art. 16 Abs. 3 | aufgehoben | SBE 2025 47 |
+| 09.12.2025 | 01.01.2026 | Art. 16 Abs. 4 | aufgehoben | SBE 2025 47 |
+| 09.12.2025 | 01.01.2026 | Art. 17 | aufgehoben | SBE 2025 47 |
+| 09.12.2025 | 01.01.2026 | Art. 18 Abs. 4, e. | geändert | SBE 2025 47 |
+| 09.12.2025 | 01.01.2026 | Art. 18 Abs. 4, f. | aufgehoben | SBE 2025 47 |
+| 09.12.2025 | 01.01.2026 | Art. 19 Abs. 1, c. | aufgehoben | SBE 2025 47 |
+| 09.12.2025 | 01.01.2026 | Art. 39a | eingefügt | SBE 2025 47 |
+| 09.12.2025 | 01.01.2026 | Art. 39b | eingefügt | SBE 2025 47 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.11.2017 | 01.01.2018 | Erstfassung | SBE 2017 26 |
+| Ingress | 09.12.2025 | 01.01.2026 | geändert | SBE 2025 47 |
+| Art. 7a | 09.12.2025 | 01.01.2026 | eingefügt | SBE 2025 47 |
+| Art. 11a | 09.12.2025 | 01.01.2026 | eingefügt | SBE 2025 47 |
+| Titel 3.1.2 | 09.12.2025 | 01.01.2026 | geändert | SBE 2025 47 |
+| Art. 16 | 09.12.2025 | 01.01.2026 | Sachüberschrift geänd. | SBE 2025 47 |
 | Art. 16 Abs. 1 | 25.04.2023 | 01.05.2023 | geändert | SBE 2023 14 |
+| Art. 16 Abs. 1 | 09.12.2025 | 01.01.2026 | aufgehoben | SBE 2025 47 |
 | Art. 16 Abs. 2 | 25.04.2023 | 01.05.2023 | geändert | SBE 2023 14 |
+| Art. 16 Abs. 2 | 09.12.2025 | 01.01.2026 | geändert | SBE 2025 47 |
 | Art. 16 Abs. 2, a. | 25.04.2023 | 01.05.2023 | eingefügt | SBE 2023 14 |
 | Art. 16 Abs. 2, b. | 25.04.2023 | 01.05.2023 | eingefügt | SBE 2023 14 |
 | Art. 16 Abs. 2, c. | 25.04.2023 | 01.05.2023 | eingefügt | SBE 2023 14 |
@@ -554,11 +597,20 @@ SBE 2017 26
 | Art. 16 Abs. 2, g. | 25.04.2023 | 01.05.2023 | eingefügt | SBE 2023 14 |
 | Art. 16 Abs. 2, h. | 25.04.2023 | 01.05.2023 | eingefügt | SBE 2023 14 |
 | Art. 16 Abs. 2, i. | 25.04.2023 | 01.05.2023 | eingefügt | SBE 2023 14 |
+| Art. 16 Abs. 2, i. | 09.12.2025 | 01.01.2026 | geändert | SBE 2025 47 |
 | Art. 16 Abs. 2, j. | 25.04.2023 | 01.05.2023 | eingefügt | SBE 2023 14 |
+| Art. 16 Abs. 2, j. | 09.12.2025 | 01.01.2026 | aufgehoben | SBE 2025 47 |
+| Art. 16 Abs. 3 | 09.12.2025 | 01.01.2026 | aufgehoben | SBE 2025 47 |
+| Art. 16 Abs. 4 | 09.12.2025 | 01.01.2026 | aufgehoben | SBE 2025 47 |
+| Art. 17 | 09.12.2025 | 01.01.2026 | aufgehoben | SBE 2025 47 |
+| Art. 18 Abs. 4, e. | 09.12.2025 | 01.01.2026 | geändert | SBE 2025 47 |
+| Art. 18 Abs. 4, f. | 09.12.2025 | 01.01.2026 | aufgehoben | SBE 2025 47 |
+| Art. 19 Abs. 1, c. | 09.12.2025 | 01.01.2026 | aufgehoben | SBE 2025 47 |
+| Art. 39a | 09.12.2025 | 01.01.2026 | eingefügt | SBE 2025 47 |
+| Art. 39b | 09.12.2025 | 01.01.2026 | eingefügt | SBE 2025 47 |
 | Art. 46 | 25.04.2023 | 01.05.2023 | aufgehoben | SBE 2023 14 |
 
 [^1]: GS I D/22/2
-[^2]: GS I D/22/2
-[^3]: SR 941.20
-[^4]: GS I C/21/2
-[^5]: SR 161.11
+[^2]: SR 941.20
+[^3]: GS I C/21/2
+[^4]: SR 161.11
