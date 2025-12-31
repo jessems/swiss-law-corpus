@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.152"
 title: "Verordnung über die Aufsicht über Stiftungen"
 lang: "de"
-version: "2019-10-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/212.152/versions/4857/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/212.152/versions/5582/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16211"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Aufsicht über Stiftungen\*
 
 (VAS)
 
-Vom 19.10.1998 (Stand 01.10.2019)
+Vom 19.10.1998 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -106,7 +106,7 @@ beschliesst:
 <sup>1</sup> Die Stiftung reicht der Aufsichtsbehörde alljährlich innerhalb von 6 Monaten seit Ablauf des Rechnungsjahres die folgenden Unterlagen ein:
 
 - a) die vom Stiftungsrat genehmigte, rechtsgültig unterzeichnete Jahresrechnung mit Bilanz, Betriebsrechnung und Anhang mit den Vorjahreszahlen,
-- b) ein Verzeichnis der Vermögensanlagen,
+- b)\* …
 - c) den Bericht der Revisionsstelle,
 - d)\* gegebenenfalls den umfassenden Bericht nach Artikel 728b Absatz 1 OR [^3]
 - e)\* ein Verzeichnis der personellen Zusammensetzung ihrer Organe mit dem Hinweis über die Zeichnungsberechtigung,
@@ -259,6 +259,7 @@ GS 94, 589
 | 19.12.2017 | 01.01.2018 | Titel 6. | geändert | GS 2017, 59 |
 | 19.12.2017 | 01.01.2018 | § 12 Abs. 3 | eingefügt | GS 2017, 59 |
 | 11.06.2019 | 01.10.2019 | § 5<sup>bis</sup> Abs. 3 | geändert | GS 2019, 20 |
+| 23.09.2025 | 01.01.2026 | § 7 Abs. 1, b) | aufgehoben | GS 2025, 42 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -309,6 +310,7 @@ GS 94, 589
 | § 6 Abs. 1 | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
 | § 6 Abs. 1 | 19.12.2017 | 01.01.2018 | geändert | GS 2017, 59 |
 | § 7 | 16.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 7 Abs. 1, b) | 23.09.2025 | 01.01.2026 | aufgehoben | GS 2025, 42 |
 | § 7 Abs. 1, d) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
 | § 7 Abs. 1, e) | 06.03.2012 | 01.01.2012 | geändert | GS 2012, 14 |
 | § 7 Abs. 1, f) | 06.03.2012 | 01.01.2012 | eingefügt | GS 2012, 14 |
