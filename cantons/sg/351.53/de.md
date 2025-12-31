@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.53"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.53/versions/3435/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/351.53/versions/3832/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16763"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Vergütung von Krankheits- und Behinderungskosten bei de
 
 (VKB)
 
-vom 11.12.2007 (Stand 01.01.2023)
+vom 11.12.2007 (Stand 01.01.2026)
 
 Die Regierung des Kantons St.Gallen
 
@@ -116,16 +116,24 @@ als Verordnung:[^2]
 
 ###### Art. 9a\* Angebote des betreuten Wohnens a) Anerkennung
 
-<sup>1</sup> Anbieter des betreuten Wohnens reichen das Gesuch um Anerkennung dem Amt für Soziales ein. Es enthält:
+<sup>1</sup> Anbieter des betreuten Wohnens reichen das Gesuch um Anerkennung beim zuständigen Departement ein. Es enthält:\*
 
 - a) Bedarfsausweis der zuständigen Behörde;
 - b) Angaben zur Trägerschaft des Angebots;
 - c) Nachweis, wonach die Bauten die Vorgaben der Norm SIA 500 «Hindernisfreie Bauten» erfüllen. Kann der Nachweis nicht erbracht werden, ist die fehlende Notwendigkeit konzeptionell zu begründen;
 - d) Beschreibung des Leistungsangebots, insbesondere Sicherheitsleistungen und Bereitstellung der Grundbetreuung.
 
-<sup>2</sup> Das Departement des Innern erteilt und entzieht die Anerkennung von Anbietern des betreuten Wohnens.
+<sup>2</sup> Das zuständige Departement:\*
 
-<sup>3</sup> Zuständige Stelle für die regelmässige Überprüfung der Anerkennungsvoraussetzungen ist das Amt für Soziales.
+- a)\* erteilt und entzieht die Anerkennung von Anbietern des betreuten Wohnens;
+- b)\* überprüft regelmässig die Anerkennungsvoraussetzungen.
+
+<sup>3</sup> …\*
+
+<sup>4</sup> Zuständiges Departement ist:\*
+
+- a) das Departement des Innern für Anbieter des betreuten Wohnens, die nicht auf der Pflegeheimliste aufgeführt sind;
+- b) das Gesundheitsdepartement für Anbieter des betreuten Wohnens, die auf der Pflegeheimliste aufgeführt sind.
 
 ###### Art. 9b\* b) anrechenbarer Mietzins
 
@@ -235,6 +243,12 @@ nGS 43–14
 | Art. 9, Abs. 1, c) | eingefügt | 2020-084 | 13.10.2020 | 01.01.2021 |
 | Art. 9, Abs. 2 | geändert | 2020-084 | 13.10.2020 | 01.01.2021 |
 | Art. 9a | eingefügt | 2020-084 | 13.10.2020 | 01.01.2021 |
+| Art. 9a, Abs. 1 | geändert | 2025-059 | 18.11.2025 | 01.01.2026 |
+| Art. 9a, Abs. 2 | geändert | 2025-059 | 18.11.2025 | 01.01.2026 |
+| Art. 9a, Abs. 2, a) | eingefügt | 2025-059 | 18.11.2025 | 01.01.2026 |
+| Art. 9a, Abs. 2, b) | eingefügt | 2025-059 | 18.11.2025 | 01.01.2026 |
+| Art. 9a, Abs. 3 | aufgehoben | 2025-059 | 18.11.2025 | 01.01.2026 |
+| Art. 9a, Abs. 4 | eingefügt | 2025-059 | 18.11.2025 | 01.01.2026 |
 | Art. 9b | eingefügt | 2020-084 | 13.10.2020 | 01.01.2021 |
 | Art. 10 | aufgehoben | 47–15 | 20.12.2011 | *keine Angabe* |
 | Art. 11 | geändert | 47–15 | 20.12.2011 | *keine Angabe* |
@@ -280,6 +294,12 @@ nGS 43–14
 | 13.10.2020 | 01.01.2021 | Art. 12, Abs. 4 | aufgehoben | 2020-084 |
 | 13.10.2020 | 01.01.2021 | Art. 12a | eingefügt | 2020-084 |
 | 13.12.2022 | 01.01.2023 | Art. 15, Abs. 1, c) | aufgehoben | 2022-074 |
+| 18.11.2025 | 01.01.2026 | Art. 9a, Abs. 1 | geändert | 2025-059 |
+| 18.11.2025 | 01.01.2026 | Art. 9a, Abs. 2 | geändert | 2025-059 |
+| 18.11.2025 | 01.01.2026 | Art. 9a, Abs. 2, a) | eingefügt | 2025-059 |
+| 18.11.2025 | 01.01.2026 | Art. 9a, Abs. 2, b) | eingefügt | 2025-059 |
+| 18.11.2025 | 01.01.2026 | Art. 9a, Abs. 3 | aufgehoben | 2025-059 |
+| 18.11.2025 | 01.01.2026 | Art. 9a, Abs. 4 | eingefügt | 2025-059 |
 
 [^1]: sGS 351.5; Abstimmungsvorlage siehe ABl 2007, 2404 f.
 [^2]: Abgekürzt VKB. Im Amtsblatt veröffentlicht am 17. Dezember 2007, ABl 2007, 3604 ff.; in Vollzug ab 1. Januar 2008.
