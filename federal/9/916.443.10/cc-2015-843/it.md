@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/843"
 title: "Ordinanza del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT)"
 short: "OITE-PT"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2015-843-20250701-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2015-843-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente l’importazione, il transito e l’esportazione <br>d
 
 (OITE-PT)
 
-del 18 novembre 2015 (Stato 1° luglio 2025)
+del 18 novembre 2015 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -500,13 +500,13 @@ I seguenti documenti di accompagnamento devono essere acclusi alla partita fino 
 - a. il DSCE in formato cartaceo o in formato elettronico munito di firma elettronica valida;
 - b. in caso di partite introdotte soltanto temporaneamente nel territorio d’importazione oppure fatte transitare verso uno Stato membro dell’UE, l’Islanda o la Norvegia o verso l’Irlanda del Nord: copie autenticate dei certificati sanitari in formato cartaceo o l’originale in formato elettronico.[^83]
 
-<sup>2</sup> Gli animali da allevamento della specie bovina, suina, ovina, caprina ed equina devono inoltre essere accompagnati da un certificato di ascendenza secondo gli articoli 27 e 28 dell’ordinanza del 31 ottobre 2012[^84] sull’allevamento di animali.
+<sup>2</sup> Gli animali da allevamento delle specie bovina, suina, ovina, caprina ed equina devono inoltre essere accompagnati da un certificato di ascendenza ai sensi degli articoli 69 e 70 dell’ordinanza del 29 ottobre 2025[^84] sull’allevamento di animali.[^85]
 
 <sup>3</sup> I documenti di accompagnamento di cui al capoverso 1 devono essere conservati dall’azienda di destinazione per tre anni dall’arrivo della partita.
 
 ###### Art. 29 Obblighi di notifica dell’azienda di destinazione
 
-<sup>1</sup> L’azienda di destinazione deve notificare all’autorità cantonale competente l’arrivo di prodotti animali soggetti a oneri particolari ai sensi dell’articolo 8 entro un giorno lavorativo. Se l’azienda contravviene a tale obbligo, l’autorità cantonale può revocarle l’autorizzazione.[^85]
+<sup>1</sup> L’azienda di destinazione deve notificare all’autorità cantonale competente l’arrivo di prodotti animali soggetti a oneri particolari ai sensi dell’articolo 8 entro un giorno lavorativo. Se l’azienda contravviene a tale obbligo, l’autorità cantonale può revocarle l’autorizzazione.[^86]
 
 <sup>2</sup>
 
@@ -516,7 +516,7 @@ L’azienda di destinazione deve notificare al veterinario cantonale entro 24 or
 - b. animali ad unghia fessa nonché gallinacei, palmipedi e struzioniformi;
 - c. api mellifere europee e bombi.
 
-###### Art. 29a[^86] Obbligo di registrazione dell’azienda di destinazione in caso di cessione di bombi importati
+###### Art. 29a[^87] Obbligo di registrazione dell’azienda di destinazione in caso di cessione di bombi importati
 
 <sup>1</sup>
 
@@ -530,7 +530,7 @@ Le aziende di destinazione che hanno importato bombi devono tenere un registro d
 
 ###### Art. 30 Carne bovina di cui all’articolo 9
 
-<sup>1</sup> Per la carne bovina di cui all’articolo 9, al più tardi nell’azienda di destinazione si deve apporre su ogni imballaggio contenente carne la dichiarazione secondo gli articoli 3 e 5 ODAgr[^87] in una delle lingue ufficiali.
+<sup>1</sup> Per la carne bovina di cui all’articolo 9, al più tardi nell’azienda di destinazione si deve apporre su ogni imballaggio contenente carne la dichiarazione secondo gli articoli 3 e 5 ODAgr[^88] in una delle lingue ufficiali.
 
 <sup>2</sup> A ogni cessione della carne bovina, nei documenti di vendita e fornitura deve essere indicata la riserva d’impiego di cui all’articolo 9 capoverso 2. Il DFI stabilisce i requisiti della riserva d’impiego.
 
@@ -538,15 +538,15 @@ Le aziende di destinazione che hanno importato bombi devono tenere un registro d
 
 <sup>4</sup> La carne bovina può essere trasformata in preparati e prodotti a base di carne soltanto se tali prodotti sono forniti direttamente ai consumatori da parte di aziende di vendita al dettaglio. Essi devono recare la dichiarazione di cui al capoverso 1.
 
-<sup>5</sup> Le parti e le sezioni di carne bovina non utilizzate secondo i capoversi 3 e 4 devono essere eliminate come materiale della categoria 3 conformemente all’OSOAn[^88].
+<sup>5</sup> Le parti e le sezioni di carne bovina non utilizzate secondo i capoversi 3 e 4 devono essere eliminate come materiale della categoria 3 conformemente all’OSOAn[^89].
 
-###### Art. 31[^89] Bestiame da macello
+###### Art. 31[^90] Bestiame da macello
 
-Il bestiame da macello può unicamente essere trasferito in una grande azienda ai sensi dell’articolo 3 lettera l dell’ordinanza del 16 dicembre 2016[^90] concernente la macellazione e il controllo delle carni (OMCC).
+Il bestiame da macello può unicamente essere trasferito in una grande azienda ai sensi dell’articolo 3 lettera l dell’ordinanza del 16 dicembre 2016[^91] concernente la macellazione e il controllo delle carni (OMCC).
 
 ###### Art. 32 Selvaggina di pelo e selvaggina di piuma
 
-La selvaggina di pelo con la pelle e la selvaggina di piuma non spennata possono essere portate esclusivamente in un macello ai sensi dell’OMCC[^91]. La loro trasformazione successiva deve essere sorvegliata secondo le disposizioni della legislazione sulle derrate alimentari:
+La selvaggina di pelo con la pelle e la selvaggina di piuma non spennata possono essere portate esclusivamente in un macello ai sensi dell’OMCC[^92]. La loro trasformazione successiva deve essere sorvegliata secondo le disposizioni della legislazione sulle derrate alimentari:
 
 - a. in azienda, nel quadro dell’autocontrollo;
 - b. dall’autorità cantonale competente, nel quadro della sorveglianza ufficiale.
@@ -557,7 +557,7 @@ La selvaggina di pelo con la pelle e la selvaggina di piuma non spennata possono
 
 <sup>1</sup> L’importatore è responsabile del rispetto dei requisiti in materia di polizia sanitaria e di igiene delle derrate alimentari, della conformità delle partite alle norme vigenti e della completezza dei documenti di accompagnamento.
 
-<sup>2</sup> In caso di partite soggette al controllo veterinario di confine, e in particolare di partite importate in transito attraverso uno Stato membro dell’UE, l’Islanda o la Norvegia o attraverso l’Irlanda del Nord senza un controllo veterinario di confine completo, l’importatore deve informare la persona soggetta all’obbligo di dichiarazione che la partita deve essere presentata al servizio veterinario di confine per un controllo.[^92]
+<sup>2</sup> In caso di partite soggette al controllo veterinario di confine, e in particolare di partite importate in transito attraverso uno Stato membro dell’UE, l’Islanda o la Norvegia o attraverso l’Irlanda del Nord senza un controllo veterinario di confine completo, l’importatore deve informare la persona soggetta all’obbligo di dichiarazione che la partita deve essere presentata al servizio veterinario di confine per un controllo.[^93]
 
 <sup>3</sup> In caso di prodotti animali, l’importatore deve notificare alla persona soggetta all’obbligo di dichiarazione la temperatura alla quale tali prodotti devono essere immagazzinati (art. 23).
 
@@ -570,13 +570,13 @@ La selvaggina di pelo con la pelle e la selvaggina di piuma non spennata possono
 Oltre ad adempiere agli altri obblighi stabiliti nella presente ordinanza, la persona soggetta all’obbligo di dichiarazione deve:
 
 - a. coadiuvare il servizio veterinario di confine presentandogli le partite da controllare secondo le sue disposizioni e riprendendone possesso al termine; e
-- b.[^93] trasmettere le istruzioni del servizio veterinario di confine all’impresa di spedizione o all’importatore.
+- b.[^94] trasmettere le istruzioni del servizio veterinario di confine all’impresa di spedizione o all’importatore.
 
 ###### Art. 35 Imprese che prestano servizi di sdoganamento
 
 <sup>1</sup> Le imprese che prestano servizi di sdoganamento sono considerate persone soggette all’obbligo di dichiarazione.
 
-<sup>2</sup> In caso di partite soggette al controllo veterinario di confine, esse devono fornire in tempo utile al servizio veterinario di confine le informazioni e i documenti necessari oppure devono fornirli in formato elettronico.[^94]
+<sup>2</sup> In caso di partite soggette al controllo veterinario di confine, esse devono fornire in tempo utile al servizio veterinario di confine le informazioni e i documenti necessari oppure devono fornirli in formato elettronico.[^95]
 
 <sup>3</sup> Su richiesta, esse devono fornire al servizio veterinario di confine i manifesti di carico degli aeromobili, le lettere di vettura aerea e altri documenti.
 
@@ -584,9 +584,9 @@ Oltre ad adempiere agli altri obblighi stabiliti nella presente ordinanza, la pe
 
 <sup>5</sup> Devono garantire che gli animali siano curati durante la loro permanenza in aeroporto.
 
-<sup>6</sup> Per le imprese che prestano servizi di sdoganamento di animali vivi valgono per analogia i requisiti applicabili alle pensioni per animali fissati nella legislazione sulla protezione degli animali, in particolare gli articoli 101–102 OPAn[^95].
+<sup>6</sup> Per le imprese che prestano servizi di sdoganamento di animali vivi valgono per analogia i requisiti applicabili alle pensioni per animali fissati nella legislazione sulla protezione degli animali, in particolare gli articoli 101–102 OPAn[^96].
 
-###### Art. 36[^96] Esercenti di aeroporti
+###### Art. 36[^97] Esercenti di aeroporti
 
 Gli esercenti di aeroporti devono richiamare l’attenzione delle imprese che prestano servizi di sdoganamento sui loro obblighi di cui all’articolo 35.
 
@@ -598,9 +598,9 @@ Spetta alle compagnie aeree sincerarsi degli orari di apertura del posto di cont
 
 ###### Art. 38 Principi
 
-<sup>1</sup> Per il transito di animali e prodotti animali verso gli Stati membri dell’UE, l’Islanda e la Norvegia nonché verso l’Irlanda del Nord si applicano le condizioni d’importazione armonizzate dell’UE. Per gli animali e i prodotti animali per i quali non esistono condizioni d’importazione armonizzate dell’UE si applicano le condizioni del Paese di destinazione, purché queste ultime siano state comunicate alla Svizzera. [^97]
+<sup>1</sup> Per il transito di animali e prodotti animali verso gli Stati membri dell’UE, l’Islanda e la Norvegia nonché verso l’Irlanda del Nord si applicano le condizioni d’importazione armonizzate dell’UE. Per gli animali e i prodotti animali per i quali non esistono condizioni d’importazione armonizzate dell’UE si applicano le condizioni del Paese di destinazione, purché queste ultime siano state comunicate alla Svizzera. [^98]
 
-<sup>2</sup> Per il transito verso Paesi terzi attraverso gli Stati membri dell’UE, l’Islanda e la Norvegia nonché attraverso l’Irlanda del Nord si applicano le condizioni di transito armonizzate dell’UE. Il DFI designa gli atti normativi determinanti dell’UE.[^98]
+<sup>2</sup> Per il transito verso Paesi terzi attraverso gli Stati membri dell’UE, l’Islanda e la Norvegia nonché attraverso l’Irlanda del Nord si applicano le condizioni di transito armonizzate dell’UE. Il DFI designa gli atti normativi determinanti dell’UE.[^99]
 
 <sup>3</sup> Per il transito per via aerea direttamente da un Paese terzo a un Paese terzo si applicano le condizioni del Paese di destinazione.
 
@@ -614,7 +614,7 @@ Le seguenti disposizioni valide per l’importazione si applicano per analogia a
 - b. articoli 15 e 16 (obbligo del controllo veterinario di confine);
 - c. articoli 17 e 18 capoversi 1–4 (registrazione e notifica preventiva);
 - d. articoli 20 e 21 (identificazione e certificati sanitari);
-- e.[^99] articoli 22 capoversi 1 e 1<sup>bis</sup> e 23 (trasporto e immagazzinamento);
+- e.[^100] articoli 22 capoversi 1 e 1<sup>bis</sup> e 23 (trasporto e immagazzinamento);
 - f. articolo 24 (presentazione al controllo veterinario di confine);
 - g. articolo 28 capoverso 1 (documenti di accompagnamento);
 - h. articoli 33–37 (obblighi delle persone interessate).
@@ -629,15 +629,15 @@ Le seguenti disposizioni valide per l’importazione si applicano per analogia a
 
 ###### Art. 41 Trasbordo in aeroporto
 
-<sup>1</sup> Gli animali e i prodotti animali che non lasciano l’aeromobile e i prodotti animali trasbordati da un aeromobile a un altro entro 72 ore senza lasciare l’area ufficiale non devono essere condotti presso il servizio veterinario di confine per il controllo.[^100]
+<sup>1</sup> Gli animali e i prodotti animali che non lasciano l’aeromobile e i prodotti animali trasbordati da un aeromobile a un altro entro 72 ore senza lasciare l’area ufficiale non devono essere condotti presso il servizio veterinario di confine per il controllo.[^101]
 
-<sup>2</sup> Se il tempo di trasbordo per i prodotti animali eccede le 72 ore, la persona soggetta all’obbligo di dichiarazione deve comunicarlo senza indugio al servizio veterinario di confine secondo le istruzioni dello stesso.[^101]
+<sup>2</sup> Se il tempo di trasbordo per i prodotti animali eccede le 72 ore, la persona soggetta all’obbligo di dichiarazione deve comunicarlo senza indugio al servizio veterinario di confine secondo le istruzioni dello stesso.[^102]
 
-<sup>3</sup> *...*[^102]
+<sup>3</sup> *...*[^103]
 
 <sup>4</sup> All’interno dell’aeroporto gli animali e i prodotti animali non possono lasciare il perimetro delimitato dall’UDSC, salvo che ne sia stato autorizzato il trasporto per via terrestre.
 
-###### Art. 42[^103]
+###### Art. 42[^104]
 
 ###### Art. 43 Proseguimento del trasporto per via terrestre
 
@@ -658,13 +658,13 @@ Alle partite trasportate verso Paesi terzi si applicano inoltre i seguenti oneri
 In caso di transito verso un Paese terzo, devono accompagnare la partita fino al confine esterno dell’UE:
 
 - a. il DSCE in formato cartaceo o in formato elettronico munito di firma elettronica valida;
-- b. gli originali dei certificati sanitari in formato cartaceo o elettronico.[^104]
+- b. gli originali dei certificati sanitari in formato cartaceo o elettronico.[^105]
 
 <sup>2</sup> In caso di transito per via aerea direttamente da un Paese terzo e direttamente a un Paese terzo, non è necessario che il DSCE accompagni la partita.
 
 ###### Art. 45 Uscita dal territorio d’importazione
 
-<sup>1</sup> Le partite provenienti da Paesi terzi che giungono nel territorio d’importazione e transitano direttamente verso un altro Paese terzo devono lasciare il territorio d’importazione entro 15 giorni dal loro arrivo nel territorio d’importazione, nell’UE, in Islanda o Norvegia o in Irlanda del Nord attraverso un posto di controllo frontaliero autorizzato.[^105]
+<sup>1</sup> Le partite provenienti da Paesi terzi che giungono nel territorio d’importazione e transitano direttamente verso un altro Paese terzo devono lasciare il territorio d’importazione entro 15 giorni dal loro arrivo nel territorio d’importazione, nell’UE, in Islanda o Norvegia o in Irlanda del Nord attraverso un posto di controllo frontaliero autorizzato.[^106]
 
 <sup>2</sup> La persona soggetta all’obbligo di dichiarazione deve notificare entro un giorno lavorativo l’uscita delle partite dal territorio d’importazione al servizio veterinario di confine, presentandogli il DSCE.
 
@@ -688,13 +688,13 @@ L’esportatore è responsabile per:
 - b. il rispetto delle condizioni d’importazione del Paese di destinazione; e
 - c. il rispetto delle condizioni di transito di eventuali Paesi di transito.
 
-<sup>2</sup> L’esportatore è tenuto a informarsi se per il Paese di destinazione esiste un modello del certificato sanitario messo a disposizione dall’USAV.[^106]
+<sup>2</sup> L’esportatore è tenuto a informarsi se per il Paese di destinazione esiste un modello del certificato sanitario messo a disposizione dall’USAV.[^107]
 
-<sup>3</sup> Se per il Paese di destinazione esiste un modello, l’esportatore è tenuto a utilizzarlo. Deve generarlo nel sistema d’informazione E‑Cert (art. 102*j*–102*l*) e inoltrarlo all’autorità cantonale mediante E‑Cert.[^107]
+<sup>3</sup> Se per il Paese di destinazione esiste un modello, l’esportatore è tenuto a utilizzarlo. Deve generarlo nel sistema d’informazione E‑Cert (art. 102*j*–102*l*) e inoltrarlo all’autorità cantonale mediante E‑Cert.[^108]
 
-<sup>4</sup> Se per il Paese di destinazione non esiste un modello, l’esportatore deve informarsi sulle condizioni d’importazione vigenti nel Paese di destinazione, in particolare se è necessario un certificato sanitario e quali requisiti deve soddisfare. Se è necessario un certificato sanitario, l’importatore deve sottoporre all’autorità cantonale competente le condizioni d’importazione e i requisiti richiesti per il certificato sanitario.[^108]
+<sup>4</sup> Se per il Paese di destinazione non esiste un modello, l’esportatore deve informarsi sulle condizioni d’importazione vigenti nel Paese di destinazione, in particolare se è necessario un certificato sanitario e quali requisiti deve soddisfare. Se è necessario un certificato sanitario, l’importatore deve sottoporre all’autorità cantonale competente le condizioni d’importazione e i requisiti richiesti per il certificato sanitario.[^109]
 
-###### Art. 49[^109] Compiti delle autorità cantonali
+###### Art. 49[^110] Compiti delle autorità cantonali
 
 <sup>1</sup>
 
@@ -708,7 +708,7 @@ Se per un certificato sanitario esiste un modello e il certificato sanitario da 
 
 ###### Art. 50 Messa a disposizione di modelli per certificati sanitari da parte dell’USAV
 
-<sup>1</sup> Se riceve una notifica secondo l’articolo 49 capoverso 2, l’USAV esamina se le condizioni d’importazione e i requisiti richiesti per il certificato sanitario notificatigli dall’autorità cantonale sono compatibili con la legislazione svizzera sulle derrate alimentari, sulla protezione degli animali e sulle epizoozie. Se lo sono, l’USAV elabora un modello di certificato sanitario e lo fa validare dal Paese di destinazione. Una volta che il modello è stato validato, l’USAV lo mette a disposizione in E‑Cert.[^110]
+<sup>1</sup> Se riceve una notifica secondo l’articolo 49 capoverso 2, l’USAV esamina se le condizioni d’importazione e i requisiti richiesti per il certificato sanitario notificatigli dall’autorità cantonale sono compatibili con la legislazione svizzera sulle derrate alimentari, sulla protezione degli animali e sulle epizoozie. Se lo sono, l’USAV elabora un modello di certificato sanitario e lo fa validare dal Paese di destinazione. Una volta che il modello è stato validato, l’USAV lo mette a disposizione in E‑Cert.[^111]
 
 <sup>2</sup>
 
@@ -738,7 +738,7 @@ I modelli di cui al capoverso 2 possono essere messi a disposizione soltanto se:
 
 <sup>3</sup> Le aziende autorizzate come aziende esportatrici devono essere controllate regolarmente secondo le disposizioni del Paese di destinazione.
 
-<sup>4</sup> I controlli secondo le disposizioni del Paese di destinazione possono essere eseguiti contemporaneamente ai controlli a cui soggiacciono le aziende autorizzate secondo l’articolo 21 ODerr[^111].[^112]
+<sup>4</sup> I controlli secondo le disposizioni del Paese di destinazione possono essere eseguiti contemporaneamente ai controlli a cui soggiacciono le aziende autorizzate secondo l’articolo 21 ODerr[^112].[^113]
 
 <sup>5</sup> L’autorità cantonale competente comunica all’USAV la lista delle autorizzazioni rilasciate. Quest’ultimo tiene un registro delle aziende esportatrici autorizzate.
 
@@ -748,7 +748,7 @@ I modelli di cui al capoverso 2 possono essere messi a disposizione soltanto se:
 
 I seguenti sottoprodotti di origine animale possono essere esportati soltanto con un’autorizzazione dell’USAV:
 
-- a.[^113] i sottoprodotti delle categorie 1 e 2 ai sensi degli articoli 5 e 6 OSOAn[^114], eccettuati i campioni destinati alla ricerca e i campioni diagnostici nonché i campioni commerciali e gli articoli da esposizioni ai sensi degli articoli 11 e 12 del regolamento (UE) n. 142/2011[^115];
+- a.[^114] i sottoprodotti delle categorie 1 e 2 ai sensi degli articoli 5 e 6 OSOAn[^115], eccettuati i campioni destinati alla ricerca e i campioni diagnostici nonché i campioni commerciali e gli articoli da esposizioni ai sensi degli articoli 11 e 12 del regolamento (UE) n. 142/2011[^116];
 - b. i sottoprodotti di origine animale della categoria 3 ai sensi dell’articolo 7 OSOAn, eccettuati i prodotti di cui all’articolo 39 capoverso 3 OSOAn.
 
 <sup>2</sup>
@@ -762,19 +762,19 @@ L’USAV rilascia l’autorizzazione se:
 
 <sup>3</sup> Prima di rilasciare l’autorizzazione, l’USAV sottopone la domanda di esportazione al veterinario cantonale competente per lo stabilimento di eliminazione che provvederebbe all’eliminazione secondo il capoverso 2 lettera c.
 
-###### Art. 52a[^116] Condizioni particolari per l’esportazione di proteine animali trasformate
+###### Art. 52a[^117] Condizioni particolari per l’esportazione di proteine animali trasformate
 
-Le proteine animali trasformate possono essere esportate, senza autorizzazione, alle condizioni di cui all’allegato IV capo V sezione E punto 1 del regolamento (CE) n. 999/2001[^117].
+Le proteine animali trasformate possono essere esportate, senza autorizzazione, alle condizioni di cui all’allegato IV capo V sezione E punto 1 del regolamento (CE) n. 999/2001[^118].
 
 ###### Art. 53 Disposizioni particolari per i dispositivi medici
 
-Se il Paese di destinazione richiede un controllo veterinario ufficiale per l’esportazione di dispositivi medici ai sensi all’articolo 2 capoverso 2 della legge del 15 dicembre 2000[^118] sugli agenti terapeutici, si applicano gli articoli 47–51 e 105 della presente ordinanza.
+Se il Paese di destinazione richiede un controllo veterinario ufficiale per l’esportazione di dispositivi medici ai sensi all’articolo 2 capoverso 2 della legge del 15 dicembre 2000[^119] sugli agenti terapeutici, si applicano gli articoli 47–51 e 105 della presente ordinanza.
 
 # Capitolo 5: Controlli
 
 ## Sezione 1: Svolgimento
 
-###### Art. 54[^119]
+###### Art. 54[^120]
 
 ###### Art. 55 Controlli veterinari di confine
 
@@ -796,11 +796,11 @@ Il controllo di una partita deve comprendere i seguenti elementi:
 - b. un controllo d’identità;
 - c. un controllo fisico.
 
-###### Art. 56[^120] Controllo documentale
+###### Art. 56[^121] Controllo documentale
 
 In un controllo documentale, il servizio veterinario di confine verifica la completezza e la correttezza dei necessari documenti di accompagnamento e delle necessarie autorizzazioni.
 
-###### Art. 57[^121] Controllo d’identità
+###### Art. 57[^122] Controllo d’identità
 
 In un controllo d’identità, il servizio veterinario di confine verifica visivamente che i dati riportati nei documenti di accompagnamento corrispondano al contenuto e all’identificazione della partita.
 
@@ -808,7 +808,7 @@ In un controllo d’identità, il servizio veterinario di confine verifica visiv
 
 <sup>1</sup> In un controllo fisico, il servizio veterinario di confine esamina gli animali o i prodotti animali contenuti in una partita.
 
-<sup>2</sup> Il servizio può controllare in particolare l’imballaggio, il contenitore di trasporto, il mezzo di trasporto, l’identificazione e, nei prodotti animali, anche la temperatura e il valore di pH.[^122]
+<sup>2</sup> Il servizio può controllare in particolare l’imballaggio, il contenitore di trasporto, il mezzo di trasporto, l’identificazione e, nei prodotti animali, anche la temperatura e il valore di pH.[^123]
 
 <sup>3</sup> Il servizio può prelevare campioni e farli analizzare in laboratorio.
 
@@ -822,16 +822,16 @@ In un controllo d’identità, il servizio veterinario di confine verifica visiv
 
 <sup>2</sup> I risultati dei campioni sono inseriti nel DSCE non appena disponibili.
 
-<sup>3</sup> In caso di rilascio di una partita, il servizio veterinario di confine ne informa la persona soggetta all’obbligo di dichiarazione.[^123]
+<sup>3</sup> In caso di rilascio di una partita, il servizio veterinario di confine ne informa la persona soggetta all’obbligo di dichiarazione.[^124]
 
 <sup>4</sup>
 
-I certificati sanitari sono conservati in formato cartaceo o elettronico presso il servizio veterinario di confine. La persona soggetta all’obbligo di dichiarazione ne riceve una copia autenticata in formato cartaceo o l’originale in formato elettronico:[^124]
+I certificati sanitari sono conservati in formato cartaceo o elettronico presso il servizio veterinario di confine. La persona soggetta all’obbligo di dichiarazione ne riceve una copia autenticata in formato cartaceo o l’originale in formato elettronico:[^125]
 
-- a [^125] in caso di partite introdotte soltanto temporaneamente nel territorio d’importazione oppure fatte transitare verso uno Stato membro dell’UE, l’Islanda o la Norvegia o verso l’Irlanda del Nord;
-- b. in caso di partite introdotte permanentemente nel territorio d’importazione: su richiesta.[^126]
+- a [^126] in caso di partite introdotte soltanto temporaneamente nel territorio d’importazione oppure fatte transitare verso uno Stato membro dell’UE, l’Islanda o la Norvegia o verso l’Irlanda del Nord;
+- b. in caso di partite introdotte permanentemente nel territorio d’importazione: su richiesta.[^127]
 
-###### Art. 59a[^127] Controlli effettuati dall’ufficio doganale
+###### Art. 59a[^128] Controlli effettuati dall’ufficio doganale
 
 <sup>1</sup>
 
@@ -840,7 +840,7 @@ In caso di partite importate, gli uffici doganali ai posti d’ispezione frontal
 - a. in caso di partite non notificate tramite il sistema «e-dec»;
 - b. in caso di partite il cui trasporto deve proseguire e che devono essere notificate a un altro ufficio doganale.
 
-<sup>2</sup> Le partite importate contenenti prodotti animali soggetti a oneri particolari secondo l’articolo 8 vengono rilasciate dall’ufficio doganale imponendo all’azienda di destinazione, conformemente all’articolo 29 capoverso 1, l’onere di notificare l’arrivo della partita entro tre giorni lavorativi dal rilascio della partita da parte del servizio veterinario di confine.[^128]
+<sup>2</sup> Le partite importate contenenti prodotti animali soggetti a oneri particolari secondo l’articolo 8 vengono rilasciate dall’ufficio doganale imponendo all’azienda di destinazione, conformemente all’articolo 29 capoverso 1, l’onere di notificare l’arrivo della partita entro tre giorni lavorativi dal rilascio della partita da parte del servizio veterinario di confine.[^129]
 
 <sup>3</sup> In caso di partite in transito, gli uffici doganali ai posti d’ispezione frontalieri autorizzati verificano se il controllo veterinario di confine prescritto è stato effettuato.
 
@@ -850,7 +850,7 @@ In caso di partite importate, gli uffici doganali ai posti d’ispezione frontal
 
 In caso di importazione, ogni partita soggetta al controllo veterinario di confine deve essere sottoposta a un controllo documentale, un controllo d’identità e un controllo fisico.
 
-###### Art. 61[^129] Transito verso gli Stati membri dell’UE, l’Islanda o la Norvegia o verso l’Irlanda del Nord
+###### Art. 61[^130] Transito verso gli Stati membri dell’UE, l’Islanda o la Norvegia o verso l’Irlanda del Nord
 
 <sup>1</sup>
 
@@ -875,7 +875,7 @@ In caso di transito di partite soggette al controllo veterinario di confine vers
 
 <sup>4</sup> In caso di partite soggette al controllo veterinario di confine, il servizio veterinario di confine effettua controlli supplementari se ciò si rivela opportuno per ragioni di salute degli animali, di protezione degli animali e di sicurezza alimentare.
 
-###### Art. 62[^130] Transito verso Paesi terzi
+###### Art. 62[^131] Transito verso Paesi terzi
 
 <sup>1</sup> In caso di partite soggette al controllo veterinario di confine destinate al transito verso Paesi terzi, il servizio veterinario di confine effettua a campione controlli documentali e controlli d’identità.
 
@@ -883,7 +883,7 @@ In caso di transito di partite soggette al controllo veterinario di confine vers
 
 Il controllo si limita a una verifica del manifesto di carico per:
 
-- a.[^131] i prodotti animali trasbordati nel giro di 72 ore da un aeromobile a un altro senza lasciare l’area ufficiale;
+- a.[^132] i prodotti animali trasbordati nel giro di 72 ore da un aeromobile a un altro senza lasciare l’area ufficiale;
 - b. gli animali e i prodotti animali che restano sull’aeromobile.
 
 <sup>3</sup> In caso di partite il cui trasporto dall’aeroporto prosegue per via terrestre, il servizio veterinario di confine effettua un controllo documentale, un controllo d’identità e un controllo fisico.
@@ -896,7 +896,7 @@ Il controllo si limita a una verifica del manifesto di carico per:
 
 ## Sezione 3: Rafforzamento e riduzione dei controlli
 
-###### Art. 64[^132] Rafforzamento dei controlli
+###### Art. 64[^133] Rafforzamento dei controlli
 
 <sup>1</sup> Il servizio veterinario di confine rafforza i controlli in caso di infrazione alla legislazione sulle epizoozie, sulla protezione degli animali o sulle derrate alimentari o qualora sussista il sospetto di tali infrazioni. In simili casi le partite possono essere sequestrate, sottoposte a esami approfonditi e rilasciate soltanto in caso di esito favorevole degli esami.
 
@@ -904,7 +904,7 @@ Il controllo si limita a una verifica del manifesto di carico per:
 
 <sup>3</sup> In caso di rischio generale elevato di non ottemperanza alle disposizioni in materia di epizoozie, di protezione degli animali e di igiene delle derrate alimentari nel Paese, nella regione o nell’azienda d’origine, l’USAV può ordinare che le partite soggette al controllo veterinario di confine siano sottoposte a esami approfonditi ad ogni importazione e per ciascun transito in uno Stato membro dell’UE, in Islanda o in Norvegia o in Irlanda del Nord e siano rilasciate soltanto in caso di esito favorevole di tali esami.
 
-###### Art. 65[^133] Riduzione dei controlli
+###### Art. 65[^134] Riduzione dei controlli
 
 In caso di basso rischio di infrazione delle norme di polizia sanitaria e di igiene delle derrate alimentari, l’USAV può ridurre la frequenza dei controlli per l’importazione e il transito di animali e prodotti animali.
 
@@ -930,7 +930,7 @@ Esso dispone se necessario:
 Una partita non è conforme se dai controlli effettuati dal servizio veterinario di confine emerge che essa non soddisfa le condizioni di importazione, transito o esportazione. Essa non è conforme in particolare se:
 
 - a. rappresenta un rischio per la salute umana o animale;
-- b.[^134] per quanto riguarda le derrate alimentari, sono state superate le temperature di trasporto ammesse dalla legislazione sulle derrate alimentari oppure durante il trasporto o l’immagazzinamento non sono stati rispettati i livelli di temperatura indicati nel certificato sanitario;
+- b.[^135] per quanto riguarda le derrate alimentari, sono state superate le temperature di trasporto ammesse dalla legislazione sulle derrate alimentari oppure durante il trasporto o l’immagazzinamento non sono stati rispettati i livelli di temperatura indicati nel certificato sanitario;
 - c. le derrate alimentari sono palesemente avariate;
 - d. per quanto riguarda i prodotti animali, non sono soddisfatte le condizioni previste nel Paese di provenienza concernenti lo stato sanitario e la sicurezza alimentare;
 - e. per quanto riguarda gli animali, non sono soddisfatte le condizioni previste nel Paese di provenienza concernenti lo stato sanitario e le misure di quarantena;
@@ -938,9 +938,9 @@ Una partita non è conforme se dai controlli effettuati dal servizio veterinario
 - g. gli animali non sono idonei al trasporto;
 - h. il certificato sanitario o il DSCE non sono conformi alle norme vigenti; oppure
 - i. il posto di controllo frontaliero non è autorizzato a controllare la categoria di animali o di prodotti animali in questione;
-- j.[^135] l’imballaggio non soddisfa i requisiti secondo l’articolo 22 capoverso 1<sup>bis</sup>.
+- j.[^136] l’imballaggio non soddisfa i requisiti secondo l’articolo 22 capoverso 1<sup>bis</sup>.
 
-<sup>2</sup> Le partite destinate al transito verso Paesi terzi che restano in aeroporto per più di 72 ore sono inoltre considerate non conformi se non soddisfanno le condizioni d’importazione.[^136]
+<sup>2</sup> Le partite destinate al transito verso Paesi terzi che restano in aeroporto per più di 72 ore sono inoltre considerate non conformi se non soddisfanno le condizioni d’importazione.[^137]
 
 ###### Art. 68 Misure in caso di partite non conformi
 
@@ -950,14 +950,14 @@ Se una partita importata o in transito non è conforme, il servizio veterinario 
 
 - a. sequestro;
 - b. respingimento;
-- c.[^137] trattamento, trasformazione o un’altra misura per renderla conforme;
+- c.[^138] trattamento, trasformazione o un’altra misura per renderla conforme;
 - d. confisca.
 
-<sup>1bis</sup> Esso può eccezionalmente disporre la misura solo in relazione a una parte della partita, a condizione che essa garantisca il rispetto delle condizioni di importazione e di transito, non rappresenti alcun rischio e non pregiudichi il controllo ufficiale.[^138]
+<sup>1bis</sup> Esso può eccezionalmente disporre la misura solo in relazione a una parte della partita, a condizione che essa garantisca il rispetto delle condizioni di importazione e di transito, non rappresenti alcun rischio e non pregiudichi il controllo ufficiale.[^139]
 
 <sup>2</sup> Prima di decidere, esso consulta la persona soggetta all’obbligo di dichiarazione.
 
-<sup>3</sup> I certificati sanitari delle partite non conformi vengono annullati dal servizio veterinario di confine.[^139]
+<sup>3</sup> I certificati sanitari delle partite non conformi vengono annullati dal servizio veterinario di confine.[^140]
 
 <sup>4</sup> Se una partita d’esportazione non è conforme, il servizio veterinario di confine ne dispone il sequestro.
 
@@ -982,7 +982,7 @@ Il servizio veterinario di confine sequestra animali e prodotti animali se:
 
 <sup>6</sup> Se viene a conoscenza di eventuali rischi in un secondo tempo, il servizio veterinario di confine informa l’autorità cantonale competente o l’autorità del Paese di destinazione in merito alle partite già rilasciate. Può chiederne il sequestro.
 
-###### Art. 70[^140] Respingimento
+###### Art. 70[^141] Respingimento
 
 <sup>1</sup> In caso di partite importate o in transito non conformi, il servizio veterinario ne decide il respingimento, purché non vi si oppongano ragioni contemplate dalla legislazione sulle epizoozie, sulla protezione degli animali o sulle derrate alimentari.
 
@@ -1002,7 +1002,7 @@ La rispedizione può avvenire se sono soddisfatte le seguenti condizioni:
 
 <sup>6</sup> Il servizio veterinario di confine informa l’autorità competente del Paese di provenienza sul tipo di partita e sulle motivazioni del respingimento, purché queste informazioni siano appropriate per l’autorità.
 
-###### Art. 71[^141] Trattamento, trasformazione o altre misure per eliminare le lacune
+###### Art. 71[^142] Trattamento, trasformazione o altre misure per eliminare le lacune
 
 <sup>1</sup> Per le partite con lacune minime il servizio veterinario di confine può decidere, in alternativa al respingimento, il trattamento o, nel caso di prodotti animali, in alternativa la trasformazione.
 
@@ -1027,27 +1027,27 @@ Il servizio veterinario di confine confisca:
 
 - a. gli animali e i prodotti animali respinti che non sono stati rispediti entro il termine stabilito;
 - b. gli animali e i prodotti animali senza proprietario;
-- c.[^142] i prodotti animali palesemente avariati e i prodotti animali per i quali è stato accertato il superamento dei valori massimi per i residui e i contaminanti stabiliti dall’articolo 10 capoverso 4 lettera e ODerr[^143];
+- c.[^143] i prodotti animali palesemente avariati e i prodotti animali per i quali è stato accertato il superamento dei valori massimi per i residui e i contaminanti stabiliti dall’articolo 10 capoverso 4 lettera e ODerr[^144];
 - d. gli animali morti;
-- e.[^144] gli animali e i prodotti animali per i quali, a causa di motivi contemplati dalla legislazione sulle epizoozie o sull’igiene delle derrate alimentari, non è possibile la rispedizione o il proseguimento del trasporto;
-- f.[^145] gli alimenti di origine animale per i quali non sono rispettati i criteri microbiologici di sicurezza alimentare emanati dal DFI in virtù dell’articolo 10 capoverso 4 ODerr[^146].
+- e.[^145] gli animali e i prodotti animali per i quali, a causa di motivi contemplati dalla legislazione sulle epizoozie o sull’igiene delle derrate alimentari, non è possibile la rispedizione o il proseguimento del trasporto;
+- f.[^146] gli alimenti di origine animale per i quali non sono rispettati i criteri microbiologici di sicurezza alimentare emanati dal DFI in virtù dell’articolo 10 capoverso 4 ODerr[^147].
 
 <sup>2</sup> Gli animali sequestrati per motivi previsti dalla legislazione sulla protezione degli animali vengono confiscati se l’importatore o la persona soggetta all’obbligo di dichiarazione non è in grado di assicurare condizioni conformi alle prescrizioni in materia di protezione degli animali. Gli animali devono essere portati in una struttura stabilita dall’USAV o in un altro luogo adeguato oppure essere soppressi.
 
 <sup>3</sup> Gli animali confiscati per motivi contemplati dalla legislazione sulle epizoozie vengono soppressi.
 
-<sup>4</sup> I prodotti animali confiscati e gli animali morti vengono eliminati dall’USAV conformemente all’OSOAn[^147].
+<sup>4</sup> I prodotti animali confiscati e gli animali morti vengono eliminati dall’USAV conformemente all’OSOAn[^148].
 
 ###### Art. 73 Misure immediate
 
-<sup>1</sup> Il servizio veterinario di confine ordina le misure immediate necessarie per evitare minacce al benessere o alla salute degli animali o alla salute pubblica oppure eventuali danni ad altre partite.[^148]
+<sup>1</sup> Il servizio veterinario di confine ordina le misure immediate necessarie per evitare minacce al benessere o alla salute degli animali o alla salute pubblica oppure eventuali danni ad altre partite.[^149]
 
 <sup>2</sup>
 
 In caso di possibile minaccia per la salute degli animali, esso dispone in particolare:
 
 - a. l’isolamento preventivo;
-- b. le misure previste dall’OFE<sup>[^149]</sup>; e
+- b. le misure previste dall’OFE<sup>[^150]</sup>; e
 - c. il ricovero, l’abbeveramento, l’alimentazione e la cura degli animali.
 
 <sup>3</sup> In caso di possibile minaccia per il benessere degli animali, esso ordina, d’intesa con l’autorità cantonale competente, il sequestro degli animali e il loro trasferimento a tale autorità.
@@ -1070,10 +1070,10 @@ In caso di possibile minaccia per la salute degli animali, esso dispone in parti
 
 L’autorità cantonale competente informa:
 
-- a.[^150] mediante TRACES, al più tardi 15 giorni civili dopo il rilascio della partita, il servizio veterinario di confine che ha comunicato il rilascio in merito all’arrivo della partita nell’azienda di destinazione;
+- a.[^151] mediante TRACES, al più tardi 15 giorni civili dopo il rilascio della partita, il servizio veterinario di confine che ha comunicato il rilascio in merito all’arrivo della partita nell’azienda di destinazione;
 - b. per posta elettronica o fax, al più tardi 15 giorni lavorativi dopo il rilascio della partita, l’ufficio doganale competente in merito al ricevimento della notifica di cui all’articolo 29 capoverso 1 o a un eventuale ritardo.
 
-###### Art. 76[^151] Notifiche in caso di transito di prodotti animali soggetti a oneri particolari
+###### Art. 76[^152] Notifiche in caso di transito di prodotti animali soggetti a oneri particolari
 
 In caso di prodotti animali soggetti a oneri particolari in transito verso gli Stati membri dell’UE, l’Islanda o la Norvegia o verso l’Irlanda del Nord, sottoposti nel territorio d’importazione a un controllo veterinario di confine completo, il servizio veterinario di confine informa, mediante TRACES, l’autorità di controllo competente del Paese di destinazione.
 
@@ -1083,30 +1083,30 @@ In caso di prodotti animali soggetti a oneri particolari in transito verso gli S
 
 <sup>2</sup> L’USAV pubblica un elenco delle aziende autorizzate e lo trasmette alla Commissione europea.
 
-###### Art. 78[^152] Notifiche in caso di transito attraverso gli Stati membri dell’UE, l’Islanda o la Norvegia o attraverso l’Irlanda del Nord a destinazione di Paesi terzi
+###### Art. 78[^153] Notifiche in caso di transito attraverso gli Stati membri dell’UE, l’Islanda o la Norvegia o attraverso l’Irlanda del Nord a destinazione di Paesi terzi
 
 <sup>1</sup> In caso di transito di partite soggette al controllo veterinario di confine attraverso gli Stati membri dell’UE, l’Islanda o la Norvegia o attraverso l’Irlanda del Nord a destinazione di un Paese terzo, il servizio veterinario di confine informa mediante TRACES l’autorità competente del posto di controllo frontaliero dal quale la partita lascerà il territorio d’importazione, uno Stato membro dell’UE, l’Islanda o la Norvegia o l’Irlanda del Nord a destinazione di un Paese terzo.
 
 <sup>2</sup> Se ha motivo di ritenere che una partita non abbia lasciato il territorio d’importazione, gli Stati membri dell’UE, l’Islanda o la Norvegia, nonché l’Irlanda del Nord entro il termine previsto, il servizio veterinario di confine informa l’UDSC. Quest’ultimo compie ulteriori accertamenti. Se l’UDSC non può appurare l’uscita dal territorio d’importazione, da uno Stato membro dell’UE, dall’Islanda o dalla Norvegia, nonché dall’Irlanda del Nord, l’USAV informa le autorità competenti dei Cantoni e i Paesi attraverso i quali doveva transitare la partita.
 
-###### Art. 79[^153] Notifiche in caso di transito diretto verso Paesi terzi
+###### Art. 79[^154] Notifiche in caso di transito diretto verso Paesi terzi
 
 Se l’autorità competente del posto di controllo frontaliero dell’UE, dell’Islanda o della Norvegia o dell’Irlanda del Nord notifica al servizio veterinario di confine svizzero che una partita in transito verso un Paese terzo lascerà il territorio d’importazione proseguendo direttamente verso il Paese terzo in questione, il servizio veterinario di confine conferma l’avvenuto transito.
 
 ## Sezione 3: Misure al di fuori dei controlli del servizio veterinario di confine
 
-###### Art. 79a[^154] Confronto dei dati al momento della dichiarazione doganale tramite il sistema «e-dec» e misure
+###### Art. 79a[^155] Confronto dei dati al momento della dichiarazione doganale tramite il sistema «e-dec» e misure
 
 <sup>1</sup>
 
 Al momento della dichiarazione doganale di partite importate tramite il sistema «e‑dec» viene effettuato un confronto elettronico con i dati contenuti in TRACES e nel sistema informatico OITE (art. 102*a*). Con il confronto dei dati si verifica:
 
-- a.[^155] in caso di partite notificate con un DSCE: se sono state rilasciate dal servizio veterinario di confine;
+- a.[^156] in caso di partite notificate con un DSCE: se sono state rilasciate dal servizio veterinario di confine;
 - b. in caso di partite notificate con un’autorizzazione dell’USAV: se esiste l’autorizzazione.
 
 <sup>2</sup>
 
-Se dal confronto dei dati emerge che non c’è alcun rilascio da parte del servizio veterinario di confine oppure non esiste un’autorizzazione:[^156]
+Se dal confronto dei dati emerge che non c’è alcun rilascio da parte del servizio veterinario di confine oppure non esiste un’autorizzazione:[^157]
 
 - a. la dichiarazione doganale è respinta dal sistema «e-dec» se la partita deve essere importata per via aerea;
 - b. una notifica è inviata automaticamente all’autorità cantonale competente nel luogo dell’azienda di destinazione se la partita è importata per via terrestre oppure per via navale sul Reno.
@@ -1117,7 +1117,7 @@ Se dal confronto dei dati emerge che non c’è alcun rilascio da parte del serv
 
 ###### Art. 80 Eliminazione delle derrate alimentari provenienti dalla ristorazione di bordo
 
-<sup>1</sup> Le derrate alimentari di origine animale destinate alla ristorazione di bordo di aeromobili operanti nel traffico internazionale e che non proseguono la loro rotta all’interno dello stesso aeromobile devono essere eliminate dalle aziende di catering conformemente all’articolo 22 OSOAn[^157].
+<sup>1</sup> Le derrate alimentari di origine animale destinate alla ristorazione di bordo di aeromobili operanti nel traffico internazionale e che non proseguono la loro rotta all’interno dello stesso aeromobile devono essere eliminate dalle aziende di catering conformemente all’articolo 22 OSOAn[^158].
 
 <sup>2</sup> Le modalità di eliminazione impiegate dalle aziende di catering devono essere autorizzate dal Cantone.
 
@@ -1125,11 +1125,11 @@ Se dal confronto dei dati emerge che non c’è alcun rilascio da parte del serv
 
 ###### Art. 81 Misure applicabili al traffico turistico e alle lettere e ai pacchi destinati a privati
 
-<sup>1</sup> Se constatano partite non conformi alle condizioni sull’importazione e il transito di prodotti animali nel traffico turistico di cui all’articolo 13, gli uffici doganali incaricano la persona soggetta all’obbligo di dichiarazione di provvedere all’eliminazione delle partite in questione. Se la persona soggetta all’obbligo di dichiarazione è contraria all’eliminazione, l’ufficio doganale informa l’autorità cantonale competente oppure il servizio veterinario di confine presso un posto di controllo frontaliero autorizzato. Questi ultimi confiscano le partite e ne dispongono l’eliminazione conformemente all’OSOAn[^158].
+<sup>1</sup> Se constatano partite non conformi alle condizioni sull’importazione e il transito di prodotti animali nel traffico turistico di cui all’articolo 13, gli uffici doganali incaricano la persona soggetta all’obbligo di dichiarazione di provvedere all’eliminazione delle partite in questione. Se la persona soggetta all’obbligo di dichiarazione è contraria all’eliminazione, l’ufficio doganale informa l’autorità cantonale competente oppure il servizio veterinario di confine presso un posto di controllo frontaliero autorizzato. Questi ultimi confiscano le partite e ne dispongono l’eliminazione conformemente all’OSOAn[^159].
 
-<sup>2</sup> Se le lettere e i pacchi contenenti prodotti animali destinati a privati non sono conformi alle condizioni d’importazione di cui all’articolo 14, l’impresa di spedizione li trasmette al servizio veterinario di confine. Quest’ultimo confisca la partita e la elimina conformemente all’OSOAn.[^159]
+<sup>2</sup> Se le lettere e i pacchi contenenti prodotti animali destinati a privati non sono conformi alle condizioni d’importazione di cui all’articolo 14, l’impresa di spedizione li trasmette al servizio veterinario di confine. Quest’ultimo confisca la partita e la elimina conformemente all’OSOAn.[^160]
 
-###### Art. 82[^160] Misure applicabili al traffico per via navale sul Reno e agli aeroporti privi di un posto di controllo frontaliero autorizzato
+###### Art. 82[^161] Misure applicabili al traffico per via navale sul Reno e agli aeroporti privi di un posto di controllo frontaliero autorizzato
 
 <sup>1</sup> Se per via navale sul Reno o in aeroporti privi di un posto di controllo frontaliero autorizzato l’ufficio doganale riscontra partite soggette al controllo veterinario di confine le trattiene e informa l’autorità competente del Cantone in cui si trova l’ufficio doganale. L’autorità cantonale competente prende i provvedimenti necessari per salvaguardare la salute umana e degli animali.
 
@@ -1144,11 +1144,11 @@ Se dal confronto dei dati emerge che non c’è alcun rilascio da parte del serv
 Se ai posti di controllo frontalieri autorizzati constata che vi sono animali o prodotti animali che non soddisfano le condizioni di importazione, transito o esportazione, l’UDSC informa:
 
 - a. in caso di importazione o transito, il servizio veterinario di confine;
-- b. in caso di esportazione, l’autorità competente del Cantone sul cui territorio è avvenuto il controllo.[^161]
+- b. in caso di esportazione, l’autorità competente del Cantone sul cui territorio è avvenuto il controllo.[^162]
 
-<sup>2</sup> Se constata al di fuori dei posti di controllo frontalieri autorizzati che vi sono animali o prodotti animali che non soddisfano le condizioni di importazione, transito o esportazione, l’UDSC ne informa l’autorità competente del Cantone sul cui territorio è avvenuto il controllo.[^162]
+<sup>2</sup> Se constata al di fuori dei posti di controllo frontalieri autorizzati che vi sono animali o prodotti animali che non soddisfano le condizioni di importazione, transito o esportazione, l’UDSC ne informa l’autorità competente del Cantone sul cui territorio è avvenuto il controllo.[^163]
 
-<sup>2bis</sup> Se, al momento dell’importazione, constata che vi sono pellicce, prodotti di pellicceria o prodotti derivati dai pinnipedi la cui importazione è vietata, l’UDSC lo comunica all’USAV.[^163]
+<sup>2bis</sup> Se, al momento dell’importazione, constata che vi sono pellicce, prodotti di pellicceria o prodotti derivati dai pinnipedi la cui importazione è vietata, l’UDSC lo comunica all’USAV.[^164]
 
 <sup>3</sup> Su richiesta, l’UDSC fornisce all’autorità cantonale competente informazioni riguardo a tutti i fatti importanti e le consente di esaminare gli atti.
 
@@ -1156,15 +1156,15 @@ Se ai posti di controllo frontalieri autorizzati constata che vi sono animali o 
 
 <sup>1</sup> Se gli animali e i prodotti animali non soddisfano le condizioni di importazione, transito o esportazione, l’autorità cantonale competente adotta le misure necessarie per proteggere la salute umana e animale.
 
-<sup>1bis</sup> Se un’autorità cantonale constata che vi sono pellicce, prodotti di pellicceria o prodotti derivati dai pinnipedi la cui importazione è vietata, l’UDSC lo comunica all’USAV.[^164]
+<sup>1bis</sup> Se un’autorità cantonale constata che vi sono pellicce, prodotti di pellicceria o prodotti derivati dai pinnipedi la cui importazione è vietata, l’UDSC lo comunica all’USAV.[^165]
 
 <sup>2</sup> Se privati o organi diversi dall’UDSC notificano l’importazione o il transito illegale di animali o prodotti animali nel territorio d’importazione, l’autorità cantonale competente ne informa l’UDSC.
 
 <sup>3</sup> Per quanto riguarda gli animali, l’autorità cantonale competente può disporre in particolare il sequestro, il respingimento o la soppressione. L’autorità che ha ordinato un sequestro ricovera gli animali sequestrati in un luogo da essa designato, a spese e a rischio dell’autore dell’infrazione.
 
-<sup>4</sup> Nel caso dei prodotti animali, l’autorità cantonale competente ordina il sequestro, il respingimento, il trattamento, la trasformazione, un’altra misura per eliminare le lacune o la confisca dell’intera partita. Per il respingimento, il trattamento, la trasformazione e altre misure per eliminare le lacune sono applicabili per analogia gli articoli 70 e 71. Eventuali successivi controlli veterinari di confine devono essere preventivamente concordati con il servizio veterinario di confine. La competente autorità cantonale smaltisce le partite confiscate conformemente all’OSOAn[^165] o ne ordina tale smaltimento.[^166]
+<sup>4</sup> Nel caso dei prodotti animali, l’autorità cantonale competente ordina il sequestro, il respingimento, il trattamento, la trasformazione, un’altra misura per eliminare le lacune o la confisca dell’intera partita. Per il respingimento, il trattamento, la trasformazione e altre misure per eliminare le lacune sono applicabili per analogia gli articoli 70 e 71. Eventuali successivi controlli veterinari di confine devono essere preventivamente concordati con il servizio veterinario di confine. La competente autorità cantonale smaltisce le partite confiscate conformemente all’OSOAn[^166] o ne ordina tale smaltimento.[^167]
 
-###### Art. 84a[^167] Misure dell’USAV nel caso di importazione illegale di pellicce, prodotti di pellicceria o prodotti derivati dai pinnipedi
+###### Art. 84a[^168] Misure dell’USAV nel caso di importazione illegale di pellicce, prodotti di pellicceria o prodotti derivati dai pinnipedi
 
 Nel caso di notifiche ai sensi dell’articolo 83 capoverso 2<sup>bis</sup> o 84 capoverso 1<sup>bis</sup>, l’USAV può prelevare campioni per identificare pellicce, prodotti di pellicceria o prodotti derivati dai pinnipedi. Respinge le pellicce, i prodotti di pellicceria e i prodotti derivati dai pinnipedi la cui importazione è vietata.
 
@@ -1177,9 +1177,9 @@ Nel caso di notifiche ai sensi dell’articolo 83 capoverso 2<sup>bis</sup> o 84
 Se è prescritta dalle condizioni d’importazione, la quarantena degli animali deve essere effettuata:
 
 - a. in una stazione di quarantena riconosciuta dal veterinario cantonale competente che soddisfi i requisiti stabiliti dal DFI; oppure
-- b. in un effettivo di animali che soddisfi i requisiti di cui all’articolo 68 OFE[^168].
+- b. in un effettivo di animali che soddisfi i requisiti di cui all’articolo 68 OFE[^169].
 
-<sup>2</sup> Per gli uccelli ornamentali e quelli selvatici, la quarantena deve svolgersi in un’installazione conforme all’allegato IV del regolamento di esecuzione (UE) n. 139/2013[^169].
+<sup>2</sup> Per gli uccelli ornamentali e quelli selvatici, la quarantena deve svolgersi in un’installazione conforme all’allegato IV del regolamento di esecuzione (UE) n. 139/2013[^170].
 
 <sup>3</sup> Il veterinario cantonale stabilisce il modo in cui gli animali devono essere trasportati dall’ufficio doganale al luogo di quarantena e lo svolgimento della quarantena. Quando sono decorsi i termini previsti e le analisi degli animali hanno dato un esito soddisfacente, egli decide la fine della quarantena.
 
@@ -1221,7 +1221,7 @@ Il servizio veterinario di confine è composto:
 
 <sup>2</sup> Essi provvedono affinché ai controlli sia presente un numero sufficiente di veterinari di confine e di assistenti SVC.
 
-###### Art. 91[^170] Veterinari di confine
+###### Art. 91[^171] Veterinari di confine
 
 <sup>1</sup> Durante lo svolgimento dei controlli deve essere presente al posto di controllo frontaliero un veterinario di confine.
 
@@ -1235,7 +1235,7 @@ I veterinari di confine devono effettuare personalmente il controllo fisico:
 
 <sup>3</sup> Possono incaricare gli assistenti SVC dello svolgimento di tutti gli altri controlli. Sono responsabili della decisione finale, fatte salve quelle concernenti le partite di cui all’articolo 92 capoverso 2.
 
-###### Art. 92[^171] Assistenti SVC
+###### Art. 92[^172] Assistenti SVC
 
 <sup>1</sup>
 
@@ -1253,15 +1253,15 @@ Se controllano le seguenti partite, sono responsabili della decisione finale:
 
 ###### Art. 93 Formazione e perfezionamento nel servizio veterinario di confine
 
-<sup>1</sup> I dirigenti dei posti d’ispezione frontalieri devono vantare una formazione quale veterinario ufficiale dirigente conformemente all’ordinanza del 16 novembre 2011[^172] concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico.
+<sup>1</sup> I dirigenti dei posti d’ispezione frontalieri devono vantare una formazione quale veterinario ufficiale dirigente conformemente all’ordinanza del 16 novembre 2011[^173] concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico.
 
 <sup>2</sup> I veterinari di confine devono vantare una formazione quale veterinario ufficiale conformemente all’ordinanza concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico.
 
-<sup>3</sup> Gli assistenti SVC sono formati in base ai loro compiti dai veterinari di confine ai sensi dell’articolo 3 del regolamento delegato (UE) 2019/1081[^173].[^174]
+<sup>3</sup> Gli assistenti SVC sono formati in base ai loro compiti dai veterinari di confine ai sensi dell’articolo 3 del regolamento delegato (UE) 2019/1081[^174].[^175]
 
-<sup>4</sup> L’USAV tiene un registro sulla formazione e sul perfezionamento delle persone che lavorano ai posti di controllo frontalieri.[^175]
+<sup>4</sup> L’USAV tiene un registro sulla formazione e sul perfezionamento delle persone che lavorano ai posti di controllo frontalieri.[^176]
 
-<sup>5</sup> Organizza per il servizio veterinario di confine corsi di formazione e perfezionamento sull’esecuzione della legislazione in materia di epizoozie, protezione degli animali, derrate alimentari e dogane.[^176]
+<sup>5</sup> Organizza per il servizio veterinario di confine corsi di formazione e perfezionamento sull’esecuzione della legislazione in materia di epizoozie, protezione degli animali, derrate alimentari e dogane.[^177]
 
 ###### Art. 94 Obbligo di informazione dell’UDSC
 
@@ -1271,7 +1271,7 @@ Su richiesta, l’UDSC fornisce all’USAV informazioni riguardo a tutti i fatti
 
 ###### Art. 95 Sede e orari di apertura
 
-<sup>1</sup> I posti d’ispezione frontalieri autorizzati devono trovarsi nell’area ufficiale di un ufficio doganale ai sensi dell’articolo 29 capoverso 1 lettera c LD[^177].
+<sup>1</sup> I posti d’ispezione frontalieri autorizzati devono trovarsi nell’area ufficiale di un ufficio doganale ai sensi dell’articolo 29 capoverso 1 lettera c LD[^178].
 
 <sup>2</sup> Nel perimetro dell’aeroporto, gli esercenti degli aeroporti devono mettere a disposizione dell’USAV le superfici al suolo o i locali necessari per i posti d’ispezione frontalieri.
 
@@ -1289,7 +1289,7 @@ Su richiesta, l’UDSC fornisce all’USAV informazioni riguardo a tutti i fatti
 
 ###### Art. 97 Ampliamento dei posti d’ispezione frontalieri
 
-<sup>1</sup> Se a causa dell’aumento del traffico, di nuove prescrizioni legali o di modifiche operative ai posti di controllo frontalieri i locali disponibili non sono più sufficienti per lo svolgimento delle attività, l’USAV esige dagli esercenti degli aeroporti un ampliamento delle superfici al suolo oppure una messa a disposizione di altri locali entro un termine ragionevole.[^178]
+<sup>1</sup> Se a causa dell’aumento del traffico, di nuove prescrizioni legali o di modifiche operative ai posti di controllo frontalieri i locali disponibili non sono più sufficienti per lo svolgimento delle attività, l’USAV esige dagli esercenti degli aeroporti un ampliamento delle superfici al suolo oppure una messa a disposizione di altri locali entro un termine ragionevole.[^179]
 
 <sup>2</sup> Se l’ampliamento delle superfici al suolo o la messa a disposizione dei locali non avvengono in tempo utile, fino all’ampliamento o alla messa a disposizione il posto di controllo frontaliero non è più riconosciuto per le categorie di animali e prodotti animali in questione. L’esercente dell’aeroporto deve informare immediatamente le compagnie aeree al riguardo.
 
@@ -1299,7 +1299,7 @@ Su richiesta, l’UDSC fornisce all’USAV informazioni riguardo a tutti i fatti
 
 <sup>1</sup>
 
-Devono essere registrate in TRACES le seguenti autorità, istituzioni e persone:[^179]
+Devono essere registrate in TRACES le seguenti autorità, istituzioni e persone:[^180]
 
 - a. l’USAV;
 - b. l’UDSC;
@@ -1307,13 +1307,13 @@ Devono essere registrate in TRACES le seguenti autorità, istituzioni e persone:
 - d. gli uffici dei chimici cantonali;
 - e. i veterinari ufficiali designati dai veterinari cantonali;
 - f. gli ispettori cantonali delle derrate alimentari designati dai chimici cantonali;
-- g.[^180] i laboratori incaricati dal servizio veterinario di confine di eseguire analisi di campioni.
+- g.[^181] i laboratori incaricati dal servizio veterinario di confine di eseguire analisi di campioni.
 
 <sup>2</sup> La registrazione e il trattamento dei dati in relazione alla registrazione sono effettuati dall’USAV.
 
-<sup>3</sup> Le autorità, le istituzioni e le persone registrate devono comunicare senza indugio all’USAV i cambiamenti d’indirizzo.[^181]
+<sup>3</sup> Le autorità, le istituzioni e le persone registrate devono comunicare senza indugio all’USAV i cambiamenti d’indirizzo.[^182]
 
-###### Art. 99[^182] Accesso
+###### Art. 99[^183] Accesso
 
 <sup>1</sup>
 
@@ -1324,7 +1324,7 @@ Hanno accesso a TRACES le persone che soddisfanno le condizioni seguenti:
 
 <sup>2</sup> Le persone hanno accesso a TRACES per quanto necessario all’adempimento dei loro compiti.
 
-###### Art. 99a[^183] Trattamento dei dati
+###### Art. 99a[^184] Trattamento dei dati
 
 <sup>1</sup> Chi ha accesso a TRACES può consultare i dati sulle proprie partite.
 
@@ -1332,7 +1332,7 @@ Hanno accesso a TRACES le persone che soddisfanno le condizioni seguenti:
 
 <sup>3</sup> Le autorità possono trattare i dati delle partite nella misura in cui rientrano nel loro ambito di competenza.
 
-###### Art. 100[^184] Organizzazione dei corsi di formazione
+###### Art. 100[^185] Organizzazione dei corsi di formazione
 
 <sup>1</sup> L’USAV organizza i corsi di formazione per l’UDSC, i responsabili TRACES dei servizi cantonali e le persone soggette all’obbligo di dichiarazione. Per la frequentazione di questi corsi non è riscosso alcun emolumento.
 
@@ -1344,7 +1344,7 @@ Hanno accesso a TRACES le persone che soddisfanno le condizioni seguenti:
 
 <sup>2</sup> Ogni ufficio cantonale registrato deve designare un responsabile TRACES.
 
-###### Art. 101a[^185] Collegamento con il sistema «e-dec»
+###### Art. 101a[^186] Collegamento con il sistema «e-dec»
 
 Per il confronto elettronico dei dati relativi alle partite importate TRACES può essere collegato con il sistema «e-dec».
 
@@ -1354,7 +1354,7 @@ Per il confronto elettronico dei dati relativi alle partite importate TRACES pu�
 
 <sup>2</sup> L’USAV può emanare direttive tecniche inerenti a TRACES.
 
-## Sezione 4:[^186] Sistema informatico OITE
+## Sezione 4:[^187] Sistema informatico OITE
 
 ###### Art. 102a Gestione e scopo
 
@@ -1382,13 +1382,13 @@ Il sistema informatico OITE contiene i seguenti dati in relazione all’importaz
 
 <sup>2</sup> I collaboratori dell’USAV incaricati dell’esecuzione delle disposizioni nell’ambito dell’importazione, del transito e dell’esportazione di animali e prodotti animali hanno accesso ai dati. Essi possono registrare, consultare e trattare tali dati.
 
-###### Art. 102d–102h[^187]
+###### Art. 102d–102h[^188]
 
 ###### Art. 102i Collegamento con il sistema «e-dec»
 
 Per il confronto elettronico dei dati relativi alle partite importate il sistema informatico OITE può essere collegato con il sistema «e-dec».
 
-## Sezione 5:[^188] Sistema d’informazione E‑Cert
+## Sezione 5:[^189] Sistema d’informazione E‑Cert
 
 ###### Art. 102j Gestione e scopo
 
@@ -1414,7 +1414,7 @@ E-Cert contiene i seguenti dati sulle partite destinate all’esportazione:
 
 <sup>3</sup> L’USAV può consultare tutti i dati.
 
-## Sezione 6:[^189] Disposizioni comuni al sistema d’informazione OITE e a E‑Cert
+## Sezione 6:[^190] Disposizioni comuni al sistema d’informazione OITE e a E‑Cert
 
 ###### Art. 102m Protezione dei dati
 
@@ -1426,7 +1426,7 @@ E-Cert contiene i seguenti dati sulle partite destinate all’esportazione:
 
 I diritti delle persone i cui dati sono trattati nei sistemi d’informazione, in particolare il diritto d’accesso ai propri dati o il diritto di rettifica o distruzione dei dati, nonché la raccolta degli stessi, sono retti:
 
-- a. dalla legge federale del 25 settembre 2020[^190] sulla protezione dei dati, se fanno valere i loro diritti nei confronti dell’USAV;
+- a. dalla legge federale del 25 settembre 2020[^191] sulla protezione dei dati, se fanno valere i loro diritti nei confronti dell’USAV;
 - b. dalla legislazione cantonale in materia di protezione dei dati del Cantone interessato, se fanno valere i loro diritti nei confronti di un’autorità di esecuzione cantonale.
 
 ###### Art. 102o Rettifica di dati
@@ -1435,13 +1435,13 @@ L’USAV, le autorità di esecuzione cantonali, gli importatori e gli esportator
 
 ###### Art. 102p Sicurezza delle informazioni
 
-Le misure volte a garantire la sicurezza delle informazioni sono rette dall’ordinanza dell’8 novembre 2023[^191] sulla sicurezza delle informazioni.
+Le misure volte a garantire la sicurezza delle informazioni sono rette dall’ordinanza dell’8 novembre 2023[^192] sulla sicurezza delle informazioni.
 
 ###### Art. 102q Conservazione e archiviazione dei dati
 
 <sup>1</sup> I dati del sistema d’informazione OITE e di E-Cert possono essere conservati per al massimo 10 anni nei sistemi d’informazione.
 
-<sup>2</sup> L’archiviazione dei dati è retta dalla legge del 26 giugno 1998[^192] sull’archiviazione. L’USAV informa i Cantoni di previste archiviazioni e, se necessario, li assiste nell’esportazione dai sistemi d’informazione dei dati da loro registrati.
+<sup>2</sup> L’archiviazione dei dati è retta dalla legge del 26 giugno 1998[^193] sull’archiviazione. L’USAV informa i Cantoni di previste archiviazioni e, se necessario, li assiste nell’esportazione dai sistemi d’informazione dei dati da loro registrati.
 
 <sup>3</sup> I dati anonimizzati possono essere conservati nei sistemi d’informazione oltre il termine di cui al capoverso 1.
 
@@ -1453,12 +1453,12 @@ Le misure volte a garantire la sicurezza delle informazioni sono rette dall’or
 
 Sono a carico dell’importatore le seguenti tasse e costi relativi alle importazioni:
 
-- a. le tasse per le prestazioni e le decisioni dell’USAV secondo l’ordinanza del 30 ottobre 1985[^193] sulle tasse dell’USAV;
+- a. le tasse per le prestazioni e le decisioni dell’USAV secondo l’ordinanza del 30 ottobre 1985[^194] sulle tasse dell’USAV;
 - b. le tasse e i costi dovuti ai provvedimenti e ai controlli disposti dalla Confederazione o dai Cantoni;
-- c.[^194] i costi sostenuti per gli esami secondo l’articolo 64, inclusi i costi d’invio;
+- c.[^195] i costi sostenuti per gli esami secondo l’articolo 64, inclusi i costi d’invio;
 - d. i costi degli esami di laboratorio disposti nell’ambito di controlli a campione, se l’esito di tali esami è sfavorevole;
 - e. i costi relativi alla quarantena di cui all’articolo 85;
-- e<sup>bis</sup>.[^195] i costi dovuti a misure cautelative da adottare temporaneamente secondo l’articolo 5 capoverso 1 lettera e;
+- e<sup>bis</sup>.[^196] i costi dovuti a misure cautelative da adottare temporaneamente secondo l’articolo 5 capoverso 1 lettera e;
 - f. i costi dovuti a un’analisi dei rischi nel singolo caso secondo l’articolo 5 capoverso 4.
 
 <sup>2</sup> I costi degli esami di laboratorio sono fatturati direttamente dal laboratorio incaricato.
@@ -1483,9 +1483,9 @@ I Cantoni possono riscuotere tasse conformemente al diritto cantonale per presta
 
 ###### Art. 107 Decisioni e mezzi di ricorso
 
-<sup>1</sup> Le autorizzazioni e le altre decisioni dell’USAV sono disciplinate dalla legge del 20 dicembre 1968[^196] sulla procedura amministrativa. Per le opposizioni si applica inoltre l’articolo 59*b* LFE.
+<sup>1</sup> Le autorizzazioni e le altre decisioni dell’USAV sono disciplinate dalla legge del 20 dicembre 1968[^197] sulla procedura amministrativa. Per le opposizioni si applica inoltre l’articolo 59*b* LFE.
 
-<sup>2</sup> Le opposizioni e i ricorsi rientranti nel campo d’applicazione della legislazione sulle derrate alimentari sono disciplinati dagli articoli 67–71 LDerr.[^197]
+<sup>2</sup> Le opposizioni e i ricorsi rientranti nel campo d’applicazione della legislazione sulle derrate alimentari sono disciplinati dagli articoli 67–71 LDerr.[^198]
 
 <sup>3</sup> La procedura delle autorità cantonali d’esecuzione è disciplinata dal diritto procedurale del rispettivo Cantone.
 
@@ -1493,7 +1493,7 @@ I Cantoni possono riscuotere tasse conformemente al diritto cantonale per presta
 
 <sup>1</sup>
 
-Il veterinario cantonale o il chimico cantonale responsabile per la disposizione di misure notifica all’autorità competente per il perseguimento penale le infrazioni riscontrate alla legislazione sulle epizoozie, sulla protezione degli animali, sulle derrate alimentari e sull’allevamento di bestiame, in particolare quelle concernenti:[^198]
+Il veterinario cantonale o il chimico cantonale responsabile per la disposizione di misure notifica all’autorità competente per il perseguimento penale le infrazioni riscontrate alla legislazione sulle epizoozie, sulla protezione degli animali, sulle derrate alimentari e sull’allevamento di bestiame, in particolare quelle concernenti:[^199]
 
 - a. l’identità e la provenienza degli animali o dei prodotti animali;
 - b. la tutela della salute umana e animale; o
@@ -1503,13 +1503,13 @@ Il veterinario cantonale o il chimico cantonale responsabile per la disposizione
 
 ###### Art. 109 Perseguimento penale
 
-<sup>1</sup> In caso di importazione o transito illegali, l’autorità cantonale competente per il perseguimento penale o l’USAV promuove un’azione penale. Se contemporaneamente sussiste un’infrazione alla LD[^199] o alla legge del 12 giugno 2009[^200] sull’IVA, è l’UDSC a promuovere un’azione penale.
+<sup>1</sup> In caso di importazione o transito illegali, l’autorità cantonale competente per il perseguimento penale o l’USAV promuove un’azione penale. Se contemporaneamente sussiste un’infrazione alla LD[^200] o alla legge del 12 giugno 2009[^201] sull’IVA, è l’UDSC a promuovere un’azione penale.
 
 <sup>2</sup> Su richiesta dell’autorità cantonale competente per il perseguimento penale o dell’USAV, l’UDSC notifica ed esegue i decreti penali e le decisioni penali per infrazioni che sono state oggetto di un’inchiesta da parte dello stesso UDSC.
 
 <sup>3</sup> In caso di esportazione illegale, l’autorità cantonale competente per il perseguimento penale promuove un’azione penale.
 
-<sup>4</sup> È fatto salvo l’articolo 37 LDerr.[^201]
+<sup>4</sup> È fatto salvo l’articolo 37 LDerr.[^202]
 
 # Capitolo 10: Disposizioni finali
 
@@ -1550,11 +1550,11 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> L’articolo 35 capoverso 6 entra in vigore il 1° luglio 2016.
 
-###### Art. 114[^202] Disposizione transitoria della modifica del 31 maggio 2024
+###### Art. 114[^203] Disposizione transitoria della modifica del 31 maggio 2024
 
 I certificati sanitari secondo gli articoli 48–50 per l’esportazione di animali, prodotti animali e derrate alimentari verso Paesi terzi, per cui in E‑Cert esiste un modello, possono essere generati ed elaborati in forma cartacea soltanto fino al 31 dicembre 2024.
 
-###### Art. 115[^203] Disposizione transitoria della modifica del 28 maggio 2025
+###### Art. 115[^204] Disposizione transitoria della modifica del 28 maggio 2025
 
 Le pellicce e i prodotti di pellicceria non contemplati dagli articoli 10*c* o 10*d* possono essere importati fino al 30 giugno 2027 e venduti fino al 30 giugno 2029.
 
@@ -1568,15 +1568,15 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 18 aprile 2007[^204] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali;
-- 2. l’ordinanza del 18 aprile 2007[^205] concernente l’importazione e il transito per via aerea di animali provenienti da Paesi terzi;
-- 3. l’ordinanza del 27 agosto 2008[^206] concernente l’importazione e il transito per via aerea di prodotti animali provenienti da Paesi terzi.
+- 1. l’ordinanza del 18 aprile 2007[^205] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali;
+- 2. l’ordinanza del 18 aprile 2007[^206] concernente l’importazione e il transito per via aerea di animali provenienti da Paesi terzi;
+- 3. l’ordinanza del 27 agosto 2008[^207] concernente l’importazione e il transito per via aerea di prodotti animali provenienti da Paesi terzi.
 
 II
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^207]
+...[^208]
 
 [^1]: RS 455
 [^2]: RS 817.0
@@ -1662,126 +1662,127 @@ I seguenti atti normativi sono modificati come segue:
 [^82]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
 [^83]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
 [^84]: RS 916.310
-[^85]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^86]: Introdotto della cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^87]: RS 916.51
-[^88]: RS 916.441.22
-[^89]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^90]: RS 817.190
+[^85]: Nuovo testo giusta l’all. 4 n. 2 dell’O del 29 ott. 2025 sull’allevamento di animali, in vigore dal 1° gen. 2026 (RU 2025 723).
+[^86]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^87]: Introdotto della cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^88]: RS 916.51
+[^89]: RS 916.441.22
+[^90]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
 [^91]: RS 817.190
-[^92]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^93]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
-[^94]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^95]: RS 455.1
-[^96]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^92]: RS 817.190
+[^93]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^94]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
+[^95]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^96]: RS 455.1
 [^97]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
 [^98]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^99]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^100]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^99]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^100]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
 [^101]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^102]: Abrogato della cifra I dell’O del 31 mag. 2024, con effetto dal 1° lug. 2024 (RU 2024 267).
+[^102]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
 [^103]: Abrogato della cifra I dell’O del 31 mag. 2024, con effetto dal 1° lug. 2024 (RU 2024 267).
-[^104]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^104]: Abrogato della cifra I dell’O del 31 mag. 2024, con effetto dal 1° lug. 2024 (RU 2024 267).
 [^105]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
 [^106]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
 [^107]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
 [^108]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
 [^109]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
 [^110]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^111]: RS 817.02
-[^112]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^113]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^114]: RS 916.441.22
-[^115]: Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1; modificato da ultimo dal regolamento (UE) 2023/2613, GU L, 2023/2613, del 24.11.2023.
-[^116]: Introdotto della cifra III dell’O del 25 apr. 2018 (RU 2018 2097). Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^117]: Regolamento (CE) n. 999/2001 del Parlamento europeo e del Consiglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo dal regolamento (UE) n. 2024/916, GU L, 2024/916, 26.3.2024.
-[^118]: RS 812.21
-[^119]: Abrogato della cifra I dell’O del 3 mar. 2017, con effetto dal 1° apr. 2017 (RU 2017 1661).
-[^120]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^121]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^122]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^123]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^111]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^112]: RS 817.02
+[^113]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^114]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^115]: RS 916.441.22
+[^116]: Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1; modificato da ultimo dal regolamento (UE) 2023/2613, GU L, 2023/2613, del 24.11.2023.
+[^117]: Introdotto della cifra III dell’O del 25 apr. 2018 (RU 2018 2097). Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^118]: Regolamento (CE) n. 999/2001 del Parlamento europeo e del Consiglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo dal regolamento (UE) n. 2024/916, GU L, 2024/916, 26.3.2024.
+[^119]: RS 812.21
+[^120]: Abrogato della cifra I dell’O del 3 mar. 2017, con effetto dal 1° apr. 2017 (RU 2017 1661).
+[^121]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^122]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^123]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
 [^124]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
 [^125]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^126]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
-[^127]: Introdotto della cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
-[^128]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^129]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^130]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
-[^131]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^126]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^127]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
+[^128]: Introdotto della cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
+[^129]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^130]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^131]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
 [^132]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^133]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^133]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
 [^134]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^135]: Introdotta della cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^136]: Introdotto della cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^137]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^138]: Introdotto della cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^139]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^135]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^136]: Introdotta della cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^137]: Introdotto della cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^138]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^139]: Introdotto della cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
 [^140]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
 [^141]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
 [^142]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^143]: RS 817.02
-[^144]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^145]: Introdotta della cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^146]: RS 817.02
-[^147]: RS 916.441.22
-[^148]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^149]: RS 916.401
-[^150]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^151]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^143]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^144]: RS 817.02
+[^145]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^146]: Introdotta della cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^147]: RS 817.02
+[^148]: RS 916.441.22
+[^149]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^150]: RS 916.401
+[^151]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
 [^152]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
 [^153]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^154]: Introdotto della cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
-[^155]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^154]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^155]: Introdotto della cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
 [^156]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^157]: RS 916.441.22
+[^157]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
 [^158]: RS 916.441.22
-[^159]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
-[^160]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^161]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^159]: RS 916.441.22
+[^160]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
+[^161]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
 [^162]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^163]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 373).
+[^163]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
 [^164]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 373).
-[^165]: RS 916.441.22
-[^166]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^167]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 373).
-[^168]: RS 916.401
-[^169]: Regolamento di esecuzione (UE) n. 139/2013 della Commissione, del 7 gennaio 2013, che stabilisce le condizioni di polizia sanitaria per le importazioni nell’Unione di determinati volatili e le relative condizioni di quarantena, versione secondo GU L 47 del 20.2.2013, pag. 1.
-[^170]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^165]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 373).
+[^166]: RS 916.441.22
+[^167]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^168]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 373).
+[^169]: RS 916.401
+[^170]: Regolamento di esecuzione (UE) n. 139/2013 della Commissione, del 7 gennaio 2013, che stabilisce le condizioni di polizia sanitaria per le importazioni nell’Unione di determinati volatili e le relative condizioni di quarantena, versione secondo GU L 47 del 20.2.2013, pag. 1.
 [^171]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^172]: RS 916.402
-[^173]: Regolamento delegato (UE) 2019/1081 della Commissione, dell’8 marzo 2019, che stabilisce norme relative a prescrizioni specifiche in materia di formazione del personale ai fini dell’esecuzione di determinati controlli fisici presso i posti di controllo frontalieri, GU L 171 del 26.6.2019, pag. 1.
-[^174]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^172]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^173]: RS 916.402
+[^174]: Regolamento delegato (UE) 2019/1081 della Commissione, dell’8 marzo 2019, che stabilisce norme relative a prescrizioni specifiche in materia di formazione del personale ai fini dell’esecuzione di determinati controlli fisici presso i posti di controllo frontalieri, GU L 171 del 26.6.2019, pag. 1.
 [^175]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
 [^176]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^177]: RS 631.0
-[^178]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^179]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^180]: Introdotta della cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^181]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^182]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^183]: Introdotto della cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^184]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^185]: Introdotto della cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
-[^186]: Introdotta della cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
-[^187]: Abrogati della cifra I dell’O del 31 mag. 2024, con effetto dal 1° lug. 2024 (RU 2024 267).
-[^188]: Introdotta della cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^177]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^178]: RS 631.0
+[^179]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^180]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^181]: Introdotta della cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^182]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^183]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^184]: Introdotto della cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^185]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^186]: Introdotto della cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
+[^187]: Introdotta della cifra I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
+[^188]: Abrogati della cifra I dell’O del 31 mag. 2024, con effetto dal 1° lug. 2024 (RU 2024 267).
 [^189]: Introdotta della cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^190]: RS 235.1
-[^191]: RS 128.1
-[^192]: RS 152.1
-[^193]: RS 916.472
-[^194]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^195]: Introdotta della cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^196]: RS 172.021
-[^197]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^198]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 1661).
-[^199]: RS 631.0
-[^200]: RS 641.20
-[^201]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^202]: Introdotto della cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
-[^203]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 373).
-[^204]: [RU 2007 1847; 2008 2985 all. 6 cifra II n. 1, 4157, 5197; 2009 1567; 2011 2699 all. 8 cifra II n. 6, 5803 all. 2 cifra II n. 7; 2012 2855; 2013 949, 3041 cifra I n. 15; 2014 1691 all. 3 cifra II n. 10, 2243 all. n. 3]
-[^205]: [RU 2007 2743; 2008 4167, 4867; 2012 2861, 6407 all. 2 n. 3; 2014 4521 all. 6 cifra II n. 3]
-[^206]: [RU 2008 4173, 4869; 2009 1569; 2011 2699 all. 8 cifra II n. 7; 2012 2863; 2015 1827 II]
-[^207]: Le mod. possono essere consultate alla RU 2015 5201.
+[^190]: Introdotta della cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^191]: RS 235.1
+[^192]: RS 128.1
+[^193]: RS 152.1
+[^194]: RS 916.472
+[^195]: Nuovo testo giusta la cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^196]: Introdotta della cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^197]: RS 172.021
+[^198]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^199]: Nuovo testo giusta la cifra I dell’O del 3 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 1661).
+[^200]: RS 631.0
+[^201]: RS 641.20
+[^202]: Nuovo testo giusta la cifra I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^203]: Introdotto della cifra I dell’O del 31 mag. 2024, in vigore dal 1° lug. 2024 (RU 2024 267).
+[^204]: Introdotto dalla cifra I dell’O del 28 mag. 2025, in vigore dal 1° lug. 2025 (RU 2025 373).
+[^205]: [RU 2007 1847; 2008 2985 all. 6 cifra II n. 1, 4157, 5197; 2009 1567; 2011 2699 all. 8 cifra II n. 6, 5803 all. 2 cifra II n. 7; 2012 2855; 2013 949, 3041 cifra I n. 15; 2014 1691 all. 3 cifra II n. 10, 2243 all. n. 3]
+[^206]: [RU 2007 2743; 2008 4167, 4867; 2012 2861, 6407 all. 2 n. 3; 2014 4521 all. 6 cifra II n. 3]
+[^207]: [RU 2008 4173, 4869; 2009 1569; 2011 2699 all. 8 cifra II n. 7; 2012 2863; 2015 1827 II]
+[^208]: Le mod. possono essere consultate alla RU 2015 5201.
