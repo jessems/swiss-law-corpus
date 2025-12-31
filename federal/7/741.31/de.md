@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317"
 title: "Verkehrsversicherungsverordnung vom 20. November 1959 (VVV)"
 short: "VVV"
 lang: "de"
-version: "2024-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20240501/de/xml/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20240501-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1271_1321_1317/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1959-1271_1321_1317-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verkehrsversicherungsverordnung
 
 (VVV)[^1]
 
-vom 20. November 1959 (Stand am 1. Mai 2024)
+vom 20. November 1959 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -142,7 +142,7 @@ Versicherungsnachweise können ausgestellt werden:
 
 <sup>2</sup> Die Bewilligung wird erteilt, wenn ein mit schweizerischen Kontrollschildern verkehrendes Fahrzeug wegen Beschädigung, Reparatur, Revision, Umbau u. dgl. nicht gebrauchsfähig und das Ersatzfahrzeug betriebssicher ist.[^27]
 
-<sup>3</sup> Für die Nachprüfung von Ersatzfahrzeugen gilt Artikel 33 der Verordnung vom 19. Juni 1995[^28] über die technischen Anforderungen für Strassenfahrzeuge sinngemäss.[^29]
+<sup>3</sup> Für die Nachprüfung von Ersatzfahrzeugen gilt Artikel 33 der Verordnung vom 19. Juni 1995[^28] über die technischen Anforderungen für Strassenfahrzeuge (VTS) sinngemäss.[^29]
 
 <sup>4</sup>
 
@@ -399,36 +399,36 @@ Händlerschilder dürfen verwendet werden:
 
 <sup>4</sup>
 
-Mit Händlerschildern versehene schwere Motorfahrzeuge und schwere Transportanhänger dürfen für folgende Sachentransporte verwendet werden:[^78]
+Mit Händlerschildern versehene Motorfahrzeuge und Transportanhänger, deren Gesamtgewicht (Art. 7 Abs. 4 VTS[^78]) je über 3,50 t liegt, dürfen nur für folgende Sachentransporte verwendet werden:[^79]
 
 - a. Transporte von Fahrzeugteilen im Zusammenhang mit Fahrzeugreparaturen oder -umbauten im eigenen Betrieb;
 - b. das Mitführen von Ballast in den Fällen nach Absatz 3 Buchstaben *b–e*;
 - c. das Abschleppen, Bergen und Überführen von Unfall- und Pannenfahrzeugen vom Unfall- oder Pannenort zu einer nahegelegenen Reparaturwerkstätte oder zum Betrieb des Inhabers des Kollektiv-Fahrzeugausweises.
 
-<sup>5</sup> In den Fällen von Absatz 3 Buchstaben *a* und*f*sowie Absatz 4 Buchstaben *a* und *c* dürfen Händlerschilder nur an verzollten und nach dem Automobilsteuergesetz vom 21. Juni 1996[^79] versteuerten Fahrzeugen verwendet werden. Im Falle von Absatz 4 Buchstabe *a* dürfen Händlerschilder auch an unverzollten oder unversteuerten Fahrzeugen verwendet werden, sofern die transportierten Teile für Arbeiten am Fahrzeug selbst bestimmt sind.[^80]
+<sup>5</sup> In den Fällen von Absatz 3 Buchstaben *a* und*f*sowie Absatz 4 Buchstaben *a* und *c* dürfen Händlerschilder nur an verzollten und nach dem Automobilsteuergesetz vom 21. Juni 1996[^80] versteuerten Fahrzeugen verwendet werden. Im Falle von Absatz 4 Buchstabe *a* dürfen Händlerschilder auch an unverzollten oder unversteuerten Fahrzeugen verwendet werden, sofern die transportierten Teile für Arbeiten am Fahrzeug selbst bestimmt sind.[^81]
 
-<sup>6</sup> Werden Händlerschilder an beladenen Motorfahrzeugen oder Anhängern zum Sachentransport verwendet, ist mit dem Kollektiv-Fahrzeugausweis ein Beleg über das zulässige Gesamtgewicht (wie z. B. der Typenschein, die Herstellergarantie oder der Fahrzeugausweis einer früheren Zulassung), bei der Verwendung der Händlerschilder an Anhängerzügen zusätzlich ein Beleg über die zulässige Anhängelast mitzuführen.[^81] Die Beförderung gefährlicher Güter bedarf einer behördlichen Bewilligung und der Zusatzversicherung nach Artikel 12.
+<sup>6</sup> Werden Händlerschilder an beladenen Motorfahrzeugen oder Anhängern zum Sachentransport verwendet, ist mit dem Kollektiv-Fahrzeugausweis ein Beleg über das zulässige Gesamtgewicht (wie z. B. der Typenschein, die Herstellergarantie oder der Fahrzeugausweis einer früheren Zulassung), bei der Verwendung der Händlerschilder an Anhängerzügen zusätzlich ein Beleg über die zulässige Anhängelast mitzuführen.[^82] Die Beförderung gefährlicher Güter bedarf einer behördlichen Bewilligung und der Zusatzversicherung nach Artikel 12.
 
-###### Art. 25[^82] Berechtigte Personen
+###### Art. 25[^83] Berechtigte Personen
 
 <sup>1</sup>
 
-Ein Motorfahrzeug, das mit Händlerschildern versehen ist oder einen mit Händlerschild versehenen Anhänger zieht, darf unter Vorbehalt der Absätze 2 und 3 nur verkehren, wenn eine der folgenden Personen das Fahrzeug führt oder den Führer begleitet:[^83]
+Ein Motorfahrzeug, das mit Händlerschildern versehen ist oder einen mit Händlerschild versehenen Anhänger zieht, darf unter Vorbehalt der Absätze 2 und 3 nur verkehren, wenn eine der folgenden Personen das Fahrzeug führt oder den Führer begleitet:[^84]
 
 - a. Inhaber oder Angestellte des Betriebes;
-- b. Familienangehörige der Betriebsinhaber oder Betriebsleiter (Direktoren, Geschäftsführer, Betriebs- oder Verkaufschefs), wenn sie mit dem Inhaber oder Leiter des Betriebes im gleichen Haushalt leben.[^84]
+- b. Familienangehörige der Betriebsinhaber oder Betriebsleiter (Direktoren, Geschäftsführer, Betriebs- oder Verkaufschefs), wenn sie mit dem Inhaber oder Leiter des Betriebes im gleichen Haushalt leben.[^85]
 
-<sup>2</sup> Liegt die Überführung eines Fahrzeuges im Interesse des Betriebes, können weitere vom Betriebsinhaber oder Betriebsleiter beauftragte Personen Händlerschilder verwenden, müssen jedoch das Fahrzeug selber führen.[^85]
+<sup>2</sup> Liegt die Überführung eines Fahrzeuges im Interesse des Betriebes, können weitere vom Betriebsinhaber oder Betriebsleiter beauftragte Personen Händlerschilder verwenden, müssen jedoch das Fahrzeug selber führen.[^86]
 
-<sup>3</sup> Mit Händlerschildern versehene Fahrzeuge können Kaufinteressenten für unbegleitete Fahrten überlassen werden, wenn sie betriebssicher sind und den Vorschriften entsprechen. Der Inhaber des Kollektiv-Fahrzeugausweises hat über diese Fahrten ein Verzeichnis zu führen, das während zwei Jahren aufzubewahren ist. Er hat den Kontrollorganen auf Verlangen Einsicht in dieses Verzeichnis zu gewähren.[^86]
+<sup>3</sup> Mit Händlerschildern versehene Fahrzeuge können Kaufinteressenten für unbegleitete Fahrten überlassen werden, wenn sie betriebssicher sind und den Vorschriften entsprechen. Der Inhaber des Kollektiv-Fahrzeugausweises hat über diese Fahrten ein Verzeichnis zu führen, das während zwei Jahren aufzubewahren ist. Er hat den Kontrollorganen auf Verlangen Einsicht in dieses Verzeichnis zu gewähren.[^87]
 
-<sup>4</sup> …[^87]
+<sup>4</sup> …[^88]
 
 ###### Art. 26 Versicherung
 
-<sup>1</sup> Wer sich um die Erteilung eines Kollektiv-Fahrzeugausweises für Motorfahrzeuge bewirbt, hat der Behörde einen besonders gekennzeichneten Versicherungsnachweis übermitteln zu lassen.[^88]
+<sup>1</sup> Wer sich um die Erteilung eines Kollektiv-Fahrzeugausweises für Motorfahrzeuge bewirbt, hat der Behörde einen besonders gekennzeichneten Versicherungsnachweis übermitteln zu lassen.[^89]
 
-<sup>2</sup> Die Versicherung hat im Rahmen des SVG[^89] die Schäden zu decken, die durch das Fahrzeug verursacht werden, welches das aufgrund des Versicherungsnachweises erteilte Händlerschild trägt.[^90]
+<sup>2</sup> Die Versicherung hat im Rahmen des SVG[^90] die Schäden zu decken, die durch das Fahrzeug verursacht werden, welches das aufgrund des Versicherungsnachweises erteilte Händlerschild trägt.[^91]
 
 <sup>3</sup> Die missbräuchliche Verwendung der Schilder, namentlich die Verwendung durch eine nicht berechtigte Person, kann dem Geschädigten nicht entgegengehalten werden. Vorbehalten bleiben die Bestimmungen über die Schadendeckung bei der Entwendung von Fahrzeugen zum Gebrauch (Art. 75 SVG).
 
@@ -440,7 +440,7 @@ Ein Motorfahrzeug, das mit Händlerschildern versehen ist oder einen mit Händle
 
 <sup>1</sup>
 
-Die Versicherung nach Artikel 71 Absatz 2 SVG deckt die Haftpflicht der Unternehmer im Motorfahrzeuggewerbe für deren eigene Motorfahrzeuge ohne Halterversicherung und für die ihnen übergebenen Motorfahrzeuge. Zum Abschluss dieser Versicherung sind verpflichtet:[^91]
+Die Versicherung nach Artikel 71 Absatz 2 SVG deckt die Haftpflicht der Unternehmer im Motorfahrzeuggewerbe für deren eigene Motorfahrzeuge ohne Halterversicherung und für die ihnen übergebenen Motorfahrzeuge. Zum Abschluss dieser Versicherung sind verpflichtet:[^92]
 
 - a. die Inhaber von Unternehmungen, die Motorfahrzeuge oder Motorfahrzeuganhänger herstellen, montieren, mit Karosserien versehen, umbauen oder reparieren;
 - b. die Importeure, Händler und Makler von Motorfahrzeugen und Motorfahrzeuganhängern;
@@ -449,7 +449,7 @@ Die Versicherung nach Artikel 71 Absatz 2 SVG deckt die Haftpflicht der Unterneh
 
 <sup>2</sup> Der Versicherungspflicht werden durch Verfügung der zuständigen kantonalen Behörde weitere Unternehmungen des Motorfahrzeuggewerbes unterstellt, in deren Betrieb regelmässig betriebsbereite, jedoch nicht mit Fahrzeugausweisen versehene Motorfahrzeuge vorhanden sind.
 
-<sup>3</sup> Von der Versicherungspflicht werden auf Gesuch hin durch Verfügung der zuständigen kantonalen Behörde die Unternehmer befreit, die nachweisen, dass sich in ihrem Betrieb ausschliesslich einzeln immatrikulierte eigene oder nur vollständig gebrauchsunfähige Motorfahrzeuge befinden.[^92]
+<sup>3</sup> Von der Versicherungspflicht werden auf Gesuch hin durch Verfügung der zuständigen kantonalen Behörde die Unternehmer befreit, die nachweisen, dass sich in ihrem Betrieb ausschliesslich einzeln immatrikulierte eigene oder nur vollständig gebrauchsunfähige Motorfahrzeuge befinden.[^93]
 
 ###### Art. 28 Verfahren
 
@@ -463,13 +463,13 @@ Die Versicherung nach Artikel 71 Absatz 2 SVG deckt die Haftpflicht der Unterneh
 
 <sup>3</sup> Vor der Verfügung ist dem Unternehmer Gelegenheit zu geben zur Stellungnahme. Die Verfügung ist ihm schriftlich, unter Angabe der Gründe und mit einem Hinweis auf die Beschwerdemöglichkeit gemäss Artikel 89 Absatz 3 SVG mitzuteilen.
 
-###### Art. 29[^93] Versicherungsnachweis
+###### Art. 29[^94] Versicherungsnachweis
 
 <sup>1</sup> Der versicherungspflichtige Unternehmer hat der zuständigen Behörde einen besonderen Versicherungsnachweis zu übergeben. Dies entbindet ihn nicht von der Pflicht, die nach den Artikeln 3, 11, 15, 19 und 26 dieser Verordnung vorgeschriebenen Versicherungsnachweise abzugeben.
 
 <sup>2</sup> Aussetzen und Aufhören der Versicherung nach Artikel 71 Absatz 2 SVG sind vom Versicherer der kantonalen Behörde zu melden und werden gegenüber Geschädigten erst wirksam nach Ablauf von 60 Tagen seit dem Empfang der Meldung bei der Behörde.
 
-<sup>3</sup> Bringt ein Unternehmer trotz behördlich festgestellter und nicht durch Beschwerde angefochtener Versicherungspflicht den für die Versicherung nach Artikel 71 Absatz 2 SVG erforderlichen Versicherungsnachweis nicht bei, so setzt ihm die Behörde hierfür eine Frist von 30 Tagen unter Hinweis auf die Strafdrohung des Artikels 292 des Strafgesetzbuches[^94]. Dasselbe gilt, wenn der Versicherer das Aussetzen oder Aufhören der Versicherung nach Absatz 2 meldet.
+<sup>3</sup> Bringt ein Unternehmer trotz behördlich festgestellter und nicht durch Beschwerde angefochtener Versicherungspflicht den für die Versicherung nach Artikel 71 Absatz 2 SVG erforderlichen Versicherungsnachweis nicht bei, so setzt ihm die Behörde hierfür eine Frist von 30 Tagen unter Hinweis auf die Strafdrohung des Artikels 292 des Strafgesetzbuches[^95]. Dasselbe gilt, wenn der Versicherer das Aussetzen oder Aufhören der Versicherung nach Absatz 2 meldet.
 
 ### II. Rennen
 
@@ -491,18 +491,18 @@ Artikel 72 SVG gilt:
 
 <sup>1</sup> Wer eine versicherungspflichtige Veranstaltung durchführt, hat der Behörde jedes davon berührten Kantons einen Versicherungsnachweis abzugeben, der befristet sein kann. Ist der Nachweis befristet, so kann der Versicherer ihn nicht widerrufen.
 
-<sup>2</sup> Wer auf einer besondern Anlage regelmässige Veranstaltungen durchführt, hat der zuständigen kantonalen Behörde einen unbefristeten Versicherungsnachweis abzugeben. Der Versicherer hat der Behörde das Aussetzen oder Aufhören der Versicherung zu melden. Artikel 29 Absatz 3 ist sinngemäss anwendbar.[^95]
+<sup>2</sup> Wer auf einer besondern Anlage regelmässige Veranstaltungen durchführt, hat der zuständigen kantonalen Behörde einen unbefristeten Versicherungsnachweis abzugeben. Der Versicherer hat der Behörde das Aussetzen oder Aufhören der Versicherung zu melden. Artikel 29 Absatz 3 ist sinngemäss anwendbar.[^96]
 
 ### III. Besondere Fälle
 
-###### Art. 32 Strassenbaumaschinen und Arbeitskarren mit bauartbedingter Höchstgeschwindigkeit bis 10 km/h[^96]
+###### Art. 32 Strassenbaumaschinen und Arbeitskarren mit bauartbedingter Höchstgeschwindigkeit bis 10 km/h[^97]
 
 <sup>1</sup>
 
 Die Verwendung der folgenden Fahrzeuge ohne Fahrzeugausweis und Kontrollschilder ist nur gestattet, wenn der Unternehmer nachweist, dass er als Halter nach Massgabe des SVG gegen Haftpflicht versichert ist:
 
 - a. Arbeitsmotorwagen bei Arbeiten auf Strassen, die dem Verkehr nicht völlig verschlossen sind;
-- b. Arbeitskarren mit einer bauartbedingten Höchstgeschwindigkeit bis 10 km/h.[^97]
+- b. Arbeitskarren mit einer bauartbedingten Höchstgeschwindigkeit bis 10 km/h.[^98]
 
 <sup>2</sup> Artikel 29 dieser Verordnung gilt sinngemäss.
 
@@ -512,13 +512,13 @@ Die Verwendung der folgenden Fahrzeuge ohne Fahrzeugausweis und Kontrollschilder
 
 <sup>2</sup> Artikel 29 dieser Verordnung gilt sinngemäss.
 
-# 3. Teil:[^98] Haftpflichtversicherung der Motorfahrzeuge <br>von geringer Motorkraft oder Geschwindigkeit
+# 3. Teil:[^99] Haftpflichtversicherung der Motorfahrzeuge <br>von geringer Motorkraft oder Geschwindigkeit
 
 ## I. Motorfahrräder
 
 ###### Art. 34 Haftpflicht
 
-Benützer von Motorfahrrädern haften nach Obligationenrecht[^99].
+Benützer von Motorfahrrädern haften nach Obligationenrecht[^100].
 
 ###### Art. 35 Versicherung
 
@@ -551,7 +551,7 @@ Jede Abgabestelle muss der kantonalen Behörde die vollständig ausgefüllte Ver
 
 <sup>4</sup> Die kantonale Behörde muss die von den Abgabestellen nach Absatz 3 zu liefernden Informationen nach dem Ablauf der Gültigkeit der Vignette noch fünf Jahre aufbewahren.
 
-## II. Motorhandwagen, Motoreinachser, Leicht-Motorfahrräder, Rollstühle<sup>[^100]</sup>
+## II. Motorhandwagen, Motoreinachser, Leicht-Motorfahrräder, Rollstühle<sup>[^101]</sup>
 
 ###### Art. 38 Versicherung und Haftpflicht
 
@@ -564,25 +564,25 @@ Die Benützer der folgenden Motorfahrzeuge sind von der Versicherungspflicht nac
 - c. Leicht-Motorfahrräder;
 - d. Rollstühle mit elektrischem Antrieb und einer Höchstgeschwindigkeit bis 10 km/h.
 
-<sup>2</sup> Sie haften nach Obligationenrecht[^101].
+<sup>2</sup> Sie haften nach Obligationenrecht[^102].
 
-# 4. Teil:[^102] Nationales Versicherungsbüro und Nationaler <br>Garantiefonds[^103]
+# 4. Teil:[^103] Nationales Versicherungsbüro und Nationaler <br>Garantiefonds[^104]
 
-## 1. Abschnitt: Nationales Versicherungsbüro[^104]
+## 1. Abschnitt: Nationales Versicherungsbüro[^105]
 
-### I. Ausländische Motorfahrzeuge und Anhänger[^105]
+### I. Ausländische Motorfahrzeuge und Anhänger[^106]
 
-###### Art. 39 Geltungsbereich[^106]
+###### Art. 39 Geltungsbereich[^107]
 
-<sup>1</sup> Die Artikel 39–49 gelten für Schäden, die von ausländischen Motorfahrzeugen auf dem Gebiet der Schweiz verursacht werden. Für ausländische Motorfahrzeuge nach Artikel 38 gilt Artikel 53*a* Buchstabe b.[^107]
+<sup>1</sup> Die Artikel 39–49 gelten für Schäden, die von ausländischen Motorfahrzeugen auf dem Gebiet der Schweiz verursacht werden. Für ausländische Motorfahrzeuge nach Artikel 38 gilt Artikel 53*a* Buchstabe b.[^108]
 
 <sup>2</sup> Sie finden sinngemäss Anwendung, wenn der Halter eines ausländischen Motorfahrzeugs oder Motorfahrzeuganhängers nach Artikel 69 SVG und Artikel 2 dieser Verordnung für den von einem Anhänger oder einem geschleppten Fahrzeug auf dem Gebiet der Schweiz verursachten Schaden einstehen muss.
 
-<sup>3</sup> Fahrzeuge gelten als ausländisch, wenn sie aufgrund eines ausländischen Fahrzeugausweises und ausländischer Kontrollschilder zugelassen sind.[^108]
+<sup>3</sup> Fahrzeuge gelten als ausländisch, wenn sie aufgrund eines ausländischen Fahrzeugausweises und ausländischer Kontrollschilder zugelassen sind.[^109]
 
 ###### Art. 40 Deckungsanspruch
 
-<sup>1</sup> Die Geschädigten können für die Schadenersatzansprüche, die ihnen gegen den haftpflichtigen Motorfahrzeughalter von Gesetzes wegen zustehen, vom Nationalen Versicherungsbüro Deckung verlangen.[^109]
+<sup>1</sup> Die Geschädigten können für die Schadenersatzansprüche, die ihnen gegen den haftpflichtigen Motorfahrzeughalter von Gesetzes wegen zustehen, vom Nationalen Versicherungsbüro Deckung verlangen.[^110]
 
 <sup>2</sup> Die Deckung kann jedoch nur im gleichen Umfang beansprucht werden, wie wenn der Unfall durch ein schweizerisches Fahrzeug verursacht worden wäre. Artikel 42 Absatz 2 bleibt vorbehalten.
 
@@ -591,11 +591,11 @@ Die Benützer der folgenden Motorfahrzeuge sind von der Versicherungspflicht nac
 Eine über die schweizerische Mindestdeckung hinausgehende Forderung wird erfüllt, wenn:
 
 - a. das schädigende Fahrzeug aus einem Staat stammt, der eine höhere gesetzliche Mindestdeckung vorschreibt; oder
-- b. für das schädigende Fahrzeug aufgrund der Versicherungspolice eine höhere Deckung besteht und aus dem Ausland die entsprechende Deckungszusage vorliegt.[^110]
+- b. für das schädigende Fahrzeug aufgrund der Versicherungspolice eine höhere Deckung besteht und aus dem Ausland die entsprechende Deckungszusage vorliegt.[^111]
 
 <sup>4</sup> Der Deckungsanspruch unterliegt im Übrigen denselben Regeln wie das direkte Forderungsrecht gegen einen Versicherer im Sinne von Artikel 65 Absatz 1 SVG.
 
-###### Art. 41[^111] Deckungspflicht
+###### Art. 41[^112] Deckungspflicht
 
 <sup>1</sup> Das Nationale Versicherungsbüro ist für die Deckung der Schäden nach Artikel 39 zuständig. Es wird dabei durch eine Mitgliedgesellschaft, einen geschäftsführenden Versicherer oder ein Schadenregulierungsunternehmen vertreten (Vertreter).
 
@@ -616,16 +616,16 @@ Das Nationale Versicherungsbüro bezeichnet innert 30 Tagen einen anderen Vertre
 
 <sup>1</sup>
 
-Will ein Geschädigter die Schadendeckung nach Artikel 74 Absatz 2 Buchstabe a SVG beanspruchen, so muss er den Schadenfall unverzüglich dem Nationalen Versicherungsbüro mit folgenden Angaben melden:[^112]
+Will ein Geschädigter die Schadendeckung nach Artikel 74 Absatz 2 Buchstabe a SVG beanspruchen, so muss er den Schadenfall unverzüglich dem Nationalen Versicherungsbüro mit folgenden Angaben melden:[^113]
 
 - a. Unfall (Ort, Datum, Zeit, Hergang, Unfallbeteiligte, Zeugen und Unfallprotokoll);
 - b. Schaden (Art und Grössenordnung);
 - c. schädigendes Fahrzeug (Art, Marke, Farbe, Kontrollschild, Zulassungsstaat);
 - d. Hinweis, ob ein Polizeirapport erstellt wurde.
 
-<sup>2</sup> Verletzt der Geschädigte diese Meldepflicht schuldhaft, so kann die Entschädigung um den Mehraufwand, der dem Nationalen Versicherungsbüro dadurch entsteht, gekürzt werden.[^113]
+<sup>2</sup> Verletzt der Geschädigte diese Meldepflicht schuldhaft, so kann die Entschädigung um den Mehraufwand, der dem Nationalen Versicherungsbüro dadurch entsteht, gekürzt werden.[^114]
 
-###### Art. 43[^114] Pflichten des Vertreters
+###### Art. 43[^115] Pflichten des Vertreters
 
 <sup>1</sup>
 
@@ -659,7 +659,7 @@ Er muss den Fall an das Nationale Versicherungsbüro zurückgeben, wenn:
 
 <sup>1</sup>
 
-Keine Grenzversicherung benötigen Führer ausländischer Motorfahrzeuge, wenn die Schadendeckung in der Schweiz aufgrund einer Vereinbarung des schweizerischen mit dem ausländischen nationalen Versicherungsbüro für alle Motorfahrzeuge gewährleistet ist:[^115]
+Keine Grenzversicherung benötigen Führer ausländischer Motorfahrzeuge, wenn die Schadendeckung in der Schweiz aufgrund einer Vereinbarung des schweizerischen mit dem ausländischen nationalen Versicherungsbüro für alle Motorfahrzeuge gewährleistet ist:[^116]
 
 - a. welche die ordentlichen Kontrollschilder des betreffenden Staates tragen; oder
 - b. für welche bei der Einreise eine für die Schweiz gültige internationale Versicherungskarte (Grüne Karte) oder ein anderer für die Schweiz genügender Grenzversicherungsnachweis vorgewiesen wird.
@@ -672,7 +672,7 @@ Keine Grenzversicherung benötigen Führer ausländischer Motorfahrzeuge, wenn d
 
 <sup>2</sup> Der Führer eines ausländischen Motorfahrzeugs muss die internationale Versicherungskarte (Grüne Karte) oder den Grenzversicherungsnachweis im Fahrzeug mitführen und auf Verlangen den Kontrollorganen vorweisen, sofern nicht das Kontrollschild als Versicherungsnachweis gilt.
 
-###### Art. 47[^116] Motorsportliche Veranstaltungen
+###### Art. 47[^117] Motorsportliche Veranstaltungen
 
 Führt eine ausländische motorsportliche Veranstaltung über schweizerisches Gebiet, so darf der betroffene Kanton die erforderliche Bewilligung nur erteilen, wenn ein in der Schweiz zur Motorfahrzeug-Haftpflichtversicherung zugelassener Versicherer beim Nationalen Versicherungsbüro den Nachweis einer ausreichenden Deckung allfälliger Schäden hinterlegt hat.
 
@@ -680,7 +680,7 @@ Führt eine ausländische motorsportliche Veranstaltung über schweizerisches Ge
 
 <sup>1</sup> In den Rapporten hält die Polizei über die von ausländischen Motorfahrzeugen verursachten Unfälle die Angaben fest, die für die Ermittlung des Haftpflichtigen und seines Versicherers notwendig sind.
 
-<sup>2</sup> Sie erstellt die Rapporte unverzüglich und sendet dem Nationalen Versicherungsbüro oder dem Vertreter eine Kopie davon sowie das Doppel oder eine Kopie der Grünen Karte oder des Grenzversicherungsnachweises. Können die beiden letztgenannten Dokumente nicht kopiert werden, so wird deren Inhalt im Polizeirapport festgehalten.[^117]
+<sup>2</sup> Sie erstellt die Rapporte unverzüglich und sendet dem Nationalen Versicherungsbüro oder dem Vertreter eine Kopie davon sowie das Doppel oder eine Kopie der Grünen Karte oder des Grenzversicherungsnachweises. Können die beiden letztgenannten Dokumente nicht kopiert werden, so wird deren Inhalt im Polizeirapport festgehalten.[^118]
 
 <sup>3</sup> Kann der Führer des ausländischen Motorfahrzeugs das erforderliche Dokument (Art. 44 und 45) nicht vorlegen, so ist dies unter Angabe der geltend gemachten Gründe im Rapport zu vermerken und festzuhalten, ob und bei welcher Unternehmung eine Haftpflichtversicherung für das Fahrzeug besteht.
 
@@ -688,11 +688,11 @@ Führt eine ausländische motorsportliche Veranstaltung über schweizerisches Ge
 
 Zur Sicherung der im Gesetz vorgesehenen Ersatzansprüche für die Schäden, die ein ausländisches Motorfahrzeug verursacht hat, sind Arrest und polizeiliche oder strafrichterliche Beschlagnahme des Fahrzeugs oder anderer vom ausländischen Haftpflichtigen mitgeführten Gegenstände nur auf Antrag des nationalen Versicherungsbüros möglich.
 
-### II.[^118] Auskunftsstelle
+### II.[^119] Auskunftsstelle
 
-###### Art. 49a Informationssystem Verkehrszulassung und eigenes Register[^119]
+###### Art. 49a Informationssystem Verkehrszulassung und eigenes Register[^120]
 
-<sup>1</sup> Die Auskunftsstelle (Art. 79*a* SVG) nutzt zur Erfüllung ihrer Aufgaben das Informationssystem Verkehrszulassung.[^120]
+<sup>1</sup> Die Auskunftsstelle (Art. 79*a* SVG) nutzt zur Erfüllung ihrer Aufgaben das Informationssystem Verkehrszulassung.[^121]
 
 <sup>2</sup>
 
@@ -722,36 +722,36 @@ Die Auskunftsstelle erteilt geschädigten Personen und Sozialversicherungen folg
 
 <sup>2</sup> Auskünfte über in der Schweiz immatrikulierte Motorfahrzeuge werden erteilt, sofern der Unfall nicht länger als sieben Jahre zurückliegt. Ist ein Motorfahrzeug im Ausland immatrikuliert, werden Auskünfte erteilt, sofern die Information bei der ausländischen Auskunftsstelle erhältlich ist.
 
-<sup>3</sup> Die Auskunftserteilung richtet sich nach Artikel 126 der VZV[^121] über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr.
+<sup>3</sup> Die Auskunftserteilung richtet sich nach Artikel 126 der VZV[^122] über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr.
 
-## 2. Abschnitt: Nationaler Garantiefonds[^122]
+## 2. Abschnitt: Nationaler Garantiefonds[^123]
 
-### I. …[^123]
+### I. …[^124]
 
-###### Art. 50[^124]
+###### Art. 50[^125]
 
-###### Art. 51[^125]
+###### Art. 51[^126]
 
-### II. Unbekannte oder nicht versicherte Fahrzeuge und <br>fahrzeugähnliche Geräte[^126]
+### II. Unbekannte oder nicht versicherte Fahrzeuge und <br>fahrzeugähnliche Geräte[^127]
 
 ###### Art. 52 Obliegenheiten des Geschädigten; Selbstbehalt
 
 <sup>1</sup>
 
-Will ein Geschädigter die Schadendeckung nach Artikel 76 Absatz 3 Buchstabe a SVG beanspruchen, so muss er:[^127]
+Will ein Geschädigter die Schadendeckung nach Artikel 76 Absatz 3 Buchstabe a SVG beanspruchen, so muss er:[^128]
 
-- a.[^128] den Schadenfall unverzüglich dem Nationalen Garantiefonds melden und alle Angaben machen, die zur Ermittlung der schädigenden und haftpflichtigen Personen führen können;
+- a.[^129] den Schadenfall unverzüglich dem Nationalen Garantiefonds melden und alle Angaben machen, die zur Ermittlung der schädigenden und haftpflichtigen Personen führen können;
 - b. eine Bestätigung beibringen, dass ein Polizeirapport erstellt wurde.
 
 <sup>2</sup> Verletzt er diese Meldepflicht schuldhaft, so kann die Entschädigung angemessen gekürzt werden.
 
-<sup>3</sup> Verursachen unbekannte Motorfahrzeuge oder Anhänger oder unbekannte Radfahrer oder Benützer von fahrzeugähnlichen Geräten Sachschäden, so beträgt der Selbstbehalt pro Geschädigter 1000 Franken.[^129] Haftet der Schädiger aus demselben Ereignis für einen erheblichen Personenschaden, so entfällt der Selbstbehalt.[^130]
+<sup>3</sup> Verursachen unbekannte Motorfahrzeuge oder Anhänger oder unbekannte Radfahrer oder Benützer von fahrzeugähnlichen Geräten Sachschäden, so beträgt der Selbstbehalt pro Geschädigter 1000 Franken.[^130] Haftet der Schädiger aus demselben Ereignis für einen erheblichen Personenschaden, so entfällt der Selbstbehalt.[^131]
 
-<sup>4</sup> Hat der Schädiger keine leistungspflichtige Haftpflichtversicherung oder ist das Fehlen einer solchen Versicherung strittig, so ist der Nationale Garantiefonds zur Vorleistung verpflichtet.[^131]
+<sup>4</sup> Hat der Schädiger keine leistungspflichtige Haftpflichtversicherung oder ist das Fehlen einer solchen Versicherung strittig, so ist der Nationale Garantiefonds zur Vorleistung verpflichtet.[^132]
 
-###### Art. 53[^132] Deckungspflicht
+###### Art. 53[^133] Deckungspflicht
 
-<sup>1</sup> Der Nationale Garantiefonds ist für die Deckung der Schäden nach Artikel 76 Absatz 3 Buchstabe a SVG zuständig. Er wird dabei durch eine Mitgliedgesellschaft, einen geschäftsführenden Versicherer oder ein Schadenregulierungsunternehmen vertreten (Vertreter).[^133]
+<sup>1</sup> Der Nationale Garantiefonds ist für die Deckung der Schäden nach Artikel 76 Absatz 3 Buchstabe a SVG zuständig. Er wird dabei durch eine Mitgliedgesellschaft, einen geschäftsführenden Versicherer oder ein Schadenregulierungsunternehmen vertreten (Vertreter).[^134]
 
 <sup>2</sup> Der Nationale Garantiefonds bezeichnet seinen Vertreter unter Berücksichtigung der internationalen Zusammenarbeitsverträge.
 
@@ -773,7 +773,7 @@ Der Vertreter hat dem Nationalen Garantiefonds die Angaben zu melden, die es let
 
 <sup>6</sup> Der Nationale Garantiefonds entzieht dem Vertreter die Schadenregulierung in einem Fall nach Absatz 4, wenn der Vertreter den Fall nicht von sich aus zurückgibt.
 
-###### Art. 53a[^134] Umfang der Leistungen
+###### Art. 53a[^135] Umfang der Leistungen
 
 Der Nationale Garantiefonds deckt die Haftung für Schäden, die verursacht werden durch:
 
@@ -781,9 +781,9 @@ Der Nationale Garantiefonds deckt die Haftung für Schäden, die verursacht werd
 - b. nicht ermittelte oder nicht versicherte Motorfahrzeuge nach Artikel 38: im Umfang von 2 Millionen Franken je Unfallereignis für Personen- und Sachschäden zusammen;
 - c. nicht ermittelte, ungenügend versicherte oder nicht versicherte Radfahrer oder Benützer von fahrzeugähnlichen Geräten: im Umfang von 2 Millionen Franken je Unfallereignis für Personen- und Sachschäden zusammen.
 
-###### Art. 54[^135] Ausländische Geschädigte
+###### Art. 54[^136] Ausländische Geschädigte
 
-<sup>1</sup> Von der Schadendeckung nach Artikel 76 Absatz 3 Buchstabe a SVG sowie nach den Artikeln 52 und 53 sind ausgenommen die Ansprüche der Geschädigten, die weder Schweizer Bürgerinnen oder Bürger sind noch zur Zeit des Unfalles in der Schweiz Wohnsitz hatten.[^136]
+<sup>1</sup> Von der Schadendeckung nach Artikel 76 Absatz 3 Buchstabe a SVG sowie nach den Artikeln 52 und 53 sind ausgenommen die Ansprüche der Geschädigten, die weder Schweizer Bürgerinnen oder Bürger sind noch zur Zeit des Unfalles in der Schweiz Wohnsitz hatten.[^137]
 
 <sup>2</sup>
 
@@ -793,7 +793,7 @@ Vorbehalten bleiben:
 - b. vom ASTRA anerkannte Abkommen zwischen dem Nationalen Garantiefonds und ausländischen nationalen Garantiefonds;
 - c. andere Fälle, in denen Gegenrecht gewährt wird.
 
-### III.[^137] Entschädigungsstelle
+### III.[^138] Entschädigungsstelle
 
 ###### Art. 54a
 
@@ -813,11 +813,11 @@ Werden Haftpflichtansprüche gegen die Entschädigungsstelle (Art. 79*d* SVG) er
 
 <sup>3</sup> Wird die Entschädigungsstelle von der Entschädigungsstelle eines anderen Staates darüber informiert, dass diese ein Schadenersatzbegehren gegen einen Versicherer erhalten hat, der in der Schweiz eine Versicherungspolice ausgestellt hat, leitet sie diese Information an die Eidgenössische Finanzmarktaufsicht weiter.
 
-### IV.[^138] Sanierung und Konkurs des Versicherers
+### IV.[^139] Sanierung und Konkurs des Versicherers
 
 ###### Art. 54a<sup>bis</sup> Sanierung
 
-<sup>1</sup> Genehmigt die FINMA einen Sanierungsplan nach Artikel 52*j*des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^139] (VAG), der eine Kürzung der Schadenzahlungen aus Motorfahrzeug-Haftpflichtversicherungen vorsieht, so hat sie die entsprechende Genehmigung mit der öffentlichen Bekanntmachung des Sanierungsplanes dem Nationalen Garantiefonds mitzuteilen.
+<sup>1</sup> Genehmigt die FINMA einen Sanierungsplan nach Artikel 52*j*des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004[^140] (VAG), der eine Kürzung der Schadenzahlungen aus Motorfahrzeug-Haftpflichtversicherungen vorsieht, so hat sie die entsprechende Genehmigung mit der öffentlichen Bekanntmachung des Sanierungsplanes dem Nationalen Garantiefonds mitzuteilen.
 
 <sup>2</sup> Der Nationale Garantiefonds hat Anspruch auf Akteneinsicht in das Sanierungsverfahren, insbesondere bezüglich des Motorfahrzeug-Haftpflichtversicherungs-Portefeuille.
 
@@ -835,7 +835,7 @@ Werden Haftpflichtansprüche gegen die Entschädigungsstelle (Art. 79*d* SVG) er
 
 Er nimmt auf Antrag einer geschädigten Person eine vorgezogene Regulierung von deren Anspruch nach Artikel 76 Absatz 4 Buchstabe a SVG vor und bezahlt ihr den noch offenen Betrag, wenn die geschädigte Person:
 
-- a. vor Rechtskraft des Kollokationsplans Leistungen aus der Konkursmasse gestützt auf Artikel 54*a*<sup>bis</sup> Absatz 2 VAG[^140] erhält;
+- a. vor Rechtskraft des Kollokationsplans Leistungen aus der Konkursmasse gestützt auf Artikel 54*a*<sup>bis</sup> Absatz 2 VAG[^141] erhält;
 - b. von der Konkursverwaltung den Betrag mitgeteilt erhalten hat, mit dem ihr Anspruch in den Kollokationsplan aufgenommen werden soll; und
 - c. der Regulierung ihres Schadens auf Basis des von der Konkursverwaltung mitgeteilten Betrags schriftlich zustimmt.
 
@@ -861,21 +861,21 @@ Er nimmt auf Antrag einer geschädigten Person eine vorgezogene Regulierung von 
 
 <sup>8</sup> Die Mittel des Garantiefonds sind vorsichtig und werterhaltend anzulegen und müssen im Ereignisfall rasch verfügbar sein.
 
-### V.[^141] Ausländische radsportliche Veranstaltungen
+### V.[^142] Ausländische radsportliche Veranstaltungen
 
 ###### Art. 54c
 
 Führt eine ausländische radsportliche Veranstaltung über schweizerisches Gebiet, so darf der betroffene Kanton die erforderliche Bewilligung nur erteilen, wenn die zuständige Haftpflichtversicherung den Nachweis einer ausreichenden Deckung allfälliger Schäden hinterlegt hat.
 
-## 3. Abschnitt: Gemeinsame Bestimmungen für das Nationale <br>Versicherungsbüro und den Nationalen Garantiefonds[^142]
+## 3. Abschnitt: Gemeinsame Bestimmungen für das Nationale <br>Versicherungsbüro und den Nationalen Garantiefonds[^143]
 
-###### Art. 55[^143] Statuten, Streitigkeiten
+###### Art. 55[^144] Statuten, Streitigkeiten
 
 <sup>1</sup> Die Statuten des Nationalen Versicherungsbüros und des Nationalen Garantiefonds sowie deren Änderungen bedürfen der Genehmigung des ASTRA.
 
 <sup>2</sup> Bei Streitigkeiten zwischen dem Nationalen Versicherungsbüro und dem Nationalen Garantiefonds oder zwischen diesen und ihren Mitgliedern entscheidet das ASTRA.
 
-###### Art. 56[^144] Verhältnis
+###### Art. 56[^145] Verhältnis
 
 <sup>1</sup> Steht nicht fest, ob der Schaden letztlich von einem ausländischen Versicherer gedeckt wird, so erfolgt die Schadenregulierung nach Massgabe der Wahrscheinlichkeit zu Lasten des Nationalen Versicherungsbüros oder des Nationalen Garantiefonds. Im Zweifelsfall wird ein Schaden zu Lasten des Nationalen Garantiefonds reguliert. In jedem Fall wird der Selbstbehalt nach Artikel 52 Absatz 3<sup>bis</sup> zur definitiven Regulierung zurückbehalten.
 
@@ -885,13 +885,13 @@ Führt eine ausländische radsportliche Veranstaltung über schweizerisches Gebi
 
 <sup>4</sup> Das Nationale Versicherungsbüro und der Nationale Garantiefonds sind verpflichtet, einander gegenseitig alle Tatsachen zu melden, die einen Rückgriff nach den Absätzen 2 und 3 begründen.
 
-###### Art. 57[^145]
+###### Art. 57[^146]
 
-###### Art. 58[^146] Beiträge der Motorfahrzeughalter
+###### Art. 58[^147] Beiträge der Motorfahrzeughalter
 
 Das Nationale Versicherungsbüro und der Nationale Garantiefonds berechnen die Beiträge nach anerkannten Regeln der Versicherungstechnik. Sie legen die Beiträge und das Kalkulationsschema der Eidgenössischen Finanzmarktaufsicht (FINMA) zur Genehmigung vor.
 
-###### Art. 59[^147] Pflichten der Versicherungsunternehmen
+###### Art. 59[^148] Pflichten der Versicherungsunternehmen
 
 <sup>1</sup> Die Versicherungsunternehmen müssen die Versicherungsnehmer über die Höhe der Beiträge informieren.
 
@@ -902,73 +902,73 @@ Sie müssen dem Nationalen Versicherungsbüro und dem Nationalen Garantiefonds:
 - a. die Beiträge überweisen;
 - b. die Angaben melden, die diese benötigen, um zu überprüfen, ob die Versicherungsunternehmen die Beitragserhebungspflicht korrekt erfüllen.
 
-###### Art. 59a[^148] Mitwirkung der Behörden
+###### Art. 59a[^149] Mitwirkung der Behörden
 
 Das ASTRA und die FINMA melden dem Nationalen Versicherungsbüro und dem Nationalen Garantiefonds die Angaben, die diese benötigen, um zu überprüfen, ob die Versicherungsunternehmen die Beitragserhebungspflicht korrekt erfüllen.
 
-###### Art. 59b[^149]
+###### Art. 59b[^150]
 
-###### Art. 59c[^150] Leistungskoordination
+###### Art. 59c[^151] Leistungskoordination
 
-Die Koordination der Leistungen der Sozialversicherungen mit den Schadenersatzleistungen des Nationalen Versicherungsbüros oder des Nationalen Garantiefonds richtet sich nach den Artikeln 72 bis 75 des Bundesgesetzes vom 6. Oktober 2000[^151] über den Allgemeinen Teil des Sozialversicherungsrechts.
+Die Koordination der Leistungen der Sozialversicherungen mit den Schadenersatzleistungen des Nationalen Versicherungsbüros oder des Nationalen Garantiefonds richtet sich nach den Artikeln 72 bis 75 des Bundesgesetzes vom 6. Oktober 2000[^152] über den Allgemeinen Teil des Sozialversicherungsrechts.
 
-# 5. Teil:[^152] Strafbestimmungen
+# 5. Teil:[^153] Strafbestimmungen
 
 ###### Art. 60
 
 <sup>1.</sup> Wer eine durch diese Verordnung vorgeschriebene Bewilligung nicht einholt, wer die zu einem Tagesausweis gehörenden Kontrollschilder oder die Ersatzfahrzeugbewilligung nicht rechtzeitig der Behörde zurückgibt,
 
-wird mit Busse[^153] bestraft.[^154]
+wird mit Busse[^154] bestraft.[^155]
 
-<sup>2.</sup> Wer Beschränkungen, Auflagen oder Befristungen missachtet, die mit Bewilligungen oder besondern Fahrzeugausweisen im Sinne dieser Verordnung verbunden sind, insbesondere <br>wer die Bestimmung von Artikel 14 Absatz 1 dieser Verordnung über die Verwendung von Fahrzeugen mit Wechselschildern übertritt, <br>wer ohne Berechtigung Händlerschilder verwendet, die nach Artikel 24 Absatz 6[^155] verlangten Belege nicht mitführt oder ein mit Händlerschildern versehenes Fahrzeug zu Fahrten verwendet, die nach dieser Verordnung nicht gestattet sind,[^156]
-
-wird mit Busse bestraft.
-
-<sup>3.</sup> …[^157]
+<sup>2.</sup> Wer Beschränkungen, Auflagen oder Befristungen missachtet, die mit Bewilligungen oder besondern Fahrzeugausweisen im Sinne dieser Verordnung verbunden sind, insbesondere <br>wer die Bestimmung von Artikel 14 Absatz 1 dieser Verordnung über die Verwendung von Fahrzeugen mit Wechselschildern übertritt, <br>wer ohne Berechtigung Händlerschilder verwendet, die nach Artikel 24 Absatz 6[^156] verlangten Belege nicht mitführt oder ein mit Händlerschildern versehenes Fahrzeug zu Fahrten verwendet, die nach dieser Verordnung nicht gestattet sind,[^157]
 
 wird mit Busse bestraft.
 
-<sup>4.</sup> Wer ausländische Kontrollschilder für Motorfahrzeuge, in die Schweiz einführt, um sie unter Umgehung bestehender Vorschriften zu verwenden, wird mit Busse bestraft. Die Zollbehörden können Kontrollschilder beschlagnahmen, wenn anzunehmen ist, dass sie missbräuchlicher Verwendung dienen sollen, und sie zur weiteren Abklärung des Sachverhaltes der zuständigen kantonalen Behörde übermitteln; diese zieht die Schilder endgültig ein, wenn die Absicht missbräuchlicher Verwendung festgestellt ist.[^158] [^159]
+<sup>3.</sup> …[^158]
+
+wird mit Busse bestraft.
+
+<sup>4.</sup> Wer ausländische Kontrollschilder für Motorfahrzeuge, in die Schweiz einführt, um sie unter Umgehung bestehender Vorschriften zu verwenden, wird mit Busse bestraft. Die Zollbehörden können Kontrollschilder beschlagnahmen, wenn anzunehmen ist, dass sie missbräuchlicher Verwendung dienen sollen, und sie zur weiteren Abklärung des Sachverhaltes der zuständigen kantonalen Behörde übermitteln; diese zieht die Schilder endgültig ein, wenn die Absicht missbräuchlicher Verwendung festgestellt ist.[^159] [^160]
 
 <sup>5.</sup> Der Fahrzeughalter oder Inhaber eines Kollektiv- Fahrzeugausweises und Personen, die an ihrer Stelle über Fahrzeug oder Ausweis verfügen, unterstehen der gleichen Strafdrohung wie der Täter, wenn sie von der Widerhandlung Kenntnis hatten oder bei pflichtgemässer Aufmerksamkeit haben konnten.
 
 <sup>6.</sup> Die vorstehenden Strafbestimmungen finden keine Anwendung, wenn die Tat unter eine Strafdrohung des SVG fällt.
 
-# 6. Teil:[^160] Schlussbestimmungen[^161]
+# 6. Teil:[^161] Schlussbestimmungen[^162]
 
-## 1. Abschnitt: Inkrafttreten[^162]
+## 1. Abschnitt: Inkrafttreten[^163]
 
-###### Art. 61[^163]
+###### Art. 61[^164]
 
 <sup>1</sup> Die Artikel 58–89 SVG (Haftpflicht und Versicherung) und diese Verordnung treten am 1. Januar 1960 in Kraft; ebenso die Artikel 96, 97 und 99 Ziffer 4 SVG (Strafbestimmungen).
 
 <sup>2</sup> Die einzelnen Haftpflicht- und Versicherungsbestimmungen des SVG und dieser Verordnung gelten nicht für Schäden, die vor ihrem Inkrafttreten verursacht wurden.
 
-###### Art. 62–71[^164]
+###### Art. 62–71[^165]
 
-###### Art. 72[^165]
+###### Art. 72[^166]
 
-###### Art. 73–76[^166]
+###### Art. 73–76[^167]
 
-## 2. Abschnitt: Ausnahmen, Weisungen[^167]
+## 2. Abschnitt: Ausnahmen, Weisungen[^168]
 
-###### Art. 76a[^168] …[^169]
+###### Art. 76a[^169] …[^170]
 
 <sup>1</sup> Das ASTRA kann für die Durchführung dieser Verordnung Weisungen erlassen. Es kann in besonderen Fällen Ausnahmen von einzelnen Bestimmungen gestatten, wenn dabei die Schadendeckung nicht vermindert wird.
 
 <sup>2</sup> Es trifft allgemeine Anordnungen in der Regel nach Rücksprache mit den Kantonen und betroffenen Kreisen.
 
-###### Art. 76b[^170]
+###### Art. 76b[^171]
 
-###### Art. 77[^171]
+###### Art. 77[^172]
 
-# Schlussbestimmungen der Änderung vom 15. Oktober 1975[^172]
+# Schlussbestimmungen der Änderung vom 15. Oktober 1975[^173]
 
-# Schlussbestimmung der Änderung vom 24. Mai 1989[^173]
+# Schlussbestimmung der Änderung vom 24. Mai 1989[^174]
 
-# Schlussbestimmungen der Änderung vom 1. Juli 1992[^174]
+# Schlussbestimmungen der Änderung vom 1. Juli 1992[^175]
 
-# Schlussbestimmungen zur Änderung vom 14. Januar 2004[^175]
+# Schlussbestimmungen zur Änderung vom 14. Januar 2004[^176]
 
 <sup>1</sup> Die neuen Mindestversicherungssummen sind auf alle Schadenereignisse anwendbar, die ab dem 1. Januar 2005 eintreten.
 
@@ -976,11 +976,11 @@ wird mit Busse bestraft.
 
 <sup>3</sup> Prämienerhöhungen nach Absatz 2 sind dem Versicherungsnehmer spätestens 30 Tage vor deren Inkrafttreten schriftlich anzuzeigen. Der Versicherungsnehmer hat daraufhin das Recht, den Vertrag zu kündigen. Der Versicherer muss in der Anzeige der Prämienerhöhung auf dieses Kündigungsrecht hinweisen. Die Kündigung ist gültig, wenn sie spätestens am Tage vor dem Inkrafttreten der Prämienerhöhung beim Versicherer eintrifft.
 
-# Übergangsbestimmung zur Änderung vom 29. November 2006[^176]
+# Übergangsbestimmung zur Änderung vom 29. November 2006[^177]
 
 Versicherungsnachweise dürfen bis am 31. Dezember 2008 in Papierform ausgestellt werden.
 
-# Übergangsbestimmung zur Änderung vom 12. Oktober 2011[^177]
+# Übergangsbestimmung zur Änderung vom 12. Oktober 2011[^178]
 
 <sup>1</sup> Aus den Versicherungsverträgen für Radfahrer und Benützer von Fahrzeugen nach dem bisherigen Artikel 37, die für das Jahr 2011 abgeschlossen wurden, bleibt der Versicherer bis zum 31. Mai 2012 im bisherigen Umfang deckungspflichtig, sofern die Fahrradvignette am Fahrzeug befestigt ist.
 
@@ -1123,9 +1123,9 @@ Anhang 2
 
 1. Die Schilder für provisorisch immatrikulierte Motorfahrzeuge werden unabhängig von den übrigen Kontrollschildern nummeriert. Mit der Nummerierung kann von vorne begonnen werden, wenn Gewähr besteht, dass sich nicht gleichzeitig zwei verschiedene provisorisch immatrikulierte Motorwagen oder Motorräder mit gültigen Kontrollschildern gleicher Nummer in Verkehr befinden.
 
-2. Die Schilder für provisorisch immatrikulierte Motorfahrzeuge sind aus dünnem Blech und entsprechen in Ausführung und Beschriftung den Vorschriften, die für die übrigen Kontrollschilder gelten (Art. 83 und 85 VZV[^178]). Das ASTRA kann die Verwendung anderer Materialien zulassen.
+2. Die Schilder für provisorisch immatrikulierte Motorfahrzeuge sind aus dünnem Blech und entsprechen in Ausführung und Beschriftung den Vorschriften, die für die übrigen Kontrollschilder gelten (Art. 83 und 85 VZV[^179]). Das ASTRA kann die Verwendung anderer Materialien zulassen.
 
-3.[^179] Die Schilder für provisorisch immatrikulierte Motorfahrzeuge tragen anschliessend an die Kontrollnummer einen erhaben gepressten, senkrechten roten Balken; Schilder unverzollter Fahrzeuge tragen zusätzlich den Buchstaben «Z». Auf den vorderen Schildern für Motorwagen und den Schildern für Motorräder und für Kleinmotorräder ist der rote Balken 33 mm breit und 67 mm hoch, auf den hinteren Schildern für Motorwagen 36 mm breit und 75 mm hoch.
+3.[^180] Die Schilder für provisorisch immatrikulierte Motorfahrzeuge tragen anschliessend an die Kontrollnummer einen erhaben gepressten, senkrechten roten Balken; Schilder unverzollter Fahrzeuge tragen zusätzlich den Buchstaben «Z». Auf den vorderen Schildern für Motorwagen und den Schildern für Motorräder und für Kleinmotorräder ist der rote Balken 33 mm breit und 67 mm hoch, auf den hinteren Schildern für Motorwagen 36 mm breit und 75 mm hoch.
 
 4. Auf dem roten Balken wird die Jahrzahl des dem Verfalljahr vorangehenden Jahres vertieft eingepresst.
 
@@ -1134,6 +1134,9 @@ Anhang 2
 1. Auf dem roten Balken ist eine Kontrollmarke aufzukleben, die die Zahl des Verfallmonats und die beiden letzten Ziffern des Verfalljahres trägt.
 
 2. Diese Kontrollmarke ist 5 cm hoch und 3 cm breit. Die Ecken sind mit einem Radius von 0,2 cm abgerundet. Die Grundfarbe ist rot. Die letzten beiden Ziffern des Verfalljahres sind in weisser Schrift gemäss untenstehendem Muster auf der Marke platziert. Die Zahl des Verfallmonats steht in schwarzer, 3,3 cm hoher Schrift mit einer Strichstärke von 0,45 cm in der Mitte der Marke.
+
+| [Bild] | [Bild] |
+|---|---|
 
 3. Die Kontrollmarken werden von den Kantonen beschafft.
 
@@ -1540,7 +1543,7 @@ Anhang 4
 - 15.4 Betriebseinrichtungen:
 - Geräte und Einrichtungen für den Einbau, die Prüfung und die Reparatur von Fahrtschreibern.
 - 15.5 Bewilligung:
-- [tab] Bewilligung des Bundesamts für Zoll und Grenzsicherheit[^180] als Werkstätte für den Einbau, die Nachprüfung und die Reparatur von Fahrtschreibern.
+- [tab] Bewilligung des Bundesamts für Zoll und Grenzsicherheit[^181] als Werkstätte für den Einbau, die Nachprüfung und die Reparatur von Fahrtschreibern.
 
 ## 16 Diesel-Spezialwerkstätte
 
@@ -1647,25 +1650,25 @@ Anhang 5
 
 # Vorläufige Verkehrsberechtigung in der Schweiz
 
-| 1. **Halter/Halterin** | [tab] |
+| 1. **Halter/Halterin** |  |
 |---|---|
 
-| [tab]Name/Firma: | [tab] |
+| [tab]Name/Firma: |  |
 |---|---|
-| [tab]Vorname: | [tab] |
-| [tab]Strasse/Nr.: | [tab] |
-| [tab]PLZ/Ort: | [tab] |
+| [tab]Vorname: |  |
+| [tab]Strasse/Nr.: |  |
+| [tab]PLZ/Ort: |  |
 
-| 2. **Einzulösendes Fahrzeug** | [tab] |
+| 2. **Einzulösendes Fahrzeug** |  |
 |---|---|
 
-| [tab]Kontrollschild-Nr.: | [tab] |
+| [tab]Kontrollschild-Nr.: |  |
 |---|---|
-| [tab]Marke/Typ: | [tab] |
-| [tab]Fahrgestell-Nr.: | [tab] |
-| [tab]Stamm-Nr.: | [tab] |
+| [tab]Marke/Typ: |  |
+| [tab]Fahrgestell-Nr.: |  |
+| [tab]Stamm-Nr.: |  |
 
-| 3. Der Halter/die Halterin bestätigt, dass er/sie am … bei der Motorhaftpflichtversicherung … einen Versicherungsnachweis angefordert hat.4. Der Halter/die Halterin bestätigt, folgende Unterlagen am … der Post oder der Zulassungsbehörde übergeben zu haben:a. Fahrzeugausweis für das einzulösende Fahrzeug oder Prüfbericht (Formular 13.20 A);b. Fahrzeugausweis für das Fahrzeug, das ausser Verkehr gesetzt werden soll;c. das amtliche Formular mit schriftlicher Zustimmung des Halters/der Halterin und der vom Eintrag begünstigten Person (z.B. Leasingfirma) bzw. rechtskräftiges Gerichtsurteil über die Eigentumsverhältnisse, wenn im Fahrzeugausweis der Code 178 «Halterwechsel verboten» eingetragen ist. |
+| 3. Der Halter/die Halterin bestätigt, dass er/sie am … bei der Motorhaftpflichtversicherung … einen Versicherungsnachweis angefordert hat.4. Der Halter/die Halterin bestätigt, folgende Unterlagen am … der Post oder der Zulassungsbehörde übergeben zu haben:a. Fahrzeugausweis für das einzulösende Fahrzeug oder Prüfungsbericht (Formular 13.20 A);b. Fahrzeugausweis für das Fahrzeug, das ausser Verkehr gesetzt werden soll;c. das amtliche Formular mit schriftlicher Zustimmung des Halters/der Halterin und der vom Eintrag begünstigten Person (z.B. Leasingfirma) bzw. rechtskräftiges Gerichtsurteil über die Eigentumsverhältnisse, wenn im Fahrzeugausweis der Code 178 «Halterwechsel verboten» eingetragen ist. |
 |---|
 
 | Datum: |  | Unterschrift (Halter/in): |  |
@@ -1701,7 +1704,7 @@ Anhang 5
 [^26]: Fassung gemäss Ziff. I der V vom 14. Jan. 2004, in Kraft seit 1. März 2004 (AS 2004 649).
 [^27]: Fassung gemäss Ziff. I des BRB vom 5. Sept. 1967, in Kraft seit 1. Jan. 1968 (AS 1967 1295).
 [^28]: SR 741.41
-[^29]: Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5465).
+[^29]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 645).
 [^30]: Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001 1383).
 [^31]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 249).
 [^32]: Fassung gemäss Anhang 1 Ziff. II 6 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (AS 1995 4425).
@@ -1750,37 +1753,37 @@ Anhang 5
 [^75]: Eingefügt durch Ziff. I der V vom 1. Juli 1992, in Kraft seit 1. Aug. 1992 (AS 1992 1338).
 [^76]: Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001 1383).
 [^77]: Fassung gemäss Ziff. I der V vom 1. Juli 1992, in Kraft seit 1. Aug. 1992 (AS 1992 1338).
-[^78]: Fassung gemäss Anhang 5 Ziff. II 2 der Schwerverkehrsabgabeverordnung vom 27. März 2024, in Kraft seit 1. Mai 2024 (AS 2024 150).
-[^79]: SR 641.51
-[^80]: Fassung gemäss Anhang Ziff. 4 der Automobilsteuerverordnung vom 20. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3058).
-[^81]: Fassung gemäss Anhang 1 Ziff. II 6 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (AS 1995 4425).
-[^82]: Fassung gemäss Art. 152 Ziff. 1 VZV (AS 1976 2423).
-[^83]: Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001 1383).
-[^84]: Fassung gemäss Ziff. I der V vom 1. Juli 1992, in Kraft seit 1. Aug. 1992 (AS 1992 1338).
+[^78]: SR 741.41
+[^79]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 645).
+[^80]: SR 641.51
+[^81]: Fassung gemäss Anhang Ziff. 4 der Automobilsteuerverordnung vom 20. Nov. 1996, in Kraft seit 1. Jan. 1997 (AS 1996 3058).
+[^82]: Fassung gemäss Anhang 1 Ziff. II 6 der V vom 19. Juni 1995 über die technischen Anforderungen an Strassenfahrzeuge, in Kraft seit 1. Okt. 1995 (AS 1995 4425).
+[^83]: Fassung gemäss Art. 152 Ziff. 1 VZV (AS 1976 2423).
+[^84]: Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001 1383).
 [^85]: Fassung gemäss Ziff. I der V vom 1. Juli 1992, in Kraft seit 1. Aug. 1992 (AS 1992 1338).
-[^86]: Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001 1383).
-[^87]: Aufgehoben durch Ziff. I der V vom 11. April 2001, mit Wirkung seit 1. Juni 2001 (AS 2001 1383).
-[^88]: Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 83).
-[^89]: Ausdruck gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5465). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^90]: Fassung gemäss Art. 152 Ziff. 1 VZV, in Kraft seit 1. Jan. 1977 (AS 1976 2423).
-[^91]: Fassung gemäss Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1. Jan. 1976 (AS 1975 1857).
+[^86]: Fassung gemäss Ziff. I der V vom 1. Juli 1992, in Kraft seit 1. Aug. 1992 (AS 1992 1338).
+[^87]: Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001 1383).
+[^88]: Aufgehoben durch Ziff. I der V vom 11. April 2001, mit Wirkung seit 1. Juni 2001 (AS 2001 1383).
+[^89]: Fassung gemäss Ziff. I der V vom 29. Nov. 2006, in Kraft seit 1. Febr. 2007 (AS 2007 83).
+[^90]: Ausdruck gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5465). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^91]: Fassung gemäss Art. 152 Ziff. 1 VZV, in Kraft seit 1. Jan. 1977 (AS 1976 2423).
 [^92]: Fassung gemäss Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1. Jan. 1976 (AS 1975 1857).
 [^93]: Fassung gemäss Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1. Jan. 1976 (AS 1975 1857).
-[^94]: SR 311.0
-[^95]: Fassung des Satzes gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5465).
-[^96]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 29).
+[^94]: Fassung gemäss Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1. Jan. 1976 (AS 1975 1857).
+[^95]: SR 311.0
+[^96]: Fassung des Satzes gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5465).
 [^97]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 29).
-[^98]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4933).
-[^99]: SR 220
-[^100]: Ausdruck gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1319). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^101]: SR 220
-[^102]: Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5465).
-[^103]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
+[^98]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. April 2024 (AS 2024 29).
+[^99]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4933).
+[^100]: SR 220
+[^101]: Ausdruck gemäss Ziff. I der V vom 15. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1319). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^102]: SR 220
+[^103]: Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996 (AS 1995 5465).
 [^104]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
 [^105]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
-[^106]: Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
-[^107]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4933).
-[^108]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
+[^106]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
+[^107]: Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
+[^108]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4933).
 [^109]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
 [^110]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
 [^111]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
@@ -1790,66 +1793,67 @@ Anhang 5
 [^115]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
 [^116]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
 [^117]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
-[^118]: Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
-[^119]: Fassung gemäss Anhang 4 Ziff. II 7 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^118]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
+[^119]: Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
 [^120]: Fassung gemäss Anhang 4 Ziff. II 7 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
-[^121]: SR 741.51
-[^122]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4933).
-[^123]: Eingefügt durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136). Aufgehoben durch Ziff. I der V vom 12. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4933).
-[^124]: Aufgehoben durch Ziff. I der V vom 12. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4933).
-[^125]: Aufgehoben durch Ziff. I der V vom 9. Dez. 2002, mit Wirkung seit 1. Febr. 2003 (AS 2003 136).
-[^126]: Eingefügt durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136). Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4933).
-[^127]: Fassung gemäss Ziff. III 1 der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^128]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
-[^129]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4933).
-[^130]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2107).
-[^131]: Eingefügt durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136). Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4933).
-[^132]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
-[^133]: Fassung gemäss Ziff. III 1 der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^134]: Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4933).
-[^135]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
-[^136]: Fassung gemäss Ziff. III 1 der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^137]: Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
-[^138]: Eingefügt durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136), Fassung gemäss Ziff. III 1 der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356)..
-[^139]: SR 961.01
+[^121]: Fassung gemäss Anhang 4 Ziff. II 7 der V vom 30. Nov. 2018 über das Informationssystem Verkehrszulassung, in Kraft seit 1. Jan. 2019 (AS 2018 4997).
+[^122]: SR 741.51
+[^123]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4933).
+[^124]: Eingefügt durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136). Aufgehoben durch Ziff. I der V vom 12. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4933).
+[^125]: Aufgehoben durch Ziff. I der V vom 12. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4933).
+[^126]: Aufgehoben durch Ziff. I der V vom 9. Dez. 2002, mit Wirkung seit 1. Febr. 2003 (AS 2003 136).
+[^127]: Eingefügt durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136). Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4933).
+[^128]: Fassung gemäss Ziff. III 1 der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^129]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
+[^130]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4933).
+[^131]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2107).
+[^132]: Eingefügt durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136). Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4933).
+[^133]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
+[^134]: Fassung gemäss Ziff. III 1 der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^135]: Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4933).
+[^136]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
+[^137]: Fassung gemäss Ziff. III 1 der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^138]: Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
+[^139]: Eingefügt durch Ziff. I der V vom 9. Dez. 2002 (AS 2003 136), Fassung gemäss Ziff. III 1 der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356)..
 [^140]: SR 961.01
-[^141]: Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4933).
-[^142]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
+[^141]: SR 961.01
+[^142]: Eingefügt durch Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4933).
 [^143]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
 [^144]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
-[^145]: Aufgehoben durch Ziff. I der V vom 9. Dez. 2002, mit Wirkung seit 1. Febr. 2003 (AS 2003 136).
-[^146]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3839).
+[^145]: Fassung gemäss Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
+[^146]: Aufgehoben durch Ziff. I der V vom 9. Dez. 2002, mit Wirkung seit 1. Febr. 2003 (AS 2003 136).
 [^147]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3839).
 [^148]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3839).
-[^149]: Aufgehoben durch Ziff. I der V vom 26. Okt. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3839).
-[^150]: Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
-[^151]: SR 830.1
-[^152]: Ursprünglich 7. Teil
-[^153]: Bezeichnung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2107). Die Anpassung wurde im ganzen Art. vorgenommen.
-[^154]: Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001 1383).
-[^155]: Verweis gemäss Ziff. I der V vom 1. Juli 1992, in Kraft seit 1. Aug. 1992 (AS 1992 1338).
-[^156]: Fassung dieses Absatzes gemäss Art. 152 Ziff. 1 VZV, in Kraft seit 1. Jan. 1977 (AS 1976 2423).
-[^157]: Aufgehoben durch Ziff. I der V vom 12. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4933).
-[^158]: Fassung des Satzes gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001 1383).
-[^159]: Fassung gemäss Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1. Jan. 1976 (AS 1975 1857).
-[^160]: Ursprünglich 8. Teil
-[^161]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2107).
+[^149]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3839).
+[^150]: Aufgehoben durch Ziff. I der V vom 26. Okt. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 3839).
+[^151]: Eingefügt durch Ziff. I der V vom 9. Dez. 2002, in Kraft seit 1. Febr. 2003 (AS 2003 136).
+[^152]: SR 830.1
+[^153]: Ursprünglich 7. Teil
+[^154]: Bezeichnung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2107). Die Anpassung wurde im ganzen Art. vorgenommen.
+[^155]: Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001 1383).
+[^156]: Verweis gemäss Ziff. I der V vom 1. Juli 1992, in Kraft seit 1. Aug. 1992 (AS 1992 1338).
+[^157]: Fassung dieses Absatzes gemäss Art. 152 Ziff. 1 VZV, in Kraft seit 1. Jan. 1977 (AS 1976 2423).
+[^158]: Aufgehoben durch Ziff. I der V vom 12. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4933).
+[^159]: Fassung des Satzes gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 1. Juni 2001 (AS 2001 1383).
+[^160]: Fassung gemäss Ziff. I der V vom 15. Okt. 1975, in Kraft seit 1. Jan. 1976 (AS 1975 1857).
+[^161]: Ursprünglich 8. Teil
 [^162]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2107).
 [^163]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2107).
-[^164]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2107).
-[^165]: Aufgehoben durch Ziff. I der V vom 19. Okt. 1983, mit Wirkung seit 1. Jan. 1994 (AS 1983 1655).
-[^166]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2107).
-[^167]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2107).
-[^168]: Eingefügt durch Ziff. I des BRB vom 5. Sept. 1967 (AS 1967 1295). Fassung gemäss Ziff. I der V vom 1. Juli 1992, in Kraft seit 1. Aug. 1992 (AS 1992 1338).
-[^169]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2107).
-[^170]: Eingefügt durch Ziff. I des BRB vom 5. Sept. 1967 (AS 1967 1295). Aufgehoben durch Ziff. I der V vom 29. Nov. 2006, mit Wirkung seit 1. Febr. 2007 (AS 2007 83).
-[^171]: Eingefügt durch Ziff. I der V vom 22. Nov. 1995 (AS 1995 5465). Aufgehoben durch Ziff. I der V vom 29. Nov. 2006, mit Wirkung seit 1. Febr. 2007 (AS 2007 83).
-[^172]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2107).
+[^164]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2107).
+[^165]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2107).
+[^166]: Aufgehoben durch Ziff. I der V vom 19. Okt. 1983, mit Wirkung seit 1. Jan. 1994 (AS 1983 1655).
+[^167]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2107).
+[^168]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2107).
+[^169]: Eingefügt durch Ziff. I des BRB vom 5. Sept. 1967 (AS 1967 1295). Fassung gemäss Ziff. I der V vom 1. Juli 1992, in Kraft seit 1. Aug. 1992 (AS 1992 1338).
+[^170]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2107).
+[^171]: Eingefügt durch Ziff. I des BRB vom 5. Sept. 1967 (AS 1967 1295). Aufgehoben durch Ziff. I der V vom 29. Nov. 2006, mit Wirkung seit 1. Febr. 2007 (AS 2007 83).
+[^172]: Eingefügt durch Ziff. I der V vom 22. Nov. 1995 (AS 1995 5465). Aufgehoben durch Ziff. I der V vom 29. Nov. 2006, mit Wirkung seit 1. Febr. 2007 (AS 2007 83).
 [^173]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2107).
 [^174]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2107).
-[^175]: AS 2004 649. In Kraft seit 1. Nov. 2004.
-[^176]: AS 2007 83
-[^177]: AS 2011 4933
-[^178]: SR 741.51
-[^179]: AS 1987 1350
-[^180]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^175]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2107).
+[^176]: AS 2004 649. In Kraft seit 1. Nov. 2004.
+[^177]: AS 2007 83
+[^178]: AS 2011 4933
+[^179]: SR 741.51
+[^180]: AS 1987 1350
+[^181]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
