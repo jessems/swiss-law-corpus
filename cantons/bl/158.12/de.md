@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "158.12"
 title: "Verordnung über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen"
 lang: "de"
-version: "2024-09-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/158.12/versions/3912/show_as_json"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/158.12/versions/4373/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3008"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Vergütungen für die Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen
 
-Vom 23.03.2010 (Stand 01.09.2024)
+Vom 23.03.2010 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -100,54 +100,56 @@ beschliesst:
 
 ###### § 8c \* Veterinärdienstliche Expertinnen und Experten
 
-<sup>1</sup> Die zur Abklärung von speziellen Sachverhalten und zur Prüfung von speziellen Tierhaltungen zugezogenen Fachleute erhalten pro Stunde eine Vergütung von CHF 100.–.
+<sup>1</sup> Die zur Abklärung von speziellen Sachverhalten und zur Prüfung von speziellen Tierhaltungen zugezogenen Fachleute erhalten pro Stunde eine Vergütung von CHF 150.–. \*
 
 ###### § 8d \* Tierärztliche seuchenpolizeiliche Verrichtungen
 
 <sup>1</sup> Für Probenerhebungen und Bestandesuntersuchungen, die auf Anordnung der Kantonstierärztin oder des Kantonstierarzts erfolgen, betragen die Vergütungen:
 
-- a. Grundtaxe je Bestand
-- b. Blutprobe je Tier
-- c. Einzelmilchprobe je Tier
-- d. Sammelmilchproben
-- e. Einzelkotproben
-- f. Entnahme von Kotyledonen
-- g. Einsendung von Kadavern oder Kadaverteilen zur Untersuchung
+- a. \* Grundtaxe je Bestand
+- b. \* Blutprobe je Tier
+- c. \* Einzelmilchprobe je Tier
+- d. \* Tank- oder Kannenmilchprobe
+- e. \* Einzelkot-/Tupferproben
+- f. \* Probenahme von Nachgeburt bei Abort
+- g. \* Einsendung von Kadavern oder Kadaverteilen zur Untersuchung
+- h. \* Injektionen
+- i. \* Injektionen bei Impfkampagnen, Reihenimpfungen
+- j. \* Ausstellung von Zeugnissen/Begleitdokumenten bei seuchenpolizeilichen Massnahmen
+- k. \* eingeforderte Impfrapporte je geimpftes Tier
 
 <sup>2</sup> Bei der Untersuchung auf Tuberkulose betragen die Vergütungen:
 
-- a. Grundtaxe je Bestand (2 Besuche, inklusive Ausfertigung und Zustellung der Untersuchungsberichte)
-- b. Tuberkulinisierung, falls notwendig mit Doppelprobe, einschliesslich Kontrolle und klinische Untersuchung, je Tier
+- a. \* Grundtaxe je Bestand (2 Besuche, inklusive Ausfertigung und Zustellung der Untersuchungsberichte)
+- b. \* Tuberkulinisierung, falls notwendig mit Doppelprobe, einschliesslich Kontrolle und klinische Untersuchung, je Tier
 
-<sup>3</sup> Für angeordnete Schutzimpfungen der geimpften Tiere betragen die Vergütungen:
+<sup>3</sup> … \*
 
-- a. Grundtaxe je Bestand
-- b. eigentliche Impfung für das 1. Tier
-- c. eigentliche Impfung für jedes weitere Tier
-- d. für eingeforderte Impfrapporte je geimpftes Tier
-- e. die Auslagen für den Impfstoff können zusätzlich in Rechnung gestellt werden.
+<sup>4</sup> In diesen Ansätzen sind Verpackung und Einsendung der Proben, Ausfertigung der Begleitberichte zu den eingesandten Proben sowie die Kennzeichnung von Tieren mit Ohrmarken inbegriffen. Die Mehrwertsteuer ist in den Ansätzen nicht berücksichtigt. \*
 
-<sup>4</sup> In diesen Beträgen sind Verpackung und Einsendung der Proben, Ausfertigung der Begleitberichte zu den eingesandten Proben sowie die Kennzeichnung von Tieren mit Ohrmarken inbegriffen.
+<sup>5</sup> Versandporti der Proben bzw. der Kadaver können separat in Rechnung gestellt werden. Sie werden nur aufgrund von Rechnungsbelegen vergütet. \*
 
-<sup>5</sup> Versandporti der Proben bzw. der Kadaver können separat in Rechnung gestellt werden.
+<sup>6</sup> Wird der übliche Zeitaufwand für die Probeentnahmen in Freilaufstallungen erheblich überschritten, kann die Vergütung auf Antrag nach Zeitaufwand mit CHF 200.– pro Stunde erfolgen. \*
 
-<sup>6</sup> Wird der übliche Zeitaufwand für die Probeentnahmen in Freilaufstallungen erheblich überschritten, erfolgt die Vergütung nach Zeitaufwand mit CHF 140.– pro Stunde.
+<sup>7</sup> Für andere, nicht namentlich erwähnte seuchenpolizeiliche Verrichtungen, wie z. B. Mithilfe bei der Tilgung von Seuchenherden, beträgt die Vergütung CHF 200.– pro Stunde. \*
 
-<sup>7</sup> Für andere, nicht namentlich erwähnte seuchenpolizeiliche Verrichtungen, wie Mithilfe bei der Tilgung von Seuchenherden, beträgt die Vergütung CHF 140.– pro Stunde.
+<sup>8</sup> In sämtlichen Ansätzen ist die Wegvergütung zwischen mehreren Einsatzorten inbegriffen. \*
 
-<sup>8</sup> In sämtlichen Beträgen ist die Wegvergütung zwischen mehreren Einsatzorten inbegriffen.
+<sup>9</sup> Auslagen für Impfstoff bei angeordneter Schutzimpfung oder Aufwendungen für Medikamente müssen separat ausgewiesen werden. \*
 
 ###### § 8e \* Amtliche Tierärztinnen und Tierärzte
 
-<sup>1</sup> Die Vergütung für von amtlichen Tierärztinnen und Tierärzten ausgeführte Tätigkeiten im Auftrag der Kantonstierärztin oder des Kantonstierarzts betragen CHF 140.– pro Stunde.
+<sup>1</sup> Amtliche Tierärztinnen und Tierärzte erhalten für im Auftrag der Kantonstierärztin oder des Kantonstierarzts ausgeführte Tätigkeiten eine Vergütung von CHF 200.– pro Stunde. \*
 
 <sup>2</sup> Für die Bereitstellung des EDV-Zugangs zur Bundesverwaltung und das regelmässige Selbststudium der einschlägigen gesetzlichen Bestimmungen wird eine Jahrespauschale von CHF 2'500.– entrichtet.
 
-###### § 8f \* Beurteilung von potenziell gefährlichen Hunden
+<sup>3</sup> Für angeordnete Kurs- oder Weiterbildungsbesuche sowie die Teilnahme an Sitzungen werden folgende Sätze vergütet: \*
 
-<sup>1</sup> Die Expertentätigkeit wird nach effektivem Zeitaufwand pauschal mit CHF 100.– pro Stunde entschädigt.
+- a. halbtägige Veranstaltungen
+- b. ganztägige Veranstaltungen
+- c. Sitzung pro Stunde
 
-<sup>2</sup> Mit der Pauschale sind allfällige Auslagen abgegolten.
+###### § 8f \* …
 
 # 3 Kommissionen
 
@@ -397,6 +399,30 @@ GS 37.0044
 | 19.12.2023 | 01.08.2024 | § 18 Abs. 6 | eingefügt | GS 2024.003 |
 | 19.12.2023 | 01.08.2024 | § 18a | eingefügt | GS 2024.003 |
 | 19.03.2024 | 01.09.2024 | § 30b | eingefügt | GS 2024.014 |
+| 02.12.2025 | 01.01.2026 | § 8c Abs. 1 | geändert | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 1, Bst. a. | geändert | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 1, Bst. b. | geändert | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 1, Bst. c. | geändert | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 1, Bst. d. | geändert | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 1, Bst. e. | geändert | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 1, Bst. f. | geändert | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 1, Bst. g. | geändert | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 1, Bst. h. | eingefügt | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 1, Bst. i. | eingefügt | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 1, Bst. j. | eingefügt | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 1, Bst. k. | eingefügt | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 2, Bst. a. | geändert | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 2, Bst. b. | geändert | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 3 | aufgehoben | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 4 | geändert | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 5 | geändert | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 6 | geändert | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 7 | geändert | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 8 | geändert | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8d Abs. 9 | eingefügt | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8e Abs. 1 | geändert | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8e Abs. 3 | eingefügt | GS 2025.067 |
+| 02.12.2025 | 01.01.2026 | § 8f | aufgehoben | GS 2025.067 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -413,9 +439,33 @@ GS 37.0044
 | § 8b Abs. 1, Bst. e. | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 8b Abs. 1, Bst. f. | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 8c | 12.03.2013 | 01.06.2013 | eingefügt | GS 38.90 |
+| § 8c Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | GS 2025.067 |
 | § 8d | 12.03.2013 | 01.06.2013 | eingefügt | GS 38.90 |
+| § 8d Abs. 1, Bst. a. | 02.12.2025 | 01.01.2026 | geändert | GS 2025.067 |
+| § 8d Abs. 1, Bst. b. | 02.12.2025 | 01.01.2026 | geändert | GS 2025.067 |
+| § 8d Abs. 1, Bst. c. | 02.12.2025 | 01.01.2026 | geändert | GS 2025.067 |
+| § 8d Abs. 1, Bst. d. | 02.12.2025 | 01.01.2026 | geändert | GS 2025.067 |
+| § 8d Abs. 1, Bst. e. | 02.12.2025 | 01.01.2026 | geändert | GS 2025.067 |
+| § 8d Abs. 1, Bst. f. | 02.12.2025 | 01.01.2026 | geändert | GS 2025.067 |
+| § 8d Abs. 1, Bst. g. | 02.12.2025 | 01.01.2026 | geändert | GS 2025.067 |
+| § 8d Abs. 1, Bst. h. | 02.12.2025 | 01.01.2026 | eingefügt | GS 2025.067 |
+| § 8d Abs. 1, Bst. i. | 02.12.2025 | 01.01.2026 | eingefügt | GS 2025.067 |
+| § 8d Abs. 1, Bst. j. | 02.12.2025 | 01.01.2026 | eingefügt | GS 2025.067 |
+| § 8d Abs. 1, Bst. k. | 02.12.2025 | 01.01.2026 | eingefügt | GS 2025.067 |
+| § 8d Abs. 2, Bst. a. | 02.12.2025 | 01.01.2026 | geändert | GS 2025.067 |
+| § 8d Abs. 2, Bst. b. | 02.12.2025 | 01.01.2026 | geändert | GS 2025.067 |
+| § 8d Abs. 3 | 02.12.2025 | 01.01.2026 | aufgehoben | GS 2025.067 |
+| § 8d Abs. 4 | 02.12.2025 | 01.01.2026 | geändert | GS 2025.067 |
+| § 8d Abs. 5 | 02.12.2025 | 01.01.2026 | geändert | GS 2025.067 |
+| § 8d Abs. 6 | 02.12.2025 | 01.01.2026 | geändert | GS 2025.067 |
+| § 8d Abs. 7 | 02.12.2025 | 01.01.2026 | geändert | GS 2025.067 |
+| § 8d Abs. 8 | 02.12.2025 | 01.01.2026 | geändert | GS 2025.067 |
+| § 8d Abs. 9 | 02.12.2025 | 01.01.2026 | eingefügt | GS 2025.067 |
 | § 8e | 12.03.2013 | 01.06.2013 | eingefügt | GS 38.90 |
+| § 8e Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | GS 2025.067 |
+| § 8e Abs. 3 | 02.12.2025 | 01.01.2026 | eingefügt | GS 2025.067 |
 | § 8f | 12.03.2013 | 01.06.2013 | eingefügt | GS 38.90 |
+| § 8f | 02.12.2025 | 01.01.2026 | aufgehoben | GS 2025.067 |
 | § 16 | 04.12.2012 | 01.01.2013 | aufgehoben | wg. GS 37.1145 |
 | § 17 | 19.12.2023 | 01.08.2024 | aufgehoben | GS 2024.003 |
 | § 18 | 19.12.2023 | 01.08.2024 | Titel geändert | GS 2024.003 |
