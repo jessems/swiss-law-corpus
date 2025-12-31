@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordonnance du 30 octobre 2002 sur l'extension des mesures d'entraide des interprofessions et des organisations de producteurs (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)"
 short: "OIOP"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-703-20230101-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-703-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’extension des mesures d’entraide des interprofessions et
 
 (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)
 
-du 30 octobre 2002 (État le 1<sup>er</sup> janvier 2023)
+du 30 octobre 2002 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -219,7 +219,7 @@ Le Service administratif visé à l’art. 12 de l’ordonnance du 25 juin 2008 
 
 ## 4. Durée de validité
 
-L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2025.
+L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2029.
 
 # B. Organisation de producteurs Union suisse des paysans
 
@@ -242,7 +242,7 @@ L’office transmet sur demande à l’USP les adresses des détenteurs de béta
 
 ## 4. Durée de validité
 
-L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2025.
+L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2029.
 
 # C. Organisation de producteurs GalloSuisse
 
@@ -250,8 +250,8 @@ L’obligation des non-membres de payer des contributions s’applique jusqu’a
 
 1.1. Les non-membres doivent verser les contributions suivantes à GalloSuisse en tant qu’organisation de producteurs au sens de l’art. 2, al. 2:
 
-- a. 30 centimes par animal auprès des acheteurs de poussins femelles ou de poulettes;
-- b. 12 centimes par œuf auprès des acheteurs d’œufs à couver.
+- a. 40 centimes par animal pour les acheteurs de poussins femelles ou de poulettes;
+- b. 12 centimes par œuf pour les acheteurs d’œufs à couver.
 
 1.2. Seuls les acheteurs gardant au moins 500 animaux d’élevage destinés à la ponte (production d’œufs) ou 500 poules pondeuses sont assujettis à l’obligation de payer des contributions.
 
@@ -268,7 +268,7 @@ L’office transmet sur demande à GalloSuisse les données suivantes:
 
 ## 4. Durée de validité
 
-L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2025.
+L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2029.
 
 # D. Interprofession Emmentaler Switzerland
 
@@ -300,7 +300,7 @@ Le Service administratif visé à l’art. 12 OSL transmet sur demande à ES les
 
 ## 4. Durée de validité
 
-L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2025.
+L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2029.
 
 # E. Interprofession du Vacherin Fribourgeois
 
@@ -359,7 +359,7 @@ Les organes cantonaux en charge de la vitiviniculture et du contrôle de la vend
 
 ## 4. Durée de validité
 
-L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2025.
+L’obligation des non-membres de payer des contributions s’applique jusqu’au 31 décembre 2028.
 
 [^1]: RS 910.1
 [^2]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6465).
@@ -369,7 +369,7 @@ L’obligation des non-membres de payer des contributions s’applique jusqu’a
 [^6]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^7]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5581).
 [^8]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5481).
-[^9]: [RO 1999 459, 2000 2239, 2001 3574, 2002 3577]
+[^9]: [RO 1999 459; 2000 2239; 2001 3574; 2002 3577]
 [^10]: RS 916.350.2
 [^11]: [RO 1998 3205,2000 187 art. 22 al. 1 ch. 23, 2002 4311, 2003 5415. RO 2006 2695 art. 19]. Voir actuellement l’O du 9 juin 2006 sur la promotion des ventes de produits agricoles (RS 916.010).
 [^12]: RS 916.140
