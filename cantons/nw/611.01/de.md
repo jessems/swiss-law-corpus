@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.01"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2018-10-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/611.01/versions/890/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/611.01/versions/1444/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13618"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Raumplanung und das öffentliche Baurecht \*
 
 (Baugesetz, BauG)
 
-vom 24.04.1988 (Stand 01.10.2018)
+vom 24.04.1988 (Stand 01.01.2026)
 
 Die Landsgemeinde,
 
@@ -323,7 +323,7 @@ beschliesst:
 
 <sup>5</sup> Die Nutzung der Zonen für öffentliche Zwecke bleibt öffentlichrechtlichen Körperschaften und Anstalten sowie privatrechtlichen Institutionen, die vom öffentlichen Recht des Kantons anerkannt sind, vorbehalten.
 
-<sup>6</sup> Der Gemeinderat kann Abweichungen von Abs. 5 bewilligen. \*
+<sup>6</sup> Die Baubewilligungsbehörde kann Abweichungen von Abs. 5 bewilligen. \*
 
 ###### Art. 68 l) Zone für Sport- und Freizeitanlagen
 
@@ -556,11 +556,11 @@ beschliesst:
 
 ###### Art. 135 Zufahrt, Sicherstellung für Hinterlieger \*
 
-<sup>1</sup> Der Gemeinderat ist berechtigt, im Einzelfall den Verhältnissen angepasste Vorschriften über Breite und Art der Ausführung der Zufahrt zum Baugrundstück zu erlassen.
+<sup>1</sup> Die Baubewilligungsbehörde ist berechtigt, im Einzelfall den Verhältnissen angepasste Vorschriften über Breite und Art der Ausführung der Zufahrt zum Baugrundstück zu erlassen. \*
 
 <sup>2</sup> Vorbehalten bleiben die Bestimmungen der Strassengesetzgebung.
 
-<sup>3</sup> Der Gemeinderat kann die Sicherstellung der Zufahrt für Hinterlieger verlangen; Art. 54 ist sinngemäss anwendbar. \*
+<sup>3</sup> Die Baubewilligungsbehörde kann die Sicherstellung der Zufahrt für Hinterlieger verlangen; Art. 54 ist sinngemäss anwendbar. \*
 
 ###### Art. 136 \* Ausfahrten, Ausgänge und Garagenvorplätze
 
@@ -604,7 +604,7 @@ beschliesst:
 
 ###### Art. 141 \* Gemeinschaftsanlagen; Erstellungspflicht
 
-<sup>1</sup> Die Schaffung öffentlicher oder privater Gemeinschaftsanlagen und die Beteiligung an solchen können vom Gemeinderat gebietsweise im Baubewilligungsverfahren verfügt werden:
+<sup>1</sup> Die Schaffung öffentlicher oder privater Gemeinschaftsanlagen und die Beteiligung an solchen können von der Baubewilligungsbehörde gebietsweise im Baubewilligungsverfahren verfügt werden. \*
 
 - 1. wenn ein öffentliches Interesse, insbesondere des Verkehrs oder des Schutzes von Wohngebieten, Luft und Gewässern, geschützten Objekten usw. der Schaffung von Abstellplätzen auf den einzelnen Grundstücken entgegensteht;
 - 2. wenn dem Baupflichtigen die Verwirklichung wegen der örtlichen Verhältnisse nicht möglich oder nicht zumutbar ist.
@@ -664,7 +664,7 @@ beschliesst:
 
 ###### Art. 148 4. bei Mauern, Einfriedungen, Lärmschutzwänden, Sicherheitsvorrichtungen und Böschungen
 
-<sup>1</sup> Freistehende Mauern und andere Einfriedungen (Holzwände, Grünhäge usw.), die nicht mehr als 1.50 m über das gewachsene Terrain hinausragen, dürfen an der Grenze erstellt werden. Übersteigen sie dieses Höhenmass, sind sie um ihre Mehrhöhe von der Grenze zurückzusetzen, doch darf die Höhe von 3.00 m in keinem Fall überschritten werden. Für Lärmschutzwände entlang von Kantons- oder Gemeindestrassen sowie für Sicherheitsvorrichtungen kann der Gemeinderat bezüglich Höhe und Grenzabstand von vorstehenden Bestimmungen abweichende Ausnahmen gestatten.
+<sup>1</sup> Freistehende Mauern und andere Einfriedungen (Holzwände, Grünhäge usw.), die nicht mehr als 1.50 m über das gewachsene Terrain hinausragen, dürfen an der Grenze erstellt werden. Übersteigen sie dieses Höhenmass, sind sie um ihre Mehrhöhe von der Grenze zurückzusetzen, doch darf die Höhe von 3.00 m in keinem Fall überschritten werden. Für Lärmschutzwände entlang von Kantons- oder Gemeindestrassen sowie für Sicherheitsvorrichtungen kann die Baubewilligungsbehörde bezüglich Höhe und Grenzabstand von vorstehenden Bestimmungen abweichende Ausnahmen gestatten. \*
 
 <sup>2</sup> Terrainverschiebungen, wie Abgrabungen und Aufschüttungen aller Art, müssen einen Grenzabstand von mindestens 60 cm einhalten. Abgrabungen dürfen senkrecht erfolgen. Bei Aufschüttungen darf im Bereich des Grenzabstandes gemäss Art. 145–149 kein Teil des Böschungsabschlusses über eine ideelle Böschungslinie mit einem Winkel von 45° ab dem Abstand von 60 cm hinausragen.
 
@@ -726,7 +726,7 @@ Die Bestimmungen können im Sinne von Art. 680 Abs. 2 ZGB durch öffentlich beur
 
 <sup>2</sup> Eine Ausnahmebewilligung darf nur dann erteilt werden, wenn die öffentlichen Interessen und schutzwürdige private Interessen nicht wesentlich beeinträchtigt werden.
 
-<sup>3</sup> Steht auf einem Nachbargrundstück bereits eine Baute in einem geringeren Abstand von der gemeinsamen Grenze, als dieses Gesetz vorschreibt, kann der Gemeinderat ausnahmsweise einen kleineren Gebäudeabstand bewilligen, sofern der neue Bau mindestens den gesetzlichen Grenzabstand einhält und die Unterdistanz zum Nachbargebäude unter den Gesichtspunkten der Gesundheit, des Feuerschutzes sowie des Schutzes des Orts- und Landschaftsbildes tragbar erscheint.
+<sup>3</sup> Steht auf einem Nachbargrundstück bereits eine Baute in einem geringeren Abstand von der gemeinsamen Grenze, als dieses Gesetz vorschreibt, kann die Baubewilligungsbehörde ausnahmsweise einen kleineren Gebäudeabstand bewilligen, sofern der neue Bau mindestens den gesetzlichen Grenzabstand einhält und die Unterdistanz zum Nachbargebäude unter den Gesichtspunkten der Gesundheit, des Feuerschutzes sowie des Schutzes des Orts- und Landschaftsbildes tragbar erscheint. \*
 
 <sup>4</sup> Vorbehalten bleiben die Grenzabstandvorschriften des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^12].
 
@@ -756,11 +756,11 @@ Die Bestimmungen können im Sinne von Art. 680 Abs. 2 ZGB durch öffentlich beur
 - 3. für Gemeindestrassen 4.50 m;
 - 4. für öffentliche Strassen privater Eigentümer und Privatstrassen 4 m.
 
-<sup>3</sup> Der Gemeinderat kann im Sinne von Art. 28 Abs. 3 des Strassengesetzes[^13] diese Mindestabstände herabsetzen oder aufheben.
+<sup>3</sup> Die Baubewilligungsbehörde kann im Sinne von Art. 28 Abs. 3 des Strassengesetzes[^13] diese Mindestabstände herabsetzen oder aufheben. \*
 
-<sup>4</sup> Der Gemeinderat kann die Bewilligung erteilen, abgebrochene oder durch höhere Gewalt zerstörte Gebäude sowie Neubauten oder Anbauten neben bestehenden Gebäuden an die bisherige Häuserflucht zu stellen, sofern die Sicherheit des Verkehrs nicht beeinträchtigt wird; wird ein solches Bauvorhaben an einer Kantonsstrasse geplant, ist die Zustimmung der zuständigen Direktion erforderlich. \*
+<sup>4</sup> Die Baubewilligungsbehörde kann die Bewilligung erteilen, abgebrochene oder durch höhere Gewalt zerstörte Gebäude sowie Neubauten oder Anbauten neben bestehenden Gebäuden an die bisherige Häuserflucht zu stellen, sofern die Sicherheit des Verkehrs nicht beeinträchtigt wird; wird ein solches Bauvorhaben an einer Kantonsstrasse geplant, ist die Zustimmung der zuständigen Direktion erforderlich. \*
 
-<sup>5</sup> Für Bauten und Anlagen, die mit keinem Teil über das gewachsene Terrain hinausragen und für freistehende Kleinbauten mit einer Grundfläche bis zu 9 m² kann der Gemeinderat den Strassenabstand reduzieren, sofern die Verkehrssicherheit nicht beeinträchtigt wird. Für Bauvorhaben entlang einer Kantonsstrasse ist die Bewilligung der zuständigen Direktion erforderlich. \*
+<sup>5</sup> Für Bauten und Anlagen, die mit keinem Teil über das gewachsene Terrain hinausragen und für freistehende Kleinbauten mit einer Grundfläche bis zu 9 m² kann die Baubewilligungsbehörde den Strassenabstand reduzieren, sofern die Verkehrssicherheit nicht beeinträchtigt wird. Für Bauvorhaben entlang einer Kantonsstrasse ist die Bewilligung der zuständigen Direktion erforderlich. \*
 
 ###### Art. 158 \* Waldabstand
 
@@ -772,7 +772,7 @@ Die Bestimmungen können im Sinne von Art. 680 Abs. 2 ZGB durch öffentlich beur
 - 2. für Kleinbauten gemäss Art. 146 Ziff. 2: 6 m;
 - 3. für Bauten, die mit keinem Teil aus dem gewachsenen Terrain hinausragen: 7 m.
 
-<sup>3</sup> In Ausnahmefällen kann der Gemeinderat beim Vorliegen besonderer Verhältnisse mit Zustimmung des Oberforstamtes in Abweichung von Absatz 2 Ziffer 1 einen geringeren Abstand bewilligen.
+<sup>3</sup> In Ausnahmefällen kann die Baubewilligungsbehörde beim Vorliegen besonderer Verhältnisse mit Zustimmung des kantonalen Amtes in Abweichung von Abs. 2 Ziff. 1 einen geringeren Abstand bewilligen. \*
 
 <sup>4</sup> Diese Zustimmung darf nur erteilt werden, wenn:
 
@@ -848,7 +848,7 @@ Die Bestimmungen können im Sinne von Art. 680 Abs. 2 ZGB durch öffentlich beur
 
 ###### Art. 167 Stark- und Schwachstromanlagen, Antennen
 
-<sup>1</sup> In der geschlossenen Ortschaft und in den Schutzzonen sind die Stark- und Schwachstromanlagen im Zusammenhang mit Neubauten zu verkabeln. Der Gemeinderat kann aus wichtigen Gründen Ausnahmen gestatten.
+<sup>1</sup> In der geschlossenen Ortschaft und in den Schutzzonen sind die Stark- und Schwachstromanlagen im Zusammenhang mit Neubauten zu verkabeln. Die Baubewilligungsbehörde kann aus wichtigen Gründen Ausnahmen gestatten. \*
 
 <sup>2</sup> Aussenantennen sind in das Orts- und Landschaftsbild einzupassen. \*
 
@@ -881,7 +881,7 @@ Die Bestimmungen können im Sinne von Art. 680 Abs. 2 ZGB durch öffentlich beur
 
 <sup>3</sup> Eine gemeinsam benützte Brandmauer darf von den Beteiligten unterfahren, erhöht oder verlängert werden.
 
-<sup>4</sup> Der Gemeinderat kann verlangen, dass für längere Zeit sichtbar bleibende Brandmauern oder Teile von solchen in geeigneter Weise behandelt werden.
+<sup>4</sup> Die Baubewilligungsbehörde kann verlangen, dass für längere Zeit sichtbar bleibende Brandmauern oder Teile von solchen in geeigneter Weise behandelt werden. \*
 
 <sup>5</sup> Über Streitigkeiten betreffend die zivilrechtlichen Vorschriften der Absätze 2 und 3 entscheidet der Zivilrichter.
 
@@ -915,7 +915,7 @@ Die Bestimmungen können im Sinne von Art. 680 Abs. 2 ZGB durch öffentlich beur
 
 ###### Art. 175 Ausnahmen
 
-<sup>1</sup> Der Gemeinderat hat aus wichtigen Gründen Ausnahmen von den Bestimmungen der Artikel 173 und 174 zu gestatten:
+<sup>1</sup> Die Baubewilligungsbehörde hat aus wichtigen Gründen Ausnahmen von den Bestimmungen der Artikel 173 und 174 zu gestatten: \*
 
 - 1. bei bestehenden Bauten, die aus- oder umgebaut werden sollen, sofern sie gestützt auf eine rechtskräftige Baubewilligung erstellt worden sind;
 - 2. bei Neubauten, sofern der Schutz des Orts- und Landschaftsbildes dies erfordert;
@@ -934,7 +934,7 @@ Die Bestimmungen können im Sinne von Art. 680 Abs. 2 ZGB durch öffentlich beur
 
 <sup>2</sup> Bestehende öffentliche Bauten und Anlagen sind bei Erweiterungen und neubauähnlichen Umbauten den Bedürfnissen der Behinderten anzupassen. \*
 
-<sup>3</sup> Bei der Errichtung von Wohnüberbauungen und grösseren industriellen und gewerblichen Bauten und Anlagen sowie bei deren Erweiterung und neubauähnlichem Umbau sind die Bedürfnisse der Behinderten angemessen zu berücksichtigen; der Gemeinderat kann für behindertengerechtes Bauen bezüglich der Bauziffern einen Bonus gewähren.
+<sup>3</sup> Bei der Errichtung von Wohnüberbauungen und grösseren industriellen und gewerblichen Bauten und Anlagen sowie bei deren Erweiterung und neubauähnlichem Umbau sind die Bedürfnisse der Behinderten angemessen zu berücksichtigen. Die Baubewillligungsbehörde kann für behindertengerechtes Bauen bezüglich der Bauziffern einen Bonus gewähren. \*
 
 <sup>4</sup> Auf Vorkehren für Behinderte darf nur verzichtet werden, wenn dadurch wesentliche betriebliche Nachteile oder unverhältnismässige Mehrkosten entstehen oder andere Interessen überwiegen.
 
@@ -948,7 +948,7 @@ Die Bestimmungen können im Sinne von Art. 680 Abs. 2 ZGB durch öffentlich beur
 
 <sup>2</sup> Nach Möglichkeit sind gemeinsame, mehreren Bauten dienende Spielplätze oder Freizeitanlagen zu erstellen.
 
-<sup>3</sup> In besonderen Fällen kann der Gemeinderat von der Pflicht gemäss Abs. 1 befreien.
+<sup>3</sup> In besonderen Fällen kann die Baubewilligungsbehörde von der Pflicht gemäss Abs. 1 befreien. \*
 
 ###### Art. 179 Ersatzabgaben
 
@@ -956,7 +956,7 @@ Die Bestimmungen können im Sinne von Art. 680 Abs. 2 ZGB durch öffentlich beur
 
 <sup>2</sup> Die Höhe der Ersatzabgabe ist von der Gemeinde im Bau- und Zonenreglement oder in einem besonderen Reglement festzulegen.
 
-<sup>3</sup> Der Gemeinderat entscheidet über die Ersatzabgabe aufgrund der Gemeindevorschriften in der Baubewilligung.
+<sup>3</sup> Die Baubewilligungsbehörde entscheidet über die Ersatzabgabe aufgrund der Gemeindevorschriften in der Baubewilligung. \*
 
 <sup>4</sup> Der Erlös der Ersatzabgaben darf nur für die Erstellung von öffentlichen Spielplätzen und Freizeitanlagen verwendet werden.
 
@@ -964,15 +964,15 @@ Die Bestimmungen können im Sinne von Art. 680 Abs. 2 ZGB durch öffentlich beur
 
 ###### Art. 180 \* Zuständigkeit
 
-<sup>1</sup> Die Anwendung der Vorschriften über den Umweltschutz im Rahmen des Vollzuges dieses Gesetzes und der dazugehörenden Vollziehungsvorschriften obliegt, soweit die Spezialgesetzgebung keine andere Regelung vorsieht, dem Gemeinderat.
+<sup>1</sup> Die Anwendung der Vorschriften über den Umweltschutz im Rahmen des Vollzuges dieses Gesetzes und der dazugehörenden Vollziehungsvorschriften obliegt, soweit die Spezialgesetzgebung keine andere Regelung vorsieht, dem Gemeinderat bzw. der Baubewilligungsbehörde. \*
 
 ###### Art. 181 \* Umweltschutz bei Bau- und Abbrucharbeiten
 
 <sup>1</sup> Bei Bau- und Abbrucharbeiten sind alle zumutbaren, dem Stand der Technik entsprechenden Massnahmen zu treffen, um übermässige Einwirkungen auf die Nachbarschaft zu vermeiden.
 
-<sup>2</sup> Der Gemeinderat kann vor Erteilung einer Baubewilligung nähere Angaben und Unterlagen über vorgesehene Baumethoden usw. verlangen.
+<sup>2</sup> Die Baubewilligungsbehörde kann vor Erteilung einer Baubewilligung nähere Angaben und Unterlagen über vorgesehene Baumethoden usw. verlangen. \*
 
-<sup>3</sup> Der Gemeinderat hat in der Baubewilligung Massnahmen zur Vermeidung übermässiger Emissionen und Immissionen vorzuschreiben.
+<sup>3</sup> Die Baubewilligungsbehörde hat in der Baubewilligung Massnahmen zur Vermeidung übermässiger Emissionen und Immissionen vorzuschreiben. \*
 
 <sup>4</sup> Er kann die Ausführungen lärmiger Bauarbeiten auf bestimmte Zeiten beschränken, soweit hierüber nicht bereits zwingende Vorschriften bestehen, und die Transportwege und Anlieferungszeiten bestimmen.
 
@@ -1392,6 +1392,25 @@ A 1988, 909
 | 13.06.2018 | 01.10.2018 | Art. 159b | aufgehoben | A 2018, 1109, 1623 |
 | 13.06.2018 | 01.10.2018 | Art. 159c | aufgehoben | A 2018, 1109, 1623 |
 | 13.06.2018 | 01.10.2018 | Art. 159d | aufgehoben | A 2018, 1109, 1623 |
+| 23.10.2024 | 01.01.2026 | Art. 67 Abs. 6 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 135 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 135 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 141 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 148 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 155 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 157 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 157 Abs. 4 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 157 Abs. 5 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 158 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 167 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 170 Abs. 4 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 175 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 177 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 178 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 179 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 180 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 181 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 181 Abs. 3 | geändert | 2025-052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1475,6 +1494,7 @@ A 1988, 909
 | Art. 67 Abs. 2 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
 | Art. 67 Abs. 3, 7. | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
 | Art. 67 Abs. 6 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
+| Art. 67 Abs. 6 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 69 | 28.04.1996 | 01.10.1996 | aufgehoben | A 1996, 569 |
 | Art. 70 Abs. 3 | 28.04.1996 | 01.10.1996 | aufgehoben | A 1996, 569 |
 | Art. 70 Abs. 6 | 28.04.1996 | 01.10.1996 | aufgehoben | A 1996, 569 |
@@ -1551,10 +1571,13 @@ A 1988, 909
 | Art. 131 | 28.04.1996 | 01.10.1996 | totalrevidiert | A 1996, 569 |
 | Art. 132 | 14.12.2011 | 01.05.2012 | totalrevidiert | A 2011, 1727, A 2012, 558 |
 | Art. 135 | 28.04.1996 | 01.10.1996 | Titel geändert | A 1996, 569 |
+| Art. 135 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 135 Abs. 3 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
+| Art. 135 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 136 | 28.04.1996 | 01.10.1996 | totalrevidiert | A 1996, 569 |
 | Art. 140 | 28.04.1996 | 01.10.1996 | totalrevidiert | A 1996, 569 |
 | Art. 141 | 28.04.1996 | 01.10.1996 | totalrevidiert | A 1996, 569 |
+| Art. 141 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 142 | 28.04.1996 | 01.10.1996 | totalrevidiert | A 1996, 569 |
 | Art. 144 Abs. 1 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
 | Art. 144 Abs. 2 | 28.04.1996 | 01.10.1996 | aufgehoben | A 1996, 569 |
@@ -1563,15 +1586,21 @@ A 1988, 909
 | Art. 145 Abs. 4 | 28.04.1996 | 01.10.1996 | aufgehoben | A 1996, 569 |
 | Art. 146 | 28.04.1996 | 01.10.1996 | totalrevidiert | A 1996, 569 |
 | Art. 147 | 28.04.1996 | 01.10.1996 | totalrevidiert | A 1996, 569 |
+| Art. 148 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 148 Abs. 2 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
 | Art. 149 | 28.04.1994 | 28.04.1994 | totalrevidiert | A 1994, 682 |
 | Art. 151 | 28.04.1996 | 01.10.1996 | aufgehoben | A 1996, 569 |
 | Art. 152 Abs. 2 | 28.04.1996 | 01.10.1996 | aufgehoben | A 1996, 569 |
+| Art. 155 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 155a | 28.04.1996 | 01.10.1996 | eingefügt | A 1996, 569 |
 | Art. 156 | 28.04.1996 | 01.10.1996 | aufgehoben | A 1996, 569 |
+| Art. 157 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 157 Abs. 4 | 28.04.1994 | 28.04.1994 | geändert | A 1994, 682 |
+| Art. 157 Abs. 4 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 157 Abs. 5 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
+| Art. 157 Abs. 5 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 158 | 11.03.1998 | 01.01.1999 | totalrevidiert | A 1998, 425, 1048 |
+| Art. 158 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 159 | 13.06.2018 | 01.10.2018 | aufgehoben | A 2018, 1109, 1623 |
 | Art. 159a | 13.06.2018 | 01.10.2018 | aufgehoben | A 2018, 1109, 1623 |
 | Art. 159b | 13.06.2018 | 01.10.2018 | aufgehoben | A 2018, 1109, 1623 |
@@ -1584,20 +1613,29 @@ A 1988, 909
 | Art. 163 Abs. 3 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
 | Art. 163 Abs. 5 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
 | Art. 163a | 28.04.1996 | 01.10.1996 | eingefügt | A 1996, 569 |
+| Art. 167 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 167 Abs. 2 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
 | Art. 167 Abs. 3 | 28.04.1996 | 01.10.1996 | aufgehoben | A 1996, 569 |
 | Art. 168 | 28.04.1996 | 01.10.1996 | totalrevidiert | A 1996, 569 |
 | Art. 168a | 28.04.1996 | 01.10.1996 | eingefügt | A 1996, 569 |
 | Art. 169 | 28.04.1996 | 01.10.1996 | aufgehoben | A 1996, 569 |
+| Art. 170 Abs. 4 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 171 | 28.04.1996 | 01.10.1996 | aufgehoben | A 1996, 569 |
 | Titel 5.8 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
 | Art. 174 Abs. 3 | 28.04.1996 | 01.10.1996 | aufgehoben | A 1996, 569 |
+| Art. 175 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 177 Abs. 1 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
 | Art. 177 Abs. 2 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
+| Art. 177 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 178 | 28.04.1996 | 01.10.1996 | totalrevidiert | A 1996, 569 |
+| Art. 178 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 179 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Titel 5.8.3 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
 | Art. 180 | 28.04.1996 | 01.10.1996 | totalrevidiert | A 1996, 569 |
+| Art. 180 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 181 | 28.04.1996 | 01.10.1996 | totalrevidiert | A 1996, 569 |
+| Art. 181 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 181 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 183 | 16.12.2009 | 01.05.2010 | totalrevidiert | A 2009, 2237, A 2010, 739 |
 | Art. 184 | 16.12.2009 | 01.05.2010 | totalrevidiert | A 2009, 2237, A 2010, 739 |
 | Art. 185 | 16.12.2009 | 01.05.2010 | totalrevidiert | A 2009, 2237, A 2010, 739 |
