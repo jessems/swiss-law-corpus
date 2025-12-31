@@ -1,19 +1,19 @@
 ---
 jurisdiction: "NW"
 number: "742.144"
-title: "Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2025 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung"
+title: "Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2026 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2025-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/742.144/versions/1331/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.144/versions/1464/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13543"
 format: "lexwork"
 ---
 
 742.144
 
-Regierungsratsbeschluss<br>über die Festlegung der Referenztarife für das Jahr 2025 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung
+Regierungsratsbeschluss<br>über die Festlegung der Referenztarife für das Jahr 2026 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung
 
-vom 10.12.2024 (Stand 01.01.2025)
+vom 02.12.2025 (Stand 01.01.2026)
 
 Der Regierungsrat von Nidwalden,
 
@@ -27,13 +27,13 @@ beschliesst:
 
 ###### Ziff. 2
 
-<sup>1</sup> Für den Bereich der erweiterten Grundversorgung Akutsomatik gilt eine Referenzbaserate in der Höhe von 9‘690 Franken (SwissDRG, CW 1.0).
+<sup>1</sup> Für den Bereich der erweiterten Grundversorgung Akutsomatik gilt eine Referenzbaserate in der Höhe von 10'025 Franken (SwissDRG, CW 1.0).
 
 <sup>2</sup> Für den Bereich der spezialisierten Zentrumsleistungen Akutsomatik gilt eine Referenzbaserate in der Höhe von 10'090 Franken (SwissDRG, CW 1.0).
 
 <sup>3</sup> Für den Bereich der spezialisierten universitären Leistungen Akutsomatik gilt eine Referenzbaserate in der Höhe von 11'150 Franken (SwissDRG, CW 1.0).
 
-<sup>4</sup> Für den Bereich der Erwachsenenpsychiatrie gilt eine Referenzbaserate in der Höhe von 712 Franken (TARPSY, CW 1.0).
+<sup>4</sup> Für den Bereich der Erwachsenenpsychiatrie gilt eine Referenzbaserate in der Höhe von 720 Franken (TARPSY, CW 1.0).
 
 <sup>5</sup> Für den Bereich der Kinder- und Jugendpsychiatrie gilt eine Referenzbaserate in der Höhe von 712 Franken (TARPSY, CW 1.0).
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### Ziff. 3
 
-<sup>1</sup> Die Referenztarife gelten ab 1. Januar 2025.
+<sup>1</sup> Die Referenztarife gelten ab 1. Januar 2026.
 
 ###### Ziff. 4
 
@@ -49,19 +49,19 @@ beschliesst:
 
 <sup>2</sup> Die rückwirkende Geltendmachung allfälliger Tarifdifferenzen durch die Spitäler oder die Krankenversicherer und den Kanton bleibt vorbehalten.
 
-2024-047
+2026-004
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 10.12.2024 | 01.01.2025 | Erlass | Erstfassung | 2024-047 |
+| 02.12.2025 | 01.01.2026 | Erlass | Erstfassung | 2026-004 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 10.12.2024 | 01.01.2025 | Erstfassung | 2024-047 |
+| Erlass | 02.12.2025 | 01.01.2026 | Erstfassung | 2026-004 |
 
 [^1]: SR 832.10
 [^2]: NG 742.1
