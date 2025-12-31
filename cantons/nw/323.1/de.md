@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "323.1"
 title: "Gesetz über die Aktenführung und die Archivierung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249289/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257320/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12772"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz
 über die Aktenführung und die Archivierung *
 (Archivierungsgesetz, ArchG)
-vom 17. Dezember 2008 (Stand 1. Januar 2025)
+vom 17. Dezember 2008 (Stand 1. Januar 2026)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 23, 24 und 60 der Kantonsverfassung,
@@ -223,6 +223,10 @@ administrativen Rat, dem Vorstand von Gemeindeverbänden sowie der
 Geschäftsleitung der kantonalen und kommunalen selbständigen öffentlich-rechtlichen Körperschaften und Anstalten.
 3
 
+Die Gemeinde kann die Verfügungskompetenz in der Gesetzgebung
+einer Organisationseinheit übertragen. *
+4
+
 Art. 14
 1
 
@@ -233,13 +237,13 @@ Archivgut wird dauerhaft aufbewahrt.
 Es darf ausser zur Bestandeserhaltung oder in begründeten Einzelfällen zu wissenschaftlichen Zwecken nicht verändert werden.
 2
 
-3
-
 4
+
+323.1
+3
 
 Jede Veränderung ist zu dokumentieren.
 
-323.1
 Art. 15
 
 Erschliessung, Sicherung, Restaurierung
@@ -261,6 +265,11 @@ Anbieterecht
 Die Archivierungspflichtigen sind berechtigt, ihr Archivgut auf ihre
 Kosten dem Staatsarchiv zur Erschliessung oder dauernden Aufbewahrung zu übergeben.
 1
+
+Die administrativen Räte der Gemeinden sind ermächtigt, die Verträge
+mit dem Staatsarchiv zur Übertragung des Archivguts abzuschliessen.
+Eine Genehmigung durch die Gemeindeversammlung ist nicht erforderlich. *
+2
 
 Art. 17
 
@@ -291,6 +300,9 @@ Vernichtung von Archivgut
 Die Auswahl des zu vernichtenden Archivguts erfolgt nach archivwissenschaftlichen Grundsätzen.
 1
 
+5
+
+323.1
 Die Archive vernichten kein Archivgut ohne Rücksprache mit dem Organ, das die Akten hergestellt hat.
 2
 
@@ -298,9 +310,6 @@ Das Staatsarchiv kann aus betrieblichen Gründen weniger wichtiges
 Archivgut vernichten.
 3
 
-5
-
-323.1
 Soll Archivgut aus den anderen Archiven vernichtet werden, ist dies
 dem Staatsarchiv zu melden. Das Staatsarchiv entscheidet über die
 Vernichtung.
@@ -347,6 +356,9 @@ war, unterliegt einer Schutzfrist von 30 Jahren seit der Entstehung der
 Akten.
 1
 
+6
+
+323.1
 Art. 23
 
 2. bei besonders schützenswerten Personendaten oder
@@ -356,9 +368,6 @@ Archivgut, das besonders schützenswerte Personendaten oder Persönlichkeitsprof
 seit der Entstehung der Akten.
 1
 
-6
-
-323.1
 Diese Schutzfrist entfällt, wenn die betroffene Person einer Einsichtnahme zustimmt und endet vorzeitig, wenn seit dem Tod der betroffenen Person 10 Jahre vergangen sind. Der Todesnachweis ist durch diejenige Person zu erbringen, die Einsicht in das Archivgut nehmen will.
 2
 
@@ -411,12 +420,16 @@ Archivgut wird nicht ausgeliehen.
 Sofern eine sachgerechte Behandlung und die Sicherheit gewährleistet sind, können die Archive das Archivgut ausleihen:
 1.
 an Organe, wenn es für die Erfüllung ihrer Aufgaben nötig ist;
-2.
-an Fachinstitutionen für wissenschaftliche Forschungen sowie zu
-Ausstellungszwecken.
 2
 
+7
+
+323.1
+2.
 3
+
+an Fachinstitutionen für wissenschaftliche Forschungen sowie zu
+Ausstellungszwecken.
 
 Ausgeliehenes Archivgut darf nicht verändert werden.
 
@@ -426,9 +439,7 @@ Art. 28
 Gebühren
 
 Die Einsichtnahme in Archivgut ist unentgeltlich.
-7
 
-323.1
 Für aufwendige Leistungen und bei Inanspruchnahme der Archive für
 gewerbliche Zwecke wird eine Gebühr erhoben.
 2
@@ -467,6 +478,9 @@ fachverwandten Institutionen;
 10. übernimmt weitere ihm zugewiesene Aufgaben.
 3
 
+8
+
+323.1
 Art. 30
 
 Befugnisse
@@ -481,16 +495,11 @@ Weisungen über die Archivierung erteilen;
 3.
 hat Zugang zu den Zwischenablagen der Organe und kann ihnen
 Weisungen über die Aktenführung und -ablieferung erteilen;
-1
-
-8
-
-323.1
 4.
-5.
-
 hat ein Mitspracherecht bei Projekten zur elektronischen Aktenführung in kantonalen Behörden und in der kantonalen Verwaltung;
+5.
 entscheidet über die Benutzung seiner Bestände unter Berücksichtigung konservatorischer Gesichtspunkte und des Datenschutzes.
+1
 
 6 Rechtsschutz , Übergangs , Vollzugs- und Schlussbestimmungen
 Art. 31 *
@@ -520,6 +529,13 @@ Art. 33
 Das Gesetz vom 3. Juni 1998 über das öffentlichrechtliche Arbeitsverhältnis (Personalgesetz)2) wird wie folgt geändert: …
 1
 
+2)
+
+NG 165.1
+
+9
+
+323.1
 Art. 34
 
 2. Gemeindegesetz
@@ -536,16 +552,6 @@ Das Gesetz vom 22. März 2000 über die Steuern des Kantons und der
 Gemeinden (Steuergesetz)4) wird wie folgt geändert: …
 1
 
-NG 165.1
-NG 171.1
-4)
-NG 521.1
-2)
-3)
-
-9
-
-323.1
 Art. 36
 
 Aufhebung bisherigen Rechts
@@ -588,12 +594,14 @@ Dieses Gesetz untersteht dem fakultativen Referendum.
 
 Der Regierungsrat legt den Zeitpunkt des Inkrafttretens6) fest.
 
+NG 171.1
+NG 521.1
 5)
-
 A 1975, 975, 1243
-Datum des Inkrafttretens: 1. Mai 2009
-
 6)
+Datum des Inkrafttretens: 1. Mai 2009
+3)
+4)
 
 10
 
@@ -670,6 +678,26 @@ geändert
 
 2024-041
 
+23.10.2024
+
+01.01.2026
+
+Art. 13 Abs. 4
+
+eingefügt
+
+2025-052
+
+23.10.2024
+
+01.01.2026
+
+Art. 16 Abs. 2
+
+eingefügt
+
+2025-052
+
 11
 
 323.1
@@ -704,6 +732,26 @@ Erlasstitel
 geändert
 
 A 2015, 881, 1338
+
+Art. 13 Abs. 4
+
+23.10.2024
+
+01.01.2026
+
+eingefügt
+
+2025-052
+
+Art. 16 Abs. 2
+
+23.10.2024
+
+01.01.2026
+
+eingefügt
+
+2025-052
 
 Art. 20 Abs. 1
 
