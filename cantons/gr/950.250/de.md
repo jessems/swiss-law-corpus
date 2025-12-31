@@ -1,260 +1,162 @@
 ---
 jurisdiction: "GR"
 number: "950.250"
-title: "Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
+title: "Gesetz über die Förderung von Wohnraum"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/245114/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263427/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7711"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-950.250
+Gesetz über die Förderung von Wohnraum (GFW)
 
-Gesetz über den sozialen Wohnungsbau und die
-Verbesserung der Wohnverhältnisse im Berggebiet
-Vom 10. März 1985 (Stand 1. Januar 2016)
+Vom 12. Juni 2025 (Stand 1. Januar 2026)
 
-Vom Volke angenommen am 10. März 19851)
+Der Grosse Rat des Kantons Graubünden[^1],
 
-1. Allgemeine Bestimmungen
-Art. 1
-Zweck
-1
-Dieses Gesetz fördert den Wohnungsbau, insbesondere für Familien und Personen
-in bescheidenen finanziellen Verhältnissen.
-Art. 2
+gestützt auf Art. 31 Abs. 1 der Kantonsverfassung[^2],
 
-Leistungen
-1. Anwendungsbereich
-1
-Die Leistungen des Kantons richten sich nach der Wohnungsmarktlage. Sie erstrecken sich auf:
-a)
-den Bau von preisgünstigen Wohnungen;
-b)
-die Erneuerung bestehender Wohnungen;
-c)
-den Erwerb von Wohnungs- und Hauseigentum;
-d)
-die Verbesserung der Wohnverhältnisse im Berggebiet.
-Art. 3
-2. Arten
-1
-Zur Erreichung des Zweckes können:
-a)
-Nachgangshypotheken vermittelt und verbürgt,
-b)
-Darlehen in der Regel zu Vorzugsbedingungen gewährt,
-c)
-nicht rückzahlungspflichtige Zusatzbeiträge ausgerichtet, und
-d)
-Baukostenbeiträge zugesprochen werden.
-2
-Die Leistungen sind in der Regel an Einkommens- und Vermögensgrenzen gebunden.
+nach Einsicht in die Botschaft der Regierung vom 10. Februar 2025[^3],
 
-1)
+beschliesst:
 
-B vom 18. Juni 1984, 331; GRP 1984/85, 463
+# 1. Allgemeine Bestimmungen
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 1 Zweck
 
-1
+<sup>1</sup> Dieses Gesetz dient der Förderung des gemeinnützigen Wohnungsbaus und der Verbesserung der Wohnverhältnisse im Kanton Graubünden.
 
-950.250
-Art. 4
-Beteiligung von Bund, Kanton, Gemeinden und Dritten
-1
-Die einzelnen Leistungen können als Ergänzung zu solchen des Bundes oder, wenn
-dieser keine Leistungen ausrichtet, eigenständig gewährt werden.
-2
-Über die Zusicherung von Kantonsbeiträgen im Sinne von Artikel 3 dieses Gesetzes entscheidet im Rahmen des jährlichen kantonalen Budgets die Regierung endgültig. *
-3
-Voraussetzung für einen kantonalen Beitrag ist die Zusicherung eines Beitrages
-durch die Gemeinde oder Dritte. Dies gilt nicht bei Verbesserungen der Wohnverhältnisse im Berggebiet. *
-4
-Der Grosse Rat setzt den Beitrag Dritter und der Gemeinde fest. *
-Art. 5
-Finanzierung
-1
-Die dem Kanton aus diesem Gesetz erwachsenden Ausgaben sind durch allgemeine Staatsmittel zu finanzieren.
-2
-Die Vollziehungsverordnung2) setzt den jährlichen Höchstbetrag für Leistungen des
-Kantons im Sinne von Artikel 3 dieses Gesetzes fest.
-Art. 6
-Gemeinnützige Organisationen
-1
-Der Kanton kann insbesondere die Tätigkeit von Trägern und Organisationen des
-gemeinnützigen Wohnungsbaues fördern.
-Art. 7
-Ausschluss
-1
-Zweit- und Ferienwohnungen sind von Leistungen im Sinne dieses Gesetzes ausgeschlossen.
+###### Art. 2 Massnahmen
 
-2. Besondere Bestimmungen
-Art. 8
-Veräusserungs- und Zweckentfremdungsverbot
-1
-Auf Objekten, für die Leistungen aus diesem Gesetz beansprucht werden, kann ein
-auf höchstens 25 Jahre befristetes Veräusserungs- und Zweckentfremdungsverbot
-festgelegt werden. In diesem Fall ist eine Handänderung nur mit Zustimmung der
-Behörden, Institutionen oder Personen zulässig, welche Beiträge geleistet haben. *
-2
-Die Genehmigung ist zu erteilen, wenn sich der neue Eigentümer im Übernahmevertrag verpflichtet, die mit der Wohnbauhilfe verbundenen Auflagen und Bedingungen vorbehaltlos zu übernehmen.
+<sup>1</sup> Der Kanton kann die Erstellung, den Erwerb und die Erneuerung von preisgünstigen Mietwohnungen durch gemeinnützige Wohnbauträgerschaften mittels Gewährung von zinsgünstigen Darlehen fördern.
 
-2)
+<sup>2</sup> Der Kanton kann Familien und Personen in bescheidenen finanziellen Verhältnissen Beiträge für die Erstellung, den Erwerb und die Erneuerung einer Wohnbaute im Berg- und Hügelgebiet zur Eigennutzung gewähren.
 
-2
+###### Art. 3 Zuständigkeit
 
-BR 950.260
+<sup>1</sup> Das Departement ist zuständig für:
 
-950.250
-Art. 9
-Kaufs- und Vorkaufsrecht
-1
-Zur Sicherung des Zweckes kann sich der Kanton ein auf höchstens 25 Jahre befristetes Kaufs- und Vorkaufsrecht zu den Selbstkosten, erhöht um den Mehrwert
-des Eigenkapitals, vorbehalten.
-2
-Der Kanton kann das Kaufs- und Vorkaufsrecht der Standortgemeinde oder Trägern des gemeinnützigen Wohnungsbaues abtreten.
-Art. 10
-Weitere Auflagen und Bedingungen
-1
-Der Kanton legt den maximal zulässigen Mietzins fest.
-2
-An die Gewährung von Leistungen können weitere Auflagen und Bedingungen gebunden werden.
-Art. 11
-Sanktionen
-1
-Werden Auflagen und Bedingungen nicht eingehalten oder Behörden durch unwahre oder unvollständige Angaben irregeführt oder eine solche Irreführung versucht, sind zugesicherte Leistungen ganz oder teilweise zu sistieren und allfällige
-Bürgschaften zu kündigen. Bereits bezogene Leistungen sind samt Zins und Zinseszins sowie Umtriebskosten zurückzuzahlen.
-2
-Fehlbare Gesuchsteller oder aus der Zusicherung Berechtigte können von der weiteren Gewährung von Leistungen ausgeschlossen werden. Ist der Fehlbare an Arbeiten oder Lieferungen für das unterstützte Objekt beteiligt, so kann ihm die Mitwirkung bei diesen oder künftigen Objekten untersagt werden.
-3
-Die strafrechtliche Verfolgung bleibt vorbehalten.
-Art. 12
-Gesetzliches Pfandrecht
-1
-Für Rückforderungen im Sinne von Artikel 11 dieses Gesetzes besteht ein gesetzliches, den eingetragenen Belastungen nachgehendes Pfandrecht der Gemeinwesen
-gemäss Artikel 836 des Schweizerischen Zivilgesetzbuches3).
-2
-Das Pfandrecht ist im Grundbuch einzutragen.
-Art. 13
-Anmerkungen im Grundbuch
-1
-Kaufs- und Vorkaufsrechte, Zweckentfremdungs- und Veräusserungsverbote sowie
-weitere Auflagen und Bedingungen sind als öffentlich-rechtliche Eigentumsbeschränkungen im Grundbuch anzumerken.
+- a) die Gewährung der Darlehen und Beiträge, ungeachtet ihrer Höhe, vorbehältlich derjenigen im Kompetenzbereich der Dienststelle;
+- b) den Abschluss von Leistungsaufträgen zur Übertragung von Vollzugsaufgaben.
 
-3)
+<sup>2</sup> Im Übrigen ist die Dienststelle zuständig für den Vollzug dieses Gesetzes.
 
-SR 210
+# 2. Förderung des gemeinnützigen Wohnungsbaus
 
-3
+###### Art. 4 Zinsgünstige Darlehen 1. Voraussetzungen
 
-950.250
-3. Schlussbestimmungen
-Art. 14
-Inkraftsetzung
-1
-Dieses Gesetz wird nach seiner Annahme durch das Volk von der Regierung in
-Kraft gesetzt.4)
-Art. 15
-Vollziehungsverordnung
-1
-Der Grosse Rat erlässt eine Vollziehungsverordnung5).
-Art. 16
-Aufhebung bisherigen Rechts
-1
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Verbesserung der
-Wohnverhältnisse im Berggebiet des Kantons Graubünden vom 6. Juni 19716) aufgehoben.
-Art. 17
-Übergangsbestimmungen
-1
-Vor dem Inkrafttreten dieses Gesetzes eingereichte Gesuche sind nach bisherigem
-Recht zu behandeln, sofern kein Ergänzungsgesuch eingereicht wird.
+<sup>1</sup> Der Kanton kann gemeinnützigen Wohnbauträgerschaften für die Erstellung, den Erwerb und die Erneuerung von preisgünstigen Mietwohnungen zinsgünstige Darlehen gewähren, sofern sie durch den Bund entsprechend gefördert werden.
 
-4)
-5)
-6)
+<sup>2</sup> Die Bestimmungen des Bundes über die Wohnraumförderung gelten sinngemäss. Eine Förderung durch den Kanton setzt die Einhaltung aller Voraussetzungen, Auflagen und Bedingungen für eine Förderung durch den Bund voraus.
 
-4
+<sup>3</sup> Erfolgt keine Förderung des Bundes, weil eine Zinsvergünstigung aufgrund dessen Mindestzinssatzes nicht möglich ist, so ist eine Förderung durch den Kanton dennoch möglich.
 
-Mit RB 2868/85 auf den 1. Januar 1986 in Kraft gesetzt.
-BR 950.260
-AGS 1971, 75
+<sup>4</sup> Die Darlehen sind grundpfändlich sicherzustellen.
 
-950.250
+###### Art. 5 2. Umfang und Konditionen
+
+<sup>1</sup> Die Darlehen des Kantons belaufen sich auf dieselbe Höhe wie diejenigen des Bundes.
+
+<sup>2</sup> Der Zinssatz, die Laufzeit des Darlehens und die Amortisationskonditionen entsprechen, vorbehältlich der nachfolgenden Absätze, denjenigen des Bundes.
+
+<sup>3</sup> Der Kanton kann eine zusätzliche Zinsvergünstigung gewähren. Die maximale Vergünstigung gemäss den Bestimmungen des Bundes darf nicht überschritten werden. Der Mindestzinssatz beträgt 0,5 Prozent.
+
+<sup>4</sup> Der Zeitpunkt für den Beginn der Amortisation kann bis fünf Jahre später festgelegt werden. Die Laufzeit bleibt unverändert.
+
+# 3. Verbesserung der Wohnverhältnisse
+
+###### Art. 6 Voraussetzungen
+
+<sup>1</sup> Der Kanton kann Familien und Personen Beiträge für die Erstellung, den Erwerb und die Erneuerung einer Wohnbaute im Berg- und Hügelgebiet zur Eigennutzung gewähren, wenn das steuerbare Einkommen und Vermögen aller im Haushalt wohnenden Personen, mit Ausnahme von Kindern gemäss Artikel 7 Absatz 2, unterhalb der Grenzen gemäss Artikel 7 liegen.
+
+<sup>2</sup> Die Beitragsgewährung setzt eine angemessene Ausschöpfung der wirtschaftlichen Leistungsfähigkeit voraus. Zudem müssen die Finanzierung und die Tragbarkeit der Investition ausgewiesen sein.
+
+<sup>3</sup> Negative Einkünfte werden für das steuerbare Einkommen nicht berücksichtigt.
+
+###### Art. 7 Einkommens- und Vermögensgrenzen
+
+<sup>1</sup> Die Grenze für das steuerbare Einkommen beträgt 60 000 Franken, diejenige für das steuerbare Vermögen 170 000 Franken.
+
+<sup>2</sup> Für jedes minderjährige oder sich in Ausbildung befindliche maximal 25 Jahre alte Kind, das im Haushalt wohnt, erhöht sich die Einkommensgrenze um 3000 Franken, die Vermögensgrenze um 20 000 Franken.
+
+<sup>3</sup> Die Regierung passt die Einkommens- und Vermögensgrenzen bei wesentlichen Veränderungen des Landesindexes der Konsumentenpreise an.
+
+###### Art. 8 Beitragssatz und Anforderungen
+
+<sup>1</sup> Der Beitrag beträgt zwölf Prozent der Anlagekosten abzüglich der Grundstückskosten.
+
+<sup>2</sup> Die Regierung legt die Anforderungen an die zu fördernden Wohnbauten fest.
+
+# 4. Weitere Bestimmungen
+
+###### Art. 9 Finanzierung
+
+<sup>1</sup> Der Grosse Rat setzt in eigener Kompetenz die Kredite für Aufwendungen gemäss diesem Gesetz im Budget fest.
+
+<sup>2</sup> Er beschliesst für die Gewährung von Darlehen gemäss Artikel 2 Absatz 1 jeweils mehrjährige Rahmenverpflichtungskredite. Der Beschluss der Verpflichtungskredite erfolgt netto.
+
+<sup>3</sup> Der jährliche Budgetkredit für Beiträge gemäss Artikel 2 Absatz 2 beträgt zwei bis fünf Millionen Franken.
+
+###### Art. 10 Auflagen und Bedingungen
+
+<sup>1</sup> Wohnbauten, die vom Kanton gefördert werden, dürfen nur zu Erstwohnzwecken genutzt werden.
+
+<sup>2</sup> Sie dürfen weder zweckentfremdet noch veräussert werden. Der Kanton stimmt jedoch einer Handänderung zu, wenn sich die übernehmende Person verpflichtet, die Förderauflagen und -bedingungen zu übernehmen, oder wenn eine Rückerstattung der Förderleistungen erfolgt.
+
+<sup>3</sup> An die Förderung können weitere Auflagen und Bedingungen geknüpft werden.
+
+<sup>4</sup> Die Auflagen und Bedingungen sind auf 20 Jahre befristet. Die zuständige Behörde kann diese Frist im Einzelfall ausnahmsweise reduzieren.
+
+<sup>5</sup> Die Auflagen und Bedingungen sind als öffentlich-rechtliche Eigentumsbeschränkungen im Grundbuch anzumerken.
+
+<sup>6</sup> Der Kanton überprüft periodisch die Einhaltung des Zwecks sowie der Auflagen und Bedingungen.
+
+###### Art. 11 Rückerstattungspflicht und gesetzliches Pfandrecht
+
+<sup>1</sup> Erfolgt eine Zweckentfremdung, werden Voraussetzungen, Auflagen oder Bedingungen nicht eingehalten oder werden unwahre oder unvollständige Angaben gemacht, sind die Förderleistungen ganz oder teilweise zu widerrufen und zu erstatten.
+
+<sup>2</sup> Eine Zweckentfremdung liegt insbesondere vor, wenn:
+
+- a) Wohnbauten oder Räume nicht zu Erstwohnzwecken verwendet werden;
+- b) Wohnbauten gemäss Artikel 2 Absatz 2 oder deren Räume nicht zur Eigennutzung verwendet werden;
+- c) die massgebenden Einkommens- oder Vermögensgrenzen grundlegend und voraussichtlich dauernd überschritten werden.
+
+<sup>3</sup> Die Rückerstattungspflicht ist als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anzumerken.
+
+<sup>4</sup> Für Rückforderungsansprüche des Kantons besteht ein gesetzliches Pfandrecht gemäss Artikel 836 des Schweizerischen Zivilgesetzbuches[^4].
+
+###### Art. 12 Aufgabenübertragung
+
+<sup>1</sup> Der Kanton kann den Dachorganisationen des gemeinnützigen Wohnungsbaus oder anderen Dritten Aufgaben für den Vollzug dieses Gesetzes übertragen.
+
+###### Art. 13 Datenbearbeitung
+
+<sup>1</sup> Die für den Vollzug zuständigen Behörden sind berechtigt, die Personendaten, einschliesslich besonders schützenswerter Daten, zu bearbeiten, die sie zur Erfüllung ihrer Aufgaben nach diesem Gesetz benötigen. Sie sind befugt, die notwendigen Daten, insbesondere Steuerdaten, bei anderen Behörden zu beschaffen.
+
+<sup>2</sup> Sie können für den Vollzug ein Informationssystem betreiben.
+
+<sup>3</sup> Im Rahmen der Übertragung von Vollzugsaufgaben dürfen die Daten Dritten bekanntgegeben werden, auch im Abrufverfahren, und von Dritten bearbeitet werden.
+
+###### Art. 14 Anspruch und Rechtsmittel
+
+<sup>1</sup> Auf Förderleistungen gemäss diesem Gesetz besteht kein Rechtsanspruch.
+
+<sup>2</sup> Erstinstanzliche Entscheide des Departements unterliegen der Beschwerde an die Regierung. Beschwerdeentscheide des Departements und der Regierung sind endgültig.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-10.03.1985
-31.08.2006
-18.11.2014
-18.11.2014
-18.11.2014
 
-Inkrafttreten
-01.01.1986
-01.01.2007
-01.01.2016
-01.01.2016
-01.01.2016
-
-Element
-Erlass
-Art. 4 Abs. 2
-Art. 4 Abs. 3
-Art. 4 Abs. 4
-Art. 8 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-
-AGS Fundstelle
-2006, 3332
-2014-031
-2014-031
-2014-031
-
-5
-
-950.250
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 12.06.2025 | 01.01.2026 | Erlass | Erstfassung | 2025-074 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 4 Abs. 2
-Art. 4 Abs. 3
-Art. 4 Abs. 4
-Art. 8 Abs. 1
 
-6
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.06.2025 | 01.01.2026 | Erstfassung | 2025-074 |
 
-Beschluss
-10.03.1985
-31.08.2006
-18.11.2014
-18.11.2014
-18.11.2014
-
-Inkrafttreten
-01.01.1986
-01.01.2007
-01.01.2016
-01.01.2016
-01.01.2016
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-
-AGS Fundstelle
-2006, 3332
-2014-031
-2014-031
-2014-031
+[^1]: GRP 2024/2025, 912
+[^2]: BR 110.100
+[^3]: Seite 955
+[^4]: SR 210

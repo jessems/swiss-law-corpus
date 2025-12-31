@@ -1,286 +1,162 @@
 ---
 jurisdiction: "GR"
 number: "950.250"
-title: "Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
+title: "Gesetz über die Förderung von Wohnraum"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/245114/rm"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263427/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7711"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-950.250
+Lescha davart la promoziun d'abitaziuns (LPA)
 
-Lescha davart la construcziun d'abitaziuns socialas e la
-meglieraziun da las relaziuns d'abitar en il territori da
-muntogna
-dals 10-03-1985 (versiun dals 01-01-2016)
+dals 12-06-2025 (versiun dals 01-01-2026)
 
-acceptada dal pievel ils 10 da mars 19851)
+Il Cussegl grond dal chantun Grischun[^1],
 
-1. Disposiziuns generalas
-Art. 1
-Intent
-1
-Questa lescha promova la construcziun d'abitaziuns, spezialmain per famiglias e
-per persunas en relaziuns finanzialas modestas.
-Art. 2
+sa basond sin l'art. 31 al. 1 da la Constituziun chantunala[^2],
 
-Prestaziuns
-1. champ d'applicaziun
-1
-Las prestaziuns dal chantun sa drizzan tenor la situaziun sin il martgà d'abitaziuns.
-Ellas s'extendan sin:
-a)
-la construcziun d'abitaziuns bunmartgadas;
-b)
-la renovaziun d'abitaziuns existentas;
-c)
-l'acquist da proprietad d'abitaziuns e da chasas;
-d)
-la meglieraziun da las relaziuns d'abitar en il territori da muntogna.
-Art. 3
-2. geners
-1
-Per cuntanscher la finamira pon vegnir:
-a)
-intermediadas e garantidas ipotecas da successiun;
-b)
-concedids emprests per regla a cundiziuns da preferenza;
-c)
-pajadas contribuziuns supplementaras betg restituiblas; ed
-d)
-empermessas contribuziuns als custs da construcziun.
-2
-Las prestaziuns èn liadas per regla a la limita da las entradas e da la facultad.
+suenter avair gì invista da la missiva da la Regenza dals 10 da favrer 2025[^3],
 
-1)
+concluda:
 
-M dals 18 da zercladur 1984, 331; PCG 1984/85, 463
+# 1. Disposiziuns generalas
 
-* tabellas da las modificaziuns a la fin dal relasch
+###### Art. 1 Intent
 
-1
+<sup>1</sup> Questa lescha serva a promover la construcziun d'abitaziuns d'utilitad publica ed a meglierar las relaziuns d'abitar en il chantun Grischun.
 
-950.250
-Art. 4
+###### Art. 2 Mesiras
 
-Participaziun da la confederaziun, dal chantun, da las vischnancas e
-da terzas persunas
-1
-Las singulas prestaziuns pon vegnir concedidas sco cumplettaziun da quellas da la
-confederaziun – u sche la confederaziun na paja naginas prestaziuns – sco
-prestaziuns independentas.
-2
-La regenza decida definitivamain davart la garanzia da contribuziuns chantunalas
-en il senn da l'artitgel 3 da questa lescha, e quai en il rom dal preventiv chantunal
-annual. *
-3
-La premissa per ina contribuziun chantunala è la garanzia d'ina contribuziun da la
-vischnanca u da terzas persunas. Quai na vala betg en cas da meglieraziuns da las
-relaziuns d'abitar en il territori da muntogna. *
-4
-Il cussegl grond fixescha la contribuziun da terzas persunas e da la vischnanca. *
-Art. 5
-Finanziaziun
-1
-Las expensas che resultan da questa lescha per il chantun ston vegnir finanziadas
-cun meds publics generals.
-2
-L'ordinaziun executiva2) fixescha l'import annual maximal per prestaziuns dal
-chantun en il senn da l'artitgel 3 da questa lescha.
-Art. 6
-Organisaziuns d'utilitad publica
-1
-Il chantun po promover spezialmain l'activitad d'instituziuns responsablas e
-d'organisaziuns per la construcziun d'abitaziuns d'utilitad publica.
-Art. 7
-Exclusiun
-1
-Las abitaziuns secundaras e las abitaziuns da vacanzas èn exclusas da prestaziuns
-en il senn da questa lescha.
+<sup>1</sup> Il chantun po promover la construcziun, l'acquisiziun e la renovaziun d'abitaziuns da locaziun favuraivlas tras purtaders d'abitaziuns d'utilitad publica cun conceder emprests a tschains favuraivels.
 
-2. Disposiziuns spezialas
-Art. 8
-Scumond d'alienaziun e d'utilisaziun per in auter intent
-1
-Per objects, per ils quals vegnan pretendidas prestaziuns tenor questa lescha, po
-vegnir stabilì in scumond d'alienaziun e d'utilisaziun per in auter intent ch'è limità a
-maximalmain 25 onns. En quest cas è permessa ina midada da maun mo cun il
-consentiment da las autoritads, da las instituziuns u da las persunas che han pajà
-contribuziuns. *
-2
-L'approvaziun sto vegnir dada, sche la nova proprietaria u il nov proprietari
-s'oblighescha en il contract da cessiun, da surpigliar senza resalvas las pretensiuns e
-cundiziuns ch'èn cumbinadas cun l'agid.
-2)
+<sup>2</sup> A famiglias ed a persunas en relaziuns finanzialas modestas po il chantun conceder contribuziuns per construir, acquistar e renovar in edifizi d'abitar per l'atgna utilisaziun en il territori da muntogna e da collinas.
 
-2
+###### Art. 3 Cumpetenza
 
-DG 950.260
+<sup>1</sup> Il departament è cumpetent per:
 
-950.250
-Art. 9
-Dretg da cumpra e da precumpra
-1
-Per garantir l'intent po il chantun sa resalvar in dretg da cumpra e da precumpra
-limità a maximalmain 25 onns, e quai al pretsch custant, augmentà per la plivalur da
-l'agen chapital.
-2
-Il chantun po ceder il dretg da cumpra e da precumpra a la vischnanca da domicil u
-a las instituziuns responsablas per la construcziun d'abitaziuns d'utilitad publica.
-Art. 10
-Ulteriuras pretensiuns e cundiziuns
-1
-Il chantun fixescha il tschains da locaziun ch'è admissibel maximalmain.
-2
-A la concessiun da prestaziuns pon vegnir colliadas ulteriuras pretensiuns e
-cundiziuns.
-Art. 11
-Sancziuns
-1
-Sche las pretensiuns e cundiziuns na vegnan betg ademplidas u sche las autoritads
-vegnan manadas en errur tras indicaziuns nunvardaivlas u incumplettas u sch'in tal
-manar en errur vegn empruvà, ston las prestaziuns garantidas vegnir sistidas
-totalmain u parzialmain e las eventualas cauziuns vegnir annulladas. Prestaziuns gia
-retratgas ston vegnir restituidas cumprais il tschains ed il tschains dal tschains sco er
-cumprais ils custs per la malempernaivladad.
-2
-Las petentas falliblas ed ils petents fallibels u autras persunas autorisadas tras la
-garanzia pon vegnir exclus da l'ulteriura concessiun da prestaziuns. Sche la persuna
-fallibla è participada a lavurs u a furniziuns per l'object subvenziunà, la po vegnir
-scumandada la collavuraziun a quest object u ad objects futurs.
-3
-La persecuziun penala resta resalvada.
-Art. 12
-Dretg da pegn legal
-1
-Per dumondas da restituziun en il senn da l'artitgel 11 da questa lescha exista in
-dretg da pegn legal da la communitad tenor l'artitgel 836 dal cudesch civil svizzer, il
-qual suonda las grevezzas inscrittas.3)
-2
-Il dretg da pegn sto vegnir inscrit en il register funsil.
-Art. 13
-Remartgas en il register funsil
-1
-Ils dretgs da cumpra e da precumpra, ils scumonds d'alienaziun e d'utilisaziun per
-in auter intent sco er las ulteriuras pretensiuns e cundiziuns ston vegnir nudadas en il
-register funsil sco restricziuns da la proprietad da dretg public.
+- a) conceder ils emprests e las contribuziuns, independentamain da lur autezza, cun resalva dals emprests e da las contribuziuns che tutgan al champ da cumpetenza dal post da servetsch;
+- b) concluder incaricas da prestaziun per delegar incumbensas executivas.
 
-3)
+<sup>2</sup> Dal rest è il post da servetsch cumpetent per l'execuziun da questa lescha.
 
-CS 210
+# 2. Promoziun da la construcziun d'abitaziuns d'utilitad publica
 
-3
+###### Art. 4 Emprests a tschains favuraivels 1. premissas
 
-950.250
-3. Disposiziuns finalas
-Art. 14
-Entrada en vigur
-1
-Questa lescha vegn messa en vigur da la regenza suenter ch'ella è vegnida
-acceptada dal pievel.4)
-Art. 15
-Ordinaziun executiva
-1
-Il cussegl grond relascha in'ordinaziun executiva.5)
-Art. 16
-Aboliziun dal dretg vertent
-1
-Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart la
-meglieraziun da las relaziuns d'abitar en ils territoris da muntogna dal chantun
-Grischun dals 6 da zercladur 19716).
-Art. 17
-Disposiziuns transitoricas
-1
-Las dumondas ch'èn vegnidas inoltradas avant l'entrada en vigur da questa lescha
-ston vegnir tractadas tenor il dretg vertent, uschenavant ch'i na vegn betg inoltrada
-ina dumonda cumplementara.
+<sup>1</sup> Il chantun po conceder emprests a tschains favuraivels a purtaders d'abitaziuns d'utilitad publica per construir, acquistar e renovar abitaziuns da locaziun favuraivlas, sche talas vegnan promovidas correspundentamain da la Confederaziun.
 
-4)
-5)
-6)
+<sup>2</sup> Las disposiziuns federalas davart la promoziun d'abitaziuns valan confurm al senn. La promoziun tras il chantun premetta, che tut las premissas, cundiziuns e pretensiuns per ina promoziun tras la Confederaziun vegnian observadas.
 
-4
+<sup>3</sup> Sche la Confederaziun na promova betg la construcziun d'abitaziuns, perquai ch'ina reducziun dal tschains n'è betg pussaivla pervia da la tariffa da tschains federala minimala, è ina promoziun tras il chantun tuttina pussaivla.
 
-messa en vigur cun CR 2868/85 per il 1. da schaner 1986
-DG 950.260
-CUL 1971, 75
+<sup>4</sup> Ils emprests ston vegnir garantids tras pegns immobigliars.
 
-950.250
+###### Art. 5 2. dimensiun e cundiziuns
+
+<sup>1</sup> Ils emprests dal chantun han la medema autezza sco quels da la Confederaziun.
+
+<sup>2</sup> La tariffa da tschains, la durada da l'emprest e las cundiziuns d'amortisaziun correspundan a quellas da la Confederaziun, cun resalva dals alineas qua sutvart.
+
+<sup>3</sup> Il chantun po conceder in'ulteriura reducziun dal tschains. La reducziun maximala tenor las disposiziuns federalas na dastga betg vegnir surpassada. La tariffa da tschains minimala importa 0,5 pertschient.
+
+<sup>4</sup> Il mument dal cumenzament da l'amortisaziun po vegnir fixà fin 5 onns pli tard. La durada resta tala e quala.
+
+# 3. Meglieraziun da las relaziuns d'abitar
+
+###### Art. 6 Premissas
+
+<sup>1</sup> Il chantun po conceder contribuziuns a famiglias ed a persunas per construir, acquistar e renovar in edifizi d'abitar per l'atgna utilisaziun en il territori da muntogna e da collinas, sche las entradas e la facultad suttamessas a la taglia da tut las persunas che vivan en la chasada, cun excepziun d'uffants tenor l'artitgel 7 alinea 2, sa chattan sut las limitas da l'artitgel 7.
+
+<sup>2</sup> Contribuziuns vegnan concedidas, sche la capacitad economica vegn exaurida adequatamain. Plinavant ston la finanziaziun e la supportabladad da l'investiziun esser cumprovadas.
+
+<sup>3</sup> Entradas negativas na vegnan betg resguardadas per las entradas suttamessas a la taglia.
+
+###### Art. 7 Limitas d'entradas e da facultad
+
+<sup>1</sup> La limita per las entradas suttamessas a la taglia importa 60 000 francs, quella per la facultad suttamessa a la taglia 170 000 francs.
+
+<sup>2</sup> Per mintga uffant minoren u per mintga uffant da maximalmain 25 onns ch'è en scolaziun e che viva en la chasada, s'augmenta la limita d'entradas per 3000 francs e la limita da facultad per 20 000 francs.
+
+<sup>3</sup> La Regenza adattescha las limitas d'entradas e da facultad, sche l'index naziunal dals pretschs da consum sa mida considerablamain.
+
+###### Art. 8 Tariffa da contribuziun e pretensiuns
+
+<sup>1</sup> La contribuziun importa 12 pertschient dals custs d'investiziun, minus ils custs per il terren.
+
+<sup>2</sup> La Regenza determinescha las pretensiuns envers ils edifizis d'abitar che duain vegnir promovids.
+
+# 4. Ulteriuras disposiziuns
+
+###### Art. 9 Finanziaziun
+
+<sup>1</sup> En il preventiv fixescha il Cussegl grond en atgna cumpetenza ils credits per las expensas tenor questa lescha.
+
+<sup>2</sup> El concluda mintgamai credits d'impegn generals da plirs onns per la concessiun d'emprests tenor l'artitgel 2 alinea 1. Ils credits d'impegn vegnan concludids netto.
+
+<sup>3</sup> Il credit annual budgetà per contribuziuns tenor l'artitgel 2 alinea 2 importa 2 fin 5 milliuns francs.
+
+###### Art. 10 Cundiziuns e pretensiuns
+
+<sup>1</sup> Ils edifizis d'abitar che vegnan promovids dal chantun, dastgan vegnir utilisads mo sco emprimas abitaziuns.
+
+<sup>2</sup> Els na dastgan betg vegnir duvrads per auters intents e betg vegnir vendids. Il chantun approvescha dentant ina midada da maun, sche la persuna che surpiglia l'object s'oblighescha d'acceptar las cundiziuns e las pretensiuns da promoziun, ubain sche las prestaziuns da promoziun vegnan restituidas.
+
+<sup>3</sup> La promoziun po vegnir colliada cun ulteriuras cundiziuns e pretensiuns.
+
+<sup>4</sup> Las cundiziuns e las pretensiuns èn limitadas a 20 onns. En il cas singul po l'autoritad cumpetenta excepziunalmain reducir questa durada.
+
+<sup>5</sup> Las cundiziuns e las pretensiuns ston vegnir inscrittas en il register funsil sco restricziuns da proprietad da dretg public.
+
+<sup>6</sup> Il chantun examinescha periodicamain, sche l'intent sco er las cundiziuns e las pretensiuns vegnan observadas.
+
+###### Art. 11 Obligaziun da restituziun e dretg da pegn legal
+
+<sup>1</sup> Sche l'object vegn utilisà per in auter intent, sche las premissas, las cundiziuns u las pretensiuns na vegnan betg observadas u sch'i vegnan fatgas indicaziuns nunvairas u incumplettas, ston las prestaziuns da promoziun vegnir revocadas e restituidas dal tuttafatg u per part.
+
+<sup>2</sup> D'ina utilisaziun per in auter intent sa tracti en spezial, sche:
+
+- a) edifizis d'abitar u locals na vegnan betg duvrads sco emprimas abitaziuns;
+- b) edifizis d'abitar tenor l'artitgel 2 alinea 2 u lur locals na vegnan betg utilisads da la proprietaria sezza u dal proprietari sez;
+- c) las limitas decisivas per las entradas e per la facultad vegnan surpassadas en moda fundamentala e probablamain permanenta.
+
+<sup>3</sup> L'obligaziun da restituziun sto vegnir inscritta en il register funsil sco restricziun da proprietad da dretg public.
+
+<sup>4</sup> Per pretensiuns da restituziun dal chantun exista in dretg da pegn legal tenor l'artitgel 836 dal Cudesch civil svizzer[^4].
+
+###### Art. 12 Delegaziun d'incumbensas
+
+<sup>1</sup> Il chantun po delegar incumbensas per l'execuziun da questa lescha a las organisaziuns da tetg da la construcziun d'abitaziuns d'utilitad publica u ad autras terzas persunas.
+
+###### Art. 13 Elavuraziun da datas
+
+<sup>1</sup> Las autoritads cumpetentas per l'execuziun èn autorisadas d'elavurar las datas persunalas, inclusiv datas spezialmain sensiblas, ch'ellas dovran per ademplir lur incumbensas tenor questa lescha. Ellas han il dretg da sa procurar las datas necessarias, en spezial las datas fiscalas, tar autras autoritads.
+
+<sup>2</sup> Per l'execuziun pon ellas manar in sistem d'infurmaziun.
+
+<sup>3</sup> En il rom da la delegaziun d'incumbensas executivas dastgan las datas vegnir communitgadas a terzas persunas, er en la procedura d'invista, ed elavuradas da terzas persunas.
+
+###### Art. 14 Dretg e meds legals
+
+<sup>1</sup> Sin las prestaziuns da promoziun tenor questa lescha n'exista nagin dretg legal.
+
+<sup>2</sup> Cunter decisiuns d'emprima instanza dal departament poi vegnir fatg recurs tar la Regenza. Las decisiuns da recurs dal departament e da la Regenza èn definitivas.
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-10-03-1985
-31-08-2006
-18-11-2014
-18-11-2014
-18-11-2014
 
-Entrada en vigur
-01-01-1986
-01-01-2007
-01-01-2016
-01-01-2016
-01-01-2016
-
-Element
-relasch
-Art. 4 al. 2
-Art. 4 al. 3
-Art. 4 al. 4
-Art. 8 al. 1
-
-Modificaziun
-emprima versiun
-midada
-midada
-midada
-midada
-
-Publicaziun en la CUL
-2006, 3332
-2014-031
-2014-031
-2014-031
-
-5
-
-950.250
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 12-06-2025 | 01-01-2026 | relasch | emprima versiun | 2025-074 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 4 al. 2
-Art. 4 al. 3
-Art. 4 al. 4
-Art. 8 al. 1
 
-6
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 12-06-2025 | 01-01-2026 | emprima versiun | 2025-074 |
 
-Conclus
-10-03-1985
-31-08-2006
-18-11-2014
-18-11-2014
-18-11-2014
-
-Entrada en vigur
-01-01-1986
-01-01-2007
-01-01-2016
-01-01-2016
-01-01-2016
-
-Modificaziun
-emprima versiun
-midada
-midada
-midada
-midada
-
-Publicaziun en la CUL
-2006, 3332
-2014-031
-2014-031
-2014-031
+[^1]: PCG 2024/2025, 912
+[^2]: DG 110.100
+[^3]: pagina 955
+[^4]: CS 210
