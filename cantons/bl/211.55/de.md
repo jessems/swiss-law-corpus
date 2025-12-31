@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.55"
 title: "Verordnung über die Gebühren für die Nachführungsarbeiten in der amtlichen Vermessung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/252541/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258802/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2892"
 format: "pdf"
 ---
@@ -16,9 +16,10 @@ format: "pdf"
 Verordnung
 über die Gebühren für die Nachführungsarbeiten in der
 amtlichen Vermessung
-Vom 25. November 1997 (Stand 1. Januar 2025)
+Vom 25. November 1997 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 174 des Gesetzes vom 16. November 20061) über die Einführung des Zivilgesetzbuches (EG ZGB), *
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und § 174 des Gesetzes über die Einführung des Zivilgesetzbuches (EG ZGB) vom 16. November 20062), *
 beschliesst:
 § 1
 Honorarordnung 33
@@ -35,7 +36,7 @@ Sie kann auf dem Amt für Geoinformation eingesehen oder bezogen werden. *
 Ergänzungen *
 1
 Für Büroarbeiten gelten folgende Ergänzungen zur HO33 als Tarifpreis: *
-a. * gestützt auf § 42 Abs. 1 der Verordnung zum Raumplanungs- und Baugesetz (RBV)2) eingereichtes Parzellierungsgesuches: CHF 179.50;
+a. * gestützt auf § 42 Abs. 1 der Verordnung zum Raumplanungs- und Baugesetz (RBV)3) eingereichtes Parzellierungsgesuches: CHF 179.50;
 1. * …
 *
 b.
@@ -43,10 +44,10 @@ Begründung von Stockwerkeigentum (STWE) und Miteigentum (ME) gemäss Antrag des
 1. * Auftrag: CHF 140.–;
 2. * Begründung/Löschung von STWE und/oder ME: Stückpreis
 CHF 10.–;
-c. * Nachführung Plankopie Gemeinde:
-1. * Auftrag: CHF 25.–;
-1) SGS 211, GS 36.0153
-2) SGS 400.11
+
+1) SGS 100
+2) SGS 211
+3) SGS 400.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -56,13 +57,15 @@ GS 32.947
 
 211.55
 
-bei Parzellierungsgesuchen (§ 42 Abs. 1 RBV3)):
+c. *
+
+Nachführung Plankopie Gemeinde:
+1. * Auftrag: CHF 25.–;
+d. * bei Parzellierungsgesuchen (§ 42 Abs. 1 RBV4)):
 1. * Bewilligung: CHF 50.–
 2. * Keine Bewilligung: CHF 100.–
-3. * Ausnahmebewilligung aus §§ 144–145 EG ZGB4): CHF 200.–;
-*
-e.
-Erfassung/Löschung eines projektierten Gebäudes bestehend aus dem
+3. * Ausnahmebewilligung aus §§ 144–145 EG ZGB5): CHF 200.–;
+e. * Erfassung/Löschung eines projektierten Gebäudes bestehend aus dem
 Grundriss der Hauptfassade sowie die Erfassung der Gebäudenummer
 und des Gebäude-Identifikators (EGID) für die endgültige Gebäudeadresse; gestützt auf Position 3323 HO33 erfolgt die Verrechnung:
 1. * anlässlich der laufenden Nachführung mit der Aufnahme des fertiggestellten Neubaus;
@@ -81,9 +84,7 @@ Vermessung:
 1.
 Zuschlag von 5% auf den Gesamtbetrag des Auftrages.
 4
-Für die Abgabe der digitalen Daten und analoge Produkte gilt die Gebührenverordnung vom 12. Januar 20105) für Geobasisdaten und Geodienste. *
-d. *
-
+Für die Abgabe der digitalen Daten und analoge Produkte gilt die Gebührenverordnung vom 12. Januar 20106) für Geobasisdaten und Geodienste. *
 § 3*
 Gebühren für Arbeiten nach Zeitaufwand
 1
@@ -94,11 +95,9 @@ b. * Ergänzung nach erfolgter Auftragserteilung;
 c. * Variantenstudium beauftragt;
 d. * weitere beauftragte übergeordnete Vorabklärungen.
 e. * …
-f. * …
-g. * …
-3) SGS 400.11
-4) SGS 211
-5) SGS 211.57, GS 37.0001
+4) SGS 400.11
+5) SGS 211
+6) SGS 211.57, GS 37.0001
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -108,6 +107,8 @@ GS 32.947
 
 211.55
 
+f. * …
+g. * …
 h. * …
 i. * …
 2
@@ -121,17 +122,17 @@ Die Gebühren für das Material (§ 2 Abs. 2) werden vom Regierungsrat periodisc
 Die übrigen Gebühren betragen ein teuerungsbedingtes Vielfaches der Preistarife der HO33, die auf der Preisbasis von 1992 beruhen. Das Vielfache wird
 durch den Anwendungsfaktor bestimmt, der von der Kommission Preisbasis
 IGS und KGK periodisch gemäss der Preisentwicklung angepasst wird. Der
-Anwendungsfaktor beträgt 1,26. *
+Anwendungsfaktor beträgt 1,28. *
 3
 Die Mehrwertsteuer ist in den Gebühren nicht eingerechnet.
 § 5
 Schlussbestimmungen
 1
-Die Verordnung vom 5. Dezember 19786) über die Gebühren für Nachführungsarbeiten in der Parzellarvermessung wird aufgehoben.
+Die Verordnung vom 5. Dezember 19787) über die Gebühren für Nachführungsarbeiten in der Parzellarvermessung wird aufgehoben.
 2
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-6) GS 26.870, SGS 211.55
+7) GS 26.870, SGS 211.55
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -709,6 +710,26 @@ geändert
 
 GS 2024.078
 
+13.01.2026
+
+01.01.2026
+
+Ingress
+
+geändert
+
+2026.005
+
+13.01.2026
+
+01.01.2026
+
+§ 4 Abs. 2
+
+geändert
+
+2026.005
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.947
@@ -747,6 +768,16 @@ Ingress
 geändert
 
 GS 2015.004
+
+Ingress
+
+13.01.2026
+
+01.01.2026
+
+geändert
+
+2026.005
 
 § 1 Abs. 1
 
@@ -1098,16 +1129,6 @@ geändert
 
 GS 2022.012
 
-§ 3 Abs. 1, Bst. b.
-
-18.01.2022
-
-01.02.2022
-
-geändert
-
-GS 2022.012
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.947
@@ -1124,6 +1145,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 3 Abs. 1, Bst. b.
+
+18.01.2022
+
+01.02.2022
+
+geändert
+
+GS 2022.012
 
 § 3 Abs. 1, Bst. c.
 
@@ -1254,6 +1285,16 @@ GS 2024.010
 geändert
 
 GS 2024.078
+
+§ 4 Abs. 2
+
+13.01.2026
+
+01.01.2026
+
+geändert
+
+2026.005
 
 Anhang 1
 
