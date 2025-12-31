@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.1"
 title: "Gesetz über die Pädagogische Hochschule Wallis"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/419.1/versions/2729/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/419.1/versions/3374/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19047"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>concernant la Haute école pédagogique du Valais \*
 
 (LHEP)
 
-du 04.10.1996 (état 01.01.2021)
+du 04.10.1996 (état 01.01.2026)
 
 Le Grand Conseil du canton du Valais
 
@@ -41,13 +41,15 @@ ordonne:
 
 <sup>2</sup> Elle peut être constituée en réseau avec d'autres établissements de formation, à l'intérieur ou à l'extérieur du canton.
 
+<sup>3</sup> Sont réservées les dispositions de la loi sur l’encouragement des hautes écoles et de la recherche (LEHER) relatives à la surveillance, la protection des titres et la protection contre les discriminations et les fraudes. \*
+
 ###### Art. 3 Statut juridique et localisation \*
 
 <sup>1</sup> La HEP-VS est un établissement autonome de droit public doté de la personnalité juridique. \*
 
 <sup>2</sup> Elle est un institut du degré tertiaire pour la formation professionnelle pédagogique. \*
 
-<sup>3</sup> Les sites d'enseignement de la HEP-VS sont définis dans la loi fixant la localisation des écoles cantonales du degré tertiaire et la contribution des communes sièges. \*
+<sup>3</sup> Les sites d'enseignement de la HEP-VS sont définis dans la loi fixant la localisation des institutions cantonales de formation et de recherche du degré tertiaire et la contribution des communes sièges. \*
 
 ###### Art. 4 Missions de l'école
 
@@ -760,6 +762,8 @@ RCV RO/AGS 1997 f 52, 339 | d 54, 347
 | 17.11.2017 | 01.01.2021 | Art. 39 al. 2 | abrogé | RO/AGS 2020-091, 2020-092 |
 | 17.11.2017 | 01.01.2021 | Art. 39 al. 3 | abrogé | RO/AGS 2020-091, 2020-092 |
 | 17.11.2017 | 01.01.2021 | Art. 39a | introduit | RO/AGS 2020-091, 2020-092 |
+| 15.05.2024 | 01.01.2026 | Art. 2 al. 3 | introduit | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 3 al. 3 | modifié | RO/AGS 2024-107 |
 
 # Tableau des modifications par disposition
 
@@ -775,10 +779,12 @@ RCV RO/AGS 1997 f 52, 339 | d 54, 347
 | Art. 2 al. 1 | 09.11.2006 | 01.09.2006 | modifié | BO/Abl. 50/2006, 20/2007 |
 | Art. 2 al. 1 | 17.11.2017 | 01.01.2021 | modifié | RO/AGS 2020-091, 2020-092 |
 | Art. 2 al. 1<sup>bis</sup> | 17.11.2017 | 01.01.2021 | introduit | RO/AGS 2020-091, 2020-092 |
+| Art. 2 al. 3 | 15.05.2024 | 01.01.2026 | introduit | RO/AGS 2024-107 |
 | Art. 3 | 17.11.2017 | 01.01.2021 | titre modifié | RO/AGS 2020-091, 2020-092 |
 | Art. 3 al. 1 | 17.11.2017 | 01.01.2021 | modifié | RO/AGS 2020-091, 2020-092 |
 | Art. 3 al. 2 | 17.11.2017 | 01.01.2021 | introduit | RO/AGS 2020-091, 2020-092 |
 | Art. 3 al. 3 | 17.11.2017 | 01.01.2021 | introduit | RO/AGS 2020-091, 2020-092 |
+| Art. 3 al. 3 | 15.05.2024 | 01.01.2026 | modifié | RO/AGS 2024-107 |
 | Art. 4 al. 1 | 09.11.2006 | 01.09.2006 | modifié | BO/Abl. 50/2006, 20/2007 |
 | Art. 4 al. 1 | 17.11.2017 | 01.01.2021 | modifié | RO/AGS 2020-091, 2020-092 |
 | Art. 4 al. 2 | 17.11.2017 | 01.01.2021 | modifié | RO/AGS 2020-091, 2020-092 |
