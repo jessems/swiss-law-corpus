@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2024-04-01"
-source: "https://zh.odat.ch/cc/172.11-128.html"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/172.11-131.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -943,7 +943,8 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
   - a. [^43] Fachstelle Gleichstellung
   - b. [^43] Fachstelle Integration
   - c. Fachstelle Kultur
-  - d. Kantonale Opferhilfestelle
+  - d. [^45] Fachstelle Religion
+  - e. Kantonale Opferhilfestelle
 - 1.3 Administrativ angegliederte Einheiten[^22]
   - a. Bezirksratskanzleien
   - b. [^24] Statthalterämter
@@ -956,8 +957,8 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
   - c. Migrationsamt
   - d. Amt für Militär und Zivilschutz
   - e. Sozialamt
-  - f. [^45] Sportamt
-- 2.2 Weitere Verwaltungseinheiten[^46]
+  - f. [^46] Sportamt
+- 2.2 Weitere Verwaltungseinheiten[^47]
   - a. Passbüro
   - b. [^35] Eichämter
   - c. Gewerbebewilligungen und Beglaubigungen
@@ -965,31 +966,31 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 ## 3. Finanzdirektion
 
-- 3.1 Verwaltungseinheiten mit Amtsstruktur[^47]
+- 3.1 Verwaltungseinheiten mit Amtsstruktur[^48]
   - a. Finanzverwaltung
   - b. Steueramt
   - c. Personalamt
   - d. Amt für Informatik
 - 3.2 Weitere Verwaltungseinheiten
-  - a. [^47] Kantonale Drucksachen- und Materialzentrale
-- 3.3 [^48]
+  - a. [^48] Kantonale Drucksachen- und Materialzentrale
+- 3.3 [^49]
 
 ## 4. Volkswirtschaftsdirektion
 
 - 4.1 Verwaltungseinheiten mit Amtsstruktur[^35]
-  - a. [^49] Amt für Wirtschaft
-  - b. [^50] Amt für Arbeit
+  - a. [^50] Amt für Wirtschaft
+  - b. [^51] Amt für Arbeit
   - c. [^36] Amt für Mobilität
 - 4.2 Administrativ angegliederte Einheiten
   - a. Zürcher Verkehrsverbund ZVV
 
-## 5. Gesundheitsdirektion[^35][^51]
+## 5. Gesundheitsdirektion[^35][^52]
 
 - 5.1 Verwaltungseinheiten mit Amtsstruktur[^32][^40]
   - a. Amt für Gesundheit
   - b. Kantonsapotheke
   - c. Kantonale Heilmittelkontrolle
-  - d. [^52] Kantonales Labor
+  - d. [^53] Kantonales Labor
   - e. Veterinäramt
 - 5.2 Administrativ angegliederte Einheiten[^40]
   - a. Kantonale Ethikkommission
@@ -1024,37 +1025,37 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 | 1. Direktion der Justiz und des Innern<sup>[^35]</sup> |  |
 |---|---|
-| 1.1 Gemeindeamt<sup>[^28]</sup> | a. Bürgerrechtswesen, soweit der Kanton zuständig ist, b. Namensänderungen gemäss Art. 30 ZGB, c. Anordnungen gegenüber Gemeinden gestützt auf das Finanzausgleichsgesetz, d. Aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den Gemeinden, e.<sup>[^53]</sup> Unterstützung von Änderungen im Bestand von Gemeinden gemäss §§ 155–159 des Gemeindegesetzes, f.<sup>[^54]</sup> Meldewesen und Einwohnerregister, soweit der Kanton zuständig ist. |
+| 1.1 Gemeindeamt<sup>[^28]</sup> | a. Bürgerrechtswesen, soweit der Kanton zuständig ist, b. Namensänderungen gemäss Art. 30 ZGB, c. Anordnungen gegenüber Gemeinden gestützt auf das Finanzausgleichsgesetz, d. Aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den Gemeinden, e.<sup>[^54]</sup> Unterstützung von Änderungen im Bestand von Gemeinden gemäss §§ 155–159 des Gemeindegesetzes, f.<sup>[^55]</sup> Meldewesen und Einwohnerregister, soweit der Kanton zuständig ist. |
 | 1.2 Handelsregisteramt | Ordnungsbussen gemäss Art. 943 OR. |
-| 1.3 Oberjugendanwaltschaft<sup>[^55]</sup> | a. Festlegung des Zutrittsalters zu öffentlichen Filmvorführungen gemäss § 6 Abs. 1 des Gesetzes über den Jugendschutz bei öffentlichen Filmvorführungen und Trägermedien vom 26. November 2018 (JFTG), b. Anordnung von verwaltungsrechtlichen Massnahmen gemäss § 10 Abs. 1 JFTG. |
+| 1.3 Oberjugendanwaltschaft<sup>[^56]</sup> | a. Festlegung des Zutrittsalters zu öffentlichen Filmvorführungen gemäss § 6 Abs. 1 des Gesetzes über den Jugendschutz bei öffentlichen Filmvorführungen und Trägermedien vom 26. November 2018 (JFTG), b. Anordnung von verwaltungsrechtlichen Massnahmen gemäss § 10 Abs. 1 JFTG. |
 
-## 2. Sicherheitsdirektion[^46]
+## 2. Sicherheitsdirektion[^47]
 
 | 2.1 | Kantonspolizei, Strassenverkehrsamt, Migrationsamt, Amt für Militär und Zivilschutz, Sozialamt, Sportamt | Gesamter Aufgabenbereich, unter Vorbehalt abweichender Regelungen in anderen Verordnungen |
 |---|---|---|
-| 2.2<sup>[^56]</sup> | Passbüro, Gewerbebewilligungen, Eichämter | Gesamter Aufgabenbereich, unter Vorbehalt abweichender Regelungen in anderen Verordnungen |
+| 2.2<sup>[^57]</sup> | Passbüro, Gewerbebewilligungen, Eichämter | Gesamter Aufgabenbereich, unter Vorbehalt abweichender Regelungen in anderen Verordnungen |
 
 | Verwaltungseinheit | Sachbereiche mit Entscheidungskompetenz im eigenen Namen |
 |---|---|
 
 ## 4. Volkswirtschaftsdirektion[^35]
 
-| 4.1 Amt für Wirtschaft<sup>[^49]</sup> | Gesamter Aufgabenbereich, einschliesslich Anordnungen betreffend die Erwerbstätigkeit kontrollpflichtiger Ausländerinnen und Ausländer. |
+| 4.1 Amt für Wirtschaft<sup>[^50]</sup> | Gesamter Aufgabenbereich, einschliesslich Anordnungen betreffend die Erwerbstätigkeit kontrollpflichtiger Ausländerinnen und Ausländer. |
 |---|---|
-| 4.2 Amt für Arbeit<sup>[^50]</sup> | Gesamter Aufgabenbereich. |
+| 4.2 Amt für Arbeit<sup>[^51]</sup> | Gesamter Aufgabenbereich. |
 | 4.3 Amt für Mobilität<sup>[^36]</sup> | a. Alle Aufgaben der Volkswirtschaftsdirektion beim Vollzug des Strassengesetzes, b. Alle Aufgaben der Volkswirtschaftsdirektion im Bereich Flughafen und Luftverkehr, c.<sup>[^42]</sup> Alle Aufgaben gemäss Seilbahngesetz und Personenbeförderungsgesetz, d.<sup>[^37]</sup> Alle Aufgaben der Volkswirtschaftsdirektion im Bereich des Taxi- und Limousinenwesens. |
 
-## 5. Gesundheitsdirektion[^57][^51][^32]
+## 5. Gesundheitsdirektion[^58][^52][^32]
 
 | 5.1<sup>[^35]</sup> | Veterinäramt | Gesamter Aufgabenbereich. |
 |---|---|---|
-| 5.2<sup>[^52]</sup> | Kantonales Labor | Gesamter Aufgabenbereich. |
+| 5.2<sup>[^53]</sup> | Kantonales Labor | Gesamter Aufgabenbereich. |
 | 5.3 | Kantonsapotheke | Gesamter Aufgabenbereich. |
 | 5.4<sup>[^40]</sup> | Kantonale Heilmittelkontrolle | Gesamter Aufgabenbereich. |
 | 5.5<sup>[^40]</sup> | Amt für Gesundheit | Gesamter Aufgabenbereich. |
-| 5.6–5.10<sup>[^58]</sup> |  |  |
+| 5.6–5.10<sup>[^59]</sup> |  |  |
 
-## 6. Bildungsdirektion[^59]
+## 6. Bildungsdirektion[^60]
 
 | 6.1 Hochschulamt | Anordnungen im Vollzug des Fachhochschulgesetzes. |
 |---|---|
@@ -1062,15 +1063,15 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 
 | Verwaltungseinheit | Sachbereiche mit Entscheidungskompetenz im eigenen Namen |
 |---|---|
-| 6.3 Volksschulamt | a. Anordnungen beim Vollzug des Lehrpersonalgesetzes vom 10. Mai 1999, ausgenommen Anordnungen gemäss §§ 3 Abs. 1, 10, 14 Abs. 2 und 20, b. Anordnungen beim Vollzug von § 12 des Gesetzes über die Pädagogische Hochschule Zürich vom 25. Oktober 1999, c. Bewilligungen gestützt auf § 68 des Volksschulgesetzes (VSG) vom 7. Februar 2005, d. Anordnungen im Zusammenhang mit der Aufsicht über die Privatschulen und den Privatunterricht gestützt auf § 70 VSG, e. Anerkennung von Kursen in heimatlicher Sprache und Kultur gestützt auf § 15 VSG, f. Bewilligung von Lehrerstellen an Durchgangszentren für Asylsuchende gestützt auf § 62 Abs. 3 VSG, g.<sup>[^60]</sup> Beitragsberechtigung von Spitalschulen gemäss § 62 a VSG<sup>[^61]</sup>, § 31 Abs. 4 des Mittelschulgesetzes vom 13. Juni 1999<sup>[^62]</sup> und § 36 a Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008, h.<sup>[^63]</sup> Aufsicht sowie aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den Gemeinden gestützt auf § 73 VSG, i.<sup>[^64]</sup> Anordnungen im Zusammenhang mit dem Schulort, der Kostenpflicht und der Höhe des Schulgeldes gestützt auf § 12 VSG. |
-| 6.4<sup>[^65]</sup> Amt für Jugend und Berufsberatung | Anordnungen im Aufgabenbereich des Adoptionswesens. |
+| 6.3 Volksschulamt | a. Anordnungen beim Vollzug des Lehrpersonalgesetzes vom 10. Mai 1999, ausgenommen Anordnungen gemäss §§ 3 Abs. 1, 10, 14 Abs. 2 und 20, b. Anordnungen beim Vollzug von § 12 des Gesetzes über die Pädagogische Hochschule Zürich vom 25. Oktober 1999, c. Bewilligungen gestützt auf § 68 des Volksschulgesetzes (VSG) vom 7. Februar 2005, d. Anordnungen im Zusammenhang mit der Aufsicht über die Privatschulen und den Privatunterricht gestützt auf § 70 VSG, e. Anerkennung von Kursen in heimatlicher Sprache und Kultur gestützt auf § 15 VSG, f. Bewilligung von Lehrerstellen an Durchgangszentren für Asylsuchende gestützt auf § 62 Abs. 3 VSG, g.<sup>[^61]</sup> Beitragsberechtigung von Spitalschulen gemäss § 62 a VSG<sup>[^62]</sup>, § 31 Abs. 4 des Mittelschulgesetzes vom 13. Juni 1999<sup>[^63]</sup> und § 36 a Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008, h.<sup>[^64]</sup> Aufsicht sowie aufsichtsrechtliche Anordnungen und Massnahmen gegenüber den Gemeinden gestützt auf § 73 VSG, i.<sup>[^65]</sup> Anordnungen im Zusammenhang mit dem Schulort, der Kostenpflicht und der Höhe des Schulgeldes gestützt auf § 12 VSG. |
+| 6.4<sup>[^66]</sup> Amt für Jugend und Berufsberatung | Anordnungen im Aufgabenbereich des Adoptionswesens. |
 
 ## 7. Baudirektion
 
-- 7.1 [^66][^67] Amt für Landschaft und Natur
+- 7.1 [^67][^68] Amt für Landschaft und Natur
   - a. Anordnungen im Bereich Bodenschutz,
-  - b. . . .[^68]
-  - c. . . .[^68]
+  - b. . . .[^69]
+  - c. . . .[^69]
 - 7.2 [^42] Anordnungen im Bereich Luftreinhaltung, Amt für Abfall, Wasser, Energie und Luft soweit der Kanton zuständig ist.
 
 [^1]: OS 62, 273; Begründung siehe ABl 2007, 1333.
@@ -1117,28 +1118,29 @@ Diese Verordnung tritt am 1. September 2007 in Kraft.
 [^42]: Eingefügt durch RRB vom 9. März 2016 (OS 71, 158; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
 [^43]: Fassung gemäss RRB vom 27. April 2022 (OS 77, 259; ABl 2022-05-06). In Kraft seit 1. Juli 2022.
 [^44]: Fassung gemäss RRB vom 12. Februar 2020 (OS 75, 76; ABl 2020-02-21). In Kraft seit 1. April 2020.
-[^45]: Eingefügt durch RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft seit 1. Januar 2013.
-[^46]: Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft seit 1. Januar 2013.
-[^47]: Fassung gemäss RRB vom 22. März 2017 (OS 72, 423; ABl 2017-03-31). In Kraft seit 1. Januar 2018.
-[^48]: Aufgehoben durch RRB vom 9. März 2016 (OS 71, 158; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
-[^49]: Fassung gemäss RRB vom 15. März 2023 (OS 78, 182; ABl 2023-03-17). In Kraft seit 1. Januar 2024.
-[^50]: Eingefügt durch RRB vom 15. März 2023 (OS 78, 182; ABl 2023-03-17). In Kraft seit 1. Januar 2024.
-[^51]: Fassung gemäss RRB vom 13. Juli 2011 (OS 66, 576; ABl 2011, 2065). In Kraft seit 1. Juli 2011.
-[^52]: Fassung gemäss RRB vom 10. September 2014 (OS 69, 400; ABl 2014-09-26). In Kraft seit 1. Januar 2015.
-[^53]: Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 312; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
-[^54]: Eingefügt durch RRB vom 14. Februar 2018 (OS 73, 159; ABl 2018-02-23). In Kraft seit 1. Juni 2018.
-[^55]: Eingefügt durch RRB vom 27. März 2019 (OS 74, 308; ABl 2019-04-05). In Kraft seit 1. Juli 2019.
-[^56]: Fassung gemäss RRB vom 1. Februar 2017 (OS 72, 146; ABl 2017-02-10). In Kraft seit 1. Januar 2018.
-[^57]: Fassung gemäss RRB vom 28. Oktober 2009 (OS 64, 636; ABl 2009, 2215). In Kraft seit 1. Januar 2010.
-[^58]: Aufgehoben durch RRB vom 8. September 2021 (OS 76, 452; ABl 2021-09-24). In Kraft seit 1. Januar 2022.
-[^59]: Fassung gemäss RRB vom 4. November 2009 (OS 64, 651; ABl 2009, 2266). In Kraft seit 1. Januar 2010.
-[^60]: Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 594; ABl 2021-10-29). In Kraft seit 1. Januar 2022.
-[^61]: LS 412.100.
-[^62]: LS 413.21.
-[^63]: Eingefügt durch RRB vom 6. Juni 2018 (OS 73, 295; ABl 2018-06-15). In Kraft seit 1. August 2018.
-[^64]: Eingefügt durch RRB vom 28. November 2018 (OS 74, 90; ABl 2018-12-07). In Kraft seit 1. März 2019.
-[^65]: Fassung gemäss RRB vom 28. November 2018 (OS 74, 90; ABl 2018-12-07). In Kraft seit 1. März 2019.
-[^66]: Aufgehoben durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft seit 1. August 2011.
-[^67]: Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 392; ABl 2012-07-20). In Kraft seit 1. November 2012.
-[^68]: Aufgehoben durch RRB vom 23. Oktober 2019 (OS 74, 592; ABl 2019-11-01). In Kraft seit 1. Januar 2020.
-[^69]: Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft seit 1. Juli 2010.
+[^45]: Eingefügt durch RRB vom 9. Juli 2025 (OS 80, 250; ABl 2025-08-22). In Kraft seit 1. Januar 2026.
+[^46]: Eingefügt durch RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft seit 1. Januar 2013.
+[^47]: Fassung gemäss RRB vom 2. Mai 2012 (OS 67, 491; ABl 2012, 1012). In Kraft seit 1. Januar 2013.
+[^48]: Fassung gemäss RRB vom 22. März 2017 (OS 72, 423; ABl 2017-03-31). In Kraft seit 1. Januar 2018.
+[^49]: Aufgehoben durch RRB vom 9. März 2016 (OS 71, 158; ABl 2016-03-18). In Kraft seit 1. Juli 2016.
+[^50]: Fassung gemäss RRB vom 15. März 2023 (OS 78, 182; ABl 2023-03-17). In Kraft seit 1. Januar 2024.
+[^51]: Eingefügt durch RRB vom 15. März 2023 (OS 78, 182; ABl 2023-03-17). In Kraft seit 1. Januar 2024.
+[^52]: Fassung gemäss RRB vom 13. Juli 2011 (OS 66, 576; ABl 2011, 2065). In Kraft seit 1. Juli 2011.
+[^53]: Fassung gemäss RRB vom 10. September 2014 (OS 69, 400; ABl 2014-09-26). In Kraft seit 1. Januar 2015.
+[^54]: Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 312; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
+[^55]: Eingefügt durch RRB vom 14. Februar 2018 (OS 73, 159; ABl 2018-02-23). In Kraft seit 1. Juni 2018.
+[^56]: Eingefügt durch RRB vom 27. März 2019 (OS 74, 308; ABl 2019-04-05). In Kraft seit 1. Juli 2019.
+[^57]: Fassung gemäss RRB vom 1. Februar 2017 (OS 72, 146; ABl 2017-02-10). In Kraft seit 1. Januar 2018.
+[^58]: Fassung gemäss RRB vom 28. Oktober 2009 (OS 64, 636; ABl 2009, 2215). In Kraft seit 1. Januar 2010.
+[^59]: Aufgehoben durch RRB vom 8. September 2021 (OS 76, 452; ABl 2021-09-24). In Kraft seit 1. Januar 2022.
+[^60]: Fassung gemäss RRB vom 4. November 2009 (OS 64, 651; ABl 2009, 2266). In Kraft seit 1. Januar 2010.
+[^61]: Fassung gemäss RRB vom 6. Oktober 2021 (OS 76, 594; ABl 2021-10-29). In Kraft seit 1. Januar 2022.
+[^62]: LS 412.100.
+[^63]: LS 413.21.
+[^64]: Eingefügt durch RRB vom 6. Juni 2018 (OS 73, 295; ABl 2018-06-15). In Kraft seit 1. August 2018.
+[^65]: Eingefügt durch RRB vom 28. November 2018 (OS 74, 90; ABl 2018-12-07). In Kraft seit 1. März 2019.
+[^66]: Fassung gemäss RRB vom 28. November 2018 (OS 74, 90; ABl 2018-12-07). In Kraft seit 1. März 2019.
+[^67]: Aufgehoben durch RRB vom 4. Mai 2011 (OS 66, 425; ABl 2011, 1507). In Kraft seit 1. August 2011.
+[^68]: Eingefügt durch RRB vom 11. Juli 2012 (OS 67, 392; ABl 2012-07-20). In Kraft seit 1. November 2012.
+[^69]: Aufgehoben durch RRB vom 23. Oktober 2019 (OS 74, 592; ABl 2019-11-01). In Kraft seit 1. Januar 2020.
+[^70]: Eingefügt durch RRB vom 2. Juni 2010 (OS 65, 366; ABl 2010, 1248). In Kraft seit 1. Juli 2010.
