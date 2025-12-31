@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.113"
 title: "Direktionsverordnung über die Spitalversorgung"
 lang: "de"
-version: "2025-03-01"
-source: "https://www.lexfind.ch/tolv/253889/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257035/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33706"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Direktionsverordnung
 über die Spitalversorgung (SpVDV)
-vom 23.11.2021 (Stand 01.03.2025)
+vom 23.11.2021 (Stand 01.01.2026)
 
 Der Direktor der Gesundheits-, Sozial- und Integrationsdirektion des Kantons
 Bern
@@ -35,7 +35,7 @@ c * die Art, den Umfang und den Zeitpunkt der Datenlieferung der Leistungserbrin
 d * die unterversorgten Fachrichtungen im Rahmen der ärztlichen Weiterbildung.
 Art. 2 Genormter Betriebsaufwand im Rettungswesen
 1
-Der genormte Betriebsaufwand beträgt 1'714'969 Franken pro Jahr und Rettungsteam. *
+Der genormte Betriebsaufwand beträgt 1'759'301 Franken pro Jahr und Rettungsteam. *
 2
 
 Allfällige Abgeltungen für Leistungen im Rahmen des kantonalen Bevölkerungsschutz- und Zivilschutzgesetzes vom 19. März 2014 (KBZG) 2) sind im Betrag nach Absatz 1 nicht enthalten.
@@ -119,6 +119,7 @@ Beschluss
 06.12.2022
 06.12.2022
 09.12.2024
+03.12.2025
 
 Inkrafttreten
 01.01.2022
@@ -129,6 +130,7 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.03.2025
+01.01.2026
 
 Element
 Erlass
@@ -139,6 +141,7 @@ Art. 2 Abs. 1
 Art. 4a
 Anhang 5
 Anhang 5
+Art. 2 Abs. 1
 
 Änderung
 Erstfassung
@@ -149,6 +152,7 @@ geändert
 eingefügt
 Inhalt geändert
 Inhalt geändert
+geändert
 
 BAG-Fundstelle
 21-126
@@ -159,6 +163,7 @@ BAG-Fundstelle
 22-116
 22-116
 25-007
+25-117
 
 812.113
 
@@ -171,6 +176,7 @@ Ingress
 Art. 1 Abs. 1, c
 Art. 1 Abs. 1, d
 Art. 2 Abs. 1
+Art. 2 Abs. 1
 Art. 4a
 Anhang 5
 Anhang 5
@@ -181,6 +187,7 @@ Beschluss
 06.12.2022
 06.12.2022
 06.12.2022
+03.12.2025
 06.12.2022
 06.12.2022
 09.12.2024
@@ -191,6 +198,7 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2026
 01.01.2023
 01.01.2023
 01.03.2025
@@ -200,6 +208,7 @@ Erstfassung
 geändert
 geändert
 eingefügt
+geändert
 geändert
 eingefügt
 Inhalt geändert
@@ -211,6 +220,7 @@ BAG-Fundstelle
 22-116
 22-116
 22-116
+25-117
 22-116
 22-116
 25-007
