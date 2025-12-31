@@ -4,8 +4,8 @@ sr: "412.101.221.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/436"
 title: "Ordinanza della SEFRI del 5 luglio 2019 sulla formazione professionale di base Assistente dentale con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/436/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2019-436-20240401-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/436/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2019-436-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Assistente dentale <br>con attestato federale di capacità (AFC)
 
-del 5 luglio 2019 (Stato 1° aprile 2024)
+del 5 luglio 2019 (Stato 1° gennaio 2026)
 
 | 86916 | Assistente dentale AFC Dentalassistentin EFZ / Dentalassistent EFZ Assistante dentaire CFC / Assistant dentaire CFC |
 |---|---|
@@ -128,7 +128,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 | Insegnamento | 1° anno | 2° anno | 3° anno | Totale |
 |---|---|---|---|---|
-| a. Conoscenze professionali | [tab] | [tab] | [tab] | [tab] |
+| a. Conoscenze professionali |  |  |  |  |
 | – svolgimento dei processi di trattamento generali;assistenza durante i trattamenti speciali | 90 | 70 | 80 | 240 |
 | – applicazione delle norme e delle misure igieniche;esecuzione di lavori di manutenzione | 50 |  | 20 | 70 |
 | – esecuzione della diagnostica per immagini |  | 40 | 20 | 60 |
@@ -140,7 +140,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -165,7 +165,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -176,7 +176,7 @@ Il piano di formazione:
   - 1. il profilo professionale,
   - 2. la tabella delle competenze operative e dei relativi campi,
   - 3. il livello richiesto per la professione;
-- b. precisa i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente; precisa anche i requisiti relativi alla formazione in radioprotezione che devono soddisfare le persone nel settore della medicina di cui all’articolo 182 capoverso 1 lettera l dell’ordinanza del 26 aprile 2017[^8] sulla radioprotezione nonché, in caso di utilizzo di radiazioni ionizzanti, i contenuti formativi secondo l’allegato 2 tabelle 2–4 dell’ordinanza del 26 aprile 2017[^9] sulla formazione in radioprotezione;
+- b. precisa i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente; precisa anche i requisiti relativi alla formazione in radioprotezione che devono soddisfare le persone nel settore della medicina di cui all’articolo 182 capoverso 1 lettera l dell’ordinanza del 26 aprile 2017[^9] sulla radioprotezione nonché, in caso di utilizzo di radiazioni ionizzanti, i contenuti formativi secondo l’allegato 2 tabelle 2–4 dell’ordinanza del 26 aprile 2017[^10] sulla formazione in radioprotezione;
 - c. determina quali competenze operative sono trasmesse e apprese in ciascun luogo di formazione.
 
 <sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti.
@@ -295,7 +295,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1 | Esecuzione della diagnostica per immagini | pratico | 30 min. | 70 % |
 | 2 | Esecuzione della diagnostica per immagini | scritto | 30 min. | 30 % |
 
-- d. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- d. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^12].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -403,7 +403,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 20 agosto 2009[^11] sulla formazione professionale di base Assistente dentale con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 20 agosto 2009[^13] sulla formazione professionale di base Assistente dentale con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -423,8 +423,10 @@ La presente ordinanza entra in vigore il 1° gennaio 2020.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano del 5 luglio 2019 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^8]: RS 814.501
-[^9]: RS 814.501.261
-[^10]: RS 412.101.241
-[^11]: [RU 2009 5197; 2017 7331 n. I 80, II 80]
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Il piano del 5 luglio 2019 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: RS 814.501
+[^10]: RS 814.501.261
+[^11]: RS 412.101.241
+[^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^13]: [RU 2009 5197; 2017 7331 cifra I n. 80, cifra II n. 80]
