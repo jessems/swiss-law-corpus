@@ -4,14 +4,16 @@ sr: "412.101.221.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/527"
 title: "Ordonnance du SEFRI du 31 mai 2010 sur la formation professionnelle initiale de couturière d'intérieur/couturier d'intérieur avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/527/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-527-20130101-fr-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/527/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-527-20260101-fr-xml.xml"
 format: "akn"
 ---
 
+412.101.221.31
+
 Ordonnance du SEFRI<sup>[^1]</sup> <br>sur la formation professionnelle initiale <br>de couturière d’intérieur/couturier d’intérieur avec <br>attestation fédérale de formation professionnelle (AFP)[^2]*
 
-du 31 mai 2010 (État le 1<sup>er</sup> janvier 2013)
+du 31 mai 2010 (État le 1<sup>er</sup> janvier 2026)
 
 | 28503 | Couturière d’intérieur AFP/Couturier d’intérieur AFP Dekorationsnäherin EBA/Dekorationsnäher EBA Cucitrice d’interni CFP/Cucitore d’interni CFP |
 |---|---|
@@ -124,7 +126,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^5] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -201,7 +203,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 12 à 16 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 2 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 30 minutes au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^7] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -304,5 +306,7 @@ La commission est chargée des tâches suivantes:
 [^2]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^3]: RS 412.10
 [^4]: RS 412.101
-[^5]: RS 412.101.241
+[^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
 [^6]: RS 412.101.241
+[^7]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^8]: RS 412.101.241

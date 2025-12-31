@@ -4,8 +4,8 @@ sr: "412.101.221.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/527"
 title: "Verordnung des SBFI vom 31. Mai 2010 über die berufliche Grundbildung Dekorationsnäherin/Dekorationsnäher mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/527/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2010-527-20130101-de-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/527/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2010-527-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<sup>[^1]</sup> <br>über die berufliche Grundbildung <br>Dekorationsnäherin/Dekorationsnäher <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 31. Mai 2010 (Stand am 1. Januar 2013)
+vom 31. Mai 2010 (Stand am 1. Januar 2026)
 
 | 28503 | Dekorationsnäherin EBA/Dekorationsnäher EBA Couturière d’intérieur AFP/Couturier d’intérieur AFP Cucitrice d’interni CFP/Cucitore d’interni CFP |
 |---|---|
@@ -126,7 +126,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^4] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^5].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
 
@@ -203,7 +203,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 12 bis 16 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 2 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 30 Minuten.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^5] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -306,4 +306,6 @@ Die Kommission hat folgende Aufgaben:
 [^2]: SR 412.10
 [^3]: SR 412.101
 [^4]: SR 412.101.241
-[^5]: SR 412.101.241
+[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^6]: SR 412.101.241
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
