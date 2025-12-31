@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.106"
 title: "Beschluss über den ratenweisen Bezug der Kantons- und Gemeindesteuern"
 lang: "de"
-version: "2009-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/642.106/versions/1918/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/642.106/versions/3545/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18870"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>über den ratenweisen Bezug der Kantons- und Gemeindesteuern
 
-vom 26.08.1992 (Stand 01.01.2009)
+vom 26.08.1992 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -78,9 +78,9 @@ beschliesst:
 
 ###### Art. 9 \*
 
-<sup>1</sup> Auf den Raten der Kantonssteuer der natürlichen Personen wird eine Verrechnungssteuer angenommen, die mit der erste Rate und ein allfälliger Überschuss mit den nachfolgenden Raten verrechnet wird.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die ermittelte Verrechnungssteuer wird auf 80 Prozent der letzten, zurückerstatteten Verrechnungssteuer festgesetzt, unter Ausschluss der ausserordentlichen Einkünfte belastenden Steuer.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die definitive Anrechnung der Verrechnungssteuer erfolgt bei der Schlussabrechnung.
 
@@ -112,6 +112,8 @@ CSW RO/AGS 1992 f 357 | d 375
 | 20.02.2008 | 01.01.2008 | Art. 9 | totalrevidiert | BO/Abl. 22/2008 |
 | 14.01.2009 | 01.01.2009 | Art. 2 Abs. 1 | geändert | BO/Abl. 18/2009 |
 | 14.01.2009 | 01.01.2009 | Art. 2 Abs. 2 | geändert | BO/Abl. 18/2009 |
+| 26.11.2025 | 01.01.2026 | Art. 9 Abs. 1 | aufgehoben | RO/AGS 2025-120 |
+| 26.11.2025 | 01.01.2026 | Art. 9 Abs. 2 | aufgehoben | RO/AGS 2025-120 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -129,3 +131,5 @@ CSW RO/AGS 1992 f 357 | d 375
 | Art. 5 | 18.12.2002 | 01.01.2003 | totalrevidiert | RO/AGS 2003 f 231 \| d 239 |
 | Art. 9 | 18.12.2002 | 01.01.2003 | totalrevidiert | RO/AGS 2003 f 231 \| d 239 |
 | Art. 9 | 20.02.2008 | 01.01.2008 | totalrevidiert | BO/Abl. 22/2008 |
+| Art. 9 Abs. 1 | 26.11.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-120 |
+| Art. 9 Abs. 2 | 26.11.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-120 |
