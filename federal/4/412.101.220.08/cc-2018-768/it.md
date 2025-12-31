@@ -4,8 +4,8 @@ sr: "412.101.220.08"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/768"
 title: "Ordinanza della SEFRI del 6 novembre 2018 sulla formazione professionale di base Addetta di ristorazione/Addetto di ristorazione con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/768/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2018-768-20240401-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/768/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2018-768-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Addetta di ristorazione / Addetto di ristorazione <br>con certificato federale di formazione pratica (CFP)
 
-del 6 novembre 2018 (Stato 1° aprile 2024)
+del 6 novembre 2018 (Stato 1° gennaio 2026)
 
 | 79024 | Addetta di ristorazione CFP / <br>Addetto di ristorazione CFP Restaurantangestellte EBA / <br>Restaurantangestellter EBA Employée en restauration AFP / <br>Employé en restauration AFP |
 |---|---|
@@ -128,7 +128,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.[^7]
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -154,7 +154,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione<sup>[^7]</sup> della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione<sup>[^8]</sup> della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -182,17 +182,19 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 - d. titolo della formazione professionale superiore in ambito pertinente;
 - e. diploma di scuola universitaria in ambito pertinente e almeno tre anni di esperienza professionale nel campo d’insegnamento.
 
-###### Art. 11 Numero massimo di persone in formazione in azienda
+###### Art. 11[^9] Numero massimo di persone in formazione in azienda
 
-<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
+<sup>1</sup> Nelle aziende che impiegano un formatore all’80 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
-<sup>2</sup> Per ogni altro specialista impiegato al 100 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+<sup>2</sup> Per ogni altro specialista impiegato all’80 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
 
 <sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità, di un certificato federale di formazione pratica o di una qualifica equivalente nel campo della persona in formazione.
 
 <sup>4</sup> Nelle aziende che possono impiegare soltanto una persona in formazione una seconda persona può iniziare il tirocinio quando la prima inizia l’ultimo anno della formazione professionale di base.
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare un numero maggiore di persone in formazione nelle aziende che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
+
+<sup>6</sup> L’azienda pianifica gli orari lavorativi dei formatori e degli specialisti affinché, durante la pratica professionale, la persona in formazione possa essere seguita da un formatore o da uno specialista.
 
 # Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni
 
@@ -255,20 +257,10 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 |---|---|---|
 | 1 | Svolgimento di attività legate alla ristorazione | 20 % |
 | 2 | Organizzazione del servizio bevande Organizzazione del servizio di ristorazione | 50 % |
-| 3 | Attuazione dei processi economico-aziendali e orientati alla vendita[^8] Garanzia dei processi logistici e del mantenimento del valore | 30 % |
+| 3 | Attuazione dei processi economico-aziendali e orientati alla vendita Garanzia dei processi logistici e del mantenimento del valore | 30 % |
 
-- b.
-  «conoscenze professionali», della durata di due ore; vale quanto segue:
-  - 1. l’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base,
-  - 2. il campo di qualificazione è valutato con un esame scritto e comprende i campi di competenze operative sottoelencati, con la durata e le ponderazioni seguenti:
-
-| Voce | Campi di competenze operative | Durata | Ponderazione |
-|---|---|---|---|
-| 1 | Svolgimento di attività legate alla ristorazione | 20 min. | 20 % |
-| 2 | Organizzazione del servizio bevande Organizzazione del servizio di ristorazione | 80 min. | 60 % |
-| 3 | Attuazione dei processi economico-aziendali e orientati alla vendita Garanzia dei processi logistici e del mantenimento del valore | 20 min. | 20 % |
-
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b.[^10] ...
+- c.[^11] «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^12] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -285,10 +277,9 @@ La procedura di qualificazione con esame finale è superata se:
 
 La nota complessiva è data dalla media, arrotondata a un decimale, della somma delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata relativa all’insegnamento delle conoscenze professionali; vale la seguente ponderazione:
 
-- a. lavoro pratico: 40 per cento;
-- b. conoscenze professionali: 20 per cento;
-- c. cultura generale: 20 per cento;
-- d. nota relativa all’insegnamento delle conoscenze professionali: 20 per cento.
+- a. lavoro pratico: 50 per cento;
+- b. cultura generale: 20 per cento;
+- c. nota relativa all’insegnamento delle conoscenze professionali: 30 per cento.[^13]
 
 <sup>3</sup> Per nota relativa all’insegnamento delle conoscenze professionali si intende la media arrotondata al punto o al mezzo punto della somma delle quattro note delle pagelle semestrali.
 
@@ -308,9 +299,8 @@ La nota complessiva è data dalla media, arrotondata a un decimale, della somma 
 
 In questo caso, per il calcolo della nota complessiva valgono le note sottoelencate con la seguente ponderazione:
 
-- a. lavoro pratico: 60 per cento;
-- b. conoscenze professionali: 20 per cento;
-- c. cultura generale: 20 per cento.
+- a. lavoro pratico: 80 per cento;
+- b. cultura generale: 20 per cento.[^14]
 
 # Sezione 9: Attestazioni e titolo
 
@@ -371,15 +361,17 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 7 dicembre 2004<sup>[^10]</sup> sulla formazione professionale di base Addetta di ristorazione / Addetto di ristorazione con certificato federale di formazione pratica (CFP) è abrogata.
+L’ordinanza della SEFRI del 7 dicembre 2004<sup>[^15]</sup> sulla formazione professionale di base Addetta di ristorazione / Addetto di ristorazione con certificato federale di formazione pratica (CFP) è abrogata.
 
-###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
+###### Art. 26[^16] Disposizioni transitorie della modifica del 7 novembre 2025 e prima applicazione di singole disposizioni
 
-<sup>1</sup> Le persone che hanno iniziato la formazione di addetto di ristorazione prima dell’entrata in vigore della presente ordinanza la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2022.
+<sup>1</sup> Gli articoli 18 capoverso 1 lettera b, 19 capoverso 2 e 21 capoverso 2 della modifica del 7 novembre 2025 si applicano dal 1° gennaio 2028.
 
-<sup>2</sup> I candidati che ripetono la procedura di qualificazione con esame finale per addetto di ristorazione entro il 31 dicembre 2022 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.
+<sup>2</sup> Le persone che hanno iniziato la formazione di addetto di ristorazione CFP prima dell’entrata in vigore della modifica del 7 novembre 2025 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2029.
 
-<sup>3</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 16−22) si applicano dal 1° gennaio 2021.
+<sup>3</sup> Le persone che, dopo l’entrata in vigore della modifica del 7 novembre 2025, iniziano una formazione abbreviata che si conclude anteriormente alla prima applicazione degli articoli 18 capoverso 1 lettera b, 19 capoverso 2 e 21 capoverso 2, la svolgono e la portano a termine secondo il diritto anteriore, al massimo però entro il 31 dicembre 2029.
+
+<sup>4</sup> I candidati che hanno portato a termine la procedura di qualificazione con esame finale per addetto di ristorazione CFP in base al diritto anteriore e che la ripetono entro il 31 dicembre 2029 sono valutati in base al diritto anteriore.
 
 ###### Art. 27 Entrata in vigore
 
@@ -391,7 +383,13 @@ La presente ordinanza entra in vigore il 1° gennaio 2019.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano del 6 novembre 2018 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^8]: La correzione del 9 lug. 2019 concerne soltanto il testo tedesco (RU 2019 2111).
-[^9]: RS 412.101.241
-[^10]: [RU 2005 1039; 2017 7331 I 5, II 5]
+[^7]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 733).
+[^8]: Il piano del 6 nov. 2018 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^9]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 733).
+[^10]: Abrogata dalla cifra I dell’O della SEFRI del 7 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 733).
+[^11]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 733).
+[^12]: RS 412.101.241
+[^13]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 733).
+[^14]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 733).
+[^15]: [RU 2005 1039; 2017 7331 I n. 5, II n. 5]
+[^16]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 733).
