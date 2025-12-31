@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.16"
 title: "Verordnung über das Schulgeld und die Einschreibegebühr an den Schulen der Sekundarstufe 2"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.16/versions/7291/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.16/versions/8349/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6178"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Schulgeld und die Einschreibegebühr an den Schulen der Sekundarstufe 2
 
-vom 27.06.1995 (Fassung in Kraft getreten am 01.02.2022)
+vom 27.06.1995 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -37,9 +37,9 @@ beschliesst:
 
 ###### Art. 2 Schulgeld – Eltern mit Wohnsitz im Kanton
 
-<sup>1</sup> Für die Schülerinnen und Schüler, die diese Schulen besuchen und deren Eltern im Kanton Freiburg wohnhaft sind, beträgt das Schulgeld 375 Franken im Jahr oder 1200 Franken für den Vorbereitungskurs auf die Ergänzungsprüfung für die Zulassung zu den universitären Hochschulen.
+<sup>1</sup> Für die Schülerinnen und Schüler, welche die vorher genannten Schulen besuchen und deren Eltern im Kanton Freiburg wohnhaft sind, beträgt das Schulgeld 400 Franken im Jahr oder 1200 Franken für den Vorbereitungskurs für die Ergänzungsprüfung für die Zulassung zu den universitären Hochschulen.
 
-<sup>2</sup> Für Schülerinnen und Schülern, deren Eltern im Kanton Freiburg wohnhaft sind und die mit Kostengutsprache der Direktion für Bildung und kulturelle Angelegenheiten eine ausserkantonale Schule besuchen, wird ein jährliches Schulgeld von 375 Franken für Bildungsgänge der Sekundarstufe 2 und von 1200 Franken für Passerellen-Lehrgänge zwischen Sekundarstufe 2 und Tertiärstufe erhoben.
+<sup>2</sup> Für Schülerinnen und Schülern, deren Eltern im Kanton Freiburg wohnhaft sind und die mit Kostengutsprache der Direktion für Bildung und kulturelle Angelegenheiten eine ausserkantonale Schule besuchen, wird ein jährliches Schulgeld von 400 Franken für Bildungsgänge der Sekundarstufe 2 und von 1200 Franken für Passerellen zwischen Sekundarstufe 2 und Tertiärstufe erhoben.
 
 ###### Art. 3 Schulgeld – Eltern mit Wohnsitz in einem Abkommenskanton
 
@@ -119,6 +119,8 @@ BL/AGS 1995 f 263 / d 264
 | 04.03.2022 | Art. 1 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 2 Abs. 2 | geändert | 01.02.2022 | 2022_026 |
 | 04.03.2022 | Art. 7 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
+| 15.12.2025 | Art. 2 Abs. 1 | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 Abs. 2 | geändert | 01.01.2026 | 2025_109 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -137,8 +139,10 @@ BL/AGS 1995 f 263 / d 264
 | Art. 2 | geändert | 08.06.2010 | 01.06.2010 | 2010_065 |
 | Art. 2 | geändert | 13.12.2011 | 01.04.2012 | 2011_141 |
 | Art. 2 | geändert | 27.08.2013 | 01.01.2014 | 2013_067 |
+| Art. 2 Abs. 1 | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 2 Abs. 2 | eingefügt | 15.01.2019 | 01.01.2019 | 2019_001 |
 | Art. 2 Abs. 2 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 2 Abs. 2 | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 3 | geändert | 30.09.2003 | 01.09.2004 | 2003_120 |
 | Art. 3 | geändert | 08.06.2010 | 01.06.2010 | 2010_065 |
 | Art. 4 | geändert | 30.09.2003 | 01.09.2004 | 2003_120 |
