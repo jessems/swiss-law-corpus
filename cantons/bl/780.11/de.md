@@ -3,21 +3,22 @@ jurisdiction: "BL"
 number: "780.11"
 title: "Verordnung über den Umweltschutz"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/252362/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/259777/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3590"
 format: "pdf"
 ---
 
-1
-
 780.11
+
+1
 
 Verordnung
 über den Umweltschutz (USV)
-Vom 24. Dezember 1991 (Stand 1. Mai 2019)
+Vom 24. Dezember 1991 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Abs. 2 der Kantonsverfassung1),
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und das Umweltschutzgesetz Basel-Landschaft vom 27. Februar 19912) *
 beschliesst:
 
 1 Zweck und Geltungsbereich
@@ -25,7 +26,7 @@ beschliesst:
 1
 Diese Verordnung will den Vollzug des eidgenössischen und kantonalen Umweltschutzrechts sicherstellen.
 2
-Sie gilt für alle Bereiche, die vom Umweltschutzgesetz Basel-Landschaft2) geregelt werden.
+Sie gilt für alle Bereiche, die vom Umweltschutzgesetz Basel-Landschaft3) geregelt werden.
 
 2 Katastrophenschutz
 § 2
@@ -35,13 +36,19 @@ Das Verzeichnis der Gefahrenquellen (Risikokataster) wird vom Amt für Umweltsch
 2
 Die Inhaberinnen und Inhaber von gefährlichen Anlagen und Lagern müssen
 dem Amt für Umweltschutz und Energie alle Angaben liefern, die nach der
-Störfallverordnung (StFV) vom 27. Februar 19913) für einen Kurzbericht erforderlich sind. *
+Störfallverordnung (StFV) vom 27. Februar 19914) für einen Kurzbericht erforderlich sind. *
 3
 Wenn nötig, kann das Amt für Umweltschutz und Energie zusätzliche Angaben verlangen. *
 
-1) SGS 100
-2) SGS 780
-3) SR 814.012
+1)
+2)
+3)
+4)
+
+SGS 100
+SGS 780
+SGS 780
+SR 814.012
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -70,11 +77,12 @@ der Risikoermittlung sowie den Kontrollbericht, soweit darin keine Geschäftsund
 § 4
 Allgemeines
 1
-Die Liste der Anlagen, die dem Lufthygieneamt vor der 1. Inbetriebnahme und
-bei wesentlichen Änderungen gemeldet werden müssen, ist in Anhang 1 enthalten.
+Die Liste der Anlagen, die dem Amt für Umweltschutz und Energie vor der
+1. Inbetriebnahme und bei wesentlichen Änderungen gemeldet werden müssen, ist in Anhang 1 enthalten. *
 2
 Die Meldepflicht gilt als erfüllt, wenn eine Anlage oder ein Verfahren bereits in
-einem Bewilligungsverfahren einer anderen kantonalen Behörde gemeldet worden ist. In diesen Fällen stellt die Bewilligungsbehörde die Unterlagen dem Lufthygieneamt zu.
+einem Bewilligungsverfahren einer anderen kantonalen Behörde gemeldet worden ist. In diesen Fällen stellt die Bewilligungsbehörde die Unterlagen dem Amt
+für Umweltschutz und Energie zu. *
 § 5
 Wesentliche Änderungen
 1
@@ -87,13 +95,14 @@ verursachen würde.
 § 6
 Neue und geänderte Verfahren
 1
-Neue bzw. geänderte Verfahren müssen dem Lufthygieneamt gemeldet werden, wenn nach der Abluft-Reinigung:
+Neue bzw. geänderte Verfahren müssen dem Amt für Umweltschutz und
+Energie gemeldet werden, wenn nach der Abluft-Reinigung: *
 a.
 Stoffe einer anderen Ziffer nach Anhang 1 der Luftreinhalte-Verordnung
-vom 16. Dezember 19854) emittiert werden (z. B. Stoffe der Ziffer 8
+vom 16. Dezember 19855) emittiert werden (z. B. Stoffe der Ziffer 8
 «krebserzeugende Stoffe» zusätzlich zu oder anstatt Stoffen der Ziffer 5
 «anorganische, vorwiegend staubförmige Stoffe»);
-4) SR 814.318.142.1
+5) SR 814.318.142.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -116,8 +125,9 @@ c.
 3.2 Feuerungskontrollen (§ 8 USG BL)
 § 7
 1
-Das Lufthygieneamt ist zuständig für die Kontrolle der Öl- und Gasfeuerungsanlagen mit einer Feuerungswärmeleistung über 1 MW und der Holzfeuerungsanlagen mit einer Feuerungswärmeleistung über 70 kW. Es kann dazu Private
-beiziehen.
+Das Amt für Umweltschutz und Energie ist zuständig für die Kontrolle der Ölund Gasfeuerungsanlagen mit einer Feuerungswärmeleistung über 1 MW und
+der Holzfeuerungsanlagen mit einer Feuerungswärmeleistung über 70 kW. Es
+kann dazu Private beiziehen. *
 2
 Die Durchführung der Kontrollmessungen richtet sich nach den eidgenössischen Empfehlungen.
 3.3 Schadstoffarme Heizungsanlagen (§ 9 Abs. 3 USG BL)
@@ -146,9 +156,9 @@ Emissionsgutschriften
 1
 Emissionsgutschriften können erteilt werden für Anlagen, welche die Emissionsbegrenzungen für Stickoxide oder flüchtige organische Stoffe gemäss der
 Verordnung über die Verschärfung von Emissionsbegrenzungen für stationäre
-Anlagen vom 14. August 19905) um mehr als 10 % unterschreiten.
+Anlagen vom 14. August 19906) um mehr als 10 % unterschreiten.
 
-5) SGS 786.14
+6) SGS 786.14
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -161,44 +171,47 @@ GS 30.805
 § 10
 Optionen für Emissionsgutschriften
 1
-Wer bei der Planung einer neuen Anlage oder der Änderung einer bestehenden Anlage feststellt, dass er die verschärften Emissionsbegrenzungen erheblich unterschreiten wird, kann vom Lufthygieneamt eine Option für eine Emissionsgutschrift verlangen.
+Wer bei der Planung einer neuen Anlage oder der Änderung einer bestehenden Anlage feststellt, dass sie die verschärften Emissionsbegrenzungen erheblich unterschreiten wird, kann vom Amt für Umweltschutz und Energie eine Option für eine Emissionsgutschrift verlangen. *
 2
 In der Option wird festgehalten, dass die Anlage voraussichtlich eine Emissionsgutschrift im angegebenen Umfang erhalten wird, falls sie die erwarteten
 Emissionswerte einhält.
 § 11
 Erteilung von Emissionsgutschriften
 1
-Das Lufthygieneamt erteilt die Emissionsgutschriften auf Antrag der AnlagenInhaberinnen oder -Inhaber, nachdem durch Messungen erwiesen ist, dass die
-Anlage die Emissionsgrenzwerte im nötigen Ausmass unterschreitet.
+Das Amt für Umweltschutz und Energie erteilt die Emissionsgutschriften auf
+Antrag der Anlagen-Inhaberinnen oder -Inhaber, nachdem durch Messungen
+erwiesen ist, dass die Anlage die Emissionsgrenzwerte im nötigen Ausmass
+unterschreitet. *
 2
 Die Emissionsgutschriften betragen 80 % der über die Limite von 10 % hinausgehenden Grenzwert-Unterschreitung.
 3
-Das Lufthygieneamt berechnet die Emissionsgutschriften entsprechend den
-gemessenen Emissionskonzentrationen, dem Volumenstrom und der durchschnittlichen jährlichen Betriebsdauer der Anlage.
+Das Amt für Umweltschutz und Energie berechnet die Emissionsgutschriften
+entsprechend den gemessenen Emissionskonzentrationen, dem Volumenstrom und der durchschnittlichen jährlichen Betriebsdauer der Anlage. *
 4
 Emissionsgutschriften für weniger als 200 kg Stickoxide bzw. für weniger als
 500 kg flüchtige organische Stoffe werden nicht ausgestellt.
 5
-Mit der Erteilung der Gutschrift legt das Lufthygieneamt für die betroffene Anlage eine neue Emissionsbegrenzung fest.
+Mit der Erteilung der Gutschrift legt das Amt für Umweltschutz und Energie für
+die betroffene Anlage eine neue Emissionsbegrenzung fest. *
 § 12
 Einsatz von Emissionsgutschriften
 1
-Wer eine Emissionsgutschrift einsetzen will, muss dies dem Lufthygieneamt
-spätestens dann melden, wenn er das Gesuch (Baugesuch, Einrichtungsbegehren) für die neue Anlage einreicht oder einen Sanierungsvorschlag unterbreitet.
+Wer eine Emissionsgutschrift einsetzen will, muss dies dem Amt für Umweltschutz und Energie spätestens dann melden, wenn das Gesuch (Baugesuch,
+Einrichtungsbegehren) für die neue Anlage eingereicht oder ein Sanierungsvorschlag unterbreitet wird. *
 2
-Das Lufthygieneamt berechnet die zulässige Emissionskonzentration aufgrund der Höhe der vorgelegten Emissionsgutschrift sowie des Volumenstroms
-und der durchschnittlichen jährlichen Betriebsdauer der geplanten bzw. geänderten Anlage.
+Das Amt für Umweltschutz und Energie berechnet die zulässige Emissionskonzentration aufgrund der Höhe der vorgelegten Emissionsgutschrift sowie
+des Volumenstroms und der durchschnittlichen jährlichen Betriebsdauer der
+geplanten bzw. geänderten Anlage. *
 § 13
 Emissionsverbund
 1
 Ein Emissionsverbund kann mit Anlagen gebildet werden, für welche die
 Emissionsbegrenzungen gemäss der Verordnung über die Verschärfung von
-Emissionsbegrenzungen für stationäre Anlagen vom 14. August 19906) gelten.
+Emissionsbegrenzungen für stationäre Anlagen vom 14. August 19907) gelten.
 2
 Emissionsverbünde können gebildet werden für Anlagen, welche Stickoxide
 ausstossen, oder für Anlagen, welche flüchtige organische Stoffe ausstossen.
-
-6) SGS 786.14
+7) SGS 786.14
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -211,33 +224,36 @@ GS 30.805
 § 14
 Optionen für Emissionsverbünde
 1
-Wer beabsichtigt, einen Emissionsverbund zu bilden, kann dafür vom Lufthygieneamt eine Option verlangen.
+Wer beabsichtigt, einen Emissionsverbund zu bilden, kann dafür vom Amt für
+Umweltschutz und Energie eine Option verlangen. *
 2
 In der Option wird festgehalten, welche Anlagen voraussichtlich im Emissionsverbund zugelassen werden, falls sie die erwarteten Emissionswerte einhalten.
 § 15
 Zustimmung zu Emissionsverbünden
 1
-Das Lufthygieneamt erteilt auf Antrag der beteiligten Betriebe die Zustimmung
-zu einem Emissionsverbund, wenn die Emissionen der im Verbund zusammengeschlossenen Anlagen die zulässigen Emissionen insgesamt um mindestens 15 % unterschreiten.
+Das Amt für Umweltschutz und Energie erteilt auf Antrag der beteiligten
+Betriebe die Zustimmung zu einem Emissionsverbund, wenn die Emissionen
+der im Verbund zusammengeschlossenen Anlagen die zulässigen Emissionen
+insgesamt um mindestens 15 % unterschreiten. *
 2
 Für die Berechnung massgebend sind die gemessene Emissionskonzentration, der Volumenstrom sowie die durchschnittliche jährliche Betriebsdauer jeder
 im Verbund enthaltenen Anlage. Die so ermittelte tatsächliche Fracht wird derjenigen Fracht gegenübergestellt, die sich aufgrund der Emissionsgrenzwerte,
 des Volumenstroms und gleicher Betriebsdauer ergeben würde.
 3
 Unterschreitet die tatsächliche Fracht der im Verbund enthaltenen Anlagen
-die erlaubte Fracht um mehr als 15 %, so kann das Lufthygieneamt den am
-Verbund beteiligten Betrieben zusätzlich eine Emissionsgutschrift erteilen.
+die erlaubte Fracht um mehr als 15 %, so kann das Amt für Umweltschutz und
+Energie den am Verbund beteiligten Betrieben zusätzlich eine Emissionsgutschrift erteilen. *
 § 16
 Kontrolle der Emissionsverbünde
 1
-Die an einem Emissionsverbund beteiligten Betriebe müssen dem Lufthygieneamt jährlich eine Emissionsbilanz über die im Verbund enthaltenen Anlagen
-liefern.
+Die an einem Emissionsverbund beteiligten Betriebe müssen dem Amt für
+Umweltschutz und Energie jährlich eine Emissionsbilanz über die im Verbund
+enthaltenen Anlagen liefern. *
 § 17
 
 Verzeichnis der Emissionsgutschriften und Emissionsverbünde
 1
-Das Lufthygieneamt erstellt ein Verzeichnis der Emissionsgutschriften und
-der Emissionsverbünde sowie der dafür ausgestellten Optionen.
+Das Amt für Umweltschutz und Energie erstellt ein Verzeichnis der Emissionsgutschriften und der Emissionsverbünde sowie der dafür ausgestellten Optionen. *
 2
 Im Verzeichnis der Emissiongutschriften und der entsprechenden Optionen
 werden festgehalten:
@@ -253,8 +269,6 @@ d.
 der Schadstoff, für den die Gutschrift oder die Option erteilt worden ist;
 e.
 die Höhe der Gutschrift oder der Option.
-3
-Gutschriften, die eingesetzt worden sind, werden im Verzeichnis gelöscht.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.805
@@ -263,6 +277,7 @@ GS 30.805
 
 780.11
 
+Gutschriften, die eingesetzt worden sind, werden im Verzeichnis gelöscht.
 Im Verzeichnis der Emissionsverbünde und der entsprechenden Optionen
 werden festgehalten:
 a.
@@ -275,10 +290,10 @@ das Datum der Zustimmung zum Verbund oder der Ausstellung der Option;
 d.
 der Schadstoff, für den der Verbund gebildet worden ist.
 5
-Bei Bedarf kann das Lufthygieneamt zusätzlich ein Verzeichnis von Personen
-und Betrieben führen, welche Emissionsgutschriften erwerben oder sich an einem Emissionsverbund beteiligen wollen.
+Bei Bedarf kann das Amt für Umweltschutz und Energie zusätzlich ein Verzeichnis von Personen und Betrieben führen, welche Emissionsgutschriften erwerben oder sich an einem Emissionsverbund beteiligen wollen. *
 6
 Alle Verzeichnisse sind öffentlich.
+3
 4
 
 4 Abfälle
@@ -303,7 +318,7 @@ Beseitigung von Sonderabfällen aus Haushaltungen und aus
 dem Kleingewerbe (§ 23 USG BL)
 1
 Sonderabfälle sind Abfälle, die im Abfallverzeichnis der Verordnung des
-UVEK über Listen zum Verkehr mit Abfällen vom 18. Oktober 20057) als solche
+UVEK über Listen zum Verkehr mit Abfällen vom 18. Oktober 20058) als solche
 bezeichnet sind. *
 2
 Im Bereich der Haushaltungen und des Kleingewerbes sind dies insbesondere:
@@ -311,9 +326,7 @@ a.
 Motoren- und Speiseöle;
 b.
 Heimwerkerchemikalien (Farben, Lacke, Lösungs- und Ablaugmittel, Leime, Kleber, FCKW-haltige Schäume usw.);
-c.
-Pflanzenschutzmittel, Insektizide, Fungizide;
-7) SR 814.610.1
+8) SR 814.610.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -322,6 +335,7 @@ GS 30.805
 780.11
 
 7
+c.
 d.
 e.
 f.
@@ -329,6 +343,7 @@ g.
 h.
 i.
 
+Pflanzenschutzmittel, Insektizide, Fungizide;
 Medikamente, Quecksilber-Thermometer;
 Fotochemikalien;
 Batterien, Akkumulatoren;
@@ -346,7 +361,7 @@ nicht verbrannt werden.
 Ausserhalb des Siedlungsgebietes dürfen organische Abfälle aus Feld, Wald
 und Garten unter folgenden Bedingungen verbrannt werden:
 a.
-es dürfen nur kontrollierte Feuer gemacht werden,8)
+es dürfen nur kontrollierte Feuer gemacht werden,9)
 b.
 es dürfen keine Zündhilfsmittel (wie Benzin oder Autopneus) verwendet
 werden,
@@ -372,7 +387,7 @@ e.
 Angaben über die Durchführung der Annahmekontrollen.
 2
 Die Bau- und Umweltschutzdirektion erteilt die Betriebsbewilligungen. Sie befristet die Bewilligungen auf mindestens 1 Jahr und höchstens 10 Jahre entsprechend der Art der Anlage und den bereits vorhandenen Betriebserfahrungen.
-8) Berichtigung vom 28. März 1995 (GS 32.167) des Änderungsbeschlusses vom 21. März 1995 (GS 32.47).
+9) Berichtigung vom 28. März 1995 (GS 32.167) des Änderungsbeschlusses vom 21. März 1995 (GS 32.47).
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -383,7 +398,7 @@ GS 30.805
 780.11
 
 Betriebsbewilligungen für Abfallanlagen richten sich nach der Verordnung
-über den Verkehr mit Abfällen (VeVA) vom 22. Juni 20059) und nach der Verordnung über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA) vom 4. Dezember 201510). *
+über den Verkehr mit Abfällen (VeVA) vom 22. Juni 200510) und nach der Verordnung über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA) vom 4. Dezember 201511). *
 4
 …*
 5
@@ -420,8 +435,8 @@ und die Behebung von Schäden, muss der Eigentümer oder die Eigentümerin
 einer privaten oder kommunalen Deponie eine Sicherheitsleistung bis zu
 CHF 5 Mio. in Form einer Versicherungsdeckung oder einer Bankgarantie erbringen.
 
-9) SR 814.610
-10) SR 814.600
+10) SR 814.610
+11) SR 814.600
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -513,7 +528,7 @@ Der Beitrag pro Betrieb beträgt höchstens CHF 20'000.–.
 3
 Übersteigt das Einkommen oder das Vermögen der Beitragsempfängerin
 bzw. des Beitragsempfängers die Grenzen von Art. 7 der Verordnung über die
-Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV) vom 7. Dezember 199811), so wird der Beitrag entsprechend gekürzt.
+Strukturverbesserungen in der Landwirtschaft (Strukturverbesserungsverordnung, SVV) vom 7. Dezember 199812), so wird der Beitrag entsprechend gekürzt.
 4
 Für die Begriffe gilt, soweit nichts anderes vermerkt ist, das Bundesrecht.
 § 31 *
@@ -529,7 +544,7 @@ a.
 der Beitrag zu Unrecht bezogen worden ist;
 b.
 die Umstellung auf biologischen Landbau innert 5 Jahren nach Einreichung des Beitragsgesuchs nicht abgeschlossen ist;
-11) SR 913.1
+12) SR 913.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -648,7 +663,7 @@ GS 30.805
 
 Bewilligungen für Veräusserungen nach Abs. 2 erteilt das Amt für Umweltschutz und Energie.
 4
-Bewilligungen für Teilungen, welche Grenzmutationen nach § 42 RBV12) bedingen, erteilt das Amt für Geoinformation. Das Verfahren richtet sich nach
+Bewilligungen für Teilungen, welche Grenzmutationen nach § 42 RBV13) bedingen, erteilt das Amt für Geoinformation. Das Verfahren richtet sich nach
 § 43 RBV.
 5
 Die Abklärung der Bewilligungspflicht bei Veräusserungen und diesen gleichgestellten Rechtsgeschäften erfolgt durch den beauftragten Notar, bei Teilungen, vorbehältlich Baurechtsbegründungen, durch den zuständigen Geometer.
@@ -689,7 +704,7 @@ Beitragszusicherung
 1
 Wer einen Förderungsbeitrag geltend macht, muss das Gesuch rechtzeitig
 vor Beginn des Vorhabens mit allen nötigen Unterlagen der Bau- und Umweltschutzdirektion einreichen.
-12) SGS 400.11
+13) SGS 400.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -783,17 +798,17 @@ GS 30.805
 Änderung der Verordnung über die Vergütung für besondere
 Kommissionstätigkeit
 1
-Die Verordnung vom 13. August 199113) über die Vergütung für besondere
-Kommissionstätigkeit wird wie folgt geändert: ...14)
+Die Verordnung vom 13. August 199114) über die Vergütung für besondere
+Kommissionstätigkeit wird wie folgt geändert: ...15)
 § 52
 
 Änderung der Verordnung über die obligatorische Rauchgaskontrolle bei Industriefeuerungen
 1
-Die Verordnung vom 26. Januar 198815) über die obligatorische Rauchgaskontrolle bei Industriefeuerungen wird wie folgt geändert: ...16)
+Die Verordnung vom 26. Januar 198816) über die obligatorische Rauchgaskontrolle bei Industriefeuerungen wird wie folgt geändert: ...17)
 § 53
 Aufhebung bisherigen Rechts
 1
-Die Regierungsratsverordnung vom 22. Mai 197917) über die Verbindlicherklärung von eidgenössischen Empfehlungen und Richtlinien auf dem Gebiete der
+Die Regierungsratsverordnung vom 22. Mai 197918) über die Verbindlicherklärung von eidgenössischen Empfehlungen und Richtlinien auf dem Gebiete der
 Lufthygiene wird aufgehoben.
 
 8 Schlussbestimmungen
@@ -801,14 +816,14 @@ Lufthygiene wird aufgehoben.
 Übergangsbestimmungen
 1
 Emissionsgutschriften können erteilt werden für Anlagen, die nach dem Inkrafttreten der Verordnung über die Verschärfung von Emissionsbegrenzungen
-für stationäre Anlagen vom 14. August 199018) errichtet oder saniert worden
+für stationäre Anlagen vom 14. August 199019) errichtet oder saniert worden
 sind.
-13) GS 30.617, SGS 158.13
-14) GS 30.819
-15) GS 29.569, SGS 786.13
-16) GS 30.820
-17) GS 27.118
-18) SGS 786.14
+14) GS 30.617, SGS 158.13
+15) GS 30.819
+16) GS 29.569, SGS 786.13
+17) GS 30.820
+18) GS 27.118
+19) SGS 786.14
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -819,9 +834,9 @@ GS 30.805
 780.11
 
 Die Betreiberinnen und Betreiber bestehender Abfallanlagen müssen das Gesuch für die Betriebsbewilligung nach § 21 innert 1 Jahr nach Inkrafttreten des
-Umweltschutzgesetzes Basel-Landschaft19) einreichen.
+Umweltschutzgesetzes Basel-Landschaft20) einreichen.
 3
-Für bestehende Deponien, die im Zeitpunkt des Inkrafttretens des Umweltschutzgesetzes Basel-Landschaft20) zu weniger als 50 % gefüllt sind, müssen
+Für bestehende Deponien, die im Zeitpunkt des Inkrafttretens des Umweltschutzgesetzes Basel-Landschaft21) zu weniger als 50 % gefüllt sind, müssen
 die Sicherheitsleistungen nach § 23 und § 24 ebenfalls erbracht werden. Der
 Eigentümer oder die Eigentümerin muss dem Amt für Umweltschutz und Energie bis zum 1. Februar 1994 die nötigen Angaben zur Festlegung der Sicherheitsleistungen machen.
 4
@@ -836,11 +851,11 @@ beim Grundbuchamt angemeldet wurden. *
 Inkrafttreten
 1
 Die folgenden Bestimmungen treten am 1. Januar 1992 in Kraft: §§ 1, 4–7,
-20, 23–34, 36–53, 54 Absatz 4 sowie die Anhänge 1 und 221).
+20, 23–34, 36–53, 54 Absatz 4 sowie die Anhänge 1 und 222).
 
-19) GS 30.787
 20) GS 30.787
-21) Anhang 2 aufgehoben am 23. Januar 2011 (GS 34.24), mit Wirkung ab 1. Februar 2001.
+21) GS 30.787
+22) Anhang 2 aufgehoben am 23. Januar 2011 (GS 34.24), mit Wirkung ab 1. Februar 2001.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1151,6 +1166,96 @@ aufgehoben
 
 GS 2019.018
 
+27.01.2026
+
+01.01.2026
+
+Ingress
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 4 Abs. 1
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 4 Abs. 2
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 6 Abs. 1
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 7 Abs. 1
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 10 Abs. 1
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 11 Abs. 1
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 11 Abs. 3
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 11 Abs. 5
+
+geändert
+
+2026.009
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.805
@@ -1158,6 +1263,113 @@ GS 30.805
 780.11
 
 18
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+27.01.2026
+
+01.01.2026
+
+§ 12 Abs. 1
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 12 Abs. 2
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 14 Abs. 1
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 15 Abs. 1
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 15 Abs. 3
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 16 Abs. 1
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 17 Abs. 1
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+§ 17 Abs. 5
+
+geändert
+
+2026.009
+
+27.01.2026
+
+01.01.2026
+
+Anhang 1
+
+Inhalt geändert
+
+2026.009
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 30.805
+
+780.11
+
+19
 
 Änderungstabelle - Nach Paragraf
 Element
@@ -1179,6 +1391,16 @@ Erlass
 Erstfassung
 
 GS 30.805
+
+Ingress
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
 
 § 2 Abs. 1
 
@@ -1219,6 +1441,166 @@ GS 2019.018
 geändert
 
 GS 2019.018
+
+§ 4 Abs. 1
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 4 Abs. 2
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 6 Abs. 1
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 7 Abs. 1
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 10 Abs. 1
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 11 Abs. 1
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 11 Abs. 3
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 11 Abs. 5
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 12 Abs. 1
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 12 Abs. 2
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 14 Abs. 1
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 15 Abs. 1
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 15 Abs. 3
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 16 Abs. 1
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 17 Abs. 1
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
+
+§ 17 Abs. 5
+
+27.01.2026
+
+01.01.2026
+
+geändert
+
+2026.009
 
 § 19 Abs. 1
 
@@ -1380,6 +1762,23 @@ aufgehoben
 
 GS 36.90
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 30.805
+
+780.11
+
+20
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 44
 
 03.04.2007
@@ -1460,66 +1859,79 @@ eingefügt
 
 GS 2014.056
 
+Anhang 1
+
+27.01.2026
+
+01.01.2026
+
+Inhalt geändert
+
+2026.009
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 30.805
 
-1
+SGS 780.11 - Anhang 1
+Stand: 01.01.2026
 
-Anhang zu SGS 780.11, Stand 01.09.2014
-
-2
-
-Anhang 1 (§ 4)
-Meldepflicht für gewerbliche und industrielle Anlagen, die
-Luftverunreinigungen verursachen
-
-7.
-–
-
-–
-Die Meldepflicht nach § 7 des Umweltschutzgesetzes Basel-Landschaft1 gilt für
-folgende Anlagen:
+Meldepflicht für gewerbliche und industrielle
+Anlagen, die Luftverunreinigungen verursachen (§ 4
+USV)
+Die Meldepflicht nach § 7 des Umweltschutzgesetzes Basel-Landschaft
+(SGS 780) gilt für folgende Anlagen:
 1.
-–
 
 Chemie
-Anlagen zur Herstellung und Verarbeitung von chemischen Grundstoffen,
-Zwischen- und Endprodukten
+
+−
+
+Anlagen zur Herstellung und Verarbeitung von chemischen
+Grundstoffen, Zwischen- und Endprodukten
 
 2.
-–
 
 Kunststoffe
+
+−
+
 Anlagen zur Verarbeitung von Kunststoffen
 
 3.
-–
-–
 
 Lagerung und Umschlag von Treibstoffen
+
+−
+−
+
 Tankanlagen und Abfüllstellen
 Tankstellen
 
 4.
-–
-–
-–
 
 Steine und Erden
-Anlagen zum Brennen von keramischen Erzeugnissen oder Ziegeleiwaren
+
+−
+−
+−
+
+Anlagen zum Brennen von keramischen Erzeugnissen oder
+Ziegeleiwaren
 Glas- und Zementöfen
 Belagsaufbereitungsanlagen
 
 5.
-–
-–
-–
-–
-–
-–
 
 Metalle
+
+−
+−
+−
+−
+−
+−
+
 Anlagen zur Metallerzeugung
 Giessereien (inkl. Kernmachereien)
 Umschmelzanlagen
@@ -1528,60 +1940,73 @@ Verzinkereien
 Anlagen zur Herstellung von Blei-Akkumulatoren
 
 6.
-–
-–
-–
-–
 
 Landwirtschaft und Lebensmittel
-Anlagen zur Intensivtierhaltung mit mehr als 80 Grossvieheinheiten
+
+−
+−
+−
+−
+
+Anlagen zur Intensivtierhaltung
 Anlagen zum Trocknen von Grünfutter
 Schlachthöfe, Anlagen zur Tierkörperverwertung
 Röstanlagen für Lebensmittel und Räucheranlagen
 
-1
+7.
 
-GS 30.787
-
-Anhang zu SGS 780.11, Stand 01.09.2014
 Beschichten und Bedrucken
-Anlagen zum Beschichten und Bedrucken von Oberflächen mit organischen Stoffen, wie Farben Lacke oder Kunststoffe (z.B. Druckereien,
-Farbspritzanlagen, sonstige Lackieranlagen)
+
+−
+
+Anlagen zum Beschichten und Bedrucken von Oberflächen mit
+organischen Stoffen, wie Farben Lacke oder Kunststoffe (z.B.
+Druckereien, Farbspritzanlagen, sonstige Lackieranlagen)
 Imprägnierungsanlagen
 
+−
+
+1/2
+
+SGS 780.11 - Anhang 1
+Stand: 01.01.2026
 8.
-–
-–
 
 Reinigung
+
+−
+−
+
 Chemische Textilreinigung
-andere Anlagen zum Reinigen, Entlacken oder Entfetten mit organischen
+andere Anlagen zum Reinigen, Entlacken oder Entfetten mit
+organischen
 Lösungsmitteln
 
+−
 9.
-–
-–
 
 Abfälle
+
+−
+−
+
 Abfallverbrennungsanlagen
 Anlagen zum Sortieren, Behandeln oder Verwerten von Sonderabfällen
 
 10. Feuerungen und Anlagen zur Erzeugung von Energie
-– Feuerungsanlagen mit
-– Heizöl oder Gas mit einer Feuerungswärmeleistung von 350 kW und
-mehr
-– Holz, Kohle oder Koks mit einer Feuerungswärmeleistung von 70 kW
-und mehr
-– stationäre Verbrennungsmotoren (ausgenommen Notstrommotoren mit
-weniger als 30 Betriebsstunden pro Jahr)
-– Gasturbinen
+−
+−
+−
+
+Feuerungsanlagen mit Heizöl, Gas, Holz, Kohle oder Koks
+stationäre Verbrennungsmotoren und Notstrommotoren
+Gasturbinen
+
 11. Sonstige Anlagen
-– Sonstige Anlagen, deren Rohgasmassenstrom (bei Ausfall der Abgasreinigung) im Vollastbetrieb die Grenzwerte von Anhang 1 der LuftreinhalteVerordnung1 überschreitet
+−
 
-Anhang 2 2
+Sonstige Anlagen, deren Rohgasmassenstrom (bei Ausfall der
+Abgasreinigung) im Vollastbetrieb die Grenzwerte von Anhang 1 der
+Luftreinhalte-Verordnung (SR 814.318.142.1) überschreitet
 
-1
-2
-
-SR 814.318.142.1
-Aufgehoben am 23. Januar 2001 (GS 34.24), mit Wirkung ab 1. Februar 2001.
+2/2
