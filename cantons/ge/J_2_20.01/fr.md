@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GE"
 number: "J 2 20.01"
-title: "Règlement d'exécution de la loi en matière de chômage"
+title: "Règlement d’exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/241406/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258094/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juillet 2024
+Dernières modifications au 1er janvier 2026
 
 Règlement d’exécution de la loi
 en matière de chômage
@@ -88,7 +88,8 @@ cantonales de chômage
 
 Chapitre I
 
-Prestations en cas d'incapacité passagère, totale ou partielle de travail
+Prestations en cas d'incapacité passagère, totale ou partielle de
+travail
 
 Art. 10
 Gain intermédiaire
@@ -98,7 +99,7 @@ Art. 11
 Calcul de la cotisation
 1 Le montant de la cotisation au sens de l'article 10 de la loi cantonale est égal à l'indemnité journalière fédérale
 brute multipliée par le nombre de jours ouvrables moyens par mois (21,7), multipliée par le taux de cotisation.
-2 Le taux de cotisation est fixé à 3,75%.(16)
+2 Le taux de cotisation est fixé à 3,6%.(18)
 Art. 12
 Prélèvement de la cotisation sur les indemnités de chômage
 1 Les caisses de chômage agissent sur délégation de l'autorité compétente pour le prélèvement de la cotisation
@@ -136,7 +137,6 @@ qu'une attestation de domicile.
 lorsque, dans les trois mois suivant la décision de suspension, l'assuré peut apporter la preuve qu'il a été
 empêché d'agir en temps utile pour une cause indépendante de sa volonté, le versement des prestations
 intervient rétroactivement.
-
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 2 20.01: Règlement d’exécution de la loi en matière de chômage (RMC)
@@ -478,7 +478,7 @@ versée par la caisse d'allocations familiales pour personnes sans activité (CA
 l'alinéa 1.(1)
 3 Sur demande des intéressés et sur présentation de la carte de contrôle cantonale établie par l'office, la caisse
 d'allocations familiales pour personnes sans activité (CAFNA) verse les allocations aux conditions prévues par
-la législation cantonale aux chômeurs qui ne satisfont pas, ou plus, aux conditions de la loi fédérale. (1)
+la législation cantonale aux chômeurs qui ne satisfont pas, ou plus, aux conditions de la loi fédérale.(1)
 
 Titre V
 
@@ -561,6 +561,7 @@ n.t. : 11/2, 23/1, 23/2, 24, 27, 28, 30
 16. n.t. : 11/2
 17. n.t. : 14/2, 16/1;
 a. : 14A (d. : 14B >> 14A)
+18. n.t. : 11/2
 
 20.01.2016
 
@@ -585,5 +586,9 @@ a. : 14A (d. : 14B >> 14A)
 31.08.2021
 01.10.2023
 01.07.2024
+
+26.11.2025
+
+01.01.2026
 
 Source SILGENEVE PUBLIC, 9
