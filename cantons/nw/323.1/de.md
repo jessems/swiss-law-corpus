@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "323.1"
 title: "Gesetz über die Aktenführung und die Archivierung"
 lang: "de"
-version: "2025-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/323.1/versions/1323/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/323.1/versions/1442/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12772"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Aktenführung und die Archivierung \*
 
 (Archivierungsgesetz, ArchG)
 
-vom 17.12.2008 (Stand 01.01.2025)
+vom 17.12.2008 (Stand 01.01.2026)
 
 Der Landrat von Nidwalden,
 
@@ -125,6 +125,8 @@ beschliesst:
 
 <sup>3</sup> Die Verfügungskompetenz der anderen Archive obliegt dem administrativen Rat, dem Vorstand von Gemeindeverbänden sowie der Geschäftsleitung der kantonalen und kommunalen selbständigen öffentlich-rechtlichen Körperschaften und Anstalten.
 
+<sup>4</sup> Die Gemeinde kann die Verfügungskompetenz in der Gesetzgebung einer Organisationseinheit übertragen. \*
+
 ###### Art. 14 Grundsätze
 
 <sup>1</sup> Archivgut wird dauerhaft aufbewahrt.
@@ -144,6 +146,8 @@ beschliesst:
 ###### Art. 16 Anbieterecht
 
 <sup>1</sup> Die Archivierungspflichtigen sind berechtigt, ihr Archivgut auf ihre Kosten dem Staatsarchiv zur Erschliessung oder dauernden Aufbewahrung zu übergeben.
+
+<sup>2</sup> Die administrativen Räte der Gemeinden sind ermächtigt, die Verträge mit dem Staatsarchiv zur Übertragung des Archivguts abzuschliessen. Eine Genehmigung durch die Gemeindeversammlung ist nicht erforderlich. \*
 
 ###### Art. 17 Entzug des Archivierungsauftrags
 
@@ -319,6 +323,8 @@ A 2008, 2545, A 2009, 355
 | 24.06.2020 | 01.01.2021 | Art. 29 Abs. 3, 9. | geändert | A 2020, 1384, 1846 |
 | 30.08.2023 | 01.01.2025 | Art. 20 Abs. 1 | geändert | 2024-041 |
 | 30.08.2023 | 01.01.2025 | Art. 20 Abs. 2 | geändert | 2024-041 |
+| 23.10.2024 | 01.01.2026 | Art. 13 Abs. 4 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 16 Abs. 2 | eingefügt | 2025-052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -326,6 +332,8 @@ A 2008, 2545, A 2009, 355
 |---|---|---|---|---|
 | Erlass | 17.12.2008 | 01.05.2009 | Erstfassung | A 2008, 2545, A 2009, 355 |
 | Erlasstitel | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
+| Art. 13 Abs. 4 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 16 Abs. 2 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
 | Art. 20 Abs. 1 | 30.08.2023 | 01.01.2025 | geändert | 2024-041 |
 | Art. 20 Abs. 2 | 30.08.2023 | 01.01.2025 | geändert | 2024-041 |
 | Art. 29 Abs. 3, 9. | 24.06.2020 | 01.01.2021 | geändert | A 2020, 1384, 1846 |
