@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Höchstgehalte für Kontaminanten (Kontaminantenverordnung, VHK)"
 short: "VHK"
 lang: "de"
-version: "2025-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20250908/de/xml/fedlex-data-admin-ch-eli-cc-2017-156-20250908-de-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2017-156-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Höchstgehalte für Kontaminanten
 
 (Kontaminantenverordnung, VHK)
 
-vom 16. Dezember 2016 (Stand am 8. September 2025)
+vom 16. Dezember 2016 (Stand am 1. Januar 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -144,21 +144,17 @@ Nicht unter die Ausnahme nach Absatz 2 fallen Betriebe, die:
 
 Lebensmittel, die den Anforderungen dieser Verordnung nicht genügen, dürfen noch bis zum 30. April 2018 nach bisherigem Recht hergestellt oder eingeführt werden. Sie dürfen noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-###### Art. 8a[^17] Übergangsbestimmung zur Änderung vom 27. Mai 2020
+###### Art. 8a[^17]
 
-<sup>1</sup> Lebensmittel, die den Anhängen 2−4, 8 und 9 der Änderung vom 27. Mai 2020 nicht entsprechen, dürfen noch bis zum 31. Dezember 2020 nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
-
-<sup>2</sup> Die nach den Artikeln 5*a* und 5*b* zu treffenden Massnahmen müssen bis zum 30. Juni 2021 umgesetzt werden.
-
-###### Art. 8b[^18] Übergangsbestimmung zur Änderung vom 8. Dezember 2023
-
-<sup>1</sup> Lebensmittel, die der Änderung vom 8. Dezember 2023 nicht entsprechen, dürfen noch bis zum 31. Januar 2025 nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
-
-<sup>2</sup> In Abweichung von Absatz 1 dürfen Lebensmittel, die den Höchstgehalten für Perfluoralkylsubstanzen (PFAS) nach Anhang 8*a* nicht entsprechen, noch bis zum 31. Juli 2024 nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+###### Art. 8b[^18]
 
 ###### Art. 8c[^19] Übergangsbestimmung zur Änderung vom 2. Juni 2025
 
 Lebensmittel, die der Änderung vom 2. Juni 2025 nicht entsprechen, dürfen noch bis zum 30. Juni 2026 nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
+###### Art. 8d[^20] Übergangsbestimmung zur Änderung vom 26. November 2025
+
+Lebensmittel, die der Änderung vom 26. November 2025 nicht entsprechen, dürfen noch bis zum 30. Juni 2026 nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
 ###### Art. 9 Inkrafttreten
 
@@ -176,7 +172,7 @@ Anhang 1
 
 2 Wenn keine Angaben über die Art des Anbaus von Salat vorhanden sind, gilt der strengeren Wert für Nitrat.
 
-3 Bei Obst, Gemüse und Getreide wird Bezug genommen auf die in der jeweiligen Kategorie aufgeführten Erzeugnisse gemäss der Definition nach Anhang 1 der Verordnung des EDI vom 16. Dezember 2016[^20] über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH). Der Höchstgehalt für Obst gilt nicht für Hartschalenobst.
+3 Bei Obst, Gemüse und Getreide wird Bezug genommen auf die in der jeweiligen Kategorie aufgeführten Erzeugnisse gemäss der Definition nach Anhang 1 der Verordnung des EDI vom 16. Dezember 2016[^21] über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH). Der Höchstgehalt für Obst gilt nicht für Hartschalenobst.
 
 ## Teil B: Tabelle
 
@@ -244,7 +240,7 @@ Fehlt ein eindeutiger Hinweis darauf, dass die Lebensmittel nicht für den mensc
 
 Für Erdnüsse und andere Ölsaaten, die zum Zermahlen bestimmt sind, sind in Bezug auf die Einhaltung der in Teil B festgelegten Höchstgehalte für die Erzeugnisse, die vor ihrem Verzehr oder ihrer Verwendung als Lebensmittelzutat einer Sortierung oder einer anderen physikalischen Behandlung unterzogen werden sollen, Ausnahmen möglich. In diesem Fall müssen die Sendungen eine Kennzeichnung aufweisen, die den Verwendungszweck eindeutig angibt, und mit dem folgenden Hinweis versehen sind: «Zum Zermahlen für die Erzeugung von raffiniertem Pflanzenöl bestimmtes Erzeugnis». Dieser Hinweis muss auf dem Etikett jeder einzelnen Verpackungseinheit, wie Beutel oder Kiste, und in den Begleitdokumenten enthalten sein. Der endgültige Bestimmungsort muss eine Mühle sein.
 
-10 Bei Obst, Gemüse und Getreide wird Bezug genommen auf die in der jeweiligen Kategorie aufgeführten Erzeugnisse gemäss der Definition nach Anhang 1 VPRH[^21]. Der Höchstgehalt für Obst gilt nicht für Hartschalenobst.
+10 Bei Obst, Gemüse und Getreide wird Bezug genommen auf die in der jeweiligen Kategorie aufgeführten Erzeugnisse gemäss der Definition nach Anhang 1 VPRH[^22]. Der Höchstgehalt für Obst gilt nicht für Hartschalenobst.
 
 11 Der Höchstgehalt für Ergotalkaloide bezieht sich auf die Untergrenze (*Lower Bound*) der Summe der folgenden zwölf Ergotalkaloide:
 
@@ -332,11 +328,8 @@ Bei der Untergrenze der Summe wird der Beitrag jedes nicht quantifizierten Epime
 | " | Getreidebeikost für Säuglinge und Kleinkinder | 20 µg/kg |  |
 | " | Weizengluten | 400 µg/kg |  |
 | Fumonisine (Summe von B<sub>1</sub> und B<sub>2</sub>) | Frühstückscerealien und Snacks auf Maisbasis | 800 µg/kg |  |
-| " | Getreidebeikost und andere Beikost auf <br>Maisbasis für Säuglinge und Kleinkinder | 200 µg/kg |  |
-| " | Mais, unverarbeitet | 4000 µg/kg | ausgenommen unverarbeiteter Mais, der zur Verarbeitung durch Nassmahlen bestimmt ist |
-| " | Mais, zum unmittelbaren menschlichen <br>Verzehr bestimmt | 1000 µg/kg | ausgenommen Frühstückscerealien und Snacks auf Maisbasis und Getreidebeikost und andere Beikost auf Maisbasis für Säuglinge und Kleinkinder; zum unmittelbaren menschlichen Verzehr bestimmte Lebensmittel auf Maisbasis |
-| " | Maismahlerzeugnis als Grobgriess, Feingriess oder Pellets | 1400 µg/kg | mit einer Partikelgrösse > 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind |
-| " | Mehl und durch Aufblähen oder Rösten <br>hergestelltes Maismahlerzeugnis | 2000 µg/kg | mit einer Partikelgrösse ≤ 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind |
+| " | Maismahlerzeugnisse | 1400 µg/kg | weniger als 90 % der Partikel im Mahlerzeugnis haben eine Grösse von ≤ 500 Mikrometer (nach dem Gewicht bestimmt); nicht zum unmittelbaren menschlichen Verzehr bestimmt |
+| " | Maismehl und Maismahlerzeugnisse | 2000 µg/kg | mindestens 90 % der Partikel im Mahlerzeugnis haben eine Grösse von ≤ 500 Mikrometer (nach dem Gewicht bestimmt); nicht zum unmittelbaren menschlichen Verzehr bestimmt |
 | Mutterkorn-Sklerotien | Getreide | 0,2 g/kg | unverarbeitet; ausgenommen Mais, Reis und Roggen |
 | " | Roggen | 0,2 g/kg | unverarbeitet |
 | Ochratoxin A | alkoholfreie Malzgetränke | 3 µg/kg |  |
@@ -409,12 +402,11 @@ Bei der Untergrenze der Summe wird der Beitrag jedes nicht quantifizierten Epime
 | " | Getreide, unverarbeitet | 100 µg/kg | ausgenommen unverarbeiteter Mais und ausgenommen Reis |
 | " | Getreide, Getreidekleie und -keime, zum unmittelbaren menschlichen Verzehr Getreidemehl und -griess | 75 µg/kg | ausgenommen Mais, zum unmittelbaren menschlichen Verzehr, Snacks und Frühstückscerealien; ausgenommen Maismahlerzeugnis als Grobgriess, Feingriess oder Pellets und ausgenommen andere Beikost für Säuglinge und Kleinkinder; ausgenommen Reis und Reiserzeugnisse (Erzeugnisse, bei denen Reis oder Reisverarbeitungserzeugnisse die einzigen Cerealienbestandteile sind) |
 | " | Getreidebeikost und andere Beikost für<br>Säuglinge und Kleinkinder | 20 µg/kg | ausgenommen Reiserzeugnisse (Erzeugnisse, bei denen Reis oder Reisverarbeitungserzeugnisse die einzigen Cerealienbestandteile sind) |
-| " | Lebensmittel auf Maisbasis für Säuglinge<br>und Kleinkinder, verarbeitet | 20 µg/kg |  |
 | " | Mais zum unmittelbaren menschlichen Verzehr, Snacks und Frühstückscerealien auf Maisbasis | 100 µg/kg |  |
 | " | Mais, unverarbeitet | 350 µg/kg | ausgenommen unverarbeiteter Mais, der zur Verarbeitung durch Nassmahlen bestimmt ist |
-| " | Maismahlerzeugnis als Grobgriess, Feingriess oder Pellets | 200 µg/kg | mit einer Partikelgrösse > 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind |
+| " | Maismahlerzeugnisse | 200 µg/kg | weniger als 90 % der Partikel im Mahlerzeugnis haben eine Grösse von ≤ 500 Mikrometer (nach dem Gewicht bestimmt); nicht zum unmittelbaren menschlichen Verzehr bestimmt |
 | " | Maisöl | 400 µg/kg | raffiniert |
-| " | Mehl und durch Aufblähen oder Rösten <br>hergestelltes Maismahlerzeugnis | 300 µg/kg | mit einer Partikelgrösse ≤ 500 Mikrometer, die nicht zum unmittelbaren menschlichen Verzehr bestimmt sind |
+| " | Maismehl und Maismahlerzeugnisse | 300 µg/kg | mindestens 90 % der Partikel im Mahlerzeugnis haben eine Grösse von ≤ 500 Mikrometer (nach dem Gewicht bestimmt); nicht zum unmittelbaren menschlichen Verzehr bestimmt |
 
 Anhang 3
 
@@ -438,7 +430,7 @@ Anhang 3
 
 7 Die Höchstgehalte für Getreide gelten für die Körner.
 
-8 Bei Obst, Gemüse und Getreide wird Bezug genommen auf die in der jeweiligen Kategorie aufgeführten Erzeugnisse gemäss der Definition nach Anhang 1 VPRH[^22]. Der Höchstgehalt für Obst gilt nicht für Hartschalenobst.
+8 Bei Obst, Gemüse und Getreide wird Bezug genommen auf die in der jeweiligen Kategorie aufgeführten Erzeugnisse gemäss der Definition nach Anhang 1 VPRH[^23]. Der Höchstgehalt für Obst gilt nicht für Hartschalenobst.
 
 9 Der Höchstgehalt für Schalenfrüchte gilt nicht für Schalenfrüchte zum Zermahlen und zur Ölraffination, sofern die restlichen gepressten Schalenfrüchte nicht als Lebensmittel in Verkehr gebracht werden. Werden die restlichen gepressten Schalenfrüchte als Lebensmittel in Verkehr gebracht, so gilt der Höchstgehalt unter Berücksichtigung von Artikel 4 Absätze 1 und 2.
 
@@ -573,7 +565,7 @@ Anhang 3
 | " | Krebstiere | 0,5 | Muskelfleisch der Extremitäten und des Hinterleibes |
 | " | Kulturpilze | 0,15 | übrige |
 | " | Lauch | 0,04 |  |
-| " | Lebensmittel für Sportlerinnen und Sportler mit einem definierten Gehalt an Vitaminen und Mineralstoffen oder anderen für <br>Sportlerinnen und Sportler relevanten Stoffen | 1 | ausgenommen Getränke und Produkte, die ausschliesslich oder vorwiegend aus getrockneten marinen Algen oder aus Erzeugnissen bestehen, die aus marinen Algen gewonnen wurden, oder die aus getrockneten Muscheln bestehen |
+| " | Lebensmittel für Sportlerinnen und Sportler mit einem definierten Gehalt an Vitaminen und Mineralstoffen oder anderen für Sportlerinnen und Sportler relevanten Stoffen | 1 | ausgenommen Getränke und Produkte, die mindestens zu 80 % aus getrocknetem Seetang oder aus Erzeugnissen bestehen, die aus Seetang gewonnen wurden, oder die aus getrockneten Muscheln bestehen |
 | " | Leber von Rindern, Schafen, Schweinen, Geflügel und Pferden | 0,5 |  |
 | " | Leinsamen | 0,5 |  |
 | " | Mangos | 0,02 |  |
@@ -584,8 +576,8 @@ Anhang 3
 | " | Muskelfleisch der folgenden Fischarten: Bichique (*Sicyopterus lagocephalus*) Makrele (*Scomber species*) Thunfische (*Thunnus species Euthynnus species*, *Katsuwonus pelamis*) | 0,1 |  |
 | " | Muskelfleisch der folgenden Fischarten: Sardelle (Art *Engraulis*) Schwertfisch (*Xiphias gladius*) Sardine (*Sardina pilchardus*) | 0,25 |  |
 | " | Muskelfleisch von Fischen | 0,05 | übrige |
-| " | Nahrungsergänzungsmittel | 1 | ausgenommen Nahrungsergänzungsmittel, die ausschliesslich oder vorwiegend aus getrockneten marinen Algen oder aus Erzeugnissen bestehen, die aus marinen Algen gewonnen wurden, oder die aus getrockneten Muscheln bestehen |
-| " | Nahrungsergänzungsmittel, die ausschliesslich oder vorwiegend aus getrockneten marinen Algen oder aus Erzeugnissen bestehen, die aus marinen Algen gewonnen wurden, oder die aus getrockneten Muscheln bestehen | 3 |  |
+| " | Nahrungsergänzungsmittel | 1 | ausgenommen Nahrungsergänzungsmittel, die mindestens zu 80 % aus getrocknetem Seetang oder aus Erzeugnissen bestehen, die aus Seetang gewonnen wurden, oder die aus getrockneten Muscheln bestehen |
+| " | Nahrungsergänzungsmittel, die mindestens zu 80 % aus getrocknetem Seetang oder aus Erzeugnissen bestehen, die aus Seetang gewonnen wurden, oder die aus getrockneten Muscheln bestehen | 3 |  |
 | " | Niere von Rindern, Schafen, Schweinen, Geflügel und Pferden | 1 |  |
 | " | Obst | 0,05 | übriges |
 | " | Ölsaaten | 0,1 | ausgenommen Erdnüsse, Leinsamen, Mohnsamen, Rapssamen, Senfsamen, Sojabohnen und Sonnenblumenkerne |
@@ -900,6 +892,7 @@ Anhang 7
 |---|---|---|---|
 | Stoff | Lebensmittel | Höchstgehalt<br>(mg/kg) | Bemerkungen |
 | Melamin | Lebensmittel allgemein | 2,5 | ausgenommen Säuglingsanfangsnahrung und Folgenahrung; die Höchstgehalte gelten nicht für Lebensmittel, bei denen der über 2,5 mg/kg liegende Melamingehalt nachweislich durch die zugelassene Verwendung von Cyromazin als Insektizid entsteht; der Melamingehalt darf den Cyromazingehalt nicht übersteigen |
+| " | Säuglingsnahrung und Folgenahrung, flüssig | 0,15 | die Höchstgehalte gelten nicht für Lebensmittel, bei denen der über 2,5 mg/kg liegende Melamingehalt nachweislich durch die zugelassene Verwendung von Cyromazin als Insektizid entsteht; der Melamingehalt darf den Cyromazingehalt nicht übersteigen |
 | " | Säuglingsnahrung und Folgenahrung, pulverförmig | 1 | die Höchstgehalte gelten nicht für Lebensmittel, bei denen der über 2,5 mg/kg liegende Melamingehalt nachweislich durch die zugelassene Verwendung von Cyromazin als Insektizid entsteht; der Melamingehalt darf den Cyromazingehalt nicht übersteigen |
 
 Anhang 8
@@ -954,7 +947,7 @@ Anhang 8
 
 3 Die Höchstgehalte für Opiumalkaloide beziehen sich auf die Summe von Morphin und Codein, wobei für den Codeingehalt ein Faktor von 0,2 verwendet wird. Deshalb bezieht sich der Höchstgehalt auf die Summe von Morphin + 0,2 × Codein.
 
-4 Bei Obst, Gemüse und Getreide wird Bezug genommen auf die in der jeweiligen Kategorie aufgeführten Erzeugnisse gemäss der Definition nach Anhang 1 VPRH[^23]. Der Höchstgehalt für Obst gilt nicht für Hartschalenobst.
+4 Bei Obst, Gemüse und Getreide wird Bezug genommen auf die in der jeweiligen Kategorie aufgeführten Erzeugnisse gemäss der Definition nach Anhang 1 VPRH[^24]. Der Höchstgehalt für Obst gilt nicht für Hartschalenobst.
 
 5 Der Höchstgehalt für Blausäure, einschliesslich in Blausäureglycosiden gebundener Blausäure, gilt nicht für ganze, geriebene, gemahlene, geknackte oder gehackte Leinsamen und unverarbeitete ganze, geriebene, gemahlene, geknackte oder gehackte Bittermandeln, die in kleinen Mengen für Konsumentinnen und Konsumenten bestimmt sind, wenn der Hinweis «nur zum Kochen und Backen verwenden. Nicht zum roh verzehren» vorhanden ist. Diese ganzen, geriebenen, gemahlenen, geknackten oder gehackten Leinsamen mit diesem Warnhinweis müssen dem Höchstgehalt von 250 mg/kg Blausäure entsprechen.
 
@@ -967,11 +960,13 @@ Anhang 8
 | Stoff | Lebensmittel | Höchstgehalt | Bemerkungen |
 | Atropin | Getreidebeikost und andere Beikost für Säuglinge und Kleinkinder, die Hirse, Sorghumhirse, Buchweizen, Mais oder daraus gewonnene Erzeugnisse enthalten | 1 µg/kg | bezogen auf das im Handel erhältliche Erzeugnis |
 | Blausäure, einschliesslich in Blausäureglycosiden gebundene Blausäure | Aprikosenkerne | 20 mg/kg | unverarbeitet ganz, gerieben, gemahlen, geknackt oder gehackt, die für Konsumentinnen und Konsumenten bestimmt sind |
+| " | Brand aus Steinobsttrester | 70 mg/l | bezogen auf reinen Alkohol; gesamt als HCN |
 | " | Leinsamen | 250 mg/kg | unverarbeitet ganz, gerieben, gemahlen, geknackt oder gehackt, ausgenommen Leinsamen, die nicht für Konsumentinnen und Konsumenten bestimmt sind und ausgenommen Ölsaaten, die zum Zermahlen für die Erzeugung von raffiniertem Pflanzenöl bestimmt sind, sofern die restlichen gepressten Ölsaaten nicht als Lebensmittel in Verkehr gebracht werden. Werden die restlichen gepressten Ölsaaten als Lebensmittel in Verkehr gebracht, gilt der Höchstgehalt unter Berücksichtigung von Artikel 4 Absätze 1 und 2. |
 | " | " | 150 mg/kg | ganz, gerieben, gemahlen, geknackt oder gehackt, die für Konsumentinnen und Konsumenten bestimmt sind |
 | " | Mandeln | 35 mg/kg | unverarbeitet ganz, gerieben, gemahlen, geknackt oder gehackt, die für Konsumentinnen und Konsumenten bestimmt sind |
 | " | Maniok (Kassawawurzel) | 50 mg/kg | frisch, geschält |
 | " | Maniok-Mehl und Tapiokamehl | 10 mg/kg |  |
+| " | Steinobstbrände | 70 mg/l | bezogen auf reinen Alkohol; gesamt als HCN |
 | Erucasäure | pflanzliche Öle und Fette | 20 g/kg | ausgenommen Leindotteröl, Senföl und Borretschöl; zum unmittelbaren Verzehr oder zur Verwendung als Lebensmittelzutat bestimmt; der Höchstgehalt bezieht sich auf den Gehalt an Erucasäure; bezogen auf den Gesamtgehalt an Fettsäuren in der Fettphase von Lebensmitteln |
 | " | Leindotteröl, Senföl und Borretschöl | 50 g/kg | mit Zustimmung der zuständigen Behörde gilt der Höchstgehalt nicht für vor Ort erzeugtes und verzehrtes Senföl; der Höchstgehalt bezieht sich auf den Gehalt an Erucasäure; bezogen auf den Gesamtgehalt an Fettsäuren in der Fettphase von Lebensmitteln |
 | " | Senf | 35 g/kg | der Höchstgehalt bezieht sich auf den Gehalt an Erucasäure; bezogen auf den Gesamtgehalt an Fettsäuren in der Fettphase von Lebensmitteln |
@@ -1124,7 +1119,7 @@ Anhang 9
 | Okadainsäure | " | 160 µg/kg | Okadainsäure, Dinophysistoxine und Pectenotoxine insgesamt, als Okadainsäure-Äquivalente |
 | Pectenotoxine | " |  | siehe Okadainsäure |
 | Saxitoxin | " |  | siehe Lähmungen hervorrufende Algentoxine |
-| Yessotoxine | " | 3500 µg/kg | als Yessotoxin-Äquivalente |
+| Yessotoxine | " | 3750 µg/kg | als Yessotoxin-Äquivalente |
 | Kontaminanten aus der Herstellung von Gelatine und Kollagen |  |  |  |
 | Schwefeldioxid (SO<sub>2</sub>) | Gelatine | 50 mg/kg |  |
 | " | Kollagen | 50 mg/kg |  |
@@ -1132,8 +1127,6 @@ Anhang 9
 | " | Kollagen | 10 mg/kg |  |
 | Kontaminanten aus der Herstellung von alkoholischen Getränken |  |  |  |
 | Ethylcarbamat | Spirituosen | 1 mg/l | gilt nicht für Spirituosen die vor 2003 erzeugt wurden (Datum der Destillation) |
-| Hydrogencyanid | Brand aus Steinobsttrester | 70 mg/l | bezogen auf reinen Alkohol; gesamt als HCN |
-| " | Steinobstbrände | 70 mg/l | " |
 | Methanol | Apfelbrand | 1200 g/hl | bezogen auf reinen Alkohol |
 | " | Aprikosenbrand | 1200 g/hl | " |
 | " | Birnenbrand | 1200 g/hl | ausgenommen Williamsbirnenbrand: bezogen auf reinen Alkohol |
@@ -1142,7 +1135,9 @@ Anhang 9
 | " | Brandy oder Weinbrand | 200 g/hl | " |
 | " | Branntwein | 200 g/hl | " |
 | " | Brombeerbrand | 1200 g/hl | " |
+| " | Elsbeerenbrand | 1350 g/hl | bezogen auf reinen Alkohol |
 | " | Enzian | 1500 g/hl | " |
+| " | Hagebuttenbrand | 1350 g/hl | bezogen auf reinen Alkohol |
 | " | Himbeerbrand | 1200 g/hl | " |
 | " | Holunderbeerenbrand | 1350 g/hl | " |
 | " | Johannisbeerenbrand | 1350 g/hl | aus roten und/oder schwarzen Johannisbeeren; bezogen auf reinen Alkohol |
@@ -1152,6 +1147,7 @@ Anhang 9
 | " | Pfirsichbrand | 1200 g/hl | bezogen auf reinen Alkohol |
 | " | Pflaumenbrand | 1200 g/hl | " |
 | " | Quittenbrand | 1350 g/hl | " |
+| " | Speierlingbrand | 1350 g/hl | bezogen auf reinen Alkohol |
 | " | Spirituosen | 1000 g/hl | übrige; bezogen auf reinen Alkohol |
 | " | Tresterbrand oder Trester | 1000 g/hl | bezogen auf reinen Alkohol |
 | " | Vogelbeerenbrand | 1350 g/hl | " |
@@ -1164,13 +1160,12 @@ Anhang 9
 | Delta-9-Tetrahydrocannabinol-Äquivalente (Δ<sup>9</sup>-THC-Äquivalente) | gemahlene Hanfsamen, (teilweise) entfettete Hanfsamen und andere aus Hanfsamen gewonnene/verarbeitete Erzeugnisse | 3 mg/kg | ausgenommen Hanfsamenöl |
 | " | Hanfsamen | 3 mg/kg |  |
 | " | Hanfsamenöl | 7,5 mg/kg |  |
-| Morphin | Mohnsamen | 30 mg/kg | berechnet als Base |
 
 ## Teil C: Methoden
 
-1 Werden Lebensmittel zur Kontrolle des Gehalts an weiteren mikrobiellen Toxinen untersucht, so sind die Anforderungen gemäss Anhang III der Verordnung (EU) 2074/2005<sup>[^24]</sup> zu berücksichtigen.
+1 Werden Lebensmittel zur Kontrolle des Gehalts an weiteren mikrobiellen Toxinen untersucht, so sind die Anforderungen gemäss Anhang III der Verordnung (EU) 2074/2005<sup>[^25]</sup> zu berücksichtigen.
 
-2 Werden Lebensmittel zur Kontrolle des Gehalts an Kontaminanten aus der Herstellung von Gelatine und Kollagen untersucht, so gelten die Anforderungen gemäss dem Europäischen Arzneibuch *Pharmacopoea Europaea,* 10. Ausgabe (Ph. Eur. 10), vom November 2018<sup>[^25]</sup>.
+2 Werden Lebensmittel zur Kontrolle des Gehalts an Kontaminanten aus der Herstellung von Gelatine und Kollagen untersucht, so gelten die Anforderungen gemäss dem Europäischen Arzneibuch *Pharmacopoea Europaea,* 10. Ausgabe (Ph. Eur. 10), vom November 2018<sup>[^26]</sup>.
 
 Anhang 10
 
@@ -1288,7 +1283,7 @@ Anhang 11
 
 ## Teil B: Methoden
 
-Die Lebensmittel sind zur Kontrolle des Gehalts an Acrylamid nach den Anforderungen gemäss Anhang III der Verordnung (EU) 2017/2158[^26] zu untersuchen.
+Die Lebensmittel sind zur Kontrolle des Gehalts an Acrylamid nach den Anforderungen gemäss Anhang III der Verordnung (EU) 2017/2158[^27] zu untersuchen.
 
 [^1]: SR 817.02
 [^2]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2317).
@@ -1306,13 +1301,14 @@ Die Lebensmittel sind zur Kontrolle des Gehalts an Acrylamid nach den Anforderun
 [^14]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2317).
 [^15]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2317).
 [^16]: Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2317).
-[^17]: Eingefügt durch Ziff. I der V des BLV vom 12. März 2018 (AS 2018 1539). Fassung gemäss Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2317).
-[^18]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 847).
+[^17]: Eingefügt durch Ziff. I der V des BLV vom 12. März 2018 (AS 2018 1539). Aufgehoben durch Ziff. I der V des BLV vom 26. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 809).
+[^18]: Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2023 (AS 2023 847). Aufgehoben durch Ziff. I der V des BLV vom 26. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 809).
 [^19]: Eingefügt durch Ziff. I der V des BLV vom 2. Juni 2025, in Kraft seit 1. Juli 2025 (AS 2025 391).
-[^20]: SR 817.021.23
+[^20]: Eingefügt durch Ziff. I der V des BLV vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 809).
 [^21]: SR 817.021.23
 [^22]: SR 817.021.23
 [^23]: SR 817.021.23
-[^24]: Verordnung (EG) 2074/2005 der Kommission vom 5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates fallende Erzeugnisse und für die in den Verordnungen (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vorgesehenen amtlichen Kontrollen, zur Abweichung von der Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005, S. 27, zuletzt geändert durch Durchführungsverordnung (EU) 2019/1139, ABl. L 180 vom 4.7.2019, S. 12.
-[^25]: Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, http://www.bundespublikationen.admin.ch , zu den in der Gebührenverordnung Publikationen vom 19. Nov. 2014 (GebV-Publ; SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
-[^26]: Verordnung (EU) 2017/2158 der Kommission vom 20. November 2017 zur Festlegung von Minimierungsmassnahmen und Richtwerte für die Senkung des Acrylamidgehalts in Lebensmitteln, Fassung gemäss ABl. L 304 vom 21.11.2017, S. 24.
+[^24]: SR 817.021.23
+[^25]: Verordnung (EG) 2074/2005 der Kommission vom 5. Dezember 2005 zur Festlegung von Durchführungsvorschriften für bestimmte unter die Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates fallende Erzeugnisse und für die in den Verordnungen (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vorgesehenen amtlichen Kontrollen, zur Abweichung von der Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und des Rates und zur Änderung der Verordnungen (EG) Nr. 853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom 22.12.2005, S. 27, zuletzt geändert durch Durchführungsverordnung (EU) 2019/1139, ABl. L 180 vom 4.7.2019, S. 12.
+[^26]: Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL), Verkauf Bundespublikationen, 3003 Bern, http://www.bundespublikationen.admin.ch , zu den in der Gebührenverordnung Publikationen vom 19. Nov. 2014 (GebV-Publ; SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
+[^27]: Verordnung (EU) 2017/2158 der Kommission vom 20. November 2017 zur Festlegung von Minimierungsmassnahmen und Richtwerte für die Senkung des Acrylamidgehalts in Lebensmitteln, Fassung gemäss ABl. L 304 vom 21.11.2017, S. 24.

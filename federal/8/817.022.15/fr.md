@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les teneurs maximales en contaminants (Ordonnance sur les contaminants, OCont)"
 short: "OCont"
 lang: "fr"
-version: "2025-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20250908/fr/xml/fedlex-data-admin-ch-eli-cc-2017-156-20250908-fr-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-156-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les teneurs maximales en contaminants
 
 (Ordonnance sur les contaminants, OCont)
 
-du 16 décembre 2016 (État le 8 septembre 2025)
+du 16 décembre 2016 (État le 1<sup>er</sup> janvier 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -144,21 +144,17 @@ La dérogation prévue à l’al. 2 ne s’applique pas aux établissements qui 
 
 Les denrées alimentaires qui ne satisfont pas aux exigences de la présente ordonnance peuvent encore être fabriquées ou importées selon l’ancien droit jusqu’au 30 avril 2018. Elles peuvent être remises au consommateur jusqu’à épuisement des stocks.
 
-###### Art. 8a[^17] Disposition transitoire de la modification du 27 mai 2020
+###### Art. 8a[^17]
 
-<sup>1</sup> Les denrées alimentaires non conformes aux annexes 2 à 4, 8 et 9 de la modification du 27 mai 2020 peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 31 décembre 2020 et remises aux consommateurs jusqu’à épuisement des stocks.
-
-<sup>2</sup> Les mesures à prendre en vertu des art. 5*a* et 5*b* doivent être mises en œuvre jusqu’au 30 juin 2021.
-
-###### Art. 8b[^18] Disposition transitoire de la modification du 8 décembre 2023
-
-<sup>1</sup> Les denrées alimentaires non conformes à la modification du 8 décembre 2023 peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 31 janvier 2025 et remises au consommateur jusqu’à épuisement des stocks.
-
-<sup>2</sup> Par dérogation à l’al. 1, les denrées alimentaires qui ne sont pas conformes aux teneurs maximales en substances perfluoroalkylées (PFAS) fixées à l’annexe 8*a* peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 31 juillet 2024 et remises au consommateur jusqu’à épuisement des stocks.
+###### Art. 8b[^18]
 
 ###### Art. 8c[^19] Disposition transitoire relative à la modification du 2 juin 2025
 
 Les denrées alimentaires non conformes à la modification du 2 juin 2025 peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 30 juin 2026 et remises aux consommateurs jusqu’à épuisement des stocks.
+
+###### Art. 8d[^20] Disposition transitoire de la modification du 26 novembre 2025
+
+Les denrées alimentaires non conformes à la modification du 26 novembre 2025 peuvent encore être importées et fabriquées selon l’ancien droit jusqu’au 30 juin 2026 et remises aux consommateurs jusqu’à épuisement des stocks.
 
 ###### Art. 9 Entrée en vigueur
 
@@ -176,7 +172,7 @@ Annexe 1
 
 2 Si aucune information sur le mode de culture de la salade n’est disponible, il convient d’utiliser la valeur la plus stricte pour les nitrates.
 
-3 Pour les fruits, légumes et céréales, il est fait référence aux produits répertoriés dans chaque catégorie, tels que définis à l’annexe 1 de l’ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d’origine végétale ou animale (OPOVA)[^20]. La teneur maximale applicable aux fruits ne l’est pas aux fruits à coque.
+3 Pour les fruits, légumes et céréales, il est fait référence aux produits répertoriés dans chaque catégorie, tels que définis à l’annexe 1 de l’ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d’origine végétale ou animale (OPOVA)[^21]. La teneur maximale applicable aux fruits ne l’est pas aux fruits à coque.
 
 ## Partie B: tableau
 
@@ -244,7 +240,7 @@ En l’absence d’une indication claire précisant que les denrées alimentaire
 
 Pour les arachides et autres graines oléagineuses destinées à être broyées, des exceptions sont possibles en ce qui concerne le respect des teneurs maximales fixées à la partie B pour les produits qui doivent être soumis à un tri ou à un autre traitement physique avant leur consommation ou leur utilisation comme ingrédient alimentaire. Dans ce cas, les envois doivent porter un étiquetage mettant clairement en évidence leur usage prévu et comportant la mention suivante: «Produit destiné à être broyé pour la fabrication d’huile végétale raffinée». Cette mention doit figurer sur chaque emballage de l’envoi, tel que sac ou boîte, et sur le(s) document(s) d’accompagnement. La destination définitive doit être une installation de broyage.
 
-10 Pour les fruits, légumes et céréales, il est fait référence aux produits répertoriés dans chaque catégorie, tels que définis à l’annexe 1 OPOVA[^21]. La teneur maximale applicable aux fruits ne l’est pas aux fruits à coque.
+10 Pour les fruits, légumes et céréales, il est fait référence aux produits répertoriés dans chaque catégorie, tels que définis à l’annexe 1 OPOVA[^22]. La teneur maximale applicable aux fruits ne l’est pas aux fruits à coque.
 
 11 La teneur maximale en alcaloïdes de l’ergot correspond à la somme inférieure des 12 alcaloïdes de l’ergot suivants:
 
@@ -332,11 +328,8 @@ Dans la somme inférieure, la contribution de chaque épimère non quantifié es
 | " | produits de la mouture de maïs | 750 µg/kg | destinés à la consommation humaine directe |
 | " | produits de la mouture de maïs | 1000 µg/kg | non destinés à la consommation humaine directe |
 | Fumonisines (somme de B<sub>1</sub> et B<sub>2</sub>) | céréales pour petit déjeuner et collations à base de maïs | 800 µg/kg |  |
-| " | farine et produits de mouture de maïs obtenus par soufflage ou grillage | 2000 µg/kg | dont la taille des particules est ≤ 500 micromètres, qui ne sont pas destinés à la consommation humaine directe |
-| " | maïs brut | 4000 µg/kg | sauf maïs brut destiné à être transformé par mouture humide |
-| " | maïs destiné à la consommation humaine directe | 1000 µg/kg | sauf céréales pour petit déjeuner et collations à base de maïs et préparations à base de céréales et autres aliments à base de maïs pour nourrissons et enfants en bas âge; denrées alimentaires à base de maïs destinées à la consommation humaine directe |
-| " | préparations à base de céréales et autres aliments à base de maïs pour nourrissons et enfants en bas âge | 200 µg/kg |  |
-| " | produits de mouture de maïs, en gruaux, semoule ou granules | 1400 µg/kg | dont la taille des particules est > 500 micromètres, qui ne sont pas destinés à la consommation humaine directe |
+| " | produits de mouture de maïs | 1400 µg/kg | moins de 90 %, mesurés en poids, des particules du produit de mouture ont une taille ≤ 500 micromètres; non destinés à la consommation humaine directe |
+| " | farine de maïs et produits de mouture de maïs | 2000 µg/kg | au moins 90 %, mesurés en poids, des particules du produit de mouture ont une taille ≤ 500 micromètres; non destinés à la consommation humaine directe |
 | Ochratoxine A | boissons non alcooliques à base de malt | 3 µg/kg |  |
 | " | café soluble | 5 µg/kg |  |
 | " | café torréfié | 3 µg/kg | sauf café soluble; en grains ou moulu |
@@ -407,14 +400,13 @@ Dans la somme inférieure, la contribution de chaque épimère non quantifié es
 | " | sons de céréales autres que l’avoine | 50 μg/kg |  |
 | Zéaralénone | céréales non transformées | 100 µg/kg | à l’exclusion du maïs non transformé et du riz |
 | " | céréales, son et germes de céréales destinés à la consommation humaine directe farine et semoule de céréales | 75 µg/kg | à l’exclusion du maïs destiné à la consommation humaine directe, des collations et des céréales pour petit-déjeuner; à l’exclusion des produits de mouture de maïs, en gruaux, semoule ou granules, et des autres denrées alimentaires pour bébés destinés aux nourrissons et aux enfants en bas âge; à l’exclusion du riz et des produits à base de riz (produits dont les seuls ingrédients céréaliers sont le riz ou des produits transformés à partir du riz) |
-| " | denrées alimentaires à base de maïs transformé destinées aux nourrissons et enfants en bas âge | 20 µg/kg |  |
-| " | farine et produits de mouture de maïs obtenus par soufflage ou grillage | 300 µg/kg | dont la taille des particules est ≤ 500 micromètres, et qui ne sont pas destinés à la consommation humaine directe |
+| " | farine de maïs et produits de mouture de maïs | 300 µg/kg | au moins 90 %, mesurés en poids, des particules du produit de mouture ont une taille ≤ 500 micromètres; non destinés à la consommation humaine directe |
 | " | huile de maïs | 400 µg/kg | raffinée |
 | " | maïs destiné à la consommation humaine directe, collations et céréales pour le petit‑déjeuner à base de maïs | 100 µg/kg |  |
 | " | maïs non transformé | 350 µg/kg | à l’exclusion du maïs non transformé destiné à être transformé par mouture humide |
 | " | pain, pâtisseries, biscuits, collations aux céréales et céréales pour le petit-déjeuner | 50 µg/kg | à l’exclusion des collations au maïs et des céréales pour petit-déjeuner à base de maïs; à l’exclusion de produits à base de riz (produits dont les seuls ingrédients céréaliers sont le riz ou des produits transformés à partir du riz); y compris les petits produits de boulangerie |
 | " | préparations à base de céréales et denrées alimentaires pour bébés destinés aux nourrissons et aux enfants en bas âge | 20 µg/kg | à l’exclusion des produits à base de riz (produits dont les seuls ingrédients céréaliers sont le riz ou des produits transformés à partir du riz) |
-| " | produits de la mouture de maïs, en gruaux, semoule ou granules | 200 µg/kg | dont la taille des particules est > 500 micromètres, et qui ne sont pas destinés à la consommation humaine directe |
+| " | produits de mouture de maïs | 200 µg/kg | moins de 90 %, mesurés en poids, des particules du produit de mouture ont une taille ≤ 500 micromètres; non destinés à la consommation humaine directe |
 
 Annexe 3
 
@@ -438,7 +430,7 @@ Annexe 3
 
 7 Les teneurs maximales pour les céréales s’appliquent aux grains.
 
-8 Pour les fruits, légumes et céréales, il est fait référence aux produits répertoriés dans chaque catégorie, tels que définis à l’annexe 1 OPOVA[^22]. La teneur maximale applicable aux fruits ne l’est pas aux fruits à coque.
+8 Pour les fruits, légumes et céréales, il est fait référence aux produits répertoriés dans chaque catégorie, tels que définis à l’annexe 1 OPOVA[^23]. La teneur maximale applicable aux fruits ne l’est pas aux fruits à coque.
 
 9 La teneur maximale ne s’applique pas aux fruits à coque destinés au broyage et au raffinage d’huiles, à condition que les fruits à coque pressés restants ne soient pas mis sur le marché en tant que denrées alimentaires. Si les fruits à coque pressés restants sont mis sur le marché en tant que denrées alimentaires, la teneur maximale s’applique en tenant compte de l’art. 4, al. 1 et 2.
 
@@ -500,11 +492,11 @@ Annexe 3
 | " | céphalopodes | 1 | sans viscères |
 | " | céréales | 0,1 | sauf orge, blé dur, riz, seigle, quinoa, gluten de blé, son de blé et germes de blé |
 | " | collagène | 0,5 |  |
-| " | compléments alimentaires | 1 | sauf compléments alimentaires composés exclusivement ou principalement d’algues marines séchées, de produits issus d’algues marines ou de mollusques bivalves séchés |
-| " | compléments alimentaires composés exclusivement ou principalement d’algues marines séchées, de produits issus d’algues marines ou de mollusques bivalves séchés | 3 |  |
+| " | compléments alimentaires | 1 | sauf compléments alimentaires composés à au moins 80 % d’algues marines séchées, de produits issus d’algues marines ou de mollusques bivalves séchés |
+| " | compléments alimentaires composés à au moins 80 % d’algues marines séchées, de produits issus d’algues marines ou de mollusques bivalves séchés | 3 |  |
 | " | crabes et crustacés de type crabe (*Brachyura* et *Anomura*) | 0,5 | chair musculaire des appendices |
 | " | crustacés | 0,5 | chair musculaire des appendices et de l’abdomen |
-| " | denrées alimentaires destinées aux sportifs ayant une teneur définie en vitamines et en sels minéraux ou en autres substances pertinentes pour les sportifs | 1 | sauf boissons et produits composés exclusivement ou principalement d’algues marines séchées, de produits issus d’algues marines ou de mollusques bivalves séchés |
+| " | denrées alimentaires destinées aux sportifs ayant une teneur définie en vitamines et en sels minéraux ou en autres substances pertinentes pour les sportifs | 1 | sauf boissons et produits composés à au moins 80 % d’algues marines séchées, de produits issus d’algues marines ou de mollusques bivalves séchés |
 | " | épinards et feuilles similaires | 0,2 |  |
 | " | fèves de soja | 0,2 |  |
 | " | fines herbes fraîches | 0,2 |  |
@@ -920,7 +912,8 @@ Annexe 7
 |---|---|---|---|
 | Substance | Denrée alimentaire | Teneur maximale (mg/kg) | Remarques |
 | Mélamine | préparations pour nourrissons et préparations de suite en poudre | 1 | les teneurs maximales ne s’appliquent pas aux denrées alimentaires pour lesquelles il peut être prouvé qu’une teneur en mélamine supérieure à 2,5 mg/kg résulte de l’utilisation autorisée de cyromazine en tant qu’insecticide; la teneur en mélamine ne doit pas être supérieure à celle en cyromazine |
-| " | toutes denrées alimentaires | 2,5 | sauf préparations pour nourrissons et préparations de suite; les teneurs maximales ne s’appliquent pas aux denrées alimentaires pour lesquelles il peut être prouvé qu’une teneur en mélamine supérieure à 2,5 mg/kg résulte de l’utilisation autorisée de cyromazine en tant qu’insecticide; la teneur en mélamine ne doit pas être supérieure à celle en cyromazine |
+| " | préparations pour nourrissons et préparations de suite liquides | 0,15 | les teneurs maximales ne s’appliquent pas aux denrées alimentaires pour lesquelles il peut être prouvé qu’une teneur en mélamine supérieure à 2,5 mg/kg résulte de l’utilisation autorisée de cyromazine en tant qu’insecticide; la teneur en mélamine ne doit pas être supérieure à celle en cyromazine |
+|  | toutes denrées alimentaires | 2,5 | sauf préparations pour nourrissons et préparations de suite; les teneurs maximales ne s’appliquent pas aux denrées alimentaires pour lesquelles il peut être prouvé qu’une teneur en mélamine supérieure à 2,5 mg/kg résulte de l’utilisation autorisée de cyromazine en tant qu’insecticide; la teneur en mélamine ne doit pas être supérieure à celle en cyromazine |
 
 Annexe 8
 
@@ -974,7 +967,7 @@ Annexe 8
 
 3 Dans le cas des alcaloïdes opioïdes, les teneurs maximales se rapportent à la somme de la morphine et de la codéine, pour laquelle un facteur de 0,2 est appliqué à la teneur en codéine. Par conséquent, la teneur maximale se rapporte à la somme de morphine + 0,2 × codéine.
 
-4 Pour les fruits, les légumes et les céréales, il est fait référence aux produits mentionnés dans chaque catégorie, tels que définis à l’annexe 1 de l’OPOVA[^23]. La teneur maximale pour les fruits ne s’applique pas aux fruits à coque.
+4 Pour les fruits, les légumes et les céréales, il est fait référence aux produits mentionnés dans chaque catégorie, tels que définis à l’annexe 1 de l’OPOVA[^24]. La teneur maximale pour les fruits ne s’applique pas aux fruits à coque.
 
 5 La teneur maximale applicable à l’acide cyanhydrique, y compris l’acide cyanhydrique lié dans les glycosides cyanogènes, ne s’applique pas aux graines de lin entières, broyées, moulues, brisées ou concassées et aux amandes amères non transformées entières, broyées, moulues, brisées ou concassées destinées au consommateur et remises en petites quantités lorsque l’avertissement «À utiliser uniquement pour la cuisson et la pâtisserie. Ne pas consommer cru!» apparaît sur l’emballage. Ces graines de lin entières, broyées, moulues, brisées ou concassées, remises avec cet avertissement, doivent avoir une teneur maximale en acide cyanhydrique de 250 mg/kg.
 
@@ -988,6 +981,8 @@ Annexe 8
 | Atropine | préparations à base de céréales et autres aliments pour nourrissons et enfants en bas âge contenant du millet, du sorgho, du sarrasin, du maïs ou des produits qui en sont dérivés | 1 µg/kg | rapportée au produit tel qu’il est mis sur le marché |
 | Acide cyanhydrique, y compris l’acide cyanhydrique lié dans les glycosides cyanogènes | amandes d’abricot | 20 mg/kg | non transformées entières, broyées, moulues, brisées ou concassées, et destinées au consommateur |
 | " | amandes | 35 mg/kg | non transformées entières, broyées, moulues, brisées ou concassées, et destinées au consommateur |
+| " | eaux-de-vie de fruits à noyau | 70 mg/l | rapporté à l’alcool pur; total en HCN |
+| " | eaux-de-vie de marc de fruits à noyau | 70 mg/l | " |
 | " | graines de lin | 250 mg/kg | non transformées, entières, broyées, moulues, brisées ou concassées, à l’exclusion des graines de lin non destinées au consommateur et des graines oléagineuses destinées à être broyées pour la fabrication d’huile végétale raffinée, à condition que les graines oléagineuses pressées restantes ne soient pas mises sur le marché en tant que denrées alimentaires. Si les graines oléagineuses pressées restantes sont mises sur le marché en tant que denrées alimentaires, la teneur maximale s’applique en tenant compte de l’art. 4, al. 1 et 2. |
 | " | " | 150 mg/kg | entières, broyées, moulues, brisées ou concassées et destinées au consommateur |
 | " | manioc (racine de manioc) | 50 mg/kg | frais, épluché |
@@ -1144,7 +1139,7 @@ Annexe 9
 | Phycotoxines paralysantes (PSP, paralytic shellfish poison) | " | 800 µg/kg | somme |
 | Saxitoxine | " |  | voir phycotoxines paralysantes |
 | Toxines botuliniques | toutes denrées alimentaires | nd | méthode la plus sensible |
-| Yessotoxines | mollusques bivalves | 3500 µg/kg | en équivalent de yessotoxine |
+| Yessotoxines | " | 3750 µg/kg | en équivalent de yessotoxine |
 | Contaminants dans la production de gélatine et de collagène |  |  |  |
 | Dioxyde de soufre (SO<sub>2</sub>) | collagène | 50 mg/kg |  |
 | " | gélatine | 50 mg/kg |  |
@@ -1152,11 +1147,11 @@ Annexe 9
 | " | gélatine | 10 mg/kg |  |
 | Contaminants dans la production de boissons alcooliques |  |  |  |
 | Carbamate d’éthyle | boissons spiritueuses | 1 mg/l | n’est pas applicable aux spiritueux produits avant 2003 (date de distillation) |
-| Cyanure d’hydrogène | eaux-de-vie de fruits à noyau | 70 mg/l | rapporté à l’alcool pur; total en HCN |
-| " | eaux-de-vie de marc de fruits à noyau | 70 mg/l | " |
 | Méthanol | boissons spiritueuses | 1000 g/hl | autres; rapporté à l’alcool pur |
 | " | *Brandy ou Weinbrand* | 200 g/hl | rapporté à l’alcool pur |
 | " | eau-de-vie d’abricot | 1200 g/hl | " |
+| " | eau-de-vie d’alisier | 1350 g/hl | rapporté à l’alcool pur |
+| " | eau-de-vie d’églantier | 1350 g/hl | rapporté à l’alcool pur |
 | " | eau-de-vie de baies de genièvre | 1350 g/hl | " |
 | " | eau-de-vie de baies de sorbier | 1350 g/hl | " |
 | " | eau-de-vie de cidre et de poiré | 1000 g/hl | y compris eau-de-vie de cidre et de poiré; rapporté à l’alcool pur |
@@ -1174,6 +1169,7 @@ Annexe 9
 | " | eau-de-vie de pomme | 1200 g/hl | " |
 | " | eau-de-vie de prune | 1200 g/hl | " |
 | " | eau-de-vie de quetsche | 1200 g/hl | " |
+| " | eau-de-vie de sorbier | 1350 g/hl | rapporté à l’alcool pur |
 | " | eau-de-vie de sureau | 1350 g/hl | " |
 | " | eau-de-vie de vin | 200 g/hl | " |
 | " | gentiane | 1500 g/hl | " |
@@ -1184,13 +1180,12 @@ Annexe 9
 | Équivalents de delta‑9‑tétrahydrocannabinol (Δ<sup>9</sup>-THC) | chènevis moulu, chènevis (partiellement) dégraissé et autres produits dérivés ou transformés du chènevis | 3 mg/kg | à l’exclusion de l’huile de chènevis |
 | " | chènevis (graines de chanvre) | 3 mg/kg |  |
 | " | huile de chènevis | 7,5 mg/kg |  |
-| Morphine | graines de pavot | 30 mg/kg | calculé comme base |
 
 ## Partie C: méthodes
 
-1 Lorsque des denrées alimentaires sont analysées pour déterminer leur teneur en autres toxines microbiennes, il faut respecter les exigences fixées à l’annexe III du règlement (UE) 2074/2005<sup>[^24]</sup>.
+1 Lorsque des denrées alimentaires sont analysées pour déterminer leur teneur en autres toxines microbiennes, il faut respecter les exigences fixées à l’annexe III du règlement (UE) 2074/2005<sup>[^25]</sup>.
 
-2 Lorsque des denrées alimentaires sont analysées pour déterminer leur teneur en contaminants provenant de la production de gélatine et de collagène, il faut respecter les exigences de la la *Pharmacopoea Europaea*, 10<sup>e</sup> édition (Ph. Eur. 10) de novembre 2018 et le supplément 10.1 à la *Pharmacopoea Europaea* de mars 2019[^25].
+2 Lorsque des denrées alimentaires sont analysées pour déterminer leur teneur en contaminants provenant de la production de gélatine et de collagène, il faut respecter les exigences de la la *Pharmacopoea Europaea*, 10<sup>e</sup> édition (Ph. Eur. 10) de novembre 2018 et le supplément 10.1 à la *Pharmacopoea Europaea* de mars 2019[^26].
 
 Annexe 10
 
@@ -1307,7 +1302,7 @@ Annexe 11
 
 ## Partie B: méthodes
 
-Les denrées alimentaires doivent être analysées pour vérifier leur teneur en acrylamide conformément aux exigences de l’annexe III du règlement (UE) 2017/2158[^26].
+Les denrées alimentaires doivent être analysées pour vérifier leur teneur en acrylamide conformément aux exigences de l’annexe III du règlement (UE) 2017/2158[^27].
 
 [^1]: RS 817.02
 [^2]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
@@ -1325,13 +1320,14 @@ Les denrées alimentaires doivent être analysées pour vérifier leur teneur en
 [^14]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
 [^15]: Introduit par le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
 [^16]: Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
-[^17]: Introduit par le ch. I de l’O de l’OSAV du 12 mars 2018 (RO 2018 1539). Nouvelle teneur selon le ch. I de l’O du DFI du 27 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2317).
-[^18]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 847).
+[^17]: Introduit par le ch. I de l’O de l’OSAV du 12 mars 2018 (RO 2018 1539). Abrogé par le ch. I de l’O de l’OSAV du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 809).
+[^18]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023 (RO 2023 847). Abrogé par le ch. I de l’O de l’OSAV du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 809).
 [^19]: Introduit par le ch. I de l’O de l’OSAV du 2 juin 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 391).
-[^20]: RS 817.021.23
+[^20]: Introduit par le ch. I de l’O de l’OSAV du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 809).
 [^21]: RS 817.021.23
 [^22]: RS 817.021.23
 [^23]: RS 817.021.23
-[^24]: Règlement (CE) n° 2074/2005 de la Commission du 5 décembre 2005 établissant les mesures d’application relatives à certains produits régis par le règlement (CE) n° 853/2004 du Parlement européen et du Conseil et à l’organisation des contrôles officiels prévus par les règlements (CE) n° 854/2004 du Parlement européen et du Conseil et (CE) n° 882/2004 du Parlement européen et du Conseil, portant dérogation au règlement (CE) n° 852/2004 du Parlement européen et du Conseil et modifiant les règlements (CE) n° 853/2004 et (CE) n° 854/2004, JO L 338 du 22.12.2005, p. 27; modifié en dernier lieu par le règlement d’exécution (UE) n° 2019/1139, JO L 180 du 4.7.2019, p. 12
-[^25]: Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch , aux conditions fixées par l’ordonnance du 19 nov. 2014 sur les émoluments relatifs aux publications (OEmol-Publ; RS 172.041.11). Jusqu’à la publication de la version allemande, les épreuves des textes en langue allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse des produits thérapeutiques (Swissmedic).
-[^26]: Règlement (UE) 2017/2158 de la Commission du 20 novembre 2017 établissant des mesures d’atténuation et des teneurs de référence pour la réduction de la présence d’acrylamide dans les denrées alimentaires, version du JO L 304 du 21.11.2017, p. 24
+[^24]: RS 817.021.23
+[^25]: Règlement (CE) n° 2074/2005 de la Commission du 5 décembre 2005 établissant les mesures d’application relatives à certains produits régis par le règlement (CE) n° 853/2004 du Parlement européen et du Conseil et à l’organisation des contrôles officiels prévus par les règlements (CE) n° 854/2004 du Parlement européen et du Conseil et (CE) n° 882/2004 du Parlement européen et du Conseil, portant dérogation au règlement (CE) n° 852/2004 du Parlement européen et du Conseil et modifiant les règlements (CE) n° 853/2004 et (CE) n° 854/2004, JO L 338 du 22.12.2005, p. 27; modifié en dernier lieu par le règlement d’exécution (UE) n° 2019/1139, JO L 180 du 4.7.2019, p. 12
+[^26]: Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch , aux conditions fixées par l’ordonnance du 19 nov. 2014 sur les émoluments relatifs aux publications (OEmol-Publ; RS 172.041.11). Jusqu’à la publication de la version allemande, les épreuves des textes en langue allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse des produits thérapeutiques (Swissmedic).
+[^27]: Règlement (UE) 2017/2158 de la Commission du 20 novembre 2017 établissant des mesures d’atténuation et des teneurs de référence pour la réduction de la présence d’acrylamide dans les denrées alimentaires, version du JO L 304 du 21.11.2017, p. 24
