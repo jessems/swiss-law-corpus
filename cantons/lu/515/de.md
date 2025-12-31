@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "515"
 title: "Gesetz über die Lehrerinnen- und Lehrerbildung und die Pädagogische Hochschule Luzern"
 lang: "de"
-version: "2014-11-30"
-source: "https://www.lexfind.ch/tolv/184720/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10005"
 format: "pdf"
 ---
@@ -14,10 +14,10 @@ Gesetz
 über die Lehrerinnen- und Lehrerbildung
 und die Pädagogische Hochschule Luzern
 (PH-Gesetz)
-vom 10. Dezember 2012 (Stand 30. November 2014)
+vom 10. Dezember 2012 (Stand 1. Januar 2026)
 
 Der Kantonsrat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 29. Mai 2012 1,
+nach Einsicht in die Botschaft des Regierungsrates vom 29. Mai 20121,
 beschliesst:
 
 1 Allgemeines
@@ -201,8 +201,7 @@ d.
 erlässt die Eignerstrategie der pädagogischen Hochschule.
 2
 Übersteigt die Nachfrage nach Ausbildungsplätzen den mittelfristig prognostizierten
-Bedarf an Lehrerinnen und Lehrern, kann der Regierungsrat die Zahl der Ausbildungsplätze pro Studiengang beschränken. Die Beschränkung muss anlässlich des Abschlusses
-der mehrjährigen Leistungsvereinbarung überprüft und allenfalls erneuert werden.
+Bedarf an Lehrerinnen und Lehrern, kann der Regierungsrat die Zahl der Ausbildungsplätze pro Studiengang beschränken. Die Beschränkung muss anlässlich des Abschlusses der mehrjährigen Leistungsvereinbarung überprüft und allenfalls erneuert werden.
 1
 
 § 11
@@ -284,7 +283,8 @@ Jahren gewählt. Der Regierungsrat kann von ihm gewählte Mitglieder aus wichtig
 Gründen abberufen.
 6
 
-Der Vorsteher oder die Vorsteherin des Bildungs- und Kulturdepartementes hat das Präsidium des PH-Rates inne. Im Übrigen konstituiert sich der PH-Rat selbst.
+Der Vorsteher oder die Vorsteherin des Bildungs- und Kulturdepartementes hat das
+Präsidium des PH-Rates inne. Im Übrigen konstituiert sich der PH-Rat selbst.
 
 § 14
 
@@ -322,9 +322,8 @@ j.
 erlässt Studienreglemente, soweit er diese Zuständigkeit nicht auf ein anderes Organ übertragen hat,
 k.
 schliesst im Rahmen seiner Entscheidungs- und Finanzkompetenzen Vereinbarungen mit Dritten ab,
-l.
-wählt den Rektor oder die Rektorin und genehmigt auf Antrag des Rektors oder
-der Rektorin die Wahl der Mitglieder der Hochschulleitung.
+l. * stellt den Rektor oder die Rektorin an und genehmigt auf Antrag des Rektors oder
+der Rektorin die Anstellung der Mitglieder der Hochschulleitung.
 2
 Das Statut und die Reglemente der pädagogischen Hochschule sind in der Gesetzessammlung des Kantons Luzern zu veröffentlichen.
 
@@ -410,7 +409,8 @@ Die Studierenden der pädagogischen Hochschule, welche eine Grundausbildung abso
 
 2
 
-Die Vereinigung der Studierenden ist eine öffentlich-rechtliche Körperschaft des kantonalen Rechts mit eigener Rechtspersönlichkeit.
+Die Vereinigung der Studierenden ist eine öffentlich-rechtliche Körperschaft des
+kantonalen Rechts mit eigener Rechtspersönlichkeit.
 3
 
 Sie bezweckt die Mitsprache bei der Fortentwicklung der pädagogischen Hochschule
@@ -430,13 +430,13 @@ Gegen Studierende, die gegen Bestimmungen oder Anweisungen der pädagogischen
 Hochschule verstossen, können von der Schule Disziplinarmassnahmen verfügt werden.
 1
 
-8
-
-Nr. 515
-
 2
 
 Die strengste Disziplinarmassnahme ist der Ausschluss von der pädagogischen Hochschule. Die pädagogische Hochschule regelt das Nähere in einem Reglement.
+
+8
+
+Nr. 515
 
 3.5 Mitarbeitende
 § 21
@@ -478,14 +478,6 @@ sonstigen Erträgen und Drittmitteln.
 Der Regierungsrat regelt das Nähere durch Verordnung.
 1
 
-3
-
-SRL Nr. 600
-
-Nr. 515
-
-9
-
 § 24
 
 Finanzierungsbeiträge des Kantons
@@ -499,6 +491,16 @@ den Beiträgen für Studierende, für welche die pädagogische Hochschule keine
 Beiträge von Dritten erhält,
 c.
 dem Beitrag an die Gemeinkosten,
+1
+
+3
+
+SRL Nr. 600
+
+Nr. 515
+
+9
+
 d.
 dem Beitrag an die Infrastrukturkosten,
 e.
@@ -508,7 +510,6 @@ Die Höhe der Beiträge nach Absatz 1a und b ist so zu bemessen, dass die pädag
 Hochschule gleich viel einnimmt wie von Studierenden, bei denen sie Beiträge gemäss
 den interkantonalen Vereinbarungen erhält. Die übrigen Beiträge werden im jährlichen
 Leistungsauftrag mit Finanzierungsbeschluss festgelegt.
-1
 
 § 25
 
@@ -552,10 +553,6 @@ Sie bestimmt die mittelfristigen Entwicklungsschwerpunkte und Leistungsziele und
 die geplanten Finanzierungsbeiträge des Kantons fest.
 1
 
-10
-
-Nr. 515
-
 § 29
 
 Jährlicher Leistungsauftrag mit Finanzierungsbeschluss
@@ -565,6 +562,10 @@ Der jährliche Leistungsauftrag mit Finanzierungsbeschluss konkretisiert die meh
 2
 
 Im ersten Jahr einer Vereinbarungsperiode wird der Leistungsauftrag mit dem Abschluss der mehrjährigen Leistungsvereinbarung erteilt.
+
+10
+
+Nr. 515
 
 § 30
 
@@ -612,11 +613,6 @@ Prüfungs- und weitere Gebühren zu entrichten.
 
 Die Studiengebühren tragen zur Deckung der Kosten bei. Die Höhe der Gebühren für
 die Grundausbildungen und die Vorbereitungskurse orientiert sich an den Studiengebühren vergleichbarer Hochschulen der Schweiz. Die Studiengebühren für die übrigen Ausbildungsangebote sind in der Regel kostendeckend zu bemessen.
-
-Nr. 515
-
-11
-
 3
 
 Die Studiengebühren für ausländische Studierende können so festgelegt werden, dass
@@ -625,6 +621,10 @@ den inländischen Studierenden.
 4
 
 Der Regierungsrat regelt das Nähere durch Verordnung.
+
+Nr. 515
+
+11
 
 § 32
 
@@ -662,22 +662,13 @@ getroffen werden, kann innert 20 Tagen seit Zustellung beim Bildungs- und Kultur
 
 2
 
-Gegen Entscheide des Bildungs- und Kulturdepartementes ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege vom 3. Juli
-19724 nicht ausschliesst.
+Gegen Entscheide des Bildungs- und Kulturdepartementes ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege vom 3. Juli 19724 nicht ausschliesst.
 3
 
 Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
 4
 
 Vorbehalten sind die besonderen Bestimmungen für personalrechtliche und Gebührenentscheide.
-
-4
-
-SRL Nr. 40
-
-12
-
-Nr. 515
 
 5 Schlussbestimmungen
 § 35
@@ -686,6 +677,16 @@ Aufhebung eines Erlasses
 Das Gesetz über die Hochschule des Kantons Luzern in der Pädagogischen Hochschule
 Zentralschweiz vom 10. September 20015 wird aufgehoben.
 1
+
+4
+5
+
+SRL Nr. 40
+G 2002 93 (SRL Nr. 519)
+
+12
+
+Nr. 515
 
 § 36
 
@@ -697,7 +698,7 @@ Informatikgesetz vom 7. März 20057,
 b.
 Gesetz über die Volksschulbildung vom 22. März 19998,
 c.
-Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 2005 9,
+Gesetz über die Berufsbildung und die Weiterbildung vom 12. September 20059,
 d.
 Gesetz über die Gymnasialbildung vom 12. Februar 200110,
 e.
@@ -726,7 +727,6 @@ Inkrafttreten
 Das Gesetz tritt am 1. August 2013 in Kraft. Es unterliegt dem fakultativen Referendum13.
 1
 
-5
 6
 
 7
@@ -737,7 +737,6 @@ Das Gesetz tritt am 1. August 2013 in Kraft. Es unterliegt dem fakultativen Refe
 12
 13
 
-G 2002 93 (SRL Nr. 519)
 Die Erlassänderungen, die der Kantonsrat am 10. Dezember 2012 zusammen mit dem PH-Gesetz
 beschlossen hat, bilden gemäss § 36 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang
 wiedergegeben, der am 11. Mai 2013 in der Gesetzessammlung veröffentlicht wurde (G 2013 146).
@@ -758,22 +757,27 @@ Nr. 515
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 14 Abs. 1, l.
 § 30a
 
 Beschlussdatum
 10.12.2012
+20.10.2025
 31.03.2014
 
 Inkrafttreten
 01.08.2013
+01.01.2026
 30.11.2014
 
 Änderung
 Erstfassung
+geändert
 eingefügt
 
 Fundstelle G
 K 2012 3798 | G 2013 133
+G 2026-004
 G 2014 393
 
 14
@@ -784,22 +788,27 @@ Nr. 515
 Beschlussdatum
 10.12.2012
 31.03.2014
+20.10.2025
 
 Inkrafttreten
 01.08.2013
 30.11.2014
+01.01.2026
 
 Element
 Erlass
 § 30a
+§ 14 Abs. 1, l.
 
 Änderung
 Erstfassung
 eingefügt
+geändert
 
 Fundstelle G
 K 2012 3798 | G 2013 133
 G 2014 393
+G 2026-004
 
 Nr. 515-A1
 
