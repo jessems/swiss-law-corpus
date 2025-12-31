@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "743.101"
 title: "Verordnung zum Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2006-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/743.101/versions/965/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/743.101/versions/2106/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14628"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zum Gesetz über die Förderung des öffentlichen Verkehrs
 
-Vom 20.12.2005 (Stand 01.01.2006)
+Vom 20.12.2005 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -25,17 +25,17 @@ verordnet:
 
 ###### § 1 Departement
 
-<sup>1</sup> Das Baudepartement leitet und beaufsichtigt den Vollzug des Gesetzes über die Förderung des öffentlichen Verkehrs und legt die Gemeindebeiträge fest.
+<sup>1</sup> Das Baudepartement leitet und beaufsichtigt den Vollzug des Gesetzes über die Förderung des öffentlichen Verkehrs. \*
 
 ###### § 2 Koordination
 
-<sup>1</sup> Der Vollzug obliegt der Koordinationsstelle öffentlicher Verkehr.
+<sup>1</sup> Der Vollzug und die Festlegung der Gemeindebeiträge obliegt der Koordinationsstelle Öffentlicher Verkehr. \*
 
 # 2 Begriffe
 
 ###### § 3 Öffentlicher Verkehr
 
-<sup>1</sup> Unter den öffentlichen Verkehr fallen Transportunternehmen mit einer eidgenössischen Konzession oder Bewilligung nach dem Eisenbahngesetz vom 20. Dezember 1957 oder nach dem Personenbeförderungsgesetz vom 18. Juni 1993.
+<sup>1</sup> Unter den öffentlichen Verkehr fallen Transportunternehmen mit einer eidgenössischen Konzession oder Bewilligung nach dem Eisenbahngesetz vom 20. Dezember 1957 oder nach dem Personenbeförderungsgesetz vom 20. März 2009. \*
 
 <sup>2</sup> Zusätzlich gehören dazu auch Transportunternehmen, die aufgrund von Staatsverträgen Leistungen des öffentlichen Verkehrs erbringen.
 
@@ -45,11 +45,9 @@ verordnet:
 
 ###### § 5 Ortsverkehr
 
-<sup>1</sup> Der Ortsverkehr umfasst öffentliche Verkehrsverbindungen, die der Feinerschliessung von Ortschaften dienen. Der Feinerschliessung dient eine Linie des Personenverkehrs, wenn sie kurze Abstände zwischen den Haltestellen aufweist und die Haltestellen in der Regel nicht mehr als 1.5 km von der jeweils nächstgelegenen Haltestelle einer Regionalverkehrslinie entfernt sind.
+<sup>1</sup> Der Ortsverkehr umfasst öffentliche Verkehrsverbindungen, die der Feinerschliessung von Ortschaften dienen. Der Feinerschliessung dient eine Linie des Personenverkehrs, wenn sie kurze Abstände zwischen den Haltestellen aufweist und die Haltestellen nicht mehr als 1.5 km von der jeweils nächstgelegenen Haltestelle einer Regionalverkehrslinie entfernt sind. \*
 
-###### § 6 Agglomerationsverkehr
-
-<sup>1</sup> Der Agglomerationsverkehr umfasst Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen.
+###### § 6 \* …
 
 ###### § 7 Güterverkehr
 
@@ -71,15 +69,15 @@ verordnet:
 
 ###### § 11 Vereinbarungen
 
-<sup>1</sup> In den Vereinbarungen über die vom Kanton bestellten Leistungsangebote werden das Liniennetz, die Haltepunkte, das Fahrplanangebot, die Verkehrsmittel, das Platzangebot, die Tarife, die Abgeltung, die Verkehrszählungen, die Einsichtnahme in Betrieb und Rechnung, die Kündigungsfrist sowie gegebenenfalls weitere Auflagen und Bedingungen geregelt.
+<sup>1</sup> In den Vereinbarungen über die vom Kanton bestellten Leistungsangebote werden das Liniennetz, die Haltepunkte, das Fahrplanangebot, die Verkehrsmittel, das Platzangebot, die Abgeltung, die Verkehrszählungen, die Einsichtnahme in Betrieb und Rechnung, die Kündigungsfrist sowie gegebenenfalls weitere Auflagen und Bedingungen geregelt. \*
 
-<sup>2</sup> Die Vereinbarungen zum Ortsverkehr werden in der Regel für zwei Jahre festgelegt.
+<sup>2</sup> … \*
 
 ###### § 12 Abgeltung
 
 <sup>1</sup> Die Transportunternehmen erstellen zur Festlegung der Abgeltung eine Planrechnung.
 
-<sup>2</sup> Die maximale Höhe der Abgeltung wird im Voraus verbindlich festgelegt. Die Auszahlung erfolgt vor Ablauf der Abgeltungsperiode in der Regel in zwei Raten.
+<sup>2</sup> Die maximale Höhe der Abgeltung wird im Voraus verbindlich festgelegt. Die Auszahlung wird individuell mit dem jeweiligen Transportunternehmen geregelt. \*
 
 ###### § 13 Kürzung der Abgeltung
 
@@ -90,27 +88,43 @@ verordnet:
 
 ###### § 14 Anhörung der Gemeinden
 
-<sup>1</sup> Die Koordinationsstelle öffentlicher Verkehr unterbreitet den Gemeinden die Fahrplanprojekte der Transportunternehmen im Rahmen des ordentlichen Fahrplanverfahrens zur Stellungnahme.
+<sup>1</sup> Die Koordinationsstelle Öffentlicher Verkehr unterbreitet den Gemeinden die Fahrplanprojekte der Transportunternehmen im Rahmen des ordentlichen Fahrplanverfahrens zur Stellungnahme. \*
 
-<sup>2</sup> Grössere Angebotsänderungen unterbreitet sie den betroffenen Gemeinden bereits in der Konzeptphase.
+<sup>2</sup> Grössere Angebotsänderungen unterbreitet sie den betroffenen Gemeinden rechtzeitig vor Beginn des Bestellverfahrens. \*
+
+<sup>3</sup> Die Gemeinden sind aufgefordert, ihre Begehren betreffend grösserer Änderungen des Angebots zeitgerecht, spätestens aber einen Monat vor Beginn des Bestellverfahrens, bei der Koordinationsstelle Öffentlicher Verkehr einzureichen. \*
 
 ###### § 15 Investitionsbeiträge
 
-<sup>1</sup> Beitragsgesuche sind vor Inangriffnahme eines Vorhabens bei der Koordinationsstelle öffentlicher Verkehr einzureichen. Dem Gesuch sind Projektbeschrieb, Baupläne, Kostenvoranschlag und Angaben über die Finanzierung beizulegen.
+<sup>1</sup> Beitragsgesuche sind vor Baubeginn eines Vorhabens bei der Koordinationsstelle Öffentlicher Verkehr einzureichen. Dem Gesuch sind Projektbeschrieb, Baupläne, Kostenvoranschlag und Angaben über die Finanzierung beizulegen. \*
 
 <sup>2</sup> Die Beiträge können an Auflagen und Bedingungen geknüpft werden.
 
 <sup>3</sup> Teilzahlungen sind nach dem Stand der Arbeiten möglich.
 
-###### § 16 Beiträge an den Ortsverkehr
+###### § 16 Beiträge an den Orts- und Ausflugsverkehr \*
 
-<sup>1</sup> Beitragsgesuche sind zusammen mit der Planrechnung und den Tarifbestimmungen bis Ende April im Jahr vor der Betriebsaufnahme bei der Koordinationsstelle öffentlicher Verkehr einzureichen.
+<sup>1</sup> Für Beiträge im Folgejahr ist ein Beitragsgesuch, zusammen mit der Planrechnung und den Tarifbestimmungen, bis Ende April des laufenden Jahres bei der Koordinationsstelle Öffentlicher Verkehr einzureichen. \*
+
+<sup>2</sup> Der Kanton kann im Ausflugsverkehr Beiträge gewähren, sofern ein überwiegendes kantonales Interesse besteht. Eine Anschubfinanzierung kann während der ersten drei Betriebsjahre bis zu 60 % der ungedeckten Betriebskosten betragen. Danach kann ein Beitrag von bis zu 40 % der ungedeckten Betriebskosten gewährt werden. Die Höhe des Beitrags richtet sich insbesondere nach:
+
+a) der ökologischen Wirkung (insbesondere der Reduktion von CO2-Emissionen),
+
+b) der Einbindung in das bestehende Angebot des öffentlichen Verkehrs,
+
+c) der Bedeutung für den Tourismus im Kanton.
+
+Sie kann sich zudem an weiteren sachlich gerechtfertigten Kriterien orientieren, insbesondere an den verkehrs- und tourismuspolitischen Zielsetzungen des Kantons. Das Baudepartement entscheidet im Rahmen dieser Kriterien sowie der verfügbaren Mittel über die Gewährung und die Höhe der Beiträge. Bei beschränkten Mitteln werden Vorhaben mit höherem kantonalem Nutzen bevorzugt. Bereits zugesprochene Beiträge für laufende Projekte bleiben im Rahmen der bewilligten Verpflichtungen unberührt; vorbehalten bleiben Anpassungen gestützt auf die jeweilige Vereinbarung. \*
+
+<sup>3</sup> Der Kanton kann die öffentliche Kursschifffahrt unterstützen. Er stimmt sich dabei mit den angrenzenden Körperschaften, insbesondere dem Kanton Thurgau und betroffenen Gemeinden auf schweizerischem und deutschem Gebiet ab. Die Beiträge werden in der Regel jährlich auf der Grundlage einer Vereinbarung mit dem jeweiligen Schifffahrtsunternehmen festgelegt. Diese kann kantonsspezifische Vorgaben enthalten, die an die Ausrichtung der Beiträge geknüpft sind. \*
+
+<sup>4</sup> Die Koordinationsstelle Öffentlicher Verkehr teilt dem Gesuchsteller bis Ende September des Eingangsjahres den Entscheid über die Gewährung und die Höhe eines Beitrags mit. Die Einzelheiten der Förderung werden in einer Vereinbarung geregelt. \*
 
 # 4 Beiträge der Gemeinden
 
 ###### § 17 Beiträge an den regionalen Personenverkehr
 
-<sup>1</sup> Für die Berechnung der auf die Gemeinden fallenden Anteile gemäss Art. 11 Abs. 1 des Gesetzes sind die Aufwendungen des Kantons pro Kalenderjahr massgebend.
+<sup>1</sup> Für die Berechnung der auf die Gemeinden fallenden Anteile gemäss Art. 11 Abs. 1 des Gesetzes sind die Aufwendungen des Kantons pro Kalenderjahr basierend auf den akzeptierten Offerten der Transportunternehmen massgebend. \*
 
 <sup>2</sup> Die Zahl der Einwohner berechnet sich nach der vom Regierungsrat auf Ende des Vorjahres erstellten Einwohnerstatistik.
 
@@ -151,11 +165,47 @@ Abl. 2005, S. 1779
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 20.12.2005 | 01.01.2006 | Erlass | Erstfassung | Abl. 2005, S. 1779 |
+| 26.05.2026 | 01.01.2026 | § 1 Abs. 1 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 2 Abs. 1 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 3 Abs. 1 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 5 Abs. 1 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 6 | aufgehoben | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 11 Abs. 1 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 11 Abs. 2 | aufgehoben | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 12 Abs. 2 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 14 Abs. 1 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 14 Abs. 2 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 14 Abs. 3 | eingefügt | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 15 Abs. 1 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 16 | Titel geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 16 Abs. 1 | geändert | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 16 Abs. 2 | eingefügt | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 16 Abs. 3 | eingefügt | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 16 Abs. 4 | eingefügt | 2026-15 |
+| 26.05.2026 | 01.01.2026 | § 17 Abs. 1 | geändert | 2026-15 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.12.2005 | 01.01.2006 | Erstfassung | Abl. 2005, S. 1779 |
+| § 1 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 2 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 3 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 5 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 6 | 26.05.2026 | 01.01.2026 | aufgehoben | 2026-15 |
+| § 11 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 11 Abs. 2 | 26.05.2026 | 01.01.2026 | aufgehoben | 2026-15 |
+| § 12 Abs. 2 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 14 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 14 Abs. 2 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 14 Abs. 3 | 26.05.2026 | 01.01.2026 | eingefügt | 2026-15 |
+| § 15 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 16 | 26.05.2026 | 01.01.2026 | Titel geändert | 2026-15 |
+| § 16 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
+| § 16 Abs. 2 | 26.05.2026 | 01.01.2026 | eingefügt | 2026-15 |
+| § 16 Abs. 3 | 26.05.2026 | 01.01.2026 | eingefügt | 2026-15 |
+| § 16 Abs. 4 | 26.05.2026 | 01.01.2026 | eingefügt | 2026-15 |
+| § 17 Abs. 1 | 26.05.2026 | 01.01.2026 | geändert | 2026-15 |
 
 [^1]: Amtsblatt 2005, S. 1779.
