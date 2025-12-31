@@ -4,8 +4,8 @@ sr: "412.101.220.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/767"
 title: "Ordonnance du SEFRI du 6 novembre 2018 sur la formation professionnelle initiale de spécialiste en restauration avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/767/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2018-767-20240401-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/767/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-767-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de spécialiste en restauration <br>avec certificat fédéral de capacité (CFC)
 
-du 6 novembre 2018 (État le 1<sup>er</sup> avril 2024)
+du 6 novembre 2018 (État le 1<sup>er</sup> janvier 2026)
 
 | 78705 | Spécialiste en restauration CFC Restaurantfachfrau EFZ / Restaurantfachmann EFZ Impiegata di ristorazione AFC / <br>Impiegato di ristorazione AFC |
 |---|---|
@@ -144,7 +144,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].[^7]
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -171,7 +171,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -199,17 +199,19 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:
 - d. les titulaires d’un titre correspondant de la formation professionnelle supérieure;
 - e. les titulaires d’un diplôme correspondant d’une haute école justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
 
-###### Art. 11 Nombre maximal de personnes en formation
+###### Art. 11[^9] Nombre maximal de personnes en formation
 
-<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
+<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 80 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
-<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.
+<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 80 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.
 
 <sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité, d’une attestation fédérale de formation professionnelle ou d’une qualification équivalente dans le domaine de la personne en formation.
 
 <sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
+
+<sup>6</sup> Les entreprises organisent le temps de travail des formateurs et des professionnels de telle manière que les personnes en formation puissent être encadrées par un formateur ou un professionnel à tout moment de leur formation en entreprise.
 
 # Section 7 Dossier de formation, rapport de formation et dossiers des prestations
 
@@ -272,20 +274,10 @@ La procédure de qualification avec examen final porte sur les compétences opé
 |---|---|---|
 | 1 | Opérations en tant qu’hôte | 20 % |
 | 2 | Conception du service des boissons Conception du service des mets Conception d’offres spéciales de l’établissement, y compris entretien professionnel | 60 % |
-| 3 | Mise en œuvre des procédures de gestion et de vente[^8] Garantie des processus logistiques et de la préservation de la valeur | 20 % |
+| 3 | Mise en œuvre des procédures de gestion et de vente[^10] Garantie des processus logistiques et de la préservation de la valeur | 20 % |
 
-- b.
-  connaissances professionnelles d’une durée de 3 heures; les règles suivantes s’appliquent:
-  - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
-  - 2. le domaine de qualification fait l’objet d’un examen écrit et porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations et des durées suivantes:
-
-| Point d’appré-ciation | Domaine de compétences opérationnelles | Durée | Pondération |
-|---|---|---|---|
-| 1 | Opérations en tant qu’hôte | 30 min | 20 % |
-| 2 | Conception du service des boissons Conception du service des mets | 120 min | 60 % |
-| 3 | Mise en œuvre des procédures de gestion et de vente Garantie des processus logistiques et de la préservation de la valeur | 30 min | 20 % |
-
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+- b.[^11] …
+- c.[^12] culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -302,10 +294,9 @@ La procédure de qualification avec examen final est réussie si les conditions 
 
 La note globale correspond à la moyenne, arrondie à la première décimale, des notes pondérées des domaines de qualification de l’examen final et de la note d’expérience pondérée; la pondération suivante s’applique:
 
-- a. travail pratique: 40 %;
-- b. connaissances professionnelles: 20 %;
-- c. culture générale: 20 %;
-- d. note d’expérience: 20 %.
+- a. travail pratique: 50 %;
+- b. culture générale: 20 %;
+- c. note d’expérience: 30 %.[^14]
 
 <sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 6 notes semestrielles de l’enseignement des connaissances professionnelles.
 
@@ -325,9 +316,8 @@ La note globale correspond à la moyenne, arrondie à la première décimale, de
 
 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
 
-- a. travail pratique: 60 %;
-- b. connaissances professionnelles: 20 %;
-- c. culture générale: 20 %.
+- a. travail pratique: 80 %;
+- b. culture générale: 20 %.[^15]
 
 # Section 9 Certificat et titre
 
@@ -388,15 +378,17 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 7 décembre 2004 sur la formation professionnelle initiale de spécialiste en restauration avec certificat fédéral de capacité (CFC)<sup>[^10]</sup> est abrogée.
+L’ordonnance du SEFRI du 7 décembre 2004 sur la formation professionnelle initiale de spécialiste en restauration avec certificat fédéral de capacité (CFC)<sup>[^16]</sup> est abrogée.
 
-###### Art. 26 Dispositions transitoires et première application de dispositions particulières
+###### Art. 26[^17] Dispositions transitoires relatives à la modification du 7 novembre 2025 et première application de dispositions particulières
 
-<sup>1</sup> Les personnes qui ont commencé leur formation de spécialiste en restauration avant l’entrée en vigueur de la présente ordonnance l’achèvent selon l’ancien droit, mais au plus tard le 31 décembre 2023.
+<sup>1</sup> Les art. 18, al. 1, let. b, 19, al. 2, et 21, al. 2, de la modification du 7 novembre 2025 sont applicables au 1<sup>er</sup> janvier 2029.
 
-<sup>2</sup> Les candidats qui répètent la procédure de qualification avec examen final de spécialiste en restauration jusqu’au 31 décembre 2023 voient leurs prestations appréciées selon l’ancien droit. Sur demande écrite, ils sont évalués selon le nouveau droit.
+<sup>2</sup> Les personnes qui ont commencé leur formation de spécialiste en restauration CFC avant l’entrée en vigueur de la modification du 7 novembre 2025 l’achèvent selon l’ancien droit, pour autant qu’elles l’achèvent avant le 31 décembre 2030.
 
-<sup>3</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 16 à 22) sont applicables au 1<sup>er</sup> janvier 2022.
+<sup>3</sup> Les personnes qui, après l’entrée en vigueur de la modification du 7 novembre 2025, commencent une formation raccourcie se terminant avant la première application des art. 18, al. 1, let. b, 19, al. 2, et 21, al. 2, de ladite modification la suivent et l’achèvent selon l’ancien droit, pour autant qu’elles l’achèvent avant le 31 décembre 2030.
+
+<sup>4</sup> Les candidats qui se sont présentés à la procédure de qualification avec examen final de spécialiste en restauration CFC selon l’ancien droit et qui la répètent jusqu’au 31 décembre 2030 voient leurs prestations appréciées selon l’ancien droit.
 
 ###### Art. 27 Entrée en vigueur
 
@@ -408,7 +400,14 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^6]: RS 412.101.241
-[^7]: Le plan de formation du 6 novembre 2018 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^8]: Erratum du 9 juil. 2019, ne concerne que le texte allemand (RO 2019 2109).
-[^9]: RS 412.101.241
-[^10]: [RO 2005 1035, 2017 7331 ch. I 3 et II 3]
+[^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 732).
+[^8]: Le plan de formation du 6 novembre 2018 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 732).
+[^10]: Erratum du 9 juil. 2019, ne concerne que le texte allemand (RO 2019 2109).
+[^11]: Abrogée par le ch. I de l’O du SEFRI du 7 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 732).
+[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 732).
+[^13]: RS 412.101.241
+[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 732).
+[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 732).
+[^16]: [RO 2005 1035, 2017 7331 ch. I 3 et II 3]
+[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 732).
