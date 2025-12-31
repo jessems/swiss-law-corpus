@@ -3,5561 +3,2299 @@ jurisdiction: "NW"
 number: "171.1"
 title: "Gesetz über Organisation und Verwaltung der Gemeinden"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/231494/de"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/171.1/versions/1497/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13143"
-format: "pdf"
+format: "lexwork"
 ---
 
 171.1
-Gesetz
-über Organisation und Verwaltung der Gemeinden
+
+Gesetz<br>über Organisation und Verwaltung der Gemeinden
+
 (Gemeindegesetz, GemG)
-vom 28. April 1974 (Stand 1. Januar 2018)
+
+vom 28.04.1974 (Stand 01.01.2026)
 
 Die Landsgemeinde,
-gestützt auf Art. 52 und in Ausführung der Art. 70 bis 90 der Kantonsverfassung, *
+
+gestützt auf Art. 52 und in Ausführung der Art. 70 bis 90 der Kantonsverfassung, \*
+
 beschliesst:
-1 Allgemeine Bestimmungen
-Art. 1
-
-Geltungsbereich
-
-Gemeinden im Sinne dieses Gesetzes sind:
-1.
-die politischen Gemeinden;
-2.
-die Schulgemeinden;
-3.
-die Kirch- und Kapellgemeinden.
-1
-
-Für die Kirch- und Kapellgemeinden gelten die Bestimmungen dieses
-Gesetzes nur soweit, als die Kirchenverfassung nicht etwas anderes bestimmt.
-2
-
-Art. 2
-
-Begriff
-
-1
-
-Die Gemeinden sind Gebietskörperschaften des öffentlichen Rechts.
-
-2
-
-Sie umfassen das durch die Gemeindegrenzen bestimmte Gebiet.
-
-Art. 3
-
-Selbständigkeit
-
-Die Gemeinden ordnen und verwalten im Rahmen der Gesetzgebung
-ihre Angelegenheiten selbständig.
-1
-
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-171.1
-Art. 4
-
-Gemeindeeinteilung
-1. politische Gemeinden
-
-Das Kantonsgebiet wird eingeteilt in folgende politische Gemeinden:
-1.
-Stans
-2.
-Ennetmoos
-3.
-Dallenwil
-4.
-Stansstad
-5.
-Oberdorf
-6.
-Buochs
-7.
-Ennetbürgen
-8.
-Wolfenschiessen
-9.
-Beckenried
-10. Hergiswil
-11. Emmetten
-1
-
-Art. 5
 
-2. Schulgemeinden
+# 1 Allgemeine Bestimmungen
 
-Der Bestand der Schulgemeinden richtet sich nach Art. 86 der
-Kantonsverfassung.
-1
+###### Art. 1 Geltungsbereich
 
-Art. 6
+<sup>1</sup> Gemeinden im Sinne dieses Gesetzes sind:
 
-3. Kirch- und Kapellgemeinden
+- 1. die politischen Gemeinden;
+- 2. die Schulgemeinden;
+- 3. die Kirch- und Kapellgemeinden.
 
-Die römisch-katholische Kirche gliedert sich in folgende Kirch- und Kapellgemeinden:
-1.
-Stans
-2..
-Ennetmoos
-3.
-Dallenwil
-4.
-Stansstad
-5.
-Obbürgen
-6.
-Kehrsiten
-7.
-Büren
-8.
-Buochs
-9.
-Ennetbürgen
-10. Wolfenschiessen
-11. Oberrickenbach
-12. Beckenried
-13. Hergiswil
-14. Emmetten
-1
+<sup>2</sup> Für die Kirch- und Kapellgemeinden gelten die Bestimmungen dieses Gesetzes nur soweit, als die Kirchenverfassung nicht etwas anderes bestimmt.
 
-Die evangelisch-reformierte Kirche fasst das ganze Kantonsgebiet in
-einer einzigen Kirchgemeinde zusammen.
-2
+###### Art. 2 Begriff
 
-2
+<sup>1</sup> Die Gemeinden sind Gebietskörperschaften des öffentlichen Rechts.
 
-171.1
-Der Landrat hat bei einer Änderung im Bestand der Kirch- und Kapellgemeinden gemäss Art. 88 Abs. 2 der Kantonsverfassung die vorstehende Einteilung entsprechend anzupassen.
-3
+<sup>2</sup> Sie umfassen das durch die Gemeindegrenzen bestimmte Gebiet.
 
-Art. 7
-1
+###### Art. 3 Selbständigkeit
 
-Bestand
-1. Gewährleistung
+<sup>1</sup> Die Gemeinden ordnen und verwalten im Rahmen der Gesetzgebung ihre Angelegenheiten selbständig.
 
-Der Kanton gewährleistet den Gemeinden ihren Bestand.
+###### Art. 4 Gemeindeeinteilung 1. politische Gemeinden
 
-Art. 8
+<sup>1</sup> Das Kantonsgebiet wird eingeteilt in folgende politische Gemeinden:
 
-2. Vereinigung oder Aufteilung
+- 1. Stans
+- 2. Ennetmoos
+- 3. Dallenwil
+- 4. Stansstad
+- 5. Oberdorf
+- 6. Buochs
+- 7. Ennetbürgen
+- 8. Wolfenschiessen
+- 9. Beckenried
+- 10. Hergiswil
+- 11. Emmetten
 
-Eine politische Gemeinde darf nicht ohne Zustimmung der Stimmberechtigten der Gemeinde und des Kantons aufgeteilt oder mit einer
-andern Gemeinde vereinigt werden. *
-1
+###### Art. 5 2. Schulgemeinden
 
-Die Schulgemeinde kann aufgehoben und deren Aufgaben und Befugnisse durch die politische Gemeinde übernommen werden, sofern die
-Stimmberechtigten dieser Zusammenlegung zustimmen; die Zusammenlegung kann durch Beschluss der Stimmberechtigten rückgängig
-gemacht werden.
-2
+<sup>1</sup> Der Bestand der Schulgemeinden richtet sich nach Art. 86 der Kantonsverfassung.
 
-Die Neubildung, Zusammenlegung oder Teilung von Kirchgemeinden
-oder Kapellgemeinden bedarf der Zustimmung der Stimmberechtigten
-der Gemeinde sowie des Landrates.
-3
+###### Art. 6 3. Kirch- und Kapellgemeinden
 
-Art. 9
+<sup>1</sup> Der Landrat legt die Gliederung der römisch-katholischen und der evangelisch-reformierten Kirche nach Massgabe von Art. 88 der Kantonsverfassung[^1] in einem Beschluss fest.[^2] \*
 
-3. Wirkung einer Vereinigung
+<sup>2</sup> Dieser Beschluss untersteht nicht dem fakultativen Referendum. \*
 
-Die durch Vereinigung entstehende Gemeinde tritt in die Rechtsverhältnisse der bisherigen Gemeinden ein; sie erwirbt insbesondere deren
-Vermögen und Verbindlichkeiten.
-1
+<sup>3</sup> … \*
 
-Bei der Vereinigung von zwei politischen Gemeinden werden die bisherigen Gemeindebürgerrechte durch jenes der aus der Vereinigung
-hervorgehenden Gemeinde ersetzt.
-2
+###### Art. 7 Bestand 1. Gewährleistung
 
-Lässt sich über das bei der Vereinigung von Gemeinden zu beobachtende Verfahren keine Einigung erzielen, entscheidet auf Anrufung
-durch einen administrativen Rat der Landrat endgültig.
-3
+<sup>1</sup> Der Kanton gewährleistet den Gemeinden ihren Bestand.
 
-Art. 10
+###### Art. 8 2. Vereinigung oder Aufteilung
 
-4. Wirkung einer Aufteilung
+<sup>1</sup> Eine politische Gemeinde darf nicht ohne Zustimmung der Stimmberechtigten der Gemeinde und des Kantons aufgeteilt oder mit einer andern Gemeinde vereinigt werden. \*
 
-Wird eine Gemeinde aufgeteilt, ist eine Ausscheidung des Vermögens
-und der Verbindlichkeiten entsprechend dem Verhältnis der Einwohneranteile vorzunehmen; wenn die Zusammenlegung von politischer
-Gemeinde und Schulgemeinde rückgängig gemacht wird, erfolgt die
-Ausscheidung nach Art und Bedürfnis der beiden Gemeinden.
-1
+<sup>2</sup> Die Aufhebung von Schulgemeinden richtet sich nach Art. 86 Abs. 2 der Kantonsverfassung[^3]. \*
 
-3
+<sup>3</sup> Die Neubildung, Zusammenlegung oder Teilung von Kirch- und Kapellgemeinden richtet sich nach Art. 88 Abs. 2 der Kantonsverfassung[^4]. \*
 
-171.1
-Bei der Aufteilung einer politischen Gemeinde ist eine Regelung darüber zu treffen, wie das bisherige Bürgerrecht auf die neugebildeten
-Gemeinden zugewiesen wird.
-2
+###### Art. 9 3. Wirkung einer Vereinigung
 
-Lässt sich über das bei der Aufteilung einer Gemeinde zu beobachtende Verfahren, über die Ausscheidung von Vermögen und Verbindlichkeiten oder über die Zuweisung des Bürgerrechts keine Einigung erzielen, entscheidet auf Anrufung durch einen administrativen Rat der Landrat endgültig.
-3
+<sup>1</sup> Die durch Vereinigung entstehende Gemeinde tritt in die Rechtsverhältnisse der bisherigen Gemeinden ein; sie erwirbt insbesondere deren Vermögen und Verbindlichkeiten.
 
-Art. 11
-1
+<sup>2</sup> Bei der Vereinigung von politischen Gemeinden werden die bisherigen Gemeindebürgerrechte durch jenes der aus der Vereinigung hervorgehenden Gemeinde ersetzt. \*
 
-Gemeindegrenzen
+<sup>3</sup> Lässt sich über das bei der Vereinigung von Gemeinden zu beobachtende Verfahren keine Einigung erzielen, entscheidet auf Anrufung durch einen administrativen Rat der Landrat endgültig.
 
-Der Kanton gewährleistet den Gemeinden ihre Grenzen.
+###### Art. 10 4. Wirkung einer Aufteilung
 
-Benachbarte politische Gemeinden können unter Vorbehalt der Genehmigung durch den Regierungsrat im gegenseitigen Einvernehmen
-Grenzbereinigungen durchführen, die auch für die übrigen Gemeinden
-verbindlich sind.
-2
+<sup>1</sup> Wird eine Gemeinde aufgeteilt, ist eine Ausscheidung des Vermögens und der Verbindlichkeiten entsprechend dem Verhältnis der Einwohneranteile vorzunehmen; wenn die Zusammenlegung von politischer Gemeinde und Schulgemeinde rückgängig gemacht wird, erfolgt die Ausscheidung nach Art und Bedürfnis der beiden Gemeinden.
 
-Ergibt sich eine Änderung der Gemeindegrenzen auf Grund einer
-Grenzbereinigung zwischen dem Kanton und einem Nachbarkanton, ist
-hierfür die Zustimmung der Gemeinde erforderlich.
-3
+<sup>2</sup> Bei der Aufteilung einer politischen Gemeinde ist eine Regelung darüber zu treffen, wie das bisherige Bürgerrecht auf die neugebildeten Gemeinden zugewiesen wird.
 
-Art. 12
-1
+<sup>3</sup> Lässt sich über das bei der Aufteilung einer Gemeinde zu beobachtende Verfahren, über die Ausscheidung von Vermögen und Verbindlichkeiten oder über die Zuweisung des Bürgerrechts keine Einigung erzielen, entscheidet auf Anrufung durch einen administrativen Rat der Landrat endgültig.
 
-Name, Wappen
+###### Art. 11 Gemeindegrenzen
 
-Die Gemeinden führen ihre bisherigen Namen.
+<sup>1</sup> Der Kanton gewährleistet den Gemeinden ihre Grenzen.
 
-Die politischen Gemeinden führen ihre bisherigen Wappen, die im Anhang festgehalten sind.
-2
+<sup>2</sup> Benachbarte politische Gemeinden können unter Vorbehalt der Genehmigung durch den Regierungsrat im gegenseitigen Einvernehmen Grenzbereinigungen durchführen, die auch für die übrigen Gemeinden verbindlich sind.
 
-Der Schutz der Namen und Wappen der Gemeinden richtet sich nach
-der Gesetzgebung des Bundes.
-3
+<sup>3</sup> Ergibt sich eine Änderung der Gemeindegrenzen auf Grund einer Grenzbereinigung zwischen dem Kanton und einem Nachbarkanton, ist hierfür die Zustimmung der Gemeinde erforderlich.
 
-Namen und Wappen der Gemeinden können durch die politischen
-Gemeinden unter Vorbehalt der Genehmigung durch den Landrat geändert werden.
-4
+###### Art. 12 Name, Wappen
 
-Art. 13
+<sup>1</sup> Die Gemeinden führen ihre bisherigen Namen.
 
-Gemeindeerlasse
-1. allgemein
+<sup>2</sup> Alle politischen Gemeinden führen ein Wappen. Sie legen ihr Wappen eigenständig in einem Beschluss der Gemeindeversammlung fest. \*
 
-Die Stimmberechtigten geben sich eine Gemeindeordnung; diese umschreibt im Rahmen der Gesetzgebung die Gemeindeorganisation.
-1
+<sup>3–4</sup> … \*
 
-Die Stimmberechtigten erlassen die zur Erfüllung der Gemeindeaufgaben nötigen Verordnungen und Reglemente; Art. 87 und 133 bleiben
-vorbehalten.
-2
+###### Art. 13 Gemeindeerlasse 1. der Stimmberechtigten \*
 
-4
+<sup>1</sup> Die Stimmberechtigten geben sich eine Gemeindeordnung; diese umschreibt im Rahmen der Gesetzgebung die Gemeindeorganisation.
 
-171.1
-Art. 14
+<sup>2</sup> Die Stimmberechtigten erlassen die zur Erfüllung der Gemeindeaufgaben erforderlichen Reglemente. \*
 
-2. ergänzende Vorschriften
+###### Art. 14 2. des administrativen Rates \*
 
-Die Stimmberechtigten können durch Verordnungen und Reglemente
-den administrativen Rat beziehungsweise den Einwohnerrat zum Erlass
-ergänzender Vorschriften zuständig erklären.
-1
+<sup>1</sup> Der administrative Rat erlässt Verordnungen, soweit er durch die Gesetzgebung ermächtigt wird. \*
 
-Verordnungen und Reglemente des Einwohnerrates können dem
-administrativen Rat diese Befugnis ebenfalls erteilen.
-2
+<sup>2–3</sup> … \*
 
-Die ergänzenden Vorschriften unterliegen dem fakultativen Referendum.
-3
+###### Art. 15 Strafbestimmungen \*
 
-Art. 15
+<sup>1</sup> Die Gemeinden können in ihren Reglementen Busse androhen, soweit nicht eidgenössische oder kantonale Strafvorschriften anzuwenden sind. \*
 
-3. Strafbestimmungen
+###### Art. 16 \* Gemeindeaufgaben 1. Allgemeines
 
-Die Gemeinden können in ihren Verordnungen und Reglementen sowie in den sich darauf stützenden ergänzenden Vorschriften Busse
-androhen, soweit nicht eidgenössische oder kantonale Strafvorschriften
-anzuwenden sind. *
-1
+<sup>1</sup> Die Gemeinden vollziehen eigene und übertragene Aufgaben.
 
-Art. 16 *
-1
+<sup>2</sup> Eigene Aufgaben sind der entsprechenden Gemeindeart zustehende, dem Gemeindewohl dienende örtliche Angelegenheiten, die nicht in den Aufgabenbereich des Bundes oder des Kantons fallen.
 
-Gemeindeaufgaben
-1. Allgemeines
+<sup>3</sup> Die übertragenen Aufgaben der Gemeinden bestimmen sich nach dem Bundesrecht und dem kantonalen Recht.
 
-Die Gemeinden vollziehen eigene und übertragene Aufgaben.
+###### Art. 17 \* 2. Gründung öffentlich-rechtlicher Anstalten \*
 
-Eigene Aufgaben sind der entsprechenden Gemeindeart zustehende,
-dem Gemeindewohl dienende örtliche Angelegenheiten, die nicht in den
-Aufgabenbereich des Bundes oder des Kantons fallen.
-2
+<sup>1</sup> Die Gemeinden können zur Erfüllung ihrer Aufgaben öffentlich-rechtliche Anstalten errichten. \*
 
-Die übertragenen Aufgaben der Gemeinden bestimmen sich nach dem
-Bundesrecht und dem kantonalen Recht.
-3
+<sup>2</sup> Die Aufgaben und die Grundzüge der öffentlich-rechtlichen Anstalt, wie Organisation und Finanzierung, sind in einem Reglement zu regeln. \*
 
-Art. 17 *
+###### Art. 17a \* 3. Übertragung an Dritte
 
-2. Übertragung an Dritte
+<sup>1</sup> Die Gemeinden können ihre Aufgaben einer öffentlich-rechtlichen Anstalt des Kantons, einer anderen Gemeinde oder einer anderen öffentlichen oder privaten Organisation übertragen.
 
-Die Gemeinden können zur Erfüllung ihrer Aufgaben öffentliche Anstalten errichten oder die Aufgaben einer Anstalt des Kantons, einer
-andern Gemeinde oder einer andern öffentlichen oder privaten Unternehmung übertragen.
-1
+<sup>2</sup> Die Übertragung bedarf der Genehmigung durch den Regierungsrat, wenn Gesetzgebungs- oder Verfügungskompetenzen übertragen werden.
 
-2
+# 2 Organisation der Gemeinde
 
-Die Übertragung bedarf der Genehmigung durch den Regierungsrat.
+## 2.1 Allgemeines
 
-5
+###### Art. 18 Arten der Organisation
 
-171.1
-2 Organisation der Gemeinde
-2.1 Allgemeines
-Art. 18
-1
+<sup>1</sup> Für die Gemeinden gilt die ordentliche Organisation.
 
-Arten der Organisation
+<sup>2</sup> Die politischen Gemeinden können im Rahmen der Gesetzgebung die ausserordentliche Organisation einführen.
 
-Für die Gemeinden gilt die ordentliche Organisation.
+###### Art. 19 Organe 1. bei der ordentlichen Organisation
 
-Die politischen Gemeinden können im Rahmen der Gesetzgebung die
-ausserordentliche Organisation einführen.
-2
+<sup>1</sup> Die Gemeinden mit der ordentlichen Organisation haben folgende Organe:
 
-Art. 19
+- 1. die Stimmberechtigten;
+- 2. den administrativen Rat (Gemeinderat, Schulrat, Kirchenrat oder Kapellrat);
+- 3. \* das Präsidium des administrativen Rates;
+- 4. \* die Kommissionen.
+- 5. \* …
 
-Organe
-1. bei der ordentlichen Organisation
+###### Art. 20 2. bei der ausserordentlichen Organisation
 
-Die Gemeinden mit der ordentlichen Organisation haben folgende Organe:
-1.
-die Stimmberechtigten;
-2.
-den administrativen Rat (Gemeinderat, Schulrat, Kirchenrat oder
-Kapellrat);
-3.
-den Präsidenten des administrativen Rates;
-4.
-die Kommissionen;
-5.
-die Beamten und Angestellten.
-1
+<sup>1</sup> Die Gemeinden mit der ausserordentlichen Organisation haben folgende Organe:
 
-Art. 20
+- 1. die Stimmberechtigten;
+- 2. den Einwohnerrat;
+- 3. den Gemeinderat;
+- 4. \* das Gemeindepräsidium;
+- 5. \* die Kommissionen.
+- 6. \* …
 
-2. bei der ausserordentlichen Organisation
+###### Art. 21 Unterschriftensammlung für Referendumsbegehren sowie Begehren auf Einberufung einer ausserordentlichen Gemeindeversammlung oder auf Durchführung einer Urnenabstimmung 1. Quorum
 
-Die Gemeinden mit der ausserordentlichen Organisation haben folgende Organe:
-1.
-die Stimmberechtigten;
-2.
-den Einwohnerrat;
-3.
-den Gemeinderat;
-4.
-den Gemeindepräsidenten;
-5.
-die Kommissionen;
-6.
-die Beamten und Angestellten.
-1
+<sup>1</sup> Der Regierungsrat hat für Referendumsbegehren sowie Begehren auf Einberufung einer ausserordentlichen Gemeindeversammlung oder auf Durchführung einer Urnenabstimmung in den Gemeinden das Quorum nach den am 31. Dezember stimmberechtigten Aktivbürgerinnen und Aktivbürgern mit Gültigkeit für das folgende Kalenderjahr jährlich festzustellen und im Amtsblatt zu veröffentlichen. \*
 
-6
+<sup>2</sup> Massgebend ist das im Zeitpunkt der Einreichung des Begehrens geltende Quorum.
 
-171.1
-Art. 21
+###### Art. 22 2. Unterschriftenbogen
 
-Unterschriftensammlung für Referendumsbegehren
-sowie Begehren auf Einberufung einer ausserordentlichen Gemeindeversammlung oder auf Durchführung
-einer Urnenabstimmung
-1. Quorum
+<sup>1</sup> Die Begehren sind auf Unterschriftenbogen einzureichen, die folgende Angaben enthalten müssen: \*
 
-Der Regierungsrat hat für Referendumsbegehren sowie Begehren auf
-Einberufung einer ausserordentlichen Gemeindeversammlung oder auf
-Durchführung einer Urnenabstimmung in den Gemeinden das Quorum
-nach den am 31. Dezember stimmberechtigten Aktivbürgerinnen und
-Aktivbürgern mit Gültigkeit für das folgende Kalenderjahr jährlich festzustellen und im Amtsblatt zu veröffentlichen. *
-1
+- 1. den Namen der Gemeinde;
+- 2. den Wortlaut des Begehrens;
+- 3. \* den Hinweis: „Gemäss Art. 282 des Schweizerischen Strafgesetzbuches[^5] wird bestraft, wer unbefugt an einem Initiativ- oder Referendumsbegehren teilnimmt oder wer das Ergebnis einer Unterschriftensammlung zur Ausübung der Initiative oder des Referendums fälscht, insbesondere durch Hinzufügen, Ändern, Weglassen oder Streichen von Unterschriften.“
 
-Massgebend ist das im Zeitpunkt der Einreichung des Begehrens geltende Quorum.
-2
+###### Art. 23 \* 3. Unterschriften a) Anforderungen
 
-Art. 22
+<sup>1</sup> Die stimmberechtigte Person muss ihren Namen und ihren Vornamen handschriftlich und leserlich auf die Unterschriftenliste schreiben sowie zusätzlich ihre eigenhändige Unterschrift beifügen.
 
-2. Unterschriftenbogen
+<sup>2</sup> Die stimmberechtigte Person muss alle weiteren Angaben machen, die zur Feststellung ihrer Identität nötig sind, wie Geburtsdatum und Adresse.
 
-Die Begehren sind auf Bogen einzureichen, die folgende Angaben enthalten müssen:
-1.
-den Namen der Gemeinde;
-2.
-den Wortlaut des Begehrens;
-3. * den Hinweis: „Gemäss Art. 282 des Schweizerischen Strafgesetzbuches1) wird bestraft, wer unbefugt an einem Initiativ- oder Referendumsbegehren teilnimmt oder wer das Ergebnis einer Unterschriftensammlung zur Ausübung der Initiative oder des Referendums fälscht, insbesondere durch Hinzufügen, Ändern, Weglassen oder Streichen von Unterschriften.“
-1
+<sup>3</sup> Schreibunfähige stimmberechtigte Personen können die Eintragung ihres Namens und alle weiteren Angaben durch eine stimmberechtigte Person ihrer Wahl vornehmen lassen. Diese setzt ihre eigene Unterschrift zum Namen der schreibunfähigen stimmberechtigten Person und bewahrt über den Inhalt der empfangenen Anweisungen Stillschweigen. \*
 
-Art. 23 *
+###### Art. 24 \* b) Einschränkungen
 
-3. Unterschriften
-a) Anforderungen
+<sup>1</sup> Die stimmberechtigte Person darf das gleiche Begehren nur einmal unterschreiben.
 
-Die stimmberechtigte Person muss ihren Namen und ihren Vornamen
-handschriftlich und leserlich auf die Unterschriftenliste schreiben sowie
-zusätzlich ihre eigenhändige Unterschrift beifügen.
-1
+<sup>2</sup> Vor Beginn der Referendumsfrist dürfen keine Unterschriftenbogen unterschrieben werden. \*
 
-Die stimmberechtigte Person muss alle weiteren Angaben machen, die
-zur Feststellung ihrer Identität nötig sind, wie Geburtsdatum und Adresse.
-2
+###### Art. 25 4. Einreichung
 
-1)
+<sup>1</sup> Die Unterschriftenbogen sind bei der Kanzlei der zuständigen Gemeinde einzureichen. \*
 
-SR 311.0
+<sup>2</sup> Diese vermerkt den Zeitpunkt der Einreichung sowie die Namen der Personen, welche die Unterschriftenbogen übergeben. \*
 
-7
+###### Art. 26 \* 5. Stimmrechtsbescheinigung
 
-171.1
-Schreibunfähige Stimmberechtigte können die Eintragung ihres Namenszuges und alle weiteren Angaben durch eine stimmberechtigte
-Person ihrer Wahl vornehmen lassen. Diese setzt ihre eigene Unterschrift zum Namenszug der schreibunfähigen Person und bewahrt über
-den Inhalt der empfangenen Anweisungen Stillschweigen.
-3
+<sup>1</sup> Die Kanzlei bescheinigt auf den Unterschriftenbogen das Stimmrecht der unterzeichnenden Personen, die im Zeitpunkt der Bescheinigung in der Gemeinde stimmberechtigt sind; die Bescheinigung darf nur dann erfolgen, wenn die Unterschriftenbogen und die Unterschriften die Voraussetzungen gemäss Art. 22 - 24 erfüllen. \*
 
-Art. 24 *
+<sup>2</sup> Die Bescheinigung muss die Zahl der unterzeichnenden Personen, deren Stimmrecht bescheinigt wird, angeben sowie das Datum und die eigenhändige Unterschrift der bescheinigenden Person aufweisen und dessen amtliche Eigenschaft durch Stempel oder Zusatz kennzeichnen.
 
-b) Einschränkungen
+<sup>2a</sup> Die politische Gemeinde händigt der zuständigen Gemeinde das Stimmrechtsregister auf Anfrage aus. \*
 
-Die stimmberechtigte Person darf das gleiche Begehren nur einmal
-unterschreiben.
-1
+<sup>3</sup> Die Kanzlei leitet die Unterschriftenbogen an das Präsidium des zuständigen administrativen Rates weiter. \*
 
-Vor Beginn der Referendumsfrist dürfen keine Bogen unterschrieben
-werden.
-2
+###### Art. 27 6. Feststellung des Zustandekommens
 
-Art. 25
+<sup>1</sup> Der administrative Rat beziehungsweise der Einwohnerrat hat als ungültig auszuscheiden:
 
-4. Einreichung
+- 1. \* die Unterschriftenbogen, welche die Voraussetzungen gemäss Art. 22 nicht erfüllen oder verspätet eingereicht worden sind;
+- 2. \* die Unterschriften von unterzeichnenden Personen, welche die Voraussetzungen gemäss Art. 23 - 24 nicht erfüllen.
 
-Die Bogen sind bei der Kanzlei der politischen Gemeinde einzureichen.
-1
+<sup>2</sup> Nach Ausscheidung der ungültigen Unterschriftenbogen und Unterschriften entscheidet der administrative Rat, ob das Begehren zustande gekommen ist. \*
 
-Diese vermerkt den Zeitpunkt der Einreichung sowie die Namen der
-Personen, welche die Bogen übergeben.
-2
+###### Art. 28 \* Fristenberechnung
 
-Art. 26 *
+<sup>1</sup> Die Frist ist eingehalten, wenn die Eingabe am letzten Tag der Frist bis 12.00 Uhr bei der Kanzlei eingetroffen ist. \*
 
-5. Stimmrechtsbescheinigung
+<sup>2</sup> Für die Berechnung der Fristen wird der Tag der Veröffentlichung beziehungsweise Zustellung nicht mitgezählt.
 
-Die Einwohnerkontrolle bescheinigt auf den Bogen das Stimmrecht der
-unterzeichnenden Personen, die im Zeitpunkt der Bescheinigung in der
-Gemeinde stimmberechtigt sind; die Bescheinigung darf nur dann erfolgen, wenn die Bogen und die Unterschriften die Voraussetzungen der
-Art. 22–24 erfüllen.
-1
+<sup>3</sup> Fällt der letzte Tag der Frist auf einen Samstag, einen öffentlichen Ruhetag gemäss dem Ruhetagsgesetz[^6] oder einen arbeitsfreien Tag gemäss Abs. 4, endigt sie am nächstfolgenden Werktag.
 
-Die Bescheinigung muss die Zahl der unterzeichnenden Personen, deren Stimmrecht bescheinigt wird, angeben sowie das Datum und die
-eigenhändige Unterschrift der bescheinigenden Person aufweisen und
-dessen amtliche Eigenschaft durch Stempel oder Zusatz kennzeichnen.
-2
+<sup>4</sup> Als arbeitsfreie Tage gelten: Berchtoldstag, Ostermontag, Pfingstmontag und Stefanstag.
 
-Die Einwohnerkontrolle leitet die Bogen an das Präsidium des zuständigen administrativen Rates weiter.
-3
+<sup>5</sup> Unterschriftenbogen für Referendumsbegehren sind binnen 60 Tagen seit der Veröffentlichung des Erlasses einzureichen.
 
-Art. 27
+###### Art. 29 Unentgeltlichkeit
 
-6. Feststellung des Zustandekommens
+<sup>1</sup> Für Amtshandlungen im Zusammenhang mit Anträgen zuhanden der Stimmberechtigten dürfen keine Gebühren erhoben werden. \*
 
-Der administrative Rat beziehungsweise der Einwohnerrat hat als ungültig auszuscheiden:
-1.
-die Unterschriften von Unterzeichneten, welche die Voraussetzung gemäss Art. 22 bis 24 nicht erfüllen;
-2.
-die Unterschriften auf Bogen, die verspätet eingereicht worden
-sind.
-1
+###### Art. 30 Stimmregister und Stimmrechtsausweise
 
-8
+<sup>1</sup> Für das Stimmregister und die Stimmrechtsausweise ist das Wahl- und Abstimmungsgesetz[^7] massgebend. \*
 
-171.1
-Nach Ausscheidung der ungültigen Unterschriften entscheidet der
-administrative Rat beziehungsweise der Einwohnerrat gemäss Art. 67
-und 124, ob das Begehren zustandegekommen ist.
-2
+###### Art. 31 \* Gemeindearchiv
 
-Art. 28 *
+<sup>1</sup> Die Gemeinden sind verpflichtet, für ihre Akten ein Archiv anzulegen und zu betreuen.
 
-Fristenberechnung
+<sup>2</sup> Die Aktenführung und die Aktenarchivierung richten sich nach dem Archivierungsgesetz[^8].
 
-Die Frist ist eingehalten, wenn die Eingabe am letzten Tag der Frist
-während der Bürozeit der zuständigen Amtsstelle übergeben wird, oder
-wenn sie den Poststempel des letzten Tages trägt.
-1
+## 2.2 Die ordentliche Organisation
 
-Für die Berechnung der Fristen wird der Tag der Veröffentlichung beziehungsweise Zustellung nicht mitgezählt.
-2
+### 2.2.1 Stimmberechtigte \*
 
-Fällt der letzte Tag der Frist auf einen Samstag, einen öffentlichen Ruhetag gemäss dem Ruhetagsgesetz2) oder einen arbeitsfreien Tag gemäss Abs. 4, endigt sie am nächstfolgenden Werktag.
-3
+#### 2.2.1.1 Gemeindeversammlung
 
-Als arbeitsfreie Tage gelten: Berchtoldstag, Ostermontag, Pfingstmontag und Stefanstag.
-4
+###### Art. 32 Allgemeines 1. Grundsätze
 
-Unterschriftenbogen für Referendumsbegehren sind binnen 60 Tagen
-seit der Veröffentlichung des Erlasses einzureichen.
-5
+<sup>1</sup> Die Gemeindeversammlung wird gebildet durch alle zur Versammlung sich einfindenden Aktivbürgerinnen und Aktivbürger. \*
 
-Art. 29
+<sup>2</sup> Die Teilnahme an der Gemeindeversammlung ist Bürgerpflicht.
 
-Unentgeltlichkeit
+###### Art. 33 2. Aufgaben und Befugnisse a) Aufsicht
 
-Für Amtshandlungen im Zusammenhang mit Anträgen zuhanden der
-Stimmberechtigten dürfen keine Gebühren erhoben werden; das Verfassungsgericht kann jedoch bei mutwilliger oder offensichtlich aussichtsloser Beschwerdeführung Gebühren und Kosten erheben.
-1
+<sup>1</sup> Die Gemeindeversammlung übt die Aufsicht über den administrativen Rat, die Gemeindeverwaltung sowie über die öffentlich-rechtlichen Anstalten aus. Vorbehalten bleiben besondere Bestimmungen über die Aufsicht. \*
 
-Art. 30
+###### Art. 34 b) Gesetzgebung
 
-Stimmregister und Stimmrechtsausweise
+<sup>1</sup> Die Gemeindeversammlung bereinigt und verabschiedet die Gemeindeordnung und die Reglemente. \*
 
-Der Regierungsrat hat die nötigen Weisungen über die Bereinigung
-der Stimmregister und die Ausstellung der Stimmrechtsausweise zu erlassen.
-1
+<sup>2</sup> … \*
 
-Art. 31 *
+<sup>3</sup> Sie bereinigt die Entwürfe der Gemeindeordnung, der Reglemente sowie des Budgets, sofern sie der Urnenabstimmung gemäss Art. 74 unterbreitet werden sollen. Die Verabschiedung erfolgt im Rahmen der Urnenabstimmung. \*
 
-Gemeindearchiv
+###### Art. 35 c) Wahlen und Sachgeschäfte
 
-Die Gemeinden sind verpflichtet, für ihre Akten ein Archiv anzulegen
-und zu betreuen.
-1
+<sup>1</sup> Der Gemeindeversammlung obliegen unter Vorbehalt von Art. 74 und folgende ferner:
 
-Die Aktenführung und die Aktenarchivierung richten sich nach dem Archivierungsgesetz3).
-2
+- 1. \* die Wahl der Behörden, der Finanzkommission sowie der nach Massgabe der Gesetzgebung von der Gemeindeversammlung zu wählenden weiteren Kommissionen;
+- 2. die Festsetzung des Gemeindesteuerfusses;
+- 3. die Beschlüsse über Ausgaben und finanzielle Verfügungen, welche die Finanzkompetenzen des administrativen Rates übersteigen;
+- 4. die Ermächtigung zur Aufnahme öffentlicher Anleihen;
+- 5. \* die Festsetzung des jährlichen Budgets;
+- 6. die Genehmigung der Gemeinderechnungen und die Entgegennahme der Rechenschaftsberichte;
+- 7. \* die Festlegung der Entschädigungen an die Mitglieder der Gemeindebehörden und Kommissionen in einem Reglement;
+- 8. \* …
+- 9. die Beschlussfassung über den Beitritt zu Gemeindeverbänden und über einen allfälligen Austritt;
+- 10. \* die Beschlussfassung über die Errichtung oder Erweiterung öffentlich-rechtlicher Anstalten gemäss Art. 17 und die Übertragung von Aufgaben an Dritte gemäss Art. 17a Abs. 2;
+- 11. \* die Genehmigung von Vereinbarungen, die für die Gemeinde die Finanzkompetenzen des administrativen Rates überschreitende Verpflichtungen zur Folge haben, von interkommunalen Vereinbarungen mit rechtsetzendem Inhalt oder die eine Änderung der Gesetzgebung der Gemeinde bedingen;
+- 12. \* alle weiteren Geschäfte, die durch die Gesetzgebung oder durch Beschluss des administrativen Rates der Gemeindeversammlung zugewiesen werden.
 
-2)
-3)
+<sup>2</sup> Der Versammlung der politischen Gemeinde obliegen unter Vorbehalt von Art. 74 ferner:
 
-NG 921.1
-NG 323.1
+- 1. \* …
+- 2. die Beschlussfassung über Grenzbereinigungen gemäss Art. 11, die im Einzelfall Gemeindegebiete von insgesamt mehr als 3'000 m betreffen;
+- 3. die Beschlussfassung über Änderung oder Neufestsetzung von Namen und Wappen der Gemeinde gemäss Art. 12.
 
-9
+###### Art. 36 3. Einberufung
 
-171.1
-2.2 Die ordentliche Organisation
-2.2.1 Die Stimmberechtigten
-2.2.1.1 Gemeindeversammlung
+<sup>1</sup> Ordentliche Gemeindeversammlungen sind durch den administrativen Rat im Frühjahr bis Ende Juni und im Herbst bis Mitte Dezember einzuberufen. \*
 
-Art. 32
+<sup>2</sup> Ausserordentliche Gemeindeversammlungen sind einzuberufen, wenn es der administrative Rat beschliesst oder wenn es ein Zwanzigstel der Aktivbürgerinnen und Aktivbürger unter Nennung der zu behandelnden Gegenstände schriftlich verlangt; im letzten Falle hat die Gemeindeversammlung binnen vier Monate seit der Einreichung des Begehrens stattzufinden. \*
 
-Allgemeines
-1. Grundsätze
+<sup>3</sup> Die Gemeindeversammlung ist ferner auf Anordnung der kantonalen Aufsichtsbehörde einzuberufen.
 
-Die Gemeindeversammlung wird gebildet durch alle zur Versammlung
-sich einfindenden Aktivbürger.
-1
+###### Art. 37 4. Geschäftsordnung
 
-2
+<sup>1</sup> Die Geschäftsordnung wird durch den administrativen Rat aufgestellt.
 
-Die Teilnahme an der Gemeindeversammlung ist Bürgerpflicht.
+<sup>2</sup> Die Geschäftsordnung ist mindestens 20 Tage vor der Gemeindeversammlung im Amtsblatt zu veröffentlichen; nach erfolgter Veröffentlichung dürfen keine neuen Geschäfte auf die Geschäftsordnung gesetzt werden. \*
 
-Art. 33
+<sup>3</sup> Über Gegenstände, die nicht in der Geschäftsordnung enthalten sind, dürfen keine endgültigen Beschlüsse gefasst werden.
 
-2. Aufgaben und Befugnisse
-a) Aufsicht
+###### Art. 38 5. Aktenauflage
 
-Die Gemeindeversammlung übt die Aufsicht über sämtliche Zweige
-der Gemeindeverwaltung sowie über die öffentlichen Anstalten aus.
-1
+<sup>1</sup> Die Unterlagen zu den Geschäften sind während 20 Tagen vor der Gemeindeversammlung öffentlich aufzulegen und können auf einer Online-Plattform zugänglich gemacht werden. \*
 
-Art. 34
+###### Art. 39 6. Zustellung der Unterlagen
 
-b) Gesetzgebung
+<sup>1</sup> Den Aktivbürgerinnen und Aktivbürgern sind der Stimmrechtsausweis, die Geschäftsordnung, das Budget, die Rechnung sowie die zu behandelnden Erlasse zuzustellen, sofern die Gemeindeordnung keine abweichenden Vorschriften aufstellt. \*
 
-Der Gemeindeversammlung obliegt der Erlass oder die Änderung der
-Gemeindeordnung.
-1
+<sup>1a</sup> Auf die Zustellung der Stimmrechtsausweise kann verzichtet werden, wenn die Stimmberechtigung an der Gemeindeversammlung auf andere Weise festgestellt wird. \*
 
-Die Gemeindeversammlung erlässt Verordnungen und Reglemente,
-soweit hierzu nicht durch die Gesetzgebung oder durch Beschluss der
-Gemeindeversammlung der administrative Rat zuständig erklärt wird.
-2
+<sup>2</sup> Die Zustellung hat mindestens 10 Tage vor der Gemeindeversammlung zu erfolgen. \*
 
-Sie bereinigt die Entwürfe der Gemeindeordnung, der Verordnungen
-und der Reglemente sowie des Voranschlages, sofern sie der Urnenabstimmung gemäss Art. 74 unterbreitet werden sollen.
-3
+###### Art. 40 7. Öffentlichkeit
 
-Art. 35
+<sup>1</sup> Die Gemeindeordnung kann die Gemeindeversammlung öffentlich erklären.
 
-c) Wahlen und Sachgeschäfte
+<sup>2</sup> Die nicht stimmberechtigten Gäste sind von den Aktivbürgerinnen und Aktivbürgern zu trennen. Sie dürfen sich unter Vorbehalt von Art. 46 Abs. 2 weder an den Beratungen noch an den Abstimmungen beteiligen. \*
 
-Der Gemeindeversammlung obliegen unter Vorbehalt von Art. 74 und
-folgende ferner:
-1.
-die Wahl der Behörden, der Finanzkommission sowie der nach
-Massgabe der Gesetzgebung von der Gemeindeversammlung zu
-wählenden weiteren Kommissionen und Beamten;
-2.
-die Festsetzung des Gemeindesteuerfusses;
-3.
-die Beschlüsse über Ausgaben und finanzielle Verfügungen, welche die Finanzkompetenzen des administrativen Rates übersteigen;
-4.
-die Ermächtigung zur Aufnahme öffentlicher Anleihen;
-1
+<sup>3</sup> Der administrative Rat kann Medienschaffenden sowie Personen mit besonderen Interessen den Zutritt gestatten. \*
 
-10
+###### Art. 41 8. Bild- und Tonaufnahmen
 
-171.1
-5.
-6.
-7.
-8.
+<sup>1</sup> An Gemeindeversammlungen dürfen Bild- und Tonaufnahmen nur gemacht werden, wenn es durch die Gemeindeversammlung bewilligt wird.
 
-9.
-10.
+###### Art. 42 Führung der Gemeindeversammlung 1. Verhandlungsleitung \*
 
-11.
+<sup>1</sup> Die Gemeindeversammlung wird vom Präsidium des administrativen Rates geleitet; ist das Präsidium verhindert, wird es durch das Vizepräsidium, bei deren Verhinderung durch das vom administrativen Rat bestimmte Mitglied ersetzt. \*
 
-12.
+<sup>2</sup> Die Verhandlungsleitung wacht über die Rechte der Gemeindeversammlung sowie über die Befolgung der bestehenden Vorschriften und sorgt für Ruhe und Ordnung; sie kann zu diesem Zweck Personen, welche die Verhandlungen stören, wegweisen und eine Gemeindeversammlung, in welcher die Ordnung nicht wieder hergestellt werden kann, als aufgelöst erklären. \*
 
-die Festsetzung des jährlichen Voranschlages;
-die Genehmigung der Gemeinderechnungen und die Entgegennahme der Rechenschaftsberichte;
-die Festlegung der Entschädigungen an die Mitglieder der
-Gemeindebehörden und Kommissionen;
-die Beschlussfassung über das Dienstverhältnis und die Besoldung der Beamten und Angestellten und über die Schaffung neuer Stellen, soweit die Gemeindeversammlung diese Kompetenz
-nicht dem administrativen Rat überträgt;
-die Beschlussfassung über den Beitritt zu Gemeindeverbänden
-und über einen allfälligen Austritt;
-die Beschlussfassung über die Errichtung oder Erweiterung von
-öffentlichen Anstalten sowie über die Übertragung bestimmter
-Aufgaben an eine Anstalt des Kantons, an eine andere Gemeinde
-oder an andere öffentliche oder private Unternehmungen;
-die Genehmigung von Vereinbarungen, die für die Gemeinde die
-Finanzkompetenzen des administrativen Rates überschreitende
-Verpflichtungen zur Folge haben, oder die eine Änderung der Gesetzgebung der Gemeinde bedingen;
-alle weitern Geschäfte, die durch die Gesetzgebung oder durch
-Beschluss des administrativen Rates der Gemeindeversammlung
-zugewiesen werden.
+###### Art. 43 2. Stimmenzählung \*
 
-Der Versammlung der politischen Gemeinde obliegen unter Vorbehalt
-von Art. 74 ferner:
-1.
-die Erteilung und Zusicherung des Gemeindebürgerrechts 4), sofern nicht ein gesetzlicher Anspruch besteht;
-2.
-die Beschlussfassung über Grenzbereinigungen gemäss Art. 11,
-die im Einzelfall Gemeindegebiete von insgesamt mehr als
-3'000 m betreffen;
-3.
-die Beschlussfassung über Änderung oder Neufestsetzung von
-Namen und Wappen der Gemeinde gemäss Art. 12.
-2
+<sup>1</sup> Die Gemeindeversammlung wählt mindestens zwei Stimmenzählende. \*
 
-Art. 36
+###### Art. 44 3. Protokollierung \*
 
-3. Einberufung
+<sup>1</sup> Das Protokoll der Gemeindeversammlung wird von der Gemeindeschreiberin oder vom Gemeindeschreiber des administrativen Rates oder deren Stellvertretung geführt und ist öffentlich. \*
 
-Ordentliche Gemeindeversammlungen sind durch den administrativen
-Rat im Frühjahr bis Ende Juni und im Herbst bis Mitte Dezember einzuberufen. *
-1
+<sup>2</sup> Die Genehmigung des Protokolls ist Sache des administrativen Rates.
 
-4)
+<sup>3</sup> Die Verhandlungsleitung und die protokollführende Person unterzeichnen das Protokoll und die von der Gemeindeversammlung ausgehenden Akten. \*
 
-gemäss Art. 22 Abs. 2 des Bürgerrechtsgesetzes (NG 121.1) beschliesst die Gemeindeversammlung über Gesuche von mündigen Ausländern; über Gesuche von Schweizerbürgern und unmündigen Ausländern entscheidet der Gemeinderat (Art. 18 Abs. 2
-des Bürgerrechtsgesetzes
+###### Art. 45 Verhandlungen 1. Bereinigung der Geschäftsordnung
 
-11
+<sup>1</sup> Nach der Eröffnung der Gemeindeversammlung stellt die Verhandlungsleitung die Geschäftsordnung zur Diskussion. \*
 
-171.1
-Ausserordentliche Gemeindeversammlungen sind einzuberufen, wenn
-es der administrative Rat beschliesst oder wenn es ein Zwanzigstel der
-Aktivbürgerinnen und Aktivbürger unter Nennung der zu behandelnden
-Gegenstände schriftlich verlangt; im letzten Falle hat die Gemeindeversammlung binnen dreier Monate seit der Einreichung des Begehrens
-stattzufinden. *
-2
+<sup>2</sup> Wird ein Antrag auf Änderung der Reihenfolge gestellt, entscheidet die Gemeindeversammlung.
 
-Die Gemeindeversammlung ist ferner auf Anordnung der kantonalen
-Aufsichtsbehörde einzuberufen.
-3
+<sup>3</sup> Die bereinigte Geschäftsordnung ist für die Gemeindeversammlung verbindlich und kann nicht mehr abgeändert werden; vorbehalten bleibt der vorzeitige Versammlungsschluss wegen stark vorgerückter Zeit oder aus einem andern wichtigen Grund durch Beschluss der Gemeindeversammlung.
 
-Art. 37
-1
+###### Art. 46 2. Erläuterung der zu behandelnden Geschäfte
 
-4. Geschäftsordnung
+<sup>1</sup> Jedes zur Beratung gelangende Geschäft wird zunächst von der Antragstellerin oder dem Antragsteller erläutert. \*
 
-Die Geschäftsordnung wird durch den administrativen Rat aufgestellt.
+<sup>2</sup> Der administrative Rat kann bei Bedarf zur Erläuterung einzelner Geschäfte Sachverständige ohne Stimmrecht beiziehen. \*
 
-Die Geschäftsordnung ist mindestens 20 Tage vor der Gemeindeversammlung im Amtsblatt zu veröffentlichen; nach erfolgter Veröffentlichung dürfen keine neuen Geschäfte auf die Geschäftsordnung gesetzt
-werden. *
-2
+<sup>3</sup> Die Mitwirkung von nicht stimmberechtigten, einwendenden Personen sowie der Grundeigentümerinnen und Grundeigentümer bei der Beratung des Zonenplans und des Bau- und Zonenreglements richtet sich nach der Planungs- und Baugesetzgebung[^9]. \*
 
-Über Gegenstände, die nicht in der Geschäftsordnung enthalten sind,
-dürfen keine endgültigen Beschlüsse gefasst werden.
-3
+###### Art. 47 3. Eintretensfrage
 
-Art. 38
+<sup>1</sup> Nach der Erläuterung des Geschäfts beschliesst die Gemeindeversammlung, ob sie auf dieses eintreten oder nicht eintreten will. \*
 
-5. Aktenauflage
+<sup>2</sup> Wird kein Antrag auf Nichteintreten gestellt, ist Eintreten stillschweigend beschlossen. \*
 
-Die Unterlagen zu den Geschäften sind während 20 Tagen vor der
-Gemeindeversammlung öffentlich aufzulegen. *
-1
+<sup>3</sup> Eintreten auf folgende Geschäfte ist obligatorisch: \*
 
-Art. 39
+- 1. Budget;
+- 2. Festlegung des Steuerfusses;
+- 3. Rechnung;
+- 4. Rechenschaftsbericht;
+- 5. Wahlen;
+- 6. Einbürgerung;
+- 7. Bereinigung gemäss Art. 34 Abs. 3.
 
-6. Zustellung der Unterlagen
+###### Art. 48 4. Beratung
 
-Den Aktivbürgern sind, sofern die Gemeindeordnung keine abweichenden Vorschriften aufstellt, der Stimmrechtsausweis, die Geschäftsordnung, der Voranschlag, die Rechnung sowie die zu behandelnden Erlasse zuzustellen.
-1
+<sup>1</sup> Nach dem Eintreten eröffnet die Verhandlungsleitung die Beratung. \*
 
-Die Zustellung hat mindestens 10 Tage vor der Gemeindeversammlung zu erfolgen. *
-2
+<sup>2</sup> Sie erteilt den Aktivbürgerinnen und Aktivbürgern auf Verlangen das Wort. \*
 
-Art. 40
+###### Art. 49 5. Mündliche Anträge a) Ordnungsanträge
 
-7. Öffentlichkeit
+<sup>1</sup> Als Ordnungsanträge gelten: \*
 
-Die Gemeindeordnung kann die Gemeindeversammlung öffentlich erklären.
-1
+- 1. \* Anträge, die sich auf die Form der Verhandlung, die Vornahme der Abstimmung oder die Handhabung der Vorschriften beziehen;
+- 2. \* Anträge, welche die Verschiebung der Beratung oder Abstimmung, die Überweisung an den administrativen Rat beziehungsweise an die vorberatende Kommission oder an eine neue Kommission verlangen;
 
-In diesem Falle sind die nicht stimmberechtigten Zuhörer von den Aktivbürgern zu trennen und dürfen sich unter Vorbehalt von Art. 46 Abs. 2
-weder an den Beratungen noch an den Abstimmungen beteiligen.
-2
+<sup>2</sup> Ist ein Ordnungsantrag gestellt, wird die Beratung über den Hauptgegenstand unterbrochen und sofort der Ordnungsantrag behandelt.
 
-Der administrative Rat kann in jedem Fall Pressevertretern sowie Personen mit besonderen Interessen den Zutritt gestatten.
-3
+<sup>3</sup> Ordnungsanträge gemäss Abs. 1 Ziff. 2 sind im Rahmen der Bereinigung gemäss Art. 34 Abs. 3 unzulässig. \*
 
-12
+###### Art. 50 b) Änderungs- und Verwerfungsanträge \*
 
-171.1
-Art. 41
+<sup>1</sup> Änderungs- und Verwerfungsanträge können von jeder Aktivbürgerin und jedem Aktivbürger gestellt werden. \*
 
-8. Bild- und Tonaufnahmen
+<sup>1a</sup> Verwerfungsanträge im Rahmen der Bereinigung gemäss Art. 34 Abs. 3 sind unzulässig. \*
 
-An Gemeindeversammlungen dürfen Bild- und Tonaufnahmen nur gemacht werden, wenn es durch die Gemeindeversammlung bewilligt
-wird.
-1
+<sup>2</sup> Beim Erlass oder bei der Änderung des Zonenplans oder eines Bebauungsplans sowie der zugehörigen Bestimmungen richtet sich das Verfahren nach der Planungs- und Baugesetzgebung[^10]. \*
 
-Art. 42
+###### Art. 51 6. Wortentzug, Ordnungsruf, Ausschluss \*
 
-Führung der Gemeindeversammlung
-1. Verhandlungsleiter
+<sup>1</sup> Weichen Rednerinnen oder Redner von dem in Beratung stehenden Gegenstand ab oder werden sie weitschweifig, sind sie durch die Verhandlungsleitung unter gleichzeitiger Androhung des Wortentzugs zu ermahnen. \*
 
-Die Gemeindeversammlung wird vom Präsidenten des administrativen
-Rates geleitet; ist der Präsident verhindert, wird er durch den Vizepräsidenten, bei dessen Verhinderung durch das vom administrativen Rat
-bestimmte Mitglied ersetzt.
-1
+<sup>2</sup> Nach erfolgter Androhung kann die Verhandlungsleitung der fehlbaren Rednerin oder dem fehlbaren Redner das Wort entziehen und den Ausschluss aus der Gemeindeversammlung androhen. \*
 
-Der Verhandlungsleiter wacht über die Rechte der Gemeindeversammlung sowie über die Befolgung der bestehenden Vorschriften und
-sorgt für Ruhe und Ordnung; er kann zu diesem Zweck Personen, welche die Verhandlungen stören, wegweisen und eine Gemeindeversammlung, in welcher die Ordnung nicht wieder hergestellt werden
-kann, als aufgelöst erklären.
-2
+<sup>3</sup> Rednerinnen oder Redner, die durch ihre Äusserungen oder ungebührliches Verhalten die Achtung vor der Gemeindeversammlung oder einzelnen Bürgerinnen oder Bürgern verletzen, sind durch die Verhandlungsleitung unter gleichzeitiger Androhung des Ausschlusses aus der Gemeindeversammlung zur Ordnung zu rufen. \*
 
-Art. 43
-1
+<sup>4</sup> Hält sich eine Person nicht an den Wortentzug oder an den Ordnungsruf, kann die Gemeindeversammlung den Ausschluss dieser Person beschliessen. \*
 
-2. Stimmenzähler
+###### Art. 52 7. Schluss der Diskussion
 
-Die Gemeindeversammlung wählt zwei bis sieben Stimmenzähler.
+<sup>1</sup> Wird Schluss der Diskussion beantragt und durch die Gemeindeversammlung beschlossen, wird die Diskussion sofort abgebrochen.
 
-Art. 44
+<sup>2</sup> Nach Abbruch der Diskussion dürfen Anträge noch gestellt, jedoch nicht mehr erläutert werden.
 
-3. Protokoll
+###### Art. 52a \* 8. Schlussabstimmung
 
-Das Protokoll der Gemeindeversammlung wird vom Schreiber des
-administrativen Rates oder dessen Stellvertreter geführt und ist öffentlich.
-1
+<sup>1</sup> Nach Bereinigung und Abschluss der Beratung des Geschäfts wird in einer Schlussabstimmung über Annahme oder Ablehnung abgestimmt. Vorbehalten bleibt Art. 34 Abs. 3.
 
-2
+###### Art. 53 Abstimmungen 1. Bekanntgabe der Anträge
 
-Die Genehmigung des Protokolls ist Sache des administrativen Rates.
+<sup>1</sup> Die Verhandlungsleitung nennt vor jeder Abstimmung die gestellten Anträge und legt das Abstimmungsverfahren fest. \*
 
-Der Verhandlungsleiter und der Protokollführer unterzeichnen das Protokoll und die von der Gemeindeversammlung ausgehenden Akten.
-3
+<sup>2</sup> Einwände gegen das Abstimmungsverfahren sind vor dem Beginn der Abstimmung anzumelden. Die Gemeindeversammlung entscheidet über die Einwände. \*
 
-Art. 45
+###### Art. 54 2. Verfahren bei mehreren Änderungsanträgen \*
 
-Verhandlungen
-1. Bereinigung der Geschäftsordnung
+<sup>1</sup> Sind mehrere sich ausschliessende Änderungsanträge gestellt worden, werden jeweils die beiden Anträge mit der kleinsten inhaltlichen Differenz einander gegenübergestellt. Es fällt jeweils jener Antrag weg, der weniger Stimmen auf sich vereinigt. Das Verfahren wird fortgesetzt, bis ein einziger Änderungsantrag übrig bleibt. Dieser ist gegen den Hauptantrag zur Abstimmung zu bringen. \*
 
-Nach der Eröffnung der Gemeindeversammlung stellt der Verhandlungsleiter die Geschäftsordnung zur Diskussion.
-1
+<sup>2</sup> … \*
 
-Wird ein Antrag auf Änderung der Reihenfolge gestellt, entscheidet die
-Gemeindeversammlung.
-2
+###### Art. 55 3. Ermittlung des Mehrs
 
-13
+<sup>1</sup> Die Abstimmungen sind in der Form des Handmehrs durchzuführen.
 
-171.1
-Die bereinigte Geschäftsordnung ist für die Gemeindeversammlung
-verbindlich und kann nicht mehr abgeändert werden; vorbehalten bleibt
-der vorzeitige Versammlungsschluss wegen stark vorgerückter Zeit oder
-aus einem andern wichtigen Grund durch Beschluss der Gemeindeversammlung.
-3
+<sup>2</sup> Kann das Mehr nicht offensichtlich festgestellt werden, ist die Abstimmung zu wiederholen, wobei die Stimmen abzuzählen sind.
 
-Art. 46
+<sup>3</sup> … \*
 
-2. Erläuterung der zu behandelnden Geschäfte
+###### Art. 56 4. Stimmrecht des administrativen Rates
 
-Jedes zur Beratung gelangende Geschäft wird zunächst vom Antragsteller erläutert.
-1
+<sup>1</sup> Die Mitglieder des administrativen Rates nehmen an den Abstimmungen teil.
 
-Mit Zustimmung der Gemeindeversammlung können zur Erläuterung
-einzelner Geschäfte Sachverständige ohne Stimmrecht beigezogen
-werden.
-2
+<sup>2</sup> Bei der Genehmigung der Rechnungen und bei Beschlüssen, die sich auf die Aufsicht über die Gemeindeverwaltung beziehen, haben sie sich der Stimmabgabe zu enthalten.
 
-Die Mitwirkung von nicht stimmberechtigten, einwendenden Personen
-sowie der Grundeigentümerinnen und Grundeigentümer bei der Beratung des Zonenplans und des Bau- und Zonenreglements richtet sich
-nach der Planungs- und Baugesetzgebung5). *
-3
+###### Art. 57 5. Stimmengleichheit
 
-Art. 47
+<sup>1</sup> Bei Stimmengleichheit ist die Abstimmung zu wiederholen ohne dass nochmals eine Beratung durchgeführt werden darf.
 
-3. Eintretensfrage
+<sup>2</sup> Wenn die dreimalige Abstimmung kein Mehr ergibt, gilt der Antrag als abgelehnt. \*
 
-Es steht jedem Aktivbürger zu, einen Antrag auf Nichteintreten zu stellen.
-1
+###### Art. 58 Wahlen 1. Voraussetzungen
 
-Wird von dieser Möglichkeit Gebrauch gemacht, wird zunächst über
-die Eintretensfrage beraten und abgestimmt.
-2
+<sup>1</sup> Bei Wahlen von Behörden finden die Bestimmungen des Behördengesetzes über die Wahlvoraussetzungen Anwendung[^11].
 
-Art. 48
+<sup>2</sup> … \*
 
-4. Beratung
+###### Art. 59 2. Wahlvorschläge
 
-Bleibt Eintreten unbestritten oder beschliesst die Gemeindeversammlung Eintreten auf die Vorlage, eröffnet der Verhandlungsleiter die Beratung, bei welcher das freie Wort waltet.
-1
+<sup>1</sup> Jeder Aktivbürgerin und jedem Aktivbürger steht für die Wahlen im Rahmen der Gesetzgebung das freie Vorschlagsrecht zu. \*
 
-Der Verhandlungsleiter erteilt den Aktivbürgern, die an der Beratung
-teilnehmen wollen, das Wort.
-2
+<sup>2</sup> Wahlvorschläge können bis zum Beginn der Abstimmung gemacht werden.
 
-5)
+###### Art. 60 3. Verfahren
 
-NG 611.1
+<sup>1</sup> Bei Erneuerungswahlen von Behörden sind die verbleibenden Mitglieder in der absteigenden Reihenfolge ihrer bisherigen Amtsdauer zur Wahl zu bringen. Die Wahl für zurückgetretene Mitglieder wird anschliessend vorgenommen. \*
 
-14
+<sup>2</sup> Werden für eine Wahl drei oder mehr Vorschläge gemacht, fällt bei jedem Wahlgang jene Kandidatin oder jener Kandidat mit den wenigsten Stimmen aus der Wahl. Erreicht die Kandidatin oder der Kandidat in einem Wahlgang die Mehrheit sämtlicher Stimmen, ist die Wahl zustande gekommen. \*
 
-171.1
-Art. 49
+<sup>3</sup> Bei Stimmengleichheit wird die Wahl höchstens dreimal durchgeführt. Danach entscheidet das Los. \*
 
-5. Mündliche Anträge
-a) Ordnungsanträge
+###### Art. 61 Rechtsgültigkeit
 
-Anträge, die sich auf die Form der Verhandlung, die Vornahme der Abstimmung oder die Handhabung der Vorschriften beziehen, sowie Anträge, welche die Verschiebung der Beratung oder Abstimmung, die Überweisung an den administrativen Rat beziehungsweise an die vorberatende Kommission oder an eine neue Kommission verlangen, sind Ordnungsanträge.
-1
+<sup>1</sup> Die Erlasse und Beschlüsse der Gemeindeversammlung werden mit der Annahme rechtsgültig.
 
-Ist ein Ordnungsantrag gestellt, wird die Beratung über den Hauptgegenstand unterbrochen und sofort der Ordnungsantrag behandelt.
-2
+<sup>2</sup> Die Erteilung einer kantonalen Genehmigung bleibt vorbehalten; sie ist durch den administrativen Rat einzuholen.
 
-Art. 50
+###### Art. 62 Schriftliche Anträge 1. Gesetzmässigkeit
 
-b) Gegen-, Abänderungs- und Verwerfungsanträge
+<sup>1</sup> Zulässig sind nur Anträge zu Geschäften, die in der Zuständigkeit der Gemeindeversammlung liegen. \*
 
-Gegen-, Abänderungs- und Verwerfungsanträge können von jedem
-Aktivbürger gestellt werden.
-1
+<sup>2</sup> Die Anträge zuhanden der Gemeindeversammlung dürfen nichts enthalten, was dem Bundesrecht oder dem kantonalen Recht widerspricht. \*
 
-Beim Erlass oder bei der Änderung des Zonenplans oder eines Bebauungsplans sowie der zugehörigen Bestimmungen richtet sich das Verfahren nach der Planungs- und Baugesetzgebung6). *
-2
+###### Art. 63 2. Antragsarten
 
-Art. 51
+<sup>1</sup> Anträge können als allgemeine Anregung oder als ausgearbeitete Vorlage eingereicht werden.
 
-6. Ordnungsruf, Wortentzug
+<sup>2</sup> Wird eine allgemeine Anregung zum Beschluss erhoben, ist der Gemeindeversammlung binnen Jahresfrist die ausgearbeitete Vorlage zu unterbreiten.
 
-Weicht ein Redner von dem in Beratung stehenden Gegenstand ab
-oder wird er weitschweifig, ist er durch den Verhandlungsleiter zu ermahnen; befolgt er die Ermahnung nicht, ist ihm der Wortentzug anzudrohen.
-1
+<sup>3</sup> Ist es dem administrativen Rat in begründeten Fällen nicht möglich, die Vorlage innert Frist auszuarbeiten, kann der Regierungsrat auf Gesuch hin diese Frist einmalig um höchstens zwei Jahre verlängern. \*
 
-Redner, die durch ihre Äusserungen oder ihr sonstiges Verhalten die
-Achtung vor der Gemeindeversammlung oder einzelnen Bürgern verletzen, sind vom Verhandlungsleiter unter gleichzeitiger Androhung des
-Wortentzuges zur Ordnung zu rufen.
-2
+###### Art. 64 3. Antragsberechtigung
 
-Nach erfolgter Androhung kann der Verhandlungsleiter dem fehlbaren
-Redner das Wort entziehen.
-3
+<sup>1</sup> Anträge können stellen:
 
-Art. 52
+- 1. \* jede Aktivbürgerin und jeder Aktivbürger, jede Kommission und der administrative Rat der zuständigen Gemeinde;
+- 2. juristische Personen des privaten und öffentlichen Rechts, die in der Gemeinde ihren Sitz haben, sofern es sich um einen Finanzbeschluss zugunsten eines gemeinnützigen oder genossenschaftlichen Zwecks handelt.
 
-7. Schluss der Diskussion
+###### Art. 65 4. Erfordernisse \*
 
-Wird Schluss der Diskussion beantragt und durch die Gemeindeversammlung beschlossen, wird die Diskussion sofort abgebrochen.
-1
+<sup>1</sup> Die Anträge müssen, um gültig zu sein, folgende Erfordernisse erfüllen:
 
-Nach Abbruch der Diskussion dürfen Anträge noch gestellt, jedoch
-nicht mehr erläutert werden.
-2
+- 1. sie dürfen sich nur auf einen einzigen Gegenstand beziehen; die Verbindung eines Initiativbegehrens mit einem Referendumsbegehren ist nicht zulässig;
+- 2. sie müssen eindeutig abgefasst sein;
+- 3. \* sie müssen eine Begründung, den Titel und den Text des Erlasses oder Beschlusses enthalten sowie mit dem Datum und der Unterschrift der antragstellenden Person versehen sein.
 
-6)
+###### Art. 66 5. Einreichung
 
-NG 611.1
+<sup>1</sup> Anträge an die Gemeindeversammlung sind bei der Kanzlei zuhanden des administrativen Rates einzureichen. \*
 
-15
+<sup>2</sup> Sie müssen an der ordentlichen Frühjahrs- beziehungsweise Herbst-Gemeindeversammlung behandelt werden, wenn sie bis zum 1. März beziehungsweise 1. September eingereicht werden; findet die Frühjahrs-Gemeindeversammlung vor dem 1. April beziehungsweise die Herbst-Gemeindeversammlung vor dem 1. Oktober statt, hat der administrative Rat für die Einreichung von Anträgen eine Frist von 30 Tagen anzusetzen.
 
-171.1
-Art. 53
+<sup>3</sup> Werden Anträge später eingereicht, entscheidet der administrative Rat darüber, ob sie an der nächstfolgenden Gemeindeversammlung behandelt werden.
 
-Abstimmungen
-1. Bekanntgabe der Anträge
+###### Art. 67 6. Zulässigkeit
 
-Der Verhandlungsleiter nennt vor jeder Abstimmung die gestellten Anträge und bezeichnet die Reihenfolge der vorzunehmenden Abstimmungen.
-1
+<sup>1</sup> Der administrative Rat hat über die Zulässigkeit der Anträge an die Gemeindeversammlung zu entscheiden.
 
-Einwände gegen die Abstimmungsart sind vor dem Beginn der Abstimmung anzumelden; darüber entscheidet die Gemeindeversammlung.
-2
+<sup>2</sup> Sein Entscheid kann binnen zehn Tagen nach erfolgter Zustellung durch einen Antragsteller beim Verfassungsgericht angefochten werden.
 
-Art. 54
+###### Art. 68 7. Veröffentlichung
 
-2. Verfahren
+<sup>1</sup> Anträge, die fristgerecht eingereicht und als zulässig erklärt worden sind, müssen gemäss Art. 37 veröffentlicht werden.
 
-Liegt kein Antrag auf Verwerfung vor, wird nur über Annahme abgestimmt.
-1
+###### Art. 69 8. Änderungs- und Verwerfungsanträge \*
 
-Sind mehrere sich ausschliessende Gegen- oder Abänderungsanträge
-gestellt worden, werden sie einander gegenübergestellt, wobei jeweils
-jener Antrag wegfällt, der weniger Stimmen auf sich vereinigt; der obsiegende Gegen- oder Abänderungsantrag ist gegen den Hauptantrag in
-die Abstimmung zu bringen.
-2
+<sup>1</sup> Änderungs- und Verwerfungsanträge in Form von schriftlichen Anträgen gemäss Art. 62 sind unzulässig. \*
 
-Art. 55
-1
+###### Art. 70 9. Aufrechterhaltung der Anträge
 
-3. Ermittlung des Mehrs
+<sup>1</sup> Schriftliche Anträge können nach ihrer Veröffentlichung gemäss Art. 37 nur an der Gemeindeversammlung zurückgezogen werden. Jede antragsberechtigte Person kann einen zurückgezogenen Antrag aufrechterhalten. Vorbehalten bleibt Art. 80. \*
 
-Die Abstimmungen sind in der Form des Handmehrs durchzuführen.
+###### Art. 71 Konsultative Abstimmung 1. Grundsatz
 
-Kann das Mehr nicht offensichtlich festgestellt werden, ist die Abstimmung zu wiederholen, wobei die Stimmen abzuzählen sind.
-2
+<sup>1</sup> Der administrative Rat ist befugt, die Gemeindeversammlung über die Aufnahme einzelner Grundsätze in die Gesetzgebung der Gemeinde oder das Vorgehen bei der Vorbereitung eines der Gemeindeversammlung zustehenden Sachgeschäftes abstimmen zu lassen.
 
-3
+<sup>2</sup> Bei konsultativen Abstimmungen mit zwei Varianten gilt sinngemäss Art. 46 Wahl- und Abstimmungsgesetz [^12]. \*
 
-Die Abzählung ist durch die Stimmenzähler vorzunehmen.
+###### Art. 72 2. Wirkung
 
-Art. 56
+<sup>1</sup> Das Ergebnis der konsultativen Abstimmung bindet den administrativen Rat bei der Ausarbeitung der Gesetzgebung beziehungsweise bei der Vorbereitung des Sachgeschäftes.
 
-4. Stimmrecht des administrativen Rates
+<sup>2</sup> Die Bindung erstreckt sich nicht auf spätere Erlasse und Beschlüsse, in denen die gleiche Frage aufgegriffen wird.
 
-Die Mitglieder des administrativen Rates nehmen an den Abstimmungen teil.
-1
+###### Art. 73 \* …
 
-Bei der Genehmigung der Rechnungen und bei Beschlüssen, die sich
-auf die Aufsicht über die Gemeindeverwaltung beziehen, haben sie sich
-der Stimmabgabe zu enthalten.
-2
+#### 2.1.1.2 Urnenabstimmung
 
-Art. 57
+###### Art. 74 Gegenstände 1. Gesetzgebung und Sachgeschäfte
 
-5. Stimmengleichheit
+<sup>1</sup> Der Urnenabstimmung unterliegt der Beschluss über die Vereinigung oder Aufteilung von Gemeinden sowie der Grundsatzentscheid über die Einführung der ausserordentlichen Organisation.
 
-Bei Stimmengleichheit ist die Abstimmung zu wiederholen ohne dass
-nochmals eine Beratung durchgeführt werden darf.
-1
+<sup>2</sup> Erlasse und Sachgeschäfte sind der Urnenabstimmung zu unterbreiten, wenn dies durch die kantonale oder kommunale Gesetzgebung vorgesehen, vom administrativen Rat angeordnet oder von einem Zwanzigstel der Aktivbürgerinnen und Aktivbürger unter Nennung der zu behandelnden Gegenstände schriftlich verlangt wird. \*
 
-Wenn die dreimalige Abstimmung kein Mehr ergibt, entscheidet bei
-Wahlen das Los; bei Gesetzesvorlagen und Sachgeschäften gilt der Antrag als abgelehnt.
-2
+<sup>2a</sup> Konsultative Abstimmungen können nicht der Urnenabstimmung unterbreitet werden. \*
 
-16
+<sup>3</sup> Begehren der Aktivbürgerinnen und Aktivbürger müssen spätestens acht Tage vor der Gemeindeversammlung, auf deren Geschäftsordnung der zu behandelnde Gegenstand steht, eingereicht werden. \*
 
-171.1
-Art. 58
+###### Art. 75 \* 2. Wahlen a) allgemein
 
-Wahlen
-1. Voraussetzungen
+<sup>1</sup> Die Mitglieder des administrativen Rates der Gemeinde und aus dessen Mitte das Präsidium und das Vizepräsidium sind an der Urne zu wählen, soweit die Gemeindeordnung nicht etwas anderes bestimmt. \*
 
-Bei Wahlen von Behörden finden die Bestimmungen des Behördengesetzes über die Wahlvoraussetzungen Anwendung7).
-1
+<sup>1a</sup> Das Präsidium und das Vizepräsidium sind auf eine Amtsdauer von zwei Jahren zu wählen, soweit die Gemeindeordnung nicht eine Amtsdauer von vier Jahren vorsieht. \*
 
-Bei Wahlen von Beamten finden die Bestimmungen des Beamtengesetzes8) über die Wahlfähigkeit, die Wahlerfordernisse und die öffentliche Ausschreibung sinngemäss Anwendung.
-2
+<sup>2</sup> Die Wahlen in den Landrat sind nach den Bestimmungen des Gesetzes über die Verhältniswahl des Landrates[^13] vorzunehmen. \*
 
-Art. 59
+<sup>3</sup> Im Übrigen können Ersatzwahlen jederzeit vorgenommen werden. \*
 
-2. Wahlvorschläge
+###### Art. 76 \* b) auf besonderes Begehren
 
-Jedem Aktivbürger steht für die Wahlen im Rahmen der Gesetzgebung
-das freie Vorschlagsrecht zu.
-1
+<sup>1</sup> Wahlgeschäfte sind der Urnenabstimmung zu unterbreiten, wenn dies durch die Gesetzgebung der Gemeinde vorgesehen, vom administrativen Rat angeordnet oder von einem Zwanzigstel der Aktivbürgerinnen und Aktivbürger schriftlich verlangt wird.
 
-Wahlvorschläge können bis zum Beginn der Abstimmung gemacht
-werden.
-2
+<sup>2</sup> Begehren der Aktivbürgerinnen und Aktivbürger müssen spätestens acht Tage vor der Gemeindeversammlung, auf deren Geschäftsordnung die Wahl steht, eingereicht werden.
 
-Art. 60
+###### Art. 77 c) Verfahren
 
-3. Verfahren
+<sup>1</sup> Sämtliche Mitglieder der Behörde, die gewählt werden müssen, sind im gleichen Wahlgeschäft zur Wahl zu bringen. Erneuerungs- und Ersatzwahlen sind als eigenständige Wahlgeschäfte durchzuführen. \*
 
-Bei Erneuerungswahlen von Behörden sind die verbleibenden Mitglieder in der Reihenfolge ihres Wahlalters zur Wahl zu bringen; die Ersatzwahl für zurückgetretene Mitglieder wird anschliessend vorgenommen.
-1
+<sup>2</sup> Die Ermittlung des Wahlergebnisses richtet sich nach Art. 71 – 73 WAG[^14]. \*
 
-Werden für eine Wahl drei oder mehr Vorschläge gemacht, fällt bei jedem Wahlgang jener Kandidat aus der Wahl, der am wenigsten Stimmen auf sich vereinigt; diese Regelung gilt nicht:
-1.
-wenn auf einen der Vorgeschlagenen die Mehrheit sämtlicher
-Stimmen entfällt und damit die Wahl zustandegekommen ist;
-2.
-wenn ausgesprochen geringe Stimmenzahlen es ermöglichen,
-gleichzeitig mehr als einen der Vorgeschlagenen aus der Wahl zu
-nehmen.
-2
+<sup>3</sup> Das Vorschlagsrecht bei Wahlen wird durch den Regierungsrat in einer Verordnung geregelt. \*
 
-Art. 61
+<sup>4</sup> … \*
 
-Rechtsgültigkeit
+###### Art. 78 \* …
 
-Die Erlasse und Beschlüsse der Gemeindeversammlung werden mit
-der Annahme rechtsgültig.
-1
+###### Art. 79 2. Änderungsanträge \*
 
-Die Erteilung einer kantonalen Genehmigung bleibt vorbehalten; sie ist
-durch den administrativen Rat einzuholen.
-2
+<sup>1</sup> Änderungsanträge sind unter Vorbehalt von Art. 34 Abs. 3 unzulässig. \*
 
-7)
-8)
+###### Art. 80 Unabänderlichkeit der Anträge \*
 
-NG 161.1
-NG 165.1 (heute Personalgesetz)
+<sup>1</sup> Anträge, welche der Urnenabstimmung unterbreitet werden, können nach Anordnung der Urnenabstimmung weder geändert noch zurückgezogen werden. Vorbehalten bleibt die Bereinigung gemäss Art. 34 Abs. 3. \*
 
-17
+<sup>2</sup> … \*
 
-171.1
-Art. 62
+###### Art. 81 Verfahren
 
-Schriftliche Anträge
-1. Gesetzmässigkeit
+<sup>1</sup> Die Gemeindeordnung hat festzulegen, ob die Urnenabstimmungen im Rahmen der Gemeindeversammlung oder getrennt davon durchzuführen sind. \*
 
-Die Anträge zuhanden der Gemeindeversammlung dürfen nichts enthalten, was dem Bundesrecht oder dem kantonalen Recht widerspricht.
-1
+<sup>2</sup> Wenn Geschäfte auf Begehren von einem Zwanzigstel der Aktivbürgerinnen und Aktivbürger der Urnenabstimmung zu unterstellen sind, ist diese binnen sechs Monaten seit der Einreichung des Begehrens durchzuführen; das allfällige Verfahren gemäss Art. 34 Abs. 3 ist in dieser Frist eingeschlossen. \*
 
-Art. 63
+###### Art. 82 \* Weitere Vorschriften
 
-2. Antragsarten
+<sup>1</sup> Der Regierungsrat ordnet das Urnenabstimmungsverfahren in einer Verordnung. \*
 
-Anträge können als allgemeine Anregung oder als ausgearbeitete Vorlage eingereicht werden.
-1
+### 2.2.2 Administrativer Rat \*
 
-Wird eine allgemeine Anregung zum Beschluss erhoben, ist der
-Gemeindeversammlung binnen Jahresfrist die ausgearbeitete Vorlage
-zu unterbreiten.
-2
+###### Art. 83 Zusammensetzung
 
-Art. 64
+<sup>1</sup> Der administrative Rat besteht aus drei bis elf Mitgliedern.
 
-3. Antragsberechtigung
+<sup>2</sup> Die Mitgliederzahl ist in der Gemeindeordnung festzusetzen.
 
-Anträge können stellen:
-1.
-jeder Aktivbürger, jede Kommission und der administrative Rat
-der zuständigen Gemeinde;
-2.
-juristische Personen des privaten und öffentlichen Rechts, die in
-der Gemeinde ihren Sitz haben, sofern es sich um einen Finanzbeschluss zugunsten eines gemeinnützigen oder genossenschaftlichen Zwecks handelt.
-1
+###### Art. 84 Wahl \*
 
-Art. 65
+<sup>1</sup> Die Wahl der Mitglieder des administrativen Rates erfolgt im Rahmen der Gesetzgebung durch die Gemeindeversammlung oder durch Urnenabstimmung.
 
-4. Antragsform
+<sup>2</sup> Der Amtsantritt der Mitglieder des administrativen Rates erfolgt jeweils am 1. Juli. Bei Ersatzwahlen während der Amtsdauer legt der administrative Rat den Amtsantritt in Absprache mit dem neu gewählten Mitglied fest. \*
 
-Die Anträge müssen, um gültig zu sein, folgende Erfordernisse erfüllen:
-1.
-sie dürfen sich nur auf einen einzigen Gegenstand beziehen; die
-Verbindung eines Initiativbegehrens mit einem Referendumsbegehren ist nicht zulässig;
-2.
-sie müssen eindeutig abgefasst sein;
-3.
-sie müssen eine Begründung, den Titel und den Text des Erlasses oder Beschlusses enthalten sowie mit dem Datum und der
-Unterschrift des Antragstellers versehen sein.
-1
+###### Art. 85 2. Verhältniswahl
 
-Art. 66
+<sup>1</sup> Die Gemeinden sind berechtigt, in der Gemeindeordnung anstelle der Mehrheitswahl die Verhältniswahl einzuführen.
 
-5. Einreichung
+<sup>2</sup> Der Regierungsrat ordnet das Verfahren in einer Vollzugsverordnung. \*
 
-Anträge an die Gemeindeversammlung sind beim Präsidenten des
-administrativen Rates einzureichen.
-1
+###### Art. 86 Aufgaben und Befugnisse 1. allgemein
 
-18
+<sup>1</sup> Der administrative Rat ist die vollziehende und verwaltende Behörde der Gemeinde; er sorgt für eine leistungsfähige, zweckmässige und wirtschaftliche Organisation und Führung der Verwaltung. \*
 
-171.1
-Sie müssen an der ordentlichen Frühjahrs- beziehungsweise HerbstGemeindeversammlung behandelt werden, wenn sie bis zum 1. März
-beziehungsweise 1. September eingereicht werden; findet die Frühjahrs-Gemeindeversammlung vor dem 1. April beziehungsweise die
-Herbst-Gemeindeversammlung vor dem 1. Oktober statt, hat der
-administrative Rat für die Einreichung von Anträgen eine Frist von 30
-Tagen anzusetzen.
-2
+<sup>2</sup> Er kann Kommissionen oder Organisationseinheiten der Verwaltung für einzelne Verwaltungszweige oder Geschäfte mit dem Vollzug beauftragen. \*
 
-Werden Anträge später eingereicht, entscheidet der administrative Rat
-darüber, ob sie an der nächstfolgenden Gemeindeversammlung behandelt werden.
-3
+<sup>2a</sup> Diese Kommissionen oder Organisationseinheiten können eigene Entscheidbefugnisse ausüben, wenn: \*
 
-Art. 67
+- 1. die entsprechenden Befugnisse in der übergeordneten Gesetzgebung nicht einer anderen Instanz zugewiesen sind; und
+- 2. ein Erlass der Stimmberechtigten oder des administrativen Rates dies vorsieht.
 
-6. Zulässigkeit
+<sup>3</sup> Der administrative Rat vertritt die Gemeinde nach aussen.
 
-Der administrative Rat hat über die Zulässigkeit der Anträge an die
-Gemeindeversammlung zu entscheiden.
-1
+###### Art. 87 2. Verordnungsbefugnisse
 
-Sein Entscheid kann binnen zehn Tagen nach erfolgter Zustellung
-durch einen Antragsteller beim Verfassungsgericht angefochten werden.
-2
+<sup>1</sup> Der administrative Rat erlässt Verordnungen, zu denen er durch die Gesetzgebung zuständig erklärt wird. \*
 
-Art. 68
+###### Art. 88 3. Wahlen und Sachgeschäfte
 
-7. Veröffentlichung
+<sup>1</sup> Der administrative Rat ist für alle Gemeindeangelegenheiten zuständig, soweit diese nicht ausdrücklich einem andern Organ der Gemeinde zugewiesen werden.
 
-Anträge, die fristgerecht eingereicht und als zulässig erklärt worden
-sind, müssen gemäss Art. 37 veröffentlicht werden.
-1
+<sup>2</sup> Dem administrativen Rat obliegt insbesondere:
 
-Art. 69
+- 1. die Genehmigung des Protokolls der Gemeindeversammlung und die Erwahrung des Ergebnisses der Urnenabstimmungen;
+- 2. der Vollzug der Gesetze, Verordnungen und Reglemente sowie der Beschlüsse und Entscheidungen der kantonalen Behörden sowie der Stimmberechtigten der Gemeinde, soweit diese Befugnis nicht besonderen Organen vorbehalten ist;
+- 3. \* die Wahl der Mitarbeitenden, soweit sie nicht durch die Gesetzgebung einer anderen Instanz übertragen ist;
+- 4. die Wahl von Kommissionen für bestimmte Verwaltungszweige sowie für einzelne Geschäfte, soweit sie nicht durch die Gesetzgebung einer andern Instanz übertragen ist;
+- 5. der Entscheid über die verfassungsmässige Zulässigkeit der Anträge zuhanden der Stimmberechtigten;
+- 6. die Vorbereitung aller Geschäfte, die von einem ihm übergeordneten Gemeindeorgan zu behandeln sind;
+- 7. die Erstattung von Vernehmlassungen, zu denen der Kanton die Gemeinde auffordert;
+- 8. die Beschlussfassung über frei bestimmbare einmalige Ausgaben und jährlich wiederkehrende Ausgaben im Rahmen der in der Gemeindeordnung umschriebenen Finanzkompetenzen;
+- 9. die Beschlussfassung über Ausgaben, die der Gemeinde durch die Gesetzgebung verbindlich vorgeschrieben sind, ohne Rücksicht auf Ziffer 8, oder für welche durch die Gesetzgebung oder im Einzelfall durch Beschluss der Stimmberechtigten dem administrativen Rat weitergehende Vollmachten übertragen sind;
+- 10. die Verwaltung des Gemeindevermögens sowie im Rahmen von Ziffer 8 die Verfügung darüber;
+- 11. \* …
+- 12. die Genehmigung von Vereinbarungen im Rahmen der Finanzkompetenzen, sofern dadurch keine Änderung der Gesetzgebung der Gemeinde notwendig wird;
+- 13. \* …
+- 14. die Veranlassung von Eintragungen im Grundbuch in den gesetzlich vorgesehenen Fällen;
+- 15. die Erstattung des Rechenschaftsberichtes über das abgelaufene Kalenderjahr;
+- 16. die Planung der Aufgaben und der Tätigkeit der Gemeinde;
+- 17. die Erfüllung aller weiteren Aufgaben, die ihm durch die Gesetzgebung oder durch Beschluss übergeordneter Gemeindeorgane übertragen werden.
 
-8. Gegen-, Abänderungs- und Verwerfungsanträge
+<sup>3</sup> Dem administrativen Rat der politischen Gemeinde obliegt ferner die Beschlussfassung über Grenzbereinigungen, die im Einzelfall Gemeindegebiete von insgesamt bis 3'000 m² Fläche betreffen.
 
-Gegen-, Abänderungs- und Verwerfungsanträge können gemäss Art.
-50 nur an der Gemeindeversammlung gestellt werden.
-1
+###### Art. 89 \* …
 
-Art. 70
+###### Art. 90 5. Rechtsstreitigkeiten
 
-9. Aufrechterhaltung der Anträge
+<sup>1</sup> Der administrative Rat vertritt die Gemeinde in Rechtsstreitigkeiten.
 
-Anträge, die vom Antragsteller nach erfolgter Veröffentlichung zurückgezogen werden, können von jedem Antragsberechtigten aufrechterhalten werden.
-1
+<sup>2–3</sup> … \*
 
-Art. 71
+###### Art. 91 Verhandlungen
 
-Konsultative Abstimmung
-1. Grundsatz
+<sup>1</sup> Die Sitzungen des administrativen Rates sind nicht öffentlich.
 
-Der administrative Rat ist befugt, die Gemeindeversammlung über die
-Aufnahme einzelner Grundsätze in die Gesetzgebung der Gemeinde
-oder das Vorgehen bei der Vorbereitung eines der Gemeindeversammlung zustehenden Sachgeschäftes abstimmen zu lassen.
-1
+<sup>2</sup> Sie werden vom Präsidium des administrativen Rates geleitet. \*
 
-19
+<sup>3</sup> Die Mitglieder des administrativen Rates sind bei Beschlussfassungen und Wahlen zur Stimmabgabe verpflichtet; das Präsidium stimmt mit. Bei Stimmengleichheit gibt das Präsidium den Stichentscheid. \*
 
-171.1
-Art. 72
+###### Art. 92 Gültigkeit der Beschlüsse
 
-2. Wirkung
+<sup>1</sup> Für die Gültigkeit eines Beschlusses ist die Mehrheit der Stimmen erforderlich.
 
-Das Ergebnis der konsultativen Abstimmung bindet den administrativen Rat bei der Ausarbeitung der Gesetzgebung beziehungsweise bei
-der Vorbereitung des Sachgeschäftes.
-1
+###### Art. 93 Protokoll
 
-Die Bindung erstreckt sich nicht auf spätere Erlasse und Beschlüsse,
-in denen die gleiche Frage aufgegriffen wird.
-2
+<sup>1</sup> Über die Verhandlungen des administrativen Rates ist Protokoll zu führen, das nicht öffentlich ist.
 
-Art. 73 *
+<sup>2</sup> Das Protokoll ist vom administrativen Rat zu genehmigen und von der protokollführenden Person zu unterzeichnen. \*
 
-…
+###### Art. 94–99 \* …
 
-2.1.1.2 Urnenabstimmung
+### 2.1.3 Präsidium des administrativen Rates \*
 
-Art. 74
+###### Art. 100 Aufgaben und Befugnisse \*
 
-Gegenstände
-1. Gesetzgebung und Sachgeschäfte
+<sup>1</sup> Das Präsidium des administrativen Rates hat folgende Aufgaben und Befugnisse: \*
 
-Der Urnenabstimmung unterliegt der Beschluss über die Vereinigung
-oder Aufteilung von Gemeinden sowie der Grundsatzentscheid über die
-Einführung der ausserordentlichen Organisation.
-1
+- 1. \* die Leitung der Gemeindeversammlung sowie der Sitzungen des administrativen Rates;
+- 2. \* die Überwachung der Tätigkeit des administrativen Rates;
+- 3. \* die Erfüllung aller weiteren Aufgaben, die ihm durch die Vorschriften des Bundes, des Kantons oder der Gemeinde, sowie durch Beschluss des administrativen Rates übertragen werden.
 
-Erlasse und Sachgeschäfte sind der Urnenabstimmung zu unterbreiten, wenn dies durch die kantonale oder kommunale Gesetzgebung vorgesehen, vom administrativen Rat angeordnet oder von einem Zwanzigstel der Aktivbürgerinnen und Aktivbürger unter Nennung der zu behandelnden Gegenstände schriftlich verlangt wird. *
-2
+###### Art. 101 Stellvertretung
 
-Begehren der Aktivbürgerinnen und Aktivbürger müssen spätestens
-acht Tage vor der Gemeindeversammlung, auf deren Geschäftsordnung
-der zu behandelnde Gegenstand steht, eingereicht werden. *
-3
+<sup>1</sup> … \*
 
-Art. 75 *
+<sup>2</sup> Das Vizepräsidium vertritt das Präsidium, wenn dieses verhindert ist. Ist auch das Vizepräsidium an der Amtsführung verhindert, übernimmt das in der Rangfolge gemäss Art. 25 des Regierungsratsgesetzes[^15] nächstfolgende Mitglied die Leitung. \*
 
-2. Wahlen
-a) allgemein
+<sup>3</sup> Die Befugnisse des Präsidiums für diese Dauer stehen der Stellvertretung zu. \*
 
-Durch die Urne sind zu wählen:
-1.
-die Abordnung in den Landrat;
-2.
-soweit die Gemeindeordnung nicht etwas anderes bestimmt, die
-Mitglieder des administrativen Rates der politischen Gemeinde
-und aus dessen Mitte auf eine Amtsdauer von zwei Jahren der
-Präsident und der Vizepräsident.
-1
+###### Art. 102 \* …
 
-Die Wahlen in den Landrat sind nach den Bestimmungen des Gesetzes über die Verhältniswahl des Landrates9) vorzunehmen. *
-2
+###### Art. 103 Präsidialverfügungen
 
-Im übrigen können Ergänzungswahlen jederzeit vorgenommen werden.
-3
+<sup>1</sup> Das Präsidium handelt für den administrativen Rat, wenn unverzüglich Massnahmen zu treffen sind; wird dadurch der Aufgabenbereich eines andern Mitglieds des administrativen Rates betroffen, hat es nach Möglichkeit die Massnahme mit diesem zu besprechen. \*
 
-9)
+<sup>2</sup> Entscheidet das Präsidium durch Präsidialverfügung, ist diese dem administrativen Rat in der nächstfolgenden Sitzung zur Genehmigung zu unterbreiten. Wird die Verfügung nicht genehmigt, ist sie zu widerrufen. \*
 
-NG 132.1
+<sup>3</sup> Der administrative Rat kann ausserdem das Präsidium ermächtigen, näher bezeichnete Geschäfte von geringer Bedeutung durch Präsidialverfügung zu erledigen. \*
 
-20
+<sup>4</sup> Entscheidbefugnisse des Präsidiums gemäss dem Verwaltungsrechtspflegegesetz[^16] bleiben vorbehalten. \*
 
-171.1
-Art. 76 *
+### 2.1.4 Kommissionen \*
 
-b) auf besonderes Begehren
+###### Art. 104 Finanzkommission 1. Zusammensetzung
 
-Wahlgeschäfte sind der Urnenabstimmung zu unterbreiten, wenn dies
-durch die Gesetzgebung der Gemeinde vorgesehen, vom administrativen Rat angeordnet oder von einem Zwanzigstel der Aktivbürgerinnen
-und Aktivbürger schriftlich verlangt wird.
-1
+<sup>1</sup> Die Gemeindeversammlung wählt auf die verfassungsmässige Amtsdauer eine Finanzkommission, die sich aus drei bis sieben Mitgliedern zusammensetzt; ihre Mitgliederzahl wird in der Gemeindeordnung festgesetzt.
 
-Begehren der Aktivbürgerinnen und Aktivbürger müssen spätestens
-acht Tage vor der Gemeindeversammlung, auf deren Geschäftsordnung
-die Wahl steht, eingereicht werden.
-2
+<sup>2</sup> Gemeinden, die das gleiche Gebiet umfassen, können eine gemeinsame Finanzkommission einsetzen; die Gemeindeordnungen der beteiligten Gemeinden haben festzulegen, wieviele Mitglieder jede Gemeinde in die Finanzkommission abordnet.
 
-Art. 77
+<sup>3</sup> Der Finanzkommission dürfen weder Mitglieder des administrativen Rates noch Mitarbeitende der Gemeinde oder einer öffentlich-rechtlichen Anstalt der Gemeinde angehören. \*
 
-c) Verfahren
+###### Art. 105 \* 2. Aufgaben und Befugnisse
 
-Sämtliche Mitglieder der Behörde, die gewählt werden müssen, sind
-im gleichen Wahlgang zur Wahl zu bringen.
-1
+<sup>1</sup> Die Finanzkommission konstituiert sich selbst und hat folgende Aufgaben:
 
-Für das Zustandekommen einer Wahl ist im ersten Wahlgang das absolute Mehr, im zweiten Wahlgang das relative Mehr der gültigen Stimmen erforderlich; erreichen zwei oder mehr Kandidatinnen oder Kandidaten die gleiche Stimmenzahl, entscheidet nötigenfalls das Los. *
-2
+- 1. Prüfung der Gemeinderechnungen und der Rechnungen der Anstalten der Gemeinde;
+- 2. Prüfung der Abrechnung über die Verwendung der von den Stimmberechtigten beschlossenen Kredite;
+- 3. Stellungnahme zur Festsetzung des Gemeindesteuerfusses und des Steuerrabattes;
+- 4. Stellungnahme zum Budget;
+- 5. Stellungnahme zu allen die Gemeindefinanzen berührenden Geschäften der Gemeindeversammlung;
+- 6. Erfüllung weiterer ihr durch die Gesetzgebung oder durch Beschluss der Stimmberechtigten übertragenen Aufgaben.
 
-Das Vorschlagsrecht bei Wahlen wird durch den Regierungsrat in einer Vollzugsverordnung umschrieben. *
-3
+<sup>2</sup> Sie kann im Rahmen ihrer Aufgaben die Geschäftsführung des administrativen Rates sowie der übrigen Organe und Verwaltungsstellen der Gemeinde auf Rechtmässigkeit und Zweckmässigkeit der Organisation überprüfen.
 
-Das Gesetz über die Verhältniswahl des Landrates 10) sowie Art. 85
-bleiben vorbehalten. *
-4
+<sup>3</sup> Sie kann im Rahmen des bewilligten Kredits für die fachliche Überprüfung der Rechnungen Fachleute beiziehen. \*
 
-Art. 78
+###### Art. 106 3. Akteneinsicht
 
-Antragsrecht
-1. allgemein
+<sup>1</sup> Die Finanzkommission kann im Rahmen ihrer Aufgaben Einsicht in alle Protokolle und Akten sämtlicher Gemeindebehörden, Verwaltungszweige und Anstalten der Gemeinde nehmen.
 
-Das Antragsrecht richtet sich nach Art. 62 und folgende, sofern nachstehend nichts anderes bestimmt wird.
-1
+###### Art. 107 4. Berichterstattung
 
-Art. 79
+<sup>1</sup> Die Finanzkommission erstattet der Gemeindeversammlung Bericht.
 
-2. Gegen- und Abänderungsanträge
+<sup>2</sup> Sie stellt der Gemeindeversammlung Antrag auf Genehmigung oder Rückweisung der Rechnungen und nimmt zum Budget und den übrigen von ihr geprüften Geschäften Stellung. \*
 
-Es können nur Anträge auf Annahme oder Verwerfung gestellt werden;
-Gegen- und Abänderungsanträge sind unzulässig.
-1
+<sup>3</sup> Stellt die Finanzkommission Fehler oder Ordnungswidrigkeiten fest, hat sie der betreffenden Behörde oder Verwaltungsstelle Gelegenheit zu geben, den Mangel zu beheben, bevor sie Bericht an die Gemeindeversammlung oder die Aufsichtsbehörde erstattet. Der administrative Rat ist in Kenntnis zu setzen. \*
 
-Art. 80
+<sup>4</sup> Stellt die Finanzkommission erhebliche Pflichtverletzungen, Missstände oder strafbare Handlungen fest oder besteht ein entsprechender Verdacht, erstattet sie dem administrativen Rat unverzüglich Bericht unter Mitteilung an die kantonale Aufsichtsbehörde.
 
-3. Unabänderlichkeit und Aufrechterhaltung der
-Anträge
+###### Art. 108 \* …
 
-Anträge dürfen nach ihrer Veröffentlichung weder durch Zusatz noch
-Weglassung geändert werden.
-1
+###### Art. 109 Beizug von Sachverständigen
 
-Anträge, die vom Antragsteller nach ihrer Veröffentlichung zurückgezogen werden, können von jedem Aktivbürger binnen zehn Tagen nach
-erfolgter Bekanntgabe des Rückzuges aufrechterhalten werden.
-2
+<sup>1</sup> Die Kommissionen der Gemeinden sind befugt, Mitglieder der Verwaltungsbehörden, Mitarbeitende der Gemeinde sowie der Verwaltung nicht angehörende Personen zur Auskunftserteilung beizuziehen. \*
 
-10)
+### 2.1.5 Mitarbeiterinnen und Mitarbeiter \*
 
-NG 132.1
+###### Art. 110 Verwaltungsorganisation
 
-21
+<sup>1</sup> Die Gemeinden geben sich in der Gemeindeordnung eine Verwaltungsorganisation.
 
-171.1
-Art. 81
+<sup>2</sup> … \*
 
-Verfahren
+<sup>3</sup> Die Gemeinden können in ihrer Verwaltungsorganisation verschiedene Organisationseinheiten schaffen und diese unmittelbar dem administrativen Rat, einer anderen Behörde der Gemeinde, einem Mitglied des administrativen Rates oder einer Kommission unterstellen. \*
 
-Die Gemeindeordnung hat festzulegen, ob die Urnenabstimmungen im
-Rahmen der Gemeindeversammlung oder getrennt davon durchzuführen sind; vorbehalten bleiben Art. 12 Abs. 1 Ziff. 3 und Art. 16 des
-kantonalen Bürgerrechtsgesetzes (kBüG)11). *
-1
+###### Art. 111 \* Gemeindeschreiberin oder Gemeindeschreiber \*
 
-Wenn Geschäfte auf Begehren von einem Zwanzigstel der Aktivbürgerinnen und Aktivbürger der Urnenabstimmung zu unterstellen sind, ist
-diese binnen dreier Monate seit der Einreichung des Begehrens anzuordnen; das allfällige Verfahren gemäss Art. 34 Abs. 3 ist in dieser Frist
-eingeschlossen. *
-2
+<sup>1</sup> Der administrative Rat ernennt eine Gemeindeschreiberin oder einen Gemeindeschreiber; der Rat kann eine Stellvertretung bezeichnen. \*
 
-Art. 82 *
+<sup>1a</sup> Die Gemeindeschreiberinnen und die Gemeindeschreiber sorgen im Rahmen ihrer Befugnisse für rechtsstaatlich und verwaltungstechnisch korrekte Verwaltungsabläufe. \*
 
-Weitere Vorschriften
+<sup>2</sup> Sie haben insbesondere die folgenden Aufgaben: \*
 
-Der Regierungsrat ordnet das Urnenabstimmungsverfahren in einer
-Vollzugsverordnung.
-1
+- 1. Protokollführung der Gemeindeversammlung;
+- 2. Protokollführung der Sitzungen des administrativen Rates;
+- 3. \* operative Leitung der Kanzlei;
+- 4. Betreuung des Gemeindearchivs, wenn diese Aufgabe nicht vom administrativen Rat einer andern Mitarbeiterin oder einem andern Mitarbeiter übertragen wird.
 
-2.2.2 Der administrative Rat
-Art. 83
+<sup>3</sup> … \*
 
-Zusammensetzung
+###### Art. 112 \* Arbeitsverhältnisse 1. Grundsätze \*
 
-1
+<sup>1</sup> Das kantonale Personalgesetz regelt das für die Arbeitsverhältnisse zwischen der Gemeinde und ihren Mitarbeitenden anwendbare Recht. \*
 
-Der administrative Rat besteht aus drei bis elf Mitgliedern.
+<sup>2</sup> … \*
 
-2
+###### Art. 112a \* 2. Berufliche Vorsorge
 
-Die Mitgliederzahl ist in der Gemeindeordnung festzusetzen.
+<sup>1</sup> Die Mitarbeitenden der Gemeinde sind bei einer registrierten Vorsorgeeinrichtung gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod zu versichern. Der Anschluss der Gemeinde als Arbeitgeberin erfolgt durch einen Anschlussvertrag. \*
 
-Art. 84
+<sup>2</sup> Der Abschluss und die Änderung sowie die Kündigung eines Anschlussvertrages bedarf unter dem Vorbehalt der Genehmigung durch die Gemeindeversammlung der Mitwirkung der paritätischen Personalkommission.
 
-Wahl
-1. allgemein
+## 2.3 Die ausserordentliche Organisation
 
-Die Wahl der Mitglieder des administrativen Rates erfolgt im Rahmen
-der Gesetzgebung durch die Gemeindeversammlung oder durch Urnenabstimmung.
-1
+### 2.3.1 Allgemeines
 
-Der Amtsantritt der Mitglieder des administrativen Rates erfolgt jeweils
-am 1. Juli. Bei Ersatzwahlen während der Amtsdauer legt der Gemeinderat den Amtsantritt fest. *
-2
+###### Art. 113 Einführung 1. Voraussetzungen
 
-Art. 85
+<sup>1</sup> Politische Gemeinden können die ausserordentliche Organisation einführen, sofern die Schulgemeinde aufgehoben und deren Aufgaben und Befugnisse durch die politische Gemeinde übernommen worden sind.
 
-2. Verhältniswahl
+###### Art. 114 2. Grundsatzentscheid
 
-Die Gemeinden sind berechtigt, in der Gemeindeordnung anstelle der
-Mehrheitswahl die Verhältniswahl einzuführen.
-1
+<sup>1</sup> Der Antrag auf Einführung der ausserordentlichen Organisation kann gestellt werden durch:
 
-Der Regierungsrat ordnet das Verfahren in einer Vollzugsverordnung. *
-2
+- 1. den Gemeinderat;
+- 2. \* einen Zwanzigstel der Aktivbürgerinnen und Aktivbürger durch schriftliches Begehren;
+- 3. eine konsultative Abstimmung der Gemeindeversammlung.
 
-11)
+<sup>2</sup> Der Grundsatzentscheid hat durch Urnenabstimmung zu erfolgen und kann gleichzeitig mit dem Beschluss über die Aufhebung der Schulgemeinde gefasst werden.
 
-NG 121.1
+<sup>3</sup> Der Grundsatzentscheid ist erst nach erfolgter Änderung der Gemeindeordnung gemäss Art. 115 auf den Beginn des nächstfolgenden Kalenderjahres beziehungsweise auf den in der Gemeindeordnung festgelegten Zeitpunkt rechtswirksam.
 
-22
+###### Art. 115 3. Gemeindeordnung
 
-171.1
-Art. 86
+<sup>1</sup> Ist die ausserordentliche Organisation grundsätzlich beschlossen worden, hat der Gemeinderat binnen sechs Monaten eine entsprechende Gemeindeordnung den Stimmberechtigten zur Beschlussfassung vorzulegen.
 
-Aufgaben und Befugnisse
-1. allgemein
+<sup>2</sup> Wenn die Gemeindeordnung verworfen wird, gilt die Einführung der ausserordentlichen Organisation als abgelehnt.
 
-Der administrative Rat ist die vollziehende und verwaltende Behörde
-der Gemeinde; er sorgt für eine leistungsfähige, zweckmässige und
-sparsame Organisation und Führung der Verwaltung.
-1
+###### Art. 116 Abschaffung
 
-Der administrative Rat ist befugt, Mitglieder der Verwaltungsbehörden,
-Beamte und Angestellte der Gemeinde sowie der Verwaltung nicht
-angehörende Sachverständige zur Auskunftserteilung beizuziehen.
-2
+<sup>1</sup> Die ausserordentliche Organisation kann durch einen Grundsatzentscheid der Stimmberechtigten und die nachherige Genehmigung einer neuen Gemeindeordnung abgeschafft werden; wenn die Gemeindeordnung verworfen wird, gilt die Abschaffung der ausserordentlichen Organisation als abgelehnt.
 
-3
+<sup>2</sup> Die Abschaffung ist nach erfolgter Änderung der Gemeindeordnung auf den Beginn des nächstfolgenden Kalenderjahres beziehungsweise auf den in der Gemeindeordnung festgelegten Zeitpunkt rechtswirksam.
 
-Der administrative Rat vertritt die Gemeinde nach aussen.
+<sup>3</sup> Der Antrag auf Abschaffung der ausserordentlichen Organisation kann gestellt werden durch:
 
-Art. 87
+- 1. den Einwohnerrat;
+- 2. den Gemeinderat;
+- 3. \* einen Zwanzigstel der Aktivbürgerinnen und Aktivbürger durch schriftliches Begehren.
 
-2. Verordnungsbefugnisse
+###### Art. 117 Geltung der Vorschriften über die ordentliche Organisation
 
-Der administrative Rat erlässt unter Vorbehalt des fakultativen Referendums:
-1.
-Verordnungen und Reglemente, zu denen er durch die Gesetzgebung oder durch Beschluss der Stimmberechtigten zuständig erklärt wird;
-2.
-Reglemente in nebengeordneten Fragen im Rahmen seiner Finanzkompetenzen;
-3.
-ergänzende Vorschriften im Sinne von Art. 14.
-1
+<sup>1</sup> Soweit im Gesetzesabschnitt über die ausserordentliche Organisation nicht etwas anderes bestimmt wird, finden die Vorschriften des Gesetzesabschnittes über die ordentliche Organisation sinngemäss Anwendung, insbesondere in bezug auf den administrativen Rat, die Kommissionen sowie die Beamten und Angestellten.
 
-Art. 88
+### 2.3.2 Die Stimmberechtigten
 
-3. Wahlen und Sachgeschäfte
+###### Art. 118 Grundsatz
 
-Der administrative Rat ist für alle Gemeindeangelegenheiten zuständig, soweit diese nicht ausdrücklich einem andern Organ der Gemeinde
-zugewiesen werden.
-1
+<sup>1</sup> Die Stimmberechtigten üben ihre Rechte an der Urne aus.
 
-Dem administrativen Rat obliegt insbesondere:
-1.
-die Genehmigung des Protokolls der Gemeindeversammlung und
-die Erwahrung des Ergebnisses der Urnenabstimmungen;
-2.
-der Vollzug der Gesetze, Verordnungen und Reglemente sowie
-der Beschlüsse und Entscheidungen der kantonalen Behörden
-sowie der Stimmberechtigten der Gemeinde, soweit diese Befugnis nicht besonderen Organen vorbehalten ist;
-3.
-die Wahl der Beamten und Angestellten, soweit sie nicht durch
-die Gesetzgebung einer andern Instanz übertragen ist;
-4.
-die Wahl von Kommissionen für bestimmte Verwaltungszweige
-sowie für einzelne Geschäfte, soweit sie nicht durch die Gesetzgebung einer andern Instanz übertragen ist;
-5.
-der Entscheid über die verfassungsmässige Zulässigkeit der Anträge zuhanden der Stimmberechtigten;
-6.
-die Vorbereitung aller Geschäfte, die von einem ihm übergeordneten Gemeindeorgan zu behandeln sind;
-2
+###### Art. 119 Obligatorisches Referendum 1. Gesetzgebung und Sachgeschäfte
 
-23
+<sup>1</sup> Die Stimmberechtigten entscheiden über:
 
-171.1
-7.
-8.
-9.
+- 1. die Gemeindeordnung sowie über Verordnungen und Reglemente, soweit hierzu nicht durch die Gesetzgebung oder durch Beschluss der Stimmberechtigten der Einwohnerrat oder der Gemeinderat zuständig erklärt wird;
+- 2. die Abschaffung der ausserordentlichen Organisation;
+- 3. die Festsetzung des Gemeindesteuerfusses;
+- 4. Beschlüsse betreffend Ausgaben und finanzielle Verfügungen, welche die Finanzkompetenzen des Einwohnerrates übersteigen;
+- 5. Beschlüsse betreffend den Beitritt zu Gemeindeverbänden und betreffend einen allfälligen Austritt;
+- 6. Beschlüsse betreffend die Errichtung oder Erweiterung von öffentlichen Anstalten sowie betreffend die Übertragung bestimmter Aufgaben an eine Anstalt des Kantons, an eine andere Gemeinde oder an öffentliche oder private Unternehmungen;
+- 7. die Genehmigung von Vereinbarungen, die für die Gemeinde die Finanzkompetenzen des Einwohnerrates überschreitende Verpflichtungen zur Folge haben oder die eine Änderung der Gesetzgebung der Gemeinde bedingen;
+- 8. Beschlüsse betreffend Änderung oder Neufestsetzung von Name und Wappen der Gemeinde gemäss Art. 12;
+- 9. alle weiteren Erlasse und Sachgeschäfte nach Massgabe der Gesetzgebung der Gemeinde.
 
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
+###### Art. 120 2. Wahlen
 
-die Erstattung von Vernehmlassungen, zu denen der Kanton die
-Gemeinde auffordert;
-die Beschlussfassung über frei bestimmbare einmalige Ausgaben
-und jährlich wiederkehrende Ausgaben im Rahmen der in der
-Gemeindeordnung umschriebenen Finanzkompetenzen;
-die Beschlussfassung über Ausgaben, die der Gemeinde durch
-die Gesetzgebung verbindlich vorgeschrieben sind, ohne Rücksicht auf Ziffer 8, oder für welche durch die Gesetzgebung oder
-im Einzelfall durch Beschluss der Stimmberechtigten dem
-administrativen Rat weitergehende Vollmachten übertragen sind;
-die Verwaltung des Gemeindevermögens sowie im Rahmen von
-Ziffer 8 die Verfügung darüber;
-die Beschlussfassung über Ausgaben für den Unterhalt der im
-Besitz der Gemeinde stehenden Gebäude und Anlagen ohne
-Rücksicht auf Ziffer 8;
-die Genehmigung von Vereinbarungen im Rahmen der Finanzkompetenzen, sofern dadurch keine Änderung der Gesetzgebung
-der Gemeinde notwendig wird;
-der Erlass von Pflichtenheften für Beamte und Angestellte;
-die Veranlassung von Eintragungen im Grundbuch in den gesetzlich vorgesehenen Fällen;
-die Erstattung des Rechenschaftsberichtes über das abgelaufene
-Kalenderjahr;
-die Planung der Aufgaben und der Tätigkeit der Gemeinde;
-die Erfüllung aller weiteren Aufgaben, die ihm durch die Gesetzgebung oder durch Beschluss übergeordneter Gemeindeorgane
-übertragen werden.
+<sup>1</sup> Durch die Stimmberechtigten sind zu wählen:
 
-Dem administrativen Rat der politischen Gemeinde obliegt ferner die
-Beschlussfassung über Grenzbereinigungen, die im Einzelfall Gemeindegebiete von insgesamt bis 3'000 m² Fläche betreffen.
-3
+- 1. die Abordnung in den Landrat;
+- 2. die Mitglieder des Einwohnerrates;
+- 3. die Mitglieder des Gemeinderates und aus dessen Mitte auf eine Amtsdauer von zwei Jahren der Präsident und der Vizepräsident;
+- 4. die Mitglieder anderer Behörden und die Beamten nach Massgabe der Gesetzgebung der Gemeinde.
 
-Art. 89 *
+<sup>2</sup> Vorbehalten bleibt Art. 130; im übrigen ist Art. 77 sinngemäss anzuwenden.
 
-…
+###### Art. 121 Fakultatives Referendum
 
-Art. 90
+<sup>1</sup> Der Urnenabstimmung unterliegen ferner, wenn es binnen zweier Monate seit Veröffentlichung des Erlasses oder Beschlusses von einem Zwanzigstel der Aktivbürgerinnen und Aktivbürger schriftlich verlangt wird: \*
 
-5. Rechtsstreitigkeiten
+- 1. die vom Einwohnerrat oder vom Gemeinderat erlassenen oder abgeänderten Verordnungen, Reglemente und ergänzende Vorschriften im Sinne von Art. 14;
+- 2. die jährlichen Voranschläge;
+- 3. die vom Einwohnerrat gefassten Beschlüsse über Ausgaben und finanzielle Verfügungen, die den halben Betrag der in der Gemeindeordnung festgesetzten Finanzkompetenzen des Einwohnerrates übersteigen.
 
-1
+###### Art. 122 Antragsrecht 1. allgemein
 
-Der administrative Rat vertritt die Gemeinde in Rechtsstreitigkeiten.
+<sup>1</sup> Das Antragsrecht richtet sich nach den Bestimmungen der Art. 62 und folgende, sofern nachstehend nichts anderes bestimmt wird.
 
-Wenn die ihm zustehenden Kompetenzen dadurch überschritten werden, hat er von den Stimmberechtigten die Prozessvollmacht einzuholen.
-2
+###### Art. 123 2. Antragsberechtigung
 
-24
+<sup>1</sup> Neben den gemäss Art. 64 Antragsberechtigten kann auch der Einwohnerrat Anträge stellen.
 
-171.1
-Wenn die Einholung der Prozessvollmacht vorgängig nicht möglich ist,
-hat sie bei nächster Gelegenheit nachgehend zu erfolgen; wird sie verweigert, hat die Gemeinde die bis zu diesem Zeitpunkt aufgelaufenen
-Kosten zu übernehmen.
-3
+###### Art. 124 3. Zulässigkeit
 
-Art. 91
+<sup>1</sup> Der Einwohnerrat hat auf Antrag des Gemeinderates über die Zulässigkeit der Anträge zuhanden der Stimmberechtigten zu entscheiden.
 
-Verhandlungen
+<sup>2</sup> Sein Entscheid kann binnen zehn Tagen nach erfolgter Zustellung durch einen Antragsteller beim Verfassungsgericht angefochten werden.
 
-1
+###### Art. 125 4. Gegenanträge
 
-Die Sitzungen des administrativen Rates sind nicht öffentlich.
+<sup>1</sup> Der Einwohnerrat sowie der Gemeinderat können mit Ausnahme der Fälle von Art. 121 Gegenanträge ausarbeiten und diese zusammen mit den Anträgen zur Urnenabstimmung bringen.
 
-2
+<sup>2</sup> Gegenanträge haben die Erfordernisse gemäss Art. 65 zu erfüllen.
 
-Sie werden vom Präsidenten des administrativen Rates geleitet.
+<sup>3</sup> Für die Zulässigkeit und die Veröffentlichung gelten die Vorschriften der Art. 124 und 68.
 
-Die Mitglieder des administrativen Rates sind bei Beschlussfassungen
-und Wahlen zur Stimmabgabe verpflichtet; der Präsident stimmt nicht
-mit, gibt aber wenn nötig den Stichentscheid.
-3
+###### Art. 126 5. Unabänderlichkeit und Aufrechterhaltung der Anträge
 
-Art. 92
+<sup>1</sup> Betreffend die Unabänderlichkeit und Aufrechterhaltung der Anträge gilt Art. 80.
 
-Gültigkeit der Beschlüsse
+###### Art. 127 Verfahren
 
-Für die Gültigkeit eines Beschlusses ist die Mehrheit der Stimmen erforderlich.
-1
+<sup>1</sup> Der Regierungsrat ordnet das Urnenabstimmungsverfahren in einer Vollzugsverordnung[^17]. \*
 
-Art. 93
+### 2.3.3 Der Einwohnerrat
 
-Protokoll
+###### Art. 128 Zusammensetzung
 
-Über die Verhandlungen des administrativen Rates ist Protokoll zu führen, das nicht öffentlich ist.
-1
+<sup>1</sup> Der Einwohnerrat besteht aus 20 bis 50 Mitgliedern.
 
-Das Protokoll ist vom administrativen Rat zu genehmigen und vom
-Protokollführer zu unterzeichnen.
-2
+<sup>2</sup> Die Mitgliederzahl wird durch die Gemeindeordnung festgesetzt.
 
-Art. 94
+###### Art. 129 Wahl 1. Voraussetzungen
 
-Fakultatives Referendum
-1. Unterstellung
+<sup>1</sup> Die Mitglieder des Regierungsrates sowie des Gemeinderates dürfen dem Einwohnerrat nicht angehören.
 
-Dem fakultativen Referendum unterstehen die vom administrativen Rat
-erlassenen Verordnungen, Reglemente und ergänzenden Vorschriften
-gemäss Art. 87.
-1
+<sup>2</sup> Im übrigen sind die Bestimmungen des Behördengesetzes[^18] über die Wahlvoraussetzungen bei der Wahl des Einwohnerrates anzuwenden.
 
-Die Gemeindeordnung kann ferner Beschlüsse über Ausgaben und finanzielle Verfügungen, die den halben Betrag der in der Gemeindeordnung festgesetzten Finanzkompetenzen des administrativen Rates
-übersteigen, dem fakultativen Referendum unterstellen.
-2
+###### Art. 130 2. Verhältniswahl
 
-Art. 95
+<sup>1</sup> Die Gemeinden sind berechtigt, in der Gemeindeordnung anstelle der Mehrheitswahl die Verhältniswahl einzuführen.
 
-2. Veröffentlichung
+###### Art. 131 3. Zugehörigkeit
 
-Der administrative Rat hat die dem fakultativen Referendum unterstellten Erlasse und Beschlüsse zu veröffentlichen.
-1
+<sup>1</sup> Für die Amtsdauer, die Amtsübergabe, die Inpflichtnahme und die Aufhebung der Zugehörigkeit gelten die entsprechenden Bestimmungen des Behördengesetzes[^19].
 
-Der Tag, mit welchem die Referendumsfrist abläuft, ist in der Veröffentlichung zu nennen.
-2
+###### Art. 132 Konstituierung
 
-25
+<sup>1</sup> Der Einwohnerrat wählt auf eine Amtsdauer von zwei Jahren den Präsidenten, den Vizepräsidenten, zwei Stimmenzähler und einen Stellvertreter der Stimmenzähler; diese bilden das Büro des Einwohnerrates.
 
-171.1
-Art. 96
+<sup>2</sup> Der Präsident ist als solcher für die nächste zweijährige Amtsdauer nicht wieder wählbar.
 
-3. Abstimmung
+<sup>3</sup> Der Einwohnerrat wählt auf eine Amtsdauer von vier Jahren den Schreiber, der dem Einwohnerrat nicht angehören muss und zugleich Schreiber des Büros ist.
 
-Ein dem fakultativen Referendum unterstellter Erlass oder Beschluss
-ist der Gemeindeversammlung zu unterbreiten, wenn es binnen zweier
-Monate seit der Veröffentlichung von einem Zwanzigstel der Aktivbürgerinnen und Aktivbürger schriftlich verlangt wird; er ist der Urnenabstimmung zu unterbreiten, wenn dies im Begehren ausdrücklich verlangt
-wird. *
-1
+###### Art. 133 Aufgaben und Befugnisse 1. Gesetzgebung
 
-Die Abstimmung ist, ohne Berücksichtigung von Art. 81 Abs. 2, bei
-nächster Gelegenheit durchzuführen.
-2
+<sup>1</sup> Der Einwohnerrat erlässt unter Vorbehalt des fakultativen Referendums Reglemente, zu denen er durch die Gesetzgebung oder durch Beschluss der Stimmberechtigten zuständig erklärt wird. \*
 
-Art. 97
+<sup>2</sup> Im übrigen hat er jene Erlasse auszuarbeiten, die er den Stimmberechtigten zur Beschlussfassung vorlegt.
 
-4. Rechtsgültigkeit
+###### Art. 134 Wahlen und Sachgeschäfte
 
-Referendumserlasse oder -beschlüsse werden am Tage der Annahme
-durch die Stimmberechtigten oder am Tage nach dem unbenützten Ablauf der Referendumsfrist rechtsgültig.
-1
+<sup>1</sup> In die Zuständigkeit des Einwohnerrates fallen weiter:
 
-Der administrative Rat stellt fest, ob ein Referendumserlass oder -beschluss rechtsgültig geworden ist; er veröffentlicht seine Feststellung.
-2
+- 1. \* die Wahl der nach Massgabe der Gesetzgebung vom Einwohnerrat zu bestellenden Behörden, Kommissionen und Beamten;
+- 2. der Entscheid über die verfassungsmässige Zulässigkeit der Anträge zuhanden der Stimmberechtigten gemäss Art. 124 und 125;
+- 3. die Erläuterung der Gemeindegesetzgebung, jedoch nie in einem vor dem Richter anhängigen Fall;
+- 4. die Beschlussfassung über frei bestimmbare einmalige Ausgaben im Rahmen der in der Gemeindeordnung umschriebenen Finanzkompetenzen;
+- 5. die Beschlussfassung über Ausgaben, die der Gemeinde durch die Gesetzgebung verbindlich vorgeschrieben sind, ohne Rücksicht auf Ziffer 4, oder für welche durch die Gesetzgebung oder im Einzelfall durch Beschluss der Stimmberechtigten dem Einwohnerrat weitergehende Vollmachten übertragen sind;
+- 6. das Verfügungsrecht über das Finanzvermögen, unter Ausschluss von Beteiligungen an privaten, öffentlichen oder gemischtwirtschaftlichen Unternehmungen und unter Vorbehalt von Art. 88 Abs. 2 Ziff. 10;
+- 7. das Verfügungsrecht über das Verwaltungsvermögen im Rahmen von Ziffer 4, unter Vorbehalt von Art. 88 Abs. 2 Ziff. 10;
+- 8. die Beschlussfassung über Ausgaben für den Unterhalt der im Besitz der Gemeinde stehenden Gebäude und Anlagen ohne Rücksicht auf Ziffer 4, jedoch unter Vorbehalt von Art. 88 Abs. 2 Ziff. 8;
+- 9. die Ermächtigung zur Aufnahme öffentlicher Anleihen;
+- 10. die Festsetzung des jährlichen Voranschlages;
+- 11. die Genehmigung der Gemeinderechnungen und die Entgegennahme der Rechenschaftsberichte;
+- 12. die Festlegung der Entschädigungen an die Mitglieder der Gemeindebehörden und Kommissionen unter Vorbehalt von Art. 121;
+- 13. die Beschlussfassung über das Dienstverhältnis und die Besoldung der Beamten und Angestellten und über die Schaffung neuer Stellen, soweit der Einwohnerrat diese Kompetenz nicht dem administrativen Rat überträgt, unter Vorbehalt von Art. 121;
+- 14. die Genehmigung von Vereinbarungen im Rahmen der Finanzkompetenzen, unter Vorbehalt von Art. 88 Abs. 2 Ziff. 12, sofern diese keine Änderungen der Gesetzgebung der Gemeinde bedingen;
+- 15. \* …
+- 16. die Beschlussfassung über Grenzbereinigungen, die im Einzelfall Gemeindegebiet von insgesamt mehr als 3'000 m² Fläche betreffen;
+- 17. die Oberaufsicht über sämtliche Zweige der Gemeindeverwaltung sowie über die öffentlichen Anstalten;
+- 18. alle übrigen durch die Gesetzgebung dem Einwohnerrat übertragenen Aufgaben.
 
-Art. 98
+###### Art. 135 Antragsrecht
 
-Behördengesetzgebung
+<sup>1</sup> Das Recht, dem Einwohnerrat Anträge zu stellen, haben jedes Mitglied des Einwohnerrates sowie der Gemeinderat und dessen Mitglieder.
 
-Im übrigen gelten die einschlägigen Bestimmungen der Behördengesetzgebung12).
-1
+<sup>2</sup> Ausserdem ist jeder Aktivbürger berechtigt:
 
-Art. 99 *
+- 1. die Erläuterung eines Erlasses der Gemeinde zu beantragen;
+- 2. über Gegenstände, die in die Zuständigkeit der Stimmberechtigten fallen, als allgemeine Anregung oder als ausgearbeitete Vorlage eine Motion einzureichen.
 
-…
+<sup>3</sup> Eine Motion gemäss Abs. 2 Ziff. 2 muss binnen Jahresfrist seit ihrer Einreichung durch den Einwohnerrat behandelt werden; der Motionär kann die Motion vor dem Einwohnerrat mündlich begründen.
 
-2.1.3 Der Präsident des administrativen Rates
-Art. 100
+###### Art. 136 Verhandlungen 1. Teilnahme
 
-Wahl
+<sup>1</sup> Die Mitglieder des Einwohnerrates und des Gemeinderates sind verpflichtet, an den Sitzungen des Einwohnerrates teilzunehmen.
 
-Der Präsident des administrativen Rates ist alle zwei Jahre durch die
-Stimmberechtigten zu wählen; er muss Mitglied des administrativen Rates sein.
-1
+<sup>2</sup> Die Mitglieder des Gemeinderates haben beratende Stimme.
 
-Art. 101
+###### Art. 137 2. Öffentlichkeit
 
-Stellvertretung
+<sup>1</sup> Die Sitzungen des Einwohnerrates sind im Rahmen der Gesetzgebung öffentlich.
 
-Der Vizepräsident des administrativen Rates wird auf die gleiche Weise gewählt wie der Präsident.
-1
+<sup>2</sup> Der Einwohnerrat kann die Durchführung der geheimen Verhandlung beschliessen, wenn dies im Interesse der öffentlichen Ordnung oder aus andern wichtigen Gründen als geboten erscheint; über den Antrag auf Durchführung der geheimen Verhandlung wird unter Ausschluss der Öffentlichkeit beraten und abgestimmt.
 
-12)
+<sup>3</sup> Bild- und Tonaufnahmen dürfen nur gemacht werden, wenn es durch den Einwohnerrat bewilligt wird.
 
-NG 161.1
+<sup>4</sup> Die Beschlüsse des Einwohnerrates sind zu veröffentlichen.
 
-26
+###### Art. 138 Weitere Vorschriften
 
-171.1
-Der Vizepräsident vertritt den Präsidenten, wenn dieser verhindert ist;
-ist auch der Vizepräsident an der Amtsführung verhindert, vertritt das in
-der Wahl nächstfolgende Mitglied des administrativen Rates den Präsidenten.
-2
+<sup>1</sup> … \*
 
-Dem Stellvertreter kommen für die Dauer der Stellvertretung die Befugnisse des Präsidenten zu.
-3
+<sup>2</sup> Der Einwohnerrat kann im Rahmen der Gesetzgebung durch Verordnung die Organisation und das Verfahren des Einwohnerrates ordnen.
 
-Art. 102
+### 2.3.4 Der Gemeinderat
 
-Aufgaben und Befugnisse
+###### Art. 139 Aufgaben und Befugnisse
 
-Der Präsident des administrativen Rates hat folgende Aufgaben und
-Befugnisse:
-1.
-die Leitung der Gemeindeversammlung sowie der Sitzungen des
-administrativen Rates;
-2.
-die Überwachung des Vollzuges der Gesetze, Verordnungen und
-Reglemente sowie der Beschlüsse und Entscheidungen der
-kantonalen Behörden und der Stimmberechtigten der Gemeinde;
-3.
-die Überwachung der Tätigkeit des administrativen Rates und seiner Departemente;
-4.
-die Überwachung der Tätigkeit der Beamten und Angestellten der
-Gemeinde, soweit diese nicht einem andern Mitglied des
-administrativen Rates oder einem andern Gemeindeorgan unterstellt sind;
-5.
-die Erfüllung aller weitern Aufgaben, die ihm durch die Vorschriften des Bundes, des Kantons oder der Gemeinde, sowie durch
-Beschluss des administrativen Rates übertragen werden.
-1
+<sup>1</sup> Die Aufgaben und Befugnisse des Gemeinderates richten sich nach Art. 86 bis 90.
 
-Art. 103
+<sup>2</sup> Vorbehalten bleibt Art. 134 Ziffern 2, 5 und 8.
 
-Präsidialverfügungen
+<sup>3</sup> Für die Erteilung der Prozessvollmacht ist anstelle der Gemeindeversammlung der Einwohnerrat zuständig.
 
-Der Präsident handelt für den administrativen Rat, wenn unverzüglich
-Massnahmen zu treffen sind; wird dadurch der Aufgabenbereich eines
-andern Mitglieds des administrativen Rates betroffen, hat er nach Möglichkeit die Massnahme mit diesem zu besprechen.
-1
+# 3 Die Gemeindeverbände
 
-Von den getroffenen Massnahmen ist der administrative Rat in der
-nächstfolgenden Sitzung in Kenntnis zu setzen; der administrative Rat
-kann Präsidialverfügungen aufheben.
-2
+## 3.1 Allgemeines
 
-Der administrative Rat kann ausserdem den Präsidenten ermächtigen,
-näher bezeichnete Geschäfte von geringer Bedeutung durch Präsidialverfügung zu erledigen.
-3
+###### Art. 140 Grundsatz
 
-27
+<sup>1</sup> Zwei oder mehrere Gemeinden können zur Erfüllung gemeinsamer Aufgaben sowie zur Errichtung und zum Betrieb gemeinschaftlicher öffentlicher Anstalten einen Gemeindeverband bilden.
 
-171.1
-2.1.4 Die Kommissionen
-Art. 104
+###### Art. 141 Rechtliche Stellung
 
-Finanzkommission
-1. Zusammensetzung
+<sup>1</sup> Die Genehmigung der Statuten durch den Regierungsrat sowie der Beitritt der in den Statuten festgesetzten Anzahl von Gemeinden bewirkt das Entstehen des Gemeindeverbandes als Körperschaft des öffentlichen Rechts.
 
-Die Gemeindeversammlung wählt auf die verfassungsmässige Amtsdauer eine Finanzkommission, die sich aus drei bis sieben Mitgliedern
-zusammensetzt; ihre Mitgliederzahl wird in der Gemeindeordnung festgesetzt.
-1
+<sup>2</sup> Der Gemeindeverband tritt im Umfang der übertragenen Aufgaben an die Stelle der ihm angeschlossenen Gemeinden und hat in diesem Bereich deren Pflichten und Rechte.
 
-Gemeinden, die das gleiche Gebiet umfassen, können eine gemeinsame Finanzkommission einsetzen; die Gemeindeordnungen der beteiligten Gemeinden haben festzulegen, wieviele Mitglieder jede Gemeinde
-in die Finanzkommission abordnet.
-2
+###### Art. 142 Rechtsetzung
 
-Der Finanzkommission dürfen weder Mitglieder des administrativen
-Rates noch Beamte oder Angestellte der Gemeinde oder einer Anstalt
-der Gemeinde angehören.
-3
+<sup>1</sup> Innerhalb der Schranken ihrer Aufgaben und der Gesetzgebung können die Gemeindeverbände nach Massgabe der Statuten verbindliche Vorschriften, insbesondere Reglemente über die Errichtung und den Betrieb ihrer Anstalten, erlassen.
 
-Art. 105 *
+<sup>2</sup> Diese Vorschriften gelten in den angeschlossenen Gemeinden wie eigene Erlasse und sind der übrigen Gemeindegesetzgebung übergeordnet.
 
-2. Aufgaben und Befugnisse
+###### Art. 143 Beitritt 1. freiwillig
 
-Die Finanzkommission konstituiert sich selbst und hat folgende Aufgaben:
-1.
-Prüfung der Gemeinderechnungen und der Rechnungen der Anstalten der Gemeinde;
-2.
-Prüfung der Abrechnung über die Verwendung der von den
-Stimmberechtigten beschlossenen Kredite;
-3.
-Stellungnahme zur Festsetzung des Gemeindesteuerfusses und
-des Steuerrabattes;
-4.
-Stellungnahme zum Budget;
-5.
-Stellungnahme zu allen die Gemeindefinanzen berührenden Geschäften der Gemeindeversammlung;
-6.
-Erfüllung weiterer ihr durch die Gesetzgebung oder durch Beschluss der Stimmberechtigten übertragenen Aufgaben.
-1
+<sup>1</sup> Der Beitritt zu einem Gemeindeverband erfolgt durch Beschluss des nach der Gemeindegesetzgebung zuständigen Gemeindeorgans.
 
-Sie kann im Rahmen ihrer Aufgaben die Geschäftsführung des
-administrativen Rates sowie der übrigen Organe und Verwaltungsstellen
-der Gemeinde auf Rechtmässigkeit und Zweckmässigkeit der Organisation überprüfen.
-2
+<sup>2</sup> Der nachträgliche Beitritt weiterer Gemeinden erfordert zudem die Zustimmung der Delegiertenversammlung.
 
-Sie kann im Rahmen des beschlossenen Kredits für die fachliche
-Überprüfung der Rechnungen ganz oder teilweise aussenstehende
-Fachleute beiziehen.
-3
+<sup>3</sup> Der Beitritt schliesst die Anerkennung der Statuten in sich.
 
-28
+###### Art. 144 2. zwangsweise
 
-171.1
-Art. 106
+<sup>1</sup> Unter Vorbehalt abweichender Vorschriften in andern Gesetzen kann der Landrat beim Vorliegen besonderer Verhältnisse Gemeinden zum Beitritt zu einem Gemeindeverband beziehungsweise den Gemeindeverband zur Aufnahme von weitern Gemeinden verhalten, sofern dies offensichtlich im öffentlichen Interesse liegt; Gemeindeverband und betroffene Gemeinden sind vor der Beschlussfassung anzuhören.
 
-3. Akteneinsicht
+<sup>2</sup> Kommt bei einem zwangsweisen Beitritt zwischen dem Gemeindeverband und der neu beitretenden Gemeinde insbesondere über die Aufteilung der finanziellen Lasten oder die Bestellung der Verbandsorgane keine Einigung zustande, entscheidet der Regierungsrat.
 
-Die Finanzkommission kann im Rahmen ihrer Aufgaben Einsicht in alle
-Protokolle und Akten sämtlicher Gemeindebehörden, Verwaltungszweige und Anstalten der Gemeinde nehmen.
-1
+###### Art. 145 Austritt 1. Grundsatz
 
-Art. 107
-1
+<sup>1</sup> Der Austritt einer Gemeinde aus einem Gemeindeverband ist zulässig, wenn die Fortführung des Verbandes unter den verbleibenden Gemeinden nicht übermässig erschwert wird und die Verbandsaufgaben für die austretende Gemeinde hinfällig geworden sind oder ebenso zweckmässig ausserhalb des Verbandes erfüllt werden können.
 
-4. Berichterstattung
+<sup>2</sup> Der Austritt muss vom zuständigen Gemeindeorgan beschlossen werden und bedarf der Genehmigung des Regierungsrates, der vor der Beschlussfassung Gemeindeverband und Gemeinde anzuhören hat.
 
-Die Finanzkommission erstattet der Gemeindeversammlung Bericht.
+###### Art. 146 2. Einschränkungen
 
-Sie stellt der Gemeindeversammlung Antrag auf Genehmigung oder
-Rückweisung der Rechnungen und nimmt zum Voranschlag und den
-übrigen von ihr geprüften Geschäften Stellung.
-2
+<sup>1</sup> Der Austritt darf nicht zur Unzeit erfolgen, in Schulgemeindeverbänden nur auf das Ende eines Schuljahres, in andern Gemeindeverbänden nur auf das Ende eines Kalenderjahres.
 
-Stellt die Finanzkommission Fehler oder Ordnungswidrigkeiten fest,
-hat sie der betreffenden Behörde oder Verwaltungsstelle unter Kenntnisgabe an den administrativen Rat Gelegenheit zu geben, den Mangel
-zu beheben, bevor sie Bericht an die Gemeindeversammlung oder die
-Aufsichtsbehörde erstattet.
-3
+<sup>2</sup> Gemeindeverbände, die zur Erfüllung ihrer Aufgaben kostspieliger, nach der Zahl und Grösse der Verbandsgemeinden bemessener Anlagen bedürfen, können in den Statuten den Austritt für eine bestimmte längere Zeit ausschliessen oder davon abhängig machen, dass die austretende Gemeinde einen ihrer Beteiligung am Verband entsprechenden Anteil der noch nicht getilgten Anlageschulden des Verbandes übernimmt.
 
-Stellt die Finanzkommission erhebliche Pflichtverletzungen, Missstände oder strafbare Handlungen fest oder besteht ein entsprechender Verdacht, erstattet sie dem administrativen Rat unverzüglich Bericht unter
-Mitteilung an die kantonale Aufsichtsbehörde.
-4
+<sup>3</sup> Der Regierungsrat hat die Genehmigung gemäss Art. 145 Abs. 2 zu verweigern, wenn der Austritt den gesetzlichen Vorschriften widerspricht oder das öffentliche Interesse offensichtlich verletzt.
 
-Art. 108
+###### Art. 147 3. Kündigungsfrist
 
-Übrige Kommissionen
+<sup>1</sup> Die Kündigungsfrist beträgt ein Jahr, wenn in den Statuten nicht eine längere Frist vorgeschrieben wird.
 
-Der administrative Rat kann für einzelne Verwaltungszweige oder für
-einzelne Geschäfte Kommissionen mit beratender Aufgabe bestellen.
-1
+###### Art. 148 4. Folgen
 
-Wenn solche Kommissionen eigene Befugnisse ausüben sollen, müssen diese in der Gesetzgebung umschrieben sein.
-2
+<sup>1</sup> Die austretende Gemeinde muss auf den Zeitpunkt ihres Austrittes alle ihr nach der Gesetzgebung und den Statuten obliegenden Leistungen erfüllen.
 
-Art. 109
+<sup>2</sup> Sie hat nur dann Anspruch auf einen Anteil am Vermögen des Gemeindeverbandes, wenn sich für diesen aus dem Austritt vermögensrechtliche Vorteile ergeben.
 
-Beizug von Sachverständigen
+<sup>3</sup> Die dem Gemeindeverband durch den Austritt einer Gemeinde erwachsenden Kosten gehen zulasten der austretenden Gemeinde.
 
-Die Kommissionen der Gemeinden sind befugt, Mitglieder der Verwaltungsbehörden, Beamte und Angestellte der Gemeinde sowie der Verwaltung nicht angehörende Personen zur Auskunftserteilung beizuziehen.
-1
+<sup>4</sup> Können sich die Beteiligten über die Folgen eines Austrittes nicht einigen, entscheidet der Regierungsrat. \*
 
-2.1.5 Die Beamten und Angestellten
-Art. 110
+###### Art. 149 Auflösung 1. allgemein
 
-Verwaltungsorganisation
+<sup>1</sup> Ein Gemeindeverband kann aufgelöst werden:
 
-Die Gemeinden geben sich in der Gemeindeordnung eine Verwaltungsorganisation.
-1
+- 1. durch übereinstimmende Beschlüsse aller Verbandsgemeinden;
+- 2. durch Beschluss der Mehrheit der Verbandsgemeinden, wenn die Verbandsaufgaben unbedeutend geworden sind oder ebenso zweckmässig ohne den Verband erfüllt werden können.
 
-29
+<sup>2</sup> Der Auflösungsbeschluss bedarf der Genehmigung durch den Regierungsrat, der vor der Beschlussfassung den Gemeindeverband und die nicht zustimmenden Gemeinden anzuhören hat.
 
-171.1
-2
+<sup>3</sup> Der Regierungsrat hat die Genehmigung zu verweigern, wenn die Auflösung den gesetzlichen Vorschriften widerspricht oder das öffentliche Interesse offensichtlich verletzt.
 
-Jede Gemeinde wählt einen Schreiber.
+###### Art. 150 2. Liquidation
 
-Die Gemeinden können in ihrer Verwaltungsorganisation weitere
-Amtsstellen schaffen und diese unmittelbar dem administrativen Rat, einer andern Behörde der Gemeinde, einem Mitglied des administrativen
-Rates oder einer Kommission unterstellen.
-3
+<sup>1</sup> Die Liquidation obliegt den Verbandsorganen.
 
-Art. 111 *
+###### Art. 151 \* Finanzhaushalt
 
-Schreiberin oder Schreiber
+<sup>1</sup> Die Vorschriften über den Finanzhaushalt der Gemeinden[^20] gelten sinngemäss auch für die Gemeindeverbände.
 
-Die Gemeinde ernennt eine Schreiberin oder einen Schreiber; der
-administrative Rat kann eine Stellvertreterin oder einen Stellvertreter bezeichnen.
-1
+###### Art. 152 Rechenschaftsbericht
 
-Die Schreiberin oder der Schreiber hat insbesondere die folgenden
-Aufgaben:
-1.
-Protokollführung der Gemeindeversammlung;
-2.
-Protokollführung der Sitzungen des administrativen Rates;
-3.
-Leitung der Kanzlei;
-4.
-Betreuung des Gemeindearchivs, wenn diese Aufgabe nicht vom
-administrativen Rat einer andern Mitarbeiterin oder einem andern
-Mitarbeiter übertragen wird.
-2
+<sup>1</sup> Die Gemeindeverbände haben über ihre Tätigkeit jährlich einen Rechenschaftsbericht zu erstatten.
 
-3
+<sup>2</sup> Der Rechenschaftsbericht muss mit der Jahresrechnung und dem Bericht der Kontrollstelle den Aktivbürgern zur Verfügung gehalten und unentgeltlich abgegeben werden.
 
-…*
+###### Art. 153 Verbände von Gemeinden aus mehreren Kantonen
 
-Art. 112 *
+<sup>1</sup> Die Genehmigung des Regierungsrates ist einzuholen, wenn:
 
-Arbeitsverhältnis
-1. Grundsätze
+- 1. an einem Gemeindeverband sich Gemeinden anderer Kantone beteiligen;
+- 2. Gemeinden sich an Gemeindeverbänden anderer Kantone beteiligen;
+- 3. ein Gemeindeverband mit einem Gemeindeverband eines andern Kantons eine Vereinbarung abschliesst.
 
-Die Gemeinden können das Arbeitsverhältnis ihrer Mitarbeiterinnen
-und Mitarbeiter in einem Reglement ordnen, insbesondere die Begründung und Beendigung des Arbeitsverhältnisses, die Rechte und Pflichten der Mitarbeiterinnen und Mitarbeiter sowie deren strafrechtliche Verantwortlichkeit.
-1
+<sup>2</sup> Der Regierungsrat ist befugt, mit andern Kantonen die Stellung interkantonaler Gemeindeverbände zu regeln.
 
-Soweit Vorschriften fehlen, findet die kantonale Personalgesetzgebung
-sinngemäss Anwendung.
-2
+###### Art. 154 Aufsicht
 
-Art. 112a * 2. Berufliche Vorsorge
-Die Mitarbeiterinnen und Mitarbeiter der Gemeinde sind bei einer registrierten Vorsorgeeinrichtung gegen die wirtschaftlichen Folgen von
-Alter, Invalidität und Tod zu versichern. Der Anschluss der Gemeinde
-als Arbeitgeberin erfolgt durch einen Anschlussvertrag.
-1
+<sup>1</sup> Die Gemeindeverbände unterstehen wie die Gemeinden der kantonalen Aufsicht.
 
-Der Abschluss und die Änderung sowie die Kündigung eines Anschlussvertrages bedarf unter dem Vorbehalt der Genehmigung durch
-die Gemeindeversammlung der Mitwirkung der paritätischen Personalkommission.
-2
+## 3.2 Statuten
 
-30
+###### Art. 155 Inhalt \*
 
-171.1
-2.3 Die ausserordentliche Organisation
-2.3.1 Allgemeines
-Art. 113
+<sup>1</sup> Die Statuten ordnen im Rahmen der Gesetzgebung die Organisation und das Verfahren des Gemeindeverbandes und haben Bestimmungen zu enthalten über:
 
-Einführung
-1. Voraussetzungen
+- 1. den Namen, den Zweck und die Dauer des Gemeindeverbandes;
+- 2. die dem Gemeindeverband angeschlossenen Gemeinden;
+- 3. die Zusammensetzung der Delegiertenversammlung, des Vorstandes und der Kontrollstelle;
+- 4. die Mittelbeschaffung;
+- 5. die Haftung für Verbandsschulden;
+- 6. die Behandlung eines Vermögens- oder Schuldenüberschusses im Falle der Verbandsauflösung;
+- 7. die Art der vorgeschriebenen Veröffentlichungen.
 
-Politische Gemeinden können die ausserordentliche Organisation einführen, sofern die Schulgemeinde aufgehoben und deren Aufgaben und
-Befugnisse durch die politische Gemeinde übernommen worden sind.
-1
+<sup>2</sup> Die Statuten können weitere Bestimmungen enthalten, insbesondere über Zustimmungsquoren und den Erlass von Reglementen. \*
 
-Art. 114
+###### Art. 156 \* …
 
-2. Grundsatzentscheid
+###### Art. 157 Änderungen
 
-Der Antrag auf Einführung der ausserordentlichen Organisation kann
-gestellt werden durch:
-1.
-den Gemeinderat;
-2. * einen Zwanzigstel der Aktivbürgerinnen und Aktivbürger durch
-schriftliches Begehren;
-3.
-eine konsultative Abstimmung der Gemeindeversammlung.
-1
+<sup>1</sup> Änderungen der Statuten bedürfen der Annahme durch die Delegiertenversammlung und der für den Beschluss über den Beitritt zuständigen Organe der angeschlossenen Gemeinden sowie der Genehmigung durch den Regierungsrat.
 
-Der Grundsatzentscheid hat durch Urnenabstimmung zu erfolgen und
-kann gleichzeitig mit dem Beschluss über die Aufhebung der Schulgemeinde gefasst werden.
-2
+<sup>2</sup> Für die Änderung bestimmter nicht wesentlicher Bestimmungen können die Statuten ein erleichtertes Verfahren vorsehen.
 
-Der Grundsatzentscheid ist erst nach erfolgter Änderung der Gemeindeordnung gemäss Art. 115 auf den Beginn des nächstfolgenden Kalenderjahres beziehungsweise auf den in der Gemeindeordnung festgelegten Zeitpunkt rechtswirksam.
-3
+<sup>3</sup> Wenn einzelne Gemeinden einer Statutenänderung, welcher von der Delegiertenversammlung und den übrigen Gemeinden zugestimmt worden ist, die Zustimmung verweigern, kann der Regierungsrat die Statutenänderung als verbindlich erklären, sofern dies offensichtlich im öffentlichen Interesse liegt.
 
-Art. 115
+## 3.3 Organe
 
-3. Gemeindeordnung
+###### Art. 158 Grundsatz
 
-Ist die ausserordentliche Organisation grundsätzlich beschlossen worden, hat der Gemeinderat binnen sechs Monaten eine entsprechende
-Gemeindeordnung den Stimmberechtigten zur Beschlussfassung vorzulegen.
-1
+<sup>1</sup> Die Organe des Gemeindeverbandes sind:
 
-Wenn die Gemeindeordnung verworfen wird, gilt die Einführung der
-ausserordentlichen Organisation als abgelehnt.
-2
+- 1. die Stimmberechtigten in den einzelnen angeschlossenen Gemeinden;
+- 2. die Delegiertenversammlung;
+- 3. der Vorstand;
+- 4. die Kontrollstelle.
 
-31
+###### Art. 159 Delegiertenversammlung 1. allgemein
 
-171.1
-Art. 116
+<sup>1</sup> Die Delegiertenversammlung ist das leitende Organ des Gemeindeverbandes.
 
-Abschaffung
+<sup>2</sup> Die Zusammensetzung wird durch die Statuten festgelegt.
 
-Die ausserordentliche Organisation kann durch einen Grundsatzentscheid der Stimmberechtigten und die nachherige Genehmigung einer
-neuen Gemeindeordnung abgeschafft werden; wenn die Gemeindeordnung verworfen wird, gilt die Abschaffung der ausserordentlichen Organisation als abgelehnt.
-1
+###### Art. 160 2. Wahl, Stimmrecht \*
 
-Die Abschaffung ist nach erfolgter Änderung der Gemeindeordnung
-auf den Beginn des nächstfolgenden Kalenderjahres beziehungsweise
-auf den in der Gemeindeordnung festgelegten Zeitpunkt rechtswirksam.
-2
+<sup>1</sup> Die Mitglieder der Delegiertenversammlung werden von den einzelnen Gemeinden nach Massgabe der Statuten auf die Amtsdauer des Landrates gewählt.
 
-Der Antrag auf Abschaffung der ausserordentlichen Organisation kann
-gestellt werden durch:
-1.
-den Einwohnerrat;
-2.
-den Gemeinderat;
-3. * einen Zwanzigstel der Aktivbürgerinnen und Aktivbürger durch
-schriftliches Begehren.
-3
+<sup>2</sup> Jede Gemeinde hat mindestens Anspruch auf eine Stimme. In Gemeindeverbänden, denen mehr als zwei Gemeinden angehören, darf keine Gemeinde mehr als die Hälfte aller Stimmen besitzen. \*
 
-Art. 117
+<sup>3</sup> Die Delegierten üben das Stimmrecht für ihre Gemeinde aus. Dieses kann durch eine delegierte Person allein wahrgenommen werden. \*
 
-Geltung der Vorschriften über die ordentliche
-Organisation
+###### Art. 161 3. Zuständigkeit
 
-Soweit im Gesetzesabschnitt über die ausserordentliche Organisation
-nicht etwas anderes bestimmt wird, finden die Vorschriften des Gesetzesabschnittes über die ordentliche Organisation sinngemäss Anwendung, insbesondere in bezug auf den administrativen Rat, die Kommissionen sowie die Beamten und Angestellten.
-1
+<sup>1</sup> Die Delegiertenversammlung trifft alle Vorkehren und fasst alle Beschlüsse, die zur Erfüllung des Zweckes des Gemeindeverbandes notwendig sind.
 
-2.3.2 Die Stimmberechtigten
-Art. 118
-1
+<sup>2</sup> Der Delegiertenversammlung obliegen insbesondere:
 
-Grundsatz
+- 1. \* die Wahl der Mitglieder des Vorstandes, welche nicht gleichzeitig der Delegiertenversammlung angehören dürfen;
+- 2. \* die Wahl des Präsidiums und des Vizepräsidiums des Vorstandes;
+- 3. \* …
+- 4. \* die Wahl der Mitglieder der Kontrollstelle;
+- 5. die Wahl der Angestellten des Verbandes, sofern nicht durch die Statuten oder Beschluss der Delegiertenversammlung der Vorstand dafür zuständig erklärt wird;
+- 6. \* die Beschlussfassung über den nachträglichen Beitritt von Gemeinden gemäss Art. 143 und 144, über Änderungen der Statuten im Rahmen von Art. 157 sowie über die Auflösung des Gemeindeverbandes im Rahmen von Art. 149;
+- 7. der Erlass von Reglementen innerhalb der Schranken der Statuten und der Gesetzgebung;
+- 8. \* die jährliche Festsetzung des Budgets;
+- 9. die Genehmigung der Jahresrechnung und die Entgegennahme des Rechenschaftsberichtes;
+- 10. sofern der Verbandszweck in der Errichtung und im Betrieb einer öffentlichen Anstalt besteht, die Beschlussfassung über deren Gestaltung und Ausführung, unter Vorbehalt von Art. 165 Abs. 1 Ziff. 6;
+- 11. \* die Festlegung der Entschädigung der Mitglieder der Verbandsorgane in einem Reglement;
+- 12. \* …
+- 13. alle übrigen Geschäfte, die nicht ausdrücklich dem Vorstand zugewiesen sind.
 
-Die Stimmberechtigten üben ihre Rechte an der Urne aus.
+<sup>3</sup> Die Delegiertenversammlung trifft die ihr obliegenden Wahlen jeweils für die Amtsdauer des Landrates; die Mandatsinhaber sind wiederwählbar.
 
-Art. 119
+###### Art. 162 4. Einberufung
 
-Obligatorisches Referendum
-1. Gesetzgebung und Sachgeschäfte
+<sup>1</sup> Die Delegiertenversammlung tritt mindestens einmal im Jahr zusammen. \*
 
-Die Stimmberechtigten entscheiden über:
-1.
-die Gemeindeordnung sowie über Verordnungen und Reglemente, soweit hierzu nicht durch die Gesetzgebung oder durch Beschluss der Stimmberechtigten der Einwohnerrat oder der
-Gemeinderat zuständig erklärt wird;
-2.
-die Abschaffung der ausserordentlichen Organisation;
-3.
-die Festsetzung des Gemeindesteuerfusses;
-1
+<sup>2</sup> Sie tritt ausserdem zusammen:
 
-32
+- 1. \* wenn es das Präsidium des Vorstandes anordnet;
+- 2. wenn es vom Vorstand oder vom administrativen Rat einer Verbandsgemeinde verlangt wird;
+- 3. wenn es ein Viertel der Mitglieder unter Nennung der zu behandelnden Gegenstände schriftlich verlangt.
 
-171.1
-4.
-5.
-6.
+<sup>3</sup> Der Sitzungstag wird durch das Präsidium festgelegt. \*
 
-7.
+###### Art. 163 5. Geschäftsordnung
 
-8.
-9.
+<sup>1</sup> Die Delegiertenversammlung wird vom Präsidium des Vorstandes geleitet; ist das Präsidium verhindert, wird es durch das Vizepräsidium vertreten. Ist das Vizepräsidium verhindert übernimmt das in der Rangfolge gemäss Art. 25 des Regierungsratsgesetzes[^21] nächstfolgende Mitglied die Leitung. \*
 
-Beschlüsse betreffend Ausgaben und finanzielle Verfügungen,
-welche die Finanzkompetenzen des Einwohnerrates übersteigen;
-Beschlüsse betreffend den Beitritt zu Gemeindeverbänden und
-betreffend einen allfälligen Austritt;
-Beschlüsse betreffend die Errichtung oder Erweiterung von öffentlichen Anstalten sowie betreffend die Übertragung bestimmter
-Aufgaben an eine Anstalt des Kantons, an eine andere Gemeinde
-oder an öffentliche oder private Unternehmungen;
-die Genehmigung von Vereinbarungen, die für die Gemeinde die
-Finanzkompetenzen des Einwohnerrates überschreitende Verpflichtungen zur Folge haben oder die eine Änderung der Gesetzgebung der Gemeinde bedingen;
-Beschlüsse betreffend Änderung oder Neufestsetzung von Name
-und Wappen der Gemeinde gemäss Art. 12;
-alle weiteren Erlasse und Sachgeschäfte nach Massgabe der Gesetzgebung der Gemeinde.
+<sup>2</sup> Das Sekretariat führt das Protokoll, welches der Delegiertenversammlung zur Genehmigung vorzulegen ist. \*
 
-Art. 120
+<sup>3</sup> Die Beschlüsse sind zu veröffentlichen.
 
-2. Wahlen
+###### Art. 164 Vorstand 1. allgemein
 
-Durch die Stimmberechtigten sind zu wählen:
-1.
-die Abordnung in den Landrat;
-2.
-die Mitglieder des Einwohnerrates;
-3.
-die Mitglieder des Gemeinderates und aus dessen Mitte auf eine
-Amtsdauer von zwei Jahren der Präsident und der Vizepräsident;
-4.
-die Mitglieder anderer Behörden und die Beamten nach Massgabe der Gesetzgebung der Gemeinde.
-1
+<sup>1</sup> Der Vorstand ist das vollziehende Organ des Gemeindeverbandes.
 
-Vorbehalten bleibt Art. 130; im übrigen ist Art. 77 sinngemäss anzuwenden.
-2
+<sup>2</sup> Die Zahl der Vorstandsmitglieder beträgt drei bis neun und wird durch die Statuten umschrieben.
 
-Art. 121
+###### Art. 165 2. Aufgaben
 
-Fakultatives Referendum
+<sup>1</sup> Dem Vorstand obliegt:
 
-Der Urnenabstimmung unterliegen ferner, wenn es binnen zweier Monate seit Veröffentlichung des Erlasses oder Beschlusses von einem
-Zwanzigstel der Aktivbürgerinnen und Aktivbürger schriftlich verlangt
-wird: *
-1.
-die vom Einwohnerrat oder vom Gemeinderat erlassenen oder
-abgeänderten Verordnungen, Reglemente und ergänzende Vorschriften im Sinne von Art. 14;
-2.
-die jährlichen Voranschläge;
-3.
-die vom Einwohnerrat gefassten Beschlüsse über Ausgaben und
-finanzielle Verfügungen, die den halben Betrag der in der
-Gemeindeordnung festgesetzten Finanzkompetenzen des Einwohnerrates übersteigen.
-1
+- 1. der Vollzug der Beschlüsse der Delegiertenversammlung;
+- 2. die Vorberatung aller von der Delegiertenversammlung zu behandelnden Angelegenheiten;
+- 3. die Verwaltung des Verbandsvermögens, die Führung der Verbandsrechnungen und die jährliche Rechnungsablage;
+- 4. die jährliche Erstattung eines Rechenschaftsberichtes über die Verbandstätigkeit;
+- 5. das Einfordern der den angeschlossenen Gemeinden obliegenden Leistungen, die Erhebung von Gebühren und Beiträgen der Begünstigten sowie die Geltendmachung von Leistungen des Bundes, des Kantons und Dritter;
+- 6. \* die Vergabe von Arbeiten, sofern hierfür nicht eine Kommission zuständig erklärt wird;
+- 7. \* der Erlass von Dienstvorschriften und Pflichtenheften sowie die Festlegung des Lohns für die Mitarbeitenden des Verbands;
+- 8. \* die Vertretung des Gemeindeverbandes nach aussen; Prozessvollmachten sind von der Delegiertenversammlung einzuholen;
+- 9. \* die Wahl des Sekretariats des Vorstands und der Delegiertenversammlung.
 
-33
+<sup>2</sup> Die Statuten oder die Delegiertenversammlung können dem Vorstand weitere Aufgaben übertragen.
 
-171.1
-Art. 122
+###### Art. 166 3. Verfahren
 
-Antragsrecht
-1. allgemein
+<sup>1</sup> Über das Verfahren gelten sinngemäss die Vorschriften von Art. 91 und folgende.
 
-Das Antragsrecht richtet sich nach den Bestimmungen der Art. 62 und
-folgende, sofern nachstehend nichts anderes bestimmt wird.
-1
+###### Art. 167 Kontrollstelle
 
-Art. 123
+<sup>1</sup> Die Kontrollstelle besteht aus mindestens zwei Personen, die nicht dem Vorstand angehören dürfen. \*
 
-2. Antragsberechtigung
+<sup>2</sup> Die Kontrollstelle hat die Aufgabe, die Rechnungen des Gemeindeverbandes jährlich zu prüfen und über das Ergebnis schriftlich Bericht zu erstatten.
 
-Neben den gemäss Art. 64 Antragsberechtigten kann auch der Einwohnerrat Anträge stellen.
-1
+<sup>3</sup> Die Kontrollstelle kann jederzeit und ohne Voranmeldung Zwischenrevisionen vornehmen.
 
-Art. 124
+## 3.4 Finanzielle Bestimmungen
 
-3. Zulässigkeit
+###### Art. 168 \* Mittelbeschaffung 1. Grundsatz
 
-Der Einwohnerrat hat auf Antrag des Gemeinderates über die Zulässigkeit der Anträge zuhanden der Stimmberechtigten zu entscheiden.
-1
+<sup>1</sup> Die zur Erfüllung des Verbandszweckes erforderlichen Mittel werden aufgebracht durch:
 
-Sein Entscheid kann binnen zehn Tagen nach erfolgter Zustellung
-durch einen Antragsteller beim Verfassungsgericht angefochten werden.
-2
+- 1. Leistungen der angeschlossenen Gemeinden gemäss den in den Statuten festgesetzten Grundsätzen;
+- 2. Gebühren und Beiträge der Begünstigten;
+- 3. Leistungen des Bundes, des Kantons und Dritter;
+- 4. Erträge des Verbandsvermögens.
 
-Art. 125
+###### Art. 169 \* 2. Leistungen der Gemeinden a) Anlagekosten
 
-4. Gegenanträge
+<sup>1</sup> Erfordert der Verbandszweck die Errichtung oder die Erweiterung einer öffentlichen Anstalt, sind die Anteile der angeschlossenen Gemeinden an den Anlagekosten durch die zuständigen Organe der Gemeinden zu beschliessen.
 
-Der Einwohnerrat sowie der Gemeinderat können mit Ausnahme der
-Fälle von Art. 121 Gegenanträge ausarbeiten und diese zusammen mit
-den Anträgen zur Urnenabstimmung bringen.
-1
+<sup>2</sup> Verweigert eine Gemeinde die Leistung ihres Kostenanteils, entscheidet der Regierungsrat darüber, ob die Gemeinde ihren Anteil zwangsweise zu leisten oder aus dem Gemeindeverband auszutreten hat.
 
-2
+###### Art. 170 \* b) Betriebskosten
 
-Gegenanträge haben die Erfordernisse gemäss Art. 65 zu erfüllen.
+<sup>1</sup> Der Vorstand erhebt nach Massgabe der Statuten Betriebsbeiträge von den Verbandsgemeinden, soweit der Gemeindeverband seine Ausgaben nicht aus anderen Einnahmen decken kann.
 
-Für die Zulässigkeit und die Veröffentlichung gelten die Vorschriften
-der Art. 124 und 68.
-3
+<sup>2</sup> Die Gemeinden sind verpflichtet, die vom Gemeindeverband festgelegten Beiträge zu leisten.
 
-Art. 126
+###### Art. 171 \* 3. Gebühren und Beiträge
 
-5. Unabänderlichkeit und Aufrechterhaltung der
-Anträge
+<sup>1</sup> Der Gemeindeverband kann für die beanspruchten Leistungen Gebühren erheben.
 
-Betreffend die Unabänderlichkeit und Aufrechterhaltung der Anträge
-gilt Art. 80.
-1
+<sup>2</sup> Weitere natürliche und juristische Personen, denen die vom Gemeindeverband ausgeübte Tätigkeit wirtschaftliche Vorteile bringt, können zu angemessenen Beitragsleistungen verpflichtet werden. \*
 
-Art. 127
+<sup>3</sup> Der Gemeindeverband kann im Rahmen der Statuten über die Gebühren und Beiträge der Begünstigten in einem Reglement nähere Bestimmungen erlassen.
 
-Verfahren
+###### Art. 172 \* Liquidation
 
-Der Regierungsrat ordnet das Urnenabstimmungsverfahren in einer
-Vollzugsverordnung13). *
-1
+<sup>1</sup> Bei der Auflösung des Gemeindeverbandes wird dessen Vermögen liquidiert.
 
-13)
+<sup>2</sup> Ein nach erfolgter Tilgung aller Verbindlichkeiten verbleibender Überschuss wird an die angeschlossenen Gemeinden nach Massgabe ihrer statutengemässen Kostenanteile verteilt.
 
-NG 133.2
+###### Art. 173 \* Schuldenhaftung
 
-34
+<sup>1</sup> Für die Verbindlichkeiten eines Gemeindeverbandes haftet in erster Linie dieser selbst.
 
-171.1
-2.3.3 Der Einwohnerrat
-Art. 128
+<sup>2</sup> Die angeschlossenen Gemeinden haften subsidiär nach Massgabe ihrer statutengemässen Kostenanteile; den Gläubigern des Gemeindeverbandes gegenüber haften die Verbandsgemeinden solidarisch für die zur Zeit der Auflösung bestehenden Verbandsschulden.
 
-Zusammensetzung
+<sup>3</sup> Für austretende Gemeinden dauert diese Haftung noch während des ganzen dem Austritt folgenden Kalenderjahres.
 
-1
+###### Art. 174 \* …
 
-Der Einwohnerrat besteht aus 20 bis 50 Mitgliedern.
+# 4 Finanzhaushalt der Gemeinden
 
-2
+###### Art. 175–202 \* …
 
-Die Mitgliederzahl wird durch die Gemeindeordnung festgesetzt.
+# 5 Die Aufsicht des Kantons
 
-Art. 129
+###### Art. 203 Allgemein
 
-Wahl
-1. Voraussetzungen
+<sup>1</sup> Die Gemeinden, Gemeindeverbände und die öffentlich-rechtlichen Anstalten der Gemeinden stehen im Rahmen der Gesetzgebung unter der Aufsicht des Kantons; sie haben den Anordnungen der Aufsichtsbehörde Folge zu leisten. \*
 
-Die Mitglieder des Regierungsrates sowie des Gemeinderates dürfen
-dem Einwohnerrat nicht angehören.
-1
+<sup>2</sup> Aufsichtsbehörde ist der Regierungsrat; dieser kann seine Aufsichtsbefugnisse, mit Ausnahme der Beschränkung oder Aufhebung der Selbstverwaltung, ganz oder teilweise einzelnen Direktionen übertragen.
 
-Im übrigen sind die Bestimmungen des Behördengesetzes 14) über die
-Wahlvoraussetzungen bei der Wahl des Einwohnerrates anzuwenden.
-2
+###### Art. 204 \* Umfang der Aufsicht[^22] 1. Genehmigungsvorbehalt
 
-Art. 130
+<sup>1</sup> Der Genehmigung des Regierungsrates bedürfen zu ihrer Gültigkeit:
 
-2. Verhältniswahl
+- 1. \* Erlass oder Änderung:
+  -  der Gemeindeordnung;
+  -  der Statuten und Reglemente der Gemeindeverbände;
+  -  der Reglemente und Verordnungen der Gemeinden;
+- 2. Beschlüsse über die Änderung der Gemeindegrenzen gemäss Art. 11 Abs. 2;
+- 3. \* Vereinbarungen unter Gemeinden innerhalb und ausserhalb des Kantons betreffend die gemeinsame Aufgabenerfüllung und die gemeinsame Errichtung von Anstalten;
+- 4. Beschluss über den Austritt aus einem Gemeindeverband;
+- 5. Beschluss über die Auflösung eines Gemeindeverbandes;
+- 6. Beschlüsse und Vereinbarungen gemäss Art. 153.
 
-Die Gemeinden sind berechtigt, in der Gemeindeordnung anstelle der
-Mehrheitswahl die Verhältniswahl einzuführen.
-1
+<sup>2</sup> Die Genehmigung ist zu erteilen, wenn die Erlasse, Vereinbarungen und Beschlüsse nichts enthalten, was dem Bundesrecht oder dem kantonalen Recht widerspricht, und wenn sie keine weiteren erheblichen Mängel sachlicher oder formeller Art aufweisen. \*
 
-Art. 131
+<sup>3</sup> Weisen sie erhebliche Mängel auf, sind sie durch den Regierungsrat zurückzuweisen; kleinere Mängel können im Genehmigungsbeschluss durch Änderungen behoben werden.
 
-3. Zugehörigkeit
+<sup>4</sup> Die Erlasse, Vereinbarungen und Beschlüsse treten mit Rechtskraft der Genehmigung in Kraft, sofern das Inkrafttreten nicht abweichend festgelegt wurde. \*
 
-Für die Amtsdauer, die Amtsübergabe, die Inpflichtnahme und die Aufhebung der Zugehörigkeit gelten die entsprechenden Bestimmungen
-des Behördengesetzes15).
-1
+###### Art. 205 2. Verwaltung
 
-Art. 132
+<sup>1</sup> Der Regierungsrat wacht darüber, dass die Verwaltung der Gemeinden und Gemeindeverbände den Vorschriften entsprechend geführt wird.
 
-Konstituierung
+<sup>2</sup> Die vom Regierungsrat beauftragten Organe sind berechtigt, in Protokolle, Register und Akten Einsicht zu nehmen sowie die erforderlichen Auskünfte zu verlangen.
 
-Der Einwohnerrat wählt auf eine Amtsdauer von zwei Jahren den Präsidenten, den Vizepräsidenten, zwei Stimmenzähler und einen Stellvertreter der Stimmenzähler; diese bilden das Büro des Einwohnerrates.
-1
+###### Art. 206 \* 3. Rechnungswesen
 
-Der Präsident ist als solcher für die nächste zweijährige Amtsdauer
-nicht wieder wählbar.
-2
+<sup>1</sup> Die Rechnungen der Gemeinden und Gemeindeverbände sind spätestens Ende April der kantonalen Finanzdirektion vorzulegen.
 
-Der Einwohnerrat wählt auf eine Amtsdauer von vier Jahren den
-Schreiber, der dem Einwohnerrat nicht angehören muss und zugleich
-Schreiber des Büros ist.
-3
+<sup>2</sup> Diese prüft, ob diese Rechnungen den gesetzlichen Vorschriften entsprechen, und trifft allenfalls die nötigen Anordnungen.
 
-14)
-15)
+###### Art. 207 Massnahmen bei vorschriftswidrigen Zuständen 1. allgemein
 
-NG 161.1
-NG 161.1
+<sup>1</sup> Werden in Gesetzgebung, Verwaltung oder Rechnungswesen einer Gemeinde, eines Gemeindeverbandes oder einer öffentlich-rechtlichen Anstalt einer Gemeinde vorschriftswidrige Zustände festgestellt, haben kantonale Amtsstellen und Direktionen den Regierungsrat unverzüglich in Kenntnis zu setzen; das Recht der Anzeige steht auch jeder Aktivbürgerin oder jedem Aktivbürger der Gemeinde zu. \*
 
-35
+<sup>2</sup> Der Regierungsrat lässt den Sachverhalt nach Anhören der verantwortlichen Behörde untersuchen und fordert gegebenenfalls unter Ansetzung einer angemessenen Frist zur Behebung der festgestellten Mängel auf.
 
-171.1
-Art. 133
+<sup>3</sup> Wird der Aufforderung nicht fristgemäss entsprochen, trifft der Regierungsrat die zur Herbeiführung des vorschriftsgemässen Zustandes erforderlichen Massnahmen; in dringenden Fällen kann der Regierungsrat ohne vorgängige Untersuchung vorläufige Massnahmen anordnen.
 
-Aufgaben und Befugnisse
-1. Gesetzgebung
+<sup>4</sup> Die Kosten der Untersuchung und der Massnahmen kann der Regierungsrat der Gemeinde beziehungsweise dem Gemeindeverband oder der öffentlich-rechtlichen Anstalt einer Gemeinde auferlegen; die anzeigende Person haftet für die Kosten nur, wenn sie wissentlich oder grobfahrlässig unrichtige Angaben gemacht hat. \*
 
-Der Einwohnerrat erlässt unter Vorbehalt des fakultativen Referendums:
-1.
-Verordnungen und Reglemente, zu denen er durch die Gesetzgebung oder durch Beschluss der Stimmberechtigten zuständig erklärt wird;
-2.
-ergänzende Vorschriften im Sinne von Art. 14.
-1
+###### Art. 208 2. Disziplinarstrafe
 
-Im übrigen hat er jene Erlasse auszuarbeiten, die er den Stimmberechtigten zur Beschlussfassung vorlegt.
-2
+<sup>1</sup> Der Regierungsrat kann Behördenmitglieder, die Aufforderungen der Aufsichtsbehörde missachten, gemäss den Bestimmungen des Behördengesetzes[^23] mit einer Disziplinarstrafe belegen. \*
 
-Art. 134
+###### Art. 209 3. Amtsenthebung
 
-Wahlen und Sachgeschäfte
+<sup>1</sup> Mitglieder von Behörden können unabhängig von Art. 208 aus wichtigen Gründen, namentlich wegen Untauglichkeit zur Amtsausübung, durch den Regierungsrat ihres Amtes enthoben werden. \*
 
-In die Zuständigkeit des Einwohnerrates fallen weiter:
-1. * die Wahl der nach Massgabe der Gesetzgebung vom Einwohnerrat zu bestellenden Behörden, Kommissionen und Beamten;
-2.
-der Entscheid über die verfassungsmässige Zulässigkeit der Anträge zuhanden der Stimmberechtigten gemäss Art. 124 und 125;
-3.
-die Erläuterung der Gemeindegesetzgebung, jedoch nie in einem
-vor dem Richter anhängigen Fall;
-4.
-die Beschlussfassung über frei bestimmbare einmalige Ausgaben
-im Rahmen der in der Gemeindeordnung umschriebenen Finanzkompetenzen;
-5.
-die Beschlussfassung über Ausgaben, die der Gemeinde durch
-die Gesetzgebung verbindlich vorgeschrieben sind, ohne Rücksicht auf Ziffer 4, oder für welche durch die Gesetzgebung oder
-im Einzelfall durch Beschluss der Stimmberechtigten dem Einwohnerrat weitergehende Vollmachten übertragen sind;
-6.
-das Verfügungsrecht über das Finanzvermögen, unter Ausschluss von Beteiligungen an privaten, öffentlichen oder gemischtwirtschaftlichen Unternehmungen und unter Vorbehalt von
-Art. 88 Abs. 2 Ziff. 10;
-7.
-das Verfügungsrecht über das Verwaltungsvermögen im Rahmen
-von Ziffer 4, unter Vorbehalt von Art. 88 Abs. 2 Ziff. 10;
-8.
-die Beschlussfassung über Ausgaben für den Unterhalt der im
-Besitz der Gemeinde stehenden Gebäude und Anlagen ohne
-Rücksicht auf Ziffer 4, jedoch unter Vorbehalt von Art. 88 Abs. 2
-Ziff. 8;
-9.
-die Ermächtigung zur Aufnahme öffentlicher Anleihen;
-10. die Festsetzung des jährlichen Voranschlages;
-11. die Genehmigung der Gemeinderechnungen und die Entgegennahme der Rechenschaftsberichte;
-1
+<sup>2</sup> Die Bestimmungen des Behördengesetzes[^24] sind sinngemäss anzuwenden. \*
 
-36
+###### Art. 210 \* …
 
-171.1
-12.
-13.
+###### Art. 211 Entzug der Selbstverwaltung
 
-14.
+<sup>1</sup> Gemeinden, Gemeindeverbänden oder öffentlich-rechtlichen Anstalten einer Gemeinde, die sich beharrlich weigern, den Anordnungen des Regierungsrates Folge zu leisten, oder bei denen aus andern Gründen, insbesondere wegen der Unmöglichkeit, die Behörden zu bestellen oder die finanziellen Verpflichtungen zu erfüllen, eine gesetzmässige und geordnete Verwaltung nicht mehr gewährleistet ist, entzieht der Regierungsrat die Selbstverwaltung ganz oder teilweise so lange, als es die Interessen des Kantons und der beaufsichtigten Gemeinde beziehungsweise des Gemeindeverbandes oder der öffentlich-rechtlichen Anstalt der Gemeinde erfordern. \*
 
-15.
-16.
-17.
-18.
+<sup>2</sup> Der Regierungsrat bestellt einen oder mehrere Sachverwalter, welche die Verwaltung anstelle der sonst zuständigen Organe auf Kosten der Gemeinde beziehungsweise des Gemeindeverbandes oder der öffentlich-rechtlichen Anstalt der Gemeinde vorschriftsgemäss besorgen. \*
 
-die Festlegung der Entschädigungen an die Mitglieder der
-Gemeindebehörden und Kommissionen unter Vorbehalt von Art.
-121;
-die Beschlussfassung über das Dienstverhältnis und die Besoldung der Beamten und Angestellten und über die Schaffung neuer Stellen, soweit der Einwohnerrat diese Kompetenz nicht dem
-administrativen Rat überträgt, unter Vorbehalt von Art. 121;
-die Genehmigung von Vereinbarungen im Rahmen der Finanzkompetenzen, unter Vorbehalt von Art. 88 Abs. 2 Ziff. 12, sofern
-diese keine Änderungen der Gesetzgebung der Gemeinde bedingen;
-die Erteilung und Zusicherung des Gemeindebürgerrechts, sofern
-nicht ein gesetzlicher Anspruch auf dieses besteht;
-die Beschlussfassung über Grenzbereinigungen, die im Einzelfall
-Gemeindegebiet von insgesamt mehr als 3'000 m² Fläche betreffen;
-die Oberaufsicht über sämtliche Zweige der Gemeindeverwaltung
-sowie über die öffentlichen Anstalten;
-alle übrigen durch die Gesetzgebung dem Einwohnerrat übertragenen Aufgaben.
+# 6 Rechtsmittel
 
-Art. 135
+###### Art. 212 \* Einsprache
 
-Antragsrecht
+<sup>1</sup> Gegen Verfügungen von Kommissionen und von Organisationseinheiten, die dem administrativen Rat oder einem anderen Gemeindeorgan unterstellt sind, kann binnen 20 Tagen nach erfolgter Zustellung bei der verfügenden Instanz Einsprache erhoben werden. \*
 
-Das Recht, dem Einwohnerrat Anträge zu stellen, haben jedes Mitglied
-des Einwohnerrates sowie der Gemeinderat und dessen Mitglieder.
-1
+<sup>2</sup> Die Gemeinden können in ihren Gemeindeordnungen oder in ihren Reglementen gegen Entscheide des administrativen Rates eine Einsprachemöglichkeit vorsehen, sofern nicht eine Koordination mit Verfahren anderer Instanzen erforderlich ist. \*
 
-Ausserdem ist jeder Aktivbürger berechtigt:
-1.
-die Erläuterung eines Erlasses der Gemeinde zu beantragen;
-2.
-über Gegenstände, die in die Zuständigkeit der Stimmberechtigten fallen, als allgemeine Anregung oder als ausgearbeitete Vorlage eine Motion einzureichen.
-2
+###### Art. 213–218 \* …
 
-Eine Motion gemäss Abs. 2 Ziff. 2 muss binnen Jahresfrist seit ihrer
-Einreichung durch den Einwohnerrat behandelt werden; der Motionär
-kann die Motion vor dem Einwohnerrat mündlich begründen.
-3
+###### Art. 219 \* Verfassungsgerichtsbeschwerde 1. Vorverfahren
 
-Art. 136
+<sup>1</sup> Der Regierungsrat beurteilt Beschwerden über die Ausübung der politischen Rechte und über die Gültigkeit von Wahlen und Abstimmungen in den Gemeinden.
 
-Verhandlungen
-1. Teilnahme
+<sup>2</sup> Zur Beschwerde gemäss Abs. 1 legitimiert sind jede Aktivbürgerin und jeder Aktivbürger der Gemeinde beziehungsweise der dem Gemeindeverband angeschlossenen Gemeinden sowie politische Interessengruppen, wenn sie als juristische Person konstituiert und in der Gemeinde politisch tätig sind.
 
-Die Mitglieder des Einwohnerrates und des Gemeinderates sind verpflichtet, an den Sitzungen des Einwohnerrates teilzunehmen.
-1
+<sup>3</sup> Die Beschwerde gemäss Abs. 1 kann binnen 3 Tagen nach erfolgter Zustellung des Entscheides beziehungsweise nachdem die Beschwerdeführerin oder der Beschwerdeführer vom Entscheid oder von Unregelmässigkeiten Kenntnis erhalten hat oder erhalten haben muss, erhoben werden.
 
-2
+<sup>4</sup> Gegen Entscheide des Regierungsrates, die auf Grund schwerer Pflichtverletzungen einer Gemeinde das Recht der Selbstverwaltung ganz oder teilweise entziehen oder andere Massnahmen anordnen, kann durch den administrativen Rat binnen 20 Tagen Verwaltungsbeschwerde beim Landrat erhoben werden.
 
-Die Mitglieder des Gemeinderates haben beratende Stimme.
+###### Art. 220 \* 2. Zulässigkeit \*
 
-37
+<sup>1</sup> Das Verfassungsgericht beurteilt Beschwerden:
 
-171.1
-Art. 137
+- 1. über die Ausübung der politischen Rechte und über die Gültigkeit von Wahlen und Abstimmungen in den Gemeinden nach erfolgter Beurteilung durch den Regierungsrat gemäss Art. 219 Abs. 1;
+- 2. \* über die Rechtmässigkeit von Reglementen und Verordnungen der Gemeinden, Gemeindeverbände sowie der öffentlich-rechtlichen Anstalten der Gemeinde;
+- 2a. \* gegen Genehmigungsentscheide des Regierungsrates zu Erlassen gemäss Ziff. 2.
+- 3. gegen Entscheide des Landrates gemäss Art. 219 Abs. 4;
+- 4. gegen Entscheide des Regierungsrates gemäss Art. 144 Abs. 2, Art. 146 Abs. 3, Art. 148 Abs. 4 und Art. 149 Abs. 3;
+- 5. gegen Entscheide des administrativen Rates beziehungsweise des Einwohnerrates über die verfassungsmässige Zulässigkeit der Anträge zuhanden der Stimmberechtigten.
 
-2. Öffentlichkeit
+###### Art. 221 \* 3. Legitimation
 
-Die Sitzungen des Einwohnerrates sind im Rahmen der Gesetzgebung
-öffentlich.
-1
+<sup>1</sup> Zur Einreichung von Verfassungsgerichtsbeschwerden sind befugt:
 
-Der Einwohnerrat kann die Durchführung der geheimen Verhandlung
-beschliessen, wenn dies im Interesse der öffentlichen Ordnung oder aus
-andern wichtigen Gründen als geboten erscheint; über den Antrag auf
-Durchführung der geheimen Verhandlung wird unter Ausschluss der Öffentlichkeit beraten und abgestimmt.
-2
+- 1. \* im Falle von Art. 220 Ziff. 1 und 2 jede Aktivbürgerin oder jeder Aktivbürger der Gemeinde, einer dem Gemeindeverband angeschlossenen Gemeinde beziehungsweise einer der öffentlich-rechtlichen Anstalt zugehörigen Gemeinde;
+- 1a. \* im Falle von Art. 220 Ziff. 2a der administrative Rat;
+- 2. im Falle von Art. 220 Ziff. 3 der administrative Rat sowie der Regierungsrat;
+- 2a. \* im Falle von Art. 220 Ziff. 4 der Vorstand und der administrative Rat;
+- 3. \* im Falle von Art. 220 Ziff. 5 jede antragstellende Person.
 
-Bild- und Tonaufnahmen dürfen nur gemacht werden, wenn es durch
-den Einwohnerrat bewilligt wird.
-3
+###### Art. 222 \* 4. Beschwerdefrist
 
-4
+<sup>1</sup> Verfassungsgerichtsbeschwerden gemäss Art. 220 Ziff. 1 und 5 sind binnen 3 Tagen einzureichen.
 
-Die Beschlüsse des Einwohnerrates sind zu veröffentlichen.
+<sup>1a</sup> Verfassungsgerichtsbeschwerdeverfahren gemäss Art. 220 Ziff. 2 sind zu sistieren, bis der Regierungsrat über die Genehmigung entschieden hat. \*
 
-Art. 138
-1
+<sup>2</sup> Im Übrigen gelten die Beschwerdefristen der Verordnung über das Verfahren vor dem Verfassungsgericht[^25].
 
-Weitere Vorschriften
+###### Art. 223–224 \* …
 
-…*
+# 7 Straf-, Übergangs- und Schlussbestimmungen
 
-Der Einwohnerrat kann im Rahmen der Gesetzgebung durch Verordnung die Organisation und das Verfahren des Einwohnerrates ordnen.
-2
+###### Art. 225 Strafbestimmung
 
-2.3.4 Der Gemeinderat
-Art. 139
+<sup>1</sup> Widerhandlungen gegen Bestimmungen dieses Gesetzes oder der sich darauf stützenden Erlasse und Verfügungen werden, wo nicht Strafnormen des Bundesrechtes zur Anwendung gelangen, mit Busse bestraft. \*
 
-Aufgaben und Befugnisse
+###### Art. 225a \* Anzeigepflicht
 
-Die Aufgaben und Befugnisse des Gemeinderates richten sich nach
-Art. 86 bis 90.
-1
+<sup>1</sup> Das vollziehende Organ der Gemeinde, des Gemeindeverbandes oder der öffentlich-rechtlichen Anstalt der Gemeinde sowie der Regierungsrat im Rahmen seiner Aufsicht sind zur Strafanzeige verpflichtet, wenn die Widerhandlung nicht geringfügig ist.
 
-2
+###### Art. 226 Gemeindeordnung
 
-Vorbehalten bleibt Art. 134 Ziffern 2, 5 und 8.
+<sup>1</sup> Die Gemeinden haben bis zum 31. Dezember 1975 ihre Gemeindeordnung zu erlassen.
 
-Für die Erteilung der Prozessvollmacht ist anstelle der Gemeindeversammlung der Einwohnerrat zuständig.
-3
+<sup>2</sup> Ist eine Gemeindeordnung am 31. Dezember 1975 noch nicht in Kraft, trifft der Regierungsrat die nötigen Anordnungen.
 
-3 Die Gemeindeverbände
-3.1 Allgemeines
-Art. 140
+###### Art. 227 Gemeindeverbände
 
-Grundsatz
+<sup>1</sup> Die beim Inkrafttreten dieses Gesetzes bereits bestehenden Gemeindeverbände sowie andere die Zwecke solcher Verbände verfolgende Körperschaften haben ihre Statuten bis zum 31. Dezember 1975 diesem Gesetz anzupassen.
 
-Zwei oder mehrere Gemeinden können zur Erfüllung gemeinsamer
-Aufgaben sowie zur Errichtung und zum Betrieb gemeinschaftlicher öffentlicher Anstalten einen Gemeindeverband bilden.
-1
+###### Art. 228 Schulgemeinden
 
-38
+<sup>1</sup> Damit der Bestand der Schulgemeinden gemäss Art. 5 verwirklicht werden kann, sind die Verfahrensvorschriften von Art. 102 der Kantonsverfassung einzuhalten.
 
-171.1
-Art. 141
+###### Art. 229 Kirchgemeinden
 
-Rechtliche Stellung
+<sup>1</sup> Wenn der zur römisch-katholischen Kirchgemeinde Stans gehörende Teil der Gemeinde Oberdorf sich von der Kirchgemeinde Stans loslösen will, sind die Verfahrensvorschriften von Art. 103 der Kantonsverfassung einzuhalten.
 
-Die Genehmigung der Statuten durch den Regierungsrat sowie der
-Beitritt der in den Statuten festgesetzten Anzahl von Gemeinden bewirkt
-das Entstehen des Gemeindeverbandes als Körperschaft des öffentlichen Rechts.
-1
+<sup>2</sup> Die Beschlussfassung kann durch die Gemeindeversammlung erfolgen, wenn nicht gemäss Art. 74 die Urnenabstimmung angeordnet wird.
 
-Der Gemeindeverband tritt im Umfang der übertragenen Aufgaben an
-die Stelle der ihm angeschlossenen Gemeinden und hat in diesem Bereich deren Pflichten und Rechte.
-2
+###### Art. 230 Armengemeinden
 
-Art. 142
+<sup>1</sup> Die bisherigen Armengemeinden bleiben bestehen, bis durch das Gesetz eine andere Ordnung eingeführt wird.
 
-Rechtsetzung
+<sup>2</sup> Jede Armengemeinde liefert den Ertrag der von Bürgern anderer Nidwaldner Gemeinden bezahlten Armensteuern der Armenkasse der Heimatgemeinde der betreffenden Bürger ab; es kann aber keine Armengemeinde von der Armengemeinde des Wohnsitzes mehr Armensteuer verlangen, als sie nach dem jeweiligen Steuerfuss von ihren Steuerpflichtigen selbst bezieht.
 
-Innerhalb der Schranken ihrer Aufgaben und der Gesetzgebung können die Gemeindeverbände nach Massgabe der Statuten verbindliche
-Vorschriften, insbesondere Reglemente über die Errichtung und den
-Betrieb ihrer Anstalten, erlassen.
-1
+<sup>3</sup> Im übrigen finden die Bestimmungen dieses Gesetzes auf die Armengemeinden sinngemäss Anwendung, soweit die Gemeindeordnung nicht etwas anderes bestimmt.
 
-Diese Vorschriften gelten in den angeschlossenen Gemeinden wie
-eigene Erlasse und sind der übrigen Gemeindegesetzgebung übergeordnet.
-2
+###### Art. 231 \* …
 
-Art. 143
+###### Art. 232 Geschäftsordnung des Einwohnerrates
 
-Beitritt
-1. freiwillig
+<sup>1</sup> Bis zum Erlass einer Verordnung gemäss Art. 138 sind die Bestimmungen der Landratsverordnung[^26] sinngemäss anzuwenden.
 
-Der Beitritt zu einem Gemeindeverband erfolgt durch Beschluss des
-nach der Gemeindegesetzgebung zuständigen Gemeindeorgans.
-1
+###### Art. 232a \* Übergangsbestimmungen zur Änderung vom 23. Oktober 2024 1. Allgemein
 
-Der nachträgliche Beitritt weiterer Gemeinden erfordert zudem die Zustimmung der Delegiertenversammlung.
-2
+<sup>1</sup> Für Wahl- und Abstimmungsgeschäfte der Gemeindeversammlung, die im Zeitpunkt des Inkrafttretens dieser Änderung bereits gemäss Art. 37 veröffentlicht wurden, kommt das bisherige Recht zur Anwendung.
 
-3
+###### Art. 232b \* 2. bestehende Reglemente und Verordnungen
 
-Der Beitritt schliesst die Anerkennung der Statuten in sich.
+<sup>1</sup> Reglemente und Verordnungen, die im Zeitpunkt des Inkrafttretens dieser Änderung rechtsgültig verabschiedet wurden, bleiben bestehen. Bestimmungen, die im Widerspruch zum neuen Recht stehen, sind nicht anwendbar.
 
-Art. 144
+<sup>2</sup> Werden Reglemente und Verordnungen geändert, sind sie an das neue Recht anzupassen.
 
-2. zwangsweise
+###### Art. 232c \* 3. Amtsdauer des Präsidiums und des Vizepräsidiums
 
-Unter Vorbehalt abweichender Vorschriften in andern Gesetzen kann
-der Landrat beim Vorliegen besonderer Verhältnisse Gemeinden zum
-Beitritt zu einem Gemeindeverband beziehungsweise den Gemeindeverband zur Aufnahme von weitern Gemeinden verhalten, sofern dies
-offensichtlich im öffentlichen Interesse liegt; Gemeindeverband und
-betroffene Gemeinden sind vor der Beschlussfassung anzuhören.
-1
+<sup>1</sup> Ändert eine Gemeinde die Amtsdauer des Präsidiums und des Vizepräsidiums von zwei auf vier Jahre, hat sie die erforderlichen Übergangsbestimmungen in der Gemeindeordnung zu erlassen.
 
-Kommt bei einem zwangsweisen Beitritt zwischen dem Gemeindeverband und der neu beitretenden Gemeinde insbesondere über die Aufteilung der finanziellen Lasten oder die Bestellung der Verbandsorgane
-keine Einigung zustande, entscheidet der Regierungsrat.
-2
+###### Art. 232d \* 4. Wappen
 
-39
+<sup>1</sup> Die bisherigen Wappen behalten bis zu einem abweichenden Beschluss der Gemeindeversammlung ihre Gültigkeit.
 
-171.1
-Art. 145
+###### Art. 232e \* 5. Gemeindeverbände
 
-Austritt
-1. Grundsatz
+<sup>1</sup> Die Gemeindeverbände haben innert vier Jahren seit Inkrafttreten der Änderung vom 23. Oktober 2024 ihre Statuten anzupassen und den Vorstand nach den neuen Vorschriften zu wählen. Bis zu dieser Umsetzung gelten die bisherigen Bestimmungen.
 
-Der Austritt einer Gemeinde aus einem Gemeindeverband ist zulässig,
-wenn die Fortführung des Verbandes unter den verbleibenden Gemeinden nicht übermässig erschwert wird und die Verbandsaufgaben für die
-austretende Gemeinde hinfällig geworden sind oder ebenso zweckmässig ausserhalb des Verbandes erfüllt werden können.
-1
+###### Art. 233 Änderung bestehender Gesetze 1. Bürgerrechtsgesetz
 
-Der Austritt muss vom zuständigen Gemeindeorgan beschlossen werden und bedarf der Genehmigung des Regierungsrates, der vor der Beschlussfassung Gemeindeverband und Gemeinde anzuhören hat.
-2
+<sup>1</sup> Das Bürgerrechtsgesetz vom 27. April 1969[^27] wird wie folgt geändert: …
 
-Art. 146
+###### Art. 234 2. Organisationsgesetz
 
-2. Einschränkungen
+<sup>1</sup> Das Organisationsgesetz vom 30. April 1967[^28] lautet in Art. 70 Abs. 1 neu, wie folgt: …
 
-Der Austritt darf nicht zur Unzeit erfolgen, in Schulgemeindeverbänden
-nur auf das Ende eines Schuljahres, in andern Gemeindeverbänden nur
-auf das Ende eines Kalenderjahres.
-1
+###### Art. 235 3. Behördengesetz
 
-Gemeindeverbände, die zur Erfüllung ihrer Aufgaben kostspieliger,
-nach der Zahl und Grösse der Verbandsgemeinden bemessener Anlagen bedürfen, können in den Statuten den Austritt für eine bestimmte
-längere Zeit ausschliessen oder davon abhängig machen, dass die austretende Gemeinde einen ihrer Beteiligung am Verband entsprechenden
-Anteil der noch nicht getilgten Anlageschulden des Verbandes übernimmt.
-2
+<sup>1</sup> Das Behördengesetz vom 25. April 1971[^29] wird in Art. 35 wie folgt geändert und ergänzt: …
 
-Der Regierungsrat hat die Genehmigung gemäss Art. 145 Abs. 2 zu
-verweigern, wenn der Austritt den gesetzlichen Vorschriften widerspricht
-oder das öffentliche Interesse offensichtlich verletzt.
-3
+###### Art. 236 4. Beamtengesetz
 
-Art. 147
+<sup>1</sup> Das Beamtengesetz vom 26. April 1970[^30] lautet in Art. 72 neu, wie folgt: …
 
-3. Kündigungsfrist
+###### Art. 237 \* Vollzug
 
-Die Kündigungsfrist beträgt ein Jahr, wenn in den Statuten nicht eine
-längere Frist vorgeschrieben wird.
-1
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung.
 
-Art. 148
+###### Art. 238 Rechtskraft
 
-4. Folgen
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft[^31].
 
-Die austretende Gemeinde muss auf den Zeitpunkt ihres Austrittes alle
-ihr nach der Gesetzgebung und den Statuten obliegenden Leistungen
-erfüllen.
-1
+<sup>2</sup> Die Bestimmungen, welche durch die Gemeindeordnung näher ausgeführt werden müssen oder können, treten mit dem Erlass der Gemeindeordnung, spätestens aber auf den 1. Januar 1976 in Kraft.
 
-Sie hat nur dann Anspruch auf einen Anteil am Vermögen des
-Gemeindeverbandes, wenn sich für diesen aus dem Austritt vermögensrechtliche Vorteile ergeben.
-2
+<sup>3</sup> Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben.
 
-Die dem Gemeindeverband durch den Austritt einer Gemeinde erwachsenden Kosten gehen zulasten der austretenden Gemeinde.
-3
+# A1 … \*
 
-40
-
-171.1
-Können sich die Beteiligten über die Folgen eines Austrittes nicht einigen, entscheidet der Regierungsrat. *
-4
-
-Art. 149
-
-Auflösung
-1. allgemein
-
-Ein Gemeindeverband kann aufgelöst werden:
-1.
-durch übereinstimmende Beschlüsse aller Verbandsgemeinden;
-2.
-durch Beschluss der Mehrheit der Verbandsgemeinden, wenn die
-Verbandsaufgaben unbedeutend geworden sind oder ebenso
-zweckmässig ohne den Verband erfüllt werden können.
-1
-
-Der Auflösungsbeschluss bedarf der Genehmigung durch den Regierungsrat, der vor der Beschlussfassung den Gemeindeverband und die
-nicht zustimmenden Gemeinden anzuhören hat.
-2
-
-Der Regierungsrat hat die Genehmigung zu verweigern, wenn die Auflösung den gesetzlichen Vorschriften widerspricht oder das öffentliche
-Interesse offensichtlich verletzt.
-3
-
-Art. 150
-1
-
-2. Liquidation
-
-Die Liquidation obliegt den Verbandsorganen.
-
-Art. 151 *
-
-Finanzhaushalt
-
-Die Vorschriften über den Finanzhaushalt der Gemeinden 16) gelten
-sinngemäss auch für die Gemeindeverbände.
-1
-
-Art. 152
-
-Rechenschaftsbericht
-
-Die Gemeindeverbände haben über ihre Tätigkeit jährlich einen Rechenschaftsbericht zu erstatten.
-1
-
-Der Rechenschaftsbericht muss mit der Jahresrechnung und dem Bericht der Kontrollstelle den Aktivbürgern zur Verfügung gehalten und unentgeltlich abgegeben werden.
-2
-
-Art. 153
-
-Verbände von Gemeinden aus mehreren Kantonen
-
-Die Genehmigung des Regierungsrates ist einzuholen, wenn:
-1.
-an einem Gemeindeverband sich Gemeinden anderer Kantone
-beteiligen;
-2.
-Gemeinden sich an Gemeindeverbänden anderer Kantone beteiligen;
-1
-
-16)
-
-NG 171.2
-
-41
-
-171.1
-3.
-
-ein Gemeindeverband mit einem Gemeindeverband eines andern
-Kantons eine Vereinbarung abschliesst.
-
-Der Regierungsrat ist befugt, mit andern Kantonen die Stellung interkantonaler Gemeindeverbände zu regeln.
-2
-
-Art. 154
-
-Aufsicht
-
-Die Gemeindeverbände unterstehen wie die Gemeinden der kantonalen Aufsicht.
-1
-
-3.2 Statuten
-Art. 155
-
-Inhalt
-1. obligatorisch
-
-Die Statuten ordnen im Rahmen der Gesetzgebung die Organisation
-und das Verfahren des Gemeindeverbandes und haben Bestimmungen
-zu enthalten über:
-1.
-den Namen, den Zweck und die Dauer des Gemeindeverbandes;
-2.
-die dem Gemeindeverband angeschlossenen Gemeinden;
-3.
-die Zusammensetzung der Delegiertenversammlung, des Vorstandes und der Kontrollstelle;
-4.
-die Mittelbeschaffung;
-5.
-die Haftung für Verbandsschulden;
-6.
-die Behandlung eines Vermögens- oder Schuldenüberschusses
-im Falle der Verbandsauflösung;
-7.
-die Art der vorgeschriebenen Veröffentlichungen.
-1
-
-Art. 156
-
-2. fakultativ
-
-Die Statuten können ausserdem enthalten:
-1.
-Vorschriften, wonach für die Verbindlichkeit bestimmter Beschlüsse der Delegiertenversammlung eine bestimmte Mehrheit der
-Stimmen oder die Zustimmung einer bestimmten Mehrheit der
-Verbandsgemeinden erforderlich ist;
-2.
-Vorschriften über die Geschäftsführung der Delegiertenversammlung und des Vorstandes;
-3.
-Vorschriften über den Erlass von Reglementen;
-4.
-weitere der Erfüllung des Verbandszweckes dienende Vorschriften.
-1
-
-42
-
-171.1
-Art. 157
-
-Änderungen
-
-Änderungen der Statuten bedürfen der Annahme durch die Delegiertenversammlung und der für den Beschluss über den Beitritt zuständigen Organe der angeschlossenen Gemeinden sowie der Genehmigung
-durch den Regierungsrat.
-1
-
-Für die Änderung bestimmter nicht wesentlicher Bestimmungen können die Statuten ein erleichtertes Verfahren vorsehen.
-2
-
-Wenn einzelne Gemeinden einer Statutenänderung, welcher von der
-Delegiertenversammlung und den übrigen Gemeinden zugestimmt worden ist, die Zustimmung verweigern, kann der Regierungsrat die Statutenänderung als verbindlich erklären, sofern dies offensichtlich im öffentlichen Interesse liegt.
-3
-
-3.3 Organe
-Art. 158
-
-Grundsatz
-
-Die Organe des Gemeindeverbandes sind:
-1.
-die Stimmberechtigten in den einzelnen
-Gemeinden;
-2.
-die Delegiertenversammlung;
-3.
-der Vorstand;
-4.
-die Kontrollstelle.
-1
-
-Art. 159
-
-angeschlossenen
-
-Delegiertenversammlung
-1. allgemein
-
-Die Delegiertenversammlung ist das leitende Organ des Gemeindeverbandes.
-1
-
-2
-
-Die Zusammensetzung wird durch die Statuten festgelegt.
-
-Art. 160
-
-2. Wahl
-
-Die Mitglieder der Delegiertenversammlung werden von den einzelnen
-Gemeinden nach Massgabe der Statuten auf die Amtsdauer des Landrates gewählt.
-1
-
-Jede Gemeinde hat Anspruch auf mindestens zwei Sitze; in Gemeindeverbänden, denen mehr als zwei Gemeinden angehören, darf keine
-Gemeinde mehr als die Hälfte aller Sitze besetzen.
-2
-
-43
-
-171.1
-Art. 161
-
-3. Zuständigkeit
-
-Die Delegiertenversammlung trifft alle Vorkehren und fasst alle Beschlüsse, die zur Erfüllung des Zweckes des Gemeindeverbandes notwendig sind.
-1
-
-Der Delegiertenversammlung obliegen insbesondere:
-1.
-die Wahl der Mitglieder des Vorstandes aus dem Kreis der Delegierten;
-2.
-die Wahl des Präsidenten und des Vizepräsidenten, die in diesen
-Eigenschaften auch dem Vorstand angehören;
-3.
-die Wahl ihres Sekretärs, der auch Sekretär des Vorstandes ist,
-der Delegiertenversammlung aber nicht angehören muss;
-4.
-die Wahl des Kassiers sowie der Mitglieder der Kontrollstelle, welche der Delegiertenversammlung nicht angehören müssen;
-5.
-die Wahl der Angestellten des Verbandes, sofern nicht durch die
-Statuten oder Beschluss der Delegiertenversammlung der Vorstand dafür zuständig erklärt wird;
-6. * die Beschlussfassung über den nachträglichen Beitritt von
-Gemeinden gemäss Art. 143 und 144, über Änderungen der Statuten im Rahmen von Art. 157 sowie über die Auflösung des
-Gemeindeverbandes im Rahmen von Art. 149;
-7.
-der Erlass von Reglementen innerhalb der Schranken der Statuten und der Gesetzgebung;
-8.
-die jährliche Festsetzung des Voranschlages;
-9.
-die Genehmigung der Jahresrechnung und die Entgegennahme
-des Rechenschaftsberichtes;
-10. sofern der Verbandszweck in der Errichtung und im Betrieb einer
-öffentlichen Anstalt besteht, die Beschlussfassung über deren
-Gestaltung und Ausführung, unter Vorbehalt von Art. 165 Abs. 1
-Ziff. 6;
-11. die Festlegung der Besoldungen des Verbandspersonals und der
-Entschädigungen der Mitglieder der Verbandsorgane;
-12. der Erlass von Dienstvorschriften für die Angestellten des Verbandes;
-13. alle übrigen Geschäfte, die nicht ausdrücklich dem Vorstand zugewiesen sind.
-2
-
-Die Delegiertenversammlung trifft die ihr obliegenden Wahlen jeweils
-für die Amtsdauer des Landrates; die Mandatsinhaber sind wiederwählbar.
-3
-
-44
-
-171.1
-Art. 162
-
-4. Einberufung
-
-Die Delegiertenversammlung tritt ordentlicherweise einmal im Jahr zusammen.
-1
-
-Sie tritt ausserdem zusammen:
-1.
-wenn es der Präsident anordnet;
-2.
-wenn es vom Vorstand oder vom administrativen Rat einer Verbandsgemeinde verlangt wird;
-3.
-wenn es ein Viertel der Mitglieder unter Nennung der zu behandelnden Gegenstände schriftlich verlangt.
-2
-
-3
-
-Der Sitzungstag wird in allen Fällen durch den Präsidenten festgelegt.
-
-Art. 163
-
-5. Geschäftsordnung
-
-Die Delegiertenversammlung wird vom Präsidenten geleitet; ist der
-Präsident verhindert, wird er durch den Vizepräsidenten, bei dessen
-Verhinderung durch das in der Wahl nächstfolgende Mitglied des Vorstandes ersetzt.
-1
-
-Der Sekretär führt das Protokoll, welches der Delegiertenversammlung
-zur Genehmigung vorzulegen ist.
-2
-
-3
-
-Die Beschlüsse sind zu veröffentlichen.
-
-Art. 164
-1
-
-Vorstand
-1. allgemein
-
-Der Vorstand ist das vollziehende Organ des Gemeindeverbandes.
-
-Die Zahl der Vorstandsmitglieder beträgt drei bis neun und wird durch
-die Statuten umschrieben.
-2
-
-Art. 165
-
-2. Aufgaben
-
-Dem Vorstand obliegt:
-1.
-der Vollzug der Beschlüsse der Delegiertenversammlung;
-2.
-die Vorberatung aller von der Delegiertenversammlung zu behandelnden Angelegenheiten;
-3.
-die Verwaltung des Verbandsvermögens, die Führung der Verbandsrechnungen und die jährliche Rechnungsablage;
-4.
-die jährliche Erstattung eines Rechenschaftsberichtes über die
-Verbandstätigkeit;
-1
-
-45
-
-171.1
-5.
-
-6.
-7.
-8.
-
-das Einfordern der den angeschlossenen Gemeinden obliegenden Leistungen, die Erhebung von Gebühren und Beiträgen der
-Begünstigten sowie die Geltendmachung von Leistungen des
-Bundes, des Kantons und Dritter;
-die Vergebung von Arbeiten, sofern hierfür nicht eine Kommission
-zuständig erklärt wird;
-die Festlegung von Pflichtenheften für das Verbandspersonal;
-die Vertretung des Gemeindeverbandes nach aussen; Prozessvollmachten sind im Sinne von Art. 90 von der Delegiertenversammlung einzuholen.
-
-Die Statuten oder die Delegiertenversammlung können dem Vorstand
-weitere Aufgaben übertragen.
-2
-
-Art. 166
-
-3. Verfahren
-
-Über das Verfahren gelten sinngemäss die Vorschriften von Art. 91
-und folgende.
-1
-
-Art. 167
-
-Kontrollstelle
-
-Die Kontrollstelle besteht aus drei bis sieben Personen, die dem Vorstand nicht angehören dürfen.
-1
-
-Die Kontrollstelle hat die Aufgabe, die Rechnungen des Gemeindeverbandes jährlich zu prüfen und über das Ergebnis schriftlich Bericht zu
-erstatten.
-2
-
-Die Kontrollstelle kann jederzeit und ohne Voranmeldung Zwischenrevisionen vornehmen.
-3
-
-3.4 Finanzielle Bestimmungen
-Art. 168 *
-
-Mittelbeschaffung
-1. Grundsatz
-
-Die zur Erfüllung des Verbandszweckes erforderlichen Mittel werden
-aufgebracht durch:
-1.
-Leistungen der angeschlossenen Gemeinden gemäss den in den
-Statuten festgesetzten Grundsätzen;
-2.
-Gebühren und Beiträge der Begünstigten;
-3.
-Leistungen des Bundes, des Kantons und Dritter;
-4.
-Erträge des Verbandsvermögens.
-1
-
-46
-
-171.1
-Art. 169 *
-
-2. Leistungen der Gemeinden
-a) Anlagekosten
-
-Erfordert der Verbandszweck die Errichtung oder die Erweiterung einer
-öffentlichen Anstalt, sind die Anteile der angeschlossenen Gemeinden
-an den Anlagekosten durch die zuständigen Organe der Gemeinden zu
-beschliessen.
-1
-
-Verweigert eine Gemeinde die Leistung ihres Kostenanteils, entscheidet der Regierungsrat darüber, ob die Gemeinde ihren Anteil zwangsweise zu leisten oder aus dem Gemeindeverband auszutreten hat.
-2
-
-Art. 170 *
-
-b) Betriebskosten
-
-Der Vorstand erhebt nach Massgabe der Statuten Betriebsbeiträge
-von den Verbandsgemeinden, soweit der Gemeindeverband seine Ausgaben nicht aus anderen Einnahmen decken kann.
-1
-
-Die Gemeinden sind verpflichtet, die vom Gemeindeverband festgelegten Beiträge zu leisten.
-2
-
-Art. 171 *
-
-3. Gebühren und Beiträge
-
-Der Gemeindeverband kann für die beanspruchten Leistungen Gebühren erheben.
-1
-
-Weitere natürliche und juristische Personen, denen die vom Gemeindeverband ausgeübte Tätigkeit wirtschaftliche Vorteile bringt, können zu
-angemessenen Beitragsleistungen herangezogen werden.
-2
-
-Der Gemeindeverband kann im Rahmen der Statuten über die Gebühren und Beiträge der Begünstigten in einem Reglement nähere Bestimmungen erlassen.
-3
-
-Art. 172 *
-
-Liquidation
-
-Bei der Auflösung des Gemeindeverbandes wird dessen Vermögen liquidiert.
-1
-
-Ein nach erfolgter Tilgung aller Verbindlichkeiten verbleibender Überschuss wird an die angeschlossenen Gemeinden nach Massgabe ihrer
-statutengemässen Kostenanteile verteilt.
-2
-
-Art. 173 *
-
-Schuldenhaftung
-
-Für die Verbindlichkeiten eines Gemeindeverbandes haftet in erster Linie dieser selbst.
-1
-
-47
-
-171.1
-Die angeschlossenen Gemeinden haften subsidiär nach Massgabe ihrer statutengemässen Kostenanteile; den Gläubigern des Gemeindeverbandes gegenüber haften die Verbandsgemeinden solidarisch für die
-zur Zeit der Auflösung bestehenden Verbandsschulden.
-2
-
-Für austretende Gemeinden dauert diese Haftung noch während des
-ganzen dem Austritt folgenden Kalenderjahres.
-3
-
-Art. 174 *
-
-…
-
-4 Finanzhaushalt der Gemeinden
-Art. 175–202 * …
-5 Die Aufsicht des Kantons
-Art. 203
-
-Allgemein
-
-Die Gemeinden und Gemeindeverbände stehen im Rahmen der Gesetzgebung unter der Aufsicht des Kantons; sie haben den Anordnungen der Aufsichtsbehörde Folge zu leisten.
-1
-
-Aufsichtsbehörde ist der Regierungsrat; dieser kann seine Aufsichtsbefugnisse, mit Ausnahme der Beschränkung oder Aufhebung der
-Selbstverwaltung, ganz oder teilweise einzelnen Direktionen übertragen.
-2
-
-Art. 204 *
-
-Umfang der Aufsicht17)
-1. Genehmigungsvorbehalt
-
-Der Genehmigung des Regierungsrates bedürfen zu ihrer Gültigkeit:
-1. * Erlass oder Änderung:
-a)
-der Gemeindeordnung;
-b)
-der Statuten und Reglemente der Gemeindeverbände;
-c)
-der Verordnungen und Reglemente der Gemeinden;
-2.
-Beschlüsse über die Änderung der Gemeindegrenzen gemäss
-Art. 11 Abs. 2;
-3.
-Verträge und Vereinbarungen unter Gemeinden innerhalb und
-ausserhalb des Kantons betreffend die gemeinsame Aufgabenerfüllung und die gemeinsame Errichtung von Anstalten;
-4.
-Beschluss über den Austritt aus einem Gemeindeverband;
-5.
-Beschluss über die Auflösung eines Gemeindeverbandes;
-1
-
-17)
-
-Fassung gemäss Landsgemeindebeschluss vom 26. April 1992, A 1992, 683
-
-48
-
-171.1
-6.
-
-Beschlüsse und Vereinbarungen gemäss Art. 153.
-
-Die Genehmigung ist zu erteilen, wenn die Erlasse, Verträge, Vereinbarungen und Beschlüsse nichts enthalten, was dem Bundesrecht oder
-dem kantonalen Recht widerspricht, und wenn sie keine weiteren erheblichen Mängel sachlicher oder formeller Art aufweisen.
-2
-
-Weisen sie erhebliche Mängel auf, sind sie durch den Regierungsrat
-zurückzuweisen; kleinere Mängel können im Genehmigungsbeschluss
-durch Änderungen behoben werden.
-3
-
-Art. 205
-
-2. Verwaltung
-
-Der Regierungsrat wacht darüber, dass die Verwaltung der Gemeinden und Gemeindeverbände den Vorschriften entsprechend geführt
-wird.
-1
-
-Die vom Regierungsrat beauftragten Organe sind berechtigt, in Protokolle, Register und Akten Einsicht zu nehmen sowie die erforderlichen
-Auskünfte zu verlangen.
-2
-
-Art. 206 *
-
-3. Rechnungswesen
-
-Die Rechnungen der Gemeinden und Gemeindeverbände sind spätestens Ende April der kantonalen Finanzdirektion vorzulegen.
-1
-
-Diese prüft, ob diese Rechnungen den gesetzlichen Vorschriften entsprechen, und trifft allenfalls die nötigen Anordnungen.
-2
-
-Art. 207
-
-Massnahmen bei vorschriftswidrigen Zuständen
-1. allgemein
-
-Werden in Gesetzgebung, Verwaltung oder Rechnungswesen einer
-Gemeinde oder eines Gemeindeverbandes vorschriftswidrige Zustände
-festgestellt, haben kantonale Amtsstellen und Direktionen dem Regierungsrat davon unverzüglich Kenntnis zu geben; das Recht der Anzeige
-steht auch jedem Aktivbürger der Gemeinde zu.
-1
-
-Der Regierungsrat lässt den Sachverhalt nach Anhören der verantwortlichen Behörde untersuchen und fordert gegebenenfalls unter Ansetzung einer angemessenen Frist zur Behebung der festgestellten
-Mängel auf.
-2
-
-Wird der Aufforderung nicht fristgemäss entsprochen, trifft der Regierungsrat die zur Herbeiführung des vorschriftsgemässen Zustandes erforderlichen Massnahmen; in dringenden Fällen kann der Regierungsrat
-ohne vorgängige Untersuchung vorläufige Massnahmen anordnen.
-3
-
-49
-
-171.1
-Die Kosten der Untersuchung und der Massnahmen kann der Regierungsrat der Gemeinde beziehungsweise dem Gemeindeverband auferlegen; der Anzeiger haftet für die Kosten nur, wenn er wissentlich oder
-grobfahrlässig unrichtige Angaben gemacht hat.
-4
-
-Art. 208
-
-2. Disziplinarstrafe
-
-Der Regierungsrat kann Behördenmitglieder und Beamte, die Aufforderungen der Aufsichtsbehörde missachten, gemäss den Bestimmungen des Behördengesetzes18) beziehungsweise des Beamtengesetzes19)
-mit einer Disziplinarstrafe belegen.
-1
-
-Art. 209
-
-3. Amtsenthebung
-
-Mitglieder von Behörden sowie Beamte können unabhängig von Art.
-208 aus wichtigen Gründen, namentlich wegen Untauglichkeit zur Amtsausübung, durch den Regierungsrat ihres Amtes enthoben werden.
-1
-
-Die Bestimmungen des Behördengesetzes20) beziehungsweise des
-Beamtengesetzes21) sind sinngemäss anzuwenden.
-2
-
-Art. 210
-
-4. Strafverfahren
-
-Bestehen Anhaltspunkte für eine strafrechtliche Verfehlung, ist eine
-Strafuntersuchung einzuleiten.
-1
-
-Bei leichteren Straftatbeständen kann nach Einleitung eines Disziplinarverfahrens auf eine Strafanzeige verzichtet werden.
-2
-
-Art. 211
-
-Entzug der Selbstverwaltung
-
-Gemeinden oder Gemeindeverbänden, die sich beharrlich weigern,
-den Anordnungen des Regierungsrates Folge zu leisten, oder bei denen
-aus andern Gründen, insbesondere wegen der Unmöglichkeit, die Behörden zu bestellen oder die finanziellen Verpflichtungen zu erfüllen,
-eine gesetzmässige und geordnete Verwaltung nicht mehr gewährleistet
-ist, entzieht der Regierungsrat die Selbstverwaltung ganz oder teilweise
-so lange, als es die Interessen des Kantons und der beaufsichtigten
-Gemeinde beziehungsweise des Gemeindeverbandes erfordern.
-1
-
-NG 161.1
-NG 165.1 (heute Personalgesetz)
-20)
-NG 161.1
-21)
-NG 165.1 (heute Personalgesetz)
-18)
-19)
-
-50
-
-171.1
-Der Regierungsrat bestellt für eine solche Gemeinde oder einen solchen Gemeindeverband einen oder mehrere Sachverwalter, welche die
-Verwaltung anstelle der sonst zuständigen Organe auf Kosten der
-Gemeinde beziehungsweise des Gemeindeverbandes vorschriftsgemäss besorgen.
-2
-
-6 Rechtsmittel
-Art. 212 *
-
-Einsprache
-
-Gegen Verfügungen von Kommissionen der Gemeinde, von einzelnen
-Mitgliedern des administrativen Rates, von Amtsstellen oder von Verwaltungsangestellten der Gemeinde kann binnen 20 Tagen nach erfolgter Zustellung bei der verfügenden Instanz Einsprache erhoben werden.
-1
-
-Die Gemeinden können in ihren Reglementen gegen Entscheide des
-administrativen Rates eine Einsprachemöglichkeit vorsehen, sofern
-nicht eine Koordination mit Verfahren anderer Instanzen erforderlich ist.
-2
-
-Art. 213–218 * …
-Art. 219 *
-
-Verfassungsgerichtsbeschwerde
-1. Vorverfahren
-
-Der Regierungsrat beurteilt Beschwerden über die Ausübung der politischen Rechte und über die Gültigkeit von Wahlen und Abstimmungen in
-den Gemeinden.
-1
-
-Zur Beschwerde gemäss Abs. 1 legitimiert sind jede Aktivbürgerin und
-jeder Aktivbürger der Gemeinde beziehungsweise der dem Gemeindeverband angeschlossenen Gemeinden sowie politische Interessengruppen, wenn sie als juristische Person konstituiert und in der Gemeinde
-politisch tätig sind.
-2
-
-Die Beschwerde gemäss Abs. 1 kann binnen 3 Tagen nach erfolgter
-Zustellung des Entscheides beziehungsweise nachdem die Beschwerdeführerin oder der Beschwerdeführer vom Entscheid oder von Unregelmässigkeiten Kenntnis erhalten hat oder erhalten haben muss, erhoben
-werden.
-3
-
-Gegen Entscheide des Regierungsrates, die auf Grund schwerer
-Pflichtverletzungen einer Gemeinde das Recht der Selbstverwaltung
-ganz oder teilweise entziehen oder andere Massnahmen anordnen,
-kann durch den administrativen Rat binnen 20 Tagen Verwaltungsbeschwerde beim Landrat erhoben werden.
-4
-
-51
-
-171.1
-Art. 220 *
-
-2. Beschwerdegründe
-
-Das Verfassungsgericht beurteilt Beschwerden:
-1.
-über die Ausübung der politischen Rechte und über die Gültigkeit
-von Wahlen und Abstimmungen in den Gemeinden nach erfolgter
-Beurteilung durch den Regierungsrat gemäss Art. 219 Abs. 1;
-2.
-über die Rechtmässigkeit von Verordnungen und Reglementen
-der Gemeinden und Gemeindeverbände;
-3.
-gegen Entscheide des Landrates gemäss Art. 219 Abs. 4;
-4.
-gegen Entscheide des Regierungsrates gemäss Art. 144 Abs. 2,
-Art. 146 Abs. 3, Art. 148 Abs. 4 und Art. 149 Abs. 3;
-5.
-gegen Entscheide des administrativen Rates beziehungsweise
-des Einwohnerrates über die verfassungsmässige Zulässigkeit
-der Anträge zuhanden der Stimmberechtigten.
-1
-
-Art. 221 *
-
-3. Legitimation
-
-Zur Einreichung von Verfassungsgerichtsbeschwerden sind befugt:
-1.
-im Falle von Art. 220 Ziff. 1 und 2 jeder Aktivbürger der Gemeinde
-beziehungsweise einer dem Gemeindeverband angeschlossenen
-Gemeinde;
-2.
-im Falle von Art. 220 Ziff. 3 der administrative Rat sowie der Regierungsrat;
-3.
-im Falle von Art. 220 Ziff. 4 jeder Antragsteller.
-1
-
-Art. 222 *
-
-4. Beschwerdefrist
-
-Verfassungsgerichtsbeschwerden gemäss Art. 220 Ziff. 1 und 5 sind
-binnen 3 Tagen einzureichen.
-1
-
-Im Übrigen gelten die Beschwerdefristen der Verordnung über das
-Verfahren vor dem Verfassungsgericht22).
-2
-
-Art. 223–224 * …
-
-22)
-
-NG 265.2
-
-52
-
-171.1
-7 Straf , Übergangs- und Schlussbestimmungen
-Art. 225
-
-Strafbestimmung
-
-Widerhandlungen gegen Bestimmungen dieses Gesetzes oder der
-sich darauf stützenden Erlasse und Verfügungen werden, wo nicht
-Strafnormen des Bundesrechtes zur Anwendung gelangen, mit Busse
-bestraft. *
-1
-
-Art. 226
-
-Gemeindeordnung
-
-Die Gemeinden haben bis zum 31. Dezember 1975 ihre Gemeindeordnung zu erlassen.
-1
-
-Ist eine Gemeindeordnung am 31. Dezember 1975 noch nicht in Kraft,
-trifft der Regierungsrat die nötigen Anordnungen.
-2
-
-Art. 227
-
-Gemeindeverbände
-
-Die beim Inkrafttreten dieses Gesetzes bereits bestehenden Gemeindeverbände sowie andere die Zwecke solcher Verbände verfolgende
-Körperschaften haben ihre Statuten bis zum 31. Dezember 1975 diesem Gesetz anzupassen.
-1
-
-Art. 228
-
-Schulgemeinden
-
-Damit der Bestand der Schulgemeinden gemäss Art. 5 verwirklicht
-werden kann, sind die Verfahrensvorschriften von Art. 102 der Kantonsverfassung einzuhalten.
-1
-
-Art. 229
-
-Kirchgemeinden
-
-Wenn der zur römisch-katholischen Kirchgemeinde Stans gehörende
-Teil der Gemeinde Oberdorf sich von der Kirchgemeinde Stans loslösen
-will, sind die Verfahrensvorschriften von Art. 103 der Kantonsverfassung
-einzuhalten.
-1
-
-Die Beschlussfassung kann durch die Gemeindeversammlung erfolgen, wenn nicht gemäss Art. 74 die Urnenabstimmung angeordnet wird.
-2
-
-Art. 230
-
-Armengemeinden
-
-Die bisherigen Armengemeinden bleiben bestehen, bis durch das Gesetz eine andere Ordnung eingeführt wird.
-1
-
-53
-
-171.1
-Jede Armengemeinde liefert den Ertrag der von Bürgern anderer Nidwaldner Gemeinden bezahlten Armensteuern der Armenkasse der Heimatgemeinde der betreffenden Bürger ab; es kann aber keine Armengemeinde von der Armengemeinde des Wohnsitzes mehr Armensteuer
-verlangen, als sie nach dem jeweiligen Steuerfuss von ihren Steuerpflichtigen selbst bezieht.
-2
-
-Im übrigen finden die Bestimmungen dieses Gesetzes auf die Armengemeinden sinngemäss Anwendung, soweit die Gemeindeordnung
-nicht etwas anderes bestimmt.
-3
-
-Art. 231 *
-
-…
-
-Art. 232
-
-Geschäftsordnung des Einwohnerrates
-
-Bis zum Erlass einer Verordnung gemäss Art. 138 sind die Bestimmungen der Landratsverordnung23) sinngemäss anzuwenden.
-1
-
-Art. 233
-
-Änderung bestehender Gesetze
-1. Bürgerrechtsgesetz
-
-Das Bürgerrechtsgesetz vom 27. April 196924) wird wie folgt geändert:
-…
-1
-
-Art. 234
-
-2. Organisationsgesetz
-
-Das Organisationsgesetz vom 30. April 196725) lautet in Art. 70 Abs. 1
-neu, wie folgt: …
-1
-
-Art. 235
-
-3. Behördengesetz
-
-Das Behördengesetz vom 25. April 197126) wird in Art. 35 wie folgt geändert und ergänzt: …
-1
-
-Art. 236
-
-4. Beamtengesetz
-
-Das Beamtengesetz vom 26. April 197027) lautet in Art. 72 neu, wie
-folgt: …
-1
-
-NG 151.11 (heute Landratsgesetz, NG 151.1, und Landratsreglement, NG 151.11)
-NG 121.1
-25)
-NG 151.1 (Organisationsgesetz ist aufgehoben)
-26)
-NG 161.1
-27)
-NG 165.1 (heute Personalgesetz)
-23)
-24)
-
-54
-
-171.1
-Art. 237 *
-
-Vollzug
-
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung.
-1
-
-Art. 238
-
-Rechtskraft
-
-Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in
-Kraft28).
-1
-
-Die Bestimmungen, welche durch die Gemeindeordnung näher ausgeführt werden müssen oder können, treten mit dem Erlass der Gemeindeordnung, spätestens aber auf den 1. Januar 1976 in Kraft.
-2
-
-Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben.
-3
-
-A1 Anhang 1: Wappen der Gemeinden
-Art. A1-1
-Die Wappen der politischen Gemeinden werden in bezug auf die Anordnung und die heraldischen Farben der Wappenbestandteile, nicht
-aber betreffend die graphische Gestaltung, wie folgt festgelegt:
-1
-
-2
-
-Stans:
-
-28)
-
-Vom Bund genehmigt am 18. Dezember 1996
-
-55
-
-171.1
-
-3
-
-Ennetmoos:
-
-4
-
-Dallenwil:
-
-56
-
-171.1
-
-5
-
-Stansstad:
-
-6
-
-Oberdorf:
-
-57
-
-171.1
-
-7
-
-Buochs:
-
-8
-
-Ennetbürgen:
-
-58
-
-171.1
-
-9
-
-Wolfenschiessen:
-
-10
-
-Beckenried:
-
-59
-
-171.1
-
-11
-
-Hergiswil:
-
-12
-
-Emmetten:
-
-60
-
-171.1
-
-13
-
-Legende:
-
-61
-
-171.1
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-28.04.1974
-
-28.04.1974
-
-Erlass
-
-Erstfassung
+###### Art. A1-1 \* …
 
 A 1974, 776
 
-26.04.1981
-
-26.04.1981
-
-Art. 75
-
-totalrevidiert
-
-A 1981, 531
-
-26.04.1981
-
-26.04.1981
-
-Art. 77 Abs. 4
-
-geändert
-
-A 1981, 531
-
-24.04.1988
-
-24.04.1988
-
-Art. 75 Abs. 2
-
-geändert
-
-A 1988, 872
-
-24.04.1988
-
-01.07.1988
-
-Art. 36 Abs. 1
-
-geändert
-
-A 1988, 874
-
-26.04.1992
-
-01.01.1993
-
-Art. 151
-
-totalrevidiert
-
-A 1992, 665
-
-26.04.1992
-
-01.01.1993
-
-Art. 206
-
-totalrevidiert
-
-A 1992, 665
-
-26.04.1992
-
-26.04.1992
-
-Art. 204
-
-totalrevidiert
-
-A 1992, 683
-
-28.04.1996
-
-01.10.1996
-
-Art. 37 Abs. 2
-
-geändert
-
-A 1996, 569
-
-28.04.1996
-
-01.10.1996
-
-Art. 38 Abs. 1
-
-geändert
-
-A 1996, 569
-
-28.04.1996
-
-01.10.1996
-
-Art. 39 Abs. 2
-
-geändert
-
-A 1996, 569
-
-03.06.1998
-
-01.01.1999
-
-Art. 111
-
-totalrevidiert
-
-A 1998, 981, 1530
-
-03.06.1998
-
-01.01.1999
-
-Art. 112
-
-totalrevidiert
-
-A 1998, 981, 1530
-
-26.01.2005
-
-01.09.2005
-
-Art. 204 Abs. 1, 1.
-
-geändert
-
-A 2005, 153, 1258
-
-25.10.2006
-
-01.01.2007
-
-Art. 15 Abs. 1
-
-geändert
-
-A 2006, 1705, A 2007, 5
-
-25.10.2006
-
-01.01.2007
-
-Art. 22 Abs. 1, 3.
-
-geändert
-
-A 2006, 1705, A 2007, 5
-
-25.10.2006
-
-01.01.2007
-
-Art. 89
-
-aufgehoben
-
-A 2006, 1705, A 2007, 5
-
-25.10.2006
-
-01.01.2007
-
-Art. 223
-
-aufgehoben
-
-A 2006, 1705, A 2007, 5
-
-25.10.2006
-
-01.01.2007
-
-Art. 225 Abs. 1
-
-geändert
-
-A 2006, 1705, A 2007, 5
-
-25.06.2008
-
-01.01.2009
-
-Art. 112
-
-totalrevidiert
-
-A 2008, 1369, 1845
-
-25.06.2008
-
-01.01.2009
-
-Art. 112a
-
-eingefügt
-
-A 2008, 1369, 1845
-
-17.12.2008
-
-01.05.2009
-
-Art. 31
-
-totalrevidiert
-
-A 2008, 2545, A 2009, 355
-
-01.04.2009
-
-01.08.2009
-
-Art. 16
-
-totalrevidiert
-
-A 2009, 517, 1288
-
-01.04.2009
-
-01.08.2009
-
-Art. 17
-
-totalrevidiert
-
-A 2009, 517, 1288
-
-27.05.2009
-
-01.09.2009
-
-Art. 8 Abs. 1
-
-geändert
-
-A 2009, 919, 1524
-
-27.05.2009
-
-01.09.2009
-
-Art. 36 Abs. 2
-
-geändert
-
-A 2009, 919, 1524
-
-27.05.2009
-
-01.09.2009
-
-Art. 74 Abs. 2
-
-geändert
-
-A 2009, 919, 1524
-
-27.05.2009
-
-01.09.2009
-
-Art. 74 Abs. 3
-
-geändert
-
-A 2009, 919, 1524
-
-27.05.2009
-
-01.09.2009
-
-Art. 76
-
-totalrevidiert
-
-A 2009, 919, 1524
-
-27.05.2009
-
-01.09.2009
-
-Art. 77 Abs. 2
-
-geändert
-
-A 2009, 919, 1524
-
-27.05.2009
-
-01.09.2009
-
-Art. 77 Abs. 3
-
-geändert
-
-A 2009, 919, 1524
-
-27.05.2009
-
-01.09.2009
-
-Art. 81 Abs. 2
-
-geändert
-
-A 2009, 919, 1524
-
-27.05.2009
-
-01.09.2009
-
-Art. 82
-
-totalrevidiert
-
-A 2009, 919, 1524
-
-27.05.2009
-
-01.09.2009
-
-Art. 85 Abs. 2
-
-geändert
-
-A 2009, 919, 1524
-
-27.05.2009
-
-01.09.2009
-
-Art. 96 Abs. 1
-
-geändert
-
-A 2009, 919, 1524
-
-62
-
-171.1
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-27.05.2009
-
-01.09.2009
-
-Art. 114 Abs. 1, 2.
-
-geändert
-
-A 2009, 919, 1524
-
-27.05.2009
-
-01.09.2009
-
-Art. 116 Abs. 3, 3.
-
-geändert
-
-A 2009, 919, 1524
-
-27.05.2009
-
-01.09.2009
-
-Art. 121 Abs. 1
-
-geändert
-
-A 2009, 919, 1524
-
-27.05.2009
-
-01.09.2009
-
-Art. 121 Abs. 1
-
-geändert
-
-A 2009, 919, 1524
-
-27.05.2009
-
-01.09.2009
-
-Art. 127 Abs. 1
-
-geändert
-
-A 2009, 919, 1524
-
-27.05.2009
-
-01.09.2009
-
-Art. 231
-
-aufgehoben
-
-A 2009, 919, 1524
-
-21.10.2009
-
-01.01.2010
-
-Art. 105
-
-totalrevidiert
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 174
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 175
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 176
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 177
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 178
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 179
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 180
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 181
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 182
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 183
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 184
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 185
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 186
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 187
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 188
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 189
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 190
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 191
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 192
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 193
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 194
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 195
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 196
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 197
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 198
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 199
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 200
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 201
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-21.10.2009
-
-01.01.2010
-
-Art. 202
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-09.06.2010
-
-01.01.2011
-
-Ingress
-
-geändert
-
-A 2010, 1031, 1575
-
-09.06.2010
-
-01.01.2011
-
-Art. 134 Abs. 1, 1.
-
-geändert
-
-A 2010, 1031, 1575
-
-63
-
-171.1
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-26.09.2012
-
-01.01.2013
-
-Art. 21 Abs. 1
-
-geändert
-
-A 2012, 1467, 1915
-
-26.09.2012
-
-01.01.2013
-
-Art. 73
-
-aufgehoben
-
-A 2012, 1467, 1915
-
-26.09.2012
-
-01.01.2013
-
-Art. 99
-
-aufgehoben
-
-A 2012, 1467, 1915
-
-26.09.2012
-
-01.01.2013
-
-Art. 111 Abs. 3
-
-aufgehoben
-
-A 2012, 1467, 1915
-
-26.09.2012
-
-01.01.2013
-
-Art. 138 Abs. 1
-
-aufgehoben
-
-A 2012, 1467, 1915
-
-26.09.2012
-
-01.01.2013
-
-Art. 161 Abs. 2, 6.
-
-geändert
-
-A 2012, 1467, 1915
-
-26.09.2012
-
-01.01.2013
-
-Art. 168
-
-totalrevidiert
-
-A 2012, 1467, 1915
-
-26.09.2012
-
-01.01.2013
-
-Art. 169
-
-totalrevidiert
-
-A 2012, 1467, 1915
-
-26.09.2012
-
-01.01.2013
-
-Art. 170
-
-totalrevidiert
-
-A 2012, 1467, 1915
-
-26.09.2012
-
-01.01.2013
-
-Art. 171
-
-totalrevidiert
-
-A 2012, 1467, 1915
-
-26.09.2012
-
-01.01.2013
-
-Art. 172
-
-totalrevidiert
-
-A 2012, 1467, 1915
-
-26.09.2012
-
-01.01.2013
-
-Art. 173
-
-totalrevidiert
-
-A 2012, 1467, 1915
-
-26.09.2012
-
-01.01.2013
-
-Art. 237
-
-totalrevidiert
-
-A 2012, 1467, 1915
-
-21.05.2014
-
-01.01.2015
-
-Art. 46 Abs. 3
-
-geändert
-
-A 2014, 874, 2227, 2228
-
-21.05.2014
-
-01.01.2015
-
-Art. 50 Abs. 2
-
-geändert
-
-A 2014, 874, 2227, 2228
-
-27.05.2015
-
-01.01.2016
-
-Art. 148 Abs. 4
-
-geändert
-
-A 2015, 881, 1338
-
-27.05.2015
-
-01.01.2016
-
-Art. 212
-
-totalrevidiert
-
-A 2015, 881, 1338
-
-27.05.2015
-
-01.01.2016
-
-Art. 213
-
-aufgehoben
-
-A 2015, 881, 1338
-
-27.05.2015
-
-01.01.2016
-
-Art. 214
-
-aufgehoben
-
-A 2015, 881, 1338
-
-27.05.2015
-
-01.01.2016
-
-Art. 215
-
-aufgehoben
-
-A 2015, 881, 1338
-
-27.05.2015
-
-01.01.2016
-
-Art. 216
-
-aufgehoben
-
-A 2015, 881, 1338
-
-27.05.2015
-
-01.01.2016
-
-Art. 217
-
-aufgehoben
-
-A 2015, 881, 1338
-
-27.05.2015
-
-01.01.2016
-
-Art. 218
-
-aufgehoben
-
-A 2015, 881, 1338
-
-27.05.2015
-
-01.01.2016
-
-Art. 219
-
-totalrevidiert
-
-A 2015, 881, 1338
-
-27.05.2015
-
-01.01.2016
-
-Art. 220
-
-totalrevidiert
-
-A 2015, 881, 1338
-
-27.05.2015
-
-01.01.2016
-
-Art. 221
-
-totalrevidiert
-
-A 2015, 881, 1338
-
-27.05.2015
-
-01.01.2016
-
-Art. 222
-
-totalrevidiert
-
-A 2015, 881, 1338
-
-27.05.2015
-
-01.01.2016
-
-Art. 224
-
-aufgehoben
-
-A 2015, 881, 1338
-
-12.04.2017
-
-01.08.2017
-
-Art. 23
-
-totalrevidiert
-
-A 2017, 593, 1263
-
-12.04.2017
-
-01.08.2017
-
-Art. 24
-
-totalrevidiert
-
-A 2017, 593, 1263
-
-12.04.2017
-
-01.08.2017
-
-Art. 26
-
-totalrevidiert
-
-A 2017, 593, 1263
-
-12.04.2017
-
-01.08.2017
-
-Art. 28
-
-totalrevidiert
-
-A 2017, 593, 1263
-
-12.04.2017
-
-01.08.2017
-
-Art. 84 Abs. 2
-
-geändert
-
-A 2017, 593, 1263
-
-28.06.2017
-
-01.01.2018
-
-Art. 81 Abs. 1
-
-geändert
-
-A 2017 1159, 1612
-
-64
-
-171.1
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-28.04.1974
-
-28.04.1974
-
-Erstfassung
-
-A 1974, 776
-
-Ingress
-
-09.06.2010
-
-01.01.2011
-
-geändert
-
-A 2010, 1031, 1575
-
-Art. 8 Abs. 1
-
-27.05.2009
-
-01.09.2009
-
-geändert
-
-A 2009, 919, 1524
-
-Art. 15 Abs. 1
-
-25.10.2006
-
-01.01.2007
-
-geändert
-
-A 2006, 1705, A 2007, 5
-
-Art. 16
-
-01.04.2009
-
-01.08.2009
-
-totalrevidiert
-
-A 2009, 517, 1288
-
-Art. 17
-
-01.04.2009
-
-01.08.2009
-
-totalrevidiert
-
-A 2009, 517, 1288
-
-Art. 21 Abs. 1
-
-26.09.2012
-
-01.01.2013
-
-geändert
-
-A 2012, 1467, 1915
-
-Art. 22 Abs. 1, 3.
-
-25.10.2006
-
-01.01.2007
-
-geändert
-
-A 2006, 1705, A 2007, 5
-
-Art. 23
-
-12.04.2017
-
-01.08.2017
-
-totalrevidiert
-
-A 2017, 593, 1263
-
-Art. 24
-
-12.04.2017
-
-01.08.2017
-
-totalrevidiert
-
-A 2017, 593, 1263
-
-Art. 26
-
-12.04.2017
-
-01.08.2017
-
-totalrevidiert
-
-A 2017, 593, 1263
-
-Art. 28
-
-12.04.2017
-
-01.08.2017
-
-totalrevidiert
-
-A 2017, 593, 1263
-
-Art. 31
-
-17.12.2008
-
-01.05.2009
-
-totalrevidiert
-
-A 2008, 2545, A 2009, 355
-
-Art. 36 Abs. 1
-
-24.04.1988
-
-01.07.1988
-
-geändert
-
-A 1988, 874
-
-Art. 36 Abs. 2
-
-27.05.2009
-
-01.09.2009
-
-geändert
-
-A 2009, 919, 1524
-
-Art. 37 Abs. 2
-
-28.04.1996
-
-01.10.1996
-
-geändert
-
-A 1996, 569
-
-Art. 38 Abs. 1
-
-28.04.1996
-
-01.10.1996
-
-geändert
-
-A 1996, 569
-
-Art. 39 Abs. 2
-
-28.04.1996
-
-01.10.1996
-
-geändert
-
-A 1996, 569
-
-Art. 46 Abs. 3
-
-21.05.2014
-
-01.01.2015
-
-geändert
-
-A 2014, 874, 2227, 2228
-
-Art. 50 Abs. 2
-
-21.05.2014
-
-01.01.2015
-
-geändert
-
-A 2014, 874, 2227, 2228
-
-Art. 73
-
-26.09.2012
-
-01.01.2013
-
-aufgehoben
-
-A 2012, 1467, 1915
-
-Art. 74 Abs. 2
-
-27.05.2009
-
-01.09.2009
-
-geändert
-
-A 2009, 919, 1524
-
-Art. 74 Abs. 3
-
-27.05.2009
-
-01.09.2009
-
-geändert
-
-A 2009, 919, 1524
-
-Art. 75
-
-26.04.1981
-
-26.04.1981
-
-totalrevidiert
-
-A 1981, 531
-
-Art. 75 Abs. 2
-
-24.04.1988
-
-24.04.1988
-
-geändert
-
-A 1988, 872
-
-Art. 76
-
-27.05.2009
-
-01.09.2009
-
-totalrevidiert
-
-A 2009, 919, 1524
-
-Art. 77 Abs. 2
-
-27.05.2009
-
-01.09.2009
-
-geändert
-
-A 2009, 919, 1524
-
-Art. 77 Abs. 3
-
-27.05.2009
-
-01.09.2009
-
-geändert
-
-A 2009, 919, 1524
-
-Art. 77 Abs. 4
-
-26.04.1981
-
-26.04.1981
-
-geändert
-
-A 1981, 531
-
-Art. 81 Abs. 1
-
-28.06.2017
-
-01.01.2018
-
-geändert
-
-A 2017 1159, 1612
-
-Art. 81 Abs. 2
-
-27.05.2009
-
-01.09.2009
-
-geändert
-
-A 2009, 919, 1524
-
-Art. 82
-
-27.05.2009
-
-01.09.2009
-
-totalrevidiert
-
-A 2009, 919, 1524
-
-Art. 84 Abs. 2
-
-12.04.2017
-
-01.08.2017
-
-geändert
-
-A 2017, 593, 1263
-
-Art. 85 Abs. 2
-
-27.05.2009
-
-01.09.2009
-
-geändert
-
-A 2009, 919, 1524
-
-Art. 89
-
-25.10.2006
-
-01.01.2007
-
-aufgehoben
-
-A 2006, 1705, A 2007, 5
-
-65
-
-171.1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Art. 96 Abs. 1
-
-27.05.2009
-
-01.09.2009
-
-geändert
-
-A 2009, 919, 1524
-
-Art. 99
-
-26.09.2012
-
-01.01.2013
-
-aufgehoben
-
-A 2012, 1467, 1915
-
-Art. 105
-
-21.10.2009
-
-01.01.2010
-
-totalrevidiert
-
-A 2009, 1853, A 2010, 71
-
-Art. 111
-
-03.06.1998
-
-01.01.1999
-
-totalrevidiert
-
-A 1998, 981, 1530
-
-Art. 111 Abs. 3
-
-26.09.2012
-
-01.01.2013
-
-aufgehoben
-
-A 2012, 1467, 1915
-
-Art. 112
-
-03.06.1998
-
-01.01.1999
-
-totalrevidiert
-
-A 1998, 981, 1530
-
-Art. 112
-
-25.06.2008
-
-01.01.2009
-
-totalrevidiert
-
-A 2008, 1369, 1845
-
-Art. 112a
-
-25.06.2008
-
-01.01.2009
-
-eingefügt
-
-A 2008, 1369, 1845
-
-Art. 114 Abs. 1, 2.
-
-27.05.2009
-
-01.09.2009
-
-geändert
-
-A 2009, 919, 1524
-
-Art. 116 Abs. 3, 3.
-
-27.05.2009
-
-01.09.2009
-
-geändert
-
-A 2009, 919, 1524
-
-Art. 121 Abs. 1
-
-27.05.2009
-
-01.09.2009
-
-geändert
-
-A 2009, 919, 1524
-
-Art. 121 Abs. 1
-
-27.05.2009
-
-01.09.2009
-
-geändert
-
-A 2009, 919, 1524
-
-Art. 127 Abs. 1
-
-27.05.2009
-
-01.09.2009
-
-geändert
-
-A 2009, 919, 1524
-
-Art. 134 Abs. 1, 1.
-
-09.06.2010
-
-01.01.2011
-
-geändert
-
-A 2010, 1031, 1575
-
-Art. 138 Abs. 1
-
-26.09.2012
-
-01.01.2013
-
-aufgehoben
-
-A 2012, 1467, 1915
-
-Art. 148 Abs. 4
-
-27.05.2015
-
-01.01.2016
-
-geändert
-
-A 2015, 881, 1338
-
-Art. 151
-
-26.04.1992
-
-01.01.1993
-
-totalrevidiert
-
-A 1992, 665
-
-Art. 161 Abs. 2, 6.
-
-26.09.2012
-
-01.01.2013
-
-geändert
-
-A 2012, 1467, 1915
-
-Art. 168
-
-26.09.2012
-
-01.01.2013
-
-totalrevidiert
-
-A 2012, 1467, 1915
-
-Art. 169
-
-26.09.2012
-
-01.01.2013
-
-totalrevidiert
-
-A 2012, 1467, 1915
-
-Art. 170
-
-26.09.2012
-
-01.01.2013
-
-totalrevidiert
-
-A 2012, 1467, 1915
-
-Art. 171
-
-26.09.2012
-
-01.01.2013
-
-totalrevidiert
-
-A 2012, 1467, 1915
-
-Art. 172
-
-26.09.2012
-
-01.01.2013
-
-totalrevidiert
-
-A 2012, 1467, 1915
-
-Art. 173
-
-26.09.2012
-
-01.01.2013
-
-totalrevidiert
-
-A 2012, 1467, 1915
-
-Art. 174
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 175
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 176
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 177
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 178
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 179
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 180
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 181
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 182
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 183
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 184
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 185
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 186
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 187
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-66
-
-171.1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Art. 188
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 189
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 190
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 191
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 192
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 193
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 194
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 195
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 196
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 197
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 198
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 199
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 200
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 201
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 202
-
-21.10.2009
-
-01.01.2010
-
-aufgehoben
-
-A 2009, 1853, A 2010, 71
-
-Art. 204
-
-26.04.1992
-
-26.04.1992
-
-totalrevidiert
-
-A 1992, 683
-
-Art. 204 Abs. 1, 1.
-
-26.01.2005
-
-01.09.2005
-
-geändert
-
-A 2005, 153, 1258
-
-Art. 206
-
-26.04.1992
-
-01.01.1993
-
-totalrevidiert
-
-A 1992, 665
-
-Art. 212
-
-27.05.2015
-
-01.01.2016
-
-totalrevidiert
-
-A 2015, 881, 1338
-
-Art. 213
-
-27.05.2015
-
-01.01.2016
-
-aufgehoben
-
-A 2015, 881, 1338
-
-Art. 214
-
-27.05.2015
-
-01.01.2016
-
-aufgehoben
-
-A 2015, 881, 1338
-
-Art. 215
-
-27.05.2015
-
-01.01.2016
-
-aufgehoben
-
-A 2015, 881, 1338
-
-Art. 216
-
-27.05.2015
-
-01.01.2016
-
-aufgehoben
-
-A 2015, 881, 1338
-
-Art. 217
-
-27.05.2015
-
-01.01.2016
-
-aufgehoben
-
-A 2015, 881, 1338
-
-Art. 218
-
-27.05.2015
-
-01.01.2016
-
-aufgehoben
-
-A 2015, 881, 1338
-
-Art. 219
-
-27.05.2015
-
-01.01.2016
-
-totalrevidiert
-
-A 2015, 881, 1338
-
-Art. 220
-
-27.05.2015
-
-01.01.2016
-
-totalrevidiert
-
-A 2015, 881, 1338
-
-Art. 221
-
-27.05.2015
-
-01.01.2016
-
-totalrevidiert
-
-A 2015, 881, 1338
-
-Art. 222
-
-27.05.2015
-
-01.01.2016
-
-totalrevidiert
-
-A 2015, 881, 1338
-
-Art. 223
-
-25.10.2006
-
-01.01.2007
-
-aufgehoben
-
-A 2006, 1705, A 2007, 5
-
-Art. 224
-
-27.05.2015
-
-01.01.2016
-
-aufgehoben
-
-A 2015, 881, 1338
-
-Art. 225 Abs. 1
-
-25.10.2006
-
-01.01.2007
-
-geändert
-
-A 2006, 1705, A 2007, 5
-
-Art. 231
-
-27.05.2009
-
-01.09.2009
-
-aufgehoben
-
-A 2009, 919, 1524
-
-Art. 237
-
-26.09.2012
-
-01.01.2013
-
-totalrevidiert
-
-A 2012, 1467, 1915
-
-67
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 28.04.1974 | 28.04.1974 | Erlass | Erstfassung | A 1974, 776 |
+| 26.04.1981 | 26.04.1981 | Art. 75 | totalrevidiert | A 1981, 531 |
+| 26.04.1981 | 26.04.1981 | Art. 77 Abs. 4 | geändert | A 1981, 531 |
+| 24.04.1988 | 24.04.1988 | Art. 75 Abs. 2 | geändert | A 1988, 872 |
+| 24.04.1988 | 01.07.1988 | Art. 36 Abs. 1 | geändert | A 1988, 874 |
+| 26.04.1992 | 01.01.1993 | Art. 151 | totalrevidiert | A 1992, 665 |
+| 26.04.1992 | 01.01.1993 | Art. 206 | totalrevidiert | A 1992, 665 |
+| 26.04.1992 | 26.04.1992 | Art. 204 | totalrevidiert | A 1992, 683 |
+| 28.04.1996 | 01.10.1996 | Art. 37 Abs. 2 | geändert | A 1996, 569 |
+| 28.04.1996 | 01.10.1996 | Art. 38 Abs. 1 | geändert | A 1996, 569 |
+| 28.04.1996 | 01.10.1996 | Art. 39 Abs. 2 | geändert | A 1996, 569 |
+| 03.06.1998 | 01.01.1999 | Art. 111 | totalrevidiert | A 1998, 981, 1530 |
+| 03.06.1998 | 01.01.1999 | Art. 112 | totalrevidiert | A 1998, 981, 1530 |
+| 26.01.2005 | 01.09.2005 | Art. 204 Abs. 1, 1. | geändert | A 2005, 153, 1258 |
+| 25.10.2006 | 01.01.2007 | Art. 15 Abs. 1 | geändert | A 2006, 1705, A 2007, 5 |
+| 25.10.2006 | 01.01.2007 | Art. 22 Abs. 1, 3. | geändert | A 2006, 1705, A 2007, 5 |
+| 25.10.2006 | 01.01.2007 | Art. 89 | aufgehoben | A 2006, 1705, A 2007, 5 |
+| 25.10.2006 | 01.01.2007 | Art. 223 | aufgehoben | A 2006, 1705, A 2007, 5 |
+| 25.10.2006 | 01.01.2007 | Art. 225 Abs. 1 | geändert | A 2006, 1705, A 2007, 5 |
+| 25.06.2008 | 01.01.2009 | Art. 112 | totalrevidiert | A 2008, 1369, 1845 |
+| 25.06.2008 | 01.01.2009 | Art. 112a | eingefügt | A 2008, 1369, 1845 |
+| 17.12.2008 | 01.05.2009 | Art. 31 | totalrevidiert | A 2008, 2545, A 2009, 355 |
+| 01.04.2009 | 01.08.2009 | Art. 16 | totalrevidiert | A 2009, 517, 1288 |
+| 01.04.2009 | 01.08.2009 | Art. 17 | totalrevidiert | A 2009, 517, 1288 |
+| 27.05.2009 | 01.09.2009 | Art. 8 Abs. 1 | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 36 Abs. 2 | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 74 Abs. 2 | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 74 Abs. 3 | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 76 | totalrevidiert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 77 Abs. 2 | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 77 Abs. 3 | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 81 Abs. 2 | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 82 | totalrevidiert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 85 Abs. 2 | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 96 Abs. 1 | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 114 Abs. 1, 2. | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 116 Abs. 3, 3. | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 121 Abs. 1 | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 121 Abs. 1 | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 127 Abs. 1 | geändert | A 2009, 919, 1524 |
+| 27.05.2009 | 01.09.2009 | Art. 231 | aufgehoben | A 2009, 919, 1524 |
+| 21.10.2009 | 01.01.2010 | Art. 105 | totalrevidiert | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 174 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 175 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 176 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 177 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 178 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 179 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 180 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 181 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 182 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 183 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 184 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 185 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 186 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 187 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 188 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 189 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 190 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 191 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 192 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 193 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 194 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 195 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 196 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 197 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 198 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 199 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 200 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 201 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 21.10.2009 | 01.01.2010 | Art. 202 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| 09.06.2010 | 01.01.2011 | Ingress | geändert | A 2010, 1031, 1575 |
+| 09.06.2010 | 01.01.2011 | Art. 134 Abs. 1, 1. | geändert | A 2010, 1031, 1575 |
+| 26.09.2012 | 01.01.2013 | Art. 21 Abs. 1 | geändert | A 2012, 1467, 1915 |
+| 26.09.2012 | 01.01.2013 | Art. 73 | aufgehoben | A 2012, 1467, 1915 |
+| 26.09.2012 | 01.01.2013 | Art. 99 | aufgehoben | A 2012, 1467, 1915 |
+| 26.09.2012 | 01.01.2013 | Art. 111 Abs. 3 | aufgehoben | A 2012, 1467, 1915 |
+| 26.09.2012 | 01.01.2013 | Art. 138 Abs. 1 | aufgehoben | A 2012, 1467, 1915 |
+| 26.09.2012 | 01.01.2013 | Art. 161 Abs. 2, 6. | geändert | A 2012, 1467, 1915 |
+| 26.09.2012 | 01.01.2013 | Art. 168 | totalrevidiert | A 2012, 1467, 1915 |
+| 26.09.2012 | 01.01.2013 | Art. 169 | totalrevidiert | A 2012, 1467, 1915 |
+| 26.09.2012 | 01.01.2013 | Art. 170 | totalrevidiert | A 2012, 1467, 1915 |
+| 26.09.2012 | 01.01.2013 | Art. 171 | totalrevidiert | A 2012, 1467, 1915 |
+| 26.09.2012 | 01.01.2013 | Art. 172 | totalrevidiert | A 2012, 1467, 1915 |
+| 26.09.2012 | 01.01.2013 | Art. 173 | totalrevidiert | A 2012, 1467, 1915 |
+| 26.09.2012 | 01.01.2013 | Art. 237 | totalrevidiert | A 2012, 1467, 1915 |
+| 21.05.2014 | 01.01.2015 | Art. 46 Abs. 3 | geändert | A 2014, 874, 2227, 2228 |
+| 21.05.2014 | 01.01.2015 | Art. 50 Abs. 2 | geändert | A 2014, 874, 2227, 2228 |
+| 27.05.2015 | 01.01.2016 | Art. 148 Abs. 4 | geändert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 212 | totalrevidiert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 213 | aufgehoben | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 214 | aufgehoben | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 215 | aufgehoben | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 216 | aufgehoben | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 217 | aufgehoben | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 218 | aufgehoben | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 219 | totalrevidiert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 220 | totalrevidiert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 221 | totalrevidiert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 222 | totalrevidiert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 224 | aufgehoben | A 2015, 881, 1338 |
+| 12.04.2017 | 01.08.2017 | Art. 23 | totalrevidiert | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 24 | totalrevidiert | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 26 | totalrevidiert | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 28 | totalrevidiert | A 2017, 593, 1263 |
+| 12.04.2017 | 01.08.2017 | Art. 84 Abs. 2 | geändert | A 2017, 593, 1263 |
+| 28.06.2017 | 01.01.2018 | Art. 81 Abs. 1 | geändert | A 2017 1159, 1612 |
+| 23.10.2024 | 01.01.2026 | Art. 6 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 6 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 6 Abs. 3 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 8 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 8 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 9 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 12 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 12 Abs. 3 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 12 Abs. 4 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 13 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 13 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 14 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 14 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 14 Abs. 2 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 14 Abs. 3 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 15 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 15 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 17 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 17 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 17 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 17a | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 19 Abs. 1, 3. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 19 Abs. 1, 4. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 19 Abs. 1, 5. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 20 Abs. 1, 4. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 20 Abs. 1, 5. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 20 Abs. 1, 6. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 22 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 23 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 24 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 25 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 25 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 26 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 26 Abs. 2a | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 26 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 27 Abs. 1, 1. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 27 Abs. 1, 2. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 27 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 28 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 29 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 30 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Titel 2.2.1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 32 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 33 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 34 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 34 Abs. 2 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 34 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 35 Abs. 1, 1. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 35 Abs. 1, 5. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 35 Abs. 1, 7. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 35 Abs. 1, 8. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 35 Abs. 1, 10. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 35 Abs. 1, 11. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 35 Abs. 1, 12. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 36 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 38 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 39 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 39 Abs. 1a | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 40 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 40 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 42 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 42 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 42 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 43 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 43 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 44 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 44 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 44 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 45 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 46 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 46 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 47 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 47 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 47 Abs. 3 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 48 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 48 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 49 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 49 Abs. 1, 1. | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 49 Abs. 1, 2. | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 49 Abs. 3 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 50 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 50 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 50 Abs. 1a | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 51 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 51 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 51 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 51 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 51 Abs. 4 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 52a | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 53 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 53 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 54 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 54 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 54 Abs. 2 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 55 Abs. 3 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 57 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 58 Abs. 2 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 59 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 60 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 60 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 60 Abs. 2, 1. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 60 Abs. 2, 2. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 60 Abs. 3 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 62 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 62 Abs. 2 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 63 Abs. 3 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 64 Abs. 1, 1. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 65 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 65 Abs. 1, 3. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 66 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 69 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 69 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 70 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 71 Abs. 2 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 74 Abs. 2a | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 75 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 75 Abs. 1, 1. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 75 Abs. 1, 2. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 75 Abs. 1a | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 75 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 77 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 77 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 77 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 77 Abs. 4 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 78 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 79 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 79 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 80 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 80 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 80 Abs. 2 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 81 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 82 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Titel 2.2.2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 84 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 84 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 86 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 86 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 86 Abs. 2a | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 87 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 87 Abs. 1, 1. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 87 Abs. 1, 2. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 87 Abs. 1, 3. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 88 Abs. 2, 3. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 88 Abs. 2, 11. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 88 Abs. 2, 13. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 90 Abs. 2 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 90 Abs. 3 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 91 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 91 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 93 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 94 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 95 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 96 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 97 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 98 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Titel 2.1.3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 100 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 100 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 100 Abs. 1, 1. | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 100 Abs. 1, 2. | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 100 Abs. 1, 3. | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 101 Abs. 1 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 101 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 101 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 102 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 103 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 103 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 103 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 103 Abs. 4 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Titel 2.1.4 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 104 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 105 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 107 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 107 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 108 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 109 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Titel 2.1.5 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 110 Abs. 2 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 110 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 111 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 111 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 111 Abs. 1a | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 111 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 111 Abs. 2, 3. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 112 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 112 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 112 Abs. 2 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 112a Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 133 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 133 Abs. 1, 1. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 133 Abs. 1, 2. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 155 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 155 Abs. 2 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 156 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 160 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 160 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 160 Abs. 3 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 161 Abs. 2, 1. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 161 Abs. 2, 2. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 161 Abs. 2, 3. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 161 Abs. 2, 4. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 161 Abs. 2, 8. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 161 Abs. 2, 11. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 161 Abs. 2, 12. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 162 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 162 Abs. 2, 1. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 162 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 163 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 163 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 165 Abs. 1, 6. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 165 Abs. 1, 7. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 165 Abs. 1, 8. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 165 Abs. 1, 9. | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 167 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 171 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 203 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 204 Abs. 1, 1., c) | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 204 Abs. 1, 3. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 204 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 204 Abs. 4 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 207 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 207 Abs. 4 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 208 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 209 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 209 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 210 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 211 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 211 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 212 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 212 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 220 | Titel geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 220 Abs. 1, 2. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 220 Abs. 1, 2a. | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 221 Abs. 1, 1. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 221 Abs. 1, 1a. | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 221 Abs. 1, 2a. | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 221 Abs. 1, 3. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 222 Abs. 1a | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 225a | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 232a | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 232b | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 232c | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 232d | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 232e | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Titel A1 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. A1-1 | aufgehoben | 2025-052 |
+| 27.08.2025 | 01.01.2026 | Art. 35 Abs. 2, 1. | aufgehoben | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 81 Abs. 1 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 134 Abs. 1, 15. | aufgehoben | 2025-049 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.04.1974 | 28.04.1974 | Erstfassung | A 1974, 776 |
+| Ingress | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
+| Art. 6 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 6 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 6 Abs. 3 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 8 Abs. 1 | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 8 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 8 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 9 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 12 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 12 Abs. 3 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 12 Abs. 4 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 13 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 13 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 14 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 14 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 14 Abs. 2 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 14 Abs. 3 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 15 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 15 Abs. 1 | 25.10.2006 | 01.01.2007 | geändert | A 2006, 1705, A 2007, 5 |
+| Art. 15 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 16 | 01.04.2009 | 01.08.2009 | totalrevidiert | A 2009, 517, 1288 |
+| Art. 17 | 01.04.2009 | 01.08.2009 | totalrevidiert | A 2009, 517, 1288 |
+| Art. 17 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 17 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 17 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 17a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 19 Abs. 1, 3. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 19 Abs. 1, 4. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 19 Abs. 1, 5. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 20 Abs. 1, 4. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 20 Abs. 1, 5. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 20 Abs. 1, 6. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 21 Abs. 1 | 26.09.2012 | 01.01.2013 | geändert | A 2012, 1467, 1915 |
+| Art. 22 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 22 Abs. 1, 3. | 25.10.2006 | 01.01.2007 | geändert | A 2006, 1705, A 2007, 5 |
+| Art. 23 | 12.04.2017 | 01.08.2017 | totalrevidiert | A 2017, 593, 1263 |
+| Art. 23 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 24 | 12.04.2017 | 01.08.2017 | totalrevidiert | A 2017, 593, 1263 |
+| Art. 24 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 25 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 25 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 26 | 12.04.2017 | 01.08.2017 | totalrevidiert | A 2017, 593, 1263 |
+| Art. 26 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 26 Abs. 2a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 26 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 27 Abs. 1, 1. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 27 Abs. 1, 2. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 27 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 28 | 12.04.2017 | 01.08.2017 | totalrevidiert | A 2017, 593, 1263 |
+| Art. 28 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 29 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 30 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 31 | 17.12.2008 | 01.05.2009 | totalrevidiert | A 2008, 2545, A 2009, 355 |
+| Titel 2.2.1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 32 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 33 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 34 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 34 Abs. 2 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 34 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 35 Abs. 1, 1. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 35 Abs. 1, 5. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 35 Abs. 1, 7. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 35 Abs. 1, 8. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 35 Abs. 1, 10. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 35 Abs. 1, 11. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 35 Abs. 1, 12. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 35 Abs. 2, 1. | 27.08.2025 | 01.01.2026 | aufgehoben | 2025-049 |
+| Art. 36 Abs. 1 | 24.04.1988 | 01.07.1988 | geändert | A 1988, 874 |
+| Art. 36 Abs. 2 | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 36 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 37 Abs. 2 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
+| Art. 38 Abs. 1 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
+| Art. 38 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 39 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 39 Abs. 1a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 39 Abs. 2 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
+| Art. 40 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 40 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 42 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 42 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 42 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 43 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 43 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 44 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 44 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 44 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 45 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 46 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 46 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 46 Abs. 3 | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
+| Art. 47 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 47 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 47 Abs. 3 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 48 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 48 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 49 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 49 Abs. 1, 1. | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 49 Abs. 1, 2. | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 49 Abs. 3 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 50 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 50 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 50 Abs. 1a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 50 Abs. 2 | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
+| Art. 51 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 51 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 51 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 51 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 51 Abs. 4 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 52a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 53 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 53 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 54 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 54 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 54 Abs. 2 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 55 Abs. 3 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 57 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 58 Abs. 2 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 59 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 60 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 60 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 60 Abs. 2, 1. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 60 Abs. 2, 2. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 60 Abs. 3 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 62 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 62 Abs. 2 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 63 Abs. 3 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 64 Abs. 1, 1. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 65 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 65 Abs. 1, 3. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 66 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 69 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 69 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 70 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 71 Abs. 2 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 73 | 26.09.2012 | 01.01.2013 | aufgehoben | A 2012, 1467, 1915 |
+| Art. 74 Abs. 2 | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 74 Abs. 2a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 74 Abs. 3 | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 75 | 26.04.1981 | 26.04.1981 | totalrevidiert | A 1981, 531 |
+| Art. 75 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 75 Abs. 1, 1. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 75 Abs. 1, 2. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 75 Abs. 1a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 75 Abs. 2 | 24.04.1988 | 24.04.1988 | geändert | A 1988, 872 |
+| Art. 75 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 76 | 27.05.2009 | 01.09.2009 | totalrevidiert | A 2009, 919, 1524 |
+| Art. 77 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 77 Abs. 2 | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 77 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 77 Abs. 3 | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 77 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 77 Abs. 4 | 26.04.1981 | 26.04.1981 | geändert | A 1981, 531 |
+| Art. 77 Abs. 4 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 78 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 79 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 79 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 80 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 80 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 80 Abs. 2 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 81 Abs. 1 | 28.06.2017 | 01.01.2018 | geändert | A 2017 1159, 1612 |
+| Art. 81 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
+| Art. 81 Abs. 2 | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 81 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 82 | 27.05.2009 | 01.09.2009 | totalrevidiert | A 2009, 919, 1524 |
+| Art. 82 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Titel 2.2.2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 84 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 84 Abs. 2 | 12.04.2017 | 01.08.2017 | geändert | A 2017, 593, 1263 |
+| Art. 84 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 85 Abs. 2 | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 86 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 86 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 86 Abs. 2a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 87 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 87 Abs. 1, 1. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 87 Abs. 1, 2. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 87 Abs. 1, 3. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 88 Abs. 2, 3. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 88 Abs. 2, 11. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 88 Abs. 2, 13. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 89 | 25.10.2006 | 01.01.2007 | aufgehoben | A 2006, 1705, A 2007, 5 |
+| Art. 90 Abs. 2 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 90 Abs. 3 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 91 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 91 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 93 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 94 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 95 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 96 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 96 Abs. 1 | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 97 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 98 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 99 | 26.09.2012 | 01.01.2013 | aufgehoben | A 2012, 1467, 1915 |
+| Titel 2.1.3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 100 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 100 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 100 Abs. 1, 1. | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 100 Abs. 1, 2. | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 100 Abs. 1, 3. | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 101 Abs. 1 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 101 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 101 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 102 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 103 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 103 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 103 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 103 Abs. 4 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Titel 2.1.4 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 104 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 105 | 21.10.2009 | 01.01.2010 | totalrevidiert | A 2009, 1853, A 2010, 71 |
+| Art. 105 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 107 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 107 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 108 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 109 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Titel 2.1.5 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 110 Abs. 2 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 110 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 111 | 03.06.1998 | 01.01.1999 | totalrevidiert | A 1998, 981, 1530 |
+| Art. 111 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 111 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 111 Abs. 1a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 111 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 111 Abs. 2, 3. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 111 Abs. 3 | 26.09.2012 | 01.01.2013 | aufgehoben | A 2012, 1467, 1915 |
+| Art. 112 | 03.06.1998 | 01.01.1999 | totalrevidiert | A 1998, 981, 1530 |
+| Art. 112 | 25.06.2008 | 01.01.2009 | totalrevidiert | A 2008, 1369, 1845 |
+| Art. 112 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 112 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 112 Abs. 2 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 112a | 25.06.2008 | 01.01.2009 | eingefügt | A 2008, 1369, 1845 |
+| Art. 112a Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 114 Abs. 1, 2. | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 116 Abs. 3, 3. | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 121 Abs. 1 | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 121 Abs. 1 | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 127 Abs. 1 | 27.05.2009 | 01.09.2009 | geändert | A 2009, 919, 1524 |
+| Art. 133 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 133 Abs. 1, 1. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 133 Abs. 1, 2. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 134 Abs. 1, 1. | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1031, 1575 |
+| Art. 134 Abs. 1, 15. | 27.08.2025 | 01.01.2026 | aufgehoben | 2025-049 |
+| Art. 138 Abs. 1 | 26.09.2012 | 01.01.2013 | aufgehoben | A 2012, 1467, 1915 |
+| Art. 148 Abs. 4 | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
+| Art. 151 | 26.04.1992 | 01.01.1993 | totalrevidiert | A 1992, 665 |
+| Art. 155 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 155 Abs. 2 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 156 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 160 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 160 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 160 Abs. 3 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 161 Abs. 2, 1. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 161 Abs. 2, 2. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 161 Abs. 2, 3. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 161 Abs. 2, 4. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 161 Abs. 2, 6. | 26.09.2012 | 01.01.2013 | geändert | A 2012, 1467, 1915 |
+| Art. 161 Abs. 2, 8. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 161 Abs. 2, 11. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 161 Abs. 2, 12. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 162 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 162 Abs. 2, 1. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 162 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 163 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 163 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 165 Abs. 1, 6. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 165 Abs. 1, 7. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 165 Abs. 1, 8. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 165 Abs. 1, 9. | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 167 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 168 | 26.09.2012 | 01.01.2013 | totalrevidiert | A 2012, 1467, 1915 |
+| Art. 169 | 26.09.2012 | 01.01.2013 | totalrevidiert | A 2012, 1467, 1915 |
+| Art. 170 | 26.09.2012 | 01.01.2013 | totalrevidiert | A 2012, 1467, 1915 |
+| Art. 171 | 26.09.2012 | 01.01.2013 | totalrevidiert | A 2012, 1467, 1915 |
+| Art. 171 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 172 | 26.09.2012 | 01.01.2013 | totalrevidiert | A 2012, 1467, 1915 |
+| Art. 173 | 26.09.2012 | 01.01.2013 | totalrevidiert | A 2012, 1467, 1915 |
+| Art. 174 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 175 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 176 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 177 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 178 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 179 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 180 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 181 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 182 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 183 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 184 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 185 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 186 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 187 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 188 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 189 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 190 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 191 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 192 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 193 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 194 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 195 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 196 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 197 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 198 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 199 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 200 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 201 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 202 | 21.10.2009 | 01.01.2010 | aufgehoben | A 2009, 1853, A 2010, 71 |
+| Art. 203 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 204 | 26.04.1992 | 26.04.1992 | totalrevidiert | A 1992, 683 |
+| Art. 204 Abs. 1, 1. | 26.01.2005 | 01.09.2005 | geändert | A 2005, 153, 1258 |
+| Art. 204 Abs. 1, 1., c) | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 204 Abs. 1, 3. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 204 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 204 Abs. 4 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 206 | 26.04.1992 | 01.01.1993 | totalrevidiert | A 1992, 665 |
+| Art. 207 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 207 Abs. 4 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 208 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 209 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 209 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 210 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 211 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 211 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 212 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
+| Art. 212 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 212 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 213 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+| Art. 214 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+| Art. 215 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+| Art. 216 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+| Art. 217 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+| Art. 218 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+| Art. 219 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
+| Art. 220 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
+| Art. 220 | 23.10.2024 | 01.01.2026 | Titel geändert | 2025-052 |
+| Art. 220 Abs. 1, 2. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 220 Abs. 1, 2a. | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 221 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
+| Art. 221 Abs. 1, 1. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 221 Abs. 1, 1a. | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 221 Abs. 1, 2a. | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 221 Abs. 1, 3. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 222 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
+| Art. 222 Abs. 1a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 223 | 25.10.2006 | 01.01.2007 | aufgehoben | A 2006, 1705, A 2007, 5 |
+| Art. 224 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
+| Art. 225 Abs. 1 | 25.10.2006 | 01.01.2007 | geändert | A 2006, 1705, A 2007, 5 |
+| Art. 225a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 231 | 27.05.2009 | 01.09.2009 | aufgehoben | A 2009, 919, 1524 |
+| Art. 232a | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 232b | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 232c | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 232d | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 232e | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
+| Art. 237 | 26.09.2012 | 01.01.2013 | totalrevidiert | A 2012, 1467, 1915 |
+| Titel A1 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. A1-1 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+
+[^1]: NG 111
+[^2]: Formlose Aufhebung der Aufzählung gemäss Art. 21 Abs. 1 PuG
+[^3]: NG 111
+[^4]: NG 111
+[^5]: SR 311.0
+[^6]: NG 921.1
+[^7]: NG132.2
+[^8]: NG 323.1
+[^9]: NG 611.1
+[^10]: NG 611.1
+[^11]: NG 161.1
+[^12]: NG132.2
+[^13]: NG 132.1
+[^14]: NG132.2
+[^15]: NG152.1
+[^16]: NG265.1
+[^17]: NG 133.2
+[^18]: NG 161.1
+[^19]: NG 161.1
+[^20]: NG 171.2
+[^21]: NG152.1
+[^22]: Fassung gemäss Landsgemeindebeschluss vom 26. April 1992, A 1992, 683
+[^23]: NG 161.1
+[^24]: NG 161.1
+[^25]: NG 265.2
+[^26]: NG 151.11 (heute Landratsgesetz, NG 151.1, und Landratsreglement, NG 151.11)
+[^27]: NG 121.1
+[^28]: NG 151.1 (Organisationsgesetz ist aufgehoben)
+[^29]: NG 161.1
+[^30]: NG 165.1 (heute Personalgesetz)
+[^31]: Vom Bund genehmigt am 18. Dezember 1996
