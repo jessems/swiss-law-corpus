@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "2.3321"
 title: "Verordnung über die Organisation der Regierungs- und der Verwaltungstätigkeit"
 lang: "de"
-version: "2023-01-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.3321/versions/806/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.3321/versions/1103/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18158"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Organisation der Regierungs- und der Verwaltungstätigke
 
 (Organisationsverordnung)
 
-Vom 09.11.1982 (Stand 01.01.2023)
+Vom 09.11.1982 (Stand 01.01.2026)
 
 Der Landrat des Kantons Uri,
 
@@ -144,6 +144,22 @@ beschliesst:
 ###### Artikel 19 Ausstandspflicht
 
 <sup>1</sup> Mitglieder des Regierungsrates treten in den Ausstand, wenn das Gesetz über den Ausstand sie dazu verhält.
+
+###### Artikel 19a \* Offenlegung der Interessenbindungen
+
+<sup>1</sup> Die Ratsmitglieder unterrichten zu Beginn der Amtsdauer, bei Neueintritt und bei Veränderungen schriftlich die Standeskanzlei über die Interessenbindungen, die das Amt betreffen könnten.
+
+<sup>2</sup> Offenzulegen sind insbesondere:
+
+- a) Berufliche Tätigkeiten sowie Arbeitgeberin und Arbeitgeber
+- b) Tätigkeiten in Führungs- und Aufsichtsgremien von Unternehmungen, Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen Rechts
+- c) Mehrheitsbeteiligungen an juristischen Personen des Privatrechts
+- d) andauernde Leitungs- und Beratungsfunktionen in kommunalen, kantonalen, nationalen oder internationalen Organisationen, Interessengruppen, Verbänden und Vereinen sowie
+- e) andere politische Ämter
+
+<sup>3</sup> Die Standeskanzlei erstellt ein öffentliches Register über die Angaben der Ratsmitglieder. Sie veröffentlicht die Interessenbindungen im Internet.
+
+<sup>4</sup> Das Berufsgeheimnis im Sinne des Schweizerischen Strafgesetzbuchs[^1] bleibt vorbehalten.
 
 ###### Artikel 20 Ausschluss der Öffentlichkeit
 
@@ -275,15 +291,15 @@ beschliesst:
 
 <sup>1</sup> Die allgemeinen Geschäfte der Direktion werden durch deren Sekretariat besorgt.
 
-<sup>2</sup> Das Sekretariat steht unter der Leitung des Generalsekretärs[^1], der als Stabsstelle der Direktion bei der Leitung der Direktion mitwirkt.
+<sup>2</sup> Das Sekretariat steht unter der Leitung des Generalsekretärs[^2], der als Stabsstelle der Direktion bei der Leitung der Direktion mitwirkt.
 
 <sup>3</sup> Zur Schaffung leistungsfähiger Sekretariate können diese zusammengelegt werden.
 
-<sup>4</sup> Der Generalsekretär[^2] kann gleichzeitig Vorsteher von Ämtern und Abteilungen sein.
+<sup>4</sup> Der Generalsekretär[^3] kann gleichzeitig Vorsteher von Ämtern und Abteilungen sein.
 
 ###### Artikel 42 Kommissionen
 
-<sup>1</sup> Die dem Regierungsrat unterstehenden Kommissionen sind den einzelnen Direktionen zuzuteilen. Ist der Direktionsvorsteher Mitglied einer bestimmten Kommission, kann er sich in dieser Funktion ausnahmsweise durch den Generalsekretär[^3] oder durch einen anderen Chefbeamten vertreten lassen.
+<sup>1</sup> Die dem Regierungsrat unterstehenden Kommissionen sind den einzelnen Direktionen zuzuteilen. Ist der Direktionsvorsteher Mitglied einer bestimmten Kommission, kann er sich in dieser Funktion ausnahmsweise durch den Generalsekretär[^4] oder durch einen anderen Chefbeamten vertreten lassen.
 
 <sup>2</sup> Der Regierungsrat kann für die Überwachung einzelner Abteilungen und Ämter oder für die Vorberatung wichtiger Vorlagen Kommissionen einsetzen.
 
@@ -317,7 +333,7 @@ beschliesst:
 
 <sup>2</sup> Zeichnungsberechtigt sind:
 
-- 1. der Direktionsvorsteher, sein Stellvertreter oder der Generalsekretär[^4], wenn die Direktion zuständig ist
+- 1. der Direktionsvorsteher, sein Stellvertreter oder der Generalsekretär[^5], wenn die Direktion zuständig ist
 - 2. der Vorsitzende einer Kommission allein oder zusammen mit dem Protokollführer oder deren Stellvertreter, wenn die Kommission zuständig ist
 - 3. der Vorsteher eines Amtes oder sein Stellvertreter, wenn das Amt zuständig ist
 - 4. der Vorsteher einer Abteilung oder sein Stellvertreter, wenn die Abteilung zuständig ist
@@ -370,15 +386,15 @@ beschliesst:
 
 ###### Artikel 86 Änderung bisherigen Rechts
 
-<sup>1</sup> Änderungen des geltenden Rechts finden sich im Anhang II, der Bestandteil dieser Verordnung ist[^5].
+<sup>1</sup> Änderungen des geltenden Rechts finden sich im Anhang II, der Bestandteil dieser Verordnung ist[^6].
 
 ###### Artikel 86a Zweite Änderung bisherigen Rechts
 
-<sup>1</sup> Änderungen des geltenden Rechts finden sich im Anhang IIa, der Bestandteil dieser Verordnung ist[^6].
+<sup>1</sup> Änderungen des geltenden Rechts finden sich im Anhang IIa, der Bestandteil dieser Verordnung ist[^7].
 
 ###### Artikel 87 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Aufhebung bisherigen Rechts finden sich im Anhang III, der Bestandteil dieser Verordnung ist[^7].
+<sup>1</sup> Aufhebung bisherigen Rechts finden sich im Anhang III, der Bestandteil dieser Verordnung ist[^8].
 
 ###### Artikel 88 Übergangsbestimmungen
 
@@ -392,7 +408,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten. Er kann die Verordnung stufenweise in Kraft setzen[^8].
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten. Er kann die Verordnung stufenweise in Kraft setzen[^9].
 
 AB 19.11.1982
 
@@ -445,6 +461,7 @@ AB 19.11.1982
 | 27.04.2022 | 01.01.2023 | Titel 3.1a | aufgehoben | AB 06.05.2022 |
 | 27.04.2022 | 01.01.2023 | Artikel 37a | aufgehoben | AB 06.05.2022 |
 | 27.04.2022 | 01.01.2023 | Artikel 37b | aufgehoben | AB 06.05.2022 |
+| 24.09.2025 | 01.01.2026 | Artikel 19a | eingefügt | AB 03.10.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -452,6 +469,7 @@ AB 19.11.1982
 |---|---|---|---|---|
 | Erlass | 09.11.1982 | 01.03.1983 | Erstfassung | AB 19.11.1982 |
 | Artikel 18 Abs. 2 | 15.12.1999 | 01.01.2001 | geändert | AB 24.12.1999 |
+| Artikel 19a | 24.09.2025 | 01.01.2026 | eingefügt | AB 03.10.2025 |
 | Artikel 30 Abs. 1 | 29.01.1997 | 01.06.2000 | geändert | AB 17.12.1999 |
 | Titel 2 | 29.01.1997 | 01.06.2000 | aufgehoben | AB 17.12.1999 |
 | Artikel 36 Abs. 1 | 29.01.1997 | 01.06.2000 | geändert | AB 17.12.1999 |
@@ -496,11 +514,12 @@ AB 19.11.1982
 | Artikel 83 | 23.03.1994 | 01.06.1995 | aufgehoben | AB 08.04.1994 |
 | Artikel 84 | 23.03.1994 | 01.06.1995 | aufgehoben | AB 08.04.1994 |
 
-[^1]: Redaktionelle Änderung gemäss Beschluss Ratsleitung / Redaktionskommission vom 28. August 2015; in Kraft gesetzt auf den 1. Januar 2016.
+[^1]: Artikel 321 StGB, SR 311.0.
 [^2]: Redaktionelle Änderung gemäss Beschluss Ratsleitung / Redaktionskommission vom 28. August 2015; in Kraft gesetzt auf den 1. Januar 2016.
 [^3]: Redaktionelle Änderung gemäss Beschluss Ratsleitung / Redaktionskommission vom 28. August 2015; in Kraft gesetzt auf den 1. Januar 2016.
 [^4]: Redaktionelle Änderung gemäss Beschluss Ratsleitung / Redaktionskommission vom 28. August 2015; in Kraft gesetzt auf den 1. Januar 2016.
-[^5]: Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
+[^5]: Redaktionelle Änderung gemäss Beschluss Ratsleitung / Redaktionskommission vom 28. August 2015; in Kraft gesetzt auf den 1. Januar 2016.
 [^6]: Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
 [^7]: Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
-[^8]: Vom Regierungsrat in Kraft gesetzt auf den 1. März 1983 (AB vom 11. März 1983).
+[^8]: Die Änderungen wurden in die entsprechenden Erlasse eingefügt.
+[^9]: Vom Regierungsrat in Kraft gesetzt auf den 1. März 1983 (AB vom 11. März 1983).
