@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "741.15.1"
 title: "RÈGLEMENT sur les émoluments perçus par le Service des automobiles et de la navigation"
 lang: "fr"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/256333/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260965/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19128"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2024 jusqu'au 31.12.2025 (Actuelle)
-Document généré le : 25.11.2025
+Entrée en vigueur dès le 01.01.2026 jusqu'au 31.08.2026 (Actuelle)
+Document généré le : 30.06.2026
 
 RÈGLEMENT
 741.15.1
@@ -434,7 +434,7 @@ Permis
 
 Art. 15
 
-Permis de circulation, de navigation et de cyclomoteurs 3
+Permis de circulation, de navigation et de cyclomoteurs 3, 6
 
 1 Les émoluments pour les permis de circulation sont :
 
@@ -469,7 +469,8 @@ Etablissement lors d'une immatriculation : CHF 35.00
 
 b.
 
-Etablissement lors d'un changement sur le permis cyclomoteur : CHF 15.00
+Etablissement lors d'un changement sur le permis cyclomoteur ou avant la première immatriculation
+: CHF 15.00
 
 c.
 
@@ -487,13 +488,13 @@ facturée selon les tarifs du contrat d'assurance collectif conclut par le servi
 publié.
 
 4 Le duplicata d'un permis de circulation, de navigation ou de cyclomoteur est facturé : CHF 20.00
-5 Les permis de circulation, de navigation ou de cyclomoteur établis suite à un changement d'adresse
-
-sont gratuits.
+5 Supprimé
 
 3
+6
 
 Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+Modifié par le règlement du 19.11.2025 entré en vigueur le 01.01.2026
 
 6
 
@@ -1089,30 +1090,31 @@ Envoi ou remise d'une copie d'un dossier en cours de procédure : CHF 20.00
 
 Art. 37
 
-Divers
+Divers 6
 
 1 Les émoluments pour les contrats de licence d'accès sont :
 
 a.
 
-1
-3
-
 Infocar :
 1.
 
+1
+3
+6
+
 Emolument de base : CHF 100.00
-
-2.
-
-Emolument, par recherche : CHF 1.00
 
 Modifié par le règlement du 19.12.2018 entré en vigueur le 01.01.2019
 Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+Modifié par le règlement du 19.11.2025 entré en vigueur le 01.01.2026
 
 13
 
+2.
 b.
+
+Emolument, par recherche : CHF 1.00
 
 Des forfaits peuvent être conclus pour les professionnels qui prennent des rendez-vous par internet
 sur IDispo. Les forfaits sont calculés en fonction du nombre de rendez-vous.
@@ -1120,6 +1122,8 @@ sur IDispo. Les forfaits sont calculés en fonction du nombre de rendez-vous.
 2 Les études de dossiers ou travaux particuliers effectués par le service et qui ne font pas l'objet d'un
 
 émolument selon le présent règlement sont facturés au coût horaire.
+
+3 Le traitement des actions de rappel de véhicules peut être facturé au coût horaire aux importateurs.
 
 Section II
 Art. 38
