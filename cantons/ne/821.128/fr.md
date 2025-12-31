@@ -3,154 +3,97 @@ jurisdiction: "NE"
 number: "821.128"
 title: "Arrêté fixant la procédure d'autorisation des hospitalisations hors canton (art. 41, al. 3, LAMal)"
 lang: "fr"
-version: "2020-07-06"
-source: "https://www.lexfind.ch/tolv/190951/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/821.128.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11320"
-format: "pdf"
+format: "portal-html"
 ---
 
-821.128
-12
-septembre
+12 septembre
+
 2007
 
-Arrêté
-fixant la procédure d'autorisation des hospitalisations
-hors canton (art. 41, al. 3, LAMal)
+Arrêté fixant la procédure d'autorisation des hospitalisations hors canton (art. 41, al. 3, LAMal)[^1]
 
-Etat au
-6 juillet 2020
+Etat au 1<sup>er</sup> janvier 2026
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941);
-vu la loi de santé (LS), du 6 février 19952);
-vu la loi sur l’Etablissement hospitalier multisite cantonal (LEHM), du
-30 novembre 20043);
-vu l’arrêté fixant la liste des hôpitaux sis en dehors du canton de Neuchâtel, du
-18 février 19984);
-vu les recommandations de la Conférence des directeurs cantonaux des
-affaires sanitaires (CDS) concernant la procédure relative aux subsides des
-cantons en cas de traitement hospitalier hors canton selon l’article 41, alinéa 3,
-LAMal;
-sur la proposition du conseiller d'Etat, chef du Département de la santé et des
-affaires sociales,
+
+vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 1994[^2];
+
+vu la loi de santé (LS), du 6 février 1995[^3];
+
+vu la loi sur l’Etablissement hospitalier multisite cantonal (LEHM), du 30 novembre 2004[^4];
+
+vu l’arrêté fixant la liste des hôpitaux sis en dehors du canton de Neuchâtel, du 18 février 1998[^5];
+
+vu les recommandations de la Conférence des directeurs cantonaux des affaires sanitaires (CDS) concernant la procédure relative aux subsides des cantons en cas de traitement hospitalier hors canton selon l’article 41, alinéa 3, LAMal;
+
+sur la proposition du conseiller d'Etat, chef du Département de la santé et des affaires sociales,
+
 arrête:
 
-Compétence
+###### Article premier Compétence
 
-Article premier Le médecin cantonal est l'autorité compétente pour traiter les
-demandes de garantie de paiement pour les hospitalisations extracantonales
-au sens de l’article 41, alinéa 3, LAMal.
+Le médecin cantonal est l'autorité compétente pour traiter les demandes de garantie de paiement pour les hospitalisations extracantonales au sens de l’article 41, alinéa 3, LAMal.
 
-Dépôt de la
-demande
+###### Art. 2 Dépôt de la demande
 
-Art. 2 1Le médecin traitant du patient adresse la demande de garantie au
-médecin cantonal au moyen du formulaire officiel édité par la CDS.
-Sauf cas d’urgence ou cas exceptionnels, la demande de garantie doit être
-adressée préalablement à l’intervention extracantonale envisagée.
-2
+<sup>1</sup> Le médecin traitant du patient adresse la demande de garantie au médecin cantonal au moyen du formulaire officiel édité par la CDS.
 
-Instruction
+<sup>2</sup> Sauf cas d’urgence ou cas exceptionnels, la demande de garantie doit être adressée préalablement à l’intervention extracantonale envisagée.
 
-Art. 35)
+###### Art. 3[^6] Instruction
 
-1
+<sup>1</sup> Le médecin cantonal instruit la demande de garantie.
 
-Le médecin cantonal instruit la demande de garantie.
+<sup>2</sup> Il peut solliciter la collaboration du Réseau hospitalier neuchâtelois (RHNe) pour l'établissement des faits.
 
-2
+###### Art. 4 Obligation de collaborer
 
-Il peut solliciter la collaboration du Réseau hospitalier neuchâtelois (RHNe)
-pour l'établissement des faits.
-Obligation de
-collaborer
+<sup>1</sup> Le patient doit collaborer à l’instruction de la demande de garantie.
 
-Art. 4
+<sup>2</sup> Il est notamment tenu d'autoriser, au moyen du formulaire édité par le service cantonal de la santé publique, les personnes soumises au secret médical et/ou au secret de fonction à renseigner, dans le cadre de la demande de garantie, le médecin cantonal et les personnes collaborant à l'établissement des faits.
 
-Le patient doit collaborer à l’instruction de la demande de garantie.
+<sup>3</sup> A défaut, la garantie de paiement peut être refusée.
 
-1
+###### Art. 5 Décision
 
-2
+<sup>1</sup> En cas d’acceptation de la garantie de paiement, le médecin cantonal communique sa décision au médecin traitant. Il la communique également à l’hôpital de destination et à l’assureur-maladie du patient, sans y inclure toutefois les données médicales.
 
-Il est notamment tenu d'autoriser, au moyen du formulaire édité par le service
-cantonal de la santé publique, les personnes soumises au secret médical et/ou
-au secret de fonction à renseigner, dans le cadre de la demande de garantie,
-le médecin cantonal et les personnes collaborant à l'établissement des faits.
-3
+<sup>2</sup> En cas de refus de la garantie de paiement, le médecin cantonal communique sa décision au médecin traitant ainsi qu’à son patient avec indication des voies de droit.
 
-A défaut, la garantie de paiement peut être refusée.
+###### Art. 6 Opposition
 
-FO 2007 No 69
-1) RS 832.10
-2) RSN 800.1
-3) RSN 802.4
-4) RSN 821.128.01
-5) Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
+La décision rendue par le médecin cantonal peut faire l'objet d'une opposition auprès de celui-ci dans les 30 jours à compter de sa notification.
 
-1
+###### Art. 7[^7] Recours
 
-821.128
-Décision
+La décision sur opposition rendue par le médecin cantonal peut faire l’objet d’un recours auprès du Tribunal cantonal, dans les 30 jours à compter de sa notification.
 
-Art. 5 1En cas d’acceptation de la garantie de paiement, le médecin cantonal
-communique sa décision au médecin traitant. Il la communique également à
-l’hôpital de destination et à l’assureur-maladie du patient, sans y inclure
-toutefois les données médicales.
-2
+###### Art. 8 Procédure
 
-En cas de refus de la garantie de paiement, le médecin cantonal communique
-sa décision au médecin traitant ainsi qu’à son patient avec indication des voies
-de droit.
-Opposition
+<sup>1</sup> La procédure est régie par la loi fédérale sur la partie générale des assurances sociales (LPGA), du 6 octobre 2000[^8], ainsi qu'au surplus par la loi sur la procédure administrative (LPA), du 18 mars 2025[^9].
 
-Art. 6 La décision rendue par le médecin cantonal peut faire l'objet d'une
-opposition auprès de celui-ci dans les 30 jours à compter de sa notification.
+<sup>2</sup> Elle est en principe gratuite; des frais peuvent toutefois être mis à la charge du recourant téméraire ou qui témoigne de légèreté.
 
-Recours
+###### Art. 9 Abrogation
 
-Art. 76) La décision sur opposition rendue par le médecin cantonal peut faire
-l’objet d’un recours auprès du Tribunal cantonal, dans les 30 jours à compter
-de sa notification.
+L'arrêté cantonal fixant la procédure d'autorisation des hospitalisations extracantonales, du 26 mars 2007[^10], est abrogé.
 
-Procédure
+###### Art. 10 Entrée en vigueur
 
-Art. 8 1La procédure est régie par la loi fédérale sur la partie générale des
-assurances sociales (LPGA), du 6 octobre 20007), ainsi qu'au surplus par la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 19798).
-2
+<sup>1</sup> Le présent arrêté entre immédiatement en vigueur.
 
-Elle est en principe gratuite; des frais peuvent toutefois être mis à la charge
-du recourant téméraire ou qui témoigne de légèreté.
-Abrogation
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Art. 9 L'arrêté cantonal fixant la procédure d'autorisation des hospitalisations
-extracantonales, du 26 mars 20079), est abrogé.
-
-Entrée en vigueur
-
-Art. 10
-
-1
-
-Le présent arrêté entre immédiatement en vigueur.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-6)
-
-7)
-8)
-9)
-
-2
-
-Teneur selon A du 2 juin 2008 (FO 2008 N° 29) et A du 22 décembre 2010 (FO 2010 N° 51)
-avec effet au 1er janvier 2011
-RS 830.11
-RSN 152.130
-FO 2007 N° 24
+[^1]: FO 2007 No 69
+[^2]: RS 832.10
+[^3]: RSN 800.1
+[^4]: RSN 802.4
+[^5]: RSN 821.128.01
+[^6]: Teneur selon A du 6 juillet 2020 (FO 2020 N° 28) avec effet immédiat
+[^7]: Teneur selon A du 2 juin 2008 (FO 2008 N° 29) et A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1<sup>er</sup> janvier 2011
+[^8]: RS 830.11
+[^9]: RSN 152.130
+[^10]: FO 2007 N° 24
