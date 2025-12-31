@@ -3,136 +3,68 @@ jurisdiction: "OW"
 number: "772.111"
 title: "Ausführungsbestimmungen zum Gesetz über die Förderung des öffentlichen Verkehrs"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/227864/de"
+version: "2026-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/772.111/versions/1975/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13921"
-format: "pdf"
+format: "lexwork"
 ---
 
 772.111
-Ausführungsbestimmungen
-zum Gesetz über die Förderung des öffentlichen
-Verkehrs
-vom 16. September 2014 (Stand 1. Januar 2015)
+
+Ausführungsbestimmungen<br>zum Gesetz über die Förderung des öffentlichen Verkehrs
+
+vom 16.12.2025 (Stand 01.01.2026)
+
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 11 Absatz 4 des Gesetzes über die Förderung des öffentlichen Verkehrs vom 21. Mai 20141),
+
+gestützt auf Artikel 11 Absatz 4 des Gesetzes über die Förderung des öffentlichen Verkehrs vom 21. Mai 2014 (öVG)[^1],
+
 beschliesst:
-Art. 1
 
-Anhörung der Einwohnergemeinden
+###### Art. 1 Anhörung der Einwohnergemeinden
 
-Der Regierungsrat hört die betroffenen Einwohnergemeinden an, wenn
-der Kostendeckungsgrad, bzw. die erforderlichen Ein- und Aussteigerzahlen, nicht erreicht werden und deswegen der Gemeindeanteil erhöht werden soll.
-1
+<sup>1</sup> Der Regierungsrat hört, im Rahmen des Bestellverfahrens, die betroffenen Einwohnergemeinden an, wenn der nach Art. 2 dieser Ausführungsbestimmungen erforderliche Kostendeckungsgrad nicht erreicht wird und deswegen der Gemeindeanteil erhöht werden soll.
 
-Art. 2
+###### Art. 2 Erhöhung des Gemeindeanteils (Art. 9 Abs. 2 i.V.m. Art. 11 Abs. 4 öVG)
 
-Allgemeine Erhöhungskriterien
+<sup>1</sup> Der Gemeindeanteil erhöht sich auf 20 Prozent, wenn bei nachfolgenden Angebotsstufen der vorgegebene Mindestkostendeckungsgrad gemäss Plandaten aus der Offerte nicht erreicht wird:
 
-Der Gemeindeanteil erhöht sich zusätzlich zur Abgeltung gemäss Art. 9
-des Gesetzes über die Förderung des öffentlichen Verkehrs um 10 Prozent auf 20 Prozent, wenn bei nachfolgenden Angebotsstufen der vorgegebene Mindestkostendeckungsgrad gemäss Plandaten aus der Offerte
-nicht erreicht wird:
-a.
-Grundversorgung: bis 4 Kurspaare pro Tag
-20%
-b.
-mittlere Nachfrage: bis 18 Kurspaare pro Tag
-25%
-c.
-grosse Nachfrage: mehr als 18 Kurspaare pro Tag
-35%
-1
+- a. Angebotsstufe klein: bis 10 Kurspaare pro Tag
+- b. Angebotsstufe mittel: 11 bis 24 Kurspaare pro Tag
+- c. Angebotsstufe gross: über 24 Kurspaare pro Tag
 
-Der Gemeindeanteil erhöht sich um 20 Prozent auf 30 Prozent, wenn bei
-nachfolgenden Angebotsstufen der vorgegebene Mindestkostendeckungsgrad gemäss Plandaten aus der Offerte nicht erreicht wird:
-a.
-Grundversorgung: bis 4 Kurspaare pro Tag
-15%
-b.
-mittlere Nachfrage: bis 18 Kurspaare pro Tag
-20%
-c.
-grosse Nachfrage: mehr als 18 Kurspaare pro Tag
-30%
-2
+<sup>2</sup> Der Gemeindeanteil erhöht sich auf 30 Prozent, wenn bei nachfolgenden Angebotsstufen der vorgegebene Mindestkostendeckungsgrad gemäss Plandaten aus der Offerte nicht erreicht wird:
 
-1)
+- a. Angebotsstufe klein: bis 10 Kurspaare pro Tag
+- b. Angebotsstufe mittel: 11 bis 24 Kurspaare pro Tag
+- c. Angebotsstufe gross: über 24 Kurspaare pro Tag
 
-GDB 772.1
+<sup>3</sup> Der Gemeindeanteil erhöht sich auf 40 Prozent, wenn bei nachfolgenden Angebotsstufen der vorgegebene Mindestkostendeckungsgrad gemäss Plandaten aus der Offerte nicht erreicht wird:
 
-OGS 2014, 37
+- a. Angebotsstufe klein: bis 10 Kurspaare pro Tag
+- b. Angebotsstufe mittel: 11 bis 24 Kurspaare pro Tag
+- c. Angebotsstufe gross: über 24 Kurspaare pro Tag
 
-772.111
-Der Gemeindeanteil erhöht sich um 30 Prozent auf 40 Prozent, wenn bei
-nachfolgenden Angebotsstufen der vorgegebene Mindestkostendeckungsgrad gemäss Plandaten aus der Offerte nicht erreicht wird:
-a.
-Grundversorgung: bis 4 Kurspaare pro Tag
-10%
-b.
-mittlere Nachfrage: bis 18 Kurspaare pro Tag
-15%
-c.
-grosse Nachfrage: mehr als 18 Kurspaare pro Tag
-25%
-3
+**Informationen zum Erlass**
 
-Art. 3
+Ursprüngliche Fundstelle: OGS 2026, 001
 
-Besondere Erhöhungskriterien
+Ursprüngliches Inkrafttreten: 1. Januar 2026
 
-Bei Buslinien, welche Gebiete erschliessen, die von der direkten Linienführung abweichen, erhöht sich der Gemeindeanteil für die entsprechenden Strecken um weitere 20 Prozent, wenn auf diesen Teilstrecken nicht
-mindestens 25 Prozent der gesamten Ein- und Aussteigerzahlen gemäss
-den Ist-Werten aus dem Vorjahr erreicht werden.
-1
+Aufgehobener Erlass: AB zum Gesetz über die Förderung des öffentlichen Verkehrs vom 16. September 2014 (OGS 2014, 37)
 
-2
+2026, 001
 
-772.111
+# Änderungstabelle - Nach Beschluss
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.12.2025 | 01.01.2026 | Erlass | Erstfassung | 2026, 001 |
 
-Inkrafttreten
+# Änderungstabelle - Nach Artikel
 
-Element
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.12.2025 | 01.01.2026 | Erstfassung | 2026, 001 |
 
-Änderung
-
-Fundstelle
-
-16.09.2014
-
-01.01.2015
-
-Erlass
-
-Erstfassung
-
-OGS 2014, 37
-
-3
-
-772.111
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-16.09.2014
-
-01.01.2015
-
-Erstfassung
-
-OGS 2014, 37
-
-4
+[^1]: GDB 772.1
