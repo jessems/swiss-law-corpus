@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/296"
 title: "Ordinanza del 28 marzo 2007 sul controllo della circolazione stradale (OCCS)"
 short: "OCCS"
 lang: "it"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2007-296-20230401-it-xml-10.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2007-296-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul controllo della circolazione stradale
 
 (OCCS)
 
-del 28 marzo 2007 (Stato 1° aprile 2023)
+del 28 marzo 2007 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -364,8 +364,8 @@ Le autorità cantonali provvedono affinché lo stato tecnico dei veicoli sia deb
 - b.
   esame dei documenti attestanti:
   - 1. un recente controllo dello stato tecnico (cpv. 4),
-  - 2. l’ultimo esame periodico giusta l’articolo 33 OETV[^57] o la legislazione straniera;
-- c. ispezione tecnica intesa a rilevare difetti di manutenzione, effettuata su uno, più o tutti i punti di controllo enumerati dall’allegato I numero 10 della direttiva 2000/30/CE[^58];
+  - 2.[^57] l’ultimo esame periodico giusta l’articolo 33 OETV[^58] o la legislazione estera;
+- c. ispezione tecnica intesa a rilevare difetti di manutenzione, effettuata su uno, più o tutti i punti di controllo enumerati dall’allegato I numero 10 della direttiva 2000/30/CE[^59];
 - d. esame successivo giusta l’articolo 33 capoverso 1bis OETV, se i difetti di manutenzione, in particolare i difetti dei dispositivi di frenatura, possono costituire un rischio per la sicurezza.
 
 <sup>2</sup> I dispositivi di frenatura e le emissioni di gas di scarico devono essere verificati conformemente alle disposizioni dell’allegato II della direttiva 2000/30/CE.
@@ -378,7 +378,7 @@ Le autorità cantonali provvedono affinché lo stato tecnico dei veicoli sia deb
 
 ###### Art. 25 Controllo della manutenzione del sistema antinquinamento
 
-<sup>1</sup> Basandosi sul documento di manutenzione antinquinamento (art. 35 cpv. 4 OETV[^59]), la polizia controlla se il detentore di un veicolo assoggettato all’obbligo di manutenzione di cui all’articolo 59*a* ONC[^60] ha effettuato il servizio di manutenzione del sistema antinquinamento.
+<sup>1</sup> Basandosi sul documento di manutenzione antinquinamento (art. 35 cpv. 4 OETV[^60]), la polizia controlla se il detentore di un veicolo assoggettato all’obbligo di manutenzione di cui all’articolo 59*a* ONC[^61] ha effettuato il servizio di manutenzione del sistema antinquinamento.
 
 <sup>2</sup> Nel traffico essa può effettuare controlli successivi dei gas di scarico giusta l’articolo 36 OETV in collaborazione con l’autorità d’immatricolazione.
 
@@ -386,7 +386,7 @@ Le autorità cantonali provvedono affinché lo stato tecnico dei veicoli sia deb
 
 ###### Art. 26 Controlli stradali
 
-<sup>1</sup> Il controllo dei trasporti su strada di merci pericolose deve essere effettuato in base alla lista di controllo di cui all’allegato I della direttiva (UE) 2022/1999[^61].
+<sup>1</sup> Il controllo dei trasporti su strada di merci pericolose deve essere effettuato in base alla lista di controllo di cui all’allegato I della direttiva (UE) 2022/1999[^62].
 
 <sup>2</sup> Le autorità cantonali provvedono affinché sia sottoposta a controllo una quota rappresentativa dei trasporti su strada di merci pericolose.
 
@@ -430,19 +430,19 @@ La polizia vieta al conducente di continuare la corsa se:
 
 - a. non è titolare della licenza di condurre richiesta o ha guidato nonostante il rifiuto o la revoca della licenza;
 - b. in uno stato che impedisce di guidare con sicurezza, conduce un veicolo per il quale non è richiesta una licenza di condurre;
-- c.[^62] presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,25 mg/l;
-- c<sup>bis</sup>.[^63] presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,05 mg/l ed è soggetto al divieto di guidare sotto l’influsso dell’alcol secondo l’articolo 2*a* capoverso 1 ONC <sup>[^64]</sup>;
+- c.[^63] presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,25 mg/l;
+- c<sup>bis</sup>.[^64] presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,05 mg/l ed è soggetto al divieto di guidare sotto l’influsso dell’alcol secondo l’articolo 2*a* capoverso 1 ONC <sup>[^65]</sup>;
 - d. non osserva una condizione concernente la vista;
 - e. non osserva la limitazione, iscritta nella licenza di condurre, relativa all’uso di veicoli adattati alla menomazione o alla statura;
-- f. conduce un veicolo che può circolare senza licenza di circolazione e senza targhe giusta l’articolo 72 OAC[^65], se è dato uno dei motivi di cui all’articolo 32.
+- f. conduce un veicolo che può circolare senza licenza di circolazione e senza targhe giusta l’articolo 72 OAC[^66], se è dato uno dei motivi di cui all’articolo 32.
 
 ###### Art. 31 Sequestro della licenza per allievo conducente o della licenza di condurre
 
 <sup>1</sup>
 
-La polizia sequestra immediatamente la licenza per allievo conducente o la licenza di condurre se il conducente:[^66]
+La polizia sequestra immediatamente la licenza per allievo conducente o la licenza di condurre se il conducente:[^67]
 
-- a.[^67] appare in evidente stato di ebrietà o presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,40 mg/l;
+- a.[^68] appare in evidente stato di ebrietà o presenta una concentrazione di alcol nell’aria espirata pari o superiore a 0,40 mg/l;
 - b. appare manifestamente inabile alla guida per altre ragioni;
 - c. effettua una corsa di scuola guida senza essere accompagnato conformemente alle prescrizioni.
 
@@ -468,13 +468,13 @@ La polizia sequestra sul posto la licenza di circolazione se:
 
 <sup>2</sup> La licenza di circolazione può essere sequestrata se il veicolo, considerato lo stato o il carico, costituisce un pericolo per la circolazione o cagiona rumore evitabile oppure se la licenza di circolazione e le targhe sono usate abusivamente.
 
-<sup>3</sup> Il sequestro della licenza di circolazione comporta anche il sequestro delle targhe e il divieto di continuare la corsa. Il veicolo può essere sequestrato e sottoposto a un esame suppletivo.
+<sup>3</sup> Il sequestro della licenza di circolazione comporta anche il sequestro delle targhe e il divieto di continuare la corsa. Il veicolo può essere sequestrato e sottoposto a controllo.[^69]
 
 ###### Art. 33 Procedura
 
 <sup>1</sup> La polizia deve confermare per scritto il sequestro della licenza per allievo conducente, della licenza di condurre, della licenza di circolazione e il divieto di continuare la corsa indicando le conseguenze giuridiche del provvedimento.
 
-<sup>2</sup> Le licenze per allievo conducente e le licenze di condurre sequestrate devono essere inviate entro tre giorni lavorativi all’autorità di revoca del Cantone di domicilio. Le licenze di circolazione e le targhe sequestrate devono essere inviate entro tre giorni lavorativi all’autorità di revoca del Cantone di stanza. In entrambi i casi devono essere allegati una conferma scritta e brevemente motivata del sequestro e il rapporto di polizia. Se quest’ultimo non è ancora disponibile, deve essere trasmesso appena possibile.[^68]
+<sup>2</sup> Le licenze per allievo conducente e le licenze di condurre sequestrate devono essere inviate entro tre giorni lavorativi all’autorità di revoca del Cantone di domicilio. Le licenze di circolazione e le targhe sequestrate devono essere inviate entro tre giorni lavorativi all’autorità di revoca del Cantone di stanza. In entrambi i casi devono essere allegati una conferma scritta e brevemente motivata del sequestro e il rapporto di polizia. Se quest’ultimo non è ancora disponibile, deve essere trasmesso appena possibile.[^70]
 
 <sup>3</sup> Se i motivi che hanno originato il sequestro della licenza oppure il divieto di continuare la corsa cessano di esistere, la licenza e le targhe devono essere restituite e il veicolo deve essere riconsegnato per l’ulteriore uso.
 
@@ -482,7 +482,7 @@ La polizia sequestra sul posto la licenza di circolazione se:
 
 <sup>1</sup> Il sequestro della licenza di circolazione e delle targhe, il divieto di continuare a fare uso del veicolo o il sequestro del veicolo sono ammessi se si tratta di veicoli stranieri che sono manifestamente in uno stato non conforme alle prescrizioni.
 
-<sup>2</sup> Il sequestro della licenza di circolazione straniera e delle targhe straniere è pure ammesso in caso di impiego abusivo delle stesse. È fatto salvo l’articolo 60 numero 4 secondo periodo dell’ordinanza del 20 novembre 1959[^69] sull’assicurazione dei veicoli.
+<sup>2</sup> Il sequestro della licenza di circolazione straniera e delle targhe straniere è pure ammesso in caso di impiego abusivo delle stesse. È fatto salvo l’articolo 60 numero 4 secondo periodo dell’ordinanza del 20 novembre 1959[^71] sull’assicurazione dei veicoli.
 
 <sup>3</sup> Le misure ordinate giusta il capoverso 1 devono essere annullate se il veicolo contestato è rimesso in uno stato conforme alle prescrizioni. Se non può essere ripristinato lo stato conforme alle prescrizioni, l’autorità cantonale annulla la licenza e distrugge o oblitera le targhe. Restituisce le licenze all’autorità d’immatricolazione annunciandole che le targhe sono state distrutte o obliterate. Il detentore può esigere la restituzione delle targhe obliterate o la conferma che sono state distrutte.
 
@@ -492,13 +492,13 @@ La polizia sequestra sul posto la licenza di circolazione se:
 
 <sup>2</sup> I documenti di legittimazione come anche le licenze di condurre e di circolazione non possono essere sequestrati.
 
-<sup>3</sup> La polizia vieta al conducente di proseguire la corsa se egli stesso o il veicolo si trovano in uno stato tale da mettere in grave pericolo la circolazione.[^70]
+<sup>3</sup> La polizia vieta al conducente di proseguire la corsa se egli stesso o il veicolo si trovano in uno stato tale da mettere in grave pericolo la circolazione.[^72]
 
 ## Sezione 3: Notifiche degli organi di polizia
 
 ###### Art. 36 Denunce
 
-La polizia notifica all’autorità competente in materia di circolazione stradale del Cantone di domicilio del contravventore le denunce per infrazioni alle norme della circolazione stradale. Non deve essere fatta nessuna notifica se la denuncia si basa sull’articolo 6 capoverso 4 della legge del 18 marzo 2016[^71] sulle multe disciplinari.[^72]
+La polizia notifica all’autorità competente in materia di circolazione stradale del Cantone di domicilio del contravventore le denunce per infrazioni alle norme della circolazione stradale. Non deve essere fatta nessuna notifica se la denuncia si basa sull’articolo 6 capoverso 4 della legge del 18 marzo 2016[^73] sulle multe disciplinari.[^74]
 
 ###### Art. 37 Sospetto di inabilità alla guida
 
@@ -549,7 +549,7 @@ I Cantoni notificano ogni anno all’USTRA:
 - a. i dati rilevati durante i controlli delle merci pericolose giusta l’articolo 48 lettera b numero 1;
 - b. i dati rilevati durante i controlli tecnici giusta l’articolo 48 lettera b numero 2;
 - c. i dati rilevati durante i controlli dei periodi di lavoro, di guida e di controllo giusta l’articolo 48 lettera b numero 3;
-- d. il numero delle aziende sottoposte all’OLR 1[^73] domiciliate nel Cantone e il numero di quelle controllate;
+- d. il numero delle aziende sottoposte all’OLR 1[^75] domiciliate nel Cantone e il numero di quelle controllate;
 - e. le infrazioni alle prescrizioni sui periodi di lavoro, di guida e di riposo commesse da conducenti stranieri in Svizzera e le sanzioni inflitte, nonché le sanzioni per le infrazioni commesse da conducenti svizzeri in uno Stato membro dell’Unione europea.
 
 <sup>2</sup> L’USTRA disciplina la forma delle notifiche e la relativa procedura.
@@ -577,7 +577,7 @@ L’USTRA trasmette:
   alla Commissione europea:
   - 1. un rapporto annuale sui controlli delle merci pericolose,
   - 2. ogni due anni, un rapporto sui controlli relativi ai periodi di lavoro, di guida e di riposo nonché sui controlli tecnici;
-- b.[^74] al «Forum internazionale dei trasporti» (International Transport Forum, ITF) dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE), ogni due anni, un rapporto sui controlli relativi ai periodi di lavoro, di guida e di riposo.
+- b.[^76] al «Forum internazionale dei trasporti» (International Transport Forum, ITF) dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE), ogni due anni, un rapporto sui controlli relativi ai periodi di lavoro, di guida e di riposo.
 
 ## Sezione 3: Trattamento dei dati
 
@@ -590,7 +590,7 @@ L’USTRA trasmette:
 La banca dati serve:
 
 - a. ad allestire statistiche sulle attività di controllo svolte conformemente alla presente ordinanza;
-- b.[^75] alla stesura del rapporto, destinato alla Commissione europea e all’ITF, concernente le attività di controllo svolte conformemente alla presente ordinanza.
+- b.[^77] alla stesura del rapporto, destinato alla Commissione europea e all’ITF, concernente le attività di controllo svolte conformemente alla presente ordinanza.
 
 <sup>3</sup> Non possono essere trattati dati (art. 44–46 e 48) relativi a una persona identificata o identificabile.
 
@@ -646,9 +646,9 @@ La banca dati contiene:
 
 ###### Art. 50 Disposizione transitoria
 
-In deroga all’articolo 20, negli anni 2008 e 2009 devono essere effettuati controlli soltanto nel 2 per cento dei giorni lavorativi annui dei conducenti assoggettati all’OLR 1[^76].
+In deroga all’articolo 20, negli anni 2008 e 2009 devono essere effettuati controlli soltanto nel 2 per cento dei giorni lavorativi annui dei conducenti assoggettati all’OLR 1[^78].
 
-###### Art. 50a[^77]
+###### Art. 50a[^79]
 
 ###### Art. 51 Entrata in vigore
 
@@ -659,10 +659,10 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 [^3]: RS 741.41
 [^4]: RS 741.51
 [^5]: RS 822.221
-[^6]: Introdotta dal n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4929).
+[^6]: Introdotta dalla cifra I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4929).
 [^7]: RS 822.222
 [^8]: RS 510.710
-[^9]: [RU 1972 666, 1996 1075, 2006 3545 art. 44 n. 4, 2012 6291. RU 2017 6559 all. n. I]. Vedi ora la LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RS 314.1).
+[^9]: [RU 1972 666; 1996 1075; 2006 3545 art. 44 n. 4; 2012 6291. RU 2017 6559 all. cifra I]. Vedi ora la LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RS 314.1).
 [^10]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
 [^11]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
 [^12]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
@@ -675,59 +675,61 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 [^19]: RS 631.0
 [^20]: Introdotto dall’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
 [^21]: RS 740.1
-[^22]: Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
-[^23]: Abrogato dal n. I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4671).
-[^24]: Introdotta dal n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 2355).
-[^25]: Nuova espr. giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^22]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
+[^23]: Abrogato dalla cifra I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4671).
+[^24]: Introdotta dalla cifra I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 2355).
+[^25]: Nuova espr. giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
 [^26]: RS 941.210
-[^27]: Introdotto dal n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 2355).
-[^28]: Nuovo testo giusta il n. I 2 dell’O del 7 dic. 2012 (nuove basi legali in materia di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7065).
-[^29]: Introdotto dal n. I dell’O dell’11 mag. 2011 (RU 2011 2355). Nuovo testo giusta il n. I 2 dell’O del 7 dic. 2012 (nuove basi legali in materia di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7065).
-[^30]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^31]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^32]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^27]: Introdotto dalla cifra I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 2355).
+[^28]: Nuovo testo giusta la cifra I n. 2 dell’O del 7 dic. 2012 (nuove basi legali in materia di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7065).
+[^29]: Introdotto dalla cifra I dell’O dell’11 mag. 2011 (RU 2011 2355). Nuovo testo giusta la cifra I n. 2 dell’O del 7 dic. 2012 (nuove basi legali in materia di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7065).
+[^30]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^31]: Introdotto dalla cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^32]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
 [^33]: RS 741.11
 [^34]: RS 941.210
-[^35]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^35]: Introdotto dalla cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
 [^36]: RS 941.210
-[^37]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^38]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^39]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^40]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^41]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^42]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^37]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^38]: Introdotto dalla cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^39]: Introdotto dalla cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^40]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^41]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^42]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
 [^43]: RS 741.11
-[^44]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^45]: Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
-[^46]: Nuova espr. giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^47]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4929).
+[^44]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^45]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
+[^46]: Nuova espr. giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^47]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4929).
 [^48]: RS 822.221
 [^49]: RS 822.222
-[^50]: Nuovo testo gisuta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
-[^51]: Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
-[^52]: Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
+[^50]: Nuovo testo gisuta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
+[^51]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
+[^52]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
 [^53]: RS 822.221
 [^54]: RS 822.222
-[^55]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4929).
-[^56]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
-[^57]: RS 741.41
-[^58]: Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del 6 giu. 2000, relativa ai controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203 del 10.8.2000, pag. 1; modificata l’ultima volta dalla direttiva 2003/26/CE, GU L 90 dell’8.4.2003, pag. 37)
-[^59]: RS 741.41
-[^60]: RS 741.11
-[^61]: Direttiva (UE) 2022/1999 del Parlamento europeo e del Consiglio del 19 ottobre 2022 relativa a procedure uniformi in materia di controllo dei trasporti su strada di merci pericolose (GU L 274 del 24.10.2022, pag. 1). Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 13 nov. 2022.
-[^62]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^63]: Introdotta dal n. I dell’O del 29 nov. 2013 (RU 2013 4671). Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^64]: RS 741.11
-[^65]: RS 741.51
-[^66]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^67]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^68]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° apr. 2023 (RU 2022 406).
-[^69]: RS 741.31
-[^70]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^71]: RS 314.1
-[^72]: Nuovo testo del per. giusta l’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
-[^73]: RS 822.221
-[^74]: Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
-[^75]: Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
-[^76]: RS 822.221
-[^77]: Introdotto dal n. I 1 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2) (RU 2009 5959). Abrogato dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^55]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4929).
+[^56]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 239).
+[^57]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 644, 686).
+[^58]: RS 741.41
+[^59]: Direttiva 2000/30/CE del Parlamento europeo e del Consiglio, del 6 giu. 2000, relativa ai controlli tecnici su strada dei veicoli commerciali circolanti nella Comunità (GU L 203 del 10.8.2000, pag. 1; modificata l’ultima volta dalla direttiva 2003/26/CE, GU L 90 dell’8.4.2003, pag. 37)
+[^60]: RS 741.41
+[^61]: RS 741.11
+[^62]: Direttiva (UE) 2022/1999 del Parlamento europeo e del Consiglio del 19 ottobre 2022 relativa a procedure uniformi in materia di controllo dei trasporti su strada di merci pericolose (GU L 274 del 24.10.2022, pag. 1). Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 13 nov. 2022.
+[^63]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^64]: Introdotta dalla cifra I dell’O del 29 nov. 2013 (RU 2013 4671). Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^65]: RS 741.11
+[^66]: RS 741.51
+[^67]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^68]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^69]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 644).
+[^70]: Nuovo testo giusta la cifra I dell’O del 22 giu. 2022, in vigore dal 1° apr. 2023 (RU 2022 406).
+[^71]: RS 741.31
+[^72]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^73]: RS 314.1
+[^74]: Nuovo testo del per. giusta l’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
+[^75]: RS 822.221
+[^76]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
+[^77]: Nuovo testo giusta la cifra I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
+[^78]: RS 822.221
+[^79]: Introdotto dalla cifra I n. 1 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2) (RU 2009 5959). Abrogato dalla cifra I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
