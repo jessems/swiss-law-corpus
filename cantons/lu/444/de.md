@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2024-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/444/versions/4218/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/444/versions/4582/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Berufsmaturität
 
-vom 02.07.2013 (Stand 01.08.2024)
+vom 02.07.2013 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -83,7 +83,7 @@ beschliesst:
 
 ###### § 9 Expertinnen und Experten
 
-<sup>1</sup> Die Expertinnen und Experten sind von der Dienststelle Berufs- und Weiterbildung gewählte externe Fachleute.
+<sup>1</sup> Die Expertinnen und Experten sind von der Dienststelle Berufs- und Weiterbildung bestimmte externe Fachleute. \*
 
 <sup>2</sup> Sie begutachten die schriftlichen und überwachen den ordnungsgemässen Verlauf der mündlichen und der praktischen Berufsmaturitätsprüfungen. \*
 
@@ -331,6 +331,7 @@ G 2013 296
 | § 7 Abs. 2 | 14.02.2017 | 01.08.2017 | geändert | G 2017-041 |
 | § 8 Abs. 1 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
 | § 8 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
+| § 9 Abs. 1 | 18.11.2025 | 01.01.2026 | geändert | G 2025-084 |
 | § 9 Abs. 2 | 12.11.2019 | 01.01.2020 | geändert | G 2019-050 |
 | § 11 Abs. 1 | 13.06.2023 | 01.08.2023 | geändert | G 2023-058 |
 | § 11 Abs. 1, Tabelle, "I" | 13.06.2023 | 01.08.2023 | aufgehoben | G 2023-058 |
@@ -473,6 +474,7 @@ G 2013 296
 | 19.09.2023 | 01.08.2024 | § 12b | eingefügt | G 2023-081 |
 | 19.09.2023 | 01.08.2024 | § 15 Abs. 3 | geändert | G 2023-081 |
 | 19.09.2023 | 01.08.2024 | § 16 Abs. 2 | aufgehoben | G 2023-081 |
+| 18.11.2025 | 01.01.2026 | § 9 Abs. 1 | geändert | G 2025-084 |
 
 [^1]: SRL Nr. 430
 [^2]: SR 412.103.1
