@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
 title: "Swiss Civil Code of 10 December 1907"
 short: "CC"
 lang: "en"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20250101/en/xml/fedlex-data-admin-ch-eli-cc-24-233_245_233-20250101-en-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20260101/en/xml/fedlex-data-admin-ch-eli-cc-24-233_245_233-20260101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 Swiss Civil Code
 
-of 10 December 1907 (Status as of 1 January 2025)
+of 10 December 1907 (Status as of 1 January 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -393,7 +393,7 @@ Where justified by the circumstances, the court may:
 
 <sup>2</sup> ...[^43]
 
-<sup>3</sup> and <sup>4</sup> ...[^44]
+<sup>3 and <sup>4</sup></sup> ...[^44]
 
 ##### III. Right to use one’s name
 
@@ -3107,17 +3107,17 @@ The citizenship of a minor is determined by provisions governing the legal effec
 
 ##### IV. Representation for the child
 
-###### Art. 268a<sup>ter</sup>[^324]
+###### Art. 268a<sup>ter</sup> [^324]
 
 <sup>1</sup> The cantonal authority responsible for the adoption procedure shall order the child to be represented and appoint a person experienced in welfare and legal matters as the child's deputy.
 
 <sup>2</sup> If a child with the capacity to consent so requests, a representative must be appointed.
 
-<sup>3</sup> The child may challenge the rejection of his or her request by filing an objection.
+<sup>3</sup> The child may challenge the rejection of his or her request by filing an appeal.
 
 ##### V. Taking account of the attitude of family members
 
-###### Art. 268a<sup>quater</sup>[^325]
+###### Art. 268a<sup>quater</sup> [^325]
 
 <sup>1</sup> Where the persons wishing to adopt have issue of their own, the latter’s attitude to the adoption must be taken into account.
 
@@ -3608,17 +3608,15 @@ Each spouse must give the other reasonable support in exercising parental respon
 
 ##### A<sup>septies</sup>. Foster parents<sup>[^401]</sup>
 
-###### Art. 300[^402]
-
-<sup>1</sup> If a child is placed in foster care with third parties, unless the relevant orders provide otherwise, these third parties exercise parental responsibility over the child in loco parentis to the extent required for the proper fulfilment of their duties.
-
-<sup>2</sup> Foster parents must be consulted before any important decisions are taken regarding the child.
-
 ##### B. Scope
 
 ##### I. In general
 
-###### Art. 301[^403]
+###### Art. 300[^402]
+
+<sup>1</sup> If a child is placed in foster care with third parties, unless the relevant orders provide otherwise, these third parties exercise parental responsibility over the child in loco parentis to the extent required for the proper fulfilment of their duties.
+
+<sup>2</sup> Foster parents must be consulted before any important decisions are taken regarding the child. <br>**Art. 301**[^403]
 
 <sup>1</sup> The parents raise and care for a child with his or her best interests in mind and take all necessary decisions unless the child has capacity to act.
 
@@ -3798,7 +3796,7 @@ The child protection authority shall withdraw parental responsibility:[^435]
 
 ##### 3. Representation for the child
 
-###### Art. 314a<sup>bis</sup>[^439]
+###### Art. 314a<sup>bis</sup> [^439]
 
 <sup>1</sup> If necessary, the child protection authority shall order the child to be represented and appoint a person experienced in welfare and legal matters as the child's deputy.
 
@@ -4109,7 +4107,7 @@ A child subject to guardianship has the same legal status as a child subject to 
 
 ##### 2. Asserting claims
 
-###### Art. 334<sup>bis</sup>[^485]
+###### Art. 334<sup>bis</sup> [^485]
 
 <sup>1</sup> The compensation due to children or grandchildren may be claimed on the debtor’s death.
 
@@ -4470,7 +4468,7 @@ The following persons are entitled in the following order to represent the perso
 - 2. a deputy with a right to act as representative in relation to medical procedures;
 - 3. any person who as a spouse or registered partner cohabits with the person lacking capacity of judgement or who regularly and personally provides him or her with support;
 - 4. any person who cohabits with the person lacking capacity of judgement and who regularly and personally provides him or her with support;
-- 5. issue who regularly and personally provide the person lacking capacity of judgement with support;
+- 5. children and descendants who regularly and personally provide the person lacking capacity of judgement with support;
 - 6. the parents, if they regularly and personally provide the person lacking capacity of judgement with support;
 - 7. siblings, if they regularly and personally provide the person lacking capacity of judgement with support.
 
@@ -7783,7 +7781,7 @@ The cantons are authorised to set minimum separation distances for plantations d
 
 ###### Art. 689
 
-<sup>1</sup> Every landowner is obliged to receive the waters flowing naturally from a higher-lying parcel of land, such as rain water, melting snow and water from unchannelled springs.
+<sup>1</sup> Every landowner is obliged to receive the waters flowing naturally from a higher-lying parcel of land, such as rainwater, melting snow and water from unchannelled springs.
 
 <sup>2</sup> No person may alter the natural course of flow to his or her neighbour’s damage.
 
@@ -8925,7 +8923,7 @@ The provisions governing the exercise of the right of reversion apply to all rig
 
 ###### Art. 779i[^652]
 
-<sup>1</sup> Provided the building right is recorded in the land register, the landowner is entitled to established a lien thereon against each current holder as security for up to three annual payments.
+<sup>1</sup> Provided the building right is recorded in the land register, the landowner is entitled to establish a lien thereon against each current holder as security for up to three annual payments.
 
 <sup>2</sup> Where the remuneration does not consist of equal annual payments, the landowner is entitled to record a statutory lien for an amount aggregating three annual payments.
 
@@ -9534,7 +9532,7 @@ A lien in favour of the vendor, co-heirs or co-owners in undivided shares must b
 
 <sup>2</sup> Application for such entry must be made within four months of completion of the work.
 
-<sup>3</sup> The lien is entered only if the claim has been acknowledged by the owner or confirmed in a court judgment and may not be requested if the owner provides the claimant with adequate security.
+<sup>3</sup> The lien is entered only if the claim has been acknowledged by the owner or confirmed in a court judgment and may not be requested if the owner provides the claimant with adequate security for the claim together with default interest for the period of ten years.[^677]
 
 <sup>4</sup> If the property is indisputably administrative assets and if the owner's liability for the debt is not based on contractual obligations, the owner shall be liable to the tradesmen or building contractor for debts that are acknowledged or determined by a court in accordance with the provisions on a debt subject to a simple surety, provided a written claim for the debt making reference to the statutory surety was made against the owner no later than four months after completion of the work.
 
@@ -9558,7 +9556,7 @@ If more than one statutory building contractor’s lien is recorded in the land 
 
 <sup>3</sup> Once an interested party has had the beginning of the work noted in the land register, until the time limit for registration has expired, liens may only be registered in the form of mortgage contracts.
 
-#### Chapter Three:[^677] Mortgage Certificates
+#### Chapter Three:[^678] Mortgage Certificates
 
 ##### A. Mortgage certificate
 
@@ -9795,7 +9793,7 @@ Registered or bearer bonds may be secured by a mortgage:
 - 1. by issuing a mortgage contract or a mortgage certificate for the entire series and appointing an agent for the creditors and the borrower;
 - 2. by establishing a mortgage right for the entire bond issue in favour of the issuer and establishing a mortgage on that debt in favour of the bond holders.
 
-###### Art. 876–883[^678]
+###### Art. 876–883[^679]
 
 ### Title Twenty-Three: Charges on Chattels
 
@@ -9821,9 +9819,9 @@ Registered or bearer bonds may be secured by a mortgage:
 
 <sup>1</sup> A general lien on livestock to secure the claims of lending institutions and co-operatives authorised to carry out such transactions by the competent authority of the canton in which they have their seat may be established without transfer of possession by entry in a public register and notification to the debt enforcement office.
 
-<sup>2</sup> The Federal Council regulates the keeping of the register.[^679]
+<sup>2</sup> The Federal Council regulates the keeping of the register.[^680]
 
-<sup>3</sup> The cantons may levy fees for entries in the register and the associated administration; they determine the register districts and the responsible officials.[^680]
+<sup>3</sup> The cantons may levy fees for entries in the register and the associated administration; they determine the register districts and the responsible officials.[^681]
 
 ##### 3. Subordinate pledge
 
@@ -9963,7 +9961,7 @@ Any agreement stipulating that the pledged chattel will become the property of t
 
 <sup>2</sup> In the case of other securities, the certificate must be delivered and either endorsed or accompanied by a declaration of assignment.
 
-<sup>3</sup> The pledging of intermediated securities is governed exclusively by the Intermediated Securities Act of 3 October 2008[^681].[^682]
+<sup>3</sup> The pledging of intermediated securities is governed exclusively by the Intermediated Securities Act of 3 October 2008[^682].[^683]
 
 ##### III. In the case of documents of title to goods
 
@@ -9989,13 +9987,13 @@ A subordinate pledge of a debt is valid only if the prior ranking pledgee is not
 
 <sup>2</sup> However, where such subsidiary rights are evidenced by separate documents, unless otherwise agreed, they are also covered by pledged to the extent that the pledge has been validly established.
 
-##### II. Representation of pledged shares and capital contributions to limited liability companies<sup>[^683]</sup>
+##### II. Representation of pledged shares and capital contributions to limited liability companies<sup>[^684]</sup>
 
 ###### Art. 905
 
 <sup>1</sup> Pledged shares are represented at general meetings of shareholders by the shareholder rather than the pledgee.
 
-<sup>2</sup> Pledged capital contributions to a limited liability company are represented in the members' general meeting by the member rather than the pledgee.[^684]
+<sup>2</sup> Pledged capital contributions to a limited liability company are represented in the members' general meeting by the member rather than the pledgee.[^685]
 
 ##### III. Administration and payment
 
@@ -10089,11 +10087,11 @@ Commercial purchases with right of repurchase are deemed equivalent to pawnbroki
 
 <sup>1</sup> Cantonal law may issue further regulations governing pawnbroking.
 
-<sup>2</sup> ...[^685]
+<sup>2</sup> ...[^686]
 
 #### Chapter Four: ...
 
-###### Art. 916–918[^686]
+###### Art. 916–918[^687]
 
 ## Division Three: Possession and the Land Register
 
@@ -10233,9 +10231,9 @@ A person who takes possession of a chattel in good faith in order to become its 
 
 ###### Art. 934
 
-<sup>1</sup> A possessor whose chattel has been stolen or lost, or who has otherwise been dispossessed of it against his or her will, may reclaim it from any possessor within a period of five years. Article 722 is reserved.[^687]
+<sup>1</sup> A possessor whose chattel has been stolen or lost, or who has otherwise been dispossessed of it against his or her will, may reclaim it from any possessor within a period of five years. Article 722 is reserved.[^688]
 
-<sup>1bis</sup> The right to recover an object of cultural heritage as defined by Article 2 paragraph 1 of the Cultural Property Transfer Act of 20 June 2003[^688], possession of which has been lost against the owner’s will, prescribes one year after the owner becomes aware of where and by whom such object is being held, but at the latest 30 years after the loss.[^689]
+<sup>1bis</sup> The right to recover an object of cultural heritage as defined by Article 2 paragraph 1 of the Cultural Property Transfer Act of 20 June 2003[^689], possession of which has been lost against the owner’s will, prescribes one year after the owner becomes aware of where and by whom such object is being held, but at the latest 30 years after the loss.[^690]
 
 <sup>2</sup> If a chattel has been sold at public auction, or on the market, or by a merchant dealing in goods of the same kind, it may be reclaimed from the first and any subsequent bona fide purchaser only against reimbursement of the price paid.
 
@@ -10315,15 +10313,15 @@ A possessor fulfilling the requirements of adverse possession may count his or h
 
 <sup>2</sup> It consists of the main register, the plans, property directories, supporting documents and property descriptions appended to the main register, and the journal.
 
-<sup>3</sup> The land register may be kept on paper or electronically.[^690]
+<sup>3</sup> The land register may be kept on paper or electronically.[^691]
 
-<sup>4</sup> Where the land register is kept electronically, legal effect attaches to such data as are properly stored in the system and legible in letters and figures or displayed on plans by means of the technical capabilities of the devices and equipment used by the land register office.[^691]
+<sup>4</sup> Where the land register is kept electronically, legal effect attaches to such data as are properly stored in the system and legible in letters and figures or displayed on plans by means of the technical capabilities of the devices and equipment used by the land register office.[^692]
 
 ##### 2. Registered data
 
 ##### a. Object
 
-###### Art. 943[^692]
+###### Art. 943[^693]
 
 <sup>1</sup>
 
@@ -10344,7 +10342,7 @@ The following are recorded in the land register as immovable property:
 
 <sup>2</sup> If registered immovable property is transformed into property that is not subject to registration, it is deleted from the land register.
 
-<sup>3</sup> ...[^693]
+<sup>3</sup> ...[^694]
 
 ##### 3. Registers
 
@@ -10392,7 +10390,7 @@ The following data is entered in separate sections on each folio:
 
 ##### 4. Implementing ordinances
 
-##### a. In general<sup>[^694]</sup>
+##### a. In general<sup>[^695]</sup>
 
 ###### Art. 949
 
@@ -10402,7 +10400,7 @@ The following data is entered in separate sections on each folio:
 
 ##### b. For electronic registers
 
-###### Art. 949a[^695]
+###### Art. 949a[^696]
 
 <sup>1</sup> A canton wishing to keep the land register electronically must obtain the approval of the Federal Department of Justice and Police.
 
@@ -10422,7 +10420,7 @@ The Federal Council regulates:
 
 ##### 4a. Personal identifier in the land register
 
-###### Art. 949b[^696]
+###### Art. 949b[^697]
 
 <sup>1</sup> The land register offices shall systematically use the OASI number to identify persons.
 
@@ -10430,13 +10428,13 @@ The Federal Council regulates:
 
 ##### 4b. National immovable property search
 
-###### Art. 949c[^697]
+###### Art. 949c[^698]
 
 The Federal Council shall regulate the national search by the competent authorities for immovable properties in which a person identified by their OASI number holds rights.
 
 ##### 4c. Commissioning private individuals to use the electronic version of the land register
 
-###### Art. 949d[^698]
+###### Art. 949d[^699]
 
 <sup>1</sup>
 
@@ -10450,11 +10448,11 @@ The cantons which maintain the land register electronically may commission priva
 
 ##### 5. Official cadastral survey
 
-###### Art. 950[^699]
+###### Art. 950[^700]
 
 <sup>1</sup> The entry for and description of each parcel of land in the register are based on the official cadastral survey, and in particular on a plan drawn for the land register.
 
-<sup>2</sup> The Geoinformation Act of 5 October 2007[^700] regulates the qualitative and technical requirements of the official cadastral survey.
+<sup>2</sup> The Geoinformation Act of 5 October 2007[^701] regulates the qualitative and technical requirements of the official cadastral survey.
 
 ##### II. Keeping the register
 
@@ -10484,7 +10482,7 @@ The cantons which maintain the land register electronically may commission priva
 
 <sup>1</sup> The cantons are responsible for setting up the land register offices, the demarcation of the districts, the appointment and remuneration of officials and supervision arrangements.
 
-<sup>2</sup> The regulations issued by the cantons, save for those concerning the appointment and remuneration of officials, are subject to approval by the Confederation.[^701]
+<sup>2</sup> The regulations issued by the cantons, save for those concerning the appointment and remuneration of officials, are subject to approval by the Confederation.[^702]
 
 ##### 3. Fees
 
@@ -10494,7 +10492,7 @@ The cantons which maintain the land register electronically may commission priva
 
 <sup>2</sup> No charge may be made for entries relating to land improvements or to land exchanges for the purpose of agricultural consolidation.
 
-##### III. Liability[^702]
+##### III. Liability[^703]
 
 ###### Art. 955
 
@@ -10506,7 +10504,7 @@ The cantons which maintain the land register electronically may commission priva
 
 ##### IV. Administrative supervision
 
-###### Art. 956[^703]
+###### Art. 956[^704]
 
 <sup>1</sup> The management of the land register offices is subject to the administrative supervision of the cantons.
 
@@ -10516,7 +10514,7 @@ The cantons which maintain the land register electronically may commission priva
 
 ##### 1. Right of appeal
 
-###### Art. 956a[^704]
+###### Art. 956a[^705]
 
 <sup>1</sup> A ruling issued by the land register office may be contested before an authority designated by the canton; a ruling includes the unlawful refusal to carry out or delay in carrying out an official act.
 
@@ -10532,13 +10530,13 @@ The following persons are entitled to appeal:
 
 ##### 2. Appeal proceedings
 
-###### Art. 956b[^705]
+###### Art. 956b[^706]
 
 <sup>1</sup> The period within which an appeal to the cantonal appellate authorities must be filed amounts to 30 days.
 
 <sup>2</sup> Where the land register office refuses to carry out or delays in carrying out a specific official act, however, an appeal may be filed at any time.
 
-###### Art. 957[^706]
+###### Art. 957[^707]
 
 #### B. Registration
 
@@ -10573,8 +10571,8 @@ The following rights to immovable property are recorded in the land register:
 Restrictions on powers of disposal may be entered under priority notice for individual parcels of land if they result from:
 
 - 1. an official order made to secure disputed or enforceable claims;
-- 2.[^707] a distraint order;
-- 3.[^708] a case in which entry under priority notice is envisaged by law, such as a remainderman’s expectancy.
+- 2.[^708] a distraint order;
+- 3.[^709] a case in which entry under priority notice is envisaged by law, such as a remainderman’s expectancy.
 
 <sup>2</sup> On entry under priority notice, the restrictions on powers of disposal become effective against all subsequently acquired rights.
 
@@ -10591,11 +10589,11 @@ Provisional entries may be made in the land register:
 
 <sup>2</sup> They are made either with the consent of all interested parties or by court order and the right, provided it is later confirmed, becomes effective in rem as of the date of the provisional entry.
 
-<sup>3</sup> The court rules on the application and, provided the applicant satisfies the court of his or her entitlement, approves the provisional entry, precisely specifying its nature, duration and effect and, where necessary, setting a time limit within which the applicant must bring an action to assert his or her rights.[^709]
+<sup>3</sup> The court rules on the application and, provided the applicant satisfies the court of his or her entitlement, approves the provisional entry, precisely specifying its nature, duration and effect and, where necessary, setting a time limit within which the applicant must bring an action to assert his or her rights.[^710]
 
 ##### d. Entry of subordinate rights
 
-###### Art. 961a[^710]
+###### Art. 961a[^711]
 
 A priority notice in the land register does not preclude the registration of a right with a subordinate rank.
 
@@ -10603,7 +10601,7 @@ A priority notice in the land register does not preclude the registration of a r
 
 ##### 1. Restrictions under public law
 
-###### Art. 962[^711]
+###### Art. 962[^712]
 
 <sup>1</sup> The state authority or another public body must arrange for a public law restriction on ownership ordered in respect of a specific property that imposes a permanent restriction on use or power of disposal or duty relating to the property on the owner to be noted in the land register.
 
@@ -10613,7 +10611,7 @@ A priority notice in the land register does not preclude the registration of a r
 
 ##### 2. Of representatives
 
-###### Art. 962a[^712]
+###### Art. 962a[^713]
 
 The following may be noted in the land register:
 
@@ -10687,7 +10685,7 @@ Easements are entered and deleted on the folios of both the dominant and servien
 
 ###### Art. 969
 
-<sup>1</sup> The registrar must notify interested parties of all dispositions in the land register made without their knowledge; he or she shall, in particular, notify any acquisition of ownership by a third party to parties with rights of pre-emption which are entered under priority notice in the land register or to parties with rights which exist by law and are evident from the land register.[^713]
+<sup>1</sup> The registrar must notify interested parties of all dispositions in the land register made without their knowledge; he or she shall, in particular, notify any acquisition of ownership by a third party to parties with rights of pre-emption which are entered under priority notice in the land register or to parties with rights which exist by law and are evident from the land register.[^714]
 
 <sup>2</sup> The time limit for challenging such dispositions begins on receipt of such notification.
 
@@ -10695,7 +10693,7 @@ Easements are entered and deleted on the folios of both the dominant and servien
 
 ##### I. Information and right of consultation
 
-###### Art. 970[^714]
+###### Art. 970[^715]
 
 <sup>1</sup> Any person showing a legitimate interest is entitled to consult the land register or to be provided with an extract.
 
@@ -10713,7 +10711,7 @@ A person is entitled to obtain the following information from the main register 
 
 ##### II. Publication
 
-###### Art. 970a[^715]
+###### Art. 970a[^716]
 
 <sup>1</sup> The cantons may provide that all acquisitions of immovable property be published.
 
@@ -10747,7 +10745,7 @@ A person is entitled to obtain the following information from the main register 
 
 <sup>1</sup> Any person who, relying in good faith on an entry in the land register, has acquired property or any other right in rem in reliance thereon, is protected in such acquisition.
 
-<sup>2</sup> This rule does not apply to boundaries of land in areas designated by the cantons as being in permanent danger of ground displacement.[^716]
+<sup>2</sup> This rule does not apply to boundaries of land in areas designated by the cantons as being in permanent danger of ground displacement.[^717]
 
 ##### 3. In relation to third parties acting in bad faith
 
@@ -10765,7 +10763,7 @@ A person is entitled to obtain the following information from the main register 
 
 ##### 1. On the division of property
 
-###### Art. 974a[^717]
+###### Art. 974a[^718]
 
 <sup>1</sup> If a property is divided, the easements, priority notices and notes for each divided part must be revised.
 
@@ -10775,7 +10773,7 @@ A person is entitled to obtain the following information from the main register 
 
 ##### 2. In the case of the consolidation of parcels of land
 
-###### Art. 974b[^718]
+###### Art. 974b[^719]
 
 <sup>1</sup> Two or more parcels of land belonging to one owner may only be consolidated if no mortgage rights or real burdens have to be transferred from the individual parcels to the consolidated property or if the creditor consents.
 
@@ -10785,7 +10783,7 @@ A person is entitled to obtain the following information from the main register 
 
 <sup>4</sup> The provisions on revision on the division of property apply by analogy.
 
-##### II. Unwarranted entries[^719]
+##### II. Unwarranted entries[^720]
 
 ###### Art. 975
 
@@ -10797,7 +10795,7 @@ A person is entitled to obtain the following information from the main register 
 
 ##### 1. Clearly insignificant entries
 
-###### Art. 976[^720]
+###### Art. 976[^721]
 
 The land register may delete an entry *ex officio* if the entry:
 
@@ -10810,7 +10808,7 @@ The land register may delete an entry *ex officio* if the entry:
 
 ##### a. In general
 
-###### Art. 976a[^721]
+###### Art. 976a[^722]
 
 <sup>1</sup> If an entry in all probability has no legal importance, in particular because according to the supporting documents or the circumstances it does not relate to the property, then any person encumbered may request its deletion.
 
@@ -10818,7 +10816,7 @@ The land register may delete an entry *ex officio* if the entry:
 
 ##### b. On objection
 
-###### Art. 976b[^722]
+###### Art. 976b[^723]
 
 <sup>1</sup> If the beneficiary files an objection, the land register office shall reassess the request for deletion at the request of the encumbered person.
 
@@ -10826,7 +10824,7 @@ The land register may delete an entry *ex officio* if the entry:
 
 ##### 3. Public revision procedure
 
-###### Art. 976c[^723]
+###### Art. 976c[^724]
 
 <sup>1</sup> If conditions have changed in fact or law in a specific area and as a result a large number of easements, priority notices or notes have completely or largely lapsed or if the situation can no longer be determined, the authority designated by the canton may order a revision in this area.
 
@@ -10834,7 +10832,7 @@ The land register may delete an entry *ex officio* if the entry:
 
 <sup>3</sup> The cantons shall regulate the details and the procedure. They may further simplify the revision procedure or issue regulations that deviate from federal law.
 
-##### IV. Corrections[^724]
+##### IV. Corrections[^725]
 
 ###### Art. 977
 
@@ -10844,9 +10842,9 @@ The land register may delete an entry *ex officio* if the entry:
 
 <sup>3</sup> The land registrar may correct typographical errors of his or her own accord in accordance with regulations to be issued by the Federal Council.
 
-# Final Title: <br>Commencement and Implementing Provisions[^725]
+# Final Title: <br>Commencement and Implementing Provisions[^726]
 
-## Chapter One: Application of Former and New Law[^726]
+## Chapter One: Application of Former and New Law[^727]
 
 ### A. General provisions
 
@@ -10904,7 +10902,7 @@ The legal effects of circumstances which occurred while the previous law was sti
 
 #### IIa. Central civil register database
 
-###### Art. 6a[^727]
+###### Art. 6a[^728]
 
 <sup>1</sup> The Federal Council regulates the transition from the former procedure for keeping the civil register to the electronic civil register.
 
@@ -10912,39 +10910,39 @@ The legal effects of circumstances which occurred while the previous law was sti
 
 #### III. Legal entities
 
-##### 1. In general<sup>[^728]</sup>
+##### 1. In general<sup>[^729]</sup>
 
-###### Art. 6b[^729]
+###### Art. 6b[^730]
 
 <sup>1</sup> Associations of persons and institutions or foundations that had acquired legal personality under the previous law, retain their personality under the new law even where they would not acquire legal personality under the new law.
 
 <sup>2</sup> Existing legal entities that require to be entered in the public register in accordance with this Code must register within five years of the commencement of the new law even if no provision was made for registration under the previous law and are no longer recognised as legal entities on expiry of this time limit.
 
-<sup>2bis</sup> Religious foundations and family foundation that are not entered in the commercial register when the Amendment of 12 December 2014 (Art. 52 para. 2) comes into force continue to be recognised as legal entities. They must be entered in the commercial register within five years of the Amendment coming into force. The Federal Council shall take the special circumstances of religious foundations into account when determining the requirements for entry in the commercial register.[^730]
+<sup>2bis</sup> Religious foundations and family foundation that are not entered in the commercial register when the Amendment of 12 December 2014 (Art. 52 para. 2) comes into force continue to be recognised as legal entities. They must be entered in the commercial register within five years of the Amendment coming into force. The Federal Council shall take the special circumstances of religious foundations into account when determining the requirements for entry in the commercial register.[^731]
 
 <sup>3</sup> The status of the legal personality of all legal entities is determined by the new law as soon as this Code comes into force.
 
 ##### 1a. Associations that must be entered in the commercial register
 
-###### Art. 6b<sup>bis</sup>[^731]
+###### Art. 6b<sup>bis</sup> [^732]
 
 Existing associations in accordance with Article 61 paragraph 2 must meet the requirements specified in Articles 61*a* and 69 paragraph 2 within 18 months of the Amendment of 19 March 2021 coming into force. Existing associations in accordance with Article 61 paragraph 2 number 3 must also be entered in the commercial register within this period.
 
 ##### 2. Accounting and auditors
 
-###### Art. 6c[^732]
+###### Art. 6c[^733]
 
-The provisions of the Amendment of 16 December 2005[^733] relating to accounting and auditors apply from first financial year that begins on or after the commencement of this Code.
+The provisions of the Amendment of 16 December 2005[^734] relating to accounting and auditors apply from first financial year that begins on or after the commencement of this Code.
 
 ##### 3. Employee benefits schemes
 
-###### Art. 6c<sup>bis</sup>[^734]
+###### Art. 6c<sup>bis</sup> [^735]
 
 The competent supervisory authority may at the request of the board of trustees amend the objects of an employee benefits scheme in accordance with Article 89*a* paragraph 7 established before the Amendment of 14 June 2024 came into force, provided the amendment of the objects involves their extension to include benefits under Article 89*a* paragraph 8 number 4.
 
 #### IV. Protection of the individual against violence, threats or stalking
 
-###### Art. 6d[^735]
+###### Art. 6d[^736]
 
 The new law applies to proceedings that are already pending when the amendment of 14 December 2018 comes into force.
 
@@ -10952,27 +10950,27 @@ The new law applies to proceedings that are already pending when the amendment o
 
 #### I. Marriage
 
-###### Art. 7[^736]
+###### Art. 7[^737]
 
-<sup>1</sup> The new law applies to marriage as soon as the Federal Act of 26 June 1998[^737] has come into force.
+<sup>1</sup> The new law applies to marriage as soon as the Federal Act of 26 June 1998[^738] has come into force.
 
 <sup>2</sup> Marriages subject to grounds for annulment under the previous law may, once the new law has come into force, only be annulled under the new law. However the period that has lapsed before this date will be taken into account in determining time limits.
 
 #### I<sup>bis</sup>. Annulment of marriages involving minors
 
-###### Art. 7a[^738]
+###### Art. 7a[^739]
 
 <sup>1</sup> The new law applies to the annulment of marriages involving minors that were registered before the Amendment of 14 June 2024 came into force.
 
 <sup>2</sup> If both spouses have reached 18 years of age when the new law comes into force, the grounds for nullity may be claimed only by the spouse who was a minor when the partnership was registered and had not yet reached 25 years of age when the action for annulment was filed.
 
-#### I<sup>ter</sup>. Divorce[^739]
+#### I<sup>ter</sup>. Divorce[^740]
 
 ##### 1. Principle
 
-###### Art. 7a<sup>bis</sup>[^740]
+###### Art. 7a<sup>bis</sup> [^741]
 
-<sup>1</sup> Divorce proceedings are governed by the new law as soon as the Federal Act of 26 June 1998[^741] has come into force.
+<sup>1</sup> Divorce proceedings are governed by the new law as soon as the Federal Act of 26 June 1998[^742] has come into force.
 
 <sup>2</sup> Divorces that had taken full legal effect under the previous law remain valid; the new provisions on enforcement apply to periodic maintenance payments or lump sum settlement that are fixed as an alternative to maintenance or as a maintenance contribution.
 
@@ -10980,9 +10978,9 @@ The new law applies to proceedings that are already pending when the amendment o
 
 ##### 2. Pending divorce proceedings
 
-###### Art. 7b[^742]
+###### Art. 7b[^743]
 
-<sup>1</sup> The new law applies to divorce proceedings that are pending on the commencement of the Federal Act of 26 June 1998[^743] and which must be judged by a cantonal authority.
+<sup>1</sup> The new law applies to divorce proceedings that are pending on the commencement of the Federal Act of 26 June 1998[^744] and which must be judged by a cantonal authority.
 
 <sup>2</sup> New legal requests that are required due to the change in the applicable law are permitted; uncontested parts of the judgment remain binding, unless they are materially so closely connected with the requests that remain to be judged that it makes sense to reassess the entire case
 
@@ -10990,13 +10988,13 @@ The new law applies to proceedings that are already pending when the amendment o
 
 ##### 3. Period of separation for pending divorce proceedings
 
-###### Art. 7c[^744]
+###### Art. 7c[^745]
 
-For divorce proceedings that are pending on commencement of the Amendment of 19 December 2003[^745] and must be judged by a cantonal authority, the period of separation under the new law applies.
+For divorce proceedings that are pending on commencement of the Amendment of 19 December 2003[^746] and must be judged by a cantonal authority, the period of separation under the new law applies.
 
 ##### 4. Occupational pension
 
-###### Art. 7d[^746]
+###### Art. 7d[^747]
 
 <sup>1</sup> The new law on occupational pensions on divorce applies as soon as the amendment of 19 June 2015 comes into force.
 
@@ -11006,11 +11004,11 @@ For divorce proceedings that are pending on commencement of the Amendment of 19 
 
 ##### 5. Conversion of existing pensions
 
-###### Art. 7e[^747]
+###### Art. 7e[^748]
 
 <sup>1</sup> If on divorce under the previous law the court, when deciding on the equitable division of pensions, has awarded compensation to the entitled spouse in the form of a pension that terminates on the death of the liable or the entitled spouse, the entitled spouse may, within one year of the amendment of 19 June 2015 coming into force, demand that he or she be granted a life-long pension in accordance with Article 124*a* instead, should the liable spouse draw an old-age pension or an invalidity pension after the commencement of the statutory pension age.
 
-<sup>2</sup> In the case of decisions made abroad, jurisdiction is determined by Article 64 of the Federal Act of 18 December 1987[^748] on International Private Law.
+<sup>2</sup> In the case of decisions made abroad, jurisdiction is determined by Article 64 of the Federal Act of 18 December 1987[^749] on International Private Law.
 
 <sup>3</sup> Any pension payments already made under previous law are considered part of the pension awarded.
 
@@ -11018,33 +11016,33 @@ For divorce proceedings that are pending on commencement of the Amendment of 19 
 
 ##### 1. Principle
 
-###### Art. 8[^749]
+###### Art. 8[^750]
 
 For the effects of the marriage in general, the new law applies as soon as the Federal Act of 5 October 1984 has come into force.
 
 ##### 2. Surname
 
-###### Art. 8a[^750]
+###### Art. 8a[^751]
 
 A spouse who changed his or her name on marriage before the amendment to this Code of 30 September 2011 came into force may declare to the civil registrar at any time that he or she wishes to use his or her name before marriage again.
 
 ##### 3. Citizenship
 
-###### Art. 8b[^751]
+###### Art. 8b[^752]
 
 A Swiss woman who married under the previous law may within one year of the new law coming into force declare to the competent authority of her former canton of origin that she wishes to retain the citizenship that she held as a single woman.
 
-#### II. Marital property law applicable to marriages contracted before 1 January 1912<sup>[^752]</sup>
+#### II. Marital property law applicable to marriages contracted before 1 January 1912<sup>[^753]</sup>
 
-###### Art. 9[^753]
+###### Art. 9[^754]
 
 The legal effects on marital property of marriages contracted before 1 January 1912 are governed by the provisions of the Civil Code on the application of the previous and new law that came into force on that day.
 
-#### II<sup>bis</sup>. Marital property law applicable to marriages contracted after 1 January 1912<sup>[^754]</sup>
+#### II<sup>bis</sup>. Marital property law applicable to marriages contracted after 1 January 1912<sup>[^755]</sup>
 
 ##### 1. In general
 
-###### Art. 9a[^755]
+###### Art. 9a[^756]
 
 <sup>1</sup> The new law applies to marriages that exist when the Federal Act of 5 October 1984 comes into force, unless otherwise provided.
 
@@ -11054,7 +11052,7 @@ The legal effects on marital property of marriages contracted before 1 January 1
 
 ##### a. Change to the bodies of assets
 
-###### Art. 9b[^756]
+###### Art. 9b[^757]
 
 <sup>1</sup> Spouses who have hitherto been subject to a union of property regime are now subject to the regulations on participation in acquired property in relation to each other and to third parties.
 
@@ -11064,13 +11062,13 @@ The legal effects on marital property of marriages contracted before 1 January 1
 
 ##### b. Preferential right
 
-###### Art. 9c[^757]
+###### Art. 9c[^758]
 
 In the event of the husband's bankruptcy and the distraint of his assets, the previous provisions on the wife's right to compensation in respect of property that she has brought into the marriage and which is no longer available continue to apply for ten years after the new law comes into force.
 
 ##### c. Division of marital property under the new law
 
-###### Art. 9d[^758]
+###### Art. 9d[^759]
 
 <sup>1</sup> After the new law comes into force, the division of marital property between the spouses is governed for the entire duration of the previous and the new statutory marital property regime by the regulations on participation in acquired property, unless the spouses have completed the division of marital property in accordance with the provisions on union of property at the time when the new law comes into force.
 
@@ -11080,7 +11078,7 @@ In the event of the husband's bankruptcy and the distraint of his assets, the pr
 
 ##### 3. Retention of the union of property regime
 
-###### Art. 9e[^759]
+###### Art. 9e[^760]
 
 <sup>1</sup> Spouses subject to the statutory marital property regime of union of property who have not changed this marital property regime by marital agreement may by one year at the latest after the new law comes into force elect to retain the union of property regime by filing a joint written declaration with the marital property register office at their domicile; the marital property register office shall maintain a register of such declarations that anyone may inspect.
 
@@ -11090,17 +11088,17 @@ In the event of the husband's bankruptcy and the distraint of his assets, the pr
 
 ##### 4. Retention of separation of property by operation of law or by court order
 
-###### Art. 9f[^760]
+###### Art. 9f[^761]
 
 In the case of a separation of property established by operation of the law or by court order, the spouses are subject to the new provisions on the separation of property.
 
 ##### 4a. Marital property law applicable to same-sex marriages contracted abroad before the full entry into force of the Amendment of <br>18 December 2020
 
-###### Art. 9g[^761]
+###### Art. 9g[^762]
 
 <sup>1</sup> In the case of same-sex married couple who were married abroad before the Amendment of 18 December 2020 came into full legal force, the statutory marital property regime of participation in acquired property applies retrospectively from the date of marriage, unless the couple agrees otherwise by marital agreement or property agreement.
 
-<sup>2</sup> Before this Amendment comes into force in full, either spouse may give written notice to the other that the current marital property regime will be maintained in accordance with Article 18 of the Same-Sex Partnership Act of 18 June 2004[^762] (SSPA) until the date of full entry into force.
+<sup>2</sup> Before this Amendment comes into force in full, either spouse may give written notice to the other that the current marital property regime will be maintained in accordance with Article 18 of the Same-Sex Partnership Act of 18 June 2004[^763] (SSPA) until the date of full entry into force.
 
 <sup>3</sup> The current marital property regime in accordance with Article 18 SSPA shall also be retained if an action seeking to dissolve the marital property regime under Swiss law is pending when this Amendment comes into full legal force.
 
@@ -11110,7 +11108,7 @@ In the case of a separation of property established by operation of the law or b
 
 ##### a. In general
 
-###### Art. 10[^763]
+###### Art. 10[^764]
 
 <sup>1</sup> If the spouses have entered into a marital agreement in accordance with the Civil Code, this marital agreement continues to apply and their entire marital property regime continues to be governed by the previous law, subject to the reservation of the provisions of this Title on separate property, legal effect on third parties and the contractual separation of property.
 
@@ -11120,7 +11118,7 @@ In the case of a separation of property established by operation of the law or b
 
 ##### b. Legal effect in relation to third parties
 
-###### Art. 10a[^764]
+###### Art. 10a[^765]
 
 <sup>1</sup> The marital property regime may only be cited in opposition to a third party if that third party is or should be aware of it.
 
@@ -11128,7 +11126,7 @@ In the case of a separation of property established by operation of the law or b
 
 ##### c. Application of the new law
 
-###### Art. 10b[^765]
+###### Art. 10b[^766]
 
 <sup>1</sup> Spouses subject to a union of property regime who have changed this marital property regime by marital agreement may by one year at the latest after the new law comes into force elect to make their legal rights subject to the new statutory marital property regime of participation in acquired property by filing of a joint written declaration with marital property register office at their domicile.
 
@@ -11136,19 +11134,19 @@ In the case of a separation of property established by operation of the law or b
 
 ##### d. Contractual separation of property according to previous law
 
-###### Art. 10c[^766]
+###### Art. 10c[^767]
 
 If the spouses agreed to a separation of property under the previous law, they are subject in future to the new provisions on the separation of property.
 
 ##### e. Marital agreements concluded with a view to the new law coming into force
 
-###### Art. 10d[^767]
+###### Art. 10d[^768]
 
 Marital agreements concluded before the Federal Act of 5 October 1984 comes into force but which are intended to take effect only under the new law do not require the approval of the child protection authority.
 
 ##### f. Register of marital property
 
-###### Art. 10e[^768]
+###### Art. 10e[^769]
 
 <sup>1</sup> After the Federal Act of 5 October 1984 comes into force, no further entries will be made in the register of marital property.
 
@@ -11156,19 +11154,19 @@ Marital agreements concluded before the Federal Act of 5 October 1984 comes into
 
 ##### 6. Repayment of debts in the case of separation of assets under the law of marital property
 
-###### Art. 11[^769]
+###### Art. 11[^770]
 
 If a separation of assets under the law of marital property in connection with the new law coming into force causes serious difficulties for a spouse who is liable to pay debts or the replace property that is due, he or she may request additional time to pay; the debt must be secured if this is justified by the circumstances.
 
 ##### 7. Protection of creditors
 
-###### Art. 11a[^770]
+###### Art. 11a[^771]
 
 If the marital property rights change when the Federal Act of 5 October 1984 comes into force, the provisions on the protection the creditors in the event of a change in the marital property regime govern liability.
 
 #### III. The parent-child relationship in general
 
-###### Art. 12[^771]
+###### Art. 12[^772]
 
 <sup>1</sup> As soon as this Code comes into force, the establishment and effects of the parent-child relationship are governed by the new law; the surname and the citizenship acquired under previous law are retained.
 
@@ -11176,37 +11174,37 @@ If the marital property rights change when the Federal Act of 5 October 1984 com
 
 <sup>3</sup> A transfer or withdrawal of parental authority officially ordered under the previous law remains effective after the new law comes into force.
 
-<sup>4</sup> When the Amendment of 21 June 2013 comes into force, if parental responsibility is assigned to only one parent, the other parent may within one year of this Amendment coming into force request the competent authority to order joint parental responsibility. Article 298*b* applies *mutatis mutandis*.[^772]
+<sup>4</sup> When the Amendment of 21 June 2013 comes into force, if parental responsibility is assigned to only one parent, the other parent may within one year of this Amendment coming into force request the competent authority to order joint parental responsibility. Article 298*b* applies *mutatis mutandis*.[^773]
 
-<sup>5</sup> A parent whose parental responsibility is revoked on divorce may file a request with the competent court only if the divorce was decreed less than five years before the Amendment of 21 June 2013 comes into force.[^773]
+<sup>5</sup> A parent whose parental responsibility is revoked on divorce may file a request with the competent court only if the divorce was decreed less than five years before the Amendment of 21 June 2013 comes into force.[^774]
 
 #### III<sup>bis</sup>. Adoption
 
 ##### 1. Continuation of the previous law
 
-###### Art. 12a[^774]
+###### Art. 12a[^775]
 
-<sup>1</sup> An adoption pronounced before the new provisions of the Federal Act of 30 June 1972 on the Amendment of the Swiss Civil Code come into force continues to be governed by the law that came into force on 1 January 1912[^775]; consents validly given in accordance with this law remain effective in every case.
+<sup>1</sup> An adoption pronounced before the new provisions of the Federal Act of 30 June 1972 on the Amendment of the Swiss Civil Code come into force continues to be governed by the law that came into force on 1 January 1912[^776]; consents validly given in accordance with this law remain effective in every case.
 
-<sup>2</sup> Persons who are not yet 20 years old when the Federal Act of 7 October 1994 comes into force may still be adopted in accordance with the provisions on minority after attaining majority provided the application is filed within two years of the Federal Act coming into force and of their 20<sup>th</sup> birthday.[^776]
+<sup>2</sup> Persons who are not yet 20 years old when the Federal Act of 7 October 1994 comes into force may still be adopted in accordance with the provisions on minority after attaining majority provided the application is filed within two years of the Federal Act coming into force and of their 20<sup>th</sup> birthday.[^777]
 
 ##### 2. Pending proceedings
 
-###### Art. 12b[^777]
+###### Art. 12b[^778]
 
 The new law applies to adoption procedures pending at the time the amendment of 17 June 2016 comes into force.
 
 ##### 3. Application of the new law
 
-###### Art. 12c[^778]
+###### Art. 12c[^779]
 
 The provisions of the amendment of 17 June 2016 on the confidentiality of adoption information, on information about the biological parents and their direct descendants and on the possibility of arranging contact between the biological parents and the child also apply to adoptions which are granted prior to the amendment coming into force or which are pending at the time it comes into force.
 
-###### Art. 12c<sup>bis</sup>[^779]
+###### Art. 12c<sup>bis</sup>[^780]
 
 #### III<sup>ter</sup>. Contesting a declaration of legitimacy
 
-###### Art. 12d[^780]
+###### Art. 12d[^781]
 
 The contesting of a declaration of legitimacy made under the previous law is governed by analogy by the provisions of the new laws on the contesting of recognition following the parents' marriage.
 
@@ -11214,7 +11212,7 @@ The contesting of a declaration of legitimacy made under the previous law is gov
 
 ##### 1. Pending actions
 
-###### Art. 13[^781]
+###### Art. 13[^782]
 
 <sup>1</sup> Actions pending when the new law comes into force are judged in accordance with the new law.
 
@@ -11222,7 +11220,7 @@ The contesting of a declaration of legitimacy made under the previous law is gov
 
 ##### 2. New actions
 
-###### Art. 13a[^782]
+###### Art. 13a[^783]
 
 <sup>1</sup> If a pecuniary obligation on the father's part is established by court decision or by contract before the new law comes into force, and if the child has not yet reached the age of ten when the new law comes into force, the child may within two years bring an action under the provisions of the new law to have the parent-child relationship declared.
 
@@ -11230,7 +11228,7 @@ The contesting of a declaration of legitimacy made under the previous law is gov
 
 #### IV<sup>bis</sup>. Time limit for declaring or challenging the parent-child relationship
 
-###### Art. 13b[^783]
+###### Art. 13b[^784]
 
 Any person who attains majority due to the Federal Act of 7 October 1994 coming into force may in any case file an action within one year to declare or challenge the parent-child relationship.
 
@@ -11240,11 +11238,11 @@ Any person who attains majority due to the Federal Act of 7 October 1994 coming 
 
 ##### 2. Pending proceedings
 
-###### Art. 13c[^784]
+###### Art. 13c[^785]
 
 The child may apply for the revision of any maintenance payments set in an approved maintenance agreement or in a decision before the amendment of 20 March 2015 came into force. If they were set at the same time as maintenance payments to one of the parents, payments shall only be revised if there has been a substantial change in circumstances.
 
-**Art. 13**c<sup>bis</sup> [^785]
+**Art. 13**c<sup>bis</sup> [^786]
 
 <sup>1</sup> The new legislation applies to proceedings that are pending at the time of the amendment of 20 March 2015 coming into force.
 
@@ -11252,7 +11250,7 @@ The child may apply for the revision of any maintenance payments set in an appro
 
 #### IV<sup>quater</sup>. Name of the child
 
-###### Art. 13d[^786]
+###### Art. 13d[^787]
 
 <sup>1</sup> If after the amendment to this Code of 30 September 2011 comes into force the parents on the basis of a declaration under Article 8*a* of this Title no longer have the same surname, they may declare within one year of the new law coming into force that their children will take the surname before marriage of the parent who made the declaration.
 
@@ -11264,21 +11262,21 @@ The child may apply for the revision of any maintenance payments set in an appro
 
 ##### 1. Existing measures
 
-###### Art. 14[^787]
+###### Art. 14[^788]
 
-<sup>1</sup> The new law governs adult protection as soon as the Amendment of 19 December 2008[^788] comes into force.
+<sup>1</sup> The new law governs adult protection as soon as the Amendment of 19 December 2008[^789] comes into force.
 
 <sup>2</sup> Persons who have been made wards of court under the previous law shall be made subject to a general deputyship under the new law. The adult protection authority shall adapt to the new law as soon as possible. Unless the authority has decided otherwise in the case of extended parental responsibility, parents are exempt from the obligation to prepare an inventory, report and file accounts regularly and to obtain consent for certain transactions.
 
 <sup>3</sup> Other measures ordered under the previous law cease to apply three years after the Amendment of 19 December 2008 comes into force unless the adult protection authority transforms them into a measure under the new law.
 
-<sup>4</sup> Where a doctor based on Article 397*b* paragraph 2 in its version of 1 January 1981[^789] ordered the care-related detention of a mentally ill person, this measure shall continue to apply. The relevant institution shall notify the adult protection authority six months at the latest after the new law comes into force whether it regarded the requirements for hospitalisation to be met. The adult protection authority shall carry out the required enquiries in accordance with the provisions on regular review and if applicable confirm the hospitalisation decision.
+<sup>4</sup> Where a doctor based on Article 397*b* paragraph 2 in its version of 1 January 1981[^790] ordered the care-related detention of a mentally ill person, this measure shall continue to apply. The relevant institution shall notify the adult protection authority six months at the latest after the new law comes into force whether it regarded the requirements for hospitalisation to be met. The adult protection authority shall carry out the required enquiries in accordance with the provisions on regular review and if applicable confirm the hospitalisation decision.
 
 ##### 2. Pending proceedings
 
-###### Art. 14a[^790]
+###### Art. 14a[^791]
 
-<sup>1</sup> Pending proceedings shall be continued by the new competent authority after the Amendment of 19 December 2008[^791] comes into force.
+<sup>1</sup> Pending proceedings shall be continued by the new competent authority after the Amendment of 19 December 2008[^792] comes into force.
 
 <sup>2</sup> The new procedural law applies.
 
@@ -11338,7 +11336,7 @@ The child may apply for the revision of any maintenance payments set in an appro
 
 ##### 1. Trees on another person's land
 
-###### Art. 20[^792]
+###### Art. 20[^793]
 
 <sup>1</sup> Existing rights of ownership in relation to trees on another person's land continue to be recognised under cantonal law.
 
@@ -11348,13 +11346,13 @@ The child may apply for the revision of any maintenance payments set in an appro
 
 ##### a. Original
 
-###### Art. 20<sup>bis</sup>[^793]
+###### Art. 20<sup>bis</sup> [^794]
 
 Condominium governed by the former cantonal law is subject to the new provisions of this Code even if the storeys or parts of storeys are not divided into self-contained dwellings or business units.
 
 ##### b. Converted
 
-###### Art. 20<sup>ter</sup>[^794]
+###### Art. 20<sup>ter</sup> [^795]
 
 <sup>1</sup> The cantons may also make condominium recorded in the land register in forms that accord with the law that came into force on 1 January 1912 subject to the new regulations on condominium.
 
@@ -11362,7 +11360,7 @@ Condominium governed by the former cantonal law is subject to the new provisions
 
 ##### c. Correction of the land registers
 
-###### Art. 20<sup>quater</sup>[^795]
+###### Art. 20<sup>quater</sup> [^796]
 
 In order to make the converted condominium subject to the new regulations and to register existing condominium, the cantons may order the correction of the land registers and issue special procedural regulations for this purpose.
 
@@ -11372,7 +11370,7 @@ In order to make the converted condominium subject to the new regulations and to
 
 <sup>1</sup>The easements created before this Code comes into force remain valid following the introduction of the land register even if not registered, but until registered may not be enforced against third parties acting in good faith.
 
-<sup>2</sup> Obligations ancillary to easements that were established before the amendment of 11 December 2009[^796] came into force and which are based solely on land register supporting documents may continue to be cited in opposition to third parties who rely on the land register in good faith.[^797]
+<sup>2</sup> Obligations ancillary to easements that were established before the amendment of 11 December 2009[^797] came into force and which are based solely on land register supporting documents may continue to be cited in opposition to third parties who rely on the land register in good faith.[^798]
 
 #### VI. Mortgage rights
 
@@ -11446,11 +11444,11 @@ For liens existing when this Code comes into force, the termination of the secur
 
 <sup>1</sup> In relation to a fixed ranking position or the right of a creditor to claim a vacant position or an advancement in ranking, the new law applies on the introduction of the land register and in every case from five years after this Code comes into force, subject to the reservation of creditors' existing special claims.
 
-<sup>2</sup> The cantons may enact further transitional provisions.[^798]
+<sup>2</sup> The cantons may enact further transitional provisions.[^799]
 
 ##### 8. ...
 
-###### Art. 31and 32[^799]
+###### Art. 31and 32[^800]
 
 ##### 9. Equal status of previous forms of lien with those under the new law
 
@@ -11460,11 +11458,11 @@ For liens existing when this Code comes into force, the termination of the secur
 
 <sup>2</sup> If this occurs, the provisions of this Code also apply to such cantonal liens from the date on which the Code comes into force.
 
-<sup>3</sup> ...[^800]
+<sup>3</sup> ...[^801]
 
 ##### 10. Continued application of previous law to existing forms of lien
 
-###### Art. 33a[^801]
+###### Art. 33a[^802]
 
 <sup>1</sup> Land charge certificates and mortgage certificates issued in series remain recorded in the land register.
 
@@ -11474,9 +11472,9 @@ For liens existing when this Code comes into force, the termination of the secur
 
 ##### 11. Conversion the form of the mortgage certificate
 
-###### Art. 33b[^802]
+###### Art. 33b[^803]
 
-The landowner and the mortgage certificate creditors may jointly request in writing that a mortgage certificate on paper recorded before the amendment of 11 December 2009[^803] comes into force be converted into a register mortgage certificate.
+The landowner and the mortgage certificate creditors may jointly request in writing that a mortgage certificate on paper recorded before the amendment of 11 December 2009[^804] comes into force be converted into a register mortgage certificate.
 
 #### VII. Charges on chattels
 
@@ -11518,15 +11516,15 @@ When this Code comes into force, possession becomes subject to the new law.
 
 ###### Art. 38
 
-<sup>1</sup> After consulting the cantons, the Federal Council shall draw up a plan for the introduction of the land register. It may delegate this responsibility to the competent department or office.[^804]
+<sup>1</sup> After consulting the cantons, the Federal Council shall draw up a plan for the introduction of the land register. It may delegate this responsibility to the competent department or office.[^805]
 
-<sup>2</sup> ...[^805]
+<sup>2</sup> ...[^806]
 
 ##### 2. Official cadastral survey
 
 ##### a. ...
 
-###### Art. 39[^806]
+###### Art. 39[^807]
 
 ##### b. Relation to the land register
 
@@ -11540,11 +11538,11 @@ When this Code comes into force, possession becomes subject to the new law.
 
 ###### Art. 41
 
-<sup>1</sup> ...[^807]
+<sup>1</sup> ...[^808]
 
 <sup>2</sup> The surveying and the introduction of the land register may be carried out successively for the individual districts of a canton.
 
-###### Art. 42[^808]
+###### Art. 42[^809]
 
 ##### 3. Registration of rights in rem
 
@@ -11566,11 +11564,11 @@ When this Code comes into force, possession becomes subject to the new law.
 
 <sup>2</sup> The Confederation or the cantons may however enact legislation to have all rights in rem that are not recorded in the land register declared invalid after a specific date subject to prior notice.
 
-<sup>3</sup> Unregistered public law real burdens and statutory liens under cantonal law created before the amendment of 11 December 2009[^809] comes into force may for a period of ten years from the date on which the amendment comes into force be cited in opposition to third parties who rely on the land register in good faith.[^810]
+<sup>3</sup> Unregistered public law real burdens and statutory liens under cantonal law created before the amendment of 11 December 2009[^810] comes into force may for a period of ten years from the date on which the amendment comes into force be cited in opposition to third parties who rely on the land register in good faith.[^811]
 
 ##### 4. Abolished rights
 
-###### Art. 45[^811]
+###### Art. 45[^812]
 
 <sup>1</sup> Rights in rem that may no longer be established under the land register law such as the ownership of trees on another person's land, liens on usufructs and suchlike are not recorded in the land register but must be noted in an appropriate manner.
 
@@ -11602,7 +11600,7 @@ The property law under this Code in general comes into force even if the land re
 
 ### F. Prescription
 
-###### Art. 49[^812]
+###### Art. 49[^813]
 
 <sup>1</sup> Where the new law specifies a longer period than the previous law, the new law applies, provided prescription has not yet taken effect under the previous law.
 
@@ -11632,13 +11630,13 @@ On commencement of the Civil Code, cantonal civil law provisions are repealed un
 
 ###### Art. 52
 
-<sup>1</sup> The cantons shall enact the provisions required to supplement the Civil Code, including in particular those governing the competent authorities[^813] and the establishment of civil registries, guardianship authorities and land register offices.
+<sup>1</sup> The cantons shall enact the provisions required to supplement the Civil Code, including in particular those governing the competent authorities[^814] and the establishment of civil registries, guardianship authorities and land register offices.
 
-<sup>2</sup> The cantons shall enact any such supplementary provisions as are required to implement the Civil Code and may do so provisionally in the form of ordinances.[^814]
+<sup>2</sup> The cantons shall enact any such supplementary provisions as are required to implement the Civil Code and may do so provisionally in the form of ordinances.[^815]
 
-<sup>3</sup> Cantonal provisions on register law require federal approval.[^815]
+<sup>3</sup> Cantonal provisions on register law require federal approval.[^816]
 
-<sup>4</sup> Notice of cantonal provisions on other matters must be given to the Federal Office of Justice.[^816]
+<sup>4</sup> Notice of cantonal provisions on other matters must be given to the Federal Office of Justice.[^817]
 
 #### II. Substitute ordinances
 
@@ -11656,11 +11654,11 @@ On commencement of the Civil Code, cantonal civil law provisions are repealed un
 
 <sup>2</sup> Where the Civil Code does not make express reference to a court or an administrative authority, the cantons may designate either as the competent authority.
 
-<sup>3</sup> Unless the Civil Procedure Code of 19 December 2008[^817] applies, the cantons regulate proceedings.[^818]
+<sup>3</sup> Unless the Civil Procedure Code of 19 December 2008[^818] applies, the cantons regulate proceedings.[^819]
 
 ### D. Public deeds
 
-#### I. In general[^819]
+#### I. In general[^820]
 
 ###### Art. 55
 
@@ -11670,19 +11668,19 @@ On commencement of the Civil Code, cantonal civil law provisions are repealed un
 
 #### II. Electronic copies and legalisations
 
-###### Art. 55a[^820]
+###### Art. 55a[^821]
 
 <sup>1</sup> The cantons may authorise the authenticating officials to make electronic copies of the public deeds that they issue.
 
 <sup>2</sup> They may also authorise the authenticating officials to certify electronically that the electronic copies that they create correspond to the original documents on paper and that the signatures are genuine.
 
-<sup>3</sup> The authenticating official must use a qualified electronic signature based on a qualified certificate from a recognised provider of certification services in accordance with the Federal Act of 18 March 2016[^821] on Electronic Signatures.[^822]
+<sup>3</sup> The authenticating official must use a qualified electronic signature based on a qualified certificate from a recognised provider of certification services in accordance with the Federal Act of 18 March 2016[^822] on Electronic Signatures.[^823]
 
 <sup>4</sup> The Federal Council shall issue implementing provisions that guarantee the interoperability of computer systems and the integrity, authenticity and security of the data.
 
 ### E. Allocation of water rights
 
-###### Art. 56[^823]
+###### Art. 56[^824]
 
 Until such time as federal law regulates the allocation of water rights, the following provision applies:
 
@@ -11690,23 +11688,23 @@ Rights to public waters may be recorded in the land register as distinct and per
 
 ### F.–H. ...
 
-###### Art. 57[^824]
+###### Art. 57[^825]
 
 ### J. Debt enforcement and bankruptcy
 
-###### Art. 58[^825]
+###### Art. 58[^826]
 
-When this Code comes into force, the Federal Act of 11 April 1889[^826] on Debt enforcement and Bankruptcy is amended as follows:
+When this Code comes into force, the Federal Act of 11 April 1889[^827] on Debt enforcement and Bankruptcy is amended as follows:
 
-...[^827]
+...[^828]
 
 ### K. Application of Swiss and foreign law
 
-###### Art. 59[^828]
+###### Art. 59[^829]
 
-<sup>1</sup> The Federal Act of 25 June 1891[^829] on the Civil Law Status of Immigrants and Temporary Residents remains in force in respect of the legal status of Swiss nationals abroad and of foreigners in Switzerland and insofar as different laws apply in the cantons.
+<sup>1</sup> The Federal Act of 25 June 1891[^830] on the Civil Law Status of Immigrants and Temporary Residents remains in force in respect of the legal status of Swiss nationals abroad and of foreigners in Switzerland and insofar as different laws apply in the cantons.
 
-<sup>2</sup> ...[^830]
+<sup>2</sup> ...[^831]
 
 <sup>3</sup> The following provisions are inserted in the Federal Act of 25 June 1891:
 
@@ -11716,23 +11714,23 @@ Art. 7*a*–7*i*
 
 ### L. Repeal of federal civil law
 
-###### Art. 60[^831]
+###### Art. 60[^832]
 
 <sup>1</sup> When this Code comes into force, any provisions of federal civil law which contradict it are repealed.
 
-<sup>2</sup> In particular, the following are repealed: the Federal Act of 24 December 1874[^832] on the Determination and Documentation of Civil Status and Marriage; the Federal Act of 22 June 1881[^833] on Personal Capacity to Act; the Federal Act of 14 June 1881[^834] on the Code of Obligations.
+<sup>2</sup> In particular, the following are repealed: the Federal Act of 24 December 1874[^833] on the Determination and Documentation of Civil Status and Marriage; the Federal Act of 22 June 1881[^834] on Personal Capacity to Act; the Federal Act of 14 June 1881[^835] on the Code of Obligations.
 
 <sup>3</sup> The special acts concerning the railways, steamships, the post, telegraph and telephone services, the seizure and compulsory liquidation of railways, the laws relating to factory employment and liability arising from the operation of factories and other enterprises, and all federal laws on matters governed by the Code of Obligations which have been enacted to supplement the Federal Act of 14 June 1881 on the Code of Obligations, remain in force.
 
 ### M. Final Provision
 
-###### Art. 61[^835]
+###### Art. 61[^836]
 
 <sup>1</sup> This Code comes into force on 1 January 1912.
 
 <sup>2</sup> Subject to the Federal Assembly’s approval, the Federal Council is authorised to declare individual provisions effective at an earlier date.
 
-# Text of the Previous Provisions[^836] of Title Six
+# Text of the Previous Provisions[^837] of Title Six
 
 ## Title Six: Marital Property Law
 
@@ -12414,163 +12412,164 @@ Art. 7*a*–7*i*
 [^674]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^675]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^676]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^677]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^678]: Repealed by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), with effect from 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^679]: Amended by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^677]: Amended by No II of the FA of 20 Dec. 2024 (Construction Defects), in force since 1 Jan. 2026 (AS 2025 270; BBl 2022 2743).
+[^678]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^679]: Repealed by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), with effect from 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^680]: Amended by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^681]: SR 957.1
-[^682]: Inserted by Annex No 1 of the Intermediated Securities Act of 3 Oct. 2008, in force since 1 Jan. 2010 (AS 2009 3577; BBl 2006 9315).
-[^683]: Inserted by Annex No 1 of the FA of 16 Dec. 2005 (Law on limited liability companies and modifications to the law on companies limited by shares, cooperatives, the commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^681]: Amended by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^682]: SR 957.1
+[^683]: Inserted by Annex No 1 of the Intermediated Securities Act of 3 Oct. 2008, in force since 1 Jan. 2010 (AS 2009 3577; BBl 2006 9315).
 [^684]: Inserted by Annex No 1 of the FA of 16 Dec. 2005 (Law on limited liability companies and modifications to the law on companies limited by shares, cooperatives, the commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^685]: Repealed by Section II 21 of the FA of 15 Dec. 1989 on the Approval of Cantonal Decrees by the Confederation, with effect from 1 Feb. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^686]: Repealed by Art. 52 No 2 of the Mortgage Bond Act of 25 June 1930, with effect from 1 Feb. 1931 (BS 2 747; BBl 1925 III 527).
-[^687]: Amended by No I of the FA of 4 Oct. 2002 (Article of Basic Principles: Animals), in force since 1 April 2003 (AS 2003 463; BBl 2002 4164 5086).
-[^688]: SR 444.1
-[^689]: Inserted by Art. 32 No 1 of the Federal Act on Transfer of Cultural Heritage of 20 June 2003, in force since 1 June 2005 (AS 2005 1869; BBl 2002 535).
-[^690]: Inserted by Annex 1 of the FA of 19 Dec. 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^685]: Inserted by Annex No 1 of the FA of 16 Dec. 2005 (Law on limited liability companies and modifications to the law on companies limited by shares, cooperatives, the commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^686]: Repealed by Section II 21 of the FA of 15 Dec. 1989 on the Approval of Cantonal Decrees by the Confederation, with effect from 1 Feb. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^687]: Repealed by Art. 52 No 2 of the Mortgage Bond Act of 25 June 1930, with effect from 1 Feb. 1931 (BS 2 747; BBl 1925 III 527).
+[^688]: Amended by No I of the FA of 4 Oct. 2002 (Article of Basic Principles: Animals), in force since 1 April 2003 (AS 2003 463; BBl 2002 4164 5086).
+[^689]: SR 444.1
+[^690]: Inserted by Art. 32 No 1 of the Federal Act on Transfer of Cultural Heritage of 20 June 2003, in force since 1 June 2005 (AS 2005 1869; BBl 2002 535).
 [^691]: Inserted by Annex 1 of the FA of 19 Dec. 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^692]: Amended by No I of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^693]: Repealed by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immoveable Property Law) and the Code of Obligations (Sale of Immoveable Property), with effect from 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^694]: Amended by No 1 of the FA of 19 Dec. 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^695]: Inserted by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land; AS 1993 1404; BBl 1988 III 953). Amended by No 1 of the FA of 19 Dec. 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^696]: Inserted by No I 2 of the FA of 15 Dec. 2017 (Registration of Civil Status and Land Register), in force since 1 Jan. 2023 (AS 2018 4017; 2021 917; BBl 2014 3551).
+[^692]: Inserted by Annex 1 of the FA of 19 Dec. 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^693]: Amended by No I of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^694]: Repealed by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immoveable Property Law) and the Code of Obligations (Sale of Immoveable Property), with effect from 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^695]: Amended by No 1 of the FA of 19 Dec. 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^696]: Inserted by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land; AS 1993 1404; BBl 1988 III 953). Amended by No 1 of the FA of 19 Dec. 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
 [^697]: Inserted by No I 2 of the FA of 15 Dec. 2017 (Registration of Civil Status and Land Register), in force since 1 Jan. 2023 (AS 2018 4017; 2021 917; BBl 2014 3551).
-[^698]: Inserted by No I 2 of the FA of 15 Dec. 2017 (Registration of Civil Status and Land Register), in force since 1 Jan. 2019 (AS 2018 4017; BBl 2014 3551).
-[^699]: Amended by Annex No II of the FA of 5 Oct. 2007 on Geoinformation, in force since 1 July 2008 (AS 2008 2793; BBl 2006 7817).
-[^700]: SR 510.62
-[^701]: Amended by No II 21 of the FA of 15 Dec. 1989 on the Approval of Cantonal Decrees by the Confederation, in force since 1 Feb. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^702]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^698]: Inserted by No I 2 of the FA of 15 Dec. 2017 (Registration of Civil Status and Land Register), in force since 1 Jan. 2023 (AS 2018 4017; 2021 917; BBl 2014 3551).
+[^699]: Inserted by No I 2 of the FA of 15 Dec. 2017 (Registration of Civil Status and Land Register), in force since 1 Jan. 2019 (AS 2018 4017; BBl 2014 3551).
+[^700]: Amended by Annex No II of the FA of 5 Oct. 2007 on Geoinformation, in force since 1 July 2008 (AS 2008 2793; BBl 2006 7817).
+[^701]: SR 510.62
+[^702]: Amended by No II 21 of the FA of 15 Dec. 1989 on the Approval of Cantonal Decrees by the Confederation, in force since 1 Feb. 1991 (AS 1991 362; BBl 1988 II 1333).
 [^703]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^704]: Inserted by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^704]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^705]: Inserted by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^706]: Repealed by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), with effect from 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^707]: Amended by Annex No 4 of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^708]: Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^709]: Amended by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^710]: Inserted by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^711]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^712]: Inserted by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^713]: Amended by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^714]: Amended by Annex No 1 of the FA of 19 Dec 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^715]: Inserted by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land; AS 1993 1404; BBl 1988 III 953). Amended by Annex No 1 of the FA of 19 Dec. 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^716]: Inserted by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^717]: Inserted by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^706]: Inserted by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^707]: Repealed by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), with effect from 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^708]: Amended by Annex No 4 of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^709]: Amended by No I 4 of the Federal Act of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^710]: Amended by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^711]: Inserted by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^712]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^713]: Inserted by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^714]: Amended by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^715]: Amended by Annex No 1 of the FA of 19 Dec 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^716]: Inserted by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land; AS 1993 1404; BBl 1988 III 953). Amended by Annex No 1 of the FA of 19 Dec. 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^717]: Inserted by No I of the FA of 4 Oct. 1991 on the Partial Revision of the Civil Code (Immovable Property Law) and of the Code of Obligations (Purchase of Land), in force since 1 Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 [^718]: Inserted by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^719]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^719]: Inserted by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^720]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^721]: Inserted by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^721]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^722]: Inserted by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^723]: Inserted by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^724]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^725]: Amended by No I 4 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^724]: Inserted by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^725]: Amended by No I 1 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^726]: Amended by No I 4 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^727]: Inserted by No 1 of the FA of 5 Oct. 2001 (Electronic civil register), in force since 1 July 2004 (AS 2004 2911; BBl 2001 1639).
-[^728]: Amended by Annex No 1 of the FA of 16 Dec. 2005 (Law on limited liability companies and modifications to the law on companies limited by shares, cooperatives, the commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791;BBl 2002 3148, 2004 3969).
-[^729]: Originally Art. 6a. Previously Art. 7.
-[^730]: Inserted by No I 1 of the FA of 12 Dec. 2014 on the Implementation of the 2012 Revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^731]: Inserted by Annex 1 No 1 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^732]: Inserted by Annex No 1 of the FA of 16 Dec. 2005 (Law on limited liability companies and modifications to the law on companies limited by shares, cooperatives, the commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^733]: AS 2007 4791; BBl 2002 3148, 2004 3969
-[^734]: Inserted by No I of the FA of 14 June 2024 (Benefits from Employer-Sponsored Welfare Funds), in force since 1 Jan. 2025 (AS 2024 676; BBl 2023 2077, 2481).
-[^735]: Inserted by No I 1 of the FA of 14 Dec. 2018 on Improving the Protection given to Victims of Violence, in force since 1 July 2020 (AS 2019 2273; BBl 2017 7307).
-[^736]: Inserted by No I 4 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^737]: AS 1999 1118; BBl 1996 I 1
-[^738]: Inserted by No I of the FA of 14 June 2024 (Measures against Marriages involving Minors), in force since 1 Jan. 2025 (AS 2024 590; BBl 2023 2127).
-[^739]: Amended by No I of the FA of 14 June 2024 (Measures against Marriages involving Minors), in force since 1 Jan. 2025 (AS 2024 590; BBl 2023 2127).
-[^740]: Originally: Art. 7a. Inserted by No I 4 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^741]: AS 1999 1118; BBl 1996 I 1
-[^742]: Inserted by No I 4 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^743]: AS 1999 1118; BBl 1996 I 1
-[^744]: Inserted by No I of the FA of 19 Dec. 2003 (Period of Separation under Divorce Law), in force since 1 June 2004 (AS 2004 2161; BBl 2003 3927 5825).
-[^745]: AS 2004 2161
-[^746]: Inserted by No I of the FA of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^727]: Amended by No I 4 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^728]: Inserted by No 1 of the FA of 5 Oct. 2001 (Electronic civil register), in force since 1 July 2004 (AS 2004 2911; BBl 2001 1639).
+[^729]: Amended by Annex No 1 of the FA of 16 Dec. 2005 (Law on limited liability companies and modifications to the law on companies limited by shares, cooperatives, the commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791;BBl 2002 3148, 2004 3969).
+[^730]: Originally Art. 6a. Previously Art. 7.
+[^731]: Inserted by No I 1 of the FA of 12 Dec. 2014 on the Implementation of the 2012 Revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^732]: Inserted by Annex 1 No 1 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^733]: Inserted by Annex No 1 of the FA of 16 Dec. 2005 (Law on limited liability companies and modifications to the law on companies limited by shares, cooperatives, the commercial register and company names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^734]: AS 2007 4791; BBl 2002 3148, 2004 3969
+[^735]: Inserted by No I of the FA of 14 June 2024 (Benefits from Employer-Sponsored Welfare Funds), in force since 1 Jan. 2025 (AS 2024 676; BBl 2023 2077, 2481).
+[^736]: Inserted by No I 1 of the FA of 14 Dec. 2018 on Improving the Protection given to Victims of Violence, in force since 1 July 2020 (AS 2019 2273; BBl 2017 7307).
+[^737]: Inserted by No I 4 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^738]: AS 1999 1118; BBl 1996 I 1
+[^739]: Inserted by No I of the FA of 14 June 2024 (Measures against Marriages involving Minors), in force since 1 Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^740]: Amended by No I of the FA of 14 June 2024 (Measures against Marriages involving Minors), in force since 1 Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^741]: Originally: Art. 7a. Inserted by No I 4 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^742]: AS 1999 1118; BBl 1996 I 1
+[^743]: Inserted by No I 4 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^744]: AS 1999 1118; BBl 1996 I 1
+[^745]: Inserted by No I of the FA of 19 Dec. 2003 (Period of Separation under Divorce Law), in force since 1 June 2004 (AS 2004 2161; BBl 2003 3927 5825).
+[^746]: AS 2004 2161
 [^747]: Inserted by No I of the FA of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^748]: SR 291
-[^749]: Amended by No I 4 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^750]: Inserted by No I 2 of the FA of 5 Oct. 1984 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). Amended by No I of the FA of 30 Sept. 2011 (Name and Citizenship), in force since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^751]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^752]: For the application of the transitional law, see also the previous provisions of the Sixth Title at the end of the Civil Code.
-[^753]: Amended by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^754]: See the provisions applicable until 31 Dec. 1987 at the end of this text.
-[^755]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^748]: Inserted by No I of the FA of 19 June 2015 (Equitable Division of Pensions on Divorce), in force since 1 Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^749]: SR 291
+[^750]: Amended by No I 4 of the FA of 26 June 1998, in force since 1 Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^751]: Inserted by No I 2 of the FA of 5 Oct. 1984 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). Amended by No I of the FA of 30 Sept. 2011 (Name and Citizenship), in force since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^752]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^753]: For the application of the transitional law, see also the previous provisions of the Sixth Title at the end of the Civil Code.
+[^754]: Amended by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^755]: See the provisions applicable until 31 Dec. 1987 at the end of this text.
 [^756]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 [^757]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 [^758]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 [^759]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 [^760]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^761]: Inserted by No I of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 Jan. 2022, paras 1, 3 and 4 in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^762]: SR 211.231
-[^763]: Amended by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^764]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^761]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^762]: Inserted by No I of the FA of 18 Dec. 2020 (Marriage for All), in force since 1 Jan. 2022, paras 1, 3 and 4 in force since 1 July 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^763]: SR 211.231
+[^764]: Amended by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 [^765]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 [^766]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 [^767]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
 [^768]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^769]: Amended by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^770]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^771]: Amended by No I 2 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^772]: Inserted by No I of the FA of 21 June 2013 (Parental Responsibility), in force since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+[^769]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^770]: Amended by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^771]: Inserted by No I 2 of the FA of 5 Oct. 1984, in force since 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^772]: Amended by No I 2 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^773]: Inserted by No I of the FA of 21 June 2013 (Parental Responsibility), in force since 1 July 2014 (AS 2014 357; BBl 2011 9077).
-[^774]: Inserted by No I 3 of the FA of 30 June 1972, in force since 1 April 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^775]: Art. 465 Civil Code in the version of 1 Jan. 1912: 1 An adoptive child and his or her issue have the same rights of succession in respect of the adoptive parents as the issue of their marriage. 2 Adoptive parents and their blood relatives have no rights of succession in respect of an adoptive child.
-[^776]: Inserted by No I of the FA of 7 Oct. 1994, in force since 1 Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
-[^777]: Inserted by No I 3 of the FA of 30 June 1972 (AS 1972 2819; BBl 1971 I 1200). Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^774]: Inserted by No I of the FA of 21 June 2013 (Parental Responsibility), in force since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+[^775]: Inserted by No I 3 of the FA of 30 June 1972, in force since 1 April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^776]: Art. 465 Civil Code in the version of 1 Jan. 1912: 1 An adoptive child and his or her issue have the same rights of succession in respect of the adoptive parents as the issue of their marriage. 2 Adoptive parents and their blood relatives have no rights of succession in respect of an adoptive child.
+[^777]: Inserted by No I of the FA of 7 Oct. 1994, in force since 1 Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
 [^778]: Inserted by No I 3 of the FA of 30 June 1972 (AS 1972 2819; BBl 1971 I 1200). Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^779]: Inserted by Annex No 2 of the FA of 22 June 2001 on the Hague Convention on Adoption and on Measures to Protect Children in International Adoption Cases (AS 2002 3988; BBl 1999 5795). Repealed by No I of the FA of 17 June 2016 (Adoption), with effect from 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^780]: Inserted by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^781]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^782]: Inserted by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^783]: Inserted by No I of the FA of 7 Oct. 1994, in force since 1 Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
-[^784]: Inserted by No I of the FA of 7 Oct. 1994 (AS 1995 1126; BBl 1993 I 1169). Amended by No I of the FA of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^785]: Inserted by No I of the FA of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^786]: Inserted by No I of the FA of 30 Sept. 2011 (Name and Citizenship), in force since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^787]: Amended by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^788]: AS 2011 725
-[^789]: AS 1980 31
-[^790]: Inserted by No II of the FA of 6 Oct. 1978 (AS 1980 31; BBl 1977 III 1). Amended by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^791]: AS 2011 725
-[^792]: Amended by No IV of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^793]: Inserted by No IV of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^779]: Inserted by No I 3 of the FA of 30 June 1972 (AS 1972 2819; BBl 1971 I 1200). Amended by No I of the FA of 17 June 2016 (Adoption), in force since 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^780]: Inserted by Annex No 2 of the FA of 22 June 2001 on the Hague Convention on Adoption and on Measures to Protect Children in International Adoption Cases (AS 2002 3988; BBl 1999 5795). Repealed by No I of the FA of 17 June 2016 (Adoption), with effect from 1 Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^781]: Inserted by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^782]: Amended by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^783]: Inserted by No I 1 of the FA of 25 June 1976, in force since 1 Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^784]: Inserted by No I of the FA of 7 Oct. 1994, in force since 1 Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
+[^785]: Inserted by No I of the FA of 7 Oct. 1994 (AS 1995 1126; BBl 1993 I 1169). Amended by No I of the FA of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^786]: Inserted by No I of the FA of 20 March 2015 (Child Maintenance), in force since 1 Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^787]: Inserted by No I of the FA of 30 Sept. 2011 (Name and Citizenship), in force since 1 Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^788]: Amended by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^789]: AS 2011 725
+[^790]: AS 1980 31
+[^791]: Inserted by No II of the FA of 6 Oct. 1978 (AS 1980 31; BBl 1977 III 1). Amended by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^792]: AS 2011 725
+[^793]: Amended by No IV of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
 [^794]: Inserted by No IV of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
 [^795]: Inserted by No IV of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^796]: AS 2011 4637
-[^797]: Inserted by No I 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^798]: Amended by No II 21 of the FA of 15 Dec. 1989 on the Approval of Cantonal Legislation by the Confederation, in force since 1 Feb. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^799]: Repealed by No I 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), with effect from 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^800]: Repealed by No II 21 of the FA of 15 Dec. 1989 on the Approval of Cantonal Legislation by the Confederation (AS 1991 362; BBl 1988 II 1333).
-[^801]: Inserted by No I 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^796]: Inserted by No IV of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^797]: AS 2011 4637
+[^798]: Inserted by No I 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^799]: Amended by No II 21 of the FA of 15 Dec. 1989 on the Approval of Cantonal Legislation by the Confederation, in force since 1 Feb. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^800]: Repealed by No I 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), with effect from 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^801]: Repealed by No II 21 of the FA of 15 Dec. 1989 on the Approval of Cantonal Legislation by the Confederation (AS 1991 362; BBl 1988 II 1333).
 [^802]: Inserted by No I 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^803]: AS 2011 4637
-[^804]: Amended by Annex No II of the FA of 5 Oct. 2007 on Geoinformation, in force since 1 July 2008 (AS 2008 2793; BBl 2006 7817).
-[^805]: Repealed by Annex No II of the FA of 5 Oct. 2007 on Geoinformation, with effect from 1 July 2008 (AS 2008 2793; BBl 2006 7817).
-[^806]: Repealed by Annex No II of the FA of 5 Oct. 2007 on Geoinformation, with effect from 1 July 2008 (AS 2008 2793; BBl 2006 7817)
-[^807]: Repealed by Annex No II of the FA of 5 October 2007 on Geoinformation, with effect from 1 July 2008 (AS 2008 2793; BBl 2006 7817).
+[^803]: Inserted by No I 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^804]: AS 2011 4637
+[^805]: Amended by Annex No II of the FA of 5 Oct. 2007 on Geoinformation, in force since 1 July 2008 (AS 2008 2793; BBl 2006 7817).
+[^806]: Repealed by Annex No II of the FA of 5 Oct. 2007 on Geoinformation, with effect from 1 July 2008 (AS 2008 2793; BBl 2006 7817).
+[^807]: Repealed by Annex No II of the FA of 5 Oct. 2007 on Geoinformation, with effect from 1 July 2008 (AS 2008 2793; BBl 2006 7817)
 [^808]: Repealed by Annex No II of the FA of 5 October 2007 on Geoinformation, with effect from 1 July 2008 (AS 2008 2793; BBl 2006 7817).
-[^809]: AS 2011 4637
-[^810]: Inserted by No I 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^811]: Amended by No IV of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^812]: Amended by Annex No 3 of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^813]: Presently the Adult protection authority (see Art. 440).
-[^814]: Amended by No II 21 of the FA of 15 Dec. 1989 on Approval of Cantonal Decrees by the Confederation, in force since 1 Feb. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^815]: Amended by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^816]: Inserted by No II 21 of the FA of 15 Dec. 1989 on Approval of Cantonal Decrees by the Confederation, in force since 1 Feb. 1991 (AS 1991 362; BBl 1988 II 1333). Amended by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^817]: SR 272
-[^818]: Amended by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^819]: Amended by No I 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^820]: Inserted by No I 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^821]: SR 943.03
-[^822]: Amended by Annex No II 3 of the FA of 18 March 2016 on Electronic Signatures, in force since 1 Jan. 2017 (AS 2016 4651; BBl 2014 1001).
-[^823]: See current Art. 59 of the FA of 22 Dec. 1916 on Exploitation of Water Resources (SR 721.80).
-[^824]: Repealed by Art. 53 para. 1 item b of the FA of 8 Nov. 1934 on Banks and Savings Banks, with effect from 1 March 1935 (AS 51 117; BS 10 337; BBl 1934 I 171).
-[^825]: Last four articles renumbered owing to revocation of the original Art. 58 and 59, in accordance with No I of the Code of Obligations transitional provisions, in force since 1 Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845).
-[^826]: SR 281.1
-[^827]: For text, see the federal act referred to. For the wording of Art. 132bis, 141 para. 3 and 258 para. 4, see AS 24 233 Final Title Art. 60.
-[^828]: Last four articles renumbered owing to revocation of the original Art. 58 and 59, in accordance with No I of the Code of Obligations transitional provisions, in force since 1 Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845).
-[^829]: [BS 2 737; AS 1972 2819 II 1, 1977 237 II 1, 1986 122 II 1. AS 1988 1776 Annex No I para. a]. See current IPLA of 18 Dec. 1987 (SR 291).
-[^830]: Repealed by No I 2 of the FA of 5 Oct. 1984, with effect from 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^831]: Amended by No I of the Code of Obligations transitional provisions, in force since 1 Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845).
-[^832]: [AS 1 506]
-[^833]: [AS 5 556]
-[^834]: [AS 5 635, 11 490; BS 2 784 Art. 103 para. 1]
-[^835]: Last four articles renumbered owing to revocation of the original Art. 58 and 59, in accordance with No I of the Code of Obligations transitional provisions, in force since 1 Jan. 1912 (AS 27 317; BBl 1905 II 1, 1909 III 725, 1911 I 845).
-[^836]: BS 2 3. These provisions apply as transitional law insofar as provided by Art. 9a ff. Final Title (Revision of Marital Law of 5 Oct. 1984). The provisions have not been translated into English.
+[^809]: Repealed by Annex No II of the FA of 5 October 2007 on Geoinformation, with effect from 1 July 2008 (AS 2008 2793; BBl 2006 7817).
+[^810]: AS 2011 4637
+[^811]: Inserted by No I 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^812]: Amended by No IV of the FA of 19 Dec. 1963, in force since 1 Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^813]: Amended by Annex No 3 of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^814]: Presently the Adult protection authority (see Art. 440).
+[^815]: Amended by No II 21 of the FA of 15 Dec. 1989 on Approval of Cantonal Decrees by the Confederation, in force since 1 Feb. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^816]: Amended by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^817]: Inserted by No II 21 of the FA of 15 Dec. 1989 on Approval of Cantonal Decrees by the Confederation, in force since 1 Feb. 1991 (AS 1991 362; BBl 1988 II 1333). Amended by No I 2 of the FA of 19 Dec. 2008 (Adult Protection Law, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^818]: SR 272
+[^819]: Amended by Annex 1 No II 3 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^820]: Amended by No I 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^821]: Inserted by No I 2 of the FA of 11 Dec. 2009 (Register Mortgage Certificates and other amendments to Property Law), in force since 1 Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^822]: SR 943.03
+[^823]: Amended by Annex No II 3 of the FA of 18 March 2016 on Electronic Signatures, in force since 1 Jan. 2017 (AS 2016 4651; BBl 2014 1001).
+[^824]: See current Art. 59 of the FA of 22 Dec. 1916 on Exploitation of Water Resources (SR 721.80).
+[^825]: Repealed by Art. 53 para. 1 item b of the FA of 8 Nov. 1934 on Banks and Savings Banks, with effect from 1 March 1935 (AS 51 117; BS 10 337; BBl 1934 I 171).
+[^826]: Last four articles renumbered owing to revocation of the original Art. 58 and 59, in accordance with No I of the Code of Obligations transitional provisions, in force since 1 Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845).
+[^827]: SR 281.1
+[^828]: For text, see the federal act referred to. For the wording of Art. 132bis, 141 para. 3 and 258 para. 4, see AS 24 233 Final Title Art. 60.
+[^829]: Last four articles renumbered owing to revocation of the original Art. 58 and 59, in accordance with No I of the Code of Obligations transitional provisions, in force since 1 Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845).
+[^830]: [BS 2 737; AS 1972 2819 II 1, 1977 237 II 1, 1986 122 II 1. AS 1988 1776 Annex No I para. a]. See current IPLA of 18 Dec. 1987 (SR 291).
+[^831]: Repealed by No I 2 of the FA of 5 Oct. 1984, with effect from 1 Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^832]: Amended by No I of the Code of Obligations transitional provisions, in force since 1 Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845).
+[^833]: [AS 1 506]
+[^834]: [AS 5 556]
+[^835]: [AS 5 635, 11 490; BS 2 784 Art. 103 para. 1]
+[^836]: Last four articles renumbered owing to revocation of the original Art. 58 and 59, in accordance with No I of the Code of Obligations transitional provisions, in force since 1 Jan. 1912 (AS 27 317; BBl 1905 II 1, 1909 III 725, 1911 I 845).
+[^837]: BS 2 3. These provisions apply as transitional law insofar as provided by Art. 9a ff. Final Title (Revision of Marital Law of 5 Oct. 1984). The provisions have not been translated into English..
