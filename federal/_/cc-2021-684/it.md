@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/684"
 title: "Ordinanza del 3 novembre 2021 concernente la consulenza agricola e in economia domestica rurale (Ordinanza sulla consulenza agricola)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/684/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-684-20220101-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/684/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2021-684-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente la consulenza agricola e<br>in economia domestica rural
 
 (Ordinanza sulla consulenza agricola)
 
-del 3 novembre 2021 (Stato 1° gennaio 2022)
+del 3 novembre 2021 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -87,7 +87,7 @@ La centrale di consulenza ha i compiti seguenti:
 
 <sup>3</sup> Agridea sostiene in particolare i suoi membri e i servizi di consulenza dei Cantoni.
 
-<sup>4</sup> L’Ufficio federale dell’agricoltura (UFAG) e la Conferenza dei direttori cantonali dell’agricoltura stipulano una convenzione sulle prestazioni nella quale indicano ad Agridea i campi d’attività prioritari e attività specifiche.
+<sup>4</sup> L’Ufficio federale dell’agricoltura (UFAG), la Conferenza dei direttori cantonali dell’agricoltura e Agridea stipulano di volta in volta per quattro anni una convenzione quadro nella quale definiscono i campi d’attività prioritari, gli ambiti tematici e le attività specifiche di Agridea nell’ambito dei compiti di cui all’articolo 4.[^2]
 
 ###### Art. 6 Compiti dei servizi di consulenza dei Cantoni e di organizzazioni
 
@@ -119,23 +119,29 @@ Il personale specializzato di Agridea e dei servizi di consulenza di organizzazi
 
 # Sezione 3: Aiuti finanziari
 
-###### Art. 8 Aiuti finanziari per Agridea
+###### Art. 8[^3] Aiuti finanziari per Agridea
 
-<sup>1</sup> Nell’ambito dei crediti autorizzati, sulla base della convenzione sulle prestazioni di cui all’articolo 5 capoverso 4, l’UFAG concede ad Agridea aiuti finanziari per eseguire i compiti di cui all’articolo 4.
+<sup>1</sup> Nell’ambito dei crediti autorizzati, sulla base della convenzione quadro di cui all’articolo 5 capoverso 4, l’UFAG concede ad Agridea aiuti finanziari per eseguire i compiti di cui all’articolo 4.
 
-<sup>2</sup> La concessione degli aiuti finanziari è disciplinata sotto forma di un contratto tra l’UFAG e Agridea. Questo disciplina l’importo dell’aiuto finanziario nel quadro dei mezzi finanziari autorizzati dal Parlamento, la durata dell’aiuto finanziario e il resoconto annuale.
+<sup>2</sup>
+
+La concessione degli aiuti finanziari è disciplinata sotto forma di un contratto tra l’UFAG e Agridea. Questo disciplina in particolare:
+
+- a. l’importo dell’aiuto finanziario e le tranche annuali;
+- b. i campi d’attività prioritari, gli ambiti tematici e le attività specifiche oggetto del sostegno;
+- c. le esigenze qualitative per quanto riguarda l’attuazione della strategia imprenditoriale e il conseguimento degli obiettivi aziendali di Agridea;
+- d. la durata dell’aiuto finanziario;
+- e. il resoconto annuale.
 
 <sup>3</sup>
 
-Agridea fa un resoconto annuale all’UFAG sulle sue attività e sull’impiego dei mezzi finanziari. A tal fine fornisce all’UFAG i documenti seguenti:
+Agridea fa un resoconto annuale all’UFAG sulle sue attività e sull’impiego dei mezzi finanziari. A tal fine gli mette a disposizione i seguenti documenti:
 
 - a. il rapporto d’esercizio;
 - b. il consuntivo;
-- c. il preventivo;
-- d. il programma d’attività annuale;
-- e. il rapporto annuale sul conseguimento degli obiettivi secondo la convenzione sulle prestazioni;
-
-<sup>4</sup> Per l’adempimento dei suoi compiti può ricorrere a prestazioni di terzi.
+- c. il preventivo per l’anno successivo;
+- d. il programma d’attività per l’anno successivo;
+- e. il rapporto annuale sul programma d’attività dell’anno precedente, sull’attuazione della strategia imprenditoriale e sul conseguimento degli obiettivi aziendali.
 
 ###### Art. 9 Aiuti finanziari per i servizi di consulenza delle organizzazioni
 
@@ -169,13 +175,13 @@ Nell’ambito dei crediti autorizzati, l’UFAG concede aiuti finanziari ai serv
 
 <sup>1</sup> L’UFAG, su richiesta, può concedere aiuti finanziari a promotori provenienti dalla filiera agroalimentare per accertamenti preliminari in vista dello sviluppo di progetti innovativi.
 
-<sup>2</sup> Gli accertamenti preliminari in vista dello sviluppo di progetti innovativi sono finalizzati a consentire al promotore di pianificare progetti innovativi e di verificarne la fattibilità, in particolare nell’ottica di progetti di sviluppo regionale di cui all’articolo 93 capoverso 1 lettera c LAgr e di progetti sulle risorse secondo gli articoli 77*a* e 77*b* LAgr.
+<sup>2</sup> Gli accertamenti preliminari in vista dello sviluppo di progetti innovativi sono finalizzati a consentire al promotore di pianificare progetti innovativi e di verificarne la fattibilità, in particolare nell’ottica di progetti di sviluppo regionale secondo l’articolo 87*a* capoverso 1 lettera c LAgr e di progetti sulle risorse secondo gli articoli 77*a* e 77*b* LAgr.[^4]
 
 <sup>3</sup>
 
 Criteri determinanti per la concessione di aiuti finanziari sono:
 
-- a. l’orientamento degli obiettivi del progetto, degli obiettivi parziali, delle fasi d’intervento e dei gruppi target ai requisiti per lo sviluppo di un progetto innovativo, in particolare ai requisiti dei progetti di cui al capoverso 2;
+- a.[^5] l’orientamento degli obiettivi del progetto, delle fasi d’intervento e dei gruppi target ai requisiti per lo sviluppo di un progetto innovativo, in particolare ai requisiti dei progetti di cui al capoverso 2;
 - b. le competenze e le responsabilità dei promotori; e
 - c. il preventivo con la comprova dei fondi propri del promotore.
 
@@ -187,11 +193,15 @@ Criteri determinanti per la concessione di aiuti finanziari sono:
 
 ###### Art. 12 Diritto previgente: abrogazione
 
-L’ordinanza del 14 novembre 2007[^2] sulla consulenza agricola è abrogata.
+L’ordinanza del 14 novembre 2007[^6] sulla consulenza agricola è abrogata.
 
 ###### Art. 13 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2022.
 
 [^1]: RS 910.1
-[^2]: [RU 2007 6215; 2015 1757; 2017 6105]
+[^2]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 717).
+[^3]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 717).
+[^4]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 717).
+[^5]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 717).
+[^6]: [RU 2007 6215; 2015 1757; 2017 6105]

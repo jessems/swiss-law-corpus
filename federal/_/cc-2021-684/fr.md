@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/684"
 title: "Ordonnance du 3 novembre 2021 sur la vulgarisation agricole et la vulgarisation en économie familiale rurale (Ordonnance sur la vulgarisation agricole)"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/684/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-684-20220101-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/684/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-684-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance <br>sur la vulgarisation agricole et la vulgarisation <br>en économi
 
 (Ordonnance sur la vulgarisation agricole)
 
-du 3 novembre 2021 (Etat le 1<sup>er</sup> janvier 2022)
+du 3 novembre 2021 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -87,7 +87,7 @@ La centrale de vulgarisation a les tâches suivantes:
 
 <sup>3</sup> Agridea soutient en particulier ses membres et les services de vulgarisation des cantons.
 
-<sup>4</sup> L’Office fédéral de l’agriculture (OFAG) et la Conférence des directeurs cantonaux de l’agriculture concluent une convention de prestations dans laquelle ils prescrivent les champs d’action prioritaires et les activités spécifiques d’Agridea.
+<sup>4</sup> L’Office fédéral de l’agriculture (OFAG), la Conférence des directeurs cantonaux de l’agriculture et Agridea concluent, pour une durée de quatre ans, un convention-cadre où ils définissent les champs d’action prioritaires d’Agridea, les grandes lignes de son action et ses activités spécifiques dans le cadre des tâches visées à l’art. 4.[^2]
 
 ###### Art. 6 Tâches des services cantonaux de vulgarisation et des services de vulgarisation des organisations
 
@@ -119,23 +119,29 @@ Le personnel professionnel d’Agridea et des services de vulgarisation des orga
 
 # Section 3 Aides financières
 
-###### Art. 8 Aides financières pour Agridea
+###### Art. 8[^3] Aides financières pour Agridea
 
-<sup>1</sup> Sur la base de la convention de prestations visée à l’art. 5, al. 4, l’OFAG octroie à Agridea, dans le cadre du crédit autorisé, des aides financières pour l’accomplissement des tâches visées à l’art. 4.
+<sup>1</sup> L’OFAG octroie à Agridea, sur la base de la convention-cadre visée à l’art. 5, al. 4, et dans les limites du crédit autorisé, des aides financières pour l’accomplissement des tâches visées à l’art. 4.
 
-<sup>2</sup> L’octroi des aides financières est réglé sous forme d’un contrat entre l’OFAG et Agridea. Le contrat règle le montant de l’aide financière dans le cadre des fonds approuvés par le Parlement, la durée de l’aide financière et l’établissement de rapports annuels.
+<sup>2</sup>
+
+L’octroi des aides financières est réglé sous forme d’un contrat entre l’OFAG et Agridea. Le contrat règle notamment:
+
+- a. le montant de l’aide financière et des acomptes annuels;
+- b. les champs d’action prioritaires, les grandes lignes de l’action et les activités spécifiques soutenus;
+- c. les exigences de qualité concernant la réalisation de la stratégie et des objectifs d’entreprise d’Agridea;
+- d. la durée de l’aide financière;
+- e. l’établissement de rapports annuels.
 
 <sup>3</sup>
 
-Agridea rend un rapport annuel à l’OFAG sur ses activités et l’utilisation des fonds. Dans ce but, elle fournit les documents suivants à l’OFAG:
+Agridea rend un rapport annuel à l’OFAG sur ses activités et sur l’utilisation des fonds. À cet effet, elle fournit à l’OFAG les documents suivants:
 
 - a. le rapport de gestion;
 - b. les comptes annuels;
-- c. le budget annuel;
-- d. le programme d’activités annuel;
-- e. le rapport annuel sur la réalisation des objectifs figurant dans la convention de prestations.
-
-<sup>4</sup> Elle peut faire appel à des prestations de tiers pour la réalisation de ses tâches.
+- c. le budget de l’année suivante;
+- d. le programme d’activités de l’année suivante;
+- e. le rapport annuel sur le programme d’activités de l’année précédente ainsi que sur la réalisation de la stratégie et des objectifs de l’entreprise.
 
 ###### Art. 9 Aides financières pour les services de vulgarisation des organisations
 
@@ -169,13 +175,13 @@ L’OFAG octroie des aides financières aux services de vulgarisation des organi
 
 <sup>1</sup> L’OFAG peut octroyer, sur demande, des aides financières à des porteurs de projet issus du secteur agroalimentaire pour des études préliminaires en vue du développement de projets innovants.
 
-<sup>2</sup> Les études préliminaires en vue du développement de projets innovants servent au porteur de projet à planifier et à examiner la faisabilité de projets innovants, notamment dans la perspective des projets en faveur du développement régional visés à l’art. 93, al. 1, let. c, LAgr et des projets d’utilisation durable des ressources visés aux art. 77*a* et 77*b*, LAgr.
+<sup>2</sup> Les études préliminaires en vue du développement de projets innovants servent au porteur de projet à planifier et à examiner la faisabilité de projets innovants, notamment dans la perspective des projets en faveur du développement régional visés à l’art. 87*a*, al. 1, let. c, LAgr et des projets d’utilisation durable des ressources visés aux art. 77*a* et 77*b* LAgr.[^4]
 
 <sup>3</sup>
 
 Les critères déterminants pour l’octroi d’aides financières sont:
 
-- a. l’alignement, des étapes de réalisation et des groupes cibles sur les exigences du développement d’un projet innovant, notamment sur les exigences des projets visés à l’al. 2;
+- a.[^5] l’alignement des objectifs des projets, des étapes de réalisation et des groupes cibles sur les exigences du développement d’un projet innovant, notamment sur les exigences des projets visés à l’al. 2;
 - b. les compétences et les responsabilités des porteurs de projet, et
 - c. le budget avec le justificatif des fonds propres du porteur de projet.
 
@@ -187,11 +193,15 @@ Les critères déterminants pour l’octroi d’aides financières sont:
 
 ###### Art. 12 Abrogation d’un autre acte
 
-L’ordonnance du 14 novembre 2007 sur la vulgarisation agricole[^2] est abrogée.
+L’ordonnance du 14 novembre 2007 sur la vulgarisation agricole[^6] est abrogée.
 
 ###### Art. 13 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2022.
 
 [^1]: RS 910.1
-[^2]: [RO 2007 6215; 2017 6105]
+[^2]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 717).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 717).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 717).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 717).
+[^6]: [RO 2007 6215; 2017 6105]
