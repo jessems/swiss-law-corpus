@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "787"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2024-05-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/787/versions/4197/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/787/versions/4619/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11210"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Schifffahrt
 
-vom 18.02.2011 (Stand 01.05.2024)
+vom 18.02.2011 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -276,7 +276,7 @@ beschliesst:
 
 ###### § 29 Zulassungsbewilligung
 
-<sup>1</sup> Die Zulassungsbewilligung lautet auf die im Schiffsausweis eingetragene Person und ist nicht übertragbar. Davon ausgenommen ist die Übertragung auf den Ehegatten oder die Ehegattin, den eingetragenen Partner oder die eingetragene Partnerin oder auf eine einzelne Person innerhalb der Verwandtschaft in gerader Linie sowie im Bootsgewerbe mit Geschäftsübergabe.
+<sup>1</sup> Die Zulassungsbewilligung lautet auf die im Schiffsausweis eingetragene Person und ist nicht übertragbar. Davon ausgenommen ist die Übertragung auf den Ehegatten oder die Ehegattin, den eingetragenen Partner oder die eingetragene Partnerin, den Lebenspartner oder die Lebenspartnerin, der oder die mit der eingetragenen Person seit mindestens fünf Jahren ununterbrochen einen gemeinsamen Haushalt führt, oder auf eine einzelne Person innerhalb der Verwandtschaft in gerader Linie sowie im Boots- und Fischereigewerbe mit Geschäftsübergabe. \*
 
 <sup>2</sup> Die Zulassungsbewilligung für Schiffe mit Verbrennungsmotoren, welche zahlenmässig beschränkt sind, wird mit der Zuteilung des Kontrollschildes und der Abgabe des Schiffsausweises erteilt.
 
@@ -359,7 +359,7 @@ beschliesst:
 
 ###### § 37 Zulassungsbewilligung
 
-<sup>1</sup> Die Zulassungsbewilligung lautet auf die im Schiffsausweis eingetragene Person und ist nicht übertragbar. Davon ausgenommen ist die Übertragung auf den Ehegatten oder die Ehegattin, den eingetragenen Partner oder die eingetragene Partnerin oder auf eine einzelne Person innerhalb der Verwandtschaft in gerader Linie sowie im Bootsgewerbe mit Geschäftsübergabe.
+<sup>1</sup> Die Zulassungsbewilligung lautet auf die im Schiffsausweis eingetragene Person und ist nicht übertragbar. Davon ausgenommen ist die Übertragung auf den Ehegatten oder die Ehegattin, den eingetragenen Partner oder die eingetragene Partnerin, den Lebenspartner oder die Lebenspartnerin, der oder die mit der eingetragenen Person seit mindestens fünf Jahren ununterbrochen einen gemeinsamen Haushalt führt, oder auf eine einzelne Person innerhalb der Verwandtschaft in gerader Linie sowie im Boots- und Fischereigewerbe mit Geschäftsübergabe. \*
 
 <sup>2</sup> Die Zulassungsbewilligung für Schiffe mit Verbrennungsmotoren, welche zahlenmässig beschränkt sind, wird mit der Zuteilung des Kontrollschildes und der Abgabe des Schiffsausweises erteilt.
 
@@ -454,12 +454,14 @@ G 2011 87
 | § 23 Abs. 3 | 19.01.2016 | 15.02.2016 | eingefügt | G 2016 1 |
 | § 25 Abs. 2 | 19.01.2016 | 15.02.2016 | geändert | G 2016 1 |
 | § 27 Abs. 1, f. | 12.03.2024 | 01.05.2024 | geändert | G 2024-013 |
+| § 29 Abs. 1 | 09.12.2025 | 01.01.2026 | geändert | G 2025-101 |
 | § 32a | 19.01.2016 | 15.02.2016 | eingefügt | G 2016 1 |
 | § 35 Abs. 1, b. | 12.03.2024 | 01.05.2024 | geändert | G 2024-013 |
 | § 35 Abs. 1, c. | 26.11.2019 | 01.01.2020 | geändert | G 2019-067 |
 | § 35 Abs. 1, d. | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-067 |
 | § 35 Abs. 2 | 26.11.2019 | 01.01.2020 | geändert | G 2019-067 |
 | § 35 Abs. 3 | 26.11.2019 | 01.01.2020 | geändert | G 2019-067 |
+| § 37 Abs. 1 | 09.12.2025 | 01.01.2026 | geändert | G 2025-101 |
 | § 38 | 26.11.2019 | 01.01.2020 | Titel geändert | G 2019-067 |
 | § 38 Abs. 1 | 26.11.2019 | 01.01.2020 | geändert | G 2019-067 |
 | § 38 Abs. 2 | 26.11.2019 | 01.01.2020 | eingefügt | G 2019-067 |
@@ -513,6 +515,8 @@ G 2011 87
 | 12.03.2024 | 01.05.2024 | § 27 Abs. 1, f. | geändert | G 2024-013 |
 | 12.03.2024 | 01.05.2024 | § 35 Abs. 1, b. | geändert | G 2024-013 |
 | 12.03.2024 | 01.05.2024 | § 40 Abs. 2<sup>bis</sup> | eingefügt | G 2024-013 |
+| 09.12.2025 | 01.01.2026 | § 29 Abs. 1 | geändert | G 2025-101 |
+| 09.12.2025 | 01.01.2026 | § 37 Abs. 1 | geändert | G 2025-101 |
 
 [^1]: SR 747.201
 [^2]: SR 747.201.1
