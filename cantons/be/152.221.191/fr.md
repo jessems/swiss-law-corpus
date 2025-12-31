@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.191"
 title: "Verordnung über die Organisation und die Aufgaben der Bau- und Verkehrsdirektion"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/253372/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258048/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22645"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ format: "pdf"
 
 Ordonnance
 sur l'organisation et les tâches de la Direction des travaux publics et des
-transports (Ordonnance d'organisation DTT, OO DTT) *
-du 18.10.1995 (état au 01.01.2020)
+transports * (Ordonnance d'organisation DTT, OO DTT)
+du 18.10.1995 (état au 01.01.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2 et 50 alinéa 1, lettre b
@@ -77,21 +77,15 @@ en sections, en sous-sections et en services.
 3
 
 Pour mener à bien ses tâches, l'Office des ponts et chaussées comporte une
-administration centrale et des arrondissements d'ingénieur en chef, dont un
-comprenant un service dans le Jura bernois.
+administration centrale, des arrondissements d'ingénieur en chef, dont un comprenant un service dans le Jura bernois, ainsi que l'exploitation des routes nationales. *
 Art. 3 Commissions
 1
 Les commissions permanentes suivantes instituées par la législation spéciale
 sont attribuées à la Direction des travaux publics et des transports: *
-a
-
-Commission cantonale pour l'étude des problèmes relatifs au bruit des aéronefs,
-b
-Commission cantonale pour la lutte contre les dégâts dus aux hydrocarbures,
-c–f * …
 2
+
 Le Conseil-exécutif et la Direction des travaux publics et des transports
-peuvent instituer d'autres commissions consultatives non permanentes. *
+peuvent instituer des commissions consultatives non permanentes. *
 3
 
 La Direction peut faire appel à des experts ou expertes pour traiter des questions particulières.
@@ -101,21 +95,22 @@ Art. 4 Directeur ou directrice
 1
 Le directeur ou la directrice est à la tête de la Direction et prend toutes les décisions du ressort de celle-ci pour autant que la compétence de décision n'ait
 pas été déléguée au Secrétariat général, à un office ou à une autre unité administrative par la législation ou le règlement de la Direction.
+2
+
+Il ou elle édicte le règlement de la Direction et règle les détails de l'organisation de celle-ci, en particulier
+a
+
+la subdivision des offices en états-majors et sections,
 
 3
 
 152.221.191
 
-2
-
-Il ou elle édicte le règlement de la Direction et règle les détails de l'organisation de celle-ci, en particulier
-a
 b
 c
 d
 e
 
-la subdivision des offices en états-majors et sections,
 l'attribution des tâches aux états-majors et sections,
 les pouvoirs de représentation et le droit de signature,
 les suppléances,
@@ -148,25 +143,26 @@ Le Secrétariat général
 a
 b
 c
+d
+
+e
 
 conseille, seconde et décharge le directeur ou la directrice dans l'accomplissement de ses tâches;
 s'occupe de la planification des tâches;
 coordonne les activités inter-offices et s'occupe de l'attribution des affaires
 qui ne relèvent de la compétence d'aucun office en particulier, pour autant
 qu'il ne les traite pas lui-même;
+assure les relations avec les organes du Grand Conseil, le Conseil-exécutif, la Chancellerie d'Etat et les Directions ainsi qu'avec les autorités de la
+Confédération, des cantons et des communes, pour autant qu'elles ne
+soient pas attribuées à un office;
+informe le public, en collaboration avec les services cantonaux compétents;
 
 152.221.191
 
 4
 
-d
-
-assure les relations avec les organes du Grand Conseil, le Conseil-exécutif, la Chancellerie d'Etat et les Directions ainsi qu'avec les autorités de la
-Confédération, des cantons et des communes, pour autant qu'elles ne
-soient pas attribuées à un office;
-e
-informe le public, en collaboration avec les services cantonaux compétents;
 f
+
 traite et coordonne les domaines des finances, de la comptabilité, du personnel, de l'organisation, du bilinguisme, de l'informatique et du contrôle
 de gestion ainsi que des autres tâches transversales de la Direction;
 g * représente le canton au sein des organes administratifs des entreprises
@@ -200,13 +196,7 @@ a * est compétent en matière de planification, d'exécution et de contrôle de
 tâches qui lui incombent dans les domaines de la protection des eaux, de
 la gestion des déchets, des substances dangereuses pour l'environnement, des sites pollués et de la prévention des accidents majeurs;
 b * exécute les prescriptions concernant la sécurité des ouvrages d'accumulation;
-
-5
-
-152.221.191
-
 c
-
 exerce la surveillance sur la protection des eaux et la gestion des déchets;
 d
 réalise des études sur les eaux de surface et les eaux souterraines;
@@ -214,7 +204,13 @@ e * identifie et évalue les pollutions et les risques de pollution des eaux ain
 que les sites pollués, et prend les mesures nécessaires;
 f
 examine les projets et traite les demandes d’autorisations et de subventions;
+
+5
+
+152.221.191
+
 g
+
 gère le fonds pour l’alimentation en eau, le fonds pour l’assainissement et
 le fonds pour la gestion des déchets;
 h
@@ -236,23 +232,18 @@ Art. 12 * Office des ponts et chaussées (OPC)
 1
 L'Office des ponts et chaussées
 a
-b
-c
-d
 
 assure la planification, la construction, l'entretien et l'exploitation des
 routes cantonales et rend les décisions nécessaires;
+b
 accomplit les tâches qui lui incombent dans le domaine des routes nationales;
+c
 accomplit les tâches qui lui incombent en vertu de la législation sur l'aménagement des eaux et de la législation sur les chemins pour piétons et les
 chemins de randonnée pédestre;
+d
 exerce la surveillance du canton et la police des constructions dans les
 domaines des routes, de l'aménagement des eaux ainsi que des chemins
 pour piétons et des chemins de randonnée pédestre;
-
-152.221.191
-
-6
-
 e * s'occupe des subventions cantonales pour les itinéraires cyclables, les
 chemins de randonnée pédestre, les installations de type parkand- ride et
 bike-and-ride, les infrastructures de transport dans les villes et agglomérations auxquelles la Confédération alloue des contributions, les chemins
@@ -261,6 +252,11 @@ f
 arrête et exécute les mesures techniques relatives à la signalisation et au
 trafic des routes cantonales;
 g * examine si les routes cantonales présentent des points noirs ou des endroits dangereux et planifie les mesures à prendre;
+
+152.221.191
+
+6
+
 h * désigne la personne responsable de la sécurité routière (préposé ou préposée à la sécurité au sens de l'art. 6a de la loi fédérale du 19 décembre
 1958 sur la circulation routière [LCR]2));
 i * gère les immeubles dans son domaine d'activité, conclut les contrats correspondants au nom du canton et représente celui-ci en sa qualité de propriétaire.
@@ -292,16 +288,7 @@ Art. 14 Office des immeubles et des constructions (OIC)
 L'Office des immeubles et des constructions
 a * gère l'ensemble des propriétés foncières du canton, pour autant que cette
 tâche ne soit pas déléguée à un autre office, conclut les contrats correspondants au nom du canton et représente celui-ci en sa qualité de propriétaire;
-2)
-
-RS 741.01
-
-7
-
-152.221.191
-
 b
-
 conclut avec des tiers, au nom du canton, des contrats d'achat, de bail à
 loyer et de bail à ferme, et des actes constitutifs d'un droit de superficie;
 c * représente le canton en sa qualité de maître de l'ouvrage lors de mesures
@@ -311,7 +298,17 @@ d* …
 e
 accorde les autorisations et les concessions relatives à l'utilisation des objets soumis à la souveraineté du canton, dans la mesure où aucune autre
 unité administrative n'est compétente pour le faire;
-f * est compétent pour les achats centralisés de prestations de management
+2)
+
+RS 741.01
+
+7
+
+152.221.191
+
+f*
+
+est compétent pour les achats centralisés de prestations de management
 de l'entretien, d'exploitation des bâtiments et de mobilier de bureau;
 g * accorde l'autorisation pour le transfert en propriété de terrains sans
 maître.
@@ -342,17 +339,15 @@ Art. 17
 1
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-152.221.191
 Berne, 18 octobre 1995
 
-8
 Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
 
-9
-
 152.221.191
+
+8
 
 Tableau des modifications par date de décision
 Décision
@@ -500,8 +495,8 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 introduit
 modifié
 modifié
@@ -573,10 +568,10 @@ modifié
 14-100
 14-100
 
-152.221.191
+9
 Décision
 
-10
+152.221.191
 
 29.10.2014
 29.10.2014
@@ -809,7 +804,7 @@ abrogé
 19-057
 19-057
 
-11
+152.221.191
 Décision
 23.10.2019
 23.10.2019
@@ -819,8 +814,12 @@ Décision
 23.10.2019
 23.10.2019
 23.10.2019
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
 
-152.221.191
+10
 Entrée en vigueur
 01.01.2020
 01.01.2020
@@ -830,6 +829,10 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Elément
 
@@ -845,6 +848,10 @@ Art. 15 al. 1
 Art. 16 al. 1, b
 Art. 16 al. 1, c
 Annexe 1
+Art. 2 al. 3
+Art. 3 al. 1, a
+Art. 3 al. 1, b
+Art. 3 al. 2
 
 abrogé
 modifié
@@ -854,6 +861,10 @@ modifié
 modifié
 modifié
 Contenu modifié
+modifié
+abrogé
+abrogé
+modifié
 
 19-057
 19-057
@@ -863,10 +874,14 @@ Contenu modifié
 19-057
 19-057
 19-057
+25-110
+25-110
+25-110
+25-110
+
+11
 
 152.221.191
-
-12
 
 Tableau des modifications par disposition
 Elément
@@ -912,7 +927,10 @@ Art. 2 al. 1, d
 Art. 2 al. 1, e
 Art. 2 al. 1, g
 Art. 2 al. 1, h
+Art. 2 al. 3
 Art. 3 al. 1
+Art. 3 al. 1, a
+Art. 3 al. 1, b
 Art. 3 al. 1, c
 Art. 3 al. 1, d
 Art. 3 al. 1, e
@@ -921,9 +939,6 @@ Art. 3 al. 1, e1
 Art. 3 al. 1, f
 Art. 3 al. 1, f
 Art. 3 al. 2
-Art. 4 al. 4
-Art. 6
-Art. 6
 
 première version
 modifié
@@ -957,7 +972,10 @@ modifié
 29.10.2008
 29.10.2014
 20.10.2004
+26.11.2025
 23.10.2019
+26.11.2025
+26.11.2025
 23.10.2019
 23.10.2019
 23.01.2013
@@ -965,9 +983,6 @@ modifié
 23.10.2019
 15.09.2010
 23.10.2019
-23.10.2019
-10.11.1999
-02.07.1997
 23.10.2019
 
 01.01.2020
@@ -996,7 +1011,10 @@ modifié
 01.01.2009
 01.01.2015
 01.01.2005
+01.01.2026
 01.01.2020
+01.01.2026
+01.01.2026
 01.01.2020
 01.01.2020
 01.04.2013
@@ -1004,9 +1022,6 @@ modifié
 01.01.2020
 01.01.2011
 01.01.2020
-01.01.2020
-01.02.2000
-01.01.1998
 01.01.2020
 
 modifié
@@ -1036,6 +1051,9 @@ abrogé
 modifié
 modifié
 modifié
+modifié
+abrogé
+abrogé
 abrogé
 abrogé
 abrogé
@@ -1044,9 +1062,6 @@ abrogé
 introduit
 abrogé
 modifié
-abrogé
-modifié
-titre modifié
 
 19-057
 19-057
@@ -1074,7 +1089,10 @@ titre modifié
 08-125
 14-100
 04-86
+25-110
 19-057
+25-110
+25-110
 19-057
 19-057
 13-10
@@ -1083,18 +1101,19 @@ titre modifié
 10-70
 19-057
 19-057
-00-1
-97-54
-19-057
-
-13
 
 152.221.191
+
+12
 
 Elément
 
 Décision
 
+Art. 3 al. 2
+Art. 4 al. 4
+Art. 6
+Art. 6
 Art. 6 al. 1, g
 Art. 7
 Art. 7 al. 1, b
@@ -1135,11 +1154,11 @@ Art. 14 al. 1, a
 Art. 14 al. 1, a
 Art. 14 al. 1, c
 Art. 14 al. 1, d
-Art. 14 al. 1, f
-Art. 14 al. 1, f
-Art. 14 al. 1, g
-Art. 15
 
+26.11.2025
+10.11.1999
+02.07.1997
+23.10.2019
 29.10.2014
 23.10.2019
 17.12.2003
@@ -1180,12 +1199,12 @@ Art. 15
 18.01.2017
 29.10.2014
 29.10.2014
-05.11.2014
-17.02.2016
-17.02.2016
-26.10.2005
 
 Entrée en vigueur
+01.01.2026
+01.02.2000
+01.01.1998
+01.01.2020
 01.01.2015
 01.01.2020
 01.03.2004
@@ -1226,15 +1245,15 @@ Entrée en vigueur
 01.03.2017
 01.01.2015
 01.01.2015
-01.01.2015
-01.04.2016
-01.04.2016
-01.01.2006
 
 Modification
 
 Référence ROB
 
+modifié
+abrogé
+modifié
+titre modifié
 introduit
 titre modifié
 modifié
@@ -1275,11 +1294,11 @@ modifié
 modifié
 modifié
 abrogé
-introduit
-modifié
-introduit
-modifié
 
+25-110
+00-1
+97-54
+19-057
 14-100
 19-057
 04-4
@@ -1320,19 +1339,19 @@ modifié
 17-004
 14-100
 14-100
-14-109
-16-019
-16-019
-05-129
+
+13
 
 152.221.191
-
-14
 
 Elément
 
 Décision
 
+Art. 14 al. 1, f
+Art. 14 al. 1, f
+Art. 14 al. 1, g
+Art. 15
 Art. 15 al. 1
 Art. 15 al. 2
 Art. 16 al. 1, b
@@ -1342,6 +1361,10 @@ Art. 16 al. 1, c
 Annexe 1
 Annexe 1
 
+05.11.2014
+17.02.2016
+17.02.2016
+26.10.2005
 23.10.2019
 18.01.2017
 02.07.1997
@@ -1352,6 +1375,10 @@ Annexe 1
 23.10.2019
 
 Entrée en vigueur
+01.01.2015
+01.04.2016
+01.04.2016
+01.01.2006
 01.01.2020
 01.03.2017
 01.01.1998
@@ -1365,6 +1392,10 @@ Modification
 
 Référence ROB
 
+introduit
+modifié
+introduit
+modifié
 modifié
 introduit
 modifié
@@ -1374,6 +1405,10 @@ modifié
 Contenu modifié
 Contenu modifié
 
+14-109
+16-019
+16-019
+05-129
 19-057
 17-004
 97-54
