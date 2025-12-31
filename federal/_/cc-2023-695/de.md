@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/695"
 title: "Verordnung des SBFI vom 13. November 2023 über die berufliche Grundbildung Multimediaelektronikerin EFZ / Multimediaelektroniker EFZ"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/695/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2023-695-20240401-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/695/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2023-695-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Multimediaelektronikerin EFZ / Multimediaelektroniker EFZ
 
-vom 13. November 2023 (Stand am 1. April 2024)
+vom 13. November 2023 (Stand am 1. Januar 2026)
 
 | 47007 | Multimediaelektronikerin EFZ / Multimediaelektroniker EFZ Électronicienne en multimédia CFC / Électronicien en multimédia CFC Elettronica multimediale AFC / Elettronico multimediale AFC |
 |---|---|
@@ -142,7 +142,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -169,7 +169,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -286,7 +286,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | Konfigurieren, Parametrieren und Inbetriebnehmen | 25 % |
 | 4 | Warten und Beheben von Störungen | 25 % |
 
-- c. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^10].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -397,7 +397,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 1. November 2013[^9] über die berufliche Grundbildung Multimediaelektronikerin/Multimediaelektroniker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 1. November 2013[^11] über die berufliche Grundbildung Multimediaelektronikerin/Multimediaelektroniker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -417,6 +417,8 @@ Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 [^4]: SR 822.115
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: Der Bildungsplan vom 21. September 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.becc.admin.ch/becc/public/bvz/ > Berufe A–Z.
-[^8]: SR 412.101.241
-[^9]: [AS 2013 5397; 2017 7331 Ziff.I 150 und II 150]
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: Der Bildungsplan vom 21. September 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.becc.admin.ch/becc/public/bvz/ > Berufe A–Z.
+[^9]: SR 412.101.241
+[^10]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^11]: [AS 2013 5397; 2017 7331 Ziff.I 150 und II 150]
