@@ -4,8 +4,8 @@ sr: "412.101.221.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/550"
 title: "Ordinanza della SEFRI dell' 8 luglio 2009 sulla formazione professionale di base Guardiana di animali/Guardiano di animali con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/550/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2009-550-20240401-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/550/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2009-550-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Guardiana di animali/Guardiano di animali <br>con attestato federale di capacità (AFC)
 
-dell’8 luglio 2009 (Stato 1° aprile 2024)
+dell’8 luglio 2009 (Stato 1° gennaio 2026)
 
 | 18110 | Guardiana di animali AFC/Guardiano di animali AFC Tierpflegerin EFZ/Tierpfleger EFZ Gardienne d’animaux CFC/Gardien d’animaux CFC |
 |---|---|
@@ -165,9 +165,9 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
-# Sezione 6: Requisiti per gli operatori della formazione di base organizzata <br>dall’azienda
+# Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
 ###### Art. 12 Requisiti professionali minimi richiesti ai formatori
 
@@ -218,9 +218,9 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 
 - a. secondo le disposizioni della presente ordinanza;
 - b. in un istituto di formazione autorizzato dal Cantone; o
-- c. al di fuori di un ciclo di formazione regolamentato, se
-  - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
-  - 2. di tale esperienza professionale ha svolto almeno tre anni nel campo del guardiano di animali AFC;
+- c. al di fuori di un ciclo di formazione regolamentato; se
+  - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr,
+  - 2. di tale esperienza professionale ha svolto almeno tre anni nel campo del guardiano di animali AFC,
   - 3. rende verosimile il possesso dei requisiti per l’esame finale (art. 18).
 
 ###### Art. 17 Oggetto
@@ -236,7 +236,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 - a. esame parziale «conoscenze professionali», della durata di 1,5 ore. L’esame ha luogo verso la fine del secondo anno della formazione professionale di base;
 - b. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 4 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - c. esame finale «conoscenze professionali», della durata di 1,5 ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di mezz’ora;
-- d. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- d. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^11].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -312,7 +312,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguen
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^10] sulle commissioni. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^12] sulle commissioni. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -329,8 +329,8 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 1° dicembre 2000[^11] concernente il tirocinio e l’esame finale di tirocinio per guardiani di animali qualificati;
-- b. il programma del 1° dicembre 2000[^12] per l’insegnamento professionale dei guardiani di animali qualificati.
+- a. il regolamento del 1° dicembre 2000[^13] concernente il tirocinio e l’esame finale di tirocinio per guardiani di animali qualificati;
+- b. il programma del 1° dicembre 2000[^14] per l’insegnamento professionale dei guardiani di animali qualificati.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 1° dicembre 2000 concernente i corsi d’introduzione per guardiani di animali qualificati.
 
@@ -352,11 +352,13 @@ Sono abrogati:
 [^2]: RS 412.101
 [^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^4]: RS 822.115
-[^5]: Nuovo testo giusta il n. I 78 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: Nuovo testo giusta il n. II 78 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta la cifra I n. 78 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta la cifra II n. 78 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: RS 412.101.241
-[^10]: [RU 1996 1651, 2000 1157, 2008 5949 n. II. RU 2009 6137 n. II 1]
-[^11]: FF 2001 1150
-[^12]: FF 2001 1150
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: RS 412.101.241
+[^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^12]: [RU 1996 1651, 2000 1157, 2008 5949 cifra II. RU 2009 6137 cifra II n. 1]
+[^13]: FF 2001 1150
+[^14]: FF 2001 1150

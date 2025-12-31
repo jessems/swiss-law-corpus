@@ -4,8 +4,8 @@ sr: "412.101.221.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/550"
 title: "Ordonnance du SEFRI du 8 juillet 2009 sur la formation professionnelle initiale de gardienne d'animaux/gardien d'animaux avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/550/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2009-550-20240401-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/550/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-550-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale de gardienne d’animaux/gardien d’animaux avec certificat fédéral de capacité (CFC)[^1]*
 
-du 8 juillet 2009 (État le 1<sup>er</sup> avril 2024)
+du 8 juillet 2009 (État le 1<sup>er</sup> janvier 2026)
 
 | 18110 | Gardienne d’animaux CFC/Gardien d’animaux CFC Tierpflegerin EFZ/Tierpfleger EFZ Guardiana di animali AFC/Guardiano di animali AFC |
 |---|---|
@@ -165,7 +165,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -237,7 +237,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 - a. examen partiel Connaissances professionnelles d’une durée de 1 heure et demie. Ce domaine de qualification est évalué vers la fin de la deuxième année de formation;
 - b. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - c. examen final Connaissances professionnelles d’une durée de 1 heure et demie. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 30 minutes au maximum;
-- d. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- d. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -313,7 +313,7 @@ La Commission suisse pour le développement professionnel et la qualité (commis
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^11]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^13]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -330,8 +330,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 1<sup>er</sup> décembre 2000 concernant l’apprentissage et l’examen de fin d’apprentissage de gardien d’animaux qualifié[^12];
-- b. le programme d’enseignement professionnel du 1<sup>er</sup> décembre 2000 pour les gardiens d’animaux qualifiés[^13].
+- a. le règlement du 1<sup>er</sup> décembre 2000 concernant l’apprentissage et l’examen de fin d’apprentissage de gardien d’animaux qualifié[^14];
+- b. le programme d’enseignement professionnel du 1<sup>er</sup> décembre 2000 pour les gardiens d’animaux qualifiés[^15].
 
 <sup>2</sup> L’approbation du règlement du 1<sup>er</sup> décembre 2000 concernant les cours d’introduction pour les gardiens d’animaux qualifié est révoquée.
 
@@ -357,8 +357,10 @@ Sont abrogés:
 [^6]: Nouvelle teneur selon le ch. I 78 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 78 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
 [^10]: RS 412.101.241
-[^11]: [RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]
-[^12]: FF 2001 1238
-[^13]: FF 2001 1238
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: RS 412.101.241
+[^13]: [RO 1996 1651; 2000 1157; 2008 5949 ch. II. RO 2009 6137 ch. II 1]
+[^14]: FF 2001 1238
+[^15]: FF 2001 1238
