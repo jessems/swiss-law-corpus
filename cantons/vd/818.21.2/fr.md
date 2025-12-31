@@ -3,361 +3,171 @@ jurisdiction: "VD"
 number: "818.21.2"
 title: "RÈGLEMENT sur le fonds pour la prévention et la lutte contre les addictions et le fonds de la dîme de l'alcool"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/192068/fr"
+version: "2026-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/818.21.2?id=6221c58e-0d40-48d4-a9f7-c53c35bd04b3"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18754"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.05.2018 (Actuelle)
-Document généré le : 25.11.2020
-
 RÈGLEMENT
-818.21.2
-sur le fonds pour la prévention et la lutte contre les addictions
-et le fonds de la dîme de l'alcool
+
+sur le fonds pour la prévention et la lutte contre les addictions et le fonds de la dîme de l'alcool
+
 (RF-Addic)
+
 du 10 juin 2009
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu les articles 28 et suivants de la loi du 29 mai 1985 sur la santé publique [A]
+
+vu les articles 28 et suivants de la loi du 29 mai 1985 sur la santé publique[^1]
+
 vu le préavis du Département de la santé et de l'action sociale
+
 arrête
-[A] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
-Chapitre I
-Art. 1
+# Chapitre I Objet et but des fonds
 
-Objet et but des fonds
-Objet
+###### Art. 1 Objet
 
-1 Il est constitué un fonds pour la prévention et la lutte contre les addictions et un fonds de la dîme de
+<sup>1</sup> Il est constitué un fonds pour la prévention et la lutte contre les addictions et un fonds de la dîme de l'alcool (ci-après : les fonds), afin de soutenir les actions dans les domaines des addictions liées aux stupéfiants, à l'alcool, au tabac, aux médicaments ou à d'autres substances. Le fonds de prévention et de lutte contre les addictions concerne aussi les addictions sans substances telles que celles liées au jeu et à Internet.
 
-l'alcool (ci-après : les fonds), afin de soutenir les actions dans les domaines des addictions liées aux
-stupéfiants, à l'alcool, au tabac, aux médicaments ou à d'autres substances. Le fonds de prévention et
-de lutte contre les addictions concerne aussi les addictions sans substances telles que celles liées au
-jeu et à Internet.
+###### Art. 2 But
 
-Art. 2
+<sup>1</sup> Les fonds ont pour but de soutenir financièrement :
 
-But
+- a. des projets pilotes, des actions ponctuelles, des recherches ou le démarrage de programmes (ci-après : les projets) visant à prévenir et à combattre, dans leurs effets et dans leurs causes, les addictions dans les domaines cités à l'article 1 qui les concernent ;
+- b. des mandats permettant à la Commission de promotion de la santé et de lutte contre les addictions (ci-après : la commission) de remplir la mission et les tâches qui lui sont confiées.
 
-1 Les fonds ont pour but de soutenir financièrement :
+<sup>2</sup> En particulier, le fonds pour la prévention et la lutte contre les addictions vise à renforcer le financement des actions liées :
 
-a.
+- a. à l'information et aux mesures de prévention en matière d'addictions, y compris dans les écoles et auprès de la jeunesse ;
+- b. aux moyens policiers et judiciaires affectés à la lutte contre les drogues illégales ;
+- c. à la prise en charge médico-sociale des personnes dépendantes ;
+- d. à l'encouragement de programmes de production et d'activités alternatives dans les pays où l'on cultive des plantes servant à la fabrication de stupéfiants.
 
-des projets pilotes, des actions ponctuelles, des recherches ou le démarrage de programmes (ciaprès : les projets) visant à prévenir et à combattre, dans leurs effets et dans leurs causes, les
-addictions dans les domaines cités à l'article 1 qui les concernent ;
+<sup>3</sup> Le fonds de la dîme de l'alcool a aussi le but de soutenir financièrement, par le versement de subventions, les actions courantes des institutions œuvrant dans les domaines cités à l'article 1, première phrase du présent règlement.
 
-b.
+<sup>4</sup> Par action ponctuelle au sens de l'alinéa 1 ci-dessus, on entend une intervention unique, limitée dans le temps, avec un rayon d'action et une ampleur modestes et qui nécessite des moyens limités.
 
-des mandats permettant à la Commission de promotion de la santé et de lutte contre les addictions
-(ci-après : la commission) de remplir la mission et les tâches qui lui sont confiées.
+# Chapitre II Alimentation et gestion des fonds
 
-2 En particulier, le fonds pour la prévention et la lutte contre les addictions vise à renforcer le
+###### Art. 3 Fonds pour la prévention et la lutte contre les addictions
 
-financement des actions liées :
-a.
+<sup>1</sup> Le fonds pour la prévention et la lutte contre les addictions est alimenté annuellement par les valeurs patrimoniales confisquées ainsi que par le produit des créances compensatrices ordonnées par le juge et effectivement encaissées dans le cadre du trafic illicite de stupéfiants.
 
-à l'information et aux mesures de prévention en matière d'addictions, y compris dans les écoles et
-auprès de la jeunesse ;
+<sup>2</sup> Le montant destiné au fonds ne peut dépasser CHF 3'000'000.– par année.
 
-b.
+<sup>3</sup> La législation concernant la restitution au lésé ou à des tiers des valeurs confisquées ou des créances compensatrices demeure réservée.
 
-aux moyens policiers et judiciaires affectés à la lutte contre les drogues illégales ;
+###### Art. 4 Fonds de la dîme de l'alcool
 
-1
+<sup>1</sup> Le fonds de la dîme de l'alcool est alimenté annuellement par les montants provenant de la dîme de l'alcool.
 
-c.
+###### Art. 5 Gestion des fonds
 
-à la prise en charge médico-sociale des personnes dépendantes ;
+<sup>1</sup> Les fonds figurent dans les comptes ainsi qu'au bilan de l'Etat.
 
-d.
+<sup>2</sup> Le Département de la santé et de l'action sociale (ci-après : le département) en assure la gestion par le biais du Service de la santé publique.
 
-à l'encouragement de programmes de production et d'activités alternatives dans les pays où l'on
-cultive des plantes servant à la fabrication de stupéfiants.
+# Chapitre III Organes des fonds
 
-3 Le fonds de la dîme de l'alcool a aussi le but de soutenir financièrement, par le versement de
+###### Art. 6 Principe
 
-subventions, les actions courantes des institutions œuvrant dans les domaines cités à l'article 1,
-première phrase du présent règlement.
-4 Par action ponctuelle au sens de l'alinéa 1 ci-dessus, on entend une intervention unique, limitée dans
+<sup>1</sup> Le fonctionnement des fonds est assuré par les organes suivants :
 
-le temps, avec un rayon d'action et une ampleur modestes et qui nécessite des moyens limités.
+- a. la Commission de promotion de la santé et de lutte contre les addictions ;
+- b. le Service de la santé publique.
 
-Chapitre II
-Art. 3
+###### Art. 7 Commission de promotion de la santé et de lutte contre les addictions
 
-Alimentation et gestion des fonds
+<sup>1</sup> La commission préavise à l'attention des autorités citées à l'article 12, alinéa 1 sur le financement des projets citées à l'article 2, alinéa 1, lettre a) et alinéa 2, lettres a), c), d) en veillant à la cohérence de l'ensemble des programmes.
 
-Fonds pour la prévention et la lutte contre les addictions
+###### Art. 8 Service de la santé publique
 
-1 Le fonds pour la prévention et la lutte contre les addictions est alimenté annuellement par les valeurs
+<sup>1</sup> Le Service de la santé publique exerce les compétences suivantes:
 
-patrimoniales confisquées ainsi que par le produit des créances compensatrices ordonnées par le juge
-et effectivement encaissées dans le cadre du trafic illicite de stupéfiants.
-2 Le montant destiné au fonds ne peut dépasser CHF 3'000'000.– par année.
-3 La législation concernant la restitution au lésé ou à des tiers des valeurs confisquées ou des créances
+- a. assurer l'application du règlement des fonds ;
+- b. gérer les fonds ;
+- c. communiquer les priorités définies par l'Etat de Vaud dans les domaines cités à l'article 1 afin que les demandes de financement de projets répondent aux conditions définies ;
+- d. présenter à la commission et au Groupe d'experts en matière d'addictions les demandes de financement qui nécessitent leur préavis ;
+- e. octroyer les mandats à des experts externes conformément à l'article 2, alinéa 1, lettre b) et décider, dans les limites de ses compétences selon l'article 12, alinéa 1, des montants à prélever sur les fonds pour les financer ;
+- f. rédiger, valider et signer les conventions de financement conformément à l'article 11, alinéa 3 ;
+- g. suivre les projets, les mandats financés par les fonds ;
+- h. informer la commission sur l'avancement des travaux ;
+- i. faire des appels d'offre pour la mise sur pied de projets ;
+- j. gérer les relations avec les bénéficiaires des aides financières ;
+- k. établir un rapport annuel à l'attention du département sur l'utilisation des montants des fonds ;
+- l. établir, en fin de législature à l'attention du Conseil d'Etat, un rapport circonstancié sur l'utilisation des montants des fonds ;
+- m. établir, à l'attention de la Régie fédérale des alcools, le rapport sur l'utilisation de la part cantonale de la dîme de l'alcool.
 
-compensatrices demeure réservée.
+# Chapitre IV Accès aux fonds
 
-Art. 4
+###### Art. 9 Bénéficiaires des fonds
 
-Fonds de la dîme de l'alcool
+<sup>1</sup> Peuvent bénéficier des fonds :
 
-1 Le fonds de la dîme de l'alcool est alimenté annuellement par les montants provenant de la dîme de
+- a. toute personne morale, ainsi que les communes du Canton de Vaud, dont la demande remplit les conditions énumérées à l'article 10, alinéa 1 du présent règlement ;
+- b. le Service de la santé publique dans le cadre de projets intercantonaux et de mandats qu'il octroie à des experts externes concernant les domaines de compétences de la commission ;
+- c. les services de l'administration cantonale vaudoise dont les demandes de soutien concernent des projets au sens de l'article 2, alinéas 1 et 2.
 
-l'alcool.
+###### Art. 10 Conditions de financement[^2]
 
-Art. 5
+<sup>1</sup> Les conditions d'octroi des financements sont les suivantes :
 
-Gestion des fonds
+- a. les projets et les activités d'institutions doivent répondre aux priorités définies par l'Etat de Vaud dans les domaines cités à l'article 1, avoir une application directe et/ou présenter un caractère innovant ;
+- b. les dossiers accompagnant les demandes de financement doivent répondre aux directives définies par le Service de la santé publique, avalisées par la commission ;
+- c. les bénéficiaires d'un financement doivent appliquer les procédures et les règles relatives à l'octroi, au suivi, au contrôle et à l'examen des subventions en suivant les principes d'efficacité et d'efficience, telles que définies dans la loi du 22 février 2005 sur les subventions[^3] et son règlement d'application du 22 novembre 2006[^4] , et précisées dans la convention signée avec le Service de la santé publique conformément à l'article 11, alinéa 3 ;
+- d. un projet relevant de l'article 2, alinéas 1 et 2 ne peut pas être soutenu financièrement via les fonds plus de 3 ans.
 
-1 Les fonds figurent dans les comptes ainsi qu'au bilan de l'Etat.
-2 Le Département de la santé et de l'action sociale (ci-après : le département) en assure la gestion par le
+<sup>2</sup> En dérogation à l'alinéa 1, lettre d), un soutien financier supérieur à 3 ans mais n'excédant pas 5 ans peut être octroyé à condition que le projet :
 
-biais du Service de la santé publique.
+- a. soit un essai pilote de nature expérimentale avec une étude scientifique ;
+- b. nécessite un temps d'observation d'une durée supérieure à trois ans.
 
-Chapitre III
-Art. 6
+###### Art. 11 Procédure
 
-Organes des fonds
+<sup>1</sup> Chaque demande de financement de projet au sens de l'article 2, alinéa 1, lettre a) et alinéa 2, lettres a), c), d) est adressée au Service de la santé publique, division Promotion de la santé et prévention.
 
-Principe
+<sup>2</sup> Le Service de la santé publique statue sur la conformité des demandes par rapport aux buts des fonds et soumet les demandes au sens de l'article 2, alinéa 1, lettre a) et alinéa 2, lettres a), c), d) à la commission pour préavis.
 
-1 Le fonctionnement des fonds est assuré par les organes suivants :
+<sup>3</sup> Si la demande est acceptée par l'autorité compétente, une convention est signée entre les parties concernées, fixant les règles du financement sur toute la période visée, ainsi que les modalités de contrôle et de suivi.
 
-a.
+###### Art. 12 Décision[^5]
 
-la Commission de promotion de la santé et de lutte contre les addictions ;
+<sup>1</sup> Sous réserve des montants disponibles sur les fonds, les décisions prises en vertu de l'article 2, alinéa 1, lettre a) et alinéa 2, lettres a), c), d) sont de la compétence :
 
-b.
+- a. du Service de la santé publique jusqu'à CHF 100'000.– ;
+- b. du chef du département jusqu'à CHF 250'000.– ;
+- c. du Conseil d'Etat au-delà de CHF 250'000.– ou dans les cas visés par l'article 10, alinéa 2.
 
-le Service de la santé publique.
+<sup>2</sup> Après consultation du Groupe d'experts en matière d'addictions et sous réserve des montants disponibles sur le fonds de prévention et de lutte contre les addictions, les décisions prises en vertu de l'article 2, alinéa 2, lettre b) sont de la compétence du Conseil d'Etat.
 
-Art. 7
+<sup>3</sup> Le Service de la santé publique décide de l'octroi des subventions au terme de l'article 2, alinéa 3.
 
-Commission de promotion de la santé et de lutte contre les addictions
+<sup>4</sup> Les montants affectés au fonds de la dîme de l'alcool doivent respecter les recommandations émises par la Régie fédérale des alcools.
 
-1 La commission préavise à l'attention des autorités citées à l'article 12, alinéa 1 sur le financement des
+###### Art. 13 Renouvellement de la demande de soutien financier[^6]
 
-projets citées à l'article 2, alinéa 1, lettre a) et alinéa 2, lettres a), c), d) en veillant à la cohérence de
-l'ensemble des programmes.
+<sup>1</sup> Les responsables d'un projet ayant déjà obtenu un premier soutien financier de la part d'un fonds peuvent adresser leur demande de renouvellement d'aide pour le même projet auprès du Service de la santé publique au maximum deux fois, sous réserve des conditions citées à l'article 10, alinéa 1, lettre d) et alinéa 2.
 
-2
+<sup>2</sup> La demande de renouvellement du financement doit être accompagnée des résultats et du rapport d'activités de l'exercice précédent ou en cours. Ceux-ci font l'objet d'une évaluation par le Service de la santé publique.
 
-Art. 8
+# Chapitre V Dispositions transitoires
 
-Service de la santé publique
+###### Art. 14 Abrogations
 
-1 Le Service de la santé publique exerce les compétences suivantes:
+<sup>1</sup> Dès son entrée en vigueur, le présent règlement abroge:
 
-a.
+- a. le règlement du 17 décembre 1997 concernant la constitution d'un fonds pour la prévention et la lutte contre les toxicomanies ;
+- b. le règlement du 15 janvier 2003 sur le fonds de réserve de la dîme de l'alcool.
 
-assurer l'application du règlement des fonds ;
+###### Art. 15 Entrée en vigueur
 
-b.
+<sup>1</sup> Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er juillet 2009.
 
-gérer les fonds ;
-
-c.
-
-communiquer les priorités définies par l'Etat de Vaud dans les domaines cités à l'article 1 afin que
-les demandes de financement de projets répondent aux conditions définies ;
-
-d.
-
-présenter à la commission et au Groupe d'experts en matière d'addictions les demandes de
-financement qui nécessitent leur préavis ;
-
-e.
-
-octroyer les mandats à des experts externes conformément à l'article 2, alinéa 1, lettre b) et décider,
-dans les limites de ses compétences selon l'article 12, alinéa 1, des montants à prélever sur les
-fonds pour les financer ;
-
-f.
-
-rédiger, valider et signer les conventions de financement conformément à l'article 11, alinéa 3 ;
-
-g.
-
-suivre les projets, les mandats financés par les fonds ;
-
-h.
-
-informer la commission sur l'avancement des travaux ;
-
-i.
-
-faire des appels d'offre pour la mise sur pied de projets ;
-
-j.
-
-gérer les relations avec les bénéficiaires des aides financières ;
-
-k.
-
-établir un rapport annuel à l'attention du département sur l'utilisation des montants des fonds ;
-
-l.
-
-établir, en fin de législature à l'attention du Conseil d'Etat, un rapport circonstancié sur l'utilisation
-des montants des fonds ;
-
-m.
-
-établir, à l'attention de la Régie fédérale des alcools, le rapport sur l'utilisation de la part cantonale de
-la dîme de l'alcool.
-
-Chapitre IV
-Art. 9
-
-Accès aux fonds
-
-Bénéficiaires des fonds
-
-1 Peuvent bénéficier des fonds :
-
-a.
-
-toute personne morale, ainsi que les communes du Canton de Vaud, dont la demande remplit les
-conditions énumérées à l'article 10, alinéa 1 du présent règlement ;
-
-b.
-
-le Service de la santé publique dans le cadre de projets intercantonaux et de mandats qu'il octroie à
-des experts externes concernant les domaines de compétences de la commission ;
-
-c.
-
-les services de l'administration cantonale vaudoise dont les demandes de soutien concernent des
-projets au sens de l'article 2, alinéas 1 et 2.
-
-Art. 10
-
-Conditions de financement
-
-1 Les conditions d'octroi des financements sont les suivantes :
-
-3
-
-a.
-
-les projets et les activités d'institutions doivent répondre aux priorités définies par l'Etat de Vaud
-dans les domaines cités à l'article 1, avoir une application directe et/ou présenter un caractère
-innovant ;
-
-b.
-
-les dossiers accompagnant les demandes de financement doivent répondre aux directives définies
-par le Service de la santé publique, avalisées par la commission ;
-
-c.
-
-les bénéficiaires d'un financement doivent appliquer les procédures et les règles relatives à l'octroi,
-au suivi, au contrôle et à l'examen des subventions en suivant les principes d'efficacité et
-d'efficience, telles que définies dans la loi du 22 février 2005 sur les subventions [B] et son règlement
-d'application du 22 novembre 2006 [C] , et précisées dans la convention signée avec le Service de la
-santé publique conformément à l'article 11, alinéa 3 ;
-
-d.
-
-un projet relevant de l'article 2, alinéas 1 et 2 ne peut pas être soutenu financièrement via les fonds
-plus de 3 ans.
-[B] Loi du 22.02.2005 sur les subventions (BLV 610.15)
-[C] Règlement du 22.11.2006 d'application de la loi du 22.02.2005 sur les subventions (
-
-BLV 610.15.1)
-
-Art. 11
-
-Procédure
-
-1 Chaque demande de financement de projet au sens de l'article 2, alinéa 1, lettre a) et alinéa 2, lettres
-
-a), c), d) est adressée au Service de la santé publique, division Promotion de la santé et prévention.
-2 Le Service de la santé publique statue sur la conformité des demandes par rapport aux buts des
-
-fonds et soumet les demandes au sens de l'article 2, alinéa 1, lettre a) et alinéa 2, lettres a), c), d) à la
-commission pour préavis.
-3 Si la demande est acceptée par l'autorité compétente, une convention est signée entre les parties
-
-concernées, fixant les règles du financement sur toute la période visée, ainsi que les modalités de
-contrôle et de suivi.
-
-Art. 12
-
-Décision 1
-
-1 Sous réserve des montants disponibles sur les fonds, les décisions prises en vertu de l'article 2,
-
-alinéa 1, lettre a) et 2, lettres a), c), d) sont de la compétence :
-a.
-
-du Service de la santé publique jusqu'à CHF 100'000.– ;
-
-b.
-
-du chef du département jusqu'à CHF 250'000.– ;
-
-c.
-
-du Conseil d'Etat au-delà de CHF 250'000.–.
-
-2 Après consultation du Groupe d'experts en matière d'addictions et sous réserve des montants
-
-disponibles sur le fonds de prévention et de lutte contre les addictions, les décisions prises en vertu de
-l'article 2, alinéa 2, lettre b) sont de la compétence du Conseil d'Etat.
-3 Le Service de la santé publique décide de l'octroi des subventions au terme de l'article 2, alinéa 3.
-
-1
-
-Modifié par le règlement du 18.04.2018 entré en vigueur le 01.05.2018
-
-4
-
-4 Les montants affectés au fonds de la dîme de l'alcool doivent respecter les recommandations émises
-
-par la Régie fédérale des alcools.
-
-Art. 13
-
-Renouvellement de la demande de soutien financier
-
-1 Les responsables d'un projet ayant déjà obtenu un premier soutien financier de la part d'un fonds
-
-peuvent renouveler la demande pour le même projet auprès du Service de la santé publique au
-maximum deux fois, sous réserve des conditions citées à l'article 10, alinéa 1, lettre d).
-
-2 La demande de renouvellement du financement doit être accompagnée des résultats et du rapport
-
-d'activités de l'exercice précédent ou en cours. Ceux-ci font l'objet d'une évaluation par le Service de la
-santé publique.
-
-Chapitre V
-Art. 14
-
-Dispositions transitoires
-
-Abrogations
-
-1 Dès son entrée en vigueur, le présent règlement abroge:
-
-a.
-
-le règlement du 17 décembre 1997 concernant la constitution d'un fonds pour la prévention et la
-lutte contre les toxicomanies ;
-
-b.
-
-le règlement du 15 janvier 2003 sur le fonds de réserve de la dîme de l'alcool.
-
-Art. 15
-
-Entrée en vigueur
-
-1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui
-
-entre en vigueur le 1er juillet 2009.
-
-5
+[^1]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^2]: Historique: Modif. 2 du 14.01.2026 (Introduction Al. 2; entrée en vigueur au 01.01.2026)
+[^3]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^4]: Règlement du 22.11.2006 d'application de la loi du 22.02.2005 sur les subventions ( BLV 610.15.1)
+[^5]: Historique: Modif. 1 du 18.04.2018 (Modification Al. 1; entrée en vigueur au 01.05.2018) / Modif. 2 du 14.01.2026 (Modification Al. 1; entrée en vigueur au 01.01.2026; Modification Al. 1, c; entrée en vigueur au 01.01.2026)
+[^6]: Historique: Modif. 2 du 14.01.2026 (Modification Al. 1; entrée en vigueur au 01.01.2026)
