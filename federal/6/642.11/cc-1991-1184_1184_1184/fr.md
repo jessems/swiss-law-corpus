@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184"
 title: "Loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct (LIFD)"
 short: "LIFD"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20250101-fr-xml-16.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1184_1184_1184/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1991-1184_1184_1184-20260101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’impôt fédéral direct
 
 (LIFD)
 
-du 14 décembre 1990 (État le 1<sup>er</sup> janvier 2025)
+du 14 décembre 1990 (État le 1<sup>er</sup> janvier 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -185,7 +185,7 @@ Les personnes physiques ont le droit d’être imposées d’après la dépense 
 
 L’impôt est calculé sur la base des dépenses annuelles du contribuable et des personnes dont il a la charge effectuées durant la période de calcul en Suisse et à l’étranger pour assurer leur train de vie, mais au minimum d’après le plus élevé des montants suivants:[^18]
 
-- a.[^19] 434 700 francs par an;
+- a.[^19] 435 000 francs par an;
 - b. pour les contribuables chefs de ménage: sept fois le loyer annuel ou la valeur locative au sens de l’art. 21, al. 1, let. b;
 - c. pour les autres contribuables: trois fois le prix de la pension annuelle pour le logement et la nourriture au lieu du domicile au sens de l’art. 3;
 - d.
@@ -421,11 +421,11 @@ Sont exonérés de l’impôt:
 - d. les subsides provenant de fonds publics ou privés;
 - e. les prestations versées en exécution d’une obligation fondée sur le droit de la famille, à l’exception des pensions alimentaires et des contributions d’entretien mentionnées à l’art. 23, let. f;
 - f.[^60] la solde du service militaire et l’indemnité de fonction pour service de protection civile, ainsi que l’argent de poche des personnes astreintes au service civil;
-- f <sup>bis</sup>.[^61] la solde des sapeurs-pompiers de milice, jusqu’à concurrence d’un montant annuel de 5300 francs, pour les activités liées à l’accomplissement de leurs tâches essentielles (exercices, services de piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres en général et la lutte contre les sinistres causés par les éléments naturels); les indemnités supplémentaires forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées;
+- f <sup>bis</sup>.[^61] la solde des sapeurs-pompiers de milice, jusqu’à concurrence d’un montant annuel de 5400 francs, pour les activités liées à l’accomplissement de leurs tâches essentielles (exercices, services de piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres en général et la lutte contre les sinistres causés par les éléments naturels); les indemnités supplémentaires forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées;
 - g. les versements à titre de réparation du tort moral;
 - h. les revenus perçus en vertu de la législation fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité;
 - i.[^62] les gains provenant des jeux de casino exploités dans les maisons de jeu et autorisés par la loi fédérale du 29 septembre 2017 sur les jeux d’argents (LJAr)[^63], pour autant que ces gains ne soient pas issus d’une activité lucrative indépendante;
-- i<sup>bis</sup>.[^64] les gains unitaires jusqu’à concurrence d’un montant de 1 070 400 francs provenant de la participation à un jeu de grande envergure autorisé par la LJAr et de la participation en ligne à des jeux de casino autorisés par la LJAr;
+- i<sup>bis</sup>.[^64] les gains unitaires jusqu’à concurrence d’un montant de 1 071 000 francs provenant de la participation à un jeu de grande envergure autorisé par la LJAr et de la participation en ligne à des jeux de casino autorisés par la LJAr;
 - i<sup>ter</sup>.[^65] les gains provenant d’un jeu de petite envergure autorisé par la LJAr;
 - j.[^66] les gains unitaires jusqu’à un seuil de 1100 francs provenant d’un jeu d’adresse ou d’une loterie destinés à promouvoir les ventes qui ne sont pas soumis à la LJAr selon l’art. 1, al. 2, let. d et e, de cette loi;
 - k.[^67] les revenus perçus en vertu de la loi fédérale du 19 juin 2020 sur les prestations transitoires pour les chômeurs âgés[^68].
@@ -628,19 +628,19 @@ Sont déduits du revenu:
 |  | et, par 100 francs de revenu en plus, à | 2.64 |  | de plus; |
 | pour | 58 000 francs de revenu, à | 612.00 |  |  |
 |  | et, par 100 francs de revenu en plus, à | 2.97 |  | de plus; |
-| pour | 76 100 francs de revenu, à | 1 149.55 |  |  |
+| pour | 76 200 francs de revenu, à | 1 152.50 |  |  |
 |  | et, par 100 francs de revenu en plus, à | 5.94 |  | de plus; |
-| pour | 82 000 francs de revenu, à | 1 500.00 |  |  |
+| pour | 82 100 francs de revenu, à | 1 502.95 |  |  |
 |  | et, par 100 francs de revenu en plus, à | 6.60 |  | de plus; |
-| pour | 108 800 francs de revenu, à | 3 268.80 |  |  |
+| pour | 108 900 francs de revenu, à | 3 271.75 |  |  |
 |  | et, par 100 francs de revenu en plus, à | 8.80 |  | de plus; |
-| pour | 141 500 francs de revenu, à | 6 146.40 |  |  |
+| pour | 141 500 francs de revenu, à | 6 140.55 |  |  |
 |  | et, par 100 francs de revenu en plus, à | 11.00 |  | de plus; |
-| pour | 184 900 francs de revenu, à | 10 920.40 |  |  |
+| pour | 185 100 francs de revenu, à | 10 936.55 |  |  |
 |  | et, par 100 francs de revenu en plus, à | 13.20 |  | de plus; |
-| pour | 793 300 francs de revenu, à | 91 229.20 |  |  |
-| pour | 793 400 francs de revenu, à | 91 241.00 |  |  |
-|  | et, par 100 francs de revenu en plus, à | 11.50 |  | de plus.[^113] |
+| pour | 793 900 francs de revenu, à | 91 298.15 |  |  |
+| pour | 794 000 francs de revenu, à | 91 310.00 |  |  |
+|  | et, par 100 francs de revenu en plus, à | 11.50 |  | de plus. [^113] |
 
 <sup>2</sup> Pour les époux vivant en ménage commun, l’impôt annuel s’élève:
 
@@ -656,24 +656,24 @@ Sont déduits du revenu:
 |  | et, par 100 francs de revenu en plus, à | 4.00 |  | de plus; |
 | pour | 94 900 francs de revenu, à | 1 561.00 |  |  |
 |  | et, par 100 francs de revenu en plus, à | 5.00 |  | de plus; |
-| pour | 108 600 francs de revenu, à | 2 246.00 |  |  |
+| pour | 108 700 francs de revenu, à | 2 251.00 |  |  |
 |  | et, par 100 francs de revenu en plus, à | 6.00 |  | de plus; |
-| pour | 120 500 francs de revenu, à | 2 960.00 |  |  |
+| pour | 120 600 francs de revenu, à | 2 965.00 |  |  |
 |  | et, par 100 francs de revenu en plus, à | 7.00 |  | de plus; |
-| pour | 130 500 francs de revenu, à | 3 660.00 |  |  |
+| pour | 130 500 francs de revenu, à | 3 658.00 |  |  |
 |  | et, par 100 francs de revenu en plus, à | 8.00 |  | de plus; |
-| pour | 138 300 francs de revenu, à | 4 284.00 |  |  |
+| pour | 138 400 francs de revenu, à | 4 290.00 |  |  |
 |  | et, par 100 francs de revenu en plus, à | 9.00 |  | de plus; |
-| pour | 144 200 francs de revenu, à | 4 815.00 |  |  |
+| pour | 144 300 francs de revenu, à | 4 821.00 |  |  |
 |  | et, par 100 francs de revenu en plus, à | 10.00 |  | de plus; |
-| pour | 148 200 francs de revenu, à | 5 215.00 |  |  |
+| pour | 148 300 francs de revenu, à | 5 221.00 |  |  |
 |  | et, par 100 francs de revenu en plus, à | 11.00 |  | de plus; |
-| pour | 150 300 francs de revenu, à | 5 446.00 |  |  |
+| pour | 150 400 francs de revenu, à | 5 452.00 |  |  |
 |  | et, par 100 francs de revenu en plus, à | 12.00 |  | de plus; |
-| pour | 152 300 francs de revenu, à | 5 686.00 |  |  |
+| pour | 152 400 francs de revenu, à | 5 692.00 |  |  |
 |  | et, par 100 francs de revenu en plus, à | 13.00 |  | de plus; |
-| pour | 940 800 francs de revenu, à | 108 191.00 |  |  |
-| pour | 940 900 francs de revenu, à | 108 203.50 |  |  |
+| pour | 941 300 francs de revenu, à | 108 249.00 |  |  |
+| pour | 941 400 francs de revenu, à | 108 261.00 |  |  |
 |  | et, par 100 francs de revenu en plus, à | 11.50 |  | de plus.[^114] |
 
 <sup>2bis</sup> L’al. 2 s’applique par analogie aux époux vivant en ménage commun et aux contribuables veufs, séparés, divorcés ou célibataires qui vivent en ménage commun avec des enfants ou des personnes nécessiteuses dont ils assument pour l’essentiel l’entretien. Le montant de l’impôt ainsi fixé est réduit de 263 francs par enfant et par personne nécessiteuse.[^115]
@@ -2589,7 +2589,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1995[^340]
 [^16]: Introduit par l’annexe ch. 24 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 [^17]: Nouvelle teneur selon le ch. I 1 de la LF du 28 sept. 2012, en vigueur depuis le 1er janv. 2016 (RO 2013 779; FF 2011 5605). Voir l’art. 205d ci-après.
 [^18]: Nouvelle teneur selon le ch. II de la LF du 22 mars 2013 sur la mise à jour formelle du calcul dans le temps de l’impôt direct dû par les personnes physiques, en vigueur depuis le 1er janv. 2016 (RO 2013 2397; FF 2011 3381).
-[^19]: Nouvelle teneur selon l’art. 5 de l’O du DFF du 22 août 2024 sur la progression à froid, en vigueur depuis le 1er janv. 2025 (RO 2024 479).
+[^19]: Nouvelle teneur selon l’art. 3 de l’O du DFF du 10 sept. 2025 sur la progression à froid, en vigueur depuis le 1er janv. 2026 (RO 2025 579).
 [^20]: Nouvelle teneur selon le ch. II de la LF du 22 mars 2013 sur la mise à jour formelle du calcul dans le temps de l’impôt direct dû par les personnes physiques, en vigueur depuis le 1er janv. 2016 (RO 2013 2397; FF 2011 3381).
 [^21]: Nouvelle expression selon selon le ch. I 2 de la L du 20 juin 2014 sur la remise de l’impôt, en vigueur depuis le 1er janv. 2016 (RO 2015 9; FF 2013 7549). Il a été tenu compte de cette mod. dans tout le texte.
 [^22]: Nouvelle teneur selon le ch. II de la LF du 22 mars 2013 sur la mise à jour formelle du calcul dans le temps de l’impôt direct dû par les personnes physiques, en vigueur depuis le 1er janv. 2016 (RO 2013 2397; FF 2011 3381).
@@ -2631,10 +2631,10 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1995[^340]
 [^58]: Nouvelle teneur selon le ch. I 1 de la LF du 17 juin 2022 sur l’imposition des rentes viagères et des formes de prévoyance similaires, en vigueur depuis le 1er janv. 2025 (RO 2023 38; FF 2021 3028).
 [^59]: Abrogée par l’annexe ch. II 5 de la LF du 29 sept. 2017 sur les jeux d’argent, avec effet au 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
 [^60]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1er oct. 1996 (RO 1996 1445; FF 1994 III 1597).
-[^61]: Introduite par le ch. I 1 de la LF du 17 juin 2011 sur l’exonération de la solde allouée pour le service du feu (RO 2012 489; FF 2010 2595). Nouvelle teneur selon l’art. 6 al. 1 de l’O du DFF du 1er sept. 2023 sur la progression à froid, en vigueur depuis le 1er janv. 2024 (RO 2023 493).
+[^61]: Introduite par le ch. I 1 de la LF du 17 juin 2011 sur l’exonération de la solde allouée pour le service du feu (RO 2012 489; FF 2010 2595). Nouvelle teneur selon l’art. 4 de l’O du DFF du 10 sept. 2025 sur la progression à froid, en vigueur depuis le 1er janv. 2026 (RO 2025 579).
 [^62]: Introduite par l’annexe ch. 2 de la LF du 18 déc. 1998 sur les maisons de jeu (RO 2000 677; FF 1997 III 137). Nouvelle teneur selon l’annexe ch. II 5 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
 [^63]: RS 935.51
-[^64]: Introduite par l’annexe ch. II 5 de la LF du 29 sept. 2017 sur les jeux d’argent (RO 2018 5103; FF 2015 7627). Nouvelle teneur selon l’art. 6 de l’O du DFF du 22 août 2024 sur la progression à froid, en vigueur depuis le 1er janv. 2025 (RO 2024 479).
+[^64]: Introduite par l’annexe ch. II 5 de la LF du 29 sept. 2017 sur les jeux d’argent (RO 2018 5103; FF 2015 7627). Nouvelle teneur selon l’art. 4 de l’O du DFF du 10 sept. 2025 sur la progression à froid, en vigueur depuis le 1er janv. 2026 (RO 2025 579).
 [^65]: Introduite par l’annexe ch. II 5 de la LF du 29 sept. 2017 sur les jeux d’argent, en vigueur depuis le 1er janv. 2019 (RO 2018 5103; FF 2015 7627).
 [^66]: Introduite le ch. I 1 de la LF du 15 juin 2012 sur les simplifications de l’imposition des gains faits dans les loteries (RO 2012 5977; FF 2011 6035 6059). Nouvelle teneur selon l’art. 6 al. 3 de l’O du DFF du 1er sept. 2023 sur la progression à froid, en vigueur depuis le 1er janv. 2024 (RO 2023 493). Erratum de la CdR de l’Ass. féd. du 14 mai 2024, publié le 16 mai 2024 (RO 2024 215).
 [^67]: Introduite par l’annexe ch. 2 de la LF du 19 juin 2020 sur les prestations transitoires pour les chômeurs âgés, en vigueur depuis le 1er juil. 2021 (RO 2021 373; FF 2019 7797).
@@ -2683,9 +2683,9 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1995[^340]
 [^110]: Nouvelle teneur selon l’art. 4 de l’O du DFF du 1er sept. 2023 sur la progression à froid, en vigueur depuis le 1er janv. 2024 (RO 2023 493).
 [^111]: Nouvelle teneur selon le ch. I 1 de la LF du 22 mars 2013 sur la mise à jour formelle du calcul dans le temps de l’impôt direct dû par les personnes physiques, en vigueur depuis le 1er janv. 2014 (RO 2013 2397; FF 2011 3381).
 [^112]: Nouvelle teneur selon le ch. I 1 de la LF du 22 mars 2013 sur la mise à jour formelle du calcul dans le temps de l’impôt direct dû par les personnes physiques, en vigueur depuis le 1er janv. 2014 (RO 2013 2397; FF 2011 3381).
-[^113]: Nouvelle teneur selon l’art. 2 al. 1 de l’O du DFF du 22 août 2024 sur la progression à froid, en vigueur depuis le 1er janv. 2025 (RO 2024 479).
-[^114]: Nouvelle teneur selon l’art. 2 al. 2 de l’O du DFF du 22 août 2024 sur la progression à froid, en vigueur depuis le 1er janv. 2025 (RO 2024 479).
-[^115]: Introduit par le ch. I 1 de la LF du 25 sept. 2009 sur les allégements fiscaux en faveur des familles avec enfants (RO 2010 455; FF 2009 4237). Nouvelle teneur selon l’art. 2 al. 3 de l’O du DFF du 22 août 2024 sur la progression à froid, en vigueur depuis le 1er janv. 2025 (RO 2024 479).
+[^113]: Nouvelle teneur selon l’art. 2 al. 1 de l’O du DFF du 10 sept. 2025 sur la progression à froid, en vigueur depuis le 1er janv. 2026 (RO 2025 579, 621).
+[^114]: Nouvelle teneur selon l’art. 2 al. 2 de l’O du DFF du 10 sept. 2025 sur la progression à froid, en vigueur depuis le 1er janv. 2026 (RO 2025 579).
+[^115]: Introduit par le ch. I 1 de la LF du 25 sept. 2009 sur les allégements fiscaux en faveur des familles avec enfants ( RO 2010 455 ; FF 2009 4237 ). Nouvelle teneur selon l’art. 2 al. 3 de l’O du DFF du 22 août 2024 sur la progression à froid, en vigueur depuis le 1er janv. 2025 (RO 2024 479).
 [^116]: Introduit par l’annexe ch. 4 de la LF du 17 juin 2005 sur le travail au noir, en vigueur depuis le 1er janv. 2008 (RO 2007 359; FF 2002 3371).
 [^117]: RS 822.41
 [^118]: Nouvelle teneur selon le ch. I 1 de la LF du 16 déc. 2016 sur la révision de l’imposition à la source du revenu de l’activité lucrative, en vigueur depuis le 1er janv. 2021 (RO 2018 1813; FF 2015 625).
