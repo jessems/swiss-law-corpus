@@ -4,8 +4,8 @@ sr: "412.101.221.00"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/65"
 title: "Ordonnance du SEFRI du 5 décembre 2008 sur la formation professionnelle initiale de vannière créatrice/vannier créateur avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/65/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2009-65-20240401-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/65/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-65-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de vannière créatrice/vannier créateur avec certificat fédéral de capacité (CFC)[^1]*
 
-du 5 décembre 2008 (État le 1<sup>er</sup> avril 2024)
+du 5 décembre 2008 (État le 1<sup>er</sup> janvier 2026)
 
 | 54402 | Vannière créatrice CFC/Vannier créateur CFC Korb- und Flechtwerkgestalterin EFZ/ Korb- und Flechtwerkgestalter EFZ Intrecciatrice AFC/Intrecciatore AFC |
 |---|---|
@@ -145,7 +145,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -219,7 +219,7 @@ L’examen final porte sur les domaines de qualification ci-après selon les mod
 
 - a. travail pratique d’une durée de 20 à 24 heures. La personne en formation doit montrer, dans le cadre d’un travail pratique prescrit ou effectué dans un contexte donné, qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 3 heures. La personne en formation subit un examen écrit et un examen oral. L’examen oral se déroule sous la forme d’un entretien professionnel et dure 1 heure au maximum. Le dossier de formation sert de base à l’entretien professionnel; les participants à l’entretien disposent de ce dossier;
-- c. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- c. culture générale. L’examen final est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 ###### Art. 19 Conditions de réussite, calcul et pondération des notes
 
@@ -292,7 +292,7 @@ La Commission suisse pour le développement professionnel et la qualité de la f
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^11]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^13]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -307,8 +307,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 15 juillet 1987 concernant l’apprentissage et l’examen de fin d’apprentissage de vannier[^12];
-- b. le programme d’enseignement professionnel du 15 juillet 1987 pour les vanniers[^13].
+- a. le règlement du 15 juillet 1987 concernant l’apprentissage et l’examen de fin d’apprentissage de vannier[^14];
+- b. le programme d’enseignement professionnel du 15 juillet 1987 pour les vanniers[^15].
 
 ###### Art. 25 Dispositions transitoires
 
@@ -330,8 +330,10 @@ Sont abrogés:
 [^6]: Nouvelle teneur selon le ch. I 70 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 70 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
 [^10]: RS 412.101.241
-[^11]: RS 172.31
-[^12]: FF 1988 I 553
-[^13]: FF 1988 I 553
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: RS 412.101.241
+[^13]: RS 172.31
+[^14]: FF 1988 I 553
+[^15]: FF 1988 I 553
