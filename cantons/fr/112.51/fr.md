@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "112.51"
 title: "Verordnung über die Namen der Gemeinden und deren Zugehörigkeit zu den Verwaltungsbezirken"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250723/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/262308/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6631"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 112.51
 Ordonnance indiquant les noms des communes et leur
 rattachement aux districts administratifs (ONCD)
-du 24.11.2015 (version entrée en vigueur le 01.01.2025)
+du 24.11.2015 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 2 al. 2 de la Constitution du canton de Fribourg du 16 mai 2004;
@@ -80,10 +80,10 @@ Roche, Sâles, Sorens, Val-de-Charmey, Vaulruz, Vuadens.
 Art. 6
 District du Lac
 1
-Le district du Lac est composé des quinze communes suivantes:
+Le district du Lac est composé des quatorze communes suivantes:
 Courgevaux, Courtepin, Cressier (FR), Fräschels, Greng, Gurmels, Kerzers,
 Kleinbösingen, Meyriez, Misery-Courtion, Mont-Vully, Morat 1), Muntelier,
-Ried bei Kerzers, Ulmiz.
+Ried bei Kerzers.
 Art. 7
 District de la Glâne
 1
@@ -103,8 +103,8 @@ Noms des communes – O
 Art. 8
 District de la Broye
 1
-Le district de la Broye est composé des dix-huit communes suivantes:
-Belmont-Broye, Châtillon (FR), Cheyres-Châbles, Cugy (FR), Delley-Portalban, Estavayer, Fétigny, Gletterens, Lully (FR), Ménières, Montagny (FR),
+Le district de la Broye est composé des dix-sept communes suivantes:
+Belmont-Broye, Châtillon (FR), Cheyres-Châbles, Cugy (FR), Delley-Portalban, Estavayer, Fétigny-Ménières, Gletterens, Lully (FR), Montagny (FR),
 Les Montets, Nuvilly, Prévondavaux, Saint-Aubin (FR), Sévaz, Surpierre,
 Vallon.
 Art. 9
@@ -132,8 +132,7 @@ Modification d'un nom de commune en cas de fusion
 Art. 11
 Examen préalable
 1
-Le ou les nouveaux noms projetés doivent faire l'objet d'un examen préalable au sens des articles 13 et 14 ONGéo avant que le texte de la convention
-de fusion ne soit définitivement arrêté.
+Le ou les nouveaux noms projetés doivent faire l'objet d'un examen préalable au sens des articles 13 et 14 ONGéo 2) avant que le texte de la convention de fusion ne soit définitivement arrêté.
 2
 Le Service des communes lance la procédure d'examen préalable sur la base
 d'une demande des communes parties au projet ou d'une demande de leur
@@ -143,6 +142,9 @@ Le préavis de la Commission de nomenclature est joint à la demande d'examen ad
 d'examen préalable.
 4
 A défaut d'accord sur le nom proposé dans un projet de convention de fusion, le Conseil d'Etat se détermine. La procédure fédérale demeure réservée.
+2)
+
+RS 510.625
 
 3
 
@@ -154,7 +156,7 @@ Art. 12
 Examen final
 1
 L'approbation de la convention de fusion par le Grand Conseil vaut examen
-final du nom de la nouvelle commune sur le plan cantonal. La procédure fédérale au sens des articles 15 et 16 ONGéo 2) demeure réservée.
+final du nom de la nouvelle commune sur le plan cantonal. La procédure fédérale au sens des articles 15 et 16 ONGéo 3) demeure réservée.
 Art. 13
 Directives
 1
@@ -174,7 +176,7 @@ Service compétent
 
 Art. 15
 1
-Le service compétent au sens des articles 13 et 18 let. b et d ONGéo 3) est le
+Le service compétent au sens des articles 13 et 18 let. b et d ONGéo 4) est le
 Service des communes.
 7
 
@@ -195,8 +197,8 @@ Suppression de la publication d'une liste
 1
 La liste chronologique des fusions, divisions et changements de noms des
 communes (RSF 141.1.2) est retirée des publications systématiques de la législation.
-2)
 3)
+4)
 
 RS 510.625
 RS 510.625
@@ -1396,6 +1398,26 @@ Décret
 
 25.06.2024
 
+Gurmels, Ulmiz
+
+Gurmels
+
+01.01.2026
+
+Décret
+
+23.05.2025
+
+Fétigny, Ménières
+
+Fétigny-Ménières
+
+01.01.2026
+
+Décret
+
+23.05.2025
+
 Art. A1-3 Changements de noms de communes
 1
 Les changements de noms de communes ont entraîné les mutations suivantes:
@@ -1439,6 +1461,12 @@ Arrêté
 Art. A1-4 Accession de territoire
 1
 L'accession d'un nouveau territoire au canton de Fribourg a entraîné la mutation suivante:
+
+13
+
+112.51
+
+Noms des communes – O
 Nom de la commune
 
 Anciennement
@@ -1465,12 +1493,6 @@ d'exécution du
 Arrêté fédéral 01.01.2022
 du 18.12.2020
 (RO 2021 243)
-
-13
-
-112.51
-
-Noms des communes – O
 
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
@@ -1542,6 +1564,9 @@ Ecublens (FR), Rue"
 Art. A1-2 al. 1, Tableau, "Grolley, Ponthaux"
 Art. A1-2 al. 1, Tableau, "Montet
 (Glâne), Ursy"
+Art. 6 al. 1
+Art. 8 al. 1
+Art. A1-2 al. 1, Tableau, "Gurmels, Ulmiz"
 
 28.06.2021
 
@@ -1555,6 +1580,9 @@ Art. A1-2 al. 1, Tableau, "Montet
 
 24.09.2024
 24.09.2024
+09.09.2025
+09.09.2025
+09.09.2025
 
 Type de
 modification
@@ -1651,6 +1679,18 @@ introduit
 01.01.2025
 
 2024_066
+
+modifié
+modifié
+introduit
+
+01.01.2026
+01.01.2026
+01.01.2026
+
+2025_064
+2025_064
+2025_064
 
 15
 
@@ -1671,6 +1711,28 @@ introduit
 112.51
 
 Noms des communes – O
+Adoption
+
+Elément touché
+
+09.09.2025
+
+Art. A1-2 al. 1, Tableau, "Fétigny, Ménières"
+
+Type de
+modification
+introduit
+
+Entrée en
+vigueur
+01.01.2026
+
+Source (ROF depuis 2002)
+
+Source (ROF depuis 2002)
+
+2025_064
+
 Tableau des modifications – Par article
 Elément touché
 Acte
@@ -1682,9 +1744,11 @@ Art. 4
 Art. 4 al. 1
 Art. 6
 Art. 6 al. 1
+Art. 6 al. 1
 Art. 7 al. 1
 Art. 7 al. 1
 Art. 8
+Art. 8 al. 1
 Art. 8 al. 1
 Art. A1-1 al. 1
 Art. A1-2 al. 1
@@ -1703,11 +1767,6 @@ Ecublens (FR), Rue"
 Art. A1-2 al. 1, Tableau, "Grolley, Ponthaux"
 Art. A1-2 al. 1, Tableau, "Montet
 (Glâne), Ursy"
-Art. A1-3 al. 1
-Art. A1-4
-Annexe 1
-Annexe 1
-Annexe 1
 
 Type de
 modification
@@ -1726,12 +1785,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 renommé
 
 Adoption
-
-Source (ROF depuis 2002)
-
 24.11.2015
 31.10.2016
 27.08.2019
@@ -1741,10 +1799,12 @@ Source (ROF depuis 2002)
 17.08.2020
 31.10.2016
 28.06.2021
+09.09.2025
 27.08.2019
 24.09.2024
 31.10.2016
 17.08.2020
+09.09.2025
 28.06.2021
 28.06.2021
 28.06.2021
@@ -1760,10 +1820,12 @@ vigueur
 01.01.2021
 01.01.2017
 01.01.2022
+01.01.2026
 01.01.2020
 01.01.2025
 01.01.2017
 01.01.2021
+01.01.2026
 01.01.2022
 01.01.2022
 01.01.2022
@@ -1815,6 +1877,61 @@ introduit
 01.01.2025
 
 2024_066
+
+16
+
+2015_119
+2016_134
+2019_067
+2020_091
+2024_066
+2016_134
+2020_091
+2016_134
+2021_084
+2025_064
+2019_067
+2024_066
+2016_134
+2020_091
+2025_064
+2021_084
+2021_084
+2021_084
+
+112.51
+
+Noms des communes – O
+Elément touché
+Art. A1-2 al. 1, Tableau, "Gurmels, Ulmiz"
+Art. A1-2 al. 1, Tableau, "Fétigny, Ménières"
+Art. A1-3 al. 1
+Art. A1-4
+Annexe 1
+Annexe 1
+Annexe 1
+
+Type de
+modification
+introduit
+
+Adoption
+
+Source (ROF depuis 2002)
+
+09.09.2025
+
+Entrée en
+vigueur
+01.01.2026
+
+introduit
+
+09.09.2025
+
+01.01.2026
+
+2025_064
 
 modifié
 introduit
@@ -1840,21 +1957,6 @@ titre et contenu modifiés
 2019_067
 2020_091
 
-16
+17
 
-2015_119
-2016_134
-2019_067
-2020_091
-2024_066
-2016_134
-2020_091
-2016_134
-2021_084
-2019_067
-2024_066
-2016_134
-2020_091
-2021_084
-2021_084
-2021_084
+2025_064
