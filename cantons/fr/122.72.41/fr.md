@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.41"
 title: "Verordnung über die Anerkennungsprämien für das Staatspersonal"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.41/versions/7673/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.41/versions/8302/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34125"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance sur les primes de reconnaissance pour le personnel de l'Etat
 
-du 12.12.2022 (version entrée en vigueur le 01.01.2023)
+du 12.12.2022 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -31,7 +31,7 @@ Arrête:
 
 ###### Art. 1 Champ d'application
 
-<sup>1</sup> La présente ordonnance s'applique à l'ensemble du personnel de l'Etat soumis à la LPers ainsi qu'aux stagiaires et apprenti-e-s.
+<sup>1</sup> La présente ordonnance s'applique à l'ensemble du personnel de l'Etat soumis à la LPers[^1] ainsi qu'aux stagiaires et apprenti-e-s.
 
 ###### Art. 2 Principes
 
@@ -93,6 +93,10 @@ Arrête:
 
 <sup>1</sup> Lors de l'entrée en vigueur de la présente ordonnance, le versement des primes peut être reporté de quelques mois.
 
+###### Art. 10 Mesures d'assainissement des finances de l'Etat 2026-2028
+
+<sup>1</sup> Durant les années 2026, 2027 et 2028, le Conseil d'Etat ne fixe aucun montant destiné au versement des primes. Tout versement de prime est suspendu.
+
 2022_133
 
 # Tableau des modifications – Par date d'adoption
@@ -100,9 +104,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 12.12.2022 | Acte | acte de base | 01.01.2023 | 2022_133 |
+| 01.09.2025 | Art. 10 | introduit | 01.01.2026 | 2025_063 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 12.12.2022 | 01.01.2023 | 2022_133 |
+| Art. 10 | introduit | 01.09.2025 | 01.01.2026 | 2025_063 |
+
+[^1]: RSF 122.70.1

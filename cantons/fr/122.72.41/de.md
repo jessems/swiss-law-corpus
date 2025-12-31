@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.41"
 title: "Verordnung über die Anerkennungsprämien für das Staatspersonal"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.41/versions/7673/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.41/versions/8302/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34125"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Anerkennungsprämien für das Staatspersonal
 
-vom 12.12.2022 (Fassung in Kraft getreten am 01.01.2023)
+vom 12.12.2022 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung gilt für das gesamte Personal, das dem StPG unterstellt ist, sowie für die Praktikantinnen und Praktikanten und für die Lernenden.
+<sup>1</sup> Diese Verordnung gilt für das gesamte Personal, das dem StPG[^1] unterstellt ist, sowie für die Praktikantinnen und Praktikanten und für die Lernenden.
 
 ###### Art. 2 Grundsätze
 
@@ -93,6 +93,10 @@ beschliesst:
 
 <sup>1</sup> Beim Inkraftrteten dieser Verordnung, kann die Prämienzahlung einige Monate später erfolgen.
 
+###### Art. 10 Massnahmen zur Sanierung der Kantonsfinanzen 2026-2028
+
+<sup>1</sup> In den Jahren 2026, 2027 und 2028 setzt der Staatsrat keinen Betrag für die Prämienzahlung fest. Jegliche Prämienzahlung wird sistiert.
+
 2022_133
 
 # Änderungstabelle – Nach Beschlussdatum
@@ -100,9 +104,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 12.12.2022 | Erlass | Grunderlass | 01.01.2023 | 2022_133 |
+| 01.09.2025 | Art. 10 | eingefügt | 01.01.2026 | 2025_063 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 12.12.2022 | 01.01.2023 | 2022_133 |
+| Art. 10 | eingefügt | 01.09.2025 | 01.01.2026 | 2025_063 |
+
+[^1]: SGF 122.70.1
