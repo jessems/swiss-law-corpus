@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/181"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires d'origine végétale, les champignons et le sel comestible (ODAlOV)"
 short: "ODAlOV"
 lang: "fr"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-181-20240201-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-181-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les denrées alimentaires d’origine végétale, les c
 
 (ODAlOV)
 
-du 16 décembre 2016 (État le 1<sup>er</sup> février 2024)
+du 16 décembre 2016 (État le 1<sup>er</sup> janvier 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -499,7 +499,7 @@ Les denrées alimentaires contenant des truffes doivent être étiquetées comme
 - a. «truffé» ou «avec truffes», si la part en truffes est d’au moins 3 % masse par rapport au produit fini;
 - b.[^18] «truffé à X %» ou «avec X % de truffes», si la part en truffes est de moins de 3 % masse par rapport au produit fini.
 
-<sup>3</sup> ...[^19]
+<sup>3</sup> …[^19]
 
 ## Section 3 Confiture, gelée, marmelade, crème de marrons, produit à tartiner et confiture de lait
 
@@ -624,8 +624,8 @@ Les fruits, y compris tomates, parties comestibles des tiges de rhubarbe, carott
 
 Pour les produits définis aux art. 39, 41 et 43, les indications requises à l’art. 3 OIDAl[^20] doivent être complétées par les informations suivantes:
 
-- a. une mention telle que «préparé avec ... g de fruits pour 100 g de produit fini», dans le même champ visuel que la dénomination spécifique, après déduction du poids de l’eau utilisée pour la préparation des extraits aqueux;
-- b. la mention «teneur totale en sucres: ... g par 100 g», dans le même champ visuel que la dénomination spécifique, pour autant que cette indication ne figure pas déjà sur un étiquetage nutritionnel; le chiffre indiqué représente la valeur réfractométrique du produit fini, déterminée à 20 °C; une tolérance de plus ou moins 3 % masse est admise lors de la détermination réfractométrique.
+- a. une mention telle que «préparé avec … g de fruits pour 100 g de produit fini», dans le même champ visuel que la dénomination spécifique, après déduction du poids de l’eau utilisée pour la préparation des extraits aqueux;
+- b. la mention «teneur totale en sucres: … g par 100 g», dans le même champ visuel que la dénomination spécifique, pour autant que cette indication ne figure pas déjà sur un étiquetage nutritionnel; le chiffre indiqué représente la valeur réfractométrique du produit fini, déterminée à 20 °C; une tolérance de plus ou moins 3 % masse est admise lors de la détermination réfractométrique.
 
 <sup>2</sup> La mention visée à l’al. 1 n’est pas requise pour les produits que le fabricant remet directement aux consommateurs ou aux entreprises locales du secteur alimentaire et que celles-ci remettent sans intermédiaire aux consommateurs.
 
@@ -690,7 +690,7 @@ Une mention dans la dénomination spécifique des ingrédients selon l’art. 51
 
 Les indications requises à l’art. 3 OIDAl[^22] doivent être complétées par les informations suivantes:
 
-- a. pour les produits définis à l’annexe 6, ch. 5.3 et 5.4, 6 à 8, 11 et 12, indication de la teneur minimale en matière sèche de cacao, en pour-cent masse, par la mention «cacao: ... % minimum»;
+- a. pour les produits définis à l’annexe 6, ch. 5.3 et 5.4, 6 à 8, 11 et 12, indication de la teneur minimale en matière sèche de cacao, en pour-cent masse, par la mention «cacao: … % minimum»;
 - b. pour le cacao pauvre en graisse ou maigre en poudre, sucré ou non, indication de la teneur minimale en beurre de cacao.
 
 <sup>2</sup>
@@ -988,7 +988,7 @@ La matière sèche soluble du sirop d’érable doit représenter au moins 60 % 
 
 <sup>2</sup> Le nom du fruit de départ suit la dénomination du sucre dérivé de fruits telle que «sucre dérivé d’ananas».
 
-<sup>3</sup> La présence de sorbitol dans le sucre dérivé de fruits ou les produits contenant du sucre dérivé de fruits doit être mentionnée lorsque le produit fini consommé en quantité usuelle peut avoir un effet laxatif. Dans ce cas, l’avertissement «une quantité de sorbitol supérieure à 10 g par jour peut avoir un effet laxatif; cette quantité correspond à ... X» (X = cuillères à café, morceaux, g, ml) doit être apposé.
+<sup>3</sup> La présence de sorbitol dans le sucre dérivé de fruits ou les produits contenant du sucre dérivé de fruits doit être mentionnée lorsque le produit fini consommé en quantité usuelle peut avoir un effet laxatif. Dans ce cas, l’avertissement «une quantité de sorbitol supérieure à 10 g par jour peut avoir un effet laxatif; cette quantité correspond à … X» (X = cuillères à café, morceaux, g, ml) doit être apposé.
 
 <sup>4</sup> Les indications valorisantes «nature», «naturel», «entier», «complet» ou autres indications du même type ne doivent pas être utilisées pour le sucre dérivé de fruits.
 
@@ -1700,35 +1700,33 @@ Annexe 4
 | *Albatrellus confluens*(Alb. & Schwein.) | *Albatrellus confluens*(Alb. & Schwein.) Kotl. & Pouzar *Scutiger confluens*(Alb. & Schwein.) Bondartsev & Singer | [tab]Polypore confluent | [tab]Éviter les spécimens anciens (amers). |
 | *Albatrellus ovinus*(Schaeff.) Kotl.& Pouzar | *Scutiger ovinus*(Schaeff.) Murrill | [tab]Polypore des brebis | [tab]Éviter les spécimens anciens (amers). |
 | Amanita |  |  |  |
-| [tab]*Amanita caesarea*(Scop.) Pers. | [tab] | [tab]Amanite des Césars [tab]Oronge | Pas d’œufs de champignons fermés (voile général) |
-| *Amanita rubescens*Pers. | [tab] | [tab]Amanite rougissante[tab]Golmotte | Cuire au moins 20 minutes. |
+| [tab]*Amanita caesarea*(Scop.) Pers. |  | [tab]Amanite des Césars [tab]Oronge | Pas d’œufs de champignons fermés (voile général) |
+| *Amanita rubescens*Pers. |  | [tab]Amanite rougissante[tab]Golmotte | Cuire au moins 20 minutes. |
 | Armillaria |  |  |  |
-| *Armillaria borealis*Marxm. & Korhonen | [tab] | [tab]Armillaire boréale | Seulement des spécimens jeunes : cuire séparément 5 minutes à l’eau, jeter l’eau de cuisson, terminer la cuisson. Séchage possible sans cuisson préalable puis utilisation normale (cuire au moins 20 minutes). |
-| *Armillaria cepistipes*Velen. [as*'cepaestipes'*], České Houby | [tab] | [tab]Armillaire pied-bot |  |
+| *Armillaria borealis*Marxm. & Korhonen |  | [tab]Armillaire boréale | Seulement des spécimens jeunes: cuire séparément 5 minutes à l’eau, jeter l’eau de cuisson, terminer la cuisson. Séchage possible sans cuisson préalable puis utilisation normale (cuire au moins 20 minutes). |
+| *Armillaria cepistipes*Velen. [as*’cepaestipes’*], České Houby |  | [tab]Armillaire pied-bot |  |
 | *Armillaria gallica*Marxm. & Romagn*.* | *Armillaria bulbosa*sensu auct. brit*.* | [tab]Armillaire à voile jaune |  |
-| [tab]*Armillaria mellea*(Vahl) P. Kumm. agg. | [tab] | [tab]Armillaire couleur de miel |  |
+| [tab]*Armillaria mellea*(Vahl) P. Kumm. agg. |  | [tab]Armillaire couleur de miel |  |
 | *Armillaria ostoyae*(Romagn.) Herink | *Armillaria obscura*sensu auct. | [tab]Armillaire obscure |  |
 | *Armillaria tabescens*Scop. | *Desarmillaria tabescens* (Scop.) R.A. Koch & Aime | [tab]Armillaire sans anneau |  |
-| Boletus | [tab] |  |  |
+| Boletus |  |  |  |
 | *Boletus erythropus*Pers. | *Neoboletus erythropus*(Pers.) C. Hahn | [tab]Bolet à pied rouge | Cuire au moins 20 minutes. |
-| Chlorophyllum | [tab] | [tab] |  |
+| Chlorophyllum |  |  |  |
 | *Chlorophyllum olivieri*(Barla) Vellinga | *Chlorophyllum rhacodes*(Vittad.) Vellinga *Macrolepiota**rachodes* (Vittad.) Singer *Macrolepiota rhacodes*(Vittad.) Singer | [tab]Lépiote déguenillée | Cuire / griller au moins 20 minutes Ne préparer que le chapeau, pas le pied |
-| Kuehneromyces | [tab] | [tab] |  |
+| Kuehneromyces |  |  |  |
 | Kuehneromyces mutabilis (Schaeff.) Singer & A.H. Sm. | *Pholiota mutabilis*(Schaeff.) P. Kumm. | [tab]Pholiote changeante | Culture seulement (risque de confusion avec *Galerina marginata*) |
-| Lentinula | [tab] |  |  |
-| Lentinula edodes (Berk.) Pegler | *Lentinus edodes*(Berk.) Singer | [tab]Shiitaké | Cuire au moins 20 minutes. |
-| Macrolepiota | [tab] |  |  |
-| Macrolepiota procera (Scop.) Singer | [tab] | [tab]Lépiote élevée | Cuire / griller au moins 20 minutes. Ne préparer que le chapeau, pas le pied. |
-| *Russula* | [tab] | [tab] |  |
-| *Russula olivacea*(Schaeff.) Fr. | [tab] | [tab]Russule olivacée | Cuire au moins 20 minutes. |
-| *Sarcodon* | [tab] | [tab] |  |
+| Macrolepiota |  |  |  |
+| Macrolepiota procera (Scop.) Singer |  | [tab]Lépiote élevée | Cuire / griller au moins 20 minutes. Ne préparer que le chapeau, pas le pied. |
+| *Russula* |  |  |  |
+| *Russula olivacea*(Schaeff.) Fr. |  | [tab]Russule olivacée | Cuire au moins 20 minutes. |
+| *Sarcodon* |  |  |  |
 | *Sarcodon imbricatus*(L.) P. Karst. | *Sarcodon imbricatum*(L.) P. Karst | Sacodon imbriqué, <br>Hydne imbriqué | Éviter les spécimens anciens (amers). |
-| *Suillus* | [tab] | [tab] |  |
-| *Suillus bovinus*(L.) Roussel | [tab] | [tab]Bolet des bouviers | Enlever la cuticule. |
-| *Suillus collinitus*(Fr.) Kuntze | [tab] | [tab]Bolet à base rose |  |
-| *Suillus granulatus*(L.) Roussel | [tab] | [tab]Bolet granulé |  |
+| *Suillus* |  |  |  |
+| *Suillus bovinus*(L.) Roussel |  | [tab]Bolet des bouviers | Enlever la cuticule. |
+| *Suillus collinitus*(Fr.) Kuntze |  | [tab]Bolet à base rose |  |
+| *Suillus granulatus*(L.) Roussel |  | [tab]Bolet granulé |  |
 | *Suillus grevillei*(Klotsch) Singer | *Suillus flavus*(With.) Singer | [tab]Bolet élégant |  |
-| Suillus luteus (L.) Roussel | [tab] | [tab]Nonnette voilée |  |
+| Suillus luteus (L.) Roussel |  | [tab]Nonnette voilée |  |
 
 Annexe 5
 
@@ -1954,9 +1952,9 @@ Produit obtenu à partir de beurre de cacao, de sucres et de lait ou de produits
 | b. Matière sèche lactique totale | min. 14 % masse de lait entier partiellement ou entièrement déshydraté, de lait partiellement ou entièrement écrémé, de crème, de crème partiellement ou entièrement déshydratée, de beurre ou de matière grasse lactique |
 | c. dont matière grasse lactique | min. 3,5 % masse |
 
-## 10. Chocolat fourré, chocolat avec fourrage ...
+## 10. Chocolat fourré, chocolat avec fourrage …
 
-10.1 Le chocolat fourré (chocolat avec fourrage ...) est une denrée alimentaire dont la partie extérieure est constituée d’un des chocolats mentionnés aux ch. 6, 7, 8, 9, 14 et 15 présente la teneur minimale fixée aux chiffres suivants (calcul selon l’art. 52):
+10.1 Le chocolat fourré (chocolat avec fourrage …) est une denrée alimentaire dont la partie extérieure est constituée d’un des chocolats mentionnés aux ch. 6, 7, 8, 9, 14 et 15 présente la teneur minimale fixée aux chiffres suivants (calcul selon l’art. 52):
 
 Chocolat au sens des ch. 6, 7, 8, 9, 14 et 15 min. 25 % masse
 
@@ -2117,7 +2115,7 @@ Solution aqueuse de saccharose partiellement inverti par hydrolyse, dans laquell
 | a. Matière sèche | min. 62 % masse |
 |---|---|
 | b. Teneur en sucre inverti (quotient du fructose par le glucose: 1,0 ± 0,1) | min. 3 % masse (rapporté à la matière sèche) |
-| [tab] | max. 50 % masse (rapporté à la matière sèche) |
+|  | max. 50 % masse (rapporté à la matière sèche) |
 | c. Cendres conductimétriques | max. 0,4 % masse (rapporté à la matière sèche) |
 
 ## 6. Sirop de sucre inverti
@@ -2231,7 +2229,7 @@ Teneur en sel comestible min. 40 % masse
 
 ## 4. Sucre vanillé
 
-| Teneur en vanille séchée ou quantité correspondante en extrait de vanillemin. 10 % masse |  |
+| Teneur en vanille séchée ou quantité correspondante en extrait de vanille min. 10 % masse |  |
 |---|---|
 | Teneur en vanille séchée ou quantité correspondante en extrait de vanille | min. 10 % masse |
 
