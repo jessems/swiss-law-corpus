@@ -3,211 +3,174 @@ jurisdiction: "AG"
 number: "815.211"
 title: "Verordnung zum EG Familienzulagengesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/5377/de"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/815.211/versions/3868/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1438"
-format: "pdf"
+format: "lexwork"
 ---
 
 815.211
 
-Verordnung
-zum EG Familienzulagengesetz (V EG FamZG)
-Vom 11. November 2009 (Stand 1. Januar 2010)
+Verordnung<br>zum EG Familienzulagengesetz
+
+(V EG FamZG)
+
+Vom 11.11.2009 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf die §§ 11, 12 und 21 des Einführungsgesetzes zum Bundesgesetz über
-die Familienzulagen (EG Familienzulagengesetz, EG FamZG) vom 24. März
-2009 1),
+
+gestützt auf die §§ 11, 12 und 21 des Einführungsgesetzes zum Bundesgesetz über die Familienzulagen (EG Familienzulagengesetz, EG FamZG) vom 24. März 2009[^1],
+
 beschliesst:
 
-1. Allgemeines
-§ 1
-Zuständiges Departement
-1
-Das Departement Gesundheit und Soziales ist das zuständige Departement
-(Departement).
-§ 2
-Anschlusspflicht
-1
-Arbeitgebende haben sich innert drei Monaten nach Erfüllen der Voraussetzungen
-von Art. 11 Abs. 1 lit. a des Bundesgesetzes über die Familienzulagen
-(Familienzulagengesetz, FamZG) vom 24. März 2006 2) bei der nach § 2
-EG FamZG zuständigen Familienausgleichskasse schriftlich zu melden.
-§ 3
-Kassenwechsel
-Ein Kassenwechsel nach § 3 EG FamZG ist gegenüber der bisherigen
-Familienausgleichskasse bis spätestens 31. August des dem Wechsel
-vorausgehenden Jahrs schriftlich anzuzeigen. Dabei ist die neue Familienausgleichskasse anzugeben.
+# 1. Allgemeines
 
-1
+###### § 1 Zuständiges Departement
 
-1)
-2)
+<sup>1</sup> Das Departement Gesundheit und Soziales ist das zuständige Departement (Departement).
 
-SAR 815.200
-SR 836.2
+###### § 2 Anschlusspflicht
 
-AGS 2009 S. 479
+<sup>1</sup> Arbeitgebende haben sich innert drei Monaten nach Erfüllen der Voraussetzungen von Art. 11 Abs. 1 lit. a des Bundesgesetzes über die Familienzulagen (Familienzulagengesetz, FamZG) vom 24. März 2006[^2] bei der nach § 2 EG FamZG zuständigen Familienausgleichskasse schriftlich zu melden.
 
-1
+###### § 3 Kassenwechsel
 
-815.211
-2
+<sup>1</sup> Ein Kassenwechsel nach § 3 EG FamZG ist gegenüber der bisherigen Familienausgleichskasse bis spätestens 31. August des dem Wechsel vorausgehenden Jahrs schriftlich anzuzeigen. Dabei ist die neue Familienausgleichskasse anzugeben.
 
-Die bisherige Familienausgleichskasse meldet den Wechsel der neuen und der
-kantonalen Familienausgleichskasse.
+<sup>2</sup> Die bisherige Familienausgleichskasse meldet den Wechsel der neuen und der kantonalen Familienausgleichskasse.
 
-2. Organisation und Zuständigkeiten
-§ 4
-Auszahlung der Zulagen
-1
-Werden die Zulagen zusammen mit dem Lohn ausbezahlt, sind sie als solche zu
-bezeichnen und betragsmässig auszuscheiden.
-§ 5
-Mitgliederverzeichnis und Meldepflicht der Kassen
-Die Familienausgleichskassen führen ein Verzeichnis der ihnen angeschlossenen
-Arbeitgebenden, Arbeitnehmenden nicht beitragspflichtiger Arbeitgeber und
-Nichterwerbstätigen.
-2
-Die Familienausgleichskassen sowie die Abrechnungsstellen gemäss § 11
-EG FamZG melden der kantonalen Familienausgleichskasse
-a)
-innert einem Monat nach Aufnahme ihrer Tätigkeit die ihnen
-Angeschlossenen und
-b)
-innert drei Monaten jeden Kassenwechsel unter Angabe des Eintritts- und
-Austrittsdatums.
-1
+# 2. Organisation und Zuständigkeiten
 
-§ 6
-Anerkennung
-Anerkennungen von Familienausgleichskassen werden auf den 1. Januar wirksam.
-2
-Anerkennungsgesuche gemäss § 6 EG FamZG sind bis spätestens 31. August des
-der Anerkennung vorausgehenden Jahrs dem Departement einzureichen.
-3
-Dem Gesuch sind neben dem Nachweis der Erfüllung der gesetzlichen
-Voraussetzungen insbesondere Unterlagen über Organisation und Finanzen, das
-Mitgliederverzeichnis sowie das Kassenreglement beizulegen.
-1
+###### § 4 Auszahlung der Zulagen
 
-§ 7
-Änderung der Verhältnisse bei den Familienausgleichskassen
-Familienausgleichskassen haben dem Departement jede Änderung der
-Verhältnisse, aufgrund welcher ihre Anerkennung erfolgte, sowie jede Änderung des
-Kassenreglements unverzüglich mitzuteilen.
+<sup>1</sup> Werden die Zulagen zusammen mit dem Lohn ausbezahlt, sind sie als solche zu bezeichnen und betragsmässig auszuscheiden.
 
-1
+###### § 5 Mitgliederverzeichnis und Meldepflicht der Kassen
 
-§ 8
-Entzug der Anerkennung
-Werden die Anerkennungsvoraussetzungen nicht mehr erfüllt, setzt das
-Departement der Familienausgleichskasse eine angemessene Frist zur
-Wiederherstellung des gesetzmässigen Zustands.
-2
-Bei einem Entzug gilt § 9 sinngemäss.
-1
+<sup>1</sup> Die Familienausgleichskassen führen ein Verzeichnis der ihnen angeschlossenen Arbeitgebenden, Arbeitnehmenden nicht beitragspflichtiger Arbeitgeber und Nichterwerbstätigen.
 
-2
+<sup>2</sup> Die Familienausgleichskassen sowie die Abrechnungsstellen gemäss § 11 EG FamZG melden der kantonalen Familienausgleichskasse
 
-815.211
-§ 9
-Einstellung der Durchführung
-1
-Möchte eine Familienausgleichskasse die Durchführung einstellen, hat sie beim
-Departement ein entsprechendes Gesuch einzureichen und sich insbesondere darüber
-auszuweisen, dass
-a)
-sie ihre Mitglieder über die Anschlusspflicht an eine andere
-Familienausgleichskasse orientiert hat und
-b)
-die voraussichtlich geschuldeten Familienzulagen gedeckt sind.
-2
-Das Departement trifft die im Einzelfall notwendigen Anordnungen und bestimmt
-den Zeitpunkt der Einstellung.
-§ 10
-Informationspflicht
-Das Departement informiert die kantonale Familienausgleichskasse über
-Anerkennungen, Entzug von Anerkennungen und Auflösungen von
-Familienausgleichskassen.
+- a) innert einem Monat nach Aufnahme ihrer Tätigkeit die ihnen Angeschlossenen und
+- b) innert drei Monaten jeden Kassenwechsel unter Angabe des Eintritts- und Austrittsdatums.
 
-1
+###### § 6 Anerkennung
 
-§ 11
-Abrechnungsstellen
-Gesuche gemäss § 11 EG FamZG sind bis spätestens 31. August einzureichen. Die
-Übertragung erfolgt per 1. Januar des Folgejahrs.
-2
-Die kantonale Familienausgleichskasse übt die Aufsicht über die
-Abrechnungsstellen aus.
-1
+<sup>1</sup> Anerkennungen von Familienausgleichskassen werden auf den 1. Januar wirksam.
 
-§ 12
-Zentralregister
-Die kantonale Familienausgleichskasse führt ein Zentralregister sämtlicher
-Arbeitgebenden, woraus ersichtlich ist, welcher Familienausgleichskasse sie
-angeschlossen sind.
-1
+<sup>2</sup> Anerkennungsgesuche gemäss § 6 EG FamZG sind bis spätestens 31. August des der Anerkennung vorausgehenden Jahrs dem Departement einzureichen.
 
-§ 13
-Organe
-1
-Die Organe der kantonalen Ausgleichskasse der SVA Aargau handeln bei der
-Erfüllung der sich aus dem Gesetz ergebenden Aufgaben als Organe und unter dem
-Namen «Familienausgleichskasse des Kantons Aargau».
-2
-Gleiches gilt für die Aufgaben im Zusammenhang mit der Durchführung der
-Ansprüche von Nichterwerbstätigen.
+<sup>3</sup> Dem Gesuch sind neben dem Nachweis der Erfüllung der gesetzlichen Voraussetzungen insbesondere Unterlagen über Organisation und Finanzen, das Mitgliederverzeichnis sowie das Kassenreglement beizulegen.
 
-3. Aufsicht
-§ 14
-Rechnungsjahr
-1
-Die Familienausgleichskassen haben über ihre Einnahmen und Ausgaben sowie
-über ihr allfälliges Vermögen eine eigene Rechnung zu führen. Als Geschäftsjahr
-gilt das für die Ausgleichskassen der Alters- und Hinterlassenenversicherungen
-vorgeschriebene Rechnungsjahr.
-3
+###### § 7 Änderung der Verhältnisse bei den Familienausgleichskassen
 
-815.211
-§ 15
-Rechnung und Berichterstattung
-1
-Die Familienausgleichskassen haben innert fünf Monaten nach Ablauf des
-Geschäftsjahrs dem Departement den Tätigkeitsbericht sowie die Rechnung
-zusammen mit dem Revisionsbericht mit einem Verzeichnis der verantwortlichen
-Kassenorgane einzureichen.
-§ 16
-Revisionsbericht
-1
-Im Revisionsbericht müssen insbesondere die Höhe der Verwaltungskosten und
-deren Angemessenheit ausgewiesen sein. Er muss die Jahresrechnung enthalten.
-Zudem müssen Angaben zur Schwankungsreserve, zur materiellen
-Rechtsanwendung, zur Verwendung der Mittel und zur Meldepflicht enthalten sein.
-Im Übrigen gelten die Bestimmungen der AHV-Gesetzgebung.
+<sup>1</sup> Familienausgleichskassen haben dem Departement jede Änderung der Verhältnisse, aufgrund welcher ihre Anerkennung erfolgte, sowie jede Änderung des Kassenreglements unverzüglich mitzuteilen.
 
-4. Weitere Bestimmungen
-§ 17
-Statistische Daten
-1
-Die Familienausgleichskassen haben die im Bundesrecht bezeichneten Daten bis
-31. August des laufenden Jahrs dem Departement unaufgefordert und fristgerecht
-einzureichen.
+###### § 8 Entzug der Anerkennung
 
-5. Schlussbestimmungen
-§ 18
-Publikation und Inkrafttreten
-1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1. Januar 2010 in Kraft.
+<sup>1</sup> Werden die Anerkennungsvoraussetzungen nicht mehr erfüllt, setzt das Departement der Familienausgleichskasse eine angemessene Frist zur Wiederherstellung des gesetzmässigen Zustands.
+
+<sup>2</sup> Bei einem Entzug gilt § 9 sinngemäss.
+
+###### § 9 Einstellung der Durchführung
+
+<sup>1</sup> Möchte eine Familienausgleichskasse die Durchführung einstellen, hat sie beim Departement ein entsprechendes Gesuch einzureichen und sich insbesondere darüber auszuweisen, dass
+
+- a) sie ihre Mitglieder über die Anschlusspflicht an eine andere Familienausgleichskasse orientiert hat und
+- b) die voraussichtlich geschuldeten Familienzulagen gedeckt sind.
+
+<sup>2</sup> Das Departement trifft die im Einzelfall notwendigen Anordnungen und bestimmt den Zeitpunkt der Einstellung.
+
+###### § 10 Informationspflicht
+
+<sup>1</sup> Das Departement informiert die kantonale Familienausgleichskasse über Anerkennungen, Entzug von Anerkennungen und Auflösungen von Familienausgleichskassen.
+
+###### § 11 Abrechnungsstellen
+
+<sup>1</sup> Gesuche gemäss § 11 EG FamZG sind bis spätestens 31. August einzureichen. Die Übertragung erfolgt per 1. Januar des Folgejahrs.
+
+<sup>2</sup> Die kantonale Familienausgleichskasse übt die Aufsicht über die Abrechnungsstellen aus.
+
+###### § 12 Zentralregister
+
+<sup>1</sup> Die kantonale Familienausgleichskasse führt ein Zentralregister sämtlicher Arbeitgebenden, woraus ersichtlich ist, welcher Familienausgleichskasse sie angeschlossen sind.
+
+###### § 13 Organe
+
+<sup>1</sup> Die Organe der kantonalen Ausgleichskasse der SVA Aargau handeln bei der Erfüllung der sich aus dem Gesetz ergebenden Aufgaben als Organe und unter dem Namen «Familienausgleichskasse des Kantons Aargau».
+
+<sup>2</sup> Gleiches gilt für die Aufgaben im Zusammenhang mit der Durchführung der Ansprüche von Nichterwerbstätigen.
+
+# 3. Aufsicht
+
+###### § 14 Rechnungsjahr
+
+<sup>1</sup> Die Familienausgleichskassen haben über ihre Einnahmen und Ausgaben sowie über ihr allfälliges Vermögen eine eigene Rechnung zu führen. Als Geschäftsjahr gilt das für die Ausgleichskassen der Alters- und Hinterlassenenversicherungen vorgeschriebene Rechnungsjahr.
+
+###### § 15 Rechnung und Berichterstattung
+
+<sup>1</sup> Die Familienausgleichskassen haben innert fünf Monaten nach Ablauf des Geschäftsjahrs dem Departement den Tätigkeitsbericht sowie die Rechnung und die Kennzahlen gemäss Absatz 2 zusammen mit dem Revisionsbericht mit einem Verzeichnis der verantwortlichen Kassenorgane einzureichen \*
+
+<sup>2</sup> Das Departement Gesundheit und Soziales veröffentlicht im Amtsblatt und auf der Internetseite des Kantons Aargau für jede Familienausgleichskasse die folgenden Kennzahlen: \*
+
+- a) Name der Familienausgleichskasse,
+- b) Registernummer,
+- c) Summe der im Kanton Aargau ausbezahlten Kinderzulagen,
+- d) Summe der im Kanton Aargau ausbezahlten Ausbildungszulagen,
+- e) Summe der im Kanton Aargau ausbezahlten Geburtszulagen,
+- f) Summe der im Kanton Aargau ausbezahlten Adoptionszulagen,
+- g) Gesamtbetrag aller im Kanton Aargau ausbezahlten Zulagen,
+- h) Beitragssatz,
+- i) Beitrag für die Finanzierung der Leistungen,
+- j) Beitrag für die Finanzierung der Verwaltungskosten,
+- k) Höhe der Schwankungsreserve (gesamtschweizerisch),
+- l) Schwankungsreservenquote (gesamtschweizerisch).
+
+###### § 16 Revisionsbericht
+
+<sup>1</sup> Im Revisionsbericht müssen insbesondere die Höhe der Verwaltungskosten und deren Angemessenheit ausgewiesen sein. Er muss die Jahresrechnung enthalten. Zudem müssen Angaben zur Schwankungsreserve, zur materiellen Rechtsanwendung, zur Verwendung der Mittel und zur Meldepflicht enthalten sein. Im Übrigen gelten die Bestimmungen der AHV-Gesetzgebung.
+
+# 4. Weitere Bestimmungen
+
+###### § 17 Statistische Daten
+
+<sup>1</sup> Die Familienausgleichskassen haben die im Bundesrecht bezeichneten Daten bis 31. August des laufenden Jahrs dem Departement unaufgefordert und fristgerecht einzureichen.
+
+# 5. Schlussbestimmungen
+
+###### § 18 Publikation und Inkrafttreten
+
+<sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2010 in Kraft.
 
 Aarau, 11. November 2009
 
 Regierungsrat Aargau
-Landammann
-BROGLI
-Staatsschreiber
-DR. GRÜNENFELDER
 
-4
+Landammann
+
+Brogli
+
+Staatsschreiber
+
+Dr. Grünenfelder
+
+2009 S. 479
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 11.11.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 479 |
+| 13.08.2025 | 01.01.2026 | § 15 Abs. 1 | geändert | 2025/06-11 |
+| 13.08.2025 | 01.01.2026 | § 15 Abs. 2 | eingefügt | 2025/06-11 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 11.11.2009 | 01.01.2010 | Erstfassung | 2009 S. 479 |
+| § 15 Abs. 1 | 13.08.2025 | 01.01.2026 | geändert | 2025/06-11 |
+| § 15 Abs. 2 | 13.08.2025 | 01.01.2026 | eingefügt | 2025/06-11 |
+
+[^1]: SAR 815.200
+[^2]: SR 836.2
