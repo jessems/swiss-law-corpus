@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 162.110"
 title: "Personalreglement"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249082/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257108/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4957"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Personalreglement
 RiE 162.110
 
 Personalreglement
-Vom 16. Juli 2002 (Stand 1. Januar 2025)
+Vom 16. Juli 2002 (Stand 1. Januar 2026)
 Der Gemeinderat Riehen
 erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002 1) folgendes Reglement:
 
@@ -321,23 +321,24 @@ Prozent 41 Stunden und 30 Minuten (täglich 8 Stunden und 18 Minuten). Für Teil
 
 § 17
 
-Zeiterfassung
+Zeiterfassung und Absenzen *
 
-Die Arbeitszeit wird mittels eines Zeiterfassungssystems erfasst. *
-Bei Missbrauch können Mitarbeiterinnen und Mitarbeiter von den direkten Vorgesetzten verpflichtet
-werden, ihre Arbeitsleistung zu festen Zeiten zu erbringen. Vorbehalten bleiben weitere personalrechtliche Massnahmen. *
-1
+Mitarbeitende müssen ihre tägliche Arbeitszeit und ihre Absenzen im digitalen Personalinformationssystem erfassen. *
+1bis
+Die Mitarbeitenden sind verantwortlich für die korrekte Erfassung der Arbeitszeit und Absenzen. *
 2
+Bei missbräuchlicher Zeiterfassung können personalrechtliche Massnahmen ergriffen werden. *
+1
 
 § 18
 
-Arbeit ausserhalb der Erfassungszone und bezahlte Abwesenheit
+Bezahlte Abwesenheit *
 
-Bei bezahlter Abwesenheit wird der effektive Aufwand bis maximal 8 Stunden 18 Minuten pro Tag
-angerechnet. Dies gilt auch für Kursbesuche der internen und externen Weiterbildung. *
+Bei bezahlter Abwesenheit wird Arbeitszeit bis höchstens 8 Stunden 18 Minuten pro Tag angerechnet. *
 2
-Bei Dienstreisen und Arbeitszeit ausserhalb der Erfassungszone wird mit Zustimmung der direkten
-Vorgesetzen die effektive Reiseund Arbeitszeit bis maximal 10 Stunden pro Tag angerechnet.
+Bei Dienstreisen wird mit Zustimmung der direkten Vorgesetzten die effektive Reise- und Arbeitszeit
+bis maximal 10 Stunden pro Tag angerechnet. Dies gilt auch für Kursbesuche der Weiterbildung im
+Interesse der Arbeitgeberin, wobei individuelle Vereinbarungen vorbehalten bleiben. *
 3
 Die Teilnahme als Zuhörerin oder Zuhörer an öffentlichen Informationsveranstaltungen sowie die
 Wahrnehmung allfälliger Repräsentationspflichten gelten für Mitarbeiterinnen und Mitarbeiter ab dem
@@ -409,7 +410,7 @@ Die Verwaltungsleiterin oder der Verwaltungsleiter regelt die Einzelheiten in ei
 
 Vertrauensarbeitszeit
 
-Für die Verwaltungsleiterin oder den Verwaltungsleiter, für die Generalsekretärin oder den General sekretär sowie für die Abteilungsleitungen und die Leitungen der Stabsstellen, die Mitglieder der Erweiterten Geschäftsleitung sind, gilt die Vertrauensarbeitszeit. Sie sind von der Erfassung der Arbeitszeit gemäss § 17 befreit. *
+Für die Verwaltungsleiterin oder den Verwaltungsleiter, die Generalsekretärin oder den Generalse kretär sowie für die Abteilungsleitungen und die Leitungen der Stabsstellen, welche Mitglieder der Erweiterten Geschäftsleitung sind, gilt die Vertrauensarbeitszeit. Sie sind von der Erfassung der Arbeitszeit gemäss § 17 befreit. § 19c bleibt vorbehalten. *
 2
 Die Vertrauensarbeitszeit orientiert sich an der Jahresarbeitszeit auf der Basis von 41.5 Stunden pro
 Woche.
@@ -421,7 +422,8 @@ Die §§ 18 Abs. 1 und 2, 19 bis 19b sowie 21 bis 23a kommen nicht zur Anwendung
 Abwesenheiten in Folge von Ferien, Weiterbildungen, unverschuldeter Arbeitsunfähigkeit oder bezahltem Urlaub sind zu dokumentieren. *
 6
 Die Arbeitsbelastung wird regelmässig mit der oder dem Vorgesetzten sowie dem zuständigen
-Gemeinderatsmitglied besprochen. Bei einer länger dauernden Überbeanspruchung trifft der Gemeinderat entsprechende Massnahmen. *
+Gemeinderatsmitglied besprochen. Bei einer länger dauernden Überbeanspruchung trifft der
+Gemeinderat entsprechende Massnahmen. *
 1
 
 § 19e *
@@ -462,8 +464,7 @@ d)
 die individuellen Bedürfnisse der Mitarbeiterinnen und Mitarbeiter.
 1
 
-Die Anstellungsinstanz ist befugt, im Sinne von Abs. 2 lit. a bis c hiervor bestimmte Präsenzzeiten
-für einzelne Mitarbeiterinnen und Mitarbeiter anzuordnen. Die Verwaltungsleiterin oder der Verwaltungsleiter ist davon in Kenntnis zu setzen. § 15 Abs. 3 und 4 dieses Reglements bleiben vorbehal ten. *
+Die Anstellungsinstanz ist befugt, im Sinne von Abs. 2 lit. a – c Präsenzzeiten für einzelne ihr unter stellte Mitarbeitende anzuordnen. § 15 Abs. 3 und 4 bleiben vorbehalten. *
 3
 
 § 21
@@ -481,8 +482,9 @@ Bei Nachtarbeit darf die tägliche Arbeitszeit der Mitarbeitenden neun Stunden n
 d) *
 Abend-, Nacht-, Samstags- oder Sonn- und Feiertagsarbeit darf nur ausnahmsweise geleistet werden. Diese muss den betroffenen Mitarbeitenden möglichst früh im Voraus
 angezeigt werden. Vorbehalten bleibt § 19 Abs. 1 Satz 2.
-e)
-Die tägliche Arbeitszeit von Jugendlichen unter zwanzig Jahren und von Lernenden beträgt maximal 9 Stunden pro Tag.
+e) *
+Die tägliche Arbeitszeit von Jugendlichen unter 18 Jahren beträgt maximal 9 Stunden pro
+Tag.
 f) *
 Bei der Einteilung der Arbeitszeit ist auf die persönlichen und familiären Verpflichtungen
 der Mitarbeitenden angemessen Rücksicht zu nehmen.
@@ -511,9 +513,12 @@ welche mindestens 30 Minuten dauert und es den Mitarbeitenden erlaubt, den Arbei
 3
 Den Mitarbeitenden ist eine tägliche Ruhezeit von mindestens elf Stunden zu gewähren.
 4
-Die Ruhezeit kann für Mitarbeitende ab 20 Jahren einmal während der Woche bis auf acht Stunden
+Die Ruhezeit kann für Mitarbeitende ab 18 Jahren einmal während der Woche bis auf acht Stunden
 herabgesetzt werden, sofern die Dauer von elf Stunden im Durchschnitt von zwei Wochen eingehalten
-wird.
+wird. *
+5
+Innert zwei Wochen muss wenigstens einmal ein Sonntag als wöchentlicher Ruhetag unmittelbar vor
+oder nach der täglichen Ruhezeit freigegeben werden.
 1
 
 7
@@ -522,14 +527,11 @@ Personalreglement
 
 RiE 162.110
 
-Innert zwei Wochen muss wenigstens einmal ein Sonntag als wöchentlicher Ruhetag unmittelbar vor
-oder nach der täglichen Ruhezeit freigegeben werden.
-6
 Sonntagsarbeit von einer Dauer von fünf Stunden ist durch Freizeit auszugleichen. Dauert sie länger
 als fünf Stunden, so ist während der vorhergehenden oder der nachfolgenden Woche im Anschluss an
 die tägliche Ruhezeit ein auf einen Arbeitstag fallender Ersatzruhetag von mindestens 24 aufeinander
 folgenden Stunden zu gewähren.
-5
+6
 
 § 21b *
 
@@ -575,13 +577,16 @@ Jahresarbeitszeitsaldo und Bandbreiten der Arbeitszeitschwankungen
 
 Die effektiv geleistete Arbeitszeit soll pro Kalenderjahr der hochgerechneten wöchentlichen Arbeitszeit gemäss § 16 dieses Reglements entsprechen.
 2
-Führen Arbeitszeitschwankungen zu Mehr- oder Minderleistungen, dürfen diese jeweils am Monatsende maximal plus 40 respektive minus 40 Stunden erreichen.
+Führen Arbeitszeitschwankungen zu Mehr- oder Minderleistungen, dürfen diese jeweils am von der
+Verwaltungsleiterin oder dem Verwaltungsleiter festgelegten Stichtag maximal plus 40 respektive mi nus 40 Stunden erreichen. *
 3
 Mehrleistungen von über 40 Stunden verfallen, sofern sie nicht als betrieblich bedingt vom oder von
 der direkten Vorgesetzten genehmigt wurden. Bei Minderleistungen erfolgt ab der 41. Stunde ein entsprechender Lohnabzug.
 4
 Wenn es die Interessen des Betriebs erfordern, können die direkten Vorgesetzten unter Berücksichtigung von § 21 dieses Reglements zeitweilig die Bandbreite der Arbeitszeitschwankungen bis zu plus
 80 Stunden erweitern.
+5
+Im gleichen Sinne kann die Anstellungsinstanz auf schriftlichen Antrag der Vorgesetzten die Band breite der Arbeitszeitschwankungen auf plus 120 respektive minus 60 Stunden erweitern. Mit dem Antrag muss ein Vorschlag unterbreitet werden, mit welchen Massnahmen der Jahreszeitsaldo im Umfang von Abs. 2 innert nützlicher Frist wieder erreicht werden soll.
 1
 
 8
@@ -590,13 +595,11 @@ Personalreglement
 
 RiE 162.110
 
-Im gleichen Sinne kann die Anstellungsinstanz auf schriftlichen Antrag der Vorgesetzten die Band breite der Arbeitszeitschwankungen auf plus 120 respektive minus 60 Stunden erweitern. Mit dem Antrag muss ein Vorschlag unterbreitet werden, mit welchen Massnahmen der Jahreszeitsaldo im Umfang von Abs. 2 innert nützlicher Frist wieder erreicht werden soll.
-5bis
 Vorbehalten bleiben besondere Bestimmungen für bestimmte Funktionen oder Funktionsgruppen
 gemäss § 15 Abs. 4 sowie für Teilzeitbeschäftigte gemäss § 22a dieses Reglements.
 6
 …
-5
+5bis
 
 § 22a *
 
@@ -605,24 +608,25 @@ Jahresarbeitszeitsaldo für Teilzeitbeschäftigte
 Für Teilzeitbeschäftigte gelten grundsätzlich bezüglich der maximalen Abweichung die gleichen
 Werte wie für Vollzeitbeschäftigte.
 2
-Betragen die Mehrleistungen mehr als plus 20 bzw. minus 20 Stunden, überprüfen die betroffenen
-Mitarbeiterinnen und Mitarbeiter mit ihren Vorgesetzten die geplanten Arbeiten.
+…*
 3
-Sollen Teilzeitbeschäftigte über einen längeren Zeitraum betrieblich bedingte Mehrleistungen erbringen, kann die Anstellungsinstanz einen befristeten Zusatzvertrag vereinbaren. Dauern die Mehrleistungen mehr als vier Monate, ist das Pensum anzupassen.
+Sollen Teilzeitbeschäftigte während eines längeren Zeitraums betriebsbedingt Mehrleistungen erbringen, kann die Anstellungsinstanz eine befristete Vertragsänderung vereinbaren. Dauern die Mehrleistungen mehr als vier Monate, ist das Pensum anzupassen. *
 4
-Wenn aus betrieblichen Gründen ein Zusatzvertrag gemäss Abs. 3 nicht sinnvoll ist, weil der zusätzliche Arbeitseinsatz zeitlich nicht planbar ist, kann die Verwaltungsleiterin oder der Verwaltungsleiter
-eine Barvergütung vereinbaren. *
+Ist eine befristete Vertragsänderung gemäss Abs. 3 aus betrieblichen Gründen nicht zweckmässig, da
+der zusätzliche Arbeitseinsatz zeitlich nicht planbar ist, kann die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär bzw. die Gemeindepräsidentin oder der
+Gemeindepräsident als Anstellungsinstanz eine Barvergütung vereinbaren. *
 5
 Insgesamt darf die Mehrarbeit das Pensum einer Vollzeitbeschäftigung nicht übersteigen.
 6
-Betragen die Pensen weniger als 50%, kann die Anstellungsinstanz die Bandbreiten der Arbeitszeitschwankungen gemäss § 22 dieses Reglements anpassen. Die Einschränkung muss den Mitarbeiterinnen und Mitarbeitern mindestens einen Monat im Voraus schriftlich mitgeteilt werden.
+Beträgt das Pensum weniger als 50 %, kann die Anstellungsinstanz die Bandbreiten der Arbeitszeit schwankungen gemäss § 22 anpassen. Die Einschränkung muss der oder dem betroffenen Mitarbeitenden mindestens einen Monat im Voraus schriftlich mitgeteilt werden. *
 1
 
 § 22b *
 
 Steuerung des Jahresarbeitszeitsaldos
 
-Mitarbeiterinnen und Mitarbeiter erhalten einmal monatlich einen Auszug über die geleistete Arbeitszeit. Den Abteilungsleitenden wird periodisch ein Monitoring zur Verfügung gestellt.
+Die Mitarbeitenden schliessen ihre Zeiterfassung jeweils bis zum von der Verwaltungsleiterin oder
+dem Verwaltungsleiter festgelegten Stichtag ab. Die Vorgesetzten kontrollieren und visieren diese anschliessend bis zum dafür festgelegten Stichtag. *
 2
 Mindestens zweimal pro Jahr besprechen die direkten Vorgesetzten mit ihren Mitarbeiterinnen und
 Mitarbeitern die Arbeitszeitplanung.
@@ -647,24 +651,28 @@ den direkten Vorgesetzten abzusprechen.
 Ist eine Kompensation betriebsbedingt nicht oder nur teilweise möglich, kommt § 23a zur Anwendung.
 1
 
-9
-
-Personalreglement
-
 § 23a *
-
-RiE 162.110
 
 Barvergütung
 
-Können Mehrleistungen im Ausnahmefall in den nächsten 12 Monaten nicht kompensiert werden,
-kann die Verwaltungsleiterin oder der Verwaltungsleiter oder die Generalsekretärin oder der Generalsekretär bzw. die Gemeindepräsidentin oder der Gemeindepräsident als Anstellungsinstanz auf schriftlichen Antrag der Vorgesetzten und nach Rücksprache mit der Leitung Personal eine Barvergütung bewilligen. *
+Sind Mehrleistungen innert zwölf Monaten ausnahmsweise nicht kompensierbar, kann die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär bzw. die
+Gemeindepräsidentin oder der Gemeindepräsident als Anstellungsinstanz auf schriftlichen Antrag der
+Vorgesetzten und nach Rücksprache mit der Leitung Personal eine Barvergütung bewilligen. *
 1bis
 Die einzelnen Gemeinderatsmitglieder werden über Bewilligungen von Barvergütungen in ihrem
 Ressort informiert. *
 2
 …*
 1
+
+9
+
+Personalreglement
+
+RiE 162.110
+
+Die Bewilligung einer Barvergütung erfordert die Zustimmung der oder des betroffenen Mitarbeitenden. *
+3
 
 § 24
 
@@ -687,8 +695,7 @@ Umfang
 
 Die Arbeitgeberin gewährt ihren Mitarbeiterinnen und Mitarbeitern Ferien im Umfang von § 13 Personalordnung.
 2
-Jugendliche bis zum zurückgelegten 20. Altersjahr und Lehrlinge haben Anspruch auf fünf Wochen
-Ferien.
+…*
 3
 …*
 1
@@ -697,10 +704,9 @@ Ferien.
 
 Bestimmung des Zeitpunktes
 
-Der Zeitpunkt der Ferien der Mitarbeiterinnen und Mitarbeiter wird in Absprache mit den direkten
-Vorgesetzten und dem Arbeitsteam festgelegt. Die direkten Vorgesetzten nehmen auf die Wünsche der
-Mitarbeiterinnen und Mitarbeiter und die Interessen des Betriebs angemessen Rücksicht. Auf Verlangen begründen die direkten Vorgesetzten ihren Entscheid schriftlich im Sinne von § 59 Abs. 1 dieses
-Reglements.
+Der Zeitpunkt der Ferien der Mitarbeitenden wird in Absprache mit den direkten Vorgesetzten und
+dem Arbeitsteam festgelegt. Die direkten Vorgesetzten nehmen auf die Wünsche der Mitarbeitenden
+und die Interessen des Betriebs angemessen Rücksicht. *
 2
 Pro Jahr sollen mindestens zwei Ferienwochen ohne Unterbrechung bezogen werden. Dauert die Abwesenheit mehr als vier Wochen, muss vorgängig die Zustimmung der Anstellungsinstanz eingeholt
 werden.
@@ -723,13 +729,7 @@ Ersatz bei Krankheit oder Unfall in den Ferien
 Verunfallen oder erkranken Mitarbeiterinnen oder Mitarbeiter während den Ferien, so haben sie Anspruch auf Ersatz der ausgefallenen Ferientage, sofern die Krankheit oder der Unfall unverzüglich gemeldet und Grad und Dauer der Arbeitsunfähigkeit ärztlich bescheinigt wird.
 1
 
-10
-
-Personalreglement
-
 § 30
-
-RiE 162.110
 
 Arbeitsfreie Tage
 
@@ -755,23 +755,29 @@ Austritt und Todesfall
 
 Sind beim Austritt einer Mitarbeiterin oder eines Mitarbeiters noch Ferien ausstehend, kann eine fi nanzielle Abgeltung nur beansprucht werden, wenn die verbleibenden Ferientage aus betrieblichen
 Gründen nicht bezogen werden können.
-2
+1
+
+10
+
+Personalreglement
+
+RiE 162.110
+
 Den Mitarbeiterinnen und Mitarbeitern, die bis zum Austritt mehr Ferien bezogen haben, als ihnen
 zugestanden hätten, wird der Lohn entsprechend gekürzt, falls sie das Arbeitsverhältnis selbst gekündigt haben oder dieses wegen Gründen, die in der Person der Mitarbeiterin oder des Mitarbeiters lie gen, aufgelöst wird.
 3
 Beim Tod einer Mitarbeiterin oder eines Mitarbeiters haben bereits bezogene oder noch ausstehende
 Ferien keine Auswirkung auf Lohn oder Weiterzahlung des Lohns.
-1
+2
 
 V. Urlaub
 § 32
 
 Gesuch
 
-Das Gesuch um bezahlten Urlaub wird nach Massgabe von § 14 Abs. 3 Personalordnung und § 37 3)
-dieses Reglements (Weiterbildung) bewilligt.
+Das Gesuch um bezahlten Urlaub wird nach Massgabe von § 14 Abs. 3 Personalordnung und den Regelungen dieses Reglements bewilligt. *
 2
-Über die Bewilligung von bezahltem Urlaub bis zu vier Arbeitstagen entscheiden die direkten Vorgesetzten. Bei länger dauerndem oder wiederkehrendem Urlaub entscheidet die Anstellungsinstanz nach
+Über die Bewilligung von bezahltem Urlaub bis zu fünf Arbeitstagen entscheiden die direkten Vorgesetzten. Bei länger dauerndem oder wiederkehrendem Urlaub entscheidet die Anstellungsinstanz nach
 Rücksprache mit der Leitung Personal. *
 1
 
@@ -789,7 +795,7 @@ die Tätigkeit als Expertin oder Experte an staatlichen oder staatlich anerkannt
 
 2
 
-Die Bestimmungen über die Nebenbeschäftigungen gelten sinngemäss. 4)
+Die Bestimmungen über die Nebenbeschäftigungen gelten sinngemäss. 3)
 
 § 34
 1
@@ -811,31 +817,18 @@ Jubiläumstag
 
 Bei jedem Dienstjubiläum gemäss § 18 der Lohnordnung hat die Mitarbeiterin oder der Mitarbeiter
 Anspruch auf einen Jubiläumstag in Form eines arbeitsfreien Tages.
-1
-
-3)
-4)
-
-§ 32 Abs. 1: Verweis redaktionell berichtigt.
-§ 33 Abs. 2 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-
-11
-
-Personalreglement
-
-RiE 162.110
-
-Der Jubiläumstag ist spätestens innert einem Monat seit dem Zeitpunkt des Jubiläums zu beziehen.
-Ansonsten verfällt der Anspruch. Die Vorgesetzte oder der Vorgesetzte kann aus betrieblichen Gründen einen späteren Bezug bewilligen.
 2
+Der Jubiläumstag ist spätestens innert sechs Monaten seit dem Zeitpunkt des Jubiläums zu beziehen.
+Ansonsten verfällt der Anspruch. *
+1
 
 § 36
 
-Dringende persönliche Angelegenheiten
+Persönliche Angelegenheiten *
 
-Dringende persönliche Angelegenheiten werden nach Möglichkeit ausserhalb der Arbeitszeit erledigt.
-2
-Anspruch auf bezahlten Urlaub besteht bei folgenden Ereignissen im nachgenannten Umfang:
+Persönliche Angelegenheiten werden nach Möglichkeit ausserhalb der Arbeitszeit erledigt. *
+Anspruch auf bezahlten Urlaub für persönliche Angelegenheiten besteht bei folgenden Ereignissen
+im nachgenannten Umfang: *
 a) *
 Heirat der Mitarbeiterin oder des Mitarbeiters: 2 Tage; Heirat naher Angehöriger: 1 Tag
 b) *
@@ -845,12 +838,27 @@ c) *
 d) *
 Todesfall naher Angehöriger oder vergleichbar nahestehender Personen: Bis zu 4 Tagen,
 je nach Aufwand und Reisezeit
+1
+2
+
+3)
+
+§ 33 Abs. 2 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+
+11
+
+Personalreglement
+
 e) *
+f) *
+g) *
+
+RiE 162.110
+
 Betreuung von nahen Angehörigen mit gesundheitlicher Beeinträchtigung bis zu 3 Tagen
 pro Ereignis; der Betreuungsurlaub beträgt höchstens zehn Tage pro Kalenderjahr
-f) *
 Wohnungswechsel: 1 Tag
-1
+Bei Vorladungen vor eine Behörde oder ein Gericht als Partei, Zeugin oder Zeuge, Auskunftsperson oder Expertin oder Experte im erforderlichen Umfang
 
 Als nahe Angehörige im Sinne dieses Reglements gelten alle Verwandten in auf- und absteigender
 Linie und die Geschwister sowie die Ehegattin bzw. der Ehegatte, die eingetragene Partnerin bzw. der
@@ -891,13 +899,7 @@ Der Bezug der Lerntage ist von den direkten Vorgesetzten unter besonderer Beacht
 Werden innert eines Lehrjahres Lerntage nicht bezogen, verfällt der Anspruch am Ende des Lehrjahres.
 1
 
-12
-
-Personalreglement
-
 § 37b *
-
-RiE 162.110
 
 Bezahlter Urlaub für ausserschulische Jugendarbeit
 
@@ -910,7 +912,13 @@ werden die beidseitigen Interessen berücksichtigt.
 Die Lohnzahlung erfolgt unter Verrechnung mit allfälligen Lohnersatzzahlungen Dritter.
 1
 
+12
+
+Personalreglement
+
 § 38 *
+
+RiE 162.110
 
 Weiterer bezahlter und unbezahlter Urlaub
 
@@ -977,13 +985,7 @@ Bei befristeten Arbeitsverhältnissen endet der Lohnanspruch mit Ablauf der Befr
 2
 3
 
-13
-
-Personalreglement
-
 § 41b *
-
-RiE 162.110
 
 Krankheit und Unfall
 
@@ -992,12 +994,19 @@ Mitarbeiterinnen, die vor der Niederkunft einen Teil ihres Mutterschaftsurlaubs 
 der Personalordnung als Schwangerschaftsurlaub beziehen und während dieses Urlaubs krank werden
 oder verunfallen, haben Anspruch auf Verlängerung des Mutterschaftsurlaubs im Ausmass der ärztlich
 bescheinigten Absenz in den letzten zwei Wochen vor der Niederkunft.
-3
+1
+2
+
+13
+
+Personalreglement
+
+RiE 162.110
+
 Auf Gesuch der Mitarbeiterin kann, sofern der Gesundheitszustand oder die arbeitsmedizinische Notwendigkeit ärztlich bescheinigt wird, die Gesamtdauer des Schwangerschafts- und Mutterschaftsurlaubs um höchstens vier Wochen verlängert werden. Der frühestmögliche Beginn des verlängerten
 Schwangerschafts- und Mutterschaftsurlaubs kann um maximal sechs Wochen vor dem errechneten
 Geburtstermin vorverschoben werden.
-1
-2
+3
 
 § 42
 
@@ -1053,13 +1062,7 @@ Zuständig ist die Anstellungsinstanz, welche sowohl den betrieblichen Erfordern
 Interessen der Mitarbeiterin oder des Mitarbeiters angemessen Rechnung trägt.
 1
 
-14
-
-Personalreglement
-
 § 45a *
-
-RiE 162.110
 
 Arbeitszeit und Stillzeit bei Schwangerschaft und Mutterschaft *
 
@@ -1072,9 +1075,17 @@ a) *
 bei einer täglichen Arbeitszeit von bis zu 4 Stunden: 30 Minuten
 b) *
 bei einer täglichen Arbeitszeit von mehr als 4 Stunden: 60 Minuten
-c) *
-bei einer täglichen Arbeitszeit von mehr als 7 Stunden: 90 Minuten
 1
+
+14
+
+Personalreglement
+
+c) *
+
+RiE 162.110
+
+bei einer täglichen Arbeitszeit von mehr als 7 Stunden: 90 Minuten
 
 Die Anrechnung der Arbeitszeit erfolgt unabhängig davon, ob die stillenden Mitarbeiterinnen den
 Arbeitsplatz verlassen. *
@@ -1129,22 +1140,21 @@ Sind beide Eltern berufstätig, so hat jeder Elternteil Anspruch auf einen Betre
 Der Urlaub kann am Stück oder tageweise bezogen werden.
 5
 Die Anstellungsinstanz und die bzw. der Vorgesetzte sind unverzüglich über die Modalitäten des Urlaubsbezugs sowie über Änderungen zu informieren.
+6
+Die Ferien dürfen nicht gekürzt werden, wenn eine Mitarbeiterin oder ein Mitarbeiter einen Betreu ungsurlaub bezieht.
+7
+Solange der Anspruch auf Betreuungsurlaub besteht, darf die Arbeitgeberin das Arbeitsverhältnis
+nicht kündigen, längstens aber während sechs Monaten ab dem Tag, an dem die Rahmenfrist zu laufen
+beginnt.
 1
 
 15
 
 Personalreglement
 
-RiE 162.110
-
-Die Ferien dürfen nicht gekürzt werden, wenn eine Mitarbeiterin oder ein Mitarbeiter einen Betreu ungsurlaub bezieht.
-7
-Solange der Anspruch auf Betreuungsurlaub besteht, darf die Arbeitgeberin das Arbeitsverhältnis
-nicht kündigen, längstens aber während sechs Monaten ab dem Tag, an dem die Rahmenfrist zu laufen
-beginnt.
-6
-
 § 46c *
+
+RiE 162.110
 
 Bezahlter Urlaub bei eingetragener Partnerschaft
 
@@ -1202,13 +1212,7 @@ Nebenbeschäftigungen, bei denen das Entgelt monatlich den Betrag von 250 Franke
 von § 16 Abs. 2 lit. b und c Personalordnung erfüllen.
 1
 
-16
-
-Personalreglement
-
 § 49
-
-RiE 162.110
 
 Bewilligung
 
@@ -1220,12 +1224,20 @@ die aufgewendete Zeit einer vollbeschäftigten Mitarbeiterin oder eines vollbesc
 Mitarbeiters mehr als 40 Stunden pro Monat beträgt;
 b)
 die Nebenbeschäftigung zu erheblichen Beeinträchtigungen der Arbeit führt;
+1
+
+16
+
+Personalreglement
+
 c)
-die Nebenbeschäftigung während den Ferien der Mitarbeiterin oder des Mitarbeiters ausgeübt werden soll und der Erholungszweck dadurch gefährdet erscheint;
 d)
+
+RiE 162.110
+
+die Nebenbeschäftigung während den Ferien der Mitarbeiterin oder des Mitarbeiters ausgeübt werden soll und der Erholungszweck dadurch gefährdet erscheint;
 die Mitarbeiterin oder der Mitarbeiter eine Nebenbeschäftigung nicht ordnungsgemäss
 gemeldet hat.
-1
 
 In den übrigen Fällen entscheidet die Anstellungsinstanz nach pflichtgemässem Ermessen. Sie ver sieht die Bewilligung mit den notwendigen Auflagen, namentlich zum Ausgleich von unvermeidlich
 in Anspruch genommener Arbeitszeit oder zur Vermeidung von Ungleichbehandlungen der Mitarbeiterinnen und Mitarbeiter. Bei Nebeneinnahmen über 10'000 Franken pro Jahr kann der darüber hinausgehende Betrag bis zu 80% abgeschöpft werden.
@@ -1267,13 +1279,7 @@ Sozial übliche Naturalgeschenke dürfen bis zum Wert von hundert Franken angeno
 Personal über deren Verwendung. *
 1
 
-17
-
-Personalreglement
-
 § 51a *
-
-RiE 162.110
 
 Abschiedsgeschenk bei Pensionierung
 
@@ -1292,7 +1298,13 @@ Auf Antrag der Verwaltungsleiterin oder des Verwaltungsleiters genehmigt der Gem
 Katalog von freiwilligen Nebenleistungen mit entsprechendem Budgetrahmen. *
 1
 
+17
+
+Personalreglement
+
 § 52
+
+RiE 162.110
 
 Arbeitskleider
 
@@ -1349,12 +1361,6 @@ Fehlen Mitarbeiterinnen und Mitarbeiter wiederholt, können die direkten Vorgese
 Bestehen Zweifel an einem eingereichten Arztzeugnis, kann eine Anordnung einer vertrauensärztli chen Untersuchung gemäss § 8 dieses Reglements erfolgen. *
 1
 
-18
-
-Personalreglement
-
-RiE 162.110
-
 IX. Konfliktlösung, Beratung und Massnahmen
 § 56
 1
@@ -1375,7 +1381,13 @@ Zur Erfüllung dieser Aufgaben hat die Leitung Personal fachliche Weisungskompet
 ist direkt der Verwaltungsleiterin oder dem Verwaltungsleiter unterstellt. *
 1
 
+18
+
+Personalreglement
+
 § 58
+
+RiE 162.110
 
 Beratungsangebote *
 
@@ -1431,6 +1443,20 @@ eingesetzte externe, unabhängige Untersuchungsperson mit einer juristischen Aus
 2
 Sie ermittelt den Sachverhalt, sobald betroffene Personen bei ihr vorstellig werden, führt das Abklärungsverfahren mit den beteiligten Personen durch, befragt die Vertrauenspersonen und zieht nach
 Rücksprache mit der Arbeitgeberin weitere Fachpersonen bei.
+3
+Je nach Ausgang des Abklärungsverfahrens beantragt sie angemessene Massnahmen bei der Anstellungsinstanz.
+4
+Die untersuchende Person wird auch mit der Durchführung des Abklärungsverfahrens beauftragt,
+wenn Dritte von Mitarbeitenden am Arbeitsort oder Einsatzort sexuell belästigt werden oder wenn
+Dritte Mitarbeitende am Arbeitsort oder Einsatzort sexuell belästigen. Die Abs. 2 und 3 gelten in diesen Fällen sinngemäss.
+1
+
+§ 59
+
+Schriftliche Mitteilung
+
+Wichtige individuelle Mitteilungen werden der Mitarbeiterin oder dem Mitarbeiter schriftlich mitgeteilt. Als wichtige Mitteilungen gelten namentlich die Bemängelung des Verhaltens nach § 31 Abs. 3
+Personalordnung oder der Verweis nach § 42 Abs. 2 Personalordnung durch die direkten Vorgesetzten.
 1
 
 19
@@ -1439,27 +1465,16 @@ Personalreglement
 
 RiE 162.110
 
-Je nach Ausgang des Abklärungsverfahrens beantragt sie angemessene Massnahmen bei der Anstellungsinstanz.
-4
-Die untersuchende Person wird auch mit der Durchführung des Abklärungsverfahrens beauftragt,
-wenn Dritte von Mitarbeitenden am Arbeitsort oder Einsatzort sexuell belästigt werden oder wenn
-Dritte Mitarbeitende am Arbeitsort oder Einsatzort sexuell belästigen. Die Abs. 2 und 3 gelten in diesen Fällen sinngemäss.
-3
-
-§ 59
-
-Schriftliche Mitteilung
-
-Wichtige individuelle Mitteilungen werden der Mitarbeiterin oder dem Mitarbeiter schriftlich mitgeteilt. Als wichtige Mitteilungen gelten namentlich die Bemängelung des Verhaltens nach § 31 Abs. 3
-Personalordnung oder der Verweis nach § 42 Abs. 2 Personalordnung durch die direkten Vorgesetzten.
-2
 Beschwerden betreffend das Arbeitsverhältnis gemäss § 44 Personalordnung, Gesuche und andere
 Anliegen beantworten direkte Vorgesetzte und Anstellungsinstanz auf Verlangen schriftlich. Das
 Recht auf Aussprache gemäss § 44 Abs. 1 Personalordnung bleibt vorbehalten.
 3
 Verlangen Mitarbeiterinnen und Mitarbeiter zusätzlich zur persönlichen oder schriftlichen Mitteilung
 den Erlass einer rekursfähigen Verfügung, so haben sie dies innert 10 Tagen bei der Anstellungsinstanz anzumelden.
-1
+4
+Die Auferlegung einer Bewährungsfrist kann nicht selbständig mittels Rekurs angefochten werden.
+Allfällige Einwendungen können im Rahmen eines Rekursverfahrens gegen eine nachfolgende Kündigung oder eine rekursfähige Massnahme geltend gemacht werden. *
+2
 
 § 60
 
@@ -1507,16 +1522,9 @@ eine von sexueller Belästigung betroffene Person zu schützen ist.
 
 Unaufschiebbare Massnahmen im Sinne von § 43 Abs. 2 Personalordnung werden angeordnet, wenn
 unmittelbar Gefahr für Leib, Leben oder für Sachgüter besteht.
-2
-
-20
-
-Personalreglement
 3
-
-RiE 162.110
-
 Vorsorgliche Massnahmen sind so rasch als möglich durch definitive Massnahmen zu ersetzen.
+2
 
 § 62
 
@@ -1532,9 +1540,17 @@ c)
 bisherige Leistungen der Mitarbeiterin oder des Mitarbeiters;
 d)
 Dauer des Arbeitsverhältnisses;
-e)
-Prozessrisiko.
 1
+
+20
+
+Personalreglement
+
+e)
+
+RiE 162.110
+
+Prozessrisiko.
 
 Über Abfindungen entscheidet in jedem Fall der Gemeinderat. Im übrigen gelten die allgemeinen Finanzkompetenzen.
 2
@@ -1592,29 +1608,32 @@ Die Verwaltungsleiterin oder der Verwaltungsleiter erlässt gemeinsam mit der Le
 Diese regeln insbesondere: *
 a)
 die Jahresarbeitszeit
+bis
+a )*
+die Gestaltung der Arbeitszeit
+b)
+die Übertragung von Ferien auf das nächste Kalenderjahr
+c)
+die Gewährung von Urlaub zur Regelung dringender persönlicher Angelegenheiten und
+den weiteren Urlaub
+d)
+die Entgegennahme von Trinkgeldern und Geschenken
+e)
+die Ausrichtung eines Abschiedsgeschenks bei Pensionierung
+f) *
+die Personalwohnungen
+g) *
+die Sollarbeitszeit und Absenzen bei Teilzeitmitarbeitenden
 1
 
 21
 
 Personalreglement
 
-abis) *
-b)
-c)
-d)
-e)
-f)
 § 66a *
 
 RiE 162.110
 
-die Gestaltung der Arbeitszeit
-die Übertragung von Ferien auf das nächste Kalenderjahr
-die Gewährung von Urlaub zur Regelung dringender persönlicher Angelegenheiten und
-den weiteren Urlaub
-die Entgegennahme von Trinkgeldern und Geschenken
-die Ausrichtung eines Abschiedsgeschenks bei Pensionierung
-die Dienstwohnungen
 Saldierung allfälliger positiver Mehrleistungsguthaben per 31.12.2015
 
 Sollten Mehrleistungsguthaben im 2015 aus betrieblichen Gründen nicht oder nur teilweise durch
@@ -1658,7 +1677,7 @@ besonders starken saisonalen Schwankungen.
 
 § 73a *
 
-Fakultative Vertrauensarbeitszeit 5)
+Fakultative Vertrauensarbeitszeit 4)
 
 Für Abteilungsleitungen und Leitungen der Stabsstellen, die am 31. Dezember 2024 Mitglieder der
 Erweiterten Geschäftsleitung sind, ist die Vertrauensarbeitszeit gemäss § 19d fakultativ und wird individuell vereinbart.
@@ -1674,7 +1693,7 @@ anteilmässig.
 § 74
 1
 
-5)
+4)
 
 Aufhebung bisherigen Rechts
 
@@ -1684,32 +1703,32 @@ Ordnung betreffend den Wohnsitz von Beamten und Angestellten vom 1. Januar 1977
 b)
 Reglement betreffend die Anordnung und Vergütung von Überzeitarbeit vom 1. Januar
 1977
+c)
+Reglement betreffend die Nebenbeschäftigung der Beamten und Angestellten der
+Gemeinde Riehen vom 9. August 1994
+d)
+Reglement betreffend Ferien und Urlaub der Beamtinnen, Beamten und Angestellten der
+Gemeinde Riehen vom 3. Oktober 1995
+e)
+Reglement für die gleitende Arbeitszeit (GAZ) für die Mitarbei¬ter der Gemeindeverwaltung vom 9. März 1988
+f)
+Ordnung betreffend die Abgabe von Dienst- und Arbeitskleidern vom 17. März 1982
 befristet bis 31. Dezember 2026 (KB 18.11.2024)
 
 22
 
 Personalreglement
 
-c)
-d)
-e)
-f)
 § 75
 1
 
-6)
+5)
 
 RiE 162.110
 
-Reglement betreffend die Nebenbeschäftigung der Beamten und Angestellten der
-Gemeinde Riehen vom 9. August 1994
-Reglement betreffend Ferien und Urlaub der Beamtinnen, Beamten und Angestellten der
-Gemeinde Riehen vom 3. Oktober 1995
-Reglement für die gleitende Arbeitszeit (GAZ) für die Mitarbei¬ter der Gemeindeverwaltung vom 9. März 1988
-Ordnung betreffend die Abgabe von Dienst- und Arbeitskleidern vom 17. März 1982
 Publikation und Wirksamkeit
 
-Dieses Reglement wird publiziert; es wird rückwirkend auf den 1. Juli 2002 wirksam. 6)
+Dieses Reglement wird publiziert; es wird rückwirkend auf den 1. Juli 2002 wirksam. 5)
 
 Publiziert am 24. 7. 2002.
 
@@ -3962,6 +3981,316 @@ aufgehoben
 
 KB 21.12.2024
 
+02.12.2025
+
+01.01.2026
+
+§ 17
+
+Titel geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 17 Abs. 1
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 17 Abs. 1bis
+
+eingefügt
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 17 Abs. 2
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 18
+
+Titel geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 18 Abs. 1
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 18 Abs. 2
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 19d Abs. 1
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 20 Abs. 3
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 21 Abs. 1, lit. e)
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 21a Abs. 4
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 22 Abs. 2
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 22a Abs. 2
+
+aufgehoben
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 22a Abs. 3
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 22a Abs. 4
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 22a Abs. 6
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 22b Abs. 1
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 23a Abs. 1
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 23a Abs. 3
+
+eingefügt
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 26 Abs. 2
+
+aufgehoben
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 27 Abs. 1
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 32 Abs. 1
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 32 Abs. 2
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 35 Abs. 2
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 36
+
+Titel geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 36 Abs. 1
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 36 Abs. 2
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 36 Abs. 2, lit. g)
+
+eingefügt
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 66 Abs. 2, lit. f)
+
+geändert
+
+KB 06.12.2025
+
+02.12.2025
+
+01.01.2026
+
+§ 66 Abs. 2, lit. g)
+
+eingefügt
+
+KB 06.12.2025
+
+09.12.2025
+
+01.01.2026
+
+§ 59 Abs. 4
+
+eingefügt
+
+KB 13.12.2025
+
 28
 
 RiE 162.110
@@ -4439,15 +4768,15 @@ eingefügt
 
 -
 
-§ 17 Abs. 1
+§ 17
 
-19.12.2023
+02.12.2025
 
-01.01.2024
+01.01.2026
 
-geändert
+Titel geändert
 
-KB 23.12.2023
+KB 06.12.2025
 
 ter
 
@@ -4466,6 +4795,36 @@ Inkrafttreten
 
 Fundstelle
 
+§ 17 Abs. 1
+
+19.12.2023
+
+01.01.2024
+
+geändert
+
+KB 23.12.2023
+
+§ 17 Abs. 1
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
+
+§ 17 Abs. 1
+
+02.12.2025
+
+01.01.2026
+
+eingefügt
+
+KB 06.12.2025
+
 § 17 Abs. 2
 
 19.12.2023
@@ -4476,6 +4835,26 @@ geändert
 
 KB 23.12.2023
 
+§ 17 Abs. 2
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
+
+§ 18
+
+02.12.2025
+
+01.01.2026
+
+Titel geändert
+
+KB 06.12.2025
+
 § 18 Abs. 1
 
 09.12.2008
@@ -4485,6 +4864,26 @@ KB 23.12.2023
 geändert
 
 -
+
+§ 18 Abs. 1
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
+
+§ 18 Abs. 2
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
 
 § 18 Abs. 3
 
@@ -4576,6 +4975,16 @@ geändert
 
 KB 16.11.2024
 
+§ 19d Abs. 1
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
+
 § 19d Abs. 5
 
 05.11.2024
@@ -4616,6 +5025,16 @@ geändert
 
 KB 30.04.2016
 
+§ 20 Abs. 3
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
+
 § 21 Abs. 1
 
 23.12.2014
@@ -4646,6 +5065,16 @@ geändert
 
 KB 08.07.2023
 
+§ 21 Abs. 1, lit. e)
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
+
 § 21 Abs. 1, lit. f)
 
 04.07.2023
@@ -4656,7 +5085,9 @@ geändert
 
 KB 08.07.2023
 
-§ 21 Abs. 1bis
+§ 21 Abs. 1
+
+bis
 
 23.12.2014
 
@@ -4666,7 +5097,7 @@ eingefügt
 
 -
 
-§ 21 Abs. 1
+§ 21 Abs. 1bis
 
 04.07.2023
 
@@ -4706,6 +5137,16 @@ eingefügt
 
 KB 08.07.2023
 
+§ 21a Abs. 4
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
+
 § 21b
 
 04.07.2023
@@ -4736,6 +5177,16 @@ totalrevidiert
 
 -
 
+§ 22 Abs. 2
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
+
 § 22a
 
 23.12.2014
@@ -4745,6 +5196,26 @@ totalrevidiert
 totalrevidiert
 
 -
+
+§ 22a Abs. 2
+
+02.12.2025
+
+01.01.2026
+
+aufgehoben
+
+KB 06.12.2025
+
+§ 22a Abs. 3
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
 
 § 22a Abs. 4
 
@@ -4756,6 +5227,26 @@ geändert
 
 KB 30.04.2016
 
+§ 22a Abs. 4
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
+
+§ 22a Abs. 6
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
+
 § 22b
 
 23.12.2014
@@ -4765,6 +5256,16 @@ KB 30.04.2016
 eingefügt
 
 -
+
+§ 22b Abs. 1
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
 
 § 23
 
@@ -4798,7 +5299,32 @@ KB 23.12.2023
 
 bis
 
+30
+
+RiE 162.110
+
+Personalreglement
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 23a Abs. 1
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
+
+§ 23a Abs. 1bis
 
 19.12.2023
 
@@ -4818,6 +5344,16 @@ aufgehoben
 
 KB 30.04.2016
 
+§ 23a Abs. 3
+
+02.12.2025
+
+01.01.2026
+
+eingefügt
+
+KB 06.12.2025
+
 § 25
 
 09.12.2008
@@ -4827,6 +5363,16 @@ KB 30.04.2016
 aufgehoben
 
 -
+
+§ 26 Abs. 2
+
+02.12.2025
+
+01.01.2026
+
+aufgehoben
+
+KB 06.12.2025
 
 § 26 Abs. 3
 
@@ -4838,6 +5384,16 @@ aufgehoben
 
 -
 
+§ 27 Abs. 1
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
+
 § 30 Abs. 2
 
 19.04.2016
@@ -4847,6 +5403,16 @@ aufgehoben
 geändert
 
 KB 30.04.2016
+
+§ 32 Abs. 1
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
 
 § 32 Abs. 2
 
@@ -4868,6 +5434,16 @@ geändert
 
 KB 23.12.2023
 
+§ 32 Abs. 2
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
+
 § 35
 
 09.12.2008
@@ -4877,6 +5453,46 @@ KB 23.12.2023
 totalrevidiert
 
 -
+
+§ 35 Abs. 2
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
+
+§ 36
+
+02.12.2025
+
+01.01.2026
+
+Titel geändert
+
+KB 06.12.2025
+
+§ 36 Abs. 1
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
+
+§ 36 Abs. 2
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
 
 § 36 Abs. 2, lit. a)
 
@@ -4968,23 +5584,6 @@ geändert
 
 KB 23.12.2023
 
-bis
-
-30
-
-RiE 162.110
-
-Personalreglement
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § 36 Abs. 2, lit. e)
 
 09.12.2008
@@ -5024,6 +5623,16 @@ KB 23.12.2023
 eingefügt
 
 -
+
+§ 36 Abs. 2, lit. g)
+
+02.12.2025
+
+01.01.2026
+
+eingefügt
+
+KB 06.12.2025
 
 § 36 Abs. 3
 
@@ -5135,7 +5744,7 @@ geändert
 
 KB 23.12.2023
 
-§ 39 Abs. 1bis
+§ 39 Abs. 1
 
 23.12.2014
 
@@ -5204,6 +5813,23 @@ KB 23.12.2023
 Titel geändert
 
 KB 23.12.2023
+
+bis
+
+31
+
+RiE 162.110
+
+Personalreglement
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 42 Abs. 1
 
@@ -5485,21 +6111,6 @@ eingefügt
 
 KB 10.07.2021
 
-31
-
-RiE 162.110
-
-Personalreglement
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § 46b Abs. 1
 
 19.12.2023
@@ -5640,7 +6251,7 @@ geändert
 
 KB 23.12.2023
 
-§ 55 Abs. 1
+§ 55 Abs. 1bis
 
 19.12.2023
 
@@ -5719,6 +6330,21 @@ geändert
 geändert
 
 KB 23.12.2023
+
+32
+
+RiE 162.110
+
+Personalreglement
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 57 Abs. 2
 
@@ -5880,6 +6506,16 @@ eingefügt
 
 KB 11.12.2021
 
+§ 59 Abs. 4
+
+09.12.2025
+
+01.01.2026
+
+eingefügt
+
+KB 13.12.2025
+
 § 60 Abs. 1
 
 23.12.2014
@@ -6000,23 +6636,6 @@ eingefügt
 
 KB 11.12.2021
 
-bis
-
-32
-
-RiE 162.110
-
-Personalreglement
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § 63 Abs. 1
 
 19.04.2016
@@ -6106,6 +6725,26 @@ KB 08.07.2023
 eingefügt
 
 KB 08.07.2023
+
+§ 66 Abs. 2, lit. f)
+
+02.12.2025
+
+01.01.2026
+
+geändert
+
+KB 06.12.2025
+
+§ 66 Abs. 2, lit. g)
+
+02.12.2025
+
+01.01.2026
+
+eingefügt
+
+KB 06.12.2025
 
 § 66a
 
@@ -6210,3 +6849,9 @@ KB 16.11.2024
 bis
 
 33
+
+Personalreglement
+
+RiE 162.110
+
+34
