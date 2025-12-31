@@ -3,1227 +3,550 @@ jurisdiction: "SH"
 number: "611.100"
 title: "Finanzhaushaltsgesetz"
 lang: "de"
-version: "2024-12-31"
-source: "https://www.lexfind.ch/tolv/254930/de"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/611.100/versions/2056/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14556"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Schaffhausen
 
 611.100
 
 Finanzhaushaltsgesetz
-Vom 20. Februar 2017 (Stand 31. Dezember 2024)
+
+Vom 20.02.2017 (Stand 01.01.2026)
+
 Der Kantonsrat Schaffhausen
+
 gestützt auf Art. 96 f. der Kantonsverfassung
+
 beschliesst:
 
-1 Allgemeine Bestimmungen und Begriffe
-Art. 1
-1
+# 1 Allgemeine Bestimmungen und Begriffe
 
-Zweck und Geltungsbereich
+###### Art. 1 Zweck und Geltungsbereich
 
-Dieses Gesetz regelt die Haushaltführung von Kanton und Gemeinden.
+<sup>1</sup> Dieses Gesetz regelt die Haushaltführung von Kanton und Gemeinden.
 
-Es gilt für die kantonale Verwaltung, für den Kantonsrat, für die Gerichte
-und unter Vorbehalt abweichender gesetzlicher Bestimmungen zur Rechnungslegung für die selbständigen und unselbständigen Verwaltungsorganisationen des kantonalen öffentlichen Rechts. *
-2
+<sup>2</sup> Es gilt für die kantonale Verwaltung, den Regierungsrat, den Kantonsrat und die Gerichte. \*
 
-Es gilt unter Vorbehalt abweichender kantonaler Bestimmungen auch für
-die Gemeinden.
-3
+<sup>3</sup> Es gilt unter Vorbehalt abweichender kantonaler Bestimmungen auch für die Gemeindeorgane. \*
 
-Für die Anstalten des kommunalen Rechts, die Zweckverbände und die übrigen der Zusammenarbeit der Gemeinden dienenden öffentlich-rechtlichen
-Organisationen gilt dieses Gesetz, soweit nicht besondere Bestimmungen
-gelten. Diese bedürfen der Genehmigung des für Gemeindeangelegenheiten
-zuständigen Departementes.
-4
+<sup>4</sup> Für die selbständigen und unselbständigen Verwaltungsorganisationen des kantonalen oder kommunalen Rechts gilt dieses Gesetz, soweit nicht besondere Bestimmungen in einem dem Referendum unterstehenden kantonalen oder kommunalen Spezialgesetz vorgesehen sind. Die Rechnungslegung hat dabei stets nach allgemeinen, anerkannten Schweizer Standards zu erfolgen. Die Haushaltsführung mit Globalbudget und Leistungsaufträgen kann vorgesehen werden. \*
 
-Art. 2
+<sup>5</sup> Kommunale Erlasse gemäss Abs. 4 bedürfen der Genehmigung des für Gemeindeangelegenheiten zuständigen Departementes. \*
 
-Finanz- und Verwaltungsvermögen
-
-Das Finanzvermögen umfasst jene Vermögenswerte, die ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung veräussert werden können.
-1
+###### Art. 2 Finanz- und Verwaltungsvermögen
 
-Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar
-der öffentlichen Aufgabenerfüllung dienen.
-2
+<sup>1</sup> Das Finanzvermögen umfasst jene Vermögenswerte, die ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung veräussert werden können.
 
-1
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung dienen.
 
-611.100
-Art. 3
-
-Kanton Schaffhausen
-Einnahmen, Ausgaben und Anlagen
-
-Einnahmen sind Zahlungen Dritter, die das Vermögen vermehren oder die
-als Entgelt für die Veräusserung von Verwaltungsvermögen oder mit Bezug
-auf die Schaffung von Verwaltungsvermögen erfolgen.
-1
-
-Eine Ausgabe ist die Verwendung von Finanzvermögen zur Erfüllung öffentlicher Aufgaben.
-2
-
-Eine Anlage entsteht im Finanzvermögen als frei realisierbarer Wert durch
-blosse Umschichtung innerhalb des Finanzvermögens.
-3
-
-2 Haushaltsführung
-Art. 4
-
-Grundsätze der Haushaltsführung
-
-Die Haushaltsführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, des Haushaltgleichgewichts, der Sparsamkeit, der Dringlichkeit, der
-Wirkungsorientierung der Wirtschaftlichkeit, des Verursacherprinzips, der
-Vorteilsabgeltung und des Verbots der Zweckbindung von Hauptsteuern.
-1
-
-2
-
-Es bedeuten:
+###### Art. 3 Einnahmen, Ausgaben und Anlagen
 
-a)
-
-b)
-c)
-d)
-e)
-f)
-g)
+<sup>1</sup> Einnahmen sind Zahlungen Dritter, die das Vermögen vermehren oder die als Entgelt für die Veräusserung von Verwaltungsvermögen oder mit Bezug auf die Schaffung von Verwaltungsvermögen erfolgen.
 
-2
+<sup>2</sup> Eine Ausgabe ist die Verwendung von Finanzvermögen zur Erfüllung öffentlicher Aufgaben.
 
-Gesetzmässigkeit: Jede Ausgabe bedarf einer Begründung durch eine Rechtsgrundlage. Als Rechtsgrundlagen gelten Verfassungs- oder
-Gesetzesbestimmungen, ein Gerichtsentscheid, ein Volksentscheid,
-ein Beschluss der Gemeindeversammlung oder ein Beschluss des
-Kantonsrates bzw. des Einwohnerrates, der dem Referendum untersteht
-Haushaltgleichgewicht: Einnahmen und Ausgaben sind auf Dauer im
-Gleichgewicht zu halten
-Sparsamkeit: Ausgaben sind auf ihre Notwendigkeit und Tragbarkeit
-hin zu prüfen
-Dringlichkeit: Die Ausgaben sind in der Reihenfolge ihrer Dringlichkeit
-vorzunehmen
-Wirkungsorientierung: Die finanziellen Entscheidungen sind auf ihre
-Wirkung hin auszurichten
-Wirtschaftlichkeit: Für jedes Vorhaben ist jene Variante zu wählen,
-welche bei gegebener Zielsetzung die wirtschaftlich vorteilhafteste
-Lösung gewährleistet
-Verursacherprinzip: Wer besondere Leistungen verursacht, hat in der
-Regel die zumutbaren Kosten zu tragen
+<sup>3</sup> Eine Anlage entsteht im Finanzvermögen als frei realisierbarer Wert durch blosse Umschichtung innerhalb des Finanzvermögens.
 
-Kanton Schaffhausen
-h)
-i)
+# 2 Haushaltsführung
 
-Art. 5
+###### Art. 4 Grundsätze der Haushaltsführung
 
-611.100
+<sup>1</sup> Die Haushaltsführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, des Haushaltgleichgewichts, der Sparsamkeit, der Dringlichkeit, der Wirkungsorientierung der Wirtschaftlichkeit, des Verursacherprinzips, der Vorteilsabgeltung und des Verbots der Zweckbindung von Hauptsteuern.
 
-Vorteilsabgeltung: Für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Anordnungen sind angemessene, dem Nutzen aus dem Vorteil entsprechende Beträge einzufordern
-Verbot der Zweckbindung von Hauptsteuern: Zur Deckung einzelner
-Ausgaben mittels Spezialfinanzierungen oder zur unmittelbaren
-Abschreibung bestimmter Ausgaben dürfen keine festen Anteile der
-Hauptsteuerarten verwendet werden. Vorbehalten für die Gemeinden
-bleibt für ausserordentliche Bauvorhaben die Erhebung einer einmaligen Steuer, deren Ertrag zur Abschreibung der Investitionen im Erhebungszeitraum ausreicht
-Finanzpolitische Beurteilung
+<sup>2</sup> Es bedeuten:
 
-Der Regierungsrat bzw. der Gemeinderat setzt unter Berücksichtigung der
-Finanzlage die finanzpolitischen Zielgrössen für einen gesunden Haushalt
-fest.
-1
+- a) Gesetzmässigkeit: Jede Ausgabe bedarf einer Begründung durch eine Rechtsgrundlage. Als Rechtsgrundlagen gelten Verfassungs- oder Gesetzesbestimmungen, ein Gerichtsentscheid, ein Volksentscheid, ein Beschluss der Gemeindeversammlung oder ein Beschluss des Kantonsrates bzw. des Einwohnerrates, der dem Referendum untersteht
+- b) Haushaltgleichgewicht: Einnahmen und Ausgaben sind auf Dauer im Gleichgewicht zu halten
+- c) Sparsamkeit: Ausgaben sind auf ihre Notwendigkeit und Tragbarkeit hin zu prüfen
+- d) Dringlichkeit: Die Ausgaben sind in der Reihenfolge ihrer Dringlichkeit vorzunehmen
+- e) Wirkungsorientierung: Die finanziellen Entscheidungen sind auf ihre Wirkung hin auszurichten
+- f) Wirtschaftlichkeit: Für jedes Vorhaben ist jene Variante zu wählen, welche bei gegebener Zielsetzung die wirtschaftlich vorteilhafteste Lösung gewährleistet
+- g) Verursacherprinzip: Wer besondere Leistungen verursacht, hat in der Regel die zumutbaren Kosten zu tragen
+- h) Vorteilsabgeltung: Für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Anordnungen sind angemessene, dem Nutzen aus dem Vorteil entsprechende Beträge einzufordern
+- i) Verbot der Zweckbindung von Hauptsteuern: Zur Deckung einzelner Ausgaben mittels Spezialfinanzierungen oder zur unmittelbaren Abschreibung bestimmter Ausgaben dürfen keine festen Anteile der Hauptsteuerarten verwendet werden. Vorbehalten für die Gemeinden bleibt für ausserordentliche Bauvorhaben die Erhebung einer einmaligen Steuer, deren Ertrag zur Abschreibung der Investitionen im Erhebungszeitraum ausreicht
 
-Zur Beurteilung der Finanzlage sind folgende Finanzkennzahlen heranzuziehen:
-2
+###### Art. 5 Finanzpolitische Beurteilung
 
-a)
-b)
-c)
-3
+<sup>1</sup> Der Regierungsrat bzw. der Gemeinderat setzt unter Berücksichtigung der Finanzlage die finanzpolitischen Zielgrössen für einen gesunden Haushalt fest.
 
-Nettoverschuldungsquotient
-Selbstfinanzierungsgrad
-Zinsbelastungsanteil
+<sup>2</sup> Zur Beurteilung der Finanzlage sind folgende Finanzkennzahlen heranzuziehen:
 
-Zusätzlich auszuweisen sind:
+- a) Nettoverschuldungsquotient
+- b) Selbstfinanzierungsgrad
+- c) Zinsbelastungsanteil
 
-a)
-b)
-c)
-d)
-e)
-Art. 6
+<sup>3</sup> Zusätzlich auszuweisen sind:
 
-Nettoschuld in Franken je Einwohnerin / Einwohner
-Selbstfinanzierungsanteil
-Kapitaldienstanteil
-Bruttoverschuldungsanteil
-Investitionsanteil
-Haushaltgleichgewicht und Schuldenbegrenzung
+- a) Nettoschuld in Franken je Einwohnerin / Einwohner
+- b) Selbstfinanzierungsanteil
+- c) Kapitaldienstanteil
+- d) Bruttoverschuldungsanteil
+- e) Investitionsanteil
 
-Die Erfolgsrechnung muss im mittelfristigen Zyklus insgesamt ausgeglichen
-sein. Sie darf nicht mit einem Aufwandüberschuss budgetiert werden, wenn
-ein Bilanzfehlbetrag besteht.
-1
+###### Art. 6 Haushaltgleichgewicht und Schuldenbegrenzung
 
-Bilanzfehlbeträge müssen jährlich um mindestens 20 Prozent abgetragen
-werden. Die Abtragung ist im Finanzplan vorzusehen und im Budget auszuweisen.
-2
+<sup>1</sup> Die Erfolgsrechnung muss im mittelfristigen Zyklus insgesamt ausgeglichen sein. Sie darf nicht mit einem Aufwandüberschuss budgetiert werden, wenn ein Bilanzfehlbetrag besteht.
 
-Der Selbstfinanzierungsgrad der Nettoinvestitionen muss im Budget mindestens 100 Prozent betragen, wenn der Nettoverschuldungsquotient mehr
-als 250 Prozent beträgt.
-3
+<sup>2</sup> Bilanzfehlbeträge müssen jährlich um mindestens 20 Prozent abgetragen werden. Die Abtragung ist im Finanzplan vorzusehen und im Budget auszuweisen.
 
-3
+<sup>3</sup> Der Selbstfinanzierungsgrad der Nettoinvestitionen muss im Budget mindestens 100 Prozent betragen, wenn der Nettoverschuldungsquotient mehr als 250 Prozent beträgt.
 
-611.100
-Art. 7
+###### Art. 7 Finanzierungstransparenz
 
-Kanton Schaffhausen
-Finanzierungstransparenz
+<sup>1</sup> Bei allen Vorlagen und Anträgen sind die Finanzierung der damit verbundenen Ausgaben auszuweisen und die wesentlichen Auswirkungen auf den Finanzplan aufzuzeigen.
 
-Bei allen Vorlagen und Anträgen sind die Finanzierung der damit verbundenen Ausgaben auszuweisen und die wesentlichen Auswirkungen auf den
-Finanzplan aufzuzeigen.
-1
+# 3 Finanzplan, Budget und Jahresrechnung
 
-3 Finanzplan, Budget und Jahresrechnung
-3.1 Finanzplan
-Art. 8
+## 3.1 Finanzplan
 
-Finanzplan
+###### Art. 8 Finanzplan
 
-Der Regierungsrat bzw. der Gemeinderat erstellt jährlich einen Finanzplan
-mit einem Planungshorizont von mindestens vier Jahren und unterbreitet ihn
-zusammen mit dem Budget dem Kantonsrat bzw. der Gemeindeversammlung oder dem Einwohnerrat zur Kenntnisnahme.
-1
+<sup>1</sup> Der Regierungsrat bzw. der Gemeinderat erstellt jährlich einen Finanzplan mit einem Planungshorizont von mindestens vier Jahren und unterbreitet ihn zusammen mit dem Budget dem Kantonsrat bzw. der Gemeindeversammlung oder dem Einwohnerrat zur Kenntnisnahme.
 
-2
+<sup>2</sup> Der Finanzplan enthält:
 
-Der Finanzplan enthält:
+- a) den Planaufwand und ‑ertrag
+- b) die Planinvestitionsausgaben und ‑einnahmen
+- c) den Plangeldfluss
+- d) die Schätzung des Finanzierungsbedarfs
+- e) die finanzpolitischen Zielgrössen und die Entwicklung der Finanzkennzahlen
 
-a)
-b)
-c)
-d)
-e)
+## 3.2 Budget
 
-den Planaufwand und -ertrag
-die Planinvestitionsausgaben und -einnahmen
-den Plangeldfluss
-die Schätzung des Finanzierungsbedarfs
-die finanzpolitischen Zielgrössen und die Entwicklung der Finanzkennzahlen
+###### Art. 9 Budget
 
-3.2 Budget
-Art. 9
+<sup>1</sup> Der Regierungsrat bzw. der Gemeinderat erstellt jährlich das Budget für das Folgejahr und legt es dem Kantonsrat bzw. der Gemeindeversammlung oder dem Einwohnerrat zur Genehmigung vor.
 
-Budget
+<sup>2</sup> Das Budget enthält:
 
-Der Regierungsrat bzw. der Gemeinderat erstellt jährlich das Budget für
-das Folgejahr und legt es dem Kantonsrat bzw. der Gemeindeversammlung
-oder dem Einwohnerrat zur Genehmigung vor.
-1
+- a) die vorgeschlagene Erfolgs- und Investitionsrechnung
+- b) Informationen zur Finanzierung sowie über die Verwendung der noch laufenden Verpflichtungskredite
+- c) Begründungen zu den wesentlichen Veränderungen
 
-2
+<sup>3</sup> Der Kontenplan (Artengliederung) des Budgets richtet sich nach dem vom Regierungsrat bezeichneten Rechnungslegungsmodell. Zudem ist die funktionale Gliederung oder die institutionelle Gliederung zu erstellen. Wird das Budget nach der institutionellen Gliederung eingeteilt, ist statistisch zusätzlich der Ausweis der funktionalen Gliederung zu erstellen.
 
-Das Budget enthält:
+<sup>4</sup> Der Kantonsrat bzw. die Gemeindeversammlung oder der Einwohnerrat legt das Budget jeweils bis zum 31. Dezember des Vorjahres fest. Liegt am 1. Januar noch kein rechtskräftiges Budget vor, ist der Regierungsrat bzw. der Gemeinderat ermächtigt, lediglich die für die ordentliche Staatstätigkeit unabdingbaren Ausgaben zu tätigen.
 
-a)
-b)
-c)
+## 3.3 Jahresrechnung
 
-4
+###### Art. 10 Jahresrechnung
 
-die vorgeschlagene Erfolgs- und Investitionsrechnung
-Informationen zur Finanzierung sowie über die Verwendung der noch
-laufenden Verpflichtungskredite
-Begründungen zu den wesentlichen Veränderungen
+<sup>1</sup> Der Regierungsrat bzw. der Gemeinderat unterbreitet innert sechs Monaten nach Ende des Kalenderjahres dem Kantonsrat respektive der Gemeindeversammlung oder dem Einwohnerrat die Jahresrechnung zur Genehmigung.
 
-Kanton Schaffhausen
+<sup>2</sup> Die Jahresrechnung enthält:
 
-611.100
+- a) die Bilanz
+- b) die Erfolgsrechnung
+- c) die Investitionsrechnung
+- d) die Geldflussrechnung
+- e) den Anhang
 
-Der Kontenplan (Artengliederung) des Budgets richtet sich nach dem vom
-Regierungsrat bezeichneten Rechnungslegungsmodell. Zudem ist die funktionale Gliederung oder die institutionelle Gliederung zu erstellen. Wird das
-Budget nach der institutionellen Gliederung eingeteilt, ist statistisch zusätzlich der Ausweis der funktionalen Gliederung zu erstellen.
-3
+<sup>3</sup> Die Bilanz, die Erfolgsrechnung und die Investitionsrechnung gliedern sich nach dem Kontenrahmen des vom Regierungsrat bezeichneten Rechnungslegungsmodells.
 
-Der Kantonsrat bzw. die Gemeindeversammlung oder der Einwohnerrat
-legt das Budget jeweils bis zum 31. Dezember des Vorjahres fest. Liegt am
-1. Januar noch kein rechtskräftiges Budget vor, ist der Regierungsrat bzw.
-der Gemeinderat ermächtigt, lediglich die für die ordentliche Staatstätigkeit
-unabdingbaren Ausgaben zu tätigen.
-4
+<sup>4</sup> Dem Kantonsrat bzw. der Gemeindeversammlung oder dem Einwohnerrat sind zum Vergleich auch die Zahlen der Bilanz, der Erfolgsrechnung und der Investitionsrechnung des Vorjahres und des Budgets aufzuzeigen.
 
-3.3 Jahresrechnung
-Art. 10
+<sup>5</sup> Der Prüfbericht der Revisionsstelle ist beizulegen.
 
-Jahresrechnung
+###### Art. 11 Bilanz
 
-Der Regierungsrat bzw. der Gemeinderat unterbreitet innert sechs Monaten nach Ende des Kalenderjahres dem Kantonsrat respektive der Gemeindeversammlung oder dem Einwohnerrat die Jahresrechnung zur Genehmigung.
-1
+<sup>1</sup> In der Bilanz werden einander die Aktiven und die Passiven gegenübergestellt.
 
-2
+<sup>2</sup> Die Aktiven werden in Finanz- und Verwaltungsvermögen gegliedert.
 
-Die Jahresrechnung enthält:
+<sup>3</sup> Die Passiven sind in Fremdkapital und Eigenkapital gegliedert.
 
-a)
-b)
-c)
-d)
-e)
+###### Art. 12 Erfolgsrechnung
 
-die Bilanz
-die Erfolgsrechnung
-die Investitionsrechnung
-die Geldflussrechnung
-den Anhang
+<sup>1</sup> Die Erfolgsrechnung umfasst die Verminderungen (Aufwände) und die Vermehrungen (Erträge) einer Rechnungsperiode.
 
-Die Bilanz, die Erfolgsrechnung und die Investitionsrechnung gliedern sich
-nach dem Kontenrahmen des vom Regierungsrat bezeichneten Rechnungslegungsmodells.
-3
+<sup>2</sup> Sie weist auf der ersten Stufe das operative und auf der zweiten Stufe das ausserordentliche Ergebnis je mit dem Aufwand- bzw. Ertragsüberschuss auf, ferner das Gesamtergebnis.
 
-Dem Kantonsrat bzw. der Gemeindeversammlung oder dem Einwohnerrat
-sind zum Vergleich auch die Zahlen der Bilanz, der Erfolgsrechnung und der
-Investitionsrechnung des Vorjahres und des Budgets aufzuzeigen.
-4
+<sup>3</sup> Aufwand und Ertrag gelten als ausserordentlich, wenn mit ihnen nicht gerechnet werden konnte und sie sich der Einflussnahme und Kontrolle entziehen oder sie nicht zum operativen Bereich gehören. Als ausserordentlicher Aufwand respektive ausserordentlicher Ertrag gelten auch zusätzliche Abschreibungen, Abschreibungen auf dem Bilanzfehlbetrag sowie Einlagen in und die Entnahmen aus dem Eigenkapital.
 
-5
+###### Art. 12a \* Finanzpolitische Reserve
 
-Der Prüfbericht der Revisionsstelle ist beizulegen.
+<sup>1</sup> Finanzpolitische Reserven sind ein separat ausgewiesener Bestandteil des Eigenkapitals.
 
-Art. 11
+<sup>2</sup> Eine finanzpolitische Reserve kann gebildet werden:
 
-Bilanz
+- a) zum Ausgleich von sich auf die Kantons- bzw. Gemeindefinanzen auswirkenden Umständen, welche der Kanton bzw. die Gemeinde nicht direkt beeinflussen kann
+- b) zur Vorfinanzierung von Investitionen, für die ein Ausgabenbeschluss der gemäss der Kantonsverfassung bzw. Gemeindeordnung zuständigen Behörde vorliegt
+- c) zur Vorfinanzierung von Investitionen, für die ein Grundsatzbeschluss oder ein Projektierungskredit der gemäss der Kantonsverfassung bzw. Gemeindeordnung zuständigen Behörde vorliegt
 
-In der Bilanz werden einander die Aktiven und die Passiven gegenübergestellt.
-1
+<sup>3</sup> Der Kantonsrat bzw. die Gemeindeversammlung oder der Einwohnerrat beschliessen die Bildung einer finanzpolitischen Reserve, indem sie deren Zweck und Zeitraum festlegen.
 
-2
+<sup>4</sup> Der Kantonsrat bzw. die Gemeindeversammlung oder der Einwohnerrat entscheiden mit der Genehmigung der Jahresrechnung über Einlagen in und Entnahmen aus finanzpolitischen Reserven. Einlagen werden im ausserordentlichen Aufwand, Entnahmen im ausserordentlichen Ertrag verbucht. Einlagen dürfen nicht zu einem negativen Jahresergebnis führen.
 
-Die Aktiven werden in Finanz- und Verwaltungsvermögen gegliedert.
-5
+<sup>5</sup> Entnahmen aus einer finanzpolitischen Reserve dürfen budgetiert werden, sofern die Reserve genügend geäufnet ist.
 
-611.100
-3
+<sup>6</sup> Der Kantonsrat bzw. die Gemeindeversammlung oder der Einwohnerrat beschliessen die Auflösung einer finanzpolitischen Reserve spätestens am Ende des genehmigten Zeitraums. Der aufzulösende Betrag wird im ausserordentlichen Ertrag verbucht und ist wieder frei verwendbar. Die vorzeitige Auflösung ist jederzeit zulässig. \*
 
-Kanton Schaffhausen
+###### Art. 13 Investitionsrechnung
 
-Die Passiven sind in Fremdkapital und Eigenkapital gegliedert.
+<sup>1</sup> Die Investitionsrechnung umfasst die Investitionsausgaben für Verwaltungsvermögen mit mehrjähriger Nutzungsdauer, die aktiviert werden, und stellt diese den Investitionseinnahmen gegenüber.
 
-Art. 12
+<sup>2</sup> Aktiviert werden beim Kanton Nettoinvestitionen, die Fr. 200'000.00 überschreiten. Für die Gemeinden legt die Gemeindeversammlung bzw. der Einwohnerrat die Aktivierungsgrenze fest. Diese darf Fr. 25'000.00 nicht unterschreiten.
 
-Erfolgsrechnung
+<sup>3</sup> Investitionsausgaben und Investitionseinnahmen gelten als ausserordentlich, wenn mit ihnen nicht gerechnet werden konnte und sie sich der Einflussnahme und Kontrolle entziehen oder sie nicht zum operativen Bereich gehören.
 
-Die Erfolgsrechnung umfasst die Verminderungen (Aufwände) und die Vermehrungen (Erträge) einer Rechnungsperiode.
-1
+###### Art. 14 Geldflussrechnung
 
-Sie weist auf der ersten Stufe das operative und auf der zweiten Stufe das
-ausserordentliche Ergebnis je mit dem Aufwand- bzw. Ertragsüberschuss
-auf, ferner das Gesamtergebnis.
-2
+<sup>1</sup> Die Geldflussrechnung gibt Auskunft über die Herkunft und Verwendung der Liquidität.
 
-Aufwand und Ertrag gelten als ausserordentlich, wenn mit ihnen nicht gerechnet werden konnte und sie sich der Einflussnahme und Kontrolle entziehen oder sie nicht zum operativen Bereich gehören. Als ausserordentlicher
-Aufwand respektive ausserordentlicher Ertrag gelten auch zusätzliche
-Abschreibungen, Abschreibungen auf dem Bilanzfehlbetrag sowie Einlagen
-in und die Entnahmen aus dem Eigenkapital.
-3
+<sup>2</sup> Sie stellt den Geldfluss aus betrieblicher Tätigkeit (Erfolgsrechnung), den Geldfluss aus Investitions- und Anlagetätigkeit (Investitionsrechnung) und den Geldfluss aus Finanzierungstätigkeit gestuft dar.
 
-Art. 12a * Finanzpolitische Reserve
-Finanzpolitische Reserven sind ein separat ausgewiesener Bestandteil des
-Eigenkapitals.
-1
+###### Art. 15 Anhang
 
-2
+<sup>1</sup> Der Anhang der Jahresrechnung:
 
-Eine finanzpolitische Reserve kann gebildet werden:
+- a) nennt die Grundlagen der Rechnungslegung und begründeten Abweichungen von dem vom Regierungsrat bezeichneten Rechnungslegungsmodell
+- b) fasst die Rechnungslegungsgrundsätze einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze zusammen
+- c) zeigt die Ursachen der Veränderungen im Eigenkapital auf (Eigenkapitalnachweis)
+- d) orientiert über den Bestand und Veränderungen der Rückstellungen (Rückstellungsspiegel)
+- e) führt die Organisationen auf, an denen der Kanton bzw. die Gemeinde kapitalmässig oder anders massgeblich beteiligt ist (Beteiligungsspiegel)
+- f) führt die Tatbestände auf, aus denen sich in Zukunft wesentliche Verpflichtungen des Kantons bzw. der Gemeinde ergeben können (Gewährleistungsspiegel)
+- g) informiert über Bestand und Veränderungen der Anlagen im Verwaltungs- und Finanzvermögen (Anlagespiegel)
+- h) enthält zusätzliche Angaben, die für die Beurteilung der Vermögens- und Ertragslage, der Verpflichtungen und der finanziellen Risiken von Bedeutung sind
 
-a)
-b)
-c)
+# 4 Ausgaben, Kreditarten und Spezialfinanzierungen
 
-zum Ausgleich von sich auf die Kantons- bzw. Gemeindefinanzen
-auswirkenden Umständen, welche der Kanton bzw. die Gemeinde
-nicht direkt beeinflussen kann
-zur Vorfinanzierung von Investitionen, für die ein Ausgabenbeschluss
-der gemäss der Kantonsverfassung bzw. Gemeindeordnung zuständigen Behörde vorliegt
-zur Vorfinanzierung von Investitionen, für die ein Grundsatzbeschluss
-oder ein Projektierungskredit der gemäss der Kantonsverfassung
-bzw. Gemeindeordnung zuständigen Behörde vorliegt
+## 4.1 Ausgaben
 
-Der Kantonsrat bzw. die Gemeindeversammlung oder der Einwohnerrat
-beschliessen die Bildung einer finanzpolitischen Reserve, indem sie deren
-Zweck und Zeitraum festlegen.
-3
+###### Art. 16 Gebundene und neue Ausgaben
 
-Der Kantonsrat bzw. die Gemeindeversammlung oder der Einwohnerrat
-entscheiden mit der Genehmigung der Jahresrechnung über Einlagen in und
-Entnahmen aus finanzpolitischen Reserven. Einlagen werden im ausserordentlichen Aufwand, Entnahmen im ausserordentlichen Ertrag verbucht. Einlagen dürfen nicht zu einem negativen Jahresergebnis führen.
-4
+<sup>1</sup> Eine Ausgabe gilt unter Vorbehalt von Abs. 2 als gebunden, wenn:
 
-6
+- a) sie durch eine Rechtsgrundlage grundsätzlich und dem Umfang nach vorgeschrieben ist
+- b) sie zur Erfüllung der gesetzlich vorgesehenen Verwaltungsaufgaben unbedingt erforderlich ist
+- c) anzunehmen ist, mit der Rechtsgrundlage seien auch die sich daraus ergebenden Aufwände gebilligt worden
+- d) sie der Werterhaltung oder dem zeitgemässen Unterhalt von Sachanlagen dient, ohne deren Zweck zu verändern
+- e) sie für den Ersatz bestehender, nicht mehr den Anforderungen genügenden Sachanlagen erforderlich ist
 
-Kanton Schaffhausen
+<sup>2</sup> Eine Ausgabe gilt als neu, wenn hinsichtlich ihrer Höhe, des Zeitpunkts ihrer Vornahme oder anderer wesentlicher Umstände eine verhältnismässig grosse Handlungsfreiheit besteht.
 
-611.100
+###### Art. 17 Ausgabenvoraussetzungen
 
-Entnahmen aus einer finanzpolitischen Reserve dürfen budgetiert werden,
-sofern die Reserve genügend geäufnet ist.
-5
+<sup>1</sup> Jede Ausgabe bedarf:
 
-Der Kantonsrat bzw. die Gemeindeversammlung oder der Einwohnerrat
-beschliessen die Auflösung einer finanzpolitischen Reserve spätestens am
-Ende des genehmigten Zeitraums. Der aufzulösende Betrag wird im ausserordentlichen Ertrag verbucht und ist wieder frei verwendbar. Die vorzeitige
-Auflösung ist jederzeit zulässig. *
-6
+- a) einer Rechtsgrundlage gemäss Art. 4 Abs. 2 lit. a
+- b) eines Ausgabenbeschlusses der gemäss der Kantonsverfassung bzw. Gemeindeordnung zuständigen Behörde
+- c) eines Budgetkredits, eines Nachtragskredites oder eines Exekutivkredits
 
-Art. 13
+<sup>2</sup> Der Regierungsrat bzw. der Gemeinderat kann seine Ausgabenbefugnis an die Verwaltungseinheiten delegieren.
 
-Investitionsrechnung
+## 4.2 Kreditarten
 
-Die Investitionsrechnung umfasst die Investitionsausgaben für Verwaltungsvermögen mit mehrjähriger Nutzungsdauer, die aktiviert werden, und
-stellt diese den Investitionseinnahmen gegenüber.
-1
+###### Art. 18 Kredit
 
-Aktiviert werden beim Kanton Nettoinvestitionen, die Fr. 200'000.00 überschreiten. Für die Gemeinden legt die Gemeindeversammlung bzw. der Einwohnerrat die Aktivierungsgrenze fest. Diese darf Fr. 25'000.00 nicht unterschreiten.
-2
+<sup>1</sup> Ein Kredit gibt die Ermächtigung, für einen bestimmten Zweck bis zu einer bestimmten Höhe finanzielle Verpflichtungen einzugehen.
 
-Investitionsausgaben und Investitionseinnahmen gelten als ausserordentlich, wenn mit ihnen nicht gerechnet werden konnte und sie sich der Einflussnahme und Kontrolle entziehen oder sie nicht zum operativen Bereich
-gehören.
-3
+<sup>2</sup> Verpflichtungskredite, Zusatzkredite, Budgetkredite und Nachtragskredite sind bei der gemäss der Kantonsverfassung bzw. Gemeindeordnung zuständigen Behörde mit einem Bericht zu beantragen.
 
-Art. 14
+###### Art. 19 Verpflichtungskredit
 
-Geldflussrechnung
+<sup>1</sup> Der Verpflichtungskredit kann in Form eines Objektkredits oder eines Rahmenkredits beschlossen werden.
 
-Die Geldflussrechnung gibt Auskunft über die Herkunft und Verwendung
-der Liquidität.
-1
+<sup>2</sup> Der Objektkredit gibt die Ermächtigung, für ein Einzelvorhaben bis zum bewilligten Betrag Verpflichtungen einzugehen.
 
-Sie stellt den Geldfluss aus betrieblicher Tätigkeit (Erfolgsrechnung), den
-Geldfluss aus Investitions- und Anlagetätigkeit (Investitionsrechnung) und
-den Geldfluss aus Finanzierungstätigkeit gestuft dar.
-2
+<sup>3</sup> Der Rahmenkredit gibt die Ermächtigung, für mehrere in einem Programm zusammengefasste Einzelvorhaben bis zum bewilligten Betrag Verpflichtungen einzugehen.
 
-Art. 15
-1
+<sup>4</sup> Ein Verpflichtungskredit ist grundsätzlich brutto zu beschliessen. Er kann als Saldo zwischen Ausgaben und Einnahmen beschlossen werden, wenn die Beiträge Dritter in ihrer Höhe rechtskräftig zugesichert sind oder wenn er vorbehältlich bestimmter Leistungen Dritter bewilligt wird.
 
-Anhang
+<sup>5</sup> Die Kreditsumme kann eine Preisstandklausel und eine quantifizierte Kostenungenauigkeit enthalten.
 
-Der Anhang der Jahresrechnung:
+###### Art. 20 Verpflichtungskreditkontrolle
 
-a)
-b)
-c)
+<sup>1</sup> Der jährliche Mittelbedarf aus den Verpflichtungskrediten ist als Aufwand oder Investitionsausgabe deklaratorisch in das jeweilige Budget einzustellen.
 
-nennt die Grundlagen der Rechnungslegung und begründeten Abweichungen von dem vom Regierungsrat bezeichneten Rechnungslegungsmodell
-fasst die Rechnungslegungsgrundsätze einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze zusammen
-zeigt die Ursachen der Veränderungen im Eigenkapital auf (Eigenkapitalnachweis)
-7
+<sup>2</sup> Jede Verwaltungseinheit, die über Verpflichtungskredite verfügt, führt Kontrollen über die eingegangenen Verpflichtungen, die Beanspruchung der Kredite, die erfolgten Zahlungen sowie die Aufteilung von Rahmenkrediten in die Einzelvorhaben.
 
-611.100
-d)
-e)
-f)
-g)
-h)
+<sup>3</sup> Bis zur Vollendung des Einzelvorhabens oder Programms ist in der Jahresrechnung und im Budget Rechenschaft über den noch nicht benötigten Anteil des Verpflichtungskredits abzulegen.
 
-Kanton Schaffhausen
+<sup>4</sup> Ein Verpflichtungskredit verfällt und muss dem zuständigen Organ zur Abrechnung unterbreitet werden, wenn die Zeitdauer, für die er bewilligt wurde, abgelaufen ist, der Zweck erreicht ist oder das Vorhaben aufgegeben wird.
 
-orientiert über den Bestand und Veränderungen der Rückstellungen
-(Rückstellungsspiegel)
-führt die Organisationen auf, an denen der Kanton bzw. die Gemeinde kapitalmässig oder anders massgeblich beteiligt ist (Beteiligungsspiegel)
-führt die Tatbestände auf, aus denen sich in Zukunft wesentliche Verpflichtungen des Kantons bzw. der Gemeinde ergeben können (Gewährleistungsspiegel)
-informiert über Bestand und Veränderungen der Anlagen im Verwaltungs- und Finanzvermögen (Anlagespiegel)
-enthält zusätzliche Angaben, die für die Beurteilung der Vermögensund Ertragslage, der Verpflichtungen und der finanziellen Risiken von
-Bedeutung sind
+###### Art. 21 Zusatzkredit
 
-4 Ausgaben, Kreditarten und Spezialfinanzierungen
-4.1 Ausgaben
-Art. 16
-1
+<sup>1</sup> Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewilligte Verpflichtungskredit überschritten wird, ist vor dem Eingehen neuer Verpflichtungen ohne Verzug ein Zusatzkredit einzuholen. Vorbehalten bleiben die Bestimmungen über den Exekutivkredit.
 
-Gebundene und neue Ausgaben
+<sup>2</sup> Die Zuständigkeit für die Genehmigung des Zusatzkredits richtet sich nach der Höhe der Überschreitung.
 
-Eine Ausgabe gilt unter Vorbehalt von Abs. 2 als gebunden, wenn:
+###### Art. 22 Budgetkredit
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Mit der Genehmigung des Budgets wird der Regierungsrat bzw. der Gemeinderat ermächtigt, die Jahresrechnung für den angegebenen Zweck bis zum festgelegten Betrag zu belasten.
 
-sie durch eine Rechtsgrundlage grundsätzlich und dem Umfang nach
-vorgeschrieben ist
-sie zur Erfüllung der gesetzlich vorgesehenen Verwaltungsaufgaben
-unbedingt erforderlich ist
-anzunehmen ist, mit der Rechtsgrundlage seien auch die sich daraus
-ergebenden Aufwände gebilligt worden
-sie der Werterhaltung oder dem zeitgemässen Unterhalt von Sachanlagen dient, ohne deren Zweck zu verändern
-sie für den Ersatz bestehender, nicht mehr den Anforderungen genügenden Sachanlagen erforderlich ist
+<sup>2</sup> Werden vorhersehbare Ausgaben, für die bei der Beschlussfassung über das Budget die Rechtsgrundlage fehlt oder der Verpflichtungskredit noch aussteht, ins Budget aufgenommen, bleiben diese gesperrt, bis die Rechtsgrundlage in Kraft tritt und der Verpflichtungskredit bewilligt ist.
 
-Eine Ausgabe gilt als neu, wenn hinsichtlich ihrer Höhe, des Zeitpunkts ihrer Vornahme oder anderer wesentlicher Umstände eine verhältnismässig
-grosse Handlungsfreiheit besteht.
-2
+<sup>3</sup> Nicht beanspruchte Budgetkredite verfallen am Ende des Budgetjahres.
 
-8
+###### Art. 23 Nachtragskredit
 
-Kanton Schaffhausen
-Art. 17
-1
+<sup>1</sup> Reicht ein Budgetkredit nicht aus, um die vorgesehenen Aufgaben zu erfüllen, muss vor dem Eingehen neuer Verpflichtungen ein Nachtragskredit eingeholt werden. Vorbehalten bleiben die Bestimmungen über den Exekutivkredit.
 
-611.100
+###### Art. 24 Exekutivkredit (Kreditüberschreitung)
 
-Ausgabenvoraussetzungen
+<sup>1</sup> Der Regierungsrat bzw. der Gemeinderat kann Ausgaben, für die im Budget kein oder kein ausreichender Kredit bewilligt ist, beschliessen:
 
-Jede Ausgabe bedarf:
+- a) wenn es sich um gebundene Ausgaben handelt
+- b) wenn es eine Ausgabe ist, die der Regierungsrat bzw. der Gemeinderat in eigener Kompetenz beschliessen kann
+- c) wenn durch den Aufschub der Ausgabe bis zur Kreditgenehmigung nachteilige Folgen für den Kanton bzw. die Gemeinde zu erwarten sind oder
+- d) wenn den Ausgaben im gleichen Rechnungsjahr entsprechende sachbezogene Einnahmen gegenüberstehen
 
-a)
-b)
-c)
+<sup>2</sup> Der Regierungsrat bzw. der Gemeinderat legt in der Jahresrechnung die Exekutivkredite offen.
 
-einer Rechtsgrundlage gemäss Art. 4 Abs. 2 lit. a
-eines Ausgabenbeschlusses der gemäss der Kantonsverfassung
-bzw. Gemeindeordnung zuständigen Behörde
-eines Budgetkredits, eines Nachtragskredites oder eines Exekutivkredits
+## 4.3 Spezialfinanzierungen
 
-Der Regierungsrat bzw. der Gemeinderat kann seine Ausgabenbefugnis an
-die Verwaltungseinheiten delegieren.
-2
+###### Art. 25 Spezialfinanzierungen
 
-4.2 Kreditarten
-Art. 18
+<sup>1</sup> Spezialfinanzierungen sind gesetzlich zweckgebundene Mittel, die zur Erfüllung einer bestimmten öffentlichen Aufgabe zweckgebunden werden.
 
-Kredit
+<sup>2</sup> Hauptsteuern dürfen nicht zweckgebunden werden.
 
-Ein Kredit gibt die Ermächtigung, für einen bestimmten Zweck bis zu einer
-bestimmten Höhe finanzielle Verpflichtungen einzugehen.
-1
+<sup>3</sup> Vorschüsse an Spezialfinanzierungen sind zulässig, wenn zweckgebundene Einnahmen die Ausgaben vorübergehend nicht decken.
 
-Verpflichtungskredite, Zusatzkredite, Budgetkredite und Nachtragskredite
-sind bei der gemäss der Kantonsverfassung bzw. Gemeindeordnung zuständigen Behörde mit einem Bericht zu beantragen.
-2
+<sup>4</sup> Verpflichtungen und Vorschüsse der Spezialfinanzierungen sind zu verzinsen.
 
-Art. 19
+<sup>5</sup> Spezialfinanzierungen, deren Verwendungszweck entfällt oder nicht mehr sachgemäss verfolgt werden kann, werden vom Regierungsrat bzw. dem Gemeinderat aufgelöst.
 
-Verpflichtungskredit
+###### Art. 26 Zweckgebundene Zuwendungen
 
-Der Verpflichtungskredit kann in Form eines Objektkredits oder eines Rahmenkredits beschlossen werden.
-1
+<sup>1</sup> Schenkungen und letztwillige Zuwendungen mit bestimmter Zweckbestimmung werden gesondert verwaltet.
 
-Der Objektkredit gibt die Ermächtigung, für ein Einzelvorhaben bis zum bewilligten Betrag Verpflichtungen einzugehen.
-2
+<sup>2</sup> Entfällt deren Zweckbestimmung oder kann diese nicht mehr sachgerecht verfolgt werden, legt der Regierungsrat bzw. der Gemeinderat mit Zustimmung des für Gemeindeangelegenheiten zuständigen Departementes sie mit anderen Schenkungen oder letztwilligen Zuwendungen zusammen oder löst sie auf.
 
-Der Rahmenkredit gibt die Ermächtigung, für mehrere in einem Programm
-zusammengefasste Einzelvorhaben bis zum bewilligten Betrag Verpflichtungen einzugehen.
-3
+# 5 Rechnungslegung
 
-Ein Verpflichtungskredit ist grundsätzlich brutto zu beschliessen. Er kann
-als Saldo zwischen Ausgaben und Einnahmen beschlossen werden, wenn
-die Beiträge Dritter in ihrer Höhe rechtskräftig zugesichert sind oder wenn er
-vorbehältlich bestimmter Leistungen Dritter bewilligt wird.
-4
+## 5.1 Allgemeines
 
-Die Kreditsumme kann eine Preisstandklausel und eine quantifizierte
-Kostenungenauigkeit enthalten.
-5
+###### Art. 27 Rechnungslegung
 
-9
+<sup>1</sup> Die Rechnungslegung vermittelt ein Bild des Finanzhaushalts, welches der tatsächlichen Vermögens-, Finanz- und Ertragslage entspricht.
 
-611.100
-Art. 20
+<sup>2</sup> Sie richtet sich nach den Rechnungslegungsstandards des vom Regierungsrat bezeichneten Rechnungslegungsmodells. Abweichungen von diesen Standards sind im Anhang zur Jahresrechnung zu begründen.
 
-Kanton Schaffhausen
-Verpflichtungskreditkontrolle
+###### Art. 28 Grundsätze der Rechnungslegung
 
-Der jährliche Mittelbedarf aus den Verpflichtungskrediten ist als Aufwand
-oder Investitionsausgabe deklaratorisch in das jeweilige Budget einzustellen.
-1
+<sup>1</sup> Die Rechnungslegung folgt den Grundsätzen der Bruttodarstellung, der Periodenabgrenzung, der Fortführung, der Wesentlichkeit, der Verständlichkeit, der Zuverlässigkeit, der Vergleichbarkeit und der Stetigkeit.
 
-Jede Verwaltungseinheit, die über Verpflichtungskredite verfügt, führt
-Kontrollen über die eingegangenen Verpflichtungen, die Beanspruchung der
-Kredite, die erfolgten Zahlungen sowie die Aufteilung von Rahmenkrediten in
-die Einzelvorhaben.
-2
+## 5.2 Bilanzierung und Bewertung
 
-Bis zur Vollendung des Einzelvorhabens oder Programms ist in der Jahresrechnung und im Budget Rechenschaft über den noch nicht benötigten Anteil des Verpflichtungskredits abzulegen.
-3
+###### Art. 29 Bilanzierungsgrundsätze
 
-Ein Verpflichtungskredit verfällt und muss dem zuständigen Organ zur Abrechnung unterbreitet werden, wenn die Zeitdauer, für die er bewilligt wurde,
-abgelaufen ist, der Zweck erreicht ist oder das Vorhaben aufgegeben wird.
-4
+<sup>1</sup> Vermögenswerte im Finanzvermögen sind zu bilanzieren, wenn sie einen künftigen wirtschaftlichen Nutzen erbringen und ihr Wert verlässlich ermittelt werden kann.
 
-Art. 21
+<sup>2</sup> Vermögenswerte im Verwaltungsvermögen sind zu bilanzieren, wenn sie zukünftige Vermögenszuflüsse bewirken oder einen mehrjährigen öffentlichen Nutzen aufweisen und ihr Wert verlässlich ermittelt werden kann.
 
-Zusatzkredit
+<sup>3</sup> Verpflichtungen werden bilanziert, wenn ihre Erfüllung voraussichtlich zu einem Mittelabfluss führen wird und ihr Wert verlässlich ermittelt werden kann.
 
-Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewilligte Verpflichtungskredit überschritten wird, ist vor dem Eingehen neuer
-Verpflichtungen ohne Verzug ein Zusatzkredit einzuholen. Vorbehalten bleiben die Bestimmungen über den Exekutivkredit.
-1
+<sup>4</sup> Rückstellungen werden gebildet für bestehende Verpflichtungen, bei denen der Zeitpunkt der Erfüllung oder die Höhe des künftigen Mittelabflusses mit Unsicherheiten behaftet ist.
 
-Die Zuständigkeit für die Genehmigung des Zusatzkredits richtet sich nach
-der Höhe der Überschreitung.
-2
+<sup>5</sup> Für Leistungen an den Ressourcenausgleich des NFA, die auf Basis des Rechnungsjahrs (Bemessungsjahr des Ressourcenpotential) zu entrichten sind, sind Rückstellungen bis in maximal prognostizierter Höhe zu bilden. \*
 
-Art. 22
+###### Art. 30 Bewertung des Fremdkapitals und des Finanzvermögens
 
-Budgetkredit
+<sup>1</sup> Das Fremdkapital und das Finanzvermögen werden unter Vorbehalt von Abs. 2 zum Nominalwert bewertet.
 
-Mit der Genehmigung des Budgets wird der Regierungsrat bzw. der
-Gemeinderat ermächtigt, die Jahresrechnung für den angegebenen Zweck
-bis zum festgelegten Betrag zu belasten.
-1
+<sup>2</sup> Anlagen im Finanzvermögen werden bei erstmaliger Bilanzierung zu Anschaffungskosten bewertet. Erfolgt der Zugang ohne Kosten, wird zum Verkehrswert im Zeitpunkt des Zugangs bewertet. Folgebewertungen erfolgen zum Verkehrswert am Bilanzierungsstichtag, wobei eine systematische Neubewertung der Finanzanlagen jährlich, der übrigen Anlagen mindestens alle zehn Jahre stattfindet.
 
-Werden vorhersehbare Ausgaben, für die bei der Beschlussfassung über
-das Budget die Rechtsgrundlage fehlt oder der Verpflichtungskredit noch
-aussteht, ins Budget aufgenommen, bleiben diese gesperrt, bis die Rechtsgrundlage in Kraft tritt und der Verpflichtungskredit bewilligt ist.
-2
+<sup>3</sup> Ist bei einer Position des Finanzvermögens eine dauerhafte Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-3
+###### Art. 31 Bewertung und Abschreibung des Verwaltungsvermögens
 
-10
+<sup>1</sup> Anlagen im Verwaltungsvermögen werden zu Anschaffungs- bzw. Herstellkosten bilanziert. Entstehen keine Kosten bzw. wurde kein Preis bezahlt, wird der Verkehrswert als Anschaffungskosten bilanziert.
 
-Nicht beanspruchte Budgetkredite verfallen am Ende des Budgetjahres.
+<sup>2</sup> Anlagen des Verwaltungsvermögens, die einem Wertverzehr unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer abgeschrieben. Der Regierungsrat legt die Abschreibungssätze nach Anlagekategorien fest.
 
-Kanton Schaffhausen
-Art. 23
+<sup>3</sup> Ist bei einer Position des Verwaltungsvermögens eine dauerhafte Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-611.100
+## 5.3 Konsolidierung
 
-Nachtragskredit
+###### Art. 32 Konsolidierungskreis
 
-Reicht ein Budgetkredit nicht aus, um die vorgesehenen Aufgaben zu erfüllen, muss vor dem Eingehen neuer Verpflichtungen ein Nachtragskredit eingeholt werden. Vorbehalten bleiben die Bestimmungen über den Exekutivkredit.
-1
+<sup>1</sup> Die konsolidierte Rechnung umfasst die Institutionen nach Art. 1.
 
-Art. 24
+<sup>2</sup> Von der Konsolidierungspflicht ausgenommen und im Beteiligungs- und Gewährleistungsspiegel im Anhang der Rechnung aufgeführt werden: \*
 
-Exekutivkredit (Kreditüberschreitung)
+- a) selbständige Verwaltungsorganisationen des öffentlichen Rechts mit abweichenden gesetzlichen Bestimmungen zur Rechnungslegung
+- b) weitere Organisationen, welche gestützt auf nationales, interkantonales oder kantonales Gesetzesrecht von der Konsolidierungspflicht ausgenommen werden
+- c) weitere Organisationen, bei denen der Kanton bzw. die Gemeinde:
+  -  Träger ist
+  -  in massgeblicher Weise beteiligt ist
+  -  in massgeblicher Weise Betriebsbeiträge leistet oder
+  -  massgeblichen Einfluss ausüben kann
 
-Der Regierungsrat bzw. der Gemeinderat kann Ausgaben, für die im Budget kein oder kein ausreichender Kredit bewilligt ist, beschliessen:
-1
+###### Art. 33 Konsolidierte Rechnung
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Die Rechnungen der Institutionen nach Art. 1 werden nach der Methode der Vollkonsolidierung oder nach dem anteiligen Eigenkapitalwert bzw. dem anteiligen Periodenerfolg in die Jahresrechnung integriert.
 
-wenn es sich um gebundene Ausgaben handelt
-wenn es eine Ausgabe ist, die der Regierungsrat bzw. der Gemeinderat in eigener Kompetenz beschliessen kann
-wenn durch den Aufschub der Ausgabe bis zur Kreditgenehmigung
-nachteilige Folgen für den Kanton bzw. die Gemeinde zu erwarten
-sind oder
-wenn den Ausgaben im gleichen Rechnungsjahr entsprechende
-sachbezogene Einnahmen gegenüberstehen
+# 6 Rechnungs- und Verwaltungsführung
 
-Der Regierungsrat bzw. der Gemeinderat legt in der Jahresrechnung die
-Exekutivkredite offen.
-2
+###### Art. 34 Grundsätze der Buchführung
 
-4.3 Spezialfinanzierungen
-Art. 25
+<sup>1</sup> Die Buchhaltung erfasst chronologisch und systematisch die Geschäftsvorfälle gegen aussen sowie die internen Verrechnungen.
 
-Spezialfinanzierungen
+<sup>2</sup> Die Buchführung richtet sich nach den Grundsätzen der Vollständigkeit, der Richtigkeit, der Rechtzeitigkeit und der Nachprüfbarkeit.
 
-Spezialfinanzierungen sind gesetzlich zweckgebundene Mittel, die zur Erfüllung einer bestimmten öffentlichen Aufgabe zweckgebunden werden.
-1
+###### Art. 35 Zahlungsaufschub und Forderungsverzicht
 
-2
+<sup>1</sup> Liegen besondere Verhältnisse vor, können Ratenzahlungen bewilligt oder Forderungen vorübergehend gestundet werden. Es können Zinsen verlangt werden.
 
-Hauptsteuern dürfen nicht zweckgebunden werden.
+<sup>2</sup> Auf die Geltendmachung von Forderungen und die Schuldbetreibung darf nur verzichtet werden, wenn anzunehmen ist, dass die Schuldbetreibung erfolglos sein wird oder der Aufwand beziehungsweise das Prozessrisiko zur ausstehenden Summe in einem offensichtlichen Missverhältnis steht. Vorbehalten bleiben abweichende Bestimmungen in der Spezialgesetzgebung.
 
-Vorschüsse an Spezialfinanzierungen sind zulässig, wenn zweckgebundene Einnahmen die Ausgaben vorübergehend nicht decken.
-3
+###### Art. 36 Aufbewahrung der Belege
 
-Verpflichtungen und Vorschüsse der Spezialfinanzierungen sind zu verzinsen.
-4
+<sup>1</sup> Unter Vorbehalt spezifischer Vorschriften in der Spezialgesetzgebung werden die Belege zusammen mit der Buchhaltung während 10 Jahren aufbewahrt.
 
-Spezialfinanzierungen, deren Verwendungszweck entfällt oder nicht mehr
-sachgemäss verfolgt werden kann, werden vom Regierungsrat bzw. dem
-Gemeinderat aufgelöst.
-5
+###### Art. 37 Kosten- und Leistungsrechnungen
 
-11
+<sup>1</sup> Der Regierungsrat bzw. der Gemeinderat legt fest, welche Verwaltungseinheiten eine auf ihre Bedürfnisse ausgerichtete Kosten- und Leistungsrechnung führen.
 
-611.100
-Art. 26
+###### Art. 38 Interne Verrechnungen
 
-Kanton Schaffhausen
-Zweckgebundene Zuwendungen
+<sup>1</sup> Interne Verrechnungen sind Gutschriften und Belastungen zwischen Verwaltungseinheiten des Kantons oder zwischen Verwaltungseinheiten einer Gemeinde.
 
-Schenkungen und letztwillige Zuwendungen mit bestimmter Zweckbestimmung werden gesondert verwaltet.
-1
+<sup>2</sup> Sie sind vorzunehmen, soweit sie für die Aufwand- und Ertragsermittlung oder für die wirtschaftliche Leistungserfüllung und die Kostentransparenz wesentlich sind.
 
-Entfällt deren Zweckbestimmung oder kann diese nicht mehr sachgerecht
-verfolgt werden, legt der Regierungsrat bzw. der Gemeinderat mit Zustimmung des für Gemeindeangelegenheiten zuständigen Departementes sie
-mit anderen Schenkungen oder letztwilligen Zuwendungen zusammen oder
-löst sie auf.
-2
+###### Art. 39 Internes Kontrollsystem
 
-5 Rechnungslegung
-5.1 Allgemeines
-Art. 27
+<sup>1</sup> Das interne Kontrollsystem umfasst regulatorische, organisatorische und technische Massnahmen, um das Vermögen zu schützen, die zweckmässige Verwendung der Mittel sicherzustellen, Fehler und Unregelmässigkeiten bei der Rechnungsführung zu verhindern oder aufzudecken sowie die Ordnungsmässigkeit der Rechnungslegung und die verlässliche Berichterstattung zu gewährleisten.
 
-Rechnungslegung
+<sup>2</sup> Der Regierungsrat bzw. der Gemeinderat kann nach Rücksprache mit dem für die Rechnungsprüfung zuständigen Organ ein internes Kontrollsystem einführen und Vorgaben dazu erlassen. Er berücksichtigt dabei die Risikolage und das Kosten-Nutzen-Verhältnis.
 
-Die Rechnungslegung vermittelt ein Bild des Finanzhaushalts, welches der
-tatsächlichen Vermögens-, Finanz- und Ertragslage entspricht.
-1
+# 7 Organisation und Zuständigkeiten
 
-Sie richtet sich nach den Rechnungslegungsstandards des vom Regierungsrat bezeichneten Rechnungslegungsmodells. Abweichungen von diesen Standards sind im Anhang zur Jahresrechnung zu begründen.
-2
+###### Art. 40 Regierungsrat bzw. Gemeinderat
 
-Art. 28
+<sup>1</sup> Der Regierungsrat bzw. der Gemeinderat ist zuständig für:
 
-Grundsätze der Rechnungslegung
+- a) die Zweckänderung von Verwaltungsvermögen, sofern diese keine Ausgabe zur Folge hat
+- b) die Umwandlung von nicht mehr benötigtem Verwaltungsvermögen in Finanzvermögen, sofern die Entwidmung keine Änderung der Rechtsgrundlage erfordert
+- c) die Verabschiedung des Budgets, der Verpflichtungskredite, der Nachtrags- und Zusatzkredite zuhanden des Kantonsrates bzw. der Gemeindeversammlung oder des Einwohnerrates
+- d) die Verabschiedung der Jahresrechnung zuhanden des Kantonsrates bzw. der Gemeindeversammlung oder des Einwohnerrates
+- e) den Finanzplan
+- f) die Bewilligung von Exekutivkrediten
 
-Die Rechnungslegung folgt den Grundsätzen der Bruttodarstellung, der Periodenabgrenzung, der Fortführung, der Wesentlichkeit, der Verständlichkeit,
-der Zuverlässigkeit, der Vergleichbarkeit und der Stetigkeit.
-1
+###### Art. 41 Departemente
 
-5.2 Bilanzierung und Bewertung
-Art. 29
+<sup>1</sup> Den Departementen obliegt insbesondere:
 
-Bilanzierungsgrundsätze
+- a) die wirtschaftliche und sparsame Verwendung ihrer Kredite und der ihnen anvertrauten Vermögenswerte
+- b) die Geltendmachung ihrer finanziellen Ansprüche gegenüber Dritten, soweit sie hierfür zuständig sind
+- c) die Kontrolle ihrer Kredite und die rechtzeitige Beantragung ihrer Budget-, Nachtrags- und Zusatzkredite
+- d) die Bereitstellung der für die Haushaltführung erforderlichen Unterlagen und Abrechnungen
+- e) die ordnungsgemässe Führung der Bücher und Inventare in ihrem Zuständigkeitsbereich
+- f) die Sicherstellung, dass Dienststellen nur im Rahmen bewilligter Kredite Verpflichtungen eingehen und Zahlungen leisten und die dazu notwendigen Kontrollen führen
+- g) die unverzügliche Bekanntgabe von Mängeln mit grundsätzlicher oder wesentlicher finanzieller Bedeutung beim Finanzdepartement und dem für die Revision zuständigen Organ
 
-Vermögenswerte im Finanzvermögen sind zu bilanzieren, wenn sie einen
-künftigen wirtschaftlichen Nutzen erbringen und ihr Wert verlässlich ermittelt
-werden kann.
-1
+<sup>2</sup> Auf Gemeindeebene legt der Gemeinderat die entsprechenden Zuständigkeiten fest.
 
-Vermögenswerte im Verwaltungsvermögen sind zu bilanzieren, wenn sie
-zukünftige Vermögenszuflüsse bewirken oder einen mehrjährigen öffentlichen Nutzen aufweisen und ihr Wert verlässlich ermittelt werden kann.
-2
+###### Art. 42 Finanzdepartement
 
-12
+<sup>1</sup> Das Finanzdepartement ist insbesondere zuständig für:
 
-Kanton Schaffhausen
+- a) die Organisation des Rechnungswesens
+- b) die Bewilligung an einzelne Verwaltungseinheiten zur selbständigen Buchführung
+- c) die Antragstellung für das Budget, die Jahresrechnung und den Finanzplan
+- d) den Erlass grundsätzlicher Vorgaben über die Anlage des Finanzvermögens
+- e) die Erteilung der Unterschriftsberechtigung im Zahlungsverkehr
+- f) die Stellungnahme zu allen Anträgen, die finanzielle Auswirkungen zeigen
+- g) die Geltendmachung der finanziellen Ansprüche gegenüber Dritten, soweit nicht andere Departemente dafür zuständig sind
+- h) die Anlage sowie die Verwaltung des Finanzvermögens mit Ausnahme des Immobilienbestandes, für welchen das Baudepartement zuständig ist
+- i) die Beschaffung der finanziellen Mittel
+- j) die Erstellung der Finanzstatistik
+- k) die Beratung der anderen Departemente in Finanzfragen
 
-611.100
+<sup>2</sup> Auf Gemeindeebene legt der Gemeinderat die entsprechenden Zuständigkeiten fest.
 
-Verpflichtungen werden bilanziert, wenn ihre Erfüllung voraussichtlich zu
-einem Mittelabfluss führen wird und ihr Wert verlässlich ermittelt werden
-kann.
-3
+# 8 Übergangs- und Schlussbestimmungen
 
-Rückstellungen werden gebildet für bestehende Verpflichtungen, bei denen
-der Zeitpunkt der Erfüllung oder die Höhe des künftigen Mittelabflusses mit
-Unsicherheiten behaftet ist.
-4
+###### Art. 43 Vollzug
 
-Art. 30
+<sup>1</sup> Der Regierungsrat erlässt die für den Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen. Soweit er für die Gemeinden keine Vorgaben trifft, können diese eigene Ausführungsbestimmungen erlassen.
 
-Bewertung des Fremdkapitals und des Finanzvermögens
+<sup>2</sup> Anzuwendendes Regelwerk für die Rechnungslegung ist das Harmonisierte Rechnungsmodell für die Kantone und Gemeinden (HRM2) in der jeweilig gültigen Fassung. Gesetzliche Regelungen gehen HRM2 vor. Der Regierungsrat kann in begründeten Ausnahmefällen von HRM2 abweichen, er muss die Abweichungen im Anhang zur Jahresrechnung offenlegen und begründen. \*
 
-Das Fremdkapital und das Finanzvermögen werden unter Vorbehalt von
-Abs. 2 zum Nominalwert bewertet.
-1
+<sup>3</sup> Für den Kanton erlässt das Finanzdepartement die erforderlichen Weisungen zum Finanzwesen, soweit dies nicht dem Regierungsrat zusteht, insbesondere zur fachlichen, organisatorischen und technischen Ausgestaltung der Buchführung, die den Verwaltungseinheiten übertragen ist.
 
-Anlagen im Finanzvermögen werden bei erstmaliger Bilanzierung zu Anschaffungskosten bewertet. Erfolgt der Zugang ohne Kosten, wird zum Verkehrswert im Zeitpunkt des Zugangs bewertet. Folgebewertungen erfolgen
-zum Verkehrswert am Bilanzierungsstichtag, wobei eine systematische Neubewertung der Finanzanlagen jährlich, der übrigen Anlagen mindestens alle
-zehn Jahre stattfindet.
-2
+###### Art. 44 Jahresrechnung / Bilanz
 
-Ist bei einer Position des Finanzvermögens eine dauerhafte Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
-3
+<sup>1</sup> Mit dem Inkrafttreten des Finanzhaushaltsgesetzes wird eine Neubewertung des Finanzvermögens, der Rückstellungen und der Rechnungsabgrenzungsposten vorgenommen.
 
-Art. 31
+<sup>2</sup> Aufwertungsgewinne werden in der Neubewertungsreserve des Eigenkapitals passiviert. Diese ist zweckgebunden für den Ausgleich allfälliger zukünftiger Wertberichtigungen auf Positionen des Finanzvermögens.
 
-Bewertung und Abschreibung des Verwaltungsvermögens
+<sup>3</sup> Die erste Jahresrechnung nach diesem Gesetz enthält einen Bericht über die Neubewertungen. Der Vergleich mit dem Vorjahr entfällt.
 
-Anlagen im Verwaltungsvermögen werden zu Anschaffungs- bzw. Herstellkosten bilanziert. Entstehen keine Kosten bzw. wurde kein Preis bezahlt,
-wird der Verkehrswert als Anschaffungskosten bilanziert.
-1
+###### Art. 45 Übergangsbestimmungen
 
-Anlagen des Verwaltungsvermögens, die einem Wertverzehr unterliegen,
-werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer abgeschrieben. Der Regierungsrat legt die Abschreibungssätze nach
-Anlagekategorien fest.
-2
+<sup>1</sup> Den unselbständigen Anstalten des kantonalen Rechts wird eine Übergangsfrist von fünf Jahren ab Inkraftsetzung dieses Gesetzes zur Konsolidierung gewährt, während derer sie nur im Beteiligungsspiegel aufgeführt werden müssen. Über die Verwendung eines Globalbeitrages entscheidet während der Übergangsfrist weiterhin das vereinbarungsgemäss zuständige Organ. \*
 
-Ist bei einer Position des Verwaltungsvermögens eine dauerhafte Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
-3
+<sup>2</sup> Die Gemeinden, Anstalten, Zweckverbände und weiteren Organisationen gemäss Art. 1 Abs. 3 und Abs. 4 dieses Gesetzes haben ihr Rechnungswesen innerhalb von zwei Jahren nach Inkraftsetzung dieses Gesetzes anzupassen. Bis zur Umstellung des Rechnungswesens gilt das bisherige Recht.
 
-5.3 Konsolidierung
-Art. 32
-1
+<sup>3</sup> Die Fachrevision gemäss Art. 69a des Gemeindegesetzes ist erstmals im ersten Jahr derjenigen Amtsperiode durchzuführen, welche mit bzw. nach der Anpassung gemäss Absatz 2 beginnt.
 
-Konsolidierungskreis
+###### Art. 45<sup>bis</sup> \* Übergangsbestimmung zu Art. 12a
 
-Die konsolidierte Rechnung umfasst die Institutionen nach Art. 1.
+<sup>1</sup> Für finanzpolitische Reserven und Vorfinanzierungen, die vor Inkrafttreten des neuen Rechts (Fassung gemäss Gesetz vom 31. März 2025) beschlossen wurden, gelangt mit Ausnahme der Auflösung das bisherige Recht zur Anwendung. Die genehmigten Vorgaben wie Zweck, Zeitraum, Äufnung, Entnahme dieser Reserven dürfen nicht mehr geändert werden und es dürfen keine weiteren Einlagen mehr getätigt werden. Bei Auflösung einer finanzpolitischen Reserve wird der aufzulösende Betrag im ausserordentlichen Ertrag verbucht und ist wieder frei verwendbar. \*
 
-13
+###### Art. 46 Änderung bisherigen Rechts[^1]
 
-611.100
+###### Art. 47 Aufhebung bisherigen Rechts
 
-Kanton Schaffhausen
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-Von der Konsolidierungspflicht ausgenommen und im Beteiligungs- und
-Gewährleistungsspiegel im Anhang der Rechnung aufgeführt werden: *
-2
+- a) das Gesetz über den Finanzhaushalt des Kantons und der Gemeinden (Finanzhaushaltgesetz) vom 26. Juni 1989 unter Vorbehalt des VI. Kapitels (Art. 37 bis 42a)[^2]
+- b) das Dekret über Abschreibungen auf dem Staatsvermögen (Abschreibungsdekret) vom 19. Januar 1976
+- c) der Beschluss betreffend die definitive Überführung von Dienststellen in die Wirkungsorientierte Verwaltungsführung sowie die Rückführung von Dienststellen in das konventionelle System vom 17. August 2009
 
-a)
-b)
-c)
+###### Art. 48 Inkrafttreten
 
-selbständige Verwaltungsorganisationen des öffentlichen Rechts mit
-abweichenden gesetzlichen Bestimmungen zur Rechnungslegung
-weitere Organisationen, welche gestützt auf nationales, interkantonales oder kantonales Gesetzesrecht von der Konsolidierungspflicht
-ausgenommen werden
-weitere Organisationen, bei denen der Kanton bzw. die Gemeinde:
-1.
-Träger ist
-2.
-in massgeblicher Weise beteiligt ist
-3.
-in massgeblicher Weise Betriebsbeiträge leistet oder
-4.
-massgeblichen Einfluss ausüben kann
+<sup>1</sup> Dieses Gesetz untersteht dem Referendum.
 
-Art. 33
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten[^3].
 
-Konsolidierte Rechnung
+<sup>3</sup> Das Gesetz ist im Amtsblatt[^4] zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
 
-Die Rechnungen der Institutionen nach Art. 1 werden nach der Methode
-der Vollkonsolidierung oder nach dem anteiligen Eigenkapitalwert bzw. dem
-anteiligen Periodenerfolg in die Jahresrechnung integriert.
-1
+Abl. 2017, S. 335, S. 866
 
-6 Rechnungs- und Verwaltungsführung
-Art. 34
+# Änderungstabelle - Nach Beschluss
 
-Grundsätze der Buchführung
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 20.02.2017 | 01.01.2018 | Erlass | Erstfassung | Abl. 2017, S. 335, S. 866 |
+| 02.12.2019 | 31.12.2019 | Art. 1 Abs. 2 | geändert | Abl. 2019, S. 2047, 2020, S. 475 |
+| 02.12.2019 | 31.12.2019 | Art. 32 Abs. 2 | geändert | Abl. 2019, S. 2047, 2020, S. 475 |
+| 02.12.2019 | 31.12.2019 | Art. 45 Abs. 1 | geändert | Abl. 2019, S. 2047, 2020, S. 475 |
+| 15.05.2023 | 01.01.2024 | Art. 12a | totalrevidiert | Abl. 2023, S. 902, S. 2119 |
+| 15.05.2023 | 01.01.2024 | Art. 45<sup>bis</sup> | eingefügt | Abl. 2023, S. 902, S. 2119 |
+| 31.03.2025 | 31.12.2024 | Art. 12a Abs. 6 | geändert | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
+| 31.03.2025 | 01.01.2026 | Art. 29 Abs. 5 | eingefügt | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
+| 31.03.2025 | 01.01.2026 | Art. 43 Abs. 2 | geändert | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
+| 31.03.2025 | 31.12.2024 | Art. 45<sup>bis</sup> Abs. 1 | geändert | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
+| 08.09.2025 | 01.01.2026 | Art. 1 Abs. 2 | geändert | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
+| 08.09.2025 | 01.01.2026 | Art. 1 Abs. 3 | geändert | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
+| 08.09.2025 | 01.01.2026 | Art. 1 Abs. 4 | geändert | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
+| 08.09.2025 | 01.01.2026 | Art. 1 Abs. 5 | eingefügt | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
 
-Die Buchhaltung erfasst chronologisch und systematisch die Geschäftsvorfälle gegen aussen sowie die internen Verrechnungen.
-1
+# Änderungstabelle - Nach Artikel
 
-Die Buchführung richtet sich nach den Grundsätzen der Vollständigkeit, der
-Richtigkeit, der Rechtzeitigkeit und der Nachprüfbarkeit.
-2
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.02.2017 | 01.01.2018 | Erstfassung | Abl. 2017, S. 335, S. 866 |
+| Art. 1 Abs. 2 | 02.12.2019 | 31.12.2019 | geändert | Abl. 2019, S. 2047, 2020, S. 475 |
+| Art. 1 Abs. 2 | 08.09.2025 | 01.01.2026 | geändert | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
+| Art. 1 Abs. 3 | 08.09.2025 | 01.01.2026 | geändert | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
+| Art. 1 Abs. 4 | 08.09.2025 | 01.01.2026 | geändert | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
+| Art. 1 Abs. 5 | 08.09.2025 | 01.01.2026 | eingefügt | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
+| Art. 12a | 15.05.2023 | 01.01.2024 | totalrevidiert | Abl. 2023, S. 902, S. 2119 |
+| Art. 12a Abs. 6 | 31.03.2025 | 31.12.2024 | geändert | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
+| Art. 29 Abs. 5 | 31.03.2025 | 01.01.2026 | eingefügt | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
+| Art. 32 Abs. 2 | 02.12.2019 | 31.12.2019 | geändert | Abl. 2019, S. 2047, 2020, S. 475 |
+| Art. 43 Abs. 2 | 31.03.2025 | 01.01.2026 | geändert | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
+| Art. 45 Abs. 1 | 02.12.2019 | 31.12.2019 | geändert | Abl. 2019, S. 2047, 2020, S. 475 |
+| Art. 45<sup>bis</sup> | 15.05.2023 | 01.01.2024 | eingefügt | Abl. 2023, S. 902, S. 2119 |
+| Art. 45<sup>bis</sup> Abs. 1 | 31.03.2025 | 31.12.2024 | geändert | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
 
-Art. 35
-
-Zahlungsaufschub und Forderungsverzicht
-
-Liegen besondere Verhältnisse vor, können Ratenzahlungen bewilligt oder
-Forderungen vorübergehend gestundet werden. Es können Zinsen verlangt
-werden.
-1
-
-Auf die Geltendmachung von Forderungen und die Schuldbetreibung darf
-nur verzichtet werden, wenn anzunehmen ist, dass die Schuldbetreibung erfolglos sein wird oder der Aufwand beziehungsweise das Prozessrisiko zur
-ausstehenden Summe in einem offensichtlichen Missverhältnis steht. Vorbehalten bleiben abweichende Bestimmungen in der Spezialgesetzgebung.
-2
-
-14
-
-Kanton Schaffhausen
-Art. 36
-
-611.100
-
-Aufbewahrung der Belege
-
-Unter Vorbehalt spezifischer Vorschriften in der Spezialgesetzgebung werden die Belege zusammen mit der Buchhaltung während 10 Jahren aufbewahrt.
-1
-
-Art. 37
-
-Kosten- und Leistungsrechnungen
-
-Der Regierungsrat bzw. der Gemeinderat legt fest, welche Verwaltungseinheiten eine auf ihre Bedürfnisse ausgerichtete Kosten- und Leistungsrechnung führen.
-1
-
-Art. 38
-
-Interne Verrechnungen
-
-Interne Verrechnungen sind Gutschriften und Belastungen zwischen Verwaltungseinheiten des Kantons oder zwischen Verwaltungseinheiten einer
-Gemeinde.
-1
-
-Sie sind vorzunehmen, soweit sie für die Aufwand- und Ertragsermittlung
-oder für die wirtschaftliche Leistungserfüllung und die Kostentransparenz
-wesentlich sind.
-2
-
-Art. 39
-
-Internes Kontrollsystem
-
-Das interne Kontrollsystem umfasst regulatorische, organisatorische und
-technische Massnahmen, um das Vermögen zu schützen, die zweckmässige Verwendung der Mittel sicherzustellen, Fehler und Unregelmässigkeiten
-bei der Rechnungsführung zu verhindern oder aufzudecken sowie die Ordnungsmässigkeit der Rechnungslegung und die verlässliche Berichterstattung zu gewährleisten.
-1
-
-Der Regierungsrat bzw. der Gemeinderat kann nach Rücksprache mit dem
-für die Rechnungsprüfung zuständigen Organ ein internes Kontrollsystem
-einführen und Vorgaben dazu erlassen. Er berücksichtigt dabei die Risikolage und das Kosten-Nutzen-Verhältnis.
-2
-
-15
-
-611.100
-
-Kanton Schaffhausen
-
-7 Organisation und Zuständigkeiten
-Art. 40
-1
-
-Der Regierungsrat bzw. der Gemeinderat ist zuständig für:
-
-a)
-b)
-c)
-d)
-e)
-f)
-
-die Zweckänderung von Verwaltungsvermögen, sofern diese keine
-Ausgabe zur Folge hat
-die Umwandlung von nicht mehr benötigtem Verwaltungsvermögen in
-Finanzvermögen, sofern die Entwidmung keine Änderung der
-Rechtsgrundlage erfordert
-die Verabschiedung des Budgets, der Verpflichtungskredite, der
-Nachtrags- und Zusatzkredite zuhanden des Kantonsrates bzw. der
-Gemeindeversammlung oder des Einwohnerrates
-die Verabschiedung der Jahresrechnung zuhanden des Kantonsrates
-bzw. der Gemeindeversammlung oder des Einwohnerrates
-den Finanzplan
-die Bewilligung von Exekutivkrediten
-
-Art. 41
-1
-
-Regierungsrat bzw. Gemeinderat
-
-Departemente
-
-Den Departementen obliegt insbesondere:
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-
-die wirtschaftliche und sparsame Verwendung ihrer Kredite und der
-ihnen anvertrauten Vermögenswerte
-die Geltendmachung ihrer finanziellen Ansprüche gegenüber Dritten,
-soweit sie hierfür zuständig sind
-die Kontrolle ihrer Kredite und die rechtzeitige Beantragung ihrer
-Budget-, Nachtrags- und Zusatzkredite
-die Bereitstellung der für die Haushaltführung erforderlichen Unterlagen und Abrechnungen
-die ordnungsgemässe Führung der Bücher und Inventare in ihrem
-Zuständigkeitsbereich
-die Sicherstellung, dass Dienststellen nur im Rahmen bewilligter Kredite Verpflichtungen eingehen und Zahlungen leisten und die dazu
-notwendigen Kontrollen führen
-die unverzügliche Bekanntgabe von Mängeln mit grundsätzlicher
-oder wesentlicher finanzieller Bedeutung beim Finanzdepartement
-und dem für die Revision zuständigen Organ
-
-Auf Gemeindeebene legt der Gemeinderat die entsprechenden Zuständigkeiten fest.
-2
-
-16
-
-Kanton Schaffhausen
-Art. 42
-1
-
-611.100
-
-Finanzdepartement
-
-Das Finanzdepartement ist insbesondere zuständig für:
-
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-
-die Organisation des Rechnungswesens
-die Bewilligung an einzelne Verwaltungseinheiten zur selbständigen
-Buchführung
-die Antragstellung für das Budget, die Jahresrechnung und den Finanzplan
-den Erlass grundsätzlicher Vorgaben über die Anlage des Finanzvermögens
-die Erteilung der Unterschriftsberechtigung im Zahlungsverkehr
-die Stellungnahme zu allen Anträgen, die finanzielle Auswirkungen
-zeigen
-die Geltendmachung der finanziellen Ansprüche gegenüber Dritten,
-soweit nicht andere Departemente dafür zuständig sind
-die Anlage sowie die Verwaltung des Finanzvermögens mit Ausnahme des Immobilienbestandes, für welchen das Baudepartement zuständig ist
-die Beschaffung der finanziellen Mittel
-die Erstellung der Finanzstatistik
-die Beratung der anderen Departemente in Finanzfragen
-
-Auf Gemeindeebene legt der Gemeinderat die entsprechenden Zuständigkeiten fest.
-2
-
-8 Übergangs- und Schlussbestimmungen
-Art. 43
-
-Vollzug
-
-Der Regierungsrat erlässt die für den Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen. Soweit er für die Gemeinden keine Vorgaben trifft, können diese eigene Ausführungsbestimmungen erlassen.
-1
-
-2
-
-Der Regierungsrat bezeichnet das anzuwendende Regelwerk.
-
-Für den Kanton erlässt das Finanzdepartement die erforderlichen Weisungen zum Finanzwesen, soweit dies nicht dem Regierungsrat zusteht, insbesondere zur fachlichen, organisatorischen und technischen Ausgestaltung
-der Buchführung, die den Verwaltungseinheiten übertragen ist.
-3
-
-17
-
-611.100
-Art. 44
-
-Kanton Schaffhausen
-Jahresrechnung / Bilanz
-
-Mit dem Inkrafttreten des Finanzhaushaltsgesetzes wird eine Neubewertung des Finanzvermögens, der Rückstellungen und der Rechnungsabgrenzungsposten vorgenommen.
-1
-
-Aufwertungsgewinne werden in der Neubewertungsreserve des Eigenkapitals passiviert. Diese ist zweckgebunden für den Ausgleich allfälliger zukünftiger Wertberichtigungen auf Positionen des Finanzvermögens.
-2
-
-Die erste Jahresrechnung nach diesem Gesetz enthält einen Bericht über
-die Neubewertungen. Der Vergleich mit dem Vorjahr entfällt.
-3
-
-Art. 45
-
-Übergangsbestimmungen
-
-Den unselbständigen Anstalten des kantonalen Rechts wird eine Übergangsfrist von fünf Jahren ab Inkraftsetzung dieses Gesetzes zur Konsolidierung gewährt, während derer sie nur im Beteiligungsspiegel aufgeführt
-werden müssen. Über die Verwendung eines Globalbeitrages entscheidet
-während der Übergangsfrist weiterhin das vereinbarungsgemäss zuständige
-Organ. *
-1
-
-Die Gemeinden, Anstalten, Zweckverbände und weiteren Organisationen
-gemäss Art. 1 Abs. 3 und Abs. 4 dieses Gesetzes haben ihr Rechnungswesen innerhalb von zwei Jahren nach Inkraftsetzung dieses Gesetzes anzupassen. Bis zur Umstellung des Rechnungswesens gilt das bisherige Recht.
-2
-
-Die Fachrevision gemäss Art. 69a des Gemeindegesetzes ist erstmals im
-ersten Jahr derjenigen Amtsperiode durchzuführen, welche mit bzw. nach
-der Anpassung gemäss Absatz 2 beginnt.
-3
-
-Art. 45bis * Übergangsbestimmung zu Art. 12a
-Für finanzpolitische Reserven und Vorfinanzierungen, die vor Inkrafttreten
-des neuen Rechts (Fassung gemäss Gesetz vom 31. März 2025) beschlossen wurden, gelangt mit Ausnahme der Auflösung das bisherige Recht zur
-Anwendung. Die genehmigten Vorgaben wie Zweck, Zeitraum, Äufnung,
-Entnahme dieser Reserven dürfen nicht mehr geändert werden und es dürfen keine weiteren Einlagen mehr getätigt werden. Bei Auflösung einer finanzpolitischen Reserve wird der aufzulösende Betrag im ausserordentlichen Ertrag verbucht und ist wieder frei verwendbar. *
-1
-
-Art. 46
-1)
-
-18
-
-Änderung bisherigen Rechts1)
-
-Gegenstandslos.
-
-Kanton Schaffhausen
-Art. 47
-1
-
-611.100
-
-Aufhebung bisherigen Rechts
-
-Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-
-a)
-b)
-c)
-
-das Gesetz über den Finanzhaushalt des Kantons und der Gemeinden (Finanzhaushaltgesetz) vom 26. Juni 1989 unter Vorbehalt des
-VI. Kapitels (Art. 37 bis 42a)2)
-das Dekret über Abschreibungen auf dem Staatsvermögen
-(Abschreibungsdekret) vom 19. Januar 1976
-der Beschluss betreffend die definitive Überführung von Dienststellen
-in die Wirkungsorientierte Verwaltungsführung sowie die Rückführung
-von Dienststellen in das konventionelle System vom 17. August 2009
-
-Art. 48
-
-Inkrafttreten
-
-1
-
-Dieses Gesetz untersteht dem Referendum.
-
-2
-
-Der Regierungsrat bestimmt das Inkrafttreten3).
-
-Das Gesetz ist im Amtsblatt4) zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
-3
-
-Siehe SHR 611.104.
-In Kraft getreten am 1. Januar 2018 (Amtsblatt 2017, S. 866).
-4)
-Amtsblatt 2017, S 335.
-2)
-3)
-
-19
-
-611.100
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss Inkrafttreten Element
-
-Änderung
-
-20.02.2017 01.01.2018
-
-Erlass
-
-Erstfassung Abl. 2017, S. 335, S. 866
-
-02.12.2019 31.12.2019
-
-Art. 1 Abs. 2
-
-geändert
-
-Abl. 2019, S. 2047, 2020, S. 475
-
-02.12.2019 31.12.2019
-
-Art. 32 Abs. 2
-
-geändert
-
-Abl. 2019, S. 2047, 2020, S. 475
-
-02.12.2019 31.12.2019
-
-Art. 45 Abs. 1
-
-geändert
-
-Abl. 2019, S. 2047, 2020, S. 475
-
-15.05.2023 01.01.2024
-
-Art. 12a
-
-totalrevidiert Abl. 2023, S. 902, S. 2119
-
-15.05.2023 01.01.2024
-
-Art. 45bis
-
-eingefügt
-
-Abl. 2023, S. 902, S. 2119
-
-31.03.2025 31.12.2024
-
-Art. 12a Abs. 6 geändert
-
-Abl. 04.04.2025, S. 13, Abl.
-04.07.2025, S. 14
-
-31.03.2025 31.12.2024
-
-Art. 45bis Abs. 1 geändert
-
-Abl. 04.04.2025, S. 13, Abl.
-04.07.2025, S. 14
-
-20
-
-Fundstelle
-
-611.100
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
-
-Erlass
-
-20.02.2017 01.01.2018
-
-Erstfassung Abl. 2017, S. 335, S. 866
-
-Art. 1 Abs. 2
-
-02.12.2019 31.12.2019
-
-geändert
-
-Art. 12a
-
-15.05.2023 01.01.2024
-
-totalrevidiert Abl. 2023, S. 902, S. 2119
-
-Abl. 2019, S. 2047, 2020, S. 475
-
-Art. 12a Abs. 6 31.03.2025 31.12.2024
-
-geändert
-
-Abl. 04.04.2025, S. 13, Abl.
-04.07.2025, S. 14
-
-Art. 32 Abs. 2
-
-02.12.2019 31.12.2019
-
-geändert
-
-Abl. 2019, S. 2047, 2020, S. 475
-
-Art. 45 Abs. 1
-
-02.12.2019 31.12.2019
-
-geändert
-
-Abl. 2019, S. 2047, 2020, S. 475
-
-Art. 45bis
-
-15.05.2023 01.01.2024
-
-eingefügt
-
-Abl. 2023, S. 902, S. 2119
-
-Art. 45bis Abs. 1 31.03.2025 31.12.2024
-
-geändert
-
-Abl. 04.04.2025, S. 13, Abl.
-04.07.2025, S. 14
-
-21
+[^1]: Gegenstandslos.
+[^2]: Siehe SHR 611.104.
+[^3]: In Kraft getreten am 1. Januar 2018 (Amtsblatt 2017, S. 866).
+[^4]: Amtsblatt 2017, S 335.
