@@ -4,8 +4,8 @@ sr: "412.101.222.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/593"
 title: "Ordinanza della SEFRI del 6 agosto 2015 sulla formazione professionale di base Manutentrice nautica/Manutentore nautico con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/593/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2015-593-20240401-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/593/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2015-593-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Manutentrice nautica/Manutentore nautico <br>con attestato federale di capacità (AFC)
 
-del 6 agosto 2015 (Stato 1° aprile 2024)
+del 6 agosto 2015 (Stato 1° gennaio 2026)
 
 | 30404 | Manutentrice nautica AFC/Manutentore nautico AFC Bootfachwartin EFZ/Bootfachwart EFZ Agente d’entretien de bateaux CFC/ Agent d’entretien de bateaux CFC |
 |---|---|
@@ -129,7 +129,7 @@ La formazione professionale pratica in azienda comprende in media 4 giorni alla 
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 <sup>4</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
 
@@ -197,7 +197,7 @@ Il piano di formazione:
   - 3. il livello richiesto per la professione;
 - b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione.
 
-<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^9]
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^10]
 
 # Sezione 6: Requisiti minimi per i formatori e numero massimo di persone in formazione in azienda
 
@@ -293,7 +293,7 @@ Nella procedura di qualificazione con esame finale vengono esaminate, nel modo i
 | 4 | Esecuzione di interventi di progettazione, controllo e manutenzione | 60 min. |  | 20 % |
 | 5 | Campi di competenze operative 1-4 combinati (colloquio professionale) |  | 45 min. | 20 % |
 
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^12].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -398,8 +398,8 @@ Essa svolge in particolare i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 15 novembre 2001[^11] concernente il tirocinio e l’esame finale di tirocinio Manutentore nautico/Manutentrice nautica;
-- b. il programma del 15 novembre 2001[^12] per l’insegnamento professionale Manutentore nautico/Manutentrice nautica.
+- a. il regolamento del 15 novembre 2001[^13] concernente il tirocinio e l’esame finale di tirocinio Manutentore nautico/Manutentrice nautica;
+- b. il programma del 15 novembre 2001[^14] per l’insegnamento professionale Manutentore nautico/Manutentrice nautica.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 1° ottobre 2003 concernente i corsi d’introduzione per manutentori nautici.
 
@@ -423,7 +423,9 @@ Sono abrogati:
 [^6]: Nuovo testo giusta il n. II 164 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: Nuovo testo giusta il n. III 35 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^10]: RS 412.101.241
-[^11]: FF 2002 975
-[^12]: FF 2002 975
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: Nuovo testo giusta il n. III 35 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^11]: RS 412.101.241
+[^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^13]: FF 2002 975
+[^14]: FF 2002 975
