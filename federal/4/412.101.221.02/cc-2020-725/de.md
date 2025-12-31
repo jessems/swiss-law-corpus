@@ -4,8 +4,8 @@ sr: "412.101.221.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/725"
 title: "Verordnung des SBFI vom 15. September 2020 über die berufliche Grundbildung Bühnentänzerin/Bühnentänzer mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/725/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2020-725-20240401-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/725/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2020-725-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung Bühnentänzerin/Bühnentänzer <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 15. September 2020 (Stand am 1. April 2024)
+vom 15. September 2020 (Stand am 1. Januar 2026)
 
 | 90904 | Bühnentänzerin EFZ / Bühnentänzer EFZ Danseuse interprète CFC / Danseur interprète CFC Danzatrice AFC / Danzatore AFC |
 |---|---|
@@ -164,7 +164,7 @@ In den Handlungskompetenzbereichen a–d ist der Aufbau der Handlungskompetenzen
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -172,7 +172,7 @@ In den Handlungskompetenzbereichen a–d ist der Aufbau der Handlungskompetenzen
 
 ###### Art. 8 Sportunterricht
 
-<sup>1</sup> Die Lernziele gemäss dem Rahmenlehrplan des SBFI vom 24. September 2014[^7] für Sportunterricht in der beruflichen Grundbildung sind in die Bildung in beruflicher Praxis integriert.
+<sup>1</sup> Die Lernziele gemäss dem Rahmenlehrplan des SBFI vom 24. September 2014[^8] für Sportunterricht in der beruflichen Grundbildung sind in die Bildung in beruflicher Praxis integriert.
 
 <sup>2</sup> Der Sportunterricht umfasst in der betrieblich organisierten Bildung mindestens 40 Jahreslektionen, in der schulisch organisierten Grundbildung mindestens 80 Jahreslektionen.
 
@@ -180,7 +180,7 @@ In den Handlungskompetenzbereichen a–d ist der Aufbau der Handlungskompetenzen
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^9] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -301,7 +301,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2 | Einsetzen szenischer Elemente und <br>Schulen von Körper und Geist | 60 Min. | 30 % |
 | 3 | fachspezifischer Handlungskompetenzbereich | 60 Min. | 40 % |
 
-- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -407,7 +407,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 1. Dezember 2008[^10] über die berufliche Grundbildung Bühnentänzerin/Bühnentänzer mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 1. Dezember 2008[^12] über die berufliche Grundbildung Bühnentänzerin/Bühnentänzer mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen und erstmalige Anwendung <br>einzelner Bestimmungen
 
@@ -427,7 +427,9 @@ Diese Verordnung tritt am 1. Januar 2021 in Kraft.
 [^4]: SR 822.115
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: www.sbfi.admin.ch > Bildung > Berufliche Grundbildung > Sportunterricht
-[^8]: Der Bildungsplan vom 15. September 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^9]: SR 412.101.241
-[^10]: [AS 2009 373, 2012 443 1701, 2017 7331 Ziff. I 72 und II 72]
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: www.sbfi.admin.ch > Bildung > Berufliche Grundbildung > Sportunterricht
+[^9]: Der Bildungsplan vom 15. September 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: [AS 2009 373, 2012 443 1701, 2017 7331 Ziff. I 72 und II 72]
