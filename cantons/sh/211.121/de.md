@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "211.121"
 title: "Verordnung betreffend die Aufsicht über die Stiftungen"
 lang: "de"
-version: "2012-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/211.121/versions/697/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/211.121/versions/2034/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14448"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend die Aufsicht über die Stiftungen
 
-Vom 07.11.1978 (Stand 01.01.2012)
+Vom 07.11.1978 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -34,7 +34,7 @@ beschliesst:
 - a) der Gemeinderat für Stiftungen, welche ihrer Bestimmung nach der Gemeinde angehören
 - b) \* das Amt für Justiz und Gemeinden für Stiftungen, welche ihrer Natur nach mehreren Gemeinden oder dem Kanton angehören
 
-<sup>2</sup> Die Aufsicht über Einrichtungen der beruflichen Vorsorge richtet sich nach der Vereinbarung zwischen dem Kanton Schaffhausen und der BVG- und Stiftungsaufsicht des Kantons Zürich betreffend die Aufsicht über Einrichtungen der beruflichen Vorsorge. \*
+<sup>2</sup> Die Aufsicht über Einrichtungen der beruflichen Vorsorge richtet sich nach der Interkantonalen Vereinbarung über die BVG- und Stiftungsaufsicht der Kantone Zürich, Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St. Gallen, Graubünden, Thurgau und Tessin (ATIOZ). \*
 
 ###### Art. 3
 
@@ -139,6 +139,7 @@ Abl. 1979, S. 25
 | 06.02.2007 | 16.02.2007 | Art. 7 Abs. 3 | aufgehoben | Abl. 2007, S. 209 |
 | 06.02.2007 | 16.02.2007 | Art. 9 | totalrevidiert | Abl. 2007, S. 209 |
 | 06.12.2011 | 01.01.2012 | Art. 2 Abs. 2 | geändert | Abl. 2011, S. 1703 |
+| 18.11.2025 | 01.01.2026 | Art. 2 Abs. 2 | geändert | 2025-24 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -149,6 +150,7 @@ Abl. 1979, S. 25
 | Art. 2 Abs. 1, b) | 09.12.1986 | 01.01.1987 | geändert | Abl. 1986, S. 1043 |
 | Art. 2 Abs. 1, b) | 06.02.2007 | 16.02.2007 | geändert | Abl. 2007, S. 209 |
 | Art. 2 Abs. 2 | 06.12.2011 | 01.01.2012 | geändert | Abl. 2011, S. 1703 |
+| Art. 2 Abs. 2 | 18.11.2025 | 01.01.2026 | geändert | 2025-24 |
 | Art. 5 | 06.02.2007 | 16.02.2007 | totalrevidiert | Abl. 2007, S. 209 |
 | Art. 7 Abs. 2 | 06.02.2007 | 16.02.2007 | geändert | Abl. 2007, S. 209 |
 | Art. 7 Abs. 3 | 06.02.2007 | 16.02.2007 | aufgehoben | Abl. 2007, S. 209 |
