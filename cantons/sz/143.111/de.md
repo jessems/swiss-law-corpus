@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "143.111"
 title: "Vollzugsverordnung über die Aufgaben und die Gliederung der Departemente und der Staatskanzlei"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/245251/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260353/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17414"
 format: "pdf-layout"
 ---
@@ -174,9 +174,7 @@ Das Departement des Innern ist wie folgt gegliedert:
   - – Amt für Kindes- und Erwachsenenschutz Innerschwyz (KESI),
   - – Amt für Kindes- und Erwachsenenschutz Ausserschwyz (KESA).
 - c) Anstalten:
-  - – Ausgleichskasse,
-  - – IV-Stelle,
-  - – Familienausgleichskasse Schwyz,
+  - – Sozialversicherungsanstalt Schwyz,
   - – Laboratorium der Urkantone (Konkordatsanstalt).
 
 ###### § 11[^13] 3. Volkswirtschaftsdepartement
@@ -197,7 +195,9 @@ Das Volkswirtschaftsdepartement ist wie folgt gegliedert:
 Das Bildungsdepartement ist wie folgt gegliedert:
 
 - a) Stabstelle:
-  - – Departementssekretariat.
+
+Departementssekretariat.
+
 - b) Ämter:
   - – Amt für Volksschulen und Sport, mit den Anstalten:
   - – Heilpädagogisches Zentrum Innerschwyz,
@@ -279,7 +279,7 @@ Die Verordnung über die Aufgaben und die Gliederung der Departemente und der St
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-144 mit Änderungen vom 18. Juni 2008 (VVzPBG, GS 22-19a), vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131h), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63b), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69b), vom 29. Oktober 2013 (GS 23-88) vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 17. November 2015 (GS 24-54), vom 9. Dezember 2015 (FHV, GS 24-60c), vom 28. Juni 2016 (GS 24-73), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26 7a), vom 10. November 2020 (VOSta, GS 25-26b), vom 22. Dezember 2020 (GS 26-36), vom 29. Juni 2021 (GS 26-52) und vom 5. März 2024 (StraV, GS 27-29a).
+[^1]: GS 21-144 mit Änderungen vom 18. Juni 2008 (VVzPBG, GS 22-19a), vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131h), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63b), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69b), vom 29. Oktober 2013 (GS 23-88) vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 17. November 2015 (GS 24-54), vom 9. Dezember 2015 (FHV, GS 24-60c), vom 28. Juni 2016 (GS 24-73), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26 7a), vom 10. November 2020 (VOSta, GS 25-26b), vom 22. Dezember 2020 (GS 26-36), vom 29. Juni 2021 (GS 26-52), vom 5. März 2024 (StraV, GS 27-29a) und vom 10. Dezember 2025 (RRB betr. die Anpassung von Verordnungen infolge der Schaffung der Sozialversicherungsanstalt Schwyz, GS 27-86a).
 [^2]: SRSZ 143.110.
 [^3]: Bst. b, c, d und f in der Fassung vom und Bst. g neu eingefügt am 28. Juni 2016.
 [^4]: Bst. b in der Fassung vom 18. Dezember 2012.
@@ -290,11 +290,11 @@ Die Verordnung über die Aufgaben und die Gliederung der Departemente und der St
 [^9]: Bst. h und i in der Fassung vom 3. Juni 2020; Bst. j in der Fassung vom 5. März 2024.
 [^10]: Bst. a, b, c, d, e, f, g in der Fassung vom 28. Juni 2016; Bst. h, i, j, k, l in der Fassung vom und Bst. m aufgehoben am 22. Dezember 2020.
 [^11]: Abs. 2 2 und 3. Spiegelstrich in der Fassung vom und 4. Spiegelstrich neu eingefügt am 28. Juni 2016.
-[^12]: Bst. b in der Fassung vom 18. Dezember 2012; Bst. c 3. Spiegelstrich in der Fassung vom und 4. Spiegelstrich neu eingefügt am 28. Juni 2016.
+[^12]: Bst. b in der Fassung vom 18. Dezember 2012; Bst. c in der Fassung vom 10. Dezember 2025.
 [^13]: Bst. b in der Fassung vom 18. Juni 2008.
 [^14]: Bst. b in der Fassung vom 29. Juni 2021.
 [^15]: Bst. b in der Fassung vom 10. November 2020.
 [^16]: Bst. b und c in der Fassung vom 28. Juni 2016.
 [^17]: Bst. b in der Fassung vom 3. Juni 2020.
 [^18]: GS 18-237.
-[^19]: Abl 2007 1712; Änderungen vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 18. Dezember 2012 am 1. Januar 2013 (Abl. 2012 2958), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812), vom 29. Oktober 2013 am 1. Januar 2014 (Abl 2013 2546), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 17. November 2015 am 1. Januar 2016 (Abl 2015 2668), vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849), vom 28. Juni 2016 am 1. Juli 2016 (Abl 2016 1572), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 10. November 2020 am 1. Januar 2021 (Abl 2020 2850), vom 22. Dezember 2020 am 1. Januar 2021 (Abl 2021 5), vom 29. Juni 2021 am 1. Januar 2022 (Abl 2021 1907) und vom 5. März 2024 am 1. April 2024 (Abl 2024 680) in Kraft getreten.
+[^19]: Abl 2007 1712; Änderungen vom 18. Juni 2008 am 1. Juli 2008 (Abl 2008 1323), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2714), vom 18. Dezember 2012 am 1. Januar 2013 (Abl. 2012 2958), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812), vom 29. Oktober 2013 am 1. Januar 2014 (Abl 2013 2546), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 17. November 2015 am 1. Januar 2016 (Abl 2015 2668), vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849), vom 28. Juni 2016 am 1. Juli 2016 (Abl 2016 1572), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478), vom 10. November 2020 am 1. Januar 2021 (Abl 2020 2850), vom 22. Dezember 2020 am 1. Januar 2021 (Abl 2021 5), vom 29. Juni 2021 am 1. Januar 2022 (Abl 2021 1907), vom 5. März 2024 am 1. April 2024 (Abl 2024 680) und vom 10. Dezember 2025 am 1. Januar 2026 (Abl 2025 3179) in Kraft getreten.
