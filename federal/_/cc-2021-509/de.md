@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/509"
 title: "Verordnung des SBFI vom 16. August 2021 über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/509/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2021-509-20230101-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/509/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2021-509-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Kauffrau/Kaufmann <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 16. August 2021 (Stand am 1. Januar 2023)
+vom 16. August 2021 (Stand am 1. Januar 2026)
 
 | 68104 | Kauffrau EBA / Kaufmann EBA Employée de commerce AFP / Employé de commerce AFP Impiegata di commercio CFP / Impiegato di commercio CFP |
 |---|---|
@@ -115,7 +115,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und der zuständigen Organisation der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^3] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^3] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^4].
 
 <sup>4</sup> Die Inhalte der Allgemeinbildung werden in der Berufsfachschule in sämtlichen Handlungskompetenzbereichen integriert vermittelt; dabei werden das spezifische Berufsbild der Kauffrau und des Kaufmanns auf Stufe EBA und ihre beruflichen Bedürfnisse und Erfahrungen berücksichtigt. Die Inhalte stützen sich auf den Rahmenlehrplan für den allgemeinbildenden Unterricht ab und sind im Bildungsplan entsprechend konkretisiert.
 
@@ -141,7 +141,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^4] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^5] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -264,7 +264,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2 | Kommunizieren mit Personen unterschiedlicher Anspruchsgruppen |  | 20 Min. | 25 % |
 | 3 | Zusammenarbeiten in betrieblichen Arbeitsprozessen Betreuen von Infrastrukturen und Anwenden von Applikationen Aufbereiten von Informationen und Inhalten | 60 Min. |  | 50 % |
 
-- 3. Für die Allgemeinbildung gilt die Verordnung des SBFI vom 27. April 2006[^5] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung; die Vertiefungsarbeit gemäss Artikel 10 der genannten Verordnung wird in der Position 1 präsentiert und bewertet.
+- 3. Für die Allgemeinbildung gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung; die Vertiefungsarbeit gemäss Artikel 10 der genannten Verordnung wird in der Position 1 präsentiert und bewertet.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -382,7 +382,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 26 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 11. Juli 2007[^6] über die berufliche Grundbildung Büroassistentin/Büroassistent mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
+Die Verordnung des SBFI vom 11. Juli 2007[^7] über die berufliche Grundbildung Büroassistentin/Büroassistent mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
 
 ###### Art. 27 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -399,6 +399,7 @@ Die Verordnung des SBFI vom 11. Juli 2007[^6] über die berufliche Grundbildung 
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: SR 412.101.241
-[^4]: Der Bildungsplan vom 30. Juni 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
-[^5]: SR 412.101.241
-[^6]: [AS 2007 4683; 2010 2821; 2018 2953]
+[^4]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^5]: Der Bildungsplan vom 30. Juni 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
+[^6]: [AS 2006 3301; 2014 255, 557]
+[^7]: [AS 2007 4683; 2010 2821; 2018 2953]

@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/509"
 title: "Ordinanza della SEFRI del 16 agosto 2021 sulla formazione professionale di base Impiegata di commercio / Impiegato di commercio con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/509/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2021-509-20230101-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/509/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2021-509-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Impiegata di commercio / Impiegato di commercio<br>con certificato federale di formazione pratica (CFP)
 
-del 16 agosto 2021 (Stato 1° gennaio 2023)
+del 16 agosto 2021 (Stato 1° gennaio 2026)
 
 | 68104 | Impiegata di commercio CFP / Impiegato di commercio CFP Kauffrau EBA / Kaufmann EBA Employée de commerce AFP / Employé de commerce AFP |
 |---|---|
@@ -103,7 +103,7 @@ La formazione professionale pratica in azienda comprende in media 3,5 giornate a
 
 | Insegnamento | 1° anno | 2° anno | Totale |
 |---|---|---|---|
-| a. Conoscenze professionali e cultura generale | [tab] | [tab] | [tab] |
+| a. Conoscenze professionali e cultura generale |  |  |  |
 | – Impostazione dello sviluppo professionale e personale | [tab]80 | [tab]80 | [tab]160 |
 | – Comunicazione con persone appartenenti a diversi gruppi d’interesse | [tab]160 | [tab]80 | [tab]240 |
 | – Collaborazione in processi lavorativi aziendali | [tab]120 | [tab]80 | [tab]200 |
@@ -115,7 +115,7 @@ La formazione professionale pratica in azienda comprende in media 3,5 giornate a
 
 <sup>2</sup> D’intesa con le autorità cantonali e l’organizzazione del mondo del lavoro competente sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^3] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^3] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^4].
 
 <sup>4</sup> Nella scuola professionale i contenuti di cultura generale sono integrati in tutti i campi di competenze operative; a tal fine si tiene conto del profilo professionale specifico degli impiegati di commercio di livello CFP e delle relative esigenze ed esperienze professionali. I contenuti si basano sul programma quadro di insegnamento per la cultura generale e sono specificati nel piano di formazione.
 
@@ -131,13 +131,13 @@ La formazione professionale pratica in azienda comprende in media 3,5 giornate a
 
 | Anno | Corso | Campi di competenze operative | Durata |
 |---|---|---|---|
-| 1 | 1 | – Impostazione dello sviluppo professionale e personale– Comunicazione con persone appartenenti a diversi gruppi d’interesse– Collaborazione in processi lavorativi aziendali– Gestione di infrastrutture e utilizzo di applicazioni– Elaborazione di informazioni e contenuti | 4 giorni |
+| 1 | 1 | – Impostazione dello sviluppo professionale e personale – Comunicazione con persone appartenenti a diversi gruppi d’interesse – Collaborazione in processi lavorativi aziendali – Gestione di infrastrutture e utilizzo di applicazioni – Elaborazione di informazioni e contenuti | 4 giorni |
 | – Impostazione dello sviluppo professionale e personale |  |  |  |
 | – Comunicazione con persone appartenenti a diversi gruppi d’interesse |  |  |  |
 | – Collaborazione in processi lavorativi aziendali |  |  |  |
 | – Gestione di infrastrutture e utilizzo di applicazioni |  |  |  |
 | – Elaborazione di informazioni e contenuti |  |  |  |
-| 2 | 2 | – Impostazione dello sviluppo professionale e personale– Comunicazione con persone appartenenti a diversi gruppi d’interesse– Collaborazione in processi lavorativi aziendali– Elaborazione di informazioni e contenuti | 4 giorni |
+| 2 | 2 | – Impostazione dello sviluppo professionale e personale – Comunicazione con persone appartenenti a diversi gruppi d’interesse – Collaborazione in processi lavorativi aziendali – Elaborazione di informazioni e contenuti | 4 giorni |
 | – Impostazione dello sviluppo professionale e personale |  |  |  |
 | – Comunicazione con persone appartenenti a diversi gruppi d’interesse |  |  |  |
 | – Collaborazione in processi lavorativi aziendali |  |  |  |
@@ -150,7 +150,7 @@ La formazione professionale pratica in azienda comprende in media 3,5 giornate a
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^4] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^5] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -273,7 +273,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Comunicazione con persone appartenenti a diversi gruppi d’interesse |  | 20 min. | 25 % |
 | 3 | Collaborazione in processi lavorativi aziendali Gestione di infrastrutture e utilizzo di applicazioni Elaborazione di informazioni e contenuti | 60 min. |  | 50 % |
 
-- 3. alla cultura generale si applica l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base; il lavoro d’approfondimento di cui all’articolo 10 dell’ordinanza summenzionata è presentato e valutato nella voce 1.
+- 3. alla cultura generale si applica l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base; il lavoro d’approfondimento di cui all’articolo 10 dell’ordinanza summenzionata è presentato e valutato nella voce 1.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -391,7 +391,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 26 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI dell’11 luglio 2007<sup>[^6]</sup> sulla formazione professionale di base Assistente d’ufficio con certificato federale di formazione pratica (CFP) è abrogata.
+L’ordinanza della SEFRI dell’11 luglio 2007<sup>[^7]</sup> sulla formazione professionale di base Assistente d’ufficio con certificato federale di formazione pratica (CFP) è abrogata.
 
 ###### Art. 27 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -408,6 +408,7 @@ L’ordinanza della SEFRI dell’11 luglio 2007<sup>[^6]</sup> sulla formazione 
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 412.101.241
-[^4]: Il piano del 30 giugno 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
-[^5]: RS 412.101.241
-[^6]: [RU 2007 4683; 2010 2821; 2018 2953]
+[^4]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^5]: Il piano del 30 giugno 2021 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
+[^6]: [RU 2006 3301; 2014 255, 557]
+[^7]: [RU 2007 4683; 2010 2821; 2018 2953]
