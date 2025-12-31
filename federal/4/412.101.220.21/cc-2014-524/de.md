@@ -4,8 +4,8 @@ sr: "412.101.220.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/524"
 title: "Verordnung des SBFI vom 19. August 2014 über die berufliche Grundbildung Chemie- und Pharmatechnologin/Chemie- und Pharmatechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/524/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2014-524-20240401-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/524/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2014-524-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Chemie- und Pharmatechnologin/Chemie- und Pharmatechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 19. August 2014 (Stand am 1. April 2024)
+vom 19. August 2014 (Stand am 1. Januar 2026)
 
 | 37005 | Chemie- und Pharmatechnologin EFZ/ Chemie- und Pharmatechnologe EFZ Technologue en production chimique et pharmaceutique CFC Tecnologa/Tecnologo di chimica e chimica farmaceutica AFC |
 |---|---|
@@ -137,7 +137,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Geringfügige Abweichungen von der vorgegebenen Anzahl Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
@@ -191,7 +191,7 @@ Der Bildungsplan hat folgenden Inhalt:
   - 3. dem Anforderungsniveau des Berufes.
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden;
 
-<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^9]
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^10]
 
 # 6. Abschnitt: Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
@@ -273,7 +273,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 
 | Position | Beschreibung | Gewichtung |
 |---|---|---|
-| 1 | Ausführung und Resultat der Arbeit[^10] | 70 % |
+| 1 | Ausführung und Resultat der Arbeit[^11] | 70 % |
 | 2 | Dokumentation | 10 % |
 | 3 | Präsentation | 10 % |
 | 4 | Fachgespräch | 10 % |
@@ -288,7 +288,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3. | Konfigurieren und Reparieren von Anlagen und Apparaten | 60 Min. |  | 25 % |
 | 4. | Durchführen von chemischen, biotechnologischen und pharmatechnologischen Prozessen | 90 Min. |  | 40 % |
 
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^11] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^12] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^13].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -409,7 +409,7 @@ Träger für die überbetrieblichen Kurse sind:
 
 ###### Art. 25 Aufhebung anderer Erlasse
 
-<sup>1</sup> Die Verordnung des SBFI vom 15. Dezember 2005[^12] über die berufliche Grundbildung Chemie- und Pharmatechnologin/Chemie- und Pharmatechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+<sup>1</sup> Die Verordnung des SBFI vom 15. Dezember 2005[^14] über die berufliche Grundbildung Chemie- und Pharmatechnologin/Chemie- und Pharmatechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 <sup>2</sup> Die Genehmigung des Bildungsplans Chemie- und Pharmatechnologin EFZ/ Chemie und Pharmatechnologe EFZ vom 15. Dezember 2005 wird widerrufen.
 
@@ -433,7 +433,9 @@ Träger für die überbetrieblichen Kurse sind:
 [^6]: Fassung gemäss Ziff. II 14 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: Fassung gemäss Ziff. III 3 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^10]: Fassung vom 30. Juni 2015
-[^11]: SR 412.101.241
-[^12]: AS 2006 205
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: Fassung gemäss Ziff. III 3 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^11]: Fassung vom 30. Juni 2015
+[^12]: SR 412.101.241
+[^13]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^14]: [AS 2006 205]

@@ -4,8 +4,8 @@ sr: "412.101.220.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/524"
 title: "Ordinanza della SEFRI del 19 agosto 2014 sulla formazione professionale di base Tecnologa/Tecnologo di chimica e chimica farmaceutica con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/524/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2014-524-20240401-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/524/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2014-524-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Tecnologa/Tecnologo di chimica e chimica farmaceutica <br>con attestato federale di capacità (AFC)
 
-del 19 agosto 2014 (Stato 1° aprile 2024)
+del 19 agosto 2014 (Stato 1° gennaio 2026)
 
 | 37005 | Tecnologa/Tecnologo di chimica e chimica farmaceutica AFC Chemie- und Pharmatechnologin EFZ/ Chemie- und Pharmatechnologe EFZ Technologue en production chimique et pharmaceutique CFC |
 |---|---|
@@ -138,7 +138,7 @@ La formazione professionale pratica in azienda comprende in media 3,5 giorni all
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 <sup>4</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
 
@@ -192,7 +192,7 @@ Il piano di formazione:
   - 3. il livello richiesto per la professione;
 - b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione.
 
-<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^9]
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^10]
 
 # Sezione 6: Requisiti minimi per i formatori e numero massimo di persone in formazione in azienda
 
@@ -273,7 +273,7 @@ Nella procedura di qualificazione con esame finale vengono esaminate le competen
 
 | Voce | Descrizione | Ponderazione |
 |---|---|---|
-| 1 | Esecuzione e risultato del lavoro[^10] | 70 % |
+| 1 | Esecuzione e risultato del lavoro[^11] | 70 % |
 | 2 | Documentazione | 10 % |
 | 3 | Presentazione | 10 % |
 | 4 | Colloquio professionale | 10 % |
@@ -288,7 +288,7 @@ Nella procedura di qualificazione con esame finale vengono esaminate le competen
 | 3. | Configurazione e riparazione di installazioni e apparecchiature | 60 min. |  | 25 % |
 | 4. | Svolgimento di processi chimici, biotecnologici e di tecnologia farmaceutica | 90 min. |  | 40 % |
 
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^12] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^13].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -409,7 +409,7 @@ Sono responsabili dei corsi interaziendali:
 
 ###### Art. 25 Abrogazione di altri atti normativi
 
-<sup>1</sup> È abrogata l’ordinanza della SEFRI del 15 dicembre 2005[^12] sulla formazione professionale di base Tecnologo/Tecnologo di chimica e chimica farmaceutica con attestato federale di capacità (AFC).
+<sup>1</sup> È abrogata l’ordinanza della SEFRI del 15 dicembre 2005[^14] sulla formazione professionale di base Tecnologo/Tecnologo di chimica e chimica farmaceutica con attestato federale di capacità (AFC).
 
 <sup>2</sup> È revocata l’approvazione del piano di formazione del 15 dicembre 2005 Tecnologa di chimica e chimica farmaceutica AFC/Tecnologo di chimica e chimica farmaceutica AFC.
 
@@ -429,11 +429,13 @@ Sono responsabili dei corsi interaziendali:
 [^2]: RS 412.101
 [^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^4]: RS 822.115
-[^5]: Nuovo testo giusta il n. I 14 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: Nuovo testo giusta il n. II 14 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta la cifra I n. 14 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta la cifra II n. 14 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: Nuovo testo giusta il n. III 3 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^10]: Versione del 30 giu. 2015.
-[^11]: RS 412.101.241
-[^12]: RU 2006 205
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: Nuovo testo giusta la cifra III n. 3 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^11]: Versione del 30 giu. 2015.
+[^12]: RS 412.101.241
+[^13]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^14]: RU 2006 205
