@@ -1,61 +1,45 @@
 ---
 jurisdiction: "GE"
 number: "J 1 05.03"
-title: "Arrêté relatif au salaire minimum cantonal pour l’année 2025"
+title: "Arrêté relatif au salaire minimum cantonal pour l’année 2026"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249914/fr"
+version: "2026-01-01"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_j1_05p03.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33024"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE J 1 05.03: Arrêté relatif au salaire minimum cantonal pour l’année 2025 (ArSMC-2025)
+**Refonte**
 
-Source SILGENEVE PUBLIC
+Arrêté relatif au salaire minimum cantonal pour l’année 2026<br>(ArSMC-2026)
 
-Refonte
+du 1<sup>er</sup> octobre 2025
 
-Arrêté relatif au salaire minimum
-cantonal pour l’année 2025
-(ArSMC-2025)
-
-J 1 05.03
-
-du 2 octobre 2024
-(Entrée en vigueur : 1er janvier 2025)
+(Entrée en vigueur : 1<sup>er</sup> janvier 2026)
 
 Le CONSEIL D’ÉTAT,
+
 vu l'article 39K de la loi sur l'inspection et les relations du travail, du 12 mars 2004;
+
 vu les règles d'indexation et de dérogation stipulées dans ledit article;
-vu l’article 56F, alinéa 4, du règlement d’application de la loi sur l’inspection et les relations du travail, du 23
-février 2005,
+
+vu l’article 56F, alinéa 4, du règlement d’application de la loi sur l’inspection et les relations du travail, du 23 février 2005,
+
 arrête :
-Art. 1
-Salaire minimum cantonal
-1
-Le salaire horaire minimum brut est de 24,48 francs, sous réserve de l’alinéa 2.
-2
-Il est de 17,99 francs dans le secteur de l'agriculture.
-Art. 2
-Entrée en vigueur
-Le présent arrêté entre en vigueur le 1er janvier 2025.
 
-RSG
+###### Art. 1 Salaire minimum cantonal
 
-Intitulé
+<sup>1</sup> Le salaire horaire minimum brut est de 24,59 francs, sous réserve de l’alinéa 2.
 
-J 1 05.03 ACE relatif au salaire minimum
-cantonal pour l’année 2025
-Modification : néant
+<sup>2</sup> Il est de 18,07 francs dans le secteur de l'agriculture.
 
-Date
-d'adoption
+###### Art. 2 Entrée en vigueur
 
-Entrée en
-vigueur
+Le présent arrêté entre en vigueur le 1<sup>er</sup> janvier 2026.
 
-02.10.2024
+# Tableau des modifications
 
-01.01.2025
-
-Source SILGENEVE PUBLIC, 1
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| J 1 05.03 ACE relatif au salaire minimum cantonal pour l’année 2026 | 01.10.2025 | 01.01.2026 |
+| Modification : néant |  |  |
