@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.12"
 title: "Verordnung über das Anstellungsverhältnis der Lehrpersonen"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249310/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257348/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13704"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über das Anstellungsverhältnis der Lehrpersonen
 (Lehrpersonenverordnung, LPV)
-vom 25. April 2008 (Stand 1. Januar 2025)
+vom 25. April 2008 (Stand 1. Januar 2026)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 36 und 120 des Bildungsgesetzes vom 16. März
 20061),
@@ -902,7 +902,9 @@ Botschaft und Vorlage des Regierungsrats vom 22. März 2021, Kantonsratssitzunge
 410.12
 - Nachtrag zum Staatsverwaltungsgesetz vom 31. Oktober 2024 (OGS
 2024, 27), Botschaft und Vorlage des Regierungsrats vom 25. Juni 2024,
-Kantonsratssitzung vom 31. Oktober 2024 (22.24.06), in Kraft seit 1. Januar 2025 (OGS 2024, 39)
+Kantonsratssitzung vom 31. Oktober 2024 (22.24.06), in Kraft seit 1. Januar 2025 (OGS 2024, 39),
+- Nachtrag vom 16. September 2025, in Kraft seit 1. Januar 2026 (OGS
+2025, 26 und 34 [Korrigendum]) *
 * Änderung des Anhangs 2 durch den Regierungsrat
 ** Änderung des Anhangs 3 durch den Regierungsrat
 
@@ -1011,16 +1013,20 @@ Anhang 1
 
 31.10.2024
 31.10.2024
+16.09.2025
 
 01.01.2025
 01.01.2025
+01.01.2026
 
 Art. 4 Abs. 3
 Art. 10 Abs. 1
+Anhang 1
 
 Name und Inhalt geändert
 geändert
 geändert
+Inhalt geändert
 
 OGS 2018, 24
 OGS 2018, 24
@@ -1042,6 +1048,7 @@ und 35
 OGS 2023, 32
 OGS 2024, 27
 OGS 2024, 27
+OGS 2025, 34
 
 19
 
@@ -1169,26 +1176,36 @@ Anhang 1
 
 01.01.2024
 
+Anhang 1
+
+16.09.2025
+
+01.01.2026
+
 20
 
 Name und Inhalt geändert
+Inhalt geändert
 
 OGS 2020, 38
 OGS 2021, 20
 OGS 2022, 31
 und 35
 OGS 2023, 32
+OGS 2025, 34
 
 410.12
 
 Anhang 1
 Unterrichtsverpflichtung und Funktionsstufenzuteilung
+
 1. Allgemeine Bestimmungen
 1.1
 
-Bei Klassenlehrpersonen von Klassen bis zum Abschluss der obligatorischen Schulpflicht vermindert sich die Unterrichtsverpflichtung
-jeweils um eine Lektion. Das Pflichtenheft wird vom Bildungs- und
-Kulturdepartement erlassen. Die Aufgaben der Klassenlehrpersonen werden dem Auftragsfeld Unterricht gemäss Art. 5 der Verordnung zugeordnet.
+Bei Klassenlehrpersonen von Klassen bis zum Abschluss der
+obligatorischen Schulpflicht vermindert sich die Unterrichtsverpflichtung jeweils um eine Lektion. Das Pflichtenheft wird vom
+Bildungs- und Kulturdepartement erlassen. Die Aufgaben der
+Klassenlehrpersonen werden dem Auftragsfeld Unterricht gemäss Art. 5 der Verordnung zugeordnet.
 
 1.2
 
@@ -1196,10 +1213,15 @@ Die Zuordnung der Lehrpersonen zu einer Funktionsstufe erfolgt gemäss Art. 24 b
 
 1.3
 
-Das Vollpensum einer Lehrperson wird über die Unterrichtsverpflichtung definiert, die aber nur eines der vier Auftragsfelder des beruflichen Auftrages gemäss Art. 4 bis 8 der Verordnung abdeckt.
+Das Vollpensum einer Lehrperson wird über die Unterrichtsverpflichtung definiert, die aber nur eines der vier Auftragsfelder
+des beruflichen Auftrages gemäss Art. 4 bis 8 der Verordnung
+abdeckt.
 
 2. Einstufung der Lehrpersonen
 2.1 Lehrperson für den Kindergarten
+
+1
+
 Unterrichtsverpflichtung:
 
 29 Lektionen
@@ -1216,10 +1238,10 @@ am Morgen und zwei Lektionen
 für die geleiteten Pausen am
 Morgen inbegriffen
 
+Geändert durch Nachtrag vom 10. September 2020
+
+410.12
 2.2 Lehrperson für den Heilpädagogischen Kindergarten
-
-1
-
 Unterrichtsverpflichtung:
 
 29 Lektionen
@@ -1227,10 +1249,6 @@ Unterrichtsverpflichtung:
 Funktionsstufe:
 
 L 10
-
-Geändert durch Nachtrag vom 10. September 2020
-
-410.12
 
 Ergänzungen zum beruflichen Auftrag:
 
@@ -1262,10 +1280,11 @@ Ergänzungen zum beruflichen Auftrag:
 
 keine
 
-Gilt auch für Lehrpersonen der Musikschulen, die bei der integrierten musikalischen Grundschulung mitwirken.
+Gilt auch für Lehrpersonen der Musikschulen, die bei der integrierten
+musikalischen Grundschulung mitwirken.
 2.5 Schulische Heilpädagogin und Schulischer Heilpädagoge
 (Kiga und PS)
-Unterricht als Lehrperson für integrative Förderung oder als Kleinklassenund Sonderschullehrperson
+Unterricht als Lehrperson für integrative Förderung oder als Kleinklassen- und Sonderschullehrperson
 Unterrichtsverpflichtung:
 29 Lektionen
 Funktionsstufe:
@@ -1280,6 +1299,8 @@ Begabtenförderung
 
 Bei Lehrpersonen für integrative Förderung reduziert sich die Unterrichtsverpflichtung je zu betreuende Klasse um eine halbe Lektion.
 2.6 Lehrperson für die Orientierungsschule
+
+410.12
 Unterrichtsverpflichtung:
 
 29 Lektionen
@@ -1292,10 +1313,8 @@ Ergänzungen zum beruflichen Auftrag:
 
 keine
 
-410.12
-
 2.7 Schulische Heilpädagogin und Schulischer Heilpädagoge (OS)
-Unterricht als Lehrperson für integrative Förderung oder als Kleinklassenund Sonderschullehrperson
+Unterricht als Lehrperson für integrative Förderung oder als Kleinklassen- und Sonderschullehrperson
 Unterrichtsverpflichtung:
 29 Lektionen
 Funktionsstufe:
@@ -1335,6 +1354,9 @@ keine
 
 2
 
+Fassung von Ziff. 2.8 gemäss Nachtrag vom 28. Oktober 2010
+
+410.12
 Unterrichtsverpflichtung:
 
 23 Lektionen
@@ -1347,10 +1369,6 @@ L 16
 Ergänzungen zum beruflichen Auftrag:
 
 keine
-
-Fassung von Ziff. 2.8 gemäss Nachtrag vom 28. Oktober 2010
-
-410.12
 
 2.10 Lehrperson für das Berufs- und Weiterbildungszentrum
 
@@ -1374,202 +1392,188 @@ Geändert durch Nachtrag vom 28. Oktober 2010
 
 Anhang 24
 Entlöhnung nach Funktionsstufen
+
 1. Funktionsstufen Lehrpersonen5
+Funktionsstufe Funktionswert
 
 4
+
 5
-6
-7
-8
 
-Lohn-
+Lohnminimum
 
-Funktionsstufe
+Erfahrungslohnanteil
 
-Funktionswert
+Lohnmaximum
 
 L1
 
 18
 
-minimum
-3'750
+3'770
+
+1'923
+
+5'693
 
 L2
 
 19
 
+3'950
+
+2'015
+
+5'965
+
 L3
-
-6
-
-Erfahrungslohnanteil7
-
-Lohn-
-
-1'913
-
-maximum8
-5'663
-
-3'930
-
-2'004
-
-5'934
 
 20
 
-4'140
+4'160
 
-2'111
+2'122
 
-6'251
+6'282
 
 L4
 
 21
 
-4'340
+4'370
 
-2'213
+2'229
 
-6'553
+6'599
 
 L5
 
 22
 
-4'550
+4'580
 
-2'321
+2'336
 
-6'871
+6'916
 
 L6
 
 23
 
-4'770
+4'800
 
-2'433
+2'448
 
-7'203
+7'248
 
 L7
 
 24
 
-5'010
+5'040
 
-2'555
+2'570
 
-7'565
+7'610
 
 L8
 
 25
 
-5'250
+5'280
 
-2'678
+2'693
 
-7'928
+7'973
 
 L9
 
 26
 
-5'520
+5'550
 
-2'815
+2'831
 
-8'335
+8'381
 
 L 10
 
 27
 
-5'790
+5'820
 
-2'953
+2'968
 
-8'743
+8'788
 
 L 11
 
 28
 
-6'070
+6'100
 
-3'096
+3'111
 
-9'166
+9'211
 
 L 12
 
 29
 
-6'390
+6'430
 
-3'259
+3'279
 
-9'649
+9'709
 
 L 13
 
 30
 
-6'710
+6'750
 
-3'422
+3'443
 
-10'132
+10'193
 
 L 14
 
 31
 
-7'040
+7'080
 
-3'590
+3'611
 
-10'630
+10'691
 
 L 15
 
 32
 
-7'390
+7'430
 
-3'769
+3'789
 
-11'159
+11'219
 
 L 16
 
 33
 
-7'750
+7'790
 
-3'953
+3'973
 
-11'703
+11'763
 
 Fassung von Anhang 2 gemäss AB über die Anpassungen im Lohnsystem des
 Staatspersonals und der Lehrpersonen vom 9. September 2008
-Fassung von Anhang 2 Ziff. 1 gemäss Nachtrag vom 22. November 2011
-Geändert durch Nachtrag vom 20. September 2022 und Nachtrag vom 17. Oktober
-2023
-Geändert durch Nachtrag vom 20. September 2022 und Nachtrag vom 17. Oktober
-2023
-Geändert durch Nachtrag vom 20. September 2022 und Nachtrag vom 17. Oktober
-2023
+Fassung von Anhang 2 Ziff. 1 gemäss Nachtrag vom 16. September 2025
 
 410.12
-
-2. Parameter für die Berechnung der Lohnleitlinien9
-Die Bandbreiten b, c und d umfassen je 6 Prozent bezogen auf die Lohnleitlinie.
+2. Parameter für die Berechnung der Lohnleitlinien6
+Die Bandbreiten b, c und d umfassen je 6 Prozent bezogen auf die
+Lohnleitlinie.
 Lohnband
 
 Mass- gebendes Lebensalter
@@ -1698,14 +1702,17 @@ L 16
 0.80 %
 
 3. Funktionsstufen 1 bis 16 für Lehrpersonen
-Das Personalamt hält die graphischen Darstellungen der Lohnbänder der
-Funktionsstufen 1 bis 16 zur Einsichtnahme zur Verfügung.
+Das Personalamt hält die graphischen Darstellungen der Lohnbänder
+der Funktionsstufen 1 bis 16 zur Einsichtnahme zur Verfügung.
 
-Anhang 310
-
-9
-10
+6
 
 Fassung gemäss Nachtrag vom 10. Dezember 2013
-Geändert durch Nachtrag vom 10. Dezember 2013, aufgehoben durch Nachtrag vom
-27. Mai 2021
+
+410.12
+Anhang 37
+
+7
+
+Geändert durch Nachtrag vom 10. Dezember 2013, aufgehoben durch Nachtrag
+vom 27. Mai 2021
