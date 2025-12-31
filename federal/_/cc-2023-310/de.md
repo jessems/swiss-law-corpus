@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/310"
 title: "Verordnung des SBFI vom 7. Juni 2023 über die berufliche Grundbildung Kosmetikerin/Kosmetiker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/310/20240801/de/xml/fedlex-data-admin-ch-eli-cc-2023-310-20240801-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/310/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2023-310-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung<br>Kosmetikerin/Kosmetiker<br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 7. Juni 2023 (Stand am 1. August 2024)
+vom 7. Juni 2023 (Stand am 1. Januar 2026)
 
 | 82113 | Kosmetikerin EFZ / Kosmetiker EFZ<br>Esthéticienne CFC / Esthéticien CFC<br>Estetista AFC |
 |---|---|
@@ -127,7 +127,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei der Anzahl Lektionen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts in ihrer Standardform. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -156,7 +156,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisationen der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisationen der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -269,7 +269,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Organisieren von Betriebsabläufen<br>Erfassen von Informationen zu Haut- und Körperzustand und Planen der Behandlungen<br>Durchführen von Behandlungen an Gesicht, Hals, Nacken und Dekolleté | 60 % |
 | 2 | Betreuen von Kundinnen und Kunden und Pflegen der Kundenbindung<br>Durchführen von Behandlungen an verschiedenen Körperregionen | 40 % |
 
-- c. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^10].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -376,7 +376,7 @@ Trägerinnen für die überbetrieblichen Kurse sind:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 12. Dezember 2006[^9] über die berufliche Grundbildung Kosmetikerin/Kosmetiker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 12. Dezember 2006[^11] über die berufliche Grundbildung Kosmetikerin/Kosmetiker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -384,9 +384,9 @@ Die Verordnung des SBFI vom 12. Dezember 2006[^9] über die berufliche Grundbild
 
 <sup>2</sup> Lernende, die ihre Bildung als Kosmetikerin oder Kosmetiker EFZ vor dem Inkrafttreten dieser Verordnung begonnen haben, schliessen sie nach bisherigem Recht ab, sofern der Abschluss vor dem 31. Dezember 2028 erfolgt.
 
-<sup>3</sup> Lernende, die nach dem Inkrafttreten dieser Verordnung eine verkürzte Ausbildung beginnen, die vor der erstmaligen Anwendung der Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Abs. 1) endet, absolvieren sie nach bisherigem Recht und schliessen sie nach bisherigem Recht ab, sofern der Abschluss vor dem 31. Dezember 2028 erfolgt.[^10]
+<sup>3</sup> Lernende, die nach dem Inkrafttreten dieser Verordnung eine verkürzte Ausbildung beginnen, die vor der erstmaligen Anwendung der Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Abs. 1) endet, absolvieren sie nach bisherigem Recht und schliessen sie nach bisherigem Recht ab, sofern der Abschluss vor dem 31. Dezember 2028 erfolgt.[^12]
 
-<sup>4</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Kosmetikerin oder Kosmetiker EFZ gemäss bisherigem Recht absolviert haben und dieses bis zum 31. Dezember 2028 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.[^11]
+<sup>4</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Kosmetikerin oder Kosmetiker EFZ gemäss bisherigem Recht absolviert haben und dieses bis zum 31. Dezember 2028 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.[^13]
 
 ###### Art. 26 Inkrafttreten
 
@@ -398,8 +398,10 @@ Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 [^4]: SR 822.115
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: Der Bildungsplan vom 7. Juni 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bzv.admin.ch > Berufe A–Z.
-[^8]: SR 412.101.241
-[^9]: [AS 2007 353; 2016 3647]
-[^10]: Fassung gemäss Ziff. I der V des SBFI vom 3. Juni 2024, in Kraft seit 1. Aug. 2024 (AS 2024 276).
-[^11]: Fassung gemäss Ziff. I der V des SBFI vom 3. Juni 2024, in Kraft seit 1. Aug. 2024 (AS 2024 276).
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: Der Bildungsplan vom 7. Juni 2023 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bzv.admin.ch > Berufe A–Z.
+[^9]: SR 412.101.241
+[^10]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^11]: [AS 2007 353; 2016 3647 ]
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 3. Juni 2024, in Kraft seit 1. Aug. 2024 (AS 2024 276).
+[^13]: Fassung gemäss Ziff. I der V des SBFI vom 3. Juni 2024, in Kraft seit 1. Aug. 2024 (AS 2024 276).
