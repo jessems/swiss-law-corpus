@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.31"
 title: "Verordnung über die Leistungen für Menschen mit Behinderungen"
 lang: "de"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254047/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257041/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34463"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Leistungen für Menschen mit Behinderungen (BLV)
-vom 22.11.2023 (Stand 01.07.2025)
+vom 22.11.2023 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 4 Absatz 4, Artikel 5 Absatz 4, Artikel 8 Absatz 2 und 3,
@@ -442,17 +442,12 @@ Dritte finanzierten behinderungsbedingten Leistungen vom fachlich plausibilisier
 Art. 26 Gewichtung
 1
 Die BPS gewichtet die geprüften und bereinigten Leistungsstunden, indem sie
-diese mit folgenden Referenzansätzen multipliziert:
-a
-A-Leistungen mit dem Referenzansatz
-b * B-Leistungen mit dem Referenzansatz
-c
-C-Leistungen mit dem Referenzansatz
+diese mit Referenzansätzen multipliziert. *
+2
 
-1
-0,81
-0,54
-
+Die Referenzansätze für die A-, B- und C-Leistungen werden berechnet, indem die Höhe der Entschädigung der jeweiligen Leistung (Art. 44 Abs. 1 Bst. a,
+b oder c) durch die Höhe der Entschädigung der A-Leistung (Art. 44 Abs. 1 Bst.
+a) dividiert wird. *
 Art. 27 Bemessung des Unterstützungsbedarfs und Empfehlung
 1
 Nach der Prüfung der Ergebnisse der individuellen Bedarfsermittlung sowie
@@ -591,11 +586,12 @@ Menschen mit Behinderungen dadurch eine grosse Härte entsteht.
 Art. 41 Anforderungen an die Ausbildung
 1
 A-Leistungen können nur Personen erbringen, die grundsätzlich eine
-einschlägige Ausbildung auf Tertiärstufe abgeschlossen haben.
+einschlägige Ausbildung auf Tertiärstufe abgeschlossen haben, sowie Angehörige. *
 2
 
 B-Leistungen können nur Personen erbringen, die grundsätzlich eine
-einschlägige Ausbildung auf Sekundarstufe II abgeschlossen haben.
+einschlägige Ausbildung auf Sekundarstufe II abgeschlossen haben, sowie
+Angehörige. *
 3
 
 C-Leistungen können ohne einschlägige Ausbildung erbracht werden.
@@ -620,11 +616,11 @@ AIS vorzulegen.
 Menschen mit Behinderungen sind verpflichtet, dem AIS die Ausbildungsnachweise nach Artikel 41 Absatz 1 und 2 vorzulegen von den von ihnen
 a
 b
-c
+c*
 
 angestellten Assistenzpersonen,
 beauftragten gelegentlichen Assistenzdienstleistenden,
-angestellten Angehörigen.
+…
 
 13
 
@@ -647,7 +643,7 @@ Art. 44
 Assistenzleistungen werden pro effektiv bezogene Leistungsstunde wie folgt
 entschädigt:
 a * A-Leistungen zu
-CHF 65.15
+CHF 65.75
 b * B-Leistungen zu
 CHF 52.95
 c * C-Leistungen zu
@@ -662,9 +658,9 @@ a * für A-Leistungen
 b * für B-Leistungen
 c * für C-Leistungen
 
-11,9 % von CHF 65.15
-12,7 % von CHF 52.95
-14,9 % von CHF 35.30
+CHF 7.81
+CHF 6.74
+CHF 5.27
 
 5.1.2 Bedarfsstufen
 Art. 45 Wohnheime und andere betreute kollektive Wohnformen
@@ -697,14 +693,9 @@ oder ganzem Präsenztag entschädigt.
 5.2.1 Tarife bei Assistenzdienstleistenden
 Art. 47
 1
-Die Tarife der nicht-personalen Leistungen für reguläre Assistenzdienstleistende betragen bei
-a * A-Leistungen
-7,7 % von CHF 65.15
-b * B-Leistungen
-9,4 % von CHF 52.95
-c * C-Leistungen
-14,2 % von CHF 35.30
+Die Tarife der nicht-personalen Leistungen für reguläre Assistenzdienstleistende betragen bei A-, B- und C-Leistungen jeweils 5.00 Franken. *
 2
+
 Gelegentlichen Assistenzdienstleistenden werden keine nicht-personalen
 Leistungen ausgerichtet.
 
@@ -716,88 +707,160 @@ Art. 48 Anerkannte Plätze in Wohnheimen
 1
 Die Tarife für nicht-personale Leistungen für Plätze eines Wohnheims, die anerkannt sind, betragen pro
 a * einem Drittel eines Aufenthaltstags
-CHF 85.70
+CHF 87.40
 b * zwei Dritteln eines Aufenthaltstags
-CHF 106.40
+CHF 109.70
 c * ganzem Aufenthaltstag
-CHF 127.10
+CHF 132.00
 d
 Abwesenheitstag
 CHF 65.00
 2
-Von den Tarifen nach Absatz 1 müssen jeweils 34.90 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden. *
+Von den Tarifen nach Absatz 1 müssen jeweils 34.00 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat ausgewiesen werden. *
+3
+
+Die Tarife für nicht-personale Leistungen (ab Pflegestufe 3) für Plätze eines
+Wohnheims, die anerkannt und auf der Pflegeheimliste sind, betragen pro *
+a * einem Drittel eines Aufenthaltstags
+b * zwei Dritteln eines Aufenthaltstags
+c * ganzem Aufenthaltstag
+
+CHF 146.00
+CHF 158.50
+CHF 170.95
 
 15
 
 860.31
 
-3
-
-Die Tarife für nicht-personale Leistungen für Plätze eines Wohnheims, die anerkannt und auf der Pflegeheimliste sind, betragen pro
-a * einem Drittel eines Aufenthaltstags
-CHF 146.10
-b * zwei Dritteln eines Aufenthaltstags
-CHF 158.70
-c * ganzem Aufenthaltstag
-CHF 171.25
 d * Abwesenheitstag
 CHF 133.55
+3a
+Die Tarife für nicht-personale Leistungen (Pflegestufe 2) für Plätze eines
+Wohnheims, die anerkannt und auf der Pflegeheimliste sind, betragen pro *
+a * einem Drittel eines Aufenthaltstags
+CHF 139.40
+b * zwei Dritteln eines Aufenthaltstags
+CHF 151.80
+c * ganzem Aufenthaltstag
+CHF 164.30
+d * Abwesenheitstag
+CHF 126.90
+3b
+Die Tarife für nicht-personale Leistungen (Pflegestufe 1) für Plätze eines
+Wohnheims, die anerkannt und auf der Pflegeheimliste sind, betragen pro *
+a * einem Drittel eines Aufenthaltstags
+CHF 125.30
+b * zwei Dritteln eines Aufenthaltstags
+CHF 137.70
+c * ganzem Aufenthaltstag
+CHF 150.20
+d * Abwesenheitstag
+CHF 112.80
+3c
+Die Tarife für nicht-personale Leistungen (Pflegestufe 0) für Plätze eines
+Wohnheims, die anerkannt und auf der Pflegeheimliste sind, betragen pro *
+a * einem Drittel eines Aufenthaltstags
+CHF 123.00
+b * zwei Dritteln eines Aufenthaltstags
+CHF 135.50
+c * ganzem Aufenthaltstag
+CHF 147.95
+d * Abwesenheitstag
+CHF 110.55
 4
-Von den Tarifen nach Absatz 3 müssen jeweils 34.90 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden. *
+Von den Tarifen nach Absatz 3 bis 3c müssen jeweils 34.00 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat ausgewiesen werden. *
 Art. 49 Nicht anerkannte Plätze in Wohnheimen
 1
 Die Tarife für nicht-personale Leistungen für Plätze eines Wohnheims, die
 nicht anerkannt sind, betragen pro
 a * einem Drittel eines Aufenthaltstags
-CHF 78.80
+CHF 80.65
 b * zwei Dritteln eines Aufenthaltstags
-CHF 97.60
+CHF 101.30
 c * ganzem Aufenthaltstag
-CHF 116.40
+CHF 122.00
 d
 Abwesenheitstag
 CHF 60.00
 2
-Von den Tarifen nach Absatz 1 müssen jeweils 29.90 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden. *
-3
-
-Die Tarife für nicht-personale Leistungen für Plätze eines Wohnheims, die
-nicht anerkannt, aber auf der Pflegeheimliste sind, betragen pro
-a * einem Drittel eines Aufenthaltstags
-CHF 146.10
-b * zwei Dritteln eines Aufenthaltstags
-CHF 158.70
-c * ganzem Aufenthaltstag
-CHF 171.25
-d * Abwesenheitstag
-CHF 133.55
-4
-Von den Tarifen nach Absatz 3 müssen jeweils 34.90 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden. *
-Art. 50 Plätze in anderen betreuten kollektiven Wohnformen
-1
-Die Tarife für nicht-personale Leistungen für Plätze anderer betreuter kollektiver Wohnformen betragen pro
-a*
-b*
-c*
-d
-
-einem Drittel eines Aufenthaltstags
-zwei Dritteln eines Aufenthaltstags
-ganzem Aufenthaltstag
-Abwesenheitstag
-
-CHF 67.60
-CHF 80.10
-CHF 92.70
-CHF 55.00
+Von den Tarifen nach Absatz 1 müssen jeweils 29.00 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat ausgewiesen werden. *
 
 860.31
 
 16
 
-2
+3
 
-Von den Tarifen nach Absatz 1 müssen jeweils 24.90 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden. *
+Die Tarife für nicht-personale Leistungen (ab Pflegestufe 3) für Plätze eines
+Wohnheims, die nicht anerkannt, aber auf der Pflegeheimliste sind, betragen
+pro *
+a * einem Drittel eines Aufenthaltstags
+CHF 146.00
+b * zwei Dritteln eines Aufenthaltstags
+CHF 158.50
+c * ganzem Aufenthaltstag
+CHF 170.95
+d * Abwesenheitstag
+CHF 133.55
+3a
+Die Tarife für nicht-personale Leistungen (Pflegestufe 2) für Plätze eines
+Wohnheims, die nicht anerkannt, aber auf der Pflegeheimliste sind, betragen
+pro *
+a * einem Drittel eines Aufenthaltstags
+CHF 139.40
+b * zwei Dritteln eines Aufenthaltstags
+CHF 151.80
+c * ganzem Aufenthaltstags
+CHF 164.30
+d * Abwesenheitstag
+CHF 126.90
+3b
+Die Tarife für nicht-personale Leistungen (Pflegestufe 1) für Plätze eines
+Wohnheims, die nicht anerkannt, aber auf der Pflegeheimliste sind, betragen
+pro *
+a * einem Drittel eines Aufenthaltstags
+CHF 125.30
+b * zwei Dritteln eines Aufenthaltstags
+CHF 137.70
+c * ganzem Aufenthaltstag
+CHF 150.20
+d * Abwesenheitstag
+CHF 112.80
+3c
+Die Tarife für nicht-personale Leistungen (Pflegestufe 0) für Plätze eines
+Wohnheims, die nicht anerkannt, aber auf der Pflegeheimliste sind, betragen
+pro *
+a * einem Drittel eines Aufenthaltstags
+CHF 123.00
+b * zwei Dritteln eines Aufenthaltstags
+CHF 135.50
+c * ganzem Aufenthaltstag
+CHF 147.95
+d * Abwesenheitstag
+CHF 110.55
+4
+Von den Tarifen nach Absatz 3 bis 3c müssen jeweils 34.00 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat ausgewiesen werden. *
+Art. 50 Plätze in anderen betreuten kollektiven Wohnformen
+1
+Die Tarife für nicht-personale Leistungen für Plätze anderer betreuter kollektiver Wohnformen betragen pro
+a * einem Drittel eines Aufenthaltstags
+b * zwei Dritteln eines Aufenthaltstags
+
+CHF 69.00
+CHF 83.00
+
+17
+
+860.31
+
+c * ganzem Aufenthaltstag
+CHF 97.00
+d
+Abwesenheitstag
+CHF 55.00
+2
+Von den Tarifen nach Absatz 1 müssen jeweils 24.00 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat ausgewiesen werden. *
 
 5.2.2.2 Tarife für Menschen mit Behinderungen, die keine jährlichen
 Ergänzungsleistungen beziehen
@@ -807,32 +870,32 @@ Beziehen Menschen mit Behinderungen keine Ergänzungsleistungen, können
 Wohnheime und andere betreute kollektive Wohnformen die Tarife der nichtpersonalen Leistungen frei festlegen.
 2
 
-Von den Tarifen nach Absatz 1 müssen mindestens folgende Beträge als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden:
-a * bei Plätzen in Wohnheimen, die anerkannt sind:
-CHF 34.90
+Von den Tarifen nach Absatz 1 müssen mindestens folgende Beträge als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat ausgewiesen werden: *
+a * bei Plätzen in Wohnheimen, die anerkannt sind
+CHF 34.00
 b * bei Plätzen in Wohnheimen, die anerkannt und auf der Pflegeheimliste
-sind:
-CHF 34.90
-c * bei Plätzen in Wohnheimen, die nicht anerkannt sind:
-CHF 29.90
-d * bei Plätzen in Wohnheimen, die nicht anerkannt, aber auf der Pflegeheimliste sind:
-CHF 34.90
-e * bei Plätzen in anderen betreuten kollektiven Wohnformen:
-CHF 24.90
+sind
+CHF 34.00
+c * bei Plätzen in Wohnheimen, die nicht anerkannt sind
+CHF 29.00
+d * bei Plätzen in Wohnheimen, die nicht anerkannt, aber auf der Pflegeheimliste sind
+CHF 34.00
+e * bei Plätzen in anderen betreuten kollektiven Wohnformen
+CHF 24.00
 
 5.2.3 Tarife in anerkannten Tagesstätten
 Art. 52
 1
-Die Tarife der nicht-personalen Leistungen für anerkannte Tagesstätten betragen pro ganzem Präsenztag 50.90 Franken und pro halbem Präsenztag
-25.45 Franken. *
+Die Tarife der nicht-personalen Leistungen für anerkannte Tagesstätten betragen pro ganzem Präsenztag 50.70 Franken und pro halbem Präsenztag
+25.35 Franken. *
 2
 
-Von den Tarifen nach Absatz 1 müssen pro ganzem Präsenztag 19.15 Franken und pro halbem Präsenztag 9.60 Franken als Infrastrukturpauschale
-zweckgebunden verwendet und in der Buchhaltung separat verbucht werden. *
-
-17
+Von den Tarifen nach Absatz 1 müssen pro ganzem Präsenztag 18.70 Franken und pro halbem Präsenztag 9.35 Franken als Infrastrukturpauschale
+zweckgebunden verwendet und in der Buchhaltung separat ausgewiesen werden. *
 
 860.31
+
+18
 
 6 Abrechnung der personalen Leistungen
 6.1 Abrechnungsmodalitäten
@@ -874,9 +937,9 @@ Sie können die Rechnungen manuell oder durch automatische Freigabe genehmigen.
 
 Nach erfolgter Genehmigung löst das AIS die Zahlung aus.
 
-860.31
+19
 
-18
+860.31
 
 6.4 Pflichten der Menschen mit Behinderungen
 Art. 57
@@ -918,9 +981,9 @@ Tagesstätten aufgrund einer nicht geplanten Abwesenheit der Menschen mit
 Behinderungen pro Abwesenheitsereignis für eine Dauer bis zu 30 Tagen Leistungen aus, die geplant gewesen sind, jedoch nicht mehr als für 180 Tage pro
 Jahr.
 
-19
-
 860.31
+
+20
 
 2
 
@@ -952,9 +1015,9 @@ nach OR für ein unbefristetes Arbeitsverhältnis dauert.
 
 SR 220
 
-860.31
+21
 
-20
+860.31
 
 Art. 62 Auszahlung im Todesfall der Assistenzperson
 1
@@ -991,9 +1054,9 @@ Das AIS richtet den Tagesstätten bei nicht geplanten Abwesenheiten die Tarife n
 
 Die Dauer richtet sich nach Artikel 59 Absatz 1.
 
-21
-
 860.31
+
+22
 
 Art. 65 Auszahlung im Todesfall der Menschen mit Behinderungen
 1
@@ -1050,9 +1113,9 @@ die Deckung des behinderungsbedingten Unterstützungsbedarfs der Menschen mit Be
 die Durchlässigkeit und Wahlfreiheit beim Leistungsbezug,
 die Steuerung der Kosten.
 
-860.31
+23
 
-22
+860.31
 
 3
 
@@ -1100,9 +1163,9 @@ BSG 860.2
 https://ch-sodk.s3.amazonaws.com/media/files/06_17.04.01_Qualit%C3%A4tsrichtlinien_dt.pdf
 10)
 
-23
-
 860.31
+
+24
 
 Art. 72 Voraussetzungen für Tages- und Werkstätten
 1
@@ -1162,13 +1225,11 @@ a
 
 der Nachweis, dass die Voraussetzungen von Artikel 5 Absatz 1 IFEG erfüllt werden,
 
-860.31
-b
-c
-d
-e
+25
 
-24
+860.31
+
+b
 
 die gültige Betriebsbewilligung für den konkreten Standort des Wohnheims oder der anderen betreuten kollektiven Wohnform,
 der Nachweis, dass ein Angebot zur Betreuung von mindestens zehn
@@ -1176,6 +1237,10 @@ Menschen mit Behinderungen besteht,
 der Nachweis, dass die IVSE-Rahmenrichtlinie zu den Qualitätsanforderungen erfüllt werden,
 der Nachweis, dass das Wohnheim über genügend Fachpersonen für die
 Durchführung der individuellen Bedarfsermittlungen verfügt.
+
+c
+d
+e
 
 Art. 76 Anerkennungserteilung
 1
@@ -1215,9 +1280,9 @@ Vergütungsbericht,
 Bestätigung der Revisionsstelle betreffend Internes Kontrollsystem (IKS),
 sofern ein IKS erforderlich ist,
 
-25
-
 860.31
+
+26
 
 h
 
@@ -1275,9 +1340,9 @@ SWISS GAAP FER; zu beziehen bei: http://www.verlagskv.ch/ (Webshop)
 
 13)
 
-860.31
+27
 
-26
+860.31
 
 b
 
@@ -1316,9 +1381,9 @@ Art. 85 Zuteilung
 Das AIS teilt Menschen mit Behinderungen nach Eingang des Gesuchs um
 eine Leistungsgutsprache in den zur Verfügung stehenden Quartalen zu.
 
-27
-
 860.31
+
+28
 
 2
 
@@ -1362,10 +1427,10 @@ kann der Regierungsrat zusätzlich einen Investitionsbeitrag gewähren.
 
 Damit der Investitionsbeitrag gewährt wird, müssen die Wohnheime, Tagesund Werkstätten nachweisen, dass es sich um ungedeckte zwingende Mehrkosten handelt, die nicht anderweitig finanziert werden können.
 
-860.31
+29
 3
 
-28
+860.31
 
 Der Investitionsbeitrag ist auf 20 Prozent der gesamten Bausumme begrenzt.
 
@@ -1406,9 +1471,9 @@ mit eingeschränkter Handlungsfähigkeit werden die Beistandspersonen für Aufw�
 
 Die Auszahlung erfolgt, nachdem die Leistungsgutsprache rechtskräftig verfügt worden ist.
 
-29
-
 860.31
+
+30
 
 15 Schlussbestimmungen
 Art. 93 Änderung von Erlassen
@@ -1467,9 +1532,9 @@ in CHF
 
 7,9
 
-388 *
+391 *
 
-12.90 *
+13.05 *
 
 2
 
@@ -1477,9 +1542,9 @@ in CHF
 
 11,9
 
-648 *
+654 *
 
-21.60 *
+21.80 *
 
 3
 
@@ -1487,9 +1552,9 @@ in CHF
 
 15,9
 
-909 *
+917 *
 
-30.30 *
+30.55 *
 
 4
 
@@ -1497,9 +1562,9 @@ in CHF
 
 19,9
 
-1169 *
+1180 *
 
-39.00 *
+39.35 *
 
 5
 
@@ -1507,9 +1572,9 @@ in CHF
 
 23,9
 
-1430 *
+1443 *
 
-47.65 *
+48.10 *
 
 6
 
@@ -1517,9 +1582,9 @@ in CHF
 
 27,9
 
-1691 *
+1706 *
 
-56.35 *
+56.85 *
 
 7
 
@@ -1527,9 +1592,9 @@ in CHF
 
 33,9
 
-2016 *
+2035 *
 
-67.20 *
+67.85 *
 
 14)
 15)
@@ -1537,9 +1602,9 @@ in CHF
 BSG 154.21
 BSG 860.111
 
-860.31
+31
 
-30
+860.31
 
 Bedarfsstufe
 
@@ -1558,9 +1623,9 @@ Tag
 
 39,9
 
-2407 *
+2429 *
 
-80.25 *
+81.00 *
 
 9
 
@@ -1568,9 +1633,9 @@ Tag
 
 45,9
 
-2798 *
+2824 *
 
-93.25 *
+94.15 *
 
 10
 
@@ -1578,9 +1643,9 @@ Tag
 
 51,9
 
-3189 *
+3218 *
 
-106.30 *
+107.30 *
 
 11
 
@@ -1588,9 +1653,9 @@ Tag
 
 57,9
 
-3580 *
+3613 *
 
-119.35 *
+120.45 *
 
 12
 
@@ -1598,9 +1663,9 @@ Tag
 
 63,9
 
-3971 *
+4007 *
 
-132.35 *
+133.60 *
 
 13
 
@@ -1608,9 +1673,9 @@ Tag
 
 75,9
 
-4557 *
+4599 *
 
-151.90 *
+153.30 *
 
 14
 
@@ -1618,9 +1683,9 @@ Tag
 
 87,9
 
-5339 *
+5388 *
 
-177.95 *
+179.60 *
 
 15
 
@@ -1628,9 +1693,9 @@ Tag
 
 99,9
 
-6121 *
+6177 *
 
-204.05 *
+205.90 *
 
 16
 
@@ -1638,9 +1703,9 @@ Tag
 
 111,9
 
-6903 *
+6966 *
 
-230.10 *
+232.20 *
 
 17
 
@@ -1648,9 +1713,9 @@ Tag
 
 123,9
 
-7684 *
+7755 *
 
-256.15 *
+258.50 *
 
 18
 
@@ -1658,9 +1723,9 @@ Tag
 
 135,9
 
-8466 *
+8544 *
 
-282.20 *
+284.80 *
 
 19
 
@@ -1668,9 +1733,9 @@ Tag
 
 147,9
 
-9248 *
+9333 *
 
-308.25 *
+311.10 *
 
 20
 
@@ -1678,9 +1743,9 @@ Tag
 
 160
 
-10'033 *
+10'126 *
 
-334.40 *
+337.45 *
 
 A2 Anhang 2 zu Artikel 29 und 46
 Art. A2-1
@@ -1718,7 +1783,7 @@ in CHF
 
 7,9
 
-17.90 *
+18.05 *
 
 2
 
@@ -1726,11 +1791,11 @@ in CHF
 
 11,9
 
-29.90 *
-
-31
+30.20 *
 
 860.31
+
+32
 
 Bedarfsstufen
 
@@ -1748,7 +1813,7 @@ Beitrag pro Präsenztag *
 
 15,9
 
-42.00 *
+42.30 *
 
 4
 
@@ -1756,7 +1821,7 @@ Beitrag pro Präsenztag *
 
 22,9
 
-58.50 *
+59.00 *
 
 5
 
@@ -1764,7 +1829,7 @@ Beitrag pro Präsenztag *
 
 29,9
 
-79.50 *
+80.30 *
 
 6
 
@@ -1772,7 +1837,7 @@ Beitrag pro Präsenztag *
 
 36,9
 
-100.60 *
+101.50 *
 
 7
 
@@ -1780,7 +1845,7 @@ Beitrag pro Präsenztag *
 
 43,9
 
-121.60 *
+122.80 *
 
 8
 
@@ -1788,7 +1853,7 @@ Beitrag pro Präsenztag *
 
 55,9
 
-150.20 *
+151.60 *
 
 9
 
@@ -1796,7 +1861,7 @@ Beitrag pro Präsenztag *
 
 67,9
 
-186.30 *
+188.00 *
 
 10
 
@@ -1804,7 +1869,7 @@ Beitrag pro Präsenztag *
 
 80
 
-222.50 *
+224.60 *
 
 Bern, 22. November 2023
 
@@ -1812,9 +1877,9 @@ Im Namen des Regierungsrates
 Der Präsident: Müller
 Der Staatsschreiber: Auer
 
-860.31
+33
 
-32
+860.31
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -2037,9 +2102,9 @@ BAG-Fundstelle
 24-057
 24-057
 
-33
-
 860.31
+
+34
 
 Beschluss
 20.11.2024
@@ -2190,9 +2255,9 @@ geändert
 
 24-057
 
-860.31
+35
 
-34
+860.31
 
 Beschluss
 20.11.2024
@@ -2282,154 +2347,6 @@ Tabelle, "12" /
 "Beitrag pro Monat"
 Art. A1-1 Abs. 1,
 Tabelle, "12" /
-"max. Beitrag pro
-Tag"
-
-Änderung
-geändert
-
-BAG-Fundstelle
-24-057
-
-geändert
-
-24-057
-
-geändert
-
-24-057
-
-geändert
-
-24-057
-
-geändert
-
-24-057
-
-geändert
-
-24-057
-
-geändert
-
-24-057
-
-geändert
-
-24-057
-
-geändert
-
-24-057
-
-geändert
-
-24-057
-
-geändert
-
-24-057
-
-geändert
-
-24-057
-
-35
-
-860.31
-
-Beschluss
-20.11.2024
-
-Inkrafttreten
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-Element
-Art. A1-1 Abs. 1,
-Tabelle, "13" /
-"Beitrag pro Monat"
-Art. A1-1 Abs. 1,
-Tabelle, "13" /
-"max. Beitrag pro
-Tag"
-Art. A1-1 Abs. 1,
-Tabelle, "14" /
-"Beitrag pro Monat"
-Art. A1-1 Abs. 1,
-Tabelle, "14" /
-"max. Beitrag pro
-Tag"
-Art. A1-1 Abs. 1,
-Tabelle, "15" /
-"Beitrag pro Monat"
-Art. A1-1 Abs. 1,
-Tabelle, "15" /
-"max. Beitrag pro
-Tag"
-Art. A1-1 Abs. 1,
-Tabelle, "16" /
-"Beitrag pro Monat"
-Art. A1-1 Abs. 1,
-Tabelle, "16" /
-"max. Beitrag pro
-Tag"
-Art. A1-1 Abs. 1,
-Tabelle, "17" /
-"Beitrag pro Monat"
-Art. A1-1 Abs. 1,
-Tabelle, "17" /
-"max. Beitrag pro
-Tag"
-Art. A1-1 Abs. 1,
-Tabelle, "18" /
-"Beitrag pro Monat"
-Art. A1-1 Abs. 1,
-Tabelle, "18" /
 "max. Beitrag pro
 Tag"
 
@@ -2539,36 +2456,47 @@ Inkrafttreten
 
 Element
 Art. A1-1 Abs. 1,
-Tabelle, "19" /
+Tabelle, "13" /
 "Beitrag pro Monat"
 Art. A1-1 Abs. 1,
-Tabelle, "19" /
+Tabelle, "13" /
 "max. Beitrag pro
 Tag"
 Art. A1-1 Abs. 1,
-Tabelle, "20" /
+Tabelle, "14" /
 "Beitrag pro Monat"
 Art. A1-1 Abs. 1,
-Tabelle, "20" /
+Tabelle, "14" /
 "max. Beitrag pro
 Tag"
-Art. A2-1 Abs. 1,
-Tabelle, "Beitrag
-pro Präsenztag"
-Art. A2-1 Abs. 1,
-Tabelle, "1" / "Beitrag pro Präsenztag"
-Art. A2-1 Abs. 1,
-Tabelle, "2" / "Beitrag pro Präsenztag"
-Art. A2-1 Abs. 1,
-Tabelle, "3" / "Beitrag pro Präsenztag"
-Art. A2-1 Abs. 1,
-Tabelle, "4" / "Beitrag pro Präsenztag"
-Art. A2-1 Abs. 1,
-Tabelle, "5" / "Beitrag pro Präsenztag"
-Art. A2-1 Abs. 1,
-Tabelle, "6" / "Beitrag pro Präsenztag"
-Art. A2-1 Abs. 1,
-Tabelle, "7" / "Beitrag pro Präsenztag"
+Art. A1-1 Abs. 1,
+Tabelle, "15" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "15" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "16" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "16" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "17" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "17" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "18" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "18" /
+"max. Beitrag pro
+Tag"
 
 Änderung
 geändert
@@ -2588,7 +2516,7 @@ geändert
 
 24-057
 
-umbenannt
+geändert
 
 24-057
 
@@ -2638,9 +2566,212 @@ Inkrafttreten
 
 01.01.2025
 
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "19" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "19" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "20" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "20" /
+"max. Beitrag pro
+Tag"
+Art. A2-1 Abs. 1,
+Tabelle, "Beitrag
+pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "1" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "2" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "3" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "4" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "5" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "6" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "7" / "Beitrag pro Präsenztag"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+umbenannt
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+860.31
+
+38
+
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
 11.06.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
 
 01.07.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Art. A2-1 Abs. 1,
@@ -2651,41 +2782,19 @@ Art. A2-1 Abs. 1,
 Tabelle, "10" /
 "Beitrag pro Präsenztag"
 Art. 26 Abs. 1, b
-
-Änderung
-geändert
-
-BAG-Fundstelle
-24-057
-
-geändert
-
-24-057
-
-geändert
-
-24-057
-
-geändert
-
-25-053
-
-860.31
-
-38
-
-Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 20 Abs. 2
+Art. 26 Abs. 1
+Art. 26 Abs. 1, a
 Art. 26 Abs. 1, b
-Art. 36 Abs. 1
+Art. 26 Abs. 1, c
+Art. 26 Abs. 2
+Art. 41 Abs. 1
+Art. 41 Abs. 2
+Art. 42 Abs. 2, c
 Art. 44 Abs. 1, a
-Art. 44 Abs. 1, b
-Art. 44 Abs. 1, c
 Art. 44 Abs. 2, a
 Art. 44 Abs. 2, b
 Art. 44 Abs. 2, c
+Art. 47 Abs. 1
 Art. 47 Abs. 1, a
 Art. 47 Abs. 1, b
 Art. 47 Abs. 1, c
@@ -2693,24 +2802,189 @@ Art. 48 Abs. 1, a
 Art. 48 Abs. 1, b
 Art. 48 Abs. 1, c
 Art. 48 Abs. 2
+Art. 48 Abs. 3
 Art. 48 Abs. 3, a
-Art. 48 Abs. 3, b
 Art. 48 Abs. 3, c
 Art. 48 Abs. 3, d
+Art. 48 Abs. 3a
+Art. 48 Abs. 3b
+Art. 48 Abs. 3c
 Art. 48 Abs. 4
 Art. 49 Abs. 1, a
 Art. 49 Abs. 1, b
 Art. 49 Abs. 1, c
 Art. 49 Abs. 2
+Art. 49 Abs. 3
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+25-053
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+
+39
+
+860.31
+
+Beschluss
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+
+Inkrafttreten
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+Element
 Art. 49 Abs. 3, a
-Art. 49 Abs. 3, b
 Art. 49 Abs. 3, c
 Art. 49 Abs. 3, d
+Art. 49 Abs. 3a
+Art. 49 Abs. 3b
+Art. 49 Abs. 3c
 Art. 49 Abs. 4
 Art. 50 Abs. 1, a
 Art. 50 Abs. 1, b
 Art. 50 Abs. 1, c
 Art. 50 Abs. 2
+Art. 51 Abs. 2
 Art. 51 Abs. 2, a
 Art. 51 Abs. 2, b
 Art. 51 Abs. 2, c
@@ -2718,124 +2992,34 @@ Art. 51 Abs. 2, d
 Art. 51 Abs. 2, e
 Art. 52 Abs. 1
 Art. 52 Abs. 2
-
-Beschluss
-22.11.2023
-20.11.2024
-11.06.2025
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-
-Inkrafttreten
-01.01.2024
-01.01.2025
-01.07.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
+Art. A1-1 Abs. 1,
+Tabelle, "1" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "1" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "2" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "2" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "3" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "3" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "4" / "Beitrag pro Monat"
 
 Änderung
-Erstfassung
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -2852,61 +3036,766 @@ geändert
 geändert
 
 BAG-Fundstelle
-23-087
-24-057
-25-053
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
 
-39
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+860.31
+
+40
+
+Beschluss
+26.11.2025
+
+Inkrafttreten
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
 Element
-Art. 65 Abs. 2
 Art. A1-1 Abs. 1,
-Tabelle, "Beitrag
-pro Monat"
-Art. A1-1 Abs. 1,
-Tabelle, "1" / "Beitrag pro Monat"
-Art. A1-1 Abs. 1,
-Tabelle, "1" /
+Tabelle, "4" /
 "max. Beitrag pro
 Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "5" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "5" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "6" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "6" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "7" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "7" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "8" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "8" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "9" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "9" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "10" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "10" /
+"max. Beitrag pro
+Tag"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+41
+
+860.31
+
+Beschluss
+26.11.2025
+
+Inkrafttreten
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "11" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "11" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "12" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "12" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "13" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "13" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "14" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "14" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "15" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "15" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "16" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "16" /
+"max. Beitrag pro
+Tag"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+860.31
+
+42
+
+Beschluss
+26.11.2025
+
+Inkrafttreten
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "17" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "17" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "18" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "18" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "19" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "19" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "20" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "20" /
+"max. Beitrag pro
+Tag"
+Art. A2-1 Abs. 1,
+Tabelle, "1" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "2" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "3" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "4" / "Beitrag pro Präsenztag"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+43
+
+860.31
+
+Beschluss
+26.11.2025
+
+Inkrafttreten
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Element
+Art. A2-1 Abs. 1,
+Tabelle, "5" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "6" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "7" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "8" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "9" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "10" /
+"Beitrag pro Präsenztag"
+Art. 44 Abs. 1, a
+Art. 44 Abs. 2, a
+Art. 48 Abs. 3, a
+Art. 48 Abs. 3, b
+Art. 48 Abs. 3, c
+Art. 48 Abs. 3, d
+Art. 48 Abs. 3a, a
+Art. 48 Abs. 3a, b
+Art. 48 Abs. 3a, c
+Art. 48 Abs. 3a, d
+Art. 48 Abs. 3b, a
+Art. 48 Abs. 3b, b
+Art. 48 Abs. 3b, c
+Art. 48 Abs. 3b, d
+Art. 48 Abs. 3c, a
+Art. 48 Abs. 3c, b
+Art. 48 Abs. 3c, c
+Art. 48 Abs. 3c, d
+Art. 49 Abs. 3, a
+Art. 49 Abs. 3, b
+Art. 49 Abs. 3, c
+Art. 49 Abs. 3, d
+
+Änderung
+geändert
+
+BAG-Fundstelle
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+
+25-108
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+
+860.31
+
+44
+
+Beschluss
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+
+Inkrafttreten
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+Element
+Art. 49 Abs. 3a, a
+Art. 49 Abs. 3a, b
+Art. 49 Abs. 3a, c
+Art. 49 Abs. 3a, d
+Art. 49 Abs. 3b, a
+Art. 49 Abs. 3b, b
+Art. 49 Abs. 3b, c
+Art. 49 Abs. 3b, d
+Art. 49 Abs. 3c, a
+Art. 49 Abs. 3c, b
+Art. 49 Abs. 3c, c
+Art. 49 Abs. 3c, d
+Art. A1-1 Abs. 1,
+Tabelle, "1" / "Beitrag pro Monat"
 Art. A1-1 Abs. 1,
 Tabelle, "2" / "Beitrag pro Monat"
 Art. A1-1 Abs. 1,
@@ -2933,126 +3822,132 @@ Tabelle, "5" /
 Tag"
 Art. A1-1 Abs. 1,
 Tabelle, "6" / "Beitrag pro Monat"
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+45
+
+860.31
+
+Beschluss
+10.12.2025
+
+Inkrafttreten
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+Element
 Art. A1-1 Abs. 1,
 Tabelle, "6" /
 "max. Beitrag pro
 Tag"
-
-860.31
-Beschluss
-20.11.2024
-20.11.2024
-
-Inkrafttreten
-01.01.2025
-01.01.2025
-
-Änderung
-geändert
-umbenannt
-
-BAG-Fundstelle
-24-057
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-860.31
-Element
 Art. A1-1 Abs. 1,
 Tabelle, "7" / "Beitrag pro Monat"
 Art. A1-1 Abs. 1,
@@ -3088,114 +3983,116 @@ Tag"
 Art. A1-1 Abs. 1,
 Tabelle, "12" /
 "Beitrag pro Monat"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+860.31
+
+46
+
+Beschluss
+10.12.2025
+
+Inkrafttreten
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+Element
 Art. A1-1 Abs. 1,
 Tabelle, "12" /
 "max. Beitrag pro
 Tag"
-
-40
-Beschluss
-20.11.2024
-
-Inkrafttreten
-01.01.2025
-
-Änderung
-geändert
-
-BAG-Fundstelle
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-geändert
-
-24-057
-
-41
-Element
 Art. A1-1 Abs. 1,
 Tabelle, "13" /
 "Beitrag pro Monat"
@@ -3234,115 +4131,117 @@ Tag"
 Art. A1-1 Abs. 1,
 Tabelle, "18" /
 "Beitrag pro Monat"
-Art. A1-1 Abs. 1,
-Tabelle, "18" /
-"max. Beitrag pro
-Tag"
-
-860.31
-Beschluss
-20.11.2024
-
-Inkrafttreten
-01.01.2025
 
 Änderung
 geändert
 
 BAG-Fundstelle
-24-057
-
-20.11.2024
-
-01.01.2025
+25-137
 
 geändert
 
-24-057
-
-20.11.2024
-
-01.01.2025
+25-137
 
 geändert
 
-24-057
-
-20.11.2024
-
-01.01.2025
+25-137
 
 geändert
 
-24-057
-
-20.11.2024
-
-01.01.2025
+25-137
 
 geändert
 
-24-057
-
-20.11.2024
-
-01.01.2025
+25-137
 
 geändert
 
-24-057
-
-20.11.2024
-
-01.01.2025
+25-137
 
 geändert
 
-24-057
-
-20.11.2024
-
-01.01.2025
+25-137
 
 geändert
 
-24-057
-
-20.11.2024
-
-01.01.2025
+25-137
 
 geändert
 
-24-057
-
-20.11.2024
-
-01.01.2025
+25-137
 
 geändert
 
-24-057
-
-20.11.2024
-
-01.01.2025
+25-137
 
 geändert
 
-24-057
-
-20.11.2024
-
-01.01.2025
+25-137
 
 geändert
 
-24-057
+25-137
+
+47
 
 860.31
+
+Beschluss
+10.12.2025
+
+Inkrafttreten
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
 Element
 Art. A1-1 Abs. 1,
+Tabelle, "18" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
 Tabelle, "19" /
 "Beitrag pro Monat"
 Art. A1-1 Abs. 1,
@@ -3356,9 +4255,6 @@ Art. A1-1 Abs. 1,
 Tabelle, "20" /
 "max. Beitrag pro
 Tag"
-Art. A2-1 Abs. 1,
-Tabelle, "Beitrag
-pro Präsenztag"
 Art. A2-1 Abs. 1,
 Tabelle, "1" / "Beitrag pro Präsenztag"
 Art. A2-1 Abs. 1,
@@ -3374,7 +4270,830 @@ Tabelle, "6" / "Beitrag pro Präsenztag"
 Art. A2-1 Abs. 1,
 Tabelle, "7" / "Beitrag pro Präsenztag"
 
-42
+Änderung
+geändert
+
+BAG-Fundstelle
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+860.31
+
+48
+
+Beschluss
+10.12.2025
+
+Inkrafttreten
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+Element
+Art. A2-1 Abs. 1,
+Tabelle, "8" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "9" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "10" /
+"Beitrag pro Präsenztag"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+25-137
+
+geändert
+
+25-137
+
+geändert
+
+25-137
+
+49
+
+860.31
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 20 Abs. 2
+Art. 26 Abs. 1
+Art. 26 Abs. 1, a
+Art. 26 Abs. 1, b
+Art. 26 Abs. 1, b
+Art. 26 Abs. 1, c
+Art. 26 Abs. 2
+Art. 36 Abs. 1
+Art. 41 Abs. 1
+Art. 41 Abs. 2
+Art. 42 Abs. 2, c
+Art. 44 Abs. 1, a
+Art. 44 Abs. 1, a
+Art. 44 Abs. 1, a
+Art. 44 Abs. 1, b
+Art. 44 Abs. 1, c
+Art. 44 Abs. 2, a
+Art. 44 Abs. 2, a
+Art. 44 Abs. 2, a
+Art. 44 Abs. 2, b
+Art. 44 Abs. 2, b
+Art. 44 Abs. 2, c
+Art. 44 Abs. 2, c
+Art. 47 Abs. 1
+Art. 47 Abs. 1, a
+Art. 47 Abs. 1, a
+Art. 47 Abs. 1, b
+Art. 47 Abs. 1, b
+Art. 47 Abs. 1, c
+Art. 47 Abs. 1, c
+Art. 48 Abs. 1, a
+Art. 48 Abs. 1, a
+Art. 48 Abs. 1, b
+Art. 48 Abs. 1, b
+Art. 48 Abs. 1, c
+Art. 48 Abs. 1, c
+Art. 48 Abs. 2
+Art. 48 Abs. 2
+Art. 48 Abs. 3
+Art. 48 Abs. 3, a
+Art. 48 Abs. 3, a
+
+Beschluss
+22.11.2023
+20.11.2024
+26.11.2025
+26.11.2025
+11.06.2025
+26.11.2025
+26.11.2025
+26.11.2025
+20.11.2024
+26.11.2025
+26.11.2025
+26.11.2025
+20.11.2024
+26.11.2025
+10.12.2025
+20.11.2024
+20.11.2024
+20.11.2024
+26.11.2025
+10.12.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+26.11.2025
+20.11.2024
+26.11.2025
+
+Inkrafttreten
+01.01.2024
+01.01.2025
+01.01.2026
+01.01.2026
+01.07.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+
+Änderung
+Erstfassung
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+23-087
+24-057
+25-108
+25-108
+25-053
+25-108
+25-108
+25-108
+24-057
+25-108
+25-108
+25-108
+24-057
+25-108
+25-137
+24-057
+24-057
+24-057
+25-108
+25-137
+24-057
+25-108
+24-057
+25-108
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+25-108
+24-057
+25-108
+
+860.31
+Element
+Art. 48 Abs. 3, a
+Art. 48 Abs. 3, b
+Art. 48 Abs. 3, b
+Art. 48 Abs. 3, c
+Art. 48 Abs. 3, c
+Art. 48 Abs. 3, c
+Art. 48 Abs. 3, d
+Art. 48 Abs. 3, d
+Art. 48 Abs. 3, d
+Art. 48 Abs. 3a
+Art. 48 Abs. 3a, a
+Art. 48 Abs. 3a, b
+Art. 48 Abs. 3a, c
+Art. 48 Abs. 3a, d
+Art. 48 Abs. 3b
+Art. 48 Abs. 3b, a
+Art. 48 Abs. 3b, b
+Art. 48 Abs. 3b, c
+Art. 48 Abs. 3b, d
+Art. 48 Abs. 3c
+Art. 48 Abs. 3c, a
+Art. 48 Abs. 3c, b
+Art. 48 Abs. 3c, c
+Art. 48 Abs. 3c, d
+Art. 48 Abs. 4
+Art. 48 Abs. 4
+Art. 49 Abs. 1, a
+Art. 49 Abs. 1, a
+Art. 49 Abs. 1, b
+Art. 49 Abs. 1, b
+Art. 49 Abs. 1, c
+Art. 49 Abs. 1, c
+Art. 49 Abs. 2
+Art. 49 Abs. 2
+Art. 49 Abs. 3
+Art. 49 Abs. 3, a
+Art. 49 Abs. 3, a
+Art. 49 Abs. 3, a
+Art. 49 Abs. 3, b
+Art. 49 Abs. 3, b
+Art. 49 Abs. 3, c
+Art. 49 Abs. 3, c
+Art. 49 Abs. 3, c
+Art. 49 Abs. 3, d
+Art. 49 Abs. 3, d
+
+50
+Beschluss
+10.12.2025
+20.11.2024
+10.12.2025
+20.11.2024
+26.11.2025
+10.12.2025
+20.11.2024
+26.11.2025
+10.12.2025
+26.11.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+26.11.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+26.11.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+26.11.2025
+20.11.2024
+26.11.2025
+10.12.2025
+20.11.2024
+10.12.2025
+20.11.2024
+26.11.2025
+10.12.2025
+20.11.2024
+26.11.2025
+
+Inkrafttreten
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+25-137
+24-057
+25-137
+24-057
+25-108
+25-137
+24-057
+25-108
+25-137
+25-108
+25-137
+25-137
+25-137
+25-137
+25-108
+25-137
+25-137
+25-137
+25-137
+25-108
+25-137
+25-137
+25-137
+25-137
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+25-108
+24-057
+25-108
+25-137
+24-057
+25-137
+24-057
+25-108
+25-137
+24-057
+25-108
+
+51
+Element
+Art. 49 Abs. 3, d
+Art. 49 Abs. 3a
+Art. 49 Abs. 3a, a
+Art. 49 Abs. 3a, b
+Art. 49 Abs. 3a, c
+Art. 49 Abs. 3a, d
+Art. 49 Abs. 3b
+Art. 49 Abs. 3b, a
+Art. 49 Abs. 3b, b
+Art. 49 Abs. 3b, c
+Art. 49 Abs. 3b, d
+Art. 49 Abs. 3c
+Art. 49 Abs. 3c, a
+Art. 49 Abs. 3c, b
+Art. 49 Abs. 3c, c
+Art. 49 Abs. 3c, d
+Art. 49 Abs. 4
+Art. 49 Abs. 4
+Art. 50 Abs. 1, a
+Art. 50 Abs. 1, a
+Art. 50 Abs. 1, b
+Art. 50 Abs. 1, b
+Art. 50 Abs. 1, c
+Art. 50 Abs. 1, c
+Art. 50 Abs. 2
+Art. 50 Abs. 2
+Art. 51 Abs. 2
+Art. 51 Abs. 2, a
+Art. 51 Abs. 2, a
+Art. 51 Abs. 2, b
+Art. 51 Abs. 2, b
+Art. 51 Abs. 2, c
+Art. 51 Abs. 2, c
+Art. 51 Abs. 2, d
+Art. 51 Abs. 2, d
+Art. 51 Abs. 2, e
+Art. 51 Abs. 2, e
+Art. 52 Abs. 1
+Art. 52 Abs. 1
+Art. 52 Abs. 2
+Art. 52 Abs. 2
+Art. 65 Abs. 2
+Art. A1-1 Abs. 1,
+Tabelle, "Beitrag
+pro Monat"
+
+860.31
+Beschluss
+10.12.2025
+26.11.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+26.11.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+26.11.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+20.11.2024
+
+Inkrafttreten
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2025
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+umbenannt
+
+BAG-Fundstelle
+25-137
+25-108
+25-137
+25-137
+25-137
+25-137
+25-108
+25-137
+25-137
+25-137
+25-137
+25-108
+25-137
+25-137
+25-137
+25-137
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+24-057
+
+860.31
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "1" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "1" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "1" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "1" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "1" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "2" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "2" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "2" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "2" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "2" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "2" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "3" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "3" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "3" / "Beitrag pro Monat"
+
+52
 Beschluss
 20.11.2024
 
@@ -3387,6 +5106,22 @@ geändert
 BAG-Fundstelle
 24-057
 
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
 20.11.2024
 
 01.01.2025
@@ -3395,6 +5130,14 @@ geändert
 
 24-057
 
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
 20.11.2024
 
 01.01.2025
@@ -3403,6 +5146,22 @@ geändert
 
 24-057
 
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
 20.11.2024
 
 01.01.2025
@@ -3410,6 +5169,1322 @@ geändert
 geändert
 
 24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+53
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "3" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "3" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "3" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "4" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "4" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "4" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "4" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "4" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "4" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "5" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "5" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "5" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "5" /
+"max. Beitrag pro
+Tag"
+
+860.31
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+860.31
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "5" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "5" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "6" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "6" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "6" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "6" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "6" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "6" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "7" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "7" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "7" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "7" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "7" /
+"max. Beitrag pro
+Tag"
+
+54
+Beschluss
+26.11.2025
+
+Inkrafttreten
+01.01.2026
+
+Änderung
+geändert
+
+BAG-Fundstelle
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+55
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "7" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "8" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "8" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "8" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "8" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "8" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "8" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "9" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "9" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "9" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "9" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "9" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "9" /
+"max. Beitrag pro
+Tag"
+
+860.31
+Beschluss
+10.12.2025
+
+Inkrafttreten
+01.01.2026
+
+Änderung
+geändert
+
+BAG-Fundstelle
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+860.31
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "10" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "10" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "10" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "10" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "10" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "10" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "11" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "11" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "11" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "11" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "11" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "11" /
+"max. Beitrag pro
+Tag"
+
+56
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+57
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "12" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "12" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "12" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "12" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "12" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "12" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "13" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "13" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "13" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "13" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "13" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "13" /
+"max. Beitrag pro
+Tag"
+
+860.31
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+860.31
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "14" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "14" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "14" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "14" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "14" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "14" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "15" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "15" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "15" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "15" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "15" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "15" /
+"max. Beitrag pro
+Tag"
+
+58
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+59
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "16" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "16" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "16" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "16" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "16" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "16" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "17" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "17" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "17" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "17" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "17" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "17" /
+"max. Beitrag pro
+Tag"
+
+860.31
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+860.31
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "18" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "18" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "18" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "18" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "18" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "18" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "19" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "19" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "19" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "19" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "19" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "19" /
+"max. Beitrag pro
+Tag"
+
+60
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+61
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "20" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "20" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "20" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "20" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "20" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "20" /
+"max. Beitrag pro
+Tag"
+Art. A2-1 Abs. 1,
+Tabelle, "Beitrag
+pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "1" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "1" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "1" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "2" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "2" / "Beitrag pro Präsenztag"
+
+860.31
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
 
 20.11.2024
 
@@ -3427,37 +6502,21 @@ geändert
 
 24-057
 
-20.11.2024
+26.11.2025
 
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
+01.01.2026
 
 geändert
 
-24-057
+25-108
 
-20.11.2024
+10.12.2025
 
-01.01.2025
-
-geändert
-
-24-057
-
-20.11.2024
-
-01.01.2025
+01.01.2026
 
 geändert
 
-24-057
+25-137
 
 20.11.2024
 
@@ -3467,36 +6526,183 @@ geändert
 
 24-057
 
-20.11.2024
+26.11.2025
 
-01.01.2025
+01.01.2026
 
 geändert
 
-24-057
+25-108
 
-43
+860.31
 Element
+Art. A2-1 Abs. 1,
+Tabelle, "2" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "3" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "3" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "3" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "4" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "4" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "4" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "5" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "5" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "5" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "6" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "6" / "Beitrag pro Präsenztag"
+
+62
+Beschluss
+10.12.2025
+
+Inkrafttreten
+01.01.2026
+
+Änderung
+geändert
+
+BAG-Fundstelle
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+63
+Element
+Art. A2-1 Abs. 1,
+Tabelle, "6" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "7" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "7" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "7" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "8" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "8" / "Beitrag pro Präsenztag"
 Art. A2-1 Abs. 1,
 Tabelle, "8" / "Beitrag pro Präsenztag"
 Art. A2-1 Abs. 1,
 Tabelle, "9" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "9" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "9" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "10" /
+"Beitrag pro Präsenztag"
 Art. A2-1 Abs. 1,
 Tabelle, "10" /
 "Beitrag pro Präsenztag"
 
 860.31
 Beschluss
-20.11.2024
+10.12.2025
 
 Inkrafttreten
-01.01.2025
+01.01.2026
 
 Änderung
 geändert
 
 BAG-Fundstelle
-24-057
+25-137
 
 20.11.2024
 
@@ -3506,6 +6712,22 @@ geändert
 
 24-057
 
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
 20.11.2024
 
 01.01.2025
@@ -3513,3 +6735,78 @@ geändert
 geändert
 
 24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+geändert
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+geändert
+
+25-108
+
+860.31
+Element
+Art. A2-1 Abs. 1,
+Tabelle, "10" /
+"Beitrag pro Präsenztag"
+
+64
+Beschluss
+10.12.2025
+
+Inkrafttreten
+01.01.2026
+
+Änderung
+geändert
+
+BAG-Fundstelle
+25-137

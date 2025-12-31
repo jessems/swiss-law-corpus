@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.31"
 title: "Verordnung über die Leistungen für Menschen mit Behinderungen"
 lang: "fr"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254047/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257041/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34463"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les prestations de soutien aux personnes en situation de handicap
 (OPHand)
-du 22.11.2023 (état au 01.07.2025)
+du 22.11.2023 (état au 01.01.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 4, alinéa 4, l’article 5, alinéa 4, l’article 8, alinéas 2 et 3, l’article 14,
@@ -459,17 +459,13 @@ prestations liées au handicap financées par des tiers des besoins validés apr
 le contrôle de plausibilité.
 Art. 26 Pondération
 1
-Le SEB pondère les heures de prestations vérifiées et corrigées en les multipliant par les taux de référence suivants:
-a
-1
-b * 0,81
-c
-0,54
+Le SEB pondère les heures de prestations vérifiées et corrigées en les multipliant par les taux de référence. *
+2
 
-pour les prestations de catégorie A,
-pour les prestations de catégorie B,
-pour les prestations de catégorie C.
-
+Les taux de référence sont calculés, pour les prestations de catégories A, B
+et C, en divisant le montant de la rétribution de la prestation concernée (art. 44,
+al. 1, lit. a, b ou c) par celui de la rétribution de la prestation de catégorie A (art.
+44, al. 1, lit. a). *
 Art. 27 Calcul des besoins de soutien et recommandation
 1
 Après avoir vérifié les résultats de l’évaluation individuelle des besoins, effectué les corrections et procédé à la pondération, le SEB calcule les besoins de
@@ -613,7 +609,8 @@ causée par négligence et que le remboursement mettrait les personnes en situat
 4 Prestations d’assistance
 Art. 41 Exigences en matière de formation
 1
-Les prestations de catégorie A peuvent être fournies uniquement par des personnes ayant en principe achevé une formation spécifique du degré tertiaire.
+Les prestations de catégorie A peuvent être fournies uniquement par des personnes ayant en principe achevé une formation spécifique du degré tertiaire, et
+par leurs proches. *
 
 13
 
@@ -621,17 +618,18 @@ Les prestations de catégorie A peuvent être fournies uniquement par des person
 
 2
 
-Les prestations de catégorie B peuvent être fournies uniquement par des personnes ayant en principe achevé une formation spécifique du degré secondaire II.
+Les prestations de catégorie B peuvent être fournies uniquement par des personnes ayant en principe achevé une formation spécifique du degré secondaire II, et par leurs proches. *
 3
 
 La fourniture de prestations de catégorie C ne nécessite aucune formation
 spécifique.
 4
 
+La DSSI règle par voie d’ordonnance de Direction
+
 a
 b
 
-La DSSI règle par voie d’ordonnance de Direction
 les formations spécifiques visées aux alinéas 1 et 2;
 les conditions auxquelles des prestations des catégories A et B peuvent
 aussi être fournies par des personnes qui n’ont pas achevé de formation
@@ -650,11 +648,11 @@ certificats attestant du respect des exigences en matière de formation prévues
 à l’article 41, alinéas 1 et 2
 a
 b
-c
+c*
 
 par le personnel d’assistance qu’elles emploient;
 par les prestataires d’assistance occasionnels qu’elles mandatent;
-par les proches qu'elles emploient.
+…
 
 Art. 43 Extrait du casier judiciaire et extrait spécial du casier judiciaire destinés aux particuliers des prestataires d’assistance
 1
@@ -680,7 +678,7 @@ Art. 44
 1
 Les prestations d’assistance sont rétribuées par heure effective de prestation
 fournie selon les tarifs suivants:
-a * CHF 65.15
+a * CHF 65.75
 pour les prestations de catégorie A,
 b * CHF 52.95
 pour les prestations de catégorie B,
@@ -691,9 +689,9 @@ CHF 25.00
 pour les prestations fournies par des proches.
 2
 Les prestations de préparation et de suivi fournies par des prestataires d’assistance sont rétribuées de manière forfaitaire comme suit:
-a * 11,9 % de CHF 65.15
-b * 12,7 % de CHF 52.95
-c * 14,9 % de CHF 35.30
+a * CHF 7.81
+b * CHF 6.74
+c * CHF 5.27
 
 pour les prestations de catégorie A,
 pour les prestations de catégorie B,
@@ -728,14 +726,9 @@ sont rétribuées de manière forfaitaire, par journée ou demi-journée de pré
 Art. 47
 1
 Les tarifs des prestations indirectes fournies par des prestataires d’assistance
-réguliers se montent à
-a * 7,7 % de CHF 65.15
-pour les prestations de catégorie A,
-b * 9,4 % de CHF 52.95
-pour les prestations de catégorie B,
-c * 14,2 % de CHF 35.30
-pour les prestations de catégorie C.
+réguliers se montent à 5 francs pour les prestations A, B et C. *
 2
+
 Aucune prestation indirecte n’est payée aux prestataires d’assistance occasionnels.
 
 5.2.2 Tarifs des homes et des autres formes de logement collectif avec
@@ -746,32 +739,104 @@ Art. 48 Places reconnues en home
 1
 Les tarifs des prestations indirectes fournies pour des places reconnues en
 home se montent à
-a * CHF 85.70
+a * CHF 87.40
 pour un tiers de journée de séjour,
-b * CHF 106.40
+b * CHF 109.70
 pour deux tiers de journée de séjour,
-c * CHF 127.10
+c * CHF 132.00
 pour une journée complète de séjour,
 d
 CHF 65.00
 pour une journée d’absence.
 2
-Les tarifs selon l’alinéa 1 comprennent un forfait d’infrastructure de
-34.90 francs, à utiliser conformément à son affectation et à inscrire séparément
-dans la comptabilité. *
+Les tarifs selon l’alinéa 1 comprennent un forfait d’infrastructure de 34 francs,
+à utiliser conformément à son affectation et à attester séparément dans la
+comptabilité. *
 3
 
-Les tarifs des prestations indirectes fournies pour des places reconnues en
-home figurant sur la liste des établissements médico-sociaux (EMS) se
-montent à
+Les tarifs des prestations indirectes (depuis le degré de soins 3) fournies pour
+des places reconnues en home figurant sur la liste des établissements médicosociaux (EMS) se montent à *
+a * CHF 146.00
+pour un tiers de journée de séjour,
+b * CHF 158.50
+pour deux tiers de journée de séjour,
+c * CHF 170.95
+pour une journée complète de séjour,
+d * CHF 133.55
+pour une journée d’absence.
+3a
+Les tarifs des prestations indirectes (degré de soins 2) fournies pour des
+places reconnues en home figurant sur la liste des établissements médico-sociaux (EMS) se montent à *
+a * CHF 139.40
+b * CHF 151.80
+
+pour un tiers de journée de séjour,
+pour deux tiers de journée de séjour,
+
+860.31
+
+16
+
+c * CHF 164.30
+pour une journée complète de séjour,
+d * CHF 126.90
+pour une journée d’absence.
+3b
+Les tarifs des prestations indirectes (degré de soins 1) fournies pour des
+places reconnues en home figurant sur la liste des établissements médico-sociaux (EMS) se montent à *
+a * CHF 125.30
+pour un tiers de journée de séjour,
+b * CHF 137.70
+pour deux tiers de journée de séjour,
+c * CHF 150.20
+pour une journée complète de séjour,
+d * CHF 112.80
+pour une journée d’absence.
+3c
+Les tarifs des prestations indirectes (degré de soins 0) fournies pour des
+places reconnues en home figurant sur la liste des établissements médico-sociaux (EMS) se montent à *
+a * CHF 123.00
+pour un tiers de journée de séjour,
+b * CHF 135.50
+pour deux tiers de journée de séjour,
+c * CHF 147.95
+pour une journée complète de séjour,
+d * CHF 110.55
+pour une journée d’absence.
+4
+Les tarifs selon les alinéas 3 à 3c comprennent un forfait d’infrastructure de
+34 francs, à utiliser conformément à son affectation et à attester séparément
+dans la comptabilité. *
+Art. 49 Places non reconnues en home
+1
+Les tarifs des prestations indirectes fournies pour des places non reconnues
+en home se montent à
+a * CHF 80.65
+pour un tiers de journée de séjour,
+b * CHF 101.30
+pour deux tiers de journée de séjour,
+c * CHF 122.00
+pour une journée complète de séjour,
+d
+CHF 60.00
+pour une journée d’absence.
+2
+Les tarifs selon l’alinéa 1 comprennent un forfait d’infrastructure de 29 francs,
+à utiliser conformément à son affectation et à attester séparément dans la
+comptabilité. *
+3
+
+Les tarifs des prestations indirectes (depuis le degré de soins 3) fournies pour
+des places non reconnues en home mais figurant sur la liste des EMS se
+montent à *
 a*
 b*
 c*
 d*
 
-CHF 146.10
-CHF 158.70
-CHF 171.25
+CHF 146.00
+CHF 158.50
+CHF 170.95
 CHF 133.55
 
 pour un tiers de journée de séjour,
@@ -779,69 +844,72 @@ pour deux tiers de journée de séjour,
 pour une journée complète de séjour,
 pour une journée d’absence.
 
+17
+
 860.31
 
-16
+3a
 
-4
-
-Les tarifs selon l’alinéa 3 comprennent un forfait d’infrastructure de
-34.90 francs, à utiliser conformément à son affectation et à inscrire séparément
-dans la comptabilité. *
-Art. 49 Places non reconnues en home
-1
-Les tarifs des prestations indirectes fournies pour des places non reconnues
-en home se montent à
-a * CHF 78.80
+Les tarifs des prestations indirectes (degré de soins 2) fournies pour des
+places non reconnues en home mais figurant sur la liste des EMS se montent
+à*
+a * CHF 139.40
 pour un tiers de journée de séjour,
-b * CHF 97.60
+b * CHF 151.80
 pour deux tiers de journée de séjour,
-c * CHF 116.40
+c * CHF 164.30
 pour une journée complète de séjour,
-d
-CHF 60.00
+d * CHF 126.90
 pour une journée d’absence.
-2
-Les tarifs selon l’alinéa 1 comprennent un forfait d’infrastructure de
-29.90 francs, à utiliser conformément à son affectation et à inscrire séparément
-dans la comptabilité. *
-3
-
-Les tarifs des prestations indirectes fournies pour des places non reconnues
-en home mais figurant sur la liste des EMS se montent à
-a * CHF 146.10
+3b
+Les tarifs des prestations indirectes (degré de soins 1) fournies pour des
+places non reconnues en home mais figurant sur la liste des EMS se montent
+à*
+a * CHF 125.30
 pour un tiers de journée de séjour,
-b * CHF 158.70
+b * CHF 137.70
 pour deux tiers de journée de séjour,
-c * CHF 171.25
+c * CHF 150.20
 pour une journée complète de séjour,
-d * CHF 133.55
+d * CHF 112.80
+pour une journée d’absence.
+3c
+Les tarifs des prestations indirectes (degré de soins 0) fournies pour des
+places non reconnues en home mais figurant sur la liste des EMS se montent
+à*
+a * CHF 123.00
+pour un tiers de journée de séjour,
+b * CHF 135.50
+pour deux tiers de journée de séjour,
+c * CHF 147.95
+pour une journée complète de séjour,
+d * CHF 110.55
 pour une journée d’absence.
 4
-Les tarifs selon l’alinéa 3 comprennent un forfait d’infrastructure de
-34.90 francs, à utiliser conformément à son affectation et à inscrire séparément
+Les tarifs selon les alinéas 3 à 3c comprennent un forfait d’infrastructure de
+34 francs, à utiliser conformément à son affectation et à attester séparément
 dans la comptabilité. *
 Art. 50 Places dans d’autres formes de logement collectif avec encadrement
 1
 Les tarifs des prestations indirectes fournies pour des places dans d’autres
 formes de logement collectif avec encadrement se montent à
-a * CHF 67.60
+a * CHF 69.00
 pour un tiers de journée de séjour,
-b * CHF 80.10
+b * CHF 83.00
 pour deux tiers de journée de séjour,
-c * CHF 92.70
+c * CHF 97.00
 pour une journée complète de séjour,
 d
 CHF 55.00
 pour une journée d’absence.
 2
-Les tarifs selon l’alinéa 1 comprennent un forfait d’infrastructure de
-24.90 francs, à utiliser conformément à son affectation et à inscrire séparément
-dans la comptabilité. *
-
-17
+Les tarifs selon l’alinéa 1 comprennent un forfait d’infrastructure de 24 francs,
+à utiliser conformément à son affectation et à attester séparément dans la
+comptabilité. *
 
 860.31
+
+18
 
 5.2.2.2 Tarifs applicables aux personnes en situation de handicap ne
 bénéficiant pas de prestations complémentaires annuelles
@@ -852,30 +920,31 @@ peuvent fixer librement les tarifs des prestations indirectes fournies aux perso
 2
 
 Les tarifs selon l’alinéa 1 comprennent un forfait d’infrastructure du montant
-minimal suivant, à utiliser conformément à son affectation et à inscrire séparément dans la comptabilité:
-a * CHF 34.90
+minimal suivant, à utiliser conformément à son affectation et à attester séparément dans la comptabilité: *
+a * CHF 34.00
 pour les places reconnues en home,
-b * CHF 34.90
+b * CHF 34.00
 pour les places reconnues en home figurant sur la liste des
 EMS,
-c * CHF 29.90
+c * CHF 29.00
 pour les places non reconnues en home,
-d * CHF 34.90
+d * CHF 34.00
 pour les places non reconnues en home figurant sur la liste
 des EMS,
-e * CHF 24.90
+e * CHF 24.00
 pour les places dans d’autres formes de logement collectif
 avec encadrement.
 
 5.2.3 Tarifs des centres de jour reconnus
 Art. 52
 1
-Les tarifs des prestations indirectes fournies dans des centres de jour reconnus se montent à 50.90 francs par journée complète de présence et à
-25.45 francs par demi-journée de présence. *
+Les tarifs des prestations indirectes fournies par des centres de jour reconnus
+se montent à 50.70 francs par journée complète de présence et à 25.35 francs
+par demi-journée de présence. *
 2
 
 Les tarifs selon l’alinéa 1 comprennent un forfait d’infrastructure de
-19.15 francs par journée complète de présence et de 9.60 francs par demijournée de présence, à utiliser conformément à son affectation et à inscrire séparément dans la comptabilité. *
+18.70 francs par journée complète de présence et de 9.35 francs par demijournée de présence, à utiliser conformément à son affectation et à attester séparément dans la comptabilité. *
 
 6 Décompte des prestations individuelles
 6.1 Modalités de décompte
@@ -884,9 +953,9 @@ Art. 53 Prestataires d’assistance réguliers, homes, autres formes de logement
 Les prestataires d’assistance réguliers effectuent un décompte mensuel des
 prestations fournies, par heure.
 
-860.31
+19
 
-18
+860.31
 
 2
 
@@ -933,9 +1002,9 @@ a
 
 les contrats de travail conclus avec le personnel d’assistance;
 
-19
-
 860.31
+
+20
 
 b
 
@@ -976,9 +1045,9 @@ plus le montant moyen payé pour les prestations fournies pendant les douze
 mois précédents par le personnel d’assistance qui n’a pas été en mesure
 d’exécuter les prestations planifiées.
 
-860.31
+21
 
-20
+860.31
 
 Art. 60 Versement pour des prestations n’ayant pas été fournies en cas
 d’empêchement de travailler du personnel d’assistance sans faute de sa part
@@ -1015,9 +1084,9 @@ montant moyen payé pour les prestations fournies par le personnel d’assistanc
 
 RS 220
 
-21
-
 860.31
+
+22
 
 Art. 62 Versement en cas de décès d'une personne d’assistance
 1
@@ -1058,9 +1127,9 @@ paie aux centres de jour les tarifs définis à l’article 52 pour les prestati
 
 La durée de versement correspond à celle définie à l’article 59, alinéa 1.
 
-860.31
+23
 
-22
+860.31
 
 Art. 65 Versement en cas de décès de personnes en situation de handicap
 1
@@ -1114,9 +1183,9 @@ assurer la perméabilité de l’offre et la liberté de choix dans le recours a
 prestations;
 piloter les coûts.
 
-23
-
 860.31
+
+24
 
 3
 
@@ -1167,9 +1236,9 @@ RSB 860.2
 https://ch-sodk.s3.amazonaws.com/media/files/06_17.04.01_Qualit%C3%A4tsrichtlinien_fr.pdf
 10)
 
-860.31
+25
 
-24
+860.31
 
 Art. 72 Exigences à remplir par les centres de jour et les ateliers
 1
@@ -1230,11 +1299,13 @@ a
 
 que l’institution remplit les conditions de reconnaissance prévues à l’article 5, alinéa 1 LIPPI;
 
-25
-
 860.31
-
 b
+c
+d
+e
+
+26
 
 qu’elle dispose, s’il s’agit d’un home ou d’une autre forme de logement
 collectif avec encadrement, d’une autorisation d’exploiter pour le site
@@ -1243,10 +1314,6 @@ qu’elle propose une offre de prise en charge pour au moins dix personnes
 en situation de handicap;
 qu’elle respecte la directive-cadre CIIS relative aux exigences de qualité;
 qu’elle dispose, s’il s’agit d’un home, de suffisamment de personnes qualifiées pour réaliser les évaluations individuelles des besoins.
-
-c
-d
-e
 
 Art. 76 Octroi de la reconnaissance
 1
@@ -1287,9 +1354,9 @@ rapport sur les indemnités,
 attestation de l’organe de révision relative au système de contrôle interne
 (SCI), dans la mesure où il est exigé,
 
-860.31
+27
 
-26
+860.31
 
 h
 
@@ -1339,10 +1406,10 @@ Fondation pour les recommandations relatives à la présentation des comptes
 RSB 641.1
 Recommandations relatives à la présentation des comptes SWISS GAAP RPC (Swiss Generally Accepted Accounting Principles), disponibles sur le site www.verlagskv.ch
 
-27
+860.31
 2
 
-860.31
+28
 
 Ne sont pas obligés de tenir une comptabilité analytique
 
@@ -1382,9 +1449,9 @@ Les homes sont classés dans diverses catégories selon le nombre de places
 proposées au moment de l’entrée en vigueur de la LPHand et attribués à la
 phase de transfert définie dans leur contrat de prestations.
 
-860.31
+29
 
-28
+860.31
 
 14.1.2 Personnes en situation de handicap ne vivant pas en home
 Art. 85 Attribution
@@ -1424,9 +1491,9 @@ octroyer un prêt.
 
 Le prêt est à rembourser avec des intérêts.
 
-29
-
 860.31
+
+30
 
 Art. 89 Subvention d’investissement
 1
@@ -1464,9 +1531,9 @@ Art. 91
 1
 La DSSI autorise les dépenses concernant l’octroi de subventions d’exploitation pendant la période d’introduction.
 
-860.31
+31
 
-30
+860.31
 
 14.4 Indemnisation des curatrices et des curateurs
 Art. 92
@@ -1536,9 +1603,9 @@ en CHF
 
 0
 
-31
-
 860.31
+
+32
 
 Degré de besoins
 
@@ -1557,9 +1624,9 @@ jour
 
 7,9
 
-388 *
+391 *
 
-12.90 *
+13.05 *
 
 2
 
@@ -1567,9 +1634,9 @@ jour
 
 11,9
 
-648 *
+654 *
 
-21.60 *
+21.80 *
 
 3
 
@@ -1577,9 +1644,9 @@ jour
 
 15,9
 
-909 *
+917 *
 
-30.30 *
+30.55 *
 
 4
 
@@ -1587,9 +1654,9 @@ jour
 
 19,9
 
-1169 *
+1180 *
 
-39.00 *
+39.35 *
 
 5
 
@@ -1597,9 +1664,9 @@ jour
 
 23,9
 
-1430 *
+1443 *
 
-47.65 *
+48.10 *
 
 6
 
@@ -1607,9 +1674,9 @@ jour
 
 27,9
 
-1691 *
+1706 *
 
-56.35 *
+56.85 *
 
 7
 
@@ -1617,9 +1684,9 @@ jour
 
 33,9
 
-2016 *
+2035 *
 
-67.20 *
+67.85 *
 
 8
 
@@ -1627,9 +1694,9 @@ jour
 
 39,9
 
-2407 *
+2429 *
 
-80.25 *
+81.00 *
 
 9
 
@@ -1637,9 +1704,9 @@ jour
 
 45,9
 
-2798 *
+2824 *
 
-93.25 *
+94.15 *
 
 10
 
@@ -1647,9 +1714,9 @@ jour
 
 51,9
 
-3189 *
+3218 *
 
-106.30 *
+107.30 *
 
 11
 
@@ -1657,9 +1724,9 @@ jour
 
 57,9
 
-3580 *
+3613 *
 
-119.35 *
+120.45 *
 
 12
 
@@ -1667,9 +1734,9 @@ jour
 
 63,9
 
-3971 *
+4007 *
 
-132.35 *
+133.60 *
 
 13
 
@@ -1677,9 +1744,9 @@ jour
 
 75,9
 
-4557 *
+4599 *
 
-151.90 *
+153.30 *
 
 14
 
@@ -1687,9 +1754,9 @@ jour
 
 87,9
 
-5339 *
+5388 *
 
-177.95 *
+179.60 *
 
 15
 
@@ -1697,9 +1764,9 @@ jour
 
 99,9
 
-6121 *
+6177 *
 
-204.05 *
+205.90 *
 
 16
 
@@ -1707,9 +1774,9 @@ jour
 
 111,9
 
-6903 *
+6966 *
 
-230.10 *
+232.20 *
 
 17
 
@@ -1717,9 +1784,9 @@ jour
 
 123,9
 
-7684 *
+7755 *
 
-256.15 *
+258.50 *
 
 18
 
@@ -1727,9 +1794,9 @@ jour
 
 135,9
 
-8466 *
+8544 *
 
-282.20 *
+284.80 *
 
 19
 
@@ -1737,9 +1804,9 @@ jour
 
 147,9
 
-9248 *
+9333 *
 
-308.25 *
+311.10 *
 
 20
 
@@ -1747,13 +1814,13 @@ jour
 
 160
 
-10'033 *
+10'126 *
 
-334.40 *
+337.45 *
+
+33
 
 860.31
-
-32
 
 A2 Annexe 2 aux articles 29 et 46
 Art. A2-1
@@ -1791,7 +1858,7 @@ en CHF
 
 7,9
 
-17.90 *
+18.05 *
 
 2
 
@@ -1799,7 +1866,7 @@ en CHF
 
 11,9
 
-29.90 *
+30.20 *
 
 3
 
@@ -1807,7 +1874,7 @@ en CHF
 
 15,9
 
-42.00 *
+42.30 *
 
 4
 
@@ -1815,7 +1882,7 @@ en CHF
 
 22,9
 
-58.50 *
+59.00 *
 
 5
 
@@ -1823,7 +1890,7 @@ en CHF
 
 29,9
 
-79.50 *
+80.30 *
 
 6
 
@@ -1831,7 +1898,7 @@ en CHF
 
 36,9
 
-100.60 *
+101.50 *
 
 7
 
@@ -1839,7 +1906,7 @@ en CHF
 
 43,9
 
-121.60 *
+122.80 *
 
 8
 
@@ -1847,7 +1914,7 @@ en CHF
 
 55,9
 
-150.20 *
+151.60 *
 
 9
 
@@ -1855,7 +1922,7 @@ en CHF
 
 67,9
 
-186.30 *
+188.00 *
 
 10
 
@@ -1863,7 +1930,7 @@ en CHF
 
 80
 
-222.50 *
+224.60 *
 
 Berne, le 22 novembre 2023
 
@@ -1871,9 +1938,9 @@ Au nom du Conseil-exécutif,
 le président: Müller
 le chancelier: Auer
 
-33
-
 860.31
+
+34
 
 Tableau des modifications par date de décision
 Décision
@@ -2094,10 +2161,10 @@ modifié
 24-057
 24-057
 
-860.31
+35
 Décision
 
-34
+860.31
 
 20.11.2024
 20.11.2024
@@ -2234,10 +2301,10 @@ modifié
 
 24-057
 
-35
+860.31
 Décision
 
-860.31
+36
 
 20.11.2024
 
@@ -2329,144 +2396,6 @@ maximale par
 jour"
 Art. A1-1 al. 1,
 Tableau, "10" /
-"Contribution par
-mois"
-
-modifié
-
-24-057
-
-modifié
-
-24-057
-
-modifié
-
-24-057
-
-modifié
-
-24-057
-
-modifié
-
-24-057
-
-modifié
-
-24-057
-
-modifié
-
-24-057
-
-modifié
-
-24-057
-
-modifié
-
-24-057
-
-modifié
-
-24-057
-
-860.31
-Décision
-
-36
-
-20.11.2024
-
-Entrée en vigueur
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-20.11.2024
-
-01.01.2025
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. A1-1 al. 1,
-Tableau, "10" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "11" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "11" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "12" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "12" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "13" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "13" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "14" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "14" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "15" /
 "Contribution par
 mois"
 
@@ -2563,48 +2492,48 @@ Modification
 Référence ROB
 
 Art. A1-1 al. 1,
+Tableau, "10" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "11" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "11" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "12" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "12" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "13" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "13" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "14" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "14" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
 Tableau, "15" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "16" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "16" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "17" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "17" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "18" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "18" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "19" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "19" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "20" /
 "Contribution par
 mois"
 
@@ -2690,6 +2619,10 @@ Entrée en vigueur
 
 01.01.2025
 
+20.11.2024
+
+01.01.2025
+
 Elément
 
 Modification
@@ -2697,47 +2630,60 @@ Modification
 Référence ROB
 
 Art. A1-1 al. 1,
-Tableau, "20" /
+Tableau, "15" /
 "Contribution
 maximale par
 jour"
-Art. A2-1 al. 1,
-Tableau, "Contribution par journée
-de présence"
-Art. A2-1 al. 1,
-Tableau, "1" /
+Art. A1-1 al. 1,
+Tableau, "16" /
 "Contribution par
-journée de présence"
-Art. A2-1 al. 1,
-Tableau, "2" /
+mois"
+Art. A1-1 al. 1,
+Tableau, "16" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "17" /
 "Contribution par
-journée de présence"
-Art. A2-1 al. 1,
-Tableau, "3" /
+mois"
+Art. A1-1 al. 1,
+Tableau, "17" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "18" /
 "Contribution par
-journée de présence"
-Art. A2-1 al. 1,
-Tableau, "4" /
+mois"
+Art. A1-1 al. 1,
+Tableau, "18" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "19" /
 "Contribution par
-journée de présence"
-Art. A2-1 al. 1,
-Tableau, "5" /
+mois"
+Art. A1-1 al. 1,
+Tableau, "19" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "20" /
 "Contribution par
-journée de présence"
-Art. A2-1 al. 1,
-Tableau, "6" /
-"Contribution par
-journée de présence"
-Art. A2-1 al. 1,
-Tableau, "7" /
-"Contribution par
-journée de présence"
+mois"
 
 modifié
 
 24-057
 
-renommé
+modifié
+
+24-057
+
+modifié
 
 24-057
 
@@ -2787,849 +2733,35 @@ Entrée en vigueur
 
 01.01.2025
 
-11.06.2025
+20.11.2024
 
-01.07.2025
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
 
 Elément
 
 Modification
 
 Référence ROB
-
-Art. A2-1 al. 1,
-Tableau, "8" /
-"Contribution par
-journée de présence"
-Art. A2-1 al. 1,
-Tableau, "9" /
-"Contribution par
-journée de présence"
-Art. A2-1 al. 1,
-Tableau, "10" /
-"Contribution par
-journée de présence"
-Art. 26 al. 1, b
-
-modifié
-
-24-057
-
-modifié
-
-24-057
-
-modifié
-
-24-057
-
-modifié
-
-25-053
-
-860.31
-
-40
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Texte législatif
-Art. 20 al. 2
-Art. 26 al. 1, b
-Art. 36 al. 1
-Art. 44 al. 1, a
-Art. 44 al. 1, b
-Art. 44 al. 1, c
-Art. 44 al. 2, a
-Art. 44 al. 2, b
-Art. 44 al. 2, c
-Art. 47 al. 1, a
-Art. 47 al. 1, b
-Art. 47 al. 1, c
-Art. 48 al. 1, a
-Art. 48 al. 1, b
-Art. 48 al. 1, c
-Art. 48 al. 2
-Art. 48 al. 3, a
-Art. 48 al. 3, b
-Art. 48 al. 3, c
-Art. 48 al. 3, d
-Art. 48 al. 4
-Art. 49 al. 1, a
-Art. 49 al. 1, b
-Art. 49 al. 1, c
-Art. 49 al. 2
-Art. 49 al. 3, a
-Art. 49 al. 3, b
-Art. 49 al. 3, c
-Art. 49 al. 3, d
-Art. 49 al. 4
-Art. 50 al. 1, a
-Art. 50 al. 1, b
-Art. 50 al. 1, c
-Art. 50 al. 2
-Art. 51 al. 2, a
-Art. 51 al. 2, b
-Art. 51 al. 2, c
-Art. 51 al. 2, d
-Art. 51 al. 2, e
-Art. 52 al. 1
-
-22.11.2023
-20.11.2024
-11.06.2025
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-20.11.2024
-
-Entrée en vigueur
-01.01.2024
-01.01.2025
-01.07.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-
-Modification
-
-Référence ROB
-
-première version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-23-087
-24-057
-25-053
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-24-057
-
-41
-
-860.31
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-20.11.2024
-20.11.2024
-20.11.2024
-
-Entrée en vigueur
-01.01.2025
-01.01.2025
-01.01.2025
-
-Art. 52 al. 2
-Art. 65 al. 2
-Art. A1-1 al. 1,
-Tableau, "Contribution par mois"
-Art. A1-1 al. 1,
-Tableau, "1" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "1" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "2" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "2" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "3" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "3" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "4" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "4" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "5" /
-"Contribution par
-mois"
-
-modifié
-modifié
-renommé
-
-24-057
-24-057
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-860.31
-
-42
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-20.11.2024
-
-Entrée en vigueur
-01.01.2025
-
-Art. A1-1 al. 1,
-Tableau, "5" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "6" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "6" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "7" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "7" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "8" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "8" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "9" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "9" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "10" /
-"Contribution par
-mois"
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-43
-
-860.31
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-20.11.2024
-
-Entrée en vigueur
-01.01.2025
-
-Art. A1-1 al. 1,
-Tableau, "10" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "11" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "11" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "12" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "12" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "13" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "13" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "14" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "14" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "15" /
-"Contribution par
-mois"
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-860.31
-
-44
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-20.11.2024
-
-Entrée en vigueur
-01.01.2025
-
-Art. A1-1 al. 1,
-Tableau, "15" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "16" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "16" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "17" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "17" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "18" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "18" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "19" /
-"Contribution par
-mois"
-Art. A1-1 al. 1,
-Tableau, "19" /
-"Contribution
-maximale par
-jour"
-Art. A1-1 al. 1,
-Tableau, "20" /
-"Contribution par
-mois"
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-45
-
-860.31
-
-Elément
-
-Décision
-
-Modification
-
-Référence ROB
-
-20.11.2024
-
-Entrée en vigueur
-01.01.2025
 
 Art. A1-1 al. 1,
 Tableau, "20" /
@@ -3672,87 +2804,1884 @@ modifié
 
 24-057
 
-20.11.2024
-
-01.01.2025
-
 renommé
 
 24-057
 
-20.11.2024
+modifié
 
-01.01.2025
+24-057
 
 modifié
 
 24-057
 
-20.11.2024
+modifié
 
-01.01.2025
+24-057
 
 modifié
 
 24-057
 
-20.11.2024
-
-01.01.2025
-
 modifié
 
 24-057
 
-20.11.2024
-
-01.01.2025
-
 modifié
 
 24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
-
-modifié
-
-24-057
-
-20.11.2024
-
-01.01.2025
 
 modifié
 
 24-057
 
 860.31
-
-46
-
-Elément
-
 Décision
 
-Modification
-
-Référence ROB
+40
 
 20.11.2024
 
 Entrée en vigueur
 01.01.2025
 
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+11.06.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+
+01.07.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A2-1 al. 1,
+Tableau, "8" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "9" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "10" /
+"Contribution par
+journée de présence"
+Art. 26 al. 1, b
+Art. 26 al. 1
+Art. 26 al. 1, a
+Art. 26 al. 1, b
+Art. 26 al. 1, c
+Art. 26 al. 2
+Art. 41 al. 1
+Art. 41 al. 2
+Art. 42 al. 2, c
+Art. 44 al. 1, a
+Art. 44 al. 2, a
+Art. 44 al. 2, b
+Art. 44 al. 2, c
+Art. 47 al. 1
+Art. 47 al. 1, a
+Art. 47 al. 1, b
+Art. 47 al. 1, c
+Art. 48 al. 1, a
+Art. 48 al. 1, b
+Art. 48 al. 1, c
+Art. 48 al. 2
+Art. 48 al. 3
+Art. 48 al. 3, a
+Art. 48 al. 3, c
+Art. 48 al. 3, d
+Art. 48 al. 3a
+Art. 48 al. 3b
+Art. 48 al. 3c
+Art. 48 al. 4
+Art. 49 al. 1, a
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+
+25-053
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+
+41
+Décision
+
+860.31
+
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+
+Entrée en vigueur
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 49 al. 1, b
+Art. 49 al. 1, c
+Art. 49 al. 2
+Art. 49 al. 3
+Art. 49 al. 3, a
+Art. 49 al. 3, c
+Art. 49 al. 3, d
+Art. 49 al. 3a
+Art. 49 al. 3b
+Art. 49 al. 3c
+Art. 49 al. 4
+Art. 50 al. 1, a
+Art. 50 al. 1, b
+Art. 50 al. 1, c
+Art. 50 al. 2
+Art. 51 al. 2
+Art. 51 al. 2, a
+Art. 51 al. 2, b
+Art. 51 al. 2, c
+Art. 51 al. 2, d
+Art. 51 al. 2, e
+Art. 52 al. 1
+Art. 52 al. 2
+Art. A1-1 al. 1,
+Tableau, "1" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "1" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "2" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "2" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "3" /
+"Contribution par
+mois"
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+860.31
+Décision
+
+42
+
+26.11.2025
+
+Entrée en vigueur
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1,
+Tableau, "3" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "4" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "4" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "5" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "5" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "6" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "6" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "7" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "7" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "8" /
+"Contribution par
+mois"
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+43
+Décision
+
+860.31
+
+26.11.2025
+
+Entrée en vigueur
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1,
+Tableau, "8" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "9" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "9" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "10" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "10" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "11" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "11" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "12" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "12" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "13" /
+"Contribution par
+mois"
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+860.31
+Décision
+
+44
+
+26.11.2025
+
+Entrée en vigueur
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1,
+Tableau, "13" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "14" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "14" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "15" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "15" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "16" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "16" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "17" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "17" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "18" /
+"Contribution par
+mois"
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+45
+Décision
+
+860.31
+
+26.11.2025
+
+Entrée en vigueur
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1,
+Tableau, "18" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "19" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "19" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "20" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "20" /
+"Contribution
+maximale par
+jour"
+Art. A2-1 al. 1,
+Tableau, "1" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "2" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "3" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "4" /
+"Contribution par
+journée de présence"
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+860.31
+Décision
+
+46
+
+26.11.2025
+
+Entrée en vigueur
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A2-1 al. 1,
+Tableau, "5" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "6" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "7" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "8" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "9" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "10" /
+"Contribution par
+journée de présence"
+Art. 44 al. 1, a
+Art. 44 al. 2, a
+Art. 48 al. 3, a
+Art. 48 al. 3, b
+Art. 48 al. 3, c
+Art. 48 al. 3, d
+Art. 48 al. 3a, a
+Art. 48 al. 3a, b
+Art. 48 al. 3a, c
+Art. 48 al. 3a, d
+Art. 48 al. 3b, a
+Art. 48 al. 3b, b
+Art. 48 al. 3b, c
+Art. 48 al. 3b, d
+Art. 48 al. 3c, a
+Art. 48 al. 3c, b
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+
+25-108
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+
+47
+Décision
+
+860.31
+
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+
+Entrée en vigueur
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 48 al. 3c, c
+Art. 48 al. 3c, d
+Art. 49 al. 3, a
+Art. 49 al. 3, b
+Art. 49 al. 3, c
+Art. 49 al. 3, d
+Art. 49 al. 3a, a
+Art. 49 al. 3a, b
+Art. 49 al. 3a, c
+Art. 49 al. 3a, d
+Art. 49 al. 3b, a
+Art. 49 al. 3b, b
+Art. 49 al. 3b, c
+Art. 49 al. 3b, d
+Art. 49 al. 3c, a
+Art. 49 al. 3c, b
+Art. 49 al. 3c, c
+Art. 49 al. 3c, d
+Art. A1-1 al. 1,
+Tableau, "1" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "2" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "2" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "3" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "3" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "4" /
+"Contribution par
+mois"
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+860.31
+Décision
+
+48
+
+10.12.2025
+
+Entrée en vigueur
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1,
+Tableau, "4" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "5" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "5" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "6" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "6" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "7" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "7" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "8" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "8" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "9" /
+"Contribution par
+mois"
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+49
+Décision
+
+860.31
+
+10.12.2025
+
+Entrée en vigueur
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1,
+Tableau, "9" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "10" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "10" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "11" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "11" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "12" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "12" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "13" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "13" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "14" /
+"Contribution par
+mois"
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+860.31
+Décision
+
+50
+
+10.12.2025
+
+Entrée en vigueur
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1,
+Tableau, "14" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "15" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "15" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "16" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "16" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "17" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "17" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "18" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "18" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "19" /
+"Contribution par
+mois"
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+51
+Décision
+
+860.31
+
+10.12.2025
+
+Entrée en vigueur
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1,
+Tableau, "19" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "20" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "20" /
+"Contribution
+maximale par
+jour"
+Art. A2-1 al. 1,
+Tableau, "1" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "2" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "3" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "4" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "5" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "6" /
+"Contribution par
+journée de présence"
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+860.31
+Décision
+
+52
+
+10.12.2025
+
+Entrée en vigueur
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A2-1 al. 1,
+Tableau, "7" /
+"Contribution par
+journée de présence"
 Art. A2-1 al. 1,
 Tableau, "8" /
 "Contribution par
@@ -3768,6 +4697,786 @@ journée de présence"
 
 modifié
 
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+modifié
+
+25-137
+
+53
+
+860.31
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+Art. 20 al. 2
+Art. 26 al. 1
+Art. 26 al. 1, a
+Art. 26 al. 1, b
+Art. 26 al. 1, b
+Art. 26 al. 1, c
+Art. 26 al. 2
+Art. 36 al. 1
+Art. 41 al. 1
+Art. 41 al. 2
+Art. 42 al. 2, c
+Art. 44 al. 1, a
+Art. 44 al. 1, a
+Art. 44 al. 1, a
+Art. 44 al. 1, b
+Art. 44 al. 1, c
+Art. 44 al. 2, a
+Art. 44 al. 2, a
+Art. 44 al. 2, a
+Art. 44 al. 2, b
+Art. 44 al. 2, b
+Art. 44 al. 2, c
+Art. 44 al. 2, c
+Art. 47 al. 1
+Art. 47 al. 1, a
+Art. 47 al. 1, a
+Art. 47 al. 1, b
+Art. 47 al. 1, b
+Art. 47 al. 1, c
+Art. 47 al. 1, c
+Art. 48 al. 1, a
+Art. 48 al. 1, a
+Art. 48 al. 1, b
+Art. 48 al. 1, b
+Art. 48 al. 1, c
+Art. 48 al. 1, c
+Art. 48 al. 2
+Art. 48 al. 2
+Art. 48 al. 3
+Art. 48 al. 3, a
+
+22.11.2023
+20.11.2024
+26.11.2025
+26.11.2025
+11.06.2025
+26.11.2025
+26.11.2025
+26.11.2025
+20.11.2024
+26.11.2025
+26.11.2025
+26.11.2025
+20.11.2024
+26.11.2025
+10.12.2025
+20.11.2024
+20.11.2024
+20.11.2024
+26.11.2025
+10.12.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+26.11.2025
+20.11.2024
+
+Entrée en vigueur
+01.01.2024
+01.01.2025
+01.01.2026
+01.01.2026
+01.07.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+23-087
+24-057
+25-108
+25-108
+25-053
+25-108
+25-108
+25-108
+24-057
+25-108
+25-108
+25-108
+24-057
+25-108
+25-137
+24-057
+24-057
+24-057
+25-108
+25-137
+24-057
+25-108
+24-057
+25-108
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+25-108
+24-057
+
+860.31
+
+54
+
+Elément
+
+Décision
+
+Art. 48 al. 3, a
+Art. 48 al. 3, a
+Art. 48 al. 3, b
+Art. 48 al. 3, b
+Art. 48 al. 3, c
+Art. 48 al. 3, c
+Art. 48 al. 3, c
+Art. 48 al. 3, d
+Art. 48 al. 3, d
+Art. 48 al. 3, d
+Art. 48 al. 3a
+Art. 48 al. 3a, a
+Art. 48 al. 3a, b
+Art. 48 al. 3a, c
+Art. 48 al. 3a, d
+Art. 48 al. 3b
+Art. 48 al. 3b, a
+Art. 48 al. 3b, b
+Art. 48 al. 3b, c
+Art. 48 al. 3b, d
+Art. 48 al. 3c
+Art. 48 al. 3c, a
+Art. 48 al. 3c, b
+Art. 48 al. 3c, c
+Art. 48 al. 3c, d
+Art. 48 al. 4
+Art. 48 al. 4
+Art. 49 al. 1, a
+Art. 49 al. 1, a
+Art. 49 al. 1, b
+Art. 49 al. 1, b
+Art. 49 al. 1, c
+Art. 49 al. 1, c
+Art. 49 al. 2
+Art. 49 al. 2
+Art. 49 al. 3
+Art. 49 al. 3, a
+Art. 49 al. 3, a
+Art. 49 al. 3, a
+Art. 49 al. 3, b
+Art. 49 al. 3, b
+Art. 49 al. 3, c
+Art. 49 al. 3, c
+Art. 49 al. 3, c
+
+26.11.2025
+10.12.2025
+20.11.2024
+10.12.2025
+20.11.2024
+26.11.2025
+10.12.2025
+20.11.2024
+26.11.2025
+10.12.2025
+26.11.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+26.11.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+26.11.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+26.11.2025
+20.11.2024
+26.11.2025
+10.12.2025
+20.11.2024
+10.12.2025
+20.11.2024
+26.11.2025
+10.12.2025
+
+Entrée en vigueur
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+25-108
+25-137
+24-057
+25-137
+24-057
+25-108
+25-137
+24-057
+25-108
+25-137
+25-108
+25-137
+25-137
+25-137
+25-137
+25-108
+25-137
+25-137
+25-137
+25-137
+25-108
+25-137
+25-137
+25-137
+25-137
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+25-108
+24-057
+25-108
+25-137
+24-057
+25-137
+24-057
+25-108
+25-137
+
+55
+
+860.31
+
+Elément
+
+Décision
+
+Art. 49 al. 3, d
+Art. 49 al. 3, d
+Art. 49 al. 3, d
+Art. 49 al. 3a
+Art. 49 al. 3a, a
+Art. 49 al. 3a, b
+Art. 49 al. 3a, c
+Art. 49 al. 3a, d
+Art. 49 al. 3b
+Art. 49 al. 3b, a
+Art. 49 al. 3b, b
+Art. 49 al. 3b, c
+Art. 49 al. 3b, d
+Art. 49 al. 3c
+Art. 49 al. 3c, a
+Art. 49 al. 3c, b
+Art. 49 al. 3c, c
+Art. 49 al. 3c, d
+Art. 49 al. 4
+Art. 49 al. 4
+Art. 50 al. 1, a
+Art. 50 al. 1, a
+Art. 50 al. 1, b
+Art. 50 al. 1, b
+Art. 50 al. 1, c
+Art. 50 al. 1, c
+Art. 50 al. 2
+Art. 50 al. 2
+Art. 51 al. 2
+Art. 51 al. 2, a
+Art. 51 al. 2, a
+Art. 51 al. 2, b
+Art. 51 al. 2, b
+Art. 51 al. 2, c
+Art. 51 al. 2, c
+Art. 51 al. 2, d
+Art. 51 al. 2, d
+Art. 51 al. 2, e
+Art. 51 al. 2, e
+Art. 52 al. 1
+Art. 52 al. 1
+Art. 52 al. 2
+Art. 52 al. 2
+Art. 65 al. 2
+
+20.11.2024
+26.11.2025
+10.12.2025
+26.11.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+26.11.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+26.11.2025
+10.12.2025
+10.12.2025
+10.12.2025
+10.12.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+26.11.2025
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+01.01.2026
+01.01.2025
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+24-057
+25-108
+25-137
+25-108
+25-137
+25-137
+25-137
+25-137
+25-108
+25-137
+25-137
+25-137
+25-137
+25-108
+25-137
+25-137
+25-137
+25-137
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+25-108
+24-057
+
+860.31
+
+56
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+Art. A1-1 al. 1,
+Tableau, "Contribution par mois"
+Art. A1-1 al. 1,
+Tableau, "1" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "1" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "1" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "1" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "1" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "2" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "2" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "2" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "2" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "2" /
+"Contribution
+maximale par
+jour"
+
+renommé
+
 24-057
 
 20.11.2024
@@ -3778,6 +5487,22 @@ modifié
 
 24-057
 
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
 20.11.2024
 
 01.01.2025
@@ -3785,3 +5510,1995 @@ modifié
 modifié
 
 24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+57
+
+860.31
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+10.12.2025
+
+Entrée en vigueur
+01.01.2026
+
+Art. A1-1 al. 1,
+Tableau, "2" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "3" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "3" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "3" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "3" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "3" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "3" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "4" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "4" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "4" /
+"Contribution par
+mois"
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+860.31
+
+58
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+Art. A1-1 al. 1,
+Tableau, "4" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "4" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "4" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "5" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "5" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "5" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "5" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "5" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "5" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "6" /
+"Contribution par
+mois"
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+59
+
+860.31
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+26.11.2025
+
+Entrée en vigueur
+01.01.2026
+
+Art. A1-1 al. 1,
+Tableau, "6" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "6" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "6" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "6" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "6" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "7" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "7" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "7" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "7" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "7" /
+"Contribution
+maximale par
+jour"
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+860.31
+
+60
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+10.12.2025
+
+Entrée en vigueur
+01.01.2026
+
+Art. A1-1 al. 1,
+Tableau, "7" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "8" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "8" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "8" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "8" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "8" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "8" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "9" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "9" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "9" /
+"Contribution par
+mois"
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+61
+
+860.31
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+Art. A1-1 al. 1,
+Tableau, "9" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "9" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "9" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "10" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "10" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "10" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "10" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "10" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "10" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "11" /
+"Contribution par
+mois"
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+860.31
+
+62
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+26.11.2025
+
+Entrée en vigueur
+01.01.2026
+
+Art. A1-1 al. 1,
+Tableau, "11" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "11" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "11" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "11" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "11" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "12" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "12" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "12" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "12" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "12" /
+"Contribution
+maximale par
+jour"
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+63
+
+860.31
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+10.12.2025
+
+Entrée en vigueur
+01.01.2026
+
+Art. A1-1 al. 1,
+Tableau, "12" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "13" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "13" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "13" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "13" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "13" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "13" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "14" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "14" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "14" /
+"Contribution par
+mois"
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+860.31
+
+64
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+Art. A1-1 al. 1,
+Tableau, "14" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "14" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "14" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "15" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "15" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "15" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "15" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "15" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "15" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "16" /
+"Contribution par
+mois"
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+65
+
+860.31
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+26.11.2025
+
+Entrée en vigueur
+01.01.2026
+
+Art. A1-1 al. 1,
+Tableau, "16" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "16" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "16" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "16" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "16" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "17" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "17" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "17" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "17" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "17" /
+"Contribution
+maximale par
+jour"
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+860.31
+
+66
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+10.12.2025
+
+Entrée en vigueur
+01.01.2026
+
+Art. A1-1 al. 1,
+Tableau, "17" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "18" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "18" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "18" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "18" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "18" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "18" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "19" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "19" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "19" /
+"Contribution par
+mois"
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+67
+
+860.31
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+Art. A1-1 al. 1,
+Tableau, "19" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "19" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "19" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "20" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "20" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "20" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "20" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "20" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "20" /
+"Contribution
+maximale par
+jour"
+Art. A2-1 al. 1,
+Tableau, "Contribution par journée
+de présence"
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+renommé
+
+24-057
+
+860.31
+
+68
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+Art. A2-1 al. 1,
+Tableau, "1" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "1" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "1" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "2" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "2" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "2" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "3" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "3" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "3" /
+"Contribution par
+journée de présence"
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+69
+
+860.31
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+Art. A2-1 al. 1,
+Tableau, "4" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "4" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "4" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "5" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "5" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "5" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "6" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "6" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "6" /
+"Contribution par
+journée de présence"
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+860.31
+
+70
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+Art. A2-1 al. 1,
+Tableau, "7" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "7" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "7" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "8" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "8" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "8" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "9" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "9" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "9" /
+"Contribution par
+journée de présence"
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
+
+71
+
+860.31
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+Art. A2-1 al. 1,
+Tableau, "10" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "10" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "10" /
+"Contribution par
+journée de présence"
+
+modifié
+
+24-057
+
+26.11.2025
+
+01.01.2026
+
+modifié
+
+25-108
+
+10.12.2025
+
+01.01.2026
+
+modifié
+
+25-137
