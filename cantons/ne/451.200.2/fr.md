@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.200.2"
 title: "Règlement des études et des examens du Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2025-05-27"
-source: "https://www.lexfind.ch/tolv/254344/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258716/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12078"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ des études et des examens du Conservatoire de musique
 neuchâtelois1)
 
 Etat au
-27 mai 2025
+1er janvier 2026
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire de musique neuchâtelois, du 27 juin 20062);
@@ -636,8 +636,8 @@ de recours
 
 Les décisions prises par la direction ou par un jury d'examen en vertu
 du présent règlement peuvent faire l'objet d'un recours au département, puis
-auprès du Tribunal cantonal, conformément à la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 197922).
+auprès du Tribunal cantonal, conformément à la loi sur la procédure
+administrative (LPA), du 18 mars 202522).
 
 Abrogation et
 entrée en vigueur
