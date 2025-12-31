@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "621"
 title: "Steuerverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/4354/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/621/versions/4586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9794"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung
 
 (StV)
 
-vom 12.12.2000 (Stand 01.01.2025)
+vom 12.12.2000 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -162,7 +162,7 @@ beschliesst:
 
 ###### § 14b \* Kosten für die Drittbetreuung von Kindern \*
 
-<sup>1</sup> Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 1000 Franken für die eigene Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 10 000 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 18 000 Franken, werden die Abzüge der Elternteile im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt. \*
+<sup>1</sup> Erfüllen bei getrennter Besteuerung beide Elternteile die Voraussetzungen für den Abzug von Kinderbetreuungskosten, kann jeder Elternteil 1000 Franken für die eigene Betreuung abziehen; der Abzug jedes Elternteils erhöht sich auf höchstens 10 100 Franken für die ungedeckten Kosten der Drittbetreuung jedes Kindes, soweit diese Kosten in direktem Zusammenhang mit der Erwerbstätigkeit oder der Ausbildung des Elternteils stehen. Eine andere Aufteilung der Drittbetreuungskosten ist von den Elternteilen nachzuweisen. Betragen die dabei geltend gemachten Drittbetreuungskosten beider Elternteile zusammen mehr als 18 200 Franken, werden die Abzüge der Elternteile im Verhältnis der nachgewiesenen Kosten auf diesen Höchstbetrag gekürzt. \*
 
 ###### § 15 Geschäftsjahr
 
@@ -239,11 +239,11 @@ beschliesst:
 <sup>1</sup> Die Einwohnergemeinden gewährleisten die ordnungsgemässe Veranlagung der Staats- und Gemeindesteuern sowie der direkten Bundessteuer und deren Bezug. Sie sind für die Durchführung der von den kantonalen Aufsichtsbehörden zuhanden der Veranlagungs- und Bezugsbehörden getroffenen Weisungen und Anordnungen verantwortlich. Sie stellen dies personell und organisatorisch dauerhaft und ausreichend sicher. Insbesondere müssen folgende Voraussetzungen erfüllt sein:
 
 - a. Wer Veranlagungen vornimmt, verfügt über eine qualifizierte Ausbildung, vertiefte steuerrechtliche Kenntnisse sowie mehrjährige Erfahrung und Bewährung in der Steuerveranlagung.
-- b. Auf dem Steueramt muss mindestens eine Person hauptamtlich im Steuerwesen tätig sein. Kann ein Steueramt keine Person hauptamtlich im Steuerwesen beschäftigen, reicht ein kleineres Pensum aus, sofern die als Veranlagungsbehörde zu wählende Person erhöhten fachlichen Anforderungen genügt. Die Dienststelle Steuern des Kantons ist vor der Anstellung anzuhören.
+- b. \* Auf dem Steueramt muss mindestens eine Person hauptamtlich im Steuerwesen tätig sein. Kann ein Steueramt keine Person hauptamtlich im Steuerwesen beschäftigen, reicht ein kleineres Pensum aus, sofern die als Veranlagungsbehörde anzustellende Person erhöhten fachlichen Anforderungen genügt. Die Dienststelle Steuern des Kantons ist vor der Anstellung anzuhören.
 - c. Die Stellvertretung ist gewährleistet.
 - d. Für den Datenaustausch beziehungsweise die Datenbearbeitung werden die von der Dienststelle Steuern des Kantons definierten Anforderungen erfüllt.
 
-<sup>2</sup> Die Dienststelle Steuern des Kantons wählt je Einwohnergemeinde mindestens eine Person als Veranlagungsbehörde. Sie bestimmt, inwieweit bestimmte Personenkategorien nicht von der Einwohnergemeinde veranlagt werden.
+<sup>2</sup> Die Dienststelle Steuern des Kantons ermächtigt je Einwohnergemeinde mindestens eine Person, als Veranlagungsbehörde tätig zu sein. Sie bestimmt, inwieweit bestimmte Personenkategorien nicht von der Einwohnergemeinde veranlagt werden. \*
 
 <sup>3</sup> Die Einwohnergemeinden leisten die Vorbereitungsarbeiten im Einspracheverfahren und arbeiten einen Erledigungsvorschlag aus. Sie stellen für Einspracheverhandlungen geeignete Räumlichkeiten samt Infrastruktur kostenlos zur Verfügung.
 
@@ -534,6 +534,7 @@ G 2000 430
 | § 14b Abs. 1 | 02.11.2022 | 01.01.2023 | geändert | G 2022-062 |
 | § 14b Abs. 1 | 05.09.2023 | 01.01.2024 | geändert | K 2023 2658 |
 | § 14b Abs. 1 | 12.11.2024 | 01.01.2025 | geändert | G 2024-075 |
+| § 14b Abs. 1 | 16.09.2025 | 01.01.2026 | geändert | K 2025 2817 |
 | § 19 | 03.04.2007 | 01.01.2007 | aufgehoben | G 2007 42 |
 | § 20 | 03.04.2007 | 01.01.2007 | aufgehoben | G 2007 42 |
 | Titel 1.2.4 | 07.12.2004 | 01.01.2005 | eingefügt | G 2004 580 |
@@ -548,6 +549,8 @@ G 2000 430
 | § 24 Abs. 2 | 18.11.2008 | 01.01.2009 | aufgehoben | G 2008 409 |
 | § 24a | 12.11.2024 | 01.01.2025 | eingefügt | G 2024-075 |
 | § 25 | 30.04.2013 | 01.07.2013 | geändert | G 2013 169 |
+| § 25 Abs. 1, b. | 18.11.2025 | 01.01.2026 | geändert | G 2025-084 |
+| § 25 Abs. 2 | 18.11.2025 | 01.01.2026 | geändert | G 2025-084 |
 | § 26 Abs. 1 | 30.04.2013 | 01.07.2013 | geändert | G 2013 169 |
 | § 26 Abs. 3 | 30.04.2013 | 01.07.2013 | aufgehoben | G 2013 169 |
 | § 30 | 27.10.2009 | 01.01.2011 | aufgehoben | G 2009 339 |
@@ -650,6 +653,9 @@ G 2000 430
 | 12.11.2024 | 01.01.2025 | § 51a | eingefügt | G 2024-075 |
 | 12.11.2024 | 01.01.2025 | § 51b | eingefügt | G 2024-075 |
 | 12.11.2024 | 01.01.2025 | § 51c | eingefügt | G 2024-075 |
+| 16.09.2025 | 01.01.2026 | § 14b Abs. 1 | geändert | K 2025 2817 |
+| 18.11.2025 | 01.01.2026 | § 25 Abs. 1, b. | geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | § 25 Abs. 2 | geändert | G 2025-084 |
 
 [^1]: SRL Nr. 620. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 645
