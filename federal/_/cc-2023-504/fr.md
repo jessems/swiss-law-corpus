@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/504"
 title: "Ordonnance du SEFRI du 29 août 2023 sur la formation professionnelle initiale des professions avec AFP dans le champ professionnel Enveloppe du bâtiment"
 lang: "fr"
-version: "2024-07-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/504/20240724/fr/xml/fedlex-data-admin-ch-eli-cc-2023-504-20240724-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/504/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-504-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>des professions avec AFP <br>dans le champ professionnel Enveloppe du bâtiment
 
-du 29 août 2023 (État le 24 juillet 2024)
+du 29 août 2023 (État le 1<sup>er</sup> janvier 2026)
 
 | 52010 | Praticienne en étanchéité AFP / Praticien en étanchéité AFP Abdichtungspraktikerin EBA / Abdichtungspraktiker EBA Addetta alle impermeabilizzazioni CFP / <br>Addetto alle impermeabilizzazioni CFP |
 |---|---|
@@ -250,7 +250,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -264,7 +264,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 Les jours et les contenus sont répartis sur 5 ou 6 cours comme suit:
 
-- a.[^7] pour la profession de praticien en étanchéité AFP:
+- a.[^8] pour la profession de praticien en étanchéité AFP:
 
 | Année | Cours | Domaine de compétences opérationnelles | Nombre de jours |
 |---|---|---|---|
@@ -337,7 +337,7 @@ Les jours et les contenus sont répartis sur 5 ou 6 cours comme suit:
 
 ###### Art. 14
 
-<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance pour chacune des 6 professions.
+<sup>1</sup> Un plan de formation[^9] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance pour chacune des 6 professions.
 
 <sup>2</sup>
 
@@ -477,7 +477,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 
 - 6. l’entretien professionnel visé à l’al. 5 dure 30 minutes;
 
-- b. culture générale: ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale<sup>[^9]</sup>.
+- b. culture générale: ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^10] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale<sup>[^11]</sup>.
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
@@ -584,7 +584,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 29 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 21 octobre 2016 sur la formation professionnelle initiale des professions du champ professionnel Enveloppe des édifices avec attestation fédérale de formation professionnelle (AFP)<sup>[^10]</sup> est abrogée.
+L’ordonnance du SEFRI du 21 octobre 2016 sur la formation professionnelle initiale des professions du champ professionnel Enveloppe des édifices avec attestation fédérale de formation professionnelle (AFP)<sup>[^12]</sup> est abrogée.
 
 ###### Art. 30 Dispositions transitoires et première application de dispositions particulières
 
@@ -603,8 +603,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 2023.
 [^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Erratum du 24 juil. 2024, ne concerne que le texte italien (RO 2024 381).
-[^8]: Les plans de formation du 29 août 2023 sont disponibles dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^9]: RS 412.101.241
-[^10]: [RO 2016 3765; 2017 7331 ch. I 168, II 168 et III 38]
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Erratum du 24 juil. 2024, ne concerne que le texte italien (RO 2024 381).
+[^9]: Les plans de formation du 29 août 2023 sont disponibles dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^10]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^11]: RS 412.101.241
+[^12]: [RO 2016 3765; 2017 7331 ch. I 168, II 168 et III 38]
