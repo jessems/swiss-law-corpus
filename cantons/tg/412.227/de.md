@@ -1,110 +1,95 @@
 ---
 jurisdiction: "TG"
 number: "412.227"
-title: "Reglement des Departementes für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF"
+title: "Reglement des Departements für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.227/versions/2000/show_as_json"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.227/versions/3007/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18558"
 format: "lexwork"
 ---
 
 412.227
 
-Reglement des Departementes für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF
+Reglement des Departements für Erziehung und Kultur über die Ausbildung zur diplomierten Pflegefachperson HF
 
-vom 30.08.2010 (Stand 01.01.2022)
+vom 19.12.2025 (Stand 01.01.2026)
 
 # 1. Allgemeines
 
-###### § 1 \* Geltungsbereich
+###### § 1 Geltungsbereich
 
-<sup>1</sup> Dieses Reglement regelt in Ergänzung zu den bundesrechtlichen Vorschriften die Ausbildung zur Pflegefachperson HF am Bildungszentrum für Gesundheit und Soziales (BfGS).
+<sup>1</sup> Dieses Reglement regelt in Ergänzung zu den bundesrechtlichen Vorschriften die Ausbildung zur diplomierten Pflegefachperson HF am Bildungszentrum für Gesundheit und Soziales (BfGS).
 
 ###### § 2 Umfang und Dauer der Ausbildung
 
-<sup>1</sup> Die Ausbildung umfasst 5'400 Lernstunden während sechs bis acht Semestern. \*
+<sup>1</sup> Die Ausbildung umfasst 5'400 Lernstunden während sechs bis acht Semestern.
 
-<sup>2</sup> Für Personen, die über ein eidgenössisches Fähigkeitszeugnis als Fachfrau/Fachmann Gesundheit oder einen gleichwertigen Abschluss verfügen, kann sie auf vier Semester mit 3'600 Lernstunden verkürzt werden. \*
+<sup>2</sup> Für Personen, die über ein eidgenössisches Fähigkeitszeugnis als Fachfrau/Fachmann Gesundheit oder einen gleichwertigen Abschluss verfügen, kann die Ausbildung auf vier bis sechs Semester mit 3'600 Lernstunden verkürzt werden.
 
-<sup>3</sup> Andere Vorleistungen können individuell angerechnet werden. \*
+<sup>3</sup> Andere Vorleistungen können individuell angerechnet werden.
 
 <sup>4</sup> Die Ausbildung kann in Teilzeit absolviert werden.
 
-###### § 3 \* Organisation \*
+###### § 3 Organisation
 
-<sup>1</sup> Die regulären Bildungsgänge beginnen im September, die berufsbegleitenden im Januar. Sie verlaufen in Blockkursen. \*
+<sup>1</sup> Die HF-Bildungsgänge werden von der Abteilung Höhere Fachschule des BfGS geführt.
 
-<sup>2</sup> Der Betrieb läuft ganzjährig, mit Ausnahme der unterrichtsfreien Kalenderwochen 1, 11, 37 und 52. \*
-
-###### § 4 \* Ausbildungsvereinbarung
-
-<sup>1</sup> Das BfGS schliesst mit den Praktikumsbetrieben eine Ausbildungsvereinbarung ab. Diese regelt die gegenseitigen Verpflichtungen. \*
-
-###### § 5 \* …
+<sup>2</sup> Sie beginnen in der Regel im September (Vollzeit) und Januar (berufsbegleitend). Sie verlaufen in Blockkursen.
 
 # 2. Zulassungsbedingungen
 
-###### § 6 Generelle Zulassungsbedingungen
+###### § 4 Voraussetzungen für die Zulassung
 
-<sup>1</sup> Die Aufnahme wird von folgenden Voraussetzungen abhängig gemacht:
+<sup>1</sup> Zu den HF-Bildungsgängen wird zugelassen,
 
-- 1. \* erfolgreicher Abschluss einer Ausbildung auf Sekundarstufe II, mindestens auf Stufe Eidgenössisches Fähigkeitszeugnis
-- 2. bestandene Eignungsabklärung
-- 3. \* Vertrag mit einem vom BfGS anerkannten Praktikumsbetrieb
-- 4. ausreichende physische und psychische Gesundheit
+- 1. wer über einen in der Schweiz anerkannten Abschluss der Sekundarstufe II verfügt,
+- 2. wer die Eignungsabklärung erfolgreich durchlaufen hat,
+- 3. wer über einen Vertrag mit einem vom BfGS anerkannten Praktikumsbetrieb verfügt und
+- 4. wer über Deutschkenntnisse auf mindestens Niveau C1 verfügt.
 
-###### § 7 Zulassung zur verkürzten Ausbildung
+<sup>2</sup> Sind die Voraussetzungen nach § 4 Abs. 1 nicht erfüllt oder unklar, prüft das BfGS die Anrechnung von Bildungsleistungen und Kompetenznachweisen.
 
-<sup>1</sup> Die Aufnahme in den verkürzten Ausbildungsgang wird zusätzlich von folgenden Voraussetzungen abhängig gemacht:
+###### § 5 Eignungsabklärung
 
-- 1. \* Besitz eines eidgenössischen Fähigkeitszeugnisses als Fachfrau/Fachmann Gesundheit
-- 2. \* Notendurchschnitt von mindestens 5.0 im Zeugnis des vierten Semesters der beruflichen Grundbildung
-- 3. Empfehlung der Berufsfachschule und des Lehrbetriebes oder mindestens zweijährige Berufserfahrung
+<sup>1</sup> Die Eignungsabklärung findet in den jeweiligen Praktikumsbetrieben statt. Der Ausbildungsvertrag wird zwischen der angehenden diplomierten Pflegefachperson HF und der Institution geschlossen.
 
-###### § 8 Eignungsabklärung
+<sup>2</sup> Die Aufnahmekommission des BfGS überprüft die Erfüllung der formalen Zulassungsvoraussetzungen und entscheidet über die Aufnahme.
 
-<sup>1</sup> Die Eignungsabklärung umfasst Gespräche sowie schriftliche und mündliche Prüfungen in folgenden Bereichen:
+# 3. Promotion und Qualifikationsverfahren
 
-- 1. Selbstkompetenz mit den Erfassungsbereichen psychische und physische Belastbarkeit, Eigenständigkeit/Reife, Berufswahl
-- 2. Sozialkompetenz mit den Erfassungsbereichen Beziehungsfähigkeit, Teamfähigkeit und Kommunikationsfähigkeit
-- 3. Sachkompetenz mit den Erfassungsbereichen intellektuelle Leistungsfähigkeit, Fähigkeit zu methodischem und vernetztem Denken, Arbeitsverhalten und praktische Fähigkeiten
+###### § 6 Grundlagen
 
-<sup>2</sup> Zur Beurteilung können neben dem Bewerbungsdossier weitere Unterlagen und Referenzauskünfte beigezogen werden.
+<sup>1</sup> Promoviert wird, wer in den Lernbereichen Schule und Praxis ausreichende Leistungen erbringt.
 
-<sup>3</sup> Ist das Resultat der Eignungsabklärung ungenügend, ist es auf Antrag mit den Kandidatinnen und Kandidaten zu besprechen. Das Gespräch ist zu protokollieren. \*
+<sup>2</sup> Die Prüfungskommission erlässt ein Prüfungsreglement, das die Ausführungsbestimmungen festlegt.
 
-###### § 9 \* …
+<sup>3</sup> Die HF-Bildungsgänge werden mit dem Bestehen des Qualifikationsverfahrens gemäss § 13 abgeschlossen.
 
-# 3. Kompetenznachweise (Promotion)
+###### § 7 Promotion
 
-###### § 10 Zeitpunkt
+<sup>1</sup> In den nächsten Ausbildungsabschnitt wird befördert, wer die Promotionsbedingungen erfüllt hat und im absolvierten Schulblock eine Anwesenheit von mindestens 80 % aufweist.
 
-<sup>1</sup> Am Ende jedes Ausbildungsjahres wird festgestellt, ob die erforderlichen Kompetenznachweise erbracht wurden. \*
+<sup>2</sup> Wurden weniger als 80 % des Unterrichts besucht, kann die Schulleitung die Promotion in den folgenden Ausbildungsabschnitt verweigern oder eine Zusatzleistung einfordern, die als Pflichtleistung gilt.
 
-###### § 11 Kompetenznachweise
+###### § 8 Leistungsnachweise
 
-<sup>1</sup> Kompetenznachweise werden erbracht durch:
+<sup>1</sup> Leistungsnachweise werden erbracht durch:
 
 - 1. Praktikumsqualifikation
-- 2. praxisorientierte Projektarbeit
-- 3. sechs Leistungsprüfungen in allen Kompetenzfeldern
+- 2. schulische Leistungsnachweise
 
-<sup>2</sup> In der verkürzten Ausbildung sind sechs Leistungsprüfungen im ersten Ausbildungsjahr abzulegen. \*
+<sup>2</sup> Anzahl und Form der schulischen Leistungsnachweise richten sich nach dem Prüfungsreglement.
 
-###### § 12 Praktikumsqualifikation
+###### § 9 Praktikumsqualifikation
 
-<sup>1</sup> Das Praktikum jedes Ausbildungsjahres wird durch die Berufsbildungsverantwortlichen und die zuständigen Berufsbildnerinnen und Berufsbildner gemäss den in der Praktikumsqualifikation aufgeführten Kompetenzfeldern beurteilt.
+<sup>1</sup> Die Beurteilung im Lernbereich Praxis erfolgt in schriftlicher Form.
 
-###### § 13 Praxisorientierte Projektarbeit
+<sup>2</sup> Die Leistungen im Lernbereich Praxis werden am Ende jedes Ausbildungsjahrs bewertet.
 
-<sup>1</sup> Die Fallstudie wird von zwei Lehrpersonen beurteilt.
+<sup>3</sup> Die Beurteilung der Leistungen beruht auf den zu erreichenden Kompetenzen gemäss Kompetenzenkatalog des Rahmenlehrplans.
 
-###### § 14 Leistungsprüfungen
-
-<sup>1</sup> Die Leistungsprüfungen erfolgen in Form von schriftlichen und mündlichen Prüfungen sowie von Fertigkeitsprüfungen. \*
-
-###### § 15 Beurteilungsraster
+###### § 10 Beurteilungsraster
 
 <sup>1</sup> Als Raster für die Beurteilung gilt:
 
@@ -115,99 +100,50 @@ vom 30.08.2010 (Stand 01.01.2022)
 - 5. E: ausreichend
 - 6. F: nicht bestanden
 
-###### § 16 Unredlichkeit bei der Prüfung
+###### § 11 Wiederholungen
 
-<sup>1</sup> Wer in einer Prüfung unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte Vorteile verschafft, hat sie nicht bestanden.
+<sup>1</sup> Ein nicht bestandener schulischer Leistungsnachweis kann einmal wiederholt werden.
 
-###### § 17 Wiederholung
+<sup>2</sup> Ist die Promotion nicht erfüllt, kann der Ausbildungsabschnitt oder das Semester einmal wiederholt werden.
 
-<sup>1</sup> Ein nicht bestandener Kompetenznachweis kann spätestens bis Mitte des nächsten Semesters einmal wiederholt werden.
+<sup>3</sup> Mit Ausnahme des ersten Praktikums kann ein nicht bestandenes Praktikum einmal wiederholt werden.
 
-<sup>2</sup> Mit Ausnahme des ersten Praktikums kann ein nicht bestandenes Praktikum einmal wiederholt werden.
+###### § 12 Unredlichkeit bei der Prüfung
 
-<sup>3</sup> Das erste Praktikum kann nicht wiederholt werden. \*
+<sup>1</sup> Wer bei einer Prüfung unerlaubte Hilfsmittel verwendet oder sich anderweitig unerlaubte Vorteile verschafft, hat die Prüfung nicht bestanden.
 
-###### § 18 Ausschluss
+<sup>2</sup> Wer unentschuldigt nicht zu einer Prüfung erscheint, hat sie nicht bestanden.
 
-<sup>1</sup> Erbringt jemand auch nach der Wiederholung den geforderten Kompetenznachweis nicht, kann die Ausbildung nicht weitergeführt werden.
+###### § 13 Bestehen des Qualifikationsverfahrens
 
-###### § 19 Ausnahmen
+<sup>1</sup> Die Prüfungskommission erlässt eine Wegleitung zum Qualifikationsverfahren.
 
-<sup>1</sup> Aus wichtigen Gründen kann ausnahmsweise zugunsten einer Studentin oder eines Studenten von den Bestimmungen dieses Kapitels abgewichen werden.
+<sup>2</sup> Das Qualifikationsverfahren besteht aus folgenden Prüfungsteilen:
 
-# 4. Abschliessendes Qualifikationsverfahren
+- 1. Praktikumsqualifikation
+- 2. praxisorientierte Diplomarbeit
+- 3. Fachgespräch
 
-###### § 20 Organisation
+<sup>3</sup> Das Diplom wird erteilt, wenn jeder Prüfungsteil mindestens mit dem Prädikat E beurteilt wurde.
 
-<sup>1</sup> Das Rektorat organisiert das Qualifikationsverfahren.
+###### § 14 Wiederholung des Qualifikationsverfahrens
 
-<sup>2</sup> Das Qualifikationsverfahren richtet sich nach den Vorgaben des massgeblichen Rahmenlehrplans. \*
+<sup>1</sup> Eine nicht bestandene praxisorientierte Diplomarbeit kann einmalig überarbeitet und ein nicht bestandenes Prüfungsgespräch kann einmalig wiederholt werden.
 
-###### § 21–22 …
+<sup>2</sup> Eine nicht bestandene Praktikumsqualifikation kann frühestens sechs Monate nach der ersten Durchführung absolviert werden. Die effektive Dauer des Wiederholungspraktikums wird von der Schule und der Praxis gemeinsam festgelegt.
 
-###### § 23 Beurteilung
+<sup>3</sup> Ist ein Prüfungsteil bei der Wiederholung erneut nicht bestanden, ist das Qualifikationsverfahren definitiv nicht bestanden.
 
-<sup>1</sup> Die Diplomarbeit wird von zwei Lehrpersonen beurteilt.
+<sup>4</sup> Ist das abschliessende Qualifikationsverfahren definitiv nicht bestanden, kann das letzte Ausbildungsjahr einmal wiederholt werden.
 
-<sup>2–3</sup> … \*
+###### § 15 Diplom
 
-###### § 24 \* …
+<sup>1</sup> Wer alle Prüfungsteile bestanden hat, erhält ein von der Departementschefin oder vom Departementschef und vom Rektorat unterzeichnetes Diplom, das zur Führung des geschützten Titels «Dipl. Pflegefachfrau HF» oder «Dipl. Pflegefachmann HF» berechtigt.
 
-###### § 25 Wiederholung
-
-<sup>1</sup> Ist das abschliessende Qualifikationsverfahren definitiv nicht bestanden, kann das letzte Ausbildungsjahr einmal wiederholt werden. \*
-
-<sup>2–3</sup> … \*
-
-###### § 26 \* Diplom
-
-<sup>1</sup> Wer alle Prüfungsteile bestanden und nicht mehr als 10 % der Ausbildungszeit versäumt hat, erhält ein von der zuständigen Regierungsrätin oder dem zuständigen Regierungsrat und vom BfGS unterzeichnetes Diplom als «dipl. Pflegefachfrau»/«dipl. Pflegefachmann HF». \*
-
-# 5. …
-
-###### § 27–29 \* …
-
-ABl. 36/2010
+3/2026
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
-| Erlass | 30.08.2010 | 11.09.2011 | Erstfassung | ABl. 36/2010 |
-| § 1 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
-| § 2 Abs. 1 | 16.07.2021 | 01.01.2022 | geändert | 4/2022 |
-| § 2 Abs. 2 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
-| § 2 Abs. 2 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
-| § 2 Abs. 3 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
-| § 3 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
-| § 3 | 08.12.2017 | 01.01.2018 | Titel geändert | 50/2017 |
-| § 3 Abs. 1 | 08.12.2017 | 01.01.2018 | geändert | 50/2017 |
-| § 3 Abs. 1 | 16.07.2021 | 01.01.2022 | geändert | 4/2022 |
-| § 3 Abs. 2 | 08.12.2017 | 01.01.2018 | eingefügt | 50/2017 |
-| § 4 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
-| § 4 Abs. 1 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
-| § 5 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
-| § 6 Abs. 1, 1. | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
-| § 6 Abs. 1, 3. | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
-| § 7 Abs. 1, 1. | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
-| § 7 Abs. 1, 1. | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
-| § 7 Abs. 1, 2. | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
-| § 8 Abs. 3 | 28.08.2019 | 07.09.2019 | eingefügt | 36/2019 |
-| § 9 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
-| § 10 Abs. 1 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
-| § 11 Abs. 2 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
-| § 14 Abs. 1 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
-| § 17 Abs. 3 | 28.08.2019 | 07.09.2019 | eingefügt | 36/2019 |
-| § 20 Abs. 2 | 28.08.2019 | 07.09.2019 | eingefügt | 36/2019 |
-| § 21 Abs. 1 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
-| § 22 Abs. 1 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
-| § 23 Abs. 2 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
-| § 23 Abs. 3 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
-| § 24 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
-| § 25 Abs. 1 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
-| § 25 Abs. 2 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
-| § 25 Abs. 3 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
-| § 26 | 04.07.2012 | 01.08.2012 | geändert | 28/2012 |
-| § 26 Abs. 1 | 28.08.2019 | 07.09.2019 | geändert | 36/2019 |
-| § 27 | 04.07.2012 | 01.08.2012 | aufgehoben | 28/2012 |
-| § 29 | 28.08.2019 | 07.09.2019 | aufgehoben | 36/2019 |
+| Erlass | 19.12.2025 | 01.01.2026 | Erstfassung | 3/2026 |
