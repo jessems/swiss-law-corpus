@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254903/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257260/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11322"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Besoldungsverordnung
 für die Lehrpersonen und die Fachpersonen der
 schulischen Dienste
 (BVOL)
-vom 17. Juni 2005 (Stand 1. August 2025)
+vom 17. Juni 2005 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1, 31 Absatz 2, 32, 35, 38 und 81 Absatz 1 des Personalgesetzes vom
@@ -66,8 +66,7 @@ c.
 § 11: über die strukturellen Lohnanpassungen,
 d.
 § 14a: über die Anerkennung in Form von Naturalleistungen,
-e.
-§ 15: über die besondere Sozialzulage,
+e. * §§ 15 und 15a: über die besondere Sozialzulage und den Soziallohn,
 f.
 § 20: über die Vergütung für Verbesserungsvorschläge,
 g.
@@ -413,6 +412,7 @@ Erlass
 Ingress
 Ingress
 §2
+§ 2 Abs. 1, e.
 § 2 Abs. 1, h.
 § 2 Abs. 3
 §3
@@ -456,6 +456,7 @@ Beschlussdatum
 22.11.2011
 05.06.2018
 31.03.2015
+18.11.2025
 20.11.2018
 18.02.2025
 22.11.2011
@@ -499,6 +500,7 @@ Inkrafttreten
 01.01.2012
 01.08.2018
 01.07.2015
+01.01.2026
 01.01.2019
 01.07.2025
 01.01.2012
@@ -539,6 +541,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -609,6 +612,7 @@ G 2005 153
 G 2011 329
 G 2018-036
 G 2015 118
+G 2025-084
 G 2018-073
 G 2025-025
 G 2011 329
@@ -840,18 +844,22 @@ Inhalt geändert
 20.10.2020
 04.02.2025
 18.02.2025
+18.11.2025
 
 01.01.2021
 01.08.2025
 01.07.2025
+01.01.2026
 
 Anhang 1
 Anhang 2
 § 2 Abs. 3
+§ 2 Abs. 1, e.
 
 Inhalt geändert
 Inhalt geändert
 eingefügt
+geändert
 
 Fundstelle G
 G 2005 153
@@ -900,6 +908,7 @@ G 2020-051 | G 2020051k
 G 2020-077
 G 2025-020
 G 2025-025
+G 2025-084
 
 Nr. 75-A1
 
