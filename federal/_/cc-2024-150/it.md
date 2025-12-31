@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/150"
 title: "Ordinanza del 27 marzo 2024 concernente la tassa sul traffico pesante (Ordinanza sul traffico pesante, OTTP)"
 short: "OTTP"
 lang: "it"
-version: "2025-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/150/20251001/it/xml/fedlex-data-admin-ch-eli-cc-2024-150-20251001-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/150/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2024-150-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>concernente la tassa sul traffico pesante
 
 (Ordinanza sul traffico pesante, OTTP)
 
-del 27 marzo 2024 (Stato 1° ottobre 2025)
+del 27 marzo 2024 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -227,43 +227,9 @@ Il periodo di restituzione per i veicoli non utilizzati esclusivamente per il tr
 
 <sup>2</sup> Tutti i documenti e giustificativi rilevanti per la restituzione devono essere conservati per cinque anni e presentati all’UDSC su richiesta.
 
-### Sezione 3: Corse nel traffico combinato non accompagnato (art. 4 cpv. 3 LTTP)
+### Sezione 3: ...
 
-###### Art. 15 Restituzione per i veicoli utilizzati nel traffico combinato non accompagnato
-
-<sup>1</sup> I detentori di veicoli assoggettati alla tassa utilizzati per effettuare corse nel traffico combinato non accompagnato (TCNA) ricevono, su domanda, una restituzione per le corse iniziali e finali nel TCNA.
-
-<sup>2</sup> Per ogni unità di carico e semirimorchio trasbordato dal traffico stradale a quello ferroviario o per via d’acqua oppure dal traffico ferroviario o per via d’acqua a quello stradale l’importo della restituzione ammonta a:
-
-|  | franchi |
-|---|---|
-| a. per le unità di carico o i semirimorchi di lunghezza da 4,8 a 5,5 m | 15 |
-| b. per le unità di carico o i semirimorchi di lunghezza superiore a 5,5 e fino a 6,1 m | 22 |
-| c. per le unità di carico o i semirimorchi di lunghezza superiore a 6,1 m | 33 |
-
-###### Art. 16 Corse iniziali e finali nel TCNA
-
-Per corsa iniziale o finale nel TCNA s’intende una corsa effettuata da veicoli stradali con unità di carico o semirimorchi tra il luogo di carico o di scarico e uno scalo ferroviario di trasbordo o un porto renano.
-
-###### Art. 17 Divieto di cambiare contenitore di trasporto
-
-La merce trasportata non può cambiare di unità di carico o semirimorchio all’atto del trasbordo da un modo di trasporto all’altro.
-
-###### Art. 18 Domanda di restituzione e compensazione dell’importo della restituzione
-
-<sup>1</sup> La domanda di restituzione deve essere presentata all’UDSC entro un anno dalla fine del mese civile in cui è avvenuta la corsa.
-
-<sup>2</sup> La domanda deve contenere l’indicazione del numero di unità di carico e semirimorchi, suddivisi per le categorie di cui all’articolo 15 capoverso 2.
-
-<sup>3</sup> La domanda deve comprendere tutte le corse iniziali e finali nel TCNA effettuate in un mese civile con tutti i veicoli del detentore.
-
-<sup>4</sup> L’UDSC può compensare l’importo della restituzione con la tassa dovuta.
-
-###### Art. 19 Prova
-
-<sup>1</sup> Il richiedente deve trasmettere all’UDSC, su richiesta, una prova per ogni corsa iniziale e finale nel TCNA per la quale presenta una domanda di restituzione. L’UDSC può esigere ulteriori indicazioni e documenti.
-
-<sup>2</sup> Tutti i documenti e giustificativi rilevanti per la restituzione devono essere conservati per cinque anni e presentati all’UDSC su richiesta.
+###### Art. 15–19[^17]
 
 # Titolo secondo: Riscossione della tassa commisurata alle prestazioni
 
@@ -390,7 +356,7 @@ I detentori di veicoli a motore esteri con un sistema di rilevazione nel veicolo
 
 ###### Art. 32 Trasmissione di indicazioni relative ai veicoli di riserva svizzeri
 
-Chi mette a disposizione o possiede un veicolo di riserva svizzero secondo l’articolo 9 capoverso 4 OAV[^17] deve trasmettere all’UDSC le seguenti indicazioni, prima di ogni utilizzo del veicolo:
+Chi mette a disposizione o possiede un veicolo di riserva svizzero secondo l’articolo 9 capoverso 4 OAV[^18] deve trasmettere all’UDSC le seguenti indicazioni, prima di ogni utilizzo del veicolo:
 
 - a. le indicazioni secondo l’articolo 31 capoverso 1;
 - b. il numero d’identificazione delle imprese (IDI) dell’utente o, se l’utente non dispone di un IDI, il numero di partner commerciale dell’UDSC;
@@ -526,7 +492,7 @@ In caso di guasto o difetto al sistema di rilevazione nel veicolo (art. 28) la p
 
 ### Sezione 3: Correzione della dichiarazione
 
-###### [Bild]Art. 43
+###### Art. 43
 
 I dati rilevati ai fini della dichiarazione possono essere corretti fino al momento in cui la dichiarazione diventa vincolante.
 
@@ -662,7 +628,7 @@ L’UDSC può esigere una garanzia a copertura di tasse, interessi e costi, comp
 - a. il pagamento è a rischio;
 - b. la persona assoggettata al pagamento della tassa è in ritardo con il pagamento della tassa e di eventuali interessi.
 
-<sup>2</sup> Nella decisione di richiesta di garanzia devono essere indicati il motivo giuridico della garanzia, l’importo da garantire e l’ufficio incaricato di ricevere la garanzia; la decisione vale come decreto di sequestro ai sensi dell’articolo 274 della legge federale dell’11 aprile 1889[^18] sulla esecuzione e sul fallimento.
+<sup>2</sup> Nella decisione di richiesta di garanzia devono essere indicati il motivo giuridico della garanzia, l’importo da garantire e l’ufficio incaricato di ricevere la garanzia; la decisione vale come decreto di sequestro ai sensi dell’articolo 274 della legge federale dell’11 aprile 1889[^19] sulla esecuzione e sul fallimento.
 
 <sup>3</sup> Il ricorso contro le decisioni di richiesta di garanzia è retto dall’articolo 23 LTTP. Esso non ha effetto sospensivo.
 
@@ -804,7 +770,7 @@ L’UDSC può esigere prestazioni di garanzia da parte del fornitore del SET se 
 
 ###### Art. 67
 
-Per l’aggiudicazione della commessa al fornitore secondo l’articolo 11*a* capoverso 1 LTTP si applica la legge federale del 21 giugno 2019[^19] sugli appalti pubblici.
+Per l’aggiudicazione della commessa al fornitore secondo l’articolo 11*a* capoverso 1 LTTP si applica la legge federale del 21 giugno 2019[^20] sugli appalti pubblici.
 
 ## Capitolo 6: Termine per la trasmissione dei dati da parte del fornitore del NETS
 
@@ -884,7 +850,7 @@ La dichiarazione deve contenere le seguenti indicazioni:
 
 <sup>1</sup> La dichiarazione deve essere effettuata entro la fine del secondo trimestre dell’anno successivo al periodo fiscale.
 
-<sup>2</sup> Se il detentore del veicolo presenta, entro il termine, una domanda di restituzione dell’imposta sugli oli minerali secondo l’articolo 18 capoverso 1<sup>bis</sup> della legge federale del 21 giugno 1996[^20] sull’imposizione degli oli minerali, questa domanda vale come dichiarazione.
+<sup>2</sup> Se il detentore del veicolo presenta, entro il termine, una domanda di restituzione dell’imposta sugli oli minerali secondo l’articolo 18 capoverso 1<sup>bis</sup> della legge federale del 21 giugno 1996[^21] sull’imposizione degli oli minerali, questa domanda vale come dichiarazione.
 
 <sup>3</sup> Se la dichiarazione viene omessa, l’UDSC riscuote la tassa secondo l’articolo 3 per l’intero periodo.
 
@@ -963,7 +929,7 @@ I proventi netti corrispondono alle entrate correnti dalla tassa dopo deduzione:
 - d. dei contributi ai Cantoni per l’esecuzione dei controlli del traffico pesante (art. 99);
 - e. delle perdite su debitori.
 
-<sup>2</sup> Le entrate correnti corrispondono alle entrate lorde dalla tassa dopo deduzione delle restituzioni della tassa e della quota del Principato del Liechtenstein secondo l’articolo 6 paragrafo 2 del Trattato dell’11 aprile 2000[^21] tra la Confederazione Svizzera e il Principato del Liechtenstein concernente la tassa sul traffico pesante commisurata alle prestazioni nel Principato del Liechtenstein.
+<sup>2</sup> Le entrate correnti corrispondono alle entrate lorde dalla tassa dopo deduzione delle restituzioni della tassa e della quota del Principato del Liechtenstein secondo l’articolo 6 paragrafo 2 del Trattato dell’11 aprile 2000[^22] tra la Confederazione Svizzera e il Principato del Liechtenstein concernente la tassa sul traffico pesante commisurata alle prestazioni nel Principato del Liechtenstein.
 
 ###### Art. 85 Ripartizione della quota dei proventi netti destinata ai Cantoni
 
@@ -992,7 +958,7 @@ Il 76,5 per cento della quota dei Cantoni è ripartito tra i Cantoni come segue:
 Per la lunghezza della rete stradale sono determinanti i dati più recenti riguardanti:
 
 - a. le strade nazionali secondo i rilevamenti dell’Ufficio federale di statistica;
-- b. la rete delle strade principali secondo l’allegato 2 dell’ordinanza del 7 novembre 2007[^22] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata per il traffico stradale (OUMin);
+- b. la rete delle strade principali secondo l’allegato 2 dell’ordinanza del 7 novembre 2007[^23] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata per il traffico stradale (OUMin);
 - c. le strade cantonali, escluse le strade principali, e le altre strade aperte ai veicoli a motore secondo i rilevamenti dell’Ufficio federale di statistica.
 
 <sup>3</sup> Per quanto riguarda gli oneri stradali si applica l’articolo 30 OUMin.
@@ -1161,7 +1127,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 102 Apparecchi per la determinazione della prestazione chilometrica
 
-<sup>1</sup> L’UDSC può consegnare apparecchi di rilevazione secondo l’articolo 15 dell’ordinanza del 6 marzo 2000[^23] sul traffico pesante (OTTP anteriore) per la determinazione della prestazione chilometrica fino alla messa fuori servizio dell’infrastruttura per il montaggio di questi apparecchi, ma al massimo fino al 31 dicembre 2024.
+<sup>1</sup> L’UDSC può consegnare apparecchi di rilevazione secondo l’articolo 15 dell’ordinanza del 6 marzo 2000[^24] sul traffico pesante (OTTP anteriore) per la determinazione della prestazione chilometrica fino alla messa fuori servizio dell’infrastruttura per il montaggio di questi apparecchi, ma al massimo fino al 31 dicembre 2024.
 
 <sup>2</sup> Gli apparecchi di rilevazione per la determinazione della prestazione chilometrica consegnati dall’UDSC sulla base dell’OTTP anteriore possono essere utilizzati, ai fini della determinazione dei chilometri percorsi, fino all’impiego di un sistema di rilevazione nel veicolo di un fornitore del NETS o del SET, ma al massimo fino al 31 dicembre 2025. In seguito devono essere restituiti all’UDSC, su richiesta.
 
@@ -1181,16 +1147,14 @@ Le autorizzazioni con le quali l’UDSC, sulla base dell’articolo 15 capoverso
 
 ###### Art. 106 Autorizzazione per l’esenzione dall’obbligo di pagare la tassa
 
-<sup>[Bild]</sup>
-
 Le autorizzazioni con le quali l’UDSC, prima dell’entrata in vigore della presente ordinanza, ha esentato i veicoli dall’obbligo della tassa (art. 3 cpv. 2 OTTP anteriore) sono valide al massimo fino al:
 
 - a. 31 dicembre 2025 per la tassa commisurata alle prestazioni;
 - b. 31 dicembre 2026 per la tassa forfettaria.
 
-###### Art. 107 Restituzione della tassa per corse iniziali e finali nel TCNA
+###### Art. 107[^25] Restituzione della tassa per corse iniziali e finali nel TCNA
 
-Per i veicoli equipaggiati con un apparecchio di rilevazione consegnato dall’UDSC sulla base dell’OTTP anteriore e con i quali vengono effettuate corse iniziali e finali nel TCNA, la procedura di restituzione è retta dal nuovo diritto, a condizione che il richiedente sia detentore di almeno un veicolo a motore equipaggiato con un sistema di rilevazione nel veicolo secondo il nuovo diritto.
+La restituzione della tassa per corse iniziali e finali nel TCNA effettuate nel 2025 è retta dal diritto anteriore.
 
 ###### Art. 108 Restituzione della tassa forfettaria riscossa per dieci giorni a libera scelta
 
@@ -1219,7 +1183,7 @@ Allegato 1
 
 # Categorie di tassa
 
-I titoli e i riferimenti completi delle disposizioni legali dellʼUE nonché i titoli dei regolamenti UNECE e i loro complementi sono elencati nell’allegato 2 OETV[^24].
+I titoli e i riferimenti completi delle disposizioni legali dellʼUE nonché i titoli dei regolamenti UNECE e i loro complementi sono elencati nell’allegato 2 OETV[^26].
 
 I regolamenti UNECE possono essere consultati e ottenuti presso l’ufficio indicato all’articolo 3*a* capoverso 2 OETV.
 
@@ -1392,7 +1356,7 @@ Allegato 3
 |  | Lunghezza delle strade (20 %) |  |  |  |  | Oneri stradali (15 %) |  | Popolazione (60 %) |  | Imposizione dei veicoli a motore (5 %) |  |  |  | Quota cantonale totale secondo il coefficiente (76,5 %) |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Cantone | Strade nazionali <br>e principali in km | Quota cantonale in 1000 fr. | Strade cantonali <br>e comunali in km | Quota cantonale in 1000 fr. | Quota cantonale <br>totale in 1000 fr. | Spese stradali nette in 1000 fr. | Quota cantonale <br>in 1000 fr. | Popolazione residente media | Quota cantonale <br>in 1000 fr. | Quantità di veicoli <br>e rimorchi | Imposta sui veicoli a motore per Cantone in 1000 fr. | Indice d’imposizione <br>veicoli a motore | Coefficiente quantità–imposizione | Quota cantonale in 1000 fr. | in 1000 fr. |
-| ZH[^25] | 245.21 | 452[^26] | 8138.10 | 779[^27] | 1231[^28] | 2 826 939 | 1856[^29] | 1 545 171 | 8209[^30] | 1 029 419 | 334 571 | 95.31[^31] | 98 114 596[^32] | 554[^33] | 11 850[^34] |
+| ZH[^27] | 245.21 | 452[^28] | 8138.10 | 779[^29] | 1231[^30] | 2 826 939 | 1856[^31] | 1 545 171 | 8209[^32] | 1 029 419 | 334 571 | 95.31[^33] | 98 114 596[^34] | 554[^35] | 11 850[^36] |
 | Totale tutti i Cantoni | 4151 | 7650 | 79 963 | 7650 | 17 000 | 17 481 938 | 11 475 | 8 639 331 | 45 900 | 6 771 267 | 2 308 452 | 100 | 676 965 286 | 3825 | 76 500 |
 | Fonte dei dati: | Strade nazionali, cantonali e comunali: Ufficio federale di statistica (UST) Strade principali: Ufficio federale delle strade (USTRA) | Completamento della rete, contributi federali per strade principali e Cantoni senza strade nazionali: USTRA Spese cantonali per strade cantonali e comunali: UST Protezione contro l’inquinamento fonico: Ufficio federale dell’ambiente (UFAM) | UST | UST |  |  |  |  |  |  |  |  |  |  |  |
 
@@ -1443,15 +1407,15 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 6 marzo 2000[^35] sul traffico pesante;
-- 2. l’ordinanza del 1° settembre 2000[^36] sulla restituzione della tassa sul traffico pesante per i trasporti eseguiti sui percorsi iniziali e finali nel traffico combinato non accompagnato;
-- 3. l’ordinanza del 16 ottobre 2000[^37] concernente la restituzione della tassa sul traffico pesante per i trasporti di legname greggio.
+- 1. l’ordinanza del 6 marzo 2000[^37] sul traffico pesante;
+- 2. l’ordinanza del 1° settembre 2000[^38] sulla restituzione della tassa sul traffico pesante per i trasporti eseguiti sui percorsi iniziali e finali nel traffico combinato non accompagnato;
+- 3. l’ordinanza del 16 ottobre 2000[^39] concernente la restituzione della tassa sul traffico pesante per i trasporti di legname greggio.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^38]
+...[^40]
 
 [^1]: RS 641.81
 [^2]: RS 631.0
@@ -1466,28 +1430,30 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^11]: RS 741.41
 [^12]: RS 631.01
 [^13]: RS 741.41
-[^14]: Nuovo testo giusta il n. I dell’O del 20 set. 2024, in vigore dal 1° gen. 2025 (RU 2024 522).
+[^14]: Nuovo testo giusta la cifra I dell’O del 20 set. 2024, in vigore dal 1° gen. 2025 (RU 2024 522).
 [^15]: RS 741.41
 [^16]: RS 741.412
-[^17]: RS 741.31
-[^18]: RS 281.1
-[^19]: RS 172.056.1
-[^20]: RS 641.61
-[^21]: RS 0.641.851.41
-[^22]: RS 725.116.21
-[^23]: [RU 2000 1170; 2004 4525; 2007 4695, 5011, 5987 art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 all. n. II 2, 3275; 2017 2649 n. II, 6789; 2018 1521; 2019 237; 2021 55, 589, 623; 2023 803]
-[^24]: RS 741.41
-[^25]: Esempio sulla base dei dati del Cantone di Zurigo relativi al 2022.
-[^26]: Totale della quota cantonale in fr. 1000 divisa per il totale dei chilometri delle strade nazionali e principali moltiplicati per i chilometri delle strade nazionali e principali sul territorio cantonale.
-[^27]: Totale della quota cantonale in fr. 1000 divisa per il totale dei chilometri delle strade cantonali e comunali moltiplicati per i chilometri delle strade cantonali e comunali sul territorio cantonale.
-[^28]: Quota cantonale in fr. 1000 (strade nazionali e principali) sommata alla quota cantonale in fr. 1000 (strade cantonali e comunali).
-[^29]: Totale della quota cantonale in fr. 1000 divisa per il totale delle spese stradali in fr. 1000 moltiplicate per le spese stradali del Cantone in fr. 1000.
-[^30]: Totale della quota cantonale in fr. 1000 divisa per il totale della popolazione media moltiplicata per la popolazione media del Cantone.
-[^31]: (Imposta sui veicoli a motore del Cantone moltiplicata per 1000 divisa per la quantità di veicoli a motore e rimorchi del Cantone) diviso per (il totale dell’imposta sui veicoli a motore moltiplicata per 1000 divisa per il totale della quantità di veicoli a motore e rimorchi del Cantone) moltiplicato per 100.
-[^32]: Quantità di veicoli a motore e rimorchi del Cantone moltiplicata per l’indice d’imposizione dei veicoli a motore del Cantone.
-[^33]: Totale della quota cantonale in fr. 1000 divisa per il totale del coefficiente quantità–imposizione moltiplicato per il coefficiente quantità–imposizione del Cantone.
-[^34]: Totale della quota cantonale in fr. 1000.
-[^35]: [RU 2000 1170; 2004 4525; 2007 4695, 5011, 5987 art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 all. n. II 2, 3275; 2017 2649 n. II, 6789; 2018 1521; 2019 237; 2021 55, 589, 623; 2023 803]
-[^36]: [RU 2000 2621]
-[^37]: [RU 2000 2739]
-[^38]: Le mod. possono essere consultate alla RU 2024 150
+[^17]: Abrogati dall’all. cifra II n. 2 dell’O del 19 nov. 2025 sul trasporto merci, con effetto dal 1° gen. 2026 (RU 2025 776).
+[^18]: RS 741.31
+[^19]: RS 281.1
+[^20]: RS 172.056.1
+[^21]: RS 641.61
+[^22]: RS 0.641.851.41
+[^23]: RS 725.116.21
+[^24]: [RU 2000 1170; 2004 4525; 2007 4695, 5011, 5987 art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 all. cifra II n. 2, 3275; 2017 2649 cifra II, 6789; 2018 1521; 2019 237; 2021 55, 589, 623; 2023 803]
+[^25]: Nuovo testo giusta l’all. cifra II n. 2 dell’O del 19 nov. 2025 sul trasporto merci, in vigore dal 1° gen. 2026 (RU 2025 776).
+[^26]: RS 741.41
+[^27]: Esempio sulla base dei dati del Cantone di Zurigo relativi al 2022.
+[^28]: Totale della quota cantonale in fr. 1000 divisa per il totale dei chilometri delle strade nazionali e principali moltiplicati per i chilometri delle strade nazionali e principali sul territorio cantonale.
+[^29]: Totale della quota cantonale in fr. 1000 divisa per il totale dei chilometri delle strade cantonali e comunali moltiplicati per i chilometri delle strade cantonali e comunali sul territorio cantonale.
+[^30]: Quota cantonale in fr. 1000 (strade nazionali e principali) sommata alla quota cantonale in fr. 1000 (strade cantonali e comunali).
+[^31]: Totale della quota cantonale in fr. 1000 divisa per il totale delle spese stradali in fr. 1000 moltiplicate per le spese stradali del Cantone in fr. 1000.
+[^32]: Totale della quota cantonale in fr. 1000 divisa per il totale della popolazione media moltiplicata per la popolazione media del Cantone.
+[^33]: (Imposta sui veicoli a motore del Cantone moltiplicata per 1000 divisa per la quantità di veicoli a motore e rimorchi del Cantone) diviso per (il totale dell’imposta sui veicoli a motore moltiplicata per 1000 divisa per il totale della quantità di veicoli a motore e rimorchi del Cantone) moltiplicato per 100.
+[^34]: Quantità di veicoli a motore e rimorchi del Cantone moltiplicata per l’indice d’imposizione dei veicoli a motore del Cantone.
+[^35]: Totale della quota cantonale in fr. 1000 divisa per il totale del coefficiente quantità–imposizione moltiplicato per il coefficiente quantità–imposizione del Cantone.
+[^36]: Totale della quota cantonale in fr. 1000.
+[^37]: [RU 2000 1170; 2004 4525; 2007 4695, 5011, 5987 art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 all. cifra II n. 2, 3275; 2017 2649 cifra II, 6789; 2018 1521; 2019 237; 2021 55, 589, 623; 2023 803]
+[^38]: [RU 2000 2621]
+[^39]: [RU 2000 2739]
+[^40]: Le mod. possono essere consultate alla RU 2024 150
