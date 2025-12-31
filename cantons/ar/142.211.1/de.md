@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211.1"
 title: "Reglement über die Entschädigung von Inkonvenienzen, Spesen, Pikettdienst und ausserordentliche Arbeitszeit"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/244342/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2486"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Reglement
 Spesen, Pikettdienst und ausserordentliche
 Arbeitszeit
 (REIS)
-vom 6. Dezember 2016 (Stand 1. Januar 2019)
+vom 6. Dezember 2016 (Stand 1. Januar 2026)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 1 der Besoldungsverordnung vom 30. Oktober 20061),
@@ -120,22 +120,24 @@ Zusätzlich wird eine Zeitgutschrift von 20 % auf die geleisteten Überstunden g
 
 Organisationseinheiten mit Dienstplänen legen Beginn und Ende von Pikettdienst und ausserordentlicher Arbeitszeit im Plan fest.
 
-III. Spesen
-Art. 6
-1
-
-(III.)
-
-Öffentlicher Verkehr
-
-Für Dienstfahrten mit öffentlichen Verkehrsmitteln werden die effektiven
-Billettkosten vergütet. Bei häufigen Dienstfahrten werden zudem die jährlichen Kosten für ein Halbtax-Abonnement entschädigt.
 2
 
 Ausserrhodische Gesetzessammlung
 
-142.211.1
+III. Spesen
+Art. 6
 
+142.211.1
+(III.)
+
+Öffentlicher Verkehr
+
+1
+
+Für Dienstfahrten mit öffentlichen Verkehrsmitteln werden die effektiven
+Billettkosten vergütet, sofern ein Billettbezug über den Arbeitgeber weder
+möglich noch zumutbar ist. Bei häufigen Dienstfahrten werden zudem die
+jährlichen Kosten für ein Halbtax-Abonnement entschädigt. *
 2
 
 Den Leiterinnen und Leitern von Organisationseinheiten und deren Stellvertretungen wird ein Billett 1. Klasse vergütet. Reisen andere Angestellte
@@ -181,7 +183,13 @@ Wohnort ausserhalb des Kantons, wird erst die Wegstrecke ab der Kantonsgrenze en
 Die Kosten eines Verkehrsunfalls auf einer Dienstfahrt, die nicht durch eine
 Versicherung gedeckt sind (inklusive Bonusverlust), übernimmt der Kanton,
 sofern kein grobfahrlässiges Verhalten vorliegt.
+
+3
+
+142.211.1
 Art. 8
+
+Ausserrhodische Gesetzessammlung
 
 Motorfahrzeuge – Entschädigung ausserhalb des Kantonsgebiets
 
@@ -194,12 +202,7 @@ benutzt, übernimmt der Kanton keine Unfallkosten nach Art. 7 Abs. 5.
 
 Wird ausnahmsweise die Benützung des privaten Fahrzeugs für Dienstfahrten ausserhalb des Kantons und der angrenzenden Gemeinden bewilligt, so werden die effektiv gefahrenen Kilometer entschädigt. Es gelten die
 Pauschalansätze nach Art. 7 Abs. 2.
-3
-
-142.211.1
 Art. 8a *
-
-Ausserrhodische Gesetzessammlung
 
 Entschädigung von Mietkosten für das Parkieren auf Staatsarealen
 
@@ -215,11 +218,15 @@ Verpflegung
 
 1
 
-Für eine Hauptmahlzeit (Essen und Getränke) werden pauschal Fr.
-30.- und für ein einzelnes Frühstück ohne Übernachtung Fr. 8.- vergütet,
-wenn sie wegen einer dienstlichen Verpflichtung auswärts eingenommen
-werden müssen.
+Bei einer auswärtigen dienstlichen Verpflichtung werden folgende pauschale Entschädigungen für Mahlzeiten (Essen und Getränke) ausgerichtet: *
+a) *
+b) *
+c) *
 2
+
+Fr. 8.- für ein Frühstück, wenn der Arbeitsbeginn vor 6.00 Uhr erfolgt;
+Fr. 30.- für ein Mittagessen;
+Fr. 30.- für ein Abendessen, wenn die Rückkehr nach 20.00 Uhr erfolgt.
 
 In begründeten Ausnahmefällen können höhere Auslagen vergütet werden.
 
@@ -234,7 +241,14 @@ Andere Auslagen für dienstliche Notwendigkeiten werden nach dem belegten, effek
 
 Die Beschaffung von Sach- oder Arbeitsmitteln darf nicht über die Spesen
 abgerechnet werden.
+
+4
+
+Ausserrhodische Gesetzessammlung
+
 Art. 11
+
+142.211.1
 
 Entschädigung von privaten Netzanschlüssen
 
@@ -253,15 +267,10 @@ Mit der Entschädigung für den Netzanschluss gilt die Verwendung privater
 Geräte wie Telefon, Handy, Tablet, PC, Notebook, Fax, Drucker usw. als
 mitabgegolten.
 
-4
-
-Ausserrhodische Gesetzessammlung
-
 IV. Zusätzliche Bestimmungen Kantonspolizei
 Art. 12
 1
 
-142.211.1
 (IV.)
 
 Zusätzliche Dienste
@@ -293,7 +302,13 @@ Zeitgutschriften
 1
 
 Zeitgutschriften nach Art. 5 Abs. 2 werden für Arbeitszeiten von 22.0006.00 Uhr gewährt.
+
+5
+
+142.211.1
 Art. 15
+
+Ausserrhodische Gesetzessammlung
 
 Spesen
 
@@ -325,24 +340,14 @@ für die übrigen Polizeiangehörigen
 2
 
 Einzelne Dienstfahrten mit privaten Fahrzeugen werden nach Art. 7 entschädigt.
-5
-
-142.211.1
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 Für angeordnete Fahrten innerhalb des Kantonsgebiets und der angrenzenden Gemeinden werden die effektiv gefahrenen Kilometer gemäss Eintrag im Dienstplan vergütet.
-Art. 17
-1
-
-Entschädigung privater Netzanschlüsse
-
-Der vorgeschriebene private Netzanschluss, welcher für die dienstliche
-Nutzung zur Verfügung gestellt werden muss, wird nach Art. 11 entschädigt.
+Art. 17 *
 
 6
+
+…
 
 Ausserrhodische Gesetzessammlung
 
@@ -370,12 +375,39 @@ Art. 7 Abs. 2
 Art. 8a
 Anhang 1
 
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Art. 6 Abs. 1
+Art. 9 Abs. 1
+Art. 9 Abs. 1, a)
+Art. 9 Abs. 1, b)
+Art. 9 Abs. 1, c)
+Art. 17
+
 Änderung
 eingefügt
 eingefügt
 geändert
 eingefügt
 Name und Inhalt geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 
 Lf. Nr. / Abl.
 1364 / 2018, S. 1209
@@ -383,6 +415,12 @@ Lf. Nr. / Abl.
 1364 / 2018, S. 1209
 1364 / 2018, S. 1209
 1364 / 2018, S. 1209
+1534 / 28.11.2025
+1534 / 28.11.2025
+1534 / 28.11.2025
+1534 / 28.11.2025
+1534 / 28.11.2025
+1534 / 28.11.2025
 
 7
 
@@ -394,8 +432,14 @@ Ausserrhodische Gesetzessammlung
 Element
 Art. 1 Abs. 1bis
 Art. 4 Abs. 1, 5.
+Art. 6 Abs. 1
 Art. 7 Abs. 2
 Art. 8a
+Art. 9 Abs. 1
+Art. 9 Abs. 1, a)
+Art. 9 Abs. 1, b)
+Art. 9 Abs. 1, c)
+Art. 17
 Anhang 1
 
 8
@@ -403,29 +447,53 @@ Anhang 1
 Beschluss
 14.08.2018
 14.08.2018
+25.11.2025
 14.08.2018
 14.08.2018
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
+25.11.2025
 14.08.2018
 
 Inkrafttreten
 01.01.2019
 01.01.2019
+01.01.2026
 01.01.2019
 01.01.2019
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2019
 
 Änderung
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
 Name und Inhalt geändert
 
 Lf. Nr. / Abl.
 1364 / 2018, S. 1209
 1364 / 2018, S. 1209
+1534 / 28.11.2025
 1364 / 2018, S. 1209
 1364 / 2018, S. 1209
+1534 / 28.11.2025
+1534 / 28.11.2025
+1534 / 28.11.2025
+1534 / 28.11.2025
+1534 / 28.11.2025
 1364 / 2018, S. 1209
 
 142.211.1
