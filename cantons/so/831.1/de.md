@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.1"
 title: "Sozialgesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.1/versions/5496/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.1/versions/5593/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16393"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialgesetz
 
 (SG)
 
-Vom 31.01.2007 (Stand 01.01.2025)
+Vom 31.01.2007 (Stand 01.01.2026)
 
 Der Kantonsrat von Solothurn
 
@@ -1205,9 +1205,9 @@ beschliesst:
 
 ###### § 99 Inkasso in Bevorschussungsfällen
 
-<sup>1</sup> Die Bevorschussungs- und Inkassostelle treibt die bevorschussten Unterhaltsbeiträge beim Unterhaltsschuldner oder der Unterhaltsschuldnerin ein.
+<sup>1</sup> Die zuständige Fachstelle gemäss § 104 Absatz 1<sup>bis</sup> treibt die bevorschussten Unterhaltsbeiträge beim Unterhaltsschuldner oder der Unterhaltsschuldnerin ein.\*
 
-<sup>2</sup> Die Bevorschussungs- und Inkassostelle schöpft alle rechtlichen Möglichkeiten aus und erwirkt Zahlungen, indem sie insbesondere:
+<sup>2</sup> Sie schöpft alle rechtlichen Möglichkeiten aus und erwirkt Zahlungen, indem sie insbesondere:\*
 
 - a) Rechtshandlungen nach dem Bundesgesetz über die Schuldbetreibung und den Konkurs[^55] vornimmt;
 - b) Lohnzessionen und Direktzahlungen geltend macht;
@@ -1222,33 +1222,43 @@ beschliesst:
 
 ###### § 100 Ziel und Zweck
 
-<sup>1</sup> Die Inkassohilfe bezweckt, den Unterhaltsanspruch des Kindes und den Unterhaltsanspruch geschiedener Ehegatten zu vollstrecken.
+<sup>1</sup> Die Inkassohilfe bezweckt, Unterhaltsansprüche gemäss dem Kindesrecht, dem Ehe- und Scheidungsrecht nach dem ZGB[^57] sowie dem Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG) vom 18. Juni 2004[^58] zu vollstrecken.\*
 
-###### § 101 Inkassoaufträge
+###### § 100<sup>bis</sup>\* Anwendbares Recht
 
-<sup>1</sup> Auf Gesuch hin führt die Bevorschussungs- und Inkassostelle in geeigneter Weise auch das Inkasso nicht bevorschusster Kinderalimente und anderer nicht einbringbarer Unterhaltsbeiträge in der Schweiz, die einer unterhaltsberechtigten Person persönlich zustehen.
+<sup>1</sup> Die Inkassohilfe richtet sich nach den Vorschriften der Verordnung über die Inkassohilfe bei familienrechtlichen Unterhaltsansprüchen (InkHV) vom 6. Dezember 2019[^59]. Ergänzend kommen die nachfolgenden Bestimmungen zur Anwendung.
 
-<sup>2</sup> Die Bevorschussungs- und Inkassostelle bearbeitet auch Gesuche vom und ins Ausland. Der Regierungsrat bestimmt die kantonale Verbindungsstelle.
+###### § 101 Gegenstand\*
+
+<sup>1</sup> Gegenstand der Inkassohilfe bilden Unterhaltsansprüche gemäss dem Kindesrecht, dem Ehe- und Scheidungsrecht nach dem ZGB[^60] sowie dem PartG[^61] nach Artikel 3 Absätze 1-3 InkHV[^62] sowie Ansprüche auf besondere Beiträge für nicht vorhergesehene ausserordentliche Bedürfnisse des Kindes gemäss Artikel 286 Absatz 3 ZGB[^63] und Ansprüche der unverheirateten Mutter gemäss Artikel 295 ZGB.\*
+
+<sup>2</sup> Die zuständige Fachstelle bearbeitet auch Gesuche bei grenzüberschreitenden Verhältnissen.\*
 
 ###### § 102 Kostentragung
 
-<sup>1</sup> Die mit dem Inkassoauftrag zusammenhängenden Vollstreckungs- und Verfahrenskosten werden von der unterhaltsberechtigten Person getragen.
+<sup>1</sup> …\*
 
-<sup>2</sup> Bei Erwachsenenalimenten wird zur Deckung des Verwaltungsaufwandes eine Gebühr von 4% des Inkassoerfolges erhoben. In Härtefällen und aus Billigkeitsgründen kann die Gebühr erlassen werden.
+<sup>2</sup> …\*
 
-<sup>3</sup> Die Inkassohilfe für Kinderunterhaltsbeiträge erfolgt unentgeltlich.
+<sup>3</sup> Die Leistungen der zuständigen Fachstelle zur Inkassohilfe für Unterhaltsbeiträge für Kinder sind unentgeltlich.\*
 
-###### § 103 Einstellung des Inkassoauftrages
+<sup>4</sup> Die Leistungen der zuständigen Fachstelle zur Inkassohilfe für Unterhaltsbeiträge für andere berechtigte Personen sind in der Regel unentgeltlich. Verfügt die berechtigte Person über die erforderlichen Mittel, hat sie sich an den Kosten der Leistungen der zuständigen Fachstelle zu beteiligen.\*
 
-<sup>1</sup> Der Inkassoauftrag wird eingestellt bei Rückzug des Inkassoauftrags und bei objektiver Uneinbringlichkeit, in jedem Fall aber ein Jahr nach Eingang der letzten Zahlung.
+<sup>5</sup> Die Kosten für Leistungen Dritter, namentlich Betreibungs-, Verfahrens- und Übersetzungskosten, werden vom Gemeinwesen bevorschusst und sind von der verpflichteten Person zu tragen. Können sie von dieser nicht erhältlich gemacht werden, sind sie der berechtigten Person aufzuerlegen, wenn diese über die erforderlichen Mittel verfügt.\*
 
-<sup>2</sup> Ein allfälliger Verlustschein wird der unterhaltsberechtigten Person ausgehändigt, sobald die Betreibungskosten gedeckt sind.
+<sup>6</sup> Der Regierungsrat bestimmt die massgebenden finanziellen Verhältnisse, bei welchen die berechtigte Person über die erforderlichen Mittel verfügt, und den Umfang der Kostenbeteiligung gemäss Absatz 4 in einer Verordnung.\*
+
+<sup>7</sup> In Bezug auf die Kosten der Inkassohilfe für familienrechtliche Ansprüche gemäss Artikel 286 Absatz 3 und Artikel 295 ZGB[^64] sind die Absätze 4 und 5 dieser Bestimmung sinngemäss anwendbar.\*
+
+###### § 103\* …
 
 ###### § 104 Organisation der Alimentenbevorschussung und Inkassohilfe
 
 <sup>1</sup> Der Kanton gewährt im Namen der Einwohnergemeinden die Hilfeleistung.
 
-<sup>2</sup> Die mit der Hilfeleistung beauftragte kantonale Stelle hört die kommunalen oder regionalen Sozialorgane an.
+<sup>1<sup>bis</sup></sup> Der Regierungsrat bezeichnet die für die Inkassohilfe zuständige Fachstelle gemäss Artikel 2 Absatz 2 InkHV[^65] sowie die fachlichen Anforderungen an deren Mitarbeitende in einer Verordnung.\*
+
+<sup>2</sup> Die mit der Hilfeleistung beauftragte Fachstelle hört die kommunalen oder regionalen Sozialorgane an.\*
 
 # 4. Unterstützung und Hilfe in Lebens- und Problemlagen
 
@@ -1326,7 +1336,7 @@ beschliesst:
 
 <sup>2</sup> Die Pflegekinderaufsicht erstreckt sich über die Familienpflege, Tagespflege und Heimpflege.
 
-<sup>3</sup> Die Voraussetzungen der Bewilligung und Aufsicht richten sich nach der Verordnung des Bundes über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO)[^57].
+<sup>3</sup> Die Voraussetzungen der Bewilligung und Aufsicht richten sich nach der Verordnung des Bundes über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO)[^66].
 
 <sup>4</sup> Vorbehalten bleiben Bestimmungen für Institutionen, die nach diesem Gesetz oder der Spezialgesetzgebung einer besonderen Bewilligungspflicht und Aufsicht unterstehen.
 
@@ -1412,13 +1422,7 @@ beschliesst:
 - b) Raum und Infrastruktur zur Verfügung stellen;
 - c) Kompetenzzentren für ältere Menschen schaffen.
 
-###### § 118 Kanton
-
-<sup>1</sup> Der Kanton führt eine Koordinationsstelle mit dem Ziel
-
-- a) Gemeinden, öffentliche und private Institutionen fachlich zu beraten;
-- b) Institutionen und Aktivitäten von älteren Menschen zu unterstützen;
-- c) Projekte zum Alter, zur Alterskultur und -partizipation zu begleiten und zu fördern.
+###### § 118\* …
 
 ###### § 119 Finanzierung
 
@@ -1544,13 +1548,13 @@ beschliesst:
 
 <sup>1</sup> Bei der Integration der ausländischen Bevölkerung arbeiten die Behörden des Kantons und der Einwohnergemeinden zusammen.
 
-<sup>2</sup> Die Migrationsbehörde meldet der Sozialregion den Abschluss einer Integrationsvereinbarung nach Artikel 58*b* AIG[^58], sofern die betreffende Person Sozialhilfe bezieht.
+<sup>2</sup> Die Migrationsbehörde meldet der Sozialregion den Abschluss einer Integrationsvereinbarung nach Artikel 58*b* AIG[^67], sofern die betreffende Person Sozialhilfe bezieht.
 
 ## 4.3. Wohnen und Miete
 
 ###### § 125 Preisgünstiger Wohnraum
 
-<sup>1</sup> Die Förderung von Wohnraum für Haushalte mit geringem Einkommen sowie des Zugangs zu Wohneigentum, insbesondere im Interesse von Familien, allein erziehenden Personen, Menschen mit Behinderungen, bedürftigen älteren Menschen und Personen in Ausbildung, richtet sich nach den Bestimmungen des Bundesgesetzes über die Förderung von preisgünstigem Wohnraum[^59].
+<sup>1</sup> Die Förderung von Wohnraum für Haushalte mit geringem Einkommen sowie des Zugangs zu Wohneigentum, insbesondere im Interesse von Familien, allein erziehenden Personen, Menschen mit Behinderungen, bedürftigen älteren Menschen und Personen in Ausbildung, richtet sich nach den Bestimmungen des Bundesgesetzes über die Förderung von preisgünstigem Wohnraum[^68].
 
 ###### § 126\* …
 
@@ -1578,7 +1582,7 @@ beschliesst:
 
 <sup>2</sup> Die Opferhilfe umfasst Soforthilfe, längerfristige Hilfe, Entschädigung und Genugtuung sowie Schutz des Opfers und Wahrung seiner Rechte im Strafverfahren.
 
-<sup>3</sup> Die Massnahmen und Leistungen der Opferhilfe sowie die Zuständigkeit des Kantons richten sich nach dem Bundesgesetz über die Hilfe an Opfer von Straftaten (Opferhilfegesetz; OHG)[^60].
+<sup>3</sup> Die Massnahmen und Leistungen der Opferhilfe sowie die Zuständigkeit des Kantons richten sich nach dem Bundesgesetz über die Hilfe an Opfer von Straftaten (Opferhilfegesetz; OHG)[^69].
 
 ###### § 130 Beratungsstellen der Opferhilfe
 
@@ -1608,7 +1612,7 @@ beschliesst:
 
 ###### § 134 Schutz und Rechte des Opfers im Strafverfahren
 
-<sup>1</sup> Schutz und Rechte des Opfers im Strafverfahren richten sich nach der Bundesgesetzgebung und der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^61].\*
+<sup>1</sup> Schutz und Rechte des Opfers im Strafverfahren richten sich nach der Bundesgesetzgebung und der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^70].\*
 
 ## 4.6. Suchthilfe
 
@@ -1637,7 +1641,7 @@ beschliesst:
 - b) Institutionen und Aktivitäten der Suchthilfe zu unterstützen;
 - c) Projekte der Suchthilfe fachlich begleiten und zu unterstützen.
 
-<sup>2</sup> Suchtmittelabhängige Personen können nach den Bestimmungen über die fürsorgerische Unterbringung[^62] zwangshospitalisiert oder in eine geeignete Institution eingewiesen werden.\*
+<sup>2</sup> Suchtmittelabhängige Personen können nach den Bestimmungen über die fürsorgerische Unterbringung[^71] zwangshospitalisiert oder in eine geeignete Institution eingewiesen werden.\*
 
 ###### § 138 Finanzierung
 
@@ -1650,13 +1654,13 @@ beschliesst:
 
 ###### § 139 Ziel und Zweck
 
-<sup>1</sup> Kanton und Gemeinden sorgen dafür, dass Benachteiligungen von Menschen mit Behinderungen beseitigt oder verringert werden. Sie treffen in ihren Zuständigkeitsbereichen gestützt auf das Behindertengleichstellungsgesetz des Bundes[^63] Massnahmen, um Benachteiligungen von Menschen mit Behinderungen zu verringern oder zu beseitigen.
+<sup>1</sup> Kanton und Gemeinden sorgen dafür, dass Benachteiligungen von Menschen mit Behinderungen beseitigt oder verringert werden. Sie treffen in ihren Zuständigkeitsbereichen gestützt auf das Behindertengleichstellungsgesetz des Bundes[^72] Massnahmen, um Benachteiligungen von Menschen mit Behinderungen zu verringern oder zu beseitigen.
 
 <sup>2</sup> Kanton und Gemeinden ermöglichen, dass erwachsene Menschen mit einer Behinderung in privaten und öffentlich-rechtlichen Institutionen und Heimen diejenigen Leistungen erhalten, die ihrer besonderen Situation angepasst sind.
 
 ###### § 140 Früherfassung und Sonderschulung für Kinder und Jugendliche
 
-<sup>1</sup> Das Volksschulgesetz[^64] regelt die Massnahmen für die Schulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen mit Behinderungen sowie die Früherfassung von vorschulpflichtigen Kindern.
+<sup>1</sup> Das Volksschulgesetz[^73] regelt die Massnahmen für die Schulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen mit Behinderungen sowie die Früherfassung von vorschulpflichtigen Kindern.
 
 ###### § 141 Geschützte Werkstätten, Wohnheime und Tagesstätten für Erwachsene
 
@@ -1664,7 +1668,7 @@ beschliesst:
 
 <sup>2</sup> Die Betreuungszulagen für Menschen mit Behinderungen sind keine Sozialhilfeleistungen.
 
-<sup>3</sup> Als Menschen mit Behinderung gelten Personen, deren Behinderung nach der Invalidenversicherungsgesetzgebung[^65] des Bundes einen Leistungsanspruch begründet sowie Personen im Rentenalter der AHV, die im Zeitpunkt des Heimeintritts einen Anspruch auf eine Rente der Invalidenversicherung gehabt haben.
+<sup>3</sup> Als Menschen mit Behinderung gelten Personen, deren Behinderung nach der Invalidenversicherungsgesetzgebung[^74] des Bundes einen Leistungsanspruch begründet sowie Personen im Rentenalter der AHV, die im Zeitpunkt des Heimeintritts einen Anspruch auf eine Rente der Invalidenversicherung gehabt haben.
 
 ###### § 141<sup>bis</sup>\* Alternative Wohnformen
 
@@ -1755,14 +1759,14 @@ beschliesst:
 <sup>2</sup> Die Pflegekosten setzen sich zusammen aus:\*
 
 - a)\* Beiträgen der Krankenversicherungen im Rahmen von 40-60%;
-- b)\* Patientenbeteiligung der versicherten Person von höchstens 20% nach Artikel 25a Absatz 5 KVG[^66];
+- b)\* Patientenbeteiligung der versicherten Person von höchstens 20% nach Artikel 25a Absatz 5 KVG[^75];
 - c)\* Pflegekostenbeiträgen als Restfinanzierung der Einwohnergemeinden am zivilrechtlichen Wohnsitz der versicherten Person.
 
 <sup>3</sup> Die Patientenbeteiligung von Kindern und Jugendlichen bis zum vollendeten 18. Altersjahr wird von der Einwohnergemeinde am zivilrechtlichen Wohnsitz der versicherten Person getragen.
 
 <sup>4</sup> Die häusliche Pflege wird nach den Grundsätzen von § 51 bis § 53 finanziert. Die Einwohnergemeinden handeln dazu mit den Dienstleistern ihrer Wahl das Angebot gemäss § 143 aus und einigen sich im Rahmen der geltenden Höchsttaxen auf eine Taxordnung für den vereinbarten Leistungskatalog. Erbringen sie das Angebot selbst, erlassen sie eine Taxordnung zum geltenden Leistungskatalog.\*
 
-<sup>5</sup> Die Beiträge der Einwohnergemeinden an ambulante Dienstleister mit Grundversorgungsauftrag berechnen sich pro Leistung nach der Formel "vereinbarte Taxe abzüglich Krankenkassenbeitrag und durchschnittliche Patientenbeteiligung". Darin sind auch die Pflegekostenbeiträge gemäss Artikel 25a KVG[^67] eingeschlossen.\*
+<sup>5</sup> Die Beiträge der Einwohnergemeinden an ambulante Dienstleister mit Grundversorgungsauftrag berechnen sich pro Leistung nach der Formel "vereinbarte Taxe abzüglich Krankenkassenbeitrag und durchschnittliche Patientenbeteiligung". Darin sind auch die Pflegekostenbeiträge gemäss Artikel 25a KVG[^76] eingeschlossen.\*
 
 <sup>6</sup> Die Pflegekostenbeiträge an ambulante Dienstleister ohne Grundversorgungsauftrag berechnen sich analog Absatz 5 mit einer Kürzung auf den Rechnungsbetrag um maximal 40%.\*
 
@@ -1827,6 +1831,8 @@ beschliesst:
 
 - a) ein Arzt oder eine Ärztin den Tod festgestellt hat;
 - b) nach dem Hinschied mindestens 48 Stunden verstrichen sind.
+
+<sup>2<sup>bis</sup></sup> Eine würdige Bestattung wird auch bei Totgeburten und Fehlgeburten gewährleistet.\*
 
 <sup>3</sup> Eine Exhumierung erdbestatteter Personen ist von einem Organ der Einwohnergemeinde zu bewilligen.
 
@@ -1923,7 +1929,7 @@ beschliesst:
 
 ###### § 156 Sozialhilfeleistungen an asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung
 
-<sup>1</sup> Die Sozialhilfe an asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung sowie an vorläufig aufgenommene Personen richtet sich im Rahmen der vom Bund gewährten Beiträge nach den Bestimmungen des Bundesrechts[^68]. Der Regierungsrat erlässt Richtlinien über die Leistungen.
+<sup>1</sup> Die Sozialhilfe an asyl- und schutzsuchende Personen ohne Aufenthaltsbewilligung sowie an vorläufig aufgenommene Personen richtet sich im Rahmen der vom Bund gewährten Beiträge nach den Bestimmungen des Bundesrechts[^77]. Der Regierungsrat erlässt Richtlinien über die Leistungen.
 
 <sup>2</sup> Der Kanton vergütet die Aufwendungen der Einwohnergemeinden und entrichtet ihnen einen Pauschalbeitrag an die Verwaltungskosten.
 
@@ -1943,7 +1949,7 @@ beschliesst:
 
 ###### § 159 Rechtsmittel im Allgemeinen
 
-<sup>1</sup> Der Rechtsschutz richtet sich nach dem Gesetz über die Gerichtsorganisation[^69] und dem Verwaltungsrechtspflegegesetz[^70], sofern nicht Bundesrecht anwendbar ist oder dieses Gesetz nichts anderes bestimmt.
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Gesetz über die Gerichtsorganisation[^78] und dem Verwaltungsrechtspflegegesetz[^79], sofern nicht Bundesrecht anwendbar ist oder dieses Gesetz nichts anderes bestimmt.
 
 <sup>2</sup> Gegen erstinstanzliche Verfügungen der Behörden der Einwohnergemeinden und der Sozialregionen kann innert zehn Tagen beim Departement Beschwerde geführt werden.
 
@@ -1953,15 +1959,15 @@ beschliesst:
 
 ###### § 160 Rechtsmittel bei Sozialversicherungen und Ergänzungsleistungen
 
-<sup>1</sup> Gegen Verfügungen der Sozialversicherungsträger, die gestützt auf das Sozialversicherungsrecht des Bundes und das ELG ergehen, kann nach den Vorschriften des Bundesgesetzes über den allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^71] und der Spezialgesetzgebung des Bundes ein Rechtsmittel erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen.
+<sup>1</sup> Gegen Verfügungen der Sozialversicherungsträger, die gestützt auf das Sozialversicherungsrecht des Bundes und das ELG ergehen, kann nach den Vorschriften des Bundesgesetzes über den allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^80] und der Spezialgesetzgebung des Bundes ein Rechtsmittel erhoben werden; davon ausgenommen sind prozess- und verfahrensleitende Verfügungen.
 
-<sup>2</sup> Auf Verfügungen der Sozialversicherungsträger über die Kinderzulagen nach kantonalem Recht, Verfügungen über Ergänzungsleistungen für einkommensschwache Familien und über die Prämienverbilligungen nach KVG sind die Bestimmungen des ATSG[^72] sinngemäss anwendbar.\*
+<sup>2</sup> Auf Verfügungen der Sozialversicherungsträger über die Kinderzulagen nach kantonalem Recht, Verfügungen über Ergänzungsleistungen für einkommensschwache Familien und über die Prämienverbilligungen nach KVG sind die Bestimmungen des ATSG[^81] sinngemäss anwendbar.\*
 
 <sup>3</sup> Gegen Einspracheentscheide und verfahrensleitende Verfügungen der Sozialversicherungsträger kann beim Versicherungsgericht Beschwerde geführt werden.
 
 ###### § 161 Schiedsgerichte
 
-<sup>1</sup> Der Kantonsrat setzt die Schiedsgerichte für Streitigkeiten nach Artikel 26 IVG[^73] Artikel 89 KVG[^74], Artikel 57 UVG[^75] und Artikel 27 MVG[^76] ein. Er bezeichnet für alle Schiedsgerichte einen gemeinsamen Obmann und ein gemeinsames Sekretariat. Er bestimmt das Verfahren und die Organisation.
+<sup>1</sup> Der Kantonsrat setzt die Schiedsgerichte für Streitigkeiten nach Artikel 26 IVG[^82] Artikel 89 KVG[^83], Artikel 57 UVG[^84] und Artikel 27 MVG[^85] ein. Er bezeichnet für alle Schiedsgerichte einen gemeinsamen Obmann und ein gemeinsames Sekretariat. Er bestimmt das Verfahren und die Organisation.
 
 ###### § 162\* …
 
@@ -1977,14 +1983,14 @@ beschliesst:
 
 <sup>2</sup> Geldleistungen, die trotz festgelegter Bedingungen und Auflagen und nach Mahnung zweckwidrig verwendet werden, sind zurückzuerstatten.
 
-<sup>2<sup>bis</sup></sup> Personen, die in ungerechtfertigter Weise Geldleistungen erhalten haben, sind zur Rückerstattung der Bereicherung verpflichtet. Die Artikel 62 Absatz 2 und Artikel 63-66 des Obligationenrechts[^77] sind sinngemäss anwendbar.\*
+<sup>2<sup>bis</sup></sup> Personen, die in ungerechtfertigter Weise Geldleistungen erhalten haben, sind zur Rückerstattung der Bereicherung verpflichtet. Die Artikel 62 Absatz 2 und Artikel 63-66 des Obligationenrechts[^86] sind sinngemäss anwendbar.\*
 
 <sup>2<sup>ter</sup></sup> Unrechtmässig bezogene Geldleistungen der Sozialhilfe und unrechtmässig bezogene Ergänzungsleistungen für einkommensschwache Familien gemäss den Absätzen 1 und 2\*
 
 - a)\* sind ab dem Zeitpunkt des Bezugs unter Heranziehung der Ansätze der kantonalen Steuergesetzgebung zu verzinsen, wobei die Pflicht zur Verzinsung bei den Ergänzungsleistungen für einkommensschwache Familien nur in besonders schwerwiegenden Fällen gilt, und
 - b) können bei laufender Unterstützung zeitlich befristet mit dieser verrechnet werden, wobei
   -  bei Geldleistungen der Sozialhilfe der Verrechnungsbetrag 30 Prozent des Grundbedarfs nicht überschreiten darf,
-  -  bei Ergänzungsleistungen für einkommensschwache Familien der Verrechnungsbetrag 20 Prozent des allgemeinen Lebensbedarfs gemäss Artikel 10 Absatz 1 Buchstabe a ELG[^78] nicht überschreiten darf.
+  -  bei Ergänzungsleistungen für einkommensschwache Familien der Verrechnungsbetrag 20 Prozent des allgemeinen Lebensbedarfs gemäss Artikel 10 Absatz 1 Buchstabe a ELG[^87] nicht überschreiten darf.
 
 <sup>2<sup>quater</sup></sup> Der Kanton klärt periodisch die Voraussetzungen der Rückerstattung ab. Sind die Voraussetzungen erfüllt, bestehen folgende Möglichkeiten:\*
 
@@ -2054,7 +2060,7 @@ beschliesst:
 
 ###### § 171 Strafbestimmungen nach Bundesrecht
 
-<sup>1</sup> Die Strafbestimmungen des Bundesrechtes bleiben vorbehalten, insbesondere die mit einer höheren Strafe bedrohten Verbrechen oder Vergehen des Strafgesetzbuches[^79] und die Bestimmungen des Sozialversicherungsrechtes des Bundes.
+<sup>1</sup> Die Strafbestimmungen des Bundesrechtes bleiben vorbehalten, insbesondere die mit einer höheren Strafe bedrohten Verbrechen oder Vergehen des Strafgesetzbuches[^88] und die Bestimmungen des Sozialversicherungsrechtes des Bundes.
 
 # 8. Schlussbestimmungen
 
@@ -2064,7 +2070,7 @@ beschliesst:
 
 ###### § 172<sup>bis</sup>\* Befristete Bestimmungen
 
-<sup>1</sup> Die §§ 22<sup>bis</sup> Absatz 1 Satz 2 und 22<sup>quater</sup> gelten bis zum Ausserkrafttreten des EG Ausbildungsfördergesetz Pflege[^80].
+<sup>1</sup> Die §§ 22<sup>bis</sup> Absatz 1 Satz 2 und 22<sup>quater</sup> gelten bis zum Ausserkrafttreten des EG Ausbildungsfördergesetz Pflege[^89].
 
 ###### § 173 Sozialverordnung
 
@@ -2082,20 +2088,20 @@ beschliesst:
 
 <sup>1</sup> Alle diesem Gesetz widersprechenden Bestimmungen sind aufgehoben, insbesondere
 
-- a) das Gesetz über die Aufgabenreform "soziale Sicherheit" Kanton und Einwohnergemeinden[^81];
-- b) die Verordnung zum Bundesgesetz über die Krankenversicherung[^82];
-- c) das Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (EG AHV/IV - SO)[^83];
-- d) das Gesetz über die Ergänzungsleistungen zur Alters- und Hinterlassenen- und Invalidenversicherung[^84];
-- e) die Verordnung zur Einführung des Opferhilfegesetzes[^85]
-- f) das Kinderzulagengesetz[^86]
-- g) das Gesetz über die öffentliche Sozialhilfe[^87];
-- h) das Alters- und Pflegeheimgesetz[^88]
-- i) das Gesetz über Vorschüsse für den Unterhalt von Kindern (Alimentenbevorschussungsgesetz)[^89];
-- j) das Suchthilfegesetz[^90];
-- k) das Gesetz über die Säuglingsfürsorge, Familienfürsorge und Schwangerschaftsberatung[^91];
-- l) das Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG)[^92].
+- a) das Gesetz über die Aufgabenreform "soziale Sicherheit" Kanton und Einwohnergemeinden[^90];
+- b) die Verordnung zum Bundesgesetz über die Krankenversicherung[^91];
+- c) das Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung (EG AHV/IV - SO)[^92];
+- d) das Gesetz über die Ergänzungsleistungen zur Alters- und Hinterlassenen- und Invalidenversicherung[^93];
+- e) die Verordnung zur Einführung des Opferhilfegesetzes[^94]
+- f) das Kinderzulagengesetz[^95]
+- g) das Gesetz über die öffentliche Sozialhilfe[^96];
+- h) das Alters- und Pflegeheimgesetz[^97]
+- i) das Gesetz über Vorschüsse für den Unterhalt von Kindern (Alimentenbevorschussungsgesetz)[^98];
+- j) das Suchthilfegesetz[^99];
+- k) das Gesetz über die Säuglingsfürsorge, Familienfürsorge und Schwangerschaftsberatung[^100];
+- l) das Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih (EG AVIG/AVG)[^101].
 
-<sup>2</sup> Die Bestimmungen des Gesetzes über heilpädagogische Institutionen (HIG)[^93] werden aufgehoben, mit Ausnahme der Bestimmungen über die Früherfassung, die Sonderschulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen.
+<sup>2</sup> Die Bestimmungen des Gesetzes über heilpädagogische Institutionen (HIG)[^102] werden aufgehoben, mit Ausnahme der Bestimmungen über die Früherfassung, die Sonderschulung und die behinderungsbedingten Internatsaufenthalte von Kindern und Jugendlichen.
 
 ###### § 177 Inkrafttreten
 
@@ -2468,6 +2474,25 @@ GS 102, 14
 | 25.06.2024 | 01.01.2025 | § 124 | aufgehoben | GS 2024, 17 |
 | 25.06.2024 | 01.01.2025 | Titel 4.2.4. | eingefügt | GS 2024, 17 |
 | 25.06.2024 | 01.01.2025 | § 124<sup>bis</sup> | eingefügt | GS 2024, 17 |
+| 07.05.2025 | 01.01.2026 | § 146 Abs. 2<sup>bis</sup> | eingefügt | GS 2025, 15 |
+| 03.09.2025 | 01.01.2026 | § 99 Abs. 1 | geändert | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 99 Abs. 2 | geändert | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 100 Abs. 1 | geändert | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 100<sup>bis</sup> | eingefügt | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 101 | Sachüberschrift geändert | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 101 Abs. 1 | geändert | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 101 Abs. 2 | geändert | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 102 Abs. 1 | aufgehoben | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 102 Abs. 2 | aufgehoben | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 102 Abs. 3 | geändert | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 102 Abs. 4 | eingefügt | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 102 Abs. 5 | eingefügt | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 102 Abs. 6 | eingefügt | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 102 Abs. 7 | eingefügt | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 103 | aufgehoben | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 104 Abs. 1<sup>bis</sup> | eingefügt | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 104 Abs. 2 | geändert | GS 2025, 34 |
+| 03.09.2025 | 01.01.2026 | § 118 | aufgehoben | GS 2025, 31 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -2644,6 +2669,23 @@ GS 102, 14
 | § 91 Abs. 2 | 09.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 30 |
 | § 93 Abs. 2 | 27.06.2007 | 15.10.2007 | geändert | - |
 | § 93 Abs. 3 | 27.06.2007 | 15.10.2007 | eingefügt | - |
+| § 99 Abs. 1 | 03.09.2025 | 01.01.2026 | geändert | GS 2025, 34 |
+| § 99 Abs. 2 | 03.09.2025 | 01.01.2026 | geändert | GS 2025, 34 |
+| § 100 Abs. 1 | 03.09.2025 | 01.01.2026 | geändert | GS 2025, 34 |
+| § 100<sup>bis</sup> | 03.09.2025 | 01.01.2026 | eingefügt | GS 2025, 34 |
+| § 101 | 03.09.2025 | 01.01.2026 | Sachüberschrift geändert | GS 2025, 34 |
+| § 101 Abs. 1 | 03.09.2025 | 01.01.2026 | geändert | GS 2025, 34 |
+| § 101 Abs. 2 | 03.09.2025 | 01.01.2026 | geändert | GS 2025, 34 |
+| § 102 Abs. 1 | 03.09.2025 | 01.01.2026 | aufgehoben | GS 2025, 34 |
+| § 102 Abs. 2 | 03.09.2025 | 01.01.2026 | aufgehoben | GS 2025, 34 |
+| § 102 Abs. 3 | 03.09.2025 | 01.01.2026 | geändert | GS 2025, 34 |
+| § 102 Abs. 4 | 03.09.2025 | 01.01.2026 | eingefügt | GS 2025, 34 |
+| § 102 Abs. 5 | 03.09.2025 | 01.01.2026 | eingefügt | GS 2025, 34 |
+| § 102 Abs. 6 | 03.09.2025 | 01.01.2026 | eingefügt | GS 2025, 34 |
+| § 102 Abs. 7 | 03.09.2025 | 01.01.2026 | eingefügt | GS 2025, 34 |
+| § 103 | 03.09.2025 | 01.01.2026 | aufgehoben | GS 2025, 34 |
+| § 104 Abs. 1<sup>bis</sup> | 03.09.2025 | 01.01.2026 | eingefügt | GS 2025, 34 |
+| § 104 Abs. 2 | 03.09.2025 | 01.01.2026 | geändert | GS 2025, 34 |
 | Titel 4.1.1. | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 36 |
 | § 105 Abs. 1 | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 36 |
 | § 105 Abs. 1 | 08.11.2023 | 01.08.2024 | geändert | GS 2023, 51 |
@@ -2682,6 +2724,7 @@ GS 102, 14
 | § 114 Abs. 1 | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 36 |
 | § 114 Abs. 1, e) | 31.08.2021 | 01.01.2022 | geändert | GS 2021, 36 |
 | § 114 Abs. 1, f) | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
+| § 118 | 03.09.2025 | 01.01.2026 | aufgehoben | GS 2025, 31 |
 | Titel 4.1<sup>bis</sup> | 25.06.2024 | 01.01.2025 | eingefügt | GS 2024, 17 |
 | § 119<sup>bis</sup> | 25.06.2024 | 01.01.2025 | eingefügt | GS 2024, 17 |
 | § 119<sup>ter</sup> | 25.06.2024 | 01.01.2025 | eingefügt | GS 2024, 17 |
@@ -2748,6 +2791,7 @@ GS 102, 14
 | § 144<sup>quinquies</sup> Abs. 1 | 06.09.2023 | 01.01.2024 | geändert | GS 2023, 36 |
 | § 144<sup>quinquies</sup> Abs. 4 | 06.09.2023 | 01.01.2024 | geändert | GS 2023, 36 |
 | § 144<sup>quinquies</sup> Abs. 5 | 06.09.2023 | 01.01.2024 | geändert | GS 2023, 36 |
+| § 146 Abs. 2<sup>bis</sup> | 07.05.2025 | 01.01.2026 | eingefügt | GS 2025, 15 |
 | Titel 4.10 | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
 | § 146<sup>bis</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
 | § 146<sup>ter</sup> | 31.08.2021 | 01.01.2022 | eingefügt | GS 2021, 36 |
@@ -2849,40 +2893,49 @@ GS 102, 14
 [^54]: SR 831.10.
 [^55]: SR 281.1.
 [^56]: SR 831.40.
-[^57]: SR 211.222.238.
-[^58]: SR 142.20.
-[^59]: SR 842.
-[^60]: SR 312.5.
-[^61]: SR 312.0.
-[^62]: SR 210; BGS 211.1.
-[^63]: SR 151.3.
-[^64]: BGS 413.111.
-[^65]: SR 831.20.
-[^66]: SR 832.10.
-[^67]: SR 832.10.
-[^68]: SR 142.31.
-[^69]: BGS 125.12.
-[^70]: BGS 124.11.
-[^71]: SR 830.1.
-[^72]: SR 830.1.
-[^73]: SR 831.20.
-[^74]: SR 832.10.
-[^75]: SR 832.20.
-[^76]: SR 833.1.
-[^77]: SR 220.
-[^78]: SR 831.30.
-[^79]: SR 311.0.
-[^80]: BGS 811.17.
-[^81]: GS 94, 473 (BGS 131.81).
-[^82]: GS 93, 930 (BGS 832.13).
-[^83]: GS 92, 904 (BGS 831.11).
-[^84]: GS 94, 983 (BGS 831.31).
-[^85]: GS 92, 730 (BGS 321.2).
-[^86]: GS 88, 85 (BGS 833.11).
-[^87]: GS 91, 388 (BGS 835.221).
-[^88]: GS 91, 847 (BGS 838.11).
-[^89]: GS 88, 461 (BGS 212.222).
-[^90]: GS 92, 895 (BGS 835.41).
-[^91]: GS 89, 628 (BGS 835.31).
-[^92]: GS 99, 260 (BGS 834.11).
-[^93]: GS 85, 197 (BGS 837.11).
+[^57]: SR 210.
+[^58]: SR 211.231.
+[^59]: SR 211.214.32.
+[^60]: SR 210.
+[^61]: SR 211.231.
+[^62]: SR 211.214.32.
+[^63]: SR 210.
+[^64]: SR 210.
+[^65]: SR 211.214.32.
+[^66]: SR 211.222.238.
+[^67]: SR 142.20.
+[^68]: SR 842.
+[^69]: SR 312.5.
+[^70]: SR 312.0.
+[^71]: SR 210; BGS 211.1.
+[^72]: SR 151.3.
+[^73]: BGS 413.111.
+[^74]: SR 831.20.
+[^75]: SR 832.10.
+[^76]: SR 832.10.
+[^77]: SR 142.31.
+[^78]: BGS 125.12.
+[^79]: BGS 124.11.
+[^80]: SR 830.1.
+[^81]: SR 830.1.
+[^82]: SR 831.20.
+[^83]: SR 832.10.
+[^84]: SR 832.20.
+[^85]: SR 833.1.
+[^86]: SR 220.
+[^87]: SR 831.30.
+[^88]: SR 311.0.
+[^89]: BGS 811.17.
+[^90]: GS 94, 473 (BGS 131.81).
+[^91]: GS 93, 930 (BGS 832.13).
+[^92]: GS 92, 904 (BGS 831.11).
+[^93]: GS 94, 983 (BGS 831.31).
+[^94]: GS 92, 730 (BGS 321.2).
+[^95]: GS 88, 85 (BGS 833.11).
+[^96]: GS 91, 388 (BGS 835.221).
+[^97]: GS 91, 847 (BGS 838.11).
+[^98]: GS 88, 461 (BGS 212.222).
+[^99]: GS 92, 895 (BGS 835.41).
+[^100]: GS 89, 628 (BGS 835.31).
+[^101]: GS 99, 260 (BGS 834.11).
+[^102]: GS 85, 197 (BGS 837.11).
