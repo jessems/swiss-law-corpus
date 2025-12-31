@@ -1,384 +1,197 @@
 ---
 jurisdiction: "VS"
 number: "725.109"
-title: "Reglement über die Gebühren für den Sondergebrauch des öffentlichen Eigentums auf kantonalen Verkehrswegen und am Genfersee"
+title: "Reglement über die Gebühren für den Sondergebrauch des öffentlichen Eigentums auf kantonalen Verkehrswegen, an der Rhone und am Genfersee"
 lang: "de"
-version: "2017-04-14"
-source: "https://www.lexfind.ch/tolv/244829/de"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/725.109/versions/3550/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19678"
-format: "pdf"
+format: "lexwork"
 ---
 
 725.109
 
-Reglement
-über die Gebühren für den Sondergebrauch
-des öffentlichen Eigentums auf kantonalen
-Verkehrswegen und am Genfersee
-vom 05.04.2017 (Stand 14.04.2017)
+Reglement<br>über die Gebühren für den Sondergebrauch des öffentlichen Eigentums auf kantonalen Verkehrswegen, an der Rhone und am Genfersee
+
+vom 10.12.2025 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
-eingesehen den Artikel 143 des Strassengesetzes vom 3. September 1965;
-auf Antrag des Departements für Verkehr, Bau und Umwelt,
-beschliesst:
-Art. 1
 
-Geltungsbereich
+eingesehen Artikel 143 des Strassengesetzes vom 3. September 1965 (StrG);
 
-Das vorliegende Reglement bezweckt, die Gebühren und die Art ihrer Erhebung festzulegen, welche für den Sondergebrauch des öffentlichen
-Eigentums auf kantonalen Verkehrswegen und am Genfersee erhoben werden.
-1
+auf Antrag des für die Mobilität zuständigen Departements,
 
-Art. 2
+verordnet:
 
-Allgemeine Bestimmungen
+###### Art. 1 Gegenstand und Geltungsbereich
 
-Die Gebühren werden in Berücksichtigung der mit der Bewilligung oder
-Konzession verbundenen wirtschaftlichen Vorteile, des Interesses des Gebührenpflichtigen und der für das öffentliche Eigentum resultierenden Nachteile festgesetzt.
-1
+<sup>1</sup> Das vorliegende Reglement setzt die Gebühren und deren Erhebungsweise für den Sondergebrauch des öffentlichen Eigentums auf kantonalen Verkehrswegen, an der Rhone und am Genfersee fest soweit dies nicht in Spezialgesetzen geregelt ist.
 
-Die Gebühren werden in der Regel jährlich erhoben. Sie betragen zwischen 100 und 50'000 Franken und sind an den Landesindex für Konsumentenpreise gebunden.
-2
+###### Art. 2 Allgemeine Bestimmungen
 
-In Ausnahmefällen setzt die zuständige Behörde eine einmalig zu entrichtende Gebühr fest.
-3
+<sup>1</sup> Die Gebühren werden in Berücksichtigung der mit der Bewilligung oder Konzession verbundenen wirtschaftlichen Vorteile, des Interesses des Gebührenpflichtigen und der für das öffentliche Eigentum resultierenden Nachteile festgesetzt.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Die Gebühren werden in der Regel jährlich erhoben. Sie betragen zwischen 100 und 50'000 Franken.
 
-1
+<sup>3</sup> In Ausnahmefällen setzt die zuständige Behörde eine einmalig zu entrichtende Gebühr fest.
 
-725.109
-Art. 3
-1
+<sup>4</sup> Ab Inkrafttreten des vorliegenden Reglements werden die Gebühren an den Landesindex der Konsumentenpreise gebunden, wobei als Basisindex derjenige vom Januar 2026 gilt. Die Indexierung erfolgt jährlich, und als Referenzindex gilt derjenige vom September des (jeweiligen) Rechnungsjahres.
 
-Der Betrag der jährlichen Gebühren bestimmt sich wie folgt:
+<sup>5</sup> Zur Berechnung der Indexierung wird der Quotient der beiden Indizes (Referenzindex geteilt durch den Basisindex) mit dem Ausgangsbetrag der Gebühr multipliziert.
 
-a)
+<sup>6</sup> Wenn die Bewilligung oder Konzession einem gemeinnützigen Zweck dient und der Gesuchsteller keinen finanziellen Gewinn daraus erzielt, ist eine pauschale Mindestgebühr zu entrichten.
 
-b)
+###### Art. 3 Tarife für die jährlichen Gebühren
 
-c)
+<sup>1</sup> Der Betrag der jährlichen Gebühren bestimmt sich nach den folgenden Tarifen:
 
-d)
+- a) unbearbeitetes Terrain (unbefestigte Fläche), bei nichtgewerblicher Nutzung:
+  -  in einem Hauptort, Stadtzentrum oder Tourismusort
+  -  in einem nicht zentral gelegenen Hauptort oder in einem Dorf
+  -  in einer Ortschaft mit unter 1'000 Einwohnern
+  -  ausserorts
+- b) bearbeitetes Terrain (befestigte Fläche), bei nichtgewerblicher Nutzung:
+  -  in einem Hauptort, Stadtzentrum oder Tourismusort
+  -  in einem nicht zentral gelegenen Hauptort oder in einem Dorf
+  -  in einer Ortschaft mit unter 1'000 Einwohnern
+  -  ausserorts
+- c) unbearbeitetes Terrain (unbefestigte Fläche), bei gewerblicher Nutzung:
+  -  in einem Hauptort, Stadtzentrum oder Tourismusort
+  -  in einem nicht zentral gelegenen Hauptort oder in einem Dorf
+  -  in einer Ortschaft mit unter 1'000 Einwohnern
+  -  ausserorts
+- d) bearbeitetes Terrain (befestigte Fläche), bei gewerblicher Nutzung:
+  -  in einem Hauptort, Stadtzentrum oder Tourismusort
+  -  in einem nicht zentral gelegenen Hauptort oder in einem Dorf
+  -  in einer Ortschaft mit unter 1'000 Einwohnern
+  -  ausserorts
+- e) Standplatz für einen Kiosk oder temporärer Stand:
+  -  in einem Hauptort, Stadtzentrum oder Tourismusort
+  -  in einem nicht zentral gelegenen Hauptort oder in einem Dorf
+  -  in einer Ortschaft mit unter 1'000 Einwohnern
+  -  ausserorts
 
-2
+<sup>2</sup> Der Betrag der jährlichen Gebühren bei der Nutzung von Parkplätzen im Sondergebrauch bestimmt sich nach den folgenden Tarifen:
 
-Jährliche Gebühren
+- a) unbearbeitetes Terrain (unbefestigte Fläche), bei nichtgewerblicher Nutzung:
+  -  in einem Hauptort, Stadtzentrum oder Tourismusort
+  -  in einem nicht zentral gelegenen Hauptort oder in einem Dorf
+  -  in einer Ortschaft mit unter 1'000 Einwohnern
+  -  ausserorts
+- b) bearbeitetes Terrain (befestigte Fläche), bei nichtgewerblicher Nutzung:
+  -  in einem Hauptort, Stadtzentrum oder Tourismusort
+  -  in einem nicht zentral gelegenen Hauptort oder in einem Dorf
+  -  in einer Ortschaft mit unter 1'000 Einwohnern
+  -  ausserorts
+- c) unbearbeitetes Terrain (unbefestigte Fläche), bei gewerblicher Nutzung:
+  -  in einem Hauptort, Stadtzentrum oder Tourismusort
+  -  in einem nicht zentral gelegenen Hauptort oder in einem Dorf
+  -  in einer Ortschaft mit unter 1'000 Einwohnern
+  -  ausserorts
+- d) bearbeitetes Terrain (befestigte Fläche), bei gewerblicher Nutzung:
+  -  in einem Hauptort, Stadtzentrum oder Tourismusort
+  -  in einem nicht zentral gelegenen Hauptort oder in einem Dorf
+  -  in einer Ortschaft mit unter 1'000 Einwohnern
+  -  ausserorts
+- e) bestehender Unterstand:
+  -  in einem Hauptort, Stadtzentrum oder Tourismusort
+  -  in einem nicht zentral gelegenen Hauptort oder in einem Dorf
+  -  in einer Ortschaft mit unter 1'000 Einwohnern
+  -  ausserorts
 
-unbearbeitetes Terrain (unbefestigte Fläche), bei nichtgewerblicher
-Nutzung:
-1.
-in einem Hauptort, Stadtzentrum oder Tourismusort
-8 Franken/m²
-2.
-in einem nicht zentral gelegenen Hauptort
-oder in einem Dorf
-6 Franken/m²
-3.
-in einer Ortschaft mit unter 1'000
-Einwohnern
-4 Franken/m²
-4.
-ausserorts
-2 Franken/m²
-bearbeitetes Terrain (befestigte Fläche), bei nichtgewerblicher Nutzung:
-1.
-in einem Hauptort, Stadtzentrum oder Tourismusort
-10 Franken/m²
-2.
-in einem nicht zentral gelegenen Hauptort
-oder in einem Dorf
-8 Franken/m²
-3.
-in einer Ortschaft mit unter 1'000
-Einwohnern
-6 Franken/m²
-4.
-ausserorts
-3 Franken/m²
-unbearbeitetes Terrain (unbefestigte Fläche), bei gewerblicher Nutzung:
-1.
-in einem Hauptort, Stadtzentrum oder Tourismusort
-16 Franken/m²
-2.
-in einem nicht zentral gelegenen Hauptort
-oder in einem Dorf
-12 Franken/m²
-3.
-in einer Ortschaft mit unter 1'000
-Einwohnern
-8 Franken/m²
-4.
-ausserorts
-4 Franken/m²
-bearbeitetes Terrain (befestigte Fläche), bei gewerblicher Nutzung:
-1.
-in einem Hauptort, Stadtzentrum oder Tourismusort
-18 Franken/m²
-2.
-in einem nicht zentral gelegenen Hauptort
-oder in einem Dorf
-14 Franken/m²
-3.
-in einer Ortschaft mit unter 1'000
-Einwohnern
-10 Franken/m²
-4.
-ausserorts
-5 Franken/m²
+<sup>3</sup> Der Betrag der jährlichen Gebühren für den Sondergebrauch des Genfersees und seiner Ufer bestimmt sich nach den folgenden Tarifen:
 
-725.109
-e)
+- a) Flächen auf Uferaufschüttungen am Genfersee
+- b) Nutzung offener Wasserflächen innerhalb eines Hafens (Genfersee)
+- c) Pontons, Anlegestellen, Sprungbretter oder Treppen
+- e) Schiene zum Einwassern auf Boden oder auf Stützen
+- f) Bauten und Anlagen am oder auf dem Genfersee
+- g) Bojen (Ankerklotze auf der offenen Wasserfläche des Genfersees)
+- h) Wassernutzung für Kühlanlagen, Wärmepumpen oder andere technische Anlagen
+- i) verschiedene Kabel (ohne Rohrleitung, mit geringem Durchmesser)
+- k) Zugangsleiter (vertikal)
+- l) Pfosten
+- m) Hafen, Mauer und Damm
+- n) Uferbefestigung, Schutzbaute aus Steinschüttung/Blockwürfen (auch unter Wasser)
+- o) andere Festbaute auf Boden am Festland oder auf dem Grund des Sees (z. B. Betonplatten)
+- p) Rohrleitung mit einem Durchmesser bis 10cm
+- q) Rohrleitung mit einem Durchmesser von 10 bis 20cm
+- r) Rohrleitung mit einem Durchmesser ab 20cm oder Leitungsbündel bzw. Technikkanal von beliebigem Durchmesser
+- s) Gas-/Ölleitung
 
-Standplatz für einen Kiosk oder temporärer Stand:
-1.
-in einem Hauptort, Stadtzentrum oder Tourismusort
-20 Franken/Jahr und m²
-2.
-in einem nicht zentral gelegenen Hauptort
-oder in einem Dorf
-16 Franken/Jahr und m²
-3.
-in einer Ortschaft mit unter 1'000
-Einwohnern
-12 Franken/Jahr und m²
-4.
-ausserorts
-6 Franken/Jahr und m²
+<sup>4</sup> Der Betrag der jährlichen Gebühren für den Sondergebrauch der Rhone und ihrer Ufer bestimmt sich nach den folgenden Tarifen:
 
-Der Betrag der jährlichen Gebühren bei Sondernutzung für Parkplätze bestimmt sich wie folgt:
-2
+- a) Standplatz/Grundfläche für Masten, Pylonen, Werbetafeln/-säulen oder Antennen bis 1m2
+- b) Brücke, Steg sowie deren Widerlager am Ufer
+- c) Weg, Zufahrtsstrasse
+- d) Bauten an/neben der Rhone (Kleinbauten, Hütten, Pumpwerke usw.)
+- e) Gewerbliche Nutzung (Kiosk, Verkaufsstand usw.)
+- f) Lineares Element (Barriere, Zaun, Mauer, Palisade usw.)
+- g) Ufer- oder Flussbettgestaltung, Steinschüttung/ Blockwürfe
+- h) Parkplatz
+- i) privatisierter, nicht gestalteter Boden (unbebautes Grundstück)
+- j) gestalteter Boden (bebautes Grundstück), Aussenanlagen, Terrassen, Stadtmöbel usw.
+- k) Materiallagerung und -bewirtschaftung
+- l) Nutzung des Wasserabflusses bis zu 30'000 l/Min.
+- m) Nutzung des Wasserabflusses ab 0,5 m³/s
+- n) Einstiegs- und Kabelzugschächte sowie alle Schächte an beiden Enden einer Rohrleitung
+- o) verschiedene Kabel (ohne Rohrleitung, mit geringem Durchmesser)
+- p) Rohrleitung mit einem Durchmesser bis 10cm
+- q) Rohrleitung mit einem Durchmesser von 10 bis 20cm
+- r) Rohrleitung mit einem Durchmesser ab 20cm oder Leitungsbündel bzw. Technikkanal von beliebigem Durchmesser
+- s) Gas-/Ölleitung (einschliesslich Schutzvorrichtungen)
+- t) Leitungssatz für gesteuerte Bohrung
 
-a)
+###### Art. 4 Tarife für die periodischen Gebühren
 
-b)
+<sup>1</sup> Bei provisorischen Baustelleninstallationen sowie sämtlichen Einrichtungen oder Flächen für die Nutzung der Rhone oder ihrer Ufer im Sondergebrauch für eine Veranstaltung, wird eine Gebühr von 0,10 Franken/m² und Tag erhoben.
 
-c)
+###### Art. 5 Tarife für die einmaligen Gebühren
 
-unbearbeitetes Terrain (unbefestigte Fläche), bei nichtgewerblicher
-Nutzung:
-1.
-in einem Hauptort, Stadtzentrum oder Tourismusort
-480 Franken/20m²
-2.
-in einem nicht zentral gelegenen Hauptort
-oder in einem Dorf
-240 Franken/20m²
-3.
-in einer Ortschaft mit unter 1'000
-Einwohnern
-120 Franken/20m²
-4.
-ausserorts
-100 Franken/20m²
-bearbeitetes Terrain (befestigte Fläche), bei nichtgewerblicher Nutzung:
-1.
-in einem Hauptort, Stadtzentrum oder Tourismusort
-520 Franken/20m²
-2.
-in einem nicht zentral gelegenen Hauptort
-oder in einem Dorf
-280 Franken/20m²
-3.
-in einer Ortschaft mit unter 1'000
-Einwohnern
-160 Franken/20m²
-4.
-ausserorts
-100 Franken/20m²
-unbearbeitetes Terrain (unbefestigte Fläche), bei gewerblicher Nutzung:
-1.
-in einem Hauptort, Stadtzentrum oder Tourismusort
-600 Franken/20m²
-2.
-in einem nicht zentral gelegenen Hauptort
-oder in einem Dorf
-360 Franken/20m²
-3.
-in einer Ortschaft mit unter 1'000
-Einwohnern
-240 Franken/20m²
-4.
-ausserorts
-160 Franken/20m²
-3
+<sup>1</sup> Für die nachstehend aufgeführten Nutzungen des öffentlichen Eigentums wird die Gebühr einmalig erhoben und gilt für die Dauer des Sondergebrauchs. Sie bestimmt sich nach den folgenden Tarifen:
 
-725.109
-d)
+- a) fest installierte Informationstafeln von über 5m²
+- b) fest installierte Informationstafeln von unter 5m²
+- c) Standplatz für gedeckte Entsorgungsstelle bis 8m², ausserorts
+- d) Standplatz für gedeckte Entsorgungsstelle bis 8m², innerorts
+- e) Standplatz für Briefkastenanlage bis 6m²
+- f) Standplatz für Molok (öffentlich)
+- g) Standplatz für Molok (privat)
+- h) Standplatz für Anlagen des Fernmeldewesens/technische Anlagen bis zu 6m², ausserorts
+- i) Standplatz für Anlagen des Fernmeldewesens/technische Anlagen bis zu 6m², innerorts
+- j) Masten
 
-e)
+<sup>2</sup> Der Betrag der einmaligen Gebühren für den Sondergebrauch der Rhone oder ihrer Ufer bestimmt sich nach den folgenden Tarifen:
 
-bearbeitetes Terrain (befestigte Fläche), bei gewerblicher Nutzung:
-1.
-in einem Hauptort, Stadtzentrum oder Tourismusort
-640 Franken/20m²
-2.
-in einem nicht zentral gelegenen Hauptort
-oder in einem Dorf
-400 Franken/20m²
-3.
-in einer Ortschaft mit unter 1'000
-Einwohnern
-280 Franken/20m²
-4.
-ausserorts
-220 Franken/20m²
-bestehender Unterstand:
-1.
-in einem Hauptort, Stadtzentrum oder Tourismusort
-620 Franken/20m²
-2.
-in einem nicht zentral gelegenen Hauptort
-oder in einem Dorf
-380 Franken/20m²
-3.
-in einer Ortschaft mit unter 1'000
-Einwohnern
-260 Franken/20m²
-4.
-ausserorts
-140 Franken/20m²
+- a) Standplatz/Grundfläche für Masten, Pylonen, Werbetafeln/-säulen oder Antennen bis 1m² (Gesamtfläche des Bauwerksgrundrisses)
+- b) gesteuerte Bohrung, Brunnen (mit oder ohne Festbaute auf Boden)
 
-Der Betrag der jährlichen Gebühren bei Sondernutzung am oder auf dem
-Genfersee und seiner Ufer bestimmt sich wie folgt:
-3
+<sup>3</sup> Die Behörde kann auch einen Pauschalbetrag festlegen, welcher aus der in Artikel 3 des vorliegenden Reglements genannten jährlichen Gebühr, multipliziert mit der Laufzeit der Bewilligung oder Konzession, errechnet wird. Diese Gebührenpauschale liegt somit zwischen 100 Franken mal die Laufzeit der Bewilligung oder Konzession und 50'000 Franken mal die Laufzeit der Bewilligung oder Konzession.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
+###### Art. 6 Modalitäten
 
-4
+<sup>1</sup> Die jährliche Gebühr wird ab dem ersten Tag des Monats fällig, an dem der Sondergebrauch des öffentlichen Eigentums auf kantonalen Verkehrswegen, an der Rhone und am Genfersee bewilligt wurde.
 
-Flächen auf Uferaufschüttungen am Genfersee
-5 Franken/m²
-Nutzung offener Wasserflächen (auf dem Genfersee)
-1 Franken/m²
-am Genfersee liegende oder an diesen anstossende Pontons, Treppen oder Hafenplätze
-8 Franken/m²
-Nutzung der Uferzone am Genfersee
-2 Franken/Lfm
-Schiene auf Boden oder auf Stützen
-8 Franken/Lfm
-am Genfersee anliegende oder anstossende
-Bauten und Anlagen
-20 Franken/Lfm
-Bojen (Ankerklotze auf der offenen Wasserfläche
-des Genfersees)
-300 Franken/Stk.
-Kühlanlagen, Wärmepumpen oder andere technische Anlagen
-0.50 Franken/l pro Min.
-verschiedene Leitungen (Strom, TV, etc.) von 0
-bis 1'000Lfm
-0.20 Franken/Lfm
-verschiedene Leitungen (Strom, TV, etc.) ab
-1'000Lfm
-Franken/Lfm
+<sup>2</sup> Im Falle einer Änderung am Sondergebrauch, insbesondere infolge Übertragung, Teilung oder Zusammenlegung von Parzellen, wird eine neue jährliche Gebühr aufgrund der aktualisierten Lage berechnet.
 
-725.109
-Art. 4
+<sup>3</sup> Die jährliche Gebühr ist pro rata temporis und bis zur Bestätigung der Wiederherstellung des ursprünglichen Zustands nach Beendigung des Sondergebrauchs zu entrichten.
 
-Einmalige Gebühren
+# T1 Übergangsbestimmung
 
-Für die nachstehend aufgeführten Nutzungen des öffentlichen Eigentums
-wird die Gebühr einmalig erhoben und gilt für die Dauer von 25 Jahren. Sie
-bestimmt sich wie folgt:
-1
+###### Art. T1-1
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
+<sup>1</sup> Alle vor dem Inkrafttreten dieses Reglements erlassenen Verfügungen über Gebühren für den Gebrauch von kantonalem öffentlichem Eigentum, ebenso wie alle diesbezüglich erlassenen Legalisierungsverfügungen, behalten für ihre gesamte Gültigkeitsdauer, oder bis zum Inkrafttreten einer neuen Verfügung, ihre Gültigkeit.
 
-fest installierte Informationstafeln von über 5m²
-fest installierte Informationstafeln von unter 5m²
-Standplatz für gedeckte Entsorgungsstelle bis
-8m², ausserorts
-Standplatz für gedeckte Entsorgungsstelle bis
-8m², innerorts
-Standplatz für Briefkastenanlage bis 6m²
-Standplatz für Molok (öffentlich)
-Standplatz für Molok (privat)
-Standplatz für Anlagen des Fernmeldewesens/
-technische Anlagen bis zu 6m², ausserorts
-Standplatz für Anlagen des Fernmeldewesens/
-technische Anlagen bis zu 6m², innerorts
-Masten
+CSW RO/AGS 2025-126
 
-500 Franken
-300 Franken
-300 Franken
-600 Franken
-200 Franken
-200 Franken
-300 Franken
-200 Franken
-400 Franken
-100 Franken
+# Änderungstabelle - Nach Beschluss
 
-Die Behörde kann auch einen Pauschalbetrag festlegen, welcher aus der
-in Artikel 3 des vorliegenden Reglements genannten jährlichen Gebühr, multipliziert mit der Laufzeit der Bewilligung oder Konzession, errechnet wird.
-Diese Gebührenpauschale liegt somit zwischen 100 Franken mal die Laufzeit der Bewilligung oder Konzession und 50'000 Franken mal die Laufzeit
-der Bewilligung oder Konzession.
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 10.12.2025 | 01.01.2026 | Erlass | Erstfassung | RO/AGS 2025-126 |
 
-T1 Übergangsbestimmung
-Art. T1-1
-Das vorliegende Reglement gilt für alle Gesuche für eine künftige Nutzung
-oder für die Legalisierung einer bestehenden Nutzung des öffentlichen
-Eigentums des Kantons, die ab dessen Inkrafttreten eingereicht werden.
-1
+# Änderungstabelle - Nach Artikel
 
-5
-
-725.109
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-05.04.2017
-
-6
-
-Inkrafttreten
-14.04.2017
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 15/2017
-
-725.109
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-05.04.2017
-
-Inkrafttreten
-14.04.2017
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 15/2017
-
-7
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 10.12.2025 | 01.01.2026 | Erstfassung | RO/AGS 2025-126 |
