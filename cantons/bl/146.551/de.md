@@ -1,19 +1,21 @@
 ---
 jurisdiction: "BL"
 number: "146.551"
-title: "Verordnung über die Gebühren der Hauptabteilung Berufsbildung und Berufsberatung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH)"
+title: "Verordnung über die Gebühren der Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen"
 lang: "de"
-version: "2020-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/146.551/versions/2686/show_as_json"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/146.551/versions/4397/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3090"
 format: "lexwork"
 ---
 
 146.551
 
-Verordnung<br>über die Gebühren der Hauptabteilung Berufsbildung und Berufsberatung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) \*
+Verordnung<br>über die Gebühren der Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen \*
 
-Vom 09.03.2010 (Stand 01.07.2020)
+(Gebührenverordnung BMH)
+
+Vom 09.03.2010 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -23,7 +25,7 @@ beschliesst:
 
 ###### § 1 Grundsatz
 
-<sup>1</sup> Die Hauptabteilung Berufsbildung und Berufsberatung (Hauptabteilung) der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) kann Gebühren erheben. \*
+<sup>1</sup> Die Hauptabteilung Berufsbildung der Dienststelle Berufsbildung, Mittelschulen und Hochschulen (BMH) kann Gebühren erheben. \*
 
 ###### § 2 Kursgebühren
 
@@ -84,6 +86,8 @@ GS 37.0035
 | 10.04.2018 | 01.07.2018 | § 5 Abs. 1 | geändert | GS 2018.026 |
 | 10.04.2018 | 01.07.2018 | § 6 Abs. 1 | geändert | GS 2018.026 |
 | 16.06.2020 | 01.07.2020 | § 3 Abs. 1, Bst. c. | aufgehoben | GS 2020.059 |
+| 18.12.2025 | 01.01.2026 | Erlasstitel | geändert | 2026.002 |
+| 18.12.2025 | 01.01.2026 | § 1 Abs. 1 | geändert | 2026.002 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -91,8 +95,10 @@ GS 37.0035
 |---|---|---|---|---|
 | Erlass | 09.03.2010 | 01.04.2010 | Erstfassung | GS 37.0035 |
 | Erlasstitel | 10.04.2018 | 01.07.2018 | geändert | GS 2018.026 |
+| Erlasstitel | 18.12.2025 | 01.01.2026 | geändert | 2026.002 |
 | Ingress | 10.04.2018 | 01.07.2018 | geändert | GS 2018.026 |
 | § 1 Abs. 1 | 10.04.2018 | 01.07.2018 | geändert | GS 2018.026 |
+| § 1 Abs. 1 | 18.12.2025 | 01.01.2026 | geändert | 2026.002 |
 | § 2 Abs. 1 | 10.04.2018 | 01.07.2018 | geändert | GS 2018.026 |
 | § 3 Abs. 1 | 10.04.2018 | 01.07.2018 | geändert | GS 2018.026 |
 | § 3 Abs. 1, Bst. c. | 16.06.2020 | 01.07.2020 | aufgehoben | GS 2020.059 |
