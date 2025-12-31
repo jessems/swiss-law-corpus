@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.1"
 title: "Gesetz über die Pädagogische Hochschule Wallis"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/419.1/versions/2729/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/419.1/versions/3374/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19047"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Pädagogische Hochschule Wallis \*
 
 (GPH)
 
-vom 04.10.1996 (Stand 01.01.2021)
+vom 04.10.1996 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -41,13 +41,15 @@ verordnet:
 
 <sup>2</sup> Sie kann mit anderen Ausbildungsstätten innerhalb oder ausserhalb des Kantons in einem Verbundsystem organisiert werden.
 
+<sup>3</sup> Die Bestimmungen des Gesetzes über die Förderung von Hochschulen und Forschung (FHFG) betreffend die Aufsicht, den Schutz der Titel und den Schutz vor Diskriminierung und Betrug bleiben vorbehalten. \*
+
 ###### Art. 3 Juristisches Statut und Lokalisierung \*
 
 <sup>1</sup> Die PH-VS ist eine autonome Bildungsinstitution des öffentlichen Rechts mit eigener Rechtspersönlichkeit. \*
 
 <sup>2</sup> Die PH-VS ist eine Institution des tertiären Bereichs für die pädagogische Berufsausbildung. \*
 
-<sup>3</sup> Die Unterrichtsstandorte der PH-VS sind im Gesetz zur Standortbestimmung und Beteiligung der Standortgemeinden für die kantonalen Schulen der tertiären Stufe festgelegt. \*
+<sup>3</sup> Die Unterrichtsstandorte der PH-VS sind im Gesetz zur Standortbestimmung der kantonalen Bildungs- und Forschungsinstitutionen der Tertiärstufe und über den Beitrag der Standortgemeinden festgelegt. \*
 
 ###### Art. 4 Aufträge der Schule
 
@@ -760,6 +762,8 @@ CSW RO/AGS 1997 f 52, 339 | d 54, 347
 | 17.11.2017 | 01.01.2021 | Art. 39 Abs. 2 | aufgehoben | RO/AGS 2020-091, 2020-092 |
 | 17.11.2017 | 01.01.2021 | Art. 39 Abs. 3 | aufgehoben | RO/AGS 2020-091, 2020-092 |
 | 17.11.2017 | 01.01.2021 | Art. 39a | eingefügt | RO/AGS 2020-091, 2020-092 |
+| 15.05.2024 | 01.01.2026 | Art. 2 Abs. 3 | eingefügt | RO/AGS 2024-107 |
+| 15.05.2024 | 01.01.2026 | Art. 3 Abs. 3 | geändert | RO/AGS 2024-107 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -775,10 +779,12 @@ CSW RO/AGS 1997 f 52, 339 | d 54, 347
 | Art. 2 Abs. 1 | 09.11.2006 | 01.09.2006 | geändert | BO/Abl. 50/2006, 20/2007 |
 | Art. 2 Abs. 1 | 17.11.2017 | 01.01.2021 | geändert | RO/AGS 2020-091, 2020-092 |
 | Art. 2 Abs. 1<sup>bis</sup> | 17.11.2017 | 01.01.2021 | eingefügt | RO/AGS 2020-091, 2020-092 |
+| Art. 2 Abs. 3 | 15.05.2024 | 01.01.2026 | eingefügt | RO/AGS 2024-107 |
 | Art. 3 | 17.11.2017 | 01.01.2021 | Titel geändert | RO/AGS 2020-091, 2020-092 |
 | Art. 3 Abs. 1 | 17.11.2017 | 01.01.2021 | geändert | RO/AGS 2020-091, 2020-092 |
 | Art. 3 Abs. 2 | 17.11.2017 | 01.01.2021 | eingefügt | RO/AGS 2020-091, 2020-092 |
 | Art. 3 Abs. 3 | 17.11.2017 | 01.01.2021 | eingefügt | RO/AGS 2020-091, 2020-092 |
+| Art. 3 Abs. 3 | 15.05.2024 | 01.01.2026 | geändert | RO/AGS 2024-107 |
 | Art. 4 Abs. 1 | 09.11.2006 | 01.09.2006 | geändert | BO/Abl. 50/2006, 20/2007 |
 | Art. 4 Abs. 1 | 17.11.2017 | 01.01.2021 | geändert | RO/AGS 2020-091, 2020-092 |
 | Art. 4 Abs. 2 | 17.11.2017 | 01.01.2021 | geändert | RO/AGS 2020-091, 2020-092 |
