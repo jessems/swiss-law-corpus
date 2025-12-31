@@ -4,8 +4,8 @@ sr: "412.101.221.58"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/102"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> février 2011 sur la formation professionnelle initiale de techniscéniste avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/102/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2011-102-20240401-fr-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/102/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-102-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de techniscéniste <br>avec certificat fédéral de capacité (CFC)[^1]*
 
-du 1<sup>er</sup> février 2011 (État le 1<sup>er</sup> avril 2024)
+du 1<sup>er</sup> février 2011 (État le 1<sup>er</sup> janvier 2026)
 
 | 66500 | Techniscéniste CFC Veranstaltungsfachfrau EFZ/ Veranstaltungsfachmann EFZ Operatrice di palcoscenico AFC/ Operatore di palcoscenico AFC |
 |---|---|
@@ -187,11 +187,11 @@ Le plan de formation:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^16].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^16] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^17].
 
-# Section 6 Exigences posées aux formateurs et nombre maximal <br>de personnes en formation dans l’entreprise[^17]
+# Section 6 Exigences posées aux formateurs et nombre maximal <br>de personnes en formation dans l’entreprise[^18]
 
-###### Art. 10[^18] Exigences posées aux formateurs
+###### Art. 10[^19] Exigences posées aux formateurs
 
 Les personnes ci-après remplissent les exigences posées aux formateurs:
 
@@ -200,7 +200,7 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:
 - c. les titulaires d’un titre correspondant de la formation professionnelle supérieure;
 - d. les titulaires d’un diplôme correspondant d’une haute école justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
 
-###### Art. 11[^19] Nombre maximal de personnes en formation
+###### Art. 11[^20] Nombre maximal de personnes en formation
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -212,15 +212,15 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation, rapport de formation et dossiers des prestations[^20]
+# Section 7 Dossier de formation, rapport de formation et dossiers des prestations[^21]
 
-###### Art. 12[^21] Dossier de formation
+###### Art. 12[^22] Dossier de formation
 
 <sup>1</sup> Pendant la formation à la pratique professionnelle, la personne en formation tient un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
 
 <sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation et en discute avec la personne en formation.
 
-###### Art. 12a[^22] Rapport de formation
+###### Art. 12a[^23] Rapport de formation
 
 <sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
@@ -230,11 +230,11 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:
 
 <sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 13 Dossier des prestations fournies durant la formation scolaire et durant la formation initiale en école[^23]
+###### Art. 13 Dossier des prestations fournies durant la formation scolaire et durant la formation initiale en école[^24]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
-###### Art. 14 Dossier des prestations fournies durant les cours interentreprises[^24]
+###### Art. 14 Dossier des prestations fournies durant les cours interentreprises[^25]
 
 <sup>1</sup> Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme de contrôles de compétence effectués selon les dispositions du plan de formation.
 
@@ -252,7 +252,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
   dans un autre cadre que celui d’une filière de formation réglementée et qui:
   - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
   - 2. a effectué 3 ans au minimum de cette expérience professionnelle dans le domaine d’activité des techniscénistes CFC,
-  - 3.[^25] démontre qu’elle satisfait aux exigences des procédures de qualification.
+  - 3.[^26] démontre qu’elle satisfait aux exigences des procédures de qualification.
 
 ###### Art. 16 Objet des procédures de qualification
 
@@ -266,7 +266,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 8 heures ou sous la forme d’un travail pratique individuel (TPI) d’une durée de 16 à 40 heures. L’autorité cantonale compétente décide, d’entente avec l’organisation du monde du travail compétente, de la forme de l’examen. Le domaine de qualification «travail pratique» est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation, la littérature spécialisée et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 3 à 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure une demi-heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^26].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^27] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^28].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -295,7 +295,7 @@ La note d’expérience correspond à la moyenne, arrondie à la première déci
 - a. l’enseignement des connaissances professionnelles;
 - b. les cours interentreprises.
 
-<sup>4</sup> La note de l’enseignement des connaissances professionnelles correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes semestrielles.[^27]
+<sup>4</sup> La note de l’enseignement des connaissances professionnelles correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes semestrielles.[^29]
 
 <sup>5</sup> La note des cours interentreprises correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes des contrôles de compétence.
 
@@ -336,7 +336,7 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 
 # Section 10 Commission suisse pour le développement professionnel et la qualité
 
-###### Art. 22[^28]
+###### Art. 22[^30]
 
 <sup>1</sup>
 
@@ -366,7 +366,7 @@ Elle est notamment chargée des tâches suivantes:
 
 # Section 11 Dispositions finales
 
-###### Art. 22a[^29] Dispositions transitoires relatives à la modification du 16 novembre 2020 et première application de dispositions particulières modifiées
+###### Art. 22a[^31] Dispositions transitoires relatives à la modification du 16 novembre 2020 et première application de dispositions particulières modifiées
 
 <sup>1</sup> Les personnes qui ont commencé leur formation de techniscéniste CFC avant l’entrée en vigueur de la modification du 16 novembre 2020 l’achèvent selon l’ancien droit, mais au plus tard le 31 décembre 2026.
 
@@ -393,17 +393,19 @@ Elle est notamment chargée des tâches suivantes:
 [^13]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
 [^15]: Le plan de formation du 1er février 2011 (état 1er janvier 2021) est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^16]: RS 412.101.241
-[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^16]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^17]: RS 412.101.241
 [^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
 [^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
 [^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
 [^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
-[^22]: Introduit par le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
-[^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^23]: Introduit par le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
 [^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
 [^25]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
-[^26]: RS 412.101.241
-[^27]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
-[^28]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
-[^29]: Introduit par le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^27]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^28]: RS 412.101.241
+[^29]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^30]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
+[^31]: Introduit par le ch. I de l’O du SEFRI du 16 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5211).
