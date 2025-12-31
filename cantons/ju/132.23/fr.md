@@ -3,41 +3,44 @@ jurisdiction: "JU"
 number: "132.23"
 title: "Arrêté portant fixation des armoiries des districts"
 lang: "fr"
-version: "1978-12-06"
-source: "https://www.lexfind.ch/tolv/49293/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258156/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9302"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-132.23
+Arrêté portant fixation des armoiries des districts
 
-Arrêté
-portant fixation des armoiries des districts1)
-du 6 décembre 1978
+du 6 mai 2025
 
-L'Assemblée constituante de la République et Canton du Jura,
-vu l'article 3 des dispositions finales et transitoires de la Constitution
-cantonale,
+Le Gouvernement de la République et Canton du Jura,
+
+vu l’article 90, alinéa 2, de la Constitution cantonale[^1],
+
 arrête :
-Article unique Les armoiries des districts de la République et Canton
-du Jura sont fixées ainsi qu'il suit :
-Delémont : De gueules à la crosse épiscopale de Bâle d'argent sur un
-mont de six coupeaux du même.
-Franches-Montagnes : D'or à un miroir d'argent bordé de sable posé sur
-un mont de six coupeaux de gueules.
-Porrentruy : De gueules à la fasce d'argent chargée d'un basilic à
-enquerre d'or, tenant en son bec et entre ses pattes une crosse d'évêque
-brochant d'or.
-Delémont, le 6 décembre 1978
 
-AU NOM DE L'ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le secrétaire général : Joseph Boinay
+###### Article premier
 
-1)
+Les armoiries des districts de la République et Canton du Jura sont fixées ainsi qu’il suit :
 
-Arrêté du Conseil-exécutif du 31 octobre 1944 portant fixation des armoiries des
-districts (RSB 105.33)
+Delémont : De gueules à la crosse épiscopale de Bâle d'argent sur un mont de six coupeaux du même.
 
-1
+Franches-Montagnes : D'or à un miroir d'argent bordé de sable posé sur un mont de six coupeaux de gueules.
+
+Porrentruy : De gueules à la fasce d'argent chargée d'un basilic à enquerre d'or, tenant en son bec et entre ses pattes une crosse d'évêque brochant d'or.
+
+Moutier : De gueules au moûtier d’argent flanqué de deux tours du même, le tout maçonné de sable.
+
+###### Art. 2
+
+L’arrêté du 6 décembre 1978 portant fixation des armoiries des districts est abrogé.
+
+###### Art. 3
+
+Le présent arrêté entre en vigueur le 1er janvier 2026.
+
+Delémont, le 6 mai 2025
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Martial Courtet Le chancelier : Jean-Baptiste Maître
+
+[^1]: RSJU 101
