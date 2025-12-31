@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.22"
 title: "Gesetz über die Pensionskasse AR"
 lang: "de"
-version: "2018-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.22/versions/1223/show_as_json"
+version: "2026-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.22/versions/1644/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2683"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Pensionskasse AR
 
 (PKG)
 
-vom 10.06.2013 (Stand 01.06.2018)
+vom 10.06.2013 (Stand 01.01.2026)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -45,13 +45,19 @@ beschliesst:
 
 ###### Art. 4 Versicherungssystem
 
-<sup>1</sup> Das Versicherungssystem der Pensionskasse AR ist das Beitragsprimat. Es gilt der Grundsatz der Vollkapitalisierung.
+<sup>1</sup> Die Pensionskasse AR wird nach dem Grundsatz der Vollkapitalisierung geführt. \*
+
+<sup>2</sup> Sie erbringt Altersleistungen auf der Grundlage des Sparguthabens (Beitragsprimat). \*
+
+<sup>3</sup> Sie erbringt Leistungen bei Invalidität und Tod vor der Pensionierung auf der Grundlage des versicherten Lohns (Leistungsprimat). \*
+
+<sup>4</sup> Für Versicherte, die von Gesetzes wegen der Pensionskasse AR angeschlossen sind, gilt die Standardversicherung. In Anschlussverträgen können davon abweichende Versicherungen angeboten werden. \*
 
 # (2.) II. Finanzierung
 
-###### Art. 5 Beitragspläne
+###### Art. 5 Beitragsplan der Standardversicherung \*
 
-<sup>1</sup> Die Standardversicherung beruht auf einem Beitragsplan mit paritätisch finanzierten Spar- und Risikobeiträgen. Die Pensionskasse AR kann Versicherungen mit anderen Beitragsplänen anbieten.
+<sup>1</sup> Die Standardversicherung beruht auf einem Beitragsplan, der gesamthaft zu 44 % mit Beiträgen der Versicherten und zu 56 % mit Beiträgen der Arbeitgeber finanziert wird. \*
 
 ###### Art. 6 Bemessungsgrundlagen
 
@@ -67,32 +73,55 @@ beschliesst:
 
 <sup>1</sup> Die Jahresbeiträge setzen sich aus den Spar-, Risiko- und Verwaltungskostenbeiträgen zusammen.
 
-<sup>2</sup> Die Sparbeiträge im Standardbeitragsplan in Prozent des versicherten Jahreslohnes betragen:
+<sup>2–3</sup> … \*
 
-| Alter | Versicherte und Arbeitgeber |
-|---|---|
-| 18 - 24 | je 0 - 6 % |
-| 25 - 27 | je 6.0 - 8.0 % |
-| 28 - 32 | je 6.0 - 8.5 % |
-| 33 - 37 | je 6.5 - 9.0 % |
-| 38 - 42 | je 7.0 - 9.5 % |
-| 43 - 47 | je 7.5 - 10.5 % |
-| 48 - 52 | je 8.5 - 11.5 % |
-| 53 - 57 | je 9.5 - 12.5 % |
-| 58 - 65 | je 10.5 - 13.5 % |
-| 66 - 70 | je 8.0 - 11.0 % |
+<sup>4</sup> Die Verwaltungskommission legt die Jahresbeiträge im Rahmen der gesetzlichen Vorgaben im Vorsorgereglement fest. Neufestlegungen können nur auf den Beginn eines Jahres erfolgen und sind spätestens sechs Monate bevor sie wirksam werden zu veröffentlichen. \*
 
-<sup>3</sup> Der einheitliche Risikobeitrag im Standardbeitragsplan beträgt maximal je 2 % für die Versicherten und für die Arbeitgeber.
+<sup>5</sup> … \*
 
-<sup>4</sup> Die Verwaltungskommission legt die Beiträge innerhalb des Rahmens gemäss Abs. 2 und Abs. 3 im Vorsorgereglement fest. Neufestlegungen können nur auf den Beginn eines Jahres erfolgen und sind spätestens sechs Monate bevor sie wirksam werden zu veröffentlichen.
+###### Art. 7a \* Sparbeiträge
 
-<sup>5</sup> Der Verwaltungskostenbeitrag wird von der Verwaltungskommission auf der Grundlage der letzten Verwaltungskostenrechnung und aufgrund des Budgets für das Erhebungsjahr festgelegt. Er wird von den Arbeitgebern getragen und beträgt maximal 0.5 % aller versicherten Besoldungen.
+<sup>1</sup> Die Sparbeiträge dienen der Äufnung des Sparguthabens.
+
+<sup>2</sup> In der Standardversicherung betragen die Sparbeiträge in Prozent des versicherten Jahreslohnes:
+
+| Alter | Versicherte | Arbeitgeber |
+|---|---|---|
+| 18 - 19 | 2.8 - 5.2 % | 4.2 - 7.8 % |
+| 20 - 24 | 3.8 - 6.2 % | 5.7 - 9.3 % |
+| 25 - 29 | 4.8 - 7.2 % | 7.2 - 10.8 % |
+| 30 - 34 | 5.8 - 8.2 % | 8.7 - 12.3 % |
+| 35 - 39 | 6.8 - 9.2 % | 10.2 - 13.8 % |
+| 40 - 44 | 7.6 - 10.0 % | 11.4 - 15.0 % |
+| 45 - 49 | 8.6 - 10.6 % | 12.9 - 15.9 % |
+| 50 - 54 | 9.2 - 11.2 % | 13.8 - 16.8 % |
+| 55 - 59 | 9.8 - 11.8 % | 14.7 - 17.7 % |
+| 60 - 65 | 10.4 -12.4 % | 15.6 - 18.6 % |
+| 66 - 70 | 5.6 - 8.8 % | 8.4 - 13.2 % |
+
+###### Art. 7b \* Risikobeiträge
+
+<sup>1</sup> Die Risikobeiträge dienen zur Finanzierung der Leistungen bei Invalidität und Tod. Sie können einen Anteil zur Finanzierung eines höheren Umwandlungssatzes enthalten.
+
+<sup>2</sup> In der Standardversicherung beträgt der Risikobeitrag für Versicherte und Arbeitgeber gesamthaft maximal 4 % des versicherten Jahreslohnes.
+
+###### Art. 7c \* Verwaltungskostenbeitrag
+
+<sup>1</sup> Die Pensionskasse AR erhebt einen angemessenen Beitrag zur Deckung der Verwaltungskosten.
+
+<sup>2</sup> Die Höhe des Beitrags wird auf der Grundlage der Verwaltungskosten der letzten Betriebsrechnung und unter Berücksichtigung des Voranschlags des Erhebungsjahrs festgelegt.
 
 ###### Art. 8 Sanierung
 
 <sup>1</sup> Im Sanierungsfall kann die Pensionskasse AR aufgrund eines Sanierungskonzeptes des Experten für berufliche Vorsorge einen befristeten Sanierungsbeitrag festlegen und erheben. Die Arbeitgeber tragen mindestens 50 % der gesamten Sanierungsmassnahmen, unter Einbezug einer allfälligen Minder- bzw. Nichtverzinsung der Sparguthaben der Versicherten.
 
 <sup>2</sup> Das Sanierungskonzept ist den Arbeitgebern und den Versicherten mindestens sechs Monate vor der erstmaligen Erhebung der Sanierungsbeiträge zur Kenntnis zu bringen.
+
+###### Art. 8a \* Anpassungen an neues Bundesrecht
+
+<sup>1</sup> Ändern sich die bundesrechtlichen Grundlagen für die Beitragsbemessung, so ergreift die Verwaltungskommission angemessene Massnahmen, um unmittelbare Härten für die Versicherten oder die Arbeitgeber zu vermeiden oder abzuschwächen.
+
+<sup>2</sup> Die Verwaltungskommission kann zu diesem Zweck insbesondere vom Koordinationsabzug gemäss Art. 6 Abs. 2 und vom Beitragsrahmen gemäss Art. 7a Abs. 2 abweichen.
 
 # (3.) III. Leistungen
 
@@ -128,7 +157,7 @@ beschliesst:
 
 ###### Art. 13 Wahlkreise, Wahlreglement und Amtsdauer
 
-<sup>1</sup> Die Verwaltungskommission teilt die Versicherten in vier oder fünf Wahlkreise ein. Dabei achtet sie auf eine möglichst ausgewogene Aufteilung der Versicherten auf die Wahlkreise.
+<sup>1</sup> Für die Wahl der Arbeitgebervertreter und Arbeitnehmervertreter teilt die Verwaltungskommission die Versicherten in Wahlkreise ein. Dabei achtet sie auf eine möglichst ausgewogene Aufteilung der Versicherten auf die Wahlkreise. \*
 
 <sup>2</sup> Im Wahlreglement legt sie die Modalitäten für die Wahl der Arbeitnehmervertreter und der Arbeitgebervertreter in den einzelnen Wahlkreisen fest.
 
@@ -148,7 +177,7 @@ beschliesst:
 
 <sup>1</sup> Der Kantonsrat nimmt im Rahmen seiner Oberaufsicht den Jahresbericht und die Jahresrechnung jährlich zur Kenntnis.
 
-# (5.) V. Übergangsbestimmung
+# (5.) V. Übergangsbestimmungen \*
 
 ###### Art. 17 Teuerungszulagen
 
@@ -157,6 +186,12 @@ beschliesst:
 ###### Art. 17a \* Einmalige Arbeitgebereinlage
 
 <sup>1</sup> Die angeschlossenen Arbeitgeber leisten per 1. Januar 2018 eine einmalige Einlage zur Minderung von Leistungseinbussen bei künftigen Altersrenten. Die Einlage beträgt maximal 15‘000 Franken pro versicherte Person.
+
+###### Art. 17b \* Teilrevision vom 28. März 2025
+
+<sup>1</sup> Die Verwaltungskommission passt die Finanzierung der Standardversicherung schrittweise an den neuen Beitragsplan an.
+
+<sup>2</sup> Für die Erreichung des Finanzierungsverhältnisses nach Art. 5 gilt eine Umsetzungsfrist von zwei Jahren ab Inkrafttreten der Teilrevision.
 
 # (6.) VI. Schlussbestimmungen
 
@@ -178,13 +213,47 @@ Lf. Nr. / Abl. 1246 / 2013, S. 697
 |---|---|---|---|---|
 | 10.06.2013 | 01.01.2014 | Erlass | Erstfassung | 1246 / 2013, S. 697 |
 | 19.02.2018 | 01.06.2018 | Art. 17a | eingefügt | 1355 / 2018, S. 266 |
+| 24.03.2025 | 01.01.2026 | Art. 4 Abs. 1 | geändert | 1522 / 28.03.2025 |
+| 24.03.2025 | 01.01.2026 | Art. 4 Abs. 2 | eingefügt | 1522 / 28.03.2025 |
+| 24.03.2025 | 01.01.2026 | Art. 4 Abs. 3 | eingefügt | 1522 / 28.03.2025 |
+| 24.03.2025 | 01.01.2026 | Art. 4 Abs. 4 | eingefügt | 1522 / 28.03.2025 |
+| 24.03.2025 | 01.01.2026 | Art. 5 | Titel geändert | 1522 / 28.03.2025 |
+| 24.03.2025 | 01.01.2026 | Art. 5 Abs. 1 | geändert | 1522 / 28.03.2025 |
+| 24.03.2025 | 01.01.2026 | Art. 7 Abs. 2 | aufgehoben | 1522 / 28.03.2025 |
+| 24.03.2025 | 01.01.2026 | Art. 7 Abs. 3 | aufgehoben | 1522 / 28.03.2025 |
+| 24.03.2025 | 01.01.2026 | Art. 7 Abs. 4 | geändert | 1522 / 28.03.2025 |
+| 24.03.2025 | 01.01.2026 | Art. 7 Abs. 5 | aufgehoben | 1522 / 28.03.2025 |
+| 24.03.2025 | 01.01.2026 | Art. 7a | eingefügt | 1522 / 28.03.2025 |
+| 24.03.2025 | 01.01.2026 | Art. 7b | eingefügt | 1522 / 28.03.2025 |
+| 24.03.2025 | 01.01.2026 | Art. 7c | eingefügt | 1522 / 28.03.2025 |
+| 24.03.2025 | 01.01.2026 | Art. 8a | eingefügt | 1522 / 28.03.2025 |
+| 24.03.2025 | 01.01.2026 | Art. 13 Abs. 1 | geändert | 1522 / 28.03.2025 |
+| 24.03.2025 | 01.01.2026 | Titel 5. | geändert | 1522 / 28.03.2025 |
+| 24.03.2025 | 01.01.2026 | Art. 17b | eingefügt | 1522 / 28.03.2025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 10.06.2013 | 01.01.2014 | Erstfassung | 1246 / 2013, S. 697 |
+| Art. 4 Abs. 1 | 24.03.2025 | 01.01.2026 | geändert | 1522 / 28.03.2025 |
+| Art. 4 Abs. 2 | 24.03.2025 | 01.01.2026 | eingefügt | 1522 / 28.03.2025 |
+| Art. 4 Abs. 3 | 24.03.2025 | 01.01.2026 | eingefügt | 1522 / 28.03.2025 |
+| Art. 4 Abs. 4 | 24.03.2025 | 01.01.2026 | eingefügt | 1522 / 28.03.2025 |
+| Art. 5 | 24.03.2025 | 01.01.2026 | Titel geändert | 1522 / 28.03.2025 |
+| Art. 5 Abs. 1 | 24.03.2025 | 01.01.2026 | geändert | 1522 / 28.03.2025 |
+| Art. 7 Abs. 2 | 24.03.2025 | 01.01.2026 | aufgehoben | 1522 / 28.03.2025 |
+| Art. 7 Abs. 3 | 24.03.2025 | 01.01.2026 | aufgehoben | 1522 / 28.03.2025 |
+| Art. 7 Abs. 4 | 24.03.2025 | 01.01.2026 | geändert | 1522 / 28.03.2025 |
+| Art. 7 Abs. 5 | 24.03.2025 | 01.01.2026 | aufgehoben | 1522 / 28.03.2025 |
+| Art. 7a | 24.03.2025 | 01.01.2026 | eingefügt | 1522 / 28.03.2025 |
+| Art. 7b | 24.03.2025 | 01.01.2026 | eingefügt | 1522 / 28.03.2025 |
+| Art. 7c | 24.03.2025 | 01.01.2026 | eingefügt | 1522 / 28.03.2025 |
+| Art. 8a | 24.03.2025 | 01.01.2026 | eingefügt | 1522 / 28.03.2025 |
+| Art. 13 Abs. 1 | 24.03.2025 | 01.01.2026 | geändert | 1522 / 28.03.2025 |
+| Titel 5. | 24.03.2025 | 01.01.2026 | geändert | 1522 / 28.03.2025 |
 | Art. 17a | 19.02.2018 | 01.06.2018 | eingefügt | 1355 / 2018, S. 266 |
+| Art. 17b | 24.03.2025 | 01.01.2026 | eingefügt | 1522 / 28.03.2025 |
 
 [^1]: BVG (SR 831.40)
 [^2]: KV (bGS 111.1)
