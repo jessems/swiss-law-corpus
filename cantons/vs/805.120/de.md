@@ -3,620 +3,137 @@ jurisdiction: "VS"
 number: "805.120"
 title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
 lang: "de"
-version: "2025-04-01"
-source: "https://www.lexfind.ch/tolv/251821/de"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.120/versions/3589/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19719"
-format: "pdf"
+format: "lexwork"
 ---
 
 805.120
 
-Beschluss
-über die Festsetzung der fakturierbaren
-Kosten und der Restbeiträge der öffentlichen
-Hand für die Tages- oder
-Nachtpflegestrukturen
-vom 18.12.2024 (Stand 01.04.2025)
+Beschluss<br>über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen
+
+vom 21.01.2026 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
+
 eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
-eingesehen das Bundesgesetz über die Krankenversicherung vom 18. März
-1994 (KVG), insbesondere Artikel 25a;
-eingesehen der Verordnung des Eidgenössischen Departements des Innern
-über Leistungen in der obligatorischen Krankenpflegeversicherung vom 29.
-September 1995 (KLV);
-eingesehen das Gesetz über die Langzeitpflege vom 14. September 2011
-(GLP);
-eingesehen die Verordnung über die Planung und die Finanzierung der
-Langzeitpflege vom 15. Oktober 2014;
+
+eingesehen das Bundesgesetz über die Krankenversicherung vom 18. März 1994 (KVG), insbesondere Artikel 25a;
+
+eingesehen der Verordnung des Eidgenössischen Departements des Innern über Leistungen in der obligatorischen Krankenpflegeversicherung vom 29. September 1995 (KLV);
+
+eingesehen das Gesetz über die Langzeitpflege vom 14. September 2011 (GLP);
+
+eingesehen die Verordnung über die Planung und die Finanzierung der Langzeitpflege vom 15. Oktober 2014;
+
 auf Antrag des für die Gesundheit zuständigen Departements,
+
 beschliesst:
-Art. 1
 
-Allgemeine Bestimmungen
+###### Art. 1 Allgemeine Bestimmungen
 
-Der vorliegende Beschluss regelt für die Tages- oder Nachtpflegestrukturen:
-1
+<sup>1</sup> Der vorliegende Beschluss regelt für die Tages- oder Nachtpflegestrukturen:
 
-a)
+- a) die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21 Absatz 2 der Verordnung über die Planung und die Finanzierung der Langzeitpflege, und
+- b) die Restfinanzierung der öffentlichen Hand an den Pflegekosten der im Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4 der Verordnung über die Planung und die Finanzierung der Langzeitpflege.
 
-b)
+###### Art. 2 Fakturierbare Kosten 2026
 
-die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21
-Absatz 2 der Verordnung über die Planung und die Finanzierung der
-Langzeitpflege, und
-die Restfinanzierung der öffentlichen Hand an den Pflegekosten der im
-Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4 der
-Verordnung über die Planung und die Finanzierung der Langzeitpflege.
+<sup>1</sup> Für die die Tages- oder Nachtpflegestrukturen betragen die fakturierbaren Kosten für die Pflegeleistungen pro Tag:
 
-* Änderungstabellen am Schluss des Erlasses
+- a) bei einem Pflegebedarf bis 20 Minuten:
+- b) \* bei einem Pflegebedarf von 21 bis 40 Minuten:
+- c) \* bei einem Pflegebedarf von 41 bis 60 Minuten:
+- d) \* bei einem Pflegebedarf von 61 bis 80 Minuten:
+- e) \* bei einem Pflegebedarf von 81 bis 100 Minuten:
+- f) \* bei einem Pflegebedarf von 101 bis 120 Minuten:
+- g) \* bei einem Pflegebedarf von 121 bis 140 Minuten:
+- h) \* bei einem Pflegebedarf von 141 bis 160 Minuten:
+- i) \* bei einem Pflegebedarf von 161 bis 180 Minuten:
+- j) \* bei einem Pflegebedarf von 181 bis 200 Minuten:
+- k) \* bei einem Pflegebedarf von 201 bis 220 Minuten:
+- l) \* bei einem Pflegebedarf von mehr als 220 Minuten:
 
-1
+###### Art. 3 Restbeitrag 2026
 
-805.120
-Art. 2
+<sup>1</sup> Für die die Tages- oder Nachtpflegestrukturen betragen die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Tag:
 
-Fakturierbare Kosten 2025
+- a) bei einem Pflegebedarf bis 20 Minuten:
+- b) \* bei einem Pflegebedarf von 21 bis 40 Minuten:
+- c) \* bei einem Pflegebedarf von 41 bis 60 Minuten:
+- d) \* bei einem Pflegebedarf von 61 bis 80 Minuten:
+- e) \* bei einem Pflegebedarf von 81 bis 100 Minuten:
+- f) \* bei einem Pflegebedarf von 101 bis 120 Minuten:
+- g) \* bei einem Pflegebedarf von 121 bis 140 Minuten:
+- h) \* bei einem Pflegebedarf von 141 bis 160 Minuten:
+- i) \* bei einem Pflegebedarf von 161 bis 180 Minuten:
+- j) \* bei einem Pflegebedarf von 181 bis 200 Minuten:
+- k) \* bei einem Pflegebedarf von 201 bis 220 Minuten:
+- l) \* bei einem Pflegebedarf von mehr als 220 Minuten:
 
-Für die die Tages- oder Nachtpflegestrukturen betragen die fakturierbaren
-Kosten für die Pflegeleistungen pro Tag:
-1
+###### Art. 4 Kontrollen und Sanktionen
 
-a)
-b) *
-c) *
-d) *
-e) *
-f) *
-g) *
-h) *
-i) *
-j) *
-k) *
-l) *
+<sup>1</sup> Auf Antrag des für das Gesundheitswesen zuständigen Departements kürzt, suspendiert oder streicht der Staatsrat die Finanzierung von Krankenanstalten und -institutionen, wenn die durchgeführten Kontrollen Verstösse gegen die Gesetzgebung feststellen.
 
-bei einem Pflegebedarf bis 20 Minuten:
-bei einem Pflegebedarf von 21 bis 40 Minuten:
-bei einem Pflegebedarf von 41 bis 60 Minuten:
-bei einem Pflegebedarf von 61 bis 80 Minuten:
-bei einem Pflegebedarf von 81 bis 100 Minuten:
-bei einem Pflegebedarf von 101 bis 120 Minuten:
-bei einem Pflegebedarf von 121 bis 140 Minuten:
-bei einem Pflegebedarf von 141 bis 160 Minuten:
-bei einem Pflegebedarf von 161 bis 180 Minuten:
-bei einem Pflegebedarf von 181 bis 200 Minuten:
-bei einem Pflegebedarf von 201 bis 220 Minuten:
-bei einem Pflegebedarf von mehr als 220 Minuten:
+###### Art. 5 Schlussbestimmungen
 
-Art. 3
+<sup>1</sup> Das für die Gesundheit zuständigen Departements wird mit der Ausführung dieses Beschlusses beauftragt.
 
-Fr. 17,00
-Fr. 33,50
-Fr. 53,00
-Fr. 73,50
-Fr. 96,00
-Fr. 114,50
-Fr. 135,00
-Fr. 155,50
-Fr. 177,50
-Fr. 199,00
-Fr. 219,00
-Fr. 253,00
+CSW RO/AGS 2026-014
 
-Restbeitrag 2025
+# Änderungstabelle - Nach Beschluss
 
-Für die die Tages- oder Nachtpflegestrukturen betragen die Restbeiträge
-der öffentlichen Hand an den Pflegekosten pro Tag:
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 21.01.2026 | 01.01.2026 | Erlass | Erstfassung | RO/AGS 2026-014 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, b) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, c) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, d) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, e) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, f) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, g) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, h) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, i) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, j) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, k) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, l) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, b) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, c) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, d) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, e) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, f) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, g) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, h) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, i) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, j) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, k) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, l) | geändert | RO/AGS 2026-024 |
 
-a)
-b) *
-c) *
-d) *
-e) *
-f) *
-g) *
-h) *
-i) *
-j) *
-k) *
-l) *
+# Änderungstabelle - Nach Artikel
 
-2
-
-bei einem Pflegebedarf bis 20 Minuten:
-bei einem Pflegebedarf von 21 bis 40 Minuten:
-bei einem Pflegebedarf von 41 bis 60 Minuten:
-bei einem Pflegebedarf von 61 bis 80 Minuten:
-bei einem Pflegebedarf von 81 bis 100 Minuten:
-bei einem Pflegebedarf von 101 bis 120 Minuten:
-bei einem Pflegebedarf von 121 bis 140 Minuten:
-bei einem Pflegebedarf von 141 bis 160 Minuten:
-bei einem Pflegebedarf von 161 bis 180 Minuten:
-bei einem Pflegebedarf von 181 bis 200 Minuten:
-bei einem Pflegebedarf von 201 bis 220 Minuten:
-bei einem Pflegebedarf von mehr als 220 Minuten:
-
-Fr. 7,40
-Fr. 14,30
-Fr. 24,20
-Fr. 35,10
-Fr. 48,00
-Fr. 56,90
-Fr. 67,80
-Fr. 78,70
-Fr. 91,10
-Fr. 103,00
-Fr. 113,40
-Fr. 137,80
-
-805.120
-Art. 4
-
-Schlussbestimmungen
-
-Das für die Gesundheit zuständigen Departements wird mit der Ausführung
-dieses Beschlusses beauftragt.
-1
-
-3
-
-805.120
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-18.12.2024
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-26.02.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-16.04.2025
-
-4
-
-Inkrafttreten
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-01.04.2025
-
-Element
-Erlass
-Art. 2 Abs. 1, c)
-Art. 2 Abs. 1, d)
-Art. 2 Abs. 1, e)
-Art. 2 Abs. 1, f)
-Art. 2 Abs. 1, g)
-Art. 2 Abs. 1, h)
-Art. 2 Abs. 1, i)
-Art. 2 Abs. 1, j)
-Art. 2 Abs. 1, k)
-Art. 2 Abs. 1, l)
-Art. 3 Abs. 1, c)
-Art. 3 Abs. 1, d)
-Art. 3 Abs. 1, e)
-Art. 3 Abs. 1, f)
-Art. 3 Abs. 1, g)
-Art. 3 Abs. 1, h)
-Art. 3 Abs. 1, i)
-Art. 3 Abs. 1, j)
-Art. 3 Abs. 1, k)
-Art. 3 Abs. 1, l)
-Art. 2 Abs. 1, b)
-Art. 2 Abs. 1, c)
-Art. 2 Abs. 1, d)
-Art. 2 Abs. 1, e)
-Art. 2 Abs. 1, f)
-Art. 2 Abs. 1, g)
-Art. 2 Abs. 1, h)
-Art. 2 Abs. 1, i)
-Art. 2 Abs. 1, j)
-Art. 2 Abs. 1, k)
-Art. 2 Abs. 1, l)
-Art. 3 Abs. 1, b)
-Art. 3 Abs. 1, c)
-Art. 3 Abs. 1, d)
-Art. 3 Abs. 1, e)
-Art. 3 Abs. 1, f)
-Art. 3 Abs. 1, g)
-Art. 3 Abs. 1, h)
-Art. 3 Abs. 1, i)
-Art. 3 Abs. 1, j)
-Art. 3 Abs. 1, k)
-Art. 3 Abs. 1, l)
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Quelle Publikation
-RO/AGS 2024-145
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-042
-
-805.120
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 2 Abs. 1, b)
-Art. 2 Abs. 1, c)
-Art. 2 Abs. 1, c)
-Art. 2 Abs. 1, d)
-Art. 2 Abs. 1, d)
-Art. 2 Abs. 1, e)
-Art. 2 Abs. 1, e)
-Art. 2 Abs. 1, f)
-Art. 2 Abs. 1, f)
-Art. 2 Abs. 1, g)
-Art. 2 Abs. 1, g)
-Art. 2 Abs. 1, h)
-Art. 2 Abs. 1, h)
-Art. 2 Abs. 1, i)
-Art. 2 Abs. 1, i)
-Art. 2 Abs. 1, j)
-Art. 2 Abs. 1, j)
-Art. 2 Abs. 1, k)
-Art. 2 Abs. 1, k)
-Art. 2 Abs. 1, l)
-Art. 2 Abs. 1, l)
-Art. 3 Abs. 1, b)
-Art. 3 Abs. 1, c)
-Art. 3 Abs. 1, c)
-Art. 3 Abs. 1, d)
-Art. 3 Abs. 1, d)
-Art. 3 Abs. 1, e)
-Art. 3 Abs. 1, e)
-Art. 3 Abs. 1, f)
-Art. 3 Abs. 1, f)
-Art. 3 Abs. 1, g)
-Art. 3 Abs. 1, g)
-Art. 3 Abs. 1, h)
-Art. 3 Abs. 1, h)
-Art. 3 Abs. 1, i)
-Art. 3 Abs. 1, i)
-Art. 3 Abs. 1, j)
-Art. 3 Abs. 1, j)
-Art. 3 Abs. 1, k)
-Art. 3 Abs. 1, k)
-Art. 3 Abs. 1, l)
-Art. 3 Abs. 1, l)
-
-Beschluss
-18.12.2024
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-26.02.2025
-16.04.2025
-
-Inkrafttreten
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-01.01.2025
-01.04.2025
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Quelle Publikation
-RO/AGS 2024-145
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-RO/AGS 2025-025
-RO/AGS 2025-042
-
-5
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 21.01.2026 | 01.01.2026 | Erstfassung | RO/AGS 2026-014 |
+| Art. 2 Abs. 1, b) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, c) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, d) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, e) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, f) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, g) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, h) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, i) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, j) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, k) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, l) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, b) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, c) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, d) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, e) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, f) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, g) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, h) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, i) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, j) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, k) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, l) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
