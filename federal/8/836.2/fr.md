@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Loi fédérale du 24 mars 2006 sur les allocations familiales et les aides financières aux organisations familiales (Loi sur les allocations familiales, LAFam)"
 short: "LAFam"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-51-20250101-fr-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-51-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les allocations familiales et les aides financières allo
 
 (Loi sur les allocations familiales, LAFam)<sup>[^2]</sup>
 
-du 24 mars 2006 (État le 1<sup>er</sup> janvier 2025)
+du 24 mars 2006 (État le 1<sup>er</sup> janvier 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -198,24 +198,24 @@ Les caisses de compensation pour allocations familiales sont soumises à la surv
 - h. le statut et les tâches de la caisse cantonale;
 - i. la révision des caisses et le contrôle des employeurs;
 - j. le financement, notamment la clef éventuelle de répartition des cotisations entre employeurs et salariés;
-- k. la compensation éventuelle entre les caisses (surcompensation);
+- k.[^33] la compensation intégrale entre les caisses (surcompensation);
 - l. l’attribution éventuelle aux caisses de compensation pour allocations familiales d’autres tâches, en particulier le soutien aux militaires et la protection de la famille.
 
 ## Section 2 Personnes exerçant une activité lucrative agricole
 
 ###### Art. 18
 
-Les travailleurs agricoles et les agriculteurs indépendants ont droit aux allocations familiales aux conditions fixées dans la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture[^33].
+Les travailleurs agricoles et les agriculteurs indépendants ont droit aux allocations familiales aux conditions fixées dans la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture[^34].
 
 ## Section 3 Personnes sans activité lucrative
 
 ###### Art. 19 Droit aux allocations familiales
 
-<sup>1</sup> Les personnes obligatoirement assurées à l’AVS en tant que personnes sans activité lucrative sont considérées comme sans activité lucrative.[^34] Elles ont droit aux allocations familiales prévues aux art. 3 et 5. L’art. 7, al. 2, n’est pas applicable. Elles relèvent du canton dans lequel elles sont domiciliées.
+<sup>1</sup> Les personnes obligatoirement assurées à l’AVS en tant que personnes sans activité lucrative sont considérées comme sans activité lucrative.[^35] Elles ont droit aux allocations familiales prévues aux art. 3 et 5. L’art. 7, al. 2, n’est pas applicable. Elles relèvent du canton dans lequel elles sont domiciliées.
 
-<sup>1bis</sup> Les personnes qui sont obligatoirement assurées à l’AVS en tant que salariés ou en tant que personnes exerçant une activité lucrative indépendante et qui n’atteignent pas le revenu minimal visé à l’art. 13, al. 3, sont également considérées comme sans activité lucrative.[^35]
+<sup>1bis</sup> Les personnes qui sont obligatoirement assurées à l’AVS en tant que salariés ou en tant que personnes exerçant une activité lucrative indépendante et qui n’atteignent pas le revenu minimal visé à l’art. 13, al. 3, sont également considérées comme sans activité lucrative.[^36]
 
-<sup>1ter</sup> Les mères au chômage qui ont droit à l’allocation de maternité en vertu de la loi du 25 septembre 1952 sur les allocations pour perte de gain[^36] sont également considérées comme sans activité lucrative pendant la durée de leur droit à cette allocation. L’al. 2 n’est pas applicable.[^37]
+<sup>1ter</sup> Les mères au chômage qui ont droit à l’allocation de maternité en vertu de la loi du 25 septembre 1952 sur les allocations pour perte de gain[^37] sont également considérées comme sans activité lucrative pendant la durée de leur droit à cette allocation. L’al. 2 n’est pas applicable.[^38]
 
 <sup>2</sup> Le droit aux allocations familiales n’est accordé que si le revenu imposable est égal ou inférieur à une fois et demie le montant d’une rente de vieillesse complète maximale de l’AVS et qu’aucune prestation complémentaire de l’AVS/AI n’est perçue.
 
@@ -223,13 +223,13 @@ Les travailleurs agricoles et les agriculteurs indépendants ont droit aux alloc
 
 <sup>1</sup> Les allocations familiales versées aux personnes sans activité lucrative sont financées par les cantons.
 
-<sup>2</sup> Les cantons peuvent prévoir que ces personnes paient une contribution fixée en pour cent des cotisations dues à l’AVS, si celles-ci dépassent le minimum prévu par l’art. 10 LAVS[^38].
+<sup>2</sup> Les cantons peuvent prévoir que ces personnes paient une contribution fixée en pour cent des cotisations dues à l’AVS, si celles-ci dépassent le minimum prévu par l’art. 10 LAVS[^39].
 
 ###### Art. 21 Compétences des cantons
 
 Sous réserve et en complément de la présente loi, les cantons édictent les dispositions nécessaires sur l’octroi des allocations, l’organisation du régime et son financement.
 
-# Chapitre 3a[^39] Registre des allocations familiales
+# Chapitre 3a[^40] Registre des allocations familiales
 
 ###### Art. 21a But
 
@@ -239,7 +239,7 @@ La Centrale de compensation tient un registre des allocations familiales dans le
 - b. établir la transparence sur les allocations familiales versées;
 - c. soutenir les services cités à l’art. 21*c* dans l’exécution de la présente loi;
 - d. informer la Confédération et les cantons et fournir les données nécessaires aux analyses statistiques;
-- e.[^40] renseigner les services fédéraux et cantonaux en cas d’exercice d’un droit à prestations lorsqu’une loi fédérale prévoit un droit à l’information.
+- e.[^41] renseigner les services fédéraux et cantonaux en cas d’exercice d’un droit à prestations lorsqu’une loi fédérale prévoit un droit à l’information.
 
 ###### Art. 21b Accès aux données
 
@@ -247,13 +247,13 @@ La Centrale de compensation tient un registre des allocations familiales dans le
 
 <sup>2</sup> Le fait que des allocations familiales sont octroyées et le nom du service qui les verse sont des données accessibles au public. Les demandes d’informations doivent mentionner le numéro AVS et la date de naissance de l’enfant. Le Conseil fédéral peut toutefois, pour le bien de l’enfant, interdire l’accès à ces données.
 
-###### Art. 21c Obligation de communiquer[^41]
+###### Art. 21c Obligation de communiquer[^42]
 
 Les services ci-après communiquent sans délai à la Centrale de compensation les données nécessaires à la tenue du registre des allocations familiales:
 
 - a. les caisses de compensation pour allocations familiales au sens de l’art. 14;
-- b. les caisses de chômage au sens des art. 77 et 78 de la loi fédérale du 25 juin 1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité[^42];
-- c. les caisses de compensation AVS, pour l’exécution des tâches qui leur incombent en vertu de l’art. 13 de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture[^43] et de l’art. 60, al. 1, de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité[^44];
+- b. les caisses de chômage au sens des art. 77 et 78 de la loi fédérale du 25 juin 1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité[^43];
+- c. les caisses de compensation AVS, pour l’exécution des tâches qui leur incombent en vertu de l’art. 13 de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture[^44] et de l’art. 60, al. 1, de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité[^45];
 - d. les services cantonaux compétents pour l’exécution des allocations familiales destinées aux personnes sans activité lucrative.
 
 ###### Art. 21d Financement
@@ -269,15 +269,15 @@ Le Conseil fédéral édicte les dispositions d’exécution en collaboration av
 - c. les mesures organisationnelles et techniques garantissant la protection et la sécurité des données;
 - d. la durée de conservation des données.
 
-###### Art. 21e<sup>bis</sup>[^45] Accès des cantons aux données nécessaires à l’exécution de la réduction individuelle des primes
+###### Art. 21e<sup>bis</sup>[^46] Accès des cantons aux données nécessaires à l’exécution de la réduction individuelle des primes
 
-<sup>1</sup> Les services cantonaux compétents pour l’exécution de la réduction individuelle des primes selon l’art. 65, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^46] peuvent accéder aux données du registre des allocations familiales nécessaires à cette fin.
+<sup>1</sup> Les services cantonaux compétents pour l’exécution de la réduction individuelle des primes selon l’art. 65, al. 1, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^47] peuvent accéder aux données du registre des allocations familiales nécessaires à cette fin.
 
 <sup>2</sup> Ils s’annoncent auprès de l’Office fédéral des assurances sociales (OFAS) pour obtenir l’accès au registre.
 
 <sup>3</sup> Les coûts générés par l’accès des cantons aux données sont assumés par ceux-ci.
 
-# Chapitre 3b[^47] Aides financières allouées aux organisations familiales
+# Chapitre 3b[^48] Aides financières allouées aux organisations familiales
 
 ###### Art. 21f But et domaines d’encouragement
 
@@ -323,7 +323,7 @@ Les aides financières peuvent être octroyées à une organisation familiale ac
 
 ###### Art. 21i Procédure et taux plafond
 
-<sup>1</sup> Les demandes d’aides financières doivent être déposées auprès de l’OFAS.[^48]
+<sup>1</sup> Les demandes d’aides financières doivent être déposées auprès de l’OFAS.[^49]
 
 <sup>2</sup> Les aides financières sont allouées sur la base d’un contrat de droit public.
 
@@ -335,28 +335,28 @@ Les aides financières peuvent être octroyées à une organisation familiale ac
 
 ###### Art. 22 Particularités du contentieux
 
-En dérogation à l’art. 58, al. 1 et 2, LPGA[^49], les décisions prises par les caisses de compensation pour allocations familiales peuvent faire l’objet d’un recours devant le tribunal des assurances du canton dont le régime d’allocations familiales est appliqué.
+En dérogation à l’art. 58, al. 1 et 2, LPGA[^50], les décisions prises par les caisses de compensation pour allocations familiales peuvent faire l’objet d’un recours devant le tribunal des assurances du canton dont le régime d’allocations familiales est appliqué.
 
 ###### Art. 23 Dispositions pénales
 
-Les art. 87 à 91 LAVS[^50] s’appliquent aux personnes qui enfreignent les dispositions de la loi de l’une des manières qualifiées dans ces articles.
+Les art. 87 à 91 LAVS[^51] s’appliquent aux personnes qui enfreignent les dispositions de la loi de l’une des manières qualifiées dans ces articles.
 
 # Chapitre 5 Relation avec le droit européen
 
-###### Art. 24[^51]
+###### Art. 24[^52]
 
 <sup>1</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans la version qui lie la Suisse de l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^52] (accord sur la libre circulation des personnes) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou d’un ou de plusieurs États de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans la version qui lie la Suisse de l’annexe II, section A, de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^53] (accord sur la libre circulation des personnes) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
-- a. le règlement (CE) n<sup>o</sup> 883/2004[^53];
-- b. le règlement (CE) n<sup>o</sup> 987/2009[^54];
-- c. le règlement (CEE) n<sup>o</sup> 1408/71[^55];
-- d. le règlement (CEE) n<sup>o</sup> 574/72[^56].
+- a. le règlement (CE) n<sup>o</sup> 883/2004[^54];
+- b. le règlement (CE) n<sup>o</sup> 987/2009[^55];
+- c. le règlement (CEE) n<sup>o</sup> 1408/71[^56];
+- d. le règlement (CEE) n<sup>o</sup> 574/72[^57].
 
 <sup>2</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans la version qui lie la Suisse de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^57] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants suisses ou des ressortissants de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, les actes ci-après, dans la version qui lie la Suisse de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^58] (convention AELE) sont applicables aux prestations comprises dans le champ d’application de la présente loi:
 
 - a. le règlement (CE) n<sup>o</sup> 883/2004;
 - b. le règlement (CE) n<sup>o</sup> 987/2009;
@@ -371,18 +371,18 @@ Pour les personnes qui sont ou qui ont été soumises à la législation sur la 
 
 ###### Art. 25 Application de la législation sur l’AVS
 
-Sont applicables par analogie les dispositions de la législation sur l’AVS, y compris les dérogations à la LPGA[^58], concernant:[^59]
+Sont applicables par analogie les dispositions de la législation sur l’AVS, y compris les dérogations à la LPGA[^59], concernant:[^60]
 
-- a.[^60] les systèmes d’information (art. 49*a*, al. 1 et 2, 49*b* et 72*a*, al. 2, let. b, LAVS[^61]);
-- a<sup>bis</sup>.[^62] le traitement de données personnelles (art. 49*f* LAVS);
+- a.[^61] les systèmes d’information (art. 49*a*, al. 1 et 2, 49*b* et 72*a*, al. 2, let. b, LAVS[^62]);
+- a<sup>bis</sup>.[^63] le traitement de données personnelles (art. 49*f* LAVS);
 - b. la communication de données (art. 50*a*LAVS);
 - c. la responsabilité de l’employeur (art. 52 LAVS);
 - d. la compensation (art. 20 LAVS);
 - e. le taux des intérêts moratoires et des intérêts rémunératoires;
-- e<sup>bis</sup>.[^63] la réduction et la remise des cotisations (art. 11 LAVS);
-- e<sup>ter</sup>.[^64] la perception des cotisations (art. 14 à 16 LAVS);
-- f.[^65] le numéro AVS (art. 50*c* LAVS);
-- g.[^66] l’utilisation systématique du numéro AVS (art. 153*b* à 153*i* LAVS).
+- e<sup>bis</sup>.[^64] la réduction et la remise des cotisations (art. 11 LAVS);
+- e<sup>ter</sup>.[^65] la perception des cotisations (art. 14 à 16 LAVS);
+- f.[^66] le numéro AVS (art. 50*c* LAVS);
+- g.[^67] l’utilisation systématique du numéro AVS (art. 153*b* à 153*i* LAVS).
 
 ###### Art. 26 Dispositions cantonales
 
@@ -396,23 +396,27 @@ Sont applicables par analogie les dispositions de la législation sur l’AVS, y
 
 <sup>1</sup> Le Conseil fédéral est chargé de l’exécution. Il édicte les dispositions d’exécution nécessaires pour garantir une application uniforme.
 
-<sup>2</sup> Pour assumer le rôle d’autorité de surveillance qui lui est conféré par l’art. 76, al. 1, LPGA[^67], il peut charger l’OFAS de donner des directives aux services chargés de l’exécution de la présente loi et d’établir des statistiques harmonisées.[^68]
+<sup>2</sup> Pour assumer le rôle d’autorité de surveillance qui lui est conféré par l’art. 76, al. 1, LPGA[^68], il peut charger l’OFAS de donner des directives aux services chargés de l’exécution de la présente loi et d’établir des statistiques harmonisées.[^69]
 
-<sup>3</sup> Il peut charger l’Office fédéral des assurances sociales d’accomplir les tâches prévues aux art. 72*a*, al. 2, let. b, LAVS[^69] et 76*a*, al. 2, LPGA.[^70]
+<sup>3</sup> Il peut charger l’Office fédéral des assurances sociales d’accomplir les tâches prévues aux art. 72*a*, al. 2, let. b, LAVS[^70] et 76*a*, al. 2, LPGA.[^71]
 
 ###### Art. 28 Modification du droit en vigueur
 
 Les modifications du droit en vigueur figurent en annexe.
 
-###### Art. 28a[^71] Dispositions transitoires de la modification du 18 juin 2010
+###### Art. 28a[^72] Dispositions transitoires de la modification du 18 juin 2010
 
 <sup>1</sup> Les services mentionnés à l’art. 21*c* doivent avoir préparé les données à communiquer à la Centrale de compensation pour la mise en service du registre des allocations familiales au plus tard trois mois après l’entrée en vigueur de la présente modification.
 
 <sup>2</sup> Le Conseil fédéral règle les modalités de la livraison initiale des données à la Centrale de compensation.
 
-###### Art. 28b[^72] Disposition transitoire relative à la modification du 18 mars 2011
+###### Art. 28b[^73] Disposition transitoire relative à la modification du 18 mars 2011
 
 Les cantons adaptent leurs régimes d’allocations familiales avant l’entrée en vigueur de la présente modification.
+
+###### Art. 28c[^74] Disposition transitoire relative à la modification du 15 mars 2024
+
+Dans un délai de trois ans à compter de l’entrée en vigueur de la présente modification, les cantons adaptent leur législation à l’art. 17, al. 2, let. k, et prennent des mesures d’accompagnement afin d’augmenter l’efficience et l’efficacité des caisses de compensation pour allocations familiales.
 
 ###### Art. 29 Référendum et entrée en vigueur
 
@@ -422,7 +426,7 @@ Les cantons adaptent leurs régimes d’allocations familiales avant l’entrée
 
 <sup>3</sup> Les art. 17 et 26 entrent en vigueur, en l’absence de référendum, le premier jour du deuxième mois qui suit l’échéance du délai référendaire ou, en cas de référendum, le premier jour du quatrième mois qui suit son acceptation par le peuple.
 
-Date de l’entrée en vigueur[^73]: 1<sup>er</sup>janvier 2009<br>Art. 17 et 26, al. 3: 1<sup>er</sup>mars 2007
+Date de l’entrée en vigueur[^75]: 1<sup>er</sup>janvier 2009<br>Art. 17 et 26, al. 3: 1<sup>er</sup>mars 2007
 
 Annexe
 
@@ -430,7 +434,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^74]
+…[^76]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er août 2020 (RO 2020 2775; FF 2019 997).
@@ -464,45 +468,47 @@ Annexe
 [^30]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
 [^31]: Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
 [^32]: Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
-[^33]: RS 836.1
-[^34]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
-[^35]: Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
-[^36]: RS 834.1
-[^37]: Introduit par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er août 2020 (RO 2020 2775; FF 2019 997).
-[^38]: RS 831.10
-[^39]: Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4491; FF 2009 5491).
-[^40]: Introduite par l’annexe ch. 5 de la LF du 14 juin 2024 (Numérisation dans le régime des APG), en vigueur depuis le 1er janv. 2025 (RO 2024 681; FF 2023 2245).
-[^41]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 14 juin 2024 (Numérisation dans le régime des APG), en vigueur depuis le 1er janv. 2025 (RO 2024 681; FF 2023 2245).
-[^42]: RS 837.0
-[^43]: RS 836.1
-[^44]: RS 831.20
-[^45]: Introduit par l’annexe ch. 5 de la LF du 14 juin 2024 (Numérisation dans le régime des APG), en vigueur depuis le 1er janv. 2025 (RO 2024 681; FF 2023 2245).
-[^46]: RS 832.10
-[^47]: Introduit par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er août 2020 (RO 2020 2775; FF 2019 997).
-[^48]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 14 juin 2024 (Numérisation dans le régime des APG), en vigueur depuis le 1er janv. 2025 (RO 2024 681; FF 2023 2245).
-[^49]: RS 830.1
-[^50]: RS 831.10
-[^51]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^52]: RS 0.142.112.681
-[^53]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 sur la coordination des systèmes de sécurité sociale, JO L 166 du 30.4.2004, p. 1; une version consolidée, non contraignante, de ce règlement figure sous RS 0.831.109.268.1.
-[^54]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) n 883/2004 portant sur la coordination des systèmes de sécurité sociale (avec annexes); une version consolidée, non contraignante, de ce règlement figure sous RS 0.831.109.268.11.
-[^55]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté.
-[^56]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du règlement (CEE) no 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté.
-[^57]: RS 0.632.31
-[^58]: RS 830.1
-[^59]: Nouvelle teneur selon le ch. II 2 de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5521; FF 2016 141).
-[^60]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
-[^61]: RS 831.10
-[^62]: Introduite par l’annexe ch. 8 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
-[^63]: Introduite par le ch. II 2 de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5521; FF 2016 141).
+[^33]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2026 (RO 2025 770; FF 2023 1469).
+[^34]: RS 836.1
+[^35]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
+[^36]: Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er janv. 2013 (RO 2011 3973, 4949; FF 2009 5389, 5407).
+[^37]: RS 834.1
+[^38]: Introduit par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er août 2020 (RO 2020 2775; FF 2019 997).
+[^39]: RS 831.10
+[^40]: Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4491; FF 2009 5491).
+[^41]: Introduite par l’annexe ch. 5 de la LF du 14 juin 2024 (Numérisation dans le régime des APG), en vigueur depuis le 1er janv. 2025 (RO 2024 681; FF 2023 2245).
+[^42]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 14 juin 2024 (Numérisation dans le régime des APG), en vigueur depuis le 1er janv. 2025 (RO 2024 681; FF 2023 2245).
+[^43]: RS 837.0
+[^44]: RS 836.1
+[^45]: RS 831.20
+[^46]: Introduit par l’annexe ch. 5 de la LF du 14 juin 2024 (Numérisation dans le régime des APG), en vigueur depuis le 1er janv. 2025 (RO 2024 681; FF 2023 2245).
+[^47]: RS 832.10
+[^48]: Introduit par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er août 2020 (RO 2020 2775; FF 2019 997).
+[^49]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 14 juin 2024 (Numérisation dans le régime des APG), en vigueur depuis le 1er janv. 2025 (RO 2024 681; FF 2023 2245).
+[^50]: RS 830.1
+[^51]: RS 831.10
+[^52]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^53]: RS 0.142.112.681
+[^54]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 sur la coordination des systèmes de sécurité sociale, JO L 166 du 30.4.2004, p. 1; une version consolidée, non contraignante, de ce règlement figure sous RS 0.831.109.268.1.
+[^55]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) n 883/2004 portant sur la coordination des systèmes de sécurité sociale (avec annexes); une version consolidée, non contraignante, de ce règlement figure sous RS 0.831.109.268.11.
+[^56]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté.
+[^57]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du règlement (CEE) no 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté.
+[^58]: RS 0.632.31
+[^59]: RS 830.1
+[^60]: Nouvelle teneur selon le ch. II 2 de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5521; FF 2016 141).
+[^61]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
+[^62]: RS 831.10
+[^63]: Introduite par l’annexe ch. 8 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
 [^64]: Introduite par le ch. II 2 de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5521; FF 2016 141).
-[^65]: Introduite par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4491; FF 2009 5491).
-[^66]: Introduite par le ch. I de la LF du 18 juin 2010 (RO 2010 4491; FF 2009 5491). Nouvelle teneur selon l’annexe ch. 35 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
-[^67]: RS 830.1
-[^68]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er août 2020 (RO 2020 2775; FF 2019 997).
-[^69]: RS 831.10
-[^70]: Introduit par l’annexe ch. 8 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
-[^71]: Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4491; FF 2009 5491).
-[^72]: Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3973; FF 2009 5389, 5407).
-[^73]: ACF du 31 oct. 2007
-[^74]: Les mod. peuvent être consultées au RO 2008 131.
+[^65]: Introduite par le ch. II 2 de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5521; FF 2016 141).
+[^66]: Introduite par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4491; FF 2009 5491).
+[^67]: Introduite par le ch. I de la LF du 18 juin 2010 (RO 2010 4491; FF 2009 5491). Nouvelle teneur selon l’annexe ch. 35 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), en vigueur depuis le 1er janv. 2022 (RO 2021 758; FF 2019 6955).
+[^68]: RS 830.1
+[^69]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er août 2020 (RO 2020 2775; FF 2019 997).
+[^70]: RS 831.10
+[^71]: Introduit par l’annexe ch. 8 de la LF du 17 juin 2022 (Modernisation de la surveillance), en vigueur depuis le 1er janv. 2024 (RO 2023 688; FF 2020 1).
+[^72]: Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 15 oct. 2010 (RO 2010 4491; FF 2009 5491).
+[^73]: Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3973; FF 2009 5389, 5407).
+[^74]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2026 (RO 2025 770; FF 2023 1469).
+[^75]: ACF du 31 oct. 2007
+[^76]: Les mod. peuvent être consultées au RO 2008 131.

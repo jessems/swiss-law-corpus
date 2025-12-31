@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Legge federale del 24 marzo 2006 sugli assegni familiari e sugli aiuti finanziari a organizzazioni familiari (Legge sugli assegni familiari, LAFam)"
 short: "LAFam"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2008-51-20250101-it-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2008-51-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sugli assegni familiari e sugli aiuti finanziari a organizzaz
 
 (Legge sugli assegni familiari, LAFam)[^1]
 
-del 24 marzo 2006 (Stato 1° gennaio 2025)
+del 24 marzo 2006 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -198,14 +198,14 @@ Le casse di compensazione per assegni familiari sottostanno alla vigilanza dei C
 - h. lo statuto e i compiti della cassa cantonale di compensazione per assegni familiari;
 - i. la revisione delle casse e il controllo dei datori di lavoro;
 - j. il finanziamento, in particolare l’eventuale chiave di ripartizione dei contributi fra i datori di lavoro e i salariati;
-- k. l’eventuale perequazione degli oneri tra le casse;
+- k.[^31] la perequazione integrale degli oneri tra le casse;
 - l. l’eventuale attribuzione di ulteriori compiti alle casse cantonali di compensazione per assegni familiari, in particolare compiti di sostegno di militari e di protezione della famiglia.
 
 ## Sezione 2: Persone che esercitano un’attività agricola
 
 ###### Art. 18
 
-I salariati agricoli e i contadini indipendenti hanno diritto agli assegni familiari conformemente alla legge federale del 20 giugno 1952[^31] sugli assegni familiari nell’agricoltura.
+I salariati agricoli e i contadini indipendenti hanno diritto agli assegni familiari conformemente alla legge federale del 20 giugno 1952[^32] sugli assegni familiari nell’agricoltura.
 
 ## Sezione 3: Persone prive di attività lucrativa
 
@@ -213,9 +213,9 @@ I salariati agricoli e i contadini indipendenti hanno diritto agli assegni famil
 
 <sup>1</sup> Le persone obbligatoriamente assicurate all’AVS che, nell’AVS, figurano come persone senza attività lucrativa sono considerate prive di attività lucrativa. Esse hanno diritto agli assegni familiari conformemente agli articoli 3 e 5. L’articolo 7 capoverso 2 non è applicabile. È competente il Cantone di domicilio.
 
-<sup>1bis</sup> Le persone obbligatoriamente assicurate all’AVS, in quanto salariati o esercitanti un’attività lucrativa indipendente e che non raggiungono il reddito minimo di cui all’articolo 13 capoverso 3 sono altresì considerate prive di attività lucrativa.[^32]
+<sup>1bis</sup> Le persone obbligatoriamente assicurate all’AVS, in quanto salariati o esercitanti un’attività lucrativa indipendente e che non raggiungono il reddito minimo di cui all’articolo 13 capoverso 3 sono altresì considerate prive di attività lucrativa.[^33]
 
-<sup>1ter</sup> Le madri disoccupate che hanno diritto a un’indennità di maternità secondo la legge del 25 settembre 1952[^33] sulle indennità di perdita di guadagno sono altresì considerate prive di attività lucrativa per la durata di tale diritto. Il capoverso 2 non è applicabile.[^34]
+<sup>1ter</sup> Le madri disoccupate che hanno diritto a un’indennità di maternità secondo la legge del 25 settembre 1952[^34] sulle indennità di perdita di guadagno sono altresì considerate prive di attività lucrativa per la durata di tale diritto. Il capoverso 2 non è applicabile.[^35]
 
 <sup>2</sup> Il diritto agli assegni familiari è vincolato alla condizione che il reddito imponibile non ecceda il 150 per cento di una rendita massima completa di vecchiaia dell’AVS e che non vengano riscosse prestazioni complementari all’AVS/AI.
 
@@ -223,13 +223,13 @@ I salariati agricoli e i contadini indipendenti hanno diritto agli assegni famil
 
 <sup>1</sup> Gli assegni familiari per le persone prive di attività lucrativa sono finanziati dai Cantoni.
 
-<sup>2</sup> I Cantoni possono disporre che le persone prive di un’attività lucrativa paghino un contributo in percentuale dei loro contributi AVS, nella misura in cui questi eccedono il contributo minimo di cui all’articolo 10 LAVS[^35].
+<sup>2</sup> I Cantoni possono disporre che le persone prive di un’attività lucrativa paghino un contributo in percentuale dei loro contributi AVS, nella misura in cui questi eccedono il contributo minimo di cui all’articolo 10 LAVS[^36].
 
 ###### Art. 21 Competenze dei Cantoni
 
 Fatta salva la presente legge e a suo complemento, i Cantoni emanano le disposizioni necessarie riguardo alle rimanenti condizioni per la concessione degli assegni familiari, all’organizzazione e al finanziamento.
 
-# Capitolo 3a:[^36] Registro degli assegni familiari
+# Capitolo 3a:[^37] Registro degli assegni familiari
 
 ###### Art. 21a Scopo
 
@@ -239,21 +239,21 @@ L’Ufficio centrale di compensazione tiene un registro degli assegni familiari 
 - b. creare trasparenza sugli assegni familiari versati;
 - c. assistere i servizi di cui all’articolo 21*c* nell’esecuzione della presente legge;
 - d. informare la Confederazione e i Cantoni e fornire i dati necessari alle rilevazioni statistiche;
-- e.[^37] informare i competenti servizi federali e cantonali in caso di esercizio di un diritto a prestazioni, se una legge federale prevede il diritto all’informazione.
+- e.[^38] informare i competenti servizi federali e cantonali in caso di esercizio di un diritto a prestazioni, se una legge federale prevede il diritto all’informazione.
 
 ###### Art. 21b Accesso ai dati
 
 <sup>1</sup> Il Consiglio federale designa i servizi autorizzati ad accedere al registro degli assegni familiari mediante procedura di richiamo.
 
-<sup>2</sup> Sono accessibili al pubblico le informazioni necessarie a verificare se e da quale servizio è versato un assegno per un dato figlio. Per la consultazione vanno indicati il numero AVS[^38] e la data di nascita del figlio. A tutela del bene del figlio, il Consiglio federale può prevedere eccezioni al pubblico accesso.
+<sup>2</sup> Sono accessibili al pubblico le informazioni necessarie a verificare se e da quale servizio è versato un assegno per un dato figlio. Per la consultazione vanno indicati il numero AVS[^39] e la data di nascita del figlio. A tutela del bene del figlio, il Consiglio federale può prevedere eccezioni al pubblico accesso.
 
 ###### Art. 21c Obbligo di notifica
 
 I seguenti servizi notificano immediatamente all’Ufficio centrale di compensazione i dati necessari alla gestione del registro degli assegni familiari:
 
 - a. le casse di compensazione, per assegni familiari ai sensi dell’articolo 14;
-- b. le casse di disoccupazione ai sensi degli articoli 77 e 78 della legge del 25 giugno 1982[^39] sull’assicurazione contro la disoccupazione;
-- c. le casse di compensazione AVS, per l’adempimento dei loro compiti secondo l’articolo 13 della legge federale del 20 giugno 1952[^40] sugli assegni familiari nell’agricoltura e l’articolo 60 capoverso 1 della legge federale del 19 giugno 1959[^41] su l’assicurazione per l’invalidità;
+- b. le casse di disoccupazione ai sensi degli articoli 77 e 78 della legge del 25 giugno 1982[^40] sull’assicurazione contro la disoccupazione;
+- c. le casse di compensazione AVS, per l’adempimento dei loro compiti secondo l’articolo 13 della legge federale del 20 giugno 1952[^41] sugli assegni familiari nell’agricoltura e l’articolo 60 capoverso 1 della legge federale del 19 giugno 1959[^42] su l’assicurazione per l’invalidità;
 - d. i servizi cantonali competenti per l’esecuzione degli assegni familiari delle persone senza attività lucrativa.
 
 ###### Art. 21d Finanziamento
@@ -269,15 +269,15 @@ Il Consiglio federale emana le disposizioni d’esecuzione in collaborazione con
 - c. le misure organizzative e tecniche necessarie alla garanzia della protezione e della sicurezza dei dati;
 - d. la durata di conservazione dei dati.
 
-###### Art. 21e<sup>bis</sup>[^42] Accesso dei Cantoni ai dati ai fini dell’esecuzione della riduzione individuale dei premi
+###### Art. 21e<sup>bis</sup>[^43] Accesso dei Cantoni ai dati ai fini dell’esecuzione della riduzione individuale dei premi
 
-<sup>1</sup> I servizi cantonali competenti possono accedere ai dati del registro degli assegni familiari che sono necessari per l’esecuzione della riduzione individuale dei premi di cui all’articolo 65 capoverso 1 della legge federale del 18 marzo 1994[^43] sull’assicurazione malattie.
+<sup>1</sup> I servizi cantonali competenti possono accedere ai dati del registro degli assegni familiari che sono necessari per l’esecuzione della riduzione individuale dei premi di cui all’articolo 65 capoverso 1 della legge federale del 18 marzo 1994[^44] sull’assicurazione malattie.
 
 <sup>2</sup> Per ottenere l’accesso ai dati si registrano presso l’Ufficio federale delle assicurazioni sociali (UFAS).
 
 <sup>3</sup> I costi relativi all’accesso ai dati sono a carico dei Cantoni.
 
-# Capitolo 3b:[^44] Aiuti finanziari a organizzazioni familiari
+# Capitolo 3b:[^45] Aiuti finanziari a organizzazioni familiari
 
 ###### Art. 21f Scopo e ambiti di promozione
 
@@ -323,7 +323,7 @@ Gli aiuti finanziari possono essere concessi a un’organizzazione familiare att
 
 ###### Art. 21i Procedura e aliquota massima
 
-<sup>1</sup> Le domande di aiuti finanziari devono essere presentate all’UFAS.[^45]
+<sup>1</sup> Le domande di aiuti finanziari devono essere presentate all’UFAS.[^46]
 
 <sup>2</sup> Gli aiuti finanziari sono versati sulla base di un contratto di diritto pubblico.
 
@@ -335,28 +335,28 @@ Gli aiuti finanziari possono essere concessi a un’organizzazione familiare att
 
 ###### Art. 22 Particolarità del contenzioso
 
-In deroga all’articolo 58 capoversi 1 e 2 LPGA[^46], i ricorsi contro le decisioni delle casse di compensazione per assegni familiari sono giudicati dal tribunale delle assicurazioni del Cantone il cui ordinamento sugli assegni familiari è applicabile.
+In deroga all’articolo 58 capoversi 1 e 2 LPGA[^47], i ricorsi contro le decisioni delle casse di compensazione per assegni familiari sono giudicati dal tribunale delle assicurazioni del Cantone il cui ordinamento sugli assegni familiari è applicabile.
 
 ###### Art. 23 Disposizioni penali
 
-Gli articoli 87–91 LAVS[^47] sono applicabili alle persone che violano le prescrizioni della presente legge in uno dei modi specificati in dette disposizioni.
+Gli articoli 87–91 LAVS[^48] sono applicabili alle persone che violano le prescrizioni della presente legge in uno dei modi specificati in dette disposizioni.
 
 # Capitolo 5: Rapporto con il diritto europeo
 
-###### Art. 24[^48]
+###### Art. 24[^49]
 
 <sup>1</sup>
 
-Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge si applicano i seguenti atti normativi di cui alla versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^49] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
+Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge si applicano i seguenti atti normativi di cui alla versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^50] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
 
-- a. regolamento (CE) n. 883/2004[^50];
-- b. regolamento (CE) n. 987/2009[^51];
-- c. regolamento (CEE) n. 1408/71[^52];
-- d. regolamento (CEE) n. 574/72[^53].
+- a. regolamento (CE) n. 883/2004[^51];
+- b. regolamento (CE) n. 987/2009[^52];
+- c. regolamento (CEE) n. 1408/71[^53];
+- d. regolamento (CEE) n. 574/72[^54].
 
 <sup>2</sup>
 
-Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge si applicano i seguenti atti normativi di cui alla versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^54] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
+Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge si applicano i seguenti atti normativi di cui alla versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^55] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
 
 - a. regolamento (CE) n. 883/2004;
 - b. regolamento (CE) n. 987/2009;
@@ -371,18 +371,18 @@ Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein c
 
 ###### Art. 25 Applicabilità della legislazione sull’AVS
 
-Le disposizioni della legislazione sull’AVS, con le loro eventuali deroghe alla LPGA[^55], si applicano per analogia:
+Le disposizioni della legislazione sull’AVS, con le loro eventuali deroghe alla LPGA[^56], si applicano per analogia:
 
-- a.[^56] ai sistemi d’informazione (art. 49*a* cpv. 1 e 2, 49*b*[^57] e 72*a* cpv. 2 lett. b LAVS[^58]);
-- a<sup>bis</sup>.[^59] al trattamento di dati personali (art. 49*f* LAVS);
+- a.[^57] ai sistemi d’informazione (art. 49*a* cpv. 1 e 2, 49*b*[^58] e 72*a* cpv. 2 lett. b LAVS[^59]);
+- a<sup>bis</sup>.[^60] al trattamento di dati personali (art. 49*f* LAVS);
 - b. alla comunicazione dei dati (art. 50*a*LAVS);
 - c. alla responsabilità del datore di lavoro (art. 52 LAVS);
 - d. alla compensazione (art. 20 LAVS);
 - e. al tasso degli interessi di mora e degli interessi rimunerativi;
-- e<sup>bis</sup>.[^60] alla riduzione e al condono dei contributi (art. 11 LAVS);
-- e<sup>ter</sup>.[^61] alla riscossione dei contributi (art. 14–16 LAVS);
-- f.[^62] al numero AVS (art. 50*c* LAVS);
-- g.[^63] all’utilizzazione sistematica del numero AVS (art. 153b–153i LAVS).
+- e<sup>bis</sup>.[^61] alla riduzione e al condono dei contributi (art. 11 LAVS);
+- e<sup>ter</sup>.[^62] alla riscossione dei contributi (art. 14–16 LAVS);
+- f.[^63] al numero AVS (art. 50*c* LAVS);
+- g.[^64] all’utilizzazione sistematica del numero AVS (art. 153b–153i LAVS).
 
 ###### Art. 26 Prescrizioni dei Cantoni
 
@@ -396,23 +396,27 @@ Le disposizioni della legislazione sull’AVS, con le loro eventuali deroghe all
 
 <sup>1</sup> Il Consiglio federale è incaricato dell’esecuzione. Emana le disposizioni d’esecuzione necessarie per un’applicazione uniforme.
 
-<sup>2</sup> Per espletare la sua funzione di vigilanza secondo l’articolo 76 capoverso 1 LPGA[^64], il Consiglio federale può incaricare l’UFAS di impartire istruzioni agli organi cui sono affidati compiti d’attuazione della presente legge e di allestire statistiche uniformi.[^65]
+<sup>2</sup> Per espletare la sua funzione di vigilanza secondo l’articolo 76 capoverso 1 LPGA[^65], il Consiglio federale può incaricare l’UFAS di impartire istruzioni agli organi cui sono affidati compiti d’attuazione della presente legge e di allestire statistiche uniformi.[^66]
 
-<sup>3</sup> Il Consiglio federale può incaricare l’Ufficio federale delle assicurazioni sociali di svolgere i compiti di cui all’articolo 72*a* capoverso 2 lettera b LAVS[^66] e all’articolo 76*a* capoverso 2 LPGA.[^67]
+<sup>3</sup> Il Consiglio federale può incaricare l’Ufficio federale delle assicurazioni sociali di svolgere i compiti di cui all’articolo 72*a* capoverso 2 lettera b LAVS[^67] e all’articolo 76*a* capoverso 2 LPGA.[^68]
 
 ###### Art. 28 Modifica del diritto vigente
 
 Le modifiche del diritto vigente sono disciplinate nell’allegato.
 
-###### Art. 28a[^68] Disposizioni transitorie della modifica del 18 giugno 2010
+###### Art. 28a[^69] Disposizioni transitorie della modifica del 18 giugno 2010
 
 <sup>1</sup> Per la notifica all’Ufficio centrale di compensazione, i servizi di cui all’articolo 21*c* devono aver preparato tutti i dati necessari all’entrata in funzione del registro degli assegni familiari al più tardi tre mesi dopo l’entrata in vigore della presente modifica.
 
 <sup>2</sup> Il Consiglio federale definisce i dettagli della prima notifica di dati all’Ufficio centrale di compensazione.
 
-###### Art. 28b[^69] Disposizione transitoria della modifica del 18 marzo 2011
+###### Art. 28b[^70] Disposizione transitoria della modifica del 18 marzo 2011
 
 I Cantoni adeguano i loro ordinamenti sugli assegni familiari entro l’entrata in vigore della presente modifica.
+
+###### Art. 28c[^71] Disposizione transitoria della modifica del 15 marzo 2024
+
+Entro tre anni dall’entrata in vigore della presente modifica, i Cantoni adeguano la loro legislazione all’articolo 17 capoverso 2 lettera k e adottano misure collaterali volte ad accrescere l’efficienza e l’efficacia delle casse di compensazione per assegni familiari.
 
 ###### Art. 29 Referendum ed entrata in vigore
 
@@ -422,7 +426,7 @@ I Cantoni adeguano i loro ordinamenti sugli assegni familiari entro l’entrata 
 
 <sup>3</sup> Gli articoli 17 e 26 entrano in vigore il primo giorno del secondo mese successivo alla scadenza inutilizzata del termine di referendum o il primo giorno del quarto mese dopo l’accettazione della legge in votazione popolare.
 
-Data dell’entrata in vigore: 1° gennaio 2009[^70]<br>Art. 17 e 26 cpv. 3: 1° marzo 2007
+Data dell’entrata in vigore: 1° gennaio 2009[^72]<br>Art. 17 e 26 cpv. 3: 1° marzo 2007
 
 Allegato
 
@@ -430,76 +434,78 @@ Allegato
 
 # Modifica del diritto vigente
 
-…[^71]
+…[^73]
 
-[^1]: Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore dal 1° ago. 2020 (RU 2020 2775; FF 2019 935).
+[^1]: Nuovo testo giusta la cifra I della LF del 27 set. 2019, in vigore dal 1° ago. 2020 (RU 2020 2775; FF 2019 935).
 [^2]: RS 101
-[^3]: Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore dal 1° ago. 2020 (RU 2020 2775; FF 2019 935).
+[^3]: Nuovo testo giusta la cifra I della LF del 27 set. 2019, in vigore dal 1° ago. 2020 (RU 2020 2775; FF 2019 935).
 [^4]: FF 1999 III 2759
 [^5]: FF 2004 6103
 [^6]: FF 2000 4167
 [^7]: FF 2004 6159
 [^8]: RS 830.1
 [^9]: Nuovo testo del per. giusta l’all. n. 8 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
-[^10]: Introdotto dal n. I della LF del 27 set. 2019, in vigore dal 1° ago. 2020 (RU 2020 2775; FF 2019 935).
+[^10]: Introdotto dalla cifra I della LF del 27 set. 2019, in vigore dal 1° ago. 2020 (RU 2020 2775; FF 2019 935).
 [^11]: RS 830.1
-[^12]: Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore dal 1° ago. 2020 (RU 2020 2775; FF 2019 935).
+[^12]: Nuovo testo giusta la cifra I della LF del 27 set. 2019, in vigore dal 1° ago. 2020 (RU 2020 2775; FF 2019 935).
 [^13]: RS 210
 [^14]: Nuovo testo del per. giusta l’all. n. 4 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 [^15]: RS 210
 [^16]: Nuovo importo giusta l’art. 1 cpv. 1 dell’O sull’adeguamento degli assegni familiari all’evoluzione dei prezzi, in vigore dal 1° gen. 2025 (RU 2024 493).
 [^17]: Nuovo importo giusta l’art. 1 cpv. 2 dell’O sull’adeguamento degli assegni familiari all’evoluzione dei prezzi, in vigore dal 1° gen. 2025 (RU 2024 493).
-[^18]: Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
-[^19]: Introdotta dal n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
-[^20]: Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
+[^18]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
+[^19]: Introdotta dalla cifra I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
+[^20]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
 [^21]: RS 830.1
-[^22]: Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
+[^22]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
 [^23]: RS 831.10
-[^24]: Introdotta dal n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
-[^25]: Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
-[^26]: Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
-[^27]: Introdotto dal n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
-[^28]: Nuovo testo giusta il n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
-[^29]: Introdotto dal n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
-[^30]: Introdotto dal n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
-[^31]: RS 836.1
-[^32]: Introdotto dal n. I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
-[^33]: RS 834.1
-[^34]: Introdotto dal n. I della LF del 27 set. 2019, in vigore dal 1° ago. 2020 (RU 2020 2775; FF 2019 935).
-[^35]: RS 831.10
-[^36]: Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010 (RU 2010 4491; FF 2009 5289).
-[^37]: Introdotta dall’all. n. 5 della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
-[^38]: Nuova espr. giusta l’all. n. 35 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043). Di detta mod. è tenuto conto in tutto il presente testo.
-[^39]: RS 837.0
-[^40]: RS 836.1
-[^41]: RS 831.20
-[^42]: Introdotto dall’all. n. 5 della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
-[^43]: RS 832.10
-[^44]: Introdotto dal n. I della LF del 27 set. 2019, in vigore dal 1° ago. 2020 (RU 2020 2775; FF 2019 935).
-[^45]: Nuovo testo giusta l’all. n. 5 della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
-[^46]: RS 830.1
-[^47]: RS 831.10
-[^48]: Nuovo testo giusta l’all. n. 9 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^49]: RS 0.142.112.681
-[^50]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale, GU L 166 del 30.4.2004, pag. 1; una versione consolidata non vincolante di questo regolamento è pubblicata in RS 0.831.109.268.1.
-[^51]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (con allegati); una versione consolidata non vincolante di questo regolamento è pubblicata in RS 0.831.109.268.11.
-[^52]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità.
-[^53]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità.
-[^54]: RS 0.632.31
-[^55]: RS 830.1
-[^56]: Nuovo testo giusta l’all. n. 8 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
-[^57]: Ora art. 49f.
-[^58]: RS 831.10
-[^59]: Introdotta dall’all. n. 8 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
-[^60]: Introdotta dal n. II 2 della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 5521; FF 2016 125).
-[^61]: Introdotta dal n. II 2 della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 5521; FF 2016 125).
-[^62]: Introdotta dal n. I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010 (RU 2010 4491; FF 2009 5289).
-[^63]: Introdotta dal n. I della LF del 18 giu. 2010 (RU 2010 4491; FF 2009 5289). Nuovo testo giusta l’all. n. 35 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^64]: RS 830.1
-[^65]: Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore dal 1° ago. 2020 (RU 2020 2775; FF 2019 935).
-[^66]: RS 831.10
-[^67]: Introdotto dall’all. n. 8 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
-[^68]: Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010 (RU 2010 4491; FF 2009 5289).
-[^69]: Introdotto dal n. I della LF del 18 mar. 2011, in vigore dal 1° set. 2011 (RU 2011 3973; FF 2009 5193, 5211).
-[^70]: DCF del 31 ott. 2007.
-[^71]: Le mod. possono essere consultate alla RU 2008 131.
+[^24]: Introdotta dalla cifra I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
+[^25]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
+[^26]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
+[^27]: Introdotto dalla cifra I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
+[^28]: Nuovo testo giusta la cifra I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
+[^29]: Introdotto dalla cifra I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
+[^30]: Introdotto dalla cifra I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
+[^31]: Nuovo testo giusta la cifra I della LF del 15 mar. 2024, in vigore dal 1° gen. 2026 (RU 2025 770; FF 2023 1469).
+[^32]: RS 836.1
+[^33]: Introdotto dalla cifra I della LF del 18 mar. 2011, in vigore dal 1° gen. 2013 (RU 2011 3973, 4949; FF 2009 5193, 5211).
+[^34]: RS 834.1
+[^35]: Introdotto dalla cifra I della LF del 27 set. 2019, in vigore dal 1° ago. 2020 (RU 2020 2775; FF 2019 935).
+[^36]: RS 831.10
+[^37]: Introdotto dalla cifra I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010 (RU 2010 4491; FF 2009 5289).
+[^38]: Introdotta dall’all. n. 5 della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
+[^39]: Nuova espr. giusta l’all. n. 35 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043). Di detta mod. è tenuto conto in tutto il presente testo.
+[^40]: RS 837.0
+[^41]: RS 836.1
+[^42]: RS 831.20
+[^43]: Introdotto dall’all. n. 5 della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
+[^44]: RS 832.10
+[^45]: Introdotto dalla cifra I della LF del 27 set. 2019, in vigore dal 1° ago. 2020 (RU 2020 2775; FF 2019 935).
+[^46]: Nuovo testo giusta l’all. n. 5 della LF del 14 giu. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno), in vigore dal 1° gen. 2025 (RU 2024 681; FF 2023 2245).
+[^47]: RS 830.1
+[^48]: RS 831.10
+[^49]: Nuovo testo giusta l’all. n. 9 della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^50]: RS 0.142.112.681
+[^51]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale, GU L 166 del 30.4.2004, pag. 1; una versione consolidata non vincolante di questo regolamento è pubblicata in RS 0.831.109.268.1.
+[^52]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (con allegati); una versione consolidata non vincolante di questo regolamento è pubblicata in RS 0.831.109.268.11.
+[^53]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità.
+[^54]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità.
+[^55]: RS 0.632.31
+[^56]: RS 830.1
+[^57]: Nuovo testo giusta l’all. n. 8 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
+[^58]: Ora art. 49f.
+[^59]: RS 831.10
+[^60]: Introdotta dall’all. n. 8 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
+[^61]: Introdotta dalla cifra II n. 2 della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 5521; FF 2016 125).
+[^62]: Introdotta dalla cifra II n. 2 della LF del 17 mar. 2017, in vigore dal 1° gen. 2018 (RU 2017 5521; FF 2016 125).
+[^63]: Introdotta dalla cifra I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010 (RU 2010 4491; FF 2009 5289).
+[^64]: Introdotta dalla cifra I della LF del 18 giu. 2010 (RU 2010 4491; FF 2009 5289). Nuovo testo giusta l’all. n. 35 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^65]: RS 830.1
+[^66]: Nuovo testo giusta la cifra I della LF del 27 set. 2019, in vigore dal 1° ago. 2020 (RU 2020 2775; FF 2019 935).
+[^67]: RS 831.10
+[^68]: Introdotto dall’all. n. 8 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
+[^69]: Introdotto dalla cifra I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010 (RU 2010 4491; FF 2009 5289).
+[^70]: Introdotto dalla cifra I della LF del 18 mar. 2011, in vigore dal 1° set. 2011 (RU 2011 3973; FF 2009 5193, 5211).
+[^71]: Introdotto dalla cifra I della LF del 15 mar. 2024, in vigore dal 1° gen. 2026 (RU 2025 770; FF 2023 1469).
+[^72]: DCF del 31 ott. 2007.
+[^73]: Le mod. possono essere consultate alla RU 2008 131.
