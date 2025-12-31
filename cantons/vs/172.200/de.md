@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "de"
-version: "2025-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/3407/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/3532/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Personal des Staates Wallis
 
 (kVPers)
 
-vom 22.06.2011 (Stand 01.01.2025)
+vom 22.06.2011 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -399,6 +399,17 @@ verordnet:
 
 <sup>3</sup> Niemand darf beruflich benachteiligt werden, weil er in gutem Glauben eine Unregelmässigkeit gemeldet hat.
 
+###### Art. 34b \* Sicherheitskommission
+
+<sup>1</sup> Der Staatsrat ernennt für jede Verwaltungsperiode eine von der Staatskanzlei präsidierte Sicherheitskommission.
+
+<sup>2</sup> Die Sicherheitskommission hat folgende Aufgaben:
+
+- a) die Koordination zwischen den Stellen fördern, die für den Schutz von Angestellten zuständig sind, die in Ausübung ihrer Tätigkeit Bedrohungen, mutmasslichen Angriffen oder anderen Persönlichkeitsverletzungen ausgesetzt sind, oder die für die Unterstützung von Angestellten in konfliktträchtigen oder kritischen Situationen zuständig sind;
+- b) die nötigen Massnahmen ergreifen, um den Persönlichkeitsschutz zu gewährleisten, insbesondere durch Information, Prävention, Schulung und Begleitung.
+
+<sup>3</sup> Der Staatsrat kann ergänzende Bestimmungen mittels Weisungen erlassen.
+
 ###### Art. 35 Schutz der Gesundheit und Sicherheit
 
 <sup>1</sup> Der Staat Wallis sieht die notwendigen menschlichen, finanziellen und infrastrukturellen Mittel vor, welche notwendig sind, um Massnahmen zur Vorbeugung beruflicher Gefahren umzusetzen.
@@ -594,6 +605,7 @@ CSW BO/Abl. 26/2011
 | 20.11.2024 | 01.01.2025 | Art. 19 Abs. 4 | geändert | RO/AGS 2024-133 |
 | 20.11.2024 | 01.01.2025 | Art. 21 Abs. 3 | geändert | RO/AGS 2024-133 |
 | 20.11.2024 | 01.01.2025 | Art. 21 Abs. 4 | geändert | RO/AGS 2024-133 |
+| 19.11.2025 | 01.01.2026 | Art. 34b | eingefügt | RO/AGS 2025-116 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -635,6 +647,7 @@ CSW BO/Abl. 26/2011
 | Art. 33 Abs. 3 | 21.02.2018 | 01.05.2018 | geändert | BO/Abl. 11/2018 |
 | Art. 33 Abs. 4 | 21.02.2018 | 01.05.2018 | aufgehoben | BO/Abl. 11/2018 |
 | Art. 34a | 26.10.2022 | 01.11.2022 | eingefügt | RO/AGS 2022-078 |
+| Art. 34b | 19.11.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-116 |
 | Art. 36 | 18.12.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-011 |
 | Art. 36 Abs. 1 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 36 Abs. 2 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
