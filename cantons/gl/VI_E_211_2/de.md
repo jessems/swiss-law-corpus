@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/211/2"
 title: "Verordnung zum kantonalen Jagdgesetz"
 lang: "de"
-version: "2025-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/211/2/versions/2556/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VI%20E/211/2/versions/2629/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7475"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum kantonalen Jagdgesetz
 
 (Jagdverordnung)
 
-Vom 27.06.1990 (Stand 01.07.2025)
+Vom 27.06.1990 (Stand 01.01.2026)
 
 Der Landrat,
 
@@ -124,15 +124,17 @@ verordnet:
 
 ###### Art. 9 \* Grundsatz
 
-<sup>1</sup> Die Grundtaxen betragen für das Jahrespatent 560 Franken und für das Zusatzpatent 60 Franken. Sie können jeweils vom Regierungsrat dem Landeskostenindex für Konsumentenpreise angepasst werden (Basis April 2002).
+<sup>1</sup> Die Grundtaxen betragen für das Jahrespatent 725 Franken und für das Zusatzpatent 60 Franken. \*
+
+<sup>2</sup> Der Regierungsrat kann die Grundtaxen jeweils dem Landesindex für Konsumentenpreise anpassen (Basis Januar 2025). Er macht die Anpassungen öffentlich bekannt. \*
 
 ###### Art. 10 Taxen und Gebühren
 
 <sup>1</sup> Beim Erwerb des Jagdpatentes sind folgende Taxen zu bezahlen: \*
 
 - a. \* Personen, die seit dem 1. Januar des laufenden Jahres den Wohnsitz im Kanton Glarus haben, Grundtaxe für das Jahrespatent;
-- b. in der übrigen Schweiz wohnhafte Personen oder solche, die noch nicht seit dem 1. Januar des laufenden Jahres im Kanton Glarus wohnen, die vierfache Grundtaxe des Jahrespatentes;
-- c. im Ausland wohnhafte Personen oder solche, die noch nicht seit dem 1. Januar des laufenden Jahres den Wohnsitz in der Schweiz haben, die sechsfache Grundtaxe des Jahrespatentes;
+- b. \* ausserhalb des Kantons Glarus wohnhafte Personen oder solche, die noch nicht seit dem 1. Januar des laufenden Jahres im Kanton Glarus wohnen, die dreieinhalbfache Grundtaxe des Jahrespatentes;
+- c. \* …
 - d. \* Zusatzpatent für Nacht- und Passjagd auf Haarraubwild, Grundtaxe.
 
 <sup>2</sup> Zur Verhütung und Vergütung von Wildschäden wird ein jährlicher Zuschlag von maximal 10 Prozent der einfachen Grundtaxe des Jahrespatentes erhoben, welcher in den Wildschadenfonds zu legen ist. \*
@@ -566,6 +568,10 @@ SBE IV/4 297
 | 19.02.2025 | 01.07.2025 | Art. 43a | eingefügt | SBE 2025 11 |
 | 19.02.2025 | 01.07.2025 | Art. 43b | eingefügt | SBE 2025 11 |
 | 19.02.2025 | 01.07.2025 | Art. 43c | eingefügt | SBE 2025 11 |
+| 18.02.2026 | 01.01.2026 | Art. 9 Abs. 1 | geändert | SBE 2026 07 |
+| 18.02.2026 | 01.01.2026 | Art. 9 Abs. 2 | eingefügt | SBE 2026 07 |
+| 18.02.2026 | 01.01.2026 | Art. 10 Abs. 1, b. | geändert | SBE 2026 07 |
+| 18.02.2026 | 01.01.2026 | Art. 10 Abs. 1, c. | aufgehoben | SBE 2026 07 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -617,10 +623,14 @@ SBE IV/4 297
 | Titel 2. | 01.07.1998 | 01.07.1998 | geändert | SBE VII/2 57 |
 | Art. 9 | 01.07.1998 | 01.07.1998 | totalrevidiert | SBE VII/2 57 |
 | Art. 9 | 23.02.2005 | 01.07.2005 | totalrevidiert | SBE IX/4 198 |
+| Art. 9 Abs. 1 | 18.02.2026 | 01.01.2026 | geändert | SBE 2026 07 |
+| Art. 9 Abs. 2 | 18.02.2026 | 01.01.2026 | eingefügt | SBE 2026 07 |
 | Art. 10 Abs. 1 | 01.07.1998 | 01.07.1998 | geändert | SBE VII/2 57 |
 | Art. 10 Abs. 1, a. | 28.04.1993 | 01.07.1993 | geändert | SBE V/5 243 |
 | Art. 10 Abs. 1, a. | 25.06.2003 | 01.07.2003 | geändert | SBE VIII/8 486 |
 | Art. 10 Abs. 1, a. | 23.02.2005 | 01.07.2005 | geändert | SBE IX/4 198 |
+| Art. 10 Abs. 1, b. | 18.02.2026 | 01.01.2026 | geändert | SBE 2026 07 |
+| Art. 10 Abs. 1, c. | 18.02.2026 | 01.01.2026 | aufgehoben | SBE 2026 07 |
 | Art. 10 Abs. 1, d. | 25.06.2003 | 01.07.2003 | geändert | SBE VIII/8 486 |
 | Art. 10 Abs. 1, d. | 23.02.2005 | 01.07.2005 | geändert | SBE IX/4 198 |
 | Art. 10 Abs. 2 | 01.07.1998 | 01.07.1998 | geändert | SBE VII/2 57 |
