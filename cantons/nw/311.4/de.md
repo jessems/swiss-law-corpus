@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.4"
 title: "Gesetz über die Ausbildungsbeiträge"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/311.4/versions/555/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/311.4/versions/1407/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32133"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über die Ausbildungsbeiträge
 
 (Stipendiengesetz, StipG)
 
-vom 25.09.2019 (Stand 01.01.2020)
+vom 25.09.2019 (Stand 01.01.2026)
 
 Der Landrat von Nidwalden,
 
-gestützt auf Art. 19 und Art. 60 der Kantonsverfassung,
+gestützt auf Art. 19 und Art. 60 Abs. 1 der Kantonsverfassung, \*
 
 beschliesst:
 
@@ -33,7 +33,8 @@ beschliesst:
 - 2. die Chancengleichheit zu fördern;
 - 3. den Zugang zur Bildung zu erleichtern;
 - 4. die Existenzsicherung während der Ausbildung zu unterstützen;
-- 5. die freie Wahl der Ausbildung zu gewährleisten.
+- 5. \* die freie Wahl der Ausbildung zu gewährleisten;
+- 6. \* das lebenslange Lernen zu fördern.
 
 ###### Art. 2 Grundsatz
 
@@ -70,10 +71,12 @@ beschliesst:
 - 2. sich einer beitragsberechtigten und anerkannten Ausbildung an einer dafür anerkannten Ausbildungsstätte unterzieht;
 - 3. sich für die Ausbildung eignet;
 - 4. im Kanton Nidwalden stipendienrechtlichen Wohnsitz hat;
-- 5. bei Beginn der Ausbildung das 40. Altersjahr noch nicht erfüllt hat; und
+- 5. \* bei Beginn der Ausbildung das 50. Altersjahr noch nicht erfüllt hat; und
 - 6. einen finanziellen Bedarf aufweist.
 
 <sup>2</sup> Zum beruflichen Wiedereinstieg und zur wirtschaftlichen Existenzsicherung kann in begründeten Fällen von der Altersbeschränkung abgewichen werden.
+
+<sup>3</sup> Für die Ausrichtung von Darlehen gilt die Altersbeschränkung nicht. \*
 
 ###### Art. 6 Gesuchsberechtigte Personen
 
@@ -98,6 +101,8 @@ beschliesst:
 - 5 Weiterbildungen.
 
 <sup>2</sup> Umschulungen sind beitragsberechtigt, soweit diese nicht durch Leistungen einer Sozialversicherung finanziert werden.
+
+<sup>3</sup> Auf der Sekundarstufe II wird je Ausbildungsgang höchstens ein Wechsel in eine andere Ausbildungsinstitution mit Ausbildungsbeiträgen unterstützt. \*
 
 ###### Art. 8 2. Anerkennung
 
@@ -166,8 +171,8 @@ beschliesst:
 
 <sup>1</sup> Die jährlichen Höchstansätze für die Ausbildungsbeiträge betragen:
 
-- 1. 12'000 Franken für Personen in Ausbildungen auf der Sekundarstufe II;
-- 2. 16'000 Franken für Personen in Ausbildungen auf der Tertiärstufe;
+- 1. \* 12'600 Franken für Personen in Ausbildungen auf der Sekundarstufe II;
+- 2. \* 16'800 Franken für Personen in Ausbildungen auf der Tertiärstufe;
 
 <sup>2</sup> Die Höchstansätze erhöhen sich bei Personen in Ausbildung, die gegenüber Kindern unterhaltspflichtig sind, um 5'000 Franken je Kind.
 
@@ -175,7 +180,7 @@ beschliesst:
 
 <sup>4</sup> Ausbildungsbeiträge von weniger als 1'000 Franken werden nicht ausbezahlt.
 
-<sup>5</sup> Als Darlehen werden in der Regel je Jahr höchstens 10'000 Franken ausbezahlt. Je Ausbildung darf das gesamte Darlehen den Betrag von 60'000 Franken nicht übersteigen.
+<sup>5</sup> Als Darlehen werden in der Regel je Jahr höchstens 11'000 Franken ausbezahlt. Je Ausbildung darf das gesamte Darlehen den Betrag von 65'000 Franken nicht übersteigen. \*
 
 ###### Art. 15 Berechnung des Ausbildungsbeitrags 1. Grundsatz
 
@@ -187,13 +192,13 @@ beschliesst:
 
 <sup>1</sup> Der finanzielle Bedarf ergibt sich aus dem Total der jährlich anerkannten Ausbildungs- und Lebenshaltungskosten abzüglich der zumutbaren Eigen- und Fremdleistungen.
 
-<sup>2</sup> Beantragen mehrere gesuchstellende Personen der gleichen Familie Ausbildungsbeiträge, ist dies bei der Berechnung zu berücksichtigen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Wird eine Ausbildung, die gleichwertig im Kanton möglich ist, ausserhalb des Kantons absolviert, sind höchstens die Kosten für den Besuch der Ausbildungsstätte im Kanton massgebend; vorbehalten bleibt der Besuch von ausserkantonalen Ausbildungsstätten, mit denen eine besondere Vereinbarung besteht.
 
-<sup>4</sup> Beim Besuch anerkannter Ausbildungen im Ausland sind unter Vorbehalt der Höchstbeträge die effektiven Kosten zu berücksichtigen.
+<sup>4</sup> Beim Besuch anerkannter Ausbildungen im Ausland sind höchstens die Kosten für den Besuch einer gleichwertigen Ausbildungsstätte im Kanton massgebend und falls eine solche nicht vorhanden ist, einer gleichwertigen Ausbildungsstätte in der Schweiz. Im Übrigen gelten die Höchstansätze. \*
 
-<sup>5</sup> Aus wichtigen Gründen kann die Höhe eines Darlehens ausnahmsweise den finanziellen Bedarf übersteigen.
+<sup>5</sup> Aus wichtigen Gründen kann die Höhe der Ausbildungsbeiträge ausnahmsweise den finanziellen Bedarf übersteigen. Die gesuchstellende Person hat die Gründe schriftlich darzulegen. \*
 
 <sup>6</sup> Der Regierungsrat regelt die Einzelheiten der Berechnung des finanziellen Bedarfs in einer Verordnung.
 
@@ -209,7 +214,7 @@ beschliesst:
 
 ###### Art. 18 4. zumutbare Fremdleistung
 
-<sup>1</sup> Die zumutbare Fremdleistung umfasst das anrechenbare Einkommen der zum Unterhalt verpflichteten Personen zuzüglich eines Anteils des Reinvermögens zwischen 5 Prozent und 10 Prozent abzüglich der stipendienrechtlichen Abzüge.
+<sup>1</sup> Die zumutbare Fremdleistung umfasst das anrechenbare Einkommen der Eltern, der Ehegattin oder des Ehegatten beziehungsweise der Partnerin oder des Partners aus eingetragenen Partnerschaft oder anderer zum Unterhalt verpflichteter Personen zuzüglich eines Anteils des Reinvermögens zwischen 5 Prozent und 10 Prozent abzüglich der stipendienrechtlichen Abzüge. \*
 
 <sup>2</sup> Für die Beurteilung der zumutbaren Fremdleistung wird grundsätzlich auf die rechtskräftige steuerliche Veranlagung des Vorjahres abgestellt. Bei fehlenden oder nicht rechtskräftigen Steuerveranlagungen sowie bei rechtskräftigen Steuerveranlagungen, die älter als 2 Jahre sind, wird auf die aktuellste eingereichte Steuererklärung abgestellt; in diesem Fall werden provisorisch nur 50 Prozent der Ausbildungsbeiträge ausgezahlt.
 
@@ -228,8 +233,8 @@ beschliesst:
 
 <sup>3</sup> Kein Betrag wird gewährt für:
 
-- 1. Studien-, Einschreibungs- und Prüfungsgebühren;
-- 2. den Teil der auf ein Jahr berechneten Betriebskosten, der Fr. 15'000.– übersteigt;
+- 1. \* Schul-, Einschreibungs- und Prüfungsgebühren;
+- 2. \* den Teil der auf ein Jahr berechneten Betriebskosten, der Fr. 16'000.– übersteigt;
 - 3. Betriebskosten von Ausbildungsinstitutionen im Ausland;
 - 4. Kursgelder für Nachdiplomstudien.
 
@@ -287,6 +292,10 @@ beschliesst:
 
 <sup>1</sup> Die beim Inkrafttreten dieses Gesetzes rechtskräftigen Verfügungen bezüglich Ausbildungsbeiträge und Darlehensverträge unterstehen weiterhin dem bisherigen Recht[^3].
 
+###### Art. 28a \* Übergangsbestimmung zur Änderung vom 28. Mai 2025
+
+<sup>1</sup> Für vor dem Inkrafttreten der Änderung vom 28. Mai 2025 rechtskräftig zugesicherte Ausbildungsbeiträge in Form von Stipendien oder Darlehen gelten die bisherigen Bestimmungen.
+
 ###### Art. 29 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
@@ -307,12 +316,44 @@ A 2019, 1632, 2215
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 25.09.2019 | 01.01.2020 | Erlass | Erstfassung | A 2019, 1632, 2215 |
+| 28.05.2025 | 01.01.2026 | Ingress | geändert | 2025-036 |
+| 28.05.2025 | 01.01.2026 | Art. 1 Abs. 1, 5. | geändert | 2025-036 |
+| 28.05.2025 | 01.01.2026 | Art. 1 Abs. 1, 6. | eingefügt | 2025-036 |
+| 28.05.2025 | 01.01.2026 | Art. 5 Abs. 1, 5. | geändert | 2025-036 |
+| 28.05.2025 | 01.01.2026 | Art. 5 Abs. 3 | eingefügt | 2025-036 |
+| 28.05.2025 | 01.01.2026 | Art. 7 Abs. 3 | eingefügt | 2025-036 |
+| 28.05.2025 | 01.01.2026 | Art. 14 Abs. 1, 1. | geändert | 2025-036 |
+| 28.05.2025 | 01.01.2026 | Art. 14 Abs. 1, 2. | geändert | 2025-036 |
+| 28.05.2025 | 01.01.2026 | Art. 14 Abs. 5 | geändert | 2025-036 |
+| 28.05.2025 | 01.01.2026 | Art. 16 Abs. 2 | aufgehoben | 2025-036 |
+| 28.05.2025 | 01.01.2026 | Art. 16 Abs. 4 | geändert | 2025-036 |
+| 28.05.2025 | 01.01.2026 | Art. 16 Abs. 5 | geändert | 2025-036 |
+| 28.05.2025 | 01.01.2026 | Art. 18 Abs. 1 | geändert | 2025-036 |
+| 28.05.2025 | 01.01.2026 | Art. 19 Abs. 3, 1. | geändert | 2025-036 |
+| 28.05.2025 | 01.01.2026 | Art. 19 Abs. 3, 2. | geändert | 2025-036 |
+| 28.05.2025 | 01.01.2026 | Art. 28a | eingefügt | 2025-036 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.09.2019 | 01.01.2020 | Erstfassung | A 2019, 1632, 2215 |
+| Ingress | 28.05.2025 | 01.01.2026 | geändert | 2025-036 |
+| Art. 1 Abs. 1, 5. | 28.05.2025 | 01.01.2026 | geändert | 2025-036 |
+| Art. 1 Abs. 1, 6. | 28.05.2025 | 01.01.2026 | eingefügt | 2025-036 |
+| Art. 5 Abs. 1, 5. | 28.05.2025 | 01.01.2026 | geändert | 2025-036 |
+| Art. 5 Abs. 3 | 28.05.2025 | 01.01.2026 | eingefügt | 2025-036 |
+| Art. 7 Abs. 3 | 28.05.2025 | 01.01.2026 | eingefügt | 2025-036 |
+| Art. 14 Abs. 1, 1. | 28.05.2025 | 01.01.2026 | geändert | 2025-036 |
+| Art. 14 Abs. 1, 2. | 28.05.2025 | 01.01.2026 | geändert | 2025-036 |
+| Art. 14 Abs. 5 | 28.05.2025 | 01.01.2026 | geändert | 2025-036 |
+| Art. 16 Abs. 2 | 28.05.2025 | 01.01.2026 | aufgehoben | 2025-036 |
+| Art. 16 Abs. 4 | 28.05.2025 | 01.01.2026 | geändert | 2025-036 |
+| Art. 16 Abs. 5 | 28.05.2025 | 01.01.2026 | geändert | 2025-036 |
+| Art. 18 Abs. 1 | 28.05.2025 | 01.01.2026 | geändert | 2025-036 |
+| Art. 19 Abs. 3, 1. | 28.05.2025 | 01.01.2026 | geändert | 2025-036 |
+| Art. 19 Abs. 3, 2. | 28.05.2025 | 01.01.2026 | geändert | 2025-036 |
+| Art. 28a | 28.05.2025 | 01.01.2026 | eingefügt | 2025-036 |
 
 [^1]: SR 0.142.112.681
 [^2]: SR 0.632.31
