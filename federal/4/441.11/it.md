@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/355"
 title: "Ordinanza del 4 giugno 2010 sulle lingue nazionali e la comprensione tra le comunità linguistiche (Ordinanza sulle lingue, OLing)"
 short: "OLing"
 lang: "it"
-version: "2022-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/355/20220915/it/xml/fedlex-data-admin-ch-eli-cc-2010-355-20220915-it-xml-12.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/355/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2010-355-20260101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle lingue nazionali e la comprensione<br>tra le comunità lingui
 
 (Ordinanza sulle lingue, OLing)
 
-del 4 giugno 2010 (Stato 15 settembre 2022)
+del 4 giugno 2010 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -79,22 +79,21 @@ Provvedono in particolare affinché gli impiegati, a prescindere dalla comunità
 - b. possano partecipare in misura equivalente ai processi decisionali secondo le loro qualifiche;
 - c. abbiano le stesse opportunità di sviluppo e di carriera.
 
-###### Art. 7[^8] Rappresentanza delle comunità linguistiche<br>nell’Amministrazione federale (art. 20 cpv. 2 LLing e art. 4 cpv. 2 lett. e LPers)
+###### Art. 7[^8] Rappresentanza delle comunità linguistiche nell’Amministrazione federale (art. 20 cpv. 2 LLing e art. 4 cpv. 2 lett. e LPers[^9])
 
-<sup>1</sup>
+<sup>1</sup> La rappresentanza delle comunità linguistiche nelle unità dell’Amministrazione federale di cui all’articolo 1 capoverso 1 lettere a e b OPers[^10], escluso il settore dei Politecnici federali, deve perseguire le fasce percentuali seguenti, anche a livello di quadri:
 
-La rappresentanza delle comunità linguistiche nelle unità dell’Amministrazione federale di cui all’articolo 1 capoverso 1 lettere a e b OPers[^9], escluso il settore dei Politecnici federali, deve perseguire le fasce percentuali seguenti, anche a livello di quadri:
-
-- a. tedesco: 68,5–70,5 %
-- b. francese: 21,5–23,5 %
-- c. italiano: 6,5– 8,5 %
-- d. romancio: 0,5– 1,0 %
+| a. tedesco: | 66,5–68,5 % |
+|---|---|
+| b. francese: | 22,5–24,5 % |
+| c. italiano: | 7,5– 8,5 % |
+| d. romancio: | 0,5– 1,0 %. [^11] |
 
 <sup>2</sup> Le rappresentanze delle comunità linguistiche latine possono superare il limite superiore delle fasce percentuali di cui al capoverso 1 lettere b–d.
 
 <sup>3</sup> Al momento del reclutamento del personale, i datori di lavoro di cui al capoverso 1 provvedono affinché candidati di tutte le comunità linguistiche vengano preselezionati e convocati per un colloquio, sempre che soddisfino i criteri di selezione oggettivi. A parità di qualifica, vengono assunti prioritariamente i candidati provenienti da comunità linguistiche sottorappresentate nell’unità amministrativa interessata; tale preferenza è accordata in particolare per i quadri.
 
-###### Art. 8[^10] Conoscenze linguistiche del personale federale (art. 20 cpv. 1 LLing e art. 4 cpv. 2 lett. e<sup>bis</sup> LPers)
+###### Art. 8[^12] Conoscenze linguistiche del personale federale (art. 20 cpv. 1 LLing e art. 4 cpv. 2 lett. e<sup>bis</sup> LPers[^13])
 
 <sup>1</sup>
 
@@ -108,13 +107,13 @@ I datori di lavoro di cui all’articolo 6 capoverso 1 provvedono affinché:
 
 <sup>3</sup> Se al momento dell’assunzione un quadro non possiede le conoscenze linguistiche richieste, il datore di lavoro prende, entro un anno, le misure necessarie per migliorarle.
 
-<sup>4</sup> Le formazioni necessarie all’acquisizione di competenze linguistiche di cui al capoverso 1 sono considerate formazioni rispondenti ai bisogni del servizio di cui all’articolo 4 capoverso 4 OPers[^11].
+<sup>4</sup> Le formazioni necessarie all’acquisizione di competenze linguistiche di cui al capoverso 1 sono considerate formazioni rispondenti ai bisogni del servizio di cui all’articolo 4 capoverso 4 OPers[^14].
 
-###### Art. 8a[^12] Obiettivi strategici (art. 20 cpv. 1 e 2 LLing)
+###### Art. 8a[^15] Obiettivi strategici (art. 20 cpv. 1 e 2 LLing)
 
 Il Consiglio federale fissa gli obiettivi strategici di promozione del plurilinguismo per ciascuna legislatura.
 
-###### Art. 8b[^13] Delegato federale al plurilinguismo (art. 20 cpv. 1 e 2 LLing)
+###### Art. 8b[^16] Delegato federale al plurilinguismo (art. 20 cpv. 1 e 2 LLing)
 
 <sup>1</sup> Il Consiglio federale nomina un delegato al plurilinguismo (delegato federale al plurilinguismo). Quest’ultimo è aggregato al Dipartimento federale delle finanze.
 
@@ -129,13 +128,13 @@ Il delegato federale al plurilinguismo ha segnatamente i compiti seguenti:
 - e. informare regolarmente il pubblico sul settore del plurilinguismo;
 - f. rappresentare la Confederazione negli organismi nazionali che si occupano della promozione del plurilinguismo.
 
-###### Art. 8c[^14] Attuazione degli obiettivi strategici da parte dei dipartimenti<br>e delle unità amministrative (art. 20 cpv. 1 e 2 LLing)
+###### Art. 8c[^17] Attuazione degli obiettivi strategici da parte dei dipartimenti<br>e delle unità amministrative (art. 20 cpv. 1 e 2 LLing)
 
 <sup>1</sup> I dipartimenti e la Cancelleria federale stabiliscono insieme alle unità amministrative a loro subordinate un catalogo di misure quadriennale destinato all’attuazione degli obiettivi strategici.
 
 <sup>2</sup> Le unità amministrative sono responsabili dell’attuazione del catalogo di misure e prevedono le risorse finanziarie e umane necessarie.
 
-###### Art. 8d[^15] Controllo e analisi (art. 20 cpv. 1 e 2 LLing)
+###### Art. 8d[^18] Controllo e analisi (art. 20 cpv. 1 e 2 LLing)
 
 <sup>1</sup> Il rapporto annuale sulla gestione del personale destinato alle commissioni parlamentari di vigilanza descrive l’evoluzione della rappresentanza delle comunità linguistiche nelle unità di cui all’articolo 7 capoverso 1.
 
@@ -149,7 +148,7 @@ Il delegato federale al plurilinguismo ha segnatamente i compiti seguenti:
 
 # Sezione 2: Promozione della comprensione e degli scambi tra le comunità linguistiche
 
-###### Art. 9[^16] Scambi in ambito scolastico (art. 14 LLing)
+###### Art. 9[^19] Scambi in ambito scolastico (art. 14 LLing)
 
 Per promuovere gli scambi in ambito scolastico sono concessi aiuti finanziari alla Fondazione svizzera per la promozione degli scambi e della mobilità Movetia per:
 
@@ -157,15 +156,15 @@ Per promuovere gli scambi in ambito scolastico sono concessi aiuti finanziari al
 - b. la consulenza, l’accompagnamento e il sostegno di progetti di scambio;
 - c. la documentazione, la valutazione e l’informazione in merito alle offerte e alle attività di scambio.
 
-###### Art. 10 Lingue nazionali nell’insegnamento (art. 16 lett. a e b LLing)[^17]
+###### Art. 10 Lingue nazionali nell’insegnamento (art. 16 lett. a e b LLing)[^20]
 
 Per promuovere le lingue nazionali nell’insegnamento sono concessi aiuti finanziari ai Cantoni per:
 
-- a.[^18] progetti per lo sviluppo di piani e sussidi didattici per l’insegnamento di una seconda e di una terza lingua nazionale che hanno carattere innovativo o presentano un legame con gli obiettivi comuni della Confederazione e dei Cantoni in materia di politica della formazione;
+- a.[^21] progetti per lo sviluppo di piani e sussidi didattici per l’insegnamento di una seconda e di una terza lingua nazionale che hanno carattere innovativo o presentano un legame con gli obiettivi comuni della Confederazione e dei Cantoni in materia di politica della formazione;
 - b. progetti di promozione dell’apprendimento di una lingua nazionale attraverso un insegnamento bilingue;
 - c. la promozione della conoscenza della lingua nazionale locale da parte degli alloglotti prima della scuola elementare.
 
-###### Art. 11[^19] Conoscenza della loro prima lingua da parte degli alloglotti (art. 16 lett. c LLing)
+###### Art. 11[^22] Conoscenza della loro prima lingua da parte degli alloglotti (art. 16 lett. c LLing)
 
 Per promuovere la conoscenza della loro prima lingua da parte degli alloglotti sono concessi aiuti finanziari ai Cantoni per:
 
@@ -173,7 +172,7 @@ Per promuovere la conoscenza della loro prima lingua da parte degli alloglotti s
 - b. il perfezionamento dei docenti;
 - c. lo sviluppo di sussidi didattici.
 
-###### Art. 12[^20] Centro di competenza scientifico per la promozione del plurilinguismo (art. 17 LLing)
+###### Art. 12[^23] Centro di competenza scientifico per la promozione del plurilinguismo (art. 17 LLing)
 
 <sup>1</sup>
 
@@ -186,11 +185,11 @@ Per promuovere la ricerca applicata nel campo delle lingue e del plurilinguismo 
 
 <sup>2</sup> L’Ufficio federale della cultura (UFC) conclude un accordo di prestazioni con l’Istituto di plurilinguismo.
 
-###### Art. 13[^21] Sostegno ad agenzie di stampa (art. 18 lett. a LLing)
+###### Art. 13[^24] Sostegno ad agenzie di stampa (art. 18 lett. a LLing)
 
 Possono essere concessi aiuti finanziari ad agenzie di stampa d’importanza nazionale se informano regolarmente in almeno tre lingue nazionali su temi di politica delle lingue, delle culture e della comprensione da tutte e quattro le regioni linguistiche.
 
-###### Art. 14[^22] Sostegno a organizzazioni e istituzioni (art. 18 lett. b LLing)
+###### Art. 14[^25] Sostegno a organizzazioni e istituzioni (art. 18 lett. b LLing)
 
 <sup>1</sup>
 
@@ -225,7 +224,7 @@ L’ammontare degli aiuti finanziari è stabilito in base:
 
 ###### Art. 15 Sostegno a progetti di enti pubblici (art. 18 lett. c LLing)
 
-<sup>1</sup> Possono essere concessi aiuti finanziari a enti pubblici per progetti utili alla sensibilizzazione o alla creazione di reti ai sensi dell’articolo 14 capoverso 1.[^23]
+<sup>1</sup> Possono essere concessi aiuti finanziari a enti pubblici per progetti utili alla sensibilizzazione o alla creazione di reti ai sensi dell’articolo 14 capoverso 1.[^26]
 
 <sup>2</sup>
 
@@ -257,10 +256,10 @@ Le organizzazioni e istituzioni devono adempiere le seguenti condizioni:
 
 <sup>1</sup>
 
-Per promuovere il plurilinguismo nelle autorità e nelle amministrazioni cantonali e comunali sono concessi aiuti finanziari ai Cantoni plurilingui per l’adempimento dei loro compiti speciali, in particolare per:[^24]
+Per promuovere il plurilinguismo nelle autorità e nelle amministrazioni cantonali e comunali sono concessi aiuti finanziari ai Cantoni plurilingui per l’adempimento dei loro compiti speciali, in particolare per:[^27]
 
 - a. servizi di traduzione e terminologia a favore della comunicazione intracantonale e intercantonale;
-- b.[^25] la formazione e il perfezionamento linguistico e professionale del personale delle amministrazioni per le questioni concernenti il plurilinguismo;
+- b.[^28] la formazione e il perfezionamento linguistico e professionale del personale delle amministrazioni per le questioni concernenti il plurilinguismo;
 - c. progetti di sensibilizzazione del pubblico sul plurilinguismo.
 
 <sup>2</sup>
@@ -271,11 +270,11 @@ Per promuovere il plurilinguismo nel settore dell’istruzione sono concessi ai 
 - b. la formazione e il perfezionamento linguistico dei docenti;
 - c. progetti di promozione dell’apprendimento di una lingua nazionale attraverso un insegnamento bilingue a tutti i livelli scolastici;
 - d. progetti di promozione della frequenza di lezioni in un’altra lingua ufficiale del Cantone a tutti i livelli scolastici;
-- e.[^26] ...
+- e.[^29] ...
 
 # Sezione 4: Salvaguardia e promozione delle lingue e culture romancia e italiana nel Cantone dei Grigioni
 
-###### Art. 18[^27] Misure generali nel Cantone dei Grigioni (art. 22 cpv. 1 lett a LLing)
+###### Art. 18[^30] Misure generali nel Cantone dei Grigioni (art. 22 cpv. 1 lett a LLing)
 
 Per salvaguardare e promuovere le lingue e culture romancia e italiana sono concessi aiuti finanziari al Cantone dei Grigioni al fine di sostenere misure cantonali nei seguenti settori:
 
@@ -295,7 +294,7 @@ Sono concessi aiuti finanziari al Cantone dei Grigioni per sostenere attività s
 - a. elaborazione e realizzazione di misure di salvaguardia e promozione della lingua e cultura romancia;
 - b. sviluppo e rinnovo della lingua;
 - c. insegnamento extrascolastico della lingua e cultura romancia;
-- d. consulenza, mediazione e documentazione.[^28]
+- d. consulenza, mediazione e documentazione.[^31]
 
 <sup>2</sup>
 
@@ -309,7 +308,7 @@ Sono concessi aiuti finanziari al Cantone dei Grigioni per sostenere attività s
 
 ###### Art. 20 Promozione dell’attività editoriale romancia (art. 22 cpv. 1 lett. c LLing)
 
-<sup>1</sup> Sono concessi aiuti finanziari al Cantone dei Grigioni per sostenere editori romanci che si prefiggono di promuovere la letteratura romancia sia per i bambini e i giovani sia per gli adulti.[^29]
+<sup>1</sup> Sono concessi aiuti finanziari al Cantone dei Grigioni per sostenere editori romanci che si prefiggono di promuovere la letteratura romancia sia per i bambini e i giovani sia per gli adulti.[^32]
 
 <sup>2</sup>
 
@@ -331,9 +330,9 @@ Le agenzie di stampa devono in particolare:
 - b. tenere conto degli idiomi romanci e del rumantsch grischun;
 - c. mettere le prestazioni redazionali a disposizione dei media in forma elettronica.
 
-# Sezione 5: Salvaguardia e promozione della lingua e cultura italiana<br>nel Cantone Ticino
+# Sezione 5: Salvaguardia e promozione della lingua e cultura italiana nel Cantone Ticino
 
-###### Art. 22[^30] Misure generali nel Cantone Ticino (art. 22 cpv. 1 lett. a e c LLing)
+###### Art. 22[^33] Misure generali nel Cantone Ticino (art. 22 cpv. 1 lett. a e c LLing)
 
 Per salvaguardare e promuovere la lingua e cultura italiana sono concessi aiuti finanziari al Cantone Ticino al fine di sostenere misure cantonali nei seguenti settori:
 
@@ -342,7 +341,7 @@ Per salvaguardare e promuovere la lingua e cultura italiana sono concessi aiuti 
 - c. manifestazioni e progetti per la promozione della lingua e cultura italiana;
 - d. progetti di terzi concernenti la promozione del plurilinguismo e la salvaguardia e promozione dell’identità linguistico-culturale.
 
-###### Art. 23[^31] Sostegno a organizzazioni e istituzioni (art. 22 cpv. 1 lett. b LLing)
+###### Art. 23[^34] Sostegno a organizzazioni e istituzioni (art. 22 cpv. 1 lett. b LLing)
 
 <sup>1</sup>
 
@@ -356,11 +355,33 @@ Sono concessi aiuti finanziari al Cantone Ticino per sostenere attività sovrare
 
 <sup>3</sup> Gli aiuti finanziari della Confederazione coprono al massimo il 90 per cento delle spese totali dell’organizzazione o dell’istituzione.
 
-###### Art. 24 e 25[^32]
+# Sezione 5a: Salvaguardia e promozione delle lingue e culture romancia e italiana al di fuori delle regioni linguistiche d’origine[^35]
+
+###### Art. 24[^36] Salvaguardia e promozione della lingua e cultura romancia al di fuori delle regioni linguistiche d’origine (art. 22a LLing)
+
+<sup>1</sup>
+
+Per la salvaguardia e la promozione della lingua e cultura romancia al di fuori delle regioni linguistiche d’origine possono essere concessi aiuti finanziari a organizzazioni e istituzioni per progetti nei seguenti settori:
+
+- a. apprendimento e consolidamento della lingua romancia, segnatamente attraverso l’insegnamento scolastico ed extrascolastico per bambini e giovani di lingua romancia oppure lo sviluppo di materiale didattico o per esercizi volto a consolidare le competenze linguistiche e culturali;
+- b. agevolazione nell’uso della lingua romancia, segnatamente mettendo in relazione tra loro le persone di lingua romancia e sensibilizzandole alla propria lingua.
+
+<sup>2</sup> L’ammontare degli aiuti finanziari è stabilito in base alla qualità e all’efficacia dei progetti, nonché alla rilevanza per i destinatari. È data priorità ai progetti realizzati al di fuori del Cantone dei Grigioni.
+
+###### Art. 25[^37] Salvaguardia e promozione della lingua e cultura italiana al di fuori delle regioni linguistiche d’origine (art. 22a LLing)
+
+<sup>1</sup>
+
+Per la salvaguardia e la promozione della lingua e cultura italiana al di fuori delle regioni linguistiche d’origine possono essere concessi aiuti finanziari a organizzazioni e istituzioni per:
+
+- a. progetti culturali e di sensibilizzazione nelle scuole per bambini e giovani che non conoscono la lingua italiana, volti ad aumentarne l’attrattiva come materia scolastica e a risvegliare l’interesse per la lingua e cultura italiana;
+- b. progetti culturali di portata sovraregionale per bambini e giovani di lingua italiana che vivono al di fuori delle regioni linguistiche d’origine, volti a salvaguardare e rafforzare il legame con la lingua e cultura italiana.
+
+<sup>2</sup> L’ammontare degli aiuti finanziari è stabilito in base alla qualità e all’efficacia dei progetti, nonché alla rilevanza per i destinatari.
 
 # Sezione 6: Esecuzione
 
-###### Art. 26[^33] Domande
+###### Art. 26[^38] Domande
 
 <sup>1</sup> Le domande di aiuti finanziari devono essere presentate all’UFC.
 
@@ -372,7 +393,7 @@ Sono concessi aiuti finanziari al Cantone Ticino per sostenere attività sovrare
 
 ###### Art. 27 Procedura e rimedi giuridici
 
-<sup>1</sup> In merito alle domande di aiuti finanziari decide l’UFC. Per le domande di promozione secondo gli articoli 10 e 11 si fonda su una raccomandazione della Conferenza svizzera dei direttori cantonali della pubblica educazione.[^34]
+<sup>1</sup> In merito alle domande di aiuti finanziari decide l’UFC. Per le domande di promozione secondo gli articoli 10 e 11 si fonda su una raccomandazione della Conferenza svizzera dei direttori cantonali della pubblica educazione.[^39]
 
 <sup>2</sup> La procedura e i rimedi giuridici sono retti dalle disposizioni generali dell’amministrazione della giustizia federale.
 
@@ -380,9 +401,9 @@ Sono concessi aiuti finanziari al Cantone Ticino per sostenere attività sovrare
 
 <sup>1</sup> Gli aiuti finanziari sono concessi entro i limiti dei crediti stanziati.
 
-<sup>2</sup> Se gli aiuti finanziari richiesti superano i mezzi disponibili, il Dipartimento federale dell’interno istituisce un ordine di priorità per la valutazione delle domande ai sensi dell’articolo 13 capoverso 2 della legge del 5 ottobre 1990[^35] sui sussidi.
+<sup>2</sup> Se gli aiuti finanziari richiesti superano i mezzi disponibili, il Dipartimento federale dell’interno istituisce un ordine di priorità per la valutazione delle domande ai sensi dell’articolo 13 capoverso 2 della legge del 5 ottobre 1990[^40] sui sussidi.
 
-###### Art. 29[^36]
+###### Art. 29[^41]
 
 # Sezione 7: Disposizioni finali
 
@@ -402,49 +423,54 @@ Allegato
 
 I
 
-L’ordinanza del 26 giugno 1996[^37] sugli aiuti finanziari per la salvaguardia e la promozione della lingua e cultura romancia e italiana è abrogata.
+L’ordinanza del 26 giugno 1996[^42] sugli aiuti finanziari per la salvaguardia e la promozione della lingua e cultura romancia e italiana è abrogata.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^38]
+…[^43]
 
 [^1]: RS 441.1
-[^2]: Nuovo testo giusta il n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^2]: Nuovo testo giusta la cifra I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
 [^3]: Nuovo testo giusta l’all. n. 3 dell’O del 10 nov. 2021, in vigore dal 1° lug. 2022 (RU 2021 692).
-[^4]: Nuovo testo giusta il n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
-[^5]: Nuovo testo giusta il n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
-[^6]: Nuovo testo giusta il n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^4]: Nuovo testo giusta la cifra I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^5]: Nuovo testo giusta la cifra I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^6]: Nuovo testo giusta la cifra I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
 [^7]: RS 172.220.111.3
-[^8]: Nuovo testo giusta il n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
-[^9]: RS 172.220.111.3
-[^10]: Nuovo testo giusta il n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
-[^11]: RS 172.220.111.3
-[^12]: Introdotto dal n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
-[^13]: Introdotto dal n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
-[^14]: Introdotto dal n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
-[^15]: Introdotto dal n. I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
-[^16]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^17]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^18]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^19]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^20]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^21]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^22]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^23]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^24]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^25]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^26]: Abrogata dal n. I dell’O del 24 ago. 2022, con effetto dal 15 set. 2022 (RU 2022 488).
-[^27]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^28]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^29]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^30]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^31]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^32]: Abrogati dal n. I dell’O del 24 ago. 2022, con effetto dal 15 set. 2022 (RU 2022 488).
-[^33]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^34]: Nuovo testo giusta il n. I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
-[^35]: RS 616.1
-[^36]: Abrogato dal n. I dell’O del 24 ago. 2022, con effetto dal 15 set. 2022 (RU 2022 488).
-[^37]: [RU 1996 2283]
-[^38]: Le mod. possono essere consultate alla RU 2010 2653.
+[^8]: Nuovo testo giusta la cifra I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^9]: L del 24 mar. 2020 sul personale federale (RS 172.220.1).
+[^10]: RS 172.220.111.3
+[^11]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 681).
+[^12]: Nuovo testo giusta la cifra I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^13]: L del 24 mar. 2020 sul personale federale (RS 172.220.1).
+[^14]: RS 172.220.111.3
+[^15]: Introdotto dalla cifra I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^16]: Introdotto dalla cifra I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^17]: Introdotto dalla cifra I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^18]: Introdotto dalla cifra I dell’O del 27 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2987).
+[^19]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^20]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^21]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^22]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^23]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^24]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^25]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^26]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^27]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^28]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^29]: Abrogata dalla cifra I dell’O del 24 ago. 2022, con effetto dal 15 set. 2022 (RU 2022 488).
+[^30]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^31]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^32]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^33]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^34]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^35]: Introdotto dalla cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 681).
+[^36]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 681).
+[^37]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 681).
+[^38]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^39]: Nuovo testo giusta la cifra I dell’O del 24 ago. 2022, in vigore dal 15 set. 2022 (RU 2022 488).
+[^40]: RS 616.1
+[^41]: Abrogato dalla cifra I dell’O del 24 ago. 2022, con effetto dal 15 set. 2022 (RU 2022 488).
+[^42]: [RU 1996 2283]
+[^43]: Le mod. possono essere consultate alla RU 2010 2653.
