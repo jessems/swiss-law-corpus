@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.121"
 title: "Bauverordnung"
 lang: "de"
-version: "2025-04-01"
-source: "https://www.lexfind.ch/tolv/251600/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256952/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1539"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 713.121
 
 Bauverordnung (BauV)
-Vom 25. Mai 2011 (Stand 1. April 2025)
+Vom 25. Mai 2011 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 15 des Bundesgesetzes über Zweitwohnungen (Zweitwohnungsgesetz, ZWG) vom 20. März 2015 1), § 91 Abs. 2bis der Kantonsverfassung, die §§ 17
@@ -248,8 +248,8 @@ den Genehmigungsentscheid abgelöst worden ist.
 kantonale Nutzungspläne gemäss § 10 BauG.
 § 15
 
-Empfehlungen für Nutzungspläne und regionale Sachpläne (§§ 12a und 23
-BauG)
+Empfehlungen für Nutzungspläne und regionale Sachpläne
+(§§ 12a und 23 BauG)
 1 Das Departement erlässt Empfehlungen für Vorgehen und Inhalt sowie technische
 Richtlinien für die Form der Nutzungspläne und regionalen Sachpläne (wie Massstab,
 Datenmodelle und Datenabgabe, Mustererlasse, notwendige Beilagen, Anzahl
@@ -543,8 +543,8 @@ Bau, Verkehr und Umwelt.
 5. Energetische Sanierung
 § 36
 
-Energetische Sanierung von Bauten und Anlagen (§ 51 Abs. 2 BauG,
-Art. 45 Abs. 4 EnG 9)) *
+Energetische Sanierung von Bauten und Anlagen
+(§ 51 Abs. 2 BauG, Art. 45 Abs. 4 EnG 9)) *
 1 Bei bestehenden Bauten und Anlagen ist eine für die Wärmedämmung oder zur besseren Nutzung einheimischer erneuerbarer Energien erforderliche Abweichung von
 den Vorschriften betreffend Gebäudemasse, Abstände und Baulinien um höchstens
 20 cm zulässig. Ebenfalls ist eine dadurch entstehende Überschreitung der Nutzungsziffern erlaubt. *
@@ -895,11 +895,12 @@ anderen Plakaten während maximal sechs Wochen vor dem Beginn der Veranstaltung 
 insbesondere Abstandsvorschriften, nicht eingehalten werden. *
 5
 Eine Nutzung, die erhebliche Auswirkungen auf die Umwelt hat, ist baubewilligungspflichtig, auch wenn die Nutzung selbst nur kurz dauert.
-§ 49a * Solaranlagen (Art. 18a RPG 29) und 32a RPV 30))
+§ 49a * Solaranlagen (Art. 18a RPG 29), Art. 32a und 32abis RPV 30)) *
 1 Solaranlagen auf Gebäuden in Industrie-, Arbeits- und Gewerbezonen sind baubewilligungsfrei, auch wenn sie auf Schrägdächern bei paralleler Anordnung zur Dachfläche diese im rechten Winkel um mehr als 20 cm und auf Flachdächern die
 Dachrandkante um mehr als 1 m überragen. Die übrigen Voraussetzungen der Bundesgesetzgebung an die genügende Anpassung gelten unverändert. *
-2 Solaranlagen auf Gebäuden unter Substanzschutz oder in Zonen mit erhöhten Anforderungen an das Orts- und Landschaftsbild, namentlich Weilerzonen mit Ortsbild
-von nationaler Bedeutung, Dorf-, Altstadt- oder Kernzonen, bedürfen einer Baubewilligung.
+2 Solaranlagen auf oder an Gebäuden unter Substanzschutz oder in Zonen mit erhöhten Anforderungen an das Orts- und Landschaftsbild, namentlich Weilerzonen mit
+Ortsbild von nationaler Bedeutung, Dorf-, Altstadt- oder Kernzonen, bedürfen einer
+Baubewilligung. *
 
 28)
 
@@ -1033,8 +1034,8 @@ lässt der Gemeinderat das Gesuch nachträglich profilieren sowie publizieren un
 713.121
 § 55
 
-Kantonale und eidgenössische Bewilligungen und Zustimmungen (§ 64
-BauG)
+Kantonale und eidgenössische Bewilligungen und Zustimmungen
+(§ 64 BauG)
 1 Bestehen unter mehreren kantonalen oder eidgenössischen Bewilligungen und Zustimmungen Widersprüche, sucht die Abteilung für Baubewilligungen eine einvernehmliche Lösung, die allen Vorschriften entspricht.
 2 Die Abteilung für Baubewilligungen übermittelt dem Gemeinderat die Entscheide
 der kantonalen und eidgenössischen Behörden.
@@ -1053,10 +1054,6 @@ Rechtskraft das definitive Baugesuch eingereicht wird.
 Rechtskraft mit den Bauarbeiten begonnen wird.
 3 Der Bau beginnt mit den Aushubarbeiten. Ist kein Aushub notwendig, stellt jede für
 sich allein baubewilligungspflichtige Massnahme den Baubeginn dar.
-
-25
-
-713.121
 § 58
 Baukontrolle (§§ 64, 159 BauG)
 1 Dem Gemeinderat ist rechtzeitig Mitteilung zu machen über
@@ -1066,6 +1063,10 @@ Erdgeschosskote markiert sein muss,
 b)
 das bevorstehende Eindecken von Leitungsgräben (Wasser- und Energieversorgung, Kanalisation), das bevorstehende Versetzen von Tanks und bei Zivilschutzräumen das Verlegen der Armierung vor dem Zuschalen der Wände und
 vor dem Einbringen des Betons für die Decke,
+
+25
+
+713.121
 c)
 die Fertigstellung der Feuerungsanlagen und die Beendigung des Rohbaus,
 d) * die Beendigung der Bauten und Anlagen vor ihrer Benutzung. Die Bauherrschaft und die für das Projekt verantwortliche Person bestätigen schriftlich, dass
@@ -1089,15 +1090,14 @@ Einwendungsverfahren (§ 4 BauG)
 § 61
 Rechtsmittel
 1 Gegen Entscheide des Gemeinderats in Anwendung der Baugesetzgebung kann innert 30 Tagen seit Zustellung beim Departement Bau, Verkehr und Umwelt Beschwerde geführt werden, soweit keine andere Behörde als zuständig erklärt wird.
+2 Beruht der Entscheid des Gemeinderats auf einem Teilentscheid eines Departements
+und richtet sich ein Beschwerdeantrag gegen diesen Teilentscheid, ist der Regierungsrat zuständig.
+3
+Der Beschwerdeentscheid ist beim Verwaltungsgericht anfechtbar. *
 
 26
 
 713.121
-2 Beruht der Entscheid des Gemeinderats auf einem Teilentscheid eines Departements
-
-und richtet sich ein Beschwerdeantrag gegen diesen Teilentscheid, ist der Regierungsrat zuständig.
-3 Der Beschwerdeentscheid ist beim Verwaltungsgericht anfechtbar. *
-
 13. Schluss- und Übergangsbestimmungen
 § 62
 Inkrafttreten
@@ -1117,7 +1117,8 @@ Baubegriffe der IVHB übernommen hat. Bis dies erfolgt ist, gilt § 16 Abs. 1 AB
 gemäss Anhang 3. *
 § 64
 Altrechtliche Nutzungspläne
-1 Die Gemeinden passen ihre allgemeinen Nutzungspläne bis spätestens zehn Jahre
+1
+Die Gemeinden passen ihre allgemeinen Nutzungspläne bis spätestens zehn Jahre
 nach Inkraftsetzung dieser Verordnung an die neuen Baubegriffe und Messweisen der
 IVHB an. Solange eine Anpassung nicht erfolgt ist, gelten anstelle der Bestimmungen
 im Titel 3 (Baubegriffe und Messweisen) die Bestimmungen der Allgemeinen Verordnung zum Baugesetz (ABauV) vom 23. Februar 1994, wie sie im Anhang 3 aufgeführt sind.
@@ -1537,6 +1538,8 @@ Beschluss
 25.09.2024
 25.09.2024
 25.09.2024
+19.11.2025
+19.11.2025
 
 30
 
@@ -1595,6 +1598,8 @@ Inkrafttreten
 01.04.2025
 01.04.2025
 01.04.2025
+01.01.2026
+01.01.2026
 
 Element
 Titel 5bis
@@ -1651,6 +1656,8 @@ Titel 5bis
 § 49a Abs. 3
 § 49a Abs. 4
 § 49b
+§ 49a
+§ 49a Abs. 2
 
 Änderung
 eingefügt
@@ -1707,6 +1714,8 @@ geändert
 geändert
 aufgehoben
 eingefügt
+Titel geändert
+geändert
 
 AGS Fundstelle
 2021/12-25
@@ -1763,6 +1772,8 @@ AGS Fundstelle
 2024/10-09
 2024/10-09
 2024/10-09
+2025/08-19
+2025/08-19
 
 713.121
 Änderungstabelle - Nach Paragraph
@@ -2136,7 +2147,9 @@ Element
 § 49 Abs. 3
 § 49 Abs. 4
 § 49a
+§ 49a
 § 49a Abs. 1
+§ 49a Abs. 2
 § 49a Abs. 3
 § 49a Abs. 3
 § 49a Abs. 4
@@ -2194,7 +2207,9 @@ Beschluss
 25.08.2021
 25.08.2021
 29.10.2014
+19.11.2025
 11.01.2023
+19.11.2025
 25.08.2021
 25.09.2024
 25.09.2024
@@ -2250,7 +2265,9 @@ Inkrafttreten
 01.11.2021
 01.11.2021
 01.01.2015
+01.01.2026
 27.02.2023
+01.01.2026
 01.11.2021
 01.04.2025
 01.04.2025
@@ -2306,6 +2323,8 @@ geändert
 geändert
 geändert
 eingefügt
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -2362,7 +2381,9 @@ AGS Fundstelle
 2021/12-25
 2021/12-25
 2014/6-10
+2025/08-19
 2023/03-04
+2025/08-19
 2021/12-25
 2024/10-09
 2024/10-09
