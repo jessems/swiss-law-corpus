@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/252387/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257076/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Sicherheitsdirektion (Do SID)
-Vom 17. Dezember 2024 (Stand 1. Januar 2025)
+Vom 17. Dezember 2024 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841), das Gesetz über die Organisation des Regierungsrats und der
@@ -468,12 +468,12 @@ a.
 Leitung:
 1.
 Adoptionen und Namensänderungen;
-b.
-Abteilung Support:
+b. * Abteilung Zentrale Dienste:
 1.
 Finanzen;
+*
 2.
-Supportdienste;
+Dienste;
 3.
 IT/Digitalisierung;
 c.
@@ -645,6 +645,26 @@ Erstfassung
 
 GS 2024.076
 
+16.12.2025
+
+01.01.2026
+
+§ 26 Abs. 1, Bst. b.
+
+geändert
+
+GS 2025.079
+
+16.12.2025
+
+01.01.2026
+
+§ 26 Abs. 1, Bst. b., 2.
+
+geändert
+
+GS 2025.079
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2024.076
@@ -673,6 +693,26 @@ Erlass
 Erstfassung
 
 GS 2024.076
+
+§ 26 Abs. 1, Bst. b.
+
+16.12.2025
+
+01.01.2026
+
+geändert
+
+GS 2025.079
+
+§ 26 Abs. 1, Bst. b., 2.
+
+16.12.2025
+
+01.01.2026
+
+geändert
+
+GS 2025.079
 
 * Änderungstabellen am Schluss des Erlasses
 
