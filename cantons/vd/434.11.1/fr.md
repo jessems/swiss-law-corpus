@@ -1,102 +1,65 @@
 ---
 jurisdiction: "VD"
 number: "434.11.1"
-title: "ARRÊTÉ concernant le \"Fonds du Musée cantonal d'archéologie et d'histoire\""
+title: "RÈGLEMENT concernant le Fonds des musées cantonaux d'archéologie et des sciences naturelles"
 lang: "fr"
-version: "2020-07-10"
-source: "https://www.lexfind.ch/tolv/209309/fr"
+version: "2026-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/434.11.1?id=ef7e08e3-9473-4349-aeb3-24e1ccb7f652"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22825"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 10.07.2020 (Actuelle)
-Document généré le : 06.10.2021
+RÈGLEMENT
 
-ARRÊTÉ
-434.11.1
-concernant le "Fonds du Musée cantonal d'archéologie et
-d'histoire"
-(AF-PMCAH)
-du 4 décembre 1996
+concernant le Fonds des musées cantonaux d'archéologie et des sciences naturelles
+
+(RF-MASN)
+
+du 25 février 2026
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu le préavis du Département de l'instruction publique et des cultes [A]
+
+vu les articles 30 et 37 de la loi du 8 avril 2014 sur le patrimoine mobilier et immatériel (LPMI)[^1]
+
+vu le préavis du Département des institutions, de la culture, des infrastructures et des ressources humaines
+
 arrête
-[A]
 
-Voir l'organigramme de l'Etat de Vaud
+###### Art. 1 Objet et but
 
-Art. 1
-1 Sous le nom de «Fonds du Musée cantonal d'archéologie et d'histoire», il est créé un fonds dont le
+<sup>1</sup> Le Fonds des musées cantonaux d'archéologie et des sciences naturelles institué par la LPMI[^1] a pour but de permettre aux musées cantonaux de répondre à leurs missions particulières, notamment la conservation, la restauration, les travaux de recherches et les publications scientifiques.
 
-capital de départ a été constitué par la réunion du livret de dépôt (CFV 394 437.7) portant la rubrique
-«Musée de la Cathédrale» (résultant du solde de trois tranches annuelles budgétaires de 1985 à 1987)
-et du solde du livret de dépôt (CFV 884.149 portant l'intitulé «Musée archéologie et histoire»).
+###### Art. 2 Financement
 
-Art. 2
+<sup>1</sup> Le fonds est alimenté par :
 
-1
+- a. un crédit annuel spécifique porté au budget du Département en charge de la culture (ci-après le département) ;
+- b. des dons, des legs et des contributions ponctuelles de tiers liés aux buts exposés à l'article premier.
 
-1 Le fonds a pour but de permettre au Musée cantonal d'archéologie et d'histoire de mettre en valeur les
+###### Art. 3 Gestion
 
-collections cantonales, notamment par des restaurations ainsi que des expositions temporaires, des
-documents iconographiques, des créations de fac-similés et des animations, ainsi que de couvrir les
-frais de toutes natures liés à ces opérations destinées au plus large public.
+<sup>1</sup> Le fonds figure au bilan de l'Etat. Sa gestion financière est assurée par le département et sa direction en charge de la culture (ci-après la direction).
 
-Art. 3
+###### Art. 4 Commission
 
-1
+<sup>1</sup> Les ressources du fonds sont affectées aux musées par une commission ad hoc composée du Directeur général en charge de la culture ou son représentant, qui la préside, du directeur du Musée cantonal d'archéologie et d'histoire, du directeur du Naturéum et du directeur des Site et Musée romains d'Avenches.
 
-1 Le fonds est alimenté par :
+<sup>2</sup> La commission se réunit au minimum une fois par année pour valider la planification financière du capital du Fonds et affecter les montants.
 
-a.
+<sup>3</sup> La direction renseigne la commission trimestriellement sur le suivi financier du Fonds.
 
-un crédit annuel porté au budget du département en charge de la culture (ci-après : le département) ;
+<sup>4</sup> La commission veille à ce que les dons, legs et contributions de tiers reçus ou obtenus par un musée soient en principe affectés aux projets du musée concerné.
 
-b.
+###### Art. 5 Compétences
 
-des prestations facturées par le Musée cantonal d'archéologie et d'histoire ;
+<sup>1</sup> Le Directeur général en charge de la culture a qualité pour engager les dépenses conformes aux buts définis à l'article premier sur la base de la planification financière validée par la Commission.
 
-c.
+###### Art. 6 Abrogation
 
-des dons ou legs conformes à la destination du fonds.
+<sup>1</sup> L'arrêté concernant le Fonds du Musée cantonal d'archéologie et d'histoire du 4 décembre 1996 est abrogé.
 
-Art. 4
+###### Art. 7 Entrée en vigueur
 
-1
+<sup>1</sup> Le Département en charge de la culture est chargé de l'exécution du présent règlement qui entre en vigueur au 1er janvier 2026.
 
-1 L'affectation du fonds est de la compétence :
-
-1
-
-Modifié par le arrêté du 01.07.2020 entré en vigueur le 10.07.2020
-
-1
-
-a.
-
-du directeur du Musée cantonal d'archéologie et d'histoire jusqu'à concurrence d'un montant de Fr.
-15'000.- ;
-
-b.
-
-du chef du service en charge de la culture jusqu'à Fr. 100'000.- ;
-
-c.
-
-du chef du département jusqu'à Fr. 250'000.- ;
-
-d.
-
-du Conseil d'Etat au-delà de Fr. 250'000.-.
-
-Art. 5
-1 Le fonds est administré par la direction du Musée cantonal d'archéologie et d'histoire et géré par le
-
-Département des finances.
-
-Art. 6
-1 Le Département de l'instruction publique et des cultes [A] est chargé de l'exécution du présent arrêté
-
-qui entre immédiatement en vigueur.
-
-2
+[^1]: Loi du 08.04.2014 sur le patrimoine mobilier et immatériel (BLV 446.12)
