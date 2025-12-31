@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordinanza del 29 febbraio 1988 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Ordinanza sulla caccia, OCP)"
 short: "OCP"
 lang: "it"
-version: "2025-11-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20251112/it/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20251112-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla caccia e la protezione dei mammiferi <br>e degli uccelli selv
 
 (Ordinanza sulla caccia, OCP)
 
-del 29 febbraio 1988 (Stato 12 novembre 2025)
+del 29 febbraio 1988 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -578,23 +578,15 @@ I Cantoni controllano se i responsabili delle aziende detentrici di animali o gl
 
 <sup>1</sup>
 
-L’UFAM si assume al massimo il 50 per cento dei costi delle seguenti misure dei Cantoni:
+L’UFAM si assume al massimo l’80 per cento dei costi delle seguenti misure dei Cantoni:
 
 - a. pianificazione individuale per la prevenzione dei conflitti con cani da protezione del bestiame riconosciuti in aziende agricole nonché in aziende d’estivazione e aziende con pascoli comunitari;
 - b. pianificazione per la separazione dei percorsi per mountain bike e dei sentieri dalle zone d’impiego di cani da protezione del bestiame riconosciuti, purché la pianificazione di cui alla lettera a lo richieda, nonché attuazione delle misure;
-- c. pianificazione regionale per la prevenzione dei conflitti con gli orsi;
-- d. misure ragionevolmente esigibili per la protezione del bestiame e delle api di cui all’articolo 10b capoversi 2 e 3.
+- c. pianificazione regionale per la prevenzione dei conflitti con gli orsi.
 
-<sup>2</sup>
+<sup>2</sup> L’UFAM si assume l’80 per cento dei costi delle misure di protezione del bestiame e delle api ragionevolmente esigibili secondo l’articolo 10*b* capoversi 2 e 3.
 
-L’UFAM ripartisce i fondi per la partecipazione ai costi dei Cantoni per le misure di cui al capoverso 1 lettera d in funzione dell’incidenza delle misure adottate, sulla base dei seguenti criteri:
-
-- a. effettivo di lupi della Svizzera;
-- b. effettivo di ovini e caprini di età superiore a un anno presenti sulla superficie utile agricola di aziende di base;
-- c. effettivo di ovini e caprini in estivazione per i quali viene corrisposto un contributo supplementare secondo l’articolo 47*b* OPD[^76];
-- d. effettivo di cani da protezione del bestiame riconosciuti secondo l’articolo 10*d* capoverso 2.
-
-###### Art. 10g[^77] Misure ragionevolmente esigibili per la prevenzione dei danni causati da castori e lontre
+###### Art. 10g[^76] Misure ragionevolmente esigibili per la prevenzione dei danni causati da castori e lontre
 
 <sup>1</sup>
 
@@ -615,7 +607,7 @@ Per la prevenzione dei danni causati da lontre a impianti di piscicoltura e di s
 - a. recinzioni di protezione elettrificate;
 - b. altre misure dei Cantoni.
 
-###### Art. 10h[^78] Contributi di promozione per la prevenzione dei danni causati da castori
+###### Art. 10h[^77] Contributi di promozione per la prevenzione dei danni causati da castori
 
 <sup>1</sup>
 
@@ -633,7 +625,7 @@ L’UFAM si assume al massimo il 30 per cento dei costi delle seguenti misure de
 
 <sup>3</sup> Se le misure di cui al capoverso 1 sono realizzate nel quadro di una pianificazione cantonale generale secondo il capoverso 2, la Confederazione si assume al massimo il 50 per cento dei costi.
 
-###### Art. 10i[^79] Sistema d’informazione e documentazione sui grandi predatori
+###### Art. 10i[^78] Sistema d’informazione e documentazione sui grandi predatori
 
 <sup>1</sup> In collaborazione con i Cantoni, l’UFAM gestisce un sistema d’informazione e documentazione sui grandi predatori (GRIDS), che serve, in particolare, a risarcire le predazioni di animali da reddito, adottare misure di regolazione, ordinare singoli abbattimenti ed elaborare statistiche sui danni.
 
@@ -651,11 +643,11 @@ I Cantoni registrano in GRIDS i dati necessari secondo il capoverso 1, in partic
 
 GRIDS è collegato con i seguenti sistemi d’informazione:
 
-- a. sistema d’informazione sulla politica agricola (AGIS) secondo l’articolo 165*c* della legge federale del 29 aprile 1998[^80] sull’agricoltura;
-- b. banca dati sui cani (AMICUS) secondo l’articolo 30 capoverso 2 LFE[^81];
+- a. sistema d’informazione sulla politica agricola (AGIS) secondo l’articolo 165*c* della legge federale del 29 aprile 1998[^79] sull’agricoltura;
+- b. banca dati sui cani (AMICUS) secondo l’articolo 30 capoverso 2 LFE[^80];
 - c. banca dati sul traffico di animali (BDTA) secondo l’articolo 45*b* LFE.
 
-# Sezione 4: Ricerca, documentazione e consulenza[^82]
+# Sezione 4: Ricerca, documentazione e consulenza[^81]
 
 ###### Art. 11 Ricerca su mammiferi e uccelli selvatici
 
@@ -665,7 +657,7 @@ GRIDS è collegato con i seguenti sistemi d’informazione:
 
 <sup>3</sup> Per promuovere la ricerca scientifica, l’UFAM può, d’intesa con gli organi cantonali della caccia, rivolgersi a guardacaccia o a persone autorizzate alla caccia.
 
-###### Art. 12[^83] Centro svizzero di ricerca, documentazione e consulenza per la gestione della fauna selvatica
+###### Art. 12[^82] Centro svizzero di ricerca, documentazione e consulenza per la gestione della fauna selvatica
 
 <sup>1</sup> L’UFAM gestisce il Centro svizzero di ricerca, documentazione e consulenza per la gestione della fauna selvatica.
 
@@ -709,15 +701,15 @@ La somma minima di copertura dell’assicurazione per la responsabilità civile 
 
 # Sezione 6: Esecuzione
 
-###### Art. 15 Esecuzione della legge sulla caccia[^84] da parte dei Cantoni
+###### Art. 15 Esecuzione della legge sulla caccia[^83] da parte dei Cantoni
 
 <sup>1</sup> I Cantoni emanano disposizioni d’esecuzione entro cinque anni dall’entrata in vigore della legge sulla caccia.
 
-<sup>2</sup> Nei loro piani direttori e di utilizzazione, essi tengono conto delle esigenze della protezione delle specie e dei biotopi.[^85]
+<sup>2</sup> Nei loro piani direttori e di utilizzazione, essi tengono conto delle esigenze della protezione delle specie e dei biotopi.[^84]
 
-###### Art. 15a[^86] Esecuzione della legge sulla caccia da parte della Confederazione
+###### Art. 15a[^85] Esecuzione della legge sulla caccia da parte della Confederazione
 
-Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono in tal ambito anche la presente ordinanza. Esse consultano i Cantoni prima di prendere una decisione. La collaborazione dell’UFAM è retta dagli articoli 62*a* e 62*b* della legge federale del 21 marzo 1997[^87] sull’organizzazione del Governo e dell’Amministrazione.
+Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono in tal ambito anche la presente ordinanza. Esse consultano i Cantoni prima di prendere una decisione. La collaborazione dell’UFAM è retta dagli articoli 62*a* e 62*b* della legge federale del 21 marzo 1997[^86] sull’organizzazione del Governo e dell’Amministrazione.
 
 ###### Art. 16 Statistica federale della caccia
 
@@ -733,11 +725,11 @@ L’UFAM consegna ogni anno ai Cantoni un elenco delle persone cui è stata riti
 
 <sup>1</sup> L’UFAM vigila sull’esecuzione della legge sulla caccia.
 
-<sup>2</sup> Esso emana le disposizioni secondo l’articolo 10 capoversi 1 e 3 e l’articolo 11 capoverso 1.[^88]
+<sup>2</sup> Esso emana le disposizioni secondo l’articolo 10 capoversi 1 e 3 e l’articolo 11 capoverso 1.[^87]
 
-<sup>3</sup> Esso stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^89] sulla geoinformazione.[^90]
+<sup>3</sup> Esso stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio 2008[^88] sulla geoinformazione.[^89]
 
-###### Art. 18<sup>bis</sup>[^91] Modifica degli elenchi di cui agli allegati 1 e 2
+###### Art. 18<sup>bis</sup>[^90] Modifica degli elenchi di cui agli allegati 1 e 2
 
 Se acquisisce nuove conoscenze sull’invasività delle specie animali o sulla loro propagazione naturale, dopo aver sentito i servizi federali coinvolti e gli ambienti interessati il Dipartimento adegua gli elenchi di cui agli allegati 1 e 2.
 
@@ -745,19 +737,19 @@ Se acquisisce nuove conoscenze sull’invasività delle specie animali o sulla l
 
 ###### Art. 19 Diritto previgente: abrogazione
 
-L’ordinanza d’esecuzione, del 7 giugno 1971[^92], della legge federale su la caccia e la protezione degli uccelli è abrogata.
+L’ordinanza d’esecuzione, del 7 giugno 1971[^91], della legge federale su la caccia e la protezione degli uccelli è abrogata.
 
 ###### Art. 20 Modificazione del diritto vigente
 
-…[^93]
+…[^92]
 
-###### Art. 21[^94]
+###### Art. 21[^93]
 
 ###### Art. 22 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 1988.
 
-# Disposizione transitoria della modifica del 13 dicembre 2024[^95]
+# Disposizione transitoria della modifica del 13 dicembre 2024[^94]
 
 Le munizioni a palla singola contenenti piombo a partire da un calibro di 6 mm sono ammesse fino al 31 dicembre 2029.
 
@@ -790,7 +782,7 @@ Allegato 1
 | Cygnus atratus | Cigno nero |
 | Myiopsitta monachus | Parrocchetto monaco |
 | Psittacula krameri | Parrocchetto dal collare |
-|  | Ibridi fra animali selvatici e animali domestici che secondo l’articolo 86 dell’ordinanza del 23 aprile 2008[^96] sulla protezione degli animali sono equiparati agli animali selvatici. |
+|  | Ibridi fra animali selvatici e animali domestici che secondo l’articolo 86 dell’ordinanza del 23 aprile 2008[^95] sulla protezione degli animali sono equiparati agli animali selvatici. |
 
 Allegato 2
 
@@ -1309,25 +1301,24 @@ Allegato 4
 [^72]: Correzione del 12 nov. 2025 (RU 2025 699).
 [^73]: RS 455.1
 [^74]: Introdotto dalla cifra I dell’O del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
-[^75]: Introdotto dalla cifra I dell’O del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
-[^76]: RS 910.13
+[^75]: Introdotto dalla cifra I dell’O del 13 dic. 2024 (RU 2025 12). Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 771).
+[^76]: Introdotto dalla cifra I dell’O del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
 [^77]: Introdotto dalla cifra I dell’O del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
 [^78]: Introdotto dalla cifra I dell’O del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
-[^79]: Introdotto dalla cifra I dell’O del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
-[^80]: RS 910.1
-[^81]: RS 916.40
+[^79]: RS 910.1
+[^80]: RS 916.40
+[^81]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
 [^82]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
-[^83]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 12).
-[^84]: Nuova espr. giusta la cifra I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683). Di detta mod. é tenuto conto in tutto il testo.
-[^85]: Introdotto dalla cifra I n. 6 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
-[^86]: Introdotto dalla cifra II n. 19 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^87]: RS 172.010
-[^88]: Introdotto dalla cifra I n. 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
-[^89]: RS 510.620
-[^90]: Introdotto dall’all. 2 n. 14 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
-[^91]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-[^92]: [RU 1971 851]
-[^93]: Le mod. possono essere consultate alla RU 1988 517
-[^94]: Abrogato dalla cifra I dell’O del 27 giu. 2012, con effetto dal 15 lug. 2012 (RU 2012 3683).
-[^95]: RU 2025 12
-[^96]: RS 455.1
+[^83]: Nuova espr. giusta la cifra I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683). Di detta mod. é tenuto conto in tutto il testo.
+[^84]: Introdotto dalla cifra I n. 6 dell’O del 28 gen. 2015 che adegua ordinanze nel settore ambientale, legate in particolare agli accordi programmatici per il periodo 2016–2019, in vigore dal 1° mar. 2015 (RU 2015 427).
+[^85]: Introdotto dalla cifra II n. 19 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^86]: RS 172.010
+[^87]: Introdotto dalla cifra I n. 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+[^88]: RS 510.620
+[^89]: Introdotto dall’all. 2 n. 14 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
+[^90]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+[^91]: [RU 1971 851]
+[^92]: Le mod. possono essere consultate alla RU 1988 517
+[^93]: Abrogato dalla cifra I dell’O del 27 giu. 2012, con effetto dal 15 lug. 2012 (RU 2012 3683).
+[^94]: RU 2025 12
+[^95]: RS 455.1
