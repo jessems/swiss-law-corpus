@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/184"
 title: "Ordonnance du DFI du 15 mars 2022 sur les régions de primes"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/184/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-184-20250101-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/184/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-184-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du DFI<br>sur les régions de primes
 
-du 15 mars 2022 (État le 1<sup>er</sup> janvier 2025)
+du 15 mars 2022 (État le 1<sup>er</sup> janvier 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -151,7 +151,6 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | Numéro de commune (n<sup>o</sup> OFS)<sup>1</sup> | Commune | Région de primes |
 |---|---|---|
 | 2321 | Attalens | 2 |
-| 2061 | Auboranges | 2 |
 | 2173 | Autigny | 1 |
 | 2174 | Avry | 1 |
 | 2162 | Bas-Intyamon | 2 |
@@ -165,7 +164,6 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 2124 | Broc | 2 |
 | 2292 | Brünisried | 2 |
 | 2125 | Bulle | 2 |
-| 2066 | Chapelle (Glâne) | 2 |
 | 2325 | Châtel-Saint-Denis | 2 |
 | 2128 | Châtel-sur-Montsalvens | 2 |
 | 2008 | Châtillon (FR) | 2 |
@@ -183,7 +181,6 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 2051 | Delley-Portalban | 2 |
 | 2293 | Düdingen | 2 |
 | 2131 | Écharlens | 2 |
-| 2072 | Écublens (FR) | 2 |
 | 2054 | Estavayer | 2 |
 | 2194 | Ferpicloz | 1 |
 | 2016 | Fétigny | 2 |
@@ -198,7 +195,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 2198 | Granges-Paccot | 1 |
 | 2079 | Grangettes | 2 |
 | 2261 | Greng | 2 |
-| 2200 | Grolley | 1 |
+| 2239 | Grolley-Ponthaux | 1 |
 | 2135 | Gruyères | 2 |
 | 2262 | Gurmels | 2 |
 | 2233 | Hauterive (FR) | 1 |
@@ -227,7 +224,6 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 2087 | Mézières (FR) | 2 |
 | 2272 | Misery-Courtion | 2 |
 | 2029 | Montagny (FR) | 2 |
-| 2089 | Montet (Glâne) | 2 |
 | 2284 | Mont-Vully | 2 |
 | 2143 | Morlon | 2 |
 | 2274 | Muntelier | 2 |
@@ -238,7 +234,6 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 2299 | Plaffeien | 2 |
 | 2300 | Plasselb | 2 |
 | 2122 | Pont-en-Ogoz | 2 |
-| 2217 | Ponthaux | 1 |
 | 2147 | Pont-la-Ville | 2 |
 | 2038 | Prévondavaux | 2 |
 | 2237 | Prez | 1 |
@@ -297,7 +292,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 2917 | Lohn (SH) | 2 |
 | 2903 | Löhningen | 2 |
 | 2936 | Merishausen | 2 |
-| 2937 | Neuhausen <br>am Rheinfall | 1 |
+| 2937 | Neuhausen am Rheinfall | 1 |
 | 2904 | Neunkirch | 2 |
 | 2972 | Oberhallau | 2 |
 | 2963 | Ramsen | 2 |
@@ -326,18 +321,15 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5001 | Arbedo-Castione | 1 |
 | 5144 | Arogno | 1 |
 | 5091 | Ascona | 1 |
-| 5146 | Astano | 1 |
 | 5324 | Avegno Gordevio | 2 |
 | 5242 | Balerna | 1 |
 | 5148 | Bedano | 1 |
-| 5149 | Bedigliora | 1 |
 | 5063 | Bedretto | 2 |
 | 5002 | Bellinzona | 1 |
 | 5281 | Biasca | 2 |
 | 5151 | Bioggio | 1 |
 | 5154 | Bissone | 1 |
 | 5049 | Blenio | 2 |
-| 5064 | Bodio | 2 |
 | 5304 | Bosco/Gurin | 2 |
 | 5269 | Breggia | 1 |
 | 5096 | Brione sopra Minusio | 2 |
@@ -360,7 +352,6 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5176 | Comano | 1 |
 | 5138 | Cugnasco-Gerra | 2 |
 | 5180 | Cureglia | 1 |
-| 5181 | Curio | 1 |
 | 5071 | Dalpe | 2 |
 | 5072 | Faido | 2 |
 | 5398 | Gambarogno | 1 |
@@ -372,6 +363,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5189 | Lamone | 1 |
 | 5112 | Lavertezzo | 2 |
 | 5323 | Lavizzara | 2 |
+| 5395 | Lema | 1 |
 | 5315 | Linescio | 2 |
 | 5113 | Locarno | 1 |
 | 5115 | Losone | 1 |
@@ -385,7 +377,6 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5254 | Mendrisio | 1 |
 | 5117 | Mergoscia | 2 |
 | 5199 | Mezzovico-Vira | 1 |
-| 5200 | Miglieglia | 1 |
 | 5118 | Minusio | 1 |
 | 5238 | Monteceneri | 1 |
 | 5257 | Morbio Inferiore | 1 |
@@ -393,7 +384,6 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5120 | Muralto | 1 |
 | 5205 | Muzzano | 1 |
 | 5206 | Neggio | 1 |
-| 5207 | Novaggio | 1 |
 | 5260 | Novazzano | 1 |
 | 5136 | Onsernone | 2 |
 | 5208 | Origlio | 1 |
@@ -403,7 +393,6 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5077 | Pollegio | 2 |
 | 5212 | Ponte Capriasca | 1 |
 | 5214 | Porza | 1 |
-| 5078 | Prato (Leventina) | 2 |
 | 5216 | Pura | 1 |
 | 5079 | Quinto | 2 |
 | 5263 | Riva San Vitale | 1 |
@@ -487,7 +476,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5708 | Chavannes-<br>des-Bois | 1 |
 | 5907 | Chavannes-<br>le-Chêne | 2 |
 | 5475 | Chavannes-<br>le-Veyron | 2 |
-| 5627 | Chavannes-près-Renens | 1 |
+| 5627 | Chavannes-<br>près-Renens | 1 |
 | 5665 | Chavannes-<br>sur-Moudon | 2 |
 | 5749 | Chavornay | 2 |
 | 5908 | Chêne-Pâquier | 2 |
@@ -537,7 +526,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5635 | Écublens (VD) | 1 |
 | 5584 | Épalinges | 1 |
 | 5914 | Épendes (VD) | 2 |
-| 5856 | Essertines-sur-Rolle | 1 |
+| 5856 | Essertines-<br>sur-Rolle | 1 |
 | 5520 | Essertines-<br>sur-Yverdon | 2 |
 | 5521 | Étagnières | 2 |
 | 5636 | Étoy | 1 |
@@ -664,9 +653,9 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5609 | Rivaz | 1 |
 | 5413 | Roche (VD) | 2 |
 | 5861 | Rolle | 1 |
-| 5761 | Romainmôtier-Envy | 2 |
-| 5592 | Romanel-<br>sur-Lausanne | 1 |
-| 5645 | Romanel-<br>sur-Morges | 1 |
+| 5761 | Romainmôtier-<br>Envy | 2 |
+| 5592 | Romanel-sur-Lausanne | 1 |
+| 5645 | Romanel-sur-Morges | 1 |
 | 5798 | Ropraz | 2 |
 | 5684 | Rossenges | 2 |
 | 5842 | Rossinière | 2 |
@@ -699,12 +688,12 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5730 | Trélex | 1 |
 | 5827 | Trey | 2 |
 | 5931 | Treycovagnes | 2 |
-| 5828 | Treytorrens <br>(Payerne) | 2 |
+| 5828 | Treytorrens (Payerne) | 2 |
 | 5932 | Ursins | 2 |
 | 5831 | Valbroye | 2 |
-| 5933 | Valeyres-sous-Montagny | 2 |
-| 5763 | Valeyres-sous-Rances | 2 |
-| 5934 | Valeyres-sous-Ursins | 2 |
+| 5933 | Valeyres-<br>sous-Montagny | 2 |
+| 5763 | Valeyres-<br>sous-Rances | 2 |
+| 5934 | Valeyres-<br>sous-Ursins | 2 |
 | 5764 | Vallorbe | 2 |
 | 5765 | Vaulion | 2 |
 | 5650 | Vaux-sur-Morges | 1 |
@@ -714,7 +703,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5935 | Villars-Épeney | 2 |
 | 5690 | Villars-le-Comte | 2 |
 | 5537 | Villars-le-Terroir | 2 |
-| 5651 | Villars-Sainte-Croix | 1 |
+| 5651 | Villars-<br>Sainte-Croix | 1 |
 | 5652 | Villars-sous-Yens | 1 |
 | 5830 | Villarzel | 2 |
 | 5414 | Villeneuve (VD) | 2 |
@@ -722,8 +711,8 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 5539 | Vuarrens | 2 |
 | 5692 | Vucherens | 2 |
 | 5503 | Vufflens-la-Ville | 2 |
-| 5653 | Vufflens-le-Château | 1 |
-| 5937 | Vugelles-La Mothe | 2 |
+| 5653 | Vufflens-<br>le-Château | 1 |
+| 5937 | Vugelles-<br>La Mothe | 2 |
 | 5766 | Vuiteboeuf | 2 |
 | 5803 | Vulliens | 2 |
 | 5654 | Vullierens | 1 |
@@ -844,7 +833,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 6296 | Törbel | 2 |
 | 6142 | Trient | 1 |
 | 6156 | Troistorrents | 1 |
-| 6119 | Turtmann-Unterems | 2 |
+| 6119 | Turtmann-<br>Unterems | 2 |
 | 6201 | Unterbäch | 2 |
 | 6037 | Val de Bagnes | 1 |
 | 6157 | Val-d’Illiez | 1 |
@@ -905,7 +894,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 791 | Boltigen | 3 |
 | 572 | Bönigen | 3 |
 | 605 | Bowil | 2 |
-| 353 | Bremgarten <br>bei Bern | 1 |
+| 353 | Bremgarten bei Bern | 1 |
 | 606 | Brenzikofen | 2 |
 | 573 | Brienz (BE) | 3 |
 | 574 | Brienzwiler | 3 |
@@ -930,7 +919,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 761 | Därstetten | 3 |
 | 535 | Deisswil bei Münchenbuchsee | 2 |
 | 762 | Diemtigen | 3 |
-| 385 | Diessbach bei Büren | 2 |
+| 385 | Diessbach <br>bei Büren | 2 |
 | 386 | Dotzigen | 2 |
 | 952 | Dürrenroth | 3 |
 | 901 | Eggiwil | 3 |
@@ -969,7 +958,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 782 | Guttannen | 3 |
 | 579 | Habkern | 3 |
 | 736 | Hagneck | 2 |
-| 406 | Hasle bei Burgdorf | 2 |
+| 406 | Hasle <br>bei Burgdorf | 2 |
 | 783 | Hasliberg | 3 |
 | 609 | Häutligen | 2 |
 | 927 | Heiligenschwendi | 2 |
@@ -983,7 +972,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 929 | Hilterfingen | 2 |
 | 409 | Hindelbank | 2 |
 | 410 | Höchstetten | 2 |
-| 580 | Hofstetten <br>bei Brienz | 3 |
+| 580 | Hofstetten bei Brienz | 3 |
 | 931 | Homberg | 2 |
 | 932 | Horrenbach-Buchen | 2 |
 | 954 | Huttwil | 3 |
@@ -1019,7 +1008,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 723 | La Neuveville | 2 |
 | 613 | Landiswil | 2 |
 | 329 | Langenthal | 3 |
-| 902 | Langnau <br>im Emmental | 3 |
+| 902 | Langnau im Emmental | 3 |
 | 842 | Lauenen | 3 |
 | 667 | Laupen | 2 |
 | 903 | Lauperswil | 3 |
@@ -1050,7 +1039,6 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 437 | Mont-Tramelan | 2 |
 | 544 | Moosseedorf | 2 |
 | 742 | Mörigen | 2 |
-| 700 | Moutier | 2 |
 | 668 | Mühleberg | 2 |
 | 546 | Münchenbuchsee | 2 |
 | 669 | Münchenwiler | 2 |
@@ -1069,7 +1057,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 983 | Oberbipp | 3 |
 | 418 | Oberburg | 2 |
 | 619 | Oberdiessbach | 2 |
-| 934 | Oberhofen <br>am Thunersee | 2 |
+| 934 | Oberhofen am Thunersee | 2 |
 | 629 | Oberhünigen | 2 |
 | 935 | Oberlangenegg | 2 |
 | 589 | Oberried am Brienzersee | 3 |
@@ -1181,18 +1169,18 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 946 | Wachseldorn | 2 |
 | 888 | Wald (BE) | 2 |
 | 626 | Walkringen | 2 |
-| 990 | Walliswil <br>bei Niederbipp | 3 |
+| 990 | Walliswil bei Niederbipp | 3 |
 | 991 | Walliswil bei Wangen | 3 |
 | 754 | Walperswil | 2 |
 | 959 | Walterswil (BE) | 3 |
-| 992 | Wangen an der Aare | 3 |
+| 992 | Wangen <br>an der Aare | 3 |
 | 886 | Wattenwil | 2 |
 | 394 | Wengi | 2 |
 | 632 | Wichtrach | 2 |
 | 995 | Wiedlisbach | 3 |
 | 553 | Wiggiswil | 2 |
 | 594 | Wilderswil | 3 |
-| 554 | Wiler bei Utzenstorf | 2 |
+| 554 | Wiler <br>bei Utzenstorf | 2 |
 | 671 | Wileroltigen | 2 |
 | 423 | Willadingen | 2 |
 | 769 | Wimmis | 3 |
@@ -1230,7 +1218,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 3831 | Cama | 1 |
 | 3805 | Castaneda | 1 |
 | 3661 | Cazis | 3 |
-| 3782 | Celerina/Schlarigna | 2 |
+| 3782 | Celerina/<br>Schlarigna | 2 |
 | 3901 | Chur | 1 |
 | 3911 | Churwalden | 1 |
 | 3881 | Conters <br>im Prättigau | 2 |
@@ -1254,7 +1242,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 3952 | Jenins | 2 |
 | 3871 | Klosters | 2 |
 | 3882 | Küblis | 2 |
-| 3785 | La Punt <br>Chamues-ch | 2 |
+| 3785 | La Punt Chamues‑ch | 2 |
 | 3575 | Laax | 3 |
 | 3955 | Landquart | 2 |
 | 3513 | Lantsch/Lenz | 3 |
@@ -1267,7 +1255,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 3663 | Masein | 3 |
 | 3983 | Medel (Lucmagn) | 3 |
 | 3822 | Mesocco | 1 |
-| 3715 | Muntogna <br>da Schons | 3 |
+| 3715 | Muntogna da Schons | 3 |
 | 3988 | Obersaxen <br>Mundaun | 3 |
 | 3784 | Pontresina | 2 |
 | 3561 | Poschiavo | 2 |
@@ -1282,7 +1270,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 3786 | Samedan | 2 |
 | 3752 | Samnaun | 2 |
 | 3835 | San Vittore | 1 |
-| 3810 | Santa Maria <br>in Calanca | 1 |
+| 3810 | Santa Maria in Calanca | 1 |
 | 3788 | S-chanf | 2 |
 | 3638 | Scharans | 3 |
 | 3962 | Schiers | 2 |
@@ -1291,7 +1279,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 3762 | Scuol | 2 |
 | 3972 | Seewis im Prättigau | 2 |
 | 3640 | Sils im Domleschg | 3 |
-| 3789 | Sils im Engadin/<br>Segl | 2 |
+| 3789 | Sils im Engadin/Segl | 2 |
 | 3790 | Silvaplana | 2 |
 | 3823 | Soazza | 1 |
 | 3787 | St. Moritz | 2 |
@@ -1304,7 +1292,6 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 3734 | Trin | 2 |
 | 3987 | Trun | 3 |
 | 3669 | Tschappina | 3 |
-| 3932 | Tschiertschen-Praden | 1 |
 | 3986 | Tujetsch | 3 |
 | 3946 | Untervaz | 2 |
 | 3670 | Urmein | 3 |
@@ -1354,12 +1341,11 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 1131 | Grossdietwil | 3 |
 | 1086 | Grosswangen | 3 |
 | 1005 | Hasle (LU) | 3 |
-| 1132 | Hergiswil <br>bei Willisau | 3 |
+| 1132 | Hergiswil bei Willisau | 3 |
 | 1088 | Hildisrieden | 3 |
 | 1030 | Hitzkirch | 3 |
 | 1031 | Hochdorf | 3 |
 | 1032 | Hohenrain | 3 |
-| 1057 | Honau | 3 |
 | 1058 | Horw | 1 |
 | 1033 | Inwil | 3 |
 | 1089 | Knutwil | 3 |
@@ -1592,7 +1578,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 93 | Oberweningen | 3 |
 | 10 | Obfelden | 3 |
 | 157 | Oetwil am See | 2 |
-| 246 | Oetwil <br>an der Limmat | 3 |
+| 246 | Oetwil an der Limmat | 3 |
 | 66 | Opfikon | 2 |
 | 37 | Ossingen | 3 |
 | 94 | Otelfingen | 3 |
@@ -1623,7 +1609,7 @@ Argovie, Appenzell Rhodes-Intérieures, Appenzell Rhodes-Extérieures, Bâle-Vil
 | 13 | Stallikon | 3 |
 | 292 | Stammheim | 3 |
 | 101 | Steinmaur | 3 |
-| 39 | Thalheim <br>an der Thur | 3 |
+| 39 | Thalheim an der Thur | 3 |
 | 141 | Thalwil | 2 |
 | 40 | Trüllikon | 3 |
 | 41 | Truttikon | 3 |

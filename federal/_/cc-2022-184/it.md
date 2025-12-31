@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/184"
 title: "Ordinanza del DFI del 15 marzo 2022 sulle regioni di premio"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/184/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2022-184-20250101-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/184/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2022-184-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza del DFI <br>sulle regioni di premio
 
-del 15 marzo 2022 (Stato 1° gennaio 2025)
+del 15 marzo 2022 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale dell’interno (DFI)
 
@@ -42,6 +42,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2023.
 
 Allegato 1
 
+(art. 1 e 3)
+
 # Regioni di premio
 
 ## A. Cantoni con un’unica regione di premio
@@ -52,7 +54,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Basilea Campagna
 
-| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune <br>(n. UST)<sup><sup>1</sup></sup> | Comune | Regione di premio |
 |---|---|---|
 | 2761 | Aesch (BL) | 1 |
 | 2762 | Allschwil | 1 |
@@ -146,10 +148,9 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Friburgo
 
-| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune <br>(n. UST)<sup><sup>1</sup></sup> | Comune | Regione di premio |
 |---|---|---|
 | 2321 | Attalens | 2 |
-| 2061 | Auboranges | 2 |
 | 2173 | Autigny | 1 |
 | 2174 | Avry | 1 |
 | 2162 | Bas-Intyamon | 2 |
@@ -163,9 +164,8 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 2124 | Broc | 2 |
 | 2292 | Brünisried | 2 |
 | 2125 | Bulle | 2 |
-| 2066 | Chapelle (Glâne) | 2 |
 | 2325 | Châtel-Saint-Denis | 2 |
-| 2128 | Châtel-sur-<br>Montsalvens | 2 |
+| 2128 | Châtel-sur-Montsalvens | 2 |
 | 2008 | Châtillon (FR) | 2 |
 | 2068 | Châtonnaye | 2 |
 | 2177 | Chénens | 1 |
@@ -181,7 +181,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 2051 | Delley-Portalban | 2 |
 | 2293 | Düdingen | 2 |
 | 2131 | Écharlens | 2 |
-| 2072 | Écublens (FR) | 2 |
 | 2054 | Estavayer | 2 |
 | 2194 | Ferpicloz | 1 |
 | 2016 | Fétigny | 2 |
@@ -196,7 +195,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 2198 | Granges-Paccot | 1 |
 | 2079 | Grangettes | 2 |
 | 2261 | Greng | 2 |
-| 2200 | Grolley | 1 |
+| 2239 | Grolley-Ponthaux | 1 |
 | 2135 | Gruyères | 2 |
 | 2262 | Gurmels | 2 |
 | 2233 | Hauterive (FR) | 1 |
@@ -225,7 +224,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 2087 | Mézières (FR) | 2 |
 | 2272 | Misery-Courtion | 2 |
 | 2029 | Montagny (FR) | 2 |
-| 2089 | Montet (Glâne) | 2 |
 | 2284 | Mont-Vully | 2 |
 | 2143 | Morlon | 2 |
 | 2274 | Muntelier | 2 |
@@ -236,7 +234,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 2299 | Plaffeien | 2 |
 | 2300 | Plasselb | 2 |
 | 2122 | Pont-en-Ogoz | 2 |
-| 2217 | Ponthaux | 1 |
 | 2147 | Pont-la-Ville | 2 |
 | 2038 | Prévondavaux | 2 |
 | 2237 | Prez | 1 |
@@ -273,14 +270,14 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 2114 | Villorsonnens | 2 |
 | 2160 | Vuadens | 2 |
 | 2113 | Vuisternens-devant-Romont | 2 |
-| 2309 | Wünnewil-<br>Flamatt | 2 |
+| 2309 | Wünnewil-Flamatt | 2 |
 
 | <sup>1</sup> Numero attribuito al Comune nell’elenco ufficiale dei Comuni della Svizzera dell’Ufficio federale di statistica (UST) |
 |---|
 
 ### Sciaffusa
 
-| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune <br>(n. UST)<sup><sup>1</sup></sup> | Comune | Regione di premio |
 |---|---|---|
 | 2931 | Bargen (SH) | 2 |
 | 2951 | Beggingen | 2 |
@@ -314,7 +311,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Ticino
 
-| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune <br>(n. UST)<sup><sup>1</sup></sup> | Comune | Regione di premio |
 |---|---|---|
 | 5048 | Acquarossa | 2 |
 | 5141 | Agno | 1 |
@@ -324,18 +321,15 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5001 | Arbedo-Castione | 1 |
 | 5144 | Arogno | 1 |
 | 5091 | Ascona | 1 |
-| 5146 | Astano | 1 |
 | 5324 | Avegno Gordevio | 2 |
 | 5242 | Balerna | 1 |
 | 5148 | Bedano | 1 |
-| 5149 | Bedigliora | 1 |
 | 5063 | Bedretto | 2 |
 | 5002 | Bellinzona | 1 |
 | 5281 | Biasca | 2 |
 | 5151 | Bioggio | 1 |
 | 5154 | Bissone | 1 |
 | 5049 | Blenio | 2 |
-| 5064 | Bodio | 2 |
 | 5304 | Bosco/Gurin | 2 |
 | 5269 | Breggia | 1 |
 | 5096 | Brione sopra Minusio | 2 |
@@ -344,7 +338,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5161 | Cademario | 1 |
 | 5162 | Cadempino | 1 |
 | 5003 | Cadenazzo | 1 |
-| 5307 | Campo <br>(Vallemaggia) | 2 |
+| 5307 | Campo (Vallemaggia) | 2 |
 | 5167 | Canobbio | 1 |
 | 5226 | Capriasca | 1 |
 | 5171 | Caslano | 1 |
@@ -358,7 +352,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5176 | Comano | 1 |
 | 5138 | Cugnasco-Gerra | 2 |
 | 5180 | Cureglia | 1 |
-| 5181 | Curio | 1 |
 | 5071 | Dalpe | 2 |
 | 5072 | Faido | 2 |
 | 5398 | Gambarogno | 1 |
@@ -370,6 +363,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5189 | Lamone | 1 |
 | 5112 | Lavertezzo | 2 |
 | 5323 | Lavizzara | 2 |
+| 5395 | Lema | 1 |
 | 5315 | Linescio | 2 |
 | 5113 | Locarno | 1 |
 | 5115 | Losone | 1 |
@@ -383,7 +377,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5254 | Mendrisio | 1 |
 | 5117 | Mergoscia | 2 |
 | 5199 | Mezzovico-Vira | 1 |
-| 5200 | Miglieglia | 1 |
 | 5118 | Minusio | 1 |
 | 5238 | Monteceneri | 1 |
 | 5257 | Morbio Inferiore | 1 |
@@ -391,7 +384,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5120 | Muralto | 1 |
 | 5205 | Muzzano | 1 |
 | 5206 | Neggio | 1 |
-| 5207 | Novaggio | 1 |
 | 5260 | Novazzano | 1 |
 | 5136 | Onsernone | 2 |
 | 5208 | Origlio | 1 |
@@ -401,7 +393,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5077 | Pollegio | 2 |
 | 5212 | Ponte Capriasca | 1 |
 | 5214 | Porza | 1 |
-| 5078 | Prato (Leventina) | 2 |
 | 5216 | Pura | 1 |
 | 5079 | Quinto | 2 |
 | 5263 | Riva San Vitale | 1 |
@@ -428,7 +419,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Vaud
 
-| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune <br>(n. UST)<sup><sup>1</sup></sup> | Comune | Regione di premio |
 |---|---|---|
 | 5621 | Aclens | 1 |
 | 5742 | Agiez | 2 |
@@ -446,15 +437,15 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5745 | Baulmes | 2 |
 | 5746 | Bavois | 2 |
 | 5704 | Begnins | 1 |
-| 5581 | Belmont-sur-<br>Lausanne | 1 |
-| 5902 | Belmont-sur-<br>Yverdon | 2 |
+| 5581 | Belmont-sur-Lausanne | 1 |
+| 5902 | Belmont-sur-Yverdon | 2 |
 | 5512 | Bercher | 2 |
 | 5424 | Berolle | 1 |
 | 5471 | Bettens | 2 |
 | 5402 | Bex | 2 |
 | 5425 | Bière | 1 |
 | 5903 | Bioley-Magnoux | 2 |
-| 5892 | Blonay - Saint-<br>Légier | 1 |
+| 5892 | Blonay–Saint-Légier | 1 |
 | 5747 | Bofflens | 2 |
 | 5705 | Bogis-Bossey | 1 |
 | 5551 | Bonvillars | 2 |
@@ -466,7 +457,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5472 | Bournens | 2 |
 | 5473 | Boussens | 2 |
 | 5622 | Bremblens | 1 |
-| 5515 | Bretigny-sur-<br>Morrens | 2 |
+| 5515 | Bretigny-sur-Morrens | 2 |
 | 5748 | Bretonnières | 2 |
 | 5623 | Buchillon | 1 |
 | 5552 | Bullet | 2 |
@@ -480,17 +471,17 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5812 | Champtauroz | 2 |
 | 5905 | Champvent | 2 |
 | 5882 | Chardonne | 1 |
-| 5841 | Château-d’Oex | 2 |
+| 5841 | Château-d’Œx | 2 |
 | 5707 | Chavannes-de-Bogis | 1 |
 | 5708 | Chavannes-des-Bois | 1 |
 | 5907 | Chavannes-le-Chêne | 2 |
-| 5475 | Chavannes-le-<br>Veyron | 2 |
-| 5627 | Chavannes-près-<br>Renens | 1 |
-| 5665 | Chavannes-sur-<br>Moudon | 2 |
+| 5475 | Chavannes-le-Veyron | 2 |
+| 5627 | Chavannes-près-Renens | 1 |
+| 5665 | Chavannes-sur-Moudon | 2 |
 | 5749 | Chavornay | 2 |
 | 5908 | Chêne-Pâquier | 2 |
 | 5909 | Cheseaux-Noréaz | 2 |
-| 5582 | Cheseaux-sur-<br>Lausanne | 1 |
+| 5582 | Cheseaux-sur-Lausanne | 1 |
 | 5709 | Chéserex | 1 |
 | 5403 | Chessel | 2 |
 | 5476 | Chevilly | 2 |
@@ -504,7 +495,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5712 | Coppet | 1 |
 | 5404 | Corbeyrier | 2 |
 | 5785 | Corcelles-le-Jorat | 2 |
-| 5555 | Corcelles-près-<br>Concise | 2 |
+| 5555 | Corcelles-près-Concise | 2 |
 | 5816 | Corcelles-près-Payerne | 2 |
 | 5883 | Corseaux | 1 |
 | 5884 | Corsier-sur-Vevey | 1 |
@@ -536,7 +527,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5584 | Épalinges | 1 |
 | 5914 | Épendes (VD) | 2 |
 | 5856 | Essertines-sur-Rolle | 1 |
-| 5520 | Essertines-sur-<br>Yverdon | 2 |
+| 5520 | Essertines-sur-Yverdon | 2 |
 | 5521 | Étagnières | 2 |
 | 5636 | Étoy | 1 |
 | 5716 | Eysins | 1 |
@@ -545,7 +536,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5483 | Ferreyres | 2 |
 | 5522 | Fey | 2 |
 | 5556 | Fiez | 2 |
-| 5557 | Fontaines-sur-<br>Grandson | 2 |
+| 5557 | Fontaines-sur-Grandson | 2 |
 | 5604 | Forel (Lavaux) | 1 |
 | 5717 | Founex | 1 |
 | 5523 | Froideville | 2 |
@@ -572,7 +563,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5806 | Jorat-Mézières | 2 |
 | 5585 | Jouxtens-Mézery | 1 |
 | 5754 | Juriens | 2 |
-| 5474 | La Chaux <br>(Cossonay) | 2 |
+| 5474 | La Chaux (Cossonay) | 2 |
 | 5758 | La Praz | 2 |
 | 5726 | La Rippe | 1 |
 | 5498 | La Sarraz | 2 |
@@ -584,7 +575,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5637 | Lavigny | 1 |
 | 5872 | Le Chenit | 2 |
 | 5873 | Le Lieu | 2 |
-| 5587 | Le Mont-sur-<br>Lausanne | 1 |
+| 5587 | Le Mont-sur-Lausanne | 1 |
 | 5731 | Le Vaud | 1 |
 | 5750 | Les Clées | 2 |
 | 5407 | Leysin | 2 |
@@ -610,7 +601,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5490 | Moiry | 2 |
 | 5431 | Mollens (VD) | 1 |
 | 5921 | Molondin | 2 |
-| 5922 | Montagny-près-<br>Yverdon | 2 |
+| 5922 | Montagny-près-Yverdon | 2 |
 | 5693 | Montanaire | 2 |
 | 5756 | Montcherand | 2 |
 | 5540 | Montilliez | 2 |
@@ -637,7 +628,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5493 | Orny | 2 |
 | 5805 | Oron | 2 |
 | 5925 | Orzens | 2 |
-| 5529 | Oulens-sous-<br>Echallens | 2 |
+| 5529 | Oulens-sous-Echallens | 2 |
 | 5530 | Pailly | 2 |
 | 5588 | Paudex | 1 |
 | 5822 | Payerne | 2 |
@@ -663,7 +654,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5413 | Roche (VD) | 2 |
 | 5861 | Rolle | 1 |
 | 5761 | Romainmôtier-Envy | 2 |
-| 5592 | Romanel-sur-<br>Lausanne | 1 |
+| 5592 | Romanel-sur-Lausanne | 1 |
 | 5645 | Romanel-sur-Morges | 1 |
 | 5798 | Ropraz | 2 |
 | 5684 | Rossenges | 2 |
@@ -678,7 +669,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5435 | Saint-Livres | 1 |
 | 5436 | Saint-Oyens | 1 |
 | 5646 | Saint-Prex | 1 |
-| 5610 | Saint-Saphorin <br>(Lavaux) | 1 |
+| 5610 | Saint-Saphorin (Lavaux) | 1 |
 | 5648 | Saint-Sulpice (VD) | 1 |
 | 5437 | Saubraz | 1 |
 | 5611 | Savigny | 1 |
@@ -697,12 +688,12 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 5730 | Trélex | 1 |
 | 5827 | Trey | 2 |
 | 5931 | Treycovagnes | 2 |
-| 5828 | Treytorrens <br>(Payerne) | 2 |
+| 5828 | Treytorrens (Payerne) | 2 |
 | 5932 | Ursins | 2 |
 | 5831 | Valbroye | 2 |
-| 5933 | Valeyres-sous-<br>Montagny | 2 |
-| 5763 | Valeyres-sous-<br>Rances | 2 |
-| 5934 | Valeyres-sous-<br>Ursins | 2 |
+| 5933 | Valeyres-sous-Montagny | 2 |
+| 5763 | Valeyres-sous-Rances | 2 |
+| 5934 | Valeyres-sous-Ursins | 2 |
 | 5764 | Vallorbe | 2 |
 | 5765 | Vaulion | 2 |
 | 5650 | Vaux-sur-Morges | 1 |
@@ -736,7 +727,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Vallese
 
-| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune <br>(n. UST)<sup><sup>1</sup></sup> | Comune | Regione di premio |
 |---|---|---|
 | 6101 | Agarn | 2 |
 | 6102 | Albinen | 2 |
@@ -868,7 +859,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Berna
 
-| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune <br>(n. UST)<sup><sup>1</sup></sup> | Comune | Regione di premio |
 |---|---|---|
 | 301 | Aarberg | 2 |
 | 321 | Aarwangen | 3 |
@@ -1036,7 +1027,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 306 | Lyss | 2 |
 | 415 | Lyssach | 2 |
 | 332 | Madiswil | 3 |
-| 587 | Matten <br>bei Interlaken | 3 |
+| 587 | Matten bei Interlaken | 3 |
 | 543 | Mattstetten | 2 |
 | 389 | Meienried | 2 |
 | 307 | Meikirch | 2 |
@@ -1048,7 +1039,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 437 | Mont-Tramelan | 2 |
 | 544 | Moosseedorf | 2 |
 | 742 | Mörigen | 2 |
-| 700 | Moutier | 2 |
 | 668 | Mühleberg | 2 |
 | 546 | Münchenbuchsee | 2 |
 | 669 | Münchenwiler | 2 |
@@ -1105,7 +1095,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 904 | Röthenbach im Emmental | 3 |
 | 623 | Rubigen | 2 |
 | 905 | Rüderswil | 3 |
-| 420 | Rüdtligen-<br>Alchenflüh | 2 |
+| 420 | Rüdtligen-Alchenflüh | 2 |
 | 880 | Rüeggisberg | 2 |
 | 956 | Rüegsau | 3 |
 | 421 | Rumendingen | 2 |
@@ -1211,7 +1201,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Grigioni
 
-| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune <br>(n. UST)<sup><sup>1</sup></sup> | Comune | Regione di premio |
 |---|---|---|
 | 3542 | Albula/Alvra | 3 |
 | 3701 | Andeer | 3 |
@@ -1252,7 +1242,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 3952 | Jenins | 2 |
 | 3871 | Klosters | 2 |
 | 3882 | Küblis | 2 |
-| 3785 | La Punt <br>Chamues-ch | 2 |
+| 3785 | La Punt Chamues-ch | 2 |
 | 3575 | Laax | 3 |
 | 3955 | Landquart | 2 |
 | 3513 | Lantsch/Lenz | 3 |
@@ -1289,7 +1279,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 3762 | Scuol | 2 |
 | 3972 | Seewis im Prättigau | 2 |
 | 3640 | Sils im Domleschg | 3 |
-| 3789 | Sils im Engadin/<br>Segl | 2 |
+| 3789 | Sils im Engadin/Segl | 2 |
 | 3790 | Silvaplana | 2 |
 | 3823 | Soazza | 1 |
 | 3787 | St. Moritz | 2 |
@@ -1302,7 +1292,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 3734 | Trin | 2 |
 | 3987 | Trun | 3 |
 | 3669 | Tschappina | 3 |
-| 3932 | Tschiertschen-<br>Praden | 1 |
 | 3986 | Tujetsch | 3 |
 | 3946 | Untervaz | 2 |
 | 3670 | Urmein | 3 |
@@ -1320,7 +1309,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Lucerna
 
-| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune <br>(n. UST)<sup><sup>1</sup></sup> | Comune | Regione di premio |
 |---|---|---|
 | 1051 | Adligenswil | 2 |
 | 1021 | Aesch (LU) | 3 |
@@ -1342,7 +1331,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 1002 | Entlebuch | 3 |
 | 1025 | Ermensee | 3 |
 | 1026 | Eschenbach (LU) | 3 |
-| 1010 | Escholzmatt-<br>Marbach | 3 |
+| 1010 | Escholzmatt-Marbach | 3 |
 | 1128 | Ettiswil | 3 |
 | 1129 | Fischbach | 3 |
 | 1004 | Flühli | 3 |
@@ -1357,7 +1346,6 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 1030 | Hitzkirch | 3 |
 | 1031 | Hochdorf | 3 |
 | 1032 | Hohenrain | 3 |
-| 1057 | Honau | 3 |
 | 1058 | Horw | 1 |
 | 1033 | Inwil | 3 |
 | 1089 | Knutwil | 3 |
@@ -1408,7 +1396,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### San Gallo
 
-| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune <br>(n. UST)<sup><sup>1</sup></sup> | Comune | Regione di premio |
 |---|---|---|
 | 3251 | Altstätten | 3 |
 | 3311 | Amden | 2 |
@@ -1420,7 +1408,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 3211 | Berg (SG) | 2 |
 | 3233 | Berneck | 3 |
 | 3271 | Buchs (SG) | 2 |
-| 3395 | Bütschwil-<br>Ganterschwil | 3 |
+| 3395 | Bütschwil-Ganterschwil | 3 |
 | 3401 | Degersheim | 3 |
 | 3234 | Diepoldsau | 3 |
 | 3352 | Ebnat-Kappel | 3 |
@@ -1491,7 +1479,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 
 ### Zurigo
 
-| Numero del Comune (n. UST)<sup>1</sup> | Comune | Regione di premio |
+| Numero del Comune <br>(n. UST)<sup>1</sup> | Comune | Regione di premio |
 |---|---|---|
 | 131 | Adliswil | 2 |
 | 241 | Aesch (ZH) | 3 |
@@ -1621,7 +1609,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 13 | Stallikon | 3 |
 | 292 | Stammheim | 3 |
 | 101 | Steinmaur | 3 |
-| 39 | Thalheim <br>an der Thur | 3 |
+| 39 | Thalheim an der Thur | 3 |
 | 141 | Thalwil | 2 |
 | 40 | Trüllikon | 3 |
 | 41 | Truttikon | 3 |
@@ -1636,7 +1624,7 @@ Appenzello Esterno, Appenzello Interno, Argovia, Basilea Città, Ginevra, Giura,
 | 293 | Wädenswil | 2 |
 | 120 | Wald (ZH) | 3 |
 | 69 | Wallisellen | 2 |
-| 200 | Wangen-<br>Brüttisellen | 2 |
+| 200 | Wangen-Brüttisellen | 2 |
 | 70 | Wasterkingen | 3 |
 | 102 | Weiach | 3 |
 | 251 | Weiningen (ZH) | 3 |
