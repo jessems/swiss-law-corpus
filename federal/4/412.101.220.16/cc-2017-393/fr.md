@@ -4,8 +4,8 @@ sr: "412.101.220.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/393"
 title: "Ordonnance du SEFRI du 15 mai 2017 sur la formation professionnelle initiale de carrossière-tôlière/carrossier-tôlier* avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/393/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-393-20240401-fr-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/393/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-393-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de carrossière‑tôlière/carrossier-tôlier[^1]* avec certificat fédéral de capacité (CFC)
 
-du 15 mai 2017 (État le 1<sup>er</sup> avril 2024)
+du 15 mai 2017 (État le 1<sup>er</sup> janvier 2026)
 
 | 45306 | Carrossière-tôlière CFC/Carrossier-tôlier CFC Carrosseriespenglerin EFZ/Carrosseriespengler EFZ Carrozziera lattoniera AFC/Carrozziere lattoniere AFC |
 |---|---|
@@ -114,7 +114,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école. Les cantons peuvent admettre, outre cette langue, d’autres langues d’enseignement.
 
@@ -165,7 +165,7 @@ Le plan de formation:
   - 2. la vue d’ensemble des domaines de compétences opérationnelles et des compétences opérationnelles,
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation;
-- c.[^10] …
+- c.[^11] …
 
 <sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.
 
@@ -272,7 +272,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 4 | Restitution de la forme d’origine,<br>séparation et assemblage de pièces de carrosserie | 40 min |  | 20 % |
 | 5 | Synthèse des domaines de compétences opérationnelles 1 à 4 (entretien professionnel) |  | 40 min | 20 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^12] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -391,7 +391,7 @@ Les organes responsables des cours interentreprises sont:
 
 ###### Art. 25 Abrogation d’un autre acte et révocation d’approbations
 
-<sup>1</sup> L’ordonnance du SEFRI du 31 mars 2005 sur la formation professionnelle initiale de carrossier-tôlier avec certificat fédéral de capacité (CFC)[^12] est abrogée.
+<sup>1</sup> L’ordonnance du SEFRI du 31 mars 2005 sur la formation professionnelle initiale de carrossier-tôlier avec certificat fédéral de capacité (CFC)[^14] est abrogée.
 
 <sup>2</sup> L’approbation du plan de formation pour les carrossiers-tôliers CFC du 31 mars 2005 est révoquée.
 
@@ -415,7 +415,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 [^6]: Nouvelle teneur selon le ch. I 9 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 9 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
-[^10]: Abrogée par le ch. V 1 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, avec effect le 1er janv. 2018 (RO 2017 7331).
-[^11]: RS 412.101.241
-[^12]: [RO 2005 3351]
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: Abrogée par le ch. V 1 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, avec effect le 1er janv. 2018 (RO 2017 7331).
+[^12]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^13]: RS 412.101.241
+[^14]: [RO 2005 3351]
