@@ -4,8 +4,8 @@ sr: "412.101.220.63"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/614"
 title: "Ordinanza della SEFRI del 18 ottobre 2016 sulla formazione professionale di base Gestrice della cura di tessili / Gestore della cura di tessili con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/614/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2016-614-20240401-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/614/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2016-614-20260101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Gestrice della cura di tessili / Gestore della cura di tessili <br>con attestato federale di capacità (AFC)
 
-del 18 ottobre 2016 (Stato 1° aprile 2024)
+del 18 ottobre 2016 (Stato 1° gennaio 2026)
 
 | 80607 | Gestrice della cura di tessili AFC / Gestore della cura di tessili AFC Fachfrau Textilpflege EFZ / Fachmann Textilpflege EFZ Gestionnaire en entretien des textiles CFC |
 |---|---|
@@ -134,7 +134,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale nella variante standard del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -155,7 +155,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 | 2. | 5 | Obiettivo di valutazione «utilizzare in modo professionale le sostanze chimiche» | 2 |
 | 2. | 6 | Obiettivo di valutazione «effettuare i controlli e la manutenzione degli impianti» | 2 |
 | 3. | 7 | Obiettivo di valutazione «programmare e manovrare gli impianti» | 3 |
-| **Totale** | **13**.[^10] |  |  |
+| **Totale** | **13**.[^11] |  |  |
 
 <sup>3</sup> Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
 
@@ -163,7 +163,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^11] della competente organizzazione del mondo del lavoro.[^12]
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^12] della competente organizzazione del mondo del lavoro.[^13]
 
 <sup>2</sup>
 
@@ -176,7 +176,7 @@ Il piano di formazione:
   - 3. il livello richiesto per la professione;
 - b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione.
 
-<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^13]
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^14]
 
 # Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda
 
@@ -248,7 +248,7 @@ Nelle procedure di qualificazione occorre dimostrare di aver acquisito le compet
 
 Nelle procedure di qualificazione con esame finale vengono esaminate, nel modo indicato, le competenze operative dei seguenti campi di qualificazione:
 
-- a.[^14]
+- a.[^15]
   «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di otto ore; vale quanto segue:
   - 1. l’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base,
   - 2. la persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione,
@@ -273,7 +273,7 @@ Nelle procedure di qualificazione con esame finale vengono esaminate, nel modo i
 | 3 | Trattamento dei tessili | 90 Min. | 50 % |
 | 4 | Rifinitura dei tessili | 60 Min. | 30 % |
 
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^15] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^16] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^17].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -336,7 +336,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 
 # Sezione 10: Sviluppo della qualità e organizzazione
 
-###### Art. 22[^16] Commissione svizzera per lo sviluppo professionale e la qualità della formazione dei gestori della cura dei tessili AFC
+###### Art. 22[^18] Commissione svizzera per lo sviluppo professionale e la qualità della formazione dei gestori della cura dei tessili AFC
 
 <sup>1</sup>
 
@@ -379,7 +379,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di altri atti normativi e revoca di un’approvazione
 
-<sup>1</sup> È abrogata l’ordinanza della SEFRI dell’11 settembre 2007[^17] sulla formazione professionale di base Addetta alla cura di tessili / Addetto alla cura di tessili con attestato federale di capacità (AFC).
+<sup>1</sup> È abrogata l’ordinanza della SEFRI dell’11 settembre 2007[^19] sulla formazione professionale di base Addetta alla cura di tessili / Addetto alla cura di tessili con attestato federale di capacità (AFC).
 
 <sup>2</sup> È revocata l’approvazione del piano di formazione Addetta alla cura di tessili / Addetto alla cura di tessili dell’11 settembre 2007.
 
@@ -389,7 +389,7 @@ Essa svolge in particolare i compiti seguenti:
 
 <sup>2</sup> Chi ripete la procedura di qualificazione con esame finale per addetto alla cura di tessili AFC entro il 31 dicembre 2021, viene valutato, su richiesta, in base al diritto anteriore.
 
-###### Art. 25a[^18] Disposizioni transitorie della modifica del 16 novembre 2023
+###### Art. 25a[^20] Disposizioni transitorie della modifica del 16 novembre 2023
 
 <sup>1</sup> Le persone che hanno iniziato la formazione di gestore della cura di tessili AFC prima dell’entrata in vigore della modifica del 16 novembre 2023 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2028.
 
@@ -407,17 +407,19 @@ Essa svolge in particolare i compiti seguenti:
 [^2]: RS 412.101
 [^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^4]: RS 822.115
-[^5]: Nuovo testo giusta il n. I 42 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
+[^5]: Nuovo testo giusta la cifra I n. 42 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta la cifra I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
-[^8]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
+[^8]: Nuovo testo giusta la cifra I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
 [^9]: RS 412.101.241
-[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
-[^11]: Il piano del 16 novembre 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professione A–Z
-[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
-[^13]: Nuovo testo giusta il n. III 16 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^14]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
-[^15]: RS 412.101.241
-[^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
-[^17]: [RU 2007 7029]
-[^18]: Introdotto dal n. I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: Nuovo testo giusta la cifra I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
+[^12]: Il piano del 16 novembre 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professione A–Z
+[^13]: Nuovo testo giusta la cifra I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
+[^14]: Nuovo testo giusta la cifra III n. 16 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^15]: Nuovo testo giusta la cifra I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
+[^16]: RS 412.101.241
+[^17]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^18]: Nuovo testo giusta la cifra I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
+[^19]: [RU 2007 7029]
+[^20]: Introdotto dalla cifra I dell’O della SEFRI del 16 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 719).
