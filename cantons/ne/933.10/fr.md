@@ -3,833 +3,525 @@ jurisdiction: "NE"
 number: "933.10"
 title: "Loi sur les établissements publics"
 lang: "fr"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/255514/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/933.10.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10995"
-format: "pdf"
+format: "portal-html"
 ---
 
-933.10
-18
-février
-2014
+18 février 2014
 
-Loi
-sur les établissements publics (LEP)
+Loi sur les établissements publics (LEP)
 
-Etat au
-1er juillet 2025
+[^1]
+
+Etat au 1<sup>er</sup> janvier 2026
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu les articles 5, alinéa 1, lettres b, e, f et h, 26 et 33 de la Constitution de la
-République et Canton de Neuchâtel (Cst. NE), du 24 septembre 20001);
+
+vu les articles 5, alinéa 1, lettres *b*, *e*, *f* et *h*, 26 et 33 de la Constitution de la République et Canton de Neuchâtel (Cst. NE), du 24 septembre 2000[^2];
+
 sur la proposition du Conseil d'Etat, du 12 décembre 2012,
+
 décrète:
 
-CHAPITRE PREMIER
-Dispositions générales
-But
-
-Article premier2) La présente loi a pour but:
-a) de régler les conditions d’exploitation des établissements publics, des
-services de traiteurs, des cuisines ambulantes et des manifestations
-publiques;
-b) de contribuer à la protection de la santé, de l'ordre et de la tranquillité publics;
-c) de promouvoir la qualité de l'hôtellerie et de la restauration;
-d) de contribuer au financement de l'offre touristique et de prestations aux hôtes.
-
-Champ
-d'application
-
-Art. 23) La présente loi s'applique:
-a) à l'hôtellerie et à la parahôtellerie;
-b) à la location de logements de vacances et de locaux pour manifestations
-publiques;
-c) à la restauration;
-d) au service de traiteur;
-e) aux jeux publics;
-f) aux danses publiques;
-g) aux manifestations publiques;
-h) aux maisons de jeu;
-i) aux cabarets;
-j) aux cuisines ambulantes.
-
-Exemption
-
-Art. 3 Ne sont pas soumis aux dispositions de la présente loi:
-
-FO 2014 No 11
-1) RSN 101
-2) Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
-3) Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
-
-1
-
-933.10
-a) les établissements qui en sont exemptés par la législation fédérale;
-b) les institutions régies par la législation sur la santé, à l'exception des
-prestations accessibles au public;
-c) les prestations ponctuelles offertes à titre gratuit dans le cercle familial ou de
-personnes proches.
-Définitions
-
-Art. 44)
-
-1
-
-Dans la présente loi, on entend par:
-
-a) "entité": personne physique ou morale;
-b) "hôtellerie": logement d'hôtes dans un établissement dédié;
-c) "parahôtellerie": autre type de logement d'hôtes (notamment: camping,
-chambres d'hôtes, agritourisme);
-d) "restauration": remise de denrées alimentaires à consommer sur place;
-e) "service de traiteur": préparation et/ou livraison de denrées alimentaires
-prêtes à consommer ou préparation de denrées alimentaires chez des tiers;
-f) "danse publique": danse organisée dans lieu accessible au public;
-g) "jeu public": appareil ou installation de divertissement exploité dans un but
-lucratif, autorisé hors des maisons de jeu;
-h) "manifestation publique": événement ou prestation occasionnelle ouverts au
-public avec restauration, danse publique ou jeu public;
-i) "établissement public": terrain ou construction consacrés à l'hôtellerie, à la
-parahôtellerie, à la restauration, aux danses publiques, aux jeux publics ou à
-l'organisation de manifestations;
-j) "autorisation": autorisation de tenir un établissement public ou une
-manifestation publique, au sens de la législation sur la police du commerce;
-k) "maison de jeu": entreprise telle que définie par la législation fédérale sur les
-jeux d’argent;
-l) "cuisines ambulantes": concept proposant la vente de mets cuisinés ou
-transformés dans un véhicule spécialement équipé d’une cuisine;
-m) "logement de vacances": local constituant une unité d’habitation séparée et
-équipée des infrastructures usuelles d’un logement, mis en location pour des
-durées prédéfinies et sans offre de prestations hôtelières;
-n) "personne responsable": personne physique à laquelle une entité confère la
-responsabilité opérationnelle d’une activité soumise à autorisation.
+# Chapitre premier Dispositions générales
 
-CHAPITRE 2
-Autorités et organes
-Conseil d'Etat
+###### Article premier[^3] But
 
-Art. 5 1Le Conseil d'Etat arrête les dispositions d'exécution de la présente loi
-et fixe les émoluments.
-2
+La présente loi a pour but:
 
-Il désigne le service chargé de l'application de la législation sur les
-établissements publics (ci-après: le service).
+- a) de régler les conditions d’exploitation des établissements publics, des services de traiteurs, des cuisines ambulantes et des manifestations publiques;
+- b) de contribuer à la protection de la santé, de l'ordre et de la tranquillité publics;
+- c) de promouvoir la qualité de l'hôtellerie et de la restauration;
+- d) de contribuer au financement de l'offre touristique et de prestations aux hôtes.
 
-4)
+###### Art. 2[^4] Champ d'application
 
-2
+La présente loi s'applique:
 
-Teneur selon L du 26 mai 2020 (RSN 933.52; FO 2020 N° 24) avec effet au 1er janvier 2021
-et L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+- a) à l'hôtellerie et à la parahôtellerie;
+- b) à la location de logements de vacances et de locaux pour manifestations publiques;
+- c) à la restauration;
+- d) au service de traiteur;
+- e) aux jeux publics;
+- f) aux danses publiques;
+- g) aux manifestations publiques;
+- h) aux maisons de jeu;
+- i) aux cabarets;
+- j) aux cuisines ambulantes.
 
-933.10
-Communes
+###### Art. 3 Exemption
 
-Art. 6
+Ne sont pas soumis aux dispositions de la présente loi:
 
-1
+- a) les établissements qui en sont exemptés par la législation fédérale;
+- b) les institutions régies par la législation sur la santé, à l'exception des prestations accessibles au public;
+- c) les prestations ponctuelles offertes à titre gratuit dans le cercle familial ou de personnes proches.
 
-Les communes collaborent à l'application de la présente loi.
+###### Art. 4[^5] Définitions
 
-2
+<sup>1</sup> Dans la présente loi, on entend par:
 
-Elles informent le service des infractions à la présente loi qu'elles constatent.
+- a) "entité": personne physique ou morale;
+- b) "hôtellerie": logement d'hôtes dans un établissement dédié;
+- c) "parahôtellerie": autre type de logement d'hôtes (notamment: camping, chambres d'hôtes, agritourisme);
+- d) "restauration": remise de denrées alimentaires à consommer sur place;
+- e) "service de traiteur": préparation et/ou livraison de denrées alimentaires prêtes à consommer ou préparation de denrées alimentaires chez des tiers;
+- f) "danse publique": danse organisée dans lieu accessible au public;
+- g) "jeu public": appareil ou installation de divertissement exploité dans un but lucratif, autorisé hors des maisons de jeu;
+- h) "manifestation publique": événement ou prestation occasionnelle ouverts au public avec restauration, danse publique ou jeu public;
+- i) "établissement public": terrain ou construction consacrés à l'hôtellerie, à la parahôtellerie, à la restauration, aux danses publiques, aux jeux publics ou à l'organisation de manifestations;
+- j) "autorisation": autorisation de tenir un établissement public ou une manifestation publique, au sens de la législation sur la police du commerce;
+- k) "maison de jeu": entreprise telle que définie par la législation fédérale sur les jeux d’argent;
+- l) "cuisines ambulantes": concept proposant la vente de mets cuisinés ou transformés dans un véhicule spécialement équipé d’une cuisine;
+- m) "logement de vacances": local constituant une unité d’habitation séparée et équipée des infrastructures usuelles d’un logement, mis en location pour des durées prédéfinies et sans offre de prestations hôtelières;
+- n) "personne responsable": personne physique à laquelle une entité confère la responsabilité opérationnelle d’une activité soumise à autorisation.
 
-3
+# Chapitre 2 Autorités et organes
 
-Elles peuvent prélever les redevances prévues par la présente loi ainsi que des
-émoluments pour les autorisations qu'elles délivrent.
-Organes de
-contrôle
+###### Art. 5 Conseil d'Etat
 
-Art. 7 1Dans l'exercice de leurs fonctions, les personnes chargées du contrôle
-de l'application de la présente loi ont la qualité d'agents de la police judiciaire.
-2
+<sup>1</sup> Le Conseil d'Etat arrête les dispositions d'exécution de la présente loi et fixe les émoluments.
 
-Elles sont assermentées.
+<sup>2</sup> Il désigne le service chargé de l'application de la législation sur les établissements publics (ci-après: le service).
 
-3
+###### Art. 6 Communes
 
-Sont organes de contrôle de la présente loi:
+<sup>1</sup> Les communes collaborent à l'application de la présente loi.
 
-a) le service;
-b) la police neuchâteloise;
-c) les communes;
-d) d’autres services chargés de tâches spéciales, désignés par le Conseil
-d’Etat.
+<sup>2</sup> Elles informent le service des infractions à la présente loi qu'elles constatent.
 
-CHAPITRE 3
-Dispositions générales
-Ordre public
+<sup>3</sup> Elles peuvent prélever les redevances prévues par la présente loi ainsi que des émoluments pour les autorisations qu'elles délivrent.
 
-Art. 85) 1L'exploitation d'un établissement public ou la tenue
-manifestation publique doit se faire dans le respect de l'ordre public.
+###### Art. 7 Organes de contrôle
 
-d'une
+<sup>1</sup> Dans l'exercice de leurs fonctions, les personnes chargées du contrôle de l'application de la présente loi ont la qualité d'agents de la police judiciaire.
 
-2
+<sup>2</sup> Elles sont assermentées.
 
-La personne titulaire de l’autorisation ou, sur délégation, la personne
-responsable doit veiller au respect de cette condition dans l’établissement et doit
-veiller à éviter tout trouble à l’ordre public découlant de l’exploitation de son
-établissement ou de sa manifestation aux abords immédiats de l’établissement
-ou dans l’enceinte de la manifestation.
-3
+<sup>3</sup> Sont organes de contrôle de la présente loi:
 
-En cas de troubles ou d’activités manifestement illicites auxquels elle ne peut
-mettre fin, elle prévient la police.
-Collaboration
+- a) le service;
+- b) la police neuchâteloise;
+- c) les communes;
+- d) d’autres services chargés de tâches spéciales, désignés par le Conseil d’Etat.
 
-Art. 9 L'Etat et les milieux professionnels collaborent en vue de l'amélioration
-de la qualité de l'hôtellerie et de la restauration.
+# Chapitre 3 Dispositions générales
 
-Formation
+###### Art. 8[^6] Ordre public
 
-Art. 10 1L'Etat encourage, en collaboration avec les associations
-professionnelles, la formation des tenanciers et du personnel des
-établissements publics du canton.
-2
+<sup>1</sup> L'exploitation d'un établissement public ou la tenue d'une manifestation publique doit se faire dans le respect de l'ordre public.
 
-Le Conseil d'Etat désigne l'organisme chargé de gérer la part de la redevance
-affectée à la formation. Il conclut avec lui un mandat de prestations.
+<sup>2</sup> La personne titulaire de l’autorisation ou, sur délégation, la personne responsable doit veiller au respect de cette condition dans l’établissement et doit veiller à éviter tout trouble à l’ordre public découlant de l’exploitation de son établissement ou de sa manifestation aux abords immédiats de l’établissement ou dans l’enceinte de la manifestation.
 
-CHAPITRE 4
-Permis d'exploitation
-Principe
+<sup>3</sup> En cas de troubles ou d’activités manifestement illicites auxquels elle ne peut mettre fin, elle prévient la police.
 
-Art. 11 Le propriétaire de l'immeuble qui abrite un établissement public doit
-être titulaire d'un permis d'exploitation.
+###### Art. 9 Collaboration
 
-Préavis
+L'Etat et les milieux professionnels collaborent en vue de l'amélioration de la qualité de l'hôtellerie et de la restauration.
 
-Art. 12 Le service demande le préavis des autorités habilitées à attester de la
-conformité aux conditions d'octroi.
+###### Art. 10 Formation
 
-5)
+<sup>1</sup> L'Etat encourage, en collaboration avec les associations professionnelles, la formation des tenanciers et du personnel des établissements publics du canton.
 
-Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+<sup>2</sup> Le Conseil d'Etat désigne l'organisme chargé de gérer la part de la redevance affectée à la formation. Il conclut avec lui un mandat de prestations.
 
-3
+# Chapitre 4 Permis d'exploitation
 
-933.10
-Titulaire
+###### Art. 11 Principe
 
-Art. 13 Le permis est établi au nom de l'entité requérante.
+Le propriétaire de l'immeuble qui abrite un établissement public doit être titulaire d'un permis d'exploitation.
 
-Limites
+###### Art. 12 Préavis
 
-Art. 14 1Le Conseil d'Etat peut fixer des types de permis en fonction des
-domaines d'activités de l'établissement public.
-Pour des motifs d’ordre, de sécurité ou de santé publiques, le permis peut être
-limité:
-2
+Le service demande le préavis des autorités habilitées à attester de la conformité aux conditions d'octroi.
 
-a) à une partie de l'immeuble;
-b) à une durée déterminée;
-c) par des charges ou des conditions.
-Conditions d'octroi
+###### Art. 13 Titulaire
 
-Art. 15 Le permis est octroyé si les locaux sont conformes au droit en matière:
-a) d'aménagement du territoire et de police des constructions;
-b) de police du feu;
-c) d'environnement et d'énergie;
-d) de salubrité;
-e) d'hygiène alimentaire, si l'autorisation comprend la restauration.
+Le permis est établi au nom de l'entité requérante.
 
-Retrait
+###### Art. 14 Limites
 
-Art. 16
+<sup>1</sup> Le Conseil d'Etat peut fixer des types de permis en fonction des domaines d'activités de l'établissement public.
 
-1
+<sup>2</sup> Pour des motifs d’ordre, de sécurité ou de santé publiques, le permis peut être limité:
 
-Le service retire le permis lorsque:
+- a) à une partie de l'immeuble;
+- b) à une durée déterminée;
+- c) par des charges ou des conditions.
 
-a) la sécurité ou l'ordre publics l'exigent;
-b) les conditions d'octroi ne sont plus remplies;
-c) le titulaire a enfreint la législation ou contrevenu à ses obligations de façon
-grave ou répétée en lien avec l'exploitation de l'établissement public.
-2
+###### Art. 15 Conditions d'octroi
 
-En fonction de la nature et de la gravité des faits, le retrait peut être prononcé:
+Le permis est octroyé si les locaux sont conformes au droit en matière:
 
-a) pour une durée limitée;
-b) pour une partie seulement de l'activité autorisée;
-c) pour une partie de l'horaire d'ouverture autorisé.
-3
+- a) d'aménagement du territoire et de police des constructions;
+- b) de police du feu;
+- c) d'environnement et d'énergie;
+- d) de salubrité;
+- e) d'hygiène alimentaire, si l'autorisation comprend la restauration.
 
-Dans les cas de peu de gravité, le service notifie un avertissement.
+###### Art. 16 Retrait
 
-Annulation
+<sup>1</sup> Le service retire le permis lorsque:
 
-Art. 17 Le permis est annulé si:
-a) les locaux ont subi des transformations importantes;
-b) l'affectation des locaux est modifiée.
+- a) la sécurité ou l'ordre publics l'exigent;
+- b) les conditions d'octroi ne sont plus remplies;
+- c) le titulaire a enfreint la législation ou contrevenu à ses obligations de façon grave ou répétée en lien avec l'exploitation de l'établissement public.
 
-Obligation du
-titulaire
+<sup>2</sup> En fonction de la nature et de la gravité des faits, le retrait peut être prononcé:
 
-Art. 18 Le titulaire du permis veille à maintenir l'immeuble dans un état
-conforme à l'activité de l'établissement public qu'il abrite.
+- a) pour une durée limitée;
+- b) pour une partie seulement de l'activité autorisée;
+- c) pour une partie de l'horaire d'ouverture autorisé.
 
-CHAPITRE 5
-Horaires d'ouverture
-Horaires ordinaires Art. 196)
+<sup>3</sup> Dans les cas de peu de gravité, le service notifie un avertissement.
 
-1
+###### Art. 17 Annulation
 
-Les établissements publics peuvent ouvrir de 06h00 à 02h00 le
-lendemain.
-2
+Le permis est annulé si:
 
-Les communes peuvent, par voie réglementaire, avancer l'heure de fermeture
-ordinaire jusqu'à:
-a) minuit pour les locaux fermés à l'exception du samedi et du dimanche matin;
-6)
+- a) les locaux ont subi des transformations importantes;
+- b) l'affectation des locaux est modifiée.
 
-4
+###### Art. 18 Obligation du titulaire
 
-Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+Le titulaire du permis veille à maintenir l'immeuble dans un état conforme à l'activité de l'établissement public qu'il abrite.
 
-933.10
-b) 22h00 pour les terrasses et locaux ouverts.
-3
+# Chapitre 5 Horaires d'ouverture
 
-A l'heure de fermeture, les clients doivent avoir quitté l'établissement.
+###### Art. 19[^7] Horaires ordinaires
 
-4
+<sup>1</sup> Les établissements publics peuvent ouvrir de 06h00 à 02h00 le lendemain.
 
-Le service aux hôtes qui y logent est autorisé sans limite d'horaire dans les
-établissements d'hôtellerie et de parahôtellerie.
-5
+<sup>2</sup> Les communes peuvent, par voie réglementaire, avancer l'heure de fermeture ordinaire jusqu'à:
 
-Les cuisines ambulantes sont soumises aux mêmes règles que les
-établissements publics.
-Prolongation
-occasionnelle
+- a) minuit pour les locaux fermés à l'exception du samedi et du dimanche matin;
+- b) 22h00 pour les terrasses et locaux ouverts.
 
-Art. 207) 1Chaque établissement public a droit annuellement à 36 prolongations
-de l’horaire jusqu’à 04h00, à choisir librement.
-2
+<sup>3</sup> A l'heure de fermeture, les clients doivent avoir quitté l'établissement.
 
-Les prolongations ne s'appliquent qu’aux locaux fermés. Aucune denrée
-alimentaire ne peut être consommée en terrasse ou aux abords immédiats de
-l’établissement public après l’heure de fermeture ordinaire.
-3
+<sup>4</sup> Le service aux hôtes qui y logent est autorisé sans limite d'horaire dans les établissements d'hôtellerie et de parahôtellerie.
 
-Le Conseil d'Etat peut prévoir que les prolongations sont délivrées par lots dont
-l'octroi est subordonné à une exploitation conforme à l'article 8.
-La commune peut, au cas par cas, autoriser une prolongation de l’horaire
-jusqu'à 06h00, pour un ou plusieurs établissements publics.
-4
+<sup>5</sup> Les cuisines ambulantes sont soumises aux mêmes règles que les établissements publics.
 
-Prolongation
-permanente
-1. principe
+###### Art. 20[^8] Prolongation occasionnelle
 
-Art. 218) 1La commune peut autoriser la prolongation d'horaire permanente
-jusqu'à 06h00.
-2
+<sup>1</sup> Chaque établissement public a droit annuellement à 36 prolongations de l’horaire jusqu’à 04h00, à choisir librement.
 
-Elle peut délimiter des secteurs où de telles prolongations ne sont pas
-accordées.
-3
+<sup>2</sup> Les prolongations ne s'appliquent qu’aux locaux fermés. Aucune denrée alimentaire ne peut être consommée en terrasse ou aux abords immédiats de l’établissement public après l’heure de fermeture ordinaire.
 
-L'autorisation de prolongation est octroyée au titulaire du permis d'exploitation.
+<sup>3</sup> Le Conseil d'Etat peut prévoir que les prolongations sont délivrées par lots dont l'octroi est subordonné à une exploitation conforme à l'article 8.
 
-4
+<sup>4</sup> La commune peut, au cas par cas, autoriser une prolongation de l’horaire jusqu'à 06h00, pour un ou plusieurs établissements publics.
 
-La commune peut soumettre l'autorisation de prolongation permanente à des
-conditions:
-a) de respect de l'ordre et de la tranquillité publics;
-b) d'équipement ou de gestion de l'immeuble;
-c) de stationnement;
-d) de non-simultanéité de prolongation entre différents établissements publics.
-5
+###### Art. 21[^9] Prolongation permanente – 1. principe
 
-La commune peut retirer ou limiter l'autorisation; les conditions et modalités de
-retrait du permis d'exploitation sont applicables par analogie.
-6
+<sup>1</sup> La commune peut autoriser la prolongation d'horaire permanente jusqu'à 06h00.
 
-Abrogé.
+<sup>2</sup> Elle peut délimiter des secteurs où de telles prolongations ne sont pas accordées.
 
-2. procédure
+<sup>3</sup> L'autorisation de prolongation est octroyée au titulaire du permis d'exploitation.
 
-Art. 22
+<sup>4</sup> La commune peut soumettre l'autorisation de prolongation permanente à des conditions:
 
-1
+- a) de respect de l'ordre et de la tranquillité publics;
+- b) d'équipement ou de gestion de l'immeuble;
+- c) de stationnement;
+- d) de non-simultanéité de prolongation entre différents établissements publics.
 
-La prolongation permanente est mise à l'enquête publique.
+<sup>5</sup> La commune peut retirer ou limiter l'autorisation; les conditions et modalités de retrait du permis d'exploitation sont applicables par analogie.
 
-2
+<sup>6</sup> *Abrogé*.
 
-Les intéressés peuvent former opposition dans un délai de 30 jours.
+###### Art. 22 2. procédure
 
-3
+<sup>1</sup> La prolongation permanente est mise à l'enquête publique.
 
-La procédure d'opposition est gratuite. Les frais de procédure peuvent toutefois
-être mis à la charge de l'opposant qui a agi avec témérité ou usé de procédés
-de mauvaise foi.
-Commerces
-attenants
+<sup>2</sup> Les intéressés peuvent former opposition dans un délai de 30 jours.
 
-Art. 239) 1Les commerces attenants aux établissements publics sont régis par
-les dispositions sur l'ouverture des commerces.
+<sup>3</sup> La procédure d'opposition est gratuite. Les frais de procédure peuvent toutefois être mis à la charge de l'opposant qui a agi avec témérité ou usé de procédés de mauvaise foi.
 
-7)
-8)
-9)
+###### Art. 23[^10] Commerces attenants
 
-Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
-Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
-Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+<sup>1</sup> Les commerces attenants aux établissements publics sont régis par les dispositions sur l'ouverture des commerces.
 
-5
+<sup>2</sup> Si le commerce attenant ne peut pas être séparé de l'établissement public, les dispositions sur l'ouverture des commerces sont applicables à l'établissement public.
 
-933.10
-2
+<sup>3</sup> Les établissements publics procédant à de la vente à l’emporter peuvent poursuivre cette activité jusqu’à l’heure de fermeture usuelle des établissements publics.
 
-Si le commerce attenant ne peut pas être séparé de l'établissement public, les
-dispositions sur l'ouverture des commerces sont applicables à l'établissement
-public.
-Les établissements publics procédant à de la vente à l’emporter peuvent
-poursuivre cette activité jusqu’à l’heure de fermeture usuelle des établissements
-publics.
-3
+###### Art. 24 Maisons de jeu
 
-Maisons de jeu
+<sup>1</sup> Le Conseil d’Etat fixe les horaires d’ouverture des maisons de jeu et des établissements publics qui leur sont liés.
 
-Art. 24 1Le Conseil d’Etat fixe les horaires d’ouverture des maisons de jeu et
-des établissements publics qui leur sont liés.
-2
+<sup>2</sup> Les établissements publics et les manifestations publiques autorisés à débiter des boissons alcooliques ont l’obligation d'offrir au moins trois boissons sans alcool et de catégories différentes, à un prix inférieur, à quantité égale, à celui de la boisson alcoolique la moins chère.
 
-Les établissements publics et les manifestations publiques autorisés à débiter
-des boissons alcooliques ont l’obligation d'offrir au moins trois boissons sans
-alcool et de catégories différentes, à un prix inférieur, à quantité égale, à celui
-de la boisson alcoolique la moins chère.
+# Chapitre 6 Règles commerciales et de police
 
-CHAPITRE 6
-Règles commerciales et de police
-Protection de la
-jeunesse
+###### Art. 25[^11] Protection de la jeunesse
 
-Art. 2510) 1Le Conseil d'Etat peut édicter des limites d'âge pour l'accès à
-certains types d'établissements publics ou à certaines de leurs prestations.
-2
+<sup>1</sup> Le Conseil d'Etat peut édicter des limites d'âge pour l'accès à certains types d'établissements publics ou à certaines de leurs prestations.
 
-Les établissements publics et les manifestations publiques autorisés à débiter
-des boissons alcooliques ont l’obligation d'offrir au moins trois boissons sans
-alcool et de catégories différentes, à un prix inférieur, à quantité égale, à celui
-de la boisson alcoolique la moins chère.
-Restrictions
-d'activités
+<sup>2</sup> Les établissements publics et les manifestations publiques autorisés à débiter des boissons alcooliques ont l’obligation d'offrir au moins trois boissons sans alcool et de catégories différentes, à un prix inférieur, à quantité égale, à celui de la boisson alcoolique la moins chère.
 
-Art. 2611)
+###### Art. 26[^12] Restrictions d'activités
 
-Contrôle des hôtes Art. 27
+###### Art. 27 Contrôle des hôtes
 
-1
+<sup>1</sup> Les établissements qui exercent l'hôtellerie ou la parahôtellerie doivent tenir un contrôle des personnes qu'ils logent.
 
-Les établissements qui exercent l'hôtellerie ou la parahôtellerie
-doivent tenir un contrôle des personnes qu'ils logent.
-2
+<sup>2</sup> Les hôtes doivent fournir les renseignements requis.
 
-Les hôtes doivent fournir les renseignements requis.
+###### Art. 28[^13] Son
 
-Son
+<sup>1</sup> Les établissements publics peuvent diffuser de la musique d’ambiance à l’intérieur sans autorisation, dans le respect du niveau sonore fixé par le Conseil d‘Etat. Les terrasses d’hiver ne sont pas considérées comme des espaces intérieurs.
 
-Art. 2812) 1Les établissements publics peuvent diffuser de la musique
-d’ambiance à l’intérieur sans autorisation, dans le respect du niveau sonore fixé
-par le Conseil d‘Etat. Les terrasses d’hiver ne sont pas considérées comme des
-espaces intérieurs.
-2
+<sup>2</sup> Les dispositions de la législation fédérale en matière de bruit sont réservées.
 
-Les dispositions de la législation fédérale en matière de bruit sont réservées.
+<sup>3</sup> En cas de dépassement du niveau sonore fixé par le Conseil d’Etat, une autorisation du service est nécessaire.
 
-En cas de dépassement du niveau sonore fixé par le Conseil d’Etat, une
-autorisation du service est nécessaire.
-3
+###### Art. 29 Décompte
 
-Décompte
+Le client a le droit d'obtenir du personnel de l'établissement public un décompte écrit et détaillé.
 
-Art. 29 Le client a le droit d'obtenir du personnel de l'établissement public un
-décompte écrit et détaillé.
+# Chapitre 7 Redevances et taxes
 
-CHAPITRE 7
-Redevances et taxes
-Redevance
-10)
+###### Art. 30[^14] Redevance
 
-Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
-Abrogé par L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
-12) Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
-11)
+<sup>1</sup> Il est perçu une redevance sur les établissements publics, les cuisines ambulantes, l'activité de traiteur et les manifestations publiques.
 
-6
+<sup>2</sup> Elle est due par la personne qui est titulaire de l’autorisation selon la loi sur la police du commerce (LPCom)[^15].
 
-933.10
-Art. 3013) 1Il est perçu une redevance sur les établissements publics, les
-cuisines ambulantes, l'activité de traiteur et les manifestations publiques.
-Elle est due par la personne qui est titulaire de l’autorisation selon la loi sur la
-police du commerce (LPCom)14).
-2
+<sup>3</sup> Sont exonérées les activités:
 
-3
+- a) exercées par une institution subventionnée par l'Etat ou une commune pour les personnes auxquelles elle se consacre;
+- b) exclusivement réservées aux personnes d'une entreprise ou d'une institution, ou
+- c) organisées dans un but d'utilité publique ou de bienfaisance par des entités ne poursuivant pas de but lucratif.
 
-Sont exonérées les activités:
+###### Art. 31[^16] Montant – 1. établissements publics
 
-a) exercées par une institution subventionnée par l'Etat ou une commune pour
-les personnes auxquelles elle se consacre;
-b) exclusivement réservées aux personnes d'une entreprise ou d'une institution,
-ou
-c) organisées dans un but d'utilité publique ou de bienfaisance par des entités
-ne poursuivant pas de but lucratif.
-Montant
-1. établissements
-publics
+<sup>1</sup> La redevance sur les établissements publics, les cuisines ambulantes et l’activité de traiteur est annuelle; elle comporte:
 
-Art. 3115) 1La redevance sur les établissements publics, les cuisines
-ambulantes et l’activité de traiteur est annuelle; elle comporte:
-a) une taxe de base de 500 francs;
-b) une part de 0,2% du chiffre d'affaires hors TVA, après déduction du montant
-minimal d’assujettissement à la TVA.
-2
+- a) une taxe de base de 500 francs;
+- b) une part de 0,2% du chiffre d'affaires hors TVA, après déduction du montant minimal d’assujettissement à la TVA.
 
-Le Conseil d'Etat peut réduire la taxe de base si l'activité n'est qu'occasionnelle.
+<sup>2</sup> Le Conseil d'Etat peut réduire la taxe de base si l'activité n'est qu'occasionnelle.
 
-2. manifestations
-publiques
+###### Art. 32 2. manifestations publiques
 
-Art. 32 Le Conseil d'Etat fixe la redevance pour les manifestations publiques,
-entre 50 et 500 francs par jour et par commerce, selon l'importance des
-commerces.
+Le Conseil d'Etat fixe la redevance pour les manifestations publiques, entre 50 et 500 francs par jour et par commerce, selon l'importance des commerces.
 
-Taxation
+###### Art. 33 Taxation
 
-Art. 33 1L'assujetti est tenu de déclarer au service le chiffre d'affaires soumis à
-redevance ou le nombre de commerces actifs dans la manifestation.
-2
+<sup>1</sup> L'assujetti est tenu de déclarer au service le chiffre d'affaires soumis à redevance ou le nombre de commerces actifs dans la manifestation.
 
-Si le chiffre d'affaires soumis à redevance ou le nombre de commerces actifs
-dans la manifestation ne peut être déterminé de manière certaine, le service
-procède à une estimation.
-Répartition
+<sup>2</sup> Si le chiffre d'affaires soumis à redevance ou le nombre de commerces actifs dans la manifestation ne peut être déterminé de manière certaine, le service procède à une estimation.
 
-Art. 34 Le produit de la redevance est affecté:
-a) à la formation au sens de l'article 10, selon mandat de prestations, pour le
-quart au maximum;
-b) au développement de l'offre touristique, selon la législation sur le tourisme,
-pour le solde.
+###### Art. 34 Répartition
 
-Redevance
-communale
+Le produit de la redevance est affecté:
 
-Art. 3516) Les communes peuvent soumettre à redevance les prolongations
-d'horaire d'ouverture, jusqu'à concurrence des montants suivants:
-a) prolongations occasionnelles selon article 20, alinéa 1: 50 francs par
-autorisation;
-b) prolongations occasionnelles selon article 20, alinéa 4: 500 francs par
-autorisation;
+- a) à la formation au sens de l'article 10, selon mandat de prestations, pour le quart au maximum;
+- b) au développement de l'offre touristique, selon la législation sur le tourisme, pour le solde.
 
-13)
+###### Art. 35[^17] Redevance communale
 
-Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
-RSN 941.01
-15) Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
-16) Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
-14)
+Les communes peuvent soumettre à redevance les prolongations d'horaire d'ouverture, jusqu'à concurrence des montants suivants:
 
-7
+- a) prolongations occasionnelles selon article 20, alinéa 1: 50 francs par autorisation;
+- b) prolongations occasionnelles selon article 20, alinéa 4: 500 francs par autorisation;
+- c) prolongations permanentes: 3.000 francs par année.
 
-933.10
-c) prolongations permanentes: 3.000 francs par année.
-Taxe de séjour
+###### Art. 36 Taxe de séjour
 
-Art. 36 Les clients de prestations d'hôtellerie et de parahôtellerie payantes
-ainsi que les locataires de logements de vacances sont assujettis au payement
-d'une taxe de séjour.
+Les clients de prestations d'hôtellerie et de parahôtellerie payantes ainsi que les locataires de logements de vacances sont assujettis au payement d'une taxe de séjour.
 
-Montant
+###### Art. 37[^18] Montant
 
-Art. 3717) 1Le Conseil d'Etat fixe le montant de la taxe de séjour, en tenant
-compte du type d'hébergement, au maximum à 5 francs par nuitée.
-2
+<sup>1</sup> Le Conseil d'Etat fixe le montant de la taxe de séjour, en tenant compte du type d'hébergement, au maximum à 5 francs par nuitée.
 
-Le Conseil d'Etat peut fixer un montant forfaitaire en fonction de la durée de
-séjour.
-Encaissement
+<sup>2</sup> Le Conseil d'Etat peut fixer un montant forfaitaire en fonction de la durée de séjour.
 
-Art. 38 Le titulaire de l'autorisation ou le propriétaire du logement de vacances
-est responsable d'encaisser la taxe et de la reverser à l'Etat.
+###### Art. 38 Encaissement
 
-Affectation
+Le titulaire de l'autorisation ou le propriétaire du logement de vacances est responsable d'encaisser la taxe et de la reverser à l'Etat.
 
-Art. 39 Le produit de la taxe de séjour finance des prestations améliorant le
-confort des hôtes, selon les dispositions de la législation sur le tourisme.
+###### Art. 39 Affectation
 
-Indexation
+Le produit de la taxe de séjour finance des prestations améliorant le confort des hôtes, selon les dispositions de la législation sur le tourisme.
 
-Art. 40 Le Conseil d'Etat peut adapter les montants fixés au présent chapitre,
-à chaque fois que l'indice des prix à la consommation a progressé de 10 points.
+###### Art. 40 Indexation
 
-CHAPITRE 8
-Exécution
-Collaboration entre Art. 4118)
-organes
+Le Conseil d'Etat peut adapter les montants fixés au présent chapitre, à chaque fois que l'indice des prix à la consommation a progressé de 10 points.
 
-1
+# Chapitre 8 Exécution
 
-Le service, les communes, la police, les autorités judiciaires en ce
-qui concerne les décisions (ordonnances pénales, jugements) entrées en force,
-les autorités chargées de la police sanitaire et de la surveillance du travail
-collaborent et échangent les informations nécessaires à l'exécution de la
-présente loi.
-2
+###### Art. 41[^19] Collaboration entre organes
 
-Le service peut requérir l'intervention de la police pour:
+<sup>1</sup> Le service, les communes, la police, les autorités judiciaires en ce qui concerne les décisions (ordonnances pénales, jugements) entrées en force, les autorités chargées de la police sanitaire et de la surveillance du travail collaborent et échangent les informations nécessaires à l'exécution de la présente loi.
 
-a) mettre en œuvre une décision exécutoire;
-b) faire cesser une activité exercée sans l'autorisation requise.
-Inspection et
-prélèvement
-d’échantillons
+<sup>2</sup> Le service peut requérir l'intervention de la police pour:
 
-Art. 4219) 1Dans l’accomplissement de leur tâche, les agents du service et
-de la police ont accès, pendant les heures d’exploitation usuelles, aux biensfonds, exploitations, locaux et véhicules.
-2
+- a) mettre en œuvre une décision exécutoire;
+- b) faire cesser une activité exercée sans l'autorisation requise.
 
-Ils peuvent:
+###### Art. 42[^20] Inspection et prélèvement d’échantillons
 
-a) procéder au contrôle de l’identité des personnes qui y travaillent et y
-consomment;
-b) requérir la production de pièces;
-c) prélever des échantillons.
-Avant l’ouverture d’une procédure pénale ou administrative, le service peut
-mener des recherches préliminaires secrètes aux conditions suivantes:
-3
+<sup>1</sup> Dans l’accomplissement de leur tâche, les agents du service et de la police ont accès, pendant les heures d’exploitation usuelles, aux biens-fonds, exploitations, locaux et véhicules.
 
-17)
+<sup>2</sup> Ils peuvent:
 
-Teneur selon L du 1er novembre 2022 (FO 2022 N° 46) avec effet immédiat
-Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
-19) Teneur selon L du 30 août 2016 (RSN 941.70; FO 2016 N° 37) avec effet au 1 er janvier 2017
-et L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
-18)
+- a) procéder au contrôle de l’identité des personnes qui y travaillent et y consomment;
+- b) requérir la production de pièces;
+- c) prélever des échantillons.
 
-8
+<sup>3</sup> Avant l’ouverture d’une procédure pénale ou administrative, le service peut mener des recherches préliminaires secrètes aux conditions suivantes:
 
-933.10
-a) il dispose de soupçons concrets laissant présumer qu’une infraction pourrait
-être commise et
-b) d’autres mesures d’investigation n’ont aucune chance d’aboutir ou sont
-excessivement difficiles.
-4
+- a) il dispose de soupçons concrets laissant présumer qu’une infraction pourrait être commise et
+- b) d’autres mesures d’investigation n’ont aucune chance d’aboutir ou sont excessivement difficiles.
 
-Les agents affectés aux recherches préliminaires secrètes doivent être
-assermentés et ne sont pas munis d’une identité d’emprunt. Leur véritable
-identité ainsi que leur fonction figurent dans les dossiers de la procédure et sont
-divulguées lors des auditions.
-5
+<sup>4</sup> Les agents affectés aux recherches préliminaires secrètes doivent être assermentés et ne sont pas munis d’une identité d’emprunt. Leur véritable identité ainsi que leur fonction figurent dans les dossiers de la procédure et sont divulguées lors des auditions.
 
-Les dispositions du Code de procédure pénale suisse (CPP)20) sont réservées.
+<sup>5</sup> Les dispositions du Code de procédure pénale suisse (CPP)[^21] sont réservées.
 
-Mesures
+###### Art. 43 Mesures
 
-Art. 43 1Les organes de contrôle prennent les mesures nécessaires à faire
-cesser un état de fait contraire au droit.
-2
+<sup>1</sup> Les organes de contrôle prennent les mesures nécessaires à faire cesser un état de fait contraire au droit.
 
-Ils peuvent notamment exiger:
+<sup>2</sup> Ils peuvent notamment exiger:
 
-a) la mise en conformité de locaux ou d'installations;
-b) la fermeture de locaux ou l'enlèvement d'installations.
-3
+- a) la mise en conformité de locaux ou d'installations;
+- b) la fermeture de locaux ou l'enlèvement d'installations.
 
-Le service ou la police peut procéder au séquestre d'objets et de valeurs
-conformément au Code de procédure pénale suisse.
-Mesures
-d'urgence
+<sup>3</sup> Le service ou la police peut procéder au séquestre d'objets et de valeurs conformément au Code de procédure pénale suisse.
 
-Art. 4421) Lorsqu’elle constate l’exercice d’une activité sans l’autorisation
-requise ou une infraction grave à la présente loi, la police ou le service peut
-procéder d’office à la fermeture des locaux ou à l’enlèvement d’installations et
-apposer les scellés; le service notifie une décision écrite dans les cinq jours.
+###### Art. 44[^22] Mesures d'urgence
 
-Responsabilité du
-titulaire du permis
-d'exploiter
+Lorsqu’elle constate l’exercice d’une activité sans l’autorisation requise ou une infraction grave à la présente loi, la police ou le service peut procéder d’office à la fermeture des locaux ou à l’enlèvement d’installations et apposer les scellés; le service notifie une décision écrite dans les cinq jours.
 
-Art. 45 Le titulaire du permis d'exploitation est tenu de seconder gratuitement
-les organes de contrôle dans l’accomplissement de leurs tâches et de fournir les
-renseignements nécessaires.
+###### Art. 45 Responsabilité du titulaire du permis d'exploiter
 
-Droits éludés
+Le titulaire du permis d'exploitation est tenu de seconder gratuitement les organes de contrôle dans l’accomplissement de leurs tâches et de fournir les renseignements nécessaires.
 
-Art. 46 1Les redevances, émoluments et autres droits éludés pour une activité
-soumise à la présente loi sont perçus après coup, sans préjudice de toute autre
-sanction administrative ou pénale.
-2
+###### Art. 46 Droits éludés
 
-Il est perçu sur les montants dus un intérêt égal à celui fixé par le Conseil d'Etat
-pour les dettes fiscales.
+<sup>1</sup> Les redevances, émoluments et autres droits éludés pour une activité soumise à la présente loi sont perçus après coup, sans préjudice de toute autre sanction administrative ou pénale.
 
-CHAPITRE 9
-Voie de droit
-Recours
+<sup>2</sup> Il est perçu sur les montants dus un intérêt égal à celui fixé par le Conseil d'Etat pour les dettes fiscales.
 
-Art. 47 Les décisions rendues par le service peuvent faire l'objet d'un recours
-au département puis au Tribunal cantonal, conformément à loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197922).
+# Chapitre 9 Voie de droit
 
-CHAPITRE 10
-Dispositions pénales
-Contraventions
+###### Art. 47 Recours
 
-20)
+Les décisions rendues par le service peuvent faire l'objet d'un recours au département puis au Tribunal cantonal, conformément à loi sur la procédure administrative (LPA), du 18 mars 2025[^23].
 
-RS 312.0
-Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
-22) RSN 152.130
-21)
+# Chapitre 10 Dispositions pénales
 
-9
+###### Art. 48 Contraventions
 
-933.10
-Art. 48 1Les infractions à la présente loi et à ses dispositions d'exécution sont
-punies de l'amende d'un montant maximum de 40.000 francs.
-2
+<sup>1</sup> Les infractions à la présente loi et à ses dispositions d'exécution sont punies de l'amende d'un montant maximum de 40.000 francs.
 
-La tentative et la complicité sont punissables.
+<sup>2</sup> La tentative et la complicité sont punissables.
 
-Ordre
+###### Art. 49 Ordre
 
-Art. 49 Quiconque trouble l'ordre dans un établissement public est punissable
-de l'amende.
+Quiconque trouble l'ordre dans un établissement public est punissable de l'amende.
 
-Ordonnances
-pénales
+###### Art. 50[^24] Ordonnances pénales
 
-Art. 5023) 1Le service poursuit et sanctionne les contraventions à la présente
-loi par voie d'ordonnance pénale, conformément au code de procédure pénale.
-2
+<sup>1</sup> Le service poursuit et sanctionne les contraventions à la présente loi par voie d'ordonnance pénale, conformément au code de procédure pénale.
 
-L'opposition à l'ordonnance pénale doit être adressée au service, qui la traite
-conformément au code de procédure pénale.
-3
+<sup>2</sup> L'opposition à l'ordonnance pénale doit être adressée au service, qui la traite conformément au code de procédure pénale.
 
-Dans les cas de peu de gravité, le service peut renoncer à la poursuite pénale.
+<sup>3</sup> Dans les cas de peu de gravité, le service peut renoncer à la poursuite pénale.
 
-Communication
+###### Art. 51 Communication
 
-Art. 51 Toute décision prise par une autorité pénale du canton en vertu de la
-présente loi ou de ses dispositions d'exécution doit être communiquée:
-a) au département, lorsqu'elle concerne l'application du droit cantonal;
-b) au Conseil communal intéressé, lorsqu'elle concerne l'application du droit
-communal.
+Toute décision prise par une autorité pénale du canton en vertu de la présente loi ou de ses dispositions d'exécution doit être communiquée:
 
-CHAPITRE 11
-Dispositions transitoires et finales
-Dispositions
-transitoires
-1. autorisations
-délivrées
+- a) au département, lorsqu'elle concerne l'application du droit cantonal;
+- b) au Conseil communal intéressé, lorsqu'elle concerne l'application du droit communal.
 
-Art. 52 La validité des patentes d'établissement public délivrées selon l'ancien
-droit est réglée par la législation sur la police du commerce.
+# Chapitre 11 Dispositions transitoires et finales
 
-2. permis
-d'exploitation
+###### Art. 52 Dispositions transitoires – 1. autorisations délivrées
 
-Art. 53 Un permis d'exploitation est octroyé d'office au propriétaire de
-l'immeuble qui abrite un établissement public en activité au moment de l'entrée
-en vigueur de la présente loi.
+La validité des patentes d'établissement public délivrées selon l'ancien droit est réglée par la législation sur la police du commerce.
 
-3. autorisation de
-prolongation
-d'ouverture
+###### Art. 53 2. permis d'exploitation
 
-Art. 54 1Une autorisation de prolongation d'ouverture est octroyée d'office aux
-titulaires de permis d'exploitation d'immeubles abritant des établissements
-publics qui bénéficiaient d'horaires spéciaux selon l'ancien droit.
-2
+Un permis d'exploitation est octroyé d'office au propriétaire de l'immeuble qui abrite un établissement public en activité au moment de l'entrée en vigueur de la présente loi.
 
-La prolongation d'ouverture porte jusqu'à l'heure de fermeture fixée par l'ancien
-droit.
-3
+###### Art. 54 3. autorisation de prolongation d'ouverture
 
-L'autorisation est valable jusqu'au 31 décembre 2017.
+<sup>1</sup> Une autorisation de prolongation d'ouverture est octroyée d'office aux titulaires de permis d'exploitation d'immeubles abritant des établissements publics qui bénéficiaient d'horaires spéciaux selon l'ancien droit.
 
-Dispositions
-transitoires et
-finales
+<sup>2</sup> La prolongation d'ouverture porte jusqu'à l'heure de fermeture fixée par l'ancien droit.
 
-Art. 54a24) Le taux de redevance au sens de l’article 31, alinéa 1, lettre b, est
-de 0.3% jusqu’au 31 décembre 2026 et de 0.25% du 1er janvier au 31 décembre
-2027.
+<sup>3</sup> L'autorisation est valable jusqu'au 31 décembre 2017.
 
-Modification du
-droit en vigueur
+###### Art. 54a[^25] Dispositions transitoires et finales
 
-Art. 55
+Le taux de redevance au sens de l’article 31, alinéa 1, lettre *b*, est de 0.3% jusqu’au 31 décembre 2026 et de 0.25% du 1<sup>er</sup> janvier au 31 décembre 2027.
 
-1
+###### Art. 55 Modification du droit en vigueur
 
-La loi de santé, du 6 février 199525), est modifiée comme suit:
+<sup>1</sup> La loi de santé, du 6 février 1995[^26], est modifiée comme suit:
 
-Art. 50a, al. 1, let. f
+> Art. 50a, al. 1, let. f
 
-23)
+> *f)* les établissements publics et les maisons de jeu au sens de la législation cantonale en la matière;
 
-Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-Introduit par L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
-25) RSN 800.1
-24)
+<sup>2</sup> La loi sur la publication des actes officiels, du 20 mars 1972[^27], est modifiée comme suit:
 
-10
+> Art. 6, al. 2, let. c
 
-933.10
-f) les établissements publics et les maisons de jeu au sens de la
-législation cantonale en la matière;
-2
+> *c)* les titulaires d'une autorisation de tenir un établissement public délivrée en application de la loi sur la police du commerce, du 18 février 2014[^28], sous réserve des exceptions prévues par le Conseil d'Etat.
 
-La loi sur la publication des actes officiels, du 20 mars 197226), est modifiée
-comme suit:
-Art. 6, al. 2, let. c
-c) les titulaires d'une autorisation de tenir un établissement public délivrée
-en application de la loi sur la police du commerce, du 18 février 201427),
-sous réserve des exceptions prévues par le Conseil d'Etat.
-Abrogation
+###### Art. 56 Abrogation
 
-Art. 56 Sont abrogés:
-a) la loi sur les établissements publics (LEP), du 1er février 199328);
-b) l'article 6 de la loi d'introduction de la loi fédérale sur les jeux de hasard et les
-maisons de jeu (LILMJ), du 24 octobre 200029).
+Sont abrogés:
 
-Référendum,
-exécution,
-publication
+- a) la loi sur les établissements publics (LEP), du 1<sup>er</sup> février 1993[^29];
+- b) l'article 6 de la loi d'introduction de la loi fédérale sur les jeux de hasard et les maisons de jeu (LILMJ), du 24 octobre 2000[^30].
 
-Art. 57
+###### Art. 57 Référendum, exécution, publication
 
-1
+<sup>1</sup> La présente loi est soumise au référendum facultatif.
 
-La présente loi est soumise au référendum facultatif.
+<sup>2</sup> Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il fixe la date de son entrée en vigueur.
 
-2
+Loi promulguée par le Conseil d'Etat le 1<sup>er</sup> décembre 2014.
 
-Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il
-fixe la date de son entrée en vigueur.
+L'entrée en vigueur est fixée avec effet au 1<sup>er</sup> janvier 2015.
 
-Loi promulguée par le Conseil d'Etat le 1er décembre 2014.
-L'entrée en vigueur est fixée avec effet au 1er janvier 2015.
-
-26)
-
-RSN 150.20
-RSN 941.01
-28) FO 1993 N° 12
-29) RSN 933.52
-27)
-
-11
+[^1]: FO 2014 No 11
+[^2]: RSN 101
+[^3]: Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^4]: Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^5]: Teneur selon L du 26 mai 2020 (RSN 933.52; FO 2020 N° 24) avec effet au 1er janvier 2021 et L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^6]: Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^7]: Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^8]: Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^9]: Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^10]: Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^11]: Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^12]: Abrogé par L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^13]: Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^14]: Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^15]: RSN 941.01
+[^16]: Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^17]: Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^18]: Teneur selon L du 1<sup>er</sup> novembre 2022 (FO 2022 N° 46) avec effet immédiat
+[^19]: Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^20]: Teneur selon L du 30 août 2016 (RSN 941.70; FO 2016 N° 37) avec effet au 1<sup>er</sup> janvier 2017 et L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^21]: RS 312.0
+[^22]: Teneur selon L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^23]: RSN 152.130
+[^24]: Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1<sup>er</sup> janvier 2020
+[^25]: Introduit par L du 18 mars 2025 (FO 2025 N° 18) avec effet au 1er juillet 2025
+[^26]: RSN 800.1
+[^27]: RSN 150.20
+[^28]: RSN 941.01
+[^29]: FO 1993 N° 12
+[^30]: RSN 933.52
