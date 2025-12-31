@@ -4,8 +4,8 @@ sr: "412.101.221.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/651"
 title: "Ordinanza della SEFRI del 12 ottobre 2018 sulla formazione professionale di base Tecnologa dei media/Tecnologo dei media con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/651/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2018-651-20240401-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/651/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2018-651-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Tecnologa dei media/Tecnologo dei media <br>con attestato federale di capacità (AFC)
 
-del 12 ottobre 2018 (Stato 1° aprile 2024)
+del 12 ottobre 2018 (Stato 1° gennaio 2026)
 
 | 34200 | Tecnologa dei media AFC / Tecnologo dei media AFC Medientechnologin EFZ / Medientechnologe EFZ Technologue en médias CFC |
 |---|---|
@@ -174,7 +174,7 @@ L’insegnamento obbligatorio presso la scuola professionale comprende:
 
 <sup>3</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>4</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>4</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>5</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -226,7 +226,7 @@ Le giornate sono ripartite in tre corsi come segue:
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] dalle competenti organizzazioni del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] dalle competenti organizzazioni del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -341,7 +341,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1 | Attuazione di misure produttive Assistenza e consulenza ai clienti Pianificazione e predisposizione dei lavori Elaborazione dei dati | 50 % |
 | 2 | Esecuzione degli ordini di stampa Esecuzione degli incarichi di allestimento e dei lavori a valle Revisione e manutenzione delle macchine da stampa | 50 % |
 
-- c. «cultura generale»; a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale»; a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -466,7 +466,7 @@ Sono responsabili dei corsi interaziendali:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 28 novembre 2008<sup>[^9]</sup> sulla formazione professionale di base Tecnologa di stampa/Tecnologo di stampa con attestato federale di capacità A(FC) è abrogata.
+L’ordinanza della SEFRI del 28 novembre 2008<sup>[^11]</sup> sulla formazione professionale di base Tecnologa di stampa/Tecnologo di stampa con attestato federale di capacità A(FC) è abrogata.
 
 ###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -486,6 +486,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2019.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano del 12 ottobre 2018 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^8]: RS 412.101.241
-[^9]: [RU 2009 375, 2017 7331]
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Il piano del 12 ottobre 2018 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: RS 412.101.241
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: [RU 2009 375, 2017 7331]

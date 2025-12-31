@@ -4,8 +4,8 @@ sr: "412.101.221.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/651"
 title: "Verordnung des SBFI vom 12. Oktober 2018 über die berufliche Grundbildung Medientechnologin/Medientechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/651/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2018-651-20240401-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/651/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2018-651-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Medientechnologin/Medientechnologe <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 12. Oktober 2018 (Stand am 1. April 2024)
+vom 12. Oktober 2018 (Stand am 1. Januar 2026)
 
 | 34200 | Medientechnologin EFZ / Medientechnologe EFZ Technologue en médias CFC Tecnologa dei media AFC / Tecnologo dei media AFC |
 |---|---|
@@ -174,7 +174,7 @@ Der obligatorische Unterricht an der Berufsfachschule umfasst:
 
 <sup>3</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>4</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>4</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>5</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -226,7 +226,7 @@ Die Tage sind wie folgt auf 3 Kurse aufgeteilt:
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisationen der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisationen der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -341,7 +341,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Umsetzen von produktionsbezogenen Massnahmen Betreuen und Beraten von Kundinnen und Kunden Planen und Vorbereiten der Arbeiten Aufbereiten von Daten | 50 % |
 | 2 | Ausführen von Druckaufträgen Ausführen von Weiterverarbeitungsaufträgen und nachgelagerten Arbeiten Warten und Instandhalten von Druckmaschinen | 50 % |
 
-- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^10].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -466,7 +466,7 @@ Träger für die überbetrieblichen Kurse sind:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 28. November 2008<sup>[^9]</sup> über die berufliche Grundbildung Drucktechnologin/Drucktechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 28. November 2008<sup>[^11]</sup> über die berufliche Grundbildung Drucktechnologin/Drucktechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -486,6 +486,8 @@ Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 [^4]: SR 822.115
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: Der Bildungsplan vom 12. Oktober 2018 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^8]: SR 412.101.241
-[^9]: [AS 2009 375, 2017 7331]
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: Der Bildungsplan vom 12. Oktober 2018 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^9]: SR 412.101.241
+[^10]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^11]: [AS 2009 375, 2017 7331]

@@ -4,8 +4,8 @@ sr: "412.101.221.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/651"
 title: "Ordonnance du SEFRI du 12 octobre 2018 sur la formation professionnelle initiale de technologue en médias avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/651/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2018-651-20240401-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/651/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-651-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de technologue en médias <br>avec certificat fédéral de capacité (CFC)
 
-du 12 octobre 2018 (État le 1<sup>er</sup> avril 2024)
+du 12 octobre 2018 (État le 1<sup>er</sup> janvier 2026)
 
 | 34200 | Technologue en médias CFC Medientechnologin EFZ / Medientechnologe EFZ Tecnologa dei media AFC / Tecnologo dei media AFC |
 |---|---|
@@ -174,7 +174,7 @@ L’enseignement obligatoire dispensé à l’école professionnelle comprend:
 
 <sup>3</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>4</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>4</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>5</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -226,7 +226,7 @@ Les jours sont répartis sur 3 cours comme suit:
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^7] édicté par les organisations du monde du travail compétentes est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par les organisations du monde du travail compétentes est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -341,7 +341,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Mise en œuvre de mesures relatives à la production Assistance et conseil à la clientèle Planification et préparation des travaux Traitement des données | 50 % |
 | 2 | Exécution des travaux d’impression Exécution de travaux de façonnage et de travaux en aval Maintenance et entretien des machines d’impression | 50 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -466,7 +466,7 @@ Les organes responsables des cours interentreprises sont:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 28 novembre 2008 sur la formation professionnelle initiale de technologue en impression avec certificat fédéral de capacité (CFC)[^9] est abrogée.
+L’ordonnance du SEFRI du 28 novembre 2008 sur la formation professionnelle initiale de technologue en impression avec certificat fédéral de capacité (CFC)[^11] est abrogée.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -485,7 +485,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 [^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Le plan de formation du 12 octobre 2018 est disponible dans la liste des professions su SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^8]: RS 412.101.241
-[^9]: [RO 2009 375, 2017 7331]
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Le plan de formation du 12 octobre 2018 est disponible dans la liste des professions su SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: [RO 2009 375; 2017 7331]
