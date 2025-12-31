@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "23"
 title: "Haftungsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/23/versions/3703/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/23/versions/4661/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10512"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Haftungsgesetz
 
 (HG)
 
-vom 13.09.1988 (Stand 01.01.2021)
+vom 13.09.1988 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -51,13 +51,13 @@ beschliesst:
 
 ###### § 4 Widerrechtliche Schädigung Dritter
 
-<sup>1</sup> Das Gemeinwesen haftet für den vollen Schaden, den ein Angestellter[^3] einem Dritten in Ausübung amtlicher Verrichtungen widerrechtlich zufügt, sofern es nicht nachweist, dass dem Angestellten kein Verschulden zur Last fällt. Urteilsunfähigkeit des Angestellten hebt die Haftpflicht nicht auf.
+<sup>1</sup> — Das Gemeinwesen haftet für den vollen Schaden, den Angestellte[^3] Dritten in Ausübung amtlicher Verrichtungen widerrechtlich zufügen, sofern es nicht nachweist, dass den Angestellten kein Verschulden zur Last fällt. Urteilsunfähigkeit der Angestellten hebt die Haftpflicht nicht auf. \*
 
-<sup>2</sup> Wird ein Entscheid im Rechtsmittelverfahren geändert, haftet das Gemeinwesen nur beim Nachweis, dass der Angestellte oder die Behörde die Widerrechtlichkeit beabsichtigt hat. Die Rechtmässigkeit rechtskräftiger Entscheide kann im Haftpflichtverfahren nicht überprüft werden.
+<sup>2</sup> — Wird ein Entscheid im Rechtsmittelverfahren geändert, haftet das Gemeinwesen nur beim Nachweis, dass der oder die Angestellte oder die Behörde die Widerrechtlichkeit beabsichtigt hat. Die Rechtmässigkeit rechtskräftiger Entscheide kann im Haftpflichtverfahren nicht überprüft werden. \*
 
-<sup>3</sup> Bei Selbstverschulden des geschädigten Dritten wird der Schadenersatz herabgesetzt.
+<sup>3</sup> — Bei Selbstverschulden geschädigter Dritter wird der Schadenersatz herabgesetzt. \*
 
-<sup>4</sup> Der Dritte hat gegen den Angestellten keinen Anspruch.
+<sup>4</sup> — Dritte haben gegen Angestellte keinen Anspruch. \*
 
 ###### § 5 Rechtmässige Schädigung Dritter
 
@@ -73,7 +73,7 @@ beschliesst:
 
 ###### § 6 Haftpflichtige Gemeinwesen
 
-<sup>1</sup> Haftpflichtig ist das Gemeinwesen, welches den Angestellten gewählt oder Private mit amtlichen Verrichtungen betraut hat. \*
+<sup>1</sup> Haftpflichtig ist das Gemeinwesen, in dessen Dienstverhältnis der oder die Angestellte steht, oder das Private mit amtlichen Verrichtungen betraut hat. \*
 
 <sup>2</sup> Mehrere Gemeinwesen haften solidarisch.
 
@@ -89,7 +89,7 @@ beschliesst:
 
 ###### § 9 Rückgriff auf beteiligte Gemeinwesen
 
-<sup>1</sup> Hat ein Gemeinwesen in Erfüllung seiner Haftpflicht Schadenersatz geleistet, kann es auf andere Gemeinwesen zurückgreifen, wenn sie ebenfalls haftpflichtig sind oder wenn der Angestellte in ihren Interessen gehandelt hat.
+<sup>1</sup> — Hat ein Gemeinwesen in Erfüllung seiner Haftpflicht Schadenersatz geleistet, kann es auf andere Gemeinwesen zurückgreifen, wenn sie ebenfalls haftpflichtig sind oder wenn der oder die Angestellte in ihren Interessen gehandelt hat. \*
 
 <sup>2</sup> Das Kantonsgericht[^6] bestimmt die Höhe des Anspruchs nach freiem Ermessen. § 15 Absatz 2 und § 16 Absatz 2 sind anwendbar.
 
@@ -97,11 +97,11 @@ beschliesst:
 
 ###### § 10 Direkte Schädigung des Gemeinwesens
 
-<sup>1</sup> Der Angestellte haftet dem Gemeinwesen für den Schaden, den er ihm widerrechtlich und vorsätzlich oder grobfahrlässig verursacht hat.
+<sup>1</sup> — Angestellte haften dem Gemeinwesen für den Schaden, den sie ihm widerrechtlich und vorsätzlich oder grobfahrlässig verursacht haben. \*
 
 ###### § 11 Rückgriff bei widerrechtlicher Schädigung Dritter
 
-<sup>1</sup> Hat das Gemeinwesen in Erfüllung seiner Haftpflicht Schadenersatz geleistet, greift es auf den Angestellten zurück, wenn er den Schaden widerrechtlich und vorsätzlich oder grobfahrlässig verursacht hat.
+<sup>1</sup> — Hat das Gemeinwesen in Erfüllung seiner Haftpflicht Schadenersatz geleistet, greift es auf den Angestellten oder die Angestellte zurück, wenn er oder sie den Schaden widerrechtlich und vorsätzlich oder grobfahrlässig verursacht hat. \*
 
 ###### § 12 Gemeinsame Schadenverursachung
 
@@ -109,11 +109,11 @@ beschliesst:
 
 ###### § 13 \* Schädigung durch Private
 
-<sup>1</sup> Hat das Gemeinwesen an Stelle eines Privaten einem geschädigten Dritten für Schaden aus amtlichen Verrichtungen Ersatz leisten müssen, steht ihm gegen den Privaten in gleichem Umfang ein Ersatzanspruch zu.
+<sup>1</sup> — Hat das Gemeinwesen an Stelle Privater einer geschädigten Drittperson für Schaden aus amtlichen Verrichtungen Ersatz leisten müssen, steht ihm gegen die Privaten in gleichem Umfang ein Ersatzanspruch zu. \*
 
 ###### § 14 Verzicht auf die Ersatzforderung
 
-<sup>1</sup> Das Gemeinwesen kann auf die Ersatzforderung ganz oder teilweise verzichten, wenn es unter Würdigung aller Umstände als gerechtfertigt erscheint. Dabei sind insbesondere der Hergang der Schädigung, das bisherige dienstliche Verhalten und eine allfällige finanzielle Notlage des Haftpflichtigen zu beachten.
+<sup>1</sup> — Das Gemeinwesen kann auf die Ersatzforderung ganz oder teilweise verzichten, wenn es unter Würdigung aller Umstände als gerechtfertigt erscheint. Dabei sind insbesondere der Hergang der Schädigung, das bisherige dienstliche Verhalten und eine allfällige finanzielle Notlage des oder der Haftpflichtigen zu beachten. \*
 
 ###### § 15 Zuständigkeit und Verfahren
 
@@ -123,9 +123,9 @@ beschliesst:
 
 ###### § 16 Verwirkung
 
-<sup>1</sup> Die Schadenersatzforderung erlischt, wenn die Klage nicht innert drei Jahren seit Kenntnis des Schadens und des Haftpflichtigen, spätestens aber fünf Jahre nach dem Eintritt des Schadens, eingereicht wird. \*
+<sup>1</sup> — Die Schadenersatzforderung erlischt, wenn die Klage nicht innert drei Jahren seit Kenntnis des Schadens und des oder der Haftpflichtigen, spätestens aber fünf Jahre nach dem Eintritt des Schadens, eingereicht wird. \*
 
-<sup>2</sup> Die Rückgriffsforderung erlischt, wenn die Klage nicht innert Jahresfrist seit der Anerkennung des Schadenersatzanspruchs des Dritten durch das Gemeinwesen oder seit der rechtskräftigen Feststellung des Schadenersatzanspruchs eingereicht wird.
+<sup>2</sup> — Die Rückgriffsforderung erlischt, wenn die Klage nicht innert Jahresfrist seit der Anerkennung des Schadenersatzanspruchs der Drittperson durch das Gemeinwesen oder seit der rechtskräftigen Feststellung des Schadenersatzanspruchs eingereicht wird. \*
 
 <sup>3</sup> Diese Vorschriften werden auf Ersatzforderungen gegen Private nicht angewendet. \*
 
@@ -158,13 +158,25 @@ K 1988 1251 | G 1988 157
 | Erlass | 13.09.1988 | 01.01.1990 | Erstfassung | K 1988 1251 \| G 1988 157 |
 | § 1 | 02.11.2009 | 01.07.2010 | geändert | G 2010 1 |
 | § 2a | 02.11.2009 | 01.07.2010 | eingefügt | G 2010 1 |
+| § 4 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 4 Abs. 2 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 4 Abs. 3 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 4 Abs. 4 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 5a | 02.11.2009 | 01.07.2010 | eingefügt | G 2010 1 |
 | § 6 Abs. 1 | 02.11.2009 | 01.07.2010 | geändert | G 2010 1 |
+| § 6 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 8 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-007 |
 | § 8 Abs. 2 | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-007 |
+| § 9 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | Titel 3 | 02.11.2009 | 01.07.2010 | geändert | G 2010 1 |
+| § 10 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 11 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 13 | 02.11.2009 | 01.07.2010 | geändert | G 2010 1 |
+| § 13 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 14 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 16 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-007 |
+| § 16 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 16 Abs. 2 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 16 Abs. 3 | 02.11.2009 | 01.07.2010 | geändert | G 2010 1 |
 | § 17 | 02.11.2009 | 01.07.2010 | geändert | G 2010 1 |
 | § 17a | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-007 |
@@ -186,6 +198,18 @@ K 1988 1251 | G 1988 157
 | 26.10.2020 | 01.01.2021 | § 8 Abs. 2 | aufgehoben | G 2021-007 |
 | 26.10.2020 | 01.01.2021 | § 16 Abs. 1 | geändert | G 2021-007 |
 | 26.10.2020 | 01.01.2021 | § 17a | eingefügt | G 2021-007 |
+| 20.10.2025 | 01.01.2026 | § 4 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 4 Abs. 2 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 4 Abs. 3 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 4 Abs. 4 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 6 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 9 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 10 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 11 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 13 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 14 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 16 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 16 Abs. 2 | geändert | G 2026-004 |
 
 [^1]: GR 1986 682
 [^2]: SR 220
