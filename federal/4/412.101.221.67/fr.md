@@ -4,8 +4,8 @@ sr: "412.101.221.67"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/682"
 title: "Ordonnance du SEFRI du 16 août 2011 sur la formation professionnelle initiale d'assistante/assistant en promotion de l'activité physique et de la santé avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/682/20190301/fr/xml/fedlex-data-admin-ch-eli-cc-2011-682-20190301-fr-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/682/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-682-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI[^1]<br>sur la formation professionnelle initiale <br>d’assistante en promotion de l’activité physique et de la santé/<br>assistant en promotion de l’activité physique et de la santé <br>avec certificat fédéral de capacité (CFC)[^2]*
 
-du 16 août 2011 (État le 1<sup>er</sup> mars 2019)
+du 16 août 2011 (État le 1<sup>er</sup> janvier 2026)
 
 | 85701 | Assistante/Assistant en promotion de l’activité physique et de la santé CFC Fachfrau/Fachmann Bewegungs- und Gesundheitsförderung EFZ Operatrice/Operatore per la promozione dell’attività fisica e della salute AFC |
 |---|---|
@@ -162,20 +162,20 @@ Le plan de formation:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
-###### Art. 10 Exigences posées aux formateurs[^10]
+###### Art. 10 Exigences posées aux formateurs[^11]
 
-Les personnes ci-après remplissent les exigences posées aux formateurs:[^11]
+Les personnes ci-après remplissent les exigences posées aux formateurs:[^12]
 
 - a. les assistants en promotion de l’activité physique et de la santé CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure;
 - c. les personnes titulaires d’un diplôme correspondant d’une haute école spécialisée et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - d. les personnes titulaires d’un diplôme correspondant d’une haute école universitaire et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation.
 
-###### Art. 11[^12] Nombre maximal de personnes en formation
+###### Art. 11[^13] Nombre maximal de personnes en formation
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -187,7 +187,7 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:[^11]
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7[^13] Dossier de formation, rapport de formation et dossiers des prestations
+# Section 7[^14] Dossier de formation, rapport de formation et dossiers des prestations
 
 ###### Art. 12 Dossier de formation
 
@@ -234,8 +234,8 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 - c.
   dans un autre cadre que celui d’une filière de formation réglementée et qui:
   - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
-  - 2.[^14] a effectué 3 ans au minimum de cette expérience dans le domaine d’activité des assistants en promotion de l’activité physique et de la santé CFC, et
-  - 3.[^15] démontre qu’elle satisfait aux exigences des procédures de qualification.
+  - 2.[^15] a effectué 3 ans au minimum de cette expérience dans le domaine d’activité des assistants en promotion de l’activité physique et de la santé CFC, et
+  - 3.[^16] démontre qu’elle satisfait aux exigences des procédures de qualification.
 
 ###### Art. 15 Objet des procédures de qualification
 
@@ -249,7 +249,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 8 à 16 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^16].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^17] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^18].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -277,13 +277,13 @@ La note d’expérience correspond à la moyenne, arrondie à la première déci
 
 - a. formation à la pratique professionnelle: 25%;
 - b. enseignement des connaissances professionnelles: 50%;
-- c. cours interentreprises: 25%.[^17]
+- c. cours interentreprises: 25%.[^19]
 
-<sup>4</sup> La note de la formation à la pratique professionnelle correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 5 notes des contrôles de compétence.[^18]
+<sup>4</sup> La note de la formation à la pratique professionnelle correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 5 notes des contrôles de compétence.[^20]
 
-<sup>5</sup> La note de l’enseignement des connaissances professionnelles correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 6 notes semestrielles.[^19]
+<sup>5</sup> La note de l’enseignement des connaissances professionnelles correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 6 notes semestrielles.[^21]
 
-<sup>6</sup> La note des cours interentreprises correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 3 notes des contrôles de compétence.[^20]
+<sup>6</sup> La note des cours interentreprises correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 3 notes des contrôles de compétence.[^22]
 
 ###### Art. 18 Répétitions
 
@@ -293,7 +293,7 @@ La note d’expérience correspond à la moyenne, arrondie à la première déci
 
 <sup>3</sup> Pour les personnes qui répètent l’examen final et qui ne fréquentent plus l’école professionnelle, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
 
-<sup>4</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau les deux derniers cours interentreprises évalués, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.[^21]
+<sup>4</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau les deux derniers cours interentreprises évalués, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.[^23]
 
 ###### Art. 19 Cas particulier
 
@@ -328,7 +328,7 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 
 <sup>1</sup>
 
-La Commission suisse pour le développement de la profession et la qualité de la formation des assistants en promotion de l’activité physique et de la santé CFC (commission) comprend:[^22]
+La Commission suisse pour le développement de la profession et la qualité de la formation des assistants en promotion de l’activité physique et de la santé CFC (commission) comprend:[^24]
 
 - a. cinq à huit représentants de l’OrTra Activité physique et santé – Association suisse des professions du mouvement;
 - b. un à deux représentants du corps des enseignants spécialisés;
@@ -339,7 +339,7 @@ La Commission suisse pour le développement de la profession et la qualité de l
 La composition de la commission doit également:
 
 - a. tendre à une représentation paritaire des sexes;
-- b. garantir une représentation équitable des régions linguistiques.[^23]
+- b. garantir une représentation équitable des régions linguistiques.[^25]
 
 <sup>3</sup> La commission s’auto-constitue.
 
@@ -350,7 +350,7 @@ Elle est notamment chargée des tâches suivantes:
 - a. examiner la présente ordonnance et le plan de formation au moins tous les 5 ans en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
 - b. identifier les développements qui requièrent une modification de l’ordonnance et demander à l’organisation du monde du travail compétente de proposer au SEFRI les modifications voulues;
 - c. identifier les développements qui requièrent une adaptation du plan de formation et proposer à l’organisation du monde du travail compétente d’effectuer les adaptations voulues;
-- d. prendre position sur les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final.[^24]
+- d. prendre position sur les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final.[^26]
 
 # Section 11 Dispositions finales
 
@@ -358,7 +358,7 @@ Elle est notamment chargée des tâches suivantes:
 
 Les personnes ayant obtenu une certification Qualitop reconnue dans les domaines du fitness, de la gymnastique du dos et de la gymnastique du plancher pelvien et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation des assistants en promotion de l’activité physique et de la santé CFC ainsi que les personnes ayant obtenu le «statut OK» de Qualitop reconnu dans le domaine des centres fitness et justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation des assistants en promotion de l’activité physique et de la santé CFC sont habilitées à former des personnes jusqu’à 6 ans après l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 22a[^25] Dispositions transitoires relatives à la modification du 18 octobre 2018 et première application de dispositions particulières
+###### Art. 22a[^27] Dispositions transitoires relatives à la modification du 18 octobre 2018 et première application de dispositions particulières
 
 <sup>1</sup> Les personnes qui ont commencé leur formation d’assistant en promotion de l’activité physique et de la santé avant l’entrée en vigueur de la modification du 18 octobre 2018 l’achèvent selon l’ancien droit, mais au plus tard le 31 décembre 2023.
 
@@ -380,20 +380,22 @@ Les personnes ayant obtenu une certification Qualitop reconnue dans les domaines
 [^6]: Introduit par le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
 [^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
 [^8]: Le plan de formation du 16 août 2011 (Etat le 1er mars 2019) est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^9]: RS 412.101.241
-[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
 [^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
 [^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
 [^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
 [^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
 [^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
-[^16]: RS 412.101.241
-[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
-[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^17]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^18]: RS 412.101.241
 [^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
-[^20]: Introduit par le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
-[^21]: Introduit par le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
-[^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
-[^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^22]: Introduit par le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^23]: Introduit par le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
 [^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
-[^25]: Introduit par le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^25]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
+[^27]: Introduit par le ch. I de l’O du SEFRI du 18 oct. 2018, en vigueur depuis le 1er mars 2019 (RO 2018 3921).
