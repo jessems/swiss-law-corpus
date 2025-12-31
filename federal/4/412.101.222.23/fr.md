@@ -4,8 +4,8 @@ sr: "412.101.222.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/615"
 title: "Ordonnance du SEFRI du 11 octobre 2016 sur la formation professionnelle initiale de spécialiste en communication hôtelière avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/615/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-615-20240401-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/615/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-615-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale de spécialiste en communication hôtelière avec certificat fédéral de capacité (CFC)[^1]*
 
-du 11 octobre 2016 (État le 1<sup>er</sup> avril 2024)
+du 11 octobre 2016 (État le 1<sup>er</sup> janvier 2026)
 
 | 79200 | Spécialiste en communication hôtelière CFC Hotel-Kommunikationsfachfrau/<br>Hotel‑Kommunikationsfachmann EFZ Impiegata in comunicazione alberghiera / Impiegato in comunicazione alberghiera AFC |
 |---|---|
@@ -126,7 +126,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].[^10]
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -177,30 +177,32 @@ Le plan de formation:
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
-<sup>3</sup> Aucun cours interentreprises n’a lieu durant le dernier semestre de la formation professionnelle initiale.[^10]
+<sup>3</sup> Aucun cours interentreprises n’a lieu durant le dernier semestre de la formation professionnelle initiale.[^11]
 
-# Section 6 Exigences minimales posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
+# Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise[^12]
 
-###### Art. 10 Exigences minimales posées aux formateurs
+###### Art. 10 Exigences posées aux formateurs[^13]
 
-Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr sont remplies par:
+Les personnes ci-après remplissent les exigences posées aux formateurs:[^14]
 
 - a. les spécialistes en communication hôtelière CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - b. les personnes titulaires d’un CFC dans une profession de la branche de l’hôtellerie/restauration et justifiant des connaissances professionnelles requises propres aux spécialistes en communication hôtelière CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent;
 - c. les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure;
 - d. les personnes titulaires d’un diplôme correspondant d’une haute école et justifiant d’au moins 5 ans d’expérience professionnelle dans le domaine de la formation qu’elles dispensent.
 
-###### Art. 11 Nombre maximal de personnes en formation
+###### Art. 11[^15] Nombre maximal de personnes en formation
 
-<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
+<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 80 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
-<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.
+<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 80 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.
 
 <sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité ou d’une qualification équivalente dans le domaine de la personne en formation.
 
 <sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
+
+<sup>6</sup> Les entreprises organisent le temps de travail des formateurs et des professionnels de telle manière que les personnes en formation puissent être encadrées par un formateur ou un professionnel à tout moment de leur formation en entreprise.
 
 # Section 7 Dossier de formation, rapport de formation et dossiers des prestations
 
@@ -260,15 +262,8 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2 | Conception et organisation de mesures de marketing et de coopérations Organisation et mise en œuvre de processus de travail administratifs | 30 % |
 | 3 | Entretien professionnel concernant tous les domaines de compétences opérationnelles | 30 % |
 
-- b. connaissances professionnelles d’une durée de 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. Il fait l’objet d’un examen écrit; il porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
-
-| Point d’appréciation | Domaine de compétences opérationnelles | Durée de l’examen | Pondération |
-|---|---|---|---|
-| 1 | Conseil et encadrement des clients et des partenaires | 70 min. | 40 % |
-| 2 | Conception et organisation de mesures de marketing et de coopérations | 40 min. | 20 % |
-| 3 | Organisation et mise en œuvre de processus de travail administratifs | 70 min. | 40 % |
-
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
+- b.[^16] …
+- c.[^17] culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^18].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -289,10 +284,9 @@ La procédure de qualification avec examen final est réussie si:
 
 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
 
-- a. travail pratique: 40 %;
-- b. connaissances professionnelles: 20 %;
-- c. culture générale: 20 %;
-- d. note d’expérience: 20 %.
+- a. travail pratique: 50 %;
+- b. culture générale: 20 %;
+- c. note d’expérience: 30 %.[^19]
 
 ###### Art. 20 Répétitions
 
@@ -310,9 +304,8 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
 
-- a. travail pratique: 50 %;
-- b. connaissances professionnelles: 30 %;
-- c. culture générale: 20 %.
+- a. travail pratique: 80 %;
+- b. culture générale: 20 %.[^20]
 
 # Section 9 Certificat et titre
 
@@ -365,9 +358,19 @@ Elle est notamment chargée des tâches suivantes:
 
 <sup>4</sup> Les autorités cantonales compétentes ont accès aux cours en tout temps.
 
-# Section 11 Entrée en vigueur
+# Section 11 Dispositions finales[^21]
 
-###### Art. 25
+###### Art. 24a[^22] Dispositions transitoires relatives à la modification du 7 novembre 2025 et première application de dispositions particulières
+
+<sup>1</sup> Les art. 18, al. 1, let. b, 19, al. 4, et 21, al. 2, de la modification du 7 novembre 2025 sont applicables au 1<sup>er</sup> janvier 2029.
+
+<sup>2</sup> Les personnes qui ont commencé leur formation de spécialiste en communication hôtelière CFC avant l’entrée en vigueur de la modification du 7 novembre 2025 l’achèvent selon l’ancien droit, pour autant qu’elles l’achèvent avant le 31 décembre 2030.
+
+<sup>3</sup> Les personnes qui, après l’entrée en vigueur de la modification du 7 novembre 2025, commencent une formation raccourcie se terminant avant la première application des art. 18, al. 1, let. b, 19, al. 4, et 21, al. 2, de ladite modification la suivent et l’achèvent selon l’ancien droit, pour autant qu’elles l’achèvent avant le 31 décembre 2030.
+
+<sup>4</sup> Les candidats qui se sont présentés à la procédure de qualification avec examen final de spécialiste en communication hôtelière CFC selon l’ancien droit et qui la répètent jusqu’au 31 décembre 2030 voient leurs prestations appréciées selon l’ancien droit.
+
+###### Art. 25 Entrée en vigueur[^23]
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2017, les dispositions de l’al. 2 étant réservées.
 
@@ -382,5 +385,17 @@ Elle est notamment chargée des tâches suivantes:
 [^7]: Nouvelle teneur selon le ch. II 166 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^9]: RS 412.101.241
-[^10]: Nouvelle teneur selon le ch. III 37 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^11]: RS 412.101.241
+[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 734).
+[^11]: Nouvelle teneur selon le ch. III 37 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 734).
+[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 734).
+[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 734).
+[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 734).
+[^16]: Abrogée par le ch. I de l’O du SEFRI du 7 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 734).
+[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 734).
+[^18]: RS 412.101.241
+[^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 734).
+[^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 734).
+[^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 734).
+[^22]: Introduit par le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 734).
+[^23]: Introduit par le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 734).

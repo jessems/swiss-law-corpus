@@ -4,8 +4,8 @@ sr: "412.101.222.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/615"
 title: "Ordinanza della SEFRI dell' 11 ottobre 2016 sulla formazione professionale di base Impiegata in comunicazione alberghiera/Impiegato in comunicazione alberghiera (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/615/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2016-615-20240401-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/615/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2016-615-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base<br>Impiegata in comunicazione alberghiera / <br>Impiegato in comunicazione alberghiera (AFC)
 
-dell’11 ottobre 2016 (Stato 1° aprile 2024)
+dell’11 ottobre 2016 (Stato 1° gennaio 2026)
 
 | 79200 | Impiegata in comunicazione alberghiera / <br>Impiegato in comunicazione alberghiera AFC Hotel-Kommunikationsfachfrau / <br>Hotel-Kommunikationsfachmann EFZ Spécialiste en communication hôtelière CFC |
 |---|---|
@@ -126,7 +126,7 @@ La formazione prevede, nei seguenti campi di competenze operative, le competenze
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.[^9]
 
 <sup>4</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
 
@@ -177,30 +177,32 @@ Il piano di formazione:
   - 3. il livello richiesto per la professione.
 - b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione.
 
-<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^9]
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^10]
 
-# Sezione 6: Requisiti minimi per i formatori e numero massimo di persone in formazione in azienda
+# Sezione 6: <br>Requisiti per i formatori e numero massimo di persone in formazione in azienda[^11]
 
-###### Art. 10 Requisiti professionali minimi richiesti ai formatori
+###### Art. 10 Requisiti professionali richiesti ai formatori[^12]
 
-I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^13]
 
 - a. attestato federale di capacità di impiegato in comunicazione alberghiera AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di una professione del ramo alberghiero con le necessarie conoscenze professionali nel campo di attività dell’impiegato in comunicazione alberghiera AFC e almeno tre anni di esperienza nel campo d’insegnamento;
 - c. titolo della formazione professionale superiore in ambito pertinente;
 - d. diploma di scuola universitaria in ambito pertinente e almeno cinque anni di esperienza professionale nel campo d’insegnamento.
 
-###### Art. 11 Numero massimo di persone in formazione in azienda
+###### Art. 11[^14] Numero massimo di persone in formazione in azienda
 
-<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
+<sup>1</sup> Nelle aziende che impiegano un formatore all’80 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
-<sup>2</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+<sup>2</sup> Per ogni altro specialista impiegato all’80 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
 
 <sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità o di una qualifica equivalente nel campo della persona in formazione.
 
-<sup>4</sup> Nelle aziende che possono impiegare solo una persona in formazione una seconda persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.
+<sup>4</sup> Nelle aziende che possono impiegare soltanto una persona in formazione una seconda persona può iniziare il tirocinio quando la prima inizia l’ultimo anno della formazione professionale di base.
 
-<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
+<sup>5</sup> In casi particolari l’autorità cantonale può autorizzare un numero maggiore di persone in formazione nelle aziende che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
+
+<sup>6</sup> L’azienda pianifica gli orari lavorativi dei formatori e degli specialisti affinché, durante la pratica professionale, la persona in formazione possa essere seguita da un formatore o da uno specialista.
 
 # Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni
 
@@ -260,15 +262,8 @@ Nella procedura di qualificazione con esame finale vengono esaminate, nel modo i
 | 2 | Ideazione e organizzazione di misure di marketing e cooperazioni Organizzazione e applicazione di processi amministrativi | 30 % |
 | 3 | Colloquio professionale (comune a tutti i campi di competenze operative) | 30 % |
 
-- b. «conoscenze professionali», della durata di tre ore. L’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base. L’esame del campo di qualificazione «conoscenze professionali» avviene in forma scritta e comprende i campi di competenze operative sottoelencati con le seguenti ponderazioni:
-
-| Voce | Campi di competenze operative | Durata | Ponderazione |
-|---|---|---|---|
-| 1 | Consulenza e assistenza agli ospiti e ai partner | 70 min. | 40 % |
-| 2 | Ideazione e organizzazione di misure di marketing e cooperazioni | 40 min. | 20 % |
-| 3 | Organizzazione e applicazione di processi amministrativi | 70 min. | 40 % |
-
-- c. «cultura generale». A questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b.[^15] ...
+- c.[^16] «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^17] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -289,10 +284,9 @@ La procedura di qualificazione con esame finale è superata se:
 
 Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente ponderazione:
 
-- a. lavoro pratico: 40 per cento;
-- b. conoscenze professionali: 20 per cento;
-- c. cultura generale: 20 per cento;
-- d. nota relativa all’insegnamento professionale: 20 per cento.
+- a. lavoro pratico: 50 per cento;
+- b. cultura generale: 20 per cento;
+- c. nota relativa all’insegnamento delle conoscenze professionali: 30 per cento.[^18]
 
 ###### Art. 20 Ripetizioni
 
@@ -308,11 +302,10 @@ Per il calcolo della nota complessiva valgono le note sottoelencate con la segue
 
 <sup>2</sup>
 
-Per il calcolo della nota complessiva valgono le note sottoelencate con la seguente ponderazione:
+In questo caso, per il calcolo della nota complessiva valgono le note sottoelencate con la seguente ponderazione:
 
-- a. lavoro pratico: 50 per cento;
-- b. conoscenze professionali: 30 per cento;
-- c. cultura generale: 20 per cento.
+- a. lavoro pratico: 80 per cento;
+- b. cultura generale: 20 per cento.[^19]
 
 # Sezione 9: Attestazioni e titolo
 
@@ -365,9 +358,19 @@ Essa svolge in particolare i seguenti compiti:
 
 <sup>4</sup> Le autorità cantonali competenti hanno il diritto di accedere ai corsi in qualsiasi momento.
 
-# Sezione 11: Entrata in vigore
+# Sezione 11: Disposizioni finali[^20]
 
-###### Art. 25
+###### Art. 24a[^21] Disposizioni transitorie della modifica del 7 novembre 2025 e prima applicazione di singole disposizioni
+
+<sup>1</sup> Gli articoli 18 capoverso 1 lettera b, 19 capoverso 4 e 21 capoverso 2 della modifica del 7. November 2025 si applicano dal 1° gennaio 2029.
+
+<sup>2</sup> Le persone che hanno iniziato la formazione di impiegato in comunicazione alberghiera AFC prima dell’entrata in vigore della modifica del 7 novembre 2025 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2030.
+
+<sup>3</sup> Le persone che, dopo l’entrata in vigore della modifica del 7 novembre 2025, iniziano una formazione abbreviata che si conclude anteriormente alla prima applicazione degli articoli 18 capoverso 1 lettera b, 19 capoverso 4 e 21 capoverso 2, la svolgono e la portano a termine secondo il diritto anteriore, al massimo però entro il 31 dicembre 2030.
+
+<sup>4</sup> I candidati che hanno portato a termine la procedura di qualificazione con esame finale per impiegato in comunicazione alberghiera AFC in base al diritto anteriore e che la ripetono entro il 31 dicembre 2030 sono valutati in base al diritto anteriore.
+
+###### Art. 25 Entrata in vigore[^22]
 
 <sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2017.
 
@@ -377,9 +380,21 @@ Essa svolge in particolare i seguenti compiti:
 [^2]: RS 412.101
 [^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^4]: RS 822.115
-[^5]: Nuovo testo giusta il n. I 166 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: Nuovo testo giusta il n. II 166 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta la cifra I n. 166 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta la cifra II n. 166 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: Nuovo testo giusta il n. III 37 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^10]: RS 412.101.241
+[^9]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 734).
+[^10]: Nuovo testo giusta la cifra III n. 37 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^11]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 734).
+[^12]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 734).
+[^13]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 734).
+[^14]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 734).
+[^15]: Abrogata dalla cifra I dell’O della SEFRI del 7 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 734).
+[^16]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 734).
+[^17]: RS 412.101.241
+[^18]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 734).
+[^19]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 734).
+[^20]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 734).
+[^21]: Introdotto dalla cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 734).
+[^22]: Introdotto dalla cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 734).
