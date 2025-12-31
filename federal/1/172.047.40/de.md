@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Verordnung vom 7. November 2007 über die Gebühren des Bundesamtes für Strassen (Gebührenverordnung ASTRA, GebV-ASTRA)"
 short: "GebV-ASTRA"
 lang: "de"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20250501/de/xml/fedlex-data-admin-ch-eli-cc-2007-786-20250501-de-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2007-786-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren des Bundesamtes für Strassen
 
 (Gebührenverordnung ASTRA, GebV-ASTRA)
 
-vom 7. November 2007 (Stand am 1. Mai 2025)
+vom 7. November 2007 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -28,9 +28,7 @@ verordnet:
 
 Diese Verordnung regelt die Gebühren für Verfügungen und Dienstleistungen des Bundesamtes für Strassen (ASTRA).
 
-###### Art. 2 Gebühren für Typengenehmigungen
-
-Die Gebühren für das Typengenehmigungsverfahren für Fahrzeuge richten sich nach Artikel 32 und Anhang 3 der Verordnung vom 19. Juni 1995[^2] über die Typengenehmigung von Strassenfahrzeugen.
+###### Art. 2[^2]
 
 ###### Art. 3 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
@@ -68,13 +66,17 @@ Die Gebühren werden bemessen:
 
 <sup>8</sup> Die Erteilung oder Verweigerung der Genehmigung für das Aufstellen und Ändern von touristischen Signalisationen im Bereich von Nationalstrassen erster und zweiter Klasse erfolgt kostenlos.[^14]
 
-###### Art. 5a[^15] Gebührenermässigung
+<sup>9</sup> Die Gebühren nach den Ziffern 3.1.8 und 4*a* des Anhangs können erlassen werden, sofern die Amtshandlung im Interesse des ASTRA liegt oder eine Änderung der Typengenehmigung ohne Verschulden des Gesuchstellers oder der Gesuchstellerin vorgenommen werden muss.[^15]
+
+###### Art. 5a[^16] Gebührenermässigung
 
 <sup>1</sup> Die gesamtschweizerischen Daten aus dem Auswertungssystem des Informationssystems Strassenverkehrsunfälle werden den Kantonen sowie Dritten, welche die Daten in deren Auftrag bearbeiten, mit einer Gebührenermässigung von 50 Prozent abgegeben.
 
 <sup>2</sup> Die mit weiteren Daten verknüpften gesamtschweizerischen Daten aus dem Auswertungssystem des Informationssystems Strassenverkehrsunfälle werden den Kantonen sowie Dritten, welche die Daten in deren Auftrag bearbeiten, mit einer Gebührenermässigung von 50 Prozent abgegeben.
 
 <sup>3</sup> Die gesamtschweizerischen Daten aus dem Subsystem IVZ-Auswertung des Informationssystems Verkehrszulassung werden den Kantonen sowie Dritten, welche die Daten in deren Auftrag bearbeiten, mit einer Gebührenermässigung von 50 Prozent abgegeben.
+
+<sup>4</sup> Die Gebühren nach den Ziffern 3.1.8 und 4*a* des Anhangs können um 50 Prozent ermässigt werden, sofern die Amtshandlung im Interesse des ASTRA liegt oder eine Änderung der Typengenehmigung ohne Verschulden des Gesuchstellers oder der Gesuchstellerin vorgenommen werden muss.[^17]
 
 ###### Art. 6 Gebührenzuschlag
 
@@ -94,11 +96,11 @@ Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation 
 
 ###### Art. 9 Aufhebung bisherigen Rechts
 
-Die Gebührenverordnung ASTRA vom 19. Juni 1995[^16] wird aufgehoben.
+Die Gebührenverordnung ASTRA vom 19. Juni 1995[^18] wird aufgehoben.
 
-###### Art. 10 Übergangsbestimmung
+###### Art. 10[^19] Übergangsbestimmung zur Änderung vom 15. Oktober 2025
 
-Für Verwaltungsverfahren und Dienstleistungen, die bei Inkrafttreten dieser Verordnung noch nicht abgeschlossen sind, gilt das bisherige Recht.
+Für Verwaltungsverfahren und Dienstleistungen, die bei Inkrafttreten dieser Änderung noch nicht abgeschlossen sind, gilt das bisherige Recht.
 
 ###### Art. 11 Inkrafttreten
 
@@ -112,7 +114,7 @@ Anhang
 
 |  |  | Franken |
 |---|---|---|
-| 1 | Erteilung oder Verweigerung von Bewilligungen für Import- und grenzüberschreitende Transitfahrten mit einem Ausnahmefahrzeug oder mit unteilbarem Ladegut (Art. 78 Abs. 2 und 79 Abs. 1 und 5 der Verkehrsregelnverordnung vom 13. Nov. 1962[^17], VRV) |  |
+| 1 | Erteilung oder Verweigerung von Bewilligungen für Import- und grenzüberschreitende Transitfahrten mit einem Ausnahmefahrzeug oder mit unteilbarem Ladegut (Art. 78 Abs. 2 und 79 Abs. 1 und 5 der Verkehrsregelnverordnung vom 13. Nov. 1962[^20], VRV) |  |
 | 1.1 | Einzelbewilligung: |  |
 | 1.1.1 | Bei Mass- und Gewichtsüberschreitungen im Rahmen von Artikel 79 Absätze 2 und 3 VRV | 80 |
 | 1.1.2 | Bei Mass- und Gewichtsüberschreitungen über dem Rahmen von Artikel 79 Absätze 2 und 3 VRV |  |
@@ -133,8 +135,12 @@ Anhang
 | 3.1.3.2 | in allen anderen Fällen | 280 |
 | 3.1.4 | Abgabe eines bestehenden Datensatzes, pro Datenlieferung | 110 |
 | 3.1.5 | Erstellen von kundenspezifischen Datensätzen, Auswertungen und Analysen nach Zeitaufwand, pro Arbeitsstunde | 140 |
-| 3.1.6 | Erteilen einer Zugriffsberechtigung auf die gesamtschweizerischen, aus dem Subsystem IVZ-Personen übernommenen Daten im Subsystem IVZ-Auswertung, für die Dauer eines Jahres, pro Zugriffsberechtigung | 2000 |
+| 3.1.6 | … |  |
 | 3.1.7 | Erteilen einer Zugriffsberechtigung auf die gesamtschweizerischen, aus dem Subsystem IVZ-Fahrzeuge übernommenen Daten im Subsystem IVZ-Auswertung, für die Dauer eines Jahres, pro Zugriffsberechtigung | 2000 |
+| 3.1.8 | Bekanntgabe von Fahrzeugdaten aus einer Typengenehmigung oder einem Datenblatt, pro immatrikuliertes Fahrzeug Bekanntgabe eines elektronischen Einzelfahrzeugdatensatzes (Art. 72*b* der Verkehrszulassungsverordnung vom 27. Oktober 1976[^21] [VZV]) |  |
+| 3.1.8.1 | Fahrzeugdaten von Motorwagen | 5.50 |
+| 3.1.8.2 | Fahrzeugdaten von Anhängern, Motorrädern und übrigen Motorfahrzeugen | 4 |
+| 3.1.8.3 | Fahrzeugdaten von Motorfahrrädern sowie Fahrzeugen, die den Motorfahrrädern gleichgestellt sind. Diese Gebühr wird anhand der Verzeichnisse nach Artikel 92 Absatz 1 VZV beim Inhaber oder bei der Inhaberin der Typengenehmigung erhoben. Das Bundesamt kann in die Nachweise der Zollveranlagung Einsicht nehmen. | 1.50 |
 | 3.2 | Informationssystem Strassenverkehrsunfälle |  |
 | 3.2.1 | Erstellen einer Leistungs- und Datenschutzvereinbarung | 280 |
 | 3.2.2 | Abgabe eines bestehenden Datensatzes, pro Datenlieferung | 110 |
@@ -152,14 +158,27 @@ Anhang
 | 4.3.2 | Papiergesuch | 85 |
 | 4.4 | Kontrollkarte, Online-Bestellung | 45 |
 | 4.5 | Ersatzkarten: Der Preis bemisst sich nach der Restgültigkeit |  |
+| 4a | Erteilen von Typengenehmigungen |  |
+| 4a.1 | Typengenehmigung von Fahrzeugen und Fahrgestellen |  |
+| 4a.1.1 | Administrative Verarbeitung der Unterlagen | 200 |
+| 4a.1.2 | Erteilung der Typengenehmigung bzw. des Datenblattes | 100 |
+| 4a.1.3 | Zusatzkarte, Ergänzungen, Nachträge und Korrekturen | 200 |
+| 4a.2 | Typengenehmigung von Fahrzeugteilen, Fahrzeugsystemen, Ausrüstungsgegenständen und Schutzvorrichtungen |  |
+| 4a.2.1 | Typengenehmigung mit nationaler Gültigkeit | 100 |
+| 4a.2.2 | Typengenehmigung mit internationaler Gültigkeit | 300 |
+| 4a.3 | Gebühren nach Zeitaufwand |  |
+|  | Die Gebühr für die administrative Prüfung der Unterlagen und Dokumente wird je aufgewendete Arbeitsstunde berechnet. Sie richtet sich nach dem Umfang und der Schwierigkeit und gilt für Aufwendungen, die nicht dem üblichen Prüfungsumfang entsprechen. | 70*–*120 |
+| 4a.4 | Gebühren für die Konformitätsüberprüfung |  |
+| 4a.4.1 | Konformitätsüberprüfungen von bis zu 4 Stunden Zeitaufwand, pauschal | 500 |
+| 4a.4.2 | jede weitere angebrochene Arbeitsstunde | 100 |
 | 5 | Erteilung oder Verweigerung von Bewilligungen sowie Vorprüfungen im Bereich der Nationalstrassen |  |
-| 5.1 | Bewilligungen für Versorgungs- und Verpflegungseinrichtungen sowie für Anlagen zur Abgabe von alternativen Antriebsmitteln auf Rastplätzen (Art. 7 der Nationalstrassenverordnung vom 7. Nov. 2007[^18], NSV) | 300–5000 |
+| 5.1 | Bewilligungen für Versorgungs- und Verpflegungseinrichtungen sowie für Anlagen zur Abgabe von alternativen Antriebsmitteln auf Rastplätzen (Art. 7 der Nationalstrassenverordnung vom 7. Nov. 2007[^22], NSV) | 300–5000 |
 | 5.2 | Bewilligungen für die Nutzung des Nationalstrassenareals (Art. 29 NSV) und für Bauvorhaben im Bereich von Nationalstrassen (Art. 30 NSV) | 300–5000 |
-| 5.3 | Stellungnahmen zu Baugesuchen nach Artikel 24 Absatz 2 des Bundesgesetzes vom 8. März 1960[^19] über die Nationalstrassen | 300–1000 |
+| 5.3 | Stellungnahmen zu Baugesuchen nach Artikel 24 Absatz 2 des Bundesgesetzes vom 8. März 1960[^23] über die Nationalstrassen | 300–1000 |
 | 5.4 | Vorprüfung von Baugesuchen und von Gesuchen für die Bewilligung von Reklamen im Bereich der Nationalstrassen sowie Erteilung oder Verweigerung der Genehmigung für diese Bewilligung: nach Zeitaufwand |  |
 |  | – Aufwand bis 2 Stunden | kostenlos |
 |  | – Aufwand ab 3. Stunde, je | 150 |
-| 6 | Anerkennung (Art. 17*a* Abs. 1 der Verordnung vom 19. Juni 1995[^20] über die Typengenehmigung von Strassenfahrzeugen [TGV]), Notifizierung (Art. 17*c* Abs. 2 TGV), Aufhebung der Anerkennung (Art. 17*d* Abs. 1 TGV) und Plausibilisierung Prüfkonzept von Prüfstellen (Art. 19*a* Abs. 4 TGV) |  |
+| 6 | Anerkennung (Art. 17*a* Abs. 1 der Verordnung vom 19. Juni 1995[^24] über die Typengenehmigung von Strassenfahrzeugen [TGV]), Notifizierung (Art. 17*c* Abs. 2 TGV), Aufhebung der Anerkennung (Art. 17*d* Abs. 1 TGV) und Plausibilisierung Prüfkonzept von Prüfstellen (Art. 19*a* Abs. 4 TGV) |  |
 | 6.1 | Pro Anerkennungsverfahren | 300 |
 | 6.2 | Pro Notifizierungsverfahren | 200 |
 | 6.3 | Pro Aufhebungsverfahren | 300 |
@@ -167,7 +186,7 @@ Anhang
 | 7 | Weitere Verfügungen im Bereich des Strassenverkehrsrechts | bis 5000 |
 
 [^1]: SR 172.010
-[^2]: SR 741.511
+[^2]: Aufgehoben durch Ziff. I der V vom 15. Okt. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 643).
 [^3]: SR 172.041.1
 [^4]: Fassung gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6963).
 [^5]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4743).
@@ -180,9 +199,13 @@ Anhang
 [^12]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4743).
 [^13]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4743).
 [^14]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4743).
-[^15]: Eingefügt durch Ziff. I der V vom 30. Nov. 2012 (AS 2012 6963). Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4743).
-[^16]: [AS 1995 3991; 1998 1796 Art. 1 Ziff. 3; 2002 4212 Art. 29 Abs. 2 Ziff. 3; 2003 3369; 2006 1673, 4705 Ziff. II 61]
-[^17]: SR 741.11
-[^18]: SR 725.111
-[^19]: SR 725.11
-[^20]: SR 741.511
+[^15]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 643).
+[^16]: Eingefügt durch Ziff. I der V vom 30. Nov. 2012 (AS 2012 6963). Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4743).
+[^17]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 643).
+[^18]: [AS 1995 3991; 1998 1796 Art. 1 Ziff. 3; 2002 4212 Art. 29 Abs. 2 Ziff. 3; 2003 3369; 2006 1673, 4705 Ziff. II 61]
+[^19]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 643).
+[^20]: SR 741.11
+[^21]: SR 741.51
+[^22]: SR 725.111
+[^23]: SR 725.11
+[^24]: SR 741.511
