@@ -3,129 +3,147 @@ jurisdiction: "FR"
 number: "122.28.16"
 title: "Verordnung über die Gebühren des Amtes für Mobilität"
 lang: "de"
-version: "2012-06-05"
-source: "https://www.lexfind.ch/tolv/215165/de"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.28.16/versions/8370/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6506"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.28.16
+
 Verordnung über die Gebühren des Amtes für Mobilität
-vom 05.06.2012 (Fassung in Kraft getreten am 05.06.2012)
+
+vom 05.06.2012 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
+
 gestützt auf den Tarif vom 9. Januar 1968 der Verwaltungsgebühren;
+
 auf Antrag der Raumplanungs-, Umwelt- und Baudirektion,
 
 beschliesst:
-Art. 1
-1
-Diese Verordnung regelt die Gebühren des Amtes für Mobilität (MobA) für
-die Leistungen, die das Amt im Rahmen der folgenden Dossiers erbringt:
-a) Ortsplan und Detailbebauungsplan;
-b) Strasseninfrastrukturprojekt;
-c) Baubewilligungsgesuch;
-d) geografische und statistische Daten;
-e) kantonale Bewilligung für die regelmässige gewerbsmässige Personenbeförderung;
-f)
-kantonale Bewilligung zum Bau und Betrieb eines Kleinskilifts oder eines Skilifts.
-Art. 2
-1
-Die vom MobA erhobenen Gebühren setzen sich zusammen aus:
-a) einer Grundgebühr;
-b) den Personalkosten gemäss durchschnittlichen Stundenkosten;
-c) den Kosten für einen Augenschein;
-d) den Kosten für die Ausarbeitung besonderer Dokumente.
-Art. 3
-1
-Die Grundgebühr umfasst die Kosten für die Dossiereröffnung, für die allgemeine Verwaltung der Angelegenheit und für die Ausführung der erforderlichen Arbeiten zur Bearbeitung des Dossiers während nicht mehr als einer
-Arbeitsstunde.
-1
 
-122.28.16
-2
+###### Art. 1
 
-Die Grundgebühr beträgt für (pro Fall):
+<sup>1</sup> Diese Verordnung regelt die Gebühren des Amtes für Mobilität (MobA) für die Leistungen, die das Amt im Rahmen der folgenden Dossiers erbringt:
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
+- a) Ortsplan und Detailbebauungsplan;
+- a1) Agglomerationsprogramm und regionaler Richtplan;
+- b) Mobilitätsinfrastrukturplan;
+- c) Vorprüfungsgesuch und Baubewilligungsgesuch;
+- d) …
+- d1) Gemeindereglement (Polizei, Parkierung);
+- e) kantonale Bewilligung für die Personenbeförderung;
+- f) kantonale Bewilligung zum Bau und Betrieb von Seilbahnen und Skiliften ohne Bundeskonzession;
+- g) Dossier für die Herstellung der Konformität.
 
-Ortsplan und Detailbebauungsplan:
-Strasseninfrastrukturprojekt:
-Baubewilligungsgesuch:
-geografische und statistische Daten:
-kantonale Bewilligung für die regelmässige gewerbsmässige Personenbeförderung:
-kantonale Bewilligung zum Bau eines Kleinskilifts:
-kantonale Bewilligung zum Betrieb eines Kleinskilifts:
-kantonale Bewilligung zum Bau eines Skilifts:
-kantonale Bewilligung zum Betrieb eines Skilifts:
+###### Art. 2
 
-Fr. 300
-Fr. 300
-Fr. 200
-Fr. 100
-Fr. 500
-Fr. 100
-Fr. 300
-Fr. 300
-Fr. 500
+<sup>1</sup> Die vom MobA erhobenen Gebühren setzen sich zusammen aus:
 
-Art. 4
-1
-Für sämtliche Leistungen, die von der Grundgebühr nicht gedeckt werden
-oder keinen Augenschein erfordern, werden die Personalkosten auf der
-Grundlage der tatsächlich aufgewendeten Zeit berechnet. Dabei wird diese
-auf die nächste halbe Stunde aufgerundet.
-2
-Je Stunde werden 75 Franken berechnet.
-Art. 5
-1
-Die Kosten eines Augenscheins betragen pro Mitarbeiterin oder Mitarbeiter
-und pro Ortsbesichtigung 100 Franken.
-Art. 6
-1
-Die für die Behandlung des Dossiers notwendigen Auslagen werden der
-Leistungsempfängerin oder dem Leistungsempfänger in Rechnung gestellt.
-Art. 7
-1
-Diese Verordnung tritt sofort in Kraft.
+- a) einer Grundgebühr;
+- b) den Personalkosten gemäss durchschnittlichen Stundenkosten;
+- c) den Kosten für einen Augenschein;
+- d) den Kosten für die Ausarbeitung besonderer Dokumente.
 
-2
+###### Art. 3
 
-122.28.16
-Änderungstabelle – Nach Beschlussdatum
-Beschluss
-05.06.2012
+<sup>1</sup> Die Grundgebühr umfasst die Kosten für die Dossiereröffnung, für die allgemeine Verwaltung der Angelegenheit und für die Ausführung der erforderlichen Arbeiten zur Bearbeitung des Dossiers während nicht mehr als einer Arbeitsstunde.
 
-Berührtes Element
-Erlass
+<sup>2</sup> Die Grundgebühr beträgt für (pro Fall):
 
-Änderungstyp
-Grunderlass
+- a) Ortsplan und Detailbebauungsplan:
+- a1) Agglomerationsprogramm und regionaler Richtplan:
+- b) Mobilitätsinfrastrukturplan:
+- c) Vorprüfungsgesuch und Baubewilligungsgesuch:
+- d) …
+- e) kantonale Bewilligung für die regelmässige gewerbsmässige Personenbeförderung:
+- f) kantonale Bewilligung zum Bau eines Kleinskilifts:
+- g) kantonale Bewilligung zum Betrieb eines Kleinskilifts:
+- h) kantonale Bewilligung zum Bau eines Skilifts:
+- i) kantonale Bewilligung zum Betrieb eines Skilifts:
+- j) Dossier für die Herstellung der Konformität:
 
-Inkrafttreten Quelle (ASF seit 2002)
-05.06.2012
+###### Art. 4
+
+<sup>1</sup> Für sämtliche Leistungen werden die Personalkosten auf der Grundlage der tatsächlich aufgewendeten Zeit berechnet. Dabei wird diese auf die nächste halbe Stunde aufgerundet.
+
+<sup>2</sup> In Abweichung vom Grundsatz nach Absatz 1 werden die Fahrkosten auf Fr. 0.74 pro Kilometer festgelegt.
+
+<sup>3</sup> Die Höhe der Personalkosten wird wie folgt berechnet:
+
+- a) Augenschein je Mitarbeiterin oder Mitarbeiter:
+- b) Koordinationssitzung je Mitarbeiterin oder Mitarbeiter:
+- c) Sekretariatsarbeiten:
+- d) Prüfung des Dossiers durch eine technische Sachbearbeiterin oder einen technischen Sachbearbeiter:
+- e) Prüfung des Dossiers durch eine wissenschaftliche Mitarbeiterin oder einen wissenschaftlichen Mitarbeiter:
+
+###### Art. 5 …
+
+###### Art. 6
+
+<sup>1</sup> Die für die Behandlung des Dossiers notwendigen Auslagen werden der Leistungsempfängerin oder dem Leistungsempfänger in Rechnung gestellt.
+
+###### Art. 6a
+
+<sup>1</sup> Die Beträge werden jeweils am 1. Januar an den Landesindex der Konsumentenpreise angepasst, sofern im September der Anstieg des Index seit dem Inkrafttreten der Änderung vom 15. Dezember 2025 dieser Verordnung oder der letzten Anpassung 5 Punkte oder mehr beträgt (Referenzindex: Oktober 2025 = 107,2 Pkt.; Grundlage Dezember 2020 = 100 Pkt.).
+
+###### Art. 7
+
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft.
+
 2012_048
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
+# Änderungstabelle – Nach Beschlussdatum
 
-Änderungstyp
-Grunderlass
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 05.06.2012 | Erlass | Grunderlass | 05.06.2012 | 2012_048 |
+| 15.12.2025 | Art. 1 Abs. 1, a1) | eingefügt | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, b) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, c) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, d) | aufgehoben | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, d1) | eingefügt | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, e) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, f) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, g) | eingefügt | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 Abs. 2, a) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 Abs. 2, a1) | eingefügt | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 Abs. 2, b) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 Abs. 2, c) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 Abs. 2, d) | aufgehoben | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 Abs. 2, f) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 Abs. 2, h) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 Abs. 2, j) | eingefügt | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 4 Abs. 1 | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 4 Abs. 2 | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 4 Abs. 3 | eingefügt | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 5 | aufgehoben | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 6a | eingefügt | 01.01.2026 | 2025_109 |
 
-Beschluss
-05.06.2012
+# Änderungstabelle – Nach Artikel
 
-3
-
-Inkrafttreten Quelle (ASF seit 2002)
-05.06.2012
-2012_048
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 05.06.2012 | 05.06.2012 | 2012_048 |
+| Art. 1 Abs. 1, a1) | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, b) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, c) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, d) | aufgehoben | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, d1) | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, e) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, f) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, g) | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 Abs. 2, a) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 Abs. 2, a1) | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 Abs. 2, b) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 Abs. 2, c) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 Abs. 2, d) | aufgehoben | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 Abs. 2, f) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 Abs. 2, h) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 Abs. 2, j) | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 4 Abs. 1 | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 4 Abs. 2 | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 4 Abs. 3 | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 5 | aufgehoben | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 6a | eingefügt | 15.12.2025 | 01.01.2026 | 2025_109 |
