@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Legge del 23 marzo 2007 sull'approvvigionamento elettrico (LAEl)"
 short: "LAEl"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2007-418-20250101-it-xml-10.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2007-418-20260101-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sull’approvvigionamento elettrico
 
 (LAEl)
 
-del 23 marzo 2007 (Stato 1° gennaio 2025)
+del 23 marzo 2007 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -67,7 +67,7 @@ Nella presente legge s’intende per:[^4]
 - e*.*[^8] *energia di regolazione**:* impiego di energia elettrica automatico o ordinato manualmente per mantenere lo scambio programmato di energia elettrica e garantire la sicurezza della gestione della rete;
 - e<sup>bis</sup>.[^9] *gruppo di bilancio:* raggruppamento giuridico di operatori del mercato dell’energia elettrica per creare, rispetto alla società nazionale di rete, un’unità comune di misurazione e di conteggio all’interno della zona di regolazione Svizzera;
 - e<sup>ter</sup>.[^10] *energia di compensazione:* energia elettrica fatturata per compensare la differenza tra l’acquisto o la fornitura effettivi di un gruppo di bilancio e il relativo acquisto o la relativa fornitura secondo il piano previsionale;
-- f. *zona di regolazione:*area in cui la regolazione della rete compete alla società nazionale di rete. Tale area è delimitata fisicamente da stazioni di misurazione;
+- f.[^11] *zona di regolazione**:* area in cui la regolazione della rete compete alla società nazionale di rete; tale area è delimitata fisicamente da punti di misurazione;
 - g. *prestazioni di servizio relative al sistema:* i servizi ausiliari necessari per una gestione sicura delle reti. Essi comprendono in particolare il coordinamento del sistema, la gestione del bilancio, la regolazione primaria, la capacità di partenza senza alimentazione di rete e la capacità di servizio isolato dei generatori di energia elettrica, la tenuta della tensione (compresa la quota di energia reattiva), le misurazioni di regime e la compensazione delle perdite di potenza;
 - h. *rete di trasporto:* rete elettrica per il trasporto di energia elettrica su lunghe distanze all’interno del Paese e per l’interconnessione con le reti estere; di regola funziona al livello di tensione 220/380 kV;
 - i. *rete di distribuzione:* rete elettrica ad alta, media o bassa tensione avente lo scopo di fornire energia elettrica ai consumatori finali o alle imprese d’approvvigionamento elettrico.
@@ -80,7 +80,7 @@ Nella presente legge s’intende per:[^4]
 
 ###### Art. 5 Comprensori e garanzia dell’allacciamento
 
-<sup>1</sup> I Cantoni definiscono i comprensori dei gestori di rete che operano sul loro territorio. L’attribuzione di un comprensorio deve essere trasparente e non discriminatoria; può essere vincolata a un mandato di prestazioni assegnato al gestore di rete.[^11]
+<sup>1</sup> I Cantoni definiscono i comprensori dei gestori di rete che operano sul loro territorio. L’attribuzione di un comprensorio deve essere trasparente e non discriminatoria; può essere vincolata a un mandato di prestazioni assegnato al gestore di rete.[^12]
 
 <sup>2</sup> Nel loro comprensorio, i gestori di rete sono tenuti ad allacciare alla rete elettrica tutti i consumatori finali all’interno della zona edificabile, gli immobili e insediamenti abitati tutto l’anno fuori della zona edificabile e tutte le imprese generatrici di energia elettrica.
 
@@ -90,24 +90,24 @@ Nella presente legge s’intende per:[^4]
 
 <sup>5</sup> Il Consiglio federale fissa regole trasparenti e non discriminatorie per l’attribuzione di consumatori finali a un determinato livello di tensione. Può fissare regole analoghe per imprese generatrici di energia elettrica e gestori di rete. In caso di cambiamento di allacciamenti, può obbligare i consumatori finali e i gestori di rete a indennizzare proporzionalmente i costi del capitale degli impianti non più utilizzati o utilizzati solo in parte e a compensare temporaneamente la riduzione dei corrispettivi per l’utilizzazione della rete.
 
-###### Art. 6 Obbligo di fornitura e impostazione tariffale nel servizio universale[^12]
+###### Art. 6 Obbligo di fornitura e impostazione tariffale nel servizio universale[^13]
 
 <sup>1</sup> I gestori delle reti di distribuzione prendono i provvedimenti necessari affinché, nel loro comprensorio, possano fornire in ogni momento ai consumatori fissi finali e ai consumatori finali che rinunciano all’accesso alla rete la quantità desiderata di energia elettrica, della qualità necessaria e a tariffe adeguate.
 
 <sup>2</sup> Sono consumatori fissi finali ai sensi del presente articolo le economie domestiche e gli altri consumatori finali con un consumo annuo inferiore a 100 MWh per centro di consumo.
 
-<sup>2bis</sup> Nel servizio universale i gestori delle reti di distribuzione offrono come standard un prodotto elettrico basato in particolare sull’impiego delle energie rinnovabili (prodotto elettrico standard).[^13]
+<sup>2bis</sup> Nel servizio universale i gestori delle reti di distribuzione offrono come standard un prodotto elettrico basato in particolare sull’impiego delle energie rinnovabili (prodotto elettrico standard).[^14]
 
 <sup>3</sup> I gestori delle reti di distribuzione fissano, nei loro comprensori, un tariffario unitario per i consumatori fissi finali che hanno un profilo di consumo equivalente e ricevono energia elettrica dello stesso livello di tensione. I tariffari per l’energia elettrica sono fissi per almeno un anno e sono pubblicati suddivisi in «utilizzazione della rete», «fornitura di energia», «tasse» e «prestazioni a enti pubblici».
 
-<sup>4</sup> Per determinare la componente tariffaria relativa all’utilizzazione della rete si applicano gli articoli 14 e 15.[^14] Per determinare la componente tariffaria relativa all’utilizzazione della rete si applicano gli articoli 14–15*a*. Per la componente tariffaria relativa alla fornitura di energia il gestore della rete di distribuzione tiene una contabilità per unità finali di imputazione.[^15]
+<sup>4</sup> Per determinare la componente tariffaria relativa all’utilizzazione della rete si applicano gli articoli 14 e 15.[^15] Per determinare la componente tariffaria relativa all’utilizzazione della rete si applicano gli articoli 14–15*a*. Per la componente tariffaria relativa alla fornitura di energia il gestore della rete di distribuzione tiene una contabilità per unità finali di imputazione.[^16]
 
 <sup>5</sup>
 
 Nel servizio universale i gestori delle reti di distribuzione garantiscono le seguenti quote minime di energia elettrica stabilite dal Consiglio federale:
 
 - a. una quota minima di energia elettrica proveniente dalla loro produzione propria ampliata e generata da energie rinnovabili in impianti in Svizzera;
-- b. una quota minima di energia elettrica generata da energie rinnovabili in impianti in Svizzera; se la loro produzione propria ampliata non è sufficiente, acquistano l’energia elettrica indigena mancante tramite contratti di acquisto a medio o lungo termine.[^16]
+- b. una quota minima di energia elettrica generata da energie rinnovabili in impianti in Svizzera; se la loro produzione propria ampliata non è sufficiente, acquistano l’energia elettrica indigena mancante tramite contratti di acquisto a medio o lungo termine.[^17]
 
 <sup>5bis</sup>
 
@@ -120,15 +120,15 @@ I gestori delle reti di distribuzione si attengono inoltre ai principi seguenti:
   le tariffe del servizio universale possono inglobare, oltre che un utile adeguato:
   - 1. in caso di impianti propri o di prelievi effettuati in virtù di una partecipazione, i costi di produzione medi dell’intera produzione,
   - 2. in caso di contratti di acquisto, i costi di acquisizione,
-  - 3. in caso di ritiro secondo l’articolo 15 LEne[^17], la corrispondente rimunerazione.[^18]
+  - 3. in caso di ritiro secondo l’articolo 15 LEne[^18], la corrispondente rimunerazione.[^19]
 
-<sup>5ter</sup> I gestori delle reti di distribuzione possono addossare ai consumatori fissi finali e ai consumatori finali che rinunciano all’accesso alla rete soltanto proporzionalmente i costi dovuti agli obiettivi in materia di efficienza energetica secondo l’articolo 46*b* LEne. Il Consiglio federale può limitare tali costi.[^19]
+<sup>5ter</sup> I gestori delle reti di distribuzione possono addossare ai consumatori fissi finali e ai consumatori finali che rinunciano all’accesso alla rete soltanto proporzionalmente i costi dovuti agli obiettivi in materia di efficienza energetica secondo l’articolo 46*b* LEne. Il Consiglio federale può limitare tali costi.[^20]
 
 <sup>6</sup> I consumatori fissi finali non hanno diritto d’accesso alla rete secondo l’articolo 13 capoverso 1.
 
-<sup>7</sup> Al raggruppamento ai fini del consumo proprio si applicano gli articoli 17 e 18 LEne.[^20]
+<sup>7</sup> Al raggruppamento ai fini del consumo proprio si applicano gli articoli 17 e 18 LEne.[^21]
 
-###### Art. 7[^21]
+###### Art. 7[^22]
 
 ## Sezione 2: Garanzia dell’approvvigionamento
 
@@ -143,23 +143,23 @@ I gestori di rete coordinano le loro attività. Essi sono tenuti in particolare 
 - c. approntare la necessaria capacità di incanalamento delle riserve;
 - d. elaborare requisiti tecnici e aziendali minimi per l’esercizio della rete. A tale proposito, essi tengono conto delle norme e raccomandazioni internazionali emanate da organizzazioni specializzate riconosciute.
 
-<sup>1bis</sup> I produttori, i consumatori finali e i gestori di impianti di stoccaggio sostengono il proprio gestore di rete nell’attuazione di provvedimenti volti a garantire l’esercizio sicuro della rete. Essi si attengono alle sue istruzioni nel caso di provvedimenti ordinati secondo l’articolo 20*a*. Questi obblighi si applicano per analogia ai gestori di rete con reti collegate.[^22]
+<sup>1bis</sup> I produttori, i consumatori finali e i gestori di impianti di stoccaggio sostengono il proprio gestore di rete nell’attuazione di provvedimenti volti a garantire l’esercizio sicuro della rete. Essi si attengono alle sue istruzioni nel caso di provvedimenti ordinati secondo l’articolo 20*a*. Questi obblighi si applicano per analogia ai gestori di rete con reti collegate.[^23]
 
-<sup>2</sup> ...[^23]
+<sup>2</sup> ...[^24]
 
 <sup>3</sup> I gestori di rete informano con scadenza annuale la Commissione dell’energia elettrica (ElCom) in merito all’esercizio e al carico delle reti, nonché in merito ad avvenimenti straordinari.
 
-<sup>4</sup> Il Consiglio federale può prevedere facilitazioni per i gestori di piccole reti di distribuzione riguardo agli obblighi di cui al capoverso 3.[^24]
+<sup>4</sup> Il Consiglio federale può prevedere facilitazioni per i gestori di piccole reti di distribuzione riguardo agli obblighi di cui al capoverso 3.[^25]
 
 <sup>5</sup> Il Consiglio federale può prevedere sanzioni per violazioni degli obblighi, inclusa l’esecuzione forzata dell’obbligazione.
 
-###### Art. 8a[^25] Protezione contro le ciberminacce
+###### Art. 8a[^26] Protezione contro le ciberminacce
 
 <sup>1</sup> I gestori di rete, i produttori e i gestori di impianti di stoccaggio adottano misure per proteggere adeguatamente i loro impianti contro le ciberminacce.
 
 <sup>2</sup> Il Consiglio federale può prevedere eccezioni e, se necessario per garantire l’approvvigionamento, estendere l’obbligo di cui al capoverso 1 ad altri fornitori attivi nel settore dell’approvvigionamento elettrico.
 
-###### Art. 8b[^26] Riserva di energia per situazioni di approvvigionamento critiche
+###### Art. 8b[^27] Riserva di energia per situazioni di approvvigionamento critiche
 
 <sup>1</sup> Per far fronte a situazioni straordinarie, quali penurie o interruzioni critiche dell’approvvigionamento, può essere costituita annualmente una riserva di energia.
 
@@ -192,7 +192,7 @@ Il Consiglio federale disciplina i dettagli e può in particolare prevedere:
 - h. un supplemento a carico dei gruppi di bilancio che decidono di ricorrere alle riserve;
 - i. l’eventuale messa in riserva di potenza.
 
-###### Art. 8c[^27] Rilevamento e trasmissione dei dati relativi ai bacini di accumulazione
+###### Art. 8c[^28] Rilevamento e trasmissione dei dati relativi ai bacini di accumulazione
 
 <sup>1</sup> Il Consiglio federale designa un organo incaricato del rilevamento dei dati relativi al livello di riempimento, all’afflusso e al deflusso dei bacini di accumulazione. I gestori delle centrali idroelettriche mettono a disposizione di tale organo tutti i dati e le informazioni necessarie a tale scopo.
 
@@ -223,7 +223,7 @@ Se è realizzato un utile sotto il profilo economico, gli eventuali indennizzi p
 - a. ridurre i costi di trasporto delle reti ad alta tensione;
 - b. potenziare o sviluppare le reti ad alta tensione.
 
-###### Art. 9a[^28] Incremento della produzione di elettricità d’inverno
+###### Art. 9a[^29] Incremento della produzione di elettricità d’inverno
 
 <sup>1</sup> Per rafforzare la sicurezza dell’approvvigionamento d’inverno, entro il 2040 va realizzato e sostenuto un incremento della produzione di elettricità generata da energie rinnovabili pari almeno a 6 TWh. Di questi, va garantito il prelievo di almeno 2 TWh.
 
@@ -233,7 +233,7 @@ Se è realizzato un utile sotto il profilo economico, gli eventuali indennizzi p
 
 Alle centrali idroelettriche ad accumulazione secondo l’allegato 2, nonché alla centrale idroelettrica di Chlus, si applica quanto segue:
 
-- a. sottostanno all’obbligo di pianificazione soltanto se l’impianto è previsto in una nuova ubicazione; in tal caso l’obbligo di pianificazione si limita allo svolgimento di una pianificazione direttrice secondo l’articolo 8 capoverso 2 della legge del 22 giugno 1979[^29] sulla pianificazione del territorio;
+- a. sottostanno all’obbligo di pianificazione soltanto se l’impianto è previsto in una nuova ubicazione; in tal caso l’obbligo di pianificazione si limita allo svolgimento di una pianificazione direttrice secondo l’articolo 8 capoverso 2 della legge del 22 giugno 1979[^30] sulla pianificazione del territorio;
 - b. la loro necessità è comprovata;
 - c. sono a ubicazione vincolata;
 - d. l’interesse alla loro realizzazione prevale in linea di principio su altri interessi nazionali; e
@@ -241,7 +241,7 @@ Alle centrali idroelettriche ad accumulazione secondo l’allegato 2, nonché al
 
 <sup>4</sup>
 
-Agli impianti solari ed eolici di interesse nazionale secondo l’articolo 12 LEne[^30], previsti in un territorio adeguato ai sensi dell’articolo 10 capoverso 1 LEne e ai sensi dell’articolo 8*b* della legge del 22 giugno 1979 sulla pianificazione del territorio ma al di fuori di oggetti secondo l’articolo 5 della legge federale del 1° luglio 1966[^31] sulla protezione della natura e del paesaggio, si applica quanto segue:
+Agli impianti solari ed eolici di interesse nazionale secondo l’articolo 12 LEne[^31], previsti in un territorio adeguato ai sensi dell’articolo 10 capoverso 1 LEne e ai sensi dell’articolo 8*b* della legge del 22 giugno 1979 sulla pianificazione del territorio ma al di fuori di oggetti secondo l’articolo 5 della legge federale del 1° luglio 1966[^32] sulla protezione della natura e del paesaggio, si applica quanto segue:
 
 - a. la loro necessità è comprovata;
 - b. sono a ubicazione vincolata; e
@@ -251,17 +251,17 @@ Agli impianti solari ed eolici di interesse nazionale secondo l’articolo 12 LE
 
 <sup>6</sup> Il Consiglio federale disciplina i dettagli. Può in particolare prevedere che le imprese che rinunciano a realizzare un progetto ai sensi del capoverso 5 devono rendere accessibile la documentazione relativa al progetto ad altri interessati.
 
-###### Art. 9a<sup>bis</sup>[^32] Sicurezza dell’approvvigionamento grazie a una maggiore efficienza energetica
+###### Art. 9a<sup>bis</sup>[^33] Sicurezza dell’approvvigionamento grazie a una maggiore efficienza energetica
 
 <sup>1</sup> Per rafforzare la sicurezza dell’approvvigionamento d’inverno vanno realizzate misure volte a migliorare l’efficienza energetica che permettano di ridurre di 2 TWh il consumo di elettricità entro il 2035.
 
-<sup>2</sup> Se si prospetta che i miglioramenti dell’efficienza energetica secondo il capoverso 1 non possono essere realizzati, l’ampliamento delle centrali per la produzione di elettricità generata da energie rinnovabili conformemente alla LEne[^33] può essere intensificato.
+<sup>2</sup> Se si prospetta che i miglioramenti dell’efficienza energetica secondo il capoverso 1 non possono essere realizzati, l’ampliamento delle centrali per la produzione di elettricità generata da energie rinnovabili conformemente alla LEne[^34] può essere intensificato.
 
-## Sezione 3:[^34] Sviluppo delle reti
+## Sezione 3:[^35] Sviluppo delle reti
 
-###### Art. 9a<sup>ter</sup>[^35] Scenario di riferimento
+###### Art. 9a<sup>ter</sup>[^36] Scenario di riferimento
 
-<sup>1</sup> L’UFE elabora uno scenario di riferimento finalizzato alla pianificazione delle reti di trasporto e delle reti di distribuzione ad alta tensione. A tale scopo si basa sugli obiettivi di politica energetica della Confederazione e sui dati economici globali e tiene conto del contesto internazionale. Lo scenario di riferimento si fonda su una considerazione energetica globale.[^36]
+<sup>1</sup> L’UFE elabora uno scenario di riferimento finalizzato alla pianificazione delle reti di trasporto e delle reti di distribuzione ad alta tensione. A tale scopo si basa sugli obiettivi di politica energetica della Confederazione e sui dati economici globali e tiene conto del contesto internazionale. Lo scenario di riferimento si fonda su una considerazione energetica globale.[^37]
 
 <sup>2</sup> Per l’elaborazione dello scenario di riferimento, l’UFE coinvolge in maniera adeguata i Cantoni, la società nazionale di rete, gli altri gestori di rete e altri interessati. Questi gli mettono a disposizione, a titolo gratuito, le informazioni e la documentazione necessarie a tale scopo.
 
@@ -277,7 +277,7 @@ Agli impianti solari ed eolici di interesse nazionale secondo l’articolo 12 LE
 
 <sup>1</sup> Ogni gestore di rete definisce i principi da applicare alla pianificazione della rete.
 
-<sup>2</sup> Nella definizione dei principi occorre in particolare considerare che, di regola, la rete può essere ampliata solamente se la garanzia di una rete sicura, performante ed efficiente non può essere raggiunta attraverso un’ottimizzazione o un potenziamento nel corso dell’intera durata della pianificazione.
+<sup>2</sup> Nella definizione dei principi occorre in particolare considerare che, di regola, la rete può essere ampliata solamente se la garanzia di una rete sicura, performante ed efficiente non può essere raggiunta attraverso un’ottimizzazione, incluso l’utilizzo della flessibilità, o un potenziamento nel corso dell’intera durata della pianificazione.[^38]
 
 <sup>3</sup> La ElCom può stabilire requisiti minimi.
 
@@ -291,7 +291,7 @@ Agli impianti solari ed eolici di interesse nazionale secondo l’articolo 12 LE
 
 ###### Art. 9d Piani pluriennali
 
-<sup>1</sup> Basandosi sullo scenario di riferimento e in funzione del fabbisogno supplementare per il proprio comprensorio, i gestori di rete elaborano per le proprie reti con una tensione superiore a 36 kV un piano di sviluppo per un periodo corrispondente a quello dello scenario di riferimento (piano pluriennale). La società nazionale di rete sottopone il proprio piano pluriennale alla ElCom per verifica entro dodici mesi dall’approvazione da parte del Consiglio federale dell’ultimo scenario di riferimento.[^37]
+<sup>1</sup> Basandosi sullo scenario di riferimento e in funzione del fabbisogno supplementare per il proprio comprensorio, i gestori di rete elaborano per le proprie reti con una tensione superiore a 36 kV un piano di sviluppo per un periodo corrispondente a quello dello scenario di riferimento (piano pluriennale). La società nazionale di rete sottopone il proprio piano pluriennale alla ElCom per verifica entro dodici mesi dall’approvazione da parte del Consiglio federale dell’ultimo scenario di riferimento.[^39]
 
 <sup>2</sup>
 
@@ -334,7 +334,7 @@ La società nazionale di rete pubblica il proprio piano pluriennale verificato d
 
 <sup>2</sup> Il Consiglio federale può prescrivere requisiti minimi per uniformare la contabilità e il calcolo dei costi.
 
-###### Art. 12[^38] Informazione e fatturazione
+###### Art. 12[^40] Informazione e fatturazione
 
 <sup>1</sup>
 
@@ -342,7 +342,7 @@ I gestori di rete rendono facilmente accessibili le informazioni necessarie per 
 
 - a. le tariffe per l’utilizzazione della rete;
 - b. le tariffe dell’energia elettrica;
-- c. ...
+- c. le tariffe di misurazione;
 - d. la somma annua dei corrispettivi per l’utilizzazione della rete;
 - e. i requisiti minimi tecnici e aziendali per l’allacciamento alla rete;
 - f. le basi di calcolo di eventuali contributi ai costi di rete; e
@@ -354,12 +354,12 @@ Le fatture destinate ai consumatori finali sono trasparenti e comparabili. Indic
 
 - a. l’importo fatturato per l’energia elettrica;
 - b. il corrispettivo per l’utilizzazione della rete;
-- c. ...
+- c. il corrispettivo per la misurazione;
 - d. i tributi e le prestazioni agli enti pubblici;
-- e. il supplemento rete secondo l’articolo 35 LEne[^39];
+- e. il supplemento rete secondo l’articolo 35 LEne[^41];
 - f. i costi della riserva di energia secondo l’articolo 8*b*;
 - g. i costi per i potenziamenti della rete e delle linee di raccordo secondo l’articolo 15*b*;
-- h.[^40] i costi delle misure di sostegno di cui all’articolo 14<sup>bis</sup>.
+- h.[^42] i costi delle misure di sostegno di cui all’articolo 14<sup>bis</sup>..
 
 <sup>3</sup> In caso di cambiamento di fornitore entro il termine di disdetta contrattuale, i gestori di rete non possono fatturare i costi di trasferimento.
 
@@ -378,31 +378,31 @@ L’accesso alla rete può essere negato, con motivazione scritta, entro dieci g
 - c. in caso di utilizzazione transfrontaliera della rete, non è concessa la reciprocità da parte dello Stato estero; o
 - d. sussiste un’eccezione secondo l’articolo 17 capoverso 6.
 
-<sup>3</sup> ...[^41]
+<sup>3</sup> ...[^43]
 
-###### Art. 14 Corrispettivo per l’utilizzazione della rete
+###### Art. 14 Corrispettivo e tariffe per l’utilizzazione della rete[^44]
 
-<sup>1</sup> Il corrispettivo per l’utilizzazione della rete non deve superare i costi computabili, nonché i tributi e le prestazioni agli enti pubblici.
+<sup>1</sup> Il corrispettivo per l’utilizzazione della rete non deve superare i costi computabili, nonché i tributi e le prestazioni agli enti pubblici. Le differenze di copertura sono compensate a breve.[^45]
 
 <sup>2</sup> Il corrispettivo deve essere versato dai consumatori finali per ogni punto di prelievo.
 
 <sup>3</sup>
 
-I tariffari:
+Il corrispettivo per l’utilizzazione della rete è riscosso sulla base delle tariffe per l’utilizzazione della rete. Queste sono fissate dai gestori di rete per un anno in base ai seguenti principi:[^46]
 
-- a. devono presentare strutture semplici che riflettano i costi causati dai consumatori finali;
+- a.[^47] devono presentare strutture comprensibili che riflettano i costi causati dai consumatori finali;
 - b. non devono dipendere dalla distanza fra punto di prelievo e punto di immissione;
-- c.[^42] devono fondarsi sul profilo dell’acquisto e nella rete di un gestore di rete devono essere unitari per livello di tensione e gruppo di clienti;
-- d.[^43] ...
-- e.[^44] devono tenere conto degli obiettivi di efficienza dell’infrastruttura di rete e dell’utilizzazione dell’energia elettrica.
+- c.[^48] devono fondarsi sul profilo dell’acquisto e nella rete di un gestore di rete devono essere unitari per livello di tensione e gruppo di clienti;
+- d.[^49] ...
+- e.[^50] devono tenere conto degli obiettivi di efficienza dell’infrastruttura di rete e dell’impiego dell’energia elettrica e creare incentivi per una gestione stabile e sicura della rete.
 
-<sup>3bis</sup> Nel determinare il corrispettivo per l’utilizzazione della rete non possono essere presi in considerazione i costi fatturati individualmente dai gestori di rete.[^45]
+<sup>3bis</sup> Nel determinare le tariffe per l’utilizzazione della rete non possono essere presi in considerazione i costi fatturati individualmente dai gestori di rete.[^51]
 
 <sup>4</sup> I Cantoni adottano adeguati provvedimenti per armonizzare i divari sproporzionati dei tariffari sul loro territorio. Qualora tali provvedimenti non siano sufficienti, il Consiglio federale prende altri provvedimenti adeguati. Esso può in particolare ordinare l’istituzione di un fondo di compensazione con la partecipazione obbligatoria di tutti i gestori di rete. L’efficienza della gestione della rete deve permanere garantita. In caso di fusioni di gestori di rete vi è un termine di transizione di cinque anni.
 
 <sup>5</sup> Le prestazioni concordate nel contesto di concessioni idrauliche vigenti (contratti di concessione), in particolare le forniture di energia rimangono impregiudicate dalle disposizioni sul corrispettivo per l’utilizzazione della rete.
 
-###### Art. 14<sup>bis</sup>[^46] Aiuti transitori in favore dei produttori di importanza strategica di ferro, acciaio e alluminio
+###### Art. 14<sup>bis</sup>[^52] Aiuti transitori in favore dei produttori di importanza strategica di ferro, acciaio e alluminio
 
 <sup>1</sup>
 
@@ -419,7 +419,7 @@ Le imprese che almeno dal 2023 producono o lavorano almeno 20 000 tonnellate all
 La riduzione dei corrispettivi è concessa se sono soddisfatte tutte le condizioni seguenti:
 
 - a. mantenimento del sito di produzione, comprovato da un piano d’esercizio;
-- b. elaborazione di un cronoprogramma concernente il saldo netto delle emissioni pari a zero ai sensi dell’articolo 5 capoverso 2 della legge federale del 30 settembre 2022[^47] sugli obiettivi in materia di protezione del clima, l’innovazione e il rafforzamento della sicurezza energetica;
+- b. elaborazione di un cronoprogramma concernente il saldo netto delle emissioni pari a zero ai sensi dell’articolo 5 capoverso 2 della legge federale del 30 settembre 2022[^53] sugli obiettivi in materia di protezione del clima, l’innovazione e il rafforzamento della sicurezza energetica;
 - c. rinuncia alla decisione di versare e al versamento di dividendi e tantièmes per gli anni 2025–2028;
 - d. rinuncia alla decisione di versare e al versamento di retribuzioni speciali e retribuzioni variabili ai membri della direzione e del consiglio di amministrazione per gli anni 2025–2028;
 - e. rinuncia ad altri deflussi di mezzi, come la concessione o il rimborso di mutui ai proprietari dell’impresa o a persone loro vicine per gli anni 2025–2028;
@@ -451,7 +451,7 @@ Il Consiglio federale può stabilire ulteriori criteri. Disciplina i dettagli, i
 
 <sup>9</sup> I corrispettivi non riscossi per l’utilizzazione della rete sono considerati costi computabili della rete di trasporto. Il Consiglio federale disciplina i dettagli.
 
-###### Art. 14a[^48] Stoccaggio, rete di trazione ferroviaria e altri impianti in quanto casi particolari di corrispettivo per l’utilizzazione della rete e di consumo finale
+###### Art. 14a[^54] Stoccaggio, rete di trazione ferroviaria e altri impianti in quanto casi particolari di corrispettivo per l’utilizzazione della rete e di consumo finale
 
 <sup>1</sup>
 
@@ -473,44 +473,51 @@ In applicazione per analogia del capoverso 1, non è dovuto alcun corrispettivo 
 - b. per azionare pompe in centrali di pompaggio, se la quantità di energia elettrica in seguito prodotta è reimmessa nella rete a 50 Hz; o
 - c. per ragioni di efficienza dalla rete a 50 Hz anziché da una centrale di pompaggio, se ciò permette di evitare il contemporaneo pompaggio e turbinaggio in tale centrale.
 
-<sup>4</sup> ...
+<sup>4</sup>
+
+Su richiesta, nei casi indicati qui di seguito i gestori della rete rimborsano ai gestori dei rispettivi impianti il corrispettivo per l’utilizzazione della rete secondo le modalità indicate e al massimo secondo la tariffa determinante nel momento del prelievo dalla rete:
+
+- a. per gli impianti di stoccaggio con consumo finale, il rimborso corrisponde alla quantità di elettricità reimmessa nella rete dopo esserne stata prelevata e stoccata;
+- b. per gli impianti per la trasformazione di elettricità in idrogeno, gas sintetici o combustibili sintetici, il rimborso corrisponde alla quantità di elettricità reimmessa nella rete dopo la riconversione in elettricità;
+- c. per gli impianti per la trasformazione di elettricità in idrogeno, gas sintetici, combustibili sintetici o carburanti sintetici, il rimborso corrisponde alla quantità di elettricità che prelevano dalla rete per la sua trasformazione in tali substrati chimici stoccabili; il diritto al rimborso è limitato agli impianti pilota e di dimostrazione esercitati con elettricità generata da energie rinnovabili e la cui potenza totale non supera 200 MW.
 
 <sup>5</sup>
 
 Il Consiglio federale può:
 
-- a. ...
+- a. addossare ai gestori degli impianti i costi per le misurazioni necessarie per fornire la prova delle quantità di elettricità previste dal capoverso 4;
 - b. disciplinare ulteriori dettagli dell’interazione tra la rete a 50 Hz e quella a 16,7 Hz.
 
-<sup>6</sup> ...
+<sup>6</sup> Il Consiglio federale emana inoltre le disposizioni necessarie riguardanti il rimborso nel caso degli impianti pilota e di dimostrazione (cpv. 4 lett. c), limitandole sotto il profilo temporale in maniera tale da applicarle soltanto agli impianti che il 31 dicembre 2034 sono già a beneficio del rimborso.
 
 ###### Art. 15 Costi di rete computabili
 
-<sup>1</sup> Per costi computabili si intendono i costi d’esercizio e i costi del capitale di una rete sicura, performante ed efficiente, nonché, eccezionalmente, i costi di misure innovative per reti intelligenti, sempre che queste reti abbiano le funzionalità stabilite dal Consiglio federale. Essi comprendono un utile d’esercizio adeguato.[^49]
+<sup>1</sup> Per costi computabili si intendono i costi d’esercizio e i costi del capitale di una rete sicura, performante ed efficiente.[^55]
 
 <sup>2</sup>
 
 Per costi d’esercizio si intendono i costi di prestazioni in relazione diretta con la gestione delle reti. Tra questi si annoverano in particolare:
 
-- a.[^50] i costi per le prestazioni di servizio relative al sistema e per la riserva di energia;
+- a.[^56] i costi per le prestazioni di servizio relative al sistema e per la riserva di energia;
 - b. i costi di manutenzione delle reti;
-- c. le rimunerazioni per la concessione di diritti e servitù connessi all’esercizio della rete.[^51]
+- c. le rimunerazioni per la concessione di diritti e servitù connessi all’esercizio della rete;
+- d.[^57] i costi per l’utilizzazione della flessibilità.[^58]
 
 <sup>3</sup>
 
 I costi del capitale devono essere calcolati in base ai costi iniziali di acquisto e di costruzione degli impianti esistenti. Sono computabili come costi del capitale al massimo:
 
 - a. gli ammortamenti calcolatori;
-- b. gli interessi calcolatori sui beni necessari alla gestione delle reti.
+- b.[^59] gli interessi calcolatori sui beni necessari alla gestione delle reti, compreso un utile d’esercizio adeguato.
 
 <sup>3bis</sup>
 
-Il Consiglio federale disciplina le condizioni e l’estensione della computabilità nonché l’attribuzione ai costi d’esercizio e del capitale per:
+Il Consiglio federale disciplina il trattamento delle differenze di copertura risalenti a periodi tariffari precedenti, segnatamente l’eventualità e l’importo dell’interesse da applicare nonché il termine per la loro compensazione. Inoltre disciplina a quali condizioni e in che misura i costi indicati di seguito sono computabili come costi d’esercizio e di capitale e le relative modalità di attribuzione:[^60]
 
-- a. i costi di sistemi di misurazione, di controllo e di regolazione intelligenti, inclusi determinati costi di sensibilizzazione nell’ambito della riduzione del consumo;
-- b. i costi di misure di informazione necessarie e specifiche al progetto che il gestore di rete adotta per progetti soggetti ad approvazione ai sensi dell’articolo 16 della legge del 24 gennaio 1902[^52] sugli impianti elettrici;
-- c. gli emolumenti versati dai gestori di rete ai sensi dell’articolo 3*a* capoverso 2 della legge sugli impianti elettrici;
-- d. i costi di misure innovative di cui al capoverso 1.[^53]
+- a.[^61] i costi dei sistemi di controllo e di regolazione intelligenti;
+- b. i costi di misure di informazione necessarie e specifiche al progetto che il gestore di rete adotta per progetti soggetti ad approvazione ai sensi dell’articolo 16 della legge del 24 gennaio 190226 sugli impianti elettrici;
+- c. gli emolumenti versati dai gestori di rete ai sensi dell’articolo 3a capoverso 2 della legge sugli impianti elettrici;
+- d.[^62] i costi delle misure innovative per le reti intelligenti con determinate funzionalità; tali costi sono computabili soltanto in via eccezionale.[^63]
 
 <sup>4</sup>
 
@@ -519,20 +526,20 @@ Il Consiglio federale fissa le basi per:
 - a. il calcolo dei costi d’esercizio e del capitale computabili;
 - b. la traslazione unitaria dei costi secondo il principio di causalità, nonché dei tributi e delle prestazioni agli enti pubblici. Al riguardo occorre tener conto dell’immissione di elettricità ai livelli di tensione più bassi.
 
-###### Art. 15a[^54] Costi specifici della rete di trasporto correlati alla sicurezza dell’approvvigionamento
+###### Art. 15a[^64] Costi specifici della rete di trasporto correlati alla sicurezza dell’approvvigionamento
 
 <sup>1</sup>
 
 Sono parimenti computabili i seguenti costi d’esercizio della rete di trasporto, se non possono essere coperti attraverso altri strumenti di finanziamento:
 
 - a. i costi dell’organo designato per il rilevamento e la trasmissione dei dati relativi ai bacini di accumulazione (art. 8*c*);
-- b. i costi a carico di gestori di rete, produttori e gestori degli impianti di stoccaggio direttamente connessi con le misure necessarie a garantire l’approvvigionamento in energia elettrica secondo la legge del 17 giugno 2016[^55] sull’approvvigionamento economico del Paese.
+- b. i costi a carico di gestori di rete, produttori e gestori degli impianti di stoccaggio direttamente connessi con le misure necessarie a garantire l’approvvigionamento in energia elettrica secondo la legge del 17 giugno 2016[^65] sull’approvvigionamento economico del Paese.
 
 <sup>2</sup> L’Ufficio federale per l’approvvigionamento economico del Paese verifica a titolo preventivo il rispetto dei requisiti di cui al capoverso 1 lettera b. Dopo aver consultato la ElCom, decide se i costi sono computabili come costi della rete di trasporto.
 
 <sup>3</sup> Il Consiglio federale disciplina le modalità di esposizione dei costi attribuiti alla rete di trasporto e le modalità di rimborso agli aventi diritto da parte della società nazionale di rete.
 
-###### Art. 15b[^56] Potenziamenti della rete di distribuzione e delle linee di raccordo dovuti alla produzione
+###### Art. 15b[^66] Potenziamenti della rete di distribuzione e delle linee di raccordo dovuti alla produzione
 
 <sup>1</sup> I costi per i potenziamenti della rete necessari in relazione agli impianti di produzione sono costi di rete computabili del gestore di rete.
 
@@ -552,7 +559,7 @@ Il Consiglio federale disciplina le modalità relative a queste prescrizioni, se
 - b. le norme in materia di contabilità e di ammortamento applicabili ai gestori delle reti di distribuzione al fine di evitare il computo multiplo;
 - c. gli obblighi di informazione dei gestori delle reti di distribuzione in merito ai potenziamenti della rete realizzati, nonché ai relativi costi e agli impianti allacciati.
 
-###### Art. 15c[^57] Costi fatturati individualmente
+###### Art. 15c[^67] Costi fatturati individualmente
 
 <sup>1</sup>
 
@@ -561,9 +568,9 @@ La società nazionale di rete fattura individualmente:
 - a. ai gruppi di bilancio, i costi per l’energia di compensazione;
 - b. ai gestori delle reti di distribuzione e ai consumatori finali direttamente allacciati alla rete di trasporto, i costi da essi generati per la compensazione delle perdite di potenza e in relazione all’energia reattiva.
 
-<sup>2</sup> La società nazionale di rete fissa i prezzi dell’energia di compensazione in modo tale da incentivare su tutto il territorio svizzero un impiego efficiente dell’energia di regolazione e della potenza di regolazione e in modo da evitare abusi. I prezzi dell’energia di compensazione si basano sui costi per l’energia di regolazione[^58].[^59]
+<sup>2</sup> La società nazionale di rete fissa i prezzi dell’energia di compensazione in modo tale da incentivare su tutto il territorio svizzero un impiego efficiente dell’energia di regolazione e della potenza di regolazione e in modo da evitare abusi. I prezzi dell’energia di compensazione si basano sui costi per l’energia di regolazione[^68].[^69]
 
-<sup>3</sup> Se dalla vendita di energia di compensazione risulta un utile, il relativo importo deve essere preso in considerazione nel calcolo dei costi per le prestazioni di servizio relative al sistema.[^60]
+<sup>3</sup> Se dalla vendita di energia di compensazione risulta un utile, il relativo importo deve essere preso in considerazione nel calcolo dei costi per le prestazioni di servizio relative al sistema.[^70]
 
 ###### Art. 16 Costi derivanti dall’utilizzazione della rete per forniture transfrontaliere
 
@@ -577,7 +584,7 @@ La società nazionale di rete fattura individualmente:
 
 <sup>1</sup> Se la domanda di capacità di trasporto transfrontaliera supera la capacità disponibile, la società nazionale di rete può attribuire la capacità disponibile secondo procedure orientate al mercato quali le vendite all’asta. La ElCom può disciplinare la procedura.
 
-<sup>2</sup> Nell’ambito dell’attribuzione di capacità nella rete di trasporto transfrontaliera sono prioritarie le forniture basate su contratti internazionali di acquisto e di fornitura conclusi prima del 31 ottobre 2002. Le forniture provenienti da centrali idroelettriche di frontiera sono parimenti prioritarie, per quanto il trasporto transfrontaliero sia necessario al fine di assicurare le rispettive parti di sovranità.[^61]
+<sup>2</sup> Nell’ambito dell’attribuzione di capacità nella rete di trasporto transfrontaliera sono prioritarie le forniture basate su contratti internazionali di acquisto e di fornitura conclusi prima del 31 ottobre 2002. Le forniture provenienti da centrali idroelettriche di frontiera sono parimenti prioritarie, per quanto il trasporto transfrontaliero sia necessario al fine di assicurare le rispettive parti di sovranità.[^71]
 
 <sup>3</sup> L’utilizzazione della capacità attribuita può essere limitata soltanto se la sicurezza della rete di trasporto è minacciata e la società nazionale di rete non può adottare altri provvedimenti ragionevolmente esigibili e economicamente accettabili per compensare il carico della rete.
 
@@ -591,27 +598,49 @@ Le entrate risultanti dalle procedure di attribuzione orientate al mercato vanno
 - b. le spese per il mantenimento o il potenziamento della rete di trasporto;
 - c. i costi computabili della rete di trasporto secondo l’articolo 15.
 
-<sup>6</sup> Al fine di promuovere lo sviluppo delle capacità della rete di trasporto transfrontaliera il Consiglio federale può prevedere eccezioni limitate nel tempo per quanto concerne l’accesso alla rete e il calcolo dei costi di rete computabili.[^62]
+<sup>6</sup> Al fine di promuovere lo sviluppo delle capacità della rete di trasporto transfrontaliera il Consiglio federale può prevedere eccezioni limitate nel tempo per quanto concerne l’accesso alla rete e il calcolo dei costi di rete computabili.[^72]
 
-## Sezione 2a:[^63] Misurazioni e sistemi di controllo
+## Sezione 2a:[^73] Misurazioni
 
-###### Art. 17a Sistemi di misurazione intelligenti
+###### Art. 17a Competenza, tariffe e corrispettivo per la misurazione
 
-<sup>1</sup> Un sistema di misurazione intelligente installato presso il consumatore finale, il produttore o l’impianto di stoccaggio è un dispositivo di misurazione dell’energia elettrica che supporta la trasmissione bidirezionale dei dati e registra il flusso energetico effettivo e la sua variazione nel tempo.
+<sup>1</sup> Ai gestori di rete competono le misurazioni nel proprio comprensorio.
 
-<sup>2</sup> Il Consiglio federale può emanare prescrizioni sull’introduzione di siffatti sistemi di misurazione intelligenti. A tal riguardo tiene conto delle norme internazionali e delle raccomandazioni di organizzazioni specializzate riconosciute. In particolare può obbligare i gestori di rete a disporre entro un dato termine l’installazione di sistemi di misurazione intelligenti presso tutti i consumatori finali, i produttori e gli impianti di stoccaggio o presso determinati gruppi di essi.
+<sup>2</sup> Stabiliscono tariffe di misurazione secondo il principio di causalità.
 
-<sup>3</sup>
+<sup>3</sup> Sulla base di queste tariffe, riscuotono il corrispettivo per la misurazione per ogni punto di misurazione. Tale corrispettivo non può superare i costi di misurazione computabili. Le differenze di copertura sono compensate a breve.
+
+<sup>4</sup> Sono computabili i costi d’esercizio e di capitale di una misurazione affidabile ed efficiente presso i consumatori finali, i produttori e i gestori degli impianti di stoccaggio; i costi del capitale comprendono un utile d’esercizio adeguato.
+
+<sup>5</sup> Il Consiglio federale stabilisce le basi per il calcolo dei costi di misurazione computabili. Può fissare limiti massimi delle tariffe e disciplinare l’eventualità e l’importo dell’interesse da applicare alle differenze di copertura di periodi tariffari precedenti.
+
+###### Art. 17a<sup>bis</sup> Sistemi di misurazione intelligenti
+
+<sup>1</sup> Un sistema di misurazione intelligente installato presso il consumatore finale, il produttore o il gestore di un impianto di stoccaggio è un dispositivo di misurazione dell’energia elettrica che supporta la trasmissione bidirezionale dei dati e registra il flusso energetico effettivo e la sua variazione nel tempo.
+
+<sup>2</sup> Il Consiglio federale può emanare prescrizioni sull’introduzione di sistemi di misurazione intelligenti. Al riguardo tiene conto delle norme internazionali e delle raccomandazioni di organizzazioni specializzate riconosciute. Obbliga i gestori di rete a utilizzare a partire da un dato termine sistemi di misurazione intelligenti presso tutti i consumatori finali, i produttori e i gestori degli impianti di stoccaggio o presso determinati gruppi di essi.
+
+<sup>3</sup> I gestori di rete devono dotare di sistemi di misurazione intelligenti i partecipanti a un raggruppamento ai fini del consumo proprio o a una comunità locale di energia elettrica, nonché i gestori di impianti di stoccaggio, su loro richiesta. Il Consiglio federale stabilisce a tal fine un termine adeguato, pari a pochi mesi, a prescindere dalle disposizioni di esecuzione previste dal diritto anteriore.
+
+<sup>4</sup>
 
 Il Consiglio federale può, tenuto conto della legislazione federale sulla metrologia, stabilire i requisiti tecnici minimi che i sistemi di misurazione intelligenti devono soddisfare, nonché le ulteriori caratteristiche, dotazioni e funzionalità che devono presentare per poter, in particolare:
 
-- a. trasmettere i dati di misurazione;
+- a. trasmettere i dati di misurazione, inclusi la consultazione dei dati propri e della loro qualità;
 - b. supportare i sistemi tariffari;
 - c. supportare altri servizi e applicazioni.
 
-## Sezione 2b: ...[^64]
+<sup>5</sup> Il Consiglio federale stabilisce almeno che, a partire dall’introduzione di sistemi di misurazione intelligenti, ai consumatori finali sia messa a disposizione una panoramica digitale di facile uso dei dati dei propri profili di carico, un confronto con consumatori finali paragonabili, un confronto con il consumo proprio negli anni precedenti e l’indicazione di potenziali di risparmio.
 
-###### Art. 17b[^65] Sistemi di controllo e di regolazione intelligenti
+<sup>6</sup> I consumatori finali, i produttori e i gestori degli impianti di stoccaggio devono poter richiamare i propri dati di misurazione nel momento della loro registrazione in un formato di dati usuale a livello internazionale e per il tramite di un’interfaccia del sistema di misurazione intelligente.
+
+<sup>7</sup> Chi non può consultare conformemente ai requisiti di legge i propri dati di misurazione mediante il sistema di misurazione intelligente impiegato dal gestore di rete, ha il diritto di completare il sistema di misurazione installando un contatore di elettricità supplementare a spese del gestore della rete, fino a concorrenza di un importo massimo stabilito dal Consiglio federale. I relativi costi non sono costi di misurazione computabili del gestore della rete.
+
+<sup>8</sup> L’installazione di un contatore di elettricità supplementare sottostà all’approvazione della ElCom. Prima di concedere l’approvazione, la ElCom impartisce al gestore di rete un termine di 30 giorni per porre rimedio ai difetti.
+
+## Sezione 2b: Sistemi di controllo e di regolazione, nonché flessibilità[^74]
+
+###### Art. 17b[^75] Sistemi di controllo e di regolazione intelligenti
 
 <sup>1</sup> Un sistema di controllo e di regolazione intelligente è un dispositivo che permette di influenzare a distanza il consumo, la produzione o lo stoccaggio di energia elettrica, segnatamente per ottimizzare il consumo proprio o assicurare un esercizio stabile della rete.
 
@@ -625,21 +654,66 @@ Il Consiglio federale può emanare prescrizioni sull’impiego di sistemi di con
 
 <sup>3</sup> L’impiego di sistemi di controllo e di regolazione intelligenti installati presso i consumatori finali, i produttori e gli impianti di stoccaggio è subordinato al consenso degli interessati. Il Consiglio federale può prevedere eccezioni.
 
-###### Art. 17c[^66] Protezione dei dati
+###### Art. 17c[^76] Utilizzo della flessibilità
 
-<sup>1</sup> Al trattamento di dati personali in relazione con sistemi di misurazione, di controllo o di regolazione intelligenti si applica la legge federale del 25 settembre 2020[^67] sulla protezione dei dati (LPD). La LPD si applica per analogia al trattamento di dati concernenti persone giuridiche.[^68]
+<sup>1</sup> La flessibilità generata dalla possibilità di controllare il prelievo, lo stoccaggio o l’immissione di energia elettrica appartiene ai consumatori finali, ai produttori e ai gestori di impianti di stoccaggio (titolari della flessibilità). Chi intende utilizzare la flessibilità si assicura l’utilizzo mediante contratto.
 
-<sup>2</sup> Il Consiglio federale emana le disposizioni esecutive in materia di trattamento di dati. Può prevedere disposizioni particolari, segnatamente in relazione con le misurazioni del profilo di carico.
+<sup>2</sup> I gestori delle reti di distribuzione possono utilizzare la flessibilità al servizio della rete all’interno del proprio comprensorio. A tal fine concludono con i titolari della flessibilità contratti non discriminatori che disciplinano parimenti la rimunerazione.
 
-## Sezione 2c: ...
+<sup>3</sup> In deroga all’articolo 17*b* capoverso 3, l’impiego di sistemi di controllo e di regolazione intelligenti da parte del gestore della rete di distribuzione è permesso per la flessibilità esistente fintantoché il titolare della stessa non lo vieta. Il Consiglio federale disciplina le modalità con cui i gestori delle reti di distribuzione informano i titolari della flessibilità in merito a tale impiego e le modalità per il divieto. Se l’esperienza mostra che le possibilità di accesso dei gestori delle reti di distribuzione e il loro utilizzo effettivo della flessibilità contribuiscono a limitare lo sfruttamento di altri utilizzi potenziali della flessibilità, il Consiglio federale può prevedere misure volte a migliorare lo sfruttamento di tali potenziali. Tali misure possono andare a scapito dei gestori delle reti di distribuzione e consistere in particolare in una limitazione della deroga all’articolo 17*b* capoverso 3 o nell’introduzione di forme adeguate di promozione della flessibilità sul mercato. In merito il Consiglio federale riferisce annualmente.
 
-###### Art. 17d e 17e[^69]
+<sup>4</sup>
 
-## Sezione 2d:[^70] Scambio di dati e piattaforma dei dati
+Ai gestori delle reti di distribuzione spettano nel proprio comprensorio i seguenti utilizzi garantiti della flessibilità al servizio della rete:
+
+- a. limitazione forzata di una determinata quota di immissione nel punto di allacciamento;
+- b. utilizzo in caso di pericolo rilevante e immediato per l’esercizio sicuro della rete.
+
+<sup>5</sup> Gli utilizzi garantiti spettano ai gestori delle reti di distribuzione anche se in contrasto con diritti di utilizzo di terzi e se il titolare della flessibilità vi si oppone. I gestori delle reti di distribuzione informano la ElCom ogni anno sugli utilizzi effettuati ai sensi del capoverso 4 lettera b.
+
+<sup>6</sup> Il Consiglio federale disciplina i dettagli relativi ai capoversi 3–5.
+
+## Sezione 2c:[^77] Comunità locali di energia elettrica
+
+###### Art. 17d Costituzione di comunità locali di energia elettrica
+
+<sup>1</sup> I consumatori finali, i produttori di elettricità generata da energie rinnovabili e i gestori di impianti di stoccaggio possono costituire una comunità locale di energia elettrica (comunità) all’interno della quale commercializzare l’energia elettrica da essi stessi prodotta.
+
+<sup>2</sup>
+
+I partecipanti alla comunità devono:
+
+- a. essere allacciati alla rete elettrica nello stesso comprensorio e allo stesso livello della rete nonché essere geograficamente ravvicinati;
+- b. essere tutti provvisti di un sistema di misurazione intelligente; e
+- c. produrre complessivamente la quantità minima di energia elettrica stabilita dal Consiglio federale rispetto alla potenza allacciata.
+
+<sup>3</sup> Il Consiglio federale stabilisce l’estensione geografica massima delle comunità e i requisiti relativi alla vicinanza richiesta tra i partecipanti. Una comunità può coprire al massimo il territorio di un Comune.
+
+<sup>4</sup> Il gestore della rete di distribuzione fornisce a ogni partecipante alla comunità un sistema di misurazione intelligente.
+
+<sup>5</sup> I partecipanti alla comunità definiscono di comune accordo le loro relazioni reciproche, in particolare il loro approvvigionamento in elettricità di produzione propria. Nominano un rappresentante per i rapporti con il gestore della rete di distribuzione.
+
+<sup>6</sup> Il Consiglio federale disciplina i dettagli, in particolare le relazioni reciproche tra i partecipanti alla comunità e la ripartizione dei costi cagionati dall’amministrazione e dalla distribuzione tra il gestore della rete di distribuzione, la comunità e i partecipanti a quest’ultima.
+
+###### Art. 17e Approvvigionamento della comunità, utilizzazione della rete e corrispettivo
+
+<sup>1</sup> L’energia elettrica prodotta in seno alla comunità può essere liberamente commercializzata all’interno della stessa. A tal fine può essere utilizzata la rete di distribuzione.
+
+<sup>2</sup> Per assicurare il rimanente fabbisogno di energia elettrica i consumatori finali aventi diritto di accesso alla rete possono esercitare autonomamente tale diritto. Il rimanente fabbisogno di energia elettrica dei consumatori finali fissi e dei consumatori finali che rinunciano all’accesso alla rete è assicurato dal servizio universale.
+
+<sup>3</sup> I partecipanti alla comunità possono richiedere una tariffa speciale per l’utilizzo della rete di distribuzione, comprensiva di uno sconto per il prelievo dell’elettricità da essi stessi prodotta. Tale sconto ammonta al massimo al 60 per cento della tariffa usuale. Il Consiglio federale fissa l’ammontare dello sconto per ogni configurazione topologica delle reti delle comunità, in maniera che lo sconto sia proporzionalmente minore più è elevato il numero dei livelli di rete coinvolti nella relativa configurazione.
+
+<sup>4</sup> Il corrispettivo per l’utilizzazione della rete e quello per la fornitura di energia elettrica nel servizio universale dovuti al gestore della rete di distribuzione sono a carico dei singoli consumatori finali.
+
+<sup>5</sup> Per la fatturazione, il gestore della rete di distribuzione determina la quantità di energia elettrica autoprodotta e commercializzata in seno alla comunità per il tramite della rete di distribuzione e la rapporta alla quantità complessiva dei prelievi rimanenti di energia elettrica da parte della comunità. Applicando tale chiave di ripartizione, calcola l’importo dovuto da ogni consumatore finale per i suoi prelievi di energia elettrica. I consumatori finali possono stabilire una diversa suddivisione di tali costi.
+
+<sup>6</sup> Su richiesta del gestore della rete di distribuzione o della comunità, a quest’ultima è indirizzata una fattura riportante i prelievi dei singoli consumatori finali, sia per quanto riguarda l’utilizzazione della rete che per le forniture di elettricità nel servizio universale. I consumatori finali rimangono debitori del corrispettivo dovuto al gestore di rete.
+
+## Sezione 2d:[^78] Scambio di dati e piattaforma dei dati
 
 ###### Art. 17f Principio
 
-<sup>1</sup> I gestori di rete si comunicano reciprocamente e alle imprese del settore dell’energia elettrica, ai gruppi di bilancio, alla società nazionale di rete e all’organo di esecuzione secondo l’articolo 64 LEne[^71], immediatamente, gratuitamente, senza discriminazioni e nella debita qualità tutti i dati e le informazioni necessari per un approvvigionamento regolare di energia elettrica.
+<sup>1</sup> I gestori di rete si comunicano reciprocamente e alle imprese del settore dell’energia elettrica, ai gruppi di bilancio, alla società nazionale di rete e all’organo di esecuzione secondo l’articolo 64 LEne[^79], immediatamente, gratuitamente, senza discriminazioni e nella debita qualità tutti i dati e le informazioni necessari per un approvvigionamento regolare di energia elettrica.
 
 <sup>2</sup> L’accesso dei consumatori finali, dei produttori e dei gestori di impianti di stoccaggio ai propri dati di misurazione è retto dall’articolo 17*a*<sup>bis</sup> capoversi 4 lettera a, 5 e 6.
 
@@ -688,23 +762,23 @@ Il Consiglio federale disciplina i processi dello scambio dei dati e precisa i c
 
 <sup>4</sup> Il Consiglio federale emana ulteriori disposizioni concernenti l’organizzazione, l’indipendenza e il finanziamento del gestore della piattaforma.
 
-## Sezione 2e:[^72] Protezione e sicurezza dei dati
+## Sezione 2e:[^80] Protezione e sicurezza dei dati
 
 ###### Art. 17j
 
-<sup>1</sup> Al trattamento di dati personali in relazione con sistemi di misurazione, di controllo o di regolazione intelligenti si applica la legge federale del 25 settembre 2020[^73] sulla protezione dei dati (LPD). La LPD si applica per analogia al trattamento di dati concernenti persone giuridiche.
+<sup>1</sup> Al trattamento di dati personali in relazione con sistemi di misurazione, di controllo o di regolazione intelligenti si applica la legge federale del 25 settembre 2020[^81] sulla protezione dei dati (LPD). La LPD si applica per analogia al trattamento di dati concernenti persone giuridiche.
 
 <sup>2</sup> Il gestore della piattaforma può trattare dati di persone giuridiche nonché dati personali al fine di adempiere i propri compiti. I soggetti di cui all’articolo 17*f* capoverso 1 gli comunicano le informazioni necessarie all’esecuzione dei suoi compiti e gli mettono a disposizione i documenti necessari.
 
 <sup>3</sup> Il Consiglio federale può emanare disposizioni concernenti la protezione e la sicurezza dei dati nonché la verifica del loro rispetto, segnatamente per la piattaforma e per i sistemi di misurazione, di controllo e di regolazione intelligenti, compresi i dispositivi collegati.
 
-## Sezione 3: Rete di trasporto svizzera e società nazionale di rete[^74]
+## Sezione 3: Rete di trasporto svizzera e società nazionale di rete[^82]
 
 ###### Art. 18 Società nazionale di rete
 
 <sup>1</sup> La rete di trasporto per l’intero territorio svizzero è gestita dalla società nazionale di rete; tale società riveste la forma giuridica di una società anonima di diritto privato con sede in Svizzera.
 
-<sup>2</sup> La società di rete deve essere proprietaria della rete da essa gestita. Sono escluse le linee create da terzi per la durata per la quale è stata accordata loro un’eccezione conformemente all’articolo 17 capoverso 6.[^75]
+<sup>2</sup> La società di rete deve essere proprietaria della rete da essa gestita. Sono escluse le linee create da terzi per la durata per la quale è stata accordata loro un’eccezione conformemente all’articolo 17 capoverso 6.[^83]
 
 <sup>3</sup> La società di rete deve garantire che il capitale e i relativi diritti di voto appartengano in maggioranza, direttamente o indirettamente, ai Cantoni e ai Comuni.
 
@@ -714,13 +788,13 @@ In caso di alienazione di azioni della società nazionale di rete, hanno diritto
 
 - a. i Cantoni;
 - b. i Comuni;
-- c. le aziende d’approvvigionamento elettrico detenute da una maggioranza svizzera e con sede in Svizzera.[^76]
+- c. le aziende d’approvvigionamento elettrico detenute da una maggioranza svizzera e con sede in Svizzera.[^84]
 
-<sup>4bis</sup> Gli statuti della società nazionale di rete disciplinano i particolari riguardo al diritto di prelazione.[^77]
+<sup>4bis</sup> Gli statuti della società nazionale di rete disciplinano i particolari riguardo al diritto di prelazione.[^85]
 
 <sup>5</sup> Le azioni della società di rete non possono essere quotate in borsa.
 
-<sup>6</sup> La società di rete non è autorizzata a svolgere attività nei settori della generazione, della distribuzione o del commercio di energia elettrica né a detenere partecipazioni in imprese che sono commercialmente attive in tali settori. Sono ammessi l’acquisto e la fornitura di energia elettrica per necessità di gestione, in particolare per approntare le prestazioni di servizio relative al sistema. È ammesso altresì l’acquisto di prestazioni di servizio relative al sistema al di là della zona di regolazione insieme ai gestori di reti di trasporto estere.[^78]
+<sup>6</sup> La società di rete non è autorizzata a svolgere attività nei settori della generazione, della distribuzione o del commercio di energia elettrica né a detenere partecipazioni in imprese che sono commercialmente attive in tali settori. Sono ammessi l’acquisto e la fornitura di energia elettrica per necessità di gestione, in particolare per approntare le prestazioni di servizio relative al sistema. È ammesso altresì l’acquisto di prestazioni di servizio relative al sistema al di là della zona di regolazione insieme ai gestori di reti di trasporto estere.[^86]
 
 <sup>7</sup> La maggioranza dei membri e il presidente del consiglio di amministrazione, nonché i membri della direzione, non possono appartenere a organi di persone giuridiche che esercitano attività nei settori della generazione o del commercio di energia elettrica, né intrattenere rapporti di prestazione di servizi con tali persone giuridiche.
 
@@ -749,19 +823,19 @@ A tal fine, il Consiglio federale verifica in particolare se gli statuti o la lo
 In particolare, la società di rete:
 
 - a. gestisce e sorveglia la rete di trasporto a livello nazionale, strutturata come zona di regolazione. È responsabile della pianificazione e del controllo di tutta la rete di trasporto;
-- b.[^79] è responsabile della gestione del bilancio e garantisce le altre prestazioni di servizio relative al sistema, compreso l’approntamento di energia di regolazione. Se non fornisce direttamente le prestazioni di servizio relative al sistema, le acquista secondo una procedura orientata al mercato, trasparente e non discriminatoria. Per quanto riguarda il consumo essa tiene conto prioritariamente delle offerte in cui l’energia è utilizzata in modo efficiente;
-- c.[^80] affronta le minacce per l’esercizio sicuro della rete di trasporto adottando i necessari provvedimenti (art. 20*a*);
+- b.[^87] è responsabile della gestione del bilancio e garantisce le altre prestazioni di servizio relative al sistema, compreso l’approntamento di energia di regolazione. Se non fornisce direttamente le prestazioni di servizio relative al sistema, le acquista secondo una procedura orientata al mercato, trasparente e non discriminatoria. Per quanto riguarda il consumo essa tiene conto prioritariamente delle offerte in cui l’energia è utilizzata in modo efficiente;
+- c.[^88] affronta le minacce per l’esercizio sicuro della rete di trasporto adottando i necessari provvedimenti (art. 20*a*);
 - d. elabora procedure trasparenti e non discriminatorie per far fronte alle congestioni;
 - e. collabora con i gestori esteri delle reti di trasporto e rappresenta gli interessi della Svizzera nei relativi organismi;
-- f.[^81] partecipa alla pianificazione delle reti di trasporto europee e assicura, tenendo conto dello scenario di riferimento, che la rete di trasporto svizzera sia sufficientemente integrata a livello internazionale;
-- g.[^82] informa l’opinione pubblica sulle motivazioni e sullo stato dei progetti da essa gestiti conformemente al piano pluriennale, illustrandone l’importanza per l’approvvigionamento di energia elettrica in Svizzera;
-- h.[^83] fornisce all’UFE e ai Cantoni le informazioni necessarie alle attività di relazioni pubbliche conformemente all’articolo 9*e*e mette loro a disposizione la relativa documentazione.
+- f.[^89] partecipa alla pianificazione delle reti di trasporto europee e assicura, tenendo conto dello scenario di riferimento, che la rete di trasporto svizzera sia sufficientemente integrata a livello internazionale;
+- g.[^90] informa l’opinione pubblica sulle motivazioni e sullo stato dei progetti da essa gestiti conformemente al piano pluriennale, illustrandone l’importanza per l’approvvigionamento di energia elettrica in Svizzera;
+- h.[^91] fornisce all’UFE e ai Cantoni le informazioni necessarie alle attività di relazioni pubbliche conformemente all’articolo 9*e*e mette loro a disposizione la relativa documentazione.
 
-<sup>3</sup> ...[^84]
+<sup>3</sup> ...[^92]
 
-<sup>4</sup> Per adempiere i propri compiti, nel singolo caso la società di rete può chiedere l’espropriazione alla ElCom. Le disposizioni procedurali della legge federale del 20 giugno 1930[^85] sull’espropriazione non sono applicabili.
+<sup>4</sup> Per adempiere i propri compiti, nel singolo caso la società di rete può chiedere l’espropriazione alla ElCom. Le disposizioni procedurali della legge federale del 20 giugno 1930[^93] sull’espropriazione non sono applicabili.
 
-###### Art. 20a[^86] Provvedimenti in caso di minaccia per l’esercizio sicuro della rete di trasporto
+###### Art. 20a[^94] Provvedimenti in caso di minaccia per l’esercizio sicuro della rete di trasporto
 
 <sup>1</sup> La società nazionale di rete concorda con i gestori delle reti di distribuzione, produttori, consumatori finali e gestori di impianti di stoccaggio allacciati alla rete di trasporto, in modo uniforme, tutti i provvedimenti necessari per prevenire o eliminare una minaccia per l’esercizio sicuro della rete di trasporto.
 
@@ -773,13 +847,13 @@ In particolare, la società di rete:
 
 <sup>5</sup> Per il rimanente, e salvo diversa convenzione conclusa tra la società nazionale di rete e i soggetti di cui al capoverso 1, i costi per la preparazione e l’attuazione dei provvedimenti secondo il presente articolo sono attribuiti ai costi della rete di trasporto e computabili conformemente all’articolo 15. Il Consiglio federale può prevedere eccezioni quanto all’attribuzione dei costi.
 
-###### Art. 20b[^87] Verifica dell’affidabilità
+###### Art. 20b[^95] Verifica dell’affidabilità
 
 <sup>1</sup> Ai fini della valutazione del rischio per la sicurezza, le persone alle quali la società nazionale di rete affida funzioni critiche o estremamente critiche sono sottoposte a una verifica periodica dell’affidabilità.
 
 <sup>2</sup> Il Consiglio federale designa i gruppi di persone soggetti alla verifica. Al riguardo si limita allo stretto necessario.
 
-<sup>3</sup> Il servizio specializzato secondo l’articolo 31 capoverso 2 della legge del 18 dicembre 2020[^88] sulla sicurezza delle informazioni (LSIn) esegue la verifica dell’affidabilità. La procedura è retta per analogia dalle pertinenti disposizioni della LSIn.
+<sup>3</sup> Il servizio specializzato secondo l’articolo 31 capoverso 2 della legge del 18 dicembre 2020[^96] sulla sicurezza delle informazioni (LSIn) esegue la verifica dell’affidabilità. La procedura è retta per analogia dalle pertinenti disposizioni della LSIn.
 
 <sup>4</sup> La società nazionale di rete dispone lo svolgimento della verifica. Il risultato, corredato di una breve motivazione, le è comunicato.
 
@@ -791,7 +865,7 @@ In particolare, la società di rete:
 
 <sup>2</sup> La ElCom non soggiace a istruzioni del Consiglio federale e del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni per quanto riguarda le sue decisioni. È indipendente dalle autorità amministrative. Dispone di una propria segreteria.
 
-<sup>3</sup> ...[^89]
+<sup>3</sup> ...[^97]
 
 <sup>4</sup> La ElCom emana un regolamento sulla propria organizzazione e gestione, il quale deve essere approvato dal Consiglio federale.
 
@@ -806,12 +880,17 @@ In particolare, la società di rete:
 La ElCom svolge in particolare i seguenti compiti, sia in caso di controversia sia d’ufficio:
 
 - a. decide sull’accesso alla rete e sulle condizioni per l’utilizzazione della rete; può autorizzare a titolo precauzionale l’accesso alla rete;
-- [tab] b. a d.[^90] ...
+- b. verifica le tariffe e i corrispettivi per l’utilizzazione della rete, per la fornitura di energia elettrica nel servizio universale nonché le tariffe di misurazione e il corrispettivo per la misurazione secondo l’articolo 17*a* capoversi 2 e 3; sono fatti salvi i tributi e le prestazioni agli enti pubblici; la ElCom può decidere una diminuzione delle tariffe o vietarne un aumento;
+- c. decide sull’approvazione delle rimunerazioni secondo l’articolo 15*b* capoverso 3, sull’approvazione dei contatori di elettricità supplementari secondo l’articolo 17*a*<sup>bis</sup> capoverso 8 e sull’impiego delle entrate secondo l’articolo 17 capoverso 5;
+- d.
+  decide sull’utilizzo della flessibilità al servizio della rete per quanto riguarda:
+  - 1. gli utilizzi garantiti,
+  - 2. l’adeguamento di rimunerazioni abusive;
 - e. ordina, se necessario in relazione ai provvedimenti in caso di minaccia per l’esercizio sicuro della rete di trasporto (art. 20*a*), la conclusione di un accordo tra le parti, di cui fissa il contenuto minimo; decide inoltre in merito all’ammissibilità e ai costi conseguenti dei provvedimenti ordinati e, in caso di mancato rispetto di tali provvedimenti, dei provvedimenti sostitutivi ordinati;
 - f. prende decisioni concernenti la riserva di energia (art. 8*b*), in particolare infligge sanzioni od ordina altri provvedimenti;
-- g verifica i costi e i corrispettivi computati dal gestore della piattaforma secondo l’articolo 17*h* capoverso 1 per la realizzazione e la gestione della piattaforma, nonché l’indipendenza del gestore della piattaforma e il rispetto dell’obbligo di limitare le sue attività ai compiti previsti. [^91]
+- g verifica i costi e i corrispettivi computati dal gestore della piattaforma secondo l’articolo 17*h* capoverso 1 per la realizzazione e la gestione della piattaforma, nonché l’indipendenza del gestore della piattaforma e il rispetto dell’obbligo di limitare le sue attività ai compiti previsti.[^98]
 
-<sup>2bis</sup> La ElCom verifica il piano pluriennale sottoposto dalla società nazionale di rete, in particolare la necessità dei progetti previsti. Entro nove mesi dalla presentazione del piano comunica per scritto alla società nazionale di rete l’esito della verifica.[^92]
+<sup>2bis</sup> La ElCom verifica il piano pluriennale sottoposto dalla società nazionale di rete, in particolare la necessità dei progetti previsti. Entro nove mesi dalla presentazione del piano comunica per scritto alla società nazionale di rete l’esito della verifica.[^99]
 
 <sup>3</sup> La ElCom osserva e sorveglia l’evoluzione dei mercati dell’energia elettrica in vista di assicurare un approvvigionamento sicuro e economicamente accettabile in tutte le regioni del Paese. A tal fine, verifica segnatamente lo stato e la manutenzione della rete di trasporto e accerta se gli investimenti della società nazionale di rete sono equilibrati a livello regionale.
 
@@ -821,7 +900,7 @@ La ElCom svolge in particolare i seguenti compiti, sia in caso di controversia s
 
 <sup>6</sup> La ElCom informa il pubblico sulla propria attività e presenta al Consiglio federale un rapporto d’attività annuale.
 
-###### Art. 22a[^93] Pubblicazione di confronti della qualità e dell’efficienza
+###### Art. 22a[^100] Pubblicazione di confronti della qualità e dell’efficienza
 
 <sup>1</sup> Nel proprio ambito di competenza (art. 22 cpv. 1 e 2) la ElCom effettua confronti tra i gestori delle reti di distribuzione con l’obiettivo di accrescere la trasparenza per i consumatori finali nonché favorire un’adeguata qualità e una maggiore efficienza delle prestazioni. Pubblica in una rappresentazione comparativa i risultati relativi a singoli gestori o gruppi di gestori della rete di distribuzione.
 
@@ -839,13 +918,13 @@ La ElCom effettua confronti in particolare negli ambiti seguenti:
 
 <sup>3</sup> L’UFE valuta i confronti ogni quattro anni in un rapporto. Se l’aumento dell’efficienza nel settore delle reti, con le corrispondenti ripercussioni sui costi di rete, risulta insufficiente, il Consiglio federale sottopone all’Assemblea federale un disegno di legge per l’introduzione di una regolazione tramite incentivi.
 
-###### Art. 23[^94] Tutela giurisdizionale
+###### Art. 23[^101] Tutela giurisdizionale
 
 <sup>1</sup> Contro le decisioni della ElCom è ammesso il ricorso secondo le disposizioni generali della procedura amministrativa federale.
 
 <sup>2</sup> La ElCom è legittimata a ricorrere al Tribunale federale.
 
-# Capitolo 4a:[^95] Progetti pilota
+# Capitolo 4a:[^102] Progetti pilota
 
 ###### Art. 23a
 
@@ -863,27 +942,27 @@ La ElCom effettua confronti in particolare negli ambiti seguenti:
 
 ###### Art. 24
 
-Fatto salvo l’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^96]sull’organizzazione del Governo e dell’Amministrazione,il Consiglio federale può concludere convenzioni internazionali che rientrano nel campo d’applicazione della presente legge.
+Fatto salvo l’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^103]sull’organizzazione del Governo e dell’Amministrazione,il Consiglio federale può concludere convenzioni internazionali che rientrano nel campo d’applicazione della presente legge.
 
 # Capitolo 6: Obbligo d’informare, segreto d’ufficio e di affari, tassa di vigilanza
 
 ###### Art. 25 Obbligo d’informare e assistenza amministrativa
 
-<sup>1</sup> Le imprese del settore dell’energia elettrica e il gestore della piattaforma sono tenuti a fornire alle autorità competenti le informazioni necessarie all’esecuzione e allo sviluppo ulteriore della presente legge e a mettere a loro disposizione i documenti necessari.[^97]
+<sup>1</sup> Le imprese del settore dell’energia elettrica e il gestore della piattaforma sono tenuti a fornire alle autorità competenti le informazioni necessarie all’esecuzione e allo sviluppo ulteriore della presente legge e a mettere a loro disposizione i documenti necessari.[^104]
 
-<sup>2</sup> I servizi amministrativi della Confederazione e dei Cantoni sono tenuti a collaborare agli accertamenti della ElCom e dell’UFE[^98] e a mettere a loro disposizione i documenti necessari.
+<sup>2</sup> I servizi amministrativi della Confederazione e dei Cantoni sono tenuti a collaborare agli accertamenti della ElCom e dell’UFE[^105] e a mettere a loro disposizione i documenti necessari.
 
 ###### Art. 26 Segreto d’ufficio e di affari
 
-<sup>1</sup> Le persone incaricate dell’esecuzione e dello sviluppo ulteriore della presente legge sottostanno al segreto d’ufficio.[^99]
+<sup>1</sup> Le persone incaricate dell’esecuzione e dello sviluppo ulteriore della presente legge sottostanno al segreto d’ufficio.[^106]
 
 <sup>2</sup> Esse non possono rivelare segreti di fabbricazione o di affari.
 
-###### Art. 27 Trattamento dei dati[^100]
+###### Art. 27 Trattamento dei dati[^107]
 
-<sup>1</sup> L’UFE e la ElCom trattano dati personali e dati concernenti persone giuridiche, compresi i dati degni di particolare protezione relativi a procedimenti e sanzioni penali (art. 29), nei limiti degli obiettivi della presente legge.[^101]
+<sup>1</sup> L’UFE e la ElCom trattano dati personali e dati concernenti persone giuridiche, compresi i dati degni di particolare protezione relativi a procedimenti e sanzioni penali (art. 29), nei limiti degli obiettivi della presente legge.[^108]
 
-<sup>1bis</sup> Su richiesta l’UFE e la ElCom si trasmettono reciprocamente i dati che l’altra autorità sarebbe autorizzata a richiedere per adempiere i propri compiti. Sono fatte salve prescrizioni di tenore contrario.[^102]
+<sup>1bis</sup> Su richiesta l’UFE e la ElCom si trasmettono reciprocamente i dati che l’altra autorità sarebbe autorizzata a richiedere per adempiere i propri compiti. Sono fatte salve prescrizioni di tenore contrario.[^109]
 
 <sup>2</sup> Essi possono conservare questi dati su supporto elettronico.
 
@@ -899,20 +978,20 @@ A copertura dei costi necessari inerenti alla collaborazione della ElCom e dell�
 
 È punito con la multa sino a 100 000 franchi chiunque intenzionalmente:
 
-- a.[^103] ...
+- a.[^110] ...
 - b. non separa sotto il profilo contabile e giuridico i settori della rete o lo fa in maniera errata o utilizza informazioni inerenti alla gestione della rete per altri settori d’attività (art. 10 e 33 cpv. 1);
 - c. non disgiunge i settori della rete per quanto concerne il calcolo dei costi o lo fa in maniera errata (art. 11);
 - d. non espone nel conteggio i costi per l’utilizzazione della rete o lo fa in maniera errata o fattura illecitamente costi per il cambiamento di fornitore (art. 12);
 - e. nega illecitamente l’accesso alla rete (art. 13);
-- f.[^104] nega alle autorità competenti le informazioni richieste o fornisce indicazioni non veritiere (art. 25 cpv. 1) oppure viola i corrispondenti obblighi connessi alla riserva di energia nei confronti della società nazionale di rete (art. 8*b* cpv. 4[^105]);
-- f<sup>bis</sup>.[^106] vende l’energia prelevata dalla riserva conseguendo utili o all’estero (art. 8*b* cpv. 6);
+- f.[^111] nega alle autorità competenti le informazioni richieste o fornisce indicazioni non veritiere (art. 25 cpv. 1) oppure viola i corrispondenti obblighi connessi alla riserva di energia nei confronti della società nazionale di rete (art. 8*b* cpv. 4[^112]);
+- f<sup>bis</sup>.[^113] vende l’energia prelevata dalla riserva conseguendo utili o all’estero (art. 8*b* cpv. 6);
 - g. viola una prescrizione d’esecuzione la cui violazione è dichiarata punibile o viola una decisione notificatagli con comminatoria delle pene previste dal presente articolo.
 
-<sup>2bis</sup> Se la multa applicabile non supera i 20 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 della legge federale del 22 marzo 1974[^107] sul diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati all’entità della pena, l’UFE può prescindere da un procedimento contro queste persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).[^108]
+<sup>2bis</sup> Se la multa applicabile non supera i 20 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 della legge federale del 22 marzo 1974[^114] sul diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati all’entità della pena, l’UFE può prescindere da un procedimento contro queste persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).[^115]
 
 <sup>2</sup> In caso di infrazione colposa, la pena è della multa fino a 20 000 franchi.
 
-<sup>3</sup> L’UFE persegue e giudica le infrazioni secondo la legge federale del 22 marzo 1974[^109] sul diritto penale amministrativo.
+<sup>3</sup> L’UFE persegue e giudica le infrazioni secondo la legge federale del 22 marzo 1974[^116] sul diritto penale amministrativo.
 
 # Capitolo 8: Disposizioni finali
 
@@ -920,7 +999,7 @@ A copertura dei costi necessari inerenti alla collaborazione della ElCom e dell�
 
 <sup>1</sup> I Cantoni eseguono gli articoli 5 capoversi 1–4 e 14 capoverso 4, primo periodo.
 
-<sup>1bis</sup> Il DATEC esegue l’articolo 23*a*.[^110]
+<sup>1bis</sup> Il DATEC esegue l’articolo 23*a*.[^117]
 
 <sup>2</sup> Il Consiglio federale emana le necessarie disposizioni esecutive.
 
@@ -946,23 +1025,23 @@ Durante due anni a decorrere dall’entrata in vigore della presente legge, le e
 
 <sup>4</sup> Al più tardi cinque anni dopo l’entrata in vigore della presente legge, le imprese d’approvvigionamento elettrico trasferiscono alla società nazionale di rete la rete di trasporto a livello nazionale. In compenso vengono loro attribuite azioni della società di rete ed eventualmente altri diritti. Le diminuzioni di valore superiori sono compensate dalla società nazionale di rete.
 
-<sup>5</sup> Se le imprese d’approvvigionamento elettrico non adempiono il loro obbligo secondo il capoverso 4, la ElCom emana, su richiesta della società nazionale di rete o d’ufficio, le decisioni necessarie. Le disposizioni procedurali della legge federale del 20 giugno 1930[^111] sull’espropriazione non sono applicabili.
+<sup>5</sup> Se le imprese d’approvvigionamento elettrico non adempiono il loro obbligo secondo il capoverso 4, la ElCom emana, su richiesta della società nazionale di rete o d’ufficio, le decisioni necessarie. Le disposizioni procedurali della legge federale del 20 giugno 1930[^118] sull’espropriazione non sono applicabili.
 
 <sup>6</sup> Le ristrutturazioni necessarie secondo i capoversi 1 e 4 sono esenti da qualsiasi imposta diretta e indiretta federale, cantonale e comunale.
 
-###### Art. 33a[^112] Disposizione transitoria della modifica del 12 dicembre 2014
+###### Art. 33a[^119] Disposizione transitoria della modifica del 12 dicembre 2014
 
 L’imputazione dei costi per l’energia di compensazione effettuata secondo il diritto anteriore mantiene la sua validità.
 
-###### Art. 33b[^113] Disposizione transitoria della modifica del 17 marzo 2017
+###### Art. 33b[^120] Disposizione transitoria della modifica del 17 marzo 2017
 
-<sup>1</sup> Le domande volte a ottenere una priorità nella rete di trasporto transfrontaliera per forniture di cui all’articolo 13 capoverso 3 presentate secondo il previgente articolo 17 capoverso 2[^114] e pendenti al momento dell’entrata in vigore della modifica del 17 marzo 2017 sono valutate secondo il diritto anteriore.
+<sup>1</sup> Le domande volte a ottenere una priorità nella rete di trasporto transfrontaliera per forniture di cui all’articolo 13 capoverso 3 presentate secondo il previgente articolo 17 capoverso 2[^121] e pendenti al momento dell’entrata in vigore della modifica del 17 marzo 2017 sono valutate secondo il diritto anteriore.
 
 <sup>2</sup> I ricorsi contro le decisioni relative alle domande di cui al capoverso 1 sono parimenti valutati secondo il diritto anteriore.
 
 <sup>3</sup> Le priorità nella rete di trasporto transfrontaliera per forniture di cui all’articolo 13 capoverso 3 che sono state concesse o saranno ancora concesse secondo il previgente articolo 17 capoverso 2 sono valide per dodici mesi al massimo dall’entrata in vigore della modifica del 17 marzo 2017.
 
-###### Art. 33c[^115] Disposizione transitoria della modifica del 29 settembre 2023
+###### Art. 33c[^122] Disposizione transitoria della modifica del 29 settembre 2023
 
 <sup>1</sup> Le nuove prescrizioni riguardanti il servizio universale conformemente all’articolo 6 si applicano la prima volta all’anno di tariffa successivo all’entrata in vigore della modifica del 29 settembre 2023 della presente legge. Il Consiglio federale può prevedere per singole prescrizioni un periodo di transizione più lungo se necessario per permettere ai gestori delle reti di distribuzione di procedere agli adeguamenti necessari.
 
@@ -974,11 +1053,11 @@ L’imputazione dei costi per l’energia di compensazione effettuata secondo il
 
 <sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.[^116]
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.[^123]
 
-<sup>3</sup> *...*[^117]
+<sup>3</sup> *...*[^124]
 
-Data dell’entrata in vigore:[^118] 1° gennaio 2008<br>Art. 21 e 22: 15 luglio 2007<br>N. 2 dell’all. (art. 8 cpv. 1, frase introduttiva e 3): 1° aprile 2008<br>N. 2 dell’all. (art. 7*a* cpv. 2 e 3): 1° maggio 2008<br>Art. 13 cpv. 1 e 2; n. 2 dell’all. (rimanenti disposizioni): 1° gennaio 2009
+Data dell’entrata in vigore:[^125] 1° gennaio 2008<br>Art. 21 e 22: 15 luglio 2007<br>N. 2 dell’all. (art. 8 cpv. 1, frase introduttiva e 3): 1° aprile 2008<br>N. 2 dell’all. (art. 7*a* cpv. 2 e 3): 1° maggio 2008<br>Art. 13 cpv. 1 e 2; n. 2 dell’all. (rimanenti disposizioni): 1° gennaio 2009
 
 Allegato 1
 
@@ -988,7 +1067,7 @@ Allegato 1
 
 Le leggi qui appresso sono modificate come segue:
 
-…[^119]
+…[^126]
 
 Allegato 2
 
@@ -1060,120 +1139,127 @@ Nuovo bacino di accumulazione di Trift, nuova captazione Steingletscher, nuova c
 
 [^1]: RS 101
 [^2]: FF 2005 1447
-[^3]: Introdotto dalla cifra I n. 2 della LF del 23 dic. 2011, in vigore dal 1° lug. 2012 (RU 2012 3229; FF 2011 2641, 3551).
-[^4]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395, 3405).
+[^3]: Introdotto dalla cifra I n. 2 della LF del 23 dic. 2011, in vigore dal 1° lug. 2012 (RU 2012 3229; FF 2011 2641 3551).
+[^4]: Nuovo testo giusta la cifra I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395 3405).
 [^5]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
 [^6]: Introdotta dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
 [^7]: RS 730.0
 [^8]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^9]: Introdotta dalla cifra I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395, 3405).
-[^10]: Introdotta dalla cifra I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395, 3405).
-[^11]: Nuovo testo giusta la cifra I n. 2 della LF del 23 dic. 2011, in vigore dal 1° lug. 2012 (RU 2012 3229; FF 2011 2641, 3551).
-[^12]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^13]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^14]: Nuovo testo giusta l’all. cifra II 9 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^15]: Nuovo testo del secondo e terzo per. giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^16]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^17]: RS 730.0
-[^18]: Introdotto dalla cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche (RU 2019 1349; FF 2016 3393). Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^19]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^20]: Introdotto dall’all. cifra II n. 9 della LF del 30 set. 2016 sull’energia (RU 2017 6839; FF 2013 6489). Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^21]: Non entrato in vigore.
-[^22]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^23]: Abrogato dal cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, con effetto dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
-[^24]: Nuovo testo giusta la cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
-[^25]: Introdotto dalla cifra II n. 4 della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° lug. 2024 (RU 2024 257; FF 2023 84).
-[^26]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^9]: Introdotta dalla cifra I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395 3405).
+[^10]: Introdotta dalla cifra I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395 3405).
+[^11]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^12]: Nuovo testo giusta la cifra I n. 2 della LF del 23 dic. 2011, in vigore dal 1° lug. 2012 (RU 2012 3229; FF 2011 2641 3551).
+[^13]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^14]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^15]: Nuovo testo giusta l’all. cifra II 9 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^16]: Nuovo testo del secondo e terzo per. giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^17]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^18]: RS 730.0
+[^19]: Introdotto dalla cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche (RU 2019 1349; FF 2016 3393). Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^20]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^21]: Introdotto dall’all. cifra II n. 9 della LF del 30 set. 2016 sull’energia (RU 2017 6839; FF 2013 6489). Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^22]: Non entrato in vigore.
+[^23]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^24]: Abrogato dal cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, con effetto dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
+[^25]: Nuovo testo giusta la cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
+[^26]: Introdotto dalla cifra II n. 4 della LF del 29 set. 2023 (Introduzione dell’obbligo di segnalare ciberattacchi a infrastrutture critiche), in vigore dal 1° lug. 2024 (RU 2024 257; FF 2023 84).
 [^27]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
 [^28]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^29]: RS 700
-[^30]: RS 730.0
-[^31]: RS 451
-[^32]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^33]: RS 730.0
-[^34]: Introdotta dalla cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019, art. 9d in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
-[^35]: Oroginario art. 9a.
-[^36]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^29]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^30]: RS 700
+[^31]: RS 730.0
+[^32]: RS 451
+[^33]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^34]: RS 730.0
+[^35]: Introdotta dalla cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019, art. 9d in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
+[^36]: Oroginario art. 9a.
 [^37]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^38]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025, il cpv. 1 lett. c e 2 lett. c dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
-[^39]: RS 730.0
-[^40]: Introdotta dalla cifra I della L del 20 dic. 2024 (Aiuti transitori urgenti in favore dei produttori di importanza strategica di ferro, acciaio e alluminio), in vigore dal 1° gen. 2025 al al 31 dic. 2028 (RU 2024 787; FF 2024 710).
-[^41]: Abrogato dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, con effetto dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^42]: Nuovo testo giusta l’all. cifra II n. 9 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^43]: Abrogata dalla cifra I della LF del 12 dic. 2014, con effetto dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395 3405).
-[^44]: Nuovo testo giusta l’all. cifra II n. 9 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^45]: Introdotto dalla cifra I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395 3405).
-[^46]: Introdotto dalla cifra I della L del 20 dic. 2024 (Aiuti transitori urgenti in favore dei produttori di importanza strategica di ferro, acciaio e alluminio), in vigore dal 1° gen. 2025 al al 31 dic. 2028 (RU 2024 787; FF 2024 710).
-[^47]: RS 814.310
-[^48]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025, i cpv. 4, 5 lett. a e 6 dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
-[^49]: Nuovo testo giusta la cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^50]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^51]: Nuovo testo giusta la cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^52]: RS 734.0
-[^53]: Introdotto dalla cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^54]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^55]: RS 531
-[^56]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^57]: Originario art. 15a. Introdotto dalla cifra I della LF del 12 dic. 2014 (RU 2015 1309; FF 2014 3395 3405).
-[^58]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^59]: Originario art. 15a cpv. 2.
-[^60]: Originario art. 15a cpv. 3.
-[^61]: Nuovo testo giusta la cifra I della LF del 17 mar. 2017, in vigore dal 1° ott. 2017 (RU 2017 4999; FF 2016 7427 7449).
-[^62]: Nuovo testo giusta la cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^63]: Introdotta dall’all. cifra II n. 9 della LF del 30 set. 2016 sull’energia (RU 2017 6839; FF 2013 6489). Nuovo testo giusta la cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^64]: In vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
-[^65]: Introdotto dall’all. cifra II n. 9 della LF del 30 set. 2016 sull’energia (RU 2017 6839; FF 2013 6489). Nuovo testo giusta la cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^66]: Introdotto dall’all. cifra II n. 9 della LF del 30 set. 2016 sull’energia (RU 2017 6839; FF 2013 6489). Nuovo testo giusta la cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^67]: RS 235.1
-[^68]: Nuovo testo giusta l’all. 1 la cifra II n. 59 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^69]: In vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
-[^70]: Introdotta dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^71]: RS 730.0
-[^72]: Introdotta dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^73]: RS 235.1
-[^74]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^75]: Nuovo testo giusta la cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^76]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^77]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^78]: Terzo per. Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^79]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^80]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^81]: Introdotta dalla cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
-[^82]: Introdotta dalla cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
-[^83]: Introdotta dalla cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^84]: Abrogato dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, con effetto dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^85]: RS 711
-[^86]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^87]: Originario art. 20a. Introdotto dall’all. cifra II n. 9 della LF del 30 set. 2016 sull’energia (RU 2017 6839; FF 2013 6489). Nuovo testo giusta l’all. 1 n. 15 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2022 232; 2023 650; FF 2017 2563).
-[^88]: RS 128
-[^89]: Abrogato dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, con effetto dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^90]: Fino al 31 dic. 2025, si applica la versione previgente delle lett. b e c (RU 2007 3425): 2 La ElCom è competente in particolare per: b. verificare d’ufficio i tariffari e i corrispettivi per l’utilizzazione della rete, nonché le tariffe dell’energia elettrica. Sono fatti salvi i tributi e le prestazioni agli enti pubblici. Essa può decidere una diminuzione o vietare un aumento; c. decidere dell’impiego delle entrate secondo l’articolo 17 capoverso 5.
-[^91]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025, le lett. b. a d. il 1° gen. 2026 (RU 2024 679, 789; FF 2021 1666).
-[^92]: Introdotto dalla cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
-[^93]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^94]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^95]: Introdotto dalla cifra III della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
-[^96]: RS 172.010
-[^97]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^98]: Nuova espr. giusta il cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
-[^99]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^100]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^101]: Nuovo testo giusta l’all. 1 la cifra II n. 59 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^102]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^103]: Abrogata dalla cifra I 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, con effetto dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^38]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^39]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^40]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025, il cpv. 1 lett. c e 2 lett. c dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^41]: RS 730.0
+[^42]: Introdotta dalla cifra I della L del 20 dic. 2024 (Aiuti transitori urgenti in favore dei produttori di importanza strategica di ferro, acciaio e alluminio), in vigore dal 1° gen. 2025 al al 31 dic. 2028 (RU 2024 787; FF 2024 710).
+[^43]: Abrogato dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, con effetto dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^44]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^45]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^46]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^47]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^48]: Nuovo testo giusta l’all. cifra II n. 9 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^49]: Abrogata dalla cifra I della LF del 12 dic. 2014, con effetto dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395 3405).
+[^50]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^51]: Introdotto dalla cifra I della LF del 12 dic. 2014 (RU 2015 1309; FF 2014 3395 3405). Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^52]: Introdotto dalla cifra I della L del 20 dic. 2024 (Aiuti transitori urgenti in favore dei produttori di importanza strategica di ferro, acciaio e alluminio), in vigore dal 1° gen. 2025 al al 31 dic. 2028 (RU 2024 787; FF 2024 710).
+[^53]: RS 814.310
+[^54]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025, i cpv. 4, 5 lett. a e 6 dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^55]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^56]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^57]: Introdotta dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^58]: Nuovo testo giusta la cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+[^59]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^60]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^61]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^62]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^63]: Introdotto dalla cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche (RU 2019 1349; FF 2016 3393). Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^64]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^65]: RS 531
+[^66]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^67]: Originario art. 15a. Introdotto dalla cifra I della LF del 12 dic. 2014 (RU 2015 1309; FF 2014 3395 3405).
+[^68]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^69]: Originario art. 15a cpv. 2.
+[^70]: Originario art. 15a cpv. 3.
+[^71]: Nuovo testo giusta la cifra I della LF del 17 mar. 2017, in vigore dal 1° ott. 2017 (RU 2017 4999; FF 2016 7427 7449).
+[^72]: Nuovo testo giusta la cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+[^73]: Introdotta dall’all. cifra II n. 9 della LF del 30 set. 2016 sull’energia (RU 2017 6839; FF 2013 6489). Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^74]: Introdotta dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^75]: Introdotta dall’all. cifra II n. 9 della LF del 30 set. 2016 sull’energia (RU 2017 6839; FF 2013 6489). Nuovo testo giusta la cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche (RU 2019 1349; FF 2016 3393).
+[^76]: Introdotta dall’all. cifra II n. 9 della LF del 30 set. 2016 sull’energia (RU 2017 6839; FF 2013 6489). Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^77]: Introdotta dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; FF 2021 1666).
+[^78]: Introdotta dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^79]: RS 730.0
+[^80]: Introdotta dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^81]: RS 235.1
+[^82]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^83]: Nuovo testo giusta la cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+[^84]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^85]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^86]: Terzo per. Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^87]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^88]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^89]: Introdotta dalla cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
+[^90]: Introdotta dalla cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
+[^91]: Introdotta dalla cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+[^92]: Abrogato dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, con effetto dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^93]: RS 711
+[^94]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^95]: Originario art. 20a. Introdotto dall’all. cifra II n. 9 della LF del 30 set. 2016 sull’energia (RU 2017 6839; FF 2013 6489). Nuovo testo giusta l’all. 1 n. 15 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2022 232; 2023 650; FF 2017 2563).
+[^96]: RS 128
+[^97]: Abrogato dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, con effetto dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^98]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025, le lett. da b. a d. 1°gen. 2026 (RU 2024 679; FF 2021 1666).
+[^99]: Introdotto dalla cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
+[^100]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^101]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^102]: Introdotto dalla cifra III della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 729; FF 2021 1314, 1316).
+[^103]: RS 172.010
 [^104]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^105]: Correzione della Commissione di redazione dell’AF del 15 novembre 2023.
-[^106]: Introdotta dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^107]: RS 313.0
-[^108]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^109]: RS 313.0
-[^110]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^111]: RS 711
-[^112]: Introdotto dalla cifra I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395, 3405).
-[^113]: Introdotto dalla cifra I della LF del 17 mar. 2017, in vigore dal 1° ott. 2017 (RU 2017 4999; FF 2016 7427, 7449).
-[^114]: RU 2007 3425
+[^105]: Nuova espr. giusta il cifra I n. 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
+[^106]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^107]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^108]: Nuovo testo giusta l’all. 1 la cifra II n. 59 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^109]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^110]: Abrogata dalla cifra I 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, con effetto dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^111]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^112]: Correzione della Commissione di redazione dell’AF del 15 novembre 2023.
+[^113]: Introdotta dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^114]: RS 313.0
 [^115]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^116]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^117]: Abrogato dal cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, con effetto dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
-[^118]: DCF del 27 giu 2007, O del 28 nov. 2007 (RU 2007 6827, 2008 45) e del 14 mar. 2008 (RU 2008 775).
-[^119]: Le mod. possono essere consultate alla RU 2007 3425.
+[^116]: RS 313.0
+[^117]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^118]: RS 711
+[^119]: Introdotto dalla cifra I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395 3405).
+[^120]: Introdotto dalla cifra I della LF del 17 mar. 2017, in vigore dal 1° ott. 2017 (RU 2017 4999; FF 2016 7427 7449).
+[^121]: RU 2007 3425
+[^122]: Introdotto dalla cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^123]: Nuovo testo giusta la cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^124]: Abrogato dal cifra I n. 2 della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, con effetto dal 1° gen. 2025 (RU 2024 679; FF 2021 1666).
+[^125]: DCF del 27 giu 2007, O del 28 nov. 2007 (RU 2007 6827, 2008 45) e del 14 mar. 2008 (RU 2008 775).
+[^126]: Le mod. possono essere consultate alla RU 2007 3425.

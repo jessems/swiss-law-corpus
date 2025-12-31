@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Loi du 23 mars 2007 sur l'approvisionnement en électricité (LApEl)"
 short: "LApEl"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-418-20250101-fr-xml-10.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-418-20260101-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi <br>sur l’approvisionnement en électricité
 
 (LApEl)
 
-du 23 mars 2007 (État le 1<sup>er</sup> janvier 2025)
+du 23 mars 2007 (État le 1<sup>er</sup> janvier 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -277,7 +277,7 @@ Les principes suivants s’appliquent aux installations solaires et éoliennes d
 
 <sup>1</sup> Chaque gestionnaire de réseau fixe les principes qui sont appliqués à la planification du réseau.
 
-<sup>2</sup> Lorsqu’il fixe ces principes, il doit notamment tenir compte du fait que, en règle générale, une extension de réseau ne pourra être prévue que si une optimisation ou un renforcement ne suffisent pas à garantir un réseau sûr, performant et efficace pendant toute la durée de l’horizon de planification.
+<sup>2</sup> Lorsqu’il fixe ces principes, le gestionnaire de réseau tient notamment compte du fait que, en règle générale, une extension de réseau ne peut être prévue que si une optimisation, y compris le recours à la flexibilité, ou un renforcement ne suffisent pas à garantir un réseau sûr, performant et efficace pendant toute la durée de l’horizon de planification.[^36]
 
 <sup>3</sup> L’ElCom peut définir les exigences minimales à respecter.
 
@@ -291,7 +291,7 @@ Les principes suivants s’appliquent aux installations solaires et éoliennes d
 
 ###### Art. 9d Plans pluriannuels
 
-<sup>1</sup> Sur la base du scénario-cadre et en fonction des besoins supplémentaires pour leur zone de desserte, les gestionnaires du réseau établissent, pour leurs réseaux d’une tension nominale supérieure à 36 kV, un plan de développement du réseau portant sur la période du scénario-cadre (plan pluriannuel). La société nationale du réseau de transport soumet son plan pluriannuel à l’examen de l’ElCom dans les douze mois qui suivent l’approbation du dernier scénario-cadre par le Conseil fédéral.[^36]
+<sup>1</sup> Sur la base du scénario-cadre et en fonction des besoins supplémentaires pour leur zone de desserte, les gestionnaires du réseau établissent, pour leurs réseaux d’une tension nominale supérieure à 36 kV, un plan de développement du réseau portant sur la période du scénario-cadre (plan pluriannuel). La société nationale du réseau de transport soumet son plan pluriannuel à l’examen de l’ElCom dans les douze mois qui suivent l’approbation du dernier scénario-cadre par le Conseil fédéral.[^37]
 
 <sup>2</sup>
 
@@ -334,7 +334,7 @@ La société nationale du réseau de transport publie son plan pluriannuel tel q
 
 <sup>2</sup> Le Conseil fédéral peut fixer des exigences minimales dans le but d’uniformiser l’établissement des comptes et la comptabilité analytique.
 
-###### Art. 12[^37] Information et facturation
+###### Art. 12[^38] Information et facturation
 
 <sup>1</sup>
 
@@ -342,7 +342,7 @@ Les gestionnaires de réseau rendent facilement accessibles les informations né
 
 - a. les tarifs d’utilisation du réseau;
 - b. les tarifs de l’électricité;
-- c. …
+- c. les tarifs de mesure;
 - d. le montant annuel de la rémunération pour l’utilisation du réseau;
 - e. les exigences techniques et d’exploitation minimales pour le raccordement au réseau;
 - f. les bases de calcul des éventuelles contributions aux coûts de réseau;
@@ -354,12 +354,12 @@ Les factures adressées aux consommateurs finaux doivent être transparentes et 
 
 - a. le montant facturé pour l’électricité;
 - b. la rémunération pour l’utilisation du réseau;
-- c. …
+- c. le montant facturé pour le mesurage;
 - d. les redevances et les prestations fournies à des collectivités publiques;
-- e. le supplément perçu sur le réseau visé à l’art. 35 LEne[^38];
+- e. le supplément perçu sur le réseau visé à l’art. 35 LEne[^39];
 - f. les coûts liés à la réserve d’énergie selon l’art. 8*b*;
 - g. les coûts des renforcements de réseau et de raccordement visés à l’art. 15*b*;
-- h.[^39] les coûts liés aux mesures de soutien selon l’art. 14<sup>bis</sup>.
+- h.[^40] les coûts liés aux mesures de soutien selon l’art. 14<sup>bis</sup>.
 
 <sup>3</sup> En cas de changement de fournisseur dans le délai de résiliation prévu par le contrat, les gestionnaires de réseau ne peuvent pas facturer de coûts de transfert
 
@@ -378,31 +378,31 @@ L’accès au réseau peut être refusé, motivation écrite à l’appui, dans 
 - c. que l’État étranger ne respecte pas la clause de réciprocité en cas d’utilisation transfrontalière du réseau, ou
 - d. qu’il existe une exception au sens de l’art. 17, al. 6.
 
-<sup>3</sup> …[^40]
+<sup>3</sup> …[^41]
 
-###### Art. 14 Rémunération pour l’utilisation du réseau
+###### Art. 14 Rémunération pour l’utilisation du réseau et tarifs d’utilisation du réseau[^42]
 
-<sup>1</sup> La rémunération pour l’utilisation du réseau ne doit pas dépasser la somme des coûts imputables et des redevances et prestations fournies à des collectivités publiques.
+<sup>1</sup> La rémunération pour l’utilisation du réseau ne doit pas dépasser la somme des coûts imputables et des redevances et prestations fournies à des collectivités publiques. Les différences de couverture doivent être compensées dans les meilleurs délais.[^43]
 
 <sup>2</sup> La rémunération pour l’utilisation du réseau doit être versée par les consommateurs finaux par point de prélèvement.
 
 <sup>3</sup>
 
-Les tarifs d’utilisation du réseau doivent:
+Elle est perçue sur la base des tarifs d’utilisation du réseau. Ces derniers sont fixés pour une année par les gestionnaires de réseau et doivent:[^44]
 
-- a. présenter des structures simples et refléter les coûts occasionnés par les consommateurs finaux;
+- a.[^45] présenter des structures compréhensibles et refléter les coûts occasionnés par les consommateurs finaux;
 - b. être fixés indépendamment de la distance entre le point d’injection et le point de prélèvement;
-- c.[^41] se baser sur le profil de soutirage et être uniformes par niveau de tension et par catégorie de clients pour le réseau d’un même gestionnaire;
-- d.[^42] …
-- e.[^43] tenir compte d’une infrastructure de réseau et d’une utilisation de l’électricité efficaces.
+- c.[^46] se baser sur le profil de soutirage et être uniformes par niveau de tension et par catégorie de clients pour le réseau d’un même gestionnaire;
+- d.[^47] …
+- e.[^48] tenir compte d’une infrastructure de réseau et d’une utilisation de l’électricité efficaces et créer des incitations pour une exploitation du réseau stable et sûre.
 
-<sup>3bis</sup> La rémunération pour l’utilisation du réseau ne peut pas inclure les coûts facturés individuellement par les gestionnaires de réseau.[^44]
+<sup>3bis</sup> Les tarifs d’utilisation du réseau ne peuvent pas inclure les coûts facturés individuellement par les gestionnaires de réseau.[^49]
 
 <sup>4</sup> Les cantons prennent des mesures propres à réduire les différences disproportionnées entre les tarifs d’utilisation du réseau pratiqués sur leur territoire. Si ces mesures ne suffisent pas, le Conseil fédéral en prend d’autres. Il peut en particulier prévoir l’institution d’un fonds de compensation auquel tous les gestionnaires de réseau sont tenus de participer. L’efficacité de l’exploitation du réseau ne doit pas être compromise. Si des gestionnaires de réseau fusionnent, un délai transitoire de cinq ans est prévu pour adapter les tarifs.
 
 <sup>5</sup> Les prestations découlant des concessions hydrauliques en vigueur, notamment la fourniture d’énergie, ne sont pas touchées par les dispositions sur la rémunération pour l’utilisation du réseau.
 
-###### Art. 14<sup>bis</sup>[^45] Aides transitoires pour les producteurs de fer, d’acier et d’aluminium d’importance stratégique
+###### Art. 14<sup>bis</sup>[^50] Aides transitoires pour les producteurs de fer, d’acier et d’aluminium d’importance stratégique
 
 <sup>1</sup>
 
@@ -419,7 +419,7 @@ Pour une entreprise produisant ou traitant, au moins depuis 2023, au minimum 20 
 La réduction est octroyée aux conditions suivantes:
 
 - a. maintien du site de production attesté par un plan d’exploitation;
-- b. élaboration d’une feuille de route zéro net conformément à l’art. 5, al. 2, de la loi fédérale du 30 septembre 2022 sur les objectifs en matière de protection du climat, sur l’innovation et sur le renforcement de la sécurité énergétique[^46];
+- b. élaboration d’une feuille de route zéro net conformément à l’art. 5, al. 2, de la loi fédérale du 30 septembre 2022 sur les objectifs en matière de protection du climat, sur l’innovation et sur le renforcement de la sécurité énergétique[^51];
 - c. renonciation à la faculté de décider de verser et à verser des dividendes et des tantièmes pour les années 2025 à 2028;
 - d. renonciation à la faculté de décider de verser et à verser des rétributions spéciales et des rémunérations variables à des membres de la direction ou du conseil d’administration pour les années 2025 à 2028;
 - e. renonciation à d’autres sorties de trésorerie, telles que l’octroi ou le remboursement de prêts aux propriétaires ou à des personnes proches de l’entreprise pour les années 2025 à 2028;
@@ -451,7 +451,7 @@ Le Conseil fédéral peut fixer d’autres critères. Il règle les modalités, 
 
 <sup>9</sup> La rémunération pour l’utilisation du réseau non perçue en raison de la réduction est considérée comme des coûts imputables du réseau de transport. Le Conseil fédéral règle les modalités.
 
-###### Art. 14a[^47] Stockage, réseau de courant de traction et autres cas particuliers pour la rémunération de l’utilisation du réseau et la consommation finale
+###### Art. 14a[^52] Stockage, réseau de courant de traction et autres cas particuliers pour la rémunération de l’utilisation du réseau et la consommation finale
 
 <sup>1</sup>
 
@@ -473,44 +473,51 @@ Par analogie avec l’al 1, aucune rémunération n’est due pour l’utilisati
 - b. pour faire fonctionner les pompes des centrales de pompage-turbinage et que la quantité d’électricité ainsi produite est à nouveau injectée dans le réseau à 50 Hz, ou
 - c. pour des raisons d’efficacité, du réseau 50 Hz au lieu de la centrale de pompage-turbinage elle-même, à condition que cela permette d’éviter un pompage et un turbinage simultanés dans cette centrale.
 
-<sup>4</sup> …
+<sup>4</sup>
+
+Dans les cas suivants, les gestionnaires de réseau remboursent, sur demande et au maximum au tarif déterminant au moment du soutirage, la rémunération pour l’utilisation du réseau aux exploitants des installations concernées:
+
+- a. pour les installations de stockage avec consommation finale: un remboursement correspondant à la quantité d’électricité qui est réinjectée après soutirage du réseau et stockage;
+- b. pour les installations transformant l’électricité en hydrogène, gaz ou carburants synthétiques: un remboursement correspondant à la quantité d’électricité réinjectée dans le réseau après reconversion en courant;
+- c. pour les installations transformant l’électricité en hydrogène, gaz, combustibles ou carburants synthétiques: un remboursement correspondant à la quantité d’électricité soutirée du réseau pour la transformer en ces substrats chimiques qui peuvent être stockés; ce droit est limité aux installations pilotes et de démonstration exploitées avec de l’électricité provenant d’énergies renouvelables, dont la puissance totale ne dépasse pas 200 MW.
 
 <sup>5</sup>
 
 Le Conseil fédéral peut:
 
-- a. …
+- a. mettre à la charge des exploitants des installations les coûts des mesures nécessaires pour faire la preuve des quantités d’électricité visées à l’al. 4;
 - b. régler d’autres modalités de l’interaction entre les réseaux à 50 Hz et à 16,7 Hz.
 
-<sup>6</sup> …
+<sup>6</sup> Il arrête en outre la réglementation nécessaire concernant le remboursement aux installations pilotes et de démonstration (al. 4, let. c) et en limite la durée de manière que seules soient concernées les installations qui profitent déjà du remboursement au 31 décembre 2034.
 
 ###### Art. 15 Coûts de réseau imputables
 
-<sup>1</sup> Les coûts de réseau imputables englobent les coûts d’exploitation et les coûts de capital d’un réseau sûr, performant et efficace ainsi que, à titre exceptionnel, les coûts de mesures novatrices pour des réseaux intelligents dans la mesure où ils présentent les fonctionnalités déterminées par le Conseil fédéral. Ils comprennent un bénéfice d’exploitation approprié.[^48]
+<sup>1</sup> On entend par coûts de réseau imputables les coûts d’exploitation et les coûts de capital d’un réseau sûr, performant et efficace.[^53]
 
 <sup>2</sup>
 
 On entend par coûts d’exploitation les coûts des prestations directement liées à l’exploitation des réseaux. En font notamment partie:
 
-- a.[^49] les coûts des services-système et les coûts liés à la réserve d’énergie;
+- a.[^54] les coûts des services-système et les coûts liés à la réserve d’énergie;
 - b. les coûts de l’entretien des réseaux;
-- c. les indemnités accordées pour l’octroi de droits et de servitudes en lien avec l’exploitation du réseau.[^50]
+- c. les indemnités accordées pour l’octroi de droits et de servitudes en lien avec l’exploitation du réseau;
+- d.[^55] les coûts d’utilisation de la flexibilité.[^56]
 
 <sup>3</sup>
 
 Les coûts de capital doivent être déterminés sur la base des coûts initiaux d’achat ou de construction des installations existantes. Sont seuls imputables en tant que coûts de capital:
 
 - a. les amortissements comptables;
-- b. les intérêts calculés sur les valeurs patrimoniales nécessaires à l’exploitation des réseaux.
+- b.[^57] les intérêts calculés sur les valeurs patrimoniales nécessaires à l’exploitation des réseaux, y compris un bénéfice d’exploitation approprié.
 
 <sup>3bis</sup>
 
-Le Conseil fédéral définit les conditions et l’étendue de l’imputablité ainsi que l’attribution aux coûts d’exploitation et de capital pour:
+Le Conseil fédéral règle le traitement des différences de couverture résultant de périodes tarifaires antérieures, en particulier si elles portent intérêt et, le cas échéant, à combien celui-ci se monte, et les délais applicables à leur compensation. Il règle également les conditions et l’étendue de l’imputabilité ainsi que l’attribution des coûts suivants aux coûts d’exploitation et de capital:[^58]
 
-- a. les coûts des systèmes de mesure, de commande et de réglage intelligents, y compris certains coûts de sensibilisation dans le domaine de la réduction de la consommation;
-- b. les coûts des mesures d’information nécessaires et spécifiques au projet prises par le gestionnaire de réseau dans le cas des projets soumis à approbation selon l’art. 16 de la loi du 24 juin 1902 sur les installations électriques[^51];
+- a.[^59] les coûts des systèmes de commande et de réglage intelligents;
+- b. les coûts des mesures d’information nécessaires et spécifiques au projet prises par le gestionnaire de réseau dans le cas des projets soumis à approbation selon l’art. 16 de la loi du 24 juin 1902 sur les installations électriques[^60];
 - c. les émoluments versés par le gestionnaire de réseau en vertu de l’art. 3*a*, al. 2, de la loi sur les installations électriques;
-- d. les coûts des mesures novatrices selon l’al. 1.[^52]
+- d.[^61] les coûts des mesures innovantes concernant les réseaux intelligents dotés de fonctions spécifiques; ces coûts ne sont qu’exceptionnellement imputables.[^62]
 
 <sup>4</sup>
 
@@ -519,20 +526,20 @@ Le Conseil fédéral fixe:
 - a. les bases de calcul des coûts d’exploitation et de capital;
 - b. les principes régissant la répercussion des coûts ainsi que des redevances et des prestations fournies à des collectivités publiques de manière uniforme et conforme au principe de l’origine des coûts, en tenant compte de l’injection d’électricité à des niveaux de tension inférieurs.
 
-###### Art. 15a[^53] Coûts spécifiques du réseau de transport liés à la sécurité d’approvisionnement
+###### Art. 15a[^63] Coûts spécifiques du réseau de transport liés à la sécurité d’approvisionnement
 
 <sup>1</sup>
 
 Sont également imputables les coûts suivants relevant de l’exploitation du réseau de transport, dans la mesure où ils ne peuvent pas être couverts par d’autres instruments de financement:
 
 - a. les coûts encourus par l’entité désignée pour la saisie et la transmission des données sur les lacs d’accumulation (art. 8*c*);
-- b. les coûts directement occasionnés aux gestionnaires de réseau, aux producteurs et aux gestionnaires d’installations de stockage par des mesures nécessaires au maintien de l’approvisionnement en électricité en application de la loi du 17 juin 2016 sur l’approvisionnement du pays[^54].
+- b. les coûts directement occasionnés aux gestionnaires de réseau, aux producteurs et aux gestionnaires d’installations de stockage par des mesures nécessaires au maintien de l’approvisionnement en électricité en application de la loi du 17 juin 2016 sur l’approvisionnement du pays[^64].
 
 <sup>2</sup> L’Office fédéral pour l’approvisionnement économique du pays examine au préalable si les conditions énoncées à l’al. 1, let. b, sont remplies. Après avoir consulté l’ElCom, il décide si les coûts sont imputables en tant que coûts du réseau de transport.
 
 <sup>3</sup> Le Conseil fédéral règle la manière dont les coûts attribués au réseau de transport sont attestés et les ayants droit en obtiennent le remboursement par la société nationale du réseau de transport.
 
-###### Art. 15b[^55] Renforcements dans le réseau de distribution et des lignes de raccordement engendrés par la production
+###### Art. 15b[^65] Renforcements dans le réseau de distribution et des lignes de raccordement engendrés par la production
 
 <sup>1</sup> Les coûts des renforcements de réseau nécessaires en relation avec les installations de production sont des coûts de réseau imputables du gestionnaire de réseau.
 
@@ -552,14 +559,14 @@ Le Conseil fédéral règle les modalités relatives à ces prescriptions et not
 - b. des prescriptions en matière de comptabilité et d’amortissement incombant aux gestionnaires d’un réseau de distribution en vue d’éviter les imputations multiples;
 - c. le devoir d’information des gestionnaires d’un réseau de distribution concernant les renforcements de réseau réalisés, leurs coûts et les installations raccordées.
 
-###### Art. 15c[^56] Coûts à facturer individuellement
+###### Art. 15c[^66] Coûts à facturer individuellement
 
 <sup>1</sup>
 
 La société nationale du réseau de transport facture individuellement:
 
 - a. aux groupes-bilan: les coûts de l’énergie d’ajustement;
-- b. aux gestionnaires d’un réseau de distribution et aux consommateurs finaux directement raccordés au réseau de transport: les coûts occasionnés par la compensation des pertes de transport et en lien avec l’énergie réactive.[^57]
+- b. aux gestionnaires d’un réseau de distribution et aux consommateurs finaux directement raccordés au réseau de transport: les coûts occasionnés par la compensation des pertes de transport et en lien avec l’énergie réactive.[^67]
 
 <sup>2</sup> Elle fixe le prix de l’énergie d’ajustement de manière à promouvoir l’engagement efficace de l’énergie de réglage et de la puissance de réglage dans tout le pays et à empêcher les abus. Les prix de l’énergie d’ajustement sont définis en fonction des coûts de l’énergie de réglage.
 
@@ -577,7 +584,7 @@ La société nationale du réseau de transport facture individuellement:
 
 <sup>1</sup> Si la demande de transport transfrontalier dépasse les disponibilités du réseau, la société nationale du réseau de transport peut attribuer les capacités disponibles selon des procédures axées sur les règles du marché, telles que la mise aux enchères. L’ElCom peut régler la procédure.
 
-<sup>2</sup> Lors de l’attribution de capacités au niveau du réseau de transport transfrontalier, les livraisons reposant sur des contrats d’achat et de fourniture internationaux conclus avant le 31 octobre 2002 ont la priorité. Les livraisons provenant de centrales hydroélectriques transfrontalières ont également la priorité, pour autant que le transport transfrontalier soit nécessaire pour assurer les parts de souveraineté respectives.[^58]
+<sup>2</sup> Lors de l’attribution de capacités au niveau du réseau de transport transfrontalier, les livraisons reposant sur des contrats d’achat et de fourniture internationaux conclus avant le 31 octobre 2002 ont la priorité. Les livraisons provenant de centrales hydroélectriques transfrontalières ont également la priorité, pour autant que le transport transfrontalier soit nécessaire pour assurer les parts de souveraineté respectives.[^68]
 
 <sup>3</sup> L’utilisation d’une capacité attribuée ne peut être restreinte que si la sécurité du réseau de transport est compromise et que la société nationale du réseau de transport ne peut recourir à aucune autre mesure raisonnablement exigible et économiquement supportable pour équilibrer la charge du réseau.
 
@@ -591,55 +598,122 @@ Les recettes provenant de procédures d’attribution axées sur les règles du 
 - b. couvrir les dépenses nécessaires au maintien ou à l’extension du réseau de transport;
 - c. couvrir les coûts imputables du réseau de transport au sens de l’art. 15.
 
-<sup>6</sup> Le Conseil fédéral peut prévoir des exceptions limitées dans le temps concernant l’accès au réseau et le calcul des coûts de réseau imputables afin d’encourager le développement de la capacité du réseau de transport transfrontalier.[^59]
+<sup>6</sup> Le Conseil fédéral peut prévoir des exceptions limitées dans le temps concernant l’accès au réseau et le calcul des coûts de réseau imputables afin d’encourager le développement de la capacité du réseau de transport transfrontalier.[^69]
 
-## Section 2a[^60] Systèmes de mesure et de commande
+## Section 2a[^70] Systèmes de mesure
 
-###### Art. 17a Systèmes de mesure intelligents
+###### Art. 17a Responsabilité, tarifs et rémunération du mesurage
 
-<sup>1</sup> Un système de mesure intelligent installé chez le consommateur final, le producteur ou l’agent de stockage est une installation de mesure servant à enregistrer l’énergie électrique qui permet une transmission bidirectionnelle des données et qui enregistre le flux d’énergie effectif et sa variation en temps réel.
+<sup>1</sup> Les gestionnaires de réseau sont responsables des systèmes de mesure dans leur zone de desserte.
 
-<sup>2</sup> Le Conseil fédéral peut édicter des prescriptions concernant l’introduction de tels systèmes de mesure intelligents. Il tient compte à cet égard des normes internationales et des recommandations des organisations spécialisées reconnues. Il peut notamment obliger les exploitants de réseau à faire procéder à l’installation de systèmes de mesure intelligents jusqu’à une date déterminée chez tous les consommateurs finaux, les producteurs et les agents de stockage ou chez certaines catégories d’entre eux.
+<sup>2</sup> Ils fixent des tarifs de mesure conformes au principe de causalité.
 
-<sup>3</sup>
+<sup>3</sup> Sur la base de ces tarifs, ils perçoivent la rémunération au titre de la mesure par point de mesure. Cette rémunération ne doit pas dépasser les coûts de mesure imputables. Les différences de couverture doivent être compensées dans les meilleurs délais.
 
-En tenant compte de la législation fédérale concernant la métrologie, le Conseil fédéral peut définir les exigences techniques minimales auxquelles les systèmes de mesure intelligents doivent répondre et les autres caractéristiques, équipements et fonctions complémentaires qu’ils doivent présenter, notamment par rapport:
+<sup>4</sup> On entend par coûts imputables les coûts d’exploitation et de capital générés par une mesure efficace et fiable auprès des consommateurs finaux, des producteurs et des gestionnaires d’installations de stockage; les coûts de capital incluent un bénéfice d’exploitation approprié.
 
-- a. à la transmission des données de mesure;
-- b. au support des systèmes tarifaires;
-- c. au support d’autres services et applications.
+<sup>5</sup> Le Conseil fédéral fixe les bases de calcul des coûts imputables pour la mesure. Il peut fixer des plafonds pour les tarifs et définir les conditions auxquelles les différences de couverture résultant de périodes tarifaires antérieures portent intérêt.
 
-## Section 2b …[^61]
+###### Art. 17a<sup>bis</sup> Systèmes de mesure intelligents
 
-###### Art. 17b[^62] Systèmes de commande et de réglage intelligents
+<sup>1</sup> Un système de mesure intelligent installé chez le consommateur final, le producteur ou le gestionnaire d’installation de stockage est une installation de mesure servant à enregistrer l’énergie électrique qui permet une transmission bidirectionnelle des données et qui enregistre le flux d’énergie effectif et sa variation au fil du temps.
+
+<sup>2</sup> Le Conseil fédéral peut édicter des prescriptions concernant l’introduction de tels systèmes de mesure intelligents. Il tient compte à cet égard des normes internationales et des recommandations des organisations spécialisées reconnues. Il prévoit l’obligation, pour les gestionnaires de réseau, de procéder, à partir d’une date déterminée, à l’installation de systèmes de mesure intelligents chez tous les consommateurs finaux, les producteurs et les gestionnaires d’installations de stockage ou chez certaines catégories d’entre eux.
+
+<sup>3</sup> Les gestionnaires de réseau doivent équiper d’un système de mesure intelligent les participants à un groupement pour la consommation propre ou à une communauté électrique locale ainsi que les gestionnaires d’installations de stockage qui en font la demande. Le Conseil fédéral fixe un délai raisonnable de quelques mois pour cet équipement, indépendamment des dispositions d’exécution du droit antérieur.
+
+<sup>4</sup>
+
+En tenant compte de la législation fédérale concernant la métrologie, le Conseil fédéral peut définir les exigences techniques minimales auxquelles les systèmes de mesure intelligents doivent répondre et les autres caractéristiques, équipements et fonctions complémentaires qu’ils doivent présenter, notamment en ce qui concerne:
+
+- a. la transmission des données de mesure, y compris la consultation de ses propres données de mesure et de leur qualité;
+- b. le support des systèmes tarifaires;
+- c. le support d’autres services et applications.
+
+<sup>5</sup> Le Conseil fédéral prévoit au moins que les consommateurs finaux disposent à partir de l’introduction des systèmes de mesure intelligents d’un aperçu numérique convivial de leurs valeurs de courbe de charge, d’une comparaison avec les consommateurs finaux comparables et avec la consommation au cours des années précédentes ainsi que d’indications sur les potentiels d’économie.
+
+<sup>6</sup> Les consommateurs finaux, les producteurs et les gestionnaires d’installations de stockage doivent pouvoir consulter leurs données de mesure au moment de leur saisie dans un format conforme au standard international via une interface sur le système de mesure intelligent.
+
+<sup>7</sup> Si le système de mesure intelligent mis en place par le gestionnaire de réseau ne leur permet pas de consulter leurs données de mesure sous la forme prescrite par la loi, ils ont le droit de compléter le système de mesure par un compteur d’électricité supplémentaire, aux frais du gestionnaire de réseau, à hauteur d’un plafond fixé par le Conseil fédéral. Ces coûts ne sont pas des coûts de mesure imputables du gestionnaire de réseau.
+
+<sup>8</sup> L’ajout d’un compteur nécessite une autorisation de l’ElCom. Celle-ci fixe au préalable un délai de 30 jours au gestionnaire de réseau pour remédier aux défauts existants.
+
+## Section 2b Systèmes de commande et de réglage, flexibilité[^71]
+
+###### Art. 17b[^72] Systèmes de commande et de réglage intelligents
 
 <sup>1</sup> Les systèmes de commande et de réglage intelligents sont des installations permettant d’agir à distance sur la consommation, la production ou le stockage de l’électricité, notamment afin d’optimiser la consommation propre ou de garantir la stabilité de l’exploitation du réseau.
 
 <sup>2</sup>
 
-Le Conseil fédéral peut édicter des prescriptions concernant l’utilisation de systèmes de commande et de réglage intelligents installés chez les consommateurs finaux, les producteurs et les gestionnaires d’installations de stockage.[^63] Il peut fixer les conditions auxquelles ces systèmes peuvent être utilisés, les exigences techniques minimales auxquelles ils doivent répondre et les autres caractéristiques, équipements et fonctions complémentaires qu’ils doivent présenter. Il tient compte à cet égard des normes internationales et des recommandations des organisations spécialisées reconnues. Le Conseil fédéral peut en outre édicter des prescriptions portant notamment sur:
+Le Conseil fédéral peut édicter des prescriptions concernant l’utilisation de systèmes de commande et de réglage intelligents installés chez les consommateurs finaux, les producteurs et les gestionnaires d’installations de stockage.[^73] Il peut fixer les conditions auxquelles ces systèmes peuvent être utilisés, les exigences techniques minimales auxquelles ils doivent répondre et les autres caractéristiques, équipements et fonctions complémentaires qu’ils doivent présenter. Il tient compte à cet égard des normes internationales et des recommandations des organisations spécialisées reconnues. Le Conseil fédéral peut en outre édicter des prescriptions portant notamment sur:
 
 - a. la transmission de données de commande et de réglage;
 - b. le support d’autres services et applications;
 - c. la commande de la puissance consommée et de la puissance fournie.
 
-<sup>3</sup> L’utilisation de systèmes de commande et de réglage intelligents requiert le consentement des consommateurs finaux, des producteurs et des gestionnaires des installations de stockage chez lesquels ils sont installés.[^64] Le Conseil fédéral peut prévoir des exceptions.
+<sup>3</sup> L’utilisation de systèmes de commande et de réglage intelligents requiert le consentement des consommateurs finaux, des producteurs et des gestionnaires des installations de stockage chez lesquels ils sont installés.[^74] Le Conseil fédéral peut prévoir des exceptions.
 
-###### Art. 17c[^65] Protection des données
+###### Art. 17c[^75] Utilisation de la flexibilité
 
-<sup>1</sup> La loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^66] s’applique au traitement de données personnelles en lien avec des systèmes de mesure, de commande ou de réglage intelligents. La LPD s’applique par analogie aux traitements de données concernant des personnes morales.[^67]
+<sup>1</sup> La flexibilité découlant de la gestion du soutirage, du stockage et de l’injection de l’électricité, appartient au consommateur final, au producteur et au gestionnaire d’installation de stockage concernés (détenteurs de flexibilité). Quiconque veut utiliser cette flexibilité peut y avoir accès par contrat.
 
-<sup>2</sup> Le Conseil fédéral édicte les dispositions d’exécution concernant le traitement des données. Il peut prévoir des dispositions particulières, notamment en relation avec les mesures de la courbe de charge.
+<sup>2</sup> Les gestionnaires d’un réseau de distribution peuvent utiliser la flexibilité au service du réseau dans leur zone de desserte. Ils concluent avec les détenteurs de flexibilité des contrats non discriminatoires, incluant leur rétribution.
 
-## Section 2c …
+<sup>3</sup> Les gestionnaires d’un réseau de distribution peuvent, en dérogation à l’art. 17*b*, al. 3, recourir aux flexibilités existantes lorsqu’ils utilisent des systèmes de commande et de réglage intelligents, tant que les détenteurs de flexibilité ne s’y opposent pas. Le Conseil fédéral détermine la manière dont les gestionnaires d’un réseau de distribution doivent informer les détenteurs de la flexibilité de l’utilisation de ces systèmes ainsi que les modalités de leur interdiction. S’il s’avère que les possibilités d’accès des gestionnaires d’un réseau de distribution ainsi que leur utilisation effective de la flexibilité conduisent à ce que le potentiel d’autres types d’utilisations de la flexibilité soit peu exploité, le Conseil fédéral peut prévoir des mesures visant à mieux exploiter ce potentiel. Ces mesures peuvent être prises au détriment des gestionnaires d’un réseau de distribution et consister notamment en une limitation des dérogations à l’art. 17*b*, al. 3, ou en l’introduction de formes de commercialisation appropriées pour la flexibilité. Le Conseil fédéral présente chaque année un rapport à ce sujet.
 
-###### Art. 17d et 17e[^68]
+<sup>4</sup>
 
-## Section 2d[^69] Échange de données et plateforme
+Les gestionnaires d’un réseau de distribution peuvent, dans leur zone de desserte, recourir à la flexibilité au service du réseau pour les utilisations garanties suivantes:
+
+- a. ajustement d’une part déterminée de l’injection au point de raccordement;
+- b. utilisation en cas de menace immédiate et importante pour la sécurité de l’exploitation du réseau.
+
+<sup>5</sup> Le recours aux utilisations garanties leur est assuré même si elles vont à l’encontre de droits d’utilisation détenus par des tiers ou si le détenteur de flexibilité s’y oppose. Les gestionnaires d’un réseau de distribution informent chaque année l’ElCom des utilisations effectuées conformément à l’al. 4, let. b.
+
+<sup>6</sup> Le Conseil fédéral fixe les modalités relatives aux al. 3 à 5.
+
+## Section 2c[^76] Communautés électriques locales
+
+###### Art. 17d Constitution de communautés électriques locales
+
+<sup>1</sup> Les consommateurs finaux, les producteurs d’électricité issue des énergies renouvelables et les gestionnaires d’installations de stockage peuvent se regrouper dans le cadre d’une communauté électrique locale et commercialiser au sein de cette communauté l’électricité qu’ils ont eux-mêmes produite.
+
+<sup>2</sup>
+
+Les participants doivent:
+
+- a. être raccordés au réseau d’électricité dans la même zone de desserte, au même niveau de réseau et être proches localement;
+- b. être tous équipés d’un système de mesure intelligent, et
+- c. présenter ensemble un volume minimum fixé par le Conseil fédéral pour la production d’électricité par rapport à la puissance de raccordement.
+
+<sup>3</sup> Le Conseil fédéral détermine l’étendue géographique autorisée d’une communauté électrique locale et, ce faisant, la proximité géographique requise des membres. L’étendue ne peut excéder le territoire d’une commune.
+
+<sup>4</sup> Le gestionnaire du réseau de distribution équipe chaque participant à une communauté électrique locale d’un système de mesure intelligent.
+
+<sup>5</sup> Les participants à la communauté électrique locale règlent entre eux leur relation, notamment les modalités de leur approvisionnement provenant de l’électricité produite par la communauté. Ils nomment une personne qui les représente auprès du gestionnaire de réseau de distribution.
+
+<sup>6</sup> Le Conseil fédéral règle les modalités, notamment concernant les relations des participants entre eux et la répartition des coûts administratifs et des coûts de distribution entre le gestionnaire du réseau de distribution, la communauté électrique locale et les participants.
+
+###### Art. 17e Approvisionnement de la communauté, utilisation du réseau et rémunération
+
+<sup>1</sup> L’électricité produite par la communauté électrique locale peut être librement commercialisée au sein de celle-ci. Le réseau de distribution peut être utilisé à cette fin.
+
+<sup>2</sup> Pour couvrir les besoins en électricité restants, les consommateurs finaux ayant droit à l’accès au réseau peuvent exercer ce droit de manière indépendante. Les besoins en électricité restants des consommateurs captifs et des consommateurs finaux qui ne font pas usage de leur droit d’accès au réseau sont couverts dans l’approvisionnement de base.
+
+<sup>3</sup> Pour l’utilisation du réseau de distribution, les membres d’une communauté électrique locale peuvent prétendre à un tarif d’utilisation du réseau réduit assorti d’une réduction pour le soutirage d’électricité autoproduite. Cette réduction s’élève au maximum à 60 % du tarif usuel. Le Conseil fédéral en fixe le montant sur la base des différentes configurations topologiques des communautés électriques locales, de sorte que ce montant diminue plus le nombre de niveaux de réseau impliqués dans la configuration concernée est élevé.
+
+<sup>4</sup> La rémunération pour l’utilisation du réseau et la rémunération pour la fourniture d’électricité dans l’approvisionnement de base sont dues au gestionnaire de réseau de distribution par les différents consommateurs finaux.
+
+<sup>5</sup> Aux fins de facturation, le gestionnaire de réseau de distribution détermine la part que représentent l’électricité autoproduite commercialisée dans le périmètre de la communauté électrique locale en utilisant le réseau de distribution et le reste de l’électricité fournie à la communauté. Sur cette base, il détermine les montants dus par chacun des consommateurs finaux pour leur prélèvement respectif. Ces derniers peuvent convenir d’une répartition différente des coûts dans leurs rapports internes.
+
+<sup>6</sup> À la demande du gestionnaire de réseau de distribution ou de la communauté électrique locale, la facture, ventilée en fonction de l’électricité fournie aux différents consommateurs finaux, est adressée à la communauté, que ce soit pour l’utilisation du réseau ou pour la fourniture d’électricité dans l’approvisionnement de base. Les consommateurs finaux restent les débiteurs du gestionnaire de réseau.
+
+## Section 2d[^77] Échange de données et plateforme
 
 ###### Art. 17f Principe
 
-<sup>1</sup> Les gestionnaires de réseau se communiquent et communiquent aux entreprises du secteur de l’électricité, aux groupes-bilan, à la société nationale du réseau de transport et à l’organe d’exécution visé à l’art. 64 LEne[^70] immédiatement, gratuitement, de manière non discriminatoire et dans la qualité requise, toutes les données et les informations nécessaires au bon fonctionnement de l’approvisionnement en électricité.
+<sup>1</sup> Les gestionnaires de réseau se communiquent et communiquent aux entreprises du secteur de l’électricité, aux groupes-bilan, à la société nationale du réseau de transport et à l’organe d’exécution visé à l’art. 64 LEne[^78] immédiatement, gratuitement, de manière non discriminatoire et dans la qualité requise, toutes les données et les informations nécessaires au bon fonctionnement de l’approvisionnement en électricité.
 
 <sup>2</sup> L’accès des consommateurs finaux, des producteurs et des gestionnaires d’installations de stockage à leurs propres données de mesure est régi par l’art. 17*a*<sup>bis</sup>, al. 4, let. a, 5 et 6.
 
@@ -688,23 +762,23 @@ Le Conseil fédéral règle le déroulement de l’échange de données et préc
 
 <sup>4</sup> Le Conseil fédéral édicte d’autres dispositions concernant l’organisation, l’indépendance et le financement de l’exploitant de la plateforme.
 
-## Section 2e[^71] Protection et sécurité des données
+## Section 2e[^79] Protection et sécurité des données
 
 ###### Art. 17j
 
-<sup>1</sup> La loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^72] s’applique au traitement de données personnelles en lien avec des systèmes de mesure, de commande ou de réglage intelligents. La LPD s’applique par analogie aux traitements de données concernant des personnes morales.
+<sup>1</sup> La loi fédérale du 25 septembre 2020 sur la protection des données (LPD)[^80] s’applique au traitement de données personnelles en lien avec des systèmes de mesure, de commande ou de réglage intelligents. La LPD s’applique par analogie aux traitements de données concernant des personnes morales.
 
 <sup>2</sup> L’exploitant de la plateforme peut traiter les données de personnes morales ainsi que des données personnelles dans l’exécution de ses tâches. Les participants visés à l’art. 17*f*, al. 1, lui fournissent les renseignements nécessaires à l’exécution de ses tâches et mettent à sa disposition les documents requis.
 
 <sup>3</sup> Le Conseil fédéral peut édicter des dispositions concernant la protection des données, la sécurité des données ainsi que le contrôle de leur respect, en particulier pour la plateforme et pour les systèmes de mesure, de commande et de réglage intelligents, y compris leurs équipements accessoires.
 
-## Section 3 Réseau de transport suisse et société nationale du réseau de transport[^73]
+## Section 3 Réseau de transport suisse et société nationale du réseau de transport[^81]
 
 ###### Art. 18 Société nationale du réseau de transport
 
 <sup>1</sup> Le réseau de transport à l’échelon de la Suisse est exploité par une société nationale du réseau de transport; celle-ci revêt la forme d’une société anonyme de droit privé ayant son siège en Suisse.
 
-<sup>2</sup> La société nationale doit être propriétaire du réseau qu’elle exploite. Sont exclues les lignes créées par des tiers, pendant la durée pour laquelle l’exception leur a été accordée conformément à l’art. 17, al. 6.[^74]
+<sup>2</sup> La société nationale doit être propriétaire du réseau qu’elle exploite. Sont exclues les lignes créées par des tiers, pendant la durée pour laquelle l’exception leur a été accordée conformément à l’art. 17, al. 6.[^82]
 
 <sup>3</sup> La société nationale veille à ce que son capital et les droits de vote en résultant soient détenus en majorité, directement ou indirectement, par les cantons et les communes.
 
@@ -714,13 +788,13 @@ En cas d’aliénation d’actions de la société nationale, disposent d’un d
 
 - a. les cantons;
 - b. les communes;
-- c. les entreprises d’approvisionnement en électricité à majorité suisse ayant leur siège en Suisse.[^75]
+- c. les entreprises d’approvisionnement en électricité à majorité suisse ayant leur siège en Suisse.[^83]
 
-<sup>4bis</sup> Les statuts de la société nationale règlent les modalités du droit de préemption.[^76]
+<sup>4bis</sup> Les statuts de la société nationale règlent les modalités du droit de préemption.[^84]
 
 <sup>5</sup> Les parts de la société nationale ne peuvent être cotées en bourse.
 
-<sup>6</sup> La société nationale ne peut ni exercer d’activités dans les secteurs de la production, de la distribution ou du commerce d’électricité, ni détenir de participations dans des sociétés exerçant de telles activités. L’acquisition et la fourniture d’électricité pour les besoins de l’exploitation, notamment pour les services-système, sont admises. Est également admise l’acquisition de services-système au-delà de la zone de réglage, en association avec des gestionnaires étrangers d’un réseau de transport.[^77]
+<sup>6</sup> La société nationale ne peut ni exercer d’activités dans les secteurs de la production, de la distribution ou du commerce d’électricité, ni détenir de participations dans des sociétés exerçant de telles activités. L’acquisition et la fourniture d’électricité pour les besoins de l’exploitation, notamment pour les services-système, sont admises. Est également admise l’acquisition de services-système au-delà de la zone de réglage, en association avec des gestionnaires étrangers d’un réseau de transport.[^85]
 
 <sup>7</sup> La majorité des membres et le président du conseil d’administration ainsi que les membres de la direction ne peuvent ni appartenir à des organes de personnes morales actives dans le secteur de la production ou du commerce d’électricité, ni être sous contrat de service avec de telles personnes morales.
 
@@ -742,26 +816,26 @@ Le Conseil fédéral vérifie notamment que les statuts et leurs modifications g
 
 ###### Art. 20 Tâches de la société nationale du réseau de transport
 
-<sup>1</sup> Pour assurer un approvisionnement en électricité sûr de la Suisse, la société nationale du réseau de transport veille continuellement à ce que l’exploitation du réseau soit non discriminatoire, fiable et performante. Elle fixe les capacités de transport transfrontalier en coordination avec les gestionnaires de réseau des pays limitrophes.[^78]
+<sup>1</sup> Pour assurer un approvisionnement en électricité sûr de la Suisse, la société nationale du réseau de transport veille continuellement à ce que l’exploitation du réseau soit non discriminatoire, fiable et performante. Elle fixe les capacités de transport transfrontalier en coordination avec les gestionnaires de réseau des pays limitrophes.[^86]
 
 <sup>2</sup>
 
 La société nationale a notamment les tâches suivantes:
 
 - a. elle exploite et surveille l’ensemble du réseau de transport de la Suisse et le gère comme une seule zone de réglage; elle est responsable de la planification et du contrôle de l’ensemble du réseau de transport;
-- b.[^79] elle assume la responsabilité de la gestion des bilans d’ajustement et assure les autres services-système, y compris la mise à disposition des énergies de réglage; dans la mesure où elle ne fournit pas elle-même les services-système, elle les acquiert selon des procédures axées sur le marché, transparentes et non discriminatoires; concernant la consommation, elle prend en compte prioritairement les offres comportant une utilisation efficace de l’énergie;
-- c.[^80] elle prend les mesures nécessaires pour faire face à une menace pour la sécurité de l’exploitation du réseau de transport (art. 20*a*);
+- b.[^87] elle assume la responsabilité de la gestion des bilans d’ajustement et assure les autres services-système, y compris la mise à disposition des énergies de réglage; dans la mesure où elle ne fournit pas elle-même les services-système, elle les acquiert selon des procédures axées sur le marché, transparentes et non discriminatoires; concernant la consommation, elle prend en compte prioritairement les offres comportant une utilisation efficace de l’énergie;
+- c.[^88] elle prend les mesures nécessaires pour faire face à une menace pour la sécurité de l’exploitation du réseau de transport (art. 20*a*);
 - d. elle élabore des procédures transparentes et non discriminatoires pour remédier aux congestions du réseau;
 - e. elle collabore avec les gestionnaires de réseau de transport étrangers et représente les intérêts de la Suisse au sein des organes concernés;
-- f.[^81] elle participe à la planification des réseaux de transport d’électricité européens et garantit, en tenant compte du scénario-cadre, que le réseau de transport suisse soit suffisamment connecté avec le réseau de transport international;
-- g.[^82] elle informe le public des raisons et de l’état d’avancement des projets qu’elle met en place sur la base du plan pluriannuel et explique l’importance de ces projets pour l’approvisionnement en électricité de la Suisse;
-- h.[^83] elle communique à l’OFEN et aux cantons les renseignements nécessaires à l’information du public visée à l’art. 9*e* et met à leur disposition les documents correspondants.
+- f.[^89] elle participe à la planification des réseaux de transport d’électricité européens et garantit, en tenant compte du scénario-cadre, que le réseau de transport suisse soit suffisamment connecté avec le réseau de transport international;
+- g.[^90] elle informe le public des raisons et de l’état d’avancement des projets qu’elle met en place sur la base du plan pluriannuel et explique l’importance de ces projets pour l’approvisionnement en électricité de la Suisse;
+- h.[^91] elle communique à l’OFEN et aux cantons les renseignements nécessaires à l’information du public visée à l’art. 9*e* et met à leur disposition les documents correspondants.
 
-<sup>3</sup> …[^84]
+<sup>3</sup> …[^92]
 
-<sup>4</sup> Lorsque l’accomplissement de ses tâches l’exige, la société nationale peut proposer à l’ElCom d’exproprier un propriétaire. Les règles de procédure de la loi fédérale du 20 juin 1930 sur l’expropriation[^85] ne sont pas applicables.
+<sup>4</sup> Lorsque l’accomplissement de ses tâches l’exige, la société nationale peut proposer à l’ElCom d’exproprier un propriétaire. Les règles de procédure de la loi fédérale du 20 juin 1930 sur l’expropriation[^93] ne sont pas applicables.
 
-###### Art. 20a[^86] Mesures en cas de menace pour la sécurité de l’exploitation du réseau de transport
+###### Art. 20a[^94] Mesures en cas de menace pour la sécurité de l’exploitation du réseau de transport
 
 <sup>1</sup> La société nationale du réseau de transport convient de manière uniforme avec les gestionnaires d’un réseau de distribution raccordés au réseau de transport, les producteurs, les consommateurs finaux et les gestionnaires d’installations de stockage de toutes les mesures nécessaires qu’elle prend pour prévenir ou éliminer une menace pour la sécurité de l’exploitation du réseau de transport.
 
@@ -773,13 +847,13 @@ La société nationale a notamment les tâches suivantes:
 
 <sup>5</sup> Au surplus et en l’absence de convention contraire entre la société nationale et les acteurs visés à l’al. 1, les coûts de préparation et d’exécution des mesures visées au présent article sont attribués aux coûts du réseau de transport et sont imputables selon les modalités prévues à l’art. 15. Le Conseil fédéral peut prévoir des exceptions à cette attribution des coûts.
 
-###### Art. 20b[^87] Contrôle de loyauté
+###### Art. 20b[^95] Contrôle de loyauté
 
 <sup>1</sup> Les personnes auxquelles la société nationale du réseau de transport attribue des fonctions critiques ou extrêmement critiques sont périodiquement soumises à un contrôle de loyauté visant à évaluer le risque pour la sécurité.
 
 <sup>2</sup> Le Conseil fédéral désigne les groupes de personnes soumises au contrôle. Il s’en tient au strict nécessaire.
 
-<sup>3</sup> Les services spécialisés chargés des contrôles de sécurité relatifs aux personnes au sens de l’art. 31, al. 2, de la loi du 18 décembre 2020 sur la sécurité de l’information[^88] réalisent le contrôle. La procédure est régie par les dispositions de cette loi relatives au contrôle de sécurité, qui s’appliquent par analogie.
+<sup>3</sup> Les services spécialisés chargés des contrôles de sécurité relatifs aux personnes au sens de l’art. 31, al. 2, de la loi du 18 décembre 2020 sur la sécurité de l’information[^96] réalisent le contrôle. La procédure est régie par les dispositions de cette loi relatives au contrôle de sécurité, qui s’appliquent par analogie.
 
 <sup>4</sup> La société nationale du réseau de transport demande que le contrôle soit effectué. Le résultat du contrôle lui est communiqué et brièvement motivé.
 
@@ -791,7 +865,7 @@ La société nationale a notamment les tâches suivantes:
 
 <sup>2</sup> L’ElCom n’est soumise à aucune directive du Conseil fédéral ou du Département fédéral de l’environnement, des transports, de l’énergie et de la communication lorsqu’elle prend des décisions. Elle est indépendante des autorités administratives et dispose de son propre secrétariat.
 
-<sup>3</sup> …[^89]
+<sup>3</sup> …[^97]
 
 <sup>4</sup> L’ElCom élabore un règlement d’organisation et de fonctionnement et le soumet à l’approbation du Conseil fédéral.
 
@@ -806,12 +880,17 @@ La société nationale a notamment les tâches suivantes:
 Elle a, en cas de litige ou d’office, notamment les tâches suivantes:
 
 - a. statuer sur l’accès au réseau et sur les conditions d’utilisation du réseau; elle peut accorder l’accès au réseau à titre provisionnel;
-- b. à d.[^90] …
+- b. vérifier les tarifs et la rémunération pour l’utilisation du réseau et pour la fourniture d’électricité dans l’approvisionnement de base ainsi que les tarifs de mesure et la rémunération perçue au titre de la mesure visés à l’art. 17*a*, al. 2 et 3; les redevances et les prestations fournies à des collectivités publiques sont réservées; l’ElCom peut ordonner une réduction des tarifs ou interdire l’augmentation de ceux-ci;
+- c. statuer sur l’autorisation des indemnisations visées à l’art. 15*b*, al. 3, l’ajout d’un compteur visé à l’art. 17*a*<sup>bis</sup>, al. 8, et l’utilisation des recettes visées à l’art. 17, al. 5;
+- d.
+  prendre les décisions suivantes concernant l’utilisation de la flexibilité au service du réseau:
+  - 1. statuer sur les utilisations garanties,
+  - 2. adapter les rémunérations abusives;
 - e. ordonner si nécessaire, par voie de décision, en relation avec des mesures en cas de menace pour la sécurité de l’exploitation du réseau de transport (art. 20*a*), la conclusion d’une convention entre les différentes parties, dont elle fixe la teneur minimale; l’ElCom statue en outre sur la recevabilité et les coûts des mesures ordonnées et des mesures de substitution décrétées en cas de non-respect des mesures ordonnées;
 - f. prendre les décisions concernant la réserve d’énergie (art. 8*b*), notamment prononcer des sanctions ou ordonner d’autres mesures;
-- g. contrôler les coûts et les rémunérations de l’exploitant de la plateforme visé à l’art. 17*h*, al. 1, pour la création et l’exploitation de la plateforme, son indépendance et la limitation de ses activités aux tâches prévues.[^91]
+- g. contrôler les coûts et les rémunérations de l’exploitant de la plateforme visé à l’art. 17*h*, al. 1, pour la création et l’exploitation de la plateforme, son indépendance et la limitation de ses activités aux tâches prévues.[^98]
 
-<sup>2bis</sup> L’ElCom examine le plan pluriannuel soumis par la société nationale du réseau de transport et se prononce en particulier sur la nécessité des projets présentés. Elle communique par écrit à ladite société le résultat de son examen dans un délai de neuf mois après le dépôt du plan.[^92]
+<sup>2bis</sup> L’ElCom examine le plan pluriannuel soumis par la société nationale du réseau de transport et se prononce en particulier sur la nécessité des projets présentés. Elle communique par écrit à ladite société le résultat de son examen dans un délai de neuf mois après le dépôt du plan.[^99]
 
 <sup>3</sup> L’ElCom observe et surveille l’évolution des marchés de l’électricité en vue d’assurer un approvisionnement sûr et abordable dans toutes les régions du pays. À cet effet, elle vérifie notamment l’état et l’entretien du réseau de transport ainsi que l’adéquation régionale des investissements de la société nationale du réseau de transport.
 
@@ -821,7 +900,7 @@ Elle a, en cas de litige ou d’office, notamment les tâches suivantes:
 
 <sup>6</sup> L’ElCom informe le public sur son activité et présente un rapport d’activité annuel au Conseil fédéral.
 
-###### Art. 22a[^93] Publication de comparatifs de qualité et d’efficacité
+###### Art. 22a[^100] Publication de comparatifs de qualité et d’efficacité
 
 <sup>1</sup> L’ElCom compare dans son domaine de régulation (art. 22, al. 1 et 2) les gestionnaires d’un réseau de distribution en vue d’améliorer la transparence pour les consommateurs finaux et de contribuer à une qualité adéquate et à une efficacité accrue des prestations. Elle publie les résultats sous forme de présentation comparative, en référence aux gestionnaires d’un réseau de distribution individuels ou à des groupes de gestionnaires d’un réseau de distribution.
 
@@ -839,13 +918,13 @@ Elle établit notamment des comparatifs dans les domaines suivants:
 
 <sup>3</sup> L’OFEN établit tous les quatre ans un rapport d’évaluation. Si les gains d’efficacité observés dans le secteur réseau et leur impact sur les coûts de réseau sont insuffisants, le Conseil fédéral soumet à l’Assemblée fédérale un projet d’acte prévoyant l’introduction d’une régulation incitative.
 
-###### Art. 23[^94] Voies de recours
+###### Art. 23[^101] Voies de recours
 
 <sup>1</sup> Les recours contre les décisions de l’ElCom sont régis par les dispositions générales de la procédure fédérale.
 
 <sup>2</sup> L’ElCom a qualité pour recourir auprès du Tribunal fédéral.
 
-# Chapitre 4a[^95] Projets pilotes
+# Chapitre 4a[^102] Projets pilotes
 
 ###### Art. 23a
 
@@ -863,27 +942,27 @@ Elle établit notamment des comparatifs dans les domaines suivants:
 
 ###### Art. 24
 
-Sous réserve de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^96], le Conseil fédéral peut conclure des conventions internationales entrant dans le champ d’application de la présente loi.
+Sous réserve de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^103], le Conseil fédéral peut conclure des conventions internationales entrant dans le champ d’application de la présente loi.
 
 # Chapitre 6 Obligation de renseigner, secrets de fonction et d’affaires, taxe de surveillance
 
 ###### Art. 25 Obligation de renseigner et assistance administrative
 
-<sup>1</sup> Les entreprises du secteur de l’électricité et l’exploitant de la plateforme sont tenus de donner aux autorités compétentes les informations nécessaires à l’exécution de la présente loi, y compris à son développement, et de mettre à leur disposition les documents requis.[^97]
+<sup>1</sup> Les entreprises du secteur de l’électricité et l’exploitant de la plateforme sont tenus de donner aux autorités compétentes les informations nécessaires à l’exécution de la présente loi, y compris à son développement, et de mettre à leur disposition les documents requis.[^104]
 
-<sup>2</sup> Les services de la Confédération et des cantons sont tenus de participer aux investigations de l’ElCom et de l’OFEN[^98] et de mettre à leur disposition les documents requis.
+<sup>2</sup> Les services de la Confédération et des cantons sont tenus de participer aux investigations de l’ElCom et de l’OFEN[^105] et de mettre à leur disposition les documents requis.
 
 ###### Art. 26 Secret de fonction et secret d’affaires
 
-<sup>1</sup> Les personnes chargées de l’exécution de la présente loi, y compris de son développement, sont soumises au secret de fonction.[^99]
+<sup>1</sup> Les personnes chargées de l’exécution de la présente loi, y compris de son développement, sont soumises au secret de fonction.[^106]
 
 <sup>2</sup> Elles ne doivent divulguer aucun secret de fabrication et aucun secret d’affaires.
 
-###### Art. 27 Traitement des données[^100]
+###### Art. 27 Traitement des données[^107]
 
-<sup>1</sup> Dans les limites des objectifs de la présente loi, l’OFEN et l’ElCom traitent des données personnelles et des données concernant des personnes morales, y compris les données sensibles concernant des poursuites ou des sanctions pénales (art. 29).[^101]
+<sup>1</sup> Dans les limites des objectifs de la présente loi, l’OFEN et l’ElCom traitent des données personnelles et des données concernant des personnes morales, y compris les données sensibles concernant des poursuites ou des sanctions pénales (art. 29).[^108]
 
-<sup>1bis</sup> Ils se communiquent sur demande les données que l’un ou l’autre serait en droit de se procurer pour accomplir ses tâches. D’éventuelles prescriptions contraires sont réservées.[^102]
+<sup>1bis</sup> Ils se communiquent sur demande les données que l’un ou l’autre serait en droit de se procurer pour accomplir ses tâches. D’éventuelles prescriptions contraires sont réservées.[^109]
 
 <sup>2</sup> Ils peuvent conserver ces données sous forme électronique.
 
@@ -897,22 +976,22 @@ Pour couvrir les coûts liés à la collaboration de l’ElCom et de l’OFEN av
 
 <sup>1</sup>
 
-Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:[^103]
+Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:[^110]
 
-- a.[^104] …
+- a.[^111] …
 - b. ne procède pas ou pas correctement à la séparation comptable et juridique du secteur réseau des autres secteurs, ou utilise pour d’autres secteurs d’activité les informations obtenues dans le cadre de l’exploitation du réseau (art. 10 et 33, al. 1);
 - c. ne sépare pas ou pas correctement le secteur réseau des autres secteurs d’activité dans la comptabilité analytique (art. 11);
 - d. ne comptabilise pas ou pas correctement la rémunération pour l’utilisation du réseau, ou prélève illégalement une taxe pour le changement de fournisseur (art. 12);
 - e. refuse l’accès au réseau en violation du droit (art. 13);
-- f.[^105] refuse de fournir les informations demandées par les autorités compétentes ou fournit des indications inexactes (art. 25, al. 1) ou enfreint les obligations correspondantes vis-à-vis de la société nationale en lien avec la réserve d’énergie (art. 8*b*, al. 4[^106]);
-- f<sup>bis</sup>.[^107] vend avec bénéfice ou à l’étranger de l’énergie provenant d’un recours à la réserve d’énergie (art. 8*b*, al. 6);
+- f.[^112] refuse de fournir les informations demandées par les autorités compétentes ou fournit des indications inexactes (art. 25, al. 1) ou enfreint les obligations correspondantes vis-à-vis de la société nationale en lien avec la réserve d’énergie (art. 8*b*, al. 4[^113]);
+- f<sup>bis</sup>.[^114] vend avec bénéfice ou à l’étranger de l’énergie provenant d’un recours à la réserve d’énergie (art. 8*b*, al. 6);
 - g. enfreint une disposition d’exécution dont la violation est déclarée punissable, ou contrevient à une décision qui lui a été signifiée sous la menace des sanctions pénales prévues par le présent article.
 
 <sup>2</sup> Si l’auteur de l’infraction agit par négligence, l’amende peut atteindre 20 000 francs.
 
-<sup>2bis</sup> Lorsque l’amende entrant en ligne de compte ne dépasse pas 20 000 francs et que l’enquête rendrait nécessaires à l’égard des personnes punissables selon l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^108] des mesures d’instruction hors de proportion avec la peine encourue, l’OFEN peut renoncer à poursuivre ces personnes et condamner à leur place l’entreprise au paiement de l’amende (art. 7 DPA).[^109]
+<sup>2bis</sup> Lorsque l’amende entrant en ligne de compte ne dépasse pas 20 000 francs et que l’enquête rendrait nécessaires à l’égard des personnes punissables selon l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)[^115] des mesures d’instruction hors de proportion avec la peine encourue, l’OFEN peut renoncer à poursuivre ces personnes et condamner à leur place l’entreprise au paiement de l’amende (art. 7 DPA).[^116]
 
-<sup>3</sup> L’OFEN poursuit et juge les infractions conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^110].
+<sup>3</sup> L’OFEN poursuit et juge les infractions conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^117].
 
 # Chapitre 8 Dispositions finales
 
@@ -920,7 +999,7 @@ Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:
 
 <sup>1</sup> Les cantons exécutent les art. 5, al. 1 à 4, et 14, al. 4, 1<sup>re</sup> phrase.
 
-<sup>1bis</sup> Le DETEC exécute l’art. 23*a*.[^111]
+<sup>1bis</sup> Le DETEC exécute l’art. 23*a*.[^118]
 
 <sup>2</sup> Le Conseil fédéral édicte les dispositions d’exécution.
 
@@ -946,23 +1025,23 @@ Les recettes provenant de procédures d’attribution axées sur les règles du 
 
 <sup>4</sup> Cinq ans au plus tard après l’entrée en vigueur de la présente loi, les entreprises d’approvisionnement en électricité transfèrent le réseau de transport à l’échelon de la Suisse à la société nationale. En contrepartie, elles se voient attribuer des actions de la société ainsi qu’éventuellement d’autres droits. Toute perte dépassant la valeur des actions et droits attribués fait l’objet d’une compensation de la part de la société nationale.
 
-<sup>5</sup> Si les entreprises d’approvisionnement en électricité ne s’acquittent pas de l’obligation qui leur est faite à l’al. 4, l’ElCom rend les décisions nécessaires d’office ou sur proposition de la société nationale. Les règles de procédure de la loi fédérale du 20 juin 1930 sur l’expropriation[^112] ne sont pas applicables.
+<sup>5</sup> Si les entreprises d’approvisionnement en électricité ne s’acquittent pas de l’obligation qui leur est faite à l’al. 4, l’ElCom rend les décisions nécessaires d’office ou sur proposition de la société nationale. Les règles de procédure de la loi fédérale du 20 juin 1930 sur l’expropriation[^119] ne sont pas applicables.
 
 <sup>6</sup> Les restructurations requises en vertu des al. 1 et 4 ne sont assujetties à aucun impôt fédéral, cantonal ou communal direct ou indirect.
 
-###### Art. 33a[^113] Disposition transitoire de la modification du 12 décembre 2014
+###### Art. 33a[^120] Disposition transitoire de la modification du 12 décembre 2014
 
 L’imputation des coûts pour l’énergie d’ajustement, appliquée sur la base du droit en vigueur, reste valable.
 
-###### Art. 33b[^114] Disposition transitoire relative à la modification du 17 mars 2017
+###### Art. 33b[^121] Disposition transitoire relative à la modification du 17 mars 2017
 
-<sup>1</sup> Les demandes de priorité dans le réseau de transport transfrontalier pour des livraisons au sens de l’art. 13, al. 3, effectuées conformément à l’ancien art. 17, al. 2[^115], et qui sont pendantes lors de l’entrée en vigueur de la modification du 17 mars 2017, sont traitées selon l’ancien droit.
+<sup>1</sup> Les demandes de priorité dans le réseau de transport transfrontalier pour des livraisons au sens de l’art. 13, al. 3, effectuées conformément à l’ancien art. 17, al. 2[^122], et qui sont pendantes lors de l’entrée en vigueur de la modification du 17 mars 2017, sont traitées selon l’ancien droit.
 
 <sup>2</sup> Les recours contre les décisions relatives aux demandes visées à l’al. 1 sont également traitées selon l’ancien droit.
 
 <sup>3</sup> Les priorités au niveau du réseau de transport transfrontalier pour des livraisons au sens de l’art. 13, al. 3, qui ont été accordées ou qui seront encore accordées sur la base de l’ancien art. 17, al. 2, sont valables douze mois au plus après l’entrée en vigueur de la modification du 17 mars 2017.
 
-###### Art. 33c[^116] Dispositions transitoires relatives à la modification du 29 septembre 2023
+###### Art. 33c[^123] Dispositions transitoires relatives à la modification du 29 septembre 2023
 
 <sup>1</sup> Les nouvelles prescriptions relatives à l’approvisionnement de base selon l’art. 6 sont applicables pour la première fois pour l’année tarifaire suivant l’entrée en vigueur de la modification du 29 septembre 2023. Le Conseil fédéral peut prévoir une période de transition plus longue pour certaines prescriptions, si cela est nécessaire à l’adaptation par les gestionnaires d’un réseau de distribution.
 
@@ -974,11 +1053,11 @@ L’imputation des coûts pour l’énergie d’ajustement, appliquée sur la ba
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.[^117]
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.[^124]
 
-<sup>3</sup> …[^118]
+<sup>3</sup> …[^125]
 
-Date de l’entrée en vigueur[^119]: 1<sup>er</sup> janv. 2008<br>Art. 21 et 22: 15 juillet 2007<br>Annexe ch. 2 (art. 8, al. 1, phrase introductive et 3 de la modification de la loi sur l’énergie): 1<sup>er</sup> avril 2008<br>Annexe ch. 2 (art. 7*a*, al. 2 et 3, de la modification de la loi sur l’énergie): <br>1<sup>er</sup> mai 2008<br>Les art. 13 al. 1, 2, et le l’annexe ch. 2 (dispositions restantes): 1<sup>er</sup> janvier 2009
+Date de l’entrée en vigueur[^126]: 1<sup>er</sup> janv. 2008<br>Art. 21 et 22: 15 juillet 2007<br>Annexe ch. 2 (art. 8, al. 1, phrase introductive et 3 de la modification de la loi sur l’énergie): 1<sup>er</sup> avril 2008<br>Annexe ch. 2 (art. 7*a*, al. 2 et 3, de la modification de la loi sur l’énergie): <br>1<sup>er</sup> mai 2008<br>Les art. 13 al. 1, 2, et le l’annexe ch. 2 (dispositions restantes): 1<sup>er</sup> janvier 2009
 
 Annexe 1
 
@@ -988,7 +1067,7 @@ Annexe 1
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^120]
+…[^127]
 
 Annexe
 
@@ -1095,88 +1174,95 @@ Nouveau lac d’accumulation de Trift, nouveau captage dans le Steingletscher, n
 [^33]: Introduite par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019, excepté l’art. 9d, en vigueur depuis le 1er juin 2021 (RO 2019 1349; FF 2016 3679).
 [^34]: Anciennement art. 9a.
 [^35]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^36]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^37]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025, sous réserve des al. 1, let. c et 2, let. c, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
-[^38]: RS 730.0
-[^39]: Introduite par le ch. I de la L du 20 déc. 2024 (Aides transitoires urgentes pour les producteurs de fer, d’acier et d’aluminium d’importance stratégique), en vigueur du 1er janv. 2025 au 31 déc. 2028 (RO 2024 787; FF 2024 710).
-[^40]: Abrogé par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, avec effet au 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^41]: Nouvelle teneur selon l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^42]: Abrogée par le ch. I de la LF du 12 déc. 2014, avec effet au 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
-[^43]: Nouvelle teneur selon l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^44]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
-[^45]: Introduit par le ch. I de la L du 20 déc. 2024 (Aides transitoires urgentes pour les producteurs de fer, d’acier et d’aluminium d’importance stratégique), en vigueur du 1er janv. 2025 au 31 déc. 2028 (RO 2024 787; FF 2024 710).
-[^46]: RS 814.310
-[^47]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025, sous réserve des al. 4, 5, let. a, et 6, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
-[^48]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^49]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^50]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^51]: RS 734.0
-[^52]: Introduit par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^53]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^54]: RS 531
-[^55]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^56]: Anciennement art. 15a. Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
-[^57]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^58]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 4999; FF 2016 8081 8103).
-[^59]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^60]: Introduite par l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie (RO 2017 6839; FF 2013 6771). Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^61]: Entre en vigueur le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
-[^62]: Introduit par l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie (RO 2017 6839; FF 2013 6771). Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^63]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^64]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^65]: Introduit par l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie (RO 2017 6839; FF 2013 6771). Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^66]: RS 235.1
-[^67]: Nouvelle teneur selon l’annexe 1 ch. II 59 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^68]: Entrent en vigueur le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
-[^69]: Introduite par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^70]: RS 730.0
-[^71]: Introduite par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^72]: RS 235.1
+[^36]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^37]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^38]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025, sous réserve des al. 1, let. c et 2, let. c, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^39]: RS 730.0
+[^40]: Introduite par le ch. I de la L du 20 déc. 2024 (Aides transitoires urgentes pour les producteurs de fer, d’acier et d’aluminium d’importance stratégique), en vigueur du 1er janv. 2025 au 31 déc. 2028 (RO 2024 787; FF 2024 710).
+[^41]: Abrogé par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, avec effet au 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^42]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^43]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^44]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^45]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^46]: Nouvelle teneur selon l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^47]: Abrogée par le ch. I de la LF du 12 déc. 2014, avec effet au 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
+[^48]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^49]: Introduit par le ch. I de la LF du 12 déc. 2014 (RO 2015 1309; FF 2014 3833 3843). Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^50]: Introduit par le ch. I de la L du 20 déc. 2024 (Aides transitoires urgentes pour les producteurs de fer, d’acier et d’aluminium d’importance stratégique), en vigueur du 1er janv. 2025 au 31 déc. 2028 (RO 2024 787; FF 2024 710).
+[^51]: RS 814.310
+[^52]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025, sous réserve des al. 4, 5, let. a, et 6, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^53]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^54]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^55]: Introduite par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^56]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^57]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^58]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^59]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^60]: RS 734.0
+[^61]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^62]: Introduit par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^63]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^64]: RS 531
+[^65]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^66]: Anciennement art. 15a. Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
+[^67]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^68]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 4999; FF 2016 8081 8103).
+[^69]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^70]: Introduite par l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie (RO 2017 6839; FF 2013 6771). Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^71]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^72]: Introduit par l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie (RO 2017 6839; FF 2013 6771). Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
 [^73]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^74]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^75]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^76]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^77]: Phrase introduite par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^78]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^79]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^80]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^81]: Introduite par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2021 (RO 2019 1349; FF 2016 3679).
-[^82]: Introduite par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2021 (RO 2019 1349; FF 2016 3679).
-[^83]: Introduite par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^84]: Abrogé par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, avec effet au 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^85]: RS 711
-[^86]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^87]: Anciennement art. 20a. Introduit par l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie (RO 2017 6839; FF 2013 6771). Nouvelle teneur selon l’annexe 1 ch. 15 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2022 232; 2023 650; FF 2017 2765).
-[^88]: RS 128
-[^89]: Abrogé par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, avec effet au 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^90]: Jusqu’au 31 déc. 2025, l’ancienne version de l’art. 22, al. 2, let. b et c s’applique (RO 2007 3425): 2 L’ElCom est notamment compétente pour: b. vérifier d’office les tarifs et la rémunération pour l’utilisation du réseau ainsi que les tarifs de l’électricité; les redevances et les prestations fournies à des collectivités publiques sont réservées; elle peut ordonner une réduction ou interdire une augmentation; c. statuer sur l’utilisation des recettes au sens de l’art. 17, al. 5.
-[^91]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025, sous réserve des let. b à d, en vigueur depuis le 1er janv. 2026 (RO 2024 679, 789; FF 2021 1666).
-[^92]: Introduit par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2021 (RO 2019 1349; FF 2016 3679).
-[^93]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^94]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^95]: Introduit par le ch. III de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
-[^96]: RS 172.010
-[^97]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^98]: Nouvelle expression selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679). Il n’a été tenu compte de cette modification que dans les dispositions mentionnées dans le RO.
-[^99]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^100]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^101]: Nouvelle teneur selon l’annexe 1 ch. II 59 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^102]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^103]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^104]: Abrogée par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, avec effet au 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^105]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^106]: Erratum de la CdR de l’Ass. féd. du 15 novembre 2023.
-[^107]: Introduite par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^108]: RS 313.0
+[^74]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^75]: Introduit par l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie (RO 2017 6839; FF 2013 6771). Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^76]: Introduite par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^77]: Introduite par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^78]: RS 730.0
+[^79]: Introduite par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^80]: RS 235.1
+[^81]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^82]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^83]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^84]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^85]: Phrase introduite par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^86]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^87]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^88]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^89]: Introduite par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2021 (RO 2019 1349; FF 2016 3679).
+[^90]: Introduite par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2021 (RO 2019 1349; FF 2016 3679).
+[^91]: Introduite par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^92]: Abrogé par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, avec effet au 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^93]: RS 711
+[^94]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^95]: Anciennement art. 20a. Introduit par l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie (RO 2017 6839; FF 2013 6771). Nouvelle teneur selon l’annexe 1 ch. 15 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2022 232; 2023 650; FF 2017 2765).
+[^96]: RS 128
+[^97]: Abrogé par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, avec effet au 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^98]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025, sous réserve des let. b à d, en vigueur depuis le 1er janv. 2026 (RO 2024 679; FF 2021 1666).
+[^99]: Introduit par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2021 (RO 2019 1349; FF 2016 3679).
+[^100]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^101]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^102]: Introduit par le ch. III de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^103]: RS 172.010
+[^104]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^105]: Nouvelle expression selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679). Il n’a été tenu compte de cette modification que dans les dispositions mentionnées dans le RO.
+[^106]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^107]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^108]: Nouvelle teneur selon l’annexe 1 ch. II 59 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^109]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^110]: RS 313.0
-[^111]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^112]: RS 711
-[^113]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
-[^114]: Introduit par le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 4999; FF 2016 8081 8103).
-[^115]: RO 2007 3425
+[^110]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^111]: Abrogée par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, avec effet au 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^112]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^113]: Erratum de la CdR de l’Ass. féd. du 15 novembre 2023.
+[^114]: Introduite par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^115]: RS 313.0
 [^116]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^117]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^118]: Abrogé par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, avec effet au 1er janv. 2025 (RO 2024 679; FF 2021 1666).
-[^119]: ACF du 27 juin 2007, O du 28 nov. 2007 (RO 2007 6827, 2008 45) et O du 14 mars 2008 (RO 2008 775)
-[^120]: Les mod. peuvent être consultées au RO 2007 3425.
+[^117]: RS 313.0
+[^118]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^119]: RS 711
+[^120]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
+[^121]: Introduit par le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 4999; FF 2016 8081 8103).
+[^122]: RO 2007 3425
+[^123]: Introduit par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^124]: Nouvelle teneur selon le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, en vigueur depuis le 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^125]: Abrogé par le ch. I 2 de la LF du 29 sept. 2023 relative à un approvisionnement en électricité sûr reposant sur des énergies renouvelables, avec effet au 1er janv. 2025 (RO 2024 679; FF 2021 1666).
+[^126]: ACF du 27 juin 2007, O du 28 nov. 2007 (RO 2007 6827, 2008 45) et O du 14 mars 2008 (RO 2008 775)
+[^127]: Les mod. peuvent être consultées au RO 2007 3425.
