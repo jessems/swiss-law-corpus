@@ -1,515 +1,204 @@
 ---
 jurisdiction: "GR"
 number: "950.270"
-title: "Ausführungsbestimmungen zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
+title: "Verordnung über die Förderung von Wohnraum"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214547/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263473/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7706"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-950.270
+Verordnung über die Förderung von Wohnraum (VFW)
 
-Ausführungsbestimmungen zum Gesetz über den sozialen
-Wohnungsbau und die Verbesserung der Wohnverhältnisse
-im Berggebiet
-Vom 2. Dezember 1985 (Stand 1. Januar 2022)
+Vom 16. Dezember 2025 (Stand 1. Januar 2026)
 
-Gestützt auf Art. 35 der grossrätlichen Vollziehungsverordnung zum Gesetz über
-den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet vom 5. Oktober 19841)
-von der Regierung erlassen am 2. Dezember 1985
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung[^1]
 
-1. Allgemeines
-Art. 1 *
-Zuständige kantonale Amtsstelle
-1
-Zuständige kantonale Amtsstelle ist das Amt für Landwirtschaft und Geoinformation (Amt).
-Art. 2
-Bedürfnisnachweis
-1
-Die Gemeinde hat nachzuweisen, dass für mietzinsgünstige Wohnungen ein Bedürfnis besteht.
-Art. 3
-Baupolizei
-1
-Die baupolizeilichen Vorschriften müssen eingehalten werden.
-2
-Vorbehalten bleiben die Bestimmungen dieser Ausführungsbestimmungen, soweit
-sie strengere Anforderungen enthalten.
-Art. 4
-Änderungen
-1
-Projektänderungen sowie nachträgliche Um- und Ausbauarbeiten bedürfen der vorgängigen Zustimmung des Amtes. *
+von der Regierung erlassen am 16. Dezember 2025
 
-1)
+# 1. Allgemeine Bestimmungen
 
-BR 950.260
+###### Art. 1 Zuständigkeiten
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Zuständiges Departement ist das Departement für Volkswirtschaft und Soziales (Departement).
 
-1
+<sup>2</sup> Zuständige Dienststelle ist das Amt für Landwirtschaft und Geoinformation (Amt).
 
-950.270
-2
+<sup>3</sup> Das Amt ist zuständig für die Gewährung von Darlehen und Beiträgen im Rahmen seiner Finanzkompetenz, für die Sistierung der Amortisation und die Verlängerung der Laufzeit der Darlehen sowie für die Ablehnung von Gesuchen.
 
-Die Zustimmung wird erteilt, wenn die Auflagen und Bedingungen eingehalten
-werden.
-Art. 5
-Zweckentfremdung
-1
-Eine Zweckentfremdung liegt vor, wenn
-a)
-Räume ganz oder teilweise zu andern als zu Wohnzwecken verwendet werden;
-b)
-eine Wohnung als Zweit- oder Ferienwohnung verwendet wird;
-c)
-die massgebenden Einkommens- oder Vermögensgrenzen überschritten werden;
-d)
-die verfügten Mietzinse überschritten werden.
-Art. 6
-Sistierung
-1
-In unverschuldeten Härtefällen kann die Amortisation von Darlehen auf begründetes Gesuch hin durch das Departement für Volkswirtschaft und Soziales sistiert werden. *
-2
-Dabei kann die Amortisationszeit auf höchstens 20 Jahre verlängert werden.
-Art. 6a *
-Einkommens- und Vermögensgrenze
-1
-Die Einkommens- und Vermögensgrenzen gemäss Artikel 12 der Vollziehungsverordnung zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der
-Wohnverhältnisse im Berggebiet gelten auch für Projekte zur Verbesserung der
-Wohnverhältnisse im Berggebiet.
-Art. 7 *
-Anpassung der Einkommens- und Vermögensgrenze
-1
-Die Anpassung der Einkommens- und Vermögensgrenze gemäss Artikel 8 und 12
-der Vollziehungsverordnung zum Gesetz über den sozialen Wohnungsbau und die
-Verbesserung der Wohnverhältnisse im Berggebiet erfolgt jeweils analog der Anpassung dieser Ansätze auf Bundesebene bei einer Veränderung des Landesindexes der
-Konsumentenpreise um 10 Prozent.
-Art. 8
-Beitrag Dritter
-1
-Ausnahmsweise können Dritte die gemäss Artikel 22 der Vollziehungsverordnung
-zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet festgelegten Beiträge der Gemeinden übernehmen.
+###### Art. 2 Aufgabenübertragung
 
-2
+<sup>1</sup> Der Vollzug der Förderung des gemeinnützigen Wohnungsbaus wird teilweise den beiden Dachorganisationen des gemeinnützigen Wohnungsbaus[^2] übertragen.
 
-950.270
-2. Bauliche Mindestanforderungen und zulässige
-Erstellungskosten
-Art. 9
-Bauliche Anforderungen, Nettowohnfläche, Zimmerfläche
-1
-Die baulichen Anforderungen, die minimalen Nettowohnflächen sowie die minimalen Zimmerflächen richten sich nach den bundesrechtlichen Vorschriften.
-2
-Der vom Bundesamt für Wohnungswesen jeweils herausgegebene «Technische
-Anhang» ist verbindlich.
-3
-Die Anforderungen, Nettowohn- und Zimmerflächen für Projekte zur Verbesserung der Wohnverhältnisse im Berggebiet sind im Anhang festgelegt. *
-Art. 10
-Kostengrenze
-1
-Die nachstehenden zulässigen Erstellungskosten dürfen nicht überschritten werden *
-Wohnungsgrösse
+<sup>2</sup> Die Zuständigkeit der beiden Dachorganisationen richtet sich entsprechend der Mitgliedschaft der gesuchstellenden Wohnbauträgerschaft.
 
-Nettowohnfläche
+<sup>3</sup> Der Umfang der übertragenen Aufgaben und die Finanzierung wird zwischen dem Departement und der jeweiligen Dachorganisation in einem Leistungsauftrag festgelegt.
 
-Erstellungskosten
+<sup>4</sup> Entscheidkompetenzen werden nicht übertragen. Die Dachorganisationen geben zuhanden der zuständigen Behörden Empfehlungen ab.
 
-4 Zimmer
+###### Art. 3 Begriffe und Definitionen
 
-89 m²
+<sup>1</sup> Es gelten folgende Begriffe:
 
-Fr. 360 000.–
+- a) Berg- und Hügelgebiet: die Bergzonen I–IV und die Hügelzone gemäss Bundesrecht[^3];
+- b) Anlagekosten: Grundstücks- und Erstellungskosten beziehungsweise Erwerbskosten;
+- c) Grundstückskosten: die Kosten und Nebenkosten für den Grundstückserwerb, die Aufwendungen für Abfindungen, für Planungsarbeiten und für die Finanzierung vor Baubeginn sowie die Kosten für die Groberschliessung inklusive Erschliessungsbeiträge an Gemeinden und Korporationen;
+- d) Erstellungskosten: die Kosten für Vorbereitungsarbeiten, Gebäude, Umgebungs- und Erschliessungsarbeiten sowie die Auslagen für die Baunebenkosten;
+- e) Erwerbskosten: der Kaufpreis zuzüglich Notariatskosten, Grundbuchkosten und Handänderungssteuern.
 
-5 Zimmer
+<sup>2</sup> Erneuerungskosten entsprechen sinngemäss den Erstellungskosten.
 
-100 m²
+<sup>3</sup> Für die Verbesserung der Wohnverhältnisse im Berggebiet gilt zudem:
 
-Fr. 435 000.–
+- a) bei einem Erwerb kombiniert mit einer Erneuerung werden als Anlagekosten sowohl die Erwerbs- als auch die Erneuerungskosten berücksichtigt;
+- b) bei einem Erwerb kombiniert mit einem Abbruch und Wiederaufbau werden als Anlagekosten nur die Erstellungskosten für den Wiederaufbau berücksichtigt;
+- c) die Kosten werden aufgrund der entsprechenden Positionen gemäss Baukostenplan der Schweizerischen Zentralstelle für Baurationalisierung (BKP) ermittelt.
 
-6 Zimmer
+# 2. Förderung des gemeinnützigen Wohnungsbaus
 
-107 m²
+###### Art. 4 Amortisation der Darlehen
 
-Fr. 480 000.–
+<sup>1</sup> Der Zeitpunkt für den Beginn der Amortisation wird im Einzelfall festgelegt.
 
-2
+<sup>2</sup> In unverschuldeten Härtefällen kann auf begründetes Gesuch hin die Amortisation der Darlehen sistiert werden.
 
-Die maximalen Erstellungskosten gemäss Absatz 1 erhöhen sich bei Eigentumswohnungen um 10 Prozent und bei Einfamilienhäusern um 35 Prozent.
-3
-Für halbe Zimmereinheiten erhöhen sich die Kostengrenzen gemäss Absatz 1 um
-10 000 Franken.
-4
-Die Kostengrenzen für Projekte zur Verbesserung der Wohnverhältnisse im Berggebiet sind im Anhang festgelegt. *
-5
-Die Regierung kann im Einzelfall bei Vorliegen besonderer Verhältnisse diese
-Kostengrenzen bis zu 10 Prozent heraufsetzen. *
-Art. 11
-Anrechnung als halbe Zimmer *
-1
-Als halbe Zimmer gelten:
-a)
-Wohnküchen mit einer Nettofläche von mindestens 11 m²;
-b)
-Wohndielen oder Essplätze mit Fenstern ins Freie und einer verkehrsfreien
-Fläche von mindestens 6 m²;
-c)
-Zimmer ausserhalb des Wohnungsabschlusses von mehr als 6 und weniger als
-10 m² Nettofläche.
-Art. 12
-Abweichungen
-1
-Bei Wohnungserneuerungen können Abweichungen von den baulichen Mindestanforderungen gemäss Artikel 9 gestattet werden.
-3
+<sup>3</sup> Bei einer Sistierung kann die Laufzeit der Darlehen um höchstens zehn Jahre verlängert werden.
 
-950.270
-Art. 13 *
-Kostenüberschreitung
-1
-Das Amt kann ausnahmsweise Überschreitungen der Erstellungskostengrenzen zulassen bei:
-a)
-erschwerten Bauverhältnissen;
-b)
-Wohnungen für Betagte und Invalide.
-Art. 14 *
+###### Art. 5 Gesuche
 
-…
+<sup>1</sup> Das Gesuch um eine Förderung durch den Kanton ist bei der zuständigen Dachorganisation einzureichen. Es gilt als gestellt, wenn für Wohnbauten, die im Kanton liegen, ein Gesuch um eine Förderung durch den Bund eingereicht wird.
 
-3. Kostenbegriffe
-Art. 15
-Anlagekosten
-1
-Die beitragsberechtigten Kosten setzen sich zusammen aus den Grundstück- und
-den Erstellungskosten.
-Art. 16
-Grundstückkosten, Baurechtszins
-1
-Die Grundstückkosten entsprechen der Position 0 des Baukostenplans der Schweizerischen Zentralstelle für Baurationalisierung (BKP).
-2
-Die Grundstückkosten oder der zum Zinssatz der 1. Hypothek kapitalisierte Baurechtszins dürfen in der Regel 25 Prozent der Anlagekosten nicht überschreiten.
-Art. 17
-Erstellungskosten
-1
-Die Erstellungskosten setzen sich zusammen aus den Vorbereitungsarbeiten (BKP
-Position 1), dem Gebäude (BKP Position 2), den Umgebungsarbeiten (BKP Position
-4) und den Baunebenkosten (BKP Position 5).
+# 3. Verbesserung der Wohnverhältnisse im Berggebiet
 
-4. Verfahren
-Art. 18 *
-Gesuche
-1
-Gesuche sind beim Amt einzureichen.
-2
-Soweit nicht kantonales Recht Anwendung findet, richtet sich das Verfahren nach
-den bundesrechtlichen Vorschriften.
-3
-Das Amt kann Weisungen erlassen und Merkblätter herausgeben. Diese bedürfen
-der Genehmigung durch das Departement für Volkswirtschaft und Soziales.
+###### Art. 6 Voraussetzungen
 
-5. Inkrafttreten
-Art. 19
-Inkrafttreten
-1
-Diese Ausführungsbestimmungen treten auf den 1. Januar 1986 in Kraft.
-4
+<sup>1</sup> Das steuerbare Einkommen und Vermögen müssen in drei aufeinanderfolgenden Jahren unterhalb der festgelegten Einkommens- und Vermögensgrenzen liegen.
 
-950.270
+###### Art. 7 Wirtschaftliche Leistungsfähigkeit
+
+<sup>1</sup> Die wirtschaftliche Leistungsfähigkeit ist ausgeschöpft, wenn einer Erwerbstätigkeit in angemessenem, zumutbarem Umfang nachgegangen wird und wenn vorhandene Ertragsmöglichkeiten genutzt werden.
+
+###### Art. 8 Finanzierung und Tragbarkeit
+
+<sup>1</sup> Die finanziellen Lasten unter Ausschluss der Verzinsung des Eigenkapitals müssen für die Personen und Familien, die für ihre Wohnbaute Beiträge erhalten, in einem angemessenen Verhältnis zum Einkommen und Vermögen stehen.
+
+<sup>2</sup> Die Finanzierung und die Tragbarkeit der Investition werden aufgrund der Anlagekosten beurteilt und müssen mittels eines mehrjährigen Budgets ausgewiesen sein.
+
+###### Art. 9 Anpassung der Einkommens- und Vermögensgrenzen
+
+<sup>1</sup> Die Einkommens- und Vermögensgrenzen werden angepasst, wenn der Landesindex der Konsumentenpreise (LIK) sich jeweils um 10 Prozent verändert. Der erste massgebende Zeitpunkt ist der Juni 2025.
+
+<sup>2</sup> Die Grenzen gemäss Artikel 7 Absatz 1 des Gesetzes[^4] betragen 60 000 beziehungsweise 170 000 Franken, diejenigen nach Artikel 7 Absatz 2 des Gesetzes 3000 beziehungsweise 20 000 Franken[^5].
+
+###### Art. 10 Grundsätzliche Anforderungen
+
+<sup>1</sup> Beiträge werden nur für zweckmässige, nach wirtschaftlichen Grundsätzen und gemäss dem Stand der Bautechnik ausgeführte Wohnbauten ausgerichtet.
+
+<sup>2</sup> Beiträge werden nur für wesentliche Investitionen ausgerichtet. Untergeordnete Unterhalts- und Reparaturarbeiten sind nicht beitragsberechtigt. Es werden keine Beiträge unter 15 000 Franken gewährt.
+
+<sup>3</sup> Projektänderungen sowie nachträgliche Um- und Ausbauarbeiten bedürfen der vorgängigen Zustimmung des Amts.
+
+###### Art. 11 Bauliche Anforderungen
+
+<sup>1</sup> Die Anforderungen an die Grösse der Wohnbaute und an das minimale Raumprogramm sind im Anhang festgelegt. Bei Erneuerungen und Erwerben bestehender Wohnbauten sind in Ausnahmefällen Abweichungen möglich.
+
+<sup>2</sup> Die Anforderungen an das behindertengerechte Bauen müssen erfüllt sein. Bei Erneuerungen und Erwerben bestehender Wohnbauten sowie bei unverhältnismässigen Mehrkosten aufgrund dieser Anforderungen sind in Ausnahmefällen Abweichungen möglich.
+
+###### Art. 12 Kostengrenzen
+
+<sup>1</sup> Die Grenzen für die Anlagekosten ohne Grundstückskosten sind im Anhang festgelegt. Sie erhöhen oder vermindern sich jeweils gemäss dem letzten Stand des Schweizerischen Baupreisindex für den Hochbau in der Region Ostschweiz im Vorjahr.
+
+<sup>2</sup> Pro Wohneinheit wird höchstens ein Autoabstellplatz berücksichtigt.
+
+<sup>3</sup> Im Einzelfall können die Kostengrenzen bei Vorliegen besonderer Verhältnisse um bis zu 10 Prozent erhöht werden, namentlich bei erschwerten Bauverhältnissen, besonderen planerischen Auflagen, Wohnbauten für betagte Personen oder bei behindertengerechtem Bauen.
+
+###### Art. 13 Handänderung und Vermietung
+
+<sup>1</sup> Handänderungen sind nur mit Genehmigung des Amts zulässig. Diese wird erteilt, wenn die übernehmende Person die Voraussetzungen, Auflagen und Bedingungen einhält. Werden Liegenschaftsgewinne erzielt, so sind die Beiträge im Rahmen dieser Gewinne nach Abzug der Gewinnsteuern zu erstatten.
+
+<sup>2</sup> Eine gänzliche oder teilweise Vermietung ist nur mit Genehmigung des Amts zulässig. Diese wird erteilt, wenn die Mieterschaft sinngemäss die Voraussetzungen erfüllt und der Mietzins nicht unangemessen ist.
+
+###### Art. 14 Grundlegende und dauernde Überschreitung
+
+<sup>1</sup> Eine grundlegende und voraussichtlich dauernde Überschreitung der Einkommens- oder Vermögensgrenzen liegt vor, wenn sie mindestens 30 Prozent beträgt und in drei aufeinanderfolgenden Jahren erfolgt.
+
+###### Art. 15 Erstattung der Beiträge
+
+<sup>1</sup> Bei Zweckentfremdungen, fehlender Genehmigung bei Handänderungen und Vermietungen oder bei Vorliegen anderer Rückerstattungsgründe sind die Beiträge anteilsmässig zu erstatten.
+
+###### Art. 16 Gesuche
+
+<sup>1</sup> Gesuche um Förderbeiträge sind beim Amt nach dessen Vorgaben einzureichen.
+
+###### Art. 17 Annahmeerklärung
+
+<sup>1</sup> Gegenüber dem Amt ist innert 30 Tagen seit Mitteilung des Entscheids über die Beitragszusicherung vorbehaltlos und schriftlich zu erklären, dass die an die Zusicherung geknüpften Auflagen und Bedingungen angenommen werden. Bei nicht fristgerechter Annahme fällt der Entscheid über die Beitragszusicherung dahin.
+
+###### Art. 18 Weisungen
+
+<sup>1</sup> Das Amt kann mit Genehmigung des Departements Weisungen erlassen.
+
+# 4. Weitere Bestimmungen
+
+###### Art. 19 Übergangsbestimmung
+
+<sup>1</sup> Erfolgte der erstinstanzliche Förderentscheid vor dem Inkrafttreten des Gesetzes[^6] und dieser Verordnung, so bleibt das bisherige Recht anwendbar.
+
+# A1 Anhang 1: Grösse der Wohnbaute, minimales Raumprogramm und Kostengrenzen (Art. 11 und Art. 12)
+
+###### Art. A1-1 Grösse der Wohnbaute und minimales Raumprogramm gemäss Art. 11
+
+<sup>1</sup> In Mitberücksichtigung der Verordnung über Nettowohnflächen und Raumprogramm sowie über Ausstattung von Küche und Hygienebereich (SR 843.142.3) werden folgende Mindestflächen festgelegt (Zimmerzahl ohne Küche, Bad und WC):
+
+| Zimmer | Minimale Nettowohnfläche | Gemei nschaf tsbereich | Schlaf- und Arbeits räume | Küche | Bad, WC | Separates WC | Restflächen |
+|---|---|---|---|---|---|---|---|
+| 2 | 50 m² | 18 m² | 14 m² | 5 m² | 4 m² | - | 9 m² |
+| 3 | 65 m² | 20 m² | 26 m² | 5.5 m² | 4.5 m² | - | 9 m² |
+| 4 | 85 m² | 22 m² | 38 m² | 6 m² | 5.5 m² | 1.5 m² | 12 m² |
+| 5 | 105 m² | 24 m² | 50 m² | 6.5 m² | 6 m² | 1.5 m² | 17 m² |
+| 6 | 125 m² | 26 m² | 62 m² | 7 m² | 6.5 m² | 1.5 m² | 22 m² |
+
+###### Art. A1-2 Kostengrenzen gemäss Art. 12
+
+<sup>1</sup> Die Grenzen für die Anlagekosten ohne Grundstückskosten gemäss schweizerischem Baupreisindex, Hochbau, Region Ostschweiz, Stand Oktober 2024 = 115.7 Punkte (Basis Oktober 2020 = 100 Punke), betragen (Zimmerzahl ohne Küche, Bad und WC):
+
+| Zimmer | Wohnung | Einfamilienhaus |
+|---|---|---|
+| 2 | Fr. 337'600.00 | - |
+| 2.5 | Fr. 375'300.00 | - |
+| 3 | Fr. 414'000.00 | Fr. 548'000.00 |
+| 3.5 | Fr. 458'300.00 | Fr. 588'900.00 |
+| 4 | Fr. 503'700.00 | Fr. 631'000.00 |
+| 4.5 | Fr. 544'600.00 | Fr. 688'600.00 |
+| 5 | Fr. 585'600.00 | Fr. 745'000.00 |
+| 5.5 | Fr. 627'700.00 | Fr. 783'800.00 |
+| 6 | Fr. 668'600.00 | Fr. 822'500.00 |
+| 6.5 | Fr. 710'700.00 | Fr. 853'500.00 |
+| 7 | - | Fr. 885'600.00 |
+| 7.5 | - | Fr. 917'700.00 |
+
+<sup>2</sup> Parkplätze:
+
+- a) Garage oder Einstellplatz: Fr. 34'300.00
+- b) Gedeckter Parkplatz: Fr. 21'000.00
+- c) Parkplatz im Freien: Fr. 8'800.00
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-02.12.1985
-24.10.2006
-24.10.2006
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-01.03.2022
 
-Inkrafttreten
-01.01.1986
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2022
-
-Element
-Erlass
-Art. 4 Abs. 1
-Art. 6 Abs. 1
-Art. 1
-Art. 6a
-Art. 7
-Art. 9 Abs. 3
-Art. 10 Abs. 1
-Art. 10 Abs. 4
-Art. 10 Abs. 5
-Art. 11
-Art. 13
-Art. 14
-Art. 18
-Anhang 1
-
-Änderung
-Erstfassung
-geändert
-geändert
-totalrevidiert
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-totalrevidiert
-aufgehoben
-totalrevidiert
-Inhalt geändert
-
-AGS Fundstelle
-2007, 4307
-2007, 4307
-2022-013
-
-5
-
-950.270
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 16.12.2025 | 01.01.2026 | Erlass | Erstfassung | 2025-076 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 1
-Art. 4 Abs. 1
-Art. 6 Abs. 1
-Art. 6a
-Art. 7
-Art. 9 Abs. 3
-Art. 10 Abs. 1
-Art. 10 Abs. 4
-Art. 10 Abs. 5
-Art. 11
-Art. 13
-Art. 14
-Art. 18
-Anhang 1
 
-6
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.12.2025 | 01.01.2026 | Erstfassung | 2025-076 |
 
-Beschluss
-02.12.1985
-27.11.2007
-24.10.2006
-24.10.2006
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-27.11.2007
-01.03.2022
-
-Inkrafttreten
-01.01.1986
-01.01.2008
-01.01.2007
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2022
-
-Änderung
-Erstfassung
-totalrevidiert
-geändert
-geändert
-eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-totalrevidiert
-aufgehoben
-totalrevidiert
-Inhalt geändert
-
-AGS Fundstelle
-2007, 4307
-2007, 4307
-2022-013
-
-950.270-A1
-
-Anhang 1: Art. 9 Abs. 3 und Art. 10 Abs. 4
-(Stand 1. Januar 2022)
-
-In Anlehnung an den technischen Anhang für Eigentumswohnungen und Einfamilienhäuser des Bundesamtes für Wohnungswesen (BWO) vom Februar 1998 werden
-folgende baulichen Anforderungen für Projekte zur Verbesserung der Wohnverhältnisse im Berggebiet erlassen:
-
-1. Wohngrösse und minimales Raumprogramm
-Zimmerzahl
-ohne Küche,
-Bad und WC
-
-2
-3
-4
-5
-6
-
-GemeinMinimale
-Nettowohnflä- schaftsbe2
-reich m2
-che m
-
-50
-65
-85
-105
-125
-
-18
-20
-22
-24
-26
-
-Schlaf- und Küche m2
-Arbeitsräume m2
-
-14
-26
-38
-50
-62
-
-5
-5,5
-6
-6,5
-7
-
-Bad,
-WC m2
-
-Separates
-WC m2
-
-Restflächen
-m2
-
-4
-4,5
-5,5
-6
-6,5
-
-1,5
-1,5
-1,5
-
-9
-9
-12
-17
-22
-
-2. Garage
-Pro Eigentumswohnung oder Einfamilienhaus wird maximal nur eine Garage oder
-ein Einstellhallenplatz berücksichtigt.
-
-3. Behindertengerechtes Bauen
-Die Anforderungen an das behindertengerechte Bauen müssen erfüllt sein. Die Türbreite beträgt mindestens 80 cm, die Gangbreite mindestens 1,2 m und die Treppenbreite mindestens 1,0 m.
-Bei bestehenden Wohnungen und Einfamilienhäusern, bei Erneuerungen oder falls
-die zu ergreifenden Massnahmen unverhältnismässig hohe Mehrkosten verursachen,
-sind in Ausnahmefällen Abweichungen möglich.
-
-1
-
-950.270-A1
-4. Kostengrenzen
-Die nachstehenden zulässigen Erstellungskosten für Projekte zur Verbesserung der
-Wohnverhältnisse im Berggebiet dürfen nicht überschritten werden (Art. 10 Abs. 4).
-Sie entsprechen einem Baupreisindex von 130,1 Punkten (Stand Oktober 2021, Region Ostschweiz, Basis Oktober 1998 = 100 Punkte).
-Zimmerzahl ohne Küche,
-Reihen- und EinfamilienStockwerkeigentum
-Bad und WC
-haus Fr.
-Fr.
-2
-305 000.–
-2,5
-339 000.–
-3
-374 000.–
-495 000.–
-3,5
-414 000.–
-532 000.–
-4
-455 000.–
-570 000.–
-4,5
-492 000.–
-622 000.–
-5
-529 000.–
-673 000.–
-5,5
-567 000.–
-708 000.–
-6
-604 000.–
-743 000.–
-6,5
-642 000.–
-771 000.–
-7
-800 000.–
-7,5
-829 000.–
-Für Garagen, Einstell- oder Parkplätze werden in der Regel folgende Zuschläge
-gewährt:
-Pro Garage oder Einstellplatz
-Fr. 31 000.–
-Pro gedeckter Parkplatz
-Fr. 19 000.–
-Pro Parkplatz im Freien
-Fr. 8000.–
-Die zulässigen Erstellungskosten erhöhen oder vermindern sich entsprechend dem
-Baupreisindex, Region Ostschweiz, jeweils gemäss dem Stand im Oktober des Vorjahres.
-Die Finanzier- und Tragbarkeit wird aufgrund der Anlagekosten beurteilt. Die Kostenlimiten können aufgrund der regionalen Unterschiede (Standort, Bauart) tiefer
-oder höher angesetzt werden.
-
-2
+[^1]: BR 110.100
+[^2]: Es sind dies einerseits der Verein "wohnbaugenossenschaften schweiz – verband der gemeinnützigen wohnbauträger" und andrerseits die Genossenschaft "WOHNEN SCHWEIZ Genossenschaft – Verband der Baugenossenschaften"
+[^3]: Verordnung über den landwirtschaftlichen Produktionskataster und die Ausscheidung von Zonen (Landwirtschaftliche Zonen-Verordnung; SR 912.1)
+[^4]: BR 950.250
+[^5]: Gemäss Stand des LIK im Juni 2025: 107,8 Punkte (Basis Dezember 2020 = 100 Punkte)
+[^6]: BR 950.250

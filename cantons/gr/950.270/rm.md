@@ -1,566 +1,204 @@
 ---
 jurisdiction: "GR"
 number: "950.270"
-title: "Ausführungsbestimmungen zum Gesetz über den sozialen Wohnungsbau und die Verbesserung der Wohnverhältnisse im Berggebiet"
+title: "Verordnung über die Förderung von Wohnraum"
 lang: "rm"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214547/rm"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263473/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7706"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-950.270
+Ordinaziun davart la promoziun d'abitaziuns (OPA)
 
-Disposiziuns executivas tar la lescha davart la construcziun
-d'abitaziuns socialas e la meglieraziun da las relaziuns
-d'abitar en il territori da muntogna
-dals 02-12-1985 (versiun dals 01-01-2022)
+dals 16-12-2025 (versiun dals 01-01-2026)
 
-sa basond sin l'art. 35 da l'ordinaziun executiva dal cussegl grond tar la lescha davart
-la construcziun d'abitaziuns socialas e la meglieraziun da las relaziuns d'abitar en il
-territori da muntogna dals 5 d'october 19841)
-relaschada da la regenza ils 2 da december 1985
+Sa basond sin l'art. 45 al. 1 da la Constituziun chantunala[^1]
 
-1. En general
-Art. 1 *
-Uffizi chantunal cumpetent
-1
-L'uffizi chantunal cumpetent è l'uffizi d'agricultura e da geoinfurmaziun (uffizi).
-Art. 2
-Cumprova dal basegn
-1
-La vischnanca sto cumprovar ch'i dettia in basegn per abitaziuns cun in tschains da
-locaziun favuraivel.
-Art. 3
-Polizia da construcziun
-1
-Las prescripziuns da la polizia da construcziun ston vegnir observadas.
-2
-Resalvadas restan las disposiziuns da questas disposiziuns executivas, uschenavant
-ch'ellas cuntegnan pretensiuns pli severas.
-Art. 4
-Midadas
-1
-Midadas da project sco er lavurs posteriuras da renovaziun e da cumplettaziun
-basegnan il consentiment precedent da l'uffizi. *
-2
-Il consentiment vegn dà, sche las pretensiuns e cundiziuns vegnan observadas.
+relaschada da la Regenza ils 16 da december 2025
 
-1)
+# 1. Disposiziuns generalas
 
-DG 950.260
+###### Art. 1 Cumpetenzas
 
-* tabellas da las modificaziuns a la fin dal relasch
+<sup>1</sup> Il departament cumpetent è il Departament d'economia publica e fatgs socials (departament).
 
-1
+<sup>2</sup> Il post chantunal cumpetent è l'Uffizi d'agricultura e da geoinfurmaziun (uffizi).
 
-950.270
-Art. 5
-Utilisaziun per in auter intent
-1
-In'utilisaziun per in auter intent exista, sche:
-a)
-ils locals vegnan utilisads dal tuttafatg u per part per auters intents che quels
-d'abitar;
-b)
-in'abitaziun vegn utilisada sco abitaziun secundara u sco abitaziun da
-vacanzas;
-c)
-las limitas decisivas d'entradas u da facultad vegnan surpassadas;
-d)
-ils tschains da locaziun disponids vegnan surpassads.
-Art. 6
-Suspensiun
-1
-En cas gravants senza culpa po – sin dumonda motivada – vegnir suspendida
-l'amortisaziun d'emprests da daners tras il departament d'economia publica e fatgs
-socials. *
-2
-En quest connex po vegnir prolungada la perioda d'amortisaziun sin maximalmain
-20 onns.
-Art. 6a *
-Limita d'entradas e da facultad
-1
-Las limitas d'entradas e da facultad tenor l'artitgel 12 da l'ordinaziun executiva tar
-la lescha davart la construcziun d'abitaziuns socialas e la meglieraziun da las
-relaziuns d'abitar en il territori da muntogna valan er per projects che servan a
-meglierar las relaziuns d'abitar en il territori da muntogna.
-Art. 7 *
-Adattaziun da la limita d'entradas e da facultad
-1
-L'adattaziun da la limita d'entradas e da facultad tenor ils artitgels 8 e 12 da
-l'ordinaziun executiva tar la lescha davart la construcziun d'abitaziuns socialas e la
-meglieraziun da las relaziuns d'abitar en il territori da muntogna vegn mintgamai
-fatga analogamain a l'adattaziun da questas tariffas sin plaun federal en cas d'ina
-midada da 10 pertschient da l'index naziunal dals pretschs da consum.
-Art. 8
-Contribuziun da terzas persunas
-1
-Excepziunalmain pon terzas persunas surpigliar las contribuziuns da las
-vischnancas ch'èn vegnidas fixadas tenor l'artitgel 22 da l'ordinaziun executiva tar la
-lescha davart la construcziun d'abitaziuns socialas e la meglieraziun da las relaziuns
-d'abitar en il territori da muntogna.
+<sup>3</sup> En il rom da sia cumpetenza finanziala è l'uffizi è cumpetent per conceder emprests e contribuziuns, per sistir l'amortisaziun, per prolungar la durada dals emprests sco er per refusar dumondas.
 
-2
+###### Art. 2 Delegaziun d'incumbensas
 
-950.270
-2. Pretensiuns da construcziun minimalas e custs da
-construcziun admissibels
-Art. 9
+<sup>1</sup> L'execuziun da la promoziun da la construcziun d'abitaziuns d'utilitad publica vegn delegada per part a las duas organisaziuns da tetg da la construcziun d'abitaziuns d'utilitad publica[^2].
 
-Pretensiuns da construcziun, surfatscha d'abitar netta, surfatscha da
-las stanzas
-1
-Las pretensiuns da construcziun, las surfatschas d'abitar nettas minimalas sco er las
-surfatschas minimalas da las stanzas sa drizzan tenor las prescripziuns dal dretg
-federal.
-2
-La «agiunta tecnica» che vegn mintgamai edida da l'uffizi federal d'abitaziuns è
-impegnativa.
-3
-Las pretesiuns, las surfatschas d'abitar nettas e las surfatschas da las stanzas per
-projects che servan a meglierar las relaziuns d'abitar en il territori da muntogna èn
-definidas en l'agiunta. *
-Art. 10
-Limita dals custs
-1
-Ils suandants custs da construcziun admissibels na dastgan betg vegnir
-surpassads: *
-Grondezza da
-l'abitaziun
+<sup>2</sup> La cumpetenza da las duas organisaziuns da tetg sa drizza tenor la commembranza da las patrunas e dals patruns da construcziun d'abitaziuns d'utilitad publica ch'inoltreschan la dumonda.
 
-Surfatscha d'abitar
-netta
+<sup>3</sup> La dimensiun da las incumbensas delegadas e la finanziaziun vegnan fixadas en ina incarica da prestaziun tranter il departament e l'organisaziun da tetg respectiva.
 
-Custs da construcziun
+<sup>4</sup> Cumpetenzas da decisiun na vegnan betg delegadas. Las organisaziuns da tetg fan recumandaziuns per mauns da las autoritads cumpetentas.
 
-4 stanzas
+###### Art. 3 Noziuns e definiziuns
 
-89 m²
+<sup>1</sup> Valair valan las suandantas noziuns:
 
-360 000 francs
+- a) territori da muntogna e da collinas: las zonas da muntogna I–IV e la zona da collinas tenor il dretg federal[^3];
+- b) custs d'investiziun: ils custs per il terren ed ils custs da construcziun respectivamain ils custs d'acquist;
+- c) custs per il terren: ils custs ed ils custs accessorics per acquistar il terren, ils custs per indemnisaziuns, per lavurs da planisaziun e per la finanziaziun avant il cumenzament da las lavurs da construcziun sco er ils custs per l'avertura generala, inclusiv las contribuziuns d'avertura a vischnancas ed a corporaziuns;
+- d) custs da construcziun: ils custs per lavurs preparatoricas, per edifizis, per lavurs da conturn e d'avertura sco er las expensas per ils custs da construcziun accessorics;
+- e) custs d'acquist: il pretsch da cumpra, plus custs da notariat, custs dal register funsil e taglias sin midada da maun.
 
-5 stanzas
+<sup>2</sup> Ils custs da renovaziun vegnan calculads analogamain als custs da construcziun.
 
-100 m²
+<sup>3</sup> Per la meglieraziun da las relaziuns d'abitar en il territori da muntogna vala plinavant il suandant:
 
-435 000 francs
+- a) sco custs d'investiziun en cas d'in acquist cumbinà cun ina renovaziun vegnan resguardads tant ils custs d'acquisiziun sco er ils custs da renovaziun;
+- b) sco custs d'investiziun en cas d'in acquist cumbinà cun ina demoliziun e cun ina reconstrucziun vegnan resguardads mo ils custs da construcziun per la reconstrucziun;
+- c) ils custs vegnan eruids sin basa da las posiziuns respectivas tenor il plan dals custs da construcziun (PCC) dal Center svizzer da studis per la raziunalisaziun da la construcziun.
 
-6 stanzas
+# 2. Promoziun da la construcziun d'abitaziuns d'utilitad publica
 
-107 m²
+###### Art. 4 Amortisaziun dals emprests
 
-480 000 francs
+<sup>1</sup> La data dal cumenzament da l'amortisaziun vegn fixada en il cas singul.
 
-2
+<sup>2</sup> En cas gravants resultads senza atgna culpa po l'amortisaziun dals emprests vegnir sistida sin basa d'ina dumonda motivada.
 
-Ils custs da construcziun maximals tenor l'alinea 1 s'augmentan per 10 pertschient
-tar las abitaziuns da proprietad e per 35 pertschient tar las chasas d'ina famiglia.
-3
-Per mesas unitads da stanzas s'augmentan las limitas dals custs tenor l'alinea 1 per
-10 000 francs.
-4
-Las limitas dals custs per projects che servan a meglierar las relaziuns d'abitar en il
-territori da muntogna èn definidas en l'agiunta. *
-5
-Sch'i dat relaziuns spezialas, po la regenza augmentar en il cas singul questas
-limitas dals custs fin a 10 pertschient. *
-Art. 11
-Tegnair quint sco mesas stanzas *
-1
-Sco mesas stanzas valan:
-a)
-cuschinas d'abitar cun ina surfatscha netta d'almain 11 m²;
-b)
-stivettas u secturs da mangiar cun fanestras al liber e cun ina surfatscha
-mobigliada d'almain 6 m²;
-c)
-stanzas ordaifer l'access a l'abitaziun da pli che 6 e da main che 10 m²
-surfatscha netta.
+<sup>3</sup> En cas d'ina sistida po la durada dals emprests vegnir prolungada per maximalmain 10 onns.
 
-3
+###### Art. 5 Dumondas
 
-950.270
-Art. 12
-Divergenzas
-1
-Sch'i vegnan renovadas abitaziuns, pon vegnir permessas divergenzas da las
-prestaziuns da construcziun minimalas tenor l'artitgel 9.
-Art. 13 *
-Surpassament dals custs
-1
-L'uffizi po permetter excepziunalmain surpassaments da las limitas dals custs da
-construcziun tar:
-a)
-cundiziuns da construcziun pli difficilas;
-b)
-abitaziuns per persunas attempadas e per persunas invalidas.
-Art. 14 *
+<sup>1</sup> La dumonda per ina promoziun tras il chantun sto vegnir inoltrada a l'organisaziun da tetg cumpetenta. La dumonda vala sco suttamessa, sch'i vegn inoltrada a la Confederaziun ina dumonda da promoziun per edifizis d'abitar ch'èn situads en il chantun.
 
-…
+# 3. Meglieraziun da las relaziuns d'abitar en il territori da muntogna
 
-3. Geners da custs
-Art. 15
-Custs d'investiziun
-1
-Ils custs cun dretg da contribuziuns sa cumponan dals custs dal bain immobigliar e
-dals custs da construcziun.
-Art. 16
-Custs dal bain immobigliar, tschains dal dretg da construcziun
-1
-Ils custs dal bain immobigliar correspundan a la posiziun 0 da la posiziun dals
-custs da construcziun dal center svizzer da studis per la raziunalisaziun da la
-construcziun (PCC).
-2
-Ils custs dal bain immobigliar u il tschains dal dretg da construcziun chapitalisà a la
-tariffa da tschains da la 1. ipoteca na dastgan per regla betg surpassar 25 pertschient
-dals custs d'investiziun.
-Art. 17
-Custs da construcziun
-1
-Ils custs da construcziun sa cumponan da las lavurs preparativas (PCC posiziun 1),
-da l'edifizi (PCC posiziun 2), da las lavurs da conturn (PCC posiziun 4) e dals custs
-da construcziun accessorics (PCC posiziun 5).
+###### Art. 6 Premissas
 
-4. Procedura
-Art. 18 *
-Dumondas
-1
-Las dumondas ston vegnir inoltradas a l'uffizi.
-2
-Uschenavant ch'i na vegn betg applitgà il dretg chantunal, sa drizza la procedura
-tenor las prescripziuns dal dretg federal.
-3
-L'uffizi po relaschar directivas e publitgar fegls d'infurmaziun. Quests fegls
-basegnan l'approvaziun dal departament d'economia publica e fatgs socials.
-4
+<sup>1</sup> Las entradas e la facultad suttamessas a la taglia ston esser durant 3 onns in suenter l'auter sut las limitas d'entrada e da facultad determinadas.
 
-950.270
-5. Entrada en vigur
-Art. 19
-Entrada en vigur
-1
-Questas disposiziuns executivas entran en vigur il 1. da schaner 1986.
+###### Art. 7 Capacitad economica
 
-5
+<sup>1</sup> La capacitad economica è exaurida, sch'i vegn pratitgada in'activitad da gudogn en ina dimensiun adequata e pretendibla e sche las pussaivladads da retgav existentas vegnan tratgas a niz.
 
-950.270
+###### Art. 8 Finanziaziun e supportabladad
+
+<sup>1</sup> Per las persunas e famiglias che survegnan contribuziuns per lur edifizi d'abitar ston las grevezzas finanzialas, senza la tschainsida da l'agen chapital, star en ina relaziun commensurada cun las entradas e cun la facultad.
+
+<sup>2</sup> La finanziaziun e la supportabladad da l'investiziun vegnan giuditgadas sin basa dals custs d'investiziun e ston vegnir cumprovadas en in preventiv da plirs onns.
+
+###### Art. 9 Adattaziun da las limitas d'entrada e da facultad
+
+<sup>1</sup> Las limitas d'entrada e da facultad vegnan mintgamai adattadas, sche l'index naziunal dals pretschs da consum (INPC) sa mida per 10 pertschient. L'emprim termin decisiv è il zercladur 2025.
+
+<sup>2</sup> Las limitas tenor l'artitgel 7 alinea 1 da la lescha[^4] importan 60 000 respectivamain 170 000 francs, las limitas tenor l'artitgel 7 alinea 2 da la lescha 3000 respectivamain 20 000 francs[^5].
+
+###### Art. 10 Pretensiuns generalas
+
+<sup>1</sup> Contribuziuns vegnan pajadas mo per edifizis d'abitar adequats, che vegnan construids tenor princips economics e tenor il stadi da la tecnica da construcziun.
+
+<sup>2</sup> Contribuziuns vegnan pajadas mo per investiziuns essenzialas. Lavurs da mantegniment e da reparatura subordinadas n'èn betg subvenziunablas. I na vegnan concedidas naginas contribuziuns sut 15 000 francs.
+
+<sup>3</sup> Per midadas da project sco er per lavurs da renovaziun e d'amplificaziun posteriuras dovri ordavant il consentiment da l'uffizi.
+
+###### Art. 11 Pretensiuns architectonicas
+
+<sup>1</sup> Las pretensiuns pertutgant la grondezza da l'edifizi d'abitar e pertutgant il program minimal da locals èn fixadas en l'agiunta. Divergenzas èn excepziunalmain pussaivlas per renovar e per acquistar edifizis d'abitar existents.
+
+<sup>2</sup> Las pretensiuns pertutgant il construir tenor ils basegns da persunas cun impediments ston esser ademplidas. Divergenzas èn excepziunalmain pussaivlas per renovar e per acquistar edifizis d'abitar existents sco er en cas da custs supplementars sproporziunads en consequenza da questas pretensiuns.
+
+###### Art. 12 Limita dals custs
+
+<sup>1</sup> Las limitas dals custs d'investiziun, senza custs per il terren, èn fixadas en l'agiunta. Las limitas s'augmentan u sa diminueschan mintgamai tenor l'ultim stadi da l'index svizzer dals custs da construcziun d'edifizis da l'onn precedent en la regiun Svizra Orientala.
+
+<sup>2</sup> Per unitad d'abitar vegn resguardada maximalmain ina plazza da parcar.
+
+<sup>3</sup> En cas da circumstanzas particularas pon las limitas dals custs vegnir auzadas en il cas singul per fin a 10 pertschient, en spezial en cas da relaziuns da construcziun pli difficilas, en cas da cundiziuns planisatoricas spezialas, en cas d'edifizis d'abitar per persunas attempadas u per construir tenor ils basegns da persunas cun impediments.
+
+###### Art. 13 Midada da maun e locaziun
+
+<sup>1</sup> Midadas da maun èn permessas mo cun l'approvaziun da l'uffizi. L'approvaziun vegn concedida, sche la persuna che surpiglia l'object observa las premissas, las cundiziuns e las pretensiuns. Sche la midada da maun porta in gudogn, ston las contribuziuns vegnir restituidas en il rom da quest gudogn, suenter la deducziun da las taglias sin il gudogn.
+
+<sup>2</sup> Ina locaziun totala u parziala è permessa mo cun l'approvaziun da l'uffizi. L'approvaziun vegn concedida, sche las locatarias ed ils locataris adempleschan confurm al senn las premissas e sch'il tschains da locaziun è adequat.
+
+###### Art. 14 Surpassament general e permanent
+
+<sup>1</sup> In surpassament general e previsiblamain permanent da las limitas d'entrada u da facultad è avant maun, sch'el importa almain 30 pertschient ed ha lieu durant 3 onns in suenter l'auter.
+
+###### Art. 15 Restituziun da las contribuziuns
+
+<sup>1</sup> En cas d'utilisaziuns per auters intents, en cas da midadas da maun u da locaziuns betg approvadas u en cas d'auters motivs da restituziun, ston las contribuziuns vegnir restituidas proporziunalmain.
+
+###### Art. 16 Dumondas
+
+<sup>1</sup> Las dumondas da contribuziun ston vegnir inoltradas a l'uffizi tenor sias prescripziuns.
+
+###### Art. 17 Decleraziun da l'acceptaziun
+
+<sup>1</sup> Entaifer 30 dis suenter la communicaziun da la decisiun davart la garanzia da contribuziun stoi vegnir declerà a l'uffizi senza resalvas ed en scrit, che las cundiziuns e pretensiuns che vegnan fixadas ensemen cun la garanzia, vegnian acceptadas. Sche la decleraziun n'arriva betg entaifer il termin prescrit, scroda la decisiun davart la garanzia da contribuziun.
+
+###### Art. 18 Directivas
+
+<sup>1</sup> Ensemen cun l'approvaziun dal departament po l'uffizi relaschar directivas.
+
+# 4. Ulteriuras disposiziuns
+
+###### Art. 19 Disposiziun transitorica
+
+<sup>1</sup> Sche l'emprima instanza ha decidì davart la promoziun avant l'entrada en vigur da la lescha[^6] e da questa ordinaziun, resta applitgabel il dretg vegl.
+
+# A1 Agiunta 1: Grondezza da l'edifizi d'abitar, program minimal da locals e limitas dals custs (art. 11 ed art. 12)
+
+###### Art. A1-1 Grondezza da l'edifizi d'abitar e program minimal da locals tenor l'art. 11
+
+<sup>1</sup> Resguardond l'Ordinaziun concernent la surfatscha abitabla ed il program da spazi ed er l'equipament da la cuschina e dal sectur igienic (CS 843.142.3) vegnan fixadas las suandantas surfatschas minimalas (dumber da stanzas senza cuschina, bogn e tualettas):
+
+| Stanza s | Surfats cha d'abita r netta minima la | Sectur comm unabel | Chomb ras da durmir e locals da lavur | Cuschi na | Bogn, tualett a | Tualett a separa da | Surfats chas restant as |
+|---|---|---|---|---|---|---|---|
+| 2 | 50 m² | 18 m² | 14 m² | 5 m² | 4 m² | - | 9 m² |
+| 3 | 65 m² | 20 m² | 26 m² | 5.5 m² | 4.5 m² | - | 9 m² |
+| 4 | 85 m² | 22 m² | 38 m² | 6 m² | 5.5 m² | 1.5 m² | 12 m² |
+| 5 | 105 m² | 24 m² | 50 m² | 6.5 m² | 6 m² | 1.5 m² | 17 m² |
+| 6 | 125 m² | 26 m² | 62 m² | 7 m² | 6.5 m² | 1.5 m² | 22 m² |
+
+###### Art. A1-2 Limitas dals custs tenor l'art. 12
+
+<sup>1</sup> Las limitas dals custs d'investiziun, senza custs per il terren, tenor l'index svizzer dals custs da construcziun d'edifizis, regiun Svizra Orientala, stadi da l'october 2024 = 115.7 puncts (basa: october 2020 = 100 puncts), importan (dumber da stanzas senza cuschina, bogn e tualettas):
+
+| Stanzas | Abitaziun | Chasa d'ina famiglia |
+|---|---|---|
+| 2 | fr. 337'600.00 | - |
+| 2.5 | fr. 375'300.00 | - |
+| 3 | fr. 414'000.00 | fr. 548'000.00 |
+| 3.5 | fr. 458'300.00 | fr. 588'900.00 |
+| 4 | fr. 503'700.00 | fr. 631'000.00 |
+| 4.5 | fr. 544'600.00 | fr. 688'600.00 |
+| 5 | fr. 585'600.00 | fr. 745'000.00 |
+| 5.5 | fr. 627'700.00 | fr. 783'800.00 |
+| 6 | fr. 668'600.00 | fr. 822'500.00 |
+| 6.5 | fr. 710'700.00 | fr. 853'500.00 |
+| 7 | - | fr. 885'600.00 |
+| 7.5 | - | fr. 917'700.00 |
+
+<sup>2</sup> Plazzas da parcar:
+
+- a) Garascha u parcadi en ina halla: fr. 34'300.00
+- b) Plazza da parcar sut tetg: fr. 21'000.00
+- c) Plazza da parcar al liber: fr. 8'800.00
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-02-12-1985
-24-10-2006
-24-10-2006
-27-11-2007
-27-11-2007
-27-11-2007
-27-11-2007
-27-11-2007
-27-11-2007
-27-11-2007
-27-11-2007
-27-11-2007
-27-11-2007
-27-11-2007
-01-03-2022
 
-6
-
-Entrada en vigur
-01-01-1986
-01-01-2007
-01-01-2007
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2022
-
-Element
-relasch
-Art. 4 al. 1
-Art. 6 al. 1
-Art. 1
-Art. 6a
-Art. 7
-Art. 9 al. 3
-Art. 10 al. 1
-Art. 10 al. 4
-Art. 10 al. 5
-Art. 11
-Art. 13
-Art. 14
-Art. 18
-Agiunta 1
-
-Modificaziun
-emprima versiun
-midada
-midada
-revisiun totala
-integraziun
-revisiun totala
-midada
-midada
-midada
-midada
-midada dal titel
-revisiun totala
-aboliziun
-revisiun totala
-midada dal cuntegn
-
-Publicaziun en la CUL
-2007, 4307
-2007, 4307
-2022-013
-
-950.270
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 16-12-2025 | 01-01-2026 | relasch | emprima versiun | 2025-076 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Art. 1
-Art. 4 al. 1
-Art. 6 al. 1
-Art. 6a
-Art. 7
-Art. 9 al. 3
-Art. 10 al. 1
-Art. 10 al. 4
-Art. 10 al. 5
-Art. 11
-Art. 13
-Art. 14
-Art. 18
-Agiunta 1
 
-Conclus
-02-12-1985
-27-11-2007
-24-10-2006
-24-10-2006
-27-11-2007
-27-11-2007
-27-11-2007
-27-11-2007
-27-11-2007
-27-11-2007
-27-11-2007
-27-11-2007
-27-11-2007
-27-11-2007
-01-03-2022
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 16-12-2025 | 01-01-2026 | emprima versiun | 2025-076 |
 
-Entrada en vigur
-01-01-1986
-01-01-2008
-01-01-2007
-01-01-2007
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2008
-01-01-2022
-
-Modificaziun
-emprima versiun
-revisiun totala
-midada
-midada
-integraziun
-revisiun totala
-midada
-midada
-midada
-midada
-midada dal titel
-revisiun totala
-aboliziun
-revisiun totala
-midada dal cuntegn
-
-Publicaziun en la CUL
-2007, 4307
-2007, 4307
-2022-013
-
-7
-
-950.270-A1
-
-Agiunta 1: Art. 9 al. 3 ed art. 10 al. 4
-(versiun dal 1. da schaner 2022)
-
-Resguardond l'agiunta tecnica per abitaziuns da proprietad e per chasas d'ina
-famiglia ch'è vegnida relaschada da l'Uffizi federal d'abitaziuns (UFAB) e che
-datescha dal favrer 1998, vegnan relaschadas las suandantas pretensiuns da
-construcziun per projects che servan a meglierar las relaziuns d'abitar en il territori
-da muntogna:
-
-1. Grondezza da l'abitaziun e program da spazi minimal
-Dumber da
-stanzas senza
-cuschina,
-bogn e
-tualettas
-
-Surfatscha
-d'abitar netta
-minimala
-en m2
-
-Sectur
-communabel en m2
-
-Chombras
-da durmir
-e locals da
-lavur en m2
-
-Cuschina
-en m2
-
-2
-3
-4
-5
-6
-
-50
-65
-85
-105
-125
-
-18
-20
-22
-24
-26
-
-14
-26
-38
-50
-62
-
-5
-5,5
-6
-6,5
-7
-
-Tualettas
-Bogn,
-tualettas separadas
-en m2
-en m2
-
-4
-4,5
-5,5
-6
-6,5
-
-Surfatschas
-restantas
-en m²
-
-1,5
-1,5
-1,5
-
-9
-9
-12
-17
-22
-
-2. Garascha
-Per abitaziun da proprietad u per chasa d'ina famiglia vegn resguardada
-maximalmain mo ina garascha u mo ina plazza en ina halla da parcar.
-
-3. Construir tenor ils basegns da persunas cun impediments
-Las pretensiuns dal construir tenor ils basegns da persunas cun impediments ston
-esser ademplidas. La ladezza da la porta è almain 80 cm, la ladezza dal corridor
-almain 1,2 m e la ladezza da la stgala almain 1,0 m.
-Tar abitaziuns e tar chasas d'ina famiglia ch'existan gia, tar renovaziuns u en cas che
-las mesiras che ston vegnir prendidas chaschunan custs supplementars
-sproporziunads, èsi pussaivel da divergiar da questas pretensiuns en cas
-excepziunals.
-1
-
-950.270-A1
-4. Limita dals custs
-Ils suandants custs da construcziun admissibels per projects che servan a meglierar
-las relaziuns d'abitar en il territori da muntogna na dastgan betg vegnir surpassads
-(art. 10 al. 4). Els correspundan ad in index dals custs da construcziun da 130,1
-puncts (stadi da l'october 2021, regiun Svizra Orientala, basa october 1998 = 100
-puncts).
-Dumber da stanzas senza
-Proprietad en condomini Chasa en lingia e chasa
-cuschina, bogn e tualettas
-d'ina famiglia fr.
-fr.
-2
-305 000.–
-2,5
-339 000.–
-3
-374 000.–
-495 000.–
-3,5
-414 000.–
-532 000.–
-4
-455 000.–
-570 000.–
-4,5
-492 000.–
-622 000.–
-5
-529 000.–
-673 000.–
-5,5
-567 000.–
-708 000.–
-6
-604 000.–
-743 000.–
-6,5
-642 000.–
-771 000.–
-7
-800 000.–
-7,5
-829 000.–
-Per garaschas, per plazzas da parcar en ina halla u per plazzas da parcar al liber
-vegnan per regla concedids ils suandants supplements:
-per garascha u per plazza da parcar en ina halla
-31 000.– francs
-per plazza da parcar sut in tetg
-19 000.– francs
-per plazza da parcar al liber
-8000.– francs
-Ils custs da construcziun admissibels s'augmentan u sa reduceschan tut tenor l'index
-dals custs da construcziun, regiun Svizra Orientala, mintgamai tenor il stadi da
-l'october da l'onn precedent.
-La finanziabladad e la supportabladad vegnan giuditgadas sin basa dals custs
-d'investiziun. Las limitas dals custs pon vegnir fixadas pli autas u pli bassas tenor las
-differenzas regiunalas (lieu da domicil, gener da construcziun).
-
-2
+[^1]: DG 110.100
+[^2]: D'ina vart è quai l'uniun "cooperativas d'abitar svizra – federaziun dals purtaders d'abitaziuns d'utilitad publica", da l'autra vart l'associaziun "Abitar Svizra – Federaziun da las societads per la construcziun d'abitaziuns"
+[^3]: Ordinaziun davart il cataster da producziun agricula e la determinaziun da zonas (Ordinaziun davart las zonas agriculas; CS 912.1)
+[^4]: DG 950.250
+[^5]: Tenor il stadi dal INPC dal zercladur 2025: 107,8 puncts (basa: december 2020 = 100 puncts)
+[^6]: DG 950.250
