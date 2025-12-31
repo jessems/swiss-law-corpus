@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.23"
 title: "Règlement concernant les filières de formation initiale du pôle Technologies et Industrie"
 lang: "fr"
-version: "2025-05-27"
-source: "https://www.lexfind.ch/tolv/254317/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258621/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12224"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les filières de formation initiale du pôle
 Technologies et Industrie
 
 État au
-27 mai 2025
+1er janvier 2026
 
 La conseillère d’État, cheffe du Département de la formation, de la digitalisation
 et des sports,
@@ -513,8 +513,8 @@ formation et des finances.
 3
 
 Le recours doit être adressé par écrit, dans les trente jours dès la
-communication de la décision, conformément à la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19797).
+communication de la décision, conformément à la loi sur la procédure
+administrative (LPA), du 18 mars 20257).
 
 Section 7 : Dispositions transitoires et finales
 Disposition
