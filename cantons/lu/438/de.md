@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "438"
 title: "Reglement über die Aufnahme, die Promotion und die Abschlussprüfungen an den Fachmittelschulen des Kantons Luzern"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/242001/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257273/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10092"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Reglement
 über die Aufnahme, die Promotion und die
 Abschlussprüfungen an den Fachmittelschulen
 des Kantons Luzern
-vom 14. Dezember 2004 (Stand 1. August 2024)
+vom 14. Dezember 2004 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 8 und 36 Unterabsatz a des Gesetzes über die Berufsbildung und die
@@ -218,8 +218,7 @@ anderen Behörde oder Stelle zugeordnet sind. Sie kann ihre Befugnisse delegiere
 
 Sie hat namentlich folgende Aufgaben: Sie
 a. * ist verantwortlich für die Vorbereitung, Durchführung und Überwachung der Aufnahme- und Abschlussprüfungen an Fachmittelschulen,
-b.
-wählt auf Antrag der Schulleitung die Prüfungsexpertinnen und -experten und
+b. * bestimmt auf Antrag der Schulleitung die Prüfungsexpertinnen und -experten und
 c.
 erlässt Weisungen über das Verfassen der selbständigen Abschlussarbeit und der
 Fachmaturitätsarbeit.
@@ -831,6 +830,7 @@ Ingress
 § 10 Abs. 1
 § 10 Abs. 2
 § 10 Abs. 3, a.
+§ 10 Abs. 3, b.
 § 10 Abs. 4
 § 10a
 § 10a Abs. 1
@@ -864,7 +864,6 @@ Titel 4
 § 16 Abs. 1quater
 § 16 Abs. 2
 § 16 Abs. 4
-§ 16a
 
 Beschlussdatum
 14.12.2004
@@ -893,6 +892,7 @@ Beschlussdatum
 05.06.2018
 05.06.2018
 05.06.2018
+18.11.2025
 05.06.2018
 01.07.2008
 05.06.2018
@@ -926,7 +926,6 @@ Beschlussdatum
 19.09.2023
 13.11.2012
 12.11.2019
-07.06.2005
 
 Inkrafttreten
 01.08.2004
@@ -955,6 +954,7 @@ Inkrafttreten
 01.08.2018
 01.08.2018
 01.08.2018
+01.01.2026
 01.08.2018
 01.08.2008
 01.08.2018
@@ -988,7 +988,6 @@ Inkrafttreten
 01.08.2024
 01.08.2010
 01.01.2020
-01.08.2005
 
 Änderung
 Erstfassung
@@ -1017,6 +1016,7 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -1050,7 +1050,6 @@ eingefügt
 eingefügt
 aufgehoben
 aufgehoben
-eingefügt
 
 Fundstelle G
 G 2004 612
@@ -1079,6 +1078,7 @@ G 2018-037
 G 2018-037
 G 2018-037
 G 2018-037
+G 2025-084
 G 2018-037
 G 2008 324
 G 2018-037
@@ -1112,10 +1112,10 @@ G 2023-081
 G 2023-081
 G 2012 272
 G 2019-050
-G 2005 129
 
 Nr. 438
 Element
+§ 16a
 § 16a Abs. 2
 § 16b
 § 16b Abs. 1
@@ -1180,10 +1180,10 @@ Titel 4a
 § 32 Abs. 2, e.
 Titel 5.4
 § 33
-§ 35 Abs. 1
 
 15
 Beschlussdatum
+07.06.2005
 27.06.2017
 13.06.2006
 12.11.2019
@@ -1248,9 +1248,9 @@ Beschlussdatum
 05.06.2018
 13.11.2012
 13.11.2012
-03.07.2007
 
 Inkrafttreten
+01.08.2005
 01.08.2017
 01.08.2006
 01.01.2020
@@ -1315,54 +1315,21 @@ Inkrafttreten
 01.08.2018
 01.08.2010
 01.08.2010
-01.08.2007
 
 Änderung
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 eingefügt
 aufgehoben
 eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
@@ -1370,6 +1337,39 @@ aufgehoben
 eingefügt
 aufgehoben
 eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -1382,9 +1382,9 @@ eingefügt
 geändert
 aufgehoben
 aufgehoben
-geändert
 
 Fundstelle G
+G 2005 129
 G 2017-072
 G 2006 141
 G 2019-050
@@ -1449,23 +1449,27 @@ G 2019-050
 G 2018-037
 G 2012 272
 G 2012 272
-G 2007 221
 
 16
 Element
+§ 35 Abs. 1
 § 35a
 
 Nr. 438
 Beschlussdatum
+03.07.2007
 12.11.2019
 
 Inkrafttreten
+01.08.2007
 01.01.2020
 
 Änderung
+geändert
 eingefügt
 
 Fundstelle G
+G 2007 221
 G 2019-050
 
 Nr. 438
@@ -2123,16 +2127,21 @@ G 2023-081
 Nr. 438
 Beschlussdatum
 19.09.2023
+18.11.2025
 
 19
 Inkrafttreten
 01.08.2024
+01.01.2026
 
 Element
 Titel 4a
+§ 10 Abs. 3, b.
 
 Änderung
 eingefügt
+geändert
 
 Fundstelle G
 G 2023-081
+G 2025-084
