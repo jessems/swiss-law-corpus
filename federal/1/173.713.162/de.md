@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/826"
 title: "Reglement des Bundesstrafgerichts vom 31. August 2010 über die Kosten, Gebühren und Entschädigungen in Bundesstrafverfahren (BStKR)"
 short: "BStKR"
 lang: "de"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/826/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2010-826-20240901-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/826/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2010-826-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Reglement des Bundesstrafgerichts <br>über die Kosten, Gebühren und Entschädi
 
 (BStKR)
 
-vom 31. August 2010 (Stand am 1. September 2024)
+vom 31. August 2010 (Stand am 1. Januar 2026)
 
 Das Bundesstrafgericht (BStGer),
 
@@ -148,6 +148,8 @@ Auf die Berechnung der Entschädigung der ganz oder teilweise freigesprochenen b
 
 Reicht die Anwältin oder der Anwalt die Kostennote nicht bis zum Abschluss der Parteiverhandlungen oder innerhalb der von der Verfahrensleitung angesetzten Frist oder, im Verfahren vor der Beschwerdekammer, spätestens mit der einzigen oder letzten Eingabe ein, so setzt das Gericht das Honorar nach Ermessen fest.
 
+<sup>3</sup> Reisezeit wird zum halben Stundenansatz gemäss Absatz 1 entschädigt; Wartezeit wird voll entschädigt.[^14]
+
 ###### Art. 13 Auslagen
 
 <sup>1</sup> Die Spesen werden aufgrund der tatsächlichen Kosten vergütet.
@@ -158,7 +160,7 @@ Es werden höchstens vergütet:
 
 - a. für Reisen in der Schweiz: die Kosten eines Halbtax-Bahnbilletts erster Klasse;
 - b. für Flugreisen aus dem Ausland: ein Flugbillett der Economy-Klasse;
-- c. für Mittag- und Nachtessen: die Beträge gemäss Artikel 43 der Verordnung des EFD vom 6. Dezember 2001[^14] zur Bundespersonalverordnung (VBPV);
+- c. für Mittag- und Nachtessen: die Beträge gemäss Artikel 43 der Verordnung des EFD vom 6. Dezember 2001[^15] zur Bundespersonalverordnung (VBPV);
 - d. für Übernachtungen einschliesslich Frühstück: die Kosten für ein Einzelzimmer in einem Dreisternhotel am Ort der Verfahrenshandlung;
 - e. für eine Fotokopie: 50 Rappen bzw. bei Massenanfertigungen 20 Rappen.
 
@@ -201,7 +203,7 @@ Die Spesen werden aufgrund der tatsächlichen Kosten vergütet. Es werden höchs
 
 - a. für Reisen in der Schweiz: die Kosten eines Halbtax-Bahnbilletts zweiter Klasse;
 - b. für Flugreisen aus dem Ausland: ein Flugbillett der Economy-Klasse;
-- c. für Mittag- und Nachtessen: die Beträge gemäss Artikel 43 VBPV[^15];
+- c. für Mittag- und Nachtessen: die Beträge gemäss Artikel 43 VBPV[^16];
 - d. für Übernachtungen einschliesslich Frühstück: die Kosten für ein Einzelzimmer in einem Dreisternhotel am Ort der Verfahrenshandlung.
 
 <sup>2</sup> Anstelle einer Entschädigung der Bahnkosten kann ausnahmsweise, insbesondere bei erheblicher Zeitersparnis, für die Benutzung des privaten Motorfahrzeuges eine Entschädigung ausgerichtet werden; der Kilometeransatz richtet sich nach Artikel 46 VBPV.
@@ -214,23 +216,23 @@ Die Spesen werden aufgrund der tatsächlichen Kosten vergütet. Es werden höchs
 
 Auskunftspersonen oder andere Drittpersonen, die von Beweismassnahmen betroffen sind, werden wie Zeuginnen und Zeugen entschädigt.
 
-## 4. Abschnitt: Entschädigung an Sachverständige[^16]
+## 4. Abschnitt: Entschädigung an Sachverständige[^17]
 
-###### Art. 19 …[^17]
+###### Art. 19 …[^18]
 
 <sup>1</sup> Sachverständige werden grundsätzlich nach Aufwand entschädigt. Der Ansatz richtet sich nach den erforderlichen Fachkenntnissen und der Schwierigkeit der Auftragserfüllung, bei freiberuflich tätigen Sachverständigen in der Regel nach den üblichen Ansätzen der jeweiligen Branche oder nach Vereinbarung. Die Entschädigung wird in der Regel aufgrund der von der sachverständigen Person eingereichten Honorarnote festgesetzt.
 
 <sup>2</sup> Die Verfahrensleitung kann vor Erteilung des Gutachterauftrags einen Kostenvoranschlag verlangen.
 
-<sup>3</sup> Erscheint die Rechnung als übersetzt, so kann die Verfahrensleitung die Entschädigung herabsetzen. Pflichtversäumnisse der sachverständigen Person werden gemäss Artikel 191 StPO[^18] sanktioniert.
+<sup>3</sup> Erscheint die Rechnung als übersetzt, so kann die Verfahrensleitung die Entschädigung herabsetzen. Pflichtversäumnisse der sachverständigen Person werden gemäss Artikel 191 StPO[^19] sanktioniert.
 
 <sup>4</sup> Für Reise- und Verpflegungsentschädigung und für weitere Auslagen der Sachverständigen gelten sinngemäss die Ansätze gemäss Artikel 13, soweit nichts anderes vereinbart wird.
 
 <sup>5</sup> Die Honorare und Auslagen verstehen sich exklusive Mehrwertsteuer.
 
-## 4a. Abschnitt: Entschädigung an Dolmetscherinnen, Dolmetscher, Übersetzerinnen und Übersetzer[^19]
+## 4a. Abschnitt: Entschädigung an Dolmetscherinnen, Dolmetscher, Übersetzerinnen und Übersetzer[^20]
 
-###### Art. 20[^20] Grundsatz
+###### Art. 20[^21] Grundsatz
 
 <sup>1</sup> Dolmetscherinnen und Dolmetscher sowie Übersetzerinnen und Übersetzer werden in der Regel nach Marktpreisen entschädigt, aber höchstens mit 130 Franken pro Stunde für Dolmetscherinnen und Dolmetscher und 140 Franken pro Standardseite für Übersetzerinnen und Übersetzer. Eine Standardseite umfasst 1 800 Zeichen einschliesslich Leerschläge; massgeblich ist der Ausgangstext.
 
@@ -238,7 +240,7 @@ Auskunftspersonen oder andere Drittpersonen, die von Beweismassnahmen betroffen 
 
 <sup>3</sup> Reisezeit wird zum halben Stundenansatz gemäss Absatz 1 entschädigt; Wartezeit wird voll entschädigt.
 
-###### Art. 20a[^21] Pauschalentschädigung
+###### Art. 20a[^22] Pauschalentschädigung
 
 <sup>1</sup> In besonderen Fällen kann eine Pauschalentschädigung vereinbart werden.
 
@@ -246,13 +248,13 @@ Auskunftspersonen oder andere Drittpersonen, die von Beweismassnahmen betroffen 
 
 <sup>3</sup> Bei der Festsetzung der Pauschalentschädigung berücksichtigt die Verfahrensleitung die Entschädigungsansätze gemäss Artikel 20 sowie den geschätzten Zeitaufwand.
 
-###### Art. 20b[^22] Absage, Verschiebung oder Verkürzung des Einsatzes
+###### Art. 20b[^23] Absage, Verschiebung oder Verkürzung des Einsatzes
 
 <sup>1</sup> Wird der Einsatz einer Dolmetscherin oder eines Dolmetschers einer eintägigen Verhandlung weniger als 2 Werktage vor dem geplanten Datum abgesagt oder verschoben, wird der Dolmetscherin oder dem Dolmetscher eine Pauschalentschädigung von 200 Franken pro Tag ausgerichtet und allfällige unvermeidbar angefallene Kosten werden zurückerstattet.
 
 <sup>2</sup> Bei mehrtägigen Verhandlungen kann bei kurzfristigem Ausfall oder wesentlicher Verkürzung des Dolmetschereinsatzes eine Entschädigung nach Ermessen zugesprochen werden.
 
-###### Art. 20c[^23] Bemessung
+###### Art. 20c[^24] Bemessung
 
 <sup>1</sup> Erscheint die Rechnung als übersetzt, namentlich wenn der Auftrag nicht korrekt oder nicht rechtzeitig ausgeführt worden ist, so kann die Verfahrensleitung die Entschädigung herabsetzen.
 
@@ -276,11 +278,11 @@ Auskunftspersonen oder andere Drittpersonen, die von Beweismassnahmen betroffen 
 
 <sup>1</sup> Dieses Reglement tritt am 1. Januar 2011 in Kraft.
 
-<sup>2</sup> Das Reglement vom 26. September 2006[^24] über die Entschädigungen in Verfahren vor dem Bundesstrafgericht und das Reglement vom 11. Februar 2004[^25] über die Gerichtsgebühren vor dem Bundesstrafgericht werden aufgehoben.
+<sup>2</sup> Das Reglement vom 26. September 2006[^25] über die Entschädigungen in Verfahren vor dem Bundesstrafgericht und das Reglement vom 11. Februar 2004[^26] über die Gerichtsgebühren vor dem Bundesstrafgericht werden aufgehoben.
 
 <sup>3</sup> Dieses Reglement findet auch auf Verfahren Anwendung, die im Zeitpunkt seines Inkrafttretens hängig sind.
 
-###### Art. 22a[^26] Übergangsbestimmung zur Änderung vom 21. August 2018
+###### Art. 22a[^27] Übergangsbestimmung zur Änderung vom 21. August 2018
 
 Die Änderung vom 21. August 2018 findet auch auf Verfahren Anwendung, die im Zeitpunkt ihres Inkrafttretens hängig sind.
 
@@ -297,16 +299,17 @@ Die Änderung vom 21. August 2018 findet auch auf Verfahren Anwendung, die im Ze
 [^11]: Eingefügt durch Ziff. I der V des BStGer vom 21. Aug. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4579).
 [^12]: SR 312.0
 [^13]: SR 312.0
-[^14]: SR 172.220.111.31
+[^14]: Eingefügt durch Ziff. I der V des BStGer vom 29. Juli 2025, in Kraft seit 1. Jan. 2026 (AS 2025 500).
 [^15]: SR 172.220.111.31
-[^16]: Fassung gemäss Ziff. I der V des BStGer vom 22. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 385).
-[^17]: Aufgehoben durch Ziff. I der V des BStGer vom 22. Juli 2024, mit Wirkung seit 1. Sept. 2024 (AS 2024 385).
-[^18]: SR 312.0
-[^19]: Eingefügt durch Ziff. I der V des BStGer vom 22. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 385).
-[^20]: Fassung gemäss Ziff. I der V des BStGer vom 22. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 385).
-[^21]: Eingefügt durch Ziff. I der V des BStGer vom 22. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 385).
+[^16]: SR 172.220.111.31
+[^17]: Fassung gemäss Ziff. I der V des BStGer vom 22. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 385).
+[^18]: Aufgehoben durch Ziff. I der V des BStGer vom 22. Juli 2024, mit Wirkung seit 1. Sept. 2024 (AS 2024 385).
+[^19]: SR 312.0
+[^20]: Eingefügt durch Ziff. I der V des BStGer vom 22. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 385).
+[^21]: Fassung gemäss Ziff. I der V des BStGer vom 22. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 385).
 [^22]: Eingefügt durch Ziff. I der V des BStGer vom 22. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 385).
 [^23]: Eingefügt durch Ziff. I der V des BStGer vom 22. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 385).
-[^24]: [AS 2006 4467, 2008 5959]
-[^25]: [AS 2004 1585]
-[^26]: Eingefügt durch Ziff. I der V des BStGer vom 21. Aug. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4579).
+[^24]: Eingefügt durch Ziff. I der V des BStGer vom 22. Juli 2024, in Kraft seit 1. Sept. 2024 (AS 2024 385).
+[^25]: [AS 2006 4467, 2008 5959]
+[^26]: [AS 2004 1585]
+[^27]: Eingefügt durch Ziff. I der V des BStGer vom 21. Aug. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4579).
