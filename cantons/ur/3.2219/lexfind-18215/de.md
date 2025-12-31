@@ -3,497 +3,178 @@ jurisdiction: "UR"
 number: "3.2219"
 title: "Reglement über den allgemeinen Steuerbezug und das Abrechnungsverfahren"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/256569/de"
+version: "2026-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.2219/versions/1108/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18215"
-format: "pdf"
+format: "lexwork"
 ---
 
 3.2219
 
-Kanton Uri
+Reglement<br>über den allgemeinen Steuerbezug und das Abrechnungsverfahren
 
-Reglement
-über den allgemeinen Steuerbezug und das
-Abrechnungsverfahren
 (Steuerbezugsreglement, BezR)
-Vom 4. Dezember 2018 (Stand 1. Januar 2025)
+
+Vom 04.12.2018 (Stand 01.01.2026)
+
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 224 und Artikel 270 des Gesetzes vom 26. September
-2010 über die direkten Steuern im Kanton Uri (RB 3.2211),
+
+gestützt auf Artikel 224 und Artikel 270 des Gesetzes vom 26. September 2010 über die direkten Steuern im Kanton Uri (RB 3.2211),
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Artikel 1
+# 1 Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Artikel 1 Geltungsbereich
 
-Dieses Reglement findet Anwendung auf den Bezug für alle im Gesetz
-über die direkten Steuern im Kanton Uri geregelten Steuern, Zinsen, Bussen, Gebühren und Kosten.
-1
+<sup>1</sup> Dieses Reglement findet Anwendung auf den Bezug für alle im Gesetz über die direkten Steuern im Kanton Uri geregelten Steuern, Zinsen, Bussen, Gebühren und Kosten.
 
-Artikel 2
+###### Artikel 2 Bezugsbehörden
 
-Bezugsbehörden
+<sup>1</sup> Die zuständige Verwaltung der Einwohnergemeinde bezieht für den Kanton, die Einwohnergemeinden und die Landeskirchen oder deren Kirchgemeinden:
 
-Die zuständige Verwaltung der Einwohnergemeinde bezieht für den
-Kanton, die Einwohnergemeinden und die Landeskirchen oder deren Kirchgemeinden:
-1
+- a) die Einkommens- und Vermögenssteuern der natürlichen Personen
+- b) die Kopfsteuern
+- c) die Minimalsteuern auf Grundstücken
+- d) die Sondersteuern auf Liquidationsgewinnen
+- e) die Nachsteuern und die Steuerbussen der natürlichen Personen
+- f) die Steuern auf Kapitalleistungen aus Vorsorge
+- g) \* …
+- h) die Zinsen, Bussen und Gebühren im Zusammenhang mit Forderungen nach diesem Absatz
 
-a)
-b)
-c)
-d)
-e)
-f)
-g) *
-h)
+<sup>2</sup> Das Amt für Finanzen bezieht für den Kanton, die Einwohnergemeinden und die Landeskirchen oder deren Kirchgemeinden:
 
-die Einkommens- und Vermögenssteuern der natürlichen Personen
-die Kopfsteuern
-die Minimalsteuern auf Grundstücken
-die Sondersteuern auf Liquidationsgewinnen
-die Nachsteuern und die Steuerbussen der natürlichen Personen
-die Steuern auf Kapitalleistungen aus Vorsorge
-…
-die Zinsen, Bussen und Gebühren im Zusammenhang mit Forderungen nach diesem Absatz
-1
+- a) die Gewinn- und Kapitalsteuern der juristischen Personen
+- b) die Grundstückgewinnsteuern
+- c) die Erbschafts- und Schenkungssteuern
+- d) die Nachsteuern und die Steuerbussen der juristischen Personen
+- e) die Zinsen, Bussen und Gebühren im Zusammenhang mit Forderungen nach diesem Absatz
+- f) \* die Quellensteuern
 
-* Änderungstabellen am Schluss des Erlasses
+# 2 Rechnungsstellung und Bezugsverfahren
 
-3.2219
+###### Artikel 3 Provisorischer Steuerbezug
 
-Kanton Uri
+<sup>1</sup> Die Bezugsbehörden stellen bei periodisch geschuldeten Steuern bis Ende April der Steuerperiode eine provisorische Steuerrechnung für die Kantons-, Gemeinde- und Kirchensteuern zu.
 
-Das Amt für Finanzen bezieht für den Kanton, die Einwohnergemeinden
-und die Landeskirchen oder deren Kirchgemeinden:
-2
+<sup>2</sup> Beginnt die Steuerpflicht erst später, ist raschmöglichst Rechnung zu stellen.
 
-a)
-b)
-c)
-d)
-e)
-f) *
+###### Artikel 4 Ausgleichs- und Vergütungszinsen
 
-die Gewinn- und Kapitalsteuern der juristischen Personen
-die Grundstückgewinnsteuern
-die Erbschafts- und Schenkungssteuern
-die Nachsteuern und die Steuerbussen der juristischen Personen
-die Zinsen, Bussen und Gebühren im Zusammenhang mit Forderungen nach diesem Absatz
-die Quellensteuern
+<sup>1</sup> Bei periodisch geschuldeten Steuern werden mit der Schlussrechnung die Ausgleichszinsen berechnet. Die vor dem 31. Oktober bezahlten Kantons-, Gemeinde- und Kirchensteuern werden ab Zahlungsdatum bis 31. Oktober mit dem Ausgleichszins verzinst:
 
-2 Rechnungsstellung und Bezugsverfahren
-Artikel 3
+- a) Auf zu viel bezahlten Steuern wird ab 1. November bis zur Rückzahlung des zu viel bezahlten Betrags ebenfalls der Ausgleichszins gewährt
+- b) Auf zu wenig bezahlten Kantons-, Gemeinde- und Kirchensteuern wird der steuerpflichtigen Person der Ausgleichzins ab 1. November bis zum Datum der Schlussrechnung belastet
 
-Provisorischer Steuerbezug
+<sup>2</sup> Bei den übrigen Steuern erhält die steuerpflichtige Person für die vorzeitigen Zahlungen und auf zu viel bezahlten Beträgen einen Vergütungszins.
 
-Die Bezugsbehörden stellen bei periodisch geschuldeten Steuern bis Ende
-April der Steuerperiode eine provisorische Steuerrechnung für die Kantons-,
-Gemeinde- und Kirchensteuern zu.
-1
+<sup>3</sup> Der Regierungsrat setzt den Ausgleichs- und Vergütungszins für jedes Kalenderjahr fest und gibt ihn im Anhang zu diesem Reglement bekannt.
 
-Beginnt die Steuerpflicht erst später, ist raschmöglichst Rechnung zu stellen.
-2
+###### Artikel 5 Verzugszinsen
 
-Artikel 4
+<sup>1</sup> Für nicht oder verspätet bezahlte Steuerbeträge gemäss Schlussrechnung wird vom 31. Tag ab Fälligkeit ein Verzugszins geschuldet.
 
-Ausgleichs- und Vergütungszinsen
+<sup>2</sup> Die Verzugszinspflicht wird durch das Ergreifen eines Rechtsmittels oder durch die Gewährung von Zahlungserleichterungen nicht berührt.
 
-Bei periodisch geschuldeten Steuern werden mit der Schlussrechnung die
-Ausgleichszinsen berechnet. Die vor dem 31. Oktober bezahlten Kantons-,
-Gemeinde- und Kirchensteuern werden ab Zahlungsdatum bis 31. Oktober
-mit dem Ausgleichszins verzinst:
-1
+<sup>3</sup> Der Regierungsrat setzt den Verzugszins für jedes Kalenderjahr fest und gibt ihn im Anhang zu diesem Reglement bekannt.
 
-a)
-b)
+###### Artikel 6 \* Mahn- und weitere Gebühren
 
-Auf zu viel bezahlten Steuern wird ab 1. November bis zur Rückzahlung des zu viel bezahlten Betrags ebenfalls der Ausgleichszins
-gewährt
-Auf zu wenig bezahlten Kantons-, Gemeinde- und Kirchensteuern
-wird der steuerpflichtigen Person der Ausgleichzins ab 1. November
-bis zum Datum der Schlussrechnung belastet
+<sup>1</sup> Für die zweite und jede weitere Mahnung beträgt die Gebühr je 30 Franken.
 
-Bei den übrigen Steuern erhält die steuerpflichtige Person für die vorzeitigen Zahlungen und auf zu viel bezahlten Beträgen einen Vergütungszins.
-2
+<sup>2</sup> Wird der Steuerbetrag auf Mahnung hin nicht bezahlt, beträgt die Gebühr für die Einleitung der Betreibung 30 Franken.
 
-Der Regierungsrat setzt den Ausgleichs- und Vergütungszins für jedes Kalenderjahr fest und gibt ihn im Anhang zu diesem Reglement bekannt.
-3
+<sup>3</sup> Weitere Inkassogebühren von Dritten werden der steuerpflichtigen Person weiterbelastet.
 
-2
+###### Artikel 7 Steuerkonto
 
-3.2219
+<sup>1</sup> Die Bezugsbehörden führen für jede steuerpflichtige Person pro Steuerperiode ein Steuerkonto. Bei sekundären Steuerdomizilen wird ein zusätzliches Steuerkonto geführt.
 
-Kanton Uri
-Artikel 5
+<sup>2</sup> Das Steuerkonto gibt Auskunft über sämtliche Gutschriften, Belastungen und Umbuchungen von Kantons-, Gemeinde- und Kirchensteuern sowie Zinsen, Bussen, Kosten und Gebühren der betreffenden Steuerperiode.
 
-Verzugszinsen
+###### Artikel 8 Verrechnung und Rückerstattung
 
-Für nicht oder verspätet bezahlte Steuerbeträge gemäss Schlussrechnung
-wird vom 31. Tag ab Fälligkeit ein Verzugszins geschuldet.
-1
+<sup>1</sup> Die Bezugsbehörde verrechnet rückzahlbare Steuerbeträge mit anderen offenen Steuerforderungen, Zinsen, Bussen und Gebühren.
 
-Die Verzugszinspflicht wird durch das Ergreifen eines Rechtsmittels oder
-durch die Gewährung von Zahlungserleichterungen nicht berührt.
-2
+<sup>2</sup> Besteht keine Steuerpflicht mehr und bestehen keine offenen Steuerforderungen, Zinsen, Bussen und Gebühren, wird ein allfälliges Restguthaben samt Zins zurückerstattet.
 
-Der Regierungsrat setzt den Verzugszins für jedes Kalenderjahr fest und
-gibt ihn im Anhang zu diesem Reglement bekannt.
-3
+###### Artikel 9 Teilweise einbringliche Beträge
 
-Artikel 6 * Mahn- und weitere Gebühren
-Für die zweite und jede weitere Mahnung beträgt die Gebühr je 30 Franken.
-1
+<sup>1</sup> Nur teilweise eingebrachte Steuerbeträge sind im Verhältnis der definitiven Steuerbeträge auf die anspruchsberechtigten Steuerhoheiten aufzuteilen.
 
-Wird der Steuerbetrag auf Mahnung hin nicht bezahlt, beträgt die Gebühr
-für die Einleitung der Betreibung 30 Franken.
-2
+###### Artikel 10 Geringfügigkeit
 
-Weitere Inkassogebühren von Dritten werden der steuerpflichtigen Person
-weiterbelastet.
-3
+<sup>1</sup> Die Bezugsbehörden fordern geringfügige Steuerbeträge einschliesslich Zinsen, Bussen und Gebühren nicht ein, wenn sie gesamthaft 20 Franken nicht übersteigen. Diese Beträge sind zugunsten der steuerpflichtigen Person auszubuchen.
 
-Artikel 7
+<sup>2</sup> Geringfügige Steuerguthaben zugunsten der steuerpflichtigen Person sind auszubuchen, wenn sie gesamthaft 5 Franken nicht übersteigen. \*
 
-Steuerkonto
+# 3 Abrechnungsverfahren
 
-Die Bezugsbehörden führen für jede steuerpflichtige Person pro Steuerperiode ein Steuerkonto. Bei sekundären Steuerdomizilen wird ein zusätzliches
-Steuerkonto geführt.
-1
+###### Artikel 11 \* Ablieferung und Abrechnung
 
-Das Steuerkonto gibt Auskunft über sämtliche Gutschriften, Belastungen
-und Umbuchungen von Kantons-, Gemeinde- und Kirchensteuern sowie Zinsen, Bussen, Kosten und Gebühren der betreffenden Steuerperiode.
-2
+<sup>1</sup> Das Amt für Finanzen ist für die rechtzeitige Ablieferung der Steuern an die Einwohnergemeinden und die Kirchgemeinden verantwortlich.
 
-Artikel 8
+<sup>2</sup> Die eingegangenen Steuern nach Artikel 2 Absatz 1 sowie Artikel 2 Absatz 2 Buchstabe a und d sind monatlich anteilmässig dem Kanton, den Einwohnergemeinden und den Landeskirchen oder deren Kirchgemeinden jeweils spätestens mit Valuta 5. und 20. zu überweisen.
 
-Verrechnung und Rückerstattung
+<sup>3</sup> Die eingegangenen Quellensteuern sind quartalsweise anteilmässig dem Kanton, den Einwohnergemeinden und den Landeskirchen oder deren Kirchgemeinden jeweils spätestens innerhalb von 40 Tagen nach Quartalsende zu überweisen.
 
-Die Bezugsbehörde verrechnet rückzahlbare Steuerbeträge mit anderen
-offenen Steuerforderungen, Zinsen, Bussen und Gebühren.
-1
+<sup>4</sup> Die eingegangenen Grundstückgewinnsteuern sind quartalsweise anteilmässig dem Kanton und den Einwohnergemeinden jeweils spätestens Ende des Folgemonats zu überweisen.
 
-Besteht keine Steuerpflicht mehr und bestehen keine offenen Steuerforderungen, Zinsen, Bussen und Gebühren, wird ein allfälliges Restguthaben
-samt Zins zurückerstattet.
-2
+<sup>5</sup> Die eingegangenen Erbschaftssteuern sind einmal jährlich anteilmässig dem Kanton und den Einwohnergemeinden jeweils spätestens bis Ende Januar des Folgejahres zu überweisen.
 
-Artikel 9
+<sup>6</sup> Fällt der 5. oder 20. des Monats auf einen Samstag, auf einen Sonntag oder staatlich anerkannten Feiertag, wird der Betrag am Werktag danach überwiesen. Im Januar kann im Zusammenhang mit dem Jahresabschluss ein anderer Ablieferungsmodus zur Anwendung kommen. Die Gemeinden sind darüber rechtzeitig zu informieren.
 
-Teilweise einbringliche Beträge
+# 4 Schlussbestimmung
 
-Nur teilweise eingebrachte Steuerbeträge sind im Verhältnis der definitiven
-Steuerbeträge auf die anspruchsberechtigten Steuerhoheiten aufzuteilen.
-1
+###### Artikel 12 Inkrafttreten
 
-3
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2019 in Kraft.
 
-3.2219
+# A1 Anhang 1: Ausgleichs-, Vergütungs- und Verzugszinsen
 
-Kanton Uri
+###### Artikel A1-1 \*
 
-Artikel 10 Geringfügigkeit
-Die Bezugsbehörden fordern geringfügige Steuerbeträge einschliesslich
-Zinsen, Bussen und Gebühren nicht ein, wenn sie gesamthaft 20 Franken
-nicht übersteigen. Diese Beträge sind zugunsten der steuerpflichtigen Person auszubuchen.
-1
+<sup>1</sup> Ausgleichs-, Vergütungs- und Verzugszinsen:
 
-Geringfügige Steuerguthaben zugunsten der steuerpflichtigen Person sind
-auszubuchen, wenn sie gesamthaft 5 Franken nicht übersteigen. *
-2
-
-3 Abrechnungsverfahren
-Artikel 11 *Ablieferung und Abrechnung
-Das Amt für Finanzen ist für die rechtzeitige Ablieferung der Steuern an die
-Einwohnergemeinden und die Kirchgemeinden verantwortlich.
-1
-
-Die eingegangenen Steuern nach Artikel 2 Absatz 1 sowie Artikel 2 Absatz 2 Buchstabe a und d sind monatlich anteilmässig dem Kanton, den
-Einwohnergemeinden und den Landeskirchen oder deren Kirchgemeinden
-jeweils spätestens mit Valuta 5. und 20. zu überweisen.
-2
-
-Die eingegangenen Quellensteuern sind quartalsweise anteilmässig dem
-Kanton, den Einwohnergemeinden und den Landeskirchen oder deren
-Kirchgemeinden jeweils spätestens innerhalb von 40 Tagen nach Quartalsende zu überweisen.
-3
-
-Die eingegangenen Grundstückgewinnsteuern sind quartalsweise anteilmässig dem Kanton und den Einwohnergemeinden jeweils spätestens Ende
-des Folgemonats zu überweisen.
-4
-
-Die eingegangenen Erbschaftssteuern sind einmal jährlich anteilmässig
-dem Kanton und den Einwohnergemeinden jeweils spätestens bis Ende Januar des Folgejahres zu überweisen.
-5
-
-Fällt der 5. oder 20. des Monats auf einen Samstag, auf einen Sonntag
-oder staatlich anerkannten Feiertag, wird der Betrag am Werktag danach
-überwiesen. Im Januar kann im Zusammenhang mit dem Jahresabschluss
-ein anderer Ablieferungsmodus zur Anwendung kommen. Die Gemeinden
-sind darüber rechtzeitig zu informieren.
-6
-
-4
-
-3.2219
-
-Kanton Uri
-
-4 Schlussbestimmung
-Artikel 12 Inkrafttreten
-1
-
-Dieses Reglement tritt am 1. Januar 2019 in Kraft.
-
-A1 Anhang 1: Ausgleichs-, Vergütungs- und Verzugszinsen
-Artikel A1-1 *
-1
-
-Ausgleichs-, Vergütungs- und Verzugszinsen:
-
-Jahr
-
-Ausgleichs- und Vergütungs- Verzugszins
-zins
-
-2025
-
-0.5%
-
-4.0%
-
-2024
-
-1.0%
-
-4.5%
-
-2023
-
-0.25%
-
-4.0%
-
-2022
-
-0.25%
-
-4.0%
-
-2021
-
-0.25%
-
-4.0%
-
-2020
-
-0.25%
-
-4.0%
-
-2019
-
-0.5%
-
-4.0%
-
-2018
-
-0.5%
-
-4.0%
-
-2017
-
-0.5%
-
-4.0%
-
-2016
-
-0.5%
-
-4.0%
-
-2015
-
-1.0%
-
-4.5%
-
-5
-
-3.2219
-
-Kanton Uri
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-CRS Fundstelle
-
-04.12.2018
-
-01.01.2019
-
-Erlass
-
-Erstfassung
+| Jahr | Ausgleichs- und Vergütungszins | Verzugszins |
+|---|---|---|
+| 2026 \* | 0.25% | 4.0% |
+| 2025 | 0.5% | 4.0% |
+| 2024 | 1.0% | 4.5% |
+| 2023 | 0.25% | 4.0% |
+| 2022 | 0.25% | 4.0% |
+| 2021 | 0.25% | 4.0% |
+| 2020 | 0.25% | 4.0% |
+| 2019 | 0.5% | 4.0% |
+| 2018 | 0.5% | 4.0% |
+| 2017 | 0.5% | 4.0% |
+| 2016 | 0.5% | 4.0% |
+| 2015 | 1.0% | 4.5% |
 
 AB 27.12.2018
 
-17.11.2020
-
-01.01.2021
-
-Artikel 2 Abs. 1, g)
-
-aufgehoben
-
-AB 27.11.2020
-
-17.11.2020
-
-01.01.2021
-
-Artikel 2 Abs. 2, f)
-
-eingefügt
-
-AB 27.11.2020
-
-07.11.2023
-
-01.01.2024
-
-Artikel 6
-
-totalrevidiert
-
-AB 17.11.2023
-
-07.11.2023
-
-01.01.2024
-
-Artikel 10 Abs. 2
-
-eingefügt
-
-AB 17.11.2023
-
-07.11.2023
-
-01.01.2024
-
-Artikel 11
-
-totalrevidiert
-
-AB 17.11.2023
-
-05.11.2024
-
-01.01.2025
-
-Artikel A1-1
-
-totalrevidiert
-
-AB 15.11.2024
-
-6
-
-3.2219
-
-Kanton Uri
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-CRS Fundstelle
-
-Erlass
-
-04.12.2018
-
-01.01.2019
-
-Erstfassung
-
-AB 27.12.2018
-
-Artikel 2 Abs. 1, g)
-
-17.11.2020
-
-01.01.2021
-
-aufgehoben
-
-AB 27.11.2020
-
-Artikel 2 Abs. 2, f)
-
-17.11.2020
-
-01.01.2021
-
-eingefügt
-
-AB 27.11.2020
-
-Artikel 6
-
-07.11.2023
-
-01.01.2024
-
-totalrevidiert
-
-AB 17.11.2023
-
-Artikel 10 Abs. 2
-
-07.11.2023
-
-01.01.2024
-
-eingefügt
-
-AB 17.11.2023
-
-Artikel 11
-
-07.11.2023
-
-01.01.2024
-
-totalrevidiert
-
-AB 17.11.2023
-
-Artikel A1-1
-
-05.11.2024
-
-01.01.2025
-
-totalrevidiert
-
-AB 15.11.2024
-
-7
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 04.12.2018 | 01.01.2019 | Erlass | Erstfassung | AB 27.12.2018 |
+| 17.11.2020 | 01.01.2021 | Artikel 2 Abs. 1, g) | aufgehoben | AB 27.11.2020 |
+| 17.11.2020 | 01.01.2021 | Artikel 2 Abs. 2, f) | eingefügt | AB 27.11.2020 |
+| 07.11.2023 | 01.01.2024 | Artikel 6 | totalrevidiert | AB 17.11.2023 |
+| 07.11.2023 | 01.01.2024 | Artikel 10 Abs. 2 | eingefügt | AB 17.11.2023 |
+| 07.11.2023 | 01.01.2024 | Artikel 11 | totalrevidiert | AB 17.11.2023 |
+| 05.11.2024 | 01.01.2025 | Artikel A1-1 | totalrevidiert | AB 15.11.2024 |
+| 11.11.2025 | 01.01.2026 | Artikel A1-1 Abs. 1, Tabelle, "2026" | eingefügt | AB 21.11.2025 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.12.2018 | 01.01.2019 | Erstfassung | AB 27.12.2018 |
+| Artikel 2 Abs. 1, g) | 17.11.2020 | 01.01.2021 | aufgehoben | AB 27.11.2020 |
+| Artikel 2 Abs. 2, f) | 17.11.2020 | 01.01.2021 | eingefügt | AB 27.11.2020 |
+| Artikel 6 | 07.11.2023 | 01.01.2024 | totalrevidiert | AB 17.11.2023 |
+| Artikel 10 Abs. 2 | 07.11.2023 | 01.01.2024 | eingefügt | AB 17.11.2023 |
+| Artikel 11 | 07.11.2023 | 01.01.2024 | totalrevidiert | AB 17.11.2023 |
+| Artikel A1-1 | 05.11.2024 | 01.01.2025 | totalrevidiert | AB 15.11.2024 |
+| Artikel A1-1 Abs. 1, Tabelle, "2026" | 11.11.2025 | 01.01.2026 | eingefügt | AB 21.11.2025 |
