@@ -4,8 +4,8 @@ sr: "412.101.221.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/544"
 title: "Ordinanza della SEFRI del 31 maggio 2010 sulla formazione professionale di base Decoratrice tessile/Decoratore tessile con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/544/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2010-544-20130101-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/544/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2010-544-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<sup>[^1]</sup> <br>sulla formazione professionale di base <br>Decoratrice tessile/Decoratore tessile <br>con attestato federale di capacità (AFC)
 
-del 31 maggio 2010 (Stato 1° gennaio 2013)
+del 31 maggio 2010 (Stato 1° gennaio 2026)
 
 | 28502 | Decoratrice tessile AFC/Decoratore tessile AFC Wohntextilgestalterin EFZ/Wohntextilgestalter EFZ Courtepointière CFC/Courtepointier CFC |
 |---|---|
@@ -135,7 +135,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^5].
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata <br>dall’azienda
 
@@ -212,7 +212,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da 20 a 28 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di 45 minuti;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -311,8 +311,8 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 24 marzo 1981[^6] concernente il tirocinio e l’esame finale di tirocinio nella professione di cucitrice per arredamenti interni;
-- b. il programma del 24 marzo 1981[^7] d’insegnamento professionale per le apprendiste cucitrici per arredamenti interni.
+- a. il regolamento del 24 marzo 1981[^8] concernente il tirocinio e l’esame finale di tirocinio nella professione di cucitrice per arredamenti interni;
+- b. il programma del 24 marzo 1981[^9] d’insegnamento professionale per le apprendiste cucitrici per arredamenti interni.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 24 marzo 1981 concernente i corsi d’introduzione per cucitrici per arredamenti interni.
 
@@ -332,6 +332,8 @@ Sono abrogati:
 [^2]: RS 412.10
 [^3]: RS 412.101
 [^4]: RS 412.101.241
-[^5]: RS 412.101.241
-[^6]: FF 1981 II 618
-[^7]: FF 1981 II 618
+[^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^6]: RS 412.101.241
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: FF 1981 II 618
+[^9]: FF 1981 II 618
