@@ -3,18 +3,18 @@ jurisdiction: "BS"
 number: "BaB 152.100"
 title: "Geschäftsordnung des Bürgergemeinderates der Stadt Basel"
 lang: "de"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/245868/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/259151/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5000"
 format: "pdf"
 ---
 
-Bürgergemeinderat: Geschäftsordnung
+Basel: Bürgergemeinde
 
 BaB 152.100
 
 Geschäftsordnung des Bürgergemeinderates der Stadt Basel
-Vom 9. September 1986 (Stand 1. Oktober 2024)
+Vom 9. September 1986 (Stand 1. Januar 2026)
 Der Bürgergemeinderat der Stadt Basel
 erlässt in Ausführung von § 11 der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22.
 Oktober 1985 1) folgende Geschäftsordnung:
@@ -83,7 +83,7 @@ BaB 111.100.
 
 1
 
-Bürgergemeinderat: Geschäftsordnung
+Basel: Bürgergemeinde
 
 § 5
 
@@ -108,10 +108,11 @@ Zur Bildung einer Fraktion sind mindestens drei Ratsmitglieder erforderlich.
 
 § 7
 
-Sitzungsgeld
+Entschädigung *
 
-Die Mitglieder des Bürgergemeinderates erhalten für jede Sitzung im Plenum und für jede Kommissionssitzung ein angemessenes Sitzungsgeld, abgestuft nach ihren jeweiligen Funktionen als Präsident/
-Präsidentin, Protokollführer und Mitglied.
+Die Mitglieder des Bürgergemeinderates erhalten für jede Sitzung im Plenum und für jede Kommissionssitzung ein angemessenes Sitzungsgeld, abgestuft nach ihren jeweiligen Funktionen als Präsiden tin oder Präsident, Protokollführerin oder Protokollführer und Mitglied. *
+1bis
+Die Mitglieder des Bürgergemeinderates können für weitere Tätigkeiten nach Zeitaufwand entschädigt werden. *
 2
 Der Bürgergemeinderat kann im Sinne einer Spesenpauschale zusätzlich einen angemessenen Grundbetrag festlegen. *
 1
@@ -144,6 +145,33 @@ Zu Wahlen und Beschlüssen des Bürgergemeinderates ist die Anwesenheit von mind
 Um die Beschlussfähigkeit festzustellen, kann der Präsident/die Präsidentin jederzeit einen Namensaufruf anordnen.
 1
 
+§ 10a *
+
+Offenlegung von Interessenbindungen
+
+Die Mitglieder des Bürgergemeinderats und seiner Kommissionen beraten und stimmen ohne In struktion.
+2
+Sie geben bei Amtsantritt ihre Interessenbindungen schriftlich bekannt.
+3
+Änderungen sind der Kanzlei des Bürgergemeinderats laufend bekanntzugeben.
+4
+Die Interessenbindungen werden in einem Verzeichnis abgebildet. Das Verzeichnis wird veröffentlicht.
+1
+
+2
+
+Basel: Bürgergemeinde
+
+§ 10b *
+
+BaB 152.100
+
+Ausstand
+
+Die Ausstandspflicht der Mitglieder des Bürgergemeinderats und seiner Kommissionen gilt für die
+Vorbereitung, die Beratung und die Beschlussfassung im Plenum und in den Kommissionen.
+1
+
 § 11
 
 Tagesordnung
@@ -166,13 +194,7 @@ Die Produktesummenbudgets für das folgende Jahr müssen spätestens am 1. Novem
 Aufsichtskommission sein. Sie werden spätestens im Dezember vom Bürgergemeinderat behandelt.
 1
 
-2
-
-Bürgergemeinderat: Geschäftsordnung
-
 § 14 *
-
-BaB 152.100
 
 Rechnung
 
@@ -222,21 +244,15 @@ Namentliche Abstimmung
 Eine namentliche Abstimmung ist durchzuführen, falls vier Ratsmitglieder dies unterschriftlich verlangen.
 1
 
-§ 19
+§ 19 *
 
-Ausstand bei Abstimmungen
+…
 
-Ein Mitglied hat weder Sitz noch Stimme bei der Beschlussfassung über ein Rechtsgeschäft oder
-einen Rechtsstreit zwischen ihm, seinem Ehegatten, einer mit ihm in gerader Linie oder in der Seitenlinie bis zum zweiten Grad (Geschwister, Schwager, Schwägerin) verwandten Person einerseits und
-der Bürgergemeinde, ihren Institutionen oder den ihrer Aufsicht unterstellten Stiftungen und Korporationen anderseits. Dasselbe gilt für Personen, die der Verwaltung, der Direktion oder der Kontrollstelle
-von beteiligten Handelsgesellschaften, Genossenschaften und Vereinen angehören.
-2
-Ein Ausstand findet nicht statt bei Behandlung und Entscheidung von Geschäften, welche die Bürgergemeinde, ihre Institutionen oder die ihrer Aufsicht unterstellten Stiftungen und Korporationen im
-allgemeinen betreffen.
 3
-Erheben sich über die Frage eines Ausstandes Zweifel, so können sowohl der Beteiligte als auch die
-oben bezeichneten Verwandten desselben an der Beratung über diese Vorfrage zur Erteilung von Erläuterungen teilnehmen; bei der Abstimmung darüber sind sie hingegen im Ausstand.
-1
+
+Basel: Bürgergemeinde
+
+BaB 152.100
 
 3. Wahlen
 § 20
@@ -245,20 +261,13 @@ Vorgehen
 
 Vor den Wahlen, die im Plenum erfolgen, werden die Kandidaten bekannt gegeben. Eine Diskussion
 ist nur vor der Wahl von Mitgliedern des Bürgerrates zulässig.
-1
-
-3
-
-Bürgergemeinderat: Geschäftsordnung
-
-BaB 152.100
-
+2
 Soweit Wahlen nicht dem Büro übertragen sind, erfolgen sie geheim. Wenn nicht mehr Kandidaten
 vorgeschlagen sind, als gewählt werden können, kann der Bürgergemeinderat mit zwei Dritteln der
 Stimmen offene Wahl beschliessen.
 3
 Der Präsident/die Präsidentin gibt bei geheimen Wahlen seine/ihre Stimme ebenfalls ab.
-2
+1
 
 § 21
 
@@ -323,18 +332,18 @@ Präsidenten/Präsidentin und Statthalter/Statthalterin des Bürgergemeinderates
 Das Büro erledigt die ihm übertragenen Sach- und Wahlgeschäfte.
 1
 
+4
+
+Basel: Bürgergemeinde
+
 § 26
 1
+
+BaB 152.100
 
 Ersatzwahlen
 
 Ersatzwahlen sind für den Rest der Amtsdauer sobald als möglich vorzunehmen.
-
-4
-
-Bürgergemeinderat: Geschäftsordnung
-
-BaB 152.100
 
 III. Instrumentarium
 § 27
@@ -403,10 +412,9 @@ gefasst werden.
 § 32 *
 
 …
-
 5
 
-Bürgergemeinderat: Geschäftsordnung
+Basel: Bürgergemeinde
 
 § 33
 
@@ -492,7 +500,7 @@ angehört.
 
 6
 
-Bürgergemeinderat: Geschäftsordnung
+Basel: Bürgergemeinde
 
 BaB 152.100
 
@@ -556,7 +564,7 @@ V. Beiräte *
 
 7
 
-Bürgergemeinderat: Geschäftsordnung
+Basel: Bürgergemeinde
 
 BaB 152.100
 
@@ -605,7 +613,7 @@ Wirksam seit 12. 11. 1986.
 
 BaB 152.100
 
-Bürgergemeinderat: Geschäftsordnung
+Basel: Bürgergemeinde
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1028,11 +1036,71 @@ aufgehoben
 
 KB 22.06.2024
 
+25.03.2025
+
+01.01.2026
+
+§ 10a
+
+eingefügt
+
+KB 26.07.2025
+
+25.03.2025
+
+01.01.2026
+
+§ 10b
+
+eingefügt
+
+KB 26.07.2025
+
+25.03.2025
+
+01.01.2026
+
+§ 19
+
+aufgehoben
+
+KB 26.07.2025
+
+09.12.2025
+
+01.01.2026
+
+§7
+
+Titel geändert
+
+KB 17.01.2026
+
+09.12.2025
+
+01.01.2026
+
+§ 7 Abs. 1
+
+geändert
+
+KB 17.01.2026
+
+09.12.2025
+
+01.01.2026
+
+§ 7 Abs. 1bis
+
+eingefügt
+
+KB 17.01.2026
+
 9
 
 BaB 152.100
 
-Bürgergemeinderat: Geschäftsordnung
+Basel: Bürgergemeinde
 
 Änderungstabelle - Nach Artikel
 Element
@@ -1085,6 +1153,36 @@ geändert
 
 KB 28.10.2017
 
+§7
+
+09.12.2025
+
+01.01.2026
+
+Titel geändert
+
+KB 17.01.2026
+
+§ 7 Abs. 1
+
+09.12.2025
+
+01.01.2026
+
+geändert
+
+KB 17.01.2026
+
+§ 7 Abs. 1
+
+09.12.2025
+
+01.01.2026
+
+eingefügt
+
+KB 17.01.2026
+
 § 7 Abs. 2
 
 11.12.2012
@@ -1094,6 +1192,26 @@ KB 28.10.2017
 eingefügt
 
 -
+
+§ 10a
+
+25.03.2025
+
+01.01.2026
+
+eingefügt
+
+KB 26.07.2025
+
+§ 10b
+
+25.03.2025
+
+01.01.2026
+
+eingefügt
+
+KB 26.07.2025
 
 § 13
 
@@ -1124,6 +1242,16 @@ totalrevidiert
 totalrevidiert
 
 -
+
+§ 19
+
+25.03.2025
+
+01.01.2026
+
+aufgehoben
+
+KB 26.07.2025
 
 § 24
 
@@ -1455,7 +1583,15 @@ aufgehoben
 
 -
 
+bis
+
 10
+
+Basel: Bürgergemeinde
+
+BaB 152.100
+
+11
 
 Bürgergemeinderat: Geschäftsordnung
 
