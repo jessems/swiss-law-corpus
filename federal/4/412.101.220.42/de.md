@@ -4,8 +4,8 @@ sr: "412.101.220.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/42"
 title: "Verordnung des SBFI vom 20. Dezember 2006 über die berufliche Grundbildung Metallbaukonstrukteurin/Metallbaukonstrukteur mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/42/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2007-42-20240401-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/42/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2007-42-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Metallbaukonstrukteurin/Metallbaukonstrukteur <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 20. Dezember 2006 (Stand am 1. April 2024)
+vom 20. Dezember 2006 (Stand am 1. Januar 2026)
 
 | 64404 | Metallbaukonstrukteurin EFZ/Metallbaukonstrukteur EFZ |
 |---|---|
@@ -163,7 +163,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der Bildung im Lehrbetrieb
 
@@ -231,7 +231,7 @@ In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie fol
 - a. «Grundlagenarbeit» im Umfang von 7–8 Stunden. Die Lerndokumentation darf als Hilfsmittel verwendet werden.
 - b. «Individuelle praktische Arbeit, IPA» im Umfang von 24–80 Stunden. Die Lerndokumentation darf als Hilfsmittel verwendet werden.
 - c. Berufskenntnisse im Umfang von 3–4 Stunden. Die Prüfung wird schriftlich durchgeführt.
-- d. Allgemeinbildung. Die Abschlussprüfung im Qualifikationsbereich Allgemeinbildung richtet sich nach der Verordnung des SBFI vom 27. April 2006 über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- d. Allgemeinbildung. Die Abschlussprüfung im Qualifikationsbereich Allgemeinbildung richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 ###### Art. 18 Bestehen
 
@@ -296,7 +296,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität im Metallbaug
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^9]. Sie konstituiert sich selbst.
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^12]. Sie konstituiert sich selbst.
 
 <sup>4</sup>
 
@@ -313,8 +313,8 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 27. November 1998[^10] über die Ausbildung und die Lehrabschlussprüfung für den Metallbaukonstrukteur und die Metallbaukonstrukteurin;
-- b. der Lehrplan vom 27. November 1998[^11] für den beruflichen Unterricht für den Metallbaukonstrukteur und die Metallbaukonstrukteurin.
+- a. das Reglement vom 27. November 1998[^13] über die Ausbildung und die Lehrabschlussprüfung für den Metallbaukonstrukteur und die Metallbaukonstrukteurin;
+- b. der Lehrplan vom 27. November 1998[^14] für den beruflichen Unterricht für den Metallbaukonstrukteur und die Metallbaukonstrukteurin.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 1. Dezember 1998 über die Einführungskurse für Metallbaukonstrukteure wird widerrufen.
 
@@ -338,6 +338,9 @@ Es werden aufgehoben:
 [^6]: Fassung gemäss Ziff. II 30 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: SR 172.31
-[^10]: BBl 1999 1474
-[^11]: BBl 1999 1474
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: SR 172.31
+[^13]: BBl 1999 1474
+[^14]: BBl 1999 1474

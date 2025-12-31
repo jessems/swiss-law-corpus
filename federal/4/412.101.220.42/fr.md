@@ -4,8 +4,8 @@ sr: "412.101.220.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/42"
 title: "Ordonnance du SEFRI du 20 décembre 2006 sur la formation professionnelle initiale de dessinatrice-constructrice sur métal/dessinateur-constructeur sur métal avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/42/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-42-20240401-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/42/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-42-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de dessinatrice‑constructrice sur métal/ <br>dessinateur‑constructeur sur métal avec certificat fédéral de capacité (CFC)[^1]*
 
-du 20 décembre 2006 (État le 1<sup>er</sup> avril 2024)
+du 20 décembre 2006 (État le 1<sup>er</sup> janvier 2026)
 
 | 64404 | Dessinatrice-constructrice sur métal CFC/ Dessinateur-constructeur sur métal CFC |
 |---|---|
@@ -163,7 +163,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 11 Culture générale
 
-Pour l’enseignement de la culture générale, l’ordonnance du 27 avril 2006 du SEFRI concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9] est applicable.
+Pour l’enseignement de la culture générale, l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10] est applicable.
 
 # Section 6 Exigences posées aux prestataires de la formation dans l’entreprise formatrice
 
@@ -231,7 +231,7 @@ L’examen final porte sur les domaines de qualification suivants selon les moda
 - a. Travaux de base d’une durée de 7 à 8 heures. Le dossier de formation peut être utilisé comme aide.
 - b. Travail pratique individuel (TPI) d’une durée de 24 à 80 heures. Le dossier de formation peut être utilisé comme aide.
 - c. Connaissances professionnelles d’une durée de 3 à 4 heures. L’examen se déroule sous forme écrite.
-- d. Culture générale. L’examen final dans le domaine de qualification «culture générale» est régi par l’ordonnance du 27 avril 2006 du SEFRI concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale.
+- d. Culture générale. L’examen final dans le domaine de qualification «culture générale» est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale.
 
 ###### Art. 18 Conditions de réussite
 
@@ -296,7 +296,7 @@ La Commission suisse pour le développement professionnel et la qualité de la f
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> La commission ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^10]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne tombe pas dans le champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^12]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -313,8 +313,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 27 novembre 1998 concernant l’apprentissage et l’examen de fin d’apprentissage de dessinateur-constructeur sur métal[^11];
-- b. le programme d’enseignement professionnel du 27 novembre 1998 pour les dessinateurs-constructeurs sur métal[^12].
+- a. le règlement du 27 novembre 1998 concernant l’apprentissage et l’examen de fin d’apprentissage de dessinateur-constructeur sur métal[^13];
+- b. le programme d’enseignement professionnel du 27 novembre 1998 pour les dessinateurs-constructeurs sur métal[^14].
 
 <sup>2</sup> L’approbation du règlement du 1<sup>er</sup> décembre 1998 concernant les cours d’introduction pour les dessinateurs-constructeurs sur métal est révoquée.
 
@@ -338,7 +338,9 @@ Sont abrogés:
 [^6]: Nouvelle teneur selon le ch. I 30 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 30 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
-[^10]: RS 172.31
-[^11]: FF 1999 2291
-[^12]: FF 1999 2291
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: RS 172.31
+[^13]: FF 1999 2291
+[^14]: FF 1999 2291
