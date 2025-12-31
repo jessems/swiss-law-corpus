@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2025-05-01"
-source: "https://www.lexfind.ch/tolv/251958/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256980/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. Mai 2025)
+vom 31. Mai 2005 (Stand 1. Januar 2026)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -1997,6 +1997,7 @@ Beschluss
 13.08.2024
 18.03.2025
 01.04.2025
+09.12.2025
 
 Inkrafttreten
 01.01.2016
@@ -2029,6 +2030,7 @@ Inkrafttreten
 01.10.2024
 01.04.2025
 01.05.2025
+01.01.2026
 
 Element
 Art. 45 Abs. 1, f)
@@ -2061,6 +2063,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderung
 eingefügt
@@ -2078,6 +2081,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2126,6 +2130,7 @@ Lf. Nr. / Abl.
 1510 / 23.08.2024
 1521 / 21.03.2025
 1524 / 04.04.2025
+1536 / 12.12.2025
 
 23
 
@@ -2991,6 +2996,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 15.12.2015
@@ -3023,6 +3029,7 @@ Beschluss
 13.08.2024
 18.03.2025
 01.04.2025
+09.12.2025
 
 Inkrafttreten
 01.01.2016
@@ -3055,6 +3062,7 @@ Inkrafttreten
 01.10.2024
 01.04.2025
 01.05.2025
+01.01.2026
 
 Änderung
 eingefügt
@@ -3072,6 +3080,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3120,6 +3129,7 @@ Lf. Nr. / Abl.
 1510 / 23.08.2024
 1521 / 21.03.2025
 1524 / 04.04.2025
+1536 / 12.12.2025
 
 27
 
@@ -3335,7 +3345,7 @@ Verbindungsstelle Interkantonale Vereinbarung für Soziale Einrichtungen
 
 4301 Abteilung Soziale Einrichtungen (ASE)
 
-Aufsicht über die sozialen Einrichtungen; Angebotsplanung von Einrichtungen für Menschen mit Behinderung
+Aufsicht über soziale Einrichtungen und Pflegefamilien; Angebotsplanung von Einrichtungen für Menschen mit Behinderung
 
 4302 Abteilung Pflegeheime und Spitex (APS)
 
@@ -3346,17 +3356,14 @@ Beratung der Sozialhilfebehörden; Koordinations-und Administrationsaufgaben im 
 
 Anhang zur Organisationsverordnung
 
-142.121
-
 4304 Abteilung Chancengleichheit (ACG)
+4400 Kindes- und Erwachsenenschutzbehörde (KESB)
+
+142.121
 
 Gleichstellung von Frau und Mann; Familien- und Jugendförderung;
 Integration von Migrantinnen und Migranten
-
-4400 Kindes- und Erwachsenenschutzbehörde (KESB)
-
-Vollzug des Kindes- und Erwachsenenschutzrechts; Aufsicht über
-Pflegefamilien
+Vollzug des Kindes- und Erwachsenenschutzrechts
 
 Ausgleichskasse/IV-Stelle (AK)
 Interkantonales Labor (IKL)
