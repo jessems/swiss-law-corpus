@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Verordnung vom 10. November 1993 über die Militärversicherung (MVV)"
 short: "MVV"
 lang: "de"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20250601/de/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20250601-de-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Militärversicherung
 
 (MVV)
 
-vom 10. November 1993 (Stand am 1. Juni 2025)
+vom 10. November 1993 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -337,7 +337,7 @@ Der Barwert der Rente wird auf der Basis des Jahresrentenansatzes berechnet, der
 
 ###### Art. 28a Prämie für Leistungen bei Krankheit
 
-<sup>1</sup> Die monatliche Prämie für Leistungen bei Krankheit beträgt 450 Franken.[^86]
+<sup>1</sup> Die monatliche Prämie für Leistungen bei Krankheit beträgt 481 Franken.[^86]
 
 <sup>2</sup>
 
@@ -353,7 +353,7 @@ Bei beruflich Versicherten, deren Lohn in einer der folgenden Bandbreiten liegt,
 
 ###### Art. 28b[^88] Prämie für Leistungen bei Unfall der bei der freiwilligen Grundversicherung Versicherten
 
-Der Zuschlag zur Prämie für Leistungen bei Krankheit, der als Prämie für Leistungen bei Unfall der bei der freiwilligen Grundversicherung Versicherten (freiwillig Versicherte) vorgesehen ist, beträgt 61 Franken pro Monat.
+Der Zuschlag zur Prämie für Leistungen bei Krankheit, der als Prämie für Leistungen bei Unfall der bei der freiwilligen Grundversicherung Versicherten (freiwillig Versicherte) vorgesehen ist, beträgt 79 Franken pro Monat.
 
 ###### Art. 28c Prämienerhebung bei beruflich Versicherten
 
@@ -589,9 +589,9 @@ Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 [^83]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
 [^84]: Fassung gemäss Ziff. I der V vom 27. April 2005, in Kraft seit 1. Juli 2005 (AS 2005 2885).
 [^85]: Eingefügt durch Ziff. I der V vom 1. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6345).
-[^86]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 660).
+[^86]: Fassung gemäss Ziff. I der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 763).
 [^87]: SR 172.220.111.3
-[^88]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 660).
+[^88]: Fassung gemäss Ziff. I der V vom 12. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 763).
 [^89]: Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3937).
 [^90]: Fassung gemäss Anhang Ziff. 3 der V vom 9. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4393).
 [^91]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3937).

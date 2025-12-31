@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080"
 title: "Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM)"
 short: "OAM"
 lang: "fr"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20250601-fr-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3080_3080_3080/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-3080_3080_3080-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’assurance militaire
 
 (OAM)
 
-du 10 novembre 1993 (État le 1<sup>er</sup> juin 2025)
+du 10 novembre 1993 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -337,7 +337,7 @@ La valeur capitalisée de la rente est calculée à partir de la date de la déc
 
 ###### Art. 28a Primes pour les prestations en cas de maladie
 
-<sup>1</sup> La prime mensuelle pour les prestations en cas de maladie est de 450 francs.[^85]
+<sup>1</sup> La prime mensuelle pour les prestations en cas de maladie est de 481 francs.[^85]
 
 <sup>2</sup>
 
@@ -353,7 +353,7 @@ La prime est réduite comme suit pour les assurés à titre professionnel dont l
 
 ###### Art. 28b[^87] Prime pour les prestations en cas d’accident des assurés auprès de l’assurance de base facultative
 
-Pour les assurés auprès de l’assurance de base facultative (assurés à titre facultatif), le supplément prévu pour les prestations en cas d’accident, qui s’ajoute à la prime pour les prestations en cas de maladie, s’élève à 61 francs par mois.
+Pour les assurés auprès de l’assurance de base facultative (assurés à titre facultatif), le supplément prévu pour les prestations en cas d’accident, qui s’ajoute à la prime pour les prestations en cas de maladie, s’élève à 79 francs par mois.
 
 ###### Art. 28c Prélèvement des primes des assurés à titre professionnel
 
@@ -588,9 +588,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1994.
 [^82]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
 [^83]: Nouvelle teneur selon le ch. I de l’O du 27 avr. 2005, en vigueur depuis le 1er juil. 2005 (RO 2005 2885).
 [^84]: Introduite par le ch. I de l’O du 1er nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6345).
-[^85]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 660).
+[^85]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 763).
 [^86]: RS 172.220.111.3
-[^87]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 660).
+[^87]: Nouvelle teneur selon le ch. I de l’O du 12 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 763).
 [^88]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3937).
 [^89]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 9 nov. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4393).
 [^90]: Abrogé par le ch. I de l’O du 11 sept. 2002, avec effet au 1er janv. 2003 (RO 2002 3937).
