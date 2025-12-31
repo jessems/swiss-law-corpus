@@ -4,8 +4,8 @@ sr: "412.101.220.75"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/305"
 title: "Verordnung des SBFI vom 25. April 2018 über die berufliche Grundbildung Lüftungsanlagenbauerin/Lüftungsanlagenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/305/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2018-305-20240401-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/305/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2018-305-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Lüftungsanlagenbauerin/Lüftungsanlagenbauer <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 25. April 2018 (Stand am 1. April 2024)
+vom 25. April 2018 (Stand am 1. Januar 2026)
 
 | 47907 | Lüftungsanlagenbauerin EFZ/Lüftungsanlagenbauer EFZ Constructrice d’installations de ventilation CFC/ Constructeur d’installations de ventilation CFC Costruttrice di impianti di ventilazione AFC/ Costruttore di impianti di ventilazione AFC |
 |---|---|
@@ -162,7 +162,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -204,7 +204,7 @@ Die Tage und die Inhalte sind wie folgt auf 5 Kurse aufgeteilt:
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -318,7 +318,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Planen der Arbeiten in der Werkstatt und auf der Baustelle | 60 Min. | 30 % |
 | 2 | fachrichtungsspezifischer Handlungskompetenzbereich | 120 Min. | 70 % |
 
-- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^10].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -347,7 +347,7 @@ Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
 - a. Note für den Unterricht in den Berufskenntnissen: 30 %;
 - b. Note für die überbetrieblichen Kurse: 70 %.
 
-<sup>4</sup> Die Note für den Unterricht in den Berufskenntnissen ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der sechs Semesterzeugnisnoten.
+Die Note für den Unterricht in den Berufskenntnissen ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der sechs Semesterzeugnisnoten.
 
 <sup>5</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der fünf benoteten Kompetenznachweise.
 
@@ -401,7 +401,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität fürGebäudet
 - b. einer Vertreterin oder einem Vertreter der Fachlehrerschaft;
 - c. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.
 
-<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.[^9]
+<sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.[^11]
 
 <sup>3</sup> Die Kommission konstituiert sich selbst.
 
@@ -428,7 +428,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 12. Dezember 2007[^10] über die berufliche Grundbildung Lüftungsanlagenbauerin oder Lüftungsanlagenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 12. Dezember 2007[^12] über die berufliche Grundbildung Lüftungsanlagenbauerin oder Lüftungsanlagenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -448,7 +448,9 @@ Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 [^4]: SR 822.115
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: Der Bildungsplan vom 25. April 2018 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
-[^8]: SR 412.101.241
-[^9]: Die Berichtigung vom 12. Juni 2018 betrifft nur den italienischen Text (AS 2018 2309).
-[^10]: [AS 2008 113, 2017 7331]
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: Der Bildungsplan vom 25. April 2018 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
+[^9]: SR 412.101.241
+[^10]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^11]: Die Berichtigung vom 12. Juni 2018 betrifft nur den italienischen Text (AS 2018 2309).
+[^12]: [AS 2008 113, 2017 7331]
