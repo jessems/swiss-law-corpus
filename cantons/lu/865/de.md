@@ -3,17 +3,19 @@ jurisdiction: "LU"
 number: "865"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2021-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/865/versions/3799/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/865/versions/4576/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11035"
 format: "lexwork"
 ---
 
 865
 
-Einführungsgesetz<br>zum Bundesgesetz über die Krankenversicherung
+Einführungsgesetz<br>zum Bundesgesetz über die Krankenversicherung \*
 
-vom 23.03.1998 (Stand 01.09.2021)
+(EGKVG)
+
+vom 23.03.1998 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -70,7 +72,7 @@ beschliesst:
 
 <sup>1</sup> Das Sozialversicherungszentrum des Kantons Luzern führt eine Stelle für ausstehende Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung. \*
 
-<sup>2</sup> Die Versicherer melden der Stelle die Schuldnerinnen und Schuldner, die von ihnen wegen ausstehender Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung sowie Verzugszinsen betrieben werden. Die Stelle orientiert die zuständige Gemeinde über die Meldung.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Stelle
 
@@ -80,43 +82,15 @@ beschliesst:
 
 <sup>4</sup> Die Differenz der bezahlten Forderungen gemäss Absatz 3b und der eingegangenen Beträge gemäss Absatz 3c sowie die Verwaltungskosten der Stelle werden je zur Hälfte vom Kanton und von den Gemeinden getragen. Der Anteil der einzelnen Gemeinden berechnet sich nach der mittleren Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern.
 
-###### § 5a \* Liste säumiger Prämienzahlerinnen und -zahler
-
-<sup>1</sup> Die Stelle gemäss § 5 Absatz 1 führt eine elektronische Liste, in die obligatorisch versicherte Personen aufgenommen werden, die ihrer Prämienpflicht trotz Betreibung nicht nachkommen. Nicht in der Liste aufgeführt werden dürfen
-
-- a. Personen, die Ergänzungsleistungen zur AHV/IV, wirtschaftliche Sozialhilfe gemäss den §§ 28 Absatz 1 oder 61 Absatz 1 oder Mutterschaftsbeihilfe gemäss den §§ 54 ff. des Sozialhilfegesetzes vom 24. Oktober 1989[^9] beziehen,
-- b. Kinder bis zum vollendeten 18. Lebensjahr.
-
-<sup>2</sup> Die zuständige Gemeinde teilt der Stelle aufgrund der Meldung gemäss § 5 Absatz 2 mit, ob die versicherte Person wirtschaftliche Sozialhilfe oder Mutterschaftsbeihilfe im Sinn von § 5a Absatz 1a bezieht. Die Ausgleichskasse Luzern teilt der Stelle mit, ob die versicherte Person Ergänzungsleistungen der AHV/IV bezieht.
-
-<sup>3</sup> Die Liste enthält
-
-- a. Name, Vorname und Adresse der versicherten Person,
-- b. die AHV-Versichertennummer der versicherten Person,
-- c. Name und Adresse des Versicherers sowie dessen Aufsichtsnummer des Bundesamtes für Gesundheit,
-- d. den vom Versicherer verfügten Leistungsaufschub mit Datum des Beginns.
-
-Die Versicherer geben der Stelle die Daten gemäss den Unterabsätzen a–c im Rahmen der Meldung nach § 5 Absatz 2 bekannt.
-
-<sup>4</sup> Die Stelle informiert den zuständigen Versicherer und die versicherte Person über den Eintrag in die Liste. Meldet der Versicherer die Aufhebung des Leistungsaufschubs, streicht die Stelle die versicherte Person von der Liste und informiert sie darüber.
-
-<sup>5</sup> Die Luzerner Gemeinden, die Leistungserbringer nach KVG und der Kanton sind berechtigt, im Einzelfall die in Absatz 3 aufgeführten Daten einer bestimmten Person einzusehen. Die Einsichtnahmen sind zu protokollieren.
-
-<sup>6</sup> Die Leistungserbringer können ihre Leistungen für versicherte Personen, die auf der Liste aufgeführt sind, auf Notfallbehandlungen beschränken.
-
-<sup>7</sup> Der Regierungsrat regelt das Nähere zur Liste, insbesondere das Zugriffsrecht, durch Verordnung. Er kann das Einsichtsrecht nach Absatz 5 einschränken und die Einsicht in die Liste für kostenpflichtig erklären.
-
-<sup>8</sup> Im Übrigen gelten die §§ 15 und 17–20 des Kantonalen Gesetzes über den Schutz von Personendaten (Kantonales Datenschutzgesetz) vom 2. Juli 1990[^10]. \*
-
-<sup>9</sup> Für die Kosten, die aus der Führung der Liste entstehen, gilt sinngemäss der Kostenteiler gemäss § 5 Absatz 4.
+###### § 5a \* …
 
 # 3 Rechtspflege
 
 ###### § 6 \* Kantonales Versicherungsgericht
 
-<sup>1</sup> Das Kantonsgericht[^11] beurteilt als kantonales Versicherungsgericht Streitigkeiten der Versicherer unter sich (Art. 87 KVG) oder mit Versicherten oder mit Dritten (Art. 58 Abs. 1 ATSG[^12]), welche die obligatorische Krankenpflegeversicherung und die freiwillige Taggeldversicherung betreffen. Es beurteilt ferner Entscheide der zuständigen kantonalen Behörde betreffend die Abgeltung der stationären Leistungen von Spitälern und Geburtshäusern durch den Kanton und betreffend die Bewilligung zur Inanspruchnahme eines nicht auf der kantonalen Spitalliste aufgeführten Spitals aus medizinischen Gründen (Art. 41 Abs. 3 KVG) gemäss § 6c des Spitalgesetzes vom 11. September 2006.
+<sup>1</sup> Das Kantonsgericht[^9] beurteilt als kantonales Versicherungsgericht Streitigkeiten der Versicherer unter sich (Art. 87 KVG) oder mit Versicherten oder mit Dritten (Art. 58 Abs. 1 ATSG[^10]), welche die obligatorische Krankenpflegeversicherung und die freiwillige Taggeldversicherung betreffen. Es beurteilt ferner Entscheide der zuständigen kantonalen Behörde betreffend die Abgeltung der stationären Leistungen von Spitälern und Geburtshäusern durch den Kanton und betreffend die Bewilligung zur Inanspruchnahme eines nicht auf der kantonalen Spitalliste aufgeführten Spitals aus medizinischen Gründen (Art. 41 Abs. 3 KVG) gemäss § 6c des Spitalgesetzes vom 11. September 2006.
 
-<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^13], wobei die Anforderungen von Artikel 61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG) gewährleistet sein müssen.
+<sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^11], wobei die Anforderungen von Artikel 61 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG) gewährleistet sein müssen.
 
 ###### § 7 Kantonales Schiedsgericht
 
@@ -131,7 +105,7 @@ Die Versicherer geben der Stelle die Daten gemäss den Unterabsätzen a–c im R
 
 ###### § 8 \* Zivilgerichte
 
-<sup>1</sup> Die Bezirksgerichte beurteilen Streitigkeiten zwischen Versicherern und Versicherten aus Zusatzversicherungen zur sozialen Krankenversicherung im Sinn von Artikel 2 Absatz 2 des Bundesgesetzes betreffend die Aufsicht über die soziale Krankenversicherung vom 26. September 2014[^14]. \*
+<sup>1</sup> Die Bezirksgerichte beurteilen Streitigkeiten zwischen Versicherern und Versicherten aus Zusatzversicherungen zur sozialen Krankenversicherung im Sinn von Artikel 2 Absatz 2 des Bundesgesetzes betreffend die Aufsicht über die soziale Krankenversicherung vom 26. September 2014[^12]. \*
 
 # 4 Schlussbestimmungen
 
@@ -139,17 +113,17 @@ Die Versicherer geben der Stelle die Daten gemäss den Unterabsätzen a–c im R
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Gesetz über die Einführung des Bundesgesetzes über die Kranken- und Unfallversicherung vom 2. Juli 1968[^15],
-- b. Gesetz über die obligatorische Krankenversicherung ausländischer Arbeitnehmer vom 14. Mai 1957[^16],
-- c. Gesetz über die Versicherung der Betriebsunfälle und die Unfallverhütung in der Landwirtschaft vom 4. Oktober 1955[^17].
+- a. Gesetz über die Einführung des Bundesgesetzes über die Kranken- und Unfallversicherung vom 2. Juli 1968[^13],
+- b. Gesetz über die obligatorische Krankenversicherung ausländischer Arbeitnehmer vom 14. Mai 1957[^14],
+- c. Gesetz über die Versicherung der Betriebsunfälle und die Unfallverhütung in der Landwirtschaft vom 4. Oktober 1955[^15].
 
 ###### § 9a \* Übergangsbestimmung der Änderung vom 7. November 2011
 
-<sup>1</sup> Die Übernahme von ausstehenden Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung sowie von Verzugszinsen und Betreibungskosten, welche bis zum Inkrafttreten der Änderung des Bundesgesetzes über die Krankenversicherung vom 19. März 2010[^18] fällig geworden sind, richtet sich nach bisherigem Recht.
+<sup>1</sup> Die Übernahme von ausstehenden Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung sowie von Verzugszinsen und Betreibungskosten, welche bis zum Inkrafttreten der Änderung des Bundesgesetzes über die Krankenversicherung vom 19. März 2010[^16] fällig geworden sind, richtet sich nach bisherigem Recht.
 
 ###### § 10 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. August 1998 in Kraft. Es unterliegt dem fakultativen Referendum[^19].
+<sup>1</sup> Das Gesetz tritt am 1. August 1998 in Kraft. Es unterliegt dem fakultativen Referendum[^17].
 
 K 1998 799 | G 1998 125
 
@@ -158,6 +132,7 @@ K 1998 799 | G 1998 125
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 23.03.1998 | 01.08.1998 | Erstfassung | K 1998 799 \| G 1998 125 |
+| Erlasstitel | 08.09.2025 | 01.01.2026 | geändert | G 2025-083 |
 | Ingress | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
 | § 1 Abs. 3 | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
 | § 1 Abs. 4 | 13.09.2010 | 01.01.2011 | eingefügt | G 2010 276 |
@@ -172,7 +147,9 @@ K 1998 799 | G 1998 125
 | § 4 | 12.09.2011 | 01.01.2012 | aufgehoben | G 2011 290 |
 | § 5 | 07.11.2011 | 01.10.2012 | geändert | G 2012 85 |
 | § 5 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-066 |
+| § 5 Abs. 2 | 08.09.2025 | 01.01.2026 | aufgehoben | G 2025-083 |
 | § 5a | 07.11.2011 | 01.10.2012 | eingefügt | G 2012 85 |
+| § 5a | 08.09.2025 | 01.01.2026 | aufgehoben | G 2025-083 |
 | § 5a Abs. 8 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
 | § 6 | 12.09.2011 | 01.01.2012 | geändert | G 2011 290 |
 | § 8 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
@@ -204,6 +181,9 @@ K 1998 799 | G 1998 125
 | 07.11.2016 | 01.02.2017 | § 8 Abs. 1 | geändert | G 2017-008 |
 | 10.09.2018 | 01.01.2019 | § 5 Abs. 1 | geändert | G 2018-066 |
 | 10.05.2021 | 01.09.2021 | § 5a Abs. 8 | geändert | G 2021-054 |
+| 08.09.2025 | 01.01.2026 | Erlasstitel | geändert | G 2025-083 |
+| 08.09.2025 | 01.01.2026 | § 5 Abs. 2 | aufgehoben | G 2025-083 |
+| 08.09.2025 | 01.01.2026 | § 5a | aufgehoben | G 2025-083 |
 
 [^1]: GR 1997 703
 [^2]: SR 832.10, Bundesgesetz über die Krankenversicherung vom 18. März 1994. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -213,14 +193,12 @@ K 1998 799 | G 1998 125
 [^6]: SRL Nr. 867
 [^7]: SRL Nr. 800
 [^8]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-[^9]: SRL Nr. 892
-[^10]: SRL Nr. 38
-[^11]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurden in den §§ 6 und 7 die Bezeichnungen «Verwaltungsgericht», «kantonales Verwaltungsgericht» und «Verwaltungsrichter» durch «Kantonsgericht» bzw. «Kantonsrichter» ersetzt.
-[^12]: SR 830.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^13]: SRL Nr. 40
-[^14]: SR 832.12
-[^15]: G XVII 351 (SRL Nr. 865)
-[^16]: G XV 218 (SRL Nr. 867)
-[^17]: G XV 99 (SRL Nr. 868)
-[^18]: AS 2011 3523. Der Bundesrat setzte die Gesetzesänderung auf den 1. Januar 2012 in Kraft.
-[^19]: Die Referendumsfrist lief am 27. Mai 1998 unbenützt ab (K 1998 1410).
+[^9]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurden in den §§ 6 und 7 die Bezeichnungen «Verwaltungsgericht», «kantonales Verwaltungsgericht» und «Verwaltungsrichter» durch «Kantonsgericht» bzw. «Kantonsrichter» ersetzt.
+[^10]: SR 830.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^11]: SRL Nr. 40
+[^12]: SR 832.12
+[^13]: G XVII 351 (SRL Nr. 865)
+[^14]: G XV 218 (SRL Nr. 867)
+[^15]: G XV 99 (SRL Nr. 868)
+[^16]: AS 2011 3523. Der Bundesrat setzte die Gesetzesänderung auf den 1. Januar 2012 in Kraft.
+[^17]: Die Referendumsfrist lief am 27. Mai 1998 unbenützt ab (K 1998 1410).
