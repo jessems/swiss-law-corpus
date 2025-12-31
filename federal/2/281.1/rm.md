@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/11/529_488_529"
 title: "Lescha federala dals 11 d'avrigl 1889 dadavart la scussiun ed il concurs (LSC)"
 short: "LSC"
 lang: "rm"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20250101/rm/xml/fedlex-data-admin-ch-eli-cc-11-529_488_529-20250101-rm-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20260101/rm/xml/fedlex-data-admin-ch-eli-cc-11-529_488_529-20260101-rm-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart la scussiun ed il concurs
 
 (LSC)<sup>[^1]</sup>
 
-dals 11 d’avrigl 1889 (versiun dal 1. da schaner 2025)
+dals 11 d’avrigl 1889 (versiun dal 1. da schaner 2026)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -133,7 +133,7 @@ Ils uffizis na dattan betg infurmaziuns a terzs davart ina scussiun, sche:
 - a. la scussiun è nunvalaivla u è vegnida abolida pervia d’in recurs u pervia d’ina decisiun giudiziala[^14];
 - b. il debitur ha gudagnà cun in plant da restituziun;
 - c. il creditur ha retratg la scussiun;
-- d.[^15] il debitur ha fatg ina dumonda correspundenta suenter la scadenza da 3 mais dapi la consegna da l’avis da pajament, nun ch’il creditur furneschia entaifer il termin da 20 dis fixà da l’uffizi da scussiun la cumprova ch’i saja vegnida introducida a temp ina procedura per annullar l’opposiziun (art. 79–84); sche questa cumprova vegn furnida posteriuramain u sche la scussiun vegn cuntinuada, vegn la scussiun puspè communitgada a terzs.
+- d.[^15] il debitur ha fatg opposiziun ed ha inoltrà ina dumonda correspundenta suenter la scadenza da 3 mais dapi la consegna da l’avis da pajament ed avant l’extincziun dal dretg da terzs da prender invista, nun ch’il creditur furneschia entaifer il termin da 20 dis fixà da l’uffizi da scussiun la cumprova ch’i saja vegnida introducida a temp ina procedura per annullar l’opposiziun (art. 79–84); sche questa cumprova vegn furnida posteriuramain u sche la scussiun vegn cuntinuada, vegn la scussiun puspè communitgada a terzs, nun ch’il debitur cumprovia ch’ina dumonda dal creditur d’annullar l’opposiziun n’è definitivamain betg vegnida approvada.
 
 <sup>4</sup> Il dretg da terzs da prender invista scada 5 onns suenter che la procedura è terminada. Las autoritads giudizialas ed administrativas pon pretender vinavant extracts per proceduras ch’èn pendentas tar ellas.
 
@@ -4181,7 +4181,7 @@ Moratoris d’accumodament ch’èn vegnids permess avant l’entrada en vigur d
 
 [^1]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^2]: [BS 1 3]. A la disposiziun numnada correspunda oz l’art. 122 al. 1 da la Cst. dals 18 d’avr. 1999 (SR 101).
-[^3]: Versiun tenor la cifra I da la LF dals 24 da mars 2000, en vigur dapi il 1. da schan. 2001 (AS 2000 2531; BBl 1999 9126 9547).
+[^3]: Versiun tenor la cifra I da la LF dals 24 da mars 2000, en vigur dapi il 1. da schan. 2001 (AS 2000 2531; BBl 1999 9126, 9547).
 [^4]: Tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997, han tut ils art. survegnì ina marginala (AS 1995 1227; BBl 1991 III 1).
 [^5]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^6]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4193,7 +4193,7 @@ Moratoris d’accumodament ch’èn vegnids permess avant l’entrada en vigur d
 [^12]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^13]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^14]: Expressiun tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^15]: Integrà tras la cifra I da la LF dals 16 da dec. 2016, en vigur dapi il 1. da schan. 2019 (AS 2018 4583; BBl 2015 3209 5785).
+[^15]: Integrà tras la cifra I da la LF dals 16 da dec. 2016 (AS 2018 4583; BBl 2015 3209, 5785). Versiun tenor la cifra I da la LF dals 21 da mars 2025 (nuncommunicaziun d’inscripziuns da scussiuns), en vigur dapi il 1. da schan. 2026 (AS 2025 522; BBl 2024 1797, 1978).
 [^16]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^17]: Versiun tenor la cifra 16 da l’agiunta da la LF da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^18]: Integrà tras la cifra 16 da l’agiunta da la LF da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
@@ -4243,32 +4243,32 @@ Moratoris d’accumodament ch’èn vegnids permess avant l’entrada en vigur d
 [^62]: SR 943.03
 [^63]: Versiun tenor la cifra II 6 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017 (AS 2016 4651; BBl 2014 1001).
 [^64]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^65]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1, 1907 VI 367).
+[^65]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1; 1907 VI 367).
 [^66]: Versiun tenor la cifra II 4 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas dal dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^67]: SR 220
-[^68]: Abolì tras la cifra 3 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns dal dretg d’aczias, d’associaziuns, dal register da commerzi e da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^68]: Abolì tras la cifra 3 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns dal dretg d’aczias, d’associaziuns, dal register da commerzi e da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148; 2004 3969).
 [^69]: SR 210
 [^70]: Integrà tras la cifra II 3 da l’agiunta da la LF dals 23 da zer. 2006 davart las investiziuns collectivas, en vigur dapi il 1. da schan. 2007 (AS 2006 5379; BBl 2005 6395).
 [^71]: SR 951.31
 [^72]: Integrà tras la cifra II 3 da l’agiunta da la LF dals 23 da zer. 2006 davart las investiziuns collectivas, en vigur dapi il 1. da schan. 2007 (AS 2006 5379; BBl 2005 6395).
 [^73]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^74]: Abolì tras l’art. 15 cifra 1 da las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII DO, cun effect dapi il 1. da fan. 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217).
+[^74]: Abolì tras l’art. 15 cifra 1 da las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII DO, cun effect dapi il 1. da fan. 1937 (AS 53 185; BBl 1928 I 205; 1932 I 217).
 [^75]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^76]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^77]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^78]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^79]: Abolì tras la cifra I 2 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, cun effect dapi il 1. da schan. 2025 (AS 2023 628; BBl 2019 5193).
-[^80]: Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (AS 2004 2757; BBl 2002 7107 7116). Abolì tras la cifra I 2 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, cun effect dapi il 1. da schan. 2025 (AS 2023 628; BBl 2019 5193).
+[^80]: Integrà tras la cifra I da la LF dals 3 d’oct. 2003 (AS 2004 2757; BBl 2002 7107, 7116). Abolì tras la cifra I 2 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, cun effect dapi il 1. da schan. 2025 (AS 2023 628; BBl 2019 5193).
 [^81]: Versiun tenor la cifra 16 da l’agiunta da la LF da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^82]: SR 211.231
 [^83]: Versiun tenor l’art. 31 al. 2 cifra 2 da la LF dals 18 da dec. 2015 davart la restituziun da valurs da facultad acquistadas illegalmain tras persunas exponidas politicamain, en vigur dapi il 1. da fan. 2016 (AS 2016 1803; BBl 2014 5265).
 [^84]: SR 196.1
 [^85]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^86]: SR 210
-[^87]: Integrà tras l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1, 1907 VI 367).
+[^87]: Integrà tras l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1; 1907 VI 367).
 [^88]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^89]: Abolì tras la cifra I da la LF dals 16 da dec. 1994, cun effect dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^90]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1, 1907 VI 367).
+[^90]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1; 1907 VI 367).
 [^91]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^92]: Designaziun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1). Questa midada è resguardada en l’entir decret.
 [^93]: Designaziun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1). Questa midada è resguardada en l’entir decret.
@@ -4299,21 +4299,21 @@ Moratoris d’accumodament ch’èn vegnids permess avant l’entrada en vigur d
 [^118]: Integrà tras l’art. 2 da la LF dals 28 da sett. 1949 (AS 1950 I 57; BBl 1948 I 1218). Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^119]: Versiun tenor la cifra 16 da l’agiunta da la LF da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^120]: Versiun tenor l’art. 2 da la LF dals 28 da sett. 1949, en vigur dapi il 1. da favr. 1950 (AS 1950 I 57; BBl 1948 I 1218).
-[^121]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1, 1907 VI 367).
+[^121]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1; 1907 VI 367).
 [^122]: Versiun tenor la cifra 12 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
 [^123]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^124]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^125]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^126]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^127]: Integrà tras l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1, 1907 VI 367).
+[^127]: Integrà tras l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1; 1907 VI 367).
 [^128]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^129]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^130]: Abolì tras la cifra I da la LF dals 16 da dec. 1994, cun effect dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^131]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1, 1907 VI 367).
-[^132]: Oriundamain cifra Vbis. Integrà tras l’art. 15 cifra 3 da las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII DO (AS 53 185; BBl 1928 I 205, 1932 I 217). Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^133]: Oriundamain art. 68bis. Integrà tras l’art. 15 cifra 3 da las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII DO (AS 53 185; BBl 1928 I 205, 1932 I 217). Versiun tenor la cifra II 3 da la LF dals 5 d’oct. 1984 davart la midada dal CCS, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^131]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1; 1907 VI 367).
+[^132]: Oriundamain cifra Vbis. Integrà tras l’art. 15 cifra 3 da las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII DO (AS 53 185; BBl 1928 I 205; 1932 I 217). Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^133]: Oriundamain art. 68bis. Integrà tras l’art. 15 cifra 3 da las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII DO (AS 53 185; BBl 1928 I 205; 1932 I 217). Versiun tenor la cifra II 3 da la LF dals 5 d’oct. 1984 davart la midada dal CCS, en vigur dapi il 1. da schan. 1988 (AS 1986 122, 153 art. 1; BBl 1979 II 1191).
 [^134]: Abolì tras la cifra I da la LF dals 16 da dec. 1994, cun effect dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^135]: Integrà tras la cifra II 3 da la LF dals 5 d’oct. 1984 davart la midada dal CCS, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^135]: Integrà tras la cifra II 3 da la LF dals 5 d’oct. 1984 davart la midada dal CCS, en vigur dapi il 1. da schan. 1988 (AS 1986 122, 153 art. 1; BBl 1979 II 1191).
 [^136]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^137]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^138]: Versiun tenor la cifra 12 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
@@ -4323,7 +4323,7 @@ Moratoris d’accumodament ch’èn vegnids permess avant l’entrada en vigur d
 [^142]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^143]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^144]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^145]: Versiun tenor la cifra I da la LF dals 16 da dec. 2016, en vigur dapi il 1. da schan. 2019 (AS 2018 4583; BBl 2015 3209 5785).
+[^145]: Versiun tenor la cifra I da la LF dals 16 da dec. 2016, en vigur dapi il 1. da schan. 2019 (AS 2018 4583; BBl 2015 3209, 5785).
 [^146]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^147]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^148]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4352,7 +4352,7 @@ Moratoris d’accumodament ch’èn vegnids permess avant l’entrada en vigur d
 [^171]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^172]: Versiun tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^173]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^174]: Versiun tenor la cifra I da la LF dals 16 da dec. 2016, en vigur dapi il 1. da schan. 2019 (AS 2018 4583; BBl 2015 3209 5785).
+[^174]: Versiun tenor la cifra I da la LF dals 16 da dec. 2016, en vigur dapi il 1. da schan. 2019 (AS 2018 4583; BBl 2015 3209, 5785).
 [^175]: Abolì tras la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^176]: Versiun tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^177]: SR 220
@@ -4366,7 +4366,7 @@ Moratoris d’accumodament ch’èn vegnids permess avant l’entrada en vigur d
 [^185]: SR 311.0
 [^186]: AS 2005 100
 [^187]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^188]: Integrà tras la cifra IV da la LF dals 4 d’oct. 2002 (artitgel da princip animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^188]: Integrà tras la cifra IV da la LF dals 4 d’oct. 2002 (artitgel da princip animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164, 5806).
 [^189]: Versiun tenor l’art. 3 da la LF dals 28 da sett. 1949, en vigur dapi 1. da favr. 1950 (AS 1950 I 57; BBl 1948 I 1218).
 [^190]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^191]: Versiun tenor l’art. 3 da la LF dals 28 da sett. 1949, en vigur dapi 1. da favr. 1950 (AS 1950 I 57; BBl 1948 I 1218).
@@ -4391,18 +4391,18 @@ Moratoris d’accumodament ch’èn vegnids permess avant l’entrada en vigur d
 [^210]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^211]: Integrà tras la cifra III da la LF dals 18 da mars 2022 (execuziun da l’obligaziun da pajar las premias), en vigur dapi il 1. da fan. 2024 (AS 2023 678; BBl 2021 745, 1058).
 [^212]: Designaziun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^213]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1, 1907 VI 367).
+[^213]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1; 1907 VI 367).
 [^214]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^215]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^216]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^217]: Integrà tras la cifra II 3 da la LF dals 5 d’oct. 1984 davart la midada dal CCS (AS 1986 122 ; BBl 1979 II 1191). Versiun tenor la cifra 16 da l’agiunta da la LF da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^218]: SR 311.0
 [^219]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^220]: Integrà tras l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1, 1907 VI 367).
+[^220]: Integrà tras l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1; 1907 VI 367).
 [^221]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^222]: Versiun tenor la cifra I da la LF dals 3 d’avr. 1924, en vigur dapi il 1. da schan. 1925 (AS 40 391; BBl 1921 I 507).
 [^223]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^224]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1, 1907 VI 367).
+[^224]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1; 1907 VI 367).
 [^225]: Designaziun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1). Questa midada è resguardada en l’entir decret.
 [^226]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^227]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4455,9 +4455,9 @@ Moratoris d’accumodament ch’èn vegnids permess avant l’entrada en vigur d
 [^274]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^275]: Versiun tenor la cifra I 3 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns da la Groupe d’action financière, revedidas l’onn 2012, en vigur dapi il 1. da schan. 2016 (AS 2015 1389; BBl 2014 605).
 [^276]: SR 955.0
-[^277]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1, 1907 VI 367).
+[^277]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1; 1907 VI 367).
 [^278]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^279]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1, 1907 VI 367).
+[^279]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1; 1907 VI 367).
 [^280]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^281]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^282]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
@@ -4478,7 +4478,7 @@ Moratoris d’accumodament ch’èn vegnids permess avant l’entrada en vigur d
 [^297]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^298]: Abolì tras la cifra I da la LF dals 16 da dec. 1994, cun effect dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^299]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^300]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1, 1907 VI 367).
+[^300]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1; 1907 VI 367).
 [^301]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^302]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^303]: Versiun tenor la cifra 16 da l’agiunta da la LF da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
@@ -4486,13 +4486,13 @@ Moratoris d’accumodament ch’èn vegnids permess avant l’entrada en vigur d
 [^305]: SR 211.231
 [^306]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^307]: SR 210
-[^308]: Integrà tras l’art. 58 dal titel final dal CCS (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1, 1907 VI 367). Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^308]: Integrà tras l’art. 58 dal titel final dal CCS (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1; 1907 VI 367). Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^309]: Versiun tenor la cifra 16 da l’agiunta da la LF da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^310]: SR 210
 [^311]: SR 211.231
 [^312]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^313]: Integrà tras la cifra 16 da l’agiunta da la LF da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^314]: Integrà tras l’art. 58 dal titel final dal CCS (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1, 1907 VI 367). Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^314]: Integrà tras l’art. 58 dal titel final dal CCS (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1; 1907 VI 367). Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^315]: Oriundamain al. 3.
 [^316]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^317]: Expressiun tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221). Questa midada è vegnida resguardada en l’entir decret.
@@ -4524,21 +4524,21 @@ Moratoris d’accumodament ch’èn vegnids permess avant l’entrada en vigur d
 [^343]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^344]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^345]: Abolì tras la cifra I da la LF dals 21 da zer. 2013, cun effect dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
-[^346]: Integrà tras la cifra II 1 da la LF dals 3 d’oct. 2003 (AS 2004 2767; BBl 2002 8060). Versiun tenor la cifra II 5 da l’agiunta da la LF dals 15 da zer. 2018 davart ils instituts da finanzas, en vigur dapi il 1. da schan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^346]: Integrà tras la cifra II 1 da la LF dals 3 d’oct. 2003 (AS 2004 2767; BBl 2002 8060). Versiun tenor la cifra II 5 da l’agiunta da la LF dals 15 da zer. 2018 davart ils instituts da finanzas, en vigur dapi il 1. da schan. 2020 (AS 2018 5247; 2019 4631; BBl 2015 8901).
 [^347]: SR 956.1
 [^348]: Integrà tras la cifra 3 da l’agiunta da la LF dals 17 da dec. 2021 (insolvenza e garanzia dals deposits), en vigur dapi il 1. da schan. 2023 (AS 2022 732; BBl 2020 6359).
 [^349]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2014 (AS 2013 4111; BBl 2010 6455).
 [^350]: SR 272
 [^351]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^352]: Versiun tenor la cifra I da la LF dals 19 da mars 2004 (menziun dal concurs en il register funsil), en vigur dapi il 1. da schan. 2005 (AS 2004 4033; BBl 2003 6501 6509).
-[^353]: Versiun tenor l’art. 15 cifra 4 da las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII DO, en vigur dapi il 1. da fan. 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217).
+[^352]: Versiun tenor la cifra I da la LF dals 19 da mars 2004 (menziun dal concurs en il register funsil), en vigur dapi il 1. da schan. 2005 (AS 2004 4033; BBl 2003 6501, 6509).
+[^353]: Versiun tenor l’art. 15 cifra 4 da las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII DO, en vigur dapi il 1. da fan. 1937 (AS 53 185; BBl 1928 I 205; 1932 I 217).
 [^354]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^355]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^356]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^357]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^358]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^359]: SR 220
-[^360]: Versiun tenor l’art. 15 cifra 6 da las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII DO, en vigur dapi il 1. da fan. 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217).
+[^360]: Versiun tenor l’art. 15 cifra 6 da las disposiziuns finalas e transitoricas dals titels XXIV–XXXIII DO, en vigur dapi il 1. da fan. 1937 (AS 53 185; BBl 1928 I 205; 1932 I 217).
 [^361]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^362]: Versiun tenor la cifra II 17 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^363]: SR 272
@@ -4556,7 +4556,7 @@ Moratoris d’accumodament ch’èn vegnids permess avant l’entrada en vigur d
 [^375]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^376]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^377]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^378]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1, 1907 VI 367).
+[^378]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1; 1907 VI 367).
 [^379]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^380]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^381]: SR 220
@@ -4576,14 +4576,14 @@ Moratoris d’accumodament ch’èn vegnids permess avant l’entrada en vigur d
 [^395]: SR 220
 [^396]: Versiun tenor la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
 [^397]: Integrà tras la cifra I da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^398]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1, 1907 VI 367).
-[^399]: Versiun tenor la cifra I da la LF dals 18 da zer. 2010, en vigur dapi il 1. da dec. 2010 (AS 2010 4921; BBl 2009 7979 7989). Guardar er la disposiziun transitorica da questa midada a la fin da quest text.
-[^400]: Integrà tras la cifra I da la LF dals 18 da zer. 2010, en vigur dapi il 1. da dec. 2010 (AS 2010 4921; BBl 2009 7979 7989). Guardar er la disposiziun transitorica da questa midada a la fin da quest text.
-[^401]: Integrà tras la cifra I da la LF dals 18 da zer. 2010, en vigur dapi il 1. da dec. 2010 (AS 2010 4921; BBl 2009 7979 7989). Guardar er la disposiziun transitorica da questa midada a la fin da quest text.
+[^398]: Versiun tenor l’art. 58 dal titel final dal CCS, en vigur dapi il 1. da schan. 1912 (AS 24 233 art. 60 tit. fin. CCS; BBl 1904 IV 1; 1907 VI 367).
+[^399]: Versiun tenor la cifra I da la LF dals 18 da zer. 2010, en vigur dapi il 1. da dec. 2010 (AS 2010 4921; BBl 2009 7979, 7989). Guardar er la disposiziun transitorica da questa midada a la fin da quest text.
+[^400]: Integrà tras la cifra I da la LF dals 18 da zer. 2010, en vigur dapi il 1. da dec. 2010 (AS 2010 4921; BBl 2009 7979, 7989). Guardar er la disposiziun transitorica da questa midada a la fin da quest text.
+[^401]: Integrà tras la cifra I da la LF dals 18 da zer. 2010, en vigur dapi il 1. da dec. 2010 (AS 2010 4921; BBl 2009 7979, 7989). Guardar er la disposiziun transitorica da questa midada a la fin da quest text.
 [^402]: SR 832.20
 [^403]: Versiun tenor la cifra 16 da l’agiunta da la LF da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
 [^404]: SR 211.231
-[^405]: Versiun tenor la cifra I da la LF dals 24 da mars 2000, en vigur dapi il 1. da schan. 2001 (AS 2000 2531; BBl 1999 9126 9547).
+[^405]: Versiun tenor la cifra I da la LF dals 24 da mars 2000, en vigur dapi il 1. da schan. 2001 (AS 2000 2531; BBl 1999 9126, 9547).
 [^406]: SR 831.10
 [^407]: SR 831.20
 [^408]: SR 834.1
@@ -4765,10 +4765,10 @@ Moratoris d’accumodament ch’èn vegnids permess avant l’entrada en vigur d
 [^584]: [BS 1 173; AS 1962 789 art. 11 al. 3. AS 1978 688 art. 89 lit. b]
 [^585]: AS 1995 1227; BBl 1991 III 1
 [^586]: SR 210
-[^587]: AS 2000 2531; BBl 1999 9126 9547
-[^588]: AS 2004 4031; BBl 2003 6369 6377
+[^587]: AS 2000 2531; BBl 1999 9126, 9547
+[^588]: AS 2004 4031; BBl 2003 6369, 6377
 [^589]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
 [^590]: AS 2006 1205; BBl 2001 4202
-[^591]: AS 2010 4921; BBl 2009 7979 7989
+[^591]: AS 2010 4921; BBl 2009 7979, 7989
 [^592]: AS 2013 4111; BBl 2010 6455
 [^593]: AS 2020 4005; 2022 109; BBl 2017 399
