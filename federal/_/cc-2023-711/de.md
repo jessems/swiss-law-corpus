@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/711"
 title: "Verordnung vom 1. November 2023 über das Inverkehrbringen von Düngern (Düngerverordnung, DüV)"
 short: "DüV"
 lang: "de"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/711/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2023-711-20250601-de-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/711/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2023-711-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das Inverkehrbringen von Düngern
 
 (Düngerverordnung, DüV)
 
-vom 1. November 2023 (Stand am 1. Juni 2025)
+vom 1. November 2023 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -68,7 +68,7 @@ In dieser Verordnung bedeuten:
 - j. *Loselieferung:* Düngerlieferung ohne Verpackung;
 - k. *Blattdünger:* Dünger, der auf das Aufbringen auf die Blätter und die Aufnahme von Nährstoffen über die Blätter ausgelegt ist.
 
-<sup>2</sup> Für die korrekte Auslegung der Verordnung (EU) 2019/1009[^11], auf die in dieser Verordnung verwiesen wird, gelten die folgenden Entsprechungen von Ausdrücken:
+<sup>2</sup> Für die korrekte Auslegung der Verordnung (EU) 2019/1009[^11], auf die in dieser Verordnung verwiesen wird, gelten die folgenden Entsprechungen von Ausdrücken:[^12]
 
 | EU | Schweiz |
 |---|---|
@@ -91,7 +91,7 @@ In dieser Verordnung bedeuten:
 
 ###### Art. 3 Pflichten des Herstellers
 
-<sup>1</sup> Der Hersteller stellt sicher, dass die in dieser Verordnung festgelegten Vorschriften zu Zulassung, Produktion, Mitteilungspflicht für Düngerlieferungen und Kennzeichnung, einschliesslich der Bestimmungen von Artikel 1 Absatz 3, und zu den im Produkteregister einzutragenden Daten eingehalten werden.[^12]
+<sup>1</sup> Der Hersteller stellt sicher, dass die in dieser Verordnung festgelegten Vorschriften zu Zulassung, Produktion, Mitteilungspflicht für Düngerlieferungen und Kennzeichnung, einschliesslich der Bestimmungen von Artikel 1 Absatz 3, und zu den im Produkteregister einzutragenden Daten eingehalten werden.[^13]
 
 <sup>2</sup> Um einen bewilligungspflichtigen Dünger in Verkehr bringen zu können, muss der Hersteller im Besitz der Bewilligung sein.
 
@@ -101,7 +101,7 @@ In dieser Verordnung bedeuten:
 
 ###### Art. 4 Pflichten des Importeurs
 
-<sup>1</sup> Der Importeur stellt sicher, dass die in dieser Verordnung festgelegten Vorschriften zu Zulassung, Produktion, Mitteilungspflicht für Düngerlieferungen und Kennzeichnung, einschliesslich der Bestimmungen von Artikel 1 Absatz 3, und zu den im Produkteregister einzutragenden Daten eingehalten werden.[^13]
+<sup>1</sup> Der Importeur stellt sicher, dass die in dieser Verordnung festgelegten Vorschriften zu Zulassung, Produktion, Mitteilungspflicht für Düngerlieferungen und Kennzeichnung, einschliesslich der Bestimmungen von Artikel 1 Absatz 3, und zu den im Produkteregister einzutragenden Daten eingehalten werden.[^14]
 
 <sup>2</sup> Um einen bewilligungspflichtigen Dünger importieren zu können, muss der Importeur im Besitz der Bewilligung sein.
 
@@ -137,7 +137,7 @@ Ein Dünger kann nur zugelassen werden, wenn er folgende Voraussetzungen erfüll
 - a. Er eignet sich zur vorgesehenen Verwendung.
 - b. Er hat bei vorschriftsgemässem Gebrauch keine unannehmbaren Nebenwirkungen zur Folge und gefährdet weder die Umwelt noch mittelbar den Menschen.
 - c. Er bietet bei vorschriftsgemässem Gebrauch Gewähr dafür, dass damit behandelte Ausgangsprodukte Lebensmittel, Futtermittel und Gebrauchsgegenstände ergeben, welche die Anforderungen der Lebensmittel- und Futtermittelgesetzgebung erfüllen.
-- d. Er enthält ausschliesslich Stoffe, die, sofern sie unter die ChemV[^14] fallen, gemäss der ChemV eingestuft, beurteilt und angemeldet wurden.
+- d. Er enthält ausschliesslich Stoffe, die, sofern sie unter die ChemV[^15] fallen, gemäss der ChemV eingestuft, beurteilt und angemeldet wurden.
 
 ###### Art. 8 Wohnsitz, Geschäftssitz oder Zweigniederlassung in der Schweiz
 
@@ -149,7 +149,7 @@ Ein Dünger kann nur zugelassen werden, wenn er folgende Voraussetzungen erfüll
 
 <sup>1</sup> Für die Herstellung von Düngern dürfen nur Ausgangsmaterialien verwendet werden, die geeignet sind und das Endprodukt nicht nachteilig beeinflussen.
 
-<sup>2</sup> Dünger dürfen nur in Verkehr gebracht oder importiert werden, wenn sie die Qualitätsanforderungen nach Anhang 2.6 ChemRRV[^15] betreffend Schadstoffe und inerte Fremdstoffe erfüllen.
+<sup>2</sup> Dünger dürfen nur in Verkehr gebracht oder importiert werden, wenn sie die Qualitätsanforderungen nach Anhang 2.6 ChemRRV[^16] betreffend Schadstoffe und inerte Fremdstoffe erfüllen.
 
 <sup>3</sup> Düngern dürfen weder Pflanzenschutzmittel oder Wirkstoffe mit einer entsprechenden Funktion, noch Klärschlamm, noch Arzneimittel oder Wirkstoffe mit einer entsprechenden Funktion noch Bestandteile von *Ricinus communis* beigegeben werden.
 
@@ -163,7 +163,7 @@ Ein Dünger kann nur zugelassen werden, wenn er folgende Voraussetzungen erfüll
 
 <sup>1</sup>
 
-Das BLW kann einer Kompostierungs- oder Vergärungsanlage eine befristete Bewilligung für die Abgabe von Kompost oder Gärgut erteilen, die die Grenzwerte nach Anhang 2.6 Ziffer 2.2.1.10 ChemRRV[^16] um höchstens 50 Prozent überschreiten, wenn:
+Das BLW kann einer Kompostierungs- oder Vergärungsanlage eine befristete Bewilligung für die Abgabe von Kompost oder Gärgut erteilen, die die Grenzwerte nach Anhang 2.6 Ziffer 2.2.1.10 ChemRRV[^17] um höchstens 50 Prozent überschreiten, wenn:
 
 - a. die Grenzwerte nur ausnahmsweise oder während längstens sechs Monaten überschritten werden; oder
 - b. die kantonale Behörde einen entsprechenden Antrag stellt und im Einzugsgebiet der betroffenen Anlage für die erforderlichen Sanierungsmassnahmen sorgt.
@@ -225,6 +225,17 @@ Dünger nach Absatz 1 dürfen ausschliesslich aus Ausgangsmaterialien der folgen
 - i. CMC 10: Folgeprodukte aus tierischen Nebenprodukten; oder
 - j. CMC 100: Hofdünger.
 
+<sup>3</sup>
+
+Dünger nach den Absätzen 1 und 2, die eines der folgenden tierischen Nebenprodukte enthalten, sind registrierungspflichtig:
+
+- a. Speisereste, die nicht aus Transportmitteln stammen, die im grenzüberschreitenden Verkehr eingesetzt werden;
+- b. Grüngut mit Speiseresten;
+- c. Eier, Milch, Milchprodukte und Kolostrum;
+- d. Imkereiprodukte;
+- e. Wolle;
+- f. Stoffwechselprodukte.[^18]
+
 ###### Art. 15 Registrierung
 
 <sup>1</sup> Registrierungspflichtige Dünger müssen vom Hersteller oder vom Importeur gemäss den Artikeln 18 und 19 im Produkteregister registriert werden.
@@ -243,7 +254,15 @@ Von der Registrierungspflicht nach Artikel 14 ausgenommen sind:
 
 - a. Dünger, von denen pro Jahr weniger als 100 kg importiert oder in Verkehr gebracht werden;
 - b. Hofdünger, deren Lieferungen gemäss Artikel 29 erfasst wurden und die nicht in Säcken abgegeben werden;
-- c. Kompost und Gärgut, deren Lieferungen gemäss der Verordnung vom 23. Oktober 2013[^17] über Informationssysteme im Bereich der Landwirtschaft (ISLV) registriert sind und die nicht aus einem nach Artikel 29 bewilligungspflichtigen Ausgangsmaterial bestehen.
+- c.[^19]
+  Kompost und Gärgut, die:
+  - 1. aus einer Kompostier- oder Vergärungsanlage stammen, die über ein Betriebsreglement verfügt, das der zuständigen kantonalen Behörde zur Stellungnahme unterbreitet wurde, und
+  - 2. die nicht aus Ausgangsmaterialien nach Artikel 20 Absatz 1 Buchstabe b–g oder Absatz 2 bestehen;
+- d.[^20]
+  Kultursubstrate; nicht ausgenommen sind Kultursubstrate, wenn:
+  - 1. die gelieferten Mengen 105 kg Stickstoff und 15 kg Phosphor pro Kalenderjahr überschreiten,
+  - 2. sie in Säcken abgegeben werden, oder
+  - 3. sie aus Ausgangsmaterialien nach Artikel 20 Absatz 1 Buchstabe b–g oder Absatz 2 bestehen.
 
 ## 3. Abschnitt: Registrierungsverfahren
 
@@ -271,7 +290,7 @@ Die Registrierung muss mindestens die folgenden Angaben und Dokumente enthalten:
 - d. die PFC, welcher der Dünger entsprechend seiner Funktion zugeordnet ist;
 - e. die CMC, aus der oder denen sich der Dünger zusammensetzt, sowie die Namen der darin enthaltenen Ausgangsmaterialien;
 - f. die durch eine Analyse bestätigten Nährstoffgehalte und Eigenschaften; die Analyse ist fakultativ für anorganische Dünger (PFC 1 C) und Düngermischungen (PFC 7) aus anorganischen Düngern, die ausschliesslich aus Ausgangsmaterialien mit eindeutigen Nährstoffgehalten bestehen;
-- g. die Einstufung und die Kennzeichnung des Düngers gemäss den Artikeln 6, 7 und 10–15*a* ChemV[^18];
+- g. die Einstufung und die Kennzeichnung des Düngers gemäss den Artikeln 6, 7 und 10–15*a* ChemV[^21];
 - h. den Verwendungszweck;
 - i. die Gebrauchsanweisung;
 - j. die Etikette, die die Anforderungen des 4. Kapitels erfüllt.
@@ -298,7 +317,7 @@ Folgende Dünger benötigen für ihre Zulassung eine Bewilligung durch das BLW:
 - c.
   Dünger, die ganz oder teilweise aus einem oder mehreren Ausgangsmaterialien bestehen, die die Anforderungen nach Anhang 2 an die folgenden CMC erfüllen:
   - 1. CMC 7: Mikroorganismen,
-  - 2. CMC 11: Nebenprodukte im Sinne der Richtlinie 2008/98/EG[^19],
+  - 2. CMC 11: Nebenprodukte im Sinne der Richtlinie 2008/98/EG[^22],
   - 3. CMC 12: gefällte Phosphatsalze und deren Folgeprodukte,
   - 4. CMC 13: durch thermische Oxidation gewonnene Materialien und deren Folgeprodukte,
   - 5. CMC 14: durch Pyrolyse oder Vergasung gewonnene Materialien,
@@ -320,7 +339,7 @@ Folgende Dünger benötigen für ihre Zulassung eine Bewilligung durch das BLW:
 
 <sup>3</sup> Das BLW kann die Bewilligung befristen, mit Auflagen versehen und an Bedingungen knüpfen sowie besondere Angaben bezüglich Kennzeichnung vorschreiben.
 
-<sup>4</sup> Dünger, die aus gentechnisch veränderten oder pathogenen Organismen bestehen oder solche enthalten, werden nur bewilligt, wenn sie die Voraussetzungen nach Artikel 44 der Freisetzungsverordnung vom 10. September 2008[^20] (FrSV) erfüllen.
+<sup>4</sup> Dünger, die aus gentechnisch veränderten oder pathogenen Organismen bestehen oder solche enthalten, werden nur bewilligt, wenn sie die Voraussetzungen nach Artikel 44 der Freisetzungsverordnung vom 10. September 2008[^23] (FrSV) erfüllen.
 
 <sup>5</sup> Dünger, für die die Bewilligung beim erstmaligen Inverkehrbringen erteilt wurde, benötigen auf den nachfolgenden Handelsstufen keine neue Bewilligung, wenn sie in der Originalverpackung verkauft werden.
 
@@ -347,7 +366,7 @@ Das BLW kann vor Abschluss des Bewilligungsverfahrens während höchstens fünf 
 - b. erste Erfahrungen aus der Praxis für die Erteilung einer definitiven Bewilligung notwendig sind; oder
 - c. der Dünger ausschliesslich zu wissenschaftlichen Zwecken eingeführt oder ausgebracht wird.
 
-<sup>2</sup> Dünger, die aus gentechnisch veränderten oder pathogenen Organismen bestehen oder solche enthalten, werden nur dann provisorisch bewilligt, wenn sie die Anforderungen nach Artikel 44 FrSV[^21] erfüllen.
+<sup>2</sup> Dünger, die aus gentechnisch veränderten oder pathogenen Organismen bestehen oder solche enthalten, werden nur dann provisorisch bewilligt, wenn sie die Anforderungen nach Artikel 44 FrSV[^24] erfüllen.
 
 ###### Art. 23 Frist bei Widerruf der Bewilligung
 
@@ -379,13 +398,13 @@ Sofern keine besonderen Anforderungen festgelegt sind, muss das Bewilligungsgesu
 - d. die PFC, zu welcher der Dünger entsprechend seiner Funktion gehört;
 - e. die genauen und vollständigen Angaben über die Ausgangsmaterialien, aus denen der Dünger besteht, die Zusammensetzung und seine Wirksamkeit; gehört ein Ausgangsmaterial zu einer CMC, so muss die betreffende CMC angegeben werden;
 - f. die durch eine Analyse bestätigten Nährstoffgehalte und Eigenschaften;
-- g. die Einstufung und die Kennzeichnung des Düngers gemäss den Artikeln 6, 7 und 10–15*a* ChemV[^22];
+- g. die Einstufung und die Kennzeichnung des Düngers gemäss den Artikeln 6, 7 und 10–15*a* ChemV[^25];
 - h. die vollständigen Angaben über die Verwendbarkeit und die Gebrauchsweise des Düngers;
 - i. einen Etikettenentwurf, der den Vorschriften des 4. Kapitels entspricht.
 
 <sup>2</sup> Das BLW kann darauf verzichten, Unterlagen zum Nachweis der Wirksamkeit des Düngers einzufordern. Es ist berechtigt, die Öffentlichkeit wissen zu lassen, dass dieser Aspekt im Rahmen des Bewilligungsverfahrens nicht geprüft wurde.
 
-<sup>3</sup> Für Dünger, die aus gentechnisch veränderten oder pathogenen Organismen bestehen oder solche enthalten, müssen die Gesuchsunterlagen zusätzlich die Anforderungen nach den Artikeln 28, 29 und 34 Absatz 2 FrSV[^23] erfüllen.
+<sup>3</sup> Für Dünger, die aus gentechnisch veränderten oder pathogenen Organismen bestehen oder solche enthalten, müssen die Gesuchsunterlagen zusätzlich die Anforderungen nach den Artikeln 28, 29 und 34 Absatz 2 FrSV[^26] erfüllen.
 
 <sup>4</sup> Auf Verlangen hat der Gesuchsteller Beweismittel wie Berichte über wissenschaftliche Untersuchungen zur Eignung und zur Sicherheit eines Düngers, wissenschaftliche Publikationen, amtliche Mitteilungen, Versuchsprotokolle oder Gutachten im Gesuch zu nennen oder diesem beizulegen.
 
@@ -408,7 +427,7 @@ Möchte ein Gesuchsteller einen bereits bewilligten Dünger unter seinem eigenen
 
 <sup>1</sup> Das BLW ist nicht verpflichtet, die Angaben und Beweismittel des Gesuchstellers zu ergänzen; es beschränkt sich grundsätzlich darauf, die Unterlagen zu prüfen. Zu diesem Zweck kann es Versuche und andere Erhebungen durchführen oder durchführen lassen.
 
-<sup>2</sup> Die Überprüfung der Einstufung und der Kennzeichnung des Düngers nach Artikel 25 Absatz 1 Buchstabe g erfolgt nicht im Rahmen des Bewilligungsverfahrens, sondern im Rahmen der Überprüfung der Selbstkontrolle nach Artikel 81 ChemV[^24].
+<sup>2</sup> Die Überprüfung der Einstufung und der Kennzeichnung des Düngers nach Artikel 25 Absatz 1 Buchstabe g erfolgt nicht im Rahmen des Bewilligungsverfahrens, sondern im Rahmen der Überprüfung der Selbstkontrolle nach Artikel 81 ChemV[^27].
 
 ###### Art. 28 Erneuerung der Bewilligung
 
@@ -420,11 +439,11 @@ Möchte ein Gesuchsteller einen bereits bewilligten Dünger unter seinem eigenen
 
 ###### Art. 29 Mitteilungspflicht für Düngerlieferungen
 
-<sup>1</sup> Wer stickstoff- und phosphorhaltige Dünger an Betriebe, Bewirtschafterinnen und Bewirtschafter oder andere Abnehmerinnen und Abnehmer ab- oder weitergibt, muss jede Ab- oder Weitergabe unter Angabe der Düngermenge und der darin enthaltenen Nährstoffmengen gemäss der ISLV[^25] mitteilen.
+<sup>1</sup> Wer stickstoff- und phosphorhaltige Dünger an Betriebe, Bewirtschafterinnen und Bewirtschafter oder andere Abnehmerinnen und Abnehmer ab- oder weitergibt, muss jede Ab- oder Weitergabe unter Angabe der Düngermenge und der darin enthaltenen Nährstoffmengen gemäss der ISLV[^28] mitteilen.
 
-<sup>1bis</sup> Werden Dünger direkt eingeführt, so überträgt sich die Mitteilungspflicht auf den Importeur.[^26]
+<sup>1bis</sup> Werden Dünger direkt eingeführt, so überträgt sich die Mitteilungspflicht auf den Importeur.[^29]
 
-<sup>2</sup> Nicht mitgeteilt werden müssen Mengen bis höchstens 105 kg Stickstoff und 15 kg Phosphor pro Kalenderjahr, sofern der Bewirtschafter oder die Bewirtschafterin den ökologischen Leistungsnachweis nach Artikel 11 der Direktzahlungsverordnung vom 23. Oktober 2013[^27] nicht erbringen muss.
+<sup>2</sup> Nicht mitgeteilt werden müssen Mengen bis höchstens 105 kg Stickstoff und 15 kg Phosphor pro Kalenderjahr, sofern der Bewirtschafter oder die Bewirtschafterin den ökologischen Leistungsnachweis nach Artikel 11 der Direktzahlungsverordnung vom 23. Oktober 2013[^30] nicht erbringen muss.
 
 <sup>3</sup> Inhaber von Kompostierungs- oder Vergärungsanlagen, die pro Kalenderjahr mehr als 100 t kompostier- oder vergärbares Material verarbeiten und Hof- oder Recyclingdünger nach den Absätzen 1 und 2 abgeben, müssen auch die Ausgangsmaterialien für die Kompostierung oder die Vergärung im Informationssystem mitteilen.
 
@@ -434,7 +453,7 @@ Möchte ein Gesuchsteller einen bereits bewilligten Dünger unter seinem eigenen
 
 <sup>2</sup> Bei der Lagerung und der Abgabe von Hof- und Recyclingdüngern sind die Bestimmungen der Gewässerschutzgesetzgebung zu einzuhalten.
 
-<sup>3</sup> Die Inhaber von Anlagen müssen in Übereinstimmung mit der Weisung des BLW[^28] die notwendigen Analysen durchführen lassen, um die Nährstoffgehalte und die Eigenschaften nach Anhang 1 Ziffer 2 PFC 100 und 101 zu bestimmen und sicherzustellen, dass die Anforderungen nach Artikel 9 erfüllt sind. Sie stellen die Ergebnisse der Analysen unverzüglich dem BLW und den kantonalen Behörden zur Verfügung.
+<sup>3</sup> Die Inhaber von Anlagen müssen in Übereinstimmung mit der Weisung des BLW[^31] die notwendigen Analysen durchführen lassen, um die Nährstoffgehalte und die Eigenschaften nach Anhang 1 Ziffer 2 PFC 100 und 101 zu bestimmen und sicherzustellen, dass die Anforderungen nach Artikel 9 erfüllt sind. Sie stellen die Ergebnisse der Analysen unverzüglich dem BLW und den kantonalen Behörden zur Verfügung.
 
 # 4. Kapitel: Kennzeichnung und Anpreisungen
 
@@ -446,7 +465,7 @@ Möchte ein Gesuchsteller einen bereits bewilligten Dünger unter seinem eigenen
 
 <sup>3</sup> Er sorgt dafür, dass auf der Verpackung jedes Düngers, der in Verkehr gebracht wird, eine Typen- oder Chargennummer oder ein anderes Kennzeichen zu seiner Identifikation angebracht ist, oder, falls der Dünger ohne Verpackung geliefert wird, dass die erforderlichen Informationen in einem Begleitdokument zu jedem Dünger aufgeführt werden.
 
-<sup>4</sup> Wurde ein Produkt einer Konformitätsbewertung nach der Verordnung (EU) 2019/1009[^29] unterzogen, so gilt das Produkt als «EU-Düngeprodukt» und kann gemäss Artikel 30 der Verordnung (EG) Nr. 765/2008[^30] gekennzeichnet werden.
+<sup>4</sup> Wurde ein Produkt einer Konformitätsbewertung nach der Verordnung (EU) 2019/1009[^32] unterzogen, so gilt das Produkt als «EU-Düngeprodukt» und kann gemäss Artikel 30 der Verordnung (EG) Nr. 765/2008[^33] gekennzeichnet werden.
 
 <sup>5</sup> Die Angaben müssen gut lesbar, unverwischbar und in mindestens einer Amtssprache des Abgabeortes abgefasst sein.
 
@@ -456,10 +475,10 @@ Möchte ein Gesuchsteller einen bereits bewilligten Dünger unter seinem eigenen
 
 Der Name und die Adresse des Importeurs können durch den Namen und die Adresse des für das Inverkehrbringen im Europäischen Wirtschaftsraum (EWR) verantwortlichen Unternehmens ersetzt werden, wenn es sich um registrierungspflichtige Dünger handelt und diese:
 
-- a. einer Konformitätsbewertung nach der Verordnung (EU) 2019/1009[^31] unterzogen wurden;
+- a. einer Konformitätsbewertung nach der Verordnung (EU) 2019/1009[^34] unterzogen wurden;
 - b. aus einem EWR-Mitgliedstaat eingeführt werden;
 - c. für gewerbliche Anwender bestimmt sind; und
-- d. nach den Artikeln 48–54 ChemV[^32] gemeldet wurden.
+- d. nach den Artikeln 48–54 ChemV[^35] gemeldet wurden.
 
 ###### Art. 32 Deklaration gentechnisch veränderter Dünger
 
@@ -482,7 +501,7 @@ Alle in der Werbung verwendeten Aussagen müssen technisch zu rechtfertigen sein
 
 ###### Art. 34 Produkteregister
 
-<sup>1</sup> Sofern keine Ausnahme von der Registrierungspflicht nach Artikel 17 besteht, müssen alle in der Schweiz in Verkehr gebrachten Dünger im Produkteregister nach Artikel 72 ChemV[^33] aufgeführt sein.
+<sup>1</sup> Sofern keine Ausnahme von der Registrierungspflicht nach Artikel 17 besteht, müssen alle in der Schweiz in Verkehr gebrachten Dünger im Produkteregister nach Artikel 72 ChemV[^36] aufgeführt sein.
 
 <sup>2</sup> Die für die Registrierung und die Bewilligung erforderlichen Daten werden im Produkteregister erfasst.
 
@@ -490,7 +509,7 @@ Alle in der Werbung verwendeten Aussagen müssen technisch zu rechtfertigen sein
 
 <sup>1</sup> Unternehmen und Personen, welche Dünger herstellen oder in Verkehr bringen, sind verpflichtet, dem BLW auf Anfrage hin Auskunft über ihre vermarkteten Produkte und Mengen zu geben.
 
-<sup>2</sup> Die Umsatzstatistik richtet sich nach den Bestimmungen der Bundesstatistikverordnung vom 30. April 2025[^34].[^35]
+<sup>2</sup> Die Umsatzstatistik richtet sich nach den Bestimmungen der Bundesstatistikverordnung vom 30. April 2025[^37].[^38]
 
 # 6. Kapitel: Vollzug und Kontrolle
 
@@ -500,7 +519,7 @@ Alle in der Werbung verwendeten Aussagen müssen technisch zu rechtfertigen sein
 
 <sup>1</sup> Soweit nicht anders geregelt, vollzieht das BLW diese Verordnung und die hierauf erlassenen Vorschriften.
 
-<sup>2</sup> Die Kantone kontrollieren, ob in Verkehr gebrachte Dünger die Vorschriften dieser Verordnung erfüllen und ob die auf diese Verordnung gestützten Verwendungsverbote eingehalten werden. Das BLW nimmt diese Aufgaben subsidiär wahr und koordiniert die Vollzugsaufgaben der Kantone.
+<sup>2</sup> Die Kantone kontrollieren, ob die in Verkehr gebrachten und importierten Dünger den Bestimmungen dieser Verordnung entsprechen und ob die auf diese Verordnung gestützten Verwendungsverbote eingehalten werden. Das BLW nimmt diese Aufgaben subsidiär wahr und koordiniert die Vollzugsaufgaben der Kantone.[^39]
 
 <sup>3</sup> Die Vollzugsbehörden können Proben nehmen, nehmen lassen oder einfordern.
 
@@ -516,18 +535,18 @@ Das BLW kann:
 - b. bestimmen, zu welcher PFC ein Dünger gehört;
 - c. Methoden für die Entnahme, Aufbereitung und Analyse von Proben sowie für die Berechnung und Auswertung der Ergebnisse erarbeiten und veröffentlichen;
 - d. die Stellen, welche Dünger untersuchen, anerkennen und beraten;
-- e. der Fachberatung nach Artikel 20 ChemRRV[^36] Unterlagen über die Verwendung von Düngern zur Verfügung stellen;
+- e. der Fachberatung nach Artikel 20 ChemRRV[^40] Unterlagen über die Verwendung von Düngern zur Verfügung stellen;
 - f. Informationen über registrierte und bewilligte Dünger veröffentlichen.
 
 <sup>2</sup> Das BLW und die anerkannten Untersuchungsstellen nach Absatz 1 Buchstabe d können bei den Herstellern von Düngern, namentlich bei den Kompostierungs- oder Vergärungsanlagen, sowie am Ort der Düngung jederzeit Proben nehmen.
 
 ###### Art. 38 Zusammenarbeit der Behörden
 
-<sup>1</sup> Das BLW holt die Stellungnahmen der betroffenen Bundesbehörden ein. Deren Mitwirkung richtet sich nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^37].
+<sup>1</sup> Das BLW holt die Stellungnahmen der betroffenen Bundesbehörden ein. Deren Mitwirkung richtet sich nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^41].
 
-<sup>2</sup> Das BLW und die Anmeldestelle, die Beurteilungsstellen sowie die kantonalen Vollzugsbehörden im Sinne der ChemV[^38] stellen einander, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, die Daten zur Verfügung, die sie im Rahmen dieser Verordnung, der ChemV oder anderer Erlasse, die den Schutz des Menschen oder der Umwelt vor Stoffen, Zubereitungen und Gegenständen regeln, erhoben haben. Sie können zu diesem Zweck automatisierte Abrufverfahren einrichten.
+<sup>2</sup> Das BLW und die Anmeldestelle, die Beurteilungsstellen sowie die kantonalen Vollzugsbehörden im Sinne der ChemV[^42] stellen einander, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, die Daten zur Verfügung, die sie im Rahmen dieser Verordnung, der ChemV oder anderer Erlasse, die den Schutz des Menschen oder der Umwelt vor Stoffen, Zubereitungen und Gegenständen regeln, erhoben haben. Sie können zu diesem Zweck automatisierte Abrufverfahren einrichten.
 
-<sup>3</sup> Bei Düngern, die aus gentechnisch veränderten oder pathogenen Organismen bestehen oder solche enthalten, leitet und koordiniert das BLW das Verfahren unter Berücksichtigung der FrSV[^39].
+<sup>3</sup> Bei Düngern, die aus gentechnisch veränderten oder pathogenen Organismen bestehen oder solche enthalten, leitet und koordiniert das BLW das Verfahren unter Berücksichtigung der FrSV[^43].
 
 ###### Art. 39 Kontrollen durch das Bundesamt für Zoll und Grenzsicherheit
 
@@ -535,13 +554,13 @@ Das BLW kann:
 
 <sup>2</sup> Das BLW kann das BAZG beauftragen, zeitlich befristet die Durchführung bestimmter physischer Kontrollen zu intensivieren.
 
-<sup>3</sup> Entsprechen die Dünger nicht den Anforderungen dieser Verordnung oder besteht ein entsprechender Verdacht besteht, so kann das BAZG die Dünger vorläufig sicherstellen und den anderen Vollzugsbehörden nach dieser Verordnung übergeben. Diese übernehmen die weiteren Abklärungen und treffen die erforderlichen Massnahmen.
+<sup>3</sup> Entsprechen die Dünger nicht den Anforderungen dieser Verordnung oder besteht ein entsprechender Verdacht, so kann das BAZG die Dünger vorläufig sicherstellen und den anderen Vollzugsbehörden nach dieser Verordnung übergeben. Diese übernehmen die weiteren Abklärungen und treffen die erforderlichen Massnahmen.[^44]
 
 <sup>4</sup> Das BAZG übermittelt dem BLW die für den Vollzug dieser Verordnung notwendigen Daten.
 
 ###### Art. 40 Gebühren
 
-Die Gebühren für Verwaltungshandlungen nach dieser Verordnung und die Gebührenbemessung richten sich nach der Verordnung vom 16. Juni 2006[^40] über Gebühren des Bundesamtes für Landwirtschaft.
+Die Gebühren für Verwaltungshandlungen nach dieser Verordnung und die Gebührenbemessung richten sich nach der Verordnung vom 16. Juni 2006[^45] über Gebühren des Bundesamtes für Landwirtschaft.
 
 ## 2. Abschnitt: Probenahme und Analysen
 
@@ -549,7 +568,7 @@ Die Gebühren für Verwaltungshandlungen nach dieser Verordnung und die Gebühre
 
 <sup>1</sup> Für die Hofdünger PFC 100 und Recyclingdünger PFC 101 richtet sich die Probenahme- und Analysevorschriften nach den schweizerischen Referenzmethoden der Agroscope. Es können auch andere Probenahme- und Analysevorschriften angewandt werden, wenn sie zu gleichwertigen Ergebnissen führen.
 
-<sup>2</sup> Für alle anderen Dünger richten sich die Probenahme- und die Analysevorschriften nach der Verordnung (EU) 2019/1009[^41]. Es können auch die schweizerischen Referenzmethoden der Agroscope angewandt werden. Es können auch andere Probenahme- und Analysevorschriften angewandt werden, wenn sie zu gleichwertigen Ergebnissen führen.
+<sup>2</sup> Für alle anderen Dünger richten sich die Probenahme- und die Analysevorschriften nach der Verordnung (EU) 2019/1009[^46]. Es können auch die schweizerischen Referenzmethoden der Agroscope angewandt werden. Es können auch andere Probenahme- und Analysevorschriften angewandt werden, wenn sie zu gleichwertigen Ergebnissen führen.
 
 ## 3. Abschnitt: Toleranzen und Einschränkung
 
@@ -575,10 +594,14 @@ Die Aufhebung und die Änderung anderer Erlasse werden in Anhang 5 geregelt.
 
 <sup>4</sup>
 
-Der eindeutige Rezepturidentifikator (UFI) nach Artikel 15*a* ChemV[^42] muss dem BLW für Dünger, die vor dem 1. Januar 2022 über keinen UFI verfügt haben, bis zum 31. Dezember 2025 mitgeteilt werden:
+Der eindeutige Rezepturidentifikator (UFI) nach Artikel 15*a* ChemV[^47] muss dem BLW für Dünger, die vor dem 1. Januar 2022 über keinen UFI verfügt haben, bis zum 31. Dezember 2025 mitgeteilt werden:
 
 - a. Dünger, die für gewerbliche Verwender bestimmt sind;
 - b. Dünger, die für private Verwender bestimmt sind und vor dem 1. Januar 2022 in Verkehr gebracht wurden.
+
+###### Art. 44a[^48] Übergangsbestimmung zur Änderung vom 26. November 2025
+
+Dünger, die vor dem 1. Januar 2026 in Verkehr gebracht wurden und Fleisch- und Knochenmehl oder verarbeitetes tierisches Protein enthalten, müssen spätestens am 1. Januar 2028 die Bestimmungen nach Artikel 34*b* der Verordnung vom 25. Mai 2011[^49] über tierische Nebenprodukte einhalten.
 
 ###### Art. 45 Inkrafttreten
 
@@ -590,7 +613,7 @@ Anhang 1
 
 # Produktfunktionskategorien (PFC)
 
-Die PFC 1–7 entsprechen den in Anhang I der Verordnung (EU) 2019/1009[^43] festgelegten Kategorien. Die PFC ab Ziffer 100 entsprechen der Schweizer Düngergesetzgebung.
+Die PFC 1–7 entsprechen den in Anhang I der Verordnung (EU) 2019/1009[^50] festgelegten Kategorien. Die PFC ab Ziffer 100 entsprechen der Schweizer Düngergesetzgebung.
 
 ## 1 Bezeichnung der PFC
 
@@ -1251,7 +1274,7 @@ M = Höchstwert für die Keimzahl, ausgedrückt in KBE
 - d. Organischer Kohlenstoff (C<sub>org</sub>);
 - e. Trockensubstanz (TS).
 
-<sup>3</sup> Hofdüngerlieferungen richten sich nach Artikel 29. Sofern sie nicht in Säcken abgegeben werden, müssen sie nicht im Produkteregister, sondern gemäss der ISLV[^44] erfasst werden.
+<sup>3</sup> Hofdüngerlieferungen richten sich nach Artikel 29. Sofern sie nicht in Säcken abgegeben werden, müssen sie nicht im Produkteregister, sondern gemäss der ISLV[^51] erfasst werden.
 
 ### PFC 101: Recyclingdünger
 
@@ -1321,9 +1344,9 @@ Anhang 2
 
 # Komponentenmaterialkategorien (CMC)
 
-<sup>1</sup> Die CMC 1–15 entsprechen den in Anhang II der Verordnung (EU) 2019/1009[^45] festgelegten Kategorien. Die CMC 100 ist spezifisch für die schweizerische Düngergesetzgebung.
+<sup>1</sup> Die CMC 1–15 entsprechen den in Anhang II der Verordnung (EU) 2019/1009[^52] festgelegten Kategorien. Die CMC 100 ist spezifisch für die schweizerische Düngergesetzgebung.
 
-<sup>2</sup> Komponentenmaterialien und die zu ihrer Herstellung verwendeten Ausgangsmaterialien dürfen keinen der Stoffe, für die Grenzwerte in Anhang 2.6 ChemRRV[^46] angegeben sind, in so grossen Mengen enthalten, dass die Übereinstimmung des Düngers mit den Qualitätsanforderungen gefährdet wäre.
+<sup>2</sup> Komponentenmaterialien und die zu ihrer Herstellung verwendeten Ausgangsmaterialien dürfen keinen der Stoffe, für die Grenzwerte in Anhang 2.6 ChemRRV[^53] angegeben sind, in so grossen Mengen enthalten, dass die Übereinstimmung des Düngers mit den Qualitätsanforderungen gefährdet wäre.
 
 ## 1 Bezeichnung der CMC
 
@@ -1347,7 +1370,7 @@ CMC 9: Sonstige Polymere mit Ausnahme von Nährstoff-Polymeren
 
 CMC 10: Folgeprodukte aus tierischen Nebenprodukten
 
-CMC 11: Nebenprodukte im Sinne der Richtlinie 2008/98/EG[^47]
+CMC 11: Nebenprodukte im Sinne der Richtlinie 2008/98/EG[^54]
 
 CMC 12: Gefällte Phosphatsalze und deren Folgeprodukte
 
@@ -1365,20 +1388,20 @@ CMC 100: Hofdünger
 
 <sup>1</sup> In einem Dünger enthaltene Stoffe und Gemische aus unbearbeiteten Rohstoffen müssen die Anforderungen erfüllen, die für Anhang II Teil II CMC 1 der Verordnung (EU) 2019/1009 festgelegt sind.
 
-<sup>2</sup> Ein Stoff, der die Anforderungen gemäss Anhang II Teil II CMC 1 Nummer 2 der Verordnung (EU) 2019/1009 nicht erfüllt, muss nach Artikel 24 ChemV[^48] angemeldet werden.
+<sup>2</sup> Ein Stoff, der die Anforderungen gemäss Anhang II Teil II CMC 1 Nummer 2 der Verordnung (EU) 2019/1009 nicht erfüllt, muss nach Artikel 24 ChemV[^55] angemeldet werden.
 
 ### CMC 2: Pflanzen, Pflanzenteile oder Pflanzenextrakte
 
 <sup>1</sup>Ein registrierungspflichtiger Dünger kann Pflanzen, Pflanzenteile oder Pflanzenextrakte enthalten, die die für Anhang II Teil II CMC 2 der Verordnung (EU) 2019/1009 festgelegten Behandlungen einhalten.
 
-<sup>2</sup> Dünger, die aus Pflanzen, Pflanzenteilen oder Pflanzenextrakten bestehen oder Teile davon enthalten, die nicht die für Anhang II Teil II CMC 2 der Verordnung (EU) 2019/1009 festgelegten Behandlungen einhalten, sind bewilligungspflichtig*.*
+<sup>2</sup> Pflanzen, Pflanzenteile und Pflanzenextrakte, die nicht die für Anhang II Teil II CMC 2 oder CMC 6 der Verordnung (EU) 2019/1009 festgelegten Behandlungen einhalten, entsprechen keiner CMC. Dünger, die daraus bestehen oder Teile davon enthalten, sind bewilligungspflichtig.
 
 ### CMC 3: Kompost
 
 Ein Dünger kann Kompost enthalten, der die für Anhang II Teil II CMC 3 der Verordnung (EU) 2019/1009 festgelegten Anforderungen sowie folgende Voraussetzungen erfüllt:
 
 - a. Der Kompost wurde aus Materialien hergestellt, die sich für den Kompostierungsprozess eignen und das Endprodukt nicht negativ beeinflussen.
-- b. Wenn tierische Nebenprodukte verarbeitet werden, werden die Vorschriften der Verordnung vom 25. Mai 2011[^49] über tierische Nebenprodukte (VTNP) eingehalten. Wenn das verarbeitete tierische Nebenprodukt noch nicht den Endpunkt der Herstellungskette erreicht hat, ist der Dünger bewilligungspflichtig.
+- b. Wenn tierische Nebenprodukte verarbeitet werden, werden die Vorschriften der Verordnung vom 25. Mai 2011[^56] über tierische Nebenprodukte (VTNP) eingehalten. Wenn das verarbeitete tierische Nebenprodukt noch nicht den Endpunkt der Herstellungskette erreicht hat, ist der Dünger bewilligungspflichtig.
 - c. Der Kompost erfüllt die Qualitätsstandards, die für Recyclingdünger in Anhang 2.6 ChemRRV festgelegt sind.
 - d. Der Kompostierungsprozess wurde so durchgeführt, dass die hygienische Unbedenklichkeit aller seiner Bestandteile gewährleistet war.
 - e. Keines der Ausgangsmaterialien ist von blossem Auge erkennbar oder geruchlich wahrnehmbar, mit Ausnahme von Holzstücken und Nussschalen.
@@ -1409,33 +1432,33 @@ Ein Dünger kann anderes Gärgut als frisches Gärgut von Pflanzen enthalten, di
 
 <sup>2</sup> Ein Nebenprodukt, das die Anforderungen nach Anhang II Teil II CMC 6 Nummer 2 der Verordnung (EU) 2019/1009 nicht erfüllt, muss nach Artikel 24 ChemV angemeldet werden.
 
-<sup>3</sup> Ein Dünger, der vollständig oder teilweise aus einem Nebenprodukt der Nahrungsmittelindustrie besteht, das die für Anhang II Teil II CMC 6 der Verordnung (EU) 2019/1009 festgelegten Anforderungen nicht erfüllt, ist bewilligungspflichtig.
+<sup>3</sup> Ein Nebenprodukt der Nahrungsmittelindustrie, das die Anforderungen nach Anhang II Teil II CMC 6 der Verordnung (EU) 2019/1009 nicht erfüllt, entspricht keiner CMC. Dünger, die daraus bestehen oder Teile davon enthalten, sind bewilligungspflichtig.
 
 ### CMC 7: Mikroorganismen
 
-Ein Dünger kann Mikroorganismen enthalten, wenn er als mikrobielles Pflanzen-Biostimulans (PFC 6.A) oder als Düngermischung (PFC 7) in Verkehr gebracht wird und vom BLW bewilligt ist.
+Dünger, denen absichtlich Mikroorganismen zugesetzt wurden, sind bewilligungspflichtig.
 
 ### CMC 8: Nährstoff-Polymere
 
 <sup>1</sup> Ein registrierungspflichtiger Dünger, der ganz oder teilweise aus Nährstoff-Polymeren besteht, muss die Anforderungen erfüllen, die für Anhang II Teil II CMC 8 der Verordnung (EU) 2019/1009 festgelegt wurden.
 
-<sup>2</sup> Ein Dünger, der ganz oder teilweise aus einem Nährstoff-Polymer besteht, der die für Anhang II Teil II CMC 8 der Verordnung (EU) 2019/1009 festgelegten Anforderungen nicht erfüllt, ist bewilligungspflichtig.
+<sup>2</sup> Ein Nährstoff-Polymer, das die für Anhang II Teil II CMC 8 der Verordnung (EU) 2019/1009 festgelegten Anforderungen nicht erfüllt, entspricht keiner CMC. Dünger, die daraus bestehen oder Teile davon enthalten, sind bewilligungspflichtig.
 
 ### CMC 9: Sonstige Polymere mit Ausnahme von Nährstoff-Polymeren
 
 <sup>1</sup> Ein registrierungspflichtiger Dünger, der ganz oder teilweise aus sonstigen Polymeren mit Ausnahme von Nährstoff-Polymeren besteht, muss die Anforderungen erfüllen, die für Anhang II Teil II CMC 9 der Verordnung (EU) 2019/1009 festgelegt wurden.
 
-<sup>2</sup> Ein Dünger, der ganz oder teilweise aus einem sonstigen Polymer mit Ausnahme von Nährstoff-Polymeren besteht, der die für Anhang II Teil II CMC 9 der Verordnung (EU) 2019/1009 festgelegten Anforderungen nicht erfüllt, ist bewilligungspflichtig.
+<sup>2</sup> Ein sonstiges Polymer mit Ausnahme von Nährstoff-Polymeren, die die Anforderungen nach Anhang II Teil II CMC 9 der Verordnung (EU) 2019/1009 nicht erfüllen, entsprechen keiner CMC. Dünger, die daraus bestehen oder Teile davon enthalten, sind bewilligungspflichtig.
 
 ### CMC 10: Folgeprodukte aus tierischen Nebenprodukten
 
-<sup>1</sup> Ein Dünger, der ganz oder teilweise aus Folgeprodukten tierischer Nebenprodukte besteht, die den Endpunkt der Herstellungskette im Sinne der VTNP oder der Verordnung (EG) Nr. 1069/2009[^50] erreicht haben, ist registrierungspflichtig.
+<sup>1</sup> Ein Dünger, der ganz oder teilweise aus Folgeprodukten tierischer Nebenprodukte besteht, die den Endpunkt der Herstellungskette im Sinne der VTNP oder der Verordnung (EG) Nr. 1069/2009[^57] erreicht haben, ist registrierungspflichtig.
 
-<sup>2</sup> Ein Dünger, der ganz oder teilweise aus Folgeprodukten aus tierischen Nebenprodukten besteht, die den Endpunkt der Herstellungskette im Sinne der VTNP oder der Verordnung (EG) Nr. 1069/2009 noch nicht erreicht haben, ist bewilligungspflichtig. Es gelten die Vorschriften der VTNP.
+<sup>2</sup> Ein Folgeprodukt aus tierischen Nebenprodukten, das den Endpunkt der Herstellungskette im Sinne der VTNP oder der Verordnung (EG) Nr. 1069/2009 noch nicht erreicht hat, entspricht keiner CMC. Dünger, die daraus bestehen oder Teile davon enthalten, sind bewilligungspflichtig. Es gelten die Vorschriften der VTNP.
 
 ### CMC 11: Nebenprodukte im Sinne der Richtlinie 2008/98/EG
 
-Ein Dünger, der ganz oder teilweise aus Nebenprodukten im Sinne von Artikel 5 der Richtlinie 2008/98/EG besteht, ist bewilligungspflichtig.
+Dünger, die aus Nebenprodukten im Sinne von Artikel 5 der Richtlinie 2008/98/EG bestehen oder solche enthalten, müssen die Anforderungen nach Anhang II Teil II CMC 11 der Verordnung (EU) 2019/1009 erfüllen und sind bewilligungspflichtig.
 
 ### CMC 12: Gefällte Phosphatsalze und deren Folgeprodukte
 
@@ -1502,7 +1525,7 @@ Anhang 3
 - e. bei Produkten, die ein Polymer nach Anhang 2 Ziffer 2 CMC 9 enthalten, der Zeitraum nach der Anwendung, während dessen die Freisetzung von Nährstoffen kontrolliert oder das Wasserrückhaltevermögen erhöht wird («Wirkungsdauer») und der nicht länger sein darf als der Zeitraum zwischen zwei Anwendungen nach den in Buchstabe d genannten Anweisungen zum Anwendungszweck;
 - f. die empfohlenen Lagerbedingungen;
 - g. alle relevanten Informationen über empfohlene Massnahmen zur Bewältigung von Risiken für die Gesundheit von Mensch, Tier oder Pflanze, die Sicherheit oder die Umwelt; und
-- h. eine Liste aller Ausgangsmaterialien, die mehr als 5 % des Produktgewichts oder -volumens oder, im Fall von Produkten in flüssiger Form, der Trockenmasse ausmachen, in absteigender Grössenordnung, einschliesslich der Bezeichnungen der betreffenden CMC nach Anhang 2 Ziffer 1. Ist der Inhaltsstoff ein Stoff oder eine Zubereitung, so ist dieser oder diese nach Artikel 18 der Verordnung (EG) Nr. 1272/2008[^51] zu identifizieren. Natürlich vorkommende Stoffe können mit ihren Mineralbezeichnungen angegeben werden.
+- h. eine Liste aller Ausgangsmaterialien, die mehr als 5 % des Produktgewichts oder -volumens oder, im Fall von Produkten in flüssiger Form, der Trockenmasse ausmachen, in absteigender Grössenordnung, einschliesslich der Bezeichnungen der betreffenden CMC nach Anhang 2 Ziffer 1. Ist der Inhaltsstoff ein Stoff oder eine Zubereitung, so ist dieser oder diese nach Artikel 18 der Verordnung (EG) Nr. 1272/2008[^58] zu identifizieren. Natürlich vorkommende Stoffe können mit ihren Mineralbezeichnungen angegeben werden.
 
 <sup>2</sup> Die Angaben müssen folgende Voraussetzungen erfüllen:
 
@@ -1519,7 +1542,9 @@ Anhang 3
 
 <sup>6</sup> Beziehen sich die gemäss diesem Anhang vorgeschriebenen Informationen auf organischen Kohlenstoff (C<sub>org</sub>), so kann sich die Information statt auf den organischen Kohlenstoff (C<sub>org</sub>) oder zusätzlich zu diesem auf das organische Material beziehen, wobei folgender Umrechnungsfaktor anzuwenden ist: organischer Kohlenstoff C<sub>org</sub> = organisches Material × 0,56.
 
-<sup>7</sup> Ist der Dünger ein Kultursubstrat gemäss Anhang I Teil II PFC 4 Nummer 2*a* der Verordnung (EU) 2019/1009[^52] oder enthält es ein Polymer, das zur Einbindung von Material in das Produkt dient, wie in Anhang II Teil II CMC 9 Nummer 1 Buchstabe c der Verordnung (EU) 2019/1009 beschrieben, so ist die Anwenderin oder der Anwender anzuweisen, das Produkt nicht so zu verwenden, dass es mit dem Boden in Berührung kommt, und es ist in Zusammenarbeit mit dem Hersteller für eine sachgerechte Entsorgung des Produkts nach Beendigung der Anwendung zu sorgen.
+<sup>6bis</sup> Wurden die Mikroorganismen absichtlich zugesetzt, so sind sie mit Gattung, Art und Stamm anzugeben. Ihre Konzentration ist als Zahl aktiver Einheiten je Volumen- oder Gewichtseinheit oder in einer anderen für den Mikroorganismus relevanten Weise, wie als koloniebildende Einheiten pro Gramm (KBE/g), auszudrücken. Die Etikette muss folgenden Hinweis enthalten: «Mikroorganismen können allergische Reaktionen hervorrufen».
+
+<sup>7</sup> Ist der Dünger ein Kultursubstrat gemäss Anhang I Teil II PFC 4 Nummer 2*a* der Verordnung (EU) 2019/1009[^59] oder enthält es ein Polymer, das zur Einbindung von Material in das Produkt dient, wie in Anhang II Teil II CMC 9 Nummer 1 Buchstabe c der Verordnung (EU) 2019/1009 beschrieben, so ist die Anwenderin oder der Anwender anzuweisen, das Produkt nicht so zu verwenden, dass es mit dem Boden in Berührung kommt, und es ist in Zusammenarbeit mit dem Hersteller für eine sachgerechte Entsorgung des Produkts nach Beendigung der Anwendung zu sorgen.
 
 <sup>8</sup> Sind in einem Dünger Kakaoschalen enthalten, so ist folgender Hinweis auf der Etikette anzubringen: «Giftig für Hunde und Katzen».
 
@@ -1909,12 +1934,6 @@ Folgende Angaben sind zu machen:
 - c. Wirkung, die für jede Zielpflanze angegeben wird;
 - d. alle einschlägigen Anweisungen in Bezug auf die Wirksamkeit des Produkts, einschliesslich der Verfahren der Bodenbewirtschaftung, chemischer Düngung, Unvereinbarkeit mit Pflanzenschutzmitteln, empfohlener Sprühdüsengrösse, empfohlenem Sprühdruck und anderen Massnahmen zur Abdriftminderung.
 
-#### PFC 6(A): Mikrobielles Pflanzen-Biostimulans
-
-<sup>1</sup>Alle absichtlich zugesetzten Mikroorganismen sind mit Gattung, Art und Stamm anzugeben. Ihre Konzentration ist als Zahl aktiver Einheiten je Volumen- oder Gewichtseinheit oder in einer anderen für den Mikroorganismus relevanten Weise, z. B. als koloniebildende Einheiten pro Gramm (KBE/g), auszudrücken.
-
-<sup>2</sup>Die Etikette muss folgenden Hinweis enthalten: «Mikroorganismen können allergische Reaktionen hervorrufen».
-
 ### PFC 7: Düngermischung
 
 <sup>1</sup>Alle Kennzeichnungsvorschriften für alle Dünger als Mischungskomponenten gelten für die Düngermischung und sind auszudrücken in Bezug auf die fertige Düngermischung.
@@ -1939,7 +1958,7 @@ Folgende Angaben sind zu machen:
 - c. elektrische Leitfähigkeit;
 - d. Menge.
 
-<sup>3</sup> Hofdünger, die von einem Betrieb mit Nutztierhaltung direkt an gewerbliche Endverbraucherinnen und Endverbraucher abgegeben werden und die gemäss der ISLV[^53] worden sind, sind von den Kennzeichnungsvorschriften nach den Absätzen 1 und 2 ausgenommen. Als Gebrauchsanweisung gelten die Grundlagen für die Düngung von Agroscope.
+<sup>3</sup> Hofdünger, die von einem Betrieb mit Nutztierhaltung direkt an gewerbliche Endverbraucherinnen und Endverbraucher abgegeben werden und die gemäss der ISLV[^60] registriert worden sind, sind von den Kennzeichnungsvorschriften nach den Absätzen 1 und 2 ausgenommen. Als Gebrauchsanweisung gelten die Grundlagen für die Düngung von Agroscope.
 
 <sup>4</sup> Wird Hofdünger in Säcken abgegeben, so muss die Gebrauchsanweisung die für die jeweilige Abnehmerin oder den jeweiligen Abnehmer anwendbaren Düngungsempfehlungen berücksichtigen.
 
@@ -1954,13 +1973,13 @@ Folgende Angaben sind zu machen:
 
 <sup>2</sup> Wird Kompost oder Gärgut in Säcken abgegeben, so sind auf den Säcken das Gewicht und die Angaben nach Absatz 1 anzubringen. Die Sackaufschrift gilt als Lieferschein.
 
-<sup>3</sup> Wird Kompost und Gärgut abgegeben, so müssen die Anweisungen betreffend Anwendungszweck die erlaubte Verwendungsmenge nach der ChemRRV[^54] respektieren.
+<sup>3</sup> Wird Kompost und Gärgut abgegeben, so müssen die Anweisungen betreffend Anwendungszweck die erlaubte Verwendungsmenge nach der ChemRRV[^61] respektieren.
 
 ### PFC 103: Sonstige Dünger
 
 <sup>1</sup> Zusätzlich zur Bezeichnung der PFC kann das BLW eine weitere Bezeichnung des Produkts bewilligen.
 
-<sup>2</sup> Liegt kein ausreichender Nachweis betreffend die beabsichtigten Wirkungen vor, so muss der Hinweis «Die Wirksamkeit wurde im Rahmen des Zulassungsverfahren nicht geprüft» auf der Etikette angebracht werden.
+<sup>2</sup> Liegt kein ausreichender Nachweis betreffend die beabsichtigten Wirkungen vor, so muss der Hinweis «Die Wirksamkeit wurde im Rahmen des Zulassungsverfahrens nicht geprüft» auf der Etikette angebracht werden.
 
 Anhang 4
 
@@ -1976,7 +1995,7 @@ Anhang 4
 
 ## PFC 1: Dünger
 
-Die nachstehenden Toleranzregeln gelten für Dünger, die die Nitrifikation, die Denitrifikation oder die Urease hemmende Stoffe gemäss Anhang II Teil II CMC 1 der Verordnung (EU) 2019/1009[^55] enthalten:
+Die nachstehenden Toleranzregeln gelten für Dünger, die die Nitrifikation, die Denitrifikation oder die Urease hemmende Stoffe gemäss Anhang II Teil II CMC 1 der Verordnung (EU) 2019/1009[^62] enthalten:
 
 | Hemmende Stoffe | Zulässige Toleranz für den deklarierten Gehalt an hemmenden Stoffen |
 |---|---|
@@ -2120,13 +2139,13 @@ Anhang 5
 
 I
 
-Die Dünger-Verordnung vom 10. Januar 2001[^56] wird aufgehoben.
+Die Dünger-Verordnung vom 10. Januar 2001[^63] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^57]
+…[^64]
 
 [^1]: SR 910.1
 [^2]: SR 814.01
@@ -2138,50 +2157,57 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^8]: SR 813.11
 [^9]: SR 814.81
 [^10]: SR 451.61
-[^11]: Verordnung (EU) 2019/1009 des Europäischen Parlaments und des Rates vom 5. Juni 2019 mit Vorschriften für die Bereitstellung von EU-Düngeprodukten auf dem Markt und zur Änderung der Verordnungen (EG) Nr. 1069/2009 und (EG) Nr. 1107/2009 sowie zur Aufhebung der Verordnung (EG) Nr. 2003/2003, ABl. L 170 vom 25.6.2019, S. 1; zuletzt geändert durch die Delegierte Verordnung (EU) Nr. 2023/409, ABl. L 59 vom 24.2.2023, S. 1.
-[^12]: Fassung gemäss Anhang Ziff. 2 der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 655).
+[^11]: Verordnung (EU) 2019/1009 des Europäischen Parlaments und des Rates vom 5. Juni 2019 mit Vorschriften für die Bereitstellung von EU-Düngeprodukten auf dem Markt und zur Änderung der Verordnungen (EG) Nr. 1069/2009 und (EG) Nr. 1107/2009 sowie zur Aufhebung der Verordnung (EG) Nr. 2003/2003, ABl. L 170 vom 25.6.2019, S. 1; geändert durch: Delegierte Verordnung (EU) 2021/1768, ABl. L 356 vom 8.10.2021, S. 8; Delegierte Verordnung (EU) 2021/2086, ABl. L 427 vom 30.11.2021, S. 120; Delegierte Verordnung (EU) 2021/2087, ABl. L 427 vom 30.11.2021, S. 130; Delegierte Verordnung (EU) 2021/2088, ABl. L 427 vom 30.11.2021, S. 140; Delegierte Verordnung (EU) 2022/973, ABl. L 167 vom 24.6.2022, S. 29; Delegierte Verordnung (EU) 2022/1171, ABl. L 183 vom 8.7.2022, S. 2; Delegierte Verordnung (EU) 2022/1519, ABl. L 236 vom 13.9.2022, S. 5; Delegierte Verordnung (EU) 2023/409, ABl. L 59 vom 24.2.2023, S. 1; Verordnung (EU) 2024/2516, ABl. L, 2024/2516, 30.9.2024.
+[^12]: Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 720).
 [^13]: Fassung gemäss Anhang Ziff. 2 der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 655).
-[^14]: SR 813.11
-[^15]: SR 814.81
+[^14]: Fassung gemäss Anhang Ziff. 2 der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 655).
+[^15]: SR 813.11
 [^16]: SR 814.81
-[^17]: SR 919.117.71
-[^18]: SR 813.11
-[^19]: Richtlinie 2008/98/EG des Europäischen Parlaments und des Rates vom 19. November 2008 über Abfälle und zur Aufhebung bestimmter Richtlinien, ABl. L 312 vom 22.11.2008, S. 3; zuletzt geändert durch die Richtlinie (EU) 2018/851, ABl. L 150 vom 14.6.2018, S. 109.
-[^20]: SR 814.911
-[^21]: SR 814.911
-[^22]: SR 813.11
+[^17]: SR 814.81
+[^18]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 720).
+[^19]: Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 720).
+[^20]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 720).
+[^21]: SR 813.11
+[^22]: Richtlinie 2008/98/EG des Europäischen Parlaments und des Rates vom 19. November 2008 über Abfälle und zur Aufhebung bestimmter Richtlinien, ABl. L 312 vom 22.11.2008, S. 3; zuletzt geändert durch die Richtlinie (EU) 2018/851, ABl. L 150 vom 14.6.2018, S. 109.
 [^23]: SR 814.911
-[^24]: SR 813.11
-[^25]: SR 919.117.71
-[^26]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 655).
-[^27]: SR 910.13
-[^28]: Die Weisung ist abrufbar unter: www.blw.admin.ch/de/duenger .
-[^29]: Siehe Fussnote zu Art. 2 Abs. 2.
-[^30]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, Fassung vom ABl. L 218 vom 13.8.2008, S. 30.
-[^31]: Siehe Fussnote zu Art. 2 Abs. 2.
-[^32]: SR 813.11
-[^33]: SR 813.11
-[^34]: SR 431.011
-[^35]: Fassung gemäss Anhang 3 Ziff. 25 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
-[^36]: SR 814.81
-[^37]: SR 172.010
-[^38]: SR 813.11
-[^39]: SR 814.911
-[^40]: SR 910.11
-[^41]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^24]: SR 814.911
+[^25]: SR 813.11
+[^26]: SR 814.911
+[^27]: SR 813.11
+[^28]: SR 919.117.71
+[^29]: Eingefügt durch Anhang Ziff. 2 der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 655).
+[^30]: SR 910.13
+[^31]: Die Weisung ist abrufbar unter: www.blw.admin.ch/de/duenger .
+[^32]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^33]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, Fassung vom ABl. L 218 vom 13.8.2008, S. 30.
+[^34]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^35]: SR 813.11
+[^36]: SR 813.11
+[^37]: SR 431.011
+[^38]: Fassung gemäss Anhang 3 Ziff. 25 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^39]: Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 720).
+[^40]: SR 814.81
+[^41]: SR 172.010
 [^42]: SR 813.11
-[^43]: Siehe Fussnote zu Art. 2 Abs. 2.
-[^44]: SR 919.117.71
-[^45]: Siehe Fussnote zu Art. 2 Abs. 2.
-[^46]: SR 814.81
-[^47]: Siehe Fussnote zu Art. 20 Abs. 1 Bst. c Ziff. 2.
-[^48]: SR 813.11
+[^43]: SR 814.911
+[^44]: Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 720).
+[^45]: SR 910.11
+[^46]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^47]: SR 813.11
+[^48]: Eingefügt durch Ziff. III der vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 785).
 [^49]: SR 916.441.22
-[^50]: Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte und zur Aufhebung der Verordnung (EG) Nr. 1774/2002 (Verordnung über tierische Nebenprodukte), ABl. L 300 vom 14.11.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1009 ABl. L 170 vom 25.6.2019, S. 1.
-[^51]: Verordnung (EU) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, Fassung vom ABl. L 353 vom 31.12.2008, S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) Nr. 2022/692, ABl. L 129 vom 3.5.2022, S. 1.
-[^52]: Siehe Fussnote zu Art. 2 Abs. 2
-[^53]: SR 919.117.71
-[^54]: SR 814.81
-[^55]: Siehe Fussnote zu Art. 2 Abs. 2.
-[^56]: [AS 2001 522; 2003 940 Anhang Ziff. 3, 4793 Ziff. I 7, 4923; 2005 2695 Ziff. II 18; 2007 6295; 2008 4377 Anhang 5 Ziff. 12; 2010 2631 Anhang Ziff. 3; 2011 2403, 2699 Anhang 8 Ziff. II 3; 2013 3971; 2015 1903Anhang 6 Ziff. 7; 2016 277 Anhang Ziff. 8; 2018 4205; 2020 5125 Anhang Ziff. 4; 2021 686; 2022 265 Anhang Ziff. 2]
-[^57]: Die Änderungen können unter AS 2023 711 konsultiert werden.
+[^50]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^51]: SR 919.117.71
+[^52]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^53]: SR 814.81
+[^54]: Siehe Fussnote zu Art. 20 Abs. 1 Bst. c Ziff. 2.
+[^55]: SR 813.11
+[^56]: SR 916.441.22
+[^57]: Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte und zur Aufhebung der Verordnung (EG) Nr. 1774/2002 (Verordnung über tierische Nebenprodukte), ABl. L 300 vom 14.11.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1009 ABl. L 170 vom 25.6.2019, S. 1.
+[^58]: Verordnung (EU) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, Fassung vom ABl. L 353 vom 31.12.2008, S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) Nr. 2022/692, ABl. L 129 vom 3.5.2022, S. 1.
+[^59]: Siehe Fussnote zu Art. 2 Abs. 2
+[^60]: SR 919.117.71
+[^61]: SR 814.81
+[^62]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^63]: [AS 2001 522; 2003 940 Anhang Ziff. 3, 4793 Ziff. I 7, 4923; 2005 2695 Ziff. II 18; 2007 6295; 2008 4377 Anhang 5 Ziff. 12; 2010 2631 Anhang Ziff. 3; 2011 2403, 2699 Anhang 8 Ziff. II 3; 2013 3971; 2015 1903Anhang 6 Ziff. 7; 2016 277 Anhang Ziff. 8; 2018 4205; 2020 5125 Anhang Ziff. 4; 2021 686; 2022 265 Anhang Ziff. 2]
+[^64]: Die Änderungen können unter AS 2023 711 konsultiert werden.
