@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/259"
 title: "Legge federale del 18 dicembre 2015 sullo scambio automatico internazionale di informazioni a fini fiscali (LSAI)"
 short: "LSAI"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/259/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2016-259-20230901-it-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/259/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2016-259-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sullo scambio automatico internazionale<br>di informazioni a f
 
 (LSAI)
 
-del 18 dicembre 2015 (Stato 1° settembre 2023)
+del 18 dicembre 2015 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -32,8 +32,10 @@ decreta:
 
 La presente legge disciplina l’attuazione dello scambio automatico di informazioni a fini fiscali (scambio automatico di informazioni) tra la Svizzera e uno Stato partner secondo:
 
-- a. l’Accordo multilaterale del 29 ottobre 2014[^3] tra Autorità Competenti concernente lo scambio automatico di informazioni relative a Conti Finanziari (Accordo SAI), allegato compreso;
-- b. altri accordi internazionali che prevedono uno scambio automatico di informazioni relative a conti finanziari.
+- a.[^3] l’Accordo multilaterale del 29 ottobre 2014[^4] tra autorità competenti concernente lo scambio automatico di informazioni relative a conti finanziari (Accordo SAI Conti finanziari), compresi il suo Addendum e gli allegati;
+- b. altri accordi internazionali che prevedono uno scambio automatico di informazioni relative a conti finanziari;
+- c.[^5] l’Accordo multilaterale dell’8 giugno 2023[^6] tra autorità competenti concernente lo scambio automatico di informazioni in conformità al quadro per la comunicazione di informazioni in materia di cripto-attività (Accordo SAI Cripto-attività), compreso il suo allegato;
+- d.[^7] altri accordi internazionali che prevedono uno scambio automatico di informazioni relative a cripto-attività.
 
 <sup>2</sup> Sono fatte salve le disposizioni derogatorie dell’accordo applicabile nel singolo caso.
 
@@ -45,21 +47,48 @@ Nella presente legge s’intende per:
 
 - a. *accordo applicabile*: un accordo o una convenzione secondo l’articolo 1 capoverso 1 applicabile nel singolo caso;
 - b. *standard comune di comunicazione di informazioni**(SCC)*: lo standard comune di comunicazione di informazioni e adeguata verifica in materia fiscale relativa ai conti finanziari dell’Organizzazione per la cooperazione e lo sviluppo economici (OCSE);
+- b<sup>bis</sup>.[^8] *quadro per la comunicazione di informazioni in materia di cripto-attività («Crypto-Asset Reporting Framework», CARF):* il quadro per la comunicazione di informazioni in materia di cripto-attività dell’OCSE;
 - c. *Stato partner*: uno Stato o un territorio con cui la Svizzera ha convenuto lo scambio automatico di informazioni;
+- c<sup>bis</sup>.[^9] *Stato partner SCC:* uno Stato o un territorio con cui la Svizzera ha convenuto lo scambio automatico di informazioni relative a conti finanziari;
+- c<sup>ter</sup>.[^10] *Stato partner CARF:* uno Stato o un territorio ai sensi della «giurisdizione partner» definita alla sezione IV parte F punto 1 dell’allegato all’Accordo SAI Cripto-attività[^11];
 - d.
   *istituto finanziario svizzero*:
   - 1. un istituto finanziario residente in Svizzera, eccetto qualsiasi sua succursale situata al di fuori della Svizzera, o
   - 2. una succursale situata in Svizzera di un istituto finanziario non residente in Svizzera;
+- d<sup>bis</sup>.[^12] *prestatore pertinente di servizi per le cripto-attività tenuto alla comunicazione:* un prestatore di servizi per le cripto-attività tenuto alla comunicazione che presenta un criterio di collegamento con la Svizzera secondo la sezione I parte A o B dell’allegato all’Accordo SAI Cripto-attività;
+- d<sup>ter</sup>.[^13] *prestatore svizzero di servizi per le cripto-attività tenuto alla comunicazione:* un prestatore pertinente di servizi per le cripto-attività tenuto alla comunicazione che, secondo la sezione I parti C–H dell’allegato all’Accordo SAI Cripto-attività, in Svizzera non è esonerato dagli obblighi di comunicazione e adeguata verifica in materia fiscale di cui alle sezioni II e III di tale allegato;
 - e. *conto non documentato*: un conto preesistente di una persona fisica per il quale un istituto finanziario svizzero tenuto alla comunicazione non può determinare la residenza fiscale del titolare conformemente all’accordo applicabile;
-- f.[^4] *numero d’identificazione fiscale svizzero per persone fisiche:* il numero AVS secondo la legge federale del 20 dicembre 1946[^5] sull’assicurazione per la vecchiaia e per i superstiti;
-- g. *numero d’identificazione fiscale svizzero per enti (numero IDI)*: il numero d’identificazione delle imprese secondo la legge federale del 18 giugno 2010[^6] sul numero d’identificazione delle imprese;
+- f.[^14] *numero d’identificazione fiscale svizzero per persone fisiche:* il numero AVS secondo la legge federale del 20 dicembre 1946[^15] sull’assicurazione per la vecchiaia e per i superstiti;
+- g. *numero d’identificazione fiscale svizzero per enti (numero IDI)*: il numero d’identificazione delle imprese secondo la legge federale del 18 giugno 2010[^16] sul numero d’identificazione delle imprese;
 - h. *numero d’identificazione fiscale estero*: il numero d’identificazione fiscale di un contribuente secondo il diritto dello Stato o del territorio di cui è residente fiscale;
-- i.[^7] *conto preesistente*: un conto finanziario presso un istituto finanziario svizzero tenuto alla comunicazione già aperto il giorno antecedente l’applicazione dello scambio automatico di informazioni con uno Stato partner;
-- j.[^8] *nuovo conto*: un conto finanziario presso un istituto finanziario svizzero tenuto alla comunicazione aperto il giorno dell’applicazione dello scambio automatico di informazioni con uno Stato partner, o dopo tale data;
-- k. *conto di importo non rilevante*: un conto preesistente di una persona fisica il cui saldo o valore aggregato non supera un milione di dollari americani[^9] il 31 dicembre antecedente l’applicazione dello scambio automatico di informazioni con uno Stato partner;
-- l. *conto di importo rilevante*: un conto preesistente di una persona fisica il cui saldo o valore aggregato supera un milione di dollari americani il 31 dicembre antecedente l’applicazione dello scambio automatico di informazioni con uno Stato partner, oppure il 31 dicembre di un anno successivo.
+- i.[^17]
+  *conto preesistente:* un conto finanziario:
+  - 1. già aperto, presso un istituto finanziario svizzero tenuto alla comunicazione, il giorno antecedente l’applicazione dello scambio automatico di informazioni con uno Stato partner SCC oppure, se la modifica del 26 settembre 2025 della presente legge entra in vigore precedentemente, il giorno antecedente l’entrata in vigore di tale modifica,
+  - 2. già aperto, presso un istituto finanziario svizzero tenuto alla comunicazione, il giorno antecedente l’entrata in vigore della modifica del 26 settembre 2025 della presente legge, se il conto è considerato un conto finanziario esclusivamente in virtù dell’attuazione dell’Addendum dell’8 giugno 2023[^18] all’Accordo SAI Conti finanziari[^19];
+- j.[^20]
+  *nuovo conto:* un conto finanziario aperto presso un istituto finanziario svizzero tenuto alla comunicazione:
+  - 1. il giorno dell’applicazione dello scambio automatico di informazioni con uno Stato partner SCC o successivamente, oppure, se la modifica del 26 settembre 2025 della presente legge entra in vigore precedentemente, il giorno dell’entrata in vigore di tale modifica o successivamente,
+  - 2. il giorno dell’entrata in vigore della modifica del 26 settembre 2025 della presente legge o successivamente, se il conto è considerato un conto finanziario esclusivamente in virtù dell’attuazione dell’Addendum dell’8 giugno 2023 all’Accordo SAI Conti finanziari;
+- k. *conto di importo non rilevante*: un conto preesistente di una persona fisica il cui saldo o valore aggregato non supera un milione di dollari americani[^21] il 31 dicembre antecedente l’applicazione dello scambio automatico di informazioni con uno Stato partner SCC[^22];
+- l. *conto di importo rilevante*: un conto preesistente di una persona fisica il cui saldo o valore aggregato supera un milione di dollari americani il 31 dicembre antecedente l’applicazione dello scambio automatico di informazioni con uno Stato partner SCC, oppure il 31 dicembre di un anno successivo.
 
-<sup>2</sup> Il Consiglio federale può estendere per una durata determinata la definizione di «Giurisdizione partecipante» utilizzata negli accordi applicabili.
+<sup>2</sup> ...[^23]
+
+<sup>3</sup> Le definizioni «[giurisdizione]» e «[aggettivo che designa la giurisdizione]» nelle sezioni I e IV parti D punto 9 e F punto 1 dell’allegato all’Accordo SAI Cripto-attività corrispondono a «Svizzera» e «svizzero», con i necessari adeguamenti grammaticali.[^24]
+
+<sup>4</sup> La data «[xx.xx.xxxx]» nella sezione IV parte D punti 4 e 6 dell’allegato all’Accordo SAI Cripto-attività corrisponde al giorno antecedente l’entrata in vigore della modifica del 26 settembre 2025 della presente legge.[^25]
+
+###### Art. 2a[^26] Accordi sulla protezione dei dati
+
+Se l’accordo applicabile prevede che l’autorità che trasmette le informazioni può specificare le disposizioni in materia di protezione dei dati che devono essere rispettate dall’autorità che riceve le informazioni, il Consiglio federale può concludere accordi sulla protezione dei dati. Tali disposizioni devono garantire almeno il livello di protezione della legge federale del 25 settembre 2020[^27] sulla protezione dei dati (LPD) e della presente legge.
+
+###### Art. 2b[^28] Commentari dell’OCSE
+
+<sup>1</sup> Gli accordi applicabili, compresi i loro allegati, sono interpretati in particolare secondo i relativi commentari.
+
+<sup>2</sup> Il Consiglio federale designa la versione determinante dei commentari.
+
+# Sezione 2: Standard comune di comunicazione di informazioni e adeguata verifica in materia fiscale relativa ai conti finanziari[^29]
 
 ###### Art. 3 Istituti finanziari non tenuti alla comunicazione
 
@@ -76,18 +105,23 @@ Per istituti finanziari non tenuti alla comunicazione che sono enti statali si i
 Per istituti finanziari non tenuti alla comunicazione che sono organizzazioni internazionali si intendono segnatamente:
 
 - a. le organizzazioni partner di un accordo di sede internazionale con la Confederazione Svizzera;
-- b. le missioni diplomatiche, le missioni permanenti o altre rappresentanze presso organismi internazionali, le rappresentanze consolari o le missioni speciali, con status, privilegi e immunità sanciti nella Convenzione di Vienna del 18 aprile 1961[^10] sulle relazioni diplomatiche, nella Convenzione di Vienna del 24 aprile 1963[^11] sulle relazioni consolari o nella Convenzione dell’8 dicembre 1969[^12] sulle missioni speciali.
+- b. le missioni diplomatiche, le missioni permanenti o altre rappresentanze presso organismi internazionali, le rappresentanze consolari o le missioni speciali, con status, privilegi e immunità sanciti nella Convenzione di Vienna del 18 aprile 1961[^30] sulle relazioni diplomatiche, nella Convenzione di Vienna del 24 aprile 1963[^31] sulle relazioni consolari o nella Convenzione dell’8 dicembre 1969[^32] sulle missioni speciali.
 
 <sup>3</sup> Per istituto finanziario non tenuto alla comunicazione che è una banca centrale si intendono segnatamente la Banca nazionale svizzera e gli istituti interamente di sua proprietà.
 
-<sup>4</sup> Gli istituti finanziari di cui ai capoversi 1–3 sono istituti finanziari tenuti alla comunicazione in relazione a pagamenti derivanti da un obbligo detenuto in connessione con attività finanziarie commerciali svolte da un’impresa di assicurazioni specificata, un istituto di custodia o un istituto di deposito.
+<sup>4</sup>
+
+Gli istituti finanziari di cui ai capoversi 1–3 sono istituti finanziari tenuti alla comunicazione in relazione a:
+
+- a. pagamenti derivanti da un obbligo detenuto in connessione con attività finanziarie commerciali svolte da un’impresa di assicurazioni specificata, un istituto di custodia o un istituto di deposito;
+- b. un’attività di detenzione di valute digitali della banca centrale per titolari di conto che non sono istituti finanziari, enti statali, organizzazioni internazionali o banche centrali.[^33]
 
 <sup>5</sup>
 
 Per istituti finanziari non tenuti alla comunicazione che sono un fondo pensione ad ampia partecipazione, un fondo pensione a partecipazione ristretta, un fondo pensione di un ente statale, di un’organizzazione internazionale o di una banca centrale, o un ente che presenta un rischio ridotto di essere utilizzato a fini di sottrazione d’imposta e ha caratteristiche sostanzialmente simili a quelle degli istituti finanziari non tenuti alla comunicazione secondo l’accordo applicabile si intendono segnatamente i seguenti istituti di previdenza professionale:
 
-- a.[^13] gli istituti di previdenza o le altre forme di previdenza, costituiti in Svizzera ai sensi degli articoli 48 e 49 della legge federale del 25 giugno 1982[^14] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP), dell’articolo 89*a* capoverso 6 o 7 del Codice civile (CC)[^15] o dell’articolo 331 capoverso 1 del Codice delle obbligazioni (CO)[^16];
-- b. gli istituti di libero passaggio costituiti ai sensi degli articoli 4 capoverso 1 e 26 capoverso 1 della legge del 17 dicembre 1993[^17] sul libero passaggio (LFLP);
+- a.[^34] gli istituti di previdenza o le altre forme di previdenza, costituiti in Svizzera ai sensi degli articoli 48 e 49 della legge federale del 25 giugno 1982[^35] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP), dell’articolo 89*a* capoverso 6 o 7 del Codice civile (CC)[^36] o dell’articolo 331 capoverso 1 del Codice delle obbligazioni (CO)[^37];
+- b. gli istituti di libero passaggio costituiti ai sensi degli articoli 4 capoverso 1 e 26 capoverso 1 della legge del 17 dicembre 1993[^38] sul libero passaggio (LFLP);
 - c. gli istituti collettori secondo l’articolo 60 LPP;
 - d. i fondi di garanzia secondo gli articoli 56–59 LPP;
 - e. gli istituti di altre forme di previdenza riconosciute ai sensi dell’articolo 82 LPP;
@@ -95,7 +129,7 @@ Per istituti finanziari non tenuti alla comunicazione che sono un fondo pensione
 
 <sup>6</sup> Laddove l’accordo applicabile non prevede un termine, un emittente di carte di credito è considerato emittente di carte di credito qualificato, e quindi istituto finanziario non tenuto alla comunicazione, se al momento dell’entrata in vigore della presente legge soddisfa le condizioni previste dall’accordo applicabile. Un emittente di carte di credito che avvia l’attività dopo l’entrata in vigore della presente legge è considerato istituto finanziario non tenuto alla comunicazione se soddisfa le condizioni previste dall’accordo applicabile al più tardi entro sei mesi dall’avvio dell’attività.
 
-<sup>7</sup> Per istituti finanziari non tenuti alla comunicazione che sono un veicolo di investimento collettivo esente si intendono segnatamente gli investimenti collettivi di capitale svizzeri che sottostanno alla legge del 23 giugno 2006[^18] sugli investimenti collettivi e che soddisfano le condizioni previste dall’accordo applicabile in materia di partecipazioni al veicolo di investimento collettivo e di quote sotto forma di cartevalori al portatore. Il Consiglio federale stabilisce i criteri secondo cui un veicolo di investimento collettivo è un istituto finanziario non tenuto alla comunicazione. Il Consiglio federale designa i veicoli.
+<sup>7</sup> Per istituti finanziari non tenuti alla comunicazione che sono un veicolo di investimento collettivo esente si intendono segnatamente gli investimenti collettivi di capitale svizzeri che sottostanno alla legge del 23 giugno 2006[^39] sugli investimenti collettivi e che soddisfano le condizioni previste dall’accordo applicabile in materia di partecipazioni al veicolo di investimento collettivo e di quote sotto forma di cartevalori al portatore. Il Consiglio federale stabilisce i criteri secondo cui un veicolo di investimento collettivo è un istituto finanziario non tenuto alla comunicazione. Il Consiglio federale designa i veicoli.
 
 <sup>8</sup>
 
@@ -106,7 +140,9 @@ Laddove l’accordo applicabile non prevede un termine, i veicoli di investiment
 
 <sup>9</sup> Laddove l’accordo applicabile lo prevede, un trust è considerato un istituto finanziario non tenuto alla comunicazione purché il fiduciario del trust (trustee) sia un istituto finanziario tenuto alla comunicazione e comunichi tutte le informazioni da comunicare secondo l’accordo applicabile in merito a tutti i conti oggetto di comunicazione del trust.
 
-<sup>10</sup> ...[^19]
+<sup>9bis</sup> Un ente residente in Svizzera è considerato un ente di utilità pubblica qualificato e pertanto un istituto finanziario non tenuto alla comunicazione se soddisfa le condizioni stabilite dal Consiglio federale e dispone della relativa conferma da parte di un’autorità svizzera competente.[^40]
+
+<sup>10</sup> ...[^41]
 
 <sup>11</sup> Il Consiglio federale può designare quali istituti finanziari non tenuti alla comunicazione anche altri enti purché gli stessi presentino un rischio ridotto di essere utilizzati a fini di sottrazione d’imposta e abbiano caratteristiche sostanzialmente simili agli istituti finanziari non tenuti alla comunicazione secondo l’accordo applicabile. Il Consiglio federale stabilisce i criteri secondo cui altri enti sono considerati istituti finanziari non tenuti alla comunicazione.
 
@@ -116,16 +152,16 @@ Laddove l’accordo applicabile non prevede un termine, i veicoli di investiment
 
 Per conti esclusi che sono conti pensionistici o conti che presentano un rischio ridotto di essere utilizzati a fini di sottrazione d’imposta e che hanno caratteristiche sostanzialmente simili ai conti esclusi secondo l’accordo applicabile si intendono segnatamente:
 
-- a.[^20] conti nel quadro della previdenza professionale, compresi i contratti di assicurazione di gruppo, aperti o detenuti presso uno o più istituti finanziari svizzeri non tenuti alla comunicazione;
-- b. forme ammissibili per il mantenimento della previdenza, polizze e conti di libero passaggio costituiti ai sensi degli articoli 4 capoverso 1 e 26 capoverso 1 LFLP[^21];
-- c.[^22] forme previdenziali riconosciute ai sensi dell’articolo 82 capoverso 2 LPP[^23], quali i contratti di previdenza vincolata conclusi con istituti d’assicurazione e le convenzioni di previdenza vincolata concluse con fondazioni bancarie.
+- a.[^42] conti nel quadro della previdenza professionale, compresi i contratti di assicurazione di gruppo, aperti o detenuti presso uno o più istituti finanziari svizzeri non tenuti alla comunicazione;
+- b. forme ammissibili per il mantenimento della previdenza, polizze e conti di libero passaggio costituiti ai sensi degli articoli 4 capoverso 1 e 26 capoverso 1 LFLP[^43];
+- c.[^44] forme previdenziali riconosciute ai sensi dell’articolo 82 capoverso 2 LPP[^45], quali i contratti di previdenza vincolata conclusi con istituti d’assicurazione e le convenzioni di previdenza vincolata concluse con fondazioni bancarie.
 
 <sup>2</sup>
 
-Per conti esclusi che sono altri conti che presentano un rischio ridotto di essere utilizzati a fini di sottrazione d’imposta e che hanno caratteristiche sostanzialmente simili ai conti esclusi secondo l’accordo applicabile si intendono segnatamente:[^24]
+Per conti esclusi che sono altri conti che presentano un rischio ridotto di essere utilizzati a fini di sottrazione d’imposta e che hanno caratteristiche sostanzialmente simili ai conti esclusi secondo l’accordo applicabile si intendono segnatamente:[^46]
 
-- a.[^25] conti aperti o detenuti presso uno o più istituti finanziari svizzeri non tenuti alla comunicazione;
-- b. conti di garanzia della pigione secondo l’articolo 257*e* CO[^26].
+- a.[^47] conti aperti o detenuti presso uno o più istituti finanziari svizzeri non tenuti alla comunicazione;
+- b. conti di garanzia della pigione secondo l’articolo 257*e* CO[^48].
 
 <sup>3</sup> Il Consiglio federale può designare quali conti esclusi anche altri conti purché presentino un rischio ridotto di essere utilizzati a fini di sottrazione d’imposta e abbiano caratteristiche sostanzialmente simili ai conti esclusi secondo l’accordo applicabile. Il Consiglio federale stabilisce i criteri secondo cui altri conti sono considerati conti esclusi.
 
@@ -141,34 +177,28 @@ Gli istituti finanziari che non sono residenti fiscali in uno Stato o un territo
 - b. hanno la loro direzione, compresa la direzione effettiva, in Svizzera; o
 - c. sono sottoposti alla vigilanza svizzera sui mercati finanziari.
 
-<sup>3</sup> Un istituto finanziario residente in Svizzera e in uno o più altri Stati o territori è considerato istituto finanziario svizzero in relazione ai conti finanziari aperti presso lo stesso in Svizzera.[^27]
+<sup>3</sup> Un istituto finanziario residente in Svizzera e in uno o più altri Stati o territori è considerato istituto finanziario svizzero in relazione ai conti finanziari aperti presso lo stesso in Svizzera.[^49]
 
 <sup>4</sup> Ai fini dell’accordo applicabile e della presente legge, un istituto finanziario sotto forma di trust è considerato residente in Svizzera se almeno uno dei suoi trustee risiede in Svizzera. La residenza del trustee è determinata secondo i capoversi 1–3.
 
 <sup>5</sup> Il Consiglio federale stabilisce i criteri secondo cui un istituto finanziario è considerato residente ai sensi del capoverso 1. Designa inoltre quali istituti finanziari esentati da imposta sono considerati residenti ai sensi del capoverso 1.
 
-###### Art. 6 Accordi sulla protezione dei dati
+###### Art. 6[^50]
 
-Se l’accordo applicabile prevede che l’autorità che trasmette le informazioni può specificare le disposizioni in materia di protezione dei dati che devono essere rispettate dall’autorità che riceve le informazioni, il Consiglio federale può concludere accordi sulla protezione dei dati. Tali disposizioni garantiscono almeno il livello di protezione della legge federale del 25 settembre 2020[^28] sulla protezione dei dati e della presente legge.[^29]
+###### Art. 7 Applicazione e sviluppo dell’Accordo SAI Conti finanziari[^51]
 
-# Sezione 2: Standard comune di comunicazione di informazioni
+<sup>1</sup> Nel quadro dell’attuazione dell’Accordo SAI Conti finanziari[^52] i diritti e gli obblighi degli istituti finanziari svizzeri tenuti alla comunicazione si fondano sull’allegato all’Accordo SAI Conti finanziari e sulla presente legge.
 
-###### Art. 7 Applicazione e sviluppo dell’Accordo SAI
-
-<sup>1</sup> Nel quadro dell’attuazione dell’Accordo SAI[^30] i diritti e gli obblighi degli istituti finanziari svizzeri tenuti alla comunicazione si fondano sull’allegato all’Accordo SAI e sulla presente legge.
-
-<sup>2</sup> Se sono di portata limitata, il Consiglio federale può riprendere le modifiche dello SCC nell’allegato all’Accordo SAI. Il Consiglio federale sottopone le altre modifiche all’Assemblea federale per approvazione.
+<sup>2</sup> Se sono di portata limitata, il Consiglio federale può riprendere le modifiche dello SCC nell’allegato dell’Accordo SAI Conti finanziari.[^53]
 
 <sup>3</sup>
 
 Sono considerate di portata limitata segnatamente le modifiche che:
 
 - a. non istituiscono nuovi obblighi né sopprimono diritti esistenti per le persone oggetto di comunicazione e per gli istituti finanziari svizzeri tenuti alla comunicazione;
-- b. sono soprattutto dirette alle autorità, disciplinano questioni tecnico-amministrative o non implicano importanti dispendi finanziari.
+- b.[^54] sono dirette alle autorità e disciplinano questioni tecnico-amministrative.
 
-###### Art. 8 Commentari dell’OCSE
-
-Gli istituti finanziari svizzeri tenuti alla comunicazione attuano soltanto le modifiche ai commentari dell’OCSE sul Modello di accordo tra autorità competenti e sullo SCC che sono state integrate in una legge federale o in un’ordinanza oppure in un’istruzione dell’Amministrazione federale delle contribuzioni (AFC).
+###### Art. 8[^55]
 
 ###### Art. 9 Agevolazioni nell’adempimento degli obblighi di comunicazione e adeguata verifica
 
@@ -179,7 +209,7 @@ Gli istituti finanziari svizzeri tenuti alla comunicazione possono:
 - a. ricorrere a prestatori di servizi esterni per ottemperare ai loro obblighi di comunicazione e adeguata verifica; restano tuttavia responsabili dell’adempimento di tali obblighi;
 - b. applicare le loro procedure di adeguata verifica relative ai conti di importo rilevante a determinati o a tutti i conti di importo non rilevante;
 - c. applicare le loro procedure di adeguata verifica relative ai nuovi conti a determinati o a tutti i conti preesistenti; continuano ad essere applicabili le altre prescrizioni concernenti i conti preesistenti;
-- d. rinunciare a verificare, identificare o comunicare determinati o tutti i conti preesistenti di enti il cui saldo o valore aggregato al 31 dicembre antecedente l’applicazione dello scambio automatico di informazioni con uno Stato partner non supera 250 000 dollari americani;
+- d. rinunciare a verificare, identificare o comunicare determinati o tutti i conti preesistenti di enti il cui saldo o valore aggregato al 31 dicembre antecedente l’applicazione dello scambio automatico di informazioni con uno Stato partner SCC non supera 250 000 dollari americani;
 - e. per identificare i conti oggetto di comunicazione, applicare la procedura di ricerca dell’indirizzo di residenza o la ricerca nei loro archivi elettronici a determinati o tutti i conti preesistenti di importo non rilevante di persone fisiche;
 - f. per adempiere i loro obblighi di adeguata verifica per quanto riguarda i conti preesistenti di enti, utilizzare come prove documentali qualsiasi classificazione contenuta nei loro registri riguardante il titolare del conto determinata in base a un sistema standardizzato di codificazione settoriale nazionale o internazionale, registrata dall’istituto finanziario tenuto alla comunicazione secondo le sue consuete pratiche commerciali ai fini delle procedure di lotta contro il riciclaggio di denaro o per altre finalità di legge, diverse da quelle fiscali, e applicata da detto istituto finanziario tenuto alla comunicazione prima della data determinante per classificare il conto finanziario come conto preesistente, a condizione che l’istituto finanziario tenuto alla comunicazione non sia a conoscenza, o non abbia motivo di essere a conoscenza, del fatto che tale classificazione è inesatta o inattendibile;
 - g. trattare come nuovi conti determinati o tutti i conti finanziari che sono stati aperti al più presto al momento dell’entrata in vigore della presente legge; essi possono rilevare il numero d’identificazione fiscale estero al momento dell’apertura del conto.
@@ -190,7 +220,7 @@ Gli istituti finanziari svizzeri tenuti alla comunicazione possono:
 
 ###### Art. 10 Precisazione degli obblighi generali di comunicazione
 
-<sup>1</sup> Per determinare il saldo o il valore di un conto finanziario o qualsiasi altro importo, l’istituto finanziario svizzero tenuto alla comunicazione converte l’importo in dollari americani applicando un tasso di cambio a pronti.[^31] Per effettuare la comunicazione del conto, l’istituto finanziario svizzero tenuto alla comunicazione stabilisce il tasso di cambio a pronti dell’ultimo giorno dell’anno civile o di un altro adeguato periodo di rendicontazione per cui il conto è comunicato.
+<sup>1</sup> Per determinare il saldo o il valore di un conto finanziario o qualsiasi altro importo, l’istituto finanziario svizzero tenuto alla comunicazione converte l’importo in dollari americani applicando un tasso di cambio a pronti.[^56] Per effettuare la comunicazione del conto, l’istituto finanziario svizzero tenuto alla comunicazione stabilisce il tasso di cambio a pronti dell’ultimo giorno dell’anno civile o di un altro adeguato periodo di rendicontazione per cui il conto è comunicato.
 
 <sup>2</sup>
 
@@ -201,58 +231,155 @@ Il Consiglio federale stabilisce i criteri secondo cui occorre:
 
 <sup>3</sup> In caso di decesso di una persona oggetto di comunicazione, l’istituto finanziario svizzero tenuto alla comunicazione tratta il relativo conto come prima del decesso fino a quando non gli sono resi noti la successione con personalità giuridica propria o gli eredi autorizzati.
 
+<sup>4</sup>
+
+Se una persona oggetto di comunicazione è considerata una persona che esercita il controllo o che è titolare di una quota nel capitale di rischio in virtù di più di un ruolo e se l’identificazione del ruolo della persona oggetto di comunicazione è richiesta dalle procedure di lotta contro il riciclaggio di denaro, l’istituto finanziario svizzero tenuto alla comunicazione comunica:
+
+- a.
+  nel caso di un ente diverso da un trust o un dispositivo giuridico analogo, il ruolo gerarchicamente più rilevante di tale persona oggetto di comunicazione; la rilevanza gerarchica è stabilita secondo l’ordine seguente:
+  - 1. controllo dell’ente in virtù delle quote di proprietà che in definitiva appartengono alla persona fisica,
+  - 2. controllo della persona giuridica in altro modo,
+  - 3. appartenenza all’organo superiore di direzione;
+- b.
+  nel caso di un trust o di un dispositivo giuridico analogo, tutti i ruoli di tale persona oggetto di comunicazione, compresi i seguenti:
+  - 1. disponente,
+  - 2. trustee,
+  - 3. guardiano,
+  - 4. beneficiario, e
+  - 5. altra persona fisica che, in ultima istanza, esercita il controllo sul trust.[^57]
+
+<sup>5</sup> Se è residente fiscale in più di uno Stato, la persona oggetto di comunicazione è considerata persona di uno Stato oggetto di comunicazione in relazione a tutti gli Stati oggetto di comunicazione.[^58]
+
 ###### Art. 11 Precisazione degli obblighi di adeguata verifica
 
 <sup>1</sup> Un’autocertificazione è valida finché non interviene un cambiamento delle circostanze per il quale l’istituto finanziario tenuto alla comunicazione viene a conoscenza, o ha motivo di essere a conoscenza, del fatto che l’autocertificazione è inesatta o inattendibile.
 
 <sup>2</sup>
 
-I conti preesistenti di persone fisiche devono essere sottoposti a verifica a partire dall’applicazione dello scambio automatico di informazioni con lo Stato partner entro i seguenti termini:
+I conti preesistenti di persone fisiche devono essere sottoposti a verifica a partire dall’applicazione dello scambio automatico di informazioni con lo Stato partner SCC entro i seguenti termini:
 
 - a. conti di importo rilevante, entro un anno;
 - b. conti di importo non rilevante, entro due anni.
 
-<sup>3</sup> I conti preesistenti di enti devono essere sottoposti a verifica entro due anni dall’applicazione dello scambio automatico di informazioni con lo Stato partner.
+<sup>3</sup> I conti preesistenti di enti devono essere sottoposti a verifica entro due anni dall’applicazione dello scambio automatico di informazioni con lo Stato partner SCC.
 
 <sup>4</sup> L’istituto finanziario svizzero tenuto alla comunicazione può applicare i termini di cui ai capoversi 2 e 3 a partire dall’entrata in vigore della presente legge.
 
-<sup>5</sup> ...[^32]
+<sup>5</sup> ...[^59]
 
 <sup>6</sup>
 
 Un indirizzo registrato nei documenti dell’istituto finanziario svizzero tenuto alla comunicazione nel quadro della procedura di ricerca dell’indirizzo di residenza è considerato attuale per i seguenti conti preesistenti di persone fisiche:
 
-- a. i conti considerati non rivendicati secondo l’articolo 37*l*capoverso 4 della legge dell’8 novembre 1934[^33] sulle banche;
+- a. i conti considerati non rivendicati secondo l’articolo 37*l*capoverso 4 della legge dell’8 novembre 1934[^60] sulle banche;
 - b.
   altri conti, diversi da contratti di rendita, se:
   - 1. negli ultimi tre anni il titolare del conto non ha effettuato transazioni su questo o qualsiasi altro suo conto presso l’istituto finanziario svizzero tenuto alla comunicazione,
-  - 2.[^34] negli ultimi sei anni il titolare del conto non ha avuto contatti con l’istituto finanziario svizzero tenuto alla comunicazione presso cui il conto è aperto in relazione a questo o qualsiasi altro suo conto presso tale istituto finanziario, e
+  - 2.[^61] negli ultimi sei anni il titolare del conto non ha avuto contatti con l’istituto finanziario svizzero tenuto alla comunicazione presso cui il conto è aperto in relazione a questo o qualsiasi altro suo conto presso tale istituto finanziario, e
   - 3. nel caso di un contratto di assicurazione con valore di riscatto, negli ultimi sei anni l’istituto finanziario svizzero tenuto alla comunicazione non ha avuto contatti con il titolare del conto in relazione a questo o qualsiasi altro suo conto presso tale istituto finanziario.
 
-<sup>7</sup> Gli istituti finanziari svizzeri tenuti alla comunicazione devono adottare misure organizzative volte a garantire che essi dispongano di tutte le informazioni da rilevare nel quadro dell’apertura di un conto secondo l’accordo applicabile e la presente legge, in particolare misure volte a garantire che sia trasmessa l’autocertificazione.
+<sup>7</sup> Gli istituti finanziari svizzeri tenuti alla comunicazione devono adottare adeguate misure organizzative volte a garantire che essi dispongano di tutte le informazioni da rilevare nel quadro dell’apertura di un conto secondo l’accordo applicabile e la presente legge, in particolare misure volte a garantire che sia trasmessa l’autocertificazione.[^62]
 
 <sup>8</sup>
 
 Un istituto finanziario svizzero tenuto alla comunicazione può aprire un nuovo conto in assenza di un’autocertificazione del titolare del conto soltanto:
 
 - a. se il titolare del conto è un ente e l’istituto finanziario svizzero può ragionevolmente determinare, in base alle informazioni in suo possesso o pubblicamente disponibili, che il titolare del conto non è una persona oggetto di comunicazione; o
-- b. in presenza di un altro caso eccezionale; in tal caso deve aver ottenuto l’autocertificazione entro 90 giorni e averne confermato la plausibilità; il Consiglio federale definisce i casi eccezionali.[^35]
+- b. in presenza di un altro caso eccezionale; in tal caso deve aver ottenuto l’autocertificazione entro 90 giorni e averne confermato la plausibilità; il Consiglio federale definisce i casi eccezionali.[^63]
 
-<sup>9</sup> Se entro 90 giorni dall’apertura di un nuovo conto non dispone delle necessarie informazioni secondo l’accordo applicabile e la presente legge per la conferma della plausibilità dell’autocertificazione o, in un caso eccezionale secondo il capoverso 8 lettera b, non dispone dell’autocertificazione, l’istituto finanziario svizzero tenuto alla comunicazione deve chiudere il conto o bloccare i movimenti del conto fino all’ottenimento di tutte le informazioni. A tal fine dispone di un diritto di disdetta straordinario. Sono fatti salvi i casi di cui all’articolo 9 della legge del 10 ottobre 1997[^36] sul riciclaggio di denaro (LRD).[^37]
+<sup>9</sup> Se entro 90 giorni dall’apertura di un nuovo conto non dispone delle necessarie informazioni secondo l’accordo applicabile e la presente legge per la conferma della plausibilità dell’autocertificazione o, in un caso eccezionale secondo il capoverso 8 lettera b, non dispone dell’autocertificazione, l’istituto finanziario svizzero tenuto alla comunicazione deve chiudere il conto o bloccare i movimenti del conto fino all’ottenimento di tutte le informazioni. A tal fine dispone di un diritto di disdetta straordinario. Sono fatti salvi i casi di cui all’articolo 9 della legge del 10 ottobre 1997[^64] sul riciclaggio di denaro (LRD).[^65]
 
-<sup>10</sup> ...[^38]
+<sup>10</sup> ...[^66]
 
 ###### Art. 12 Precisazione delle regole supplementari di adeguata verifica
 
 <sup>1</sup> Un conto con un saldo o un valore negativo è considerato un conto con un saldo o un valore uguale a zero.
 
-<sup>2 a <sup>4</sup></sup> ...[^39]
+<sup>2 a <sup>4</sup></sup> ...[^67]
 
-# Sezione 3: Obbligo di iscrizione degli istituti finanziari svizzeri tenuti alla comunicazione
+# Sezione 2a:[^68] Quadro per la comunicazione di informazioni in materia di cripto‑attività
 
-###### Art. 13
+###### Art. 12a Persone escluse
 
-<sup>1</sup> Chi diventa un istituto finanziario svizzero tenuto alla comunicazione conformemente a un accordo secondo l’articolo 1 capoverso 1 e alla presente legge deve iscriversi spontaneamente presso l’AFC.
+<sup>1</sup>
+
+Per persone escluse che sono enti statali si intendono segnatamente:
+
+- a. la Confederazione Svizzera;
+- b. i Cantoni e i Comuni;
+- c. gli istituti e le agenzie interamente di proprietà di un ente di cui alla lettera a o b, in particolare le istituzioni, gli istituti e i fondi del sistema delle assicurazioni sociali a livello federale, cantonale e comunale.
+
+<sup>2</sup>
+
+Per persone escluse che sono organizzazioni internazionali si intendono segnatamente:
+
+- a. le organizzazioni partner di un accordo di sede con la Confederazione Svizzera;
+- b. le missioni diplomatiche, le missioni permanenti o altre rappresentanze presso organismi internazionali, le rappresentanze consolari o le missioni speciali, con status, privilegi e immunità sanciti nella Convenzione di Vienna del 18 aprile 1961[^69] sulle relazioni diplomatiche, nella Convenzione di Vienna del 24 aprile 1963[^70] sulle relazioni consolari o nella Convenzione dell’8 dicembre 1969[^71] sulle missioni speciali.
+
+<sup>3</sup> Per persone escluse che sono banche centrali si intendono segnatamente la Banca nazionale svizzera e gli istituti interamente di sua proprietà.
+
+###### Art. 12b Prestatori pertinenti di servizi per le cripto-attività tenuti alla comunicazione
+
+<sup>1</sup> Il Consiglio federale stabilisce i criteri secondo cui un prestatore di servizi per le cripto-attività tenuto alla comunicazione è considerato, ai fini dell’attuazione dell’Accordo SAI Cripto-attività[^72], residente fiscale in Svizzera, assoggettato all’obbligo di presentare moduli contenenti informazioni fiscali o detentore di una succursale in Svizzera.
+
+<sup>2</sup> Stabilisce i criteri secondo cui la prestazione di un servizio consistente nell’eseguire operazioni di scambio per i clienti o per conto degli stessi è considerata un’attività commerciale.
+
+<sup>3</sup> Può stabilire i criteri secondo cui un prestatore di servizi per le cripto-attività tenuto alla comunicazione è considerato, ai fini dell’attuazione dell’Accordo SAI Cripto-attività, gestito a partire dalla Svizzera o avente una sede abituale di attività in Svizzera.
+
+###### Art. 12c Applicazione e sviluppo dell’Accordo SAI Cripto-attività
+
+<sup>1</sup> Nel quadro dell’attuazione dell’Accordo SAI Cripto-attività[^73], i diritti e gli obblighi dei prestatori pertinenti di servizi per le cripto-attività tenuti alla comunicazione si fondano sull’allegato al suddetto Accordo e sulla presente legge.
+
+<sup>2</sup> Se sono di portata limitata, il Consiglio federale può riprendere le modifiche del CARF nell’allegato all’Accordo SAI Cripto-attività.
+
+<sup>3</sup>
+
+Sono considerate di portata limitata segnatamente le modifiche che:
+
+- a. non istituiscono nuovi obblighi né sopprimono diritti esistenti per gli utenti oggetto di comunicazione, le persone che esercitano il controllo che sono persone oggetto di comunicazione e i prestatori pertinenti di servizi per le cripto-attività tenuti alla comunicazione;
+- b. sono dirette alle autorità e disciplinano questioni tecnico-amministrative.
+
+###### Art. 12d Agevolazioni nell’adempimento degli obblighi di comunicazione e adeguata verifica
+
+I prestatori svizzeri di servizi per le cripto-attività tenuti alla comunicazione possono ricorrere a prestatori di servizi esterni per ottemperare ai loro obblighi di comunicazione e adeguata verifica; restano responsabili dell’adempimento di tali obblighi.
+
+###### Art. 12e Precisazione degli obblighi di comunicazione
+
+<sup>1</sup> Per determinare il valore di un’operazione di pagamento al dettaglio, il prestatore svizzero di servizi per le cripto-attività tenuto alla comunicazione converte l’importo in dollari americani applicando il tasso di cambio a pronti.
+
+<sup>2</sup> Il Consiglio federale stabilisce i criteri secondo cui, in caso di decesso di una persona di uno Stato oggetto di comunicazione, i prestatori svizzeri di servizi per le cripto-attività tenuti alla comunicazione possono trattare la sua successione come successione con personalità giuridica propria.
+
+<sup>3</sup> La comunicazione dei ruoli delle persone oggetto di comunicazione considerate persone che esercitano il controllo è retta dall’articolo 10 capoverso 4.
+
+<sup>4</sup> Se è residente fiscale in più di uno Stato, la persona oggetto di comunicazione è considerata persona di uno Stato oggetto di comunicazione in relazione a tutti gli Stati oggetto di comunicazione.
+
+###### Art. 12f Precisazione degli obblighi di adeguata verifica
+
+<sup>1</sup>
+
+I prestatori svizzeri di servizi per le cripto-attività tenuti alla comunicazione devono adottare adeguate misure organizzative volte a garantire che l’autocertificazione sia disponibile entro i seguenti termini:
+
+- a. per gli utenti preesistenti di cripto-attività considerati persone fisiche o enti, entro 12 mesi dall’entrata in vigore della modifica del 26 settembre 2025 della presente legge;
+- b. negli altri casi, al momento in cui stabiliscono la relazione d’affari con un utente di cripto-attività.
+
+<sup>2</sup> Un prestatore svizzero di servizi per le cripto-attività tenuto alla comunicazione può stabilire o proseguire una relazione d’affari con un utente di cripto-attività in assenza di un’autocertificazione se l’utente di cripto-attività è considerato un ente e il prestatore svizzero di servizi per le cripto-attività tenuto alla comunicazione può ragionevolmente determinare, in base alle informazioni in suo possesso o pubblicamente disponibili, che l’utente di cripto-attività è una persona esclusa.
+
+<sup>3</sup> Un prestatore svizzero di servizi per le cripto-attività tenuto alla comunicazione può stabilire una relazione d’affari con un utente di cripto-attività in assenza di un’autocertificazione anche in presenza di un altro caso eccezionale. In tal caso deve aver ottenuto l’autocertificazione entro 90 giorni e averne confermato la plausibilità. Il Consiglio federale definisce i casi eccezionali.
+
+<sup>4</sup>
+
+Se entro i seguenti termini non dispone delle necessarie informazioni secondo l’accordo applicabile e la presente legge per la conferma della plausibilità dell’autocertificazione o, in un caso eccezionale secondo il capoverso 3, non dispone dell’autocertificazione, il prestatore svizzero di servizi per le cripto-attività tenuto alla comunicazione deve interrompere la relazione d’affari con l’utente di cripto-attività o non può effettuare operazioni pertinenti per conto di quest’ultimo fino all’ottenimento di tutte le informazioni:
+
+- a. per gli utenti preesistenti di cripto-attività considerati persone fisiche o enti, entro 12 mesi dall’entrata in vigore della modifica del 26 settembre 2025 della presente legge;
+- b. negli altri casi, entro 90 giorni dalla data in cui stabilisce la relazione d’affari con un utente di cripto-attività.
+
+<sup>5</sup> Nei casi di cui al capoverso 4, il prestatore svizzero di servizi per le cripto-attività tenuto alla comunicazione dispone di un diritto di disdetta straordinario. Sono fatti salvi i casi di cui all’articolo 9 LRD[^74].
+
+# Sezione 3: Obbligo di iscrizione[^75]
+
+###### Art. 13 Obbligo di iscrizione degli istituti finanziari svizzeri tenuti alla comunicazione[^76]
+
+<sup>1</sup> Chi diventa un istituto finanziario svizzero tenuto alla comunicazione conformemente a un accordo secondo l’articolo 1 capoverso 1 lettera a o b e alla presente legge deve iscriversi spontaneamente presso l’Amministrazione federale delle contribuzioni (AFC).[^77]
 
 <sup>2</sup>
 
@@ -263,37 +390,80 @@ Nell’iscrizione, l’istituto finanziario svizzero tenuto alla comunicazione i
 - c. la natura della sua attività;
 - d. la data dell’inizio dell’attività.
 
-<sup>3</sup> L’istituto finanziario deve informare spontaneamente l’AFC se la sua qualità di istituto finanziario svizzero tenuto alla comunicazione conformemente a un accordo secondo l’articolo 1 capoverso 1 e alla presente legge finisce oppure se esso cessa la sua attività commerciale.
+<sup>3</sup> L’istituto finanziario deve annullare spontaneamente la propria iscrizione presso l’AFC se la sua qualità di istituto finanziario svizzero tenuto alla comunicazione conformemente a un accordo secondo l’articolo 1 capoverso 1 lettera a o b e alla presente legge finisce oppure se esso cessa la sua attività commerciale.[^78]
 
-<sup>4</sup> Il trustee deve iscrivere un trust secondo l’articolo 3 capoverso 9. Il Consiglio federale disciplina i dettagli dell’iscrizione.[^40]
+<sup>4</sup> Il trustee deve iscrivere un trust secondo l’articolo 3 capoverso 9. Il Consiglio federale disciplina i dettagli dell’iscrizione. Il Consiglio federale disciplina i dettagli dell’iscrizione e dell’annullamento dell’iscrizione.[^79]<sup>,</sup> [^80]
 
-# Sezione 4: Obbligo di informazione degli istituti finanziari svizzeri tenuti alla comunicazione
+###### Art. 13a[^81] Obbligo di iscrizione dei prestatori pertinenti di servizi per le cripto‑attività tenuti alla comunicazione
 
-###### Art. 14
+<sup>1</sup> Chi diventa un prestatore pertinente di servizi per le cripto-attività tenuto alla comunicazione conformemente a un accordo secondo l’articolo 1 capoverso 1 lettera c o d e alla presente legge deve iscriversi spontaneamente presso l’AFC.
+
+<sup>2</sup>
+
+Nell’iscrizione, il prestatore pertinente di servizi per le cripto-attività tenuto alla comunicazione indica:
+
+- a. il suo nome o la sua ditta nonché la sua sede o il suo domicilio; se si tratta di una persona giuridica o di una società senza personalità giuridica con sede statutaria all’estero o di una ditta individuale con sede all’estero, vanno indicati il nome o la ditta, il luogo della sede centrale e l’indirizzo della direzione in Svizzera;
+- b. il suo numero IDI;
+- c. la natura della sua attività;
+- d. la data dell’inizio dell’attività;
+- e. i criteri di collegamento di cui alla sezione I dell’allegato all’Accordo SAI Cripto-attività[^82];
+- f. se è un prestatore svizzero di servizi per le cripto-attività tenuto alla comunicazione.
+
+<sup>3</sup> Il prestatore pertinente di servizi per le cripto-attività tenuto alla comunicazione deve annullare spontaneamente la propria iscrizione presso l’AFC se la sua qualità di prestatore pertinente di servizi per le cripto-attività tenuto alla comunicazione conformemente a un accordo secondo l’articolo 1 capoverso 1 lettera c o d e alla presente legge finisce oppure se esso cessa la sua attività commerciale.
+
+<sup>4</sup> Il Consiglio federale disciplina i dettagli dell’iscrizione e dell’annullamento dell’iscrizione.
+
+# Sezione 4: Obbligo di informazione[^83]
+
+###### Art. 14 Obbligo di informazione degli istituti finanziari svizzeri tenuti alla comunicazione[^84]
 
 <sup>1</sup>
 
-Entro il 31 gennaio dell’anno in cui avviene la prima trasmissione delle informazioni a uno Stato partner, gli istituti finanziari svizzeri tenuti alla comunicazione informano le persone oggetto di comunicazione, direttamente o per il tramite della loro parte contraente, per quanto concerne:
+Entro il 31 gennaio dell’anno in cui avviene la prima trasmissione delle informazioni a uno Stato partner SCC, gli istituti finanziari svizzeri tenuti alla comunicazione informano le persone oggetto di comunicazione, direttamente o per il tramite della loro parte contraente, per quanto concerne:[^85]
 
 - a. la propria qualità di istituto finanziario svizzero tenuto alla comunicazione;
-- b. gli accordi secondo l’articolo 1 capoverso 1 e il loro contenuto, in particolare le informazioni da scambiare sulla base di tali accordi;
-- c. l’elenco degli Stati partner della Svizzera e il luogo di pubblicazione dell’elenco aggiornato;
-- d. l’utilizzazione autorizzata di tali informazioni in applicazione degli accordi secondo l’articolo 1 capoverso 1;
-- e. i diritti delle persone oggetto di comunicazione secondo la LPD[^41] e la presente legge.
+- b.[^86] gli accordi secondo l’articolo 1 capoverso 1 lettere a e b e il loro contenuto, in particolare le informazioni da scambiare sulla base di tali accordi;
+- c. l’elenco degli Stati partner SCC della Svizzera e il luogo di pubblicazione dell’elenco aggiornato;
+- d.[^87] l’utilizzazione autorizzata di tali informazioni in applicazione degli accordi secondo l’articolo 1 capoverso 1 lettere a e b;
+- e. i diritti delle persone oggetto di comunicazione secondo la LPD[^88] e la presente legge.
 
 <sup>2</sup> Se la comunicazione ha per oggetto un conto che è stato chiuso, l’informazione avviene un’unica volta, all’ultimo indirizzo conosciuto. L’informazione può non avvenire in caso di conti secondo l’articolo 11 capoverso 6 lettera a o b.
 
-<sup>3</sup> Gli istituti finanziari svizzeri tenuti alla comunicazione pubblicano sui loro siti Internet un elenco, aggiornato al 31 gennaio del rispettivo anno, degli Stati partner della Svizzera oppure rimandano all’elenco del Dipartimento federale delle finanze (DFF).
+<sup>3</sup> Gli istituti finanziari svizzeri tenuti alla comunicazione pubblicano sui loro siti Internet un elenco, aggiornato al 31 gennaio del rispettivo anno, degli Stati partner SCC della Svizzera oppure rimandano all’elenco del Dipartimento federale delle finanze (DFF).
 
 <sup>4</sup> Su richiesta, gli istituti finanziari svizzeri tenuti alla comunicazione trasmettono una copia delle comunicazioni ai titolari dei conti oggetto delle medesime.
+
+###### Art. 14a[^89] Obbligo di informazione dei prestatori svizzeri di servizi per le cripto-attività tenuti alla comunicazione
+
+<sup>1</sup>
+
+Entro il 31 gennaio dell’anno in cui avviene la prima trasmissione delle informazioni a uno Stato partner CARF, i prestatori svizzeri di servizi per le cripto-attività tenuti alla comunicazione informano le persone oggetto di comunicazione, direttamente o per il tramite della loro parte contraente, per quanto concerne:
+
+- a. la propria qualità di prestatore svizzero di servizi per le cripto-attività tenuto alla comunicazione;
+- b. gli accordi secondo l’articolo 1 capoverso 1 lettere c e d e il loro contenuto, in particolare le informazioni da scambiare sulla base di tali accordi;
+- c. l’elenco degli Stati partner CARF della Svizzera e il luogo di pubblicazione dell’elenco aggiornato;
+- d. l’utilizzazione autorizzata di tali informazioni in applicazione degli accordi secondo l’articolo 1 capoverso 1 lettere c e d;
+- e. i diritti delle persone oggetto di comunicazione secondo la LPD[^90] e la presente legge.
+
+<sup>2</sup> Se la relazione d’affari con l’utente di cripto-attività è stata chiusa, l’informazione avviene un’unica volta, all’ultimo indirizzo conosciuto.
+
+<sup>3</sup> I prestatori svizzeri di servizi per le cripto-attività tenuti alla comunicazione pubblicano sui loro siti Internet un elenco, aggiornato al 31 gennaio del rispettivo anno, degli Stati partner CARF della Svizzera oppure rimandano all’elenco del DFF.
+
+<sup>4</sup> Su richiesta, i prestatori svizzeri di servizi per le cripto-attività tenuti alla comunicazione trasmettono una copia delle comunicazioni all’utente di cripto-attività le cui operazioni sono oggetto delle medesime.
 
 # Sezione 5: Obblighi di comunicazione e autorizzazione a comunicare
 
 ###### Art. 15 Trasmissione e utilizzazione delle informazioni
 
-<sup>1</sup> Gli istituti finanziari svizzeri tenuti alla comunicazione trasmettono annualmente per via elettronica all’AFC, entro sei mesi dalla fine dell’anno civile interessato, le dovute informazioni secondo l’accordo applicabile e le informazioni sui loro conti non documentati. Se presso l’istituto finanziario svizzero tenuto alla comunicazione non sono aperti conti oggetto di comunicazione, esso segnala tale circostanza all’AFC entro lo stesso termine.[^42]
+<sup>1</sup> Gli istituti finanziari svizzeri tenuti alla comunicazione trasmettono annualmente per via elettronica all’AFC, entro sei mesi dalla fine dell’anno civile interessato, le dovute informazioni secondo l’accordo applicabile e le informazioni sui loro conti non documentati. Se presso l’istituto finanziario svizzero tenuto alla comunicazione non sono aperti conti oggetto di comunicazione, esso segnala tale circostanza all’AFC entro lo stesso termine.[^91]
 
-<sup>2</sup> L’AFC trasmette alle autorità competenti degli Stati partner entro i termini stabiliti nell’accordo applicabile le informazioni che ha ricevuto dagli istituti finanziari svizzeri tenuti alla comunicazione secondo l’accordo applicabile.
+<sup>1bis</sup> I prestatori svizzeri di servizi per le cripto-attività tenuti alla comunicazione trasmettono annualmente per via elettronica all’AFC, entro sei mesi dalla fine dell’anno civile interessato, le dovute informazioni secondo l’accordo applicabile. Se nel periodo di rendicontazione un prestatore svizzero di servizi per le cripto-attività tenuto alla comunicazione non ha effettuato operazioni oggetto di comunicazione, esso segnala tale circostanza all’AFC entro lo stesso termine.[^92]
+
+<sup>1ter</sup> I prestatori pertinenti di servizi per le cripto-attività tenuti alla comunicazione che non sono prestatori svizzeri di servizi per le cripto-attività tenuti alla comunicazione comunicano all’AFC entro lo stesso termine lo Stato nel quale sono assoggettati all’obbligo di comunicazione e il criterio di collegamento di cui alla sezione I dell’allegato all’Accordo SAI Cripto-attività[^93] in base al quale sono assoggettati all’obbligo di comunicazione in tale Stato.[^94]
+
+<sup>2</sup> L’AFC trasmette alle autorità competenti degli Stati partner SCC entro i termini stabiliti nell’accordo applicabile le informazioni che ha ricevuto dagli istituti finanziari svizzeri tenuti alla comunicazione secondo l’accordo applicabile.
+
+<sup>2bis</sup> L’AFC trasmette alle autorità competenti degli Stati partner CARF entro i termini stabiliti nell’accordo applicabile le informazioni che ha ricevuto dai prestatori svizzeri di servizi per le cripto-attività tenuti alla comunicazione secondo l’accordo applicabile. Entro gli stessi termini, l’AFC può trasmettere le informazioni di cui al capoverso 1<sup>ter</sup> alle autorità competenti degli Stati partner CARF.[^95]
 
 <sup>3</sup> L’AFC segnala alle autorità competenti degli Stati partner le restrizioni inerenti all’utilizzazione delle informazioni trasmesse e l’obbligo del segreto previsto dalle disposizioni in materia di assistenza amministrativa dell’accordo applicabile.
 
@@ -303,41 +473,41 @@ Entro il 31 gennaio dell’anno in cui avviene la prima trasmissione delle infor
 
 ###### Art. 16 Prescrizione
 
-<sup>1</sup> Il diritto alla trasmissione della comunicazione nei confronti dell’istituto finanziario svizzero tenuto alla comunicazione si prescrive in cinque anni dalla fine dell’anno civile in cui la comunicazione avrebbe dovuto essere trasmessa.
+<sup>1</sup> Il diritto alla trasmissione della comunicazione nei confronti dell’istituto finanziario svizzero tenuto alla comunicazione o del prestatore pertinente di servizi per le cripto-attività tenuto alla comunicazione si prescrive in cinque anni dalla fine dell’anno civile in cui la comunicazione avrebbe dovuto essere trasmessa.[^96]
 
-<sup>2</sup> La prescrizione è interrotta da ogni atto ufficiale, inteso a far valere la comunicazione, che viene portato a conoscenza dell’istituto finanziario svizzero tenuto alla comunicazione. Con l’interruzione decorre un nuovo termine di prescrizione.
+<sup>2</sup> La prescrizione è interrotta da ogni atto ufficiale inteso a far valere la comunicazione che viene portato a conoscenza dell’istituto finanziario svizzero tenuto alla comunicazione o del prestatore pertinente di servizi per le cripto-attività tenuto alla comunicazione. Con l’interruzione decorre un nuovo termine di prescrizione.[^97]
 
 <sup>3</sup> Il diritto si prescrive in ogni caso in 10 anni dalla fine dell’anno civile in cui la comunicazione avrebbe dovuto essere trasmessa.
 
-###### Art. 17 Trust considerato in un altro Stato un istituto finanziario tenuto alla comunicazione
+###### Art. 17[^98] Autorizzazione a comunicare per i trust
 
-Se in un altro Stato un trust è considerato un istituto finanziario tenuto alla comunicazione secondo il diritto di tale Stato, ogni trustee residente in Svizzera è autorizzato a effettuare la comunicazione per il trust all’autorità competente di tale Stato.
+Se in un altro Stato un trust è considerato un istituto finanziario tenuto alla comunicazione secondo il diritto di tale Stato o è assoggettato in un altro Stato all’obbligo di comunicazione secondo la sezione I dell’allegato all’Accordo SAI Cripto-attività[^99] in qualità di prestatore di servizi per le cripto-attività tenuto alla comunicazione, ogni trustee residente in Svizzera è autorizzato a effettuare la comunicazione per il trust all’autorità competente di tale Stato.
 
-# Sezione 5a:[^43] Obbligo di conservazione applicabile agli istituti finanziari svizzeri tenuti alla comunicazione
+# Sezione 5a:[^100] Obbligo di conservazione
 
 ###### Art. 17a
 
-Gli istituti finanziari svizzeri tenuti alla comunicazione devono conservare, conformemente alle prescrizioni dell’articolo 958*f* CO[^44], i documenti che hanno elaborato e i giustificativi che hanno ottenuto per adempiere gli obblighi previsti dall’allegato all’Accordo SAI[^45] e dalla presente legge.
+Gli istituti finanziari svizzeri tenuti alla comunicazione e i prestatori pertinenti di servizi per le cripto-attività tenuti alla comunicazione devono conservare, conformemente alle prescrizioni dell’articolo 958*f* CO[^101], i documenti che hanno elaborato e i giustificativi che hanno ottenuto per adempiere gli obblighi previsti dall’allegato all’Accordo SAI Conti finanziari[^102] o dall’allegato all’Accordo SAI Cripto-attività[^103] e dalla presente legge.
 
 # Sezione 6: Diritti e obblighi delle persone oggetto di comunicazione
 
-###### Art. 18 Obbligo di notifica di cambiamenti delle circostanze in caso di autocertificazione
+###### Art. 18[^104] Obbligo di notifica di cambiamenti delle circostanze in caso di autocertificazione
 
-In caso di un cambiamento delle circostanze, chi ha rilasciato un’autocertificazione secondo l’accordo applicabile e la presente legge deve notificare all’istituto finanziario svizzero tenuto alla comunicazione le nuove indicazioni pertinenti nel quadro dell’autocertificazione.
+In caso di un cambiamento delle circostanze, chi ha rilasciato un’autocertificazione secondo l’accordo applicabile e la presente legge deve notificare all’istituto finanziario svizzero tenuto alla comunicazione o al prestatore svizzero di servizi per le cripto-attività tenuto alla comunicazione le nuove indicazioni pertinenti nel quadro dell’autocertificazione.
 
-###### Art. 19 Diritti e procedura in materia di protezione dei dati
+###### Art. 19[^105] Diritti e procedura in materia di protezione dei dati
 
-<sup>1</sup> Per quanto concerne le informazioni raccolte dagli istituti finanziari svizzeri tenuti alla comunicazione e la loro trasmissione alle autorità competenti degli Stati partner, le persone oggetto di comunicazione hanno i diritti sanciti nella LPD[^46].
+<sup>1</sup> Per quanto concerne le informazioni raccolte dagli istituti finanziari svizzeri tenuti alla comunicazione e dai prestatori svizzeri di servizi per le cripto-attività tenuti alla comunicazione e la loro trasmissione alle autorità competenti degli Stati partner, nei confronti di tali istituti e prestatori le persone oggetto di comunicazione hanno i diritti sanciti nella LPD[^106].
 
-<sup>2</sup> Rispetto all’AFC, le persone oggetto di comunicazione possono esclusivamente far valere il proprio diritto d’accesso ed esigere la rettifica dei dati inesatti a causa di errori di trasmissione. Se la trasmissione dei dati comporta per la persona oggetto di comunicazione uno svantaggio non sostenibile a causa dell’assenza di garanzie dello Stato di diritto, sono applicabili i diritti di cui all’articolo 25*a*della legge federale del 20 dicembre 1968[^47] sulla procedura amministrativa (PA).[^48]
+<sup>2</sup> Nei confronti dell’AFC, le persone oggetto di comunicazione possono far valere esclusivamente un diritto d’accesso corrispondente a quello previsto dall’articolo 25 LPD ed esigere la rettifica dei dati inesatti a causa di errori di trasmissione. Se la trasmissione dei dati comporta per la persona oggetto di comunicazione uno svantaggio non sostenibile a causa dell’assenza di garanzie dello Stato di diritto, sono applicabili i diritti di cui all’articolo 25*a* della legge federale del 20 dicembre 1968[^107] sulla procedura amministrativa (PA).
 
-<sup>3</sup> Se le informazioni trasmesse all’autorità competente di uno Stato partner sono rettificate in seguito a una decisione passata in giudicato, l’istituto finanziario svizzero tenuto alla comunicazione trasmette le informazioni rettificate all’AFC. Quest’ultima le inoltra all’autorità competente interessata.
+<sup>3</sup> Se le informazioni trasmesse all’autorità competente di uno Stato partner sono rettificate in seguito a una decisione passata in giudicato, l’istituto finanziario svizzero tenuto alla comunicazione o il prestatore svizzero di servizi per le cripto-attività tenuto alla comunicazione trasmette le informazioni rettificate all’AFC. Quest’ultima le inoltra all’autorità competente interessata.
 
 # Sezione 7: Informazioni trasmesse automaticamente dall’estero
 
-###### Art. 20 Utilizzazione del numero d’identificazione fiscale svizzero per persone fisiche
+###### Art. 20[^108] Utilizzazione del numero d’identificazione fiscale svizzero per persone fisiche
 
-Gli istituti finanziari tenuti alla comunicazione e le autorità competenti degli Stati partner utilizzano il numero AVS[^49] per la trasmissione delle informazioni concernenti persone fisiche, necessarie ai fini dello scambio automatico di informazioni.
+Gli istituti finanziari tenuti alla comunicazione, i prestatori di servizi per le cripto-attività tenuti alla comunicazione e le autorità competenti degli Stati partner utilizzano il numero AVS per la trasmissione delle informazioni concernenti persone fisiche necessarie ai fini dello scambio automatico di informazioni.
 
 ###### Art. 21 Inoltro di informazioni
 
@@ -355,17 +525,17 @@ Gli istituti finanziari tenuti alla comunicazione e le autorità competenti degl
 
 <sup>3</sup> Può prescrivere l’utilizzazione di determinati moduli ed esigere che determinati moduli siano trasmessi esclusivamente in forma elettronica.
 
-<sup>4</sup> Può emanare istruzioni. Queste si basano sui commentari dell’OCSE sul Modello di accordo tra autorità competenti e sullo SCC.
+<sup>4</sup> Può emanare istruzioni. Queste si basano sui commentari dell’OCSE relativi al Modello di accordo tra autorità competenti, all’Addendum dell’8 giugno 2023[^109] all’Accordo SAI Conti finanziari[^110] e allo SCC, compresa la relativa modifica, o all’Accordo SAI Cripto-attività[^111] e al CARF.[^112]
 
 ###### Art. 23 Trattamento dei dati
 
-<sup>1</sup> Per l’adempimento dei suoi compiti secondo gli accordi applicabili e la presente legge l’AFC può trattare dati personali, inclusi quelli relativi a procedimenti e sanzioni amministrativi e penali in materia fiscale.
+<sup>1</sup> Per l’adempimento dei suoi compiti secondo gli accordi applicabili e la presente legge l’AFC può trattare dati personali e dati concernenti persone giuridiche, inclusi i dati concernenti perseguimenti o sanzioni amministrativi e penali in materia fiscale.[^113]
 
 <sup>2</sup> Per l’adempimento dei suoi compiti secondo gli accordi applicabili e la presente legge l’AFC può utilizzare sistematicamente i numeri d’identificazione fiscali secondo l’articolo 2 capoverso 1 lettere f–h.
 
 ###### Art. 24 Sistema d’informazione
 
-<sup>1</sup> L’AFC gestisce un sistema d’informazione per il trattamento dei dati personali, inclusi quelli relativi a procedimenti e sanzioni amministrativi e penali in materia fiscale, che ha ricevuto in base agli accordi applicabili e alla presente legge.
+<sup>1</sup> L’AFC gestisce un sistema d’informazione per il trattamento di dati personali e di dati concernenti persone giuridiche, inclusi quelli concernenti perseguimenti o sanzioni amministrativi e penali in materia fiscale.[^114]
 
 <sup>2</sup> I dati possono essere trattati soltanto da collaboratori dell’AFC o da specialisti controllati dall’AFC.
 
@@ -374,7 +544,7 @@ Gli istituti finanziari tenuti alla comunicazione e le autorità competenti degl
 Il sistema d’informazione serve all’AFC per l’adempimento dei suoi compiti secondo gli accordi applicabili e la presente legge. Può essere impiegato segnatamente per:
 
 - a. ricevere e inoltrare informazioni secondo gli accordi applicabili e il diritto svizzero;
-- b. tenere un registro degli istituti finanziari svizzeri tenuti alla comunicazione;
+- [tab] b<sup>bis</sup>.[^115] tenere un registro dei prestatori pertinenti di servizi per le cripto-attività tenuti alla comunicazione;
 - c. trattare procedure legali connesse agli accordi applicabili e alla presente legge;
 - d. effettuare verifiche secondo l’articolo 28;
 - e. infliggere ed eseguire sanzioni amministrative o penali;
@@ -384,19 +554,21 @@ Il sistema d’informazione serve all’AFC per l’adempimento dei suoi compiti
 
 <sup>4</sup>
 
-Il Consiglio federale definisce i dettagli concernenti in particolare:
+Il Consiglio federale definisce i dettagli che riguardano in particolare:[^116]
 
 - a. l’organizzazione e la gestione del sistema d’informazione;
-- b. le categorie dei dati personali trattati;
-- c. l’elenco dei dati relativi a procedimenti e sanzioni amministrativi e penali;
+- b.[^117] le categorie dei dati personali e dei dati concernenti persone giuridiche trattati;
+- c.[^118] l’elenco dei dati concernenti perseguimenti o sanzioni amministrativi e penali;
 - d. le autorizzazioni di accesso e di trattamento;
 - e. la durata di conservazione, l’archiviazione e la distruzione dei dati.
 
 <sup>5</sup> L’AFC può concedere alle autorità svizzere a cui inoltra le informazioni secondo l’articolo 21 capoverso 1 l’accesso mediante procedura di richiamo ai dati del sistema d’informazione di cui tali autorità necessitano per l’adempimento dei loro compiti legali. Il Consiglio federale stabilisce a quali autorità e a quali dati l’AFC può concedere l’accesso.
 
-###### Art. 25 Obbligo di informazione
+###### Art. 25[^119] Obbligo di informazione
 
-Le persone e le autorità alle quali l’AFC trasmette informazioni ricevute dall’estero secondo gli accordi applicabili e la presente legge nonché gli istituti finanziari svizzeri devono informare l’AFC in merito a tutti i fatti rilevanti ai fini dell’attuazione degli accordi e della presente legge.
+<sup>1</sup> Le persone e le autorità alle quali l’AFC trasmette informazioni ricevute dall’estero secondo gli accordi applicabili e la presente legge nonché gli istituti finanziari svizzeri e i prestatori pertinenti di servizi per le cripto-attività tenuti alla comunicazione devono informare l’AFC in merito a tutti i fatti rilevanti ai fini dell’attuazione degli accordi e della presente legge.
+
+<sup>2</sup> L’AFC, l’Autorità federale di vigilanza sui mercati finanziari, gli organismi di autodisciplina di cui all’articolo 24 LRD[^120] e gli organismi di vigilanza di cui all’articolo 43*a* della legge del 22 giugno 2007[^121] sulla vigilanza dei mercati finanziari (LFINMA) possono scambiarsi le informazioni non accessibili al pubblico di cui necessitano per l’adempimento dei compiti loro assegnati dalla presente legge o dalla legislazione federale relativa alla lotta contro il riciclaggio di denaro e il finanziamento del terrorismo, in particolare dati personali e dati concernenti persone giuridiche, inclusi i dati degni di particolare protezione di cui all’articolo 5 lettera c numeri 1, 2, 5 e 6 LPD[^122] e all’articolo 57*r* capoverso 2 della legge del 21 marzo 1997[^123] sull’organizzazione del Governo e dell’Amministrazione. Possono utilizzare le informazioni ricevute solo per l’adempimento dei loro compiti. È fatto salvo l’articolo 40 LFINMA.
 
 ###### Art. 26 Obbligo del segreto
 
@@ -418,29 +590,29 @@ L’obbligo del segreto non si applica:
 
 <sup>2</sup> Non sussiste alcun diritto di accesso a informazioni più ampie rispetto a quelle pubblicate secondo il capoverso 1.
 
-###### Art. 28 Verifiche
+###### Art. 28[^124] Verifiche
 
-<sup>1</sup> L’AFC verifica l’adempimento degli obblighi secondo gli accordi applicabili e la presente legge da parte degli istituti finanziari svizzeri.
+<sup>1</sup> L’AFC verifica l’adempimento degli obblighi secondo gli accordi applicabili e la presente legge da parte degli istituti finanziari svizzeri e dei prestatori pertinenti di servizi per le cripto-attività tenuti alla comunicazione.
 
 <sup>2</sup>
 
 Per chiarire i fatti l’AFC può:
 
-- a. verificare in loco i libri di commercio, i documenti giustificativi e altri documenti dell’istituto finanziario o richiederne la produzione;
+- a. verificare in loco i libri di commercio, i documenti giustificativi e altri documenti dell’istituto finanziario svizzero o del prestatore pertinente di servizi per le cripto-attività tenuto alla comunicazione o richiederne la produzione;
 - b. raccogliere informazioni orali o scritte.
 
-<sup>3</sup> Se constata che l’istituto finanziario non ha adempiuto i suoi obblighi o li ha adempiuti in modo lacunoso, l’AFC gli offre la possibilità di pronunciarsi sulle lacune accertate.
+<sup>3</sup> Se constata che l’istituto finanziario svizzero o il prestatore pertinente di servizi per le cripto-attività tenuto alla comunicazione non ha adempiuto i suoi obblighi o li ha adempiuti in modo lacunoso, l’AFC gli offre la possibilità di pronunciarsi sulle lacune accertate.
 
-<sup>4</sup> Se l’istituto finanziario e l’AFC non riescono ad accordarsi, l’AFC pronuncia una decisione.
+<sup>4</sup> Se l’istituto finanziario svizzero o il prestatore pertinente di servizi per le cripto-attività tenuto alla comunicazione e l’AFC non riescono ad accordarsi, l’AFC pronuncia una decisione.
 
 <sup>5</sup>
 
 Su richiesta, l’AFC pronuncia una decisione di accertamento:
 
-- a. della qualità di istituto finanziario secondo gli accordi applicabili e la presente legge;
+- a. della qualità di istituto finanziario o di prestatore di servizi per le cripto-attività tenuto alla comunicazione secondo gli accordi applicabili e la presente legge;
 - b. del contenuto delle comunicazioni secondo gli accordi applicabili e la presente legge.
 
-###### Art. 28a[^50] Procedure elettroniche
+###### Art. 28a[^125] Procedure elettroniche
 
 <sup>1</sup> Il Consiglio federale può prescrivere lo svolgimento per via elettronica delle procedure previste dalla presente legge. Ne disciplina le modalità.
 
@@ -448,9 +620,9 @@ Su richiesta, l’AFC pronuncia una decisione di accertamento:
 
 <sup>3</sup> In caso di presentazione per via elettronica di atti scritti per i quali la legge prescrive la firma, l’AFC può riconoscere, invece della firma elettronica qualificata, un’altra modalità di conferma dei dati per via elettronica da parte della persona che li trasmette.
 
-###### Art. 29[^51] Diritto procedurale applicabile
+###### Art. 29[^126] Diritto procedurale applicabile
 
-Ove la presente legge non disponga altrimenti, si applica la PA[^52].
+Ove la presente legge non disponga altrimenti, si applica la PA[^127].
 
 ###### Art. 30 Rimedi giuridici
 
@@ -473,18 +645,31 @@ L’autorità competente svizzera può agire soltanto con il consenso del Consig
 - a. sospendere o denunciare lo scambio automatico di informazioni con uno Stato partner;
 - b. denunciare l’accordo applicabile.
 
-<sup>2</sup> Finché lo Stato partner non soddisfa i requisiti dell’OCSE in materia di confidenzialità e sicurezza dei dati, l’autorità competente svizzera può sospendere di propria iniziativa lo scambio automatico di informazioni con questo Stato.[^53]
+<sup>2</sup> Finché lo Stato partner non soddisfa i requisiti dell’OCSE in materia di confidenzialità e sicurezza dei dati, l’autorità competente svizzera può sospendere di propria iniziativa lo scambio automatico di informazioni con questo Stato.[^128]
+
+<sup>3</sup>
+
+L’autorità competente svizzera può, di propria iniziativa, prescindere dalla trasmissione delle informazioni a uno Stato partner SCC conformemente all’Accordo SAI Conti finanziari[^129], compreso il relativo Addendum, o sospendere lo scambio automatico di informazioni relative a conti finanziari con uno Stato partner SCC se:
+
+- a. in base a una richiesta secondo la sezione 2 paragrafo 2 lettera a) punto ii) dell’Addendum dell’8 giugno 2023[^130] all’Accordo SAI Conti finanziari, il Consiglio federale ha autorizzato lo Stato partner SCC interessato a proseguire per un determinato periodo transitorio la trasmissione di informazioni alla Svizzera senza l’applicazione o il completamento delle procedure rafforzate di comunicazione e di adeguata verifica in materia fiscale secondo il suddetto Addendum e questo periodo transitorio è scaduto; o
+- b. il Consiglio federale non ha accolto la richiesta di uno Stato partner SCC secondo la sezione 2 paragrafo 2 lettera a) punto ii) dell’Addendum all’Accordo SAI Conti finanziari.[^131]
 
 # Sezione 10: Disposizioni penali
 
-###### Art. 32 Violazione degli obblighi di comunicazione e adeguata verifica
+###### Art. 32[^132] Violazione degli obblighi di comunicazione e adeguata verifica
 
 È punito con la multa fino a 250 000 franchi chiunque, intenzionalmente, viola:
 
 - a. gli obblighi di adeguata verifica concernenti la verifica dei conti e l’identificazione delle persone oggetto di comunicazione menzionati nell’accordo applicabile e negli articoli 9–12;
-- b. l’obbligo di iscrizione di cui all’articolo 13;
-- c. l’obbligo di informazione di cui all’articolo 14 capoversi 1 e 3;
-- d. gli obblighi di comunicazione di cui all’articolo 15 capoverso 1.
+- b. gli obblighi di adeguata verifica concernenti la verifica degli utenti di cripto-attività e l’identificazione degli utenti oggetto di comunicazione e delle persone che esercitano il controllo che sono oggetto di comunicazione menzionati nell’accordo applicabile e negli articoli 12*d* e 12*f*;
+- c. gli obblighi di iscrizione di cui agli articoli 13 e 13*a*;
+- d. gli obblighi di informazione di cui agli articoli 14 capoversi 1 e 3 e 14*a* capoversi 1 e 3;
+- e. gli obblighi di comunicazione di cui agli articoli 12*e* e 15 capoversi 1–1<sup>ter</sup>;
+- f. l’obbligo di conservazione di cui all’articolo 17*a*.
+
+###### Art. 32a[^133] Violazione dell’obbligo di informazione nei confronti dell’AFC
+
+È punito con la multa fino a 100 000 franchi chiunque, intenzionalmente, viola l’obbligo di informazione nei confronti dell’AFC cui sottostanno gli istituti finanziari svizzeri o i prestatori pertinenti di servizi per le cripto-attività tenuti alla comunicazione secondo l’articolo 25 capoverso 1.
 
 ###### Art. 33 Infrazioni a decisioni dell’autorità
 
@@ -492,11 +677,11 @@ L’autorità competente svizzera può agire soltanto con il consenso del Consig
 
 ###### Art. 34 Infrazioni commesse nell’azienda
 
-Se la multa applicabile non supera i 50 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 della legge federale del 22 marzo 1974[^54] sul diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati all’entità della pena, si può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).
+Se la multa applicabile non supera i 50 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 della legge federale del 22 marzo 1974[^134] sul diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati all’entità della pena, si può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).
 
-###### Art. 35 Falsa autocertificazione
+###### Art. 35[^135] Reati connessi all’autocertificazione
 
-È punito con la multa fino a 10 000 franchi chi, intenzionalmente, fornisce a un istituto finanziario svizzero un’autocertificazione falsa oppure non comunica cambiamenti delle circostanze o in merito fornisce false indicazioni.
+È punito con la multa fino a 10 000 franchi chiunque, intenzionalmente, omette di fornire un’autocertificazione o ne fornisce una falsa a un istituto finanziario svizzero tenuto alla comunicazione o a un prestatore svizzero di servizi per le cripto-attività tenuto alla comunicazione, non gli notifica cambiamenti delle circostanze o gli fornisce false indicazioni in merito.
 
 ###### Art. 36 Denuncia spontanea
 
@@ -512,32 +697,45 @@ L’autore che denuncia spontaneamente una violazione degli obblighi è esente d
 
 ###### Art. 37 Procedura
 
-<sup>1</sup> Il perseguimento e il giudizio di infrazioni alla presente legge sono disciplinati dalla DPA[^55].
+<sup>1</sup> Il perseguimento e il giudizio di infrazioni alla presente legge sono disciplinati dalla DPA[^136].
 
 <sup>2</sup> L’autorità di perseguimento e di giudizio è l’AFC.
 
-###### Art. 38 Scelta degli Stati partner
-
-Il Consiglio federale analizza le disposizioni in materia di protezione dei dati e le possibilità di regolarizzazione negli Stati partner potenziali prima di proporre all’Assemblea federale l’introduzione dello scambio automatico di informazioni con tali Stati. Nel messaggio il Consiglio federale riassume i risultati della sua analisi.
+###### Art. 38[^137]
 
 # Sezione 11: Disposizioni finali
 
-###### Art. 39 Competenza di approvazione
+###### Art. 39[^138] Competenza di approvazione
 
-L’Assemblea federale approva mediante decreto federale semplice:
+<sup>1</sup> L’Assemblea federale approva mediante decreto federale semplice i trattati internazionali di sua competenza concernenti l’accesso al mercato dei fornitori di servizi finanziari e la regolarizzazione fiscale dei contribuenti conclusi con Stati per cui è prevista l’inclusione nell’elenco secondo la sezione 7 paragrafo 1 lettera f) dell’Accordo SAI Conti finanziari[^139] o nell’elenco secondo la sezione 7 paragrafo 1 lettera g) dell’Accordo SAI Cripto-attività[^140].
 
-- a. l’inclusione di uno Stato nell’elenco secondo la sezione 7 paragrafo 1 lettera f dell’Accordo SAI[^56];
-- b. i trattati internazionali di sua competenza concernenti l’accesso al mercato di fornitori di servizi finanziari e la regolarizzazione fiscale di contribuenti conclusi con Stati di cui è prevista l’inclusione in detto elenco.
+<sup>2</sup> Il Consiglio federale decide in merito all’inclusione di uno Stato nell’elenco di cui alla sezione 7 paragrafo 1 lettera f) dell’Accordo SAI Conti finanziari o nell’elenco di cui alla sezione 7 paragrafo 1 lettera g) dell’Accordo SAI Cripto-attività.
+
+<sup>3</sup> Il Consiglio federale decide in merito alle richieste degli Stati partner CARF secondo la sezione 7 paragrafo 1 lettera c) dell’Accordo SAI Cripto-attività riguardanti l’utilizzo delle informazioni ricevute ai fini dell’accertamento, della riscossione o del recupero delle imposte di cui all’articolo 2 paragrafo 1 lettera b comma i della Convenzione del 25 gennaio 1988[^141] sulla reciproca assistenza amministrativa in materia fiscale (Convenzione sull’assistenza amministrativa), dell’esecuzione o del perseguimento penale inerenti a tali imposte oppure delle decisioni su ricorsi inerenti a tali imposte, per le quali tali Stati hanno formulato una riserva conformemente all’articolo 30 paragrafo 1 lettera a della Convenzione sull’assistenza amministrativa.
+
+<sup>4</sup> Può decidere di chiedere alle autorità competenti degli Stati partner CARF secondo la sezione 7 paragrafo 1 lettera c) dell’Accordo SAI Cripto-attività se le informazioni ricevute possono essere utilizzate ai fini dell’accertamento, della riscossione o del recupero delle imposte di cui all’articolo 2 paragrafo 1 lettera b commi ii–iv della Convenzione sull’assistenza amministrativa, dell’esecuzione o del perseguimento penale inerenti a tali imposte oppure delle decisioni su ricorsi inerenti a tali imposte.
+
+<sup>5</sup> Il Consiglio federale designa gli Stati partner SCC ai quali, in base a una richiesta secondo la sezione 2 paragrafo 2 lettera a) punto ii) dell’Addendum dell’8 giugno 2023[^142] all’Accordo SAI Conti finanziari, consente di proseguire per un determinato periodo transitorio la trasmissione di informazioni alla Svizzera senza l’applicazione o il completamento delle procedure di comunicazione e di adeguata verifica in materia fiscale rafforzate secondo l’Addendum all’Accordo SAI Conti finanziari.
 
 ###### Art. 40 Modifica di un altro atto normativo
 
-...[^57]
+...[^143]
 
 ###### Art. 41 Coordinamento con la modifica del 25 settembre 2015 del CC (Fondazioni di previdenza a favore del personale)
 
-*All’entrata in vigore della modifica del 25 settembre 2015*[^58]*del CC*[^59]*(Fondazioni di previdenza a favore del personale), l’articolo 3 capoverso 5 lettera a della presente legge avrà il seguente tenore:*
+*All’entrata in vigore della modifica del 25 settembre 2015*[^144]*del CC*[^145]*(Fondazioni di previdenza a favore del personale), l’articolo 3 capoverso 5 lettera a della presente legge avrà il seguente tenore:*
 
-…[^60]
+...[^146]
+
+###### Art. 41a[^147] Disposizioni transitorie della modifica del 26 settembre 2025
+
+<sup>1</sup> Nonostante la sezione I parte A dell’allegato all’Accordo SAI Conti finanziari[^148], in relazione a ciascun conto oggetto di comunicazione aperto o detenuto presso un istituto finanziario svizzero tenuto alla comunicazione il giorno antecedente l’entrata in vigore della modifica del 26 settembre 2025 della presente legge e per i periodi di rendicontazione che terminano il secondo anno civile successivo a tale data, le informazioni da comunicare secondo la sezione I parte A punti 1 lettera b e 6<sup>bis</sup> dell’allegato all’Accordo SAI Conti finanziari relative ai ruoli in virtù dei quali le persone oggetto di comunicazione sono considerate persone che esercitano il controllo o titolari di quote nel capitale di rischio dell’ente devono essere comunicate solo se sono disponibili nei dati consultabili elettronicamente conservati dall’istituto finanziario svizzero tenuto alla comunicazione.
+
+<sup>2</sup> Le persone che sono residenti fiscali in più di uno Stato possono avvalersi fino al giorno antecedente l’entrata in vigore della modifica del 26 settembre 2025 della presente legge delle disposizioni contenute negli accordi fiscali per determinare la residenza fiscale. Dopo l’entrata in vigore di tale modifica, le persone che sono residenti fiscali in più di uno Stato e che sono documentate per la prima volta o documentate nuovamente non possono più avvalersi di tali disposizioni e devono dichiarare tutti gli Stati nei quali sono residenti fiscali.
+
+<sup>3</sup> Per gli enti che dall’entrata in vigore della modifica del 26 settembre 2025 della presente legge sono considerati istituti finanziari svizzeri tenuti alla comunicazione, in relazione ai conti già aperti presso tali istituti il giorno antecedente l’entrata in vigore di tale modifica valgono gli obblighi di adeguata verifica previsti per i conti preesistenti. Si applicano i termini di cui all’articolo 11 capoversi 2‒4. I termini decorrono dall’entrata in vigore di tale modifica.
+
+<sup>4</sup> Il Consiglio federale può prevedere deroghe temporanee alle disposizioni di cui alla sezione I dell’allegato all’Accordo SAI Cripto-attività[^149].
 
 ###### Art. 42 Referendum ed entrata in vigore
 
@@ -545,66 +743,155 @@ L’Assemblea federale approva mediante decreto federale semplice:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^61] 1° gennaio 2017<br>Art. 39 : 27 maggio 2016.
+Data dell’entrata in vigore:[^150] 1° gennaio 2017<br>Art. 39 : 27 maggio 2016.
 
 [^1]: RS 101
 [^2]: FF 2015 4467
-[^3]: RS 0.653.1
-[^4]: Nuovo testo giusta l’all. n. 21 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^5]: RS 831.10
-[^6]: RS 431.03
-[^7]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^8]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^9]: Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^10]: RS 0.191.01
-[^11]: RS 0.191.02
-[^12]: RS 0.191.2
-[^13]: Vedi art. 41 qui appresso.
-[^14]: RS 831.40
-[^15]: RS 210
-[^16]: RS 220
-[^17]: RS 831.42
-[^18]: RS 951.31
-[^19]: Abrogato dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^20]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^21]: RS 831.42
-[^22]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^23]: RS 831.40
-[^24]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^25]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^26]: RS 220
-[^27]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^28]: RS 235.1
-[^29]: Nuovo testo del per. giusta l’all. 1 cifra II n. 55 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^30]: RS 0.653.1
-[^31]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^32]: Abrogato dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^33]: RS 952.0
-[^34]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^35]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^36]: RS 955.0
-[^37]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^38]: Abrogato dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^39]: Abrogati dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^40]: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^41]: RS 235.1
-[^42]: Nuovo testo del per. giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^43]: Introdotta dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^44]: RS 220
-[^45]: RS 0.653.1
-[^46]: RS 235.1
-[^47]: RS 172.021
-[^48]: Nuovo testo del per. giusta la cifra I 7 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
-[^49]: Nuova espr. giusta l’all. n. 21 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^50]: Introdotto dalla cifra I n. 7 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
-[^51]: Nuovo testo giusta la cifra I n. 7 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
-[^52]: RS 172.021
-[^53]: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
-[^54]: RS 313.0
-[^55]: RS 313.0
-[^56]: RS 0.653.1
-[^57]: La mod. può essere consultata alla RU 2016 1297.
-[^58]: RU 2016 935
-[^59]: RS 210
-[^60]: Testo inserito qui avanti.
-[^61]: DCF del 20 apr. 2016.
+[^3]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^4]: RS 0.653.1
+[^5]: Introdotta dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^6]: RS 0.653.4; FF 2025 886
+[^7]: Introdotta dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^8]: Introdotta dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^9]: Introdotta dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^10]: Introdotta dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^11]: RS 0.653.4; FF 2025 886
+[^12]: Introdotta dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^13]: Introdotta dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^14]: Nuovo testo giusta l’all. n. 21 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^15]: RS 831.10
+[^16]: RS 431.03
+[^17]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^18]: RU 2025 863
+[^19]: RS 0.653.1
+[^20]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^21]: Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^22]: Nuova espr. giusta la cifra I cpv. 2 della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^23]: Abrogato dalla cifra I della LF del 26 set. 2025, con effetto dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^24]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^25]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^26]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^27]: RS 235.1
+[^28]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^29]: Originaria avanti art. 7. Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^30]: RS 0.191.01
+[^31]: RS 0.191.02
+[^32]: RS 0.191.2
+[^33]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^34]: Vedi art. 41 qui appresso.
+[^35]: RS 831.40
+[^36]: RS 210
+[^37]: RS 220
+[^38]: RS 831.42
+[^39]: RS 951.31
+[^40]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^41]: Abrogato dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^42]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^43]: RS 831.42
+[^44]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^45]: RS 831.40
+[^46]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^47]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^48]: RS 220
+[^49]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^50]: Abrogato dalla cifra I della LF del 26 set. 2025, con effetto dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^51]: Nuova espr. giusta la cifra I cpv. 1 della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883). Di detta mod. é tenuto conto in tutto il presente testo.
+[^52]: RS 0.653.1
+[^53]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^54]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^55]: Abrogato dalla cifra I della LF del 26 set. 2025, con effetto dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^56]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^57]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^58]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^59]: Abrogato dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^60]: RS 952.0
+[^61]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^62]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^63]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^64]: RS 955.0
+[^65]: Nuovo testo giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^66]: Abrogato dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^67]: Abrogati dalla cifra I della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^68]: Introdotta dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^69]: RS 0.191.01
+[^70]: RS 0.191.02
+[^71]: RS 0.191.2
+[^72]: RS 0.653.4; FF 2025 886
+[^73]: RS 0.653.4; FF 2025 886
+[^74]: RS 955.0
+[^75]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^76]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^77]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^78]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^79]: Per. introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^80]: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^81]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^82]: RS 0.653.4; FF 2025 886
+[^83]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^84]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^85]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^86]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^87]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^88]: RS 235.1
+[^89]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^90]: RS 235.1
+[^91]: Nuovo testo del per. giusta la cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^92]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^93]: RS 0.653.4; FF 2025 886
+[^94]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^95]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^96]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^97]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^98]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^99]: RS 0.653.4; FF 2025 886
+[^100]: Introdotta dalla cifra I della LF del 19 giu. 2020 (RU 2020 5247; FF 2019 6759). Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^101]: RS 220
+[^102]: RS 0.653.1
+[^103]: RS 0.653.4; FF 2025 886
+[^104]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^105]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^106]: RS 235.1
+[^107]: RS 172.021
+[^108]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^109]: RS 0.653.4; FF 2025 886
+[^110]: RS 0.653.1
+[^111]: RS 0.653.4; FF 2025 886
+[^112]: Nuovo testo per. giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^113]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^114]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^115]: Introdotta dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^116]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^117]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^118]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^119]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^120]: RS 955.0
+[^121]: RS 956.1
+[^122]: RS 235.1
+[^123]: RS 172.010
+[^124]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^125]: Introdotto dalla cifra I n. 7 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
+[^126]: Nuovo testo giusta la cifra I n. 7 della LF del 18 giu. 2021 sulle procedure elettroniche in ambito fiscale, in vigore dal 1° gen. 2022 (RU 2021 673; FF 2020 4215).
+[^127]: RS 172.021
+[^128]: Introdotto dalla cifra I della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 5247; FF 2019 6759).
+[^129]: RS 0.653.1
+[^130]: RU 2025 863
+[^131]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^132]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^133]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^134]: RS 313.0
+[^135]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^136]: RS 313.0
+[^137]: Abrogato dalla cifra I della LF del 26 set. 2025, con effetto dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^138]: Nuovo testo giusta la cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^139]: RS 0.653.1
+[^140]: RS 0.653.4; FF 2025 886
+[^141]: RS 0.652.1
+[^142]: RU 2025 863
+[^143]: La mod. può essere consultata alla RU 2016 1297.
+[^144]: RU 2016 935
+[^145]: RS 210
+[^146]: Testo inserito qui avanti.
+[^147]: Introdotto dalla cifra I della LF del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2026 48; FF 2025 883).
+[^148]: RS 0.653.1
+[^149]: RS 0.653.4; FF 2025 886
+[^150]: DCF del 20 apr. 2016.
