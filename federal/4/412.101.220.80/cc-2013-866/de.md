@@ -4,8 +4,8 @@ sr: "412.101.220.80"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/866"
 title: "Verordnung des SBFI vom 1. November 2013 über die berufliche Grundbildung Berufsfeld Verkehrswegbau mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/866/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2013-866-20240401-de-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/866/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2013-866-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Berufsfeld Verkehrswegbau <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 1. November 2013 (Stand am 1. April 2024)
+vom 1. November 2013 (Stand am 1. Januar 2026)
 
 | 51416 | Gleisbauerin EFZ/Gleisbauer EFZ |
 |---|---|
@@ -171,7 +171,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 | Unterricht | 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr | Total |
 |---|---|---|---|---|
-| a. Berufskenntnisse | [tab] | [tab] | [tab] | [tab] |
+| a. Berufskenntnisse |  |  |  |  |
 | – Organisieren der Arbeiten und Gewährleisten von Arbeitssicherheit, Gesundheitsschutz sowie Umweltschutz | 40 | 20 | 20 | 80 |
 | – Ausführen allgemeiner Arbeiten im Verkehrswegbau | 80 | 60 | 20 | 160 |
 | – berufsspezifische Handlungskompetenzbereiche | 80 | 120 | 160 | 360 |
@@ -182,7 +182,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Geringfügige Abweichungen der vorgegebenen Anzahl der Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
@@ -247,7 +247,7 @@ Die Tage und die Inhalte sind wie folgt auf 7–10 überbetriebliche Kurse aufge
 | PFL4 | Ausführen von Pflästererarbeiten | – Naturstein-/Trockenmauern inkl. Sanierung | 2. | 5 |
 | PFL5 | Ausführen von Pflästererarbeiten | – Absteckungen– Kunstpflästerungen– Randabschlüsse | 3. | 5 |
 | PFL6 | Ausführen von Pflästererarbeiten | – Unterhalt und Sanierung von Natursteinbelägen– Randabschlüsse | 3. | 5 |
-| [tab]**Total Tage** | [tab] | [tab] | [tab] | [tab]**30** |
+| [tab]**Total Tage** |  |  |  | [tab]**30** |
 
 - f. Berufsspezifische überbetriebliche Kurse für Strassenbauerin EFZ und Strassenbauer EFZ:
 
@@ -382,7 +382,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 |  | Ausführen allgemeiner Arbeiten im Verkehrswegbau |  |  |  |
 | 2 | Ausführen von berufsspezifischen Arbeiten | 60 Min. | 30 Min. | 70 % |
 
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -508,7 +508,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung des SBFI vom 18. Dezember 2007[^10] über die berufliche Grundbildung Berufsfeld «Verkehrswegbau» wird aufgehoben.
+<sup>1</sup> Die Verordnung des SBFI vom 18. Dezember 2007[^12] über die berufliche Grundbildung Berufsfeld «Verkehrswegbau» wird aufgehoben.
 
 <sup>2</sup> Die Genehmigung des Bildungsplans Berufsfeld «Verkehrswegbau» vom 18. Dezember 2007 wird widerrufen.
 
@@ -532,5 +532,7 @@ Sie hat insbesondere folgende Aufgaben:
 [^6]: Fassung gemäss Ziff. II 55 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: SR 412.101.241
-[^10]: [AS 2008 351; 2012 3631]
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: [AS 2008 351; 2012 3631]

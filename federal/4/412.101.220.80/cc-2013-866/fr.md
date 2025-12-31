@@ -4,8 +4,8 @@ sr: "412.101.220.80"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/866"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> novembre 2013 sur la formation professionnelle initiale dans le champ professionnel «construction de voies de communication» avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/866/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2013-866-20240401-fr-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/866/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-866-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale champ professionnel «construction de voies de communication» avec certificat fédéral de capacité (CFC)[^1]*
 
-du 1<sup>er</sup> novembre 2013 (État le 1<sup>er</sup> avril 2024)
+du 1<sup>er</sup> novembre 2013 (État le 1<sup>er</sup> janvier 2026)
 
 | 51416 | Constructrice de voies ferrées CFC/Constructeur de voies ferrées CFC Gleisbauerin EFZ/Gleisbauer EFZ Costruttrice di binari AFC/Costruttore di binari AFC |
 |---|---|
@@ -153,7 +153,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 | Enseignement | 1<sup>re</sup> année | 2<sup>e</sup> année | 3<sup>e</sup> année | Total |
 |---|---|---|---|---|
-| a. Connaissances professionnelles– Organisation du travail et garantie de la sécurité au travail, de la protection de la santé ainsi que de la protection de l’environnement | 40 | 20 | 20 | [tab] 80 |
+| a. Connaissances professionnelles– Organisation du travail et garantie de la sécurité au travail, de la protection de la santé ainsi que de la protection de l’environnement | 40 | 20 | 20 | 80 |
 | – Exécution de travaux de nature générale dans la construction de voies de communication | 80 | 60 | 20 | 160 |
 | – Domaines de compétences opérationnelles spécifiques à la profession | 80 | 120 | 160 | 360 |
 | Total | 200 | 200 | 200 | 600 |
@@ -163,7 +163,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -363,7 +363,7 @@ Les procédures de qualification visent à démontrer que les compétences opér
 |  | Exécution des travaux généraux dans la construction de voies de communication |  |  |  |
 | 2 | Exécution de travaux spécifiques à la profession | 60 min | 30 min | 70 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -489,7 +489,7 @@ La commission est chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation du droit en vigueur
 
-<sup>1</sup> L’ordonnance du SEFRI du 18 décembre 2007 sur la formation professionnelle initiale dans le champ professionnel «construction de voies de communication» est abrogée[^11].
+<sup>1</sup> L’ordonnance du SEFRI du 18 décembre 2007 sur la formation professionnelle initiale dans le champ professionnel «construction de voies de communication» est abrogée[^13].
 
 <sup>2</sup> L’approbation du plan de formation pour le champ professionnel «construction de voies de communication» du 18 décembre 2007 est révoquée.
 
@@ -513,6 +513,8 @@ La commission est chargée des tâches suivantes:
 [^6]: Nouvelle teneur selon le ch. I 55 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 55 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
-[^10]: RS 412.101.41
-[^11]: [RO 2008 351; 2012 3631]
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: RS 412.101.41
+[^13]: [RO 2008 351; 2012 3631]
