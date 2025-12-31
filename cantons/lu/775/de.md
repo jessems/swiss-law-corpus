@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "775"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2025-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/775/versions/4333/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/775/versions/4668/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11250"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den öffentlichen Verkehr
 
 (öVG)
 
-vom 22.06.2009 (Stand 01.01.2025)
+vom 22.06.2009 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -151,7 +151,7 @@ beschliesst:
 <sup>2</sup> Der Verbundrat nimmt die strategische Führung wahr. Er ist für die dem Verkehrsverbund übertragenen Aufgaben verantwortlich und folglich insbesondere dafür zuständig, \*
 
 - a. das Reglement für den Verkehrsverbund Luzern zu erlassen,
-- b. die Geschäftsleitung zu wählen,
+- b. \* die Geschäftsleitung anzustellen,
 - c. die Aufsicht auszuüben,
 - d. die Leistungsvereinbarung mit dem Kanton abzuschliessen,
 - e. den Geschäftsbericht zuhanden des Regierungsrates zu verabschieden,
@@ -374,6 +374,7 @@ K 2009 1757 | G 2009 295
 | § 6 Abs. 1, a. | 19.06.2023 | 01.01.2025 | geändert | G 2024-056 |
 | § 6 Abs. 1, f. | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
 | § 10 Abs. 2 | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
+| § 10 Abs. 2, b. | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 10 Abs. 2, f. | 19.06.2023 | 01.01.2025 | geändert | G 2024-056 |
 | § 13 | 19.06.2023 | 01.01.2025 | aufgehoben | G 2024-056 |
 | § 13 Abs. 5 | 01.12.2014 | 01.07.2015 | geändert | G 2015 64 |
@@ -407,6 +408,7 @@ K 2009 1757 | G 2009 295
 | 19.06.2023 | 01.01.2025 | § 13 | aufgehoben | G 2024-056 |
 | 19.06.2023 | 01.01.2025 | § 15 Abs. 1 | geändert | G 2024-056 |
 | 19.06.2023 | 01.01.2025 | § 32a | eingefügt | G 2024-056 |
+| 20.10.2025 | 01.01.2026 | § 10 Abs. 2, b. | geändert | G 2026-004 |
 
 [^1]: KR 2009 973
 [^2]: SR 742.101
