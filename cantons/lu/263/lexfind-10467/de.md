@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "263"
 title: "Geschäftsordnung für das Kantonsgericht des Kantons Luzern"
 lang: "de"
-version: "2024-09-24"
-source: "https://srl.lu.ch/api/de/texts_of_law/263/versions/4277/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/263/versions/4908/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10467"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsordnung<br>für das Kantonsgericht des Kantons Luzern
 
 (GOKG)
 
-vom 26.03.2013 (Stand 24.09.2024)
+vom 26.03.2013 (Stand 01.01.2026)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -62,13 +62,13 @@ beschliesst:
 <sup>2</sup> Sie ist insbesondere zuständig für
 
 - a. die Berichterstattung gegenüber dem Kantonsrat,
-- b. die Wahl der Gerichtsschreiberinnen und -schreiber,
+- b. \* die Anstellung der Gerichtsschreiberinnen und -schreiber,
 - c. die Zuteilung der Gerichtsschreiberinnen und -schreiber zu den Abteilungen und die Festsetzung ihrer Arbeitspensen,
 - d. die Erteilung von Urlaub an die Gerichtsschreiberinnen und -schreiber sowie deren Beförderung,
 - e. den Leistungsauftrag und die Überwachung seiner Erfüllung,
 - f. den Ausgleich der Geschäftslast zwischen den Abteilungen (§ 13 Abs. 4),
-- g. die Wahl des oder der Informationsbeauftragten (§ 11),
-- h. die Genehmigung der Wahl der Leitungen der ORIG und des FRG sowie des oder der OIB (§ 10 Abs. 1b, c und d),
+- g. \* die Genehmigung der Anstellung des oder der Kommunikations- und Medienverantwortlichen Gerichtswesen (§ 11),
+- h. \* die Genehmigung der Anstellungen der Leitungen der ORIG und des FRG sowie des oder der OIB (§ 10 Abs. 1b, c und d),
 - i. die Vernehmlassungen zu Gesetzgebungsvorlagen und anderen Projekten,
 - j. die Genehmigung von Projektanträgen und die Koordination des Projektportfolios,
 - k. das Globalbudget und die Finanzplanung,
@@ -77,9 +77,12 @@ beschliesst:
 - n. die Dienst- und Fachaufsicht über die unterstellten Gerichte und Schlichtungsbehörden,
 - o. die Wahl
   -  der Präsidentinnen und Präsidenten sowie der Leiterinnen und Leiter der unterstellten Gruppen,
-  -  der Grundbuchverwalterinnen und -verwalter sowie der Konkursbeamtinnen und -beamten, einschliesslich ihrer Stellvertretungen,
+  -  …
   -  der Mitglieder der Aufsichtsbehörden und Prüfungskommissionen, einschliesslich ihrer Präsidien,
   -  von ausserordentlichen Staatsanwältinnen und -anwälten, von ausserordentlichen Jugendanwältinnen und -anwälten sowie von ausserordentlichen Mitgliedern der dem Kantonsgericht unterstehenden Gerichte und Behörden,
+- o<sup>bis</sup> \* die Anstellung
+  -  des stellvertretenden Leiters bzw. der stellvertretenden Leiterin Grundbuch sowie der Grundbuchverwalterinnen und -verwalter, einschliesslich ihrer Stellvertretungen,
+  -  der Konkursbeamtinnen und -beamten, einschliesslich ihrer Stellvertretungen.
 - p. die Festsetzung der Besoldung
   -  der erstinstanzlichen Richterinnen und Richter,
   -  der Friedensrichterinnen und -richter,
@@ -115,7 +118,7 @@ beschliesst:
 <sup>1</sup> Das Gesamtgericht ist von Gesetzes wegen zuständig für
 
 - a. den Erlass der Geschäftsordnung des Kantonsgerichtes und der weiteren rechtsetzenden Verordnungen,
-- b. die Wahl des Generalsekretärs oder der Generalsekretärin und seiner oder ihrer Stellvertretung,
+- b. \* die Anstellung des Generalsekretärs oder der Generalsekretärin und seiner oder ihrer Stellvertretung,
 - c. die Wahlvorschläge zuhanden des Kantonsrates für das Präsidium des Kantonsgerichtes und für die Ersatzrichterinnen und -richter,
 - d. die Konstituierung des Kantonsgerichtes.
 
@@ -169,7 +172,7 @@ beschliesst:
 
 <sup>3</sup> Im Einzelnen ist der Generalsekretär oder die Generalsekretärin zuständig für
 
-- a. sämtliche Personalentscheide im Bereich der zentralen Dienste unter Vorbehalt von § 4 Absatz 2h,
+- a. \* sämtliche Personalentscheide im Bereich der zentralen Dienste unter Vorbehalt von § 4 Absätze 2g und h,
 - b. die Vertretung des Kantonsgerichtes im eigenen Zuständigkeitsbereich oder gemäss Ermächtigung durch das Präsidium des Kantonsgerichtes,
 - c. die Verfügung über die finanziellen Mittel im eigenen Zuständigkeitsbereich,
 - d. die Veröffentlichung von Erlassen, Entscheidungen und Weisungen,
@@ -196,7 +199,8 @@ beschliesst:
 - g. die Bibliothek,
 - h. das Archiv,
 - i. der Bereich Gebäude, Mobiliar und Material,
-- j. die Sicherheit.
+- j. \* die Sicherheit,
+- k. \* die Kommunikation.
 
 <sup>2</sup> Die ORIG gewährleistet für das Kantonsgericht und die ihm unterstellten Gerichte und Dienststellen eine funktionierende Informatikinfrastruktur und die Unterstützung der Anwenderinnen und Anwender. Sie führt Informatik- und Organisationsprojekte nach den Vorgaben der Geschäftsleitung.
 
@@ -204,18 +208,18 @@ beschliesst:
 
 <sup>4</sup> ORIG und FRG können für die unterstellten Gerichte und Dienststellen fachtechnische Weisungen erlassen.
 
-###### § 11 Informationsbeauftragter oder -beauftragte
+###### § 11 Der oder die Kommunikations- und Medienverantwortliche Gerichtswesen \*
 
-<sup>1</sup> Der oder die Informationsbeauftragte (InfoB)
+<sup>1</sup> Der oder die Kommunikations- und Medienverantwortliche Gerichtswesen (KOM) \*
 
 - a. berät das Kantonsgericht und die ihm unterstellten Gerichte und Dienststellen in allen Informations- und Medienfragen,
 - b. ist Kontaktperson zu den Medien für das gesamte Gerichtswesen,
 - c. besorgt die Information nach aussen und innerhalb des Gerichtswesens,
 - d. berät den Generalsekretär oder die Generalsekretärin bezüglich des Internetauftritts des Kantonsgerichtes und der unterstellten Gerichte und Dienststellen.
 
-<sup>2</sup> Er oder sie untersteht dem Präsidium des Kantonsgerichtes.
+<sup>2</sup> … \*
 
-<sup>3</sup> In den öffentlichkeitswirksamen Angelegenheiten versorgen die Beteiligten den Informationsbeauftragten oder die Informationsbeauftragte mit den erforderlichen Angaben.
+<sup>3</sup> In den öffentlichkeitswirksamen Angelegenheiten versorgen die Beteiligten den oder die KOM mit den erforderlichen Angaben. \*
 
 # 2 Rechtspflege
 
@@ -430,7 +434,7 @@ beschliesst:
 - a. den Vizepräsidenten oder die Vizepräsidentin: das vom Gesamtgericht gewählte Mitglied der Geschäftsleitung und danach dessen Stellvertretung gemäss § 6 Absatz 4,
 - b. die Stellvertretung des Generalsekretärs oder der Generalsekretärin: der Assistent oder die Assistentin des Generalsekretariats und danach der dienstälteste Gerichtsschreiber oder die dienstälteste Gerichtsschreiberin,
 - c. die Leitung FRG: der Generalsekretär oder die Generalsekretärin und danach deren Stellvertretung,
-- d. den oder die InfoB: der Generalsekretär oder die Generalsekretärin und danach deren Stellvertretung.
+- d. \* den oder die KOM: der Generalsekretär oder die Generalsekretärin und danach deren Stellvertretung.
 
 <sup>2</sup> Es vertreten sich gegenseitig, soweit das Geschäft nicht an eine andere Person delegiert wurde:
 
@@ -446,7 +450,7 @@ beschliesst:
 - b. der Generalsekretär oder die Generalsekretärin,
 - c. der oder die OIB,
 - d. die Leitung ORIG,
-- e. der oder die InfoB,
+- e. \* der oder die KOM,
 - f. die Leitung FRG.
 
 <sup>2</sup> Für das Gesamtgericht zeichnen der Präsident oder die Präsidentin des Kantonsgerichtes und der Generalsekretär oder die Generalsekretärin gemeinsam.
@@ -484,12 +488,28 @@ G 2013 101
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 26.03.2013 | 01.06.2013 | Erstfassung | G 2013 101 |
+| § 4 Abs. 2, b. | 22.09.2026 | 01.01.2026 | geändert | 2026-056 |
+| § 4 Abs. 2, g. | 11.11.2025 | 01.01.2026 | geändert | G 2025-091 |
+| § 4 Abs. 2, g. | 22.09.2026 | 01.01.2026 | geändert | 2026-056 |
+| § 4 Abs. 2, h. | 22.09.2026 | 01.01.2026 | geändert | 2026-056 |
+| § 4 Abs. 2, o., 2. | 22.09.2026 | 01.01.2026 | aufgehoben | 2026-056 |
+| § 4 Abs. 2, o<sup>bis</sup> | 22.09.2026 | 01.01.2026 | eingefügt | 2026-056 |
 | § 5 Abs. 1 | 24.09.2024 | 24.09.2024 | geändert | G 2024-060 |
 | § 5 Abs. 4 | 24.09.2024 | 24.09.2024 | geändert | G 2024-060 |
+| § 6 Abs. 1, b. | 22.09.2026 | 01.01.2026 | geändert | 2026-056 |
+| § 9 Abs. 3, a. | 22.09.2026 | 01.01.2026 | geändert | 2026-056 |
+| § 10 Abs. 1, j. | 11.11.2025 | 01.01.2026 | geändert | G 2025-091 |
+| § 10 Abs. 1, k. | 11.11.2025 | 01.01.2026 | eingefügt | G 2025-091 |
+| § 11 | 11.11.2025 | 01.01.2026 | Titel geändert | G 2025-091 |
+| § 11 Abs. 1 | 11.11.2025 | 01.01.2026 | geändert | G 2025-091 |
+| § 11 Abs. 2 | 11.11.2025 | 01.01.2026 | aufgehoben | G 2025-091 |
+| § 11 Abs. 3 | 11.11.2025 | 01.01.2026 | geändert | G 2025-091 |
 | § 14 Abs. 1, m. | 12.03.2018 | 01.04.2018 | geändert | G 2018-019 |
 | § 14 Abs. 1, n. | 12.03.2018 | 01.04.2018 | eingefügt | G 2018-019 |
 | § 15 Abs. 1, e. | 12.03.2018 | 01.04.2018 | geändert | G 2018-019 |
 | § 15 Abs. 1, g. | 12.03.2018 | 01.04.2018 | geändert | G 2018-019 |
+| § 31 Abs. 1, d. | 11.11.2025 | 01.01.2026 | geändert | G 2025-091 |
+| § 32 Abs. 1, e. | 11.11.2025 | 01.01.2026 | geändert | G 2025-091 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -502,6 +522,22 @@ G 2013 101
 | 12.03.2018 | 01.04.2018 | § 15 Abs. 1, g. | geändert | G 2018-019 |
 | 24.09.2024 | 24.09.2024 | § 5 Abs. 1 | geändert | G 2024-060 |
 | 24.09.2024 | 24.09.2024 | § 5 Abs. 4 | geändert | G 2024-060 |
+| 11.11.2025 | 01.01.2026 | § 4 Abs. 2, g. | geändert | G 2025-091 |
+| 11.11.2025 | 01.01.2026 | § 10 Abs. 1, j. | geändert | G 2025-091 |
+| 11.11.2025 | 01.01.2026 | § 10 Abs. 1, k. | eingefügt | G 2025-091 |
+| 11.11.2025 | 01.01.2026 | § 11 | Titel geändert | G 2025-091 |
+| 11.11.2025 | 01.01.2026 | § 11 Abs. 1 | geändert | G 2025-091 |
+| 11.11.2025 | 01.01.2026 | § 11 Abs. 2 | aufgehoben | G 2025-091 |
+| 11.11.2025 | 01.01.2026 | § 11 Abs. 3 | geändert | G 2025-091 |
+| 11.11.2025 | 01.01.2026 | § 31 Abs. 1, d. | geändert | G 2025-091 |
+| 11.11.2025 | 01.01.2026 | § 32 Abs. 1, e. | geändert | G 2025-091 |
+| 22.09.2026 | 01.01.2026 | § 4 Abs. 2, b. | geändert | 2026-056 |
+| 22.09.2026 | 01.01.2026 | § 4 Abs. 2, g. | geändert | 2026-056 |
+| 22.09.2026 | 01.01.2026 | § 4 Abs. 2, h. | geändert | 2026-056 |
+| 22.09.2026 | 01.01.2026 | § 4 Abs. 2, o., 2. | aufgehoben | 2026-056 |
+| 22.09.2026 | 01.01.2026 | § 4 Abs. 2, o<sup>bis</sup> | eingefügt | 2026-056 |
+| 22.09.2026 | 01.01.2026 | § 6 Abs. 1, b. | geändert | 2026-056 |
+| 22.09.2026 | 01.01.2026 | § 9 Abs. 3, a. | geändert | 2026-056 |
 
 [^1]: SRL Nr. 260, in der Fassung vom 14. Mai 2012 (G 2012 189). Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
