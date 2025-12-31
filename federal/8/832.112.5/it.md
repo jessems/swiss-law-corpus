@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/164"
 title: "Ordinanza del 3 luglio 2001 sulla riduzione dei premi nell’assicurazione malattie per beneficiari di rendite residenti in uno Stato membro dell’Unione europea, in Islanda, in Norvegia o nel Regno Unito (ORPMUE)"
 short: "ORPMUE"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2002-164-20230101-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/164/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2002-164-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla riduzione dei premi nell’assicurazione malattie <br>per ben
 
 (ORPMUE)
 
-del 3 luglio 2001 (Stato 1° gennaio 2023)
+del 3 luglio 2001 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -137,7 +137,7 @@ In caso di estinzione del diritto a una riduzione dei premi, l’assicuratore ch
 
 ###### Art. 17 Conteggio e controllo dell’impiego dei sussidi federali
 
-<sup>1</sup> Gli articoli 5 capoversi 1 e 2 e 6 dell’ordinanza del 7 novembre 2007[^21] concernente il sussidio della Confederazione per la riduzione dei premi nell’assicurazione malattie (ORPM) si applicano per analogia al conteggio e al controllo dell’impiego dei sussidi federali.[^22]
+<sup>1</sup> Gli articoli 21 capoversi 1 e 2 e 22 dell’ordinanza del 12 settembre 2025[^21] concernente i sussidi dei Cantoni e della Confederazione per la riduzione dei premi nell’assicurazione malattie si applicano per analogia al conteggio e al controllo dell’impiego dei sussidi federali.[^22]
 
 <sup>2</sup> L’apposito modulo va compilato distinguendo i dati dei singoli Stati membri dell’Unione europea, dell’Islanda, della Norvegia e del Regno Unito e dei singoli assicuratori.[^23]
 
@@ -169,32 +169,32 @@ v = u * r(a) / r(p)
 - u = aliquota minima di conversione secondo l’articolo 14 capoverso 2 della legge federale del 25 giugno 1982[^28] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 - r = rendita annua secondo l’età di pensionamento in base alla «Tabella per la conversione di prestazioni in capitale in rendite vitalizie» del febbraio 2016 dell’Amministrazione federale delle contribuzioni[^29]
 
-[^1]: Nuovo testo giusta il n. I 5 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
+[^1]: Nuovo testo giusta la cifra I n. 5 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
 [^2]: RS 832.10
-[^3]: Nuovo testo giusta il n. I 5 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
-[^4]: Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 6645).
-[^5]: Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 6645).
-[^6]: Nuovo testo giusta il n. I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 6645).
-[^7]: Introdotta dal n. I dell’O del 9 nov. 2005 (RU 2005 6645). Nuovo testo giusta il n. I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
+[^3]: Nuovo testo giusta la cifra I n. 5 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
+[^4]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 6645).
+[^5]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 6645).
+[^6]: Nuovo testo giusta la cifra I dell’O del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 6645).
+[^7]: Introdotta dalla cifra I dell’O del 9 nov. 2005 (RU 2005 6645). Nuovo testo giusta la cifra I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
 [^8]: RS 831.40
-[^9]: Nuovo testo giusta il n. I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
-[^10]: Nuovo testo giusta il n. I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
+[^9]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
+[^10]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
 [^11]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^12]: Nuovo testo giusta il n. I 5 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
-[^13]: Nuovo testo giusta il n. I 5 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
-[^14]: Nuovo testo giusta il n. I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
-[^15]: Nuovo testo giusta il n. I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
+[^12]: Nuovo testo giusta la cifra I n. 5 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
+[^13]: Nuovo testo giusta la cifra I n. 5 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
+[^14]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
+[^15]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
 [^16]: RS 832.102
-[^17]: Nuovo testo giusta il n. II 2 dell’O del 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3527).
-[^18]: Abrogato dal n. II 2 dell’O del 22 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 3527).
-[^19]: Nuovo testo giusta il n. I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
+[^17]: Nuovo testo giusta la cifra II n. 2 dell’O del 22 giu. 2011, in vigore dal 1° gen. 2012 (RU 2011 3527).
+[^18]: Abrogato dalla cifra II n. 2 dell’O del 22 giu. 2011, con effetto dal 1° gen. 2012 (RU 2011 3527).
+[^19]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3901).
 [^20]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 [^21]: RS 832.112.4
-[^22]: Nuovo testo giusta l’art. 9 cpv. 2 dell’O del 7 nov. 2007 concernente il sussidio della Confederazione per la riduzione dei premi nell’assicurazione malattie, in vigore dal 1° gen. 2008 (RU 2007 6071).
-[^23]: Nuovo testo giusta il n. I 5 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
-[^24]: Nuovo testo giusta il n. I 5 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
-[^25]: Abrogato dal n. IV 53 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^26]: RU 2005 6645. Abrogato dal n. I dell’O del 20 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 3901).
+[^22]: Nuovo testo giusta l’art. 26 n. 2 dell’O del 12 set. 2025 concernente i sussidi dei Cantoni e della Confederazione per la riduzione dei premi nell’assicurazione malattie, in vigore dal 1° gen. 2026 (RU 2025 581).
+[^23]: Nuovo testo giusta la cifra I n. 5 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
+[^24]: Nuovo testo giusta la cifra I n. 5 dell’O del 26 ott. 2022 sulla modifica di ordinanze in materia di assicurazione malattie in attuazione della Convenzione sul coordinamento della sicurezza sociale tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera, in vigore dal 1° gen. 2023 (RU 2022 658).
+[^25]: Abrogato dalla cifra IV n. 53 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^26]: RU 2005 6645. Abrogato dalla cifra I dell’O del 20 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 3901).
 [^27]: RS 831.10
 [^28]: RS 831.40
 [^29]: Il documento può essere consultato all’indirizzo www.ufsp.admin.ch/rif
