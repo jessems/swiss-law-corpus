@@ -4,8 +4,8 @@ sr: "412.101.221.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/782"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> octobre 2010 sur la formation professionnelle initiale de cordonnière/cordonnier avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/782/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2010-782-20240401-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/782/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-782-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<sup>[^1]</sup> <br>sur la formation professionnelle initiale <br>de cordonnière/cordonnier <br>avec certificat fédéral de capacité (CFC)[^2]*
 
-du 1<sup>er</sup> octobre 2010 (État le 1<sup>er</sup> avril 2024)
+du 1<sup>er</sup> octobre 2010 (État le 1<sup>er</sup> janvier 2026)
 
 | 36104 | Cordonnière CFC/Cordonnier CFC Schuhmacherin EFZ/Schuhmacher EFZ Calzolaia AFC/Calzolaio AFC |
 |---|---|
@@ -137,13 +137,13 @@ Le plan de formation:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^15].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^15] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^16].
 
-# Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise[^16]
+# Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise[^17]
 
-###### Art. 12 Exigences posées aux formateurs[^17]
+###### Art. 12 Exigences posées aux formateurs[^18]
 
-Les exigences posées aux formateurs sont remplies par:[^18]
+Les exigences posées aux formateurs sont remplies par:[^19]
 
 - a. les cordonniers CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les bottiers-orthopédistes CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
@@ -152,7 +152,7 @@ Les exigences posées aux formateurs sont remplies par:[^18]
 - e. les personnes de professions apparentées titulaires d’un CFC et justifiant des connaissances professionnelles requises propres aux cordonniers CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
 - f. les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure.
 
-###### Art. 13[^19] Nombre maximal de personnes en formation
+###### Art. 13[^20] Nombre maximal de personnes en formation
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -164,17 +164,17 @@ Les exigences posées aux formateurs sont remplies par:[^18]
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation, rapport de formation et dossiers des prestations[^20]
+# Section 7 Dossier de formation, rapport de formation et dossiers des prestations[^21]
 
-###### Art. 14 Dossier de formation[^21]
+###### Art. 14 Dossier de formation[^22]
 
 <sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
 
 <sup>2</sup> Une fois par semestre, le formateur contrôle et signe le dossier de formation. Il en discute avec la personne en formation au moins une fois par semestre.
 
-<sup>3</sup> …[^22]
+<sup>3</sup> …[^23]
 
-###### Art. 14a[^23] Rapport de formation
+###### Art. 14a[^24] Rapport de formation
 
 <sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
@@ -184,11 +184,11 @@ Les exigences posées aux formateurs sont remplies par:[^18]
 
 <sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 15 Dossier des prestations fournies à l’école professionnelle[^24]
+###### Art. 15 Dossier des prestations fournies à l’école professionnelle[^25]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
-###### Art. 16 Dossier des prestations fournies durant les cours interentreprises[^25]
+###### Art. 16 Dossier des prestations fournies durant les cours interentreprises[^26]
 
 <sup>1</sup> Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme de contrôles de compétence effectués conformément au plan de formation.
 
@@ -220,7 +220,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 16 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 3 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 60 minutes au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^26].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^27] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^28].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -288,15 +288,15 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 22, al. 1, la note d’expérience.
 
-# Section 10 Développement de la qualité et organisation[^27]
+# Section 10 Développement de la qualité et organisation[^29]
 
 ###### Art. 24
 
 <sup>1</sup>
 
-La Commission suisse pour le développement de la profession et la qualité de la formation dans les professions de la chaussure comprend:[^28]
+La Commission suisse pour le développement de la profession et la qualité de la formation dans les professions de la chaussure comprend:[^30]
 
-- a.[^29] quatre à cinq représentants de l’Association Pied & Chaussure;
+- a.[^31] quatre à cinq représentants de l’Association Pied & Chaussure;
 - b. deux représentants du corps des enseignants spécialisés;
 - c. au moins un représentant de la Confédération et au moins un représentant des cantons.
 
@@ -305,7 +305,7 @@ La Commission suisse pour le développement de la profession et la qualité de l
 La composition de la commission doit également:
 
 - a. tendre à une représentation paritaire des sexes;
-- b. garantir une représentation équitable des régions linguistiques.[^30]
+- b. garantir une représentation équitable des régions linguistiques.[^32]
 
 <sup>3</sup> La commission s’auto-constitue.
 
@@ -316,7 +316,7 @@ Elle est notamment chargée des tâches suivantes:
 - a. examiner la présente ordonnance et le plan de formation au moins tous les 5 ans en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
 - b. identifier les développements qui requièrent une modification de l’ordonnance et demander à l’organisation du monde du travail compétente de proposer au SEFRI les modifications voulues;
 - c. identifier les développements qui requièrent une adaptation du plan de formation et proposer à l’organisation du monde du travail compétente d’effectuer les adaptations voulues;
-- d. prendre position sur les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final.[^31]
+- d. prendre position sur les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final.[^33]
 
 # Section 11 Dispositions finales
 
@@ -326,8 +326,8 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 23 février 2001 concernant l’apprentissage et l’examen de fin d’apprentissage de cordonnier[^32];
-- b. le programme d’enseignement professionnel du 23 février 2001 pour les cordonniers[^33].
+- a. le règlement du 23 février 2001 concernant l’apprentissage et l’examen de fin d’apprentissage de cordonnier[^34];
+- b. le programme d’enseignement professionnel du 23 février 2001 pour les cordonniers[^35].
 
 <sup>2</sup> L’approbation du règlement du 23 février 2001 concernant les cours d’introduction pour les cordonniers est révoquée.
 
@@ -357,22 +357,24 @@ Sont abrogés:
 [^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
 [^13]: Abrogé par le ch. I de l’O du SEFRI du 14 août 2017, avec effet au 1er janv. 2018 (RO 2017 4837).
 [^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 sept. 2018, en vigueur depuis le 15 oct. 2018 (RO 2018 3323).
-[^15]: RS 412.101.241
-[^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 sept. 2018, en vigueur depuis le 15 oct. 2018 (RO 2018 3323).
-[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
+[^15]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^16]: RS 412.101.241
+[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 sept. 2018, en vigueur depuis le 15 oct. 2018 (RO 2018 3323).
 [^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
 [^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
 [^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
 [^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
-[^22]: Abrogé par le ch. I de l’O du SEFRI du 14 août 2017, avec effet au 1er janv. 2018 (RO 2017 4837).
-[^23]: Introduit par le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
-[^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
+[^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
+[^23]: Abrogé par le ch. I de l’O du SEFRI du 14 août 2017, avec effet au 1er janv. 2018 (RO 2017 4837).
+[^24]: Introduit par le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
 [^25]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
-[^26]: RS 412.101.241
-[^27]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
-[^28]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
+[^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
+[^27]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^28]: RS 412.101.241
 [^29]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
-[^30]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 sept. 2018, en vigueur depuis le 15 oct. 2018 (RO 2018 3323).
-[^31]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 sept. 2018, en vigueur depuis le 15 oct. 2018 (RO 2018 3323).
-[^32]: FF 2001 1530
-[^33]: FF 2001 1530
+[^30]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
+[^31]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 août 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 4837).
+[^32]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 sept. 2018, en vigueur depuis le 15 oct. 2018 (RO 2018 3323).
+[^33]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 14 sept. 2018, en vigueur depuis le 15 oct. 2018 (RO 2018 3323).
+[^34]: FF 2001 1530
+[^35]: FF 2001 1530
