@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/500"
 title: "Regolamento sull’organizzazione del 12 agosto 2021 della Scuola universitaria federale dello sport di Macolin"
 lang: "it"
-version: "2021-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/500/20211001/it/xml/fedlex-data-admin-ch-eli-cc-2021-500-20211001-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/500/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2021-500-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Regolamento sull’organizzazione<br>della Scuola universitaria federale dello sport di Macolin
 
-del 12 agosto 2021 (Stato 1° ottobre 2021)
+del 12 agosto 2021 (Stato 1° gennaio 2026)
 
 L’Ufficio federale dello sport (UFSPO),
 
@@ -20,9 +20,14 @@ visto l’articolo 43 capoverso 5 della legge del 21 marzo 1997[^1] <br>sull’o
 
 ordina:
 
-###### Art. 1 Oggetto
+###### Art. 1[^3] Oggetto
 
-Il presente regolamento disciplina l’organizzazione strutturale della Scuola universitaria federale dello sport di Macolin (SUFSM), la funzione e i compiti del direttore dell’UFSPO in seno alla SUFSM, del rettore e del comitato consultivo della SUFSM e precisa la partecipazione dei membri della scuola universitaria.
+Il presente regolamento disciplina:
+
+- a. l’organizzazione strutturale della Scuola universitaria federale dello sport di Macolin (SUFSM);
+- b. la funzione e i compiti del direttore dell’UFSPO in seno alla SUFSM, del rettore e del comitato consultivo della SUFSM;
+- c. il conferimento della nomina di professore SUFSM a membri della scuola universitaria;
+- d. la partecipazione dei membri della scuola universitaria.
 
 ###### Art. 2 Organi
 
@@ -68,7 +73,8 @@ Il rettore ha, in particolare, i seguenti compiti:
 
 - a. attuare l’orientamento strategico per il posizionamento della SUFSM nel panorama universitario;
 - b. rappresentare la SUFSM verso l’interno e verso l’esterno;
-- c. assicurare la qualità dell’insegnamento, della ricerca e dello sviluppo nonché delle prestazioni di servizio.
+- c. assicurare la qualità dell’insegnamento, della ricerca e dello sviluppo nonché delle prestazioni di servizio;
+- d.[^4] conferire la nomina di professore SUFSM a membri della scuola universitaria.
 
 ###### Art. 8 Nomina del rettore
 
@@ -110,6 +116,25 @@ Il comitato consultivo della SUFSM è composto da al massimo cinque membri che d
 
 <sup>3</sup> Non ricevono alcuna indennità i membri impiegati nell’Amministrazione federale.
 
+###### Art. 13a[^5] Professori SUFSM
+
+<sup>1</sup> Il rettore conferisce la nomina di professore SUFSM ai membri della scuola universitaria che ne fanno richiesta.
+
+<sup>2</sup>
+
+I candidati devono soddisfare i seguenti requisiti:
+
+- a. aver conseguito un dottorato; in casi eccezionali può essere sufficiente anche un master;
+- b. avere una qualifica in didattica universitaria;
+- c. essere stati attivi per diversi anni in un’organizzazione sportiva;
+- d. essere impiegati presso l’UFSPO a tempo indeterminato e con un grado di occupazione di almeno il 60 per cento;
+- e. insegnare presso la SUFSM per almeno il 20 per cento di un equivalente a tempo pieno in uno o più cicli di studio di formazione o di formazione continua;
+- f. dedicare una parte significativa del proprio tempo di lavoro presso la SUFSM alla ricerca e allo sviluppo applicati e seguire le nuove leve scientifiche;
+- g. contribuire alla reputazione accademica della SUFSM;
+- h. aver acquisito finanziamenti di terzi per la SUFSM e impegnarsi ad acquisirne altri.
+
+<sup>3</sup> Il titolo di professore SUFSM può essere utilizzato solo fintanto che i requisiti di cui al capoverso 2 sono soddisfatti.
+
 ###### Art. 14 Diritti di partecipazione dei membri della scuola universitaria
 
 <sup>1</sup> I membri della scuola universitaria o le loro associazioni vengono informati e sentiti in tempo utile sulle questioni che li riguardano.
@@ -140,3 +165,6 @@ Il presente regolamento entra in vigore il 1° ottobre 2021.
 
 [^1]: RS 172.010
 [^2]: RS 415.01
+[^3]: Nuovo testo giusta la cifra I dell’O dell’UFSPO del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 676).
+[^4]: Introdotta dalla cifra I dell’O dell’UFSPO del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 676).
+[^5]: Introdotto dalla cifra I dell’O dell’UFSPO del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 676).
