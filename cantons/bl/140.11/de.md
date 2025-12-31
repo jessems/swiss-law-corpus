@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2025-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/4118/show_as_json"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/4428/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaf
 
 (Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL)
 
-Vom 19.12.2017 (Stand 01.01.2025)
+Vom 19.12.2017 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -81,7 +81,7 @@ beschliesst:
 <sup>1</sup> Die Bau- und Umweltschutzdirektion gliedert sich in folgende Bereiche und Dienststellen: \*
 
 - a. \* Bereich Generalsekretariat, umfassend das Generalsekretariat;
-- b. \* Bereich Umweltschutz und Energie, umfassend das Amt für Umweltschutz und Energie sowie das Lufthygieneamt beider Basel;
+- b. \* Bereich Umwelt und Energie, umfassend das Amt für Umweltschutz und Energie;
 - c. \* Bereich Tiefbau, umfassend das Tiefbauamt;
 - d. \* Bereich Immobilien, umfassend das Hochbauamt;
 - e. \* Bereich Raumplanung, umfassend das Amt für Raumplanung;
@@ -189,6 +189,7 @@ GS 2017.086
 | 17.12.2024 | 01.01.2025 | § 11 Abs. 1, Bst. e. | geändert | GS 2024.074 |
 | 17.12.2024 | 01.01.2025 | § 1 Abs. 2, Bst. d. | geändert | GS 2024.076 |
 | 17.12.2024 | 01.01.2025 | § 10 | totalrevidiert | GS 2024.076 |
+| 27.01.2026 | 01.01.2026 | § 7 Abs. 1, Bst. b. | geändert | 2026.009 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -200,6 +201,7 @@ GS 2017.086
 | § 7 Abs. 1 | 22.02.2022 | 01.04.2022 | geändert | GS 2022.033 |
 | § 7 Abs. 1, Bst. a. | 22.02.2022 | 01.04.2022 | geändert | GS 2022.033 |
 | § 7 Abs. 1, Bst. b. | 22.02.2022 | 01.04.2022 | geändert | GS 2022.033 |
+| § 7 Abs. 1, Bst. b. | 27.01.2026 | 01.01.2026 | geändert | 2026.009 |
 | § 7 Abs. 1, Bst. c. | 22.02.2022 | 01.04.2022 | geändert | GS 2022.033 |
 | § 7 Abs. 1, Bst. d. | 22.02.2022 | 01.04.2022 | geändert | GS 2022.033 |
 | § 7 Abs. 1, Bst. e. | 22.02.2022 | 01.04.2022 | geändert | GS 2022.033 |
