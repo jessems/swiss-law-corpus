@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2019-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/211.1/versions/1239/show_as_json"
+version: "2026-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/211.1/versions/1582/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2298"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einführung des Schweizerischen Zivilgesetzbuches
 
 (EG zum ZGB)
 
-vom 27.04.1969 (Stand 01.01.2019)
+vom 27.04.1969 (Stand 01.01.2026)
 
 Die Landsgemeinde des Kantons Appenzell A.Rh.,
 
@@ -1315,6 +1315,12 @@ beschliesst:
 
 <sup>1</sup> Wenn jemand bei rechtmässiger Ausübung der Staatsgewalt aus Gründen der öffentlichen Wohlfahrt ohne eigenes Verschulden Schaden erlitten hat, so stehen ihm gegenüber dem Staate insoweit Ersatzansprüche zu, als sich solche aus einer entsprechenden Anwendung der Grundsätze des Gesetzes über die Zwangsabtretung[^62] ergeben.
 
+### (2.6.4) D. Normalarbeitsvertrag \*
+
+###### Art. 268a \* Normalarbeitsvertrag für Arbeitnehmende im Hausdienst
+
+<sup>1</sup> Der Regierungsrat erlässt einen Normalarbeitsvertrag für Arbeitnehmende im Hausdienst[^63].
+
 # (3.) III. Titel: Übergangsbestimmungen
 
 ## (3.1.) A. Eheliches Güterrecht
@@ -1335,7 +1341,7 @@ beschliesst:
 
 ###### Art. 272 2. Gleichstellung altrechtlicher Pfandarten \*
 
-<sup>1</sup> Die zur Zeit des lnkrafttretens des ZGB bestehenden liegenden Zedel und Handwechselzedel bleiben in Kraft und unterliegen mit Vorbehalt von Art. 273 den Bestimmungen des kantonalen Zedelgesetzes vom 30. April 1882[^63] (Art. 22 Schlusstitel ZGB).
+<sup>1</sup> Die zur Zeit des lnkrafttretens des ZGB bestehenden liegenden Zedel und Handwechselzedel bleiben in Kraft und unterliegen mit Vorbehalt von Art. 273 den Bestimmungen des kantonalen Zedelgesetzes vom 30. April 1882[^64] (Art. 22 Schlusstitel ZGB).
 
 <sup>2</sup> Durch freie Vereinbarung können die Beteiligten jederzeit die bestehenden Zedel sowie Gülten, die gestützt auf das Bundesrecht oder früheres kantonales Recht errichtet wurden, in Pfandarten des neuen Rechts umwandeln. \*
 
@@ -1349,7 +1355,7 @@ beschliesst:
 
 <sup>1</sup> Bis zur Einführung des Grundbuches kommen den Eintragungen und Streichungen in den bisherigen Handänderungs-, Servituten- und Pfandprotokollen auf den Gemeindekanzleien in Bezug auf Entstehung, Übertragung, Umänderung und Untergang der dinglichen Rechte Grundbuchwirkung zu (Art. 48 Schlusstitel ZGB).
 
-<sup>2</sup> Doch ist in jedem Grundbuchkreis, auch schon vor der Einführung des Grundbuches, das Tagebuch nach eidgenössischem Formular gemäss Art. 948 ZGB und den Vorschriften der Verordnung betreffend das Grundbuch[^64] zu führen.
+<sup>2</sup> Doch ist in jedem Grundbuchkreis, auch schon vor der Einführung des Grundbuches, das Tagebuch nach eidgenössischem Formular gemäss Art. 948 ZGB und den Vorschriften der Verordnung betreffend das Grundbuch[^65] zu führen.
 
 ###### Art. 275 2. Einführung des Grundbuches a) Vermessung
 
@@ -1361,7 +1367,7 @@ beschliesst:
 
 ###### Art. 279 e) Organisatorische Massnahmen und Aufsichtsbefugnisse
 
-<sup>1</sup> Die weiteren zur Einführung des Grundbuches notwendigen Weisungen werden im Rahmen der Vorschriften des Bundes vom Regierungsrat erlassen[^65]. \*
+<sup>1</sup> Die weiteren zur Einführung des Grundbuches notwendigen Weisungen werden im Rahmen der Vorschriften des Bundes vom Regierungsrat erlassen[^66]. \*
 
 <sup>2</sup> … \*
 
@@ -1387,22 +1393,22 @@ beschliesst:
 
 <sup>1</sup> Mit Inkrafttreten dieses Gesetzes sind die damit in Widerspruch stehenden Bestimmungen des kantonalen Rechts aufgehoben. Insbesondere sind aufgehoben:
 
-- 1. Gesetz vom 30. April 1911 betreffend die Einführung des schweizerischen Zivilgesetzbuches für den Kanton Appenzell A.Rh.[^66];
-- 2. Kantonale Einführungsverordnung zum Bundesgesetz über die Revision der Titel XXIV–XXXIV des Obligationenrechts, vom 18. Dezember 1936, für den Kanton Appenzell A.Rh.[^67];
-- 3. Gesetz vom 29. April 1906 betreffend die Berechtigung der Gemeinden zur Aufstellung von Baureglementen[^68];
-- 4. Verordnung vom 27. Dezember 1917 betreffend die Ausführung der Wasserrechtsgesetzgebung des Bundes im Kanton Appenzell A.Rh.[^69];
-- 5. Einführungsverordnung vom 15. Februar 1965 zum Bundesgesetz vom 19. Dezember 1963 über die Änderung des vierten Teils des Zivilgesetzbuches (Miteigentum und Stockwerkeigentum)[^70];
-- 6. Einführungsverordnung zum Bundesgesetz über Kartelle und ähnliche Organisationen vom 20. Dezember 1962[^71];
-- 7. Einführungsverordnung zum Bundesgesetz über den Abzahlungs- und den Vorauszahlungsvertrag vom 23. März 1962[^72];
-- 8. Art. 40 Abs. 1 des Gesetzes vom 27. April 1941 über die Einführung und Anwendung des Schweizerischen Strafgesetzbuches und über das kantonale Strafrecht für den Kanton Appenzell A.Rh.[^73];
-- 9. Art. 50k Abs. 3 des Gesetzes vom 27. April 1958 über die direkten Steuern für den Kanton Appenzell A.Rh.[^74];
-- 10. Art. 7 des Reglementes vom 22. März 1952 betreffend die Fürsorge Alkoholgefährdeter[^75].
+- 1. Gesetz vom 30. April 1911 betreffend die Einführung des schweizerischen Zivilgesetzbuches für den Kanton Appenzell A.Rh.[^67];
+- 2. Kantonale Einführungsverordnung zum Bundesgesetz über die Revision der Titel XXIV–XXXIV des Obligationenrechts, vom 18. Dezember 1936, für den Kanton Appenzell A.Rh.[^68];
+- 3. Gesetz vom 29. April 1906 betreffend die Berechtigung der Gemeinden zur Aufstellung von Baureglementen[^69];
+- 4. Verordnung vom 27. Dezember 1917 betreffend die Ausführung der Wasserrechtsgesetzgebung des Bundes im Kanton Appenzell A.Rh.[^70];
+- 5. Einführungsverordnung vom 15. Februar 1965 zum Bundesgesetz vom 19. Dezember 1963 über die Änderung des vierten Teils des Zivilgesetzbuches (Miteigentum und Stockwerkeigentum)[^71];
+- 6. Einführungsverordnung zum Bundesgesetz über Kartelle und ähnliche Organisationen vom 20. Dezember 1962[^72];
+- 7. Einführungsverordnung zum Bundesgesetz über den Abzahlungs- und den Vorauszahlungsvertrag vom 23. März 1962[^73];
+- 8. Art. 40 Abs. 1 des Gesetzes vom 27. April 1941 über die Einführung und Anwendung des Schweizerischen Strafgesetzbuches und über das kantonale Strafrecht für den Kanton Appenzell A.Rh.[^74];
+- 9. Art. 50k Abs. 3 des Gesetzes vom 27. April 1958 über die direkten Steuern für den Kanton Appenzell A.Rh.[^75];
+- 10. Art. 7 des Reglementes vom 22. März 1952 betreffend die Fürsorge Alkoholgefährdeter[^76].
 
 ## (3.6.) F. Schlussbestimmung
 
 ###### Art. 283
 
-<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde[^76] in Kraft.
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde[^77] in Kraft.
 
 Lf. Nr. / Abl. 1176
 
@@ -1767,6 +1773,8 @@ Lf. Nr. / Abl. 1176
 | 24.09.2018 | 01.01.2019 | Art. 62 | Titel geändert | 1366 / 2018, S. 1330 |
 | 24.09.2018 | 01.01.2019 | Art. 62 Abs. 1 | geändert | 1366 / 2018, S. 1330 |
 | 24.09.2018 | 01.01.2019 | Art. 62 Abs. 2<sup>bis</sup> | eingefügt | 1366 / 2018, S. 1330 |
+| 24.02.2025 | 01.01.2026 | Titel 2.6.4 | eingefügt | 1503 / 10.05.2024 |
+| 24.02.2025 | 01.01.2026 | Art. 268a | eingefügt | 1503 / 10.05.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2117,6 +2125,8 @@ Lf. Nr. / Abl. 1176
 | Art. 254 Abs. 1 | 20.03.2017 | 01.01.2018 | geändert | 1334 / 2017, S. 325 |
 | Art. 254a | 20.03.2017 | 01.01.2018 | eingefügt | 1334 / 2017, S. 325 |
 | Art. 261 Abs. 1 | 27.04.1997 | 27.04.1997 | geändert | 661 / 1996, S. 1011 |
+| Titel 2.6.4 | 24.02.2025 | 01.01.2026 | eingefügt | 1503 / 10.05.2024 |
+| Art. 268a | 24.02.2025 | 01.01.2026 | eingefügt | 1503 / 10.05.2024 |
 | Art. 271 | 12.09.2005 | 01.01.2006 | aufgehoben | 926 / 2005, S. 159, 835 |
 | Art. 272 | 12.09.2005 | 01.01.2006 | Titel geändert | 926 / 2005, S. 159, 835 |
 | Art. 272 Abs. 2 | 12.09.2005 | 01.01.2006 | geändert | 926 / 2005, S. 159, 835 |
@@ -2192,17 +2202,18 @@ Lf. Nr. / Abl. 1176
 [^60]: SR 220
 [^61]: Verantwortlichkeitsgesetz (VG; SR 170.32)
 [^62]: Enteignungsgesetz (bGS 711.1)
-[^63]: bGS 213.21
-[^64]: GBV (SR 211.432.1)
-[^65]: Vgl. insbesondere V über die Einführung des Grundbuches in den Gemeinden (bGS 213.311) sowie V über die Erstellung der Grundbuchtriangulation IV. Ordnung (bGS 231.321)
-[^66]: a/GS I/26
-[^67]: aGS I/33
-[^68]: aGS II/196
-[^69]: aGS II/208
-[^70]: aGS III/414
-[^71]: aGS III/399
-[^72]: aGS III/400
-[^73]: EG zum StGB (aGS I/38)
-[^74]: bGS 621.11
-[^75]: aGS II/138
-[^76]: 27. April 1969
+[^63]: Art. 359 Abs. 2 OR (SR 220)
+[^64]: bGS 213.21
+[^65]: GBV (SR 211.432.1)
+[^66]: Vgl. insbesondere V über die Einführung des Grundbuches in den Gemeinden (bGS 213.311) sowie V über die Erstellung der Grundbuchtriangulation IV. Ordnung (bGS 231.321)
+[^67]: a/GS I/26
+[^68]: aGS I/33
+[^69]: aGS II/196
+[^70]: aGS II/208
+[^71]: aGS III/414
+[^72]: aGS III/399
+[^73]: aGS III/400
+[^74]: EG zum StGB (aGS I/38)
+[^75]: bGS 621.11
+[^76]: aGS II/138
+[^77]: 27. April 1969
