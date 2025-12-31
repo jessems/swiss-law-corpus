@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.011"
 title: "Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung"
 lang: "de"
-version: "2024-06-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/640.011/versions/2363/show_as_json"
+version: "2026-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/640.011/versions/2415/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/741"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss zum Steuergesetz und zur Steuerverordnung \*
 
 (StKB Steuern)
 
-vom 05.12.2000 (Stand 01.06.2024)
+vom 05.12.2000 (Stand 01.01.2026)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -53,9 +53,9 @@ beschliesst:
 
 | Fahrleistung | Abzug pro km | min. Abzug | max. Abzug |
 |---|---|---|---|
-| bis 7'500 km | Fr. 0.70 |  | Fr. 5‘250 |
-| bis 12'500 km | Fr. 0.62 | Fr. 5‘250 | Fr. 7‘750 |
-| bis 17'500 km | Fr. 0.56 | Fr. 7‘750 | Fr. 9‘800 |
+| bis 7'500 km | Fr. 0.75 \* |  | Fr. 5'625 \* |
+| bis 12'500 km | Fr. 0.65 \* | Fr. 5‘625 \* | Fr. 8'125 \* |
+| bis 17'500 km | Fr. 0.56 | Fr. 8'125 \* | Fr. 9‘800 |
 | bis 22'500 km | Fr. 0.50 | Fr. 9‘800 | Fr. 11‘250 |
 | bis 27'500 km | Fr. 0.45 | Fr. 11‘250 | Fr. 12‘375 |
 | bis 32'500 km | Fr. 0.41 | Fr. 12‘375 | Fr. 13‘325 |
@@ -560,6 +560,12 @@ cGS -
 | 23.01.2024 | 01.01.2024 | Art. 21<sup>quinquies</sup> Abs. 2 | geändert | 2024-1 |
 | 23.01.2024 | 01.01.2024 | Art. 21<sup>sexies</sup> Abs. 1 | geändert | 2024-1 |
 | 23.01.2024 | 01.01.2024 | Art. 21<sup>sexies</sup> Abs. 2 | geändert | 2024-1 |
+| 16.12.2025 | 01.01.2026 | Art. 3 Abs. 3, Tabelle, "bis 7'500 km" / "Abzug pro km" | geändert | 2025-41 |
+| 16.12.2025 | 01.01.2026 | Art. 3 Abs. 3, Tabelle, "bis 7'500 km" / "max. Abzug" | geändert | 2025-41 |
+| 16.12.2025 | 01.01.2026 | Art. 3 Abs. 3, Tabelle, "bis 12'500 km" / "Abzug pro km" | geändert | 2025-41 |
+| 16.12.2025 | 01.01.2026 | Art. 3 Abs. 3, Tabelle, "bis 12'500 km" / "min. Abzug" | geändert | 2025-41 |
+| 16.12.2025 | 01.01.2026 | Art. 3 Abs. 3, Tabelle, "bis 12'500 km" / "max. Abzug" | geändert | 2025-41 |
+| 16.12.2025 | 01.01.2026 | Art. 3 Abs. 3, Tabelle, "bis 17'500 km" / "min. Abzug" | geändert | 2025-41 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -577,6 +583,12 @@ cGS -
 | Art. 2 | 21.11.2017 | 01.01.2017 | geändert | - |
 | Art. 2 Abs. 3 | 17.11.2020 | 01.01.2021 | geändert | 2020-56 |
 | Art. 3 Abs. 3 | 28.06.2016 | 01.01.2016 | geändert | - |
+| Art. 3 Abs. 3, Tabelle, "bis 7'500 km" / "Abzug pro km" | 16.12.2025 | 01.01.2026 | geändert | 2025-41 |
+| Art. 3 Abs. 3, Tabelle, "bis 7'500 km" / "max. Abzug" | 16.12.2025 | 01.01.2026 | geändert | 2025-41 |
+| Art. 3 Abs. 3, Tabelle, "bis 12'500 km" / "Abzug pro km" | 16.12.2025 | 01.01.2026 | geändert | 2025-41 |
+| Art. 3 Abs. 3, Tabelle, "bis 12'500 km" / "min. Abzug" | 16.12.2025 | 01.01.2026 | geändert | 2025-41 |
+| Art. 3 Abs. 3, Tabelle, "bis 12'500 km" / "max. Abzug" | 16.12.2025 | 01.01.2026 | geändert | 2025-41 |
+| Art. 3 Abs. 3, Tabelle, "bis 17'500 km" / "min. Abzug" | 16.12.2025 | 01.01.2026 | geändert | 2025-41 |
 | Art. 3 Abs. 4 | 28.06.2016 | 01.01.2016 | geändert | - |
 | Art. 3 Abs. 5 | 28.06.2016 | 01.01.2016 | eingefügt | - |
 | Art. 3 Abs. 6 | 28.06.2016 | 01.01.2016 | eingefügt | - |
