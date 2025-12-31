@@ -1,897 +1,404 @@
 ---
 jurisdiction: "JU"
 number: "451.11"
-title: "Ordonnance sur la protection de la nature"
+title: "Ordonnance sur la protection de la nature et du paysage"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/46193/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258300/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8646"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-451.11
+Ordonnance sur la protection de la nature et du paysage (OPNP)
 
-Ordonnance
-sur la protection de la nature
-du 6 décembre 1978
+du 21 octobre 2025
 
-L’Assemblée constituante de la République et Canton du Jura,
-vu les articles 18 à 24 de la loi fédérale du 1er juillet 1966 sur la
-protection de la nature et du paysage (LPN)1),
-vu les articles 23 à 27 de l’ordonnance d’exécution 2) du 27 décembre
-1966 de la loi fédérale sur la protection de la nature et du paysage,
-vu l’article 3 des dispositions finales et transitoires de la Constitution
-cantonale3),
-vu l’article 45 de la Constitution cantonale3),
-vu l’article 81 de la loi d’introduction du Code civil suisse du 9 novembre
-19784),
-vu les articles 46, 47, 49 et 50 de la loi du 26 octobre 1978 sur la chasse
-et la protection du gibier et des oiseaux5),
-vu l’article 5 de la loi du 9 novembre 1978 6) sur l’introduction du Code
-pénal suisse,
+Le Gouvernement de la République et Canton du Jura,
+
+vu les articles 6, alinéa 4, 26, alinéa 1, 27, 31, alinéas 1 et 3, 34, alinéa 1, 39, alinéa 4, 54, alinéa 2, 63, 67, alinéa 2, et 72 de la loi du 16 juin 2010 sur la protection de la nature et du paysage (LPNP)[^1],
+
 arrête :
 
-SECTION 1 : Domaine de protection
-Notions et
-principes
-
-Article premier
-concernant :
-
-1 L’Etat prend des mesures particulières de protection
-
-a) les réserves naturelles;
-b) les monuments naturels;
-c) les espèces végétales;
-d) les espèces animales.
-2 Les réserves naturelles sont des paysages ou parties de paysages qui,
-
-en raison de leur valeur naturelle ou en tant qu’espace vital pour les
-animaux et les plantes ou pour des raisons biologiques, méritent d’être
-conservées.
-
-1
-
-451.11
-
-3 Sont considérés comme monuments naturels des objets botaniques ou
-
-géologiques, pour autant qu’ils ne soient pas protégés dans le cadre
-d’une réserve naturelle.
-4
-
-Sont entre autres réputés objets botaniques les arbres isolés, les
-groupes d’arbres, les allées, les haies, les bosquets; on désigne par
-bosquet un groupe d’arbres non réputé forêt au sens de la législation
-forestière.
-5 Sont entre autres réputés objets géologiques : les blocs erratiques, les
-
-moraines, les polis glaciers, les marmites glaciaires, les affleurements
-remarquables, les lieux de découverte peu communs de minéraux et de
-fossiles, les cavernes, les sources d’un intérêt scientifique particulier.
-SECTION 2 : Réserves naturelles et monuments naturels
-Liste cantonale
-des réserves
-naturelles et
-monuments
-naturels
-
-Art. 2 Les réserves naturelles et les monuments naturels protégés sont
-portés sur une liste cantonale, tenue à jour par le Département de
-I’Environnement et de I’Equipement (dénommé ci-après :
-“Département”). Elle comprend les séries suivantes :
-N I Les réserves créées par arrêté du Gouvernement
-N II Les réserves créées par décision du Département
-B I Les objets botaniques mis sous protection par arrêté
-Gouvernement
-B II Les objets botaniques mis sous protection par décision
-Département
-G I Les objets géologiques mis sous protection par arrêté
-Gouvernement
-G II Les objets géologiques mis sous protection par décision
-Département.
-
-Autorité
-compétente
-
-du
-du
-du
-du
-
-Art. 3 1 Les mesures nécessaires pour la protection des réserves
-naturelles et des monuments naturels sont édictées par un arrêté du
-Gouvernement ou une décision du Département.
-2 Le Gouvernement est compétent :
-
-a) lorsque les propriétaires concernés n’ont pas donné leur accord;
-b) lorsque les dépenses nécessaires dépassent la compétence
-financière du Département;
-c) lorsque l’importance du cas ou des circonstances particulières le
-justifient.
-
-2
-
-451.11
-
-3
-
-Les autres mises sous protection sont de la compétence du
-Département.
-Propositions
-
-Art. 4 1 La mise sous protection est ordonnée d’office ou sur proposition.
-2 Ont
-
-le droit de faire des propositions : les commues et les organes
-d’aménagement régionaux en ce qui concerne leur région, ainsi que les
-organisations privées s’occupant de la protection de la nature.
-3 Les propositions seront soumises au Département.
-4 Toute personne peut faire part de ses désirs et propositions à l’Office
-
-des eaux et de la protection de la nature, qui tient à jour un répertoire
-des régions et objets dignes d’être conservés.
-Procédure
-ordinaire
-
-Art. 5 1 Les dispositions seront prises de telle sorte que les droits des
-propriétaires et de tierces personnes éventuelles ne soient pas restreints
-plus qu’il n’est nécessaire.
-Avant d’édicter l’arrêté concernant les mesures de protection, on
-entendra les intéressés, pour autant que la procédure prévue à l’article 6,
-alinéa 1, ou à l’article 7, alinéa 1 ne soit pas appliquée.
-2
-
-Procédure
-extraordinaire
-(protection
-provisoire)
-
-Art. 6 1 Lorsque les circonstances ne permettent pas d’entendre toutes
-les personnes concernées, le Gouvernement peut prendre des mesures
-de protection provisoires. On entendra au préalable les conseils
-communaux des communes sur le territoire desquelles se trouve la
-réserve naturelle ou le monument naturel.
-2 L’arrêté provisoire concernant la protection sera publié et déposé avec
-
-les plans s’y rapportant aux secrétariats communaux de la région
-concernée. Tous les intéressés ont le droit de donner leur avis dans un
-délai de trois mois et, le cas échéant, de faire opposition.
-3
-
-Après examen des demandes et audition des opposants, le
-Gouvernement édicte l’arrêté définitif.
-Protection
-immédiate
-
-Art. 7 1 Lorsqu’une région ou un monument naturel méritant d’être
-conservé est directement menacé, le Département peut décider sa mise
-sous protection immédiate et prendre des mesures provisoires. De telles
-décisions seront communiquées aux intéressés.
-
-3
-
-451.11
-
-2 Le Département soumettra à la ratification du Gouvernement, dans un
-
-délai de trente jours, ses décisions de mise sous protection immédiate.
-3 Pour la suite des opérations, on agira suivant la procédure ordinaire.
-
-Celle-ci prendra fin dans un délai d’une année, sinon la mise sous
-protection immédiate devient caduque. Le Gouvernement peut prolonger
-ce délai.
-Indemnités
-
-1 D’éventuelles prétentions à indemnités de la part des
-Art. 8
-propriétaires fonciers seront réglées par accord réciproque. En cas de
-litige, on appliquera les prescriptions légales concernant l’expropriation.
-2
-
-Lorsque la mise sous protection intéresse plus particulièrement une
-commune, une corporation ou une tierce personne, celles-ci se
-répartiront les frais équitablement.
-Expropriation
-
-Art. 9 En cas de nécessité, une réserve naturelle ou un monument
-naturel peuvent être acquis par voie d’expropriation ou grevés de
-servitudes, conformément aux dispositions légales.
-
-Publication
-
-Art. 10 1 Conformément à l’article 5, les arrêtés du Gouvernement et les
-décisions du Département seront communiqués aux intéressés et publiés
-dans le Journal officiel ainsi que dans la Feuille d’Avis.
-2
-
-Les arrêtés de protection provisoire seront publiés conformément à
-I’article 6; les arrêtés définitifs seront publiés et insérés dans le Recueil
-officiel et dans le Recueil systématique.
-Mention au
-registre foncier
-
-Art. 11 Les restrictions imposées à une parcelle à la suite des mesures
-de protection par un arrêté du Gouvernement ou une décision du
-Département selon l’article 5 seront mentionnées dans le registre foncier.
-
-Levée de la mise
-sous protection
-
-Art. 12 1 Lorsque les raisons pour lesquelles une région ou un
-monument naturel a été mis sous protection n’existent plus, l’autorité qui
-a prononcé la mise sous protection peut lever celle-ci et ordonner sa
-radiation de la liste cantonale.
-2 La levée intervient d’office ou sur proposition.
-3
-
-Par la levée, les restrictions apportées à la propriété tombent; la
-mention au registre foncier sera radiée.
-
-4
-
-451.11
-
-SECTION 3 : Protection générale de la faune et de la flore du pays
-Conservation
-des espaces
-vitaux
-
-Art. 13 1 Pour prévenir la disparition d’animaux et de plantes protégés, il
-faut conserver autant que possible les biotopes tels que mares,
-marécages, marais, haies et bosquets qui servent de sources
-d’alimentation et offrent des endroits pour la nidification et la couvaison.
-2 Pour autant que ces espaces vitaux ne soient pas protégés dans le
-
-cadre d’une réserve naturelle selon l’article premier, I’Etat et les
-communes veillent à leur conservation sur terrain public.
-3 On encouragera la restauration ou l’établissement de nouveaux étangs,
-
-haies et bosquets, ainsi que la création d’îles.
-Art. 13bis14) 1 Sur les surfaces herbagères permanentes, les opérations
-de girobroyage ainsi que toutes les opérations similaires ayant pour effet
-le broyage et le mélange des éléments constitutifs du sol, soit la terre, la
-matière végétale et la matière minérale, sont interdites à l'intérieur des
-périmètres suivants :
-a) les pâturages boisés;
-b) les pâturages situés en zone d'estivage;
-c) les biotopes dignes de protection;
-d) les objets de l'Inventaire fédéral des paysages, sites et monuments
-naturels (IFP);
-e) les sites marécageux d'importance nationale;
-f) l'ensemble des périmètres de protection de la nature et des
-périmètres de protection du paysage inscrits dans les plans
-d'aménagement local.
-2 Lorsque les conditions de l'exploitation agricole du sol le justifient et
-
-pour autant qu'aucun intérêt public prépondérant lié à la protection de la
-nature et du paysage ne s'y oppose, l'Office des eaux et de la protection
-de la nature, en zone agricole, et l'Office des forêts, en zone forestière et
-avec l'accord de l'Office des eaux et de la protection de la nature,
-peuvent délivrer des autorisations exceptionnelles. Ils requièrent l'avis du
-Service de l'économie rurale.
-Végétation des
-rives, roselières
-
-Art. 14 1 La végétation des eaux publiques ne doit pas être essartée ni
-recouverte ou anéantie d’une autre manière.
-
-5
-
-451.11
-
-2
-
-Le Département peut autoriser la suppression de la végétation des
-rives, lorsque l’intérêt public l’exige. La décision peut faire l’objet d’un
-recours à la Cour administrative. Le jugement de la Cour administrative
-peut être attaqué devant le Tribunal fédéral7).
-3 Les roselières sur terrains appartenant à I’Etat sont à conserver; en cas
-
-d’impossibilité par suite d’une autorisation selon l’alinéa 2, on s’efforcera
-d’en créer de nouvelles.
-4 Si cela est nécessaire dans l’intérêt de leur conservation ou à des fins
-
-agricoles ou industrielles, le Département peut autoriser le faucardage
-des roseaux. De telles autorisations seront limitées quant au lieu, à
-l’époque et à la quantité, en ayant particulièrement égard à la faune
-habitant la roselière.
-Incendie du
-couvert végétal
-
-Art. 15 1 Il est interdit de mettre le feu à la végétation, notamment aux
-talus des voies de chemin de fer, des routes et autres.
-2
-
-Dans des cas extraordinaires, le Département peut autoriser des
-exceptions restreintes.
-Emploi de
-substances
-toxiques
-
-Art. 16 1 Dans les réserves naturelles, l’emploi de substances toxiques
-mettant en danger la faune et la flore qui y sont protégées est interdit.
-2 D’autre part, sont applicables les prescriptions régissant la lutte contre
-
-la vermine et l’emploi de substances toxiques.
-Récolte de
-plantes et
-capture
-d'animaux
-
-Art. 17 1 Une autorisation du Département est nécessaire pour récolter
-des plantes sauvages (y compris fruits, champignons, mousses et
-lichens) et capturer à des fins lucratives des animaux vivant en liberté.
-2 La présente disposition ne concerne pas les produits de l’agriculture et
-
-de la sylviculture, ni la cueillette en quantité usuelle de champignons, de
-baies et de plantes utilisées en herboristerie, sauf s’il s’agit de plantes
-protégées.
-Récolte de
-champignons
-
-3 Outre la cueillette de champignons par des groupes organisés, il est
-
-également interdit de récolter plus de 2 kg (quantité usuelle maximale)
-de champignons par personne et par jour.
-4 Si elle est autorisée, la récolte doit être effectuée soigneusement; tout
-
-arrachage et déracinement est interdit ainsi que l’emploi de moyens
-techniques auxiliaires tels que “peignes” ou autres objets similaires.
-
-6
-
-451.11
-
-Acclimatation
-d'espèces
-animales et
-végétales
-étrangères
-
-Art. 18 1 Une autorisation du Conseil fédéral est nécessaire pour
-acclimater des espèces animales et végétales étrangères. La présente
-disposition ne concerne pas les enclos, les jardins et les parcs, ni les
-établissements agricoles et sylvicoles.
-2
-
-Les demandes pour de telles autorisations seront présentées au
-Département qui les transmettra au Département fédéral de l’intérieur.
-SECTION 4 : Protection de la flore du pays
-Plantes
-totalement
-protégées8)
-
-Art. 19 Les plantes suivantes sont totalement protégées dans tout le
-Canton; il est interdit :
-a) de cueillir, de déraciner, d’arracher ou d’endommager ces plantes,
-totalement ou partiellement;
-b) d’emporter, d’envoyer, d’offrir, de mettre en vente ou d’acheter ces
-plantes ou des parties de celles-ci;
-c) de porter atteinte aux milieux où se développent ces plantes (par
-exemple par des modifications de terrain ou l’apport de substances
-dangereuses pour l’environnement).9)
-1.
-2.
-
-Phyllitis scolopendrium*
-Polystichum setiferum*
-
-3.
-4.
-5.
-6.
-
-Polystichum braunii*
-Lilium martagon*
-Fritillaria meleagris
-Tulipa silvestris*
-
-7.
-
-Orchidaceae, toutes les
-Orchidées, (Orchis, Sabot de Vénus,
-espèces*
-Ophrys, etc.)
-Dianthus gratianopolitanus* Oeillet de Grenoble, Oeillet bleuâtre
-Nymphaea alba*
-Nymphéa, Nénuphar blanc
-Nuphar Iutea*
-Nénuphar jaune, Nuphar jaune
-Delphinium elatum*
-Dauphinelle élevée, Pied d'alouette
-Drosera, toutes les espèces Rossolis (toutes les espèces)
-Daphne alpina*
-Daphné des Alpes
-Daphne cneorum*
-Daphné camélé
-Daphne laureola
-Daphné lauréolé, Laurier des bois
-Cyclamen purpurascens
-Cyclamen d'Europe
-Lithospermum
-Grémil rouge-bleu, Grémil pourprepurpureocoeruleum
-violet
-Dianthus silvester
-Œillet sauvage, Œillet des bois
-Saxifraga, toutes les
-Saxifrages, toutes les espèces
-espèces
-Sempervivum tectorum
-Joubarde des toits
-Daphne mezereum
-Daphné Mézéréon, Bois gentil
-
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-21.
-
-Langue de cerf, Scolopendre
-Polystic à dents sétacées, Polystic
-sétifère
-Polystic de Braun
-Lis martagon
-Fritillaire pintade, Damier
-Tulipe sauvage
-
-7
-
-451.11
-22.
-Primula farinosa
-23.
-Genziana clusii
-bis
-23
-Narcissus radiiflorus et
-peoticus
-Plantes
-partiellement
-protégées8)
-
-Art. 20 II est interdit de déraciner, d’arracher ou d’endommager les
-plantes ci-après; il est permis d’en cueillir soigneusement au maximum
-cinq exemplaires ou rameaux, pour autant qu’à l’endroit de la cueillette la
-continuité de l’espèce ne s’en trouve pas menacée.
-24.
-25.
-26.
-
-32.
-33.
-34.
-35.
-36.
-37.
-
-Typha, toutes les espèces
-Butomus umbellatus
-Eriophorum, toutes les
-espèces
-Anthericum liliago et
-ramosum
-Scilla bifolia
-Convallaria maialis
-Galanthus nivalis (à l’état
-sauvage)
-Leucoium vernum (à l’état
-sauvage)
-Iris pseudacorus
-Salix (en fleurs)
-Dianthus carthusianorum
-Dianthus superbus
-Aquilegia vulgaris
-Hepatica nobilis
-
-38.
-
-Ilex aquifolium
-
-39.
-
-Evonymus europaeus
-
-40.
-41.
-42.
-43.
-
-Primula auricula
-Swertia perennis
-Menyanthes trifoliata
-Centaurium umbellatum
-
-44.
-
-Gentiana, toutes les
-espèces
-Carlina acaulis
-
-27.
-28.
-29.
-30.
-31.
-
-45.
-Autres plantes
-
-Primevère farineuse
-Genziane de Clusius
-Narcisse à fleurs rayonnantes,
-Narcisse des poètes
-
-Massettes, toutes les espèces
-Butome en ombelle, Jonc fleuri
-Linaigrettes, toutes les espèces
-Anthéric à fleurs de lis et Anthéric
-rameux
-Scille à deux feuilles
-Muguet de mai
-Galanthe des neiges, Perce-neige
-Nivéole du printemps
-Iris faux-acore
-Saule (chatons)
-Œillet des Chartreux
-Oeillet superbe
-Ancolie vulgaire
-Hépatique à trois lobes, Anémone
-hépatique
-Houx
-Fusain d'Europe, Bois carré, Bonnet
-de prêtre
-Primevère Auricule
-Swertie vivage
-Ményanthe trifolié, Trèfle d'eau
-Petite centaurée ombellée, Herbe aux
-mille écus
-toutes les espèces de gentianes
-Carline acaule
-
-Art. 21 1 Il est interdit de cueillir en grande quantité toutes les autres
-espèces de plantes, en particulier les espèces suivantes :
-2 La cueillette est limitée pour chaque personne à la quantité qu’on peut
-
-tenir dans une main sans moyens auxiliaires.
-
-8
-
-451.11
-
-3 D’une manière générale, il est interdit de déraciner ou d’arracher des
-
-plantes alpines, des plantes de marécages et des plantes aquatiques.
-46.
-47.
-48.
-49.
-
-Plantes cultivées
-et importées
-
-10)
-
-Narcissus pseudonarcissus
-Primula sp.
-Trollius europaeus
-
-Narcisse faux-narcisse, Jonquille
-les espèces du genre primevère
-Trolle d’Europe, Boule d’or, Bouton
-d’or
-
-Art. 22 1 La présente ordonnance ne s’applique pas aux espèces dont il
-est prouvé qu’elles proviennent de cultures ou de régions extérieures au
-Canton.
-2 Les dispositions fédérales de protection demeurent réservées.
-
-Zones de
-protection
-végétale
-particulière
-
-Art. 23 En plus des réserves naturelles, le Gouvernement ou le
-Département peuvent, pour des zones nettement délimitées, prononcer
-une interdiction générale de cueillir, de déraciner, d’arracher ou
-d’endommager toutes les plantes ou des espèces particulières.
-
-Mesures
-d'exception
-
-Art. 24 1 Le Département peut, sur requête écrite, autoriser des
-exceptions particulières concernant la récolte ou le déracinement de
-plantes protégées à des fins scientifiques ou industrielles.
-2 De telles autorisations sont à restreindre quant au lieu, à l’époque et à
-
-la quantité, et elles ne peuvent être accordées que si la continuité de
-l’espèce dans la région concernée est assurée.
-3
-
-Le corps enseignant des écoles publiques et privées, ainsi que les
-étudiants en biologie sont autorisés à emporter, à des fins pédagogiques
-et d’études, quelques exemplaires de plantes protégées, sous réserve
-toutefois de l’alinéa 2.
-SECTION 5 : Protection de la faune du pays
-Animaux
-protégés
-
-Art. 25 1 Les espèces suivantes sont protégées par la législation
-fédérale :
- le bouquetin;
- les faons du cerf, du chevreuil et du chamois, les marcassins (aussi
-longtemps qu’ils sont allaités) et les mères qui les accompagnent;
- les marmottes de l’année;
-
-9
-
-451.11
- l’ours, le lynx, le chat sauvage, la loutre, le castor et le hérisson; toutes
-les espèces d’oiseaux qu’on rencontre en Suisse à l’état sauvage et
-dont la chasse n’est pas permise11);
- toutes les chauves-souris;
- tous les reptiles (serpents, lézards, orvets, cistude d’Europe);
- tous les batraciens (grenouilles, crapauds, salamandres, tritons);
- le groupe des fourmis rousses.
-2 Sont protégés en plus dans le canton du Jura 12) :
-
- le cerf;
- le grand tétras (coq de bruyère);
- en outre certains animaux sont protégés dans tout le Canton ou dans
-des régions déterminées par l’ordonnance annuelle sur la chasse.
-3 L’escargot des vignes ou escargot de Bourgogne (Helix pomatia) est
-
-protégé et ne doit pas être ramassé.
-Dispositions de
-protection
-
-Art. 26 Les animaux énumérés à l’article 25, alinéas 1 et 2, jouissent
-d’une protection totale. Sauf autorisation selon l’article 28, il est interdit :
-a) de tuer ou de capturer ces animaux;
-b) d’emporter ou d’endommager leurs oeufs, larves, pupes, nids ou lieux
-d’incubation;
-c) d’emporter, d’expédier, de mettre en vente, d’acquérir ou de prendre
-en garde ces animaux ainsi que leurs oeufs, larves ou pupes.
-
-Animaux
-d'élevage ou
-importés
-
-Art. 27 1 Les présentes dispositions de protection ne s’appliquent pas
-aux animaux ou aux oeufs, larves et pupes, dont il est prouvé qu’ils
-proviennent d’élevages ou de régions extérieures au Canton.
-2 Les dispositions de protection fédérales demeurent réservées.
-
-Mesures
-d'exception
-
-Art. 28 1 Le Département peut autoriser exceptionnellement, pour
-certaines régions, la capture, la garde en élevage, la mise à mort,
-l’empaillage ou la préparation d’animaux à des fins scientifiques,
-pédagogiques ou thérapeutiques.
-2
-
-Le corps enseignant des écoles publiques et privées, ainsi que les
-étudiants en biologie sont autorisés, sans permission spéciale, sous
-réserve toutefois de l’alinéa 3 :
-a) à capturer et tenir passagèrement en captivité un nombre limité de
-batraciens et de reptiles;
-b) à prélever une faible quantité de frai de batraciens.
-
-10
-
-451.11
-
-La dispense du permis prévue à l’alinéa 2 n’est valable qu’aux
-conditions suivantes :
-3
-
-a) on veillera à ce que, par la capture ou le prélèvement, le peuplement
-de l’endroit en question ne soit pas menacé;
-b) la garde en captivité doit être faite de manière convenable;
-c) les animaux devront être relâchés aux lieux de leur capture.
-SECTION 6 : Dispositions diverses
-Encouragement
-à la protection de
-la nature
-
-Art. 29 1 Le Département prend des mesures utiles pour l’application de
-la présente ordonnance et l’encouragement de la protection de la nature.
-D’entente avec les autres départements intéressés et en vertu des
-actes législatifs et des prescriptions sur la coordination, il encourage en
-particulier :
-2
-
-a) la recherche fondamentale du point de vue biologique;
-b) l’éducation à la protection de la nature dans les écoles de tous les de
-grés par un enseignement conduisant à une connaissance
-approfondie de la nature menacée et tendant à éveiller chez chacun
-la conscience de ses responsabilités;
-c) l’installation de mares à batraciens à proximité des écoles et la
-création de réserves scolaires;
-d) la prise en considération de la protection de la nature lors de
-l’établisse ment de projets ou lors de la construction d’immeubles,
-d’installations diverses ou d’usines;
-e) l’éducation du public.
-Surveillance et
-devoirs
-
-Art. 30 1 Le Département, agissant par l’intermédiaire de l’Office des
-eaux et de la protection de la nature, règle la surveillance des réserves et
-monuments naturels ainsi que les devoirs s’y rapportant; il veille à leur
-signalisation.
-2
-
-II veille, en collaboration avec les organes de police cantonaux et
-locaux, à ce que les prescriptions de la présente ordonnance soient
-observées.
-3
-
-Pour coopérer à la surveillance, le Département nomme des
-surveillants volontaires de la protection de la nature dont la compétence
-est fixée dans un cahier des charges.
-Infractions
-
-Art. 31 1 Les contrevenants à la présente ordonnance et aux mesures
-de protection prises en vertu de cette dernière seront punis d’amendes
-ou d’arrêts.
-
-11
-
-451.11
-
-2 Les plantes et animaux illicitement soustraits, capturés, acquis ou mis
-
-en vente peuvent être séquestrés par les organes de surveillance.
-3
-
-En outre, le Gouvernement peut ordonner que les modifications
-illicitement apportées aux réserves ou monuments naturels soient
-supprimées aux frais du contrevenant afin de rétablir l’état primitif.
-Entrée en
-vigueur
-
-Art. 32 Le Gouvernement fixe la date de l’entrée en vigueur 13) de la
-présente ordonnance.
-Delémont, le 6 décembre 1978
-
-AU NOM DE L’ASSEMBLEE CONSTITUANTE
-DE LA REPUBLIQUE ET CANTON DU JURA
-Le président : François Lachat
-Le secrétaire général : Joseph Boinay
-
-1)
-
-RS 451
-Actuellement : Ordonnance fédérale du 16 janvier 1991 sur la protection de la nature
-et du paysage (OPN) (RS 451.1)
-3) RSJU 101
-4) RSJU 211.1
-5) RSJU 922.11
-6) RSJU 311
-7) Art. 22, al. 2, LPN et art. 97 et 98 de la loi fédérale d'organisation judiciaire du 16
-décembre 1943 (RS 173.110)
-8) Voir en annexe le répertoire alphabétique
-9) Introduite par le ch. I de l'ordonnance du 18 mars 1997
-10) Abrogé par le ch. I de l'ordonnance du 18 mars 1997
-11) Les oiseaux dont la chasse est permise sont : le petit tétras (tétras lyre), le tétras
-hybride, le lagopède, la bartavelle, la perdrix grise, la caisse, le faisan, le pigeon
-ramier, le pigeon colombin et la tourterelle turque, le moineau domestique et le
-moineau friquet; les oies sauvages, les canards sauvages (à l'exclusion de la
-cannette rousse), les harles, la bécasse des bois, la bécassine double, la bécassine
-sourde, la bécassine des marais, toutes les espèces de plongeons et de grèbes, la
-foulque macroule, le grand cormoran; le grand corbeau, la corneille noire, le corbeau
-freux, la corneille mantelée, la pie, le geai des chênes
-12) Ordonnance du 6 décembre 1978 portant exécution de la loi du 26 octobre 1978 sur
-la chasse et la protection du gibier et des oiseaux (RSJU 922.111)
-13) 1er janvier 1979
-14) Introduit par le ch. l de l'ordonnance du 10 mai 2005, en vigueur depuis le 1 er juillet
-2005
-15) Nouvelle teneur selon le ch. l de l'ordonnance du 18 mars 1997
-* Plantes totalement protégées en vertu de l'article 23 de l'ordonnance d'exécution du
-27 décembre 1966 de la loi fédérale sur la protection de la nature
-2)
-
-12
-
-451.11
-
-Annexe
-Répertoire alphabétique des noms des plantes
-Ancolie vulgaire 36
-Anémone hépatique 37
-Anthéric à fleurs de lys 27
-Anthéric rameux 27
-Bonnet de prêtre 39
-Bois carré 39
-Bois gentil 21
-Boule d'or 49
-Bouton d'or 49
-Butome en ombelle 25
-Carline acaule 45
-Centaurée en ombelle 43
-Chatons de saule 33
-Cyclamen d'Europe 16
-Damier 5
-Daphné des Alpes 13
-Daphné camélé 14
-Daphné lauréolé 15
-Daphné Mézéréon 21
-Dauphinelle élevée 11
-Fritillaire pintade
-Fusain d'Europe 39
-Galanthe des neiges 30
-Gentianes 44, 23
-Gentiane de Clusius 23
-Grémil rouge-bleu 17
-Grémil pourpre-violet 17
-Hépatique à trois lobes 37
-Herbe aux mille écus 43
-Houx 38
-Iris faux-acore 32
-Iris jaune 32
-
-Jonc fleuri 25
-Jonquille 47
-Joubarbe des toits 20
-
-Rossolis 12
-
-Langue de cerf 1
-Laurier des bois 15
-Linaigrettes 26
-Lis martagon 4
-
-Sabot de Vénus 7
-Saules 33
-Saxifrages 19
-Scille à deux feuilles 28
-Scolopendre 1
-Swertie vivace 41
-
-Massettes 24
-Ményanthe trifolié 42
-Muguet de mai 29
-
-Trèfle d'eau 42
-Trolle d'Europe 49
-Tulipe sauvage 6
-
-Narcisse faux-narcisse 47
-Narcisse à feuilles
-rayonnantes, narcisse des
-poètes 23bis15)
-Nénuphar blanc 9
-Nénuphar jaune 10
-Nivéole du printemps 31
-Nuphar jaune 10
-Nymphéa 9
-Œillet bleuâtre 8
-Œillet des bois 18
-Œillet des Chartreux 34
-Œillet de Grenoble 8
-Œillet sauvage 18
-Œillet superbe 35
-Ophrys 7
-Orchidées 7
-Orchis 7
-Perce-neige 30
-Pied d'alouette 11
-Polystic de Braun 3
-Polystic à dents sétacées 2
-Polystic séitifère 2
-Primevères 48
-Primevère auricule 40
-Primevère farineuse 22
-
-13
+# SECTION 1 : Dispositions générales
+
+###### Article premier But
+
+La présente ordonnance constitue la réglementation d’exécution générale de la loi sur la protection de la nature et du paysage.
+
+###### Art. 2 Terminologie
+
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s’appliquent indifféremment aux femmes et aux hommes.
+
+###### Art. 3 Collaboration
+
+<sup>1</sup> Pour assurer la protection de la nature et du paysage, l'Etat et les communes collaborent avec les milieux et organisations intéressés, les propriétaires et exploitants de biens-fonds ainsi que la population.
+
+<sup>2</sup> Dans la mesure du possible, l'Etat et les communes concernées collaborent également avec les cantons et pays limitrophes.
+
+###### Art. 4 Soutien aux communes et aux particuliers
+
+L'Office de l'environnement fournit aux services de l’Etat, aux communes et aux particuliers les conseils et l'assistance technique nécessaires à l’accomplissement des tâches qui leur incombent en vertu de la loi sur la protection de la nature et du paysage[^1] et de la présente ordonnance.
+
+# SECTION 2 : Commission de protection de la nature et du paysage
+
+###### Art. 5 Composition
+
+<sup>1</sup> La commission de protection de la nature et du paysage (ci-après : "la commission") est composée de onze membres au maximum, dont le chef du département auquel est rattaché l’Office de l’environnement (ci-après : "le Département").
+
+<sup>2</sup> Le Gouvernement nomme les membres pour la durée de la législature.
+
+<sup>3</sup> Le chef du Département assure la présidence de la commission et l’Office de l’environnement le secrétariat de la commission.
+
+###### Art. 6 Fonctionnement
+
+<sup>1</sup> La commission se réunit aussi souvent que nécessaire et au moins une fois par année.
+
+<sup>2</sup> Les membres de la commission sont soumis aux dispositions sur le secret de fonction applicables aux agents publics.
+
+<sup>3</sup> Les frais de fonctionnement de la commission sont imputés au budget et aux comptes de l'Office de l’environnement. Dans ce cadre budgétaire, la commission peut avoir recours à des experts.
+
+<sup>4</sup> Au surplus, les dispositions relatives aux commissions cantonales s’appliquent à la commission, notamment l’ordonnance du 11 novembre 1980 concernant la durée des mandats et les indemnités journalières et de déplacement des membres de commissions cantonales[^2].
+
+# SECTION 3 : Inventaires
+
+###### Art. 7 Inventaires des objets dignes de protection 1. Importance des objets a) Importance régionale
+
+<sup>1</sup> En complément de ceux découlant de la législation fédérale, le Gouvernement se fonde en particulier sur les critères suivants pour inscrire les objets dignes de protection d’importance régionale dans un inventaire :
+
+- a) l'importance de l’objet pour les espèces indigènes, notamment pour les espèces protégées, menacées ou rares;
+- b) la fonction de l’objet dans l'équilibre naturel et son importance pour l'interconnexion des biotopes;
+- c) la rareté de l’objet, sa particularité, sa beauté et son caractère typique.
+
+<sup>2</sup> Sont notamment inventoriés :
+
+- a) les milieux humides et aquatiques tels que les hauts-marais, bas-marais, forêts humides, zones alluviales, sites de reproduction de batraciens, plans d'eau et cours d'eau, ainsi que les milieux fontinaux;
+- b) les milieux séchards, tels que les prairies, pâturages et talus secs;
+- c) les monuments naturels, tels que les haies, bosquets, allées d'arbres et arbres isolés marquants;
+- d) les paysages naturels caractéristiques et d'une beauté particulière et les géotopes;
+- e) les paysages bocagers d'une grande valeur écologique et paysagère;
+- f) les vergers d'arbres à haute tige traditionnels et typiques du paysage jurassien;
+- g) les pâturages boisés caractéristiques et d'une beauté particulière.
+
+###### Art. 8 b) Importance locale
+
+Les communes désignent les objets dignes de protection d'importance locale lors de l'établissement ou de la révision de leur plan d'aménagement local. Le cas échéant, elles examinent les propositions de l'Office de l'environnement.
+
+###### Art. 9 2. Contenu a) En général
+
+<sup>1</sup> En règle générale, les inventaires des milieux humides et aquatiques, des milieux séchards et des paysages comprennent la délimitation de l’objet et de son éventuelle zone-tampon, ainsi que sa description. L’article 10 est réservé.
+
+<sup>2</sup> Sont considérés comme paysages au sens de l’alinéa 1 les objets mentionnés aux lettres d à g de l’article 7, alinéa 2.
+
+###### Art. 10 b) Cours d’eau et monuments naturels
+
+En règle générale, l’inventaire des cours d’eau, des plans d’eau, à l’exception des sites de reproduction de batraciens, et des monuments naturels s’effectue par leurs simples désignation et délimitation dans les plans d’aménagement local.
+
+# SECTION 4 : Procédure de mise sous protection
+
+###### Art. 11 Protection par voie d’arrêté du Gouvernement
+
+Pour autant qu’ils ne fassent pas partie d’une réserve naturelle, le Gouvernement met sous protection, par voie d’arrêté de protection, les objets suivants :
+
+- a) les biotopes marécageux d’importance nationale;
+- b) les sites marécageux d’importance nationale.
+
+###### Art. 12 Protection dans les plans d’aménagement local
+
+<sup>1</sup> A l’exception des objets protégés par voie d’arrêté du Gouvernement, les communes mettent sous protection dans leur plan d’aménagement local l’ensemble des objets inventoriés.
+
+<sup>2</sup> L'Office de l'environnement veille à l’inscription des objets inventoriés dans le plan d'aménagement local.
+
+###### Art. 13 Réglementation à l’intention des communes
+
+L’Office de l’environnement élabore à l’intention des communes une réglementation qui définit les mesures de protection minimales des objets inventoriés.
+
+###### Art. 14 Exploitation agricole
+
+<sup>1</sup> Lorsqu’un objet protégé nécessite ou fait l’objet d’une exploitation agricole, le Département conclut si possible un contrat de droit administratif avec l’exploitant dudit objet.
+
+<sup>2</sup> Le contrat est conclu pour une durée minimale de huit ans.
+
+###### Art. 15 Plan de gestion
+
+<sup>1</sup> Les mesures de protection des objets protégés peuvent être précisées dans un plan de gestion.
+
+<sup>2</sup> Le plan de gestion comprend la description de l'état initial et la définition des mesures visant à la conservation et à la revitalisation de l'objet. Au besoin, il présente les modalités d'exécution des mesures et mentionne les organes particuliers chargés des tâches de gestion.
+
+<sup>3</sup> Si les plans de gestion concernant des objets protégés d’importance nationale ou régionale ne sont pas réalisés par l’Office de l’environnement, ils lui sont soumis pour approbation.
+
+###### Art. 16 Plan d’entretien
+
+<sup>1</sup> Un plan d’entretien peut également être établi pour définir les modalités précises d’entretien des objets protégés.
+
+<sup>2</sup> Si les plans d’entretien concernant les objets protégés d'importance nationale ou régionale ne sont pas réalisés par l’Office de l’environnement, ils lui sont soumis pour approbation.
+
+# SECTION 5 : Dispositions de protection
+
+###### Art. 17 Protection de la flore a) Espèces totalement protégées
+
+<sup>1</sup> L’annexe 1 de la présente ordonnance désigne les espèces végétales totalement protégées en complément de la législation fédérale.
+
+<sup>2</sup> Les dispositions de protection sont définies dans la loi sur la protection de la nature et du paysage[^1].
+
+###### Art. 18 b) Espèces partiellement protégées
+
+<sup>1</sup> L’annexe 2 de la présente ordonnance désigne les espèces végétales partiellement protégées.
+
+<sup>2</sup> Sous réserve de l’alinéa 4, il est interdit de les déraciner, de les arracher ou de porter atteinte à leurs milieux, notamment par des modifications de terrain ou par l'apport de produits phytosanitaires, à l’exception de l’apport de fumier et de l’apport modéré de lisier qui sont autorisés s’ils ne portent pas préjudice à l’espèce.
+
+<sup>3</sup> Il est permis de cueillir soigneusement dix exemplaires ou rameaux au maximum de chacune de ces espèces, pour autant que la continuité de l’espèce ne s’en trouve pas menacée à l’endroit de la cueillette. La cueillette d’une quantité plus importante est soumise à autorisation de l’Office de l’environnement.
+
+<sup>4</sup> Le déracinement de ces espèces est soumis à autorisation de l’Office de l’environnement. Celle-ci est délivrée pour autant qu’à l’endroit de la récolte ou du déracinement la continuité de l’espèce ne s’en trouve pas menacée.
+
+###### Art. 19 c) Récolte de champignons
+
+La récolte de champignons est limitée à 3 kg par personne et par jour, toutes espèces confondues.
+
+###### Art. 20 d) Protection des arbres marquants
+
+<sup>1</sup> Sont considérés comme marquants au sens de l’article 38 de la loi sur la protection de la nature et du paysage[^1] :
+
+- a) les arbres isolés dont le diamètre du tronc mesuré à 1,50 m du sol est de 50 cm au moins;
+- b) les arbres faisant partie d’une allée;
+- c) les arbres isolés particuliers de tout diamètre, tels qu’arbres fruitiers, essences peu fréquentes ou à valeur naturelle élevée;
+- d) les jeunes arbres plantés en remplacement d'un arbre visé aux lettres a à c ou plantés dans le cadre d’une mesure de remplacement d’un autre objet naturel ou d’une mesure de compensation écologique.
+
+<sup>2</sup> En présence d’un arbre marquant, le propriétaire foncier doit :
+
+- a) veiller à ce que l’arbre conserve un port proche de l’état naturel et favoriser le développement de sa couronne en évitant toute taille ou en procédant à une taille modérée; est réservée la taille des arbres fruitiers;
+- b) conserver et garantir l’intégrité de l’arbre et de ses racines; l’apport de produits phytosanitaires et le labour à moins de trois mètres du pied de l’arbre sont interdits;
+- c) garantir son remplacement par une essence adaptée, sur place ou à proximité, lorsqu’il n’est plus sur pied.
+
+<sup>3</sup> Les communes indiquent les arbres marquants sur leurs plans de zones et arrêtent les mesures de protection y relatives dans leurs plans d’aménagement local.
+
+<sup>4</sup> Les dispositions relatives aux pâturages boisés, aux vergers ainsi qu’aux projets d'agroforesterie sont réservées.
+
+###### Art. 21 e) Entretien des haies, bosquets et berges boisées
+
+<sup>1</sup> Les haies et les bosquets sont entretenus de manière à développer leur étagement et à diversifier les arbres, arbustes et autres végétaux présents. L’entretien peut également viser à contenir le développement vertical et horizontal de l’objet.
+
+<sup>2</sup> Dans le cadre de l’entretien des haies et bosquets, il est notamment interdit :
+
+- a) d'en réduire la surface au sol en portant atteinte au système racinaire;
+- b) d'uniformiser la structure de l’objet présentant un étagement;
+- c) de procéder à un recépage non sélectif et d’empêcher le développement d'arbres à valeur naturelle élevée, tels que les chênes et arbres fruitiers, appelés à étager l’objet;
+- d) d’utiliser une épareuse à fléaux;
+- e) d’intervenir entre le 1er avril et le 31 juillet.
+
+<sup>3</sup> Les dispositions contraires d’entretien des berges boisées définies dans les plans d’entretien des eaux sont réservées.
+
+###### Art. 22 f) Plantes indigènes et plantes néophytes
+
+<sup>1</sup> Pour éviter l’ensemencement des terres agricoles avoisinantes par des plantes indigènes et des plantes néophytes envahissantes, l’Office de l’environnement établit des directives fixant des seuils de densité à partir desquels la lutte est exigée.
+
+<sup>2</sup> L’Office de l’environnement assure la coordination des mesures de lutte incombant aux communes, aux propriétaires fonciers et aux exploitants.
+
+###### Art. 23 Réintroduction d’espèces végétales ou animales indigènes
+
+<sup>1</sup> La réintroduction d'espèces végétales ou animales indigènes menacées ou ne se trouvant plus à l'état sauvage sur le territoire cantonal est soumise à une autorisation de l'Office de l'environnement.
+
+<sup>2</sup> L'autorisation est délivrée aux conditions cumulatives suivantes :
+
+- a) il existe un espace vital approprié d’une grandeur suffisante;
+- b) la protection de l'espèce paraît assurée;
+- c) la réintroduction ne comporte pas d’inconvénients pour la biodiversité.
+
+# SECTION 6 : Dispositions particulières
+
+###### Art. 24 Parcs naturels régionaux
+
+<sup>1</sup> L’Etat soutient la création et la gestion de parcs naturels régionaux. Il assume en particulier les tâches suivantes :
+
+- a) renseigner les régions intéressées par un projet de parc;
+- b) soutenir la mise en œuvre des projets de parc sur les plans administratif et financier lors des étapes de planification, de création, de gestion et d'évaluation;
+- c) coordonner les activités des organes concernés, notamment dans les domaines de la protection de la nature et du paysage, de l'agriculture et de la sylviculture, de l’aménagement du territoire, du patrimoine bâti, de la politique régionale, du développement économique et du tourisme.
+
+<sup>2</sup> Il veille au respect des conditions fixées pour l'octroi du label "Parc" et remplit les tâches qui lui incombent en vertu du droit fédéral.
+
+<sup>3</sup> Pour les objets intercantonaux ou binationaux, il coordonne ses interventions avec les autorités concernées.
+
+###### Art. 25 Signalisation
+
+La signalisation des réserves naturelles et des objets d'importance nationale, régionale et locale est réalisée conformément au système de signalisation uniformisée des aires protégées de Suisse.
+
+# SECTION 7 : Subventions
+
+###### Art. 26 Ordre de priorité
+
+<sup>1</sup> Les subventions sont accordées dans les limites des moyens disponibles portés au budget de l’Etat.
+
+<sup>2</sup> Elles sont octroyées en priorité pour remplir les objectifs fixés dans les stratégies du canton en matière de protection de la nature et du paysage ainsi que dans les conventions-programmes conclues avec la Confédération.
+
+###### Art. 27 Aides financières
+
+<sup>1</sup> Des aides financières peuvent être octroyées aux communes, aux organisations privées ainsi qu’aux institutions qui réalisent les prestations suivantes :
+
+- a) entretien ou revitalisation d'objets naturels et paysagers;
+- b) création de nouveaux milieux naturels;
+- c) établissement d'inventaires de milieux naturels ou d'espèces;
+- d) plans de conservation de milieux naturels et d'espèces;
+- e) actions de conservation et de réintroduction d'espèces menacées;
+- f) création et gestion de parcs naturels régionaux, conformément à l'article 24;
+- g) activités d'information, de formation, de sensibilisation et de recherche;
+- h) autres activités d'intérêt public dans le domaine de la protection de la nature et du paysage.
+
+<sup>2</sup> Dans des cas particulièrement justifiés, ces aides financières peuvent être octroyées à des particuliers.
+
+###### Art. 28 Indemnités
+
+Des indemnités peuvent être versées :
+
+- a) aux propriétaires fonciers ou aux exploitants qui, par souci de garantir la protection de biotopes protégés ou dignes de protection, limitent leur exploitation actuelle, assurent une prestation sans avantage lucratif correspondant ou qui y sont tenus en vertu des dispositions de la loi sur la protection de la nature et du paysage[^1];
+- b) aux organismes qui assument des tâches d’entretien déléguées par l’Etat.
+
+###### Art. 29 Procédure Demande
+
+<sup>1</sup> La demande de subvention, dûment motivée, doit être adressée par écrit à l'Office de l'environnement accompagnée des documents suivants :
+
+- a) la description du projet accompagné de plans de détail;
+- b) un budget;
+- c) un plan de financement.
+
+###### Art. 30 Proposition de l’Office de l’environnement
+
+L’Office de l’environnement soumet une proposition à l’autorité compétente qui porte sur les points suivants :
+
+- a) l’octroi ou le refus de la subvention;
+- b) les mesures subventionnables;
+- c) les conditions et les charges liées à la subvention;
+- d) les frais et émoluments à charge du requérant.
+
+###### Art. 31 Décision de l’autorité compétente
+
+Sur la base de la proposition de l’Office de l’environnement, l’autorité compétente statue sur la demande de subvention.
+
+###### Art. 32 Modalités d’octroi a) Principes
+
+<sup>1</sup> L'octroi des subventions tient notamment compte :
+
+- a) pour les objets protégés ou dignes de protection, de leur importance nationale, régionale ou locale;
+- b) pour les espèces, du degré de menace auquel elles sont exposées;
+- c) des éventuels avantages résultant des mesures pour les bénéficiaires.
+
+<sup>2</sup> Les subventions octroyées comprennent la redistribution des aides reçues de la Confédération sur la base des conventions-programmes accompagnées d'une éventuelle participation cantonale.
+
+###### Art. 33 b) Aides financières
+
+<sup>1</sup> Les aides financières pour les prestations mentionnées à l’article 27 correspondent à un forfait ou à un pourcentage des coûts admis.
+
+<sup>2</sup> Le taux maximal de la part cantonale est de 25 % des coûts admis. Dans des cas exceptionnels, le Gouvernement peut octroyer une part cantonale supérieure.
+
+###### Art. 34 c) Indemnités
+
+<sup>1</sup> Les indemnités pour l'entretien régulier de biotopes protégés ou dignes de protection qui se trouvent sur des surfaces agricoles correspondent à un forfait déterminé en fonction de la prestation fournie et de la surface concernée.
+
+<sup>2</sup> Les forfaits, qui comprennent les parts fédérale et cantonale, figurent à l’annexe 3 de la présente ordonnance.
+
+<sup>3</sup> Les indemnités pour l’entretien des autres biotopes protégés ou dignes de protection sont versées sur la base des frais effectifs.
+
+# SECTION 8 : Police
+
+###### Art. 35 Mesures de compensation
+
+<sup>1</sup> Lorsque, à la suite d’une atteinte illicite à un objet protégé, le rétablissement de l’état conforme est impossible, une compensation équitable en nature est prioritairement ordonnée.
+
+<sup>2</sup> Si une compensation équitable en nature n’est pas possible, une contribution est perçue et son produit sert à financer un projet favorable à la protection de la nature et du paysage sur le territoire cantonal. Dans un tel cas, l’Office de l’environnement arrête le projet et le met en œuvre.
+
+# SECTION 9 : Dispositions finales
+
+###### Art. 36 Contraventions
+
+Les contrevenants à la présente ordonnance ou à une mesure ordonnée en vertu de celle-ci sont passibles de l’amende prévue à l’article 70 de la loi sur la protection de la nature et du paysage[^1].
+
+###### Art. 37 Disposition transitoire
+
+La présente ordonnance n’impose pas la révision anticipée des plans d’aménagement local révisés moins de cinq ans avant son entrée en vigueur ou qui sont en cours de révision au moment de son entrée en vigueur.
+
+###### Art. 38 Abrogation
+
+L’ordonnance du 6 décembre 1978 sur la protection de la nature est abrogée.
+
+###### Art. 39 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2026.
+
+Delémont, le 21 octobre 2025
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Martial Courtet Le chancelier : Jean-Baptiste Maître
+
+# Annexe 1 – Plantes totalement protégées
+
+| 1. | Phyllitis scolopendrium | Langue de cerf, Scolopendre |
+|---|---|---|
+| 2. | Polystichum setiferum | Polystic à dents sétacées, Polystic sétifère |
+| 3. | Polystichum braunii | Polystic de Braun |
+| 4. | Lilium martagon | Lis martagon |
+| 5. | Fritillaria meleagris | Fritillaire pintade, Damier |
+| 6. | Tulipa silvestris | Tulipe sauvage |
+| 7. | Orchidaceae, toutes les espèces | Orchidées, (Orchis, Sabot de Vénus, Ophrys, etc.) |
+| 8. | Dianthus gratianopolitanus | Œillet de Grenoble, Œillet bleuâtre |
+| 9. | Nymphaea alba | Nymphéa, Nénuphar blanc |
+| 10. | Nuphar Iutea | Nénuphar jaune, Nuphar jaune |
+| 11. | Delphinium elatum | Dauphinelle élevée, Pied d'alouette |
+| 12. | Drosera, toutes les espèces | Rossolis (toutes les espèces) |
+| 13. | Daphne alpina | Daphné des Alpes |
+| 14. | Daphne cneorum | Daphné camélé |
+| 15. | Daphne laureola | Daphné lauréolé, Laurier des bois |
+| 16. | Cyclamen purpurascens | Cyclamen d’Europe |
+| 17. | Lithospermum purpureocoeruleum | Grémil rouge-bleu, Grémil pourpre-violet |
+| 18. | Dianthus silvester | Œillet sauvage, Œillet des bois |
+| 19. | Saxifraga, toutes les espèces | Saxifrages, toutes les espèces |
+| 20. | Sempervivum tectorum | Joubarbe des toits |
+| 21. | Daphne mezereum | Daphné Mézéréon, Bois gentil |
+| 22. | Primula farinosa | Primevère farineuse |
+| 23. | Gentiana clusii | Gentiane de Clusius |
+| 24. | Narcissus radiiflorus et poeticus | Narcisse à fleurs rayonnantes et Narcisse des poètes |
+
+# Annexe 2 – Plantes partiellement protégées
+
+| 1. | Typha, toutes les espèces | Massettes, toutes les espèces |
+|---|---|---|
+| 2. | Butomus umbellatus | Butome en ombelle, Jonc fleuri |
+| 3. | Eriophorum, toutes les espèces | Linaigrettes, toutes les espèces |
+| 4. | Anthericum liliago et ramosum | Anthéric à fleurs de lis et Anthéric rameux |
+| 5. | Scilla bifolia | Scille à deux feuilles |
+| 6. | Convallaria maialis | Muguet de mai |
+| 7. | Galanthus nivalis (à l’état sauvage | Galanthe des neiges, Perce-Neige |
+| 8. | Leucoium vernum (à l’état sauvage) | Nivéole du printemps |
+| 9. | Iris pseudacorus | Iris faux-acore |
+| 10. | Salix (en fleurs) | Saule (chatons) |
+| 11. | Dianthus carthusianorum | Œillet des Chartreux |
+| 12. | Dianthus superbus | Oeillet superbe |
+| 13. | Aquilegia vulgaris | Ancolie vulgaire |
+| 14. | Hepatica nobilis | Hépatique à trois lobes, Anémone hépatique |
+| 15. | Ilex aquifolium | Houx |
+| 16. | Evonymus europaeus | Fusain d'Europe, Bois carré, Bonnet de prêtre |
+| 17. | Primula auricula | Primevère Auricule |
+| 18. | Swertia perennis | Swertie vivage |
+| 19. | Menyanthes trifoliata | Ményanthe trifolié, Trèfle d'eau |
+| 20. | Centaurium umbellatum | Petite centaurée ombellée, Herbe aux mille écus |
+| 21. | Gentiana, toutes les espèces | toutes les espèces de gentianes |
+| 22. | Carlina acaulis | Carline acaule |
+| 23. | Narcissus pseudonarcissus | Narcisse faux-narcisse, Jonquille |
+
+|  | 24. | Primula sp. | les espèces du genre primevère |
+|---|---|---|---|
+|  | 25. | Trollius europeus | Trolle d’Europe, Boule d’or, Bouton d’or |
+
+# Annexe 3 – Prestations et forfaits
+
+| Prestations | Indemnités | Description et exigences de qualité |  |
+|---|---|---|---|
+| Fauche tardive et maintien des structures existantes | Selon l'importance<br>des biotopes : | − prairies sèches et bas-marais figurant dans les inventaires établis par la Confédération (importance nationale), le Canton (importance régionale) et les communes (importance locale); − surface annoncée comme SPB "prairie extensive" ou "haie, bosquet et berge boisée avec bande herbeuse"; − première coupe retardée d'au moins 15 jours, excepté pour les prés à litière. |  |
+|  |  | nationale : régionale : locale : | 600./ha;<br>400./ha;<br>200./ha |
+| Pâture, maintien et développement de structures | 200.-/ha | − pâturages secs et de bas-marais figurant dans les inventaires établis par la Confédération (importance nationale), le Canton (importance régionale) et les communes (importance locale); − surface annoncée comme SPB "pâturage extensif", "pâturage boisé" ou "pâturage d’estivage"; − les structures ligneuses buissonnantes (conservées et bien gérées) et autres structures (murgiers, tas de branches, arbres isolés, roche affleurante, etc.) doivent au moins représenter 10 % de la surface; − les fauches de nettoyage sont interdites (sauf si elles concernent les plantes indésirables); |  |
+| Prestations supplémentaires | 100 à 400.-/ha | − prestations particulières liées à des besoins spécifiques de l’objet. |  |
+| Fauches alternées (2 coupes) en faveur de la chevêche d’Athéna | 400.-/ha | − surface annoncée comme SPB prairies extensives ou peu intensives; − fort potentiel de présence ou présence avérée de l'espèce sur la localité; − le renouvellement des arbres est assuré; − les arbres à cavités sont conservés; − fauche de 50 % de la surface avant le 25 mai; |  |
+
+|  |  |  | − fauche de la deuxième moitié de la surface dès le 15 juin; − coupes supplémentaires éventuelles au minimum 7 semaines après la précédente. |
+|---|---|---|---|
+|  | Pâture en faveur de la chevêche d’Athéna | 500.-/ha | − surface annoncée comme SPB "pâturage extensif"; − fort potentiel de présence ou présence avérée de l'espèce sur la localité; − le renouvellement des arbres est assuré; − les arbres à cavités sont conservés; − présence d'au moins une structure favorable à l’espèce tous les 30 ares de surface sous contrat.<br>Comptent comme éléments de structure :<br>a) une pile de bois, tas de pierre, de branches, un mur de pierres sèches (min. 6 m2 et 1 m de hauteur); b) une surface nue ou rudérale d’au moins 10 m2; c) une haie/bosquet d’arbustes indigènes ou de ronces d’une surface minimale de 6 m2; d) autres éléments validés par l’Office de l’environnement. |
+|  | 1) RSJU 451<br>2) RSJU 172.356 |  |  |
+
+[^1]:
+[^2]:
