@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/154"
 title: "Ordinanza del DFI del 16 dicembre 2016 concernente i limiti massimi per i residui di sostanze farmacologicamente attive e di additivi per alimenti per animali nelle derrate alimentari di origine animale (ORDOA)"
 short: "ORDOA"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2017-154-20250701-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2017-154-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente i limiti massimi per i residui di sostanze farm
 
 (ORDOA)[^1]
 
-del 16 dicembre 2016 (Stato 1° luglio 2025)
+del 16 dicembre 2016 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -92,17 +92,15 @@ In deroga al capoverso 2 lettere b e c una derrata alimentare può essere immess
 
 I residui delle sostanze attive che finora erano elencate nelle liste a e b dell’allegato 2 dell’ordinanza del 18 agosto 2004[^6] sui medicamenti veterinari e che non sono contenute nell’elenco 1, dal 1° gennaio 2021 non potranno più essere presenti nelle derrate alimentari di origine animale.
 
-###### Art. 7a[^7] Disposizione transitoria della modifica del 23 ottobre 2019
+###### Art. 7a[^7]
 
-I residui delle sostanze attive non conformi alla modifica del 23 ottobre 2019 non possono più essere presenti nelle derrate alimentari di origine animale dal 1° gennaio 2021.
+###### Art. 7b[^8]
 
-###### Art. 7b[^8] Disposizione transitoria della modifica del 14 febbraio 2022
+###### Art. 7c[^9]
 
-I residui delle sostanze attive non conformi alla modifica dell’allegato elenco 1 del 14 febbraio 2022 non possono più essere presenti nelle derrate alimentari di origine animale dal 14 marzo 2023.
+###### Art. 7d[^10] Disposizione transitoria della modifica del 26 novembre 2025
 
-###### Art. 7c[^9] Disposizione transitoria relativa alla modifica del 2 giugno 2025
-
-I residui di sostanze attive non conformi alla modifica del 2 giugno 2025 concernente gli elenchi 1, 2 e 5 dell’allegato non devono più essere presenti nelle derrate alimentari di origine animale dal 31 dicembre 2025.
+I residui di sostanze farmacologicamente attive non conformi alla modifica del 26 novembre 2025 concernente l’elenco 1 dell’allegato non devono più essere presenti nelle derrate alimentari di origine animale dal 1° luglio 2026.
 
 ###### Art. 8 Entrata in vigore
 
@@ -116,7 +114,7 @@ Allegato
 
 ## 1 Elenco dei limiti massimi autorizzati per i residui di sostanze farmacologicamente attive nelle derrate alimentari di origine animale e classificazione di tali sostanze
 
-I limiti massimi per i residui di sostanze farmacologicamente attive sono fissati nella tabella 1 dell’allegato del regolamento (UE) n. 37/2010[^10]
+I limiti massimi per i residui di sostanze farmacologicamente attive sono fissati nella tabella 1 dell’allegato del regolamento (UE) n. 37/2010[^11].
 
 ## 2 Elenco dei limiti massimi per i residui di additivi per alimenti per animali nelle derrate alimentari di origine animale
 
@@ -124,9 +122,9 @@ I limiti massimi per i residui di sostanze farmacologicamente attive sono fissat
 
 Campo di applicazione
 
-- 2.1.1 C = coccidiostatici di cui all’articolo 25 capoverso 1 lettera e OsAIA[^11]. Autorizzazione secondo l’articolo 22 capoverso 7[^12] OsAIA.
-- 2.1.2 O = additivi organolettici di cui all’articolo 25 capoverso 1 lettera b OsAIA. Autorizzazione secondo l’articolo 20 OsAIA in combinato disposto con l’elenco dell’allegato 2 dell’ordinanza del 26 ottobre 2011[^13] sul libro dei prodotti destinati all’alimentazione animale (OLAIA).
-- 2.1.3 Z = additivi zootecnici di cui all’articolo 25 capoverso 1 lettera d OsAIA. Autorizzazione secondo l’articolo 22 capoverso 7[^14] OsAIA.
+- 2.1.1 C = coccidiostatici di cui all’articolo 25 capoverso 1 lettera e OsAIA[^12]. Autorizzazione secondo l’articolo 22 capoverso 7[^13] OsAIA.
+- 2.1.2 O = additivi organolettici di cui all’articolo 25 capoverso 1 lettera b OsAIA. Autorizzazione secondo l’articolo 20 OsAIA in combinato disposto con l’elenco dell’allegato 2 dell’ordinanza del 26 ottobre 2011[^14] sul libro dei prodotti destinati all’alimentazione animale (OLAIA).
+- 2.1.3 Z = additivi zootecnici di cui all’articolo 25 capoverso 1 lettera d OsAIA. Autorizzazione secondo l’articolo 22 capoverso 7[^15] OsAIA.
 
 2.2 Elenco
 
@@ -169,7 +167,7 @@ Campo di applicazione
 
 3.1 Spiegazioni relative all’elenco
 
-- 3.1.1 Le derrate alimentari conformi ai limiti massimi fissati nell’allegato del regolamento (UE) n. 124/2009[^15] non possono essere mescolate con derrate alimentari nelle quali tali tenori massimi sono superati.
+- 3.1.1 Le derrate alimentari conformi ai limiti massimi fissati nell’allegato del regolamento (UE) n. 124/2009[^16] non possono essere mescolate con derrate alimentari nelle quali tali tenori massimi sono superati.
 - 3.1.2 Nell’applicare i limiti massimi fissati nell’allegato del regolamento (UE) n. 124/2009 alle derrate alimentari essiccate, diluite, trasformate oppure costituite da più di un ingrediente si deve tenere conto delle variazioni di tenore dei rispettivi contaminanti dovute all’essiccazione, alla diluizione o alla trasformazione, nonché delle proporzioni relative degli ingredienti della derrata alimentare.
 
 3.2 Elenco
@@ -178,26 +176,27 @@ I limiti massimi per i residui sono fissati nell’allegato del regolamento (UE)
 
 ## 4 Elenco delle sostanze vietate
 
-Le sostanze farmacologicamente attive vietate sono fissate nella tabella 2 dell’allegato del regolamento (UE) n. 37/2010[^16].
+Le sostanze farmacologicamente attive vietate sono fissate nella tabella 2 dell’allegato del regolamento (UE) n. 37/2010[^17].
 
 ## 5 Elenco dei valori di riferimento per interventi
 
-I valori di riferimento delle sostanze farmacologicamente attive sono fissati nell’allegato del regolamento (UE) 2019/1871[^17].
+I valori di riferimento delle sostanze farmacologicamente attive sono fissati nell’allegato del regolamento (UE) 2019/1871[^18].
 
-[^1]: Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1245).
+[^1]: Nuovo testo giusta la cifra I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1245).
 [^2]: RS 817.02
-[^3]: Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1245).
+[^3]: Nuovo testo giusta la cifra I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1245).
 [^4]: RS 817.022.15
 [^5]: RS 916.307
 [^6]: RS 812.212.27
-[^7]: Introdotto dal n. I dell’O del USAV del 23 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3359).
-[^8]: Introdotto dal n. I dell’O del USAV del 14 feb. 2022, in vigore dal 15 mar. 2022 (RU 2022 123).
-[^9]: Itrodotto dalla cifra I dell’O dell’USAF del 2 giu. 2025, in vigore dal 1° lug. 2025 (RU 2025 390).
-[^10]: Regolamento (UE) n. 37/2010 della Commissione, del 22 dicembre 2009, concernente le sostanze farmacologicamente attive e la loro classificazione per quanto riguarda i limiti massimi di residui negli alimenti di origine animale, GU L 15, del 20.1.2010, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2024/860, GU L, 2024/860, 19.3.2024.
-[^11]: RS 916.307
-[^12]: Pubblicato come elenco 2.5 dell’Allegato 2 sul sito Internet www.agroscope.admin.ch > Temi > Animali da reddito > Alimenti per animali > Controllo degli alimenti per animali > Basi legali
-[^13]: RS 916.307.1
-[^14]: Pubblicato come elenco 2.4d dell’Allegato 2 sul sito Internet www.agroscope.admin.ch > Temi > Animali da reddito > Alimenti per animali> Controllo degli alimenti per animali > Basi legali
-[^15]: Regolamento (CE) n. 124/2009 della Commissione, del 10 febbraio 2009, che fissa i tenori massimi di coccidiostatici o istomonostatici presenti negli alimenti in conseguenza del carry-over inevitabile di tali sostanze in mangimi destinati a specie non bersaglio, GU L 40 dell’11.2.2009, pag. 7; modificato da ultimo dal regolamento (UE) 2020/499, GU L 109 del 7.4.2020, pag. 1.
-[^16]: Regolamento (UE) n. 37/2010 della Commissione, del 22 dicembre 2009, concernente le sostanze farmacologicamente attive e la loro classificazione per quanto riguarda i limiti massimi di residui negli alimenti di origine animale, GU L 15 del 20.1.2010, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2024/860, GU L, 2024/860, 19.3.2024.
-[^17]: Regolamento (UE) 2019/1871 della Commissione, del 7 novembre 2019, relativo ai valori di riferimento per interventi riguardanti le sostanze farmacologicamente attive non consentite presenti negli alimenti di origine animale e che abroga la decisione 2005/34/CE, GU L 289 dell’8.11.2019, pag. 41; modificato da ultimo dal regolamento (UE) 2024/2858, GU L, 2024/2858, 13.11.2024.
+[^7]: Introdotto dalla cifra I dell’O dell’USAV del 23 ott. 2019 (RU 2019 3359). Abrogato dalla cifra I dell’USAV del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 808).
+[^8]: Introdotto dalla cifra I dell’O dell’USAV del 14 feb. 2022 (RU 2022 123). Abrogato dalla cifra I dell’USAV del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 808).
+[^9]: Introdotto dalla cifra I dell’O dell’USAF del 2 giu. 2025 (RU 2025 390). Abrogato dalla cifra I dell’USAV del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 808).
+[^10]: Introdotto dalla cifra I dell’USAV del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 808).
+[^11]: Regolamento (UE) n. 37/2010 della Commissione, del 22 dicembre 2009, concernente le sostanze farmacologicamente attive e la loro classificazione per quanto riguarda i limiti massimi di residui negli alimenti di origine animale, GU L 15, del 20.1.2010, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2025/1908, GU L, 2025/1908, 25.9.2025.
+[^12]: RS 916.307
+[^13]: Pubblicato come elenco 2.5 dell’Allegato 2 sul sito Internet www.agroscope.admin.ch > Temi > Animali da reddito > Alimenti per animali > Controllo degli alimenti per animali > Basi legali
+[^14]: RS 916.307.1
+[^15]: Pubblicato come elenco 2.4d dell’Allegato 2 sul sito Internet www.agroscope.admin.ch > Temi > Animali da reddito > Alimenti per animali> Controllo degli alimenti per animali > Basi legali
+[^16]: Regolamento (CE) n. 124/2009 della Commissione, del 10 febbraio 2009, che fissa i tenori massimi di coccidiostatici o istomonostatici presenti negli alimenti in conseguenza del carry-over inevitabile di tali sostanze in mangimi destinati a specie non bersaglio, GU L 40 dell’11.2.2009, pag. 7; modificato da ultimo dal regolamento (UE) 2020/499, GU L 109 del 7.4.2020, pag. 1.
+[^17]: Regolamento (UE) n. 37/2010 della Commissione, del 22 dicembre 2009, concernente le sostanze farmacologicamente attive e la loro classificazione per quanto riguarda i limiti massimi di residui negli alimenti di origine animale, GU L 15 del 20.1.2010, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2024/860, GU L, 2024/860, 19.3.2024.
+[^18]: Regolamento (UE) 2019/1871 della Commissione, del 7 novembre 2019, relativo ai valori di riferimento per interventi riguardanti le sostanze farmacologicamente attive non consentite presenti negli alimenti di origine animale e che abroga la decisione 2005/34/CE, GU L 289 dell’8.11.2019, pag. 41; modificato da ultimo dal regolamento (UE) 2024/2858, GU L, 2024/2858, 13.11.2024.
