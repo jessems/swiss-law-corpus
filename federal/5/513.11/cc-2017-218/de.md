@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/218"
 title: "Verordnung vom 29. März 2017 über die Strukturen der Armee (VSA)"
 short: "VSA"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2017-218-20240101-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/218/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2017-218-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Strukturen der Armee
 
 (VSA)
 
-vom 29. März 2017 (Stand am 1. Januar 2024)
+vom 29. März 2017 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -54,8 +54,9 @@ Dienstzweige der Armee sind:
 - b.[^3] der Nachrichtendienst;
 - c die Armeeseelsorge;
 - d. der Psychologisch-Pädagogische Dienst;
-- e. der Territorialdienst;
-- f. der Bereitschaftsdienst.
+- e.[^4] die zivil-militärische Zusammenarbeit;
+- f. der Bereitschaftsdienst;
+- g.[^5] der Abwehrdienst.
 
 ###### Art. 4 Grosse Verbände
 
@@ -68,8 +69,8 @@ Grosse Verbände sind:
 - e. die Mechanisierten Brigaden;
 - f. die Logistikbrigade;
 - g. die Führungsunterstützungsbrigade;
-- h.[^4] die Fliegerbrigade;
-- i.[^5] die Bodluv-Brigade.
+- h.[^6] die Fliegerbrigade;
+- i.[^7] die Bodluv-Brigade.
 
 ###### Art. 5 Berufsformationen
 
@@ -78,9 +79,9 @@ Berufsformationen der Armee sind:
 - a. das Einsatzkommando Militärpolizei;
 - b. das Einsatzkommando Militärpolizei Sicherheitsdienst;
 - c. das Militärpolizeispezialdetachement;
-- d.[^6] das Kommando Kampfmittelbeseitigung und Minenräumung;
+- d.[^8] das Kommando Kampfmittelbeseitigung und Minenräumung;
 - e. das Armeeaufklärungsdetachement;
-- f.[^7] der Dienst für präventiven Schutz der Armee.
+- f.[^9] der Dienst für präventiven Schutz der Armee.
 
 ###### Art. 6 Nicht in Formationen eingeteilte Angehörige der Armee
 
@@ -89,15 +90,15 @@ Folgende Angehörige der Armee werden nicht in eine Formation eingeteilt:
 - a. der Armee zugewiesene Personen nach Artikel 6 MG;
 - b. Militärdienstpflichtige, die sich im bewilligten Auslandurlaub befinden;
 - c. Militärdienstpflichtige, die vom Assistenz- oder vom Aktivdienst dispensiert sind;
-- d.[^8] Militärdienstpflichtige, bei denen besondere persönliche Verhältnisse gemäss Artikel 33 Absatz 2 der Verordnung vom 22. November 2017[^9] über die Militärdienstpflicht vorliegen und die deshalb vorübergehend nicht in einer Funktion bei der Truppe eingesetzt werden können;
+- d.[^10] Militärdienstpflichtige, bei denen besondere persönliche Verhältnisse gemäss Artikel 33 Absatz 2 der Verordnung vom 22. November 2017[^11] über die Militärdienstpflicht vorliegen und die deshalb vorübergehend nicht in einer Funktion bei der Truppe eingesetzt werden können;
 - e. Angehörige der Armee, die ihre Ausbildungsdienstpflicht noch nicht erfüllt haben, aber aus Bestandesgründen nicht in eine Formation eingeteilt werden können;
-- e<sup>bis</sup>.[^10] Angehörige der Armee in der militärischen Weiterausbildung zum Unteroffizier, höheren Unteroffizier oder Offizier;
+- e<sup>bis</sup>.[^12] Angehörige der Armee in der militärischen Weiterausbildung zum Unteroffizier, höheren Unteroffizier oder Offizier;
 - f. akkreditierte Verteidigungsattachés;
 - g. Durchdiener und Durchdienerinnen, die ihre Ausbildungsdienstpflicht erfüllt haben;
 - h. militärisches Personal, das seine Ausbildungsdienstpflicht erfüllt hat;
 - i. Angehörige der Armee im Jahr der Entlassung aus der Militärdienstpflicht.
 
-###### Art. 7[^11]
+###### Art. 7[^13]
 
 ###### Art. 8 Aufhebung und Änderung anderer Erlasse
 
@@ -120,11 +121,9 @@ Anhang 1
 |  |  |  | Operative Schulung |
 | Kommando Operationen |  |  |  |
 |  | Militärischer Nachrichtendienst |  |  |
-|  |  |  | Dienst für präventiven Schutz der Armee |
+|  |  |  | Dienst für Abwehr und Analyse |
 |  | Heer |  |  |
-|  |  |  | Kompetenzzentrum Führungs- und Fachsysteme |
 |  |  |  | Heeresstabsbataillon 20 |
-|  |  |  | Ingenieurstab Heer |
 |  |  | Mechanisierte Brigade 1 |  |
 |  |  |  | Mechanisierte Brigade Stabsbataillon 1 |
 |  |  |  | Panzerbataillon 12 |
@@ -166,6 +165,7 @@ Anhang 1
 |  |  |  | Infanteriebataillon 20 |
 |  |  |  | Infanteriebataillon 56 |
 |  |  |  | Infanteriebataillon 97 |
+|  |  |  | Leichtes Infanteriebataillon 11 |
 |  |  |  | Geniebataillon 6 |
 |  |  |  | Rettungsbataillon 2 |
 |  | Territorialdivision 3 |  |  |
@@ -190,33 +190,31 @@ Anhang 1
 |  |  |  | Einsatzkommando Militärpolizei |
 |  |  |  | Einsatzkommando Militärpolizei Sicherheitsdienst |
 |  |  |  | Kompetenzzentrum Militärpolizei |
-|  |  |  | Einsatzkommando Militärpolizei Fahndung und Schutz |
-|  |  |  | Militärpolizeibataillon 1 |
-|  |  |  | Militärpolizeibataillon 2 |
-|  |  |  | Militärpolizeibataillon 3 |
-|  |  |  | Militärpolizeibataillon 4 |
+|  |  |  | Militärpolizeistabsbataillon 13 |
+|  |  |  | Militärpolizeibataillon 12 |
+|  |  |  | Militärpolizeibataillon 34 |
 |  | Luftwaffe |  |  |
-|  |  |  | Operationszentrale Luftwaffe, einschliesslich Lufttransportgeschwader 4 |
-|  |  |  | Flugplatzkommando 2, einschliesslich – Lufttransportgeschwader 2– Lufttransportabteilung 2– Lufttransportgeschwader 3– Lufttransportabteilung 3 |
-|  |  |  | Flugplatzkommando 4 |
-|  |  |  | Flugplatzkommando 7, einschliesslich Drohnenkommando 84 |
-|  |  |  | Flugplatzkommando 11, einschliesslich – Fliegergeschwader 11– Flugplatzabteilung 11– Fliegergeschwader 14– Flugplatzabteilung 14– Lufttransportgeschwader 1– Lufttransportabteilung 1 |
-|  |  |  | Flugplatzkommando 13, einschliesslich: – Fliegergeschwader 13– Flugplatzabteilung 13 |
+|  |  |  | Operationszentrale Luftwaffe, |
+|  |  |  | Kompetenzzentrum Weltraum |
 |  |  | Fliegerbrigade 31 |  |
-|  |  |  | Mobile Luftwaffenradarabteilung 2 |
-|  |  |  | Luftwaffennachrichtenabteilung 1 |
-|  |  |  | Luftwaffennachrichtenabteilung 2 |
-|  |  | Bodluv-Brigade 33 |  |
+|  |  |  | Flugplatzkommando 2, einschliesslich – Lufttransportgeschwader 2– Flugplatzabteilung 20– Mobile Flugplatzabteilung 21 |
+|  |  |  | Flugplatzkommando 4 |
+|  |  |  | Flugplatzkommando 7, einschliesslich – Lufttransportgeschwader 3– Drohnengeschwader 7– Flugplatzabteilung 7– Mobile Flugplatzabteilung 7 |
+|  |  |  | Flugplatzkommando 11, einschliesslich – Fliegergeschwader 11– Lufttransportgeschwader 1– Flugplatzabteilung 11– Mobile Flugplatzabteilung 14 |
+|  |  |  | Flugplatzkommando 13, einschliesslich – Fliegergeschwader 13– Flugplatzabteilung 13– Mobile Flugplatzabteilung 13 |
+|  |  | Bodengestützte Luftverteidigungsbrigade 33 |  |
 |  |  |  | Mittlere Fliegerabwehrabteilung 32 |
 |  |  |  | Mittlere Fliegerabwehrabteilung 34 |
 |  |  |  | Mittlere Fliegerabwehrabteilung 45 |
 |  |  |  | Leichte Fliegerabwehrlenkwaffenabteilung 1 |
 |  |  |  | Leichte Fliegerabwehrlenkwaffenabteilung 5 |
 |  |  |  | Leichte Fliegerabwehrlenkwaffenabteilung 7 |
+|  |  |  | Luftlageabteilung 1 |
+|  |  |  | Luftlageabteilung 2 |
 |  | Kompetenzzentrum SWISSINT |  |  |
+|  |  |  | Kommando Ausbildungszentrum SWISSINT |
 |  | Kommando Spezialkräfte |  |  |
 |  |  |  | Kommando Spezialkräfte Stabsbataillon |
-|  |  |  | Spezialkräfte Bereitschaftsdetachement 104 (204) |
 |  |  |  | Grenadierbataillon 20 |
 |  |  |  | Grenadierbataillon 30 |
 |  |  |  | Kommando Ausbildungszentrum Spezialkräfte |
@@ -238,8 +236,8 @@ Anhang 1
 |  |  |  | Sanitätssupportbataillon 9 |
 |  | Stab Sanität |  |  |
 | Kommando Cyber |  |  |  |
+|  |  |  | Kompetenzzentrum Führungs- und Fachsysteme |
 |  | Führungsunterstützungsbrigade 41 |  |  |
-|  |  |  | Kommando Führungsunterstützung Systeme/Kurse/Support |
 |  |  |  | Führungsunterstützungsbrigade Stabsbataillon 41 |
 |  |  |  | HQ Bataillon 11 |
 |  |  |  | HQ Bataillon 22 |
@@ -252,7 +250,7 @@ Anhang 1
 |  |  |  | Elektronikabteilung 46 |
 |  |  |  | EFK Abteilung 51 |
 |  |  |  | EKF Abteilung 52 |
-|  |  |  | Cyber Bataillon 42 |
+|  |  |  | Cyberbataillon 42 |
 | Kommando Ausbildung |  |  |  |
 |  |  |  | Kommando Ausbildungszentrum der Armee |
 |  | Höhere Kaderausbildung der Armee |  |  |
@@ -260,6 +258,7 @@ Anhang 1
 |  |  |  | Kommando Zentralschule |
 |  |  |  | Kommando Militärakademie |
 |  |  |  | Kommando Berufsunteroffiziersschule der Armee |
+|  |  |  | Kommando Führungs- und Kommunikationsausbildung |
 |  | Lehrverband Infanterie |  |  |
 |  |  |  | Infanteriebereitschaftsbataillon 104 (204) |
 |  |  |  | Kompetenzzentrum Gebirgsdienst der Armee, einschliesslich Gebirgsspezialistenabteilung 1 |
@@ -267,9 +266,10 @@ Anhang 1
 |  | Lehrverband Panzer/Artillerie |  |  |
 |  | Lehrverband Genie/Rettung/ABC |  |  |
 |  |  |  | Katastrophenhilfebereitschaftsbataillon 104 (204) |
-|  |  |  | Kompetenzzentrum ABC/KAMIR, einschliesslich: – Kommando KAMIR– ABC Abwehrbataillon 10– ABC Abwehrbataillon 20 |
+|  |  |  | Kompetenzzentrum ABC/ Kampfmittelbeseitigung und Minenräumung, einschliesslich: – Kommando Kampfmittelbeseitigung und Minenräumung– ABC Abwehrbataillon 10– ABC Abwehrbataillon 20 |
 |  |  |  | Kompetenzzentrum Sport der Armee |
 |  | Lehrverband Führungsunterstützung |  |  |
+|  |  |  | Kommando Führungsunterstützung Systeme/Kurse/Support |
 |  | Lehrverband Logistik |  |  |
 |  |  |  | Kompetenzzentrum Veterinärdienst und Armeetiere, einschliesslich Veterinär- und Armeetiereabteilung 13 |
 |  | Personelles der Armee |  |  |
@@ -285,26 +285,28 @@ I
 
 Die nachstehenden Erlasse werden aufgehoben:
 
-- 1. die Verordnung vom 26. November 2003[^12] über die Organisation der Armee;
-- 2. die Verordnung vom 29. März 1995[^13] über den Psychologisch-Pädagogischen Dienst der Armee.
+- 1. die Verordnung vom 26. November 2003[^14] über die Organisation der Armee;
+- 2. die Verordnung vom 29. März 1995[^15] über den Psychologisch-Pädagogischen Dienst der Armee.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^14]
+…[^16]
 
 [^1]: SR 510.10
 [^2]: SR 513.1
 [^3]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4319).
-[^4]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 826).
-[^5]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 826).
+[^4]: Fassung gemäss Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 696).
+[^5]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 696).
 [^6]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 826).
 [^7]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 826).
-[^8]: Fassung gemäss Anhang 7 Ziff. II 4 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405). Berichtigung vom 29. Jan. 2019 (AS 2019 421).
-[^9]: SR 512.21
-[^10]: Eingefügt durch Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4319).
-[^11]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 826).
-[^12]: [AS 2003 4731; 2004 5047; 2005 5253; 2007 79, 5253; 2008 6449; 2009 6499; 2010 6101; 2011 6195; 2012 3415 Ziff. III, 6985; 2013 4465]
-[^13]: [AS 1995 3514; 2009 6667 Anhang 36 Ziff. 6]
-[^14]: Die Änderungen können unter AS 2017 2307 konsultiert werden.
+[^8]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 826).
+[^9]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 826).
+[^10]: Fassung gemäss Anhang 7 Ziff. II 4 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405). Berichtigung vom 29. Jan. 2019 (AS 2019 421).
+[^11]: SR 512.21
+[^12]: Eingefügt durch Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4319).
+[^13]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 826).
+[^14]: [AS 2003 4731; 2004 5047; 2005 5253; 2007 79, 5253; 2008 6449; 2009 6499; 2010 6101; 2011 6195; 2012 3415 Ziff. III, 6985; 2013 4465]
+[^15]: [AS 1995 3514; 2009 6667 Anhang 36 Ziff. 6]
+[^16]: Die Änderungen können unter AS 2017 2307 konsultiert werden.
