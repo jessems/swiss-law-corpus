@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "140.700"
 title: "Transparenzgesetz"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/230363/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260341/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33970"
 format: "pdf"
 ---
@@ -20,20 +20,23 @@ I. Zweck
 §1
 Dieses Gesetz regelt:
 a) die Pflichten von Parteien, politischen Gruppierungen, Kampagnenkomitees,
-Lobbyorganisationen und sonstigen Organisationen (Parteien und sonstige Organisationen) zur Offenlegung der Finanzierung ihrer Wahl- und Abstimmungskampagnen bei Urnengängen, die in die Zuständigkeit von Kanton, Bezirken und Gemeinden fallen;
+Lobbyorganisationen und sonstigen Organisationen (Parteien und sonstige Organisationen) zur Offenlegung der Finanzierung ihrer Wahl- und Abstimmungskampagnen bei Urnengängen, die in die Zuständigkeit von Kanton, Bezirken
+und Gemeinden fallen;
 b) die Pflichten zur Offenlegung der Interessenbindungen von Personen, die in
 Kanton, Bezirken oder Gemeinden für ein öffentliches Amt kandidieren und in
 ein solches gewählt werden und
-c) die Kontrolle dieser Offenlegungspflichten sowie die Sanktionen bei Verletzung dieser Pflichten.
+c) die Kontrolle dieser Offenlegungspflichten sowie die Sanktionen bei Verletzung
+dieser Pflichten.
 II. Offenlegung der Finanzierung
-§23
+§ 23
 
 Geltungsbereich
 
 1 Die Pflicht zur Offenlegung der Finanzierung ihrer Wahl- und Abstimmungskam-
 
-pagnen gilt für alle Parteien und sonstigen Organisationen, die sich an Volkswahlen und Abstimmungen an der Urne beteiligen, welche in die Zuständigkeit von
-Kanton, Bezirken und Gemeinden fallen.
+pagnen gilt für alle Parteien und sonstigen Organisationen, die sich an Volkswahlen
+und Abstimmungen an der Urne beteiligen, welche in die Zuständigkeit von Kanton,
+Bezirken und Gemeinden fallen.
 2 Als Finanzierung gelten finanzielle Zuwendungen und Sachleistungen von natürlichen und juristischen Personen (Spenden).
 3 Anonyme oder unter einem Pseudonym eingehende Spenden werden während
 eines Kalenderjahres zusammengezählt und dürfen bis zu einem Betrag von
@@ -47,7 +50,7 @@ Finanzierung von Wahl- und Abstimmungskampagnen
 
 getierten oder getätigten Aufwendungen für eine kantonale Wahl oder Abstimmung Fr. 10 000.-- und für eine Wahl oder Abstimmung in Bezirk und Gemeinde
 Fr. 5000.-- überschreiten.
-SRSZ 1.2.2023
+SRSZ 1.2.2026
 
 1
 
@@ -100,17 +103,17 @@ Abstimmungen der Bezirke und Gemeinden.
 
 Veröffentlichung
 
-1 Nach der Überprüfung sind die Angaben über die Finanzierung zu veröffentlichen.
+1 Nach der Überprüfung sind die Angaben über die Finanzierung zu veröffentli-
 
+chen.
 2
 
 140.700
 2 Die Budgets für Wahl- und Abstimmungskampagnen sind spätestens im Zeit-
 
 punkt des Versands der Wahl- oder Abstimmungsunterlagen an die Stimmberechtigten zu veröffentlichen.
-
 III. Offenlegung von Interessenbindungen
-§7
+§ 74
 
 Geltungsbereich
 a) Kanton
@@ -120,11 +123,11 @@ a) Kanton
 öffentlichen Ämter:
 a) Kantons- und Regierungsrat;
 b) Kantons-, Verwaltungs-, Straf-, Jugend- und Zwangsmassnahmenrichter;
-c) Erziehungs- und Bankrat;
+c) Erziehungsrat, Bankrat und Verwaltungskommission der Sozialversicherungsanstalt Schwyz;
 d) Beauftragte Person für Öffentlichkeit und Datenschutz und deren Stellvertretung;
 e) Staatsschreiber;
 f) Oberstaatsanwalt und dessen Stellvertretung.
-2 Bei Wahlen in den Ständerat gilt die Pflicht zur Offenlegung der Interessenbindungen ausschliesslich für das Anmeldeverfahren; im Übrigen bleibt das Bundesgesetz über die Bundesversammlung vom 13. Dezember 20024 vorbehalten.
+2 Bei Wahlen in den Ständerat gilt die Pflicht zur Offenlegung der Interessenbindungen ausschliesslich für das Anmeldeverfahren; im Übrigen bleibt das Bundesgesetz über die Bundesversammlung vom 13. Dezember 20025 vorbehalten.
 §8
 
 b) Bezirke und Gemeinden
@@ -152,7 +155,8 @@ d) Mehrheitsbeteiligungen an juristischen Personen des Privatrechts;
 e) politische Ämter in Bund, Kanton, Bezirken und Gemeinden sowie Ämter in
 Kantonalkirche und Kirchgemeinden.
 2 Das Berufsgeheimnis im Sinne des Strafgesetzbuches bleibt vorbehalten.
-SRSZ 1.2.2023
+
+SRSZ 1.2.2026
 
 3
 
@@ -172,10 +176,9 @@ die Vollständigkeit ihrer Angaben.
 
 Überprüfung und Veröffentlichung
 
-1 Bei Ständerats- und Regierungsratswahlen sowie bei Wahlen durch den Kan-
+1 Bei Ständerats- und Regierungsratswahlen sowie bei Wahlen durch den Kantons-
 
-tonsrat prüft die Staatskanzlei, ob alle Kandidierenden ihre Interessenbindungen
-angegeben haben.
+rat prüft die Staatskanzlei, ob alle Kandidierenden ihre Interessenbindungen angegeben haben.
 2 Bei Kantonsratswahlen, bei Wahlen in die Exekutiven und Legislativen von Bezirken und Gemeinden sowie bei Bezirks- und Kantonsrichterwahlen prüft die
 Bezirks- oder Gemeindekanzlei, ob alle Kandidierenden ihre Interessenbindungen
 angegeben haben.
@@ -208,15 +211,17 @@ Datenschutz
 1 Die Bearbeitung der Personendaten im öffentlichen Register richtet sich nach
 
 dem Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz vom
-23. Mai 20075.
+23. Mai 20076.
 4
 
 140.700
 2 Der Präsident der Behörde oder des Gerichts sorgt für die Einhaltung der Daten-
 
 schutzbestimmungen.
-3 Die Angaben über die Interessenbindungen von Kandidierenden, die nicht gewählt wurden, und von Amtsinhabern, die ausscheiden, sind umgehend zu löschen. Angaben über die Finanzierung von Wahl- und Abstimmungskampagnen
-und Parteispenden sind nach einem Jahr zu löschen.
+3 Die Angaben über die Interessenbindungen von Kandidierenden, die nicht ge-
+
+wählt wurden, und von Amtsinhabern, die ausscheiden, sind umgehend zu löschen.
+Angaben über die Finanzierung von Wahl- und Abstimmungskampagnen und Parteispenden sind nach einem Jahr zu löschen.
 V. Straf- und Schlussbestimmungen
 § 15
 
@@ -237,18 +242,20 @@ Offenlegungspflichten der zuständigen Exekutive den Erlass einer Bussenverfügu
 Änderungen bisherigen Rechts
 
 Die nachfolgenden Erlasse werden wie folgt geändert:
-1. Wahl- und Abstimmungsgesetz (WAG) vom 15. Oktober 1970 6
+1. Wahl- und Abstimmungsgesetz (WAG) vom 15. Oktober 19707
 § 7 Abs. 1
 1 Als Mitglied des Ständerates, einer kantonalen Behörde sowie einer Behörde
 eines Bezirks oder einer Gemeinde ist grundsätzlich jede im Kanton stimmberechtigte Person wählbar, die gültig vorgeschlagen worden ist.
 § 19 Abs. 2 Bst. d (neu) und Abs. 3 Bst. c (neu)
+
 2 (Die Veröffentlichung für Wahlen muss enthalten:)
-d) den Hinweis auf die Pflicht zur Offenlegung der Finanzierung und der Interessenbindungen gemäss Transparenzgesetz vom 6. Februar 2019 7.
+
+d) den Hinweis auf die Pflicht zur Offenlegung der Finanzierung und der Interessenbindungen gemäss Transparenzgesetz vom 6. Februar 20198.
 3 (Die Veröffentlichung für Abstimmungen muss enthalten:)
-c) den Hinweis auf die Pflicht zur Offenlegung der Finanzierung gemäss Transparenzgesetz vom 6. Februar 2019 8.
+c) den Hinweis auf die Pflicht zur Offenlegung der Finanzierung gemäss Transparenzgesetz vom 6. Februar 20199.
 § 36 Abs. 1
 1 Bei Majorzwahlen kann nur mit einem amtlichen gedruckten oder leeren Wahlzettel gültig gewählt werden. Das Abändern und das Ausfüllen haben handschriftlich zu erfolgen.
-SRSZ 1.2.2023
+SRSZ 1.2.2026
 
 5
 
@@ -259,29 +266,31 @@ e) andere als amtliche Wahlzettel.
 Abs. 2 wird aufgehoben.
 Bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
 § 40 Abs. 3 (neu)
+
 3 Die Stimme kann nur für Personen abgegeben werden, die im Anmeldeverfahren
+
 gültig zur Wahl vorgeschlagen worden sind.
-2. Kantonsratswahlgesetz (KRWG) vom 17. Dezember 20149
+
+2. Kantonsratswahlgesetz (KRWG) vom 17. Dezember 201410
 § 4 Abs. 3
 3 Die Vorgeschlagenen sind im Wahlvorschlag mit Namen und Vornamen, Geburtsdatum, Berufsbezeichnung sowie Wohnadresse einschliesslich Postleitzahl anzugeben. Zudem haben die Vorgeschlagenen gleichzeitig ihre Interessenbindungen
-gemäss Transparenzgesetz vom 6. Februar 201910 offenzulegen.
+gemäss Transparenzgesetz vom 6. Februar 201911 offenzulegen.
 3. Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April
-197711
+197712
 § 2b
 Offenlegung von Interessenbindungen
 Mitglieder des Kantonsrates und Personen, die für den Kantonsrat kandidieren,
-legen ihre Interessenbindungen gemäss Transparenzgesetz vom 6. Februar 2019
-12 offen.
+legen ihre Interessenbindungen gemäss Transparenzgesetz vom 6. Februar 201913
+offen.
 § 79
 Offenlegung von Interessenbindungen
-Personen, auf die das Transparenzgesetz vom 6. Februar 201913anwendbar ist,
+Personen, auf die das Transparenzgesetz vom 6. Februar 201914anwendbar ist,
 legen ihre Interessenbindungen nach dessen Vorschriften offen.
-4. Justizgesetz vom 18. November 200914
+4. Justizgesetz vom 18. November 200915
 § 34 Abs. 5
 5 Die neu zu besetzenden Richterstellen sind zusätzlich zur Ankündigung der
-Wahl öffentlich auszuschreiben. In der Ausschreibung ist auf die Pflicht zur Offenlegung von Interessenbindungen gemäss Transparenzgesetz vom 6. Juli 201915
+Wahl öffentlich auszuschreiben. In der Ausschreibung ist auf die Pflicht zur Offenlegung von Interessenbindungen gemäss Transparenzgesetz vom 6. Juli 201916
 hinzuweisen.
-
 § 17
 
 Referendum, Veröffentlichung, Inkrafttreten
@@ -289,33 +298,37 @@ Referendum, Veröffentlichung, Inkrafttreten
 1 Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantons-
 
 verfassung.
-2 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+2 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsamm-
+
+lung aufgenommen.
 3 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens.16
+
+des Inkrafttretens.17
 
 6
 
 140.700
-1 GS 25-45 mit Änderungen vom 17. November 2021 (GS 26-57).
-2 Angenommen in der Volksabstimmung vom 19. Mai 2019 mit 24 713 Ja gegen 20 687 Nein (Abl
-
+﻿1 GS 25-45 mit Änderungen vom 17. November 2021 (GS 26-57) und vom 21. Mai 2025 (Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über
+die Invalidenversicherung, GS 27-67h).
+﻿2 Angenommen in der Volksabstimmung vom 19. Mai 2019 mit 24 713 Ja gegen 20 687 Nein (Abl
 2019 1204).
-3 Abs. 3 in der Fassung vom 17. November 2021.
-4 SR 171.10.
-5 SRSZ 140.410.
-6 SRSZ 120.100.
-7 SRSZ 140.700.
-8 SRSZ 140.700.
-9 SRSZ 120.200.
-10 SRSZ 140.700.
-11 SRSZ 142.110.
-12 SRSZ 140.700.
-13 SRSZ 140.700.
-14 SRSZ 231.110.
-15 SRSZ 140.700.
-16 1. Juli 2022 (Abl 2022 1366); Änderungen vom 17. November 2021 am 1. Juli 2022 (Abl 2022
-1366) in Kraft getreten.
+﻿3 Abs. 3 in der Fassung vom 17. November 2021.
+﻿4 § 7 Abs. 1 Bst. c in der Fassung vom 21. Mai 2025.
+﻿5 SR 171.10.
+﻿6 SRSZ 140.410.
+﻿7 SRSZ 120.100.
+﻿8 SRSZ 140.700.
+﻿9 SRSZ 140.700.
+﻿10 SRSZ 120.200.
+﻿11 SRSZ 140.700.
+﻿12 SRSZ 142.110.
+﻿13 SRSZ 140.700.
+﻿14 SRSZ 140.700.
+﻿15 SRSZ 231.110.
+﻿16 SRSZ 140.700.
+﻿17 1. Juli 2022 (Abl 2022 1366); Änderungen vom 17. November 2021 am 1. Juli 2022 (Abl 2022
+1366) und vom 21. Mai 2025 am 1. Januar 2026 (Abl 2025 2274) in Kraft getreten.
 
-SRSZ 1.2.2023
+SRSZ 1.2.2026
 
 7
