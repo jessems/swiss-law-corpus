@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui tenori massimi di contaminanti (Ordinanza sui contaminanti, OCont)"
 short: "OCont"
 lang: "it"
-version: "2025-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20250908/it/xml/fedlex-data-admin-ch-eli-cc-2017-156-20250908-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2017-156-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI <br>sui tenori massimi di contaminanti
 
 (Ordinanza sui contaminanti, OCont)
 
-del 16 dicembre 2016 (Stato 8 settembre 2025)
+del 16 dicembre 2016 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -144,21 +144,17 @@ La deroga di cui al capoverso 2 non si applica alle aziende che:
 
 Le derrate alimentari che non soddisfano i requisiti della presente ordinanza possono essere fabbricate o importate secondo il diritto anteriore fino al 30 aprile 2018. Esse possono essere consegnate ai consumatori fino a esaurimento delle scorte.
 
-###### Art. 8a[^17] Disposizione transitoria della modifica del 27 maggio 2020
+###### Art. 8a[^17]
 
-<sup>1</sup> Le derrate alimentari non conformi agli allegati 2–4, 8 e 9 della modifica del 27 maggio 2020 possono essere importate e fabbricate secondo il diritto anteriore sino al 31 dicembre 2020 e consegnate ai consumatori fino a esaurimento delle scorte.
-
-<sup>2</sup> Le misure da adottare secondo gli articoli 5a e 5b devono essere attuate entro il 30 giugno 2021.
-
-###### Art. 8b[^18] Disposizione transitoria della modifica dell’8 dicembre 2023
-
-<sup>1</sup> Le derrate alimentari non conformi alla modifica dell’8 dicembre 2023 possono essere importate e fabbricate secondo il diritto anteriore sino al 31 gennaio 2025 e consegnate ai consumatori fino a esaurimento delle scorte.
-
-<sup>2</sup> In deroga al capoverso 1, le derrate alimentari che non rispettano i tenori massimi di sostanze perfluoroalchiliche (PFAS) secondo l’allegato 8*a* possono essere importate e fabbricate secondo il diritto anteriore sino al 31 luglio 2024 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
+###### Art. 8b[^18]
 
 ###### Art. 8c[^19] Disposizione transitoria relativa alla modifica del 2 giugno 2025
 
 Le derrate alimentari non conformi alla modifica del 2 giugno 2025 possono ancora essere importate e fabbricate secondo il diritto anteriore sino al 30 giugno 2026 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
+
+###### Art. 8d[^20] Disposizione transitoria della modifica del 26 novembre 2025
+
+Le derrate alimentari non conformi alla modifica del 26 novembre 2025 possono ancora essere importate e fabbricate secondo il diritto anteriore sino al 30 giugno 2026 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
 
 ###### Art. 9 Entrata in vigore
 
@@ -176,7 +172,7 @@ Allegato 1
 
 2 In assenza di indicazioni sul tipo di coltivazione dell’insalata, si applica il tenore massimo più severo per il nitrato.
 
-3 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria come definiti nell’allegato 1 dell’ordinanza del DFI del 16 dicembre 2016[^20] concernente i livelli massimi per i residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA). Il tenore massimo per la frutta non si applica alla frutta con guscio.
+3 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria come definiti nell’allegato 1 dell’ordinanza del DFI del 16 dicembre 2016[^21] concernente i livelli massimi per i residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA). Il tenore massimo per la frutta non si applica alla frutta con guscio.
 
 ## Parte B: tabella
 
@@ -244,7 +240,7 @@ In assenza di un’indicazione chiara attestante che la destinazione di utilizza
 
 Per le arachidi e gli altri semi oleosi da sottoporre a pressatura, sono ammesse eccezioni per quanto riguarda il rispetto dei tenori massimi definiti nella parte B per i prodotti da sottoporre a cernita o ad altro trattamento fisico prima del consumo umano o dell’utilizzazione quali ingredienti di derrate alimentari. In questo caso le partite devono recare un’etichettatura che ne specifichi chiaramente l’utilizzazione, compresa l’indicazione «prodotto da sottoporre a pressatura per la produzione di olio vegetale raffinato». Tale indicazione deve comparire sull’etichetta di ogni unità d’imballaggio quale sacco o cassa e sui documenti di accompagnamento. La destinazione finale deve essere un impianto di pressatura.
 
-10 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria secondo la definizione di cui all’allegato 1 OAOVA[^21]. Il tenore massimo per la frutta non si applica alla frutta con guscio.
+10 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria secondo la definizione di cui all’allegato 1 OAOVA[^22]. Il tenore massimo per la frutta non si applica alla frutta con guscio.
 
 11 Il tenore massimo degli alcaloidi della *Claviceps* spp. si riferisce al limite inferiore («lower bound») della somma dei seguenti dodici alcaloidi della *Claviceps* spp:
 
@@ -331,12 +327,9 @@ Nella somma del limite inferiore il contributo di ciascun epimero non quantifica
 | " | prodotti di macinazione di cereali | 600 µg/kg | eccetto prodotti di macinazione di mais e riso |
 | " | prodotti di macinazione di mais | 750 µg/kg | destinati al consumo umano diretto |
 | " | prodotti di macinazione di mais | 1000 µg/kg | non destinati al consumo umano diretto |
-| Fumonisine (somma di B<sub>1</sub> e B<sub>2</sub>) | cereali e altri alimenti a base di mais destinati ai lattanti e ai bambini piccoli | 200 µg/kg |  |
-| " | cereali da colazione e merende a base di mais | 800 µg/kg |  |
-| " | farina e prodotti della molitura del mais ottenuti per soffiatura o tostatura | 2000 µg/kg | con una grandezza delle particelle ≤ 500 micrometri, non destinati al consumo umano diretto |
-| " | mais destinato al consumo umano diretto | 1000 µg/kg | eccetto cereali da colazione e merende a base di mais nonché alimenti a base di mais e altri alimenti destinati ai lattanti e ai bambini piccoli; prodotti a base di mais destinati al consumo umano diretto |
-| " | mais non trasformato | 4000 µg/kg | eccetto mais non trasformato destinato alla molitura ad umido |
-| " | prodotti della molitura del mais sotto forma di semole, semolini e agglomerati in forma di pellet | 1400 µg/kg | con una grandezza delle particelle > 500 micrometri, non destinati al consumo umano diretto |
+| Fumonisine (somma di B<sub>1</sub> e B<sub>2</sub>) | cereali da colazione e merende a base di mais | 800 µg/kg |  |
+| " | prodotti della molitura del mais | 1400 µg/kg | meno del 90 %, misurato in peso, delle particelle del prodotto della molitura presenta dimensioni ≤ 500 micrometri, non destinati al consumo umano diretto |
+| " | farina di mais e prodotti della molitura del mais | 2000 µg/kg | almeno il 90 %, misurato in peso, delle particelle del prodotto della molitura presenta dimensioni ≤ 500 micrometri, non destinati al consumo umano diretto |
 | Ocratossina A | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 0,5 µg/kg |  |
 | " | alimenti a fini medici speciali destinati ai lattanti e ai bambini nella prima infanzia | 0,5 µg/kg |  |
 | " | bevande analcoliche a base di malto | 3 µg/kg |  |
@@ -408,13 +401,12 @@ Nella somma del limite inferiore il contributo di ciascun epimero non quantifica
 | Zearalenone | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini | 20 µg/kg | eccetto prodotti a base di riso (prodotti di cui il riso o i prodotti trasformati a base di riso sono gli unici ingredienti cerealicoli) |
 | " | cereali, crusca e germe, destinati al consumo umano diretto farina di cereali e semola | 75 µg/kg | eccetto mais destinato al consumo umano diretto, merende e cereali da colazione; eccetto prodotti della molitura del mais sotto forma di semole, semolini e agglomerati in forma di pellet ed eccetto altri alimenti destinati ai lattanti e ai bambini piccoli; eccetto riso e prodotti a base di riso (prodotti di cui il riso o i prodotti trasformati a base di riso sono gli unici ingredienti cerealicoli) |
 | " | cereali, non trasformati | 100 µg/kg | eccetto mais non trasformato e riso |
-| " | derrate alimentari trasformate a base di mais, destinate ai lattanti e ai bambini piccoli | 20 µg/kg |  |
-| " | farina e prodotti della molitura del mais ottenuti per soffiatura o tostatura | 300 µg/kg | con una grandezza delle particelle ≤ 500 micrometri, non destinati al consumo umano diretto |
+| " | farina di mais e prodotti della molitura del mais | 300 µg/kg | almeno il 90 %, misurato in peso, delle particelle del prodotto della molitura presenta dimensioni ≤ 500 micrometri, non destinati al consumo umano diretto |
 | " | mais destinato al consumo umano diretto, merende a base di mais e cereali da colazione a base di mais | 100 µg/kg |  |
 | " | mais, non trasformato | 350 µg/kg | eccetto mais non trasformato destinato alla molitura ad umido |
 | " | olio di mais | 400 µg/kg | Raffinato |
 | " | pane, prodotti della pasticceria, biscotteria, merende a base di cereali e cereali da colazione | 50 µg/kg | eccetto merende a base di mais e cereali da colazione a base di mais; eccetto prodotti a base di riso (prodotti di cui il riso o i prodotti trasformati a base di riso sono gli unici ingredienti cerealicoli); compresi i piccoli prodotti da forno |
-| " | prodotti della molitura del mais sotto forma di semole, semolini e agglomerati in forma di pellet | 200 µg/kg | con una grandezza delle particelle > 500 micrometri, non destinati al consumo umano diretto |
+| " | prodotti della molitura del mais | 200 µg/kg | meno del 90 %, misurato in peso, delle particelle del prodotto della molitura presenta dimensioni ≤ 500 micrometri, non destinati al consumo umano diretto |
 
 Allegato 3
 
@@ -438,7 +430,7 @@ Allegato 3
 
 7 I tenori massimi per i cereali si applicano ai chicchi.
 
-8 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria secondo la definizione di cui all’allegato 1 OAOVA[^22]. Il tenore massimo per la frutta non si applica alla frutta con guscio.
+8 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria secondo la definizione di cui all’allegato 1 OAOVA[^23]. Il tenore massimo per la frutta non si applica alla frutta con guscio.
 
 9 Il tenore massimo per la frutta con guscio non si applica alla frutta con guscio destinata alla pressatura e alla raffinazione di olio, purché la frutta con guscio pressata restante non sia immessa sul mercato come derrata alimentare. Nel caso in cui la frutta con guscio pressata restante sia immessa sul mercato come derrata alimentare, si applica il tenore massimo, tenendo conto dell’articolo 4 capoversi 1 e 2.
 
@@ -481,7 +473,7 @@ Allegato 3
 | " | " | 0,005 | liquido |
 | " | alimenti per lattanti e alimenti di proseguimento a base di isolati proteici della soia, soli o mescolati a proteine di latte vaccino | 0,02 | in polvere |
 | " | " | 0,01 | liquido |
-| " | alimenti per sportivi con un tenore definito di vitamine e sali minerali o altre sostanze rilevanti per sportivi | 1 | eccetto le bevande e i prodotti composti esclusivamente o principalmente da alghe marine essiccate, da prodotti derivati da alghe marine o da molluschi bivalvi essiccati |
+| " | alimenti per sportivi con un tenore definito di vitamine e sali minerali o altre sostanze rilevanti per sportivi | 1 | eccetto bevande e prodotti costituiti almeno per l’80 % da alghe marine essiccate, da prodotti derivati da alghe marine o da molluschi bivalvi essiccati |
 | " | ananas | 0,02 |  |
 | " | arachidi | 0,2 |  |
 | " | bacche e piccoli frutti | 0,03 | eccetto i lamponi |
@@ -516,8 +508,8 @@ Allegato 3
 | " | glutine di frumento | 0,15 |  |
 | " | granchi e crostacei analoghi *(Brachyura* e *Anomura*) | 0,5 | muscolo delle appendici |
 | " | grano duro | 0,18 |  |
-| " | integratori alimentari | 1 | eccetto integratori alimentari composti esclusivamente o principalmente da alghe marine essiccate, da prodotti derivati da alghe marine o da molluschi bivalvi essiccati |
-| " | integratori alimentari composti esclusivamente o principalmente da alghe marine essiccate, da prodotti derivati da alghe marine o da molluschi bivalvi essiccati | 3 |  |
+| " | integratori alimentari | 1 | eccetto integratori alimentari costituiti almeno per l’80 % da alghe marine essiccate, da prodotti derivati da alghe marine o da molluschi bivalvi essiccati |
+| " | integratori alimentari costituiti almeno per l’80 % da alghe marine essiccate, da prodotti derivati da alghe marine o da molluschi bivalvi essiccati | 3 |  |
 | " | kiwi | 0,02 |  |
 | " | lamponi | 0,04 |  |
 | " | legumi | 0,04 |  |
@@ -900,6 +892,7 @@ Allegato 7
 |---|---|---|---|
 | Sostanza | Derrata alimentare | Tenore massimo<br>(mg/kg) | Osservazioni |
 | Melamina | alimenti per lattanti e alimenti di proseguimento in polvere | 1 | il tenore massimo non si applica per le derrate alimentari per le quali può essere dimostrato che il livello di melamina superiore a 2,5 mg/kg è una conseguenza dell’uso autorizzato di ciromazina come insetticida; il livello di melamina non deve superare il livello di ciromazina. |
+| " | alimenti per lattanti e alimenti di proseguimento, liquidi | 0,15 | il tenore massimo non si applica per le derrate alimentari per le quali può essere dimostrato che il livello di melamina superiore a 2,5 mg/kg è una conseguenza dell’uso autorizzato di ciromazina come insetticida; il livello di melamina non deve superare il livello di ciromazina |
 | " | derrate alimentari in generale | 2,5 | eccetto alimenti per lattanti e alimenti di proseguimento; il tenore massimo non si applica per le derrate alimentari per le quali può essere dimostrato che il livello di melamina superiore a 2,5 mg/kg è una conseguenza dell’uso autorizzato di ciromazina come insetticida; il livello di melamina non deve superare il livello di ciromazina. |
 
 Allegato 8
@@ -954,7 +947,7 @@ Allegato 8
 
 3 I tenori massimi per gli alcaloidi oppiacei si riferiscono alla somma di morfina e codeina, dove al tenore di codeina è applicato un fattore di 0,2. Il tenore massimo si riferisce pertanto alla somma di morfina + 0,2 × codeina.
 
-4 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria secondo la definizione di cui all’allegato 1 OAOVA[^23]. Il tenore massimo per la frutta non si applica alla frutta a guscio.
+4 Per la frutta, la verdura e i cereali si fa riferimento ai prodotti elencati nella rispettiva categoria secondo la definizione di cui all’allegato 1 OAOVA[^24]. Il tenore massimo per la frutta non si applica alla frutta a guscio.
 
 5 Il tenore massimo per l’acido cianidrico, compreso l’acido cianidrico combinato con glicosidi cianogenetici, non si applica ai semi di lino non trasformati interi, macinati, moliti, frantumati o tritati e alle mandorle amare non trasformate intere, macinate, molite, frantumate o tritate destinate al consumatore in piccole quantità laddove vi è l’avvertenza «Da consumarsi previa cottura. Non consumare crudi!». I semi di lino interi, macinati, moliti, frantumati o tritati che presentano l’avvertenza devono rispettare il tenore massimo di 250 mg/kg di acido cianidrico.
 
@@ -967,6 +960,8 @@ Allegato 8
 | Sostanza | Derrata alimentare | Tenore massimo | Osservazioni |
 | Atropina | alimenti a base di cereali e altri alimenti destinati a lattanti e bambini piccoli contenenti miglio, sorgo, grano saraceno, mais o loro prodotti derivati | 1 µg/kg | riferito ai prodotti nella forma in cui vengono messi in vendita |
 | Acido cianidrico, compreso lʼacido cianidrico legato in glicosidi cianogenici | farina di manioca e farina di tapioca | 10 mg/kg |  |
+| " | acquavite di frutta a nocciolo | 70 mg/l | riferito all’alcool puro; totale come HCN |
+| " | acquavite di vinaccia di frutta a nocciolo | 70 mg/l | " |
 | " | mandorle | 35 mg/kg | non trasformate intere, macinate, molite, frantumate o tritate destinate al consumatore |
 | " | radice di manioca | 50 mg/kg | fresca, pelata |
 | " | semi di albicocca | 20 mg/kg | non trasformati interi, macinati, moliti, frantumati o tritati destinati al consumatore |
@@ -1124,7 +1119,7 @@ Allegato 9
 | PSP (paralytic shellfish poison) | " | 800 µg/kg | somma |
 | Sassitossina | " |  | vedi PSP |
 | Tossina botulinica | derrate alimentari in generale | nr | il metodo più sensibile |
-| Yessotossine | molluschi bivalvi | 3500 µg/kg | in equivalente yessotossine |
+| Yessotossine | Molluschi bivalvi | 3750 µg/kg | in equivalente yessotossine |
 | Contaminanti derivanti dalla produzione di gelatina e collagene |  |  |  |
 | Anidride solforosa (SO<sub>2</sub>) | collagene | 50 mg/kg |  |
 | " | gelatina | 50 mg/kg |  |
@@ -1132,12 +1127,12 @@ Allegato 9
 | " | gelatina | 10 mg/kg |  |
 | Contaminanti derivanti dalla produzione di bevande alcoliche |  |  |  |
 | Carbammato d’etile | bevande spiritose | 1 mg/l | non applicabile a bevande spiritose con data di produzione antecedente al 2003 (data di distillazione) |
-| Cianuro d’idrogeno | acquavite di frutta a nocciolo | 70 mg/l | riferito all’alcool puro; totale come HCN |
-| " | acquavite di vinaccia di frutta a nocciolo | 70 mg/l | " |
 | Metanolo | acquavite di albicocche | 1200 g/hl | riferito all’alcool puro |
 | " | acquavite di bacche di ginepro | 1350 g/hl | " |
 | " | acquavite di bacche di sambuco | 1350 g/hl | " |
 | " | acquavite di frutta o di verdura | 1000 g/hl | altra; riferito all’alcool puro |
+| " | acquavite di frutti del sorbo ciavardello | 1350 g/hl | riferito all’alcool puro; totale come HCN |
+| " | acquavite di frutti del sorbole | 1350 g/hl | riferito all’alcool puro; totale come HCN |
 | " | acquavite di lamponi | 1200 g/hl | riferito all’alcool puro |
 | " | acquavite di mele | 1200 g/hl | " |
 | " | acquavite di mele cotogne | 1350 g/hl | " |
@@ -1149,6 +1144,7 @@ Allegato 9
 | " | acquavite di prugne | 1200 g/hl | " |
 | " | acquavite di residui di frutta | 1500 g/hl | " |
 | " | acquavite di ribes | 1350 g/hl | da ribes rossi e/o neri; riferito all’alcool puro |
+| " | acquavite di rosa canina | 1350 g/hl | riferito all’alcool puro; totale come HCN |
 | " | acquavite di sidro di mele e pere | 1000 g/hl | compresa l’acquavite di sidro di mele e pere; riferito all’alcool puro |
 | " | acquavite di sorbo | 1350 g/hl | riferito all’alcool puro |
 | " | acquavite di susine | 1200 g/hl | " |
@@ -1167,7 +1163,6 @@ Allegato 9
 | " | paste alimentari | 2 mg/kg | prodotti con ingredienti di canapa; riferito alla sostanza secca |
 | " | semi di canapa | 10 mg/kg | riferito alla massa secca |
 | " | tè di erbe e di frutti | 200 µg/kg | prodotti con ingredienti di canapa; riferito alla preparazione pronta al consumo, 15 g di parti di pianta per kg d’acqua, aspergere con acqua bollente e mantenere a una temperatura di 85 °C per 30 minuti |
-| Morfina | semi di papavero | 30 mg/kg | calcolato come base |
 | Tetraidrocannabinolo, Delta 9- | articoli di panetteria e di biscotteria | 2 mg/kg | prodotti con ingredienti di canapa; riferito alla sostanza secca |
 | " | bevande alcoliche | 200 µg/kg | eccetto bevande spiritose; prodotti con ingredienti di canapa |
 | " | bevande senz’alcool | 200 µg/kg | prodotti con ingredienti di canapa; riferito alla preparazione pronta al consumo |
@@ -1176,9 +1171,9 @@ Allegato 9
 
 ## Parte C: metodi
 
-1 Se sono esaminate derrate alimentari per controllarne il tenore di ulteriori tossine microbiche, devono essere considerati i requisiti di cui all’allegato III del regolamento (UE) 2074/2005<sup>[^24]</sup>.
+1 Se sono esaminate derrate alimentari per controllarne il tenore di ulteriori tossine microbiche, devono essere considerati i requisiti di cui all’allegato III del regolamento (UE) 2074/2005<sup>[^25]</sup>.
 
-2 Se sono esaminate derrate alimentari per controllarne il tenore di contaminanti derivanti dalla produzione di gelatina e collagene, si applicano i requisiti secondo la *Pharmacopea europea*, 10<sup>a</sup> edizione (Ph. Eur. 10) del novembre 2018<sup>[^25]</sup>.
+2 Se sono esaminate derrate alimentari per controllarne il tenore di contaminanti derivanti dalla produzione di gelatina e collagene, si applicano i requisiti secondo la *Pharmacopea europea*, 10<sup>a</sup> edizione (Ph. Eur. 10) del novembre 2018<sup>[^26]</sup>.
 
 Allegato 10
 
@@ -1295,7 +1290,7 @@ Allegato 11
 
 ## Parte B: metodi
 
-Le derrate alimentari devono essere esaminate per il controllo del tenore di acrilammide secondo i requisiti di cui all’allegato III del regolamento (UE) 2017/2158 della Commissione del 20 novembre 2017[^26].
+Le derrate alimentari devono essere esaminate per il controllo del tenore di acrilammide secondo i requisiti di cui all’allegato III del regolamento (UE) 2017/2158 della Commissione del 20 novembre 2017[^27].
 
 [^1]: RS 817.02
 [^2]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
@@ -1313,13 +1308,14 @@ Le derrate alimentari devono essere esaminate per il controllo del tenore di acr
 [^14]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
 [^15]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
 [^16]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^17]: Introdotto dalla cifra I dell’O dell’USAV del 12 mar. 2018 (RU 2018 1539). Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2317).
-[^18]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 847).
-[^19]: Introdotto dalla cifra I dell’O del USAV del 2 giu. 2025, in vigore dal 1° lug. 2025 (RU 2025 391)
-[^20]: RS 817.021.23
+[^17]: Introdotto dalla cifra I dell’O dell’USAV del 12 mar. 2018 (RU 2018 1539). Abrogato dalla cifra I dell’O dell’USAV del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 809).
+[^18]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023 (RU 2023 847). Abrogato dalla cifra I dell’O dell’USAV del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 809).
+[^19]: Introdotto dalla cifra I dell’O dell’USAV del 2 giu. 2025, in vigore dal 1° lug. 2025 (RU 2025 391)
+[^20]: Introdotto dalla cifra I dell’O dell’USAV del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 809).
 [^21]: RS 817.021.23
 [^22]: RS 817.021.23
 [^23]: RS 817.021.23
-[^24]: Regolamento (CE) n. 2074/2005 della Commissione, del 5 dicembre 2005, recante modalità di attuazione relative a taluni prodotti di cui al regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio e all’organizzazione di controlli ufficiali a norma dei regolamenti del Parlamento europeo e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004, deroga al regolamento (CE) n. 852/2004 del Parlamento europeo e del Consiglio e modifica dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005, pag. 27; modificato da ultimo dal regolamento di esecuzione (UE) 2019/1139, GU L 180 del 4.7.2019, pag. 12.
-[^25]: La versione originale della Pharmacopea europea è edita dal Consiglio d’Europa. L’edizione originale francese può essere ottenuta presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch , alle condizioni previste dall’ordinanza del 19 nov. 2014 sugli emolumenti per le pubblicazioni. (OEm-Pub; RS 172.041.11). Fino alla pubblicazione della versione tedesca, le bozze di singoli testi in lingua tedesca sono ottenibili presso la divisione della Farmacopea dell’Istituto svizzero per gli agenti terapeutici (Swissmedic).
-[^26]: Regolamento (UE) 2017/2158 della Commissione, del 20 novembre 2017, che istituisce misure di attenuazione e livelli di riferimento per la riduzione della presenza di acrilammide negli alimenti, GU L 304 del 21.11.2017, pag. 24.
+[^24]: RS 817.021.23
+[^25]: Regolamento (CE) n. 2074/2005 della Commissione, del 5 dicembre 2005, recante modalità di attuazione relative a taluni prodotti di cui al regolamento (CE) n. 853/2004 del Parlamento europeo e del Consiglio e all’organizzazione di controlli ufficiali a norma dei regolamenti del Parlamento europeo e del Consiglio (CE) n. 854/2004 e (CE) n. 882/2004, deroga al regolamento (CE) n. 852/2004 del Parlamento europeo e del Consiglio e modifica dei regolamenti (CE) n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005, pag. 27; modificato da ultimo dal regolamento di esecuzione (UE) 2019/1139, GU L 180 del 4.7.2019, pag. 12.
+[^26]: La versione originale della Pharmacopea europea è edita dal Consiglio d’Europa. L’edizione originale francese può essere ottenuta presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch , alle condizioni previste dall’ordinanza del 19 nov. 2014 sugli emolumenti per le pubblicazioni. (OEm-Pub; RS 172.041.11). Fino alla pubblicazione della versione tedesca, le bozze di singoli testi in lingua tedesca sono ottenibili presso la divisione della Farmacopea dell’Istituto svizzero per gli agenti terapeutici (Swissmedic).
+[^27]: Regolamento (UE) 2017/2158 della Commissione, del 20 novembre 2017, che istituisce misure di attenuazione e livelli di riferimento per la riduzione della presenza di acrilammide negli alimenti, GU L 304 del 21.11.2017, pag. 24.
