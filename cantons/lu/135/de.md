@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "135"
 title: "Reglement der Luzerner Pensionskasse"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237004/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260541/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11857"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 135
 Reglement
 der Luzerner Pensionskasse
 (LUPK-Reglement)
-vom 12. Dezember 2013 (Stand 1. Januar 2024)
+vom 12. Dezember 2013 (Stand 1. Januar 2026)
 
 1 Allgemeine Bestimmungen
 Art. 1
@@ -1596,8 +1596,7 @@ Art. 59
 
 Aufgaben
 Die Versammlung der Versicherten hat folgende Aufgaben:
-a. * Wahl von sechs Vorstandsmitgliedern als Arbeitnehmervertretung, vorbehältlich
-einer stillen Wahl gemäss Wahlreglement,
+a. * …
 b.
 Stellungnahmen zu Änderungen dieses Reglements, welche wesentliche Auswirkungen auf die Rechte und Pflichten der Versicherten haben,
 c.
@@ -1607,8 +1606,8 @@ Antragstellung zuhanden des Vorstandes.
 Art. 60
 
 Versammlung der Versicherten
-Die Versammlung der Versicherten wird einberufen für Wahlen und bei Änderungen
-des Reglements gemäss Art. 59b.
+Die Versammlung der Versicherten wird einberufen bei Änderungen des Reglements
+gemäss Art. 59a. *
 1
 
 2
@@ -1630,8 +1629,7 @@ Die Versammlung der Versicherten wird durch den Vorstand einberufen. Die Einladu
 Die Präsidentin oder der Präsident des Vorstandes leitet in der Regel die Versammlung.
 3
 
-Beschlüsse bedürfen des absoluten Mehrs der Stimmen. Bei Wahlen gemäss Art. 55.2
-gelten die Bestimmungen des Wahlreglements. *
+Beschlüsse bedürfen des absoluten Mehrs der Stimmen. *
 
 4.4 Organisationsrechtliche Stellung, Aufsicht, Kontrolle
 Art. 62
@@ -3458,6 +3456,9 @@ Art. 57
 Art. 57 Abs. 1
 Art. 57 Abs. 2
 Art. 59 Abs. 1, a.
+Art. 59 Abs. 1, a.
+Art. 60 Abs. 1
+Art. 61 Abs. 3
 Art. 61 Abs. 3
 Art. 61 Abs. 3
 Art. 69
@@ -3526,8 +3527,11 @@ G 2020-079
 22.06.2022
 22.06.2022
 22.06.2022
+28.01.2026
+28.01.2026
 02.09.2020
 22.06.2022
+28.01.2026
 02.09.2020
 02.09.2020
 30.01.2018
@@ -3581,8 +3585,11 @@ G 2020-079
 01.07.2022
 01.07.2022
 01.07.2022
+01.01.2026
+01.01.2026
 01.01.2021
 01.07.2022
+01.01.2026
 01.01.2021
 01.01.2021
 01.01.2019
@@ -3634,6 +3641,9 @@ aufgehoben
 aufgehoben
 Titel geändert
 geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -3691,8 +3701,11 @@ G 2022-045
 G 2022-045
 G 2022-045
 G 2022-045
+2026-028
+2026-028
 G 2020-079
 G 2022-045
+2026-028
 G 2020-079
 G 2020-079
 G 2018-058
@@ -4157,20 +4170,20 @@ Art. 45 Abs. 4
 Art. 46 Abs. 1
 Art. 47 Abs. 1
 Art. 47 Abs. 1, Tabelle,
-"Beiträge Versicherte: Risiko (0,7%) / Verwaltung
-(0,1%)"
-Art. 47 Abs. 1, Tabelle,
 "18–24" / "Beiträge Versicherte: Risiko (0,7%) /
 Verwaltung (0,1%)"
 Art. 47 Abs. 1, Tabelle,
-"18–24" / "Beiträge Versicherte: Total"
-Art. 47 Abs. 1, Tabelle,
-"Beiträge Arbeitgeber: Risiko (0,9%) / Verwaltung
+"Beiträge Versicherte: Risiko (0,7%) / Verwaltung
 (0,1%)"
+Art. 47 Abs. 1, Tabelle,
+"18–24" / "Beiträge Versicherte: Total"
 Art. 47 Abs. 1, Tabelle,
 "18–24" / "Beiträge
 Arbeitgeber: Risiko
 (0,9%) / Verwaltung
+(0,1%)"
+Art. 47 Abs. 1, Tabelle,
+"Beiträge Arbeitgeber: Risiko (0,9%) / Verwaltung
 (0,1%)"
 
 Änderung
@@ -4226,47 +4239,39 @@ geändert
 geändert
 geändert
 geändert
-umbenannt
-
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-G 2018-058
-
 geändert
 
 G 2018-058
-
-geändert
-
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
+G 2018-058
 G 2018-058
 
 umbenannt
@@ -4274,6 +4279,14 @@ umbenannt
 G 2018-058
 
 geändert
+
+G 2018-058
+
+geändert
+
+G 2018-058
+
+umbenannt
 
 G 2018-058
 
@@ -4699,12 +4712,12 @@ Art. 35 Abs. 5
 Art. 46 Abs. 1
 Art. 47 Abs. 1
 Art. 47 Abs. 1, Tabelle,
-"Beiträge Arbeitgeber: Risiko (0,9%) / Verwaltung
-(0,1%)"
-Art. 47 Abs. 1, Tabelle,
 "18–24" / "Beiträge
 Arbeitgeber: Risiko
 (0,9%) / Verwaltung
+(0,1%)"
+Art. 47 Abs. 1, Tabelle,
+"Beiträge Arbeitgeber: Risiko (0,9%) / Verwaltung
 (0,1%)"
 
 Änderung
@@ -4765,7 +4778,7 @@ geändert
 eingefügt
 geändert
 geändert
-umbenannt
+geändert
 
 Fundstelle G
 G 2018-058
@@ -4827,7 +4840,7 @@ G 2020-079
 G 2020-079
 G 2020-079
 
-geändert
+umbenannt
 
 G 2020-079
 
@@ -5154,6 +5167,9 @@ Beschlussdatum
 13.12.2023
 13.12.2023
 13.12.2023
+28.01.2026
+28.01.2026
+28.01.2026
 
 Nr. 135
 Inkrafttreten
@@ -5212,6 +5228,9 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Art. 38 Abs. 1, d.
@@ -5269,6 +5288,9 @@ Art. 1 Abs. 1, c., 3.
 Art. 2 Abs. 3
 Art. 2 Abs. 4
 Art. 70e
+Art. 59 Abs. 1, a.
+Art. 60 Abs. 1
+Art. 61 Abs. 3
 
 Änderung
 aufgehoben
@@ -5326,6 +5348,9 @@ eingefügt
 geändert
 aufgehoben
 eingefügt
+aufgehoben
+geändert
+geändert
 
 Fundstelle G
 G 2021-083
@@ -5383,6 +5408,9 @@ G 2023-103
 G 2023-103
 G 2023-103
 G 2023-103
+2026-028
+2026-028
+2026-028
 
 Anhang 1
 (Stand 01.01.2021)
