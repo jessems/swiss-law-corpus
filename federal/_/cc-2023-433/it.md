@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/433"
 title: "Ordinanza della SEFRI del 6 luglio 2023 sulla formazione professionale di base Impiegata del settore alberghiero-economia domestica / Impiegato del settore alberghiero-economia domestica con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/433/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2023-433-20240401-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/433/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2023-433-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Impiegata del settore alberghiero-economia domestica /<br>Impiegato del settore alberghiero-economia domestica <br>con attestato federale di capacità (AFC)
 
-del 6 luglio 2023 (Stato 1° aprile 2024)
+del 6 luglio 2023 (Stato 1° gennaio 2026)
 
 | 78404 | Impiegata del settore alberghiero-economia domestica AFC /<br>Impiegato del settore alberghiero-economia domestica AFC Fachfrau Hotellerie-Hauswirtschaft EFZ /<br>Fachmann Hotellerie-Hauswirtschaft EFZ Gestionnaire en hôtellerie-intendance CFC |
 |---|---|
@@ -144,7 +144,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>3</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>4</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>4</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>5</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -171,7 +171,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] delle competenti organizzazioni del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] delle competenti organizzazioni del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -279,7 +279,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Pulizia e allestimento di ambienti<br>Cura della biancheria<br>Organizzazione e implementazione delle procedure aziendali | 50 % |
 | 3 | Colloquio professionale | 20 % |
 
-- b*.* «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b*.* «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -382,7 +382,7 @@ Sono responsabili dei corsi interaziendali:
 
 ###### Art. 24 Abrogazione di altri atti normativi
 
-L’ordinanza della SEFRI del 7 dicembre 2004[^9] sulla formazione professionale di base Impiegata d’albergo / Impiegato d’albergo con attestato federale di capacità (AFC) e l’ordinanza della SEFRI del 10 settembre 2015[^10] sulla formazione professionale di base Impiegata / Impiegato d’economia domestica con attestato federale di capacità (AFC) sono abrogate.
+L’ordinanza della SEFRI del 7 dicembre 2004[^11] sulla formazione professionale di base Impiegata d’albergo / Impiegato d’albergo con attestato federale di capacità (AFC) e l’ordinanza della SEFRI del 10 settembre 2015[^12] sulla formazione professionale di base Impiegata / Impiegato d’economia domestica con attestato federale di capacità (AFC) sono abrogate.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -406,7 +406,9 @@ La presente ordinanza entra in vigore il 1° ottobre 2023.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano del 6 lug. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^8]: RS 412.101.241
-[^9]: [RU 2005 1031; 2017 7331 n. I 1 II 1]
-[^10]: [RU 2015 3917; 2017 7331 n. I 6 II 6 III 1]
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Il piano del 6 lug. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: RS 412.101.241
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: [RU 2005 1031; 2017 7331 cifra I n. 1, cifra II n. 1]
+[^12]: [RU 2015 3917; 2017 7331 cifra I n. 6, cifra II n. 6, cifra III n. 1]
