@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "400a"
 title: "Gesetz über die Volksschulbildung"
 lang: "de"
-version: "2024-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/400a/versions/4148/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/400a/versions/4834/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10156"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Volksschulbildung
 
 (VBG)
 
-vom 22.03.1999 (Stand 01.01.2024)
+vom 22.03.1999 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -90,7 +90,7 @@ beschliesst:
 
 <sup>3</sup> Die Sonderschulung gewährleistet die individuelle Bildung, Förderung, Erziehung und Pflege von Kindern und Jugendlichen mit Behinderung.
 
-<sup>3<sup>bis</sup></sup> Sie umfasst auch die heilpädagogische Frühförderung sowie die Betreuung und Förderung von Kindern mit Behinderung in familienergänzenden Betreuungsangeboten. \*
+<sup>3<sup>bis</sup></sup> Sie umfasst auch die heilpädagogische Frühförderung. \*
 
 <sup>4</sup> Der Regierungsrat regelt die Sonderschulung in einer Verordnung.
 
@@ -278,7 +278,7 @@ beschliesst:
 
 <sup>1</sup> Die Lehrpersonen gestalten und organisieren miteinander die gesamte Schule und beteiligen sich an besonderen Schulveranstaltungen.
 
-<sup>2</sup> Sie wirken in den Organen der Schule mit, denen sie angehören oder in die sie gewählt werden.
+<sup>2</sup> Sie wirken in den Organen der Schule mit, denen sie angehören. \*
 
 <sup>3</sup> Sie wirken bei der Entwicklung der Schule mit und übernehmen für diese besondere Aufgaben.
 
@@ -506,7 +506,7 @@ beschliesst:
 - b. \* bereitet den Leistungsauftrag zuhanden des Gemeinderates vor,
 - c. \* genehmigt von der Schulleitung erstellte Grundlagenkonzepte,
 - d. \* genehmigt das Leitbild und das Jahresprogramm der Schule,
-- e. \* wählt die Schulleitung,
+- e. \* stellt die Schulleitung an,
 - f. \* überprüft die Tätigkeit der Schulleitung und die Qualität der Aufgabenerfüllung,
 - g. \* nimmt weitere von der Gemeinde übertragene Aufgaben wahr,
 - h. \* sorgt für die eigene Aus- und Weiterbildung.
@@ -524,7 +524,7 @@ beschliesst:
 
 - a. plant und gestaltet die Angebote der Schule und fördert deren Entwicklung,
 - b. \* wirkt bei der Erstellung des Leistungsauftrags mit,
-- c. \* wählt die Lehrpersonen, die Fachpersonen der schulischen Dienste und der Tagesstrukturen und trifft die übrigen personalrechtlichen Entscheide,
+- c. \* stellt die Lehrpersonen, die Fachpersonen der schulischen Dienste und der Tagesstrukturen an und trifft die übrigen personalrechtlichen Entscheide,
 - d. \* ist verantwortlich für die Beurteilung der Lehrpersonen und der Fachpersonen der schulischen Dienste und der Tagesstrukturen,
 - e. \* verfügt über die zugeteilten Betriebsmittel,
 - f. \* sorgt für die Sicherung und Weiterentwicklung der Schul- und Unterrichtsqualität,
@@ -785,6 +785,7 @@ K 1999 745 | G 1999 429
 | § 7 | 08.09.2008 | 01.01.2009 | geändert | G 2008 381 |
 | § 7 Abs. 2 | 24.01.2011 | 01.08.2011 | geändert | G 2011 153 |
 | § 7 Abs. 3<sup>bis</sup> | 10.05.2021 | 01.08.2022 | eingefügt | G 2022-002 |
+| § 7 Abs. 3<sup>bis</sup> | 16.06.2025 | 01.01.2026 | geändert | G 2025-095 |
 | § 9 Abs. 1, d. | 10.05.2021 | 01.08.2022 | geändert | G 2022-002 |
 | § 9 Abs. 1, e. | 10.05.2021 | 01.08.2022 | eingefügt | G 2022-002 |
 | § 9 Abs. 1<sup>bis</sup> | 14.03.2016 | 01.08.2016 | eingefügt | G 2016 73 |
@@ -807,6 +808,7 @@ K 1999 745 | G 1999 429
 | § 22 Abs. 4 | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 23 Abs. 3 | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 24 Abs. 1 | 08.09.2008 | 01.01.2009 | geändert | G 2008 381 |
+| § 25 Abs. 2 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 28a | 14.03.2016 | 01.08.2016 | eingefügt | G 2016 73 |
 | § 30 Abs. 1 | 24.01.2011 | 01.08.2011 | geändert | G 2011 153 |
 | § 30 Abs. 2 | 24.01.2011 | 01.08.2011 | geändert | G 2011 153 |
@@ -859,6 +861,7 @@ K 1999 745 | G 1999 429
 | § 47 Abs. 2, c. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 47 Abs. 2, d. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 47 Abs. 2, e. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
+| § 47 Abs. 2, e. | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 47 Abs. 2, f. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 47 Abs. 2, g. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 47 Abs. 2, h. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
@@ -869,6 +872,7 @@ K 1999 745 | G 1999 429
 | § 48 | 04.05.2004 | 01.08.2008 | geändert | G 2004 381 |
 | § 48 Abs. 2, b. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 48 Abs. 2, c. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
+| § 48 Abs. 2, c. | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 48 Abs. 2, d. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 48 Abs. 2, e. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 48 Abs. 2, f. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
@@ -1067,6 +1071,10 @@ K 1999 745 | G 1999 429
 | 10.05.2021 | 01.01.2024 | § 62 Abs. 2 | geändert | G 2022-002 |
 | 10.05.2021 | 01.01.2024 | § 62 Abs. 2<sup>ter</sup> | eingefügt | G 2022-002 |
 | 10.05.2021 | 01.08.2022 | § 67c | eingefügt | G 2022-002 |
+| 16.06.2025 | 01.01.2026 | § 7 Abs. 3<sup>bis</sup> | geändert | G 2025-095 |
+| 20.10.2025 | 01.01.2026 | § 25 Abs. 2 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 47 Abs. 2, e. | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 48 Abs. 2, c. | geändert | G 2026-004 |
 
 [^1]: GR 1997 1383
 [^2]: SRL Nr. 800
