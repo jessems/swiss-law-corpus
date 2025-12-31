@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/431"
 title: "Ordonnance du SEFRI du 10 juillet 2023 sur la formation professionnelle initiale de designer en médias interactifs CFC (Interactive Media Designer CFC)"
 lang: "fr"
-version: "2025-09-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/431/20250911/fr/xml/fedlex-data-admin-ch-eli-cc-2023-431-20250911-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/431/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-431-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de designe
 
 (Interactive Media Designer CFC)
 
-du 10 juillet 2023 (État le 11 septembre 2025)
+du 10 juillet 2023 (État le 1<sup>er</sup> janvier 2026)
 
 | 47118 | Interactive media designer CFC Interactive Media Designer EFZ Interactive media designer AFC |
 |---|---|
@@ -119,7 +119,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>3</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>4</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^3].
+<sup>4</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^3] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
 
 <sup>5</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -146,7 +146,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^4] édicté par les organisations du monde du travail compétentes est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^5] édicté par les organisations du monde du travail compétentes est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -263,7 +263,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Préparation de projets pour des moyens de communication numériques interactifs Développement de concepts pour des moyens de communication numériques interactifs | 120 min | 50 % |
 | 2 | Élaboration du contenu et du design de moyens de communication numériques interactifs Réalisation et suivi de projets de moyens de communication numériques interactifs | 120 min | 50 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].[^6]
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].[^8]
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
@@ -377,7 +377,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 22 octobre 2013 sur la formation professionnelle initiale de designer en médias interactifs avec certificat fédéral de capacité (CFC) (Interactive Media Designer CFC)[^7] est abrogée.
+L’ordonnance du SEFRI du 22 octobre 2013 sur la formation professionnelle initiale de designer en médias interactifs avec certificat fédéral de capacité (CFC) (Interactive Media Designer CFC)[^9] est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -393,8 +393,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2024.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 412.101.241
-[^4]: Le plan de formation du 10 juillet 2023 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^5]: RS 412.101.241
-[^6]: Erratum du 11 sept. 2025 (RO 2025 560).
-[^7]: [RO 2013 4073]
+[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^4]: RS 412.101.241
+[^5]: Le plan de formation du 10 juillet 2023 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Erratum du 11 sept. 2025 (RO 2025 560).
+[^9]: [RO 2013 4073]

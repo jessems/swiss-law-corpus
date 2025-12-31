@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/431"
 title: "Ordinanza della SEFRI del 10 luglio 2023 sulla formazione professionale di base Designer di media interattivi con attestato federale di capacità (AFC) (Interactive media designer AFC)"
 lang: "it"
-version: "2025-09-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/431/20250911/it/xml/fedlex-data-admin-ch-eli-cc-2023-431-20250911-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/431/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2023-431-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Designer di
 
 (Interactive media designer AFC)
 
-del 10 luglio 2023 (Stato 11 settembre 2025)
+del 10 luglio 2023 (Stato 1° gennaio 2026)
 
 | 47118 | Interactive media designer AFC Interactive Media Designer EFZ Interactive media designer CFC |
 |---|---|
@@ -119,7 +119,7 @@ La formazione professionale pratica in azienda comprende in media 3,5 giornate a
 
 <sup>3</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>4</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^3] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>4</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^3] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^4].
 
 <sup>5</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -146,7 +146,7 @@ La formazione professionale pratica in azienda comprende in media 3,5 giornate a
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^4] delle competenti organizzazioni del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^5] delle competenti organizzazioni del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -263,7 +263,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1 | Preparazione dei progetti per media digitali interattivi Sviluppo dei concetti per media digitali interattivi | 120 Min. | 50 % |
 | 2 | Realizzazione del contenuto e del design di media digitali interattivi Elaborazione e aggiornamento dei progetti per media digitali interattivi | 120 Min. | 50 % |
 
-- c.[^5] «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 20061 sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c.[^6] «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^8].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -377,7 +377,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 22 ottobre 2013<sup>[^6]</sup> sulla formazione professionale di base Designer di media interattivi con attestato federale di capacità (AFC) (Interactive Media Designer AFC), è abrogata.
+L’ordinanza della SEFRI del 22 ottobre 2013<sup>[^9]</sup> sulla formazione professionale di base Designer di media interattivi con attestato federale di capacità (AFC) (Interactive Media Designer AFC), è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -394,6 +394,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2024.
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 412.101.241
-[^4]: Il piano del 10 lug. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^5]: Correzione del 11 set. 2025 (RU 2025 560).
-[^6]: [RU 2013 4073]
+[^4]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^5]: Il piano del 10 lug. 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^6]: Correzione del 11 set. 2025 (RU 2025 560).
+[^7]: RS 412.101.241
+[^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^9]: [RU 2013 4073]
