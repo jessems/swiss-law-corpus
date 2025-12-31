@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2025-04-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/611.1/versions/1365/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/611.1/versions/1446/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12656"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Raumplanung und das öffentliche Baurecht[^1]
 
 (Planungs- und Baugesetz, PBG)
 
-vom 21.05.2014 (Stand 01.04.2025)
+vom 21.05.2014 (Stand 01.01.2026)
 
 Der Landrat von Nidwalden,
 
@@ -1068,10 +1068,7 @@ beschliesst:
 
 <sup>2</sup> Für diese Benützung kann eine Verwaltungsgebühr und eine Benützungsgebühr erhoben werden.
 
-<sup>3</sup> Die Höhe der Gebühren ist zu regeln:
-
-- 1. für kantonales Eigentum durch den Regierungsrat in einer Verordnung;
-- 2. für kommunales Eigentum durch den Gemeinderat in einem Reglement.
+<sup>3</sup> Die Höhe der Gebühren und das Verfahren sind für kantonales Eigentum durch den Kanton und für kommunales Eigentum durch die Gemeinde zu regeln. \*
 
 <sup>4</sup> Die Bestimmungen des Strassengesetzes[^26] bleiben vorbehalten.
 
@@ -1566,9 +1563,9 @@ beschliesst:
 
 ###### Art. 142 \* Begriff
 
-<sup>1</sup> Der Gemeinderat kann vor Einreichung eines Baugesuchs zur Abklärung wichtiger Bau- und Nutzungsfragen ersucht werden.
+<sup>1</sup> Die Baubewilligungsbehörde kann vor Einreichung eines Baugesuchs zur Abklärung wichtiger Bau- und Nutzungsfragen ersucht werden. \*
 
-<sup>2</sup> Vorabklärungen des Gemeinderates stellen keine verbindlichen Entscheide dar.
+<sup>2</sup> Vorabklärungen der Baubewilligungsbehörde stellen keine verbindlichen Entscheide dar. \*
 
 ### 7.2.2 Ordentliches Verfahren
 
@@ -1844,7 +1841,7 @@ beschliesst:
 
 ###### Art. 172 Anzeigepflicht
 
-<sup>1</sup> Der Gemeinderat ist zur Strafanzeige verpflichtet, wenn die Widerhandlung nicht geringfügig ist.
+<sup>1</sup> Der Gemeinderat und die Baukommission sind zur Anzeige verpflichtet, wenn die Widerhandlung nicht geringfügig ist. \*
 
 # 11 Vollzugs , Übergangs- und Schlussbestimmungen
 
@@ -2175,6 +2172,12 @@ A 2014, 874, 2227, 2228
 | 29.05.2024 | 01.09.2024 | Art. 122a Abs. 2, 2. | eingefügt | 2024-023 |
 | 29.05.2024 | 01.09.2024 | Art. 177d | eingefügt | 2024-023 |
 | 29.05.2024 | 01.09.2024 | Art. 177e | eingefügt | 2024-023 |
+| 23.10.2024 | 01.01.2026 | Art. 94 Abs. 3 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 94 Abs. 3, 1. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 94 Abs. 3, 2. | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 142 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 142 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 172 Abs. 1 | geändert | 2025-052 |
 | 18.12.2024 | 01.04.2025 | Art. 177 Abs. 5 | geändert | 2025-018 |
 
 # Änderungstabelle - Nach Artikel
@@ -2240,6 +2243,9 @@ A 2014, 874, 2227, 2228
 | Art. 72 | 21.03.2014 | 01.04.2018 | eingefügt | A 2014, 874, 2227, 2228 |
 | Art. 72a | 21.03.2014 | 01.10.2018 | eingefügt | A 2014, 874, 2227, 2228 |
 | Art. 72a | 13.06.2018 | 01.10.2018 | totalrevidiert | A 2018, 1109, 1623 |
+| Art. 94 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 94 Abs. 3, 1. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 94 Abs. 3, 2. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
 | Art. 102 Abs. 2, 3. | 13.06.2018 | *keine Angabe* | geändert | A 2018, 1109, 1623 |
 | Art. 102 Abs. 2, 4. | 13.06.2018 | *keine Angabe* | geändert | A 2018, 1109, 1623 |
 | Art. 102 Abs. 3 | 13.06.2018 | *keine Angabe* | geändert | A 2018, 1109, 1623 |
@@ -2266,6 +2272,8 @@ A 2014, 874, 2227, 2228
 | Art. 139 | 13.06.2018 | *keine Angabe* | totalrevidiert | A 2018, 1109, 1623 |
 | Titel 7.2.1 | 13.06.2018 | 01.10.2018 | geändert | A 2018, 1109, 1623 |
 | Art. 142 | 13.06.2018 | 01.10.2018 | totalrevidiert | A 2018, 1109, 1623 |
+| Art. 142 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 142 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 143 Abs. 2 | 30.08.2023 | 01.01.2025 | eingefügt | 2024-041 |
 | Art. 150 | 28.02.2018 | 01.06.2018 | totalrevidiert | A 2018, 427, 981 |
 | Art. 154 | 13.06.2018 | 01.10.2018 | totalrevidiert | A 2018, 1109, 1623 |
@@ -2278,6 +2286,7 @@ A 2014, 874, 2227, 2228
 | Art. 170 Abs. 2 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
 | Art. 171 Abs. 3, 3. | 12.04.2017 | 01.08.2017 | geändert | A 2017, 580, 1263 |
 | Art. 171 Abs. 3, 3a. | 12.04.2017 | 01.08.2017 | eingefügt | A 2017, 580, 1263 |
+| Art. 172 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 174 Abs. 1 | 28.09.2022 | 01.01.2023 | geändert | 2022-030 |
 | Art. 175 Abs. 1 | 13.06.2018 | *keine Angabe* | geändert | A 2018, 1109, 1623 |
 | Art. 177 | 21.03.2014 | 21.08.2018 | eingefügt | A 2014, 874, 2227, 2228 |
