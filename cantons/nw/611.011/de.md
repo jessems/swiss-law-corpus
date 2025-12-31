@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.011"
 title: "Vollziehungsverordnung zum Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/611.011/versions/891/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/611.011/versions/1445/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13616"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung<br>zum Gesetz über die Raumplanung und das öffentliche 
 
 (Bauverordnung)
 
-vom 03.07.1996 (Stand 01.01.2015)
+vom 03.07.1996 (Stand 01.01.2026)
 
 Der Landrat,
 
@@ -283,7 +283,7 @@ Der Gemeinderat tritt den Grundeigentümern das Enteignungsrecht ab oder räumt 
 
 ###### § 37 2. Anmerkung im Grundbuch
 
-<sup>1</sup> Soweit nötig veranlasst der Gemeinderat bei Baubewilligungen auf Kosten des Grundeigentümers die Anmerkung eines Zweckänderungsverbotes im Grundbuch.
+<sup>1</sup> Soweit nötig veranlasst die Baubewilligungsbehörde bei Baubewilligungen auf Kosten des Grundeigentümers die Anmerkung eines Zweckänderungsverbotes im Grundbuch. \*
 
 ###### § 38 Schutzzonen
 
@@ -402,9 +402,9 @@ Wurde der Boden im Hinblick auf die beabsichtigte Nutzung des Grundstückes oder
   -  Altersheime/Alterssiedlungen: ein Abstellplatz je vier Wohneinheiten;
 - 6. Gastgewerbebetriebe:
   -  ein Abstellplatz für je vier Sitzplätze, drei Betten und je Motelschlafraum;
-  -  für Betriebe mit einem grösseren Saal kann der Gemeinderat Abweichungen bewilligen;
-  -  Betriebe, die abseits von für den Motorfahrzeugverkehr geöffneten Strassen liegen, kann der Gemeinderat von der Erstellungspflicht befreien;
-- 7. Übrige Bauten und Anlagen: für Schulen, Verkaufsgeschäfte, Einkaufszentren, Unterhaltungsstätten (Theater, Konzertsaal, Kino, Versammlungslokal usw.), Sportanlagen, Bahnstationen, Kirchen usw. gilt die VSS-Norm als Richtlinie; der Gemeinderat kann die Anzahl unter Berücksichtigung der örtlichen Verhältnisse reduzieren.
+  -  für Betriebe mit einem grösseren Saal kann die Baubewilligungsbehörde Abweichungen bewilligen;
+  -  Betriebe, die abseits von für den Motorfahrzeugverkehr geöffneten Strassen liegen, kann die Baubewilligungsbehörde von der Erstellungspflicht befreien;
+- 7. \* Übrige Bauten und Anlagen: für Schulen, Verkaufsgeschäfte, Einkaufszentren, Unterhaltungsstätten (Theater, Konzertsaal, Kino, Versammlungslokal usw.), Sportanlagen, Bahnstationen, Kirchen usw. gilt die VSS-Norm als Richtlinie; die Baubewilligungsbehörde kann die Anzahl unter Berücksichtigung der örtlichen Verhältnisse reduzieren.
 
 <sup>2</sup> Bei Nutzungsänderungen gilt § 53.
 
@@ -416,7 +416,7 @@ Wurde der Boden im Hinblick auf die beabsichtigte Nutzung des Grundstückes oder
 
 <sup>1</sup> Der Bestand und die bestimmungsgemässe Nutzung von Abstellplätzen ausserhalb des Baugrundstückes ist durch den Eintrag zulasten und zugunsten der beteiligten Grundstücke im Grundbuch sicherzustellen.
 
-<sup>2</sup> Der Gemeinderat veranlasst auf Kosten des berechtigten Grundeigentümers den Eintrag.
+<sup>2</sup> Die Baubewilligungsbehörde veranlasst auf Kosten des berechtigten Grundeigentümers den Eintrag. \*
 
 <sup>3</sup> Die Änderung oder Löschung eines solchen Eintrages bedarf der Zustimmung des Gemeinderates.
 
@@ -424,7 +424,7 @@ Wurde der Boden im Hinblick auf die beabsichtigte Nutzung des Grundstückes oder
 
 <sup>1</sup> Abstellplätze sind verkehrsgerecht anzulegen. Die VSS-Normen gelten als Richtlinien.
 
-<sup>2</sup> Der Gemeinderat kann im Einzelfall Auflagen und Bedingungen festlegen.
+<sup>2</sup> Die Baubewilligungsbehörde kann im Einzelfall Auflagen und Bedingungen festlegen. \*
 
 ## 4.4 Abstände
 
@@ -471,7 +471,7 @@ Ergeben sich zwei verschiedene Grundabstände, ist der kleinere über die Gebäu
 
 <sup>2</sup> Für die Erstellung, den Unterhalt und den Betrieb gelten die Schweizer Normen (SN) als Richtlinien.
 
-<sup>3</sup> Der Gemeinderat kann zur Gewährleistung der Sicherheit Auflagen und Bedingungen verfügen.
+<sup>3</sup> Die Baubewilligungsbehörde kann zur Gewährleistung der Sicherheit Auflagen und Bedingungen verfügen. \*
 
 ###### § 64 Benützungs- und Betriebsverbot
 
@@ -756,6 +756,13 @@ A 1996, 1395, 1930
 | 25.11.2014 | 01.01.2015 | § 92 | aufgehoben | A 2014, 2228 |
 | 25.11.2014 | 01.01.2015 | § 93 | aufgehoben | A 2014, 2228 |
 | 25.11.2014 | 01.01.2015 | § 94 | aufgehoben | A 2014, 2228 |
+| 23.10.2024 | 01.01.2026 | § 37 Abs. 1 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | § 54 Abs. 1, 6., b) | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | § 54 Abs. 1, 6., c) | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | § 54 Abs. 1, 7. | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | § 56 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | § 57 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | § 63 Abs. 3 | geändert | 2025-052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -770,9 +777,16 @@ A 1996, 1395, 1930
 | § 6 | 25.11.2014 | 01.01.2015 | aufgehoben | A 2014, 2228 |
 | § 8 | 25.11.2014 | 01.01.2015 | aufgehoben | A 2014, 2228 |
 | § 9 | 25.11.2014 | 01.01.2015 | aufgehoben | A 2014, 2228 |
+| § 37 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | § 39 | 25.11.2014 | 01.01.2015 | aufgehoben | A 2014, 2228 |
 | § 40 | 25.11.2014 | 01.01.2015 | aufgehoben | A 2014, 2228 |
 | § 44 | 25.11.2014 | 01.01.2015 | aufgehoben | A 2014, 2228 |
+| § 54 Abs. 1, 6., b) | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| § 54 Abs. 1, 6., c) | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| § 54 Abs. 1, 7. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| § 56 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| § 57 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| § 63 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | § 74 | 25.11.2014 | 01.01.2015 | aufgehoben | A 2014, 2228 |
 | § 75 | 25.11.2014 | 01.01.2015 | aufgehoben | A 2014, 2228 |
 | § 76 | 25.11.2014 | 01.01.2015 | aufgehoben | A 2014, 2228 |
