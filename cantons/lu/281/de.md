@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "281"
 title: "Verordnung betreffend die Aufsicht über die Anwältinnen und Anwälte"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/281/versions/2448/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/281/versions/4601/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10403"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>betreffend die Aufsicht über die Anwältinnen und Anwälte
 
 (AAV)
 
-vom 16.05.2002 (Stand 01.06.2013)
+vom 16.05.2002 (Stand 01.01.2026)
 
 Das Obergericht des Kantons Luzern,
 
@@ -73,7 +73,7 @@ beschliesst:
 
 ###### § 6 Kanzleiorganisation
 
-<sup>1</sup> Die Kanzleiarbeiten, namentlich auch die administrative Führung des Anwaltsregisters, der öffentlichen Liste und des Patentverzeichnisses, obliegen der Kantonsgerichtskanzlei, das Rechnungswesen der kantonalen Gerichtskasse.
+<sup>1</sup> Die Kanzleiarbeiten, namentlich auch die administrative Führung des Anwaltsregisters, der öffentlichen Liste und des Patentverzeichnisses, obliegen der Kantonsgerichtskanzlei, das Rechnungswesen dem Finanz- und Rechnungswesen Gerichte (FRG). \*
 
 # 3 Verfahren
 
@@ -178,12 +178,14 @@ G 2002 149
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 16.05.2002 | 01.06.2002 | Erstfassung | G 2002 149 |
+| § 6 Abs. 1 | 11.11.2025 | 01.01.2026 | geändert | G 2025-089 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 16.05.2002 | 01.06.2002 | Erlass | Erstfassung | G 2002 149 |
+| 11.11.2025 | 01.01.2026 | § 6 Abs. 1 | geändert | G 2025-089 |
 
 [^1]: SRL Nr. 280. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127), wurde in den §§ 2 und 6 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
