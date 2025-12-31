@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.212"
 title: "Personalverordnung"
 lang: "de"
-version: "2025-03-01"
-source: "https://www.lexfind.ch/tolv/251216/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256984/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2487"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Personalverordnung
 (PGV)
-vom 20. November 2007 (Stand 1. März 2025)
+vom 20. November 2007 (Stand 1. Januar 2026)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 73 des Personalgesetzes vom 24. Oktober 20051),
@@ -547,12 +547,11 @@ Ausserrhodische Gesetzessammlung
 Die individuelle Weiterbildung wird auf Antrag der oder des Angestellten
 oder der Anstellungsbehörde in Absprache mit dem Personalamt gemeinsam vereinbart und schriftlich festgehalten. Die Vereinbarung beinhaltet eine
 allfällige Kostenbeteiligung durch den Kanton sowie die Rückerstattungspflicht der oder des Angestellten. Die Kostenbeteiligung ist abhängig vom
-Nutzen für den Arbeitgeber und beträgt in der Regel maximal 2/3 der gesamten Kosten. *
+Nutzen für den Arbeitgeber und beträgt in der Regel maximal 2/3 der gesamten Kosten; es werden keine Spesen übernommen. *
 4
 
 Die gesamten Kosten der Aus- oder Weiterbildung setzen sich zusammen
-aus der ausfallenden Arbeitszeit, den Kurskosten, den Prüfungsgebühren
-und den Spesen, die im Rahmen der Aus- oder Weiterbildung anfallen.
+aus der ausfallenden Arbeitszeit, den Kurskosten und den Prüfungsgebühren, ferner den Spesen, die im Rahmen der Ausbildung anfallen. *
 5
 
 Hat der Kanton mindestens einen Drittel der Kosten der Aus- oder Weiterbildung übernommen, so sind diese im Falle der durch die Angestellte oder
@@ -1633,6 +1632,8 @@ Beschluss
 25.02.2025
 25.02.2025
 25.02.2025
+25.11.2025
+25.11.2025
 
 Inkrafttreten
 01.01.2017
@@ -1663,6 +1664,8 @@ Inkrafttreten
 01.03.2025
 01.03.2025
 01.03.2025
+01.01.2026
+01.01.2026
 
 Element
 Art. 40
@@ -1693,6 +1696,8 @@ Art. 21 Abs. 2
 Art. 21 Abs. 3
 Art. 21 Abs. 4
 Art. 21 Abs. 5
+Art. 22 Abs. 3
+Art. 22 Abs. 4
 
 Änderung
 aufgehoben
@@ -1723,6 +1728,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 
 142.212
 Lf. Nr. / Abl.
@@ -1754,6 +1761,8 @@ Lf. Nr. / Abl.
 1519 / 28.02.2025
 1519 / 28.02.2025
 1519 / 28.02.2025
+1534 / 28.11.2025
+1534 / 28.11.2025
 
 21
 
@@ -2037,6 +2046,8 @@ Art. 21 Abs. 5
 Art. 22
 Art. 22 Abs. 1
 Art. 22 Abs. 3
+Art. 22 Abs. 3
+Art. 22 Abs. 4
 Art. 22 Abs. 5
 Art. 23 Abs. 4
 Art. 24
@@ -2074,8 +2085,6 @@ Art. 35
 Art. 36
 Art. 36 Abs. 1, a)
 Art. 37
-Art. 37 Abs. 1
-Art. 37 Abs. 2
 
 Beschluss
 13.06.2023
@@ -2093,6 +2102,8 @@ Beschluss
 06.12.2016
 06.12.2016
 06.12.2016
+25.11.2025
+25.11.2025
 06.12.2016
 11.05.2015
 06.12.2016
@@ -2130,8 +2141,6 @@ Beschluss
 06.12.2016
 06.12.2016
 06.12.2016
-06.12.2016
-06.12.2016
 
 Inkrafttreten
 01.07.2023
@@ -2149,6 +2158,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2026
+01.01.2026
 01.01.2017
 01.01.2016
 01.01.2017
@@ -2186,8 +2197,6 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2017
 
 Änderung
 Titel geändert
@@ -2207,6 +2216,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
@@ -2242,8 +2253,6 @@ Titel geändert
 Titel geändert
 aufgehoben
 Titel geändert
-geändert
-eingefügt
 
 142.212
 Lf. Nr. / Abl.
@@ -2262,6 +2271,8 @@ Lf. Nr. / Abl.
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
+1534 / 28.11.2025
+1534 / 28.11.2025
 1326 / 2016, S. 1621
 1287 / 2015, S. 588
 1326 / 2016, S. 1621
@@ -2299,13 +2310,13 @@ Lf. Nr. / Abl.
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
-1326 / 2016, S. 1621
-1326 / 2016, S. 1621
 
 23
 
 142.212
 Element
+Art. 37 Abs. 1
+Art. 37 Abs. 2
 Art. 37 Abs. 3
 Art. 37a
 Titel 8.
@@ -2365,6 +2376,8 @@ Beschluss
 06.12.2016
 06.12.2016
 06.12.2016
+06.12.2016
+06.12.2016
 26.04.2022
 06.12.2016
 09.12.2014
@@ -2395,11 +2408,15 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
+01.01.2017
 01.06.2022
 01.01.2017
 01.01.2015
 
 Änderung
+geändert
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -2430,6 +2447,8 @@ aufgehoben
 aufgehoben
 
 Lf. Nr. / Abl.
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
