@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2025-04-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/211.1/versions/1362/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/211.1/versions/1472/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13123"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einführung des Schweizerischen Zivilgesetzbuches \*
 
 (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB)
 
-vom 24.04.1988 (Stand 01.04.2025)
+vom 24.04.1988 (Stand 01.01.2026)
 
 Die Landsgemeinde,
 
@@ -551,7 +551,9 @@ beschliesst:
 
 <sup>1</sup> Die im Schweizerischen Zivilgesetzbuch vorgeschriebene amtliche Mitwirkung bei der Sicherung und Teilung einer Erbschaft obliegt der kommunalen Teilungsbehörde; vorbehalten bleibt die Zuständigkeit der Justiz- und Sicherheitsdirektion und der Abteilung für öffentliche Inventarisationen.
 
-<sup>2</sup> Die kommunale Teilungsbehörde besteht aus einem Mitglied des Gemeinderates und der Gemeindeschreiberin oder dem Gemeindeschreiber; die Aufgaben der kommunalen Teilungsbehörde können durch Beschluss der Gemeindeversammlung einer Amtsstelle übertragen werden.
+<sup>2</sup> Die kommunale Teilungsbehörde besteht aus mindestens zwei Mitgliedern. \*
+
+<sup>3</sup> Der Gemeinderat wählt die kommunale Teilungsbehörde und regelt die Unterschriftsberechtigung. Er kann auch Mitglieder des Gemeinderates wählen. \*
 
 ### 3.5.2 Erbrecht des Gemeinwesens
 
@@ -1000,6 +1002,10 @@ beschliesst:
 
 <sup>1</sup> Das kantonale Amtsnotariat übergibt die bei ihm hinterlegten Verfügungen von Todes wegen auf den Zeitpunkt des Inkrafttretens der Änderung vom 24. Oktober 2018 der jeweils zuständigen Wohnsitzgemeinde.
 
+###### Art. 128c \* Übergangsbestimmung zur Änderung vom 23. Oktober 2024
+
+<sup>1</sup> Der Gemeinderat hat binnen eines Jahres seit Inkrafttreten dieser Änderung die Teilungsbehörde zu wählen. Bis zu diesem Zeitpunkt besteht die Teilungsbehörde aus den bisherigen Mitgliedern.
+
 # 5 Schlussbestimmungen
 
 ###### Art. 129 Rechtskraft von Art. 123 und 124
@@ -1202,6 +1208,9 @@ A 1988, 875
 | 12.02.2020 | 01.11.2020 | Art. 117 Abs. 1, 5. | geändert | A 2020, 327, 2029 |
 | 12.02.2020 | 01.11.2020 | Art. 117 Abs. 1, 6. | geändert | A 2020, 327, 2029 |
 | 26.10.2022 | 01.01.2023 | Art. 18 Abs. 2 | eingefügt | 2023-002 |
+| 23.10.2024 | 01.01.2026 | Art. 65 Abs. 2 | geändert | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 65 Abs. 3 | eingefügt | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 128c | eingefügt | 2025-052 |
 | 27.11.2024 | 01.04.2025 | Art. 89 Abs. 2 | geändert | 2025-016 |
 
 # Änderungstabelle - Nach Artikel
@@ -1335,6 +1344,8 @@ A 1988, 875
 | Art. 63 | 14.12.2011 | 01.01.2013 | aufgehoben | A 2011, 1743; A 2012, 558 |
 | Art. 64 | 14.12.2011 | 01.01.2013 | aufgehoben | A 2011, 1743; A 2012, 558 |
 | Art. 65 | 20.10.1999 | 20.10.1999 | totalrevidiert | A 1999, 1481, A 2000, 75 |
+| Art. 65 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 65 Abs. 3 | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
 | Art. 67 | 24.10.2018 | 01.01.2019 | totalrevidiert | A 2018,1817, 2182 |
 | Art. 68 | 24.10.2018 | 01.01.2019 | totalrevidiert | A 2018,1817, 2182 |
 | Art. 69 | 25.06.2003 | 01.10.2003 | totalrevidiert | A 2003, 825, 1221 |
@@ -1376,6 +1387,7 @@ A 1988, 875
 | Art. 124 | 24.04.1988 | 27.07.1989 | aufgehoben | A 1989, 631 |
 | Art. 128a | 25.06.2003 | 01.10.2003 | eingefügt | A 2003, 825, 1221 |
 | Art. 128b | 24.10.2018 | 01.01.2019 | eingefügt | A 2018,1817, 2182 |
+| Art. 128c | 23.10.2024 | 01.01.2026 | eingefügt | 2025-052 |
 | Art. 132 | 27.06.2001 | 01.01.2002 | totalrevidiert | A 2001, 935, 1252 |
 
 [^1]: SR 210
