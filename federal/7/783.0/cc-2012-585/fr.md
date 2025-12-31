@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/585"
 title: "Loi du 17 décembre 2010 sur la poste (LPO)"
 short: "LPO"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/585/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2012-585-20230901-fr-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/585/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-585-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur la poste
 
 (LPO)
 
-du 17 décembre 2010 (État le 1<sup>er</sup> septembre 2023)
+du 17 décembre 2010 (État le 1<sup>er</sup> janvier 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -210,16 +210,16 @@ Des rabais sont accordés pour la distribution des publications suivantes:
 - a. quotidiens et hebdomadaires de la presse locale et régionale;
 - b. journaux et périodiques que les associations à but non lucratif adressent à leurs abonnés, à leurs membres ou à leurs donateurs et qui sont distribués normalement (presse associative et presse des fondations).
 
-<sup>5</sup> Aucun rabais n’est accordé pour la distribution de titres faisant partie d’un réseau de têtières dont le tirage global est supérieur à 100 000 exemplaires. Le Conseil fédéral peut fixer d’autres critères tels la zone de diffusion, la fréquence de parution, la part rédactionnelle ou l’interdiction d’une promotion prépondérante de produits ou de prestations.
+<sup>5</sup> Aucun rabais n’est accordé pour la distribution de titres faisant partie d’un réseau de têtières dont le tirage global est supérieur à 100 000 exemplaires Le Conseil fédéral fixe les autres critères; ceux-ci peuvent notamment concerner la zone de diffusion, la fréquence de parution, la limite inférieure du tirage, la part rédactionnelle ou l’interdiction d’une promotion prépondérante de produits ou de prestations.[^6]
 
-<sup>6</sup> Le Conseil fédéral approuve les rabais.
+<sup>6</sup> Les rabais sont soumis à l’approbation du Conseil fédéral. Ils ne doivent pas être supérieurs aux tarifs de distribution.[^7]
 
 <sup>7</sup>
 
 La Confédération alloue pour l’octroi de rabais les contributions annuelles suivantes:
 
-- a. 30 millions de francs pour la presse régionale et locale;
-- b. 20 millions de francs pour la presse associative et la presse des fondations.[^6]
+- a.[^8] 40 millions de francs destinés à la presse locale et régionale;
+- b. 20 millions de francs pour la presse associative et la presse des fondations.[^9]
 
 <sup>8</sup> Le Conseil fédéral peut fixer des prix plafonds applicables au service universel ou à des parties de ce dernier. Ces plafonds s’appliquent de manière uniforme et sont fixés en fonction de l’évolution du marché. Le Conseil fédéral peut déléguer à la PostCom l’édiction et l’exécution de prescriptions techniques et administratives.
 
@@ -328,29 +328,29 @@ Si elle constate une infraction, elle peut:
 
 <sup>1</sup> Le prestataire de services postaux qui contrevient à la présente loi, aux dispositions d’exécution ou à une décision entrée en force en vertu de la présente loi peut être tenue au paiement d’un montant pouvant aller jusqu’à 10 % du chiffre d’affaires moyen réalisé en Suisse par la fourniture de services postaux au cours des trois derniers exercices.
 
-<sup>2</sup> La PostCom instruit les infractions et les juge. La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^7].
+<sup>2</sup> La PostCom instruit les infractions et les juge. La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative[^10].
 
 <sup>3</sup> La PostCom prend notamment en compte la gravité de l’infraction et la situation financière du prestataire de services postaux pour calculer le montant de la sanction.
 
 ###### Art. 26 Assistance administrative
 
-<sup>1</sup> La PostCom et les autres autorités chargées de l’exécution de la présente loi transmettent aux autres autorités de la Confédération et des cantons les données dont celles-ci ont besoin pour accomplir les tâches qui leur incombent de par la loi, y compris les données sensibles acquises au cours de procédures administratives ou de procédures pénales administratives.[^8]
+<sup>1</sup> La PostCom et les autres autorités chargées de l’exécution de la présente loi transmettent aux autres autorités de la Confédération et des cantons les données dont celles-ci ont besoin pour accomplir les tâches qui leur incombent de par la loi, y compris les données sensibles acquises au cours de procédures administratives ou de procédures pénales administratives.[^11]
 
 <sup>2</sup>
 
-Sous réserve d’accords internationaux comportant des dispositions contraires, la PostCom ne peut transmettre des données à des autorités étrangères chargées de la surveillance dans le domaine postal, y compris des données sensibles acquises au cours de procédures administratives ou de procédures pénales administratives, qu’aux conditions suivantes:[^9]
+Sous réserve d’accords internationaux comportant des dispositions contraires, la PostCom ne peut transmettre des données à des autorités étrangères chargées de la surveillance dans le domaine postal, y compris des données sensibles acquises au cours de procédures administratives ou de procédures pénales administratives, qu’aux conditions suivantes:[^12]
 
 - a. les autorités concernées n’utilisent les données transmises qu’à des fins de surveillance des prestataires de services postaux ou d’observation du marché;
 - b. les autorités concernées sont liées par le secret de fonction ou le secret professionnel;
 - c. la PostCom a consenti préalablement à ce que les données soient transmises à d’autres autorités ou organes chargés de tâches de surveillance d’intérêt public, sauf s’il existe une autorisation générale prévue par un traité international.
 
-<sup>3</sup> Les services fédéraux et cantonaux sont tenus de participer aux investigations de la PostCom et de mettre à sa disposition les documents requis. Les données sensibles acquises au cours de procédures administratives ou de procédures pénales administratives en font partie.[^10]
+<sup>3</sup> Les services fédéraux et cantonaux sont tenus de participer aux investigations de la PostCom et de mettre à sa disposition les documents requis. Les données sensibles acquises au cours de procédures administratives ou de procédures pénales administratives en font partie.[^13]
 
 ###### Art. 27 Secret professionnel et secret d’affaires
 
 La PostCom est tenue au secret professionnel et au secret d’affaires.
 
-###### Art. 28[^11] Traitement de données personnelles
+###### Art. 28[^14] Traitement de données personnelles
 
 En vue de l’accomplissement de leurs tâches légales, la PostCom et l’organe de conciliation peuvent traiter des données personnelles, y compris des données sensibles concernant des poursuites ou des sanctions pénales.
 
@@ -391,7 +391,7 @@ Est puni d’une amende de 100 000 francs au plus quiconque:
 
 <sup>3</sup> Le Conseil fédéral peut prévoir des peines pouvant atteindre 10 000 francs pour les infractions aux dispositions d’exécution.
 
-<sup>4</sup> Les contraventions sont poursuivies et jugées par la PostCom conformément aux dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^12].
+<sup>4</sup> Les contraventions sont poursuivies et jugées par la PostCom conformément aux dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^15].
 
 # Chapitre 3 Services de paiement relevant du service universel
 
@@ -438,7 +438,7 @@ Il peut déléguer la compétence de conclure des accords portant sur des questi
 
 ###### Art. 37 Concessions fondées sur l’ancien droit
 
-<sup>1</sup> Les concessions que le Conseil fédéral a octroyées en vertu de l’art. 5 de la loi fédérale du 30 avril 1997 sur la poste[^13] restent valables jusqu’à leur échéance.
+<sup>1</sup> Les concessions que le Conseil fédéral a octroyées en vertu de l’art. 5 de la loi fédérale du 30 avril 1997 sur la poste[^16] restent valables jusqu’à leur échéance.
 
 <sup>2</sup> Les dispositions de la présente loi s’appliquent aux concessions fondées sur l’ancien droit, pour autant qu’elles ne soient pas en contradiction avec ces dernières.
 
@@ -460,7 +460,7 @@ La disposition de coordination figure dans l’annexe, au ch. II, ch. 5.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2012[^14]<br>L’art. 16, al. 7, entre en vigueur rétroactivement le 1<sup>er</sup> janvier 2012.
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2012[^17]<br>L’art. 16, al. 7, entre en vigueur rétroactivement le 1<sup>er</sup> janvier 2012.
 
 Annexe
 
@@ -470,27 +470,30 @@ Annexe
 
 I
 
-La loi fédérale du 30 avril 1997 sur la poste[^15] est abrogée.
+La loi fédérale du 30 avril 1997 sur la poste[^18] est abrogée.
 
 II
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-...[^16]
+...[^19]
 
 [^1]: RS 101
 [^2]: FF 2009 4649
 [^3]: RS 431.02
 [^4]: RS 510.10
 [^5]: RS 942.20
-[^6]: Al. en vigueur depuis le 1er janv. 2012.
-[^7]: RS 172.021
-[^8]: Nouvelle teneur selon l’annexe 1 ch. II 67 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^9]: Nouvelle teneur selon l’annexe 1 ch. II 67 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^10]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 67 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^6]: Nouvelle teneur de la phrase selon le ch. I de la LF du 21 mars 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 622; FF 2024 1837, 2178).
+[^7]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 622; FF 2024 1837, 2178).
+[^8]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2025, en vigueur du 1er janv. 2026 au 31 déc. 2032 (RO 2025 622; FF 2024 1837, 2178).
+[^9]: Al. en vigueur depuis le 1er janv. 2012.
+[^10]: RS 172.021
 [^11]: Nouvelle teneur selon l’annexe 1 ch. II 67 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^12]: RS 313.0
-[^13]: [RO 1997 2452, 2003 4297]
-[^14]: ACF du 29 août 2012
-[^15]: [RO 1997 2452, 2000 2355 annexe ch. 23, 2003 4297, 2006 2197 annexe ch. 85, 2007 5645]
-[^16]: Les mod. peuvent être consultées au RO 2012 4993.
+[^12]: Nouvelle teneur selon l’annexe 1 ch. II 67 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^13]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 67 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^14]: Nouvelle teneur selon l’annexe 1 ch. II 67 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^15]: RS 313.0
+[^16]: [RO 1997 2452, 2003 4297]
+[^17]: ACF du 29 août 2012
+[^18]: [RO 1997 2452, 2000 2355 annexe ch. 23, 2003 4297, 2006 2197 annexe ch. 85, 2007 5645]
+[^19]: Les mod. peuvent être consultées au RO 2012 4993.

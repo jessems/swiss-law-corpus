@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/585"
 title: "Legge del 17 dicembre 2010 sulle poste (LPO)"
 short: "LPO"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/585/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2012-585-20230901-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/585/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2012-585-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sulle poste
 
 (LPO)
 
-del 17 dicembre 2010 (Stato 1° settembre 2023)
+del 17 dicembre 2010 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -210,16 +210,16 @@ Sono concesse riduzioni per la distribuzione di:
 - a. quotidiani e settimanali in abbonamento della stampa regionale e locale;
 - b. giornali e periodici editi da organizzazioni senza scopo di lucro, distribuiti ai loro abbonati, membri o donatori (stampa associativa e delle fondazioni) e di cui viene assicurata la distribuzione regolare.
 
-<sup>5</sup> Non sono concesse riduzioni per la distribuzione di titoli appartenenti a una rete di edizioni locali con propria testata[^6] la cui tiratura autenticata complessiva è superiore ai 100 000 esemplari. Il Consiglio federale può prevedere altri criteri; questi possono essere in particolare la zona di diffusione, la frequenza di pubblicazione, la parte redazionale, nonché il divieto di promuovere in modo preponderante prodotti e servizi.
+<sup>5</sup> Non sono concesse riduzioni per la distribuzione di titoli appartenenti a una rete di edizioni locali con propria testata[^6] la cui tiratura autenticata complessiva è superiore ai 100 000 esemplari. Il Consiglio federale stabilisce gli altri criteri; questi possono riguardare in particolare la zona di diffusione, la frequenza di pubblicazione, la tiratura minima, la parte redazionale nonché il divieto di promuovere in modo preponderante prodotti e servizi.[^7]
 
-<sup>6</sup> Il Consiglio federale approva i prezzi ridotti.
+<sup>6</sup> Le riduzioni necessitano dell’approvazione del Consiglio federale. Non possono superare il prezzo di distribuzione.[^8]
 
 <sup>7</sup>
 
 La Confederazione accorda annualmente, per tale riduzione, i seguenti contributi:
 
-- a. 30 milioni di franchi per la stampa regionale e locale;
-- b. 20 milioni di franchi per la stampa associativa e delle fondazioni.[^7]
+- a.[^9] 40 milioni di franchi per la stampa regionale e locale;
+- b. 20 milioni di franchi per la stampa associativa e delle fondazioni.[^10]
 
 <sup>8</sup> Il Consiglio federale può definire limiti massimi di prezzo applicabili al servizio universale o a parti di esso. Questi limiti massimi si applicano in modo uniforme e sono fissati secondo l’evoluzione del mercato. Il Consiglio federale può delegare alla PostCom l’emanazione e l’esecuzione di prescrizioni tecniche e amministrative.
 
@@ -328,29 +328,29 @@ Se accerta una violazione del diritto, essa può:
 
 <sup>1</sup> Il fornitore di servizi postali che viola la presente legge, le disposizioni d’esecuzione o una decisione passata in giudicato fondata sulla presente legge può essere tenuto a pagare un importo fino al 10 per cento della cifra d’affari media realizzata in Svizzera negli ultimi tre esercizi con la fornitura di servizi postali.
 
-<sup>2</sup> Le infrazioni sono accertate e giudicate dalla PostCom. La procedura è retta dalla legge federale del 20 dicembre 1968[^8] sulla procedura amministrativa.
+<sup>2</sup> Le infrazioni sono accertate e giudicate dalla PostCom. La procedura è retta dalla legge federale del 20 dicembre 1968[^11] sulla procedura amministrativa.
 
 <sup>3</sup> Per calcolare l’importo della sanzione, la PostCom tiene conto in particolare della gravità della violazione e delle condizioni finanziarie del fornitore.
 
 ###### Art. 26 Assistenza amministrativa
 
-<sup>1</sup> La PostCom e le altre autorità incaricate dell’esecuzione della presente legge trasmettono alle altre autorità federali e cantonali i dati di cui queste necessitano per adempiere i loro compiti legali, inclusi i dati personali degni di particolare protezione raccolti nell’ambito di procedimenti amministrativi o di procedimenti penali amministrativi.[^9]
+<sup>1</sup> La PostCom e le altre autorità incaricate dell’esecuzione della presente legge trasmettono alle altre autorità federali e cantonali i dati di cui queste necessitano per adempiere i loro compiti legali, inclusi i dati personali degni di particolare protezione raccolti nell’ambito di procedimenti amministrativi o di procedimenti penali amministrativi.[^12]
 
 <sup>2</sup>
 
-Salvo diversa disposizione di accordi internazionali, la PostCom può trasmettere dati alle autorità di vigilanza estere incaricate di compiti nel settore postale, inclusi i dati personali degni di particolare protezione raccolti nell’ambito di procedimenti amministrativi o di procedimenti penali amministrativi, a condizione che queste autorità:[^10]
+Salvo diversa disposizione di accordi internazionali, la PostCom può trasmettere dati alle autorità di vigilanza estere incaricate di compiti nel settore postale, inclusi i dati personali degni di particolare protezione raccolti nell’ambito di procedimenti amministrativi o di procedimenti penali amministrativi, a condizione che queste autorità:[^13]
 
 - a. utilizzino i dati esclusivamente per esercitare la vigilanza sui fornitori di servizi postali e osservare il mercato;
 - b. siano vincolate al segreto d’ufficio o al segreto professionale;
 - c. trasmettano i dati ad autorità e organi incaricati di compiti di vigilanza nell’interesse pubblico, solo previa approvazione della PostCom, salvo che vi sia un’autorizzazione generale prevista da un trattato internazionale.
 
-<sup>3</sup> I servizi della Confederazione e dei Cantoni sono tenuti a collaborare agli accertamenti della PostCom e a mettere a disposizione la necessaria documentazione. Sono inclusi anche i dati personali degni di particolare protezione raccolti nell’ambito di procedimenti amministrativi o di procedimenti penali amministrativi.[^11]
+<sup>3</sup> I servizi della Confederazione e dei Cantoni sono tenuti a collaborare agli accertamenti della PostCom e a mettere a disposizione la necessaria documentazione. Sono inclusi anche i dati personali degni di particolare protezione raccolti nell’ambito di procedimenti amministrativi o di procedimenti penali amministrativi.[^14]
 
 ###### Art. 27 Segreto d’affari e segreto professionale
 
 La PostCom non può rivelare segreti d’affari e segreti professionali.
 
-###### Art. 28[^12] Trattamento di dati personali
+###### Art. 28[^15] Trattamento di dati personali
 
 Per adempiere i loro compiti legali, la PostCom e l’organo di conciliazione possono trattare dati personali, inclusi i dati personali degni di particolare protezione concernenti procedimenti e sanzioni penali.
 
@@ -391,7 +391,7 @@ Per adempiere i loro compiti legali, la PostCom e l’organo di conciliazione po
 
 <sup>3</sup> Il Consiglio federale può comminare multe sino a 10 000 franchi per le infrazioni alle disposizioni d’esecuzione.
 
-<sup>4</sup> Le contravvenzioni sono perseguite e giudicate dalla PostCom secondo le disposizioni della legge federale del 22 marzo 1974[^13] sul diritto penale amministrativo.
+<sup>4</sup> Le contravvenzioni sono perseguite e giudicate dalla PostCom secondo le disposizioni della legge federale del 22 marzo 1974[^16] sul diritto penale amministrativo.
 
 # Capitolo 3: Servizio universale nel settore del traffico dei pagamenti
 
@@ -399,7 +399,7 @@ Per adempiere i loro compiti legali, la PostCom e l’organo di conciliazione po
 
 <sup>1</sup> La Posta assicura in tutto il Paese un servizio universale nel settore del traffico dei pagamenti.
 
-<sup>2</sup> <sup></sup>Nell’ambito del mandato del Consiglio federale, essa definisce nelle sue condizioni generali le prestazioni che, per prevenire minacce, per motivi di igiene o per tutelare interessi legittimi, non fornisce o fornisce unicamente a determinate condizioni.
+<sup>2<sup></sup></sup> Nell’ambito del mandato del Consiglio federale, essa definisce nelle sue condizioni generali le prestazioni che, per prevenire minacce, per motivi di igiene o per tutelare interessi legittimi, non fornisce o fornisce unicamente a determinate condizioni.
 
 <sup>3</sup> Le prestazioni devono essere accessibili in modo adeguato a tutti i gruppi della popolazione in tutte le regioni del Paese. La Posta organizza l’accesso in base alle esigenze della popolazione. Per le persone disabili, garantisce un accesso senza ostacoli al traffico elettronico dei pagamenti.
 
@@ -438,7 +438,7 @@ Esso può delegare la facoltà di concludere accordi dal contenuto tecnico e amm
 
 ###### Art. 37 Concessioni secondo il diritto anteriore
 
-<sup>1</sup> Le concessioni rilasciate dal Consiglio federale in virtù dell’articolo 5 della legge del 30 aprile 1997[^14] sulle poste rimangono valide fino alla loro scadenza.
+<sup>1</sup> Le concessioni rilasciate dal Consiglio federale in virtù dell’articolo 5 della legge del 30 aprile 1997[^17] sulle poste rimangono valide fino alla loro scadenza.
 
 <sup>2</sup> Le prescrizioni della presente legge si applicano alle concessioni secondo il diritto anteriore, per quanto non siano in contraddizione con queste ultime.
 
@@ -460,7 +460,7 @@ Il coordinamento è disciplinato nell’allegato cifra II numero 5.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 2012[^15]<br>L’articolo 16 capoverso 7 entra retroattivamente in vigore il 1° gennaio 2012.
+Data dell’entrata in vigore: 1° ottobre 2012[^18]<br>L’articolo 16 capoverso 7 entra retroattivamente in vigore il 1° gennaio 2012.
 
 Allegato
 
@@ -470,13 +470,13 @@ Allegato
 
 I
 
-La legge del 30 aprile 1997[^16] sulle poste è abrogata.
+La legge del 30 aprile 1997[^19] sulle poste è abrogata.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^17]
+...[^20]
 
 [^1]: RS 101
 [^2]: FF 2009 4493
@@ -484,14 +484,17 @@ Le leggi federali qui appresso sono modificate come segue:
 [^4]: RS 510.10
 [^5]: RS 942.20
 [^6]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^7]: Cpv. in vigore dopo il 1° gen. 2012.
-[^8]: RS 172.021
-[^9]: Nuovo testo giusta l’all. 1 n. II 67 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^10]: Nuovo testo giusta l’all. 1 n. II 67 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^11]: Nuovo testo del per. giusta l’all. 1 n. II 67 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^12]: Nuovo testo giusta l’all. 1 n. II 67 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^13]: RS 313.0
-[^14]: [RU 1997 2452, 2003 4297]
-[^15]: DCF 29 ago. 2012.
-[^16]: [RU 1997 2452, 2000 2355 all. n. 23, 2003 4297, 2006 2197 all. n. 85, 2007 5645]
-[^17]: Le mod. possono essere consultate alla RU 2012 4993.
+[^7]: Nuovo testo del per. giusta la cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 622; FF 2024 1837, 2178).
+[^8]: Nuovo testo giusta la cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 622; FF 2024 1837, 2178).
+[^9]: Nuovo testo giusta la cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 al 31 dic. 2032 (RU 2025 622; FF 2024 1837, 2178).
+[^10]: Cpv. in vigore dopo il 1° gen. 2012.
+[^11]: RS 172.021
+[^12]: Nuovo testo giusta l’all. 1 cifra II n. 67 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^13]: Nuovo testo giusta l’all. 1 cifra II n. 67 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^14]: Nuovo testo del per. giusta l’all. 1 cifra II n. 67 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^15]: Nuovo testo giusta l’all. 1 cifra II n. 67 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^16]: RS 313.0
+[^17]: [RU 1997 2452, 2003 4297]
+[^18]: DCF 29 ago. 2012.
+[^19]: [RU 1997 2452, 2000 2355 all. n. 23, 2003 4297, 2006 2197 all. n. 85, 2007 5645]
+[^20]: Le mod. possono essere consultate alla RU 2012 4993.
