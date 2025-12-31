@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "922.03.1"
 title: "RÈGLEMENT d'exécution de la loi du 28 février 1989 sur la faune"
 lang: "fr"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/256214/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258036/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19316"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.06.2024 jusqu'au 31.12.2025 (Actuelle)
-Document généré le : 04.11.2025
+Entrée en vigueur dès le 01.01.2026 (Actuelle)
+Document généré le : 01.01.2026
 
 RÈGLEMENT
 d'exécution de la loi du 28 février 1989 sur la faune
@@ -2651,13 +2651,13 @@ séparément.
 
 Art. 112
 
-Indemnités 2, 6
+Indemnités 2, 6, 7
 
 1 L'indemnité versée pour les dommages est fixée par le service sur la base de l'expertise, en
 
 collaboration avec l'expert, et sur la base d'une directive départementale ; celle-ci fixe les taux des
 indemnités versées pour les dommages causés par la faune.
-2 Les dommages inférieurs à CHF 300.- considérés par surface de culture, prairie, pâturage ou forêt ne
+2 Les dommages inférieurs à CHF 500.- considérés par surface de culture, prairie, pâturage ou forêt ne
 
 sont pas indemnisés.
 
@@ -2669,9 +2669,11 @@ même parcelle.
 
 2
 6
+7
 
 Modifié par le règlement du 21.06.2017 entré en vigueur le 01.07.2017
 Modifié par le règlement du 22.05.2024 entré en vigueur le 01.06.2024
+Modifié par le règlement du 08.10.2025 entré en vigueur le 01.01.2026
 
 34
 
