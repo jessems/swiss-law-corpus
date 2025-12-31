@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Convention du 9 septembre 1996 relative à la collecte, au dépôt et à la réception des déchets survenant en navigation rhénane et intérieure (avec annexes)"
 lang: "fr"
-version: "2025-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20250703/fr/xml/fedlex-data-admin-ch-eli-cc-2009-630-20250703-fr-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-630-20260101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>relative à la collecte, au dépôt et à la réception des déche
 
 Conclue à Strasbourg le 9 septembre 1996<br>Approuvée par l’Assemblée fédérale le 19 décembre 1997[^1]<br>Instrument de ratification déposé par la Suisse le 16 juillet 1998<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> novembre 2009
 
-(État le 3 juillet 2025)
+(État le 1<sup>er</sup> janvier 2026)
 
 La République fédérale d’Allemagne,<br>le Royaume de Belgique,<br>la République française,<br>le Grand Duché de Luxembourg,<br>le Royaume des Pays-Bas,<br>la Confédération suisse,
 
@@ -390,7 +390,7 @@ L’institution nationale perçoit la rétribution d’élimination et soumet à
 
 ###### Art. 3.03 Perception de la rétribution d’élimination
 
-<sup>(1)</sup> La rétribution d’élimination s’élève à 10 euros (augmentée de la TVA) pour 1000 l de gazole délivré. Le calcul du montant doit être basé sur le volume du gazole correspondant au volume à 15 °C.
+<sup>(1)</sup> La rétribution d’élimination s’élève à 12 euros (augmentée de la TVA) pour 1000 l de gazole délivré. Le calcul du montant doit être basé sur le volume du gazole correspondant au volume à 15 °C.
 
 <sup>(2)</sup> Le débiteur de la rétribution d’élimination est le transporteur.
 
