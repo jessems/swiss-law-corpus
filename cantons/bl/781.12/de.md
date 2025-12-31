@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "781.12"
 title: "Verordnung über die Massnahmen zur Reduktion der Feinstaubbelastung in der Luft bei austauscharmen Wetterlagen"
 lang: "de"
-version: "2007-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/781.12/versions/315/show_as_json"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/781.12/versions/4440/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3737"
 format: "lexwork"
 ---
@@ -15,9 +15,13 @@ Verordnung<br>über die Massnahmen zur Reduktion der Feinstaubbelastung in der L
 
 (SMOG-Verordnung)
 
-Vom 13.02.2007 (Stand 01.03.2007)
+Vom 13.02.2007 (Stand 01.01.2026)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der Kantonsverfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und Art. 11 f. des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 1983[^2], \*
+
+beschliesst:
 
 ###### § 1 Grundsatz
 
@@ -63,7 +67,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 
 ###### § 6 Zuständigkeiten und Verfahren
 
-<sup>1</sup> Das Lufthygieneamt beider Basel
+<sup>1</sup> Das Amt für Umweltschutz und Energie: \*
 
 - a. stellt fest, ob die Voraussetzungen für das In-Kraft-Setzen oder die Aufhebung der Massnahmen erfüllt sind;
 - b. stellt die diesbezügliche Koordination mit den Lufthygienefachstellen der Nachbarkantone sicher;
@@ -74,7 +78,7 @@ Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
 - a. beschliesst das In-Kraft-Treten der Massnahmen gemäss § 4 Absatz 2 Buchstaben a - c und [[Absatz 3³ sowie ihre Aufhebung und
 - b. informiert die Bevölkerung in geeigneter Weise darüber.
 
-<sup>3</sup> Über Fahrbeschränkungen gemäss § 4 Absatz 2 Buchstabe d entscheidet die Justiz-, Polizei- und Militärdirektion auf Antrag der Bau- und Umweltschutzdirektion.
+<sup>3</sup> Über Fahrbeschränkungen gemäss § 4 Abs. 2 Bst. d entscheidet die Sicherheitsdirektion auf Antrag der Bau- und Umweltschutzdirektion. \*
 
 ###### § 7 Vorbereitungen
 
@@ -91,11 +95,18 @@ GS 36.0019
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 13.02.2007 | 01.03.2007 | Erlass | Erstfassung | GS 36.0019 |
+| 27.01.2026 | 01.01.2026 | Ingress | geändert | 2026.009 |
+| 27.01.2026 | 01.01.2026 | § 6 Abs. 1 | geändert | 2026.009 |
+| 27.01.2026 | 01.01.2026 | § 6 Abs. 3 | geändert | 2026.009 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 13.02.2007 | 01.03.2007 | Erstfassung | GS 36.0019 |
+| Ingress | 27.01.2026 | 01.01.2026 | geändert | 2026.009 |
+| § 6 Abs. 1 | 27.01.2026 | 01.01.2026 | geändert | 2026.009 |
+| § 6 Abs. 3 | 27.01.2026 | 01.01.2026 | geändert | 2026.009 |
 
-[^1]: GS 29.276, SGS 100
+[^1]: SGS 100
+[^2]: SR 814.01
