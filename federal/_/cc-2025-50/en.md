@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/50"
 title: "Ordinance of 13 December 2024 on Automated Driving (OAD)"
 short: "OAD"
 lang: "en"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/50/20250301/en/xml/fedlex-data-admin-ch-eli-cc-2025-50-20250301-en-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/50/20260101/en/xml/fedlex-data-admin-ch-eli-cc-2025-50-20260101-en-xml.xml"
 format: "akn"
 ---
 
@@ -13,15 +13,15 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-<br>Ordinance<br>on Automated Driving
+Ordinance<br>on Automated Driving
 
 (OAD)
 
-of 13 December 2024 (Status as of 1 March 2025)
+of 13 December 2024 (Last amended on 1 January 2026)
 
 The Swiss Federal Council,
 
-based on Articles 12 paragraph 4, 25*a*-25*g*, 103 paragraph 1 and 106 paragraph <sup>2bis</sup> of the Road Traffic Act of 19 December 1958[^1] (RTA),
+based on Articles 12 paragraph 4, 25*a*–25*g*, 103 paragraph 1 and 106 paragraph 2<sup>bis</sup> of the Road Traffic Act of 19 December 1958[^1] (RTA),
 
 *ordains:*
 
@@ -771,7 +771,7 @@ In special individual cases, it may authorise derogations from the following pro
 
 <sup>4</sup> In the case of derogations in accordance with paragraph 2 letter d, it may limit the authorisation in time.
 
-<sup>5</sup> At the request of the manufacturer or importer, FEDRO may order that manufacturer’s declarations of compliance with a test report in accordance with Article 14 RVTAO[^31] apply to the registration of driverless vehicles instead of international type approvals, provided it can be demonstrated that the tests were carried out in accordance with the international regulations recognised by Switzerland in accordance with Annex 2 Nos. 11 and 12 RVTRO[^32].
+<sup>5</sup> At the request of the manufacturer or importer, FEDRO may order that manufacturer’s declarations of compliance with a test report in accordance with Article 14 RVTAO[^31] apply to the registration of driverless vehicles instead of international type approvals, provided it can be demonstrated that the tests were carried out in accordance with the international regulations recognised by Switzerland in accordance with Annex 2 Nos. 11 and 12 RVTRO[^32].[^33]
 
 <sup>6</sup> FEDRO shall form an advisory group that supports the cantons in assessing applications for the approval of target operational domains for driverless vehicles and parking areas for automated parking. The advisory group shall include representatives of the registration authorities, the police, the building, spatial planning and environmental authorities and other stakeholders.
 
@@ -789,7 +789,7 @@ The amendment of other legislation is regulated in the Annex.
 
 <sup>1</sup> Subject to paragraph 2, this Ordinance comes into force on 1 March 2025.
 
-<sup>2</sup> The amendment to Annexes 11 and 12 of the Road Traffic Authorisation Ordinance of 27 October 1976[^33] (Annex, No. 3) comes into force on 1 July 2025.
+<sup>2</sup> The amendment to Annexes 11 and 12 of the Road Traffic Authorisation Ordinance of 27 October 1976[^34] (Annex, No. 3) comes into force on 1 July 2025.
 
 Annex
 
@@ -799,7 +799,7 @@ Annex
 
 The legislation cited below is amended as follows:
 
-…[^34]
+…[^35]
 
 [^1]: SR 741.01
 [^2]: SR 741.41
@@ -833,5 +833,6 @@ The legislation cited below is amended as follows:
 [^30]: SR 631.0
 [^31]: SR 741.511
 [^32]: SR 741.41
-[^33]: SR 741.51
-[^34]: The amendments may be consulted under AS 2025 50.
+[^33]: The amendment in accordance with No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 relates to the French and Italian texts only (AS 2025 653).
+[^34]: SR 741.51
+[^35]: The amendments may be consulted under AS 2025 50.

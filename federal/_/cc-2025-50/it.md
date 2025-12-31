@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/50"
 title: "Ordinanza del 13 dicembre 2024 sulla guida automatizzata (OGA)"
 short: "OGA"
 lang: "it"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/50/20250301/it/xml/fedlex-data-admin-ch-eli-cc-2025-50-20250301-it-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/50/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2025-50-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla guida automatizzata
 
 (OGA)
 
-del 13 dicembre 2024 (Stato 1° marzo 2025)
+del 13 dicembre 2024 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -769,7 +769,7 @@ In singoli casi specifici può autorizzare, per veicoli con sistema di parcheggi
 
 <sup>4</sup> In caso di deroghe secondo il capoverso 2 lettera d può limitare la durata dell’autorizzazione.
 
-<sup>5</sup> L’USTRA può disporre, su richiesta del costruttore o dell’importatore, che per l’immatricolazione di veicoli senza conducente, invece delle approvazioni del tipo internazionali, siano utilizzabili dichiarazioni di conformità del costruttore con rapporto d’esame secondo l’articolo 14 l’OATV[^31], se è possibile dimostrare che gli esami sono stati effettuati in conformità alle regolamentazioni internazionali riconosciute dalla Svizzera di cui all’allegato 2 numeri 11 e 12 OETV[^32].
+<sup>5</sup> L’USTRA può disporre, su richiesta del costruttore o dell’importatore, che per l’immatricolazione di veicoli senza conducente, invece delle approvazioni del tipo internazionali, siano utilizzabili dichiarazioni di conformità del costruttore con rapporto di esame secondo l’articolo 14 l’OATV[^31], se è possibile dimostrare che gli esami sono stati effettuati in conformità alle regolamentazioni internazionali riconosciute dalla Svizzera di cui all’allegato 2 numeri 11 e 12 OETV[^32].[^33]
 
 <sup>6</sup> L’USTRA costituisce un gruppo di accompagnamento che assiste i Cantoni nella valutazione delle domande di autorizzazione di ambiti di impiego per veicoli senza conducente e di aree per il parcheggio automatico. Il gruppo si compone di rappresentanti delle autorità di immatricolazione, della polizia, delle autorità preposte alle costruzioni, alla pianificazione territoriale e all’ambiente nonché di altri soggetti coinvolti.
 
@@ -787,7 +787,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato.
 
 <sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° marzo 2025.
 
-<sup>2</sup> La modifica degli allegati 11 e 12 dell’ordinanza del 27 ottobre 1976[^33] sull’ammissione alla circolazione (all. n. 3) entra in vigore il 1° luglio 2025.
+<sup>2</sup> La modifica degli allegati 11 e 12 dell’ordinanza del 27 ottobre 1976[^34] sull’ammissione alla circolazione (all. n. 3) entra in vigore il 1° luglio 2025.
 
 Allegato
 
@@ -795,7 +795,7 @@ Allegato
 
 # Modifica di altri atti normativi
 
-...[^34]
+...[^35]
 
 [^1]: RS 741.01
 [^2]: RS 741.41
@@ -829,5 +829,6 @@ Allegato
 [^30]: RS 631.0
 [^31]: RS 741.511
 [^32]: RS 741.41
-[^33]: RS 741.51
-[^34]: Le mod. possono essere consultate alla RU 2005 50.
+[^33]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 653).
+[^34]: RS 741.51
+[^35]: Le mod. possono essere consultate alla RU 2005 50.
