@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "141.01"
 title: "Règlement d'exécution de la loi sur les droits politiques"
 lang: "fr"
-version: "2025-05-27"
-source: "https://www.lexfind.ch/tolv/254233/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258600/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10839"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ février
 2003
 
 Etat au
-27 mai 2025
+1er janvier 2026
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les droits politiques, du 17 octobre 19841);
@@ -61,7 +61,9 @@ demander en tout temps au Conseil communal de la radier du registre.
 La personne dont l'inscription est contestée est entendue.
 
 FO 2003 No 16
-1) RSN 141
+1)
+
+RSN 141
 
 1
 
@@ -138,30 +140,28 @@ Le département instruit la demande et statue.
 
 4. Voies de droit
 
-Art. 104) 1La décision du département peut faire l'objet d'un recours au Tribunal
-cantonal.
+2
 
 2)
-
-3)
-4)
-
-2
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39). Dans tout le texte, la désignation du
 département a été adaptée en application de l'article 12 de l'A fixant les attributions et
 l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31)
 et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
 de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+
+3)
+
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 
 141.01
 
+Art. 104) 1La décision du département peut faire l'objet d'un recours au Tribunal
+cantonal.
 2
 
-La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19795).
+La procédure de recours est régie par la loi sur la procédure administrative
+(LPA), du 18 mars 20255).
 
 CHAPITRE 2
 Scrutin
@@ -217,11 +217,10 @@ Police du scrutin
 Art. 15 Le scrutin doit être ouvert le dimanche de 10 h 00 à 12 h 00 au moins.
 Art. 16 1La présidente ou le président de chaque bureau de vote exerce la
 police des opérations auxquelles il préside.
-2
 
-Elle ou il prend, si possible avec l'avis des autres membres du bureau électoral,
-toutes les mesures nécessaires pour maintenir l'ordre à l'intérieur ainsi qu'aux
-abords du local de vote.
+4)
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
 
 5)
 
@@ -231,6 +230,11 @@ RSN 152.130
 
 141.01
 
+2
+
+Elle ou il prend, si possible avec l'avis des autres membres du bureau électoral,
+toutes les mesures nécessaires pour maintenir l'ordre à l'intérieur ainsi qu'aux
+abords du local de vote.
 3
 
 Elle ou il ordonne l'expulsion de ceux qui, après une première sommation,
@@ -301,16 +305,16 @@ la signature et/ou la date de naissance ne sont pas prises en compte.
 
 Ces enveloppes sont mises en paquet distinct et transmises au président ou à
 la présidente du bureau de dépouillement.
-4
-
-Le Conseil communal prend toutes les mesures nécessaires pour permettre
-aux chancelleries communales ou aux administratrices et administrateurs
-communaux d'effectuer cette tâche en toute sécurité.
 
 4
 
 141.01
 
+4
+
+Le Conseil communal prend toutes les mesures nécessaires pour permettre
+aux chancelleries communales ou aux administratrices et administrateurs
+communaux d'effectuer cette tâche en toute sécurité.
 Conservation
 
 Art. 20 1Le matériel de vote contenu dans les enveloppes de transmission doit
@@ -382,16 +386,16 @@ bureau électoral
 Art. 26 1Les membres du bureau électoral se réunissent suffisamment tôt
 avant le commencement des opérations dans le local de vote qui leur est
 attribué.
-2
-
-La présidente ou le président du local principal, respectivement le membre qui
-assume cette fonction dans les autres locaux, informe les membres sur le
-déroulement des opérations et leurs tâches respectives.
 
 5
 
 141.01
 
+2
+
+La présidente ou le président du local principal, respectivement le membre qui
+assume cette fonction dans les autres locaux, informe les membres sur le
+déroulement des opérations et leurs tâches respectives.
 Organisation du
 bureau électoral
 
@@ -456,9 +460,14 @@ des opérations de dépouillement le permet.
 Transfert des
 urnes
 
+6
+
 Art. 34 1L'urne des votes par correspondance est transférée, scellée et
 accompagnée par deux membres du bureau, dans le local de dépouillement à
 l'heure fixée pour le dépouillement.
+
+141.01
+
 2
 
 Les urnes provenant des locaux de vote sont transférées, scellées et
@@ -469,10 +478,6 @@ dès la clôture du scrutin.
 Avant que le dépouillement des urnes provenant des locaux de vote ne puisse
 commencer, le bureau de dépouillement descelle ces urnes et mélange leur
 contenu à celui de l'urne du local principal.
-6
-
-141.01
-
 Dépouillement des Art. 35 Le dépouillement des votes par correspondance intervenant avant la
 votes par
 clôture du scrutin doit se faire au local de dépouillement.
@@ -537,6 +542,10 @@ Les bulletins sont ensuite divisés en trois groupes:
 a) les bulletins blancs;
 b) les bulletins nuls;
 c) les bulletins valables.
+7
+
+141.01
+
 3
 
 Les bulletins douteux sont soumis au bureau de dépouillement, qui décide de
@@ -546,10 +555,6 @@ résultats
 
 Art. 41 Le bureau de dépouillement procède ensuite à la détermination des
 résultats.
-
-7
-
-141.01
 
 Procès-verbal
 
@@ -613,6 +618,10 @@ Un exemplaire du procès-verbal du scrutin est remis au Conseil communal pour
 Le Conseil communal adresse sans délai à la chancellerie d'Etat, sous pli
 scellé, les bulletins de vote ainsi que les bulletins électoraux agrafés aux
 enveloppes de vote.
+8
+
+141.01
+
 4
 
 Les communes conservent les cartes de vote et les enveloppes de vote non
@@ -622,11 +631,6 @@ les détruire, avec l'accord préalable de la chancellerie d'Etat.
 
 Les communes peuvent détruire immédiatement les enveloppes de
 transmission.
-
-8
-
-141.01
-
 6
 
 Les bulletins blancs et ceux qui ont été déclarés nuls, ainsi que les enveloppes
@@ -688,14 +692,6 @@ au sort
 
 Art. 50 1La chancellerie d'Etat procède à la désignation des trois membres de
 la commission chargée du tirage au sort.
-2
-
-Elle les choisit parmi les membres du bureau du Grand Conseil sortant.
-
-3
-
-Au besoin, la commission se réunit pour procéder au tirage au sort dès que les
-contrôles de vérification sont terminés.
 
 6)
 
@@ -704,6 +700,15 @@ Teneur selon A du 28 octobre 2015 (FO 2015 N° 43) avec effet au 1er novembre 20
 9
 
 141.01
+
+2
+
+Elle les choisit parmi les membres du bureau du Grand Conseil sortant.
+
+3
+
+Au besoin, la commission se réunit pour procéder au tirage au sort dès que les
+contrôles de vérification sont terminés.
 
 CHAPITRE 6
 Initiative, référendum et motion populaire
