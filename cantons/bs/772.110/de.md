@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.110"
 title: "Verordnung zum Energiegesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/251471/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3695"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Energie- und Wasserversorgung
 
 Verordnung zum Energiegesetz
 (Energieverordnung, EnV)
-Vom 29. August 2017 (Stand 1. Januar 2025)
+Vom 29. August 2017 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Energiegesetz (EnG) vom 16. November 2016 1), unter Verweis auf seine Erläuterungen Nr. P171264,
 beschliesst:
@@ -2139,6 +2139,16 @@ Inhalt geändert
 
 KB 15.03.2025
 
+16.12.2025
+
+01.01.2026
+
+Anhang 11
+
+Inhalt geändert
+
+KB 20.12.2025
+
 bis
 
 bis
@@ -2800,6 +2810,16 @@ Anhang 11
 Inhalt geändert
 
 KB 15.03.2025
+
+Anhang 11
+
+16.12.2025
+
+01.01.2026
+
+Inhalt geändert
+
+KB 20.12.2025
 
 Anhang 12
 
@@ -3781,13 +3801,10 @@ Anhang 11
 
 772.110
 
-Anhang 11
+Anhang 111)
 Pauschalbeitragssätze
 1. Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich sowie
 Fenster
-
-HFM: M-01
-
 Förderbeitragsbedingungen
 
 Förderberechtigt sind:
@@ -3800,7 +3817,8 @@ Anforderungen an förderberechtigte Bauteile:
 - opake Bauteile: U ≤ 0,20 W/m2K (Ausnahme bei Wand, Boden mehr als 2 m
 im Erdreich, Kellerdecken oder Estrichböden gegen beheizt: U ≤ 0,25 W/m2K)
 - Fenster: Ug ≤ 0,70 W/m2K, Randverbund thermisch getrennt
-- die minimale U-Wert-Verbesserung geförderter Bauteile muss 0,07 W/m2K oder mehr betragen
+- die minimale U-Wert-Verbesserung geförderter Bauteile muss 0,07 W/m2K
+oder mehr betragen
 Anforderungen an förderberechtigte Bauteile von geschützten Bauten oder Bauteilen:
 - Fenster: Ug-Wert max. 1.1 statt 0.7 W/m2K
 - Dach, Wand, Boden gegen aussen: U ≤ 0.25 statt 0.20 W/m2K
@@ -3828,6 +3846,10 @@ Fenster:
 Decke gegen unbeheizt (Estrichboden)
 Boden gegen unbeheizt (Kellerdecke)
 
+1)
+
+HFM: M-01
+
 Fr. 50/m2
 Fr. 70/m2
 Fr. 50/m2
@@ -3838,6 +3860,8 @@ Fr. 20/m2
 Fr. 50/m2
 Fr. 20/m2
 Fr. 20/m2
+
+Fassung vom 16.12.2025, in Kraft seit 01.01.2026 (KB 20.12.2025)
 
 1
 
@@ -3910,6 +3934,7 @@ Nebenbedingung
 
 Der Förderbeitrag wird mit maximal 50 Wth installierter Kessel-Nennleistung pro
 m2 EBF bemessen.
+
 2
 
 Energieverordnung
@@ -4155,6 +4180,7 @@ Bemerkungen
 
 Für alle Massnahmen, welche zur Erreichung des geforderten Standards nötig
 sind, werden keine zusätzlichen Förderbeiträge gewährt.
+
 5
 
 Energieverordnung
@@ -4184,8 +4210,6 @@ Beitragssatz
 
 Erreichter Standard: Einfamilienhaus
 
-Beilagen
-
 Mehrfamilienhaus
 
 Nicht‐Wohnbau
@@ -4213,6 +4237,8 @@ Zusatzbeitrag Eco
 5 Fr./m2 EBF
 
 5 Fr./m2 EBF
+
+Beilagen
 
 Zertifikat
 
@@ -4246,15 +4272,15 @@ Bezugsgrösse
 Beitragssatz
 Beilagen
 
-- Förderberechtigt sind Unternehmen, für die keine gesetzliche Verpflichtung
-gemäss § 7 der Verordnung zum Energiegesetz besteht
-- Abschluss einer Zielvereinbarung zur Steigerung der Energieeffizienz über
-10 Jahre mit einer vom Bund akkreditierten Organisation
+- Förderbeitragsberechtigt sind im Kanton Basel-Stadt steuerpflichtige Unternehmen, für die keine gesetzliche Verpflichtung gemäss § 7 der Verordnung
+zum Energiegesetz besteht.
+- Abschluss einer «Zielvereinbarung des Bundes als freiwillige Massnahme
+(ZV-FRM)» zur Steigerung der Energieeffizienz über 10 Jahre
 - Bei einer frühzeitigen Kündigung der Zielvereinbarung müssen erhaltene
 Beiträge rückerstattet werden
 Betriebsstätte
-40 % der jährlichen Mitgliederbeiträge, maximal Fr. 2’000/a
-Rechnungskopie der Beitragszahlung
+40 % der jährlich anfallenden externen Kosten, maximal Fr. 2’000/a
+Beleg der externen Kosten für die Zielvereinbarung und die Monitoring-Berichte
 
 6
 
@@ -4346,6 +4372,28 @@ Nebenbedingung
 
 Eine Zusatzförderung mit anderen Massnahmen gemäss dieser Verordnung ist
 zulässig.
+
+15. Beiträge an Betriebsanalysen zur Dekarbonisierung oder
+Energieeffizienzsteigerung
+Förderbeitragsbedingungen
+
+Bezugsgrösse
+
+- Förderbeitragsberechtigt sind im Kanton Basel-Stadt steuerpflichtige Unternehmen mit gewerblichen oder industriellen Tätigkeiten bzw. einem jährlichen Energieverbrauch von mindestens 100'000 kWh.
+- Förderbeitragsberechtigt sind Unternehmen, für die keine gesetzliche Verpflichtung gemäss § 7 der Verordnung zum Energiegesetz besteht.
+- Die Betriebsanalyse zur Dekarbonisierung oder Energieeffizienzsteigerung
+und der darauf aufbauende Umsetzungsbericht sind durch eine akkreditierte
+Energieberaterin oder einen akkreditierten Energieberater zu erstellen.
+Betriebsstätte
+
+Beitragssatz
+
+40 % der Kosten (nach Abzug allfälliger weiterer Förderbeiträge) für die Erstellung einer Betriebsanalyse bzw. des darauf aufbauenden Umsetzungsberichts,
+max. Fr. 4’000 pro Analysebericht; max. Fr. 2’000 pro Umsetzungsbericht
+
+Nebenbedingung
+
+Beleg der externen Kosten für die Betriebsanalyse bzw. den Umsetzungsbericht
 
 8
 
