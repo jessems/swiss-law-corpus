@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/459"
 title: "Ordonnance du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels (OPCNP)"
 short: "OPCNP"
 lang: "fr"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-459-20250201-fr-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-459-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le plan de contrôle national pluriannuel de la chaîne agroal
 
 (OPCNP)
 
-du 27 mai 2020 (État le 1<sup>er</sup> février 2025)
+du 27 mai 2020 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -475,8 +475,8 @@ Annexe 2
 | 1.3 Hygiène dans la production laitière | Ordonnance du 23 novembre 2005 sur la production primaire Ordonnance du 20 octobre 2010 sur le contrôle du lait[^29] |
 | 1.4 Médicaments vétérinaires | Ordonnance du 18 août 2004 sur les médicaments vétérinaires[^30] |
 | 1.5 Santé animale et épizooties | Ordonnance du 27 juin 1995 sur les épizooties[^31] |
-| 1.6 Trafic des animaux | Ordonnance du 26 octobre 2011 sur la BDTA[^32] |
-| 1.7 Protection des animaux <br>(y c.en tant que partie des prestations écologiques requises et comme condition pour les contributions pour la préservation de la race des Franches-Montagnes) | Ordonnance du 23 avril 2008 sur la protection des animaux[^33] |
+| 1.6 Trafic des animaux | Ordonnance du 3 novembre 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux[^32] |
+| 1.7 Protection des animaux <br>(y c.en tant que partie des prestations écologiques <br>requises et comme condition pour les contributions pour la préservation de la race des Franches-Montagnes) | Ordonnance du 23 avril 2008 sur la protection des animaux[^33] |
 
 Annexe 3
 
@@ -510,7 +510,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^8]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589). Il a été tenu compte de cette mod. dans tout le texte.
 [^9]: RS 817.02
 [^10]: RS 946.512
-[^11]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^11]: Les normes peuvent être consultées gratuitement ou obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
 [^12]: RS 455.1
 [^13]: RS 812.212.27
 [^14]: RS 916.020

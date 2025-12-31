@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/459"
 title: "Ordinanza del 27 maggio 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d'uso (OPCNP)"
 short: "OPCNP"
 lang: "it"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2020-459-20250201-it-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/459/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-459-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul piano di controllo nazionale pluriennale della filiera agroalim
 
 (OPCNP)
 
-del 27 maggio 202 (Stato 1° febbraio 2025)
+del 27 maggio 2020 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -477,7 +477,7 @@ Allegato 2
 | 1.3 Igiene nella produzione lattiera | Ordinanza del 23 novembre 2005 concernente la produzione primaria Ordinanza del 20 ottobre 2010[^29] sul controllo del latte |
 | 1.4 Medicamenti veterinari | Ordinanza del 18 agosto 2004[^30] sui medicamenti per uso veterinario |
 | 1.5 Salute degli animali ed epizoozie | Ordinanza del 27 giugno 1995[^31] sulle epizoozie |
-| 1.6 Traffico di animali | Ordinanza BDTA del 26 ottobre 2011[^32] |
+| 1.6 Traffico di animali | Ordinanza del 3 novembre 2021[^32] concernente Identitas AG e la banca dati sul traffico di animali |
 | 1.7 Protezione degli animali <br>(anche come parte della prova che le esigenze ecologiche sono rispettate e come condizione relativa ai contributi per la conservazione della razza Franches-Montagnes) | Ordinanza del 23 aprile 2008[^33] sulla protezione degli animali |
 
 Allegato 3
