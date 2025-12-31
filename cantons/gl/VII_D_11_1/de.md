@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/11/1"
 title: "Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2018-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/1/versions/2040/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/1/versions/2607/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7166"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über den Strassenverkehr
 
 (EG SVG)
 
-Vom 05.05.1985 (Stand 01.07.2018)
+Vom 05.05.1985 (Stand 01.01.2026)
 
 (Erlassen von der Landsgemeinde am 5. Mai 1985)
 
@@ -55,6 +55,16 @@ Vom 05.05.1985 (Stand 01.07.2018)
 <sup>2</sup> Wer ein schutzwürdiges Interesse hat, kann gegen Verkehrsanordnungen binnen 30 Tagen Einsprache bei der Kantonspolizei erheben.
 
 <sup>3</sup> Verfügungen über Administrativmassnahmen im Strassenverkehr unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht; es kann auch die Angemessenheit einer Verfügung überprüfen. \*
+
+# 1a. Verkehrsbeschränkung im Klöntal \*
+
+###### Art. 5a \* Fahrverbot im Klöntal
+
+<sup>1</sup> Für Motorfahrzeuge besteht im Klöntal jeweils am letzten Sonntag der Monate Juni, Juli und August von 07.00 Uhr bis 19.00 Uhr ein Fahrverbot.
+
+<sup>2</sup> Der Regierungsrat sieht begründete Ausnahmen vom Fahrverbot vor.
+
+<sup>3</sup> Der Regierungsrat regelt den Vollzug. Er kann diesen an die Gemeinde Glarus delegieren.
 
 # 2. Strassenverkehrsabgaben
 
@@ -201,6 +211,8 @@ SBE II/9 438
 | 06.05.2018 | 01.07.2018 | Art. 10 Abs. 2, a. | eingefügt | SBE 2018 28 |
 | 06.05.2018 | 01.07.2018 | Art. 10 Abs. 2, b. | eingefügt | SBE 2018 28 |
 | 06.05.2018 | 01.07.2018 | Art. 10 Abs. 3 | geändert | SBE 2018 28 |
+| 04.05.2025 | 01.01.2026 | Titel 1a. | eingefügt | SBE 2025 41 |
+| 04.05.2025 | 01.01.2026 | Art. 5a | eingefügt | SBE 2025 41 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -219,6 +231,8 @@ SBE II/9 438
 | Art. 5 | 02.05.2004 | 01.07.2004 | totalrevidiert | SBE IX/2 99 |
 | Art. 5 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 58 |
 | Art. 5 Abs. 3 | 02.05.2010 | 01.01.2011 | geändert | SBE XI/6 406 |
+| Titel 1a. | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 41 |
+| Art. 5a | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 41 |
 | Art. 6 Abs. 1 | 03.05.1992 | 01.01.1993 | geändert | SBE V/3 124 |
 | Art. 7 | 01.05.2011 | 01.01.2012 | Sachüberschrift geänd. | SBE XII/2 120 |
 | Art. 7 Abs. 1 | 03.05.1992 | 01.01.1993 | geändert | SBE V/3 124 |
