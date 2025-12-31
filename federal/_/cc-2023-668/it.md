@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/668"
 title: "Ordinanza della SEFRI del 3 novembre 2023 sulla formazione professionale di base Addetta tecnica di pulizia CFP / Addetto tecnico di pulizia CFP"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/668/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2023-668-20240401-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/668/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2023-668-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Addetta tecnica di pulizia CFP / Addetto tecnico di pulizia CFP
 
-del 3 novembre 2023 (Stato 1° aprile 2024)
+del 3 novembre 2023 (Stato 1° gennaio 2026)
 
 | 80105 | Addetta tecnica di pulizia CFP /<br>Addetto tecnico di pulizia CFP Praktikerin Reinigungstechnik EBA / <br>Praktiker Reinigungstechnik EBA Agente de propreté AFP / <br>Agent de propreté AFP |
 |---|---|
@@ -111,7 +111,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -125,10 +125,10 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 | Anno | Corsi | Breve descrizione e campi di competenze operative | Num. giorni |
 |---|---|---|---|
-| 1 | 1 | Preparazione ed esecuzione dei servizi di pulizia: basi e nozioni Preparazione dei servizi di puliziaPulizia di edifici e arredi | 4 |
-| 1 | 2 | Preparazione, esecuzione e completamento dei servizi di pulizia: approfondimento Preparazione dei servizi di puliziaPulizia di edifici e arrediCompletamento dei servizi di pulizia | 4 |
-| 2 | 3 | Apparecchi, macchine e accessori per i servizi di pulizia Pulizia di edifici e arrediCompletamento dei servizi di pulizia Preparazione di apparecchi, macchine e accessori | 4 |
-| 2 | 4 | Esecuzione e combinazione di diverse tecniche di pulizia Preparazione dei servizi di puliziaPulizia di edifici e arrediCompletamento dei servizi di puliziaPreparazione di apparecchi, macchine e accessori | 4 |
+| 1 | 1 | Preparazione ed esecuzione dei servizi di pulizia: basi e nozioni Preparazione dei servizi di puliziaPulizia di edifici e arredi | 4 |
+| 1 | 2 | Preparazione, esecuzione e completamento dei servizi di pulizia: approfondimento Preparazione dei servizi di puliziaPulizia di edifici e arrediCompletamento dei servizi di pulizia | 4 |
+| 2 | 3 | Apparecchi, macchine e accessori per i servizi di pulizia Pulizia di edifici e arrediCompletamento dei servizi di pulizia Preparazione di apparecchi, macchine e accessori | 4 |
+| 2 | 4 | Esecuzione e combinazione di diverse tecniche di pulizia Preparazione dei servizi di puliziaPulizia di edifici e arrediCompletamento dei servizi di puliziaPreparazione di apparecchi, macchine e accessori | 4 |
 | Totale | **16** |  |  |
 
 <sup>3</sup> Nell’ultimo semestre della formazione professionale di base non si possono svolgere corsi interaziendali.
@@ -137,7 +137,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -239,7 +239,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Pulizia di edifici e arredi Completamento dei servizi di pulizia | 60 % |
 | 3 | Colloquio professionale | 20 % |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -336,7 +336,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 15 settembre 2010[^9] sulla formazione professionale di base Operatrice per la pulizia ordinaria e manutentiva / Operatore per la pulizia ordinaria e manutentiva CFP è abrogata.
+L’ordinanza della SEFRI del 15 settembre 2010[^11] sulla formazione professionale di base Operatrice per la pulizia ordinaria e manutentiva / Operatore per la pulizia ordinaria e manutentiva CFP è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -356,6 +356,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2024.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano del 3 novembre 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^8]: RS 412.101.241
-[^9]: [RU 2010 5451; 2017 7331 I 102, II 102]
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Il piano del 3 novembre 2023 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: RS 412.101.241
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: [RU 2010 5451; 2017 7331 cifra I n. 102, cifra II n. 102]
