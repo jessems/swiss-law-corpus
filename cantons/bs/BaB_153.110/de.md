@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "BaB 153.110"
-title: "Ausführungsbestimmungen zur Geschäftsordnung des Bürgerrates der Stadt Basel."
+title: "Ausführungsbestimmungen zur Geschäftsordnung des Bürgerrates der Stadt Basel"
 lang: "de"
-version: "2011-09-06"
-source: "https://www.lexfind.ch/tolv/240829/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4994"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ Bürgerrat: Ausführungsbestimmungen zur Geschäftsordnung
 BaB 153.110
 
 Ausführungsbestimmungen zur Geschäftsordnung des Bürgerrates der
-Stadt Basel.
-Vom 9. September 1986 (Stand 6. September 2011)
+Stadt Basel
+Vom 9. September 1986 (Stand 1. Januar 2026)
 Der Bürgergemeinderat der Stadt Basel
 erlässt in Ausführung von § 37 der Geschäftsordnung des Bürgerrates vom 9. September 1986 1)
 folgende Ausführungsbestimmungen:
@@ -106,6 +106,24 @@ Der Bürgerrat erlässt eine Regelung für eine angemessene Spesenentschädigung
 des Bürgerrates. *
 2
 
+§ 6a *
+1
+
+Offenlegung der Interessenbindungen, Umfang
+
+Die Mitglieder des Bürgerrats machen Angaben zu:
+a)
+ihrer beruflichen Tätigkeit;
+b)
+Tätigkeiten in Führungs- und Aufsichtsgremien in in- und ausländischen Unternehmungen, Körperschaften, Genossenschaften, Anstalten und Stiftungen des privaten und öffentlichen Rechts;
+c)
+Tätigkeiten in Kommissionen oder anderen Organen des Staates (Bund, Kanton,
+Gemeinde), sofern die Wahl nicht durch den Bürgerrat oder den Bürgergemeinderat erfolgt.
+
+Die Bürgerratsschreiberin oder der Bürgerratsschreiber führt aufgrund der Angaben ein Verzeichnis
+und aktualisiert dieses laufend.
+2
+
 II. Kommissionen
 § 7
 
@@ -149,7 +167,13 @@ Die Mitglieder der Spezialkommissionen und der Einbürgerungskommission des Bür
 deren Subkommissionen und Delegationen erhalten für jede Sitzung, an der sie teilnehmen, ein Sitzungsgeld. Dieses richtet sich nach den entsprechenden Bestimmungen der Geschäftsordnung des Bürgergemeinderates.
 1
 
+2
+
+Bürgerrat: Ausführungsbestimmungen zur Geschäftsordnung
+
 § 10a *
+
+BaB 153.110
 
 …
 
@@ -160,7 +184,7 @@ Diese Ausführungsbestimmungen sind zu publizieren; sie werden gleichzeitig mit 
 
 Wirksam seit 1. 11. 1986.
 
-2
+3
 
 BaB 153.110
 
@@ -237,7 +261,17 @@ eingefügt
 
 -
 
-3
+25.03.2025
+
+01.01.2026
+
+§ 6a
+
+eingefügt
+
+KB 26.07.2025
+
+4
 
 BaB 153.110
 
@@ -284,6 +318,16 @@ eingefügt
 
 -
 
+§ 6a
+
+25.03.2025
+
+01.01.2026
+
+eingefügt
+
+KB 26.07.2025
+
 §9
 
 02.11.2004
@@ -314,7 +358,7 @@ aufgehoben
 
 -
 
-4
+5
 
 Bürgerrat: Ausführungsbestimmungen zur Geschäftsordnung
 
