@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/457"
 title: "Ordonnance du SEFRI du 14 juillet 2021 sur la formation professionnelle initiale de technologue en reliure avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/457/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2021-457-20240401-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/457/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-457-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale de<br>technologue en reliure<br>avec certificat fédéral de capacité (CFC)
 
-du 14 juillet 2021 (État le 1<sup>er</sup> avril 2024)
+du 14 juillet 2021 (État le 1<sup>er</sup> janvier 2026)
 
 | 35317 | Technologue en reliure CFC Bindetechnologin EFZ / Bindetechnologe EFZ Tecnologa di rilegatura AFC / Tecnologo di rilegatura AFC |
 |---|---|
@@ -118,7 +118,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur 3 jours
 
 | Enseignement | 1<sup>re</sup> année | 2<sup>e</sup> année | 3<sup>e</sup> année | 4<sup>e</sup> année | Total |
 |---|---|---|---|---|---|
-| a. Connaissances professionnelles | [tab] | [tab] | [tab] | [tab] | [tab] |
+| a. Connaissances professionnelles |  |  |  |  |  |
 | – Mise en œuvre de mesures pour la production | 340 | 140 | 20 | 80 | 580 |
 | – Exécution de transformations | 140 | 140 | 40 | 120 | 440 |
 | – Utilisation de techniques spécifiques de transformation et d’insertion dans le processus de production |  |  | 140 |  | 140 |
@@ -130,7 +130,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur 3 jours
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -193,7 +193,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur 3 jours
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^7] édicté par les organisations du monde du travail compétentes est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par les organisations du monde du travail compétentes est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -308,7 +308,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Mise en œuvre de mesures pour la production Maintenance et réparation des outils de production | 40 % |
 | 2 | Exécution de transformations Utilisation de techniques spécifiques de transformation et d’insertion dans le processus de production | 60 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -424,7 +424,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 30 décembre 2005 sur la formation professionnelle initiale d’opératrice / opérateur de médias imprimés avec certificat fédéral de capacité (CFC)[^9] est abrogée.
+L’ordonnance du SEFRI du 30 décembre 2005 sur la formation professionnelle initiale d’opératrice / opérateur de médias imprimés avec certificat fédéral de capacité (CFC)[^11] est abrogée.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -432,7 +432,7 @@ L’ordonnance du SEFRI du 30 décembre 2005 sur la formation professionnelle in
 
 <sup>2</sup> Les candidats qui répètent la procédure de qualification avec examen final d’opérateur de médias imprimés dans l’orientation «reliure technique», «reliure artisanale» ou «technologie d’expédition» jusqu’au 31 décembre 2027 voient leurs prestations appréciées selon l’ancien droit. Sur demande écrite, ils sont évalués selon le nouveau droit.
 
-<sup>3</sup> Pour les personnes qui ont commencé leur formation d’opérateur de médias imprimés dans l’orientation «façonnage de produits imprimés» avant l’entrée en vigueur de la présente ordonnance et les candidats qui répètent la procédure de qualification avec examen final d’opérateur de médias imprimés dans l’orientation «façonnage de produits imprimés» jusqu’au 31 décembre 2026 l’ordonnance du SEFRI du 14 juillet 2021 sur la formation professionnelle initiale de façonneuse de produits imprimés / façonneur de produits imprimés avec certificat fédéral de capacité (CFC)[^10] s’applique.
+<sup>3</sup> Pour les personnes qui ont commencé leur formation d’opérateur de médias imprimés dans l’orientation «façonnage de produits imprimés» avant l’entrée en vigueur de la présente ordonnance et les candidats qui répètent la procédure de qualification avec examen final d’opérateur de médias imprimés dans l’orientation «façonnage de produits imprimés» jusqu’au 31 décembre 2026 l’ordonnance du SEFRI du 14 juillet 2021 sur la formation professionnelle initiale de façonneuse de produits imprimés / façonneur de produits imprimés avec certificat fédéral de capacité (CFC)[^12] s’applique.
 
 <sup>4</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 16 à 22) sont applicables au 1<sup>er</sup> janvier 2026.
 
@@ -445,8 +445,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2022.
 [^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Le plan de formation du 14 juillet 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^8]: RS 412.101.241
-[^9]: [RO 2006 215]
-[^10]: RS 412.101.222.36
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Le plan de formation du 14 juillet 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: [RO 2006 215]
+[^12]: RS 412.101.222.36
