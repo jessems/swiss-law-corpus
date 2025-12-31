@@ -3,205 +3,116 @@ jurisdiction: "BS"
 number: "RiE 494.300"
 title: "Reglement betreffend die Förderung der Bildenden Kunst durch die Gemeinde Riehen"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/240928/de"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20494.300/versions/6691/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4889"
-format: "pdf"
+format: "lexwork"
 ---
 
-Bildende Kunst und Denkmalschutz
-
 RiE 494.300
 
-Reglement betreffend die Förderung der Bildenden Kunst durch die
-Gemeinde Riehen
+Reglement betreffend die Förderung der Bildenden Kunst durch die Gemeinde Riehen
+
 (Reglement Bildende Kunst)
-Vom 29. März 2022 (Stand 1. Mai 2022)
+
+Vom 29. März 2022 (Stand 1. Januar 2026)
+
 Der Gemeinderat Riehen,
-gestützt auf § 24 Abs. 3 lit. e der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002 1),
+
+gestützt auf § 24 Abs. 3 lit. e der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002[^1],
+
 beschliesst:
-§ 1
 
-Grundsatz
+###### § 1 Grundsatz
 
-Die Gemeinde Riehen ist bestrebt, durch Ausstellungen und Ankauf von Werken der Bildenden
-Kunst den Kontakt zwischen Öffentlichkeit und Kunstschaffenden zu fördern, um so zu einem vertieften Verständnis auch gegenüber ungewohnten Erscheinungsformen des heutigen Kunstschaffens zu
-finden.
-2
-Die Gemeinde vernetzt sich mit Institutionen und Kunstschaffenden im Bereich der Bildenden Kunst.
-3
-Die Gemeinde dokumentiert und pflegt das reiche kulturhistorische Erbe und macht es der Öffentlichkeit bekannt.
-1
+<sup>1</sup> Die Gemeinde Riehen ist bestrebt, durch Ausstellungen und Ankauf von Werken der Bildenden Kunst den Kontakt zwischen Öffentlichkeit und Kunstschaffenden zu fördern, um so zu einem vertieften Verständnis auch gegenüber ungewohnten Erscheinungsformen des heutigen Kunstschaffens zu finden.
 
-§ 2
+<sup>2</sup> Die Gemeinde vernetzt sich mit Institutionen und Kunstschaffenden im Bereich der Bildenden Kunst.
 
-Kunst Raum Riehen
+<sup>3</sup> Die Gemeinde dokumentiert und pflegt das reiche kulturhistorische Erbe und macht es der Öffentlichkeit bekannt.
 
-Der Kunst Raum Riehen in den ehemaligen Ökonomiegebäuden des Berowerguts steht den Kunstausstellungen der Gemeinde zur Verfügung.
-2
-Der Kunst Raum Riehen bietet eine Plattform für Kunstschaffende der Bildenden Kunst.
-3
-Er dient auch der Vermittlung und Bildung zu Themen der Bildenden Kunst.
-1
+###### § 2 Kunst Raum Riehen
 
-§ 3
+<sup>1</sup> Der Kunst Raum Riehen in den ehemaligen Ökonomiegebäuden des Berowerguts steht den Kunstausstellungen der Gemeinde zur Verfügung.
 
-Kunstbesitz
+<sup>2</sup> Der Kunst Raum Riehen bietet eine Plattform für Kunstschaffende der Bildenden Kunst.
 
-Der Kunstbesitz der Gemeinde dokumentiert das künstlerische Schaffen mit Bezug zur Gemeinde
-Riehen. Er dient der Repräsentation und Ausstattung ihrer Gebäude und der Gestaltung des öffentlichen Raumes.
-2
-Die zuständige Verwaltungsabteilung pflegt und dokumentiert den Kunstbesitz.
-1
+<sup>3</sup> Er dient auch der Vermittlung und Bildung zu Themen der Bildenden Kunst.
 
-§ 4
-1
+###### § 3 Kunstbesitz
 
-Förderung von Kunstschaffenden
+<sup>1</sup> Der Kunstbesitz der Gemeinde dokumentiert das künstlerische Schaffen mit Bezug zur Gemeinde Riehen. Er dient der Repräsentation und Ausstattung ihrer Gebäude und der Gestaltung des öffentlichen Raumes.
 
-Zur Förderung von Kunstschaffenden stellt die Gemeinde subventionierte Ateliers zur Verfügung.
+<sup>2</sup> Die zuständige Verwaltungsabteilung pflegt und dokumentiert den Kunstbesitz.
 
-§ 5
+###### § 4 Förderung von Kunstschaffenden
 
-Kommission für Bildende Kunst
+<sup>1</sup> Zur Förderung von Kunstschaffenden stellt die Gemeinde subventionierte Ateliers zur Verfügung.
 
-Der Gemeinderat wählt auf seine eigene Amtsdauer eine Kommission für Bildende Kunst.
-Sie berät als Fachgremium den Gemeinderat und die zuständige Verwaltungsabteilung im Bereich
-der Bildenden Kunst.
-3
-Sie hat insbesondere folgende Aufgaben:
-a)
-Beratung der Gemeinde in Sachen Bildende Kunst;
-b)
-Förderung der Vernetzung der Gemeinde mit Kunstschaffenden und Institutionen der Region;
-c)
-Beratung bei der Programmgestaltung des Kunst Raum Riehen;
-d)
-Empfehlung für die Auswahl der Mietenden der subventionierten Künstlerateliers;
-1
-2
+###### § 5 Kommission für Bildende Kunst
 
-1)
+<sup>1</sup> Der Gemeinderat wählt auf seine eigene Amtsdauer eine Kommission für Bildende Kunst.
 
-RiE 111.100
+<sup>2</sup> Sie berät als Fachgremium den Gemeinderat und die zuständige Verwaltungsabteilung im Bereich der Bildenden Kunst.
 
-1
+<sup>3</sup> Sie hat insbesondere folgende Aufgaben:
 
-Bildende Kunst und Denkmalschutz
+- a) Beratung der Gemeinde in Sachen Bildende Kunst;
+- b) Förderung der Vernetzung der Gemeinde mit Kunstschaffenden und Institutionen der Region;
+- c) Beratung bei der Programmgestaltung des Kunst Raum Riehen;
+- d) Empfehlung für die Auswahl der Mietenden der subventionierten Künstlerateliers;
+- e) Unterbreitung von Vorschlägen für die Auftragserteilung an Kunstschaffende für Kunstprojekte der Gemeinde sowie Kunst- und Bauwettbewerbe;
+- f) Beratung bei Anfragen zur Übernahme von Nachlässen und Werkbeständen von Kunstschaffenden;
+- g) Empfehlung von Werkankäufen von regionalen Kunstschaffenden für den Kunstbesitz der Gemeinde Riehen.
 
-e)
-f)
-g)
+<sup>4</sup> Mitglieder der Kommission können für ausgewählte Ausstellungen die Kuratierung im Auftrag der Gemeinde übernehmen.
 
-RiE 494.300
+###### § 6 Zusammensetzung der Kommission
 
-Unterbreitung von Vorschlägen für die Auftragserteilung an Kunstschaffende für Kunstprojekte der Gemeinde sowie Kunst- und Bauwettbewerbe;
-Beratung bei Anfragen zur Übernahme von Nachlässen und Werkbeständen von Kunstschaffenden;
-Empfehlung von Werkankäufen von regionalen Kunstschaffenden für den Kunstbesitz
-der Gemeinde Riehen.
+<sup>1</sup> Die Kommission besteht aus einem Präsidium, einem Vizepräsidium und mindestens vier weiteren Mitgliedern.
 
-Mitglieder der Kommission können für ausgewählte Ausstellungen die Kuratierung im Auftrag der
-Gemeinde übernehmen.
-4
+<sup>2</sup> Zwei Mitglieder sollen Kunstschaffende der Bildenden Kunst sein.
 
-§ 6
+<sup>3</sup> Das für die Kultur zuständige Mitglied des Gemeinderats steht der Kommission ex officio vor.
 
-Zusammensetzung der Kommission
+<sup>4</sup> Die Leitung des Kunst Raum Riehen hat das Vizepräsidium ex officio. Sie hat ein Stimmrecht.
 
-Die Kommission besteht aus einem Präsidium, einem Vizepräsidium und mindestens vier weiteren
-Mitgliedern.
-2
-Zwei Mitglieder sollen Kunstschaffende der Bildenden Kunst sein.
-3
-Das für die Kultur zuständige Mitglied des Gemeinderats steht der Kommission ex officio vor.
-4
-Die Leitung des Kunst Raum Riehen hat das Vizepräsidium ex officio. Sie hat ein Stimmrecht.
-1
+###### § 7 Organisation und Beschlussfähigkeit
 
-§ 7
+<sup>1</sup> Die Kommission tritt auf Einladung des Präsidiums so oft zusammen, als es die Geschäfte erfordern. Sie ist bei Anwesenheit von vier Mitgliedern (inklusive Präsidium) beschlussfähig.
 
-Organisation und Beschlussfähigkeit
+<sup>2</sup> Bei Stimmengleichheit entscheidet das Präsidium.
 
-Die Kommission tritt auf Einladung des Präsidiums so oft zusammen, als es die Geschäfte erfordern.
-Sie ist bei Anwesenheit von vier Mitgliedern (inklusive Präsidium) beschlussfähig.
-2
-Bei Stimmengleichheit entscheidet das Präsidium.
-1
+<sup>3</sup> Das Sekretariat wird von der zuständigen Verwaltungsabteilung sichergestellt. \*
 
-§ 8
+###### § 8 Amtszeitbeschränkung und Nachrücken
 
-Amtszeitbeschränkung und Nachrücken
+<sup>1</sup> Die Amtsdauer der Mitglieder beträgt maximal acht Jahre.
 
-Die Amtsdauer der Mitglieder beträgt maximal acht Jahre.
-Nachrückende Mitglieder der Kommission werden vom Gemeinderat gewählt. Die Kommission hat
-ein Vorschlagsrecht.
-1
-2
+<sup>2</sup> Nachrückende Mitglieder der Kommission werden vom Gemeinderat gewählt. Die Kommission hat ein Vorschlagsrecht.
 
-§ 9
+###### § 9 Richtlinien
 
-Richtlinien
+<sup>1</sup> Die Leitung der zuständigen Verwaltungsabteilung erlässt Richtlinien für die Nutzung und den Betrieb des Kunst Raum Riehen, die Bewirtschaftung des Kunstbesitzes der Gemeinde und die subventionierten Ateliers für Kunstschaffende, welche vom Gemeinderat zu genehmigen sind.
 
-Die Leitung der zuständigen Verwaltungsabteilung erlässt Richtlinien für die Nutzung und den
-Betrieb des Kunst Raum Riehen, die Bewirtschaftung des Kunstbesitzes der Gemeinde und die subventionierten Ateliers für Kunstschaffende, welche vom Gemeinderat zu genehmigen sind.
-1
+*Schlussbestimmung*
 
-Schlussbestimmung
-Dieses Reglement ist zu publizieren; es tritt am 1. Mai 2022 in Kraft. Auf den gleichen Zeitpunkt wird
-das Reglement der Kommission für Bildende Kunst der Gemeinde Riehen (Reglement Kunstkommission) vom 27. April 2010 aufgehoben.
-
-2
-
-RiE 494.300
-
-Bildende Kunst und Denkmalschutz
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-29.03.2022
-
-01.05.2022
-
-Erlass
-
-Erstfassung
+Dieses Reglement ist zu publizieren; es tritt am 1. Mai 2022 in Kraft. Auf den gleichen Zeitpunkt wird das Reglement der Kommission für Bildende Kunst der Gemeinde Riehen (Reglement Kunstkommission) vom 27. April 2010 aufgehoben.
 
 KB 02.04.2022
 
-3
+# Änderungstabelle - Nach Beschluss
 
-RiE 494.300
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 29.03.2022 | 01.05.2022 | Erlass | Erstfassung | KB 02.04.2022 |
+| 11.11.2025 | 01.01.2026 | § 7 Abs. 3 | eingefügt | KB 15.11.2025 |
 
-Bildende Kunst und Denkmalschutz
+# Änderungstabelle - Nach Artikel
 
-Änderungstabelle - Nach Artikel
-Element
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.03.2022 | 01.05.2022 | Erstfassung | KB 02.04.2022 |
+| § 7 Abs. 3 | 11.11.2025 | 01.01.2026 | eingefügt | KB 15.11.2025 |
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-29.03.2022
-
-01.05.2022
-
-Erstfassung
-
-KB 02.04.2022
-
-4
+[^1]: RiE 111.100
