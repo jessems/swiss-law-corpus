@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.61"
 title: "Reglement über die Archivierung"
 lang: "de"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.61/versions/6055/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.61/versions/8417/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6699"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Archivierung
 
 (ArchR)
 
-vom 04.06.2019 (Fassung in Kraft getreten am 01.07.2019)
+vom 04.06.2019 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -43,13 +43,13 @@ beschliesst:
 
 ###### Art. 1 Gegenstand und Geltungsbereich
 
-<sup>1</sup> Dieses Reglement ergänzt die Bestimmungen des Gesetzes über die Archivierung und das Staatsarchiv (ArchG) über:
+<sup>1</sup> Dieses Reglement ergänzt die Bestimmungen des Gesetzes über die Archivierung und das Staatsarchiv (ArchG)[^1] über:
 
 - a) die Organisation der Archivierung;
 - b) das historische Archiv;
 - c) die Sonderregelungen für gewisse Kategorien von Organen.
 
-<sup>2</sup> Es gilt für die öffentlichen Organe gemäss Artikel 2 ArchG.
+<sup>2</sup> Es gilt für die öffentlichen Organe gemäss Artikel 2 ArchG[^2].
 
 ###### Art. 2 Fachorgane – Staatskanzlei
 
@@ -77,7 +77,7 @@ beschliesst:
 
 ###### Art. 5 Definitionen
 
-<sup>1</sup> Ergänzend zu den Begriffen von Artikel 3 ArchG versteht man unter:
+<sup>1</sup> Ergänzend zu den Begriffen von Artikel 3 ArchG[^3] versteht man unter:
 
 - a) Frist für die Aufbewahrung beim öffentlichen Organ: die Dauer, während der Dossiers oder Dokumente vom bearbeitenden öffentlichen Organ aus administrativen oder gesetzlichen Gründen aufbewahrt werden müssen; diese Frist läuft ab dem Datum, an dem das Dossier abgeschlossen wird, oder bei einem einzelnen Dokument ab dem Datum seiner Erstellung.
 - b) Datenträger: jegliches materielle Element, auf dem die Information zur Herstellung eines Dokuments gespeichert ist und das zu dessen Übertragung oder Aufbewahrung dient.
@@ -89,7 +89,7 @@ beschliesst:
 
 # 2 Organisation der Archivierung
 
-## 2.1 Führung des laufenden Archivs und des Zwischenarchivs (Art. 6 ArchG)
+## 2.1 Führung des laufenden Archivs und des Zwischenarchivs (Art. 6 ArchG[^4])
 
 ###### Art. 6 Grundsätze
 
@@ -134,7 +134,7 @@ beschliesst:
 - b) dem betreffenden Organ Bericht erstatten und Empfehlungen abgeben, wenn es nicht konforme Situationen feststellt;
 - c) wenn nötig die zuständige Dienst- oder Aufsichtsstelle informieren.
 
-## 2.2 Bewertung, Ablieferung und Vernichtung (Art. 7 Abs. 1–4 und 8 ArchG)
+## 2.2 Bewertung, Ablieferung und Vernichtung (Art. 7 Abs. 1–4 und 8 ArchG[^5])
 
 ###### Art. 10 Anbietepflicht
 
@@ -144,7 +144,7 @@ beschliesst:
 
 ###### Art. 11 Bewertung und Bestimmen der Archivwürdigkeit
 
-<sup>1</sup> Die Bewertung wird nach den Kriterien gemäss Artikel 3 Abs. 1 Bst. e ArchG vom StAF gemeinsam mit dem betreffenden Organ vorgenommen.
+<sup>1</sup> Die Bewertung wird nach den Kriterien gemäss Artikel 3 Abs. 1 Bst. e ArchG[^6] vom StAF gemeinsam mit dem betreffenden Organ vorgenommen.
 
 <sup>2</sup> Aufgrund dieser Bewertung bestimmt das StAF die Archivwürdigkeit der Dossiers und Dokumente (Ablieferung oder Vernichtung).
 
@@ -188,7 +188,7 @@ beschliesst:
 
 <sup>2</sup> Das StAF erstellt eine Liste der betreffenden Veröffentlichungen und vervollständigt diese Liste wenn nötig mit weiteren wichtigen Dokumenten.
 
-## 2.4 Elektronische Archivierung (Art. 9 ArchG)
+## 2.4 Elektronische Archivierung (Art. 9 ArchG[^7])
 
 ###### Art. 17 Grundsatz und Rahmenbedingungen
 
@@ -223,15 +223,15 @@ beschliesst:
 - a) die vollständige Liste der Archivbestände, die von den öffentlichen Organen abgeliefert wurden, und der privaten Archivbestände, einschliesslich der Bestände, die einer Schutzfrist unterliegen;
 - b) die vollständige Liste der bestehenden Findmittel mit dem Inhalt dieser Hilfen.
 
-<sup>2</sup> Allerdings gelten für Findmittel, die schützenswerte Personendaten enthalten, nach Artikel 16 ArchG besondere Schutzfristen.
+<sup>2</sup> Allerdings gelten für Findmittel, die schützenswerte Personendaten enthalten, nach Artikel 16 ArchG[^8] besondere Schutzfristen.
 
-###### Art. 20 Schutzfristen (Art. 15–17 ArchG)
+###### Art. 20 Schutzfristen (Art. 15–17 ArchG[^9])
 
 <sup>1</sup> Das StAF schafft ein Kontrollverfahren, mit dem sichergestellt werden kann, dass die vom Gesetz bestimmten Schutzfristen eingehalten werden.
 
 <sup>2</sup> Es sorgt insbesondere dafür, dass die besondere Schutzfrist für die Dossiers und Dokumente, die nach Personennamen geordnet sind und die besonders schützenswerte Personendaten im Sinn der Gesetzgebung über den Datenschutz enthalten, eingehalten wird.
 
-<sup>3</sup> Artikel 17 ArchG über die Einsichtnahme in das Archiv durch das abliefernde Organ bleibt vorbehalten.
+<sup>3</sup> Artikel 17 ArchG[^10] über die Einsichtnahme in das Archiv durch das abliefernde Organ bleibt vorbehalten.
 
 ###### Art. 21 Modalitäten der Einsichtnahme
 
@@ -257,7 +257,7 @@ beschliesst:
 
 ## 3.2 Besonderer Zugang
 
-###### Art. 24 Recht auf Zugang zu Dokumenten (Art. 14 Abs. 1 ArchG)
+###### Art. 24 Recht auf Zugang zu Dokumenten (Art. 14 Abs. 1 ArchG[^11])
 
 <sup>1</sup> Während der Schutzfrist sind Dokumente für die Öffentlichkeit gemäss den Bedingungen und Modalitäten nach der Gesetzgebung über die Information und den Zugang zu Dokumenten zugänglich.
 
@@ -277,9 +277,9 @@ beschliesst:
 
 <sup>2</sup> Macht die betreffende Person ein schutzwürdiges Interesse geltend, so wird das Gesuch vom abliefernden Organ in Zusammenarbeit mit dem StAF behandelt.
 
-<sup>3</sup> In den übrigen Fällen darf das Gesuch abgelehnt werden (Art. 25 Abs. 2 DSchG). Bezieht sich dieses jedoch auf Daten, die noch nach Personennamen geordnet sind, und auf klar identifizierte Dossiers oder Dokumente, so bemühen sich die betreffenden Organe, dem Gesuch Folge zu leisten, auch wenn kein schutzwürdiges Interesse vorliegt.
+<sup>3</sup> In den übrigen Fällen darf das Gesuch abgelehnt werden (Art. 25 Abs. 2 DSchG[^12]). Bezieht sich dieses jedoch auf Daten, die noch nach Personennamen geordnet sind, und auf klar identifizierte Dossiers oder Dokumente, so bemühen sich die betreffenden Organe, dem Gesuch Folge zu leisten, auch wenn kein schutzwürdiges Interesse vorliegt.
 
-###### Art. 27 Anfechtung von Archivdaten (Art. 4 ArchG und 26 Abs. 3 DSchG)
+###### Art. 27 Anfechtung von Archivdaten (Art. 4 ArchG und 26 Abs. 3 DSchG[^13])
 
 <sup>1</sup> Wer den Eintrag eines Vermerks über den umstrittenen oder ungenauen Charakter eines archivierten Dokuments verlangt, muss seine Identität nachweisen und seinen Antrag in Form einer schriftlichen Anfechtung an das StAF richten.
 
@@ -289,7 +289,7 @@ beschliesst:
 
 <sup>4</sup> Wird der Antrag angenommen, so wird das abliefernde Organ darüber informiert, und die Anfechtung wird dem archivierten Dokument beigefügt, so dass sie von jeder Person, die das Dokument einsieht, gelesen werden kann.
 
-###### Art. 28 Zugang zu Privatarchiven (Art. 14 Abs. 5 ArchG)
+###### Art. 28 Zugang zu Privatarchiven (Art. 14 Abs. 5 ArchG[^14])
 
 <sup>1</sup> Die Bedingungen für den Zugang zu privaten Archivbeständen werden in der entsprechenden Schenkungs- oder Hinterlegungsvereinbarung festgelegt.
 
@@ -324,7 +324,7 @@ beschliesst:
 
 <sup>2</sup> Das gilt auch für Maturaarbeiten und Arbeiten an der Universität (Bachelor- und Masterarbeiten, Dissertationen).
 
-## 3.4 Gebühren (Art. 14 Abs. 3 ArchG)
+## 3.4 Gebühren (Art. 14 Abs. 3 ArchG[^15])
 
 ###### Art. 33
 
@@ -340,7 +340,7 @@ beschliesst:
 
 # 4 Sonderregelungen
 
-## 4.1 Selbständige Archivierung (Art. 7 Abs. 5 ArchG)
+## 4.1 Selbständige Archivierung (Art. 7 Abs. 5 ArchG[^16])
 
 ###### Art. 34 Betroffene Organe und Ermächtigung
 
@@ -389,7 +389,7 @@ beschliesst:
 - e) Für die Vernichtung der Dossiers und Dokumente (Art. 13 Abs. 1) ist die gemeinsame Bewilligung des StAF und des Kantonsgerichts erforderlich.
 - f) Die Richtlinien und die Modelle für die elektronische Archivierung, die das StAF festgesetzt hat (Art. 17 Abs. 3 Bst. a), können nach Bedarf durch Richtlinien des Kantonsgerichts ergänzt werden.
 
-## 4.3 Gemeinden und interkommunale Zusammenarbeit (Art. 10 und 13 Abs. 1 ArchG und Art. 103 und 103<sup>bis</sup> Abs. 3 und 4 GG)
+## 4.3 Gemeinden und interkommunale Zusammenarbeit (Art. 10 und 13 Abs. 1 ArchG[^17] und Art. 103 und 103<sup>bis</sup> Abs. 3 und 4 GG[^18])
 
 ###### Art. 39 Grundsätze
 
@@ -408,7 +408,7 @@ beschliesst:
 - c) die Führung des historischen Archivs (Art. 14 Abs. 1, nach ihren Bedürfnissen und Mitteln; Art. 15 Abs. 1);
 - d) die Einsichtnahme und die Verwertung der historischen Archivbestände (Art. 20 Abs. 1 und 2; Art. 23 Abs. 1 – nach Bedarf –; Art. 24 Abs. 2, 25 Abs. 3, 26 Abs. 2, 27 Abs. 1 und 3, 28 Abs. 2 Bst. b, 29 Abs. 1 und 3, 31 Abs. 1, 32 und 33 Abs. 1).
 
-<sup>2</sup> Sie können die aus den Zuständigkeiten resultierenden Aufgaben gemäss den Artikeln 10 Abs. 3 ArchG und 103 Abs. 2 GG ganz oder teilweise delegieren.
+<sup>2</sup> Sie können die aus den Zuständigkeiten resultierenden Aufgaben gemäss den Artikeln 10 Abs. 3 ArchG[^19] und 103 Abs. 2 GG[^20] ganz oder teilweise delegieren.
 
 <sup>3</sup> Auch im Falle einer Delegation behalten sie die allgemeine Verantwortung für die Führung des Archivs ihrer Gemeinde und deren zugehörigen Anstalten.
 
@@ -434,7 +434,7 @@ beschliesst:
 
 <sup>2</sup> Wird ein Verband oder eine Agglomeration aufgelöst, so wird sein oder ihr historisches Archiv am Tag, an dem die Auflösung vollzogen wird, abgeschlossen. Der Ort, an dem die Archivbestände aufbewahrt und der Öffentlichkeit zur Verfügung gestellt werden, und die entsprechenden Modalitäten werden im Auflösungsentscheid geregelt; wenn nichts anderes bestimmt wird, gilt Artikel 41 Abs. 1.
 
-<sup>3</sup> Die Gemeinden, die Gemeindeverbände und die Agglomerationen regeln in einer Vereinbarung die selbständige Archivierung nach Artikel 10 Abs. 4 ArchG. Bei Bedarf wenden sie die Bestimmungen der Artikel 34 ff. sinngemäss an. Das Exekutivorgan des betreffenden Gemeinwesens behält auf jeden Fall seine Zuständigkeit für die Führung des laufenden Archivs und des Zwischenarchivs.
+<sup>3</sup> Die Gemeinden, die Gemeindeverbände und die Agglomerationen regeln in einer Vereinbarung die selbständige Archivierung nach Artikel 10 Abs. 4 ArchG[^21]. Bei Bedarf wenden sie die Bestimmungen der Artikel 34 ff. sinngemäss an. Das Exekutivorgan des betreffenden Gemeinwesens behält auf jeden Fall seine Zuständigkeit für die Führung des laufenden Archivs und des Zwischenarchivs.
 
 ###### Art. 44 Unterstützung durch das StAF
 
@@ -456,7 +456,7 @@ beschliesst:
 
 <sup>2</sup> In den Richtlinien, die das StAF oder die Gemeinderäte nach Artikel 9 Abs. 1 Bst. a erlassen haben, können für private Personen und Einrichtungen, an die öffentliche Aufgaben delegiert wurden, Abweichungen von den Vorschriften im zweiten Abschnitt vorgesehen werden.
 
-## 4.5 Anerkannte Kirchen (Art. 11 ArchG)
+## 4.5 Anerkannte Kirchen (Art. 11 ArchG[^22])
 
 ###### Art. 47 Beratung und Zusammenarbeit
 
@@ -472,7 +472,7 @@ beschliesst:
 
 <sup>3</sup> Sie führen die Klassifikation, das Inventar, die notwendigen konservatorischen Arbeiten und den Transfer dieser Archivbestände grundsätzlich auf eigene Kosten durch.
 
-## 4.6 Private Bestände (Art. 12 Abs. 1 Bst. e ArchG)
+## 4.6 Private Bestände (Art. 12 Abs. 1 Bst. e ArchG[^23])
 
 ###### Art. 49 Sammeln
 
@@ -529,8 +529,8 @@ beschliesst:
 - d) Digitalbilder oder ‑fotos und Seiten, die in hoher Auflösung gescannt werden, einschliesslich der Zeit für deren Anfertigung:
   -  pro Digitalbild oder ‑foto: 5 Franken
   -  pro Seite, die in hoher Auflösung gescannt wird: 5 Franken
-- e) Abgabe einer Farbkopie eines Familienwappens: 20 Franken
-- f) Abgabe einer notariellen Urkunde: 50 Franken, zuzüglich Druckkosten
+- e) Abgabe einer Farbkopie eines Familienwappens: 30 Franken
+- f) Abgabe einer notariellen Urkunde: 60 Franken, zuzüglich Druckkosten
 - g) Versand von Dokumenten per Post: 5 Franken pro Versand, unter Vorbehalt höherer tatsächlicher Kosten.
 
 <sup>2</sup> Die übrigen Kosten (Anfertigung von Spezialkopien, digitale Datenträger usw.) werden zum Selbstkostenpreis in Rechnung gestellt.
@@ -544,9 +544,37 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 04.06.2019 | Erlass | Grunderlass | 01.07.2019 | 2019_043 |
+| 15.12.2025 | Art. A1-1 Abs. 1, e) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. A1-1 Abs. 1, f) | geändert | 01.01.2026 | 2025_109 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 04.06.2019 | 01.07.2019 | 2019_043 |
+| Art. A1-1 Abs. 1, e) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. A1-1 Abs. 1, f) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+
+[^1]: SGF 17.6
+[^2]: SGF 17.6
+[^3]: SGF 17.6
+[^4]: SGF 17.6
+[^5]: SGF 17.6
+[^6]: SGF 17.6
+[^7]: SGF 17.6
+[^8]: SGF 17.6
+[^9]: SGF 17.6
+[^10]: SGF 17.6
+[^11]: SGF 17.6
+[^12]: SGF 17.1
+[^13]: SGF 17.1
+[^14]: SGF 17.6
+[^15]: SGF 17.6
+[^16]: SGF 17.6
+[^17]: SGF 17.6
+[^18]: SGF 140.1
+[^19]: SGF 17.6
+[^20]: SGF 140.1
+[^21]: SGF 17.6
+[^22]: SGF 17.6
+[^23]: SGF 17.6

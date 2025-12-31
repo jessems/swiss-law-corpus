@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.61"
 title: "Reglement über die Archivierung"
 lang: "fr"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.61/versions/6055/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.61/versions/8417/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6699"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'archivage
 
 (RArch)
 
-du 04.06.2019 (version entrée en vigueur le 01.07.2019)
+du 04.06.2019 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -43,13 +43,13 @@ Arrête:
 
 ###### Art. 1 Objet et champ d'application
 
-<sup>1</sup> Le présent règlement complète les dispositions de la loi sur l'archivage et les Archives de l'Etat (LArch) relatives:
+<sup>1</sup> Le présent règlement complète les dispositions de la loi sur l'archivage et les Archives de l'Etat (LArch)[^1] relatives:
 
 - a) à l'organisation de l'archivage;
 - b) aux archives historiques;
 - c) aux régimes particuliers propres à certaines catégories d'organes.
 
-<sup>2</sup> Il s'applique aux organes publics mentionnés à l'article 2 LArch.
+<sup>2</sup> Il s'applique aux organes publics mentionnés à l'article 2 LArch[^2].
 
 ###### Art. 2 Organes spécialisés – Chancellerie d'Etat
 
@@ -77,7 +77,7 @@ Arrête:
 
 ###### Art. 5 Définitions
 
-<sup>1</sup> En complément des notions définies à l'article 3 LArch, on entend par:
+<sup>1</sup> En complément des notions définies à l'article 3 LArch[^3], on entend par:
 
 - a) Délai de conservation auprès de l'organe public: la durée pendant laquelle un dossier ou un document doit être conservé par l'organe public traitant pour des raisons administratives ou légales; ce délai court dès la date de clôture du dossier ou, pour les documents isolés, dès la date de leur création.
 - b) Support: tout élément matériel sur lequel est enregistrée l'information pour produire un document et qui sert à le transmettre ou à le conserver.
@@ -89,7 +89,7 @@ Arrête:
 
 # 2 Organisation de l'archivage
 
-## 2.1 Gestion des archives courantes et intermédiaires (art. 6 LArch)
+## 2.1 Gestion des archives courantes et intermédiaires (art. 6 LArch[^4])
 
 ###### Art. 6 Principes
 
@@ -134,7 +134,7 @@ Arrête:
 - b) faire rapport à l'organe concerné et émettre des recommandations lorsqu'elles constatent des situations non conformes;
 - c) informer au besoin l'autorité hiérarchique ou de surveillance compétente.
 
-## 2.2 Evaluation, versement et élimination (art. 7 al. 1 à 4 et 8 LArch)
+## 2.2 Evaluation, versement et élimination (art. 7 al. 1 à 4 et 8 LArch[^5])
 
 ###### Art. 10 Obligation de proposer
 
@@ -144,7 +144,7 @@ Arrête:
 
 ###### Art. 11 Evaluation et détermination du sort final
 
-<sup>1</sup> L'évaluation est fondée sur les critères mentionnés à l'article 3 al. 1 let. e LArch, d'entente entre les AEF et l'organe concerné.
+<sup>1</sup> L'évaluation est fondée sur les critères mentionnés à l'article 3 al. 1 let. e LArch[^6], d'entente entre les AEF et l'organe concerné.
 
 <sup>2</sup> Sur la base de cette évaluation, les AEF déterminent le sort final des dossiers et documents (versement ou élimination).
 
@@ -188,7 +188,7 @@ Arrête:
 
 <sup>2</sup> Les AEF établissent la liste des publications concernées et la complètent au besoin par d'autres documents importants.
 
-## 2.4 Archivage électronique (art. 9 LArch)
+## 2.4 Archivage électronique (art. 9 LArch[^7])
 
 ###### Art. 17 Principe et conditions-cadres
 
@@ -223,15 +223,15 @@ Arrête:
 - a) la liste complète des fonds d'archives versés par les organes publics et des fonds d'archives privés, y compris ceux qui sont soumis à un délai de protection;
 - b) la liste complète des instruments de recherche existants ainsi que le contenu de ces instruments.
 
-<sup>2</sup> Toutefois, les instruments de recherche contenant des données personnelles sensibles sont soumis aux délais de protection spéciaux prévus à l'article 16 LArch.
+<sup>2</sup> Toutefois, les instruments de recherche contenant des données personnelles sensibles sont soumis aux délais de protection spéciaux prévus à l'article 16 LArch[^8].
 
-###### Art. 20 Délais de protection (art. 15 à 17 LArch)
+###### Art. 20 Délais de protection (art. 15 à 17 LArch[^9])
 
 <sup>1</sup> Les AEF mettent en place une procédure de contrôle permettant de garantir le respect des délais de protection fixés par la loi.
 
 <sup>2</sup> Elles veillent en particulier au respect du délai de protection spécial auquel sont soumis les dossiers et documents classés selon des noms de personnes et qui contiennent des données personnelles sensibles au sens de la législation sur la protection des données.
 
-<sup>3</sup> L'article 17 LArch relatif à la consultation des archives par l'organe versant est réservé.
+<sup>3</sup> L'article 17 LArch[^10] relatif à la consultation des archives par l'organe versant est réservé.
 
 ###### Art. 21 Modalités de la consultation
 
@@ -257,7 +257,7 @@ Arrête:
 
 ## 3.2 Accès particuliers
 
-###### Art. 24 Droit d'accès aux documents (art. 14 al. 1 LArch)
+###### Art. 24 Droit d'accès aux documents (art. 14 al. 1 LArch[^11])
 
 <sup>1</sup> Pendant le délai de protection, les documents sont accessibles au public aux conditions et selon les modalités fixées par la législation sur l'information et l'accès aux documents.
 
@@ -277,9 +277,9 @@ Arrête:
 
 <sup>2</sup> Lorsque la personne concernée fait valoir un intérêt digne de protection, la demande est traitée par l'organe versant, avec la collaboration des AEF.
 
-<sup>3</sup> Dans les autres cas, la demande peut être refusée (art. 25 al. 2 LPrD). Toutefois, si elle porte sur des données classées par noms de personnes ou sur des dossiers ou documents clairement identifiés, les organes concernés y donnent suite indépendamment de l'existence d'un intérêt digne de protection.
+<sup>3</sup> Dans les autres cas, la demande peut être refusée (art. 25 al. 2 LPrD[^12]). Toutefois, si elle porte sur des données classées par noms de personnes ou sur des dossiers ou documents clairement identifiés, les organes concernés y donnent suite indépendamment de l'existence d'un intérêt digne de protection.
 
-###### Art. 27 Contestation de données archivées (art. 4 LArch et art. 26 al. 3 LPrD)
+###### Art. 27 Contestation de données archivées (art. 4 LArch et art. 26 al. 3 LPrD[^13])
 
 <sup>1</sup> La personne qui requiert l'inscription d'une mention relative au caractère litigieux ou inexact d'un document archivé doit justifier de son identité et présenter sa demande aux AEF sous la forme d'une contestation écrite.
 
@@ -289,7 +289,7 @@ Arrête:
 
 <sup>4</sup> Lorsque la demande est acceptée, l'organe versant en est informé, et la contestation est jointe au document archivé de manière à pouvoir être lue par toute personne qui consultera ce dernier.
 
-###### Art. 28 Accès aux archives privées (art. 14 al. 5 LArch)
+###### Art. 28 Accès aux archives privées (art. 14 al. 5 LArch[^14])
 
 <sup>1</sup> Les conditions d'accès aux fonds d'archives d'origine privée sont fixées par la convention de donation ou de dépôt dont elles font l'objet.
 
@@ -324,7 +324,7 @@ Arrête:
 
 <sup>2</sup> Il en va de même pour les travaux de maturité et les travaux universitaires (mémoires de bachelor et de master, thèses de doctorat).
 
-## 3.4 Emoluments (art. 14 al. 3 LArch)
+## 3.4 Emoluments (art. 14 al. 3 LArch[^15])
 
 ###### Art. 33
 
@@ -340,7 +340,7 @@ Arrête:
 
 # 4 Régimes particuliers
 
-## 4.1 Archivage autonome (art. 7 al. 5 LArch)
+## 4.1 Archivage autonome (art. 7 al. 5 LArch[^16])
 
 ###### Art. 34 Organes concernés et autorisation
 
@@ -389,7 +389,7 @@ Arrête:
 - e) L'élimination des dossiers et documents (art. 13 al. 1) nécessite l'autorisation conjointe des AEF et du Tribunal cantonal.
 - f) Les directives et modèles nécessaires à l'archivage électronique édictés par les AEF (art. 17 al. 3 let. a) peuvent au besoin être complétés par des directives du Tribunal cantonal.
 
-## 4.3 Communes et collaborations intercommunales (art. 10 et 13 al. 1 LArch et art. 103 et 103<sup>bis</sup> al. 3 et 4 LCo)
+## 4.3 Communes et collaborations intercommunales (art. 10 et 13 al. 1 LArch[^17] et art. 103 et 103<sup>bis</sup> al. 3 et 4 LCo[^18])
 
 ###### Art. 39 Principes
 
@@ -408,7 +408,7 @@ Arrête:
 - c) la gestion des archives historiques (art. 14 al. 1, dans la mesure de leurs besoins et de leurs moyens; art. 15 al. 1);
 - d) la consultation et l'utilisation des archives historiques (art. 20 al. 1 et 2; art. 23 al. 1 – au besoin –; art. 24 al. 2, 25 al. 3, 26 al. 2, 27 al. 1 et 3, 28 al. 2 let. b, 29 al. 1 et 3, 31 al. 1, 32 et 33 al. 1).
 
-<sup>2</sup> Ils peuvent déléguer tout ou partie des tâches découlant de ces compétences conformément aux articles 10 al. 3 LArch et 103 al. 2 LCo.
+<sup>2</sup> Ils peuvent déléguer tout ou partie des tâches découlant de ces compétences conformément aux articles 10 al. 3 LArch[^19]et 103 al. 2 LCo[^20].
 
 <sup>3</sup> Même en cas de délégation, ils conservent la responsabilité générale de la bonne gestion des archives de leur commune et des établissements qui s'y rattachent.
 
@@ -434,7 +434,7 @@ Arrête:
 
 <sup>2</sup> Lorsqu'une association ou une agglomération est dissoute, ses archives historiques sont closes au jour où la liquidation est achevée. Le lieu et les modalités de leur conservation et de leur mise à la disposition du public sont réglés dans la décision de dissolution; à défaut, l'article 41 al. 1 s'applique.
 
-<sup>3</sup> Les communes, associations de communes et agglomérations règlent par convention l'archivage autonome prévu par l'article 10 al. 4 LArch. Au besoin, elles appliquent par analogie les articles 34 et suivants. L'organe exécutif de la collectivité concernée conserve dans tous les cas ses compétences en matière de gestion des archives courantes et intermédiaires.
+<sup>3</sup> Les communes, associations de communes et agglomérations règlent par convention l'archivage autonome prévu par l'article 10 al. 4 LArch[^21]. Au besoin, elles appliquent par analogie les articles 34 et suivants. L'organe exécutif de la collectivité concernée conserve dans tous les cas ses compétences en matière de gestion des archives courantes et intermédiaires.
 
 ###### Art. 44 Assistance des AEF
 
@@ -456,7 +456,7 @@ Arrête:
 
 <sup>2</sup> Les directives adoptées par les AEF ou par les conseils communaux en application de l'article 9 al. 1 let. a peuvent prévoir des dérogations aux exigences de la section 2 pour les personnes et institutions privées auxquelles des tâches publiques ont été déléguées.
 
-## 4.5 Eglises reconnues (art. 11 LArch)
+## 4.5 Eglises reconnues (art. 11 LArch[^22])
 
 ###### Art. 47 Conseils et collaboration
 
@@ -472,7 +472,7 @@ Arrête:
 
 <sup>3</sup> Elles procèdent, en principe à leurs frais, au classement, à l'inventaire, au conditionnement et au transfert de ces archives.
 
-## 4.6 Fonds privés (art. 12 al. 1 let. e LArch)
+## 4.6 Fonds privés (art. 12 al. 1 let. e LArch[^23])
 
 ###### Art. 49 Collecte
 
@@ -529,8 +529,8 @@ Arrête:
 - d) Images ou photographies numériques, pages scannées en haute résolution, y compris le temps passé à leur confection:
   -  par image ou photographie numérique: 5 francs
   -  par page scannée en haute résolution: 5 francs
-- e) Remise d'une copie en couleurs d'armoiries de famille: 20 francs
-- f) Remise d'une copie d'acte notarié: 50 francs, frais d'impression en sus
+- e) Remise d'une copie en couleurs d'armoiries de famille: 30 francs
+- f) Remise d'une copie d'acte notarié: 60 francs, frais d'impression en sus
 - g) Envoi postal de documents: 5 francs par envoi, sous réserve de frais effectifs plus élevés.
 
 <sup>2</sup> Les autres frais (confections de copies spéciales, supports d'information électroniques, etc.) sont facturés au prix coûtant.
@@ -544,9 +544,37 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 04.06.2019 | Acte | acte de base | 01.07.2019 | 2019_043 |
+| 15.12.2025 | Art. A1-1 al. 1, e) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. A1-1 al. 1, f) | modifié | 01.01.2026 | 2025_109 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 04.06.2019 | 01.07.2019 | 2019_043 |
+| Art. A1-1 al. 1, e) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. A1-1 al. 1, f) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+
+[^1]: RSF 17.6
+[^2]: RSF 17.6
+[^3]: RSF 17.6
+[^4]: RSF 17.6
+[^5]: RSF 17.6
+[^6]: RSF 17.6
+[^7]: RSF 17.6
+[^8]: RSF 17.6
+[^9]: RSF 17.6
+[^10]: RSF 17.6
+[^11]: RSF 17.6
+[^12]: RSF 17.1
+[^13]: RSF 17.1
+[^14]: RSF 17.6
+[^15]: RSF 17.6
+[^16]: RSF 17.6
+[^17]: RSF 17.6
+[^18]: RSF 140.1
+[^19]: RSF 17.6
+[^20]: RSF 140.1
+[^21]: RSF 17.6
+[^22]: RSF 17.6
+[^23]: RSF 17.6
