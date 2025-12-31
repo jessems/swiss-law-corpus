@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "815.200"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2025-12-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/815.200/versions/3875/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/815.200/versions/3876/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1428"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Familienzulagen
 
 (EG Familienzulagengesetz, EG FamZG)
 
-Vom 24.03.2009 (Stand 01.12.2025)
+Vom 24.03.2009 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Die Familienzulagen umfassen Kinder- und Ausbildungszulagen.
 
-<sup>2</sup> Die Höhe der Familienzulagen entspricht dem Mindestansatz des Familienzulagengesetzes.
+<sup>2</sup> Die Höhe der Familienzulagen entspricht dem Mindestansatz des Familienzulagengesetzes zuzüglich Fr. 10.–. \*
 
 ###### § 2 Kassenzugehörigkeit
 
@@ -59,7 +59,7 @@ beschliesst:
 
 <sup>1</sup> Eine berufliche und zwischenberufliche Familienausgleichskasse wird vom zuständigen Departement anerkannt, wenn
 
-- a) ihr mindestens acht Arbeitgebende angehören, die insgesamt mindestens 600 Arbeitnehmerinnen und Arbeitnehmer beschäftigen, und
+- a) \* ihr gesamtschweizerisch mindestens acht Arbeitgebende angehören, die insgesamt mindestens 600 Arbeitnehmerinnen und Arbeitnehmer beschäftigen, und
 - b) die Familienausgleichskasse Gewähr für eine geordnete und gesetzmässige Tätigkeit bietet.
 
 <sup>2</sup> Die Anerkennung wird vom zuständigen Departement entzogen, wenn die Voraussetzungen für die Anerkennung nicht mehr gegeben sind.
@@ -68,7 +68,7 @@ beschliesst:
 
 <sup>1</sup> Die Geschäftsführung der kantonalen Familienausgleichskasse wird der kantonalen Ausgleichskasse der SVA Aargau übertragen.
 
-<sup>2</sup> Der Kanton übernimmt die Defizitgarantie für die durch die kantonale Familienausgleichskasse nach diesem Gesetz auszurichtenden Leistungen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Der kantonalen Familienausgleichskasse obliegt die Kontrolle über die Kassenzugehörigkeit der einzelnen Arbeitgebenden.
 
@@ -138,6 +138,8 @@ beschliesst:
 
 <sup>4</sup> Familienausgleichskassen und Arbeitgebende haben alle Auskünfte zu erteilen, welche für die Wahrnehmung der Aufsicht erforderlich sind.
 
+<sup>5</sup> Das zuständige Departement veröffentlicht je Familienausgleichskasse jährlich die Leistungskennzahlen. Der Regierungsrat regelt die Einzelheiten durch Verordnung. \*
+
 ###### § 19 Ergänzendes Recht
 
 <sup>1</sup> Die Bestimmungen des AHVG finden Anwendung, soweit dieses Gesetz keine Regelung enthält.
@@ -177,6 +179,10 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 24.03.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 282 |
+| 04.03.2025 | 01.01.2026 | § 1 Abs. 2 | geändert | 2025/06-05 |
+| 04.03.2025 | 01.01.2026 | § 6 Abs. 1, lit. a) | geändert | 2025/06-05 |
+| 04.03.2025 | 01.01.2026 | § 7 Abs. 2 | aufgehoben | 2025/06-05 |
+| 04.03.2025 | 01.01.2026 | § 18 Abs. 5 | eingefügt | 2025/06-05 |
 | 29.04.2025 | 01.12.2025 | § 18 Abs. 3 | geändert | 2025/07-02 |
 
 # Änderungstabelle - Nach Paragraph
@@ -184,7 +190,11 @@ Schmid
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.03.2009 | 01.01.2010 | Erstfassung | 2009 S. 282 |
+| § 1 Abs. 2 | 04.03.2025 | 01.01.2026 | geändert | 2025/06-05 |
+| § 6 Abs. 1, lit. a) | 04.03.2025 | 01.01.2026 | geändert | 2025/06-05 |
+| § 7 Abs. 2 | 04.03.2025 | 01.01.2026 | aufgehoben | 2025/06-05 |
 | § 18 Abs. 3 | 29.04.2025 | 01.12.2025 | geändert | 2025/07-02 |
+| § 18 Abs. 5 | 04.03.2025 | 01.01.2026 | eingefügt | 2025/06-05 |
 
 [^1]: SR 836.2
 [^2]: SAR 831.100
