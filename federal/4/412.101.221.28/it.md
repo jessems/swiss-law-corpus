@@ -4,8 +4,8 @@ sr: "412.101.221.28"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/481"
 title: "Ordinanza della SEFRI del 26 maggio 2010 sulla formazione professionale di base Creatrice di tessuti/Creatore di tessuti con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/481/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2010-481-20180101-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/481/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2010-481-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<sup>[^1]</sup> <br>sulla formazione professionale di base <br>Creatrice di tessuti/Creatore di tessuti <br>con attestato federale di capacità (AFC)
 
-del 26 maggio 2010 (Stato 1° gennaio 2018)
+del 26 maggio 2010 (Stato 1° gennaio 2026)
 
 | 25805 | Creatrice di tessuti AFC/Creatore di tessuti AFC Gewebegestalterin EFZ/Gewebegestalter EFZ Créatrice de tissu CFC/Créateur de tissu CFC |
 |---|---|
@@ -128,13 +128,13 @@ Il piano di formazione:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
-###### Art. 12 Requisiti professionali richiesti ai formatori[^9]
+###### Art. 12 Requisiti professionali richiesti ai formatori[^10]
 
-I requisiti professionali sono soddisfatti se il formatore possiede una delle seguenti qualifiche:[^10]
+I requisiti professionali sono soddisfatti se il formatore possiede una delle seguenti qualifiche:[^11]
 
 - a. attestato federale di capacità di creatore di tessuti con almeno due anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di tessitore-creatore di tessuti qualificato con almeno due anni di esperienza professionale nel campo d’insegnamento;
@@ -144,25 +144,25 @@ I requisiti professionali sono soddisfatti se il formatore possiede una delle se
 
 ###### Art. 13 Numero massimo di persone in formazione
 
-<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.[^11]
+<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.[^12]
 
-<sup>2</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.[^12]
+<sup>2</sup> Per ogni altro specialista occupato al 100 per cento o per ogni due specialisti in più occupati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.[^13]
 
-<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità o di una qualifica equivalente nel campo della persona in formazione.[^13]
+<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità o di una qualifica equivalente nel campo della persona in formazione.[^14]
 
-<sup>4</sup> Nelle aziende che possono impiegare solo una persona in formazione una seconda persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.[^14]
+<sup>4</sup> Nelle aziende che possono impiegare solo una persona in formazione una seconda persona può iniziare il tirocinio quando la prima arriva all’ultimo anno della formazione professionale di base.[^15]
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
 
-# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^15]
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni[^16]
 
-###### Art. 14[^16] Documentazione dell’apprendimento
+###### Art. 14[^17] Documentazione dell’apprendimento
 
 <sup>1</sup> Nel corso della formazione professionale pratica la persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti in relazione alle competenze operative da acquisire.
 
 <sup>2</sup> Il formatore controlla e firma la documentazione dell’apprendimento almeno una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
 
-###### Art. 14a[^17] Rapporto di formazione
+###### Art. 14a[^18] Rapporto di formazione
 
 <sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
@@ -172,11 +172,11 @@ I requisiti professionali sono soddisfatti se il formatore possiede una delle se
 
 <sup>4</sup> Se nonostante le misure concordate gli obiettivi non sono stati raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
 
-###### Art. 15 Documentazione delle prestazioni nella formazione scolastica e nella formazione di base organizzata dalla scuola[^18]
+###### Art. 15 Documentazione delle prestazioni nella formazione scolastica e nella formazione di base organizzata dalla scuola[^19]
 
 Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
-###### Art. 16 Documentazione delle prestazioni nei corsi interaziendali[^19]
+###### Art. 16 Documentazione delle prestazioni nei corsi interaziendali[^20]
 
 <sup>1</sup> Gli operatori dei corsi interaziendali documentano le prestazioni delle persone in formazione mediante controlli delle competenze secondo le disposizioni del piano di formazione.
 
@@ -192,8 +192,8 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 - b. in un istituto di formazione autorizzato dal Cantone; o
 - c. al di fuori di un ciclo di formazione regolamentato, se
   - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr;
-  - 2.[^20] ha svolto almeno tre anni di tale esperienza professionale nel campo del creatore di tessuti ACF, e
-  - 3.[^21] rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
+  - 2.[^21] ha svolto almeno tre anni di tale esperienza professionale nel campo del creatore di tessuti ACF, e
+  - 3.[^22] rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
 
 ###### Art. 18 Oggetto
 
@@ -207,7 +207,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico individuale della durata da 60 a 80 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di 3 ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame si svolge in forma scritta;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^22] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^23] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^24].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -236,7 +236,7 @@ Per nota dei luoghi di formazione si intende la media arrotondata a un decimale 
 - a. insegnamento professionale;
 - b. corsi interaziendali.
 
-<sup>4</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle sei note delle pagelle semestrali relative all’insegnamento professionale.[^23]
+<sup>4</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle sei note delle pagelle semestrali relative all’insegnamento professionale.[^25]
 
 <sup>5</sup> Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al mezzo punto delle note conseguite nei controlli delle competenze.
 
@@ -275,7 +275,7 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 - a. la nota complessiva;
 - b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 22 capoverso 1, la nota dei luoghi di formazione.
 
-# Sezione 10: Sviluppo della qualità e organizzazione[^24]
+# Sezione 10: Sviluppo della qualità e organizzazione[^26]
 
 ###### Art. 24
 
@@ -285,7 +285,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità della formaz
 
 - a. 3–5 rappresentanti della comunità d’interessi *IGW Weben*;
 - b. 2–3 rappresentanti dei docenti di materie professionali;
-- c. almeno un rappresentante della Confederazione e almeno uno dei Cantoni.[^25]
+- c. almeno un rappresentante della Confederazione e almeno uno dei Cantoni.[^27]
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
@@ -299,7 +299,7 @@ Essa svolge in particolare i seguenti compiti:
 - b. chiede alla competente organizzazione del mondo del lavoro di presentare alla SEFRI una domanda di modifica della presente ordinanza sulla formazione professionale di base, qualora gli sviluppi osservati lo rendano necessario;
 - c. chiede all’organizzazione del mondo del lavoro l’adeguamento del piano di formazione, qualora gli sviluppi osservati lo rendano necessario;
 - d. esprime un parere riguardo agli strumenti per la validazione degli apprendimenti acquisiti;
-- e. esprime un parere riguardo agli strumenti per la promozione della qualità della formazione professionale di base, in particolare sulle disposizioni esecutive concernenti le procedure di qualificazione.[^26]
+- e. esprime un parere riguardo agli strumenti per la promozione della qualità della formazione professionale di base, in particolare sulle disposizioni esecutive concernenti le procedure di qualificazione.[^28]
 
 # Sezione 11: Disposizioni finali
 
@@ -307,8 +307,8 @@ Essa svolge in particolare i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento dell’8 dicembre 1999[^27] concernente il tirocinio e l’esame finale di tirocinio – Tessitrice-Creatrice/Tessitore-Creatore di tessuti;
-- b. il programma dell’8 gennaio 1999[^28] d’insegnamento professionale – Tessitrice-Creatrice/Tessitore-Creatore di tessuti.
+- a. il regolamento dell’8 dicembre 1999[^29] concernente il tirocinio e l’esame finale di tirocinio – Tessitrice-Creatrice/Tessitore-Creatore di tessuti;
+- b. il programma dell’8 gennaio 1999[^30] d’insegnamento professionale – Tessitrice-Creatrice/Tessitore-Creatore di tessuti.
 
 ###### Art. 26 Disposizioni transitorie
 
@@ -316,7 +316,7 @@ Sono abrogati:
 
 <sup>2</sup> Chi ripete l’esame finale di tirocinio per tessitore-creatore di tessuti entro il 31 dicembre 2015 viene valutato, su richiesta, in base al diritto anteriore.
 
-###### Art. 26a[^29] Disposizioni transitorie relative alla modifica dell’11 settembre 2017
+###### Art. 26a[^31] Disposizioni transitorie relative alla modifica dell’11 settembre 2017
 
 <sup>1</sup> Le persone che hanno iniziato la formazione di creatore di tessuti AFC prima dell’entrata in vigore della modifica dell’11 settembre 2017, la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2022.
 
@@ -336,24 +336,26 @@ Sono abrogati:
 [^6]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
 [^7]: Abrogato dal n. I dell’O della SEFRI dell’11 set. 2017, con effetto dal 1° gen. 2018 (RU 2017 4869).
 [^8]: RS 412.101.241
-[^9]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
 [^10]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
 [^11]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
 [^12]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
-[^13]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869 5135).
-[^14]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
+[^13]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
+[^14]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869 5135).
 [^15]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
-[^16]: Nuovo testo giusta il n. I dell’O dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
-[^17]: Introdotto dal n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
-[^18]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
+[^16]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
+[^17]: Nuovo testo giusta il n. I dell’O dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
+[^18]: Introdotto dal n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
 [^19]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
 [^20]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
 [^21]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
-[^22]: RS 412.101.241
-[^23]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
-[^24]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
+[^22]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
+[^23]: RS 412.101.241
+[^24]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
 [^25]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
 [^26]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
-[^27]: FF 2000 1588
-[^28]: FF 2000 1588
-[^29]: Introdotto dal n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
+[^27]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
+[^28]: Nuovo testo giusta il n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).
+[^29]: FF 2000 1588
+[^30]: FF 2000 1588
+[^31]: Introdotto dal n. I dell’O della SEFRI dell’11 set. 2017, in vigore dal 1° gen. 2018 (RU 2017 4869).

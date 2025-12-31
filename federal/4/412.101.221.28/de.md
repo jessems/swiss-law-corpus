@@ -4,8 +4,8 @@ sr: "412.101.221.28"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/481"
 title: "Verordnung des SBFI vom 26. Mai 2010 über die berufliche Grundbildung Gewebegestalterin/Gewebegestalter mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/481/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2010-481-20180101-de-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/481/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2010-481-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<sup>[^1]</sup> <br>über die berufliche Grundbildung <br>Gewebegestalterin/Gewebegestalter <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 26. Mai 2010 (Stand am 1. Januar 2018)
+vom 26. Mai 2010 (Stand am 1. Januar 2026)
 
 | 25805 | Gewebegestalterin EFZ/Gewebegestalter EFZ Créatrice de tissu CFC/Créateur de tissu CFC Creatrice di tessuti AFC/Creatore di tessuti AFC |
 |---|---|
@@ -128,13 +128,13 @@ Der Bildungsplan hat folgenden Inhalt:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
-###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^9]
+###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^10]
 
-Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^10]
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^11]
 
 - a. Gewebegestalterin EFZ/Gewebegestalter EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 - b. gelernte Textilgestalterin Handweben/gelernter Textilgestalter Handweben mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
@@ -144,25 +144,25 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 ###### Art. 13 Höchstzahl der Lernenden
 
-<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.[^11]
+<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.[^12]
 
-<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.[^12]
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.[^13]
 
-<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.[^13]
+<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.[^14]
 
-<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.[^14]
+<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.[^15]
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentation[^15]
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentation[^16]
 
-###### Art. 14[^16] Lerndokumentation
+###### Art. 14[^17] Lerndokumentation
 
 <sup>1</sup> Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit den zu erwerbenden Handlungskompetenzen festhält.
 
 <sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation mindestens einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
 
-###### Art. 14a[^17] Bildungsbericht
+###### Art. 14a[^18] Bildungsbericht
 
 <sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
@@ -172,11 +172,11 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>4</sup> Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
-###### Art. 15 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^18]
+###### Art. 15 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^19]
 
 Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-###### Art. 16 Leistungsdokumentation in den überbetrieblichen Kursen[^19]
+###### Art. 16 Leistungsdokumentation in den überbetrieblichen Kursen[^20]
 
 <sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in der Form von Kompetenznachweisen nach den Ausführungen des Bildungsplans.
 
@@ -193,8 +193,8 @@ Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung 
 - c.
   ausserhalb eines geregelten Bildungsganges und:
   - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-  - 2.[^20] von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der Gewebegestalterin EFZ und des Gewebegestalters EFZ erworben hat, und
-  - 3.[^21] glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
+  - 2.[^21] von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der Gewebegestalterin EFZ und des Gewebegestalters EFZ erworben hat, und
+  - 3.[^22] glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
 
 ###### Art. 18 Gegenstand der Qualifikationsverfahren
 
@@ -208,7 +208,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit als individuelle praktische Arbeit (IPA) im Umfang von 60–80 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 3 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich befragt.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^22] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^23] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^24].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -237,7 +237,7 @@ Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe
 - a. den berufskundlichen Unterricht;
 - b. die überbetrieblichen Kurse.
 
-<sup>4</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der sechs Semesterzeugnisnoten des berufskundlichen Unterrichts.[^23]
+<sup>4</sup> Die Note für den berufskundlichen Unterricht ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der sechs Semesterzeugnisnoten des berufskundlichen Unterrichts.[^25]
 
 <sup>5</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der benoteten Kompetenznachweise.
 
@@ -267,7 +267,7 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 <sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
 
-<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Gewebegestalterin EFZ» oder «Gewebegestalter EFZ» zu führen.[^24]
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Gewebegestalterin EFZ» oder «Gewebegestalter EFZ» zu führen.[^26]
 
 <sup>3</sup>
 
@@ -276,7 +276,7 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 - a. die Gesamtnote;
 - b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 22 Absatz 1, die Erfahrungsnote.
 
-# 10. Abschnitt: Qualitätsentwicklung und Organisation[^25]
+# 10. Abschnitt: Qualitätsentwicklung und Organisation[^27]
 
 ###### Art. 24
 
@@ -286,7 +286,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für Gewebege
 
 - a. drei bis fünf Vertreterinnen oder Vertretern der «Interessengemeinschaft Weben IGW»;
 - b. zwei bis drei Vertreterinnen oder Vertretern der Fachlehrerschaft;
-- c. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.[^26]
+- c. je mindestens einer Vertreterin oder einem Vertreter des Bundes und der Kantone.[^28]
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
@@ -300,7 +300,7 @@ Sie hat insbesondere folgende Aufgaben:
 - b. Sie ersucht die zuständige Organisation der Arbeitswelt, dem SBFI Änderungen dieser Verordnung zu beantragen, sofern die beobachteten Entwicklungen eine Änderung der Verordnung erfordern.
 - c. Sie stellt der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans, sofern die beobachteten Entwicklungen eine Anpassung des Bildungsplans erfordern.
 - d. Sie nimmt Stellung zu den Instrumenten für die Validierung von Bildungsleistungen.
-- e. Sie nimmt Stellung zu Instrumenten zur Förderung der Qualität der beruflichen Grundbildung, insbesondere zu den Ausführungsbestimmungen über die Qualifikationsverfahren.[^27]
+- e. Sie nimmt Stellung zu Instrumenten zur Förderung der Qualität der beruflichen Grundbildung, insbesondere zu den Ausführungsbestimmungen über die Qualifikationsverfahren.[^29]
 
 # 11. Abschnitt: Schlussbestimmungen
 
@@ -308,8 +308,8 @@ Sie hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 8. Dezember 1999[^28] über die Ausbildung und die Lehrabschlussprüfung der Textilgestalterin Handweben/des Textilgestalters Handweben;
-- b. der Lehrplan vom 8. Dezember 1999[^29] für den beruflichen Unterricht der Textilgestalterin Handweben/des Textilgestalters Handweben.
+- a. das Reglement vom 8. Dezember 1999[^30] über die Ausbildung und die Lehrabschlussprüfung der Textilgestalterin Handweben/des Textilgestalters Handweben;
+- b. der Lehrplan vom 8. Dezember 1999[^31] für den beruflichen Unterricht der Textilgestalterin Handweben/des Textilgestalters Handweben.
 
 ###### Art. 26 Übergangsbestimmungen
 
@@ -317,7 +317,7 @@ Es werden aufgehoben:
 
 <sup>2</sup> Wer die Lehrabschlussprüfung für Textilgestalterin Handweben/Textilgestalter Handweben bis zum 31. Dezember 2015 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-###### Art. 26a[^30] Übergangsbestimmungen zur Änderung vom 11. September 2017
+###### Art. 26a[^32] Übergangsbestimmungen zur Änderung vom 11. September 2017
 
 <sup>1</sup> Lernende, die ihre Bildung als Gewebegestalterin oder Gewebegestalter EFZ vor dem Inkrafttreten der Änderung vom 11. September 2017 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2022.
 
@@ -337,25 +337,27 @@ Es werden aufgehoben:
 [^6]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
 [^7]: Aufgehoben durch Ziff. I der V des SBFI vom 11. Sept. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 4869).
 [^8]: SR 412.101.241
-[^9]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
 [^10]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
 [^11]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
 [^12]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
-[^13]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869 5137).
-[^14]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
+[^13]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869 5137).
 [^15]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
 [^16]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
-[^17]: Eingefügt durch Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
-[^18]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
+[^17]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
+[^18]: Eingefügt durch Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
 [^19]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
 [^20]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
 [^21]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
-[^22]: SR 412.101.241
-[^23]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
-[^24]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
+[^22]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
+[^23]: SR 412.101.241
+[^24]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
 [^25]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
 [^26]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
 [^27]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
-[^28]: BBl 2000 1783
-[^29]: BBl 2000 1783
-[^30]: Eingefügt durch Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
+[^28]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
+[^29]: Fassung gemäss Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
+[^30]: BBl 2000 1783
+[^31]: BBl 2000 1783
+[^32]: Eingefügt durch Ziff. I der V des SBFI vom 11. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4869).
