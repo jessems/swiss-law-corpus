@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/142"
 title: "Ordinanza del 25 novembre 1998 concernente l'accesso alla rete ferroviaria (OARF)"
 short: "OARF"
 lang: "it"
-version: "2025-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20250219/it/xml/fedlex-data-admin-ch-eli-cc-1999-142-20250219-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/142/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1999-142-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’accesso alla rete ferroviaria
 
 (OARF)
 
-del 25 novembre 1998 (Stato 19 febbraio 2025)
+del 25 novembre 1998 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -237,7 +237,7 @@ Se la limitazione della capacità dura almeno un intero anno d’orario, il gest
 
 <sup>4</sup> In caso di saturazione di una tratta, il Servizio di assegnazione delle tracce esegue, con il coinvolgimento del gestore dell’infrastruttura interessato, un’analisi della capacità nella quale stabilisce le cause della saturazione e presenta misure a breve e medio termine per porvi rimedio. Pubblica questa analisi della capacità entro tre mesi dal giorno in cui la tratta è stata dichiarata saturata. Può dichiarare vincolanti per gli utenti le misure presentate nell’analisi della capacità.[^40]
 
-<sup>5</sup> e <sup>6</sup> ...[^41]
+<sup>5 e <sup>6</sup></sup> ...[^41]
 
 ###### Art. 12b[^42] Dichiarazione della capacità e accordo quadro
 
@@ -519,8 +519,8 @@ I gestori dell’infrastruttura fissano i prezzi delle seguenti prestazioni supp
 I gestori dell’infrastruttura fissano i prezzi delle seguenti prestazioni supplementari, senza discriminazioni e secondo i principi di cui all’articolo 19, e li pubblicano:
 
 - a. approvvigionamento stazionario di veicoli in acqua, aria compressa ed energia elettrica;
-- b. disposizione dei percorsi di manovra;
-- c. manovre in stazioni di smistamento;
+- b.[^95] disposizione di percorsi di manovra che non concernono il traffico merci;
+- c.[^96] manovre in stazioni di smistamento che non concernono il traffico merci;
 - d. liberazione di una tratta al di fuori delle ore d’esercizio abituali;
 - e. onere supplementare in caso di ordinazioni di tracce avvenute dopo le ore 17 del giorno precedente (art. 11 cpv. 3 lett. a);
 - f. onere supplementare in caso di modifiche di tracce già attribuite;
@@ -541,7 +541,7 @@ I gestori dell’infrastruttura fissano i prezzi delle seguenti prestazioni supp
 
 L’impresa di trasporto ferroviario può acquistare le prestazioni di servizio a prezzi liberamente negoziabili anche presso imprese diverse dal gestore dell’infrastruttura. Non rientrano nell’accesso alla rete e comprendono in particolare:
 
-- a.[^95] …
+- a.[^97] …
 - b. prestazioni di distribuzione;
 - c. gestione dei bagagli;
 - d. intervento per ovviare a difetti non tali da impedire l’esercizio, piccola manutenzione, grande manutenzione, pulizia dei veicoli;
@@ -549,51 +549,51 @@ L’impresa di trasporto ferroviario può acquistare le prestazioni di servizio 
 
 # Sezione 7: Sorveglianza dell’accesso alla rete
 
-###### Art. 24[^96] Diritto di controllo del gestore dell’infrastruttura
+###### Art. 24[^98] Diritto di controllo del gestore dell’infrastruttura
 
-<sup>1</sup> Il gestore dell’infrastruttura può effettuare controlli per verificare se le imprese di trasporto ferroviario rispettano le prescrizioni. I controlli non devono ostacolare l’esercizio, salvo in caso di sospetto obiettivamente fondato.[^97]
+<sup>1</sup> Il gestore dell’infrastruttura può effettuare controlli per verificare se le imprese di trasporto ferroviario rispettano le prescrizioni. I controlli non devono ostacolare l’esercizio, salvo in caso di sospetto obiettivamente fondato.[^99]
 
 <sup>2</sup> Il gestore dell’infrastruttura comunica all’UFT le irregolarità constatate in occasione di tali controlli.
 
 <sup>3</sup> In caso di rischio evidente per passeggeri, terzi, impianti o altri treni, il gestore dell’infrastruttura può vietare a un treno di proseguire la corsa. Ne informa l’UFT entro tre giorni lavorativi.
 
-###### Art. 25[^98] ComFerr
+###### Art. 25[^100] ComFerr
 
 <sup>1</sup> La Commissione del trasporto ferroviario (ComFerr) notifica la sua decisione alle parti entro due mesi dalla fine dell’istruzione.
 
-<sup>2</sup> Se deve giudicare questioni di importanza sostanziale che toccano la legge del 6 ottobre 1995[^99] sui cartelli, la ComFerr invita la Commissione della concorrenza a esprimere un parere. Menziona tale parere nella propria decisione.
+<sup>2</sup> Se deve giudicare questioni di importanza sostanziale che toccano la legge del 6 ottobre 1995[^101] sui cartelli, la ComFerr invita la Commissione della concorrenza a esprimere un parere. Menziona tale parere nella propria decisione.
 
-<sup>3</sup> Assolve i compiti di cui all’articolo 20 del regolamento (UE) n. 913/2010[^100]. Scambia le informazioni e i dati necessari con gli altri organismi di regolazione competenti.
+<sup>3</sup> Assolve i compiti di cui all’articolo 20 del regolamento (UE) n. 913/2010[^102]. Scambia le informazioni e i dati necessari con gli altri organismi di regolazione competenti.
 
 ###### Art. 26 Consultazione delle convenzioni
 
-<sup>1</sup> ... [^101]
+<sup>1</sup> ... [^103]
 
 <sup>2</sup> Chi prova di avere un interesse degno di protezione, in particolare chi percorre una tratta o prevede di percorrerla, può chiedere che gli vengano comunicati i prezzi delle tracce. In caso di contenzioso in merito al diritto di consultazione, decide la Commissione di arbitrato.
 
-# Sezione 8: Ritiro dell’autorizzazione di accesso alla rete[^102]
+# Sezione 8: Ritiro dell’autorizzazione di accesso alla rete[^104]
 
 ###### Art. 27
 
-<sup>1</sup> L’UFT ritira l’autorizzazione di accesso alla rete se il titolare non adempie più le condizioni.[^103]
+<sup>1</sup> L’UFT ritira l’autorizzazione di accesso alla rete se il titolare non adempie più le condizioni.[^105]
 
 <sup>2</sup> Se il titolare di un’autorizzazione estera non adempie più i requisiti di cui agli articoli 4–8, l’UFT gli vieta l’accesso alla rete. L’UFT comunica questo divieto al servizio che ha rilasciato l’autorizzazione
 
-<sup>3</sup> Il ritiro di un’autorizzazione estera riconosciuta in Svizzera vale anche per la Svizzera.[^104]
+<sup>3</sup> Il ritiro di un’autorizzazione estera riconosciuta in Svizzera vale anche per la Svizzera.[^106]
 
 # Sezione 9: Disposizioni finali
 
 ###### Art. 28 Modifica del diritto previgente
 
-...[^105]
+...[^107]
 
 ###### Art. 29 Disposizioni transitorie
 
-<sup>1</sup> Per il traffico commissionato sulla base dell’ordinanza del 18 dicembre 1995[^106] sulle indennità, i prezzi delle tracce validi all’entrata in vigore della presente ordinanza e le indennità per le attuali stazioni e tratte comuni rimangono in vigore fino al cambiamento d’orario nel 1999. Il termine ai sensi dell’articolo 20 capoverso 1 lettera a è applicato per la prima volta all’anno d’orario 2001/2002.
+<sup>1</sup> Per il traffico commissionato sulla base dell’ordinanza del 18 dicembre 1995[^108] sulle indennità, i prezzi delle tracce validi all’entrata in vigore della presente ordinanza e le indennità per le attuali stazioni e tratte comuni rimangono in vigore fino al cambiamento d’orario nel 1999. Il termine ai sensi dell’articolo 20 capoverso 1 lettera a è applicato per la prima volta all’anno d’orario 2001/2002.
 
 <sup>2</sup> Per le imprese di trasporto che prima dell’entrata in vigore della presente ordinanza impiegavano i propri veicoli su tratte estere, la domanda di rilascio di un’autorizzazione per l’accesso alla rete è trattata come la domanda di rinnovo di detta autorizzazione. L’UFT accorda un termine da sei a 24 mesi per i necessari adeguamenti risultanti dal nuovo diritto. Durante questo termine non è ancora necessario un certificato di sicurezza.
 
-###### Art. 29a[^107] Disposizioni transitorie della modifica del 29 maggio 2013
+###### Art. 29a[^109] Disposizioni transitorie della modifica del 29 maggio 2013
 
 <sup>1</sup> Le autorizzazioni di accesso alla rete concesse secondo il diritto previgente restano valide sino alla loro scadenza.
 
@@ -723,16 +723,18 @@ Allegato 2
 [^92]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 46)
 [^93]: Nuovo testo giusta la cifra I dell’O del 31 ago. 2011, in vigore dal 1° gen. 2013 (RU 2011 4331).
 [^94]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 46).
-[^95]: Abrogata dalla cifra I dell’O del 16 giu. 2003, con effetto dal 1° gen. 2004 (RU 2003 2479).
-[^96]: Nuovo testo giusta la cifra I n. 4 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
-[^97]: Nuovo testo giusta la cifra I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1651).
-[^98]: Nuovo testo giusta la cifra I n. 4 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
-[^99]: RS 251
-[^100]: Regolamento (UE) n. 913/2010 del Parlamento europeo e del Consiglio, del 22 settembre 2010, relativo alla rete ferroviaria europea per un trasporto merci competitivo, GU L 276 del 20.10.2010, pag. 22.
-[^101]: Abrogato dalla cifra I n. 4 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, con effetto dal 1° lug. 2020 (RU 2020 1915).
-[^102]: Nuovo testo giusta la cifra I n. 4 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
-[^103]: Nuovo testo giusta la cifra I n. 4 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+[^95]: Nuovo testo giusta l’all. cifra II n. 4 dell’O del 19 nov. 2025 sul trasporto merci, in vigore dal 1° gen. 2026 (RU 2025 776).
+[^96]: Nuovo testo giusta l’all. cifra II n. 4 dell’O del 19 nov. 2025 sul trasporto merci, in vigore dal 1° gen. 2026 (RU 2025 776).
+[^97]: Abrogata dalla cifra I dell’O del 16 giu. 2003, con effetto dal 1° gen. 2004 (RU 2003 2479).
+[^98]: Nuovo testo giusta la cifra I n. 4 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2), in vigore dal 1° gen. 2010 (RU 2009 5959).
+[^99]: Nuovo testo giusta la cifra I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1651).
+[^100]: Nuovo testo giusta la cifra I n. 4 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+[^101]: RS 251
+[^102]: Regolamento (UE) n. 913/2010 del Parlamento europeo e del Consiglio, del 22 settembre 2010, relativo alla rete ferroviaria europea per un trasporto merci competitivo, GU L 276 del 20.10.2010, pag. 22.
+[^103]: Abrogato dalla cifra I n. 4 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, con effetto dal 1° lug. 2020 (RU 2020 1915).
 [^104]: Nuovo testo giusta la cifra I n. 4 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
-[^105]: Le mod. possono essere consultate alla RU 1999 1070.
-[^106]: [RU 1996 443, 2747; 1999 1070 art. 28 n. 1. RU 2009 5981 art. 26 lett. a]. Vedi ora l’O del 14 ott. 2015 sulle concessioni, sulla pianificazione e sul finanziamento dell’infrastruttura ferroviaria (RS 742.120).
-[^107]: Introdotto dalla cifra I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1651).
+[^105]: Nuovo testo giusta la cifra I n. 4 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+[^106]: Nuovo testo giusta la cifra I n. 4 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+[^107]: Le mod. possono essere consultate alla RU 1999 1070.
+[^108]: [RU 1996 443, 2747; 1999 1070 art. 28 n. 1. RU 2009 5981 art. 26 lett. a]. Vedi ora l’O del 14 ott. 2015 sulle concessioni, sulla pianificazione e sul finanziamento dell’infrastruttura ferroviaria (RS 742.120).
+[^109]: Introdotto dalla cifra I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1651).
