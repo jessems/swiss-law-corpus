@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "16.1"
 title: "Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger"
 lang: "de"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/16.1/versions/6379/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/16.1/versions/8274/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger
 
 (HGG)
 
-vom 16.09.1986 (Fassung in Kraft getreten am 01.07.2015)
+vom 16.09.1986 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -144,6 +144,12 @@ beschliesst:
 
 <sup>2</sup> …
 
+<sup>3</sup> Arzthaftungsklagen gegen öffentliche Spitäler werden durch die Zivilprozessordnung geregelt; folgende Bestimmungen bleiben vorbehalten:
+
+- a) die Tatsachen werden von Amtes wegen festgestellt;
+- b) die Klage wird am Ort des Sitzes des betroffenen Spitals eingereicht;
+- c) in erster Instanz werden keine Verfahrenskosten erhoben.
+
 ###### Art. 19 …
 
 ###### Art. 20 Klage von Dritten – Entschädigungsantrag
@@ -153,7 +159,8 @@ beschliesst:
 - a) beim Staatsrat für Ansprüche von über 10'000 Franken gegen den Staat und bei den Direktionen des Staatsrats für einen kleineren Betrag;
 - b) beim Gemeinderat oder beim Vorstand des Gemeindeverbandes für Ansprüche gegen die Gemeinde oder gegen den Gemeindeverband;
 - c) beim vollziehenden Organ einer anderen öffentlich-rechtlichen Körperschaft für Ansprüche gegen diese;
-- d) beim obersten Organ einer öffentlich-rechtlichen Anstalt für Ansprüche gegen diese.
+- d) beim obersten Organ einer öffentlich-rechtlichen Anstalt für Ansprüche gegen diese; Buchstabe e dieses Absatzes bleibt vorbehalten;
+- e) bei Zivilgerichten für Arzthaftungsansprüche gegen öffentliche Spitäler.
 
 <sup>2</sup> Ist das angegangene Organ nicht zuständig, so leitet es den Antrag von Amtes wegen an die zuständige Behörde weiter.
 
@@ -195,6 +202,10 @@ beschliesst:
 - b) spätestens aber innerhalb zehn Jahren seit dem Tag des schädigenden Ereignisses.
 
 <sup>2</sup> …
+
+###### Art. 24a Arzthaftung – Verjährung
+
+<sup>1</sup> Artikel 24 dieses Gesetzes ist nicht anwendbar auf Arzthaftungsklagen gegen öffentliche Spitäler, die gemäss Artikel 60 des Obligationenrechts verjähren.
 
 ###### Art. 25 Verwirkung – Anspruch des Gemeinwesens
 
@@ -343,6 +354,10 @@ BL/AGS 1986 f 252 / d 258
 | 19.12.2014 | Art. 24 | geändert | 01.07.2015 | 2014_103 |
 | 19.12.2014 | Art. 42 | geändert | 01.07.2015 | 2014_103 |
 | 19.12.2014 | Art. 43 | geändert | 01.07.2015 | 2014_103 |
+| 02.09.2025 | Art. 18 Abs. 3 | eingefügt | 01.01.2026 | 2025_068 |
+| 02.09.2025 | Art. 20 Abs. 1, d) | geändert | 01.01.2026 | 2025_068 |
+| 02.09.2025 | Art. 20 Abs. 1, e) | eingefügt | 01.01.2026 | 2025_068 |
+| 02.09.2025 | Art. 24a | eingefügt | 01.01.2026 | 2025_068 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -362,14 +377,18 @@ BL/AGS 1986 f 252 / d 258
 | Art. 18 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 18 | geändert | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 18 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 18 Abs. 3 | eingefügt | 02.09.2025 | 01.01.2026 | 2025_068 |
 | Art. 19 | aufgehoben | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 20 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 20 Abs. 1, d) | geändert | 02.09.2025 | 01.01.2026 | 2025_068 |
+| Art. 20 Abs. 1, e) | eingefügt | 02.09.2025 | 01.01.2026 | 2025_068 |
 | Art. 20a | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 21 | geändert | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 21 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 23 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 23a | eingefügt | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 24 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 24a | eingefügt | 02.09.2025 | 01.01.2026 | 2025_068 |
 | Art. 42 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 43 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 
