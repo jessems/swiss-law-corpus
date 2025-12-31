@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.110"
 title: "Dekret über die Besoldung der Richterinnen und Richter"
 lang: "de"
-version: "2025-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.110/versions/1974/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.110/versions/2040/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14121"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret über die Besoldung der Richterinnen und Richter
 
-Vom 03.05.2004 (Stand 01.01.2025)
+Vom 03.05.2004 (Stand 01.01.2026)
 
 Der Kantonsrat Schaffhausen,
 
@@ -84,6 +84,12 @@ Abl. 2005, S. 1275
 | 25.02.2025 | 01.01.2025 | § 2 Abs. 1, b), 1. | geändert | 2025-01 |
 | 25.02.2025 | 01.01.2025 | § 2 Abs. 1, b), 2. | geändert | 2025-01 |
 | 25.02.2025 | 01.01.2025 | § 2 Abs. 1, b), 3. | geändert | 2025-01 |
+| 02.12.2025 | 01.01.2026 | § 2 Abs. 1, a), 1. | geändert | 2025-29 |
+| 02.12.2025 | 01.01.2026 | § 2 Abs. 1, a), 2. | geändert | 2025-29 |
+| 02.12.2025 | 01.01.2026 | § 2 Abs. 1, a), 3. | geändert | 2025-29 |
+| 02.12.2025 | 01.01.2026 | § 2 Abs. 1, b), 1. | geändert | 2025-29 |
+| 02.12.2025 | 01.01.2026 | § 2 Abs. 1, b), 2. | geändert | 2025-29 |
+| 02.12.2025 | 01.01.2026 | § 2 Abs. 1, b), 3. | geändert | 2025-29 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -94,11 +100,17 @@ Abl. 2005, S. 1275
 | § 1 Abs. 1, b) | 06.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1768 |
 | § 2 | 12.12.2023 | 01.01.2024 | totalrevidiert | Abl. 2023, S. 2192 |
 | § 2 Abs. 1, a), 1. | 25.02.2025 | 01.01.2025 | geändert | 2025-01 |
+| § 2 Abs. 1, a), 1. | 02.12.2025 | 01.01.2026 | geändert | 2025-29 |
 | § 2 Abs. 1, a), 2. | 25.02.2025 | 01.01.2025 | geändert | 2025-01 |
+| § 2 Abs. 1, a), 2. | 02.12.2025 | 01.01.2026 | geändert | 2025-29 |
 | § 2 Abs. 1, a), 3. | 25.02.2025 | 01.01.2025 | geändert | 2025-01 |
+| § 2 Abs. 1, a), 3. | 02.12.2025 | 01.01.2026 | geändert | 2025-29 |
 | § 2 Abs. 1, b), 1. | 25.02.2025 | 01.01.2025 | geändert | 2025-01 |
+| § 2 Abs. 1, b), 1. | 02.12.2025 | 01.01.2026 | geändert | 2025-29 |
 | § 2 Abs. 1, b), 2. | 25.02.2025 | 01.01.2025 | geändert | 2025-01 |
+| § 2 Abs. 1, b), 2. | 02.12.2025 | 01.01.2026 | geändert | 2025-29 |
 | § 2 Abs. 1, b), 3. | 25.02.2025 | 01.01.2025 | geändert | 2025-01 |
+| § 2 Abs. 1, b), 3. | 02.12.2025 | 01.01.2026 | geändert | 2025-29 |
 | § 2 Abs. 2 | 16.12.2024 | 01.01.2025 | eingefügt | Abl. 20.12.2024, S. 16, Abl. 17.01.2025, S. 13 |
 
 [^1]: In Kraft getreten am 1. November 2005 (Amtsblatt 2005, S. 1277).
