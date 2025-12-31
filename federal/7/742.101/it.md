@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/335_341_347"
 title: "Legge federale del 20 dicembre 1957 sulle ferrovie (Lferr)"
 short: "Lferr"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20240701/it/xml/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20240701-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/335_341_347/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1958-335_341_347-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle ferrovie
 
 (Lferr)[^1]
 
-del 20 dicembre 1957 (Stato 1° luglio 2024)
+del 20 dicembre 1957 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -242,13 +242,15 @@ Il Consiglio federale stabilisce in un programma di utilizzazione della rete il 
 
 <sup>3</sup> Il prezzo di traccia è stabilito in modo non discriminatorio. Copre almeno i costi marginali causati normalmente da una tratta moderna; l’UFT fissa questi costi per ogni categoria di tratta.
 
+<sup>3bis</sup> Per prestazioni di manovra nel traffico merci l’UFT può stabilire un prezzo di traccia inferiore ai costi marginali.[^51]
+
 <sup>4</sup> Il prezzo di traccia è stabilito tenendo conto in particolare dei diversi costi esistenti sulla rete, dell’impatto ambientale dei veicoli e della domanda.
 
 <sup>5</sup> Nel trasporto regolare di viaggiatori, il prezzo di traccia corrisponde ai costi marginali fissati dall’UFT per la categoria di tratta e alla quota sui proventi del trasporto fissata dall’autorità concedente.
 
 <sup>6</sup> Il Consiglio federale stabilisce i principi per il calcolo del prezzo di traccia e ne disciplina la pubblicazione. Assicura che i prezzi di traccia siano uguali sulle tratte comparabili e che le capacità ferroviarie siano sfruttate in modo ottimale.
 
-# Capitolo 2a:[^51] Servizio di assegnazione delle tracce
+# Capitolo 2a:[^52] Servizio di assegnazione delle tracce
 
 ###### Art. 9d Forma e personalità giuridiche
 
@@ -281,9 +283,9 @@ Il Servizio di assegnazione delle tracce ha i compiti seguenti:
 
 <sup>3</sup> Per l’adempimento di singoli compiti, in particolare per l’elaborazione dell’orario, il Servizio di assegnazione delle tracce può fare ricorso a terzi. Questi assicurano l’esecuzione non discriminatoria dei compiti e il coinvolgimento dei gestori dell’infrastruttura nonché delle imprese che hanno il diritto di chiedere l’accesso alla rete secondo l’articolo 9*a* capoverso 4.
 
-<sup>4</sup> Il ricorso a terzi non costituisce una commessa pubblica ai sensi della legge federale del 16 dicembre 1994[^52] sugli acquisti pubblici (LAPub). Non è impugnabile.
+<sup>4</sup> Il ricorso a terzi non costituisce una commessa pubblica ai sensi della legge federale del 16 dicembre 1994[^53] sugli acquisti pubblici (LAPub). Non è impugnabile.
 
-<sup>5</sup> Il Servizio di assegnazione delle tracce pubblica la convenzione. L’articolo 7 della legge del 17 dicembre 2004[^53] sulla trasparenza (LTras) è applicabile.
+<sup>5</sup> Il Servizio di assegnazione delle tracce pubblica la convenzione. L’articolo 7 della legge del 17 dicembre 2004[^54] sulla trasparenza (LTras) è applicabile.
 
 <sup>6</sup> Il Consiglio federale può escludere parti della rete dalla competenza del Servizio di assegnazione delle tracce, in particolare tratte a scartamento ridotto e tratte a scartamento normale non interoperabili.
 
@@ -303,7 +305,7 @@ Gli organi del Servizio di assegnazione delle tracce sono:
 
 <sup>3</sup> Il Consiglio federale nomina i membri del consiglio d’amministrazione e ne designa il presidente. Li nomina per un periodo massimo di quattro anni; può rinnovarne due volte il mandato. Può revocarli in ogni momento per gravi motivi.
 
-<sup>4</sup> Il Consiglio federale stabilisce gli onorari e le altre condizioni contrattuali dei membri del consiglio d’amministrazione. Il contratto tra questi ultimi e il Servizio di assegnazione delle tracce è retto dal diritto pubblico. A titolo complementare si applicano per analogia le disposizioni del Codice delle obbligazioni[^54].
+<sup>4</sup> Il Consiglio federale stabilisce gli onorari e le altre condizioni contrattuali dei membri del consiglio d’amministrazione. Il contratto tra questi ultimi e il Servizio di assegnazione delle tracce è retto dal diritto pubblico. A titolo complementare si applicano per analogia le disposizioni del Codice delle obbligazioni[^55].
 
 <sup>5</sup> I membri del consiglio d’amministrazione non possono svolgere un’attività commerciale o di altra natura né ricoprire una carica che potrebbero pregiudicare la loro indipendenza. In particolare devono essere indipendenti dalle imprese ferroviarie sottoposte all’ambito di competenza del Servizio di assegnazione delle tracce. I candidati alla nomina nel consiglio d’amministrazione dichiarano al Consiglio federale le loro relazioni d’interesse.
 
@@ -322,7 +324,7 @@ Il consiglio d’amministrazione ha i compiti seguenti:
 - e. decide in merito alla costituzione, alla modifica e alla risoluzione del rapporto di lavoro del direttore; la costituzione e la risoluzione del rapporto di lavoro del direttore sono subordinate all’approvazione del Consiglio federale;
 - f. decide, su proposta del direttore, in merito alla costituzione, alla modifica e alla risoluzione dei rapporti di lavoro degli altri membri della direzione;
 - g. vigila sull’operato della direzione;
-- h. rappresenta il Servizio di assegnazione delle tracce in qualità di parte contraente ai sensi dell’articolo 32*d* capoverso 2 terzo periodo della legge del 24 marzo 2000[^55] sul personale federale (LPers);
+- h. rappresenta il Servizio di assegnazione delle tracce in qualità di parte contraente ai sensi dell’articolo 32*d* capoverso 2 terzo periodo della legge del 24 marzo 2000[^56] sul personale federale (LPers);
 - i. adotta il preventivo e chiede al Consiglio federale le indennità della Confederazione secondo l’articolo 9*o* capoverso 1 lettera b;
 - j. provvede a istituire un sistema di controllo interno e di gestione dei rischi adeguato al Servizio di assegnazione delle tracce;
 - k. redige e adotta la relazione sulla gestione per ogni esercizio; sottopone per approvazione al Consiglio federale la relazione sulla gestione riveduta e nel contempo gli presenta una proposta di discarico e di impiego degli utili; pubblica la relazione sulla gestione dopo l’approvazione.
@@ -356,7 +358,7 @@ La direzione ha i compiti seguenti:
 
 ###### Art. 9l Rapporti d’impiego
 
-<sup>1</sup> La direzione e il rimanente personale sottostanno alla LPers[^56].
+<sup>1</sup> La direzione e il rimanente personale sottostanno alla LPers[^57].
 
 <sup>2</sup> Il Servizio di assegnazione delle tracce è il datore di lavoro.
 
@@ -385,7 +387,7 @@ Il consiglio d’amministrazione emana disposizioni d’esecuzione concernenti:
 
 ###### Art. 9n Cassa pensioni
 
-<sup>1</sup> La direzione e il rimanente personale sono assicurati presso la Cassa pensioni della Confederazione (PUBLICA) conformemente agli articoli 32*a*–32*m* LPers[^57].
+<sup>1</sup> La direzione e il rimanente personale sono assicurati presso la Cassa pensioni della Confederazione (PUBLICA) conformemente agli articoli 32*a*–32*m* LPers[^58].
 
 <sup>2</sup> Il Servizio di assegnazione delle tracce è affiliato alla Cassa di previdenza della Confederazione.
 
@@ -398,7 +400,7 @@ Il Servizio di assegnazione delle tracce finanzia le sue attività mediante:
 - a. emolumenti;
 - b. indennità versate dalla Confederazione.
 
-<sup>2</sup> Gli emolumenti coprono i costi a carico del Servizio di assegnazione delle tracce per l’adempimento dei compiti di cui all’articolo 9*f*. Sono fatturati ai gestori dell’infrastruttura proporzionalmente ai chilometri di traccia attribuiti sulle rispettive reti. Il Consiglio federale disciplina gli emolumenti nel quadro dell’articolo 46*a* della legge del 21 marzo 1997[^58] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>2</sup> Gli emolumenti coprono i costi a carico del Servizio di assegnazione delle tracce per l’adempimento dei compiti di cui all’articolo 9*f*. Sono fatturati ai gestori dell’infrastruttura proporzionalmente ai chilometri di traccia attribuiti sulle rispettive reti. Il Consiglio federale disciplina gli emolumenti nel quadro dell’articolo 46*a* della legge del 21 marzo 1997[^59] sull’organizzazione del Governo e dell’Amministrazione.
 
 <sup>3</sup> Le indennità della Confederazione coprono i costi dei compiti di cui all’articolo 9*v* capoverso 4.
 
@@ -480,35 +482,35 @@ La vigilanza del Consiglio federale comprende in particolare le attribuzioni seg
 
 <sup>3</sup> Nel suo ambito di competenza il Servizio di assegnazione delle tracce è legittimato a interporre ricorso contro le decisioni della ComFerr, di altre autorità federali o del Tribunale amministrativo federale.
 
-# Capitolo 3: Vigilanza[^59]
+# Capitolo 3: Vigilanza[^60]
 
 ###### Art. 10 Autorità di vigilanza
 
-<sup>1</sup> La costruzione e l’esercizio delle ferrovie sottostanno alla vigilanza del Consiglio federale. Esso può adeguatamente limitarla per le ferrovie che servono prevalentemente il traffico locale o che si trovano in condizioni particolarmente semplici e non sono tecnicamente congiunte ad altre ferrovie.[^60]
+<sup>1</sup> La costruzione e l’esercizio delle ferrovie sottostanno alla vigilanza del Consiglio federale. Esso può adeguatamente limitarla per le ferrovie che servono prevalentemente il traffico locale o che si trovano in condizioni particolarmente semplici e non sono tecnicamente congiunte ad altre ferrovie.[^61]
 
-<sup>2</sup> L’UFT è l’autorità di vigilanza.[^61]
+<sup>2</sup> L’UFT è l’autorità di vigilanza.[^62]
 
-###### Art. 11[^62]
+###### Art. 11[^63]
 
-###### Art. 12 Competenze speciali dell’UFT[^63]
+###### Art. 12 Competenze speciali dell’UFT[^64]
 
 L’UFT può annullare, oppure impedire che siano eseguite, le decisioni e le disposizioni degli organi o dei servizi dell’impresa ferroviaria che sono contrarie alla presente legge, alla concessione o a convenzioni internazionali o che ledono importanti interessi nazionali.
 
-###### Art. 13[^64]
+###### Art. 13[^65]
 
-###### Art. 14[^65] Informazione sulla vigilanza
+###### Art. 14[^66] Informazione sulla vigilanza
 
 <sup>1</sup> L’UFT informa il pubblico sulla sua attività di vigilanza.
 
-<sup>2</sup> La LTras[^66] non si applica ai rapporti concernenti audit, controlli d’esercizio e ispezioni dell’UFT e ad altri documenti ufficiali nella misura in cui contengano dati personali riguardanti la sicurezza tecnica o dell’esercizio.
+<sup>2</sup> La LTras[^67] non si applica ai rapporti concernenti audit, controlli d’esercizio e ispezioni dell’UFT e ad altri documenti ufficiali nella misura in cui contengano dati personali riguardanti la sicurezza tecnica o dell’esercizio.
 
-###### Art. 14a[^67] Obbligo di collaborazione
+###### Art. 14a[^68] Obbligo di collaborazione
 
 <sup>1</sup> Le imprese ferroviarie e i servizi responsabili della manutenzione dei veicoli forniscono all’UFT, su richiesta, le informazioni e i documenti di cui necessita nell’ambito della sua attività di vigilanza. Concedono inoltre all’UFT libero accesso a tutti gli impianti ferroviari, veicoli e altri impianti rilevanti per l’esercizio e la manutenzione dell’infrastruttura e dei veicoli e lo coadiuvano a titolo gratuito nelle attività di esame e di controllo.
 
 <sup>2</sup> Nell’ambito del rilascio del certificato di sicurezza, le imprese di trasporto ferroviario hanno nei confronti dell’ERA gli stessi obblighi.
 
-###### Art. 15[^68] Notifica e inchiesta sugli incidenti e i quasi incidenti
+###### Art. 15[^69] Notifica e inchiesta sugli incidenti e i quasi incidenti
 
 <sup>1</sup>
 
@@ -523,27 +525,27 @@ Le imprese ferroviarie notificano gli incidenti e i quasi incidenti verificatisi
 
 <sup>4</sup> Gli interessati e le persone che possono contribuire al chiarimento delle cause dell’incidente o del quasi incidente forniscono al SISI le informazioni e i documenti necessari. Concedono inoltre al SISI libero accesso al luogo dell’incidente nonché agli impianti ferroviari, ai veicoli e agli altri impianti interessati rilevanti per l’esercizio e la manutenzione dell’infrastruttura e dei veicoli e lo coadiuvano a titolo gratuito nelle attività di inchiesta.
 
-###### Art. 15a[^69] Commissione d’inchiesta
+###### Art. 15a[^70] Commissione d’inchiesta
 
-<sup>1</sup> Per svolgere le inchieste il Consiglio federale istituisce una commissione extraparlamentare d’inchiesta secondo gli articoli 57*a*–57*g* della legge federale del 21 marzo 1997[^70] sull’organizzazione del Governo e dell’Amministrazione.
+<sup>1</sup> Per svolgere le inchieste il Consiglio federale istituisce una commissione extraparlamentare d’inchiesta secondo gli articoli 57*a*–57*g* della legge federale del 21 marzo 1997[^71] sull’organizzazione del Governo e dell’Amministrazione.
 
 <sup>2</sup> La Commissione d’inchiesta si compone di almeno tre e al massimo cinque esperti indipendenti.
 
-<sup>3</sup> La Commissione d’inchiesta è indipendente dalle autorità amministrative e dispone di un proprio ufficio d’inchiesta.[^71] È amministrativamente aggregata al DATEC.
+<sup>3</sup> La Commissione d’inchiesta è indipendente dalle autorità amministrative e dispone di un proprio ufficio d’inchiesta.[^72] È amministrativamente aggregata al DATEC.
 
-<sup>3bis</sup> Per indagare su incidenti e quasi incidenti può concludere accordi con servizi d’inchiesta esteri.[^72]
+<sup>3bis</sup> Per indagare su incidenti e quasi incidenti può concludere accordi con servizi d’inchiesta esteri.[^73]
 
-<sup>3ter</sup> In singoli casi l’ufficio d’inchiesta può inoltre cooperare, su richiesta di un’autorità estera, all’inchiesta su incidenti e quasi incidenti all’estero.[^73]
+<sup>3ter</sup> In singoli casi l’ufficio d’inchiesta può inoltre cooperare, su richiesta di un’autorità estera, all’inchiesta su incidenti e quasi incidenti all’estero.[^74]
 
-<sup>4</sup> Il Consiglio federale disciplina l’organizzazione della Commissione d’inchiesta. Può accorparla con la Commissione d’inchiesta di cui all’articolo 25 della legge federale del 21 dicembre 1948[^74] sulla navigazione aerea.
+<sup>4</sup> Il Consiglio federale disciplina l’organizzazione della Commissione d’inchiesta. Può accorparla con la Commissione d’inchiesta di cui all’articolo 25 della legge federale del 21 dicembre 1948[^75] sulla navigazione aerea.
 
-###### Art. 15b[^75] Procedura della Commissione d’inchiesta
+###### Art. 15b[^76] Procedura della Commissione d’inchiesta
 
-<sup>1</sup> La Commissione d’inchiesta redige un rapporto per ogni inchiesta.[^76] Il rapporto non costituisce una decisione formale e non può essere impugnato.
+<sup>1</sup> La Commissione d’inchiesta redige un rapporto per ogni inchiesta.[^77] Il rapporto non costituisce una decisione formale e non può essere impugnato.
 
 <sup>2</sup>
 
-Per chiarire i fatti, l’ufficio d’inchiesta può ordinare:[^77]
+Per chiarire i fatti, l’ufficio d’inchiesta può ordinare:[^78]
 
 - a. la citazione di persone che possono fornire informazioni utili;
 - b. perquisizioni domiciliari, perquisizioni di carte e registrazioni, nonché perquisizioni di persone e oggetti;
@@ -553,30 +555,30 @@ Per chiarire i fatti, l’ufficio d’inchiesta può ordinare:[^77]
 - f. analisi dei dati contenuti in apparecchi di registrazione;
 - g. perizie.
 
-<sup>3</sup> Se tange diritti od obblighi, l’ufficio d’inchiesta emana decisioni formali.[^78] Se tange diritti od obblighi, la segreteria emana decisioni formali. Per quanto la presente legge non disponga altrimenti, si applica la legge federale del 20 dicembre 1968[^79] sulla procedura amministrativa.
+<sup>3</sup> Se tange diritti od obblighi, l’ufficio d’inchiesta emana decisioni formali.[^79] Se tange diritti od obblighi, la segreteria emana decisioni formali. Per quanto la presente legge non disponga altrimenti, si applica la legge federale del 20 dicembre 1968[^80] sulla procedura amministrativa.
 
-<sup>4</sup> Le decisioni emanate dall’ufficio d’inchiesta nell’ambito dell’inchiesta possono essere impugnate entro dieci giorni mediante opposizione davanti alla Commissione.[^80]
+<sup>4</sup> Le decisioni emanate dall’ufficio d’inchiesta nell’ambito dell’inchiesta possono essere impugnate entro dieci giorni mediante opposizione davanti alla Commissione.[^81]
 
 <sup>5</sup> La Commissione d’inchiesta gestisce un sistema di assicurazione della qualità. Provvede in particolare affinché si tenga adeguatamente conto delle istanze di tutti gli interessati.
 
 <sup>6</sup> Il Consiglio federale disciplina la procedura, in particolare le misure coercitive e la pubblicazione dei rapporti.
 
-###### Art. 15c[^81] Spese della procedura d’inchiesta
+###### Art. 15c[^82] Spese della procedura d’inchiesta
 
 <sup>1</sup> Se in un altro procedimento è stato accertato con una sentenza passata in giudicato che qualcuno ha causato intenzionalmente o per negligenza grave l’evento oggetto di inchiesta, la Commissione d’inchiesta può addossargli una parte delle spese d’inchiesta.
 
 <sup>2</sup> Il Consiglio federale disciplina il calcolo di tali spese. Al riguardo considera la gravità della colpa.
 
-###### Art. 16[^82] Trattamento di dati da parte dell’UFT
+###### Art. 16[^83] Trattamento di dati da parte dell’UFT
 
-<sup>1</sup> Nell’ambito della sua attività di vigilanza l’UFT è autorizzato a rilevare i dati necessari presso le imprese ferroviarie e a elaborarli. Le imprese ferroviarie forniscono i dati necessari per la statistica ufficiale dei trasporti.[^83]
+<sup>1</sup> Nell’ambito della sua attività di vigilanza l’UFT è autorizzato a rilevare i dati necessari presso le imprese ferroviarie e a elaborarli. Le imprese ferroviarie forniscono i dati necessari per la statistica ufficiale dei trasporti.[^84]
 
 <sup>1bis</sup>
 
 L’UFT può trattare i seguenti dati personali degni di particolare protezione, se è necessario per la sicurezza dell’infrastruttura, in particolare per la costruzione e l’esercizio della medesima:
 
 - a. i dati concernenti la salute;
-- b. i dati concernenti perseguimenti e sanzioni amministrativi e penali.[^84]
+- b. i dati concernenti perseguimenti e sanzioni amministrativi e penali.[^85]
 
 <sup>2</sup> L’UFT può rilevare dati che servono per allestire una licenza presso le persone interessate e elaborarli.
 
@@ -591,13 +593,13 @@ Dopo aver valutato la proporzionalità del provvedimento, l’UFT può pubblicar
 
 <sup>5</sup> Il Consiglio federale disciplina i dettagli, in particolare la forma della pubblicazione.
 
-###### Art. 16a[^85] Trattamento di dati da parte del gestore dell’infrastruttura
+###### Art. 16a[^86] Trattamento di dati da parte del gestore dell’infrastruttura
 
-<sup>1</sup> Per il trattamento di dati personali, il gestore dell’infrastruttura sottostà agli articoli 33–42 della legge federale del 25 settembre 2020[^86] sulla protezione dei dati (LPD). Se agisce secondo il diritto privato, sottostà agli articoli 30–32 LPD.
+<sup>1</sup> Per il trattamento di dati personali, il gestore dell’infrastruttura sottostà agli articoli 33–42 della legge federale del 25 settembre 2020[^87] sulla protezione dei dati (LPD). Se agisce secondo il diritto privato, sottostà agli articoli 30–32 LPD.
 
 <sup>2</sup> Il gestore dell’infrastruttura può trattare dati personali, compresi quelli degni di particolare protezione secondo l’articolo 16 capoverso 1<sup>bis</sup>, se è necessario per la sicurezza dell’infrastruttura, in particolare per la costruzione e l’esercizio della medesima. Ciò vale anche per terzi che svolgono compiti del gestore dell’infrastruttura. Quest’ultimo rimane responsabile del rispetto delle disposizioni sulla protezione dei dati.
 
-###### Art. 16b[^87] Videosorveglianza
+###### Art. 16b[^88] Videosorveglianza
 
 <sup>1</sup> A tutela dell’infrastruttura, il titolare della concessione può installare una videosorveglianza.
 
@@ -611,25 +613,25 @@ Dopo aver valutato la proporzionalità del provvedimento, l’UFT può pubblicar
 
 <sup>6</sup> Il Consiglio federale disciplina i dettagli, segnatamente il modo in cui i segnali video devono essere conservati e protetti dagli abusi.
 
-# Capitolo 4: Piani, costruzione ed esercizio[^88]
+# Capitolo 4: Piani, costruzione ed esercizio[^89]
 
-## Sezione 1: Principi[^89]
+## Sezione 1: Principi[^90]
 
-###### Art. 17[^90] Esigenze del traffico, dell’ambiente e della sicurezza[^91]
+###### Art. 17[^91] Esigenze del traffico, dell’ambiente e della sicurezza[^92]
 
 <sup>1</sup> Gli impianti ferroviari e i veicoli devono essere costruiti, gestiti, conservati e rinnovati secondo le esigenze del traffico, dell’ambiente e i progressi della tecnica. I bisogni delle persone con mobilità ridotta vanno pure considerati adeguatamente.
 
-<sup>2</sup> Il Consiglio federale emana prescrizioni concernenti la costruzione e l’esercizio, nonché l’unità tecnica e l’ammissione alla circolazione ferroviaria, fermi restando l’interoperabilità e uno standard di sicurezza conforme alla tratta.[^92] Il Consiglio federale fa in modo che non si abusi delle prescrizioni tecniche per impedire la libera concorrenza.
+<sup>2</sup> Il Consiglio federale emana prescrizioni concernenti la costruzione e l’esercizio, nonché l’unità tecnica e l’ammissione alla circolazione ferroviaria, fermi restando l’interoperabilità e uno standard di sicurezza conforme alla tratta.[^93] Il Consiglio federale fa in modo che non si abusi delle prescrizioni tecniche per impedire la libera concorrenza.
 
-<sup>3</sup> L’UFT emana prescrizioni relative al servizio ferroviario.[^93]
+<sup>3</sup> L’UFT emana prescrizioni relative al servizio ferroviario.[^94]
 
 <sup>4</sup> Nel quadro delle prescrizioni, le imprese ferroviarie sono responsabili della sicurezza d’esercizio degli impianti ferroviari e dei veicoli. Esse sono tenute a redigere le prescrizioni necessarie per la sicurezza dell’esercizio e a presentarle all’UFT.
 
-###### Art. 17a[^94] Registro dei veicoli ammessi alla circolazione[^95]
+###### Art. 17a[^95] Registro dei veicoli ammessi alla circolazione[^96]
 
-<sup>1</sup> L’UFT tiene un registro di tutti i veicoli ammessi alla circolazione in Svizzera conformemente alla presente legge, sempre che non siano iscritti in un registro dei veicoli dell’UE.[^96]
+<sup>1</sup> L’UFT tiene un registro di tutti i veicoli ammessi alla circolazione in Svizzera conformemente alla presente legge, sempre che non siano iscritti in un registro dei veicoli dell’UE.[^97]
 
-<sup>2</sup> I titolari di un’autorizzazione d’esercizio (detentori) sono tenuti ad annunciare i loro veicoli all’UFT per l’immatricolazione.[^97]
+<sup>2</sup> I titolari di un’autorizzazione d’esercizio (detentori) sono tenuti ad annunciare i loro veicoli all’UFT per l’immatricolazione.[^98]
 
 <sup>3</sup> Il registro è accessibile a tutte le autorità svizzere ed estere preposte alla sicurezza e a tutti i servizi svizzeri ed esteri d’inchiesta sugli incidenti nonché a tutte le altre persone che hanno un interesse legittimo.
 
@@ -646,11 +648,11 @@ Il Consiglio federale disciplina:
 Il Consiglio federale può:
 
 - a. delegare a terzi la tenuta del registro;
-- b.[^98] designare categorie di veicoli esentate dall’obbligo di immatricolazione.
+- b.[^99] designare categorie di veicoli esentate dall’obbligo di immatricolazione.
 
-<sup>6</sup> Il Consiglio federale può convenire con l’UE la registrazione dei veicoli ammessi alla circolazione in Svizzera nei registri dei veicoli dell’UE.[^99]
+<sup>6</sup> Il Consiglio federale può convenire con l’UE la registrazione dei veicoli ammessi alla circolazione in Svizzera nei registri dei veicoli dell’UE.[^100]
 
-###### Art. 17b[^100] Manutenzione dei veicoli
+###### Art. 17b[^101] Manutenzione dei veicoli
 
 <sup>1</sup> È responsabile della manutenzione del veicolo la persona iscritta come tale nel registro dei veicoli immatricolati in Svizzera.
 
@@ -658,7 +660,7 @@ Il Consiglio federale può:
 
 <sup>3</sup> Il Consiglio federale può stabilire i requisiti che devono adempiere le persone responsabili della manutenzione e le persone incaricate della manutenzione.
 
-###### Art. 17c[^101] Valutazione degli aspetti rilevanti per la sicurezza
+###### Art. 17c[^102] Valutazione degli aspetti rilevanti per la sicurezza
 
 <sup>1</sup> L’UFT valuta gli aspetti rilevanti per la sicurezza della costruzione e dell’esercizio degli impianti ferroviari e dei veicoli in funzione dei rischi mediante controlli a campione.
 
@@ -666,65 +668,65 @@ Il Consiglio federale può:
 
 <sup>3</sup> L’UFT può scambiare i dati necessari per la valutazione e i risultati della stessa con l’ERA, altre autorità preposte alla sicurezza, le imprese ferroviarie, i detentori e le persone responsabili della manutenzione.
 
-## Sezione 2: Procedura di approvazione dei piani[^102]
+## Sezione 2: Procedura di approvazione dei piani[^103]
 
-###### Art. 18[^103] Principio
+###### Art. 18[^104] Principio
 
 <sup>1</sup> Le costruzioni e gli impianti destinati esclusivamente o prevalentemente alla costruzione e all’esercizio di una ferrovia (impianti ferroviari) possono essere costruiti o modificati unicamente previa approvazione dei piani da parte dell’autorità competente.
 
-<sup>1bis</sup> È considerata modifica di un impianto ferroviario anche l’integrazione di costruzioni e impianti non ferroviari, purché l’impianto ferroviario continui a essere destinato prevalentemente alla costruzione o all’esercizio della ferrovia.[^104]
+<sup>1bis</sup> È considerata modifica di un impianto ferroviario anche l’integrazione di costruzioni e impianti non ferroviari, purché l’impianto ferroviario continui a essere destinato prevalentemente alla costruzione o all’esercizio della ferrovia.[^105]
 
-<sup>2</sup> L’autorità competente per l’approvazione dei piani è l’UFT.[^105]
+<sup>2</sup> L’autorità competente per l’approvazione dei piani è l’UFT.[^106]
 
 <sup>3</sup> Con l’approvazione dei piani sono rilasciate tutte le autorizzazioni necessarie secondo il diritto federale.
 
 <sup>4</sup> Non è necessaria alcuna autorizzazione o piano del diritto cantonale. Va tenuto conto del diritto cantonale per quanto esso non limiti in modo sproporzionato l’adempimento dei compiti dell’impresa ferroviaria.
 
-<sup>5</sup> Per l’approvazione dei piani di progetti che incidono considerevolmente sulla pianificazione del territorio e sull’ambiente, occorre di principio un piano settoriale secondo la legge federale del 22 giugno 1979[^106] sulla pianificazione del territorio.
+<sup>5</sup> Per l’approvazione dei piani di progetti che incidono considerevolmente sulla pianificazione del territorio e sull’ambiente, occorre di principio un piano settoriale secondo la legge federale del 22 giugno 1979[^107] sulla pianificazione del territorio.
 
 <sup>6</sup> Sono considerati impianti ferroviari anche le strutture di raccordo e gli impianti connessi con la costruzione e l’esercizio nonché le ubicazioni per il riciclaggio e il deposito di materiale di scavo o di detriti che sono in uno stretto rapporto spaziale e funzionale con l’impianto progettato.
 
-###### Art. 18a[^107] Diritto applicabile
+###### Art. 18a[^108] Diritto applicabile
 
-<sup>1</sup> La procedura di approvazione dei piani è retta dalla legge federale del 20 dicembre 1968[^108] sulla procedura amministrativa, per quanto la presente legge non vi deroghi.
+<sup>1</sup> La procedura di approvazione dei piani è retta dalla legge federale del 20 dicembre 1968[^109] sulla procedura amministrativa, per quanto la presente legge non vi deroghi.
 
-<sup>2</sup> Se sono necessarie espropriazioni, si applicano inoltre le disposizioni della legge federale del 20 giugno 1930[^109] sull’espropriazione (LEspr).
+<sup>2</sup> Se sono necessarie espropriazioni, si applicano inoltre le disposizioni della legge federale del 20 giugno 1930[^110] sull’espropriazione (LEspr).
 
-###### Art. 18b[^110] Introduzione della procedura[^111]
+###### Art. 18b[^111] Introduzione della procedura[^112]
 
 La domanda di approvazione dei piani va presentata, con la documentazione necessaria, all’autorità competente per l’approvazione dei piani. Questa esamina se la documentazione è completa e, se del caso, chiede di completarla.
 
-###### Art. 18c[^112] Atti preparatori
+###### Art. 18c[^113] Atti preparatori
 
-<sup>1</sup> Prima del deposito pubblico della domanda, l’impresa di costruzioni[^113] deve mettere in evidenza, mediante picchettamento e, per gli edifici, mediante l’indicazione dei profili, le modifiche del terreno necessarie per l’opera progettata.
+<sup>1</sup> Prima del deposito pubblico della domanda, l’impresa di costruzioni[^114] deve mettere in evidenza, mediante picchettamento e, per gli edifici, mediante l’indicazione dei profili, le modifiche del terreno necessarie per l’opera progettata.
 
 <sup>2</sup> Le obiezioni contro il picchettamento o l’indicazione di profili devono essere presentate subito, al più tardi però entro il termine di deposito dei piani, presso l’autorità competente per l’approvazione dei piani.
 
-<sup>3</sup> Agli altri atti preparatori, all’eliminazione delle divergenze o per consolidare le basi decisionali si applica la procedura di cui all’articolo 15 LEspr[^114]. Circa le obiezioni di terzi decide l’autorità competente per l’approvazione dei piani.
+<sup>3</sup> Agli altri atti preparatori, all’eliminazione delle divergenze o per consolidare le basi decisionali si applica la procedura di cui all’articolo 15 LEspr[^115]. Circa le obiezioni di terzi decide l’autorità competente per l’approvazione dei piani.
 
-###### Art. 18d[^115] Consultazione, pubblicazione e deposito dei piani
+###### Art. 18d[^116] Consultazione, pubblicazione e deposito dei piani
 
 <sup>1</sup> L’autorità competente per l’approvazione dei piani trasmette la domanda ai Cantoni interessati, invitandoli a esprimere il loro parere entro tre mesi. In casi motivati tale termine può eccezionalmente essere prorogato.
 
 <sup>2</sup> La domanda deve essere pubblicata negli organi ufficiali di pubblicazione dei Cantoni e dei Comuni interessati e depositata pubblicamente durante 30 giorni.
 
-<sup>3</sup> ...[^116]
+<sup>3</sup> ...[^117]
 
-###### Art. 18e[^117]
+###### Art. 18e[^118]
 
-###### Art. 18f[^118] Opposizione
+###### Art. 18f[^119] Opposizione
 
-<sup>1</sup> Chi ha qualità di parte secondo le disposizioni della legge federale del 20 dicembre 1968[^119] sulla procedura amministrativa può, durante il termine di deposito dei piani, fare opposizione presso l’autorità competente per l’approvazione dei piani.[^120] Se non fa opposizione, è escluso dal seguito della procedura.
+<sup>1</sup> Chi ha qualità di parte secondo le disposizioni della legge federale del 20 dicembre 1968[^120] sulla procedura amministrativa può, durante il termine di deposito dei piani, fare opposizione presso l’autorità competente per l’approvazione dei piani.[^121] Se non fa opposizione, è escluso dal seguito della procedura.
 
-<sup>2</sup> Chi ha qualità di parte secondo le disposizioni della LEspr[^121] può, durante il termine di deposito dei piani, far valere tutte le istanze di cui all’articolo 33 LEspr.[^122]
+<sup>2</sup> Chi ha qualità di parte secondo le disposizioni della LEspr[^122] può, durante il termine di deposito dei piani, far valere tutte le istanze di cui all’articolo 33 LEspr.[^123]
 
 <sup>3</sup> I Comuni salvaguardano i loro interessi mediante opposizione.
 
-###### Art. 18g[^123] Eliminazione delle divergenze[^124]
+###### Art. 18g[^124] Eliminazione delle divergenze[^125]
 
-L’eliminazione delle divergenze nell’Amministrazione federale è disciplinata dall’articolo 62*b* della legge federale del 21 marzo 1997[^125] sull’organizzazione del Governo e dell’Amministrazione.
+L’eliminazione delle divergenze nell’Amministrazione federale è disciplinata dall’articolo 62*b* della legge federale del 21 marzo 1997[^126] sull’organizzazione del Governo e dell’Amministrazione.
 
-###### Art. 18h[^126] Durata di validità[^127]
+###### Art. 18h[^127] Durata di validità[^128]
 
 <sup>1</sup> Con l’approvazione dei piani l’autorità competente decide simultaneamente anche circa le opposizioni relative al diritto di espropriazione.
 
@@ -734,9 +736,9 @@ L’eliminazione delle divergenze nell’Amministrazione federale è disciplinat
 
 <sup>4</sup> Per gravi motivi, l’autorità competente per l’approvazione dei piani può prorogare di tre anni al massimo la durata di validità dell’approvazione. La proroga è esclusa se la situazione determinante di fatto o di diritto si è sostanzialmente modificata dal passaggio in giudicato dell’approvazione.
 
-<sup>5</sup> ...[^128]
+<sup>5</sup> ...[^129]
 
-###### Art. 18i[^129] Procedura semplificata
+###### Art. 18i[^130] Procedura semplificata
 
 <sup>1</sup>
 
@@ -752,21 +754,21 @@ La procedura semplificata di approvazione dei piani è applicata a:
 
 <sup>4</sup> Per il rimanente si applicano le disposizioni sulla procedura ordinaria. In caso di dubbio è eseguita la procedura ordinaria.
 
-###### Art. 18k[^130] Procedura di conciliazione e di stima, immissione in possesso anticipata[^131]
+###### Art. 18k[^131] Procedura di conciliazione e di stima, immissione in possesso anticipata[^132]
 
-<sup>1</sup> Dopo la conclusione della procedura di approvazione dei piani è eseguita, se necessario, la procedura di conciliazione e di stima dinanzi alla Commissione federale di stima (Commissione di stima) secondo le disposizioni della LEspr[^132].[^133]
+<sup>1</sup> Dopo la conclusione della procedura di approvazione dei piani è eseguita, se necessario, la procedura di conciliazione e di stima dinanzi alla Commissione federale di stima (Commissione di stima) secondo le disposizioni della LEspr[^133].[^134]
 
-<sup>2</sup> ...[^134]
+<sup>2</sup> ...[^135]
 
 <sup>3</sup> Il presidente della Commissione di stima può, sulla base di una decisione esecutiva di approvazione dei piani, autorizzare l’immissione in possesso anticipata. Si presume che, senza l’immissione in possesso anticipata, l’espropriante subirebbe un significativo pregiudizio. Per il rimanente si applica l’articolo 76 LEspr.
 
-###### Art. 18l[^135] Partecipazione dei Cantoni
+###### Art. 18l[^136] Partecipazione dei Cantoni
 
 <sup>1</sup> Se la costruzione di impianti ferroviari, in particolare di gallerie, genera considerevoli quantità di materiali di scavo o di detriti che non possono essere riciclati o depositati nei pressi dell’impianto, i Cantoni interessati designano i siti necessari per la loro eliminazione.
 
 <sup>2</sup> Se al momento dell’approvazione dei piani non vi è un’autorizzazione passata in giudicato del Cantone interessato, l’autorità competente per l’approvazione dei piani può designare un sito per il deposito temporaneo e stabilire le condizioni e gli oneri connessi al suo uso. In tal caso si applicano le disposizioni procedurali relative agli impianti ferroviari. Il Cantone designa entro cinque anni i siti per l’eliminazione dei materiali.
 
-###### Art. 18m[^136] Impianti accessori
+###### Art. 18m[^137] Impianti accessori
 
 <sup>1</sup>
 
@@ -785,21 +787,21 @@ L’autorità cantonale sente l’UFT prima di autorizzare un impianto accessori
 
 <sup>3</sup> L’UFT può impugnare le decisioni delle autorità cantonali in applicazione della presente legge e delle sue disposizioni d’applicazione con i rimedi giuridici del diritto federale e del diritto cantonale.
 
-## Sezione 3: Zone riservate[^137]
+## Sezione 3: Zone riservate[^138]
 
-###### Art. 18n[^138] Determinazione[^139]
+###### Art. 18n[^139] Determinazione[^140]
 
-<sup>1</sup> L’UFT può, di propria iniziativa o su proposta di un’impresa ferroviaria, di un Cantone o di un Comune, determinare zone riservate in regioni esattamente delimitate, per assicurare la disponibilità dei terreni necessari a impianti ferroviari futuri.[^140] I servizi federali, i Cantoni, i Comuni e i proprietari fondiari interessati devono essere consultati. La consultazione dei Comuni e dei proprietari fondiari interessati spetta ai Cantoni.
+<sup>1</sup> L’UFT può, di propria iniziativa o su proposta di un’impresa ferroviaria, di un Cantone o di un Comune, determinare zone riservate in regioni esattamente delimitate, per assicurare la disponibilità dei terreni necessari a impianti ferroviari futuri.[^141] I servizi federali, i Cantoni, i Comuni e i proprietari fondiari interessati devono essere consultati. La consultazione dei Comuni e dei proprietari fondiari interessati spetta ai Cantoni.
 
 <sup>2</sup> Le decisioni sulla determinazione di zone riservate sono pubblicate nei Comuni interessati, con l’indicazione del termine di ricorso. Il ricorso non ha effetto sospensivo.
 
-###### Art. 18o[^141] Effetti[^142]
+###### Art. 18o[^142] Effetti[^143]
 
 <sup>1</sup> Nelle zone riservate non può essere eseguita alcuna trasformazione contraria al loro scopo. Sono eccettuati i provvedimenti di manutenzione o per l’eliminazione di pericoli e di immissioni nocive. In casi eccezionali, possono essere autorizzati ulteriori provvedimenti, se il proprietario rinuncia a qualsiasi successiva indennità per il plusvalore.
 
-<sup>2</sup> Nelle zone riservate, fissate o previste, possono aver luogo atti preparatori. L’articolo 15 della LEspr[^143] è applicabile per analogia.
+<sup>2</sup> Nelle zone riservate, fissate o previste, possono aver luogo atti preparatori. L’articolo 15 della LEspr[^144] è applicabile per analogia.
 
-###### Art. 18p[^144] Soppressione
+###### Art. 18p[^145] Soppressione
 
 <sup>1</sup> Le zone riservate decadono non appena la decisione che determina gli allineamenti passa in giudicato, ma al più tardi dopo cinque anni; possono essere prorogate di tre anni al massimo. Se una zona riservata decade, può esserne ridefinita un’altra con perimetro parzialmente o totalmente identico.
 
@@ -807,51 +809,51 @@ L’autorità cantonale sente l’UFT prima di autorizzare un impianto accessori
 
 <sup>3</sup> Le decisioni concernenti la soppressione delle zone riservate devono essere pubblicate nei Comuni interessati, con l’indicazione dei termini di ricorso.
 
-## Sezione 4: Allineamenti[^145]
+## Sezione 4: Allineamenti[^146]
 
-###### Art. 18q[^146] Determinazione[^147]
+###### Art. 18q[^147] Determinazione[^148]
 
-<sup>1</sup> L’UFT può determinare allineamenti per assicurare impianti ferroviari esistenti o futuri.[^148] I servizi federali, i Cantoni, i Comuni e i proprietari fondiari interessati devono essere consultati. La consultazione dei Comuni e dei proprietari fondiari interessati spetta ai Cantoni. Gli allineamenti devono corrispondere allo stato finale prevedibile delle opere e tener conto della pianificazione del territorio e della protezione dell’ambiente. Possono essere delimitati verticalmente.
+<sup>1</sup> L’UFT può determinare allineamenti per assicurare impianti ferroviari esistenti o futuri.[^149] I servizi federali, i Cantoni, i Comuni e i proprietari fondiari interessati devono essere consultati. La consultazione dei Comuni e dei proprietari fondiari interessati spetta ai Cantoni. Gli allineamenti devono corrispondere allo stato finale prevedibile delle opere e tener conto della pianificazione del territorio e della protezione dell’ambiente. Possono essere delimitati verticalmente.
 
-<sup>2</sup> La determinazione di allineamenti presuppone l’esistenza di piani che indicano con sufficiente precisione, almeno a livello di particelle, l’ubicazione degli impianti ferroviari esistenti o pianificati.[^149]
+<sup>2</sup> La determinazione di allineamenti presuppone l’esistenza di piani che indicano con sufficiente precisione, almeno a livello di particelle, l’ubicazione degli impianti ferroviari esistenti o pianificati.[^150]
 
 <sup>3</sup> Le decisioni sulla determinazione di allineamenti sono pubblicate nei Comuni interessati, con l’indicazione del termine di ricorso.
 
-###### Art. 18r [^150] Effetti
+###### Art. 18r [^151] Effetti
 
 <sup>1</sup> Entro gli allineamenti, come anche fra un allineamento e un impianto ferroviario non può essere eseguita alcuna trasformazione o altro intervento contrari allo scopo dell’allineamento. Sono eccettuati i provvedimenti presi per la manutenzione degli immobili o per l’eliminazione di pericoli e di effetti nocivi. In casi eccezionali, possono essere autorizzati ulteriori provvedimenti, se il proprietario rinuncia a qualsiasi successiva indennità per il plusvalore.
 
-<sup>2</sup> Nell’interno degli allineamenti fissati o previsti possono aver luogo atti preparatori. L’articolo 15 della LEspr[^151] è applicabile per analogia.
+<sup>2</sup> Nell’interno degli allineamenti fissati o previsti possono aver luogo atti preparatori. L’articolo 15 della LEspr[^152] è applicabile per analogia.
 
-###### Art. 18s[^152] Soppressione
+###### Art. 18s[^153] Soppressione
 
 <sup>1</sup> L’UFT sopprime d’ufficio o su proposta di un’impresa ferroviaria, di un Cantone o di un Comune gli allineamenti divenuti privi d’oggetto.
 
 <sup>2</sup> Le decisioni sulla soppressione di allineamenti sono pubblicate nei Comuni interessati, con l’indicazione del termine di ricorso.
 
-<sup>3</sup> I principi dell’indebito arricchimento s’applicano per analogia ai casi in cui è stata versata un’indennità. Se trattasi di alienazione, il nuovo proprietario è tenuto alla restituzione. In caso di litigio, decide la Commissione di stima. ...[^153]
+<sup>3</sup> I principi dell’indebito arricchimento s’applicano per analogia ai casi in cui è stata versata un’indennità. Se trattasi di alienazione, il nuovo proprietario è tenuto alla restituzione. In caso di litigio, decide la Commissione di stima. ...[^154]
 
-###### Art. 18t[^154] Riserva del diritto cantonale
+###### Art. 18t[^155] Riserva del diritto cantonale
 
 D’intesa con l’UFT, possono essere determinati, oltre a quelli nel senso della presente legge, anche allineamenti secondo il diritto cantonale, se esplicano effetti giuridici più estesi.
 
-## Sezione 5: Indennità per restrizioni della proprietà[^155]
+## Sezione 5: Indennità per restrizioni della proprietà[^156]
 
-###### Art. 18u[^156] ...[^157]
+###### Art. 18u[^157] ...[^158]
 
 <sup>1</sup> Se equivalgono a un’espropriazione, le restrizioni della proprietà secondo gli articoli 18*n*–18*t* danno luogo a un’indennità integrale. È fatto salvo l’articolo 21. Per il calcolo dell’indennità sono determinanti le condizioni esistenti all’entrata in vigore della restrizione della proprietà.
 
 <sup>2</sup> L’indennità è dovuta dall’impresa ferroviaria oppure, se manca l’impresa, da colui che ha causato la restrizione della proprietà.
 
-<sup>3</sup> L’interessato deve annunciare per scritto le sue pretese all’impresa ferroviaria, entro 10 anni dal giorno in cui è entrata in vigore la restrizione della proprietà. Se le pretese sono contestate, in tutto o in parte, la procedura è retta dalla LEspr[^158].[^159]
+<sup>3</sup> L’interessato deve annunciare per scritto le sue pretese all’impresa ferroviaria, entro 10 anni dal giorno in cui è entrata in vigore la restrizione della proprietà. Se le pretese sono contestate, in tutto o in parte, la procedura è retta dalla LEspr[^159].[^160]
 
 <sup>4</sup> Tale procedura riguarda unicamente le pretese annunciate. Sono escluse successive opposizioni contro la restrizione della proprietà fondiaria e domande intese a modificare autorizzazioni di impianti accessori (art. 18*m*), zone riservate e allineamenti.
 
 <sup>5</sup> L’indennità produce interessi dal momento in cui ha effetto la restrizione della proprietà.
 
-## Sezione 6: Ricomposizione particellare[^160]
+## Sezione 6: Ricomposizione particellare[^161]
 
-###### Art. 18v[^161] ...[^162]
+###### Art. 18v[^162] ...[^163]
 
 <sup>1</sup> Se consente di assicurare i diritti reali necessari a un progetto e se non avviene volontariamente, la ricomposizione particellare dev’essere ordinata su domanda dell’autorità competente per l’approvazione dei piani entro un termine da essa fissato in virtù del diritto cantonale. Se tale termine non è osservato, si effettua la procedura ordinaria con espropriazioni.
 
@@ -871,13 +873,13 @@ Nella procedura di ricomposizione particellare:
 
 <sup>5</sup> Alla costruzione ferroviaria sono addebitati i costi supplementari che ha provocato. Se la ricomposizione particellare deve essere eseguita esclusivamente a causa della costruzione ferroviaria, l’impresa ferroviaria sopporta integralmente le spese.
 
-## Sezione 7: Sicurezza[^163]
+## Sezione 7: Sicurezza[^164]
 
-###### Art. 18v<sup>bis</sup>[^164] Prova in merito alla sicurezza
+###### Art. 18v<sup>bis</sup>[^165] Prova in merito alla sicurezza
 
 Chi intende esercitare un impianto ferroviario o un veicolo deve provarne la sicurezza.
 
-###### Art. 18w[^165] Autorizzazione d’esercizio per impianti ferroviari
+###### Art. 18w[^166] Autorizzazione d’esercizio per impianti ferroviari
 
 <sup>1</sup> Per gli impianti ferroviari modificati in modo rilevante è necessaria un’autorizzazione d’esercizio dell’UFT.
 
@@ -887,7 +889,7 @@ Chi intende esercitare un impianto ferroviario o un veicolo deve provarne la sic
 
 <sup>4</sup> L’UFT può procedere ad altre verifiche. A tal fine il richiedente mette gratuitamente a disposizione il personale, il materiale e i documenti occorrenti; fornisce inoltre le informazioni necessarie.
 
-###### Art. 18w<sup>bis</sup>[^166] Autorizzazione d’esercizio per veicoli
+###### Art. 18w<sup>bis</sup>[^167] Autorizzazione d’esercizio per veicoli
 
 <sup>1</sup> Per i veicoli nuovi o modificati in modo sostanziale è necessaria un’autorizzazione d’esercizio dell’UFT.
 
@@ -895,11 +897,11 @@ Chi intende esercitare un impianto ferroviario o un veicolo deve provarne la sic
 
 <sup>3</sup> L’UFT può procedere ad altre verifiche. A tal fine il richiedente mette gratuitamente a disposizione il personale, il materiale e i documenti occorrenti; fornisce inoltre le informazioni necessarie.
 
-###### Art. 18x[^167] Omologazione di tipo
+###### Art. 18x[^168] Omologazione di tipo
 
 L’UFT rilascia un’omologazione di tipo per i veicoli, gli elementi dei veicoli e gli elementi degli impianti ferroviari che devono essere utilizzati allo stesso modo e nella stessa funzione, se il richiedente ha fornito la prova in merito alla sicurezza e il progetto corrisponde alle prescrizioni determinanti.
 
-###### Art. 18y[^168] Ritiro dell’autorizzazione d’esercizio o dell’omologazione di tipo
+###### Art. 18y[^169] Ritiro dell’autorizzazione d’esercizio o dell’omologazione di tipo
 
 <sup>1</sup>
 
@@ -922,15 +924,15 @@ L’obbligo d’indennità, per i danni cagionati dall’impresa ferroviaria con
 
 ###### Art. 21 Limitazioni nell’interesse della sicurezza della ferrovia
 
-<sup>1</sup> I terzi che con lavori, impianti, alberi od opere pregiudicano la sicurezza della ferrovia devono, a domanda dell’impresa ferroviaria, rimediarvi[^169]. Se le parti non si accordano, l’UFT, su proposta dell’impresa ferroviaria e sentite le parti, decide le misure da prendere. Nel frattempo, deve essere tralasciato qualsiasi intervento che pregiudica la sicurezza della ferrovia. Nei casi di grande urgenza, l’impresa ferroviaria può adottare i provvedimenti opportuni alla rimozione del pericolo.[^170]
+<sup>1</sup> I terzi che con lavori, impianti, alberi od opere pregiudicano la sicurezza della ferrovia devono, a domanda dell’impresa ferroviaria, rimediarvi[^170]. Se le parti non si accordano, l’UFT, su proposta dell’impresa ferroviaria e sentite le parti, decide le misure da prendere. Nel frattempo, deve essere tralasciato qualsiasi intervento che pregiudica la sicurezza della ferrovia. Nei casi di grande urgenza, l’impresa ferroviaria può adottare i provvedimenti opportuni alla rimozione del pericolo.[^171]
 
-<sup>2</sup> Se gli impianti e le opere dei terzi esistevano già prima dell’entrata in vigore della presente legge o prima della costruzione degli impianti ferroviari, il diritto dei terzi all’indennità, alla quale è tenuta l’impresa ferroviaria, è disciplinato dalla legislazione federale sulla espropriazione. Per gli impianti o le opere dei terzi eseguiti dopo, il loro titolare deve sopperire alle spese cagionate dalle misure previste nel capoverso 1; inoltre, non ha diritto ad alcuna indennità. I costi per provvedimenti volti alla rimozione di alberi pregiudizievoli alla sicurezza della ferrovia secondo il capoverso 1 sono a carico dell’impresa ferroviaria ove non comprovi il dolo del terzo responsabile.[^171]
+<sup>2</sup> Se gli impianti e le opere dei terzi esistevano già prima dell’entrata in vigore della presente legge o prima della costruzione degli impianti ferroviari, il diritto dei terzi all’indennità, alla quale è tenuta l’impresa ferroviaria, è disciplinato dalla legislazione federale sulla espropriazione. Per gli impianti o le opere dei terzi eseguiti dopo, il loro titolare deve sopperire alle spese cagionate dalle misure previste nel capoverso 1; inoltre, non ha diritto ad alcuna indennità. I costi per provvedimenti volti alla rimozione di alberi pregiudizievoli alla sicurezza della ferrovia secondo il capoverso 1 sono a carico dell’impresa ferroviaria ove non comprovi il dolo del terzo responsabile.[^172]
 
 ###### Art. 22 Impianti di segnalazione e di telecomunicazione
 
-Le imprese ferroviarie possono collocare ed esercitare gli impianti e apparecchi elettrici e radioelettrici necessari al loro servizio. Il DATEC designa gli impianti e gli apparecchi e ne disciplina l’uso. Gli impianti di telecomunicazioni soggiacciono in ogni caso alla procedura d’approvazione dei piani prevista dagli articoli 18–18*i*.[^172]
+Le imprese ferroviarie possono collocare ed esercitare gli impianti e apparecchi elettrici e radioelettrici necessari al loro servizio. Il DATEC designa gli impianti e gli apparecchi e ne disciplina l’uso. Gli impianti di telecomunicazioni soggiacciono in ogni caso alla procedura d’approvazione dei piani prevista dagli articoli 18–18*i*.[^173]
 
-###### Art. 23[^173] Prescrizioni sull’uso
+###### Art. 23[^174] Prescrizioni sull’uso
 
 <sup>1</sup> I gestori dell’infrastruttura possono emanare prescrizioni sull’uso dei loro impianti, nella misura in cui tali prescrizioni siano necessarie per un esercizio sicuro e senza intoppi.
 
@@ -938,7 +940,7 @@ Le imprese ferroviarie possono collocare ed esercitare gli impianti e apparecchi
 
 <sup>3</sup> Pubblicano le prescrizioni sull’uso.
 
-## Sezione 7a:[^174] Interoperabilità con il sistema ferroviario europeo
+## Sezione 7a:[^175] Interoperabilità con il sistema ferroviario europeo
 
 ###### Art. 23a Principio
 
@@ -950,7 +952,7 @@ Le ferrovie a scartamento normale devono adempiere, secondo le disposizioni dell
 
 <sup>2</sup> Il Consiglio federale può decidere che le disposizioni della presente sezione non si applicano o si applicano solo parzialmente a determinate tratte e ai veicoli impiegati su tali tratte.
 
-###### Art. 23c[^175] Autorizzazione d’esercizio per impianti ferroviari
+###### Art. 23c[^176] Autorizzazione d’esercizio per impianti ferroviari
 
 <sup>1</sup> Per gli impianti ferroviari nuovi o modificati in modo rilevante è necessaria un’autorizzazione d’esercizio dell’UFT.
 
@@ -962,7 +964,7 @@ Le ferrovie a scartamento normale devono adempiere, secondo le disposizioni dell
 
 <sup>5</sup> Il Consiglio federale stabilisce i documenti necessari per fornire la prova in merito alla sicurezza.
 
-###### Art. 23c<sup>bis</sup>[^176] Messa in circolazione di veicoli
+###### Art. 23c<sup>bis</sup>[^177] Messa in circolazione di veicoli
 
 <sup>1</sup> I veicoli nuovi o modificati in modo sostanziale possono essere messi in circolazione su un’infrastruttura ferroviaria soltanto se il detentore dispone di un’apposita autorizzazione dell’UFT.
 
@@ -978,13 +980,13 @@ Le ferrovie a scartamento normale devono adempiere, secondo le disposizioni dell
 
 <sup>7</sup> L’UFT può convenire con le competenti autorità dei Paesi confinanti la validità delle autorizzazioni per la messa in circolazione di veicoli su tratte in prossimità della frontiera.
 
-###### Art. 23d[^177] Ristrutturazione e rinnovo di sottosistemi
+###### Art. 23d[^178] Ristrutturazione e rinnovo di sottosistemi
 
 <sup>1</sup> Per ristrutturazione s’intendono i lavori di modifica di un sottosistema che ne migliorano le prestazioni complessive.
 
 <sup>2</sup> Per rinnovo s’intendono importanti lavori di sostituzione di un sottosistema che non ne modificano le prestazioni complessive.
 
-###### Art. 23e[^178] Modifiche
+###### Art. 23e[^179] Modifiche
 
 <sup>1</sup> I sottosistemi ristrutturati o rinnovati e altre modifiche, comprese le sostituzioni effettuate nell’ambito di lavori di manutenzione, devono soddisfare i requisiti essenziali ed essere conformi alle disposizioni tecniche d’esecuzione e alle altre prescrizioni determinanti. Per le deroghe è richiesta un’autorizzazione dell’UFT.
 
@@ -992,15 +994,15 @@ Le ferrovie a scartamento normale devono adempiere, secondo le disposizioni dell
 
 <sup>3</sup> La prova in merito alla sicurezza deve essere aggiornata.
 
-###### Art. 23e<sup>bis</sup>[^179] Libera circolazione di sottosistemi mobili
+###### Art. 23e<sup>bis</sup>[^180] Libera circolazione di sottosistemi mobili
 
 I veicoli e il controllo-comando e segnalamento di bordo possono essere immessi in commercio soltanto se soddisfano i requisiti essenziali e se è stata ottenuta la pertinente dichiarazione di verifica.
 
-###### Art. 23e<sup>ter</sup>[^180] Immissione in commercio di componenti di interoperabilità
+###### Art. 23e<sup>ter</sup>[^181] Immissione in commercio di componenti di interoperabilità
 
 Gli elementi di costruzione destinati a essere incorporati in un sottosistema (componenti di interoperabilità) possono essere immessi in commercio soltanto se soddisfano i requisiti essenziali e se è stata ottenuta la pertinente dichiarazione.
 
-###### Art. 23f[^181] Competenze
+###### Art. 23f[^182] Competenze
 
 <sup>1</sup>
 
@@ -1028,7 +1030,7 @@ Tenuto conto del diritto internazionale, l’UFT emana:
 
 <sup>2</sup> Chi intende mettere in servizio sottosistemi o immettere in commercio componenti di interoperabilità che non sono conformi alle disposizioni tecniche d’esecuzione o alle norme tecniche, deve poter dimostrare che i requisiti essenziali sono soddisfatti in altro modo.
 
-###### Art. 23h[^182]
+###### Art. 23h[^183]
 
 ###### Art. 23i Sorveglianza del mercato
 
@@ -1043,11 +1045,11 @@ A questo scopo gli organi di controllo dell’UFT possono:
 - c. effettuare o far effettuare controlli;
 - d. accedere a scopo di ispezione, durante il normale orario di lavoro, ai locali commerciali delle persone tenute a fornire informazioni;
 - e. esigere che i documenti o le informazioni siano redatti in una delle lingue ufficiali;
-- f.[^183] scambiare informazioni con la Commissione europea, l’ERA e altre autorità e servizi coinvolti nella sorveglianza del mercato.
+- f.[^184] scambiare informazioni con la Commissione europea, l’ERA e altre autorità e servizi coinvolti nella sorveglianza del mercato.
 
-<sup>3</sup> L’UFT può esigere che per un determinato periodo di tempo l’Ufficio federale della dogana e della sicurezza dei confini gli notifichi l’importazione di componenti di interoperabilità, designati con precisione.[^184]
+<sup>3</sup> L’UFT può esigere che per un determinato periodo di tempo l’Ufficio federale della dogana e della sicurezza dei confini gli notifichi l’importazione di componenti di interoperabilità, designati con precisione.[^185]
 
-<sup>4</sup> Le ulteriori competenze dell’UFT sono rette dall’articolo 10 capoversi 2–6 della legge federale del 12 giugno 2009[^185] sulla sicurezza dei prodotti.
+<sup>4</sup> Le ulteriori competenze dell’UFT sono rette dall’articolo 10 capoversi 2–6 della legge federale del 12 giugno 2009[^186] sulla sicurezza dei prodotti.
 
 ###### Art. 23j Valutazione della conformità
 
@@ -1056,14 +1058,14 @@ A questo scopo gli organi di controllo dell’UFT possono:
 La prova che il sottosistema o il componente di interoperabilità soddisfa i requisiti essenziali è fornita mediante:
 
 - a. una dichiarazione di verifica oppure una dichiarazione di conformità o di idoneità all’impiego rilasciata dal fabbricante o da un suo mandatario; e
-- b. un attestato di conformità rilasciato da un organismo di valutazione della conformità o da un organismo designato.[^186]
+- b. un attestato di conformità rilasciato da un organismo di valutazione della conformità o da un organismo designato.[^187]
 
 <sup>2</sup>
 
 Gli organismi di valutazione della conformità devono:
 
 - a. essere accreditati in Svizzera e disporre di un’assicurazione di responsabilità civile; o
-- b.[^187] essere nominati da uno Stato membro dell’UE
+- b.[^188] essere nominati da uno Stato membro dell’UE
 
 <sup>3</sup> Gli attestati di conformità rilasciati da organismi di valutazione della conformità esteri sono riconosciuti se un accordo internazionale lo prevede.
 
@@ -1075,32 +1077,32 @@ Il Consiglio federale può istituire un organismo di valutazione della conformit
 
 <sup>1</sup> L’UFT è abilitato a raccogliere presso le imprese ferroviarie i dati necessari per l’interoperabilità, a trattarli ulteriormente e a pubblicarli.
 
-<sup>2</sup> Può scambiare i dati necessari per l’esercizio sicuro di veicoli interoperabili con l’ERA e con le autorità di Stati esteri preposte alla sicurezza[^188]
+<sup>2</sup> Può scambiare i dati necessari per l’esercizio sicuro di veicoli interoperabili con l’ERA e con le autorità di Stati esteri preposte alla sicurezza[^189]
 
-## Sezione 8: Incroci tra strade pubbliche e ferrovie[^189]
+## Sezione 8: Incroci tra strade pubbliche e ferrovie[^190]
 
-###### Art. 24 Approvazione[^190]
+###### Art. 24 Approvazione[^191]
 
-<sup>1</sup> La costruzione, la modificazione e lo spostamento di incroci tra ferrovie e strade pubbliche o private soggiacciono all’approvazione dell’UFT. Sono applicabili gli articoli 18–18*i* e 18*m*.[^191]
+<sup>1</sup> La costruzione, la modificazione e lo spostamento di incroci tra ferrovie e strade pubbliche o private soggiacciono all’approvazione dell’UFT. Sono applicabili gli articoli 18–18*i* e 18*m*.[^192]
 
 <sup>2</sup> Gli incroci con strade pubbliche, destinate all’uso comune, devono essere approvati, se, durante e dopo la loro costruzione, il regolare esercizio della ferrovia è garantito da misure appropriate e da impianti di sicurezza e se non pregiudicano una prevista sistemazione degli impianti ferroviari.
 
 <sup>3</sup> Nuovi incroci con strade pubbliche devono essere eseguiti, d’ordinario, mediante sotto o soprappassaggi. Nella procedura d’approvazione dei piani, l’UFT, su proposta delle autorità interessate, deve consultare periti delle costruzioni e della circolazione stradali.
 
-###### Art. 25 Spese[^192]
+###### Art. 25 Spese[^193]
 
 <sup>1</sup> Se una nuova linea ferroviaria, destinata al traffico pubblico, incrocia una strada pubblica o se una nuova strada pubblica incrocia una linea ferroviaria, il proprietario della nuova via di comunicazione deve sopperire alle spese cagionate da tutti gli impianti nel luogo d’incrocio.
 
 <sup>2</sup> L’uso del fondo stradale o ferroviario nei luoghi d’incrocio è gratuito.
 
-###### Art. 26 Modifiche di incroci esistenti[^193]
+###### Art. 26 Modifiche di incroci esistenti[^194]
 
 <sup>1</sup>
 
 Se un passaggio a livello deve essere sostituito con un sotto o soprappassaggio, oppure deve essere soppresso a causa dello spostamento della strada, le spese cagionate da tutti i cambiamenti agli impianti ferroviari o stradali sono a carico:
 
 - a. dell’impresa ferroviaria se la modifica è richiesta soprattutto dalle esigenze del traffico ferroviario;
-- b. dei proprietari della strada se la modifica è richiesta soprattutto dalle esigenze del traffico stradale.[^194]
+- b. dei proprietari della strada se la modifica è richiesta soprattutto dalle esigenze del traffico stradale.[^195]
 
 <sup>2</sup> Per tutte le altre modificazioni eseguite a un incrocio, compreso l’adeguamento e il miglioramento degli impianti di sicurezza, l’impresa ferroviaria e il proprietario della strada devono sopperire alle spese cagionate da tutti i cambiamenti agli impianti ferroviari e stradali nella misura in cui le modificazioni sono richieste dallo sviluppo del traffico su l’una o l’altra di queste vie di comunicazione.
 
@@ -1112,7 +1114,7 @@ Se un passaggio a livello deve essere sostituito con un sotto o soprappassaggio,
 
 <sup>2</sup> La parte, che, nell’interesse di uno stabile miglioramento o di una ulteriore sistemazione dei suoi impianti, pone speciali esigenze, deve sopperire da sola alle maggiori spese nel luogo d’incrocio.
 
-###### Art. 28 Nuove strade private[^195]
+###### Art. 28 Nuove strade private[^196]
 
 L’articolo 25 è applicabile per analogia all’incrocio di una ferrovia con una nuova strada privata. L’impresa ferroviaria può esigere, per le spese, l’anticipazione o la prestazione di garanzie e, per l’uso del fondo della ferrovia, un’equa indennità.
 
@@ -1136,9 +1138,9 @@ Gli articoli 24 a 27 e 29 sono applicabili per analogia agli incroci tra ferrovi
 
 Gli articoli 25 a 31 non sono applicabili, qualora le parti abbiano conchiuso o conchiudano convenzioni che disciplinano diversamente la ripartizione delle spese.
 
-## Sezione 8a:[^196] Costi di mantenimento degli enti di difesa[^197]
+## Sezione 8a:[^197] Costi di mantenimento degli enti di difesa[^198]
 
-###### Art. 32a[^198]
+###### Art. 32a[^199]
 
 <sup>1</sup> I gestori dell’infrastruttura partecipano ai costi di mantenimento degli enti di difesa nella misura in cui questi ultimi forniscono prestazioni finalizzate all’intervento sugli impianti ferroviari.
 
@@ -1146,9 +1148,9 @@ Gli articoli 25 a 31 non sono applicabili, qualora le parti abbiano conchiuso o 
 
 <sup>3</sup> Il DATEC stabilisce in particolare quali prestazioni può comportare la preparazione all’intervento degli enti di difesa e le modalità di calcolo dei costi di mantenimento.
 
-## Sezione 9: Collaborazione tra le ferrovie[^199]
+## Sezione 9: Collaborazione tra le ferrovie[^200]
 
-###### Art. 33[^200] Stazioni nodali
+###### Art. 33[^201] Stazioni nodali
 
 <sup>1</sup> Se le infrastrutture di diverse imprese ferroviarie con uguale scartamento e con standard tecnici uguali si incrociano, le imprese ferroviarie concordano chi realizza ed esercita il nodo.
 
@@ -1158,7 +1160,7 @@ Gli articoli 25 a 31 non sono applicabili, qualora le parti abbiano conchiuso o 
 
 <sup>4</sup> Le imprese disciplinano per scritto in una convenzione le prestazioni reciproche nell’esercizio del nodo e delle tratte collegate.
 
-###### Art. 34[^201] Raccordo dal profilo tecnico e dell’esercizio
+###### Art. 34[^202] Raccordo dal profilo tecnico e dell’esercizio
 
 <sup>1</sup>
 
@@ -1170,11 +1172,11 @@ Ogni impresa ferroviaria è tenuta a concedere il raccordo dal profilo tecnico e
 
 <sup>2</sup> Le imprese disciplinano per scritto in una convenzione l’utilizzazione in comune di costruzioni, impianti e installazioni e le prestazioni reciproche, per quanto esse non facciano parte dell’accesso alla rete.
 
-###### Art. 35[^202] Raccordo con altre imprese di trasporti pubblici
+###### Art. 35[^203] Raccordo con altre imprese di trasporti pubblici
 
 L’articolo 34 capoverso 1 lettera a e capoverso 2 si applica per analogia al raccordo tra ferrovie e altre imprese di trasporti pubblici.
 
-###### Art. 35a[^203] Stazioni di interscambio
+###### Art. 35a[^204] Stazioni di interscambio
 
 <sup>1</sup> Nel caso di progetti concernenti stazioni con offerte che presentano diverse funzioni di collegamento od offerte di più imprese ferroviarie o di diversi vettori di trasporto, gli enti pubblici e le imprese di trasporto coinvolti disciplinano in una convenzione scritta la ripartizione dei costi di costruzione, esercizio e manutenzione.
 
@@ -1187,13 +1189,13 @@ La convenzione rispetta i principi seguenti:
 
 <sup>3</sup> In ogni caso, le parti partecipano inoltre ai costi nella misura in cui traggano altri vantaggi determinanti
 
-###### Art. 36[^204] Assunzione di compiti preminenti senza incarico dell’UFT[^205]
+###### Art. 36[^205] Assunzione di compiti preminenti senza incarico dell’UFT[^206]
 
 <sup>1</sup> L’impresa che assume compiti preminenti di esercizio o sviluppo dell’infrastruttura disciplina per scritto con tutte le altre imprese interessate che esercitano un’infrastruttura ferroviaria i compiti, la consultazione reciproca e la ripartizione dei costi. Se le imprese non giungono a un accordo, decide l’UFT.
 
 <sup>2</sup> Se per i lavori di sviluppo, inclusa la determinazione di standard, è necessario coinvolgere imprese di trasporto ferroviarie, tutte le imprese interessate devono essere coinvolte senza discriminazione.
 
-###### Art. 37[^206] Assunzione di compiti preminenti su incarico dell’UFT
+###### Art. 37[^207] Assunzione di compiti preminenti su incarico dell’UFT
 
 <sup>1</sup> L’UFT può incaricare i gestori dell’infrastruttura o terzi di assumere compiti preminenti per il trasporto ferroviario o per l’insieme dei trasporti pubblici (compiti sistemici) se ciò consente di migliorare l’efficienza o l’interoperabilità, di offrire soluzioni uniformi per la clientela o di garantire una sana evoluzione della concorrenza nel traffico ferroviario.
 
@@ -1206,37 +1208,37 @@ L’UFT e gli incaricati disciplinano in una convenzione scritta contenuti e por
 - c. i diritti relativi a sistemi e applicazioni informatici;
 - d. il tipo e la portata di un’eventuale rifatturazione di prestazioni alle imprese interessate.
 
-<sup>3</sup> L’UFT pubblica la convenzione. L’articolo 7 LTras[^207] è applicabile.
+<sup>3</sup> L’UFT pubblica la convenzione. L’articolo 7 LTras[^208] è applicabile.
 
-<sup>4</sup> I costi non coperti pianificati per l’adempimento dei compiti sistemici delegati sono finanziati dal fondo di cui all’articolo 1 della legge del 21 giugno 2013[^208] sul Fondo per l’infrastruttura ferroviaria.
+<sup>4</sup> I costi non coperti pianificati per l’adempimento dei compiti sistemici delegati sono finanziati dal fondo di cui all’articolo 1 della legge del 21 giugno 2013[^209] sul Fondo per l’infrastruttura ferroviaria.
 
 <sup>5</sup> Gli incaricati e tutte le imprese interessate disciplinano in una convenzione scritta i compiti sistemici delegati, la consultazione reciproca e la ripartizione dei costi. Le imprese sono tenute a collaborare. Sono periodicamente informate e adeguatamente coinvolte nell’ulteriore sviluppo.
 
 <sup>6</sup> Gli incaricati assicurano l’adempimento non discriminatorio dei compiti sistemici.
 
-<sup>7</sup> L’incarico di assumere compiti sistemici secondo il presente articolo non costituisce una commessa pubblica ai sensi della LAPub[^209]. Non è impugnabile.
+<sup>7</sup> L’incarico di assumere compiti sistemici secondo il presente articolo non costituisce una commessa pubblica ai sensi della LAPub[^210]. Non è impugnabile.
 
-<sup>8</sup> L’articolo 9 LPD[^210] è applicabile.[^211]
+<sup>8</sup> L’articolo 9 LPD[^211] è applicabile.[^212]
 
-###### Art. 37a[^212] Diritto di partecipazione delle imprese di trasporto ferroviario
+###### Art. 37a[^213] Diritto di partecipazione delle imprese di trasporto ferroviario
 
 <sup>1</sup> Il gestore dell’infrastruttura accorda alle imprese di trasporto ferroviario interessate e ai raccordati interessati il diritto di partecipare alla pianificazione di progetti d’investimento concernenti la propria rete.
 
 <sup>2</sup> Il diritto di partecipazione sussiste anche nel caso in cui il gestore dell’infrastruttura è incaricato di assumere ulteriori compiti, in particolare compiti sistemici.
 
-## Sezione 10: Interruzione dell’esercizio[^213]
+## Sezione 10: Interruzione dell’esercizio[^214]
 
-###### Art. 38[^214] ...[^215]
+###### Art. 38[^215] ...[^216]
 
 <sup>1</sup> L’impresa ferroviaria che causa o constata un’interruzione dell’esercizio è tenuta a informare immediatamente le altre imprese interessate e a concordare con esse i provvedimenti necessari. Il trasporto regolare di viaggiatori deve essere garantito mediante deviazioni del traffico o altri mezzi di trasporto, eccetto in caso di forza maggiore.
 
-<sup>1bis</sup> La revoca di tracce già attribuite non dà diritto a risarcimento del danno se avviene a seguito della chiusura imprevedibile di una tratta e allo scopo di sfruttare al meglio la capacità esistente.[^216]
+<sup>1bis</sup> La revoca di tracce già attribuite non dà diritto a risarcimento del danno se avviene a seguito della chiusura imprevedibile di una tratta e allo scopo di sfruttare al meglio la capacità esistente.[^217]
 
 <sup>2</sup> Le ferrovie che servono esclusivamente o prevalentemente al trasporto di viaggiatori nel traffico locale o che, secondo la concessione, non sono tenute ad assicurare l’esercizio durante tutto l’anno, non devono organizzare alcun servizio sostitutivo. Lo stesso vale durante l’interruzione dell’esercizio per la revisione obbligatoria degli impianti.
 
-## Sezione 11: Servizi accessori[^217]
+## Sezione 11: Servizi accessori[^218]
 
-###### Art. 39[^218]
+###### Art. 39[^219]
 
 <sup>1</sup> L’impresa ferroviaria che esercita l’infrastruttura è autorizzata a istituire nelle aree delle stazioni servizi accessori a scopi commerciali, purché tali servizi corrispondano alle esigenze degli utenti della ferrovia.
 
@@ -1244,29 +1246,29 @@ L’UFT e gli incaricati disciplinano in una convenzione scritta contenuti e por
 
 <sup>3</sup> Ai servizi definiti accessori dalle imprese ferroviarie non si applicano le prescrizioni cantonali e comunali in materia di orari di apertura e di chiusura. Tali servizi soggiacciono tuttavia alle ulteriori prescrizioni di polizia commerciale, sanitaria ed economica e alle regolamentazioni del rapporto di lavoro dichiarate vincolanti dalle autorità competenti.
 
-<sup>4</sup> Le controversie tra i locatari di locali per servizi accessori e le imprese ferroviarie sottostanno alla giurisdizione civile.[^219]
+<sup>4</sup> Le controversie tra i locatari di locali per servizi accessori e le imprese ferroviarie sottostanno alla giurisdizione civile.[^220]
 
-## Sezione 12: Competenza dell’UFT in caso di controversie[^220]
+## Sezione 12: Competenza dell’UFT in caso di controversie[^221]
 
-###### Art. 40[^221] ...[^222]
+###### Art. 40[^222] ...[^223]
 
 <sup>1</sup>
 
-Sentiti gli interessati, l’UFT decide sulle controversie concernenti:[^223]
+Sentiti gli interessati, l’UFT decide sulle controversie concernenti:[^224]
 
-- a.[^224] esigenze della costruzione e dell’esercizio ferroviari (art. 18 e 18*m*);
-- b.[^225] i provvedimenti per garantire la sicurezza della costruzione e dell’esercizio delle ferrovie e per proteggere le persone e le cose (art. 19 cpv. 1, 21 cpv. 1, 24, 30, 31 cpv. 1 e 32*a*);
+- a.[^225] esigenze della costruzione e dell’esercizio ferroviari (art. 18 e 18*m*);
+- b.[^226] i provvedimenti per garantire la sicurezza della costruzione e dell’esercizio delle ferrovie e per proteggere le persone e le cose (art. 19 cpv. 1, 21 cpv. 1, 24, 30, 31 cpv. 1 e 32*a*);
 - c. il collocamento e l’esercizio di impianti elettrici e radioelettrici di segnalazione e di telecomunicazione (art. 22);
-- d.[^226] il rifiuto di prestarsi al raccordo o le pretese eccessive per prestarvisi e la ripartizione dei costi (art. 33–35*a*);
+- d.[^227] il rifiuto di prestarsi al raccordo o le pretese eccessive per prestarvisi e la ripartizione dei costi (art. 33–35*a*);
 - e. la necessità d’istituire servizi accessori e il loro orario d’apertura e di chiusura (art. 39).
 
-<sup>2</sup> L’UFT giudica anche le controversie relative all’applicazione delle disposizioni del presente capitolo concernenti le spese e la loro ripartizione nonché le indennità (art. 19 cpv. 2, 21 cpv. 2 e 25–35).[^227]
+<sup>2</sup> L’UFT giudica anche le controversie relative all’applicazione delle disposizioni del presente capitolo concernenti le spese e la loro ripartizione nonché le indennità (art. 19 cpv. 2, 21 cpv. 2 e 25–35).[^228]
 
-## Sezione 12a: Commissione del trasporto ferroviario[^228]
+## Sezione 12a: Commissione del trasporto ferroviario[^229]
 
-###### Art. 40a[^229] Organizzazione
+###### Art. 40a[^230] Organizzazione
 
-<sup>1</sup> La ComFerr è una commissione extraparlamentare secondo l’articolo 57*a* della legge del 21 marzo 1997[^230] sull’organizzazione del Governo e dell’Amministrazione. È indipendente e decide senza istruzioni del Consiglio federale o di autorità amministrative. È aggregata sul piano amministrativo al DATEC.
+<sup>1</sup> La ComFerr è una commissione extraparlamentare secondo l’articolo 57*a* della legge del 21 marzo 1997[^231] sull’organizzazione del Governo e dell’Amministrazione. È indipendente e decide senza istruzioni del Consiglio federale o di autorità amministrative. È aggregata sul piano amministrativo al DATEC.
 
 <sup>2</sup> La ComFerr è composta di almeno cinque e al massimo sette membri; il Consiglio federale nomina i membri e designa il presidente e il vicepresidente.
 
@@ -1274,15 +1276,15 @@ Sentiti gli interessati, l’UFT decide sulle controversie concernenti:[^223]
 
 <sup>4</sup> La ComFerr emana un regolamento sulla propria organizzazione e gestione (regolamento interno) e lo sottopone per approvazione al Consiglio federale.
 
-###### Art. 40a<sup>bis</sup>[^231] Segreteria
+###### Art. 40a<sup>bis</sup>[^232] Segreteria
 
 <sup>1</sup> La ComFerr dispone di una segreteria. Quest’ultima prepara i lavori della ComFerr e li coordina con quelli dell’UFT.
 
 <sup>2</sup> Il presidente della ComFerr è competente per la costituzione, la modifica e la risoluzione dei rapporti di lavoro del personale della segreteria.
 
-<sup>3</sup> Il rapporto d’impiego è retto dalla LPers[^232].
+<sup>3</sup> Il rapporto d’impiego è retto dalla LPers[^233].
 
-###### Art. 40a<sup>ter</sup>[^233] Compiti
+###### Art. 40a<sup>ter</sup>[^234] Compiti
 
 <sup>1</sup>
 
@@ -1291,7 +1293,7 @@ La ComFerr giudica le controversie concernenti:
 - a. la concessione dell’accesso alla rete;
 - b. le convenzioni sull’accesso alla rete;
 - c. il calcolo del prezzo di traccia;
-- d. l’accesso agli impianti di trasbordo per il traffico combinato e ai binari di raccordo cofinanziati dalla Confederazione;
+- d.[^235] l’accesso agli impianti di trasbordo per il traffico combinato cofinanziati dalla Confederazione e all’infrastruttura portuale per il trasporto di merci sul Reno;
 - e. l’adempimento di compiti sistemici;
 - f. il diritto di partecipazione secondo l’articolo 37*a*.
 
@@ -1311,31 +1313,31 @@ Sorveglia:
 
 <sup>5</sup> Si coordina con le autorità di regolamentazione di altri Stati. Può scambiare con queste le informazioni e i dati necessari.
 
-<sup>6</sup> La legge del 6 ottobre 1995[^234] sui cartelli non è applicabile all’accesso alla rete.
+<sup>6</sup> La legge del 6 ottobre 1995[^236] sui cartelli non è applicabile all’accesso alla rete.
 
-###### Art. 40a<sup>quater</sup>[^235] Fornitura di dati e obbligo di fornire informazioni
+###### Art. 40a<sup>quater</sup>[^237] Fornitura di dati e obbligo di fornire informazioni
 
 <sup>1</sup> Nell’ambito della vigilanza sul mercato la ComFerr è autorizzata a rilevare i dati necessari presso le imprese ferroviarie e a trattarli. Le imprese ferroviarie forniscono le informazioni necessarie per la statistica ufficiale dei trasporti e gli altri documenti di cui la ComFerr necessita per adempiere i suoi compiti.
 
 <sup>2</sup> I servizi della Confederazione e dei Cantoni sono tenuti a collaborare agli accertamenti della ComFerr e a fornirle i documenti necessari.
 
-###### Art. 40a<sup>quinquies</sup>[^236] Principi procedurali
+###### Art. 40a<sup>quinquies</sup>[^238] Principi procedurali
 
-<sup>1</sup> I procedimenti davanti alla ComFerr sono retti dalle disposizioni della legge federale del 20 dicembre 1968[^237] sulla procedura amministrativa (PA) e per analogia dagli articoli 23 e 39 della legge del 17 giugno 2005[^238] sul Tribunale amministrativo federale.
+<sup>1</sup> I procedimenti davanti alla ComFerr sono retti dalle disposizioni della legge federale del 20 dicembre 1968[^239] sulla procedura amministrativa (PA) e per analogia dagli articoli 23 e 39 della legge del 17 giugno 2005[^240] sul Tribunale amministrativo federale.
 
 <sup>2</sup> Al procedimento su azione si applicano per analogia le disposizioni della PA relative alla procedura di ricorso, in particolare gli articoli 52, 56, 57, 60 e 63–69.
 
-<sup>3</sup> Sono ammessi l’intervento accessorio, il cumulo di azioni, il litisconsorzio e la domanda riconvenzionale. In questi casi si applicano per analogia gli articoli 15, 24, 26 e 31 della legge del 4 dicembre 1947[^239] di procedura civile federale.
+<sup>3</sup> Sono ammessi l’intervento accessorio, il cumulo di azioni, il litisconsorzio e la domanda riconvenzionale. In questi casi si applicano per analogia gli articoli 15, 24, 26 e 31 della legge del 4 dicembre 1947[^241] di procedura civile federale.
 
 <sup>4</sup> Il presidente apre il procedimento d’ufficio o confermando per scritto il ricevimento del ricorso o dell’azione.
 
-###### Art. 40a<sup>sexies</sup>[^240] Sanzioni amministrative
+###### Art. 40a<sup>sexies</sup>[^242] Sanzioni amministrative
 
 <sup>1</sup> La ComFerr addossa all’impresa che contravviene al divieto di discriminazione nell’accesso alla rete un importo corrispondente alla cifra d’affari conseguita dall’impresa stessa o da terzi grazie alla discriminazione.
 
 <sup>2</sup> Addossa all’impresa che contravviene a una conciliazione, a una decisione della ComFerr o a una decisione di un’autorità di ricorso un importo sino a 100 000 franchi.
 
-###### Art. 40a<sup>septies</sup>[^241] Finanziamento
+###### Art. 40a<sup>septies</sup>[^243] Finanziamento
 
 <sup>1</sup> Per le sue decisioni la ComFerr riscuote emolumenti. Questi sono calcolati in funzione del tempo impiegato.
 
@@ -1343,7 +1345,7 @@ Sorveglia:
 
 <sup>3</sup> Il Consiglio federale stabilisce i contributi della Confederazione e la tariffa degli emolumenti e disciplina la riscossione degli stessi.
 
-###### Art. 40a<sup>octies</sup>[^242] Tutela giurisdizionale
+###### Art. 40a<sup>octies</sup>[^244] Tutela giurisdizionale
 
 <sup>1</sup> La tutela giurisdizionale è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
 
@@ -1351,7 +1353,7 @@ Sorveglia:
 
 <sup>3</sup> Nel suo ambito di competenza la ComFerr è legittimata a interporre ricorso contro le decisioni di altre autorità federali e del Tribunale amministrativo federale.
 
-## Sezione 13:[^243] Responsabilità[^244]
+## Sezione 13:[^245] Responsabilità[^246]
 
 ###### Art. 40b
 
@@ -1361,12 +1363,12 @@ Sorveglia:
 
 Il titolare dell’impresa ferroviaria risponde dei danni causati:
 
-- a.[^245] agli oggetti che si trovano sotto la custodia del viaggiatore, esclusivamente in virtù della legge del 20 marzo 2009[^246] sul trasporto di viaggiatori;
-- b.[^247] agli oggetti trasportati, esclusivamente in virtù del Codice delle obbligazioni[^248] e dei pertinenti accordi internazionali.
+- a.[^247] agli oggetti che si trovano sotto la custodia del viaggiatore, esclusivamente in virtù della legge del 20 marzo 2009[^248] sul trasporto di viaggiatori;
+- b.[^249] agli oggetti trasportati, esclusivamente in virtù del Codice delle obbligazioni[^250] e dei pertinenti accordi internazionali.
 
-<sup>3</sup> In quanto la responsabilità nei casi di cui al capoverso 2 non sia disciplinata dalla legge sul trasporto di viaggiatori o dalla legge del 25 settembre 2015[^249] sul trasporto di merci, si applicano esclusivamente le disposizioni del Codice delle obbligazioni relative ai contratti.[^250]
+<sup>3</sup> In quanto la responsabilità nei casi di cui al capoverso 2 non sia disciplinata dalla legge sul trasporto di viaggiatori o dalla legge del 25 settembre 2015[^251] sul trasporto di merci, si applicano esclusivamente le disposizioni del Codice delle obbligazioni relative ai contratti.[^252]
 
-###### Art. 40b<sup>bis</sup>[^251] Assicurazione di responsabilità civile
+###### Art. 40b<sup>bis</sup>[^253] Assicurazione di responsabilità civile
 
 Il titolare di un’impresa di trasporto ferroviario deve stipulare un’assicurazione di responsabilità civile per una somma di copertura di almeno 100 milioni di franchi.
 
@@ -1397,25 +1399,25 @@ Sono fatti di tale genere in particolare:
 
 ###### Art. 40f Applicazione del Codice delle obbligazioni
 
-Salvo disposizione contraria della presente legge, la responsabilità è retta dalle disposizioni del Codice delle obbligazioni[^252] sugli atti illeciti.
+Salvo disposizione contraria della presente legge, la responsabilità è retta dalle disposizioni del Codice delle obbligazioni[^254] sugli atti illeciti.
 
-# Capitolo 5:Prestazioni particolari a favore di amministrazioni pubbliche[^253]
+# Capitolo 5:Prestazioni particolari a favore di amministrazioni pubbliche[^255]
 
 ###### Art. 41 Norma fondamentale
 
 Salvo disposizioni contrarie della presente legge o convenzioni speciali fra le parti, le prestazioni particolari delle imprese ferroviarie a favore della Confederazione, dei Cantoni, dei Comuni e di altre corporazioni di diritto pubblico, come pure dei loro stabilimenti e servizi devono essere risarcite secondo i principi generalmente ammessi nel commercio.
 
-###### Art. 42 Difesa nazionale[^254]
+###### Art. 42 Difesa nazionale[^256]
 
 <sup>1</sup> Ove fosse ordinato dal Consiglio federale, gli impianti ferroviari, i veicoli e il loro parco devono essere costruiti, completati e tenuti pronti al servizio conformemente ai bisogni della difesa nazionale militare ed economica. È applicabile l’articolo 18.
 
-<sup>2</sup> La Confederazione assume le spese cagionate dalle misure richieste a tal fine.[^255]
+<sup>2</sup> La Confederazione assume le spese cagionate dalle misure richieste a tal fine.[^257]
 
 ###### Art. 43 Trasporti militari
 
 <sup>1</sup> Le imprese ferroviarie, nei limiti della loro capacità, devono eseguire per l’esercito e l’amministrazione militare i trasporti ordinati dai competenti organi militari. Sono riservate le eccezioni e le limitazioni decise dal Consiglio federale.
 
-<sup>2</sup> ...[^256]
+<sup>2</sup> ...[^258]
 
 <sup>3</sup> La Confederazione sopperisce alle spese cagionate da misure speciali di sicurezza che dovessero essere prese per eseguire trasporti militari.
 
@@ -1425,21 +1427,21 @@ Salvo disposizioni contrarie della presente legge o convenzioni speciali fra le 
 
 <sup>2</sup> La Confederazione è responsabile nei confronti delle imprese ferroviarie, secondo le norme del diritto civile, dei danni cagionati dalla costruzione, dalla presenza e dall’uso di opere e impianti militari sul fondo della ferrovia o nelle vicinanze di esso.
 
-###### Art. 45[^257]
+###### Art. 45[^259]
 
-###### Art. 46[^258]
+###### Art. 46[^260]
 
 ###### Art. 47 Igiene pubblica
 
 La legislazione federale concernente l’igiene degli uomini e degli animali, il traffico delle merci e la lotta contro i parassiti stabilisce le prestazioni delle imprese ferroviarie richieste dalla sua esecuzione. Per tali prestazioni, le imprese ferroviarie hanno diritto a un’equa indennità.
 
-###### Art. 48[^259] Controversie
+###### Art. 48[^261] Controversie
 
 <sup>1</sup> L’UFT decide sulle controversie relative alla presente sezione.
 
 <sup>2</sup> Le decisioni dell’UFT possono essere impugnate mediante ricorso secondo le disposizioni generali sull’amministrazione della giustizia federale.
 
-# Capitolo 5a:[^260] Ampliamento dell’infrastruttura
+# Capitolo 5a:[^262] Ampliamento dell’infrastruttura
 
 ###### Art. 48a Obiettivi
 
@@ -1496,13 +1498,13 @@ L’ampliamento dell’infrastruttura persegue i seguenti obiettivi:
 
 <sup>3</sup> Le convenzioni sono concluse dal DATEC. Gli adeguamenti di minore entità, in particolare di carattere organizzativo o tecnico, possono essere convenuti dall’UFT.
 
-# Capitolo 6:[^261] Finanziamento dell’infrastruttura[^262]
+# Capitolo 6:[^263] Finanziamento dell’infrastruttura[^264]
 
-## Sezione 1: In generale[^263]
+## Sezione 1: In generale[^265]
 
-###### Art. 49[^264] Principi
+###### Art. 49[^266] Principi
 
-<sup>1</sup> Fatto salvo l’articolo 9*b*, la Confederazione assume l’onere principale del finanziamento dell’infrastruttura.
+<sup>1</sup> Fatto salvo l’articolo 9*c*, la Confederazione assume l’onere principale del finanziamento dell’infrastruttura.[^267]
 
 <sup>2</sup> I Cantoni partecipano al finanziamento dell’infrastruttura.
 
@@ -1514,7 +1516,7 @@ Fatte salve le prestazioni di cui all’articolo 59, dalle prestazioni federali 
 - b. collegano località che non sono abitate tutto l’anno;
 - c. non servono per il trasporto di consistenti quantità di merci.
 
-###### Art. 50[^265] Condizioni
+###### Art. 50[^268] Condizioni
 
 <sup>1</sup>
 
@@ -1526,7 +1528,7 @@ Hanno diritto all’indennità le imprese:
 
 <sup>2</sup> La Confederazione può accordare agevolazioni alle imprese straniere con poche linee in Svizzera.
 
-###### Art. 51[^266] Convenzioni sulle prestazioni
+###### Art. 51[^269] Convenzioni sulle prestazioni
 
 <sup>1</sup> La Confederazione, rappresentata dall’UFT, e le imprese ferroviarie concludono convenzioni sulle prestazioni ogni quattro anni. In tali convenzioni sono anticipatamente convenuti l’offerta di prestazioni nonché le indennità e i mutui previsti nel settore dell’infrastruttura sulla scorta delle priorità in materia di politica dei trasporti della Confederazione e dei conti di previsione delle imprese.
 
@@ -1541,7 +1543,7 @@ Le indennità e i mutui servono in primo luogo a mantenere l’infrastruttura in
 - c. gli imperativi della politica di assetto del territorio e d’agglomerato;
 - d. gli imperativi della protezione dell’ambiente.
 
-###### Art. 51a[^267] Controversie relative alle convenzioni sulle prestazioni
+###### Art. 51a[^270] Controversie relative alle convenzioni sulle prestazioni
 
 <sup>1</sup> Se l’UFT e le imprese ferroviarie non riescono ad accordarsi su una convenzione sulle prestazioni o sulla sua applicazione, la decisione spetta al DATEC.
 
@@ -1554,19 +1556,19 @@ Le decisioni del DATEC possono essere impugnate mediante ricorso secondo le disp
 
 <sup>3</sup> I ricorsi interposti contro le decisioni del DATEC non hanno effetto sospensivo.
 
-###### Art. 51b[^268] Modalità di finanziamento dell’esercizio e del mantenimento della qualità
+###### Art. 51b[^271] Modalità di finanziamento dell’esercizio e del mantenimento della qualità
 
 <sup>1</sup> I costi pianificati e non coperti per l’esercizio e il mantenimento della qualità, compresi gli ammortamenti e i costi d’investimento non attivabili, sono finanziati mediante indennità.
 
-<sup>2</sup> Gli investimenti che superano i mezzi finanziari destinati all’ammortamento e le riserve di liquidità disponibili sono finanziati con mutui senza interessi e rimborsabili condizionalmente. Se i mezzi finanziari destinati all’ammortamento superano gli investimenti, i mutui in corso rimborsabili condizionalmente devono essere rimborsati al Fondo per l’infrastruttura ferroviaria conformemente alla legge del 21 giugno 2013[^269] sul Fondo per l’infrastruttura ferroviaria o compensati con le altre prestazioni di tale Fondo.
+<sup>2</sup> Gli investimenti che superano i mezzi finanziari destinati all’ammortamento e le riserve di liquidità disponibili sono finanziati con mutui senza interessi e rimborsabili condizionalmente. Se i mezzi finanziari destinati all’ammortamento superano gli investimenti, i mutui in corso rimborsabili condizionalmente devono essere rimborsati al Fondo per l’infrastruttura ferroviaria conformemente alla legge del 21 giugno 2013[^272] sul Fondo per l’infrastruttura ferroviaria o compensati con le altre prestazioni di tale Fondo.
 
 <sup>3</sup> I mutui rimborsabili condizionalmente della Confederazione possono essere convertiti in capitale proprio, fatte salve le decisioni necessarie a tal fine secondo il diritto della società anonima. La Confederazione può inoltre rinunciare al rimborso dei mutui se vi rinuncia pure il Cantone o a titolo di partecipazione alle misure di risanamento finanziario necessarie.
 
-###### Art. 52[^270] Gestione razionale
+###### Art. 52[^273] Gestione razionale
 
 <sup>1</sup> Le imprese ferroviarie aderiscono ad associazioni professionali e organizzazioni di categoria adatte a rafforzare la propria posizione sul mercato.
 
-<sup>2</sup> L’UFT può obbligare le imprese ferroviarie a svolgere congiuntamente importanti gare d’appalto.[^271]
+<sup>2</sup> L’UFT può obbligare le imprese ferroviarie a svolgere congiuntamente importanti gare d’appalto.[^274]
 
 <sup>3</sup>
 
@@ -1575,31 +1577,31 @@ Può disporre misure per raggiungere gli obiettivi o esigere il rimborso di pres
 - a. non fornisce come convenuto le prestazioni ordinate;
 - b. non raggiunge gli obiettivi fissati;
 - c. non rispetta le scadenze fissate; o
-- d. non è gestita in modo economicamente razionale.[^272]
+- d. non è gestita in modo economicamente razionale.[^275]
 
-###### Art. 53[^273]
+###### Art. 53[^276]
 
-###### Art. 54[^274]
+###### Art. 54[^277]
 
 ###### Art. 55
 
 Abrogato
 
-###### Art. 56[^275]
+###### Art. 56[^278]
 
-###### Art. 57[^276] Partecipazione dei Cantoni al finanziamento
+###### Art. 57[^279] Partecipazione dei Cantoni al finanziamento
 
 <sup>1</sup> I Cantoni versano un contributo di 500 milioni all’anno al Fondo per l’infrastruttura ferroviaria per finanziare i costi dell’infrastruttura.
 
-<sup>1bis</sup> Il contributo si basa sui prezzi del 2016. È adeguato annualmente all’evoluzione del prodotto interno lordo reale e segue l’indice nazionale dei prezzi al consumo.[^277] Il Dipartimento federale delle finanze disciplina i dettagli d’intesa con il DATEC.[^278]
+<sup>1bis</sup> Il contributo si basa sui prezzi del 2016. È adeguato annualmente all’evoluzione del prodotto interno lordo reale e segue l’indice nazionale dei prezzi al consumo.[^280] Il Dipartimento federale delle finanze disciplina i dettagli d’intesa con il DATEC.[^281]
 
-<sup>2</sup> La partecipazione di ogni Cantone è determinata dalle prestazioni di traffico regionale ordinate alle imprese ferroviarie (viaggiatori–chilometri e treni–chilometri) secondo la chiave di ripartizione intercantonale[^279].
+<sup>2</sup> La partecipazione di ogni Cantone è determinata dalle prestazioni di traffico regionale ordinate alle imprese ferroviarie (viaggiatori–chilometri e treni–chilometri) secondo la chiave di ripartizione intercantonale[^282].
 
 <sup>3</sup> Il Consiglio federale disciplina i particolari per via d’ordinanza, dopo aver consultato i Cantoni.
 
-## Sezione 2: Finanziamento dell’ampliamento dell’infrastruttura[^280]
+## Sezione 2: Finanziamento dell’ampliamento dell’infrastruttura[^283]
 
-###### Art. 58[^281] Crediti d’impegno
+###### Art. 58[^284] Crediti d’impegno
 
 <sup>1</sup> L’Assemblea federale stanzia mediante decreto federale i crediti d’impegno necessari per le fasi di ampliamento secondo l’articolo 48*c*.
 
@@ -1607,13 +1609,13 @@ Abrogato
 
 <sup>3</sup> Il Consiglio federale stabilisce le misure da realizzare secondo il capoverso 2.
 
-###### Art. 58a[^282] Modalità di finanziamento dell’ampliamento
+###### Art. 58a[^285] Modalità di finanziamento dell’ampliamento
 
 <sup>1</sup> La Confederazione, mediante il Fondo per l’infrastruttura ferroviaria, mette a disposizione le risorse stanziate per il finanziamento delle misure sotto forma di mutui senza interessi, rimborsabili condizionalmente, e di contributi a fondo perso.
 
 <sup>2</sup> I dettagli sono disciplinati nelle convenzioni di attuazione di cui all’articolo 48*f*.
 
-###### Art. 58b[^283] Finanziamento di misure supplementari o alternative da parte di terzi
+###### Art. 58b[^286] Finanziamento di misure supplementari o alternative da parte di terzi
 
 <sup>1</sup> I Cantoni e altri terzi possono finanziare misure supplementari o alternative se queste possono essere integrate nel programma di sviluppo strategico.
 
@@ -1628,34 +1630,34 @@ Essi assumono:
 
 <sup>4</sup> La Confederazione conclude con i terzi e le imprese ferroviarie convenzioni concernenti le misure. In tali convenzioni sono stabiliti in dettaglio le prestazioni, i costi e le scadenze, la concessione dei mezzi finanziari e l’organizzazione.
 
-###### Art. 58c[^284] Prefinanziamento
+###### Art. 58c[^287] Prefinanziamento
 
 Le imprese ferroviarie possono concludere con i Cantoni interessati e con terzi convenzioni sul prefinanziamento delle misure la cui realizzazione o pianificazione è stata decisa dall’Assemblea federale. Tali convenzioni sottostanno all’approvazione dell’UFT.
 
-###### Art. 58d[^285] Disposizioni di esecuzione
+###### Art. 58d[^288] Disposizioni di esecuzione
 
 Il DATEC emana le disposizioni di esecuzione relative alla supervisione delle prestazioni, dei costi, delle finanze e delle scadenze concernenti le misure approvate.
 
-###### Art. 58e[^286] Rapporto
+###### Art. 58e[^289] Rapporto
 
 Il Consiglio federale riferisce annualmente all’Assemblea federale in merito al finanziamento dell’ampliamento dell’infrastruttura, segnatamente:
 
 - a. sullo stato e sul seguito dei lavori;
 - b. sulle spese in base ai crediti d’impegno stanziati.
 
-# Capitolo 7: Aiuto in caso di gravi danni causati dalle forze della natura[^287]
+# Capitolo 7: Aiuto in caso di gravi danni causati dalle forze della natura[^290]
 
-###### Art. 59[^288] Danni causati dalle forze della natura
+###### Art. 59[^291] Danni causati dalle forze della natura
 
 La Confederazione può concedere alle imprese ferroviarie che hanno subìto gravi danni causati dalle forze della natura aiuti finanziari per il ripristino o la sostituzione di impianti danneggiati o distrutti e per i lavori di sgombero.
 
-###### Art. 60 e 61[^289]
+###### Art. 60 e 61[^292]
 
-###### Art. 61a[^290]
+###### Art. 61a[^293]
 
-# Capitolo 8:[^291] Separazione dei trasporti e dell’infrastruttura
+# Capitolo 8:[^294] Separazione dei trasporti e dell’infrastruttura
 
-###### Art. 62[^292] Estensione dell’infrastruttura
+###### Art. 62[^295] Estensione dell’infrastruttura
 
 <sup>1</sup>
 
@@ -1664,9 +1666,9 @@ L’infrastruttura comprende tutte le costruzioni, tutti gli impianti e tutte le
 - a. la via di corsa;
 - b. gli impianti di alimentazione elettrica, segnatamente le sottostazioni e i raddrizzatori;
 - c. gli impianti di sicurezza;
-- d.[^293] gli impianti per il pubblico;
+- d.[^296] gli impianti per il pubblico;
 - e. le stazioni di smistamento e gli impianti per ricevere e formare i treni;
-- f. gli impianti di carico pubblici, consistenti in binari e aree di carico, in cui le merci possono essere trasbordate autonomamente e indipendentemente (impianti di carico e scarico);
+- f.[^297] gli impianti di carico pubblici, consistenti in binari e aree di carico (impianti di carico e scarico);
 - g. i locomotori di smistamento nelle stazioni di smistamento;
 - h. gli edifici di servizio e i locali necessari per la manutenzione e l’esercizio dell’infrastruttura secondo le lettere a–g.
 
@@ -1707,43 +1709,43 @@ Rientrano nell’infrastruttura anche l’esercizio e la manutenzione delle cost
 
 L’infrastruttura ai sensi dell’articolo 62 capoversi 1 e 2 è esente dalle imposte cantonali e comunali sui beni immobili.
 
-# Capitolo 9: Contabilità[^294]
+# Capitolo 9: Contabilità[^298]
 
-###### Art. 66[^295] Principi
+###### Art. 66[^299] Principi
 
-<sup>1</sup> La contabilità delle imprese ferroviarie è retta dalla sezione 7 della legge del 20 marzo 2009[^296] sul trasporto di viaggiatori, fatte salve le disposizioni della presente legge.
+<sup>1</sup> La contabilità delle imprese ferroviarie è retta dalla sezione 7 della legge del 20 marzo 2009[^300] sul trasporto di viaggiatori, fatte salve le disposizioni della presente legge.
 
 <sup>2</sup> Nel bilancio e nel conto investimenti, l’impresa ferroviaria deve separare il settore dell’infrastruttura dagli altri settori.
 
 <sup>3</sup> Nel conto economico l’impresa ferroviaria tiene un conto settoriale per l’infrastruttura.
 
-###### Art. 67[^297] Impiego dell’utile e rimunerazione del capitale proprio
+###### Art. 67[^301] Impiego dell’utile e rimunerazione del capitale proprio
 
-Non sono ammesse le ripartizioni dell’utile e la rimunerazione del capitale proprio a carico del conto settoriale dell’infrastruttura. L’utile è attribuito completamente a una riserva speciale del settore dell’infrastruttura destinata alla copertura di futuri disavanzi o a spese straordinarie.[^298]
+Non sono ammesse le ripartizioni dell’utile e la rimunerazione del capitale proprio a carico del conto settoriale dell’infrastruttura. L’utile è attribuito completamente a una riserva speciale del settore dell’infrastruttura destinata alla copertura di futuri disavanzi o a spese straordinarie.[^302]
 
-###### Art. 68 e 69[^299]
+###### Art. 68 e 69[^303]
 
-###### Art. 70 a 72[^300]
+###### Art. 70 a 72[^304]
 
-###### Art. 73[^301]
+###### Art. 73[^305]
 
-###### Art. 74[^302]
+###### Art. 74[^306]
 
-# Capitolo 10: Diritto di compera degli enti pubblici[^303]
+# Capitolo 10: Diritto di compera degli enti pubblici[^307]
 
-###### Art. 75[^304] Diritto di compera nell’interesse del Paese
+###### Art. 75[^308] Diritto di compera nell’interesse del Paese
 
 <sup>1</sup> Se l’interesse del Paese lo esige, la Confederazione può acquistare al valore contabile l’infrastruttura oggetto di una concessione di qualsiasi impresa ferroviaria. I mutui che la Confederazione avesse concesso all’impresa sono computati nel prezzo d’acquisto.
 
 <sup>2</sup> Il diritto di compera di cui al capoverso 1 spetta anche ai Cantoni e ai Comuni cui la concessione conferisce tale facoltà. Se Cantoni o Comuni hanno acquistato un’infrastruttura ferroviaria, la Confederazione può esigere che la stessa le sia ceduta alle condizioni stabilite nella presente legge.
 
-###### Art. 76 a 78[^305]
+###### Art. 76 a 78[^309]
 
-###### Art. 79[^306] Contestazioni
+###### Art. 79[^310] Contestazioni
 
 In caso di contestazione sulla determinazione del prezzo d’acquisto decide l’autorità di sorveglianza.
 
-# Capitolo 11:[^307] Attività rilevanti per la sicurezza nel settore ferroviario
+# Capitolo 11:[^311] Attività rilevanti per la sicurezza nel settore ferroviario
 
 ###### Art. 80 Esame di capacità
 
@@ -1755,9 +1757,9 @@ Il Consiglio federale può prescrivere che:
 - b. le persone che intendono seguire una formazione per svolgere un’attività secondo la lettera a necessitano di una tessera d’allievo rilasciata dall’UFT;
 - c. le persone che svolgono un’attività secondo la lettera a o che intendono seguire una formazione a tal fine devono soddisfare determinati requisiti personali e tecnici; il Consiglio federale può prevedere anche esami psicologici e medici volti ad accertare i requisiti personali.
 
-<sup>2</sup> Per persone che svolgono un’attività rilevante per la sicurezza, l’UFT può convenire con le competenti autorità dei Paesi confinanti la validità delle abilitazioni su tratte in prossimità della frontiera.[^308]
+<sup>2</sup> Per persone che svolgono un’attività rilevante per la sicurezza, l’UFT può convenire con le competenti autorità dei Paesi confinanti la validità delle abilitazioni su tratte in prossimità della frontiera.[^312]
 
-###### Art. 80a[^309] Accertamento dell’idoneità
+###### Art. 80a[^313] Accertamento dell’idoneità
 
 <sup>1</sup> Se sussistono dubbi sull’idoneità di una persona che svolge un’attività rilevante per la sicurezza nel settore ferroviario, la persona interessata è sottoposta a un esame d’idoneità, segnatamente se vi è una comunicazione di un medico attestante l’incapacità della persona di svolgere in modo sicuro un’attività rilevante per la sicurezza a causa di una malattia fisica o psichica, di un’infermità oppure di una dipendenza.
 
@@ -1788,7 +1790,7 @@ Chi sotto l’influsso di alcol, stupefacenti o medicamenti o per altri motivi n
 
 <sup>2</sup> Le licenze ritirate devono essere trasmesse immediatamente all’autorità che le ha rilasciate; questa decide immediatamente sulla revoca. Fino a tale decisione, il ritiro della licenza ha l’effetto di una revoca.
 
-###### Art. 83a[^310] Comunicazioni alle autorità estere
+###### Art. 83a[^314] Comunicazioni alle autorità estere
 
 <sup>1</sup>
 
@@ -1823,9 +1825,9 @@ Il Consiglio federale:
 
 <sup>2</sup> Il Consiglio federale definisce le attività rilevanti per la sicurezza nel settore ferroviario.
 
-# Capitolo 12: Disposizioni penali e misure amministrative[^311]
+# Capitolo 12: Disposizioni penali e misure amministrative[^315]
 
-###### Art. 86[^312] Contravvenzioni
+###### Art. 86[^316] Contravvenzioni
 
 <sup>1</sup> Chiunque, intenzionalmente, entra senza permesso nelle aree connesse con l’esercizio ferroviario, vi circola senza permesso con un veicolo o le pregiudica in altro modo è punito con la multa.
 
@@ -1833,23 +1835,23 @@ Il Consiglio federale:
 
 <sup>3</sup> Il Consiglio federale può dichiarare punibili le violazioni delle disposizioni d’applicazione o delle prescrizioni sull’uso.
 
-###### Art. 86a[^313] Infrazioni contro prescrizioni inerenti alla costruzione e all’esercizio
+###### Art. 86a[^317] Infrazioni contro prescrizioni inerenti alla costruzione e all’esercizio
 
 <sup>1</sup>
 
-È punito con una pena detentiva fino a tre anni o con una pena pecuniaria chiunque, intenzionalmente:[^314]
+È punito con una pena detentiva fino a tre anni o con una pena pecuniaria chiunque, intenzionalmente:[^318]
 
 - a. esegue o fa eseguire un progetto di costruzione senza l’approvazione dei piani necessaria secondo l’articolo 18 o senza osservare le condizioni, gli oneri o le prescrizioni risultanti dalla procedura di approvazione dei piani;
-- b.[^315] mette o fa mettere in servizio un impianto o un veicolo senza disporre dell’autorizzazione d’esercizio necessaria secondo l’articolo 18*w*, 23*c* o 23*d* o senza osservare le condizioni, gli oneri o le prescrizioni dell’autorizzazione d’esercizio;
+- b.[^319] mette o fa mettere in servizio un impianto o un veicolo senza disporre dell’autorizzazione d’esercizio necessaria secondo l’articolo 18*w*, 23*c* o 23*d* o senza osservare le condizioni, gli oneri o le prescrizioni dell’autorizzazione d’esercizio;
 - c. contravviene a una concessione rilasciata in virtù della presente legge;
-- d.[^316] esercita o fa esercitare un impianto senza disporre della concessione d’infrastruttura o dell’autorizzazione di sicurezza necessarie secondo l’articolo 5 o senza osservare gli obblighi, le condizioni, gli oneri o le prescrizioni che ne derivano;
-- e.[^317] esercita o fa esercitare un veicolo senza disporre dell’autorizzazione di accesso alla rete o del certificato di sicurezza necessari secondo l’articolo 8*c* o senza osservare gli obblighi, le condizioni, gli oneri o le prescrizioni che ne derivano;
+- d.[^320] esercita o fa esercitare un impianto senza disporre della concessione d’infrastruttura o dell’autorizzazione di sicurezza necessarie secondo l’articolo 5 o senza osservare gli obblighi, le condizioni, gli oneri o le prescrizioni che ne derivano;
+- e.[^321] esercita o fa esercitare un veicolo senza disporre dell’autorizzazione di accesso alla rete o del certificato di sicurezza necessari secondo l’articolo 8*c* o senza osservare gli obblighi, le condizioni, gli oneri o le prescrizioni che ne derivano;
 - f. registra, conserva, utilizza o comunica segnali video violando l’articolo 16.
-- g.[^318] ...
+- g.[^322] ...
 
-<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 aliquote giornaliere.[^319]
+<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 aliquote giornaliere.[^323]
 
-###### Art. 87[^320] Svolgimento di un’attività rilevante per la sicurezza in uno stato non idoneo a prestare servizio
+###### Art. 87[^324] Svolgimento di un’attività rilevante per la sicurezza in uno stato non idoneo a prestare servizio
 
 <sup>1</sup> Chiunque in stato di ebrietà svolge un’attività rilevante per la sicurezza nel settore ferroviario è punito con la multa. È punito con una pena detentiva fino a tre anni o con una pena pecuniaria se si riscontra un’alcolemia qualificata.
 
@@ -1857,13 +1859,13 @@ Il Consiglio federale:
 
 <sup>3</sup> Il superiore che intenzionalmente induce a un reato ai sensi dei capoversi 1 o 2 o non lo impedisce secondo le sue possibilità sottostà alla stessa comminatoria di pena.
 
-###### Art. 87a[^321] Elusione di misure per accertare l’inidoneità a prestare servizio
+###### Art. 87a[^325] Elusione di misure per accertare l’inidoneità a prestare servizio
 
 <sup>1</sup> Chiunque svolge un’attività rilevante per la sicurezza nel settore ferroviario e intenzionalmente si oppone o si sottrae a una prova del sangue, a un’analisi alcolemica dell’alito o a un altro esame preliminare disciplinato dal Consiglio federale, misure queste formalmente ordinate o su cui bisognava contare, oppure si oppone o si sottrae a un altro esame medico oppure vanifica lo scopo di queste misure, è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
 
 <sup>2</sup> Il superiore che intenzionalmente induce a un reato ai sensi del capoverso 1 o non lo impedisce secondo le sue possibilità sottostà alla stessa comminatoria di pena.
 
-###### Art. 87b[^322] Svolgimento di un’attività rilevante per la sicurezza senza abilitazione
+###### Art. 87b[^326] Svolgimento di un’attività rilevante per la sicurezza senza abilitazione
 
 <sup>1</sup> Chiunque intenzionalmente svolge un’attività rilevante per la sicurezza nel settore ferroviario sebbene i documenti di abilitazione siano stati rifiutati o revocati oppure il riconoscimento di tali documenti sia stato revocato, è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
 
@@ -1871,17 +1873,17 @@ Il Consiglio federale:
 
 <sup>3</sup> Il superiore che intenzionalmente induce a un reato ai sensi del capoverso 1 o non lo impedisce secondo le sue possibilità sottostà alla stessa comminatoria di pena.
 
-###### Art. 88[^323] Perseguimento d’ufficio
+###### Art. 88[^327] Perseguimento d’ufficio
 
-I reati previsti dal Codice penale[^324] sono perseguiti d’ufficio se sono commessi contro gli impiegati delle imprese ferroviarie titolari di una concessione secondo l’articolo 5 durante il loro servizio.
+I reati previsti dal Codice penale[^328] sono perseguiti d’ufficio se sono commessi contro gli impiegati delle imprese ferroviarie titolari di una concessione secondo l’articolo 5 durante il loro servizio.
 
-###### Art. 88a[^325] Competenza
+###### Art. 88a[^329] Competenza
 
 <sup>1</sup> Il perseguimento e il giudizio delle infrazioni alle disposizioni del presente capitolo competono ai Cantoni.
 
-<sup>2</sup> ...[^326]
+<sup>2</sup> ...[^330]
 
-###### Art. 89[^327] Misure amministrative
+###### Art. 89[^331] Misure amministrative
 
 <sup>1</sup>
 
@@ -1892,47 +1894,47 @@ L’UFT può ritirare provvisoriamente o definitivamente autorizzazioni, permess
 
 <sup>2</sup> L’UFT ritira autorizzazioni, permessi e licenze qualora le condizioni legali per il rilascio non siano più adempiute.
 
-<sup>3</sup> Su richiesta dell’UFT, gli impiegati, gli incaricati o i membri degli organi di un’impresa ferroviaria titolare di una concessione secondo l’articolo 5 della presente legge o di una concessione o autorizzazione secondo gli articoli 6–8 della legge del 20 marzo 2009[^328] sul trasporto di viaggiatori che nell’esercizio delle loro funzioni hanno ripetutamente dato adito a reclami fondati devono essere destituiti da tali funzioni.
+<sup>3</sup> Su richiesta dell’UFT, gli impiegati, gli incaricati o i membri degli organi di un’impresa ferroviaria titolare di una concessione secondo l’articolo 5 della presente legge o di una concessione o autorizzazione secondo gli articoli 6–8 della legge del 20 marzo 2009[^332] sul trasporto di viaggiatori che nell’esercizio delle loro funzioni hanno ripetutamente dato adito a reclami fondati devono essere destituiti da tali funzioni.
 
 <sup>4</sup> Le misure di cui ai capoversi 1–3 possono essere prese indipendentemente dall’avvio e dall’esito di un procedimento penale.
 
-###### Art. 89a[^329] Obbligo di notifica
+###### Art. 89a[^333] Obbligo di notifica
 
 Le autorità di polizia e penali notificano all’autorità competente tutte le infrazioni passibili di misure secondo l’articolo 89.
 
-###### Art. 89b[^330] Decisioni della ComFerr[^331]
+###### Art. 89b[^334] Decisioni della ComFerr[^335]
 
 <sup>1</sup> Chiunque, intenzionalmente, contravviene a una conciliazione, a una decisione della ComFerr passata in giudicato o a una decisione di un’autorità di ricorso, è punito con la multa fino a 100 000 franchi.
 
 <sup>2</sup> Chiunque, intenzionalmente, contravviene a una decisione della ComFerr concernente l’obbligo di fornire informazioni (art. 40*a*<sup>bis</sup> cpv. 4), è punito con la multa fino a 20 000 franchi.
 
-<sup>3</sup> La ComFerr persegue e giudica le infrazioni di cui al presente articolo. Si applica la legge federale del 22 marzo 1974[^332] sul diritto penale amministrativo.
+<sup>3</sup> La ComFerr persegue e giudica le infrazioni di cui al presente articolo. Si applica la legge federale del 22 marzo 1974[^336] sul diritto penale amministrativo.
 
-###### Art. 90[^333]
+###### Art. 90[^337]
 
-# Capitolo 13: Disposizioni finali[^334]
+# Capitolo 13: Disposizioni finali[^338]
 
-###### Art. 91 Validità delle vecchie concessioni[^335]
+###### Art. 91 Validità delle vecchie concessioni[^339]
 
 <sup>1</sup> Le disposizioni della concessione contrarie alla presente legge sono abrogate; inoltre, sono abrogate quelle concernenti il sistema di trazione, il numero dei binari e dei treni da far circolare giornalmente, la velocità dei treni, il trasporto dei bagagli a mano e la riduzione o l’aumento delle tasse secondo l’utile netto.
 
 <sup>2</sup> Le disposizioni della concessione concernenti il riscatto rimangono in vigore fino alla scadenza di questa.
 
-<sup>3</sup> Se non stabiliscono altrimenti, le concessioni rilasciate prima del 1999 sono valide fino alla loro scadenza sia come concessioni per la costruzione e l’esercizio dell’infrastruttura sia come concessioni per il trasporto regolare di viaggiatori ai sensi dell’articolo 6 della legge del 20 marzo 2009[^336] sul trasporto di viaggiatori.[^337]
+<sup>3</sup> Se non stabiliscono altrimenti, le concessioni rilasciate prima del 1999 sono valide fino alla loro scadenza sia come concessioni per la costruzione e l’esercizio dell’infrastruttura sia come concessioni per il trasporto regolare di viaggiatori ai sensi dell’articolo 6 della legge del 20 marzo 2009[^340] sul trasporto di viaggiatori.[^341]
 
-<sup>4</sup> Per le concessioni dell’infrastruttura rilasciate prima dell’entrata in vigore della presente disposizione, l’interesse pubblico secondo l’articolo 6 capoverso 1 lettera a della presente legge è presunto se per l’infrastruttura sono versati contributi d’indennità.[^338]
+<sup>4</sup> Per le concessioni dell’infrastruttura rilasciate prima dell’entrata in vigore della presente disposizione, l’interesse pubblico secondo l’articolo 6 capoverso 1 lettera a della presente legge è presunto se per l’infrastruttura sono versati contributi d’indennità.[^342]
 
-###### Art. 92[^339]
+###### Art. 92[^343]
 
 ###### Art. 93 Liquidazione forzata e concordato dopo la revoca della concessione
 
-<sup>1</sup> Se la concessione è revocata in virtù dell’articolo 8 della presente legge, la liquidazione forzata dell’impresa ferroviaria è disciplinata dalla legge federale dell’11 aprile 1889[^340] sull’esecuzione e sul fallimento. I beni costituiti in pegno conformemente all’articolo 9 della legge federale del 25 settembre 1917[^341] concernente la costituzione di pegni sulle imprese di strade ferrate e di navigazione e la liquidazione forzata di queste imprese sono invece realizzati e ripartiti secondo detta legge. Per il rimanente è applicabile il suo articolo 15.[^342]
+<sup>1</sup> Se la concessione è revocata in virtù dell’articolo 8 della presente legge, la liquidazione forzata dell’impresa ferroviaria è disciplinata dalla legge federale dell’11 aprile 1889[^344] sull’esecuzione e sul fallimento. I beni costituiti in pegno conformemente all’articolo 9 della legge federale del 25 settembre 1917[^345] concernente la costituzione di pegni sulle imprese di strade ferrate e di navigazione e la liquidazione forzata di queste imprese sono invece realizzati e ripartiti secondo detta legge. Per il rimanente è applicabile il suo articolo 15.[^346]
 
 <sup>2</sup> Lo stesso vale per il concordato. È applicabile l’articolo 52 numeri 1 e 3 a 7 della legge federale del 25 settembre 1917 concernente la costituzione di pegni sulle imprese di strade ferrate e di navigazione e la liquidazione forzata di queste imprese.
 
-###### Art. 94[^343]
+###### Art. 94[^347]
 
-###### Art. 95[^344] Applicazione della legislazione sulle ferrovie ad altre imprese
+###### Art. 95[^348] Applicazione della legislazione sulle ferrovie ad altre imprese
 
 Se appare opportuno per ottenere basi giuridiche unitarie per diversi tipi di imprese di trasporto, il Consiglio federale è autorizzato a estendere l’applicazione delle disposizioni della presente e di altre leggi sulle ferrovie ai servizi di trasporto esercitati a complemento o in luogo della ferrovia dalla ferrovia stessa o da altre imprese.
 
@@ -1942,77 +1944,77 @@ Se appare opportuno per ottenere basi giuridiche unitarie per diversi tipi di im
 
 Tutte le disposizioni contrarie alla presente legge sono abrogate, segnatamente:
 
-- 1. la legge federale del 23 dicembre 1872[^345] su la costruzione e l’esercizio delle strade ferrate sul territorio della Confederazione Svizzera;
-- 2. la legge federale del 28 giugno 1889[^346] sulle casse di soccorso delle società di ferrovie e di piroscafi;
-- 3. la legge federale del 28 giugno 1895[^347] sul diritto di voto degli azionisti delle società ferroviarie e sulla partecipazione dello Stato all’amministrazione di queste;
-- 4. la legge federale del 27 marzo 1896[^348] sulla contabilità delle strade ferrate;
-- 5. la legge federale del 21 dicembre 1899[^349] concernente la costruzione e l’esercizio delle ferrovie secondarie svizzere, riservato l’articolo 92 della presente legge;
-- 6. la legge federale del 18 giugno 1914[^350] sulle tasse da pagarsi per le concessioni di imprese di trasporto;
-- 7. l’articolo 111 lettere *c* a *e* della legge federale del 16 dicembre 1943[^351] sulla organizzazione giudiziaria;
-- 8. gli articoli 9 e 11 ultimo periodo della legge federale del 18 febbraio 1878[^352] su la polizia delle strade ferrate;
-- 9. l’articolo 17 capoverso 1 della legge del 29 marzo 1950[^353] sulle imprese filoviarie;
-- 10. il decreto federale del 23 dicembre 1904[^354] che autorizza il Consiglio federale a consentire modificazioni del sistema d’esercizio delle strade ferrate;
-- 11. il decreto federale del 14 dicembre 1921[^355] concernente il calcolo del prodotto netto delle ferrovie private, riservato l’articolo 92 della presente legge;
-- 12. il decreto federale del 21 giugno 1907[^356] che applica la legislazione federale in materia di espropriazione per causa di utilità pubblica alle imprese di navigazione concedute.
+- 1. la legge federale del 23 dicembre 1872[^349] su la costruzione e l’esercizio delle strade ferrate sul territorio della Confederazione Svizzera;
+- 2. la legge federale del 28 giugno 1889[^350] sulle casse di soccorso delle società di ferrovie e di piroscafi;
+- 3. la legge federale del 28 giugno 1895[^351] sul diritto di voto degli azionisti delle società ferroviarie e sulla partecipazione dello Stato all’amministrazione di queste;
+- 4. la legge federale del 27 marzo 1896[^352] sulla contabilità delle strade ferrate;
+- 5. la legge federale del 21 dicembre 1899[^353] concernente la costruzione e l’esercizio delle ferrovie secondarie svizzere, riservato l’articolo 92 della presente legge;
+- 6. la legge federale del 18 giugno 1914[^354] sulle tasse da pagarsi per le concessioni di imprese di trasporto;
+- 7. l’articolo 111 lettere *c* a *e* della legge federale del 16 dicembre 1943[^355] sulla organizzazione giudiziaria;
+- 8. gli articoli 9 e 11 ultimo periodo della legge federale del 18 febbraio 1878[^356] su la polizia delle strade ferrate;
+- 9. l’articolo 17 capoverso 1 della legge del 29 marzo 1950[^357] sulle imprese filoviarie;
+- 10. il decreto federale del 23 dicembre 1904[^358] che autorizza il Consiglio federale a consentire modificazioni del sistema d’esercizio delle strade ferrate;
+- 11. il decreto federale del 14 dicembre 1921[^359] concernente il calcolo del prodotto netto delle ferrovie private, riservato l’articolo 92 della presente legge;
+- 12. il decreto federale del 21 giugno 1907[^360] che applica la legislazione federale in materia di espropriazione per causa di utilità pubblica alle imprese di navigazione concedute.
 
 <sup>2</sup>
 
 Riservati i diritti e i crediti che ne derivano alla Confederazione, ai Cantoni, ai Comuni e ai privati, sono abrogati:
 
-- 13. la legge federale del 2 ottobre 1919[^357] concernente il soccorso finanziario da accordarsi alle imprese private di strade ferrate e di navigazione a vapore allo scopo di promuoverne l’elettrificazione;
-- 14. la legge federale del 6 aprile 1939[^358] concernente il soccorso a favore delle imprese private ferroviarie e di navigazione;
-- 15. a legge federale del 21 dicembre 1949[^359] che completa quella concernente il soccorso a favore delle imprese private ferroviarie e di navigazione;
-- 16. il decreto federale del 18 giugno 1907[^360] che accorda al Cantone dei Grigioni una sovvenzione di cinque milioni di franchi per la costruzione di linee ferroviarie da Bevers a Schuls e da Ilanz a Disentis;
-- 17. il decreto federale del 18 dicembre 1918[^361] concernente il soccorso finanziario alle imprese di trasporto in condizioni critiche;
-- 18. il decreto federale del 22 ottobre 1937[^362] concernente il soccorso per mantenere in esercizio le imprese ferroviarie e di navigazione private minacciate dalla crisi.
+- 13. la legge federale del 2 ottobre 1919[^361] concernente il soccorso finanziario da accordarsi alle imprese private di strade ferrate e di navigazione a vapore allo scopo di promuoverne l’elettrificazione;
+- 14. la legge federale del 6 aprile 1939[^362] concernente il soccorso a favore delle imprese private ferroviarie e di navigazione;
+- 15. a legge federale del 21 dicembre 1949[^363] che completa quella concernente il soccorso a favore delle imprese private ferroviarie e di navigazione;
+- 16. il decreto federale del 18 giugno 1907[^364] che accorda al Cantone dei Grigioni una sovvenzione di cinque milioni di franchi per la costruzione di linee ferroviarie da Bevers a Schuls e da Ilanz a Disentis;
+- 17. il decreto federale del 18 dicembre 1918[^365] concernente il soccorso finanziario alle imprese di trasporto in condizioni critiche;
+- 18. il decreto federale del 22 ottobre 1937[^366] concernente il soccorso per mantenere in esercizio le imprese ferroviarie e di navigazione private minacciate dalla crisi.
 
-<sup>3</sup> ...[^363]
+<sup>3</sup> ...[^367]
 
-###### Art. 96a[^364] Disposizione transitoria della modifica del 17 marzo 2017
+###### Art. 96a[^368] Disposizione transitoria della modifica del 17 marzo 2017
 
 Fino alla fine del 2018 il contributo dei Cantoni al Fondo per l’infrastruttura ferroviaria ammonta a 500 milioni di franchi all’anno.
 
-###### Art. 96b[^365] Disposizione transitoria della modifica del 29 settembre 2023
+###### Art. 96b[^369] Disposizione transitoria della modifica del 29 settembre 2023
 
 I certificati di sicurezza di altri Stati che si applicano anche in Svizzera restano validi fino alla loro scadenza, ma al massimo per cinque anni dopo l’entrata in vigore della modifica del 29 settembre 2023.
 
 ###### Art. 97 Entrata in vigore ed esecuzione
 
-<sup>1</sup> Il Consiglio federale stabilisce la data dell’entrata in vigore della presente legge ed emana le disposizioni d’esecuzione. Ove la presente legge attribuisca compiti ai Cantoni, essi emaneranno le necessarie disposizioni di esecuzione.[^366]
+<sup>1</sup> Il Consiglio federale stabilisce la data dell’entrata in vigore della presente legge ed emana le disposizioni d’esecuzione. Ove la presente legge attribuisca compiti ai Cantoni, essi emaneranno le necessarie disposizioni di esecuzione.[^370]
 
-<sup>2</sup> L’UFT può emanare disposizioni d’esecuzione tecniche e d’esercizio dell’ordinanza d’esecuzione del Consiglio federale.[^367]
+<sup>2</sup> L’UFT può emanare disposizioni d’esecuzione tecniche e d’esercizio dell’ordinanza d’esecuzione del Consiglio federale.[^371]
 
-Data dell’entrata in vigore: 1° luglio 1958[^368]
+Data dell’entrata in vigore: 1° luglio 1958[^372]
 
-# Disposizioni finali della modifica del 24 marzo 1995[^369]
+# Disposizioni finali della modifica del 24 marzo 1995[^373]
 
-# Disposizioni finali della modifica del 20 marzo 1998[^370]
+# Disposizioni finali della modifica del 20 marzo 1998[^374]
 
-# Disposizioni finali della modifica del 18 giugno 1999[^371]
+# Disposizioni finali della modifica del 18 giugno 1999[^375]
 
-<sup>1</sup> Il decreto federale del 21 giugno 1991[^372] concernente la procedura d’approvazione dei piani per i grandi progetti ferroviari è abrogato.
+<sup>1</sup> Il decreto federale del 21 giugno 1991[^376] concernente la procedura d’approvazione dei piani per i grandi progetti ferroviari è abrogato.
 
 <sup>2</sup> Le domande pendenti al momento dell’entrata in vigore della presente legge sono giudicate secondo il nuovo diritto.
 
 <sup>3</sup> Ai ricorsi pendenti si applica il diritto procedurale previgente.
 
-# Disposizione transitoria della modifica del 20 marzo 2009[^373]
+# Disposizione transitoria della modifica del 20 marzo 2009[^377]
 
-L’infrastruttura ferroviaria delle FFS già esistente all’entrata in vigore del numero 13 della legge federale del 20 marzo 2009[^374] sulla Riforma delle ferrovie 2 è considerata concessionaria sino al 31 dicembre 2020. Le modifiche e i rinnovi sono retti dalle disposizioni della presente legge.
+L’infrastruttura ferroviaria delle FFS già esistente all’entrata in vigore del numero 13 della legge federale del 20 marzo 2009[^378] sulla Riforma delle ferrovie 2 è considerata concessionaria sino al 31 dicembre 2020. Le modifiche e i rinnovi sono retti dalle disposizioni della presente legge.
 
-# Disposizione transitoria della modifica del 16 marzo 2012[^375]
+# Disposizione transitoria della modifica del 16 marzo 2012[^379]
 
 Il Consiglio federale stabilisce fino a quando la prova che un sottosistema secondo l’articolo 23*c* soddisfa i requisiti essenziali può essere fornita in altro modo che non mediante un attestato di conformità rilasciato da un organismo di valutazione della conformità.
 
-# Disposizioni transitorie della modifica del 28 settembre 2018[^376]
+# Disposizioni transitorie della modifica del 28 settembre 2018[^380]
 
 <sup>1</sup> Il Consiglio federale determina il momento in cui il Servizio di assegnazione delle tracce acquisisce la personalità giuridica. Specifica i diritti, gli obblighi e i valori trasferiti al Servizio di assegnazione delle tracce e approva il relativo inventario. Stabilisce il momento in cui il trasferimento ha efficacia e approva il bilancio di apertura.
 
-<sup>2</sup> Il Servizio di assegnazione delle tracce può concordare con il servizio precedentemente competente per l’assegnazione delle tracce l’assunzione del patrimonio di quest’ultimo. Il trasferimento del patrimonio e le necessarie iscrizioni nei registri sono esenti da imposte e da emolumenti; le disposizioni della legge del 3 ottobre 2003[^377] sulla fusione sono applicabili nella misura in cui riguardano il trasferimento del patrimonio.
+<sup>2</sup> Il Servizio di assegnazione delle tracce può concordare con il servizio precedentemente competente per l’assegnazione delle tracce l’assunzione del patrimonio di quest’ultimo. Il trasferimento del patrimonio e le necessarie iscrizioni nei registri sono esenti da imposte e da emolumenti; le disposizioni della legge del 3 ottobre 2003[^381] sulla fusione sono applicabili nella misura in cui riguardano il trasferimento del patrimonio.
 
 <sup>3</sup> L’AFF può concedere al Servizio di assegnazione delle tracce mutui secondo l’articolo 9*r* capoverso 2 per la sua costituzione.
 
-<sup>4</sup> Le persone il cui rapporto di lavoro è trasferito secondo l’articolo 333 del Codice delle obbligazioni[^378] dal servizio precedentemente competente per l’assegnazione delle tracce al Servizio di assegnazione delle tracce ottengono un contratto di lavoro di diritto pubblico. Non possono far valere alcun diritto al mantenimento della funzione e della classificazione organizzativa. Non può essere loro imposto un periodo di prova.
+<sup>4</sup> Le persone il cui rapporto di lavoro è trasferito secondo l’articolo 333 del Codice delle obbligazioni[^382] dal servizio precedentemente competente per l’assegnazione delle tracce al Servizio di assegnazione delle tracce ottengono un contratto di lavoro di diritto pubblico. Non possono far valere alcun diritto al mantenimento della funzione e della classificazione organizzativa. Non può essere loro imposto un periodo di prova.
 
 <sup>5</sup> Il Servizio di assegnazione delle tracce è considerato il datore di lavoro competente per i beneficiari di rendite:
 
@@ -2027,381 +2029,385 @@ Il Consiglio federale stabilisce fino a quando la prova che un sottosistema seco
 
 Allegato
 
-[^1]: Introdotta dal n. I della LF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
+[^1]: Introdotta dalla cifra I della LF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
 [^2]: RS 101
-[^3]: Nuovo testo giusta il n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^3]: Nuovo testo giusta la cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
 [^4]: BBl 1956 I 213 ediz. ted.; FF 1956 I 205 ediz. franc.
-[^5]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^6]: Nuovo testo giusta il n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^7]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^8]: Nuovo testo giusta il n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^9]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^5]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^6]: Nuovo testo giusta la cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^7]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^8]: Nuovo testo giusta la cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^9]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 [^10]: Giusta la LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457), in tutta la legge i titoli marginali sono trasformati in rubriche centrali. I numeri e le lettere non sono ripresi.
 [^11]: RS 711
-[^12]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^13]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^14]: Introdotto dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^15]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
-[^16]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^17]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^18]: Nuovo testo giusta il n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^19]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^20]: Nuovo testo giusta il n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^12]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^13]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^14]: Introdotto dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^15]: Nuovo testo giusta la cifra I della LF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
+[^16]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^17]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^18]: Nuovo testo giusta la cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^19]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^20]: Nuovo testo giusta la cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 [^21]: RS 172.056.1
-[^22]: Introdotto dall’all. 7 n. II 5 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
-[^23]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^22]: Introdotto dall’all. 7 cifra II n. 5 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
+[^23]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
 [^24]: RS 745.1
-[^25]: Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^26]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^27]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^28]: Nuovo testo giusta il n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^29]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^30]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^31]: Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619, 2013 1603; FF 2011 823). Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^32]: Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619; FF 2011 823). Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^33]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183, 2007 2457). Nuovo testo giusta il n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^34]: Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^35]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^36]: Abrogato dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), con effetto dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^25]: Introdotto dalla cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^26]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^27]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^28]: Nuovo testo giusta la cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^29]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^30]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^31]: Introdotto dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619, 2013 1603; FF 2011 823). Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^32]: Introdotto dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619; FF 2011 823). Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^33]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183, 2007 2457). Nuovo testo giusta la cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^34]: Introdotto dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^35]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^36]: Abrogato dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), con effetto dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
 [^37]: RS 745.1
-[^38]: Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^39]: Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619, 2013 1603; FF 2011 823). Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^40]: Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619; FF 2011 823). Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^41]: Abrogato dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, con effetto dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^42]: Introdotto dal n. I della LF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
-[^43]: Nuovo testo giusta il n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
-[^44]: Abrogati dall’all. n. II 3 della L del 25 set. 2015 sul trasporto di merci, con effetto dal 1° gen. 2017 (RU 2016 1845; FF 2014 3253).
-[^45]: Nuovo testo giusta il n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
-[^46]: Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
-[^47]: Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
-[^48]: Introdotto dall’all. n. II 3 della L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° gen. 2017 (RU 2016 1845; FF 2014 3253).
-[^49]: Per. introdotto dal n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^50]: Originario art. 9b. Introdotto dal n. I della LF del 20 mar. 1998 (RU 1998 2835; FF 1997 I 809). Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^51]: Introdotto dal n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020, gli art. 9e, 9f, 91– 9q, 9u e 9w entrano in vigore il 1° gen. 2021 (RU 2020 1889; FF 2016 7711). Vedi anche le disp trans. di detta mod. alla fine del presente testo.
-[^52]: [RU 1996 508, 1997 2465 all. n. 3, 2006 2197 all. n. 11, 2007 5635 art. 25 n. 1, 2011 5659 all. n. 1 6515 art. 26 n. 1, 2012 3655 n. I 2, 2015 773, 2017 7563 all. n. II 1, 2019 4101 art. 1. RU 2020 641 all. 7 n. I]. Vedi ora la LF del 21 giu. 2019 sugli appalti pubblici (RS 172.056.1).
-[^53]: RS 152.3
-[^54]: RS 220
-[^55]: RS 172.220.1
+[^38]: Introdotto dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^39]: Introdotto dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619, 2013 1603; FF 2011 823). Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^40]: Introdotto dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619; FF 2011 823). Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^41]: Abrogato dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, con effetto dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^42]: Introdotto dalla cifra I della LF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
+[^43]: Nuovo testo giusta la cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
+[^44]: Abrogati dall’all. cifra II n. 3 della L del 25 set. 2015 sul trasporto di merci, con effetto dal 1° gen. 2017 (RU 2016 1845; FF 2014 3253).
+[^45]: Nuovo testo giusta la cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
+[^46]: Introdotto dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
+[^47]: Introdotto dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° dic. 2012 (RU 2012 5619; FF 2011 823).
+[^48]: Introdotto dall’all. cifra II n. 3 della L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° gen. 2017 (RU 2016 1845; FF 2014 3253).
+[^49]: Per. introdotto dalla cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^50]: Originario art. 9b. Introdotto dalla cifra I della LF del 20 mar. 1998 (RU 1998 2835; FF 1997 I 809). Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^51]: Introdotto dall’all. cifra II n. 3 della LF del 21 mar. 2025 sul trasporto di merci per ferrovia, per idrovia e con impianti a fune, in vigore dal 1° gen. 2026 (RU 2025 749; FF 2024 300).
+[^52]: Introdotto dalla cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020, gli art. 9e, 9f, 91– 9q, 9u e 9w entrano in vigore il 1° gen. 2021 (RU 2020 1889; FF 2016 7711). Vedi anche le disp trans. di detta mod. alla fine del presente testo.
+[^53]: [RU 1996 508, 1997 2465 all. n. 3, 2006 2197 all. n. 11, 2007 5635 art. 25 n. 1, 2011 5659 all. n. 1 6515 art. 26 n. 1, 2012 3655 cifra I n. 2, 2015 773, 2017 7563 all. cifra II n. 1, 2019 4101 art. 1. RU 2020 641 all. 7 cifra I]. Vedi ora la LF del 21 giu. 2019 sugli appalti pubblici (RS 172.056.1).
+[^54]: RS 152.3
+[^55]: RS 220
 [^56]: RS 172.220.1
 [^57]: RS 172.220.1
-[^58]: RS 172.010
-[^59]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^60]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^61]: Nuovo testo giusta il n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^62]: Abrogato dall’all. n. 75 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^63]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^64]: Abrogato dal n. I della LF del 18 giu. 1993, con effetto dal 1° gen. 1994 (RU 1993 3199; FF 1993 I 609).
-[^65]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^66]: RS 152.3
-[^67]: Introdotto dall’all. della LF del 1° ott. 2010 (RU 2011 1119; FF 2009 4263). Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^68]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^69]: Introdotto dall’all. della LF del 1° ott. 2010 (RU 2011 1119 4573; FF 2009 4263). Nuovo testo giusta l’all. n. 2 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^70]: RS 172.010
-[^71]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^72]: Introdotto dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^73]: Introdotto dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^74]: RS 748.0
-[^75]: Introdotto dall’all. della LF del 1° ott. 2010 (RU 2011 1119 4573; FF 2009 4263). Nuovo testo giusta l’all. n. 2 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^76]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^77]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^78]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^79]: RS 172.021
-[^80]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^81]: Introdotto dall’all. della LF del 1° ott. 2010 (RU 2011 1119 4573; FF 2009 4263). Nuovo testo giusta l’all. n. 2 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^82]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^83]: Per. introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^84]: Introdotto dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^85]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183, 2007 2457). Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^86]: RS 235.1
-[^87]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^88]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^89]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^90]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
-[^91]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^92]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^93]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^94]: Introdotto dal n. I 1 della LF del 19 dic. 2008 (modifiche del diritto dei trasporti) (RU 2009 5973; FF 2007 3997). Nuovo testo giusta il n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^95]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^96]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^97]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^98]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^99]: Introdotto dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^100]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183, 2007 2457). Nuovo testo giusta il n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^101]: Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619, 2013 1603; FF 2011 823). Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^102]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^103]: Nuovo testo giusta il n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^104]: Introdotto dal n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^105]: Nuovo testo giusta l’all. n. 2 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^106]: RS 700
-[^107]: Introdotto dal n. I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^108]: RS 172.021
-[^109]: RS 711
-[^110]: Introdotto dal n. I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta il n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^111]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^112]: Introdotto dal n. I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta il n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^113]: Rettifica della Commissione di redazione dell’AF: invece di «impresa di costruzioni» leggasi «impresa ferroviaria».
-[^114]: RS 711
-[^115]: Introdotto dal n. I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta il n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^116]: Abrogato dall’all. n. 13 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^117]: Introdotto dal n. I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Abrogato dall’all. n. 13 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^118]: Introdotto dal n. I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta il n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^119]: RS 172.021
-[^120]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^121]: RS 711
-[^122]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^123]: Introdotto dal n. I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta il n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^124]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^125]: RS 172.010
-[^126]: Introdotto dal n. I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta il n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^127]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^128]: Abrogato dall’all. n. 75 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^129]: Introdotto dal n. I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta il n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^130]: Introdotto dal n. I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta il n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^131]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^132]: RS 711
-[^133]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^134]: Abrogato dall’all. n. 13 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^135]: Introdotto dal n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^136]: Introdotto dal n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^137]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^138]: Originario art. 18b. Introdotto dal n. I della LF dell’8 ott. 1982, in vigore dal 1° gen. 1985 (RU 1984 1429 1435; FF 1981 I 313).
-[^139]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^140]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^141]: Originario art. 18c. Introdotto dal n. I della LF dell’8 ott. 1982, in vigore dal 1° gen. 1985 (RU 1984 1429; FF 1981 I 313).
-[^142]: Nuovo testo giusta il n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^143]: RS 711
-[^144]: Introdotto dal n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^145]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^146]: Originario art. 18e. Introdotto dal n. I della LF dell’8 ott. 1982, in vigore dal 1° gen. 1985 (RU 1984 1429; FF 1981 I 313).
-[^147]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^148]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^149]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^150]: Originario art. 18f. Introdotto dal n. I della LF dell’8 ott. 1982, in vigore dal 1° gen. 1985 (RU 1984 1429; FF 1981 I 313).
-[^151]: RS 711
-[^152]: Originario art. 18g. Introdotto dal n. I della LF dell’8 ott. 1982, in vigore dal 1° gen. 1985 (RU 1984 1429; FF 1981 I 313).
-[^153]: Per. abrogato dall’all. n. 75 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^154]: Originario art. 18h. Introdotto dal n. I della LF dell’8 ott. 1982, in vigore dal 1° gen. 1985 (RU 1984 1429; FF 1981 I 313).
-[^155]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^156]: Introdotto dal n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^157]: Abrogata dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^158]: RS 711
-[^159]: Nuovo testo del per. giusta l’all. n. 13 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^160]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^161]: Introdotto dal n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^162]: Abrogata dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^163]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^164]: Introdotto dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^165]: Introdotto dal n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^166]: Introdotto dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^167]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^168]: Introdotto dal n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^169]: Nuovo testo della frase giusta l’art. 55 n. 2 della LF del 4 ott. 1991 sulle foreste, in vigore dal 1° gen. 1993 (RU 1992 2521; FF 1988 III 137).
-[^170]: Per. introdotto dall’art. 55 n. 2 della LF 4 ott. 1991 sulle foreste, in vigore dal 1° gen. 1993 (RU 1992 2521; FF 1988 III 137).
+[^58]: RS 172.220.1
+[^59]: RS 172.010
+[^60]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^61]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^62]: Nuovo testo giusta la cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^63]: Abrogato dall’all. n. 75 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^64]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^65]: Abrogato dalla cifra I della LF del 18 giu. 1993, con effetto dal 1° gen. 1994 (RU 1993 3199; FF 1993 I 609).
+[^66]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^67]: RS 152.3
+[^68]: Introdotto dall’all. della LF del 1° ott. 2010 (RU 2011 1119; FF 2009 4263). Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^69]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^70]: Introdotto dall’all. della LF del 1° ott. 2010 (RU 2011 1119 4573; FF 2009 4263). Nuovo testo giusta l’all. n. 2 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^71]: RS 172.010
+[^72]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^73]: Introdotto dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^74]: Introdotto dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^75]: RS 748.0
+[^76]: Introdotto dall’all. della LF del 1° ott. 2010 (RU 2011 1119 4573; FF 2009 4263). Nuovo testo giusta l’all. n. 2 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^77]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^78]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^79]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^80]: RS 172.021
+[^81]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^82]: Introdotto dall’all. della LF del 1° ott. 2010 (RU 2011 1119 4573; FF 2009 4263). Nuovo testo giusta l’all. n. 2 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^83]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^84]: Per. introdotto dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^85]: Introdotto dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^86]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183, 2007 2457). Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^87]: RS 235.1
+[^88]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^89]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^90]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^91]: Nuovo testo giusta la cifra I della LF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
+[^92]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^93]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^94]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^95]: Introdotto dalla cifra I n. 1 della LF del 19 dic. 2008 (modifiche del diritto dei trasporti) (RU 2009 5973; FF 2007 3997). Nuovo testo giusta la cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^96]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^97]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^98]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^99]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^100]: Introdotto dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^101]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183, 2007 2457). Nuovo testo giusta la cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^102]: Introdotto dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619, 2013 1603; FF 2011 823). Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^103]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^104]: Nuovo testo giusta la cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^105]: Introdotto dalla cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^106]: Nuovo testo giusta l’all. n. 2 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^107]: RS 700
+[^108]: Introdotto dalla cifra I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^109]: RS 172.021
+[^110]: RS 711
+[^111]: Introdotto dalla cifra I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta la cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^112]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^113]: Introdotto dalla cifra I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta la cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^114]: Rettifica della Commissione di redazione dell’AF: invece di «impresa di costruzioni» leggasi «impresa ferroviaria».
+[^115]: RS 711
+[^116]: Introdotto dalla cifra I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta la cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^117]: Abrogato dall’all. n. 13 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^118]: Introdotto dalla cifra I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Abrogato dall’all. n. 13 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^119]: Introdotto dalla cifra I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta la cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^120]: RS 172.021
+[^121]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^122]: RS 711
+[^123]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^124]: Introdotto dalla cifra I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta la cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^125]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^126]: RS 172.010
+[^127]: Introdotto dalla cifra I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta la cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^128]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^129]: Abrogato dall’all. n. 75 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^130]: Introdotto dalla cifra I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta la cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^131]: Introdotto dalla cifra I della LF dell’8 ott. 1982 (RU 1984 1429; FF 1981 I 313). Nuovo testo giusta la cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^132]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^133]: RS 711
+[^134]: Nuovo testo giusta l’all. n. 13 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^135]: Abrogato dall’all. n. 13 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^136]: Introdotto dalla cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^137]: Introdotto dalla cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^138]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^139]: Originario art. 18b. Introdotto dalla cifra I della LF dell’8 ott. 1982, in vigore dal 1° gen. 1985 (RU 1984 1429 1435; FF 1981 I 313).
+[^140]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^141]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^142]: Originario art. 18c. Introdotto dalla cifra I della LF dell’8 ott. 1982, in vigore dal 1° gen. 1985 (RU 1984 1429; FF 1981 I 313).
+[^143]: Nuovo testo giusta la cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^144]: RS 711
+[^145]: Introdotto dalla cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^146]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^147]: Originario art. 18e. Introdotto dalla cifra I della LF dell’8 ott. 1982, in vigore dal 1° gen. 1985 (RU 1984 1429; FF 1981 I 313).
+[^148]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^149]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^150]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^151]: Originario art. 18f. Introdotto dalla cifra I della LF dell’8 ott. 1982, in vigore dal 1° gen. 1985 (RU 1984 1429; FF 1981 I 313).
+[^152]: RS 711
+[^153]: Originario art. 18g. Introdotto dalla cifra I della LF dell’8 ott. 1982, in vigore dal 1° gen. 1985 (RU 1984 1429; FF 1981 I 313).
+[^154]: Per. abrogato dall’all. n. 75 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^155]: Originario art. 18h. Introdotto dalla cifra I della LF dell’8 ott. 1982, in vigore dal 1° gen. 1985 (RU 1984 1429; FF 1981 I 313).
+[^156]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^157]: Introdotto dalla cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^158]: Abrogata dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^159]: RS 711
+[^160]: Nuovo testo del per. giusta l’all. n. 13 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^161]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^162]: Introdotto dalla cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^163]: Abrogata dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^164]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^165]: Introdotto dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^166]: Introdotto dalla cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^167]: Introdotto dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^168]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^169]: Introdotto dalla cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^170]: Nuovo testo della frase giusta l’art. 55 n. 2 della LF del 4 ott. 1991 sulle foreste, in vigore dal 1° gen. 1993 (RU 1992 2521; FF 1988 III 137).
 [^171]: Per. introdotto dall’art. 55 n. 2 della LF 4 ott. 1991 sulle foreste, in vigore dal 1° gen. 1993 (RU 1992 2521; FF 1988 III 137).
-[^172]: Nuovo testo del per. giusta il n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^173]: Nuovo testo giusta l’all. n. 2 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^174]: Introdotta dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^175]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^176]: Introdotto dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^177]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^178]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^179]: Introdotto dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^180]: Introdotto dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^181]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^182]: Abrogato dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), con effetto dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^183]: Introdotta dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^184]: Nuovo testo giusta il n. I 28 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^185]: RS 930.11
-[^186]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^187]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^188]: Introdotto dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^189]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^190]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^191]: Nuovo testo del per. giusta il n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^192]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^193]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^194]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^195]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^196]: Introdotta dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^197]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^172]: Per. introdotto dall’art. 55 n. 2 della LF 4 ott. 1991 sulle foreste, in vigore dal 1° gen. 1993 (RU 1992 2521; FF 1988 III 137).
+[^173]: Nuovo testo del per. giusta la cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^174]: Nuovo testo giusta l’all. n. 2 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^175]: Introdotta dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^176]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^177]: Introdotto dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^178]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^179]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^180]: Introdotto dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^181]: Introdotto dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^182]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^183]: Abrogato dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), con effetto dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^184]: Introdotta dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^185]: Nuovo testo giusta la cifra I n. 28 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^186]: RS 930.11
+[^187]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^188]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^189]: Introdotto dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^190]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^191]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^192]: Nuovo testo del per. giusta la cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^193]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^194]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^195]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^196]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^197]: Introdotta dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
 [^198]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^199]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^200]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^201]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^202]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^203]: Introdotto dal n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^204]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^205]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^206]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^207]: RS 152.3
-[^208]: RS 742.140
-[^209]: RS 172.056.1
-[^210]: RS 235.1
-[^211]: Nuovo testo giusta l’all. 1 n. II 61 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^212]: Introdotto dal n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
-[^213]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^214]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
-[^215]: Abrogata dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^216]: Introdotto dall’all. n. II 3 della L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
-[^217]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^218]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^219]: Introdotto dall’all. n. 2 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^220]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183 2007 2457). Nuovo testo giusta il n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^221]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
-[^222]: Abrogata dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, con effetto dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^223]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^224]: Nuovo testo giusta il n. I 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
-[^225]: Nuovo testo giusta il n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^226]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^227]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^228]: Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619; FF 2011 823). Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^229]: Introdotto dal n. I della LF del 20 mar. 1998 (RU 1998 2835; FF 1997 I 809). Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^230]: RS 172.010
-[^231]: Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619; FF 2011 823). Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^232]: RS 172.220.1
-[^233]: Introdotto dall’all. n. II 3 della L del 25 set. 2015 sul trasporto di merc (RU 2016 1845; FF 2014 3253). Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020, il cpv. 1 lett. f in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
-[^234]: RS 251
-[^235]: Introdotto dall’all. n. II 3 della L del 25 set. 2015 sul trasporto di merci (RU 2016 1845; FF 2014 3253). Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^236]: Introdotto dall’all. n. II 3 della L del 25 set. 2015 sul trasporto di merci (RU 2016 1845; FF 2014 3253). Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^237]: RS 172.021
-[^238]: RS 173.32
-[^239]: RS 273
-[^240]: Introdotto dall’all. n. II 3 della L del 25 set. 2015 sul trasporto di merci (RU 2016 1845; FF 2014 3253). Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^241]: Introdotto dal n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^242]: Introdotto dal n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^243]: Introdotta dal n. I 1 della LF del 19 dic. 2008 (modifiche del diritto dei trasporti), in vigore dal 1° gen. 2010 (RU 2009 5973; FF 2007 3997).
-[^244]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183 2007 2457).
-[^245]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^246]: RS 745.1
-[^247]: Nuovo testo giusta l’all. n. II 3 della L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
-[^248]: RS 220
-[^249]: RS 742.41
-[^250]: Nuovo testo giusta l’all. n. II 3 della L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
-[^251]: Introdotto dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^252]: RS 220
-[^253]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^254]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^255]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^256]: Abrogato dall’art. 53 n. 4 della LF del 4 ott. 1985 sul trasporto pubblico, con effetto dal 1° gen. 1987 (RU 1986 1974; FF 1983 II 159).
-[^257]: Abrogato dal n. I della LF del 20 mar. 1998, con effetto dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
-[^258]: Abrogato dall’all. n. 15 della L del 18 mar. 2005 sulle dogane, con effetto dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^259]: Nuovo testo giusta l’all. n. 75 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^260]: Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^261]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° gen. 1996 (RU 1995 3680; FF 1994 I 441).
-[^262]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^263]: Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^264]: Nuovo testo giusta il n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^265]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^266]: Nuovo testo giusta il n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^267]: Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^268]: Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^269]: RS 742.140
-[^270]: Nuovo testo giusta il n. I 3 della LF del 19 giu. 2015 sul pacchetto di consolidamento e di verifica dei compiti 2014, in vigore dal 1° gen. 2016 (RU 2015 4747; FF 2013 727, 2014 7247).
-[^271]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^272]: Nuovo testo giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^273]: Abrogato dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^274]: Abrogato dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, con effetto dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^275]: Abrogato dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, con effetto dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^276]: Nuovo testo giusta il n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^277]: Nuovo testo per. per giusta il n. I 6 della LF del 19 mar. 2021 concernente agevolazioni amministrative e misure di sgravio del bilancio della Confederazione, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
-[^278]: Introdotto dal n. I 6 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-[^279]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 58 cpv. 1 LParl; RS 171.10).
-[^280]: Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^281]: Nuovo testo giusta il n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^282]: Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^283]: Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^284]: Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^285]: Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^286]: Introdotto dal n. II 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
-[^287]: Originario avanti l’art. 56. Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^288]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^289]: Abrogati dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^290]: Originario art. 60a. Introdotto dall’all. n. 16 della LF del 5 ott. 1990 sui sussidi (RU 1991 857; FF 1987 I 297). Abrogato dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^291]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^292]: Nuovo testo giusta l’all. n. II 3 della L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
-[^293]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^294]: Originario avanti l’art. 63. Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^295]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^296]: RS 745.1
-[^297]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^298]: Nuovo testo del per. giusta il n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^299]: Abrogati dal n. I della LF del 24 mar. 1995, con effetto dal 1° gen. 1996 (RU 1995 3680; FF 1994 I 441).
-[^300]: Abrogati dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^301]: Abrogato dal n. I della LF del 24 mar. 1995, con effetto dal 1° gen. 1996 (RU 1995 3680; FF 1994 I 441).
-[^302]: Abrogato dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^303]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^304]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^305]: Abrogati dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^306]: Nuovo testo giusta l’all. n. 15 all’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore dal 1° gen. 1994 (RU 1993 901).
-[^307]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^308]: Introdotto dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^309]: Introdotto dal n. I 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
-[^310]: Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^311]: Originario avanti l’art. 88. Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^312]: Nuovo testo giusta l’all. n. 2 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^313]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^314]: Nuovo testo giusta il n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^315]: Nuovo testo giusta l’all. n. 2 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^316]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^317]: Nuovo testo giusta il n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^318]: Introdotta dall’all. della LF del 1° ott. 2010 (RU 2011 1119; FF 2009 4263). Abrogata dall’all. n. 2 della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^319]: Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^320]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^321]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^322]: Introdotto dall’all. n. 5 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^323]: Nuovo testo giusta l’all. n. 5 d LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^324]: RS 311.0
-[^325]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^326]: Abrogato dall’all. n. 2 della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
-[^327]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^328]: RS 745.1
-[^329]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^330]: Introdotto dal n. I 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
-[^331]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° lug. 2020. Di detta modifica è tenuto conto in tutto il presente testo.
-[^332]: RS 313.0
-[^333]: Abrogato dal n. I della LF del 20 mar. 1998, con effetto dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
-[^334]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^335]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^336]: RS 745.1
-[^337]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^338]: Introdotto dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^339]: Abrogato dal n. I della LF del 20 mar. 1998, con effetto dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
-[^340]: RS 281.1
-[^341]: RS 742.211
-[^342]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^343]: Abrogato dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^344]: Nuovo testo giusta il n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^345]: [CS 7 3; RU 1949 I 571 art. 55 lett. b]
-[^346]: [CS 8 576]
-[^347]: [CS 7 217]
-[^348]: [CS 7 220]
-[^349]: [CS 7 117; RU 1949 563 art. 55 lett. c, 1997 2465 all. n. 17, 1998 2835 n. II 1]
-[^350]: [CS 7 923]
-[^351]: [CS 3 499]
-[^352]: [CS 3 422; RU 1958 347 art. 96 cpv. 1 n. 8 cpv. 3, 1986 1974 art. 53 n. 5, 2010 1881 all. 1 n. II 23. RU 2011 3961 art. 11 cpv. 1]
-[^353]: RS 744.21
-[^354]: [CS 7 30]
-[^355]: [CS 7 234; RU 1958 347 art. 96 al. 1 n. 11. RU 2003 210 n. I 13]
-[^356]: [CS 7 393]
-[^357]: [CS 7 241]
-[^358]: [CS 7 247; RU 1950 I 359 art. 1 e 2]
-[^359]: [RU 1950 I 359]
-[^360]: [CS 7 240]
-[^361]: [CS 7 244]
-[^362]: [CS 7 245]
-[^363]: Le mod. possono esse consultate alla RU 1958 347.
-[^364]: Introdotto dal n. I 6 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-[^365]: Introdotto dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^366]: Per. introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° gen. 1996 (RU 1995 3680; FF 1994 I 441).
-[^367]: Introdotto dal n. I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
-[^368]: DCF del 24 giu. 1958
-[^369]: RU 1995 3680; FF 1994 I 441. Abrogate dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^370]: RU 1998 2835; FF 1997 I 809. Abrogate dal n. II 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
-[^371]: RU 1999 3071; FF 1998 2029
-[^372]: [RU 1991 1319]
-[^373]: RU 2009 5597; FF 2005 2183, 2007 2457
-[^374]: RU 2009 5597
-[^375]: RU 2012 5619; FF 2011 823
-[^376]: RU 2020 1889; FF 2016 7711
-[^377]: RS 221.301
-[^378]: RS 220
+[^199]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^200]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^201]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^202]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^203]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^204]: Introdotto dalla cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^205]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^206]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^207]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^208]: RS 152.3
+[^209]: RS 742.140
+[^210]: RS 172.056.1
+[^211]: RS 235.1
+[^212]: Nuovo testo giusta l’all. 1 cifra II n. 61 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^213]: Introdotto dalla cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
+[^214]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^215]: Nuovo testo giusta la cifra I della LF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
+[^216]: Abrogata dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^217]: Introdotto dall’all. cifra II n. 3 della L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+[^218]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^219]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^220]: Introdotto dall’all. n. 2 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^221]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2 (RU 2009 5597; FF 2005 2183 2007 2457). Nuovo testo giusta la cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^222]: Nuovo testo giusta la cifra I della LF del 20 mar. 1998, in vigore dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
+[^223]: Abrogata dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, con effetto dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^224]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^225]: Nuovo testo giusta la cifra I n. 9 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^226]: Nuovo testo giusta la cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^227]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^228]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^229]: Introdotto dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619; FF 2011 823). Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^230]: Introdotto dalla cifra I della LF del 20 mar. 1998 (RU 1998 2835; FF 1997 I 809). Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^231]: RS 172.010
+[^232]: Introdotto dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2 (RU 2012 5619; FF 2011 823). Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^233]: RS 172.220.1
+[^234]: Introdotto dall’all. cifra II n. 3 della L del 25 set. 2015 sul trasporto di merc (RU 2016 1845; FF 2014 3253). Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020, il cpv. 1 lett. f in vigore dal 1° gen. 2021 (RU 2020 1889; FF 2016 7711).
+[^235]: Nuovo testo giusta l’all. cifra II n. 3 della LF del 21 mar. 2025 sul trasporto di merci per ferrovia, per idrovia e con impianti a fune, in vigore dal 1° gen. 2026 (RU 2025 749; FF 2024 300).
+[^236]: RS 251
+[^237]: Introdotto dall’all. cifra II n. 3 della L del 25 set. 2015 sul trasporto di merci (RU 2016 1845; FF 2014 3253). Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^238]: Introdotto dall’all. cifra II n. 3 della L del 25 set. 2015 sul trasporto di merci (RU 2016 1845; FF 2014 3253). Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^239]: RS 172.021
+[^240]: RS 173.32
+[^241]: RS 273
+[^242]: Introdotto dall’all. cifra II n. 3 della L del 25 set. 2015 sul trasporto di merci (RU 2016 1845; FF 2014 3253). Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^243]: Introdotto dalla cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^244]: Introdotto dalla cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^245]: Introdotta dalla cifra I n. 1 della LF del 19 dic. 2008 (modifiche del diritto dei trasporti), in vigore dal 1° gen. 2010 (RU 2009 5973; FF 2007 3997).
+[^246]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183 2007 2457).
+[^247]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^248]: RS 745.1
+[^249]: Nuovo testo giusta l’all. cifra II n. 3 della L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+[^250]: RS 220
+[^251]: RS 742.41
+[^252]: Nuovo testo giusta l’all. cifra II n. 3 della L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+[^253]: Introdotto dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^254]: RS 220
+[^255]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^256]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^257]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^258]: Abrogato dall’art. 53 n. 4 della LF del 4 ott. 1985 sul trasporto pubblico, con effetto dal 1° gen. 1987 (RU 1986 1974; FF 1983 II 159).
+[^259]: Abrogato dalla cifra I della LF del 20 mar. 1998, con effetto dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
+[^260]: Abrogato dall’all. n. 15 della L del 18 mar. 2005 sulle dogane, con effetto dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^261]: Nuovo testo giusta l’all. n. 75 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^262]: Introdotto dalla cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^263]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° gen. 1996 (RU 1995 3680; FF 1994 I 441).
+[^264]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^265]: Introdotto dalla cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^266]: Nuovo testo giusta la cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^267]: Nuovo testo giusta l’all. cifra II n. 3 della LF del 21 mar. 2025 sul trasporto di merci per ferrovia, per idrovia e con impianti a fune, in vigore dal 1° gen. 2026 (RU 2025 749; FF 2024 300).
+[^268]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^269]: Nuovo testo giusta la cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^270]: Introdotto dalla cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^271]: Introdotto dalla cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^272]: RS 742.140
+[^273]: Nuovo testo giusta la cifra I n. 3 della LF del 19 giu. 2015 sul pacchetto di consolidamento e di verifica dei compiti 2014, in vigore dal 1° gen. 2016 (RU 2015 4747; FF 2013 727, 2014 7247).
+[^274]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^275]: Nuovo testo giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^276]: Abrogato dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^277]: Abrogato dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, con effetto dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^278]: Abrogato dalla cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, con effetto dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^279]: Nuovo testo giusta la cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^280]: Nuovo testo per. per giusta la cifra I n. 6 della LF del 19 mar. 2021 concernente agevolazioni amministrative e misure di sgravio del bilancio della Confederazione, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
+[^281]: Introdotto dalla cifra I n. 6 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+[^282]: Testo rettificato dalla Commissione di redazione dell’Assemblea federale (art. 58 cpv. 1 LParl; RS 171.10).
+[^283]: Introdotto dalla cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^284]: Nuovo testo giusta la cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^285]: Introdotto dalla cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^286]: Introdotto dalla cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^287]: Introdotto dalla cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^288]: Introdotto dalla cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^289]: Introdotto dalla cifra II n. 3 della LF del 21 giu. 2013 concernente il finanziamento e l’ampliamento dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2016 (RU 2015 651; FF 2012 1283).
+[^290]: Originario avanti l’art. 56. Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^291]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^292]: Abrogati dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^293]: Originario art. 60a. Introdotto dall’all. n. 16 della LF del 5 ott. 1990 sui sussidi (RU 1991 857; FF 1987 I 297). Abrogato dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^294]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^295]: Nuovo testo giusta l’all. cifra II n. 3 della L del 25 set. 2015 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1845; FF 2014 3253).
+[^296]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^297]: Nuovo testo giusta l’all. cifra II n. 3 della LF del 21 mar. 2025 sul trasporto di merci per ferrovia, per idrovia e con impianti a fune, in vigore dal 1° gen. 2026 (RU 2025 749; FF 2024 300).
+[^298]: Originario avanti l’art. 63. Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^299]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^300]: RS 745.1
+[^301]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^302]: Nuovo testo del per. giusta la cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^303]: Abrogati dalla cifra I della LF del 24 mar. 1995, con effetto dal 1° gen. 1996 (RU 1995 3680; FF 1994 I 441).
+[^304]: Abrogati dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^305]: Abrogato dalla cifra I della LF del 24 mar. 1995, con effetto dal 1° gen. 1996 (RU 1995 3680; FF 1994 I 441).
+[^306]: Abrogato dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^307]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^308]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^309]: Abrogati dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^310]: Nuovo testo giusta l’all. n. 15 all’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore dal 1° gen. 1994 (RU 1993 901).
+[^311]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^312]: Introdotto dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^313]: Introdotto dalla cifra I n. 3 della LF del 28 set. 2018 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1889; FF 2016 7711).
+[^314]: Introdotto dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^315]: Originario avanti l’art. 88. Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^316]: Nuovo testo giusta l’all. n. 2 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^317]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^318]: Nuovo testo giusta la cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^319]: Nuovo testo giusta l’all. n. 2 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^320]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^321]: Nuovo testo giusta la cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^322]: Introdotta dall’all. della LF del 1° ott. 2010 (RU 2011 1119; FF 2009 4263). Abrogata dall’all. n. 2 della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^323]: Introdotto dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^324]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^325]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^326]: Introdotto dall’all. n. 5 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^327]: Nuovo testo giusta l’all. n. 5 d LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^328]: RS 311.0
+[^329]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^330]: Abrogato dall’all. n. 2 della LF del 26 set. 2014, con effetto dal 1° gen. 2016 (RU 2015 3205; FF 2013 6175).
+[^331]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^332]: RS 745.1
+[^333]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^334]: Introdotto dalla cifra I n. 4 della LF del 16 mar. 2012 sulla seconda fase della Riforma delle ferrovie 2, in vigore dal 1° lug. 2013 (RU 2012 5619, 2013 1603; FF 2011 823).
+[^335]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° lug. 2020. Di detta modifica è tenuto conto in tutto il presente testo.
+[^336]: RS 313.0
+[^337]: Abrogato dalla cifra I della LF del 20 mar. 1998, con effetto dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
+[^338]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^339]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^340]: RS 745.1
+[^341]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^342]: Introdotto dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^343]: Abrogato dalla cifra I della LF del 20 mar. 1998, con effetto dal 1° gen. 1999 (RU 1998 2835; FF 1997 I 809).
+[^344]: RS 281.1
+[^345]: RS 742.211
+[^346]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^347]: Abrogato dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^348]: Nuovo testo giusta la cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, in vigore dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^349]: [CS 7 3; RU 1949 I 571 art. 55 lett. b]
+[^350]: [CS 8 576]
+[^351]: [CS 7 217]
+[^352]: [CS 7 220]
+[^353]: [CS 7 117; RU 1949 563 art. 55 lett. c, 1997 2465 all. n. 17, 1998 2835 cifra II n. 1]
+[^354]: [CS 7 923]
+[^355]: [CS 3 499]
+[^356]: [CS 3 422; RU 1958 347 art. 96 cpv. 1 n. 8 cpv. 3, 1986 1974 art. 53 n. 5, 2010 1881 all. 1 cufra II n. 23. RU 2011 3961 art. 11 cpv. 1]
+[^357]: RS 744.21
+[^358]: [CS 7 30]
+[^359]: [CS 7 234; RU 1958 347 art. 96 al. 1 n. 11. RU 2003 210 cifra I n. 13]
+[^360]: [CS 7 393]
+[^361]: [CS 7 241]
+[^362]: [CS 7 247; RU 1950 I 359 art. 1 e 2]
+[^363]: [RU 1950 I 359]
+[^364]: [CS 7 240]
+[^365]: [CS 7 244]
+[^366]: [CS 7 245]
+[^367]: Le mod. possono esse consultate alla RU 1958 347.
+[^368]: Introdotto dalla cifra I n. 6 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
+[^369]: Introdotto dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^370]: Per. introdotto dalla cifra I della LF del 24 mar. 1995, in vigore dal 1° gen. 1996 (RU 1995 3680; FF 1994 I 441).
+[^371]: Introdotto dalla cifra I della LF del 29 set. 2023 (Attuazione del pilastro tecnico del 4° pacchetto ferroviario dell’UE), in vigore dal 1° lug. 2024 (RU 2024 152; FF 2023 703).
+[^372]: DCF del 24 giu. 1958
+[^373]: RU 1995 3680; FF 1994 I 441. Abrogate dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^374]: RU 1998 2835; FF 1997 I 809. Abrogate dalla cifra II n. 13 della LF del 20 mar. 2009 sulla Riforma delle ferrovie 2, con effetto dal 1° gen. 2010 (RU 2009 5597; FF 2005 2183, 2007 2457).
+[^375]: RU 1999 3071; FF 1998 2029
+[^376]: [RU 1991 1319]
+[^377]: RU 2009 5597; FF 2005 2183, 2007 2457
+[^378]: RU 2009 5597
+[^379]: RU 2012 5619; FF 2011 823
+[^380]: RU 2020 1889; FF 2016 7711
+[^381]: RS 221.301
+[^382]: RS 220
