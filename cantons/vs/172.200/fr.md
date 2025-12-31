@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249489/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257544/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur le personnel de l'Etat du Valais
 (OcPers)
-du 22.06.2011 (état 01.01.2025)
+du 22.06.2011 (état 01.01.2026)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 de la Constitution cantonale;
@@ -820,6 +820,27 @@ Nul ne doit subir un désavantage sur le plan professionnel pour avoir, de
 bonne foi, annoncé une irrégularité.
 3
 
+Art. 34b * Commission de sécurité
+Le Conseil d’Etat nomme, pour chaque période administrative, une commission de sécurité présidée par la Chancellerie d’Etat.
+1
+
+2
+
+La commission de sécurité a pour tâche de:
+
+a)
+
+b)
+
+favoriser la coordination entre les instances en charge d'assurer la protection des employés qui font l’objet de menaces, d’attaques présumées ou d’autres atteintes à la personnalité dans l'exercice de leur
+fonction ou en charge d’assurer le soutien aux employés confrontés à
+des situations conflictuelles ou critiques;
+prendre les mesures utiles afin d’assurer la protection de la personnalité, notamment par l’information, la prévention, la formation, le conseil
+et l’accompagnement.
+
+Le Conseil d’Etat peut arrêter par voie de directives des dispositions complémentaires.
+3
+
 Art. 35
 
 Protection de la santé et sécurité
@@ -844,6 +865,9 @@ des mesures de santé et de sécurité spécifiques.
 Le Conseil d’Etat arrête les dispositions nécessaires, par voie de règlement, de directive et de procédure.
 5
 
+16
+
+172.200
 Art. 36
 
 Organe de soutien *
@@ -870,9 +894,6 @@ Les médecins-conseils traitent confidentiellement les données personnelles rel
 Ils communiquent au SRH tous les éléments médicaux pertinents pour l’appréciation de la capacité de travail de l’employé.
 2
 
-16
-
-172.200
 Art. 38
 
 Fonds de secours en faveur des employés
@@ -908,6 +929,9 @@ Au nom du Conseil d’Etat, la Chancellerie d’Etat par l’information Valais
 (IVS), le SRH ou une autre unité organisationnelle utilisent des canaux d’information pertinents et appropriés pour communiquer et informer.
 2
 
+17
+
+172.200
 Les chefs de service ainsi que les supérieurs doivent faire suivre les informations et donner des explications, si nécessaire et selon les demandes. Ils
 sont aussi chargés en particulier de transmettre aux employés toutes les informations nécessaires et utiles dans le cadre de la réalisation de leurs activités.
 3
@@ -927,9 +951,6 @@ un comportement responsable dans le domaine du développement durable
 et de la protection de l'environnement.
 1
 
-17
-
-172.200
 Art. 41
 
 Développement personnel, formation et perfectionnement professionnels
@@ -960,6 +981,9 @@ en tant qu'employeur.
 Le Conseil d’Etat arrête, par voie de règlement, les dispositions nécessaires régissant la formation continue.
 2
 
+18
+
+172.200
 Art. 42
 
 Egalité des chances
@@ -993,11 +1017,8 @@ au mieux leur vie professionnelle et non professionnelle. *
 
 2
 
-18
-
 …*
 
-172.200
 Le Conseil d’Etat arrête, par voie de directives, les dispositions nécessaires, notamment la compétence d’octroi du télétravail. Il peut prévoir des
 dispositions spécifiques pour certaines catégories de personnel. *
 3
@@ -1021,6 +1042,9 @@ Le Conseil d’Etat peut définir par voie de directive les catégories de perso
 Pour autant que les besoins du service le permettent, l’autorité d’engagement peut autoriser un taux d’activité inférieur à 60 pour cent.
 5
 
+19
+
+172.200
 Art. 45
 
 Participation financière aux frais de garde des enfants du personnel de l'Etat
@@ -1041,9 +1065,6 @@ au maintien et à la préservation de la santé. Les prescriptions légales en
 matière d’assurances sociales s’appliquent.
 1
 
-19
-
-172.200
 Le montant prévu est versé avec le salaire du mois de l’anniversaire de
 l’employé.
 2
@@ -1075,6 +1096,9 @@ sur sa conduite.
 A la demande expresse de l'employé, le certificat ne porte que sur la nature et la durée des rapports de service.
 2
 
+20
+
+172.200
 Avant le départ de l'employé, le supérieur établit un certificat de travail et
 conduit un entretien de départ avec ce dernier. Le SRH ou un correspondant
 ou responsable RH peut également conduire un entretien de départ avec
@@ -1100,9 +1124,6 @@ Pour des cas particuliers (renouvellement des rapports de services, nomination p
 lieu de domicile, etc.) des décisions individuelles peuvent être prises.
 2
 
-20
-
-172.200
 Sous réserve des dispositions de droit transitoire précédentes, toutes les
 dispositions contraires à la présente ordonnance sont abrogées, notamment
 le règlement fixant le statut des auxiliaires et du personnel engagé pour une
@@ -1168,6 +1189,7 @@ Adoption
 20.11.2024
 20.11.2024
 20.11.2024
+19.11.2025
 
 22
 
@@ -1217,6 +1239,7 @@ Entrée en vigueur
 01.01.2025
 01.01.2025
 01.01.2025
+01.01.2026
 
 Elément
 Acte législatif
@@ -1264,6 +1287,7 @@ Art. 19 al. 3
 Art. 19 al. 4
 Art. 21 al. 3
 Art. 21 al. 4
+Art. 34b
 
 Modification
 première version
@@ -1311,6 +1335,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 
 Source publication
 BO/Abl. 26/2011
@@ -1358,6 +1383,7 @@ RO/AGS 2024-133
 RO/AGS 2024-133
 RO/AGS 2024-133
 RO/AGS 2024-133
+RO/AGS 2025-116
 
 172.200
 
@@ -1399,6 +1425,7 @@ Art. 33 al. 2bis
 Art. 33 al. 3
 Art. 33 al. 4
 Art. 34a
+Art. 34b
 Art. 36
 Art. 36 al. 1
 Art. 36 al. 2
@@ -1446,6 +1473,7 @@ Adoption
 21.02.2018
 21.02.2018
 26.10.2022
+19.11.2025
 18.12.2019
 18.12.2019
 18.12.2019
@@ -1493,6 +1521,7 @@ Entrée en vigueur
 01.05.2018
 01.05.2018
 01.11.2022
+01.01.2026
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1539,6 +1568,7 @@ modifié
 introduit
 modifié
 abrogé
+introduit
 introduit
 titre modifié
 modifié
@@ -1587,6 +1617,7 @@ BO/Abl. 11/2018
 BO/Abl. 11/2018
 BO/Abl. 11/2018
 RO/AGS 2022-078
+RO/AGS 2025-116
 RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011

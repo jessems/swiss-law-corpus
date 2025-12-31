@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249489/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257544/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über das Personal des Staates Wallis
 (kVPers)
-vom 22.06.2011 (Stand 01.01.2025)
+vom 22.06.2011 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
@@ -803,6 +803,31 @@ Niemand darf beruflich benachteiligt werden, weil er in gutem Glauben eine
 Unregelmässigkeit gemeldet hat.
 3
 
+Art. 34b * Sicherheitskommission
+Der Staatsrat ernennt für jede Verwaltungsperiode eine von der Staatskanzlei präsidierte Sicherheitskommission.
+1
+
+16
+
+172.200
+2
+
+Die Sicherheitskommission hat folgende Aufgaben:
+
+a)
+
+b)
+
+die Koordination zwischen den Stellen fördern, die für den Schutz von
+Angestellten zuständig sind, die in Ausübung ihrer Tätigkeit Bedrohungen, mutmasslichen Angriffen oder anderen Persönlichkeitsverletzungen ausgesetzt sind, oder die für die Unterstützung von Angestellten in
+konfliktträchtigen oder kritischen Situationen zuständig sind;
+die nötigen Massnahmen ergreifen, um den Persönlichkeitsschutz zu
+gewährleisten, insbesondere durch Information, Prävention, Schulung
+und Begleitung.
+
+Der Staatsrat kann ergänzende Bestimmungen mittels Weisungen erlassen.
+3
+
 Art. 35
 
 Schutz der Gesundheit und Sicherheit
@@ -810,9 +835,6 @@ Schutz der Gesundheit und Sicherheit
 Der Staat Wallis sieht die notwendigen menschlichen, finanziellen und infrastrukturellen Mittel vor, welche notwendig sind, um Massnahmen zur Vorbeugung beruflicher Gefahren umzusetzen.
 1
 
-16
-
-172.200
 Diese Massnahmen zielen darauf ab Gefahren zu beseitigen und Risiken
 zu vermindern; arbeitsbedingte Erkrankungen frühzeitig zu diagnostizieren
 und einer Verschlechterung der Symptome vorzubeugen und die Betreuung
@@ -849,6 +871,9 @@ Die Aufgaben dieses Organs werden in einer Weisung festgelegt. *
 
 Die Sitzungen finden grundsätzlich in der Arbeitszeit statt. *
 
+17
+
+172.200
 Art. 37
 
 Gesundheitsdaten
@@ -878,9 +903,7 @@ Er wird durch Spenden und ausserordentliche Einnahmen gespeist.
 4
 
 Die DPM ist mit der Verwaltung des Fonds betraut.
-17
 
-172.200
 Eine Kommission, zusammengesetzt aus Vertretern der DPM und dem
 ZMLP, schlägt dem Staatsrat für jeden Fall die Verwendung dieses Fonds
 vor.
@@ -912,6 +935,9 @@ mit dem ZMLP und/oder den Personalverbänden durchgeführt oder durch
 diesen realisiert werden.
 4
 
+18
+
+172.200
 Art. 40
 
 Umweltfreundlichkeit
@@ -931,8 +957,9 @@ a)
 b)
 c)
 d)
-
-18
+e)
+f)
+g)
 
 die Angestellten in der Realisierung ihrer jetzigen und zukünftigen Aufgaben und Herausforderungen zu unterstützen;
 den Bedarf an qualifiziertem und motiviertem Personal, Spezialisten,
@@ -940,12 +967,6 @@ Projekt- und Führungsmanager zu decken;
 den Anforderungen des Arbeitsmarktes zu entsprechen;
 die den Angestellten gebotene Flexibilität und Mobilität zu wahren und
 zu verbessern;
-
-172.200
-e)
-f)
-g)
-
 den Angestellten im Erwerb neuer Kompetenzen zu unterstützen, damit er neue Aufgaben und Funktionen übernehmen kann;
 an der persönlichen Entwicklung des Angestellten teilzuhaben;
 die Zufriedenheit der Angestellten und die Attraktivität des Staates
@@ -975,6 +996,9 @@ Der Teilzeitbeschäftigte informiert sich und wird regelmässig informiert
 über die Ereignisse und Entwicklungen während seiner Abwesenheit.
 2
 
+19
+
+172.200
 Art. 44
 
 Telearbeit
@@ -996,9 +1020,6 @@ Art. 44a * Herabsetzung des Beschäftigungsgrades nach Geburt oder Adoption
 Die Angestellten haben nach der Geburt oder Adoption eines oder mehrerer Kinder in ihrer Funktion Anspruch auf eine Herabsetzung des Beschäftigungsgrades um bis zu 20 Prozent bis zu einem verbleibenden Beschäftigungsgrad von 60 Prozent.
 1
 
-19
-
-172.200
 Der Anspruch auf Herabsetzung des Beschäftigungsgrades muss innerhalb von 12 Monaten nach der Geburt oder der Adoption des Kindes geltend
 gemacht werden.
 2
@@ -1028,8 +1049,11 @@ der effektiven Abrechnungen.
 
 3
 
+20
+
 Der Staatsrat erlässt die notwendigen Bestimmungen mittels Weisungen.
 
+172.200
 Art. 45a * Gesundheitsscheck
 Im Sinne eines Gesundheitsschecks wird jedem Angestellten, welcher PKWAL-beitragspflichtig ist, ab dem 55. Lebensjahr ein Beitrag von 200 Franken unabhängig von der Höhe des Beschäftigungsgrades ausbezahlt. Dieser Gesundheitsscheck wird bis spätestens ein Jahr vor dem ordentlichen
 Rentenalter ausgestellt. Dieser Scheck stellt eine Unterstützung zum Erhalt
@@ -1052,9 +1076,6 @@ Die Angestellten verfügen im Falle von Krankheit/Unfall ihrer Kinder über
 einen Betreuungsdienst.
 1
 
-20
-
-172.200
 Der Staat Wallis und das Rote Kreuz Wallis schliessen ein Abkommen
 über die Anwendungsmodaliten ab.
 2
@@ -1083,6 +1104,9 @@ Der Staatsrat erlässt mittels Weisungen und Prozessen die Bestimmungen
 zu einer standardisierten Erstellung von Arbeitszeugnissen sowie zur standardisierten Führung von Austrittsgesprächen.
 5
 
+21
+
+172.200
 6 Übergangs- und Schlussbestimmungen
 Art. 48
 
@@ -1109,7 +1133,7 @@ Die vorliegende Verordnung wird im Amtsblatt publiziert und tritt am 1. Juli
 2011 in Kraft.
 1
 
-21
+22
 
 172.200
 
@@ -1160,8 +1184,7 @@ Beschluss
 20.11.2024
 20.11.2024
 20.11.2024
-
-22
+19.11.2025
 
 Inkrafttreten
 01.07.2011
@@ -1209,6 +1232,7 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2025
+01.01.2026
 
 Element
 Erlass
@@ -1256,6 +1280,7 @@ Art. 19 Abs. 3
 Art. 19 Abs. 4
 Art. 21 Abs. 3
 Art. 21 Abs. 4
+Art. 34b
 
 Änderung
 Erstfassung
@@ -1303,6 +1328,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 Quelle Publikation
 BO/Abl. 26/2011
@@ -1350,6 +1376,9 @@ RO/AGS 2024-133
 RO/AGS 2024-133
 RO/AGS 2024-133
 RO/AGS 2024-133
+RO/AGS 2025-116
+
+23
 
 172.200
 
@@ -1391,6 +1420,7 @@ Art. 33 Abs. 2bis
 Art. 33 Abs. 3
 Art. 33 Abs. 4
 Art. 34a
+Art. 34b
 Art. 36
 Art. 36 Abs. 1
 Art. 36 Abs. 2
@@ -1400,6 +1430,8 @@ Art. 44 Abs. 2
 Art. 44 Abs. 3
 Art. 44a
 Art. 45a
+
+24
 
 Beschluss
 22.06.2011
@@ -1438,6 +1470,7 @@ Beschluss
 21.02.2018
 21.02.2018
 26.10.2022
+19.11.2025
 18.12.2019
 18.12.2019
 18.12.2019
@@ -1485,6 +1518,7 @@ Inkrafttreten
 01.05.2018
 01.05.2018
 01.11.2022
+01.01.2026
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1531,6 +1565,7 @@ geändert
 eingefügt
 geändert
 aufgehoben
+eingefügt
 eingefügt
 Titel geändert
 geändert
@@ -1579,6 +1614,7 @@ BO/Abl. 11/2018
 BO/Abl. 11/2018
 BO/Abl. 11/2018
 RO/AGS 2022-078
+RO/AGS 2025-116
 RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
@@ -1588,5 +1624,3 @@ RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
-
-23
