@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "861.32"
 title: "Tarifordnung für die Aufwendungen von Feuerwehreinsätzen bei Verkehrsunfällen und Fahrzeugbränden"
 lang: "de"
-version: "2013-03-01"
-source: "https://zh.odat.ch/cc/861.32-080.html"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/861.32-131.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23639"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,7 +12,7 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Tarifordnung für die Aufwendungen von Feuerwehreinsätzen bei Verkehrsunfällen und Fahrzeugbränden
 
-(vom 16. November 2012)[^1][^2]
+(vom 4. September 2025)[^1][^2]
 
 Die Gebäudeversicherung Kanton Zürich,
 
@@ -24,7 +24,7 @@ beschliesst:
 
 <sup>1</sup> Die Tarifordnung bestimmt, welche Kosten die Halterin oder der Halter des Fahrzeuges bei Unfällen im Strassen-, Schienen-, Schiffs- und Luftverkehr sowie bei Fahrzeugbränden für den Einsatz der Feuerwehr einschliesslich Rettungen bezahlen muss.
 
-<sup>2</sup> Für die Verrechnung von Aufwendungen für Einsätze bei A-, B- oder C-Ereignissen gilt die Tarifordnung für die Aufwendungen der ABC-Wehr vom 26. November 2012[^4].
+<sup>2</sup> Für die Verrechnung von Aufwendungen für Einsätze bei A-, B- oder C-Ereignissen gilt die Tarifordnung für die Aufwendungen der ABC-Wehr vom 17. September 2025[^4].
 
 ###### § 2 Anspruchsberechtigung und finanzielle Abwicklung
 
@@ -34,25 +34,38 @@ beschliesst:
 
 ###### § 3 Personalkosten
 
-<sup>1</sup> Für den Einsatz von Personal werden folgende Kosten verrechnet: Fr. 125 pro Einsatzstunde für Angehörige der Milizfeuerwehren, Fr. 180 pro Einsatzstunde für Angehörige der Berufsfeuerwehren.
+<sup>1</sup> Für den Einsatz von Personal werden folgende Kosten verrechnet: Fr. 130 pro Einsatzstunde für Angehörige der Milizfeuerwehren, Fr. 185 pro Einsatzstunde für Angehörige der Berufsfeuerwehren.
 
 <sup>2</sup> Die verrechenbare Einsatzzeit für das Personal dauert von der Alarmierung bis zur Entlassung, einschliesslich der Wiederherstellung der Einsatzbereitschaft der Fahrzeuge und Geräte (Retablierung). Die erste angebrochene Einsatzstunde wird als volle Stunde verrechnet. Die weitere Einsatzzeit wird auf die Viertelstunde genau verrechnet.
 
 <sup>3</sup> Für beigezogene Dritte werden die von diesen in Rechnung gestellten Kosten, zuzüglich 3% Umtriebsentschädigung, verrechnet.
 
-<sup>4</sup> Die Tarife nach Abs. 1 umfassen auch die Vorhaltekosten nach § 28 Abs. 1 des Gesetzes über die Feuerpolizei und das Feuerwehrwesen[^3].
+<sup>4</sup> Die Tarife nach Abs. 1 umfassen auch die Vorhaltekosten nach § 28 Abs. 1 des Gesetzes über die Feuerpolizei und das Feuerwehrwesen.
 
 ###### § 4 Fahrzeug- und Gerätekosten
 
-<sup>1</sup> Für den Einsatz von Fahrzeugen und Geräten (ohne Personal) werden folgende Kosten verrechnet: a. Anhänger Fr. 100 pro Einsatzstunde b. Autodrehleiter Fr. 400 pro Einsatzstunde c. Containertransportfahrzeug, leer Fr. 600 pro Fahrzeug und Einsatz d. Fahrzeuge über 7,5 t, z.B. Tanklöschfahrzeug Fr. 300 pro Einsatzstunde e. Fahrzeuge bis 7,5 t Fr. 100 pro Einsatzstunde f. Hubrettungsfahrzeug Fr. 350 pro Einsatzstunde g. Einsatzleit-/Kommandofahrzeug Fr. 300 pro Einsatzstunde h. Hochleistungslüfterfahrzeug Fr. 300 pro Einsatzstunde i. Kreislaufgerät Fr. 120 pro Gerät und Einsatz j. Pionierfahrzeug Fr. 300 pro Einsatzstunde k. Universallöschfahrzeug Fr. 400 pro Einsatzstunde
+<sup>1</sup> Für den Einsatz von Fahrzeugen und Geräten (ohne Personal) werden folgende Kosten verrechnet:
 
-<sup>2</sup> Die verrechenbare Einsatzzeit beginnt mit der Ausfahrt des Fahrzeuges aus dem Feuerwehrlokal und endet mit dessen Rückkehr. Erfolgt die Verrechnung nach Einsatzstunden, wird die erste angebrochene Einsatzstunde als volle Stunde verrechnet. Die weitere Einsatzzeit wird auf die Viertelstunde genau verrechnet.
+- a. pro Einsatzstunde:
+  - 1. Anhänger Fr. 100
+  - 2. Autodrehleiter (ADL) / Hubrettungsfahrzeug (HRF) Fr. 400
+  - 3. Fahrzeuge über 7,5 t, z.B. Tanklöschfahrzeug (TLF) Fr. 300
+  - 4. Fahrzeuge bis 7,5 t Fr. 100
+  - 5. Einsatzleitfahrzeug Fr. 300
+  - 6. Mobiler Grosslüfter (MGL) Fr. 300
+  - 7. Pionierfahrzeug (PIF) Fr. 300
+  - 8. Grosslöschfahrzeug (GLF) Fr. 400
+- b. Wechselladefahrzeuge (WLF), leer Fr. 500 pro Fahrzeug und Einsatz
 
-<sup>3</sup> Die in den Fahrzeugen mitgeführten Geräte sind mit Ausnahme der Kreislaufgeräte in den Fahrzeugkosten inbegriffen.
+<sup>2</sup> Die verrechenbare Einsatzzeit beginnt mit der Ausfahrt des Fahrzeuges aus dem Feuerwehrlokal und endet mit dessen Rückkehr.
 
-<sup>4</sup> Fahrzeuge und Geräte von beigezogenen Dritten werden zu den von diesen in Rechnung gestellten Kosten, zuzüglich 3% Umtriebsentschädigung, verrechnet.
+<sup>3</sup> Erfolgt die Verrechnung nach Einsatzstunden, wird die erste angebrochene Einsatzstunde als volle Stunde verrechnet. Die weitere Einsatzzeit wird auf die Viertelstunde genau verrechnet.
 
-<sup>5</sup> Die Tarife nach Abs. 1 umfassen auch die Vorhaltekosten nach § 28 Abs. 1 des Gesetzes über die Feuerpolizei und das Feuerwehrwesen[^3].
+<sup>4</sup> Die in den Fahrzeugen mitgeführten Geräte sind mit Ausnahme der Kreislaufgeräte in den Fahrzeugkosten inbegriffen.
+
+<sup>5</sup> Fahrzeuge und Geräte von beigezogenen Dritten werden zu den von diesen in Rechnung gestellten Kosten, zuzüglich 3% Umtriebsentschädigung, verrechnet.
+
+<sup>6</sup> Die Tarife nach Abs. 1 umfassen auch die Vorhaltekosten nach § 28 Abs. 1 des Gesetzes über die Feuerpolizei und das Feuerwehrwesen.
 
 ###### § 5 Verbrauchsmaterial und Entsorgungskosten
 
@@ -62,9 +75,9 @@ beschliesst:
 
 ###### § 6 Personalkosten der Feuerwehren gegenüber der GVZ
 
-Die Feuerwehren verrechnen die Personalkosten aus Einsätzen gegenüber der GVZ (zentrale Inkassostelle) zu den Tarifen der Entschädigungsverordnung ihrer Trägerorganisation (höchstens Fr. 65 pro Einsatzstunde für Angehörige der Milizfeuerwehren einschliesslich Spesen, höchstens Fr. 120 pro Einsatzstunde für Angehörige der Berufsfeuerwehren einschliesslich Spesen).
+Die Feuerwehren verrechnen die Personalkosten aus Einsätzen gegenüber der GVZ (zentrale Inkassostelle) zu den Tarifen der Entschädigungsverordnung ihrer Trägerorganisation (höchstens Fr. 70 pro Einsatzstunde für Angehörige der Milizfeuerwehren einschliesslich Spesen, höchstens Fr. 125 pro Einsatzstunde für Angehörige der Berufsfeuerwehren einschliesslich Spesen).
 
-[^1]: OS 68, 73; Begründung siehe ABl 2012-12-07.
-[^2]: Inkrafttreten: 1. März 2013.
+[^1]: OS 80, 320; Begründung siehe ABl 2025-10-03.
+[^2]: Inkrafttreten: 1. Januar 2026.
 [^3]: LS 861.1.
 [^4]: LS 861.31.
