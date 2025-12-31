@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/126"
 title: "Federal Act of 21 June 2019 on Public Procurement (PPA)"
 short: "PPA"
 lang: "en"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20250401/en/xml/fedlex-data-admin-ch-eli-cc-2020-126-20250401-en-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20260101/en/xml/fedlex-data-admin-ch-eli-cc-2020-126-20260101-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Public Procurement
 
 (PPA)
 
-of 21 June 2019 (Status as of 1 April 2025)
+of 21 June 2019 (Status as of 1 January 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -1186,7 +1186,7 @@ The legislative instruments below are amended as follows:
 [^22]: FCD of 12 Feb. 2020.
 [^23]: International Conv. of 14 June 1983 on the Harmonized Commodity Description and Coding System (SR 0.632.11).
 [^24]: Except arbitration and conciliation services.
-[^25]: The threshold values in Swiss francs apply for the years 2024 and 2025.
+[^25]: The threshold values in Swiss francs apply for the years 2026 and 2027.
 [^26]: SR 0.822.713.9
 [^27]: SR 0.822.719.7
 [^28]: SR 0.822.719.9

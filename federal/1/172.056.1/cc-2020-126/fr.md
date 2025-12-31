@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/126"
 title: "Loi fédérale du 21 juin 2019 sur les marchés publics (LMP)"
 short: "LMP"
 lang: "fr"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-126-20250401-fr-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-126-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les marchés publics
 
 (LMP)
 
-du 21 juin 2019 (État le 1<sup>er</sup> avril 2025)
+du 21 juin 2019 (État le 1<sup>er</sup> janvier 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1182,7 +1182,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^22]: ACF du 12 fév. 2020
 [^23]: Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (RS 0.632.11)
 [^24]: À l’exclusion des services d’arbitrage et de conciliation.
-[^25]: Les valeurs seuils en francs suisses sont valables pour les années 2024 et 2025.
+[^25]: Les valeurs seuils en francs suisses sont valables pour les années 2026 et 2027.
 [^26]: RS 0.822.713.9
 [^27]: RS 0.822.719.7
 [^28]: RS 0.822.719.9
@@ -1191,5 +1191,5 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^31]: RS 0.822.721.1
 [^32]: RS 0.822.723.8
 [^33]: RS 0.822.728.2
-[^34]: [RO 1996 508, 1997 2465 appendice ch. 3, 2006 2197 annexe ch. 11, 2007 5635 art. 25 ch. 1, 2011 5659 annexe ch. 1 6515 art. 26 ch. 1, 2012 3655 ch. I 2, 2015 773, 2017 7563 annexe ch. II 1, 2019 4101 art. 1]
+[^34]: [RO 1996 508; 1997 2465 appendice ch. 3; 2006 2197 annexe ch. 11; 2007 5635 art. 25 ch. 1; 2011 5659 annexe ch. 1, 6515 art. 26 ch. 1; 2012 3655 ch. I 2; 2015 773; 2017 7563 annexe ch. II 1; 2019 4101 art. 1]
 [^35]: Les mod. peuvent être consultées au RO 2020 641.

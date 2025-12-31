@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/126"
 title: "Bundesgesetz vom 21. Juni 2019 über das öffentliche Beschaffungswesen (BöB)"
 short: "BöB"
 lang: "de"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20250401/de/xml/fedlex-data-admin-ch-eli-cc-2020-126-20250401-de-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2020-126-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über das öffentliche Beschaffungswesen
 
 (BöB)
 
-vom 21. Juni 2019 (Stand am 1. April 2025)
+vom 21. Juni 2019 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1184,7 +1184,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^22]: BRB vom 12. Febr. 2020
 [^23]: Internationales Übereinkommen vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (SR 0.632.11)
 [^24]: Ohne Schiedsgerichts- und Schlichtungsleistungen.
-[^25]: Die Schwellenwerte in Schweizerfranken gelten für die Jahre 2024 und 2025.
+[^25]: Die Schwellenwerte in Schweizerfranken gelten für die Jahre 2026 und 2027.
 [^26]: SR 0.822.713.9
 [^27]: SR 0.822.719.7
 [^28]: SR 0.822.719.9
