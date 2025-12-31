@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "210.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2022-04-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/210.1/versions/1939/show_as_json"
+version: "2026-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/210.1/versions/1950/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13074"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>betreffend die Einführung des Schweizerischen Zivilgesetzbuches
 
 (EG ZGB)
 
-vom 30.04.1911 (Stand 01.04.2022)
+vom 30.04.1911 (Stand 01.01.2026)
 
 Die Landsgemeinde des Kantons Unterwalden ob dem Wald,
 
@@ -729,7 +729,7 @@ In diesem Falle ist voller Schadenersatz zu leisten.
 - k. Einführung des Grundbuches (Art. 38 ff. SchlT ZGB);
 - l. Durchführung des öffentlichen Bereinigungsverfahrens (976c).
 
-<sup>3</sup> Das Grundbuchamt veröffentlicht im Amtsblatt, ausgenommen in der elektronischen Fassung im Internet, den Erwerb von Grundstücken.
+<sup>3</sup> Das Grundbuchamt veröffentlicht im Amtsblatt den Erwerb von Grundstücken. \*
 
 <sup>4</sup> Die Mitarbeiter des Grundbuchamts und der Grundbuchbereinigung sind gegenüber dem Kanton für den Schaden verantwortlich, der durch ihr Verschulden in der Grundbuchführung entsteht.
 
@@ -882,7 +882,8 @@ geändert durch:
 - Nachtrag vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26),
 - Nachtrag vom 28. Oktober 2021 (OGS 2021, 37), Botschaft und Vorlage des Regierungsrats vom 1. Juli 2021, Kantonsratssitzungen vom 9. September und 28. Oktober 2021 (22.21.03), in Kraft seit 1. Januar 2022 (OGS 2021, 42),
 - Nachtrag vom 27. Januar 2022 (OGS 2022, 2), Botschaft und Vorlage des Regierungsrats vom 7. April 2020, Kantonsratssitzungen vom 2. Dezember 2021 und 27. Januar 2022 (22.21.05), in Kraft seit 1. April 2022 (OGS 2022, 4),
-- Nachtrag vom 27. Januar 2022 (OGS 2022, 1), Botschaft und Vorlage des Regierungsrats vom 7. April 2020, Kantonsratssitzungen vom 2. Dezember 2021 und 27. Januar 2022 (22.21.04), in Kraft seit 1. April 2022 (OGS 2022, 5)
+- Nachtrag vom 27. Januar 2022 (OGS 2022, 1), Botschaft und Vorlage des Regierungsrats vom 7. April 2020, Kantonsratssitzungen vom 2. Dezember 2021 und 27. Januar 2022 (22.21.04), in Kraft seit 1. April 2022 (OGS 2022, 5),
+- das Gesetz über das Amtsblatt und die Gesetzessammlungen vom 23. Oktober 2025 (OGS 2025, 18), Botschaft und Vorlage des Regierungsrats vom 3. Juni 2005, Kantonsratssitzungen vom 11. September und 23. Oktober 2025 (22.25.04), in Kraft seit 1. Januar 2026 (OGS 2025, 23)
 
 OGS 1922, 6
 
@@ -1075,6 +1076,7 @@ OGS 1922, 6
 | 27.01.2022 | 01.04.2022 | Art. 66 Abs. 2 | eingefügt | OGS 2022, 1 |
 | 27.01.2022 | 01.04.2022 | Art. 66 Abs. 3 | eingefügt | OGS 2022, 1 |
 | 27.01.2022 | 01.04.2022 | Art. 66 Abs. 4 | eingefügt | OGS 2022, 1 |
+| 23.10.2025 | 01.01.2026 | Art. 168b Abs. 3 | geändert | OGS 2025, 18 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1237,6 +1239,7 @@ OGS 1922, 6
 | Art. 168 Abs. 1 | 04.03.1973 | 01.01.1974 | geändert | OGS 1973, 5 |
 | Art. 168a | 01.12.2016 | 01.06.2017 | eingefügt | OGS 2016, 79 |
 | Art. 168b | 01.12.2016 | 01.06.2017 | eingefügt | OGS 2016, 79 |
+| Art. 168b Abs. 3 | 23.10.2025 | 01.01.2026 | geändert | OGS 2025, 18 |
 | Art. 168c | 01.12.2016 | 01.06.2017 | eingefügt | OGS 2016, 79 |
 | Art. 168c Abs. 1 | 28.10.2021 | 01.01.2022 | geändert | OGS 2021, 37 |
 | Art. 168d | 01.12.2016 | 01.06.2017 | eingefügt | OGS 2016, 79 |
