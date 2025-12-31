@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.412"
 title: "Ausführungsbestimmungen über den steuerlichen Abzug von Berufskosten bei unselbstständiger Erwerbstätigkeit"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249319/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13019"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über den steuerlichen Abzug von Berufskosten
 bei unselbstständiger Erwerbstätigkeit
-vom 3. Januar 1995 (Stand 1. Januar 2025)
+vom 3. Januar 1995 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 12 der Vollziehungsverordnung zum Steuergesetz
 vom 18. November 19941), *
@@ -226,7 +226,9 @@ Geändert durch:
 2021, 47),
 - Mantelerlass über die Anpassung von Ausführungsbestimmungen im
 Steuerbereich vom 26. November 2024, in Kraft seit 1. Januar 2025
-(OGS 2024, 38)
+(OGS 2024, 38),
+- AB über die Nachführung zum Nachtrag zum Steuergesetz 2026 vom
+25. November 2025, in Kraft seit 1. Januar 2026 (OGS 2025, 22)
 
 5
 
@@ -282,14 +284,17 @@ OGS 2019, 52
 30.11.2021
 26.11.2024
 26.11.2024
+25.11.2025
 
 01.01.2022
 01.01.2025
 01.01.2025
+01.01.2026
 
 Art. 3a
 Ingress
 Art. 5 Abs. 1
+Anhang 1
 
 Erstfassung
 geändert
@@ -302,12 +307,14 @@ Name und Inhalt geändert
 eingefügt
 geändert
 geändert
+Inhalt geändert
 
 6
 
 OGS 2021, 47
 OGS 2024, 38
 OGS 2024, 38
+OGS 2025, 22
 
 641.412
 
@@ -358,18 +365,6 @@ Anhang 1
 01.01.2019
 01.01.2020
 
-Erstfassung
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Name und Inhalt geändert
-
 OGS 1995, 57
 OGS 2024, 38
 OGS 1997, 46
@@ -381,6 +376,27 @@ OGS 2015, 66
 OGS 2016, 57
 OGS 2018, 56
 OGS 2019, 52
+
+Anhang 1
+
+25.11.2025
+
+01.01.2026
+
+Erstfassung
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt geändert
+Inhalt geändert
+
+OGS 2025, 22
 
 7
 
@@ -396,27 +412,27 @@ Die Pauschalansätze für Berufskosten je Bemessungsjahr betragen:
 1.2 Fahrkosten privater Fahrzeuge (Art. 3 Abs. 3 AB)
 Der Betrag des Abzugs ist auf Fr. 10 000.– begrenzt.
 Im Übrigen gelten die folgenden Abzüge für:
-Fahrräder, Motorfahrräder, Kleinmotorräder bis 50 cm³ Hubraum
-(gelbes Kontrollschild)
+Fahrräder, Motorfahrräder,
+Kleinmotorräder bis 50 cm³
+Hubraum (gelbes Kontrollschild) im Jahr
 
-Fr.
-im Jahr
+Motorräder über 50 cm³
+Hubraum (weisses
+Kontrollschild)
+Autos
 
-700.–
-
-Motorräder über 50 cm³ Hubraum
-(weisses Kontrollschild)
 je Fahrkilometer *
 
-–.40
+Fr.
+700.–
 
-Autos
+–.40
 
 bis 10 000 km
 
 je Fahrkilometer*
 
-–.70
+–.75
 
 darüber
 
@@ -424,59 +440,57 @@ je Fahrkilometer*
 
 –.40
 
-für
-die
-wöchentliche
-Heimkehr bei auswärtigem
-Wochenaufenthalt, sofern
-die
-Benützung
-der
-öffentlichen Verkehrsmittel
-nicht zumutbar ist
+für die wöchentliche
 
-je Fahrkilometer generell
+je Fahrkilometer
 
 –.40
 
-* Vorbehalten bleibt die Beschränkung für Hin- und Rückfahrt über Mittag
-auf den vollen Abzug für auswärtige Verpflegung (Art. 3 Abs. 4 AB).
-
 1
-
-2
 
 Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
 2000, Nachtrag vom 26. November 2002, Nachtrag vom 5. Dezember 2006,
 Nachtrag vom 9. Dezember 2008, Nachtrag vom 18. Oktober 2011, Nachtrag vom
-1. Dezember 2015 und Nachtrag vom 18. Oktober 2016, Nachtrag vom 29. Oktober
+1. Dezember 2015, Nachtrag vom 18. Oktober 2016, Nachtrag vom 29. Oktober
 2019
+
+2
+
 Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
 2000, Nachtrag vom 26. November 2002, Nachtrag vom 9. Dezember 2008,
 Nachtrag vom 18. Oktober 2011 und Nachtrag vom 1. Dezember 2015, Nachtrag
-vom 29. Oktober 2019
+vom 29. Oktober 2019, AB über die Nachführung zum Nachtrag zum Steuergesetz
+2026 vom 25. November 2025 (OGS 2025, 22)
 
 641.412
+Heimkehr bei
+auswärtigem
+Wochenaufenthalt, sofern
+die Benützung der
+öffentlichen
+Verkehrsmittel nicht
+zumutbar ist
+
+generell
+
+* Vorbehalten bleibt die Beschränkung für Hin- und Rückfahrt über
+Mittag auf den vollen Abzug für auswärtige Verpflegung (Art. 3 Abs. 4
+AB).
 
 2.3 Mehrkosten für Verpflegung
-a.
-
-b.
-
-Bei auswärtiger Verpflegung bzw. Schicht- oder Nachtarbeit
-(Art. 4 Abs. 1 und 2 AB)
-
-Fr.
-
+a. Bei auswärtiger Verpflegung bzw. Schicht- oder
+Nachtarbeit (Art. 4 Abs. 1 und 2 AB)
 – voller Abzug
 
 je Hauptmahlzeit bzw. Tag
 im Jahr
 
+– halber Abzug
+
+Fr.
+
 15.–
 3 200.–
-
-– halber Abzug
 
 je Hauptmahlzeit bzw. Tag
 im Jahr
@@ -484,20 +498,22 @@ im Jahr
 7.50
 1 600.–
 
-Bei auswärtigem Wochenaufenthalt (Art. 7 Abs. 2 AB)
+b. Bei auswärtigem Wochenaufenthalt (Art. 7 Abs. 2 AB)
 – voller Abzug
+
+im Tag
+
+30.–
+
+im Jahr
+
+6 400.–
+
 – gekürzter Abzug, wenn gemäss Art. 4 Abs. 2 AB für
 eine der beiden täglichen
 Hauptmahlzeiten nur ein
+im Tag
 halber Abzug zulässig ist
-
-im Tag
-im Jahr
-
-30.–
-6 400.–
-
-im Tag
 im Jahr
 
 22.50
@@ -507,11 +523,28 @@ im Jahr
 3% des Nettolohns5
 
 mindestens im Jahr
-höchstens im Jahr
 
 2 000.–
+
+höchstens im Jahr
+
 4 000.–
 
+3
+
+Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
+2000, Nachtrag vom 26. November 2002 und Nachtrag vom 5. Dezember 2006
+
+4
+
+Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
+2000, Nachtrag vom 26. November 2002, Nachtrag vom 18. Dezember 2018
+
+5
+
+Geändert durch Nachtrag vom 18. Oktober 2016
+
+641.412
 4. 6 Kosten für die Unterkunft bei auswärtigem Wochenaufenthalt
 (Art. 7 AB)
 
@@ -522,24 +555,20 @@ im Jahr
 5. 7 Gelegentlicher Nebenerwerb (Art. 8 AB)
 20 Prozent der Nettoeinkünfte
 
-3
-4
-5
-6
-7
-
 mindestens im Jahr
-höchstens im Jahr
 
 800.–
+
+höchstens im Jahr
+
 2 400.–
 
-Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
-2000, Nachtrag vom 26. November 2002 und Nachtrag vom 5. Dezember 2006
-Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
-2000, Nachtrag vom 26. November 2002, Nachtrag vom 18. Dezember 2018
-Geändert durch Nachtrag vom 18. Oktober 2016
+6
+
 Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
 2000, Nachtrag vom 26. November 2002 und Nachtrag vom 18. Oktober 2011
+
+7
+
 Geändert durch Nachtrag vom 22. Dezember 1998, Nachtrag vom 12. Dezember
 2000, Nachtrag vom 26. November 2002 und Nachtrag vom 5. Dezember 2006
