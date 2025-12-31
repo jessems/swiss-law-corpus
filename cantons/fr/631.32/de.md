@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "631.32"
 title: "Verordnung über die Quellensteuer"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249124/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/261182/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5921"
 format: "pdf"
 ---
 
 631.32
 Verordnung über die Quellensteuer
-vom 09.12.2020 (Fassung in Kraft getreten am 01.01.2025)
+vom 09.12.2020 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 38a, 71–88, 170–173 und 208 des Gesetzes vom
@@ -55,7 +55,7 @@ Unterhalt zur Hauptsache bestreiten (Tarif H);
 g) bei Grenzgängerinnen und Grenzgängern nach dem Abkommen vom
 11. August 1971 zwischen der Schweizerischen Eidgenossenschaft und
 der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen
-(DBA-D), welche die Voraussetzungen für den Tarifcode A erfüllen
+(DBA-D) 1), welche die Voraussetzungen für den Tarifcode A erfüllen
 (Tarif L);
 h) bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die
 Voraussetzungen für den Tarifcode B erfüllen (Tarif M);
@@ -84,10 +84,10 @@ Ordentliche Veranlagung bei Vergütungen aus dem Ausland
 1
 Erhält eine steuerpflichtige Person die Vergütungen von einem nicht in der
 Schweiz ansässigen Schuldner der steuerbaren Leistung, so wird sie im ordentlichen Verfahren veranlagt.
-2
-Sie wird jedoch in der Schweiz an der Quelle besteuert, wenn:
-a) die Vergütung der Leistung von einer in der Schweiz gelegenen
-Betriebsstätte oder festen Einrichtung des Arbeitgebers getragen wird;
+
+1)
+
+SR 0.672.913.62
 
 2
 
@@ -95,15 +95,14 @@ Betriebsstätte oder festen Einrichtung des Arbeitgebers getragen wird;
 
 Quellensteuer – V
 
-b)
-
-c)
-
-eine Arbeitnehmerentsendung unter verbundenen Gesellschaften vorliegt und die Gesellschaft mit Sitz in der Schweiz als faktischer Arbeitgeber zu qualifizieren ist;
-ein ausländischer Personalverleiher im Widerspruch zu Artikel 12
-Abs. 2 des Arbeitsvermittlungsgesetzes vom 6. Oktober 1989 Personal
-an einen Einsatzbetrieb in der Schweiz verleiht und die Vergütung der
-Leistung von diesem Einsatzbetrieb getragen wird.
+Sie wird jedoch in der Schweiz an der Quelle besteuert, wenn:
+a) die Vergütung der Leistung von einer in der Schweiz gelegenen
+Betriebsstätte oder festen Einrichtung des Arbeitgebers getragen wird;
+b) eine Arbeitnehmerentsendung unter verbundenen Gesellschaften vorliegt und die Gesellschaft mit Sitz in der Schweiz als faktischer Arbeitgeber zu qualifizieren ist;
+c) ein ausländischer Personalverleiher im Widerspruch zu Artikel 12
+Abs. 2 des Arbeitsvermittlungsgesetzes vom 6. Oktober 1989 2) Personal an einen Einsatzbetrieb in der Schweiz verleiht und die Vergütung
+der Leistung von diesem Einsatzbetrieb getragen wird.
+2
 
 Art. 4
 Rückerstattung der Kirchensteuer
@@ -129,14 +128,13 @@ Die Bezugsprovision wird auf 1 % gekürzt, wenn die Schuldnerin oder der
 Schuldner der steuerbaren Leistung keine elektronischen Abrechnungsverfahren verwendet.
 3
 Die Bezugsprovision kann gekürzt oder gestrichen werden, wenn die
-Schuldnerin oder der Schuldner der steuerbaren Leistung die Verfahrenspflichten nach Artikel 76 DStG verletzt.
-Art. 6
-Meldepflicht der Arbeitgeberinnen und Arbeitgeber
-1
-Arbeitgeberinnen und Arbeitgeber müssen die Beschäftigung von Personen,
-die nach Artikel 71 oder 80 DStG quellensteuerpflichtig sind, der zuständigen Steuerbehörde innert acht Tagen ab Stellenantritt mit dem dafür vorgesehenen Formular melden.
-2
-Die Arbeitgeberinnen und Arbeitgeber können Neuanstellungen mittels monatlicher Abrechnung melden, wenn sie die Quellensteuerabrechnung elektronisch übermitteln.
+Schuldnerin oder der Schuldner der steuerbaren Leistung die Verfahrenspflichten nach Artikel 76 DStG 3) verletzt.
+
+2)
+3)
+
+SR 823.11
+SGF 631.32
 
 3
 
@@ -144,32 +142,62 @@ Die Arbeitgeberinnen und Arbeitgeber können Neuanstellungen mittels monatlicher
 
 Quellensteuer – V
 
+Art. 6
+Meldepflicht der Arbeitgeberinnen und Arbeitgeber
+1
+Arbeitgeberinnen und Arbeitgeber müssen die Beschäftigung von Personen,
+die nach Artikel 71 oder 80 DStG 4) quellensteuerpflichtig sind, der zuständigen Steuerbehörde innert acht Tagen ab Stellenantritt mit dem dafür vorgesehenen Formular melden.
+2
+Die Arbeitgeberinnen und Arbeitgeber können Neuanstellungen mittels monatlicher Abrechnung melden, wenn sie die Quellensteuerabrechnung elektronisch übermitteln.
+3
 Die Arbeitnehmerinnen und Arbeitnehmer müssen der Arbeitgeberin oder
 dem Arbeitgeber Änderungen von Sachverhalten melden, die für die Erhebung der Quellensteuer massgebend sind. Die Arbeitgeberin oder der Arbeitgeber meldet die Änderungen innerhalb der gesetzten Fristen der Kantonalen
 Steuerverwaltung.
-3
-
 Art. 7
 Veranlagungsort für die Gemeinde- und Kirchensteuern
 1
 Der Veranlagungsort für die Gemeinde- und Kirchensteuern befindet sich:
 a) in der Gemeinde und Pfarrei oder Kirchgemeinde des Kantons, in denen
 die ausländischen Arbeitnehmerinnen und Arbeitnehmer nach Artikel
-71 DStG steuerrechtlichen Wohnsitz oder Aufenthalt haben;
+71 DStG 5) steuerrechtlichen Wohnsitz oder Aufenthalt haben;
 b) in der Gemeinde und Pfarrei oder Kirchgemeinde des Kantons, in denen
 die ausländischen Arbeitnehmerinnen und Arbeitnehmer nach Artikel
-80 DStG Wochenaufenthalter oder Kurzaufenthalter sind;
-c) in der Gemeinde und Pfarrei oder Kirchgemeinde, in denen die ausländischen Arbeitnehmerinnen und Arbeitnehmer nach Artikel 80 DStG
+80 DStG 6) Wochenaufenthalter oder Kurzaufenthalter sind;
+c) in der Gemeinde und Pfarrei oder Kirchgemeinde, in denen die ausländischen Arbeitnehmerinnen und Arbeitnehmer nach Artikel 80 DStG 7)
 eine unselbstständige Erwerbstätigkeit ausüben;
-d) in der Gemeinde und Pfarrei oder Kirchgemeinde, in denen die im Ausland wohnhaften Künstlerinnen und Künstler, Sportlerinnen und Sportler sowie Referentinnen und Referenten (Art. 81 DStG) ihre Erwerbstätigkeit ausüben;
-e) in der Gemeinde und Pfarrei oder Kirchgemeinde des Kantons, in denen
-die Liegenschaft gelegen ist, wenn eine im Ausland wohnhafte natürliche oder juristische Person Gläubigerin oder Nutzniesserin (Art. 83
-DStG) von Forderungen ist, die durch Grund- oder Faustpfand auf einem solchen Grundstück sichergestellt sind, oder als Vermittlerin in
-Liegenschaftsgeschäften dieser Liegenschaft tätig war (Art. 86 DStG);
+d) in der Gemeinde und Pfarrei oder Kirchgemeinde, in denen die im Ausland wohnhaften Künstlerinnen und Künstler, Sportlerinnen und Sportler sowie Referentinnen und Referenten (Art. 81 DStG 8)) ihre Erwerbstätigkeit ausüben;
+
+4)
+5)
+6)
+7)
+8)
+
+SGF 631.32
+SGF 631.32
+SGF 631.32
+SGF 631.32
+SGF 631.32
+
+4
+
+631.32
+
+Quellensteuer – V
+
+e)
+
 f)
+
+in der Gemeinde und Pfarrei oder Kirchgemeinde des Kantons, in denen
+die Liegenschaft gelegen ist, wenn eine im Ausland wohnhafte natürliche oder juristische Person Gläubigerin oder Nutzniesserin (Art. 83
+DStG 9)) von Forderungen ist, die durch Grund- oder Faustpfand auf einem solchen Grundstück sichergestellt sind, oder als Vermittlerin in
+Liegenschaftsgeschäften dieser Liegenschaft tätig war (Art. 86
+DStG 10));
 in der Gemeinde und Pfarrei oder Kirchgemeinde des Kantons, in denen
 die Schuldner der anderen quellensteuerpflichtigen Leistungen wohnhaft sind, ihren Sitz oder ihre Betriebsstätte haben (Art. 82, 84, 85 und
-86a DStG).
+86a DStG 11)).
+
 Art. 8
 Fälligkeit und Berechnung der Quellensteuer
 1
@@ -178,25 +206,17 @@ Die an der Quelle erhobene Steuer ist im Zeitpunkt der Auszahlung, der
 fällig. Sie muss innert dreissig Tagen nach Fälligkeit überwiesen werden.
 2
 Die Verzugszinsen (bei verspäteter Zahlung) und Vergütungszinsen (für zu
-viel bezahlte Beträge) nach Artikel 208 DStG werden in der Verordnung der
-Finanzdirektion über besondere Fälligkeiten und Zinssätze festgelegt.
-
-4
-
-631.32
-
-Quellensteuer – V
-
-Für die Berechnung der Quellensteuer gilt Artikel 63 Abs. 3 DStG sinngemäss.
+viel bezahlte Beträge) nach Artikel 208 DStG 12) werden in der Verordnung
+der Finanzdirektion über besondere Fälligkeiten und Zinssätze festgelegt.
+3
+Für die Berechnung der Quellensteuer gilt Artikel 63 Abs. 3 DStG 13) sinngemäss.
 4
 Die Quellensteuerabzüge berechnen sich monatlich auf den jeweils effektiv
 ausgerichteten Bruttoleistungen. Das satzbestimmende Einkommen berechnet
 sich unter Einbezug aller über das gesamte betreffende Jahr erzielten Einkünfte.
 5
-Der Steuerabzug ist ungeachtet allfälliger Einwände (Art. 171 DStG) oder
-Lohnpfändungen vorzunehmen.
-3
-
+Der Steuerabzug ist ungeachtet allfälliger Einwände (Art. 171 DStG 14))
+oder Lohnpfändungen vorzunehmen.
 Art. 9
 Aufteilung der Steuer
 1
@@ -204,21 +224,42 @@ Die Quellensteuer wird von der Kantonalen Steuerverwaltung nach Abzug
 der direkten Bundessteuer folgendermassen aufgeteilt: 52,1 % für den
 Kanton, 41,7 % für die Gemeinde, 4,2 % für die Pfarrei oder die Kirchgemeinde. Der Saldo von 2 % bildet die Inkassoprovision der Schuldnerin oder
 des Schuldners der steuerbaren Leistung. Wird die Bezugsprovision nach Artikel 5 gekürzt oder gestrichen, so fällt die Differenz dem Kanton zu.
-2
+SGF 631.32
+SGF 631.32
+11)
+SGF 631.32
+12)
+SGF 631.32
+13)
+SGF 631.32
+14)
+SGF 631.32
+9)
+
+10)
+
+5
+
+631.32
+
+Quellensteuer – V
+
 Die Kantonale Steuerverwaltung erstellt jedes Jahr die Abrechnung
-(Art. 170b DStG) der Anteile des Bundes, des Kantons, der Gemeinden, der
-Pfarreien und Kirchgemeinden.
+(Art. 170b DStG 15)) der Anteile des Bundes, des Kantons, der Gemeinden,
+der Pfarreien und Kirchgemeinden.
+2
+
 Art. 10
 Bezugsminima
 1
-Die Quellensteuer wird bei Personen nach den Artikeln 81–84 DStG nicht
-erhoben, wenn die steuerbaren Bruttoeinkünfte weniger betragen als:
-a) 300 Franken pro Veranstaltung: bei Künstlerinnen, Künstlern, Sportlerinnen, Sportlern, Referentinnen und Referenten (Art. 81 DStG);
+Die Quellensteuer wird bei Personen nach den Artikeln 81–84 DStG 16)
+nicht erhoben, wenn die steuerbaren Bruttoeinkünfte weniger betragen als:
+a) 300 Franken pro Veranstaltung: bei Künstlerinnen, Künstlern, Sportlerinnen, Sportlern, Referentinnen und Referenten (Art. 81 DStG 17));
 b) 300 Franken pro Steuerjahr und Schuldner: bei Verwaltungsrätinnen
-und Verwaltungsräten (Art. 82 DStG);
-c) 300 Franken pro Steuerjahr: bei Hypothekargläubigerinnen und Hypothekargläubigern (Art. 83 DStG);
+und Verwaltungsräten (Art. 82 DStG 18));
+c) 300 Franken pro Steuerjahr: bei Hypothekargläubigerinnen und Hypothekargläubigern (Art. 83 DStG 19));
 d) 1000 Franken pro Steuerjahr bei Empfängerinnen und Empfängern von
-Renten (Art. 84 DStG).
+Renten (Art. 84 DStG 20)).
 2
 
 Natürliche Personen mit steuerrechtlichem Wohnsitz oder
@@ -227,23 +268,41 @@ Aufenthalt in der Schweiz
 Art. 11
 Obligatorische nachträgliche ordentliche Veranlagung
 1
-Eine Person wird nach Artikel 73a Abs. 1 Bst. a DStG nachträglich ordentlich veranlagt, wenn ihr Bruttoeinkommen aus unselbstständiger Erwerbstätigkeit in einem Steuerjahr mindestens 120'000 Franken beträgt.
-5
+Eine Person wird nach Artikel 73a Abs. 1 Bst. a DStG 21) nachträglich ordentlich veranlagt, wenn ihr Bruttoeinkommen aus unselbstständiger Erwerbstätigkeit in einem Steuerjahr mindestens 120'000 Franken beträgt.
+Als Bruttoeinkommen aus unselbständiger Erwerbstätigkeit gelten die Einkünfte nach Artikel 72 Abs. 2 Bst. a und b DStG 22).
+3
+Zweiverdienerehepaare werden nachträglich ordentlich veranlagt, wenn das
+Bruttoeinkommen von Ehemann oder Ehefrau in einem Steuerjahr mindestens 120'000 Franken beträgt.
+2
+
+SGF 631.32
+SGF 631.32
+17)
+SGF 631.32
+18)
+SGF 631.32
+19)
+SGF 631.32
+20)
+SGF 631.32
+21)
+SGF 631.32
+22)
+SGF 631.32
+15)
+16)
+
+6
 
 631.32
 
 Quellensteuer – V
 
-Als Bruttoeinkommen aus unselbständiger Erwerbstätigkeit gelten die Einkünfte nach Artikel 72 Abs. 2 Bst. a und b DStG.
-3
-Zweiverdienerehepaare werden nachträglich ordentlich veranlagt, wenn das
-Bruttoeinkommen von Ehemann oder Ehefrau in einem Steuerjahr mindestens 120'000 Franken beträgt.
-4
 Die nachträgliche ordentliche Veranlagung wird bis zum Ende der Quellensteuerpflicht beibehalten, und zwar unabhängig davon, ob das Bruttoeinkommen vorübergehend oder dauernd unter den Mindestbetrag von 120'000 Franken fällt, Eheleute sich scheiden lassen oder sich tatsächlich oder rechtlich
 trennen.
 5
-Bei unterjähriger Steuerpflicht richtet sich die Berechnung des Mindestbetrags nach Artikel 63 Abs. 3 DStG.
-2
+Bei unterjähriger Steuerpflicht richtet sich die Berechnung des Mindestbetrags nach Artikel 63 Abs. 3 DStG 23).
+4
 
 Art. 12
 Nachträgliche ordentliche Veranlagung auf Antrag
@@ -254,14 +313,15 @@ ordentlichen Veranlagung einreichen. Ein gestellter Antrag kann nicht mehr
 zurückgezogen werden.
 2
 Geschiedene sowie tatsächlich oder rechtlich getrennte Eheleute, die nach
-Artikel 73b DStG auf Antrag nachträglich ordentlich veranlagt wurden, werden bis zum Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt.
+Artikel 73b DStG 24) auf Antrag nachträglich ordentlich veranlagt wurden,
+werden bis zum Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt.
 Art. 13
 Regelung von Härtefällen
 1
 Auf Gesuch von quellensteuerpflichtigen Personen, die Unterhaltsbeiträge
-nach Artikel 34 Abs. 1 Bst. c DStG leisten und bei denen der Tarifcode A, B,
-C oder H angewendet wird, kann die Kantonale Steuerverwaltung zur Milderung von Härtefällen bei der Berechnung der Quellensteuer Kinderabzüge bis
-höchstens zur Höhe der Unterhaltsbeiträge berücksichtigen.
+nach Artikel 34 Abs. 1 Bst. c DStG 25) leisten und bei denen der Tarifcode A,
+B, C oder H angewendet wird, kann die Kantonale Steuerverwaltung zur Milderung von Härtefällen bei der Berechnung der Quellensteuer Kinderabzüge
+bis höchstens zur Höhe der Unterhaltsbeiträge berücksichtigen.
 2
 Wurden Unterhaltsbeiträge bei der Anwendung eines dieser Tarifcodes berücksichtigt, so wird die nachträgliche ordentliche Veranlagung nur auf Antrag der quellensteuerpflichtigen Person durchgeführt. Wird die nachträgliche
 ordentliche Veranlagung beantragt, so wird diese bis zum Ende der Quellensteuerpflicht durchgeführt.
@@ -271,7 +331,14 @@ Wechsel von der ordentlichen Besteuerung zur Quellenbesteuerung
 1
 Unterliegt ein Einkommen innerhalb einer Steuerperiode zunächst der ordentlichen Besteuerung und dann der Quellensteuer, so wird die steuerpflichtige Person für das gesamte Jahr und bis zum Ende der Quellensteuerpflicht
 nachträglich ordentlich veranlagt.
-6
+SGF 631.32
+SGF 631.32
+25)
+SGF 631.32
+23)
+24)
+
+7
 
 631.32
 
@@ -303,7 +370,7 @@ oder Aufenthalt in der Schweiz
 Art. 16
 Nachträgliche ordentliche Veranlagung bei Quasi-Ansässigkeit
 1
-Eine Person, die nach Artikel 5 Abs. 1 DStG steuerpflichtig ist und in der
+Eine Person, die nach Artikel 5 Abs. 1 DStG 26) steuerpflichtig ist und in der
 Regel mindestens 90 % ihrer weltweiten Bruttoeinkünfte, einschliesslich der
 Bruttoeinkünfte des Ehemanns oder der Ehefrau, in der Schweiz versteuert
 (Quasi-Ansässigkeit), kann bei der Kantonalen Steuerverwaltung bis zum
@@ -313,11 +380,16 @@ ordentlichen Veranlagung einreichen. Ein gestellter Antrag kann nicht mehr
 zurückgezogen werden.
 2
 Die Kantonale Steuerverwaltung prüft im Veranlagungsverfahren, ob die
-quellensteuerpflichtige Person im Steuerjahr die Voraussetzungen der QuasiAnsässigkeit erfüllt. Dazu ermittelt sie nach den Artikeln 17–24 DStG zuerst
-die weltweiten Bruttoeinkünfte und danach den Anteil der in der Schweiz
+quellensteuerpflichtige Person im Steuerjahr die Voraussetzungen der QuasiAnsässigkeit erfüllt. Dazu ermittelt sie nach den Artikeln 17–24 DStG 27) zuerst die weltweiten Bruttoeinkünfte und danach den Anteil der in der Schweiz
 steuerbaren Bruttoeinkünfte.
 
-7
+26)
+27)
+
+SGF 631.32
+SGF 631.32
+
+8
 
 631.32
 
@@ -333,7 +405,8 @@ Art. 18
 Künstlerinnen und Künstler, Sportlerinnen und Sportler, Referentinnen und Referenten
 1
 Als Tageseinkünfte von im Ausland wohnhaften Künstlerinnen und Künstlern, Sportlerinnen und Sportlern sowie Referentinnen und Referenten gelten
-die Einkünfte nach Artikel 81 Abs. 3 DStG, dividiert durch die Zahl der Auftritts- und Probetage. Zu den Tageseinkünften zählen insbesondere:
+die Einkünfte nach Artikel 81 Abs. 3 DStG 28), dividiert durch die Zahl der
+Auftritts- und Probetage. Zu den Tageseinkünften zählen insbesondere:
 a) die Bruttoeinkünfte einschliesslich aller Zulagen und Nebeneinkünfte
 sowie Naturalleistungen; und
 b) alle vom Veranstalter übernommenen Spesen, Kosten und Quellensteuern.
@@ -346,7 +419,7 @@ Zu den Tageseinkünften gehören auch Vergütungen, die nicht der quellensteuerp
 Art. 19
 Hypothekargläubigerinnen und Hypothekargläubiger
 1
-Als steuerbare Einkünfte von im Ausland ansässigen Hypothekargläubigerinnen und Hypothekargläubigern gelten die Bruttoeinkünfte aus Forderungen nach Artikel 83 DStG. Dazu gehören auch Zinsen, die nicht der quellensteuerpflichtigen Person selber, sondern einer Drittperson zufliessen.
+Als steuerbare Einkünfte von im Ausland ansässigen Hypothekargläubigerinnen und Hypothekargläubigern gelten die Bruttoeinkünfte aus Forderungen nach Artikel 83 DStG 29). Dazu gehören auch Zinsen, die nicht der quellensteuerpflichtigen Person selber, sondern einer Drittperson zufliessen.
 Art. 20
 
 Im Ausland wohnhafte Empfängerinnen und Empfänger von
@@ -354,14 +427,20 @@ Renten aus Vorsorge
 1
 Soweit keine abweichende staatsvertragliche Regelung besteht, unterliegen
 die Renten von im Ausland wohnhaften Empfängerinnen und Empfängern
-nach Artikel 84 DStG der Quellensteuer.
+nach Artikel 84 DStG 30) der Quellensteuer.
 2
 Wird die Quellensteuer nicht erhoben, weil die Besteuerung dem andern
 Vertragsstaat zusteht, so hat sich der Schuldner der steuerbaren Leistung den
 ausländischen Wohnsitz der Empfängerin oder des Empfängers schriftlich
 bestätigen zu lassen und diesen periodisch zu überprüfen.
+SGF 631.32
+SGF 631.32
+30)
+SGF 631.32
+28)
+29)
 
-8
+9
 
 631.32
 
@@ -371,8 +450,9 @@ Art. 21
 
 Im Ausland wohnhafte Empfängerinnen und Empfänger von Kapitalleistungen aus Vorsorge
 1
-Kapitalleistungen an im Ausland wohnhafte Empfängerinnen und Empfänger nach Artikel 84 Abs. 1 Bst. a und b DStG unterliegen ungeachtet staatsvertraglicher Regelungen immer der Quellensteuer nach Artikel 84 Abs. 3
-und 3bis. Der Tarif wird im Anhang 1 festgelegt.
+Kapitalleistungen an im Ausland wohnhafte Empfängerinnen und Empfänger nach Artikel 84 Abs. 1 Bst. a und b DStG 31) unterliegen ungeachtet
+staatsvertraglicher Regelungen immer der Quellensteuer nach Artikel 84 Abs.
+3 und 3bis. Der Tarif wird im Anhang 1 festgelegt.
 2
 Die erhobene Quellensteuer wird zinslos zurückerstattet, wenn die Empfängerin oder der Empfänger der Kapitalleistung:
 a) innerhalb von drei Jahren seit Auszahlung einen entsprechenden Antrag
@@ -387,26 +467,35 @@ ansässige Person ist.
 Art. 22
 Liegenschaftsvermittlerinnen und Liegenschaftsvermittler
 1
-Die steuerbaren Einkünfte der Liegenschaftsvermittlerinnen und Liegenschaftsvermittler gemäss Artikel 86 DStG sind Bruttoeinkünfte. Dazu zählen
-ebenfalls die Einkünfte, die nicht direkt der steuerpflichtigen Person, sondern
-Dritten zukommen.
+Die steuerbaren Einkünfte der Liegenschaftsvermittlerinnen und Liegenschaftsvermittler gemäss Artikel 86 DStG 32) sind Bruttoeinkünfte. Dazu zählen ebenfalls die Einkünfte, die nicht direkt der steuerpflichtigen Person,
+sondern Dritten zukommen.
 4
 
-Vereinfachtes Abrechnungsverfahren nach Artikel 38a DStG
+Vereinfachtes Abrechnungsverfahren nach Artikel 38a DStG 33)
 
 Art. 23
 Anwendbares Recht
 1
-Sofern sich aus Artikel 38a DStG und aus den Bestimmungen dieses
-Abschnitts nichts anderes ergibt, gelten die Bestimmungen des DStG über die
-Quellensteuer und die Bestimmungen dieser Verordnung sinngemäss auch im
-Verfahren der vereinfachten Abrechnung.
+Sofern sich aus Artikel 38a DStG 34) und aus den Bestimmungen dieses
+Abschnitts nichts anderes ergibt, gelten die Bestimmungen des DStG 35) über
+die Quellensteuer und die Bestimmungen dieser Verordnung sinngemäss
+auch im Verfahren der vereinfachten Abrechnung.
 Art. 24
 Besteuerungsgrundlage
 1
 Die Steuer wird auf der Grundlage des vom Arbeitgeber der AHV-Ausgleichskasse gemeldeten Bruttolohns erhoben.
+SGF 631.32
+SGF 631.32
+33)
+SGF 631.32
+34)
+SGF 631.32
+35)
+SGF 631.32
+31)
+32)
 
-9
+10
 
 631.32
 
@@ -416,8 +505,8 @@ Art. 25
 Ablieferung der Quellensteuer durch den Arbeitgeber
 1
 Für die Abrechnung und die Ablieferung der Quellensteuer an die zuständige AHV-Ausgleichskasse gelten die Bestimmungen der Verordnung vom
-31. Oktober 1947 über die Alters- und Hinterlassenenversicherung über das
-vereinfachte Abrechnungsverfahren sinngemäss.
+31. Oktober 1947 über die Alters- und Hinterlassenenversicherung 36) über
+das vereinfachte Abrechnungsverfahren sinngemäss.
 2
 Wird die Steuer auf Mahnung der AHV-Ausgleichskasse hin nicht abgeliefert, so erstattet diese der Kantonalen Steuerverwaltung Meldung. Die Kantonale Steuerverwaltung bezieht die Steuer nach den Vorschriften der Steuergesetzgebung.
 Art. 26
@@ -426,22 +515,29 @@ Art. 26
 Die AHV-Ausgleichskasse überweist die von den Arbeitnehmerinnen und
 Arbeitnehmern mit Wohnsitz im Kanton Freiburg einkassierten Steuerzahlungen nach Abzug der ihr zustehenden Bezugsprovision (Art. 3 Abs. 5 der
 Verordnung vom 6. September 2006 zur Bekämpfung der Schwarzarbeit
-[SR 822.411]) an die Kantonale Steuerverwaltung.
+[SR 822.411] 37)) an die Kantonale Steuerverwaltung.
 Art. 27
 Aufteilung der Steuer
 1
 Nach Zuweisung des Anteils für die direkte Bundessteuer (Art. 37a des
 Bundesgesetzes vom 14. Dezember 1990 über die direkte Bundessteuer
-[SR 642.11]) wird die im vereinfachten Verfahren bezogene Steuer nach dem
-Verteilschlüssel nach Artikel 9 auf Kanton, Gemeinden sowie Pfarreien oder
-Kirchgemeinden aufgeteilt.
+[SR 642.11] 38)) wird die im vereinfachten Verfahren bezogene Steuer nach
+dem Verteilschlüssel nach Artikel 9 auf Kanton, Gemeinden sowie Pfarreien
+oder Kirchgemeinden aufgeteilt.
 
 ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 Anhang 1:
 
 Tarife (Art. 1 Abs. 2)
 
-10
+SR 831.101
+SR 822.411
+38)
+SR 642.11
+36)
+37)
+
+11
 
 631.32
 
@@ -456,6 +552,7 @@ Beschluss
 28.11.2023
 28.11.2023
 26.11.2024
+18.11.2025
 
 Berührtes Element
 Erlass
@@ -464,6 +561,7 @@ Art. 15 Abs. 2
 Anhang 1
 Anhang 1
 Art. 16 Abs. 1
+Anhang 1
 Anhang 1
 Anhang 1
 
@@ -476,6 +574,7 @@ Inhalt geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Inkrafttreten
 01.01.2021
@@ -486,6 +585,7 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2025
+01.01.2026
 
 Quelle (ASF seit 2002)
 2020_178
@@ -496,6 +596,7 @@ Quelle (ASF seit 2002)
 2023_111
 2023_111
 2024_099
+2025_087
 
 Inkrafttreten
 01.01.2021
@@ -506,6 +607,7 @@ Inkrafttreten
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
 
 Quelle (ASF seit 2002)
 2020_178
@@ -516,6 +618,7 @@ Quelle (ASF seit 2002)
 2022_123
 2023_111
 2024_099
+2025_087
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -527,12 +630,14 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -547,8 +652,9 @@ Beschluss
 29.11.2022
 28.11.2023
 26.11.2024
+18.11.2025
 
-11
+12
 
 631.32
 
@@ -1039,10 +1145,10 @@ Kind
 21 000
 
 0,00
-0,62
-0,73
-0,84
-0,96
+0,60
+0,71
+0,82
+0,94
 
 1 751
 1 801
@@ -1080,11 +1186,11 @@ Kind
 23 400
 24 000
 
-1,09
-1,21
-1,35
-1,48
-1,62
+1,06
+1,15
+1,28
+1,41
+1,55
 
 2 001
 2 051
@@ -1122,11 +1228,11 @@ Kind
 26 400
 27 000
 
-1,76
-1,90
-2,05
-2,21
-2,38
+1,69
+1,83
+1,98
+2,13
+2,30
 
 2 251
 2 301
@@ -1164,11 +1270,11 @@ Kind
 29 400
 30 000
 
-2,54
-2,71
-2,88
-3,05
-3,22
+2,46
+2,63
+2,80
+2,96
+3,13
 
 5
 
@@ -1221,11 +1327,11 @@ Kind
 32 400
 33 000
 
-3,39
-3,56
-3,83
-4,01
-4,26
+3,30
+3,48
+3,65
+3,92
+4,09
 
 2 751
 2 801
@@ -1263,11 +1369,11 @@ Kind
 35 400
 36 000
 
-4,38
-4,58
-4,70
-4,90
-5,02
+4,31
+4,43
+4,63
+4,75
+4,95
 
 3 001
 3 051
@@ -1305,11 +1411,11 @@ Kind
 38 400
 39 000
 
-5,22
-5,34
-5,54
-5,66
-5,86
+5,07
+5,27
+5,40
+5,60
+5,72
 
 3 251
 3 301
@@ -1347,11 +1453,11 @@ Kind
 41 400
 42 000
 
-5,98
-6,19
-6,31
-6,51
-6,63
+5,92
+6,04
+6,24
+6,36
+6,56
 
 3 501
 3 551
@@ -1389,11 +1495,11 @@ Kind
 44 400
 45 000
 
-6,83
-6,95
-7,15
-7,27
-7,47
+6,68
+6,88
+7,00
+7,20
+7,32
 
 3 751
 3 801
@@ -1431,11 +1537,11 @@ Kind
 47 400
 48 000
 
-7,59
-7,79
-7,91
-8,08
-8,18
+7,52
+7,64
+7,84
+7,95
+8,12
 
 4 001
 4 051
@@ -1473,11 +1579,11 @@ Kind
 50 400
 51 000
 
-8,35
-8,44
-8,61
-8,70
-8,87
+8,21
+8,38
+8,48
+8,65
+8,74
 
 4 251
 4 301
@@ -1515,11 +1621,11 @@ Kind
 53 400
 54 000
 
-8,96
-9,13
-9,22
-9,39
-9,48
+8,91
+9,00
+9,17
+9,26
+9,43
 
 4 501
 4 551
@@ -1557,11 +1663,11 @@ Kind
 56 400
 57 000
 
-9,65
-9,74
-9,87
-9,96
-10,09
+9,52
+9,69
+9,78
+9,91
+10,00
 
 4 751
 4 801
@@ -1599,11 +1705,11 @@ Kind
 59 400
 60 000
 
+10,09
 10,18
 10,27
 10,36
 10,45
-10,55
 
 6
 
@@ -1656,11 +1762,11 @@ Kind
 62 400
 63 000
 
+10,56
 10,66
-10,76
-10,86
+10,77
+10,87
 10,97
-11,07
 
 5 251
 5 301
@@ -1698,11 +1804,11 @@ Kind
 65 400
 66 000
 
-11,17
-11,28
-11,38
-11,47
-11,54
+11,08
+11,18
+11,24
+11,35
+11,43
 
 5 501
 5 551
@@ -1740,11 +1846,11 @@ Kind
 68 400
 69 000
 
-11,62
-11,69
-11,76
+11,51
+11,58
+11,65
+11,73
 11,80
-11,88
 
 5 751
 5 801
@@ -1782,11 +1888,11 @@ Kind
 71 400
 72 000
 
-11,95
-12,02
-12,09
-12,16
-12,20
+11,87
+11,91
+11,98
+12,06
+12,13
 
 6 001
 6 051
@@ -1824,11 +1930,11 @@ Kind
 74 400
 75 000
 
-12,27
-12,34
-12,41
-12,48
-12,55
+12,20
+12,24
+12,31
+12,38
+12,45
 
 6 251
 6 301
@@ -1866,11 +1972,11 @@ Kind
 77 400
 78 000
 
-12,59
-12,66
-12,73
-12,80
-12,87
+12,52
+12,56
+12,62
+12,69
+12,76
 
 6 501
 6 551
@@ -1908,11 +2014,11 @@ Kind
 80 400
 81 000
 
-12,94
-12,98
-13,05
-13,12
-13,18
+12,84
+12,88
+12,95
+13,02
+13,08
 
 6 751
 6 801
@@ -1950,11 +2056,11 @@ Kind
 83 400
 84 000
 
-13,25
-13,32
-13,36
-13,43
-13,50
+13,15
+13,22
+13,26
+13,33
+13,40
 
 7 001
 7 051
@@ -1992,11 +2098,11 @@ Kind
 86 400
 87 000
 
-13,56
+13,47
+13,53
+13,57
 13,63
-13,69
-13,72
-13,79
+13,70
 
 7 251
 7 301
@@ -2034,11 +2140,11 @@ Kind
 89 400
 90 000
 
-13,85
-13,91
+13,76
+13,82
+13,86
+13,92
 13,98
-14,04
-14,07
 
 7
 
@@ -2091,11 +2197,11 @@ Kind
 92 400
 93 000
 
+14,05
+14,11
 14,14
-14,20
-14,26
-14,32
-14,38
+14,21
+14,27
 
 7 751
 7 801
@@ -2133,11 +2239,11 @@ Kind
 95 400
 96 000
 
-14,42
-14,48
-14,54
-14,60
-14,66
+14,33
+14,39
+14,43
+14,49
+14,55
 
 8 001
 8 051
@@ -2175,11 +2281,11 @@ Kind
 98 400
 99 000
 
-14,72
-14,78
+14,61
+14,67
+14,70
+14,76
 14,82
-14,88
-14,96
 
 8 251
 8 301
@@ -2217,11 +2323,11 @@ Kind
 101 400
 102 000
 
-15,03
-15,11
-15,18
-15,23
-15,28
+14,90
+14,97
+15,05
+15,10
+15,17
 
 8 501
 8 551
@@ -2259,11 +2365,11 @@ Kind
 104 400
 105 000
 
+15,23
+15,28
 15,34
-15,39
-15,44
-15,50
-15,53
+15,37
+15,42
 
 8 751
 8 801
@@ -2301,11 +2407,11 @@ Kind
 107 400
 108 000
 
+15,47
+15,53
 15,58
-15,64
-15,69
-15,75
-15,80
+15,62
+15,66
 
 9 001
 9 051
@@ -2343,11 +2449,11 @@ Kind
 110 400
 111 000
 
+15,72
+15,77
 15,83
-15,88
-15,94
-15,99
-16,04
+15,86
+15,91
 
 9 251
 9 301
@@ -2385,11 +2491,11 @@ Kind
 113 400
 114 000
 
+15,97
+16,02
+16,07
 16,10
-16,13
-16,18
-16,23
-16,28
+16,15
 
 9 501
 9 551
@@ -2427,11 +2533,11 @@ Kind
 116 400
 117 000
 
-16,33
-16,38
-16,41
-16,46
-16,52
+16,21
+16,26
+16,31
+16,34
+16,39
 
 9 751
 9 801
@@ -2463,11 +2569,11 @@ Kind
 119 400
 120 000
 
+16,44
+16,49
+16,54
 16,57
 16,62
-16,66
-16,69
-16,74
 
 8
 
@@ -2520,11 +2626,11 @@ Kind
 122 400
 123 000
 
-16,79
-16,84
-16,89
-16,94
-16,96
+16,67
+16,72
+16,77
+16,82
+16,85
 
 10 251
 10 301
@@ -2562,11 +2668,11 @@ Kind
 125 400
 126 000
 
-17,01
-17,06
-17,11
-17,16
-17,20
+16,89
+16,94
+16,99
+17,04
+17,07
 
 10 501
 10 551
@@ -2604,11 +2710,11 @@ Kind
 128 400
 129 000
 
-17,23
+17,11
+17,16
+17,21
+17,26
 17,28
-17,32
-17,37
-17,42
 
 10 751
 10 801
@@ -2646,11 +2752,11 @@ Kind
 131 400
 132 000
 
-17,46
+17,33
+17,38
+17,42
+17,47
 17,49
-17,53
-17,58
-17,63
 
 11 001
 11 051
@@ -2688,11 +2794,11 @@ Kind
 134 400
 135 000
 
+17,54
+17,58
+17,63
 17,67
-17,72
-17,76
-17,80
-17,84
+17,71
 
 11 251
 11 301
@@ -2730,11 +2836,11 @@ Kind
 137 400
 138 000
 
+17,75
+17,80
+17,84
 17,88
-17,92
-17,97
-18,01
-18,06
+17,93
 
 11 501
 11 551
@@ -2772,11 +2878,11 @@ Kind
 140 400
 141 000
 
-18,11
-18,16
-18,22
-18,26
-18,31
+17,97
+18,02
+18,08
+18,13
+18,17
 
 11 751
 11 801
@@ -2814,11 +2920,11 @@ Kind
 143 400
 144 000
 
-18,36
-18,41
-18,46
-18,51
-18,56
+18,22
+18,27
+18,32
+18,37
+18,42
 
 12 001
 12 051
@@ -2856,11 +2962,11 @@ Kind
 146 400
 147 000
 
-18,60
-18,65
-18,70
-18,75
-18,79
+18,47
+18,52
+18,56
+18,61
+18,66
 
 12 251
 12 301
@@ -2898,11 +3004,11 @@ Kind
 149 400
 150 000
 
-18,84
-18,89
-18,94
-18,98
-19,03
+18,71
+18,75
+18,80
+18,85
+18,90
 
 9
 
@@ -3283,7 +3389,7 @@ Kind
 0,00
 0,00
 0,00
-0,48
+0,47
 0,50
 
 0,00
@@ -3358,10 +3464,10 @@ Kind
 23 400
 24 000
 
-0,53
-0,56
+0,52
+0,55
 0,58
-0,61
+0,60
 0,63
 
 0,00
@@ -3437,10 +3543,10 @@ Kind
 27 000
 
 0,65
-0,67
-0,69
-0,71
-0,74
+0,66
+0,68
+0,70
+0,72
 
 0,00
 0,00
@@ -3514,11 +3620,11 @@ Kind
 29 400
 30 000
 
-0,80
-0,88
-0,94
-1,02
-1,08
+0,79
+0,85
+0,93
+0,99
+1,04
 
 0,00
 0,00
@@ -3670,17 +3776,17 @@ Kind
 32 400
 33 000
 
-1,16
-1,22
-1,31
-1,36
-1,43
+1,12
+1,19
+1,27
+1,33
+1,42
 
 0,00
 0,00
 0,00
-0,30
-0,32
+0,00
+0,31
 
 0,00
 0,00
@@ -3724,16 +3830,16 @@ Kind
 35 400
 36 000
 
-1,51
-1,58
-1,67
-1,73
-1,83
+1,48
+1,54
+1,63
+1,70
+1,79
 
-0,35
-0,37
-0,39
-0,41
+0,34
+0,36
+0,38
+0,40
 0,42
 
 0,00
@@ -3784,17 +3890,17 @@ Kind
 38 400
 39 000
 
-1,89
-1,99
-2,10
-2,16
-2,30
+1,85
+1,95
+2,06
+2,12
+2,26
 
-0,44
+0,43
+0,45
 0,46
-0,47
-0,49
-0,52
+0,48
+0,50
 
 0,00
 0,00
@@ -3850,17 +3956,17 @@ Kind
 41 400
 42 000
 
-2,37
-2,52
-2,59
-2,74
-2,81
+2,33
+2,48
+2,55
+2,70
+2,77
 
-0,57
-0,62
-0,68
-0,72
-0,77
+0,55
+0,60
+0,65
+0,70
+0,74
 
 0,00
 0,00
@@ -3922,23 +4028,23 @@ Kind
 44 400
 45 000
 
-2,96
-3,03
-3,15
-3,25
-3,38
+2,92
+2,98
+3,05
+3,21
+3,28
 
-0,83
-0,88
-0,95
-1,00
-1,07
+0,80
+0,85
+0,92
+0,97
+1,04
 
 0,00
 0,00
 0,00
-0,22
-0,24
+0,00
+0,23
 
 0,00
 0,00
@@ -4000,23 +4106,23 @@ Kind
 47 400
 48 000
 
-3,48
-3,61
-3,71
-3,84
-3,96
+3,44
+3,51
+3,67
+3,73
+3,86
 
-1,12
-1,19
-1,24
-1,29
-1,37
+1,08
+1,14
+1,21
+1,26
+1,34
 
 0,25
-0,27
-0,29
+0,26
+0,28
 0,30
-0,32
+0,31
 
 0,00
 0,00
@@ -4078,23 +4184,23 @@ Kind
 50 400
 51 000
 
-4,10
-4,21
-4,34
-4,43
-4,60
+3,98
+4,12
+4,24
+4,38
+4,49
 
-1,42
-1,50
-1,59
-1,67
-1,77
+1,39
+1,47
+1,56
+1,61
+1,73
 
-0,33
+0,32
+0,34
 0,35
-0,36
+0,37
 0,38
-0,40
 
 0,00
 0,00
@@ -4156,23 +4262,23 @@ Kind
 53 400
 54 000
 
-4,69
-4,86
-4,95
-5,11
-5,17
+4,64
+4,71
+4,88
+4,97
+5,12
 
-1,85
-1,94
-2,03
-2,12
-2,18
+1,79
+1,90
+1,97
+2,09
+2,15
 
-0,44
-0,48
-0,52
-0,56
-0,61
+0,42
+0,46
+0,49
+0,54
+0,58
 
 0,00
 0,00
@@ -4234,23 +4340,23 @@ Kind
 56 400
 57 000
 
-5,29
-5,33
-5,39
-5,51
-5,57
+5,18
+5,30
+5,36
+5,45
+5,52
 
-2,31
-2,37
-2,50
-2,56
-2,69
+2,20
+2,33
+2,39
+2,52
+2,59
 
-0,65
-0,70
-0,75
-0,78
-0,84
+0,63
+0,67
+0,72
+0,76
+0,82
 
 0,00
 0,00
@@ -4312,29 +4418,29 @@ Kind
 59 400
 60 000
 
-5,69
-5,75
-5,87
-5,93
-6,05
+5,62
+5,70
+5,80
+5,88
+5,98
 
-2,76
-2,89
-2,95
-3,06
-3,15
+2,72
+2,78
+2,92
+2,97
+3,08
 
-0,88
-0,94
-0,99
-1,05
-1,10
+0,86
+0,90
+0,96
+1,01
+1,07
 
-0,17
+0,00
+0,18
 0,19
 0,20
 0,21
-0,22
 
 0,00
 0,00
@@ -4475,29 +4581,29 @@ Kind
 62 400
 63 000
 
-6,11
-6,19
-6,27
+6,06
+6,14
+6,20
+6,32
 6,37
-6,44
 
-3,27
-3,36
-3,48
-3,57
-3,69
+3,18
+3,29
+3,38
+3,50
+3,59
 
-1,16
-1,21
+1,12
+1,18
+1,25
 1,30
-1,35
-1,43
+1,40
 
+0,23
 0,24
 0,25
-0,26
 0,27
-0,29
+0,28
 
 0,00
 0,00
@@ -4529,29 +4635,29 @@ Kind
 65 400
 66 000
 
-6,54
-6,62
-6,72
-6,79
-6,89
+6,49
+6,55
+6,67
+6,71
+6,76
 
-3,78
-3,90
-3,96
-4,10
-4,15
+3,70
+3,77
+3,91
+3,98
+4,11
 
-1,50
-1,58
-1,65
-1,74
-1,81
+1,45
+1,55
+1,60
+1,70
+1,76
 
+0,29
 0,30
-0,32
-0,35
+0,33
+0,36
 0,39
-0,42
 
 0,00
 0,00
@@ -4589,29 +4695,29 @@ Kind
 68 400
 69 000
 
-6,97
-7,05
+6,88
+6,94
+7,06
 7,10
-7,19
-7,23
+7,18
 
-4,25
+4,16
+4,26
 4,30
-4,40
-4,44
-4,49
+4,38
+4,45
 
-1,90
+1,80
+1,91
 1,97
-2,05
-2,11
-2,22
+2,08
+2,13
 
-0,45
+0,43
+0,46
 0,49
-0,52
+0,53
 0,57
-0,60
 
 0,00
 0,00
@@ -4655,35 +4761,35 @@ Kind
 71 400
 72 000
 
-7,30
+7,24
+7,27
 7,35
-7,43
-7,46
-7,52
+7,40
+7,44
 
-4,59
-4,64
+4,52
+4,57
+4,68
 4,71
-4,78
-4,87
+4,76
 
-2,27
-2,37
-2,45
-2,55
-2,60
+2,22
+2,30
+2,38
+2,44
+2,56
 
-0,63
+0,61
+0,65
 0,68
-0,71
-0,75
-0,80
+0,73
+0,76
 
+0,00
 0,00
 0,00
 0,14
 0,15
-0,16
 
 0,00
 0,00
@@ -4727,35 +4833,35 @@ Kind
 74 400
 75 000
 
-7,59
+7,51
+7,56
 7,63
-7,68
-7,75
-7,80
+7,67
+7,72
 
+4,87
 4,90
-5,01
+4,99
 5,06
-5,16
-5,20
+5,15
 
-2,72
-2,78
-2,83
+2,61
+2,71
+2,79
+2,88
 2,95
-3,02
 
-0,84
-0,88
+0,80
+0,85
+0,89
 0,93
-0,97
-1,03
+0,98
 
+0,16
 0,17
 0,18
 0,19
 0,20
-0,21
 
 0,00
 0,00
@@ -4805,35 +4911,35 @@ Kind
 77 400
 78 000
 
-7,84
-7,91
+7,79
+7,83
+7,88
 7,96
-8,04
-8,08
+8,00
 
+5,18
 5,29
-5,35
-5,43
+5,34
+5,41
 5,48
-5,58
 
-3,14
-3,20
-3,30
-3,39
-3,46
+3,07
+3,12
+3,19
+3,31
+3,38
 
+1,04
 1,09
-1,16
+1,17
 1,21
 1,28
-1,32
 
+0,21
 0,22
 0,23
 0,24
-0,25
-0,28
+0,26
 
 0,00
 0,00
@@ -4883,35 +4989,35 @@ Kind
 80 400
 81 000
 
+8,06
 8,14
-8,22
-8,26
+8,18
+8,24
 8,32
-8,40
 
-5,63
-5,67
-5,77
-5,82
-5,89
+5,57
+5,60
+5,71
+5,76
+5,79
 
-3,51
-3,60
-3,65
+3,46
+3,52
+3,59
+3,63
 3,72
-3,78
 
+1,34
 1,41
 1,45
-1,50
+1,54
 1,59
-1,64
 
+0,28
 0,30
 0,33
 0,36
 0,38
-0,41
 
 0,00
 0,00
@@ -4961,35 +5067,35 @@ Kind
 83 400
 84 000
 
-8,45
-8,50
-8,57
-8,63
-8,67
+8,36
+8,42
+8,49
+8,55
+8,59
 
-5,93
-6,00
-6,05
-6,08
-6,15
+5,87
+5,94
+5,97
+6,02
+6,09
 
-3,86
-3,89
-3,99
-4,03
-4,13
+3,77
+3,84
+3,90
+3,98
+4,01
 
-1,71
+1,63
+1,73
 1,78
-1,86
-1,90
-2,00
+1,85
+1,92
 
+0,42
 0,45
-0,48
-0,50
+0,47
+0,51
 0,54
-0,57
 
 0,00
 0,00
@@ -5039,39 +5145,39 @@ Kind
 86 400
 87 000
 
-8,75
-8,80
-8,86
-8,90
-8,95
+8,67
+8,73
+8,77
+8,83
+8,88
 
-6,20
-6,23
-6,30
-6,35
-6,42
+6,12
+6,17
+6,24
+6,28
+6,32
 
+4,11
 4,16
-4,21
-4,30
-4,34
-4,42
+4,19
+4,29
+4,33
 
-2,06
-2,16
+2,00
+2,05
+2,15
 2,20
-2,29
-2,36
+2,28
 
-0,60
+0,57
+0,61
 0,64
-0,68
+0,67
 0,72
-0,75
 
+0,00
 0,12
 0,13
-0,14
 0,14
 0,15
 
@@ -5117,41 +5223,41 @@ Kind
 89 400
 90 000
 
-9,01
-9,05
-9,10
-9,16
-9,21
+8,91
+8,98
+9,03
+9,07
+9,13
 
+6,40
 6,47
-6,55
-6,63
+6,53
+6,61
 6,69
-6,77
 
-4,48
-4,56
-4,60
-4,70
-4,74
+4,43
+4,46
+4,54
+4,61
+4,68
 
+2,35
 2,44
-2,50
-2,60
-2,66
-2,71
+2,49
+2,59
+2,65
 
-0,79
+0,75
+0,78
 0,83
 0,89
 0,92
-0,99
 
+0,15
 0,16
 0,17
 0,18
 0,19
-0,20
 
 0,00
 0,00
@@ -5280,41 +5386,41 @@ Kind
 92 400
 93 000
 
-9,25
-9,31
-9,36
-9,40
-9,46
+9,18
+9,22
+9,28
+9,33
+9,37
 
-6,85
-6,91
-6,99
-7,05
-7,13
+6,74
+6,83
+6,89
+6,96
+7,02
 
-4,81
-4,87
-4,96
-5,02
-5,06
+4,72
+4,82
+4,86
+4,94
+5,00
 
-2,82
-2,88
-2,95
-3,00
-3,07
+2,76
+2,81
+2,87
+2,96
+2,99
 
+0,99
 1,03
-1,09
+1,10
 1,14
 1,20
-1,26
 
+0,20
 0,20
 0,22
 0,24
 0,26
-0,29
 
 0,00
 0,00
@@ -5334,41 +5440,41 @@ Kind
 95 400
 96 000
 
-9,51
+9,43
+9,48
+9,54
 9,58
-9,61
-9,66
-9,72
+9,62
 
-7,18
-7,26
-7,34
-7,40
-7,48
+7,11
+7,15
+7,23
+7,32
+7,38
 
-5,13
-5,17
-5,21
-5,27
-5,32
+5,05
+5,11
+5,15
+5,19
+5,25
 
-3,13
-3,19
-3,23
-3,32
-3,36
+3,06
+3,12
+3,18
+3,22
+3,30
 
-1,32
+1,25
+1,31
 1,36
 1,44
 1,48
-1,53
 
+0,28
 0,31
 0,34
 0,36
 0,38
-0,42
 
 0,00
 0,00
@@ -5394,47 +5500,47 @@ Kind
 98 400
 99 000
 
-9,76
-9,81
+9,69
+9,72
+9,77
+9,83
 9,87
-9,91
-9,95
 
-7,55
-7,62
-7,66
-7,74
-7,81
+7,46
+7,52
+7,60
+7,64
+7,71
 
-5,38
-5,42
-5,46
-5,53
-5,56
+5,30
+5,34
+5,40
+5,45
+5,51
 
-3,42
-3,48
-3,55
-3,59
-3,67
+3,34
+3,41
+3,47
+3,53
+3,57
 
+1,52
 1,61
-1,66
+1,65
 1,72
-1,79
-1,86
+1,78
 
+0,42
 0,44
 0,47
 0,50
 0,53
-0,56
 
 0,00
 0,00
 0,00
+0,00
 0,10
-0,11
 
 8 300
 8 350
@@ -5460,47 +5566,47 @@ Kind
 101 400
 102 000
 
+9,91
+9,97
 10,01
 10,06
-10,09
-10,15
-10,20
+10,12
 
-7,88
-7,92
-8,00
-8,05
-8,11
+7,78
+7,83
+7,90
+7,97
+8,01
 
-5,61
-5,67
-5,72
-5,79
-5,85
+5,54
+5,59
+5,65
+5,69
+5,77
 
-3,71
-3,80
-3,83
-3,88
-3,96
+3,66
+3,70
+3,74
+3,82
+3,87
 
+1,85
 1,90
 1,99
-2,04
-2,14
-2,18
+2,03
+2,11
 
+0,55
 0,59
 0,62
 0,65
 0,69
-0,72
 
+0,11
 0,12
 0,13
 0,13
 0,14
-0,15
 
 –
 –
@@ -5532,47 +5638,47 @@ Kind
 104 400
 105 000
 
+10,15
+10,20
 10,26
-10,29
+10,30
 10,34
-10,40
-10,43
 
-8,16
-8,24
-8,30
-8,34
-8,42
+8,09
+8,14
+8,18
+8,25
+8,32
 
-5,94
-5,97
-6,07
-6,12
-6,22
+5,83
+5,91
+5,95
+6,05
+6,09
 
-4,00
-4,07
-4,13
-4,21
-4,24
+3,93
+3,99
+4,06
+4,10
+4,18
 
-2,26
-2,33
-2,40
+2,17
+2,25
+2,30
+2,39
 2,45
-2,55
 
-0,78
+0,72
+0,77
 0,81
 0,86
-0,91
-0,96
+0,89
 
+0,15
 0,16
 0,16
 0,17
 0,18
-0,19
 
 8 751
 8 801
@@ -5610,47 +5716,47 @@ Kind
 107 400
 108 000
 
+10,40
+10,44
 10,48
 10,54
 10,58
-10,61
-10,68
 
-8,47
-8,51
-8,57
-8,62
-8,68
+8,37
+8,43
+8,48
+8,54
+8,58
 
-6,25
-6,34
-6,40
-6,48
-6,52
+6,17
+6,23
+6,31
+6,35
+6,45
 
-4,33
-4,37
-4,43
-4,47
-4,53
+4,23
+4,29
+4,35
+4,42
+4,45
 
-2,59
-2,62
-2,69
-2,73
-2,79
+2,49
+2,57
+2,61
+2,67
+2,72
 
-1,00
-1,06
-1,10
+0,96
+0,99
+1,04
+1,09
 1,15
-1,20
 
+0,19
 0,21
 0,23
 0,25
-0,28
-0,30
+0,27
 
 9 001
 9 051
@@ -5688,47 +5794,47 @@ Kind
 110 400
 111 000
 
+10,61
+10,68
 10,73
 10,76
 10,83
-10,88
-10,94
 
-8,72
-8,77
-8,83
-8,87
-8,91
+8,63
+8,69
+8,73
+8,78
+8,84
 
-6,61
-6,65
-6,68
-6,78
-6,83
+6,50
+6,54
+6,62
+6,66
+6,74
 
-4,58
-4,61
-4,67
-4,71
-4,75
+4,50
+4,56
+4,59
+4,64
+4,69
 
-2,84
-2,90
-2,95
-3,01
-3,05
+2,78
+2,81
+2,89
+2,93
+2,99
 
+1,18
 1,26
 1,30
-1,37
+1,33
 1,41
-1,49
 
+0,29
 0,32
-0,34
-0,37
+0,33
+0,36
 0,39
-0,42
 
 9 251
 9 301
@@ -5766,47 +5872,47 @@ Kind
 113 400
 114 000
 
+10,88
+10,91
 10,98
-11,02
-11,09
-11,12
-11,17
+11,03
+11,06
 
+8,88
+8,92
 8,98
 9,02
-9,06
-9,12
-9,17
+9,07
 
+6,80
+6,89
 6,93
-6,97
-7,05
-7,12
-7,19
+7,02
+7,07
 
-4,81
-4,85
+4,74
+4,77
+4,83
+4,88
 4,91
-4,95
-4,99
 
-3,13
-3,16
-3,23
-3,28
-3,35
+3,04
+3,10
+3,15
+3,21
+3,25
 
-1,53
-1,57
-1,65
-1,69
-1,76
+1,45
+1,51
+1,56
+1,63
+1,67
 
+0,41
 0,44
-0,48
-0,50
+0,46
+0,49
 0,52
-0,56
 
 9 501
 9 551
@@ -5844,47 +5950,47 @@ Kind
 116 400
 117 000
 
-11,23
-11,28
+11,12
+11,17
+11,24
+11,27
 11,32
-11,38
-11,43
 
+9,13
+9,17
 9,21
-9,27
-9,31
-9,37
-9,41
+9,28
+9,32
 
-7,24
-7,34
-7,39
-7,46
-7,52
+7,15
+7,21
+7,29
+7,33
+7,43
 
+4,97
+5,02
 5,05
-5,09
-5,18
-5,23
-5,33
+5,15
+5,21
 
-3,38
-3,46
-3,50
-3,53
-3,61
+3,33
+3,36
+3,40
+3,48
+3,52
 
-1,82
-1,89
-1,93
-2,01
-2,06
+1,75
+1,79
+1,88
+1,92
+1,99
 
-0,58
+0,55
+0,57
 0,61
-0,66
+0,64
 0,69
-0,72
 
 9 751
 9 801
@@ -5916,47 +6022,47 @@ Kind
 119 400
 120 000
 
+11,38
+11,42
 11,46
 11,52
-11,57
-11,63
-11,67
+11,56
 
-9,46
-9,53
+9,36
+9,43
+9,48
+9,52
 9,58
-9,62
-9,68
 
-7,60
-7,64
-7,74
-7,79
-7,85
+7,48
+7,52
+7,61
+7,66
+7,76
 
-5,36
-5,46
-5,52
-5,60
-5,66
+5,28
+5,34
+5,44
+5,48
+5,58
 
-3,65
-3,73
-3,77
-3,83
-3,89
+3,58
+3,64
+3,70
+3,74
+3,82
 
-2,13
-2,19
-2,26
-2,30
-2,35
+2,05
+2,11
+2,16
+2,25
+2,28
 
-0,78
-0,81
-0,86
-0,89
-0,94
+0,72
+0,76
+0,80
+0,85
+0,88
 
 13
 
@@ -6019,47 +6125,47 @@ Kind
 122 400
 123 000
 
-11,71
-11,77
+11,61
+11,67
+11,70
+11,75
 11,81
-11,85
-11,91
 
+9,63
+9,67
 9,73
-9,77
-9,84
-9,89
-9,95
+9,78
+9,82
 
-7,89
+7,80
+7,84
+7,91
 7,94
-8,00
-8,04
-8,08
+7,99
 
+5,62
+5,72
 5,76
-5,81
-5,89
-5,93
-6,02
+5,86
+5,91
 
-3,93
-3,98
-4,03
-4,08
-4,11
+3,85
+3,91
+3,96
+4,01
+4,04
 
-2,39
-2,46
-2,49
-2,52
-2,59
+2,31
+2,38
+2,41
+2,47
+2,51
 
-0,99
-1,04
-1,07
-1,14
-1,17
+0,94
+0,97
+1,02
+1,06
+1,11
 
 10 251
 10 301
@@ -6097,47 +6203,47 @@ Kind
 125 400
 126 000
 
-11,96
-11,99
-12,05
-12,10
-12,16
+11,84
+11,89
+11,95
+12,00
+12,03
 
-9,99
+9,89
+9,94
+9,97
 10,04
-10,10
-10,14
-10,19
+10,09
 
-8,15
-8,19
-8,23
-8,29
-8,34
+8,05
+8,09
+8,14
+8,20
+8,24
 
-6,04
-6,13
+5,94
+6,02
+6,06
+6,14
 6,18
-6,27
-6,29
 
-4,16
-4,21
-4,24
-4,29
-4,34
+4,08
+4,14
+4,17
+4,22
+4,27
 
-2,63
-2,68
-2,73
-2,79
-2,84
+2,56
+2,60
+2,67
+2,71
+2,76
 
+1,15
 1,22
-1,27
-1,33
+1,25
+1,29
 1,36
-1,44
 
 10 501
 10 551
@@ -6175,47 +6281,47 @@ Kind
 128 400
 129 000
 
-12,19
+12,09
+12,14
+12,17
 12,24
-12,31
-12,34
-12,38
+12,29
 
-10,25
+10,15
+10,19
+10,24
 10,30
-10,33
-10,40
-10,44
+10,34
 
-8,38
+8,29
+8,35
+8,39
 8,45
-8,50
-8,56
-8,60
+8,51
 
-6,33
-6,42
-6,45
-6,54
-6,59
+6,26
+6,29
+6,38
+6,43
+6,49
 
-4,38
-4,42
-4,47
-4,51
-4,55
+4,30
+4,35
+4,40
+4,44
+4,48
 
-2,89
-2,93
-3,00
-3,03
-3,09
+2,81
+2,87
+2,90
+2,97
+3,01
 
-1,48
-1,55
-1,58
-1,63
-1,70
+1,40
+1,45
+1,50
+1,56
+1,60
 
 10 751
 10 801
@@ -6253,47 +6359,47 @@ Kind
 131 400
 132 000
 
-12,42
-12,46
-12,49
-12,53
-12,58
+12,31
+12,36
+12,40
+12,43
+12,47
 
+10,38
+10,45
 10,48
-10,54
+10,53
 10,59
-10,65
-10,69
 
-8,65
+8,56
+8,60
+8,66
 8,72
 8,76
-8,81
-8,87
 
-6,68
-6,72
-6,82
-6,87
-6,96
+6,54
+6,64
+6,69
+6,78
+6,83
 
-4,66
-4,70
+4,53
+4,57
+4,67
+4,72
 4,81
-4,85
-4,89
 
-3,14
-3,20
-3,24
-3,31
-3,35
+3,04
+3,11
+3,15
+3,21
+3,26
 
-1,74
-1,80
-1,86
-1,93
-1,96
+1,68
+1,72
+1,78
+1,83
+1,90
 
 11 001
 11 051
@@ -6331,47 +6437,47 @@ Kind
 134 400
 135 000
 
-12,60
-12,65
-12,68
-12,73
-12,77
+12,51
+12,54
+12,58
+12,62
+12,67
 
+10,63
+10,68
 10,74
-10,80
-10,84
-10,88
-10,94
+10,78
+10,85
 
-8,92
-8,96
-9,03
-9,08
-9,14
+8,82
+8,87
+8,91
+8,97
+9,02
 
-7,01
-7,11
+6,93
+6,96
+7,02
+7,12
 7,17
-7,22
-7,26
 
-5,00
-5,04
-5,14
-5,20
-5,30
+4,85
+4,97
+5,01
+5,10
+5,16
 
-3,38
-3,45
-3,49
-3,55
-3,60
+3,32
+3,35
+3,42
+3,46
+3,52
 
-2,03
-2,07
-2,12
-2,16
-2,21
+1,94
+2,01
+2,05
+2,11
+2,14
 
 11 251
 11 301
@@ -6409,47 +6515,47 @@ Kind
 137 400
 138 000
 
+12,70
+12,75
+12,79
 12,81
-12,84
-12,88
-12,92
-12,96
+12,86
 
-10,99
-11,06
+10,88
+10,93
+11,00
+11,05
 11,11
-11,17
-11,22
 
-9,19
+9,08
+9,14
+9,20
 9,25
-9,30
-9,34
-9,40
+9,29
 
-7,32
-7,37
+7,23
+7,28
+7,33
+7,39
 7,44
-7,49
-7,55
 
-5,34
-5,43
-5,48
-5,57
-5,61
+5,26
+5,31
+5,40
+5,44
+5,53
 
-3,64
-3,67
-3,72
-3,76
-3,81
+3,57
+3,61
+3,66
+3,69
+3,73
 
-2,25
-2,31
-2,35
-2,40
-2,45
+2,17
+2,23
+2,26
+2,33
+2,36
 
 11 501
 11 551
@@ -6487,47 +6593,47 @@ Kind
 140 400
 141 000
 
-13,00
-13,04
-13,09
-13,12
-13,17
+12,90
+12,94
+12,98
+13,03
+13,06
 
-11,28
-11,32
+11,16
+11,22
+11,26
+11,30
 11,35
-11,40
-11,44
 
-9,45
+9,35
+9,40
+9,46
 9,51
-9,56
-9,62
-9,67
+9,57
 
-7,60
+7,51
+7,56
+7,62
 7,67
-7,72
-7,78
-7,82
+7,71
 
-5,69
-5,73
+5,58
+5,66
+5,70
+5,80
 5,83
-5,87
-5,97
 
-3,85
-3,90
-3,94
-3,99
-4,03
+3,78
+3,82
+3,87
+3,91
+3,96
 
-2,50
+2,42
+2,46
+2,51
 2,55
-2,60
-2,63
-2,70
+2,61
 
 11 751
 11 801
@@ -6565,47 +6671,47 @@ Kind
 143 400
 144 000
 
-13,20
-13,23
-13,28
-13,32
-13,36
+13,09
+13,13
+13,17
+13,21
+13,25
 
-11,49
-11,53
-11,58
-11,62
-11,67
+11,38
+11,43
+11,47
+11,52
+11,56
 
-9,73
-9,78
-9,84
-9,88
-9,93
+9,62
+9,68
+9,72
+9,77
+9,83
 
-7,87
-7,93
-7,99
-8,05
-8,10
+7,77
+7,82
+7,89
+7,94
+8,00
 
-6,00
-6,11
-6,14
-6,24
-6,27
+5,93
+5,97
+6,07
+6,10
+6,13
 
+4,00
+4,04
 4,09
-4,12
-4,16
-4,21
-4,32
+4,13
+4,18
 
-2,73
-2,80
-2,84
-2,90
-2,94
+2,65
+2,71
+2,75
+2,81
+2,86
 
 12 001
 12 051
@@ -6643,47 +6749,47 @@ Kind
 146 400
 147 000
 
-13,40
+13,30
+13,34
+13,39
+13,41
 13,45
-13,49
-13,54
-13,58
 
-11,70
-11,73
-11,78
-11,82
-11,87
+11,59
+11,64
+11,68
+11,72
+11,76
 
+9,88
+9,94
 9,99
-10,04
-10,11
-10,16
-10,23
+10,05
+10,10
 
-8,16
-8,21
-8,27
-8,31
-8,36
+8,05
+8,09
+8,15
+8,20
+8,26
 
-6,36
+6,24
+6,27
+6,37
 6,41
-6,50
-6,55
-6,65
+6,51
 
-4,36
+4,29
+4,33
+4,44
 4,47
-4,52
-4,64
-4,68
+4,59
 
+2,91
+2,94
 3,01
-3,04
-3,07
-3,14
-3,18
+3,05
+3,12
 
 12 251
 12 301
@@ -6721,47 +6827,47 @@ Kind
 149 400
 150 000
 
-13,60
-13,65
-13,69
-13,74
-13,77
+13,50
+13,54
+13,59
+13,62
+13,67
 
-11,90
-11,95
-11,99
-12,04
-12,07
+11,81
+11,85
+11,88
+11,92
+11,96
 
-10,28
-10,34
-10,39
-10,44
-10,48
+10,15
+10,21
+10,26
+10,32
+10,37
 
+8,31
+8,37
 8,42
-8,47
+8,48
 8,53
-8,58
-8,64
 
+6,55
+6,65
 6,71
 6,76
 6,82
-6,87
-6,93
 
-4,78
-4,82
-4,92
-4,97
-5,07
+4,64
+4,75
+4,79
+4,89
+4,94
 
-3,23
+3,15
+3,21
+3,24
 3,28
 3,32
-3,36
-3,40
 
 14
 
@@ -6993,7 +7099,7 @@ Kind
 0,00
 0,00
 0,00
-0,35
+0,34
 0,39
 
 0,00
@@ -7069,10 +7175,10 @@ Kind
 18 000
 
 0,43
-0,47
-0,51
+0,46
+0,50
 0,54
-0,64
+0,61
 
 0,00
 0,00
@@ -7146,17 +7252,17 @@ Kind
 20 400
 21 000
 
-0,75
-0,87
-0,99
-1,12
-1,22
+0,72
+0,84
+0,96
+1,09
+1,19
 
 0,00
 0,00
 0,00
 0,00
-0,23
+0,00
 
 0,00
 0,00
@@ -7224,17 +7330,17 @@ Kind
 23 400
 24 000
 
-1,35
-1,49
-1,63
-1,81
-2,00
+1,32
+1,46
+1,60
+1,78
+1,96
 
-0,27
-0,30
+0,26
+0,29
 0,33
-0,36
-0,39
+0,35
+0,38
 
 0,00
 0,00
@@ -7302,17 +7408,17 @@ Kind
 26 400
 27 000
 
-2,19
-2,39
-2,59
-2,75
-2,95
+2,15
+2,31
+2,51
+2,71
+2,91
 
-0,45
-0,53
-0,62
-0,72
-0,82
+0,43
+0,51
+0,60
+0,70
+0,80
 
 0,00
 0,00
@@ -7380,23 +7486,23 @@ Kind
 29 400
 30 000
 
-3,16
-3,38
-3,59
-3,81
-4,03
+3,12
+3,34
+3,55
+3,77
+3,94
 
-0,92
-1,03
-1,14
-1,26
-1,38
+0,90
+0,98
+1,09
+1,21
+1,35
 
 0,00
-0,20
+0,19
 0,22
 0,25
-0,28
+0,27
 
 0,00
 0,00
@@ -7536,23 +7642,23 @@ Kind
 32 400
 33 000
 
-4,26
-4,43
-4,59
-4,71
-4,86
+4,16
+4,37
+4,52
+4,68
+4,84
 
-1,53
-1,69
-1,85
-2,02
-2,19
+1,50
+1,66
+1,82
+1,96
+2,13
 
-0,30
-0,35
-0,42
-0,49
-0,57
+0,29
+0,32
+0,39
+0,46
+0,54
 
 0,00
 0,00
@@ -7590,29 +7696,29 @@ Kind
 35 400
 36 000
 
-5,02
-5,18
-5,33
-5,50
-5,67
+4,99
+5,11
+5,26
+5,43
+5,59
 
-2,37
-2,55
-2,73
-2,92
-3,07
+2,30
+2,48
+2,66
+2,85
+3,03
 
-0,64
-0,72
-0,81
-0,91
-1,00
+0,62
+0,70
+0,77
+0,86
+0,96
 
 0,00
 0,00
 0,00
-0,16
-0,18
+0,15
+0,17
 
 0,00
 0,00
@@ -7650,29 +7756,29 @@ Kind
 38 400
 39 000
 
-5,83
-6,00
-6,17
-6,29
-6,41
+5,76
+5,93
+6,09
+6,18
+6,34
 
-3,26
-3,45
-3,62
-3,76
-3,90
+3,18
+3,38
+3,57
+3,71
+3,85
 
-1,13
-1,26
-1,39
-1,53
-1,65
+1,08
+1,21
+1,34
+1,48
+1,62
 
-0,20
-0,22
-0,24
-0,27
-0,33
+0,19
+0,21
+0,23
+0,25
+0,30
 
 0,00
 0,00
@@ -7716,29 +7822,29 @@ Kind
 41 400
 42 000
 
-6,54
-6,66
-6,75
-6,87
-7,00
+6,47
+6,59
+6,67
+6,80
+6,93
 
-4,05
-4,19
-4,33
-4,44
-4,59
+3,99
+4,13
+4,28
+4,35
+4,49
 
-1,79
-1,94
-2,10
-2,26
-2,42
+1,74
+1,89
+2,04
+2,20
+2,36
 
-0,39
-0,45
-0,52
-0,60
-0,67
+0,36
+0,43
+0,49
+0,56
+0,62
 
 0,00
 0,00
@@ -7788,35 +7894,35 @@ Kind
 44 400
 45 000
 
-7,12
-7,25
-7,37
-7,49
-7,62
+7,05
+7,18
+7,30
+7,42
+7,55
 
-4,73
-4,88
-5,02
-5,17
-5,28
+4,64
+4,78
+4,93
+5,07
+5,22
 
-2,59
-2,76
-2,93
-3,08
-3,18
+2,53
+2,69
+2,80
+2,97
+3,10
 
-0,73
-0,82
-0,92
-1,03
-1,15
+0,70
+0,78
+0,88
+0,99
+1,10
 
-0,13
+0,12
 0,14
 0,16
-0,18
-0,20
+0,17
+0,19
 
 0,00
 0,00
@@ -7866,35 +7972,35 @@ Kind
 47 400
 48 000
 
-7,74
-7,86
-7,93
-8,03
-8,12
+7,63
+7,75
+7,87
+7,97
+8,07
 
-5,39
-5,50
-5,61
-5,72
-5,83
+5,33
+5,44
+5,55
+5,66
+5,73
 
-3,31
-3,44
-3,57
-3,70
-3,83
+3,23
+3,36
+3,49
+3,62
+3,75
 
-1,26
-1,39
-1,52
-1,65
-1,78
+1,22
+1,34
+1,42
+1,55
+1,68
 
-0,23
-0,27
-0,32
-0,37
-0,43
+0,21
+0,25
+0,30
+0,35
+0,41
 
 0,00
 0,00
@@ -7944,41 +8050,41 @@ Kind
 50 400
 51 000
 
-8,22
+8,16
+8,26
 8,32
 8,42
-8,52
-8,63
+8,53
 
-5,94
-6,05
-6,16
-6,23
-6,34
+5,84
+5,95
+6,07
+6,18
+6,29
 
-3,96
-4,09
-4,23
-4,36
-4,46
+3,85
+3,98
+4,11
+4,25
+4,38
 
-1,89
-2,04
-2,18
-2,33
-2,48
+1,82
+1,96
+2,10
+2,25
+2,37
 
-0,49
-0,56
-0,63
-0,70
-0,79
+0,47
+0,52
+0,58
+0,65
+0,72
 
 0,00
 0,10
+0,11
 0,13
-0,14
-0,16
+0,15
 
 0,00
 0,00
@@ -8022,41 +8128,41 @@ Kind
 53 400
 54 000
 
-8,73
-8,83
-8,90
-9,01
-9,11
+8,63
+8,74
+8,84
+8,95
+9,05
 
-6,45
-6,56
-6,67
-6,77
-6,86
+6,40
+6,51
+6,58
+6,69
+6,78
 
-4,60
-4,70
-4,81
-4,88
-4,98
+4,52
+4,62
+4,72
+4,83
+4,93
 
-2,62
-2,74
-2,85
-2,97
-3,06
+2,52
+2,65
+2,76
+2,88
+2,99
 
-0,89
-0,99
-1,09
-1,20
-1,33
+0,82
+0,91
+1,05
+1,16
+1,27
 
 0,17
-0,20
-0,25
-0,30
-0,35
+0,18
+0,22
+0,27
+0,32
 
 0,00
 0,00
@@ -8100,47 +8206,47 @@ Kind
 56 400
 57 000
 
-9,21
-9,32
-9,44
-9,55
-9,66
+9,12
+9,22
+9,33
+9,45
+9,56
 
-6,95
-7,04
-7,12
-7,22
-7,33
+6,87
+6,96
+7,06
+7,17
+7,24
 
-5,09
-5,19
-5,30
-5,40
-5,51
+5,04
+5,11
+5,21
+5,32
+5,42
 
-3,18
-3,30
-3,42
-3,54
-3,66
+3,11
+3,23
+3,32
+3,44
+3,57
 
-1,45
-1,57
-1,70
-1,82
-1,98
+1,39
+1,51
+1,63
+1,78
+1,91
 
-0,40
-0,46
-0,53
-0,60
-0,68
+0,37
+0,44
+0,49
+0,55
+0,62
 
 0,00
-0,09
+0,00
+0,10
 0,11
-0,12
-0,14
+0,13
 
 4 751
 4 801
@@ -8178,47 +8284,47 @@ Kind
 59 400
 60 000
 
-9,77
-9,84
-9,95
-10,05
-10,16
+9,67
+9,78
+9,85
+9,96
+10,06
 
-7,44
-7,54
-7,65
-7,76
-7,87
+7,35
+7,45
+7,56
+7,67
+7,78
 
-5,61
-5,72
-5,82
-5,90
-5,99
+5,53
+5,63
+5,74
+5,85
+5,92
 
-3,78
-3,91
-4,00
-4,10
-4,20
+3,69
+3,81
+3,93
+4,03
+4,13
 
-2,12
-2,25
-2,36
-2,47
-2,62
+2,04
+2,18
+2,31
+2,41
+2,54
 
-0,76
-0,85
-0,96
-1,06
-1,16
+0,70
+0,79
+0,89
+0,99
+1,09
 
-0,15
-0,17
-0,21
-0,25
-0,29
+0,14
+0,16
+0,19
+0,22
+0,27
 
 16
 
@@ -8281,47 +8387,47 @@ Kind
 62 400
 63 000
 
-10,27
-10,37
-10,48
-10,59
-10,69
+10,17
+10,28
+10,38
+10,49
+10,56
 
-7,98
-8,09
-8,17
-8,28
-8,39
+7,89
+7,97
+8,08
+8,19
+8,30
 
-6,08
-6,17
-6,25
-6,34
-6,43
+6,01
+6,10
+6,18
+6,27
+6,36
 
-4,30
-4,39
+4,22
+4,32
+4,42
 4,49
-4,59
-4,69
+4,62
 
-2,73
-2,84
-2,95
-3,06
-3,19
+2,64
+2,75
+2,86
+2,97
+3,08
 
-1,27
-1,38
-1,49
-1,63
-1,75
+1,19
+1,30
+1,41
+1,54
+1,66
 
-0,34
-0,40
-0,46
-0,51
-0,57
+0,31
+0,37
+0,42
+0,48
+0,53
 
 5 251
 5 301
@@ -8359,47 +8465,47 @@ Kind
 65 400
 66 000
 
-10,80
-10,86
-10,97
-11,08
-11,19
+10,66
+10,77
+10,87
+10,98
+11,09
 
-8,50
-8,61
-8,72
-8,83
-8,93
+8,41
+8,52
+8,63
+8,74
+8,81
 
-6,51
-6,60
-6,69
-6,74
-6,84
+6,44
+6,50
+6,59
+6,67
+6,76
 
-4,79
-4,89
-4,99
+4,71
+4,81
+4,91
+5,01
 5,11
-5,21
 
-3,30
-3,42
-3,53
-3,65
-3,74
+3,22
+3,33
+3,44
+3,56
+3,67
 
-1,87
-1,99
-2,11
-2,22
-2,32
+1,78
+1,90
+2,03
+2,13
+2,27
 
-0,65
-0,74
-0,82
-0,91
-1,00
+0,61
+0,68
+0,78
+0,87
+0,96
 
 5 501
 5 551
@@ -8437,47 +8543,47 @@ Kind
 68 400
 69 000
 
-11,30
-11,40
-11,49
+11,20
+11,27
+11,37
+11,45
 11,54
-11,62
 
-9,04
-9,11
-9,22
-9,32
-9,43
+8,92
+9,02
+9,13
+9,20
+9,31
 
-6,95
-7,06
-7,17
-7,24
-7,35
+6,86
+6,97
+7,05
+7,16
+7,26
 
-5,31
-5,40
-5,49
-5,57
-5,65
+5,24
+5,34
+5,42
+5,50
+5,59
 
-3,83
-3,92
-4,02
-4,11
-4,20
+3,77
+3,86
+3,95
+4,04
+4,13
 
-2,42
-2,52
-2,62
-2,72
-2,83
+2,36
+2,46
+2,57
+2,67
+2,77
 
-1,10
-1,20
-1,32
-1,44
-1,55
+1,05
+1,15
+1,24
+1,35
+1,45
 
 5 751
 5 801
@@ -8515,47 +8621,47 @@ Kind
 71 400
 72 000
 
-11,70
-11,72
+11,59
+11,67
+11,75
 11,77
 11,82
-11,86
 
-9,50
-9,58
-9,64
-9,68
-9,76
+9,41
+9,52
+9,60
+9,67
+9,74
 
-7,46
-7,52
-7,58
-7,64
-7,71
+7,34
+7,45
+7,55
+7,60
+7,66
 
-5,74
-5,80
-5,85
-5,92
-5,97
+5,67
+5,75
+5,84
+5,89
+5,96
 
-4,29
-4,37
-4,43
-4,50
-4,57
+4,23
+4,32
+4,41
+4,48
+4,55
 
-2,93
-3,02
+2,87
+2,98
 3,08
-3,16
-3,22
+3,14
+3,23
 
-1,66
-1,72
-1,82
-1,88
-1,97
+1,56
+1,67
+1,79
+1,86
+1,94
 
 6 001
 6 051
@@ -8593,47 +8699,47 @@ Kind
 74 400
 75 000
 
-11,88
-11,94
-11,98
+11,87
+11,89
+11,93
+11,99
 12,01
-12,05
 
-9,82
-9,88
-9,93
-9,99
-10,07
+9,78
+9,85
+9,91
+9,95
+10,03
 
-7,76
-7,83
-7,89
-7,96
-8,02
+7,74
+7,80
+7,86
+7,92
+8,00
 
-6,03
-6,09
-6,15
-6,20
-6,26
+6,01
+6,07
+6,13
+6,19
+6,24
 
-4,64
-4,70
-4,77
-4,84
-4,90
+4,61
+4,68
+4,74
+4,81
+4,87
 
-3,31
-3,36
-3,44
-3,51
-3,57
+3,29
+3,35
+3,42
+3,48
+3,54
 
-2,02
-2,09
-2,14
-2,22
-2,27
+1,99
+2,06
+2,12
+2,19
+2,25
 
 6 251
 6 301
@@ -8671,47 +8777,47 @@ Kind
 77 400
 78 000
 
-12,09
-12,15
+12,05
+12,10
+12,12
 12,17
-12,21
-12,26
+12,22
 
-10,11
-10,17
-10,24
+10,09
+10,13
+10,20
+10,26
 10,30
-10,34
 
-8,10
-8,16
-8,23
-8,29
-8,36
+8,06
+8,13
+8,19
+8,27
+8,33
 
-6,31
-6,38
-6,43
-6,49
-6,54
+6,30
+6,35
+6,42
+6,47
+6,51
 
-4,97
-5,03
-5,10
-5,15
-5,21
+4,94
+5,00
+5,06
+5,11
+5,18
 
-3,63
-3,69
-3,75
-3,81
-3,87
+3,60
+3,66
+3,72
+3,79
+3,84
 
-2,35
-2,40
-2,47
-2,52
-2,60
+2,32
+2,37
+2,44
+2,50
+2,57
 
 6 501
 6 551
@@ -8749,47 +8855,47 @@ Kind
 80 400
 81 000
 
+12,26
 12,28
-12,32
+12,34
 12,38
-12,42
-12,46
+12,41
 
-10,40
-10,45
-10,48
+10,36
+10,41
+10,44
+10,50
 10,54
-10,59
 
-8,43
-8,50
-8,58
-8,64
-8,72
+8,39
+8,47
+8,53
+8,61
+8,67
 
-6,60
-6,67
-6,74
-6,80
-6,88
+6,57
+6,64
+6,71
+6,78
+6,84
 
-5,26
-5,32
-5,37
-5,43
-5,48
+5,23
+5,29
+5,34
+5,40
+5,45
 
-3,93
-3,99
-4,05
-4,12
-4,17
+3,91
+3,96
+4,03
+4,09
+4,15
 
-2,65
-2,73
-2,78
-2,86
-2,91
+2,62
+2,70
+2,75
+2,83
+2,88
 
 6 751
 6 801
@@ -8827,47 +8933,47 @@ Kind
 83 400
 84 000
 
+12,46
 12,50
-12,54
+12,53
 12,58
 12,62
-12,66
 
+10,59
 10,63
-10,67
+10,68
 10,72
-10,77
-10,80
+10,76
 
-8,78
-8,85
-8,91
-8,99
-9,05
+8,74
+8,80
+8,88
+8,94
+9,01
 
-6,94
-7,01
-7,09
-7,16
-7,22
+6,92
+6,98
+7,05
+7,11
+7,18
 
-5,54
-5,59
-5,65
-5,70
-5,76
+5,51
+5,56
+5,62
+5,67
+5,73
 
-4,24
-4,29
-4,36
-4,41
-4,48
+4,21
+4,27
+4,33
+4,39
+4,45
 
-2,99
-3,04
-3,12
-3,17
-3,25
+2,96
+3,01
+3,09
+3,15
+3,23
 
 7 001
 7 051
@@ -8905,47 +9011,47 @@ Kind
 86 400
 87 000
 
-12,71
+12,65
+12,70
 12,74
-12,78
-12,83
-12,85
+12,77
+12,82
 
+10,81
 10,85
-10,90
+10,91
 10,95
-11,00
-11,06
+11,01
 
-9,12
-9,18
-9,25
-9,31
-9,38
+9,07
+9,14
+9,20
+9,28
+9,33
 
-7,29
-7,35
-7,43
-7,48
-7,56
+7,24
+7,30
+7,38
+7,44
+7,51
 
-5,81
-5,87
-5,91
-5,97
-6,02
+5,78
+5,84
+5,88
+5,94
+5,99
 
-4,53
-4,60
-4,65
-4,71
-4,77
+4,51
+4,57
+4,63
+4,69
+4,75
 
-3,30
-3,38
-3,43
-3,50
-3,57
+3,28
+3,36
+3,41
+3,47
+3,53
 
 7 251
 7 301
@@ -8983,47 +9089,47 @@ Kind
 89 400
 90 000
 
+12,86
 12,89
-12,95
-12,99
+12,93
+12,97
 13,02
-13,06
 
-11,12
-11,17
-11,22
+11,06
+11,11
+11,18
+11,23
 11,29
-11,34
 
-9,44
-9,51
-9,57
-9,64
-9,70
+9,41
+9,46
+9,54
+9,59
+9,66
 
-7,62
-7,69
-7,75
-7,83
-7,89
+7,57
+7,64
+7,71
+7,78
+7,84
 
-6,08
-6,13
-6,18
-6,23
-6,29
+6,05
+6,10
+6,15
+6,20
+6,26
 
-4,83
-4,89
-4,95
-5,02
-5,07
+4,81
+4,87
+4,93
+4,99
+5,04
 
-3,62
-3,68
-3,73
-3,79
-3,84
+3,58
+3,64
+3,69
+3,75
+3,80
 
 17
 
@@ -9086,47 +9192,47 @@ Kind
 92 400
 93 000
 
-13,10
-13,13
-13,17
-13,21
-13,26
+13,05
+13,09
+13,14
+13,16
+13,20
 
-11,39
-11,45
-11,51
-11,57
-11,62
+11,34
+11,41
+11,46
+11,52
+11,56
 
-9,77
-9,82
-9,88
-9,93
-9,98
+9,72
+9,79
+9,84
+9,89
+9,94
 
-7,96
-8,02
-8,09
-8,15
-8,22
+7,91
+7,97
+8,05
+8,11
+8,18
 
-6,34
-6,39
-6,44
-6,50
-6,56
+6,29
+6,35
+6,40
+6,45
+6,51
 
-5,12
-5,17
-5,22
-5,27
-5,33
+5,09
+5,14
+5,20
+5,24
+5,29
 
-3,90
-3,95
-4,01
-4,06
-4,12
+3,87
+3,92
+3,98
+4,03
+4,09
 
 7 751
 7 801
@@ -9164,47 +9270,47 @@ Kind
 95 400
 96 000
 
-13,28
-13,32
-13,37
-13,40
-13,44
+13,25
+13,27
+13,31
+13,36
+13,39
 
-11,67
-11,74
-11,79
+11,63
+11,68
+11,73
+11,78
 11,83
-11,89
 
-10,03
+9,99
+10,04
 10,10
-10,15
+10,14
 10,20
-10,25
 
-8,28
-8,35
-8,41
-8,48
-8,55
+8,24
+8,31
+8,37
+8,44
+8,50
 
-6,63
-6,68
-6,75
-6,81
-6,88
+6,58
+6,64
+6,71
+6,77
+6,84
 
-5,37
-5,43
-5,47
-5,53
-5,57
+5,35
+5,39
+5,45
+5,49
+5,55
 
-4,17
-4,23
-4,28
-4,35
-4,40
+4,14
+4,20
+4,25
+4,31
+4,36
 
 8 001
 8 051
@@ -9242,47 +9348,47 @@ Kind
 98 400
 99 000
 
-13,49
+13,43
+13,48
 13,53
 13,58
-13,63
-13,68
+13,62
 
-11,96
+11,88
+11,95
 12,00
 12,05
 12,09
-12,16
 
+10,24
 10,30
 10,35
 10,41
-10,45
-10,51
+10,46
 
-8,61
-8,68
-8,74
-8,80
-8,86
+8,57
+8,62
+8,69
+8,75
+8,82
 
-6,94
-7,01
-7,07
-7,14
-7,20
+6,90
+6,97
+7,03
+7,10
+7,16
 
-5,63
-5,67
-5,74
+5,59
+5,65
+5,69
+5,75
 5,79
-5,84
 
-4,46
-4,51
-4,57
-4,62
-4,68
+4,42
+4,48
+4,54
+4,59
+4,65
 
 8 251
 8 301
@@ -9320,47 +9426,47 @@ Kind
 101 400
 102 000
 
-13,72
-13,77
-13,81
-13,86
-13,90
+13,67
+13,71
+13,76
+13,80
+13,85
 
+12,16
 12,21
-12,26
-12,31
+12,25
+12,30
 12,37
-12,42
 
+10,51
 10,58
 10,63
 10,70
 10,75
-10,82
 
-8,93
-8,99
-9,06
-9,11
-9,18
+8,88
+8,95
+9,00
+9,07
+9,13
 
-7,27
-7,33
-7,40
-7,46
-7,53
+7,23
+7,29
+7,36
+7,42
+7,49
 
-5,88
-5,94
-5,98
-6,04
-6,08
+5,85
+5,89
+5,95
+5,99
+6,05
 
-4,73
-4,79
-4,84
-4,90
-4,95
+4,70
+4,76
+4,81
+4,87
+4,92
 
 8 501
 8 551
@@ -9398,47 +9504,47 @@ Kind
 104 400
 105 000
 
-13,95
-13,99
-14,04
-14,08
-14,12
+13,89
+13,94
+13,98
+14,03
+14,07
 
-12,47
-12,51
+12,41
+12,46
+12,50
 12,57
-12,63
-12,67
+12,62
 
+10,82
 10,87
 10,94
 10,99
 11,06
-11,11
 
-9,24
-9,30
-9,36
+9,19
+9,25
+9,32
+9,37
 9,42
-9,47
 
-7,58
-7,65
-7,71
-7,78
-7,84
+7,54
+7,61
+7,67
+7,74
+7,80
 
-6,14
+6,09
+6,13
 6,18
 6,23
 6,28
-6,33
 
-5,01
-5,05
-5,11
-5,16
-5,20
+4,98
+5,02
+5,07
+5,12
+5,17
 
 8 751
 8 801
@@ -9476,47 +9582,47 @@ Kind
 107 400
 108 000
 
-14,16
-14,21
-14,25
+14,12
+14,15
+14,20
+14,24
 14,29
-14,33
 
-12,72
-12,77
-12,82
+12,67
+12,71
+12,76
+12,81
 12,86
-12,91
 
+11,11
 11,17
 11,23
 11,30
-11,34
-11,41
+11,33
 
-9,52
-9,57
+9,47
+9,53
+9,58
 9,63
 9,68
-9,73
 
-7,90
-7,96
-8,03
-8,08
-8,15
+7,86
+7,92
+7,99
+8,05
+8,11
 
-6,38
-6,44
-6,50
-6,57
-6,63
+6,33
+6,39
+6,45
+6,51
+6,58
 
-5,25
-5,30
-5,35
-5,39
-5,44
+5,21
+5,26
+5,31
+5,36
+5,40
 
 9 001
 9 051
@@ -9554,47 +9660,47 @@ Kind
 110 400
 111 000
 
-14,38
-14,42
+14,32
+14,37
+14,41
 14,46
-14,51
-14,55
+14,50
 
+12,90
 12,96
-13,01
+13,00
 13,05
-13,10
-13,14
+13,09
 
-11,46
-11,53
-11,57
-11,63
-11,69
+11,38
+11,45
+11,49
+11,56
+11,61
 
-9,78
+9,74
+9,79
 9,84
-9,88
+9,89
 9,94
-9,99
 
-8,21
+8,17
+8,24
 8,29
-8,34
-8,41
-8,48
+8,35
+8,42
 
+6,64
 6,70
-6,75
-6,82
-6,88
-6,94
+6,76
+6,83
+6,89
 
-5,48
-5,54
-5,58
-5,63
-5,67
+5,45
+5,50
+5,55
+5,59
+5,64
 
 9 251
 9 301
@@ -9632,47 +9738,47 @@ Kind
 113 400
 114 000
 
-14,60
+14,55
+14,59
 14,64
-14,69
-14,73
-14,77
+14,67
+14,72
 
-13,20
+13,14
+13,19
 13,24
-13,29
+13,28
 13,33
-13,38
 
-11,75
-11,79
-11,86
-11,91
-11,98
+11,67
+11,72
+11,78
+11,83
+11,90
 
-10,04
+9,99
+10,05
 10,09
-10,17
-10,22
-10,29
+10,16
+10,21
 
-8,53
-8,60
-8,65
-8,72
-8,77
+8,47
+8,54
+8,59
+8,66
+8,71
 
-7,00
-7,07
-7,12
-7,19
-7,24
+6,95
+7,01
+7,08
+7,13
+7,20
 
-5,72
-5,77
-5,82
-5,86
-5,91
+5,69
+5,74
+5,78
+5,83
+5,87
 
 9 501
 9 551
@@ -9710,47 +9816,47 @@ Kind
 116 400
 117 000
 
+14,76
 14,81
-14,86
+14,85
 14,90
-14,95
-15,00
+14,93
 
+13,37
 13,42
-13,47
-13,51
-13,56
-13,60
+13,46
+13,49
+13,53
 
-12,02
-12,09
-12,14
-12,21
-12,26
+11,95
+12,01
+12,07
+12,13
+12,18
 
-10,34
+10,30
+10,35
 10,42
-10,48
-10,54
-10,59
+10,46
+10,55
 
-8,84
-8,89
+8,78
+8,83
+8,90
 8,96
-9,02
-9,09
+9,03
 
-7,31
-7,37
-7,43
-7,49
-7,55
+7,25
+7,32
+7,38
+7,44
+7,50
 
-5,95
-6,00
+5,92
+5,97
+6,02
 6,05
 6,10
-6,14
 
 9 751
 9 801
@@ -9782,47 +9888,47 @@ Kind
 119 400
 120 000
 
-15,05
-15,08
-15,14
-15,17
-15,22
+14,98
+15,02
+15,07
+15,11
+15,15
 
-13,64
-13,68
-13,74
-13,78
-13,83
+13,58
+13,62
+13,67
+13,71
+13,76
 
-12,31
-12,36
-12,40
-12,46
-12,50
+12,24
+12,30
+12,34
+12,39
+12,44
 
-10,67
-10,72
+10,59
+10,66
+10,71
 10,79
 10,84
-10,92
 
+9,08
 9,13
-9,19
-9,24
-9,29
-9,34
+9,18
+9,23
+9,28
 
-7,61
-7,67
-7,73
-7,79
-7,85
+7,56
+7,62
+7,68
+7,74
+7,80
 
-6,19
-6,24
+6,14
+6,20
+6,26
 6,31
-6,36
-6,43
+6,38
 
 18
 
@@ -9885,47 +9991,47 @@ Kind
 122 400
 123 000
 
-15,26
-15,30
-15,34
-15,39
-15,43
+15,19
+15,24
+15,28
+15,33
+15,37
 
-13,87
-13,92
-13,96
-14,01
-14,05
+13,80
+13,85
+13,89
+13,94
+13,98
 
-12,55
-12,59
-12,64
-12,69
-12,74
+12,48
+12,53
+12,57
+12,62
+12,67
 
-10,97
-11,04
-11,09
-11,16
-11,21
+10,91
+10,95
+11,02
+11,07
+11,15
 
-9,40
+9,34
+9,38
 9,44
-9,50
+9,48
 9,54
-9,60
 
-7,91
-7,96
-8,03
-8,08
-8,15
+7,85
+7,92
+7,97
+8,04
+8,09
 
-6,48
+6,43
+6,49
 6,55
-6,60
+6,61
 6,67
-6,72
 
 10 251
 10 301
@@ -9963,47 +10069,47 @@ Kind
 125 400
 126 000
 
-15,48
-15,52
-15,57
-15,61
-15,65
+15,41
+15,45
+15,49
+15,53
+15,58
 
-14,10
-14,15
-14,20
-14,24
-14,29
+14,03
+14,07
+14,12
+14,16
+14,21
 
-12,78
-12,83
-12,87
-12,92
-12,96
+12,72
+12,76
+12,81
+12,85
+12,90
 
-11,29
-11,34
+11,20
+11,27
+11,32
 11,40
-11,46
-11,54
+11,44
 
+9,58
 9,64
-9,69
-9,74
-9,82
-9,87
+9,68
+9,73
+9,81
 
-8,20
-8,27
-8,32
-8,39
-8,45
+8,15
+8,21
+8,28
+8,33
+8,40
 
-6,78
+6,73
+6,79
 6,85
-6,91
+6,90
 6,97
-7,03
 
 10 501
 10 551
@@ -10041,47 +10147,47 @@ Kind
 128 400
 129 000
 
-15,69
-15,74
-15,78
-15,83
-15,86
+15,61
+15,66
+15,70
+15,75
+15,79
 
-14,33
-14,37
-14,41
-14,46
-14,50
+14,25
+14,30
+14,34
+14,39
+14,42
 
-13,01
-13,05
-13,10
-13,14
-13,19
+12,94
+12,99
+13,03
+13,08
+13,13
 
-11,58
-11,65
-11,70
-11,77
-11,83
+11,52
+11,56
+11,64
+11,69
+11,76
 
-9,95
-10,00
-10,08
+9,86
+9,94
+9,99
+10,07
 10,12
-10,21
 
-8,51
-8,58
-8,63
+8,45
+8,52
+8,57
+8,64
 8,70
-8,75
 
+7,02
 7,08
 7,14
 7,20
-7,26
-7,31
+7,25
 
 10 751
 10 801
@@ -10119,47 +10225,47 @@ Kind
 131 400
 132 000
 
+15,83
+15,87
 15,91
-15,95
+15,96
 16,00
-16,04
-16,09
 
-14,55
-14,59
-14,63
-14,68
-14,72
+14,47
+14,51
+14,56
+14,60
+14,65
 
-13,24
-13,29
-13,33
-13,38
-13,43
+13,18
+13,22
+13,27
+13,31
+13,36
 
-11,89
-11,94
+11,80
+11,88
+11,93
 11,98
-12,04
-12,08
+12,02
 
+10,20
 10,25
-10,33
-10,38
-10,46
-10,51
+10,32
+10,37
+10,45
 
-8,82
-8,87
-8,92
+8,76
+8,81
+8,86
+8,91
 8,96
-9,02
 
-7,38
+7,31
+7,37
 7,43
-7,49
+7,48
 7,54
-7,60
 
 11 001
 11 051
@@ -10197,47 +10303,47 @@ Kind
 134 400
 135 000
 
-16,13
-16,17
-16,21
-16,26
-16,31
+16,05
+16,09
+16,14
+16,20
+16,24
 
-14,77
-14,81
-14,86
-14,90
-14,95
+14,69
+14,74
+14,78
+14,83
+14,87
 
-13,48
-13,52
-13,57
-13,61
-13,66
+13,40
+13,45
+13,49
+13,54
+13,59
 
-12,13
+12,07
+12,11
 12,17
-12,22
-12,28
-12,33
+12,21
+12,26
 
-10,59
+10,51
+10,57
 10,64
-10,72
-10,77
-10,86
+10,71
+10,76
 
+9,01
 9,06
 9,11
-9,17
-9,22
-9,27
+9,16
+9,20
 
+7,59
 7,66
-7,72
+7,71
 7,78
 7,84
-7,90
 
 11 251
 11 301
@@ -10275,47 +10381,47 @@ Kind
 137 400
 138 000
 
-16,37
-16,42
+16,29
+16,33
+16,38
+16,41
 16,45
-16,49
-16,53
 
-15,00
-15,06
-15,11
-15,15
-15,19
+14,93
+14,98
+15,03
+15,08
+15,12
 
-13,71
-13,75
-13,81
-13,85
-13,90
+13,63
+13,69
+13,74
+13,78
+13,82
 
-12,38
+12,30
+12,35
 12,42
-12,47
-12,53
-12,58
+12,46
+12,51
 
-10,92
-10,99
+10,84
+10,89
+10,98
 11,04
 11,12
-11,18
 
-9,32
+9,26
+9,30
 9,37
 9,42
-9,48
-9,56
+9,46
 
-7,96
-8,04
+7,91
+7,97
+8,03
 8,09
 8,15
-8,22
 
 11 501
 11 551
@@ -10353,47 +10459,47 @@ Kind
 140 400
 141 000
 
-16,58
-16,62
+16,50
+16,54
+16,57
+16,61
 16,65
-16,69
-16,73
 
-15,24
-15,30
-15,35
-15,39
-15,44
+15,16
+15,22
+15,27
+15,32
+15,36
 
-13,95
-13,99
-14,05
-14,10
-14,15
+13,87
+13,92
+13,97
+14,03
+14,07
 
-12,64
-12,68
-12,73
-12,78
-12,83
+12,56
+12,61
+12,66
+12,72
+12,77
 
-11,27
-11,31
-11,39
+11,16
+11,24
+11,30
+11,37
 11,44
-11,53
 
-9,62
-9,70
-9,75
+9,55
+9,60
+9,68
+9,74
 9,83
-9,89
 
-8,27
-8,35
+8,21
+8,28
+8,34
 8,40
 8,46
-8,53
 
 11 751
 11 801
@@ -10431,47 +10537,47 @@ Kind
 143 400
 144 000
 
-16,78
-16,82
+16,69
+16,73
+16,77
+16,81
 16,85
-16,89
-16,93
 
-15,49
-15,55
-15,60
-15,64
-15,69
+15,41
+15,45
+15,52
+15,56
+15,61
 
-14,20
-14,24
-14,30
-14,34
-14,39
+14,12
+14,17
+14,21
+14,27
+14,32
 
-12,89
-12,93
-12,98
-13,03
-13,08
+12,81
+12,86
+12,90
+12,95
+13,01
 
-11,62
-11,66
-11,71
-11,75
-11,81
+11,51
+11,56
+11,63
+11,68
+11,74
 
-9,98
-10,04
-10,12
-10,17
-10,26
+9,87
+9,96
+10,02
+10,11
+10,16
 
+8,52
 8,58
-8,66
-8,70
-8,76
-8,81
+8,64
+8,69
+8,74
 
 12 001
 12 051
@@ -10509,47 +10615,47 @@ Kind
 146 400
 147 000
 
+16,89
+16,93
 16,98
 17,02
 17,06
-17,10
-17,14
 
-15,73
-15,79
-15,84
-15,88
-15,93
+15,66
+15,70
+15,75
+15,80
+15,85
 
-14,44
-14,49
-14,55
-14,59
-14,64
+14,37
+14,41
+14,46
+14,51
+14,56
 
-13,13
-13,17
-13,22
-13,27
-13,32
+13,05
+13,10
+13,14
+13,19
+13,24
 
-11,86
-11,91
-11,96
-12,00
-12,07
+11,79
+11,84
+11,89
+11,94
+11,99
 
-10,31
-10,40
-10,46
-10,55
-10,63
+10,25
+10,30
+10,38
+10,44
+10,52
 
-8,85
-8,91
-8,96
-9,01
-9,06
+8,79
+8,84
+8,89
+8,95
+8,99
 
 12 251
 12 301
@@ -10587,47 +10693,47 @@ Kind
 149 400
 150 000
 
-17,19
-17,24
-17,28
-17,33
-17,39
+17,11
+17,15
+17,21
+17,25
+17,29
 
+15,91
+15,94
 15,98
 16,03
-16,07
-16,11
-16,15
+16,08
 
-14,68
-14,73
-14,79
-14,83
-14,89
+14,61
+14,65
+14,70
+14,75
+14,81
 
-13,37
-13,41
-13,46
-13,52
-13,57
+13,30
+13,35
+13,39
+13,44
+13,50
 
-12,12
-12,17
-12,22
-12,26
-12,33
+12,04
+12,10
+12,14
+12,20
+12,25
 
-10,68
-10,76
-10,82
-10,91
-10,96
+10,57
+10,65
+10,72
+10,80
+10,85
 
-9,10
-9,16
-9,21
-9,26
-9,32
+9,04
+9,09
+9,14
+9,20
+9,25
 
 19
 
@@ -10779,7 +10885,7 @@ Kind
 0,00
 0,00
 0,80
-0,93
+0,94
 
 1 251
 1 301
@@ -10817,10 +10923,10 @@ Kind
 17 400
 18 000
 
-1,07
+1,08
 1,22
-1,36
-1,51
+1,37
+1,52
 1,67
 
 1 501
@@ -10860,10 +10966,10 @@ Kind
 21 000
 
 1,84
-2,07
-2,25
-2,44
-2,63
+2,03
+2,21
+2,40
+2,59
 
 1 751
 1 801
@@ -10901,11 +11007,11 @@ Kind
 23 400
 24 000
 
-2,81
-3,00
-3,19
-3,38
-3,57
+2,77
+2,91
+3,10
+3,29
+3,48
 
 2 001
 2 051
@@ -10943,11 +11049,11 @@ Kind
 26 400
 27 000
 
-3,76
-3,95
-4,14
-4,33
-4,63
+3,66
+3,85
+4,04
+4,23
+4,42
 
 2 251
 2 301
@@ -10985,11 +11091,11 @@ Kind
 29 400
 30 000
 
-4,83
-5,11
-5,24
-5,45
-5,58
+4,73
+4,92
+5,16
+5,29
+5,50
 
 20
 
@@ -11042,11 +11148,11 @@ Kind
 32 400
 33 000
 
-5,80
-5,92
-6,14
-6,26
-6,48
+5,63
+5,85
+5,97
+6,19
+6,31
 
 2 751
 2 801
@@ -11084,11 +11190,11 @@ Kind
 35 400
 36 000
 
-6,60
-6,82
-6,94
-7,16
-7,28
+6,53
+6,65
+6,87
+6,99
+7,21
 
 3 001
 3 051
@@ -11126,11 +11232,11 @@ Kind
 38 400
 39 000
 
-7,51
-7,65
-7,89
-8,04
-8,27
+7,34
+7,58
+7,73
+7,96
+8,11
 
 3 251
 3 301
@@ -11168,11 +11274,11 @@ Kind
 41 400
 42 000
 
-8,42
-8,65
-8,79
-9,02
-9,16
+8,34
+8,48
+8,72
+8,86
+9,09
 
 3 501
 3 551
@@ -11210,11 +11316,11 @@ Kind
 44 400
 45 000
 
-9,36
-9,47
-9,66
-9,77
-9,96
+9,21
+9,41
+9,52
+9,71
+9,82
 
 3 751
 3 801
@@ -11252,11 +11358,11 @@ Kind
 47 400
 48 000
 
-10,07
-10,26
-10,36
-10,55
-10,66
+10,01
+10,12
+10,31
+10,41
+10,60
 
 4 001
 4 051
@@ -11294,11 +11400,11 @@ Kind
 50 400
 51 000
 
-10,84
-10,94
-11,13
-11,23
-11,37
+10,70
+10,89
+10,99
+11,18
+11,28
 
 4 251
 4 301
@@ -11336,11 +11442,11 @@ Kind
 53 400
 54 000
 
-11,47
-11,57
-11,67
-11,77
-11,87
+11,42
+11,52
+11,62
+11,72
+11,82
 
 4 501
 4 551
@@ -11378,11 +11484,11 @@ Kind
 56 400
 57 000
 
-11,97
-12,07
-12,17
-12,26
-12,40
+11,92
+12,02
+12,12
+12,21
+12,31
 
 4 751
 4 801
@@ -11420,11 +11526,11 @@ Kind
 59 400
 60 000
 
+12,41
 12,50
-12,59
-12,69
+12,60
+12,70
 12,79
-12,88
 
 21
 
@@ -11477,11 +11583,11 @@ Kind
 62 400
 63 000
 
-12,98
-13,06
-13,14
-13,23
-13,31
+12,90
+12,99
+13,07
+13,16
+13,24
 
 5 251
 5 301
@@ -11519,11 +11625,11 @@ Kind
 65 400
 66 000
 
-13,39
-13,47
-13,56
-13,64
-13,72
+13,32
+13,41
+13,45
+13,54
+13,62
 
 5 501
 5 551
@@ -11561,11 +11667,11 @@ Kind
 68 400
 69 000
 
-13,80
-13,87
-13,95
-14,00
-14,08
+13,70
+13,78
+13,85
+13,93
+14,01
 
 5 751
 5 801
@@ -11603,11 +11709,11 @@ Kind
 71 400
 72 000
 
-14,15
-14,23
-14,31
-14,38
-14,43
+14,09
+14,13
+14,21
+14,29
+14,36
 
 6 001
 6 051
@@ -11645,11 +11751,11 @@ Kind
 74 400
 75 000
 
-14,50
-14,58
-14,65
-14,73
-14,80
+14,44
+14,48
+14,56
+14,63
+14,71
 
 6 251
 6 301
@@ -11687,11 +11793,11 @@ Kind
 77 400
 78 000
 
-14,84
-14,92
-14,99
-15,06
-15,13
+14,78
+14,82
+14,90
+14,97
+15,04
 
 6 501
 6 551
@@ -11729,11 +11835,11 @@ Kind
 80 400
 81 000
 
-15,21
-15,25
-15,32
-15,38
-15,45
+15,12
+15,16
+15,23
+15,30
+15,37
 
 6 751
 6 801
@@ -11771,11 +11877,11 @@ Kind
 83 400
 84 000
 
-15,52
-15,58
-15,62
-15,69
-15,75
+15,43
+15,50
+15,54
+15,61
+15,67
 
 7 001
 7 051
@@ -11813,11 +11919,11 @@ Kind
 86 400
 87 000
 
-15,82
-15,88
-15,95
-15,99
-16,05
+15,74
+15,80
+15,84
+15,91
+15,97
 
 7 251
 7 301
@@ -11855,11 +11961,11 @@ Kind
 89 400
 90 000
 
-16,12
-16,18
-16,24
-16,31
-16,34
+16,04
+16,10
+16,14
+16,20
+16,27
 
 22
 
@@ -11912,11 +12018,11 @@ Kind
 92 400
 93 000
 
-16,42
-16,50
-16,59
-16,67
-16,75
+16,34
+16,43
+16,48
+16,56
+16,65
 
 7 751
 7 801
@@ -11954,11 +12060,11 @@ Kind
 95 400
 96 000
 
+16,73
 16,81
-16,89
-16,97
-17,05
-17,13
+16,87
+16,95
+17,03
 
 8 001
 8 051
@@ -11996,11 +12102,11 @@ Kind
 98 400
 99 000
 
-17,21
-17,27
-17,30
-17,36
-17,42
+17,11
+17,19
+17,22
+17,28
+17,34
 
 8 251
 8 301
@@ -12038,11 +12144,11 @@ Kind
 101 400
 102 000
 
-17,48
-17,54
-17,59
-17,63
-17,68
+17,40
+17,46
+17,51
+17,55
+17,61
 
 8 501
 8 551
@@ -12080,11 +12186,11 @@ Kind
 104 400
 105 000
 
-17,74
-17,79
-17,85
-17,91
-17,94
+17,66
+17,72
+17,77
+17,81
+17,86
 
 8 751
 8 801
@@ -12122,11 +12228,11 @@ Kind
 107 400
 108 000
 
-17,99
-18,05
-18,10
-18,15
-18,21
+17,92
+17,97
+18,03
+18,06
+18,11
 
 9 001
 9 051
@@ -12164,11 +12270,11 @@ Kind
 110 400
 111 000
 
-18,24
-18,29
-18,34
-18,40
-18,45
+18,17
+18,22
+18,27
+18,30
+18,36
 
 9 251
 9 301
@@ -12206,11 +12312,11 @@ Kind
 113 400
 114 000
 
-18,50
-18,53
-18,58
-18,63
-18,68
+18,41
+18,46
+18,51
+18,54
+18,59
 
 9 501
 9 551
@@ -12248,11 +12354,11 @@ Kind
 116 400
 117 000
 
-18,73
-18,79
-18,81
-18,86
-18,91
+18,64
+18,70
+18,75
+18,77
+18,82
 
 9 751
 9 801
@@ -12284,11 +12390,11 @@ Kind
 119 400
 120 000
 
-18,96
-19,01
-19,06
-19,09
-19,14
+18,87
+18,92
+18,97
+19,00
+19,05
 
 23
 
@@ -12341,11 +12447,11 @@ Kind
 122 400
 123 000
 
-19,19
-19,26
-19,32
-19,38
-19,42
+19,11
+19,17
+19,23
+19,29
+19,34
 
 10 251
 10 301
@@ -12383,11 +12489,11 @@ Kind
 125 400
 126 000
 
-19,48
-19,54
-19,60
-19,66
-19,72
+19,40
+19,46
+19,52
+19,58
+19,62
 
 10 501
 10 551
@@ -12425,11 +12531,11 @@ Kind
 128 400
 129 000
 
-19,76
-19,82
-19,87
-19,93
-19,99
+19,68
+19,74
+19,80
+19,85
+19,89
 
 10 751
 10 801
@@ -12467,11 +12573,11 @@ Kind
 131 400
 132 000
 
-20,04
-20,08
-20,13
-20,18
-20,24
+19,94
+20,00
+20,05
+20,11
+20,14
 
 11 001
 11 051
@@ -12509,11 +12615,11 @@ Kind
 134 400
 135 000
 
-20,29
-20,35
-20,40
-20,45
-20,51
+20,20
+20,25
+20,31
+20,36
+20,41
 
 11 251
 11 301
@@ -12551,11 +12657,11 @@ Kind
 137 400
 138 000
 
-20,56
-20,61
-20,66
-20,71
-20,77
+20,46
+20,52
+20,57
+20,62
+20,67
 
 11 501
 11 551
@@ -12593,11 +12699,11 @@ Kind
 140 400
 141 000
 
-20,82
-20,87
-20,92
-20,97
-21,02
+20,73
+20,78
+20,83
+20,88
+20,93
 
 11 751
 11 801
@@ -12635,11 +12741,11 @@ Kind
 143 400
 144 000
 
-21,07
-21,12
-21,17
-21,22
-21,27
+20,98
+21,03
+21,08
+21,13
+21,18
 
 12 001
 12 051
@@ -12677,11 +12783,11 @@ Kind
 146 400
 147 000
 
-21,32
-21,37
-21,42
-21,46
-21,51
+21,23
+21,28
+21,33
+21,38
+21,43
 
 12 251
 12 301
@@ -12719,11 +12825,11 @@ Kind
 149 400
 150 000
 
-21,56
-21,61
-21,66
-21,70
-21,75
+21,47
+21,52
+21,57
+21,62
+21,67
 
 24
 
@@ -12743,8 +12849,10 @@ Fr.
 1 Kind
 %
 
-2 Kinder 3 Kinder
+2 Kinder
 %
+
+3 Kinder
 %
 
 4 Kinder
@@ -13346,8 +13454,10 @@ Fr.
 1 Kind
 %
 
-2 Kinder 3 Kinder
+2 Kinder
 %
+
+3 Kinder
 %
 
 4 Kinder
@@ -13398,8 +13508,8 @@ Fr.
 0,00
 0,00
 0,31
-0,34
-0,36
+0,33
+0,35
 
 0,00
 0,00
@@ -13467,11 +13577,11 @@ Fr.
 35 400
 36 000
 
-0,38
-0,40
-0,42
-0,44
-0,46
+0,37
+0,39
+0,41
+0,43
+0,45
 
 0,00
 0,00
@@ -13539,11 +13649,11 @@ Fr.
 38 400
 39 000
 
-0,48
+0,47
 0,49
-0,51
-0,57
-0,61
+0,50
+0,55
+0,59
 
 0,00
 0,00
@@ -13611,11 +13721,11 @@ Fr.
 41 400
 42 000
 
-0,67
-0,72
-0,78
-0,83
-0,90
+0,65
+0,70
+0,76
+0,81
+0,87
 
 0,00
 0,00
@@ -13683,16 +13793,16 @@ Fr.
 44 400
 45 000
 
-0,95
-1,02
-1,07
-1,14
-1,20
+0,92
+0,99
+1,04
+1,11
+1,17
 
 0,00
-0,22
-0,24
-0,26
+0,00
+0,23
+0,25
 0,27
 
 0,00
@@ -13755,16 +13865,16 @@ Fr.
 47 400
 48 000
 
-1,27
-1,33
-1,40
-1,46
-1,54
+1,24
+1,30
+1,37
+1,43
+1,48
 
-0,29
+0,28
+0,30
 0,31
-0,32
-0,34
+0,33
 0,35
 
 0,00
@@ -13827,17 +13937,17 @@ Fr.
 50 400
 51 000
 
-1,63
-1,71
-1,81
-1,89
-1,99
+1,59
+1,65
+1,77
+1,83
+1,95
 
+0,36
 0,37
-0,38
-0,42
-0,45
-0,50
+0,39
+0,43
+0,47
 
 0,00
 0,00
@@ -13899,17 +14009,17 @@ Fr.
 53 400
 54 000
 
-2,07
-2,18
-2,26
-2,37
-2,46
+2,01
+2,13
+2,20
+2,32
+2,39
 
-0,54
-0,59
-0,63
-0,68
-0,73
+0,52
+0,56
+0,61
+0,65
+0,70
 
 0,00
 0,00
@@ -13971,23 +14081,23 @@ Fr.
 56 400
 57 000
 
-2,56
-2,65
-2,76
-2,85
-2,97
+2,52
+2,58
+2,72
+2,78
+2,92
 
-0,78
-0,82
-0,88
-0,93
-0,99
+0,74
+0,80
+0,84
+0,90
+0,95
 
 0,00
 0,00
 0,00
+0,17
 0,18
-0,19
 
 0,00
 0,00
@@ -14043,23 +14153,23 @@ Fr.
 59 400
 60 000
 
-3,06
-3,17
-3,27
-3,38
-3,48
+2,99
+3,12
+3,19
+3,33
+3,40
 
-1,04
-1,10
-1,15
-1,21
-1,29
+1,01
+1,05
+1,12
+1,17
+1,23
 
+0,20
 0,21
-0,22
 0,23
+0,24
 0,25
-0,26
 
 0,00
 0,00
@@ -14093,8 +14203,10 @@ Fr.
 1 Kind
 %
 
-2 Kinder 3 Kinder
+2 Kinder
 %
+
+3 Kinder
 %
 
 4 Kinder
@@ -14142,23 +14254,23 @@ Fr.
 62 400
 63 000
 
-3,59
-3,69
-3,81
-3,91
-4,03
+3,54
+3,62
+3,76
+3,83
+3,98
 
-1,36
-1,44
-1,51
-1,59
-1,67
+1,31
+1,38
+1,46
+1,53
+1,61
 
-0,27
+0,26
 0,28
+0,29
 0,30
-0,31
-0,35
+0,32
 
 0,00
 0,00
@@ -14214,23 +14326,23 @@ Fr.
 65 400
 66 000
 
-4,12
-4,22
-4,29
-4,38
-4,44
+4,05
+4,18
+4,23
+4,34
+4,39
 
-1,75
-1,83
-1,92
-1,99
-2,08
+1,69
+1,77
+1,85
+1,94
+2,01
 
-0,37
-0,42
+0,36
+0,39
+0,43
 0,46
-0,49
-0,53
+0,50
 
 0,00
 0,00
@@ -14286,29 +14398,29 @@ Fr.
 68 400
 69 000
 
-4,53
-4,60
-4,68
-4,75
-4,84
+4,49
+4,54
+4,65
+4,70
+4,73
 
-2,16
-2,26
-2,34
-2,43
-2,48
+2,11
+2,18
+2,27
+2,33
+2,45
 
-0,57
-0,61
-0,65
-0,68
-0,73
+0,53
+0,58
+0,62
+0,66
+0,70
 
 0,00
 0,00
 0,00
 0,00
-0,14
+0,00
 
 0,00
 0,00
@@ -14358,29 +14470,29 @@ Fr.
 71 400
 72 000
 
-4,90
-4,98
-5,03
-5,14
-5,18
+4,84
+4,89
+4,99
+5,04
+5,12
 
-2,60
-2,67
-2,79
-2,85
-2,97
+2,51
+2,63
+2,68
+2,78
+2,86
 
-0,77
+0,73
+0,78
 0,82
-0,86
-0,90
-0,95
+0,88
+0,92
 
+0,14
 0,15
-0,16
 0,17
 0,18
-0,20
+0,19
 
 0,00
 0,00
@@ -14430,29 +14542,29 @@ Fr.
 74 400
 75 000
 
-5,29
+5,18
+5,27
 5,34
-5,44
-5,48
-5,57
+5,43
+5,46
 
-3,03
-3,09
-3,22
-3,28
-3,41
+2,97
+3,05
+3,15
+3,21
+3,34
 
-1,00
-1,08
-1,12
+0,95
+1,01
+1,07
+1,13
 1,20
-1,24
 
+0,20
 0,21
 0,22
 0,23
 0,24
-0,25
 
 0,00
 0,00
@@ -14502,29 +14614,29 @@ Fr.
 77 400
 78 000
 
-5,64
+5,57
+5,62
 5,73
-5,79
-5,88
-5,92
+5,77
+5,85
 
-3,48
+3,40
+3,52
 3,56
-3,62
+3,61
 3,70
-3,76
 
-1,31
-1,38
-1,45
+1,24
+1,33
+1,37
+1,46
 1,51
-1,59
 
+0,25
 0,26
-0,29
-0,31
+0,30
+0,32
 0,34
-0,37
 
 0,00
 0,00
@@ -14574,29 +14686,29 @@ Fr.
 80 400
 81 000
 
+5,92
 6,00
-6,06
+6,04
 6,11
-6,18
-6,22
+6,16
 
+3,75
 3,84
-3,90
-3,97
-4,01
-4,11
+3,88
+3,96
+4,02
 
-1,63
+1,58
+1,65
 1,73
-1,78
+1,79
 1,88
-1,93
 
-0,40
-0,43
+0,38
+0,41
+0,44
 0,47
 0,50
-0,53
 
 0,00
 0,00
@@ -14646,32 +14758,32 @@ Fr.
 83 400
 84 000
 
+6,20
 6,26
-6,34
+6,32
 6,40
-6,47
-6,53
+6,46
 
+4,10
 4,16
-4,25
-4,30
+4,24
+4,28
 4,37
-4,43
 
-2,03
-2,08
-2,13
+1,94
+2,02
+2,07
+2,18
 2,23
-2,29
 
+0,54
 0,57
-0,60
-0,64
+0,61
+0,65
 0,68
-0,72
 
 0,00
-0,12
+0,00
 0,12
 0,13
 0,14
@@ -14718,35 +14830,35 @@ Fr.
 86 400
 87 000
 
-6,62
+6,51
+6,60
 6,67
 6,76
-6,84
-6,92
+6,82
 
-4,51
-4,57
-4,66
-4,72
-4,80
+4,42
+4,52
+4,56
+4,64
+4,70
 
-2,40
-2,45
-2,53
+2,34
+2,38
+2,44
+2,55
 2,61
-2,70
 
-0,75
-0,79
+0,72
+0,76
+0,80
 0,84
-0,90
-0,94
+0,89
 
 0,15
 0,16
+0,16
 0,17
 0,18
-0,19
 
 0,00
 0,00
@@ -14790,35 +14902,35 @@ Fr.
 89 400
 90 000
 
-6,98
-7,07
+6,90
+6,96
+7,05
 7,12
-7,19
-7,29
+7,21
 
+4,78
 4,84
-4,93
-4,98
-5,08
-5,13
+4,92
+4,96
+5,06
 
-2,78
-2,87
-2,95
+2,72
+2,77
+2,86
+2,94
 3,02
-3,06
 
+0,94
 1,00
-1,04
+1,05
 1,11
 1,15
-1,23
 
+0,19
 0,20
 0,21
 0,22
 0,24
-0,26
 
 0,00
 0,00
@@ -14840,8 +14952,10 @@ Fr.
 1 Kind
 %
 
-2 Kinder 3 Kinder
+2 Kinder
 %
+
+3 Kinder
 %
 
 4 Kinder
@@ -14889,35 +15003,35 @@ Fr.
 92 400
 93 000
 
-7,35
-7,44
-7,52
+7,26
+7,32
+7,42
+7,50
 7,59
-7,67
 
-5,20
+5,11
+5,18
 5,24
-5,30
-5,35
-5,41
+5,28
+5,33
 
-3,15
-3,19
-3,27
-3,32
-3,38
+3,07
+3,13
+3,18
+3,26
+3,31
 
+1,23
 1,27
 1,35
 1,39
-1,44
-1,52
+1,43
 
-0,28
+0,26
+0,29
 0,31
 0,34
 0,37
-0,39
 
 0,00
 0,00
@@ -14961,41 +15075,41 @@ Fr.
 95 400
 96 000
 
-7,76
-7,82
-7,90
-7,97
-8,02
+7,64
+7,73
+7,80
+7,87
+7,94
 
-5,46
-5,52
-5,55
-5,60
-5,66
+5,39
+5,44
+5,50
+5,53
+5,58
 
-3,44
-3,51
-3,57
-3,64
-3,70
+3,39
+3,42
+3,50
+3,55
+3,63
 
-1,57
+1,52
+1,56
 1,65
-1,70
-1,77
-1,83
+1,69
+1,76
 
-0,42
+0,39
+0,43
 0,45
 0,48
-0,52
-0,54
+0,51
 
 0,00
 0,00
 0,00
 0,00
-0,10
+0,00
 
 8 001
 8 051
@@ -15033,41 +15147,41 @@ Fr.
 98 400
 99 000
 
-8,08
-8,16
-8,21
-8,29
-8,35
+7,99
+8,06
+8,13
+8,18
+8,26
 
-5,71
-5,77
-5,82
-5,86
-5,96
+5,64
+5,69
+5,75
+5,79
+5,84
 
-3,76
-3,81
-3,89
-3,94
-4,02
+3,68
+3,75
+3,79
+3,88
+3,92
 
-1,91
-1,97
-2,05
-2,12
-2,19
+1,82
+1,90
+1,96
+2,04
+2,09
 
+0,54
 0,58
 0,61
 0,64
 0,68
-0,71
 
+0,10
 0,11
 0,12
 0,13
 0,14
-0,15
 
 8 251
 8 301
@@ -15105,41 +15219,41 @@ Fr.
 101 400
 102 000
 
-8,40
-8,47
-8,54
-8,59
-8,67
+8,30
+8,37
+8,44
+8,51
+8,56
 
-6,00
-6,10
-6,15
-6,25
-6,29
+5,94
+5,98
+6,08
+6,13
+6,20
 
-4,07
-4,11
-4,19
-4,24
-4,33
+4,01
+4,05
+4,09
+4,18
+4,22
 
-2,24
-2,34
-2,39
-2,49
-2,54
+2,18
+2,23
+2,33
+2,38
+2,48
 
+0,71
 0,77
-0,81
-0,87
+0,80
+0,83
 0,90
-0,94
 
+0,15
 0,15
 0,16
 0,17
 0,18
-0,19
 
 8 501
 8 551
@@ -15177,41 +15291,41 @@ Fr.
 104 400
 105 000
 
-8,73
-8,77
-8,82
-8,88
-8,93
+8,64
+8,68
+8,74
+8,79
+8,85
 
-6,37
-6,43
-6,52
-6,60
-6,70
+6,27
+6,35
+6,41
+6,50
+6,55
 
-4,37
-4,46
-4,51
-4,56
-4,61
+4,31
+4,36
+4,42
+4,48
+4,55
 
+2,53
 2,61
 2,66
-2,73
-2,78
-2,84
+2,72
+2,77
 
+0,93
 1,00
 1,04
-1,11
-1,15
-1,20
+1,09
+1,14
 
+0,19
 0,20
 0,22
 0,25
 0,27
-0,29
 
 8 751
 8 801
@@ -15249,41 +15363,41 @@ Fr.
 107 400
 108 000
 
-8,99
-9,04
-9,08
-9,14
-9,19
+8,90
+8,94
+9,00
+9,05
+9,11
 
-6,75
-6,85
-6,90
-7,00
-7,05
+6,67
+6,73
+6,83
+6,88
+6,95
 
-4,67
-4,71
-4,77
-4,82
-4,85
+4,59
+4,65
+4,69
+4,73
+4,79
 
-2,89
-2,95
+2,83
+2,87
+2,94
 2,99
-3,07
-3,11
+3,06
 
+1,20
 1,25
 1,31
-1,37
-1,43
-1,49
+1,35
+1,42
 
+0,29
 0,31
-0,34
+0,33
 0,36
 0,39
-0,42
 
 9 001
 9 051
@@ -15321,41 +15435,41 @@ Fr.
 110 400
 111 000
 
+9,16
+9,19
 9,25
 9,30
 9,36
-9,40
-9,44
 
-7,15
-7,19
-7,27
-7,34
-7,42
+7,02
+7,10
+7,17
+7,25
+7,29
 
-4,91
-4,96
-5,01
-5,06
-5,12
+4,84
+4,90
+4,93
+4,98
+5,04
 
-3,19
-3,23
+3,10
+3,14
+3,21
 3,26
-3,34
-3,38
+3,33
 
-1,55
+1,46
+1,54
 1,59
-1,67
-1,72
-1,80
+1,65
+1,71
 
+0,42
 0,44
-0,48
+0,46
 0,50
-0,54
-0,56
+0,52
 
 9 251
 9 301
@@ -15393,41 +15507,41 @@ Fr.
 113 400
 114 000
 
-9,51
-9,56
-9,62
-9,67
-9,74
+9,41
+9,45
+9,52
+9,57
+9,63
 
-7,48
-7,57
-7,61
-7,70
-7,75
+7,39
+7,44
+7,54
+7,59
+7,63
 
-5,15
-5,20
-5,30
-5,36
-5,46
+5,08
+5,14
+5,18
+5,28
+5,32
 
-3,46
-3,50
-3,58
-3,62
-3,69
+3,37
+3,44
+3,49
+3,56
+3,61
 
-1,85
+1,78
+1,83
 1,91
-1,97
-2,04
-2,11
+1,95
+2,03
 
-0,59
-0,63
+0,56
+0,58
+0,61
 0,65
-0,71
-0,74
+0,69
 
 9 501
 9 551
@@ -15465,41 +15579,41 @@ Fr.
 116 400
 117 000
 
-9,78
-9,83
-9,89
-9,94
-10,01
+9,68
+9,72
+9,79
+9,84
+9,90
 
-7,85
-7,90
-8,00
-8,03
-8,08
+7,72
+7,77
+7,87
+7,92
+7,99
 
-5,51
-5,60
-5,64
-5,75
-5,81
+5,42
+5,48
+5,56
+5,62
+5,72
 
-3,74
-3,81
-3,86
-3,93
-3,99
+3,67
+3,71
+3,79
+3,83
+3,92
 
-2,18
-2,24
-2,31
-2,35
-2,41
+2,08
+2,17
+2,22
+2,26
+2,33
 
+0,73
 0,78
-0,82
+0,81
 0,87
-0,92
-0,97
+0,90
 
 9 751
 9 801
@@ -15531,41 +15645,41 @@ Fr.
 119 400
 120 000
 
-10,06
+9,95
+9,99
+10,05
 10,10
-10,16
-10,21
-10,27
+10,17
 
-8,15
-8,19
-8,26
-8,30
-8,34
+8,05
+8,10
+8,16
+8,21
+8,25
 
+5,77
+5,87
 5,91
-5,95
-6,04
-6,08
-6,17
+6,01
+6,05
 
-4,03
-4,08
-4,13
-4,18
-4,22
+3,95
+4,01
+4,06
+4,11
+4,15
 
-2,45
-2,52
-2,56
-2,59
-2,66
+2,37
+2,44
+2,48
+2,53
+2,58
 
-1,01
-1,06
-1,10
-1,16
-1,20
+0,96
+0,99
+1,05
+1,09
+1,15
 
 28
 
@@ -15581,8 +15695,10 @@ Fr.
 1 Kind
 %
 
-2 Kinder 3 Kinder
+2 Kinder
 %
+
+3 Kinder
 %
 
 4 Kinder
@@ -15600,11 +15716,17 @@ Fr.
 10 151
 10 201
 
-– 10 050
-– 10 100
-– 10 150
-– 10 200
-– 10 250
+–
+–
+–
+–
+–
+
+10 050
+10 100
+10 150
+10 200
+10 250
 
 120 001
 120 601
@@ -15624,41 +15746,41 @@ Fr.
 122 400
 123 000
 
+10,22
+10,28
 10,32
-10,38
-10,42
-10,47
-10,53
+10,37
+10,43
 
-8,41
-8,46
-8,53
-8,58
-8,64
+8,31
+8,36
+8,43
+8,48
+8,54
 
-6,21
+6,14
+6,18
+6,27
 6,30
-6,34
-6,42
-6,46
+6,35
 
+4,21
+4,24
 4,28
-4,31
-4,36
-4,41
-4,45
+4,34
+4,38
 
-2,70
-2,77
-2,80
-2,87
-2,91
+2,64
+2,68
+2,74
+2,79
+2,85
 
-1,27
-1,31
+1,19
+1,25
+1,29
 1,36
-1,41
-1,48
+1,40
 
 10 251
 10 301
@@ -15666,11 +15788,17 @@ Fr.
 10 401
 10 451
 
-– 10 300
-– 10 350
-– 10 400
-– 10 450
-– 10 500
+–
+–
+–
+–
+–
+
+10 300
+10 350
+10 400
+10 450
+10 500
 
 123 001
 123 601
@@ -15690,41 +15818,41 @@ Fr.
 125 400
 126 000
 
+10,48
+10,54
 10,58
-10,64
+10,63
 10,69
-10,73
-10,79
 
-8,68
-8,73
-8,80
-8,85
-8,91
+8,59
+8,64
+8,70
+8,75
+8,82
 
-6,55
-6,61
-6,71
-6,76
-6,80
+6,43
+6,48
+6,58
+6,62
+6,72
 
+4,44
+4,47
 4,51
-4,55
-4,59
-4,64
-4,69
+4,57
+4,61
 
-2,97
-3,02
-3,08
-3,13
-3,19
+2,88
+2,95
+2,99
+3,07
+3,10
 
-1,53
-1,59
-1,64
-1,70
-1,75
+1,47
+1,51
+1,54
+1,62
+1,66
 
 10 501
 10 551
@@ -15732,11 +15860,17 @@ Fr.
 10 651
 10 701
 
-– 10 550
-– 10 600
-– 10 650
-– 10 700
-– 10 750
+–
+–
+–
+–
+–
+
+10 550
+10 600
+10 650
+10 700
+10 750
 
 126 001
 126 601
@@ -15756,41 +15890,41 @@ Fr.
 128 400
 129 000
 
-10,84
-10,90
+10,74
+10,80
+10,83
+10,88
 10,94
-11,01
-11,04
 
-8,96
-9,03
-9,07
-9,12
-9,18
+8,86
+8,91
+8,97
+9,02
+9,08
 
-6,90
-6,97
+6,78
+6,88
+6,93
+7,02
 7,07
-7,11
-7,22
 
+4,67
+4,76
 4,80
-4,84
+4,92
 4,96
-4,99
-5,09
 
-3,22
-3,30
-3,34
-3,41
-3,45
+3,16
+3,21
+3,27
+3,32
+3,38
 
-1,83
-1,87
-1,95
-1,99
-2,03
+1,74
+1,78
+1,84
+1,90
+1,97
 
 10 751
 10 801
@@ -15798,11 +15932,17 @@ Fr.
 10 901
 10 951
 
-– 10 800
-– 10 850
-– 10 900
-– 10 950
-– 11 000
+–
+–
+–
+–
+–
+
+10 800
+10 850
+10 900
+10 950
+11 000
 
 129 001
 129 601
@@ -15822,41 +15962,41 @@ Fr.
 131 400
 132 000
 
+10,99
+11,05
 11,09
-11,15
+11,14
 11,20
-11,27
-11,32
 
-9,23
+9,12
+9,17
+9,24
 9,29
-9,34
-9,38
-9,45
+9,35
 
-7,26
-7,36
+7,17
+7,23
+7,34
+7,38
 7,43
-7,48
-7,54
 
+5,08
+5,11
 5,15
-5,25
+5,27
 5,31
-5,41
-5,44
 
-3,52
-3,56
+3,42
+3,49
+3,53
+3,59
 3,62
-3,66
-3,71
 
-2,10
-2,14
-2,20
-2,23
-2,29
+2,02
+2,08
+2,11
+2,17
+2,21
 
 11 001
 11 051
@@ -15864,11 +16004,17 @@ Fr.
 11 151
 11 201
 
-– 11 050
-– 11 100
-– 11 150
-– 11 200
-– 11 250
+–
+–
+–
+–
+–
+
+11 050
+11 100
+11 150
+11 200
+11 250
 
 132 001
 132 601
@@ -15888,41 +16034,41 @@ Fr.
 134 400
 135 000
 
+11,25
+11,32
 11,36
-11,42
+11,41
 11,47
-11,54
-11,59
 
+9,39
+9,44
 9,50
-9,56
+9,55
 9,61
-9,67
-9,72
 
-7,60
-7,64
-7,70
-7,75
-7,81
+7,49
+7,55
+7,61
+7,66
+7,72
 
+5,42
+5,45
 5,54
-5,58
+5,59
 5,68
-5,72
-5,82
 
-3,75
-3,80
-3,84
-3,89
-3,93
+3,67
+3,71
+3,77
+3,81
+3,86
 
-2,32
-2,38
-2,42
-2,48
-2,52
+2,27
+2,31
+2,35
+2,40
+2,45
 
 11 251
 11 301
@@ -15930,11 +16076,17 @@ Fr.
 11 401
 11 451
 
-– 11 300
-– 11 350
-– 11 400
-– 11 450
-– 11 500
+–
+–
+–
+–
+–
+
+11 300
+11 350
+11 400
+11 450
+11 500
 
 135 001
 135 601
@@ -15954,41 +16106,41 @@ Fr.
 137 400
 138 000
 
-11,64
-11,68
-11,73
-11,77
-11,82
+11,52
+11,58
+11,62
+11,67
+11,71
 
-9,78
+9,66
+9,72
+9,77
 9,83
-9,89
-9,94
-10,00
+9,88
 
-7,87
-7,93
-7,98
-8,04
-8,09
+7,77
+7,84
+7,89
+7,95
+8,00
 
-5,86
+5,73
+5,82
+5,87
 5,96
-6,00
-6,10
-6,13
+6,01
 
-3,98
-4,02
-4,07
-4,11
-4,17
+3,90
+3,95
+3,99
+4,04
+4,08
 
-2,58
-2,62
-2,68
-2,73
-2,78
+2,50
+2,55
+2,60
+2,66
+2,70
 
 11 501
 11 551
@@ -15996,11 +16148,17 @@ Fr.
 11 651
 11 701
 
-– 11 550
-– 11 600
-– 11 650
-– 11 700
-– 11 750
+–
+–
+–
+–
+–
+
+11 550
+11 600
+11 650
+11 700
+11 750
 
 138 001
 138 601
@@ -16020,41 +16178,41 @@ Fr.
 140 400
 141 000
 
-11,86
-11,90
-11,95
-11,99
-12,03
+11,76
+11,80
+11,85
+11,89
+11,93
 
-10,05
+9,94
+9,99
+10,06
 10,11
 10,17
-10,23
-10,28
 
-8,16
+8,07
+8,12
+8,18
 8,23
-8,28
-8,34
-8,39
+8,29
 
+6,10
+6,14
 6,24
-6,27
+6,28
 6,38
-6,41
-6,52
 
-4,21
-4,26
-4,30
-4,41
-4,47
+4,13
+4,17
+4,23
+4,27
+4,38
 
-2,83
-2,89
-2,93
-2,99
-3,04
+2,76
+2,80
+2,86
+2,91
+2,97
 
 11 751
 11 801
@@ -16062,11 +16220,17 @@ Fr.
 11 901
 11 951
 
-– 11 800
-– 11 850
-– 11 900
-– 11 950
-– 12 000
+–
+–
+–
+–
+–
+
+11 800
+11 850
+11 900
+11 950
+12 000
 
 141 001
 141 601
@@ -16086,41 +16250,41 @@ Fr.
 143 400
 144 000
 
-12,08
+11,97
+12,02
+12,06
 12,11
-12,16
-12,20
-12,25
+12,14
 
-10,35
-10,40
+10,23
+10,29
+10,34
+10,41
 10,46
-10,52
-10,58
 
-8,45
-8,50
-8,57
-8,62
-8,68
+8,34
+8,38
+8,44
+8,49
+8,56
 
-6,56
-6,68
-6,73
-6,85
-6,90
+6,42
+6,52
+6,58
+6,69
+6,75
 
-4,58
-4,62
-4,73
-4,79
-4,90
+4,43
+4,55
+4,59
+4,70
+4,75
 
-3,10
-3,14
-3,20
-3,25
-3,31
+3,01
+3,07
+3,12
+3,18
+3,22
 
 12 001
 12 051
@@ -16128,11 +16292,17 @@ Fr.
 12 151
 12 201
 
-– 12 050
-– 12 100
-– 12 150
-– 12 200
-– 12 250
+–
+–
+–
+–
+–
+
+12 050
+12 100
+12 150
+12 200
+12 250
 
 144 001
 144 601
@@ -16152,41 +16322,41 @@ Fr.
 146 400
 147 000
 
-12,28
-12,33
-12,37
-12,42
-12,48
+12,19
+12,23
+12,27
+12,31
+12,36
 
+10,52
+10,57
 10,63
-10,69
+10,67
 10,73
-10,78
-10,82
 
-8,72
-8,79
-8,84
-8,90
-8,95
+8,60
+8,67
+8,71
+8,77
+8,83
 
-6,96
-7,01
+6,86
+6,92
+6,97
+7,03
 7,08
-7,13
-7,19
 
-4,94
-5,04
-5,09
-5,19
-5,23
+4,87
+4,91
+5,01
+5,06
+5,16
 
-3,34
-3,39
-3,43
-3,48
-3,53
+3,28
+3,32
+3,36
+3,40
+3,45
 
 12 251
 12 301
@@ -16194,11 +16364,17 @@ Fr.
 12 401
 12 451
 
-– 12 300
-– 12 350
-– 12 400
-– 12 450
-– 12 500
+–
+–
+–
+–
+–
+
+12 300
+12 350
+12 400
+12 450
+12 500
 
 147 001
 147 601
@@ -16218,40 +16394,40 @@ Fr.
 149 400
 150 000
 
-12,52
-12,57
-12,61
-12,66
-12,70
+12,40
+12,45
+12,49
+12,54
+12,58
 
-10,87
-10,91
-10,96
-11,00
-11,06
+10,77
+10,82
+10,86
+10,90
+10,95
 
-9,01
-9,06
+8,89
+8,94
+9,00
+9,07
 9,13
-9,18
-9,24
 
-7,24
+7,14
+7,19
+7,26
 7,30
-7,35
-7,42
-7,48
+7,37
 
-5,33
-5,37
+5,20
+5,30
+5,34
+5,45
 5,48
-5,51
-5,62
 
+3,49
+3,54
 3,57
 3,62
 3,66
-3,71
-3,74
 
 29
