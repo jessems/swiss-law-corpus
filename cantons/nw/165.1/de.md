@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.1"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/232451/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257307/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13231"
 format: "pdf"
 ---
@@ -13,11 +13,12 @@ format: "pdf"
 Gesetz
 über das öffentlich-rechtliche Arbeitsverhältnis *
 (Personalgesetz, PersG)
-vom 3. Juni 1998 (Stand 1. Oktober 2023)
+vom 3. Juni 1998 (Stand 1. Januar 2026)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 10 Ziff. 3, Art. 46 und Art. 52a Ziff. 1 der Kantonsverfassung,
 beschliesst:
+
 1 Allgemeine Bestimmungen
 Art. 1
 
@@ -41,9 +42,7 @@ Dieses Gesetz gilt für die von den Gemeinden beschäftigten Personen. *
 
 Die Stimmberechtigten der Gemeinde können in einem Reglement: *
 1. * Regelungen erlassen, die von den personalrechtlichen Verordnungen des Kantons abweichen; oder
-2. * den administrativen Rat ermächtigen, in einem dem fakultativen
-Referendum unterstehenden Erlass Regelungen zu erlassen, die
-von den personalrechtlichen Verordnungen des Kantons abweichen.
+2. * den administrativen Rat ermächtigen, in einer Verordnung Regelungen zu erlassen, die von den personalrechtlichen Verordnungen des Kantons abweichen.
 2
 
 Beim Vollzug nimmt: *
@@ -1033,8 +1032,7 @@ An Arbeitnehmende, die das 62. Altersjahr vollendet haben, kann nur
 eine Entschädigung gemäss Art. 65a geleistet werden.
 2
 
-Der Regierungsrat entscheidet im Einzelfall über Auszahlung und
-Höhe der Abgangsentschädigung.
+Der Regierungsrat entscheidet im Einzelfall über Auszahlung und Höhe der Abgangsentschädigung.
 3
 
 Art. 65a *
@@ -1292,7 +1290,7 @@ Art. 80
 Anpassung bisherigen Rechts
 1. Landratsgesetz
 
-Das Gesetz vom 4. Februar 1998 über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz) 11) wird wie folgt geändert: …
+Das Gesetz vom 4. Februar 1998 über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz)11) wird wie folgt geändert: …
 1
 
 NG 265.1
@@ -1366,8 +1364,7 @@ Jahrgänge 1956 bis 1959
 
 Für bisherige Mitarbeiterinnen und Mitarbeiter mit den Jahrgängen
 1956 bis 1959, welche gemäss Art. 72 in den vorzeitigen Ruhestand treten, bezahlt die Arbeitgeberin oder der Arbeitgeber bis zur Erreichung
-des ordentlichen AHV-Alters, längstens jedoch bis zum Jahre 2020,
-eine Übergangsrente im Umfang gemäss Art. 83a.
+des ordentlichen AHV-Alters, längstens jedoch bis zum Jahre 2020, eine Übergangsrente im Umfang gemäss Art. 83a.
 1
 
 Eine Übergangsrente wird nur bezahlt, wenn die Mitarbeiterin oder der
@@ -1473,7 +1470,7 @@ Es tritt auf den 1. Januar 1999 in Kraft und ist in die Gesetzessammlung aufzune
 25
 
 165.1
-Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 24. April 1994 über das Arbeitsverhältnis der Beamten und Angestellten (Beamtengesetz) 14) und die Vollziehungsverordnung vom 19. April 1990 zum Gesetz über das Arbeitsverhältnis der Beamten und Angestellten (Beamtenverordnung)15).
+Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 24. April 1994 über das Arbeitsverhältnis der Beamten und Angestellten (Beamtengesetz)14) und die Vollziehungsverordnung vom 19. April 1990 zum Gesetz über das Arbeitsverhältnis der Beamten und Angestellten (Beamtenverordnung)15).
 3
 
 14)
@@ -1485,6 +1482,7 @@ A 1990, 685
 26
 
 165.1
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -2332,9 +2330,20 @@ eingefügt
 
 2023-031
 
+23.10.2024
+
+01.01.2026
+
+Art. 2 Abs. 2, 2.
+
+geändert
+
+2025-052
+
 29
 
 165.1
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -2455,6 +2464,16 @@ Art. 2 Abs. 2, 2.
 eingefügt
 
 2023-031
+
+Art. 2 Abs. 2, 2.
+
+23.10.2024
+
+01.01.2026
+
+geändert
+
+2025-052
 
 Art. 2 Abs. 3
 
@@ -2686,16 +2705,6 @@ geändert
 
 2023-031
 
-Art. 32
-
-18.11.2009
-
-01.05.2010
-
-totalrevidiert
-
-A 2009, 2103, A 2010, 739
-
 30
 
 165.1
@@ -2708,6 +2717,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+Art. 32
+
+18.11.2009
+
+01.05.2010
+
+totalrevidiert
+
+A 2009, 2103, A 2010, 739
 
 Art. 33
 
@@ -3079,16 +3098,6 @@ eingefügt
 
 2023-031
 
-Art. 76
-
-17.12.2008
-
-01.05.2009
-
-totalrevidiert
-
-A 2008, 2545, A 2009, 355
-
 31
 
 165.1
@@ -3101,6 +3110,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+Art. 76
+
+17.12.2008
+
+01.05.2009
+
+totalrevidiert
+
+A 2008, 2545, A 2009, 355
 
 Art. 79a
 
