@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "133.12"
 title: "Vollzugsverordnung über Urnenabstimmungen in kommunalen Angelegenheiten"
 lang: "de"
-version: "2017-08-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/133.12/versions/1014/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/133.12/versions/1450/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13480"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>über Urnenabstimmungen in kommunalen Angelegenheiten \*
 
 (Urnenabstimmungsverordnung, UAV)
 
-vom 01.12.2009 (Stand 01.08.2017)
+vom 01.12.2009 (Stand 01.01.2026)
 
 Der Regierungsrat von Nidwalden,
 
@@ -195,7 +195,7 @@ beschliesst:
 
 <sup>1</sup> Die Stimmabgabe erfolgt persönlich.
 
-<sup>2</sup> Sobald die Verhandlungsleitung den Urnengang als eröffnet erklärt, können die Stimmberechtigten den handschriftlich ausgefüllten Stimmzettel im unverschlossenen Stimmkuvert in die Urne legen.
+<sup>2</sup> Sobald die Verhandlungsleitung den Urnengang als eröffnet erklärt, können die Stimmberechtigten den handschriftlich ausgefüllten Stimmzettel gefaltet oder im unverschlossenen Stimmkuvert in die Urne legen. \*
 
 <sup>3</sup> Wenn die Verhandlungsleitung den Urnengang für beendet erklärt hat, dürfen keine Stimmkuverts mehr angenommen werden.
 
@@ -305,6 +305,7 @@ A 2009, 2183
 | 04.07.2017 | 01.08.2017 | § 18 Abs. 1, 3. | geändert | A 2017, 1264 |
 | 04.07.2017 | 01.08.2017 | § 18 Abs. 2 | aufgehoben | A 2017, 1264 |
 | 04.07.2017 | 01.08.2017 | § 19 Abs. 2 | geändert | A 2017, 1264 |
+| 02.12.2025 | 01.01.2026 | § 25 Abs. 2 | geändert | 2025-054 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -316,6 +317,7 @@ A 2009, 2183
 | § 18 Abs. 1, 3. | 04.07.2017 | 01.08.2017 | geändert | A 2017, 1264 |
 | § 18 Abs. 2 | 04.07.2017 | 01.08.2017 | aufgehoben | A 2017, 1264 |
 | § 19 Abs. 2 | 04.07.2017 | 01.08.2017 | geändert | A 2017, 1264 |
+| § 25 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | 2025-054 |
 | § 34 Abs. 1 | 03.11.2015 | 01.01.2016 | geändert | A 2015, 1771 |
 
 [^1]: NG 171.1
