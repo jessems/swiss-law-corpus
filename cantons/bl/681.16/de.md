@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.16"
 title: "Verordnung über die Organisation und Durchführung der Qualifikationsverfahren der beruflichen Grundbildung"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/681.16/versions/3194/show_as_json"
+version: "2026-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/681.16/versions/4400/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1879"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Organisation und Durchführung der Qualifikationsverfahr
 
 (Prüfungsverordnung)
 
-Vom 17.03.2009 (Stand 01.01.2022)
+Vom 17.03.2009 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -95,7 +95,7 @@ beschliesst:
 
 <sup>1</sup> Die Prüfungskommission wählt die Chefexpertinnen und Chefexperten: \*
 
-- a. \* für jeden Beruf oder jede Berufsgruppe auf Vorschlag des entsprechenden Expertengremiums, der zuständigen Organisationen der Arbeitswelt oder des AfBB;
+- a. \* für jeden Beruf oder jede Berufsgruppe auf Vorschlag des entsprechenden Expertengremiums, der zuständigen Organisationen der Arbeitswelt oder der Hauptabteilung Berufsbildung der Dienststelle BMH;
 - b. \* für den Qualifikationsbereich «Allgemeinbildung» auf Vorschlag der zuständigen Berufsfachschule.
 
 ###### § 8 \* …
@@ -104,7 +104,7 @@ beschliesst:
 
 ###### § 9 Anmeldung
 
-<sup>1</sup> Die Berufsbildungsverantwortlichen haben ihre Lernenden bis spätestens 31. August des Vorjahres zu den Qualifikationsverfahren beim AfBB anzumelden. \*
+<sup>1</sup> Die Berufsbildungsverantwortlichen haben ihre Lernenden bis spätestens 31. August des Vorjahres zu den Qualifikationsverfahren bei der Hauptabteilung Berufsbildung der Dienststelle BMH anzumelden. \*
 
 <sup>2</sup> Gesuche um Verschiebung des Qualifikationsverfahrens, um Ablegung in einem andern Kanton oder um Nachteilsausgleich wegen einer Behinderung sind mit der Anmeldung schriftlich und begründet bis spätestens 31. August des Prüfungsvorjahres an die Hauptabteilung Berufsbildung der Dienststelle BMH zu richten. \*
 
@@ -144,7 +144,7 @@ beschliesst:
 
 <sup>1</sup> Die Qualifikationsverfahren sind nicht öffentlich.
 
-<sup>2</sup> Zutritt haben die Expertinnen und Experten, die Mitglieder der Prüfungskommission, die zuständigen Bundesbehörden, die Lehraufsicht der Hauptabteilung Berufsbildung der Dienststelle BMH und die Schulleitungen der Berufsfachschulen. \*
+<sup>2</sup> Zutritt haben die Expertinnen und Experten, die Mitglieder der Prüfungskommission, die zuständigen Bundesbehörden, die Abteilung Betriebliche Ausbildung der Hauptabteilung Berufsbildung der Dienststelle BMH und die Schulleitungen der Berufsfachschulen. \*
 
 <sup>3</sup> Die Prüfungsleitung kann weiteren interessierten Personen auf Gesuch hin den Zutritt zu den Qualifikationsverfahren bewilligen. \*
 
@@ -260,6 +260,9 @@ GS 36.1015
 | 14.12.2021 | 01.01.2022 | § 14 Abs. 3 | geändert | GS 2021.118 |
 | 14.12.2021 | 01.01.2022 | § 16 Abs. 1 | geändert | GS 2021.118 |
 | 14.12.2021 | 01.01.2022 | § 17 Abs. 1 | geändert | GS 2021.118 |
+| 18.12.2025 | 01.01.2026 | § 7 Abs. 1, Bst. a. | geändert | 2026.002 |
+| 18.12.2025 | 01.01.2026 | § 9 Abs. 1 | geändert | 2026.002 |
+| 18.12.2025 | 01.01.2026 | § 13 Abs. 2 | geändert | 2026.002 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -283,9 +286,11 @@ GS 36.1015
 | § 5 Abs. 5 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 7 Abs. 1 | 28.09.2021 | 01.10.2021 | geändert | GS 2021.085 |
 | § 7 Abs. 1, Bst. a. | 28.09.2021 | 01.10.2021 | eingefügt | GS 2021.085 |
+| § 7 Abs. 1, Bst. a. | 18.12.2025 | 01.01.2026 | geändert | 2026.002 |
 | § 7 Abs. 1, Bst. b. | 28.09.2021 | 01.10.2021 | eingefügt | GS 2021.085 |
 | § 8 | 12.03.2013 | 01.06.2013 | aufgehoben | wg. GS 38.81 |
 | § 9 Abs. 1 | 28.09.2021 | 01.10.2021 | geändert | GS 2021.085 |
+| § 9 Abs. 1 | 18.12.2025 | 01.01.2026 | geändert | 2026.002 |
 | § 9 Abs. 2 | 28.09.2021 | 01.10.2021 | geändert | GS 2021.085 |
 | § 9 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 9 Abs. 3 | 28.09.2021 | 01.10.2021 | geändert | GS 2021.085 |
@@ -301,6 +306,7 @@ GS 36.1015
 | § 12 Abs. 3 | 16.06.2020 | 01.07.2020 | aufgehoben | GS 2020.059 |
 | § 13 Abs. 2 | 28.09.2021 | 01.10.2021 | geändert | GS 2021.085 |
 | § 13 Abs. 2 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
+| § 13 Abs. 2 | 18.12.2025 | 01.01.2026 | geändert | 2026.002 |
 | § 13 Abs. 3 | 28.09.2021 | 01.10.2021 | geändert | GS 2021.085 |
 | § 14 Abs. 3 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
 | § 16 Abs. 1 | 14.12.2021 | 01.01.2022 | geändert | GS 2021.118 |
