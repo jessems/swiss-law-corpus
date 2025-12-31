@@ -4,8 +4,8 @@ sr: "412.101.220.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/678"
 title: "Ordinanza della SEFRI del 21 agosto 2020 sulla formazione professionale di base Operatrice socioassistenziale / Operatore socioassistenziale con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/678/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2020-678-20240401-it-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/678/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-678-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Operatrice socioassistenziale / Operatore socioassistenziale <br>con attestato federale di capacità (AFC)
 
-del 21 agosto 2020 (Stato 1° aprile 2024)
+del 21 agosto 2020 (Stato 1° gennaio 2026)
 
 | 94308 | Operatrice socioassistenziale AFC/ Operatore socioassistenziale AFC |
 |---|---|
@@ -202,7 +202,7 @@ Nel quadro della formazione di base organizzata dalla scuola la formazione profe
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -227,7 +227,7 @@ Nel quadro della formazione di base organizzata dalla scuola la formazione profe
 | 3 | 8 | Comportamento in specifiche situazioni di accompagnamento |  | 2 | 2 | 2 | 2 |
 | **Totale****giorni** |  |  |  | **20** | **20** | **20** | **20** |
 
-<sup>3</sup> I corsi 1, 4 e 7 vengono frequentati dalle persone in formazione di tutti gli indirizzi professionali.[^10]
+<sup>3</sup> I corsi 1, 4 e 7 vengono frequentati dalle persone in formazione di tutti gli indirizzi professionali.[^11]
 
 <sup>4</sup> Nell’ultimo semestre della formazione professionale di base non si possono svolgere corsi interaziendali.
 
@@ -235,7 +235,7 @@ Nel quadro della formazione di base organizzata dalla scuola la formazione profe
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^11] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^12] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -331,7 +331,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 
 | Voce | Contenuto | Ponderazione |
 |---|---|---|
-| 1 | Tutti i campi di competenze operative[^12] | 70 % |
+| 1 | Tutti i campi di competenze operative[^13] | 70 % |
 | 2 | Colloquio professionale | 30 % |
 
 - b.
@@ -344,7 +344,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1 | Competenze trasversali Accompagnamento quotidiano Sostegno all’autonomia e alla partecipazione Lavoro in un’organizzazione e in un’équipe | 120 min. |  | 70 % |
 | 2 | Comportamento in specifiche situazioni di accompagnamento Sostegno alla formazione, allo sviluppo, al mantenimento e alla promozione della qualità di vita | 60 min. |  | 30 % |
 
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^13] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^14] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^15].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -449,7 +449,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 16 giugno 2005<sup>[^14]</sup> sulla formazione professionale di base per operatori socioassistenziali con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 16 giugno 2005<sup>[^16]</sup> sulla formazione professionale di base per operatori socioassistenziali con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -488,8 +488,10 @@ La presente ordinanza entra in vigore il 1° gennaio 2021.
 [^7]: Correzione del 22 mar. 2021 (RU 2021 161).
 [^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^9]: RS 412.101.241
-[^10]: Correzione del 22 mar. 2021 (RU 2021 161).
-[^11]: Il piano del 21 agosto 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
-[^12]: Correzione del 22 mar. 2021 (RU 2021 161).
-[^13]: RS 412.101.241
-[^14]: [RU 2005 2913, 2017 7331 n. I 7 e II 7]
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2026 (vedi RU 2025 593).
+[^11]: Correzione del 22 mar. 2021 (RU 2021 161).
+[^12]: Il piano del 21 agosto 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bv z .admin.ch > Professioni A‒Z.
+[^13]: Correzione del 22 mar. 2021 (RU 2021 161).
+[^14]: RS 412.101.241
+[^15]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2026 (vedi RU 2025 593).
+[^16]: [RU 2005 2913, 2017 7331 cifra I n. 7 e II 7]
