@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "836.11"
 title: "Familienzulagenverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.11/versions/2714/show_as_json"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/836.11/versions/2900/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17954"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Familienzulagenverordnung \*
 
 (TG FamZV)
 
-vom 11.11.2008 (Stand 01.01.2024)
+vom 11.11.2008 (Stand 01.01.2026)
 
 ###### § 1 Pflichten des Arbeitgebers
 
@@ -53,7 +53,7 @@ vom 11.11.2008 (Stand 01.01.2024)
 
 ###### § 7 Beiträge an die kantonale Familienausgleichskasse
 
-<sup>1</sup> Die Beiträge der Selbständigerwerbenden, der Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber an die kantonale Familienausgleichskasse betragen 1.5 % des AHV-pflichtigen Einkommens. \*
+<sup>1</sup> Die Beiträge der Selbständigerwerbenden, der Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber an die kantonale Familienausgleichskasse betragen 1.4 % des AHV-pflichtigen Einkommens. \*
 
 <sup>1<sup>bis</sup></sup> Die Beiträge der Selbständigerwerbenden einerseits und die Beiträge der Arbeitgeber und der Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber andererseits sind separat auszuweisen. \*
 
@@ -86,6 +86,7 @@ ABl. 47/2008
 | § 7 Abs. 1 | 03.05.2011 | 01.01.2012 | geändert | 18/2011 |
 | § 7 Abs. 1 | 18.12.2012 | 01.01.2013 | geändert | 51/2012 |
 | § 7 Abs. 1 | 19.05.2020 | 01.01.2021 | geändert | 22/2020 |
+| § 7 Abs. 1 | 06.05.2025 | 01.01.2026 | geändert | 19/2025​ |
 | § 7 Abs. 1<sup>bis</sup> | 18.12.2012 | 01.01.2013 | eingefügt | 51/2012 |
 | § 7a | 10.04.2018 | 01.01.2019 | eingefügt | 15/2018 |
 | § 7a Abs. 1 | 19.05.2020 | 01.01.2021 | geändert | 22/2020 |
