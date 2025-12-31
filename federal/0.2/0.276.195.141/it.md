@@ -4,22 +4,20 @@ sr: "0.276.195.141"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/79_83_83"
 title: "Convenzione del 25 aprile 1968 tra la Confederazione Svizzera e il Principato del Liechtenstein circa il riconoscimento e l'esecuzione delle decisioni giudiziarie e delle sentenze arbitrali in materia civile"
 lang: "it"
-version: "2014-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/79_83_83/20140828/it/xml/fedlex-data-admin-ch-eli-cc-1970-79_83_83-20140828-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/79_83_83/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1970-79_83_83-20260101-it-xml.xml"
 format: "akn"
 ---
 
 0.276.195.141
 
-RU **1970** 83; FF **1968** II 817
-
-Traduzione*[^1]*
+Traduzione[^1]
 
 Convenzione<br>tra la Confederazione Svizzera<br>e il Principato del Liechtenstein<br>circa il riconoscimento e l’esecuzione delle decisioni giudiziarie<br>e delle sentenze arbitrali in materia civile
 
 Conchiusa il 25 aprile 1968<br>Approvata dall’Assemblea federale il 12 giugno 1969[^2]<br>Istrumenti di ratificazione scambiati il 15 gennaio 1970<br>Entrata in vigore il 15 marzo 1970
 
-(Stato 28 agosto 2014)
+(Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero<br>e<br>Sua Altezza Serenissima il Principe regnante di Liechtenstein,
 
@@ -38,6 +36,8 @@ Le decisioni giudiziarie in materia civile, pronunciate in uno dei due Stati, so
 - 3. la decisione, conformemente alla legge dello Stato nel quale è stata pronunciata, sia cresciuta in giudicato;
 - 4. l’atto, o la citazione, che ha introdotto la causa, in caso di decisione contumaciale, sia stato notificato in tempo utile alla parte contumace, in proprie mani, o al suo mandatario. La notifica, se doveva aver luogo sul territorio dello Stato nel quale la decisione è fatta valere, deve risultare fatta tramite l’assistenza giuridica.
 
+Sono parimenti riconosciute le decisioni giudiziarie relative al pagamento delle spese giudiziarie o al rimborso delle spese nell’ambito dell’assistenza legale (gratuito patrocinio), anche se il credito spetta allo Stato.[^3]
+
 Le decisioni pronunciate in un processo penale su conclusioni di diritto civile, come pure quelle irroganti multe d’ordine in un processo civile od ordinanti un sequestro od altra misura provvisionale, non potranno essere né riconosciute né eseguite in base alla presente convenzione. Lo stesso vale quanto alle decisioni pronunciate in materia di fallimento o concordato.
 
 Le decisioni delle autorità amministrative incaricate, in Svizzera, di organizzare e vigilare la tutela, come anche le transazioni innanzi ad esse conchiuse, saranno, per quanto attiene alla presente convenzione, parificate alle decisioni e transazioni giudiziarie.
@@ -50,14 +50,14 @@ La competenza dei tribunali dello Stato, nel quale la decisione è stata pronunc
 - 2. qualora il convenuto, avendo sul territorio dello Stato, nel quale la decisione è stata pronunciata, uno stabilimento commerciale o industriale o una succursale, vi sia stato chiamato in giudizio per contestazioni derivanti dal loro esercizio;
 - 3. qualora, in caso di domanda riconvenzionale connessa con la domanda principale, il tribunale che ha pronunciato la decisione sia stato competente, nel senso della presente convenzione, per decidere sulla domanda principale;
 - 4. qualora la decisione concerna la riparazione di danni per infortunio di autoveicolo, o di bicicletta con o senza motore, accaduto nello Stato nel quale essa è stata pronunciata;
-- [tab] 4<sup>bis</sup>.[^3] Qualora la decisione riguardi il risarcimento di danni causati da prodotti difettosi e sia stata emanata nello Stato in cui è avvenuto l’evento dannoso;
+- [tab] 4<sup>bis</sup>.[^4] Qualora la decisione riguardi il risarcimento di danni causati da prodotti difettosi e sia stata emanata nello Stato in cui è avvenuto l’evento dannoso;
 - 5. qualora l’azione abbia per oggetto un diritto reale su un immobile, situato nello Stato nel quale è stata pronunciata la decisione;
 - 6. qualora la decisione verta sullo stato, la capacità o il diritto di famiglia dei cittadini dello Stato nel quale essa è stata pronunciata;
-- 7.[^4] qualora le parti si siano, mediante stipulazione scritta, sottoposte alla competenza del tribunale che ha deciso nel merito della vertenza;
-- 8.[^5] ...
+- 7.[^5] qualora le parti si siano, mediante stipulazione scritta, sottoposte alla competenza del tribunale che ha deciso nel merito della vertenza;
+- 8.[^6] ...
 - 9. qualora il convenuto, iscritto o no nel registro di commercio, sia entrato nel merito senza fare riserva alcuna circa la competenza, nel senso della presente convenzione, dei tribunali dello Stato nel quale la decisione è stata pronunciata, ancorché il giudice ne lo avesse avvertito.
 
-Nonostante le disposizioni del capoverso 1 numeri 1, 2, 3, 7 e 9 del presente articolo, la competenza delle giurisdizioni dello Stato nel quale è stata pronunciata la decisione non è fondata, secondo l’articolo 1 capoverso 1 numero 2 nei casi in cui, in base al diritto dello Stato nel quale essa è fatta valere, una giurisdizione di questo o di altro Stato risulta esclusivamente competente per la materia in lite.[^6]
+Nonostante le disposizioni del capoverso 1 numeri 1, 2, 3, 7 e 9 del presente articolo, la competenza delle giurisdizioni dello Stato nel quale è stata pronunciata la decisione non è fondata, secondo l’articolo 1 capoverso 1 numero 2 nei casi in cui, in base al diritto dello Stato nel quale essa è fatta valere, una giurisdizione di questo o di altro Stato risulta esclusivamente competente per la materia in lite.[^7]
 
 ###### Art. 3
 
@@ -74,7 +74,7 @@ La competenza e la procedura in materia di esecuzione forzata sono disciplinate 
 La Parte che chiede il riconoscimento o l’exequatur deve produrre:
 
 - 1. l’originale della decisione o un esemplare autentico;
-- 2. l’attestato certificante che la decisione è cresciuta in giudicato ed, eventualmente, è divenuta esecutiva; l’attestato è rilasciato dal tribunale, o dal cancelliere del tribunale, che ha pronunciato la decisione;
+- 2.[^8] l’attestato certificante che la decisione è cresciuta in giudicato ed, eventualmente, è divenuta esecutiva;
 - 3. in caso di decisione contumaciale, una copia dell’atto o della comparsa introduttiva d’istanza, nonchè un attestato certificante il modo e la data della notifica alla parte contumace;
 - 4. una copia certificata conforme dell’esposto dell’attore, o di altro appropriato documento, allorchè la fattispecie non emerge dalla decisione con chiarezza sufficiente a consentire l’esame previsto nell’articolo 1;
 - 5. eventualmente, una traduzione dei documenti, indicati nei numeri 1 a 4, nella lingua ufficiale dell’autorità dalla quale si chiede il riconoscimento o l’exequatur. Questa traduzione sarà certificata conforme, secondo la legislazione dell’uno o dell’altro Stato.
@@ -87,11 +87,11 @@ L’esame della domanda d’exequatur porterà soltanto sulle condizioni previst
 
 ###### Art. 7
 
-Le sentenze arbitrali pronunciate in uno dei due Stati sono riconosciute e rese esecutive nell’altro se soddisfano alle condizioni previste nei precedenti articoli, purché siano applicabili. Tra essi, in particolare, l’articolo 2 capoverso 1 numero 7, è applicabile per analogia al compromesso, o clausola compromissoria, con riserva della giurisdizione esclusiva di cui al capoverso 2.[^7]
+Le sentenze arbitrali pronunciate in uno dei due Stati sono riconosciute e rese esecutive nell’altro se soddisfano alle condizioni previste nei precedenti articoli, purché siano applicabili. Tra essi, in particolare, l’articolo 2 capoverso 1 numero 7, è applicabile per analogia al compromesso, o clausola compromissoria, con riserva della giurisdizione esclusiva di cui al capoverso 2.[^9]
 
 La stessa norma vale per le transazioni giudiziarie o arbitrali.
 
-L’attestato che la sentenza o la transazione arbitrale è cresciuta in giudicato ed è divenuta esecutiva va rilasciato, in Svizzera, dalla competente autorità del Cantone ove essa è stata pronunciata, rispettivamente conchiusa; nel Principato del Liechtenstein, dal Landgericht, in Vaduz.
+...[^10]
 
 ###### Art. 8
 
@@ -149,10 +149,13 @@ Fatto a Vaduz, il 25 aprile 1968.
 |---|---|
 | Thalmann | Batliner |
 
-[^1]: Il testo originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
+[^1]: RU 1970 83; FF 1968 II 817 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
 [^2]: RU 1970 81
-[^3]: Introdotto dall’art. 1 dell’Acc. del 2 nov. 1994, approvato dall’Assemblea federale il 12 dic. 1994 e in vigore dal 25 giu. 1995 (RU 1995 3823 3813; FF 1994 V 601).
-[^4]: Nuovo testo giusta lo scambio di note del 28 ago. 2014, in vigore dal 28 ago. 2014 (RU 2014 2943).
-[^5]: Abrogato dallo scambio di note del 28 ago. 2014, con effetto dal 28 ago. 2014 (RU 2014 2943).
-[^6]: Nuovo testo giusta lo scambio di note del 28 ago. 2014, in vigore dal 28 ago. 2014 (RU 2014 2943).
+[^3]: Introdotto dall’art. 1 n. 1 dell’Acc. del 26 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 712).
+[^4]: Introdotto dall’art. 1 dell’Acc. del 2 nov. 1994, approvato dall’Assemblea federale il 12 dic. 1994 e in vigore dal 25 giu. 1995 (RU 1995 3823 3813; FF 1994 V 601).
+[^5]: Nuovo testo giusta lo scambio di note del 28 ago. 2014, in vigore dal 28 ago. 2014 (RU 2014 2943).
+[^6]: Abrogato dallo scambio di note del 28 ago. 2014, con effetto dal 28 ago. 2014 (RU 2014 2943).
 [^7]: Nuovo testo giusta lo scambio di note del 28 ago. 2014, in vigore dal 28 ago. 2014 (RU 2014 2943).
+[^8]: Nuovo testo giusta l’art. 1 n. 3 dell’Acc. del 26 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 712).
+[^9]: Nuovo testo giusta lo scambio di note del 28 ago. 2014, in vigore dal 28 ago. 2014 (RU 2014 2943).
+[^10]: Abrogato dall’art. 1 n. 4 dell’Acc. del 26 ott. 2025, con effetto dal 1° gen. 2026 (RU 2025 712).

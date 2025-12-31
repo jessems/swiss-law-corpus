@@ -4,8 +4,8 @@ sr: "0.276.195.141"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/79_83_83"
 title: "Abkommen vom 25. April 1968 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über die Anerkennung und Vollstreckung von gerichtlichen Entscheidungen und Schiedssprüchen in Zivilsachen"
 lang: "de"
-version: "2014-08-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/79_83_83/20140828/de/xml/fedlex-data-admin-ch-eli-cc-1970-79_83_83-20140828-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/79_83_83/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1970-79_83_83-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Abkommen<br>zwischen der Schweizerischen Eidgenossenschaft <br>und dem Fürstent
 
 Abgeschlossen am 25. April 1968 <br>Von der Bundesversammlung genehmigt am 12. Juni 1969[^1] <br>Ratifikationsurkunden ausgetauscht am 15. Januar 1970 <br>In Kraft getreten am 15. März 1970
 
-(Stand am 28. August 2014)
+(Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat <br>und <br>Seine Durchlaucht der Regierende Fürst von Liechtenstein,
 
@@ -36,6 +36,8 @@ Die in einem der beiden Staaten gefällten gerichtlichen Entscheidungen in Zivil
 - 3. die Entscheidung muss nach dem Rechte des Staates, in dem sie ergangen ist, in Rechtskraft erwachsen sein;
 - 4. im Falle eines Versäumnisurteils muss die den Prozess einleitende Verfügung oder Ladung rechtzeitig der säumigen Partei, sei es persönlich oder an ihren Vertreter, zugestellt worden sein. Hatte die Zustellung im Gebiete des Staates zu geschehen, in welchem die Entscheidung geltend gemacht wird, so muss sie im Rechtshilfeweg bewirkt worden sein.
 
+Anerkannt werden auch gerichtliche Entscheidungen auf Bezahlung von Prozesskosten oder auf Rückerstattung von Aufwendungen im Rahmen der Verfahrenshilfe (unentgeltlichen Rechtspflege), auch wenn der Anspruch dem Staat zusteht.[^2]
+
 In einem Strafverfahren ergangene Entscheidungen über privatrechtliche Ansprüche sowie Entscheidungen, mit denen in einem Zivilprozesse Ordnungsstrafen verhängt werden oder die einen Arrest oder irgendeine andere einstweilige Verfügung anordnen, können auf Grund dieses Abkommens weder anerkannt noch vollstreckt werden. Dasselbe gilt für Entscheidungen in Konkurs‑ oder Nachlassvertragssachen.
 
 Entscheidungen von in der Schweiz zur Anordnung und Beaufsichtigung der Vormundschaft berufenen Verwaltungsbehörden sowie die vor solchen Behörden abgeschlossenen Vergleiche sind hinsichtlich dieses Abkommens den gerichtlichen Entscheidungen und Vergleichen gleichgestellt.
@@ -48,14 +50,14 @@ Die Zuständigkeit der Gerichte des Staates, in welchem die Entscheidung gefäll
 - 2. wenn der Beklagte, der im Staate, in welchem die Entscheidung ergangen ist, eine geschäftliche Niederlassung oder Zweigniederlassung hat, dort für Ansprüche aus dem Betriebe dieser Niederlassung belangt worden ist;
 - 3. im Falle einer mit der Hauptklage in rechtlichem Zusammenhange stehenden Widerklage, wenn das Gericht, welches die Entscheidung gefällt hat, im Sinne dieses Abkommens zuständig war, über die Hauptklage zu erkennen;
 - 4. wenn die Entscheidung den Ersatz von Schäden aus Unfällen betrifft, die sich im Staate, in welchem die Entscheidung ergangen ist, ereignet haben und die durch den Betrieb von Kraftfahrzeugen oder von Fahrrädern mit oder ohne Motor verursacht wurden;
-- [tab] 4<sup>bis</sup>.[^2] wenn die Entscheidung den Ersatz von Schäden betrifft, die durch fehlerhafte Produkte verursacht worden sind, und im Staate ergangen ist, in dem das schädigende Ereignis eingetreten ist;
+- [tab] 4<sup>bis</sup>.[^3] wenn die Entscheidung den Ersatz von Schäden betrifft, die durch fehlerhafte Produkte verursacht worden sind, und im Staate ergangen ist, in dem das schädigende Ereignis eingetreten ist;
 - 5. wenn die Klage ein dingliches Recht an einem Grundstück betraf, das im Staate gelegen ist, in welchem die Entscheidung gefällt wurde;
 - 6. in Personenstands‑, Handlungsfähigkeits‑ oder Familienrechtssachen von Angehörigen des Staates, in welchem die Entscheidung ergangen ist;
-- 7.[^3] wenn die Parteien sich durch eine schriftliche Vereinbarung der Zuständigkeit des Gerichts unterworfen haben, das in der Sache erkannt hat;
-- 8.[^4] …
-- 9. wenn der Beklagte, gleichgültig, ob er im Handelsregister (Öffentlichkeitsregister) eingetragen ist oder nicht, zur Hauptsache verhandelt hat, ohne hinsichtlich der im Sinne dieses Abkommens zu verstehenden Zuständigkeit der Gerichte des Staates, in welchem die Entscheidung ergangen ist, einen Vorbehalt anzubringen, obschon er vom Richter über die Möglichkeit eines solchen Vorbehaltes belehrt wurde.
+- 7.[^4] wenn die Parteien sich durch eine schriftliche Vereinbarung der Zuständigkeit des Gerichts unterworfen haben, das in der Sache erkannt hat;
+- 8.[^5] …
+- 9.[^6] wenn der Beklagte, gleichgültig, ob er im Handelsregister eingetragen ist oder nicht, zur Hauptsache verhandelt hat, ohne hinsichtlich der im Sinne dieses Abkommens zu verstehenden Zuständigkeit der Gerichte des Staates, in welchem die Entscheidung ergangen ist, einen Vorbehalt anzubringen, obschon er vom Richter über die Möglichkeit eines solchen Vorbehaltes belehrt wurde.
 
-Ungeachtet der Bestimmungen von Absatz 1 Ziffer 1, 2, 3, 7 und 9 dieses Artikels ist die Zuständigkeit der Gerichte des Staates, in welchem die Entscheidung gefällt wurde, im Sinne von Artikel 1 Absatz 1 Ziffer 2 nicht begründet, wenn nach dem Rechte des Staates, in welchem die Entscheidung geltend gemacht wird, für das den Streitgegenstand betreffende Sachgebiet ein Gericht dieses oder eines anderen Staates ausschliesslich zuständig ist.[^5]
+Ungeachtet der Bestimmungen von Absatz 1 Ziffer 1, 2, 3, 7 und 9 dieses Artikels ist die Zuständigkeit der Gerichte des Staates, in welchem die Entscheidung gefällt wurde, im Sinne von Artikel 1 Absatz 1 Ziffer 2 nicht begründet, wenn nach dem Rechte des Staates, in welchem die Entscheidung geltend gemacht wird, für das den Streitgegenstand betreffende Sachgebiet ein Gericht dieses oder eines anderen Staates ausschliesslich zuständig ist.[^7]
 
 ###### Art. 3
 
@@ -72,7 +74,7 @@ Die Zuständigkeit und das Verfahren für die Zwangsvollstreckung bestimmen sich
 Die Partei, welche die Anerkennung einer Entscheidung verlangt oder deren Vollstreckung beantragt, hat beizubringen:
 
 - 1. die Entscheidung in der Urschrift oder in einer beweiskräftigen Ausfertigung;
-- 2. eine Bescheinigung über die Rechtskraft und gegebenenfalls über die Vollstreckbarkeit der Entscheidung; die Bescheinigung ist vom Gericht, welches die Entscheidung gefällt hat, oder vom Gerichtsschreiber auszustellen;
+- 2.[^8] eine Bescheinigung über die Rechtskraft und gegebenenfalls über die Vollstreckbarkeit der Entscheidung;
 - 3. im Falle eines Versäumnisurteils eine Abschrift der den Prozess einleitenden Verfügung oder Ladung und eine Bescheinigung über die Art und Zeit ihrer Zustellung an die nicht erschienene Partei;
 - 4. wenn die Entscheidung den ihr zugrunde liegenden Sachverhalt nicht so weit erkennen lässt, dass die Prüfung im Sinne des Artikels 1 möglich ist, eine als richtig bescheinigte Abschrift der Klage oder andere geeignete Urkunden;
 - 5. gegebenenfalls eine Übersetzung der in Ziffern 1 bis 4 bezeichneten Urkunden in die Amtssprache der Behörde, bei welcher die Anerkennung der Entscheidung verlangt oder die Vollstreckung beantragt wird. Die Übersetzung muss nach dem Recht eines der beiden Staaten als richtig bescheinigt sein.
@@ -85,11 +87,11 @@ Die Prüfung des Vollstreckungsantrages hat sich auf die in Artikel 1 dieses Abk
 
 ###### Art. 7
 
-Die in einem der beiden Staaten gefällten Schiedssprüche werden im andern Staat anerkannt und vollstreckt, wenn sie den Vorschriften der vorstehenden Artikel, soweit diese Anwendung finden können, genügen. Insbesondere ist Artikel 2 Absatz 1 Ziffer 7 auf den Schiedsvertrag (Schiedsabrede oder Schiedsklausel), unter Vorbehalt der in Absatz 2 vorgesehenen ausschliesslichen Gerichtszuständigkeit, entsprechend anwendbar.[^6]
+Die in einem der beiden Staaten gefällten Schiedssprüche werden im andern Staat anerkannt und vollstreckt, wenn sie den Vorschriften der vorstehenden Artikel, soweit diese Anwendung finden können, genügen. Insbesondere ist Artikel 2 Absatz 1 Ziffer 7 auf den Schiedsvertrag (Schiedsabrede oder Schiedsklausel), unter Vorbehalt der in Absatz 2 vorgesehenen ausschliesslichen Gerichtszuständigkeit, entsprechend anwendbar.[^9]
 
 Dies gilt auch für gerichtliche oder vor Schiedsgerichten abgeschlossene Vergleiche.
 
-Die Bescheinigung über die Rechtskraft und über die Vollstreckbarkeit des Schiedsspruches oder des vor einem Schiedsgericht abgeschlossenen Vergleiches wird in der Schweiz durch die zuständige Behörde des Kantons, in welchem der Schiedsspruch gefällt oder der Vergleich geschlossen wurde, im Fürstentum Liechtenstein durch das Landgericht in Vaduz ausgestellt.
+…[^10]
 
 ###### Art. 8
 
@@ -141,13 +143,16 @@ Das Abkommen kann von jedem der beiden Staaten jederzeit gekündigt werden; es b
 
 So geschehen in Vaduz, am 25. April 1968.
 
-| Für die <br>Schweizerische Eidgenossenschaft: | Für das <br>Fürstentum Liechtenstein: |
+| Für die <br>Schweizerische Eidgenossenschaft: Thalmann | Für das <br>Fürstentum Liechtenstein: Batliner |
 |---|---|
-| Thalmann | Batliner |
 
 [^1]: AS 1970 79; BBl 1968 II 693 AS 1970 77
-[^2]: Eingefügt durch Art. 1 des Abk. vom 2. Nov. 1994, von der BVers genehmigt am 12. Dez. 1994 und in Kraft getreten am 25. Juni 1995 (AS 1995 3823 3813 Art. 1 Abs. 1 Bst. d; BBl 1994 V 661).
-[^3]: Fassung gemäss Notenaustausch vom 28. Aug. 2014, in Kraft seit 28. Aug. 2014 (AS 2014 2943).
-[^4]: Aufgehoben durch Notenaustausch vom 28. Aug. 2014, mit Wirkung seit 28. Aug. 2014 (AS 2014 2943).
-[^5]: Fassung gemäss Notenaustausch vom 28. Aug. 2014, in Kraft seit 28. Aug. 2014 (AS 2014 2943).
-[^6]: Fassung gemäss Notenaustausch vom 28. Aug. 2014, in Kraft seit 28. Aug. 2014 (AS 2014 2943).
+[^2]: Eingefügt durch Art. 1 Ziff. 1 des Abk. vom 26. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 709).
+[^3]: Eingefügt durch Art. 1 des Abk. vom 2. Nov. 1994, von der BVers genehmigt am 12. Dez. 1994 und in Kraft getreten am 25. Juni 1995 (AS 1995 3823 3813 Art. 1 Abs. 1 Bst. d; BBl 1994 V 661).
+[^4]: Fassung gemäss Notenaustausch vom 28. Aug. 2014, in Kraft seit 28. Aug. 2014 (AS 2014 2943).
+[^5]: Aufgehoben durch Notenaustausch vom 28. Aug. 2014, mit Wirkung seit 28. Aug. 2014 (AS 2014 2943).
+[^6]: Fassung gemäss Art. 1 Ziff. 2 des Abk. vom 26. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 709).
+[^7]: Fassung gemäss Notenaustausch vom 28. Aug. 2014, in Kraft seit 28. Aug. 2014 (AS 2014 2943).
+[^8]: Fassung gemäss Art. 1 Ziff. 3 des Abk. vom 26. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 709).
+[^9]: Fassung gemäss Notenaustausch vom 28. Aug. 2014, in Kraft seit 28. Aug. 2014 (AS 2014 2943).
+[^10]: Absatz aufgehoben durch Art. 1 Ziff. 4 des Abk. vom 26. Okt. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 709).
