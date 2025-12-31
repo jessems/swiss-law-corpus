@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.500"
 title: "Ausführungsbestimmungen von IWB Industrielle Werke Basel betreffend die Abgabe von Gas"
 lang: "de"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/240485/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4554"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Wasser / Energie
 
 Ausführungsbestimmungen von IWB Industrielle Werke Basel betreffend
 die Abgabe von Gas
-Vom 1. September 2022 (Stand 1. März 2024)
+Vom 1. September 2022 (Stand 1. Januar 2026)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. a des Gesetzes über die Industriellen Werke Basel
 (IWB-Gesetz) vom 11. Februar 2009 1),
@@ -36,7 +36,44 @@ Kundin und Kunde: jede natürliche oder juristische Person, deren Grundstück mi
 erschlossen ist bzw. erschlossen werden soll oder durch IWB mittels eigener Abrechnung mit Gas versorgt wird bzw. versorgt werden soll.
 2
 Grundstück: Jede Parzelle oder Baurechtsparzelle.
+3
+Stilllegung: Die endgültige Ausserbetriebnahme einer Leitung (Anschluss- oder Versorgungsleitung)
+durch IWB. Endgültig ausser Betrieb genommen ist eine Leitung, wenn diese gasfrei und vom vorgelagerten, noch im Betrieb befindlichen Netz physisch getrennt ist. *
+4
+Rückbau: Die gesamte oder teilweise Entfernung der Anschlussleitung zwischen Versorgungsleitung
+und Übergabepunkt. *
 1
+
+§ 2bis *
+
+Stilllegung des Gasnetzes auf dem Gebiet des Kantons Basel-Stadt
+
+IWB verfügt gestützt auf § 3 Abs. 1bis und § 37 IWB-Gesetz die Stilllegung des Versorgungsnetzes
+und von Anschlussleitungen sowie die Beendigung von Benützungsverhältnissen auf dem Gebiet des
+Kantons Basel-Stadt.
+2
+Allfällige Entschädigungen richten sich nach dem Energiegesetz (EnG) vom 16. November 2016.
+3
+Die Kundin oder der Kunde hat IWB am vorgängig schriftlich mitgeteilten Termin den Zutritt zu den
+Anlagen der Gasversorgung (Leitungen, Druckregelanlagen und dergleichen), insbesondere zum
+Übergabepunkt, zu gewähren und sämtliche Arbeiten in Zusammenhang mit der Stilllegung des Gasnetzes zu dulden, so dass das Versorgungsnetz und die Anschlussleitungen in einen gasfreien Zustand
+versetzt werden können. Die Kundin oder der Kunde hat dafür zu sorgen, dass die Hausinstallationen
+zu diesem Termin gasfrei sind. Im Widerhandlungsfall lässt IWB die Arbeiten zu Lasten der Kundin
+oder des Kunden ausführen.
+4
+Allfällige Arbeiten nach der Stilllegung, die von der Kundin oder dem Kunden verursacht werden –
+beispielsweise der Rückbau einer Anschluss- oder Versorgungsleitung auf dem betreffenden Grundstück – gehen stets zu ihren bzw. seinen Lasten.
+1
+
+1)
+
+SG 772.300
+
+1
+
+772.500
+
+Wasser / Energie
 
 § 3
 
@@ -69,25 +106,15 @@ Kosten trägt die oder der Pflichtige.
 Mangelhafte Einrichtungen, die Personen oder Sachen gefährden, können durch IWB oder deren Beauftragte ohne vorherige Mahnung vom Versorgungsnetz abgetrennt oder plombiert werden.
 1
 
-1)
-
-SG 772.300
-
-1
-
-772.500
-
-Wasser / Energie
-
 § 6
 
 Inanspruchnahme von Privatareal
 
-Muss für Anlagen der Gasversorgung (Leitungen, Druckregelanlagen und dergleichen) Privatareal in
-Anspruch genommen werden, so können die dazu erforderlichen Rechte durch Vertrag oder Enteignung (§ 32 IWB-Gesetz) erworben werden. Soweit die Anlagen dem belasteten Grundstück dienen,
-sind diese entschädigungslos zu dulden.
+Muss für Anlagen der Gasversorgung Privatareal in Anspruch genommen werden, so können die dazu erforderlichen Rechte durch Vertrag oder Enteignung (§ 32 IWB-Gesetz) erworben werden. Soweit
+die Anlagen der Gasversorgung dem belasteten Grundstück dienen, sind diese entschädigungslos zu
+dulden. *
 2
-Allfällige Durchleitungsrechte für Anschlussleitungen sind von der Kundin oder dem Kunden zu beschaffen (vgl. auch § 24 Abs. 1).
+Allfällige Durchleitungsrechte für Anschlussleitungen sind von der Kundin oder dem Kunden zu beschaffen. *
 1
 
 § 7
@@ -98,8 +125,11 @@ IWB oder deren Beauftragten ist der Zutritt zu den Anlagen der Gasversorgung und
 Störungen jederzeit, zu ermöglichen.
 2
 Der Zugang zu dem Übergabepunkt, der Hauptabsperrarmatur, den Druckregelanlagen und den
-Mess- und Kontrolleinrichtungen ist stets frei und zugänglich zu halten. Kosten für Freilegungen oder
-das Zugänglichmachen sind von der Kundin oder dem Kunden des betroffenen Gebäudes zu tragen.
+Mess- und Kontrolleinrichtungen ist stets frei und zugänglich zu halten. *
+3
+Kosten für Freilegungen oder das Zugänglichmachen sind von der Kundin oder dem Kunden des
+betroffenen Gebäudes zu tragen. Darunter fallen insbesondere auch Kosten für den Einsatz Dritter, wie
+beispielsweise Schlüsseldienst. *
 1
 
 § 8
@@ -115,6 +145,12 @@ IWB erteilt auf Wunsch unentgeltlich Auskunft über Fragen im Zusammenhang mit d
 Reklamationen
 
 Reklamationen sind schriftlich an IWB zu richten.
+
+2
+
+772.500
+
+Wasser / Energie
 
 3. Versorgungsnetz
 § 10
@@ -143,30 +179,20 @@ Arbeiten am Versorgungsnetz werden ausschliesslich durch IWB oder deren Beauftra
 Änderung des Versorgungsnetzes
 
 IWB kann unter Berücksichtigung der übergeordneten gesetzlichen Grundlagen das Versorgungsnetz
-unter den Voraussetzungen erweitern oder ändern, dass:
-a)
-keine überwiegenden öffentlichen Interessen entgegenstehen;
-b)
-genügend Gas vorhanden ist und
-c)
-es sich wirtschaftlich rechtfertigen lässt oder wenn eine Interessentin oder ein Interessent
-für die Kosten aufkommt, die voraussichtlich durch Gebühren und Tarife nicht gedeckt
-werden können.
+erweitern oder ändern. *
+a) *
+…
+b) *
+…
+c) *
+…
 1
-
-2
-
-772.500
-
-Wasser / Energie
 
 § 13
 
 Beachtung von Sperrfristen
 
-Bei Neuanschlüssen oder Arbeiten an Anschlussleitungen, die Änderungen des Versorgungsnetzes in
-Strassen und Trottoirs bedingen, hat IWB allfällige gesetzlich vorgeschriebene Aufgrabungssperren zu
-beachten.
+Bei neuen Netzanschlüssen oder Arbeiten an Anschlussleitungen, die Änderungen des Versorgungsnetzes in Strassen und Trottoirs bedingen, hat IWB allfällige gesetzlich vorgeschriebene Aufgrabungssperren zu beachten. *
 1
 
 § 14
@@ -175,8 +201,8 @@ Kosten
 
 Die Kosten für die Erstellung, Unterhalt, Erweiterung, Erneuerung oder Änderung des Versorgungsnetzes gehen zu Lasten von IWB und werden über die Gebühren und Tarife finanziert.
 2
-Erfolgt der Ausbau des Versorgungsnetzes im Interesse einer einzelnen Kundin oder eines einzelnen
-Kunden, so hat sie oder er für die Kosten aufzukommen.
+Erfolgt die Erweiterung oder die Erneuerung des Versorgungsnetzes im Interesse einer einzelnen
+Kundin oder eines einzelnen Kunden, so hat sie oder er für die Kosten aufzukommen. *
 3
 Die Kosten für die Anpassung oder Verlegung von Versorgungsleitungen oder Anlagen des Versorgungsnetzes hat die Verursacherin oder der Verursacher sowohl im öffentlichen als auch im privaten
 Grund zu tragen.
@@ -193,6 +219,12 @@ Unterhalt
 
 Das Versorgungsnetz wird, vorbehältlich abweichender vertraglicher Regelungen, durch IWB unterhalten.
 1
+
+3
+
+772.500
+
+Wasser / Energie
 
 4. Kundenseitige Druckregelanlage
 § 16
@@ -231,12 +263,6 @@ Sämtliche Arbeiten an der kundenseitigen Druckregelanlage dürfen ausschliessli
 IWB ist für Projektierung, Bau, Betrieb, Unterhalt, Instandhaltung und Demontage der kundenseitigen Druckregelanlage zuständig.
 1
 
-3
-
-772.500
-
-Wasser / Energie
-
 § 19
 
 Kosten
@@ -268,14 +294,21 @@ In der Regel wird unmittelbar nach dem Übergabepunkt die Hauptabsperrarmatur mo
 Hauptabsperrarmatur steht im Eigentum von IWB. Eine Hauptabsperrarmatur kann von IWB zu ihren
 Lasten jederzeit nachträglich eingebaut werden. Der Übergabepunkt gemäss Abs. 1 ändert sich damit
 nicht.
-3
+1
+
+4
+
+772.500
+
+Wasser / Energie
+
 IWB ist berechtigt, aufgrund von netztopologischen oder technischen Gründen den Standort des
-Übergabepunktes neu festzulegen. Kommt es zu einer solchen Änderung, informiert IWB die betroffene Kundin oder den betroffenen Kunden. Die Kundin oder der Kunde hat die Hausinstallationen
-(§§ 31 ff.) an die neuen Verhältnisse anzupassen und die damit verbundenen Kosten zu tragen.
+Übergabepunktes neu festzulegen. Kommt es zu einer solchen Änderung, informiert IWB die betroffene Kundin oder den betroffenen Kunden. Die Kundin oder der Kunde hat die Hausinstallationen an die
+neuen Verhältnisse anzupassen und die damit verbundenen Kosten zu tragen. *
 4
 IWB ist berechtigt, sofern technisch oder wirtschaftlich erforderlich, bestehende Anschlussleitungen
 zu erneuern, entweder selbst oder durch beauftragte Dritte. Massgeblich sind die Vorgaben von IWB.
-1
+3
 
 § 21
 
@@ -291,35 +324,27 @@ Demontage und Montage von Verkleidungen jeglicher Art oder das Versetzen von Pfl
 Sträuchern, hat die Kundin oder der Kunde unverzüglich in Auftrag zu geben und ausführen zu lassen
 sowie die damit verbundenen Kosten zu tragen.
 4
-Nicht benutzte Anschlussleitungen werden von IWB an der Versorgungsleitung abgetrennt und verschlossen, sofern nicht eine Wiederverwendung in den nächsten drei Monaten schriftlich zugesichert
-wird.
+Nicht benutzte Anschlussleitungen dürfen von IWB stillgelegt werden. Eine Anschlussleitung gilt als
+nicht benutzt, sobald keine Gasverbrauchseinrichtung mehr angeschlossen ist oder die Messeinrichtung demontiert ist. *
 1
 
 § 22
 
-Neuanschlüsse
+Netzanschlüsse *
 
-Neuanschlüsse sind mittels eines Formulars bei IWB zu beantragen (Anschlussgesuch). Gewisse Anschlussvarianten, z.B. für einen Leistungsbedarf grösser 500 kW oder für einen Hochdruckanschluss,
-bedürfen vorab einer netztechnischen Vorabklärung. Das Anschlussgesuch, die netztechnische Vorabklärung und eine allfällige Koordinationssitzung sind für die Kundinnen und Kunden kostenlos.
-1
-
-4
-
-772.500
-
-Wasser / Energie
-
-Weitere von einer Kundin oder einem Kunden gewünschte Beratungsdienstleistungen (wie beispielsweise die Überprüfung eines Erschliessungskonzepts oder zusätzliche Koordinationssitzungen) werden der Kundin bzw. dem Kunden von IWB in Rechnung gestellt.
+Neue Netzanschlüsse sind mittels eines Formulars bei IWB zu beantragen (Anschlussgesuch).
+Gewisse Anschlussvarianten, z.B. für einen Leistungsbedarf grösser 500 kW oder für einen Hochdruckanschluss, bedürfen vorab einer netztechnischen Vorabklärung. Das Anschlussgesuch, die netztechnische Vorabklärung und eine allfällige Koordinationssitzung sind für die Kundinnen und Kunden
+kostenlos.
+Weitere von einer Kundin oder einem Kunden gewünschte Beratungsdienstleistungen (wie beispielsweise die Überprüfung eines Erschliessungskonzepts oder zusätzliche Koordinationssitzungen) werden der Kundin bzw. dem Kunden von IWB in Rechnung gestellt. *
 2
 Die Modalitäten und Kosten des Netzanschlusses werden in einem Netzanschlussvertrag festgelegt,
 welcher mit gegenseitiger Unterzeichnung zustande kommt. Begehrt die Kundin oder der Kunde nach
 gegenseitiger Unterzeichnung des Netzanschlussvertrages Änderungen des Netzanschlusses, wird der
 Kundin bzw. dem Kunden der durch die erneute Prüfung und Planung entstehende Aufwand in Rechnung gestellt. Gleiches gilt für bereits entstandene Kosten (Materialkosten o.ä.).
 3
-IWB ist berechtigt, voraussichtlich unwirtschaftliche Neuanschlüsse abzulehnen, sofern die Kundin
-oder der Kunde nicht bereit ist, die sich daraus ergebenden Kosten selbst zu übernehmen. Die Kosten
-für die Erstellung von Anschlussleitungen, die dem ausschliesslichen Zweck der Durchleitung von
-Kochgas oder Gas für Durchlauferhitzer dienen, werden vollständig in Rechnung gestellt.
+IWB ist berechtigt, neue, voraussichtlich unwirtschaftliche Netzanschlüsse abzulehnen. Ebenso ist
+sie berechtigt, neue Netzanschlüsse abzulehnen, welche der Planung der Stilllegung des Gasnetzes entgegenstehen. Im Falle von neuen unwirtschaftlichen Netzanschlüssen hat die Kundin oder der Kunde
+die sich daraus ergebenden Kosten zusätzlich zur Anschlussgebühr selbst zu tragen. *
 4
 IWB bestimmt die Leitungsführung und den Ort der Hauseinführung (Übergabepunkt) und berücksichtigt die Wünsche der Kundin oder des Kunden, soweit dies möglich und zweckmässig ist.
 5
@@ -328,7 +353,16 @@ z.B. bei angrenzenden Baurechtsparzellen innerhalb derselben Liegenschaftsparzel
 6
 IWB kann mehrere Grundstücke an eine gemeinsame Anschlussleitung anschliessen und ist berechtigt, von einer in einem privaten Grundstück liegenden Anschlussleitung auch Gebäude auf Fremdgrundstücken anzuschliessen.
 7
-Auf Wunsch der Kundin oder des Kunden können zusätzliche Anschlüsse erstellt werden. Die Kun din oder der Kunde hat hierfür die Kosten zu tragen.
+Auf Wunsch der Kundin oder des Kunden können zusätzliche Netzanschlüsse erstellt werden. Die
+Kundin oder der Kunde hat hierfür die Kosten zu tragen. *
+1
+
+5
+
+772.500
+
+Wasser / Energie
+
 § 23
 
 Abbruch von Gebäuden
@@ -350,8 +384,8 @@ lassen.
 2
 Die Kundin oder der Kunde hat IWB den benötigten Raum für die Leitungsführung und die Hauptabsperrarmatur kostenlos zur Verfügung zu stellen.
 3
-Die Kundin oder der Kunde hat Arbeiten zur Erstellung und zum Unterhalt von Anschlussleitungen
-zu dulden.
+Die Kundin oder der Kunde hat sämtliche Arbeiten im Zusammenhang mit den Anschlussleitungen
+zu dulden. *
 1
 
 § 25
@@ -360,22 +394,15 @@ Anschlussgebühr
 
 Die Kundin oder der Kunde hat einen Kostenanteil (Anschlussgebühr) für die Erstellung der An schlussleitung und der Hauptabsperrarmatur zu tragen, ohne dass diese Teile in ihr oder sein Eigentum
 übergehen. Die Anschlussgebühr wird aufgrund des Rohrinnendurchmessers und der Leitungslänge ab
-Versorgungsleitung bis zum Übergabepunkt festgesetzt. Die Kosten für den Unterhalt, die Stilllegung,
-den Abbruch und die Erneuerung der Anschlussleitung und der Hauptabsperrarmatur gehen zu Lasten
-von IWB und werden über die Gebühren und Tarife finanziert.
+Versorgungsleitung bis zum Übergabepunkt festgesetzt. Die Kosten für den Unterhalt, die Stilllegung
+sowie die Erneuerung der Anschlussleitung inklusive der Hauptabsperrarmatur gehen zu Lasten von
+IWB und werden über die Gebühren und Tarife finanziert. *
 2
-Ein Abbruch der Anschlussleitung im Zusammenhang mit einer Änderung der Anschlussleitung auf
-Wunsch der Kundin oder des Kunden wird hinsichtlich der Kosten wie eine Änderung der Anschlussleitung auf Wunsch der Kundin oder des Kunden behandelt und wird gemäss § 28 abgerechnet.
-1
-
-5
-
-772.500
-
-Wasser / Energie
+Ein Rückbau der Anschlussleitung im Zusammenhang mit einer Änderung der Anschlussleitung auf
+Wunsch der Kundin oder des Kunden wird hinsichtlich der Kosten wie eine Änderung der Anschlussleitung auf Wunsch der Kundin oder des Kunden behandelt und wird gemäss § 28 abgerechnet. *
 3
-
 Für die Berechnung der Anschlussgebühr gelten die Ansätze des Anhangs.
+1
 
 § 26
 
@@ -403,21 +430,27 @@ Soll eine bestehende Anschlussleitung geändert werden, wie z.B. eine Anpassung 
 Rohrinnendurchmessers, eine Umlegung oder einen vorzeitigen Ersatz, so hat die Kundin oder der
 Kunde dies mittels eines Formulars bei IWB zu beantragen. Die Kosten für die Änderung der Anschlussleitung hat die Verursacherin oder der Verursacher sowohl im öffentlichen als auch im privaten
 Grund zu tragen.
-2
+1
+
+6
+
+772.500
+
+Wasser / Energie
+
 Wird eine Anschlussleitung nach mindestens 10 Betriebsjahren geändert, so beteiligt sich IWB an
 den Kosten. Die Beteiligung beträgt 2.5 % pro Jahr ab dem 11. Betriebsjahr der bestehenden Anschlussleitung. Eine Kostenbeteiligung von IWB an allfälligen Tiefbauarbeiten ist ausgeschlossen. Die
-Kundin oder der Kunden bzw. die Verursacherin oder der Verursacher hat allfällige Tiefbauarbeiten in
-Auftrag zu geben sowie entsprechend den Vorgaben von IWB ausführen zu lassen und die damit ver bundenen Kosten zu tragen.
-1
+Kundin oder der Kunde bzw. die Verursacherin oder der Verursacher hat allfällige Tiefbauarbeiten in
+Auftrag zu geben sowie entsprechend den Vorgaben von IWB ausführen zu lassen und die damit ver bundenen Kosten zu tragen. *
+2
 
 § 29
 
 Besondere Verhältnisse
 
 Für Anschlussleitungen, die aufgrund besonderer Verhältnisse einer speziellen Verlegungsart oder
-Leitungsführung bedürfen (insbesondere wenn im Bereich der Anschlussleitung kein normaler Baugrund mit Erd- oder Asphaltoberfläche vorhanden ist), hat die Kundin oder der Kunde die von IWB
-als notwendig erachteten baulichen Massnahmen (z.B. Tiefbauarbeiten) zu ihren oder seinen Lasten
-auszuführen, bzw. die daraus entstehenden Kosten zu tragen.
+Leitungsführung bedürfen, insbesondere wenn im Bereich der Anschlussleitung kein normaler Baugrund mit Erd- oder Asphaltoberfläche vorhanden ist, hat die Kundin oder der Kunde die von IWB als
+notwendig erachteten baulichen Massnahmen (z.B. Tiefbauarbeiten) zu ihren oder seinen Lasten auszuführen, bzw. die daraus entstehenden Kosten zu tragen. *
 1
 
 § 30
@@ -438,7 +471,7 @@ Nutzung des Gases dienen.
 2
 Die Hausinstallationen stehen, mit Ausnahme der Hauptabsperrarmatur, der kundenseitigen Druckregelanlage und der Messeinrichtungen, im Eigentum der Kundin oder des Kunden.
 3
-Die Verantwortung für die gesamte Hausinstallationen trägt die Kundin oder der Kunde.
+Die Verantwortung für die gesamten Hausinstallationen trägt die Kundin oder der Kunde. *
 1
 
 § 32
@@ -446,14 +479,7 @@ Die Verantwortung für die gesamte Hausinstallationen trägt die Kundin oder der
 Arbeiten an Hausinstallationen
 
 Arbeiten an Hausinstallationen dürfen nur von Unternehmen durchgeführt werden, die eine Installationsbewilligung von IWB besitzen.
-1
-
-6
-
-772.500
-
-Wasser / Energie
-
+2
 Die Kundin oder der Kunde hat ihre oder seine Hausinstallationen stets in technisch einwandfreiem
 und insbesondere gasdichtem Zustand zu halten und für eine unverzügliche Beseitigung festgestellter
 Mängel zu sorgen.
@@ -462,7 +488,7 @@ Die Hausinstallationen sind gemäss den Vorschriften und Richtlinien der Fachste
 den technischen Vorschriften von IWB sowie gemäss den Brandschutzvorschriften der Vereinigung
 kantonaler Feuerversicherungen (VKF) und den Anordnungen der kantonalen Brandschutzbehörden.
 Insbesondere hat die Kundin oder der Kunde für eine bestimmungsgemässe Nutzung zu sorgen.
-2
+1
 
 § 33
 
@@ -474,6 +500,12 @@ fachgerecht auszuführen.
 Die Installationsbewilligung wird gemäss § 5 Abs. 3 IWB-Gesetz sowie gemäss den einschlägigen
 Normen des Schweizerischen Vereins des Gas- und Wasserfaches (SVGW) durch IWB erteilt.
 1
+
+7
+
+772.500
+
+Wasser / Energie
 
 § 34
 1
@@ -525,12 +557,6 @@ Sämtliche Kosten im Zusammenhang mit den Hausinstallationen gehen zu Lasten der
 des Kunden.
 1
 
-7
-
-772.500
-
-Wasser / Energie
-
 § 39
 
 Kontrolle
@@ -559,14 +585,21 @@ Periodische Sicherheitskontrolle
 
 Die Hausinstallationen und Gasverbrauchseinrichtungen sind periodisch, mindestens jedoch alle 14
 Jahre hinsichtlich der Betriebssicherheit zu kontrollieren.
-2
+1
+
+8
+
+772.500
+
+Wasser / Energie
+
 Die Verantwortung für die Durchführung der periodischen Sicherheitskontrolle liegt bei der Kundin
 oder dem Kunden. Sie oder er lässt die Hausinstallation und die Gasverbrauchseinrichtung durch IWB
 selbst oder durch zertifizierte Fachpersonen regelmässig kontrollieren.
 3
 Die Kundin oder der Kunde hat die periodischen Sicherheitskontrollen der Hausinstallationen und
 Gasverbrauchseinrichtungen in Auftrag zu geben und ausführen zu lassen sowie die damit verbunde nen Kosten zu tragen.
-1
+2
 
 § 42
 
@@ -609,17 +642,10 @@ IWB bestimmt den Standort der Messeinrichtungen und allfälliger Zusatzeinrichtu
 2
 Den erforderlichen Platz und Raum für den Einbau der Messeinrichtungen hat die Kundin oder der
 Kunde IWB kostenlos zur Verfügung zu stellen.
-1
-
-8
-
-772.500
-
-Wasser / Energie
-
+3
 Die Kundin oder der Kunde der versorgten Liegenschaft hat unmittelbar vor und ggf. hinter der
 Messeinrichtung je eine Absperrarmatur zu ihren oder seinen Lasten einzubauen.
-3
+1
 
 § 47
 
@@ -640,13 +666,19 @@ Die Messeinrichtungen werden durch IWB oder deren Beauftragte gemäss den gesetz
 1
 
 § 49
+1
 
 Zugänglichkeit
 
 Der Zugang zu den Messeinrichtungen und allfälligen Zusatzeinrichtungen ist stets freizuhalten.
+9
+
+772.500
+
+Wasser / Energie
+
 Befindet sich die Messeinrichtung in einem Schacht der Kundin oder des Kunden, muss die Kundin
 oder der Kunde dafür sorgen, dass dieser stets den aktuell gültigen technischen sowie sicherheitsrele vanten Vorschriften entspricht.
-1
 2
 
 § 50
@@ -690,12 +722,6 @@ Messgenauigkeit
 Die Anzeige der Messeinrichtung gilt als richtig, solange sich das Messergebnis innerhalb der gesetzlichen Fehlergrenzen befindet.
 1
 
-9
-
-772.500
-
-Wasser / Energie
-
 § 54
 
 Nachprüfung auf Verlangen der Kundin oder des Kunden
@@ -709,8 +735,22 @@ trägt diejenige Partei, welche durch das Prüfergebnis ins Unrecht versetzt wir
 
 Ablesung
 
-IWB bestimmt wie, durch wen und zu welchem Zeitpunkt die Daten der Messeinrichtungen abgele sen werden.
+Messdaten (Zählerstände) von Messeinrichtungen sind von den Kundinnen und Kunden in der für die
+Rechnungsstellung notwendigen Häufigkeit abzulesen und IWB bekanntzugeben. Die Kundinnen und
+Kunden erhalten dazu jeweils eine Aufforderung von IWB. *
+2
+Kommt eine Kundin oder ein Kunde dieser Aufforderung nicht nach, ist IWB berechtigt, den Gasverbrauch der Kundin oder des Kunden anhand der Messdaten aus der Vergangenheit zu schätzen oder
+die Ablesung selbst vorzunehmen. *
+3
+Nimmt IWB die Ablesung selbst vor, werden der Kundin oder dem Kunden die dadurch verursachten
+Kosten in Rechnung gestellt. *
 1
+
+10
+
+772.500
+
+Wasser / Energie
 
 § 56
 
@@ -753,8 +793,8 @@ Rechnung gestellt werden. Wird im Zuge der Anpassung der Anschlussleistung eine 
 
 Beginn und Ende des Benützungsverhältnisses, Haftung
 
-Das Benützungsverhältnis beginnt mit dem Datum der Montage und Inbetriebnahme der Messeinrichtung. Das Benützungsverhältnis endet zum Zeitpunkt der Entfernung des Anschlusses bzw. der
-Messeinrichtung. Bis zu diesem Zeitpunkt sind auch die Gebühren und die entsprechenden Tarife geschuldet.
+Das Benützungsverhältnis beginnt mit dem Datum der Montage und Inbetriebnahme der Messeinrichtung. Das Benützungsverhältnis endet zum Zeitpunkt der Ausserbetriebnahme des Netzanschlusses, der Entfernung der Messeinrichtung oder der Stilllegung der Anschlussleitung. Bis zu diesem
+Zeitpunkt sind auch die Gebühren und die entsprechenden Tarife geschuldet. *
 2
 Die Kundin oder der Kunde hat IWB jeden Kundenwechsel (z.B. Eigentümerwechsel, Mieterwechsel
 oder Adressänderung eines bestehenden Eigentümers) mindestens 10 Arbeitstage im Voraus, unter
@@ -762,20 +802,13 @@ Angabe der alten und neuen Adresse sowie den Zeitpunkt des Wechsels, schriftlich
 3
 Geht bei einem Kundenwechsel keine Meldung ein oder erfolgt sie verspätet, so haftet die fehlbare
 Kundin oder der fehlbare Kunde für den Bezug von Gas bis zur nächsten Ablesung.
-1
-
-10
-
-772.500
-
-Wasser / Energie
-
+4
 Für den Bezug von Gas in leerstehenden Räumen oder Gebäuden und nicht benutzten Anlagen ist die
 Kundin oder der Kunde gegenüber IWB haftbar.
 5
 Möchte eine Kundin oder ein Kunde kein Gas mehr beziehen, so hat sie oder er dies mindestens 30
 Tage vor dem gewünschten Abstelltermin IWB schriftlich mitzuteilen.
-4
+1
 
 § 59
 
@@ -785,6 +818,12 @@ Das bezogene Gas darf nur zu den im Tarif oder im Gasliefervertrag festgelegten 
 2
 Jede Weitergabe von Gas an Dritte ist IWB zu melden.
 1
+
+11
+
+772.500
+
+Wasser / Energie
 
 § 60
 1
@@ -818,8 +857,9 @@ rechts- oder tarifwidrig Gas bezieht;
 d)
 IWB oder deren Beauftragten trotz Ermahnung den Zutritt zu den Anlagen der Gasversorgung, insbesondere zu den Messeinrichtungen und Hausinstallationen, verweigert oder
 verunmöglicht;
-e)
-nach der zweiten Mahnung eine rechtskräftig festgesetzte oder fällige Gebühr nicht bezahlt wird, sofern die Einstellung der Lieferung für Dritte, die in keinem Benützungsverhältnis zu IWB stehen, keine unzumutbare Härte bedeutet.
+e) *
+nach der zweiten Mahnung ihren bzw. seinen Zahlungspflichten nicht nachkommt, sofern
+die Einstellung der Lieferung für Dritte, die in keinem Benützungsverhältnis zu IWB stehen, keine unzumutbare Härte bedeutet.
 
 Die Einstellung der Lieferung von Gas befreit die Kundin oder den Kunden nicht von der Erfüllung
 ihrer oder seiner Verbindlichkeiten gegenüber IWB.
@@ -844,13 +884,9 @@ Die Rechnungsstellung für die bezogene Gasmenge erfolgt nach den in dem jeweils
 Die Begleichung der Rechnung hat mittels Banküberweisung auf das von IWB bezeichnete Konto zu
 erfolgen. Bei Verwendung eines anderen Zahlungsweges kann IWB der Rechnungsempfängerin oder
 dem Rechnungsempfänger die zusätzlich verursachten Kosten in Rechnung stellen.
+3
+IWB ist berechtigt, Akontozahlungen zu verlangen. *
 1
-
-11
-
-772.500
-
-Wasser / Energie
 
 § 64
 
@@ -867,15 +903,20 @@ und dienen nicht als Grundlage für die Rechnungsstellung.
 Rechnungsstellung an Dritte
 
 Kundinnen oder Kunden, die von IWB bezogenes Gas an Dritte abgeben, dürfen dafür nicht mehr in
-Rechnung stellen, als sie selber bezahlt haben.
+Rechnung stellen, als sie selbst bezahlt haben. *
 1
+
+12
+
+772.500
+
+Wasser / Energie
 
 § 66
 
 Einsprache und Rekurs
 
-Gegen die Rechnung von IWB kann innert 30 Tagen nach Eröffnung mit schriftlicher Begründung
-Einsprache erhoben werden.
+Gegen die Rechnungen von IWB für Leistungen gemäss öffentlichem Auftrag (Gebührenrechnungen) kann innert 30 Tagen nach Eröffnung mit schriftlicher Begründung Einsprache erhoben werden. *
 2
 Offenkundig fehlerhafte Rechnungen können formlos beanstandet werden. Die Beanstandung hat vor
 Ablauf der Zahlungsfrist zu erfolgen.
@@ -906,11 +947,11 @@ Umtriebsgebühren für Inkassomassnahmen Fr. 50.
 1
 2
 
-Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
-5
-Die zweite Mahnung hat einen Hinweis auf die Möglichkeit der Verweigerung der Lieferung von
-Gas gemäss § 61 Abs. 1 lit. e zu enthalten.
 4
+5
+
+Vorbehalten bleibt die Einforderung weiterer Kosten im Zusammenhang mit Betreibungsverfahren. *
+Für die Verweigerung der Lieferung von Gas gilt § 61. *
 
 § 68
 1
@@ -934,11 +975,6 @@ besondere Anschluss- und Lieferbedingungen für Gas festsetzen und spezielle Ver
 Ergänzende Vorschriften
 
 IWB kann für bestimmte Anwendungen des Gases zusätzliche Vorschriften erlassen.
-12
-
-Wasser / Energie
-
-772.500
 
 Diese Ausführungsbestimmungen sind zu publizieren; sie treten am 1. März 2024 in Kraft.
 
@@ -969,6 +1005,366 @@ Erstfassung
 
 KB 24.02.2024
 
+07.11.2025
+
+01.01.2026
+
+§ 2 Abs. 3
+
+eingefügt
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 2 Abs. 4
+
+eingefügt
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 2bis
+
+eingefügt
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 6 Abs. 1
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 6 Abs. 2
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 7 Abs. 2
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 7 Abs. 3
+
+eingefügt
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 12 Abs. 1
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 12 Abs. 1, lit. a)
+
+aufgehoben
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 12 Abs. 1, lit. b)
+
+aufgehoben
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 12 Abs. 1, lit. c)
+
+aufgehoben
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 13 Abs. 1
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 14 Abs. 2
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 20 Abs. 3
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 21 Abs. 4
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 22
+
+Titel geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 22 Abs. 1
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 22 Abs. 3
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 22 Abs. 7
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 24 Abs. 3
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 25 Abs. 1
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 25 Abs. 2
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 28 Abs. 2
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 29 Abs. 1
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 31 Abs. 3
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 55 Abs. 1
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 55 Abs. 2
+
+eingefügt
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 55 Abs. 3
+
+eingefügt
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 58 Abs. 1
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 61 Abs. 1, lit. e)
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 63 Abs. 3
+
+eingefügt
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 65 Abs. 1
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 66 Abs. 1
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 67 Abs. 4
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+§ 67 Abs. 5
+
+geändert
+
+KB 31.12.2025
+
+07.11.2025
+
+01.01.2026
+
+Anhang 1
+
+Inhalt geändert
+
+KB 31.12.2025
+
 14
 
 772.500
@@ -996,13 +1392,373 @@ Erstfassung
 
 KB 24.02.2024
 
-15
+§ 2 Abs. 3
 
-Abgabe von Gas: Ausführungsbestimmungen
+07.11.2025
+
+01.01.2026
+
+eingefügt
+
+KB 31.12.2025
+
+§ 2 Abs. 4
+
+07.11.2025
+
+01.01.2026
+
+eingefügt
+
+KB 31.12.2025
+
+§ 2bis
+
+07.11.2025
+
+01.01.2026
+
+eingefügt
+
+KB 31.12.2025
+
+§ 6 Abs. 1
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 6 Abs. 2
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 7 Abs. 2
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 7 Abs. 3
+
+07.11.2025
+
+01.01.2026
+
+eingefügt
+
+KB 31.12.2025
+
+§ 12 Abs. 1
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 12 Abs. 1, lit. a)
+
+07.11.2025
+
+01.01.2026
+
+aufgehoben
+
+KB 31.12.2025
+
+§ 12 Abs. 1, lit. b)
+
+07.11.2025
+
+01.01.2026
+
+aufgehoben
+
+KB 31.12.2025
+
+§ 12 Abs. 1, lit. c)
+
+07.11.2025
+
+01.01.2026
+
+aufgehoben
+
+KB 31.12.2025
+
+§ 13 Abs. 1
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 14 Abs. 2
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 20 Abs. 3
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 21 Abs. 4
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 22
+
+07.11.2025
+
+01.01.2026
+
+Titel geändert
+
+KB 31.12.2025
+
+§ 22 Abs. 1
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 22 Abs. 3
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 22 Abs. 7
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 24 Abs. 3
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 25 Abs. 1
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 25 Abs. 2
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 28 Abs. 2
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 29 Abs. 1
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 31 Abs. 3
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 55 Abs. 1
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 55 Abs. 2
+
+07.11.2025
+
+01.01.2026
+
+eingefügt
+
+KB 31.12.2025
+
+§ 55 Abs. 3
+
+07.11.2025
+
+01.01.2026
+
+eingefügt
+
+KB 31.12.2025
+
+§ 58 Abs. 1
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 61 Abs. 1, lit. e)
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 63 Abs. 3
+
+07.11.2025
+
+01.01.2026
+
+eingefügt
+
+KB 31.12.2025
+
+§ 65 Abs. 1
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 66 Abs. 1
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 67 Abs. 4
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+§ 67 Abs. 5
+
+07.11.2025
+
+01.01.2026
+
+geändert
+
+KB 31.12.2025
+
+Anhang 1
+
+07.11.2025
+
+01.01.2026
+
+Inhalt geändert
+
+KB 31.12.2025
+
+15
 
 Anhang 772.500
 
-Anhang 1
+Abgabe von Gas: Ausführungsbestimmungen
+
+Anhang 11)
 1. Anschlussgebühren (§§ 25 ff.)
 1.1 Fälle ohne Bauarbeiten
 Leitungslänge
@@ -1057,10 +1813,10 @@ Die Leitungslängen werden jeweils auf einen Meter aufgerundet.
 Für einen nominalen Rohrinnendurchmesser grösser DN 50 werden die Kostenanteile jeweils aufgrund
 der verbindlichen Projektunterlagen kalkuliert.
 Für Anschlussleitungen mit spezieller Verlegungsart oder Leitungsführung gilt § 29.
-IWB ist berechtigt, voraussichtlich unwirtschaftliche Anschlüsse abzulehnen, sofern die Interessentin
-oder der Interessent nicht bereit ist, die Kosten selbst zu übernehmen.
-Hierbei gilt insbesondere, dass die Kosten der Anschlussleitungen, die dem ausschliesslichen Zweck der
-Durchleitung von Kochgas oder Gas für Durchlauferhitzer dienen, auf Vollkostenbasis berechnet werden.
+
+1)
+
+Fassung vom 7. November 2025, in Kraft seit 1. Januar 2026 (KB 31.12.2025)
 
 1
 
@@ -1117,9 +1873,5 @@ Die Leitungslängen werden jeweils auf einen Meter aufgerundet.
 Für einen nominalen Rohrinnendurchmesser grösser DN 50 werden die Kostenanteile jeweils aufgrund
 der verbindlichen Projektunterlagen kalkuliert.
 Für Anschlussleitungen mit spezieller Verlegungsart oder Leitungsführung gilt § 29.
-IWB ist berechtigt, voraussichtlich unwirtschaftliche Anschlüsse abzulehnen, sofern die Interessentin
-oder der Interessent nicht bereit ist, die Kosten selbst zu übernehmen.
-Hierbei gilt insbesondere, dass die Kosten der Anschlussleitungen, die dem ausschliesslichen Zweck der
-Durchleitung von Kochgas oder Gas für Durchlauferhitzer dienen, auf Vollkostenbasis berechnet werden.
 
 2
