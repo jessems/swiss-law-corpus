@@ -1,19 +1,19 @@
 ---
 jurisdiction: "OW"
 number: "851.12"
-title: "Kantonsratsbeschluss über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2025"
+title: "Kantonsratsbeschluss über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2026"
 lang: "de"
-version: "2025-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/851.12/versions/1933/show_as_json"
+version: "2026-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/851.12/versions/2000/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13784"
 format: "lexwork"
 ---
 
 851.12
 
-Kantonsratsbeschluss<br>über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2025
+Kantonsratsbeschluss<br>über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2026
 
-vom 20.03.2025 (Stand 01.01.2025)
+vom 26.03.2026 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -25,25 +25,25 @@ beschliesst:
 
 ###### Ziff. 1
 
-<sup>1</sup> Der Selbstbehalt gemäss Art. 2 Abs. 2 des Einführungsgesetzes zum Krankenversicherungsgesetz beträgt für 2025 bis Fr. 35 000.– anrechenbares Einkommen 9,50 Prozent, danach steigt der Selbstbehalt pro Fr. 100.– anrechenbares Einkommen um je 0,01 Prozent.
+<sup>1</sup> Der Selbstbehalt gemäss Art. 2 Abs. 2 des Einführungsgesetzes zum Krankenversicherungsgesetz beträgt für 2026 bis Fr. 35 000.– anrechenbares Einkommen 9,50 Prozent, danach steigt der Selbstbehalt pro Fr. 100.– anrechenbares Einkommen um je 0,01 Prozent.
 
 ###### Ziff. 2
 
 <sup>1</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-OGS 2025, 3
+2026, 007
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 20.03.2025 | 01.01.2025 | Erlass | Erstfassung | OGS 2025, 3 |
+| 26.03.2026 | 01.01.2026 | Erlass | Erstfassung | 2026, 007 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 20.03.2025 | 01.01.2025 | Erstfassung | OGS 2025, 3 |
+| Erlass | 26.03.2026 | 01.01.2026 | Erstfassung | 2026, 007 |
 
 [^1]: GDB 101.0
 [^2]: GDB 851.1
