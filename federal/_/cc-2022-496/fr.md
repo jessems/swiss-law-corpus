@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/496"
 title: "Ordonnance du SEFRI du 16 août 2022 sur la formation professionnelle initiale de graphiste avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/496/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-496-20230101-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/496/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-496-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale de <br>graphiste <br>avec certificat fédéral de capacité (CFC)
 
-du 16 août 2022 (État le 1<sup>er</sup> janvier 2023)
+du 16 août 2022 (État le 1<sup>er</sup> janvier 2026)
 
 | 90306 | Graphiste CFC Grafikerin EFZ / Grafiker EFZ Grafica AFC / Grafico AFC |
 |---|---|
@@ -129,7 +129,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 | Enseignement | 1<sup>re</sup>année | 2<sup>e</sup> année | 3<sup>e</sup> année | 4<sup>e</sup> année | Total |
 |---|---|---|---|---|---|
-| a. Connaissances professionnelles | [tab] | [tab] | [tab] | [tab] | [tab] |
+| a. Connaissances professionnelles |  |  |  |  |  |
 | – Organisation des projets et des processus de travail<br>Recherche et analyse d’éléments de base pour les projets<br>Élaboration de stratégies de communication<br>Transmission de contenus et de compétences | 120 | 140 | 100 | 60 | 420 |
 | – Développement et transmission d’idées<br>Mise en œuvre de concepts de communication visuelle | 40 | 80 | 40 | 40 | 200 |
 | – Élaboration de concepts de communication visuelle | 360 | 300 | 140 | 100 | 900 |
@@ -140,7 +140,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^3].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^3] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -150,7 +150,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 ###### Art. 8
 
-<sup>1</sup> Un plan de formation[^4] édicté par les organisations du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^5] édicté par les organisations du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -278,7 +278,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
   - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
   - 2. le domaine de qualification porte sur l’évaluation du portfolio,
   - 3. le portfolio porte sur le domaine de compétences opérationnelles visé à l’art. 4, let. g;
-- d. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
+- d. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -378,7 +378,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 23 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 10 août 2009 sur la formation professionnelle initiale de graphiste avec certificat fédéral de capacité (CFC)[^6] est abrogée.
+L’ordonnance du SEFRI du 10 août 2009 sur la formation professionnelle initiale de graphiste avec certificat fédéral de capacité (CFC)[^8] est abrogée.
 
 ###### Art. 24 Dispositions transitoires et première application de dispositions particulières
 
@@ -394,7 +394,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2023.
 
 [^1]: RS 412.10
 [^2]: RS 412.101
-[^3]: RS 412.101.241
-[^4]: Le plan de formation du 16 août 2022 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^5]: RS 412.101.241
-[^6]: [RO 2009 5025; 2012 4579]
+[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^4]: RS 412.101.241
+[^5]: Le plan de formation du 16 août 2022 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: [RO 2009 5025; 2012 4579]

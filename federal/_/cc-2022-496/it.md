@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/496"
 title: "Ordinanza della SEFRI del 16 agosto 2022 sulla formazione professionale di base Grafica/Grafico con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/496/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2022-496-20230101-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/496/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2022-496-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Grafica/Grafico <br>con attestato federale di capacità (AFC)
 
-del 16 agosto 2022 (Stato 1° gennaio 2023)
+del 16 agosto 2022 (Stato 1° gennaio 2026)
 
 | 90306 | Grafica AFC / Grafico AFC Grafikerin EFZ / Grafiker EFZ Graphiste CFC |
 |---|---|
@@ -129,7 +129,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 | Insegnamento | 1° anno | 2° anno | 3° anno | 4° anno | Totale |
 |---|---|---|---|---|---|
-| a. Conoscenze professionali | [tab] | [tab] | [tab] | [tab] |  |
+| a. Conoscenze professionali |  |  |  |  |  |
 | – Organizzazione di progetti e processi di lavoro<br>Ricerca e analisi di materiale per progetti<br>Elaborazione di strategie comunicative<br>Presentazione di contenuti e competenze | 120 | 140 | 100 | 60 | 420 |
 | – Sviluppo e presentazione di idee Realizzazione di concetti creativi | 40 | 80 | 40 | 40 | 200 |
 | – Elaborazione di concetti creativi | 360 | 300 | 140 | 100 | 900 |
@@ -140,7 +140,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^3] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^3] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^4].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -150,7 +150,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 ###### Art. 8
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^4] delle competenti organizzazioni del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^5] delle competenti organizzazioni del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -278,7 +278,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
   - 1. l’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base,
   - 2. il campo di qualificazione comprende la valutazione del portfolio,
   - 3. il portfolio comprende il campo di competenze operative di cui all’articolo 4 lettera g;
-- d. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- d. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -378,7 +378,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 23 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 10 agosto 2009[^6] sulla formazione professionale di base Grafica/Grafico con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 10 agosto 2009[^8] sulla formazione professionale di base Grafica/Grafico con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 24 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -395,6 +395,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2023.
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 412.101.241
-[^4]: Il piano del 16 ago. 2022 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
-[^5]: RS 412.101.241
-[^6]: [RU 2009 5025; 2012 4579]
+[^4]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^5]: Il piano del 16 ago. 2022 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
+[^6]: RS 412.101.241
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: [RU 2009 5025; 2012 4579]

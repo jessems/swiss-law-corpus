@@ -3,16 +3,16 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/496"
 title: "Verordnung des SBFI vom 16. August 2022 über die berufliche Grundbildung Grafikerin/Grafiker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/496/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2022-496-20230101-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/496/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2022-496-20260101-de-xml.xml"
 format: "akn"
 ---
 
 412.101.221.10
 
-Verordnung des SBFI <br>über die berufliche Grundbildung<br>Grafikerin/Grafiker<br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Grafikerin/Grafiker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 16. August 2022 (Stand am 1. Januar 2023)
+vom 16. August 2022 (Stand am 1. Januar 2026)
 
 | 90306 | Grafikerin EFZ / Grafiker EFZ Graphiste CFC Grafica AFC / Grafico AFC |
 |---|---|
@@ -129,7 +129,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 | Unterricht | 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr | 4. Lehrjahr | Total |
 |---|---|---|---|---|---|
-| a. Berufskenntnisse | [tab] | [tab] | [tab] | [tab] | [tab] |
+| a. Berufskenntnisse |  |  |  |  |  |
 | – Organisieren von Projekten und Arbeitsprozessen<br>Recherchieren und Analysieren von Projektgrundlagen<br>Entwickeln von Kommunikationsstrategien <br>Vermitteln von Inhalten und Kompetenzen | 120 | 140 | 100 | 60 | 420 |
 | – Entwickeln und Vermitteln von Ideen <br>Umsetzen von Gestaltungskonzepten | 40 | 80 | 40 | 40 | 200 |
 | – Erarbeiten von Gestaltungskonzepten | 360 | 300 | 140 | 100 | 900 |
@@ -140,7 +140,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^3] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^3] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^4].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -150,7 +150,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 ###### Art. 8
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^4] der zuständigen Organisationen der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^5] der zuständigen Organisationen der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -278,7 +278,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
   - 1. dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft,
   - 2. der Qualifikationsbereich umfasst die Bewertung des Portfolios,
   - 3. das Portfolio umfasst den Handlungskompetenzbereich nach Artikel 4 Buchstabe g.
-- d. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^5] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- d. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -378,7 +378,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 23 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 10. August 2009[^6] über die berufliche Grundbildung Grafikerin/Grafiker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 10. August 2009[^8] über die berufliche Grundbildung Grafikerin/Grafiker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 24 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -395,6 +395,8 @@ Diese Verordnung tritt am 1. Januar 2023 in Kraft.
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: SR 412.101.241
-[^4]: Der Bildungsplan vom 16. August 2022 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
-[^5]: SR 412.101.241
-[^6]: [AS 2009 5025; 2012 4579]
+[^4]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^5]: Der Bildungsplan vom 16. August 2022 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^6]: SR 412.101.241
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: [AS 2009 5025; 2012 4579]
