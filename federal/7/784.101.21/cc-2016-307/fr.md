@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20250101-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFCOM<br>sur les installations de télécommunication
 
 (OOIT)
 
-du 26 mai 2016 (État le 1<sup>er</sup> janvier 2025)
+du 26 mai 2016 (État le 1<sup>er</sup> janvier 2026)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -157,7 +157,7 @@ Annexe 2
 
 (art. 2, al. 1)
 
-# Prescriptions techniques applicables aux interfaces, conformément à l’art. 3, al. 1, OIT<sup>[^43]</sup>
+# Prescriptions techniques applicables aux interfaces, conformément à l’art. 3, al. 1, OIT[^43]
 
 | N<sup>o</sup> | Titre du document | Édition |
 |---|---|---|
@@ -171,7 +171,7 @@ Annexe 2
 | RIR0203 | Services pour la réalisation de programmes et d’événements spéciaux (PMSE) | 23 |
 | RIR0301 | Faisceaux hertziens point à multipoint | 12 |
 | RIR0302 | Faisceaux hertziens point à point | 31 |
-| RIR0501 | Téléphonie digitale cellulaire | 20 |
+| RIR0501 | Téléphonie digitale cellulaire | 21 |
 | RIR0503 | Téléphones sans fil | 9 |
 | RIR0504 | Équipements radio pour services d’urgence | 11 |
 | RIR0506 | Installations de recherche de personnes (pager) | 9 |
@@ -187,22 +187,22 @@ Annexe 2
 | RIR0806 | Stations terriennes fixes de communication par satellite (FSS) | 18 |
 | RIR0808 | Stations terriennes mobiles de communication par satellite (MSS) | 19 |
 | RIR0809 | Systèmes de radionavigation par satellite (RNSS) | 4 |
-| RIR1001 | Systèmes d’alarme | 12 |
+| RIR1001 | Systèmes d’alarme | 13 |
 | RIR1002 | Applications ferroviaires | 12 |
-| RIR1003 | Recherche, suivi et acquisition de données | 18 |
-| RIR1004 | Radiorepérage | 18 |
-| RIR1005 | Applications inductives | 13 |
+| RIR1003 | Recherche, suivi et acquisition de données | 19 |
+| RIR1004 | Radiorepérage | 19 |
+| RIR1005 | Applications inductives | 14 |
 | RIR1006 | Applications sans fil dans le domaine de la santé | 19 |
 | RIR1007 | Télécommandes de modèles réduits | 9 |
-| RIR1008 | Application à courte portée non spécifiques | 23 |
-| RIR1009 | Microphones sans fil | 26 |
+| RIR1008 | Application à courte portée non spécifiques | 24 |
+| RIR1009 | Microphones sans fil | 27 |
 | RIR1010 | Systèmes de transmission de données à large bande | 19 |
 | RIR1011 | Identification par fréquence radio (RFID) | 12 |
 | RIR1012 | Télématique des transports et du trafic (TTT) | 16 |
-| RIR1013 | Applications audio sans fil | 17 |
+| RIR1013 | Application audio sans fil | 18 |
 | RIR1021 | Télécommande, transmission de données et télémétrie à puissance élevée | 12 |
 | RIR1023 | Applications à bande ultra large (UWB) | 12 |
-| RIR1101 | Équipements radioamateurs | 14 |
+| RIR1101 | Équipements radioamateurs | 15 |
 | RIR1102 | Équipements radio CB | 9 |
 | RIR1108 | Radiolocalisation (civil) | 9 |
 
@@ -274,9 +274,9 @@ Annexe 5
 | N<sup>o</sup> | Titre du document | Édition |
 |---|---|---|
 | PTA 5.1 (art. 6) | Prescriptions techniques et administratives concernant les installations de télécommunication filaires utilisant la technologie des courants porteurs en ligne (CPL) | 5 |
-| PTA 5.2 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations perturbatrices fixes | 5 |
-| PTA 5.3 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations perturbatrices mobiles | 5 |
-| PTA 5.4 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations de localisation, de surveillance et de communication | 4 |
+| PTA 5.2 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations perturbatrices fixes | 6 |
+| PTA 5.3 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations perturbatrices mobiles | 6 |
+| PTA 5.4 (art. 4, al. 2) | Prescriptions techniques et administratives applicables aux installations de radiocommunication destinées à être exploitées pour assurer la sécurité publique par des autorités: installations de localisation, de surveillance et de communication | 5 |
 
 Annexe 6
 
