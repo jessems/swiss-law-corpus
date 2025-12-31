@@ -4,8 +4,8 @@ sr: "412.101.221.90"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/82"
 title: "Ordinanza della SEFRI del 20 gennaio 2020 sulle formazioni professionali di base nel campo professionale microtecnica con attestato professionale federale (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/82/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2020-82-20240401-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/82/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-82-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulle formazioni professionali di base<br>nel campo professionale microtecnica<br>con attestato professionale federale (AFC)
 
-del 20 gennaio 2020 (Stato 1° aprile 2024)
+del 20 gennaio 2020 (Stato 1° gennaio 2026)
 
 | 48308 | Micromeccanica AFC / Micromeccanico AFC |
 |---|---|
@@ -205,8 +205,8 @@ La formazione professionale pratica in azienda comprende in media 3,75 giornate 
 | Insegnamento | 1° anno | 2° anno | 3° anno | 4° anno | Totale |  |
 |---|---|---|---|---|---|---|
 | a. Conoscenze professionali |  |  |  |  |  |  |
-| [tab]1. Insegnamento interprofessionalePreparazione delle operazioni in vista del lavoro di produzione | 400 | 140 | 80 | 80 |  | 700 |
-| Gestione di progetti | 120 | 60 | 80 | 80 | 340 |  |
+| [tab]1. Insegnamento interprofessionalePreparazione delle operazioni in vista del lavoro di produzione | 400 | 140 | 80 | 80 |  | 700 |
+| Gestione di progetti | 120 | 60 | 80 | 80 | 340 |  |
 | [tab]2. Insegnamento specifico della <br>professione |  |  | <br>40 | <br>40 | 80 |  |
 | Totale conoscenze professionali | 520 | 200 | 200 | 200 | **1120** |  |
 | b. Cultura generale | 120 | 120 | 120 | 120 | 480 |  |
@@ -215,7 +215,7 @@ La formazione professionale pratica in azienda comprende in media 3,75 giornate 
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -245,7 +245,7 @@ La formazione professionale pratica in azienda comprende in media 3,75 giornate 
 
 ###### Art. 11
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -378,7 +378,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Gestione di progetti | 30 min. | 10 % |
 | 3 | Campi di competenze operative specifici della professione | 60 min. | 30 % |
 
-- d. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- d. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -495,8 +495,8 @@ Essa svolge in particolare i compiti seguenti:
 
 Sono abrogate:
 
-- 1. l’ordinanza della SEFRI del 13 novembre 2012[^9] sulla formazione professionale di base Micromeccanica/Micromeccanico con attestato federale di capacità (AFC);
-- 2. l’ordinanza della SEFRI dell’8 dicembre 2014[^10] sulla formazione professionale di base Disegnatrice in microtecnica/Disegnatore in microtecnica con attestato federale di capacità (AFC).
+- 1. l’ordinanza della SEFRI del 13 novembre 2012[^11] sulla formazione professionale di base Micromeccanica/Micromeccanico con attestato federale di capacità (AFC);
+- 2. l’ordinanza della SEFRI dell’8 dicembre 2014[^12] sulla formazione professionale di base Disegnatrice in microtecnica/Disegnatore in microtecnica con attestato federale di capacità (AFC).
 
 ###### Art. 28 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -518,7 +518,9 @@ La presente ordinanza entra in vigore il 1° marzo 2020.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano del 29 novembre 2019 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^8]: RS 412.101.241
-[^9]: [RU 2012 6773, 2017 7331 n. I 139, II 139
-[^10]: [RU 2015 185, 2017 7331 n. I 160, II 160, III 31]
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Il piano del 29 novembre 2019 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: RS 412.101.241
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: [RU 2012 6773, 2017 7331 cifra I n. 139, cifra II n. 139]
+[^12]: [RU 2015 185, 2017 7331 cifra I n. 160, cifra II n. 160, cifra III n. 31]
