@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/1/6"
 title: "Pflege- und Betreuungsverordnung"
 lang: "de"
-version: "2025-05-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/1/6/versions/2540/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/1/6/versions/2609/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34104"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Pflege- und Betreuungsverordnung
 
 (PBV)
 
-Vom 29.11.2022 (Stand 01.05.2025)
+Vom 29.11.2022 (Stand 01.01.2026)
 
 Der Regierungsrat,
 
@@ -38,7 +38,7 @@ erlässt:
 
 <sup>2</sup> Sie gilt zudem für:
 
-- a. Pflegefachpersonen mit einer Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung und Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung in Bezug auf die Restfinanzierung (Art. 31);
+- a. \* Pflegefachpersonen mit einer Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung und Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung in Bezug auf die Tarife und die Restfinanzierung (Art. 29–31);
 - b. Bezugspersonen von pflege- und betreuungsbedürftigen Personen (Art. 35–37).
 
 <sup>3</sup> Die Bestimmungen zur Versorgung (Ziff. 3) gelten mit Ausnahme des Artikels 31 nur für Einrichtungen mit einer Leistungsvereinbarung gemäss Artikel 11 PBG.
@@ -127,6 +127,18 @@ erlässt:
 <sup>2</sup> Der Stellenplan und die Einsatzplanung für das Pflegepersonal sind in Bezug auf die Stellenprozente und die beruflichen Qualifikationen auf das Leistungsangebot der Einrichtung abgestimmt.
 
 <sup>3</sup> Das Departement erlässt entsprechende Mindestvoraussetzungen (Richtstellenplan). In begründeten Fällen kann es Abweichungen davon bewilligen.
+
+###### Art. 8a \* Pflegende Bezugspersonen
+
+<sup>1</sup> Stellt eine Einrichtung Bezugspersonen an, hat sie sicherzustellen, dass die fallverantwortliche Pflegefachperson die Bezugsperson:
+
+- a. umfassend instruiert und kontinuierlich fachlich begleitet;
+- b. in der Erbringung sowie Dokumentation der Pflegeleistung anleitet;
+- c. in regelmässigen Abständen beaufsichtigt und bei Bedarf ergänzend anleitet. Mindestens alle zwei Wochen muss ein telefonischer Kontakt stattfinden und mindestens einmal monatlich ein Besuch vor Ort erfolgen.
+
+<sup>2</sup> Die Bezugsperson meldet der fallverantwortlichen Pflegefachperson unverzüglich alle wesentlichen Veränderungen der Pflegesituation.
+
+<sup>3</sup> Eine fallverantwortliche Pflegefachperson darf bei einem Pensum von 100 Prozent höchstens 24 Bezugspersonen begleiten und überwachen. Bei einem niedrigeren Pensum reduziert sich die Zahl der beaufsichtigten Bezugspersonen entsprechend.
 
 ###### Art. 9 Infrastruktur
 
@@ -322,7 +334,9 @@ erlässt:
 
 <sup>2</sup> Absatz 1 Buchstabe a ist erfüllt, wenn eine Kosten- und Leistungsrechnung gemäss Artikel 38 vorhanden ist.
 
-<sup>3</sup> Absatz 1 Buchstabe b ist erfüllt, wenn der Tarif für die jeweilige Leistung nicht mehr als fünf Prozent über dem nach Leistungseinheiten gewichteten Mittelwert der Kosten aller Leistungserbringer mit Versorgungspflicht liegt.
+<sup>3</sup> Absatz 1 Buchstabe b ist erfüllt, wenn der Tarif für die jeweilige Leistung nicht mehr als fünf Prozent über dem nach Leistungseinheiten gewichteten Mittelwert der Kosten aller Leistungserbringer mit Leistungsvereinbarung liegt. \*
+
+<sup>4</sup> Für Leistungserbringer ohne Leistungsvereinbarung entsprechen die Tarife 80 Prozent der gewichteten Mittelwerte gemäss Absatz 3. \*
 
 ###### Art. 30 Massgebende Kosten
 
@@ -330,18 +344,20 @@ erlässt:
 
 <sup>2</sup> Seit dem vorletzten Jahr eingetretene, wesentliche, erforderliche sowie bestimmbare Veränderungen der Lohn- und Sachkosten sind zu berücksichtigen.
 
-<sup>3</sup> Das Departement kann Richtwerte für die zu berücksichtigenden Kostenentwicklungen festlegen, insbesondere im Bereich der Lohnentwicklung.
+<sup>3</sup> Das Departement kann Richtwerte für die zu berücksichtigenden Kostenentwicklungen festlegen, insbesondere im Bereich der Lohn- und Preisentwicklung. \*
 
 ###### Art. 31 Restfinanzierung
 
-<sup>1</sup> Die Restfinanzierungsbeiträge gemäss Artikel 23 EG KVG leiten sich aus Artikel 29 und 30 her.
+<sup>1</sup> Die Restfinanzierungsbeiträge gemäss Artikel 23 EG KVG ergeben sich aus den Tarifen gemäss Artikel 29 und 30 abzüglich der Beiträge der Versicherer und der Kostenbeteiligung der versicherten Person. \*
 
 <sup>2</sup> Sie sind wie folgt abzustufen:
 
 - a. bei der ambulanten Krankenpflege nach der Art der Leistung gemäss Artikel 7 Absatz 2 KLV;
 - b. bei der Krankenpflege im Pflegeheim linear nach den Pflegebedarfsstufen gemäss Artikel 7a Absatz 3 KLV.
 
-<sup>3</sup> Bei Leistungserbringern ohne Versorgungspflicht entsprechen die Restfinanzierungsbeiträge 80 Prozent der Kosten des gemäss Artikel 29 Absatz 3 gewichteten Mittelwerts der Leistungserbringer mit Versorgungspflicht. \*
+<sup>3</sup> … \*
+
+<sup>3a</sup> Für Grundpflege-Leistungen gemäss Artikel 7 Absatz 2 Buchstabe c KLV, die von angestellten Bezugspersonen erbracht werden, beträgt der Restfinanzierungsbeitrag 8.80 Franken pro Stunde abzüglich der Kostenbeteiligung der versicherten Person. \*
 
 <sup>4</sup> … \*
 
@@ -365,6 +381,8 @@ erlässt:
 
 <sup>4</sup> Sie schlüsseln die Kosten der Pflegeleistungen bei der ambulanten Krankenpflege zusätzlich nach der Art der Leistung gemäss Artikel 7 Absatz 2 KLV auf, bei der Krankenpflege im Pflegeheim nach dem Pflegebedarf gemäss Artikel 7a Absatz 3 KLV.
 
+<sup>4a</sup> Grundpflege-Leistungen gemäss Artikel 7 Absatz 2 Buchstabe c KLV, die von angestellten Bezugspersonen erbracht werden, sind in der Rechnung separat auszuweisen. \*
+
 <sup>5</sup> Die Leistungserbringer stellen den Leistungsbezügerinnen und Leistungsbezügern die von den Versicherern nicht gedeckten Pflegekosten in Rechnung, maximal aber 20 Prozent des höchsten vom Bundesrat festgesetzten Pflegebeitrages.
 
 <sup>6</sup> Sie gliedern die Kosten der ambulant erbrachten Leistungen gemäss Artikel 10 Absatz 2 Buchstaben c und d PBG wie folgt:
@@ -372,7 +390,7 @@ erlässt:
 - a. Beitrag der Leistungsbezügerin bzw. des Leistungsbezügers;
 - b. Beitrag des Kantons.
 
-<sup>7</sup> Die Hauptabteilung definiert die Anforderungen an die Rechnungsstellung gegenüber dem Kanton für die Restfinanzierung (Art. 31) und die Mitfinanzierung ambulanter Leistungen (Art. 32). \*
+<sup>7</sup> Die Hauptabteilung definiert die Anforderungen an die Rechnungsstellung gegenüber dem Kanton für die Restfinanzierung (Art. 31) und die Mitfinanzierung ambulanter Leistungen (Art. 32). Sie kann im Einzelfall weitergehende Unterlagen einfordern. \*
 
 ## 3.3. Information und Beratung
 
@@ -403,11 +421,10 @@ erlässt:
 <sup>3</sup> Anerkannte Kurse in der Grundpflege und Betreuung für Bezugspersonen sind:
 
 - a. Lehrgang Pflegehelfende SRK;
-- b. Lehrgang Palliative Care SRK;
-- c. Lehrgang Pflege und Betreuung von Menschen mit Demenz SRK;
-- d. Lehrgang Betreuung SRK;
+- b. \* Lehrgang Palliative Care A1 SRK;
+- c.–d. \* …
 - e. Pflegen zu Hause SRK;
-- f. Grundkurs Demenz für Angehörige SRK;
+- f. \* Gut leben mit Demenz (Alzheimer Glarus/SRK);
 - g. weitere durch das Departement anerkannte Kurse.
 
 <sup>4</sup> Der Kantonsbeitrag wird an die gesuchstellende Person ausbezahlt, sofern diese die Voraussetzungen gemäss Absatz 2 nachweist und eine Anmeldebestätigung eines anerkannten Kurses vorlegt.
@@ -422,7 +439,8 @@ erlässt:
 
 - a. die pflege- oder betreuungsbedürftige Person ihren Wohnsitz im Kanton Glarus hat und nicht in einem Pflegeheim wohnt;
 - b. die für die Pflege und Betreuung aufgewendete Zeit der Bezugsperson durchschnittlich mindestens eine Stunde pro Tag über einen Zeitraum von mehr als zwei Monaten beträgt und auf einer ärztlichen Anordnung beruht;
-- c. die Bezugsperson den Kurs Pflegen zu Hause SRK absolviert hat oder eine hohe pflegerische Praxiskompetenz nachweist.
+- c. \* die Bezugsperson den Kurs Pflegen zu Hause SRK absolviert hat oder eine hohe pflegerische Praxiskompetenz nachweist;
+- d. \* die Bezugsperson höchstens 65 Pflegestunden pro Monat im Rahmen einer Tätigkeit für eine Einrichtung gemäss dem PBG gegenüber der pflege- oder betreuungsbedürftigen Person erbringt.
 
 ###### Art. 37 Beitragsgewährung
 
@@ -443,8 +461,8 @@ erlässt:
 <sup>2</sup> Für Pflegeheime sowie Tages- und Nachtstätten sind verbindlich:
 
 - a. Artikel 9, 10 Absätze 3-5, 10a und 11 der Verordnung über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL)[^8];
-- b. Handbuch Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime (Version 2019) von Curaviva Schweiz;
-- c. Handbuch Anlagebuchhaltung für Alters- und Pflegeheime (Version 2019) von Curaviva Schweiz.
+- b. \* Handbuch Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime (Version 2019) von Artiset;
+- c. \* Handbuch Anlagebuchhaltung für Alters- und Pflegeheime (Version 2019) von Artiset.
 
 <sup>3</sup> Die Leistungserbringer weisen spezialisierte Pflegeleistungen separat aus.
 
@@ -505,14 +523,14 @@ erlässt:
 | Glarus Nord | Alters- und Pflegeheime Glarus Nord | Niederurnen | 68 |
 | Glarus Nord | Alters- und Pflegeheime Glarus Nord | Näfels | 108 |
 | Glarus Nord | Alters- und Pflegeheime Glarus Nord | Mollis | 47 |
-| Glarus | cura unita glarus | Netstal | 41 |
-| Glarus | cura unita glarus | Glarus | 85 |
-| Glarus | cura unita glarus | Ennenda | 62 |
+| Glarus | Cura Unita Glarus \* | Netstal | 41 |
+| Glarus | Cura Unita Glarus \* | Glarus | 85 |
+| Glarus | Cura Unita Glarus \* | Ennenda | 62 |
 | Glarus | Salem Bethesda Alterszentren AG | Ennenda | 74 |
 | Glarus | Fridlihuus | Glarus | 16 |
-| Glarus Süd | Alters- und Pflegeheime Glarus Süd | Schwanden | 149 |
-| Glarus Süd | Alters- und Pflegeheime Glarus Süd | Linthal | 49 |
-| Glarus Süd | Alters- und Pflegeheime Glarus Süd | Elm | 35 |
+| Glarus Süd | Glarus Süd Care \* | Schwanden | 149 |
+| Glarus Süd | Glarus Süd Care \* | Linthal | 49 |
+| Glarus Süd | Glarus Süd Care \* | Elm | 35 |
 | Glarus Süd | Glarnersteg | Schwanden | 28 |
 | Total |  |  | 762 |
 
@@ -542,31 +560,79 @@ SBE 2022 55
 | 04.03.2025 | 01.05.2025 | Art. 37 Abs. 4 | geändert | SBE 2025 4 |
 | 04.03.2025 | 01.05.2025 | Art. 39 Abs. 1 | geändert | SBE 2025 4 |
 | 04.03.2025 | 01.05.2025 | Art. 40 Abs. 1 | geändert | SBE 2025 4 |
+| 25.11.2025 | 01.01.2026 | Art. 2 Abs. 2, a. | geändert | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 8a | eingefügt | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 29 Abs. 3 | geändert | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 29 Abs. 4 | eingefügt | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 30 Abs. 3 | geändert | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 31 Abs. 1 | geändert | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 31 Abs. 3 | aufgehoben | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 31 Abs. 3a | eingefügt | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 33 Abs. 4a | eingefügt | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 33 Abs. 7 | geändert | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 35 Abs. 3, b. | geändert | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 35 Abs. 3, c. | aufgehoben | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 35 Abs. 3, d. | aufgehoben | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 35 Abs. 3, f. | geändert | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 36 Abs. 2, c. | geändert | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 36 Abs. 2, d. | eingefügt | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 38 Abs. 2, b. | geändert | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. 38 Abs. 2, c. | geändert | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1, Tabelle, "Glarus" / "Organisation" | geändert | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1, Tabelle, "Glarus" / "Organisation" | geändert | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1, Tabelle, "Glarus" / "Organisation" | geändert | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1, Tabelle, "Glarus Süd" / "Organisation" | geändert | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1, Tabelle, "Glarus Süd" / "Organisation" | geändert | SBE 2025 43 |
+| 25.11.2025 | 01.01.2026 | Art. A1-1 Abs. 1, Tabelle, "Glarus Süd" / "Organisation" | geändert | SBE 2025 43 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.11.2022 | 01.01.2023 | Erstfassung | SBE 2022 55 |
+| Art. 2 Abs. 2, a. | 25.11.2025 | 01.01.2026 | geändert | SBE 2025 43 |
 | Art. 3 Abs. 1 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
 | Art. 4 | 04.03.2025 | 01.05.2025 | Sachüberschrift geänd. | SBE 2025 4 |
 | Art. 4 Abs. 1 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
 | Art. 5 Abs. 2, b. | 04.03.2025 | 01.05.2025 | aufgehoben | SBE 2025 4 |
+| Art. 8a | 25.11.2025 | 01.01.2026 | eingefügt | SBE 2025 43 |
 | Art. 15 Abs. 1 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
 | Art. 16 Abs. 1 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
 | Art. 16 Abs. 2 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
 | Art. 26 Abs. 1 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
 | Art. 26 Abs. 3 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 29 Abs. 3 | 25.11.2025 | 01.01.2026 | geändert | SBE 2025 43 |
+| Art. 29 Abs. 4 | 25.11.2025 | 01.01.2026 | eingefügt | SBE 2025 43 |
+| Art. 30 Abs. 3 | 25.11.2025 | 01.01.2026 | geändert | SBE 2025 43 |
+| Art. 31 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | SBE 2025 43 |
 | Art. 31 Abs. 3 | 21.11.2023 | 01.01.2024 | geändert | SBE 2023 39 |
+| Art. 31 Abs. 3 | 25.11.2025 | 01.01.2026 | aufgehoben | SBE 2025 43 |
+| Art. 31 Abs. 3a | 25.11.2025 | 01.01.2026 | eingefügt | SBE 2025 43 |
 | Art. 31 Abs. 4 | 21.11.2023 | 01.01.2024 | aufgehoben | SBE 2023 39 |
+| Art. 33 Abs. 4a | 25.11.2025 | 01.01.2026 | eingefügt | SBE 2025 43 |
 | Art. 33 Abs. 7 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 33 Abs. 7 | 25.11.2025 | 01.01.2026 | geändert | SBE 2025 43 |
 | Art. 34 Abs. 2, d. | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 35 Abs. 3, b. | 25.11.2025 | 01.01.2026 | geändert | SBE 2025 43 |
+| Art. 35 Abs. 3, c. | 25.11.2025 | 01.01.2026 | aufgehoben | SBE 2025 43 |
+| Art. 35 Abs. 3, d. | 25.11.2025 | 01.01.2026 | aufgehoben | SBE 2025 43 |
+| Art. 35 Abs. 3, f. | 25.11.2025 | 01.01.2026 | geändert | SBE 2025 43 |
 | Art. 35 Abs. 5 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 36 Abs. 2, c. | 25.11.2025 | 01.01.2026 | geändert | SBE 2025 43 |
+| Art. 36 Abs. 2, d. | 25.11.2025 | 01.01.2026 | eingefügt | SBE 2025 43 |
 | Art. 37 Abs. 1 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
 | Art. 37 Abs. 2 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
 | Art. 37 Abs. 4 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. 38 Abs. 2, b. | 25.11.2025 | 01.01.2026 | geändert | SBE 2025 43 |
+| Art. 38 Abs. 2, c. | 25.11.2025 | 01.01.2026 | geändert | SBE 2025 43 |
 | Art. 39 Abs. 1 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
 | Art. 40 Abs. 1 | 04.03.2025 | 01.05.2025 | geändert | SBE 2025 4 |
+| Art. A1-1 Abs. 1, Tabelle, "Glarus" / "Organisation" | 25.11.2025 | 01.01.2026 | geändert | SBE 2025 43 |
+| Art. A1-1 Abs. 1, Tabelle, "Glarus" / "Organisation" | 25.11.2025 | 01.01.2026 | geändert | SBE 2025 43 |
+| Art. A1-1 Abs. 1, Tabelle, "Glarus" / "Organisation" | 25.11.2025 | 01.01.2026 | geändert | SBE 2025 43 |
+| Art. A1-1 Abs. 1, Tabelle, "Glarus Süd" / "Organisation" | 25.11.2025 | 01.01.2026 | geändert | SBE 2025 43 |
+| Art. A1-1 Abs. 1, Tabelle, "Glarus Süd" / "Organisation" | 25.11.2025 | 01.01.2026 | geändert | SBE 2025 43 |
+| Art. A1-1 Abs. 1, Tabelle, "Glarus Süd" / "Organisation" | 25.11.2025 | 01.01.2026 | geändert | SBE 2025 43 |
 
 [^1]: GS VIII A/1/5
 [^2]: GS VIII D/21/1
