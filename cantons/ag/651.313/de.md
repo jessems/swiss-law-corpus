@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.313"
 title: "Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/248984/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/259024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1701"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Vergütungs-, Ausgleichs- und Verzugszinsen
 (Zinsverordnung)
-Vom 6. November 2013 (Stand 1. Januar 2025)
+Vom 6. November 2013 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 6 Abs. 1 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1), die §§ 223a Abs. 4 und
@@ -84,6 +84,8 @@ Beschluss
 13.03.2024
 13.03.2024
 23.10.2024
+29.10.2025
+29.10.2025
 
 Inkrafttreten
 01.01.2014
@@ -100,6 +102,8 @@ Inkrafttreten
 01.07.2024
 01.07.2024
 01.01.2025
+01.01.2026
+01.01.2026
 
 Element
 Erlass
@@ -115,6 +119,8 @@ Anhang 1
 Anhang 1
 Ingress
 § 1 Abs. 2
+Anhang 1
+Anhang 1
 Anhang 1
 
 Änderung
@@ -132,6 +138,8 @@ Inhalt geändert
 geändert
 geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2013/7-26
@@ -148,6 +156,8 @@ AGS Fundstelle
 2024/04-03
 2024/04-03
 2024/10-13
+2025/08-16
+2026/01-07
 
 3
 
@@ -158,6 +168,8 @@ Element
 Erlass
 Ingress
 § 1 Abs. 2
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -187,6 +199,8 @@ Beschluss
 26.10.2022
 01.11.2023
 23.10.2024
+29.10.2025
+29.10.2025
 
 Inkrafttreten
 01.01.2014
@@ -203,11 +217,15 @@ Inkrafttreten
 01.01.2023
 01.01.2024
 01.01.2025
+01.01.2026
+01.01.2026
 
 Änderung
 Erstfassung
 geändert
 geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -235,10 +253,12 @@ AGS Fundstelle
 2022/18-12
 2023/10-16
 2024/10-13
+2025/08-16
+2026/01-07
 
 651.313
 
-Anhang 1) (Stand 1. Januar 2025)
+Anhang 1) (Stand 1. Januar 2026)
 
 1)
 
@@ -345,6 +365,14 @@ Verzugszins
 0,75 %
 
 5%
+
+2026
+
+0,25 %
+
+0,25 %
+
+4,5 %
 
 Anhang zur Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen (Zinsverordnung) vom 6. November 2013 (SAR 651.313)
 
