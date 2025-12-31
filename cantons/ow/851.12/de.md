@@ -1,90 +1,49 @@
 ---
 jurisdiction: "OW"
 number: "851.12"
-title: "Kantonsratsbeschluss über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2025"
+title: "Kantonsratsbeschluss über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2026"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/251552/de"
+version: "2026-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/851.12/versions/2000/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13784"
-format: "pdf"
+format: "lexwork"
 ---
 
 851.12
-Kantonsratsbeschluss
-über den Selbstbehalt bei der Individuellen
-Prämienverbilligung in der Krankenversicherung
-für das Jahr 2025
-vom 20. März 2025 (Stand 1. Januar 2025)
+
+Kantonsratsbeschluss<br>über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2026
+
+vom 26.03.2026 (Stand 01.01.2026)
+
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 70 Ziffer 4, 5 und 14 der Kantonsverfassung vom 19.
-Mai 19681) sowie Artikel 2 Absatz 2 des Einführungsgesetzes zum Krankenversicherungsgesetz vom 28. Januar 19992),
+
+gestützt auf Artikel 70 Ziffer 4, 5 und 14 der Kantonsverfassung vom 19. Mai 1968[^1] sowie Artikel 2 Absatz 2 des Einführungsgesetzes zum Krankenversicherungsgesetz vom 28. Januar 1999[^2],
+
 nach Kenntnisnahme vom Bericht des Regierungsrats,
+
 beschliesst:
-Ziff. 1
-1
 
-Der Selbstbehalt gemäss Art. 2 Abs. 2 des Einführungsgesetzes zum
-Krankenversicherungsgesetz beträgt für 2025 bis Fr. 35 000.– anrechenbares Einkommen 9,50 Prozent, danach steigt der Selbstbehalt pro
-Fr. 100.– anrechenbares Einkommen um je 0,01 Prozent.
-Ziff. 2
-1
+###### Ziff. 1
 
-1)
-2)
+<sup>1</sup> Der Selbstbehalt gemäss Art. 2 Abs. 2 des Einführungsgesetzes zum Krankenversicherungsgesetz beträgt für 2026 bis Fr. 35 000.– anrechenbares Einkommen 9,50 Prozent, danach steigt der Selbstbehalt pro Fr. 100.– anrechenbares Einkommen um je 0,01 Prozent.
 
-Der Regierungsrat wird mit dem Vollzug beauftragt.
+###### Ziff. 2
 
-GDB 101.0
-GDB 851.1
+<sup>1</sup> Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-OGS 2025, 3
+2026, 007
 
-851.12
+# Änderungstabelle - Nach Beschluss
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 26.03.2026 | 01.01.2026 | Erlass | Erstfassung | 2026, 007 |
 
-Inkrafttreten
+# Änderungstabelle - Nach Artikel
 
-Element
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.03.2026 | 01.01.2026 | Erstfassung | 2026, 007 |
 
-Änderung
-
-Fundstelle
-
-20.03.2025
-
-01.01.2025
-
-Erlass
-
-Erstfassung
-
-OGS 2025, 3
-
-2
-
-851.12
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-20.03.2025
-
-01.01.2025
-
-Erstfassung
-
-OGS 2025, 3
-
-3
+[^1]: GDB 101.0
+[^2]: GDB 851.1
