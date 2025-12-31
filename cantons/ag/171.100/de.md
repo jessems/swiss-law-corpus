@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/3602/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/3886/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einwohnergemeinden \*
 
 (Gemeindegesetz, GG)
 
-Vom 19.12.1978 (Stand 01.07.2024)
+Vom 19.12.1978 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -244,7 +244,7 @@ beschliesst:
 - l) der Erlass und die Änderung des Dienst- und Besoldungsreglementes für das Gemeindepersonal;
 - m) die Beschlussfassung über die Verteilung des Vermögens und von Schulden bei Neuzuteilung von Gemeindegebieten und bei Bildung neuer Gemeinden;
 - n) die Beschlussfassung über den Beitritt zu einem Gemeindeverband, einen allfälligen Austritt sowie über die Auflösung eines Verbandes;
-- o) die Beschlussfassung über Änderung oder Neubildung von Gemeindenamen, -wappen und -siegeln;
+- o) die Beschlussfassung über Änderung oder Neubildung von Gemeindenamen, ‑wappen und ‑siegeln;
 - p) die Beschlussfassung über die dem obligatorischen Referendum unterliegenden Gegenstände;
 - q) die ihr durch die Gesetzgebung und die Gemeindeordnung, gestützt auf § 18 Abs. 1 lit. d–f, übertragen werden.
 
@@ -404,9 +404,11 @@ beschliesst:
 
 <sup>1</sup> Für die Verhandlungsfähigkeit des Gemeinderates bedarf es der absoluten Mehrheit des Rates.
 
-<sup>2</sup> Für die Gültigkeit eines Beschlusses ist die Mehrheit der Stimmen der anwesenden Mitglieder erforderlich.
+<sup>2</sup> Für die Gültigkeit eines Beschlusses ist die Mehrheit der Stimmen der anwesenden Mitglieder erforderlich. Als anwesend gilt, wer an den Sitzungen vor Ort oder virtuell gemäss Absatz 4 teilnimmt. \*
 
 <sup>3</sup> Die Sitzungen des Gemeinderates sind nicht öffentlich.
+
+<sup>4</sup> Der Gemeinderat kann in einem Reglement vorsehen, dass seine Sitzungen ausnahmsweise virtuell oder hybrid durchgeführt werden können. \*
 
 ###### § 43 b) Vorsitz
 
@@ -593,12 +595,18 @@ beschliesst:
 
 ###### § 69 5. Einberufung
 
-<sup>1</sup> Der Einwohnerrat tritt auf Einladung seines Präsidenten zusammen:
+<sup>1</sup> Der Einwohnerrat tagt auf Einladung seines Präsidenten: \*
 
 - a) \* zur Behandlung des Budgets, der Jahresrechnung mit Rechenschaftsbericht und der Kreditabrechnungen,
 - b) wenn es der Präsident für notwendig erachtet,
 - c) \* auf Begehren von 20 % der Ratsmitglieder oder 5 % der Stimmberechtigten unter Angabe der Gründe,
 - d) auf Begehren des Gemeinderates.
+
+<sup>2</sup> Der Einwohnerrat kann in seinem Geschäftsreglement vorsehen, dass seine Sitzungen und diejenigen seiner Organe virtuell oder hybrid durchgeführt werden können. \*
+
+<sup>3</sup> Für die virtuelle oder hybride Durchführung von Sitzungen des Einwohnerrats gelten die Voraussetzungen einer Krisensituation gemäss § 26a Abs. 1 und 2 GVG gleichermassen. \*
+
+<sup>4</sup> Die virtuellen oder hybriden Sitzungen sind in einem Verfahren und unter Einsatz eines Informatiksystems durchzuführen, welche die Authentifizierung der Teilnehmenden, den Schutz der verarbeiteten Daten, die Sicherheit der Abstimmungen und, sofern erforderlich, die Vertraulichkeit des Sitzungsinhalts gewährleisten. \*
 
 ###### § 70 6. Geschäftsreglement
 
@@ -1735,6 +1743,12 @@ Bd. 10 S. 169
 | 12.09.2023 | 01.07.2024 | § 11 Abs. 2 | geändert | 2024/03-03 |
 | 12.09.2023 | 01.07.2024 | § 11 Abs. 3 | eingefügt | 2024/03-03 |
 | 12.09.2023 | 01.07.2024 | § 121 | eingefügt | 2024/03-03 |
+| 17.06.2025 | 01.01.2026 | § 42 Abs. 2 | geändert | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 42 Abs. 4 | eingefügt | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 69 Abs. 1 | geändert | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 69 Abs. 2 | eingefügt | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 69 Abs. 3 | eingefügt | 2025/08-04 |
+| 17.06.2025 | 01.01.2026 | § 69 Abs. 4 | eingefügt | 2025/08-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1814,6 +1828,8 @@ Bd. 10 S. 169
 | § 40 Abs. 2 | 16.05.2000 | 01.04.2001 | aufgehoben | 2000 S. 245 |
 | § 40 Abs. 3 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 41 | 29.11.1983 | 01.07.1984 | aufgehoben | Bd. 11 S. 216 |
+| § 42 Abs. 2 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-04 |
+| § 42 Abs. 4 | 17.06.2025 | 01.01.2026 | eingefügt | 2025/08-04 |
 | § 44 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 384 |
 | § 45 Abs. 1 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 45 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
@@ -1847,8 +1863,12 @@ Bd. 10 S. 169
 | § 65 Abs. 4 | 07.06.2011 | 01.05.2012 | geändert | 2012/2-02 |
 | § 65 Abs. 5 | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-03 |
 | § 66 Abs. 4 | 10.03.1992 | 01.01.1993 | eingefügt | Bd. 14 S. 189 |
+| § 69 Abs. 1 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-04 |
 | § 69 Abs. 1, lit. a) | 08.05.2012 | 01.01.2014 | geändert | 2013/7-01 |
 | § 69 Abs. 1, lit. c) | 22.03.2022 | 01.01.2023 | geändert | 2022/15-04 |
+| § 69 Abs. 2 | 17.06.2025 | 01.01.2026 | eingefügt | 2025/08-04 |
+| § 69 Abs. 3 | 17.06.2025 | 01.01.2026 | eingefügt | 2025/08-04 |
+| § 69 Abs. 4 | 17.06.2025 | 01.01.2026 | eingefügt | 2025/08-04 |
 | § 71 Abs. 2 | 10.12.2019 | 01.01.2022 | geändert | 2021/12-03 |
 | Titel 2.4. | 18.01.2005 | 01.01.2006 | geändert | 2005 S. 690 |
 | § 71a | 18.01.2005 | 01.01.2006 | eingefügt | 2005 S. 690 |
