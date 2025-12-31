@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "218.313"
 title: "Verordnung über Berichterstattung, Rechnung und Eigenkapital der Ost – Ostschweizer Fachhochschule"
 lang: "de"
-version: "2021-12-31"
-source: "https://www.lexfind.ch/tolv/238334/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33911"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über Berichterstattung, Rechnung und Eigenkapital der Ost –
 Ostschweizer Fachhochschule
-vom 5. April 2022 (Stand 31. Dezember 2021)
+vom 5. April 2022 (Stand 1. Januar 2026)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -83,15 +83,20 @@ Art. 4
 
 Anhang zur Jahresrechnung
 
-Der Anhang zur Jahresrechnung enthält die Angaben nach Obligationenrecht4,
-einen Rückstellungsspiegel sowie Grundsätze, Art und Höhe der internen Verrechnungen zwischen den Teilbereichen der Hochschule.
+Der Anhang zur Jahresrechnung enthält:*
+a)* die Angaben nach Obligationenrecht4;
+b)* einen Rückstellungsspiegel;
+c)* eine Aufstellung über Verpflichtungen aus langfristigen Mietverträgen, aufgeteilt nach Fälligkeit innerhalb von einem Jahr, einem bis fünf Jahren und nach
+fünf Jahren;
+d)* Grundsätze, Art und Höhe der internen Verrechnungen zwischen den Teilbereichen der Hochschule.
 1
 
 Art. 5
 
 Einreichung und Kenntnisnahme
 
-Der Geschäftsbericht und die Jahresrechnung des Vorjahres werden der Regierung bis Ende Juni vorgelegt.
+Der Geschäftsbericht und die Jahresrechnung des Vorjahres werden dem Amt
+für Hochschulen bis Ende Juni zugestellt.*
 1
 
 Die Regierung nimmt den Geschäftsbericht und die Jahresrechnung zur Kenntnis.
@@ -110,6 +115,19 @@ andere monetäre Anreize vorgesehen sind, erfolgt die Verrechnung von Kosten zu
 Vollkosten.
 2
 
+3
+4
+5
+
+2
+
+Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
+Obligationenrecht) vom 30. März 1911, SR 220.
+Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
+Obligationenrecht) vom 30. März 1911, SR 220.
+Kostenrechnungsmodell für Fachhochschulen.
+
+218.313
 2. Bericht zur Leistungsauftragsperiode
 Art. 7
 
@@ -124,22 +142,8 @@ und Mittelverwendung in der gesamten Leistungsauftragsperiode.
 
 2
 
-3
-4
-5
-6
-
-2
-
 Er enthält zumindest die Angaben nach Anhang 2 dieses Erlasses.
-Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
-Obligationenrecht) vom 30. März 1911, SR 220.
-Bundesgesetz betreffend Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
-Obligationenrecht) vom 30. März 1911, SR 220.
-Kostenrechnungsmodell für Fachhochschulen.
-Art. 45 Abs. 2 Bst. b Vereinbarung.
 
-218.313
 Art. 8
 
 Frist zur Einreichung
@@ -182,6 +186,13 @@ Das Grundkapital dient der Erfüllung des Leistungsauftrags bei unerwarteten
 Mehraufwendungen oder Mindererträgen während der Leistungsauftragsperiode.
 1
 
+6
+
+Art. 45 Abs. 2 Bst. b Vereinbarung.
+
+3
+
+218.313
 Das Grundkapital beträgt zu Beginn der Leistungsauftragsperiode höchstens 40
 Prozent der Summe aus dem durchschnittlichen jährlichen Trägerbeitrag des
 Kantons St.Gallen und den erwarteten durchschnittlichen jährlichen Zuschlägen
@@ -195,13 +206,6 @@ b) die Unterdeckung bei der Festlegung von Kriterien für das Eintreten unvorher
 Abs. 3 der Vereinbarung berücksichtigen.
 3
 
-7
-
-Interkantonale Fachhochschulvereinbarung (FHV) ab 2005 vom 12. Juni 2003, sGS 234.031.
-
-3
-
-218.313
 Ist das Grundkapital zu Beginn der Leistungsauftragsperiode höher als der Zielwert nach Abs. 2 dieser Bestimmung, wird der übersteigende Teil dem Entwicklungskapital nach Art. 15 Abs. 2 Bst. a dieses Erlasses zugewiesen.
 4
 
@@ -226,6 +230,13 @@ e) im Trägerbeitrag des Kantons St.Gallen eingestellte, jedoch nicht beanspruch
 die hochschulspezifische Infrastruktur.
 2
 
+7
+
+4
+
+Interkantonale Fachhochschulvereinbarung (FHV) ab 2005 vom 12. Juni 2003, sGS 234.031.
+
+218.313
 Art. 13
 
 b) besondere Bestimmungen für das Eigenkapital aus unternehmerischer Tätigkeit im Bereich der Weiterbildung, Forschung und Dienstleistungen8
@@ -242,13 +253,6 @@ der Leistungsauftragsperiode vorangehen.
 Soweit dieser Erlass nichts anderes vorsieht, regelt der Hochschulrat die Einzelheiten zum Eigenkapital aus unternehmerischer Tätigkeit und stellt deren Einhaltung sicher.
 3
 
-8
-
-4
-
-Art. 13 in Vollzug ab 1. Januar 2023.
-
-218.313
 Art. 14
 
 Strategisches Investitionskapital
@@ -283,6 +287,14 @@ c) den Jahreserfolg (Ertrags- oder Aufwandüberschuss).
 Unterschreitet das Grundkapital am Ende der Leistungsauftragsperiode den Zielwert, wird freies Kapital im erforderlichen Mass umgebucht.
 3
 
+8
+
+Art. 13 in Vollzug ab 1. Januar 2023.
+
+5
+
+218.313
+
 III. Umgang mit Ertrags- oder Aufwandüberschüssen
 Art. 16
 
@@ -310,9 +322,6 @@ Ausnahmefällen kann der Hochschulrat der Regierung begründeten Antrag auf
 anderweitige Verwendung stellen.
 2
 
-5
-
-218.313
 Art. 18
 
 2. Aufwandüberschuss
@@ -328,85 +337,167 @@ Ein während der Leistungsauftragsperiode kumulierter Aufwandüberschuss wird
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 4, Abs. 1
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 1, c)
+Art. 4, Abs. 1, d)
+Art. 5, Abs. 1
+Anhang 1
+Anhang 2
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 2022-024
+2025-027
+2025-027
+2025-027
+2025-027
+2025-027
+2025-027
+2025-027
+2025-027
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 05.04.2022
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+
+Vollzugsbeginn
 31.12.2021
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2022-024
+2025-027
+2025-027
+2025-027
+2025-027
+2025-027
+2025-027
+2025-027
+2025-027
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 05.04.2022
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+12.08.2025
+
+Vollzugsbeginn
 31.12.2021
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Bestimmung
 Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2022-024
+Art. 4, Abs. 1
+Art. 4, Abs. 1, a)
+Art. 4, Abs. 1, b)
+Art. 4, Abs. 1, c)
+Art. 4, Abs. 1, d)
+Art. 5, Abs. 1
+Anhang 1
+Anhang 2
 
 7
 
-218.313
-Anhang 1
+218.313
+Anhang 11
 
 Angaben im Geschäftsbericht
 Der Geschäftsbericht enthält Angaben:
-–	zur Mittelverwendung gemäss Leistungsauftrag und zur Erfüllung des Grund­
-auftrags;
+–	zur Mittelverwendung gemäss Leistungsauftrag und zur Erfüllung des Grundauftrags;
 – zur Zahl und zur Zusammensetzung der Studierenden;
 – zur Zahl und zur Zusammensetzung der Mitarbeitenden;
-– zu den Kosten der einzelnen Ausbildungen;
-–	zum Bestand des Eigenkapitals aus unternehmerischer Tätigkeit und zu dessen
-Ausschüttungen;
-–	zur Entwicklung und zur Verwendung des Fondskapitals, das durch Beschluss
-des Hochschulrates einem klaren Zweck zugeordnet wurde und dessen Zuwei­
-sung von der Regierung genehmigt wurde;
-–	zur Entwicklung und Verwendung des Fondskapitals für bauliche Massnahmen
-und Ausstattungsinvestitionen;
-– zur Entwicklung und zur Verwendung des strategischen Investitionskapitals;
-– zur Entwicklung und zur Verwendung des Entwicklungskapitals;
+– zu den Kosten der einzelnen Fachbereiche;
+–	zu Bestand, Veränderung und Verwendung von Fondskapital nach Art. 12 Abs. 2
+Bst. d und Bst. e dieses Erlasses;
 – zu den genutzten Flächen;
-–	zum Mietobjektportfolio, das Auskunft über Laufzeit, Bruttomietkosten und
-Mietsubventionen gibt;
 – zu den Aufwendungen des Hochschulrates.
 Der Geschäftsbericht informiert weiter über allfällige:
 – wesentliche Anpassungen des Grundauftrags;
 – unvorhersehbare Entwicklungen und aussergewöhnliche Umstände.
 
-218.313
-Anhang 2
+1
 
-Angaben im Bericht über die Erfüllung des Leistungsauftrags und die
-Verwendung des Trägerbeitrags des Kantons St.Gallen
-Der Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des Trä­
-gerbeitrags des Kantons St.Gallen enthält Angaben:
+Geändert durch Nachtrag vom 12. August 2025, nGS 2025-027.
+
+218.313
+Anhang 21
+
+Angaben im Bericht über die Erfüllung des Leistungsauftrags
+und die Verwendung des Trägerbeitrags des Kantons St.Gallen
+Der Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des Träger­
+beitrags des Kantons St.Gallen enthält Angaben:
 –	zur Mittelverwendung gemäss Leistungsauftrag und zur Erfüllung des Grund­
 auftrags;
+– zu allfällig wesentlichen Anpassungen des Grundauftrags;
 – zur Zahl und zur Zusammensetzung der Studierenden;
 – zur Zahl und zur Zusammensetzung der Mitarbeitenden;
-– zu den Kosten der Ausbildung;
+– zu den Kosten der Fachbereiche;
 – zur Struktur und zur Entwicklung des Eigenkapitals;
 – zu den Drittmitteln;
 – zu den genutzten Flächen;
 –	zur Verwendung der Mittel für bauliche Massnahmen und Ausstattungsinvesti­
 tionen für die hochschulspezifische Infrastruktur;
-– zur Entwicklung der Ausbildungen;
-– zu wichtigen Forschungsresultaten;
-– zur Entwicklung der Weiterbildung;
-– zur Entwicklung der Forschung und Dienstleistungen;
+– zur Situation und zu Entwicklungen in den Leistungsbereichen;
 – zur Erreichung der strategischen Ziele;
 –	zu allfällig unvorhersehbaren Entwicklungen oder ausserordentlichen Umstän­
 den, welche die Erfüllung des Leistungsauftrags in Frage stellen.
 Der Bericht über die Erfüllung des Leistungsauftrags und die Verwendung des Trä­
 gerbeitrags des Kantons St.Gallen enthält eine gesamtheitliche Bewertung der Leis­
 tungserbringung der Leistungsauftragsperiode.
+
+1
+
+Geändert durch Nachtrag vom 12. August 2025, nGS 2025-027.
 
 218.313
 Anhang 3
