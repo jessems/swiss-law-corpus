@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "778"
 title: "Verordnung über den Gebührenbezug des Strassenverkehrsamtes"
 lang: "de"
-version: "2025-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/778/versions/4318/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/778/versions/4618/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11221"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Gebührenbezug des Strassenverkehrsamtes
 
-vom 30.10.2001 (Stand 01.01.2025)
+vom 30.10.2001 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -203,7 +203,8 @@ beschliesst:
 - a. Namensänderungen natürlicher Personen,
 - b. Namensänderungen von Einzelunternehmen sowie von Kollektiv- und Kommanditgesellschaften ohne Änderung der Rechtsform,
 - c. \* Firmenänderungen von Einzelunternehmen sowie von juristischen Personen ohne Änderung der Rechtsform,
-- d. \* Erbgang auf den überlebenden Ehegatten oder die überlebende Ehegattin beziehungsweise auf den überlebenden eingetragenen Partner oder die überlebende eingetragene Partnerin.
+- d. \* Erbgang auf den überlebenden Ehegatten oder die überlebende Ehegattin beziehungsweise auf den überlebenden eingetragenen Partner oder die überlebende eingetragene Partnerin,
+- e. \* Erbgang auf den überlebenden Lebenspartner oder die überlebende Lebenspartnerin, der oder die mit dem bisherigen Halter oder der bisherigen Halterin während mindestens fünf Jahren bis zu dessen oder deren Tod ununterbrochen einen gemeinsamen Haushalt geführt hat.
 
 <sup>4</sup> Für die Zuteilung einer bestimmten Kontrollschildnummer mit weissem Grund und schwarzer Schrift für Motorwagen, Motorräder, Klein- und dreirädrige Motorfahrzeuge gemäss dem Wunsch des Halters oder der Halterin verlangt das Strassenverkehrsamt eine Zusatzgebühr, welche sich an der Nachfrage orientiert. \*
 
@@ -407,6 +408,8 @@ G 2001 369
 | § 19 Abs. 3<sup>bis</sup> | 19.03.2019 | 01.04.2019 | eingefügt | G 2019-011 |
 | § 19 Abs. 3<sup>bis</sup>, c. | 10.12.2024 | 01.01.2025 | geändert | G 2024-097 |
 | § 19 Abs. 3<sup>bis</sup>, d. | 10.12.2024 | 01.01.2025 | eingefügt | G 2024-097 |
+| § 19 Abs. 3<sup>bis</sup>, d. | 09.12.2025 | 01.01.2026 | geändert | G 2025-101 |
+| § 19 Abs. 3<sup>bis</sup>, e. | 09.12.2025 | 01.01.2026 | eingefügt | G 2025-101 |
 | § 19 Abs. 4 | 02.12.2005 | 01.01.2006 | geändert | G 2005 481 |
 | § 20 | 07.12.2004 | 01.01.2005 | geändert | G 2004 583 |
 | § 21 | 07.12.2004 | 01.01.2005 | geändert | G 2004 583 |
@@ -560,6 +563,8 @@ G 2001 369
 | 10.12.2024 | 01.01.2025 | § 21 Abs. 1, j. | geändert | G 2024-097 |
 | 10.12.2024 | 01.01.2025 | § 21 Abs. 1, n. | geändert | G 2024-097 |
 | 10.12.2024 | 01.01.2025 | § 26 Abs. 1, h. | geändert | G 2024-097 |
+| 09.12.2025 | 01.01.2026 | § 19 Abs. 3<sup>bis</sup>, d. | geändert | G 2025-101 |
+| 09.12.2025 | 01.01.2026 | § 19 Abs. 3<sup>bis</sup>, e. | eingefügt | G 2025-101 |
 
 [^1]: SRL Nr. 776
 [^2]: SR 747.201
