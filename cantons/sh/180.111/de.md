@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.111"
 title: "Verordnung über die Arbeitsverhältnisse des Staatspersonals"
 lang: "de"
-version: "2024-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.111/versions/1712/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.111/versions/2051/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14497"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Arbeitsverhältnisse des Staatspersonals
 
 (Personalverordnung)
 
-Vom 14.12.2004 (Stand 01.01.2024)
+Vom 14.12.2004 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -108,14 +108,11 @@ beschliesst:
 
 ###### § 10 Anstellungsbefugnis
 
-<sup>1</sup> Der Regierungsrat ist zuständig für die Anstellung der Mitarbeiterinnen und Mitarbeiter der Verwaltung in den Lohnbändern 10 bis 17 sowie von Personen, die keinem Lohnband zugeordnet sind, aber eine vergleichbare Tätigkeit ausüben. \*
+<sup>1</sup> Der Regierungsrat ist zuständig für die Anstellung von Dienststellenleiterinnen und Dienststellenleiter, deren Stellvertretungen, Mitarbeiterinnen und Mitarbeiter der Verwaltung ab Lohnband 14 sowie von Personen, die keinem Lohnband zugeordnet sind, aber eine vergleichbare Tätigkeit ausüben. Pensenanpassungen im Rahmen des bewilligten Stellenplans erfolgen durch das zuständige Departement bzw. die Staatskanzlei im Einvernehmen mit dem Personalamt. \*
 
-<sup>2</sup> Das zuständige Departement bzw. die Staatskanzlei stellt im Einvernehmen mit dem Personalamt an:
+<sup>2</sup> Das zuständige Departement bzw. die Staatskanzlei stellt im Einvernehmen mit dem Personalamt alle übrigen Mitarbeiterinnen und Mitarbeiter an. \*
 
-- a) \* Mitarbeiterinnen und Mitarbeiter in den Lohnbändern 1 bis 9
-- b) Aushilfskräfte und nebenberufliches Personal ohne öffentliche Funktionen
-
-<sup>3</sup> Vorbehalten bleiben besondere Regelungen, insbesondere für Lehrpersonen, für die Gerichte sowie die Anstalten in den Organisationserlassen und für WoV-Dienststellen in den entsprechenden Regelungen.
+<sup>3</sup> Vorbehalten bleiben besondere Regelungen, insbesondere für Lehrpersonen, die Gerichte sowie die Anstalten. \*
 
 ###### § 11 Vertrauensärztliche Untersuchung
 
@@ -160,7 +157,7 @@ beschliesst:
 
 <sup>6</sup> Vorbehalten bleiben besondere Regelungen. \*
 
-###### § 14 Kündigungsfristen und ‑termine; Freistellung
+###### § 14 Beendigung des Arbeitsverhältnisses \*
 
 <sup>1</sup> In der Probezeit kann das Arbeitsverhältnis jederzeit mit einer Frist von sieben Tagen gekündigt werden, soweit im Arbeitsvertrag keine längere Frist bis höchstens 30 Tage vereinbart worden ist. Wird die Probezeit verlängert, beträgt die Kündigungsfrist während der Verlängerung 30 Tage. Die Kündigungsfrist beträgt auch 30 Tage, wenn bei der Übernahme einer anderen Funktion eine Probezeit vereinbart wird. \*
 
@@ -177,7 +174,7 @@ beschliesst:
 
 <sup>6</sup> Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen jederzeit aufgelöst werden.
 
-<sup>7</sup> Die Anstellungsbehörde kann Mitarbeiterinnen und Mitarbeiter in begründeten Fällen während der Kündigungsfrist ohne Einfluss auf die Lohnzahlung freistellen. Die Anrechnung eines anderweitig erzielten Verdienstes bleibt vorbehalten. Die Freistellung nach Art. 42 Abs. 2 des Personalgesetzes bleibt vorbehalten.
+<sup>7</sup> Wird das Arbeitsverhältnis gekündigt oder im gegenseitigen Einvernehmen aufgelöst, kann die Anstellungsbehörde Mitarbeiterinnen und Mitarbeiter in begründeten Fällen bis zur Beendigung des Arbeitsverhältnisses ohne Einfluss auf die Lohnzahlung freistellen. Die Anrechnung eines anderweitig erzielten Verdienstes bleibt vorbehalten. Die Freistellung nach Art. 42 Abs. 2 des Personalgesetzes bleibt vorbehalten. \*
 
 <sup>8</sup> Vorbehalten bleiben besondere Regelungen.
 
@@ -341,7 +338,7 @@ beschliesst:
 
 <sup>3</sup> In Schichtbetrieben oder in Bereichen bzw. für Funktionen, bei denen der Diensteinsatz aus betriebsorganisatorischen Gründen festgelegt werden muss, wird nach festen Arbeitszeiten gearbeitet. Die Arbeitszeit wird mittels Dienstreglementen, Schicht- oder Einsatzplänen bestimmt. Die Mitarbeiterinnen und Mitarbeiter sind an die festgelegten Arbeitszeiten gebunden.
 
-<sup>4</sup> Der Regierungsrat legt jährlich auf Antrag des Finanzdepartementes zusätzliche Freitage fest, welche durch tägliche Mehrarbeit kompensiert werden.
+<sup>4</sup> Der Regierungsrat legt jährlich auf Antrag des Finanzdepartementes zusätzliche Freitage fest, an denen die kantonale Verwaltung und die Gerichte geschlossen sind. Die zusätzlichen Freitage können durch Mehrarbeit kompensiert oder mit Ferientagen ausgeglichen werden. \*
 
 <sup>5</sup> Vorbehalten bleiben besondere Arbeitszeitmodelle oder Weisungen über die Arbeitszeit mit Zustimmung des zuständigen Departementes bzw. des Obergerichtes oder der Staatskanzlei für bestimmte Bereiche oder Personenkategorien, insbesondere für 24-Stunden-Betriebe und Lehrpersonen. Die selbständigen öffentlichrechtlichen Anstalten können eigene Modelle vorsehen. Diese sollen sich soweit als möglich an den allgemeinen Regelungen orientieren.
 
@@ -427,9 +424,11 @@ beschliesst:
 
 <sup>3</sup> Übersteigt die Abwesenheit infolge von Militärdienst oder anderen Dienstleistungen, bezahltem Urlaub (ausgenommen Schwangerschafts- bzw. Mutterschafts-, Vaterschafts-, Adoptions- oder Betreuungsurlaub für gesundheitlich schwer beeinträchtigte Kinder), Krankheit, Unfall oder Schwangerschaft im Kalenderjahr drei Monate oder dauert sie zusammenhängend mehr als drei Monate, so reduziert sich der Ferienanspruch für jeden weiteren ganzen Monat Abwesenheit um je einen Zwölftel. \*
 
+<sup>4</sup> Bezieht eine Mitarbeiterin oder ein Mitarbeiter den Urlaub des anderen Elternteils nach § 44 Abs. 1ter oder im Falle des Todes der Mutter nach § 44a Abs. 3bis erfolgt keine Kürzung des Ferienanspruchs. \*
+
 ###### § 37 Finanzielle Abgeltung für nicht bezogene Ferien und Verrechnung zuviel bezogener Ferien \*
 
-<sup>1</sup> Eine finanzielle Abgeltung der Ferien ist nur möglich, wenn die Ferien aus dienstlichen Gründen oder wegen Krankheit oder Unfall bis zum Zeitpunkt des Austritts aus dem Staatsdienst nicht mehr bezogen werden können. Im Falle einer unbefristeten Pensenreduktion um mehr als 30% werden die Ferien aus dem entfallenden Teil ausbezahlt. Endet das Arbeitsverhältnis infolge Todesfall, werden Ferien nicht abgegolten. \*
+<sup>1</sup> Ferien sind bis zum Übertritt in eine andere Dienststelle oder bis zur Beendigung des Arbeitsverhältnisses möglichst zu beziehen. Nicht bezogene Ferienguthaben werden finanziell abgegolten, wenn ein Abbau aus dienstlichen Gründen, wegen Krankheit, Unfall oder Mutterschaft bis zum Übertritt oder bis zur Beendigung Arbeitsverhältnisses nicht möglich war. Bei einem Übertritt können im Einvernehmen der Anstellungsbehörde und der Mitarbeiterin oder des Mitarbeiters Ferienguthaben ganz oder teilweise auf die neue Anstellung übertragen werden. Endet das Arbeitsverhältnis infolge Todesfall, werden Ferien nicht abgegolten. \*
 
 <sup>2</sup> Der Ferienanspruch ist mit der Lohnzahlung bei Krankheit oder Unfall vollumfänglich abgegolten, wenn im Anschluss an die Lohnzahlung das Arbeitsverhältnis aus diesen Gründen aufgelöst wird.
 
@@ -511,6 +510,16 @@ beschliesst:
 
 <sup>5</sup> Urlaub für die Dienststellenleiterin oder den Dienststellenleiter wird durch die Departementsvorsteherin oder den Departementsvorsteher gewährt.
 
+###### § 40a \* Weitere Leistungen
+
+<sup>1</sup> Der Regierungsrat bezeichnet die mit einer Gabe verbundenen persönlichen Ereignisse von Mitarbeitenden und bestimmt die dafür höchstens zu verwendenden Beträge, insbesondere bei
+
+- a) Stellenantritt;
+- b) Heirat respektive Eintragung einer Partnerschaft;
+- c) Geburt oder Adoption eines Kindes;
+- d) Jubiläum, Pensionierung und Verabschiedung;
+- e) Todesfall.
+
 # 5 Arbeitsverhinderung, Krankheit und Unfall, Schwangerschaft, Vaterschaft \*
 
 ###### § 41 Arbeitsverhinderung
@@ -552,11 +561,13 @@ beschliesst:
 
 <sup>5</sup> Ist ein Dritter für die Krankheit oder den Unfall der Mitarbeiterin oder dem Mitarbeiter gegenüber schadenersatzpflichtig, so geht der Anspruch der geschädigten Person bis zur Höhe der erbrachten Leistungen an den Kanton über. Die Mitarbeiterin oder der Mitarbeiter hat bei der Geltendmachung der Forderung mitzuwirken.
 
-###### § 44 Lohnzahlung bei Schwangerschaft und Mutterschaft
+###### § 44 Lohnzahlung und Bezug von Urlaub bei Schwangerschaft und Mutterschaft \*
 
 <sup>1</sup> Mitarbeiterinnen haben bei Schwangerschaft und Mutterschaft Anspruch auf einen bezahlten Urlaub von vier Monaten, sofern das Arbeitsverhältnis bis zur Niederkunft über neun Monate gedauert hat. Hat das Arbeitsverhältnis weniger als neun Monate gedauert, besteht Anspruch auf zwei Monate Lohnzahlung und Leistungen im Ausmass der Mutterschaftsentschädigung gemäss EO. Die Berechnung der Leistungen richtet sich nach § 43 bzw. der EO. Der Arbeitgeber bevorschusst die Taggeldleistungen der EO. Diese fallen dem Arbeitgeber zu. \*
 
 <sup>1<sup>bis</sup></sup> Bei Hospitalisierung des Neugeborenen verlängert sich der Mutterschaftsurlaub um die verlängerte Dauer der Ausrichtung der Mutterschaftsentschädigung gemäss EO. \*
+
+<sup>1<sup>ter</sup></sup> Im Falle des Todes des anderen Elternteils während der sechs Monate nach der Geburt des Kindes hat die Mitarbeiterin Anspruch auf zwei Wochen zusätzlichen Urlaub gemäss § 44a. Sie kann diesen Urlaub innert einer Rahmenfrist von sechs Monaten ab dem Tag nach dem Tod wochenweise oder tageweise beziehen. \*
 
 <sup>2</sup> Der bezahlte Schwangerschafts- bzw. Mutterschaftsurlaub beginnt zwei Wochen vor dem Tag der Niederkunft. Die Vorgesetzte oder der Vorgesetzte kann der Mitarbeiterin ausnahmsweise gestatten, bis längstens zur Niederkunft zu arbeiten. Die Krankenanstalten und das Erziehungsdepartement für Lehrpersonen legen den Beginn des bezahlten Schwangerschafts- bzw. Mutterschaftsurlaubes in eigener Kompetenz fest. \*
 
@@ -566,15 +577,24 @@ beschliesst:
 
 <sup>5</sup> Bei Wiederaufnahme der Arbeit vor Ablauf des bezahlten Schwangerschafts- bzw. Mutterschaftsurlaubes erlischt von diesem Zeitpunkt an der Anspruch auf die Lohnfortzahlung gemäss Abs. 1. Ausgenommen bleiben kurze, freiwillige bezahlte Einsätze im Interesse des Arbeitgebers.
 
-###### § 44a \* Vaterschaftsurlaub
+###### § 44a \* Urlaub des anderen Elternteils \*
 
-<sup>1</sup> Der Mitarbeiter, welcher im Zeitpunkt der Geburt eines Kindes dessen rechtlicher Vater ist oder dies innerhalb der folgenden sechs Monate wird, hat Anspruch auf einen bezahlten Urlaub von zwei Wochen (10 Arbeitstage).
+<sup>1</sup> Anspruch auf einen bezahlten Urlaub von zwei Wochen (10 Arbeitstage) haben: \*
 
-<sup>2</sup> Der Vaterschaftsurlaub muss innert sechs Monaten nach der Geburt des Kindes bezogen werden. Er kann wochen- oder tageweise bezogen werden. Ein nicht bezogener Vaterschaftsurlaub verfällt entschädigungslos.
+- a) \* Die Mitarbeiterin, die im Zeitpunkt der Geburt eines Kindes dessen rechtlicher anderer Elternteil ist.
+- b) \* Der Mitarbeiter, welcher im Zeitpunkt der Geburt eines Kindes dessen rechtlicher Vater ist oder dies innerhalb der folgenden sechs Monate wird.
 
-<sup>3</sup> Nach Möglichkeit ist der Vaterschaftsurlaub bis zum Austritt des Arbeitsverhältnisses zu beziehen. Es erfolgt keine Verlängerung des Arbeitsverhältnisses um nicht bezogene Vaterschaftsurlaubstage und es werden auch keine Urlaubstage ausbezahlt.
+<sup>2</sup> Der Urlaub des anderen Elternteils muss innert sechs Monaten nach der Geburt des Kindes bezogen werden, wobei diese Frist während eines Urlaubs nach § 44a Abs. 3bis stillsteht. Er kann wochen- oder tageweise bezogen werden. Ein nicht bezogener Urlaub des anderen Elternteils verfällt entschädigungslos. \*
+
+<sup>3</sup> Nach Möglichkeit ist der Urlaub des anderen Elternteils bis zum Austritt aus dem Arbeitsverhältnis zu beziehen. Es erfolgt keine Verlängerung des Arbeitsverhältnisses um nicht bezogene Urlaubstage und es werden auch keine Urlaubstage ausbezahlt. \*
 
 <sup>4</sup> Taggeldleistungen der EO fallen dem Arbeitgeber zu.
+
+<sup>3<sup>bis</sup></sup> \*
+
+- a) Stirbt die Mutter am Tag der Niederkunft oder während des Mutterschaftsurlaubs, so hat der rechtlich andere Elternteil Anspruch auf einen zusätzlichen Urlaub von vier Monaten. Dieser Urlaub muss ab dem Tag nach dem Tod an aufeinanderfolgenden Tagen bezogen werden.
+- b) Der rechtliche andere Elternteil hat Anspruch auf den Urlaub gemäss lit. a, wenn das Kindesverhältnis am Todestag begründet ist oder während der 14 Wochen danach begründet wird.
+- c) Bei Hospitalisierung des Neugeborenen verlängert sich der zusätzliche Urlaub von vier Monaten nach lit. a um die Dauer der Hospitalisierung, höchstens jedoch um acht Wochen.
 
 ###### § 44b \* Urlaub für die Betreuung eines wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigten Kindes
 
@@ -751,6 +771,26 @@ Abl. 2004, S. 1851
 | 12.12.2023 | 01.01.2024 | § 37 Abs. 1 | geändert | Abl. 2023, S. 2235 |
 | 12.12.2023 | 01.01.2024 | § 37a | eingefügt | Abl. 2023, S. 2235 |
 | 12.12.2023 | 01.01.2024 | § T2 | eingefügt | Abl. 2023, S. 2235 |
+| 01.07.2025 | 01.01.2026 | § 31 Abs. 4 | geändert | 2025-11 |
+| 16.12.2025 | 01.01.2026 | § 10 Abs. 1 | geändert | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 10 Abs. 2 | geändert | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 10 Abs. 2, a) | aufgehoben | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 10 Abs. 2, b) | aufgehoben | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 10 Abs. 3 | geändert | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 14 | Titel geändert | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 14 Abs. 7 | geändert | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 36 Abs. 4 | eingefügt | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 37 Abs. 1 | geändert | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 40a | eingefügt | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 44 | Titel geändert | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 44 Abs. 1<sup>ter</sup> | eingefügt | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 44a | Titel geändert | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 44a Abs. 1 | geändert | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 44a Abs. 1, a) | eingefügt | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 44a Abs. 1, b) | eingefügt | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 44a Abs. 2 | geändert | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 44a Abs. 3 | geändert | 2025-39 |
+| 16.12.2025 | 01.01.2026 | § 44a Abs. 3<sup>bis</sup> | eingefügt | 2025-39 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -758,13 +798,20 @@ Abl. 2004, S. 1851
 |---|---|---|---|---|
 | Erlass | 14.12.2004 | 01.01.2005 | Erstfassung | Abl. 2004, S. 1851 |
 | § 10 Abs. 1 | 27.09.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1259 |
+| § 10 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | 2025-39 |
+| § 10 Abs. 2 | 16.12.2025 | 01.01.2026 | geändert | 2025-39 |
 | § 10 Abs. 2, a) | 27.09.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1259 |
+| § 10 Abs. 2, a) | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-39 |
+| § 10 Abs. 2, b) | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-39 |
+| § 10 Abs. 3 | 16.12.2025 | 01.01.2026 | geändert | 2025-39 |
 | § 13 Abs. 3 | 27.09.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1259 |
 | § 13 Abs. 4 | 27.09.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1259 |
 | § 13 Abs. 5 | 27.09.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1259 |
 | § 13 Abs. 6 | 27.09.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1259 |
+| § 14 | 16.12.2025 | 01.01.2026 | Titel geändert | 2025-39 |
 | § 14 Abs. 1 | 27.09.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1259 |
 | § 14 Abs. 2 | 27.09.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1259 |
+| § 14 Abs. 7 | 16.12.2025 | 01.01.2026 | geändert | 2025-39 |
 | § 17 Abs. 1 | 12.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2235 |
 | § 17 Abs. 3 | 17.02.2015 | 01.04.2015 | eingefügt | Abl. 2015, S. 423 |
 | § 18 Abs. 4 | 17.02.2015 | 01.04.2015 | geändert | Abl. 2015, S. 423 |
@@ -773,6 +820,7 @@ Abl. 2004, S. 1851
 | § 22 | 22.05.2012 | 01.08.2012 | totalrevidiert | Abl. 2012, S. 775 |
 | § 29 Abs. 2 | 27.09.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1259 |
 | § 31 | 31.08.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1755 |
+| § 31 Abs. 4 | 01.07.2025 | 01.01.2026 | geändert | 2025-11 |
 | § 31a | 31.08.2010 | 01.01.2011 | eingefügt | Abl. 2010, S. 1755 |
 | § 31b | 31.08.2010 | 01.01.2011 | eingefügt | Abl. 2010, S. 1755 |
 | § 31c | 31.08.2010 | 01.01.2011 | eingefügt | Abl. 2010, S. 1755 |
@@ -784,8 +832,10 @@ Abl. 2004, S. 1851
 | § 35 Abs. 1, a) | 27.11.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1771 |
 | § 35 Abs. 1, b) | 27.11.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1771 |
 | § 36 Abs. 3 | 06.12.2022 | 01.01.2023 | geändert | Abl. 2022, S. 2224 |
+| § 36 Abs. 4 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-39 |
 | § 37 | 27.09.2005 | 01.11.2005 | Titel geändert | Abl. 2005, S. 1259 |
 | § 37 Abs. 1 | 12.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2235 |
+| § 37 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | 2025-39 |
 | § 37 Abs. 3 | 27.09.2005 | 01.11.2005 | eingefügt | Abl. 2005, S. 1259 |
 | § 37a | 12.12.2023 | 01.01.2024 | eingefügt | Abl. 2023, S. 2235 |
 | § 39 Abs. 6 | 17.02.2015 | 01.04.2015 | geändert | Abl. 2015, S. 423 |
@@ -793,11 +843,21 @@ Abl. 2004, S. 1851
 | § 40 Abs. 1, d) | 05.12.2006 | 01.01.2007 | geändert | Abl. 2006, S. 1687 |
 | § 40 Abs. 1, e) | 08.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2167 |
 | § 40 Abs. 1, k) | 22.06.2021 | 01.07.2021 | geändert | Abl. 2021, S. 1214 |
+| § 40a | 16.12.2025 | 01.01.2026 | eingefügt | 2025-39 |
 | Titel 5 | 08.12.2020 | 01.01.2021 | geändert | Abl. 2020, S. 2167 |
+| § 44 | 16.12.2025 | 01.01.2026 | Titel geändert | 2025-39 |
 | § 44 Abs. 1 | 27.09.2005 | 01.11.2005 | geändert | Abl. 2005, S. 1259 |
 | § 44 Abs. 1<sup>bis</sup> | 22.06.2021 | 01.07.2021 | eingefügt | Abl. 2021, S. 1214 |
+| § 44 Abs. 1<sup>ter</sup> | 16.12.2025 | 01.01.2026 | eingefügt | 2025-39 |
 | § 44 Abs. 2 | 08.12.2020 | 01.01.2021 | geändert | Abl. 2020, S. 2167 |
 | § 44a | 08.12.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 2167 |
+| § 44a | 16.12.2025 | 01.01.2026 | Titel geändert | 2025-39 |
+| § 44a Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | 2025-39 |
+| § 44a Abs. 1, a) | 16.12.2025 | 01.01.2026 | eingefügt | 2025-39 |
+| § 44a Abs. 1, b) | 16.12.2025 | 01.01.2026 | eingefügt | 2025-39 |
+| § 44a Abs. 2 | 16.12.2025 | 01.01.2026 | geändert | 2025-39 |
+| § 44a Abs. 3 | 16.12.2025 | 01.01.2026 | geändert | 2025-39 |
+| § 44a Abs. 3<sup>bis</sup> | 16.12.2025 | 01.01.2026 | eingefügt | 2025-39 |
 | § 44b | 22.06.2021 | 01.07.2021 | eingefügt | Abl. 2021, S. 1214 |
 | § 44c | 06.12.2022 | 01.01.2023 | eingefügt | Abl. 2022, S. 2224 |
 | § 47 Abs. 3 | 03.12.2013 | 01.01.2014 | geändert | Abl. 2013, S. 1799 |
