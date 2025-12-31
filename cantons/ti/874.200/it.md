@@ -1,229 +1,236 @@
 ---
 jurisdiction: "TI"
 number: "874.200"
-title: "Legge sul sostegno e il coordinamento delle attività giovanili"
+title: "Legge sulla promozione delle attività dell’infanzia e della gioventù"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/116011/it"
+version: "2026-01-01"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/866"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21203"
-format: "pdf"
+format: "portal-html"
 ---
 
-874.200
 Legge
-sul sostegno e il coordinamento delle attività giovanili
-(legge giovani)
-(del 2 ottobre 1996)
+
+sulla promozione delle attività dell’infanzia e della gioventù
+
+(legge per i giovani e per le colonie, LGioCo)
+
+del 12 giugno 2025 (stato 1° gennaio 2026)
+
 IL GRAN CONSIGLIO
+
 DELLA REPUBBLICA E CANTONE TICINO
--
 
-vista l'iniziativa popolare generica in materia legislativa del 28 gennaio 1991 “Per i centri e le
-attività del tempo libero”;
-visto il rapporto 30 agosto 1996 della Commissione della legislazione;
-richiamati gli art. 59 e segg. della Costituzione cantonale e la legge sull'iniziativa popolare, sul
-referendum e sulla revoca del Consiglio di Stato del 22 febbraio 1954,
+visto il messaggio del Consiglio di Stato n. 8471 del 7 agosto 2024,
+
 decreta:
-CAPITOLO I
-Principi generali
 
-Scopo
-Art. 1
-Il Cantone sostiene e coordina, per il tramite della presente legge, attività giovanili
-finalizzate alla partecipazione dei/delle giovani in uno spirito di autodeterminazione.
-Definizioni
-a) attività giovanili
-1Sono attività giovanili quei progetti, aperti a tutti, senza scopo di lucro, ideati e realizzati
-Art. 2
-da giovani, gruppi giovanili e associazioni giovanili promossi in ambito extra scolastico ed extra
-sportivo.
-2Le attività giovanili forniscono ai giovani la possibilità di sviluppare la personalità nonché di
-dedicarsi a responsabilità politiche, sociali e culturali collaborando attivamente in organizzazioni
-giovanili, assumendo segnatamente funzioni direttive, assistenziali o consultive.
-b) giovani; gruppi giovanili; associazioni giovanili
-1Sono giovani ai sensi della presente legge le persone di età compresa tra i 12 e i 30
-Art. 3
-anni.
-2Sono gruppi giovanili (di seguito gruppi) quei gruppi informali di giovani che progettano e/o
-realizzano attività giovanili.
-3Sono associazioni giovanili (di seguito associazioni) quelle organizzazioni aventi quale finalità
-principale il promovimento di attività giovanili i cui organi sono composti in maggioranza di giovani.
-c) centri di attività giovanile
-Art. 4
-Sono centri di attività giovanile i luoghi aperti a tutta la popolazione destinati
-all'accoglienza di giovani, gruppi e associazioni che favoriscono attività rivolte ai giovani, in
-particolare occasioni d'incontro e di scambio, di comunicazione ed espressione, di creatività e
-partecipazione attiva.
-Finanziamento e mezzi
-1I progetti e i centri giovanili di regola si autofinanziano tramite mezzi propri o di terzi.
-Art. 51
-2Il Cantone può concedere prestazioni in natura, rispettivamente sussidi secondo la presente legge
-nei limiti stabiliti annualmente dal preventivo.
-3Sono riservate le disposizioni del capitolo IIIa della presente legge.
-CAPITOLO II
-Progetti singoli
-Riconoscimento
-1Il Cantone può riconoscere singoli progetti presentati da giovani, gruppi o associazioni
-Art. 6
-che organizzano e svolgono attività giovanili secondo la presente legge.
-2I criteri di riconoscimento sono definiti dal regolamento di applicazione.
-1
+# Capitolo primo Disposizioni generali
 
-Art. modificato dalla L 24.1.2005; in vigore dal 18.3.2005 - BU 2005, 105.
-1
+###### Art. 1 Scopo
 
-874.200
-Sussidi
-1Il Cantone può concedere sussidi fino al massimo del 50% delle spese computabili,
-Art. 7
-decise dal Consiglio di Stato.
-2I sussidi per i singoli progetti sono commisurati:
-a) al genere e all'importanza del progetto;
-b) alle prestazioni fornite e ai contributi di terzi;
-c) alla grandezza e alla struttura dei gruppi o associazioni richiedenti.
-Prestazioni in natura
-Art. 8
-Il Cantone può concedere gratuitamente o a prezzo modico a giovani, gruppi o
-associazioni promotori di singoli progetti, prestazioni in natura ed in particolare:
-a) l'uso, in ogni periodo dell'anno, del suolo pubblico, di spazi scolastici, di impianti sportivi
-cantonali e di altre sue proprietà;
-b) la messa a disposizione di documentazione, materiale, mezzi e infrastrutture.
-CAPITOLO III
-Centri di attività giovanile
-Riconoscimento
-1Il Cantone può riconoscere centri di attività giovanile gestiti da associazioni giovanili
-Art. 9
-e/o da altri enti privati o pubblici, senza scopo di lucro con personalità giuridica.
-2I criteri di riconoscimento sono definiti dal regolamento di applicazione.
-Finanziamento
-a) in generale
-Art. 10
-I centri di attività giovanile sono finanziati con:
-a) mezzi propri;
-b) ricavi delle attività svolte;
-c) contributi di enti pubblici e privati.
-b) sussidi
-1Il Cantone può concedere sussidi:
-Art. 11
-a) per la fondazione, l’acquisto di arredamento, le attrezzature, l’ampliamento e
-l’ammodernamento fino ad un massimo del 50% delle spese effettive;2
-b) per le spese di esercizio fino al massimo del 50% delle spese computabili, decise dal
-Consiglio di Stato.
-2I sussidi sono commisurati:
-a) al genere e all'importanza del centro di attività giovanile;
-b) alle prestazioni dell'istituzione medesima ed ai contributi di terzi.
-3Singoli progetti realizzati in un centro di attività giovanile possono ricevere sussidi in base ai
-dispositivi del capitolo II.
-Capitolo IIIa3
-Consiglio cantonale dei Giovani
-Principio
-Art. 11a4 Il Cantone favorisce la partecipazione alla vita politica dei giovani attraverso:
-a) il riconoscimento del diritto di partecipare al Consiglio cantonale dei Giovani ai giovani dal
-quindicesimo al diciannovesimo anno di età residenti in Ticino;
-b) il finanziamento della sua organizzazione.
-Consiglio cantonale dei Giovani
-Art. 11b5 1Il Consiglio cantonale dei Giovani è un progetto realizzato da giovani residenti nel
-Cantone Ticino in base al principio dell’autodeterminazione.
-2Esso ha lo scopo di avvicinare i giovani alla conoscenza dei meccanismi democratici e di motivarli
-a partecipare alle attività politiche, di favorire l’incontro e lo scambio di idee fra i giovani e tra questi
-e le autorità su temi scelti dai giovani stessi.
-Lett. modificata dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 13.
-Capitolo introdotto dalla L 24.1.2005; in vigore dal 18.3.2005 - BU 2005, 105.
-4 Art. introdotti dalla L 24.1.2005; in vigore dal 18.3.2005 - BU 2005, 105.
-5 Art. introdotti dalla L 24.1.2005; in vigore dal 18.3.2005 - BU 2005, 105.
-2
-3
+Per il tramite della presente legge e della definizione di una strategia d’azione, il Cantone sostiene, promuove e coordina attività giovanili allo scopo di:
 
-2
+- a) promuovere i diritti dei bambini e dei giovani (di seguito giovani) riconoscendo la specificità delle loro esigenze e la loro capacità d’azione;
+- b) sviluppare l’autonomia dei giovani favorendo l’acquisizione di competenze e l’assunzione di responsabilità in uno spirito di autodeterminazione;
+- c) riconoscere attività e progetti finalizzati alla partecipazione dei giovani alla vita sociale, culturale, ambientale, economica e politica;
+- d) incoraggiare la formazione, il perfezionamento del personale e dei volontari nonché la ricerca per l’approfondimento di fenomeni legati alla condizione giovanile;
+- e) favorire la messa in rete e la collaborazione degli enti attivi negli ambiti delle attività giovanili.
 
-874.200
-3Il
+###### Art. 2 Campo di applicazione
 
-Consiglio di Stato riconosce funzione propositiva al Consiglio cantonale dei Giovani e si
-impegna a rispondere alle risoluzioni da esso adottate e a concordare le modalità di dialogo.
-Finanziamento
-a) Principio
-Art. 11c6 1Per l’organizzazione del Consiglio cantonale dei Giovani il Consiglio di Stato può
-concedere un sussidio ad un ente di diritto privato senza scopo di lucro che opera nel campo delle
-attività giovanili e che garantisce un supporto amministrativo, logistico e operativo
-all’organizzazione del Consiglio cantonale dei Giovani.
-2Nella scelta dell’ente il Consiglio di Stato terrà conto in particolare:
-a) dell’esperienza nel campo delle attività giovanili;
-b) dell’entità delle risorse disponibili;
-c) della definizione del progetto;
-d) della qualifica dei referenti del progetto.
-3Ulteriori criteri di valutazione e di qualità del progetto, l’ordine di priorità e la procedura sono
-disciplinati dal regolamento di applicazione.
-b) Sussidio
-Art. 11d7 Il Consiglio di Stato può concedere per le spese di esercizio del Consiglio cantonale dei
-Giovani un contributo fisso stabilito annualmente a preventivo.
-CAPITOLO IV
-Organizzazione
-Autorità competente
-Art. 12
-Il Consiglio di Stato provvede all'applicazione della legge.
-Ufficio giovani
-Art. 13
-È istituito l'Ufficio giovani, al quale sono affidati in particolare i compiti seguenti:
-a) assicurare un'adeguata informazione generale e mettere a disposizione su richiesta la
-documentazione specifica;
-b) garantire la collaborazione e la consulenza a chi ne fa richiesta per:
-- l'approfondimento della condizione giovanile;
-- la realizzazione di progetti;
-c) favorire la preparazione degli animatori/animatrici che operano nell'ambito delle attività
-giovanili, sussidiando corsi e seminari di formazione e di aggiornamento;
-d) coordinare le attività nel quadro della presente legge, in collaborazione con gli altri organismi
-previsti e con gli uffici interessati.
-e) partecipare all'applicazione della legge sul promovimento delle colonie di vacanza.
-Commissione per la gioventù
-1Il Consiglio di Stato nomina una Commissione per la gioventù quale organismo
-Art. 14
-consultivo del Dipartimento competente per l'applicazione della legge.
-2La composizione e il funzionamento sono fissati dal regolamento di applicazione.
-CAPITOLO V
-Disposizioni varie e finali
-Esclusione del cumulo con altri sussidi
-Art. 158 È escluso il cumulo con sussidi fondati in particolare sulla legge sul sostegno alle
-attività delle famiglie e di protezione dei minorenni o sulla legge sul promovimento e il
-coordinamento delle colonie di vacanza.
-Rifiuto, revoca e restituzione dei sussidi
-1Il Consiglio di Stato può rifiutare sussidi, revocarli od ordinarne la restituzione quando:
-Art. 16
-a) il beneficiario non ottempera alle disposizioni di questa legge ed alle condizioni specifiche
-fissate in base ad essa, o non fornisce le informazioni richieste;
-b) il sussidio è stato utilizzato per uno scopo diverso da quello per cui fu concesso;
-c) il sussidio è stato ottenuto con informazioni inveritiere;
-Art. introdotti dalla L 24.1.2005; in vigore dal 18.3.2005 - BU 2005, 105.
-Art. introdotti dalla L 24.1.2005; in vigore dal 18.3.2005 - BU 2005, 105.
-8 Art. modificato dalla L 15.9.2003; in vigore dal 1.1.2006 - BU 2005, 457.
-6
-7
+<sup>1</sup> La presente legge disciplina le attività giovanili promosse dal Cantone o da enti senza scopo di lucro in ambito extrafamiliare, extrascolastico ed extrasportivo e rivolte a persone che risiedono nel Cantone.
 
-3
+<sup>2</sup> I destinatari sono:
 
-874.200
-d) il sussidio dello Stato è cumulato a posteriori con altri contributi.
-2È riservata l'azione penale.
-Eccezione
-Art. 17
-Anziché la restituzione di un sussidio erogato, il Cantone può computarlo a posteriori
-con altri contributi.
-Ricorsi
-1Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato.
-Art. 18
-2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.9
-3La procedura è retta dalla legge sulla procedura amministrativa del 24 settembre 2013.10
-Entrata in vigore
-1Trascorsi i termini per l'esercizio del diritto di referendum, la presente legge è
-Art. 19
-pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.11
-Pubblicata nel BU 1997, 285.
+- a) i giovani di età compresa tra i 4 e i 30 anni;
+- b) i giovani di età compresa tra i 4 e i 18 anni e le persone maggiorenni bisognose di particolare cura per le colonie di vacanza e i centri estivi diurni;
+- c) i gruppi giovanili (di seguito gruppi) intesi come gruppi informali composti in maggioranza da giovani che elaborano e realizzano attività giovanili;
+- d) le associazioni giovanili (di seguito associazioni) composte in maggioranza da giovani che assumono funzioni propositive, decisionali, operative o consultive all’interno delle stesse;
+- e) gli enti pubblici e privati che svolgono attività di pubblica utilità senza scopo di lucro (di seguito enti) che organizzano attività giovanili.
 
-Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 31; precedente modifica: BU
-2005, 105.
-10 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
-11 Entrata in vigore: 20 giugno 1997 - BU 1997, 285.
-9
+<sup>3</sup> Il Cantone può riconoscere e sostenere mediante la concessione di contributi:
 
-4
+- a) l’acquisto di terreni, la costruzione, l’ammodernamento, l’ampliamento, le attrezzature e l’arredamento dei centri di attività giovanili e delle case di colonie di vacanza;
+- b) le spese per l’esercizio dei dispositivi del capitolo secondo.
+
+<sup>4</sup> Le attività giovanili si distinguono in progetti giovanili, centri di attività giovanili, attività di prossimità, progetti di educazione tra pari, attività con mentori, progetti partecipativi, colonie di vacanza, centri estivi diurni e progetti generali.
+
+<sup>5</sup> Esulano dalla presente legge le attività che possono essere sostenute tramite altre leggi cantonali, segnatamente nell’ambito dell’educazione, della cultura, dello sport, della salute, della famiglia e del sostegno sociale.
+
+###### Art. 3 Principi
+
+<sup>1</sup> Ogni decisione presa in virtù della presente legge è fondata sul rispetto dei diritti fondamentali delle persone e deve essere presa nell’interesse superiore dei giovani.
+
+<sup>2</sup> I giovani hanno il diritto di esprimere liberamente le loro opinioni su ogni questione che li riguarda; gli interessi, le aspirazioni e i pareri dei giovani sono debitamente considerati.
+
+<sup>3</sup> Ogni attività riconosciuta dalla presente legge incoraggia le pari opportunità, l’inclusione, la solidarietà, la sostenibilità, la coesione sociale e la realizzazione di ideali di bellezza e felicità.
+
+###### Art. 4 Definizioni
+
+Nella presente legge s’intende per:
+
+- a) *progetti giovanili*: le iniziative, puntuali o ricorrenti, aperte a tutti, ideate e realizzate da giovani, gruppi, associazioni ed enti;
+- b) *centri di attività giovanili*: gli spazi destinati all'accoglienza di giovani, gruppi e associazioni, aperti a tutta la popolazione, gestiti da enti che organizzano attività di animazione socioculturale;
+- c) *attività di prossimità*: le iniziative che offrono una presenza informale nello spazio pubblico orientata all’ascolto dei giovani nei loro ambienti di vita e realizzano attività educative, di animazione socioculturale e di progettazione individuale o di gruppo;
+- d) *attività di educazione tra pari*: le iniziative in cui i giovani partecipano a momenti di apprendimento cooperativo e di scambio destinati ad altri giovani finalizzati a rafforzare conoscenze, competenze per compiere delle scelte consapevoli e responsabili;
+- e) *attività con mentori*: le iniziative di accompagnamento educativo finalizzate a rafforzare le competenze personali dei giovani e a favorire il loro inserimento nella vita sociale;
+- f) *progetti partecipativi*: le iniziative che conferiscono ai giovani funzioni propositive, decisionali, operative e consultive finalizzate a condividere le scelte sulle questioni che li riguardano;
+- g) *colonie di vacanza*: i contesti di vita comunitaria residenziale che offrono attività con finalità educative, ricreative e di socializzazione organizzate durante le vacanze scola­stiche;
+- h) *centri estivi diurni*: le attività educative organizzate durante le vacanze estive che offrono ai partecipanti programmi ricreativi e di socializzazione;
+- i) *progetti generali*: le attività d’informazione, di sensibilizzazione, di prevenzione, di formazione e di ricerca come pure i programmi comunali o regionali finalizzati a sviluppare le attività giovanili.
+
+# Capitolo secondo
+
+## Riconoscimento e finanziamento
+
+###### Art. 5 Riconoscimento
+
+<sup>1</sup> Il Cantone può riconoscere progetti giovanili ricorrenti, i centri di attività giovanili, le attività di prossimità, le attività con mentori, le colonie di vacanza e i centri estivi diurni che allestiscono un progetto pedagogico.
+
+<sup>2</sup> I requisiti di riconoscimento sono definiti dal regolamento d’applicazione e dalle direttive.
+
+###### Art. 6 Finanziamento e mezzi
+
+<sup>1</sup> Il Cantone può concedere dei contributi ai centri di attività giovanili, alle attività di prossimità, alle attività con mentori, alle colonie di vacanza e ai centri estivi diurni, rispettivamente ai progetti giovanili, ai progetti di educazione tra pari, ai progetti partecipativi e ai progetti generali nei limiti stabiliti a preventivo.
+
+<sup>2</sup> I contributi sono commisurati alla natura delle attività, alla composizione dei gruppi, delle associazioni o degli enti, ai contributi di terzi, alla potenzialità finanziaria dell’istante e al risultato finanziario dell’attività o dell’esercizio.
+
+###### Art. 7 Concessione di risorse e spazi pubblici
+
+Il Cantone e i Comuni possono concedere, di principio gratuitamente o a prezzo modico, a giovani, gruppi, associazioni o enti, prestazioni in natura ed in particolare:
+
+- a) la messa a disposizione di documentazione, di materiale, di mezzi e di infrastrutture;
+- b) l’uso, in ogni periodo dell’anno, del suolo pubblico, di spazi scolastici, di impianti sportivi e di altre loro proprietà.
+
+###### Art. 8 Contributi per la costruzione
+
+Il Cantone può concedere dei contributi per l’acquisto di terreni, la costruzione, l’ammodernamento, l’ampliamento, le attrezzature e l’arredamento fino a un massimo del 70% delle spese effettive riconosciute per i centri di attività giovanili e le colonie di vacanza.
+
+###### Art. 9 Contributi per l’esercizio
+
+<sup>1</sup> Il contributo per le spese d’esercizio riconosciute può ammontare fino a un massimo del:
+
+- a) 50% per i progetti giovanili;
+- b) 60% per i centri di attività giovanili e le attività di prossimità;
+- c) 80% per i progetti di educazione tra pari, le attività con mentori, i progetti partecipativi e i progetti generali.
+
+<sup>2</sup> Il Cantone può concedere per le colonie di vacanza, per giornata di presenza e per ospite, un contributo fisso stabilito annualmente a preventivo fino a un massimo del 50% delle spese riconosciute, rispettivamente fino a un massimo del 75% per le colonie di vacanza per ospiti bisognosi di particolare cura. In caso di giornate di presenza e di numero di ospiti effettivi inferiori a quanto preventivato, il contributo può essere ridotto proporzionalmente.
+
+<sup>3</sup> Il Cantone può concedere per i centri estivi diurni, per giornata di presenza e per ospite, un contributo fisso stabilito annualmente a preventivo fino a un massimo del 30% delle spese riconosciute, rispettivamente fino a un massimo del 50% per i centri estivi diurni per ospiti bisognosi di particolare cura. In caso di giornate di presenza e di numero di ospiti effettivi inferiori a quanto preventivato, il contributo può essere ridotto proporzionalmente.
+
+# Capitolo terzo
+
+## Organizzazione
+
+###### Art. 10 Autorità competente
+
+<sup>1</sup> Il Consiglio di Stato provvede all’applicazione della legge tramite il dipartimento competente, il quale si avvale dei seguenti organismi:
+
+- a) il Consiglio cantonale dei giovani;
+- b) la Commissione per l’infanzia e la gioventù (di seguito Commissione);
+- c) la Piattaforma delle politiche giovanili (di seguito Piattaforma).
+
+<sup>2</sup> Il dipartimento può istituire gruppi di lavoro settoriali.
+
+###### Art. 11 Consiglio cantonale dei giovani
+
+<sup>1</sup> Il Consiglio cantonale dei giovani è un organismo composto da giovani di età compresa tra 14 e 25 anni residenti nel Cantone che ha quali finalità di:
+
+- a) assicurare ai giovani il diritto di esprimere liberamente le proprie opinioni;
+- b) garantire che il parere dei giovani sia adeguatamente considerato dalle autorità politiche;
+- c) favorire la discussione sui temi scelti dai giovani stessi;
+- d) avvicinare i giovani alla conoscenza dei meccanismi democratici;
+- e) motivare i giovani a partecipare all’attività politica.
+
+<sup>2</sup> Il Consiglio di Stato riconosce il diritto di partecipare alle attività del Consiglio cantonale dei giovani a cui attribuisce funzioni propositive e consultive, impegnandosi a rispondere alle risoluzioni da esso adottate e a richiederne il parere sui progetti e sulle modifiche di normative riguardanti i giovani.
+
+<sup>3</sup> Il Cantone assicura un contributo stabilito annualmente a preventivo a un ente di diritto privato senza scopo di lucro, apartitico e aconfessionale, per il supporto amministrativo, logistico e operativo del Consiglio cantonale dei giovani.
+
+###### Art. 12 Commissione per l’infanzia e la gioventù
+
+<sup>1</sup> Il Consiglio di Stato nomina una Commissione per l’infanzia e la gioventù quale organismo consultivo del dipartimento competente per l’applicazione della presente legge.
+
+<sup>2</sup> La Commissione ha quale compito principale di esprimere pareri sulle questioni che riguardano le attività giovanili, nonché su ogni proposta di modifica della presente legge, del regolamento di applicazione e delle direttive.
+
+<sup>3</sup> La composizione, le competenze e il funzionamento della Commissione sono disciplinati dal regolamento d’applicazione.
+
+###### Art. 13 Piattaforma delle politiche giovanili
+
+<sup>1</sup> La Piattaforma è un organismo composto dai rappresentanti dei gruppi, delle associazioni e degli enti pubblici e privati che operano nell’ambito delle attività giovanili.
+
+<sup>2</sup> La Piattaforma promuove la reciproca conoscenza, lo scambio d’informazioni, lo sviluppo di competenze e la collaborazione. La Piattaforma può proporre strategie, obiettivi, progetti innovativi e azioni comuni al dipartimento competente.
+
+<sup>3</sup> Il Cantone assicura un contributo stabilito annualmente a preventivo a un ente di diritto privato senza scopo di lucro, apartitico e aconfessionale, che opera per il coordinamento e l’organizzazione delle attività della Piattaforma.
+
+###### Art. 14 Funzionamento degli organismi
+
+La composizione, le competenze, il funzionamento e le modalità di finanziamento del Consiglio cantonale dei giovani, della Commissione e della Piattaforma sono definiti dal regolamento di applicazione.
+
+# Capitolo quarto
+
+## Disposizioni comuni
+
+###### Art. 15 Vigilanza
+
+<sup>1</sup> Il dipartimento competente esercita la vigilanza sull’applicazione della presente legge.
+
+<sup>2</sup> I conti di esercizio e i bilanci patrimoniali delle attività finanziate tramite la presente legge devono essere sottoposti annualmente per l’approvazione del dipartimento competente.
+
+<sup>3</sup> Il dipartimento richiede la presentazione di un rapporto d’attività, di un consuntivo delle spese e può ordinare le opportune verifiche e revisioni, nonché dare istruzioni di ordine contabile e organizzativo.
+
+###### Art. 16 Preferenza indigena
+
+Nell’assunzione del personale per le attività riconosciute dalla presente legge a parità di requisiti e qualifiche e salvaguardando gli obiettivi dell’attività, gli enti danno la precedenza alle persone residenti, purché idonee a occupare il posto di lavoro offerto; essi tengono in debita considerazione le candidature di chi si trova in disoccupazione o al beneficio di prestazioni sociali.
+
+###### Art. 17 Rapporti di impiego
+
+<sup>1</sup> Gli enti che svolgono attività finanziate tramite la presente legge, nella misura in cui i rapporti di impiego non sono disciplinati da normative di diritto pubblico, assicurano il rispetto delle condizioni di lavoro usuali del settore.
+
+<sup>2</sup> I requisiti dei rapporti d’impiego sono definiti dal regolamento d’applicazione.
+
+###### Art. 18 Rifiuto e revoca del riconoscimento e rifiuto, revoca e restituzione dei contributi
+
+<sup>1</sup> Il Cantone può rifiutare e revocare il riconoscimento e i contributi agli enti o ordinarne la restituzione quando:
+
+- a) il beneficiario non ottempera alle disposizioni della presente legge e alle condizioni specifiche fissate in base ad essa, o non fornisce le informazioni richieste;
+- b) il contributo è stato utilizzato per uno scopo diverso da quello per il quale è stato concesso;
+- c) il contributo è stato ottenuto con informazioni inveritiere;
+- d) il contributo è cumulato a posteriori con altri contributi.
+
+<sup>2</sup> Anziché la restituzione di un contributo erogato, il Cantone può computarlo a posteriori con altri contributi.
+
+<sup>3</sup> Per quanto non disciplinato dalla presente disposizione fa stato la legge sui sussidi cantonali del 22 giugno 1994.
+
+<sup>4</sup> È riservata l'azione penale.
+
+###### Art. 19 Rimedi di diritto
+
+<sup>1</sup> Contro le decisioni di riconoscimento e di finanziamento è data facoltà di reclamo all’autorità che ha emesso la decisione nel termine di 30 giorni. Il reclamo deve essere presentato per iscritto e motivato. La procedura di reclamo è gratuita.
+
+<sup>2</sup> Contro le decisioni su reclamo è data la facoltà di ricorso al Consiglio di Stato, le cui decisioni sono impugnabili davanti al Tribunale cantonale amministrativo; è applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
+
+# Capitolo quinto
+
+## Disposizioni finali
+
+###### Art. 20 Abrogazioni
+
+Sono abrogate le seguenti leggi:
+
+- a) legge sul promovimento e il coordinamento delle colonie di vacanza del 17 dicembre 1973;
+- b) legge sul sostegno e il coordinamento delle attività giovanili del 2 ottobre 1996.
+
+###### Art. 21 Modifica di atti normativi
+
+La modifica di atti normativi è disciplinata nell’allegato.
+
+###### Art. 22 Entrata in vigore
+
+<sup>1</sup> La presente legge sottostà a referendum facoltativo.
+
+<sup>2</sup> Il Consiglio di Stato ne stabilisce l’entrata in vigore.[^1]
+
+Pubblicata nel BU **2025**, 368.
+
+[^1]: Entrata in vigore: 1° gennaio 2026 – BU 2025, 368.
