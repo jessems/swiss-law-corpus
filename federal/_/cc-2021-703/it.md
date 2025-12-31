@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/703"
 title: "Legge federale del 18 giugno 2021 concernente l’esecuzione delle convenzioni internazionali in ambito fiscale (LECF)"
 short: "LECF"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/703/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-703-20220101-it-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/703/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2021-703-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale <br>concernente l’esecuzione delle convenzioni internazionali i
 
 (LECF)
 
-del 18 giugno 2021 (Stato 1° gennaio 2022)
+del 18 giugno 2021 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -290,17 +290,18 @@ Il Consiglio federale disciplina:
 - a. la procedura per lo sgravio delle imposte svizzere riscosse alla fonte sui redditi di capitali previsto da un trattato internazionale;
 - b. la procedura per il computo delle imposte riscosse dall’altro Stato contraente sulle imposte dovute in Svizzera previsto da un trattato internazionale;
 - c. le condizioni alle quali uno stabilimento d’impresa svizzero di un’impresa estera può chiedere il computo d’imposta per i redditi provenienti da uno Stato terzo gravati da imposte non recuperabili;
-- d. l’assoggettamento alla giurisdizione amministrativa federale delle decisioni pronunciate dall’AFC in virtù della convenzione applicabile e aventi per oggetto imposte dell’altro Stato contraente; esso parifica, per la loro esecuzione, tali decisioni alle decisioni concernenti le imposte federali.
+- d. l’assoggettamento alla giurisdizione amministrativa federale delle decisioni pronunciate dall’AFC in virtù della convenzione applicabile e aventi per oggetto imposte dell’altro Stato contraente; esso parifica, per la loro esecuzione, tali decisioni alle decisioni concernenti le imposte federali;
+- e.[^5] la ripartizione tra la Confederazione e i Cantoni degli importi che, in virtù di una convenzione in ambito fiscale, sono versati da un altro Stato contraente o devono essere versati a un altro Stato contraente.
 
 <sup>2</sup> Il Consiglio federale può delegare al Dipartimento federale delle finanze (DFF) la competenza di emanare disposizioni processuali.
 
-<sup>3</sup> Il DFF disciplina, d’intesa con i Cantoni, la loro partecipazione ai pagamenti garantiti dalla Svizzera all’altro Stato contraente in virtù di una convenzione in ambito fiscale.
+<sup>3</sup> ...[^6]
 
 ###### Art. 36 Abrogazione e modifica di altri atti normativi
 
-<sup>1</sup> La legge federale del 22 giugno 1951[^5] concernente l’esecuzione delle convenzioni internazionali concluse dalla Confederazione per evitare i casi di doppia imposizione è abrogata.
+<sup>1</sup> La legge federale del 22 giugno 1951[^7] concernente l’esecuzione delle convenzioni internazionali concluse dalla Confederazione per evitare i casi di doppia imposizione è abrogata.
 
-<sup>2</sup> …[^6]
+<sup>2</sup> …[^8]
 
 ###### Art. 37 Disposizione transitoria
 
@@ -312,12 +313,14 @@ Gli articoli 18–23 si applicano all’attuazione degli accordi amichevoli comu
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2022[^7]
+Data dell’entrata in vigore: 1° gennaio 2022[^9]
 
 [^1]: RS 101
 [^2]: FF 2020 8063
 [^3]: RS 172.021
 [^4]: RS 313.0
-[^5]: [RU 1951 917; 2013 231 all. n. 5; 2017 5517; 2019 2395 n. I 4]
-[^6]: La mod. può essere consultata alla RU 2021 703.
-[^7]: DCF del 10 nov. 2021
+[^5]: Introdotta dall’all. del DF del 14 giu. 2024 che approva e traspone nel diritto svizzero un Accordo aggiuntivo alla Convenzione tra la Svizzera e la Francia per evitare le doppie imposizioni, in vigore dal 1° gen. 2026 (RU 2025 504; FF 2023 2744).
+[^6]: Abrogato dall’all. del DF del 14 giu. 2024 che approva e traspone nel diritto svizzero un Accordo aggiuntivo alla Convenzione tra la Svizzera e la Francia per evitare le doppie imposizioni, con effetto dal 1° gen. 2026 (RU 2025 504; FF 2023 2744).
+[^7]: [RU 1951 917; 2013 231 all. n. 5; 2017 5517; 2019 2395 n. I 4]
+[^8]: La mod. può essere consultata alla RU 2021 703.
+[^9]: DCF del 10 nov. 2021

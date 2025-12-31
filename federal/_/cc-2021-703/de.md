@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/703"
 title: "Bundesgesetz vom 18. Juni 2021 über die Durchführung von internationalen Abkommen im Steuerbereich (StADG)"
 short: "StADG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/703/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-703-20220101-de-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/703/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2021-703-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz <br>über die Durchführung von internationalen Abkommen im Steuerb
 
 (StADG)
 
-vom 18. Juni 2021 (Stand am 1. Januar 2022)
+vom 18. Juni 2021 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -290,17 +290,18 @@ Der Bundesrat regelt:
 - a. das Verfahren der staatsvertraglich vereinbarten Entlastung von an der Quelle erhobenen schweizerischen Steuern auf Kapitalerträgen;
 - b. das Verfahren der staatsvertraglich vereinbarten Anrechnung von Steuern des andern Vertragsstaats an die in der Schweiz geschuldeten Steuern;
 - c. unter welchen Voraussetzungen eine schweizerische Betriebsstätte eines ausländischen Unternehmens für Erträge aus einem Drittstaat, die mit nicht rückforderbaren Steuern belastet sind, die Steueranrechnung beanspruchen kann;
-- d. die Unterstellung der nach dem anwendbaren Abkommen zu treffenden Entscheide und Verfügungen der ESTV, welche Steuern des andern Vertragsstaats zum Gegenstand haben, unter die eidgenössische Verwaltungsgerichtsbarkeit; er stellt diese Entscheide und Verfügungen in Bezug auf ihre Vollstreckbarkeit den Entscheide über Bundessteuern gleich.
+- d. die Unterstellung der nach dem anwendbaren Abkommen zu treffenden Entscheide und Verfügungen der ESTV, welche Steuern des andern Vertragsstaats zum Gegenstand haben, unter die eidgenössische Verwaltungsgerichtsbarkeit; er stellt diese Entscheide und Verfügungen in Bezug auf ihre Vollstreckbarkeit den Entscheide über Bundessteuern gleich;
+- e.[^5] die Aufteilung zwischen Bund und Kantonen der Beträge, die die Schweiz aufgrund eines Abkommens im Steuerbereich von einem anderen Vertragsstaat erhält oder an einen anderen Vertragsstaat überweisen muss.
 
 <sup>2</sup> Er kann den Erlass von Verfahrensbestimmungen dem Eidgenössischen Finanzdepartement (EFD) übertragen.
 
-<sup>3</sup> Das EFD regelt im Einvernehmen mit den Kantonen deren Beteiligung an Zahlungen, die die Schweiz dem andern Vertragsstaat in einem Abkommen im Steuerbereich zugesichert hat.
+<sup>3</sup> …[^6]
 
 ###### Art. 36 Aufhebung und Änderung anderer Erlasse
 
-<sup>1</sup> Das Bundesgesetz vom 22. Juni 1951[^5] über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur Vermeidung der Doppelbesteuerung wird aufgehoben.
+<sup>1</sup> Das Bundesgesetz vom 22. Juni 1951[^7] über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur Vermeidung der Doppelbesteuerung wird aufgehoben.
 
-<sup>2</sup> ...[^6]
+<sup>2</sup> …[^8]
 
 ###### Art. 37 Übergangsbestimmung
 
@@ -312,12 +313,14 @@ Die Artikel 18–23 gelten für die Umsetzung von Verständigungsvereinbarungen,
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2022[^7]
+Datum des Inkrafttretens: 1. Januar 2022[^9]
 
 [^1]: SR 101
 [^2]: BBl 2020 9219
 [^3]: SR 172.021
 [^4]: SR 313.0
-[^5]: [AS 1951 889; 2013 231 Anhang Ziff. 5; 2017 5517; 2019 2395 Ziff. I 4]
-[^6]: Die Änderung kann unter AS 2021 703 konsultiert werden.
-[^7]: BRB vom 10. November 2021
+[^5]: Eingefügt durch Anhang des BB vom 14. Juni 2024 über die Genehmigung und die Umsetzung eines Zusatzabkommens zum Doppelbesteuerungsabkommen zwischen der Schweiz und Frankreich, in Kraft seit 1. Jan. 2026 (AS 2025 504; BBl 2023 2744).
+[^6]: Aufgehoben durch Anhang des BB vom 14. Juni 2024 über die Genehmigung und die Umsetzung eines Zusatzabkommens zum Doppelbesteuerungsabkommen zwischen der Schweiz und Frankreich, mit Wirkung seit 1. Jan. 2026 (AS 2025 504; BBl 2023 2744).
+[^7]: [AS 1951 889; 2013 231 Anhang Ziff. 5; 2017 5517; 2019 2395 Ziff. I 4]
+[^8]: Die Änderung kann unter AS 2021 703 konsultiert werden.
+[^9]: BRB vom 10. November 2021
