@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.4"
 title: "Steuergesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.4/versions/1904/show_as_json"
+version: "2026-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.4/versions/1969/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13477"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuergesetz
 
 (StG)
 
-vom 30.10.1994 (Stand 01.01.2025)
+vom 30.10.1994 (Stand 01.01.2026)
 
 Das Volk des Kantons Obwalden erlässt,
 
@@ -152,9 +152,11 @@ als Gesetz:
 
 ### 2.1.3. Besondere Verhältnisse bei der Einkommenssteuer
 
-###### Art. 11 Ehegatten; Kinder unter elterlicher Sorge \*
+###### Art. 11 Ehegatten, eingetragene Partnerinnen und Partner, Kinder unter elterlicher Sorge \*
 
 <sup>1</sup> Einkommen und Vermögen der Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden ohne Rücksicht auf den Güterstand zusammengerechnet.
+
+<sup>1a</sup> Einkommen und Vermögen von Personen, die in rechtlich und tatsächlich ungetrennter eingetragener Partnerschaft leben, werden zusammengerechnet. Die Stellung eingetragener Partnerinnen oder Partner entspricht in diesem Gesetz derjenigen von Ehegatten. Dies gilt auch bezüglich der Unterhaltsbeiträge während des Bestehens der eingetragenen Partnerschaft sowie der Unterhaltsbeiträge und der vermögensrechtlichen Auseinandersetzung bei Getrenntleben und Auflösung einer eingetragenen Partnerschaft. \*
 
 <sup>2</sup> Einkommen und Vermögen von Kindern werden bis zum Beginn des Jahres, in dem sie volljährig werden, dem Inhaber der elterlichen Sorge zugerechnet. \*
 
@@ -424,6 +426,8 @@ als Gesetz:
 - b. Qualitätsmerkmalen der Liegenschaften oder Liegenschaftsteile, die im Falle der Vermietung auch den Mietzins massgeblich beeinflussen würden, ist im Rahmen einer schematischen, formelmässigen Bewertung der Eigenmietwerte angemessen Rechnung zu tragen;
 - c. bei am Wohnsitz selbst bewohnten Liegenschaften oder Liegenschaftsteilen ist der Eigenmietwert zudem unter Berücksichtigung der tatsächlichen Nutzung festzulegen.
 
+<sup>4</sup> Für Härtefälle kann der Regierungsrat eine Reduktion des Eigenmietwerts der Erstwohnung vorsehen. \*
+
 #### 2.2.1.6. Renten, ähnliche wiederkehrende Einkünfte und Einkünfte aus Vorsorge
 
 ###### Art. 24 \*
@@ -432,7 +436,7 @@ als Gesetz:
 
 <sup>2</sup> Als Einkünfte aus der beruflichen Vorsorge gelten insbesondere Leistungen aus Vorsorgekassen, aus Spar- und Gruppenversicherungen sowie aus Freizügigkeitspolicen.
 
-<sup>3</sup> Einkünfte aus Leibrenten und Verpfründungen sind zu 40 Prozent steuerbar.
+<sup>3</sup> Leibrentenversicherungen sowie Leibrenten- und Verpfründungsverträge sind im Umfang ihres Ertragsanteils steuerbar. Dieser bestimmt sich nach Art. 7 Abs. 2 StHG. \*
 
 <sup>4</sup> Renten und Kapitalabfindungen aus Einrichtungen der beruflichen Vorsorge, die vor dem 1. Januar 1987 zu laufen begannen oder fällig wurden oder die vor dem 1. Januar 2002 zu laufen beginnen oder fällig werden und auf einem Vorsorgeverhältnis beruhen, das am 31. Dezember 1986 bereits bestand, sind wie folgt steuerbar:
 
@@ -588,7 +592,7 @@ als Gesetz:
 <sup>1</sup> Von den Einkünften werden abgezogen:
 
 - a. \* die privaten Schuldzinsen im Umfang der nach Art. 22, 22a und 23 dieses Gesetzes steuerbaren Vermögenserträge und weiterer 50 000 Franken. Nicht abzugsfähig sind Schuldzinsen für Darlehen, die eine Kapitalgesellschaft einer an ihrem Kapital massgeblich beteiligten oder ihr sonstwie nahestehenden natürlichen Person zu Bedingungen gewährt, die erheblich von den im Geschäftsverkehr unter Dritten üblichen Bedingungen abweichen;
-- b. \* dauernde Lasten sowie 40 Prozent der bezahlten Leibrenten;
+- b. \* die dauernden Lasten sowie der Ertragsanteil nach Art. 24 Abs. 3 dieses Gesetzes der Leistungen aus Leibrenten- und aus Verpfründungsverträgen;
 - c. \* Unterhaltsbeiträge an den geschiedenen, gerichtlich oder tatsächlich getrennt lebenden Ehegatten sowie die Unterhaltsbeiträge an einen Elternteil für die unter dessen elterlicher Sorge stehenden Kinder, nicht jedoch Leistungen in Erfüllung anderer familienrechtlicher Unterhalts- oder Unterstützungspflichten;
 - d. \* gemäss Gesetz, Statut oder Reglement geleistete Einlagen, Prämien und Beiträge an die Alters-, Hinterlassenen- und Invalidenversicherung und an Einrichtungen der beruflichen Vorsorge;
 - e. \* Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge nach Art. 82 BVG[^10];
@@ -924,7 +928,7 @@ als Gesetz:
 - a. die Kapitalgesellschaften (Aktiengesellschaften, Kommanditaktiengesellschaften und Gesellschaften mit beschränkter Haftung) und die Genossenschaften;
 - b. die Vereine, die Stiftungen, die Korporationen, Teilsamen und Alpgenossenschaften sowie die übrigen juristischen Personen.
 
-<sup>2</sup> Den übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz gemäss Art. 58 des Bundesgesetzes über die kollektiven Kapitalanlagen[^14]. Die Investmentgesellschaften mit festem Kapital gemäss Art. 110 des Bundesgesetzes über die kollektiven Kapitalanlagen werden wie Kapitalgesellschaften besteuert. \*
+<sup>2</sup> Den übrigen juristischen Personen gleichgestellt sind die kollektiven Kapitalanlagen mit direktem Grundbesitz gemäss Art. 58 oder Art. 118a des Bundesgesetzes über die kollektiven Kapitalanlagen[^14]. Die Investmentgesellschaften mit festem Kapital gemäss Art. 110 des Bundesgesetzes über die kollektiven Kapitalanlagen werden wie Kapitalgesellschaften besteuert. \*
 
 <sup>3</sup> Ausländische juristische Personen sowie nach Art. 13 dieses Gesetzes steuerpflichtige ausländische Handelsgesellschaften und andere ausländische Personengesamtheiten ohne juristische Persönlichkeit werden jenen inländischen juristischen Personen gleichgestellt, denen sie rechtlich oder tatsächlich am ähnlichsten sind.
 
@@ -1339,6 +1343,8 @@ als Gesetz:
 - a. juristische Personen für Grundstücke, auf denen zur Hauptsache der Betrieb des eigenen Unternehmens geführt wird;
 - b. juristische Personen für Grundstücke, mit denen sie Aufgaben im sozialen Wohnungsbau erfüllen.
 
+<sup>4</sup> Wird von einer juristischen Person ein Grundstück gehalten, in dem zur Hauptsache der Betrieb einer anderen juristischen Person geführt wird, so ist diese juristische Person von der Minimalsteuer ausgenommen, sofern beide juristischen Personen unter einheitlicher Leitung stehen. \*
+
 ### 3.3.3. Steueranteile \*
 
 ###### Art. 101a \*
@@ -1481,7 +1487,9 @@ als Gesetz:
 
 <sup>2</sup> Die Scheidung sowie die tatsächliche oder rechtliche Trennung von einem Ehepartner mit Schweizer Bürgerrecht oder Niederlassungsbewilligung lösen für eine ausländische Arbeitnehmerin oder einen ausländischen Arbeitnehmer ohne Niederlassungsbewilligung ab Beginn des folgenden Monats wieder die Besteuerung an der Quelle aus.
 
-<sup>3</sup> Wenn ein Einkommen im Laufe derselben Steuerperiode zunächst der Quellensteuer und dann der ordentlichen Besteuerung oder umgekehrt unterliegt, hat der Übergang von der einen zur anderen Besteuerungsart bezüglich dieses Einkommens dieselben Folgen, wie wenn ein Steuerpflichtiger seinen Wohnsitz ins Ausland verlegt oder in der Schweiz einen Wohnsitz begründet.
+<sup>3</sup> Unterliegt ein Einkommen innerhalb einer Steuerperiode zunächst der ordentlichen Besteuerung und dann der Quellensteuer, so wird die steuerpflichtige Person für das gesamte Jahr und bis zum Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt. \*
+
+<sup>4</sup> Allfällige Vorauszahlungen vor dem Übergang zur Quellenbesteuerung sowie an der Quelle abgezogene Steuern sind anzurechnen. \*
 
 ###### Art. 118 \* …
 
@@ -2049,6 +2057,8 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>1</sup> Die Steuerverwaltung erteilt den Verwaltungs- und Gerichtsbehörden sowie deren Durchführungsorganen auf Ersuchen hin alle erforderlichen Auskünfte, soweit hierfür ein vorrangiges öffentliches Interesse besteht und soweit diese Behörden die Auskünfte zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
 
+<sup>2</sup> Die Steuerverwaltung erstattet dem Handelsregister Meldung, falls innert drei Monaten nach Ablauf der entsprechenden Fristen von der juristischen Person gemäss Art. 191 Abs. 2 Bst. a dieses Gesetzes keine unterzeichnete Jahresrechnung eingereicht wurde. \*
+
 ###### Art. 179b \* Datenbearbeitung
 
 <sup>1</sup> Die Steuerverwaltung betreibt zur Erfüllung ihrer Aufgaben ein Informationssystem. Sie ist befugt, darin besonders schützenswerte Personendaten über administrative und strafrechtliche Sanktionen, die steuerrechtlich wesentlich sind, zu speichern.
@@ -2123,13 +2133,9 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>2</sup> Eine von einer Behörde oder Amtsstelle angesetzte Frist kann erstreckt werden, wenn zureichende Gründe vorliegen und das Erstreckungsgesuch innert der Frist gestellt worden ist.
 
-<sup>3</sup> Gesetzliche oder behördlich bestimmte Fristen stehen still:
+<sup>3</sup> … \*
 
-- a. vom 7. Tag vor Ostern bis und mit dem 7. Tag nach Ostern,
-- b. vom 15. Juli bis und mit dem 15. August,
-- c. \* vom 18. Dezember bis und mit dem 2. Januar.
-
-<sup>4</sup> Für die Berechnung von Fristen sowie die Wiederherstellung von Fristen gelten die Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren[^22] sinngemäss. \*
+<sup>4</sup> Für die Berechnung von Fristen sowie die Wiederherstellung von Fristen gelten die Bestimmungen der Verordnung über das Verwaltungsgerichtsverfahren[^22] sinngemäss. Die Bestimmungen über den Fristenstillstand finden keine Anwendung. \*
 
 <sup>5</sup> Der Regierungsrat legt bei elektronischer Zustellung von Verfügungen und anderen Mitteilungen den Beginn des Fristenlaufs in Ausführungsbestimmungen fest. \*
 
@@ -2259,7 +2265,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 - a. Arbeitgeber über ihre Leistungen an Arbeitnehmer;
 - b. Gläubiger und Schuldner über Bestand, Höhe, Verzinsung und Sicherstellung von Forderungen;
-- c. Versicherer über den Rückkaufswert von Versicherungen und über die aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen;
+- c. \* Versicherer über den Rückkaufswert von Versicherungen und über die aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen; bei Leibrentenversicherungen, die dem Versicherungsgesetz unterstehen, müssen sie zusätzlich einen Ausweis nach Art. 127 Abs. 1 Bst. c des Bundesgesetzes über die direkte Bundessteuer erstellen;
 - d. Treuhänder, Vermögensverwalter, Pfandgläubiger, Beauftragte und andere Personen, die Vermögen der Steuerpflichtigen in Besitz oder in Verwaltung haben oder hatten, über dieses Vermögen und seine Erträge;
 - e. Personen, die mit den Steuerpflichtigen Geschäfte tätigen oder getätigt haben, über die beiderseitigen Ansprüche und Leistungen.
 
@@ -2401,7 +2407,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>1</sup> Die Steuerverwaltung kann von einer steuerpflichtigen Person mit Wohnsitz oder Sitz im Ausland verlangen, dass sie eine Vertretung in der Schweiz bezeichnet.
 
-<sup>2</sup> Personen, die nach Artikel 120a dieses Gesetzes eine nachträgliche ordentliche Veranlagung beantragen, müssen die erforderlichen Unterlagen einreichen und eine Zustelladresse in der Schweiz bezeichnen. Wird keine Zustelladresse bezeichnet oder verliert die Zustelladresse während des Veranlagungsverfahrens ihre Gültigkeit, so gewährt die zuständige Behörde der steuerpflichtigen Person eine angemessene Frist für die Bezeichnung einer gültigen Zustelladresse. Läuft diese Frist unbenutzt ab, so tritt die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern auf dem Erwerbseinkommen. Art. 54 Abs. 3 der Vollziehungsverordnung zum Steuergesetz gilt sinngemäss.
+<sup>2</sup> Personen, die nach Art. 120a dieses Gesetzes eine nachträgliche ordentliche Veranlagung beantragen, müssen die erforderlichen Unterlagen einreichen und eine Zustelladresse in der Schweiz bezeichnen. Wird keine Zustelladresse bezeichnet oder verliert die Zustelladresse während des Veranlagungsverfahrens ihre Gültigkeit, so gewährt die zuständige Behörde der steuerpflichtigen Person eine angemessene Frist für die Bezeichnung einer gültigen Zustelladresse. Läuft diese Frist unbenutzt ab, so tritt die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuern auf dem Erwerbseinkommen. Art. 54 Abs. 2 der Vollziehungsverordnung zum Steuergesetz gilt sinngemäss. \*
 
 ### 7.4.2. Pflichten der Steuerpflichtigen
 
@@ -3457,7 +3463,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 320 \* Evaluation
 
-<sup>1</sup> Der Regierungsrat beobachtet und analysiert die Entwicklung der Steuererträge des Kantons und der Gemeinden und erstattet darüber dem Kantonsrat und den Gemeinden mindestens alle zwei Jahre Bericht und Antrag für allfällige Massnahmen. \*
+<sup>1</sup> Der Regierungsrat beobachtet und analysiert die Entwicklung der Steuererträge des Kantons und der Gemeinden und erstattet darüber dem Kantonsrat und den Gemeinden mindestens alle vier Jahre Bericht und Antrag für allfällige Massnahmen. \*
 
 ## 10.7. Übergangs- und Schlussbestimmungen zum Nachtrag vom 28. Oktober 2010 \*
 
@@ -3539,7 +3545,8 @@ geändert durch
 - Nachtrag vom 28. Juni 2019 (Abstimmungserläuterungen zur kantonalen Volksabstimmung vom 22. September 2019, OGS 2019, 43), Botschaft und Vorlage des Regierungsrat vom 9. April 2019, Kantonsratsprotokolle vom 23. Mai und 28. Juni 2019 (22.19.01), Abstimmungsergebnis der Volksabstimmung vom 22. September 2019 (OGS 2019, 44 und 47), in Kraft seit 1. Januar 2020 (OGS 2019, 43 und 47),
 - Nachtrag vom 3. Dezember 2020 (OGS 2020, 51), Botschaft und Vorlage des Regierungsrats vom 3. Juli 2020, Kantonsratssitzungen vom 22. Oktober und 3. Dezember 2020 (22.20.06), in Kraft seit 1. Januar 2021 (OGS 2021, 6),
 - Nachtrag vom 26. Oktober 2023 (OGS 2023, 29), Botschaft und Vorlage des Regierungsrats vom 2. Mai 2023, Kantonsratssitzungen vom 14. September und 26. Oktober 2023 (22.23.03), in Kraft seit 1. Januar 2024 (OGS 2023, 35),
-- Nachtrag zum Gesetz über die amtliche Schätzung der Grundstücke und das Grundpfandrecht (Schätzungs- und Grundpfandgesetz) vom 23. Mai 2024 (OGS 2024 36), Botschaft und Vorlage des Regierungsrats vom 28. Januar 2024, Kantonsratssitzungen vom 14. März und 23. Mai 2024 (22.24.01), angenommen an der Volksabstimmung vom 24. November 2024 (ABl 2024, 1697), in Kraft seit 1. Januar 2025 (OGS 2024, 37)
+- Nachtrag zum Gesetz über die amtliche Schätzung der Grundstücke und das Grundpfandrecht (Schätzungs- und Grundpfandgesetz) vom 23. Mai 2024 (OGS 2024 36), Botschaft und Vorlage des Regierungsrats vom 28. Januar 2024, Kantonsratssitzungen vom 14. März und 23. Mai 2024 (22.24.01), angenommen an der Volksabstimmung vom 24. November 2024 (ABl 2024, 1697), in Kraft seit 1. Januar 2025 (OGS 2024, 37),
+- Nachtrag vom 23. Oktober 2025 (OGS 2025, 19), Botschaft und Vorlage des Regierungsrats vom 16. Juni 2025, Kantonsratssitzungen vom 11. September und 23. Oktober 2025 (22.25.06), in Kraft seit 1. Januar 2026 (OGS 2025, 24)
 
 OGS 1995, 41
 
@@ -4401,6 +4408,21 @@ OGS 1995, 41
 | 26.10.2023 | 01.01.2024 | Art. 195 Abs. 1, f. | eingefügt | OGS 2023, 29 |
 | 23.05.2024 | 01.01.2025 | Art. 45 Abs. 3 | geändert | OGS 2024, 36 |
 | 23.05.2024 | 01.01.2025 | Art. 46 Abs. 2, b. | aufgehoben | OGS 2024, 36 |
+| 23.10.2025 | 01.01.2026 | Art. 11 | Titel geändert | OGS 2025, 19 |
+| 23.10.2025 | 01.01.2026 | Art. 11 Abs. 1a | eingefügt | OGS 2025, 19 |
+| 23.10.2025 | 01.01.2026 | Art. 23 Abs. 4 | eingefügt | OGS 2025, 19 |
+| 23.10.2025 | 01.01.2026 | Art. 24 Abs. 3 | geändert | OGS 2025, 19 |
+| 23.10.2025 | 01.01.2026 | Art. 35 Abs. 1, b. | geändert | OGS 2025, 19 |
+| 23.10.2025 | 01.01.2026 | Art. 69 Abs. 2 | geändert | OGS 2025, 19 |
+| 23.10.2025 | 01.01.2026 | Art. 101 Abs. 4 | eingefügt | OGS 2025, 19 |
+| 23.10.2025 | 01.01.2026 | Art. 117 Abs. 3 | geändert | OGS 2025, 19 |
+| 23.10.2025 | 01.01.2026 | Art. 117 Abs. 4 | eingefügt | OGS 2025, 19 |
+| 23.10.2025 | 01.01.2026 | Art. 179a Abs. 2 | eingefügt | OGS 2025, 19 |
+| 23.10.2025 | 01.01.2026 | Art. 186 Abs. 3 | aufgehoben | OGS 2025, 19 |
+| 23.10.2025 | 01.01.2026 | Art. 186 Abs. 4 | geändert | OGS 2025, 19 |
+| 23.10.2025 | 01.01.2026 | Art. 193 Abs. 2, c. | geändert | OGS 2025, 19 |
+| 23.10.2025 | 01.01.2026 | Art. 209a Abs. 2 | geändert | OGS 2025, 19 |
+| 23.10.2025 | 01.01.2026 | Art. 320 Abs. 1 | geändert | OGS 2025, 19 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -4428,6 +4450,8 @@ OGS 1995, 41
 | Art. 10 | 25.06.1999 | 01.01.2001 | totalrevidiert | OGS 1999, 87 |
 | Art. 10 | 21.09.2000 | 01.01.2001 | totalrevidiert | OGS 2000, 59 |
 | Art. 11 | 21.09.2000 | 01.01.2001 | Titel geändert | OGS 2000, 59 |
+| Art. 11 | 23.10.2025 | 01.01.2026 | Titel geändert | OGS 2025, 19 |
+| Art. 11 Abs. 1a | 23.10.2025 | 01.01.2026 | eingefügt | OGS 2025, 19 |
 | Art. 11 Abs. 2 | 21.09.2000 | 01.01.2001 | geändert | OGS 2000, 59 |
 | Art. 11 Abs. 2 | 03.05.2012 | 01.01.2013 | geändert | OGS 2012, 29 |
 | Art. 11 Abs. 3 | 21.09.2000 | 01.01.2001 | geändert | OGS 2000, 59 |
@@ -4490,7 +4514,9 @@ OGS 1995, 41
 | Art. 23 Abs. 2 | 21.09.2000 | 01.01.2001 | aufgehoben | OGS 2000, 59 |
 | Art. 23 Abs. 2 | 14.10.2005 | 01.01.2006 | eingefügt | OGS 2005, 92 |
 | Art. 23 Abs. 3 | 16.04.2014 | 01.01.2017 | eingefügt | OGS 2014, 50 |
+| Art. 23 Abs. 4 | 23.10.2025 | 01.01.2026 | eingefügt | OGS 2025, 19 |
 | Art. 24 | 21.09.2000 | 01.01.2001 | totalrevidiert | OGS 2000, 59 |
+| Art. 24 Abs. 3 | 23.10.2025 | 01.01.2026 | geändert | OGS 2025, 19 |
 | Art. 25 Abs. 1, e. | 21.09.2000 | 01.01.2001 | geändert | OGS 2000, 59 |
 | Art. 25 Abs. 1, e. | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
 | Art. 25 Abs. 1, e. | 28.06.2019 | 01.01.2020 | aufgehoben | OGS 2019, 43 |
@@ -4546,6 +4572,7 @@ OGS 1995, 41
 | Art. 35 Abs. 1, a. | 21.09.2000 | 01.01.2001 | geändert | OGS 2000, 59 |
 | Art. 35 Abs. 1, a. | 04.12.2008 | 01.01.2009 | geändert | OGS 2008, 104 |
 | Art. 35 Abs. 1, b. | 21.09.2000 | 01.01.2001 | geändert | OGS 2000, 59 |
+| Art. 35 Abs. 1, b. | 23.10.2025 | 01.01.2026 | geändert | OGS 2025, 19 |
 | Art. 35 Abs. 1, c. | 21.09.2000 | 01.01.2001 | geändert | OGS 2000, 59 |
 | Art. 35 Abs. 1, d. | 04.12.2008 | 01.01.2009 | geändert | OGS 2008, 104 |
 | Art. 35 Abs. 1, d. | 28.10.2010 | 01.01.2011 | geändert | OGS 2010, 64 |
@@ -4661,6 +4688,7 @@ OGS 1995, 41
 | Art. 67 | 25.06.1999 | 01.01.2001 | totalrevidiert | OGS 1999, 87 |
 | Art. 68 | 25.06.1999 | 01.01.2001 | aufgehoben | OGS 1999, 87 |
 | Art. 69 Abs. 2 | 04.12.2008 | 01.01.2009 | geändert | OGS 2008, 104 |
+| Art. 69 Abs. 2 | 23.10.2025 | 01.01.2026 | geändert | OGS 2025, 19 |
 | Art. 71 Abs. 1, c. | 05.12.2018 | 01.01.2019 | geändert | OGS 2018, 42 |
 | Art. 71 Abs. 1, d. | 05.12.2018 | 01.01.2019 | eingefügt | OGS 2018, 42 |
 | Art. 71 Abs. 2, b. | 05.12.2018 | 01.01.2019 | geändert | OGS 2018, 42 |
@@ -4766,6 +4794,7 @@ OGS 1995, 41
 | Art. 101 Abs. 1 | 03.12.2020 | 01.01.2021 | geändert | OGS 2020, 51 |
 | Art. 101 Abs. 2 | 03.12.2020 | 01.01.2021 | geändert | OGS 2020, 51 |
 | Art. 101 Abs. 3 | 03.12.2020 | 01.01.2021 | geändert | OGS 2020, 51 |
+| Art. 101 Abs. 4 | 23.10.2025 | 01.01.2026 | eingefügt | OGS 2025, 19 |
 | Titel 3.3.3. | 14.10.2005 | 01.01.2006 | eingefügt | OGS 2005, 92 |
 | Art. 101a | 14.10.2005 | 01.01.2006 | eingefügt | OGS 2005, 92 |
 | Art. 101a Abs. 1 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 43 |
@@ -4831,6 +4860,8 @@ OGS 1995, 41
 | Art. 116a | 03.12.2020 | 01.01.2021 | eingefügt | OGS 2020, 51 |
 | Art. 117 | 25.06.1999 | 01.01.2001 | totalrevidiert | OGS 1999, 87 |
 | Art. 117 | 14.10.2005 | 01.01.2006 | totalrevidiert | OGS 2005, 92 |
+| Art. 117 Abs. 3 | 23.10.2025 | 01.01.2026 | geändert | OGS 2025, 19 |
+| Art. 117 Abs. 4 | 23.10.2025 | 01.01.2026 | eingefügt | OGS 2025, 19 |
 | Art. 118 | 14.10.2005 | 01.01.2006 | aufgehoben | OGS 2005, 92 |
 | Titel 4.2. | 03.12.2020 | 01.01.2021 | geändert | OGS 2020, 51 |
 | Titel 4.2.1. | 03.12.2020 | 01.01.2021 | aufgehoben | OGS 2020, 51 |
@@ -5028,6 +5059,7 @@ OGS 1995, 41
 | Art. 179 Abs. 4 | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
 | Art. 179 Abs. 5 | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
 | Art. 179a | 01.07.2011 | 01.01.2012 | eingefügt | OGS 2011, 86 |
+| Art. 179a Abs. 2 | 23.10.2025 | 01.01.2026 | eingefügt | OGS 2025, 19 |
 | Art. 179b | 01.07.2011 | 01.01.2012 | eingefügt | OGS 2011, 86 |
 | Art. 179b Abs. 5 | 03.12.2020 | 01.01.2021 | eingefügt | OGS 2020, 51 |
 | Art. 180 Abs. 1 | 28.10.2010 | 01.01.2011 | geändert | OGS 2010, 64 |
@@ -5039,8 +5071,10 @@ OGS 1995, 41
 | Art. 185 | 03.12.2020 | 01.01.2021 | aufgehoben | OGS 2020, 51 |
 | Art. 186 | 08.06.1997 | 01.07.1997 | totalrevidiert | OGS 1997, 83 |
 | Art. 186 | 14.10.2005 | 01.01.2006 | totalrevidiert | OGS 2005, 92 |
+| Art. 186 Abs. 3 | 23.10.2025 | 01.01.2026 | aufgehoben | OGS 2025, 19 |
 | Art. 186 Abs. 3, c. | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
 | Art. 186 Abs. 4 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
+| Art. 186 Abs. 4 | 23.10.2025 | 01.01.2026 | geändert | OGS 2025, 19 |
 | Art. 186 Abs. 5 | 26.10.2023 | 01.01.2024 | eingefügt | OGS 2023, 29 |
 | Art. 189a | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
 | Art. 190 | 27.10.2017 | 01.01.2018 | Titel geändert | OGS 2017, 50 |
@@ -5066,6 +5100,7 @@ OGS 1995, 41
 | Art. 191 Abs. 3 | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
 | Art. 191 Abs. 4 | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
 | Art. 192a | 03.12.2020 | 01.01.2021 | eingefügt | OGS 2020, 51 |
+| Art. 193 Abs. 2, c. | 23.10.2025 | 01.01.2026 | geändert | OGS 2025, 19 |
 | Art. 195 Abs. 1, d. | 04.12.2008 | 01.01.2009 | eingefügt | OGS 2008, 104 |
 | Art. 195 Abs. 1, d. | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
 | Art. 195 Abs. 1, e. | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
@@ -5094,6 +5129,7 @@ OGS 1995, 41
 | Art. 209 Abs. 2 | 25.06.1999 | 01.01.2001 | geändert | OGS 1999, 87 |
 | Art. 209 Abs. 5 | 03.12.2020 | 01.01.2021 | geändert | OGS 2020, 51 |
 | Art. 209a | 03.12.2020 | 01.01.2021 | eingefügt | OGS 2020, 51 |
+| Art. 209a Abs. 2 | 23.10.2025 | 01.01.2026 | geändert | OGS 2025, 19 |
 | Art. 212 Abs. 2 | 03.12.2020 | 01.01.2021 | eingefügt | OGS 2020, 51 |
 | Art. 212 Abs. 3 | 03.12.2020 | 01.01.2021 | eingefügt | OGS 2020, 51 |
 | Art. 213 Abs. 2 | 03.12.2020 | 01.01.2021 | geändert | OGS 2020, 51 |
@@ -5249,6 +5285,7 @@ OGS 1995, 41
 | Art. 319 | 27.05.2015 | 01.01.2016 | Titel geändert | OGS 2015, 30 |
 | Art. 320 | 14.10.2005 | 01.01.2006 | eingefügt | OGS 2005, 92 |
 | Art. 320 Abs. 1 | 27.05.2015 | 01.01.2016 | geändert | OGS 2015, 30 |
+| Art. 320 Abs. 1 | 23.10.2025 | 01.01.2026 | geändert | OGS 2025, 19 |
 | Titel 10.7. | 28.10.2010 | 01.01.2011 | eingefügt | OGS 2010, 64 |
 | Art. 321 | 28.10.2010 | 01.01.2011 | eingefügt | OGS 2010, 64 |
 | Titel 10.8. | 27.05.2015 | 01.01.2016 | eingefügt | OGS 2015, 30 |
