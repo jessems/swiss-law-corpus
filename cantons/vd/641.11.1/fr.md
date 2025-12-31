@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "641.11.1"
 title: "RÈGLEMENT sur l'imposition à la source"
 lang: "fr"
-version: "2021-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2021870/html"
+version: "2026-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/641.11.1?id=d783fd0b-d4ec-460f-9fb7-394b14fbe2aa"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18798"
 format: "portal-html"
 ---
@@ -141,6 +141,20 @@ arrête
 
 <sup>4</sup> L'employeur doit remettre à la commune de son siège ou de son établissement stable ainsi qu'à l'Administration cantonale des impôts, une liste de ses employés frontaliers au sens de l'Accord précité. Cette liste doit être fournie dans les formes et selon les modalités fixées par l'Administration cantonale des impôts.
 
+###### Art. 15a Attestation en cas de résiliation en cours d'année des rapports de travail d'un travailleur domicilié en France[^2]
+
+<sup>1</sup> En cas de résiliation en cours d'année des rapports de travail avec un travailleur domicilié en France qui, sans être domicilié ni en séjour en Suisse au regard du droit fiscal, exerce une activité lucrative dépendante dans le canton, notamment pour de courtes périodes, durant la semaine ou comme frontalier (art. 138 LI), l'employeur délivre au dit travailleur, à sa demande, une attestation conformément à l'article 177, alinéa 3 LI.
+
+<sup>2</sup> L'employeur concerné fournit cette attestation dans la forme et selon les modalités fixées par l'article 5a de l'Ordonnance du 11avril 2018 du DFF sur l'imposition à la source dans le cadre de l'impôt fédéral direct (OIS) au moment de la fin des rapports de travail.
+
+###### Art. 15b Attestation sur les données salariales relatives aux travailleurs domiciliés dans un pays avec lequel existe un échange automatique de renseignements[^3]
+
+<sup>1</sup> Lorsqu'un accord fiscal international prévoit l'échange automatique de renseignements sur les données salariales relatives à un travailleur qui, sans être domicilié ni en séjour en Suisse au regard du droit fiscal, exerce une activité lucrative dépendante dans le canton, notamment pour de courtes périodes, durant la semaine ou comme frontalier (art. 138 LI), l'employeur a l'obligation de remettre à l'Administration cantonale des impôts une attestation dans les formes et selon les modalités fixées par celle-ci.
+
+<sup>2</sup> L'attestation mentionnée à l'alinéa 1 peut être transmise à l'autorité fiscale par voie électronique.
+
+<sup>3</sup> L'employeur adresse un double de cette attestation au travailleur concerné.
+
 # Chapitre IV Dispositions communes
 
 ###### Art. 16 Nouveau calcul de l'impôt à la source
@@ -179,7 +193,7 @@ arrête
 
 <sup>1</sup> L'intérêt de retard est dû dès la fin du délai de paiement fixé par l'Administration cantonale des impôts, au taux fixé par le Conseil d'Etat.
 
-###### Art. 20 Obligation d'établir un relevé[^2]
+###### Art. 20 Obligation d'établir un relevé[^4]
 
 <sup>1</sup> Dans les formes et selon les modalités fixées par l'Administration cantonale des impôts, le débiteur de la prestation imposable a l'obligation de délivrer au contribuable un relevé ou une attestation concernant le prélèvement opéré.
 
@@ -187,7 +201,7 @@ arrête
 
 <sup>3</sup> Les documents mentionnés à l'alinéa 2 peuvent être transmis à l'autorité fiscale par voie électronique.
 
-###### Art. 21 Commission de perception[^3]
+###### Art. 21 Commission de perception[^5]
 
 <sup>1</sup> Une commission de perception de 2% du montant total des retenues effectuées est accordée au débiteur de la prestation imposable pour autant que les décomptes soient effectués par voie électronique et que l'impôt retenu soit versé à l'Administration cantonale des impôts dans les délais fixés. La commission est de 1% si les décomptes sont effectués dans les temps au moyen du formulaire officiel sous format papier.
 
@@ -282,5 +296,7 @@ arrête
 <sup>1</sup> Le Département des finances et des relations extérieures est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2021.
 
 [^1]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-[^2]: Historique: Modif. 2 du 28.10.2026 (Modification Al. 3; entrée en vigueur au 01.01.2027; Introduction Al. 4; entrée en vigueur au 01.01.2027)
-[^3]: Historique: Modif. 2 du 28.10.2026 (Introduction Art. 20, Al. 4; entrée en vigueur au 01.01.2027; Modification Al. 1; entrée en vigueur au 01.01.2027; Abrogation Al. 2; entrée en vigueur au 01.01.2027; Modification Al. 3; entrée en vigueur au 01.01.2027)
+[^2]: Historique: Modif. 1 du 17.12.2025 (Introduction tArt; entrée en vigueur au 01.01.2026; Introduction Al. 1-2; entrée en vigueur au 01.01.2026; Introduction Art. 15a; entrée en vigueur au 01.01.2026)
+[^3]: Historique: Modif. 1 du 17.12.2025 (Introduction tArt; entrée en vigueur au 01.01.2026; Introduction Al. 1-3; entrée en vigueur au 01.01.2026; Introduction Art. 15b; entrée en vigueur au 01.01.2026)
+[^4]: Historique: Modif. 2 du 28.10.2026 (Modification Al. 3; entrée en vigueur au 01.01.2027; Introduction Al. 4; entrée en vigueur au 01.01.2027)
+[^5]: Historique: Modif. 2 du 28.10.2026 (Introduction Art. 20, Al. 4; entrée en vigueur au 01.01.2027; Modification Al. 1; entrée en vigueur au 01.01.2027; Abrogation Al. 2; entrée en vigueur au 01.01.2027; Modification Al. 3; entrée en vigueur au 01.01.2027)
