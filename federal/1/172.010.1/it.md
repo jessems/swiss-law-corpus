@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20250701/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20250701-it-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20260101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Governo e dell’Amministrazione
 
 (OLOGA)
 
-del 25 novembre 1998 (Stato 1° luglio 2025)
+del 25 novembre 1998 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -1189,7 +1189,7 @@ Allegato 2
 
 | Dipartimento competente | Commissione extraparlamentare |
 |---|---|
-| DFI | Commissione d’esame del settore veterinario pubblico Commissione delle professioni mediche Commissione delle professioni psicologiche Commissione federale per gli esami genetici sull’essere umano Commissione federale dei monumenti storici Commissione federale della radioprotezione Commissione federale per gli esperimenti sugli animali Commissione nazionale d’etica in materia di medicina umana Commissione tecnica per i radiofarmaci Commissione federale per la qualità |
+| DFI | Commissione d’esame del settore veterinario pubblico Commissione delle professioni mediche Commissione delle professioni psicologiche Commissione federale per gli esami genetici sull’essere umano Commissione federale dei monumenti storici Commissione federale della radioprotezione Commissione federale per gli esperimenti sugli animali Commissione nazionale d’etica in materia di medicina umana Commissione tecnica per i radiofarmaci Commissione federale per la qualità Commissione federale per il monitoraggio dei costi e della qualità nell’assicurazione obbligatoria delle cure medico-sanitarie |
 | DFGP | Commissione peritale federale incaricata di valutare l’idoneità alla terapia dei criminali internati a vita |
 | DFF | Commissione degli esami federali dei saggiatori giurati Commissione federale dei prodotti da costruzione |
 | DEFR | Commissione di sorveglianza per il fondo di compensazione dell’assicurazione contro la disoccupazione Consiglio per l’assetto del territorio Consiglio svizzero della scienza (CSS) |
