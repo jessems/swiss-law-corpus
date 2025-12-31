@@ -3,2229 +3,687 @@ jurisdiction: "SH"
 number: "813.501"
 title: "Verordnung zum Altersbetreuungs- und Pflegegesetz"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/255466/de"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/813.501/versions/2047/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14256"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Schaffhausen
-
 813.501
 
-Verordnung zum Altersbetreuungs- und
-Pflegegesetz
+Verordnung zum Altersbetreuungs- und Pflegegesetz
+
 (AbPV)
-Vom 10. Februar 2009 (Stand 1. August 2025)
+
+Vom 10.02.2009 (Stand 01.01.2026)
+
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 18 des Altersbetreuungs- und Pflegegesetzes vom 2. Juli
-20071) (Gesetz) und auf das Bundesgesetz über die Krankenversicherung
-vom 18. März 1994 (KVG)2),
+
+gestützt auf Art. 18 des Altersbetreuungs- und Pflegegesetzes vom 2. Juli 2007[^1] (Gesetz) und auf das Bundesgesetz über die Krankenversicherung vom 18. März 1994 (KVG)[^2],
+
 verordnet:
 
-1 Zuständigkeit und Aufgaben
-§ 1
-1
+# 1 Zuständigkeit und Aufgaben
 
-Der Regierungsrat nimmt folgende Aufgaben wahr:
+###### § 1 Aufgaben des Regierungsrates
 
-a)
-b)
-c)
+<sup>1</sup> Der Regierungsrat nimmt folgende Aufgaben wahr:
 
-§ 2
-1
+- a) Bezeichnung der im Sinne von Art. 39 Abs. 3 KVG zugelassenen Heime (Art. 2 Abs. 2 des Gesetzes)
+- b) Abschluss von Leistungsverträgen mit Leistungserbringern, Beratungsstellen und speziellen Diensten im Sinne von Art. 2 Abs. 3 und 4 des Gesetzes
+- c) Beschlussfassung über die Anrechenbarkeit von Gemeindebeiträgen an Trägerschaften betreuter Alterswohnungen im Sinne von Art. 12 Abs. 2 lit. c des Gesetzes
 
-Aufgaben des Regierungsrates
-Bezeichnung der im Sinne von Art. 39 Abs. 3 KVG zugelassenen Heime (Art. 2 Abs. 2 des Gesetzes)
-Abschluss von Leistungsverträgen mit Leistungserbringern, Beratungsstellen und speziellen Diensten im Sinne von Art. 2 Abs. 3 und 4
-des Gesetzes
-Beschlussfassung über die Anrechenbarkeit von Gemeindebeiträgen
-an Trägerschaften betreuter Alterswohnungen im Sinne von Art. 12
-Abs. 2 lit. c des Gesetzes
-Aufgaben des Departements des Innern
+###### § 2 Aufgaben des Departements des Innern
 
-Das Departement des Innern nimmt folgende Aufgaben wahr:
+<sup>1</sup> Das Departement des Innern nimmt folgende Aufgaben wahr:
 
-a)–b) * …
-c)
-Genehmigung von Leistungsaufträgen und Verträgen der Gemeinden
-mit Heimen und Diensten im Sinne von Art. 6 des Gesetzes
+- a)–b) \* …
+- c) Genehmigung von Leistungsaufträgen und Verträgen der Gemeinden mit Heimen und Diensten im Sinne von Art. 6 des Gesetzes
 
-1)
-2)
+###### § 3 Aufgaben des Gesundheitsamtes
 
-SHR 813.500.
-SR 832.10.
+<sup>1</sup> Das Gesundheitsamt nimmt die folgenden Aufgaben wahr:
 
-1
-* Änderungstabellen am Schluss des Erlasses
+- a) Vorbereitung aller Geschäfte im Zusammenhang mit dem Vollzug dieses Gesetzes zuhanden des Departementes des Innern
+- b) Kontaktstelle für die Gemeinden und die Leistungserbringer für alle mit dem Vollzug des Gesetzes zusammenhängenden Fragen
+- c) Erteilung von Kostengutsprachen für die Langzeitpflege von Personen im Sinne von Art. 2 Abs. 3 lit. c des Gesetzes in anderen Institutionen, wenn eine Betreuung in den kantonalen Spitälern nicht möglich oder nicht sinnvoll ist
+- d) Bereitstellung einer Internet-Plattform, welche einen koordinierten öffentlichen Zugang sichert zu den relevanten verfügbaren Informationsangeboten aller in den Vollzug des Gesetzes involvierten Leistungserbringer der Altersbetreuung und Pflege
+- e) Führung des Sekretariats der Alterskommission
+- f) \* Oberaufsicht über die Heime und Organisationen der Hilfe und Pflege zu Hause (Art. 2 Abs. 1 des Gesetzes) sowie Aufsicht über die privat geführten Institutionen (Art. 2 Abs. 1bis des Gesetzes)
+- g) \* Erteilung von Betriebsbewilligungen für Heime und für Organisationen der Hilfe und Pflege zu Hause (Art. 4 des Gesetzes)
 
-813.501
-§ 3
-1
+###### § 4 Aufgaben der Gemeinden
 
-Kanton Schaffhausen
-Aufgaben des Gesundheitsamtes
+<sup>1</sup> Die Gemeinden bezeichnen die zuständigen Organe bzw. Personen zur Wahrnehmung folgender Aufgaben:
 
-Das Gesundheitsamt nimmt die folgenden Aufgaben wahr:
+- a) Vorbereitung und Koordination der Versorgungsplanung sowie der Leistungsaufträge und Verträge gemäss Art. 3, 5 und 6 des Gesetzes
+- b) Wahrnehmung der Aufsicht über die kommunalen Heime und über die weiteren Leistungserbringer, denen sie einen Leistungsauftrag im Sinne von Art. 6 des Gesetzes erteilt haben
+- c) Anlaufstelle für Fragen betreffend Heimeintritte im Sinne von §§ 13–15 dieser Verordnung
 
-a)
-b)
-c)
+# 2 Betriebsbewilligung für Alters- und Pflegeheime
 
-d)
+###### § 5 Bewilligungspflicht
 
-e)
-f) *
-g) *
+<sup>1</sup> Der Bewilligungspflicht gemäss Art. 4 Abs. 1 des Gesetzes unterliegen Heime, die sich mehrheitlich der Betreuung von betagten Personen widmen, sowie Heime für Personen mit psychischen Behinderungen, die als Leistungserbringer im Sinne von Art. 39 Abs. 3 KVG anerkannt sind und nicht als Heime gemäss Sozialhilfegesetz[^3] gelten.
 
-§ 4
+<sup>2</sup> Die Bewilligung wird erteilt, wenn die nachfolgenden räumlichen, personellen und betrieblichen Voraussetzungen erfüllt sind.
 
-Vorbereitung aller Geschäfte im Zusammenhang mit dem Vollzug
-dieses Gesetzes zuhanden des Departementes des Innern
-Kontaktstelle für die Gemeinden und die Leistungserbringer für alle
-mit dem Vollzug des Gesetzes zusammenhängenden Fragen
-Erteilung von Kostengutsprachen für die Langzeitpflege von Personen im Sinne von Art. 2 Abs. 3 lit. c des Gesetzes in anderen Institutionen, wenn eine Betreuung in den kantonalen Spitälern nicht möglich oder nicht sinnvoll ist
-Bereitstellung einer Internet-Plattform, welche einen koordinierten öffentlichen Zugang sichert zu den relevanten verfügbaren Informationsangeboten aller in den Vollzug des Gesetzes involvierten Leistungserbringer der Altersbetreuung und Pflege
-Führung des Sekretariats der Alterskommission
-Oberaufsicht über die Heime und Organisationen der Hilfe und Pflege
-zu Hause (Art. 2 Abs. 1 des Gesetzes) sowie Aufsicht über die privat
-geführten Institutionen (Art. 2 Abs. 1bis des Gesetzes)
-Erteilung von Betriebsbewilligungen für Heime und für Organisationen der Hilfe und Pflege zu Hause (Art. 4 des Gesetzes)
-Aufgaben der Gemeinden
+<sup>3</sup> Die Bewilligung kann befristet und mit Auflagen verbunden werden.
 
-Die Gemeinden bezeichnen die zuständigen Organe bzw. Personen zur
-Wahrnehmung folgender Aufgaben:
-1
+###### § 6 Räumliche Voraussetzungen
 
-a)
-b)
-c)
+<sup>1</sup> Die räumlichen Voraussetzungen gelten als erfüllt, wenn:
 
-2
+- a) Anzahl, Grösse und Art der Räumlichkeiten und Einrichtungen den Bedürfnissen der Bewohnerinnen und Bewohner und der Zweckbestimmung des Heimes entsprechen und
+- b) die bau-, feuer- und gesundheitspolizeilichen Vorschriften erfüllt sind
 
-Vorbereitung und Koordination der Versorgungsplanung sowie der
-Leistungsaufträge und Verträge gemäss Art. 3, 5 und 6 des Gesetzes
-Wahrnehmung der Aufsicht über die kommunalen Heime und über
-die weiteren Leistungserbringer, denen sie einen Leistungsauftrag im
-Sinne von Art. 6 des Gesetzes erteilt haben
-Anlaufstelle für Fragen betreffend Heimeintritte im Sinne von §§ 13–
-15 dieser Verordnung
+<sup>2</sup> Bei der Planung und Ausführung der Bauten sind die anerkannten Normen für hindernisfreies Bauen zu beachten, insbesondere die entsprechenden SIA-Normen.
 
-Kanton Schaffhausen
+###### § 7 Personelle Voraussetzungen
 
-813.501
+<sup>1</sup> Die personellen Voraussetzungen gelten als erfüllt, wenn:
 
-2 Betriebsbewilligung für Alters- und Pflegeheime
-§ 5
+- a) die verantwortliche Gesamtleitung durch eine persönlich und fachlich geeignete Person wahrgenommen wird
+- b) die Leitung des Pflegedienstes durch eine fachlich geeignete Person mit einer entsprechenden Berufsausübungsbewilligung gemäss MedV wahrgenommen wird
+- c) die Zahl und die Qualifikation des übrigen Personals in einem angemessenen Verhältnis zur Zahl und zum Pflegebedarf der betreuten Personen steht
+- d) eine ausreichende medizinische Versorgung und pharmazeutische Betreuung gewährleistet ist und
+- e) ein durch die Trägerschaft bestelltes Aufsichtsorgan mit mindestens drei fachlich qualifizierten und von der Betriebsleitung unabhängigen Mitgliedern bestellt ist
 
-Bewilligungspflicht
+<sup>2</sup> Bei kommunalen Heimen kann der Gemeinde- bzw. Stadtrat als Aufsichtsorgan im Sinne von Abs. 1 lit. e eingesetzt werden.
 
-Der Bewilligungspflicht gemäss Art. 4 Abs. 1 des Gesetzes unterliegen Heime, die sich mehrheitlich der Betreuung von betagten Personen widmen, sowie Heime für Personen mit psychischen Behinderungen, die als Leistungserbringer im Sinne von Art. 39 Abs. 3 KVG anerkannt sind und nicht als Heime gemäss Sozialhilfegesetz3) gelten.
-1
+###### § 8 Betriebliche Voraussetzungen
 
-Die Bewilligung wird erteilt, wenn die nachfolgenden räumlichen, personellen und betrieblichen Voraussetzungen erfüllt sind.
-2
+<sup>1</sup> Die betrieblichen Voraussetzungen gelten als erfüllt, wenn:
 
-3
+- a) die Betriebsorganisation dem Heimzweck entspricht
+- b) ein angemessener Notfalldienst sichergestellt ist
+- c) Massnahmen zur Qualitätssicherung nach einer standardisierten Methode getroffen werden
+- d) die Rechnungsführung und ‑prüfung nach anerkannten Regeln erfolgt
+- e) eine ausreichende finanzielle Grundlage vorhanden ist
+- f) eine Haftpflichtversicherung mit ausreichender Deckung nachgewiesen ist und
+- g) die Aufgaben des Aufsichtsorgans, das die Geschäftsführung überwacht und allfällige Beschwerden gegen die Heimleitung entgegennimmt, geklärt sind
 
-Die Bewilligung kann befristet und mit Auflagen verbunden werden.
+###### § 9 Ärztlicher Dienst
 
-§ 6
-1
+<sup>1</sup> Die Trägerschaft des Heimes bezeichnet eine Ärztin bzw. einen Arzt, die bzw. der insbesondere folgende Aufgaben wahrnimmt:
 
-Räumliche Voraussetzungen
+- a) Beratung der Heimleitung in medizinisch relevanten Fragen der Betriebsführung
+- b) Sicherstellung des ärztlichen Notfalldienstes
+- c) Überwachung der pharmazeutischen Versorgung und der Massnahmen zur Qualitätssicherung im Pflegebereich und
+- d) Überwachung einer korrekten Deklaration der Pflegebedürftigkeit von Heimbewohnerinnen und ‑bewohnern gegenüber den Sozialversicherungen in Absprache mit der Heimleitung und dem Pflegedienst sowie allfälligen weiteren involvierten Ärztinnen und Ärzten
 
-Die räumlichen Voraussetzungen gelten als erfüllt, wenn:
+###### § 10 Informations- und Auskunftspflicht
 
-a)
-b)
+<sup>1</sup> Die Heime melden dem Gesundheitsamt umgehend alle Veränderungen, welche die Grundlagen der Bewilligungserteilung betreffen, und erteilen auf Rückfrage hin alle weiteren für die Wahrnehmung der Aufsicht relevanten Auskünfte.
 
-Anzahl, Grösse und Art der Räumlichkeiten und Einrichtungen den
-Bedürfnissen der Bewohnerinnen und Bewohner und der Zweckbestimmung des Heimes entsprechen und
-die bau-, feuer- und gesundheitspolizeilichen Vorschriften erfüllt sind
+<sup>2</sup> Den Organen des Departements des Innern ist jederzeit Zutritt zu den Räumlichkeiten und Einsicht in alle für die Wahrnehmung der Aufsicht relevanten Unterlagen zu gewähren.
 
-Bei der Planung und Ausführung der Bauten sind die anerkannten Normen
-für hindernisfreies Bauen zu beachten, insbesondere die entsprechenden
-SIA-Normen.
-2
+# 3 Versorgungsplanung, Leistungsaufträge und Verträge
 
-§ 7
-1
+## 3.1 Heime
 
-Die personellen Voraussetzungen gelten als erfüllt, wenn:
+###### § 11 Planungs-Richtwerte
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Die Gemeinden stellen im Rahmen der Planungen und Leistungsaufträge gemäss Art. 5 und 6 des Gesetzes sicher, dass pro 100 Einwohner ab dem vollendeten 65. Altersjahr zumindest 7 Wohnplätze in Alters- und Pflegeheimen zur Verfügung stehen.
 
-3)
+<sup>2</sup> Bei Gemeinden mit einem hohen Bestand an altersgerechten Wohnungen oder bei anderweitig besonders günstigen Verhältnissen kann die Mindestkapazität gemäss Abs. 1 um bis zu 25% reduziert werden.
 
-Personelle Voraussetzungen
-die verantwortliche Gesamtleitung durch eine persönlich und fachlich
-geeignete Person wahrgenommen wird
-die Leitung des Pflegedienstes durch eine fachlich geeignete Person
-mit einer entsprechenden Berufsausübungsbewilligung gemäss
-MedV wahrgenommen wird
-die Zahl und die Qualifikation des übrigen Personals in einem angemessenen Verhältnis zur Zahl und zum Pflegebedarf der betreuten
-Personen steht
-eine ausreichende medizinische Versorgung und pharmazeutische
-Betreuung gewährleistet ist und
+###### § 12 Spezialisierte Leistungen
 
-SHR 850.200.
+<sup>1</sup> Unter Vorbehalt der Leistungen, die gemäss Art. 2 Abs. 3 des Gesetzes in die Zuständigkeit des Kantons fallen, stellen die Gemeinden in gegenseitiger Absprache geeignete Angebote insbesondere in folgenden Spezialbereichen sicher:
 
-3
+- a) Plätze für teilstationäre Betreuung (Tages- / Nachtplätze)
+- b) Plätze für die befristete stationäre Betreuung (Temporär-Plätze)
+- c) geschützte Wohnplätze für Personen mit Demenz
+- d) Plätze für palliative Pflege
 
-813.501
-e)
+<sup>2</sup> Gemeinden, welche die genannten Spezialbereiche in eigenen Heimen nicht hinlänglich abdecken, sichern sich vertraglich den Zugang zu Institutionen, welche die entsprechenden Leistungen anbieten.
 
-Kanton Schaffhausen
+###### § 13 Aufnahmepflicht
 
-ein durch die Trägerschaft bestelltes Aufsichtsorgan mit mindestens
-drei fachlich qualifizierten und von der Betriebsleitung unabhängigen
-Mitgliedern bestellt ist
+<sup>1</sup> Die Heime mit Leistungsaufträgen der Gemeinden sind verpflichtet, Betagten mit ausgewiesenem stationärem Betreuungsbedarf innert längstens 30 Tagen einen geeigneten Heimplatz anzubieten. Gemeinden, in deren Versorgung mehrere Heime einbezogen sind, regeln die Koordination.
 
-Bei kommunalen Heimen kann der Gemeinde- bzw. Stadtrat als Aufsichtsorgan im Sinne von Abs. 1 lit. e eingesetzt werden.
-2
+<sup>2</sup> Ist die Aufnahme in der genannten Frist aus Kapazitätsgründen oder aufgrund von besonderen fachlichen Anforderungen nicht möglich, so ist den Betroffenen ein anderer geeigneter Heimplatz zu vermitteln. Die Gemeinden regeln das Verfahren.
 
-§ 8
-1
+###### § 14 \* Eintritte in Heime ohne Leistungsauftrag
 
-Betriebliche Voraussetzungen
+<sup>1</sup> Heime, welche Personen aus Gemeinden aufnehmen, mit denen sie keinen Vertrag abgeschlossen haben, informieren die zuständige Gemeinde umgehend im Sinne von Art. 10e des Gesetzes. Der Meldung ist ein Bericht der zuständigen Spitex-Abklärungsstelle oder einer anderen fachlich qualifizierten Stelle über das Ausmass der Pflegebedürftigkeit beizulegen.
 
-Die betrieblichen Voraussetzungen gelten als erfüllt, wenn:
+<sup>2</sup> Die Gemeinde informiert das Heim und die betroffene Person innert längstens 14 Tagen nach Eingang des Gesuches schriftlich über das Ausmass ihrer Kostenbeteiligung. Eine begrenzte Kostenbeteiligung gemäss Art. 10 Abs. 2 des Gesetzes ist in jedem Falle geschuldet.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+<sup>3</sup> Eine erweiterte Kostengutsprache im Sinne von Art. 10 Abs. 1 des Gesetzes ist zu leisten, wenn eine angemessene Betreuung im Rahmen der Hilfe und Pflege zu Hause nicht möglich ist und innert 30 Tagen kein geeigneter Platz in einem Heim mit Leistungsauftrag der Gemeinde angeboten werden kann.
 
-§ 9
+<sup>4</sup> Kann einer pflegebedürftigen Person im Sinne von Art. 10e Abs. 4 des Gesetzes nachträglich ein geeigneter Platz in einem Vertragsheim der Gemeinde angeboten werden, ist eine Karenzfrist von mindestens 30 Tagen zu gewähren.
 
-die Betriebsorganisation dem Heimzweck entspricht
-ein angemessener Notfalldienst sichergestellt ist
-Massnahmen zur Qualitätssicherung nach einer standardisierten Methode getroffen werden
-die Rechnungsführung und -prüfung nach anerkannten Regeln erfolgt
-eine ausreichende finanzielle Grundlage vorhanden ist
-eine Haftpflichtversicherung mit ausreichender Deckung nachgewiesen ist und
-die Aufgaben des Aufsichtsorgans, das die Geschäftsführung überwacht und allfällige Beschwerden gegen die Heimleitung entgegennimmt, geklärt sind
-Ärztlicher Dienst
+###### § 15 Koordination mit den kantonalen Spitälern
 
-Die Trägerschaft des Heimes bezeichnet eine Ärztin bzw. einen Arzt, die
-bzw. der insbesondere folgende Aufgaben wahrnimmt:
-1
+<sup>1</sup> Zeichnet sich bei betagten Patientinnen und Patienten der kantonalen Spitäler ein länger dauernder stationärer Pflegebedarf ab, so erfolgt von Seiten der Spitäler eine Meldung an die von der Wohngemeinde bezeichnete Stelle.
 
-a)
-b)
-c)
-d)
+<sup>2</sup> Die Meldung erfolgt spätestens 30 Tage nach Aufnahme der betroffenen Person im Pflegestatus. Sie beinhaltet eine fachlich abgestützte Prognose über den voraussichtlichen weiteren Pflegebedarf. Erfolgt die Meldung verspätet, so beginnt die Zahlungspflicht der Gemeinde gemäss Art. 11 Abs. 4 des Gesetzes mit entsprechender Verzögerung erst ab dem 31. Tag nach Eingang der Meldung.
 
-4
+<sup>3</sup> Ist eine Betreuung in den kantonalen Spitälern im Sinne von Art. 2 Abs. 3 Bst. a bis c des Gesetzes nicht mehr nötig, leiten die zuständigen Stellen der Spitäler in Absprache mit den Betroffenen die nötigen Massnahmen ein zur Vorbereitung einer Rückkehr nach Hause bzw. einer Überführung in eine geeignete Institution mit Leistungsauftrag der Gemeinde.
 
-Beratung der Heimleitung in medizinisch relevanten Fragen der
-Betriebsführung
-Sicherstellung des ärztlichen Notfalldienstes
-Überwachung der pharmazeutischen Versorgung und der Massnahmen zur Qualitätssicherung im Pflegebereich und
-Überwachung einer korrekten Deklaration der Pflegebedürftigkeit von
-Heimbewohnerinnen und -bewohnern gegenüber den Sozialversicherungen in Absprache mit der Heimleitung und dem Pflegedienst sowie allfälligen weiteren involvierten Ärztinnen und Ärzten
+<sup>4</sup> Wird ein Übertritt in eine Institution ohne Leistungsauftrag der Gemeinde oder ein Verbleib in den kantonalen Spitälern auf eigenen Wunsch in Erwägung gezogen, gilt § 14 dieser Verordnung sinngemäss.
 
-Kanton Schaffhausen
-§ 10
+###### § 16 \* …
 
-813.501
+## 3.2 Organisationen der Hilfe und Pflege zu Hause
 
-Informations- und Auskunftspflicht
+###### § 17 Versorgungsregionen
 
-Die Heime melden dem Gesundheitsamt umgehend alle Veränderungen,
-welche die Grundlagen der Bewilligungserteilung betreffen, und erteilen auf
-Rückfrage hin alle weiteren für die Wahrnehmung der Aufsicht relevanten
-Auskünfte.
-1
+<sup>1</sup> Die Gemeinden stellen bedarfsgerechte Leistungsangebote der Hilfe und Pflege zu Hause im Sinne von Art. 3 Abs. 1 lit. a und Art. 5 Abs. 2 des Gesetzes im Rahmen folgender Versorgungsregionen sicher: \*
 
-Den Organen des Departements des Innern ist jederzeit Zutritt zu den
-Räumlichkeiten und Einsicht in alle für die Wahrnehmung der Aufsicht relevanten Unterlagen zu gewähren.
-2
+- a) Region Schaffhausen: Bargen, Büttenhardt, Dörflingen, Lohn, Merishausen, Stadt Schaffhausen, Stetten
+- b) Region Neuhausen: Neuhausen am Rheinfall
+- c) Region Klettgau 1: Beringen, Gächlingen, Löhningen, Neunkirch, Siblingen, Trasadingen, Wilchingen
+- d) Region Klettgau 2: Beggingen, Hallau, Oberhallau, Schleitheim
+- e) Region Thayngen: Thayngen
+- f) Region-Stein: Buch, Hemishofen, Ramsen, Stein am Rhein
 
-3 Versorgungsplanung, Leistungsaufträge und Verträge
-3.1 Heime
-§ 11
+<sup>2</sup> Die Gemeinden Buchberg und Rüdlingen gewährleisten die Versorgung durch Anschluss an eine Versorgungsregion gemäss Abs. 1 oder durch Zusammenarbeit mit Nachbargemeinden des Kantons Zürich.
 
-Planungs-Richtwerte
+<sup>3</sup> Der Übertritt einer Gemeinde in eine andere Versorgungsregion ist mit Zustimmung des Regierungsrates zulässig, wenn die Gleichwertigkeit der Leistungen und Konditionen im Sinne von Art. 6 Abs. 3 des Gesetzes vertraglich sichergestellt ist und für die Versorgung der übrigen Gemeinden keine unzumutbaren Nachteile entstehen.
 
-Die Gemeinden stellen im Rahmen der Planungen und Leistungsaufträge
-gemäss Art. 5 und 6 des Gesetzes sicher, dass pro 100 Einwohner ab dem
-vollendeten 65. Altersjahr zumindest 7 Wohnplätze in Alters- und Pflegeheimen zur Verfügung stehen.
-1
+<sup>4</sup> Die Versorgungsregionen können ausserkantonale Gemeinden in ihre Versorgungsnetze einbeziehen oder ausserkantonale Organisationen als Leistungsanbieter beiziehen.
 
-Bei Gemeinden mit einem hohen Bestand an altersgerechten Wohnungen
-oder bei anderweitig besonders günstigen Verhältnissen kann die Mindestkapazität gemäss Abs. 1 um bis zu 25% reduziert werden.
-2
+###### § 18 Zusammenarbeit der Gemeinden
 
-§ 12
+<sup>1</sup> In den Versorgungsregionen, die mehr als eine Gemeinde umfassen, wird die Zusammenarbeit der Gemeinden durch die Bildung eines Zweckverbandes oder durch den Abschluss von Verträgen im Sinne von Art. 100 ff. des Gemeindegesetzes[^4] geregelt.
 
-Spezialisierte Leistungen
+<sup>2</sup> Die Regeln der Zusammenarbeit sind so auszugestalten, dass eine effiziente Entscheidfindung, eine sachgerechte periodische Überprüfung der Leistungsaufträge und Verträge mit den Leistungserbringern und eine qualifizierte Aufsicht über die operativen Aktivitäten gesichert werden können.
 
-Unter Vorbehalt der Leistungen, die gemäss Art. 2 Abs. 3 des Gesetzes in
-die Zuständigkeit des Kantons fallen, stellen die Gemeinden in gegenseitiger
-Absprache geeignete Angebote insbesondere in folgenden Spezialbereichen
-sicher:
-1
+###### § 19 Betriebsführung und Koordination
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Im Rahmen der Verbandsordnungen bzw. Verträge gemäss § 18 dieser Verordnung bezeichnen die Gemeinden jeder Versorgungsregion eine verantwortliche Organisation, welche die nötigen Leistungen der Hilfe und Pflege zu Hause selbst erbringt oder, wo dies sinnvoll ist, durch Kooperationsverträge mit Partnerorganisationen sicherstellt.
 
-Plätze für teilstationäre Betreuung (Tages- / Nachtplätze)
-Plätze für die befristete stationäre Betreuung (Temporär-Plätze)
-geschützte Wohnplätze für Personen mit Demenz
-Plätze für palliative Pflege
+<sup>2</sup> Die verantwortliche Organisation sichert insbesondere folgende Leistungen:
 
-Gemeinden, welche die genannten Spezialbereiche in eigenen Heimen
-nicht hinlänglich abdecken, sichern sich vertraglich den Zugang zu Institutionen, welche die entsprechenden Leistungen anbieten.
-2
+- a) den Betrieb von regionalen Anlaufstellen zur Information und Beratung der Öffentlichkeit
+- b) die Koordination aller Organisationen und Ressourcen, die in die regionale Versorgung einbezogen sind
+- c) die Dokumentation der erbrachten Leistungen (inkl. Leistungen der Vertragspartner innerhalb der Versorgungsregion)
+- d) die Qualitätssicherung nach einer standardisierten Methode, welche Strukturen, Prozesse und Ergebnisse umfasst
+- e) die Bereitstellung von Ausbildungsplätzen sowie die Weiter- und Fortbildung des Personals
+- f) die gleichwertige Zugänglichkeit der Leistungen für alle Bewohner ihrer Versorgungsregion
 
-5
+<sup>3</sup> Bei ergänzenden Einsätzen von Freiwilligen können die Leistungen entsprechend den verfügbaren Ressourcen in den einzelnen Gemeinden unterschiedlich ausgestaltet werden.
 
-813.501
-§ 13
+###### § 20 Leistungen
 
-Kanton Schaffhausen
-Aufnahmepflicht
+<sup>1</sup> Folgende Leistungsbereiche müssen auf der Ebene der Versorgungsregionen durch qualifiziertes Personal abgedeckt werden:
 
-Die Heime mit Leistungsaufträgen der Gemeinden sind verpflichtet, Betagten mit ausgewiesenem stationärem Betreuungsbedarf innert längstens
-30 Tagen einen geeigneten Heimplatz anzubieten. Gemeinden, in deren
-Versorgung mehrere Heime einbezogen sind, regeln die Koordination.
-1
+- a) individuelle Beratung und Information sowie allgemeine Öffentlichkeitsarbeit über bestehende Angebote und Unterstützungsmöglichkeiten
+- b) Bedarfsabklärung, Einsatzplanung und Koordination der Leistungserbringer der Hilfe und Pflege zu Hause
+- c) Pflege zu Hause: Pflichtleistungen der Krankenversicherer gemäss Art. 7 ff. der Krankenpflege-Leistungsverordnung (KLV)[^5], inkl. psychiatrische und psychosoziale Pflege sowie Spezialpflege in Bereichen wie Onkologie, Palliativpflege und Kinder
+- d) Hilfe zu Hause: alle erforderlichen hauswirtschaftlichen und sozialbetreuerischen Dienstleistungen, die zur Erhaltung der Selbständigkeit und Eigenverantwortung beitragen und die Vermeidung oder Hinauszögerung stationärer Aufenthalte unterstützen
+- e) unterstützende Dienstleistungen wie Mahlzeitendienst und Bereitstellung von Hilfsmitteln
 
-Ist die Aufnahme in der genannten Frist aus Kapazitätsgründen oder aufgrund von besonderen fachlichen Anforderungen nicht möglich, so ist den
-Betroffenen ein anderer geeigneter Heimplatz zu vermitteln. Die Gemeinden
-regeln das Verfahren.
-2
+###### § 21 Ergänzende Dienste
 
-§ 14 *
+<sup>1</sup> In den folgenden Bereichen stehen ergänzende Dienste mit Leistungsaufträgen des Kantons zur Verfügung, die bedarfsgerecht beigezogen werden können:
 
-Eintritte in Heime ohne Leistungsauftrag
+- a) Psychiatrische Beratung und Krisenintervention (Spitäler Schaffhausen)
+- b) Entlastungsdienste für betreuende Angehörige (Rotes Kreuz, Pro Senectute)
+- c) kurzzeitige Kinderbetreuung (Rotes Kreuz)
+- d) Sozialberatungen zu Hause und im Heim (Pro Senectute)
+- e) Reinigungs- und Umzugsdienst (Pro Senectute)
+- f) Unabhängige Beschwerdestelle für das Alter
 
-Heime, welche Personen aus Gemeinden aufnehmen, mit denen sie keinen Vertrag abgeschlossen haben, informieren die zuständige Gemeinde
-umgehend im Sinne von Art. 10e des Gesetzes. Der Meldung ist ein Bericht
-der zuständigen Spitex-Abklärungsstelle oder einer anderen fachlich qualifizierten Stelle über das Ausmass der Pflegebedürftigkeit beizulegen.
-1
+###### § 22 Zielgruppen
 
-Die Gemeinde informiert das Heim und die betroffene Person innert längstens 14 Tagen nach Eingang des Gesuches schriftlich über das Ausmass ihrer Kostenbeteiligung. Eine begrenzte Kostenbeteiligung gemäss Art. 10
-Abs. 2 des Gesetzes ist in jedem Falle geschuldet.
-2
+<sup>1</sup> Folgende Personengruppen sind ausreichend zu versorgen:
 
-Eine erweiterte Kostengutsprache im Sinne von Art. 10 Abs. 1 des Gesetzes ist zu leisten, wenn eine angemessene Betreuung im Rahmen der Hilfe
-und Pflege zu Hause nicht möglich ist und innert 30 Tagen kein geeigneter
-Platz in einem Heim mit Leistungsauftrag der Gemeinde angeboten werden
-kann.
-3
+- a) Behinderte, kranke, rekonvaleszente, betagte und sterbende Menschen
+- b) Menschen in physischen, psychischen und sozialen Krisen- und Risikosituationen (Betreuung subsidiär zu den kantonalen Spitälern bzw. zu Einrichtungen der Sozialhilfe)
+- c) Frauen vor und nach der Geburt eines Kindes
 
-Kann einer pflegebedürftigen Person im Sinne von Art. 10e Abs. 4 des Gesetzes nachträglich ein geeigneter Platz in einem Vertragsheim der Gemeinde angeboten werden, ist eine Karenzfrist von mindestens 30 Tagen zu
-gewähren.
-4
+<sup>2</sup> Angehörige und Personen des sozialen Umfeldes dieser Menschen werden bei Bedarf ebenfalls beraten und unterstützt.
 
-§ 15
+###### § 23 Grenzen der Hilfe und Pflege zu Hause
 
-Koordination mit den kantonalen Spitälern
+<sup>1</sup> Professionelle Leistungen werden nur erbracht, soweit die betroffene Person oder ihr jeweiliges Umfeld die Leistungen nicht erbringen können (Subsidiaritätsprinzip).
 
-Zeichnet sich bei betagten Patientinnen und Patienten der kantonalen Spitäler ein länger dauernder stationärer Pflegebedarf ab, so erfolgt von Seiten
-der Spitäler eine Meldung an die von der Wohngemeinde bezeichnete Stelle.
-1
+<sup>2</sup> Leistungen der Hilfe und Pflege zu Hause sind so lange zu erbringen, wie dies nach medizinischen, pflegerischen, sozialen und wirtschaftlichen Kriterien sinnvoll, notwendig und vertretbar ist.
 
-6
+<sup>3</sup> Vor Einstellung der Hilfe und Pflege zu Hause ist sicherzustellen, dass die betroffene Person anderweitig angemessen betreut wird (Überführung in ein Spital oder Heim bei Bedarf). Die Angehörigen sowie die Hausärztin bzw. der Hausarzt sind zu informieren.
 
-Kanton Schaffhausen
+<sup>4</sup> Kann eine angemessene Anschlussbetreuung der Betroffenen anderweitig nicht gesichert werden, ist die Kindes- und Erwachsenenschutzbehörde zu informieren. \*
 
-813.501
+###### § 24 Erreichbarkeit und Verfügbarkeit
 
-Die Meldung erfolgt spätestens 30 Tage nach Aufnahme der betroffenen
-Person im Pflegestatus. Sie beinhaltet eine fachlich abgestützte Prognose
-über den voraussichtlichen weiteren Pflegebedarf. Erfolgt die Meldung verspätet, so beginnt die Zahlungspflicht der Gemeinde gemäss Art. 11 Abs. 4
-des Gesetzes mit entsprechender Verzögerung erst ab dem 31. Tag nach
-Eingang der Meldung.
-2
+<sup>1</sup> Die regionalen Anlaufstellen sind an allen Werktagen zu definierten, der Öffentlichkeit bekannten Zeiten erreichbar.
 
-Ist eine Betreuung in den kantonalen Spitälern im Sinne von Art. 2 Abs. 3
-Bst. a bis c des Gesetzes nicht mehr nötig, leiten die zuständigen Stellen der
-Spitäler in Absprache mit den Betroffenen die nötigen Massnahmen ein zur
-Vorbereitung einer Rückkehr nach Hause bzw. einer Überführung in eine geeignete Institution mit Leistungsauftrag der Gemeinde.
-3
+<sup>2</sup> Es ist sicherzustellen, dass bei neuen Spitex-Anfragen innerhalb von 24 Stunden die Dringlichkeit geprüft und reagiert wird.
 
-Wird ein Übertritt in eine Institution ohne Leistungsauftrag der Gemeinde
-oder ein Verbleib in den kantonalen Spitälern auf eigenen Wunsch in Erwägung gezogen, gilt § 14 dieser Verordnung sinngemäss.
-4
+<sup>3</sup> Bei planbaren Einsätzen müssen die Dienste der Hilfe und Pflege zu Hause täglich zumindest von 07:00 bis 22:00 Uhr bedarfsgerecht verfügbar sein.
 
-§ 16 *
+<sup>4</sup> Für vorhersehbare Krisensituationen (z.B. bei Sterbenden, Schwerstkranken) muss eine 24-Stunden-Pikett-Bereitschaft sichergestellt sein. Es besteht jedoch keine Pflicht zum Notfalldienst für bisher nicht betreute Klientinnen und Klienten.
 
-…
+###### § 25 Tarife
 
-3.2 Organisationen der Hilfe und Pflege zu Hause
-§ 17
+<sup>1</sup> Die Tarife für Pflegeleistungen im Sinne des KVG sind nach den bundesrechtlichen Bestimmungen separat auszuweisen und in Rechnung zu stellen.
 
-Versorgungsregionen
+<sup>2</sup> Die Tarife für die übrigen Leistungen werden durch die Leistungserbringer in Abstimmung mit den Vertragsgemeinden festgelegt. Für alle Einwohner einer Versorgungsregion gelten grundsätzlich einheitliche Tarife.
 
-Die Gemeinden stellen bedarfsgerechte Leistungsangebote der Hilfe und
-Pflege zu Hause im Sinne von Art. 3 Abs. 1 lit. a und Art. 5 Abs. 2 des Gesetzes im Rahmen folgender Versorgungsregionen sicher: *
-1
+<sup>3</sup> Individuelle Taxreduktionen für bestimmte Personengruppen aufgrund von zweckgebundenen Beiträgen privater Vereine sind möglich.
 
-a)
-b)
-c)
-d)
-e)
-f)
+###### § 25a \* Koordination mehrerer Leistungserbringer
 
-Region Schaffhausen: Bargen, Büttenhardt, Dörflingen, Lohn, Merishausen, Stadt Schaffhausen, Stetten
-Region Neuhausen: Neuhausen am Rheinfall
-Region Klettgau 1: Beringen, Gächlingen, Löhningen, Neunkirch, Siblingen, Trasadingen, Wilchingen
-Region Klettgau 2: Beggingen, Hallau, Oberhallau, Schleitheim
-Region Thayngen: Thayngen
-Region-Stein: Buch, Hemishofen, Ramsen, Stein am Rhein
+<sup>1</sup> Bei Patientinnen und Patienten, an deren Betreuung mehrere Leistungserbringer beteiligt sind, ist ein hauptverantwortlicher Leistungserbringer zu bezeichnen, der in Absprache mit den anderen beteiligten Partnern folgende Aufgaben wahrnimmt:
 
-Die Gemeinden Buchberg und Rüdlingen gewährleisten die Versorgung
-durch Anschluss an eine Versorgungsregion gemäss Abs. 1 oder durch Zusammenarbeit mit Nachbargemeinden des Kantons Zürich.
-2
+- a) Bedarfsabklärung und Planung der notwendigen Massnahmen im Sinne von Art. 8 Abs. 1 der Krankenpflege-Leistungs-verordnung des Bundes (KLV)[^6]
+- b) Koordination der Leistungserbringung inkl. Regelung der Aufgabenteilung der beteiligten Partner
+- c) Erbringung aller erforderlichen Leistungen, für die kein geeigneter Kooperationspartner zur Verfügung steht
 
-7
+<sup>2</sup> Ist eine Organisation mit Leistungsauftrag der Gemeinde involviert, übernimmt sie in der Regel die Aufgaben gemäss Abs. 1.
 
-813.501
+<sup>3</sup> Wird auf Wunsch der betroffenen Person bzw. des anordnenden Arztes oder der anordnenden Ärztin ein anderer hauptverantwortlicher Leistungserbringer bezeichnet, besteht für die Organisation mit öffentlichem Leistungsauftrag keine Mitwirkungspflicht.
 
-Kanton Schaffhausen
+<sup>4</sup> Bedarfsabklärungen und Pflegeplanungen, in die mehrere Leistungserbringer involviert sind, sind auf der Basis des Systems RAI-HomeCare oder eines anderen standardisierten Systems vorzunehmen.
 
-Der Übertritt einer Gemeinde in eine andere Versorgungsregion ist mit Zustimmung des Regierungsrates zulässig, wenn die Gleichwertigkeit der Leistungen und Konditionen im Sinne von Art. 6 Abs. 3 des Gesetzes vertraglich
-sichergestellt ist und für die Versorgung der übrigen Gemeinden keine unzumutbaren Nachteile entstehen.
-3
+## 3.3 Vertragsgenehmigung und Berichterstattung
 
-Die Versorgungsregionen können ausserkantonale Gemeinden in ihre Versorgungsnetze einbeziehen oder ausserkantonale Organisationen als Leistungsanbieter beiziehen.
-4
+###### § 26 Genehmigung von Leistungsaufträgen und Verträgen
 
-§ 18
+<sup>1</sup> Die Gemeinden reichen die Entwürfe der Leistungsaufträge und Verträge sowie der Planungsgrundlagen gemäss Art. 5 und 6 des Gesetzes vor der Beschlussfassung dem Departement des Innern zur Prüfung und Stellungnahme ein.
 
-Zusammenarbeit der Gemeinden
+<sup>2</sup> Basiert die stationäre Versorgung einer Gemeinde auf Verträgen mit mehreren Heimträgern, so sind die entsprechenden Verträge gemeinsam einzureichen und gesamthaft zu beurteilen.
 
-In den Versorgungsregionen, die mehr als eine Gemeinde umfassen, wird
-die Zusammenarbeit der Gemeinden durch die Bildung eines Zweckverbandes oder durch den Abschluss von Verträgen im Sinne von Art. 100 ff. des
-Gemeindegesetzes4) geregelt.
-1
+<sup>3</sup> Die Genehmigung der Leistungsaufträge und Verträge durch die Gemeinden und die Vertragspartner erfolgt unter Berücksichtigung der Stellungnahme des Departementes des Innern.
 
-Die Regeln der Zusammenarbeit sind so auszugestalten, dass eine effiziente Entscheidfindung, eine sachgerechte periodische Überprüfung der
-Leistungsaufträge und Verträge mit den Leistungserbringern und eine qualifizierte Aufsicht über die operativen Aktivitäten gesichert werden können.
-2
+###### § 27 Berichterstattung
 
-§ 19
+<sup>1</sup> Pflegeheime, Organisationen der Hilfe und Pflege zu Hause und selbständig tätige Pflegefachpersonen, die Leistungen im Sinne des KVG bzw. des AbPG unter Beanspruchung finanzieller Beiträge des Kantons und/oder der Gemeinden erbringen, stellen dem Gesundheitsamt nach dessen Weisungen folgende Unterlagen zu: \*
 
-Betriebsführung und Koordination
+- a) \* Jahresrechnung (Bilanz und Erfolgsrechnung) bzw. entsprechende Auszüge aus der Gemeinderechnung unter Angabe der Gebäudewerte und Gebäudeversicherungswerte
+- b) Statistik der erbrachten Leistungen
+- c) \* Kostenrechnung inkl. Anlagenbuchhaltung geführt nach branchenüblichen Standards (insb. derjenigen der Branchenverbände)
+- d) \* Stellen- und Einsatzpläne
+- e) Revisionsbericht (nur private Organisationen)
+- f) \* Tax- bzw. Tarif-Ordnungen
+- g) \* Weitere Daten und Unterlagen für die Plausibilisierung von Angaben zur Wirtschaftlichkeit und Qualität
 
-Im Rahmen der Verbandsordnungen bzw. Verträge gemäss § 18 dieser
-Verordnung bezeichnen die Gemeinden jeder Versorgungsregion eine verantwortliche Organisation, welche die nötigen Leistungen der Hilfe und Pflege zu Hause selbst erbringt oder, wo dies sinnvoll ist, durch Kooperationsverträge mit Partnerorganisationen sicherstellt.
-1
+<sup>2</sup> In der Berichterstattung der hauptverantwortlichen Trägerschaften gemäss § 19 Abs. 1 dieser Verordnung werden die durch Partnerorganisationen in ihrem Auftrag erbrachten Leistungen mit ausgewiesen.
 
-Die verantwortliche Organisation sichert insbesondere folgende Leistungen:
-2
+<sup>3</sup> Die Berichterstattung der Heime und der Spitex-Organisationen kann in Absprache mit dem Gesundheitsamt zentralisiert über einen Branchenverband oder eine andere gemeinsam bezeichnete Stelle erfolgen.
 
-a)
-b)
-c)
-d)
+# 4 Finanzierung
 
-4)
+###### § 28 \* Kantons- und Gemeindebeiträge
 
-8
+<sup>1</sup> Die Beiträge des Kantons an Leistungserbringer der Altersbetreuung und Pflege werden vom Gesundheitsamt nach den Bestimmungen des Gesetzes bzw. der vom Regierungsrat abgeschlossenen Leistungsvereinbarungen ausbezahlt.
 
-den Betrieb von regionalen Anlaufstellen zur Information und Beratung der Öffentlichkeit
-die Koordination aller Organisationen und Ressourcen, die in die regionale Versorgung einbezogen sind
-die Dokumentation der erbrachten Leistungen (inkl. Leistungen der
-Vertragspartner innerhalb der Versorgungsregion)
-die Qualitätssicherung nach einer standardisierten Methode, welche
-Strukturen, Prozesse und Ergebnisse umfasst
+<sup>2</sup> Die Gemeinden bezeichnen die zuständigen Stellen für die Auszahlung der gesetzlichen Beiträge an Leistungserbringer ohne Leistungsauftrag.
 
-SHR 120.100.
+###### § 29 \* Heimtaxen zu Lasten der Bewohnerinnen und Bewohner
 
-Kanton Schaffhausen
-e)
-f)
+<sup>1</sup> In den zu Lasten der Heimbewohnerinnen und Heimbewohner verrechneten Pauschalen für Hotellerie und allgemeine Grundleistungen (Art. 9 Abs. 2 lit. a des Gesetzes) können die kalkulatorischen Vollkosten der Anlagenutzung sowie Betreuungs- und Vorhalteleistungen, die allen Heimbewohnern zugutekommen, mit einbezogen werden.
 
-813.501
+<sup>2</sup> Betreuungsleistungen, die mit den Grundpauschalen gemäss Abs. 1 nicht gedeckt sind, können im Rahmen der nachgewiesenen Kosten im Sinne von Art. 9 Abs. 3 AbPG separat verrechnet werden.
 
-die Bereitstellung von Ausbildungsplätzen sowie die Weiter- und Fortbildung des Personals
-die gleichwertige Zugänglichkeit der Leistungen für alle Bewohner ihrer Versorgungsregion
+###### § 29a \* Stationäre Heimpflege
 
-Bei ergänzenden Einsätzen von Freiwilligen können die Leistungen entsprechend den verfügbaren Ressourcen in den einzelnen Gemeinden unterschiedlich ausgestaltet werden.
-3
+<sup>1</sup> Pflegeleistungen in Heimen sind mit dem Pflegebedarfserhebungssystem BESA (LK Version 2020) oder mit interRAI (CH-Index 2016 LTCF) zu erfassen. Mit Zustimmung des Gesundheitsamtes können in begründeten Ausnahmefällen auch andere branchenübliche Systeme genutzt werden. \*
 
-§ 20
+<sup>2</sup> Für Pflegeheime mit kommunalen Leistungsaufträgen werden die Finanzierungsrichtwerte im Sinne von Art. 10b Abs. 4 des Gesetzes wie folgt festgesetzt (Beträge in Fr. pro Pflegetag; Basis Fr. 87.00 Vollkosten je Pflegestunde): \*
 
-Leistungen
+| Pflegestufe | Pflegebedarf Minuten | Abrechenbare Pflegekosten (Vollkosten pro Stunde) | Beiträge Versicherer | Patientenbeteiligung | Beitrag Gemeinden |
+|---|---|---|---|---|---|
+| 1 | 1–20 | Fr. 15.20 \* | Fr. 9.60 | Fr. 5.60 \* | Fr. 0.00 |
+| 2 | 21–40 | Fr. 45.00 \* | Fr. 19.20 | Fr. 23.00 \* | Fr. 2.80 \* |
+| 3 | 41–60 | Fr. 74.00 \* | Fr. 28.80 | Fr. 23.00 | Fr. 22.20 \* |
+| 4 | 61–80 | Fr. 103.00 \* | Fr. 38.40 | Fr. 23.00 | Fr. 41.60 \* |
+| 5 | 81–100 | Fr. 132.00 \* | Fr. 48.00 | Fr. 23.00 | Fr. 61.00 \* |
+| 6 | 101–120 | Fr. 161.00 \* | Fr. 57.60 | Fr. 23.00 | Fr. 80.40 \* |
+| 7 | 121–140 | Fr. 190.00 \* | Fr. 67.20 | Fr. 23.00 | Fr. 99.80 \* |
+| 8 | 141–160 | Fr. 219.00 \* | Fr. 76.80 | Fr. 23.00 | Fr. 119.20 \* |
+| 9 | 161–180 | Fr. 248.00 \* | Fr. 86.40 | Fr. 23.00 | Fr. 138.60 \* |
+| 10 | 181–200 | Fr. 277.00 \* | Fr. 96.00 | Fr. 23.00 | Fr. 158.00 \* |
+| 11 | 201–220 | Fr. 306.00 \* | Fr. 105.60 | Fr. 23.00 | Fr. 177.40 \* |
+| 12 | über 220 | Fr. 335.00 \* | Fr. 115.20 | Fr. 23.00 | Fr. 196.80 \* |
 
-Folgende Leistungsbereiche müssen auf der Ebene der Versorgungsregionen durch qualifiziertes Personal abgedeckt werden:
-1
+<sup>2<sup>bis</sup></sup> Die Sätze in Abs. 2 gelten auch für die Wohnheime Sonnmatt AG und Frohberg GmbH. \*
 
-a)
-b)
-c)
+<sup>3</sup> Bei Heimen, deren Pflegekosten mit den Ansätzen gemäss Abs. 2 nicht finanziert werden können, ist die Finanzierungslücke mit Zusatzbeiträgen der auftraggebenden Gemeinden zu schliessen. Die Vertrags- bzw. Trägergemeinden regeln die Einzelheiten.
 
-d)
+<sup>4</sup> Bei Heimen mit ausserordentlich günstigen Betriebskosten können die Gemeindebeiträge an die Pflegekosten durch Beschluss der Standortgemeinde um maximal Fr. 5.00 pro Tag unter die Werte gemäss Abs. 2 gesenkt werden, wenn bei angemessenen Taxen ein ausgeglichenes Rechnungsergebnis gleichwohl erwartet werden kann.
 
-e)
+<sup>5</sup> Für Heime mit Leistungsauftrag des Kantons sowie für zugelassene Anbieter ohne öffentlichen Leistungsauftrag werden die Kantons- bzw. Gemeindebeiträge vom Regierungsrat im Sinne von Art. 10b Abs. 1 des Gesetzes auf deren Antrag hin separat festgelegt.
 
-§ 21
+###### § 29b \* Pflege zu Hause durch Anbieter ohne Leistungsauftrag
 
-individuelle Beratung und Information sowie allgemeine Öffentlichkeitsarbeit über bestehende Angebote und Unterstützungsmöglichkeiten
-Bedarfsabklärung, Einsatzplanung und Koordination der Leistungserbringer der Hilfe und Pflege zu Hause
-Pflege zu Hause: Pflichtleistungen der Krankenversicherer gemäss
-Art. 7 ff. der Krankenpflege-Leistungsverordnung (KLV)5), inkl. psychiatrische und psychosoziale Pflege sowie Spezialpflege in Bereichen
-wie Onkologie, Palliativpflege und Kinder
-Hilfe zu Hause: alle erforderlichen hauswirtschaftlichen und sozialbetreuerischen Dienstleistungen, die zur Erhaltung der Selbständigkeit
-und Eigenverantwortung beitragen und die Vermeidung oder Hinauszögerung stationärer Aufenthalte unterstützen
-unterstützende Dienstleistungen wie Mahlzeitendienst und Bereitstellung von Hilfsmitteln
-Ergänzende Dienste
+<sup>1</sup> Die Gemeindebeiträge zur Restfinanzierung ambulanter Pflegeleistungen gemäss Art. 7 Abs. 2 KLV durch zugelassene Anbieter ohne öffentlichen Leistungsauftrag werden auf deren begründeten Antrag hin durch separaten Beschluss des Regierungsrates festgelegt.
 
-In den folgenden Bereichen stehen ergänzende Dienste mit Leistungsaufträgen des Kantons zur Verfügung, die bedarfsgerecht beigezogen werden
-können:
-1
+<sup>2</sup> Die Abrechnungen der Leistungserbringer sind den von den Wohngemeinden der Klientinnen bzw. Klienten bezeichneten Stellen einzureichen und die verrechneten Beiträge transparent darzustellen. Die gegenüber den Versicherern, den Klientinnen bzw. Klienten und der öffentlichen Hand gemäss KVG verrechneten Beiträge sind jeweils separat auszuweisen. Separat auszuweisen sind zudem Grundpflege-Leistungen von angestellten Personen gemäss Abs. 4. Das Gesundheitsamt kann zusätzliche Dokumente bezeichnen, die mit der Abrechnung einzureichen sind. \*
 
-a)
-b)
-c)
-d)
-5)
+<sup>3</sup> Für die Restfinanzierung ambulanter Pflegeleistungen, die durch Anbieter ohne Leistungsauftrag der Gemeinden erbracht werden, gilt - soweit kein Spezialtarif festgelegt wurde - der Satz von Fr. 27.60 pro Pflegestunde (Fr. 2.30 je 5-Minuten-Einheit). \*
 
-Psychiatrische Beratung und Krisenintervention (Spitäler Schaffhausen)
-Entlastungsdienste für betreuende Angehörige (Rotes Kreuz, Pro Senectute)
-kurzzeitige Kinderbetreuung (Rotes Kreuz)
-Sozialberatungen zu Hause und im Heim (Pro Senectute)
+<sup>4</sup> Für ambulante Pflegeleistungen gemäss Art. 7 Abs. 2 lit. c KLV (Massnahmen der Grundpflege), die durch pflegende Angehörige bzw. pflegende Bezugspersonen erbracht werden, gelten Vollkosten in der Höhe von Fr. 69.40 pro Pflegestunde, von denen die Krankenversicherungsbeiträge (Fr. 52.60 pro Pflegestunde) und die maximalen Patientenselbstbehalte (Fr. 15.35 pro Tag) abzuziehen sind. Der Abzug der Patientenselbstbehalte entfällt bei Personen gemäss Art. 10a Abs. 2 AbPG (Personen bis zum vollendeten 18. Lebensjahr). \*
 
-SR 832.112.31.
+<sup>5</sup> Für die Restfinanzierung der Spitalexternen Onkologiepflege (SEOP) der Krebsliga Schaffhausen gelten Pflegerestkosten in der Höhe von Fr. 67.20 (Fr. 5.60 je 5-Minuten-Einheit) und für die psychiatrische Spitex ALPHA-Pflege in der Höhe von Fr. 54.00 pro Pflegestunde (Fr. 4.50 je 5-Minuten-Einheit). \*
 
-9
+<sup>6</sup> Für die Stiftung Joël Kinderspitex und Stiftung Kifa Schweiz werden Vollkosten in der Höhe von Fr. 128.00 pro Pflegestunde anerkannt. Weitere Kinderspitex-Organisationen können diese Kosten per Kooperationsvertrag i.S.v. § 19 Abs. 1 dieser Verordnung über die Spitex-Organisationen mit Leistungsvertrag der Gemeinden vereinbaren und abwickeln. Zur Berechnung der Pflegerestkosten sind von den Pflegevollkosten die Beiträge der Krankenversicherer und Klientinnen und Klienten abzuziehen. \*
 
-813.501
-e)
-f)
-§ 22
-1
+###### § 29c \* Patientenbeiträge an die Pflegekosten
 
-Kanton Schaffhausen
+<sup>1</sup> Sind mehrere Leistungserbringer in die ambulante Pflege einer Person involviert, stehen die zulässigen Patientenbeiträge an die Pflegekosten in der Regel jenem Leistungserbringer zu, der die Koordination im Sinne von § 25a sicherstellt und die Pflegeleistungen ausserhalb der Normalarbeitszeiten erbringt. Abweichende Regelungen sind zwischen den involvierten Partnern ausdrücklich zu vereinbaren.
 
-Reinigungs- und Umzugsdienst (Pro Senectute)
-Unabhängige Beschwerdestelle für das Alter
-Zielgruppen
+<sup>2</sup> Beim Übertritt einer Person von einer stationären Pflege-Institution in eine andere kann der Patientenbeitrag von der abgebenden Institution in Rechnung gestellt werden.
 
-Folgende Personengruppen sind ausreichend zu versorgen:
+###### § 30 \* Gemeindebeiträge an die Spitäler Schaffhausen
 
-a)
-b)
-c)
+<sup>1</sup> Bei Patientinnen und Patienten in der Zuständigkeit der Gemeinden, die in den Spitälern Schaffhausen gepflegt werden, leisten die Gemeinden Beiträge in der Höhe von 120% der Beiträge gemäss § 29a Abs. 1.
 
-Behinderte, kranke, rekonvaleszente, betagte und sterbende Menschen
-Menschen in physischen, psychischen und sozialen Krisen- und Risikosituationen (Betreuung subsidiär zu den kantonalen Spitälern bzw.
-zu Einrichtungen der Sozialhilfe)
-Frauen vor und nach der Geburt eines Kindes
+###### § 31 Kantonsbeiträge an die Gemeinden
 
-Angehörige und Personen des sozialen Umfeldes dieser Menschen werden bei Bedarf ebenfalls beraten und unterstützt.
-2
+<sup>1</sup> Die Kantonsbeiträge gemäss Art. 12 des Gesetzes werden durch das Gesundheitsamt aufgrund der von den Gemeinden beigebrachten Angaben ermittelt. Die Angaben sind nach den Weisungen des Gesundheitsamtes unter Beilage der Gemeinderechnung vor Ende Juli des Folgejahres einzureichen.
 
-§ 23
+<sup>2</sup> Die Auszahlung der Beiträge erfolgt vor Ende Oktober.
 
-Grenzen der Hilfe und Pflege zu Hause
+###### § 32 \* Rechnungslegung der Pflegeheime sowie der Organisationen der ambulanten Hilfe und Pflege Zuhause (Spitex) und der selbständig tätigen Pflegefachpersonen \*
 
-Professionelle Leistungen werden nur erbracht, soweit die betroffene Person oder ihr jeweiliges Umfeld die Leistungen nicht erbringen können (Subsidiaritätsprinzip).
-1
+<sup>1</sup> In den Gemeinderechnungen sind alle anrechenbaren Leistungen im Sinne von Art. 12 des Gesetzes transparent und nachvollziehbar auszuweisen. Dies betrifft auch allfällige Betriebsgewinne und Rückzahlungen im Sinne von Art. 12 Abs. 4 des Gesetzes, Fondsbestände und ungetilgte Anlagewerte, die über die Investitionsrechnung finanziert wurden (Bestandesrechnung), Abschreibungen und Zinsen (Art. 12 Abs. 5 des Gesetzes) sowie Taxermässigungen i.S.v. Art. 10 Abs. 2 des Gesetzes.
 
-Leistungen der Hilfe und Pflege zu Hause sind so lange zu erbringen, wie
-dies nach medizinischen, pflegerischen, sozialen und wirtschaftlichen Kriterien sinnvoll, notwendig und vertretbar ist.
-2
+<sup>2</sup> Bei kommunalen Heimen, deren Mittel im Rahmen der Gemeinderechnung verwaltet werden, darf der angerechnete Zins den vom Bundesamt für das Wohnungswesen festgelegten hypothekarischen Referenzzinssatz nicht übersteigen.
 
-Vor Einstellung der Hilfe und Pflege zu Hause ist sicherzustellen, dass die
-betroffene Person anderweitig angemessen betreut wird (Überführung in ein
-Spital oder Heim bei Bedarf). Die Angehörigen sowie die Hausärztin bzw.
-der Hausarzt sind zu informieren.
-3
+<sup>3</sup> Die Jahres- und Kostenrechnungen der zugelassenen Pflegeheime (KVG-Heime) sind nach den aktuellen Normen des Branchenverbandes Artiset zu führen. Folgende Handbücher von Artiset sind für alle bewilligten Pflegeheime verbindlich: \*
 
-Kann eine angemessene Anschlussbetreuung der Betroffenen anderweitig
-nicht gesichert werden, ist die Kindes- und Erwachsenenschutzbehörde zu
-informieren. *
-4
+- a) Handbuch Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime
+- b) Handbuch Anlagebuchhaltung für Alters- und Pflegeheime
+- c) Kontenrahmen für Alters- und Pflegeheime
 
-§ 24
+<sup>3<sup>bis</sup></sup> Die Jahres- und Kostenrechnungen sowie die Leistungsstatistiken der zugelassenen Organisationen der Hilfe und Pflege zu Hause und selbständig tätigen Pflegefachpersonen sind ab dem Jahr 2027 nach den aktuellen Normen des Branchenverbandes Spitex Schweiz bzw. Verband der privaten Spitex-Organisationen ASPS zu führen. Insbesondere sind folgende Dokumente verbindlich: \*
 
-Erreichbarkeit und Verfügbarkeit
+- a) Handbuch zum Rechnungswesen für Spitex-Organisationen (Finanzmanual)
+- b) Leistungskatalog gemäss Art. 7 Abs. 2 KLV
 
-Die regionalen Anlaufstellen sind an allen Werktagen zu definierten, der
-Öffentlichkeit bekannten Zeiten erreichbar.
-1
+<sup>4</sup> Das Gesundheitsamt ist ermächtigt, zusätzliche Weisungen zur Rechnungslegung, Datenerhebung und Ermittlung der KVG-pflichtigen Pflegekosten zu erlassen. Das Gesundheitsamt kann Ausnahmen gewähren, insbesondere bei geringer Leistungsmenge. \*
 
-Es ist sicherzustellen, dass bei neuen Spitex-Anfragen innerhalb von
-24 Stunden die Dringlichkeit geprüft und reagiert wird.
-2
+###### § 33 \* Fonds-Einlagen, Defizitabwicklung
 
-10
+<sup>1</sup> Einlagen in zweckgebundene Fonds für die bauliche Erneuerung kommunaler Heime im Sinne von Art. 12 Abs. 5 lit. c des Gesetzes sind anrechenbar bis maximal Fr. 12'000.00 pro Heimplatz und Jahr bis zu einem maximalen Fondsbestand von Fr. 400'000.00 pro Heimplatz. Bei Heimen, deren Betriebsrechnung ein Defizit ausweist, sind keine Einlagen anrechenbar. Defizite sind prioritär über Fondsentnahmen auszugleichen. Ist dies nicht möglich, erfolgt ein Ausgleich über die auftraggebenden Gemeinden gemäss Art. 10 b Abs. 5 AbPG.
 
-Kanton Schaffhausen
+# 5 Übergangsbestimmungen
 
-813.501
+###### § 34 Zuständigkeiten
 
-Bei planbaren Einsätzen müssen die Dienste der Hilfe und Pflege zu Hause täglich zumindest von 07:00 bis 22:00 Uhr bedarfsgerecht verfügbar sein.
-3
+<sup>1</sup> Die Gemeinden bezeichnen die zuständigen Stellen gemäss § 4 dieser Verordnung bis Ende 2009.
 
-Für vorhersehbare Krisensituationen (z.B. bei Sterbenden, Schwerstkranken) muss eine 24-Stunden-Pikett-Bereitschaft sichergestellt sein. Es besteht jedoch keine Pflicht zum Notfalldienst für bisher nicht betreute Klientinnen und Klienten.
-4
+###### § 35 Betriebsbewilligungen für Heime
 
-§ 25
+<sup>1</sup> Betriebsbewilligungen für Heime, die vor Inkrafttreten dieser Verordnung erteilt wurden, behalten ihre Gültigkeit.
 
-Tarife
+<sup>2</sup> Die Voraussetzungen gemäss § 7 und § 8 dieser Verordnung, soweit sie die bisherigen Anforderungen übersteigen, sind spätestens Ende 2010 zu erfüllen. Das Departement des Innern kann in begründeten Fällen und auf Antrag Ausnahmen genehmigen.
 
-Die Tarife für Pflegeleistungen im Sinne des KVG sind nach den bundesrechtlichen Bestimmungen separat auszuweisen und in Rechnung zu stellen.
-1
+###### § 36 Leistungsaufträge und Verträge mit Heimen
 
-Die Tarife für die übrigen Leistungen werden durch die Leistungserbringer
-in Abstimmung mit den Vertragsgemeinden festgelegt. Für alle Einwohner
-einer Versorgungsregion gelten grundsätzlich einheitliche Tarife.
-2
+<sup>1</sup> Die Entwürfe der Versorgungsplanungen sowie die Leistungsaufträge und Verträge für Heime sind dem Departement des Innern vor dem 31. Dezember 2009 zur Prüfung im Sinne vom § 27 Abs. 1 dieser Verordnung einzureichen.
 
-Individuelle Taxreduktionen für bestimmte Personengruppen aufgrund von
-zweckgebundenen Beiträgen privater Vereine sind möglich.
-3
+<sup>2</sup> Das Departement entscheidet über eine allfällige Erstreckung der Frist und über das weitere Vorgehen nach Vorliegen der neuen bundesrechtlichen Bestimmungen zur Pflegefinanzierung gemäss KVG.
 
-§ 25a *
+<sup>3</sup> Die Rechnungen der Heime sind spätestens per 1. Januar 2010 nach den Normen des Branchenverbandes curaviva zu führen.
 
-Koordination mehrerer Leistungserbringer
+###### § 37 Versorgungsregionen der Hilfe und Pflege zu Hause
 
-Bei Patientinnen und Patienten, an deren Betreuung mehrere Leistungserbringer beteiligt sind, ist ein hauptverantwortlicher Leistungserbringer zu bezeichnen, der in Absprache mit den anderen beteiligten Partnern folgende
-Aufgaben wahrnimmt:
-1
+<sup>1</sup> Die Gemeinden erarbeiten gemeinsam pro Versorgungsregion bis Ende 2009 die Entwürfe der Verbandsordnungen bzw. Verträge im Sinne von § 18 dieser Verordnung.
 
-a)
-b)
-c)
+<sup>2</sup> Die Entwürfe basieren auf geklärten Grundsätzen insbesondere in den folgenden Belangen:
 
-Bedarfsabklärung und Planung der notwendigen Massnahmen im
-Sinne von Art. 8 Abs. 1 der Krankenpflege-Leistungs-verordnung des
-Bundes (KLV)6)
-Koordination der Leistungserbringung inkl. Regelung der Aufgabenteilung der beteiligten Partner
-Erbringung aller erforderlichen Leistungen, für die kein geeigneter
-Kooperationspartner zur Verfügung steht
+- a) Bezeichnung der hauptverantwortlichen Trägerschaften für die operative Leistungserbringung im Sinne von § 19 dieser Verordnung
+- b) Bezeichnung der Organe, welche seitens der Gemeinden für die Ausarbeitung und die periodische Überprüfung der Leistungsaufträge und Verträge mit den hauptverantwortlichen Trägerschaften sowie für die Aufsicht über die operativen Aktivitäten zuständig sind
+- c) Bezeichnung der Organisationen, welche die Versorgung in der Zeit bis zur operativen Betriebsbereitschaft der neurechtlichen Organisationen sicherstellen
 
-Ist eine Organisation mit Leistungsauftrag der Gemeinde involviert, übernimmt sie in der Regel die Aufgaben gemäss Abs. 1.
-2
+<sup>3</sup> Die Entwürfe sind dem Departement des Innern bis Ende 2009 zur Prüfung einzureichen. Das Departement nimmt in Absprache mit dem Amt für Justiz und Gemeinden vor Ende März 2010 dazu Stellung.
 
-Wird auf Wunsch der betroffenen Person bzw. des anordnenden Arztes
-oder der anordnenden Ärztin ein anderer hauptverantwortlicher Leistungserbringer bezeichnet, besteht für die Organisation mit öffentlichem Leistungsauftrag keine Mitwirkungspflicht.
-3
+###### § 38 \* Akut- und Übergangspflege
 
-6)
+<sup>1</sup> Die Krankenversicherer beteiligen sich nach den für die übrigen Pflegeleistungen geltenden Ansätzen an den Kosten der Akut- und Übergangspflege, so lange dafür keine speziellen Tarifverträge bestehen.
 
-SR 832.112.31.
+<sup>2</sup> Für Pflegeleistungen, die auf Anordnung von Spitalärztinnen bzw. Spitalärzten im unmittelbaren Anschluss an stationäre Spitalbehandlungen durch die Pflegeabteilungen der Spitäler Schaffhausen sowie durch Organisationen mit Leistungsaufträgen der Gemeinden erbracht werden, bleibt die Einforderung von Patientenbeiträgen an die Pflegekosten während der gesetzlichen Fristen ausgeschlossen (14 Tage bei ambulanter Pflege gemäss Bundesrecht, 60 Tage bei stationärer Pflege nach kantonalem Recht).
 
-11
+<sup>3</sup> Der Kanton bzw. die Gemeinden finanzieren die Restkosten im Rahmen ihrer Zuständigkeiten.
 
-813.501
+###### § 38a \* …
 
-Kanton Schaffhausen
+###### § 39 \*
 
-Bedarfsabklärungen und Pflegeplanungen, in die mehrere Leistungserbringer involviert sind, sind auf der Basis des Systems RAI-HomeCare oder eines anderen standardisierten Systems vorzunehmen.
-4
+<sup>1</sup> Die Abschreibungen von Investitionsbeiträgen der Gemeinden an betreute Alterswohnungen, die vom Regierungsrat vor Ende 2010 als anrechenbar anerkannt wurden, bleiben bis zur vollständigen Tilgung subventionsberechtigt im Sinne des alten Rechts.
 
-3.3 Vertragsgenehmigung und Berichterstattung
-§ 26
+<sup>2</sup> Gesuche um Anerkennung von Investitionsbeiträgen, die von den Gemeinden zumindest einen Monat vor Auslaufen des alten Rechts mit allen erforderlichen Angaben eingereicht wurden, werden vom Regierungsrat noch nach dem alten Recht beurteilt.
 
-Genehmigung von Leistungsaufträgen und Verträgen
+# 7 Schlussbestimmungen
 
-Die Gemeinden reichen die Entwürfe der Leistungsaufträge und Verträge
-sowie der Planungsgrundlagen gemäss Art. 5 und 6 des Gesetzes vor der
-Beschlussfassung dem Departement des Innern zur Prüfung und Stellungnahme ein.
-1
+###### § 40 Aufhebung bisherigen Rechts
 
-Basiert die stationäre Versorgung einer Gemeinde auf Verträgen mit mehreren Heimträgern, so sind die entsprechenden Verträge gemeinsam einzureichen und gesamthaft zu beurteilen.
-2
+<sup>1</sup> Diese Verordnung ersetzt die Verordnung zum Altersbetreuungs- und Pflegegesetz vom 14. März 2000.
 
-Die Genehmigung der Leistungsaufträge und Verträge durch die Gemeinden und die Vertragspartner erfolgt unter Berücksichtigung der Stellungnahme des Departementes des Innern.
-3
+###### § 41 Inkrafttreten
 
-§ 27
+<sup>1</sup> Diese Verordnung tritt auf den 1. April 2009 in Kraft.
 
-Berichterstattung
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^7] und in die kantonale Gesetzessammlung aufzunehmen.
 
-Heime und Organisationen, die Leistungen im Sinne des KVG bzw. des
-AbPG unter Beanspruchung finanzieller Beiträge des Kantons und/oder der
-Gemeinden erbringen, stellen dem Gesundheitsamt jährlich bis Ende Juni
-nach dessen Weisungen folgende Unterlagen zu: *
-1
+Abl. 2009, S. 217
 
-a)
-b)
-c)
-d)
-e)
+# Änderungstabelle - Nach Beschluss
 
-Betriebsrechnung
-Statistik der erbrachten Leistungen
-Kennzahlen zur Aufwands- und Ertragsentwicklung der wichtigsten
-Leistungsbereiche aufgrund einer nach branchenüblichen Standards
-geführten Kostenrechnung
-Stellenplan
-Revisionsbericht (nur private Organisationen)
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 10.02.2009 | 01.04.2009 | Erlass | Erstfassung | Abl. 2009, S. 217 |
+| 15.11.2011 | 01.01.2012 | § 14 | totalrevidiert | Abl. 2011, S. 1553 |
+| 15.11.2011 | 01.01.2012 | § 16 | aufgehoben | Abl. 2011, S. 1553 |
+| 15.11.2011 | 01.01.2012 | § 25a | eingefügt | Abl. 2011, S. 1553 |
+| 15.11.2011 | 01.01.2012 | § 27 Abs. 1 | geändert | Abl. 2011, S. 1553 |
+| 15.11.2011 | 01.01.2012 | § 28 | totalrevidiert | Abl. 2011, S. 1553 |
+| 15.11.2011 | 01.01.2012 | § 29 | totalrevidiert | Abl. 2011, S. 1553 |
+| 15.11.2011 | 01.01.2012 | § 29a | eingefügt | Abl. 2011, S. 1553 |
+| 15.11.2011 | 01.01.2012 | § 29b | eingefügt | Abl. 2011, S. 1553 |
+| 15.11.2011 | 01.01.2012 | § 29c | eingefügt | Abl. 2011, S. 1553 |
+| 15.11.2011 | 01.01.2012 | § 30 | totalrevidiert | Abl. 2011, S. 1553 |
+| 15.11.2011 | 01.01.2012 | § 38 | totalrevidiert | Abl. 2011, S. 1553 |
+| 15.11.2011 | 01.01.2012 | § 38a | eingefügt | Abl. 2011, S. 1553 |
+| 15.11.2011 | 01.01.2012 | § 39 | totalrevidiert | Abl. 2011, S. 1553 |
+| 04.12.2012 | 01.01.2013 | § 23 Abs. 4 | geändert | Abl. 2012, S 1817 |
+| 03.11.2015 | 01.07.2016 | § 17 Abs. 1 | geändert | Abl. 2015, S. 1545 |
+| 24.11.2015 | 01.01.2016 | § 29a Abs. 2 | geändert | Abl. 2015, S. 1650 |
+| 15.08.2017 | 01.01.2018 | § 29 | totalrevidiert | Abl. 2017, S. 1419 |
+| 03.12.2019 | 01.01.2020 | § 38a | totalrevidiert | Abl. 2019, S. 2051 |
+| 15.12.2020 | 01.01.2021 | § 29a Abs. 1 | geändert | Abl. 2020, S. 2256 |
+| 15.12.2020 | 01.01.2021 | § 32 | totalrevidiert | Abl. 2020, S. 2256 |
+| 15.12.2020 | 01.01.2021 | § 33 | totalrevidiert | Abl. 2020, S. 2256 |
+| 04.07.2023 | 01.07.2023 | § 38a Abs. 2 | geändert | Abl. 2023, S. 1196 |
+| 04.07.2023 | 01.07.2023 | § 38a Abs. 3 | eingefügt | Abl. 2023, S. 1196 |
+| 28.11.2023 | 01.01.2024 | § 29a Abs. 2 | geändert | Abl. 2023, S. 2066 |
+| 28.11.2023 | 01.01.2024 | § 38a Abs. 1 | geändert | Abl. 2023, S. 2066 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 1 | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2 | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "1" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "1" / "Patientenbeteiligung" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "2" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "2" / "Patientenbeteiligung" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "2" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "3" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "3" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "4" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "4" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "5" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "5" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "6" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "6" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "7" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "7" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "8" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "8" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "9" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "9" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "10" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "10" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "11" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "11" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "12" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2, Tabelle, "12" / "Beitrag Gemeinden" | geändert | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29a Abs. 2<sup>bis</sup> | eingefügt | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29b Abs. 3 | eingefügt | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29b Abs. 4 | eingefügt | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29b Abs. 5 | eingefügt | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 29b Abs. 6 | eingefügt | 2024-13 |
+| 17.12.2024 | 01.01.2025 | § 38a | aufgehoben | 2024-13 |
+| 01.07.2025 | 01.08.2025 | § 2 Abs. 1, a) | aufgehoben | 2025-18 |
+| 01.07.2025 | 01.08.2025 | § 2 Abs. 1, b) | aufgehoben | 2025-18 |
+| 01.07.2025 | 01.08.2025 | § 3 Abs. 1, f) | eingefügt | 2025-18 |
+| 01.07.2025 | 01.08.2025 | § 3 Abs. 1, g) | eingefügt | 2025-18 |
+| 16.12.2025 | 01.01.2026 | § 27 Abs. 1 | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 27 Abs. 1, a) | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 27 Abs. 1, c) | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 27 Abs. 1, d) | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 27 Abs. 1, f) | eingefügt | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 27 Abs. 1, g) | eingefügt | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2 | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "1" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "1" / "Patientenbeteiligung" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "2" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "2" / "Beitrag Gemeinden" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "3" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "3" / "Beitrag Gemeinden" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "4" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "4" / "Beitrag Gemeinden" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "5" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "5" / "Beitrag Gemeinden" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "6" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "6" / "Beitrag Gemeinden" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "7" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "7" / "Beitrag Gemeinden" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "8" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "8" / "Beitrag Gemeinden" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "9" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "9" / "Beitrag Gemeinden" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "10" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "10" / "Beitrag Gemeinden" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "11" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "11" / "Beitrag Gemeinden" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "12" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2, Tabelle, "12" / "Beitrag Gemeinden" | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29a Abs. 2<sup>bis</sup> | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29b Abs. 2 | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29b Abs. 3 | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29b Abs. 4 | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 29b Abs. 5 | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 32 | Titel geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 32 Abs. 3 | geändert | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 32 Abs. 3<sup>bis</sup> | eingefügt | 2025-35 |
+| 16.12.2025 | 01.01.2026 | § 32 Abs. 4 | geändert | 2025-35 |
 
-In der Berichterstattung der hauptverantwortlichen Trägerschaften gemäss
-§ 19 Abs. 1 dieser Verordnung werden die durch Partnerorganisationen in
-ihrem Auftrag erbrachten Leistungen mit ausgewiesen.
-2
+# Änderungstabelle - Nach Artikel
 
-Die Berichterstattung der Heime und der Spitex-Organisationen kann in
-Absprache mit dem Gesundheitsamt zentralisiert über einen Branchenverband oder eine andere gemeinsam bezeichnete Stelle erfolgen.
-3
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.02.2009 | 01.04.2009 | Erstfassung | Abl. 2009, S. 217 |
+| § 2 Abs. 1, a) | 01.07.2025 | 01.08.2025 | aufgehoben | 2025-18 |
+| § 2 Abs. 1, b) | 01.07.2025 | 01.08.2025 | aufgehoben | 2025-18 |
+| § 3 Abs. 1, f) | 01.07.2025 | 01.08.2025 | eingefügt | 2025-18 |
+| § 3 Abs. 1, g) | 01.07.2025 | 01.08.2025 | eingefügt | 2025-18 |
+| § 14 | 15.11.2011 | 01.01.2012 | totalrevidiert | Abl. 2011, S. 1553 |
+| § 16 | 15.11.2011 | 01.01.2012 | aufgehoben | Abl. 2011, S. 1553 |
+| § 17 Abs. 1 | 03.11.2015 | 01.07.2016 | geändert | Abl. 2015, S. 1545 |
+| § 23 Abs. 4 | 04.12.2012 | 01.01.2013 | geändert | Abl. 2012, S 1817 |
+| § 25a | 15.11.2011 | 01.01.2012 | eingefügt | Abl. 2011, S. 1553 |
+| § 27 Abs. 1 | 15.11.2011 | 01.01.2012 | geändert | Abl. 2011, S. 1553 |
+| § 27 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 27 Abs. 1, a) | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 27 Abs. 1, c) | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 27 Abs. 1, d) | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 27 Abs. 1, f) | 16.12.2025 | 01.01.2026 | eingefügt | 2025-35 |
+| § 27 Abs. 1, g) | 16.12.2025 | 01.01.2026 | eingefügt | 2025-35 |
+| § 28 | 15.11.2011 | 01.01.2012 | totalrevidiert | Abl. 2011, S. 1553 |
+| § 29 | 15.11.2011 | 01.01.2012 | totalrevidiert | Abl. 2011, S. 1553 |
+| § 29 | 15.08.2017 | 01.01.2018 | totalrevidiert | Abl. 2017, S. 1419 |
+| § 29a | 15.11.2011 | 01.01.2012 | eingefügt | Abl. 2011, S. 1553 |
+| § 29a Abs. 1 | 15.12.2020 | 01.01.2021 | geändert | Abl. 2020, S. 2256 |
+| § 29a Abs. 1 | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2 | 24.11.2015 | 01.01.2016 | geändert | Abl. 2015, S. 1650 |
+| § 29a Abs. 2 | 28.11.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2066 |
+| § 29a Abs. 2 | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2 | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "1" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "1" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "1" / "Patientenbeteiligung" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "1" / "Patientenbeteiligung" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "2" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "2" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "2" / "Patientenbeteiligung" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "2" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "2" / "Beitrag Gemeinden" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "3" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "3" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "3" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "3" / "Beitrag Gemeinden" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "4" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "4" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "4" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "4" / "Beitrag Gemeinden" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "5" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "5" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "5" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "5" / "Beitrag Gemeinden" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "6" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "6" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "6" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "6" / "Beitrag Gemeinden" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "7" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "7" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "7" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "7" / "Beitrag Gemeinden" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "8" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "8" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "8" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "8" / "Beitrag Gemeinden" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "9" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "9" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "9" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "9" / "Beitrag Gemeinden" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "10" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "10" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "10" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "10" / "Beitrag Gemeinden" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "11" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "11" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "11" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "11" / "Beitrag Gemeinden" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "12" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "12" / "Abrechenbare Pflegekosten (Vollkosten pro Stunde)" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2, Tabelle, "12" / "Beitrag Gemeinden" | 17.12.2024 | 01.01.2025 | geändert | 2024-13 |
+| § 29a Abs. 2, Tabelle, "12" / "Beitrag Gemeinden" | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29a Abs. 2<sup>bis</sup> | 17.12.2024 | 01.01.2025 | eingefügt | 2024-13 |
+| § 29a Abs. 2<sup>bis</sup> | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29b | 15.11.2011 | 01.01.2012 | eingefügt | Abl. 2011, S. 1553 |
+| § 29b Abs. 2 | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29b Abs. 3 | 17.12.2024 | 01.01.2025 | eingefügt | 2024-13 |
+| § 29b Abs. 3 | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29b Abs. 4 | 17.12.2024 | 01.01.2025 | eingefügt | 2024-13 |
+| § 29b Abs. 4 | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29b Abs. 5 | 17.12.2024 | 01.01.2025 | eingefügt | 2024-13 |
+| § 29b Abs. 5 | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 29b Abs. 6 | 17.12.2024 | 01.01.2025 | eingefügt | 2024-13 |
+| § 29c | 15.11.2011 | 01.01.2012 | eingefügt | Abl. 2011, S. 1553 |
+| § 30 | 15.11.2011 | 01.01.2012 | totalrevidiert | Abl. 2011, S. 1553 |
+| § 32 | 15.12.2020 | 01.01.2021 | totalrevidiert | Abl. 2020, S. 2256 |
+| § 32 | 16.12.2025 | 01.01.2026 | Titel geändert | 2025-35 |
+| § 32 Abs. 3 | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 32 Abs. 3<sup>bis</sup> | 16.12.2025 | 01.01.2026 | eingefügt | 2025-35 |
+| § 32 Abs. 4 | 16.12.2025 | 01.01.2026 | geändert | 2025-35 |
+| § 33 | 15.12.2020 | 01.01.2021 | totalrevidiert | Abl. 2020, S. 2256 |
+| § 38 | 15.11.2011 | 01.01.2012 | totalrevidiert | Abl. 2011, S. 1553 |
+| § 38a | 15.11.2011 | 01.01.2012 | eingefügt | Abl. 2011, S. 1553 |
+| § 38a | 03.12.2019 | 01.01.2020 | totalrevidiert | Abl. 2019, S. 2051 |
+| § 38a | 17.12.2024 | 01.01.2025 | aufgehoben | 2024-13 |
+| § 38a Abs. 1 | 28.11.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2066 |
+| § 38a Abs. 2 | 04.07.2023 | 01.07.2023 | geändert | Abl. 2023, S. 1196 |
+| § 38a Abs. 3 | 04.07.2023 | 01.07.2023 | eingefügt | Abl. 2023, S. 1196 |
+| § 39 | 15.11.2011 | 01.01.2012 | totalrevidiert | Abl. 2011, S. 1553 |
 
-12
-
-813.501
-
-Kanton Schaffhausen
-
-4 Finanzierung
-§ 28 *
-
-Kantons- und Gemeindebeiträge
-
-Die Beiträge des Kantons an Leistungserbringer der Altersbetreuung und
-Pflege werden vom Gesundheitsamt nach den Bestimmungen des Gesetzes
-bzw. der vom Regierungsrat abgeschlossenen Leistungsvereinbarungen
-ausbezahlt.
-1
-
-Die Gemeinden bezeichnen die zuständigen Stellen für die Auszahlung der
-gesetzlichen Beiträge an Leistungserbringer ohne Leistungsauftrag.
-2
-
-§ 29 *
-
-Heimtaxen zu Lasten der Bewohnerinnen und Bewohner
-
-In den zu Lasten der Heimbewohnerinnen und Heimbewohner verrechneten Pauschalen für Hotellerie und allgemeine Grundleistungen (Art. 9 Abs. 2
-lit. a des Gesetzes) können die kalkulatorischen Vollkosten der Anlagenutzung sowie Betreuungs- und Vorhalteleistungen, die allen Heimbewohnern
-zugutekommen, mit einbezogen werden.
-1
-
-Betreuungsleistungen, die mit den Grundpauschalen gemäss Abs. 1 nicht
-gedeckt sind, können im Rahmen der nachgewiesenen Kosten im Sinne von
-Art. 9 Abs. 3 AbPG separat verrechnet werden.
-2
-
-§ 29a *
-
-Stationäre Heimpflege
-
-Pflegeleistungen in Heimen sind mit dem Pflegebedarfserhebungssystem
-BESA (LK Version 2020) oder mit interRAI (CH-Index 2016 LTCF) zu erfassen. Mit Zustimmung des Gesundheitsamtes können in begründeten Ausnahmefällen auch andere branchenübliche Systeme genutzt werden. *
-1
-
-Für Heime mit kommunalen Leistungsaufträgen werden die Finanzierungsrichtwerte im Sinne von Art. 10b Abs. 4 des Gesetzes wie folgt festgesetzt
-(Beträge in Fr. pro Pflegetag; Basis Fr. 84.00 Vollkosten je Pflegestunde): *
-2
-
-Pflegestufe Pflegebedarf Mi- Abrechenbanuten
-re Pflegekosten (Vollkosten pro Stunde)
-
-Beiträge Versicherer
-
-Patientenbeteiligung
-
-Beitrag
-Gemeinden
-
-1
-
-1–20
-
-Fr. 14.70 *
-
-Fr. 9.60
-
-Fr. 5.10 *
-
-Fr. 0.00
-
-2
-
-21–40
-
-Fr. 42.70 *
-
-Fr. 19.20
-
-Fr. 23.00 *
-
-Fr. 0.50 *
-
-3
-
-41–60
-
-Fr. 70.70 *
-
-Fr. 28.80
-
-Fr. 23.00
-
-Fr. 18.90 *
-
-4
-
-61–80
-
-Fr. 98.70 *
-
-Fr. 38.40
-
-Fr. 23.00
-
-Fr. 37.30 *
-
-13
-
-813.501
-
-Kanton Schaffhausen
-
-Pflegestufe Pflegebedarf Mi- Abrechenbanuten
-re Pflegekosten (Vollkosten pro Stunde)
-
-Beiträge Versicherer
-
-Patientenbeteiligung
-
-Beitrag
-Gemeinden
-
-5
-
-81–100
-
-Fr. 126.70 *
-
-Fr. 48.00
-
-Fr. 23.00
-
-Fr. 55.70 *
-
-6
-
-101–120
-
-Fr. 154.70 *
-
-Fr. 57.60
-
-Fr. 23.00
-
-Fr. 74.10 *
-
-7
-
-121–140
-
-Fr. 182.70 *
-
-Fr. 67.20
-
-Fr. 23.00
-
-Fr. 92.50 *
-
-8
-
-141–160
-
-Fr. 210.70 *
-
-Fr. 76.80
-
-Fr. 23.00
-
-Fr. 110.90 *
-
-9
-
-161–180
-
-Fr. 238.70 *
-
-Fr. 86.40
-
-Fr. 23.00
-
-Fr. 129.30 *
-
-10
-
-181–200
-
-Fr. 266.70 *
-
-Fr. 96.00
-
-Fr. 23.00
-
-Fr. 147.70 *
-
-11
-
-201–220
-
-Fr. 294.70 *
-
-Fr. 105.60
-
-Fr. 23.00
-
-Fr. 166.10 *
-
-12
-
-über 220
-
-Fr. 322.70 *
-
-Fr. 115.20
-
-Fr. 23.00
-
-Fr. 184.50 *
-
-Die Sätze in Abs. 2 gelten auch für das Wohnheim Sonnmatt AG. Für das
-Wohnheim Frohberg GmbH gelten abweichend von Abs. 2 Sätze auf Basis
-von Fr. 62.00 Vollkosten je Pflegestunde. *
-2bis
-
-Bei Heimen, deren Pflegekosten mit den Ansätzen gemäss Abs. 2 nicht finanziert werden können, ist die Finanzierungslücke mit Zusatzbeiträgen der
-auftraggebenden Gemeinden zu schliessen. Die Vertrags- bzw. Trägergemeinden regeln die Einzelheiten.
-3
-
-Bei Heimen mit ausserordentlich günstigen Betriebskosten können die
-Gemeindebeiträge an die Pflegekosten durch Beschluss der Standortgemeinde um maximal Fr. 5.00 pro Tag unter die Werte gemäss Abs. 2 gesenkt werden, wenn bei angemessenen Taxen ein ausgeglichenes Rechnungsergebnis gleichwohl erwartet werden kann.
-4
-
-Für Heime mit Leistungsauftrag des Kantons sowie für zugelassene Anbieter ohne öffentlichen Leistungsauftrag werden die Kantons- bzw. Gemeindebeiträge vom Regierungsrat im Sinne von Art. 10b Abs. 1 des Gesetzes auf
-deren Antrag hin separat festgelegt.
-5
-
-§ 29b *
-
-Pflege zu Hause durch Anbieter ohne Leistungsauftrag
-
-Die Gemeindebeiträge zur Restfinanzierung ambulanter Pflegeleistungen
-gemäss Art. 7 Abs. 2 KLV durch zugelassene Anbieter ohne öffentlichen
-Leistungsauftrag werden auf deren begründeten Antrag hin durch separaten
-Beschluss des Regierungsrates festgelegt.
-1
-
-14
-
-Kanton Schaffhausen
-
-813.501
-
-Die Abrechnungen der Leistungserbringer sind den von den Wohngemeinden der Klientinnen bzw. Klienten bezeichneten Stellen einzureichen. Neben
-den Forderungen an die Gemeinden sind die gegenüber den Versicherern
-und den Klientinnen bzw. Klienten gemäss KVG verrechneten Beiträge differenziert auszuweisen.
-2
-
-Für die Restfinanzierung ambulanter Pflegeleistungen, die durch Anbieter
-ohne Leistungsauftrag der Gemeinden erbracht werden, gilt - soweit kein
-Spezialtarif festgelegt wurde - der Satz von Fr. 24.00 pro Pflegestunde (Fr.
-2.00 je 5-Minuten-Einheit). *
-3
-
-Für die Restfinanzierung ambulanter Pflegeleistungen gemäss Art. 7 Abs.
-2 lit. c KLV (Massnahmen der Grundpflege), die durch pflegende Angehörige
-bzw. pflegende Bezugspersonen erbracht werden, gelten Pflegerestkosten
-in der Höhe von Fr. 18.00 pro Pflegestunde (Fr. 1.50 je 5-Minuten-Einheit). *
-4
-
-Für die Restfinanzierung der Spitalexternen Onkologiepflege (SEOP) der
-Krebsliga Schaffhausen und der psychiatrischen Spitex ALPHA-Pflege gelten Pflegerestkosten in der Höhe von Fr. 54.00 pro Pflegestunde (Fr. 4.50 je
-5-Minuten-Einheit). *
-5
-
-Für die Stiftung Joël Kinderspitex und Stiftung Kifa Schweiz werden Vollkosten in der Höhe von Fr. 128.00 pro Pflegestunde anerkannt. Weitere Kinderspitex-Organisationen können diese Kosten per Kooperationsvertrag
-i.S.v. § 19 Abs. 1 dieser Verordnung über die Spitex-Organisationen mit
-Leistungsvertrag der Gemeinden vereinbaren und abwickeln. Zur Berechnung der Pflegerestkosten sind von den Pflegevollkosten die Beiträge der
-Krankenversicherer und Klientinnen und Klienten abzuziehen. *
-6
-
-§ 29c *
-
-Patientenbeiträge an die Pflegekosten
-
-Sind mehrere Leistungserbringer in die ambulante Pflege einer Person involviert, stehen die zulässigen Patientenbeiträge an die Pflegekosten in der
-Regel jenem Leistungserbringer zu, der die Koordination im Sinne von § 25a
-sicherstellt und die Pflegeleistungen ausserhalb der Normalarbeitszeiten erbringt. Abweichende Regelungen sind zwischen den involvierten Partnern
-ausdrücklich zu vereinbaren.
-1
-
-Beim Übertritt einer Person von einer stationären Pflege-Institution in eine
-andere kann der Patientenbeitrag von der abgebenden Institution in Rechnung gestellt werden.
-2
-
-15
-
-813.501
-§ 30 *
-
-Kanton Schaffhausen
-Gemeindebeiträge an die Spitäler Schaffhausen
-
-Bei Patientinnen und Patienten in der Zuständigkeit der Gemeinden, die in
-den Spitälern Schaffhausen gepflegt werden, leisten die Gemeinden Beiträge in der Höhe von 120% der Beiträge gemäss § 29a Abs. 1.
-1
-
-§ 31
-
-Kantonsbeiträge an die Gemeinden
-
-Die Kantonsbeiträge gemäss Art. 12 des Gesetzes werden durch das Gesundheitsamt aufgrund der von den Gemeinden beigebrachten Angaben ermittelt. Die Angaben sind nach den Weisungen des Gesundheitsamtes unter
-Beilage der Gemeinderechnung vor Ende Juli des Folgejahres einzureichen.
-1
-
-2
-
-Die Auszahlung der Beiträge erfolgt vor Ende Oktober.
-
-§ 32 *
-
-Rechnungslegung der Gemeinden und Heime mit Leistungsauftrag
-
-In den Gemeinderechnungen sind alle anrechenbaren Leistungen im Sinne
-von Art. 12 des Gesetzes transparent und nachvollziehbar auszuweisen.
-Dies betrifft auch allfällige Betriebsgewinne und Rückzahlungen im Sinne
-von Art. 12 Abs. 4 des Gesetzes, Fondsbestände und ungetilgte Anlagewerte, die über die Investitionsrechnung finanziert wurden (Bestandesrechnung), Abschreibungen und Zinsen (Art. 12 Abs. 5 des Gesetzes) sowie
-Taxermässigungen i.S.v. Art. 10 Abs. 2 des Gesetzes.
-1
-
-Bei kommunalen Heimen, deren Mittel im Rahmen der Gemeinderechnung
-verwaltet werden, darf der angerechnete Zins den vom Bundesamt für das
-Wohnungswesen festgelegten hypothekarischen Referenzzinssatz nicht
-übersteigen.
-2
-
-Die Rechnungen der Alters- und Pflegeheime (KVG-Heime) sind nach den
-aktuellen Normen des Branchenverbandes curaviva zu führen. Insbesondere finden folgende Handbücher der curaviva Schweiz Anwendung:
-3
-
-a)
-b)
-c)
-
-Handbuch Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime
-Handbuch Anlagebuchhaltung für Alters- und Pflegeheime
-Kontenrahmen für Alters- und Pflegeheime
-
-Das Gesundheitsamt ist ermächtigt, zusätzliche Weisungen zur Rechnungslegung, Datenerhebung und Ermittlung der KVG-pflichtigen Pflegekosten der Heime zu erlassen.
-4
-
-16
-
-Kanton Schaffhausen
-§ 33 *
-
-813.501
-
-Fonds-Einlagen, Defizitabwicklung
-
-Einlagen in zweckgebundene Fonds für die bauliche Erneuerung kommunaler Heime im Sinne von Art. 12 Abs. 5 lit. c des Gesetzes sind anrechenbar bis maximal Fr. 12'000.00 pro Heimplatz und Jahr bis zu einem maximalen Fondsbestand von Fr. 400'000.00 pro Heimplatz. Bei Heimen, deren
-Betriebsrechnung ein Defizit ausweist, sind keine Einlagen anrechenbar. Defizite sind prioritär über Fondsentnahmen auszugleichen. Ist dies nicht möglich, erfolgt ein Ausgleich über die auftraggebenden Gemeinden gemäss
-Art. 10 b Abs. 5 AbPG.
-1
-
-5 Übergangsbestimmungen
-§ 34
-
-Zuständigkeiten
-
-Die Gemeinden bezeichnen die zuständigen Stellen gemäss § 4 dieser
-Verordnung bis Ende 2009.
-1
-
-§ 35
-
-Betriebsbewilligungen für Heime
-
-Betriebsbewilligungen für Heime, die vor Inkrafttreten dieser Verordnung
-erteilt wurden, behalten ihre Gültigkeit.
-1
-
-Die Voraussetzungen gemäss § 7 und § 8 dieser Verordnung, soweit sie
-die bisherigen Anforderungen übersteigen, sind spätestens Ende 2010 zu
-erfüllen. Das Departement des Innern kann in begründeten Fällen und auf
-Antrag Ausnahmen genehmigen.
-2
-
-§ 36
-
-Leistungsaufträge und Verträge mit Heimen
-
-Die Entwürfe der Versorgungsplanungen sowie die Leistungsaufträge und
-Verträge für Heime sind dem Departement des Innern vor dem 31. Dezember 2009 zur Prüfung im Sinne vom § 27 Abs. 1 dieser Verordnung einzureichen.
-1
-
-Das Departement entscheidet über eine allfällige Erstreckung der Frist und
-über das weitere Vorgehen nach Vorliegen der neuen bundesrechtlichen Bestimmungen zur Pflegefinanzierung gemäss KVG.
-2
-
-Die Rechnungen der Heime sind spätestens per 1. Januar 2010 nach den
-Normen des Branchenverbandes curaviva zu führen.
-3
-
-17
-
-813.501
-§ 37
-
-Kanton Schaffhausen
-Versorgungsregionen der Hilfe und Pflege zu Hause
-
-Die Gemeinden erarbeiten gemeinsam pro Versorgungsregion bis Ende
-2009 die Entwürfe der Verbandsordnungen bzw. Verträge im Sinne von § 18
-dieser Verordnung.
-1
-
-Die Entwürfe basieren auf geklärten Grundsätzen insbesondere in den folgenden Belangen:
-2
-
-a)
-b)
-
-c)
-
-Bezeichnung der hauptverantwortlichen Trägerschaften für die operative Leistungserbringung im Sinne von § 19 dieser Verordnung
-Bezeichnung der Organe, welche seitens der Gemeinden für die Ausarbeitung und die periodische Überprüfung der Leistungsaufträge
-und Verträge mit den hauptverantwortlichen Trägerschaften sowie für
-die Aufsicht über die operativen Aktivitäten zuständig sind
-Bezeichnung der Organisationen, welche die Versorgung in der Zeit
-bis zur operativen Betriebsbereitschaft der neurechtlichen Organisationen sicherstellen
-
-Die Entwürfe sind dem Departement des Innern bis Ende 2009 zur Prüfung
-einzureichen. Das Departement nimmt in Absprache mit dem Amt für Justiz
-und Gemeinden vor Ende März 2010 dazu Stellung.
-3
-
-§ 38 *
-
-Akut- und Übergangspflege
-
-Die Krankenversicherer beteiligen sich nach den für die übrigen Pflegeleistungen geltenden Ansätzen an den Kosten der Akut- und Übergangspflege,
-so lange dafür keine speziellen Tarifverträge bestehen.
-1
-
-Für Pflegeleistungen, die auf Anordnung von Spitalärztinnen bzw.
-Spitalärzten im unmittelbaren Anschluss an stationäre Spitalbehandlungen
-durch die Pflegeabteilungen der Spitäler Schaffhausen sowie durch Organisationen mit Leistungsaufträgen der Gemeinden erbracht werden, bleibt die
-Einforderung von Patientenbeiträgen an die Pflegekosten während der gesetzlichen Fristen ausgeschlossen (14 Tage bei ambulanter Pflege gemäss
-Bundesrecht, 60 Tage bei stationärer Pflege nach kantonalem Recht).
-2
-
-Der Kanton bzw. die Gemeinden finanzieren die Restkosten im Rahmen ihrer Zuständigkeiten.
-3
-
-§ 38a *
-
-18
-
-…
-
-Kanton Schaffhausen
-
-813.501
-
-§ 39 *
-Die Abschreibungen von Investitionsbeiträgen der Gemeinden an betreute
-Alterswohnungen, die vom Regierungsrat vor Ende 2010 als anrechenbar
-anerkannt wurden, bleiben bis zur vollständigen Tilgung subventionsberechtigt im Sinne des alten Rechts.
-1
-
-Gesuche um Anerkennung von Investitionsbeiträgen, die von den Gemeinden zumindest einen Monat vor Auslaufen des alten Rechts mit allen erforderlichen Angaben eingereicht wurden, werden vom Regierungsrat noch
-nach dem alten Recht beurteilt.
-2
-
-7 Schlussbestimmungen
-§ 40
-
-Aufhebung bisherigen Rechts
-
-Diese Verordnung ersetzt die Verordnung zum Altersbetreuungs- und Pflegegesetz vom 14. März 2000.
-1
-
-§ 41
-1
-
-Inkrafttreten
-
-Diese Verordnung tritt auf den 1. April 2009 in Kraft.
-
-Sie ist im Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlung aufzunehmen.
-2
-
-7)
-
-Amtsblatt 2009, S. 217.
-
-19
-
-813.501
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss Inkrafttreten Element
-
-Änderung
-
-10.02.2009 01.04.2009
-
-Erlass
-
-Erstfassung Abl. 2009, S. 217
-
-15.11.2011 01.01.2012
-
-§ 14
-
-totalrevidiert Abl. 2011, S.
-1553
-
-15.11.2011 01.01.2012
-
-§ 16
-
-aufgehoben Abl. 2011, S.
-1553
-
-15.11.2011 01.01.2012
-
-§ 25a
-
-eingefügt
-
-Abl. 2011, S.
-1553
-
-15.11.2011 01.01.2012
-
-§ 27 Abs. 1
-
-geändert
-
-Abl. 2011, S.
-1553
-
-15.11.2011 01.01.2012
-
-§ 28
-
-totalrevidiert Abl. 2011, S.
-1553
-
-15.11.2011 01.01.2012
-
-§ 29
-
-totalrevidiert Abl. 2011, S.
-1553
-
-15.11.2011 01.01.2012
-
-§ 29a
-
-eingefügt
-
-Abl. 2011, S.
-1553
-
-15.11.2011 01.01.2012
-
-§ 29b
-
-eingefügt
-
-Abl. 2011, S.
-1553
-
-15.11.2011 01.01.2012
-
-§ 29c
-
-eingefügt
-
-Abl. 2011, S.
-1553
-
-15.11.2011 01.01.2012
-
-§ 30
-
-totalrevidiert Abl. 2011, S.
-1553
-
-15.11.2011 01.01.2012
-
-§ 38
-
-totalrevidiert Abl. 2011, S.
-1553
-
-15.11.2011 01.01.2012
-
-§ 38a
-
-eingefügt
-
-15.11.2011 01.01.2012
-
-§ 39
-
-totalrevidiert Abl. 2011, S.
-1553
-
-04.12.2012 01.01.2013
-
-§ 23 Abs. 4
-
-geändert
-
-Abl. 2012, S 1817
-
-03.11.2015 01.07.2016
-
-§ 17 Abs. 1
-
-geändert
-
-Abl. 2015, S.
-1545
-
-24.11.2015 01.01.2016
-
-§ 29a Abs. 2
-
-geändert
-
-Abl. 2015, S.
-1650
-
-15.08.2017 01.01.2018
-
-§ 29
-
-totalrevidiert Abl. 2017, S.
-1419
-
-03.12.2019 01.01.2020
-
-§ 38a
-
-totalrevidiert Abl. 2019, S.
-2051
-
-15.12.2020 01.01.2021
-
-§ 29a Abs. 1
-
-geändert
-
-20
-
-Fundstelle
-
-Abl. 2011, S.
-1553
-
-Abl. 2020, S.
-2256
-
-813.501
-
-Kanton Schaffhausen
-Beschluss Inkrafttreten Element
-
-Änderung
-
-15.12.2020 01.01.2021
-
-§ 32
-
-totalrevidiert Abl. 2020, S.
-2256
-
-Fundstelle
-
-15.12.2020 01.01.2021
-
-§ 33
-
-totalrevidiert Abl. 2020, S.
-2256
-
-04.07.2023 01.07.2023
-
-§ 38a Abs. 2
-
-geändert
-
-Abl. 2023, S.
-1196
-
-04.07.2023 01.07.2023
-
-§ 38a Abs. 3
-
-eingefügt
-
-Abl. 2023, S.
-1196
-
-28.11.2023 01.01.2024
-
-§ 29a Abs. 2
-
-geändert
-
-Abl. 2023, S.
-2066
-
-28.11.2023 01.01.2024
-
-§ 38a Abs. 1
-
-geändert
-
-Abl. 2023, S.
-2066
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 1
-
-geändert
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2
-
-geändert
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "1" / "Abre- geändert
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "1" / "Patien- geändert
-tenbeteiligung"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "2" / "Abre- geändert
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "2" / "Patien- geändert
-tenbeteiligung"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "2" / "Beitrag geändert
-Gemeinden"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "3" / "Abre- geändert
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "3" / "Beitrag geändert
-Gemeinden"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "4" / "Abre- geändert
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "4" / "Beitrag geändert
-Gemeinden"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "5" / "Abre- geändert
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "5" / "Beitrag geändert
-Gemeinden"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "6" / "Abre- geändert
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-2024-13
-
-21
-
-813.501
-
-Kanton Schaffhausen
-
-Beschluss Inkrafttreten Element
-
-Änderung
-
-Fundstelle
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "6" / "Beitrag geändert
-Gemeinden"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "7" / "Abre- geändert
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "7" / "Beitrag geändert
-Gemeinden"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "8" / "Abre- geändert
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "8" / "Beitrag geändert
-Gemeinden"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "9" / "Abre- geändert
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "9" / "Beitrag geändert
-Gemeinden"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "10" / "Abre- geändert
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "10" / "Beitrag Gemeinden"
-
-geändert
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "11" / "Abre- geändert
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "11" / "Beitrag Gemeinden"
-
-geändert
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "12" / "Abre- geändert
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2, Tabelle, "12" / "Beitrag Gemeinden"
-
-geändert
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29a Abs. 2bis
-
-eingefügt
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29b Abs. 3
-
-eingefügt
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29b Abs. 4
-
-eingefügt
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29b Abs. 5
-
-eingefügt
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 29b Abs. 6
-
-eingefügt
-
-2024-13
-
-17.12.2024 01.01.2025
-
-§ 38a
-
-aufgehoben 2024-13
-
-01.07.2025 01.08.2025
-
-§ 2 Abs. 1, a)
-
-aufgehoben 2025-18
-
-01.07.2025 01.08.2025
-
-§ 2 Abs. 1, b)
-
-aufgehoben 2025-18
-
-01.07.2025 01.08.2025
-
-§ 3 Abs. 1, f)
-
-eingefügt
-
-2025-18
-
-01.07.2025 01.08.2025
-
-§ 3 Abs. 1, g)
-
-eingefügt
-
-2025-18
-
-22
-
-813.501
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
-
-Erlass
-
-10.02.2009 01.04.2009
-
-Erstfassung Abl. 2009, S. 217
-
-§ 2 Abs. 1, a)
-
-01.07.2025 01.08.2025
-
-aufgehoben 2025-18
-
-§ 2 Abs. 1, b)
-
-01.07.2025 01.08.2025
-
-aufgehoben 2025-18
-
-§ 3 Abs. 1, f)
-
-01.07.2025 01.08.2025
-
-eingefügt
-
-2025-18
-
-§ 3 Abs. 1, g)
-
-01.07.2025 01.08.2025
-
-eingefügt
-
-2025-18
-
-§ 14
-
-15.11.2011 01.01.2012
-
-totalrevidiert Abl. 2011, S.
-1553
-
-§ 16
-
-15.11.2011 01.01.2012
-
-aufgehoben Abl. 2011, S.
-1553
-
-§ 17 Abs. 1
-
-03.11.2015 01.07.2016
-
-geändert
-
-Abl. 2015, S.
-1545
-
-§ 23 Abs. 4
-
-04.12.2012 01.01.2013
-
-geändert
-
-Abl. 2012, S 1817
-
-§ 25a
-
-15.11.2011 01.01.2012
-
-eingefügt
-
-Abl. 2011, S.
-1553
-
-§ 27 Abs. 1
-
-15.11.2011 01.01.2012
-
-geändert
-
-Abl. 2011, S.
-1553
-
-§ 28
-
-15.11.2011 01.01.2012
-
-totalrevidiert Abl. 2011, S.
-1553
-
-§ 29
-
-15.11.2011 01.01.2012
-
-totalrevidiert Abl. 2011, S.
-1553
-
-§ 29
-
-15.08.2017 01.01.2018
-
-totalrevidiert Abl. 2017, S.
-1419
-
-§ 29a
-
-15.11.2011 01.01.2012
-
-eingefügt
-
-Abl. 2011, S.
-1553
-
-§ 29a Abs. 1
-
-15.12.2020 01.01.2021
-
-geändert
-
-Abl. 2020, S.
-2256
-
-§ 29a Abs. 1
-
-17.12.2024 01.01.2025
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2
-
-24.11.2015 01.01.2016
-
-geändert
-
-Abl. 2015, S.
-1650
-
-§ 29a Abs. 2
-
-28.11.2023 01.01.2024
-
-geändert
-
-Abl. 2023, S.
-2066
-
-§ 29a Abs. 2
-
-17.12.2024 01.01.2025
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "1" / "Abre- 17.12.2024 01.01.2025
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "1" / "Patien- 17.12.2024 01.01.2025
-tenbeteiligung"
-
-geändert
-
-2024-13
-
-23
-
-813.501
-Element
-
-Kanton Schaffhausen
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
-
-§ 29a Abs. 2, Tabelle, "2" / "Abre- 17.12.2024 01.01.2025
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "2" / "Patien- 17.12.2024 01.01.2025
-tenbeteiligung"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "2" / "Beitrag 17.12.2024 01.01.2025
-Gemeinden"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "3" / "Abre- 17.12.2024 01.01.2025
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "3" / "Beitrag 17.12.2024 01.01.2025
-Gemeinden"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "4" / "Abre- 17.12.2024 01.01.2025
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "4" / "Beitrag 17.12.2024 01.01.2025
-Gemeinden"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "5" / "Abre- 17.12.2024 01.01.2025
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "5" / "Beitrag 17.12.2024 01.01.2025
-Gemeinden"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "6" / "Abre- 17.12.2024 01.01.2025
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "6" / "Beitrag 17.12.2024 01.01.2025
-Gemeinden"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "7" / "Abre- 17.12.2024 01.01.2025
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "7" / "Beitrag 17.12.2024 01.01.2025
-Gemeinden"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "8" / "Abre- 17.12.2024 01.01.2025
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "8" / "Beitrag 17.12.2024 01.01.2025
-Gemeinden"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "9" / "Abre- 17.12.2024 01.01.2025
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "9" / "Beitrag 17.12.2024 01.01.2025
-Gemeinden"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "10" / "Abre- 17.12.2024 01.01.2025
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-geändert
-
-2024-13
-
-24
-
-813.501
-
-Kanton Schaffhausen
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
-
-§ 29a Abs. 2, Tabelle, "10" / "Beitrag Gemeinden"
-
-17.12.2024 01.01.2025
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "11" / "Abre- 17.12.2024 01.01.2025
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "11" / "Beitrag Gemeinden"
-
-17.12.2024 01.01.2025
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "12" / "Abre- 17.12.2024 01.01.2025
-chenbare Pflegekosten (Vollkosten
-pro Stunde)"
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2, Tabelle, "12" / "Beitrag Gemeinden"
-
-17.12.2024 01.01.2025
-
-geändert
-
-2024-13
-
-§ 29a Abs. 2bis
-
-17.12.2024 01.01.2025
-
-eingefügt
-
-2024-13
-
-§ 29b
-
-15.11.2011 01.01.2012
-
-eingefügt
-
-Abl. 2011, S.
-1553
-
-§ 29b Abs. 3
-
-17.12.2024 01.01.2025
-
-eingefügt
-
-2024-13
-
-§ 29b Abs. 4
-
-17.12.2024 01.01.2025
-
-eingefügt
-
-2024-13
-
-§ 29b Abs. 5
-
-17.12.2024 01.01.2025
-
-eingefügt
-
-2024-13
-
-§ 29b Abs. 6
-
-17.12.2024 01.01.2025
-
-eingefügt
-
-2024-13
-
-§ 29c
-
-15.11.2011 01.01.2012
-
-eingefügt
-
-Abl. 2011, S.
-1553
-
-§ 30
-
-15.11.2011 01.01.2012
-
-totalrevidiert Abl. 2011, S.
-1553
-
-§ 32
-
-15.12.2020 01.01.2021
-
-totalrevidiert Abl. 2020, S.
-2256
-
-§ 33
-
-15.12.2020 01.01.2021
-
-totalrevidiert Abl. 2020, S.
-2256
-
-§ 38
-
-15.11.2011 01.01.2012
-
-totalrevidiert Abl. 2011, S.
-1553
-
-§ 38a
-
-15.11.2011 01.01.2012
-
-eingefügt
-
-§ 38a
-
-03.12.2019 01.01.2020
-
-totalrevidiert Abl. 2019, S.
-2051
-
-§ 38a
-
-17.12.2024 01.01.2025
-
-aufgehoben 2024-13
-
-§ 38a Abs. 1
-
-28.11.2023 01.01.2024
-
-geändert
-
-Abl. 2023, S.
-2066
-
-§ 38a Abs. 2
-
-04.07.2023 01.07.2023
-
-geändert
-
-Abl. 2023, S.
-1196
-
-§ 38a Abs. 3
-
-04.07.2023 01.07.2023
-
-eingefügt
-
-Abl. 2023, S.
-1196
-
-§ 39
-
-15.11.2011 01.01.2012
-
-totalrevidiert Abl. 2011, S.
-1553
-
-Abl. 2011, S.
-1553
-
-25
-
-813.501
-
-26
-
-Kanton Schaffhausen
+[^1]: SHR 813.500.
+[^2]: SR 832.10.
+[^3]: SHR 850.200.
+[^4]: SHR 120.100.
+[^5]: SR 832.112.31.
+[^6]: SR 832.112.31.
+[^7]: Amtsblatt 2009, S. 217.
