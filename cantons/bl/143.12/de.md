@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.12"
 title: "Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/254643/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257075/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3164"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Volkswirtschafts- und Gesundheitsdirektion
-Vom 26. Juni 2018 (Stand 1. Januar 2025)
+Vom 26. Juni 2018 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 20 Abs. 4, § 21 Abs. 1 und § 24 Abs. 1 des Gesetzes über die
 Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft,
@@ -322,17 +322,15 @@ GS 2018.048
 § 23
 Organisation
 1
-Das AfG gliedert sich neben einem allfälligen Stabsdienst in folgende Abteilungen:
+Das AfG gliedert sich neben einem Stabsdienst in folgende Abteilungen:
 a.
-Alter;
-b.
 Gesundheitsförderung;
+b.
+Gesundheitsversorgung;
 c.
 Heilmittel;
 d.
-Medizinische Dienste;
-e.
-Spitäler und Therapieeinrichtungen.
+Medizinische Dienste.
 § 24
 Aufgaben
 1
@@ -428,6 +426,16 @@ geändert
 
 GS 2024.074
 
+21.10.2025
+
+01.01.2026
+
+§ 23 Abs. 1
+
+totalrevidiert
+
+GS 2025.056
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.048
@@ -516,6 +524,16 @@ GS 2024.074
 geändert
 
 GS 2023.039
+
+§ 23 Abs. 1
+
+21.10.2025
+
+01.01.2026
+
+totalrevidiert
+
+GS 2025.056
 
 * Änderungstabellen am Schluss des Erlasses
 
