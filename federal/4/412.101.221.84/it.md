@@ -4,8 +4,8 @@ sr: "412.101.221.84"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/658"
 title: "Ordinanza della SEFRI del 23 agosto 2012 sulla formazione professionale di base Autista di veicoli pesanti con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/658/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2012-658-20240401-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/658/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2012-658-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Autista di veicoli pesanti <br>con attestato federale di capacità (AFC)
 
-del 23 agosto 2012 (Stato 1° aprile 2024)
+del 23 agosto 2012 (Stato 1° gennaio 2026)
 
 | 73304 | Autista di veicoli pesanti AFC Strassentransportfachfrau EFZ/ Strassentransportfachmann EFZ Conductrice de véhicules lourd CFC/ Conducteur de véhicules lourds CFC |
 |---|---|
@@ -140,7 +140,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -157,9 +157,9 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 
 <sup>1</sup> L’azienda di tirocinio è responsabile delle lezioni di guida della persona in formazione.
 
-<sup>2</sup> *...*[^9]
+<sup>2</sup> *...*[^10]
 
-<sup>3</sup> Le lezioni di guida si svolgono conformemente all’articolo 15 della legge del 19 dicembre 1958[^10] sulla circolazione stradale e agli articoli 6 capoversi 2 e 2<sup>ter</sup> nonché 17 capoverso 5 lettera c dell’ordinanza del 27 ottobre 1976[^11] sull’ammissione alla circolazione.[^12]
+<sup>3</sup> Le lezioni di guida si svolgono conformemente all’articolo 15 della legge del 19 dicembre 1958[^11] sulla circolazione stradale e agli articoli 6 capoversi 2 e 2<sup>ter</sup> nonché 17 capoverso 5 lettera c dell’ordinanza del 27 ottobre 1976[^12] sull’ammissione alla circolazione.[^13]
 
 <sup>4</sup> I costi per le lezioni di guida e per il primo esame di guida di ogni categoria sono a carico dell’azienda di tirocinio.
 
@@ -218,8 +218,8 @@ Le persone in formazione devono inoltre aver superato i seguenti esami prima del
 - b. esame di conducente di carrelli elevatori;
 - c.
   esame per il trasporto di merci pericolose secondo:
-  - 1. l’ordinanza del 29 novembre 2002[^13] concernente il trasporto di merci pericolose su strada (SDR),
-  - 2. l’accordo europeo del 30 settembre 1957[^14] relativo al trasportointernazionale su strada delle merci pericolose (ADR).
+  - 1. l’ordinanza del 29 novembre 2002[^14] concernente il trasporto di merci pericolose su strada (SDR),
+  - 2. l’accordo europeo del 30 settembre 1957[^15] relativo al trasportointernazionale su strada delle merci pericolose (ADR).
 
 ###### Art. 16 Oggetto
 
@@ -233,7 +233,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito (LPP) della durata di 12–16 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di cinque ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di un’ora;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^15] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^16] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^17].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -267,7 +267,7 @@ Per il calcolo della nota complessiva valgono le note sotto elencate con la segu
 
 ###### Art. 20 Caso particolare
 
-<sup>1</sup> Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza, viene meno la nota relativa all’insegnamento professionale. I titolari di un certificato di capacità ai sensi dell’ordinanza sull’ammissione degli autisti (OAut)[^16] devono svolgere l’intera procedura di qualificazione.
+<sup>1</sup> Per le persone che hanno assolto la formazione al di fuori di un ciclo di formazione regolamentato e che hanno sostenuto l’esame finale secondo la presente ordinanza, viene meno la nota relativa all’insegnamento professionale. I titolari di un certificato di capacità ai sensi dell’ordinanza sull’ammissione degli autisti (OAut)[^18] devono svolgere l’intera procedura di qualificazione.
 
 <sup>2</sup>
 
@@ -324,8 +324,8 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 17 settembre 2003[^17] concernente il tirocinio e l’esame finale di tirocinio – conducente di autocarri;
-- b. il programma del 17 settembre 2003[^18] d’insegnamento professionale – conducente di autocarri.
+- a. il regolamento del 17 settembre 2003[^19] concernente il tirocinio e l’esame finale di tirocinio – conducente di autocarri;
+- b. il programma del 17 settembre 2003[^20] d’insegnamento professionale – conducente di autocarri.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 12 gennaio 1995 concernente i corsi d’introduzione per conducenti di autocarri qualificati.
 
@@ -349,13 +349,15 @@ Sono abrogati:
 [^6]: Nuovo testo giusta il n. II 133 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: Abrogato dal n. I dell’O della SEFRI del 26 mar. 2021, con effetto dal 1° mag. 2021 (RU 2021 179).
-[^10]: RS 741.01
-[^11]: RS 741.51
-[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 10 ago. 2023, in vigore dal 1° ott. 2023 (RU 2023 471).
-[^13]: RS 741.621
-[^14]: RS 0.741.621
-[^15]: RS 412.101.241
-[^16]: RS 741.521
-[^17]: FF 2003 6164
-[^18]: FF 2003 6164
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: Abrogato dal n. I dell’O della SEFRI del 26 mar. 2021, con effetto dal 1° mag. 2021 (RU 2021 179).
+[^11]: RS 741.01
+[^12]: RS 741.51
+[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 10 ago. 2023, in vigore dal 1° ott. 2023 (RU 2023 471).
+[^14]: RS 741.621
+[^15]: RS 0.741.621
+[^16]: RS 412.101.241
+[^17]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^18]: RS 741.521
+[^19]: FF 2003 6164
+[^20]: FF 2003 6164

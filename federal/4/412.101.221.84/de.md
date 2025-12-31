@@ -4,8 +4,8 @@ sr: "412.101.221.84"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/658"
 title: "Verordnung des SBFI vom 23. August 2012 über die berufliche Grundbildung Strassentransportfachfrau/Strassentransportfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/658/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2012-658-20240401-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/658/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2012-658-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<br>über die berufliche Grundbildung <br>Strassentransportfachfrau/Strassentransportfachmann <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 23. August 2012 (Stand am 1. April 2024)
+vom 23. August 2012 (Stand am 1. Januar 2026)
 
 | 73304 | Strassentransportfachfrau EFZ/ Strassentransportfachmann EFZ Conductrice de véhicules lourds CFC/ Conducteur de véhicules lourds CFC Autista di veicoli pesanti AFC |
 |---|---|
@@ -140,7 +140,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 9 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten Grundbildung
 
@@ -157,9 +157,9 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 
 <sup>1</sup> Der Lehrbetrieb ist für den Fahrunterricht der Lernenden verantwortlich.
 
-<sup>2</sup> …[^9]
+<sup>2</sup> …[^10]
 
-<sup>3</sup> Lernfahrten richten sich nach Artikel 15 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^10] sowie nach den Artikeln 6 Absätze 2 und 2<sup>ter</sup> sowie 17 Absatz 5 Buchstabe c der Verkehrszulassungsverordnung vom 27. Oktober 1976[^11].[^12]
+<sup>3</sup> Lernfahrten richten sich nach Artikel 15 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^11] sowie nach den Artikeln 6 Absätze 2 und 2<sup>ter</sup> sowie 17 Absatz 5 Buchstabe c der Verkehrszulassungsverordnung vom 27. Oktober 1976[^12].[^13]
 
 <sup>4</sup> Die Kosten für den Fahrunterricht sowie die erste Führerprüfung jeder Kategorie übernimmt der Lehrbetrieb.
 
@@ -218,8 +218,8 @@ Eine lernende Person muss zudem vor dem 15. April im Jahr des Qualifikationsverf
 - b. die Staplerprüfung;
 - c.
   die Prüfungen über die Beförderung gefährlicher Güter nach:
-  - 1. der Verordnung vom 29. November 2002[^13] über die Beförderung gefährlicher Güter auf der Strasse (SDR),
-  - 2. dem Europäischen Übereinkommen vom 30. September 1957<sup>[^14]</sup> über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR).
+  - 1. der Verordnung vom 29. November 2002[^14] über die Beförderung gefährlicher Güter auf der Strasse (SDR),
+  - 2. dem Europäischen Übereinkommen vom 30. September 1957<sup>[^15]</sup> über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR).
 
 ###### Art. 16 Gegenstand der Qualifikationsverfahren
 
@@ -233,7 +233,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 12–16 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 5 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^15] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^16] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^17].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -267,7 +267,7 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 ###### Art. 20 Spezialfall
 
-<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote. Personen mit einem Fähigkeitsausweis gemäss der Chauffeurzulassungsverordnung vom 15. Juni 2007 (CZV)[^16] haben das Qualifikationsverfahren vollständig abzulegen.
+<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote. Personen mit einem Fähigkeitsausweis gemäss der Chauffeurzulassungsverordnung vom 15. Juni 2007 (CZV)[^18] haben das Qualifikationsverfahren vollständig abzulegen.
 
 <sup>2</sup>
 
@@ -324,8 +324,8 @@ Sie hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 17. September 2003[^17] über die Ausbildung und die Lehrabschlussprüfung gelernte Lastwagenführerin/gelernter Lastwagenführer;
-- b. der Lehrplan vom 17. September 2003[^18] für den beruflichen Unterricht gelernte Lastwagenführerin/gelernter Lastwagenführer.
+- a. das Reglement vom 17. September 2003[^19] über die Ausbildung und die Lehrabschlussprüfung gelernte Lastwagenführerin/gelernter Lastwagenführer;
+- b. der Lehrplan vom 17. September 2003[^20] für den beruflichen Unterricht gelernte Lastwagenführerin/gelernter Lastwagenführer.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 12. Januar 1995 über die Einführungskurse für gelernte Lastwagenführerin/gelernter Lastwagenführer wird widerrufen.
 
@@ -349,13 +349,15 @@ Es werden aufgehoben:
 [^6]: Fassung gemäss Ziff. II 133 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: Aufgehoben durch Ziff. I der V des SBFI vom 26. März 2021, mit Wirkung seit 1. Mai 2021 (AS 2021 179).
-[^10]: SR 741.01
-[^11]: SR 741.51
-[^12]: Fassung gemäss Ziff. I der V des SBFI vom 10. Aug. 2023, in Kraft seit 1. Okt. 2023 (AS 2023 471).
-[^13]: SR 741.621
-[^14]: SR 0.741.621
-[^15]: SR 412.101.241
-[^16]: SR 741.521
-[^17]: BBl 2003 7079
-[^18]: BBl 2003 7079
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: Aufgehoben durch Ziff. I der V des SBFI vom 26. März 2021, mit Wirkung seit 1. Mai 2021 (AS 2021 179).
+[^11]: SR 741.01
+[^12]: SR 741.51
+[^13]: Fassung gemäss Ziff. I der V des SBFI vom 10. Aug. 2023, in Kraft seit 1. Okt. 2023 (AS 2023 471).
+[^14]: SR 741.621
+[^15]: SR 0.741.621
+[^16]: SR 412.101.241
+[^17]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^18]: SR 741.521
+[^19]: BBl 2003 7079
+[^20]: BBl 2003 7079
