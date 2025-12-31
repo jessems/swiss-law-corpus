@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/355"
 title: "Ordinance of 4 June 2010 on the National Languages and Understanding between the Linguistic Communities (Languages Ordinance, LangO)"
 short: "LangO"
 lang: "en"
-version: "2022-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/355/20220915/en/xml/fedlex-data-admin-ch-eli-cc-2010-355-20220915-en-xml-11.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/355/20260101/en/xml/fedlex-data-admin-ch-eli-cc-2010-355-20260101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the National Languages and Understanding between the Linguistic 
 
 (Languages Ordinance, LangO)
 
-of 4 June 2010 (Status as of 15 September 2022)
+of 4 June 2010 (Last amended on 1 January 2026)
 
 The Swiss Federal Council,
 
@@ -71,7 +71,7 @@ International agreements may be concluded in English:
 
 ###### Art. 6[^6] Equal opportunities for employees from the various linguistic communities (Art. 9 and 20 LangA)
 
-<sup>1</sup> The employers of the personnel of the federal administrative units referred to in Article 1 paragraph 1 of the Federal Ordinance of 3 July 2001[^7] on the Personnel of the Swiss Confederation (FPersO), with the exception of the ETH Domain, shall ensure that employees are not disadvantaged on the basis of their membership of a specific linguistic community.
+<sup>1</sup> The employers of the personnel of the federal administrative units referred to in Article 1 paragraph 1 of the Ordinance of 3 July 2001[^7] on the Personnel of the Swiss Confederation (FPersO), with the exception of the ETH Domain, shall ensure that employees are not disadvantaged on the basis of their membership of a specific linguistic community.
 
 <sup>2</sup>
 
@@ -87,16 +87,16 @@ In particular, they shall ensure that all employees, irrespective of their lingu
 
 The representation of linguistic communities in the federal administrative units referred to in Article 1 paragraph 1 letters a and b of the FPersO[^10], with the exception of the ETH Domain, must aim to achieve the following ranges, including for management positions:
 
-- a. German: 68.5 – 70.5%
-- b. French: 21.5 – 23.5%
-- c. Italian: 6.5 – 8.5%
-- d. Romansh: 0.5 – 1.0%
+- a. German: 66.5 – 68.5%
+- b. French: 22.5 – 24.5%
+- c. Italian: 7.5 – 8.5%
+- d. Romansh: 0.5 – 1.0%[^11]
 
 <sup>2</sup> Representation of the Romance language communities may exceed the upper limit of the ranges specified in paragraph 1 letters b to d.
 
 <sup>3</sup> When recruiting personnel, the employers referred to in paragraph 1 shall ensure that candidates from all linguistic communities progress from the preselection phase to the interviews, provided they fulfil the objective criteria. Where candidates have equal qualifications, priority shall be given to those who belong to a linguistic community that is underrepresented in the administrative unit in question; this applies in particular for management positions.
 
-###### Art. 8[^11] Language skills of federal personnel (Art. 20 para. 1 LangA and Art. 4 para. 2 let. e<sup>bis</sup> FPA[^12])
+###### Art. 8[^12] Language skills of federal personnel (Art. 20 para. 1 LangA and Art. 4 para. 2 let. e<sup>bis</sup> FPA[^13])
 
 <sup>1</sup>
 
@@ -110,13 +110,13 @@ The employers referred to in Article 6 paragraph 1 shall ensure that:
 
 <sup>3</sup> If a member of management does not have the required language skills when recruited, the employer shall take the measures necessary to improve their skills within one year of recruitment.
 
-<sup>4</sup> Training required for acquiring language skills is considered to be training which meets the needs of the service within the meaning of Article 4 paragraph 4 of the FPersO[^13].
+<sup>4</sup> Training required for acquiring language skills is considered to be training which meets the needs of the service within the meaning of Article 4 paragraph 4 of the FPersO[^14].
 
-###### Art. 8a[^14] Strategic objectives (Art. 20 para. 1 and 2 LangA)
+###### Art. 8a[^15] Strategic objectives (Art. 20 para. 1 and 2 LangA)
 
 The Federal Council shall set the strategic objectives in connection with the promotion of plurilingualism for each legislative period.
 
-###### Art. 8b[^15] Federal delegate for plurilingualism (Art. 20 para. 1 and 2 LangA)
+###### Art. 8b[^16] Federal Delegate for Plurilingualism (Art. 20 para. 1 and 2 LangA)
 
 <sup>1</sup> The Federal Council shall appoint a delegate for plurilingualism (the Federal Delegate for Plurilingualism), who will be affiliated to the Federal Department of Finance.
 
@@ -131,13 +131,13 @@ The tasks of the Federal Delegate for Plurilingualism include:
 - e. keeping the general public regularly informed on matters concerning plurilingualism;
 - f. representing the Confederation in national bodies that promote plurilingualism.
 
-###### Art. 8c[^16] Implementation of the strategic objectives by the departments and administrative units (Art. 20 para. 1 and 2 LangA)
+###### Art. 8c[^17] Implementation of the strategic objectives by the departments and administrative units (Art. 20 para. 1 and 2 LangA)
 
 <sup>1</sup> The departments and the Federal Chancellery together with their subordinate administrative units shall establish a range of measures for a four-year period for implementing the strategic objectives.
 
 <sup>2</sup> The administrative units are responsible for implementing the range of measures and shall provide the financial and human resources necessary for the promotion of plurilingualism.
 
-###### Art. 8d[^17] Monitoring and evaluation (Art. 20 para. 1 and 2 LangA)
+###### Art. 8d[^18] Monitoring and evaluation (Art. 20 para. 1 and 2 LangA)
 
 <sup>1</sup> The annual personnel management report for the attention of the parliamentary supervisory committees must include a section on the development of the representation of the linguistic communities in the administrative units referred to in Article 7 paragraph 1.
 
@@ -151,7 +151,7 @@ The tasks of the Federal Delegate for Plurilingualism include:
 
 # Section 2 Promoting Understanding and Exchange between the Linguistic Communities
 
-###### Art. 9[^18] School exchanges (Art. 14 LangA)
+###### Art. 9[^19] School exchanges (Art. 14 LangA)
 
 In order to promote school exchanges, Movetia, the Swiss Foundation for the Promotion of Exchanges and Mobility, shall be granted financial assistance for:
 
@@ -159,15 +159,15 @@ In order to promote school exchanges, Movetia, the Swiss Foundation for the Prom
 - b. providing advice, assistance and support to exchange projects;
 - c. documenting, evaluating and providing information on exchange opportunities and exchange activities.
 
-###### Art. 10 National languages in teaching (Art. 16 let. a and b LangA)[^19]
+###### Art. 10 National languages in teaching (Art. 16 let. a and b LangA)[^20]
 
 In order to promote the national languages in the curriculum, the cantons shall be granted financial assistance for:
 
-- a.[^20] projects to develop concepts and didactic aids for teaching a second and third national language that are innovative or are relevant to the common education policy goals of the Confederation and cantons;
+- a.[^21] projects to develop concepts and didactic aids for teaching a second and third national language that are innovative or are relevant to the common education policy goals of the Confederation and cantons;
 - b. projects for promoting the acquisition of another national language through bilingual instruction;
 - c. promoting skills in the local national language among children whose first language is not a national language prior to starting primary school.
 
-###### Art. 11[^21] Knowledge of their first language among speakers of other languages (Art. 16 let. c LangA)
+###### Art. 11[^22] Knowledge of their first language among speakers of other languages (Art. 16 let. c LangA)
 
 In order to promote knowledge of their first language among speakers of other languages, the cantons shall be granted financial assistance for the following measures:
 
@@ -175,7 +175,7 @@ In order to promote knowledge of their first language among speakers of other la
 - b. continuing professional development for teachers;
 - c. developing didactic aids.
 
-###### Art. 12[^22] Academic institution for plurilingualism (Art. 17 LangA)
+###### Art. 12[^23] Academic institution for plurilingualism (Art. 17 LangA)
 
 <sup>1</sup>
 
@@ -188,11 +188,11 @@ In order to promote applied research in the field of languages and plurilinguali
 
 <sup>2</sup> The Federal Office of Culture (FOC) shall enter into a service agreement with the Institute for Multilingualism.
 
-###### Art. 13[^23] Support for news agencies (Art. 18 let. a LangA)
+###### Art. 13[^24] Support for news agencies (Art. 18 let. a LangA)
 
 News agencies of national importance may be granted financial assistance if they report regularly from all four language regions in at least three national languages on topics relating to language and culture policy and the policy of promoting understanding.
 
-###### Art. 14[^24] Support for organisations and institutions (Art. 18 let. b LangA)
+###### Art. 14[^25] Support for organisations and institutions (Art. 18 let. b LangA)
 
 <sup>1</sup>
 
@@ -227,7 +227,7 @@ The amount of financial assistance shall be calculated on the basis of:
 
 ###### Art. 15 Support for communities (Art. 18 let. c LangA)
 
-<sup>1</sup> Communities may be granted financial assistance for projects that raise awareness or involve networking as specified in Article 14 paragraph 1.[^25]
+<sup>1</sup> Communities may be granted financial assistance for projects that raise awareness or involve networking as specified in Article 14 paragraph 1.[^26]
 
 <sup>2</sup>
 
@@ -259,10 +259,10 @@ The organisations and institutions must meet the following requirements:
 
 <sup>1</sup>
 
-In order to promote plurilingualism in cantonal and communal authorities and administrations, plurilingual cantons shall be granted financial assistance for performing their specific tasks, and in particular for:[^26]
+In order to promote plurilingualism in cantonal and communal authorities and administrations, plurilingual cantons shall be granted financial assistance for performing their specific tasks, and in particular for:[^27]
 
 - a. translation and terminology services for communication within and between cantons;
-- b.[^27] language and technical training and continuing professional development for the administrative personnel in relation to plurilingualism matters;
+- b.[^28] language and technical training and continuing professional development for the administrative personnel in relation to plurilingualism matters;
 - c. projects for raising public awareness of plurilingualism.
 
 <sup>2</sup>
@@ -273,11 +273,11 @@ Financial assistance for the promotion of plurilingualism in the area of educati
 - b. language training and continuing professional development for teachers;
 - c. projects to promote the acquisition of a national language through bilingual instruction at all levels of education;
 - d. projects to promote the attendance of classes in another official language of the canton at all levels of education;
-- e.[^28] ...
+- e.[^29] ...
 
 # Section 4 Preserving and Promoting the Romansh and Italian Languages and Cultures in the Canton of Graubünden
 
-###### Art. 18[^29] General measures in the Canton of Graubünden (Art. 22 para. 1 let. a LangA)
+###### Art. 18[^30] General measures in the Canton of Graubünden (Art. 22 para. 1 let. a LangA)
 
 In order to preserve and promote the Romansh and Italian languages and cultures, the Canton of Graubünden shall be granted financial assistance to support the canton’s own measures in the following areas:
 
@@ -297,7 +297,7 @@ The Canton of Graubünden shall be granted financial assistance to support the i
 - a. developing and implementing measures to preserve and promote the Romansh language and culture;
 - b. language development and renewal;
 - c. extracurricular courses in Romansh language and culture;
-- d. advice, mediation and documentation.[^30]
+- d. advice, mediation and documentation.[^31]
 
 <sup>2</sup>
 
@@ -311,7 +311,7 @@ Financial assistance shall be granted to the Canton of Graubünden for supportin
 
 ###### Art. 20 Promotion of publishing activity in Romansh-speaking regions (Art. 22 para. 1 let. c LangA)
 
-<sup>1</sup> The Canton of Graubünden shall be granted financial assistance to support Romansh publishing houses that seek to promote Romansh literature for children, adolescents and adults.[^31]
+<sup>1</sup> The Canton of Graubünden shall be granted financial assistance to support Romansh publishing houses that seek to promote Romansh literature for children, adolescents and adults.[^32]
 
 <sup>2</sup>
 
@@ -335,7 +335,7 @@ In particular, the news agencies must:
 
 # Section 5 Preservation and Promotion of Italian Language and Culture in the Canton of Ticino
 
-###### Art. 22[^32] General measures in the Canton of Ticino (Art. 22 para. 1 let. a and c LangA)
+###### Art. 22[^33] General measures in the Canton of Ticino (Art. 22 para. 1 let. a and c LangA)
 
 In order to preserve and promote the Italian language and culture, the Canton of Ticino shall be granted financial assistance to support the canton’s own measures in the following areas:
 
@@ -344,7 +344,7 @@ In order to preserve and promote the Italian language and culture, the Canton of
 - c. events and projects that promote the Italian language and culture;
 - d. third-party projects that involve plurilingualism and preserving and promoting linguistic and cultural identity.
 
-###### Art. 23[^33] Support for organisations and institutions (Art. 22 para. 1 let. b LangA)
+###### Art. 23[^34] Support for organisations and institutions (Art. 22 para. 1 let. b LangA)
 
 <sup>1</sup>
 
@@ -358,11 +358,33 @@ The Canton of Ticino shall be granted financial assistance to support the interr
 
 <sup>3</sup> The Confederation’s financial assistance shall cover a maximum of 90 per cent of the total costs of the organisation or institution.
 
-###### Art. 24 and 25[^34]
+# Section 5a Preservation and Promotion of the Romansh and Italian Languages and Cultures outside Traditional Areas of Use[^35]
+
+###### Art. 24[^36] Preservation and promotion of the Romansh language and culture outside its traditional area of use (Art. 22a LangA)
+
+<sup>1</sup>
+
+In order to preserve and promote the Romansh language and culture outside its traditional area of use, organisations and institutions many be granted financial assistance for projects in the following areas:
+
+- a. learning and consolidating Romansh language skills, in particular through in-school and extracurricular lessons for children and young people who speak Romansh, or through the development of learning and practice materials to consolidate linguistic and cultural skills;
+- b. facilitating the use of the Romansh language, in particular by establishing networks for Romansh speakers and raising awareness of the Romansh language.
+
+<sup>2</sup> The amount of the financial assistance is determined by the quality and impact of the projects and their relevance to the target group. Projects implemented outside the canton of Graubünden shall be given priority.
+
+###### Art. 25[^37] Preservation and promotion of the Italian language and culture outside its traditional area of use (Art. 22a LangA)
+
+<sup>1</sup>
+
+In order to preserve and promote the Italian language and culture outside its traditional area of use, organisations and institutions many be granted financial assistance for the following types of projects:
+
+- a. cultural and awareness-raising projects in school for children and young people with no knowledge of Italian with the aim of increasing the appeal of Italian as a subject in schools and stimulating interest in the Italian language and culture;
+- b. supra-regional cultural projects for children and young people who speak Italian but who live outside the traditional language areas, with the aim of maintaining and strengthening their connection to the Italian language and culture.
+
+<sup>2</sup> The amount of the financial assistance is determined by the quality and impact of the projects and their relevance to the target group.
 
 # Section 6 Implementation
 
-###### Art. 26[^35] Applications
+###### Art. 26[^38] Applications
 
 <sup>1</sup> Applications for financial assistance shall be submitted to the FOC.
 
@@ -374,7 +396,7 @@ The Canton of Ticino shall be granted financial assistance to support the interr
 
 ###### Art. 27 Procedure and legal remedies
 
-<sup>1</sup> The FOC shall decide on applications for financial assistance. In the case of applications for funding in accordance with Articles 10 and 11, it shall base its decision on a recommendation from the Swiss Conference of Cantonal Directors of Education.[^36]
+<sup>1</sup> The FOC shall decide on applications for financial assistance. In the case of applications for funding in accordance with Articles 10 and 11, it shall base its decision on a recommendation from the Swiss Conference of Cantonal Directors of Education.[^39]
 
 <sup>2</sup> The procedure and the legal remedies are governed by the general provisions on the administration of federal justice.
 
@@ -382,9 +404,9 @@ The Canton of Ticino shall be granted financial assistance to support the interr
 
 <sup>1</sup> Financial assistance shall be granted within the limits of the authorised credits.
 
-<sup>2</sup> If the amount of financial assistance requested exceeds the resources available, the Federal Department of Home Affairs shall establish an order of priorities for assessing the applications in accordance with Article 13 paragraph 2 of the Subsidies Act of 5 October 1990[^37].
+<sup>2</sup> If the amount of financial assistance requested exceeds the resources available, the Federal Department of Home Affairs shall establish an order of priorities for assessing the applications in accordance with Article 13 paragraph 2 of the Subsidies Act of 5 October 1990[^40].
 
-###### Art. 29[^38]
+###### Art. 29[^41]
 
 # Section 7 Final Provisions
 
@@ -404,13 +426,13 @@ Annex
 
 I
 
-The Ordinance of 26 June 1996[^39] on Financial Assistance for the Preservation and Promotion of the Romansh and Italian Languages and Cultures is repealed.
+The Ordinance of 26 June 1996[^42] on Financial Assistance for the Preservation and Promotion of the Romansh and Italian Languages and Cultures is repealed.
 
 II
 
 The following Ordinances are amended as follows:
 
-...[^40]
+...[^43]
 
 [^1]: SR 441.1
 [^2]: Amended by No I of the O of 27 Aug. 2014, in force since 1 Oct. 2014 (AS 2014 2987).
@@ -422,14 +444,14 @@ The following Ordinances are amended as follows:
 [^8]: Amended by No I of the O of 27 Aug. 2014, in force since 1 Oct. 2014 (AS 2014 2987).
 [^9]: SR 172.220.1
 [^10]: SR 172.220.111.3
-[^11]: Amended by No I of the O of 27 Aug. 2014, in force since 1 Oct. 2014 (AS 2014 2987).
-[^12]: SR 172.220.1
-[^13]: SR 172.220.111.3
-[^14]: Inserted by No I of the O of 27 Aug. 2014, in force since 1 Oct. 2014 (AS 2014 2987).
+[^11]: Amended by No I of the O of 29 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 681).
+[^12]: Amended by No I of the O of 27 Aug. 2014, in force since 1 Oct. 2014 (AS 2014 2987).
+[^13]: SR 172.220.1
+[^14]: SR 172.220.111.3
 [^15]: Inserted by No I of the O of 27 Aug. 2014, in force since 1 Oct. 2014 (AS 2014 2987).
 [^16]: Inserted by No I of the O of 27 Aug. 2014, in force since 1 Oct. 2014 (AS 2014 2987).
 [^17]: Inserted by No I of the O of 27 Aug. 2014, in force since 1 Oct. 2014 (AS 2014 2987).
-[^18]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
+[^18]: Inserted by No I of the O of 27 Aug. 2014, in force since 1 Oct. 2014 (AS 2014 2987).
 [^19]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
 [^20]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
 [^21]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
@@ -439,16 +461,19 @@ The following Ordinances are amended as follows:
 [^25]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
 [^26]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
 [^27]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
-[^28]: Repealed by No I of the O of 24 Aug. 2022, with effect from 15 Sept. 2022 (AS 2022 488).
-[^29]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
+[^28]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
+[^29]: Repealed by No I of the O of 24 Aug. 2022, with effect from 15 Sept. 2022 (AS 2022 488).
 [^30]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
 [^31]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
 [^32]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
 [^33]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
-[^34]: Repealed by No I of the O of 24 Aug. 2022, with effect from 15 Sept. 2022 (AS 2022 488).
-[^35]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
-[^36]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
-[^37]: SR 616.1
-[^38]: Repealed by No I of the O of 24 Aug. 2022, with effect from 15 Sept. 2022 (AS 2022 488).
-[^39]: [AS 1996 2283]
-[^40]: The amendments may be consulted under AS 2010 2653.
+[^34]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
+[^35]: Inserted by No I of the O of 29 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 681).
+[^36]: Amended by No I of the O of 29 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 681).
+[^37]: Amended by No I of the O of 29 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 681).
+[^38]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
+[^39]: Amended by No I of the O of 24 Aug. 2022, in force since 15 Sept. 2022 (AS 2022 488).
+[^40]: SR 616.1
+[^41]: Repealed by No I of the O of 24 Aug. 2022, with effect from 15 Sept. 2022 (AS 2022 488).
+[^42]: [AS 1996 2283]
+[^43]: The amendments may be consulted under AS 2010 2653.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/355"
 title: "Ordonnance du 4 juin 2010 sur les langues nationales et la compréhension entre les communautés linguistiques (Ordonnance sur les langues, OLang)"
 short: "OLang"
 lang: "fr"
-version: "2022-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/355/20220915/fr/xml/fedlex-data-admin-ch-eli-cc-2010-355-20220915-fr-xml-12.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/355/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-355-20260101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les langues nationales et la compréhension entre les communau
 
 (Ordonnance sur les langues, OLang)
 
-du 4 juin 2010 (État le 15 septembre 2022)
+du 4 juin 2010 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -81,20 +81,19 @@ Ils veillent en particulier à ce que les employés, quelle que soit la communau
 
 ###### Art. 7[^8] Représentation des communautés linguistiques dans l’administration fédérale (art. 20, al. 2, LLC et art. 4, al. 2, let. e, LPers)
 
-<sup>1</sup>
+<sup>1</sup> La représentation des communautés linguistiques dans les unités de l’administration fédérale visées à l’art. 1, al. 1, let. a et b, OPers[^9], à l’exception du domaine des EPF, doit viser les fourchettes suivantes, y compris au niveau des cadres:
 
-La représentation des communautés linguistiques dans les unités de l’administration fédérale visées à l’art. 1, al. 1, let. a et b, OPers[^9], à l’exception du domaine des EPF, doit viser les fourchettes suivantes, y compris au niveau des cadres:
-
-- a. allemand: 68,5 % à 70,5 %
-- b. français: 21,5 % à 23,5 %
-- c. italien: 6,5 % à 8,5 %
-- d. romanche: 0,5 % à 1,0 %
+| a. allemand: | 66,5 % à 68,5 % |
+|---|---|
+| b. français: | 22,5 % à 24,5 % |
+| c. italien: | 7,5 % à 8,5 % |
+| d. romanche: | 0,5 % à 1,0 %.[^10] |
 
 <sup>2</sup> La représentation des communautés latines peut dépasser la limite supérieure des fourchettes fixées à l’al. 1, let. b à d.
 
 <sup>3</sup> Lors du recrutement de personnel, les employeurs visés à l’al. 1, veillent à ce que des candidats de toutes les communautés linguistiques soient retenus à l’issue de la présélection et convoqués aux entretiens d’embauche, pour autant qu’ils remplissent les critères de sélection objectifs. A qualifications égales, sont engagés en priorité les candidats issus de communautés linguistiques sous-représentées dans l’unité administrative concernée; cette règle s’applique en particulier aux cadres.
 
-###### Art. 8[^10] Compétences linguistiques du personnel de la Confédération (art. 20, al. 1, LLC et art. 4, al. 2, let. e<sup>bis</sup>, LPers)
+###### Art. 8[^11] Compétences linguistiques du personnel de la Confédération (art. 20, al. 1, LLC et art. 4, al. 2, let. e<sup>bis</sup>, LPers)
 
 <sup>1</sup>
 
@@ -108,13 +107,13 @@ Les employeurs visés à l’art. 6, al. 1, veillent à ce que:
 
 <sup>3</sup> Si un cadre ne possède pas les connaissances linguistiques requises lors de son engagement, l’employeur prend dans l’année qui suit les mesures nécessaires pour les améliorer.
 
-<sup>4</sup> Les formations nécessaires à l’acquisition des compétences linguistiques sont considérées comme des formations répondant aux besoins du service au sens de l’art. 4, al. 4, OPers[^11].
+<sup>4</sup> Les formations nécessaires à l’acquisition des compétences linguistiques sont considérées comme des formations répondant aux besoins du service au sens de l’art. 4, al. 4, OPers[^12].
 
-###### Art. 8a[^12] Objectifs stratégiques (art. 20, al. 1 et 2, LLC)
+###### Art. 8a[^13] Objectifs stratégiques (art. 20, al. 1 et 2, LLC)
 
 Le Conseil fédéral fixe pour chaque législature les objectifs stratégiques en matière de promotion du plurilinguisme.
 
-###### Art. 8b[^13] Délégué fédéral au plurilinguisme (art. 20, al. 1 et 2, LLC)
+###### Art. 8b[^14] Délégué fédéral au plurilinguisme (art. 20, al. 1 et 2, LLC)
 
 <sup>1</sup> Le Conseil fédéral nomme un délégué au plurilinguisme (délégué fédéral au plurilinguisme). Il est rattaché au Département fédéral des finances.
 
@@ -129,13 +128,13 @@ Le délégué fédéral au plurilinguisme a notamment les tâches suivantes:
 - e. informer régulièrement le public sur le domaine du plurilinguisme;
 - f. représenter la Confédération dans les organismes nationaux qui s’occupent de la promotion du plurilinguisme.
 
-###### Art. 8c[^14] Mise en œuvre des objectifs stratégiques par les départements et les unités administratives (art. 20, al. 1 et 2, LLC)
+###### Art. 8c[^15] Mise en œuvre des objectifs stratégiques par les départements et les unités administratives (art. 20, al. 1 et 2, LLC)
 
 <sup>1</sup> Les départements et la Chancellerie fédérale établissent pour une période de quatre ans, avec les unités administratives qui leur sont subordonnées, un catalogue de mesures destiné à mettre en œuvre les objectifs stratégiques.
 
 <sup>2</sup> Les unités administratives sont responsables de la mise en œuvre du catalogue de mesures et prévoient les ressources financières et humaines nécessaires à cette mise en œuvre.
 
-###### Art. 8d[^15] Contrôle et évaluation (art. 20, al. 1 et 2, LLC)
+###### Art. 8d[^16] Contrôle et évaluation (art. 20, al. 1 et 2, LLC)
 
 <sup>1</sup> Le rapport annuel sur la gestion du personnel établi à l’intention des commissions parlementaires de surveillance rend compte de l’évolution de la représentation des communautés linguistiques pour les unités visées à l’art. 7, al. 1.
 
@@ -149,7 +148,7 @@ Le délégué fédéral au plurilinguisme a notamment les tâches suivantes:
 
 # Section 2 Promotion de la compréhension et des échanges entre les communautés linguistiques
 
-###### Art. 9[^16] Échanges scolaires (art. 14 LLC)
+###### Art. 9[^17] Échanges scolaires (art. 14 LLC)
 
 Des aides financières destinées à promouvoir les échanges scolaires sont accordées à la Fondation suisse pour la promotion des échanges et de la mobilité Movetia pour les prestations suivantes:
 
@@ -157,15 +156,15 @@ Des aides financières destinées à promouvoir les échanges scolaires sont acc
 - b. le conseil, l’accompagnement et le soutien de projets d’échanges scolaires;
 - c. les travaux de documentation, d’évaluation et d’information relatifs aux offres et aux activités d’échanges scolaires.
 
-###### Art. 10 Langues nationales dans l’enseignement (art. 16, let. a et b, LLC)[^17]
+###### Art. 10 Langues nationales dans l’enseignement (art. 16, let. a et b, LLC)[^18]
 
 Des aides financières destinées à promouvoir les langues nationales dans l’enseignement sont accordées aux cantons pour les prestations suivantes:
 
-- a.[^18] projets visant à élaborer des programmes et du matériel didactique pour l’enseignement d’une deuxième ou d’une troisième langue nationale qui ont un caractère innovant ou présentent un lien avec les objectifs politiques communs de la Confédération et des cantons en matière de formation;
+- a.[^19] projets visant à élaborer des programmes et du matériel didactique pour l’enseignement d’une deuxième ou d’une troisième langue nationale qui ont un caractère innovant ou présentent un lien avec les objectifs politiques communs de la Confédération et des cantons en matière de formation;
 - b. projets visant à promouvoir l’acquisition d’une autre langue nationale par un enseignement bilingue;
 - c. promotion de l’acquisition par les enfants allophones de la langue nationale locale avant leur entrée à l’école primaire.
 
-###### Art. 11 Acquisition par les allophones de leur langue première (art. 16, let. c, LLC)[^19]
+###### Art. 11 Acquisition par les allophones de leur langue première (art. 16, let. c, LLC)[^20]
 
 Des aides financières destinées à promouvoir l’acquisition par les allophones de leur langue première sont accordées aux cantons pour les mesures suivantes:
 
@@ -173,7 +172,7 @@ Des aides financières destinées à promouvoir l’acquisition par les allophon
 - b. formation continue des enseignants;
 - c. élaboration de matériel didactique.
 
-###### Art. 12[^20] Centre scientifique de compétence sur le plurilinguisme (art. 17 LLC)
+###### Art. 12[^21] Centre scientifique de compétence sur le plurilinguisme (art. 17 LLC)
 
 <sup>1</sup>
 
@@ -186,11 +185,11 @@ Des aides financières destinées à promouvoir la recherche appliquée sur les 
 
 <sup>2</sup> L’Office fédéral de la culture (OFC) conclut un contrat de prestations avec l’Institut de plurilinguisme.
 
-###### Art. 13[^21] Soutien d’agences de presse (art. 18, let. a, LLC)
+###### Art. 13[^22] Soutien d’agences de presse (art. 18, let. a, LLC)
 
 Les agences de presse d’importance nationale peuvent recevoir des aides financières si elles traitent régulièrement dans au moins trois langues nationales de sujets en rapport avec la politique des langues, de la culture et de la compréhension dans les quatre régions linguistiques.
 
-###### Art. 14[^22] Soutien d’organisations et d’institutions (art. 18, let. b, LLC)
+###### Art. 14[^23] Soutien d’organisations et d’institutions (art. 18, let. b, LLC)
 
 <sup>1</sup>
 
@@ -225,7 +224,7 @@ Le montant des aides financières dépend des facteurs suivants:
 
 ###### Art. 15 Soutien de collectivités (art. 18, let. c, LLC)
 
-<sup>1</sup> Des aides financières peuvent être accordées à des projets de collectivités visant la sensibilisation ou la mise en réseau au sens de l’art. 14, al. 1.[^23]
+<sup>1</sup> Des aides financières peuvent être accordées à des projets de collectivités visant la sensibilisation ou la mise en réseau au sens de l’art. 14, al. 1.[^24]
 
 <sup>2</sup>
 
@@ -257,10 +256,10 @@ Pour entrer en ligne de compte, une organisation ou une institution doit remplir
 
 <sup>1</sup>
 
-Des aides financières destinées à promouvoir le plurilinguisme des autorités et des administrations cantonales et communales sont accordées aux cantons plurilingues pour exécuter leurs tâches particulières, notamment:[^24]
+Des aides financières destinées à promouvoir le plurilinguisme des autorités et des administrations cantonales et communales sont accordées aux cantons plurilingues pour exécuter leurs tâches particulières, notamment:[^25]
 
 - a. des travaux de traduction et de terminologie destinées à la communication au sein des cantons et entre les cantons;
-- b.[^25] la formation et le perfectionnement linguistiques et techniques du personnel des administrations pour les questions touchant au plurilinguisme;
+- b.[^26] la formation et le perfectionnement linguistiques et techniques du personnel des administrations pour les questions touchant au plurilinguisme;
 - c. des projets de sensibilisation du public au plurilinguisme.
 
 <sup>2</sup>
@@ -271,11 +270,11 @@ Des aides financières destinées à promouvoir le plurilinguisme dans la format
 - b. la formation et le perfectionnement linguistiques des enseignants;
 - c. des projets de promotion de l’apprentissage d’une langue nationale par un enseignement bilingue à tous les degrés de formation;
 - d. des projets incitant à suivre les cours dans une autre langue officielle du canton à tous les degrés de formation;
-- e. [^26] …
+- e. [^27] …
 
 # Section 4 Sauvegarde et promotion des langues et des cultures romanche et italienne dans le canton des Grisons
 
-###### Art. 18[^27] Mesures générales dans le canton des Grisons (art. 22, al. 1, let. a, LLC)
+###### Art. 18[^28] Mesures générales dans le canton des Grisons (art. 22, al. 1, let. a, LLC)
 
 Des aides financières destinées à sauvegarder et à promouvoir les langues et les cultures romanche et italienne sont accordées au canton des Grisons pour soutenir les mesures adoptées par ce dernier dans les domaines suivants:
 
@@ -295,7 +294,7 @@ Des aides financières destinées à soutenir les activités suprarégionales de
 - a. élaboration et réalisation de mesures destinées à la sauvegarde et à la promotion de la langue et de la culture romanches;
 - b. développement et renouvellement de la langue;
 - c. enseignement extrascolaire de la langue et de la culture romanches;
-- d. conseil, médiation et documentation.[^28]
+- d. conseil, médiation et documentation.[^29]
 
 <sup>2</sup>
 
@@ -309,7 +308,7 @@ Des aides financières destinées à soutenir les activités suprarégionales de
 
 ###### Art. 20 Promotion de l’édition dans les régions de langue romanche (art. 22, al. 1, let. c, LLC)
 
-<sup>1</sup> Des aides financières sont accordées au canton des Grisons pour soutenir des maisons d’édition romanches qui ont pour objectif la promotion de la littérature romanche tant pour les enfants et les jeunes que pour les adultes.[^29]
+<sup>1</sup> Des aides financières sont accordées au canton des Grisons pour soutenir des maisons d’édition romanches qui ont pour objectif la promotion de la littérature romanche tant pour les enfants et les jeunes que pour les adultes.[^30]
 
 <sup>2</sup>
 
@@ -333,7 +332,7 @@ Pour entrer en considération, une agence de presse doit notamment:
 
 # Section 5 Sauvegarde et promotion de la langue et de la culture italiennes dans le canton du Tessin
 
-###### Art. 22[^30] Mesures générales dans le canton du Tessin (art. 22, al. 1, let. a et c, LLC)
+###### Art. 22[^31] Mesures générales dans le canton du Tessin (art. 22, al. 1, let. a et c, LLC)
 
 Des aides financières destinées à sauvegarder et à promouvoir la langue et la culture italiennes sont accordées au canton du Tessin pour soutenir les mesures adoptées par ce dernier dans les domaines suivants:
 
@@ -342,7 +341,7 @@ Des aides financières destinées à sauvegarder et à promouvoir la langue et l
 - c. manifestations et projets visant à promouvoir la langue et la culture italiennes;
 - d. projets de tiers visant à encourager le plurilinguisme ainsi qu’à sauvegarder et promouvoir l’identité linguistique et culturelle.
 
-###### Art. 23[^31] Soutien aux organisations et aux institutions (art. 22, al. 1, let. b, LLC)
+###### Art. 23[^32] Soutien aux organisations et aux institutions (art. 22, al. 1, let. b, LLC)
 
 <sup>1</sup>
 
@@ -356,11 +355,33 @@ Des aides financières destinées à soutenir les activités suprarégionales d�
 
 <sup>3</sup> Les aides financières fédérales couvrent 90 % au plus de l’ensemble des coûts de l’organisation ou de l’institution.
 
-###### Art. 24 et 25[^32]
+# Section 5a Sauvegarde et promotion des langues et des cultures romanche et italienne en dehors des régions linguistiques d’origine[^33]
+
+###### Art. 24[^34] Sauvegarde et promotion de la langue et de la culture romanche en dehors des régions linguistiques d’origine (Art. 22a LLC)
+
+<sup>1</sup>
+
+Des aides financières destinées à sauvegarder et à promouvoir la langue et la culture romanche en dehors des régions linguistiques d’origine peuvent être accordées à des organisations et à des institutions pour des projets dans les domaines suivants:
+
+- a. apprentissage du romanche et consolidation des connaissances dans cette langue, notamment par l’enseignement scolaire et extrascolaire destiné aux enfants et aux jeunes de langue romanche ou par le développement de matériel didactique visant à consolider les compétences linguistiques et culturelles;
+- b. facilitation du recours à la langue romanche, notamment par la mise en réseau de personnes de langue romanche et par la sensibilisation de ces personnes à cette langue.
+
+<sup>2</sup> Le montant de l’aide financière dépend de la qualité et de l’impact du projet ainsi que de sa pertinence pour le groupe cible. La préférence va aux projets réalisés en dehors du canton des Grisons.
+
+###### Art. 25[^35] Sauvegarde et promotion de la langue et de la culture italienne en dehors des régions linguistiques d’origine (Art. 22a LLC)
+
+<sup>1</sup>
+
+Des aides financières destinées à sauvegarder et à promouvoir la langue et la culture italienne en dehors des régions linguistiques d’origine peuvent être accordées à des organisations et à des institutions pour les types de projets suivants:
+
+- a. projets culturels et projets de sensibilisation en milieu scolaire qui s’adressent aux enfants et aux jeunes ne connaissant pas l’italien et qui visent à augmenter l’attrait de l’italien à l’école et à éveiller l’intérêt des élèves pour la langue et la culture italienne;
+- b. projets culturels présentant un caractère suprarégional qui s’adressent aux enfants et aux jeunes de langue italienne vivant en dehors des régions linguistiques d’origine et qui visent à maintenir et à renforcer le lien avec la langue et la culture italienne.
+
+<sup>2</sup> Le montant de l’aide financière dépend de la qualité et de l’impact du projet ainsi que de sa pertinence pour le groupe cible.
 
 # Section 6 Exécution
 
-###### Art. 26[^33] Demandes
+###### Art. 26[^36] Demandes
 
 <sup>1</sup> Les demandes d’aides financières doivent être déposées à l’OFC.
 
@@ -372,7 +393,7 @@ Des aides financières destinées à soutenir les activités suprarégionales d�
 
 ###### Art. 27 Procédure et voies de droit
 
-<sup>1</sup> L’OFC statue sur les demandes d’aides financières. Pour les demandes d’aides financières visées aux art. 10 et 11, il fonde ses décisions sur une recommandation de la Conférence suisse des directeurs cantonaux de l’instruction publique.[^34]
+<sup>1</sup> L’OFC statue sur les demandes d’aides financières. Pour les demandes d’aides financières visées aux art. 10 et 11, il fonde ses décisions sur une recommandation de la Conférence suisse des directeurs cantonaux de l’instruction publique.[^37]
 
 <sup>2</sup> La procédure et les voies de droit sont régies par les dispositions générales de la procédure fédérale.
 
@@ -380,9 +401,9 @@ Des aides financières destinées à soutenir les activités suprarégionales d�
 
 <sup>1</sup> Les aides financières sont accordées dans les limites des crédits ouverts.
 
-<sup>2</sup> Si le montant des aides demandées excède les ressources disponibles, le Département fédéral de l’intérieur établit un ordre de priorité pour l’appréciation des requêtes, conformément à l’art. 13, al. 2, de la loi du 5 octobre 1990 sur les subventions[^35].
+<sup>2</sup> Si le montant des aides demandées excède les ressources disponibles, le Département fédéral de l’intérieur établit un ordre de priorité pour l’appréciation des requêtes, conformément à l’art. 13, al. 2, de la loi du 5 octobre 1990 sur les subventions[^38].
 
-###### Art. 29[^36]
+###### Art. 29[^39]
 
 # Section 7 Dispositions finales
 
@@ -402,13 +423,13 @@ Annexe
 
 I
 
-L’ordonnance du 26 juin 1996 sur les aides financières pour la sauvegarde et la promotion de la langue et de la culture romanches et italiennes<sup>[^37]</sup> est abrogée.
+L’ordonnance du 26 juin 1996 sur les aides financières pour la sauvegarde et la promotion de la langue et de la culture romanches et italiennes<sup>[^40]</sup> est abrogée.
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^38]
+...[^41]
 
 [^1]: RS 441.1
 [^2]: Nouvelle teneur selon le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
@@ -419,13 +440,13 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^7]: RS 172.220.111.3
 [^8]: Nouvelle teneur selon le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
 [^9]: RS 172.220.111.3
-[^10]: Nouvelle teneur selon le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
-[^11]: RS 172.220.111.3
-[^12]: Introduit par le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 681).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
+[^12]: RS 172.220.111.3
 [^13]: Introduit par le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
 [^14]: Introduit par le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
 [^15]: Introduit par le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
+[^16]: Introduit par le ch. I de l’O du 27 août 2014, en vigueur depuis le 1er oct. 2014 (RO 2014 2987).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
 [^18]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
@@ -435,16 +456,19 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^23]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
 [^24]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
 [^25]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
-[^26]: Abrogée par le ch. I de l’O du 24 août 2022, avec effet au 15 sept. 2022 (RO 2022 488).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
+[^27]: Abrogée par le ch. I de l’O du 24 août 2022, avec effet au 15 sept. 2022 (RO 2022 488).
 [^28]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
 [^30]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
 [^31]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
-[^32]: Abrogés par le ch. I de l’O du 24 août 2022, avec effet au 15 sept. 2022 (RO 2022 488).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
-[^35]: RS 616.1
-[^36]: Abrogé par le ch. I de l’O du 24 août 2022, avec effet au 15 sept. 2022 (RO 2022 488).
-[^37]: [RO 1996 2283]
-[^38]: Les mod. peuvent être consultées au RO 2010 2653.
+[^32]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
+[^33]: Introduit par le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 681).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 681).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 681).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 15 sept. 2022 (RO 2022 488).
+[^38]: RS 616.1
+[^39]: Abrogé par le ch. I de l’O du 24 août 2022, avec effet au 15 sept. 2022 (RO 2022 488).
+[^40]: [RO 1996 2283]
+[^41]: Les mod. peuvent être consultées au RO 2010 2653.

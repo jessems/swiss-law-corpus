@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/355"
 title: "Ordinaziun dals 4 da zercladur 2010 davart las linguas naziunalas e la chapientscha tranter las cuminanzas linguisticas (ordinaziun da linguas, OLing)"
 short: "OLing"
 lang: "rm"
-version: "2022-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/355/20220915/rm/xml/fedlex-data-admin-ch-eli-cc-2010-355-20220915-rm-xml-10.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/355/20260101/rm/xml/fedlex-data-admin-ch-eli-cc-2010-355-20260101-rm-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinaziun<br>davart las linguas naziunalas<br>e la chapientscha tranter las cum
 
 (Ordinaziun da linguas, OLing)
 
-dals 4 da zercladur 2010 (versiun dals 15 da settember 2022)
+dals 4 da zercladur 2010 (versiun dal 1. da schaner 2026)
 
 Il Cussegl federal svizzer,
 
@@ -83,20 +83,19 @@ Els garanteschan oravant tut che tut ils emploiads, independentamain dal fatg, d
 
 ###### Art. 7[^8] Represchentanza da las cuminanzas linguisticas en l’administraziun federala (art. 20 al. 2 LLing ed art. 4 al. 2 lit. e LPers)
 
-<sup>1</sup>
+<sup>1</sup> Per la represchentanza da las cuminanzas linguisticas en las unitads administrativas tenor l’artitgel 1 alinea 1 literas a e b LPers[^9], cun excepziun da quellas che appartegnan al sectur da las scolas politecnicas federalas, en spezial er en las funcziuns da cader, duain vegnir prendidas en mira las suandantas procentualas:
 
-Per la represchentanza da las cuminanzas linguisticas en las unitads administrativas tenor l’artitgel 1 alinea 1 literas a e b LPers[^9], cun excepziun da quellas che appartegnan al sectur da las scolas politecnicas federalas, en spezial er en las funcziuns da cader, duain vegnir prendidas en mira las suandantas procentualas:
-
-- a. tudestg: 68,5–70,5 %
-- b. franzos: 21,5–23,5 %
-- c. talian: 6,5– 8,5 %
-- d. rumantsch: 0,5– 1,0 %
+| a. tudestg: | 66,5–68,5 % |
+|---|---|
+| b. franzos: | 22,5–24,5 % |
+| c. talian: | 7,5– 8,5 % |
+| d. rumantsch: | 0,5– 1,0 %.[^10] |
 
 <sup>2</sup> Las represchentanzas da las cuminanzas linguisticas latinas pon esser pli grondas che las procentualas tenor l’alinea 1 literas b–d.
 
 <sup>3</sup> Sche plazzas da lavur vegnan occupadas, garantescha il patrun tenor l’alinea 1 che persunas da tut las cuminanzas linguisticas vegnan resguardadas tar la preselecziun ed envidadas al discurs da preschentaziun, sch’ellas adempleschan ils criteris objectivs. Sche las qualificaziuns èn equivalentas, vegnan engaschadas en emprima lingia persunas che appartegnan ad ina cuminanza linguistica ch’è sutrepreschentada en l’unitad administrativa respectiva; quai vala particularmain per plazzas da cader.
 
-###### Art. 8[^10] Enconuschientschas linguisticas dal persunal federal (art. 20 al. 1 LLing ed art. 4 al. 2 lit. e<sup>bis</sup> LPers)
+###### Art. 8[^11] Enconuschientschas linguisticas dal persunal federal (art. 20 al. 1 LLing ed art. 4 al. 2 lit. e<sup>bis</sup> LPers)
 
 <sup>1</sup>
 
@@ -110,13 +109,13 @@ Ils patruns tenor l’artitgel 6 alinea 1 procuran che:
 
 <sup>3</sup> En cas ch’in commember dal cader n’ademplescha betg las pretensiuns linguisticas il mument da ses engaschament, prenda il patrun entaifer 1 onn las mesiras ch’èn necessarias per meglierar las enconuschientschas linguisticas da quel.
 
-<sup>4</sup> La scolaziun ch’è necessaria per cuntanscher las enconuschientschas linguisticas vala sco scolaziun e furmaziun supplementara che s’orientescha al basegn tenor l’artitgel 4 alinea 4 OPers[^11].
+<sup>4</sup> La scolaziun ch’è necessaria per cuntanscher las enconuschientschas linguisticas vala sco scolaziun e furmaziun supplementara che s’orientescha al basegn tenor l’artitgel 4 alinea 4 OPers[^12].
 
-###### Art. 8a[^12] Finamiras strategicas (art. 20 al. 1 e 2 LLing)
+###### Art. 8a[^13] Finamiras strategicas (art. 20 al. 1 e 2 LLing)
 
 Il Cussegl federal fixescha per mintga perioda da legislatura las finamiras strategicas en connex cun la promoziun da la plurilinguitad.
 
-###### Art. 8b[^13] Delegà federal per la plurilinguitad (art. 20 al. 1 e 2 LLing)
+###### Art. 8b[^14] Delegà federal per la plurilinguitad (art. 20 al. 1 e 2 LLing)
 
 <sup>1</sup> Il Cussegl federal nominescha in delegà per la plurilinguitad (delegà federal per la plurilinguitad). El è attribuì al Departament federal da finanzas.
 
@@ -131,13 +130,13 @@ El ha en spezial las suandantas incumbensas:
 - e. infurmar regularmain la publicitad en il sectur da la plurilinguitad;
 - f. represchentar la Confederaziun en gremis naziunals che s’occupan da la promoziun da la plurilinguitad.
 
-###### Art. 8c[^14] Realisaziun da las finamiras strategicas tras ils departaments e tras las unitads administrativas (art. 20 al. 1 e 2 LLing)
+###### Art. 8c[^15] Realisaziun da las finamiras strategicas tras ils departaments e tras las unitads administrativas (art. 20 al. 1 e 2 LLing)
 
 <sup>1</sup> Ensemen cun las unitads administrativas sutordinadas fan ils departaments e la Chanzlia federala per ina perioda da mintgamai 4 onns in catalog da mesiras per realisar las finamiras strategicas.
 
 <sup>2</sup> Las unitads administrativas èn responsablas per realisar il catalog da mesiras e mettan a disposiziun las resursas finanzialas e persunalas ch’èn necessarias per promover la plurilinguitad.
 
-###### Art. 8d[^15] Controlla ed evaluaziun (art. 20 al. 1 e 2 LLing)
+###### Art. 8d[^16] Controlla ed evaluaziun (art. 20 al. 1 e 2 LLing)
 
 <sup>1</sup> Il svilup da la represchentanza da las cuminanzas linguisticas en las unitads administrativas tenor l’artitgel 7 alinea 1 sto vegnir preschentà en il rapport annual davart la gestiun dal persunal a las cumissiuns parlamentaras da surveglianza.
 
@@ -151,7 +150,7 @@ El ha en spezial las suandantas incumbensas:
 
 # 2. part Promoziun da la chapientscha e dal barat tranter las cuminanzas linguisticas
 
-###### Art. 9[^16] Barat scolastic (art. 14 LLing)
+###### Art. 9[^17] Barat scolastic (art. 14 LLing)
 
 Cun l’intent da promover il barat scolastic vegnan concedids a la Fundaziun svizra per la promoziun dal barat e da la mobilitad Movetia agids finanzials per:
 
@@ -159,15 +158,15 @@ Cun l’intent da promover il barat scolastic vegnan concedids a la Fundaziun sv
 - b. la cussegliaziun, l’accumpagnament ed il sustegn da projects da barat;
 - c. la documentaziun, l’evaluaziun e l’infurmaziun davart purschidas e davart activitads da barat.
 
-###### Art. 10 Linguas naziunalas en l’instrucziun (art. 16 lit. a e b LLing)[^17]
+###### Art. 10 Linguas naziunalas en l’instrucziun (art. 16 lit. a e b LLing)[^18]
 
 Cun l’intent da promover las linguas naziunalas en l’instrucziun vegnan concedids als chantuns agids finanzials per:
 
-- a.[^18] projects che han l’intent da sviluppar concepts e meds didactics per l’instrucziun d’ina segunda e d’ina terza lingua naziunala, ch’èn innovativs u che han in connex cun las finamiras cuminaivlas da la Confederaziun e dals chantuns concernent la politica da furmaziun;
+- a.[^19] projects che han l’intent da sviluppar concepts e meds didactics per l’instrucziun d’ina segunda e d’ina terza lingua naziunala, ch’èn innovativs u che han in connex cun las finamiras cuminaivlas da la Confederaziun e dals chantuns concernent la politica da furmaziun;
 - b. projects che han l’intent d’intermediar ina lingua naziunala sur l’instrucziun bilingua;
 - c. la promoziun da las enconuschientschas da la lingua naziunala locala da las persunas d’ina autra lingua avant l’entrada en la scola primara.
 
-###### Art. 11[^19] Enconuschientschas da las persunas d’ina autra lingua en lur emprima lingua (art. 16 lit. c LLing)
+###### Art. 11[^20] Enconuschientschas da las persunas d’ina autra lingua en lur emprima lingua (art. 16 lit. c LLing)
 
 Cun l’intent da promover las enconuschientschas da las persunas d’ina autra lingua en lur emprima lingua vegnan concedids als chantuns agids finanzials per:
 
@@ -175,7 +174,7 @@ Cun l’intent da promover las enconuschientschas da las persunas d’ina autra 
 - b. la furmaziun supplementara da las persunas d’instrucziun;
 - c. il svilup da meds didactics.
 
-###### Art. 12[^20] Center da cumpetenza scientific per la plurilinguitad (art. 17 LLing)
+###### Art. 12[^21] Center da cumpetenza scientific per la plurilinguitad (art. 17 LLing)
 
 <sup>1</sup>
 
@@ -188,11 +187,11 @@ Cun l’intent da promover la perscrutaziun applitgada en il sectur da las lingu
 
 <sup>2</sup> L’Uffizi federal da cultura (UFC) fa ina cunvegna da prestaziun cun l’Institut da plurilinguitad.
 
-###### Art. 13[^21] Sustegn d’agenturas da novitads (art. 18 lit. a LLing)
+###### Art. 13[^22] Sustegn d’agenturas da novitads (art. 18 lit. a LLing)
 
 Ad agenturas da novitads d’impurtanza naziunala pon vegnir concedids agids finanzials, sch’ellas rapportan regularmain en almain trais linguas naziunalas davart temas da la politica da linguas, da cultura e da chapientscha da tut las quatter regiuns linguisticas.
 
-###### Art. 14[^22] Sustegn d’organisaziuns e d’instituziuns (art. 18 lit. b LLing)
+###### Art. 14[^23] Sustegn d’organisaziuns e d’instituziuns (art. 18 lit. b LLing)
 
 <sup>1</sup>
 
@@ -227,7 +226,7 @@ L’autezza dals agids finanzials vegn calculada tenor:
 
 ###### Art. 15 Sustegn da projects da communitads (art. 18 lit. c LLing)
 
-<sup>1</sup> A communitads pon vegnir concedids agids finanzials per projects che servan a la sensibilisaziun ed a la creaziun da raits en il senn da l’artitgel 14 alinea 1.[^23]
+<sup>1</sup> A communitads pon vegnir concedids agids finanzials per projects che servan a la sensibilisaziun ed a la creaziun da raits en il senn da l’artitgel 14 alinea 1.[^24]
 
 <sup>2</sup>
 
@@ -261,10 +260,10 @@ Las organisaziuns e las instituziuns ston ademplir las suandantas premissas:
 
 <sup>1</sup>
 
-Cun l’intent da promover la plurilinguitad en las autoritads ed en las administraziuns chantunalas e communalas vegnan concedids als chantuns plurilings agids finanzials per ademplir lur incumbensas particularas, e quai en spezial a favur:[^24]
+Cun l’intent da promover la plurilinguitad en las autoritads ed en las administraziuns chantunalas e communalas vegnan concedids als chantuns plurilings agids finanzials per ademplir lur incumbensas particularas, e quai en spezial a favur:[^25]
 
 - a. d’incumbensas da translaziun e da terminologia per la communicaziun entaifer ed ordaifer il chantun;
-- b.[^25] da la scolaziun e da la furmaziun supplementara linguistica e professiunala dals emploiads da las administraziuns en dumondas da la plurilinguitad;
+- b.[^26] da la scolaziun e da la furmaziun supplementara linguistica e professiunala dals emploiads da las administraziuns en dumondas da la plurilinguitad;
 - c. da projects che han l’intent da sensibilisar la publicitad per la plurilinguitad.
 
 <sup>2</sup>
@@ -275,11 +274,11 @@ Cun l’intent da promover la plurilinguitad en il sectur da la furmaziun vegnan
 - b. da la scolaziun e da la furmaziun supplementara linguistica da las persunas d’instrucziun;
 - c. da projects che han l’intent d’intermediar ina lingua naziunala sur l’instrucziun bilingua sin tut ils stgalims da furmaziun;
 - d. da projects che han l’intent da laschar frequentar l’instrucziun en in’autra lingua uffiziala dal chantun sin tut ils stgalims da furmaziun;
-- e.[^26] …
+- e.[^27] …
 
 # 4. part Mantegniment e promoziun da la lingua e cultura rumantscha e taliana en il chantun Grischun
 
-###### Art. 18[^27] Mesiras generalas en il chantun Grischun (art. 22 al. 1 lit. a LLing)
+###### Art. 18[^28] Mesiras generalas en il chantun Grischun (art. 22 al. 1 lit. a LLing)
 
 Cun l’intent da mantegnair e da promover la lingua e cultura rumantscha e taliana vegnan concedids al chantun Grischun agids finanzials per sustegnair mesiras ch’il chantun prenda sez en ils suandants secturs:
 
@@ -299,7 +298,7 @@ Al chantun Grischun vegnan concedids agids finanzials per sustegnair activitads 
 - a. svilup e realisaziun da mesiras che han l’intent da mantegnair e da promover la lingua e cultura rumantscha;
 - b. svilup e renovaziun da la lingua;
 - c. instrucziun da la lingua e cultura rumantscha ordaifer la scola;
-- d. cussegliaziun, intermediaziun e documentaziun.[^28]
+- d. cussegliaziun, intermediaziun e documentaziun.[^29]
 
 <sup>2</sup>
 
@@ -313,7 +312,7 @@ Al chantun Grischun vegnan concedids agids finanzials per sustegnair activitads 
 
 ###### Art. 20 Promoziun da l’activitad editoriala rumantscha (art. 22 al. 1 lit. c LLing)
 
-<sup>1</sup> Al chantun Grischun vegnan concedids agids finanzials per sustegnair chasas edituras rumantschas che han la finamira da promover la litteratura rumantscha, e quai tant per uffants e per giuvenils sco er per persunas creschidas.[^29]
+<sup>1</sup> Al chantun Grischun vegnan concedids agids finanzials per sustegnair chasas edituras rumantschas che han la finamira da promover la litteratura rumantscha, e quai tant per uffants e per giuvenils sco er per persunas creschidas.[^30]
 
 <sup>2</sup>
 
@@ -337,7 +336,7 @@ Questas agenturas da novitads ston en spezial:
 
 # 5. part Mantegniment e promoziun da la lingua e cultura taliana en il chantun Tessin
 
-###### Art. 22[^30] Mesiras generalas en il chantun Tessin (art. 22 al. 1 lit. a e c LLing)
+###### Art. 22[^31] Mesiras generalas en il chantun Tessin (art. 22 al. 1 lit. a e c LLing)
 
 Cun l’intent da mantegnair e da promover la lingua e cultura taliana vegnan concedids al chantun Tessin agids finanzials per sustegnair mesiras ch’il chantun prenda sez en ils suandants secturs:
 
@@ -346,7 +345,7 @@ Cun l’intent da mantegnair e da promover la lingua e cultura taliana vegnan co
 - c. occurrenzas e projects per promover la lingua e cultura taliana;
 - d. projects da terzas persunas en il sectur da la promoziun da la plurilinguitad sco er dal mantegniment e da la promoziun da l’identitad linguistica e culturala.
 
-###### Art. 23[^31] Sustegn d’organisaziuns e d’instituziuns (art. 22 al. 1 lit. b LLing)
+###### Art. 23[^32] Sustegn d’organisaziuns e d’instituziuns (art. 22 al. 1 lit. b LLing)
 
 <sup>1</sup>
 
@@ -360,11 +359,33 @@ Al chantun Tessin vegnan concedids agids finanzials per sustegnair activitads su
 
 <sup>3</sup> Ils agids finanzials da la Confederaziun cuvran maximalmain 90 pertschient dals custs totals da l’organisaziun u da l’instituziun.
 
-###### Art. 24 e 25[^32]
+# 5a. part Mantegniment e promoziun da la lingua e cultura rumantscha e taliana ordaifer ils territoris linguistics tradiziunals[^33]
+
+###### Art. 24[^34] Mantegniment e promoziun da la lingua e cultura rumantscha ordaifer ils territoris linguistics tradiziunals (art. 22a LLing)
+
+<sup>1</sup>
+
+Per mantegnair e promover la lingua e cultura rumantscha ordaifer ils territoris linguistics tradiziunals pon vegnir concedids ad organisaziuns ed ad instituziuns agids finanzials per projects en ils suandants secturs:
+
+- a. emprender e consolidar la lingua rumantscha, en spezial tras l’instrucziun d’uffants e da giuvenils da lingua rumantscha en scola ed ordaifer la scola u tras il svilup da material d’emprender e d’exercizi che ha l’intent da consolidar las cumpetenzas linguisticas e culturalas;
+- b. facilitar l’utilisaziun da la lingua rumantscha, en spezial cun stabilir contacts tranter persunas da lingua rumantscha e cun sensibilisar ellas per la lingua rumantscha.
+
+<sup>2</sup> L’autezza dals agids finanzials vegn calculada sin basa da la qualitad e da l’effect dals projects e sin basa da la relevanza per la gruppa en mira. Projects che vegnan realisads ordaifer il chantun Grischun han prioritad.
+
+###### Art. 25[^35] Mantegniment e promoziun da la lingua e cultura taliana ordaifer ils territoris linguistics tradiziunals (art. 22a LLing)
+
+<sup>1</sup>
+
+Per mantegnair e promover la lingua e cultura taliana ordaifer ils territoris linguistics tradiziunals pon vegnir concedids ad organisaziuns ed ad instituziuns agids finanzials per ils suandants geners da projects:
+
+- a. projects culturals e projects da sensibilisaziun en scola, che sa drizzan ad uffants ed a giuvenils senza enconuschientschas dal talian e che han l’intent d’augmentar l’attractivitad dal rom talian en las scolas e da svegliar l’interess per la lingua e cultura taliana;
+- b. projects culturals da caracter surregiunal, che sa drizzan ad uffants ed a giuvenils da lingua taliana che vivan ordaifer ils territoris linguistics tradiziunals, e che han la finamira da mantegnair e da rinforzar la relaziun cun la lingua e cultura taliana.
+
+<sup>2</sup> L’autezza dals agids finanzials vegn calculada sin basa da la qualitad e da l’effect dals projects e sin basa da la relevanza per la gruppa en mira.
 
 # 6. part Execuziun
 
-###### Art. 26[^33] Dumondas
+###### Art. 26[^36] Dumondas
 
 <sup>1</sup> Dumondas per agids finanzials ston vegnir inoltradas al UFC.
 
@@ -376,7 +397,7 @@ Al chantun Tessin vegnan concedids agids finanzials per sustegnair activitads su
 
 ###### Art. 27 Procedura e meds legals
 
-<sup>1</sup> Davart las dumondas per agids finanzials decida il UFC. Per las dumondas da promoziun tenor ils artitgels 10 ed 11 sa basa el sin ina recumandaziun da la Conferenza svizra dals directurs chantunals da l’educaziun publica.[^34]
+<sup>1</sup> Davart las dumondas per agids finanzials decida il UFC. Per las dumondas da promoziun tenor ils artitgels 10 ed 11 sa basa el sin ina recumandaziun da la Conferenza svizra dals directurs chantunals da l’educaziun publica.[^37]
 
 <sup>2</sup> La procedura ed ils meds legals sa drizzan tenor las disposiziuns generalas da la giurisdicziun federala.
 
@@ -384,9 +405,9 @@ Al chantun Tessin vegnan concedids agids finanzials per sustegnair activitads su
 
 <sup>1</sup> Ils agids finanzials vegnan concedids en il rom dals credits permess.
 
-<sup>2</sup> Sch’ils agids finanzials dumandads surpassan ils meds disponibels, fa il Departament federal da l’intern – sa basond sin l’artitgel 13 alinea 2 da la Lescha da subvenziuns dals 5 d’october 1990[^35] – in urden da prioritads, tenor il qual las dumondas vegnan giuditgadas.
+<sup>2</sup> Sch’ils agids finanzials dumandads surpassan ils meds disponibels, fa il Departament federal da l’intern – sa basond sin l’artitgel 13 alinea 2 da la Lescha da subvenziuns dals 5 d’october 1990[^38] – in urden da prioritads, tenor il qual las dumondas vegnan giuditgadas.
 
-###### Art. 29[^36]
+###### Art. 29[^39]
 
 # 7. part Disposiziuns finalas
 
@@ -406,13 +427,13 @@ Agiunta
 
 I
 
-L’Ordinaziun dals 26 da zercladur 1996[^37] davart agids finanzials per mantegnair e promover la lingua e cultura rumantscha e taliana vegn abolida.
+L’Ordinaziun dals 26 da zercladur 1996[^40] davart agids finanzials per mantegnair e promover la lingua e cultura rumantscha e taliana vegn abolida.
 
 II
 
 Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 
-…[^38]
+…[^41]
 
 [^1]: SR 441.1
 [^2]: Versiun tenor la cifra I da l’O dals 27 d’avust 2014, en vigur dapi il 1. d’oct. 2014 (AS 2014 2987).
@@ -423,13 +444,13 @@ Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 [^7]: SR 172.220.111.3
 [^8]: Versiun tenor la cifra I da l’O dals 27 d’avust 2014, en vigur dapi il 1. d’oct. 2014 (AS 2014 2987).
 [^9]: SR 172.220.111.3
-[^10]: Versiun tenor la cifra I da l’O dals 27 d’avust 2014, en vigur dapi il 1. d’oct. 2014 (AS 2014 2987).
-[^11]: SR 172.220.111.3
-[^12]: Integrà tras la cifra I da l’O dals 27 d’avust 2014, en vigur dapi il 1. d’oct. 2014 (AS 2014 2987).
+[^10]: Versiun tenor la cifra I da l’O dals 29 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 681).
+[^11]: Versiun tenor la cifra I da l’O dals 27 d’avust 2014, en vigur dapi il 1. d’oct. 2014 (AS 2014 2987).
+[^12]: SR 172.220.111.3
 [^13]: Integrà tras la cifra I da l’O dals 27 d’avust 2014, en vigur dapi il 1. d’oct. 2014 (AS 2014 2987).
 [^14]: Integrà tras la cifra I da l’O dals 27 d’avust 2014, en vigur dapi il 1. d’oct. 2014 (AS 2014 2987).
 [^15]: Integrà tras la cifra I da l’O dals 27 d’avust 2014, en vigur dapi il 1. d’oct. 2014 (AS 2014 2987).
-[^16]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
+[^16]: Integrà tras la cifra I da l’O dals 27 d’avust 2014, en vigur dapi il 1. d’oct. 2014 (AS 2014 2987).
 [^17]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
 [^18]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
 [^19]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
@@ -439,16 +460,19 @@ Las ordinaziuns qua sutvart vegnan midadas sco suonda:
 [^23]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
 [^24]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
 [^25]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
-[^26]: Abolì tras la cifra I da l’O dals 24 d’avust 2022, cun effect dapi ils 15 da sett. 2022 (AS 2022 488).
-[^27]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
+[^26]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
+[^27]: Abolì tras la cifra I da l’O dals 24 d’avust 2022, cun effect dapi ils 15 da sett. 2022 (AS 2022 488).
 [^28]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
 [^29]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
 [^30]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
 [^31]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
-[^32]: Abolì tras la cifra I da l’O dals 24 d’avust 2022, cun effect dapi ils 15 da sett. 2022 (AS 2022 488).
-[^33]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
-[^34]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
-[^35]: SR 616.1
-[^36]: Abolì tras la cifra I da l’O dals 24 d’avust 2022, cun effect dapi ils 15 da sett. 2022 (AS 2022 488).
-[^37]: [AS 1996 2283]
-[^38]: Las midadas pon vegnir consultadas en la AS 2010 2653.
+[^32]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
+[^33]: Integrà tras la cifra I da l’O dals 29 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 681).
+[^34]: Versiun tenor la cifra I da l’O dals 29 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 681).
+[^35]: Versiun tenor la cifra I da l’O dals 29 d’oct. 2025, en vigur dapi il 1. da schan. 2026 (AS 2025 681).
+[^36]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
+[^37]: Versiun tenor la cifra I da l’O dals 24 d’avust 2022, en vigur dapi ils 15 da sett. 2022 (AS 2022 488).
+[^38]: SR 616.1
+[^39]: Abolì tras la cifra I da l’O dals 24 d’avust 2022, cun effect dapi ils 15 da sett. 2022 (AS 2022 488).
+[^40]: [AS 1996 2283]
+[^41]: Las midadas pon vegnir consultadas en la AS 2010 2653.
