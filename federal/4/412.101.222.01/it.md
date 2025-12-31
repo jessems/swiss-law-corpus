@@ -4,8 +4,8 @@ sr: "412.101.222.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/784"
 title: "Ordinanza della SEFRI del 1° novembre 2013 sulla formazione professionale di base Creatrice d'abbigliamento/Creatore d'abbigliamento con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/784/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2013-784-20240401-it-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/784/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2013-784-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Creatrice d’abbigliamento/Creatore d’abbigliamento <br>con attestato federale di capacità (AFC)
 
-del 1° novembre 2013 (Stato 1° aprile 2024)
+del 1° novembre 2013 (Stato 1° gennaio 2026)
 
 | 27121 | Creatrice d’abbigliamento AFC/Creatore d’abbigliamento AFC Bekleidungsgestalterin EFZ/Bekleidungsgestalter EFZ Créatrice de vêtements CFC/Créateur de vêtements CFC |
 |---|---|
@@ -129,7 +129,7 @@ La formazione professionale pratica in azienda comprende in media 3,5 giornate a
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 <sup>4</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
 
@@ -151,7 +151,7 @@ La formazione professionale pratica in azienda comprende in media 3,5 giornate a
 |  | Corso 2 | Produzione di capi d’abbigliamento a. gonna e pantalonib. capi in pellicciac. copricapi | 6 | 6 | 4 | [tab]4 | 6 |
 | 2. | Corso 3 | Produzione di capi d’abbigliamento a. camicia o camicettab. capi in pellicciac. copricapi | 5 | 5 | 10 | [tab]8 | 5 |
 | 3. | Corso 4 | Produzione di capi d’abbigliamento a. giacca da uomo e blazerb. capi in pellicciac. copricapi | 5 | 5 | 6 | 8 | 5 |
-|  | Corso 5 | Produzione di capi d’abbigliamento – tecniche di lavorazione sartoriali | [tab]4 | [tab]4 | [tab] | [tab] | [tab]4 |
+|  | Corso 5 | Produzione di capi d’abbigliamento – tecniche di lavorazione sartoriali | [tab]4 | [tab]4 |  |  | [tab]4 |
 |  |  | Totale giorni | 25 | 25 | 25 | 25 | 25 |
 
 <sup>3</sup> Il campo di competenze operative «Sicurezza sul lavoro, protezione della salute e dell’ambiente» viene impartito in tutti i corsi interaziendali.
@@ -260,7 +260,7 @@ Nella procedura di qualificazione con esame finale vengono esaminate le competen
 | 1 | Sviluppo e creazione di modelli | scritto | 70 % |
 | 2 | Produzione di capi d’abbigliamento Sicurezza sul lavoro, protezione della salute e dell’ambiente | scritto | 30 % |
 
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^11].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -367,8 +367,8 @@ Essa ha in particolare i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 18 gennaio 2002[^10] concernente il tirocinio e l’esame finale di tirocinio – Creatrice d’abbigliamento/Creatore d’abbigliamento;
-- b. il programma del 18 gennaio 2002[^11] per l’insegnamento professionale dei creatori d’abbigliamento.
+- a. il regolamento del 18 gennaio 2002[^12] concernente il tirocinio e l’esame finale di tirocinio – Creatrice d’abbigliamento/Creatore d’abbigliamento;
+- b. il programma del 18 gennaio 2002[^13] per l’insegnamento professionale dei creatori d’abbigliamento.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 18 gennaio 2002 concernente i corsi d’introduzione per i creatori d’abbigliamento.
 
@@ -392,6 +392,8 @@ Sono abrogati:
 [^6]: Nuovo testo giusta il n. II 148 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: RS 412.101.241
-[^10]: FF 2002 4176
-[^11]: FF 2002 4176
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: RS 412.101.241
+[^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^12]: FF 2002 4176
+[^13]: FF 2002 4176

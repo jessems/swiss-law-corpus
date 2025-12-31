@@ -4,8 +4,8 @@ sr: "412.101.222.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/784"
 title: "Verordnung des SBFI vom 1. November 2013 über die berufliche Grundbildung Bekleidungsgestalterin/Bekleidungsgestalter mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/784/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2013-784-20240401-de-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/784/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2013-784-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Bekleidungsgestalterin/Bekleidungsgestalter <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 1. November 2013 (Stand am 1. April 2024)
+vom 1. November 2013 (Stand am 1. Januar 2026)
 
 | 27121 | Bekleidungsgestalterin EFZ/Bekleidungsgestalter EFZ Créatrice de vêtements CFC/Créateur de vêtements CFC Creatrice d’abbigliamento AFC/Creatore d’abbigliamento AFC |
 |---|---|
@@ -129,7 +129,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Geringfügige Abweichungen der vorgegebenen Anzahl der Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
@@ -261,7 +261,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Entwickeln und Gestalten von Modellen | schriftlich | 70 % |
 | 2 | Herstellen von Bekleidungsstücken Sicherstellen der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes | schriftlich | 30 % |
 
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -368,8 +368,8 @@ Sie hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 18. Januar 2002<sup>[^10]</sup> über die Ausbildung und die Lehrabschlussprüfung der Bekleidungsgestalterin oder des Bekleidungsgestalters;
-- b. der Lehrplan vom 18. Januar 2002<sup>[^11]</sup> für den beruflichen Unterricht der Bekleidungsgestalterin oder des Bekleidungsgestalters.
+- a. das Reglement vom 18. Januar 2002<sup>[^12]</sup> über die Ausbildung und die Lehrabschlussprüfung der Bekleidungsgestalterin oder des Bekleidungsgestalters;
+- b. der Lehrplan vom 18. Januar 2002<sup>[^13]</sup> für den beruflichen Unterricht der Bekleidungsgestalterin oder des Bekleidungsgestalters.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 18. Januar 2002 über die Einführungskurse für Bekleidungsgestalterin oder Bekleidungsgestalter wird widerrufen.
 
@@ -393,6 +393,8 @@ Es werden aufgehoben:
 [^6]: Fassung gemäss Ziff. II 148 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: SR 412.101.241
-[^10]: BBl 2002 4686
-[^11]: BBl 2002 4686
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: BBl 2002 4686
+[^13]: BBl 2002 4686

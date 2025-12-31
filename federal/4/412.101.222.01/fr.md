@@ -4,8 +4,8 @@ sr: "412.101.222.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/784"
 title: "Ordonnance du SEFRI du 1<sup>er</sup> novembre 2013 sur la formation professionnelle initiale de créatrice de vêtements CFC/créateur de vêtements CFC avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/784/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2013-784-20240401-fr-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/784/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-784-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de créatrice de vêtements/créateur de vêtements avec certificat fédéral de capacité (CFC)[^1]*
 
-du 1<sup>er</sup> novembre 2013 (État le 1<sup>er</sup> avril 2024)
+du 1<sup>er</sup> novembre 2013 (État le 1<sup>er</sup> janvier 2026)
 
 | 27121 | Créatrice de vêtements CFC/Créateur de vêtements CFC Bekleidungsgestalterin EFZ/Bekleidungsgestalter EFZ Creatrice d’abbigliamento AFC/Creatore d’abbigliamento AFC |
 |---|---|
@@ -129,7 +129,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -267,7 +267,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Développement et création de modèles | écrit |  | 70 % |
 | 2 | Confection de vêtements Garantie de la sécurité au travail, de la protection de la santé et de la protection de l’environnement | écrit |  | 30 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -374,8 +374,8 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 18 janvier 2002 concernant l’apprentissage et l’examen de fin d’apprentissage de créateur de vêtements<sup>[^11]</sup>;
-- b. le programme d’enseignement professionnel du 18 janvier 2002 pour les créateurs de vêtements<sup>[^12]</sup>.
+- a. le règlement du 18 janvier 2002 concernant l’apprentissage et l’examen de fin d’apprentissage de créateur de vêtements<sup>[^13]</sup>;
+- b. le programme d’enseignement professionnel du 18 janvier 2002 pour les créateurs de vêtements<sup>[^14]</sup>.
 
 <sup>2</sup> L’approbation du règlement 18 janvier 2002 concernant les cours d’introduction pour les créateurs de vêtements est révoquée.
 
@@ -399,7 +399,9 @@ Sont abrogés:
 [^6]: Nouvelle teneur selon le ch. I 148 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 148 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
 [^10]: RS 412.101.241
-[^11]: FF 2002 4361
-[^12]: FF 2002 4361
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: RS 412.101.241
+[^13]: FF 2002 4361
+[^14]: FF 2002 4361
