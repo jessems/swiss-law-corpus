@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254782/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/259196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
 
 122.70.11
 Reglement über das Staatspersonal (StPR)
-vom 17.12.2002 (Fassung in Kraft getreten am 01.08.2025)
+vom 17.12.2002 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 17. Oktober 2001 über das Staatspersonal
@@ -2654,6 +2654,21 @@ Dieser Betrag wird jedes Jahr im Dezember ausbezahlt, und zwar in Abhängigkeit 
 Solange das Gehalt jedes Jahr nach Artikel 93 dieses Reglements erhöht
 wird, wird der Betrag der Treueprämie um die Hälfte des Betrags der Erhöhung gekürzt. Die Kürzung wird im Verhältnis zum Beschäftigungsgrad der
 Mitarbeiterin oder des Mitarbeiters berechnet.
+10a
+
+Massnahmen zur Sanierung der Kantonsfinanzen 2026-2028
+
+Art. 155a Einfrieren der Entschädigungen
+1
+In den Jahren 2026, 2027 und 2028 bleiben die Beträge der Entschädigungen nach Artikel 132 Abs. 1-3 unverändert. In diesem Zeitraum wird keine
+Erhöhung gewährt.
+
+58
+
+122.70.11
+
+Staatspersonal – R
+
 11
 
 Schlussbestimmungen
@@ -2669,25 +2684,9 @@ von Erfindungen und Vorschlägen des Personals. 1)
 Aufgehoben werden auch:
 a) das Reglement vom 23. April 1991 über das Dienstverhältnis des Hilfspersonals und des vorübergehend angestellten Personals (SGF
 122.70.42);
-
-1)
-
-Siehe Art. 32 Abs. 2 der Verordnung vom 30.05.2012 über die Weiterbildung des Staatspersonals (SGF 122.70.13).
-
-58
-
-122.70.11
-
-Staatspersonal – R
-
-b)
-
-c)
-
-der Beschluss vom 23. April 1991 über die Zuständigkeit für die Anstellung des Personals, das dem Gesetz über das Dienstverhältnis des
+b) der Beschluss vom 23. April 1991 über die Zuständigkeit für die Anstellung des Personals, das dem Gesetz über das Dienstverhältnis des
 Staatspersonals nicht unterstellt ist (SGF 122.70.41);
-der Beschluss vom 17. November 1981 über das privatrechtlich angestellte Reinigungspersonal (SGF 122.70.53).
-
+c) der Beschluss vom 17. November 1981 über das privatrechtlich angestellte Reinigungspersonal (SGF 122.70.53).
 Art. 157 Inkrafttreten
 1
 Dieses Reglement tritt am 1. Januar 2003 in Kraft, mit Ausnahme der Artikel 36 und 76–157, die am 1. Januar 2004 in Kraft treten.
@@ -2698,11 +2697,15 @@ Anhang 2:
 Anhang 3:
 Anhang 4:
 
+1)
+
 Berechnungstabelle für die Feriendauer (Art. 61 Abs. 2)
 Berechnungstabelle für die Kilometerentschädigung (Art. 126)
 Verschiedene Entschädigungen
 Bestimmungen des Reglements vom 10. Juli 1985 für das
 Staatspersonal über die Erfindungen und Verbesserungsvorschläge (Art. 156 Abs. 1)
+
+Siehe Art. 32 Abs. 2 der Verordnung vom 30.05.2012 über die Weiterbildung des Staatspersonals (SGF 122.70.13).
 
 59
 
@@ -3450,8 +3453,8 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.07.2008
-01.01.2011
 01.01.2009
+01.01.2011
 01.01.2009
 01.01.2009
 01.01.2009
@@ -3889,10 +3892,14 @@ Anhang 4
 14.12.2021
 17.06.2025
 17.06.2025
+01.09.2025
+01.09.2025
 
 Art. 2 Abs. 1, e)
 Art. 2 Abs. 1, l)
 Art. 3 Abs. 1, j)
+Abschnitt 10a
+Art. 155a
 
 Änderungstyp
 aufgehoben
@@ -3939,6 +3946,8 @@ Titel und Inhalt geändert
 geändert
 aufgehoben
 geändert
+eingefügt
+eingefügt
 
 64
 
@@ -4031,10 +4040,14 @@ Quelle (ASF seit 2002)
 01.01.2022
 01.08.2025
 01.08.2025
+01.01.2026
+01.01.2026
 
 2021_186
 2025_038
 2025_038
+2025_063
+2025_063
 
 122.70.11
 
@@ -5160,6 +5173,8 @@ Art. 152
 Art. 153
 Art. 154
 Art. 155
+Abschnitt 10a
+Art. 155a
 Abschnitt 11
 Art. 156
 Art. 156 Abs. 1
@@ -5202,6 +5217,8 @@ eingefügt
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -5252,6 +5269,8 @@ Beschluss
 11.11.2003
 11.11.2003
 11.11.2003
+01.09.2025
+01.09.2025
 11.11.2003
 11.11.2003
 12.10.2021
@@ -5300,6 +5319,8 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2004
+01.01.2026
+01.01.2026
 01.01.2004
 01.01.2004
 01.01.2022
@@ -5346,6 +5367,8 @@ Quelle (ASF seit 2002)
 2003_162
 2003_162
 2003_162
+2025_063
+2025_063
 2003_162
 2003_162
 2021_133
@@ -5364,7 +5387,7 @@ Quelle (ASF seit 2002)
 
 122.70.11
 
-Staatspersonal - R
+Staatspersonal – R
 
 ANHANG 1
 Berechnungstabelle für die Feriendauer (Art. 61 Abs. 2)
@@ -5423,7 +5446,7 @@ wird das Ergebnis auf den nächsten Halbtag aufgerundet.
 
 122.70.11
 
-Staatspersonal - R
+Staatspersonal – R
 
 ANHANG 2
 Berechnungstabelle für die Kilometerentschädigung (Art. 126)
@@ -5508,15 +5531,18 @@ nach Artikel 126 Abs. 2
 
 122.70.11
 
-Staatspersonal - R
+Staatspersonal – R
 
 ANHANG 3
 Verschiedene Entschädigungen
 
 Entschädigung für Nachtdienst, Sonntagsdienst oder Dienst an
 dienstfreien Tagen (Art. 48)
-– Für jede in der Nacht
+– Für jede in der
 geleistete Stunde
+
+Nacht
+
 – Für jede am Tag geleistete
 Stunde
 
@@ -5577,7 +5603,7 @@ aufkommen
 
 122.70.11
 
-Staatspersonal - R
+Staatspersonal – R
 
 – Für alle übrigen
 Mitarbeiterinnen und
@@ -5589,6 +5615,7 @@ Stand am 1.1.2000
 
 Verpflegungsentschädigung (Art. 129)
 – Für das Frühstück
+– Für eine Hauptmahlzeit
 
 7.90 Fr.
 
@@ -5598,30 +5625,39 @@ Stand am 1.1.2000
 
 Stand am 1.1.2000
 
-– Für eine Hauptmahlzeit
-
 Entschädigungen für die Verpflegung am Arbeitsort
 1. Entschädigung für ein Mittagessen bei Tagesarbeit mit mobilem
 Arbeitsort (Art.129a)
 – ausserhalb eines
 Restaurants
+
 20 Franken
+
 Stand am 1.1.2007
+
 – in einem Restaurant auf
 Anordnung der bzw. des
 Vorgesetzten
+
 23 Franken
+
 Stand am 1.1.2000
-2. Entschädigung für Zwischen- und Hauptmahlzeiten bei Nachtarbeit
-(Art. 129b)
+
+2. Entschädigung für Zwischen- und Hauptmahlzeiten bei Nachtarbeit (Art.
+129b)
 – Zwischenmahlzeit bei
 Nachtarbeit
-4 Franken
-Stand am 1.1.2007
 – Hauptmahlzeit bei
 Nachtarbeit
-11.50 Fr.
+
+4 Franken
+
 Stand am 1.1.2007
+
+11.50 Fr.
+
+Stand am 1.1.2007
+
 Dienstentschädigung der Fachleute für Justizvollzug beim Amt für
 Gefängnisse (Art. 136)
 – Für die Fachleute für
@@ -5645,7 +5681,7 @@ Index November 2007
 
 122.70.11
 
-Staatspersonal - R
+Staatspersonal – R
 
 ANHANG 4
 Bestimmungen des Reglements vom 10. Juli 1985 für das
@@ -5662,9 +5698,9 @@ Art. 143 Erfindungen
 1 Für Erfindungen von Mitarbeitern ist Artikel 332 des Obligationenrechts
 sinngemäss anwendbar.
 2 Ist eine Erfindung im Sinne von Artikel 332 Abs. 1 des Obligationenrechts
+
 für den Staat von erheblicher wirtschaftlicher Bedeutung, so gewährt der
 Staatsrat dem Erfinder darüber hinaus eine angemessene Vergütung.
-
 Art. 144
 
 Anregungen
@@ -5673,7 +5709,6 @@ Anregungen
 
 Arbeitsmittel einer Dienststelle dauernd und vorteilhaft zu verändern, so
 kann ihm eine angemessene Belohnung gewährt werden.
-
 2 Der Staatsrat entscheidet über deren Gewährung und den Betrag.
 
 Art. 145
