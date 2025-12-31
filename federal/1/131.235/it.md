@@ -4,8 +4,8 @@ sr: "131.235"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga"
 title: "Costituzione della Repubblica e Cantone del Giura, del 20 marzo 1977"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20250101-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione <br>della Repubblica e Cantone del Giura
 
-del 20 marzo 1977 (Stato 1° gennaio 2025)[^2]
+del 20 marzo 1977 (Stato 1° gennaio 2026)[^2]
 
 Il Popolo giurassiano,
 
@@ -1186,6 +1186,12 @@ Il Governo determina l’entrata in vigore della presente modifica[^47].
 
 <sup>4</sup> Dopo l’entrata in vigore della presente modifica, i membri del Governo sono rieleggibili soltanto due volte, ivi comprese le elezioni e rielezioni anteriori all’entrata in vigore della presente modifica.
 
+###### Art. 15[^50]
+
+<sup>1</sup> Dal 2026 al 2031 è possibile derogare all’articolo 123*a* capoversi 1 e 2 al fine di neutralizzare gli effetti dell’aggregazione del Comune di Moutier al Cantone del Giura. La legge disciplina le modalità.
+
+<sup>2</sup> Il totale degli importi neutralizzati nel calcolo del meccanismo del freno all’indebitamento in applicazione del capoverso 1 deve essere compensato.
+
 # Indice delle materie
 
 I numeri indicano gli articoli e parti d’articolo della Costituzione
@@ -2061,7 +2067,7 @@ Voto
 [^31]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 5 5165).
 [^32]: Accettato nella votazione popolare del 29 nov. 1998, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
 [^33]: Abrogato nella votazione popolare del 29 nov. 1998, con effetto dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
-[^34]: Accettato nella votazione popolare del 24 nov. 2024, in vigore dal 1° gen. 2025. Garanzia dell’AF del 16 giu. 2026 (FF 2026 1668 art. 5, 771).
+[^34]: Accettato nella votazione popolare del 24 nov. 2024, in vigore dal 1° gen. 2025. Garanzia dell’AF del 16 giu. 2026 (FF 2026 1668 art. 5 cpv. 1, 771).
 [^35]: Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 5, 2010 4295).
 [^36]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 5 5165).
 [^37]: L’art. 138 non ha ottenuto la garanzia federale.
@@ -2077,3 +2083,4 @@ Voto
 [^47]: Si tratta della modifica degli art. 77 lett. g e 123a (Introduzione di un freno alle spese), in vigore dal 1° gen. 2011.
 [^48]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° lug. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 5, 2010 7007).
 [^49]: Si tratta della modifica degli art. 65 cpv. 1, 66 cpv. 2 e dell’abrogazione dell’art. 6 cpv. 1 disp. fin. e trans. (Modifica della durata delle legislature e rielezione dei membri del Governo), in vigore dal 1° lug. 2010.
+[^50]: Accettato nella votazione popolare del 18 mag. 2025, in vigore dal 1° gen. 2026. Garanzia dell’AF del 16 giu. 2026 (FF 2026 1668 art. 5 cpv. 2, 771).

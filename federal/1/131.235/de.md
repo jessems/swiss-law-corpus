@@ -4,8 +4,8 @@ sr: "131.235"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga"
 title: "Verfassung der Republik und des Kantons Jura, vom 20. März 1977"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20250101-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ format: "akn"
 
 Verfassung <br>der Republik und des Kantons Jura
 
-vom 20. März 1977 (Stand am 1. Januar 2025)[^2]
+vom 20. März 1977 (Stand am 1. Januar 2026)[^2]
 
 Das jurassische Volk
 
@@ -1186,6 +1186,12 @@ Die Regierung bestimmt das Inkrafttreten dieser Änderung[^46].
 
 <sup>4</sup> Ab Inkrafttreten dieser Änderung können Mitglieder der Regierung nur zweimal wiedergewählt werden; dabei werden Wahlen und Wiederwahlen, die vor dem Inkrafttreten dieser Änderung stattgefunden haben, angerechnet.
 
+###### Art. 15[^49]
+
+<sup>1</sup> Während der Jahre 2026–2031 kann von den Absätzen 1 und 2 des Artikels 123*a* abgewichen werden, um die Auswirkungen der Aufnahme der Einwohnergemeinde Moutier in den Kanton Jura zu neutralisieren. Das Gesetz regelt die Einzelheiten.
+
+<sup>2</sup> Das Total der neutralisierten Beträge, die sich in der Schuldenbremsenrechnung in Anwendung von Absatz 1 ergeben, muss kompensiert werden.
+
 # Sachregister
 
 Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
@@ -1933,7 +1939,7 @@ Richter
 
 **Rückwirkung von Gesetzen**58
 
-**Schuldenbremse** 123*a*
+**Schuldenbremse** 123*a*, UeB 15
 
 **Schule** 32–41
 
@@ -2290,7 +2296,7 @@ Zusammenarbeit
 [^31]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5, 5961).
 [^32]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss der BVers vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9, 1107).
 [^33]: Aufgehoben in der Volksabstimmung vom 29. Nov. 1998, mit Wirkung seit 1. Jan. 2001. Gewährleistungsbeschluss der BVers vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9, 1107).
-[^34]: Angenommen in der Volksabstimmung vom 24. Nov. 2024, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 16. Juni 2026 (BBl 2026 1668 Art. 5, 771).
+[^34]: Angenommen in der Volksabstimmung vom 24. Nov. 2024, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 16. Juni 2026 (BBl 2026 1668 Art. 5 Abs. 1, 771).
 [^35]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 5; 2010 4901).
 [^36]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5, 5961).
 [^37]: Art. 138 hat die Gewährleistung des Bundes nicht erhalten.
@@ -2305,3 +2311,4 @@ Zusammenarbeit
 [^46]: Es handelt sich um die Änderung des Art. 77 Bst. g und des Art. 123a (Einführung einer Schuldenbremse), in Kraft seit 1. Jan. 2011.
 [^47]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Juli 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 5; 2010 7945).
 [^48]: Es handelt sich um die Änderungen der Art. 65 Abs. 1, 66 Abs. 2 und die Aufhebung von Art. 6 Abs. 1 der Schluss- und Übergangsbestimmungen (Änderung der Dauer der Legislaturperioden und Wiederwahl der Regierungsmitglieder), in Kraft seit 1. Juli 2010.
+[^49]: Angenommen in der Volksabstimmung vom 18. Mai 2025, in Kraft seit 1. Jan. 2026. Gewährleistungsbeschluss vom 16. Juni 2026 (BBl 2026 1668 Art. 5 Abs. 2, 771).
