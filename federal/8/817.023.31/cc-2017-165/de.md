@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/165"
 title: "Verordnung des EDI vom 16. Dezember 2016 über kosmetische Mittel (VKos)"
 short: "VKos"
 lang: "de"
-version: "2022-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20221101/de/xml/fedlex-data-admin-ch-eli-cc-2017-165-20221101-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/165/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2017-165-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über kosmetische Mittel
 
 (VKos)
 
-vom 16. Dezember 2016 (Stand am 1. November 2022)
+vom 16. Dezember 2016 (Stand am 1. Januar 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -136,10 +136,10 @@ Die Produktinformationsdatei nach Artikel 57 Absatz 1 LGV enthält folgende Anga
 
 <sup>1</sup>
 
-Abweichend von Artikel 54 Absatz 1 LGV lautet Eintrag 358 aus Anhang II der Verordnung (EG) Nr. 1223/2009[^2] wie folgt: «Furocumarine, darunter Trioxylsalenum (INN) sowie 8- und 5-Methoxypsoralen, ausgenommen normale Gehalte in natürlichen ätherischen Ölen. Bei kosmetischen Mitteln, ausgenommen Parfums, Toilettenwässer und Kölnischwasser, müssen die Gehalte an Furocumarinen im Endprodukt weniger als 1 mg/kg betragen und natürliche ätherische Öle sind entsprechend zu dosieren, wenn das kosmetische Mittel bei normalem und vernünftigerweise vorhersehbarem Gebrauch:
+Abweichend von Eintrag 358 Spalte b zweiter Satz von Anhang II der Verordnung (EG) Nr. 1223/2009[^2] muss bei kosmetischen Mitteln, ausgenommen Parfums, Toilettenwässer und Kölnischwasser, die Summe der Gehalte an den Furocumarinen *Byakangelicol, Epoxy-Bergamottin, Isopimpinellin, 5-Methoxypsoralen, 8-Methoxypsoralen, Oxypeucedanin, Oxypeucedanin hydrate*und*Psoralen* im Endprodukt weniger als 1 mg/kg betragen und natürliche ätherische Öle sind entsprechend zu dosieren, wenn das kosmetische Mittel bei normalem und vernünftigerweise vorhersehbarem Gebrauch:
 
 - a. auf der Haut verbleibt; und
-- b. direkt dem Sonnenlicht ausgesetzt sein kann.»[^3]
+- b. direkt dem Sonnenlicht ausgesetzt sein kann.[^3]
 
 <sup>2</sup> Die Verwendung krebserzeugender, erbgutverändernder oder fortpflanzungsgefährdender Stoffe (CMR-Stoffe), die nach der in Anhang 2 Ziffer 1 der Chemikalienverordnung vom 5. Juni 2015[^4] (ChemV) genannten Fassung der Verordnung (EG) Nr. 1272/2008 als «erbgutverändernd», «krebserregend» oder «fortpflanzungsgefährdend» (CMR-Stoffe) der Kategorien 1A, 1B oder 2 eingestuft werden, ist in kosmetischen Mitteln verboten. Von diesem Verbot ausgenommen sind CMR-Stoffe, die in Artikel 54 Absätze 2–5 LGV genannt sind.
 
@@ -151,9 +151,9 @@ Kleine Mengen eines verbotenen Stoffes werden toleriert, wenn sie:
 - b. unter guter Herstellungspraxis technisch unvermeidbar sind; und
 - c. die Gesundheit nicht gefährden.
 
-###### Art. 7 Begrenzt zulässige Stoffe
+###### Art. 7[^5] Begrenzt zulässige Stoffe
 
-Abweichend von Artikel 54 Absatz 2 LGV lautet Spalte h von Eintrag 12 aus Anhang III der Verordnung (EG) Nr. 1223/2009[^5] für Zahnaufheller und -bleichmittel wie folgt: «Darf nur an Zahnärztinnen und Zahnärzte im Sinne des Medizinalberufegesetzes vom 23. Juni 2006<sup>[^6]</sup> oder an diplomierte Dentalhygienikerinnen und Dentalhygieniker HF gemäss der Verordnung des WBF vom 11. März 2005[^7] über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschule abgegeben werden. In jedem Anwendungszyklus muss die erste Anwendung stets einer Zahnärztin, einem Zahnarzt, einer Dentalhygienikerin oder einem Dentalhygieniker vorbehalten sein oder, sofern ein gleichwertiges Sicherheitsniveau gewährleistet ist, unter deren direkter Aufsicht erfolgen,. Danach wird das Mittel der Konsumentin oder dem Konsumenten für den verbleibenden Anwendungszyklus abgegeben. Nicht bei Personen unter 18 Jahren anwenden.»
+Abweichend von Eintrag 12 aus Anhang III der Verordnung (EG) Nr. 1223/2009[^6] dürfen Zahnaufheller und -bleichmittel nur an Zahnärztinnen und Zahnärzte im Sinne des Medizinalberufegesetzes vom 23. Juni 2006[^7] oder an diplomierte Dentalhygienikerinnen und Dentalhygieniker HF gemäss der Verordnung des WBF vom 11. September 2017[^8] über Mindestvorschriften für die Anerkennung von Bildungsgängen und Nachdiplomstudien der höheren Fachschule abgegeben werden. In jedem Anwendungszyklus muss die erste Anwendung stets einer Zahnärztin, einem Zahnarzt, einer Dentalhygienikerin oder einem Dentalhygieniker vorbehalten sein oder, sofern ein gleichwertiges Sicherheitsniveau gewährleistet ist, unter deren direkter Aufsicht erfolgen. Danach darf das Mittel der Konsumentin oder dem Konsumenten für den verbleibenden Anwendungszyklus abgegeben werden. Es darf nicht bei Personen unter 18 Jahren angewendet werden.
 
 # 5. Abschnitt: Kennzeichnung, Werbung und Täuschungsverbot
 
@@ -161,14 +161,14 @@ Abweichend von Artikel 54 Absatz 2 LGV lautet Spalte h von Eintrag 12 aus Anhang
 
 <sup>1</sup>
 
-Auf der Verpackung kosmetischer Mittel muss zum Zeitpunkt des Inverkehrbringens, unter dem Begriff «Ingredients», die Liste der Bestandteile in mengenmässig absteigender Reihenfolge angebracht sein, wobei Folgendes gilt:[^8]
+Auf der Verpackung kosmetischer Mittel muss zum Zeitpunkt des Inverkehrbringens, unter dem Begriff «Ingredients», die Liste der Bestandteile in mengenmässig absteigender Reihenfolge angebracht sein, wobei Folgendes gilt:[^9]
 
 - a. Bestandteile unter 1 Massenprozent des Endproduktes können in beliebiger Reihenfolge im Anschluss an diejenigen mit einer Konzentration von mehr als 1 Prozent aufgeführt werden.
 - b. Farbstoffe können nach den anderen Bestandteilen in beliebiger Reihenfolge und mit Angabe der CI-Nummer (Colour Index) oder entsprechend den in Artikel 54 Absatz 3 LGV aufgeführten Vorschriften angegeben werden.
 - c. Bei dekorativen kosmetischen Mitteln, die in einer Palette von Farbnuancen vermarktet werden, können alle in der Palette verwendeten Farbstoffe ausser solchen, die zum Färben von Haar oder Gesichtshaar und Wimpern bestimmt sind, aufgeführt werden, sofern die Worte «kann … enthalten» oder das Symbol «+/–» hinzugefügt werden.
 - d. Riech- und Aromastoffe und ihre Ausgangsstoffe können mit den Begriffen «Parfum» oder «Aroma» angegeben werden; Stoffe, die gemäss den in Artikel 54 Absatz 2 LGV aufgeführten Vorschriften angegeben werden müssen, sind in der Liste der Bestandteile zusätzlich zum Begriff «Parfum» oder «Aroma» anzugeben.
 - e. Alle Bestandteile in Form von Nanomaterialien müssen eindeutig in der Liste der Bestandteile aufgeführt werden, gefolgt vom Wort «Nano» in Klammern.
-- f.[^9] Die Bestandteile werden gemäss der gemeinsamen Bezeichnung nach dem Anhang des Durchführungsbeschlusses (EU) 2022/677[^10] aufgeführt; ist keine gemeinsame Bestandteilbezeichnung vorhanden, so ist eine Bezeichnung aus einer allgemein anerkannten Nomenklatur zu verwenden.
+- f.[^10] Die Bestandteile werden gemäss der gemeinsamen Bezeichnung nach dem Anhang des Durchführungsbeschlusses (EU) 2022/677[^11] aufgeführt; ist keine gemeinsame Bestandteilbezeichnung vorhanden, so ist eine Bezeichnung aus einer allgemein anerkannten Nomenklatur zu verwenden.
 
 <sup>2</sup> Kann die Liste der Bestandteile aus praktischen Gründen nicht in der Kennzeichnung angegeben werden, so muss sie auf einem dem kosmetischen Mittel beigepackten oder an ihm befestigten Zettel, Papierstreifen, Anhänger, Kärtchen oder einer Etikette aufgeführt werden; zudem ist auf der Verpackung ein schriftlicher Hinweis oder das in Anhang 2 dargestellte Piktogramm anzubringen.
 
@@ -181,7 +181,7 @@ Auf der Verpackung kosmetischer Mittel muss zum Zeitpunkt des Inverkehrbringens,
 Die Verpackung und das Behältnis der kosmetischen Mittel müssen beim Inverkehrbringen folgende Angaben tragen:
 
 - a. den Verwendungszweck des kosmetischen Mittels, sofern sich dieser nicht aus der Aufmachung des Mittels ergibt;
-- b. den Namen, die Firma und die Adresse der Herstellerin, Importeurin, Händlerin oder verantwortlichen Person gemäss Artikel 4 der Verordnung (EG) Nr. 1223/2009[^11]; diese Angaben zur Identifizierung der Person und deren Adresse dürfen abgekürzt werden;
+- b. den Namen, die Firma und die Adresse der Herstellerin, Importeurin, Händlerin oder verantwortlichen Person gemäss Artikel 4 der Verordnung (EG) Nr. 1223/2009[^12]; diese Angaben zur Identifizierung der Person und deren Adresse dürfen abgekürzt werden;
 - c. das Mindestkonservierungs- oder Mindesthaltbarkeitsdatum, bis zu dem das kosmetische Mittel bei sachgemässer Aufbewahrung seine ursprüngliche Funktion erfüllt, angegeben in der Reihenfolge Monat und Jahr oder Tag, Monat und Jahr mit vorausgehendem Piktogramm gemäss Anhang 4 oder dem Hinweis «mindestens haltbar bis»;
 - d. beträgt die Mindesthaltbarkeit mehr als 30 Monate, so ist die Angabe des Mindesthaltbarkeitsdatums nicht zwingend; für solche Erzeugnisse wird angegeben, wie lange das Mittel nach dem Öffnen sicher ist und ohne Schaden für die Konsumentin oder den Konsumenten verwendet werden kann; diese Information wird, ausser wenn das Konzept der Haltbarkeit nach dem Öffnen nicht relevant ist, mit dem in Anhang 3 abgebildeten Piktogramm angegeben, gefolgt von der Angabe, wie lange das Erzeugnis verwendet werden kann, ausgedrückt in Monaten oder Jahren;
 - e. nötigenfalls die Aufbewahrungsbedingungen, die eingehalten werden müssen, damit die angegebene Mindesthaltbarkeit gewährleistet ist;
@@ -205,7 +205,7 @@ Die Verpackung und das Behältnis der kosmetischen Mittel müssen beim Inverkehr
 Unbeschadet des Schutzes des Geschäftsgeheimnisses und der Rechte am geistigen Eigentum gewährleistet die Herstellerin, die Importeurin oder die Händlerin, dass folgende Angaben der Öffentlichkeit auf Anfrage mit geeigneten Mitteln leicht zugänglich gemacht werden:
 
 - a. qualitative Zusammensetzung des kosmetischen Mittels;
-- b. quantitative Zusammensetzung des kosmetischen Mittels, beschränkt auf gefährliche Stoffe gemäss der in Anhang 2 Ziffer 1 ChemV[^12] genannten Fassung der Verordnung (EG) Nr. 1272/2008;
+- b. quantitative Zusammensetzung des kosmetischen Mittels, beschränkt auf gefährliche Stoffe gemäss der in Anhang 2 Ziffer 1 ChemV[^13] genannten Fassung der Verordnung (EG) Nr. 1272/2008;
 - c. Bezeichnung, Code-Nummer der Zusammensetzung und Angaben zur Identität des Lieferanten bei Riech- und Aromastoffen;
 - d. vorhandene Daten über unerwünschte und über schwerwiegende unerwünschte Wirkungen, die durch das kosmetische Mittel bei seiner Anwendung hervorgerufen werden.
 
@@ -240,7 +240,7 @@ Die Informationen müssen für einen Zeitraum von drei Jahren den kantonalen Vol
 
 ###### Art. 15 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EDI vom 23. November 2005[^13] über kosmetische Mittel wird aufgehoben.
+Die Verordnung des EDI vom 23. November 2005[^14] über kosmetische Mittel wird aufgehoben.
 
 ###### Art. 16 Übergangsbestimmungen
 
@@ -257,13 +257,13 @@ In Abweichung von den Absätzen 1 und 2 können die nachfolgend genannten Stoffe
 - c. α-Hydroxysäure in Hautschälmitteln;
 - d. Retinal, Retinaldehyd (CAS-Nr. 116-31-4).
 
-###### Art. 16a[^14] Übergangsbestimmung zur Änderung vom 27. Mai 2020
+###### Art. 16a[^15] Übergangsbestimmung zur Änderung vom 27. Mai 2020
 
 <sup>1</sup> Kosmetische Mittel, die den Anforderungen der Änderung vom 27. Mai 2020 nicht entsprechen, dürfen noch bis zum 30. Juni 2021 nach bisherigem Recht gekennzeichnet werden.
 
 <sup>2</sup> Nach bisherigem Recht gekennzeichnete kosmetische Mittel dürfen nach Ablauf der Übergangsfrist noch bis zur Erschöpfung der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-###### Art. 16b[^15] Übergangsbestimmung zur Änderung vom 14. Oktober 2022
+###### Art. 16b[^16] Übergangsbestimmung zur Änderung vom 14. Oktober 2022
 
 <sup>1</sup> Kosmetische Mittel, die den Anforderungen der Änderung vom 14. Oktober 2022 nicht entsprechen, dürfen noch bis zum 28. April 2023 nach bisherigem Recht gekennzeichnet werden.
 
@@ -416,7 +416,7 @@ Weitere sachdienliche Informationen, z. B. vorhandene Untersuchungen an menschli
 
 ### 1. Schlussfolgerungen aus der Bewertung
 
-Aussagen zur Sicherheit des kosmetischen Mittels hinsichtlich Artikel 15 des Lebensmittelgesetzes vom 20. Juni 2014[^16].
+Aussagen zur Sicherheit des kosmetischen Mittels hinsichtlich Artikel 15 des Lebensmittelgesetzes vom 20. Juni 2014[^17].
 
 ### 2. Warnhinweise in der Kennzeichnung und Gebrauchsanweisungen
 
@@ -506,7 +506,7 @@ Anhang 7
 
 (Art. 12 Abs. 3)
 
-# Technische Normen für kosmetische Mittel[^17]
+# Technische Normen für kosmetische Mittel[^18]
 
 | Nummer | Titel |
 |---|---|
@@ -514,18 +514,19 @@ Anhang 7
 
 [^1]: SR 817.02
 [^2]: Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom 30. November 2009 über kosmetische Mittel, ABl. L 342 vom 22.12.2009, S. 59; zuletzt geändert durch die Verordnung (EU) 2017/1410, ABl. L 202 vom 3.8.2017, S. 1.
-[^3]: Fassung gemäss Ziff. I der V des EDI vom 3. Jan. 2019, in Kraft seit 1. Febr. 2019 (AS 2019 333).
+[^3]: Fassung gemäss Ziff. I der V des EDI vom 20. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 824).
 [^4]: SR 813.11
-[^5]: Siehe Fussnote zu Art. 6 Abs. 1.
-[^6]: SR 811.11
-[^7]: SR 412.101.61
-[^8]: Berichtigung vom 30. Mai 2017 (AS 2017 3263).
-[^9]: Fassung gemäss Ziff. I der V des EDI vom 14. Okt. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 588).
-[^10]: Durchführungsbeschluss (EU) 2022/677 der Kommission vom 31. März 2022 zur Festlegung von Vorschriften zur Durchführung der Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates hinsichtlich des Glossars der gemeinsamen Bezeichnungen von Bestandteilen zur Verwendung bei der Kennzeichnung kosmetischer Mittel, Fassung gemäss ABl. L 127 vom 29.4.2022, S. 1.
-[^11]: Siehe Fussnote zu Art. 6 Abs. 1.
-[^12]: SR 813.11
-[^13]: [AS 2005 6423; 2010 4669; 2012 4747; 2015 1981 Ziff. II 4, 3463]
-[^14]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2427).
-[^15]: Eingefügt durch Ziff. I der V des EDI vom 14. Okt. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 588).
-[^16]: SR 817.0
-[^17]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^5]: Fassung gemäss Ziff. I der V des EDI vom 20. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 824).
+[^6]: Siehe Fussnote zu Art. 6 Abs. 1.
+[^7]: SR 811.11
+[^8]: SR 412.101.61
+[^9]: Berichtigung vom 30. Mai 2017 (AS 2017 3263).
+[^10]: Fassung gemäss Ziff. I der V des EDI vom 14. Okt. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 588).
+[^11]: Durchführungsbeschluss (EU) 2022/677 der Kommission vom 31. März 2022 zur Festlegung von Vorschriften zur Durchführung der Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates hinsichtlich des Glossars der gemeinsamen Bezeichnungen von Bestandteilen zur Verwendung bei der Kennzeichnung kosmetischer Mittel, Fassung gemäss ABl. L 127 vom 29.4.2022, S. 1.
+[^12]: Siehe Fussnote zu Art. 6 Abs. 1.
+[^13]: SR 813.11
+[^14]: [AS 2005 6423; 2010 4669; 2012 4747; 2015 1981 Ziff. II 4, 3463]
+[^15]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2427).
+[^16]: Eingefügt durch Ziff. I der V des EDI vom 14. Okt. 2022, in Kraft seit 1. Nov. 2022 (AS 2022 588).
+[^17]: SR 817.0
+[^18]: Die aufgeführten Normen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
