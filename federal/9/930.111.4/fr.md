@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/797"
 title: "Ordonnance du 31 octobre 2012 relative à la mise sur le marché et à la surveillance du marché des contenants de marchandises dangereuses (Ordonnance sur les contenants de marchandises dangereuses, OCMD)"
 short: "OCMD"
 lang: "fr"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/797/20160701/fr/xml/fedlex-data-admin-ch-eli-cc-2012-797-20160701-fr-xml-11.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/797/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-797-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>relative à la mise sur le marché et à la surveillance du march�
 
 (Ordonnance sur les contenants de marchandises dangereuses, OCMD)
 
-du 31 octobre 2012 (État le 1<sup>er</sup> juillet 2016)
+du 31 octobre 2012 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
-vu les art. 5, al. 1, 20, al. 3, et 24, al. 1, de la loi du 25 septembre 2015 <br>sur le transport de marchandises[^1], <br>vu les art. 30, al. 5, 103, al. 1, et 106, al. 1, de la loi fédérale du 19 décembre 1958 sur la circulation routière[^2], <br>vu les art. 46*a* et 48*a*, al. 1, de la loi du 21 mars 1997 <br>sur l’organisation du gouvernement et de l’administration[^3],<br>vu l’art. 9 de la loi fédérale du 12 juin 2009 sur la sécurité des produits[^4],<br>en exécution de la loi fédérale du 6 octobre 1995 <br>sur les entraves techniques au commerce (LETC)[^5],[^6]
+vu les art. 7, al. 1, 26, al. 3, et 31, al. 1, de la loi du 21 mars 2025 sur le transport de marchandises[^1], <br>vu les art. 30, al. 5, 103, al. 1, et 106, al. 1, de la loi fédérale du 19 décembre 1958 sur la circulation routière[^2], <br>vu les art. 46*a*et 48*a*, al. 1, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^3],<br>vu l’art. 9 de la loi fédérale du 12 juin 2009 sur la sécurité des produits[^4],<br>en exécution de la loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce (LETC)[^5],[^6]
 
 arrête:
 
@@ -316,7 +316,7 @@ Les équipements sous pression transportables qui ont été mis sur le marché a
 - a. des transports en Suisse;
 - b. des transports entre la Suisse et les Etats parties au RID ou les parties contractantes à l’ADR qui ne sont pas membres de l’Union européenne.
 
-<sup>3</sup> et <sup>4</sup> …[^31]
+<sup>3 et <sup>4</sup></sup> …[^31]
 
 ###### Art. 28 Entrée en vigueur
 
@@ -335,35 +335,34 @@ Annexe 1
 
 Tableau 1
 
-| Procédure | Organisme d’évaluation de la conformité |
+| Procédure | Organisme d’évaluation <br>de la conformité |
 |---|---|
 | Agrément de type | Xa |
-| Reconnaissance et surveillance des programmes d’assurance de la qualité des fabricants | Xa |
-| Contrôle initial | Xa ou IS |
-| Inspection et contrôle périodiques | Xa, Xb ou IS |
+| Reconnaissance et surveillance des programmes d’assurance-qualité des fabricants | Xa |
+| Inspection et épreuve initiales | Xa ou IS |
+| Inspection et épreuve périodiques | Xa, Xb ou IS |
 
 - 2.
   Les prescriptions suivantes sont considérées comme remplies lorsque les procédures mentionnées dans le tableau 2 sont exécutées par les organismes d’évaluation de la conformité indiqués:
   - a. pour le transport par chemin de fer ou par installation à câbles, les chap. 6.7 à 6.11 du RID;
-  - b. pour le transport par route, les chap. 6.7 à 6.12 de l’ADR.
+  - b. pour le transport par route, les chap. 6.7 à 6.13 de l’ADR.
 
 Tableau 2
 
-| Procédure | Organisme d’évaluation de la conformité |
+| Procédure | Organisme d’évaluation <br>de la conformité |
 |---|---|
-| Agrément de type | Xa |
-| Surveillance de la fabrication | Xa |
-| Contrôle initial | Xa |
-| Contrôle périodique et contrôle intermédiaire | Xa |
-| Contrôle exceptionnel | Xa |
+| Examen de type Délivrance du certificat d’agrément de type | Xa Xa |
+| Suivi de fabrication | Xa |
+| Contrôle et épreuves initiaux Vérification de la mise en service | Xa Xa |
+| Contrôle périodique, contrôle intermédiaire <br>et contrôle exceptionnel | Xa |
 
 - 3.
   Légende:
-  - – Xa: organisme d’évaluation de la conformité accrédité de type A selon la norme EN ISO/IEC 17020 et désigné conformément à l’annexe 5 (ou personne mandatée par l’autorité compétente;
-  - – Xb: organisme d’évaluation de la conformité accrédité de type B selon la norme EN ISO/IEC 17020 et désigné conformément à l’annexe 5;
-  - – IS: service interne d’inspection placé sous la surveillance d’un organisme d’évaluation de la conformité Xa.
+  - – Xa: organisme d’évaluation de la conformité accrédité de type A selon la norme EN ISO/CEI 17020 à l’exception du ch. 8.1.3 et désigné conformément à l’annexe 5, ou une personne mandatée par l’autorité compétente;
+  - – Xb: organisme d’évaluation de la conformité accrédité de type B selon la norme EN ISO/CEI 17020 à l’exception du ch. 8.1.3 et désigné conformément à l’annexe 5;
+  - – IS: service interne d’inspection sous la surveillance d’un organisme d’évaluation de la conformité Xa.
 - 4. Les dispositions de la section 1.8.7 du RID ou de la section 1.8.7 de l’ADR sont applicables par analogie aux différentes procédures.
-- 5. La reconnaissance des programmes d’assurance de la qualité des fabricants est octroyée pour une durée déterminée et doit être renouvelée en règle générale tous les trois ans. Dans des cas particuliers, l’OFT peut fixer un autre intervalle.
+- 5. La reconnaissance des programmes d’assurance de la qualité des fabricants est octroyée pour une durée déterminée et doit être renouvelée en règle générale tous les cinq ans. Dans des cas particuliers, l’OFT peut fixer des intervalles de renouvellement différents.
 
 Annexe 2
 
@@ -402,10 +401,10 @@ Annexe 4
 # Obligations des organismes d’évaluation de la conformité
 
 - 1.
-  Les organismes d’évaluation de la conformité qui souhaitent effectuer des évaluations de la conformité, des réévaluations de la conformité et des contrôles périodiques, des contrôles intermédiaires et des contrôles exceptionnels d’équipements sous pression transportables doivent satisfaire aux obligations des sous-sections suivantes du RID ou de l’ADR:
-  - a. 1.8.6.2 en ce qui concerne leur travail;
-  - b. 1.8.6.4 en cas de délégation;
-  - c. 1.8.6.5 en ce qui concerne l’obligation de déclarer.
+  Les organismes d’évaluation de la conformité qui souhaitent effectuer des évaluations de la conformité, des réévaluations de la conformité, des contrôles périodiques, des contrôles intermédiaires et des contrôles exceptionnels d’équipements sous pression transportables doivent satisfaire aux obligations des paragraphes suivants du RID ou de l’ADR:
+  - a. 1.8.6.3.2 en ce qui concerne leur travail;
+  - b. 1.8.6.3.3 en cas de délégation de tâches de contrôle;
+  - c. 1.8.6.3.4 en ce qui concerne l’obligation de déclarer.
 - 2. Les autres organismes d’évaluation de la conformité doivent satisfaire par analogie aux obligations visées au ch. 1, let. a à c.
 - 3. Lorsque des organismes d’évaluation de la conformité effectuent des activités d’évaluation et de contrôle similaires pour des contenants comparables de marchandises dangereuses, ils sont tenus de se fournir réciproquement les informations pertinentes quant aux résultats négatifs, et sur demande quant aux résultats positifs, des évaluations et des contrôles.
 - 4.
@@ -437,16 +436,7 @@ Annexe 5
 
 ## 2. Conditions
 
-Un organisme d’évaluation de la conformité doit:
-
-- a. disposer de personnel adéquat, formé, qualifié et expérimenté qui est à même d’accomplir ses tâches techniques de manière satisfaisante et qui est intégré dans une structure organisationnelle appropriée;
-- b. avoir accès à des installations et équipements adéquats et suffisants;
-- c. travailler de manière indépendante et ne pas subir d’influences qui pourraient l’en empêcher;
-- d. garder le secret professionnel quant aux activités relevant de l’entreprise et protégées par le droit de la propriété du fabricant et d’autres organismes d’évaluation de la conformité;
-- e. maintenir une séparation claire entre ses tâches d’organisme d’évaluation de la conformité et les tâches qui n’y ont pas trait;
-- f. avoir un système documenté de gestion de la qualité;
-- g. garantir que les contrôles effectués sont conformes au RID ou à l’ADR, et
-- h. entretenir un système de comptes rendus et de registres satisfaisant aux exigences des sections 1.8.7 et 1.8.8 du RID ou des sections 1.8.7 et 1.8.8 de l’ADR.
+Un organisme d’évaluation de la conformité doit satisfaire aux obligations visées au par. 1.8.6.3.1, let. a à k, du RID ou de l’ADR.
 
 Annexe 6
 
@@ -458,7 +448,7 @@ La réévaluation de la conformité des équipements sous pression transportable
 
 - 1.
   Le propriétaire ou l’opérateur des équipements sous pression transportables doit:
-  - a. faire appel à un organisme d’évaluation de la conformité accrédité de type A selon la norme EN ISO/IEC 17020 et agréé pour effectuer des réévaluations;
+  - a. faire appel à un organisme d’évaluation de la conformité accrédité de type A selon la norme EN ISO/CEI 17020 et agréé pour effectuer des réévaluations;
   - b. fournir à cet organisme d’évaluation de la conformité toutes les informations relatives aux équipements sous pression transportables afin qu’il puisse l’identifier de manière univoque (origine, règles de construction appliquées, le cas échéant restrictions d’exploitation prescrites et relevés des dommages éventuels ou des réparations effectuées, et pour les bouteilles à acétylène également les indications relatives à la masse poreuse).
 - 2. L’organisme d’évaluation de la conformité évalue si l’équipement sous pression transportable fournit au minimum le même degré de sécurité que les équipements qui satisfont aux exigences du RID ou de l’ADR. L’évaluation est effectuée sur la base des informations fournies conformément au ch. 1 et, le cas échéant, de contrôles supplémentaires.
 - 3. Si les résultats de l’évaluation prévue au ch. 2 sont satisfaisants, l’équipement sous pression transportable est soumis au contrôle périodique conformément au RID ou à l’ADR. S’il est satisfait aux exigences de ce contrôle périodique, le marquage Pi est apposé par l’organisme d’évaluation de la conformité responsable du contrôle périodique ou sous sa surveillance. Le marquage Pi doit être suivi du numéro d’identification de l’organisme d’évaluation de la conformité. Celui-ci délivre un certificat de réévaluation de la conformité en tenant compte du ch. 5.
@@ -483,8 +473,8 @@ La réévaluation de la conformité des équipements sous pression transportable
 [^3]: RS 172.010
 [^4]: RS 930.11
 [^5]: RS 946.51
-[^6]: Nouvelle teneur selon l’annexe ch. II 8 de l’O du 25 mai 2016 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
-[^7]: Le RID n’est pas publié au RO. Des exemplaires tirés à part incluant les modifications peuvent être commandés à l’Office fédéral des constructions et de la logistique, Vente des publications fédérales, 3003 Berne, ou directement à l’Organisation intergouvernementale pour les transports internationaux ferroviaires (OTIF), www.otif.org.
+[^6]: Nouvelle teneur selon l’annexe ch. II 6 de l’O du 19 nov. 2025 sur le transport de marchandises, en vigueur depuis le 1er janv. 2026 (RO 2025 776).
+[^7]: Le RID n’est pas publié au RO. Des exemplaires tirés à part incluant les modifications peuvent être commandés à l’Office fédéral des constructions et de la logistique, Vente des publications fédérales, 3003 Berne, ou directement à l’Organisation intergouvernementale pour les transports internationaux ferroviaires (OTIF), www.otif.org .
 [^8]: RS 0.742.403.1
 [^9]: RS 0.742.403.12
 [^10]: RS 0.741.621
@@ -499,7 +489,7 @@ La réévaluation de la conformité des équipements sous pression transportable
 [^19]: Directive no 84/527/CEE du 17 sept. 1984 concernant le rapprochement des législations des États membres relatives aux bouteilles à gaz soudées en acier non allié, JO L 300 du 19.11.1984, p. 48, abrogée par la directive 2010/35/UE, JO L 165 du 30.6.2010, p. 1.
 [^20]: RS 0.946.526.81
 [^21]: Nouvelle teneur selon l’annexe ch. II 8 de l’O du 25 mai 2016 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).
-[^22]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^22]: Cette norme peut être consultée gratuitement ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
 [^23]: RS 172.041.1
 [^24]: RS 742.102
 [^25]: Introduit par l’annexe ch. II 8 de l’O du 25 mai 2016 sur le transport de marchandises, en vigueur depuis le 1er juil. 2016 (RO 2016 1859).

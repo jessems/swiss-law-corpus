@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/797"
 title: "Verordnung vom 31. Oktober 2012 über das Inverkehrbringen und die Marktüberwachung von Gefahrgutumschliessungen (Gefahrgutumschliessungsverordnung, GGUV)"
 short: "GGUV"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/797/20160701/de/xml/fedlex-data-admin-ch-eli-cc-2012-797-20160701-de-xml-11.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/797/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2012-797-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über das Inverkehrbringen und die Marktüberwachung von Gefahrgu
 
 (Gefahrgutumschliessungsverordnung, GGUV)
 
-vom 31. Oktober 2012 (Stand am 1. Juli 2016)
+vom 31. Oktober 2012 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 5 Absatz 1, 20 Absatz 3 und 24 Absatz 1 <br>des Gütertransportgesetzes vom 25. September 2015[^1], <br>die Artikel 30 Absatz 5, 103 Absatz 1 und 106 Absatz 1 <br>des Strassenverkehrsgesetzes vom 19. Dezember 1958[^2], <br>die Artikel 46*a* und 48*a* Absatz 1 des Regierungs- <br>und Verwaltungsorganisationsgesetzes vom 21. März 1997[^3] <br>und Artikel 9 des Bundesgesetzes vom 12. Juni 2009[^4] über die Produktesicherheit <br>sowie in Ausführung des Bundesgesetzes vom 6. Oktober 1995[^5] <br>über die technischen Handelshemmnisse (THG),[^6]
+gestützt auf die Artikel 7 Absatz 1, 26 Absatz 3 und 31 Absatz 1 <br>des Gütertransportgesetzes vom 21. März 2025[^1], <br>die Artikel 30 Absatz 5, 103 Absatz 1 und 106 Absatz 1 <br>des Strassenverkehrsgesetzes vom 19. Dezember 1958[^2], <br>die Artikel 46*a* und 48*a* Absatz 1 des Regierungs- <br>und Verwaltungsorganisationsgesetzes vom 21. März 1997[^3] <br>und Artikel 9 des Bundesgesetzes vom 12. Juni 2009[^4] über die Produktesicherheit <br>sowie in Ausführung des Bundesgesetzes vom 6. Oktober 1995[^5] <br>über die technischen Handelshemmnisse (THG),[^6]
 
 verordnet:
 
@@ -316,7 +316,7 @@ Ortsbewegliche Druckgeräte, die vor dem 1. Januar 2013 in Verkehr gebracht wurd
 - a. den Verkehr in der Schweiz;
 - b. den Verkehr zwischen der Schweiz und RID-Vertragsstaaten sowie ADR-Vertragsparteien, sofern diese Staaten beziehungsweise Parteien nicht Mitglied der Europäischen Union sind.
 
-<sup>3</sup> und <sup>4</sup> …[^31]
+<sup>3 und <sup>4</sup></sup> …[^31]
 
 ###### Art. 28 Inkrafttreten
 
@@ -338,32 +338,31 @@ Tabelle 1
 | Verfahren | Konformitätsbewertungsstelle |
 |---|---|
 | Bauartzulassung | Xa |
-| Anerkennung und Überwachung der Qualitätssicherungsprogramme von Herstellern | Xa |
-| Erstmalige Prüfung | Xa oder IS |
+| Anerkennung und Überwachung der <br>Qualitätssicherungsprogramme von Herstellern | Xa |
+| Erstmalige Inspektion und Prüfung | Xa oder IS |
 | Periodische Inspektion und Prüfung | Xa oder Xb oder IS |
 
 - 2.
   Die folgenden Vorschriften gelten als erfüllt, wenn die entsprechenden Verfahren durch die nach Tabelle 2 vorgesehenen Konformitätsbewertungsstellen durchgeführt werden:
   - a. für die Beförderung mit Eisenbahnen oder Seilbahnen die Kapitel 6.7–6.11 RID;
-  - b. für die Beförderung auf der Strasse die Kapitel 6.7–6.12 ADR.
+  - b. für die Beförderung auf der Strasse die Kapitel 6.7–6.13 ADR.
 
 Tabelle 2
 
 | Verfahren | Konformitätsbewertungsstelle |
 |---|---|
-| Baumusterzulassung | Xa |
+| Baumusterprüfung Baumusterzulassungsbescheinigung | Xa Xa |
 | Überwachung der Herstellung | Xa |
-| Erstmalige Prüfung | Xa |
-| Wiederkehrende Prüfung und Zwischenprüfung | Xa |
-| Ausserordentliche Prüfung | Xa |
+| Erstmalige Prüfung Inbetriebnahmeüberprüfung | Xa Xa |
+| Wiederkehrende Prüfung, Zwischenprüfung und <br>ausserordentliche Prüfung | Xa |
 
 - 3.
   Es bedeuten:
-  - – Xa: eine gemäss der Norm EN ISO/IEC 17020 Typ A akkreditierte und nach Anhang 5 bezeichnete Konformitätsbewertungsstelle oder eine von der zuständigen Behörde beauftragte Person;
-  - – Xb: eine gemäss der Norm EN ISO/IEC 17020 Typ B akkreditierte und nach Anhang 5 bezeichnete Konformitätsbewertungsstelle;
-  - – IS: ein betriebseigener Prüfdienst unter der Überwachung einer Xa‑Konformitätsbewertungsstelle.
+  - – Xa: eine gemäss der Norm EN ISO/IEC 17020 Typ A mit Ausnahme von Absatz 8.1.3 akkreditierte und nach Anhang 5 bezeichnete Konformitätsbewertungsstelle oder eine von der zuständigen Behörde beauftragte Person;
+  - – Xb: eine gemäss der Norm EN ISO/IEC 17020 Typ B mit Ausnahme von Absatz 8.1.3 akkreditierte und nach Anhang 5 bezeichnete Konformitätsbewertungsstelle;
+  - – IS: ein betriebseigener Prüfdienst unter der Überwachung einer Xa-Konformitätsbewertungsstelle.
 - 4. Für die einzelnen Verfahren gelten die Bestimmungen des Abschnitts 1.8.7 RID oder des Abschnitts 1.8.7 ADR sinngemäss.
-- 5. Die Anerkennung der Qualitätssicherungsprogramme von Herstellern wird befristet erteilt und ist in der Regel alle drei Jahre zu erneuern. Das BAV kann in Einzelfällen abweichende Erneuerungsintervalle festlegen.
+- 5. Die Anerkennung der Qualitätssicherungsprogramme von Herstellern wird befristet erteilt und ist in der Regel alle fünf Jahre zu erneuern. Das BAV kann in Einzelfällen abweichende Erneuerungsintervalle festlegen.
 
 Anhang 2
 
@@ -402,10 +401,10 @@ Anhang 4
 # Pflichten der Konformitätsbewertungsstellen
 
 - 1.
-  Konformitätsbewertungsstellen, die Konformitätsbewertungen, Neubewertungen der Konformität, wiederkehrende Prüfungen, Zwischenprüfungen und ausserordentliche Prüfungen von ortsbeweglichen Druckgeräten durchführen wollen, müssen den Pflichten nach folgenden Unterabschnitten des RID oder des ADR nachkommen:
-  - a. 1.8.6.2 in Bezug auf ihre Arbeit;
-  - b. 1.8.6.4 im Fall von Delegationen;
-  - c. 1.8.6.5 in Bezug auf Meldepflichten.
+  Konformitätsbewertungsstellen, die Konformitätsbewertungen, Neubewertungen der Konformität, wiederkehrende Prüfungen, Zwischenprüfungen und ausserordentliche Prüfungen von ortsbeweglichen Druckgeräten durchführen wollen, müssen den Pflichten nach folgenden Abschnitten des RID oder des ADR nachkommen:
+  - a. 1.8.6.3.2 in Bezug auf ihre Arbeit;
+  - b. 1.8.6.3.3 im Fall von Delegationen von Prüfaufgaben;
+  - c. 1.8.6.3.4 in Bezug auf Meldepflichten.
 - 2. Die übrigen Konformitätsbewertungsstellen müssen den Pflichten nach Ziffer 1 Buchstaben a–c sinngemäss nachkommen.
 - 3. Falls Konformitätsbewertungsstellen ähnliche Bewertungs- und Prüftätigkeiten bei vergleichbaren Gefahrgutumschliessungen ausüben, müssen sie sich gegenseitig einschlägige Informationen über die negativen und auf Verlangen auch über die positiven Ergebnisse der Bewertungen und Prüfungen übermitteln.
 - 4.
@@ -437,16 +436,7 @@ Anhang 5
 
 ## 2. Voraussetzungen
 
-Eine Konformitätsbewertungsstelle muss:
-
-- a. über geeignetes, geschultes, sachkundiges und erfahrenes Personal verfügen, das seine technischen Aufgaben in zufriedenstellender Weise ausüben kann und das in eine zweckmässige Organisationsstruktur eingebunden ist;
-- b. Zugang zu geeigneten und hinreichenden Einrichtungen und Ausrüstungen haben;
-- c. in unabhängiger Art und Weise arbeiten und frei von Einflüssen sein, die sie daran hindern könnten;
-- d. geschäftliche Verschwiegenheit über die unternehmerischen und eigentumsrechtlich geschützten Tätigkeiten des Herstellers und anderer Konformitätsbewertungsstellen bewahren;
-- e. eine klare Trennung zwischen den Aufgaben als Konformitätsbewertungsstelle und den damit nicht zusammenhängenden Aufgaben einhalten;
-- f. ein dokumentiertes Qualitätsmanagementsystem haben;
-- g. sicherstellen, dass die im RID oder im ADR festgelegten Prüfungen durchgeführt werden; und
-- h. ein wirksames und geeignetes Berichts- und Aufzeichnungssystem unterhalten, das die Anforderungen der Abschnitte 1.8.7 und 1.8.8 RID oder der Abschnitte 1.8.7 und 1.8.8 ADR erfüllt.
+Eine Konformitätsbewertungsstelle muss den Pflichten nach Absatz 1.8.6.3.1 Buchstaben a–k des RID oder des ADR nachkommen.
 
 Anhang 6
 
@@ -483,8 +473,8 @@ Für die Neubewertung der Konformität von ortsbeweglichen Druckgeräten ist fol
 [^3]: SR 172.010
 [^4]: SR 930.11
 [^5]: SR 946.51
-[^6]: Fassung gemäss Anhang Ziff. II 8 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
-[^7]: Das RID wird nicht in der AS veröffentlicht. Separatdrucke mit Einschluss der Änderungen können beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern, oder direkt bei der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF), www.otif.org, bezogen werden.
+[^6]: Fassung gemäss Anhang Ziff. II 6 der Gütertransportverordnung vom 19. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 776).
+[^7]: Das RID wird nicht in der AS veröffentlicht. Separatdrucke mit Einschluss der Änderungen können beim Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern, oder direkt bei der Zwischenstaatlichen Organisation für den internationalen Eisenbahnverkehr (OTIF), www.otif.org , bezogen werden.
 [^8]: SR 0.742.403.1
 [^9]: SR 0.742.403.12
 [^10]: SR 0.741.621
@@ -499,7 +489,7 @@ Für die Neubewertung der Konformität von ortsbeweglichen Druckgeräten ist fol
 [^19]: Richtlinie 84/527/EWG des Rates vom 17. Sept. 1984 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über geschweisste Gasflaschen aus unlegiertem Stahl, ABl. L 300 vom 19.11.1984, S. 48 (aufgehoben durch Richtlinie 2010/35/EU, ABl. L 165 vom 30.6.2010, S. 1).
 [^20]: SR 0.946.526.81
 [^21]: Fassung gemäss Anhang Ziff. II 8 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
-[^22]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^22]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^23]: SR 172.041.1
 [^24]: SR 742.102
 [^25]: Eingefügt durch Anhang Ziff. II 8 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
