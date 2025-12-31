@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/836.1/versions/6353/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/836.1/versions/8366/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5166"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les allocations familiales
 
 (LAFC)
 
-du 26.09.1990 (version entrée en vigueur le 01.01.2020)
+du 26.09.1990 (version entrée en vigueur le 01.01.2026)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -105,9 +105,19 @@ Décrète:
 
 <sup>3</sup> Il doit fournir toutes les preuves utiles.
 
-###### Art. 10 Dispositions générales – Obligation de renseigner
+###### Art. 10 Dispositions générales – Obligation de renseigner et de garder le secret
 
-<sup>1</sup> L'ayant droit doit communiquer toute modification importante de nature à influencer le droit aux allocations familiales.
+<sup>1</sup> La personne qui sollicite des prestations ou qui en bénéficie déjà fournit gratuitement tous les renseignements nécessaires pour établir ce droit, fixer les prestations dues et faire valoir les prétentions récursoires.
+
+<sup>2</sup> L'ayant droit ou les tiers auxquels une prestation est versée sont tenus de communiquer à l'organe compétent toute modification importante des circonstances déterminantes pour l'octroi d'une prestation.
+
+<sup>3</sup> Les organes chargés de l'application de la présente loi sont tenus de garder à l'égard des tiers le secret sur leurs constatations.
+
+###### Art. 10a Dispositions générales – Assistance administrative
+
+<sup>1</sup> Les autorités administratives et judiciaires des cantons et des communes, les employeurs et toutes les institutions publiques ou privées ont l'obligation de fournir gratuitement les renseignements nécessaires à l'examen du droit aux allocations familiales aux organes chargés de l'application de la présente loi.
+
+<sup>2</sup> Dans le cadre des allocations pour personnes sans activité lucrative de condition modeste, la Caisse de compensation peut accéder, par une procédure d'appel, aux données du Service cantonal des contributions relatives aux conditions de revenu et de fortune nécessaires au calcul du revenu déterminant des requérants, dans le respect des règles découlant de la protection des données. Elle peut également utiliser ces données pour réclamer la restitution des prestations au sens de l'article 14.
 
 ###### Art. 11 Dispositions générales – Versement des allocations
 
@@ -129,7 +139,7 @@ Décrète:
 
 <sup>1</sup> Les allocations indûment touchées doivent être restituées. La restitution peut ne pas être demandée, lorsque l'ayant droit était de bonne foi et serait mis par elle dans une situation difficile.
 
-<sup>2</sup> Le droit de demander la restitution se prescrit par une année à compter du moment où la caisse de compensation a eu connaissance du fait, mais au plus tard par cinq ans après le paiement des allocations. Si le droit de demander la restitution naît d'un acte punissable pour lequel la loi pénale prévoit un délai de prescription plus long, ce délai est alors déterminant.
+<sup>2</sup> Le droit de demander la restitution s'éteint trois ans après le moment où l'institution d'assurance a eu connaissance du fait, mais au plus tard cinq ans après le versement de la prestation. Si la créance naît d'un acte punissable pour lequel le droit pénal prévoit un délai de prescription plus long, celui-ci est déterminant.
 
 ###### Art. 15 Dispositions générales – Allocations familiales et contribution d'entretien
 
@@ -425,6 +435,12 @@ BL/AGS 1990 f 428 / d 436
 | 13.12.2018 | Art. 19 al. 1, b) | modifié | 01.01.2020 | 2018_124 |
 | 13.12.2018 | Art. 19 al. 2, a) | modifié | 01.01.2020 | 2018_124 |
 | 13.12.2018 | Art. 19 al. 2, b) | modifié | 01.01.2020 | 2018_124 |
+| 14.11.2025 | Art. 10 | titre modifié | 01.01.2026 | 2025_092 |
+| 14.11.2025 | Art. 10 al. 1 | modifié | 01.01.2026 | 2025_092 |
+| 14.11.2025 | Art. 10 al. 2 | introduit | 01.01.2026 | 2025_092 |
+| 14.11.2025 | Art. 10 al. 3 | introduit | 01.01.2026 | 2025_092 |
+| 14.11.2025 | Art. 10a | introduit | 01.01.2026 | 2025_092 |
+| 14.11.2025 | Art. 14 al. 2 | modifié | 01.01.2026 | 2025_092 |
 
 # Tableau des modifications – Par article
 
@@ -446,7 +462,13 @@ BL/AGS 1990 f 428 / d 436
 | Art. 8 | modifié | 10.02.2004 | 01.04.2004 | 2004_021 |
 | Art. 8 | modifié | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 9 | modifié | 26.06.2006 | 01.01.2007 | 2006_058 |
+| Art. 10 | titre modifié | 14.11.2025 | 01.01.2026 | 2025_092 |
+| Art. 10 al. 1 | modifié | 14.11.2025 | 01.01.2026 | 2025_092 |
+| Art. 10 al. 2 | introduit | 14.11.2025 | 01.01.2026 | 2025_092 |
+| Art. 10 al. 3 | introduit | 14.11.2025 | 01.01.2026 | 2025_092 |
+| Art. 10a | introduit | 14.11.2025 | 01.01.2026 | 2025_092 |
 | Art. 12 | modifié | 13.01.2006 | 01.03.1991 | 2006/2 |
+| Art. 14 al. 2 | modifié | 14.11.2025 | 01.01.2026 | 2025_092 |
 | Art. 16 | modifié | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 17 | modifié | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 18 | modifié | 12.05.2006 | 01.07.2006 | 2006_036 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/836.1/versions/6353/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/836.1/versions/8366/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5166"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Familienzulagen
 
 (FZG)
 
-vom 26.09.1990 (Fassung in Kraft getreten am 01.01.2020)
+vom 26.09.1990 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -105,9 +105,19 @@ beschliesst:
 
 <sup>3</sup> Es sind alle notwendigen Beweismittel beizubringen.
 
-###### Art. 10 Allgemeine Bestimmungen – Auskunftspflicht
+###### Art. 10 Allgemeine Bestimmungen – Auskunftspflicht und Geheimhaltungspflicht
 
-<sup>1</sup> Der Bezugsberechtigte hat jede wichtige Änderung zu melden, die einen Einfluss auf den Anspruch auf Familienzulagen haben kann.
+<sup>1</sup> Wer Versicherungsleistungen beantragt oder bereits bezieht, muss unentgeltlich alle Auskünfte erteilen, die zur Abklärung des Anspruchs, zur Festsetzung der Versicherungsleistungen und zur Durchsetzung des Regressanspruchs erforderlich sind.
+
+<sup>2</sup> Jede wesentliche Änderung in den für eine Leistung massgebenden Verhältnissen ist von der oder dem Bezugsberechtigten oder von Dritten, denen die Leistung zukommt, dem zuständigen Organ zu melden.
+
+<sup>3</sup> Die mit der Anwendung dieses Gesetzes beauftragten Organe sind gegenüber Dritten zur Geheimhaltung ihrer Feststellungen verpflichtet.
+
+###### Art. 10a Allgemeine Bestimmungen – Amtshilfe
+
+<sup>1</sup> Die Verwaltungs- und Gerichtsbehörden der Kantone und der Gemeinden, die Arbeitgebenden und jede öffentliche oder private Institution sind verpflichtet, den mit der Anwendung dieses Gesetzes beauftragten Organen die notwendigen Auskünfte zur Prüfung des Anspruchs auf Familienzulagen unentgeltlich bereitzustellen.
+
+<sup>2</sup> Im Rahmen von Zulagen für nichterwerbstätige Personen in bescheidenen Verhältnissen kann die Ausgleichskasse mit einem Abrufverfahren auf die Daten der Kantonalen Steuerverwaltung über die Einkommens- und Vermögensverhältnisse zugreifen, die für die Berechnung des anrechenbaren Einkommens der Gesuchstellerin oder des Gesuchstellers erforderlich sind; dabei hält sie sich an die Regeln des Datenschutzes. Sie kann diese Daten auch benutzen, um im Sinne von Artikel 14 die Rückerstattung der Leistungen einzufordern.
 
 ###### Art. 11 Allgemeine Bestimmungen – Ausrichtung der Zulagen
 
@@ -129,7 +139,7 @@ beschliesst:
 
 <sup>1</sup> Unrechtmässig bezogene Zulagen sind zurückzuerstatten. Hätte dies eine grosse Härte zur Folge, so kann bei gutem Glauben auf die Rückforderung verzichtet werden.
 
-<sup>2</sup> Der Rückforderungsanspruch verjährt mit Ablauf des Jahres, nachdem die Ausgleichskasse davon Kenntnis erhalten hat, spätestens aber mit Ablauf von 5 Jahren seit der Auszahlung der Zulagen. Wird der Rückforderungsanspruch aus einer strafbaren Handlung hergeleitet, für welche das Strafrecht eine längere Verjährungsfrist festsetzt, so ist diese Frist massgebend.
+<sup>2</sup> Der Rückforderungsanspruch erlischt drei Jahre, nachdem die Versicherungseinrichtung davon Kenntnis erhalten hat, spätestens aber fünf Jahre seit der Auszahlung der Leistung. Wird der Rückerstattungsanspruch aus einer strafbaren Handlung hergeleitet, für welche das Strafrecht eine längere Verjährungsfrist vorsieht, so ist diese Frist massgebend.
 
 ###### Art. 15 Allgemeine Bestimmungen – Familienzulagen und Unterhaltsbeiträge
 
@@ -425,6 +435,12 @@ BL/AGS 1990 f 428 / d 436
 | 13.12.2018 | Art. 19 Abs. 1, b) | geändert | 01.01.2020 | 2018_124 |
 | 13.12.2018 | Art. 19 Abs. 2, a) | geändert | 01.01.2020 | 2018_124 |
 | 13.12.2018 | Art. 19 Abs. 2, b) | geändert | 01.01.2020 | 2018_124 |
+| 14.11.2025 | Art. 10 | Titel geändert | 01.01.2026 | 2025_092 |
+| 14.11.2025 | Art. 10 Abs. 1 | geändert | 01.01.2026 | 2025_092 |
+| 14.11.2025 | Art. 10 Abs. 2 | eingefügt | 01.01.2026 | 2025_092 |
+| 14.11.2025 | Art. 10 Abs. 3 | eingefügt | 01.01.2026 | 2025_092 |
+| 14.11.2025 | Art. 10a | eingefügt | 01.01.2026 | 2025_092 |
+| 14.11.2025 | Art. 14 Abs. 2 | geändert | 01.01.2026 | 2025_092 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -446,7 +462,13 @@ BL/AGS 1990 f 428 / d 436
 | Art. 8 | geändert | 10.02.2004 | 01.04.2004 | 2004_021 |
 | Art. 8 | geändert | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 9 | geändert | 26.06.2006 | 01.01.2007 | 2006_058 |
+| Art. 10 | Titel geändert | 14.11.2025 | 01.01.2026 | 2025_092 |
+| Art. 10 Abs. 1 | geändert | 14.11.2025 | 01.01.2026 | 2025_092 |
+| Art. 10 Abs. 2 | eingefügt | 14.11.2025 | 01.01.2026 | 2025_092 |
+| Art. 10 Abs. 3 | eingefügt | 14.11.2025 | 01.01.2026 | 2025_092 |
+| Art. 10a | eingefügt | 14.11.2025 | 01.01.2026 | 2025_092 |
 | Art. 12 | geändert | 13.01.2006 | 01.03.1991 | 2006/2 |
+| Art. 14 Abs. 2 | geändert | 14.11.2025 | 01.01.2026 | 2025_092 |
 | Art. 16 | geändert | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 17 | geändert | 08.10.2008 | 01.01.2009 | 2008_117 |
 | Art. 18 | geändert | 12.05.2006 | 01.07.2006 | 2006_036 |
