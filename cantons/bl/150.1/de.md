@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.1"
 title: "Dekret zum Personalgesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/255093/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258595/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 zum Personalgesetz (Personaldekret)
-Vom 8. Juni 2000 (Stand 1. Januar 2025)
+Vom 8. Juni 2000 (Stand 1. Januar 2026)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 67 Abs. 1 Bst. d der Verfassung des Kantons Basel-Landschaft
 vom
@@ -55,11 +55,11 @@ Für die Mitarbeiterinnen und Mitarbeiter der Polizei Basel-Landschaft bestimmt 
 
 GS 33.1248
 
-2
-
 150.1
 
+2
 1.2 Arbeitszeit
+
 § 4
 Jahresarbeitszeit
 1
@@ -71,16 +71,9 @@ Entschädigung von angeordneter Überzeit durch Kompensation oder Barvergütung.
 3
 ... *
 § 4a *
-Jahresarbeitszeit der Ärztinnen und Ärzte
-1
-In Abweichung von § 4 Abs. 1 berechnet sich die Jahresarbeitszeit für Assistenzärztinnen und Assistenzärzte und für Oberärztinnen und Oberärzte auf der
-Basis von 50 Stunden pro Woche. Sie ist für Teilzeitarbeitende anteilsmässig
-zu kürzen.
-2
-In Abweichung von § 4 Abs. 1 berechnet sich die Jahresarbeitszeit für Chefärztinnen und Chefärzte und für Leitende Ärztinnen und Leitende Ärzte auf der
-Basis von mindestens 50 Stunden pro Woche, richtet sich jedoch nach den
-betrieblichen Gegebenheiten. Sie ist für Teilzeitarbeitende anteilsmässig zu
-kürzen.
+
+…
+
 § 5*
 Jahresarbeitszeit der Lehrpersonen
 1
@@ -91,9 +84,7 @@ a. * Primarstufe:
 28 Lektionen,
 2. * Primarschule
 28 Lektionen,
-*
-b.
-…
+b. * …
 c. * Sekundarstufe I:
 1. * Sekundarschule
 27 Lektionen,
@@ -102,22 +93,16 @@ d.
 Sekundarstufe II:
 1. * Gymnasium und Fachmittelschule
 22/26 Lektionen,
-2. * Berufsfachschule einschliesslich schulische Module
+*
+2.
+Berufsfachschule einschliesslich schulische Module
 Brückenangebote
 22/23/24/26 Lektionen,
-3. * Berufsmaturitätsschule (lehrbegleitend, Teilzeit oder
-Vollzeit) und Wirtschaftsmittelschule 22/26 Lektionen 22/26 Lektionen,
 *
-e.
-…
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-3
-
+3.
+Berufsmaturitätsschule (lehrbegleitend, Teilzeit oder
+Vollzeit) und Wirtschaftsmittelschule 22/26 Lektionen 22/26 Lektionen,
+e. * …
 f. * …
 g. * …
 h. * …
@@ -130,9 +115,15 @@ Psychomotorik und Logopädie
 Die zeitliche Differenz zwischen wöchentlicher Unterrichtsverpflichtung und
 Jahresarbeitszeit verwenden die Lehrpersonen für die Erfüllung der weiteren
 ihnen übertragenen Aufgaben.
-1bis
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+3
+
 …*
-1ter
 …*
 2
 Die Übernahme der Spezialfunktion Klassenleitung umfasst an den Vollzeitschulen 1 bzw. an den dualen Berufsfachschulen 1/2 Lektion. Sie wird an das
@@ -141,6 +132,9 @@ Pensum angerechnet. *
 …*
 4
 Der Regierungsrat legt Einzelheiten über den Berufsauftrag sowie über weitere Spezialfunktionen und -aufgaben in der Verordnung fest. *
+1bis
+1ter
+
 § 5a *
 
 …
@@ -150,7 +144,7 @@ Gesamtpensum
 1
 Das Gesamtpensum umfasst alle Anstellungen beim Kanton Basel-Landschaft.
 2
-Das Gesamtpensum der Mitarbeitenden darf in der Regel ein Vollpensum gemäss § 4 beziehungsweise für Ärztinnen und Ärzte gemäss § 4a nicht übersteigen.
+Das Gesamtpensum der Mitarbeitenden darf in der Regel ein Vollpensum gemäss § 4 nicht übersteigen. *
 3
 Ein Gesamtpensum, das ein Vollpensum bis zu maximal 10 % übersteigt, ist
 zulässig, wenn es arbeitsorganisatorisch bedingt ist und in der nächsten Planperiode, jedoch spätestens im folgenden Jahr ausgeglichen werden kann.
@@ -166,19 +160,9 @@ Lohn.
 Der Ferienanspruch beträgt 25 Arbeitstage pro Kalenderjahr. Er erhöht sich
 im Kalenderjahr, in welchem das 50. Altersjahr vollendet wird, auf 27 Arbeitstage und im Kalenderjahr, in dem das 60. Altersjahr vollendet wird, auf
 30 Arbeitstage. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-4
-
-150.1
-
+3
 Die Anstellungsbehörde sowie bei Schulen des Kantons die Bildungs-, Kulturund Sportdirektion können den Ferienanspruch gemäss Abs. 2 bei Vorliegen
 überdurchschnittlicher Arbeitsbelastung um maximal 10 Tage erhöhen. *
-3
-
 § 7
 Ausnahmen
 1
@@ -189,19 +173,31 @@ b.
 6 Wochen:
 1.
 die Mitglieder des Regierungsrats;
-2. * die Abteilungspräsidentinnen und -präsidenten des Kantonsgerichts
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+4
+2. *
+3. *
+
+die Abteilungspräsidentinnen und -präsidenten des Kantonsgerichts
 sowie die Landschreiberin oder der Landschreiber;
-3.
-die Chefärztinnen bzw. Chefärzte und Institutsleiterinnen bzw. leiter.
-2
-Der jährliche Ferienanspruch der leitenden Ärztinnen bzw. Ärzte und
-Oberärztinnen bzw. -ärzte erhöht sich auf 6 Wochen im Kalenderjahr des
-vollendeten 50. Altersjahres.
-3
+…
+
+…
 Die Schulleitungen der Gymnasien und der Berufsfachschulen können in den
 Schulferien mit Aufgaben betraut werden. *
 4
 Fallen allgemeine Feiertage in die Zeit der Schulferien, besteht für Lehrpersonen kein Anspruch auf Nachbezug.
+2
+
+*
+
+3
+
 § 8
 Anteilsmässiger und gekürzter Ferienanspruch
 1
@@ -222,14 +218,6 @@ Die Absenz aufgrund bezahlten Mutterschaftsurlaubes wird für die Berechnung der
 Ist die Mitarbeiterin oder der Mitarbeiter während eines ganzen Kalenderjahres arbeitsunfähig, besteht kein Ferienanspruch. Dies gilt auch bei Pensionierung oder Austritt während des Kalenderjahres, wenn die Mitarbeiterin oder der
 Mitarbeiter in diesem Kalenderjahr nie arbeitsfähig war.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-5
-
-150.1
-
 2 Lohnwesen
 2.1 Lohnsystem
 § 9
@@ -239,6 +227,15 @@ Der Einreihungsplan bildet als Anhang 1 einen integralen Bestandteil dieses
 Dekrets.
 2
 Er listet nach Funktionsbereichen, Funktionsketten und Lohnbändern geordnet die einzelnen Richtpositionen auf. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+5
+
+150.1
+
 § 10
 Modellumschreibungen
 1
@@ -272,19 +269,10 @@ zurückgelegten 18. Altersjahr legt der Regierungsrat die Löhne fest.
 Einreihungskompetenz
 1
 Der Regierungsrat reiht jede Mitarbeiterin und jeden Mitarbeiter in ein Lohnband ein und weist ihnen eine Position im Lohnband zu. Er kann diese Kompetenz an die zuständige Anstellungsbehörde delegieren. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-6
 2
-3
-
 Für Lehrpersonen ist die Bildungs-, Kultur- und Sportdirektion zuständig. *
+3
 Für die Mitarbeitenden der Gerichte ist das Kantonsgericht zuständig. *
-
 § 13 *
 Einreihung in ein Lohnband *
 1
@@ -294,7 +282,15 @@ der Modellumschreibung und dem Stelleninhalt. *
 Die in der Modellumschreibung umschriebenen formellen Anforderungen an
 die Ausbildung geben an, welches Fähigkeits- und Wissensniveau erforderlich
 ist.
-3
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+6
+
 Die Ausbildungsanforderungen stellen keine formelle Voraussetzung zur
 Übernahme der Funktion dar, soweit nicht durch Gesetz, Verordnung oder stellenspezifische Anstellungsbedingungen anderes vorgeschrieben ist.
 4
@@ -303,6 +299,8 @@ eine tieferwertige Lohnbandeinreihung, als es für die Funktion vorgesehen ist. 
 5
 Sobald das erforderliche Fähigkeits- und Wissensniveau erreicht ist, wird die
 Mitarbeiterin oder der Mitarbeiter in das für die Funktion vorgesehene Lohnband eingereiht. *
+3
+
 § 14 *
 Zuweisung einer Position im Lohnband *
 1
@@ -327,25 +325,24 @@ jährlichen Mitarbeitendenbeurteilung, der Position im Lohnband sowie der zur
 Verfügung stehenden Mittel. *
 1bis
 Für die Mitarbeitenden der Gerichte fasst die Geschäftsleitung des Kantonsgerichts den Beschluss gemäss Abs. 1, wobei sie die Vorgaben des Regierungsrats in dessen Beschluss über die individuelle Lohnentwicklung unverändert übernimmt. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-7
-
+2
 Beginnt ein Arbeitsverhältnis nach dem 1. Juli eines Jahres, erfolgt per 1. Januar des folgenden Kalenderjahres keine individuelle Lohnentwicklung. *
 3
 Längere Absenzen sind für die Gewährung der individuellen Lohnentwicklung
 angemessen zu berücksichtigen. *
 4
 Das Nähere regelt die Verordnung.
-2
-
 § 16 *
 
 …
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+7
+
+150.1
 
 § 17
 Funktionsänderung
@@ -365,9 +362,7 @@ Wird ein offensichtlicher Fehler bei der Einreihung in ein Lohnband oder bei
 der Zuweisung einer Position im Lohnband festgestellt, ist wie folgt zu verfahren: *
 a. * Wirkt sich der Einreihungsfehler zugunsten der Mitarbeiterin oder des Mitarbeiters aus, ist sie oder er nach Ablauf der Kündigungsfrist in das richtige Lohnband einzureihen und/oder der richtigen Position im Lohnband
 zuzuweisen. Bei auf Amtsperiode gewählten Mitarbeiterinnen und Mitarbeitern muss das Ende der laufenden Amtsperiode nicht abgewartet werden.
-*
-b.
-Wirkt sich der Einreihungsfehler zuungunsten der Mitarbeiterin oder des
+b. * Wirkt sich der Einreihungsfehler zuungunsten der Mitarbeiterin oder des
 Mitarbeiters aus, ist die Korrektur sofort vorzunehmen und die Lohndifferenz seit Beginn des Arbeitsverhältnisses, jedoch längstens für 5 Jahre
 nachzuzahlen.
 § 19
@@ -378,6 +373,13 @@ Arbeitsverhältnisses und erlischt am Tag seiner Beendigung. Für auf Amtsperiod
 2
 Nach Beendigung des Arbeitsverhältnisses bleiben die Bestimmungen der
 Lohnzahlung bei Krankheit und Unfall vorbehalten.
+2.3 Lohnzahlung
+§ 20
+Ausrichtung des Lohnes
+1
+Je 1/13 des Jahreslohnes wird per 25. jeden Monats ausgerichtet. Der
+13. Monatslohn wird zusammen mit dem November-Lohn oder bei Austritt pro
+rata ausbezahlt.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -386,13 +388,6 @@ GS 33.1248
 
 150.1
 
-2.3 Lohnzahlung
-§ 20
-Ausrichtung des Lohnes
-1
-Je 1/13 des Jahreslohnes wird per 25. jeden Monats ausgerichtet. Der
-13. Monatslohn wird zusammen mit dem November-Lohn oder bei Austritt pro
-rata ausbezahlt.
 § 21
 Teilzeitarbeit
 1
@@ -423,16 +418,7 @@ Anspruchsvollere Aufgaben, die vorübergehend, aber für mindestens 2 Monate üb
 2
 Diese Zulage ist anzupassen oder aufzuheben, wenn die Voraussetzungen
 für ihre Ausrichtung geändert haben oder weggefallen sind.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-9
 2.4.2 Leistungsbezogene Zulagen
-
 § 24
 Persönliche Zulage
 1
@@ -441,6 +427,15 @@ Mitarbeiter kann der Regierungsrat eine einmalige, eine unbefristete oder befris
 2
 Der Regierungsrat hat periodisch zu prüfen, ob die Voraussetzungen für nicht
 befristet zugesprochene Zulagen noch vorhanden sind.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+9
+
 § 25
 Leistungsprämie
 1
@@ -449,6 +444,10 @@ zusprechen.
 2
 Bei Lehrpersonen entscheidet die Bildungs-, Kultur- und Sportdirektion auf
 Antrag der Anstellungsbehörde. *
+§ 25a * Ausserordentliche Ereignisse
+1
+Zur Entschädigung von Leistungen im Rahmen ausserordentlicher Ereignisse
+kann der Regierungsrat den Mitarbeitenden in den Lohnbändern 1–7 eine einmalige Prämie gewähren.
 2.4.3 Sozialzulagen
 § 26 *
 
@@ -477,7 +476,13 @@ gemäss Familienzulagengesetz erfüllt sind.
 3
 Richtet ein anderer Arbeitgeber eine der gleichen Zielsetzung dienende Zulage für dieselben Kinder und denselben Haushalt aus, die geringer ist als die
 Erziehungszulage des Kantons Basel-Landschaft, wird dieser Betrag vom Anspruch des Mitarbeitenden abgezogen.
-
+4
+Die Erziehungszulage wird entsprechend dem vertraglich vereinbarten Pensum gemäss den Ansätzen in Anhang 2 ausbezahlt.
+5
+Die Erziehungszulage wird 1-mal pro Haushalt und unabhängig der Anzahl
+unterstützungsberechtigter Kinder ausbezahlt.
+6
+Eine Mitarbeiterin oder ein Mitarbeiter kann nicht mehr als eine Zulage entsprechend dem Beschäftigungsgrad beziehen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -486,16 +491,9 @@ GS 33.1248
 
 150.1
 
-Die Erziehungszulage wird entsprechend dem vertraglich vereinbarten Pensum gemäss den Ansätzen in Anhang 2 ausbezahlt.
-5
-Die Erziehungszulage wird 1-mal pro Haushalt und unabhängig der Anzahl
-unterstützungsberechtigter Kinder ausbezahlt.
-6
-Eine Mitarbeiterin oder ein Mitarbeiter kann nicht mehr als eine Zulage entsprechend dem Beschäftigungsgrad beziehen.
-7
 Arbeiten beide für ein Kind unterstützungspflichtigen Elternteile beim Arbeitgeber Kanton Basel-Landschaft, besteht bei beiden Mitarbeitenden ein Anspruch auf eine Erziehungszulage, maximal in der Höhe von zusammen einer
 Zulage für ein 100-%-Pensum. Details der Aufteilung regelt die Verordnung.
-4
+7
 
 § 29a * Meldepflicht
 1
@@ -531,7 +529,18 @@ a.
 Flugreisen ins Ausland: effektive Kosten der günstigsten Flugverbindung;
 b.
 Bahnreisen ins Ausland: effektive Kosten für Fahrten der 1. Klasse;
-
+c.
+Bahnreisen im Inland (ausserhalb des Tarifverbunds Nordwestschweiz):
+effektive Kosten für Fahrten der 1. Klasse, solange die Auslagen für
+Bahnreisen den doppelten Preis für ein 1-jähriges Halbtax-Abonnement
+(Preis am 1. Januar des jeweiligen Jahres) nicht übersteigen; danach
+werden für den darüber liegenden Betrag nur noch die Halbtax-Preise erstattet;
+d.
+auswärtige Übernachtungen: effektive Kosten.
+4
+Entwicklungsmassnahmen für einzelne Mitglieder des Regierungsrats werden
+durch die jeweilige Direktion finanziert, solche für den Gesamtregierungsrat
+durch das Personalamt. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -539,17 +548,6 @@ GS 33.1248
 11
 
 150.1
-
-c.
-
-Bahnreisen im Inland (ausserhalb des Tarifverbunds Nordwestschweiz):
-effektive Kosten für Fahrten der 1. Klasse, solange die Auslagen für
-Bahnreisen den doppelten Preis für ein 1-jähriges Halbtax-Abonnement
-(Preis am 1. Januar des jeweiligen Jahres) nicht übersteigen; danach
-werden für den darüber liegenden Betrag nur noch die Halbtax-Preise erstattet;
-auswärtige Übernachtungen: effektive Kosten.
-
-d.
 
 § 32
 Andere Sonderregelungen
@@ -582,46 +580,11 @@ der Landschreiberin oder dem Landschreiber werden 12 Monatslöhne ohne
 Anspruch auf das 13. Monatsgehalt gemäss Anhang 2 Ziff. 2, Ansatz A 4.3,
 ausgerichtet. *
 2
-Den Chefärztinnen und Chefärzten der kantonalen Krankenanstalten werden
-13 Monatslöhne gemäss Anhang 2 Ziff. 2 ausgerichtet:
-a.
-operierende Chefärztinnen/Chefärzte
-Ansätze B 1,
-b.
-nicht operierende Chefärztinnen/Chefärzte
-Ansätze B 2,
-c.
-Institutsleiterinnen/Institutsleiter
-Ansätze B 3.
-Der Maximallohn wird in 5 einjährigen Stufen und einer 4-jährigen Stufe erreicht.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-12
-
-150.1
-
-Den Leitenden Ärztinnen und Leitenden Ärzten der Kantonsspitäler und
-Kantonalen Psychiatrischen Dienste werden 13 Monatslöhne gemäss Anhang 2 Ziff. 2 ausgerichtet: *
-a.
-operierende Leitende Ärztinnen/Leitende Ärzte
-80 % der Ansätze B 1,
-b.
-nicht operierende Leitende Ärztinnen/Leitende Ärzte 80 % der Ansätze B
-2,
-c.
-Institutsleiterinnen/Institutsleiter
-80 % der Ansätze B 3,
-d.
-Leitende Ärztinnen/Leitende Ärzte ohne vergütungsberechtigte Nebentätigkeit
-80 % der Ansätze B 2.
-Der Maximallohn wird in 5 einjährigen Stufen und einer 4-jährigen Stufe erreicht.
+…*
+2bis
+…*
 2ter
-Den Chefärztinnen und Chefärzten sowie den Leitenden Ärztinnen und
-Leitenden Ärzten der Kantonsspitäler und Kantonalen Psychiatrischen Dienste
-mit vergütungsberechtigter Nebentätigkeit kann ein nichtindexierter Leistungsanteil ausgerichtet werden. *
+…*
 2quater
 ... *
 3
@@ -629,8 +592,6 @@ Der Regierungsrat kann die Ansätze gemäss Anhang 2 Ziff. 2 um bis zu 20 %
 reduzieren.
 4
 ... *
-2bis
-
 § 32a *
 
 Weitere vom Landrat gewählte Funktionsträgerinnen und -träger
@@ -643,9 +604,20 @@ b.
 der Vorsteherin bzw. dem Vorsteher der Datenschutzstelle
 gemäss Anhang 2 Ziff. 2
 Ansatz D 2,
-c. * der Ombudsperson gemäss Anhang 2 Ziff. 2
+*
+c.
+der Ombudsperson gemäss Anhang 2 Ziff. 2
 Ansatz D 2,
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+12
+
+150.1
+
 d.
+
 der Ersten Staatsanwältin bzw. dem Ersten Staatsanwalt
 gemäss Anhang 2 Ziff. 2
 Ansatz D 3,
@@ -664,14 +636,7 @@ Ziff. 2
 Ansatz D 6.
 1bis
 Den in Abs. 1 genannten Funktionsträgerinnen und -trägern werden 12 Monatslöhne ohne Anspruch auf das 13. Monatsgehalt ausgerichtet. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-13
-
-150.1
-
+2
 Die erstmalige Lohnfestsetzung erfolgt jeweils nach Konsultation des Personalamts durch die Behörde, welche den Wahlantrag stellt.
 3
 In der 1. Amtsperiode wird der Lohn mindestens gemäss dem Minimum festgelegt. Zusätzlich können Erfahrungsjahre angerechnet werden, die in gleichwertigen Funktionen geleistet wurden.
@@ -679,11 +644,11 @@ In der 1. Amtsperiode wird der Lohn mindestens gemäss dem Minimum festgelegt. Z
 Der Maximallohn wird in 3 degressiven Stufen von 50, 30 und 20 % der Differenz zwischen Minimal- und Maximallohn erreicht.
 5
 Der Stufenanstieg wird ausschliesslich auf Beginn einer weiteren Amtsperiode gewährt.
+5bis
+Bei Amtsantritt während einer laufenden Amtsperiode wird der Stufenanstieg nur gewährt, sofern das Amt spätestens am Tag des Beginns der 2. Hälfte der Amtsperiode angetreten wird. *
 6
 Der Regierungsrat kann die Umwandlung des 13. Teils des Jahresgehalts in
 Urlaub entsprechend § 22 bewilligen. *
-2
-
 2.6 Inhaberinnen und Inhaber kantonaler Nebenämter
 2.6.1 Richterinnen und Richter
 § 33 *
@@ -698,6 +663,15 @@ b.
 Mitglieder des Kantonsgerichts
 Ansatz C 13.2.
 Sie wird in 12 gleichen Teilen pro Kalenderjahr ausbezahlt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+13
+
+150.1
+
 § 33a * Ausserordentliche jährliche Vergütung
 1
 Vizepräsidentinnen und Vizepräsidenten der erstinstanzlichen Gerichte, die
@@ -714,15 +688,6 @@ Entschädigungen für aussergewöhnliche Inanspruchnahme nach § 38 Abs. 4
 dieses Dekrets werden bei der Ermittlung der massgebenden jährlichen Aufwandentschädigung nicht angerechnet.
 3
 Die zusätzliche Pauschalentschädigung wird jeweils im Januar für das Vorjahr ausgerichtet.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-14
-
-150.1
-
 § 34 *
 Sitzungsgelder
 1
@@ -745,10 +710,24 @@ a.
 Mitglieder und Ersatzmitglieder des Kantonsgerichts, mit
 Ausnahme der Präsidentinnen und Präsidenten,
 Ansatz C 7;
-b. * Mitglieder und Ersatzmitglieder der Zivilkreisgerichte, des
+
+3) SGS 112
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+14
+
+150.1
+
+b. *
+
+Mitglieder und Ersatzmitglieder der Zivilkreisgerichte, des
 Strafgerichts, des Jugendgerichts und des Steuer- und Enteignungsgerichts, mit Ausnahme der Präsidentinnen und
 Präsidenten,
 Ansatz C 5.2.
+
 § 36
 Zuschlag für Sitzungspräsidium
 1
@@ -758,17 +737,6 @@ Sitzung, besteht ein Anspruch auf einen Zuschlag von 200 % des Sitzungsgeldes. *
 2
 Teilen sich mehrere Mitglieder in den Vorsitz einer Sitzung, ist der Zuschlag
 durch die Präsidentin bzw. den Präsidenten entsprechend der Inanspruchnahme aufzuteilen.
-
-3) SGS 112
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-15
-
-150.1
-
 § 37 *
 Zuschlag für Referat
 1
@@ -795,6 +763,15 @@ Ebenso kann durch die Präsidentin bzw. den Präsidenten die Vergütung gemäss 
 4
 Bei aussergewöhnlicher Inanspruchnahme eines Mitglieds des Gerichts kann
 die Präsidentin beziehungsweise der Präsident die Ausrichtung einer angemessenen zusätzlichen Pauschalvergütung anordnen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+15
+
 § 39 *
 Vergütungen für die Friedensrichterinnen und Friedensrichter
 1
@@ -810,16 +787,7 @@ Vergütungen, Zuständigkeit
 Die Vergütungen für die Mitglieder und die Aktuarinnen oder Aktuare der von
 der Gesetzgebung vorgesehenen oder vom Regierungsrat eingesetzten Kommissionen, einschliesslich derjenigen mit richterlichen Funktionen, werden vom
 Regierungsrat festgesetzt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-16
 2.6.3 Übrige Inhaberinnen und Inhaber kantonaler Nebenämter
-
 § 41
 Vergütungen, Zuständigkeit
 1
@@ -845,9 +813,18 @@ Abordnungstätigkeit gilt als Arbeitszeit. *
 Beschränkungen und Vergütungen
 1
 Mitarbeiterinnen und Mitarbeiter, die zugleich ein kantonales Nebenamt bekleiden, haben unter Vorbehalt der §§ 42 und 43 Anspruch auf die volle zusätzliche Vergütung.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+16
+
+150.1
+
 Soweit die nebenamtliche Tätigkeit während der Arbeitszeit ausgeführt wird,
 ist die Vergütung für das Nebenamt auf die Hälfte zu reduzieren.
+2
+
 2.8 Andere Formen des Lohnes und spezielle Vergütungen *
 § 45
 Naturalleistungen
@@ -858,17 +835,8 @@ Der Regierungsrat regelt die Gewährung und Anrechnung von Naturalleistungen in 
 Der Regierungsrat regelt die Anrechnung der Arbeitszeit der Lehrpersonen
 für die Ausübung einer Spezialfunktion oder einer speziellen Aufgabe innerhalb
 des Schulbetriebs. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-17
-
-150.1
-
-Die Anrechnung erfolgt in der Regel als ausgewiesener Teil der Unterrichtsverpflichtung. *
 2
-
+Die Anrechnung erfolgt in der Regel als ausgewiesener Teil der Unterrichtsverpflichtung. *
 2.9 Treueprämie
 § 46
 Grundsatz
@@ -889,10 +857,20 @@ Umfang
 Die Treueprämie beträgt bei einer Vollzeitbeschäftigung nach:
 a.
 10 Dienstjahren
-CHF 1'500.–,
 b.
 15 Dienstjahren
+
+CHF 1'500.–,
 CHF 2'000.–,
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+17
+
+150.1
+
 c.
 20 Dienstjahren
 CHF 3'000.–,
@@ -909,6 +887,31 @@ Für die Berechnung der Treueprämie ist der durchschnittliche Beschäftigungsgr
 Anspruch auf Treueprämie bei Beendigung des Arbeitsverhältnisses
 1
 Im Grundsatz besteht nach Beendigung des Arbeitsverhältnisses kein Anspruch auf eine Treueprämie.
+2
+Mitarbeitende erhalten in folgenden Fällen bei Ausscheiden einen pro-ratatemporis-Anteil der Treueprämie:
+a.
+Mitarbeitende, denen aufgrund von § 19 Abs. 3 Bst. b Personalgesetz gekündigt wird;
+b.
+Mitarbeitende, deren Arbeitsverhältnis in Folge einer Invalidität aufgelöst
+wird.
+2.10 Teuerungsausgleich
+§ 49
+Zuständigkeit und Verfahrensregeln
+1
+Der Landrat beschliesst jährlich per 1. Januar über den Ausgleich der Teuerung.
+2
+Der Regierungsrat stellt dem Landrat nach Anhörung der Arbeitsgemeinschaft der Personalverbände Antrag über die Höhe des Teuerungsausgleichs.
+Grundlage ist die prozentuale Veränderung der gemittelten Landesindices der
+Konsumentenpreise von Oktober des Vorjahres bis September des Jahres,
+das dem Teuerungsausgleich vorausgeht, sowie der davor liegenden 12Monate-Periode. *
+2bis
+Der berechnete Wert kann aufgrund der finanziellen Situation des Kantons
+oder der wirtschaftlichen Entwicklung im Umfeld reduziert werden. *
+3
+Mit dem Beschluss über den Teuerungsausgleich ermächtigt der Landrat den
+Regierungsrat, die Lohntabellen im Anhang 2 des Personaldekrets entsprechend zu ändern und per 1. Januar des folgenden Jahres in Kraft zu setzen.
+4
+Bei den Vergütungen für die Inhaberinnen und Inhaber kantonaler Nebenämter findet kein Teuerungsausgleich statt. Es erfolgt eine periodische Überprüfung. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -917,32 +920,8 @@ GS 33.1248
 150.1
 
 18
-
-Mitarbeitende erhalten in folgenden Fällen bei Ausscheiden einen pro-ratatemporis-Anteil der Treueprämie:
-a.
-Mitarbeitende, denen aufgrund von § 19 Abs. 3 Bst. b Personalgesetz gekündigt wird;
-b.
-Mitarbeitende, deren Arbeitsverhältnis in Folge einer Invalidität aufgelöst
-wird.
-2
-
-2.10 Teuerungsausgleich
-§ 49
-Zuständigkeit und Verfahrensregeln
-1
-Der Landrat beschliesst jährlich per 1. Januar über den Ausgleich der Teuerung.
-2
-Der Regierungsrat stellt dem Landrat nach Verhandlung mit der Arbeitsgemeinschaft der Personalverbände Antrag über die Höhe des Teuerungsausgleichs. Orientierungsgrösse für die Verhandlungen des Regierungsrats mit
-den Personalverbänden ist der gemittelte Landesindex der Konsumentenpreise
-von Oktober des Vorjahres bis September des Jahres, das dem Vollzug des
-Teuerungsausgleichs vorangeht. Als weitere Beurteilungsgrössen sind die finanzielle Situation des Kantons und die wirtschaftliche Entwicklung im Umfeld
-miteinzubeziehen. *
-3
-Mit dem Beschluss über den Teuerungsausgleich ermächtigt der Landrat den
-Regierungsrat, die Lohntabellen im Anhang 2 des Personaldekrets entsprechend zu ändern und per 1. Januar des folgenden Jahres in Kraft zu setzen.
-4
-Bei den Vergütungen für die Inhaberinnen und Inhaber kantonaler Nebenämter findet kein Teuerungsausgleich statt. Es erfolgt eine periodische Überprüfung. *
 2.11 Soziale Leistungen und Versicherungswesen
+
 § 50 *
 Berufliche Vorsorge für die Mitarbeiterinnen und Mitarbeiter
 1
@@ -954,26 +933,15 @@ Folgen von Alter, Invalidität und Tod wird im Dekret über die berufliche Vorso
 Spezielle Beiträge des Kantons an Sozialversicherungseinrichtungen
 
 …*
-2
 …*
-1
-
-4) SGS 834.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-19
-
-150.1
-
+3
 …*
+4
 Im Falle einer Kündigung des Arbeitsverhältnisses durch die Anstellungsbehörde aufgrund § 19 Abs. 3 Bst. b Personalgesetz gegenüber Mitarbeitenden,
 die im Zeitpunkt der Kündigung das 60. Altersjahr vollendet haben, können auf
 dem Verordnungsweg weitere Kapitalabfindungen festgelegt werden. *
-3
-4
+1
+2
 
 § 51
 Berufliche Vorsorge für die Mitglieder des Regierungsrats
@@ -998,6 +966,16 @@ geleisteten Renten und übrigen Beiträge sind zurückzuerstatten.
 4
 Wird eine Abfindungssumme ausbezahlt, so ist der ihr zugrunde liegende
 Rentenbetrag für die Anrechnung massgebend.
+4) SGS 834.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+19
+
 § 54
 Rückgriff des Kantons
 1
@@ -1009,20 +987,9 @@ einer Abtretungsurkunde verlangen kann, wenn die Durchsetzung seiner
 Rechte dadurch erleichtert wird;
 b.
 Ansprüche der Mitarbeiterin oder des Mitarbeiters auf Taggelder der Unfall- oder Invalidenversicherung oder einer kollektiven Krankentaggeldversicherung des Kantons, solange der vertraglich vereinbarte Lohn weiterbezahlt wird;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-20
-
-150.1
-
 c.
-
 Ansprüche aus der Militärversicherung, soweit es sich dabei um solche
 auf Erwerbsersatz handelt, und aus der eidgenössischen Erwerbsersatzordnung.
-
 § 55
 Rückerstattung zu Unrecht bezogener Leistungen
 1
@@ -1047,7 +1014,15 @@ Wird der Rückerstattungsanspruch aus einer strafbaren Handlung hergeleitet,
 für die das Strafrecht eine längere Verjährung vorschreibt, so gilt dies auch für
 diesen.
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+20
 3 Disziplinarverfahren
+
 § 57
 Untersuchungsorgane
 1
@@ -1055,15 +1030,6 @@ Die Disziplinarbehörden können spezielle Beauftragte oder spezielle Untersuchu
 2
 Das Untersuchungsorgan ermittelt den Sachverhalt und stellt der Disziplinarbehörde Antrag. Auf seinen Beizug kann in einfachen Fällen mit Zustimmung
 der bzw. des Betroffenen verzichtet werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-21
-
 § 58
 Untersuchung
 1
@@ -1096,6 +1062,15 @@ Der bzw. dem Beschuldigten können je nach Ausgang des Verfahrens die
 Kosten ihrer bzw. seiner Rechtsvertretung vergütet werden.
 2
 Die Disziplinarbehörde kann der Mitarbeiterin bzw. dem Mitarbeiter die Verfahrenskosten nach Massgabe des Verschuldens ganz oder zum Teil überbinden. Wird das Verfahren eingestellt, so trägt die Mitarbeiterin bzw. der Mitarbeiter die Kosten ganz oder teilweise, wenn sie bzw. er die Untersuchung verschuldet oder in unzulässiger Weise erschwert hat.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+21
+
+150.1
+
 § 62
 Entscheid der Disziplinarbehörde
 1
@@ -1105,15 +1080,6 @@ das Verfahren ein.
 Mehrere Disziplinarvergehen sind gesamthaft mit einer einzigen Disziplinarmassnahme zu ahnden.
 3
 Der Entscheid ist der Mitarbeiterin bzw. dem Mitarbeiter schriftlich zu eröffnen. Er hat eine Begründung und eine Rechtsmittelbelehrung zu enthalten.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-22
-
 § 63
 Protokollführung und Akteneinsicht
 1
@@ -1145,19 +1111,17 @@ das Verfahren unter Übernahme der Kosten durch den Kanton ein.
 2
 Auf Verlangen der ausgetretenen Mitarbeiterin oder des ausgetretenen Mitarbeiters kann jedoch die Disziplinarbehörde das Verfahren fortsetzen. Der Entscheid hierüber unterliegt keiner Beschwerde. Die Mitarbeiterin bzw. der Mitarbeiter behält ihre bzw. seine Parteistellung bei. Massnahmen können nicht
 mehr verhängt werden. Für die Kostentragung gilt die Regel von § 61 Abs. 2.
-
-4 Verschiedene Bestimmungen
-§ 66 *
-
-…
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
 
-23
-
 150.1
+
+22
+4 Verschiedene Bestimmungen
+§ 66 *
+
+…
 
 § 66a *
 
@@ -1196,23 +1160,20 @@ Wahrung des Besitzstands
 1
 Der Besitzstand bezüglich Lohnklasse und Dienstalterszulage (Erfahrungszulage) wird für alle Mitarbeiterinnen und Mitarbeiter, welche gemäss der neuen
 Regelung einen tieferen Lohn erhalten, gewahrt.
-2
-Vorbehalten bleibt die richtige Einreihung gemäss den Bestimmungen des
-Dekrets zum Personalgesetz vom 5. Februar 19985) .
-
-5) GS 33.17
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
 
-24
+23
 
 150.1
 
+Vorbehalten bleibt die richtige Einreihung gemäss den Bestimmungen des
+Dekrets zum Personalgesetz vom 5. Februar 19985) .
+3
 Diese Regelung gilt für alle Folgejahre ab Inkraftsetzung, bis der Jahreslohn
 nach der neuen Regelung mindestens dem Besitzstand entspricht.
-3
+2
 
 § 72
 Aufholerinnen und Aufholer
@@ -1250,13 +1211,15 @@ Lohnbandsystematik überführt.
 Für den Stufenanstieg per 1. Januar 2021 gilt das Dekret in der Fassung vom
 12. Dezember 2018.
 
+5) GS 33.17
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
 
 150.1
 
-25
+24
 
 § 75b * Verweisende Gemeinden
 1
@@ -1309,7 +1272,7 @@ Erfolgt keine Neuregelung der in § 5 verankerten Bestimmungen, treten die in
 
 GS 33.1248
 
-26
+25
 6
 7
 
@@ -1324,7 +1287,7 @@ GS 33.1248
 
 150.1
 
-27
+26
 
 Änderungstabelle - Nach Beschlussdatum
 Beschlussdatum
@@ -1723,7 +1686,7 @@ GS 33.1248
 
 150.1
 
-28
+27
 Beschlussdatum
 
 Inkraft seit
@@ -2150,7 +2113,7 @@ GS 33.1248
 
 150.1
 
-29
+28
 Beschlussdatum
 
 Inkraft seit
@@ -2577,7 +2540,7 @@ GS 33.1248
 
 150.1
 
-30
+29
 Beschlussdatum
 
 Inkraft seit
@@ -3004,7 +2967,7 @@ GS 33.1248
 
 150.1
 
-31
+30
 Beschlussdatum
 
 Inkraft seit
@@ -3405,6 +3368,163 @@ Inhalt geändert
 
 GS 2024.065
 
+25.09.2025
+
+01.01.2026
+
+§ 4a
+
+aufgehoben
+
+GS 2025.054
+
+25.09.2025
+
+01.01.2026
+
+§ 5b Abs. 2
+
+geändert
+
+GS 2025.054
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+31
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+25.09.2025
+
+01.01.2026
+
+§ 7 Abs. 1, Bst. b., 3.
+
+aufgehoben
+
+GS 2025.054
+
+25.09.2025
+
+01.01.2026
+
+§ 7 Abs. 2
+
+aufgehoben
+
+GS 2025.054
+
+25.09.2025
+
+01.01.2026
+
+§ 25a
+
+eingefügt
+
+GS 2025.054
+
+25.09.2025
+
+01.01.2026
+
+§ 31 Abs. 4
+
+eingefügt
+
+GS 2025.054
+
+25.09.2025
+
+01.01.2026
+
+§ 32 Abs. 2
+
+aufgehoben
+
+GS 2025.054
+
+25.09.2025
+
+01.01.2026
+
+§ 32 Abs. 2bis
+
+aufgehoben
+
+GS 2025.054
+
+25.09.2025
+
+01.01.2026
+
+§ 32 Abs. 2ter
+
+aufgehoben
+
+GS 2025.054
+
+25.09.2025
+
+01.01.2026
+
+§ 32a Abs. 5bis
+
+eingefügt
+
+GS 2025.054
+
+25.09.2025
+
+01.01.2026
+
+§ 49 Abs. 2
+
+geändert
+
+GS 2025.054
+
+25.09.2025
+
+01.01.2026
+
+§ 49 Abs. 2bis
+
+eingefügt
+
+GS 2025.054
+
+10.12.2025
+
+01.01.2026
+
+Anhang 2
+
+Name und Inhalt geändert
+
+GS 2025.080
+
+10.12.2025
+
+01.01.2026
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2025.080
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -3503,6 +3623,16 @@ GS 38.315
 totalrevidiert
 
 GS 36.32
+
+§ 4a
+
+25.09.2025
+
+01.01.2026
+
+aufgehoben
+
+GS 2025.054
 
 §5
 
@@ -3794,16 +3924,6 @@ geändert
 
 GS 38.315
 
-§ 5 Abs. 1bis, Bst. e.
-
-28.11.2013
-
-01.01.2014
-
-geändert
-
-GS 38.315
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -3820,6 +3940,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 5 Abs. 1bis, Bst. e.
+
+28.11.2013
+
+01.01.2014
+
+geändert
+
+GS 38.315
 
 § 5 Abs. 1ter
 
@@ -3911,6 +4041,16 @@ eingefügt
 
 GS 37.710
 
+§ 5b Abs. 2
+
+25.09.2025
+
+01.01.2026
+
+geändert
+
+GS 2025.054
+
 § 6 Abs. 2
 
 09.12.2010
@@ -3950,6 +4090,26 @@ GS 37.299
 geändert
 
 GS 34.871
+
+§ 7 Abs. 1, Bst. b., 3.
+
+25.09.2025
+
+01.01.2026
+
+aufgehoben
+
+GS 2025.054
+
+§ 7 Abs. 2
+
+25.09.2025
+
+01.01.2026
+
+aufgehoben
+
+GS 2025.054
 
 § 7 Abs. 3
 
@@ -4191,6 +4351,23 @@ geändert
 
 GS 2019.008
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+34
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 15
 
 17.11.2011
@@ -4230,23 +4407,6 @@ GS 2019.008
 eingefügt
 
 GS 2019.008
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-34
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 15 Abs. 2
 
@@ -4388,6 +4548,16 @@ geändert
 
 GS 35.310
 
+§ 25a
+
+25.09.2025
+
+01.01.2026
+
+eingefügt
+
+GS 2025.054
+
 § 26
 
 25.11.2010
@@ -4458,6 +4628,16 @@ eingefügt
 
 GS 2016.022
 
+§ 31 Abs. 4
+
+25.09.2025
+
+01.01.2026
+
+eingefügt
+
+GS 2025.054
+
 § 32 Abs. 1
 
 20.02.2003
@@ -4508,7 +4688,37 @@ eingefügt
 
 GS 34.871
 
+§ 32 Abs. 2
+
+25.09.2025
+
+01.01.2026
+
+aufgehoben
+
+GS 2025.054
+
 § 32 Abs. 2bis
+
+29.11.2007
+
+01.01.2008
+
+eingefügt
+
+GS 36.532
+
+§ 32 Abs. 2bis
+
+25.09.2025
+
+01.01.2026
+
+aufgehoben
+
+GS 2025.054
+
+§ 32 Abs. 2ter
 
 29.11.2007
 
@@ -4520,13 +4730,13 @@ GS 36.532
 
 § 32 Abs. 2ter
 
-29.11.2007
+25.09.2025
 
-01.01.2008
+01.01.2026
 
-eingefügt
+aufgehoben
 
-GS 36.532
+GS 2025.054
 
 § 32 Abs. 2quater
 
@@ -4568,6 +4778,23 @@ geändert
 
 GS 37.710
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+35
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 32a Abs. 1, Bst. c.
 
 13.01.2022
@@ -4607,6 +4834,16 @@ GS 2020.006
 eingefügt
 
 GS 37.710
+
+§ 32a Abs. 5bis
+
+25.09.2025
+
+01.01.2026
+
+eingefügt
+
+GS 2025.054
 
 § 32a Abs. 6
 
@@ -4657,23 +4894,6 @@ GS 34.871
 eingefügt
 
 GS 35.882
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-35
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 34 Abs. 1bis
 
@@ -4895,6 +5115,26 @@ geändert
 
 GS 2019.078
 
+§ 49 Abs. 2
+
+25.09.2025
+
+01.01.2026
+
+geändert
+
+GS 2025.054
+
+§ 49 Abs. 2bis
+
+25.09.2025
+
+01.01.2026
+
+eingefügt
+
+GS 2025.054
+
 § 49 Abs. 4
 
 20.02.2003
@@ -4964,6 +5204,23 @@ GS 38.0281
 aufgehoben
 
 GS 38.0281
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+36
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 50a Abs. 3
 
@@ -5084,23 +5341,6 @@ GS 36.68
 aufgehoben
 
 GS 36.68
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-36
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 Titel 5.3
 
@@ -5272,6 +5512,16 @@ Name und Inhalt geändert
 
 GS 2024.065
 
+Anhang 2
+
+10.12.2025
+
+01.01.2026
+
+Name und Inhalt geändert
+
+GS 2025.080
+
 Anhang 3
 
 17.06.2010
@@ -5382,6 +5632,23 @@ Inhalt geändert
 
 GS 2018.090
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+37
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Anhang 3
 
 14.02.2019
@@ -5491,6 +5758,16 @@ Anhang 3
 Inhalt geändert
 
 GS 2024.065
+
+Anhang 3
+
+10.12.2025
+
+01.01.2026
+
+Inhalt geändert
+
+GS 2025.080
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -6168,12 +6445,12 @@ LB von bis
 
 1
 
-Lohntabelle 2025
-Anhang 2 zum Personaldekret (SGS 150.1)
+Lohntabelle 2026
+Anhang II zum Personaldekret (SGS 150.1)
 
 Inhalt
 - Gewährter Teuerungsgleich und Berechnungsgrundlagen
-- Lohntabellen für die Lohnbänder 1–28
+- Lohntabellen für die Lohnbänder 1 bis 28
 - Familien- und Erziehungszulagen
 - Ansätze für Ausnahmen vom System der Lohnbänder
 
@@ -6189,6 +6466,7 @@ Gewährter Teuerungsausgleich
 2023
 2024
 2025
+2026
 
 (interner Lohnindex, 2015 = 100)
 
@@ -6203,6 +6481,7 @@ Gewährter Teuerungsausgleich
 2.50%
 2.45%
 0.00%
+0.30%
 
 100.00
 100.00
@@ -6215,6 +6494,7 @@ Gewährter Teuerungsausgleich
 104.51
 107.07
 107.07
+107.39
 
 Berechnungsgrundlage
 Jahresstunden
@@ -6248,9 +6528,9 @@ x
 
 Seite 1
 
-Januar 2025
+Januar 2026
 
-Lohntabelle 2025
+Lohntabelle 2026
 
 (Jahreslohn inkl. 13. Monatslohn)
 
@@ -6264,227 +6544,227 @@ Maximum
 
 1
 
-181'621.05
+183'364.35
 
-206'736.40
+208'720.85
 
-279'357.65
+282'039.55
 
 2
 
-171'813.85
+173'463.55
 
-195'525.20
+197'402.40
 
-264'869.80
+267'412.60
 
 3
 
-162'002.10
+163'557.55
 
-184'314.00
+186'083.30
 
-250'386.50
+252'790.20
 
 4
 
-152'194.25
+153'655.45
 
-173'100.85
+174'762.90
 
-235'905.80
+238'170.40
 
 5
 
-142'377.95
+143'744.90
 
-161'887.05
+163'441.20
 
-221'423.15
+223'548.65
 
 6
 
-132'568.80
+133'841.50
 
-150'674.55
+152'120.80
 
-206'945.05
+208'931.45
 
 7
 
-122'653.05
+123'830.20
 
-139'464.00
+140'803.00
 
-192'455.90
+194'303.20
 
 8
 
-113'614.15
+114'704.85
 
-129'351.30
+130'592.80
 
-178'022.65
+179'731.50
 
 9
 
-105'554.15
+106'567.50
 
-120'179.80
+121'333.55
 
-164'994.70
+166'578.75
 
 10
 
-98'502.95
+99'448.70
 
-112'126.30
+113'202.70
 
-153'400.00
+154'872.90
 
 11
 
-91'963.95
+92'846.65
 
-104'656.50
+105'661.40
 
-143'250.90
+144'626.30
 
 12
 
-85'935.85
+86'760.70
 
-97'763.25
+98'701.85
 
-133'839.55
+135'124.60
 
 13
 
-80'379.65
+81'151.20
 
-91'416.00
+92'293.50
 
-125'097.70
+126'298.90
 
 14
 
-75'372.05
+76'095.50
 
-85'686.25
+86'509.15
 
-116'929.80
+118'052.35
 
 15
 
-70'833.10
+71'513.00
 
-80'498.60
+81'271.45
 
-109'538.65
+110'590.35
 
 16
 
-66'801.15
+67'442.70
 
-75'892.05
+76'620.70
 
-102'859.25
+103'846.60
 
 17
 
-63'267.10
+63'874.20
 
-71'866.60
+72'556.25
 
-96'942.95
+97'873.75
 
 18
 
-60'199.10
+60'776.95
 
-68'422.25
+69'079.40
 
-91'761.80
+92'642.55
 
 19
 
-57'491.20
+58'043.05
 
-65'402.35
+66'030.25
 
-87'334.65
+88'173.15
 
 20
 
-54'832.70
+55'359.20
 
-62'400.00
+62'999.30
 
-83'433.35
+84'234.15
 
 21
 
-52'502.45
+53'006.20
 
-59'796.75
+60'370.70
 
-79'619.15
+80'383.55
 
 22
 
-50'361.35
+50'844.95
 
-57'405.40
+57'956.60
 
-76'453.00
+77'186.85
 
 23
 
-48'409.40
+48'874.15
 
-55'224.65
+55'755.05
 
-73'543.60
+74'249.50
 
 24
 
-46'638.15
+47'086.00
 
-53'252.55
+53'763.45
 
-70'904.60
+71'585.15
 
 25
 
-45'048.90
+45'481.15
 
-51'491.05
+51'985.05
 
-68'526.25
+69'184.05
 
 26
 
-43'686.50
+44'105.75
 
-49'964.85
+50'444.55
 
-66'407.25
+67'044.90
 
 27
 
-42'429.40
+42'836.95
 
-48'597.90
+49'064.60
 
-64'553.45
+65'172.90
 
 28
 
-41'399.15
+41'796.30
 
-47'466.25
+47'921.90
 
-62'951.20
+63'555.70
 
 Erfahrungswert C
 
@@ -6496,57 +6776,57 @@ Seite 2
 
 Erfahrungswert 27
 
-Januar 2025
+Januar 2026
 
-Familien- und Erziehungszulagen 2025
+Familien- und Erziehungszulagen 2026
 
 in CHF
 
 Erziehungszulage bei einer Vollzeitbeschäftigung, monatlich*
 a. bis
 
-6'198.30
+6'257.80
 
 =
 
-456.25
+460.65
 
 b. von
 
-6'198.35
+6'257.85
 
 bis
 
-7'687.20
+7'761.00
 
 =
 
-421.10
+425.15
 
 c. von
 
-7'687.25
+7'761.05
 
 bis
 
-9'175.95
+9'264.05
 
 =
 
-386.25
+389.95
 
-9'176.00
+9'264.10
 
 =
 
-350.90
+354.25
 
 d. über
 
 * Die Grenzbeträge beziehen sich auf den Monatslohn gemäss Lohntabelle bei einer 100%-Beschäftigung.
 Die Erziehungszulage wird im Verhältnis zum Beschäftigungsgrad ausgerichtet (§ 29 Abs. 4 Personaldekret).
-Wird der Jahreslohn in 12 Monatslöhnen und nicht in 13 Monatslöhnen ausgerichtet, beziehen sich
-die Grenzbeträge auf den Dreizehntel des Jahreslohns.
+Wird der Jahreslohn in zwölf Monatslöhnen und nicht in 13 Monatslöhnen ausgerichtet, beziehen sich
+die Grenzbeträge auf den Dreizehntel des Jahreslohnes.
 
 Familienzulagen (Kinder- und Ausbildungszulage)
 Die monatliche Kinderzulage beträgt pro Kind
@@ -6561,11 +6841,11 @@ Familien- und Erziehungszulagen
 
 Seite 3
 
-Januar 2025
+Januar 2026
 
 Ausnahmen vom System der Lohnbänder
 
-(Ansätze mit Verweis auf Anhang 2 (SGS 150.1), Ziffer 2, alle Werte in CHF)
+(Ansätze mit Verweis auf Anhang II (SGS 150.1), Ziffer 2, alle Werte in CHF)
 
 Gruppe A:
 Ansatz A 1
@@ -6579,20 +6859,20 @@ Ansatz B 1
 Ansatz B 2
 Ansatz B 3
 
-27'163.00
-25'962.45
-25'362.05
-24'178.35
-23'719.85
-23'261.15
+27'423.75
+26'211.70
+25'605.55
+24'410.45
+23'947.55
+23'484.45
 Minimallohn Maximallohn
-15'308.30
-24'049.75
-26'963.50
+15'455.25
+24'280.65
+27'222.35
 
-18'759.55
-27'762.95
-30'764.00
+18'939.65
+28'029.45
+31'059.35
 
 Gruppe C: (Sitzungsgelder und Pauschalentschädigungen)
 Ansatz C 2
@@ -6638,40 +6918,40 @@ Ansatz D 4
 Ansatz D 5
 Ansatz D 6
 
-16'392.45
-12'749.70
-15'977.05
-14'201.80
-12'426.65
-14'425.10
+16'549.80
+12'872.10
+16'130.45
+14'338.15
+12'545.95
+14'563.60
 
-19'124.50
-15'481.80
-18'417.95
-16'420.95
-14'645.65
-17'645.30
+19'308.10
+15'630.45
+18'594.75
+16'578.60
+14'786.25
+17'814.70
 
-20'763.80
-17'121.05
-19'882.50
-17'752.30
-15'977.05
-19'577.50
+20'963.15
+17'285.40
+20'073.35
+17'922.70
+16'130.45
+19'765.45
 
-21'856.65
-18'213.85
-20'858.95
-18'639.95
-16'864.65
-20'865.65
+22'066.45
+18'388.70
+21'059.20
+18'818.90
+17'026.55
+21'065.95
 
 Hinweise:
 Die Ansätze für die Ausbildungs- und Praktikalöhne sind in der Verordnung über die Vergütungen während der
 Ausbildung (SGS 155.11) festgelegt.
 Die Ansätze für weitere Kommissionen und Nebenämter sind in der Verordnung über die Vergütungen für die
 Inhaberinnen und Inhaber von Nebenämtern und für die Mitglieder von kantonalen Arbeitsgruppen
-(SGS 158.12) festgelegt.
+(SGS158.12) festgelegt.
 Die Ansätze für die Vergütung von unselbständig Erwerbenden, die für den Kanton Basel-Landschaft Mandate
 übernehmen und nicht Mitarbeitende im Sinne des Personalgesetzes sind, sind in der Verordnung über die
 Vergütung von Mandaten an unselbständig Erwerbende (SGS 153.18) festgelegt.
@@ -6680,7 +6960,7 @@ Ausnahmen
 
 Seite 4
 
-Januar 2025
+Januar 2026
 
 Vademecum SGS 150.1
 
@@ -6719,6 +6999,19 @@ GS-Nr.
 
 In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
 
+27.11.2025 2025.080
+
+01.01.2026 2025/464, Teuerungsausgleich 2026
+
+25.09.2025 2025.054
+
+01.01.2026 2025/354, Teilrevision des Personaldekrets
+betr. Arztpersonal, Teuerung etc.
+
+10.04.2025 2025.032
+
+01.08.2026 2025/14, Logopädie und Psychomotorik
+
 28.11.2024 2024.065 01.01.2025 2024/653, Teuerungsausgleich 2025
 30.11.2023 2023.102
 
@@ -6740,6 +7033,9 @@ der Lehrpersonen
 01.12.2022 2023.004
 
 01.01.2023 2022/597, Teuerungsausgleich 2023
+1/4
+
+Vademecum SGS 150.1
 
 13.01.2022 2022.010
 
@@ -6749,10 +7045,6 @@ Ombudsman – Einführung des JobsharingModells
 02.12.2021 2022.011
 
 01.01.2022 2021/663, Teuerungsausgleich 2022
-
-1/4
-
-Vademecum SGS 150.1
 
 03.12.2020 2020.122
 
@@ -6861,6 +7153,10 @@ durch BLPK
 01.08.2012 2011/296, Entlastungspaket 12/15, LRB Ziff.
 14
 
+2/4
+
+Vademecum SGS 150.1
+
 09.02.2012
 
 37.888
@@ -6872,10 +7168,6 @@ durch BLPK
 37.883
 
 01.01.2013 2011/223, Verselbständigung Spitäler/KPD
-
-2/4
-
-Vademecum SGS 150.1
 
 17.11.2011
 
@@ -6980,6 +7272,16 @@ Oberärzten sowie der Kaderärztinnen und Kaderärzte in den Kantonsspitälern u
 
 01.01.2006 2005/151, EFFILEX
 
+Vergütungen
+
+Richterinnen
+
+und
+
+3/4
+
+Vademecum SGS 150.1
+
 23.06.2005
 
 35.665
@@ -6992,16 +7294,6 @@ Oberärzten sowie der Kaderärztinnen und Kaderärzte in den Kantonsspitälern u
 
 01.08.2005 2004/098, Regelung der Arbeitszeit und des
 Berufsauftrags von Lehrpersonen
-
-Vergütungen
-
-Richterinnen
-
-und
-
-3/4
-
-Vademecum SGS 150.1
 
 10.06.2004
 
