@@ -4,8 +4,8 @@ sr: "412.101.221.78"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/332"
 title: "Ordonnance du SEFRI du 15 avril 2020 sur la formation professionnelle initiale de monteuse frigoriste / monteur frigoriste avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2025-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/332/20250108/fr/xml/fedlex-data-admin-ch-eli-cc-2020-332-20250108-fr-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/332/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-332-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale de <br>monteuse frigoriste / monteur frigoriste<br>avec certificat fédéral de capacité (CFC)
 
-du 15 avril 2020 (État le 8 janvier 2025)
+du 15 avril 2020 (État le 1<sup>er</sup> janvier 2026)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
@@ -139,7 +139,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -169,7 +169,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -180,7 +180,7 @@ Le plan de formation:
   - 1. le profil de la profession,
   - 2. la vue d’ensemble des domaines de compétences opérationnelles et des compétences opérationnelles,
   - 3. le niveau d’exigences de la profession;
-- b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement; il détaille notamment les aptitudes et les connaissances requises pour l’utilisation de substances et de préparations conformément à l’ordonnance du DETEC du 28 juin 2005 relative au permis pour l’utilisation de fluides frigorigènes[^8];
+- b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement; il détaille notamment les aptitudes et les connaissances requises pour l’utilisation de substances et de préparations conformément à l’ordonnance du DETEC du 28 juin 2005 relative au permis pour l’utilisation de fluides frigorigènes[^9];
 - c. définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
 <sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, avec indication du nom de l’organisme auprès duquel ils peuvent être obtenus.
@@ -195,7 +195,7 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:
 - b. les monteurs-frigoristes qualifiés justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - c. les titulaires d’un CFC dans une profession apparentée justifiant des connaissances professionnelles requises propres aux monteurs frigoristes CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - d. les titulaires d’un titre correspondant de la formation professionnelle supérieure;
-- e.[^9] les titulaires d’un diplôme correspondant d’une haute école justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
+- e.[^10] les titulaires d’un diplôme correspondant d’une haute école justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
 
 ###### Art. 11 Nombre maximal de personnes en formation
 
@@ -280,7 +280,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Démontage et élimination de systèmes frigorifiques | 30 min | 10 % |
 | .. |  |  |  |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -378,7 +378,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 4 novembre 2011 sur la formation professionnelle initiale de monteur frigoriste avec certificat fédéral de capacité (CFC)[^11] est abrogée.
+L’ordonnance du SEFRI du 4 novembre 2011 sur la formation professionnelle initiale de monteur frigoriste avec certificat fédéral de capacité (CFC)[^13] est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -397,9 +397,11 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2021.
 [^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Le plan de formation du 15 avril 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^8]: RS 814.812.38
-[^9]: Erratum du 8 janv. 2025 (RO 2025 5).
-[^10]: RS 412.101.241
-[^11]: [RO 2011 6121, 2017 7331 ch. I 128 et II 128]
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Le plan de formation du 15 avril 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^9]: RS 814.812.38
+[^10]: Erratum du 8 janv. 2025 (RO 2025 5).
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: RS 412.101.241
+[^13]: [RO 2011 6121; 2017 7331 ch. I 128 et II 128]

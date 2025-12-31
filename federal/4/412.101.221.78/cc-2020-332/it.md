@@ -4,8 +4,8 @@ sr: "412.101.221.78"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/332"
 title: "Ordinanza della SEFRI del 15 aprile 2020 sulla formazione professionale di base Installatrice di sistemi di refrigerazione / Installatore di sistemi di refrigerazione con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2025-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/332/20250108/it/xml/fedlex-data-admin-ch-eli-cc-2020-332-20250108-it-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/332/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-332-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base Installatrice di sistemi di refrigerazione / Installatore di sistemi di refrigerazione con attestato federale di capacità (AFC)
 
-del 15 aprile 2020 (Stato 8 gennaio 2025)
+del 15 aprile 2020 (Stato 1° gennaio 2026)
 
 | 47806 | Installatrice di sistemi di refrigerazione AFC /<br>Installatore di sistemi di refrigerazione AFC |
 |---|---|
@@ -144,7 +144,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -174,7 +174,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -185,7 +185,7 @@ Il piano di formazione:
   - 1. il profilo professionale,
   - 2. la tabella delle competenze operative e dei relativi campi,
   - 3. il livello richiesto per la professione;
-- b. precisa i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente; precisa anche le capacità e le conoscenze richieste per l’impiego di sostanze e preparati secondo l’ordinanza del DATEC del 28 giugno 2005[^8] concernente l’autorizzazione speciale per l’utilizzazione di prodotti refrigeranti;
+- b. precisa i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente; precisa anche le capacità e le conoscenze richieste per l’impiego di sostanze e preparati secondo l’ordinanza del DATEC del 28 giugno 2005[^9] concernente l’autorizzazione speciale per l’utilizzazione di prodotti refrigeranti;
 - c. determina quali competenze operative sono trasmesse e apprese in ciascun luogo di formazione.
 
 <sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, con indicazione dell’ente presso cui possono essere ottenuti.
@@ -200,7 +200,7 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 - b. attestato federale di capacità di montatore di impianti di refrigerazione qualificato e almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - c. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività dell’installatore di sistemi di refrigerazione AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - d. titolo della formazione professionale superiore in ambito pertinente;
-- e.[^9] diploma di scuola universitaria in ambito pertinente e almeno tre anni di esperienza professionale nel campo d’insegnamento.
+- e.[^10] diploma di scuola universitaria in ambito pertinente e almeno tre anni di esperienza professionale nel campo d’insegnamento.
 
 ###### Art. 11 Numero massimo di persone in formazione in azienda
 
@@ -285,7 +285,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 3 | Smontaggio e smaltimento dei sistemi di refrigerazione | 30 min. | 10 % |
 | .. |  |  |  |
 
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^12].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -383,7 +383,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 4 novembre 2011[^11] sulla formazione professionale di base Installatrice di sistemi di refrigerazione/Installatore di sistemi di refrigerazione con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 4 novembre 2011[^13] sulla formazione professionale di base Installatrice di sistemi di refrigerazione/Installatore di sistemi di refrigerazione con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -403,8 +403,10 @@ La presente ordinanza entra in vigore il 1° gennaio 2021.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano del 15 apr. 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^8]: RS 814.812.38
-[^9]: La correzione dell’8 gen. 2025 concerne soltanto il testo francese (RU 2025 5).
-[^10]: RS 412.101.241
-[^11]: [RU 2011 6121; 2017 7331 n. I 128, II 128]
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Il piano del 15 apr. 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: RS 814.812.38
+[^10]: La correzione dell’8 gen. 2025 concerne soltanto il testo francese (RU 2025 5).
+[^11]: RS 412.101.241
+[^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^13]: [RU 2011 6121; 2017 7331 n. I 128, II 128]
