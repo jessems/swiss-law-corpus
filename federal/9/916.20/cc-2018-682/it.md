@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/682"
 title: "Ordinanza del 31 ottobre 2018 sulla protezione dei vegetali da organismi nocivi particolarmente pericolosi (Ordinanza sulla salute dei vegetali, OSalV)"
 short: "OSalV"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/682/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2018-682-20240101-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/682/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2018-682-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione dei vegetali da organismi nocivi particolarmente p
 
 (Ordinanza sulla salute dei vegetali, OSalV)
 
-del 31 ottobre 2018 (Stato 1° gennaio 2024)
+del 31 ottobre 2018 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -63,13 +63,13 @@ Ai sensi della presente ordinanza s’intendono per:
   - 4. è utilizzato, o è destinato a essere utilizzato, come materiale da imballaggio, a prescindere dal fatto che sia effettivamente impiegato per il trasporto di merci;
 - f. *piantagione:* ogni operazione di messa a dimora o di innesto di vegetali per assicurarne la successiva crescita, riproduzione o moltiplicazione;
 - g. *vegetali destinati alla piantagione:* vegetali piantati, che saranno piantati o ripiantati;
-- g<sup>bis</sup>.[^8] *zona infestata*: area nella quale un organismo da quarantena è talmente diffuso da non poter più essere eradicato;
-- h. *focolaio d’infestazione:* singoli vegetali infestati da organismi nocivi particolarmente pericolosi e i loro immediati dintorni al di fuori della zona infestata, inclusi i vegetali sospettati di essere infestati;
-- i.[^9] *zona cuscinetto*: zona indenne da infestazione circostante una zona infestata o un focolaio d’infestazione;
+- g<sup>bis</sup>.[^8] *zona infestata:* area nella quale un organismo da quarantena è talmente diffuso da non poter più essere eradicato e pertanto vengono attuate soltanto misure di contenimento;
+- h.[^9] *focolaio d’infestazione:*singoli vegetali al di fuori della zona infestata, infestati da organismi nocivi particolarmente pericolosi o sospettati di essere infestati e pertanto sottoposti a misure di eradicazione; nel focolaio d’infestazione rientrano anche gli immediati dintorni dei vegetali;
+- i.[^10] *zona cuscinetto*: zona indenne da infestazione circostante una zona infestata o un focolaio d’infestazione;
 - j. *messa in commercio:* trasferimento o cessione a titolo oneroso o gratuito di merci;
 - k. *Stati terzi:* tutti gli Stati al di fuori della Svizzera, del Principato del Liechtenstein e degli Stati membri dell’Unione europea (UE); le isole Canarie, Ceuta, Melilla e i dipartimenti e i territori francesi d’oltremare sono considerati Stati terzi;
 - l. *utilizzo:* ogni attività in relazione a organismi nocivi particolarmente pericolosi e merci, in particolare l’importazione, la messa in commercio, la detenzione, la moltiplicazione e la diffusione;
-- m. *importazione:* introduzione di merci nel territorio svizzero, incluse le enclavi doganali svizzere (art. 3 cpv. 3 della legge del 18 marzo 2005[^10] sulle dogane) e il Principato del Liechtenstein;
+- m. *importazione:* introduzione di merci nel territorio svizzero, incluse le enclavi doganali svizzere (art. 3 cpv. 3 della legge del 18 marzo 2005[^11] sulle dogane) e il Principato del Liechtenstein;
 - n. *transito:* trasporto di merci non sdoganate attraverso la Svizzera;
 - o. *lotto:* l’unità più piccola utilizzabile nel commercio o altrimenti sul rispettivo livello di commercializzazione di merci che, in base alla loro omogeneità dal profilo della composizione, dell’origine e di altri elementi rilevanti, è identificabile;
 - p. *partita:* insieme di lotti;
@@ -85,7 +85,7 @@ Ove la presente ordinanza delega l’emanazione di disposizioni all’ufficio fe
 - a. Ufficio federale dell’ambiente (UFAM), per le misure in virtù della legge forestale del 4 ottobre 1991;
 - b. Ufficio federale dell’agricoltura (UFAG), per le misure in virtù della legge del 29 aprile 1998 sull’agricoltura.
 
-# Capitolo 2: Definizione di organismi da quarantena, organismi da quarantena potenziali e organismi regolamentati non da quarantena[^11]
+# Capitolo 2: Definizione di organismi da quarantena, organismi da quarantena potenziali e organismi regolamentati non da quarantena[^12]
 
 ###### Art. 4 Organismi da quarantena
 
@@ -93,7 +93,7 @@ Ove la presente ordinanza delega l’emanazione di disposizioni all’ufficio fe
 
 Un organismo da quarantena è un organismo nocivo particolarmente pericoloso:
 
-- a.[^12] che non è presente in Svizzera o non è ampiamente diffuso;
+- a.[^13] che non è presente in Svizzera o non è ampiamente diffuso;
 - b. che adempie i criteri riportati nell’allegato 1 numero 1; e
 - c. contro il quale sono disponibili misure realizzabili ed efficaci atte a evitarne l’introduzione e la diffusione nonché a ridurre i danni che causa.
 
@@ -112,7 +112,7 @@ Sono sottoposti a trattamento prioritario gli organismi da quarantena:
 
 <sup>2</sup> L’ufficio federale competente stabilisce gli organismi da quarantena potenziali.
 
-###### Art. 5a[^13] Organismi regolamentati non da quarantena
+###### Art. 5a[^14] Organismi regolamentati non da quarantena
 
 Un organismo regolamentato non da quarantena è un organismo nocivo particolarmente pericoloso:
 
@@ -122,13 +122,13 @@ Un organismo regolamentato non da quarantena è un organismo nocivo particolarme
 - d. per il quale sono disponibili misure realizzabili ed efficaci atte a evitarne la comparsa sui vegetali specifici destinati alla piantagione; e
 - e. che adempie i criteri di cui all’allegato 1 numero 3.
 
-# Capitolo 3: Divieto di utilizzo di organismi da quarantena e di organismi da quarantena potenziali[^14]
+# Capitolo 3: Divieto di utilizzo di organismi da quarantena e di organismi da quarantena potenziali[^15]
 
 ###### Art. 6 Principio
 
 <sup>1</sup> Al di fuori di sistemi chiusi, l’utilizzo di organismi da quarantena in qualsiasi forma o stadio di sviluppo è vietato.
 
-<sup>2</sup> Per l’utilizzo di organismi da quarantena e organismi da quarantena potenziali in sistemi chiusi si applica l’ordinanza del 9 maggio 2012[^15] sull’impiego confinato.
+<sup>2</sup> Per l’utilizzo di organismi da quarantena e organismi da quarantena potenziali in sistemi chiusi si applica l’ordinanza del 9 maggio 2012[^16] sull’impiego confinato.
 
 ###### Art. 7 Autorizzazioni per l’utilizzo di organismi da quarantena al di fuori di sistemi chiusi
 
@@ -152,7 +152,7 @@ L’autorizzazione disciplina in particolare:
 - e. l’obbligo di allegare l’autorizzazione all’invio in caso di importazione e spostamento;
 - f. le condizioni per ridurre al minimo il rischio di insediamento e diffusione dell’organismo.
 
-###### Art. 7a[^16] Autorizzazioni per l’utilizzo di organismi da quarantena potenziali al di fuori di sistemi chiusi
+###### Art. 7a[^17] Autorizzazioni per l’utilizzo di organismi da quarantena potenziali al di fuori di sistemi chiusi
 
 <sup>1</sup> Se, in virtù dell’articolo 23 lettera a, ha stabilito un divieto di utilizzo di organismi da quarantena potenziali, l’ufficio federale competente può autorizzare su richiesta, se è possibile escluderne la diffusione, , l’utilizzo di organismi da quarantena potenziali al di fuori di sistemi chiusi per gli scopi di cui all’articolo 7 capoverso 1.
 
@@ -167,7 +167,7 @@ L’autorizzazione disciplina in particolare:
 - e. l’obbligo di allegare l’autorizzazione all’invio in caso di importazione e spostamento;
 - f. le condizioni per ridurre al minimo il rischio di insediamento e diffusione dell’organismo.
 
-# Capitolo 4: Misure contro l’introduzione e la diffusione di organismi da quarantena e di organismi da quarantena potenziali[^17]
+# Capitolo 4: Misure contro l’introduzione e la diffusione di organismi da quarantena e di organismi da quarantena potenziali[^18]
 
 ## Sezione 1: Obbligo di notifica
 
@@ -193,9 +193,14 @@ Se un’azienda che utilizza merci a scopo commerciale sospetta o constata la pr
 
 <sup>2</sup> La verifica avviene sulla base di una diagnosi di un laboratorio designato dal SFF.
 
-<sup>3</sup> Finché la diagnosi non è disponibile, il servizio cantonale competente prende misure adeguate secondo l’articolo 13 capoverso 1 lettere a–d ed i.[^18]
+<sup>3</sup> Finché la diagnosi non è disponibile, il servizio cantonale competente prende misure adeguate secondo l’articolo 13 capoverso 1 lettere a–e ed i.[^19]
 
-<sup>4</sup> Se il sospetto riguarda un’azienda omologata, le misure di cui ai capoversi 1 e 3 sono di competenza del SFF.
+<sup>4</sup>
+
+Se il sospetto riguarda un’azienda omologata, le misure di cui ai capoversi 1 e 3 sono di competenza del SFF; la competenza resta invece al servizio cantonale se:
+
+- a. il sospetto riguarda una merce non menzionata all’articolo 60 capoversi 1 e 2 o 89; e
+- b. nessuna delle merci di cui all’articolo 60 capoversi 1 e 2 o 89 trattate dell’azienda è nota come ospite o come portatrice dell’organismo da quarantena e si può escludere che l’organismo da quarantena possa infestare tali merci.[^20]
 
 ## Sezione 3: Informazione delle aziende interessate e del pubblico
 
@@ -207,9 +212,11 @@ Se un’azienda che utilizza merci a scopo commerciale sospetta o constata la pr
 
 <sup>3</sup> Se l’infestazione riguarda un’azienda omologata, l’informazione di cui al capoverso 1 è di competenza del SFF.
 
-###### Art. 12 Informazione del pubblico
+###### Art. 12[^21] Informazione del pubblico e delle persone interessate
 
-Se la presenza di un organismo da quarantena prioritario è stata confermata da un laboratorio designato dal SFF, l’ufficio federale competente, d’intesa con il servizio cantonale competente, informa il pubblico riguardo alle misure già prese e ancora da prendere.
+<sup>1</sup> Se la presenza di un organismo da quarantena prioritario è stata confermata da un laboratorio designato dal SFF, l’ufficio federale competente, d’intesa con il servizio cantonale competente, informa il più presto possibile il pubblico riguardo alla presenza dell’organismo da quarantena prioritario e al pericolo che esso comporta.
+
+<sup>2</sup> Il servizio cantonale competente informa il più presto possibile le persone interessate nonché il pubblico riguardo alle misure già prese e previste.
 
 ## Sezione 4: Misure di eradicazione
 
@@ -223,7 +230,7 @@ Se è constatata la presenza di un organismo da quarantena, l’ufficio federale
 - b. la messa in quarantena di colture e merci infestate o per le quali si può presumere che siano infestate; se la verifica esclude l’infestazione esse vengono tolte dalla quarantena;
 - c. il sequestro delle merci infestate o per le quali si può presumere che siano infestate, nonché del materiale con cui sono entrate in contatto;
 - d. la valorizzazione delle merci infestate o per le quali si può presumere che siano infestate in modo da escludere la diffusione di organismi da quarantena;
-- e. il divieto di coltivazione o di piantagione di piante ospiti in una particella infestata da un organismo da quarantena o dal suo vettore finché non vi sarà più alcun rischio di infestazione;
+- e.[^22] il divieto di coltivazione o di piantagione di piante ospiti in una particella infestata da un organismo da quarantena o dal suo vettore, o nella quale si presume che vi sia una simile infestazione, finché non vi sarà più alcuna infestazione o alcun rischio di infestazione;
 - f. il divieto di coltivazione o di piantagione di vegetali molto sensibili a un organismo da quarantena;
 - g. l’eliminazione di vegetali di cui alla lettera f nei dintorni di colture sensibili;
 - h. le misure contro i vettori volte a impedire la diffusione dell’organismo da quarantena in questione;
@@ -238,15 +245,20 @@ Esso indaga senza indugio, all’occorrenza congiuntamente al SFF, sull’origin
 - a. tale presenza potrebbe essere correlata alla messa in commercio o allo spostamento di merci; e
 - b. è possibile che l’organismo da quarantena si sia diffuso ad altre merci.
 
-<sup>4</sup> Se l’infestazione riguarda un’azienda omologata, le misure di cui al capoverso 1 e le verifiche di cui al capoverso 3 sono di competenza del SFF.
+<sup>4</sup>
 
-<sup>5</sup> Dopo aver sentito i servizi cantonali interessati, l’ufficio federale competente può emanare direttive per assicurare l’applicazione uniforme e adeguata delle misure di lotta contro gli organismi da quarantena.
+Se il sospetto riguarda un’azienda omologata, le misure di cui al capoverso 1 e le verifiche di cui al capoverso 3 sono di competenza del SFF; la competenza resta al servizio cantonale se:
 
-###### Art. 14 Definizione di un piano d’azione per organismi da quarantena prioritari
+- a. il sospetto riguarda una merce non menzionata all’articolo 60 capoversi 1 e 2 o 89; e
+- b. nessuna delle merci di cui all’articolo 60 capoversi 1 e 2 o 89 trattate dell’azienda è nota come ospite o come portatrice dell’organismo da quarantena e si può escludere che l’organismo da quarantena possa infestare tali merci.[^23]
 
-Se è constatata la presenza di un organismo da quarantena da trattare in via prioritaria, il servizio cantonale competente definisce un calendario per l’attuazione delle misure di eradicazione o di contenimento stabilite.
+<sup>5</sup> L’ufficio federale competente può emanare direttive, piani di emergenza o aiuti all’esecuzione per assicurare l’applicazione uniforme e adeguata delle misure di lotta contro gli organismi da quarantena. Prima dell’emanazione l’ufficio federale competente sente i servizi cantonali interessati.[^24]
 
-###### Art. 15 Delimitazione di focolai d’infestazione e delle rispettive zone cuscinetto[^19]
+###### Art. 14[^25] Definizione di un piano d’azione per organismi da quarantena prioritari
+
+Se è constatata la presenza di un organismo da quarantena da trattare in via prioritaria, il servizio cantonale competente, d’intesa con l’ufficio federale competente, definisce un piano d’azione. Esso comprende un calendario per l’attuazione delle misure di eradicazione o di contenimento stabilite dall’ufficio federale competente nonché le competenze per la loro attuazione.
+
+###### Art. 15 Delimitazione di focolai d’infestazione e delle rispettive zone cuscinetto[^26]
 
 <sup>1</sup> Il servizio cantonale competente, d’intesa con l’ufficio federale competente, delimita senza indugio l’area in cui vanno eseguite le misure di eradicazione di cui all’articolo 13. Tale area comprende il focolaio d’infestazione e una zona cuscinetto.
 
@@ -263,9 +275,9 @@ Il servizio cantonale competente, d’intesa con l’ufficio federale competente
 
 ## Sezione 5: Misure di contenimento
 
-###### Art. 16[^20] Delimitazione di zone infestate e delle rispettive zone cuscinetto
+###### Art. 16[^27] Delimitazione di zone infestate e delle rispettive zone cuscinetto
 
-<sup>1</sup> L’ufficio federale competente, d’intesa con i servizi competenti dei Cantoni interessati, delimita le zone infestate e le rispettive zone cuscinetto.
+<sup>1</sup> L’ufficio federale competente, d’intesa con i servizi competenti dei Cantoni interessati, delimita l’area in cui, dopo aver sentito tali servizi, può ordinare l’attuazione di misure di contenimento. L’area comprende la zona infestata e una zona cuscinetto.[^28]
 
 <sup>2</sup> L’estensione della zona cuscinetto è stabilita sulla base del rischio di diffusione dell’organismo tramite vie di diffusione naturali o a causa delle attività umane.
 
@@ -354,7 +366,7 @@ Se è constatata la presenza di un organismo da quarantena potenziale, l’uffic
 - e. misure di prevenzione secondo gli articoli 9 e 10;
 - f. misure d’informazione secondo l’articolo 11;
 - g. misure di eradicazione secondo l’articolo 13;
-- h.[^21] delimitazione di focolai d’infestazione e di zone infestate nonché delle rispettive zone cuscinetto secondo gli articoli 15 e 16;
+- h.[^29] delimitazione di focolai d’infestazione e di zone infestate nonché delle rispettive zone cuscinetto secondo gli articoli 15 e 16;
 - i. sorveglianza, rilevamenti e piani d’emergenza secondo gli articoli 18–20.
 
 ## Sezione 9: Zone protette
@@ -400,7 +412,7 @@ Dopo aver sentito il Cantone interessato, revocano una zona protetta se:
 
 Nelle zone protette gli obblighi di cui agli articoli 8–11 si applicano anche per quanto concerne gli organismi in questione.
 
-# Capitolo 5:[^22] Misure contro organismi regolamentati non da quarantena
+# Capitolo 5:[^30] Misure contro organismi regolamentati non da quarantena
 
 ###### Art. 29 Utilizzo commerciale di vegetali destinati alla piantagione
 
@@ -427,7 +439,7 @@ I vegetali specifici destinati alla piantagione infestati da un organismo regola
 
 Se vi è un pericolo considerevole che la foresta non possa più svolgere le sue funzioni secondo l’articolo 1 capoverso 1 lettera c della legge forestale del 4 ottobre 1991 a causa di un organismo regolamentato non da quarantena che il DEFR e il DATEC hanno stabilito secondo l’articolo 29 capoverso 2 relativamente al materiale di moltiplicazione forestale, per lottare contro tale organismo regolamentato non da quarantena il servizio cantonale competente può prendere o ordinare in particolare le seguenti misure:
 
-- a.[^23] eliminazione e distruzione adeguata delle merci infestate;
+- a.[^31] eliminazione e distruzione adeguata delle merci infestate;
 - b. interventi che contribuiscono a conservare o a ripristinare la continuità e la qualità del popolamento;
 - c. misure di sensibilizzazione.
 - [tab] <sup>2</sup>Le misure non possono pregiudicare l’importazione e la messa in commercio di merci.
@@ -476,7 +488,7 @@ Se le merci sono state suddivise in partite, immagazzinate o dotate di un nuovo 
 
 Il certificato fitosanitario non è necessario per:
 
-- a.[^24] l’importazione di merci per le quali è prescritto un marchio secondo l’articolo 35 o un’attestazione secondo l’articolo 75*a*;
+- a.[^32] l’importazione di merci per le quali è prescritto un marchio secondo l’articolo 35 o un’attestazione secondo l’articolo 75*a*;
 - b. il transito di merci.
 
 <sup>5</sup>
@@ -486,7 +498,7 @@ Il DEFR e il DATEC possono stabilire che il certificato fitosanitario non è nec
 - a. importate nel bagaglio personale dei viaggiatori; e
 - b. non utilizzate per scopi professionali o commerciali.
 
-###### Art. 34[^25] Misure equivalenti
+###### Art. 34[^33] Misure equivalenti
 
 Se le misure di uno Stato terzo comportano lo stesso livello di protezione fitosanitaria dell’adempimento delle condizioni stabilite nell’articolo 33 capoverso 2 e se lo Stato terzo, nell’ambito della sua attività di controllo, garantisce che le misure equivalenti sono prese, l’ufficio federale competente può riconoscere in un’ordinanza l’equivalenza delle misure dello Stato terzo.
 
@@ -496,7 +508,7 @@ Se le misure di uno Stato terzo comportano lo stesso livello di protezione fitos
 
 A prescindere dal fatto che sia effettivamente impiegato per il trasporto di oggetti, il materiale da imballaggio in legno proveniente da Stati terzi può essere importato soltanto se:
 
-- a. è stato sottoposto almeno a uno dei trattamenti indicati nell’allegato 1 della norma internazionale del 29 giugno 2018[^26] per le misure fitosanitarie numero 15 (ISPM15) dell’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura (FAO) e adempie le esigenze ivi stabilite; e
+- a. è stato sottoposto almeno a uno dei trattamenti indicati nell’allegato 1 della norma internazionale del 29 giugno 2018[^34] per le misure fitosanitarie numero 15 (ISPM15) dell’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura (FAO) e adempie le esigenze ivi stabilite; e
 - b. su di esso è apposto il marchio di cui all’allegato 2 dell’ISPM15.
 
 <sup>2</sup> Il capoverso 1 non si applica al materiale da imballaggio in legno per cui vigono le eccezioni previste dall’ISPM15.
@@ -527,12 +539,12 @@ Le misure di prevenzione di cui al capoverso 1 possono prevedere in particolare:
 
 <sup>1</sup>
 
-Se può essere esclusa la diffusione di organismi da quarantena, il SFF può, su richiesta, autorizzare l’importazione di merci secondo gli articoli 30 e 31 e di merci che non adempiono le condizioni di cui all’articolo 33, per i seguenti scopi:[^27]
+Se può essere esclusa la diffusione di organismi da quarantena, il SFF può, su richiesta, autorizzare l’importazione di merci secondo gli articoli 30 e 31 e di merci che non adempiono le condizioni di cui all’articolo 33, per i seguenti scopi:[^35]
 
 - a. ricerca;
 - b. diagnosi;
 - c. scelta varietale e programmi di selezione;
-- d.[^28] conservazione di risorse fitogenetiche direttamente minacciate;
+- d.[^36] conservazione di risorse fitogenetiche direttamente minacciate;
 - e. formazione.
 
 <sup>2</sup>
@@ -545,7 +557,7 @@ L’autorizzazione disciplina in particolare:
 - d. la stazione di quarantena o la struttura di confinamento (art. 53) in cui le merci vanno conservate;
 - e. le competenze scientifiche e tecniche di cui deve disporre il personale addetto;
 - f. l’obbligo di allegare l’autorizzazione alle merci in caso di importazione e spostamento;
-- g.[^29] le condizioni per ridurre al minimo il rischio di insediamento e diffusione di organismi da quarantena.
+- g.[^37] le condizioni per ridurre al minimo il rischio di insediamento e diffusione di organismi da quarantena.
 
 ###### Art. 38 Informazione dei viaggiatori e dei clienti dei servizi postali e del commercio via Internet
 
@@ -564,11 +576,11 @@ Il SFF mette a disposizione di aeroporti internazionali, imprese di trasporto ch
 
 ## Sezione 2: Importazione di merci dall’UE
 
-###### Art. 38a[^30] Merci per la cui importazione si applicano condizioni specifiche delle merci
+###### Art. 38a[^38] Merci per la cui importazione si applicano condizioni specifiche delle merci
 
 Il DEFR e il DATEC stabiliscono quali merci possono essere importate dall’UE soltanto se adempiono condizioni specifiche delle merci e quali sono queste condizioni.
 
-###### Art. 39 Merci per la cui importazione è necessario un passaporto fitosanitario[^31]
+###### Art. 39 Merci per la cui importazione è necessario un passaporto fitosanitario[^39]
 
 <sup>1</sup> I vegetali destinati alla piantagione provenienti dall’UE, eccetto le sementi, possono essere importati soltanto con un passaporto fitosanitario.
 
@@ -586,11 +598,11 @@ Non è necessario un passaporto fitosanitario per l’importazione di merci dall
 Il DEFR e il DATEC possono esentare dall’obbligo del passaporto fitosanitario l’importazione di merci che per esperienza presentano un rischio fitosanitario basso se tali merci:
 
 - a. vengono spedite da privati dall’UE per posta o con un servizio di corriere; e
-- b. in Svizzera non sono utilizzate per scopi professionali o commerciali.[^32]
+- b. in Svizzera non sono utilizzate per scopi professionali o commerciali.[^40]
 
-###### Art. 39a[^33] Autorizzazione eccezionale
+###### Art. 39a[^41] Autorizzazione eccezionale
 
-<sup>1</sup> Se può essere esclusa la diffusione di organismi da quarantena, il SFF può, su richiesta, autorizzare l’importazione di merci che non adempiono le condizioni secondo l’articolo 38*a* per gli scopi di cui all’articolo 37 capoverso 1.
+<sup>1</sup> Il SFF può, su richiesta, autorizzare l’importazione di merci che non adempiono le condizioni secondo l’articolo 38*a*per gli scopi di cui all’articolo 37 capoverso 1, se può essere esclusa la diffusione di organismi da quarantena. Se vi sono serie difficoltà nell’approvvigionamento della merce può autorizzare l’importazione anche per scopi diversi.[^42]
 
 <sup>2</sup>
 
@@ -611,20 +623,20 @@ L’autorizzazione disciplina in particolare:
 Il DEFR e il DATEC stabiliscono, per ogni zona protetta:
 
 - a. le merci che non possono essere spostate nella zona protetta e che non possono essere messe in commercio nella zona protetta;
-- a<sup>bis</sup>.[^34] le merci che possono essere spostate nella zona protetta o messe in commercio nella zona protetta soltanto se adempiono condizioni specifiche delle merci e le condizioni da adempiere;
+- a<sup>bis</sup>.[^43] le merci che possono essere spostate nella zona protetta o messe in commercio nella zona protetta soltanto se adempiono condizioni specifiche delle merci e le condizioni da adempiere;
 - b. le merci che possono essere spostate nella zona protetta o messe in commercio nella zona protetta soltanto se scortate da un passaporto fitosanitario per le zone protette e le condizioni che devono adempiere affinché per tali merci possa essere rilasciato un simile passaporto fitosanitario.
 
 <sup>2</sup> Possono prevedere che una merce non debba essere scortata da un passaporto fitosanitario per le zone protette se essa è ceduta a consumatori finali non professionisti nella zona protetta.
 
 ###### Art. 41 Divieto di spostare merci da un’area delimitata di una zona protetta
 
-<sup>1</sup> Le merci secondo l’articolo 40 capoverso 1 originarie di un’area delimitata ai sensi dell’articolo 25 che si trova all’interno di una zona protetta non possono essere spostate al di fuori dell’area delimitata.[^35]
+<sup>1</sup> Le merci secondo l’articolo 40 capoverso 1 originarie di un’area delimitata ai sensi dell’articolo 25 che si trova all’interno di una zona protetta non possono essere spostate al di fuori dell’area delimitata.[^44]
 
 <sup>2</sup> È escluso dal divieto di cui al capoverso 1 lo spostamento di una merce dalla zona protetta se la merce è scortata da un passaporto fitosanitario ai sensi dell’articolo 75 capoverso 2 lettera a e se è imballata e trasportata in modo da escludere qualsiasi rischio di diffusione dell’organismo in questione durante il trasporto attraverso la zona protetta.
 
 ###### Art. 42 Autorizzazione eccezionale
 
-<sup>1</sup> Se può essere esclusa la diffusione di organismi da quarantena, il SFF può, su richiesta, autorizzare lo spostamento di una merce ai sensi dell’articolo 40 capoverso 1 lettera a in una zona protetta per gli scopi di cui all’articolo 37 capoverso 1.[^36]
+<sup>1</sup> Il SFF può, su richiesta, autorizzare lo spostamento di merci ai sensi dell’articolo 40 capoverso 1 lettera a in una zona protetta per gli scopi di cui all’articolo 37 capoverso 1, se può essere esclusa la diffusione di organismi da quarantena. Se vi sono serie difficoltà nell’approvvigionamento della merce può autorizzare lo spostamento anche per scopi diversi da quelli di cui all’articolo 37 capoverso 1.[^45]
 
 <sup>2</sup>
 
@@ -636,9 +648,9 @@ L’autorizzazione disciplina in particolare:
 - d. la stazione di quarantena o la struttura di confinamento (art. 53) in cui le merci vanno conservate;
 - e. le competenze scientifiche e tecniche di cui deve disporre il personale addetto;
 - f. l’obbligo di allegare l’autorizzazione alla merce in caso di importazione e spostamento;
-- g.[^37] le condizioni per ridurre al minimo il rischio di insediamento e diffusione di organismi da quarantena.
+- g.[^46] le condizioni per ridurre al minimo il rischio di insediamento e diffusione di organismi da quarantena.
 
-###### Art. 42a[^38] Informazione dei viaggiatori e dei clienti dei servizi postali e del commercio via Internet
+###### Art. 42a[^47] Informazione dei viaggiatori e dei clienti dei servizi postali e del commercio via Internet
 
 <sup>1</sup> Il SFF mette a disposizione di aeroporti internazionali, imprese di trasporto che operano a livello internazionale, servizi postali e imprese che offrono le loro merci tramite mezzi di comunicazione a distanza, materiale che contiene informazioni sulle merci che non possono o che possono soltanto a determinate condizioni essere spostate in una zona protetta o messe in commercio in una zona protetta.
 
@@ -650,7 +662,7 @@ L’autorizzazione disciplina in particolare:
 
 <sup>1</sup> Le merci che devono essere scortate da un certificato fitosanitario sono sottoposte a un controllo fitosanitario da parte del SFF prima dell’importazione.
 
-<sup>2</sup> A tal fine le persone soggette all’obbligo di dichiarazione secondo l’articolo 26 della legge del 18 marzo 2005[^39] sulle dogane prima di dichiarare le merci per l’imposizione doganale le notificano al SFF.
+<sup>2</sup> A tal fine le persone soggette all’obbligo di dichiarazione secondo l’articolo 26 della legge del 18 marzo 2005[^48] sulle dogane prima di dichiarare le merci per l’imposizione doganale le notificano al SFF.
 
 <sup>3</sup> Le merci possono essere dichiarate per l’imposizione doganale e importate soltanto dopo che il SFF ha dato il via libera all’importazione.
 
@@ -658,7 +670,7 @@ L’autorizzazione disciplina in particolare:
 
 ###### Art. 44 Notifica delle merci al SFF
 
-La notifica al SFF avviene in forma elettronica compilando la parte I del documento sanitario comune di entrata (DSCE) ai sensi dell’articolo 56 del regolamento (UE) 2017/625[^40].
+La notifica al SFF avviene in forma elettronica compilando la parte I del documento sanitario comune di entrata (DSCE) ai sensi dell’articolo 56 del regolamento (UE) 2017/625[^49].
 
 ###### Art. 45 Dichiarazione delle merci per l’imposizione doganale
 
@@ -673,13 +685,13 @@ Nella dichiarazione doganale vanno indicati il numero del DSCE rilasciato e l’
 Per prova dell’avvenuto controllo s’intende:
 
 - a. un documento fitosanitario di circolazione, debitamente compilato, dell’organizzazione della protezione dei vegetali del Paese in cui la merce giunge nell’UE;
-- b. un DSCE in virtù dell’allegato II parte 2 sezione C del regolamento (UE) 2019/1715[^41] (DSCE‑PP).[^42]
+- b. un DSCE in virtù dell’allegato II parte 2 sezione C del regolamento (UE) 2019/1715[^50] (DSCE‑PP).[^51]
 
 ###### Art. 47 Notifica delle merci provenienti da Stati terzi importate per via aerea
 
 <sup>1</sup> Le merci provenienti da Stati terzi importate in Svizzera per via aerea sono notificate al SFF ai punti di entrata dell’aeroporto di Zurigo o dell’aeroporto di Ginevra. L’UFAG stabilisce gli orari nei quali le merci vengono controllate.
 
-<sup>2</sup> D’intesa con l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^43], il SFF può eseguire i controlli in un altro luogo idoneo.
+<sup>2</sup> D’intesa con l’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^52], il SFF può eseguire i controlli in un altro luogo idoneo.
 
 ###### Art. 48 Controllo fitosanitario e via libera per le merci provenienti dall’UE
 
@@ -710,7 +722,7 @@ Se le condizioni per l’importazione sono adempiute, il SFF lo attesta:
 
 <sup>6</sup> Il DEFR e il DATEC stabiliscono le modalità della notifica e del controllo.
 
-<sup>7</sup> L’ufficio federale competente può prevedere per determinati invii di tralasciare completamente o in parte i controlli, se in base all’esperienza acquisita con importazioni precedenti di merci della stessa origine, si può presumere che non siano infestati da organismi nocivi particolarmente pericolosi. A tal fine possono essere considerate anche le esperienze acquisite dall’UE nelle importazioni da Stati terzi.[^44]
+<sup>7</sup> L’ufficio federale competente può prevedere per determinati invii di tralasciare completamente o in parte i controlli, se in base all’esperienza acquisita con importazioni precedenti di merci della stessa origine, si può presumere che non siano infestati da organismi nocivi particolarmente pericolosi. A tal fine possono essere considerate anche le esperienze acquisite dall’UE nelle importazioni da Stati terzi.[^53]
 
 ###### Art. 50 Prelievo e analisi di campioni
 
@@ -838,7 +850,7 @@ In tal modo il SFF può in particolare certificare:
 
 ## Sezione 7: Messa in commercio di merci
 
-###### Art. 59a[^45] Merci per la cui messa in commercio si applicano condizioni specifiche delle merci
+###### Art. 59a[^54] Merci per la cui messa in commercio si applicano condizioni specifiche delle merci
 
 Il DEFR e il DATEC stabiliscono le merci che possono essere messe in commercio soltanto se adempiono condizioni specifiche delle merci e le condizioni adempiere*.*
 
@@ -853,15 +865,27 @@ Il DEFR e il DATEC stabiliscono le merci che possono essere messe in commercio s
 Il passaporto fitosanitario non è necessario:
 
 - a. per la messa in commercio di materiale da imballaggio in legno per il quale è prescritto un marchio secondo l’articolo 35 capoverso 1 lettera b;
-- b.[^46] per la messa in commercio di merci destinate direttamente a consumatori finali che utilizzano le merci per scopi non professionali o commerciali; un passaporto fitosanitario è invece necessario se le merci sono state ordinate tramite mezzi di comunicazione a distanza presso un’azienda che utilizza merci a scopo commerciale e inviate tramite posta o un servizio di corriere incaricato.[^47]
+- b.[^55] per la messa in commercio di merci destinate direttamente a consumatori finali che utilizzano le merci per scopi non professionali o commerciali; un passaporto fitosanitario è invece necessario se le merci sono state ordinate tramite mezzi di comunicazione a distanza presso un’azienda che utilizza merci a scopo commerciale e inviate tramite posta o un servizio di corriere incaricato.[^56]
 
-###### Art. 61[^48] Passaporto fitosanitario per merci provenienti da Stati terzi
+###### Art. 61[^57] Passaporto fitosanitario per merci provenienti da Stati terzi
 
-Il SFF rilascia il passaporto fitosanitario per la messa in commercio di merci con obbligo di passaporto fitosanitario importate da uno Stato terzo o che essendo in transito vanno controllate secondo l’articolo 55 se ha constatato che le condizioni per il passaporto fitosanitario sono adempiute.
+<sup>1</sup>
 
-###### Art. 62[^49] Autorizzazione eccezionale
+Il SFF rilascia i seguenti passaporti fitosanitari sulla base del certificato fitosanitario rilasciato dallo Stato terzo se ha constatato che le condizioni per il passaporto fitosanitario sono adempiute:
 
-<sup>1</sup> Se può essere esclusa la diffusione di organismi da quarantena il SFF può, su richiesta, autorizzare la messa in commercio di merci che non adempiono le condizioni secondo l’articolo 59*a* per gli scopi secondo l’articolo 37 capoverso 1.
+- a. passaporto fitosanitario per la messa in commercio di merci con obbligo di passaporto fitosanitario importate da uno Stato terzo;
+- b. passaporto fitosanitario per il transito di merci con obbligo di passaporto fitosanitario secondo l’articolo 55.
+
+<sup>2</sup>
+
+Se l’importatore è un’azienda omologata per il rilascio di passaporti fitosanitari (art. 76), esso può rilasciare il passaporto fitosanitario. Fino al rilascio del passaporto fitosanitario, alla merce in questione occorre allegare:
+
+- a. una copia del certificato fitosanitario rilasciato dallo Stato terzo certificata conforme dal SFF; oppure
+- b. un documento elaborato dal SFF con le necessarie informazioni provenienti dal sistema d’informazione secondo l’articolo 103 del regolamento (UE) 2016/2031[^58], nella misura in cui il certificato fitosanitario rilasciato dallo Stato terzo o una copia digitale di tale certificato sia accessibile in questo sistema.
+
+###### Art. 62[^59] Autorizzazione eccezionale
+
+<sup>1</sup> Il SFF può, su richiesta, autorizzare la messa in commercio di merci che non adempiono le condizioni secondo l’articolo 59*a*per gli scopi di cui all’articolo 37 capoverso 1, se può essere esclusa la diffusione di organismi da quarantena. Se vi sono serie difficoltà nell’approvvigionamento della merce può autorizzare la messa in commercio anche per scopi diversi.[^60]
 
 <sup>2</sup>
 
@@ -881,7 +905,7 @@ Le persone che acquistano merci con obbligo del passaporto fitosanitario per l�
 
 ###### Art. 64
 
-<sup>1</sup> Devono notificarsi presso il SFF le aziende che importano, mettono in commercio o esportano merci per le quali è necessario un certificato fitosanitario o un passaporto fitosanitario.[^50]
+<sup>1</sup> Devono notificarsi presso il SFF le aziende che importano, mettono in commercio o esportano merci per le quali è necessario un certificato fitosanitario o un passaporto fitosanitario.[^61]
 
 <sup>2</sup> Devono notificarsi anche le imprese di trasporto che operano a livello internazionale, i servizi postali e le imprese che offrono le loro merci tramite mezzi di comunicazione a distanza.
 
@@ -890,7 +914,7 @@ Le persone che acquistano merci con obbligo del passaporto fitosanitario per l�
 Sono esentate dall’obbligo di notifica le aziende:
 
 - a. che cedono esclusivamente merci, ad eccezione di quelle che rientrano nell’ambito di applicazione dell’articolo 33, in piccole quantità direttamente e non tramite mezzi di comunicazione a distanza a consumatori finali che non utilizzano le merci per scopi professionali o commerciali; oppure
-- b. con obbligo di omologazione.[^51]
+- b. con obbligo di omologazione.[^62]
 
 <sup>4</sup>
 
@@ -993,12 +1017,12 @@ Deve contenere:
 
 <sup>3</sup>
 
-Per i vegetali destinati alla piantagione messi in commercio come materiale certificato in virtù dell’articolo 10 dell’ordinanza del 7 dicembre 1998[^52] sul materiale di moltiplicazione, il passaporto fitosanitario deve contenere:
+Per i vegetali destinati alla piantagione messi in commercio come materiale certificato in virtù dell’articolo 10 dell’ordinanza del 7 dicembre 1998[^63] sul materiale di moltiplicazione, il passaporto fitosanitario deve contenere:
 
 - a. gli elementi di cui all’allegato 7 numero 3 se si tratta di un passaporto fitosanitario per l’importazione di merci dall’UE o per la messa in commercio di merci; o
 - b. gli elementi di cui all’allegato 7 numero 4 se si tratta di un passaporto fitosanitario per lo spostamento di merci in zone protette o per la messa in commercio di merci in zone protette.
 
-<sup>3bis</sup> L’ufficio federale competente può stabilire che il passaporto fitosanitario deve contenere altri elementi per le merci che non devono lasciare un focolaio d’infestazione o una zona cuscinetto secondo l’articolo 15 oppure una zona infestata o una zona cuscinetto secondo l’articolo 16.[^53]
+<sup>3bis</sup> L’ufficio federale competente può stabilire che il passaporto fitosanitario deve contenere altri elementi per le merci che non devono lasciare un focolaio d’infestazione o una zona cuscinetto secondo l’articolo 15 oppure una zona infestata o una zona cuscinetto secondo l’articolo 16.[^64]
 
 <sup>4</sup>
 
@@ -1013,12 +1037,12 @@ Il passaporto fitosanitario deve essere redatto in modo che:
 
 Il codice di tracciabilità di cui all’allegato 7 numero 1.1.5 non è richiesto per i vegetali destinati alla piantagione se:
 
-- a.[^54] sono preparati per consumatori finali che non utilizzano le merci per scopi professionali o commerciali e sono pronti per la vendita; e
+- a.[^65] sono preparati per consumatori finali che non utilizzano le merci per scopi professionali o commerciali e sono pronti per la vendita; e
 - b. non presentano rischi di diffusione di organismi da quarantena o di organismi da quarantena potenziali.
 
 <sup>7</sup> Il DEFR e il DATEC stabiliscono per quali tipi e specie di vegetali non si applica l’eccezione di cui al capoverso 6.
 
-## Sezione 6:[^55] Altri attestati ufficiali per l’attuazione di misure
+## Sezione 6:[^66] Altri attestati ufficiali per l’attuazione di misure
 
 ###### Art. 75a
 
@@ -1030,7 +1054,7 @@ Il codice di tracciabilità di cui all’allegato 7 numero 1.1.5 non è richiest
 
 <sup>4</sup> Possono altresì disciplinare l’omologazione di aziende per il rilascio di attestati.
 
-# Capitolo 8: Aziende che rilasciano passaporti fitosanitari[^56]
+# Capitolo 8: Aziende che rilasciano passaporti fitosanitari[^67]
 
 ## Sezione 1: Omologazione delle aziende
 
@@ -1046,16 +1070,16 @@ Le aziende che mettono in commercio merci, che in virtù dell’articolo 60 poss
 
 <sup>3</sup>
 
-Il SFF concede un’omologazione per il rilascio di passaporti fitosanitari per le famiglie, i generi o le specie vegetali e per le categorie di oggetti menzionati nella domanda se l’azienda dimostra che:[^57]
+Il SFF concede un’omologazione per il rilascio di passaporti fitosanitari per le famiglie, i generi o le specie vegetali e per le categorie di oggetti menzionati nella domanda se l’azienda dimostra che:[^68]
 
 - a. è in grado di effettuare le analisi di cui all’articolo 84 concernenti gli organismi nocivi particolarmente pericolosi che potrebbero infestare le sue merci;
 - b. dispone delle conoscenze necessarie per identificare i segni della presenza di organismi nocivi particolarmente pericolosi e i relativi sintomi;
 - c. conosce le misure da prendere per impedire la comparsa e la diffusione di organismi nocivi particolarmente pericolosi; e
 - d. dispone di sistemi e procedure che le consentono di assicurare la tracciabilità delle merci.
 
-<sup>4</sup> Il SFF mette a disposizione delle aziende con obbligo di omologazione materiale informativo che consente loro di acquisire le conoscenze di cui al capoverso 3 lettere b e c necessarie per l’omologazione.[^58]
+<sup>4</sup> Il SFF mette a disposizione delle aziende con obbligo di omologazione materiale informativo che consente loro di acquisire le conoscenze di cui al capoverso 3 lettere b e c necessarie per l’omologazione.[^69]
 
-<sup>5</sup> Il DEFR e il DATEC stabiliscono come si devono dimostrare le conoscenze di cui al capoverso 3 lettere b e c. Possono prevedere in particolare che la prova debba essere fornita tramite la partecipazione a un corso o il superamento di un esame.[^59]
+<sup>5</sup> Il DEFR e il DATEC stabiliscono come si devono dimostrare le conoscenze di cui al capoverso 3 lettere b e c. Possono prevedere in particolare che la prova debba essere fornita tramite la partecipazione a un corso o il superamento di un esame.[^70]
 
 ###### Art. 78 Controllo dell’omologazione
 
@@ -1104,7 +1128,7 @@ Il SFF riconosce un piano di gestione dei rischi se quest’ultimo prevede misur
 
 <sup>2</sup> Devono tenere un registro sul rilevamento e sulla sorveglianza dei punti di cui al capoverso 1 e conservarlo per almeno tre anni.
 
-<sup>2bis</sup> Dispongono di un piano d’emergenza. Questo stabilisce le misure immediate da attuare in caso di sospetto o di constatazione della presenza di organismi nocivi particolarmente pericolosi, onde evitarne l’insediamento o la diffusione. Il piano va elaborato conformemente alle indicazioni del SFF.[^60]
+<sup>2bis</sup> Dispongono di un piano d’emergenza. Questo stabilisce le misure immediate da attuare in caso di sospetto o di constatazione della presenza di organismi nocivi particolarmente pericolosi, onde evitarne l’insediamento o la diffusione. Il piano va elaborato conformemente alle indicazioni del SFF.[^71]
 
 <sup>3</sup>
 
@@ -1114,11 +1138,11 @@ Hanno inoltre i seguenti obblighi:
 - b. notificare al SFF entro 30 giorni ogni modifica delle informazioni fornite all’atto dell’omologazione, in particolare se intendono importare, produrre o mettere in commercio nuove categorie di merci;
 - c. controllare regolarmente lo stato di salute delle loro merci;
 - d. verificare che le merci da loro acquistate siano scortate da un passaporto fitosanitario conforme alle prescrizioni;
-- e.[^61] dimostrare regolarmente al SFF di disporre delle conoscenze fitosanitarie di cui all’articolo 77 capoverso 3 lettere b e c.
+- e.[^72] dimostrare regolarmente al SFF di disporre delle conoscenze fitosanitarie di cui all’articolo 77 capoverso 3 lettere b e c.
 
-<sup>4</sup> Devono notificare annualmente al SFF le particelle e le unità di produzione nonché le merci ivi prodotte secondo l’articolo 60 entro il termine stabilito dal SFF. Una notifica è necessaria anche se nell’anno in questione un’azienda non produce o mette in commercio siffatte merci o per nessun tipo di merci rilascia un passaporto fitosanitario.[^62]
+<sup>4</sup> Devono notificare annualmente al SFF le particelle e le unità di produzione nonché le merci ivi prodotte secondo l’articolo 60 entro il termine stabilito dal SFF. Una notifica è necessaria anche se nell’anno in questione un’azienda non produce o mette in commercio siffatte merci o per nessun tipo di merci rilascia un passaporto fitosanitario.[^73]
 
-<sup>5</sup> Il DEFR e il DATEC stabiliscono con che frequenza e in quale forma deve essere fornita la prova di cui al capoverso 3 lettera e. Possono prevedere in particolare che la prova debba essere fornita tramite la partecipazione a un corso o il superamento di un esame.[^63]
+<sup>5</sup> Il DEFR e il DATEC stabiliscono con che frequenza e in quale forma deve essere fornita la prova di cui al capoverso 3 lettera e. Possono prevedere in particolare che la prova debba essere fornita tramite la partecipazione a un corso o il superamento di un esame.[^74]
 
 ###### Art. 81 Obblighi di tenere un registro
 
@@ -1126,11 +1150,11 @@ Hanno inoltre i seguenti obblighi:
 
 <sup>2</sup>
 
-Nell’ottica della tracciabilità delle merci devono registrare le seguenti informazioni concernenti i lotti ricevuti o messi in commercio:[^64]
+Nell’ottica della tracciabilità delle merci devono registrare le seguenti informazioni concernenti i lotti ricevuti o messi in commercio:[^75]
 
 - a. indicazioni concernenti l’azienda che ha fornito il lotto, qualora non abbia prodotto essa stessa tutte le merci del lotto in questione;
 - b. indicazioni concernenti l’azienda cui il lotto in questione è stato fornito; e
-- c.[^65] gli elementi di cui all’allegato 7 sui passaporti fitosanitari da essi sostituiti e rilasciati.
+- c.[^76] gli elementi di cui all’allegato 7 sui passaporti fitosanitari da essi sostituiti e rilasciati.
 
 <sup>3</sup> Le registrazioni devono essere conservate per almeno tre anni e, su richiesta, messe a disposizione del SFF.
 
@@ -1152,11 +1176,11 @@ I passaporti fitosanitari possono essere rilasciati soltanto per le merci che:
 
 - a. sono indenni da organismi da quarantena o da organismi da quarantena potenziali;
 - b. adempiono le disposizioni di cui all’articolo 29;
-- c.[^66] adempiono le condizioni specifiche delle merci secondo l’articolo 59*a*, se si tratta di merci prodotte in Svizzera o nell’UE;
+- c.[^77] adempiono le condizioni specifiche delle merci secondo l’articolo 59*a*, se si tratta di merci prodotte in Svizzera o nell’UE;
 - d. adempiono le condizioni disposte in virtù dell’articolo 33 capoverso 2, se sono state importate da uno Stato terzo; e
-- e.[^67] sono state assoggettate, se necessario, alle misure disposte in virtù degli articoli 13 capoverso 1, 16 capoverso 3, 22, 23 e 36 capoverso 1.
+- e.[^78] sono state assoggettate, se necessario, alle misure disposte in virtù degli articoli 13 capoverso 1, 16 capoverso 3, 22, 23 e 36 capoverso 1.
 
-<sup>2</sup> ...[^68]
+<sup>2</sup> ...[^79]
 
 <sup>3</sup>
 
@@ -1186,7 +1210,7 @@ Le aziende omologate appongono i passaporti fitosanitari da esse rilasciati in m
 
 ###### Art. 86 Apposizione del passaporto fitosanitario con etichetta ufficiale per la certificazione
 
-Nel caso dei vegetali destinati alla piantagione messi in commercio come materiale certificato conformemente all’articolo 10 dell’ordinanza del 7 dicembre 1998[^69] sul materiale di moltiplicazione, le aziende omologate allegano il passaporto fitosanitario, ben riconoscibile, all’etichetta ufficiale per la certificazione conformemente all’articolo 17 dell’ordinanza sul materiale di moltiplicazione.
+Nel caso dei vegetali destinati alla piantagione messi in commercio come materiale certificato conformemente all’articolo 10 dell’ordinanza del 7 dicembre 1998[^80] sul materiale di moltiplicazione, le aziende omologate allegano il passaporto fitosanitario, ben riconoscibile, all’etichetta ufficiale per la certificazione conformemente all’articolo 17 dell’ordinanza sul materiale di moltiplicazione.
 
 ###### Art. 87 Rilascio di passaporti fitosanitari in caso di divisione di lotti
 
@@ -1299,15 +1323,15 @@ Le aziende omologate per il trattamento devono inoltre:
 
 ###### Art. 96 Indennità per danni causati da misure della Confederazione
 
-<sup>1</sup> La Confederazione versa, su richiesta, un’indennità di equità per danni causati all’agricoltura o all’ortoflorovivaismo esercitato a titolo professionale da misure prese dal SFF in virtù degli articoli 10, 13, 16, 22, 23, 25 e 29 capoverso 5. Il DEFR stabilisce i criteri per il calcolo dell’indennità.[^70]
+<sup>1</sup> La Confederazione versa, su richiesta, un’indennità di equità per danni causati all’agricoltura o all’ortoflorovivaismo esercitato a titolo professionale da misure prese dal SFF in virtù degli articoli 10, 13, 16, 22, 23, 25 e 29 capoverso 5. Il DEFR stabilisce i criteri per il calcolo dell’indennità.[^81]
 
-<sup>2</sup> Non vengono versate indennità se il richiedente non si è attenuto alle disposizioni della presente ordinanza; sono fatte salve le prescrizioni della legge federale del 14 marzo 1958[^71] sulla responsabilità.
+<sup>2</sup> Non vengono versate indennità se il richiedente non si è attenuto alle disposizioni della presente ordinanza; sono fatte salve le prescrizioni della legge federale del 14 marzo 1958[^82] sulla responsabilità.
 
 <sup>3</sup> Le domande d’indennità, debitamente motivate, sono presentate all’UFAG immediatamente dopo la constatazione del danno, ma al più tardi un anno dopo l’esecuzione della misura che lo ha causato.
 
 ###### Art. 97 Indennità ai Cantoni
 
-<sup>1</sup> La Confederazione, su richiesta, rimborsa ai Cantoni il 50 per cento delle spese riconosciute occasionate loro dalle misure di cui agli articoli 10, 11, 13–19, 22 lettera c, 23, 25 e 29*b*.[^72]
+<sup>1</sup> La Confederazione, su richiesta, rimborsa ai Cantoni il 50 per cento delle spese riconosciute occasionate loro dalle misure di cui agli articoli 10, 11, 13–19, 22 lettera c, 23, 25 e 29*b*.[^83]
 
 <sup>2</sup>
 
@@ -1325,7 +1349,7 @@ Rimborsa il 75 per cento delle spese riconosciute se:
 
 ###### Art. 98
 
-La promozione di misure di protezione della foresta è retta dagli articoli 40–40*b* dell’ordinanza del 30 novembre 1992[^73] sulle foreste.
+La promozione di misure di protezione della foresta è retta dagli articoli 40–40*b* dell’ordinanza del 30 novembre 1992[^84] sulle foreste.
 
 # Capitolo 11: Competenza ed esecuzione
 
@@ -1412,7 +1436,12 @@ Gli uffici federali competenti possono delegare all’Ufficio federale della dog
 
 - a. l’Ufficio federale della dogana e della sicurezza dei confini, di comune accordo: i controlli all’importazione di cui agli articoli 49 e 50;
 - b. ai servizi cantonali competenti: il rilascio dei certificati fitosanitari di cui agli articoli 57–59;
-- c. alle organizzazioni di controllo indipendenti conformemente all’articolo 180 della legge del 29 aprile 1998 sull’agricoltura o agli articoli 32 e 50*a* della legge forestale del 4 ottobre 1991: i controlli delle aziende secondo gli articoli 78 e 91 nonché controlli specifici all’importazione.
+- c.[^85]
+  alle organizzazioni di controllo indipendenti conformemente all’articolo 180 della legge del 29 aprile 1998 sull’agricoltura o agli articoli 32 e 50*a* della legge forestale del 4 ottobre 1991 i seguenti controlli:
+  - 1. i controlli in relazione al passaporto fitosanitario, in particolare i controlli per le autorizzazioni eccezionali secondo gli articoli 42 e 62,
+  - 2. i controlli all’importazione di cui alla sezione 4 del capitolo 6 (art. 43−54),
+  - 3. i controlli nel quadro della procedura di omologazione secondo l’articolo 77, e
+  - 4. i controlli delle aziende secondo gli articoli 78 e 91.
 
 <sup>2</sup> Le organizzazioni di controllo possono riscuotere tasse per coprire le spese della loro attività di controllo.
 
@@ -1420,7 +1449,7 @@ Gli uffici federali competenti possono delegare all’Ufficio federale della dog
 
 # Capitolo 12: Procedura di opposizione
 
-###### Art. 107[^74]
+###### Art. 107[^86]
 
 Contro le decisioni emanate in base agli articoli 10 capoverso 4, 13 capoverso 4, 51, 55 capoversi 4 e 5 o 56 capoverso 2 può essere fatta opposizione entro il termine di dieci giorni presso l’ufficio federale competente. Ciò vale anche per le decisioni emanate in base alle disposizioni stabilite dall’ufficio federale competente secondo l’articolo 23 lettera e o g.
 
@@ -1428,7 +1457,7 @@ Contro le decisioni emanate in base agli articoli 10 capoverso 4, 13 capoverso 4
 
 ###### Art. 108 Abrogazione di un altro atto normativo
 
-L’ordinanza del 27 ottobre 2010[^75] sulla protezione dei vegetali è abrogata.
+L’ordinanza del 27 ottobre 2010[^87] sulla protezione dei vegetali è abrogata.
 
 ###### Art. 109 Modifica di altri atti normativi
 
@@ -1442,7 +1471,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato 8.
 
 <sup>3</sup> Le merci messe in commercio con un passaporto fitosanitario prima del 1° gennaio 2020 possono continuare a essere commercializzate scortate da tale passaporto fino al 31 dicembre 2022.
 
-<sup>4</sup> Per *Ambrosia artemisiifolia* L. le disposizioni concernenti le piante infestanti particolarmente pericolose secondo il diritto anteriore si applicano fino al 31 dicembre 2027.[^76]
+<sup>4</sup> Per *Ambrosia artemisiifolia* L. le disposizioni concernenti le piante infestanti particolarmente pericolose secondo il diritto anteriore si applicano fino al 31 dicembre 2027.[^88]
 
 ###### Art. 111 Entrata in vigore
 
@@ -1837,7 +1866,7 @@ Allegato 7
 - 1.1.1 la dicitura «Passaporto fitosanitario» nell’angolo superiore destro, in una delle lingue ufficiali della Svizzera o dell’UE e in inglese, se differente, separate da una barra obliqua;
 - 1.1.2 lo stemma della Svizzera o la bandiera dell’UE nell’angolo superiore sinistro, a colori o in bianco e nero;
 - 1.1.3 la lettera «A», seguita dal nome botanico della specie o del taxon in questione (in caso di vegetali e prodotti vegetali) oppure, se del caso, il nome dell’oggetto in questione e, facoltativamente, il nome della varietà;
-- 1.1.4 la lettera «B», seguita da «CH», o dal codice di due lettere[^77] dello Stato membro dell’UE, da un trattino e dal numero di omologazione dell’azienda che rilascia – o per cui l’autorità competente rilascia – il passaporto fitosanitario;
+- 1.1.4 la lettera «B», seguita da «CH», o dal codice di due lettere[^89] dello Stato membro dell’UE, da un trattino e dal numero di omologazione dell’azienda che rilascia – o per cui l’autorità competente rilascia – il passaporto fitosanitario;
 - 1.1.5 la lettera «C», seguita dal codice di tracciabilità della merce in questione;
 - 1.1.6 la lettera «D», se del caso seguita da:
 - 1.1.6.1 il nome o il codice di due lettere dello Stato terzo di origine, oppure
@@ -1860,7 +1889,7 @@ Allegato 7
 
 ## 3. Passaporto fitosanitario combinato con un’etichetta di certificazione
 
-- 3.1 Il passaporto fitosanitario per l’importazione dall’UE e per la messa in commercio combinato, in un’etichetta unica, con l’etichetta ufficiale per la certificazione secondo l’articolo 17 dell’ordinanza del 7 dicembre 1998[^78] sul materiale di moltiplicazione, deve essere posizionato nell’etichetta unica immediatamente sopra l’etichetta ufficiale per la certificazione, avere la sua stessa larghezza e contenere i seguenti elementi:
+- 3.1 Il passaporto fitosanitario per l’importazione dall’UE e per la messa in commercio combinato, in un’etichetta unica, con l’etichetta ufficiale per la certificazione secondo l’articolo 17 dell’ordinanza del 7 dicembre 1998[^90] sul materiale di moltiplicazione, deve essere posizionato nell’etichetta unica immediatamente sopra l’etichetta ufficiale per la certificazione, avere la sua stessa larghezza e contenere i seguenti elementi:
 - 3.1.1 la dicitura «Passaporto fitosanitario» nell’angolo superiore destro dell’etichetta unica, in una delle lingue ufficiali della Svizzera o dell’UE e in inglese, se differente, separate da una barra obliqua;
 - 3.1.2 lo stemma della Svizzera o la bandiera dell’UE nell’angolo superiore sinistro dell’etichetta unica, a colori o in bianco e nero.
 - 3.2 Il numero 1.2 si applica per analogia.
@@ -1881,7 +1910,7 @@ Allegato 8
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^79]
+…[^91]
 
 [^1]: RS 910.1
 [^2]: RS 921.0
@@ -1890,75 +1919,87 @@ Le ordinanze qui appresso sono modificate come segue:
 [^5]: RS 946.51
 [^6]: RS 0.916.20
 [^7]: RS 0.916.026.81
-[^8]: Introdotta dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^9]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^10]: RS 631.0
-[^11]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^12]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^13]: Introdotto dal n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^14]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 756).
-[^15]: RS 814.912
-[^16]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 756).
-[^17]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 756).
-[^18]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 701).
-[^19]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^20]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^21]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^22]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^23]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^24]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^25]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^26]: L’ISPM15 «Réglementation des matériaux d’emballage en bois utilisés dans le commerce international» può essere consultata gratuitamente sul sito Internet: www.ippc.int > Core Activities > Standards & Implementation > Standard Setting > Adopted Standards (ISPMs).
-[^27]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^28]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^29]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^30]: Introdotto dal n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^31]: Introdotta dal n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^32]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^33]: Introdotto dal n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^34]: Introdotta dal n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^35]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^36]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^37]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^38]: Introdotto dal n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^39]: RS 631.0
-[^40]: Regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, del 15 marzo 2017, relativo ai controlli ufficiali e alle altre attività ufficiali effettuati per garantire l’applicazione della legislazione sugli alimenti e sui mangimi, delle norme sulla salute e sul benessere degli animali, sulla sanità delle piante nonché sui prodotti fitosanitari, GU L 95 del 7.4.2017, pag. 1.
-[^41]: Regolamento di esecuzione (UE) 2019/1715 della Commissione del 30 settembre 2019 che stabilisce norme per il funzionamento del sistema per il trattamento delle informazioni per i controlli ufficiali e dei suoi elementi di sistema (il regolamento IMSOC), GU L 261 del 14.10.2019, pag. 37, modificato da ultimo dal regolamento di esecuzione (UE) 2021/547 GU L 109 del 30.3.2021, pag. 60.
-[^42]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 701).
-[^43]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^44]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^45]: Introdotto dal n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^46]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 756).
-[^47]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^48]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^49]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^50]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^51]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^52]: RS 916.151
-[^53]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 756).
-[^54]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^55]: Introdotta dal n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^56]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^57]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^58]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^59]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^60]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^61]: Introdotta dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^62]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 756).
-[^63]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^64]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^65]: Nuovo testo giusta il n. I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
-[^66]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^67]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^68]: Abrogato dal n. I dell’O del 19 giu. 2020, con effetto dal 1° ago. 2020 (RU 2020 3063).
-[^69]: RS 916.151
-[^70]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^71]: RS 170.32
-[^72]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
-[^73]: RS 921.01
-[^74]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 756).
-[^75]: [RU 2010 6167; 2011 3331 all. 3 n. 17; 2012 6385; 2014 4009; 2015 4567; 2016 2445 all. 3 n. 13, 3215 all. n. II 4; 2017 6141; 2018 2041]
-[^76]: Nuovo testo giusta il n. I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 701).
-[^77]: ISO 3166-1:2006, «Codici per la rappresentazione dei nomi dei Paesi e delle loro suddivisioni» – Parte 1: Codici dei Paesi. Organizzazione internazionale per la normazione ISO, Ginevra.
-[^78]: RS 916.151
-[^79]: Le mod. possono essere consultate alla RU 2018 4209.
+[^8]: Introdotta dalla cifra I dell’O del 3 nov. 2021 (RU 2021 687). Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 721).
+[^9]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 721).
+[^10]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^11]: RS 631.0
+[^12]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^13]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^14]: Introdotto dalla cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^15]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 756).
+[^16]: RS 814.912
+[^17]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 756).
+[^18]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 756).
+[^19]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 721).
+[^20]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 721).
+[^21]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 721).
+[^22]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 721).
+[^23]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 721).
+[^24]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 721).
+[^25]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 721).
+[^26]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^27]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^28]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 721).
+[^29]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^30]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^31]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^32]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^33]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^34]: L’ISPM15 «Réglementation des matériaux d’emballage en bois utilisés dans le commerce international» può essere consultata gratuitamente sul sito Internet: www.ippc.int > Core Activities > Standards & Implementation > Standard Setting > Adopted Standards (ISPMs).
+[^35]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^36]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^37]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^38]: Introdotto dalla cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^39]: Introdotta dalla cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^40]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^41]: Introdotto dalla cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^42]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 721).
+[^43]: Introdotta dalla cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^44]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^45]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 721).
+[^46]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^47]: Introdotto dalla cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^48]: RS 631.0
+[^49]: Regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio, del 15 marzo 2017, relativo ai controlli ufficiali e alle altre attività ufficiali effettuati per garantire l’applicazione della legislazione sugli alimenti e sui mangimi, delle norme sulla salute e sul benessere degli animali, sulla sanità delle piante nonché sui prodotti fitosanitari, GU L 95 del 7.4.2017, pag. 1.
+[^50]: Regolamento di esecuzione (UE) 2019/1715 della Commissione del 30 settembre 2019 che stabilisce norme per il funzionamento del sistema per il trattamento delle informazioni per i controlli ufficiali e dei suoi elementi di sistema (il regolamento IMSOC), GU L 261 del 14.10.2019, pag. 37, modificato da ultimo dal regolamento di esecuzione (UE) 2021/547 GU L 109 del 30.3.2021, pag. 60.
+[^51]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 701).
+[^52]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^53]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^54]: Introdotto dalla cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^55]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 756).
+[^56]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^57]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 721).
+[^58]: Regolamento (UE) 2016/2031 del Parlamento europeo e del Consiglio, del 26 ottobre 2016, relativo alle misure di protezione contro gli organismi nocivi per le piante, che modifica i regolamenti (UE) n. 228/2013, (UE) n. 652/2014 e (UE) n. 1143/2014 del Parlamento europeo e del Consiglio e abroga le direttive 69/464/CEE, 74/647/CEE, 93/85/CEE, 98/57/CE, 2000/29/CE, 2006/91/CE e 2007/33/CE del Consiglio, versione della GU L 317 del 23.11.2016, pag. 4, modificato da ultimo dal regolamento (UE) 2024/3115, GU L, 2024/3115, 16.12.2024.
+[^59]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^60]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 721).
+[^61]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^62]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^63]: RS 916.151
+[^64]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 756).
+[^65]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^66]: Introdotta dalla cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^67]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^68]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^69]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^70]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^71]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^72]: Introdotta dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^73]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 756).
+[^74]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^75]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^76]: Nuovo testo giusta la cifra I dell’O del 19 giu. 2020, in vigore dal 1° ago. 2020 (RU 2020 3063).
+[^77]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^78]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^79]: Abrogato dalla cifra I dell’O del 19 giu. 2020, con effetto dal 1° ago. 2020 (RU 2020 3063).
+[^80]: RS 916.151
+[^81]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^82]: RS 170.32
+[^83]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 687).
+[^84]: RS 921.01
+[^85]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 721).
+[^86]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 756).
+[^87]: [RU 2010 6167; 2011 3331 all. 3 n. 17; 2012 6385; 2014 4009; 2015 4567; 2016 2445 all. 3 n. 13, 3215 all. cifra II n. 4; 2017 6141; 2018 2041]
+[^88]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 701).
+[^89]: ISO 3166-1:2006, «Codici per la rappresentazione dei nomi dei Paesi e delle loro suddivisioni» – Parte 1: Codici dei Paesi. Organizzazione internazionale per la normazione ISO, Ginevra.
+[^90]: RS 916.151
+[^91]: Le mod. possono essere consultate alla RU 2018 4209.
