@@ -1,606 +1,331 @@
 ---
 jurisdiction: "BE"
 number: "521.14"
-title: "Verordnung über die Einsatzkostenversicherung der Gemeinden bei Katastrophen und in Notlagen"
+title: "Verordnung über die Einsatzkostenversicherung der Einwohnergemeinden bei Katastrophen und in Notlagen"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/256276/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/259423/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20771"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur l'assurance des communes municipales pour les frais d'intervention en cas de catastrophe ou en situation d'urgence (Ordonnance sur l'assurance des frais d'intervention, OAFInt)
 
-521.14
-
-Ordonnance
-concernant l'assurance des communes pour les frais d'intervention en
-cas de catastrophe ou en situation d'urgence * (Ordonnance sur les frais
-d'intervention, OFInt)
-du 17.03.1999 (état au 01.01.2010)
+du 26.11.2025 (état au 01.01.2026)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 73 et 78 de la loi cantonale sur la protection de la population et
-sur la protection civile (LCPPCi)1),
-sur proposition de la Direction de la police et des affaires militaires, *
+
+vu les articles 76, 77 et 78 de la loi cantonale du 11 septembre 2024 sur la protection de la population (LCPP)[^1],
+
+sur proposition de la Direction de la sécurité,
+
 arrête:
 
-1 Dispositions générales
-Art. 1 But
-1
-La présente ordonnance règle les principes, l'organisation et les compétences
-relatif à l'assurance pour les frais d'intervention des communes en cas de catastrophe ou en situation d'urgence. *
-2
-
-Elle fixe le système de financement.
-
-2 Principes
-Art. 2 Objectifs
-1
-Les objectifs de l'assurance pour les frais d'intervention réglée ci-après répondent aux exigences suivantes:
-a
-b
-c
-d
-e
-
-1)
-
-la solidarité,
-une charge financière aussi modeste que possible pour les communes,
-une aide rapide et sans bureaucratie aux communes,
-des tâches administratives à des conditions avantageuses,
-une gestion externe à l'administration cantonale.
-
-Abrogée par L cantonale du 19. 3. 2014 sur la protection de la population et sur la protection ci vile (LCPPCi); RSB 521.1
-* Tableaux des modifications à la fin du document
-99-29
-
-521.14
-
-2
-
-Art. 3 Sinistres assurés
-1
-La couverture d’assurance est limitée aux sinistres résultant d’événements inattendus, notamment les événements d’origine naturelle ou technique, qui
-conduisent à une catastrophe ou à une situation d’urgence pour la commune
-touchée. *
-2
-
-Les sinistres qui ne se produisent pas de manière inattendue, tels que les sécheresses de longue durée, les périodes de froid extraordinaires, les épidémies, les contaminations radioactives et les flux migratoires, ne sont pas couverts par l'assurance.
-Art. 4 Prestations assurées
-1
-Les frais d'intervention des communes confrontées à des catastrophes ou des
-situations d'urgence sont assurés lorsqu'ils concernent *
-a
-b
-c
-d*
-
-la lutte contre les dommages,
-les mesures d'urgence pour la prévention d'autres dommages,
-la garantie provisoire des infrastructures essentielles à la survie,
-les travaux de déblaiement, pour autant qu’ils doivent être accomplis sans
-délai pour permettre l’exécution des tâches selon les lettres a à c.
-2
-Seuls sont assurés les frais nets demeurant à la charge des communes.
-3
-
-Il existe un droit aux prestations d'assurance.
-
-4
-
-Les frais de remise en état et de prévention, ainsi que les éventuels dégâts
-aux cultures, ne sont pas couverts par l'assurance.
-Art. 5 Principes du financement
-1
-L'assurance est financée par les contributions forfaitaires fixes versées par
-toutes les communes bernoises. Les contributions forfaitaires ne sont perçues
-que si les sinistres ou les dépenses à la charge de la fondation exigent un dépassement du capital minimum.
-Art. 6 * Péremption
-1
-Passé le délai de deux ans après l'événement dommageable, la commune
-sera déchue de son droit aux prestations d'assurance.
-
-3 Forme juridique
-Art. 7 Fondation
-1
-L'assurance pour les frais d'intervention des communes revêt la forme juridique d'une fondation indépendante de droit privé.
-
-3
-
-521.14
-
-Art. 8 Organes
-1
-La fondation se compose des organes suivants:
-a
-b
-c
-d
-
-le conseil de fondation, composé en majeure partie de représentants ou
-de représentantes des communes,
-le comité du conseil de fondation,
-le secrétariat,
-l'organe de contrôle indépendant.
-
-4 Compétences
-Art. 9 Conseil-exécutif
-1
-Le Conseil-exécutif crée la fondation par l'approbation de l'acte de fondation.
-Il nomme le conseil de fondation et son président ou sa présidente pour une
-période administrative de quatre ans, ainsi que la commission de recours.
-Art. 10 Conseil de fondation
-1
-Le conseil de fondation est composé de sept membres, en majorité de représentants ou de représentantes des communes.
-2
+# 1 Dispositions générales
 
-Le conseil de fondation nomme
+###### Art. 1 But
 
-a
-b
+<sup>1</sup> La présente ordonnance règle les principes, l'organisation et les compétences de la fondation «Assurance des frais d'intervention des communes dans les situations extraordinaires» (ci-après: la fondation).
 
-le comité, composé de trois personnes,
-l'organe de contrôle.
-3
-Il édicte le règlement de la fondation, contrôle la gestion du secrétariat et peut
-émettre des directives dans son domaine de compétence. En outre, il se
-constitue lui-même. *
-4
+<sup>2</sup> Elle fixe le système de financement.
 
-Il peut conclure des contrats de réassurance.
+###### Art. 2 Objectifs
 
-Art. 11 Comité
-1
-Le comité prépare les dossiers à l'intention du conseil de fondation sur la
-base des propositions du secrétariat.
-2
+<sup>1</sup> Les objectifs de la fondation sont les suivants:
 
-Il informe le conseil de fondation de manière continue.
+- a le principe de solidarité,
+- b une charge financière aussi modeste que possible pour les communes municipales,
+- c une aide rapide et sans bureaucratie en faveur des communes municipales,
+- d une administration financièrement avantageuse,
+- e une gestion externe à l'administration cantonale.
 
-Art. 12 Secrétariat
-1
-L'Assurance immobilière du canton de Berne (AIB) traite les affaires de la fondation moyennant une indemnité équitable.
-2
+###### Art. 3 Principes de financement
 
-Elle prépare les décisions d'indemnisation.
+<sup>1</sup> L'assurance est financée par des contributions forfaitaires fixes versées par toutes les communes municipales bernoises.
 
-521.14
+<sup>2</sup> Au-delà d'un capital minimum, les contributions forfaitaires ne sont perçues que si les événements dommageables ou les dépenses à charge de la fondation l'exigent.
 
-4
+# 2 Couverture d'assurance
 
-Art. 13 Organe de contrôle
-1
-Une entreprise externe indépendante et compétente doit être désignée pour
-la révision des comptes annuels.
+###### Art. 4 Sinistres assurés
 
-5 Financement
-Art. 14 Contribution
-1
-Chaque commune verse des contributions à l’assurance pour les frais d’intervention, sous forme de montants forfaitaires fixes selon tableau en annexe. *
-2
+<sup>1</sup> La couverture d'assurance est limitée aux événements inattendus, en particulier les événements d'origine naturelle ou humaine, qui conduisent à une catastrophe ou à une situation d'urgence pour la commune municipale touchée.
 
-Les contributions forfaitaires sont de 375 francs au moins et de 50'000 francs
-au plus. *
-3
+<sup>2</sup> Ne sont pas couverts par l'assurance
 
-Sous réserve de l'article 5, chaque commune s'acquitte de ses contributions
-forfaitaires annuelles, dès l'an 2000. Cette obligation est toutefois limitée au
-versement d'une contribution forfaitaire double par année civile. *
-4
+- a les événements qui ne se produisent pas de manière inattendue, tels que
+  - 1. les sécheresses de longue durée,
+  - 2. les périodes de froid et de chaleur extraordinaires,
+- b les épidémies et les pandémies,
+- c les contaminations radioactives,
+- d les flux migratoires.
 
-Les prestations d'assurance et les frais sont débités du montant global de ces
-contributions forfaitaires. *
-5
+###### Art. 5 Prestations assurées
 
-…*
+<sup>1</sup> Les dépenses des communes municipales confrontées à des événements visés à l'article 4, alinéa 1 sont assurées lorsqu'elles concernent
 
-6
+- a la lutte contre les dommages,
+- b les mesures d'urgence pour la prévention d'autres dommages imminents,
+- c la sauvegarde à brève échéance des infrastructures vitales,
+- d les travaux de déblaiement, pour autant qu'ils doivent être accomplis sans délai pour permettre l'exécution des tâches selon les lettres a à c.
 
-L'AIB fait au besoin une avance sur les prestations d'assurance dues. Elle
-perçoit un intérêt dont le taux est égal à celui de la Banque cantonale bernoise
-(BCBE) pour les prêts aux communes.
-Art. 15 * Limitation des prestations
-1
-L’assurance verse, au maximum, six millions de francs par année civile.
-2
+<sup>2</sup> En outre, les dépenses des communes municipales confrontées à des événements visés à l'article 4, alinéa 1 sont assurées lorsqu'elles concernent
 
-Les prestations d’assurance doivent être réduites en proportion pour chaque
-commune touchée lorsque les limites prévues par l’alinéa 1 sont dépassées.
-3
+- a les frais d'intervention des sapeurs-pompiers compétents pour la commune municipale, après un délai de 24 heures suivant l'événement,
+- b l'utilisation d'appareils et de matériel qui ne font pas partie de l'équipement dont les sapeurs-pompiers ou l'organisation de protection civile compétents pour la commune municipale ont besoin pour maîtriser les événements mineurs.
 
-Le conseil de fondation peut verser des acomptes.
+<sup>3</sup> Ne sont pas couverts par l'assurance les dépenses pour
 
-Art. 16 * Franchise
-1
-La commune touchée prend à sa charge une franchise équivalant, par sinistre, à sept fois sa contribution forfaitaire simple, mais d’au moins 5000
-francs.
+- a la remise en état,
+- b la prévention,
+- c les dégâts aux cultures.
 
-6 Protection juridique
-Art. 17 Recours
-1
-La commune concernée peut recourir contre les décisions du conseil de fondation dans un délai de 30 jours.
+<sup>4</sup> Seules sont assurées les dépenses demeurant à la charge des communes municipales, après déduction des contributions de tiers (frais nets).
 
-5
+###### Art. 6 Cas particuliers et droit aux prestations d'assurance
 
-521.14
+<sup>1</sup> Le conseil de fondation est habilité à s'écarter des présentes dispositions dans des cas particuliers motivés, selon des dispositions de détail qu'il fixe dans un règlement.
 
-2
+<sup>2</sup> Il existe un droit aux prestations d'assurance.
 
-L'instance de recours est constituée par une commission de recours composée de trois membres et nommée par le Conseil-exécutif.
-3
+# 3 Forme juridique et organes
 
-La commission de recours statue en dernière instance cantonale. *
+###### Art. 7 Forme juridique
 
-4
+<sup>1</sup> L'assurance des frais d'intervention des communes dans les situations extraordinaires revêt la forme juridique d'une fondation autonome de droit privé.
 
-La loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)2)est applicable par analogie à la procédure. *
+###### Art. 8 Organes
 
-7 Dispositions transitoires et dispositions finales
-Art. 18 Perception anticipée
-1
-Les contributions forfaitaires peuvent être perçues dès 1999, pour autant
-qu'un sinistre l'exige.
-Art. 19 Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er avril 1999.
-2
+<sup>1</sup> La fondation se compose des organes suivants:
 
-Elle doit faire l'objet d'une publication officielle, en application des articles 7 et
-8 de la loi du 18 janvier 1993 sur les publications officielles3) (publication extraordinaire).
+- a le conseil de fondation,
+- b le comité du conseil de fondation,
+- c le secrétariat,
+- d l'organe de contrôle indépendant.
 
-A1 Annexe 1: Financement (art. 14)
-Art. A1-1 *
-1
-Chaque commune verse des contributions à l'assurance pour les frais d'intervention, sous forme de montants forfaitaires fixes, selon le tableau ci-dessous:
-Habitants
+<sup>2</sup> Les membres des organes de la fondation ont droit à une indemnisation appropriée pour leurs activités.
 
-Contribution forfaitaire simple CHF
+###### Art. 9 Composition du conseil de fondation
 
-<100
+<sup>1</sup> Le conseil de fondation compte sept membres et se compose comme suit:
 
-375
+- a une présidente ou un président,
+- b cinq représentantes ou représentants des communes municipales,
+- c une représentante ou un représentant de l'Office de la sécurité civile, du sport et des affaires militaires (OSSM).
 
-101 – 250
+<sup>2</sup> La durée du mandat des membres du conseil de fondation est de quatre ans et peut être renouvelée.
 
-750
+<sup>3</sup> Une personne qui avait été élue en raison de son appartenance à une organisation donnée mais qui n'en fait plus partie quitte le conseil de fondation ou le comité avant la fin de son mandat pour la fin de l'année civile.
 
-251 – 300
+<sup>4</sup> Le conseil de fondation se constitue lui-même.
 
-900
+# 4 Compétences
 
-301 – 400
+###### Art. 10 Conseil-exécutif
 
-1200
+<sup>1</sup> Le Conseil-exécutif nomme, sur proposition de la Direction de la sécurité et après consultation de l'Association des communes bernoises, pour une durée de mandat de quatre ans
 
-401 – 500
+- a la présidente ou le président du conseil de fondation,
+- b les six autres membres du conseil de fondation,
+- c les trois membres de la commission de recours.
 
-1500
+<sup>2</sup> Le mandat peut être reconduit.
 
-501 – 750
+###### Art. 11 Conseil de fondation
 
-1800
+<sup>1</sup> Le conseil de fondation est l'organe suprême de la fondation et représente les intérêts de celle-ci à l'externe.
 
-751 – 1000
+<sup>2</sup> Le Conseil de fondation
 
-2250
+- a édicte le règlement de la fondation et le règlement relatif aux indemnités;
+- b fixe les contributions versées par les communes municipales à la fondation;
+- c statue sur le versement de prestations d'assurance aux communes municipales et rend les décisions requises à cet effet;
+- d surveille la direction du secrétariat et veille à ce que la fondation exécute ses tâches conformément aux dispositions légales, de manière économique et opportune;
+- e peut émettre d'autres directives et règlements dans son domaine de compétence;
+- f peut conclure des contrats de réassurance;
+- g nomme
+  - 1. une vice-présidente ou un vice-président,
+  - 2. le comité du conseil de fondation,
+  - 3. l'organe de contrôle;
+- h statue sur toutes les affaires qui ne sont pas confiées à un autre organe en vertu d'une disposition légale, de l'acte de fondation ou du règlement de fondation.
 
-2)
-3)
+###### Art. 12 Comité du conseil de fondation
 
-RSB 155.21
-RSB 103.1
+<sup>1</sup> Le comité compte trois membres et se compose
 
-521.14
+- a de la présidente ou du président du conseil de fondation,
+- b de la vice-présidente ou du vice-président du conseil de fondation,
+- c d'un autre membre du conseil de fondation.
 
-6
+<sup>2</sup> Le comité du conseil de fondation
 
-Habitants
+- a prépare, sur la base des propositions du secrétariat, les dossiers destinés au conseil de fondation et exécute les décisions de ce dernier;
+- b soumet au conseil de fondation des propositions concernant les contributions des communes municipales en faveur de la fondation et le versement de prestations d'assurance aux communes municipales;
+- c informe le conseil de fondation en continu;
+- d peut solliciter d'autres personnes à titre consultatif.
 
-Contribution forfaitaire simple CHF
+###### Art. 13 Secrétariat
 
-1001 – 1500
+<sup>1</sup> L'Assurance immobilière Berne (AIB) assure le secrétariat de la fondation moyennant une indemnité appropriée.
 
-3000
+<sup>2</sup> Le secrétariat
 
-1501 – 2000
+- a traite les dossiers en cours dans le respect des directives et des décisions du conseil de fondation et du comité;
+- b prépare les propositions du comité à l'attention du conseil de fondation.
 
-4500
+###### Art. 14 Organe de contrôle
 
-2001 – 2500
+<sup>1</sup> Le conseil de fondation nomme une entreprise indépendante et qualifiée comme organe de contrôle pour une durée de mandat de quatre ans.
 
-6000
+<sup>2</sup> L'organe de contrôle
 
-2501 – 3000
+- a vérifie la facturation et la comptabilité quant à leur exactitude, leur adéquation avec les justificatifs et leur légalité;
+- b fournit annuellement un compte rendu sur le résultat au conseil de fondation et propose l'approbation ou le rejet des comptes annuels à l'autorité de surveillance.
 
-7500
+# 5 Financement
 
-3001 – 3500
+###### Art. 15 Contribution
 
-9000
+<sup>1</sup> Chaque commune municipale
 
-3501 – 4000
+- a verse des contributions à l'assurance pour les frais d'intervention, sous forme de montants forfaitaires fixes selon l'annexe 1;
+- b verse ses contributions forfaitaires annuellement, sous réserve de l'article 3.
 
-10'500
+<sup>2</sup> L'obligation de versement d'une commune est limitée au double d'une contribution forfaitaire par année civile.
 
-4001 – 5000
+<sup>3</sup> Les prestations d'assurance et les frais sont imputés au montant global de ces contributions forfaitaires.
 
-12'000
+<sup>4</sup> L'AIB
 
-5001 – 6000
+- a avance si nécessaire les prestations d'assurance dues;
+- b perçoit ce faisant un intérêt dont le taux est égal à celui pratiqué par la Banque cantonale bernoise pour les prêts aux communes.
 
-15'000
+###### Art. 16 Limitation des prestations
 
-6001 – 7500
+<sup>1</sup> L'assurance verse, au maximum, six millions de francs par année civile.
 
-18'000
+<sup>2</sup> Les prestations d'assurance doivent être réduites proportionnellement pour chaque commune municipale touchée lorsque la limite prévue à l'alinéa 1 est dépassée.
 
-7501 – 8000
+<sup>3</sup> Le conseil de fondation peut autoriser le versement d'acomptes.
 
-22'500
+###### Art. 17 Franchise
 
-8001 – 10'000
+<sup>1</sup> Chaque commune municipale touchée prend à sa charge une franchise équivalant, par événement, à cinq fois sa contribution forfaitaire simple, mais au moins 5000 francs.
 
-24'000
+<sup>2</sup> La franchise n'est facturée qu'une fois par année civile.
 
-10'001 – 15'000
+# 6 Procédure de demande
 
-30'000
+###### Art. 18 Annonce et dépôt de la demande
 
-15'001 – 20'000
+<sup>1</sup> Immédiatement après un événement, les communes municipales annoncent au secrétariat les demandes qu'elles vont vraisemblablement déposer, en précisant les montants estimés.
 
-33'000
+<sup>2</sup> Les demandes définitives sont remises au secrétariat par écrit en règle générale dans les six mois suivant l'événement.
 
-20'001 – 50'000
+<sup>3</sup> Les demandes comprennent
 
-36'000
+- a une brève description de l'événement,
+- b une énumération des dépenses considérées, sous déduction des contributions de tiers promises ou déjà versées,
+- c tous les justificatifs,
+- d les données d'une interlocutrice ou d'un interlocuteur,
+- e la relation bancaire de la commune municipale,
+- f la signature de la représentation compétente de la commune municipale.
 
-50'001 – 100'000
+<sup>4</sup> Seules les dépenses assorties d'un justificatif peuvent faire l'objet d'une demande.
 
-37'000
+###### Art. 19 Examen des demandes
 
->100'000
+<sup>1</sup> Le secrétariat examine et évalue les demandes reçues sur mandat du comité du conseil de fondation.
 
-50'000
+<sup>2</sup> Si nécessaire, il consulte les responsables de la commune municipale, voire des tiers.
 
-Berne, 17 mars 1999
+###### Art. 20 Décision
 
-Au nom du Conseil-exécutif,
-le président: Annoni
-le chancelier: Nuspliger
+<sup>1</sup> Le conseil de fondation communique sa décision à la commune municipale requérante au plus tard douze mois après le dépôt de la demande définitive.
 
-7
+<sup>2</sup> Au besoin, le secrétariat explique aussi sa décision oralement à la commune municipale requérante.
 
-521.14
+###### Art. 21 Versement
+
+<sup>1</sup> Après l'échéance du délai de recours, le secrétariat verse les prestations d'assurance auxquelles la commune municipale requérante a droit.
+
+###### Art. 22 Péremption
+
+<sup>1</sup> Les prétentions d'assurance des communes municipales qui n'ont pas fait valoir leur droit dans un délai d'un an suivant l'événement dommageable sont périmées.
+
+# 7 Voies de droit
+
+###### Art. 23
+
+<sup>1</sup> La commune municipale concernée peut recourir contre les décisions du conseil de fondation dans un délai de 30 jours.
+
+<sup>2</sup> Le Conseil-exécutif nomme, pour une durée de mandat de quatre ans, une commission de recours comme instance de recours, qui
+
+- a se compose de trois membres;
+- b statue en qualité de dernière instance cantonale.
+
+<sup>3</sup> La loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)[^2] s'applique par analogie à la procédure.
+
+# 8 Dispositions transitoires et dispositions finales
+
+###### Art. 24 Droit transitoire
+
+<sup>1</sup> L'ancien droit s'applique aux demandes pendantes au moment de l'entrée en vigueur de la présente ordonnance et aux demandes portant sur des événements survenus avant l'entrée en vigueur de celle-ci.
+
+###### Art. 25 Abrogation d'un acte législatif
+
+<sup>1</sup> L'ordonnance du 17 mars 1999 concernant l'assurance des communes pour les frais d'intervention en cas de catastrophe ou en situation d'urgence (ordonnance sur les frais d'intervention, OFlnt)[^3] est abrogée.
+
+###### Art. 26 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2026.
+
+# A1 Annexe 1 à l'article 15, alinéa 1
+
+###### Art. A1-1
+
+<sup>1</sup> Chaque commune municipale verse des contributions à l'assurance pour les frais d'intervention, sous forme de montants forfaitaires fixes, selon le tableau ci-dessous:
+
+| Nombre d'habitantes et habitants |  | Contribution forfaitaire simple en CHF |  |
+|---|---|---|---|
+| <101 |  | 375 |  |
+| 101 – 250 |  | 750 |  |
+| 251 – 300 |  | 900 |  |
+| 301 – 400 |  | 1200 |  |
+| 401 – 500 |  | 1500 |  |
+| 501 – 750 |  | 1800 |  |
+| 751 – 1000 |  | 2250 |  |
+| 1001 – 1500 |  | 3000 |  |
+| 1501 – 2000 |  | 4500 |  |
+| 2001 – 2500 |  | 6000 |  |
+| 2501 – 3000 |  | 7500 |  |
+| 3001 – 3500 |  | 9000 |  |
+| 3501 – 4000 |  | 10 500 |  |
+| 4001 – 5000 |  | 12 000 |  |
+| 5001 – 6000 |  | 15 000 |  |
+| 6001 – 7500 |  | 18 000 |  |
+| 7501 – 8000 |  | 22 500 |  |
+| 8001 – 10'000 |  | 24 000 |  |
+| 10'001 – 15'000 |  | 30 000 |  |
+| 15'001 – 20'000 |  | 33 000 |  |
+| 20'001 – 50'000 |  | 36 000 |  |
+| 50'001 – 100'000 |  | 37 000 |  |
+| >100'000 |  | 50 000 |  |
+
+Berne, le 26 novembre 2025 Au nom du Conseil-exécutif, le président: Neuhaus le chancelier: Auer
 
 Tableau des modifications par date de décision
-Décision
-17.03.1999
-27.10.2004
-27.10.2004
-27.10.2004
-27.10.2004
-27.10.2004
-27.10.2004
-27.10.2004
-27.10.2004
-27.10.2004
-27.10.2004
-18.10.2006
 
-Entrée en vigueur
-01.04.1999
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2007
-
-18.10.2006
-18.10.2006
-18.10.2006
-18.10.2006
-29.10.2008
-29.10.2008
-14.10.2009
-
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2009
-01.01.2009
-01.01.2010
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Préambule
-Art. 1 al. 1
-Art. 3 al. 1
-Art. 4 al. 1
-Art. 4 al. 1, d
-Art. 6
-Art. 14 al. 1
-Art. 14 al. 3
-Art. 14 al. 4
-Art. 14 al. 5
-Titre de l'acte législatif
-Art. 14 al. 2
-Art. 15
-Art. 16
-Art. A1-1
-Art. 17 al. 3
-Art. 17 al. 4
-Art. 10 al. 3
-
-première version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-
-99-29
-04-91
-04-91
-04-91
-04-91
-04-91
-04-91
-04-91
-04-91
-04-91
-04-91
-06-108
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-06-108
-06-108
-06-108
-06-108
-08-122
-08-122
-09-119
-
-521.14
-
-8
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 26.11.2025 | 01.01.2026 | Texte législatif | première version | 25-106 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 26.11.2025 | 01.01.2026 | première version | 25-106 |
 
-Modification
-
-Référence ROB
-
-17.03.1999
-18.10.2006
-
-Entrée en vigueur
-01.04.1999
-01.01.2007
-
-Texte législatif
-Titre de l'acte législatif
-Préambule
-Art. 1 al. 1
-Art. 3 al. 1
-Art. 4 al. 1
-Art. 4 al. 1, d
-Art. 6
-Art. 10 al. 3
-Art. 14 al. 1
-Art. 14 al. 2
-Art. 14 al. 3
-Art. 14 al. 4
-Art. 14 al. 5
-Art. 15
-Art. 16
-Art. 17 al. 3
-Art. 17 al. 4
-Art. A1-1
-
-première version
-modifié
-
-99-29
-06-108
-
-27.10.2004
-27.10.2004
-27.10.2004
-27.10.2004
-27.10.2004
-27.10.2004
-14.10.2009
-27.10.2004
-18.10.2006
-27.10.2004
-27.10.2004
-27.10.2004
-18.10.2006
-18.10.2006
-29.10.2008
-29.10.2008
-18.10.2006
-
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2010
-01.01.2005
-01.01.2007
-01.01.2005
-01.01.2005
-01.01.2005
-01.01.2007
-01.01.2007
-01.01.2009
-01.01.2009
-01.01.2007
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-
-04-91
-04-91
-04-91
-04-91
-04-91
-04-91
-09-119
-04-91
-06-108
-04-91
-04-91
-04-91
-06-108
-06-108
-08-122
-08-122
-06-108
+[^1]: RSB 521.1
+[^2]: RSB 155.21
+[^3]: RSB 521.14
