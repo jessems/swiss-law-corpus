@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/741"
 title: "Ordonnance du 23 novembre 2016 relative à la loi sur l'encouragement et la coordination des hautes écoles (O-LEHE)"
 short: "O-LEHE"
 lang: "fr"
-version: "2025-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20250901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-741-20250901-fr-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-741-20260101-fr-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la loi sur l’encouragement <br>et la coordination de
 
 (O-LEHE)
 
-du 23 novembre 2016 (État le 1<sup>er</sup> septembre 2025)
+du 23 novembre 2016 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 

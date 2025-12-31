@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/741"
 title: "Ordinanza del 23 novembre 2016 concernente la legge sulla promozione e sul coordinamento del settore universitario svizzero (O-LPSU)"
 short: "O-LPSU"
 lang: "it"
-version: "2025-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20250901/it/xml/fedlex-data-admin-ch-eli-cc-2016-741-20250901-it-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/741/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2016-741-20260101-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la legge sulla promozione e sul coordinamento <br>del s
 
 (O-LPSU)
 
-del 23 novembre 2016 (Stato 1° settembre 2025)
+del 23 novembre 2016 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -782,8 +782,8 @@ I sussidi di coesione corrispondono alle seguenti percentuali dei fondi disponib
 [^7]: Per conoscere l’indice attuale dei prezzi (IVA inclusa) delle costruzioni consultare il sito dell’Ufficio federale di statistica www.bfs.admin.ch > Temi > Prezzi > Prezzi delle costruzioni > Indicatori.
 [^8]: Per conoscere il tasso di riferimento attuale consultare il sito www.bwo.admin.ch > Temi > Diritto di locazione > Tasso di riferimento.
 [^9]: RS 412.10
-[^10]: Abrogato dall’all. n. 3 dell’O del 21 dec. 2016, con effetto dal 1o gen. 2017 (RU 2016 5113).
-[^11]: Nuovo testo giusta la cifra I dell’O del 26 feb. 2018, in vigore dal 1° apr. 2020 (RU 2020 711).
+[^10]: Abrogato dall’all. n. 3 dell’O del 21 dic. 2016, con effetto dal 1o gen. 2017 (RU 2016 5113).
+[^11]: Nuovo testo giusta la cifra I dell’O del 26 feb. 2018, in vigore dal 1° apr. 2020 (RU 2020 711; 2025 345).
 [^12]: www.sefri.admin.ch > Temi > Scuole universitarie > Scuole universitarie professionali > Studi > Cicli di studio bachelor.
 [^13]: RU 2005 4645
 [^14]: RU 2005 4635
