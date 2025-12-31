@@ -4,8 +4,8 @@ sr: "412.101.221.44"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/781"
 title: "Verordnung des SBFI vom 1. Oktober 2010 über die berufliche Grundbildung Orthopädieschuhmacherin/Orthopädieschuhmacher mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/781/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2010-781-20240401-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/781/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2010-781-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<sup>[^1]</sup> <br>über die berufliche Grundbildung <br>Orthopädieschuhmacherin/Orthopädieschuhmacher <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 1. Oktober 2010 (Stand am 1. April 2024)
+vom 1. Oktober 2010 (Stand am 1. Januar 2026)
 
 | 36105 | Orthopädieschuhmacherin EFZ/ Orthopädieschuhmacher EFZ Bottière-orthopédiste CFC/ Bottier-orthopédiste CFC Calzolaia ortopedica AFC/ Calzolaio ortopedico AFC |
 |---|---|
@@ -137,20 +137,20 @@ Der Bildungsplan hat folgenden Inhalt:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^15] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^15] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^16].
 
-# 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb[^16]
+# 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb[^17]
 
-###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^17]
+###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^18]
 
-Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^18]
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^19]
 
 - a. Orthopädieschuhmacherin EFZ/Orthopädieschuhmacher EFZ mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 - b. gelernte Orthopädieschuhmacherin/gelernter Orthopädieschuhmacher mit mindestens 2 Jahren beruflicher Praxis im Lehrgebiet;
 - c. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Orthopädieschuhmacherin EFZ/des Orthopädieschuhmachers EFZ und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 - d. einschlägiger Abschluss der höheren Berufsbildung.
 
-###### Art. 13[^19] Höchstzahl der Lernenden
+###### Art. 13[^20] Höchstzahl der Lernenden
 
 <sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
 
@@ -162,31 +162,31 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentationen[^20]
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentationen[^21]
 
-###### Art. 14 Lerndokumentation[^21]
+###### Art. 14 Lerndokumentation[^22]
 
 <sup>1</sup> Die lernende Person führt eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten, die erworbenen Fähigkeiten und ihre Erfahrungen im Betrieb festhält.
 
 <sup>2</sup> Die Berufsbildnerin oder der Berufsbildner kontrolliert und unterzeichnet die Lerndokumentation einmal pro Semester. Sie oder er bespricht sie mindestens einmal pro Semester mit der lernenden Person.
 
-<sup>3</sup> …[^22]
+<sup>3</sup> …[^23]
 
-###### Art. 14a[^23] Bildungsbericht
+###### Art. 14a[^24] Bildungsbericht
 
 <sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
-<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen. Sie halten die getroffenen Entscheide und vereinbarten Massnahmen schriftlich fest.[^24]
+<sup>2</sup> Die Berufsbildnerin oder der Berufsbildner und die lernende Person vereinbaren wenn nötig Massnahmen zum Erreichen der Bildungsziele und setzen dafür Fristen. Sie halten die getroffenen Entscheide und vereinbarten Massnahmen schriftlich fest.[^25]
 
 <sup>3</sup> Die Berufsbildnerin oder der Berufsbildner überprüft die Wirkung der vereinbarten Massnahmen nach der gesetzten Frist und hält den Befund im nächsten Bildungsbericht fest.
 
 <sup>4</sup> Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
-###### Art. 15 Leistungsdokumentation in der Berufsfachschule[^25]
+###### Art. 15 Leistungsdokumentation in der Berufsfachschule[^26]
 
 Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
-###### Art. 16 Leistungsdokumentation in den überbetrieblichen Kursen[^26]
+###### Art. 16 Leistungsdokumentation in den überbetrieblichen Kursen[^27]
 
 <sup>1</sup> Die Anbieter der überbetrieblichen Kurse dokumentieren die Leistungen der Lernenden in der Form von Kompetenznachweisen nach den Ausführungen des Bildungsplans.
 
@@ -218,7 +218,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 20 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs-, situations- und umweltgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 60 Minuten.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^27] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^28] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^29].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -286,15 +286,15 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 - a. die Gesamtnote;
 - b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 22 Absatz 1, die Erfahrungsnote.
 
-# 10. Abschnitt: Qualitätsentwicklung und Organisation[^28]
+# 10. Abschnitt: Qualitätsentwicklung und Organisation[^30]
 
 ###### Art. 24
 
 <sup>1</sup>
 
-Die Schweizerische Kommission für Berufsentwicklung und Qualität für Schuhberufe setzt sich zusammen aus:[^29]
+Die Schweizerische Kommission für Berufsentwicklung und Qualität für Schuhberufe setzt sich zusammen aus:[^31]
 
-- a.[^30] 4–5 Vertreterinnen oder Vertretern des Verbands Fuss & Schuh;
+- a.[^32] 4–5 Vertreterinnen oder Vertretern des Verbands Fuss & Schuh;
 - b. 2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
 - c. je mindestens 1 Vertreterin oder 1 Vertreter des Bundes und der Kantone.
 
@@ -303,7 +303,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für Schuhber
 Für die Zusammensetzung gilt überdies:
 
 - a. Eine paritätische Vertretung beider Geschlechter ist anzustreben.
-- b. Die Sprachregionen müssen gebührend vertreten sein.[^31]
+- b. Die Sprachregionen müssen gebührend vertreten sein.[^33]
 
 <sup>3</sup> Die Kommission konstituiert sich selbst.
 
@@ -314,7 +314,7 @@ Sie hat insbesondere folgende Aufgaben:
 - a. Sie überprüft diese Verordnung und den Bildungsplan mindestens alle fünf Jahre auf wirtschaftliche, technologische, ökologische und didaktische Entwicklungen; dabei berücksichtigt sie allfällige neue organisatorische Aspekte der beruflichen Grundbildung.
 - b. Beobachtet sie Entwicklungen, die eine Änderung dieser Verordnung erfordern, so ersucht sie die zuständige Organisation der Arbeitswelt, dem SBFI die entsprechende Änderung zu beantragen.
 - c. Beobachtet sie Entwicklungen, die eine Anpassung des Bildungsplans erfordern, so stellt sie der zuständigen Organisation der Arbeitswelt Antrag auf Anpassung des Bildungsplans.
-- d. Sie nimmt Stellung zu den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.[^32]
+- d. Sie nimmt Stellung zu den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.[^34]
 
 # 11. Abschnitt: Schlussbestimmungen
 
@@ -324,8 +324,8 @@ Sie hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 23. Februar 2001[^33] über die Ausbildung und die Lehrabschlussprüfung der Orthopädieschuhmacherin/des Orthopädieschuhmachers;
-- b. der Lehrplan vom 23. Februar 2001[^34] für den beruflichen Unterricht der Orthopädieschuhmacherin/des Orthopädieschuhmachers.
+- a. das Reglement vom 23. Februar 2001[^35] über die Ausbildung und die Lehrabschlussprüfung der Orthopädieschuhmacherin/des Orthopädieschuhmachers;
+- b. der Lehrplan vom 23. Februar 2001[^36] für den beruflichen Unterricht der Orthopädieschuhmacherin/des Orthopädieschuhmachers.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 23. Februar 2001 über die Einführungskurse für Orthopädieschuhmacherinnen/Orthopädieschuhmacher wird widerrufen.
 
@@ -350,28 +350,30 @@ Es werden aufgehoben:
 [^7]: Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
 [^8]: Fassung gemäss Ziff. I der V des SBFI vom 14. Sept. 2018, in Kraft seit 15. Okt. 2018 (AS 2018 3319).
 [^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
-[^10]: Der Bildungsplan vom 1. Okt. 2010 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe A–Z.
+[^10]: Der Bildungsplan vom 1. Okt. 2010 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
 [^11]: Fassung gemäss Ziff. I der V des SBFI vom 14. Sept. 2018, in Kraft seit 15. Okt. 2018 (AS 2018 3319).
 [^12]: Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
 [^13]: Aufgehoben durch Ziff. I der V des SBFI vom 14. Aug. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 4833).
 [^14]: Fassung gemäss Ziff. I der V des SBFI vom 14. Sept. 2018, in Kraft seit 15. Okt. 2018 (AS 2018 3319).
 [^15]: SR 412.101.241
-[^16]: Fassung gemäss Ziff. I der V des SBFI vom 14. Sept. 2018, in Kraft seit 15. Okt. 2018 (AS 2018 3319).
-[^17]: Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
+[^16]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^17]: Fassung gemäss Ziff. I der V des SBFI vom 14. Sept. 2018, in Kraft seit 15. Okt. 2018 (AS 2018 3319).
 [^18]: Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
 [^19]: Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
 [^20]: Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
 [^21]: Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
-[^22]: Aufgehoben durch Ziff. I der V des SBFI vom 14. Aug. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 4833).
-[^23]: Eingefügt durch Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
-[^24]: Fassung gemäss Ziff. I der V des SBFI vom 14. Sept. 2018, in Kraft seit 15. Okt. 2018 (AS 2018 3319).
-[^25]: Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
+[^22]: Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
+[^23]: Aufgehoben durch Ziff. I der V des SBFI vom 14. Aug. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 4833).
+[^24]: Eingefügt durch Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
+[^25]: Fassung gemäss Ziff. I der V des SBFI vom 14. Sept. 2018, in Kraft seit 15. Okt. 2018 (AS 2018 3319).
 [^26]: Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
-[^27]: SR 412.101.241
-[^28]: Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
-[^29]: Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
+[^27]: Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
+[^28]: SR 412.101.241
+[^29]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
 [^30]: Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
-[^31]: Fassung gemäss Ziff. I der V des SBFI vom 14. Sept. 2018, in Kraft seit 15. Okt. 2018 (AS 2018 3319).
-[^32]: Fassung gemäss Ziff. I der V des SBFI vom 14. Sept. 2018, in Kraft seit 15. Okt. 2018 (AS 2018 3319).
-[^33]: BBl 2001 1632
-[^34]: BBl 2001 1632
+[^31]: Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
+[^32]: Fassung gemäss Ziff. I der V des SBFI vom 14. Aug. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4833).
+[^33]: Fassung gemäss Ziff. I der V des SBFI vom 14. Sept. 2018, in Kraft seit 15. Okt. 2018 (AS 2018 3319).
+[^34]: Fassung gemäss Ziff. I der V des SBFI vom 14. Sept. 2018, in Kraft seit 15. Okt. 2018 (AS 2018 3319).
+[^35]: BBl 2001 1632
+[^36]: BBl 2001 1632
