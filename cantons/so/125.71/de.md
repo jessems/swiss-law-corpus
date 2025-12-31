@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.71"
 title: "Geschäftsreglement des Obergerichts des Kantons Solothurn und der ihm angegliederten Spezialgerichte"
 lang: "de"
-version: "2019-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.71/versions/4858/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.71/versions/5585/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14937"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäftsreglement des Obergerichts des Kantons Solothurn und der ihm angegliederten Spezialgerichte
 
-Vom 11.09.1998 (Stand 01.08.2019)
+Vom 11.09.1998 (Stand 01.01.2026)
 
 Das Obergericht des Kantons Solothurn
 
@@ -262,6 +262,8 @@ beschliesst:
 
 <sup>1</sup> Der Obergerichtsschreiber oder die Obergerichtsschreiberin kann gesamtbetriebliche Aufgaben generell oder von Fall zu Fall dem Stellvertreter oder der Stellvertreterin übertragen.
 
+<sup>2</sup> Als Stellvertreter oder Stellvertreterin des Obergerichtsschreibers oder der Obergerichtsschreiberin amten die Leitenden Gerichtsschreiberinnen und Gerichtsschreiber.\*
+
 ###### § 33 3. Leitende Gerichtsschreiber und Gerichtsschreiberinnen
 
 <sup>1</sup> Die leitenden Gerichtsschreiber und Gerichtsschreiberinnen unterstützen das Präsidium der zugeteilten Kammer oder des Spezialgerichts und führen ihre Kanzlei.\*
@@ -390,6 +392,7 @@ GS 94, 555
 | 20.05.2019 | 01.08.2019 | § 10 Abs. 3 | eingefügt | GS 2019, 14 |
 | 20.05.2019 | 01.08.2019 | § 19 Abs. 2 | geändert | GS 2019, 14 |
 | 20.05.2019 | 01.08.2019 | § 22 | aufgehoben | GS 2019, 14 |
+| 13.10.2025 | 01.01.2026 | § 32 Abs. 2 | eingefügt | GS 2025, 43 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -444,6 +447,7 @@ GS 94, 555
 | § 29 Abs. 1, c) | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
 | § 29 Abs. 1, d) | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
 | § 31 | 02.05.2011 | 01.07.2011 | aufgehoben | GS 2011,16 |
+| § 32 Abs. 2 | 13.10.2025 | 01.01.2026 | eingefügt | GS 2025, 43 |
 | § 33 Abs. 1 | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
 | § 33 Abs. 2 | 02.05.2011 | 01.07.2011 | geändert | GS 2011,16 |
 | § 33 Abs. 3 | 07.04.2005 | 01.08.2005 | geändert | - |
