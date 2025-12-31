@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://zh.odat.ch/cc/177.11-128.html"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/177.11-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22910"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -452,35 +452,35 @@ Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss 
 
 | Lohnklasse | Minimum (LS 1) | Maximum (LS 29) |
 |---|---|---|
-| 1 | 49 947 | 72 119 |
-| 2 | 50 601 | 73 077 |
-| 3 | 51 427 | 74 288 |
-| 4 | 52 452 | 75 781 |
-| 5 | 53 688 | 77 587 |
-| 6 | 55 162 | 79 740 |
-| 7 | 56 890 | 82 266 |
-| 8 | 58 903 | 85 196 |
-| 9 | 61 210 | 88 569 |
-| 10 | 63 839 | 92 408 |
-| 11 | 66 821 | 96 761 |
-| 12 | 70 173 | 101 659 |
-| 13 | 73 922 | 106 264 |
-| 14 | 78 094 | 112 356 |
-| 15 | 82 717 | 119 102 |
-| 16 | 87 814 | 125 680 |
-| 17 | 93 412 | 133 853 |
-| 18 | 99 541 | 142 804 |
-| 19 | 105 365 | 152 569 |
-| 20 | 112 645 | 163 196 |
-| 21 | 120 534 | 174 719 |
-| 22 | 128 211 | 187 189 |
-| 23 | 137 429 | 200 648 |
-| 24 | 147 358 | 215 141 |
-| 25 | 158 025 | 230 715 |
-| 26 | 169 466 | 247 414 |
-| 27 | 181 705 | 265 290 |
-| 28 | 194 789 | 278 546 \* |
-| 29 | 208 738 | 292 235 \*\* |
+| 1 | 50 047 | 72 263 |
+| 2 | 50 702 | 73 223 |
+| 3 | 51 530 | 74 437 |
+| 4 | 52 557 | 75 933 |
+| 5 | 53 795 | 77 742 |
+| 6 | 55 272 | 79 899 |
+| 7 | 57 004 | 82 431 |
+| 8 | 59 021 | 85 366 |
+| 9 | 61 332 | 88 746 |
+| 10 | 63 967 | 92 593 |
+| 11 | 66 955 | 96 955 |
+| 12 | 70 313 | 101 862 |
+| 13 | 74 070 | 106 477 |
+| 14 | 78 250 | 112 581 |
+| 15 | 82 882 | 119 340 |
+| 16 | 87 990 | 125 931 |
+| 17 | 93 599 | 134 121 |
+| 18 | 99 740 | 143 090 |
+| 19 | 105 576 | 152 874 |
+| 20 | 112 870 | 163 522 |
+| 21 | 120 775 | 175 068 |
+| 22 | 128 467 | 187 563 |
+| 23 | 137 704 | 201 049 |
+| 24 | 147 653 | 215 571 |
+| 25 | 158 341 | 231 176 |
+| 26 | 169 805 | 247 909 |
+| 27 | 182 068 | 265 821 |
+| 28 | 195 179 | 279 103 \* |
+| 29 | 209 155 | 292 819 \*\* |
 
 \* In Lohnklasse
 
@@ -511,7 +511,7 @@ Anwartschaften auf anteilmässige Auszahlung des Dienstaltersgeschenkes gemäss 
 [^21]: SR 822.14.
 [^22]: Eingefügt durch RRB vom 25. November 2020 (OS 77, 139; ABl 2021-12-04). In Kraft seit 1. Juli 2022.
 [^23]: Genehmigt am 22. März 1999.
-[^24]: Fassung gemäss RRB vom 25. September 2024 (OS 80, 2; ABl 2024-10-04). In Kraft seit 1. Januar 2025.
+[^24]: Fassung gemäss RRB vom 24. September 2025 (OS 81, 2; ABl 2025-10-03). In Kraft seit 1. Januar 2026.
 [^25]: Fassung gemäss RRB vom 5. Mai 2004 (OS 59, 351). In Kraft seit 1. Januar 2005.
 [^26]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 665; ABl 2008, 2285). In Kraft seit 1. Januar 2009.
 [^27]: Fassung gemäss RRB vom 2. November 2011 (OS 66, 978; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
