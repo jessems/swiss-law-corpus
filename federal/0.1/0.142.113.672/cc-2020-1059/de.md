@@ -4,8 +4,8 @@ sr: "0.142.113.672"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1059"
 title: "Abkommen vom 25. Februar 2019 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Rechte der Bürgerinnen und Bürger infolge des Austritts des Vereinigten Königreichs aus der Europäischen Union und des Wegfalls des Freizügigkeitsabkommens (mit Anhang)"
 lang: "de"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1059/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2020-1059-20210301-de-xml-12.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1059/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2020-1059-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,9 +19,9 @@ Abkommen
 
 zwischen der Schweizerischen Eidgenossenschaft und<br>dem Vereinigten Königreich von Grossbritannien und Nordirland<br>über die Rechte der Bürgerinnen und Bürger infolge des Austritts<br>des Vereinigten Königreichs aus der Europäischen Union und<br>des Wegfalls des Freizügigkeitsabkommens
 
-Abgeschlossen am 25. Februar 2019<br>Von der Bundesversammlung genehmigt am 25. September 2020[^1]<br>Vorläufig angewendet ab 1. Januar 2021<br>In Kraft getreten durch Notenaustausch am 1. März 2021[^2]
+Abgeschlossen am 25. Februar 2019 <br>Von der Bundesversammlung genehmigt am 25. September 2020[^1] <br>Vorläufig angewendet ab 1. Januar 2021 <br>In Kraft getreten durch Notenaustausch am 1. März 2021[^2]
 
-(Stand am 1. März 2021)
+(Stand am 1. Januar 2026)
 
 Die Schweizerische Eidgenossenschaft <br>und <br>das Vereinigte Königreich von Grossbritannien und Nordirland
 
@@ -292,33 +292,9 @@ Die Schweiz und das Vereinigte Königreich können von Grenzgängerinnen und Gre
 
 <sup>3.</sup> Staatsangehörige einer Partei, die vor dem festgelegten Stichtag im Hoheitsgebiet der anderen Partei Grenzgängerin oder Grenzgänger waren und ihren Grenzgängerstatus beibehalten haben, sind zum Erwerb von Immobilien im Hoheitsgebiet der anderen Partei, in dem sie Grenzgängerin oder Grenzgänger sind, gemäss Artikel 25 Absatz 3 von Anhang I zum FZA berechtigt.
 
-### Kapitel 4: Dienstleistungserbringende
+### Kapitel 4: …
 
-###### Art. 23 Rechte der Dienstleistungserbringenden
-
-<sup>1.</sup>
-
-In Bezug auf Artikel 5 des FZA sowie Artikel 17 von Anhang I zum FZA sind Dienstleistungserbringende aus der Schweiz und aus dem Vereinigten Königreich berechtigt, am oder nach dem festgelegten Stichtag Dienstleistungen im Hoheitsgebiet der anderen Partei zu erbringen, deren Dauer 90 tatsächliche Arbeitstage pro Kalenderjahr nicht überschreitet. Dabei gelten folgende Bedingungen:
-
-- i) die Erbringung der Dienstleistung hat gestützt auf einen schriftlichen Vertrag[^6] zu erfolgen, der vor dem festgelegten Stichtag abgeschlossen wurde und mit dessen Ausführung vor dem festgelegten Stichtag begonnen wurde;
-- ii) die Erbringung der Dienstleistung darf nicht über den Zeitraum hinaus dauern, der fünf Jahre nach dem festgelegten Stichtag endet, es sei denn, der Zeitraum wird gemäss Absatz 2 verlängert.
-
-<sup>2.</sup> Vor dem Ende des in Absatz 1 (ii) genannten Zeitraums und vor dem Ende jedes darauffolgenden Fünfjahreszeitraums überprüfen die Parteien gemeinsam im Gemischten Ausschuss, ob der in Absatz 1 (ii) genannte Zeitraum zu verlängern ist. Kommen die Parteien überein, dass keine zwingenden Gründe vorliegen, die gegen eine Verlängerung des Zeitraums sprechen, verlängern die Parteien durch Beschluss des Gemischten Ausschusses den Zeitraum um weitere fünf Jahre.
-
-<sup>3.</sup> Dieser Artikel wird hinfällig, wenn ein Abkommen zur Regelung des Personenverkehrs zwecks Dienstleistungserbringung im Einklang mit den Rechten und Pflichten der Parteien nach dem Allgemeinen Abkommen über den Handel mit Dienstleistungen (GATS) der Welthandelsorganisation (WTO) abgeschlossen und angewendet wird.
-
-<sup>4.</sup> Anhänge II und III des FZA finden sinngemäss Anwendung. Zu diesem Zweck soll jede Bezugnahme auf «Mitgliedstaat» in Titel II der Richtlinie 2005/36/EG[^7] des Europäischen Parlaments und des Rates und in der Richtlinie 77/249/EWG[^8] des Rates nur für die Schweiz und das Vereinigte Königreich gelten, um zu gewährleisten, dass Dienstleistungserbringende, zur Ausübung ihres Berufs in der Schweiz oder im Vereinigten Königreich niedergelassen sein müssen. Zwecks Anwendung von Anhang II sollen die Bestimmungen der Verordnung (EG) 883/2004[^9] des Europäischen Parlaments und Rates während der in Absatz 1 dieses Artikels vorgesehenen Dauer auf Dienstleistungserbringende angewendet werden, die nicht oder nicht mehr von Artikel 25 erfasst werden.
-
-<sup>5.</sup> Dienstleistungserbringende im Sinne dieses Artikels sind berechtigt, gemäss Artikel 13 dieses Abkommens in die Schweiz und in das Vereinigte Königreich einzureisen und auszureisen.
-
-<sup>6.</sup> Die Schweiz und das Vereinigte Königreich können gemäss Artikel 17 dieses Abkommens die Rechte von Dienstleistungserbringenden unter diesem Artikel beschränken.
-
-###### Art. 24 Ausstellung eines Dokuments über die Rechte von Dienstleistungserbringenden
-
-Die Schweiz und das Vereinigte Königreich können von Dienstleistungserbringenden die Beantragung eines Dokuments verlangen, das:
-
-- a) bescheinigt, dass diese über die in diesem Titel vorgesehenen Rechte verfügen; oder
-- b) die in diesem Titel vorgesehenen Rechte verleiht.
+###### Art. 23 und 24[^6]
 
 # Teil Drei:<br>Koordinierung der Systeme der sozialen Sicherheit
 
@@ -348,7 +324,7 @@ Unbeschadet der Teile zwei und vier gilt dieser Teil für die folgenden Personen
 
 ###### Art. 26 Regeln für die Koordinierung der sozialen Sicherheit
 
-<sup>1.</sup> Die in Artikel 8 des FZA, der Verordnung (EG) Nr. 883/2004 und der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates[^10] festgelegten Regeln und Ziele gelten für die unter diesen Teil fallenden Personen.
+<sup>1.</sup> Die in Artikel 8 des FZA, der Verordnung (EG) Nr. 883/2004 und der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates[^7] festgelegten Regeln und Ziele gelten für die unter diesen Teil fallenden Personen.
 
 Die Schweiz und das Vereinigte Königreich berücksichtigen die Beschlüsse und Empfehlungen der der Europäischen Kommission angegliederten Verwaltungskommission zur Koordinierung der Systeme der sozialen Sicherheit, die mit der Verordnung (EG) Nr. 883/2004 («Verwaltungskommission») eingesetzt wurde, wie sie in Teil I des Anhangs I zu diesem Abkommen aufgeführt sind.
 
@@ -386,7 +362,7 @@ Die für Schweizer Staatsangehörige geltenden Bestimmungen dieses Teils gelten 
 - a) die Europäische Union ein entsprechendes Abkommen, das für Schweizer Staatsangehörige gilt, mit dem Vereinigten Königreich abgeschlossen hat und anwendet; und
 - b) die Europäische Union ein entsprechendes Abkommen, das für Staatsangehörige des Vereinigten Königreichs gilt, mit der Schweiz abgeschlossen hat und anwendet.
 
-<sup>2.</sup> Nach Mitteilung des Vereinigten Königreichs und der Schweiz über den Zeitpunkt des Inkrafttretens der in Absatz 1 des vorliegenden Artikels genannten Abkommen legt der durch Artikel 6 eingesetzte Gemischte Ausschuss den Zeitpunkt fest, ab dem die Bestimmungen dieses Teils für die Staatsangehörigen der Mitgliedsstaaten der Europäischen Union gelten.[^11]
+<sup>2.</sup> Nach Mitteilung des Vereinigten Königreichs und der Schweiz über den Zeitpunkt des Inkrafttretens der in Absatz 1 des vorliegenden Artikels genannten Abkommen legt der durch Artikel 6 eingesetzte Gemischte Ausschuss den Zeitpunkt fest, ab dem die Bestimmungen dieses Teils für die Staatsangehörigen der Mitgliedsstaaten der Europäischen Union gelten.[^8]
 
 ###### Art. 26c Anwendung dieses Teils unter Umständen, in denen es kein massgebliches Austrittsabkommen zwischen der Europäischen Union und dem Vereinigten Königreich gibt
 
@@ -457,12 +433,12 @@ Unbeschadet der Teile Zwei und Drei gilt dieser Teil für Staatsangehörige des 
 Die Anerkennung von Berufsqualifikationen im Sinne von Artikel 3 Absatz 1 Buchstabe b der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vor dem festgelegten Stichtag durch die Schweiz und das Vereinigte Königreich behält im jeweiligen Staat ihre Wirkungen, gegebenenfalls einschliesslich des Rechts auf Ausübung des Berufes unter denselben Voraussetzungen wie die eigenen Staatsangehörigen, sofern die Anerkennung gemäss einer der folgenden Bestimmungen erfolgt ist:
 
 - a) Titel III der Richtlinie 2005/36/EG in Bezug auf die Anerkennung von Berufsqualifikationen im Zusammenhang mit der Geltendmachung der Niederlassungsfreiheit, unabhängig davon, ob die Anerkennung nach dem allgemeinen System zur Anerkennung von Ausbildungsnachweisen, dem System zur Anerkennung der Berufserfahrung oder dem System zur Anerkennung auf der Grundlage der Koordinierung der Mindestanforderungen an die Ausbildung erfolgt ist;
-- b) Artikel 10 Absätze 1 und 3 der Richtlinie 98/5/EG[^12] des Europäischen Parlaments und des Rates zur Erleichterung der ständigen Ausübung des Rechtsanwaltsberufs in einem anderen Mitgliedstaat als dem, in dem die Qualifikation erworben wurde;
-- c) Richtlinie 74/556/EWG[^13] des Rates in Bezug auf die Anerkennung des Nachweises dieser Kenntnisse und Fähigkeiten zur Aufnahme oder Ausübung von selbstständigen Tätigkeiten und Vermittlertätigkeiten des Handels und der Verteilung von Giftstoffen oder der Tätigkeiten, die die berufliche Verwendung dieser Stoffe umfassen.
+- b) Artikel 10 Absätze 1 und 3 der Richtlinie 98/5/EG[^9] des Europäischen Parlaments und des Rates zur Erleichterung der ständigen Ausübung des Rechtsanwaltsberufs in einem anderen Mitgliedstaat als dem, in dem die Qualifikation erworben wurde;
+- c) Richtlinie 74/556/EWG[^10] des Rates in Bezug auf die Anerkennung des Nachweises dieser Kenntnisse und Fähigkeiten zur Aufnahme oder Ausübung von selbstständigen Tätigkeiten und Vermittlertätigkeiten des Handels und der Verteilung von Giftstoffen oder der Tätigkeiten, die die berufliche Verwendung dieser Stoffe umfassen.
 
 <sup>2.</sup> Nach Artikel 3 der Richtlinie 98/5/EG bei der zuständigen Stelle in der Schweiz oder im Vereinigten Königreich eingetragene Rechtsanwälte, die vor dem festgelegten Stichtag nach Artikel 2 der Richtlinie 98/5/EG ständig unter ihrer Berufsbezeichnung des Vereinigten Königreichs in der Schweiz oder unter ihrer schweizerischen Berufsbezeichnung im Vereinigten Königreich tätig waren (wobei diese Berufsbezeichnungen als ursprüngliche Berufsbezeichnung im Sinne von Artikel 1 Absatz 2 Buchstabe d der Richtlinie 98/5/EG gelten), dürfen nach der Richtlinie 98/5/EG weiterhin ständig unter ihrer ursprünglichen Berufsbezeichnung tätig sein, sofern der Eintrag fortbesteht. Wenn ein Rechtsanwalt, der unter der ursprünglichen Berufsbezeichnung tätig war, nicht mehr eingetragen ist, so gilt das innerstaatliche Recht oder gelten die Bestimmungen einer allfälligen Nachfolgevereinbarung zwischen dem Vereinigten Königreich und der Schweiz, wenn er sich wieder eintragen lassen will.
 
-<sup>3.</sup> Die Parteien wenden untereinander in Bezug auf Personen mit Niederlassung im Vereinigten Königreich oder in der Schweiz, die als selbstständige Handelsvertreter vor dem festgelegten Stichtag die Verpflichtungen eingegangen sind, die unter die Richtlinie 86/653/EWG[^14] des Rates betreffend die selbstständigen Handelsvertreter fallen, diese Richtlinie weiterhin an, bis die Vereinbarung abgeschlossen ist.
+<sup>3.</sup> Die Parteien wenden untereinander in Bezug auf Personen mit Niederlassung im Vereinigten Königreich oder in der Schweiz, die als selbstständige Handelsvertreter vor dem festgelegten Stichtag die Verpflichtungen eingegangen sind, die unter die Richtlinie 86/653/EWG[^11] des Rates betreffend die selbstständigen Handelsvertreter fallen, diese Richtlinie weiterhin an, bis die Vereinbarung abgeschlossen ist.
 
 ###### Art. 30a Dienstleistungserbringer in reglementierten Berufen
 
@@ -603,7 +579,7 @@ Arbeitslosigkeit (U Serie):
 
 ## Teil II: Rechtsakte, auf die Bezug genommen wird
 
-Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004[^15] zur Koordinierung der Systeme der sozialen Sicherheit geändert durch:
+Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004[^12] zur Koordinierung der Systeme der sozialen Sicherheit geändert durch:
 
 - – Verordnung (EG) Nr. 988/2009 des Europäischen Parlaments und des Rates vom 16. September 2009;
 - – Verordnung (EU) Nr. 1244/2010 der Kommission vom 9. Dezember 2010;
@@ -611,7 +587,7 @@ Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. 
 - – Verordnung (EU) Nr. 1224/2012 der Kommission vom 18. Dezember 2012;
 - – Verordnung (EU) Nr. 517/2013 des Rates vom 13. Mai 2013;
 
-Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009[^16] zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit geändert durch:
+Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009[^13] zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit geändert durch:
 
 - – Verordnung (EU) Nr. 1244/2010 der Kommission vom 9. Dezember 2010;
 - – Verordnung (EU) Nr. 465/2012 des Europäischen Parlaments und des Rates vom 22. Mai 2012;
@@ -666,7 +642,7 @@ Alle Anträge auf Zusatzrenten nach dem Social Security Contributions and Benefi
 
 ### Schweiz
 
-Alle Anträge auf Alters-, Hinterlassenen- und Invalidenrenten des Grundsystems (Bundesgesetz über die Alters- und Hinterlassenenversicherung[^17] und Bundesgesetz über die Invalidenversicherung[^18]) sowie auf gesetzliche Altersrenten des gesetzlichen Systems der beruflichen Vorsorge (Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge[^19]).»;
+Alle Anträge auf Alters-, Hinterlassenen- und Invalidenrenten des Grundsystems (Bundesgesetz über die Alters- und Hinterlassenenversicherung[^14] und Bundesgesetz über die Invalidenversicherung[^15]) sowie auf gesetzliche Altersrenten des gesetzlichen Systems der beruflichen Vorsorge (Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge[^16]).»;
 
 - g) *Anhang VIII Teil 2*wird wie folgt ergänzt:
 
@@ -778,17 +754,14 @@ Die **Verordnung (EG) Nr. 987/2009** gilt für die Zwecke dieses Abkommens mit f
 [^3]: SR 0.142.112.681
 [^4]: ABl. C 23 vom 28.1.1983, S. 1
 [^5]: ABl. C 306 vom 17.12.2007, S. 270
-[^6]: Im Interesse grösserer Rechtssicherheit: «Schriftlich» beinhaltet auch die elektronische Form.
-[^7]: Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22)
-[^8]: Richtlinie 77/249/EWG des Rates vom 22. März 1977 zur Erleichterung des freien Dienstleistungsverkehrs der Rechtsanwälte (ABl. L 78 vom 26.3.1977, S. 17)
-[^9]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit (ABl. L 166 vom 30.4.2004, S. 1)
-[^10]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (ABl. L 284 vom 30.10.2009, S. 1)
-[^11]: Die Vertragsparteien haben mit dem am 4. August 2021 angenommenen Beschluss Nr. 1/2021 des Gemischten Ausschusses beschlossen, dass die Bestimmungen in Teil III des Abkommens über die Koordinierung der Systeme der sozialen Sicherheit für die Staatsangehörigen der Mitgliedstaaten der Europäischen Union ab dem 1. Januar 2021 anwendbar sind (AS 2021 709).
-[^12]: Richtlinie 98/5/EG des Europäischen Parlaments und des Rates vom 16. Februar 1998 zur Erleichterung der ständigen Ausübung des Rechtsanwaltsberufs in einem anderen Mitgliedstaat als dem, in dem die Qualifikation erworben wurde (ABl. L 77, vom 14.3.1998, S. 36)
-[^13]: Richtlinie 74/556/EWG des Rates vom 4. Juni 1974 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten des Handels mit und der Verteilung von Giftstoffen und der Tätigkeit, die die berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten (ABl. L 307 vom 18.11.1974, S. 1)
-[^14]: Richtlinie 86/653/EWG des Rates vom 18. Dezember 1986 zur Koordinierung der Rechtsvorschriften der Mitgliedstaaten betreffend die selbständigen Handelsvertreter (ABl. L 382 vom 31.12.1986, S. 17)
-[^15]: SR 0.831.109.268.1
-[^16]: SR 0.831.109.268.11
-[^17]: SR 831.10
-[^18]: SR 831.20
-[^19]: SR 831.40
+[^6]: Am 13. Nov. 2025 haben die beiden Parteien vereinbart, Art. 23 Abs. 2 zu nicht verlängern. Daher sind die Art. 23 und 24 des Abk. seit dem 1. Jan. 2026 nicht mehr anwendbar (AS 2026 4).
+[^7]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (ABl. L 284 vom 30.10.2009, S. 1)
+[^8]: Die Vertragsparteien haben mit dem am 4. August 2021 angenommenen Beschluss Nr. 1/2021 des Gemischten Ausschusses beschlossen, dass die Bestimmungen in Teil III des Abkommens über die Koordinierung der Systeme der sozialen Sicherheit für die Staatsangehörigen der Mitgliedstaaten der Europäischen Union ab dem 1. Januar 2021 anwendbar sind (AS 2021 709).
+[^9]: Richtlinie 98/5/EG des Europäischen Parlaments und des Rates vom 16. Februar 1998 zur Erleichterung der ständigen Ausübung des Rechtsanwaltsberufs in einem anderen Mitgliedstaat als dem, in dem die Qualifikation erworben wurde (ABl. L 77, vom 14.3.1998, S. 36)
+[^10]: Richtlinie 74/556/EWG des Rates vom 4. Juni 1974 über die Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten des Handels mit und der Verteilung von Giftstoffen und der Tätigkeit, die die berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten (ABl. L 307 vom 18.11.1974, S. 1)
+[^11]: Richtlinie 86/653/EWG des Rates vom 18. Dezember 1986 zur Koordinierung der Rechtsvorschriften der Mitgliedstaaten betreffend die selbständigen Handelsvertreter (ABl. L 382 vom 31.12.1986, S. 17)
+[^12]: SR 0.831.109.268.1
+[^13]: SR 0.831.109.268.11
+[^14]: SR 831.10
+[^15]: SR 831.20
+[^16]: SR 831.40

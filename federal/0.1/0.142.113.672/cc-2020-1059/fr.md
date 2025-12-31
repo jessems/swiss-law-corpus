@@ -4,8 +4,8 @@ sr: "0.142.113.672"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1059"
 title: "Accord du 25 février 2019 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l'Union européenne et de la fin de l'applicabilité de l'accord sur la libre circulation des personnes (avec annexe)"
 lang: "fr"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1059/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1059-20210301-fr-xml-12.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1059/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-1059-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne<b
 
 Conclu le 25 février 2019<br>Approuvé par l’Assemblée fédérale le 25 sept. 2020[^1]<br>Appliqué provisoirement dès le 1<sup>er</sup> janvier 2021<br>Entré en vigueur par échange de notes le 1<sup>er</sup> mars 2021[^2]
 
-(État le 1<sup>er</sup> mars 2021)
+(État le 1<sup>er</sup> janvier 2026)
 
 La Confédération suisse<br>et<br>le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord
 
@@ -290,33 +290,9 @@ La Suisse et le Royaume-Uni peuvent exiger des travailleurs frontaliers qu’ils
 
 <sup>3.</sup> Le ressortissant d’une partie qui travaillait comme frontalier sur le territoire de l’autre partie avant la date spécifiée et qui a conservé son statut de travailleur frontalier est autorisé à acquérir un immeuble sur le territoire de l’autre partie conformément à l’art. 25, par. 3, de l’annexe I de l’ALCP.
 
-### Chapitre 4 Prestataires de services
+### Chapitre 4 …
 
-###### Art. 23 Droits des prestataires de services
-
-<sup>1.</sup>
-
-Conformément aux art. 5 de l’ALCP et 17 de l’annexe I de l’ALCP, les prestataires de services de la Suisse et du Royaume-Uni ont le droit de continuer de fournir des services sur le territoire de l’autre partie à la date spécifiée ou après cette date, pour une période n’excédant pas 90 jours de travail effectif par année civile, aux conditions suivantes:
-
-- i) les prestataires de services doivent exercer leur activité en vertu d’un contrat de services écrit[^6] ayant été conclu et dont l’exécution a débuté avant la date spécifiée;
-- ii) la prestation de services ne peut se poursuivre au-delà de la période qui prend fin cinq ans après la date spécifiée, sauf prolongation de cette période conformément au par. 2.
-
-<sup>2.</sup> Avant la fin de la période indiquée au par. 1 point (ii) et avant la fin de chaque période subséquente de cinq ans, les parties examinent conjointement, par l’intermédiaire du Comité mixte, s’il convient de prolonger la période indiquée au par. 1 point (ii). Lorsque les parties conviennent qu’aucun motif impérieux ne s’y oppose, elles prolongent la période de cinq années supplémentaires par décision du Comité mixte.
-
-<sup>3.</sup> Le présent article est remplacé si un accord régissant la circulation des personnes physiques aux fins de la prestation de services conformément aux droits et aux obligations des parties découlant de l’Accord général sur le commerce de services de l’Organisation mondiale du commerce est conclu et appliqué entre les parties.
-
-<sup>4.</sup> Les annexes II et III de l’ALCP s’appliquent en conséquence. À cette fin, toute référence à un «État membre» dans le titre II de la directive 2005/36/CE[^7] du Parlement européen et du Conseil et dans la directive 77/249/CEE[^8] est réputée s’appliquer uniquement au Royaume-Uni et à la Suisse de sorte que les prestataires de services soient tenus d’être établis au Royaume-Uni ou en Suisse pour exercer leur activité. Aux fins de l’application de l’annexe II, les dispositions du titre II du règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil[^9] s’appliquent pendant les périodes prévues au par. 1 du présent article aux prestataires de services qui ne sont pas ou ne sont plus couverts par l’art. 25.
-
-<sup>5.</sup> Les personnes fournissant des services conformément au présent article jouissent du droit d’entrer en Suisse et au Royaume-Uni et d’en sortir conformément à l’art. 13 du présent Accord.
-
-<sup>6.</sup> La Suisse et le Royaume-Uni peuvent restreindre les droits des prestataires de services énoncés dans le présent article conformément à l’art. 17 du présent Accord.
-
-###### Art. 24 Délivrance d’un document indiquant les droits des prestataires de services
-
-La Suisse et le Royaume-Uni peuvent exiger des prestataires de services qu’ils demandent un document:
-
-- a) attestant qu’ils ont les droits prévus par le présent titre, ou
-- b) conférant les droits prévus par le présent titre.
+###### Art. 23 et 24[^6]
 
 # Troisième partie Coordination des systèmes de sécurité sociale
 
@@ -346,7 +322,7 @@ Sous réserve des deuxième et quatrième parties, la présente partie s’appli
 
 ###### Art. 26 Règles de coordination en matière de sécurité sociale
 
-<sup>1.</sup> Les règles et les objectifs énoncés à l’art. 8 ALCP, le règlement (CE) n<sup>o</sup> 883/2004 et le règlement (CE) n<sup>o</sup> 987/2009 du Parlement européen et du Conseil[^10], sont applicables aux personnes couvertes par la présente partie.
+<sup>1.</sup> Les règles et les objectifs énoncés à l’art. 8 ALCP, le règlement (CE) n<sup>o</sup> 883/2004 et le règlement (CE) n<sup>o</sup> 987/2009 du Parlement européen et du Conseil[^7], sont applicables aux personnes couvertes par la présente partie.
 
 La Suisse et le Royaume-Uni prennent en considération les décisions et les recommandations de la commission administrative pour la coordination des systèmes de sécurité sociale, instituée auprès de la Commission européenne par le règlement (CE) n<sup>o</sup> 883/2004 (ci-après dénommée «commission administrative»), dont la liste figure dans la première partie de l’annexe I du présent Accord.
 
@@ -384,7 +360,7 @@ Les dispositions de la présente partie applicables aux ressortissants de la Sui
 - a) l’Union ait conclu et applique un accord correspondant avec le Royaume-Uni qui s’applique aux ressortissants de la Suisse, et
 - b) l’Union ait conclu et applique un accord correspondant avec la Suisse qui s’applique aux ressortissants du Royaume-Uni.
 
-<sup>2.</sup> Après la notification par le Royaume-Uni et par la Suisse de la date d’entrée en vigueur des accords visés au par. 1 du présent article, le Comité mixte institué par l’art. 6 fixe la date à partir de laquelle les dispositions de la présente partie s’appliquent aux ressortissants des États membres de l’Union.[^11]
+<sup>2.</sup> Après la notification par le Royaume-Uni et par la Suisse de la date d’entrée en vigueur des accords visés au par. 1 du présent article, le Comité mixte institué par l’art. 6 fixe la date à partir de laquelle les dispositions de la présente partie s’appliquent aux ressortissants des États membres de l’Union.[^8]
 
 ###### Art. 26c Application de cette partie faute d’accord de retrait pertinent entre l’Union et le Royaume-Uni
 
@@ -455,12 +431,12 @@ Sous réserve des deuxième et troisième parties, la présente partie s’appli
 La reconnaissance, avant la date spécifiée, des qualifications professionnelles, telles que définies à l’art. 3, par. 1, let. b, de la directive 2005/36/CE du Parlement européen et du Conseil, par la Suisse et le Royaume-Uni, conserve ses effets dans l’État concerné y compris, s’il y a lieu, le droit d’exercer la profession dans les mêmes conditions que ses ressortissants, lorsque cette reconnaissance a été faite conformément à l’une des dispositions suivantes:
 
 - a) le titre III de la directive 2005/36/CE en ce qui concerne la reconnaissance des qualifications professionnelles dans le cadre de l’exercice de la liberté d’établissement, que cette reconnaissance relève du régime général de reconnaissance des titres de formation, du régime de reconnaissance de l’expérience professionnelle ou du régime de reconnaissance sur la base de la coordination des conditions minimales de formation;
-- b) l’art. 10, par. 1 et 3, de la directive 98/5/CE[^12] du Parlement européen et du Conseil visant à faciliter l’exercice permanent de la profession d’avocat dans un État autre que celui où la qualification a été acquise;
-- c) la directive 74/556/CEE[^13] du Conseil en ce qui concerne la reconnaissance des preuves de l’existence des connaissances et des aptitudes nécessaires pour accéder aux activités non salariées et aux activités d’intermédiaires relevant du commerce et de la distribution des produits toxiques ou aux activités comportant l’utilisation professionnelle des produits toxiques, ou les exercer.
+- b) l’art. 10, par. 1 et 3, de la directive 98/5/CE[^9] du Parlement européen et du Conseil visant à faciliter l’exercice permanent de la profession d’avocat dans un État autre que celui où la qualification a été acquise;
+- c) la directive 74/556/CEE[^10] du Conseil en ce qui concerne la reconnaissance des preuves de l’existence des connaissances et des aptitudes nécessaires pour accéder aux activités non salariées et aux activités d’intermédiaires relevant du commerce et de la distribution des produits toxiques ou aux activités comportant l’utilisation professionnelle des produits toxiques, ou les exercer.
 
 <sup>2.</sup> Les avocats inscrits auprès de l’autorité compétente en Suisse ou au Royaume-Uni conformément à l’art. 3 de la directive 98/5/CE et exerçant à titre permanent sous leur titre professionnel britannique en Suisse ou sous leur titre professionnel suisse au Royaume-Uni (ces titres étant des titres professionnels d’origine au sens de l’art. 1, par. 2, let. d, de la directive 98/5/CE) avant la date spécifiée conformément à l’art. 2 de la directive 98/5/CE ont l’autorisation de continuer d’exercer sous leur titre professionnel d’origine à titre permanent conformément à la directive 98/5/CE à condition que l’inscription soit ininterrompue. Si un avocat exerçant sous son titre professionnel d’origine n’est plus inscrit, le droit national ou les termes de tout accord ultérieur entre le Royaume-Uni et la Suisse s’appliquent si cet avocat cherche à se réinscrire.
 
-<sup>3.</sup> Les parties continuent d’appliquer entre elles la directive 86/653/CEE[^14] du Conseil en ce qui concerne les agents commerciaux indépendants quant aux individus établis au Royaume-Uni ou en Suisse qui ont conclu des accords couverts par cette directive en tant qu’agents indépendants avant la date spécifiée, et ce, jusqu’à la conclusion de cet accord.
+<sup>3.</sup> Les parties continuent d’appliquer entre elles la directive 86/653/CEE[^11] du Conseil en ce qui concerne les agents commerciaux indépendants quant aux individus établis au Royaume-Uni ou en Suisse qui ont conclu des accords couverts par cette directive en tant qu’agents indépendants avant la date spécifiée, et ce, jusqu’à la conclusion de cet accord.
 
 ###### Art. 30a Prestataires de services dans une profession réglementée
 
@@ -601,7 +577,7 @@ Chômage (série U):
 
 ## Partie II Actes juridiques auxquels il est fait référence
 
-Règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale[^15], modifié par:
+Règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale[^12], modifié par:
 
 - – le règlement (CE) n<sup>o</sup> 988/2009 du Parlement européen et du Conseil du 16 septembre 2009,
 - – le règlement (UE) n<sup>o</sup> 1244/2010 de la Commission du 9 décembre 2010,
@@ -609,7 +585,7 @@ Règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil du 2
 - – le règlement (UE) n<sup>o</sup> 1224/2012 de la Commission du 18 décembre 2012,
 - – le règlement (UE) n<sup>o</sup> 517/2013 du Conseil du 13 mai 2013.
 
-Règlement (CE) n<sup>o</sup> 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) n<sup>o</sup> 883/2004 portant sur la coordination des systèmes de sécurité sociale[^16], modifié par:
+Règlement (CE) n<sup>o</sup> 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) n<sup>o</sup> 883/2004 portant sur la coordination des systèmes de sécurité sociale[^13], modifié par:
 
 - – le règlement (UE) n<sup>o</sup> 1244/2010 de la Commission du 9 décembre 2010,
 - – le règlement (UE) n<sup>o</sup> 465/2012 du Parlement européen et du Conseil du 22 mai 2012,
@@ -664,7 +640,7 @@ Toutes les demandes de pensions complémentaires versées conformément à l’a
 
 ### Suisse
 
-Toutes les demandes de rentes de vieillesse, de survivants et d’invalidité au titre du régime de base (loi fédérale sur l’assurance vieillesse et survivants[^17] et loi fédérale sur l’assurance invalidité[^18]) ainsi que les rentes de vieillesse au titre du régime obligatoire de prévoyance professionnelle (loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité[^19]).»;
+Toutes les demandes de rentes de vieillesse, de survivants et d’invalidité au titre du régime de base (loi fédérale sur l’assurance vieillesse et survivants[^14] et loi fédérale sur l’assurance invalidité[^15]) ainsi que les rentes de vieillesse au titre du régime obligatoire de prévoyance professionnelle (loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité[^16]).»;
 
 - g) À l’*annexe VIII, partie 2*, le texte suivant est ajouté:
 
@@ -776,17 +752,14 @@ Aux fins du présent Accord, les dispositions du **règlement (CE) n****<sup>o</
 [^3]: RS 0.142.112.681
 [^4]: JO C 23 du 28.1.1983, p. 1
 [^5]: JO C 306 du 17.12.2007, p. 270
-[^6]: Il est entendu que «écrit» englobe la forme électronique.
-[^7]: Directive 2005/36/CE du Parlement européen et du Conseil du 7 septembre 2005 relative à la reconnaissance des qualifications professionnelles (JO L 255 du 30.9.2005, p. 22)
-[^8]: Directive 77/249/CEE du Conseil du 22 mars 1977 tendant à faciliter l’exercice effectif de la libre prestation de services par les avocats (JO L 78 du 26.3.1977, p. 17)
-[^9]: Règlement(CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 sur la coordination des systèmes de sécurité sociale (JO L 166 du 30.4.2004, p. 1)
-[^10]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (JO L 284 du 30.10.2009, p. 1)
-[^11]: Les Parties contractantes ont décidé, par la D no 1/2021, adoptée par le Comité mixte le 4 août 2021, que les dispositions de la partie III de l’accord relatives à la coordination des systèmes de sécurité sociale s’appliquent aux ressortissants des États membres de l’Union européenne à partir du 1er janvier 2021 (RO 2021 709).
-[^12]: Directive 98/5/CE du Parlement européen et du Conseil du 16 février 1998 visant à faciliter l’exercice permanent de la profession d’avocat dans un État membre autre que celui où la qualification a été acquise (JO L 77 du 14.3.1998, p. 36)
-[^13]: Directive 74/556/CEE du Conseil du 4 juin 1974 relative aux modalités des mesures transitoires dans le domaine des activités relevant du commerce et de la distribution des produits toxiques et des activités comportant l’utilisation professionnelle de ces produits, y compris les activités d’intermédiaires (JO L 307 du 18.11.1974, p. 1)
-[^14]: Directive 86/653/CEE du Conseil du 18 décembre 1986 relative à la coordination des droits des États membres concernant les agents commerciaux indépendants (JO L 382 du 31.12.1986, p. 17)
-[^15]: RS 0.831.109.268.1
-[^16]: RS 0.831.109.268.11
-[^17]: RS 831.10
-[^18]: RS 831.20
-[^19]: RS 831.40
+[^6]: Le 13 nov. 2025, les deux parties ont convenu de ne pas prolonger l’art. 23, par. 2. En conséquence, les art. 23 et 24 de l’accord ne sont plus applicables depuis le 1er janv. 2026 (RO 2026 4).
+[^7]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (JO L 284 du 30.10.2009, p. 1)
+[^8]: Les Parties contractantes ont décidé, par la D no 1/2021, adoptée par le Comité mixte le 4 août 2021, que les dispositions de la partie III de l’accord relatives à la coordination des systèmes de sécurité sociale s’appliquent aux ressortissants des États membres de l’Union européenne à partir du 1er janvier 2021 (RO 2021 709).
+[^9]: Directive 98/5/CE du Parlement européen et du Conseil du 16 février 1998 visant à faciliter l’exercice permanent de la profession d’avocat dans un État membre autre que celui où la qualification a été acquise (JO L 77 du 14.3.1998, p. 36)
+[^10]: Directive 74/556/CEE du Conseil du 4 juin 1974 relative aux modalités des mesures transitoires dans le domaine des activités relevant du commerce et de la distribution des produits toxiques et des activités comportant l’utilisation professionnelle de ces produits, y compris les activités d’intermédiaires (JO L 307 du 18.11.1974, p. 1)
+[^11]: Directive 86/653/CEE du Conseil du 18 décembre 1986 relative à la coordination des droits des États membres concernant les agents commerciaux indépendants (JO L 382 du 31.12.1986, p. 17)
+[^12]: RS 0.831.109.268.1
+[^13]: RS 0.831.109.268.11
+[^14]: RS 831.10
+[^15]: RS 831.20
+[^16]: RS 831.40
