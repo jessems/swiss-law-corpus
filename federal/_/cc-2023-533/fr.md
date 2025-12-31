@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/533"
 title: "Ordonnance du 6 septembre 2023 sur le quota des films européens et les investissements dans le cinéma suisse (OQICin)"
 short: "OQICin"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/533/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-533-20240101-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/533/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-533-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur le quota des films européens et les investissements dans le 
 
 (OQICin)
 
-du 6 septembre 2023 (État le 1<sup>er</sup> janvier 2024)
+du 6 septembre 2023 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -158,9 +158,20 @@ Les sociétés de production sont considérées comme tiers indépendants si ell
 
 ## Section 2 Dépenses imputables
 
-###### Art. 10 Dépenses imputables affectées à des films
+###### Art. 10[^7] Dépenses imputables affectées à des films
 
-Seules sont imputables les dépenses visées à l’art. 24*c*, al. 1 et 2, let. a à c, LCin affectées à des films éligibles.
+<sup>1</sup> Seules sont imputables les dépenses visées à l’art. 24*c*, al. 1 et 2, let. a à c, LCin affectées à des films éligibles.
+
+<sup>2</sup> Lorsqu’une entreprise soumise à l’obligation d’investir effectue des versements avant qu’il soit possible de confirmer l’origine suisse d’un film au sens de l’art. 8, l’OFC vérifie, sur demande, l’imputabilité de ces dépenses.
+
+<sup>3</sup>
+
+L’OFC confirme que les dépenses sont imputables si les conditions suivantes sont réunies:
+
+- a. les dépenses concernent un film potentiellement éligible;
+- b. elles sont destinées à l’écriture, par un auteur indépendant ayant son domicile en Suisse, d’un scénario ou d’un document servant au tournage d’un film ou au développement d’un projet de film par un réalisateur indépendant ayant son domicile en Suisse;
+- c. elles sont versées à des auteurs, à des réalisateurs ou à des sociétés de production ayant leur siège ou leur domicile en Suisse, et
+- d. leur montant est conforme aux usages de la branche.
 
 ###### Art. 11 Dépenses imputables affectées à l’acquisition (art. 24c, al. 1 et 2, let. a, LCin)
 
@@ -420,7 +431,7 @@ Ne doivent pas communiquer les visionnements payés les entreprises qui:
 
 <sup>1</sup> L’OFC peut demander des renseignements et des pièces justificatives supplémentaires, et se renseigner auprès des autorités cantonales et fédérales.
 
-<sup>2</sup> Si les comptes annuels, les relevés visés à l’art. 20, les décomptes intermédiaires visés à l’art. 30 ou les décomptes concernant les dépenses pour les films d’origine suisse ne sont pas contrôlés par une personne ou une société fiduciaire indépendante agréée en qualité d’expert-réviseur au sens de la loi du 16 décembre 2005 sur la surveillance de la révision[^7], l’OFC peut faire contrôler sur place les information de l’entreprise par une entreprise de révision indépendante.
+<sup>2</sup> Si les comptes annuels, les relevés visés à l’art. 20, les décomptes intermédiaires visés à l’art. 30 ou les décomptes concernant les dépenses pour les films d’origine suisse ne sont pas contrôlés par un réviseur indépendant agréé au sens de la loi du 16 décembre 2005 sur la surveillance de la révision[^8], l’OFC peut faire contrôler sur place les informations de l’entreprise par une entreprise de révision indépendante.[^9]
 
 <sup>3</sup> Le contrôle des comptes effectué par un réviseur étranger est considéré comme équivalent à un contrôle effectué par un réviseur suisse si les exigences auxquelles le réviseur est soumis dans le pays concerné sont comparables aux exigences auxquelles les réviseurs suisses sont soumis, notamment en matière d’indépendance et d’impartialité. L’OFC peut demander une confirmation du réviseur à ce sujet.
 
@@ -432,7 +443,7 @@ Ne doivent pas communiquer les visionnements payés les entreprises qui:
 
 <sup>1</sup> Les chiffres commerciaux communiquées à l’OFC ou obtenues par lui, notamment les informations sur les recettes brutes, sur les charges d’exploitation et sur les investissements effectués ainsi que le nombre de visionnements payés, sont confidentielles.
 
-<sup>2</sup> Elles ne peuvent être consultées qu’avec l’accord de l’entreprise qui les a fournies, sous réserve des dispositions relatives à la consultation des pièces dans le cadre d’une procédure administrative conforme à la loi fédérale du 20 décembre 1968 sur la procédure administrative[^8].
+<sup>2</sup> Elles ne peuvent être consultées qu’avec l’accord de l’entreprise qui les a fournies, sous réserve des dispositions relatives à la consultation des pièces dans le cadre d’une procédure administrative conforme à la loi fédérale du 20 décembre 1968 sur la procédure administrative[^10].
 
 <sup>3</sup> Les art. 35 et 37 sont réservés.
 
@@ -459,11 +470,11 @@ L’OFC publie chaque année:
 
 ###### Art. 38 Modification d’un autre acte
 
-…[^9]
+…[^11]
 
 ###### Art. 39 Dispositions transitoires
 
-<sup>1</sup> L’obligation de promouvoir le cinéma suisse incombant aux diffuseurs de programmes de télévision nationaux ou destinés aux régions linguistiques est régie jusqu’au 31 décembre 2023 par l’art. 7 LRTV[^10] dans sa version du 26 septembre 2014[^11]. Le contrôle en incombe à l’Office fédéral de la communication.
+<sup>1</sup> L’obligation de promouvoir le cinéma suisse incombant aux diffuseurs de programmes de télévision nationaux ou destinés aux régions linguistiques est régie jusqu’au 31 décembre 2023 par l’art. 7 LRTV[^12] dans sa version du 26 septembre 2014[^13]. Le contrôle en incombe à l’Office fédéral de la communication.
 
 <sup>2</sup> Les dépenses prises en compte par l’Office fédéral de la communication en vertu de l’art. 7, al. 2, LRTV dans sa version du 26 septembre 2014 ne sont pas imputables comme dépenses au sens de la LCin.
 
@@ -483,8 +494,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2024.
 [^4]: RS 0.784.405
 [^5]: RS 0.443.2
 [^6]: RS 0.443.3
-[^7]: RS 221.302
-[^8]: RS 172.021
-[^9]: La mod. peut être consultée au RO 2023 533.
-[^10]: RS 784.40
-[^11]: RO 2016 2131
+[^7]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 819).
+[^8]: RS 221.302
+[^9]: Nouvelle teneur selon le ch. I de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 819).
+[^10]: RS 172.021
+[^11]: La mod. peut être consultée au RO 2023 533.
+[^12]: RS 784.40
+[^13]: RO 2016 2131

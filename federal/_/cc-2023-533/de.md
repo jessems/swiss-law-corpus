@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/533"
 title: "Verordnung vom 6. September 2023 über die Quote für europäische Filme und Investitionen in das Schweizer Filmschaffen (FQIV)"
 short: "FQIV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/533/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2023-533-20240101-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/533/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2023-533-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Quote für europäische Filme und Investitionen in das 
 
 (FQIV)
 
-vom 6. September 2023 (Stand am 1. Januar 2024)
+vom 6. September 2023 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -158,11 +158,22 @@ Produktionsfirmen gelten als unabhängige Dritte, wenn sie zusätzlich die folge
 
 ## 2. Abschnitt: Anrechenbare Aufwendungen
 
-###### Art. 10 Anrechenbare Aufwendungen für Filme
+###### Art. 10[^7] Anrechenbare Aufwendungen für Filme
 
-Anrechenbar sind ausschliesslich Aufwendungen nach Artikel 24*c* Absätze 1 und 2 Buchstaben a–c FiG für anrechenbare Filme.
+<sup>1</sup> Anrechenbar sind ausschliesslich Aufwendungen nach Artikel 24*c* Absätze 1 und 2 Buchstaben a–c FiG für anrechenbare Filme.
 
-###### Art. 11 Anrechenbare Aufwendungen für den Ankauf (Art. 24c Abs. 1 und 2 Bst. a FiG)
+<sup>2</sup> Werden von einem investitionspflichtigen Unternehmen Zahlungen geleistet, bevor die schweizerische Herkunft des Films nach Artikel 8 bestätigt werden kann, so prüft das BAK auf Gesuch hin, ob diese Zahlungen als Aufwendungen anrechenbar sind.
+
+<sup>3</sup>
+
+Das BAK bestätigt die Anrechenbarkeit, wenn die Zahlungen:
+
+- a. einen potenziell anrechenbaren Film betreffen;
+- b. für das Schreiben eines Drehbuchs oder einer Drehvorlage durch unabhängige Autorinnen oder Autoren mit Wohnsitz in der Schweiz oder für die Entwicklung von Filmprojekten durch unabhängige Regisseurinnen oder Regisseure mit Wohnsitz in der Schweiz bestimmt sind;
+- c. an Autorinnen und Autoren, Regisseurinnen und Regisseure oder Produktionsunternehmen mit Wohnsitz beziehungsweise Sitz in der Schweiz fliessen; und
+- d. betragsmässig innerhalb des branchenüblichen Rahmens liegen.
+
+###### Art. 11 Anrechenbare Aufwendungen für Filme (Art. 24c Abs. 1 und 2 Bst. a FiG)
 
 <sup>1</sup> Als Aufwendung für den Ankauf anrechenbar ist das Entgelt, das einem unabhängigen Dritten für die zeitlich und örtlich beschränkte Nutzung eines unabhängig produzierten Films im eigenen Medienangebot bezahlt wird.
 
@@ -420,7 +431,7 @@ Nach Ablauf der vierjährigen Investitionsperiode verfügt das BAK eine allfäll
 
 <sup>1</sup> Das BAK kann zusätzliche Auskünfte und Belege verlangen und Auskünfte bei kantonalen Behörden und Bundesbehörden einholen.
 
-<sup>2</sup> Sind die Jahresrechnung, die Aufstellungen nach Artikel 20, die Zwischenabrechnungen nach Artikel 30 oder die Abrechnungen über Aufwendungen für Filme schweizerischer Herkunft nicht durch eine unabhängige und als Revisorin nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^7] zugelassene Person oder Treuhandfirma geprüft, so kann das BAK die Angaben des Unternehmens durch ein unabhängiges Revisionsunternehmen vor Ort prüfen lassen.
+<sup>2</sup> Sind die Jahresrechnung, die Aufstellungen nach Artikel 20, die Zwischenabrechnungen nach Artikel 30 oder die Abrechnungen über Aufwendungen für Filme schweizerischer Herkunft nicht durch eine unabhängige und nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^8] zugelassene Revisorin geprüft, so kann das BAK die Angaben des Unternehmens durch ein unabhängiges Revisionsunternehmen vor Ort prüfen lassen.[^9]
 
 <sup>3</sup> Prüfungen von Abschlüssen durch ausländische Revisorinnen oder Revisoren gelten als gleichwertig, wenn die Anforderungen, die im entsprechenden Land an sie gestellt werden, vergleichbar sind mit den Anforderungen, die an schweizerische Revisorinnen und Revisoren gestellt werden, namentlich hinsichtlich Unabhängigkeit und Unbefangenheit. Das BAK kann eine entsprechende Bestätigung der Revisorin oder des Revisors verlangen.
 
@@ -432,7 +443,7 @@ Nach Ablauf der vierjährigen Investitionsperiode verfügt das BAK eine allfäll
 
 <sup>1</sup> Die dem BAK gemeldeten oder von ihm eingeholten Geschäftszahlen, namentlich Angaben über die Bruttoeinnahmen, den Betriebsaufwand und die getätigten Aufwendungen sowie die Anzahl bezahlter Abrufe, sind vertraulich.
 
-<sup>2</sup> Sie können, unter Vorbehalt der Bestimmungen über die Akteneinsicht im Verwaltungsverfahren nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^8], nur mit Einverständnis des Unternehmens, von dem sie stammen, eingesehen werden.
+<sup>2</sup> Sie können, unter Vorbehalt der Bestimmungen über die Akteneinsicht im Verwaltungsverfahren nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^10], nur mit Einverständnis des Unternehmens, von dem sie stammen, eingesehen werden.
 
 <sup>3</sup> Artikel 35 und 37 sind vorbehalten.
 
@@ -459,11 +470,11 @@ Das BAK publiziert jährlich:
 
 ###### Art. 38 Änderung eines anderen Erlasses
 
-…[^9]
+…[^11]
 
 ###### Art. 39 Übergangsbestimmungen
 
-<sup>1</sup> Die Pflicht von Fernsehveranstaltern mit einem nationalen oder sprachregionalen Programmangebot zur Förderung des Schweizer Films richtet sich bis zum 31. Dezember 2023 nach Artikel 7 RTVG[^10] in der Fassung vom 26. September 2014[^11]. Zuständig für die Kontrolle ist das Bundesamt für Kommunikation.
+<sup>1</sup> Die Pflicht von Fernsehveranstaltern mit einem nationalen oder sprachregionalen Programmangebot zur Förderung des Schweizer Films richtet sich bis zum 31. Dezember 2023 nach Artikel 7 RTVG[^12] in der Fassung vom 26. September 2014[^13]. Zuständig für die Kontrolle ist das Bundesamt für Kommunikation.
 
 <sup>2</sup> Aufwendungen, die gestützt auf Artikel 7 Absatz 2 RTVG in der Fassung vom 26. September 2014 vom Bundesamt für Kommunikation angerechnet wurden, sind nicht als Aufwendungen nach dem FiG anrechenbar.
 
@@ -483,8 +494,10 @@ Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 [^4]: SR 0.784.405
 [^5]: SR 0.443.2
 [^6]: SR 0.443.3
-[^7]: SR 221.302
-[^8]: SR 172.021
-[^9]: Die Änderung kann unter AS 2023 533 konsultiert wird.
-[^10]: SR 784.40
-[^11]: AS 2016 2131
+[^7]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 819).
+[^8]: SR 221.302
+[^9]: Fassung gemäss Ziff. I der V vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 819).
+[^10]: SR 172.021
+[^11]: Die Änderung kann unter AS 2023 533 konsultiert wird.
+[^12]: SR 784.40
+[^13]: AS 2016 2131
