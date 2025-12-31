@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Legge federale del 21 giugno 1996 sull'imposizione degli oli minerali (LIOm)"
 short: "LIOm"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20250101-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20260101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’imposizione degli oli minerali
 
 (LIOm)
 
-del 21 giugno 1996 (Stato 1° gennaio 2025)
+del 21 giugno 1996 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -300,15 +300,17 @@ Il Consiglio federale può accordare l’esenzione totale o parziale dall’impo
 - a. sugli idrocarburi gassosi provenienti dal travaso di carburante, convogliati in un deposito autorizzato al fine di recuperarli allo stato liquido;
 - b. sulle merci tassate, nuovamente immesse in un deposito autorizzato e per le quali, entro 30 giorni dalla data d’esigibilità dell’imposta, il depositario presenta una domanda di restituzione.
 
-<sup>1bis</sup> L’imposta riscossa sui carburanti utilizzati da imprese di trasporto concessionarie della Confederazione è restituita integralmente o in parte.[^23]
+<sup>1bis</sup> Dal 1° gennaio 2026 la restituzione dell’imposta decade per i veicoli impiegati nel traffico locale dalle imprese di trasporto concessionarie della Confederazione.[^23]
 
-<sup>1ter</sup> La parte d’imposta riscossa sul carburante utilizzato dai veicoli adibiti alla preparazione di piste e destinata a compiti e spese connessi alla circolazione stradale è restituita.[^24]
+<sup>1ter</sup> Al di fuori del traffico locale, l’imposta può essere restituita dal 1° gennaio 2030 soltanto alle imprese di trasporto concessionarie della Confederazione che dimostrano l’impossibilità, per ragioni topografiche, di impiegare sulle linee interessate autobus con un sistema di propulsione a energie rinnovabili e a impatto zero sul CO<sub>2</sub>.[^24]
 
-<sup>2</sup> Il supplemento fiscale sugli oli minerali è restituito se il carburante è stato utilizzato per l’agricoltura, la silvicoltura, l’estrazione di pietra da taglio naturale, il trasporto di viaggiatori da parte di imprese di navigazione concessionarie della Confederazione o la pesca professionale.[^25]
+<sup>1quater</sup> La parte d’imposta riscossa sul carburante utilizzato dai veicoli adibiti alla preparazione di piste e destinata a compiti e spese connessi alla circolazione stradale è restituita.[^25]
+
+<sup>2</sup> Il supplemento fiscale sugli oli minerali è restituito se il carburante è stato utilizzato per l’agricoltura, la silvicoltura, l’estrazione di pietra da taglio naturale, il trasporto di viaggiatori da parte di imprese di navigazione concessionarie della Confederazione o la pesca professionale.[^26]
 
 <sup>3</sup> Il Dipartimento federale delle finanze può autorizzare la restituzione dell’imposta se è comprovata una necessità economica e se la merce è stata utilizzata per uno scopo d’interesse generale.
 
-<sup>3bis</sup> ...[^26]
+<sup>3bis</sup> ...[^27]
 
 <sup>4</sup> Il Consiglio federale disciplina la procedura di restituzione. Gli importi di poco conto non sono restituiti.
 
@@ -328,7 +330,7 @@ Il Consiglio federale può accordare l’esenzione totale o parziale dall’impo
 
 <sup>2</sup> Il Consiglio federale fissa i termini di presentazione della dichiarazione fiscale periodica.
 
-###### Art. 20a[^27] Miscele di carburanti
+###### Art. 20a[^28] Miscele di carburanti
 
 <sup>1</sup>
 
@@ -350,7 +352,7 @@ All’atto della dichiarazione delle miscele di carburanti rinnovabili e altri c
 
 <sup>2</sup> Negli altri casi l’importo dell’imposta è fissato dall’autorità fiscale.
 
-<sup>2bis</sup> L’importo dell’imposta può essere stabilito sotto forma di decisione individuale automatizzata ai sensi dell’articolo 21 della legge federale del 25 settembre 2020[^28] sulla protezione dei dati.[^29]
+<sup>2bis</sup> L’importo dell’imposta può essere stabilito sotto forma di decisione individuale automatizzata ai sensi dell’articolo 21 della legge federale del 25 settembre 2020[^29] sulla protezione dei dati.[^30]
 
 <sup>3</sup> La dichiarazione fiscale è vincolante per l’estensore quale base per determinare l’importo dell’imposta. È fatto salvo l’esito di un controllo ufficiale.
 
@@ -371,7 +373,7 @@ La Direzione generale delle dogane può esigere una garanzia:
 - a. se la persona soggetta all’imposta è in ritardo con il pagamento o
 - b. se il diritto all’imposta appare compromesso per altri motivi.
 
-<sup>2</sup> La decisione concernente la prestazione di garanzie è immediatamente esecutoria. Essa è parificata a un decreto di sequestro a tenore dell’articolo 274 della legge federale dell’11 aprile 1889[^30] sull’esecuzione e sul fallimento; l’opposizione al decreto di sequestro è esclusa.
+<sup>2</sup> La decisione concernente la prestazione di garanzie è immediatamente esecutoria. Essa è parificata a un decreto di sequestro a tenore dell’articolo 274 della legge federale dell’11 aprile 1889[^31] sull’esecuzione e sul fallimento; l’opposizione al decreto di sequestro è esclusa.
 
 ###### Art. 24 Riscossione posticipata e restituzione dell’imposta
 
@@ -477,7 +479,7 @@ La validità della garanzia si estingue:
 
 <sup>1</sup> Contro le decisioni di prima istanza della Direzione generale delle dogane può essere fatta opposizione entro 30 giorni. Ne sono escluse le decisioni concernenti la prestazione di garanzie.
 
-<sup>2</sup> Le disposizioni relative alla procedura di ricorso amministrativo (art. 51 segg. della L del 20 dic. 1968[^31] sulla procedura amministrativa) si applicano per analogia alla procedura d’opposizione.
+<sup>2</sup> Le disposizioni relative alla procedura di ricorso amministrativo (art. 51 segg. della L del 20 dic. 1968[^32] sulla procedura amministrativa) si applicano per analogia alla procedura d’opposizione.
 
 ###### Art. 35 Ricorso alle direzioni di circondario e alla Direzione generale delle dogane
 
@@ -486,15 +488,15 @@ La validità della garanzia si estingue:
 Le decisioni degli uffici doganali possono essere impugnate:
 
 - a. in caso di imposizione definitiva all’importazione e all’esportazione, entro 60 giorni con ricorso alla direzione di circondario;
-- b. negli altri casi, entro 30 giorni con ricorso alla Direzione generale delle dogane.[^32]
+- b. negli altri casi, entro 30 giorni con ricorso alla Direzione generale delle dogane.[^33]
 
-<sup>2</sup> Le decisioni di prima istanza delle direzioni di circondario possono essere impugnate entro 30 giorni mediante ricorso alla Direzione generale delle dogane.[^33]
+<sup>2</sup> Le decisioni di prima istanza delle direzioni di circondario possono essere impugnate entro 30 giorni mediante ricorso alla Direzione generale delle dogane.[^34]
 
-###### Art. 36[^34]
+###### Art. 36[^35]
 
 ###### Art. 37 Ricorso contro le decisioni concernenti la prestazione di garanzie
 
-<sup>1</sup> ...[^35]
+<sup>1</sup> ...[^36]
 
 <sup>2</sup> Il ricorso contro le decisioni concernenti la prestazione di garanzie non ha effetto sospensivo.
 
@@ -502,18 +504,18 @@ Le decisioni degli uffici doganali possono essere impugnate:
 
 ###### Art. 38 Messa in pericolo o sottrazione dell’imposta
 
-<sup>1</sup> Chiunque, intenzionalmente o per negligenza, sottrae o compromette l’imposta o procura o cerca di procurare un profitto fiscale indebito a sé o a un terzo, è punito con la multa sino al quintuplo dell’imposta sottratta o compromessa o dell’indebito profitto. È fatta salva l’applicazione degli articoli 14 a 16 della legge federale del 22 marzo 1974[^36] sul diritto penale amministrativo.
+<sup>1</sup> Chiunque, intenzionalmente o per negligenza, sottrae o compromette l’imposta o procura o cerca di procurare un profitto fiscale indebito a sé o a un terzo, è punito con la multa sino al quintuplo dell’imposta sottratta o compromessa o dell’indebito profitto. È fatta salva l’applicazione degli articoli 14 a 16 della legge federale del 22 marzo 1974[^37] sul diritto penale amministrativo.
 
 <sup>2</sup>
 
-In caso di circostanze aggravanti, il massimo della multa comminata è aumentato della metà. Può inoltre essere inflitta una pena detentiva sino a tre anni.[^37] Sono reputate circostanze aggravanti:
+In caso di circostanze aggravanti, il massimo della multa comminata è aumentato della metà. Può inoltre essere inflitta una pena detentiva sino a tre anni.[^38] Sono reputate circostanze aggravanti:
 
 - a. il fatto di reclutare più persone per commettere un’infrazione;
 - b. il fatto di commettere infrazioni per mestiere o abitualmente.
 
 <sup>3</sup> Se non può essere accertato esattamente, l’importo dell’imposta sottratto o compromesso è stimato dall’autorità fiscale.
 
-<sup>4</sup> Se un atto costituisce in pari tempo una messa in pericolo o sottrazione dell’imposta e un’infrazione ad altri disposti federali concernenti tributi, che l’UDSC è tenuto a perseguire, si applica la pena corrispondente all’infrazione più grave; tale pena può essere adeguatamente aumentata.[^38]
+<sup>4</sup> Se un atto costituisce in pari tempo una messa in pericolo o sottrazione dell’imposta e un’infrazione ad altri disposti federali concernenti tributi, che l’UDSC è tenuto a perseguire, si applica la pena corrispondente all’infrazione più grave; tale pena può essere adeguatamente aumentata.[^39]
 
 ###### Art. 39 Ricettazione fiscale
 
@@ -523,17 +525,17 @@ Chiunque acquista, accetta in dono, in pegno o altrimenti in custodia, occulta, 
 
 Chiunque, intenzionalmente o per negligenza, omette le registrazioni prescritte nell’articolo 31 o le effettua solo in modo lacunoso oppure omette totalmente o parzialmente di fare periodicamente rapporto all’autorità fiscale, è punito con la multa sino a 10 000 franchi.
 
-###### Art. 41[^39] Inosservanza di prescrizioni d’ordine
+###### Art. 41[^40] Inosservanza di prescrizioni d’ordine
 
 Chiunque, intenzionalmente o per negligenza, disattende una prescrizione della presente legge o di un disposto esecutivo, un’istruzione emanata in virtù di tali prescrizioni o una singola decisione notificatagli sotto comminatoria della pena prevista nel presente articolo, è punito con la multa sino a 5000 franchi.
 
 ###### Art. 42 Relazione con la legge federale sul diritto penale amministrativo
 
-<sup>1</sup> Le infrazioni sono perseguite e giudicate conformemente alla legge federale del 22 marzo 1974[^40] sul diritto penale amministrativo.
+<sup>1</sup> Le infrazioni sono perseguite e giudicate conformemente alla legge federale del 22 marzo 1974[^41] sul diritto penale amministrativo.
 
-<sup>2</sup> L’autorità competente per perseguire e giudicare è l’UDSC.[^41]
+<sup>2</sup> L’autorità competente per perseguire e giudicare è l’UDSC.[^42]
 
-###### Art. 43[^42]
+###### Art. 43[^43]
 
 # Sezione 10: Disposizioni transitorie
 
@@ -571,7 +573,7 @@ Le domande di restituzione per le merci assoggettate all’aliquota di favore e 
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1997[^43]
+Data dell’entrata in vigore: 1° gennaio 1997[^44]
 
 Allegato 1
 
@@ -813,13 +815,13 @@ Allegato 1a
 | 2110 | – – – destinato a essere utilizzato come carburante | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
 |  | – – altri: |  |  |  |  |  |
 | 2910 | – – – destinati a essere utilizzati come carburante | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
-| **[1]**RS **632.10** allegato; giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS **170.512**), la tariffa generale e le sue modifiche non sono pubblicate nella RU. Il testo può essere consultato all’indirizzo www.bazg.admin.ch. Le modifiche sono pure riprese nella tariffa doganale, consultabile all’indirizzo www.tares.ch.**[2]**Imposta sugli oli minerali e supplemento fiscale sugli oli minerali. |  |  |  |  |  |  |
+| **[1]**RS **632.10** allegato; giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS **170.512**), la tariffa generale e le sue modifiche non sono pubblicate nella RU. Il testo può essere consultato all’indirizzo www.bazg.admin.ch . Le modifiche sono pure riprese nella tariffa doganale, consultabile all’indirizzo www.tares.ch .**[2]**Imposta sugli oli minerali e supplemento fiscale sugli oli minerali. |  |  |  |  |  |  |
 
 Allegato 2
 
 # Diritto vigente: modifica
 
-...[^44]
+...[^45]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta l’all. n. 3 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
@@ -843,25 +845,26 @@ Allegato 2
 [^20]: Introdotta dall’all. n. II 6 della LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
 [^21]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
 [^22]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
-[^23]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
-[^24]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
-[^25]: Nuovo testo giusta l’all. n. 2 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 al 31 dic. 2030 (RU 2024 376; FF 2022 2651).
-[^26]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Abrogato dall’all. n. 2 della LF del 15 mar. 2024, con effetto dal 1° gen. 2025 al 31 dic. 2030 (RU 2024 376; FF 2022 2651).
-[^27]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta l’all. n. 2 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 al 31 dic. 2030 (RU 2024 376; FF 2022 2651).
-[^28]: RS 235.1
-[^29]: Introdotto dall’all. 1 n. II 52 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^30]: RS 281.1
-[^31]: RS 172.021
-[^32]: Nuovo testo giusta l’all. n. 3 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2008 579; FF 2006 3889).
-[^33]: Nuovo testo giusta l’all. n. 55 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^34]: Abrogato dall’all. n. 55 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^23]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951). Nuovo testo giusta l'all. n. 2 della LF del 15 mar. 2024, in vigore dal 1° gen. 2026 (RU 2024 376).
+[^24]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951). Nuovo testo giusta l'all. n. 2 della LF del 15 mar. 2024, in vigore dal 1° gen. 2026 (RU 2024 376).
+[^25]: Originario cpv. 1ter. Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
+[^26]: Nuovo testo giusta l’all. n. 2 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 al 31 dic. 2030 (RU 2024 376; FF 2022 2651).
+[^27]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Abrogato dall’all. n. 2 della LF del 15 mar. 2024, con effetto dal 1° gen. 2025 al 31 dic. 2030 (RU 2024 376; FF 2022 2651).
+[^28]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta l’all. n. 2 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 al 31 dic. 2030 (RU 2024 376; FF 2022 2651).
+[^29]: RS 235.1
+[^30]: Introdotto dall’all. 1 n. II 52 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^31]: RS 281.1
+[^32]: RS 172.021
+[^33]: Nuovo testo giusta l’all. n. 3 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^34]: Nuovo testo giusta l’all. n. 55 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^35]: Abrogato dall’all. n. 55 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^36]: RS 313.0
-[^37]: Nuovo testo del per. giusta il n. I 8 della LF del 17 dic. 2021 che adegua il diritto penale accessorio alla nuova disciplina delle sanzioni, in vigore dal 1° lug. 2023 (RU 2023 254; FF 2018 2345).
-[^38]: Nuovo testo giusta il n. I 22 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^39]: Nuovo testo giusta il n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2020 (RU 2008 579; FF 2006 3889).
-[^40]: RS 313.0
-[^41]: Nuovo testo giusta il n. I 22 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^42]: Abrogato dall’all. n. 9 della L del 18 mar. 2005 sulle dogane, con effetto dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^43]: DCF del 20 nov. 1996.
-[^44]: Le mod. possono essere consultate alla RU 1996 3371.
+[^36]: Abrogato dall’all. n. 55 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^37]: RS 313.0
+[^38]: Nuovo testo del per. giusta il n. I 8 della LF del 17 dic. 2021 che adegua il diritto penale accessorio alla nuova disciplina delle sanzioni, in vigore dal 1° lug. 2023 (RU 2023 254; FF 2018 2345).
+[^39]: Nuovo testo giusta il n. I 22 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^40]: Nuovo testo giusta il n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2020 (RU 2008 579; FF 2006 3889).
+[^41]: RS 313.0
+[^42]: Nuovo testo giusta il n. I 22 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^43]: Abrogato dall’all. n. 9 della L del 18 mar. 2005 sulle dogane, con effetto dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^44]: DCF del 20 nov. 1996.
+[^45]: Le mod. possono essere consultate alla RU 1996 3371.

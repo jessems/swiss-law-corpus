@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Loi du 21 juin 1996 sur l'imposition des huiles minérales (Limpmin)"
 short: "Limpmin"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20250101-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20260101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur l’imposition des huiles minérales
 
 (Limpmin)
 
-du 21 juin 1996 (État le 1<sup>er</sup> janvier 2025)
+du 21 juin 1996 (État le 1<sup>er</sup> janvier 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -300,15 +300,17 @@ Est remboursé l’impôt prélevé:
 - a. sur les vapeurs d’hydrocarbures qui proviennent du transbordement de carburants et qui sont réacheminées vers un entrepôt agréé en vue de leur récupération sous forme liquide;
 - b. sur les marchandises qui sont réacheminées vers un entrepôt agréé si, dans un délai de 30 jours à compter de la date d’exigibilité de l’impôt, l’entrepositaire présente une demande de remboursement.
 
-<sup>1bis</sup> L’impôt prélevé sur les carburants qui sont utilisés par les entreprises de transport concessionnaires de la Confédération est remboursé totalement ou en partie.[^23]
+<sup>1bis</sup> À partir du 1<sup>er</sup> janvier 2026, le remboursement de l’impôt est supprimé pour les véhicules utilisés par les entreprises de transport de trafic local concessionnaires de la Confédération.[^23]
 
-<sup>1ter</sup> La part de l’impôt prélevé sur les carburants utilisé pour les dameuses de pistes qui est destinée à des tâches et dépenses liées à la circulation routière est remboursée.[^24]
+<sup>1ter</sup> En dehors du trafic local, l’impôt ne peut être remboursé à partir du 1<sup>er</sup> janvier 2030 aux entreprises de transport concessionnaires de la Confédération que si lesdites entreprises démontrent qu’il n’est pas possible, pour des raisons liées à la topographie, de remplacer le matériel roulant utilisé pour les lignes concernées par des bus équipés d’un autre système de propulsion recourant à des sources d’énergie renouvelables et neutres du point de vue du CO<sub>2</sub>.[^24]
 
-<sup>2</sup> La surtaxe sur les huiles minérales est remboursée lorsque le carburant a été utilisé dans l’agriculture, la sylviculture, l’extraction de pierre de taille naturelle, le transport de voyageurs par des entreprises de navigation concessionnaires de la Confédération ou la pêche professionnelle.[^25]
+<sup>1quater</sup> La part de l’impôt prélevé sur les carburants utilisé pour les dameuses de pistes qui est destinée à des tâches et dépenses liées à la circulation routière est remboursée.[^25]
+
+<sup>2</sup> La surtaxe sur les huiles minérales est remboursée lorsque le carburant a été utilisé dans l’agriculture, la sylviculture, l’extraction de pierre de taille naturelle, le transport de voyageurs par des entreprises de navigation concessionnaires de la Confédération ou la pêche professionnelle.[^26]
 
 <sup>3</sup> Le Département fédéral des finances peut autoriser le remboursement de l’impôt lorsque la preuve de la nécessité économique est fournie et que la marchandise a été affectée à un usage d’intérêt général.
 
-<sup>3bis</sup> …[^26]
+<sup>3bis</sup> …[^27]
 
 <sup>4</sup> Le Conseil fédéral arrête la procédure de remboursement. Les montants insignifiants ne sont pas remboursés.
 
@@ -328,7 +330,7 @@ Est remboursé l’impôt prélevé:
 
 <sup>2</sup> Le Conseil fédéral fixe les délais de remise de la déclaration fiscale périodique.
 
-###### Art. 20a[^27] Mélanges de carburants
+###### Art. 20a[^28] Mélanges de carburants
 
 <sup>1</sup>
 
@@ -350,7 +352,7 @@ Lors de la déclaration fiscale de mélanges de carburants obtenus à partir de 
 
 <sup>2</sup> Dans les autres cas, l’autorité fiscale fixe le montant de l’impôt.
 
-<sup>2bis</sup> La fixation du montant de l’impôt peut intervenir sous la forme d’une décision individuelle automatisée selon l’art. 21 de la loi fédérale du 25 septembre 2020 sur la protection des données[^28].[^29]
+<sup>2bis</sup> La fixation du montant de l’impôt peut intervenir sous la forme d’une décision individuelle automatisée selon l’art. 21 de la loi fédérale du 25 septembre 2020 sur la protection des données[^29].[^30]
 
 <sup>3</sup> La déclaration fiscale lie son auteur et sert de base à la fixation du montant de l’impôt. Le résultat d’un contrôle officiel est réservé.
 
@@ -371,7 +373,7 @@ La Direction générale des douanes peut exiger des sûretés:
 - a. si la personne assujettie à l’impôt est en retard dans le paiement de l’impôt, ou
 - b. si le recouvrement de l’impôt paraît compromis pour d’autres motifs.
 
-<sup>2</sup> La décision de réquisition de sûretés est immédiatement exécutoire. Elle est réputée ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^30]; l’opposition à l’ordonnance de séquestre est exclue.
+<sup>2</sup> La décision de réquisition de sûretés est immédiatement exécutoire. Elle est réputée ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^31]; l’opposition à l’ordonnance de séquestre est exclue.
 
 ###### Art. 24 Perception subséquente et demande de restitution de l’impôt
 
@@ -477,7 +479,7 @@ Les sûretés cessent de déployer leurs effets:
 
 <sup>1</sup> Les décisions rendues en première instance par la Direction générale des douanes peuvent faire l’objet d’une réclamation dans un délai de 30 jours. Font exception les décisions de réquisition de sûretés.
 
-<sup>2</sup> Les dispositions de la procédure de recours (art. 51 ss de la LF du 20 déc. 1968 sur la procédure administrative[^31]) sont applicables par analogie à la procédure de réclamation.
+<sup>2</sup> Les dispositions de la procédure de recours (art. 51 ss de la LF du 20 déc. 1968 sur la procédure administrative[^32]) sont applicables par analogie à la procédure de réclamation.
 
 ###### Art. 35 Recours auprès des directions d’arrondissement et de la Direction générale des douanes
 
@@ -486,15 +488,15 @@ Les sûretés cessent de déployer leurs effets:
 Les décisions rendues par les bureaux de douane peuvent faire l’objet d’un recours:
 
 - a. dans un délai de 60 jours, auprès de la direction d’arrondissement, lorsqu’elles ont trait à la taxation définitive à l’importation ou à l’exportation;
-- b. dans un délai de 30 jours, auprès de la Direction générale des douanes, dans les autres cas.[^32]
+- b. dans un délai de 30 jours, auprès de la Direction générale des douanes, dans les autres cas.[^33]
 
-<sup>2</sup> Les décisions rendues en première instance par les directions d’arrondissement peuvent faire l’objet d’un recours, dans un délai de 30 jours, devant la Direction générale des douanes.[^33]
+<sup>2</sup> Les décisions rendues en première instance par les directions d’arrondissement peuvent faire l’objet d’un recours, dans un délai de 30 jours, devant la Direction générale des douanes.[^34]
 
-###### Art. 36[^34]
+###### Art. 36[^35]
 
 ###### Art. 37 Recours contre des décisions de réquisition de sûretés
 
-<sup>1</sup> …[^35]
+<sup>1</sup> …[^36]
 
 <sup>2</sup> Les recours contre des décisions de réquisition de sûretés n’ont pas d’effet suspensif.
 
@@ -504,18 +506,18 @@ Les décisions rendues par les bureaux de douane peuvent faire l’objet d’un 
 
 <sup>1</sup> Quiconque aura intentionnellement ou par négligence soustrait l’impôt, l’aura mis en péril, se sera procuré ou aura procuré à un tiers, ou aura tenté de le faire, un avantage fiscal illicite, sera puni d’une amende pouvant aller jusqu’au quintuple de
 
-l’impôt soustrait ou mis en péril, ou encore de l’avantage illicite. L’application des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^36] est réservée.
+l’impôt soustrait ou mis en péril, ou encore de l’avantage illicite. L’application des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^37] est réservée.
 
 <sup>2</sup>
 
-En cas de circonstances aggravantes, le maximum de l’amende est augmenté de moitié. En outre, une peine privative de liberté de trois ans au plus peut être prononcée.[^37] Sont réputés circonstances aggravantes:
+En cas de circonstances aggravantes, le maximum de l’amende est augmenté de moitié. En outre, une peine privative de liberté de trois ans au plus peut être prononcée.[^38] Sont réputés circonstances aggravantes:
 
 - a. le fait d’embaucher plusieurs personnes pour commettre une infraction;
 - b. le fait de commettre des infractions par métier ou par habitude.
 
 <sup>3</sup> Si le montant de l’impôt soustrait ou mis en péril ne peut être déterminé exactement, il sera évalué par l’autorité fiscale.
 
-<sup>4</sup> Si l’acte punissable constitue à la fois une mise en péril ou une soustraction de l’impôt et une infraction à d’autres lois ou ordonnances fédérales relatives à des redevances que l’OFDF est chargé de poursuivre, la peine applicable sera celle de l’infraction la plus grave; cette peine peut être augmentée de manière appropriée.[^38]
+<sup>4</sup> Si l’acte punissable constitue à la fois une mise en péril ou une soustraction de l’impôt et une infraction à d’autres lois ou ordonnances fédérales relatives à des redevances que l’OFDF est chargé de poursuivre, la peine applicable sera celle de l’infraction la plus grave; cette peine peut être augmentée de manière appropriée.[^39]
 
 ###### Art. 39 Recel de l’impôt
 
@@ -525,17 +527,17 @@ Quiconque acquiert, reçoit en don, prend en gage ou sous sa garde d’une quelc
 
 Quiconque aura omis, intentionnellement ou par négligence, de tenir la comptabilité prescrite à l’art. 31 ou ne l’aura tenue qu’imparfaitement, ou aura omis totalement ou partiellement de faire périodiquement rapport à l’autorité fiscale, sera puni de l’amende jusqu’à 10 000 francs.
 
-###### Art. 41[^39] Inobservation de prescriptions d’ordre
+###### Art. 41[^40] Inobservation de prescriptions d’ordre
 
 Quiconque enfreint, intentionnellement ou par négligence grave, une disposition de la présente loi, une disposition d’exécution, une instruction édictée en vertu de telles dispositions ou une décision individuelle faisant référence à la sanction prévue par le présent article, et puni d’une amende de 5000 francs au plus.
 
-###### Art. 42 Relation avec la loi fédérale sur le droit pénal administratif[^40]
+###### Art. 42 Relation avec la loi fédérale sur le droit pénal administratif[^41]
 
 <sup>1</sup> Les infractions sont poursuivies et jugées conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif.
 
-<sup>2</sup> L’autorité compétente pour poursuivre et juger est l’OFDF.[^41]
+<sup>2</sup> L’autorité compétente pour poursuivre et juger est l’OFDF.[^42]
 
-###### Art. 43[^42]
+###### Art. 43[^43]
 
 # Section 10 Dispositions transitoires
 
@@ -573,7 +575,7 @@ Les demandes de remboursement pour des marchandises pouvant être admises à un 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1997[^43]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1997[^44]
 
 Annexe 1
 
@@ -813,7 +815,7 @@ Annexe 2
 
 # Modification du droit en vigueur
 
-…[^44]
+…[^45]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
@@ -837,25 +839,26 @@ Annexe 2
 [^20]: Introduite par l’annexe ch. II 6 de la LF du 22 juin 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
 [^21]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
 [^22]: Abrogé par ch. I de la LF du 18 mars 2016, avec effet au 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
-[^23]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
-[^24]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
-[^25]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur du 1er janv. 2025 au 31 déc. 2030 (RO 2024 376; FF 2022 2651).
-[^26]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Abrogé par l’annexe ch. 2 de la LF du 15 mars 2024, avec effet du 1er janv. 2025 au 31 déc. 2030 (RO 2024 376; FF 2022 2651).
-[^27]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur du 1er janv. 2025 au 31 déc. 2030 (RO 2024 376; FF 2022 2651).
-[^28]: RS 235.1
-[^29]: Introduit par l’annexe 1 ch. II 52 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^30]: RS 281.1
-[^31]: RS 172.021
-[^32]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
-[^33]: Nouvelle teneur selon l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
-[^34]: Abrogé par l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
+[^23]: Introduit par le ch. I de la LF du 18 mars 2016 (RO 2016 2993; FF 2015 2153). Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2026 (RO 2024 376; FF 2022 2651).
+[^24]: Introduit par l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2026 (RO 2024 376; FF 2022 2651).
+[^25]: Anciennement al. 1ter. Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
+[^26]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur du 1er janv. 2025 au 31 déc. 2030 (RO 2024 376; FF 2022 2651).
+[^27]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Abrogé par l’annexe ch. 2 de la LF du 15 mars 2024, avec effet du 1er janv. 2025 au 31 déc. 2030 (RO 2024 376; FF 2022 2651).
+[^28]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur du 1er janv. 2025 au 31 déc. 2030 (RO 2024 376; FF 2022 2651).
+[^29]: RS 235.1
+[^30]: Introduit par l’annexe 1 ch. II 52 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^31]: RS 281.1
+[^32]: RS 172.021
+[^33]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
+[^34]: Nouvelle teneur selon l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
 [^35]: Abrogé par l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
-[^36]: RS 313.0
-[^37]: Nouvelle teneur de la phrase selon le ch. I 8 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
-[^38]: Nouvelle teneur selon le ch. I 22 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^39]: Nouvelle teneur selon le ch. I de la L du 23 mars 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 579 581; FF 2006 4057).
-[^40]: RS 313.0
-[^41]: Nouvelle teneur selon le ch. I 22 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^42]: Abrogé par l’annexe ch. 9 de la L du 18 mars 2005 sur les douanes, avec effet au 1er mai 2007 (RO 2007 1411; FF 2004 517).
-[^43]: ACF du 20 nov. 1996.
-[^44]: Les mod. peuvent être consultées au RO 1996 3371.
+[^36]: Abrogé par l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
+[^37]: RS 313.0
+[^38]: Nouvelle teneur de la phrase selon le ch. I 8 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^39]: Nouvelle teneur selon le ch. I 22 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^40]: Nouvelle teneur selon le ch. I de la L du 23 mars 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 579 581; FF 2006 4057).
+[^41]: RS 313.0
+[^42]: Nouvelle teneur selon le ch. I 22 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^43]: Abrogé par l’annexe ch. 9 de la L du 18 mars 2005 sur les douanes, avec effet au 1er mai 2007 (RO 2007 1411; FF 2004 517).
+[^44]: ACF du 20 nov. 1996.
+[^45]: Les mod. peuvent être consultées au RO 1996 3371.
