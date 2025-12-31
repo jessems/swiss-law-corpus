@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145"
 title: "Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les voitures automobiles de transport et leurs remorques (OETV 1)"
 short: "OETV 1"
 lang: "fr"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4145_4145_4145-20250401-fr-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4145_4145_4145-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant les exigences techniques requises <br>pour les voitures
 
 (OETV 1)
 
-du 19 juin 1995 (État le 1<sup>er</sup> avril 2025)
+du 19 juin 1995 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -45,7 +45,7 @@ arrête:
 ## 1.2 Exigences générales
 
 - 1.2.1[^9] Les véhicules de transport visés par la présente ordonnance doivent correspondre intégralement aux prescriptions de l’UE mentionnées aux ch. 2.4 à 2.14 (actes réglementaires de l’UE) ou de la Commission économique pour l’Europe (règlements CEE-ONU[^10]).
-- 1.2.1.1[^11] Les exigences techniques mentionnées au ch. 1.2.1 sont remplies lorsqu’a été présenté une réception générale CE ou un certificat de conformité de la CE selon la directive 2007/46/CE. A défaut, la conformité aux exigences techniques peut être attestée par la production de réceptions partielles CE, de réceptions internationales équivalentes ou de déclarations de conformité ou de rapports d’expertise réalisés par des organes compétents conformément à l’annexe 2 de l’ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)[^12] ou autorisés provisoirement par l’OFROU en vertu de l’art. 17, al. 2, ORT.
+- 1.2.1.1[^11] Les exigences techniques mentionnées au ch. 1.2.1 sont remplies lorsqu’a été présenté une réception générale CE ou un certificat de conformité de la CE selon la directive 2007/46/CE. À défaut, la conformité aux exigences techniques peut être attestée par la production de réceptions partielles CE, de réceptions internationales équivalentes ou de déclarations de conformité ou de rapports d’examen établis conformément aux prescriptions figurant à l’annexe 2 OETV par des organes d’expertise reconnus (art. 17, al. 1, de l’ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers [ORT][^12]).
 - 1.2.1.2[^13] S’il est constaté que des véhicules, des systèmes, des entités techniques distinctes ou des composants du type réceptionné menacent sérieusement la sécurité routière, l’environnement ou la santé publique, la procédure visée à l’annexe 1, chap. 12, section V, ch. 4 de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif à la reconnaissance mutuelle en matière d’évaluation de la conformité[^14] et prévue pour les véhicules, systèmes, composants ou entités techniques distinctes conformes à la législation applicable, est lancée.
 - 1.2.1.3[^15] Dans la mesure où la présente ordonnance ne contient aucune exigence, l’OETV[^16] est applicable.
 - 1.2.2[^17] La réception par type des véhicules pour lesquels des exigences techniques sont définies dans la présente ordonnance est régie par l’ORT[^18].
@@ -270,7 +270,7 @@ Annexe
 [^8]: RS 741.413
 [^9]: Nouvelle teneur selon le ch. I de l’O du 21 janv. 2015, en vigueur depuis le 1er avr. 2015 (RO 2015 503).
 [^10]: Nouvelle expression selon le ch. I de l’O du 16 nov. 2016, en vigueur depuis le 15 janv. 2017 (RO 2016 5195). Il y été tenu compte de cette mod. dans tout le texte.
-[^11]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7137).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 647).
 [^12]: RS 741.511
 [^13]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 7137).
 [^14]: RS 0.946.526.81

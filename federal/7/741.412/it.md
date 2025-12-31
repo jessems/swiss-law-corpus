@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145"
 title: "Ordinanza del 19 giugno 1995 concernente le esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi (OETV 1)"
 short: "OETV 1"
 lang: "it"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145/20250401/it/xml/fedlex-data-admin-ch-eli-cc-1995-4145_4145_4145-20250401-it-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4145_4145_4145/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1995-4145_4145_4145-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le esigenze tecniche per gli autoveicoli <br>di traspor
 
 (OETV 1)
 
-del 19 giugno 1995 (Stato 1° aprile 2025)
+del 19 giugno 1995 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -45,7 +45,7 @@ ordina:
 ## 1.2 Esigenze generali
 
 - 1.2.1[^9] I veicoli di trasporto che rientrano nel campo d’applicazione della presente ordinanza devono corrispondere completamente alle prescrizioni dell’UE menzionate ai numeri 2.4–2.14 (atti normativi UE) o della Commissione economica per l’Europa (regolamenti UNECE[^10]).
-- 1.2.1.1[^11] Le esigenze tecniche giusta il numero 1.2.1 sono adempiute se è presentata un’approvazione generale CE o un certificato di conformità della CE secondo la direttiva 2007/46/CE. In subordine, la conformità alle esigenze tecniche può essere provata presentando approvazioni parziali CE, approvazioni internazionali equivalenti, dichiarazioni di conformità oppure rapporti di perizia allestiti dai servizi d’esame competenti di cui all’allegato 2 dell’ordinanza del 19 giugno 1995[^12] concernente l’approvazione del tipo di veicoli stradali (OATV) o autorizzati dall’USTRA a titolo provvisorio conformemente all’articolo 17 capoverso 2 OATV.
+- 1.2.1.1[^11] Le esigenze tecniche giusta il numero 1.2.1 sono adempiute se è presentata un’approvazione generale CE o un certificato di conformità della CE secondo la direttiva 2007/46/CE. In subordine, la conformità alle esigenze tecniche può essere provata presentando approvazioni parziali CE, approvazioni internazionali equivalenti, dichiarazioni di conformità oppure rapporti di esame redatti secondo le prescrizioni di cui all’allegato 2 OETV da organi di controllo riconosciuti (art. 17 cpv. 1 dell’ordinanza del 19 giugno 1995[^12] concernente l’approvazione del tipo di veicoli stradali [OATV]).
 - 1.2.1.2[^13] Se si constata che veicoli, sistemi, entità tecniche o componenti del tipo approvato mettono gravemente in pericolo la sicurezza stradale oppure l’ambiente o la salute pubblica, si apre la procedura di cui all’allegato 1 capitolo 12 sezione V numero 4 dell’Accordo del 21 giugno 1999[^14] tra la Confederazione svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità, prevista per veicoli, sistemi, componenti o entità tecniche conformi alla legislazione applicabile.
 - 1.2.1.3[^15] Nella misura in cui la presente ordinanza non prevede alcuna esigenza, si applica l’OETV[^16].
 - 1.2.2[^17] L’approvazione del tipo di veicoli per i quali sono definite le esigenze tecniche nella presente ordinanza si fonda sull’OATV[^18].
@@ -57,29 +57,29 @@ ordina:
 
 ## 1.5 Classificazione dei veicoli
 
-- 1.5.1 Classe M
+- *1.5.1* *Classe M*
 - Veicoli a motore adibiti al trasporto di persone, con almeno quattro ruote:
-- 1.5.1.1 Classe M <sub>1</sub> <sub><br></sub> Veicoli con al massimo nove posti a sedere, compreso quello del conducente;
-- 1.5.1.2 Classe M <sub>2</sub> <sub><br></sub> Veicoli con oltre nove posti a sedere, compreso quello del conducente, e con un peso garantito di al massimo 5 t;
-- 1.5.1.3 Classe M <sub>3</sub> <sub><br></sub> Veicoli con oltre nove posti a sedere, compreso quello del conducente, e con un peso garantito superiore a 5 t.
-- 1.5.2 Classe N
+- 1.5.1.1 Classe M <sub>1</sub><sub><br></sub> Veicoli con al massimo nove posti a sedere, compreso quello del conducente;
+- 1.5.1.2 Classe M <sub>2</sub><sub><br></sub> Veicoli con oltre nove posti a sedere, compreso quello del conducente, e con un peso garantito di al massimo 5 t;
+- 1.5.1.3 Classe M <sub>3</sub><sub><br></sub> Veicoli con oltre nove posti a sedere, compreso quello del conducente, e con un peso garantito superiore a 5 t.
+- 1.5.2 *Classe N*
 - Veicoli adibiti al trasporto di merci, con almeno quattro ruote:
-- 1.5.2.1 Classe N <sub>1</sub> <sub><br></sub> Veicoli con un peso garantito di al massimo 3,5 t;
-- 1.5.2.2 Classe N <sub>2</sub> <sub><br></sub> Veicoli con un peso garantito di oltre 3,5 t fino al massimo 12 t;
-- 1.5.2.3 Classe N <sub>3</sub> <sub><br></sub> Veicoli con un peso garantito di oltre 12 t;
-- 1.5.3 Classe O
+- 1.5.2.1 Classe N <sub>1</sub><sub><br></sub> Veicoli con un peso garantito di al massimo 3,5 t;
+- 1.5.2.2 Classe N <sub>2</sub><sub><br></sub> Veicoli con un peso garantito di oltre 3,5 t fino al massimo 12 t;
+- 1.5.2.3 Classe N <sub>3</sub><sub><br></sub> Veicoli con un peso garantito di oltre 12 t;
+- 1.5.3 *Classe O*
 - Rimorchi (compresi semirimorchi e rimorchi con asse centrale):
-- 1.5.3.1 Classe O <sub>1</sub> <sub><br></sub> Rimorchi con un peso garantito di al massimo 0,75 t;
-- 1.5.3.2 Classe O <sub>2</sub> <sub><br></sub> Rimorchi con un peso garantito di oltre 0,75 t fino al massimo 3,5 t;
-- 1.5.3.3 Classe O <sub>3</sub> <sub><br></sub> Rimorchi con un peso garantito di oltre 3,5 t fino al massimo 10 t;
-- 1.5.3.4 Classe O <sub>4</sub> <sub><br></sub> Rimorchi con un peso garantito di oltre 10 t;
+- 1.5.3.1 Classe O <sub>1</sub><sub><br></sub> Rimorchi con un peso garantito di al massimo 0,75 t;
+- 1.5.3.2 Classe O <sub>2</sub><sub><br></sub> Rimorchi con un peso garantito di oltre 0,75 t fino al massimo 3,5 t;
+- 1.5.3.3 Classe O <sub>3</sub><sub><br></sub> Rimorchi con un peso garantito di oltre 3,5 t fino al massimo 10 t;
+- 1.5.3.4 Classe O <sub>4</sub><sub><br></sub> Rimorchi con un peso garantito di oltre 10 t;
 - 1.5.3.5 Per i semirimorchi o i rimorchi con asse centrale, il peso garantito determinante per la ripartizione in classi è pari al carico trasmesso al suolo dagli assi del rimorchio, se quest’ultimo è collegato al veicolo trattore e se è caricato sino al valore massimo tecnicamente ammesso.
 
 # 2 Esigenze tecniche
 
 - 2.1[^22] Gli atti normativi UE o i regolamenti UNECE menzionati ai numeri 2.4–2.14 si applicano alle singole esigenze tecniche per i veicoli di trasporto, corrispondentemente alla loro classificazione.
 - 2.1*a*[^23] Laddove nei regolamenti UNECE sono previste esigenze o termini transitori divergenti, si applicano le esigenze o i termini transitori degli atti normativi UE pertinenti.
-- 2.2[^24] I testi degli atti normativi UE e dei regolamenti UNECE menzionati non sono pubblicati né nella Raccolta ufficiale (RU), né nella Raccolta sistematica del diritto federale (RS). Possono essere esaminati presso l’Ufficio federale delle strade (USTRA). I testi degli atti normativi UE possono essere ottenuti, contro pagamento, presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch,[^25] e i regolamenti UNECE presso l’Ufficio federale delle strade, 3003 Berna.
+- 2.2[^24] I testi degli atti normativi UE e dei regolamenti UNECE menzionati non sono pubblicati né nella Raccolta ufficiale (RU), né nella Raccolta sistematica del diritto federale (RS). Possono essere esaminati presso l’Ufficio federale delle strade (USTRA). I testi degli atti normativi UE possono essere ottenuti, contro pagamento, presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch ,[^25] e i regolamenti UNECE presso l’Ufficio federale delle strade, 3003 Berna.
 - 2.3[^26] Le date di pubblicazione e modifica di atti normativi UE e di regolamenti UNECE sono indicate nell’allegato 2 OETV[^27].
 
 ## 2.4 Dimensioni/Pesi/Contrassegni
@@ -267,88 +267,88 @@ Allegato
 [^1]: RS 741.01
 [^2]: RS 741.41
 [^3]: RS 0.741.10
-[^4]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
-[^5]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5795).
-[^6]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5795).
-[^7]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
+[^4]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
+[^5]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5795).
+[^6]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° apr. 2010 (RU 2009 5795).
+[^7]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
 [^8]: RS 741.413
-[^9]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^10]: Nuova espr. giusta il n. I dell’O del 16 nov. 2016, in vigore dal 15 gen. 2017 (RU 2016 5195). Di detta mod. è tenuto conto in tutto il presente testo.
-[^11]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7137).
+[^9]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^10]: Nuova espr. giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 15 gen. 2017 (RU 2016 5195). Di detta mod. è tenuto conto in tutto il presente testo.
+[^11]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 647).
 [^12]: RS 741.511
-[^13]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7137).
+[^13]: Nuovo testo giusta la cifra I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7137).
 [^14]: RS 0.946.526.81
-[^15]: Introdotto dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7137).
+[^15]: Introdotto dalla cifra I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7137).
 [^16]: RS 741.41
-[^17]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7137).
+[^17]: Nuovo testo giusta la cifra I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7137).
 [^18]: RS 741.511
-[^19]: Nuovo testo giusta il n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2447).
-[^20]: Abrogato dal n. I dell’O del 2 set. 1998, con effetto dal 1° ott. 1998 (RU 1998 2447).
+[^19]: Nuovo testo giusta la cifra I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2447).
+[^20]: Abrogato dalla cifra I dell’O del 2 set. 1998, con effetto dal 1° ott. 1998 (RU 1998 2447).
 [^21]: Abrogato dall’art. 5 n. 2 dell’O del 20 set. 2024 sulle competenze del DATEC e dell’USTRA relative alla modifica di trattati internazionali in materia di diritto della circolazione stradale, con effetto dal 1° apr. 2025 (RU 2024 549).
-[^22]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^23]: Introdotto dal n. I dell’O del 6 set. 2000 (RU 2000 2389). Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^24]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^22]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^23]: Introdotto dalla cifra I dell’O del 6 set. 2000 (RU 2000 2389). Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^24]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
 [^25]: La designazione è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), in vigore dal 6 mag. 2019.
-[^26]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^26]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
 [^27]: RS 741.41
-[^28]: Nuova espr. giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503). Di detta mod. é tenuto conto in tutto il presente testo.
-[^29]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^30]: Introdotto dal n. I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
-[^31]: Introdotto dal n. I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
-[^32]: Introdotto dal n. I dell’O del 2 set. 1998 (RU 1998 2447). Abrogato dal n. I dell’O del 21 gen. 2015, con effetto dal 1° apr. 2015 (RU 2015 503).
-[^33]: Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7137).
-[^34]: Introdotto dal n. I dell’O del 21 gen. 2015 (RU 2015 503). Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
-[^35]: Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
-[^36]: Abrogato dal n. I dell’O del 2 set. 1998, con effetto dal 1° ott. 1998 (RU 1998 2447).
-[^37]: Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4177).
-[^38]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
-[^39]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^40]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^41]: Introdotto dal n. I dell’O del 30 nov. 2012 (RU 2012 7137). Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
-[^42]: Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
-[^43]: Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
-[^44]: Introdotto dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
-[^45]: Nuova espr. giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313). .. Di detta mod. è tenuto conto in tutto il presente testo.
-[^46]: Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
-[^47]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^48]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^49]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^50]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
-[^51]: Introdotto dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7137).
-[^52]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^53]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^54]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^55]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^56]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^57]: Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 3178).
-[^58]: Introdotto dal n. I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
-[^59]: Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
-[^60]: Introdotto dal n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2447). Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4177).
-[^61]: Introdotto dal n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2177).
-[^62]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^63]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^64]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^65]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^66]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 15 gen. 2017 (RU 2016 5195).
-[^67]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^68]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^69]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^70]: Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^71]: Nuovo testo giusta il n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2447).
-[^72]: Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
-[^73]: Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 3178).
-[^74]: Introdotto dal n. I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
-[^75]: Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4177).
-[^76]: Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
-[^77]: Introdotto dal n. I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
-[^78]: Introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 4177). Nuovo testo giusta il n. I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
-[^79]: Introdotto dal n. I dell’O del 28 mar. 2007 (RU 2007 2177). Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
-[^80]: Introdotto dal n. I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
-[^81]: Introdotto dal n. I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
-[^82]: Introdotto dal n. I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
-[^83]: Introdotto dal n. I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
-[^84]: Introdotto dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7137).
-[^85]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 15 gen. 2017 (RU 2016 5195).
+[^28]: Nuova espr. giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503). Di detta mod. é tenuto conto in tutto il presente testo.
+[^29]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^30]: Introdotto dalla cifra I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
+[^31]: Introdotto dalla cifra I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
+[^32]: Introdotto dalla cifra I dell’O del 2 set. 1998 (RU 1998 2447). Abrogato dalla cifra I dell’O del 21 gen. 2015, con effetto dal 1° apr. 2015 (RU 2015 503).
+[^33]: Nuovo testo giusta la cifra I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7137).
+[^34]: Introdotto dalla cifra I dell’O del 21 gen. 2015 (RU 2015 503). Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
+[^35]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
+[^36]: Abrogato dalla cifra I dell’O del 2 set. 1998, con effetto dal 1° ott. 1998 (RU 1998 2447).
+[^37]: Nuovo testo giusta la cifra I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4177).
+[^38]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
+[^39]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^40]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^41]: Introdotto dalla cifra I dell’O del 30 nov. 2012 (RU 2012 7137). Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
+[^42]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
+[^43]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
+[^44]: Introdotto dalla cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
+[^45]: Nuova espr. giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313). Di detta mod. è tenuto conto in tutto il presente testo.
+[^46]: Nuovo testo giusta la cifra I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
+[^47]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^48]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^49]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^50]: Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
+[^51]: Introdotto dalla cifra I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7137).
+[^52]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^53]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^54]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^55]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^56]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^57]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 3178).
+[^58]: Introdotto dalla cifra I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
+[^59]: Nuovo testo giusta la cifra I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
+[^60]: Introdotto dalla cifra I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2447). Nuovo testo giusta la cifra I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4177).
+[^61]: Introdotto dalla cifra I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2177).
+[^62]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^63]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^64]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^65]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^66]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2016, in vigore dal 15 gen. 2017 (RU 2016 5195).
+[^67]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^68]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^69]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^70]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^71]: Nuovo testo giusta la cifra I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2447).
+[^72]: Nuovo testo giusta la cifra I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
+[^73]: Nuovo testo giusta la cifra I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 3178).
+[^74]: Introdotto dalla cifra I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
+[^75]: Nuovo testo giusta la cifra I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005 (RU 2005 4177).
+[^76]: Nuovo testo giusta la cifra I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
+[^77]: Introdotto dalla cifra I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
+[^78]: Introdotto dalla cifra I dell’O del 10 giu. 2005 (RU 2005 4177). Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° apr. 2015 (RU 2015 503).
+[^79]: Introdotto dalla cifra I dell’O del 28 mar. 2007 (RU 2007 2177). Nuovo testo giusta la cifra I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 313).
+[^80]: Introdotto dalla cifra I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
+[^81]: Introdotto dalla cifra I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
+[^82]: Introdotto dalla cifra I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
+[^83]: Introdotto dalla cifra I dell’O del 2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1909).
+[^84]: Introdotto dalla cifra I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7137).
+[^85]: Introdotto dalla cifra I dell’O del 16 nov. 2016, in vigore dal 15 gen. 2017 (RU 2016 5195).
 [^86]: RS 741.41
-[^87]: Nuova espr. giusta il n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2447).
-[^88]: Introdotto dal n. I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2447).
+[^87]: Nuova espr. giusta la cifra I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2447).
+[^88]: Introdotto dalla cifra I dell’O del 2 set. 1998, in vigore dal 1° ott. 1998 (RU 1998 2447).
