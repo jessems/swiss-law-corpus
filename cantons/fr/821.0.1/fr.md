@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2025-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/8041/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/8279/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la santé
 
 (LSan)
 
-du 16.11.1999 (version entrée en vigueur le 01.01.2025)
+du 16.11.1999 (version entrée en vigueur le 01.01.2026)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -768,6 +768,8 @@ Décrète:
 - a) à informer les autorités de poursuite pénale de tout fait permettant de conclure à un crime ou à un délit contre la vie ou l'intégrité corporelle, l'intégrité sexuelle ou la santé publique;
 - a1) à informer la police de toute menace concrète susceptible de porter gravement atteinte à l'intégrité physique, psychique ou sexuelle de tiers au sens de l'article 30f de la loi du 15 novembre 1990 sur la Police cantonale;
 - b) à informer la police de la présence d'une personne disparue ou en fuite dans leurs locaux ou à fournir des indications permettant de la retrouver.
+- c) à informer leur assureur en responsabilité civile de la survenance d'un cas de responsabilité civile et à lui transmettre les informations nécessaires pour le traitement dudit cas;
+- d) à transmettre à leur avocat ou avocate toutes les informations nécessaires au traitement d'une affaire liée à leur activité de professionnel-le de la santé.
 
 <sup>3</sup> Sont en outre réservées d'autres dispositions du droit fédéral et cantonal concernant l'obligation ou le droit d'informer une autorité ou de témoigner en justice.
 
@@ -818,9 +820,9 @@ Décrète:
 
 ###### Art. 98 Ecoles et programmes de formation
 
-<sup>1</sup> L'Etat peut exploiter ou subventionner des écoles dans le domaine de la santé, qui correspondent aux priorités fixées dans la planification sanitaire cantonale. De la même manière, il peut organiser ou subventionner des programmes de formation ou de formation continue dans ce domaine.
+<sup>1</sup> L'Etat peut exploiter ou subventionner des écoles dans le domaine de la santé pour répondre aux besoins en soins de la population des deux régions linguistiques. De la même manière, il peut organiser ou subventionner des programmes de formation ou de formation continue dans ce domaine.
 
-<sup>2</sup> Le Conseil d'Etat veille à ce que le nombre de places de formation et de stage dans le domaine des professions de la santé corresponde aux besoins du canton définis dans la planification sanitaire cantonale.
+<sup>2</sup> Le Conseil d'Etat veille à ce que le nombre de places de formation et de stage dans le domaine des professions de la santé permette de couvrir les besoins en soins de la population.
 
 <sup>3</sup> Le Conseil d'Etat fixe les critères et les modalités de subventionnement de ces écoles et de ces programmes de formation et de formation continue..
 
@@ -1224,7 +1226,7 @@ Décrète:
 <sup>2</sup> Ils peuvent notamment communiquer ces données:
 
 - a) à d'autres autorités et organes cantonaux, intercantonaux, fédéraux, étrangers ou internationaux lorsqu'elles sont nécessaires à l'accomplissement de leurs tâches;
-- b) à des organes ou des personnes privés lorsqu'elles sont nécessaires à l'accomplissement d'une tâche qui leur est confiée par la législation ou d'un devoir légal qui leur incombe.
+- b) à des organes ou des personnes privés lorsqu'elles sont nécessaires à l'accomplissement d'une tâche qui leur est confiée par la législation ou d'un devoir légal qui leur incombe, ainsi qu'à une assurance ou à un avocat ou une avocate lorsqu'une telle communication est nécessaire dans le cadre d'une procédure en responsabilité civile.
 
 <sup>3</sup> La Direction peut ouvrir aux autorités et organes mentionnés à l'alinéa 2 l'accès aux données du registre des professionnels de la santé au moyen d'une procédure d'appel, notamment par un accès en ligne.
 
@@ -1473,6 +1475,11 @@ BL/AGS 1999 f 430 / d 439
 | 07.02.2024 | Art. 16a | introduit | 01.01.2025 | 2024_055 |
 | 07.02.2024 | Art. 107 al. 2 | modifié | 01.01.2025 | 2024_055 |
 | 07.02.2024 | Art. 107 al. 4 | introduit | 01.01.2025 | 2024_055 |
+| 02.09.2025 | Art. 90a al. 2, c) | introduit | 01.01.2026 | 2025_068 |
+| 02.09.2025 | Art. 90a al. 2, d) | introduit | 01.01.2026 | 2025_068 |
+| 02.09.2025 | Art. 129 al. 2, b) | modifié | 01.01.2026 | 2025_068 |
+| 05.09.2025 | Art. 98 al. 1 | modifié | 01.01.2026 | 2025_070 |
+| 05.09.2025 | Art. 98 al. 2 | modifié | 01.01.2026 | 2025_070 |
 
 # Tableau des modifications – Par article
 
@@ -1587,6 +1594,8 @@ BL/AGS 1999 f 430 / d 439
 | Art. 90a | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 90a | titre modifié | 16.10.2019 | 01.07.2020 | 2019_082 |
 | Art. 90a al. 2, a1) | introduit | 16.10.2019 | 01.07.2020 | 2019_082 |
+| Art. 90a al. 2, c) | introduit | 02.09.2025 | 01.01.2026 | 2025_068 |
+| Art. 90a al. 2, d) | introduit | 02.09.2025 | 01.01.2026 | 2025_068 |
 | Art. 91 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 92 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 94 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
@@ -1595,6 +1604,8 @@ BL/AGS 1999 f 430 / d 439
 | Art. 95 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 96 | abrogé | 13.12.2007 | 01.01.2008 | 2007_135 |
 | Art. 98 | modifié | 30.03.2018 | 01.01.2018 | 2017_098a |
+| Art. 98 al. 1 | modifié | 05.09.2025 | 01.01.2026 | 2025_070 |
+| Art. 98 al. 2 | modifié | 05.09.2025 | 01.01.2026 | 2025_070 |
 | Art. 99 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 99 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 100 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
@@ -1655,6 +1666,7 @@ BL/AGS 1999 f 430 / d 439
 | Section 9a | introduit | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 129 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 129 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
+| Art. 129 al. 2, b) | modifié | 02.09.2025 | 01.01.2026 | 2025_068 |
 | Art. 129a | introduit | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 129a | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 130 | abrogé | 16.11.2017 | 01.01.2018 | 2017_098 |
