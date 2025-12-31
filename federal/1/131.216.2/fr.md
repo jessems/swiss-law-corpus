@@ -4,8 +4,8 @@ sr: "131.216.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/3_619_631_611_fga"
 title: "Constitution du canton de Nidwald, du 10 octobre 1965"
 lang: "fr"
-version: "2023-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/3_619_631_611_fga/20230313/fr/xml/fedlex-data-admin-ch-eli-cc-1965-3_619_631_611_fga-20230313-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/3_619_631_611_fga/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1965-3_619_631_611_fga-20260101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduction[^1]
 
 Constitution <br>du canton de Nidwald<sup>[^2]</sup>
 
-du 10 octobre 1965 (État le 13 mars 2023)[^3]
+du 10 octobre 1965 (État le 1<sup>er</sup> janvier 2026)[^3]
 
 Au nom de Dieu Tout-Puissant!
 
@@ -470,7 +470,7 @@ La loi peut, pour le cas de catastrophe ou de guerre, octroyer au Grand Conseil,
 
 <sup>1</sup> Les citoyens actifs exercent leur droit de vote dans la commune politique.
 
-<sup>2</sup> Ils peuvent l’exercer personnellement par le dépôt du bulletin dans l’urne ou par correspondance.
+<sup>2</sup> …[^19]
 
 #### Élections
 
@@ -483,9 +483,9 @@ Le corps électoral élit:
 - 1. le Grand Conseil;
 - 2. le Conseil d’État;
 - 3. la députation au Conseil des États;
-- 4. …[^19] .[^20]
+- 4. …[^20] .[^21]
 
-<sup>2</sup> … [^21]
+<sup>2</sup> … [^22]
 
 #### Référendum obligatoire
 
@@ -495,7 +495,7 @@ Sont soumis au référendum obligatoire:
 
 - 1. l’adoption et la modification de la constitution cantonale ainsi que la décision portant sur le principe de sa révision totale;
 - 2. les initiatives au sens de l’art. 54 auxquelles le Grand Conseil ne donne pas suite;
-- 3.[^22] les lois que le Grand Conseil a édictées ou modifiées et auxquelles les citoyens actifs opposent un contre-projet au sens de l’art. 54*a*, al. 3;
+- 3.[^23] les lois que le Grand Conseil a édictées ou modifiées et auxquelles les citoyens actifs opposent un contre-projet au sens de l’art. 54*a*, al. 3;
 - 4. sous réserve de l’art. 61, ch. 4, les arrêtés relatifs aux dépenses uniques supérieures à 5 000 000 de francs et aux dépenses annuellement renouvelables supérieures à 500 000 francs;
 - 5. l’adoption des avis formulés par le Conseil d’État à l’intention de la Confédération, dans la mesure où ils se rapportent à des installations nucléaires, notamment des dépôts de déchets radioactifs, qui doivent être construites sur le territoire du canton d’Unterwald-le-Bas, ainsi qu’aux mesures préparatoires;
 - 6. l’octroi de concessions d’utilisation du sous-sol à des fins d’exploitation, de production ou d’entreposage, y compris les mesures préparatoires, à l’exclusion de l’exploitation des eaux souterraines et de la géothermie.
@@ -508,9 +508,9 @@ Sont soumis au référendum obligatoire:
 
 Sont soumis au référendum, lorsque 250 citoyens actifs le demandent dans les deux mois qui suivent la publication de l’acte législatif ou de la décision ou lorsque le Grand Conseil le décide:
 
-- 1.[^23] les lois que le Grand Conseil a édictées et les traités intercantonaux qu’il a approuvés;
+- 1.[^24] les lois que le Grand Conseil a édictées et les traités intercantonaux qu’il a approuvés;
 - 2. les arrêtés du Grand Conseil, qui entraînent des dépenses uniques et librement déterminables supérieures à 250 000 francs ou des dépenses annuellement renouvelables supérieures <br> à 50 000 francs;
-- 3.[^24] les arrêtés du Grand Conseil fixant le taux de l’impôt cantonal et le taux de l’impôt ecclésiastique pour les personnes morales.
+- 3.[^25] les arrêtés du Grand Conseil fixant le taux de l’impôt cantonal et le taux de l’impôt ecclésiastique pour les personnes morales.
 
 <sup>2</sup> La votation a lieu dans l’année qui suit la publication de l’acte législatif ou de la décision.
 
@@ -552,7 +552,7 @@ Peuvent déposer une initiative:
 
 <sup>2</sup> 500 citoyens actifs peuvent opposer un contre-projet à l’initiative qui est déposée par le Grand Conseil et qui tend à la révision partielle de la constitution.
 
-<sup>3</sup> 250 citoyens actifs peuvent opposer un contre-projet à une loi qui a été adoptée ou modifiée par le Grand Conseil.[^25]
+<sup>3</sup> 250 citoyens actifs peuvent opposer un contre-projet à une loi qui a été adoptée ou modifiée par le Grand Conseil.[^26]
 
 <sup>4</sup> Quand le contre-projet est déposé par les citoyens actifs, les signatures doivent être recueillies dans les deux mois qui suivent son dépôt auprès de la chancellerie d’État; ce dépôt doit être fait dans les deux mois qui suivent la publication du projet du Grand Conseil.
 
@@ -594,13 +594,13 @@ Le Grand Conseil se compose de soixante membres.
 
 <sup>1</sup> Chaque commune politique constitue un arrondissement pour l’élection du Grand Conseil.
 
-<sup>2</sup> Chaque circonscription électorale élit, conformément aux prescriptions de la loi, les membres qui lui sont attribués sur la base du nombre de ses habitants; est déterminante la statistique démographique cantonale du 31 décembre de l’avant-dernière année civile précédant l’élection.[^26]
+<sup>2</sup> Chaque circonscription électorale élit, conformément aux prescriptions de la loi, les membres qui lui sont attribués sur la base du nombre de ses habitants; est déterminante la statistique démographique cantonale du 31 décembre de l’avant-dernière année civile précédant l’élection.[^27]
 
-<sup>3</sup> Chaque circonscription électorale a droit à deux sièges au moins. [^27]
+<sup>3</sup> Chaque circonscription électorale a droit à deux sièges au moins. [^28]
 
 #### Constitution
 
-###### Art. 59[^28]
+###### Art. 59[^29]
 
 <sup>1</sup> Le Grand Conseil élit pour un an le président, le vice-président et les autres membres du bureau du Grand Conseil.
 
@@ -608,23 +608,23 @@ Le Grand Conseil se compose de soixante membres.
 
 #### Élections
 
-###### Art. 59a[^29]
+###### Art. 59a[^30]
 
 <sup>1</sup>
 
 Le Grand Conseil élit:
 
 - 1. le Landammann et son suppléant, pour une période d’un an, parmi les membres du Conseil d’État; le Landammann n’est pas rééligible à cette charge pour la période suivante;
-- 2.[^30] la présidente ou le président et les autres membres de la Cour suprême;
-- 3.[^31] les présidentes ou présidents et les autres membres du Tribunal cantonal;
-- 4.[^32] la présidente ou le président et les autres membres du Tribunal administratif;
+- 2.[^31] la présidente ou le président et les autres membres de la Cour suprême;
+- 3.[^32] les présidentes ou présidents et les autres membres du Tribunal cantonal;
+- 4.[^33] la présidente ou le président et les autres membres du Tribunal administratif;
 - 5. les autres autorités ainsi que les fonctionnaires, quand la législation le prévoit.
 
-<sup>2</sup> L’élection des présidents et des autres membres des tribunaux a lieu deux ans après les élections au Grand Conseil et au Conseil d’État. [^33]
+<sup>2</sup> L’élection des présidents et des autres membres des tribunaux a lieu deux ans après les élections au Grand Conseil et au Conseil d’État. [^34]
 
 #### Législation
 
-###### Art. 60[^34]
+###### Art. 60[^35]
 
 <sup>1</sup>
 
@@ -640,19 +640,19 @@ Le Grand Conseil édicte en la forme de la loi:
 
 #### Autres tâches
 
-###### Art. 61[^35]
+###### Art. 61[^36]
 
 Sont en outre de la compétence du Grand Conseil:
 
 - 1. l’exercice des droits d’initiative et de référendum, qui, en vertu du droit fédéral, appartiennent aux cantons;
 - 2. la décision relative à la constitutionnalité des initiatives et des contreprojets déposés conformément aux art. 54 et 54*a*;
-- 3.[^36] l’interprétation de la constitution cantonale et des lois, à l’exclusion, toutefois, des cas pendants devant le tribunal;
+- 3.[^37] l’interprétation de la constitution cantonale et des lois, à l’exclusion, toutefois, des cas pendants devant le tribunal;
 - 4. les décisions concernant toutes les dépenses qui incombent obligatoirement au canton en vertu du droit fédéral, toutes les dépenses que le Grand Conseil est habilité à arrêter en vertu de la loi, ainsi que les dépenses uniques et librement déterminables jusqu’à un montant de 5 000 000 de francs et les dépenses annuellement renouvelables jusqu’à un montant de 500 000 francs;
 - 5. le droit de disposer du patrimoine financier et, dans les limites du ch. 4, du patrimoine administratif, sous réserve de l’art. 65, al. 2, ch. 10;
 - 6. les décisions relatives à l’entretien des bâtiments et des installations dont le canton est propriétaire; dans ce cadre, le Grand Conseil n’est pas limité par le ch. 4, mais l’art. 65, al. 2, ch. 9, est réservé;
-- 7.[^37] la fixation du taux de l’impôt cantonal et du taux de l’impôt ecclésiastique pour les personnes morales;
+- 7.[^38] la fixation du taux de l’impôt cantonal et du taux de l’impôt ecclésiastique pour les personnes morales;
 - 8. l’établissement du budget annuel et l’approbation du compte d’État;
-- 9.[^38] l’approbation de traités intercantonaux, dans les limites du <br> ch. 4 et sous réserve de l’art. 65, al. 2, ch. 9;
+- 9.[^39] l’approbation de traités intercantonaux, dans les limites du <br> ch. 4 et sous réserve de l’art. 65, al. 2, ch. 9;
 - 10. les décisions en matière de conflits de compétence auxquels le Tribunal constitutionnel est partie;
 - 11. le droit de grâce en cas de condamnation à une peine privative de liberté;
 - 12. la haute surveillance sur l’administration cantonale et sur les établissements autonomes, en particulier l’approbation des rapports de gestion annuels;
@@ -671,7 +671,7 @@ Sont en outre de la compétence du Grand Conseil:
 
 #### Composition
 
-###### Art. 62a[^39]
+###### Art. 62a[^40]
 
 Le Conseil d’État se compose de sept membres.
 
@@ -687,7 +687,7 @@ Le Conseil d’État se compose de sept membres.
 
 #### Législation
 
-###### Art. 64[^40]
+###### Art. 64[^41]
 
 <sup>1</sup>
 
@@ -708,15 +708,15 @@ Le Conseil d’État édicte:
 
 II a notamment pour compétence et pour mandat:
 
-- 1.[^41] d’exécuter les actes normatifs en rendant des décisions et en instruisant l’administration qui lui est subordonnée;
+- 1.[^42] d’exécuter les actes normatifs en rendant des décisions et en instruisant l’administration qui lui est subordonnée;
 - 2. d’exécuter les décisions et arrêtés d’autres autorités cantonales, en tant que cela n’est pas réservé à des organes spéciaux;
-- 3.[^42] de nommer les fonctionnaires et les employés de l’administration cantonale, dans la mesure où cette tâche n’incombe pas, en vertu de la législation, à une autre autorité;
-- 4.[^43] de donner, sous réserve de l’art. 52, ch. 5, les avis que la Confédération demande au canton;
+- 3.[^43] de nommer les fonctionnaires et les employés de l’administration cantonale, dans la mesure où cette tâche n’incombe pas, en vertu de la législation, à une autre autorité;
+- 4.[^44] de donner, sous réserve de l’art. 52, ch. 5, les avis que la Confédération demande au canton;
 - 5. de surveiller l’ensemble de l’administration de l’État et de surveiller les établissements autonomes dans les limites de la loi;
-- 6.[^44] de surveiller, dans la mesure où la législation le prévoit, les communes et les corporations et, en cas de violations graves, de prendre, sous réserve d’un recours au Grand Conseil, les mesures qui s’imposent;
+- 6.[^45] de surveiller, dans la mesure où la législation le prévoit, les communes et les corporations et, en cas de violations graves, de prendre, sous réserve d’un recours au Grand Conseil, les mesures qui s’imposent;
 - 7. de statuer sur les recours contre les communes et les corporations de même que contre les départements, en tant que les tribunaux ne sont pas compétents;
-- 8.[^45] d’octroyer, sous réserve de l’art. 52, ch. 6, les autorisations et les concessions cantonales, dans la mesure où cette tâche n’incombe pas, en vertu de la loi, à une autre autorité;
-- 9.[^46] d’arrêter, sous réserve de compétences plus larges qui résultent de la législation ou d’un arrêté du Grand Conseil, les dépenses uniques et librement déterminables jusqu’à un montant de 200 000 francs et les dépenses annuellement renouvelables jusqu’à un montant de 40 000 francs;
+- 8.[^46] d’octroyer, sous réserve de l’art. 52, ch. 6, les autorisations et les concessions cantonales, dans la mesure où cette tâche n’incombe pas, en vertu de la loi, à une autre autorité;
+- 9.[^47] d’arrêter, sous réserve de compétences plus larges qui résultent de la législation ou d’un arrêté du Grand Conseil, les dépenses uniques et librement déterminables jusqu’à un montant de 200 000 francs et les dépenses annuellement renouvelables jusqu’à un montant de 40 000 francs;
 - 10. d’administrer la fortune cantonale et d’en disposer dans les limites du ch. 9;
 - 11. d’accomplir toutes les autres tâches qui lui sont confiées par la loi.
 
@@ -728,11 +728,11 @@ II a notamment pour compétence et pour mandat:
 
 <sup>1</sup> Les tribunaux sont indépendants et ne sont soumis qu’à la loi.
 
-<sup>2</sup> Les lois qui violent la présente constitution ou qui sont contraires au droit fédéral ainsi que les actes normatifs qui sont inconstitutionnels ou illégaux ne lient pas les tribunaux.[^47]
+<sup>2</sup> Les lois qui violent la présente constitution ou qui sont contraires au droit fédéral ainsi que les actes normatifs qui sont inconstitutionnels ou illégaux ne lient pas les tribunaux.[^48]
 
 #### Juridiction civile
 
-###### Art. 67[^48]
+###### Art. 67[^49]
 
 <sup>1</sup>
 
@@ -745,7 +745,7 @@ La justice civile est rendue par:
 
 #### Juridiction pénale
 
-###### Art. 67a[^49]
+###### Art. 67a[^50]
 
 <sup>1</sup>
 
@@ -763,7 +763,7 @@ La loi:
 
 #### Juridiction administrative
 
-###### Art. 68[^50]
+###### Art. 68[^51]
 
 La justice en matière de droit administratif et de droit des assurances sociales est rendue par le Tribunal administratif.
 
@@ -781,12 +781,12 @@ Le Tribunal constitutionnel connaît:
 - 2. les différends concernant la légalité de lois et ordonnances du canton, des communes et des corporations;
 - 3. les conflits de compétences entre autorités cantonales, en tant que le tribunal constitutionnel n’est pas partie;
 - 4. les différends concernant l’autonomie des communes, des corporations et des Églises reconnues comme institutions du droit public;
-- 5.[^51] des recours contre des décisions du Grand Conseil ou du Conseil administratif relatives à la constitutionnalité des initiatives et des contre-projets déposés conformément à l’art. 61, ch. 2, ou à l’art. 83, al. 2, ch. 5;
+- 5.[^52] des recours contre des décisions du Grand Conseil ou du Conseil administratif relatives à la constitutionnalité des initiatives et des contre-projets déposés conformément à l’art. 61, ch. 2, ou à l’art. 83, al. 2, ch. 5;
 - 6. les autres affaires attribuées au tribunal constitutionnel par la loi.
 
 #### Organisation
 
-###### Art. 69a[^52]
+###### Art. 69a[^53]
 
 <sup>1</sup> La loi règle l’organisation et les compétences des tribunaux.
 
@@ -821,12 +821,12 @@ L’existence et l’autonomie des communes sont garanties.
 
 Elles peuvent dans les limites de la loi:
 
-- 1. régler librement leur organisation et élire elles-mêmes leurs autorités, fonctionnaires et employés;
+- 1.[^54] régler librement leur organisation et élire elles-mêmes leurs autorités et leurs employés;
 - 2. accomplir selon leur libre appréciation les tâches entrant dans leur champ d’activité.
 
 ##### Collaboration avec d’autres communes
 
-###### Art. 72[^53]
+###### Art. 72[^55]
 
 En vue d’accomplir ensemble leurs tâches, les communes peuvent, dans les limites de la législation, conclure des contrats, former des associations ou instituer des établissements avec des communes du canton ou d’autres cantons.
 
@@ -848,11 +848,11 @@ L’assemblée communale, le conseil administratif et son président sont les or
 
 ##### Convocation
 
-###### Art. 75[^54]
+###### Art. 75[^56]
 
 <sup>1</sup> L’assemblée communale est convoquée deux fois par année au moins.
 
-<sup>2</sup> Une assemblée communale extraordinaire est convoquée lorsque le conseil administratif le décide ou qu’un vingtième des citoyens actifs le demandent en indiquant les objets à traiter; dans le dernier cas, l’assemblée communale est convoquée dans les trois mois.
+<sup>2</sup> Une assemblée communale extraordinaire est convoquée lorsque le conseil administratif le décide ou qu’un vingtième des citoyens actifs le demandent par écrit en indiquant les objets à traiter; dans le dernier cas, l’assemblée communale est convoquée dans les quatre mois.[^57]
 
 <sup>3</sup> Le président, le vice-président ou le mieux élu des autres membres du conseil administratif conduisent les délibérations.
 
@@ -862,20 +862,14 @@ L’assemblée communale, le conseil administratif et son président sont les or
 
 Entrent dans la compétence de l’assemblée de commune:
 
-- 1. l’adoption des ordonnances et règlements, en tant que la loi ou une décision de l’assemblée de commune n’a pas confié cette tâche au conseil administratif;
-- 2. l’élection des autorités et celle des fonctionnaires que la loi place dans la compétence de l’assemblée de commune. Les communes peuvent fixer l’élection des membres du conseil administratif et des reviseurs de comptes de manière que la moitié des mandats donnent lieu à élection tous les deux ans;
-- 3. la fixation du taux de l’impôt communal;
-- 4.[^55] les décisions portant sur des dépenses et celles qui, en matière financière dépassent la compétence du conseil administratif;
-- 5.[^56] la fixation du budget annuel;
+- 1.[^58] l’adoption du règlement communal et des autres règlements;
+- 2.[^59] l’élection des autorités et celle des employés qui est attribuée à l’assemblée de commune par la loi; les communes peuvent fixer l’élection des membres du conseil administratif et de la commission chargée de la révision de comptes de manière que la moitié des mandats donnent lieu à élection tous les deux ans;
+- 3.[^60] la fixation de la quotité de l’impôt communal;
+- 4.[^61] les décisions portant sur des dépenses et celles qui, en matière financière dépassent la compétence du conseil administratif;
+- 5.[^62] la fixation du budget annuel;
 - 6. l’approbation des comptes communaux.
 
-##### Décisions facultatives
-
-###### Art. 77
-
-<sup>1</sup> Les ordonnances et les règlements édictés ou modifiés par le conseil administratif sont soumis a l’assemblée communale lorsque, dans les deux mois qui suivent leur publication, un vingtième des citoyens actifs le demandent par écrit.[^57]
-
-<sup>2</sup> La votation doit avoir lieu lors de la prochaine assemblée communale.
+###### Art. 77[^63]
 
 ##### Droit d’initiative
 
@@ -883,13 +877,15 @@ Entrent dans la compétence de l’assemblée de commune:
 
 <sup>1</sup> Les initiatives peuvent revêtir la forme de projets conçus en termes généraux ou de projets rédigés de toutes pièces. Si un projet rédigé en termes généraux est adopté, l’assemblée communale doit être saisie dans le délai d’une année d’un projet rédigé de toutes pièces.
 
+<sup>1a</sup> La loi peut prévoir la prolongation de ce délai.[^64]
+
 <sup>2</sup> Les initiatives doivent concerner un seul objet et être motivées.
 
 <sup>3</sup>
 
 Peuvent présenter des initiatives:
 
-- 1.[^58] tout citoyen actif, chaque commission et le conseil administratif de la commune compétente;
+- 1.[^65] tout citoyen actif, chaque commission et le conseil administratif de la commune compétente;
 - 2. les personnes morales de droit public ou privé qui ont leur siège dans la commune, en tant qu’il s’agit d’une décision financière en faveur d’un but d’utilité public ou coopératif.
 
 <sup>4</sup> Les initiatives ne doivent rien contenir qui soit contraire au droit fédéral ou au droit cantonal.
@@ -914,7 +910,7 @@ La loi détermine les conditions dans lesquelles les communes peuvent remplacer 
 
 <sup>1</sup> Le conseil administratif (conseil communal, conseil scolaire, conseil de la commune ecclésiastique ou conseil de paroisse) se compose de trois à onze membres.
 
-<sup>2</sup> L’assemblée communale nomme, parmi les membres du conseil administratif, le président et le vice-président, pour une durée de deux ans.
+<sup>2</sup> L’assemblée communale nomme, parmi les membres du conseil administratif, le président et le vice-président. La loi règle la durée de fonction.[^66]
 
 <sup>3</sup> Le conseil administratif peut fixer, dans les limites de la loi, le champ d’activité de ses membres et constituer des commissions.
 
@@ -922,10 +918,7 @@ La loi détermine les conditions dans lesquelles les communes peuvent remplacer 
 
 ###### Art. 82
 
-Le conseil administratif édicte sous réserve de l’art. 77:
-
-- 1. les ordonnances et règlements que la loi ou une décision de l’assemblée communale a placés dans sa compétence;
-- 2. les règlements concernant des affaires d’importance secondaire, dans les limites de l’art. 83, ch. 7.
+Le conseil administratif édicte les ordonnances que la loi a placées dans sa compétence.[^67]
 
 ##### Attributions administratives
 
@@ -940,12 +933,12 @@ Sous réserve de l’art. 80, il a notamment le pouvoir et le mandat:
 - 1. d’approuver les procès-verbaux de l’assemblée communale;
 - 2. d’exécuter les lois, ordonnances et règlements;
 - 3. d’exécuter les décisions et arrêtés des autorités cantonales et de l’assemblée communale, en tant que cela n’est pas réservé à des organes spéciaux;
-- 4. de nommer les fonctionnaires et employés en tant que leur nomination n’est pas confiée à une autre autorité par la législation;
+- 4.[^68] de nommer les employés en tant que leur nomination n’est pas confiée à une autre autorité par la législation;
 - 5. d’apprécier la constitutionnalité des initiatives présentées à l’assemblée communale selon l’art. 78, al. 4;
 - 6. de donner les avis que le canton sollicite de la commune;
-- 7.[^59] de décider, dans les limites de la compétence financière réglée par la législation communale, l’engagement de dépenses librement déterminables et uniques et de dépenses renouvelables chaque armée, ainsi que de dépenses auxquelles la commune est légalement tenue ou pour lesquelles la loi ou une décision de la commune a délégué des pleins pouvoirs au conseil administratif;
+- 7.[^69] de décider, dans les limites de la compétence financière réglée par la législation communale, l’engagement de dépenses librement déterminables et uniques et de dépenses renouvelables chaque armée, ainsi que de dépenses auxquelles la commune est légalement tenue ou pour lesquelles la loi ou une décision de la commune a délégué des pleins pouvoirs au conseil administratif;
 - 8. d’administrer la fortune communale et d’en disposer dans les limites du ch. 7;
-- 9. de décider les dépenses pour l’entretien des bâtiments et installations qui appartiennent à la commune, sans égard au ch. 7;
+- 9.[^70] …
 - 10. d’accomplir toutes les autres tâches qui lui sont confiées par la législation.
 
 ### 2. Genre de communes
@@ -954,7 +947,7 @@ Sous réserve de l’art. 80, il a notamment le pouvoir et le mandat:
 
 ##### Nombre et territoire des communes
 
-###### Art. 84[^60]
+###### Art. 84[^71]
 
 Une commune politique ne peut être divisée ni réunie à une autre commune sans l’accord du corps électoral de la commune et du canton.
 
@@ -972,9 +965,9 @@ La commune politique règle, dans les limites de la législation, toutes les aff
 
 <sup>1</sup> Le territoire de la commune scolaire correspond à celui de la commune politique.
 
-<sup>2</sup> La commune scolaire peut être supprimée et ses tâches et ses pouvoirs peuvent être repris par la commune politique à condition que les électeurs consentent à ce regroupement; le regroupement peut être annulé par une décision des électeurs.[^61]
+<sup>2</sup> La commune scolaire peut être supprimée et ses tâches et ses pouvoirs peuvent être repris par la commune politique à condition que les électeurs consentent à ce regroupement; le regroupement peut être annulé par une décision des électeurs.[^72]
 
-###### Art. 87[^62]
+###### Art. 87[^73]
 
 #### c. Commune ecclésiastique ou paroissiale
 
@@ -984,13 +977,13 @@ La commune politique règle, dans les limites de la législation, toutes les aff
 
 <sup>1</sup> Les membres des Églises officiellement reconnues constituent des communes ecclésiastiques ou paroissiales.
 
-<sup>2</sup> La création, le regroupement ou la division de communes ecclésiastiques ou paroissiales requiert l’approbation des électeurs de la commune et du Grand Conseil.[^63]
+<sup>2</sup> La création, le regroupement ou la division de communes ecclésiastiques ou paroissiales requiert l’approbation des électeurs de la commune et du Grand Conseil.[^74]
 
 ##### Droit de vote et électorat
 
 ###### Art. 89
 
-<sup>1</sup> Le droit de vote est réglé conformément aux dispositions de la présente constitution; la constitution ecclésiastique peut, de surcroît, accorder ce droit à d’autres membres de l’Église.[^64]
+<sup>1</sup> Le droit de vote est réglé conformément aux dispositions de la présente constitution; la constitution ecclésiastique peut, de surcroît, accorder ce droit à d’autres membres de l’Église.[^75]
 
 <sup>2</sup> Le curé ou le chapelain fait partie d’office du conseil de la commune ecclésiastique ou conseil de paroisse.
 
@@ -1002,7 +995,7 @@ La commune politique règle, dans les limites de la législation, toutes les aff
 
 <sup>1</sup> Les communes ecclésiastiques ou paroissiales ne peuvent percevoir des impôts ecclésiastiques que de leurs membres.
 
-<sup>2</sup> Le canton prélève dans les limites fixées par la loi un supplément s’ajoutant aux impôts sur le bénéfice et le capital des personnes morales; la loi règle la répartition du produit de l’impôt entre les églises reconnues par le droit public.[^65]
+<sup>2</sup> Le canton prélève dans les limites fixées par la loi un supplément s’ajoutant aux impôts sur le bénéfice et le capital des personnes morales; la loi règle la répartition du produit de l’impôt entre les églises reconnues par le droit public.[^76]
 
 # V. Corporations
 
@@ -1028,19 +1021,19 @@ La commune politique règle, dans les limites de la législation, toutes les aff
 
 ###### Art. 93
 
-<sup>1</sup> Si une révision totale de la constitution est demandée conformément à l’art. 54, la requête fait l’objet d’un scrutin secret.[^66]
+<sup>1</sup> Si une révision totale de la constitution est demandée conformément à l’art. 54, la requête fait l’objet d’un scrutin secret.[^77]
 
 <sup>2</sup> Si la révision totale est décidée, le Grand Conseil est chargé d’élaborer la nouvelle constitution, à moins que la décision de révision n’ait confié la tâche à un conseil constitutionnel.
 
-<sup>3</sup> Le Conseil constitutionnel compte le même nombre de membres que le Grand Conseil et doit être élu dans un délai de 90 jours selon les mêmes dispositions.[^67]
+<sup>3</sup> Le Conseil constitutionnel compte le même nombre de membres que le Grand Conseil et doit être élu dans un délai de 90 jours selon les mêmes dispositions.[^78]
 
-<sup>4</sup> La constitution révisée fait l’objet d’un vote secret.[^68]
+<sup>4</sup> La constitution révisée fait l’objet d’un vote secret.[^79]
 
 ## Acceptation des dispositions constitutionnelles
 
-###### Art. 94[^69]
+###### Art. 94[^80]
 
-<sup>1</sup> Les citoyens actifs acceptent ou rejettent, au scrutin secret, les nouvelles dispositions constitutionnelles ou une nouvelle constitution.[^70]
+<sup>1</sup> Les citoyens actifs acceptent ou rejettent, au scrutin secret, les nouvelles dispositions constitutionnelles ou une nouvelle constitution.[^81]
 
 <sup>2</sup>
 
@@ -1081,7 +1074,7 @@ La présente constitution entre en vigueur lors de son acceptation par la Landsg
 
 Jusqu’à l’adoption de la nouvelle législation sur la responsabilité des corporations et établissements de droit public selon l’art 6, les règles de l’ancienne constitution demeurent en vigueur (art. 22, al. 2).
 
-###### Art. 99 et 100[^71]
+###### Art. 99 et 100[^82]
 
 ## Communes
 
@@ -1113,7 +1106,7 @@ Si la partie de la commune d’Oberdorf qui appartient à la paroisse catholique
 
 ## Taux de l’impôt cantonal et de l’impôt ecclésiastique
 
-###### Art. 104[^72]
+###### Art. 104[^83]
 
 Les taux d’imposition actuels demeurent en vigueur jusqu’à l’entrée en vigueur de l’arrêté du Grand Conseil fixant le taux de l’impôt cantonal et d’un arrêté du Grand Conseil fixant le taux de l’impôt ecclésiastique pour les personnes morales.
 
@@ -1127,7 +1120,7 @@ Les taux d’imposition actuels demeurent en vigueur jusqu’à l’entrée en v
 
 ## Élections
 
-###### Art. 106[^73]
+###### Art. 106[^84]
 
 <sup>1</sup> Le mandat des juges de paix et du juge des poursuites est prolongé jusqu’à fin décembre 2010.
 
@@ -1137,7 +1130,7 @@ Les taux d’imposition actuels demeurent en vigueur jusqu’à l’entrée en v
 
 ###### Art. 107
 
-Le Grand Conseil est autorisé à mettre en harmonie avec la constitution fédérale[^74] celles des dispositions de la présente constitution que l’Assemblée fédérale pourrait déclarer contraires à la constitution fédérale.
+Le Grand Conseil est autorisé à mettre en harmonie avec la constitution fédérale[^85] celles des dispositions de la présente constitution que l’Assemblée fédérale pourrait déclarer contraires à la constitution fédérale.
 
 # Index des matières
 
@@ -1542,7 +1535,6 @@ Peuple
     - – référendum obligatoire 52
   - – à l’assemblée communale
     - – obligatoire 76
-    - – facultatif 77
   - – révision de la constitution 52<sup>1.</sup>, 93, 94
   - – votation par les urnes dans des votation par les urnes 79
 - – initiative v. Initiative
@@ -1594,7 +1586,6 @@ Référendum
 - – demande de référendum
   - – contre des arrêtés et lois fédérales 61<sup>1.</sup>
   - – contre des décisions, lois et traités intercantonaux 52*a*
-  - – contre des ordonnances du conseil administratif 77
   - – référendum financière 52*a*<sup>1/</sup><sup>2.</sup>
 
 Religion
@@ -1667,59 +1658,70 @@ Tribunaux
 [^16]: Accepté en votation populaire du 2 mai 2010. Garanti par l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 1, 2010 7239).
 [^17]: Accepté par la Landsgemeinde du 28 avril 1974. Garanti par l’Ass. féd. le 12 déc. 1974 (FF 1974 II 1508 art. 1 ch. 1, 973).
 [^18]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
-[^19]: Abrogé en votation populaire du 28 nov. 1999. Garantie de l’Ass. féd. le 27 sept. 2000 (FF 2000 4772 art. 1 ch. 1 3310).
-[^20]: Accepté en votation populaire du 8 juin 1997. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
-[^21]: Abrogé en votation populaire du 28 nov. 1999. Garanti de l’Ass. féd. le 27 sept. 2000 (FF 2000 4772 art. 1 ch. 1 3310).
-[^22]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
+[^19]: Abrogé en votation populaire du 22 sept. 2024, avec effet au 1er janv. 2026. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 1, 1707).
+[^20]: Abrogé en votation populaire du 28 nov. 1999. Garantie de l’Ass. féd. le 27 sept. 2000 (FF 2000 4772 art. 1 ch. 1 3310).
+[^21]: Accepté en votation populaire du 8 juin 1997. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
+[^22]: Abrogé en votation populaire du 28 nov. 1999. Garanti de l’Ass. féd. le 27 sept. 2000 (FF 2000 4772 art. 1 ch. 1 3310).
 [^23]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
-[^24]: Accepté en votation populaire du 24 sept. 2000. Garanti par l’Ass. féd. le 11 déc. 2001 (FF 2001 6190 art. 1 ch. 2 4659).
-[^25]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
-[^26]: Accepté par la Landsgemeinde du 24 avril 1988. Garanti par l’Ass. féd. le 21 juin 1989 (FF 1989 II 882 art. 1 ch. 3 I 545).
+[^24]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
+[^25]: Accepté en votation populaire du 24 sept. 2000. Garanti par l’Ass. féd. le 11 déc. 2001 (FF 2001 6190 art. 1 ch. 2 4659).
+[^26]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
 [^27]: Accepté par la Landsgemeinde du 24 avril 1988. Garanti par l’Ass. féd. le 21 juin 1989 (FF 1989 II 882 art. 1 ch. 3 I 545).
-[^28]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
-[^29]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
-[^30]: Accepté en votation populaire du 28 nov. 1999. Garanti par l’Ass. féd. le 27 sept. 2000 (FF 2000 4772 art. 1 ch. 1 3310).
+[^28]: Accepté par la Landsgemeinde du 24 avril 1988. Garanti par l’Ass. féd. le 21 juin 1989 (FF 1989 II 882 art. 1 ch. 3 I 545).
+[^29]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
+[^30]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
 [^31]: Accepté en votation populaire du 28 nov. 1999. Garanti par l’Ass. féd. le 27 sept. 2000 (FF 2000 4772 art. 1 ch. 1 3310).
 [^32]: Accepté en votation populaire du 28 nov. 1999. Garanti par l’Ass. féd. le 27 sept. 2000 (FF 2000 4772 art. 1 ch. 1 3310).
-[^33]: Accepté en votation populaire du 2 mai 2010. Garanti par l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 1, 2010 7239).
-[^34]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
-[^35]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
-[^36]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
-[^37]: Accepté en votation populaire du 24 sept. 2000. Garanti par l’Ass. féd. le 11 déc. 2001 (FF 2001 6190 art. 1 ch. 2 4659).
-[^38]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
-[^39]: Accepté en votation populaire du 8 juin 1997. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
-[^40]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
+[^33]: Accepté en votation populaire du 28 nov. 1999. Garanti par l’Ass. féd. le 27 sept. 2000 (FF 2000 4772 art. 1 ch. 1 3310).
+[^34]: Accepté en votation populaire du 2 mai 2010. Garanti par l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 1, 2010 7239).
+[^35]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
+[^36]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
+[^37]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
+[^38]: Accepté en votation populaire du 24 sept. 2000. Garanti par l’Ass. féd. le 11 déc. 2001 (FF 2001 6190 art. 1 ch. 2 4659).
+[^39]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
+[^40]: Accepté en votation populaire du 8 juin 1997. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
 [^41]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
-[^42]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
+[^42]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
 [^43]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
 [^44]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
 [^45]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
 [^46]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
-[^47]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
-[^48]: Accepté en votation populaire du 2 mai 2010. Garanti par l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 1, 2010 7239).
+[^47]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
+[^48]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
 [^49]: Accepté en votation populaire du 2 mai 2010. Garanti par l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 1, 2010 7239).
 [^50]: Accepté en votation populaire du 2 mai 2010. Garanti par l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 1, 2010 7239).
-[^51]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
-[^52]: Accepté en votation populaire du 2 mai 2010. Garanti par l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 1, 2010 7239).
-[^53]: Accepté par la Landsgemeinde du 26 avril 1992. Garanti par l’Ass. féd. le 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 4 II 181).
-[^54]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
-[^55]: Accepté par la Landsgemeinde du 28 avril 1974. Garanti par l’Ass. féd. le 12 déc. 1974 (FF 1974 II 1508 art. 1 ch. 1, 973).
-[^56]: Accepté par la Landsgemeinde du 28 avril 1974. Garanti par l’Ass. féd. le 12 déc. 1974 (FF 1974 II 1508 art. 1 ch. 1, 973).
-[^57]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
-[^58]: Accepté par la Landsgemeinde du 28 avril 1974. Garanti par l’Ass. féd. le 12 déc. 1974 (FF 1974 II 1508 art. 1 ch. 1, 973).
-[^59]: Accepté par la Landsgemeinde du 28 avril 1974. Garanti par l’Ass. féd. le 12 déc. 1974 (FF 1974 II 1508 art. 1 ch. 1, 973).
-[^60]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
+[^51]: Accepté en votation populaire du 2 mai 2010. Garanti par l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 1, 2010 7239).
+[^52]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
+[^53]: Accepté en votation populaire du 2 mai 2010. Garanti par l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 1, 2010 7239).
+[^54]: Accepté en votation populaire du 22 sept. 2024, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 1, 1707).
+[^55]: Accepté par la Landsgemeinde du 26 avril 1992. Garanti par l’Ass. féd. le 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 4 II 181).
+[^56]: Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999 (FF 1999 4784 art. 1 ch. 2 2299).
+[^57]: Accepté en votation populaire du 22 sept. 2024, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 1, 1707).
+[^58]: Accepté en votation populaire du 22 sept. 2024, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 1, 1707).
+[^59]: Accepté en votation populaire du 22 sept. 2024, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 1, 1707).
+[^60]: Accepté en votation populaire du 22 sept. 2024, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 1, 1707).
 [^61]: Accepté par la Landsgemeinde du 28 avril 1974. Garanti par l’Ass. féd. le 12 déc. 1974 (FF 1974 II 1508 art. 1 ch. 1, 973).
-[^62]: Abrogé par la Landsgemeinde du 26 avril 1992. Garantie de l’Ass. féd. le 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 4 II 181).
-[^63]: Accepté par la Landsgemeinde du 28 avril 1974. Garanti par l’Ass. féd. le 12 déc. 1974 (FF 1974 II 1508 art. 1 ch. 1, 973).
-[^64]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
+[^62]: Accepté par la Landsgemeinde du 28 avril 1974. Garanti par l’Ass. féd. le 12 déc. 1974 (FF 1974 II 1508 art. 1 ch. 1, 973).
+[^63]: Abrogé en votation populaire du 22 sept. 2024, avec effet au 1er janv. 2026. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 1, 1707).
+[^64]: Accepté en votation populaire du 22 sept. 2024, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 1, 1707).
 [^65]: Accepté par la Landsgemeinde du 28 avril 1974. Garanti par l’Ass. féd. le 12 déc. 1974 (FF 1974 II 1508 art. 1 ch. 1, 973).
-[^66]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
-[^67]: Accepté par la Landsgemeinde du 23 oct. 1994. Garanti par l’Ass. féd. le 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 3, 1995 III 1349).
-[^68]: Accepté par la Landsgemeinde du 23 oct. 1994. Garanti par l’Ass. féd. le 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 3, 1995 III 1349).
-[^69]: Accepté par la Landsgemeinde du 23 oct. 1994. Garanti par l’Ass. féd. le 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 3, 1995 III 1349).
-[^70]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
-[^71]: Abrogés en votation populaire du 2 mai 2010. Garantie de l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 1, 2010 7239).
-[^72]: Accepté en votation populaire du 24 sept. 2000. Garanti par l’Ass. féd. le 11 déc. 2001 (FF 2001 6190 art. 1 ch. 2 4659).
-[^73]: Accepté en votation populaire du 2 mai 2010. Garanti par l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 1, 2010 7239).
-[^74]: RS 101
+[^66]: Accepté en votation populaire du 22 sept. 2024, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 1, 1707).
+[^67]: Accepté en votation populaire du 22 sept. 2024, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 1, 1707).
+[^68]: Accepté en votation populaire du 24 nov. 2024, en vigueur depuis le 1er janv. 2026. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 1, 1707).
+[^69]: Accepté par la Landsgemeinde du 28 avril 1974. Garanti par l’Ass. féd. le 12 déc. 1974 (FF 1974 II 1508 art. 1 ch. 1, 973).
+[^70]: Abrogé en votation populaire du 22 sept. 2024, avec effet au 1er janv. 2026. Garantie de l’Ass. féd. du 22 sept. 2025 (FF 2025 2770 art. 1, 1707).
+[^71]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
+[^72]: Accepté par la Landsgemeinde du 28 avril 1974. Garanti par l’Ass. féd. le 12 déc. 1974 (FF 1974 II 1508 art. 1 ch. 1, 973).
+[^73]: Abrogé par la Landsgemeinde du 26 avril 1992. Garantie de l’Ass. féd. le 14 déc. 1993 (FF 1993 IV 612 art. 1 ch. 4 II 181).
+[^74]: Accepté par la Landsgemeinde du 28 avril 1974. Garanti par l’Ass. féd. le 12 déc. 1974 (FF 1974 II 1508 art. 1 ch. 1, 973).
+[^75]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
+[^76]: Accepté par la Landsgemeinde du 28 avril 1974. Garanti par l’Ass. féd. le 12 déc. 1974 (FF 1974 II 1508 art. 1 ch. 1, 973).
+[^77]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
+[^78]: Accepté par la Landsgemeinde du 23 oct. 1994. Garanti par l’Ass. féd. le 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 3, 1995 III 1349).
+[^79]: Accepté par la Landsgemeinde du 23 oct. 1994. Garanti par l’Ass. féd. le 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 3, 1995 III 1349).
+[^80]: Accepté par la Landsgemeinde du 23 oct. 1994. Garanti par l’Ass. féd. le 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 3, 1995 III 1349).
+[^81]: Accepté en votation populaire du 1er déc. 1996. Garanti par l’Ass. féd. le 4 déc. 1997 (FF 1998 77 art. 1 ch. 2, 1997 III 1033).
+[^82]: Abrogés en votation populaire du 2 mai 2010. Garantie de l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 1, 2010 7239).
+[^83]: Accepté en votation populaire du 24 sept. 2000. Garanti par l’Ass. féd. le 11 déc. 2001 (FF 2001 6190 art. 1 ch. 2 4659).
+[^84]: Accepté en votation populaire du 2 mai 2010. Garanti par l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 1, 2010 7239).
+[^85]: RS 101
