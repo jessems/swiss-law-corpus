@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV G/3/2"
 title: "Einführungsgesetz zum Tierschutzgesetz und zum Tierseuchengesetz"
 lang: "de"
-version: "2018-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/3/2/versions/2034/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20G/3/2/versions/2587/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7419"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Tierschutzgesetz und zum Tierseuchengesetz
 
 (Kantonales Tierschutz- und Tierseuchengesetz, EG zum TSchG und TSG)
 
-Vom 06.05.2012 (Stand 01.07.2018)
+Vom 06.05.2012 (Stand 01.01.2026)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2012)
 
@@ -239,7 +239,7 @@ Vom 06.05.2012 (Stand 01.07.2018)
 
 <sup>2</sup> Für Hunde mit erhöhtem Gefährdungspotenzial, die der Bewilligungspflicht gemäss Artikel 27 wegen auswärtigen Wohnsitzes des Hundehalters nicht unterstehen, gilt im öffentlich zugänglichen Raum eine generelle Leinen- und Maulkorbpflicht.
 
-<sup>3</sup> Die Gemeinde kann die Übertretung der Leinen- und der Maulkorbpflicht mit einer Ordnungsbusse nach Artikel 89 Absatz 2 Gemeindegesetz bestrafen.
+<sup>3</sup> Die Gemeinde kann die Übertretung der Leinen- und der Maulkorbpflicht mit einer Ordnungsbusse nach Artikel 81 des Gemeindegesetzes[^1] bestrafen. \*
 
 ###### Art. 32 Massnahmen bei verhaltensauffälligen Hunden
 
@@ -365,6 +365,7 @@ SBE XII/4 289
 | 06.05.2018 | 01.07.2018 | Art. 27 Abs. 1 | geändert | SBE 2018 21 |
 | 06.05.2018 | 01.07.2018 | Art. 30 | Sachüberschrift geänd. | SBE 2018 21 |
 | 06.05.2018 | 01.07.2018 | Art. 30 Abs. 1 | geändert | SBE 2018 21 |
+| 04.05.2025 | 01.01.2026 | Art. 31 Abs. 3 | geändert | SBE 2025 30 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -380,3 +381,6 @@ SBE XII/4 289
 | Art. 28 Abs. 2 | 04.05.2014 | 04.05.2014 | aufgehoben | SBE 2014 16 |
 | Art. 30 | 06.05.2018 | 01.07.2018 | Sachüberschrift geänd. | SBE 2018 21 |
 | Art. 30 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 21 |
+| Art. 31 Abs. 3 | 04.05.2025 | 01.01.2026 | geändert | SBE 2025 30 |
+
+[^1]: GS II E/2
