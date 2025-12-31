@@ -4,8 +4,8 @@ sr: "412.101.221.66"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/706"
 title: "Ordonnance du SEFRI du 16 août 2011 sur la formation professionnelle initiale d'opticienne/opticien en instruments de précision avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/706/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2011-706-20240401-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/706/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-706-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale d’opticienne/opticien en instruments de précision avec certificat fédéral de capacité (CFC)[^1]*
 
-du 16 août 2011 (État le 1<sup>er</sup> avril 2024)
+du 16 août 2011 (État le 1<sup>er</sup> janvier 2026)
 
 | 40312 | Opticienne en instruments de précision CFC/ Opticien en instruments de précision CFC Feinwerkoptikerin EFZ/Feinwerkoptiker EFZ Ottico per strumenti di precisione AFC |
 |---|---|
@@ -157,7 +157,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -229,7 +229,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 24 à 120 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -317,8 +317,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 7 avril 1986 concernant l’apprentissage et l’examen de fin d’apprentissage d’opticien en instruments[^11];
-- b. le programme d’enseignement professionnel du 7 avril 1986 pour les apprentis opticiens en instruments[^12].
+- a. le règlement du 7 avril 1986 concernant l’apprentissage et l’examen de fin d’apprentissage d’opticien en instruments[^13];
+- b. le programme d’enseignement professionnel du 7 avril 1986 pour les apprentis opticiens en instruments[^14].
 
 ###### Art. 23 Dispositions transitoires
 
@@ -340,7 +340,9 @@ Sont abrogés:
 [^6]: Nouvelle teneur selon le ch. I 119 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 119 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
 [^10]: RS 412.101.241
-[^11]: FF 1986 II 1385
-[^12]: FF 1986 II 1385
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: RS 412.101.241
+[^13]: FF 1986 II 1385
+[^14]: FF 1986 II 1385
