@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "432.22"
 title: "Bibliotheksförderungsverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://zh.odat.ch/cc/432.22-107.html"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/432.22-131.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23824"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -56,7 +56,8 @@ Diese Verordnung bezweckt,
 - e. erhebt die Daten für die kantonale und nationale Bibliothekenstatistik,
 - f. vertritt in interkantonalen und nationalen Gremien die Anliegen der Gemeinde- und Volksschulbibliotheken im Kanton,
 - g. führt das Sekretariat der Bibliothekskommission,
-- h. fördert den fachlichen Austausch zwischen Gemeinde- und Volksschulbibliotheken sowie deren Vernetzung.
+- h. fördert den fachlichen Austausch zwischen Gemeinde- und Volksschulbibliotheken sowie deren Vernetzung,
+- i. [^5] kann für die Wahrnehmung der Aufgaben gemäss § 4 bibliothekarische Hilfsmittel zur Verfügung stellen.
 
 <sup>3</sup> Das Amt koordiniert seine Arbeit mit den zuständigen Fachstellen anderer Verwaltungseinheiten, der Zentralbibliothek Zürich und Dritten.
 
@@ -111,4 +112,5 @@ Die Kommission
 [^2]: Inkrafttreten: 1. November 2011.
 [^3]: LS 410.1.
 [^4]: Fassung gemäss RRB vom 6. November 2019 (OS 74, 604; ABl 2019-11-15). In Kraft seit 1. Januar 2020.
-[^5]: LS 440.1.
+[^5]: Eingefügt durch RRB vom 27. August 2025 (OS 80, 304; ABl 2025-09-12). In Kraft seit 1. Januar 2026.
+[^6]: LS 440.1.
