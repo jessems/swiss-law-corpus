@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "740.1"
 title: "Gesetz über den öffentlichen Personenverkehr"
 lang: "de"
-version: "2019-01-01"
-source: "https://zh.odat.ch/cc/740.1-103.html"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/740.1-131.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22043"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -60,7 +60,7 @@ Der Kanton[^1] übernimmt den nach den Bestimmungen des Eisenbahngesetzes auf ih
 
 ###### § 9[^1] Zuständigkeit
 
-Über die Abgeltung des Kantons nach Art. 49 ff. des Eisenbahngesetzes vom 20. Dezember 1957[^4] beschliesst der Verkehrsrat. Die Beteiligung des Kantons an Investitionen des Bundes untersteht den Bestimmungen der Kantonsverfassung über das fakultative Referendum (Art. 33 Abs. 1 lit. d).
+Über die Abgeltung des Kantons nach Art. 49 ff. des Eisenbahngesetzes vom 20. Dezember 1957 beschliesst der Verkehrsrat. Die Beteiligung des Kantons an Investitionen des Bundes untersteht den Bestimmungen der Kantonsverfassung über das fakultative Referendum (Art. 33 Abs. 1 lit. d).
 
 # IV. Verkehrsverbund des Kantons Zürich
 
@@ -88,9 +88,9 @@ Das Verbundgebiet erstreckt sich über das Gebiet des Kantons Zürich. Es kann �
 
 <sup>1</sup> Der Verkehrsrat umfasst neun Mitglieder. Er setzt sich zusammen aus einem Mitglied des Regierungsrates als Präsident und einem weiteren Vertreter des Kantons, je einem Vertreter des Bundes, der Schweizerischen Bundesbahnen, der Stadt Zürich, der Stadt Winterthur und drei Vertretern der übrigen Gemeinden des Kantons. Der Direktor des Verkehrsverbundes nimmt an den Sitzungen mit beratender Stimme teil.
 
-<sup>2</sup> Der Bund und die Schweizerischen Bundesbahnen ordnen ihre Vertreter ab. Nach seiner Erneuerungswahl wählt der Regierungsrat die Vertreter des Kantons und auf Vorschlag der Gemeinden deren Vertreter.[^5]
+<sup>2</sup> Der Bund und die Schweizerischen Bundesbahnen ordnen ihre Vertreter ab. Nach seiner Erneuerungswahl wählt der Regierungsrat die Vertreter des Kantons und auf Vorschlag der Gemeinden deren Vertreter.[^4]
 
-<sup>3</sup> Die Sitzungen des Verkehrsrates sind nicht öffentlich.[^6]
+<sup>3</sup> Die Sitzungen des Verkehrsrates sind nicht öffentlich.[^5]
 
 ###### § 15 2. Direktion
 
@@ -192,9 +192,31 @@ Mit dem Rahmenkredit beschliesst der Kantonsrat Grundsätze über die Tarifordnu
 - b. die Festlegung des übrigen Verbundangebotes;
 - c. die Kostenanteile der Gemeinden.
 
-<sup>2</sup> Einem Rekurs gemäss Abs. 1 lit. a oder b ist die aufschiebende Wirkung entzogen. Die Rekursinstanz kann auf Gesuch hin eine gegenteilige Anordnung treffen, sofern sich dies weder auf die Ausgestaltung der Grundversorgung noch auf die Festlegung des übrigen Verbundangebots anderer Gemeinden nachteilig auswirkt.[^7]
+<sup>2</sup> Einem Rekurs gemäss Abs. 1 lit. a oder b ist die aufschiebende Wirkung entzogen. Die Rekursinstanz kann auf Gesuch hin eine gegenteilige Anordnung treffen, sofern sich dies weder auf die Ausgestaltung der Grundversorgung noch auf die Festlegung des übrigen Verbundangebots anderer Gemeinden nachteilig auswirkt.[^6]
 
-# V. Verkehrsfonds
+# V. Bauliche Massnahmen und Verkehrsanordnungen[^7]
+
+###### § 29a[^7] Grundsatz
+
+Bauliche Massnahmen und Verkehrsanordnungen auf Staats- und Gemeindestrassen sind grundsätzlich so zu gestalten, dass sie den öffentlichen Verkehr nicht verlangsamen.
+
+###### § 29b[^7] Kompensierende Massnahmen
+
+<sup>1</sup> Führen bauliche Massnahmen oder Verkehrsanordnungen zu Verlangsamungen im öffentlichen Verkehr, ergreifen die an den betroffenen Linien beteiligten Strasseneigentümerinnen und Strasseneigentümer mit den betroffenen Transportunternehmungen kompensierende Massnahmen.
+
+<sup>2</sup> Kompensierende Massnahmen erhalten das Angebot, insbesondere die Anschlusssicherheit, auf den betroffenen Linien des öffentlichen Verkehrs in mindestens der bestehenden Qualität und ohne Mehrkosten im Betrieb.
+
+###### § 29c[^7] Entschädigung
+
+<sup>1</sup> Sind kompensierende Massnahem nicht möglich oder nicht zielführend, entschädigen die gemäss § 29 b Abs. 1 beteiligten Strasseneigentümerinnen und Strasseneigentümer dem Verkehrsverbund die Mehrkosten im Betrieb angemessen.
+
+<sup>2</sup> Die Einzelheiten der Entschädigung werden in einem schriftlichen Vertrag geregelt.
+
+<sup>3</sup> Können sich die Strasseneigentümerinnen und Strasseneigentümer und der Verkehrsverbund nicht einigen, setzt der Regierungsrat die Entschädigung fest.
+
+<sup>4</sup> §§ 46 und 47 des Strassengesetzes vom 27. September 1981[^8] sind auf die Entschädigung nicht anwendbar.
+
+# VI.[^9] Verkehrsfonds
 
 ###### § 30 Zweck
 
@@ -208,15 +230,15 @@ Die Investitionen gemäss diesem Gesetz werden durch einen Fonds finanziert. Aus
 
 <sup>3</sup> Kredite können im Zeitpunkt der Bewilligung den Bestand des Fonds übersteigen.
 
-# VI. Bahninfrastrukturfonds[^8]
+# VII.[^9] Bahninfrastrukturfonds[^10]
 
-###### § 31a[^8] Beteiligung der Gemeinden
+###### § 31a[^10] Beteiligung der Gemeinden
 
-<sup>1</sup> Die Gemeinden beteiligen sich mit 34% an der Einlage des Kantons gemäss Art. 57 des Eisenbahngesetzes vom 20. Dezember 1957[^4] in den Bahninfrastrukturfonds des Bundes.
+<sup>1</sup> Die Gemeinden beteiligen sich mit 34% an der Einlage des Kantons gemäss Art. 57 des Eisenbahngesetzes vom 20. Dezember 1957 in den Bahninfrastrukturfonds des Bundes.
 
 <sup>2</sup> Die Beiträge der Gemeinden richten sich nach deren Einwohnerzahl.
 
-# VII.[^9] Übergangs- und Schlussbestimmungen
+# VIII.[^9] Übergangs- und Schlussbestimmungen
 
 ###### § 32 1. Übernahme des bestehenden Verkehrsangebots
 
@@ -236,10 +258,10 @@ Der Regierungsrat legt dem Kantonsrat innert zwei Jahren nach Annahme von Art. 2
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Das Gesetz über den Bau und den Unterhalt der öffentlichen Strassen (Strassengesetz) vom 17. September 1981: . . .[^10]
-- b. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^10]
-- c. Das Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981: . . .[^10]
-- d. Das Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 1959: . . .[^10]
+- a. Das Gesetz über den Bau und den Unterhalt der öffentlichen Strassen (Strassengesetz) vom 17. September 1981: . . .[^11]
+- b. Das Gesetz betreffend die Organisation und Geschäftsordnung des Regierungsrates und seiner Direktionen vom 26. Februar 1899: . . .[^11]
+- c. Das Gesetz über die Organisation und die Geschäftsordnung des Kantonsrates (Kantonsratsgesetz) vom 5. April 1981: . . .[^11]
+- d. Das Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 24. Mai 1959: . . .[^11]
 
 ###### § 36 5. Aufhebung bisherigen Rechts
 
@@ -254,16 +276,24 @@ Die nachstehenden Gesetze werden aufgehoben:
 
 <sup>1</sup> Dieses Gesetz untersteht der Volksabstimmung.
 
-<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^11].
+<sup>2</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^12].
+
+# Übergangsbestimmung zur Änderung vom 14. April 2025
+
+(OS 80, 348)
+
+Auf vor Inkrafttreten festgesetzte bauliche Massnahmen und verfügte Verkehrsanordnungen bleibt das bisherige Recht anwendbar.
 
 [^1]: Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
 [^2]: OS 50, 393.
 [^3]: LS 101.
-[^4]: SR 742.101.
-[^5]: Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
-[^6]: Eingefügt durch G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
-[^7]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
-[^8]: Eingefügt durch G vom 30. Oktober 2017 (OS 73, 519; ABl 2016-07-08). In Kraft seit 1. Januar 2019.
-[^9]: Fassung gemäss G vom 30. Oktober 2017 (OS 73, 519; ABl 2016-07-08). In Kraft seit 1. Januar 2019.
-[^10]: Text siehe OS 50, 399.
-[^11]: Teilinkraftsetzung am 1. Mai 1988 (OS 50, 401). §§ 8, 9, 17 Abs. 2 und 3, 24, 25, 26, 36 lit. b und c in Kraft seit 27. Mai 1990 (OS 50, 401).
+[^4]: Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
+[^5]: Eingefügt durch G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63, 317).
+[^6]: Eingefügt durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli 2010.
+[^7]: Eingefügt durch G vom 14. April 2025 (OS 80, 348; ABl 2024-03-22). In Kraft seit 1. Januar 2026.
+[^8]: LS 722.1.
+[^9]: Nummmerierung gemäss G vom 14. April 2025 (OS 80, 348; ABl 2024-03-22). In Kraft seit 1. Januar 2026.
+[^10]: Eingefügt durch G vom 30. Oktober 2017 (OS 73, 519; ABl 2016-07-08). In Kraft seit 1. Januar 2019.
+[^11]: Text siehe OS 50, 399.
+[^12]: Teilinkraftsetzung am 1. Mai 1988 (OS 50, 401). §§ 8, 9, 17 Abs. 2 und 3, 24, 25, 26, 36 lit. b und c in Kraft seit 27. Mai 1990 (OS 50, 401).
+[^13]: Fassung gemäss G vom 30. Oktober 2017 (OS 73, 519; ABl 2016-07-08). In Kraft seit 1. Januar 2019.
