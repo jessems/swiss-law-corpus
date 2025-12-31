@@ -4,8 +4,8 @@ sr: "412.101.221.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/758"
 title: "Ordonnance du SEFRI du 20 septembre 2010 sur la formation professionnelle initiale de droguiste avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/758/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2010-758-20240401-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/758/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-758-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de droguiste <br>avec certificat fédéral de capacité (CFC)[^1]*
 
-du 20 septembre 2010 (État le 1<sup>er</sup> avril 2024)
+du 20 septembre 2010 (État le 1<sup>er</sup> janvier 2026)
 
 | 70604 | Droguiste CFC Drogistin EFZ/Drogist EFZ Droghiera AFC/Droghiere AFC |
 |---|---|
@@ -142,20 +142,20 @@ Le plan de formation:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^13] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^14].
 
-# Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise[^14]
+# Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise[^15]
 
-###### Art. 12 Exigences posées aux formateurs[^15]
+###### Art. 12 Exigences posées aux formateurs[^16]
 
-Les personnes ci-après remplissent les exigences posées aux formateurs:[^16]
+Les personnes ci-après remplissent les exigences posées aux formateurs:[^17]
 
 - a. les droguistes CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les droguistes qualifiés justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
-- c.[^17] les titulaires d’un CFC dans une profession apparentée justifiant des connaissances professionnelles requises propres aux droguistes CFC et d’au moins 5 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- c.[^18] les titulaires d’un CFC dans une profession apparentée justifiant des connaissances professionnelles requises propres aux droguistes CFC et d’au moins 5 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
 - d. les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure.
 
-###### Art. 13[^18] Nombre maximal de personnes en formation
+###### Art. 13[^19] Nombre maximal de personnes en formation
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -167,9 +167,9 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:[^16]
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation, rapport de formation et dossiers des prestations[^19]
+# Section 7 Dossier de formation, rapport de formation et dossiers des prestations[^20]
 
-###### Art. 14 Dossier de formation[^20]
+###### Art. 14 Dossier de formation[^21]
 
 <sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
 
@@ -177,7 +177,7 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:[^16]
 
 <sup>3</sup> Le formateur établit à la fin de chaque semestre un rapport attestant le niveau atteint par la personne en formation.
 
-###### Art. 14a[^21] Rapport de formation
+###### Art. 14a[^22] Rapport de formation
 
 <sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
@@ -187,11 +187,11 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:[^16]
 
 <sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 15 Dossier des prestations fournies durant la formation scolaire et la formation initiale en école[^22]
+###### Art. 15 Dossier des prestations fournies durant la formation scolaire et la formation initiale en école[^23]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
-###### Art. 16 Dossier des prestations fournies durant les cours interentreprises[^23]
+###### Art. 16 Dossier des prestations fournies durant les cours interentreprises[^24]
 
 <sup>1</sup> Les prestataires des cours interentreprises documentent les prestations de la personne en formation sous la forme de contrôles de compétence effectués conformément au plan de formation.
 
@@ -199,7 +199,7 @@ Les prestataires de formations scolaires et de formations initiales en école do
 
 # Section 8 Procédures de qualification
 
-###### Art. 17[^24] Admission
+###### Art. 17[^25] Admission
 
 Est admise aux procédures de qualification la personne qui:
 
@@ -212,7 +212,7 @@ Est admise aux procédures de qualification la personne qui:
     - – a acquis l’expérience professionnelle nécessaire visée à l’art. 32 OFPr,
     - – a effectué 4 ans au minimum de cette expérience dans le domaine d’activité des droguistes CFC, et
     - – démontre qu’elle satisfait aux exigences des procédures de qualification;
-- b. est titulaire du certificat attestant l’acquisition des connaissances de base au sens de l’ordonnance du DFI du 28 juin 2005 sur les connaissances techniques requises pour la remise de certaines substances et préparations dangereuses[^25].
+- b. est titulaire du certificat attestant l’acquisition des connaissances de base au sens de l’ordonnance du DFI du 28 juin 2005 sur les connaissances techniques requises pour la remise de certaines substances et préparations dangereuses[^26].
 
 ###### Art. 18 Objet des procédures de qualification
 
@@ -226,7 +226,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 1 à 2 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 1 heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^26].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^27] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^28].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -258,7 +258,7 @@ La note d’expérience correspond à la moyenne, arrondie à la première déci
 
 <sup>4</sup> La note de l’enseignement des connaissances professionnelles résulte de la moyenne, arrondie à une note entière ou à une demi-note, des notes correspondantes des bulletins semestriels.
 
-<sup>5</sup> La note des cours interentreprises correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes des trois contrôles de compétence.[^27]
+<sup>5</sup> La note des cours interentreprises correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes des trois contrôles de compétence.[^29]
 
 ###### Art. 21 Répétitions
 
@@ -295,7 +295,7 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 22, al. 1, la note d’expérience.
 
-# Section 10[^28] Développement de la qualité et organisation
+# Section 10[^30] Développement de la qualité et organisation
 
 ###### Art. 24
 
@@ -333,8 +333,8 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 20 mars 1996 concernant l’apprentissage et l’examen de fin d’apprentissage de droguiste[^29];
-- b. le programme d’enseignement professionnel du 20 mars 1996 pour les droguistes[^30].
+- a. le règlement du 20 mars 1996 concernant l’apprentissage et l’examen de fin d’apprentissage de droguiste[^31];
+- b. le programme d’enseignement professionnel du 20 mars 1996 pour les droguistes[^32].
 
 <sup>2</sup> L’approbation du règlement du 29 septembre 1998 concernant les cours d’introduction pour les droguistes est révoquée.
 
@@ -344,7 +344,7 @@ Sont abrogés:
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2016 l’examen de fin d’apprentissage de droguiste verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 26a[^31] Dispositions transitoires relatives à la modification du 20 mai 2020
+###### Art. 26a[^33] Dispositions transitoires relatives à la modification du 20 mai 2020
 
 <sup>1</sup> Les formateurs visés à l’art. 12, let. c, qui disposent d’une autorisation de former des personnes valable à l’entrée en vigueur de la modification du 20 mai 2020 peuvent continuer à exercer en tant que formateurs.
 
@@ -370,22 +370,24 @@ Sont abrogés:
 [^10]: Le plan de formation du 20 mai 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
 [^11]: RS 813.11
 [^12]: RS 813.131.21
-[^13]: RS 412.101.241
-[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
+[^13]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^14]: RS 412.101.241
 [^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
 [^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
 [^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
 [^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
 [^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
 [^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
-[^21]: Introduit par le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
-[^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
+[^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
+[^22]: Introduit par le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
 [^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
 [^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
-[^25]: RS 813.131.21
-[^26]: RS 412.101.241
-[^27]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
-[^28]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
-[^29]: FF 1996 1389
-[^30]: FF 1996 1389
-[^31]: Introduit par le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
+[^25]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
+[^26]: RS 813.131.21
+[^27]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^28]: RS 412.101.241
+[^29]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
+[^30]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
+[^31]: FF 1996 1389
+[^32]: FF 1996 1389
+[^33]: Introduit par le ch. I de l’O du SEFRI du 20 mai 2020, en vigueur depuis le 1er juil. 2020 (RO 2020 2129).
