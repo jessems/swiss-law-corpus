@@ -1,497 +1,221 @@
 ---
 jurisdiction: "VS"
 number: "705.106"
-title: "Reglement betreffend Zugang und Benutzung der kantonalen Plattform eConstruction"
+title: "Reglement über den Zugang und die Benutzung der kantonalen Plattform eConstruction"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/244914/de"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/705.106/versions/3557/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33730"
-format: "pdf"
+format: "lexwork"
 ---
 
 705.106
 
-Reglement
-betreffend Zugang und Benutzung der
-kantonalen Plattform eConstruction
+Reglement<br>über den Zugang und die Benutzung der kantonalen Plattform eConstruction
+
 (Reglement eConstruction, ReC)
-vom 22.12.2021 (Stand 01.01.2022)
+
+vom 14.01.2026 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
-eingesehen Artikel 2a des Baugesetzes vom 15. Dezember 2016 (BauG);
-eingesehen Artikel 39 Absatz 5 der Bauverordnung vom 22. März 2017
-(BauV);
-auf Antrag des für die Raumentwicklung zuständigen Departements,
-verordnet: 1)
 
-1 Allgemeine Bestimmungen
-Art. 1
+eingesehen Artikel 8 des Baugesetzes vom 13. Februar 2025 (BauG);
 
-Gegenstand und Geltungsbereich des Reglements
+eingesehen Artikel 45 Absatz 6 der Bauverordnung vom 12. März 2025 (BauV);
 
-Das vorliegende Reglement definiert die Benutzungs- und Zugangsmodalitäten für die kantonale Plattform eConstruction (nachstehend: Plattform),
-welche der Behandlung der Dossiers des öffentlichen Baurechts (nachstehend: Dossier) in der Zuständigkeit des Gemeinderats oder der Kantonalen
-Baukommission (nachstehend: KBK) im Sinne von Artikel 2 BauG dient.
-1
+auf Antrag des für Raumentwicklung zuständigen Departements,
 
-Es gilt für alle Verfahren des öffentlichen Baurechts, die über die Plattform
-behandelt werden.
-2
+verordnet: [^1]
 
-Beschwerdeverfahren gegen Entscheide der oben genannten Behörden
-werden nicht über die Plattform behandelt.
-3
+# 1 Allgemeine Bestimmungen
 
-4
+###### Art. 1 Gegenstand und Geltungsbereich des Reglements
 
-Alle Plattformbenutzer unterstehen dem vorliegenden Reglement.
+<sup>1</sup> Das vorliegende Reglement regelt die Zugangs- und Benutzungsmodalitäten für die kantonale Plattform eConstruction im Sinne von Artikel 8 des Baugesetzes (BauG) (nachfolgend: die Plattform). Die Plattform ermöglicht der zuständigen Behörde im Sinne von Artikel 2 BauG (nachfolgend: zuständige Behörde) die Behandlung von Dossiers, die die in Artikel 8 BauG vorgesehenen Verfahrenshandlungen (nachfolgend: Dossier) betreffen.
 
-Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Status, oder der
-Funktion in gleicher Weise für Frau und Mann.
-* Änderungstabellen am Schluss des Erlasses
-1)
+<sup>2</sup> Es gilt für alle im BauG und in der Bauverordnung (BauV) vorgesehenen Verfahrenshandlungen, die über die Plattform behandelt werden.
 
-1
+<sup>3</sup> Alle Plattformbenutzer unterstehen dem vorliegenden Reglement.
 
-705.106
-Subsidiär zu den Bestimmungen des vorliegenden Reglements kommen
-die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die
-Verwaltungsrechtspflege (VVRG) zur Anwendung.
-5
+###### Art. 2 Begriffe
 
-6
+<sup>1</sup> Im Sinne dieses Reglements versteht man unter:
 
-Vorbehalten bleiben ausserdem kantonales und eidgenössisches Recht.
+- a) Authentifizierung: Vorgang, der darin besteht, mit den beim Identifizierungsvorgang gespeicherten Daten die Identität eines Benutzers zu verifizieren und nachzuweisen, bevor diesem der Zugang zu Ressourcen wie seinem Benutzerkonto oder seinen Dokumenten gewährt wird;
+- b) elektronische Kommunikationskanäle: Mittel zur Übertragung elektronischer Informationen zwischen einem Absender und einem Empfänger, namentlich E-Mail, Dokumentendownload, Zugang durch eine Web-Applikation usw.;
+- c) Benutzerkonto: zur Verfügung gestelltes Zugangsrecht zur Plattform, das mit dem zugehörigen Benutzernamen und Passwort verknüpft ist;
+- d) vertraulich: Eigenschaft von Daten, die vor dem unberechtigten Zugriff Dritter, sei es von Gesetzes wegen oder aufgrund einer behördlichen Verfügung, geschützt werden müssen;
+- e) Identifizierung: Vorgang, um die physische und die digitale Identität eines Benutzers auf deren Übereinstimmung hin sicher prüfen zu können, und ihn mit seinen Daten zu verknüpfen, um ihn sodann zu authentifizieren;
+- f) elektronisches Identifikationsmittel (nachfolgend: e-ID): elektronisches Mittel zur Identifizierung und Authentifizierung eines Benutzers, von dem es drei Stufen gibt:
+  -  selbstdeklariert: erfordert nur einen Namen und eine gültige E-Mail-Adresse,
+  -  überprüft gemäss Stufe 1: erfordert einen gültigen Ausweis, der vom Anbieter der e-ID anerkannt wird, und eine gültige E-Mail-Adresse,
+  -  überprüft gemäss Stufe 2: erfordert einen biometrischen Pass, der vom Anbieter der e-ID anerkannt wird, und eine gültige E-Mail-Adresse;
+- g) Plattform: Gesamtheit der Hardware- und Software-Komponenten des Informationssystems, das die Verwaltung oder Nutzung der von den öffentlichen Verwaltungen angebotenen digitalen Dienstleistungen ermöglicht;
+- h) Datensicherheit: Gesamtheit der organisatorischen Massnahmen (Informationssicherheit) und der technischen Massnahmen (operative Sicherheit) zum Schutz der Vertraulichkeit, der Integrität und der Verfügbarkeit der Informationen, Daten und Informatiksysteme der zuständigen Behörde; es können auch andere Eigenschaften wie die Authentizität, die Zurechenbarkeit, die Nichtabstreitbarkeit , die Einhaltung von Gesetzen und Standards sowie die Zuverlässigkeit betroffen sein; diese Massnahmen schliessen die organisatorischen Massnahmen zum Schutz des Informationsbestandes ein, insbesondere die Zugriffsverwaltung;
+- i) Datenschutzsystem: Gesamtheit der Massnahmen und Prozesse zum Schutz der persönlichen und vertraulichen Daten;
+- j) Benutzer: Jede natürliche Person, die die Plattform in welcher Funktion auch immer nutzt;
+- k) Bestätigung: Vorgang, bei welchem der Benutzer die Schaltfläche "Gesuch bestätigen" oder "Antwort bestätigen und versenden" betätigt.
 
-Art. 2
-1
+# 2 Zugangs- und Benutzungsmodalitäten
 
-Im Sinne dieses Reglements versteht man unter:
+###### Art. 3 Die Plattform
 
-a)
+<sup>1</sup> Für den Zugang zur Plattform ist eine Internetverbindung erforderlich. Der Zugang erfolgt über die offizielle Website des Kantons Wallis, auf der Seite des Verwaltungs- und Rechtsdiensts des für die Raumentwicklung zuständigen Departements.
 
-b)
+<sup>2</sup> Bei seinem ersten Login muss sich jeder Benutzer mit einer e-ID, die er zuvor bezogen hat, identifizieren, damit er sein Benutzerkonto erstellen und seine elektronische Kennung erhalten kann. Die Liste der auf der Plattform zugelassenen e-ID wird auf der Website des Kantons Wallis publiziert.
 
-c)
+<sup>3</sup> Der Benutzer muss über Folgendes verfügen:
 
-d)
+- a) eine selbstdeklarierte e-ID für die Einsichtnahme in ein Dossier auf der Plattform während der öffentlichen Auflage;
+- b) eine gemäss Stufe 1 oder gemäss Stufe 2 überprüfte e-ID, um andere Aktionen auf der Plattform vorzunehmen, namentlich um Einsprachen und Dossiers einzugeben und zu verwalten, diese zu bestätigen, um nach Ablauf der Frist für die öffentlichen Auflage Einsicht zu nehmen, wobei Buchstabe c vorbehalten ist;
+- c) eine gemäss Stufe 2 überprüfte e-ID, um eine qualifizierte elektronische Signatur für Entscheide anzubringen.
 
-e)
+<sup>4</sup> Die Standard-Rolle mit einer gemäss Stufe 1 überprüften e-ID ist jene der "Dossierverwaltung".
 
-f)
+<sup>5</sup> Sobald der Identifizierungsprozess abgeschlossen ist, wird die vom Benutzer erzeugte e-ID mit einem Benutzerkonto verknüpft, das den Zugriff auf die Plattform ermöglicht.
 
-g)
+<sup>6</sup> Vom Identifizierungsprozess ausgenommen ist jede vom Kanton Wallis angestellte Person, die im Rahmen ihrer Tätigkeit für den Kanton Wallis bereits über ein von der kantonalen Dienststelle für Informatik eingerichtetes berufliches Benutzerkonto verfügt.
 
-2
+<sup>7</sup> Eine oder mehrere Rollen werden dem Benutzer von der zuständigen Behörde zugewiesen. Sie legt die Zugriffsrechte und Funktionen des Benutzers fest.
 
-Begriffe
+<sup>8</sup> Dem Benutzer können namentlich die folgenden Rollen zugewiesen werden:
 
-Authentifizierung: Vorgang, der darin besteht, mittels der beim Identifizierungsvorgang gespeicherten Daten die Identität eines Benutzers zu
-verifizieren und nachzuweisen, bevor diesem der Zugang zu Ressourcen wie seinem Benutzerkonto oder seinen Dokumenten gewährt wird;
-elektronische Kommunikationskanäle: Mittel zur Übertragung elektronischer Informationen zwischen einem Absender und einem Empfänger,
-namentlich E-Mail, Dokumentendownload, Zugang durch eine WebApplikation etc.;
-vertraulich: Eigenschaft von Daten, die vor dem unberechtigten Zugriff
-Dritter, sei es von Gesetzes wegen oder aufgrund einer behördlichen
-Verfügung, geschützt werden müssen;
-Identifizierung: Vorgang, um zwischen der physischen und der digitalen Identität eines Benutzers eine gesicherte Übereinstimmung herzustellen, und ihn mit den ihm zugehörigen Daten zu verknüpfen, um ihn
-sodann zu authentifizieren;
-einfaches elektronisches Identifikationsmittel: elektronisches Mittel zur
-Identifizierung und Authentifizierung eines Benutzers (nachstehend:
-einfache eID);
-erhöhtes elektronisches Identifikationsmittel: Elektronisches Element,
-welches es aufgrund seines Einrichtungsprozesses erlaubt, den Missbrauch oder die Veränderung der Identität zu verhindern, namentlich
-hinsichtlich der Identifizierung und Authentifizierung des Inhabers bei
-der Registrierung auf der Plattform (nachstehend: erhöhte eID);
-Plattform: die gesamten Hardware- und Software-Komponenten des
-Informationssystems, das dem Management und der Nutzung der von
-den öffentlichen Verwaltungen angebotenen digitalen Dienstleistungen
-dient;
+- a) Dossierverwaltung (für den Gesuchsteller, den Grundeigentümer und den Planverfasser);
+- b) Gemeindebehörde;
+- c) Mitglied der KBK;
+- d) kantonale Dienststelle;
+- e) SKBK;
+- f) ISBB;
+- g) Sicherheitsbeauftragter;
+- h) Techniker des SKBK;
+- i) Techniker der Gemeinde.
 
-705.106
-h)
+<sup>9</sup> Ein Benutzer kann mehrere e-ID, private wie berufliche, erstellen. Die Angestellten des Kantons und der Gemeinden sowie die Mitglieder von kantonalen und kommunalen Behörden verwenden bei der Ausübung ihrer amtlichen Tätigkeit ihr berufliches Benutzerkonto.
 
-i)
-j)
+###### Art. 4 Dossier
 
-k)
+<sup>1</sup> Das Dossier umfasst alle Dokumente, die für die im BauG oder in der BauV vorgesehenen Verfahrenshandlungen erforderlich sind.
 
-Datensicherheit: Gesamtheit der organisatorischen Massnahmen (Informationssicherheit) und der technischen Massnahmen (operative Sicherheit) zum Schutz der Vertraulichkeit, der Integrität und der Verfügbarkeit der Informationen, Daten und Informatiksysteme der zuständigen Behörde; es können auch andere Eigenschaften, wie die Authentizität, die Zurechenbarkeit, die Nachvollziehbarkeit, die Einhaltung von
-Gesetzen und Standards sowie die Zuverlässigkeit betroffen sein; diese Massnahmen schliessen die organisatorischen Massnahmen zum
-Datenschutz ein, insbesondere die Zugriffsverwaltung;
-Datenschutzsystem: Gesamtheit der Massnahmen und Prozesse zum
-Schutz der persönlichen und vertraulichen Daten;
-Benutzer: natürliche oder juristische Person sowie Behörde und öffentlich- oder privatrechtliche Institution, welche die Plattform benutzt oder
-verwaltet;
-Bestätigung: Vorgang, bei welchem der Benutzer die Schaltfläche "Unterschriftenlauf starten", "Unterschrift " oder ähnliche betätigt.
-
-2 Zugangs- und Benutzungsmodalitäten
-Art. 3
+<sup>2</sup> Das Dossier gilt als erstellt und das Verfahren als eröffnet, wenn der Gesuchssteller die entsprechende Validierung vorgenommen hat.
 
-Die Plattform
+<sup>3</sup> Wird die Validierung nicht innert einem Jahr nach Anlegen des Dossiers vorgenommen, wird es dauerhaft gelöscht.
 
-Für den Zugang zur Plattform braucht es eine Internetverbindung. Der Zugang erfolgt über die offizielle Website des Staates Wallis, auf der Seite des
-Verwaltungs- und Rechtsdienstes des für die Raumentwicklung zuständigen
-Departements.
-1
+<sup>4</sup> Sämtliche Mitteilungen in Zusammenhang mit der Behandlung des Dossiers erfolgen über die Plattform.
 
-Bei seinem ersten Login muss sich der Benutzer mittels einer eID, die er
-zuvor bezogen hat, identifizieren, damit er sein Benutzerkonto erstellen und
-seine elektronische Kennung erhalten kann. Die Liste der auf der Plattform
-zugelassenen eID wird auf der Website des Staates Wallis publiziert.
-2
+<sup>5</sup> Jedes Dossier erhält eine eigene, von der Plattform generierte Referenznummer.
 
-Je nach gewünschtem Plattformzugriff sind mehrere Identifizierungsstufen
-möglich:
-3
+<sup>6</sup> Die zuständige Behörde verwaltet die Dossierzugriffe.
 
-a)
-b)
+# 3 Beziehungen zwischen Plattform und Benutzern
 
-einfache eID für die Einsichtnahme in ein Dossier während der öffentlichen Auflage;
-erhöhte eID für andere Aktionen auf der Plattform, namentlich für die
-Eingabe und Verwaltung von Dossiers, deren Validierung, deren Einsichtnahme nach Ablauf der öffentlichen Auflage. Eine erhöhte eID
-gewährt auch Zugang zu den unter Absatz 3 Buchstabe a dieses Artikels aufgeführten Punkten. Die Standard-Rolle mit einer erhöhten eID
-ist jene der "Dossierverwaltung".
-3
+###### Art. 5 Elektronische Kommunikationskanäle
 
-705.106
-Sobald der Identifizierungsprozess abgeschlossen ist, wird die vom Benutzer erzeugte eID einem Benutzerkonto zugewiesen, was den Zugang zur
-Plattform erlaubt.
-4
+<sup>1</sup> Die elektronische Kommunikation erfolgt über jeden digitalen Kanal, der auf der Plattform zur Verfügung steht und der vom Benutzer bei der erstmaligen Verbindung über die Plattform akzeptiert worden ist. Die Zustimmungt gilt auch für alle späteren Anfragen.
 
-Vom Identifizierungsprozess ausgeschlossen sind Angestellte des Staates
-Wallis, welche bereits einen beruflichen Account der kantonalen Dienststelle
-für Informatik (nachstehend: KDI) haben.
-5
+###### Art. 6 Grundsätze für die freiwillige online-Vertretung
 
-Eine oder mehrere Rollen werden dem Benutzer von der zuständigen Behörde zugewiesen. Sie legt die Zugriffsrechte und Funktionen des Benutzers
-fest.
-6
+<sup>1</sup> Jede Person, die in Vertretung einer anderen handelt, hinterlegt auf der Plattform eine Vollmacht, die ihre Vertretungsbefugnis belegt.
 
-7
+<sup>2</sup> Die zuständige Behörde kann vom Vertreter verlangen, seine Befugnis mit einer schriftlichen Vollmacht zu belegen. Leistet er dieser Aufforderung keine Folge, setzt sie ihm eine kurze Nachfrist unter der Androhung, dass ihm der Zugriff auf die Plattform bei nicht fristgerechter Einreichung der Vollmacht verweigert wird.
 
-Die Rollen auf der Plattform sind die folgenden:
+###### Art. 7 Eingabe und Validierung der Dokumente
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
+<sup>1</sup> Alle Dokumente müssen im Format PDF, xls und / oder xlsx auf der Plattform eingegeben werden.
 
-Gesuchsteller;
-Grundeigentümer;
-Einsprecher;
-Planverfasser;
-Gemeinde;
-KBK;
-Dienststelle der kantonalen Verwaltung;
-Kantonales Bausekretariat (nachstehend: KBS).
+<sup>2</sup> Es liegt in der Verantwortung des Benutzers, sich die erforderliche Infrastruktur für die Eingabe, das Öffnen und das Lesen von Dokumenten zu beschaffen, die sich auf der Plattform befinden.
 
-Ein Benutzer mit einer Rolle verkörpert in sich die natürlichen Personen,
-welche zur Plattformbenutzung berechtigt sind.
-8
+<sup>3</sup> Alle auf der Plattform eingegebenen Dokumente müssen durch die von der zuständigen Behörde bestimmten Rollen validiert werden.
 
-Ein Benutzer kann mehrere eIDs, private und berufliche, erstellen. Die
-Angestellten, Vertreter der Verwaltung sowie die kantonalen und kommunalen Behörden verwenden in Ausübung ihrer Amtstätigkeit ihr berufliches Benutzerkonto.
-9
+<sup>4</sup> Kann ein Dokument von der zuständigen Behörde nicht geöffnet oder gelesen werden, setzt diese dem Benutzer, der die Dokumente eingegeben hat, eine Frist zur Übermittlung des betreffenden Dokumentes im vorgegebenen Format und über die von ihr bestimmten Kommunikationskanäle.
 
-Bei einer künftigen Verbindung erhält der Benutzer mittels seines Benutzerkontos direkten Zugang zur Plattform ohne Identifizierungsvorgang, ausser der Benutzer ändere oder lösche seine eID.
-10
+###### Art. 8 Anhörung Dritter
 
-Art. 4
+<sup>1</sup> Das Anhörungsverfahren der kantonalen Organe erfolgt über die Plattform, sofern keine hiervon abweichende zwingende gesetzliche Regelung besteht.
 
-Dossier
+<sup>2</sup> Das Anhörungsverfahren Dritter erfolgt über die Plattform, sofern die betreffenden Dritten deren Verwendung zugestimmt haben.
 
-Das Dossier umfasst alle für das Verfahren des öffentlichen Baurechts erforderlichen Unterlagen.
-1
+###### Art. 9 Einsichtnahme in öffentlich aufgelegte Dossiers
 
-Sämtliche Mitteilungen in Zusammenhang mit der Bearbeitung eines Gesuchsdossiers erfolgen über die Plattform.
-2
+<sup>1</sup> Die Dossiers werden mit einer Referenznummer öffentlich aufgelegt, mit der sie auf der Plattform eingesehen werden können.
 
-3
+<sup>2</sup> Die zuständige Behörde ist verpflichtet, die Einsichtnahme in die Dossiers in ihren Räumlichkeiten in geeigneter Form zu ermöglichen.
 
-4
+###### Art. 10 Einsprachen
 
-Jedes Dossier enthält eine von der Plattform erzeugte Referenznummer.
+<sup>1</sup> Die Eingabe einer Einsprache auf der Plattform, deren Zeitstempel mit dem letzten Tag der Frist zusammenfällt, gilt als fristgerecht erfolgt.
 
-705.106
-Die nach Artikel 21 BauG zuständige Behörde ist für die Verwaltung der
-Dossierzugriffe zuständig.
-4
+# 4 Eröffnung der Entscheide
 
-3 Beziehungen unter den Benutzern
-Art. 5
+###### Art. 11 Qualifizierte elektronische Signatur für Entscheide
 
-Elektronische Kommunikationskanäle
+<sup>1</sup> Der am Entscheid Beteiligte gibt sein ausdrückliches vorgängiges Einverständnis, Entscheide auf elektronischem Weg über die Plattform zu empfangen, wenn er diesem Kommunikationsweg zugestimmt hat und sofern er über eine geprüfte e-ID verfügt.
 
-Die elektronische Kommunikation erfolgt über jeden digitalen Kanal, der
-auf der Plattform zur Verfügung steht und der vom Benutzer mittels der
-Plattform akzeptiert worden ist.
-1
+###### Art. 12 Elektronische Eröffnung
 
-Art. 6
+<sup>1</sup> Die Behörden und die Beteiligten – gegebenenfalls ihre Vertreter – können auf der Plattform Datum und Zeit der Eröffnung einsehen.
 
-Grundsätze für die freiwillige Online-Vertretung
+###### Art. 13 Format
 
-Die Benutzer können mittels Eingabe einer ordnungsgemäss verfassten
-Vollmacht auf der Plattform einen Vertreter bezeichnen.
-1
+<sup>1</sup> Der Entscheid wird im Format PDF oder PDF/A eröffnet.
 
-Art. 7
+<sup>2</sup> Es liegt in der Verantwortung des Benutzers, die hierfür erforderliche Infrastruktur vorzusehen, namentlich für dier Eingabe, das Öffnen und das Lesen im Format PDF oder PDF/A.
 
-Eingabe und Validierung der Dokumente
+# 5 Datenschutz und Archivierung
 
-Alle Dokumente, mit Ausnahme der Einsprachen (s. Art. 10), müssen im
-Format PDF/A, .xls und .xlsx auf der Plattform eingegeben werden.
-1
+###### Art. 14 Datenschutz-Managementsystem
 
-Es liegt in der Verantwortung des Plattformbenutzers, sich die Infrastruktur
-zuzulegen, die für das Öffnen, das Lesen und den Versand von Dokumenten
-in den von der Plattform unterstützten Formaten notwendig ist.
-2
+<sup>1</sup> Die Datenschutzbestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) und des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und die Archivierung (GIDA) sind anwendbar.
 
-Alle auf der Plattform eingegebenen Dokumente müssen validiert sein. Die
-zuständige Behörde bestimmt die Rollen, welche die auf der Plattform eingegebenen Dokumente validieren müssen.
-3
+###### Art. 15 Speicherung und Archivierung
 
-Der Situationsplan muss der zuständigen Behörde jederzeit im Original
-vorgelegt werden können, damit sie dessen Authentizität überprüfen kann.
-4
+<sup>1</sup> Die Dossiers werden periodisch auf einem geeigneten Datenträger gespeichert. Der Zugang zum Dossier muss jederzeit sichergestellt und die Vollständigkeit der Dokumente gewährleistet sein.
 
-Wenn ein Dokument von der zuständigen Behörde oder vom KBS nicht geöffnet oder gelesen werden kann, erteilen diese demjenigen, der das Dokument eingegeben hat, eine kurze Frist, in welcher er das betreffende Dokument im Format und auf den Kommunikationskanälen, die man ihm mitteilt,
-übermitteln kann.
-5
+<sup>2</sup> Die Archivierung und der Archivzugang werden mit dem Staatsarchiv Wallis koordiniert und müssen dem GIDA entsprechen.
 
-Die Plattform gewährleistet zum einen, dass jedes Dokument vollständig
-und mit einem Zeitstempel versehen ist, und zertifiziert zum andern die Identität der Parteien, welche das Dokument eingegeben und/oder validiert haben.
-6
+# 6 Pflichten und Verantwortlichkeiten
 
-5
+###### Art. 16 Pflichten und Verantwortlichkeiten des Benutzers
 
-705.106
-Bei Eingabe des Dokuments informiert der Gesuchsteller die zuständige
-Behörde über die Identität des Eigentümers, des Gesuchstellers und des
-Planverfassers.
-7
+<sup>1</sup> Mit dem Zugang zur Plattform akzeptiert der Benutzer ausdrücklich, dass seine persönlichen Daten bearbeitet und genutzt werden, soweit dies für die Behandlung aller im BauG oder in der BauV vorgesehenen Verfahrenshandlungen erforderlich ist.
 
-Art. 8
+<sup>2</sup> Der Benutzer ist dafür verantwortlich, seine Daten kontinuierlich nachzuführen, einschliesslich derjenigen von Vertretern, die er auf der Plattform bezeichnet hat.
 
-Anhörung der kantonalen Organe und Dritter
+<sup>3</sup> Wechselt ein Benutzer seinen Vertreter, muss er mit seinem vormaligen Vertreter regeln, wie mit denjenigen Dokumenten zu verfahren ist, die die zuständige Behörde dem Vertreter im Rahmen seines Mandats übermittelt hat.
 
-Das Anhörungsverfahren der kantonalen Organe erfolgt, sofern keine zwingende gesetzliche Grundlage dagegenspricht, mittels der Plattform.
-1
+<sup>4</sup> Erhält der Benutzer von der zuständigen Behörde eine Mitteilung, die nicht für ihn bestimmt ist, muss er dies dem Absender umgehend melden.
 
-Das Anhörungsverfahren Dritter findet mittels Plattform statt, sofern die
-betreffenden Dritten dies akzeptiert haben.
-2
+<sup>5</sup> Der Benutzer ist für alle Handlungen verantwortlich, die über sein eigenes Benutzerkonto erfolgen.
 
-Art. 9
+###### Art. 17 Verantwortlichkeit des Staates
 
-Einsichtnahme in öffentlich aufgelegte Dossiers
+<sup>1</sup> Die Verantwortlichkeit der zuständigen Behörde wird ausschliesslich durch das Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger geregelt.
 
-Die Dossiers werden mit einer Referenznummer öffentlich aufgelegt, mit
-welcher sie auf der Plattform eingesehen werden können. Zur Einsichtnahme ist eine einfache oder erhöhte eID erforderlich.
-1
+<sup>2</sup> Die zuständige Behörde haftet nicht für allfällige direkte oder indirekte Beeinträchtigungen irgendwelcher Art betreffend die Vertraulichkeit oder die Qualität der Daten, die nicht zu ihrer Plattform gehören. Die zuständige Behörde ergreift jedoch die operativen und organisatorischen Massnahmen zur Gewährleistung der Sicherheit der durch ihre Informatiksysteme bearbeiteten Daten.
 
-Die zuständige Behörde ist verpflichtet, die Einsichtnahme in die Dossiers
-in ihren Räumlichkeiten zu ermöglichen (Computer, Papierdossier, usw.).
-2
+<sup>3</sup> Die zuständige Behörde garantiert keinen ununterbrochenen Zugang zur Plattform. Der Zugang zur Plattform kann gesperrt werden, namentlich - aber nicht ausschliesslich - bei einer technischen Störung, einem böswilligen Angriff, Wartungsarbeiten oder einem anderen Fall höherer Gewalt. Die zuständige Behörde haftet nicht für die Folgen einer Unterbrechung des Zugangs zur Plattform.
 
-Art. 10
+###### Art. 18 Missbräuchliche Benutzung der Plattform
 
-Einsprachen
+<sup>1</sup> Bei missbräuchlicher Benutzung der Plattform wird der Zugang gesperrt.
 
-Die Einsprachen werden mit einer qualifizierten elektronischen Signatur gemäss dem Bundesgesetz über die elektronische Signatur (ZertES) versehen.
-1
+<sup>2</sup> Dokumente, die keinen Bezug haben zu dem Dossier im Sinn von Artikel 4 Absatz 1, in dem sie eingereicht wurden, werden von der zuständigen Behörde entfernt.
 
-In den Pilotphasen der Plattform und bis zur Einführung einer technischen
-Lösung müssen Einsprachen der zuständigen Behörde per Post zugestellt
-werden. Mit Einführung einer technischen Lösung erfolgt eine Publikation im
-Amtsblatt, und die Einsprachen können rechtskonform auf der Plattform eingegeben werden.
-2
+<sup>3</sup> Die Sperrung wird dem Benutzer über dessen elektronischen Kommunikationskanal mitgeteilt, und es wird ihm eine Frist für die reglements- und rechtskonforme Wiederherstellung gesetzt.
 
-Die Eingabe der Einsprache auf der Plattform, deren Zeitstempel mit dem
-letzten Tag der Frist zusammenfällt, gilt als fristgerecht eingereicht.
-3
+<sup>4</sup> Strafrechtliche Schritte bleiben vorbehalten.
 
-6
+CSW RO/AGS 2026-007
 
-705.106
-4 Eröffnung der Entscheide
-Art. 11
+# Änderungstabelle - Nach Beschluss
 
-Qualifizierte elektronische Signatur für Entscheide
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 14.01.2026 | 01.01.2026 | Erlass | Erstfassung | RO/AGS 2026-007 |
 
-Der am Entscheid Interessierte gibt sein ausdrückliches vorgängiges Einverständnis, Entscheide auf elektronischem Weg zu empfangen, wenn er
-dieser Kommunikationsart zugestimmt hat und sofern er über eine erhöhte
-eID verfügt.
-1
+# Änderungstabelle - Nach Artikel
 
-Die Entscheide werden mit einer qualifizierten elektronischen Signatur gemäss ZertES versehen.
-2
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 14.01.2026 | 01.01.2026 | Erstfassung | RO/AGS 2026-007 |
 
-In den Pilotphasen der Plattform und bis zur Einführung einer technischen
-Lösung werden die Entscheide per Post zugestellt. Mit Einführung einer
-technischen Lösung erfolgt eine Publikation im Amtsblatt und die Entscheide
-können rechtskonform auf der Plattform eingegeben werden.
-3
-
-Art. 12
-
-Elektronische Eröffnung
-
-Die Einsichtnahme in einen Entscheid durch den Interessierten auf der
-Plattform gilt als elektronische Eröffnung gemäss dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG).
-1
-
-Die Eingabe des Entscheids auf der Plattform durch die zuständige Behörde wird den Interessierten über den digitalen Kanal mitgeteilt, den sie auf ihrem Benutzerkonto angegeben haben. Diese Mitteilung gilt nicht als Entscheideröffnung im Sinne dieses Artikels.
-2
-
-Die Behörden und die Interessierten, gegebenenfalls deren Vertreter, können auf der Plattform das Datum und die Uhrzeit der Eröffnung konsultieren.
-3
-
-Art. 13
-1
-
-Format
-
-Der Entscheid wird im Format PDF/A eröffnet.
-
-Es liegt in der Verantwortung des Plattformbenutzers, sich die Infrastruktur
-zuzulegen, die für das Öffnen und das Lesen im Format PDF/A notwendig
-ist.
-2
-
-7
-
-705.106
-5 Datenschutz und Archivierung
-Art. 14
-
-Datenschutz-Managementsystem
-
-Die Bestimmungen des VVRG und des Gesetzes über die Information der
-Öffentlichkeit, den Datenschutz und die Archivierung (GIDA) über den Datenschutz sind anwendbar.
-1
-
-Art. 15
-
-Speicherung und Archivierung
-
-Die Dossiers werden periodisch auf einem geeigneten Datenträger gespeichert. Der Zugang zum Dossier muss jederzeit sichergestellt und die Vollständigkeit der Dokumente gewährleistet sein.
-1
-
-Die Archivierung und der Archivzugang werden mit dem Staatsarchiv Wallis koordiniert und müssen dem GIDA entsprechen.
-2
-
-6 Pflichten und Verantwortlichkeiten
-Art. 16
-
-Pflichten und Verantwortlichkeiten des Benutzers
-
-Mit dem Zugang zur Plattform akzeptiert der Benutzer ausdrücklich, dass
-seine persönlichen Daten genutzt und verarbeitet werden.
-1
-
-Der Benutzer ist dafür verantwortlich, seine Daten konstant nachzuführen,
-einschliesslich allfälliger Vertreter, die er auf der Plattform deklariert hat.
-2
-
-Wechselt ein Benutzer seinen Vertreter, muss er mit seinem vormaligen
-Vertreter den Verbleib der von der zuständigen Behörde an diesen im Rahmen seines Auftrags übermittelten Dokumente regeln.
-3
-
-Der Benutzer, der von der zuständigen Behörde eine Empfangsbestätigung
-für ein E-Mail oder ein Dokument erhält, das er nicht abgeschickt hat, muss
-dies umgehend melden.
-4
-
-Der Benutzer ist verantwortlich für die Handlungen, die unter seinem Benutzerkonto ausgeführt werden.
-5
-
-Art. 17
-
-Verantwortlichkeit des Staates
-
-Die Verantwortlichkeit der zuständigen Behörde wird ausschliesslich durch
-das Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und
-ihrer Amtsträger geregelt.
-1
-
-8
-
-705.106
-Die zuständige Behörde haftet nicht für allfällige direkte oder indirekte
-Schäden irgendwelcher Art betreffend die Vertraulichkeit oder die Qualität
-der Daten, die nicht zu ihrer Plattform gehören. Die zuständige Behörde ergreift jedoch die operativen und organisatorischen Massnahmen, die geeignet sind, die Sicherheit der durch die Informatiksysteme verarbeiteten Daten
-zu gewährleisten.
-2
-
-Die zuständige Behörde garantiert keinen ununterbrochenen Zugang zur
-Plattform. Somit kann der Zugang zur Plattform gesperrt werden, namentlich
-- aber nicht ausschliesslich - bei einer technischen Störung, einem böswilligen Angriff, Wartungsarbeiten oder einem anderen Fall höherer Gewalt. Die
-zuständige Behörde ist nicht für die Folgen einer Zugangssperre zur Plattform verantwortlich.
-3
-
-Art. 18
-1
-
-Missbräuchliche Benutzung der Plattform
-
-Bei missbräuchlicher Benutzung der Plattform wird der Zugang gesperrt.
-
-Dokumente, die keinen Bezug zu dem Dossier haben, in das sie eingegeben wurden, werden von der zuständigen Behörde entfernt.
-2
-
-Die Sperrung wird dem Benutzer über dessen elektronischen Kommunikationskanal mitgeteilt, und es wird im eine Frist für die reglements- und
-rechtskonforme Instandsetzung festgesetzt.
-3
-
-4
-
-Strafrechtliche Schritte bleiben vorbehalten.
-
-9
-
-705.106
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-22.12.2021
-
-10
-
-Inkrafttreten
-01.01.2022
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 2021-178
-
-705.106
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-22.12.2021
-
-Inkrafttreten
-01.01.2022
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-RO/AGS 2021-178
-
-11
+[^1]: Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Status, oder der Funktion in gleicher Weise für Frau und Mann.
