@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.515"
 title: "Verordnung über die Integration der ausländischen Bevölkerung"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/245202/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256926/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1409"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Integration der ausländischen Bevölkerung
 (IntegrationsV)
-Vom 14. Januar 2009 (Stand 1. August 2023)
+Vom 14. Januar 2009 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 29 Abs. 3 des Einführungsgesetzes zum Ausländerrecht (EGAR) vom
@@ -77,32 +77,64 @@ Spielgruppe oder Tagesfamilie an mindestens zwei Halbtagen pro Woche im Schuljah
 3 Die Gemeinden können Dritte durch Leistungsverträge beauftragen.
 § 6b * Leistungsverträge
 1 Das BKS schliesst mit den Gemeinden Leistungsverträge ab. § 5 Abs. 1 gilt sinngemäss.
+§ 6c *
 
+…
+
+§ 6d * …
 2
 
 122.515
-§ 6c * Datenbearbeitungen
+2b. Kantonale Beiträge an die Deutschförderung vor dem
+Kindergarten *
+§ 6e * Beiträge an die Gemeinden
+1 Für die jährliche Erhebung der Deutschkenntnisse (Sprachstandserhebung) von Kindern, die im übernächsten Schuljahr in den Kindergarten eintreten, erhalten die Gemeinden Pauschalbeiträge des Kantons.
+2 Die Sprachstandserhebungen müssen gemäss Vorgaben des BKS durchgeführt werden. Die Pauschalbeiträge richten sich nach der Einwohnerzahl der Gemeinde:
+a)
+bis 2'000 Einwohner
+Fr. 5'000.–
+b)
+2'001–5'000 Einwohner
+Fr. 6'000.–
+c)
+5'001–9'000 Einwohner
+Fr. 8'000.–
+d)
+ab 9'001 Einwohner
+Fr. 9'000.–
+3 Die Pauschalbeiträge können auch verwendet werden für den Aufbau, die Qualitätssicherung und die Weiterentwicklung von Angeboten der alltagsintegrierten frühen
+Sprachförderung, insbesondere in Kindertagesstätten und Spielgruppen.
+4 Das Beitragsgesuch ist nach erfolgter Auswertung der Sprachstandserhebungen bis
+spätestens 30. April beim BKS einzureichen.
+§ 6f * Datenbearbeitungen
 1 Die zuständigen Stellen der Gemeinden oder beauftragte Dritte erhalten auf Anfrage
 von der Einwohnerkontrolle folgende Daten von Kindern, die im übernächsten Schuljahr in den Kindergarten eintreten:
 a)
-Vor- und Nachnamen, Geburtsdatum und Wohnadresse des Kinds,
+Vor- und Nachnamen, Geburtsdatum, Wohnadresse und Nationalität,
 b)
-Vor- und Nachnamen der Mutter und des Vaters sowie deren Wohnadressen,
-soweit diese Daten bei der Einwohnerkontrolle vorhanden sind.
-2 Das BKS, die zuständigen Stellen der Gemeinden oder beauftragte Dritte bearbeiten
-und geben einander die Personendaten der Kinder bekannt, die für die Vorbereitung,
-Durchführung und Evaluation der Pilotprojekte notwendig sind.
-3 Die Personendaten werden vor der Weitergabe anonymisiert, soweit es der Bearbeitungszweck erlaubt.
-§ 6d * Leistungen des BKS
-1 Das BKS erbringt übergeordnete Leistungen für die Pilotprojekte, insbesondere
-a)
-Auswertung der Erhebungen der Deutschkenntnisse der Kinder,
-b)
-Evaluation der Pilotprojekte,
+AHV-Nummer gemäss Art. 50c des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 3),
 c)
+Vor- und Nachnamen sowie Wohnadressen und Nationalitäten der gesetzlichen
+Vertretung, soweit diese Daten bei der Einwohnerkontrolle vorhanden sind.
+2 Sie bearbeiten und geben einander diejenigen Personendaten der Kinder bekannt,
+die für die Durchführung und die Auswertung der Sprachstandserhebungen sowie die
+Vorbereitung und Durchführung der frühen Sprachförderung notwendig sind.
+3 Die Personendaten werden vor der Weitergabe anonymisiert, soweit es der Bearbeitungszweck erlaubt.
+§ 6g * Leistungen des BKS
+1 Das BKS erbringt insbesondere folgende Leistungen für die Gemeinden:
+a)
+Auswertung der Sprachstandserhebungen,
+b)
 Bereitstellung von Kommunikationsmitteln für die Gemeinden.
 2 Es kann Dritte durch einen Leistungsvertrag beauftragen.
 
+3)
+
+SR 831.10
+
+3
+
+122.515
 3. Migrationskommission
 § 7
 Zweck
@@ -118,10 +150,6 @@ verschiedenen Herkunftsregionen, Religionen sowie beider Geschlechter.
 4 Die Amtsdauer beträgt 4 Jahre. Eine Wiederwahl ist möglich.
 5 Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft und Inneres
 und die Leitung des MIKA sind von Amtes wegen Mitglieder der Migrationskommission. *
-
-3
-
-122.515
 § 9
 Organisation
 1 Die Migrationskommission ist administrativ dem Departement Volkswirtschaft und
@@ -139,6 +167,10 @@ klärt die Bedürfnisse beim Zusammenleben der ausländischen und der schweizeri
 c)
 erfüllt im Einzelfall besondere Aufträge des Regierungsrats, insbesondere das
 Verfassen von Stellungnahmen und Berichten zu Integrationsfragen.
+
+4
+
+122.515
 § 11
 Kompetenzen
 1 Die Migrationskommission kann
@@ -150,21 +182,14 @@ Fachleute zu ihren Sitzungen einladen.
 § 12
 Entschädigung
 1 Die Entschädigung der Kommissionsmitglieder richtet sich nach dem Dekret über
-Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 3).
+Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 4).
 
-3)
-
-4
-
-SAR 165.170
-
-122.515
 4. Schlussbestimmung
 § 13
 Publikation und Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. März
 2009 in Kraft.
-2 Die §§ 6a–6d gelten bis 31. Dezember 2025. *
+2 Die §§ 6a und 6b sowie 6e–6g gelten bis 31. Dezember 2028. *
 
 Aarau, 14. Januar 2009
 
@@ -173,6 +198,10 @@ Landammann
 BEYELER
 Staatsschreiber
 DR. GRÜNENFELDER
+
+4)
+
+SAR 165.170
 
 5
 
@@ -195,6 +224,13 @@ Beschluss
 03.06.2020
 17.05.2023
 17.05.2023
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
 
 6
 
@@ -215,6 +251,13 @@ Inkrafttreten
 01.09.2020
 01.08.2023
 01.08.2023
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Erlass
@@ -232,6 +275,13 @@ Titel 2a.
 § 6c
 § 6d
 § 6a Abs. 1
+§ 13 Abs. 2
+§ 6c
+§ 6d
+Titel 2b.
+§ 6e
+§ 6f
+§ 6g
 § 13 Abs. 2
 
 Änderung
@@ -251,6 +301,13 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 
 AGS Fundstelle
 2009 S. 40
@@ -269,6 +326,13 @@ AGS Fundstelle
 2020/9-11
 2023/05-03
 2023/05-03
+2025/07-01
+2025/07-01
+2025/07-01
+2025/07-01
+2025/07-01
+2025/07-01
+2025/07-01
 
 122.515
 Änderungstabelle - Nach Paragraph
@@ -285,9 +349,16 @@ Titel 2a.
 § 6a Abs. 1
 § 6b
 § 6c
+§ 6c
 § 6d
+§ 6d
+Titel 2b.
+§ 6e
+§ 6f
+§ 6g
 § 8 Abs. 5
 § 9 Abs. 2
+§ 13 Abs. 2
 § 13 Abs. 2
 
 Beschluss
@@ -303,10 +374,17 @@ Beschluss
 17.05.2023
 03.06.2020
 03.06.2020
+12.03.2025
 03.06.2020
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
+12.03.2025
 11.05.2011
 11.05.2011
 17.05.2023
+12.03.2025
 
 Inkrafttreten
 01.03.2009
@@ -321,10 +399,17 @@ Inkrafttreten
 01.08.2023
 01.09.2020
 01.09.2020
+01.01.2026
 01.09.2020
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.08.2011
 01.08.2011
 01.08.2023
+01.01.2026
 
 Änderung
 Erstfassung
@@ -339,10 +424,17 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
 eingefügt
+geändert
 
 AGS Fundstelle
 2009 S. 40
@@ -357,9 +449,16 @@ AGS Fundstelle
 2023/05-03
 2020/9-11
 2020/9-11
+2025/07-01
 2020/9-11
+2025/07-01
+2025/07-01
+2025/07-01
+2025/07-01
+2025/07-01
 2011/3-28
 2011/3-28
 2023/05-03
+2025/07-01
 
 7
