@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "820.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/820.100/versions/4706/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/820.100/versions/6699/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2865"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Einführungsgesetz zum Bundesgesetz über die Familienzulagen
 
-(Familienzulagengesetz; EG FamZG)
+(Familienzulagengesetz, EG FamZG)
 
-Vom 4. Juni 2008 (Stand 1. Januar 2020)
+Vom 4. Juni 2008 (Stand 1. Januar 2026)
 
 Der Grosse Rat des Kantons Basel Stadt,
 
@@ -228,9 +228,13 @@ beschliesst:
 
 ###### § 27b \* Ausgleichsbeitrag
 
-<sup>1</sup> Die Familienausgleichskassen, die eine Mehrbelastung aus den Zulagenzahlungen an Arbeitnehmerinnen und Arbeitnehmer oder an Selbständigerwerbende aufweisen, erhalten einen jährlichen Ausgleichsbeitrag.
+<sup>1</sup> Die Familienausgleichskassen, die eine Mehrbelastung aus den Zulagenzahlungen an Arbeitnehmerinnen und Arbeitnehmer oder an Selbständigerwerbende aufweisen, erhalten einen jährlichen Ausgleichsbeitrag. Als Grundlage für die Berechnung dieses Beitrags dient der Lastenausgleichssatz. \*
 
-<sup>2</sup> Als Mehrbelastung gelten die gewichteten Aufwendungen für die kantonalen Mindestzulagen, soweit sie die gewichteten durchschnittlichen Aufwendungen aller Familienausgleichskassen um wenigstens 10 Prozent übersteigen. Die Gewichtung wird jeweils gestützt auf die nach Art. 16 FamZG beitragspflichtigen Einkommen vorgenommen.
+<sup>1<sup>bis</sup></sup> Zur Ermittlung des für das entsprechende Kalenderjahr massgebenden Lastenausgleichssatzes werden von allen Familienausgleichskassen einerseits die beitragspflichtige Einkommenssumme und andererseits das Total der gemäss gesetzlichem Umfang geleisteten Familienzulagen ermittelt. \*
+
+<sup>2</sup> Das Total der Familienzulagen im Verhältnis zur Einkommenssumme ergibt den in Prozenten ausgedrückten Lastenausgleichssatz. Der Risikosatz der einzelnen Kasse ergibt sich aufgrund der gleichen Berechnung auf Kassenebene. \*
+
+<sup>2<sup>bis</sup></sup> Die beitragspflichtige Einkommenssumme ist gleich der Lohnsumme der Arbeitnehmenden, inklusive derjenigen ohne beitragspflichtige Arbeitgebenden, und der beitragspflichtigen Summe der Einkommen aus selbständiger Erwerbstätigkeit, beides berechnet gemäss AHV-Gesetzgebung. \*
 
 <sup>3</sup> Der Ausgleichsbeitrag wird ausgerichtet, wenn das Vermögen der Familienausgleichskasse nicht über dem Betrag der jährlichen Zulagenzahlungen liegt. Der Ausgleichsbeitrag ist nicht höher als die Mehrbelastung.
 
@@ -354,6 +358,10 @@ KB 07.06.2008
 | 19.09.2018 | 01.01.2020 | § 27c | eingefügt | KB 22.09.2018 |
 | 19.09.2018 | 01.01.2020 | § 27d | eingefügt | KB 22.09.2018 |
 | 19.09.2018 | 01.01.2020 | § 31 Abs. 4 | eingefügt | KB 22.09.2018 |
+| 10.09.2025 | 01.01.2026 | § 27b Abs. 1 | geändert | KB 13.09.2025 |
+| 10.09.2025 | 01.01.2026 | § 27b Abs. 1<sup>bis</sup> | eingefügt | KB 13.09.2025 |
+| 10.09.2025 | 01.01.2026 | § 27b Abs. 2 | geändert | KB 13.09.2025 |
+| 10.09.2025 | 01.01.2026 | § 27b Abs. 2<sup>bis</sup> | eingefügt | KB 13.09.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -381,6 +389,10 @@ KB 07.06.2008
 | § 25 Abs. 4 | 14.11.2012 | 01.01.2013 | geändert | - |
 | § 27a | 19.09.2018 | 01.01.2020 | eingefügt | KB 22.09.2018 |
 | § 27b | 19.09.2018 | 01.01.2020 | eingefügt | KB 22.09.2018 |
+| § 27b Abs. 1 | 10.09.2025 | 01.01.2026 | geändert | KB 13.09.2025 |
+| § 27b Abs. 1<sup>bis</sup> | 10.09.2025 | 01.01.2026 | eingefügt | KB 13.09.2025 |
+| § 27b Abs. 2 | 10.09.2025 | 01.01.2026 | geändert | KB 13.09.2025 |
+| § 27b Abs. 2<sup>bis</sup> | 10.09.2025 | 01.01.2026 | eingefügt | KB 13.09.2025 |
 | § 27c | 19.09.2018 | 01.01.2020 | eingefügt | KB 22.09.2018 |
 | § 27d | 19.09.2018 | 01.01.2020 | eingefügt | KB 22.09.2018 |
 | § 28 Abs. 2 | 14.11.2012 | 01.01.2013 | geändert | - |
