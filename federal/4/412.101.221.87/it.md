@@ -4,8 +4,8 @@ sr: "412.101.221.87"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/816"
 title: "Ordinanza della SEFRI del 15 ottobre 2012 sulla formazione professionale di base Addetta selvicoltrice/Addetto selvicoltore con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/816/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2012-816-20240401-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/816/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2012-816-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Addetta selvicoltrice/Addetto selvicoltore <br>con certificato federale di formazione pratica (CFP)
 
-del 15 ottobre 2012 (Stato 1° aprile 2024)
+del 15 ottobre 2012 (Stato 1° gennaio 2026)
 
 | 19103 | Addetta selvicoltrice CFP/Addetto selvicoltore CFP Forstpraktikerin EBA/Forstpraktiker EBA Praticienne forestière AFP/Praticien forestier AFP |
 |---|---|
@@ -132,7 +132,7 @@ Il piano di formazione:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^11].
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -143,7 +143,7 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 - a. attestato federale di capacità di selvicoltore AFC con almeno due anni di esperienza professionale nel campo d’insegnamento;
 - b. selvicoltore con almeno due anni di esperienza professionale nel campo d’insegnamento.
 
-###### Art. 11 Numero massimo di persone in formazione[^11]
+###### Art. 11 Numero massimo di persone in formazione[^12]
 
 <sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
@@ -198,7 +198,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da 10 a 12 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di due ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è sia scritto sia orale. L’esame orale dura al massimo un’ora;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^12] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^13] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^14].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -227,7 +227,7 @@ Per nota dei luoghi di formazione si intende la media arrotondata a un decimale 
 - a. insegnamento professionale;
 - b. corsi interaziendali.
 
-<sup>4</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle quattro note delle pagelle semestrali relative all’insegnamento professionale.[^13]
+<sup>4</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle quattro note delle pagelle semestrali relative all’insegnamento professionale.[^15]
 
 <sup>5</sup> Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al mezzo punto delle note conseguite nei controlli delle competenze.
 
@@ -266,7 +266,7 @@ Se il certificato federale di formazione pratica è stato conseguito mediante pr
 - a. la nota complessiva;
 - b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 20 capoverso 1, la nota dei luoghi di formazione.
 
-# Sezione 10: Sviluppo della qualità e organizzazione[^14]
+# Sezione 10: Sviluppo della qualità e organizzazione[^16]
 
 ###### Art. 22 Commissione svizzera per lo sviluppo professionale e la qualità della formazione delle professioni forestali
 
@@ -300,7 +300,7 @@ Essa svolge in particolare i seguenti compiti:
 
 <sup>2</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 15–21) entrano in vigore il 1° gennaio 2015.
 
-<sup>3</sup> Le modifiche del 6 luglio 2015 entrano in vigore il 1° agosto 2015.[^15]
+<sup>3</sup> Le modifiche del 6 luglio 2015 entrano in vigore il 1° agosto 2015.[^17]
 
 [^1]: RS 412.10
 [^2]: RS 412.101
@@ -312,8 +312,10 @@ Essa svolge in particolare i seguenti compiti:
 [^8]: Versione del 6 lug. 2015, in vigore dal 1° ago. 2015.
 [^9]: Nuovo testo giusta il n. III 28 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^10]: RS 412.101.241
-[^11]: Versione del 6 lug. 2015, in vigore dal 1° ago. 2015.
-[^12]: RS 412.101.241
-[^13]: Versione del 6 lug. 2015, in vigore dal 1° ago. 2015.
-[^14]: Versione del 6 lug. 2015, in vigore dal 1° ago. 2015.
-[^15]: Introdotto il 6 lug. 2015.
+[^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^12]: Versione del 6 lug. 2015, in vigore dal 1° ago. 2015.
+[^13]: RS 412.101.241
+[^14]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^15]: Versione del 6 lug. 2015, in vigore dal 1° ago. 2015.
+[^16]: Versione del 6 lug. 2015, in vigore dal 1° ago. 2015.
+[^17]: Introdotto il 6 lug. 2015.
