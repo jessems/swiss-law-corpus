@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20250701/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20250701-de-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20260101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regierungs- und<br>Verwaltungsorganisationsverordnung
 
 (RVOV)
 
-vom 25. November 1998 (Stand am 1. Juli 2025)
+vom 25. November 1998 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -1199,7 +1199,7 @@ Anhang 2
 
 | Zuständiges <br>Departement | Ausserparlamentarische Kommission |
 |---|---|
-| EDI | Eidgenössische Kommission für Denkmalpflege Eidgenössische Kommission für Strahlenschutz Eidgenössische Kommission für Tierversuche Eidgenössische Kommission für genetische Untersuchungen beim Menschen Nationale Ethikkommission im Bereich der Humanmedizin Fachkommission für Radiopharmazeutika Medizinalberufekommission Psychologieberufekommission Prüfungskommission für das Veterinärwesen Eidgenössische Qualitätskommission |
+| EDI | Eidgenössische Kommission für das Kosten- und Qualitätsmonitoring in der obligatorischen Krankenpflegeversicherung Eidgenössische Kommission für Denkmalpflege Eidgenössische Kommission für Strahlenschutz Eidgenössische Kommission für Tierversuche Eidgenössische Kommission für genetische Untersuchungen beim Menschen Nationale Ethikkommission im Bereich der Humanmedizin Fachkommission für Radiopharmazeutika Medizinalberufekommission Psychologieberufekommission Prüfungskommission für das Veterinärwesen Eidgenössische Qualitätskommission |
 | EJPD | Eidgenössische Fachkommission zur Beurteilung der Behandelbarkeit lebenslänglich verwahrter Straftäter |
 | EFD | Eidgenössische Kommission für Bauprodukte Kommission für die eidgenössische Diplomprüfung für beeidigte Edelmetallprüferinnen und -prüfer |
 | WBF | Aufsichtskommission für den Ausgleichsfonds der Arbeitslosenversicherung Rat für Raumordnung Schweizerischer Wissenschaftsrat (SWR) |

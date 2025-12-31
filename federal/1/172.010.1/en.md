@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Government and Administration Organisation Ordinance of 25 November 1998 (GAOO)"
 short: "GAOO"
 lang: "en"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20250701/en/xml/fedlex-data-admin-ch-eli-cc-1999-170-20250701-en-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20260101/en/xml/fedlex-data-admin-ch-eli-cc-1999-170-20260101-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Government and<br>Administration Organisation Ordinance
 
 (GAOO)
 
-of 25 November 1998 (Status as of 1 July 2025)
+of 25 November 1998 (Status as of 1 January 2026)
 
 The Swiss Federal Council,
 
@@ -1197,7 +1197,7 @@ Annex 2
 
 | Responsible <br>Department | Extra-Parliamentary Commission |
 |---|---|
-| FDHA | Federal Commission for Monument Preservation Federal Commission for Radiological Protection Swiss Committee on Animal Experiments Federal Commission for Human Genetic Testing National Advisory Commission on Biomedical Ethics Expert Commission for Radiopharmaceuticals Commission for Medical Professions Commission for Psychology Professions Veterinary Examination Board Federal Quality Commission |
+| FDHA | Federal Commission for Cost and Quality Monitoring in Compulsory Health Insurance Federal Commission for Monument Preservation Federal Commission for Radiological Protection Swiss Committee on Animal Experiments Federal Commission for Human Genetic Testing National Advisory Commission on Biomedical Ethics Expert Commission for Radiopharmaceuticals Commission for Medical Professions Commission for Psychology Professions Veterinary Examination Board Federal Quality Commission |
 | FDJP | Federal Commission for the Assessment of the Treatability of <br>Offenders subject to Lifelong Incarceration |
 | FDF | Federal Commission for Construction Products Commission for Federal Examinations in Precious Metal Testing |
 | EAER | Supervisory Commission for the Unemployment Insurance Fund Territorial Development Policy Board Swiss Science Council (SSC) |
