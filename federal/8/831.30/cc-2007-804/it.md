@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Legge federale del 6 ottobre 2006 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC)"
 short: "LPC"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2007-804-20250101-it-xml-12.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2007-804-20260101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle prestazioni complementari all’assicurazione <br>per la
 
 (LPC)
 
-del 6 ottobre 2006 (Stato 1° gennaio 2025)
+del 6 ottobre 2006 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -268,11 +268,12 @@ Non sono computati:
 - e. le borse di studio e altri aiuti all’istruzione;
 - f.[^63] i contributi per l’assistenza versati dall’AVS o dall’AI;
 - g.[^64] i contributi dell’assicurazione obbligatoria delle cure medico-sanitarie alle cure dispensate in un istituto, se nella tassa giornaliera non sono presi in considerazione i costi delle cure ai sensi della LAMal[^65];
-- h.[^66] il supplemento di rendita secondo l’articolo 34<sup>bis</sup> LAVS.
+- h.[^66] il supplemento di rendita secondo l’articolo 34<sup>bis</sup> LAVS;
+- i.[^67] la 13<sup>a</sup> mensilità della rendita di vecchiaia secondo l’articolo 34<sup>ter</sup> LAVS.
 
 <sup>4</sup> Il Consiglio federale determina i casi in cui gli assegni per grandi invalidi delle assicurazioni sociali sono computati come redditi.
 
-###### Art. 11a[^67] Rinuncia a proventi e parti di sostanza
+###### Art. 11a[^68] Rinuncia a proventi e parti di sostanza
 
 <sup>1</sup> Se una persona rinuncia volontariamente a esercitare un’attività lucrativa ragionevolmente esigibile, il reddito ipotetico di tale attività è computato come reddito. Il computo è retto dall’articolo 11 capoverso 1 lettera a.
 
@@ -290,15 +291,15 @@ Non sono computati:
 
 <sup>3</sup> Il diritto si estingue alla fine del mese in cui una delle condizioni non è più adempiuta.
 
-<sup>4</sup> Il Consiglio federale disciplina il pagamento di prestazioni arretrate; può abbreviare la durata fissata dall’articolo 24 capoverso 1 LPGA[^68].
+<sup>4</sup> Il Consiglio federale disciplina il pagamento di prestazioni arretrate; può abbreviare la durata fissata dall’articolo 24 capoverso 1 LPGA[^69].
 
 ###### Art. 13 Finanziamento
 
 <sup>1</sup> Le prestazioni complementari annue sono finanziate per cinque ottavi dalla Confederazione e per tre ottavi dai Cantoni.
 
-<sup>2</sup> Per le persone che vivono in un istituto o in un ospedale, la Confederazione partecipa alle prestazioni complementari annue in ragione di cinque ottavi, per quanto la somma dell’importo destinato al fabbisogno generale vitale secondo l’articolo 10 capoverso 1 lettera a numero 1, dell’importo di 13 200 franchi destinato alla pigione e degli importi destinati alle spese riconosciute secondo l’articolo 10 capoverso 3 non sia coperta dai redditi computabili; non sono considerati i redditi direttamente legati al soggiorno in un istituto o in un ospedale. Il resto è assunto dai Cantoni.[^69]
+<sup>2</sup> Per le persone che vivono in un istituto o in un ospedale, la Confederazione partecipa alle prestazioni complementari annue in ragione di cinque ottavi, per quanto la somma dell’importo destinato al fabbisogno generale vitale secondo l’articolo 10 capoverso 1 lettera a numero 1, dell’importo di 13 200 franchi destinato alla pigione e degli importi destinati alle spese riconosciute secondo l’articolo 10 capoverso 3 non sia coperta dai redditi computabili; non sono considerati i redditi direttamente legati al soggiorno in un istituto o in un ospedale. Il resto è assunto dai Cantoni.[^70]
 
-<sup>3</sup> Il contributo della Confederazione è finanziato anzitutto con i proventi a destinazione vincolata dell’imposizione del tabacco e delle bevande distillate. L’importo residuo è coperto mediante le risorse generali.[^70]
+<sup>3</sup> Il contributo della Confederazione è finanziato anzitutto con i proventi a destinazione vincolata dell’imposizione del tabacco e delle bevande distillate. L’importo residuo è coperto mediante le risorse generali.[^71]
 
 <sup>4</sup> Il Consiglio federale può emanare disposizioni per semplificare la determinazione della quota federale; ne disciplina la procedura di versamento.
 
@@ -312,12 +313,12 @@ I Cantoni rimborsano ai beneficiari di una prestazione complementare annua le se
 
 - a. di dentista;
 - b. di aiuto, di cure e di assistenza a domicilio e in strutture diurne;
-- b<sup>bis</sup>.[^71] di soggiorno temporaneo in un istituto o in un ospedale, ma al massimo per tre mesi; se il soggiorno in un istituto o in un ospedale dura più di tre mesi, la prestazione complementare annua è calcolata retroattivamente, sulla base delle spese riconosciute di cui all’articolo 10 capoverso 2, a partire dall’inizio del soggiorno;
+- b<sup>bis</sup>.[^72] di soggiorno temporaneo in un istituto o in un ospedale, ma al massimo per tre mesi; se il soggiorno in un istituto o in un ospedale dura più di tre mesi, la prestazione complementare annua è calcolata retroattivamente, sulla base delle spese riconosciute di cui all’articolo 10 capoverso 2, a partire dall’inizio del soggiorno;
 - c. di cure balneari e rigeneratrici ordinate dal medico;
 - d. per diete;
 - e. di trasporto al più vicino luogo di cura;
 - f. di mezzi ausiliari; e
-- g. di partecipazione ai costi secondo l’articolo 64 LAMal[^72].
+- g. di partecipazione ai costi secondo l’articolo 64 LAMal[^73].
 
 <sup>2</sup> I Cantoni designano le spese che possono essere rimborsate secondo il capoverso 1. Possono limitare il rimborso alle spese necessarie nell’ambito di una fornitura di prestazioni economica e appropriata.
 
@@ -330,7 +331,7 @@ I Cantoni rimborsano ai beneficiari di una prestazione complementare annua le se
 | 3. orfani di padre e di madre | 10 000 franchi |
 | b. per le persone che vivono in un istituto o in un ospedale | 6 000 franchi |
 
-<sup>4</sup> Per le persone che vivono a casa e hanno diritto a un assegno per grandi invalidi dell’AI o dell’assicurazione contro gli infortuni, l’importo minimo secondo il capoverso 3 lettera a numero 1 è aumentato a 90 000 franchi in caso di grande invalidità di grado elevato, per quanto le spese per le cure e l’assistenza non siano coperte dall’assegno per grandi invalidi e dal contributo per l’assistenza dell’AVS o dell’AI.[^73] Il Consiglio federale disciplina l’aumento corrispondente per le persone con una grande invalidità di grado medio e quello dell’importo per coniugi.
+<sup>4</sup> Per le persone che vivono a casa e hanno diritto a un assegno per grandi invalidi dell’AI o dell’assicurazione contro gli infortuni, l’importo minimo secondo il capoverso 3 lettera a numero 1 è aumentato a 90 000 franchi in caso di grande invalidità di grado elevato, per quanto le spese per le cure e l’assistenza non siano coperte dall’assegno per grandi invalidi e dal contributo per l’assistenza dell’AVS o dell’AI.[^74] Il Consiglio federale disciplina l’aumento corrispondente per le persone con una grande invalidità di grado medio e quello dell’importo per coniugi.
 
 <sup>5</sup> L’importo è aumentato secondo il capoverso 4 anche in caso di riscossione di un assegno per grandi invalidi dell’AVS se l’assicurato percepiva in precedenza un assegno per grandi invalidi dell’AI.
 
@@ -349,7 +350,7 @@ Le spese di malattia e d’invalidità sono rimborsate se:
 
 I Cantoni finanziano le prestazioni di cui all’articolo 14.
 
-## Sezione 5:[^74] Restituzione delle prestazioni percepite legalmente
+## Sezione 5:[^75] Restituzione delle prestazioni percepite legalmente
 
 ###### Art. 16a Entità della restituzione
 
@@ -373,7 +374,7 @@ La Confederazione versa annualmente:
 - b. un sussidio massimo di 14,5 milioni di franchi all’Associazione svizzera Pro Infirmis;
 - c. un sussidio massimo di 2,7 milioni di franchi alla Fondazione svizzera Pro Juventute.
 
-<sup>2</sup> Nel fissare le nuove rendite conformemente all’articolo 33<sup>ter</sup> LAVS[^75], il Consiglio federale aumenta gli importi massimi dei sussidi di cui al capoverso 1.
+<sup>2</sup> Nel fissare le nuove rendite conformemente all’articolo 33<sup>ter</sup> LAVS[^76], il Consiglio federale aumenta gli importi massimi dei sussidi di cui al capoverso 1.
 
 <sup>3</sup> Il Consiglio federale stabilisce l’importo dei sussidi annui. Emana disposizioni sulla ripartizione dei sussidi fra gli organi centrali e quelli cantonali o regionali delle istituzioni di utilità pubblica.
 
@@ -405,9 +406,9 @@ Il Consiglio federale può:
 
 ###### Art. 19 Adeguamento delle prestazioni
 
-Nel ricalcolare le rendite conformemente all’articolo 33<sup>ter</sup> LAVS[^76], il Consiglio federale può adeguare in modo appropriato gli importi delle spese riconosciute (art. 10 cpv. 1), dei redditi computabili (art. 11 cpv. 1) e delle spese di malattia e d’invalidità (art. 14 cpv. 3 e 4).
+Nel ricalcolare le rendite conformemente all’articolo 33<sup>ter</sup> LAVS[^77], il Consiglio federale può adeguare in modo appropriato gli importi delle spese riconosciute (art. 10 cpv. 1), dei redditi computabili (art. 11 cpv. 1) e delle spese di malattia e d’invalidità (art. 14 cpv. 3 e 4).
 
-###### Art. 20[^77] Esecuzione forzata e compensazione
+###### Art. 20[^78] Esecuzione forzata e compensazione
 
 <sup>1</sup> Le prestazioni secondo la presente legge non sono soggette a esecuzione forzata.
 
@@ -416,24 +417,24 @@ Nel ricalcolare le rendite conformemente all’articolo 33<sup>ter</sup> LAVS[^7
 Gli importi da restituire possono essere compensati con le prestazioni seguenti:
 
 - a. le prestazioni complementari esigibili;
-- b. le prestazioni complementari esigibili versate in virtù di altre leggi relative alle assicurazioni sociali, sempreché queste leggi prevedano la possibilità della compensazione[^78];
+- b. le prestazioni complementari esigibili versate in virtù di altre leggi relative alle assicurazioni sociali, sempreché queste leggi prevedano la possibilità della compensazione[^79];
 - c. le prestazioni esigibili della previdenza professionale.
 
-<sup>3</sup> Prima di procedere alla compensazione il condono dell’obbligo di restituzione di cui all’articolo 25 capoverso 1 LPGA[^79] è esaminato d’ufficio.
+<sup>3</sup> Prima di procedere alla compensazione il condono dell’obbligo di restituzione di cui all’articolo 25 capoverso 1 LPGA[^80] è esaminato d’ufficio.
 
 <sup>4</sup> Se un servizio incaricato dell’esecuzione ha annunciato la compensazione di una prestazione esigibile a un’altra assicurazione sociale o a un altro istituto di previdenza, questi ultimi non possono più liberarsi versando la prestazione all’assicurato fino a concorrenza della compensazione.
 
 ###### Art. 21 Organizzazione e procedura
 
-<sup>1</sup> La determinazione e il versamento delle prestazioni complementari competono al Cantone di domicilio del beneficiario.[^80]
+<sup>1</sup> La determinazione e il versamento delle prestazioni complementari competono al Cantone di domicilio del beneficiario.[^81]
 
-<sup>1bis</sup> Il Cantone di domicilio resta competente se il beneficiario è ricoverato in un istituto, in un ospedale o in un’altra struttura di un altro Cantone oppure se, per decisione di un’autorità, una persona maggiorenne è collocata a fini assistenziali in una famiglia in un altro Cantone.[^81]
+<sup>1bis</sup> Il Cantone di domicilio resta competente se il beneficiario è ricoverato in un istituto, in un ospedale o in un’altra struttura di un altro Cantone oppure se, per decisione di un’autorità, una persona maggiorenne è collocata a fini assistenziali in una famiglia in un altro Cantone.[^82]
 
-<sup>1ter</sup> Il Cantone di domicilio è competente anche se il diritto alle prestazioni complementari è nato solo dopo il ricovero in un istituto, in un ospedale o in un’altra struttura o dopo il collocamento a fini assistenziali.[^82]
+<sup>1ter</sup> Il Cantone di domicilio è competente anche se il diritto alle prestazioni complementari è nato solo dopo il ricovero in un istituto, in un ospedale o in un’altra struttura o dopo il collocamento a fini assistenziali.[^83]
 
-<sup>1quater</sup> Se una persona trasferisce il proprio domicilio nel luogo di ubicazione dell’istituto o della struttura, è competente il Cantone in cui essa era domiciliata prima del ricovero nell’istituto o nella struttura.[^83]
+<sup>1quater</sup> Se una persona trasferisce il proprio domicilio nel luogo di ubicazione dell’istituto o della struttura, è competente il Cantone in cui essa era domiciliata prima del ricovero nell’istituto o nella struttura.[^84]
 
-<sup>1quinquies</sup> Se una persona proveniente dall’estero è direttamente ricoverata in un istituto, in un ospedale o in un’altra struttura in Svizzera, è competente il Cantone in cui essa stabilisce il proprio domicilio.[^84]
+<sup>1quinquies</sup> Se una persona proveniente dall’estero è direttamente ricoverata in un istituto, in un ospedale o in un’altra struttura in Svizzera, è competente il Cantone in cui essa stabilisce il proprio domicilio.[^85]
 
 <sup>2</sup> I Cantoni designano gli organi incaricati di ricevere le domande e di determinare e versare le prestazioni complementari. Essi possono affidare questi compiti alle casse cantonali di compensazione, ma non alle autorità d’assistenza sociale.
 
@@ -441,9 +442,9 @@ Gli importi da restituire possono essere compensati con le prestazioni seguenti:
 
 <sup>4</sup> Il versamento della prestazione complementare può essere effettuato insieme con la rendita dell’AVS o dell’AI.
 
-###### Art. 21a[^85] Versamento dell’importo per l’assicurazione obbligatoria delle cure medico-sanitarie
+###### Art. 21a[^86] Versamento dell’importo per l’assicurazione obbligatoria delle cure medico-sanitarie
 
-<sup>1</sup> In deroga all’articolo 20 LPGA[^86], l’importo per l’assicurazione obbligatoria delle cure medico-sanitarie di cui all’articolo 10 capoverso 3 lettera d è versato direttamente all’assicuratore-malattie.
+<sup>1</sup> In deroga all’articolo 20 LPGA[^87], l’importo per l’assicurazione obbligatoria delle cure medico-sanitarie di cui all’articolo 10 capoverso 3 lettera d è versato direttamente all’assicuratore-malattie.
 
 <sup>2</sup> Se la prestazione complementare annua è inferiore all’importo per l’assicurazione obbligatoria delle cure medico-sanitarie, l’importo della prestazione complementare annua è versato all’assicuratore-malattie.
 
@@ -455,29 +456,29 @@ Il Consiglio federale emana le necessarie prescrizioni sulla contabilità per gl
 
 ###### Art. 23 Revisione
 
-<sup>1</sup> Gli uffici che fissano e versano le prestazioni complementari devono essere sottoposti a revisione almeno una volta all’anno. La revisione deve estendersi al rispetto delle prescrizioni legali, alla contabilità, al conto annuale e alla gestione.[^87]
+<sup>1</sup> Gli uffici che fissano e versano le prestazioni complementari devono essere sottoposti a revisione almeno una volta all’anno. La revisione deve estendersi al rispetto delle prescrizioni legali, alla contabilità, al conto annuale e alla gestione.[^88]
 
-<sup>2</sup> La revisione di una cassa di compensazione che fissa e versa le prestazioni complementari compete all’ufficio di revisione competente in virtù dell’articolo 68 LAVS[^88].
+<sup>2</sup> La revisione di una cassa di compensazione che fissa e versa le prestazioni complementari compete all’ufficio di revisione competente in virtù dell’articolo 68 LAVS[^89].
 
 <sup>3</sup> Il Cantone designa l’ufficio di revisione incaricato di svolgere la revisione di altri organi d’esecuzione. Può delegare questo compito a un ufficio di revisione autorizzato ad eseguire la revisione delle casse di compensazione o a un ufficio di controllo cantonale idoneo.
 
-<sup>4</sup> L’articolo 72b lettera e LAVS si applica per analogia.[^89]
+<sup>4</sup> L’articolo 72b lettera e LAVS si applica per analogia.[^90]
 
 ###### Art. 24 Ripartizione delle spese amministrative
 
 <sup>1</sup> Le spese amministrative per la determinazione e il versamento delle prestazioni complementari annue sono ripartite tra la Confederazione e i Cantoni in proporzione alle loro quote di partecipazione alle spese per le prestazioni complementari secondo l’articolo 13 capoversi 1 e 2.
 
-<sup>2</sup> Il Consiglio federale disciplina i dettagli della determinazione e la procedura. Può fissare importi forfettari e prevedere che la partecipazione della Confederazione alle spese amministrative sia adeguatamente ridotta in caso di ripetuta violazione delle disposizioni della presente legge, delle relative ordinanze o delle direttive dell’Ufficio federale delle assicurazioni sociali (UFAS).[^90]
+<sup>2</sup> Il Consiglio federale disciplina i dettagli della determinazione e la procedura. Può fissare importi forfettari e prevedere che la partecipazione della Confederazione alle spese amministrative sia adeguatamente ridotta in caso di ripetuta violazione delle disposizioni della presente legge, delle relative ordinanze o delle direttive dell’Ufficio federale delle assicurazioni sociali (UFAS).[^91]
 
 ###### Art. 25 Responsabilità per danni
 
-In deroga all’articolo 78 LPGA[^91], la responsabilità degli organi secondo l’articolo 21 capoverso 2 è retta dal diritto cantonale.
+In deroga all’articolo 78 LPGA[^92], la responsabilità degli organi secondo l’articolo 21 capoverso 2 è retta dal diritto cantonale.
 
-###### Art. 26[^92] Disposizioni applicabili della LAVS
+###### Art. 26[^93] Disposizioni applicabili della LAVS
 
 <sup>1</sup>
 
-Si applicano per analogia le disposizioni della LAVS[^93] concernenti:
+Si applicano per analogia le disposizioni della LAVS[^94] concernenti:
 
 - a. i sistemi d’informazione (art. 49*a*, 49*b* e 72*a* cpv. 2 lett. b LAVS);
 - b. il trattamento di dati personali (art. 49*f* LAVS);
@@ -486,15 +487,15 @@ Si applicano per analogia le disposizioni della LAVS[^93] concernenti:
 
 <sup>2</sup> Gli organi di cui all’articolo 21 capoverso 2 hanno accesso, mediante procedura di richiamo, al registro centrale delle prestazioni in denaro correnti dell’Ufficio centrale di compensazione (art. 50*b* LAVS).
 
-###### Art. 26a[^94] Comunicazione di dati alle autorità di migrazione
+###### Art. 26a[^95] Comunicazione di dati alle autorità di migrazione
 
-Ai fini della verifica delle condizioni per il ricongiungimento familiare e dell’accertamento del diritto di soggiorno, gli organi competenti per la determinazione e il versamento delle prestazioni complementari comunicano spontaneamente alle autorità competenti in materia di migrazione, conformemente all’articolo 97 capoverso 3 lettera d<sup>ter</sup> della legge federale del 16 dicembre 2005[^95] sugli stranieri e la loro integrazione e in deroga all’articolo 33 LPGA[^96], il versamento a cittadini stranieri di una prestazione complementare annua secondo l’articolo 3 capoverso 1 lettera a. Se sono rimborsate solamente le spese di malattia e d’invalidità di cui all’articolo 3 capoverso 1 lettera b, comunicano alle autorità competenti in materia di migrazione i casi di rimborsi di una certa entità.
+Ai fini della verifica delle condizioni per il ricongiungimento familiare e dell’accertamento del diritto di soggiorno, gli organi competenti per la determinazione e il versamento delle prestazioni complementari comunicano spontaneamente alle autorità competenti in materia di migrazione, conformemente all’articolo 97 capoverso 3 lettera d<sup>ter</sup> della legge federale del 16 dicembre 2005[^96] sugli stranieri e la loro integrazione e in deroga all’articolo 33 LPGA[^97], il versamento a cittadini stranieri di una prestazione complementare annua secondo l’articolo 3 capoverso 1 lettera a. Se sono rimborsate solamente le spese di malattia e d’invalidità di cui all’articolo 3 capoverso 1 lettera b, comunicano alle autorità competenti in materia di migrazione i casi di rimborsi di una certa entità.
 
-###### Art. 26b[^97] Sistema d’informazione sulle PC
+###### Art. 26b[^98] Sistema d’informazione sulle PC
 
-L’Ufficio centrale di compensazione di cui all’articolo 71 LAVS[^98] gestisce un sistema d’informazione per il trattamento di dati concernenti le prestazioni complementari (sistema d’informazione sulle PC), in particolare per garantire la trasparenza riguardo alle prestazioni complementari versate e sostenere gli organi di cui all’articolo 21 capoverso 2 nell’esecuzione della presente legge.
+L’Ufficio centrale di compensazione di cui all’articolo 71 LAVS[^99] gestisce un sistema d’informazione per il trattamento di dati concernenti le prestazioni complementari (sistema d’informazione sulle PC), in particolare per garantire la trasparenza riguardo alle prestazioni complementari versate e sostenere gli organi di cui all’articolo 21 capoverso 2 nell’esecuzione della presente legge.
 
-###### Art. 26c[^99] Accesso mediante procedura di richiamo
+###### Art. 26c[^100] Accesso mediante procedura di richiamo
 
 <sup>1</sup>
 
@@ -506,34 +507,34 @@ Possono accedere mediante procedura di richiamo al sistema d’informazione sull
 
 <sup>2</sup> Per adempiere i compiti di cui all’articolo 18, la Fondazione svizzera Pro Senectute, l’Associazione svizzera Pro Infirmis e la Fondazione svizzera Pro Juventute possono accertare, accedendo alle informazioni mediante procedura di richiamo, se una persona percepisce una prestazione complementare annua o è compresa nel calcolo della stessa e quale organo la versa.
 
-###### Art. 27[^100]
+###### Art. 27[^101]
 
-###### Art. 28[^101] Vigilanza della Confederazione
+###### Art. 28[^102] Vigilanza della Confederazione
 
 <sup>1</sup> Il Consiglio federale vigila sull’esecuzione della presente legge.
 
-<sup>2</sup> Alla vigilanza si applicano per analogia gli articoli 72, 72*a* e 72*b* lettere a–c e i LAVS[^102].
+<sup>2</sup> Alla vigilanza si applicano per analogia gli articoli 72, 72*a* e 72*b* lettere a–c e i LAVS[^103].
 
 ###### Art. 29 Approvazione delle disposizioni d’esecuzione e dei principi
 
 <sup>1</sup> Le disposizioni d’esecuzione emanate dai Cantoni sono sottoposte per approvazione alla Confederazione.
 
-<sup>2</sup> I principi delle istituzioni di utilità pubblica sono sottoposti per approvazione all’UFAS[^103] e sono vincolanti per gli organi delle istituzioni.
+<sup>2</sup> I principi delle istituzioni di utilità pubblica sono sottoposti per approvazione all’UFAS[^104] e sono vincolanti per gli organi delle istituzioni.
 
 ###### Art. 30 Esclusione del regresso
 
-Gli articoli 72–75 LPGA[^104] non sono applicabili*.*
+Gli articoli 72–75 LPGA[^105] non sono applicabili*.*
 
 ###### Art. 31 Disposizioni penali
 
 <sup>1</sup>
 
-È punito con una pena pecuniaria fino a 180 aliquote giornaliere, sempre che non sia dato un crimine o un delitto per cui il Codice penale[^105] commina una pena più grave, chiunque:
+È punito con una pena pecuniaria fino a 180 aliquote giornaliere, sempre che non sia dato un crimine o un delitto per cui il Codice penale[^106] commina una pena più grave, chiunque:
 
 - a. mediante indicazioni inesatte o incomplete o in qualsiasi altro modo, ottiene indebitamente da un Cantone o da una istituzione di utilità pubblica, per sé o per altri, una prestazione in virtù della presente legge;
 - b. mediante indicazioni inesatte o incomplete o in qualsiasi altro modo, ottiene illecitamente un sussidio in virtù della presente legge;
 - c. viola l’obbligo del segreto oppure, nell’applicazione della presente legge, abusa della sua posizione ufficiale o professionale, a danno di terzi o a suo vantaggio;
-- d.[^106] non ottempera all’obbligo di comunicazione che gli incombe (art. 31 cpv. 1 LPGA[^107]).
+- d.[^107] non ottempera all’obbligo di comunicazione che gli incombe (art. 31 cpv. 1 LPGA[^108]).
 
 <sup>2</sup>
 
@@ -542,24 +543,24 @@ Gli articoli 72–75 LPGA[^104] non sono applicabili*.*
 - a. violando l’obbligo che gli incombe, fornisce scientemente informazioni inesatte o rifiuta di dare informazioni,
 - b. si oppone a un controllo ordinato dall’autorità competente o in qualsiasi modo lo impedisce.
 
-<sup>3</sup> L’articolo 90 LAVS[^108] è applicabile.
+<sup>3</sup> L’articolo 90 LAVS[^109] è applicabile.
 
 # Capitolo 5: Rapporto con il diritto europeo
 
-###### Art. 32[^109]
+###### Art. 32[^110]
 
 <sup>1</sup>
 
-Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^110] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
+Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^111] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
 
-- a. regolamento (CE) n. 883/2004[^111];
-- b. regolamento (CE) n. 987/2009[^112];
-- c. regolamento (CEE) n. 1408/71[^113];
-- d. regolamento (CEE) n. 574/72[^114].
+- a. regolamento (CE) n. 883/2004[^112];
+- b. regolamento (CE) n. 987/2009[^113];
+- c. regolamento (CEE) n. 1408/71[^114];
+- d. regolamento (CEE) n. 574/72[^115].
 
 <sup>2</sup>
 
-Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^115] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
+Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^116] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
 
 - a. regolamento (CE) n. 883/2004;
 - b. regolamento (CE) n. 987/2009;
@@ -578,19 +579,19 @@ Il Consiglio federale emana le disposizioni d’esecuzione.
 
 ###### Art. 34 Disposizione transitoria
 
-Finché i Cantoni non hanno designato le spese che possono essere rimborsate secondo l’articolo 14 capoverso 1, gli articoli 3–18 dell’ordinanza del 29 dicembre 1997[^116] sul rimborso delle spese di malattia e delle spese dovute all’invalidità in materia di prestazioni complementarinella versione in vigore il 31 dicembre dell’anno precedente l’entrata in vigore della legge federale del 6 ottobre 2006[^117] che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni si applicano per analogia, ma per una durata massima di tre anni a contare dall’entrata in vigore della presente legge.
+Finché i Cantoni non hanno designato le spese che possono essere rimborsate secondo l’articolo 14 capoverso 1, gli articoli 3–18 dell’ordinanza del 29 dicembre 1997[^117] sul rimborso delle spese di malattia e delle spese dovute all’invalidità in materia di prestazioni complementarinella versione in vigore il 31 dicembre dell’anno precedente l’entrata in vigore della legge federale del 6 ottobre 2006[^118] che emana e modifica atti legislativi per la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni si applicano per analogia, ma per una durata massima di tre anni a contare dall’entrata in vigore della presente legge.
 
 ###### Art. 35 Diritto previgente: abrogazione
 
-La legge federale del 19 marzo 1965[^118] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità è abrogata.
+La legge federale del 19 marzo 1965[^119] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità è abrogata.
 
-Data dell’entrata in vigore: 1° gennaio 2008[^119]
+Data dell’entrata in vigore: 1° gennaio 2008[^120]
 
-# Disposizione transitoria della modifica del 19 marzo 2010[^120]
+# Disposizione transitoria della modifica del 19 marzo 2010[^121]
 
-I Cantoni sono autorizzati ad applicare l’articolo 21*a* soltanto a partire dall’entrata in vigore della modifica del sistema di riduzione dei premi di cui all’articolo 65 capoverso 1 LAMal[^121].
+I Cantoni sono autorizzati ad applicare l’articolo 21*a* soltanto a partire dall’entrata in vigore della modifica del sistema di riduzione dei premi di cui all’articolo 65 capoverso 1 LAMal[^122].
 
-# Disposizioni transitorie della modifica del 22 marzo 2019 (Riforma delle PC)[^122]
+# Disposizioni transitorie della modifica del 22 marzo 2019 (Riforma delle PC)[^123]
 
 <sup>1</sup> Il diritto anteriore si applica per tre anni a partire dall’entrata in vigore della presente modifica ai beneficiari di prestazioni complementari per i quali la riforma delle PC comporta complessivamente una diminuzione della prestazione complementare annua o la perdita del diritto alla prestazione complementare annua.
 
@@ -598,7 +599,7 @@ I Cantoni sono autorizzati ad applicare l’articolo 21*a* soltanto a partire da
 
 <sup>3</sup> L’articolo 11*a* capoversi 3 e 4 si applica soltanto alla sostanza spesa dopo l’entrata in vigore della presente modifica.
 
-# Disposizione transitoria della modifica del 20 dicembre 2019[^123]
+# Disposizione transitoria della modifica del 20 dicembre 2019[^124]
 
 Ai beneficiari di prestazioni complementari che al momento dell’entrata in vigore della modifica del 22 marzo 2019 (Riforma delle PC) percepivano già una prestazione complementare annua si applica l’articolo 10 capoverso 1<sup>ter</sup> LPC, trascorso il termine di tre anni previsto dalle disposizioni transitorie della modifica del 22 marzo 2019.
 
@@ -668,60 +669,61 @@ Ai beneficiari di prestazioni complementari che al momento dell’entrata in vig
 [^64]: Introdotta dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^65]: RS 832.10
 [^66]: Introdotta dall’all. n. 3 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
-[^67]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^68]: RS 830.1
-[^69]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^70]: Nuovo testo giusta l’all. n. 3 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
-[^71]: Introdotta dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^72]: RS 832.10
-[^73]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-[^74]: Introdotta dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
-[^75]: RS 831.10
+[^67]: Introdotta dalla cifra II n. 2 della LF del 21 mar. 2025 (Attuazione della 13a mensilità della rendita di vecchiaia), in vigore dal 1° gen. 2026 (RU 2025 704; FF 2024 2747).
+[^68]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^69]: RS 830.1
+[^70]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^71]: Nuovo testo giusta l’all. n. 3 della LF del 17 dic. 2021 (AVS 21), in vigore dal 1° gen. 2024 (RU 2023 92; FF 2019 5179).
+[^72]: Introdotta dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^73]: RS 832.10
+[^74]: Nuovo testo giusta l’all. n. 5 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^75]: Introdotta dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
 [^76]: RS 831.10
-[^77]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^78]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^79]: RS 830.1
-[^80]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^81]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^77]: RS 831.10
+[^78]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^79]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^80]: RS 830.1
+[^81]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^82]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^83]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
 [^84]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^85]: Introdotto dalla cifra II della LF del 19 mar. 2010 (RU 2011 3523; FF 2009 5757 5771). Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^86]: RS 830.1
-[^87]: Nuovo testo del per. giusta l’all. n. 4 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
-[^88]: RS 831.10
-[^89]: Nuovo testo giusta l’all. n. 4 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
-[^90]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^91]: RS 830.1
-[^92]: Nuovo testo del giusta l’all. n. 4 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
-[^93]: RS 831.10
-[^94]: Introdotto dall’all. n. 1 della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° luglio 2018 (RU 2018 733; FF 2016 2621).
-[^95]: RS 142.20
-[^96]: RS 830.1
-[^97]: Originario art. 26a. Introdotto dall’all. n. 3 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione) (RU 2011 4745; FF 2011 497). Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^98]: RS 831.10
-[^99]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^100]: Abrogato dall’all. n. 3 della LF del 21 giu. 2019, con effetto dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
-[^101]: Nuovo testo del giusta l’all. n. 4 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
-[^102]: RS 831.10
-[^103]: Nuova espr. giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
-[^104]: RS 830.1
-[^105]: RS 311.0
-[^106]: Introdotta dalla cifra IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-[^107]: RS 830.1
-[^108]: RS 831.10
-[^109]: Nuovo testo giusta l’all. n. 3 del DF del 17 giu. 2016 (estensione alla Croazia dell’Accordo sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
-[^110]: RS 0.142.112.681
-[^111]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
-[^112]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
-[^113]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
-[^114]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
-[^115]: RS 0.632.31
-[^116]: [RU 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RU 2007 5823 cifra II n. 9]
-[^117]: RU 2007 5779
-[^118]: [RU 1965 535;1972 2314 cifra III; 1974 1589; 1978 391 cifra II n. 2; 1985 2017; 1986 699;1996 2466 all. n. 4; 1997 2952; 2000 2687; 2002 701 cifra I n. 6, 3371 all. n. 9, 3453; 2003 3837 all. n. 4; 2006 979 art. 2 n. 8; 2007 5259 cifra IV]
-[^119]: DCF del 7 nov. 2007.
-[^120]: RU 2011 3523; FF 2009 5757 5771
-[^121]: RS 832.10
-[^122]: RU 2020 585; FF 2016 6705
-[^123]: RU 2020 4525; FF 2019 3381
+[^85]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^86]: Introdotto dalla cifra II della LF del 19 mar. 2010 (RU 2011 3523; FF 2009 5757 5771). Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^87]: RS 830.1
+[^88]: Nuovo testo del per. giusta l’all. n. 4 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
+[^89]: RS 831.10
+[^90]: Nuovo testo giusta l’all. n. 4 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
+[^91]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^92]: RS 830.1
+[^93]: Nuovo testo del giusta l’all. n. 4 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
+[^94]: RS 831.10
+[^95]: Introdotto dall’all. n. 1 della LF del 16 dic. 2016 (Regolazione dell’immigrazione e miglioramenti nell’esecuzione degli accordi sulla libera circolazione), in vigore dal 1° luglio 2018 (RU 2018 733; FF 2016 2621).
+[^96]: RS 142.20
+[^97]: RS 830.1
+[^98]: Originario art. 26a. Introdotto dall’all. n. 3 della LF del 17 giu. 2011 (Miglioramento dell’esecuzione) (RU 2011 4745; FF 2011 497). Nuovo testo giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^99]: RS 831.10
+[^100]: Introdotto dalla cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^101]: Abrogato dall’all. n. 3 della LF del 21 giu. 2019, con effetto dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^102]: Nuovo testo del giusta l’all. n. 4 della LF del 17 giu. 2022 (Modernizzazione della vigilanza), in vigore dal 1° gen. 2024 (RU 2023 688; FF 2020 1).
+[^103]: RS 831.10
+[^104]: Nuova espr. giusta la cifra I della LF del 22 mar. 2019 (Riforma della PC), in vigore dal 1° gen. 2021 (RU 2020 585; FF 2016 6705).
+[^105]: RS 830.1
+[^106]: RS 311.0
+[^107]: Introdotta dalla cifra IV della LF del 6 ott. 2006, in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^108]: RS 830.1
+[^109]: RS 831.10
+[^110]: Nuovo testo giusta l’all. n. 3 del DF del 17 giu. 2016 (estensione alla Croazia dell’Accordo sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
+[^111]: RS 0.142.112.681
+[^112]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
+[^113]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
+[^114]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
+[^115]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
+[^116]: RS 0.632.31
+[^117]: [RU 1998 239, 2000 81, 2002 3728, 2003 4299, 2004 5399. RU 2007 5823 cifra II n. 9]
+[^118]: RU 2007 5779
+[^119]: [RU 1965 535;1972 2314 cifra III; 1974 1589; 1978 391 cifra II n. 2; 1985 2017; 1986 699;1996 2466 all. n. 4; 1997 2952; 2000 2687; 2002 701 cifra I n. 6, 3371 all. n. 9, 3453; 2003 3837 all. n. 4; 2006 979 art. 2 n. 8; 2007 5259 cifra IV]
+[^120]: DCF del 7 nov. 2007.
+[^121]: RU 2011 3523; FF 2009 5757 5771
+[^122]: RS 832.10
+[^123]: RU 2020 585; FF 2016 6705
+[^124]: RU 2020 4525; FF 2019 3381

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)"
 short: "ELG"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2007-804-20250101-de-xml-12.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2007-804-20260101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über Ergänzungsleistungen zur Alters-, <br>Hinterlassenen- un
 
 (ELG)
 
-vom 6. Oktober 2006 (Stand am 1. Januar 2025)
+vom 6. Oktober 2006 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -268,11 +268,12 @@ Nicht angerechnet werden:
 - e. Stipendien und andere Ausbildungsbeihilfen;
 - f.[^61] Assistenzbeiträge der AHV oder der IV;
 - g.[^62] Beiträge der obligatorischen Krankenpflegeversicherung an die Pflegeleistungen in einem Heim, wenn in der Tagestaxe keine Pflegekosten nach dem KVG[^63] berücksichtigt werden;
-- h.[^64] der Rentenzuschlag nach Artikel 34<sup>bis</sup> AHVG.
+- h.[^64] der Rentenzuschlag nach Artikel 34<sup>bis</sup> AHVG;
+- i.[^65] die 13. Altersrente nach Artikel 34<sup>ter</sup> AHVG.
 
 <sup>4</sup> Der Bundesrat bestimmt die Fälle, in denen die Hilflosenentschädigungen der Sozialversicherungen als Einnahmen angerechnet werden.
 
-###### Art. 11a[^65] Verzicht auf Einkünfte und Vermögenswerte
+###### Art. 11a[^66] Verzicht auf Einkünfte und Vermögenswerte
 
 <sup>1</sup> Verzichtet eine Person freiwillig auf die Ausübung einer zumutbaren Erwerbstätigkeit, so ist ein entsprechendes hypothetisches Erwerbseinkommen als anrechenbare Einnahme zu berücksichtigen. Die Anrechnung richtet sich nach Artikel 11 Absatz 1 Buchstabe a.
 
@@ -290,15 +291,15 @@ Nicht angerechnet werden:
 
 <sup>3</sup> Der Anspruch erlischt am Ende des Monats, in dem eine der Voraussetzungen dahingefallen ist.
 
-<sup>4</sup> Der Bundesrat regelt die Nachzahlung von Leistungen; er kann die in Artikel 24 Absatz 1 ATSG[^66] festgelegte Dauer kürzen.
+<sup>4</sup> Der Bundesrat regelt die Nachzahlung von Leistungen; er kann die in Artikel 24 Absatz 1 ATSG[^67] festgelegte Dauer kürzen.
 
 ###### Art. 13 Finanzierung
 
 <sup>1</sup> Die jährlichen Ergänzungsleistungen werden zu fünf Achteln vom Bund und zu drei Achteln von den Kantonen getragen.
 
-<sup>2</sup> Bei in Heimen oder Spitälern lebenden Personen übernimmt der Bund fünf Achtel der jährlichen Ergänzungsleistungen, soweit die Summe des Betrags für den allgemeinen Lebensbedarf nach Artikel 10 Absatz 1 Buchstabe a Ziffer 1, des Betrags von 13 200 Franken für den Mietzins und der Beträge für die anerkannten Ausgaben nach Artikel 10 Absatz 3 nicht durch die anrechenbaren Einnahmen gedeckt sind; die mit dem Heim- oder Spitalaufenthalt in direktem Zusammenhang stehenden Einnahmen werden dabei nicht berücksichtigt. Den Rest tragen die Kantone.[^67]
+<sup>2</sup> Bei in Heimen oder Spitälern lebenden Personen übernimmt der Bund fünf Achtel der jährlichen Ergänzungsleistungen, soweit die Summe des Betrags für den allgemeinen Lebensbedarf nach Artikel 10 Absatz 1 Buchstabe a Ziffer 1, des Betrags von 13 200 Franken für den Mietzins und der Beträge für die anerkannten Ausgaben nach Artikel 10 Absatz 3 nicht durch die anrechenbaren Einnahmen gedeckt sind; die mit dem Heim- oder Spitalaufenthalt in direktem Zusammenhang stehenden Einnahmen werden dabei nicht berücksichtigt. Den Rest tragen die Kantone.[^68]
 
-<sup>3</sup> Der Bundesbeitrag wird zuerst aus den zweckgebundenen Erträgen aus der Belastung des Tabaks und der gebrannten Wasser finanziert. Der fehlende Betrag wird mit allgemeinen Mitteln gedeckt.[^68]
+<sup>3</sup> Der Bundesbeitrag wird zuerst aus den zweckgebundenen Erträgen aus der Belastung des Tabaks und der gebrannten Wasser finanziert. Der fehlende Betrag wird mit allgemeinen Mitteln gedeckt.[^69]
 
 <sup>4</sup> Der Bundesrat kann Regelungen für eine einfachere Berechnung des Bundesanteils erlassen; er regelt das Verfahren für dessen Ausrichtung.
 
@@ -308,16 +309,16 @@ Nicht angerechnet werden:
 
 <sup>1</sup>
 
-Die Kantone vergüten den Bezügerinnen und Bezügern einer jährlichen Ergänzungsleistung die ausgewiesenen, im laufenden Jahr entstandenen Kosten für:[^69]
+Die Kantone vergüten den Bezügerinnen und Bezügern einer jährlichen Ergänzungsleistung die ausgewiesenen, im laufenden Jahr entstandenen Kosten für:[^70]
 
 - a. zahnärztliche Behandlung;
 - b. Hilfe, Pflege und Betreuung zu Hause sowie in Tagesstrukturen;
-- b<sup>bis</sup>.[^70] vorübergehende Aufenthalte in einem Heim oder Spital, längstens jedoch für 3 Monate; dauert der Heim- oder Spitalaufenthalt länger als 3 Monate, wird die jährliche Ergänzungsleistung rückwirkend ab dem Heim- oder Spitaleintritt nach Artikel 10 Absatz 2 berechnet;
+- b<sup>bis</sup>.[^71] vorübergehende Aufenthalte in einem Heim oder Spital, längstens jedoch für 3 Monate; dauert der Heim- oder Spitalaufenthalt länger als 3 Monate, wird die jährliche Ergänzungsleistung rückwirkend ab dem Heim- oder Spitaleintritt nach Artikel 10 Absatz 2 berechnet;
 - c. ärztlich angeordnete Bade- und Erholungskuren;
 - d. Diät;
 - e. Transporte zur nächstgelegenen Behandlungsstelle;
 - f. Hilfsmittel; und
-- g. die Kostenbeteiligung nach Artikel 64 KVG[^71].
+- g. die Kostenbeteiligung nach Artikel 64 KVG[^72].
 
 <sup>2</sup> Die Kantone bezeichnen die Kosten, die nach Absatz 1 vergütet werden können. Sie können die Vergütung auf im Rahmen einer wirtschaftlichen und zweckmässigen Leistungserbringung erforderliche Ausgaben beschränken.
 
@@ -331,7 +332,7 @@ Die Kantone vergüten den Bezügerinnen und Bezügern einer jährlichen Ergänzu
 | 3. Vollwaisen: | 10 000 Franken |
 | b. bei in Heimen oder Spitälern lebenden Personen: | 6 000 Franken |
 
-<sup>4</sup> Bei zu Hause lebenden Personen mit einem Anspruch auf eine Hilflosenentschädigung der IV oder der Unfallversicherung erhöht sich der Mindestbetrag nach Absatz 3 Buchstabe a Ziffer 1 bei schwerer Hilflosigkeit auf 90 000 Franken, soweit die Kosten für Pflege und Betreuung durch die Hilflosenentschädigung und den Assistenzbeitrag der AHV oder der IV nicht gedeckt sind.[^72] Der Bundesrat regelt die entsprechende Erhöhung bei mittelschwerer Hilflosigkeit und die Erhöhung des Betrages für Ehepaare.
+<sup>4</sup> Bei zu Hause lebenden Personen mit einem Anspruch auf eine Hilflosenentschädigung der IV oder der Unfallversicherung erhöht sich der Mindestbetrag nach Absatz 3 Buchstabe a Ziffer 1 bei schwerer Hilflosigkeit auf 90 000 Franken, soweit die Kosten für Pflege und Betreuung durch die Hilflosenentschädigung und den Assistenzbeitrag der AHV oder der IV nicht gedeckt sind.[^73] Der Bundesrat regelt die entsprechende Erhöhung bei mittelschwerer Hilflosigkeit und die Erhöhung des Betrages für Ehepaare.
 
 <sup>5</sup> Der Betrag wird auch bei Bezügerinnen und Bezügern einer Hilflosenentschädigung der AHV, die vorher eine Hilflosenentschädigung der IV bezogen haben, nach Absatz 4 erhöht.
 
@@ -350,7 +351,7 @@ Krankheits- und Behinderungskosten werden vergütet, wenn:
 
 Die Kantone finanzieren die Leistungen nach Artikel 14.
 
-## 5. Abschnitt:[^73] Rückerstattung rechtmässig bezogener Leistungen
+## 5. Abschnitt:[^74] Rückerstattung rechtmässig bezogener Leistungen
 
 ###### Art. 16a Höhe der Rückerstattung
 
@@ -374,7 +375,7 @@ Der Bund zahlt jährlich:
 - b. einen Beitrag von höchstens 14,5 Millionen Franken an die schweizerische Vereinigung Pro Infirmis;
 - c. einen Beitrag von höchstens 2,7 Millionen Franken an die schweizerische Stiftung Pro Juventute.
 
-<sup>2</sup> Der Bundesrat erhöht die Obergrenze der Beiträge nach Absatz 1 bei der Neufestsetzung der Renten nach Artikel 33<sup>ter</sup> AHVG[^74].
+<sup>2</sup> Der Bundesrat erhöht die Obergrenze der Beiträge nach Absatz 1 bei der Neufestsetzung der Renten nach Artikel 33<sup>ter</sup> AHVG[^75].
 
 <sup>3</sup> Er setzt die Höhe der jährlichen Beiträge fest. Er erlässt Bestimmungen über die Verteilung der Beiträge zwischen den zentralen und den kantonalen oder regionalen Organen der gemeinnützigen Institutionen.
 
@@ -406,9 +407,9 @@ Der Bundesrat kann:
 
 ###### Art. 19 Anpassung der Leistungen
 
-Bei der Neufestsetzung der Renten nach Artikel 33<sup>ter</sup> AHVG[^75] kann der Bundesrat die Höhe der anerkannten Ausgaben (Art. 10 Abs. 1), der anrechenbaren Einnahmen (Art. 11 Abs. 1) und der Krankheits- und Behinderungskosten (Art. 14 Abs. 3 und 4) in angemessener Weise anpassen.
+Bei der Neufestsetzung der Renten nach Artikel 33<sup>ter</sup> AHVG[^76] kann der Bundesrat die Höhe der anerkannten Ausgaben (Art. 10 Abs. 1), der anrechenbaren Einnahmen (Art. 11 Abs. 1) und der Krankheits- und Behinderungskosten (Art. 14 Abs. 3 und 4) in angemessener Weise anpassen.
 
-###### Art. 20[^76] Zwangsvollstreckung und Verrechnung
+###### Art. 20[^77] Zwangsvollstreckung und Verrechnung
 
 <sup>1</sup> Die Leistungen nach diesem Gesetz sind der Zwangsvollstreckung entzogen.
 
@@ -420,21 +421,21 @@ Rückforderungen können mit den folgenden Leistungen verrechnet werden:
 - b. fälligen Leistungen aufgrund anderer Sozialversicherungsgesetze, soweit diese Gesetze eine Verrechnung vorsehen;
 - c. fälligen Leistungen der beruflichen Vorsorge.
 
-<sup>3</sup> Vor der Verrechnung ist von Amtes wegen zu prüfen, ob der Erlass der Rückforderung nach Artikel 25 Absatz 1 ATSG[^77] zu gewähren ist.
+<sup>3</sup> Vor der Verrechnung ist von Amtes wegen zu prüfen, ob der Erlass der Rückforderung nach Artikel 25 Absatz 1 ATSG[^78] zu gewähren ist.
 
 <sup>4</sup> Hat eine mit der Durchführung betraute Stelle einem anderen Sozialversicherer oder einer Vorsorgeeinrichtung die Verrechnung einer fälligen Leistung angezeigt, so kann dieser Träger seine Leistung im Umfang der Verrechnung nicht mehr befreiend an die versicherte Person bezahlen.
 
 ###### Art. 21 Organisation und Verfahren
 
-<sup>1</sup> Zuständig für die Festsetzung und die Auszahlung der Ergänzungsleistung ist der Kanton, in dem die Bezügerin oder der Bezüger Wohnsitz hat.[^78]
+<sup>1</sup> Zuständig für die Festsetzung und die Auszahlung der Ergänzungsleistung ist der Kanton, in dem die Bezügerin oder der Bezüger Wohnsitz hat.[^79]
 
-<sup>1bis</sup> Dieser Kanton bleibt zuständig, wenn die Bezügerin oder der Bezüger in einem anderen Kanton in ein Heim, ein Spital oder eine andere Einrichtung eintritt oder eine volljährige Person behördlich in einem anderen Kanton in Familienpflege untergebracht wird.[^79]
+<sup>1bis</sup> Dieser Kanton bleibt zuständig, wenn die Bezügerin oder der Bezüger in einem anderen Kanton in ein Heim, ein Spital oder eine andere Einrichtung eintritt oder eine volljährige Person behördlich in einem anderen Kanton in Familienpflege untergebracht wird.[^80]
 
-<sup>1ter</sup> Er ist auch zuständig, wenn der Anspruch auf Ergänzungsleistungen erst nach dem Eintritt in ein Heim, ein Spital oder eine andere Einrichtung oder nach der Unterbringung in Familienpflege entstanden ist.[^80]
+<sup>1ter</sup> Er ist auch zuständig, wenn der Anspruch auf Ergänzungsleistungen erst nach dem Eintritt in ein Heim, ein Spital oder eine andere Einrichtung oder nach der Unterbringung in Familienpflege entstanden ist.[^81]
 
-<sup>1quater</sup> Begründet eine Person am Standort des Heimes oder der Einrichtung neuen Wohnsitz, so ist der Kanton zuständig, in dem die Person vor Eintritt in das Heim oder die Einrichtung Wohnsitz hatte.[^81]
+<sup>1quater</sup> Begründet eine Person am Standort des Heimes oder der Einrichtung neuen Wohnsitz, so ist der Kanton zuständig, in dem die Person vor Eintritt in das Heim oder die Einrichtung Wohnsitz hatte.[^82]
 
-<sup>1quinquies</sup> Tritt eine Person direkt aus dem Ausland in ein Heim, ein Spital oder eine andere Einrichtung in der Schweiz ein, so ist der Kanton zuständig, in dem die Person Wohnsitz begründet.[^82]
+<sup>1quinquies</sup> Tritt eine Person direkt aus dem Ausland in ein Heim, ein Spital oder eine andere Einrichtung in der Schweiz ein, so ist der Kanton zuständig, in dem die Person Wohnsitz begründet.[^83]
 
 <sup>2</sup> Die Kantone bezeichnen die Organe, die für die Entgegennahme der Gesuche und für die Festsetzung und die Auszahlung der Ergänzungsleistungen zuständig sind. Sie können die kantonalen Ausgleichskassen, nicht aber die Sozialhilfebehörden mit diesen Aufgaben betrauen.
 
@@ -442,9 +443,9 @@ Rückforderungen können mit den folgenden Leistungen verrechnet werden:
 
 <sup>4</sup> Die Auszahlung der Ergänzungsleistung kann gemeinsam mit der Rente der AHV oder der IV erfolgen.
 
-###### Art. 21a[^83] Auszahlung des Betrags für die Krankenpflegeversicherung
+###### Art. 21a[^84] Auszahlung des Betrags für die Krankenpflegeversicherung
 
-<sup>1</sup> Der Betrag für die obligatorische Krankenpflegeversicherung nach Artikel 10 Absatz 3 Buchstabe d ist in Abweichung von Artikel 20 ATSG[^84] direkt dem Krankenversicherer auszuzahlen.
+<sup>1</sup> Der Betrag für die obligatorische Krankenpflegeversicherung nach Artikel 10 Absatz 3 Buchstabe d ist in Abweichung von Artikel 20 ATSG[^85] direkt dem Krankenversicherer auszuzahlen.
 
 <sup>2</sup> Ist die jährliche Ergänzungsleistung kleiner als der Betrag für die obligatorische Krankenpflegeversicherung, so ist der Betrag der jährlichen Ergänzungsleistung dem Krankenversicherer auszuzahlen.
 
@@ -456,29 +457,29 @@ Der Bundesrat erlässt die erforderlichen Buchführungsvorschriften für die Org
 
 ###### Art. 23 Revision
 
-<sup>1</sup> Bei den Stellen, die Ergänzungsleistungen festsetzen und auszahlen, ist jährlich mindestens einmal eine Revision durchzuführen. Die Revision hat sich auf die Einhaltung der gesetzlichen Vorschriften, die Buchführung, die Jahresrechnung und die Geschäftsführung zu erstrecken.[^85]
+<sup>1</sup> Bei den Stellen, die Ergänzungsleistungen festsetzen und auszahlen, ist jährlich mindestens einmal eine Revision durchzuführen. Die Revision hat sich auf die Einhaltung der gesetzlichen Vorschriften, die Buchführung, die Jahresrechnung und die Geschäftsführung zu erstrecken.[^86]
 
-<sup>2</sup> Für die Revision einer Ausgleichskasse, die Ergänzungsleistungen festsetzt und auszahlt, ist die Revisionsstelle zuständig, welche die Ausgleichskasse nach Artikel 68 AHVG[^86] revidiert.
+<sup>2</sup> Für die Revision einer Ausgleichskasse, die Ergänzungsleistungen festsetzt und auszahlt, ist die Revisionsstelle zuständig, welche die Ausgleichskasse nach Artikel 68 AHVG[^87] revidiert.
 
 <sup>3</sup> Für die Revision anderer Durchführungsstellen bezeichnet der Kanton die Revisionsstelle. Er kann die Aufgabe einer für die Revision von Ausgleichskassen zugelassenen Revisionsstelle oder einer geeigneten kantonalen Kontrollstelle übertragen.
 
-<sup>4</sup> Artikel 72*b* Buchstabe e AHVG findet sinngemäss Anwendung.[^87]
+<sup>4</sup> Artikel 72*b* Buchstabe e AHVG findet sinngemäss Anwendung.[^88]
 
 ###### Art. 24 Aufteilung der Verwaltungskosten
 
 <sup>1</sup> Die Verwaltungskosten für die Festsetzung und die Auszahlung der jährlichen Ergänzungsleistungen werden zwischen Bund und Kantonen im Verhältnis ihrer Anteile an den Kosten für Ergänzungsleistungen nach Artikel 13 Absätze 1 und 2 aufgeteilt.
 
-<sup>2</sup> Der Bundesrat regelt die Einzelheiten der Festsetzung und das Verfahren. Er kann Fallpauschalen festlegen und vorsehen, dass die Beteiligung des Bundes an den Verwaltungskosten angemessen gekürzt wird, wenn die Vorschriften dieses Gesetzes, der darauf gestützten Verordnungen oder der Weisungen des Bundesamt für Sozialversicherungen (BSV) wiederholt nicht beachtet werden.[^88]
+<sup>2</sup> Der Bundesrat regelt die Einzelheiten der Festsetzung und das Verfahren. Er kann Fallpauschalen festlegen und vorsehen, dass die Beteiligung des Bundes an den Verwaltungskosten angemessen gekürzt wird, wenn die Vorschriften dieses Gesetzes, der darauf gestützten Verordnungen oder der Weisungen des Bundesamt für Sozialversicherungen (BSV) wiederholt nicht beachtet werden.[^89]
 
 ###### Art. 25 Haftung für Schäden
 
-Die Haftung der Organe nach Artikel 21 Absatz 2 richtet sich, in Abweichung von Artikel 78 ATSG[^89], nach kantonalem Recht.
+Die Haftung der Organe nach Artikel 21 Absatz 2 richtet sich, in Abweichung von Artikel 78 ATSG[^90], nach kantonalem Recht.
 
-###### Art. 26[^90] Anwendbare Bestimmungen des AHVG
+###### Art. 26[^91] Anwendbare Bestimmungen des AHVG
 
 <sup>1</sup>
 
-Es gelten sinngemäss die folgenden Bestimmungen des AHVG[^91] über:
+Es gelten sinngemäss die folgenden Bestimmungen des AHVG[^92] über:
 
 - a. die Informationssysteme (Art. 49*a*, 49*b*und 72*a* Abs. 2 Bst. b AHVG);
 - b. das Bearbeiten von Personendaten (Art. 49*f* AHVG);
@@ -487,15 +488,15 @@ Es gelten sinngemäss die folgenden Bestimmungen des AHVG[^91] über:
 
 <sup>2</sup> Die Organe nach Artikel 21 Absatz 2 haben durch Abrufverfahren Zugriff auf das zentrale Register der laufenden Geldleistungen der Zentralen Ausgleichsstelle (Art. 50*b* AHVG).
 
-###### Art. 26a[^92] Datenbekanntgabe an die Migrationsbehörden
+###### Art. 26a[^93] Datenbekanntgabe an die Migrationsbehörden
 
-Zur Prüfung der Voraussetzungen für den Familiennachzug sowie des Anspruchs auf Aufenthalt melden die für die Festsetzung und die Auszahlung der Ergänzungsleistungen zuständigen Organe nach Artikel 97 Absatz 3 Buchstabe d<sup>ter</sup> des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^93] und in Abweichung von Artikel 33 ATSG[^94] den Migrationsbehörden unaufgefordert den Bezug einer jährlichen Ergänzungsleistung nach Artikel 3 Absatz 1 Buchstabe a durch Ausländerinnen und Ausländer. Werden nur Krankheits- und Behinderungskosten nach Artikel 3 Absatz 1 Buchstabe b vergütet, so sind den Migrationsbehörden Fälle grösserer Vergütungen zu melden.
+Zur Prüfung der Voraussetzungen für den Familiennachzug sowie des Anspruchs auf Aufenthalt melden die für die Festsetzung und die Auszahlung der Ergänzungsleistungen zuständigen Organe nach Artikel 97 Absatz 3 Buchstabe d<sup>ter</sup> des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^94] und in Abweichung von Artikel 33 ATSG[^95] den Migrationsbehörden unaufgefordert den Bezug einer jährlichen Ergänzungsleistung nach Artikel 3 Absatz 1 Buchstabe a durch Ausländerinnen und Ausländer. Werden nur Krankheits- und Behinderungskosten nach Artikel 3 Absatz 1 Buchstabe b vergütet, so sind den Migrationsbehörden Fälle grösserer Vergütungen zu melden.
 
-###### Art. 26b[^95] EL-Informationssystem
+###### Art. 26b[^96] EL-Informationssystem
 
-Die Zentrale Ausgleichsstelle nach Artikel 71 AHVG[^96] führt ein Informationssystem zur Bearbeitung von Daten im Bereich Ergänzungsleistungen (EL-Informationssystem), insbesondere um Transparenz über bezogene Ergänzungsleistungen herzustellen und die Stellen nach Artikel 21 Absatz 2 beim Vollzug dieses Gesetzes zu unterstützen.
+Die Zentrale Ausgleichsstelle nach Artikel 71 AHVG[^97] führt ein Informationssystem zur Bearbeitung von Daten im Bereich Ergänzungsleistungen (EL-Informationssystem), insbesondere um Transparenz über bezogene Ergänzungsleistungen herzustellen und die Stellen nach Artikel 21 Absatz 2 beim Vollzug dieses Gesetzes zu unterstützen.
 
-###### Art. 26c[^97] Zugriff mittels Abrufverfahren
+###### Art. 26c[^98] Zugriff mittels Abrufverfahren
 
 <sup>1</sup>
 
@@ -507,34 +508,34 @@ Mittels Abrufverfahren haben Zugriff auf das EL-Informationssystem:
 
 <sup>2</sup> Zur Erfüllung der Aufgaben nach Artikel 18 haben die schweizerische Stiftung Pro Senectute, die schweizerische Vereinigung Pro Infirmis und die schweizerische Stiftung Pro Juventute mittels Abrufverfahren Zugriff auf die Informationen, ob eine Person eine jährliche Ergänzungsleistung bezieht oder in die Berechnung einer solchen eingeschlossen ist und welche Stelle die Ergänzungsleistung ausrichtet.
 
-###### Art. 27[^98]
+###### Art. 27[^99]
 
-###### Art. 28[^99] Aufsicht des Bundes
+###### Art. 28[^100] Aufsicht des Bundes
 
 <sup>1</sup> Der Bundesrat übt die Aufsicht über die Durchführung dieses Gesetzes aus.
 
-<sup>2</sup> Für die Aufsicht finden die Artikel 72, 72*a* und 72*b* Buchstaben a–c und i AHVG[^100] sinngemäss Anwendung.
+<sup>2</sup> Für die Aufsicht finden die Artikel 72, 72*a* und 72*b* Buchstaben a–c und i AHVG[^101] sinngemäss Anwendung.
 
 ###### Art. 29 Genehmigung von Vollzugsbestimmungen und Grundsätzen
 
 <sup>1</sup> Die von den Kantonen erlassenen Vollzugsbestimmungen sind dem Bund zur Genehmigung zu unterbreiten.
 
-<sup>2</sup> Die Grundsätze der gemeinnützigen Institutionen sind dem BSV[^101] zur Genehmigung zu unterbreiten und sind für die Organe der Institutionen verbindlich.
+<sup>2</sup> Die Grundsätze der gemeinnützigen Institutionen sind dem BSV[^102] zur Genehmigung zu unterbreiten und sind für die Organe der Institutionen verbindlich.
 
 ###### Art. 30 Ausschluss des Rückgriffs
 
-Die Artikel 72–75 ATSG[^102] sind nicht anwendbar.
+Die Artikel 72–75 ATSG[^103] sind nicht anwendbar.
 
 ###### Art. 31 Strafbestimmungen
 
 <sup>1</sup>
 
-Sofern nicht ein mit höherer Strafe bedrohtes Verbrechen oder Vergehen gemäss Strafgesetzbuch[^103] vorliegt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft, wer:
+Sofern nicht ein mit höherer Strafe bedrohtes Verbrechen oder Vergehen gemäss Strafgesetzbuch[^104] vorliegt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft, wer:
 
 - a. durch unwahre oder unvollständige Angaben oder in anderer Weise von einem Kanton oder einer gemeinnützigen Institution für sich oder eine andere Person eine Leistung auf Grund dieses Gesetzes erwirkt, die ihm oder der anderen Person nicht zukommt;
 - b. durch unwahre oder unvollständige Angaben oder in anderer Weise unrechtmässig einen Beitrag auf Grund dieses Gesetzes erwirkt;
 - c. die Schweigepflicht verletzt oder bei der Durchführung dieses Gesetzes seine amtliche oder berufliche Stellung zum Nachteil Dritter oder zum eigenen Vorteil missbraucht;
-- d.[^104] die ihm obliegende Meldepflicht (Art. 31 Abs. 1 ATSG[^105]) verletzt.
+- d.[^105] die ihm obliegende Meldepflicht (Art. 31 Abs. 1 ATSG[^106]) verletzt.
 
 <sup>2</sup>
 
@@ -543,24 +544,24 @@ Falls nicht ein Tatbestand gemäss Absatz 1 vorliegt, wird mit Busse bis zu 5000
 - a. in Verletzung der Auskunftspflicht wissentlich unwahre Auskunft erteilt oder die Auskunft verweigert;
 - b. sich einer von der zuständigen Stelle angeordneten Kontrolle widersetzt oder diese auf andere Weise verunmöglicht.
 
-<sup>3</sup> Artikel 90 AHVG[^106] findet Anwendung.
+<sup>3</sup> Artikel 90 AHVG[^107] findet Anwendung.
 
 # 5. Kapitel: Verhältnis zum europäischen Recht
 
-###### Art. 32[^107]
+###### Art. 32[^108]
 
 <sup>1</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^108] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^109] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
 
-- a. Verordnung (EG) Nr. 883/2004[^109];
-- b. Verordnung (EG) Nr. 987/2009[^110];
-- c. Verordnung (EWG) Nr. 1408/71[^111];
-- d. Verordnung (EWG) Nr. 574/72[^112].
+- a. Verordnung (EG) Nr. 883/2004[^110];
+- b. Verordnung (EG) Nr. 987/2009[^111];
+- c. Verordnung (EWG) Nr. 1408/71[^112];
+- d. Verordnung (EWG) Nr. 574/72[^113].
 
 <sup>2</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^113] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^114] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
 
 - a. Verordnung (EG) Nr. 883/2004;
 - b. Verordnung (EG) Nr. 987/2009;
@@ -579,19 +580,19 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 ###### Art. 34 Übergangsbestimmungen
 
-Solange die Kantone die Kosten, welche nach Artikel 14 Absatz 1 vergütet werden können, nicht bezeichnet haben, gelten die Artikel 3–18 der Verordnung vom 29. Dezember 1997[^114] über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen in der am 31. Dezember des Jahres vor dem Inkrafttreten des Bundesgesetzes vom 6. Oktober 2006[^115] über die Schaffung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen gültigen Fassung sinngemäss weiterhin, längstens jedoch für die Dauer von drei Jahren seit dem Inkrafttreten dieses Gesetzes.
+Solange die Kantone die Kosten, welche nach Artikel 14 Absatz 1 vergütet werden können, nicht bezeichnet haben, gelten die Artikel 3–18 der Verordnung vom 29. Dezember 1997[^115] über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen in der am 31. Dezember des Jahres vor dem Inkrafttreten des Bundesgesetzes vom 6. Oktober 2006[^116] über die Schaffung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen gültigen Fassung sinngemäss weiterhin, längstens jedoch für die Dauer von drei Jahren seit dem Inkrafttreten dieses Gesetzes.
 
 ###### Art. 35 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 19. März 1965[^116] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung wird aufgehoben.
+Das Bundesgesetz vom 19. März 1965[^117] über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung wird aufgehoben.
 
-Datum des Inkrafttreten: 1. Januar 2008[^117]
+Datum des Inkrafttreten: 1. Januar 2008[^118]
 
-# Übergangsbestimmung zur Änderung vom 19. März 2010<sup>[^118]</sup>
+# Übergangsbestimmung zur Änderung vom 19. März 2010<sup>[^119]</sup>
 
-Die Kantone sind befugt, Artikel 21*a*erst mit der Änderung des Systems der Prämienverbilligung nach Artikel 65 Absatz 1 KVG[^119] anzuwenden.
+Die Kantone sind befugt, Artikel 21*a*erst mit der Änderung des Systems der Prämienverbilligung nach Artikel 65 Absatz 1 KVG[^120] anzuwenden.
 
-# Übergangsbestimmungen zur Änderung vom 22. März 2019 <br>(EL-Reform)[^120]
+# Übergangsbestimmungen zur Änderung vom 22. März 2019 <br>(EL-Reform)[^121]
 
 <sup>1</sup> Für Bezügerinnen und Bezüger von Ergänzungsleistungen, für die die EL-Reform insgesamt einen tieferen Betrag der jährlichen Ergänzungsleistungen oder einen Verlust des Anspruchs auf eine jährliche Ergänzungsleistung zur Folge hat, gilt während dreier Jahren ab Inkrafttreten dieser Änderung das bisherige Recht.
 
@@ -599,7 +600,7 @@ Die Kantone sind befugt, Artikel 21*a*erst mit der Änderung des Systems der Pr�
 
 <sup>3</sup> Artikel 11*a* Absätze 3 und 4 gilt nur für Vermögen, das nach Inkrafttreten dieser Änderung verbraucht worden ist.
 
-# Übergangsbestimmung zur Änderung vom 20. Dezember 2019[^121]
+# Übergangsbestimmung zur Änderung vom 20. Dezember 2019[^122]
 
 Für Bezügerinnen und Bezüger von Ergänzungsleistungen, die im Zeitpunkt des Inkrafttretens der Änderung vom 22. März 2019 (EL-Reform) bereits eine jährliche Ergänzungsleistung bezogen haben, gilt Artikel 10 Absatz 1<sup>ter</sup> nach Ablauf der Dreijahresfrist, die in den Übergangsbestimmungen der Änderung vom 22. März 2019 vorgesehen ist.
 
@@ -667,60 +668,61 @@ Für Bezügerinnen und Bezüger von Ergänzungsleistungen, die im Zeitpunkt des 
 [^62]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
 [^63]: SR 832.10
 [^64]: Eingefügt durch Anhang Ziff. 3 des BG vom 17. Dez. 2021 (AHV 21), in Kraft seit 1. Jan. 2024 (AS 2023 92; BBl 2019 6305).
-[^65]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^66]: SR 830.1
-[^67]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
-[^68]: Fassung gemäss Anhang Ziff. 3 des BG vom 17. Dez. 2021 (AHV 21), in Kraft seit 1. Jan. 2024 (AS 2023 92; BBl 2019 6305).
-[^69]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
-[^70]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
-[^71]: SR 832.10
-[^72]: Fassung gemäss Anhang Ziff. 5 des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
-[^73]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465). Siehe auch die UeB dieser Änd. am Schluss des Textes.
-[^74]: SR 831.10
+[^65]: Eingefügt durch Ziff. II 2 des BG vom 21. März 2025 (Umsetzung der 13. Altersrente), in Kraft seit 1. Jan. 2026 (AS 2025 704; BBl 2024 2747).
+[^66]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+[^67]: SR 830.1
+[^68]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
+[^69]: Fassung gemäss Anhang Ziff. 3 des BG vom 17. Dez. 2021 (AHV 21), in Kraft seit 1. Jan. 2024 (AS 2023 92; BBl 2019 6305).
+[^70]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
+[^71]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
+[^72]: SR 832.10
+[^73]: Fassung gemäss Anhang Ziff. 5 des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmenpaket), in Kraft seit 1. Jan. 2012 (AS 2011 5659; BBl 2010 1817).
+[^74]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465). Siehe auch die UeB dieser Änd. am Schluss des Textes.
 [^75]: SR 831.10
-[^76]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
-[^77]: SR 830.1
-[^78]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
-[^79]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
+[^76]: SR 831.10
+[^77]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
+[^78]: SR 830.1
+[^79]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
 [^80]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
 [^81]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
 [^82]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
-[^83]: Eingefügt durch Ziff. II des BG vom 19. März 2010 (AS 2011 3523; BBl 2009 6617 6631). Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
-[^84]: SR 830.1
-[^85]: Fassung des zweiten Satzes gemäss Anhang Ziff. 4 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
-[^86]: SR 831.10
-[^87]: Fassung gemäss Anhang Ziff. 4 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
-[^88]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
-[^89]: SR 830.1
-[^90]: Fassung gemäss Anhang Ziff. 4 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
-[^91]: SR 831.10
-[^92]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2016 (Steuerung der Zuwanderung und Vollzugsverbesserungen bei den Freizügigkeitsabkommen), in Kraft seit 1. Juli 2018 (AS 2018 733; BBl 2016 3007).
-[^93]: SR 142.20
-[^94]: SR 830.1
-[^95]: Ursprünglich: Art. 26a. Eingefügt durch Anhang Ziff. 3 des BG vom 17. Juni 2011 (Verbesserung der Durchführung) (AS 2011 4745; BBl 2011 543). Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
-[^96]: SR 831.10
-[^97]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
-[^98]: Aufgehoben durch Anhang Ziff. 3 des BG vom 21. Juni 2019, mit Wirkung seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^99]: Fassung gemäss Anhang Ziff. 4 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
-[^100]: SR 831.10
-[^101]: Ausdruck gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
-[^102]: SR 830.1
-[^103]: SR 311.0
-[^104]: Eingefügt durch Ziff. IV des BG vom 6. Okt. 2006, in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^105]: SR 830.1
-[^106]: SR 831.10
-[^107]: Fassung gemäss Anhang Ziff. 3 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233; BBl 2016 2223).
-[^108]: SR 0.142.112.681
-[^109]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.1).
-[^110]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.11).
-[^111]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
-[^112]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTA-Übereinkommens.
-[^113]: SR 0.632.31
-[^114]: [AS 1998 239; 2000 81; 2002 3728; 2003 4299; 2004 5399. AS 2007 5823 Ziff. II 9].
-[^115]: AS 2007 5779
-[^116]: [AS 1965 537; 1971 32; 1972 2483 Ziff. III; 1974 1589 Ziff. II; 1978 391 Ziff. II 2; 1985 2017; 1986 699; 1996 2466 Anhang Ziff. 4; 1997 2952; 2000 2687; 2002 701 Ziff. I 6, 3371 Anhang Ziff. 9, 3453; 2003 3837 Anhang Ziff. 4; 2006 979 Art. 2 Ziff. 8]
-[^117]: BRB vom 7. Nov. 2007
-[^118]: AS 2011 3523; BBl 2009 6617 6631
-[^119]: SR 832.10
-[^120]: AS 2020 585; BBl 2016 7465
-[^121]: AS 2020 4525; BBl 2019 4103
+[^83]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
+[^84]: Eingefügt durch Ziff. II des BG vom 19. März 2010 (AS 2011 3523; BBl 2009 6617 6631). Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
+[^85]: SR 830.1
+[^86]: Fassung des zweiten Satzes gemäss Anhang Ziff. 4 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^87]: SR 831.10
+[^88]: Fassung gemäss Anhang Ziff. 4 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^89]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
+[^90]: SR 830.1
+[^91]: Fassung gemäss Anhang Ziff. 4 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^92]: SR 831.10
+[^93]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2016 (Steuerung der Zuwanderung und Vollzugsverbesserungen bei den Freizügigkeitsabkommen), in Kraft seit 1. Juli 2018 (AS 2018 733; BBl 2016 3007).
+[^94]: SR 142.20
+[^95]: SR 830.1
+[^96]: Ursprünglich: Art. 26a. Eingefügt durch Anhang Ziff. 3 des BG vom 17. Juni 2011 (Verbesserung der Durchführung) (AS 2011 4745; BBl 2011 543). Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
+[^97]: SR 831.10
+[^98]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
+[^99]: Aufgehoben durch Anhang Ziff. 3 des BG vom 21. Juni 2019, mit Wirkung seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^100]: Fassung gemäss Anhang Ziff. 4 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^101]: SR 831.10
+[^102]: Ausdruck gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
+[^103]: SR 830.1
+[^104]: SR 311.0
+[^105]: Eingefügt durch Ziff. IV des BG vom 6. Okt. 2006, in Kraft seit 1. Jan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^106]: SR 830.1
+[^107]: SR 831.10
+[^108]: Fassung gemäss Anhang Ziff. 3 des BB vom 17. Juni 2016 (Ausdehnung des Freizügigkeitsabkommens auf die Republik Kroatien), in Kraft seit 1. Jan. 2017 (AS 2016 5233; BBl 2016 2223).
+[^109]: SR 0.142.112.681
+[^110]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.1).
+[^111]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (SR 0.831.109.268.11).
+[^112]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121, 2008 4219 4273, 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
+[^113]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909, 2008 4273, 2009 621 4845) bzw. des revidierten EFTA-Übereinkommens.
+[^114]: SR 0.632.31
+[^115]: [AS 1998 239; 2000 81; 2002 3728; 2003 4299; 2004 5399. AS 2007 5823 Ziff. II 9].
+[^116]: AS 2007 5779
+[^117]: [AS 1965 537; 1971 32; 1972 2483 Ziff. III; 1974 1589 Ziff. II; 1978 391 Ziff. II 2; 1985 2017; 1986 699; 1996 2466 Anhang Ziff. 4; 1997 2952; 2000 2687; 2002 701 Ziff. I 6, 3371 Anhang Ziff. 9, 3453; 2003 3837 Anhang Ziff. 4; 2006 979 Art. 2 Ziff. 8]
+[^118]: BRB vom 7. Nov. 2007
+[^119]: AS 2011 3523; BBl 2009 6617 6631
+[^120]: SR 832.10
+[^121]: AS 2020 585; BBl 2016 7465
+[^122]: AS 2020 4525; BBl 2019 4103
