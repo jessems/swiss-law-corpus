@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2025-12-01"
-source: "https://www.lexfind.ch/tolv/256362/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257269/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 351
 Verordnung
 über die Luzerner Polizei *
 (PolV)
-vom 6. April 2004 (Stand 1. Dezember 2025)
+vom 6. April 2004 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 4sexies Absatz 3, 4septies Absatz 4, 4octies Absatz 3,
@@ -367,9 +367,9 @@ leihweise ab.
 
 Nr. 351
 
-7
-
 § 7
+
+7
 
 Besoldung
 Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung für das
@@ -396,10 +396,12 @@ Jede Abteilung wird von einem Leiter oder einer Leiterin geführt. *
 
 § 8a *
 
-Wahl der Abteilungsleiterinnen und -leiter sowie des stellvertretenden Kommandanten oder der stellvertretenden Kommandantin *
+Anstellung der Abteilungsleiterinnen und -leiter sowie des stellvertretenden
+Kommandanten oder der stellvertretenden Kommandantin *
 1
-Der Vorsteher oder die Vorsteherin des Justiz- und Sicherheitsdepartementes wählt auf
-Antrag des Kommandanten oder der Kommandantin die Abteilungsleiterinnen und leiter sowie aus ihrem Kreis den stellvertretenden Kommandanten oder die stellvertretende Kommandantin. *
+Der Vorsteher oder die Vorsteherin des Justiz- und Sicherheitsdepartementes stellt auf
+Antrag des Kommandanten oder der Kommandantin die Abteilungsleiterinnen und leiter an und bestimmt aus ihrem Kreis den stellvertretenden Kommandanten oder die
+stellvertretende Kommandantin. *
 
 § 9
 
@@ -524,8 +526,7 @@ Oberstleutnant
 p.
 Oberst
 3
-Soweit keine besondere Regelung besteht, ist die Wahlbehörde für die Zuweisung der
-Dienstgrade zuständig.
+Soweit keine besondere Regelung besteht, weist die für die Anstellung zuständige Behörde die Dienstgrade zu. *
 
 § 11
 1
@@ -552,7 +553,8 @@ Leitung spezialisierter Fachbereich:
 Oberleutnant, Hauptmann, Major, Oberstleutnant
 2
 Ist zur Ausübung einer Tätigkeit ein höherer Dienstgrad angezeigt, kann die zuständige
-Wahlbehörde in Einzelfällen nach eigenem Ermessen einen höheren Dienstgrad zuweisen.
+Anstellungsbehörde in Einzelfällen nach eigenem Ermessen einen höheren Dienstgrad
+zuweisen. *
 3
 
 Der Dienstgrad der Kommandantin oder des Kommandanten wird von der Vorsteherin
@@ -686,6 +688,8 @@ Ingress
 § 8 Abs. 2
 § 8a
 § 8a
+§ 8a
+§ 8a Abs. 1
 § 8a Abs. 1
 § 9 Abs. 1, a.
 § 9 Abs. 1, b.
@@ -698,8 +702,6 @@ Ingress
 § 9 Abs. 1, c., 3.
 § 9 Abs. 1, c., 3.
 § 9 Abs. 1, d.
-§ 9 Abs. 1, e., 1.
-§ 9 Abs. 1, e., 2.
 
 Beschlussdatum
 06.04.2004
@@ -748,7 +750,9 @@ Beschlussdatum
 27.11.2018
 07.04.2014
 27.11.2018
+18.11.2025
 27.11.2018
+18.11.2025
 10.11.2009
 22.03.2016
 10.11.2020
@@ -758,8 +762,6 @@ Beschlussdatum
 18.08.2025
 22.03.2016
 15.12.2009
-22.03.2016
-22.03.2016
 22.03.2016
 22.03.2016
 
@@ -810,7 +812,9 @@ Inkrafttreten
 01.01.2019
 01.09.2014
 01.01.2019
+01.01.2026
 01.01.2019
+01.01.2026
 01.01.2010
 01.06.2016
 01.01.2021
@@ -820,8 +824,6 @@ Inkrafttreten
 01.12.2025
 01.06.2016
 01.01.2010
-01.06.2016
-01.06.2016
 01.06.2016
 01.06.2016
 
@@ -872,6 +874,8 @@ geändert
 geändert
 eingefügt
 Titel geändert
+Titel geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -880,8 +884,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -934,7 +936,9 @@ G 2016 69
 G 2018-097
 G 2014 194
 G 2018-097
+G 2025-084
 G 2018-097
+G 2025-084
 G 2009 369
 G 2016 69
 G 2020-085
@@ -946,11 +950,11 @@ G 2016 69
 G 2009 460
 G 2016 69
 G 2016 69
-G 2016 69
-G 2016 69
 
 Nr. 351
 Element
+§ 9 Abs. 1, e., 1.
+§ 9 Abs. 1, e., 2.
 § 9 Abs. 1, e., 3.
 § 9 Abs. 1, e., 3.
 § 9 Abs. 1, f., 2.
@@ -967,12 +971,16 @@ Element
 § 9 Abs. 1, h., 2.
 § 9 Abs. 1, h., 3.
 § 9 Abs. 1, h., 3.
+§ 10 Abs. 3
+§ 11 Abs. 2
 Titel 5
 § 13
 § 13a
 
 13
 Beschlussdatum
+22.03.2016
+22.03.2016
 09.12.2008
 09.12.2020
 04.12.2012
@@ -989,11 +997,15 @@ Beschlussdatum
 25.04.2023
 04.12.2012
 25.04.2023
+18.11.2025
+18.11.2025
 14.12.2010
 14.12.2010
 14.12.2010
 
 Inkrafttreten
+01.06.2016
+01.06.2016
 01.01.2009
 01.01.2021
 01.01.2013
@@ -1010,6 +1022,8 @@ Inkrafttreten
 01.09.2023
 01.01.2013
 01.09.2023
+01.01.2026
+01.01.2026
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1024,6 +1038,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1031,11 +1047,15 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 
 Fundstelle G
+G 2016 69
+G 2016 69
 G 2008 476
 G 2020-099
 G 2012 349
@@ -1052,6 +1072,8 @@ G 2023-040
 G 2023-040
 G 2012 349
 G 2023-040
+G 2025-084
+G 2025-084
 G 2010 358
 G 2010 358
 G 2010 358
@@ -1392,6 +1414,10 @@ Beschlussdatum
 18.08.2025
 18.08.2025
 18.08.2025
+18.11.2025
+18.11.2025
+18.11.2025
+18.11.2025
 
 15
 Inkrafttreten
@@ -1414,6 +1440,10 @@ Inkrafttreten
 01.12.2025
 01.09.2025
 01.09.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 § 3b
@@ -1435,6 +1465,10 @@ Element
 § 9 Abs. 1, b., 4.
 § 9 Abs. 1, g., 1.
 § 9 Abs. 1, g., 3.
+§ 8a
+§ 8a Abs. 1
+§ 10 Abs. 3
+§ 11 Abs. 2
 
 Änderung
 eingefügt
@@ -1456,6 +1490,10 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2022-081
@@ -1477,3 +1515,7 @@ G 2025-073
 G 2025-073
 G 2025-066
 G 2025-066
+G 2025-084
+G 2025-084
+G 2025-084
+G 2025-084
