@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/268"
 title: "Ordinanza del 15 giugno 2001 sugli addetti alla sicurezza per il trasporto di merci pericolose su strada, per ferrovia e per via navigabile (Ordinanza sugli addetti alla sicurezza, OSAS)"
 short: "OSAS"
 lang: "it"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20160701/it/xml/fedlex-data-admin-ch-eli-cc-2001-268-20160701-it-xml-9.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/268/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2001-268-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sugli addetti alla sicurezza per il trasporto di merci<br>pericolos
 
 (Ordinanza sugli addetti alla sicurezza, OSAS)
 
-del 15 giugno 2001 (Stato 1° luglio 2016)
+del 15 giugno 2001 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 30 capoverso 5, 103 capoverso 1 e 106 capoverso 1 della legge federale del 19 dicembre 1958[^1] sulla circolazione stradale; <br>visti gli articoli 5 capoverso 1 e 24 capoverso 1 della legge del 25 settembre 2015[^2] sul trasporto di merci,[^3]
+visti gli articoli 30 capoverso 5, 103 capoverso 1 e 106 capoverso 1 <br>della legge federale del 19 dicembre 1958[^1] sulla circolazione stradale;<br>visti gli articoli 7 capoverso 1 e 31 capoverso 1 della legge del 21 marzo 2025[^2] <br>sul trasporto di merci,[^3]
 
 ordina:
 
@@ -305,7 +305,7 @@ Sono esenti dall’obbligo di designare addetti alla sicurezza:
 
 [^1]: RS 741.01
 [^2]: RS 742.41
-[^3]: Nuovo testo giusta la cifra II 3 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
+[^3]: Nuovo testo giusta l’all. cifra II n. 3 dell’O del 19 nov. 2025 sul trasporto merci, in vigore dal 1° gen. 2026 (RU 2025 776).
 [^4]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5089).
 [^5]: Introdotto dalla cifra I dell’O del 10 giu. 2005, in vigore dal 1° lug. 2005 (RU 2005 2513).
 [^6]: Nuovo testo giusta la cifra I dell’O del 10 giu. 2005, in vigore dal 1° lug. 2005 (RU 2005 2513).
@@ -330,11 +330,11 @@ Sono esenti dall’obbligo di designare addetti alla sicurezza:
 [^25]: Introdotto dalla cifra I dell’O dell’8 dic. 2006, in vigore dal 1° lug. 2007 (RU 2006 5365).
 [^26]: RS 0.741.621
 [^27]: Il RID (All. I al CIM - RS 0.742.403.1) non è pubblicato né nella RU, né nella RS. Lo stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch
-[^28]: Nuovo testo giusta la cifra II 3 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
+[^28]: Nuovo testo giusta la cifra II n. 3 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
 [^29]: Direttiva 2008/68/CE del Parlamento europeo e del Consiglio, del 24 settembre 2008, relativa al trasporto interno di merci pericolose, GU L 260 del 30.9.2008, pag. 13.
 [^30]: RS 0.741.621
 [^31]: Il regolamento concernente il trasporto internazionale ferroviario delle merci pericolose (RID, appendice C alla Convenzione del 9 maggio 1980 relativa ai trasporti internazionali per ferrovia, COTIF; RS 0.742.403.1) nella versione modificata dal Protocollo di modifica del 3 giugno 1999, non è pubblicato nella RU. Lo stampato è ottenibile presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.bundespublikationen.ch.
-[^32]: Nuovo testo giusta la cifra II 3 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
+[^32]: Nuovo testo giusta la cifra II n. 3 dell’all. all’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
 [^33]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5365).
 [^34]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2006, in vigore dal 1° gen. 2007 (RU 2006 5365).
 [^35]: Introdotto dalla cifra I dell’O del 22 ott. 2008, in vigore dal 1° gen. 2009 (RU 2008 5089).
