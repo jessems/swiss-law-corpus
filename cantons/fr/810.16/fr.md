@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.16"
 title: "Verordnung über die Gebühren des Amtes für Umwelt"
 lang: "fr"
-version: "2012-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.16/versions/7433/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/810.16/versions/8372/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4581"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant les émoluments du Service de l'environnement
 
-du 20.12.2011 (version entrée en vigueur le 01.01.2012)
+du 20.12.2011 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -36,6 +36,8 @@ Arrête:
 - c) des frais d'analyse;
 - d) des frais de secrétariat.
 
+<sup>2</sup> Pour les prestations fournies par le Service de l'environnement en lien avec les procédures d'aménagement du territoire (plans d'aménagement et permis de construire), l'ordonnance fixant le tarif des émoluments et des frais de procédure dans le domaine de l'aménagement du territoire et des constructions s'applique.
+
 ###### Art. 2
 
 <sup>1</sup> Les frais de personnel sont fixés ainsi (par heure):
@@ -49,7 +51,7 @@ Arrête:
 
 <sup>2</sup> Le tarif horaire des frais de personnel est adapté chaque année à l'évolution de l'indice des prix à la consommation, à la condition que cet indice ait subi une modification d'au moins 5 % (indice de référence: novembre 2011 = 109,0 pts).
 
-<sup>3</sup> Les frais de déplacement sont fixés forfaitairement à 50 francs par déplacement.
+<sup>3</sup> Les frais de déplacement sont fixés à raison de 0 fr. 74 par kilomètre.
 
 ###### Art. 3
 
@@ -69,9 +71,9 @@ Arrête:
 - b) les frais d'amortissement des équipements;
 - c) les frais d'exploitation (consommables).
 
-<sup>2</sup> Ils sont limités à un montant maximal de 600 francs par paramètre.
+<sup>2</sup> Ils sont limités à un montant maximal de 750 francs par paramètre.
 
-<sup>3</sup> L'analyse multiparamètre est facturée à un forfait maximal de 400 francs par série.
+<sup>3</sup> L'analyse multiparamètre est facturée à un forfait maximal de 500 francs par série.
 
 <sup>4</sup> Les frais d'analyse sont formés de la somme des frais relatifs à chaque paramètre mesuré en fonction de la technique utilisée.
 
@@ -84,7 +86,7 @@ Arrête:
 
 ###### Art. 6
 
-<sup>1</sup> L'émolument relatif aux demandes de permis est fixé à 100 francs au minimum.
+<sup>1</sup> L'émolument relatif aux demandes préalables ou de permis est fixé à 150 francs au minimum.
 
 ###### Art. 7
 
@@ -93,6 +95,10 @@ Arrête:
 ###### Art. 8
 
 <sup>1</sup> Les émoluments peuvent être réduits ou remis dans les cas prévus par le code de procédure et de juridiction administrative.
+
+###### Art. 8a
+
+<sup>1</sup> Le 1<sup>er</sup> janvier de chaque année, les montants sont adaptés à l'évolution de l'indice des prix à la consommation, à la condition que cet indice ait subi une augmentation d'au moins 5 points (indice de référence: octobre 2025 = 107,2 pts; base décembre 2020 = 100 pts) jusqu'en septembre de l'année précédente, depuis l'entrée en vigueur de la modification du 15 décembre 2025 ou depuis la dernière adaptation au renchérissement.
 
 ###### Art. 9
 
@@ -123,9 +129,43 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 20.12.2011 | Acte | acte de base | 01.01.2012 | 2011_155 |
+| 15.12.2025 | Art. 1 al. 2 | introduit | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 al. 1, a) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 al. 1, b) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 al. 1, c) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 al. 1, d) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 al. 1, e) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 al. 1, f) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 al. 3 | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 al. 1, a) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 al. 1, b) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 al. 1, c) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 al. 1, d) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 3 al. 1, e) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 4 al. 2 | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 4 al. 3 | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 6 al. 1 | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 8a | introduit | 01.01.2026 | 2025_109 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 20.12.2011 | 01.01.2012 | 2011_155 |
+| Art. 1 al. 2 | introduit | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2 al. 1, a) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2 al. 1, b) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2 al. 1, c) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2 al. 1, d) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2 al. 1, e) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2 al. 1, f) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2 al. 3 | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 al. 1, a) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 al. 1, b) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 al. 1, c) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 al. 1, d) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 3 al. 1, e) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 4 al. 2 | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 4 al. 3 | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 6 al. 1 | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 8a | introduit | 15.12.2025 | 01.01.2026 | 2025_109 |
