@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/854"
 title: "Legge federale dell' 11 dicembre 2009 sulla promozione della cultura (Legge sulla promozione della cultura, LPCu)"
 short: "LPCu"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-854-20220101-it-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/854/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2011-854-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla promozione della cultura
 
 (Legge sulla promozione della cultura, LPCu)
 
-dell’11 dicembre 2009 (Stato 1° gennaio 2022)
+dell’11 dicembre 2009 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -252,10 +252,11 @@ L’Assemblea federale autorizza i seguenti limiti di spesa e crediti d’impegn
 - a.[^31] limiti di spesa rispettivamente per le misure di cui agli articoli 9*a*, 10, 12–15, 16 capoversi 1 e 2 lettera a, 17 e 18 nonché per le misure di cui agli articoli 11, 16 capoverso 2 lettera b e 19–21;
 - b. limiti di spesa per i settori della promozione disciplinati in leggi speciali;
 - c. un credito d’impegno[^32] secondo l’articolo 16*a* della legge federale del 1° luglio 1966[^33] sulla protezione della natura e del paesaggio per il settore della protezione del paesaggio e della conservazione dei monumenti storici.
+- d.[^34] un credito d’impegno secondo gli articoli 3 e 4 della legge del 14 dicembre 2001[^35] sul cinema.
 
 ###### Art. 28 Strategie promozionali
 
-<sup>1</sup> Il DFI elabora strategie promozionali per singoli ambiti della promozione della cultura di cui agli articoli 9*a*, 10, 12–15, 16 capoversi 1 e 2 lettera a, 17 e 18.[^34]
+<sup>1</sup> Il DFI elabora strategie promozionali per singoli ambiti della promozione della cultura di cui agli articoli 9*a*, 10, 12–15, 16 capoversi 1 e 2 lettera a, 17 e 18.[^36]
 
 <sup>2</sup> Le strategie definiscono gli obiettivi promozionali, gli strumenti promozionali e i criteri determinanti per la promozione.
 
@@ -327,7 +328,7 @@ Il consiglio di fondazione ha i compiti seguenti:
 - h. disciplina le condizioni di assunzione, fatta salva l’approvazione del Consiglio federale;
 - i. emana il regolamento interno e l’ordinanza sui sussidi della Fondazione.
 
-<sup>6</sup> L’articolo 6*a* della legge del 24 marzo 2000[^35] sul personale federale (LPers) si applica per analogia agli onorari e alle altre condizioni contrattuali convenute con i membri del consiglio di fondazione.
+<sup>6</sup> L’articolo 6*a* della legge del 24 marzo 2000[^37] sul personale federale (LPers) si applica per analogia agli onorari e alle altre condizioni contrattuali convenute con i membri del consiglio di fondazione.
 
 ###### Art. 35 Direzione
 
@@ -349,7 +350,7 @@ Il direttore presiede la direzione. Egli:
 
 <sup>1</sup> L’ufficio di revisione è nominato dal Consiglio federale.
 
-<sup>2</sup> Il mandato, lo statuto, le qualifiche, l’indipendenza, la durata del mandato e il rendiconto dell’ufficio di revisione sono retti per analogia dagli articoli 727–731*a* del Codice delle obbligazioni[^36], fatto salvo il capoverso 3.
+<sup>2</sup> Il mandato, lo statuto, le qualifiche, l’indipendenza, la durata del mandato e il rendiconto dell’ufficio di revisione sono retti per analogia dagli articoli 727–731*a* del Codice delle obbligazioni[^38], fatto salvo il capoverso 3.
 
 <sup>3</sup> L’ufficio di revisione rende conto del risultato della sua verifica al consiglio di fondazione e al Consiglio federale.
 
@@ -375,7 +376,7 @@ Il direttore presiede la direzione. Egli:
 
 <sup>1</sup> Il personale della Fondazione e i membri della direzione sono assunti in base a contratti di diritto privato.
 
-<sup>2</sup> La Fondazione tiene conto, nella sua politica del personale, degli articoli 4 e 5 LPers[^37].
+<sup>2</sup> La Fondazione tiene conto, nella sua politica del personale, degli articoli 4 e 5 LPers[^39].
 
 <sup>3</sup> L’articolo 6*a* LPers si applica per analogia allo stipendio e alle altre condizioni contrattuali convenute con il direttore e con gli altri membri della direzione.
 
@@ -453,7 +454,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2012[^38]<br>Art. 9: 1° gennaio 2013[^39]
+Data dell’entrata in vigore: 1° gennaio 2012[^40]<br>Art. 9: 1° gennaio 2013[^41]
 
 Allegato
 
@@ -465,64 +466,66 @@ I
 
 Sono abrogati:
 
-- 1. la legge federale del 19 dicembre 2003[^40] sull’erogazione di aiuti finanziari alla Fondazione Bibliomedia;
-- 2. la legge federale del 20 marzo 2008[^41] sull’erogazione di aiuti finanziari al Museo svizzero dei trasporti;
-- 3. la legge federale del 16 dicembre 2005[^42] sull’erogazione di aiuti finanziari all’Associazione Memoriav;
-- 4. la risoluzione federale del 22 dicembre 1887[^43] per il promovimento e l’incoraggiamento delle arti nella Svizzera;
-- 5. il decreto federale del 18 dicembre 1917[^44] sull’incoraggiamento e l’incremento dell’arte applicata (arte decorativa e industriale);
-- 6. la legge federale del 17 dicembre 1965[^45] concernente la Fondazione «Pro Helvetia»;
-- 7. la legge federale del 7 ottobre 1994[^46] concernente la Fondazione «Un futuro per i nomadi svizzeri».
+- 1. la legge federale del 19 dicembre 2003[^42] sull’erogazione di aiuti finanziari alla Fondazione Bibliomedia;
+- 2. la legge federale del 20 marzo 2008[^43] sull’erogazione di aiuti finanziari al Museo svizzero dei trasporti;
+- 3. la legge federale del 16 dicembre 2005[^44] sull’erogazione di aiuti finanziari all’Associazione Memoriav;
+- 4. la risoluzione federale del 22 dicembre 1887[^45] per il promovimento e l’incoraggiamento delle arti nella Svizzera;
+- 5. il decreto federale del 18 dicembre 1917[^46] sull’incoraggiamento e l’incremento dell’arte applicata (arte decorativa e industriale);
+- 6. la legge federale del 17 dicembre 1965[^47] concernente la Fondazione «Pro Helvetia»;
+- 7. la legge federale del 7 ottobre 1994[^48] concernente la Fondazione «Un futuro per i nomadi svizzeri».
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^47]
+...[^49]
 
 [^1]: RS 101
-[^2]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
+[^2]: Nuovo testo giusta la cifra I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
 [^3]: FF 2007 4421
 [^4]: FF 2007 4459
-[^5]: Nuovo testo giusta il n. I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 49; FF 2020 2813).
+[^5]: Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 49; FF 2020 2813).
 [^6]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^7]: RS 432.21
 [^8]: RS 432.30
-[^9]: [RU 1996 2280 2514. RU 2009 6605 all. n. I]
+[^9]: [RU 1996 2280 2514. RU 2009 6605 all. cifra I]
 [^10]: RS 443.1
 [^11]: RS 444.1
 [^12]: RS 451
-[^13]: Introdotta n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
+[^13]: Introdotta cifra I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
 [^14]: RS 418.0
-[^15]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
+[^15]: Nuovo testo giusta la cifra I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
 [^16]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^17]: In vigore dal 1° gen. 2013.
 [^18]: RS 831.40
-[^19]: Introdotto n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
-[^20]: Introdotto n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
-[^21]: Introdotto n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
-[^22]: Introdotto dal n. I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 49; FF 2020 2813).
-[^23]: Introdotto n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
+[^19]: Introdotto cifra I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
+[^20]: Introdotto cifra I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
+[^21]: Introdotto cifra I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
+[^22]: Introdotto dalla cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 49; FF 2020 2813).
+[^23]: Introdotto cifra I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
 [^24]: Nuovo testo giusta il n. 16 dell’all. alla LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^25]: Nuovo testo giusta il n. I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 49; FF 2020 2813).
-[^26]: Abrogato dal n. I della LF del 25 set. 2020, con effetto dal 1° feb. 2021 (RU 2021 49; FF 2020 2813).
+[^25]: Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 49; FF 2020 2813).
+[^26]: Abrogato dalla cifra I della LF del 25 set. 2020, con effetto dal 1° feb. 2021 (RU 2021 49; FF 2020 2813).
 [^27]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^28]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
-[^29]: Nuovo testo giusta il n. I 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
+[^28]: Nuovo testo giusta la cifra I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
+[^29]: Nuovo testo giusta la cifra I n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
 [^30]: RS 616.1
-[^31]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
+[^31]: Nuovo testo giusta la cifra I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
 [^32]: Nuova espr. giusta l’all. n. 2 della L del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
 [^33]: RS 451
-[^34]: Nuovo testo giusta il n. I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
-[^35]: RS 172.220.1
-[^36]: RS 220
+[^34]: Introdotta dalla cifra I della LF del 27 set. 2024, in vigore dal 1° gen. 2026 (RU 2025 663; FF 2024 753).
+[^35]: RS 443.1
+[^36]: Nuovo testo giusta la cifra I della LF del 19 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 5587; FF 2015 447).
 [^37]: RS 172.220.1
-[^38]: DCF del 20 dic. 2011
-[^39]: DCF del 7 nov. 2012 (RU 2012 6077).
-[^40]: [RU 2004 2077, 2008 319]
-[^41]: [RU 2008 3517]
-[^42]: [RU 2006 1255]
-[^43]: [CS 4 202]
-[^44]: [CS 4 215; RU 1991 857 appendice n. 6]
-[^45]: [RU 1966 685, 1981 821, 1993 879 all. 3 n. 10, 2006 2197 all. n. 42]
-[^46]: [RU 1996 3040]
-[^47]: Le mod. possono essere consultate alla RU 2011 6127.
+[^38]: RS 220
+[^39]: RS 172.220.1
+[^40]: DCF del 20 dic. 2011
+[^41]: DCF del 7 nov. 2012 (RU 2012 6077).
+[^42]: [RU 2004 2077, 2008 319]
+[^43]: [RU 2008 3517]
+[^44]: [RU 2006 1255]
+[^45]: [CS 4 202]
+[^46]: [CS 4 215; RU 1991 857 appendice n. 6]
+[^47]: [RU 1966 685, 1981 821, 1993 879 all. 3 n. 10, 2006 2197 all. n. 42]
+[^48]: [RU 1996 3040]
+[^49]: Le mod. possono essere consultate alla RU 2011 6127.
