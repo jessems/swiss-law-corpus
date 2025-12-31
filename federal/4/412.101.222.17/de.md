@@ -4,8 +4,8 @@ sr: "412.101.222.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/83"
 title: "Verordnung des SBFI vom 19. Dezember 2014 über die berufliche Grundbildung Uhrmacherin Produktion/Uhrmacher Produktion mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/83/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2015-83-20240401-de-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/83/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2015-83-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Uhrmacherin Produktion/Uhrmacher Produktion <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 19. Dezember 2014 (Stand am 1. April 2024)
+vom 19. Dezember 2014 (Stand am 1. Januar 2026)
 
 | 49207 | Uhrmacherin Produktion EFZ/Uhrmacher Produktion EFZ Horlogère de production CFC/horloger de production CFC Orologiaia di produzione AFC/Orologiaio di produzione AFC |
 |---|---|
@@ -139,7 +139,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Geringfügige Abweichungen von der vorgegebenen Anzahl der Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^11] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^11] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^12].
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
@@ -173,9 +173,9 @@ Die Tage und die Inhalte sind wie folgt auf 3 Kurse aufgeteilt:
 | 3. Modul Aufsetzen und Einschalen | 205 | 75 | 280 |
 | 4. Modul Regulieren und Feineinstellen | 380 | 80 | 460 |
 | 5. Abschlussmodul | 500 | 425 | 925 |
-| Total Lektionen | **1565** | **875** | **2440**[^12] |
+| Total Lektionen | **1565** | **875** | **2440**[^13] |
 
-<sup>1bis</sup> Die Lernenden wählen zwischen dem Modul Zusammensetzen und dem Modul Ausstattung (Habillage).[^13]
+<sup>1bis</sup> Die Lernenden wählen zwischen dem Modul Zusammensetzen und dem Modul Ausstattung (Habillage).[^14]
 
 <sup>2</sup> Die Aufteilung der Handlungskompetenzen auf die einzelnen Module ist im Reglement vom 19. Dezember 2014 über die Ausbildung von Erwachsenen nach modularem Baukastensystem der *Convention patronale de l’industrie horlogère suisse* festgelegt.
 
@@ -200,17 +200,17 @@ Der Bildungsplan hat folgenden Inhalt:
   - 3. dem Anforderungsniveau des Berufes;
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
 
-<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^14]
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^15]
 
 # 6. Abschnitt: Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
-###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^15]
+###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^16]
 
-Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^16]
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^17]
 
-- a.[^17] Uhrmacherin oder Uhrmacher Produktion EFZ mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
+- a.[^18] Uhrmacherin oder Uhrmacher Produktion EFZ mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 - b. gelernte Uhrmacher Praktikerin oder gelernter Uhrmacher Praktiker mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
-- c.[^18] Abschluss, der als gleichwertig zur Uhrmacherin und zum Uhrmacher Produktion EFZ gilt, mit den notwendigen Berufskenntnissen im Bereich der Uhrmacherin und des Uhrmachers Produktion EFZ und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet.
+- c.[^19] Abschluss, der als gleichwertig zur Uhrmacherin und zum Uhrmacher Produktion EFZ gilt, mit den notwendigen Berufskenntnissen im Bereich der Uhrmacherin und des Uhrmachers Produktion EFZ und mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet.
 
 ###### Art. 13 Höchstzahl der Lernenden
 
@@ -276,7 +276,7 @@ In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen n
 
 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
 
-- a.[^19]
+- a.[^20]
   Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 16 Stunden; dafür gilt Folgendes:
   - 1. dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft;
   - 2. die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen;
@@ -290,8 +290,8 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3. | Nachbessern des Uhrwerks und der Ausstattung (Habillage) | 30 % |
 | 4. | Mitwirken am Produktionsprozess | 20 % |
 
-- b.[^20] Berufskenntnisse, im Umfang von 3 Stunden; dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung schriftlich geprüft; er umfasst alle Handlungskompetenzbereiche.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^21] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b.[^21] Berufskenntnisse, im Umfang von 3 Stunden; dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung schriftlich geprüft; er umfasst alle Handlungskompetenzbereiche.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^22] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^23].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -318,7 +318,7 @@ Die Modulabschlussprüfungen bestehen in jedem Modul aus:
 | 2. | Modul Zusammensetzen oder <br>Modul Ausstattung (Habillage) | 6 Stunden | 1 Stunde |
 | 3. | Modul Aufsetzen und <br>Einschalen | 4 Stunden | 1 Stunde |
 | 4. | Modul Regulieren und Feineinstellen | 8 Stunden | 1 Stunde |
-| 5. | Abschlussmodul | 8 Stunden | 1 Stunde. [^22] |
+| 5. | Abschlussmodul | 8 Stunden | 1 Stunde. [^24] |
 
 ###### Art. 22 Bestehen, Notenberechnung, Notengewichtung <br>im Qualifikationsverfahren mit Abschlussprüfung
 
@@ -380,7 +380,7 @@ Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
 - c. die Erfahrungsnote des Abschlussmoduls: 20 %;
 - d. die Allgemeinbildung: 20 %.
 
-<sup>5</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^23] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>5</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^25] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^26].
 
 ###### Art. 24 Wiederholungen im Qualifikationsverfahren mit Abschlussprüfung
 
@@ -482,8 +482,8 @@ Sie hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 23. Februar 2001[^24] über die Ausbildung und die Lehrabschlussprüfung der Uhrmacher Praktikerin oder des Uhrmacher Praktikers;
-- b. der Lehrplan vom 23. Februar 2001[^25] für den beruflichen Unterricht der Uhrmacher Praktikerin oder des Uhrmacher Praktikers;
+- a. das Reglement vom 23. Februar 2001[^27] über die Ausbildung und die Lehrabschlussprüfung der Uhrmacher Praktikerin oder des Uhrmacher Praktikers;
+- b. der Lehrplan vom 23. Februar 2001[^28] für den beruflichen Unterricht der Uhrmacher Praktikerin oder des Uhrmacher Praktikers;
 - c. das Provisorische Reglement vom 26. März 2002 über die Ausbildung von Erwachsenen nach modularem Baukastensystem;
 - d. der Lehrplan vom 26. März 2002 für den beruflichen Unterricht für Erwachsene nach modularem Baukastensystem.
 
@@ -495,7 +495,7 @@ Es werden aufgehoben:
 
 <sup>2</sup> Wer das Qualifikationsverfahren mit Abschlussprüfung für Uhrmacher Praktikerin oder Uhrmacher Praktiker bis zum 31. Dezember 2019 wiederholt, kann verlangen, nach altem Recht beurteilt zu werden.
 
-###### Art. 31a[^26] Übergangsbestimmungen zur Änderung vom 22. Dezember 2020
+###### Art. 31a[^29] Übergangsbestimmungen zur Änderung vom 22. Dezember 2020
 
 <sup>1</sup> Lernende, die ihre Bildung als Uhrmacherin oder Uhrmacher Produktion EFZ vor dem Inkrafttreten der Änderung vom 22. Dezember 2020 begonnen haben, schliessen sie nach bisherigem Recht ab.
 
@@ -520,18 +520,21 @@ Es werden aufgehoben:
 [^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^10]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
 [^11]: SR 412.101.241
-[^12]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
-[^13]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
-[^14]: Fassung gemäss Ziff. III 32 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^15]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
+[^12]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^13]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
+[^14]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
+[^15]: Fassung gemäss Ziff. III 32 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^16]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
 [^17]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
 [^18]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
-[^19]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35, 555).
-[^20]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
-[^21]: SR 412.101.241
-[^22]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
-[^23]: SR 412.101.241
-[^24]: BBl 2001 1522
-[^25]: BBl 2001 1522
-[^26]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
+[^19]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
+[^20]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35, 555).
+[^21]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
+[^22]: SR 412.101.241
+[^23]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^24]: Fassung gemäss Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
+[^25]: SR 412.101.241
+[^26]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^27]: BBl 2001 1522
+[^28]: BBl 2001 1522
+[^29]: Eingefügt durch Ziff. I der V des SBFI vom 22. Dez. 2020, in Kraft seit 1. Jan. 2022 (AS 2021 35).
