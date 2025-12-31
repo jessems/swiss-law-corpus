@@ -4,8 +4,8 @@ sr: "0.142.113.672"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1059"
 title: "Agreement of 25 February 2019 between the Swiss Confederation and the United Kingdom of Great Britain and Northern Ireland on Citizens’ Rights following the Withdrawal of the United Kingdom from the European Union and the Free Movement of Persons Agreement"
 lang: "en"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1059/20210301/en/xml/fedlex-data-admin-ch-eli-cc-2020-1059-20210301-en-xml-11.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1059/20260101/en/xml/fedlex-data-admin-ch-eli-cc-2020-1059-20260101-en-xml.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **2020** 6451
 
-English is not an official language of the Swiss Confederation.
+English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
 Agreement<br>between the Swiss Confederation and the United Kingdom of Great Britain and Northern Ireland on Citizens’ Rights following the Withdrawal of the United Kingdom from the European Union and the Free Movement of Persons Agreement
 
 Concluded on 25 February 2019<br>Adopted by the Federal Assembly on 25 September 2020[^1]<br>Provisionally applied from 1 January 2021<br>Brought into force by an exchange of notes on 1 March 2021[^2]
 
-(Status as of 1 March 2021)
+(Last amended on 1 January 2026)
 
 The Swiss Confederation <br>and <br>the United Kingdom of Great Britain and Northern Ireland
 
@@ -290,33 +290,9 @@ Switzerland and the United Kingdom may require frontier workers to apply for a d
 
 <sup>3.</sup> Nationals of a Party who were frontier workers in the other Party prior to the specified date and who have retained their status as frontier workers shall be permitted to acquire immovable property in the other Party in which they are frontier working as provided in Article 25 paragraph 3 of Annex I to the FMOPA.
 
-### Chapter 4 Persons providing services
+### Chapter 4 …
 
-###### Art. 23 Rights of persons providing services
-
-<sup>1.</sup>
-
-With reference to Article 5 of FMOPA as well as Article 17 of Annex I to the FMOPA, persons providing services from Switzerland and the United Kingdom shall have the right to continue providing services in the territory of the other Party on or after the specified date for a period not exceeding 90 days of actual work in a calendar year subject to the following conditions:
-
-- i) persons providing services must do so on the basis of a written service contract[^6] which was concluded, and the performance of which started, prior to the specified date;
-- ii) the provision of services may not continue beyond the period ending 5 years after the specified date, unless the period is extended in accordance with paragraph 2.
-
-<sup>2.</sup> Prior to the end of the period specified in paragraph 1(ii) and prior to the end of each subsequent 5-year period, the Parties shall jointly review through the Joint Committee whether to extend the period specified in paragraph 1 (ii). Where the Parties agree there are no compelling grounds to decline to extend the period, the Parties shall extend the period for a further 5 years by decision of the Joint Committee.
-
-<sup>3.</sup> This Article shall be superseded in circumstances where an agreement dealing with the movement of natural persons for the purposes of the supply of services in accordance with the Parties’ rights and obligations under the General Agreement on Trade in Services of the World Trade Organisation is concluded and applied between the Parties.
-
-<sup>4.</sup> Annexes II and III of the FMOPA shall apply accordingly. For this purpose, any reference in Title II of Directive 2005/36/EC[^7] of the European Parliament and of the Council and in Council Directive 77/249/EEC[^8] to «Member State» shall be considered to apply only to the United Kingdom and Switzerland so as to provide that persons providing services must be established in the United Kingdom or Switzerland for the purpose of pursuing their profession. For the purposes of applying Annex II, the provisions of Title II of Regulation (EC) No 883/2004[^9] of the European Parliament and of the Council shall be applied during the periods provided for in paragraph 1 of this Article to persons providing services who are not or are no longer covered by Article 25.
-
-<sup>5.</sup> Persons providing services in accordance with this Article shall enjoy the right to enter and exit Switzerland and the United Kingdom in accordance with Article 13 of this Agreement.
-
-<sup>6.</sup> Switzerland and the United Kingdom may restrict the rights of persons providing services pursuant to this Article in accordance with Article 17 of this Agreement.
-
-###### Art. 24 Issuance of a document identifying rights of persons providing services
-
-Switzerland and the United Kingdom may require persons providing services to apply for a document which:
-
-- a) certifies that they have rights under this Title; or
-- b) confers the rights under this Title.
+###### Art. 23 and 24[^6]
 
 # Part Three Coordination of Social Security Systems
 
@@ -346,7 +322,7 @@ Without prejudice to Parts Two and Four, this Part shall apply to the following 
 
 ###### Art. 26 Social security coordination rules
 
-<sup>1.</sup> The rules and objectives set out in Article 8 of the FMOPA, Regulation (EC) No 883/2004 and Regulation (EC) No 987/2009 of the European Parliament and of the Council[^10] shall apply to the persons covered by this Part.
+<sup>1.</sup> The rules and objectives set out in Article 8 of the FMOPA, Regulation (EC) No 883/2004 and Regulation (EC) No 987/2009 of the European Parliament and of the Council[^7] shall apply to the persons covered by this Part.
 
 Switzerland and the United Kingdom shall take due account of the Decisions and Recommendations of the Administrative Commission for the Coordination of Social Security Systems attached to the European Commission, set up under Regulation (EC) No 883/2004 («Administrative Commission») listed in Part I of Annex I this Agreement.
 
@@ -381,7 +357,7 @@ The provisions of this Part applicable to nationals of Switzerland shall apply t
 - a) the European Union has concluded and applies a corresponding agreement with the United Kingdom which applies to Swiss nationals; and
 - b) the European Union has concluded and applies a corresponding agreement with Switzerland which applies to United Kingdom nationals.
 
-<sup>2.</sup> Upon notification from the United Kingdom and from Switzerland of the date of entry into force of the agreements referred to in paragraph 1 of this Article, the Joint Committee established by Article 6 shall set the date from which the provisions of this Part shall apply to the nationals of the European Union Member States.[^11]
+<sup>2.</sup> Upon notification from the United Kingdom and from Switzerland of the date of entry into force of the agreements referred to in paragraph 1 of this Article, the Joint Committee established by Article 6 shall set the date from which the provisions of this Part shall apply to the nationals of the European Union Member States.[^8]
 
 ###### Art. 26c Operation of this Part in circumstances where there is no relevant withdrawal agreement between the European Union and the United Kingdom
 
@@ -452,12 +428,12 @@ Without prejudice to Parts Two and Three, this Part applies to United Kingdom na
 The recognition, before the specified date of professional qualifications as defined in point b of Article 3 paragraph 1 of Directive 2005/36/EC of the European Parliament and of the Council, by Switzerland and the United Kingdom, shall maintain its effects in the respective state including where applicable the right to pursue the profession under the same conditions as its nationals, where such recognition was made in accordance with any of the following provisions:
 
 - a) Title III of Directive 2005/36/EC in respect of the recognition of professional qualifications in the context of the exercise of the freedom of establishment, whether such recognition fell under the general system for the recognition of evidence of training, the system for recognition of professional experience or the system for the recognition on the basis of coordination of minimum training conditions;
-- b) Article 10 paragraphs 1 and 3 of Directive 98/5/EC[^12] of the European Parliament and of the Council to facilitate practice of the profession of lawyer on a permanent basis in a state other than that in which the qualification was obtained;
-- c) Council Directive 74/556/EEC[^13] in respect of the acceptance of evidence of the knowledge and ability to take up or pursue activities of self-employed persons and of intermediaries engaging in the trade and distribution of toxic products or activities involving the professional use of toxic products.
+- b) Article 10 paragraphs 1 and 3 of Directive 98/5/EC[^9] of the European Parliament and of the Council to facilitate practice of the profession of lawyer on a permanent basis in a state other than that in which the qualification was obtained;
+- c) Council Directive 74/556/EEC[^10] in respect of the acceptance of evidence of the knowledge and ability to take up or pursue activities of self-employed persons and of intermediaries engaging in the trade and distribution of toxic products or activities involving the professional use of toxic products.
 
 <sup>2.</sup> Lawyers registered with the relevant competent authority in Switzerland or the United Kingdom under Article 3 of Directive 98/5/EC and practising permanently under their United Kingdom professional title in Switzerland or under their Swiss professional title in the United Kingdom (such titles being home state professional titles and having the same meaning as in Article 1 paragraph 2 point d of Directive 98/5/EC) before the specified date pursuant to Article 2 of Directive 98/5/EC shall be permitted to continue practising under their home State professional title on a permanent basis in accordance with Directive 98/5/EC provided the registration is continuous. If a lawyer practising under their home State professional title is no longer registered then national law or the terms of any successor agreement between the United Kingdom and Switzerland shall apply, should that lawyer seek to register again.
 
-<sup>3.</sup> The parties shall continue to apply as between themselves Council Directive 86/653/EEC[^14] in respect of self-employed commercial agents in respect of individuals established in the United Kingdom or Switzerland who have entered into arrangements covered by that Directive as self-employed agents before the specified date, until that arrangement is concluded.
+<sup>3.</sup> The parties shall continue to apply as between themselves Council Directive 86/653/EEC[^11] in respect of self-employed commercial agents in respect of individuals established in the United Kingdom or Switzerland who have entered into arrangements covered by that Directive as self-employed agents before the specified date, until that arrangement is concluded.
 
 ###### Art. 30a Persons providing services in regulated professions
 
@@ -767,12 +743,9 @@ The provisions of Regulation (EC) No 987/2009 shall, for the purposes of this Ag
 [^3]: SR 0.142.112.681
 [^4]: OJ L. C 23 of 28.1.1983, p. 1
 [^5]: OJ L. C 306 of 17.12.2007, p. 270
-[^6]: For greater certainty, «written» shall include in electronic form.
-[^7]: Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255, 30.9.2005, p. 22)
-[^8]: Council Directive 77/249/EEC of 22 March 1977 to facilitate the effective exercise by lawyers of freedom to provide services (OJ L 78, 26.3.1977, p. 17)
-[^9]: Regulation (EC) No 883/2004 of the European Parliament and of the Council of 29 April 2004 on the coordination of social security systems (OJ L 166, 30.4.2004, p.1)
-[^10]: Regulation (EC) No 987/2009 of the European Parliament and of the Council of 16 September 2009 laying down the procedure for implementing Regulation (EC) No 883/2004 on the coordination of social security systems (OJ L 284, 30.10.2009, p. 1)
-[^11]: By Joint Committee Decision No 1/2021 adopted on 4 August 2021, the Contracting Parties decided that the provisions of Part III of the Agreement on the coordination of social security schemes shall apply to nationals of the Member States of the European Union as from 1 Jan. 2021 (AS 2021 709).
-[^12]: Directive 98/5/EC of the European Parliament and of the Council of 16 February 1998 to facilitate practice of the profession of lawyer on a permanent basis in a Member State other than that in which the qualification was obtained (OJ L 77, 14.3.1998, p. 36).
-[^13]: Council Directive 74/556/EEC of 4 June 1974 laying down detailed provisions concerning transitional measures relating to activities, trade in and distribution of toxic products and activities entailing the professional use of such products including activities of intermediaries (OJ L 307, 18.11.1974, p. 1).
-[^14]: Council Directive 86/653/EEC of 18 December 1986 on the coordination of the laws of the Member States relating to self-employed commercial agents (OJ L 382, 31.12.1986, p. 17).
+[^6]: On 13 Nov. 2025, the two parties agreed not to extend para. 2 of Art. 23. Consequently, Arts 23 and 24 of the Agreement ceased to apply on 1 Jan. 2026 (AS 2026 4).
+[^7]: Regulation (EC) No 987/2009 of the European Parliament and of the Council of 16 September 2009 laying down the procedure for implementing Regulation (EC) No 883/2004 on the coordination of social security systems (OJ L 284, 30.10.2009, p. 1)
+[^8]: By Joint Committee Decision No 1/2021 adopted on 4 August 2021, the Contracting Parties decided that the provisions of Part III of the Agreement on the coordination of social security schemes shall apply to nationals of the Member States of the European Union as from 1 Jan. 2021 (AS 2021 709).
+[^9]: Directive 98/5/EC of the European Parliament and of the Council of 16 February 1998 to facilitate practice of the profession of lawyer on a permanent basis in a Member State other than that in which the qualification was obtained (OJ L 77, 14.3.1998, p. 36).
+[^10]: Council Directive 74/556/EEC of 4 June 1974 laying down detailed provisions concerning transitional measures relating to activities, trade in and distribution of toxic products and activities entailing the professional use of such products including activities of intermediaries (OJ L 307, 18.11.1974, p. 1).
+[^11]: Council Directive 86/653/EEC of 18 December 1986 on the coordination of the laws of the Member States relating to self-employed commercial agents (OJ L 382, 31.12.1986, p. 17).
