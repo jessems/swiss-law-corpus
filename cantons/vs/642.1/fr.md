@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "642.1"
 title: "Steuergesetz"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250102/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257554/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19153"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 fiscale
 (LF)
-du 10.03.1976 (état 01.01.2025)
+du 10.03.1976 (état 01.01.2026)
 
 Le Grand Conseil du canton du Valais
 vu les articles 23 et 24 de la Constitution cantonale;
@@ -1139,17 +1139,17 @@ liée, dans la mesure et aux conditions prévues par la législation fédérale;
 g) * les versements, cotisations et primes d'assurance-vie, d'assurances
 maladie et d'assurance accidents qui ne tombent pas sous le coup de
 la lettre d, ainsi que les intérêts des capitaux d'épargne du contribuable et des personnes à l'entretien desquelles il pourvoit, jusqu'à
-concurrence d'un montant global de:
-1. * pour les personnes mariées vivant en ménage commun: 7'200
-francs.
+concurrence d'un montant global de 7'600 francs pour les personnes
+mariées vivant en ménage commun, de 3'800 francs pour les autres
+contribuables et de 1'130 francs par enfant ou personne nécessiteuse
+pour lequel le contribuable peut faire valoir la déduction prévue à l'article 31 alinéa 1 lettre b.
+1. * …
 1.1. * …
 1.2. * …
 1.3. * …
-2.
-pour les autres contribuables:
-2.1. * 3'600 francs,
-2.2. * 1'090 francs par enfant ou personne nécessiteuse pour lequel le
-contribuable peut faire valoir la déduction prévue à l'article 31 alinéa 1 lettre b.
+2. * …
+2.1. * …
+2.2. * …
 2.3. * …
 2.4. * …
 3.
@@ -1201,11 +1201,10 @@ secondaire II.
 
 642.1
 Lorsque les époux vivent en ménage commun, un montant maximum de
-5500 francs est déduit du produit du travail le plus bas qu'obtient l'un des
-conjoints pour une activité indépendante de la profession, du commerce ou
-de l'entreprise de l'autre; une déduction analogue est accordée lorsque l'un
-des conjoints seconde l'autre de façon importante dans sa profession, son
-commerce ou son entreprise. Le Grand Conseil peut augmenter cette déduction jusqu'à 30 pour cent. *
+7'000 francs au plus est déduit du produit du travail le plus bas qu'obtient
+l'un des conjoints pour une activité indépendante de la profession, du commerce ou de l'entreprise de l'autre; une déduction analogue est accordée
+lorsque l'un des conjoints seconde l'autre de façon importante dans sa profession, son commerce ou son entreprise. Le Grand Conseil peut augmenter
+cette déduction jusqu'à 30 pour cent. *
 2
 
 3
@@ -1296,7 +1295,7 @@ pour chaque étudiant bénéficiant d'un enseignement public du degré
 secondaire, 5'000 francs par année au maximum pour les frais effectifs
 d'internat ou de famille d'accueil;
 pour chaque enfant suivant une formation tertiaire qui doit être logé de
-façon permanente à l'extérieur du domicile parental, 5'000 francs par
+façon permanente à l'extérieur du domicile parental, 10'000 francs par
 année au maximum. La déduction n'est pas accordée lorsque l'enfant
 peut suivre une formation équivalente auprès d'un établissement sis
 en Valais;
@@ -1304,13 +1303,23 @@ pour les aidants bénévoles 6'000 francs. La déduction est accordée si
 l'aide apportée est régulière et s'il est établi qu'à défaut de cette
 aide, la personne devrait être placée dans un EMS ou dans une institution; l'état de santé de la personne et l'aide apportée doivent être attestés par un médecin ou par le centre médico-social. Lorsque plusieurs aidants bénévoles favorisent le maintien à domicile de la personne, la déduction est partagée entre eux;
 
+27
+
+642.1
+j) *
+
+un montant de 7'000 francs pour les personnes qui ont atteint l’âge de
+référence AVS et qui maintiennent l’exercice d’une activité lucrative.
+Lorsque le revenu net de l’activité lucrative est inférieur à 7'000 francs,
+la déduction est réduite à concurrence du revenu net de cette activité.
+Pour les personnes mariées qui font ménage commun et les personnes qui vivent en concubinage, la déduction globale s’élève à 7'000
+francs au plus lorsqu’elles maintiennent toutes deux l’exercice d’une
+activité lucrative.
+
 Les montants exonérés sont fixés d'après la situation existant à la fin de la
 période fiscale (art. 61) ou de l'assujettissement à l'impôt. *
 2
 
-27
-
-642.1
 Si les conditions de l'assujettissement ne sont réalisées que durant une
 partie de la période fiscale, les déductions sociales sont accordées proportionnellement. Elles sont entièrement prises en considération pour le calcul
 du taux. *
@@ -1367,6 +1376,13 @@ Fr. 19'100 à 25'400
 
 Fr. 1'167.95
 
+28
+
+642.1
+Classes de revenu imposable
+
+Taux en pour cent Produit de l'impôt
+
 Fr. 25'500 à 38'100
 
 6.2978
@@ -1408,13 +1424,6 @@ Fr. 101'700 à 114'300
 13.2989
 
 Fr. 15'200.65
-
-28
-
-642.1
-Classes de revenu imposable
-
-Taux en pour cent Produit de l'impôt
 
 Fr. 114'400 à 127'000
 
@@ -1486,11 +1495,13 @@ Fr. 254'200 et plus
 
 14.0000
 
-De 6'300 à 254'100 francs y compris, le taux de l'impôt se calcule par interpolation. Les fractions inférieures à 100 francs sont négligées. Un barème
-annexé à la loi établit, par échelons de 100 francs, le montant de l'impôt
-dû. *
+Entre le taux minimal et le taux maximal, le taux de l'impôt se calcule par
+interpolation. Les fractions inférieures à 100 francs sont négligées. Un barème annexé à la loi établit, par échelons de 100 francs, le montant de l'impôt dû. *
 2
 
+29
+
+642.1
 3
 
 Déductions: *
@@ -1507,14 +1518,16 @@ de 20'000 francs est accordée aux contribuables qui n'ont pas droit à
 l’abattement prévu à la lettre a. Cette déduction se réduit de 2’000
 francs par tranches de 1’500 francs dépassant un revenu imposable
 net de 20’000 francs. La déduction tombe dès que le revenu net imposable dépasse 33’500 francs;
-29
-
-642.1
-c) *
-
-les déductions prévues aux lettres a et b ne sont pas accordées aux
+c) * les déductions prévues aux lettres a et b ne sont pas accordées aux
 personnes vivant en union libre;
-
+d) * pour les rentiers AVS vivant seuls qui n'ont pas droit à la déduction
+prévue à la lettre a et dont la fortune nette imposable est inférieure à
+100'000 francs, il sera déduit du revenu net imposable 3'000 francs
+jusqu'à concurrence d'un revenu net imposable de 30'000 francs,
+2'000 francs jusqu'à concurrence d'un revenu net imposable de 40'000
+francs et 1'000 francs jusqu'à concurrence d'un revenu net imposable
+de 50'000 francs. Le revenu net imposable au sens de cette disposition est le revenu après prise en compte de la déduction prévue à la
+lettre b.
 Chaque fois que l'indice des prix à la consommation augmente de 3 pour
 cent, les taux d'impôts ci-dessus sont automatiquement applicables à des
 revenus majorés de 3 pour cent. Si la situation financière l'exige, le Grand
@@ -1527,6 +1540,9 @@ renchérissement négatif se fait sur la base du dernier barème adapté. *
 Le Grand Conseil peut décider pour le début de chaque période de rattra per la progression à froid qui n'a pas été corrigée. *
 5
 
+30
+
+642.1
 Le contribuable qui n'est pas atteint par l'impôt sur le revenu doit un impôt
 minimum de 10 francs. L'article 167 demeure réservé. *
 6
@@ -1559,9 +1575,6 @@ L'article 108e alinéa 1 lettre a est applicable par analogie. *
 Le débiteur de la prestation imposable a l'obligation de verser périodiquement les impôts à la caisse de compensation AVS compétente.
 3
 
-30
-
-642.1
 La caisse de compensation AVS remet au contribuable un relevé ou une
 attestation indiquant le montant de l'impôt retenu. Elle verse à l'autorité fiscale compétente les impôts encaissés.
 4
@@ -1574,6 +1587,9 @@ transféré à la caisse de compensation AVS compétente. *
 
 Le Conseil d'Etat règle les modalités en tenant compte de l'article 108e. *
 
+31
+
+642.1
 Art. 33b * Prestations en capital provenant de la prévoyance
 Les prestations en capital provenant de la prévoyance professionnelle ou
 fournies selon des formes reconnues de prévoyance individuelle liée et les
@@ -1604,15 +1620,15 @@ contribuables veufs, séparés, divorcés ou célibataires qui font ménage comm
 pour l'essentiel l'entretien, l'impôt dû est réduit de 2 pour cent, mais au maximum de 2'340 francs. *
 4
 
-31
-
-642.1
 Art. 33c * Gains de loterie
 Les gains de loterie et les gains réalisés dans des manifestations similaires
-aux loteries sont imposés à raison du 50 pour cent des taux du barème ordinaire, séparément de tout autre revenu, l'année fiscale durant laquelle ils ont
-été touchés. *
+aux loteries sont imposés à raison du 100 pour cent des taux du barème or dinaire. Ils sont imposés séparément de tout autre revenu, l'année fiscale
+durant laquelle ils ont été touchés. *
 1
 
+32
+
+642.1
 Sont déduits des gains unitaires provenant des jeux d’argent non exonérés
 de l’impôt selon l’article 20 alinéa 1 lettres ibis à j, 5 pour cent à titre de mise,
 mais au plus le montant arrêté dans la LIFD. Sont déduites des gains unitaires provenant de la participation en ligne à des jeux de casino visés à l’article 20 alinéa 1 lettre i bis, les mises prélevées du compte en ligne du joueur
@@ -1657,9 +1673,6 @@ Art. 41 *
 
 …
 
-32
-
-642.1
 Art. 42 *
 
 …
@@ -1668,6 +1681,9 @@ Art. 43 *
 
 …
 
+33
+
+642.1
 1.1.4 Impôt sur les gains immobiliers
 Art. 44
 
@@ -1721,14 +1737,17 @@ a)
 en cas de transfert de propriété par succession (dévolution d'hérédité,
 partage successoral, legs), par avancement d'hoirie, par donation ou
 entre époux;
-33
-
-642.1
 b) * en cas de transfert de propriété entre époux en relation avec le régime
 matrimonial ou en cas de dédommagement extraordinaire d'un époux
 à l'entretien de la famille (art. 165 CC) ou de prétention découlant du
 droit de divorce, pour autant que les époux soient d'accord;
-c) * en cas de remembrement opéré soit en vue d'un remaniement parcellaire, de l'établissement d'un plan de quartier, de rectification de limites
+
+34
+
+642.1
+c) *
+
+en cas de remembrement opéré soit en vue d'un remaniement parcellaire, de l'établissement d'un plan de quartier, de rectification de limites
 ou d'arrondissement d'une aire agricole, soit dans le cadre d'une procédure d'expropriation ou en raison d'une expropriation imminente;
 d) * en cas d'aliénation totale ou partielle d'un immeuble agricole ou sylvicole, à condition que le produit de l'aliénation soit utilisé dans un délai
 raisonnable pour l'acquisition d'un immeuble de remplacement exploité
@@ -1766,14 +1785,14 @@ e, le bénéfice imposable différé est déduit des dépenses d'investissement
 de l'immeuble de remplacement. *
 3
 
-34
-
-642.1
 En cas de vente forcée, l'impôt sur les gains immobiliers est assimilé à des
 frais de réalisation au sens de la loi fédérale sur la poursuite pour dette et
 faillite (LP). *
 4
 
+35
+
+642.1
 Art. 49
 
 4.2. Produit de l'aliénation
@@ -1823,14 +1842,14 @@ d) * le montant de la taxe sur la plus-value résultant de mesures d’aménagem
 Les impenses qui ont été déduites au titre de l'impôt sur le revenu et la valeur du travail du propriétaire sur son propre immeuble, qui n'a pas été soumise à l'impôt sur le revenu, ne peuvent pas être invoquées.
 2
 
-35
-
-642.1
 Les prestations d'assurances, ainsi que les indemnités versées par la
 Confédération, le canton ou les communes, que l'aliénateur n'est pas tenu
 de rembourser, sont déduites des dépenses d'investissement.
 3
 
+36
+
+642.1
 Art. 52 *
 1
 
@@ -1926,9 +1945,6 @@ L'impôt sur les gains immobiliers payé lors de l'aliénation d'actions de soci
 dès l'acquisition des actions.
 5
 
-36
-
-642.1
 L'Etat verse les deux tiers de la recette nette à la commune de situation
 des immeubles.
 6
@@ -1937,6 +1953,9 @@ des immeubles.
 
 Aucun impôt n'est perçu lorsqu'il est inférieur à 100 francs. *
 
+37
+
+642.1
 1.1.5 Impôt sur la fortune
 Art. 53
 
@@ -1986,17 +2005,15 @@ e)
 les conduites d'électricité et de gaz et les autres constructions analogues;
 f)
 les forces hydrauliques exploitées en vertu d'une concession;
-
-37
-
-642.1
 g)
+les autres concessions et ouvrages notamment les tunnels et les restauroutes.
 2
 
-les autres concessions et ouvrages notamment les tunnels et les restauroutes.
+38
 
 …
 
+642.1
 Art. 55 *
 
 2.2. Evaluation de la fortune immobilière
@@ -2030,7 +2047,8 @@ Les titres qui ne sont pas régulièrement cotés sont évalués sur la base de
 leur valeur intrinsèque et de leur valeur de rendement. La valeur de rendement sera calculée en tenant compte des risques présentés par la société.
 3
 
-Pour les participations qualifiées au sens de l'article 33d, la valeur déterminante selon les alinéas 2 et 3 est fixée à 60 pour cent. *
+Pour les participations qualifiées, soit celles qui sont au moins égales à 10
+pour cent du capital-actions ou du capital social, la valeur déterminante selon les alinéas 2 et 3 est fixée à 50 pour cent. *
 4
 
 Le bétail est estimé à la valeur unitaire (moyenne valeur vénale et valeur
@@ -2045,14 +2063,14 @@ Les créances douteuses et les droits litigieux sont évalués en tenant
 compte équitablement de la probabilité de leur recouvrement. *
 7
 
-38
-
-642.1
 Art. 56a * Evaluation des participations de collaborateur
 Les participations de collaborateur au sens de l’article 13b alinéa 1 sont
 évaluées à leur valeur vénale. Les délais de blocage sont pris en considération de manière appropriée.
 1
 
+39
+
+642.1
 Les options de collaborateur non négociables ou non cotées en bourse et
 les participations de collaborateur improprement dites au sens des articles
 13b alinéa 3 et 13c sont déclarées sans valeur fiscale au moment de l’attribution.
@@ -2104,9 +2122,6 @@ abis) * pour les personnes qui vivent en concubinage, la déduction globale de
 elles;
 b) * pour toutes les autres personnes:
 45'000 francs.
-39
-
-642.1
 Les montants exonérés sont fixés d'après la situation à la fin de la période
 fiscale ou à la fin de l'assujettissement. *
 2
@@ -2115,6 +2130,9 @@ En cas d'assujettissement partiel, les montants exonérés sont accordés
 proportionnellement.
 3
 
+40
+
+642.1
 Art. 60
 1
 
@@ -2249,10 +2267,6 @@ Fr. 1'601'000 à 1'700'000
 
 Fr. 4'845
 
-40
-
-642.1
-Classes de fortune imposable Taux en pour mille Produit de l'impôt
 Fr. 1'701'000 à 1'800'000
 
 2.9
@@ -2275,6 +2289,9 @@ Fr. 2'001'000 et au-dessus
 
 3.0
 
+41
+
+642.1
 2
 
 Les fractions inférieures à 1'000 francs sont abandonnées.
@@ -2323,9 +2340,6 @@ Le produit de l'activité indépendante se détermine d'après le résultat des
 comptes clos pendant la période fiscale.
 2
 
-41
-
-642.1
 Cette disposition s'applique également en cas de début ou de cessation de
 l'activité lucrative ou lorsque, la date de clôture de l'exercice commercial
 ayant été modifiée, celui-ci comprend un nombre de mois supérieur ou inférieur à douze.
@@ -2335,6 +2349,9 @@ Le résultat obtenu à la clôture des comptes ne subit aucune conversion en
 vue du calcul du revenu déterminant pour la période fiscale.
 4
 
+42
+
+642.1
 En cas d'assujettissement annuel, le résultat obtenu à la clôture des
 comptes ne subit pas de conversion en vue du calcul du taux. Si la durée de
 l'assujettissement et celle de l'exercice sont inférieures à douze mois, les
@@ -2368,9 +2385,6 @@ la fortune privée ou dans une entreprise ou un établissement stable sis à
 l'étranger (art. 14 al. 2).
 2
 
-42
-
-642.1
 En cas de cessation complète ou partielle de l'assujettissement ou lorsque
 le contribuable renonce à l'exercice de son activité lucrative indépendante,
 toutes les réserves latentes touchées par cet état de fait, qui n'ont pas été
@@ -2385,6 +2399,9 @@ pour la taxation ordinaire. Cet impôt est dû l'année fiscale au cours de la q
 Les bénéfices de liquidation sont soumis à un impôt annuel perçu conformément à l'alinéa 3.
 4
 
+43
+
+642.1
 Art. 64 *
 
 Epoux, enfants sous autorité parentale *
@@ -2416,9 +2433,6 @@ sont imposables dans le canton du domicile du contribuable au moment de
 leur échéance. L'article 108 alinéa 1 est par ailleurs réservé. *
 1
 
-43
-
-642.1
 L'assujettissement à raison du rattachement économique dans un autre
 canton que celui du domicile vaut pour la période fiscale entière même s'il
 est créé, modifié, ou supprimé pendant l'année. Dans ce cas, la valeur des
@@ -2445,6 +2459,9 @@ La fortune dévolue par succession à un contribuable au cours de la période
 fiscale n'est imposable qu'à partir de la date de la dévolution. *
 3
 
+44
+
+642.1
 Si les conditions d'assujettissement ne sont réalisées que durant une partie
 de la période fiscale, seul le montant d'impôt correspondant à cette durée
 est prélevé. L'article 65 alinéa 2 est réservé. *
@@ -2474,9 +2491,6 @@ L'impôt sur les gains immobiliers est dû l'année fiscale au cours de laquelle
 ce gain a été réalisé.
 1
 
-44
-
-642.1
 1.2 Imposition des personnes morales
 1.2.1 Assujettissement à l'impôt
 Art. 72
@@ -2503,6 +2517,9 @@ assimilées aux personnes morales suisses dont elles se rapprochent le plus
 par leur forme juridique et leur structure effective.
 2
 
+45
+
+642.1
 Art. 73
 
 2. Circonstances de rattachement
@@ -2527,12 +2544,7 @@ hors du canton sont assujetties à l'impôt, lorsque: *
 
 a) * elles sont associées à une entreprise établie dans le canton;
 b) * elles exploitent un établissement stable dans le canton;
-45
-
-642.1
-c) *
-
-elles sont propriétaires d'un immeuble sis dans le canton ou qu'elles
+c) * elles sont propriétaires d'un immeuble sis dans le canton ou qu'elles
 ont sur un tel immeuble des droits de jouissance réels ou des droits
 personnels assimilables économiquement à des droits de jouissance
 réels;
@@ -2551,6 +2563,9 @@ Sont notamment des établissements stables les succursales, usines, ateliers, co
 autres lieux d'exploitation des richesses du sol.
 3
 
+46
+
+642.1
 Art. 75
 
 2.3. Etendue de l'assujettissement
@@ -2576,9 +2591,6 @@ est exploité dans le pays concerné. Les dispositions prévues dans les
 conventions de double imposition sont réservées. *
 3
 
-46
-
-642.1
 Les contribuables qui ont leur siège ou leur administration effective à
 l'étranger doivent l'impôt au moins sur le bénéfice réalisé dans le canton et
 sur le capital qui y est investi.
@@ -2606,6 +2618,9 @@ L'assujettissement commence le jour de la fondation de la personne morale, de l'
 canton ou dès qu'elle y acquiert un élément imposable et ouvre un établissement stable.
 1
 
+47
+
+642.1
 En cas de transfert du siège ou de l'administration effective entre plusieurs
 cantons au cours d'une période fiscale, la personne morale est assujettie à
 l'impôt dans ces cantons pour la période fiscale entière. L'autorité de taxation est celle du canton du siège ou de l'administration effective à la fin de la
@@ -2626,9 +2641,6 @@ Le transfert temporaire de siège à l'étranger ainsi que toutes les autres mes
 du pays ne sont pas assimilés à une fin d'assujettissement. *
 5
 
-47
-
-642.1
 L'assujettissement prend fin au jour de la clôture de la liquidation de la personne morale, du déplacement de son siège ou de son administration effective hors du canton, pour autant qu'il n'existe plus de circonstances de rattachement personnelles, ou lorsque disparaît l'élément imposable dans le canton.
 6
 
@@ -2652,6 +2664,9 @@ canton, qui est déterminant. *
 Lorsqu'une personne morale est assujettie à l'impôt en raison de circonstances de rattachement économiques, les personnes chargées de la liquidation d'un établissement stable dans le canton, de l'aliénation ou de la réalisation d'immeubles sis dans le canton ou de créances garanties par un tel immeuble répondent, solidairement et jusqu'à concurrence du produit net réalisé, des impôts dus par cette personne morale.
 2
 
+48
+
+642.1
 Les membres des sociétés commerciales et d'autres communautés de personnes étrangères sans responsabilité juridique répondent solidairement
 des impôts dus par ces sociétés et communautés.
 3
@@ -2664,17 +2679,8 @@ Art. 79
 Sont exonérés de l'impôt: *
 
 a)
+b) *
 
-la Confédération et ses établissements, dans les limites fixées par la
-législation fédérale;
-b) * le canton et ses établissements, dans la mesure où ils poursuivent des
-buts d'intérêt public dans les limites de la loi cantonale; la Banque cantonale du Valais SA est soumise à tous les impôts cantonaux et communaux selon les règles valables pour les sociétés de capitaux. Elle
-est exonérée des impôts cantonaux et communaux sur le bénéfice et
-le capital proportionnellement à la part de capital de la banque détenue par le canton;
-
-48
-
-642.1
 c) *
 
 d) *
@@ -2685,12 +2691,12 @@ f) *
 
 g) *
 
-h) *
-
-i) *
-
-j) *
-
+la Confédération et ses établissements, dans les limites fixées par la
+législation fédérale;
+le canton et ses établissements, dans la mesure où ils poursuivent des
+buts d'intérêt public dans les limites de la loi cantonale; la Banque cantonale du Valais SA est soumise à tous les impôts cantonaux et communaux selon les règles valables pour les sociétés de capitaux. Elle
+est exonérée des impôts cantonaux et communaux sur le bénéfice et
+le capital proportionnellement à la part de capital de la banque détenue par le canton;
 les communes, les paroisses, les bourgeoisies ainsi que les autres collectivités territoriales du canton et leurs établissements, pour autant
 qu'ils poursuivent un but d'intérêt public;
 les institutions de prévoyance professionnelles d'entreprises qui ont
@@ -2705,19 +2711,19 @@ et l'administration de participations en capital importantes à des entreprises 
 de l'entreprise occupe une position subalterne par rapport au but d'utilité publique et que des activités dirigeantes ne sont pas exercées;
 les personnes morales qui visent des buts cultuels dans le canton ou
 sur le plan suisse, sur le bénéfice et le capital exclusivement et irrévocablement affectés à ces buts. Sont notamment exclues les sectes;
-les Etats étrangers, sur leurs immeubles suisses affectés exclusivement à l'usage direct de leurs représentations diplomatiques et consulaires, sous réserve de réciprocité;
-les entreprises de transport et d'infrastructures titulaires d'une concession de la Confédération qui reçoivent des indemnités pour cette activité ou qui doivent, du fait de leur concession, maintenir toute l'année un
-service d'importance nationale; les gains qui sont issus d'une activité
-soumise à concession et qui sont disponibles librement sont également exonérés de l'impôt; les exploitations annexes et les biens fonciers qui n'ont pas de relation nécessaire avec l'activité soumise à
-concession sont cependant exclus de cette exonération;
-les placements collectifs qui possèdent des immeubles en propriété directe sont, dans la mesure où les investisseurs sont exclusivement
-des institutions de prévoyance professionnelle au sens de la lettre d ou
-des caisses indigènes d'assurance sociale et de compensation au
-sens de la lettre e, exonérés de l'impôt.
 
 49
 
 642.1
+h) * les Etats étrangers, sur leurs immeubles suisses affectés exclusivement à l'usage direct de leurs représentations diplomatiques et consulaires, sous réserve de réciprocité;
+i) * les entreprises de transport et d'infrastructures titulaires d'une concession de la Confédération qui reçoivent des indemnités pour cette activité ou qui doivent, du fait de leur concession, maintenir toute l'année un
+service d'importance nationale; les gains qui sont issus d'une activité
+soumise à concession et qui sont disponibles librement sont également exonérés de l'impôt; les exploitations annexes et les biens fonciers qui n'ont pas de relation nécessaire avec l'activité soumise à
+concession sont cependant exclus de cette exonération;
+j) * les placements collectifs qui possèdent des immeubles en propriété directe sont, dans la mesure où les investisseurs sont exclusivement
+des institutions de prévoyance professionnelle au sens de la lettre d ou
+des caisses indigènes d'assurance sociale et de compensation au
+sens de la lettre e, exonérés de l'impôt.
 Les personnes morales mentionnées à l'alinéa 1 lettres b, c et i sont cependant soumises aux impôts sur les immeubles qui ne servent pas à la réalisation de leur but directement, mais comme valeurs de placement, sur les
 exploitations commerciales ainsi que sur les redevances hydro-électriques;
 les déductions correspondant à une charge hypothécaire normale de l'immeuble sont autorisées. L'impôt sur le bénéfice est prélevé conformément à
@@ -2743,6 +2749,9 @@ l'impôt sur les bénéfices en capital lors de la réalisation des réserves la
 dispose de la force. L'impôt sur le bénéfice est prélevé conformément à l'article 93. *
 5
 
+50
+
+642.1
 1.2.2 Imposition du bénéfice
 Art. 80
 1
@@ -2752,6 +2761,9 @@ L'impôt sur le bénéfice a pour objet le bénéfice net.
 Art. 81
 1
 
+1. Objet de l'impôt
+1.1. Principe
+
 1.2. Détermination du bénéfice net
 a) En général
 
@@ -2759,16 +2771,8 @@ Le bénéfice net imposable comprend:
 
 a)
 
-50
-
-1. Objet de l'impôt
-1.1. Principe
-
 le solde du compte de résultat, compte tenu du solde reporté de l'exercice précédent;
-
-642.1
 b)
-
 tous les prélèvements opérés sur le résultat commercial avant le calcul
 du solde du compte de résultat, qui ne servent pas à couvrir les dépenses justifiées par l'usage commercial, tels que les frais d'acquisition, de production ou d'amélioration d'actifs immobilisés, les amortissements et les provisions qui ne sont pas justifiés par l'usage commercial, les versements aux fonds de réserve, la libération du capital
 propre avec des fonds appartenant à la personne morale, les distributions ouvertes ou dissimulées de bénéfice et les avantages procurés à
@@ -2788,6 +2792,9 @@ compte de résultats se détermine d'après l'alinéa 1 qui est applicable par
 analogie. *
 2
 
+51
+
+642.1
 Art. 82
 1
 
@@ -2808,10 +2815,6 @@ les rabais, escomptes, ristournes et bonifications accordés pour des livraisons
 les compagnies d'assurance à la répartition entre leurs assurés;
 d) * les impôts fédéraux, cantonaux et communaux, mais non les amendes
 fiscales;
-
-51
-
-642.1
 e) * les frais de formation et de perfectionnement à des fins professionnelles du personnel de l'entreprise, frais de reconversion compris.
 Ne font pas partie des charges commerciales justifiées par l'usage commercial les commissions occultes, au sens du droit pénal suisse, qui ont été
 versées à des agents publics suisses ou étrangers. *
@@ -2829,6 +2832,10 @@ b)
 les augmentations du capital ensuite d'une dévolution d'hérédité, d'un
 legs ou d'une donation;
 c) * le transfert du siège, de l'administration, d'une entreprise ou d'un établissement à l'intérieur de la Suisse, à condition qu'il n'y ait ni aliénation ni réévaluation comptable.
+
+52
+
+642.1
 Art. 84 *
 
 d) Restructurations
@@ -2850,10 +2857,6 @@ une restructuration ou à une concentration assimilable à une fusion;
 d) * en cas de transfert à une société fille suisse, d'exploitations ou de parties distinctes d'exploitation ainsi que d'actifs immobilisés. On entend
 par une société fille une société de capitaux ou une coopérative dont
 20 pour cent au moins du capital-actions ou du capital social appartiennent à la société de capitaux ou à la coopérative transférante.
-
-52
-
-642.1
 Les réserves latentes transférées à une société fille selon l'alinéa 1 lettre d
 font l'objet d'une procédure de rappel d'impôt prévue aux articles 158 et 159
 si, dans un délai de cinq ans suivant la restructuration, la société fille aliène
@@ -2870,6 +2873,9 @@ parties distinctes d'exploitation ainsi que des actifs immobilisés d'exploitati
 à une société fille au sens de l'alinéa 1 lettre d est réservé.
 3
 
+53
+
+642.1
 Lorsqu’une société de capitaux ou une société coopérative transfère une
 participation à une société du même groupe sise à l’étranger, l’imposition de
 la différence entre la valeur déterminante pour l’impôt sur le bénéfice et la
@@ -2899,9 +2905,6 @@ avait dans une société de capitaux ou une société coopérative dont elle rep
 sur le plan fiscal; un éventuel bénéfice comptable sur la participation est im posable.
 7
 
-53
-
-642.1
 Art. 85
 
 e) Remploi
@@ -2917,6 +2920,9 @@ En cas de remplacement de participations, les réserves latentes peuvent
 participation pendant un an au moins. *
 2
 
+54
+
+642.1
 Les amortissements sur participations qui sont en relation avec des distributions antérieures de bénéfices ne sont pas considérés comme justifiés par
 l'usage commercial. *
 3
@@ -2949,9 +2955,6 @@ des cotisations des membres.
 Les fonds de placement (art. 72 al. 1 let. c) sont soumis à l'impôt sur le bénéfice pour le rendement des immeubles qu'ils possèdent en propriété directe. *
 3
 
-54
-
-642.1
 Art. 88
 
 h) Imputation des pertes
@@ -2970,6 +2973,9 @@ et qui ne sont pas des apports, au sens de l'article 83 lettre a.
 Les alinéas 1 et 2 sont applicables en cas de transfert de siège ou de l'ad ministration effective à l'intérieur de la Suisse. *
 3
 
+55
+
+642.1
 Art. 88a * Brevets et droits comparables: Définitions
 1
 
@@ -3007,9 +3013,6 @@ les rapports protégés en vertu d’une disposition d’exécution de la loi
 sur l’agriculture du 28 avril 1998;
 les droits étrangers correspondant aux droits visés aux lettres a à e.
 
-55
-
-642.1
 Art. 88b * Brevets et droits comparables: Imposition
 Si le contribuable en fait la demande, le bénéfice net provenant de brevets
 et de droits comparables est pris en compte dans le calcul du bénéfice net
@@ -3022,6 +3025,9 @@ Le bénéfice net provenant de brevets et de droits comparables qui sont inclus 
 la rémunération de la marque.
 2
 
+56
+
+642.1
 Lorsque le bénéfice net provenant de brevets et de droits comparables est
 imposé pour la première fois à un taux réduit, les dépenses de recherche et
 de développement qui ont déjà été prises en compte lors de périodes fiscales antérieures, ainsi qu’une éventuelle déduction au sens de l’article 88e,
@@ -3042,8 +3048,6 @@ c)
 d)
 e)
 
-56
-
 le calcul du bénéfice net provenant de brevets et de droits comparables imposable à un taux réduit, notamment le quotient Nexus;
 l’application de la réglementation aux produits qui ne présentent que
 de faibles différences entre eux et se fondent sur les mêmes brevets et
@@ -3052,7 +3056,6 @@ les obligations en matière de documentation;
 le début et la fin de l’imposition réduite, et
 le traitement des pertes provenant de brevets et de droits comparables.
 
-642.1
 Art. 88c * Détermination du bénéfice net. Déclaration de réserves latentes
 au début de l’assujettissement
 Si le contribuable déclare des réserves latentes au début de l’assujettissement, y compris la plus-value qu’il a créée lui-même, ces réserves ne sont
@@ -3074,6 +3077,9 @@ taux appliqué sur le plan fiscal à l’amortissement des valeurs patrimoniales
 concernées.
 3
 
+57
+
+642.1
 La plus-value créée par le contribuable lui-même qui est déclarée doit être
 amortie dans un délai de 10 ans.
 4
@@ -3096,9 +3102,6 @@ plus les dépenses de recherche et de développement justifiées par l’usage
 commercial.
 1
 
-57
-
-642.1
 Sont réputées recherche et développement la recherche scientifique et l’innovation fondée sur la science au sens de l’article 2 de la loi fédérale sur
 l’encouragement de la recherche et de l’innovation.
 2
@@ -3120,6 +3123,9 @@ Si le mandant des travaux de recherche et de développement est habilité à
 effectuer la déduction, le mandataire n’a droit à aucune déduction à ce titre.
 4
 
+58
+
+642.1
 Art. 88f *
 
 Limites de la réduction fiscale
@@ -3159,9 +3165,6 @@ Le taux de l'impôt peut être majoré dans les cas particuliers en lien avec
 les relations internationales. *
 5
 
-58
-
-642.1
 Art. 90
 
 2.2. Sociétés de participations
@@ -3182,6 +3185,9 @@ d'une autre société;
 elle détient des droits de participations d'une valeur vénale d'un million
 de francs au moins.
 
+59
+
+642.1
 Art. 91
 
 b) Rendement des participations
@@ -3221,10 +3227,6 @@ a)
 dans la mesure où le produit de l'aliénation est supérieur au coût d'investissement. Les corrections de valeurs et les amortissements effectués sur le coût d'investissement des participations de 10 pour cent au
 moins sont ajoutés au bénéfice imposable dans la mesure où ils ne
 sont plus justifiés;
-
-59
-
-642.1
 b) * si la participation aliénée était égale à 10 pour cent au moins du capital-actions ou du capital social d'une autre société ou si elle avait un
 droit fondé sur 10 pour cent au moins du bénéfice et des réserves
 d'une autre société et que la société de capitaux ou la société coopérative l'a détenue pendant un an au moins. Si la participation tombe
@@ -3236,6 +3238,9 @@ diminution de la réduction. L'économie d'impôt est injustifiée lorsque les b
 des participations sont en relation de cause à effet. *
 5
 
+60
+
+642.1
 En ce qui concerne les sociétés mères de banques d'importance systémique au sens de l'article 7 alinéa 1 de la loi sur les banques (LB), ne sont
 pas pris en compte pour le calcul du rendement net au sens de l'alinéa 1 les
 frais de financement relatifs aux emprunts suivants et la créance inscrite au
@@ -3266,9 +3271,6 @@ placement qui possèdent des immeubles en propriété directe (art. 72 al. 1
 let. b et c) est de 4 pour cent du bénéfice net. Le bénéfice net n'est pas imposé lorsqu'il n'atteint pas 20'000 francs. *
 1
 
-60
-
-642.1
 Les placements collectifs de capitaux qui possèdent des immeubles en
 propriété directe sont soumis à l'impôt sur le bénéfice pour le rendement de
 leurs immeubles en propriété directe, conformément à l'alinéa 1. *
@@ -3286,6 +3288,9 @@ Art. 94
 
 L'impôt sur le capital a pour objet le capital propre.
 
+61
+
+642.1
 Art. 95
 
 1.2. Sociétés de capitaux et coopératives
@@ -3322,9 +3327,6 @@ Le capital propre imposable du canton, des communes municipales, des
 bourgeoisies, des associations, fondations et autres personnes morales correspond à leur fortune nette, déterminée conformément aux dispositions applicables aux personnes physiques. *
 1
 
-61
-
-642.1
 Les fonds de placement sont assujettis à l'impôt sur le capital pour les immeubles en propriété directe conformément au premier alinéa. *
 2
 
@@ -3348,6 +3350,9 @@ Le Grand Conseil peut modifier les taux prévus à l'alinéa 1 jusqu'à 0.5 pour
 mille maximum. *
 2
 
+62
+
+642.1
 Le montant d’impôt sur le capital propre afférent aux droits de participation
 visés à l’article 90, aux brevets et droits comparables visés à l’article 88a
 ainsi qu’aux prêts à moyen et long termes consentis à des sociétés affiliées,
@@ -3379,11 +3384,8 @@ immeubles sans défalcation de dettes. L’article 54 s’applique par analogie.
 
 2
 
-62
-
 Le taux de l'impôt foncier est de 0.8 pour mille. *
 
-642.1
 1.2.5 Impôt minimum
 Art. 102
 
@@ -3408,6 +3410,9 @@ compris le produit des capitaux, mais à l'exclusion des bénéfices en capital
 et des autres recettes extraordinaires.
 1
 
+63
+
+642.1
 Pour les banques, les recettes brutes comprennent notamment les intérêts
 actifs, les commissions et les courtages et, pour les compagnies d'assurance vie, les trois quarts des primes ou cotisations encaissées.
 2
@@ -3438,9 +3443,6 @@ sur l'impôt minimum, sont fixés pour chaque période fiscale.
 
 La période fiscale correspond à l'exercice commercial.
 
-63
-
-642.1
 Chaque année civile, à l'exception de l'année de fondation, les comptes
 doivent être clos et un bilan et un compte de résultat établis. Les comptes
 doivent être également clos en cas de transfert du siège, de l'administration
@@ -3467,6 +3469,9 @@ constituées au moyen de bénéfices non encore imposés sont imposées
 avec le bénéfice net du dernier exercice. *
 3
 
+64
+
+642.1
 Art. 107
 
 3. Détermination du capital propre et de l'impôt foncier
@@ -3482,9 +3487,6 @@ L'impôt foncier est calculé sur la valeur fiscale des immeubles existant au
 31 décembre. *
 2
 
-64
-
-642.1
 1.3 Imposition à la source des personnes physiques et morales
 1.3.1 Personnes physiques domiciliées ou en séjour au regard du droit
 fiscal
@@ -3528,6 +3530,9 @@ si l’un d’eux a la nationalité suisse ou est au bénéfice d’un permis d�
 
 …*
 
+65
+
+642.1
 1.3.2 Principes d'imposition *
 Art. 108a * Prestations imposables *
 1
@@ -3538,16 +3543,12 @@ a) *
 b) *
 c) *
 d) *
-
-…
-…
-…
-…
-
-65
-
-642.1
 2
+
+…
+…
+…
+…
 
 Sont soumis à l’impôt à la source: *
 
@@ -3582,6 +3583,9 @@ pour charges de famille et les déductions accordées en cas d’activité lucra
 cantonal des contributions publie le montant des différents forfaits. *
 3
 
+66
+
+642.1
 L’Administration fédérale des contributions (AFC) fixe avec les cantons de
 manière uniforme, d’une part, comment notamment le 13 e salaire, les gratifications, les horaires variables, le travail rémunéré à l’heure, le travail à
 temps partiel ou l’activité lucrative accessoire ainsi que les prestations au
@@ -3592,9 +3596,6 @@ de tarif, d’adaptation ou de correction rétroactive des salaires ainsi que de
 prestations fournies avant ou après l’engagement. *
 4
 
-66
-
-642.1
 Art. 108c * Taxation ordinaire ultérieure obligatoire *
 Les personnes imposées à la source en vertu de l’article 108 alinéa 1 sont
 soumises à une taxation ordinaire ultérieure: *
@@ -3633,6 +3634,9 @@ La taxation ordinaire ultérieure s’applique jusqu’à la fin de l’assujett
 
 Le montant de l’impôt perçu à la source est imputé sans intérêts. *
 
+67
+
+642.1
 Art. 108d * Taxation ordinaire ultérieure sur demande *
 Les personnes imposées à la source en vertu de l’article 108 alinéa 1 qui
 ne remplissent aucune des conditions fixées à l’article 108c alinéa 1
@@ -3648,9 +3652,6 @@ La demande doit avoir été déposée au plus tard le 31 mars de l’année suiv
 avoir demandé la taxation ordinaire ultérieure au moment du dépôt de la déclaration de départ. *
 3
 
-67
-
-642.1
 A défaut d’une taxation ordinaire ultérieure sur demande, l’impôt à la
 source se substitue aux impôts fédéral, cantonal et communal sur le revenu
 de l’activité lucrative perçus selon la procédure ordinaire. Aucune déduction
@@ -3681,6 +3682,9 @@ Le débiteur de la prestation imposable est responsable du paiement de
 l'impôt à la source. *
 3
 
+68
+
+642.1
 Le débiteur de la prestation imposable reçoit une commission de perception de 2 pour cent du montant total de l’impôt à la source. Pour les presta tions en capital, la commission de perception s’élève à 1 pour cent du montant total de l’impôt à la source, mais au plus à 50 francs par prestation en
 capital en ce qui concerne l’impôt à la source de la Confédération, des cantons et des communes. La commission de perception est réduite à 1 pour
 cent si le débiteur de la prestation imposable utilise le décompte sur support
@@ -3690,9 +3694,6 @@ papier. L'autorité fiscale compétente peut supprimer la commission de percepti
 Art. 108f * …
 Art. 108g * …
 Art. 108h * …
-68
-
-642.1
 Art. 108i * …
 Art. 108j * …
 1.3.3 Personnes physiques qui ne sont ni domiciliées ni en séjour en
@@ -3713,6 +3714,9 @@ ayant son siège ou un établissement stable en Suisse; les marins travaillant
 à bord de navires de haute mer sont exemptés de cet impôt. *
 2
 
+69
+
+642.1
 Art. 109a * Artistes, sportifs et conférenciers
 S'ils sont domiciliés à l'étranger, les artistes tels que les artistes de théâtre,
 de cinéma, de radio, de télévision, de spectacles de variétés et les musiciens, ainsi que les sportifs et conférenciers, doivent l'impôt sur le revenu de
@@ -3729,6 +3733,7 @@ Le taux de l'impôt s'élève à:
 a)
 b)
 c)
+d)
 
 4 pour cent pour le canton et 4 pour cent pour la commune pour des
 recettes journalières jusqu'à 200 francs;
@@ -3736,12 +3741,6 @@ recettes journalières jusqu'à 200 francs;
 recettes journalières de 201 à 1000 francs;
 8 pour cent pour le canton et 8 pour cent pour la commune pour des
 recettes journalières de 1001 à 3000 francs;
-
-69
-
-642.1
-d)
-
 10 pour cent pour le canton et 10 pour cent pour la commune pour des
 recettes journalières de plus de 3001 francs.
 
@@ -3768,6 +3767,9 @@ rémunérations qui leur sont versés. Il en va de même si ces rémunérations
 sont versées à un tiers.
 1
 
+70
+
+642.1
 Les personnes domiciliées à l'étranger, qui sont membres de l'administration ou de la direction d'entreprises étrangères ayant un établissement
 stable dans le canton, doivent l'impôt sur les tantièmes, les jetons de présence, les indemnités fixes, participations de collaborateur et autres rémunérations similaires qui leur sont versés par l'intermédiaire de l'établissement
 stable.
@@ -3788,9 +3790,6 @@ Le taux de l'impôt est fixé à 7,5 pour cent du revenu brut pour le canton et
 à 7,5 pour cent pour la commune.
 2
 
-70
-
-642.1
 Art. 109d * Bénéficiaires de prestations de prévoyance découlant de rapports de travail de droit public
 Les personnes domiciliées à l'étranger qui, ensuite d'une activité pour le
 compte d'autrui régie par le droit public, reçoivent des pensions, des retraites ou d'autres prestations d'un employeur ou d'une caisse de prévoyance ayant son siège en Valais doivent l'impôt sur ces prestations. Les
@@ -3818,6 +3817,9 @@ fournies selon des formes reconnues de prévoyance individuelle liée, avec
 siège ou établissement stable dans le canton, doivent l'impôt sur ces prestations. Les prestations en capital sont imposées conformément à l’article 33b.
 1
 
+71
+
+642.1
 2
 
 Les taux de l'impôt cantonal sont fixés à:
@@ -3843,9 +3845,6 @@ vertu de l’article 13d.
 L’impôt est fixé à 10 pour cent du montant de l’avantage appréciable en argent pour le canton et à 10 pour cent pour la commune.
 2
 
-71
-
-642.1
 Art. 109g * Impôt pris en considération
 L’impôt à la source se substitue aux impôts fédéral, cantonal et communal
 sur le revenu de l’activité lucrative perçus selon la procédure ordinaire. Aucune déduction ultérieure supplémentaire n’est accordée.
@@ -3876,6 +3875,9 @@ Le Département fédéral des finances précise, en collaboration avec les
 cantons, les conditions fixées à l’alinéa 1 et règle la procédure.
 3
 
+72
+
+642.1
 Art. 109i * Taxation ordinaire ultérieure d’office
 En cas de situation problématique manifeste, notamment en ce qui
 concerne les déductions forfaitaires calculées dans le taux d’imposition à la
@@ -3894,19 +3896,14 @@ Le débiteur des prestations imposables a l’obligation:
 
 a)
 b)
+c) *
 
-72
+d)
 
 de retenir l'impôt dû à l'échéance des prestations en espèces et de
 prélever auprès du contribuable l'impôt dû sur les autres prestations;
 de remettre au contribuable une attestation indiquant le montant de la
 retenue;
-
-642.1
-c) *
-
-d)
-
 de verser périodiquement l'impôt à l'autorité fiscale compétente, d'établir à son intention les relevés y relatifs, ce par voie électronique, et de
 lui permettre de consulter tous les documents utiles au contrôle de la
 perception de l'impôt;
@@ -3929,6 +3926,9 @@ peut supprimer la commission de perception si le débiteur de la prestation
 imposable viole les obligations de procédure.
 4
 
+73
+
+642.1
 1.3.4 Perception dans les relations intercantonales et
 intercommunales *
 Art. 110 * Compétence territoriale *
@@ -3939,10 +3939,6 @@ comme suit: *
 a) * pour les travailleurs définis à l’article 108: selon le droit du canton dans
 lequel le travailleur est domicilié ou en séjour au regard du droit fiscal
 à l’échéance de la prestation imposable;
-
-73
-
-642.1
 b) * pour les personnes définies aux articles 109 et 109b, 109d, 109e,
 109f: selon le droit du canton dans lequel le débiteur de la prestation
 imposable est domicilié ou séjourne au regard du droit fiscal ou selon
@@ -3975,6 +3971,10 @@ l’assujettissement;
 c) * pour les travailleurs au sens de l’alinéa 2: le canton dans lequel le
 contribuable séjournait à la semaine à la fin de la période fiscale ou de
 l’assujettissement.
+
+74
+
+642.1
 Art. 110a * Relations intercantonales *
 Le canton compétent pour la taxation en vertu de l’article 110 alinéa 4 a
 droit aux montants d’impôt à la source retenus par d’autres cantons au cours
@@ -3987,11 +3987,8 @@ judiciaire pour le prélèvement de l’impôt à la source. *
 
 3
 
-74
-
 …*
 
-642.1
 Art. 110b * Assujettissement dans les relations intercommunales *
 Le Service cantonal des contributions perçoit la totalité des impôts retenus
 à la source (impôt fédéral, cantonal, communal) et les répartit.
@@ -4018,6 +4015,9 @@ ses travaux de perception un dédommagement de 3 pour cent des impôts
 communaux encaissés.
 1
 
+75
+
+642.1
 1.4 Impôt sur les successions et donations
 Art. 111
 
@@ -4033,9 +4033,6 @@ suite d'une donation (art. 239-252 CO).
 
 …*
 
-75
-
-642.1
 Art. 112
 1
 
@@ -4061,8 +4058,11 @@ d'Etat la compétence de conclure des conventions de réciprocité;
 h) * sur les attributions effectuées en faveur de sociétés culturelles et sportives sans but lucratif.
 2
 
+76
+
 …*
 
+642.1
 Art. 113
 
 1.3. Conditions de temps et de lieu
@@ -4078,11 +4078,8 @@ celle-ci est sise dans le canton. *
 
 3
 
-76
-
 …*
 
-642.1
 Art. 114
 
 2. Perception
@@ -4130,10 +4127,11 @@ Le taux est celui qui correspond au degré de parenté entre le défunt ou le
 donateur et le nu-propriétaire.
 2
 
+77
+
+642.1
 Art. 116
 1
-
-2.3. Taux
 
 Le taux de l'impôt est de:
 
@@ -4141,16 +4139,15 @@ a)
 b)
 c)
 d)
+2
+
+2.3. Taux
 
 10 pour cent pour les parts attribuées dans la parentèle des pères et
 mères;
 15 pour cent pour les parts attribuées dans la parentèle des grandsparents;
 20 pour cent pour les parts attribuées dans la parentèle des arrièregrands-parents;
 25 pour cent pour les autres attributions.
-77
-
-642.1
-2
 
 Les dispositions de l'article 112 demeurent réservées.
 
@@ -4194,6 +4191,9 @@ Moyennant l'accord du contribuable et du Conseil d'Etat, l'impôt sur les
 successions et donations peut être acquitté au moyen de biens culturels.
 1
 
+78
+
+642.1
 Est réputé bien culturel tout bien meuble tel qu'oeuvre d'art, livre, objet de
 collection ou document dans la mesure où il présente une haute valeur artistique, historique ou scientifique.
 2
@@ -4209,9 +4209,6 @@ Il n'est pas nécessaire que le bien dont la mise en paiement est proposée
 fasse partie de la succession ou de la donation soumise à l'impôt.
 5
 
-78
-
-642.1
 La part communale est rétrocédée en espèces par le canton. A la demande de la commune, elle peut être rétrocédée au moyen de biens culturels.
 6
 
@@ -4234,6 +4231,9 @@ et administratives suisses, pour autant qu'une loi fédérale ou cantonale le
 prévoie expressément.
 2
 
+79
+
+642.1
 Art. 121
 
 1.2. Collaboration entre autorités
@@ -4255,9 +4255,6 @@ l'application de la présente loi aux autorités chargées de son exécution qui
 en font la demande.
 1
 
-79
-
-642.1
 Les organes des corporations et établissements auxquels ont été déléguées des tâches incombant à une administration publique sont assimilés,
 dans le cadre de cette délégation, aux autorités mentionnées à l'alinéa 1.
 2
@@ -4291,6 +4288,9 @@ Les offres de preuves du contribuable doivent être acceptées, pour autant
 qu'elles concernent des faits importants pour la taxation.
 1
 
+80
+
+642.1
 Art. 125
 
 2.3. Notification
@@ -4312,9 +4312,6 @@ Art. 126
 Le contribuable est autorisé à se faire représenter contractuellement devant les autorités d'application de la présente loi, pour autant que les circonstances ne requièrent pas sa collaboration personnelle.
 1
 
-80
-
-642.1
 Toute personne ayant l'exercice des droits civils et jouissant de ses droits
 civiques peut valablement représenter le contribuable. Le représentant doit
 justifier de ses pouvoirs de représentation.
@@ -4348,6 +4345,9 @@ Sous réserve des articles 159 et 210, le droit de procéder à la taxation se
 prescrit par cinq ans dès la fin de la période fiscale.
 1
 
+81
+
+642.1
 2
 
 La prescription ne court pas ou elle est suspendue:
@@ -4371,17 +4371,13 @@ a)
 
 b)
 c)
+d)
 
 lorsque l'autorité prend une mesure tendant à fixer ou faire valoir la
 créance d'impôt et en informe le contribuable ou une personne solidairement responsable avec lui du paiement de l'impôt;
 lorsque le contribuable ou une personne solidairement responsable
 avec lui reconnaît expressément la dette d'impôt;
 lorsqu'une demande en remise d'impôt est déposée;
-81
-
-642.1
-d)
-
 lorsqu'une poursuite pénale est introduite ensuite de soustraction d'impôt consommée ou de délit fiscal.
 
 La prescription du droit de procéder à la taxation est acquise dans tous les
@@ -4416,6 +4412,9 @@ une taxation complète et exacte, en collaboration avec le contribuable.
 Elles peuvent s'adjoindre des experts, procéder à des inspections et examiner les comptabilités et les pièces justificatives sur place.
 2
 
+82
+
+642.1
 Art. 131a * Situation des époux dans la procédure
 Les époux qui vivent en ménage commun sont considérés comme un seul
 contribuable. Ils exercent conjointement les droits et obligations que leur
@@ -4435,9 +4434,6 @@ Toute communication que l'autorité fiscale fait parvenir à des contribuables
 mariés qui vivent en ménage commun est adressée aux époux conjointement. *
 4
 
-82
-
-642.1
 Art. 132
 
 1.2. Devoirs du contribuable
@@ -4469,12 +4465,17 @@ b) Annexes
 Les personnes physiques doivent joindre à leur déclaration notamment:
 
 a)
+
+des certificats de salaire concernant tous les revenus provenant d'une
+activité lucrative dépendante;
+
+83
+
+642.1
 b)
 
 c)
 
-des certificats de salaire concernant tous les revenus provenant d'une
-activité lucrative dépendante;
 des attestations au sujet des prestations obtenues en qualité de
 membre de l'administration ou d'un autre organe d'une personne morale;
 l'état complet des titres et des créances, ainsi que l'état complet des
@@ -4495,9 +4496,6 @@ privés concernant la période fiscale.
 Le mode de tenue et de conservation de ces documents est régi par les articles 957 à 958f du Code des obligations. *
 3
 
-83
-
-642.1
 Pour la taxation de l’impôt sur le bénéfice, les sociétés de capitaux et les
 sociétés coopératives doivent en outre indiquer, à la fin de la période fiscale
 ou de l’assujettissement, le montant de leur capital propre. Ce capital propre
@@ -4526,6 +4524,9 @@ A la demande du contribuable, les tiers doivent lui remettre les attestations
 exigées par l'autorité de taxation comme pièces justificatives de la déclaration ou de la réclamation.
 1
 
+84
+
+642.1
 Lorsque, malgré sommation, le contribuable ne produit pas les attestations
 mentionnées à l'alinéa 1, l'autorité fiscale peut les exiger directement du
 tiers. Le secret professionnel prévu par la loi demeure réservé.
@@ -4543,23 +4544,20 @@ Doivent produire une attestation à l'autorité de taxation pour chaque période
 1
 
 a)
-b)
-c)
-
-84
 
 les personnes morales, sur les prestations versées aux membres de
 l'administration ou d'autres organes;
+b)
 les fondations, sur les prestations faites à leurs bénéficiaires;
+c)
 les sociétés de personnes, sur les parts des associés au revenu et à la
 fortune de la société, sur leurs autres créances envers la société, ainsi
 que sur tout élément présentant un intérêt pour leur taxation;
-
-642.1
 d) * les institutions de prévoyance professionnelle et de la prévoyance individuelle liée, sur les prestations fournies à leurs preneurs de prévoyance ou bénéficiaire;
 e) * les fonds de placement, sur tous les éléments déterminants pour l'imposition des immeubles détenus en propriété directe et leur Rendement;
 f) * les employeurs, sur les avantages appréciables en argent dérivant de
 participations de collaborateur proprement dites ainsi que sur l'attribution et l'exercice d'options de collaborateur;
+g) * les caisses de chômage, sur les prestations versées à leurs assurés.
 2
 
 Un double de l'attestation doit être adressé au contribuable. *
@@ -4576,6 +4574,9 @@ Elle effectue la taxation d'office sur la base d'une appréciation consciencieus
 coefficients expérimentaux, l'évolution de fortune et le train de vie du contribuable peuvent être pris en considération. *
 2
 
+85
+
+642.1
 Art. 138
 
 2.2. Notification
@@ -4593,9 +4594,6 @@ des travaux de recherche, pour l'envoi de photocopies et d'attestations de
 type fiscal. Les montants sont fixés par un arrêté du Conseil d'Etat.
 1
 
-85
-
-642.1
 Art. 139
 
 3. Réclamation
@@ -4625,6 +4623,9 @@ lorsque la réclamation est déposée le dernier jour du délai auprès de l'aut
 tombe un samedi, un dimanche ou un jour férié officiel, il est reporté au pre mier jour ouvrable qui suit.
 1
 
+86
+
+642.1
 La réclamation adressée à une autorité incompétente doit être transmise à
 l'autorité de taxation compétente. Le délai de réclamation est considéré
 comme respecté, lorsque la réclamation a été déposée, le dernier jour du
@@ -4653,9 +4654,6 @@ Aucune suite n'est donnée au retrait de la réclamation, s'il apparaît que la
 taxation était inexacte.
 3
 
-86
-
-642.1
 Art. 142
 
 3.4. Décision
@@ -4676,6 +4674,10 @@ une grave infraction à ses obligations de procédure.
 1.6.3 Procédure de taxation de l'impôt sur les gains immobiliers
 Art. 143 * …
 Art. 144 * …
+
+87
+
+642.1
 Art. 145
 
 2. Impôt sur les gains immobiliers
@@ -4703,9 +4705,6 @@ Les dispositions relatives à la procédure de taxation ordinaire s'appliquent
 par analogie.
 5
 
-87
-
-642.1
 1.6.4 Voie de droit en cas de perception de l'impôt à la source *
 Art. 146
 
@@ -4730,8 +4729,11 @@ rende une décision relative à l’existence et l’étendue de l’assujettiss
 
 4
 
+88
+
 Il est tenu d’opérer la retenue jusqu’à l’entrée en force de la décision. *
 
+642.1
 Lorsque le débiteur de la prestation imposable a opéré une retenue insuffisante ou n’en a effectué aucune et que l’autorité de taxation n’est pas en
 mesure de recouvrer ultérieurement cet impôt auprès du débiteur, elle peut
 obliger le contribuable à acquitter l’impôt à la source dû. Le droit du débiteur
@@ -4750,9 +4752,6 @@ Les autorités fiscales peuvent exiger que le contribuable qui a son domicile
 ou son siège à l’étranger désigne un représentant en Suisse.
 1
 
-88
-
-642.1
 Les personnes qui demandent une taxation ordinaire ultérieure en application de l’article 109h doivent fournir les documents requis et indiquer une
 adresse de notification en Suisse. A défaut d’une telle adresse ou si
 l’adresse indiquée perd sa validité pendant la procédure de taxation, l’autorité compétente impartit au contribuable un délai approprié pour l’indication
@@ -4778,6 +4777,9 @@ sont présumées avoir un pouvoir de représentation de tous les héritiers et
 légataires.
 3
 
+89
+
+642.1
 Art. 148
 
 2. Donation
@@ -4793,9 +4795,6 @@ Art. 149
 Pour le surplus, le règlement définira la procédure de taxation et de perception de l'impôt sur les successions et les donations.
 1
 
-89
-
-642.1
 1.6.6 Procédure de recours
 Art. 150
 
@@ -4821,13 +4820,12 @@ Art. 151a * …
 Art. 151b * …
 Art. 152 * …
 Art. 152a * …
-Art. 152b * …
-Art. 152c * …
-Art. 153 * …
-
 90
 
 642.1
+Art. 152b * …
+Art. 152c * …
+Art. 153 * …
 Art. 153a *
 2
 
@@ -4866,6 +4864,9 @@ révision qu'il invoque au cours de la procédure ordinaire, en y apportant le
 soin qui pouvait raisonnablement être exigé de lui.
 2
 
+91
+
+642.1
 Art. 155
 
 1.2. Délai
@@ -4885,9 +4886,6 @@ S'il existe un motif de révision, l'autorité annule la décision ou le prononc
 antérieur et statue à nouveau.
 2
 
-91
-
-642.1
 Le rejet de la demande de révision et la nouvelle décision ou le nouveau
 prononcé peuvent être attaqués par les mêmes voies de droit que la décision ou le prononcé antérieur.
 3
@@ -4927,6 +4925,9 @@ et que l'autorité fiscale en a admis l'évaluation, un rappel d'impôt est excl
 même si cette évaluation était insuffisante.
 2
 
+92
+
+642.1
 Le rappel d'impôt est perçu sans intérêts en cas de dénonciation spontanée au sens des articles 203ss. *
 3
 
@@ -4945,9 +4946,6 @@ de délit fiscal comporte également l'ouverture de la procédure de rappel
 d'impôt.
 2
 
-92
-
-642.1
 Le droit de procédure au rappel de l'impôt s'éteint 15 ans après la fin de la
 période fiscale à laquelle il se rapporte. *
 3
@@ -4983,6 +4981,9 @@ qu'il collabore sans réserve avec l'administration pour déterminer les
 éléments de la fortune et du revenu soustraits; et
 qu'il s'efforce d'acquitter le rappel d'impôt dû.
 
+93
+
+642.1
 Le rappel d'impôt est calculé sur les trois périodes fiscales précédant l'année du décès conformément aux dispositions sur la taxation ordinaire. Il est
 perçu sans intérêts.
 2
@@ -4998,9 +4999,6 @@ L'exécuteur testamentaire ou l'administrateur de la succession peuvent
 La responsabilité pour le paiement du rappel d'impôt est régie par les articles 9 et 10.
 5
 
-93
-
-642.1
 Art. 160 * Inventaire
 Un inventaire officiel est établi en cas de décès du contribuable lorsqu'il y a
 des indices de soustraction fiscale.
@@ -5034,23 +5032,27 @@ b)
 c)
 4
 
-les autres impôts pas mentionnés aux alinéas 1 et 2;
-les rappels d'impôts;
-les amendes.
-
 L'impôt est échu, dans tous les cas:
 
 a)
 b)
+
+94
+
+les autres impôts pas mentionnés aux alinéas 1 et 2;
+les rappels d'impôts;
+les amendes.
+le jour où le contribuable qui entend quitter durablement le pays, prend
+des dispositions en vue de son départ;
+lors de la réquisition de la radiation du registre du commerce d'une
+personne morale assujettie à l'impôt;
+
+642.1
 c)
 
 d)
 e)
 
-le jour où le contribuable qui entend quitter durablement le pays, prend
-des dispositions en vue de son départ;
-lors de la réquisition de la radiation du registre du commerce d'une
-personne morale assujettie à l'impôt;
 dès qu'un contribuable étranger (art. 3, 4 et 74) cesse d'avoir une exploitation commerciale ou une participation à une exploitation commerciale suisse, un établissement stable situé en Suisse, un immeuble sis
 en Suisse ou une créance garantie par un immeuble sis en Suisse;
 lors de l'ouverture de la faillite du contribuable;
@@ -5061,9 +5063,6 @@ le contribuable n'a reçu, à cette date, qu'un calcul provisoire de l'impôt ou
 qu'il a déposé une réclamation ou un recours contre la taxation.
 5
 
-94
-
-642.1
 Art. 162
 
 2. Perception de l'impôt
@@ -5103,6 +5102,9 @@ Le Conseil d'Etat fixe un intérêt rémunératoire pour les versements effectu�
 Les contribuables sont informés, par publication officielle, des termes généraux d'échéance et des délais de paiement, ainsi que des offices d'encaissement.
 3
 
+95
+
+642.1
 Art. 164
 
 2.3. Intérêt de retard et sommation
@@ -5120,9 +5122,6 @@ Art. 164a * 2.4. Décompte final
 Lorsque la taxation est effectuée, un décompte final est notifié au contribuable.
 1
 
-95
-
-642.1
 Les paiements opérés jusque-là sont imputés sur l'impôt dû selon la taxation.
 2
 
@@ -5158,6 +5157,9 @@ Le Département des finances détermine les conditions auxquelles il n'est
 pas compté d'intérêt pour des raisons d'économie ou par simplification administrative.
 7
 
+96
+
+642.1
 Art. 164b * 2.5. Décision en matière de perception
 Le contribuable peut adresser à l'autorité de perception contre la décision
 sur les intérêts une réclamation écrite dans les 30 jours qui suivent la notification.
@@ -5173,9 +5175,6 @@ cantonal contre la décision sur réclamation dans les 30 jours dès sa notifica
 Les règles de procédure en matière de taxation, de réclamation et de recours s'appliquent par analogie.
 4
 
-96
-
-642.1
 Art. 165
 
 2.6. Exécution forcée
@@ -5216,6 +5215,9 @@ lorsque les conditions auxquelles elles sont subordonnées ne sont pas ou
 plus remplies.
 3
 
+97
+
+642.1
 Art. 166a * 2.8. Emoluments dans la procédure de perception
 Le Service cantonal des contributions perçoit dans le cadre des mesures
 de la procédure de perception des émoluments administratifs pour l'envoi
@@ -5233,9 +5235,6 @@ le dénuement ou qui, pour toute autre raison, se trouve dans une situation
 telle que leur paiement aurait pour lui des conséquences très dures.
 1
 
-97
-
-642.1
 La demande de remise, motivée par écrit et accompagnée des preuves nécessaires, doit être adressée à l'autorité cantonale compétente.
 2
 
@@ -5273,6 +5272,9 @@ droit qu'une décision de taxation. Le droit à la restitution s'éteint dix ans
 après la fin de l'année au cours de laquelle a eu lieu le paiement. *
 3
 
+98
+
+642.1
 Art. 168a * Remboursement des impôts
 Les impôts restitués aux époux vivant en ménage commun peuvent être
 versés à l'un ou à l'autre. Ils peuvent être remboursés par compensation sur
@@ -5287,14 +5289,11 @@ compensation est aussi autorisée :
 a)
 b)
 
-98
-
 sur des tranches, des bordereaux provisoires ou définitifs des deux
 époux;
 à raison de la moitié sur des tranches, des bordereaux provisoires ou
 définitifs de chacun des deux époux.
 
-642.1
 Art. 169
 
 5.
@@ -5333,6 +5332,9 @@ L'action en contestation du cas de séquestre, prévue à l'article 279 de la lo
 fédérale sur la poursuite pour dettes et la faillite, est irrecevable.
 2
 
+99
+
+642.1
 Art. 171
 
 5.3. Radiation du registre du commerce
@@ -5348,9 +5350,6 @@ Toute réquisition de la radiation d'une personne morale ou d'une succursale d'e
 S'il n'est pas fait opposition dans les dix jours dès l'invitation, suite est donnée à la réquisition de radiation.
 3
 
-99
-
-642.1
 En cas d'opposition, la radiation ne peut être opérée. L'opposition doit être
 retirée dès que l'impôt est acquitté, que des sûretés sont fournies, ou qu'une
 décision définitive et exécutoire de l'autorité compétente établit que la
@@ -5384,16 +5383,16 @@ a)
 b)
 c)
 d)
-e) *
-f) *
+100
 
 l'impôt sur la fortune immobilière et son rendement;
 l'impôt foncier;
 l'impôt sur les gains immobiliers;
 l'impôt sur les successions et donations;
-les contributions de plus-value et les taxes de raccordement;
-l'impôt sur le capital immobilier et son rendement.
 
+642.1
+e) * les contributions de plus-value et les taxes de raccordement;
+f) * l'impôt sur le capital immobilier et son rendement.
 Cette hypothèque prime toute autre charge. Les impôts et taxes communaux sont garantis à rang égal. *
 2
 
@@ -5404,13 +5403,10 @@ L’hypothèque légale s’éteint si elle n’est pas inscrite au registre fon
 a)
 b)
 
-100
-
 dans les quatre mois à compter de l'exigibilité de la créance sur laquelle elle se fonde;
 au plus tard dans les deux ans à compter de la naissance de la
 créance.
 
-642.1
 Dans la procédure tendant à faire valoir l'hypothèque légale, le propriétaire
 actuel de l'immeuble dispose des mêmes voies de droit que le contribuable
 dans la procédure de taxation ordinaire. *
@@ -5448,6 +5444,9 @@ A l'exception des dispositions ci-après, les impôts communaux se perçoivent s
 cantonaux correspondants.
 1
 
+101
+
+642.1
 De même, les décisions prises pour l'impôt cantonal en matière d'assujettissement, de taxation, de rappel d'impôt, de procédure et d'amendes sont
 également valables pour l'impôt communal.
 2
@@ -5466,16 +5465,10 @@ dans la commune. *
 Sont exonérés de l'impôt personnel:
 
 a) * un des conjoints mariés non séparés de corps;
-
-101
-
-642.1
 b)
-c)
-
 les personnes qui sont à la charge d'autrui;
+c)
 les apprentis et étudiants majeurs, ainsi que les personnes qui ne disposent d'aucune fortune ni revenu personnels.
-
 Art. 178 * 3. Taux de l'impôt sur le revenu
 1
 
@@ -5569,6 +5562,13 @@ Taux en pour cent Produit de l'impôt
 
 11'160
 
+102
+
+642.1
+Classes de revenu imposable
+
+Taux en pour cent Produit de l'impôt
+
 120'100 à 130'000
 
 9.4
@@ -5617,13 +5617,6 @@ Taux en pour cent Produit de l'impôt
 
 20'000
 
-102
-
-642.1
-Classes de revenu imposable
-
-Taux en pour cent Produit de l'impôt
-
 200'100 et plus
 
 10.0
@@ -5650,6 +5643,10 @@ l'abattement prévu à la lettre a. Cette déduction se réduit de 2’000
 francs par tranches de 1’500 francs dépassant un revenu net imposable de 20’000 francs. La déduction tombe dès que le revenu net imposable dépasse 33’500 francs;
 c) * les déductions prévues aux lettres a et b ne sont pas accordées aux
 personnes vivant en union libre.
+
+103
+
+642.1
 Les communes appliquent suivant leurs besoins un coefficient aux taux de
 base ci-dessus prévus; ce coefficient ne sera pas inférieur à 1 ni supérieur à
 1.5.
@@ -5665,9 +5662,6 @@ lieu après un renchérissement négatif se fait sur la base du dernier barème
 adapté.
 5
 
-103
-
-642.1
 Si la situation financière de la commune l'exige, le législatif communal peut
 décider de ne pas atténuer ou d'atténuer partiellement la progression à
 froid. *
@@ -5702,9 +5696,13 @@ L'impôt sur le bénéfice des sociétés de capitaux et des sociétés coopéra
 1
 
 a)
-b)
+104
 
 2,75 pour cent jusqu'à concurrence de 250'000 francs;
+
+642.1
+b)
+
 6,75 pour cent de 250'001 francs et plus.
 
 L’impôt ne peut cependant être inférieur au taux de 2,75 pour cent avant les
@@ -5713,9 +5711,6 @@ Le taux de l'impôt peut être majoré dans des cas particuliers en lien avec
 les relations internationales. *
 2
 
-104
-
-642.1
 Art. 181 * 6. Impôt foncier
 Objet et calcul
 La Commune perçoit annuellement un impôt foncier sur tous les immeubles situés sur son territoire, calculé sur la valeur fiscale au 31 dé cembre, sans défalcation des dettes, aux taux de 1 pour mille pour les personnes physiques et de 1,25 pour mille pour les personnes morales. Sont
@@ -5758,6 +5753,9 @@ Art. 183
 Les registres d'impôt communaux peuvent être consultés par les contribuables de la commune pendant la période de dépôt des comptes communaux.
 1
 
+105
+
+642.1
 En dehors de cette période, le contribuable qui veut consulter le registre
 d'impôt doit justifier d'un intérêt particulier suffisant et adresser une requête
 écrite au conseil communal.
@@ -5771,9 +5769,6 @@ La décision du Conseil d'Etat est susceptible de recours auprès de la Cour
 de droit fiscal du Tribunal cantonal. *
 4
 
-105
-
-642.1
 2.2 Répartitions intercommunales de l'impôt
 Art. 184
 
@@ -5815,18 +5810,18 @@ loi: *
 a)
 b)
 
+106
+
 lorsqu'il s'agit de faciliter l'établissement dans le canton d'entreprises
 industrielles, d'aménagements hydroélectriques et touristiques;
 dans le cadre de zones artisanales, industrielles ou commerciales intercommunales.
 
+642.1
 En cas de désaccord entre les communes intéressées quant au principe
 d'adhérer à une telle convention ou quant aux modalités de répartition, le
 Conseil d'Etat tranche en dernière instance.
 2
 
-106
-
-642.1
 Art. 187
 
 2.3. Revenu agricole
@@ -5866,6 +5861,9 @@ L'impôt sur le revenu et la fortune des immeubles sis dans le canton appartenan
 La fortune commerciale ou industrielle est répartie selon la valeur des actifs localisés dans chaque commune.
 5
 
+107
+
+642.1
 Art. 189 * 2.5. Changement de domicile
 En cas de transfert, à l'intérieur du canton, du domicile au regard du droit
 fiscal, les conditions de l'assujettissement à raison du rattachement personnel sont réalisées pour la période fiscale en cours dans la commune de domicile à la fin de cette période. Toutefois, les prestations en capital au sens
@@ -5873,9 +5871,6 @@ de l'article 33b alinéa 1 sont imposables dans la commune du domicile du
 contribuable au moment de leur échéance. L'article 110b est par ailleurs réservé.
 1
 
-107
-
-642.1
 L'assujettissement à raison du rattachement économique dans une autre
 commune que celle du domicile s'étend à la période fiscale entière, même
 s'il est créé, modifié ou supprimé pendant l'année. Dans ce cas, la valeur
@@ -5918,13 +5913,13 @@ Service cantonal des contributions. Si celui-ci admet le principe de la réparti
 aux communes intéressées qui doivent sans tarder notifier un bordereau calculé sur cette base.
 1
 
+108
+
+642.1
 En cas de désaccord, la procédure de réclamation et de recours telle que
 prévue aux articles 139 à 142 et 150 à 153b est ouverte aussi bien aux com munes qu'au contribuable. *
 2
 
-108
-
-642.1
 2.3 Perception de l'impôt
 Art. 193
 
@@ -5955,11 +5950,12 @@ Art. 197 * …
 Art. 198 * …
 Art. 199 * …
 Art. 200 * …
-Art. 201 * …
 
 109
 
 642.1
+Art. 201 * …
+
 4 Dispositions pénales
 Art. 202
 
@@ -6012,12 +6008,12 @@ par négligence, obtient une restitution d'impôt illégale ou une remise d'imp�
 injustifiée, est puni d'une amende. *
 1
 
-En règle générale, l'amende est fixée au montant simple de l'impôt soustrait. Si la faute est légère, l'amende peut être réduite au tiers de son montant; si la faute est grave, elle peut être triplée.
-2
-
 110
 
 642.1
+En règle générale, l'amende est fixée au montant simple de l'impôt soustrait. Si la faute est légère, l'amende peut être réduite au tiers de son montant; si la faute est grave, elle peut être triplée.
+2
+
 Lorsque le contribuable dénonce spontanément et pour la première fois
 une soustraction d'impôt, il est renoncé à la poursuite pénale (dénonciation
 spontanée non punissable), à condition: *
@@ -6066,6 +6062,9 @@ les conditions prévues à l'article 203 alinéa 3 lettres a et b sont remplies,
 est renoncé à la poursuite pénale et la responsabilité solidaire est supprimée. *
 3
 
+111
+
+642.1
 Art. 205a * Dissimulation ou distraction des biens successoraux dans la
 procédure d'inventaire
 Celui qui, en sa qualité d'héritier, de représentant des héritiers, d'exécuteur
@@ -6075,9 +6074,6 @@ dessein de les soustraire à l'inventaire, celui qui incite à un tel acte ou y
 prête son assistance ou l'aura favorisé, sera puni d'une amende.
 1
 
-111
-
-642.1
 L'amende est de 10'000 francs au plus; elle est de 50'000 francs au plus
 dans les cas graves ou en cas de récidive.
 2
@@ -6118,6 +6114,9 @@ Les alinéas 1 à 3 s'appliquent par analogie aux collectivités et établisseme
 personnalité juridique. *
 4
 
+112
+
+642.1
 Art. 206a * Dénonciation spontanée d'une personne morale
 Lorsqu'une personne morale assujettie à l'impôt dénonce spontanément et
 pour la première fois une soustraction d'impôt commise dans son exploitation commerciale, il est renoncé à la poursuite pénale (dénonciation spontanée non punissable), à condition:
@@ -6126,15 +6125,11 @@ pour la première fois une soustraction d'impôt commise dans son exploitation c
 a)
 b)
 c)
-
-112
+2
 
 qu'aucune autorité fiscale n'en ait connaissance;
 que la personne concernée collabore sans réserve avec l'administration pour déterminer le montant du rappel d'impôt; et
 qu'elle s'efforce d'acquitter le rappel d'impôt dû.
-
-642.1
-2
 
 La dénonciation spontanée non punissable peut également être déposée:
 
@@ -6177,7 +6172,9 @@ Lorsque la personne contribuable décède, aucune amende n'est perçue. *
 2
 
 …*
+113
 
+642.1
 Le contribuable marié qui vit en ménage commun avec sa conjointe ou son
 conjoint ne répond que de la soustraction des éléments imposables qui lui
 sont propres. L'article 205 est réservé. Le seul fait de contresigner la déclaration d'impôts commune n'est pas constitutif d'une infraction au sens de
@@ -6190,9 +6187,6 @@ qu'il n'était pas en mesure d'empêcher la soustraction. S'il y parvient, l'aut
 époux sera puni s'il avait soustrait des éléments imposables lui appartenant. *
 4
 
-113
-
-642.1
 Le rappel d'impôt selon les articles 158 et 159 et la sanction selon l'article
 205 sont réservés. *
 5
@@ -6234,14 +6228,14 @@ l'article 139 alinéa 1, ni sous la menace d'une amende en cas de violation
 d'une obligation de procédure. *
 2
 
+114
+
+642.1
 Les frais provoqués par des mesures spéciales d'instruction (expertise
 comptable, rapports d'experts, etc.) sont en principe, à la charge de la personne reconnue coupable de soustraction d'impôt; ils peuvent également
 être mis à la charge de la personne qui a obtenu un non-lieu, lorsqu'elle a induit l'autorité fiscale à ouvrir une procédure de soustraction par son comportement fautif ou qu'elle a considérablement compliqué ou ralenti l'instruction.
 3
 
-114
-
-642.1
 Art. 210 * 1.6. Prescription de la poursuite pénale *
 La poursuite de la violation d'obligations de procédure se prescrit par 3 ans
 et celle de la tentative de soustraction par 6 ans, à compter de la clôture définitive de la procédure au cours de laquelle la violation d'obligations de procédure ou la tentative de soustraction a été commise. *
@@ -6277,6 +6271,9 @@ d'une contravention est réglée par les articles 163 alinéa 1, 170 à 174, et
 leur prescription, par l'article 130, appliqués par analogie.
 2
 
+115
+
+642.1
 Art. 212
 
 2. Délits.
@@ -6296,9 +6293,6 @@ avec sursis peut être assortie d’une amende de 10'000 francs au plus. *
 
 La répression de la soustraction d'impôt demeure réservée.
 
-115
-
-642.1
 Les dispositions générales du code pénal sont applicables, sous réserve
 de prescriptions légales contraires. *
 4
@@ -6343,6 +6337,9 @@ devant le Tribunal fédéral selon les articles 78 à 81 de la loi du 17 juin 20
 sur le Tribunal fédéral. *
 3
 
+116
+
+642.1
 Art. 214a * Prescription de la poursuite pénale *
 La poursuite pénale des délits fiscaux se prescrit par 15 ans à compter du
 jour où le délinquant a commis sa dernière infraction. *
@@ -6352,9 +6349,6 @@ La prescription ne court plus si un jugement de première instance a été
 rendu avant l’échéance du délai de prescription. *
 2
 
-116
-
-642.1
 Art. 215
 
 3. Code pénal
@@ -6388,6 +6382,9 @@ Les services fiscaux communaux accrédités collaborent contre rémunération au
 le département concerné et la Fédération des Communes Valaisannes, soumis à l'approbation du Conseil d'Etat. *
 3
 
+117
+
+642.1
 Art. 217
 
 1.2. Surveillance
@@ -6410,9 +6407,7 @@ ordonner des mesures d'instruction, dans des cas d'espèce, ou les
 prendre de son propre chef, si cela se révèle nécessaire;
 demander, dans des cas d'espèce, que la taxation et la décision sur
 réclamation lui soient également notifiées.
-117
 
-642.1
 Art. 218
 
 1.3. Autorités de taxation
@@ -6440,6 +6435,9 @@ consultative. La commission peut s'adjoindre des experts. Elle consulte les
 communes intéressées qui le demandent. *
 3
 
+118
+
+642.1
 Pour les impôts sur les gains immobiliers, sur les successions et donations
 et à la source: L'autorité de taxation et de réclamation est le Service cantonal de contributions. *
 4
@@ -6461,12 +6459,10 @@ physiques, pour les impôts cantonaux des personnes morales, pour
 l'impôt sur les gains immobiliers, pour l'impôt sur les successions et
 donations, pour l'impôt à la source (article 108): le Service cantonal
 des contributions;
-118
-
-642.1
 b) * pour les impôts communaux sur le revenu et la fortune des personnes
 physiques, pour les impôts communaux des personnes morales, pour
 l'impôt foncier et pour l'impôt communal sur les chiens: les administrations communales.
+c) * pour l'impôt communal sur les chiens: les administrations communales.
 2
 
 Autorités pour la remise des impôts:
@@ -6497,6 +6493,9 @@ Département des finances.
 Autorité pour la répartition intercommunale: le Service cantonal des contributions.
 4
 
+119
+
+642.1
 Autorité pour la péréquation financière intercommunale: l'Inspection cantonale des finances.
 5
 
@@ -6523,9 +6522,7 @@ la procédure et la juridiction administratives (LPJA). *
 4
 
 …*
-119
 
-642.1
 5
 
 …*
@@ -6560,6 +6557,9 @@ Les teneurs des registres et leurs substituts sont nommés par le Conseil
 d'Etat, le conseil communal consulté.
 2
 
+120
+
+642.1
 L'Etat et la commune répondent solidairement envers les tiers, et à égalité
 entre eux, du dommage causé intentionnellement ou par négligence dans la
 tenue du cadastre. Le recours contre le fonctionnaire en faute est réservé.
@@ -6590,9 +6590,6 @@ La décision du Conseil d'Etat est susceptible de recours auprès de la Cour
 de droit fiscal du Tribunal cantonal. *
 4
 
-120
-
-642.1
 Les dispositions de la loi sur la procédure et la juridiction administratives
 sont applicables aux procédures de recours. *
 5
@@ -6628,7 +6625,9 @@ territoire de la commune;
 le registre d'impôt contenant la liste des contribuables qui ont dans la
 commune leur domicile fiscal principal avec un relevé sommaire de la
 fortune et du revenu imposables.
+121
 
+642.1
 Le Département des finances édicte les prescriptions nécessaires à la tenue et à la mise à jour de ces registres.
 2
 
@@ -6647,9 +6646,6 @@ Les mutations d'immeubles sont requises par les soins des notaires et des
 teneurs des registres suivant les prescriptions spéciales en la matière.
 3
 
-121
-
-642.1
 6 Dispositions diverses
 Art. 226
 
@@ -6680,6 +6676,9 @@ propriétés, mais au maximum 75 pour cent des coûts des travaux déterminant l
 Les dispositions de la loi concernant la perception des contributions de propriétaires fonciers aux frais d'équipements et aux frais d'autres ouvrages publics du 15 novembre 1988 sont applicables. *
 2
 
+122
+
+642.1
 En garantie du paiement des contributions de plus-values dues en vertu du
 premier alinéa ou de lois spéciales, les communes peuvent requérir l'inscription au registre foncier d'une hypothèque qui prime toute charge autre que
 les impôts sur les immeubles qui ont été revalorisés par l'exécution de
@@ -6694,9 +6693,6 @@ Art. 229
 Dans chaque commune il existe un fonctionnaire responsable de l'encaissement des impôts communaux et de toutes les prestations en argent revenant à la commune.
 1
 
-122
-
-642.1
 Plusieurs communes peuvent s'entendre pour désigner un seul fonctionnaire chargé de l'encaissement.
 2
 
@@ -6728,6 +6724,10 @@ arrêté par celui-ci dans le cadre du budget. *
 
 Art. 233 * …
 Art. 234 * …
+
+123
+
+642.1
 Art. 235 * …
 Art. 235a * Réserve de la loi sur les subventions
 Les dispositions de la loi cantonale sur les subventions du 13 novembre
@@ -6737,9 +6737,6 @@ applicables dans la mesure où elles ne sont pas contraires à la loi sur les
 subventions.
 1
 
-123
-
-642.1
 Art. 236
 
 11. Déductions sociales et taux
@@ -6779,6 +6776,9 @@ La modification ou l'augmentation importante de l'activité de l'entreprise peut
 être assimilée à une nouvelle fondation. *
 1
 
+124
+
+642.1
 Le Conseil d'Etat fixe la durée d'exonération et les conditions auxquelles
 l'exonération est subordonnée. L'exonération ne peut être accordée pour
 une durée supérieure à dix ans. La période d'exonération tient notamment
@@ -6794,9 +6794,6 @@ Le Conseil d'Etat perçoit pour chaque décision d'exonération un droit de
 sceau de 100 à 10'000 francs. *
 4
 
-124
-
-642.1
 Afin de soutenir la recherche et le développement, les entreprises innovantes notamment issues des Hautes écoles sises en Valais peuvent bénéficier d’une exonération fiscale totale pour la première année où elles réalisent un bénéfice imposable et pour les 4 années suivantes, mais au maximum dans les 10 ans à compter de la fondation. *
 5
 
@@ -6828,6 +6825,9 @@ bénéficie d'une réduction de 75 pour cent si la société est dissoute. L'art
 106, alinéa 3, n'est pas applicable.
 1
 
+125
+
+642.1
 L'impôt sur l'excédent de liquidation obtenu par l'actionnaire est réduit dans
 la même proportion.
 2
@@ -6836,9 +6836,6 @@ La liquidation et la radiation de la société immobilière doivent intervenir a
 plus tard au 31 décembre 2003. *
 3
 
-125
-
-642.1
 Lorsque l'actionnaire acquiert d'une société immobilière d'actionnaires-locataires, en propriété par étages et contre cession de ses droits de participation, la part de l'immeuble dont l'usage est lié aux droits cédés, l'impôt sur le
 bénéfice en capital réalisé par la société est réduit de 75 pour cent si la société a été fondée avant le 1 er janvier 1995. En outre, le transfert de l'immeuble à l'actionnaire doit être inscrit au registre foncier au plus tard au 31
 décembre 2003. A ces conditions, l'impôt sur l'excédent de liquidation obtenu par l'actionnaire est réduit dans la même proportion. *
@@ -6859,6 +6856,9 @@ Pour les participations détenues avant le 1er janvier 2000, les valeurs déterm
 est clos pendant l'année civile 1997, sont considérées comme coût d'investissement.
 2
 
+126
+
+642.1
 Si une société de capitaux ou une société coopérative transfère une participation qu'elle détenait avant le 1er janvier 2000 à une société du même
 groupe sise à l'étranger et que cette participation est égale à 20 pour cent
 au moins du capital-actions ou du capital social d'une autre société, la différence entre la valeur déterminante pour l'impôt sur le bénéfice et la valeur
@@ -6870,9 +6870,6 @@ ou encore si elle est liquidée. La société de capitaux ou la société coopé
 imposée est dissoute sans incidence fiscale le 31 décembre 2006.
 3
 
-126
-
-642.1
 Si l'exercice commercial se termine après l'entrée en vigueur de la présente loi, l'impôt sur le bénéfice net est fixé pour cet exercice commercial
 selon le nouveau droit.
 4
@@ -6900,6 +6897,9 @@ Les gains de loterie et d'autres institutions semblables réalisés en 1999 et
 2000 sont imposables selon l'article 33a.
 1
 
+127
+
+642.1
 Art. 241a * Assurances de capitaux financées au moyen d'une prime
 unique
 L'article 16 alinéa l lettre a s'applique aux assurances de capitaux acquittées au moyen d'une prime unique et conclues après le 31 décembre
@@ -6912,9 +6912,6 @@ En cas de début d'assujettissement des personnes physiques en 2001 et
 l'assujettissement, calculé sur 12 mois.
 1
 
-127
-
-642.1
 Art. 241c * Rapports intercantonaux
 Il est renvoyé au droit fédéral pour les problèmes qui se posent dans les
 rapports intercantonaux, en particulier dans les relations entre les cantons
@@ -6947,6 +6944,9 @@ mars 2007 de la loi fédérale du 14 décembre 1990 sur l'harmonisation des
 impôts directs des cantons et des communes.
 1
 
+128
+
+642.1
 2
 
 …*
@@ -6957,10 +6957,6 @@ Pour les personnes physiques imposées d'après la dépense au 31 décembre 2015
 1
 
 Art. 241h * …
-
-128
-
-642.1
 Art. 242
 
 2. Dispositions abrogatoires
@@ -6994,6 +6990,9 @@ Les excédents de pertes des exercices 1995 à 2000 peuvent être compensés ave
 encore été pris en considération lors du calcul du revenu imposable des années précédentes.
 1
 
+129
+
+642.1
 La moyenne des excédents de pertes des exercices 1995 et 1996 peut
 être reportée sur l'année fiscale 2004, à condition qu'elle n'ait pas encore
 été prise en considération lors du calcul du revenu imposable des années
@@ -7006,9 +7005,6 @@ lors d'un exercice clos au cours de cette période sont soumis à un impôt annu
 ils ont été acquis.
 1
 
-129
-
-642.1
 Sont en particulier considérés comme revenus extraordinaires les prestations en capital, les revenus non périodiques de fortune et les revenus extraordinaires provenant d'une activité lucrative indépendante.
 2
 
@@ -7041,6 +7037,9 @@ déjà entrées en force sont révisées en faveur du contribuable conformément
 aux articles 154 et suivants. Le dépôt de la déclaration d'impôts vaut demande en révision.
 1
 
+130
+
+642.1
 2
 
 Sont considérées comme des charges extraordinaires:
@@ -7048,8 +7047,9 @@ Sont considérées comme des charges extraordinaires:
 a)
 
 b)
+c)
 
-130
+3
 
 les frais d'entretien d'immeubles, y compris pour les immeubles faisant
 partie de la fortune commerciale et pour les immeubles faisant partie
@@ -7057,12 +7057,6 @@ de la fortune privée qui sont principalement utilisés à des fins commerciales
 chaque année le montant de la déduction forfaitaire;
 les cotisations de l'assuré versées à des institutions de prévoyance
 professionnelle pour le rachat d'années de cotisation;
-
-642.1
-c)
-
-3
-
 les frais de maladie, d'accident, d'invalidité, de perfectionnement et de
 reconversion professionnels ainsi que les prestations bénévoles versées à des personnes morales qui sont exonérées des impôts en raison de leur but d'intérêt public ou de pure utilité publique, dans la mesure où ils dépassent les frais déjà pris en compte.
 
@@ -7092,13 +7086,13 @@ formulaire permettant la saisie des données concernant leurs déclarations
 fiscales.
 3
 
+131
+
+642.1
 Art. 252 *
 Les articles 244 à 251 s'appliquent de manière analogique pour l'impôt fédéral direct.
 1
 
-131
-
-642.1
 T1 Dispositions transitoires de la modification du 12.03.2020 *
 Art. T1-1 * Disposition transitoire relative à l’adaptation aux dispositions générales du Code pénal
 Le nouveau droit de la prescription des contraventions et des délits fiscaux
@@ -7124,6 +7118,9 @@ fondée sur les articles 92 et 92a de l’ancien droit, sont pris en compte dans
 le calcul de la limitation de la réduction fiscale visée à l’articles 88f.
 3
 
+132
+
+642.1
 Art. T1-3 * Disposition transitoire relative au calcul de l'impôt: Sociétés de
 capitaux et sociétés coopératives (art. 89)
 Pour la période fiscale de l’entrée en vigueur de l’article 89 (année n) et
@@ -7136,8 +7133,6 @@ a)
 
 b)
 
-132
-
 pour l’année fiscale de l’entrée en vigueur de la modification (année n):
 1.
 2,25 pour cent jusqu'à concurrence de 150'000 francs,
@@ -7149,7 +7144,6 @@ pour l’année n+1:
 2.
 6,65 pour cent de 200'001 francs et plus.
 
-642.1
 L’impôt ne peut cependant être inférieur au taux de 2,25 pour cent avant
 les déductions prévues aux articles 88b, 88e et T1-2.
 2
@@ -14538,7 +14532,7 @@ Entrée en vigueur
 01.01.2025
 01.01.2025
 01.01.2024
-01.01.2024
+01.01.2026
 
 Elément
 Art. 150 al. 1
@@ -14595,7 +14589,7 @@ Art. 20 al. 1, l)
 Art. 22 al. 1, a)
 Art. 29 al. 1, b)
 Art. 29 al. 1, c)
-Art. 29 al. 1, i)
+Art. 29 al. 1, g)
 
 Modification
 modifié
@@ -14770,41 +14764,27 @@ Adoption
 12.09.2024
 
 Entrée en vigueur
-01.01.2025
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2024
 01.01.2025
+01.01.2026
 01.01.2024
-01.01.2025
-01.01.2025
-01.01.2025
+01.01.2026
 01.01.2024
+01.01.2026
 01.01.2024
+01.01.2026
 01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
+01.01.2026
+01.01.2026
 01.01.2024
 01.01.2024
 01.01.2025
 01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
+01.01.2026
 01.01.2025
 01.01.2025
 01.01.2025
@@ -14814,28 +14794,54 @@ Entrée en vigueur
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2025
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
 01.01.2025
 01.01.2025
 01.01.2025
 01.01.2024
 01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
+01.01.2026
 01.01.2024
 01.01.2024
 
 Elément
+Art. 29 al. 1, g), 1.
+Art. 29 al. 1, g), 2.
+Art. 29 al. 1, g), 2.1.
+Art. 29 al. 1, g), 2.2.
+Art. 29 al. 1, i)
 Art. 29 al. 1, l)
+Art. 29 al. 2
 Art. 31 al. 1, c)
+Art. 31 al. 1, h)
 Art. 31 al. 1, i)
+Art. 31 al. 1, j)
 Art. 32 al. 1
+Art. 32 al. 2
 Art. 32 al. 3, c)
+Art. 32 al. 3, d)
+Art. 33c al. 1
 Art. 33c al. 2
 Art. 33d
 Art. 48 al. 4
 Art. 50 al. 1
+Art. 56 al. 4
 Art. 59 al. 1, a)
 Art. 59 al. 1, abis)
 Art. 59 al. 1, b)
@@ -14867,30 +14873,30 @@ Art. 112 al. 1, b)
 Art. 112 al. 1, g)
 Art. 136 al. 1
 Art. 136 al. 1, f)
+Art. 136 al. 1, g)
 Art. 164a al. 6, d)
 Art. 164a al. 6, e)
-Art. 174 al. 1, e)
-Art. 174 al. 1, f)
-Art. 177 al. 1
-Art. 177 al. 2, a)
-Art. 180a al. 2
-Art. 181 al. 2
-Art. 188 al. 1
-Art. 218 al. 3
-Art. 219 al. 1, a)
-Art. 227 al. 1
-Art. 227 al. 2
-Art. 236 al. 1
-Annexe A1
 
 Modification
+abrogé
+abrogé
+abrogé
+abrogé
 modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 abrogé
+modifié
 modifié
 modifié
 modifié
@@ -14924,19 +14930,7 @@ modifié
 modifié
 modifié
 modifié
-modifié
 introduit
-modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 introduit
 
@@ -14998,6 +14992,89 @@ RO/AGS 2024-152
 RO/AGS 2024-152
 
 167
+
+642.1
+Adoption
+12.09.2024
+12.09.2024
+12.09.2024
+12.09.2024
+12.09.2024
+12.09.2024
+12.09.2024
+12.09.2024
+12.09.2024
+12.09.2024
+12.09.2024
+12.09.2024
+12.09.2024
+12.09.2024
+
+168
+
+Entrée en vigueur
+01.01.2024
+01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2026
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.2024
+
+Elément
+Art. 174 al. 1, e)
+Art. 174 al. 1, f)
+Art. 177 al. 1
+Art. 177 al. 2, a)
+Art. 180a al. 2
+Art. 181 al. 2
+Art. 188 al. 1
+Art. 218 al. 3
+Art. 219 al. 1, a)
+Art. 219 al. 1, c)
+Art. 227 al. 1
+Art. 227 al. 2
+Art. 236 al. 1
+Annexe A1
+
+Modification
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+
+Source publication
+RO/AGS 2024-152
+RO/AGS 2024-152
+RO/AGS 2024-152
+RO/AGS 2024-152
+RO/AGS 2024-152
+RO/AGS 2024-152
+RO/AGS 2024-152
+RO/AGS 2024-152
+RO/AGS 2024-152
+RO/AGS 2024-152
+RO/AGS 2024-152
+RO/AGS 2024-152
+RO/AGS 2024-152
+RO/AGS 2024-152
 
 642.1
 
@@ -15154,8 +15231,6 @@ Art. 3 al. 2, f)
 
 introduit
 
-168
-
 Source publication
 RO/AGS 1976 f 203,
 262 | d 205, 272
@@ -15207,6 +15282,8 @@ RO/AGS 2020-065,
 2020-066
 RO/AGS 2020-065,
 2020-066
+
+169
 
 642.1
 Elément
@@ -15381,6 +15458,8 @@ Art. 12 al. 2
 
 modifié
 
+170
+
 Source publication
 RO/AGS 2020-065,
 2020-066
@@ -15438,8 +15517,6 @@ RO/AGS 1986 f 18,
 BO/Abl. 29/2000,
 51/2000
 
-169
-
 642.1
 Elément
 Art. 12 al. 3
@@ -15448,6 +15525,92 @@ Adoption
 Entrée en vigueur Modification
 26.09.1986 01.01.1987
 modifié
+
+Source publication
+RO/AGS 1986 f 18,
+221 | d 19, 234
+modifié
+BO/Abl. 29/2000,
+51/2000
+modifié
+BO/Abl. 39/2012,
+5/2013
+modifié
+BO/Abl. 15/2016
+modifié
+BO/Abl. 29/2000,
+51/2000
+modifié
+BO/Abl. 39/2010
+introduit
+BO/Abl. 39/2012,
+5/2013
+introduit
+BO/Abl. 39/2012,
+5/2013
+introduit
+BO/Abl. 39/2012,
+5/2013
+introduit
+BO/Abl. 39/2012,
+5/2013
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+BO/Abl. 29/2000,
+51/2000
+modifié
+BO/Abl. 49/2007
+modifié
+RO/AGS 1986 f 18,
+221 | d 19, 234
+abrogé
+BO/Abl. 49/2007
+modifié
+BO/Abl. 29/2000,
+51/2000
+introduit
+BO/Abl. 29/2000,
+51/2000
+introduit
+BO/Abl. 49/2007
+introduit
+BO/Abl. 49/2007
+introduit
+RO/AGS 2020-065,
+2020-066
+révisé totalement BO/Abl. 28/2005
+révisé totalement BO/Abl. 39/2010
+modifié
+BO/Abl. 29/2000,
+51/2000
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+BO/Abl. 29/2000,
+51/2000
+modifié
+RO/AGS 1986 f 18,
+221 | d 19, 234
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+BO/Abl. 29/2000,
+51/2000
+modifié
+BO/Abl. 29/2000,
+51/2000
+modifié
+BO/Abl. 49/2007
+abrogé
+RO/AGS 1992 f 141,
+359 | d 149, 379
+introduit
+BO/Abl. 29/2000,
+51/2000
 
 Art. 13 al. 1
 
@@ -15555,93 +15718,7 @@ Art. 16 al. 1, d)
 
 27.06.2000 01.01.2001
 
-170
-
-Source publication
-RO/AGS 1986 f 18,
-221 | d 19, 234
-modifié
-BO/Abl. 29/2000,
-51/2000
-modifié
-BO/Abl. 39/2012,
-5/2013
-modifié
-BO/Abl. 15/2016
-modifié
-BO/Abl. 29/2000,
-51/2000
-modifié
-BO/Abl. 39/2010
-introduit
-BO/Abl. 39/2012,
-5/2013
-introduit
-BO/Abl. 39/2012,
-5/2013
-introduit
-BO/Abl. 39/2012,
-5/2013
-introduit
-BO/Abl. 39/2012,
-5/2013
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-BO/Abl. 29/2000,
-51/2000
-modifié
-BO/Abl. 49/2007
-modifié
-RO/AGS 1986 f 18,
-221 | d 19, 234
-abrogé
-BO/Abl. 49/2007
-modifié
-BO/Abl. 29/2000,
-51/2000
-introduit
-BO/Abl. 29/2000,
-51/2000
-introduit
-BO/Abl. 49/2007
-introduit
-BO/Abl. 49/2007
-introduit
-RO/AGS 2020-065,
-2020-066
-révisé totalement BO/Abl. 28/2005
-révisé totalement BO/Abl. 39/2010
-modifié
-BO/Abl. 29/2000,
-51/2000
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-BO/Abl. 29/2000,
-51/2000
-modifié
-RO/AGS 1986 f 18,
-221 | d 19, 234
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-BO/Abl. 29/2000,
-51/2000
-modifié
-BO/Abl. 29/2000,
-51/2000
-modifié
-BO/Abl. 49/2007
-abrogé
-RO/AGS 1992 f 141,
-359 | d 149, 379
-introduit
-BO/Abl. 29/2000,
-51/2000
+171
 
 642.1
 Elément
@@ -15811,6 +15888,8 @@ Art. 20 al. 1, f)
 
 modifié
 
+172
+
 Source publication
 RO/AGS 1992 f 141,
 359 | d 149, 379
@@ -15867,8 +15946,6 @@ BO/Abl. 29/2000,
 51/2000
 BO/Abl. 29/2000,
 51/2000
-
-171
 
 642.1
 Elément
@@ -16047,8 +16124,6 @@ modifié
 
 bis
 
-172
-
 Source publication
 RO/AGS 1992 f 141,
 359 | d 149, 379
@@ -16105,6 +16180,8 @@ BO/Abl. 28/2005
 BO/Abl. 39/2010
 RO/AGS 1986 f 18,
 221 | d 19, 234
+
+173
 
 642.1
 Elément
@@ -16213,21 +16290,23 @@ Art. 29 al. 1, g)
 10.09.2010 01.01.2011
 14.09.2012 01.01.2013
 
+Art. 29 al. 1, g)
+Art. 29 al. 1, g), 1.
 Art. 29 al. 1, g), 1.
 Art. 29 al. 1, g), 1.1.
 Art. 29 al. 1, g), 1.2.
-Art. 29 al. 1, g), 1.3.
-Art. 29 al. 1, g), 2.1.
 
+12.09.2024
 07.09.2023
-07.09.2023
-07.09.2023
+12.09.2024
 07.09.2023
 07.09.2023
 
+174
+
+01.01.2026
 01.01.2024
-01.01.2024
-01.01.2024
+01.01.2026
 01.01.2024
 01.01.2024
 
@@ -16312,20 +16391,23 @@ modifié
 BO/Abl. 39/2012,
 5/2013
 modifié
-RO/AGS 2024-150
-abrogé
-RO/AGS 2024-150
-abrogé
-RO/AGS 2024-150
-abrogé
-RO/AGS 2024-150
+RO/AGS 2024-152
 modifié
 RO/AGS 2024-150
-
-173
+abrogé
+RO/AGS 2024-152
+abrogé
+RO/AGS 2024-150
+abrogé
+RO/AGS 2024-150
 
 642.1
 Elément
+Art. 29 al. 1, g), 1.3.
+Art. 29 al. 1, g), 2.
+Art. 29 al. 1, g), 2.1.
+Art. 29 al. 1, g), 2.1.
+Art. 29 al. 1, g), 2.2.
 Art. 29 al. 1, g), 2.2.
 Art. 29 al. 1, g), 2.3.
 Art. 29 al. 1, g), 2.4.
@@ -16334,10 +16416,39 @@ Art. 29 al. 1, h)
 
 Adoption
 07.09.2023
+12.09.2024
+07.09.2023
+12.09.2024
+07.09.2023
+12.09.2024
 07.09.2023
 07.09.2023
 07.09.2023
 26.09.1986
+
+Entrée en vigueur
+01.01.2024
+01.01.2026
+01.01.2024
+01.01.2026
+01.01.2024
+01.01.2026
+01.01.2024
+01.01.2024
+01.01.2024
+01.01.1987
+
+Modification
+abrogé
+abrogé
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
 
 Art. 29 al. 1, h)
 
@@ -16433,10 +16544,13 @@ Art. 29 al. 2
 
 modifié
 
+Art. 29 al. 2
 Art. 29 al. 3
 
+12.09.2024 01.01.2026
 26.09.1986 01.01.1987
 
+modifié
 abrogé
 
 Art. 30 al. 1, b)
@@ -16478,10 +16592,73 @@ Art. 31 al. 1, b)
 
 modifié
 
+Source publication
+RO/AGS 2024-150
+RO/AGS 2024-152
+RO/AGS 2024-150
+RO/AGS 2024-152
+RO/AGS 2024-150
+RO/AGS 2024-152
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 2024-150
+RO/AGS 1986 f 18,
+221 | d 19, 234
+BO/Abl. 29/2000,
+51/2000
+RO/AGS 1986 f 18,
+221 | d 19, 234
+BO/Abl. 3/2009
+RO/AGS 2024-152
+RO/AGS 1986 f 18,
+221 | d 19, 234
+RO/AGS 1992 f 141,
+359 | d 149, 379
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+RO/AGS 1992 f 141,
+359 | d 149, 379
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+BO/Abl. 39/2010
+RO/AGS 2024-152
+BO/Abl. 39/2010
+BO/Abl. 39/2012,
+5/2013
+RO/AGS 1986 f 18,
+221 | d 19, 234
+RO/AGS 1992 f 141,
+359 | d 149, 379
+BO/Abl. 29/2000,
+51/2000
+RO/AGS 2024-152
+RO/AGS 1986 f 18,
+221 | d 19, 234
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 39/2012,
+5/2013
+BO/Abl. 29/2000,
+51/2000
+RO/AGS 1986 f 18,
+221 | d 19, 234
+BO/Abl. 39/2010
+RO/AGS 1986 f 18,
+221 | d 19, 234
+RO/AGS 1992 f 141,
+359 | d 149, 379
+
+175
+
+642.1
+Elément
 Art. 31 al. 1, b)
 
+Adoption
+Entrée en vigueur Modification
 27.06.2000 01.01.2001
-
 modifié
 
 Art. 31 al. 1, b)
@@ -16492,92 +16669,9 @@ Art. 31 al. 1, d)
 12.09.2024 01.01.2024
 26.09.1986 01.01.1987
 
-modifié
-modifié
-modifié
-
-174
-
-Entrée en vigueur
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.1987
-
-Modification
-modifié
-abrogé
-abrogé
-modifié
-modifié
-
-Source publication
-RO/AGS 2024-150
-RO/AGS 2024-150
-RO/AGS 2024-150
-RO/AGS 2024-150
-RO/AGS 1986 f 18,
-221 | d 19, 234
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18,
-221 | d 19, 234
-BO/Abl. 3/2009
-RO/AGS 2024-152
-RO/AGS 1986 f 18,
-221 | d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-BO/Abl. 39/2010
-RO/AGS 2024-152
-BO/Abl. 39/2010
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 1986 f 18,
-221 | d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18,
-221 | d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18,
-221 | d 19, 234
-BO/Abl. 39/2010
-RO/AGS 1986 f 18,
-221 | d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 3/2009
-RO/AGS 2024-152
-RO/AGS 1986 f 18,
-221 | d 19, 234
-
-642.1
-Elément
 Art. 31 al. 1, d)
 
-Adoption
-Entrée en vigueur Modification
 15.05.1992 01.01.1993
-abrogé
 
 Art. 31 al. 1, d)
 
@@ -16608,9 +16702,11 @@ Art. 31 al. 1, g)
 12.03.2020 01.01.2020
 
 Art. 31 al. 1, h)
+Art. 31 al. 1, h)
 Art. 31 al. 1, i)
 
 12.12.2008 01.01.2009
+12.09.2024 01.01.2026
 14.09.2012 01.01.2013
 
 Art. 31 al. 1, i)
@@ -16618,12 +16714,14 @@ Art. 31 al. 1, i)
 12.03.2020 01.01.2020
 
 Art. 31 al. 1, i)
+Art. 31 al. 1, j)
 Art. 31 al. 2
 Art. 31 al. 3
 Art. 31a
 Art. 31a al. 2
 Art. 32
 
+12.09.2024
 12.09.2024
 13.09.2001
 13.09.2001
@@ -16641,8 +16739,10 @@ Art. 32 al. 2
 12.09.2024 01.01.2024
 26.09.1986 01.01.1987
 
+Art. 32 al. 2
 Art. 32 al. 3
 
+12.09.2024 01.01.2026
 26.09.1986 01.01.1987
 
 Art. 32 al. 3
@@ -16669,23 +16769,10 @@ Art. 32 al. 3, b)
 
 12.03.2020 01.01.2020
 
-Art. 32 al. 3, c)
-Art. 32 al. 4
-
-12.09.2024 01.01.2024
-26.09.1986 01.01.1987
-
-Art. 32 al. 4
-
-27.06.2000 01.01.2001
-
-Art. 32 al. 4
-Art. 32 al. 5
-
-10.09.2010 01.01.2011
-27.06.2000 01.01.2001
+176
 
 01.01.2024
+01.01.2026
 01.01.2003
 01.01.2003
 01.01.2006
@@ -16693,6 +16780,16 @@ Art. 32 al. 5
 01.03.2003
 
 Source publication
+BO/Abl. 29/2000,
+51/2000
+modifié
+BO/Abl. 3/2009
+modifié
+RO/AGS 2024-152
+modifié
+RO/AGS 1986 f 18,
+221 | d 19, 234
+abrogé
 RO/AGS 1992 f 141,
 359 | d 149, 379
 modifié
@@ -16719,6 +16816,8 @@ RO/AGS 2020-065,
 2020-066
 introduit
 BO/Abl. 3/2009
+modifié
+RO/AGS 2024-152
 introduit
 BO/Abl. 39/2012,
 5/2013
@@ -16726,6 +16825,8 @@ modifié
 RO/AGS 2020-065,
 2020-066
 modifié
+RO/AGS 2024-152
+introduit
 RO/AGS 2024-152
 modifié
 BO/Abl. 43/2001
@@ -16745,6 +16846,8 @@ RO/AGS 2024-152
 modifié
 RO/AGS 1986 f 18,
 221 | d 19, 234
+modifié
+RO/AGS 2024-152
 modifié
 RO/AGS 1986 f 18,
 221 | d 19, 234
@@ -16767,30 +16870,36 @@ BO/Abl. 29/2000,
 modifié
 RO/AGS 2020-065,
 2020-066
-modifié
-RO/AGS 2024-152
-modifié
-RO/AGS 1986 f 18,
-221 | d 19, 234
-modifié
-BO/Abl. 29/2000,
-51/2000
-modifié
-BO/Abl. 39/2010
-modifié
-BO/Abl. 29/2000,
-51/2000
-
-175
 
 642.1
 Elément
-Art. 32 al. 6
+Art. 32 al. 3, c)
+Art. 32 al. 3, d)
+Art. 32 al. 4
 
 Adoption
-Entrée en vigueur Modification
+12.09.2024
+12.09.2024
+26.09.1986
+
+Entrée en vigueur
+01.01.2024
+01.01.2026
+01.01.1987
+
+Art. 32 al. 4
+
+27.06.2000 01.01.2001
+
+Art. 32 al. 4
+Art. 32 al. 5
+
+10.09.2010 01.01.2011
+27.06.2000 01.01.2001
+
+Art. 32 al. 6
+
 12.03.2020 01.01.2020
-modifié
 
 Art. 33 al. 1
 
@@ -16846,9 +16955,11 @@ Art. 33c al. 1
 08.11.2007
 12.03.2020
 
+Art. 33c al. 1
 Art. 33c al. 2
 Art. 33c al. 2
 
+12.09.2024 01.01.2026
 01.11.2007 01.01.2007
 12.03.2020 01.01.2020
 
@@ -16880,28 +16991,6 @@ Art. 37
 
 26.09.1986 01.01.1987
 
-Art. 38
-
-26.09.1986 01.01.1987
-
-Art. 39
-
-26.09.1986 01.01.1987
-
-Art. 40
-
-26.09.1986 01.01.1987
-
-Art. 41
-
-26.09.1986 01.01.1987
-
-Art. 42
-
-26.09.1986 01.01.1987
-
-176
-
 01.01.2006
 01.01.2008
 01.01.2008
@@ -16921,7 +17010,25 @@ Art. 42
 01.01.2024
 01.01.1987
 
+Modification
+modifié
+introduit
+modifié
+
 Source publication
+RO/AGS 2024-152
+RO/AGS 2024-152
+RO/AGS 1986 f 18,
+221 | d 19, 234
+modifié
+BO/Abl. 29/2000,
+51/2000
+modifié
+BO/Abl. 39/2010
+modifié
+BO/Abl. 29/2000,
+51/2000
+modifié
 RO/AGS 2020-065,
 2020-066
 modifié
@@ -16968,6 +17075,8 @@ BO/Abl. 49/2007
 modifié
 RO/AGS 2020-065,
 2020-066
+modifié
+RO/AGS 2024-152
 introduit
 BO/Abl. 49/2007
 modifié
@@ -16996,30 +17105,37 @@ RO/AGS 1986 f 18,
 abrogé
 RO/AGS 1986 f 18,
 221 | d 19, 234
-abrogé
-RO/AGS 1986 f 18,
-221 | d 19, 234
-abrogé
-RO/AGS 1986 f 18,
-221 | d 19, 234
-abrogé
-RO/AGS 1986 f 18,
-221 | d 19, 234
-abrogé
-RO/AGS 1986 f 18,
-221 | d 19, 234
-abrogé
-RO/AGS 1986 f 18,
-221 | d 19, 234
+
+177
 
 642.1
 Elément
-Art. 43
+Art. 38
 
 Adoption
 Entrée en vigueur Modification
 26.09.1986 01.01.1987
 abrogé
+
+Art. 39
+
+26.09.1986 01.01.1987
+
+Art. 40
+
+26.09.1986 01.01.1987
+
+Art. 41
+
+26.09.1986 01.01.1987
+
+Art. 42
+
+26.09.1986 01.01.1987
+
+Art. 43
+
+26.09.1986 01.01.1987
 
 Art. 44 al. 1
 
@@ -17109,25 +17225,7 @@ Art. 52
 
 01.03.2003 01.03.2003
 
-Art. 52 al. 1
-
-27.06.2000 01.01.2001
-
-Art. 52 al. 2
-
-27.06.2000 01.01.2001
-
-Art. 52 al. 3
-
-27.06.2000 01.01.2001
-
-Art. 52 al. 7
-
-27.06.2000 01.01.2001
-
-Art. 53 al. 3
-
-27.06.2000 01.01.2001
+178
 
 01.01.2011
 01.01.2001
@@ -17136,6 +17234,21 @@ Art. 53 al. 3
 01.01.2001
 
 Source publication
+RO/AGS 1986 f 18,
+221 | d 19, 234
+abrogé
+RO/AGS 1986 f 18,
+221 | d 19, 234
+abrogé
+RO/AGS 1986 f 18,
+221 | d 19, 234
+abrogé
+RO/AGS 1986 f 18,
+221 | d 19, 234
+abrogé
+RO/AGS 1986 f 18,
+221 | d 19, 234
+abrogé
 RO/AGS 1986 f 18,
 221 | d 19, 234
 modifié
@@ -17205,83 +17318,71 @@ RO/AGS 2019-023,
 2019-024
 révisé totalement Redaktionelle
 Berichtigung
-modifié
-BO/Abl. 29/2000,
-51/2000
-modifié
-BO/Abl. 29/2000,
-51/2000
-modifié
-BO/Abl. 29/2000,
-51/2000
-introduit
-BO/Abl. 29/2000,
-51/2000
-introduit
-BO/Abl. 29/2000,
-51/2000
-
-177
 
 642.1
 Elément
-Art. 53 al. 4
+Art. 52 al. 1
 
 Adoption
 Entrée en vigueur Modification
 27.06.2000 01.01.2001
-introduit
+modifié
+
+Art. 52 al. 2
+
+27.06.2000 01.01.2001
+
+Art. 52 al. 3
+
+27.06.2000 01.01.2001
+
+Art. 52 al. 7
+
+27.06.2000 01.01.2001
+
+Art. 53 al. 3
+
+27.06.2000 01.01.2001
+
+Art. 53 al. 4
+
+27.06.2000 01.01.2001
 
 Art. 53a
 
 27.06.2000 01.01.2001
 
-introduit
-
 Art. 54
 
 27.06.2000 01.01.2001
-
-révisé totalement
 
 Art. 54 al. 1, b)
 
 12.03.2020 01.01.2020
 
-abrogé
-
 Art. 55
 
 27.06.2000 01.01.2001
-
-révisé totalement
 
 Art. 55 al. 2
 
 15.05.1992 01.01.1993
 
-introduit
-
 Art. 56
 
 26.09.1986 01.01.1987
-
-abrogé
 
 Art. 56
 
 15.05.1992 01.01.1993
 
-remis en vigueur
-
 Art. 56
 
 27.06.2000 01.01.2001
 
-révisé totalement
-
 Art. 56 al. 1
 Art. 56 al. 2
+Art. 56 al. 4
 Art. 56 al. 4
 Art. 56 al. 5
 Art. 56 al. 6
@@ -17292,35 +17393,16 @@ Art. 56a
 08.11.2007
 10.09.2010
 12.12.2008
+12.09.2024
 12.12.2008
 12.12.2008
 09.03.2016
 12.12.2008
 14.09.2012
 
-01.01.2008
-01.01.2011
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2016
-01.01.2009
-01.01.2013
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-
 Art. 57 al. 2
 
 27.06.2000 01.01.2001
-
-abrogé
 
 Art. 59 al. 1, a)
 Art. 59 al. 1, a)
@@ -17342,6 +17424,30 @@ Art. 59 al. 2
 17.06.2005
 14.09.2012
 
+Art. 60 al. 3
+
+15.05.1992 01.01.1993
+
+Art. 60 al. 4
+
+15.05.1992 01.01.1993
+
+Art. 61 al. 1
+Art. 61 al. 2
+
+13.09.2001 01.01.2003
+13.09.2001 01.01.2003
+
+01.01.2008
+01.01.2011
+01.01.2009
+01.01.2026
+01.01.2009
+01.01.2009
+01.01.2016
+01.01.2009
+01.01.2013
+
 01.01.2006
 01.01.2011
 01.01.2025
@@ -17352,30 +17458,100 @@ Art. 59 al. 2
 01.01.2006
 01.01.2013
 
+Source publication
+BO/Abl. 29/2000,
+51/2000
 modifié
+BO/Abl. 29/2000,
+51/2000
 modifié
-modifié
+BO/Abl. 29/2000,
+51/2000
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-
-Art. 60 al. 3
-
-15.05.1992 01.01.1993
-
+BO/Abl. 29/2000,
+51/2000
+introduit
+BO/Abl. 29/2000,
+51/2000
+introduit
+BO/Abl. 29/2000,
+51/2000
+introduit
+BO/Abl. 29/2000,
+51/2000
+révisé totalement BO/Abl. 29/2000,
+51/2000
 abrogé
-
-Art. 60 al. 4
-
-15.05.1992 01.01.1993
-
+RO/AGS 2020-065,
+2020-066
+révisé totalement BO/Abl. 29/2000,
+51/2000
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
 abrogé
+RO/AGS 1986 f 18,
+221 | d 19, 234
+remis en vigueur RO/AGS 1992 f 141,
+359 | d 149, 379
+révisé totalement BO/Abl. 29/2000,
+51/2000
+modifié
+BO/Abl. 49/2007
+modifié
+BO/Abl. 39/2010
+modifié
+BO/Abl. 3/2009
+modifié
+RO/AGS 2024-152
+modifié
+BO/Abl. 3/2009
+modifié
+BO/Abl. 3/2009
+modifié
+BO/Abl. 15/2016
+introduit
+BO/Abl. 3/2009
+introduit
+BO/Abl. 39/2012,
+5/2013
+abrogé
+BO/Abl. 29/2000,
+51/2000
+modifié
+BO/Abl. 28/2005
+modifié
+BO/Abl. 39/2010
+modifié
+RO/AGS 2024-152
+introduit
+RO/AGS 2024-152
+modifié
+BO/Abl. 28/2005
+modifié
+BO/Abl. 39/2010
+modifié
+RO/AGS 2024-152
+modifié
+BO/Abl. 28/2005
+modifié
+BO/Abl. 39/2012,
+5/2013
+abrogé
+RO/AGS 1992 f 141,
+359 | d 149, 379
+abrogé
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+BO/Abl. 43/2001
+modifié
+BO/Abl. 43/2001
 
-Art. 61 al. 1
-Art. 61 al. 2
+179
+
+642.1
+Elément
 Art. 61 al. 3
 Art. 61 al. 4
 Art. 62
@@ -17386,8 +17562,7 @@ Art. 64 al. 4
 Art. 65
 Art. 65 al. 1
 
-13.09.2001
-13.09.2001
+Adoption
 13.09.2001
 13.09.2001
 13.09.2001
@@ -17398,8 +17573,18 @@ Art. 65 al. 1
 13.09.2001
 27.06.2000
 
-modifié
-modifié
+Entrée en vigueur
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2024
+01.01.2024
+01.01.2003
+01.01.2001
+
+Modification
 modifié
 introduit
 révisé totalement
@@ -17411,85 +17596,6 @@ révisé totalement
 modifié
 
 Art. 65 al. 1
-
-10.09.2010 01.01.2011
-
-178
-
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2024
-01.01.2024
-01.01.2003
-01.01.2001
-
-modifié
-
-Source publication
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1986 f 18,
-221 | d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 49/2007
-BO/Abl. 39/2010
-BO/Abl. 3/2009
-BO/Abl. 3/2009
-BO/Abl. 3/2009
-BO/Abl. 15/2016
-BO/Abl. 3/2009
-BO/Abl. 39/2012,
-5/2013
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 2024-152
-RO/AGS 2024-152
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 2024-152
-BO/Abl. 28/2005
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-RO/AGS 2024-152
-RO/AGS 2024-152
-BO/Abl. 43/2001
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2010
-
-642.1
-Elément
 Art. 66 al. 1
 Art. 66 al. 2
 Art. 66 al. 3
@@ -17497,7 +17603,7 @@ Art. 66 al. 4
 Art. 67
 Art. 67 al. 1
 
-Adoption
+10.09.2010
 13.09.2001
 13.09.2001
 13.09.2001
@@ -17505,7 +17611,7 @@ Adoption
 13.09.2001
 26.09.1986
 
-Entrée en vigueur
+01.01.2011
 01.01.2003
 01.01.2003
 01.01.2003
@@ -17513,7 +17619,7 @@ Entrée en vigueur
 01.01.2003
 01.01.1987
 
-Modification
+modifié
 modifié
 modifié
 introduit
@@ -17635,40 +17741,20 @@ Art. 75 al. 3
 
 modifié
 
-Art. 77
-Art. 77
-
-13.09.2001 01.01.2003
-01.03.2003 01.03.2003
-
-titre modifié
-révisé totalement
-
-Art. 77 al. 2
-Art. 77 al. 3
-
-13.09.2001 01.01.2003
-27.06.2000 01.01.2001
-
-modifié
-modifié
-
-Art. 77 al. 3
-Art. 77 al. 4
-
-13.09.2001 01.01.2003
-27.06.2000 01.01.2001
-
-modifié
-introduit
-
-Art. 77 al. 4
-
-13.09.2001 01.01.2003
-
-modifié
+180
 
 Source publication
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+RO/AGS 2024-152
+RO/AGS 2024-152
+BO/Abl. 43/2001
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 39/2010
 BO/Abl. 43/2001
 BO/Abl. 43/2001
 BO/Abl. 43/2001
@@ -17714,186 +17800,190 @@ RO/AGS 2020-065,
 2020-066
 BO/Abl. 29/2000,
 51/2000
-BO/Abl. 43/2001
-Redaktionelle
-Berichtigung
-BO/Abl. 43/2001
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 43/2001
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 43/2001
-
-179
 
 642.1
 Elément
+Art. 77
+Art. 77
+Art. 77 al. 2
+Art. 77 al. 3
+Art. 77 al. 3
+Art. 77 al. 4
+Art. 77 al. 4
 Art. 77 al. 5
-
-Adoption
-Entrée en vigueur Modification
-27.06.2000 01.01.2001
-introduit
-
 Art. 78 al. 1
 Art. 79 al. 1
 Art. 79 al. 1, b)
-
-12.09.2024 01.01.2024
-12.09.2024 01.01.2024
-15.05.1992 01.01.1993
-
-modifié
-modifié
-modifié
-
 Art. 79 al. 1, c)
-
-27.06.2000 01.01.2001
-
-modifié
-
 Art. 79 al. 1, d)
-
-26.09.1986 01.01.1987
-
-modifié
-
 Art. 79 al. 1, e)
-
-26.09.1986 01.01.1987
-
-modifié
-
 Art. 79 al. 1, f)
-
-27.06.2000 01.01.2001
-
-modifié
-
 Art. 79 al. 1, g)
-
-27.06.2000 01.01.2001
-
-modifié
-
 Art. 79 al. 1, h)
-
-27.06.2000 01.01.2001
-
-modifié
-
 Art. 79 al. 1, i)
 Art. 79 al. 1, i)
 Art. 79 al. 1, j)
 Art. 79 al. 2
-
-10.09.2010
-12.09.2024
-12.09.2024
-26.09.1986
-
-01.01.2010
-01.01.2024
-01.01.2024
-01.01.1987
-
-introduit
-modifié
-introduit
-modifié
-
 Art. 79 al. 2
-
-27.06.2000 01.01.2001
-
-modifié
-
 Art. 79 al. 2
 Art. 79 al. 2
 Art. 79 al. 2
 Art. 79 al. 3
-
-17.06.2005
-10.09.2010
-12.09.2024
-26.09.1986
-
-01.01.2006
-01.01.2010
-01.01.2024
-01.01.1987
-
-modifié
-modifié
-modifié
-introduit
-
 Art. 79 al. 3
-
-27.06.2000 01.01.2001
-
-modifié
-
 Art. 79 al. 3
 Art. 79 al. 3
 Art. 79 al. 3
 Art. 79 al. 4
-
-17.06.2005
-10.09.2010
-12.09.2024
-26.09.1986
-
-01.01.2006
-01.01.2011
-01.01.2024
-01.01.1987
-
-modifié
-modifié
-modifié
-introduit
-
 Art. 79 al. 4
-
-27.06.2000 01.01.2001
-
-abrogé
-
 Art. 79 al. 5
 Art. 81 al. 1, d)
+Art. 81 al. 1, e)
+Art. 81 al. 1, e)
 
-12.09.2024 01.01.2024
-15.05.1992 01.01.1993
-
+Adoption
+Entrée en vigueur Modification
+Source publication
+13.09.2001 01.01.2003
+titre modifié
+BO/Abl. 43/2001
+01.03.2003 01.03.2003
+révisé totalement Redaktionelle
+Berichtigung
+13.09.2001 01.01.2003
+modifié
+BO/Abl. 43/2001
+27.06.2000 01.01.2001
+modifié
+BO/Abl. 29/2000,
+51/2000
+13.09.2001 01.01.2003
+modifié
+BO/Abl. 43/2001
+27.06.2000 01.01.2001
 introduit
-abrogé
-
-Art. 81 al. 1, e)
-
-26.09.1986 01.01.1987
-
-abrogé
-
-Art. 81 al. 1, e)
-
+BO/Abl. 29/2000,
+51/2000
+13.09.2001 01.01.2003
+modifié
+BO/Abl. 43/2001
+27.06.2000 01.01.2001
+introduit
+BO/Abl. 29/2000,
+51/2000
+12.09.2024 01.01.2024
+modifié
+RO/AGS 2024-152
+12.09.2024 01.01.2024
+modifié
+RO/AGS 2024-152
 15.05.1992 01.01.1993
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+27.06.2000 01.01.2001
+modifié
+BO/Abl. 29/2000,
+51/2000
+26.09.1986 01.01.1987
+modifié
+RO/AGS 1986 f 18,
+221 | d 19, 234
+26.09.1986 01.01.1987
+modifié
+RO/AGS 1986 f 18,
+221 | d 19, 234
+27.06.2000 01.01.2001
+modifié
+BO/Abl. 29/2000,
+51/2000
+27.06.2000 01.01.2001
+modifié
+BO/Abl. 29/2000,
+51/2000
+27.06.2000 01.01.2001
+modifié
+BO/Abl. 29/2000,
+51/2000
+10.09.2010 01.01.2010
+introduit
+BO/Abl. 39/2010
+12.09.2024 01.01.2024
+modifié
+RO/AGS 2024-152
+12.09.2024 01.01.2024
+introduit
+RO/AGS 2024-152
+26.09.1986 01.01.1987
+modifié
+RO/AGS 1986 f 18,
+221 | d 19, 234
+27.06.2000 01.01.2001
+modifié
+BO/Abl. 29/2000,
+51/2000
+17.06.2005 01.01.2006
+modifié
+BO/Abl. 28/2005
+10.09.2010 01.01.2010
+modifié
+BO/Abl. 39/2010
+12.09.2024 01.01.2024
+modifié
+RO/AGS 2024-152
+26.09.1986 01.01.1987
+introduit
+RO/AGS 1986 f 18,
+221 | d 19, 234
+27.06.2000 01.01.2001
+modifié
+BO/Abl. 29/2000,
+51/2000
+17.06.2005 01.01.2006
+modifié
+BO/Abl. 28/2005
+10.09.2010 01.01.2011
+modifié
+BO/Abl. 39/2010
+12.09.2024 01.01.2024
+modifié
+RO/AGS 2024-152
+26.09.1986 01.01.1987
+introduit
+RO/AGS 1986 f 18,
+221 | d 19, 234
+27.06.2000 01.01.2001
+abrogé
+BO/Abl. 29/2000,
+51/2000
+12.09.2024 01.01.2024
+introduit
+RO/AGS 2024-152
+15.05.1992 01.01.1993
+abrogé
+RO/AGS 1992 f 141,
+359 | d 149, 379
+26.09.1986 01.01.1987
+abrogé
+RO/AGS 1986 f 18,
+221 | d 19, 234
+15.05.1992 01.01.1993
+remis en vigueur RO/AGS 1992 f 141,
+359 | d 149, 379
 
-remis en vigueur
+181
 
+642.1
+Elément
 Art. 81 al. 2
 
+Adoption
+Entrée en vigueur Modification
 15.05.1992 01.01.1993
-
 modifié
 
 Art. 82 al. 1, b)
 
 27.06.2000 01.01.2001
-
-modifié
 
 Art. 82 al. 1, b)
 Art. 82 al. 1, d)
@@ -17901,86 +17991,15 @@ Art. 82 al. 1, d)
 10.09.2010 01.01.2011
 27.06.2000 01.01.2001
 
-modifié
-introduit
-
 Art. 82 al. 1, e)
 Art. 82 al. 2
 
 09.03.2016 01.01.2016
 27.06.2000 01.01.2001
 
-modifié
-introduit
-
-180
-
-Source publication
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2024-152
-RO/AGS 2024-152
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18,
-221 | d 19, 234
-RO/AGS 1986 f 18,
-221 | d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2010
-RO/AGS 2024-152
-RO/AGS 2024-152
-RO/AGS 1986 f 18,
-221 | d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 2024-152
-RO/AGS 1986 f 18,
-221 | d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 2024-152
-RO/AGS 1986 f 18,
-221 | d 19, 234
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2024-152
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1986 f 18,
-221 | d 19, 234
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2010
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 15/2016
-BO/Abl. 29/2000,
-51/2000
-
-642.1
-Elément
 Art. 83 al. 1, a)
 
-Adoption
-Entrée en vigueur Modification
 26.09.1986 01.01.1987
-modifié
 
 Art. 83 al. 1, c)
 
@@ -18068,25 +18087,7 @@ Art. 88b
 
 12.03.2020 01.01.2020
 
-Art. 88c
-
-12.03.2020 01.01.2020
-
-Art. 88d
-
-12.03.2020 01.01.2020
-
-Art. 88e
-
-12.03.2020 01.01.2020
-
-Art. 88f
-
-12.03.2020 01.01.2020
-
-Art. 89 al. 1
-
-26.09.1986 01.01.1987
+182
 
 01.01.2006
 01.01.2011
@@ -18095,6 +18096,22 @@ Art. 89 al. 1
 01.01.1993
 
 Source publication
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+BO/Abl. 29/2000,
+51/2000
+modifié
+BO/Abl. 39/2010
+introduit
+BO/Abl. 29/2000,
+51/2000
+modifié
+BO/Abl. 15/2016
+introduit
+BO/Abl. 29/2000,
+51/2000
+modifié
 RO/AGS 1986 f 18,
 221 | d 19, 234
 introduit
@@ -18163,31 +18180,44 @@ RO/AGS 2020-065,
 introduit
 RO/AGS 2020-065,
 2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
-modifié
-RO/AGS 1986 f 18,
-221 | d 19, 234
-
-181
 
 642.1
 Elément
-Art. 89 al. 1
+Art. 88c
 
 Adoption
 Entrée en vigueur Modification
+12.03.2020 01.01.2020
+introduit
+
+Art. 88d
+
+12.03.2020 01.01.2020
+
+introduit
+
+Art. 88e
+
+12.03.2020 01.01.2020
+
+introduit
+
+Art. 88f
+
+12.03.2020 01.01.2020
+
+introduit
+
+Art. 89 al. 1
+
+26.09.1986 01.01.1987
+
+modifié
+
+Art. 89 al. 1
+
 15.05.1992 01.01.1993
+
 modifié
 
 Art. 89 al. 1
@@ -18322,39 +18352,17 @@ titre modifié
 titre modifié
 abrogé
 
-Art. 92 al. 1
-Art. 92 al. 1
-Art. 92 al. 2
-
-17.06.2005 01.01.2006
-10.09.2010 01.01.2011
-15.05.1992 01.01.1993
-
-modifié
-modifié
-modifié
-
-Art. 92 al. 4
-
-27.06.2000 01.01.2001
-
-modifié
-
-Art. 92 al. 4
-Art. 92 al. 4
-Art. 92 al. 5
-
-17.06.2005 01.01.2006
-10.09.2010 01.01.2011
-27.06.2000 01.01.2001
-
-modifié
-modifié
-modifié
-
-182
-
 Source publication
+RO/AGS 2020-065,
+2020-066
+RO/AGS 2020-065,
+2020-066
+RO/AGS 2020-065,
+2020-066
+RO/AGS 2020-065,
+2020-066
+RO/AGS 1986 f 18,
+221 | d 19, 234
 RO/AGS 1992 f 141,
 359 | d 149, 379
 BO/Abl. 29/2000,
@@ -18401,32 +18409,49 @@ BO/Abl. 28/2005
 BO/Abl. 39/2010
 RO/AGS 2020-065,
 2020-066
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-BO/Abl. 29/2000,
-51/2000
+
+183
 
 642.1
 Elément
-Art. 92 al. 5
-Art. 92 al. 5
-Art. 92 al. 6
+Art. 92 al. 1
+Art. 92 al. 1
+Art. 92 al. 2
 
 Adoption
 17.06.2005
 10.09.2010
-27.06.2000
+15.05.1992
 
-Entrée en vigueur
-01.01.2006
-01.01.2011
-01.01.2001
+Art. 92 al. 4
+
+27.06.2000 01.01.2001
+
+modifié
+
+Art. 92 al. 4
+Art. 92 al. 4
+Art. 92 al. 5
+
+17.06.2005 01.01.2006
+10.09.2010 01.01.2011
+27.06.2000 01.01.2001
+
+modifié
+modifié
+modifié
+
+Art. 92 al. 5
+Art. 92 al. 5
+Art. 92 al. 6
+
+17.06.2005 01.01.2006
+10.09.2010 01.01.2011
+27.06.2000 01.01.2001
+
+modifié
+modifié
+modifié
 
 Art. 92 al. 7
 
@@ -18558,54 +18583,21 @@ modifié
 Art. 99 al. 1
 Art. 99 al. 1
 Art. 99 al. 1
-Art. 99 al. 1
 
-17.06.2005
-10.09.2010
-16.12.2014
-10.11.2016
+17.06.2005 01.01.2006
+10.09.2010 01.01.2011
+16.12.2014 01.01.2015
 
+modifié
+modifié
+modifié
+
+184
+
+Entrée en vigueur
 01.01.2006
 01.01.2011
-01.01.2015
-01.01.2018
-
-modifié
-modifié
-modifié
-modifié
-
-Art. 99 al. 2
-
-26.09.1986 01.01.1987
-
-introduit
-
-Art. 99 al. 2
-
-27.06.2000 01.01.2001
-
-modifié
-
-Art. 99 al. 2
-Art. 99 al. 2
-Art. 99 al. 3
-Art. 99 al. 3
-
-17.06.2005
-10.09.2010
-17.06.2005
-10.09.2010
-
-modifié
-modifié
-introduit
-introduit
-
-01.01.2006
-01.01.2011
-01.01.2006
-01.01.2011
+01.01.1993
 
 Modification
 modifié
@@ -18613,6 +18605,16 @@ modifié
 modifié
 
 Source publication
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+RO/AGS 1992 f 141,
+359 | d 149, 379
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+BO/Abl. 29/2000,
+51/2000
 BO/Abl. 28/2005
 BO/Abl. 39/2010
 BO/Abl. 29/2000,
@@ -18659,29 +18661,54 @@ BO/Abl. 29/2000,
 BO/Abl. 28/2005
 BO/Abl. 39/2010
 BO/Abl. 4/2015
-BO/Abl. 49/2016,
-34/2017
-RO/AGS 1986 f 18,
-221 | d 19, 234
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-
-183
 
 642.1
 Elément
-Art. 99 al. 3
-Art. 99 al. 3
+Art. 99 al. 1
 
 Adoption
 Entrée en vigueur Modification
-16.12.2014 01.01.2015
-modifié
 10.11.2016 01.01.2018
+modifié
+
+Art. 99 al. 2
+
+26.09.1986 01.01.1987
+
+introduit
+
+Art. 99 al. 2
+
+27.06.2000 01.01.2001
+
+modifié
+
+Art. 99 al. 2
+Art. 99 al. 2
+Art. 99 al. 3
+Art. 99 al. 3
+Art. 99 al. 3
+Art. 99 al. 3
+
+17.06.2005
+10.09.2010
+17.06.2005
+10.09.2010
+16.12.2014
+10.11.2016
+
+01.01.2006
+01.01.2011
+01.01.2006
+01.01.2011
+01.01.2015
+01.01.2018
+
+modifié
+modifié
+introduit
+introduit
+modifié
 modifié
 
 Art. 99 al. 3
@@ -18810,44 +18837,22 @@ Art. 108 al. 2
 
 modifié
 
-Art. 108 al. 3
-
-15.05.1992 01.01.1993
-
-introduit
-
-Art. 108 al. 3
-
-27.06.2000 01.01.2001
-
-modifié
-
-Art. 108 al. 3
-
-14.09.2012 01.01.2013
-
-modifié
-
-Art. 108 al. 3
-
-12.03.2020 01.01.2021
-
-abrogé
-
-Art. 108 al. 4
-
-15.05.1992 01.01.1993
-
-introduit
-
 Art. 107 al. 1
 Art. 107 al. 2
-
-184
 
 bis
 
 Source publication
+BO/Abl. 49/2016,
+34/2017
+RO/AGS 1986 f 18,
+221 | d 19, 234
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 28/2005
+BO/Abl. 39/2010
+BO/Abl. 28/2005
+BO/Abl. 39/2010
 BO/Abl. 4/2015
 BO/Abl. 49/2016,
 34/2017
@@ -18894,109 +18899,37 @@ RO/AGS 1992 f 141,
 359 | d 149, 379
 RO/AGS 2020-065,
 2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
+
+185
 
 642.1
 Elément
-Art. 108 al. 4
+Art. 108 al. 3
 
 Adoption
 Entrée en vigueur Modification
-27.06.2000 01.01.2001
-modifié
+15.05.1992 01.01.1993
+introduit
 
-Source publication
-BO/Abl. 29/2000,
-51/2000
-abrogé
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-BO/Abl. 29/2000,
-51/2000
-abrogé
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-BO/Abl. 29/2000,
-51/2000
-abrogé
-RO/AGS 2020-065,
-2020-066
-introduit
-BO/Abl. 29/2000,
-51/2000
-abrogé
-RO/AGS 2020-065,
-2020-066
-introduit
-BO/Abl. 29/2000,
-51/2000
-abrogé
-RO/AGS 2020-065,
-2020-066
-introduit
-BO/Abl. 29/2000,
-51/2000
-abrogé
-RO/AGS 2020-065,
-2020-066
-modifié
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-révisé totalement BO/Abl. 29/2000,
-51/2000
-titre modifié
-RO/AGS 2020-065,
-2020-066
-modifié
-BO/Abl. 39/2012,
-5/2013
-modifié
-RO/AGS 2020-065,
-2020-066
-abrogé
-RO/AGS 2020-065,
-2020-066
-abrogé
-RO/AGS 2020-065,
-2020-066
-abrogé
-RO/AGS 2020-065,
-2020-066
-abrogé
-RO/AGS 2020-065,
-2020-066
-modifié
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
+Art. 108 al. 3
+
+27.06.2000 01.01.2001
+
+Art. 108 al. 3
+
+14.09.2012 01.01.2013
+
+Art. 108 al. 3
+
+12.03.2020 01.01.2021
+
+Art. 108 al. 4
+
+15.05.1992 01.01.1993
+
+Art. 108 al. 4
+
+27.06.2000 01.01.2001
 
 Art. 108 al. 4
 
@@ -19086,9 +19019,184 @@ Art. 108a al. 1, c)
 
 12.03.2020 01.01.2021
 
+186
+
+Source publication
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+BO/Abl. 29/2000,
+51/2000
+modifié
+BO/Abl. 39/2012,
+5/2013
+abrogé
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+BO/Abl. 29/2000,
+51/2000
+abrogé
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+BO/Abl. 29/2000,
+51/2000
+abrogé
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+BO/Abl. 29/2000,
+51/2000
+abrogé
+RO/AGS 2020-065,
+2020-066
+introduit
+BO/Abl. 29/2000,
+51/2000
+abrogé
+RO/AGS 2020-065,
+2020-066
+introduit
+BO/Abl. 29/2000,
+51/2000
+abrogé
+RO/AGS 2020-065,
+2020-066
+introduit
+BO/Abl. 29/2000,
+51/2000
+abrogé
+RO/AGS 2020-065,
+2020-066
+modifié
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
+révisé totalement BO/Abl. 29/2000,
+51/2000
+titre modifié
+RO/AGS 2020-065,
+2020-066
+modifié
+BO/Abl. 39/2012,
+5/2013
+modifié
+RO/AGS 2020-065,
+2020-066
+abrogé
+RO/AGS 2020-065,
+2020-066
+abrogé
+RO/AGS 2020-065,
+2020-066
+abrogé
+RO/AGS 2020-065,
+2020-066
+
+642.1
+Elément
 Art. 108a al. 1, d)
 
+Adoption
+Entrée en vigueur Modification
 12.03.2020 01.01.2021
+abrogé
+
+Source publication
+RO/AGS 2020-065,
+2020-066
+modifié
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 2020-065,
+2020-066
+modifié
+RO/AGS 2020-065,
+2020-066
+modifié
+BO/Abl. 15/2014
+modifié
+BO/Abl. 49/2016,
+34/2017
+modifié
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
+révisé totalement BO/Abl. 29/2000,
+51/2000
+titre modifié
+RO/AGS 2020-065,
+2020-066
+modifié
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
+révisé totalement BO/Abl. 29/2000,
+51/2000
+titre modifié
+RO/AGS 2020-065,
+2020-066
+modifié
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 2020-065,
+2020-066
+modifié
+RO/AGS 2020-065,
+2020-066
+abrogé
+RO/AGS 2020-065,
+2020-066
+abrogé
+RO/AGS 2020-065,
+2020-066
+abrogé
+RO/AGS 2020-065,
+2020-066
+abrogé
+RO/AGS 2020-065,
+2020-066
+modifié
+RO/AGS 2020-065,
+2020-066
+modifié
+BO/Abl. 39/2010
 
 Art. 108a al. 2
 
@@ -19106,16 +19214,9 @@ Art. 108a al. 2, c)
 
 12.03.2020 01.01.2021
 
-185
-
-642.1
-Elément
 Art. 108a al. 3
 
-Adoption
-Entrée en vigueur Modification
 12.03.2020 01.01.2021
-modifié
 
 Art. 108a al. 4
 Art. 108a al. 4
@@ -19204,10 +19305,19 @@ Art. 108c al. 3
 12.03.2020 01.01.2021
 
 Art. 108c al. 4
-Art. 108c al. 4
 
 10.09.2010 01.01.2011
+
+187
+
+642.1
+Elément
+Art. 108c al. 4
+
+Adoption
+Entrée en vigueur Modification
 12.03.2020 01.01.2021
+modifié
 
 Art. 108c al. 5
 
@@ -19225,183 +19335,65 @@ Art. 108d
 
 27.06.2000 01.01.2001
 
-186
-
-Source publication
-RO/AGS 2020-065,
-2020-066
-modifié
-BO/Abl. 15/2014
-modifié
-BO/Abl. 49/2016,
-34/2017
-modifié
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-révisé totalement BO/Abl. 29/2000,
-51/2000
-titre modifié
-RO/AGS 2020-065,
-2020-066
-modifié
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-révisé totalement BO/Abl. 29/2000,
-51/2000
-titre modifié
-RO/AGS 2020-065,
-2020-066
-modifié
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
-modifié
-RO/AGS 2020-065,
-2020-066
-abrogé
-RO/AGS 2020-065,
-2020-066
-abrogé
-RO/AGS 2020-065,
-2020-066
-abrogé
-RO/AGS 2020-065,
-2020-066
-abrogé
-RO/AGS 2020-065,
-2020-066
-modifié
-RO/AGS 2020-065,
-2020-066
-modifié
-BO/Abl. 39/2010
-modifié
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-révisé totalement BO/Abl. 29/2000,
-51/2000
-
-642.1
-Elément
 Art. 108d
 
-Adoption
-Entrée en vigueur Modification
 12.03.2020 01.01.2021
-titre modifié
 
 Art. 108d al. 1
 
 14.09.2012 01.01.2013
 
-modifié
-
 Art. 108d al. 1
 
 12.03.2020 01.01.2021
-
-modifié
 
 Art. 108d al. 2
 
 14.09.2012 01.01.2013
 
-modifié
-
 Art. 108d al. 2
 
 12.03.2020 01.01.2021
-
-modifié
 
 Art. 108d al. 3
 
 12.03.2020 01.01.2021
 
-modifié
-
 Art. 108d al. 4
 
 12.03.2020 01.01.2021
-
-introduit
 
 Art. 108d al. 5
 
 12.03.2020 01.01.2021
 
-introduit
-
 Art. 108e
 
 15.05.1992 01.01.1993
-
-introduit
 
 Art. 108e
 
 27.06.2000 01.01.2001
 
-révisé totalement
-
 Art. 108e
 
 12.03.2020 01.01.2021
-
-titre modifié
 
 Art. 108e al. 1
 
 12.03.2020 01.01.2021
 
-modifié
-
 Art. 108e al. 1, a)
 
 12.03.2020 01.01.2021
-
-introduit
 
 Art. 108e al. 1, b)
 
 12.03.2020 01.01.2021
 
-introduit
-
 Art. 108e al. 1, c)
 
 12.03.2020 01.01.2021
-
-introduit
 
 Art. 108e al. 1, c)
 Art. 108e al. 2
@@ -19409,38 +19401,25 @@ Art. 108e al. 2
 12.09.2024 01.01.2024
 12.03.2020 01.01.2021
 
-modifié
-modifié
-
 Art. 108e al. 3
 
 12.03.2020 01.01.2021
-
-introduit
 
 Art. 108e al. 4
 
 12.03.2020 01.01.2021
 
-introduit
-
 Art. 108f
 
 15.05.1992 01.01.1993
-
-introduit
 
 Art. 108f
 
 27.06.2000 01.01.2001
 
-révisé totalement
-
 Art. 108f
 
 12.03.2020 01.01.2021
-
-abrogé
 
 Art. 108f al. 1
 Art. 108g
@@ -19448,564 +19427,501 @@ Art. 108g
 10.09.2010 01.01.2011
 15.05.1992 01.01.1993
 
-modifié
-introduit
-
-Art. 108g
-
-27.06.2000 01.01.2001
-
-révisé totalement
-
-Art. 108g
-
-12.03.2020 01.01.2021
-
-abrogé
-
-Art. 108h
-
-15.05.1992 01.01.1993
-
-introduit
-
-Art. 108h
-
-27.06.2000 01.01.2001
-
-révisé totalement
-
-Art. 108h
-
-01.03.2003 01.03.2003
-
-révisé totalement
-
-Source publication
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 39/2012,
-5/2013
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2024-152
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 39/2010
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2020-065,
-2020-066
-RO/AGS 1992 f 141,
-359 | d 149, 379
-BO/Abl. 29/2000,
-51/2000
-Redaktionelle
-Berichtigung
-
-187
-
-642.1
-Elément
-Art. 108h
-
-Adoption
-Entrée en vigueur Modification
-12.03.2020 01.01.2021
-abrogé
-
-Art. 108i
-
-15.05.1992 01.01.1993
-
-introduit
-
-Art. 108i
-
-14.09.2012 01.01.2013
-
-révisé totalement
-
-Art. 108i
-
-12.03.2020 01.01.2021
-
-abrogé
-
-Art. 108j
-
-27.06.2000 01.01.2001
-
-introduit
-
-Art. 108j
-
-12.03.2020 01.01.2021
-
-abrogé
-
-Titre 1.3.3
-Titre 1.3.3
-
-13.09.2001 01.01.2003
-12.03.2020 01.01.2021
-
-modifié
-modifié
-
-Art. 109
-
-15.05.1992 01.01.1993
-
-révisé totalement
-
-Art. 109
-
-12.03.2020 01.01.2021
-
-titre modifié
-
-Art. 109 al. 1
-
-12.03.2020 01.01.2021
-
-modifié
-
-Art. 109 al. 2
-
-12.03.2020 01.01.2021
-
-modifié
-
-Art. 109a
-
-12.03.2020 01.01.2021
-
-introduit
-
-Art. 109b
-
-12.03.2020 01.01.2021
-
-introduit
-
-Art. 109c
-
-12.03.2020 01.01.2021
-
-introduit
-
-Art. 109d
-
-12.03.2020 01.01.2021
-
-introduit
-
-Art. 109e
-
-12.03.2020 01.01.2021
-
-introduit
-
-Art. 109f
-
-12.03.2020 01.01.2021
-
-introduit
-
-Art. 109g
-
-12.03.2020 01.01.2021
-
-introduit
-
-Art. 109h
-
-12.03.2020 01.01.2021
-
-introduit
-
-Art. 109i
-
-12.03.2020 01.01.2021
-
-introduit
-
-Art. 109j
-
-12.03.2020 01.01.2021
-
-introduit
-
-Art. 109j al. 1, c)
-Titre 1.3.4
-
-12.09.2024 01.01.2024
-12.03.2020 01.01.2021
-
-modifié
-introduit
-
-Art. 110
-
-15.05.1992 01.01.1993
-
-révisé totalement
-
-Art. 110
-
-27.06.2000 01.01.2001
-
-révisé totalement
-
-Art. 110
-Art. 110
-
-13.09.2001 01.01.2003
-12.03.2020 01.01.2021
-
-révisé totalement
-titre modifié
-
-Art. 110 al. 1
-
-12.03.2020 01.01.2021
-
-modifié
-
 188
 
 Source publication
 RO/AGS 2020-065,
 2020-066
+introduit
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 2020-065,
+2020-066
+introduit
 RO/AGS 1992 f 141,
 359 | d 149, 379
+révisé totalement BO/Abl. 29/2000,
+51/2000
+titre modifié
+RO/AGS 2020-065,
+2020-066
+modifié
 BO/Abl. 39/2012,
 5/2013
+modifié
 RO/AGS 2020-065,
 2020-066
-BO/Abl. 29/2000,
-51/2000
+modifié
+BO/Abl. 39/2012,
+5/2013
+modifié
 RO/AGS 2020-065,
 2020-066
-BO/Abl. 43/2001
+modifié
 RO/AGS 2020-065,
 2020-066
+introduit
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 2020-065,
+2020-066
+introduit
 RO/AGS 1992 f 141,
 359 | d 149, 379
+révisé totalement BO/Abl. 29/2000,
+51/2000
+titre modifié
 RO/AGS 2020-065,
 2020-066
+modifié
 RO/AGS 2020-065,
 2020-066
+introduit
 RO/AGS 2020-065,
 2020-066
+introduit
 RO/AGS 2020-065,
 2020-066
+introduit
 RO/AGS 2020-065,
 2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
+modifié
 RO/AGS 2024-152
+modifié
 RO/AGS 2020-065,
 2020-066
+introduit
+RO/AGS 2020-065,
+2020-066
+introduit
+RO/AGS 2020-065,
+2020-066
+introduit
 RO/AGS 1992 f 141,
 359 | d 149, 379
-BO/Abl. 29/2000,
+révisé totalement BO/Abl. 29/2000,
 51/2000
-BO/Abl. 43/2001
+abrogé
 RO/AGS 2020-065,
 2020-066
-RO/AGS 2020-065,
-2020-066
+modifié
+BO/Abl. 39/2010
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
 
 642.1
 Elément
-Art. 110 al. 1, a)
+Art. 108g
+Art. 108g
+Art. 108h
+Art. 108h
+Art. 108h
+Art. 108h
+Art. 108i
+Art. 108i
+Art. 108i
+Art. 108j
+Art. 108j
+Titre 1.3.3
+Titre 1.3.3
+Art. 109
+Art. 109
+Art. 109 al. 1
+Art. 109 al. 2
+Art. 109a
+Art. 109b
+Art. 109c
+Art. 109d
+Art. 109e
+Art. 109f
+Art. 109g
+Art. 109h
+Art. 109i
+Art. 109j
+Art. 109j al. 1, c)
+Titre 1.3.4
 
 Adoption
 Entrée en vigueur Modification
-12.03.2020 01.01.2021
-introduit
-
-Art. 110 al. 1, b)
-
-12.03.2020 01.01.2021
-
-introduit
-
-Art. 110 al. 1, c)
-
-12.03.2020 01.01.2021
-
-introduit
-
-Art. 110 al. 1, d)
-
-12.03.2020 01.01.2021
-
-introduit
-
-Art. 110 al. 2
-
-12.03.2020 01.01.2021
-
-modifié
-
-Art. 110 al. 3
-
-12.03.2020 01.01.2021
-
-modifié
-
-Art. 110 al. 4
-
-12.03.2020 01.01.2021
-
-modifié
-
-Art. 110 al. 4, a)
-
-12.03.2020 01.01.2021
-
-introduit
-
-Art. 110 al. 4, b)
-
-12.03.2020 01.01.2021
-
-introduit
-
-Art. 110 al. 4, c)
-
-12.03.2020 01.01.2021
-
-introduit
-
-Art. 110a
-
-15.05.1992 01.01.1993
-
-introduit
-
-Art. 110a
-
-12.03.2020 01.01.2021
-
-titre modifié
-
-Art. 110a al. 1
-
-12.03.2020 01.01.2021
-
-modifié
-
-Art. 110a al. 2
-
-12.03.2020 01.01.2021
-
-modifié
-
-Art. 110a al. 3
-Art. 110a al. 3
-
-13.09.2001 01.01.2003
-12.03.2020 01.01.2021
-
-introduit
-abrogé
-
-Art. 110b
-Art. 110b
-
-13.09.2001 01.01.2003
-12.03.2020 01.01.2021
-
-introduit
-titre modifié
-
-Art. 110b al. 2
-
-12.03.2020 01.01.2021
-
-modifié
-
-Art. 110b al. 2, a)
-
-12.03.2020 01.01.2021
-
-modifié
-
-Art. 110b al. 2, b)
-
-12.03.2020 01.01.2021
-
-modifié
-
-Art. 110b al. 2, c)
-
-12.03.2020 01.01.2021
-
-modifié
-
-Art. 110b al. 2, d)
-
-12.03.2020 01.01.2021
-
-modifié
-
-Art. 110b al. 3
-
-12.03.2020 01.01.2021
-
-modifié
-
-Art. 110c
-Art. 110c
-Art. 111 al. 2
-
-17.06.2005 01.01.2006
-10.09.2010 01.01.2011
-15.05.1992 01.01.1993
-
-introduit
-introduit
-abrogé
-
-Art. 112 al. 1
-
-15.05.1992 01.01.1993
-
-modifié
-
-Art. 112 al. 1, a)
-
-15.05.1992 01.01.1993
-
-modifié
-
-Art. 112 al. 1, a)
-
-12.09.2024 01.01.2025
-
-modifié
-
 Source publication
+27.06.2000 01.01.2001
+révisé totalement BO/Abl. 29/2000,
+51/2000
+12.03.2020 01.01.2021
+abrogé
 RO/AGS 2020-065,
 2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
+15.05.1992 01.01.1993
+introduit
 RO/AGS 1992 f 141,
 359 | d 149, 379
+27.06.2000 01.01.2001
+révisé totalement BO/Abl. 29/2000,
+51/2000
+01.03.2003 01.03.2003
+révisé totalement Redaktionelle
+Berichtigung
+12.03.2020 01.01.2021
+abrogé
 RO/AGS 2020-065,
 2020-066
+15.05.1992 01.01.1993
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
+14.09.2012 01.01.2013
+révisé totalement BO/Abl. 39/2012,
+5/2013
+12.03.2020 01.01.2021
+abrogé
 RO/AGS 2020-065,
 2020-066
+27.06.2000 01.01.2001
+introduit
+BO/Abl. 29/2000,
+51/2000
+12.03.2020 01.01.2021
+abrogé
 RO/AGS 2020-065,
 2020-066
+13.09.2001 01.01.2003
+modifié
 BO/Abl. 43/2001
+12.03.2020 01.01.2021
+modifié
 RO/AGS 2020-065,
 2020-066
-BO/Abl. 43/2001
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 28/2005
-BO/Abl. 39/2010
-RO/AGS 1992 f 141,
+15.05.1992 01.01.1993
+révisé totalement RO/AGS 1992 f 141,
 359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
-RO/AGS 1992 f 141,
-359 | d 149, 379
+12.03.2020 01.01.2021
+titre modifié
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+modifié
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+modifié
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+12.09.2024 01.01.2024
+modifié
 RO/AGS 2024-152
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
 
 189
 
 642.1
 Elément
-Art. 112 al. 1, b)
+Art. 110
+Art. 110
+Art. 110
+Art. 110
+Art. 110 al. 1
+Art. 110 al. 1, a)
+Art. 110 al. 1, b)
+Art. 110 al. 1, c)
+Art. 110 al. 1, d)
+Art. 110 al. 2
+Art. 110 al. 3
+Art. 110 al. 4
+Art. 110 al. 4, a)
+Art. 110 al. 4, b)
+Art. 110 al. 4, c)
+Art. 110a
+Art. 110a
+Art. 110a al. 1
+Art. 110a al. 2
+Art. 110a al. 3
+Art. 110a al. 3
+Art. 110b
+Art. 110b
+Art. 110b al. 2
+Art. 110b al. 2, a)
+Art. 110b al. 2, b)
+Art. 110b al. 2, c)
+Art. 110b al. 2, d)
+Art. 110b al. 3
+Art. 110c
+
+190
 
 Adoption
 Entrée en vigueur Modification
+Source publication
+15.05.1992 01.01.1993
+révisé totalement RO/AGS 1992 f 141,
+359 | d 149, 379
 27.06.2000 01.01.2001
+révisé totalement BO/Abl. 29/2000,
+51/2000
+13.09.2001 01.01.2003
+révisé totalement BO/Abl. 43/2001
+12.03.2020 01.01.2021
+titre modifié
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
 modifié
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+modifié
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+modifié
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+modifié
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+introduit
+RO/AGS 2020-065,
+2020-066
+15.05.1992 01.01.1993
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
+12.03.2020 01.01.2021
+titre modifié
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+modifié
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+modifié
+RO/AGS 2020-065,
+2020-066
+13.09.2001 01.01.2003
+introduit
+BO/Abl. 43/2001
+12.03.2020 01.01.2021
+abrogé
+RO/AGS 2020-065,
+2020-066
+13.09.2001 01.01.2003
+introduit
+BO/Abl. 43/2001
+12.03.2020 01.01.2021
+titre modifié
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+modifié
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+modifié
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+modifié
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+modifié
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+modifié
+RO/AGS 2020-065,
+2020-066
+12.03.2020 01.01.2021
+modifié
+RO/AGS 2020-065,
+2020-066
+17.06.2005 01.01.2006
+introduit
+BO/Abl. 28/2005
+
+642.1
+Elément
+Art. 110c
+Art. 111 al. 2
+
+Adoption
+Entrée en vigueur Modification
+10.09.2010 01.01.2011
+introduit
+15.05.1992 01.01.1993
+abrogé
+
+Source publication
+BO/Abl. 39/2010
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+RO/AGS 2024-152
+modifié
+BO/Abl. 29/2000,
+51/2000
+modifié
+RO/AGS 2024-152
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+RO/AGS 2024-152
+introduit
+BO/Abl. 3/2009
+abrogé
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+abrogé
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
+révisé totalement RO/AGS 1992 f 141,
+359 | d 149, 379
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+BO/Abl. 29/2000,
+51/2000
+abrogé
+BO/Abl. 39/2012,
+5/2013
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
+introduit
+BO/Abl. 15/2016
+abrogé
+BO/Abl. 38/2011
+52/2011
+abrogé
+BO/Abl. 38/2011,
+52/2011
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+RO/AGS 2003 f 2,
+319 | d 2, 325
+modifié
+BO/Abl. 29/2000,
+51/2000
+
+Art. 112 al. 1
+
+15.05.1992 01.01.1993
+
+Art. 112 al. 1, a)
+
+15.05.1992 01.01.1993
+
+Art. 112 al. 1, a)
+Art. 112 al. 1, b)
+
+12.09.2024 01.01.2025
+27.06.2000 01.01.2001
 
 Art. 112 al. 1, b)
 Art. 112 al. 1, c)
@@ -20099,117 +20015,39 @@ Art. 123 al. 1
 
 27.06.2000 01.01.2001
 
+191
+
+642.1
+Elément
 Art. 123 al. 2
 
+Adoption
+Entrée en vigueur Modification
 26.09.1986 01.01.1987
+modifié
 
 Art. 123 al. 3
 
 27.06.2000 01.01.2001
 
+modifié
+
 Art. 125 al. 1
 
 27.06.2000 01.01.2001
+
+modifié
 
 Art. 126 al. 3
 
 27.06.2000 01.01.2001
 
-190
+introduit
 
-Source publication
-BO/Abl. 29/2000,
-51/2000
-modifié
-RO/AGS 2024-152
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 2024-152
-introduit
-BO/Abl. 3/2009
-abrogé
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-abrogé
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-révisé totalement RO/AGS 1992 f 141,
-359 | d 149, 379
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-BO/Abl. 29/2000,
-51/2000
-abrogé
-BO/Abl. 39/2012,
-5/2013
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-introduit
-BO/Abl. 15/2016
-abrogé
-BO/Abl. 38/2011
-52/2011
-abrogé
-BO/Abl. 38/2011,
-52/2011
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 2003 f 2,
-319 | d 2, 325
-modifié
-BO/Abl. 29/2000,
-51/2000
-modifié
-RO/AGS 1986 f 18,
-221 | d 19, 234
-modifié
-BO/Abl. 29/2000,
-51/2000
-modifié
-BO/Abl. 29/2000,
-51/2000
-introduit
-BO/Abl. 29/2000,
-51/2000
-
-642.1
-Elément
 Art. 126 al. 4
 
-Adoption
-Entrée en vigueur Modification
 27.06.2000 01.01.2001
+
 introduit
 
 Art. 127
@@ -20328,12 +20166,15 @@ Art. 136 al. 1, f)
 introduit
 
 Art. 136 al. 1, f)
+Art. 136 al. 1, g)
 Art. 136 al. 2
 
 12.09.2024 01.01.2024
+12.09.2024 01.01.2026
 27.06.2000 01.01.2001
 
 modifié
+introduit
 introduit
 
 Art. 137 al. 2
@@ -20349,36 +20190,22 @@ Art. 138 al. 2
 modifié
 
 Art. 138a
-Art. 139 al. 1
 
 12.12.2008 01.01.2009
-27.06.2000 01.01.2001
 
 introduit
-modifié
 
-Art. 139 al. 3
-Art. 141 al. 2
-
-11.03.2022 01.01.2024
-27.06.2000 01.01.2001
-
-modifié
-abrogé
-
-Art. 143
-
-26.09.1986 01.01.1987
-
-abrogé
-
-Art. 144
-
-26.09.1986 01.01.1987
-
-abrogé
+192
 
 Source publication
+RO/AGS 1986 f 18,
+221 | d 19, 234
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 29/2000,
+51/2000
 BO/Abl. 29/2000,
 51/2000
 RO/AGS 2020-065,
@@ -20418,6 +20245,7 @@ BO/Abl. 29/2000,
 BO/Abl. 39/2012,
 5/2013
 RO/AGS 2024-152
+RO/AGS 2024-152
 BO/Abl. 29/2000,
 51/2000
 BO/Abl. 29/2000,
@@ -20425,102 +20253,156 @@ BO/Abl. 29/2000,
 BO/Abl. 29/2000,
 51/2000
 BO/Abl. 3/2009
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 2022-102
-BO/Abl. 29/2000,
-51/2000
-RO/AGS 1986 f 18,
-221 | d 19, 234
-RO/AGS 1986 f 18,
-221 | d 19, 234
-
-191
 
 642.1
 Elément
-Art. 145 al. 4
+Art. 139 al. 1
 
 Adoption
 Entrée en vigueur Modification
+27.06.2000 01.01.2001
+modifié
+
+Art. 139 al. 3
+Art. 141 al. 2
+
+11.03.2022 01.01.2024
+27.06.2000 01.01.2001
+
+modifié
+abrogé
+
+Art. 143
+
 26.09.1986 01.01.1987
+
+abrogé
+
+Art. 144
+
+26.09.1986 01.01.1987
+
+abrogé
+
+Art. 145 al. 4
+
+26.09.1986 01.01.1987
+
 modifié
 
 Titre 1.6.4
 
 12.03.2020 01.01.2021
 
+modifié
+
 Art. 146 al. 1
 
 15.05.1992 01.01.1993
+
+modifié
 
 Art. 146 al. 1
 
 12.03.2020 01.01.2021
 
+modifié
+
 Art. 146 al. 2
 
 15.05.1992 01.01.1993
 
+modifié
+
 Art. 146 al. 2
 
 12.03.2020 01.01.2021
+
+modifié
 
 Art. 146 al. 2, a)
 
 12.03.2020 01.01.2021
 
+introduit
+
 Art. 146 al. 2, b)
 
 12.03.2020 01.01.2021
 
+introduit
+
 Art. 146 al. 3
 
 15.05.1992 01.01.1993
 
+introduit
+
 Art. 146 al. 3
 
 12.03.2020 01.01.2021
+
+modifié
 
 Art. 146 al. 4
 
 15.05.1992 01.01.1993
 
+introduit
+
 Art. 146 al. 4
 
 12.03.2020 01.01.2021
 
+modifié
+
 Art. 146 al. 5
 
 15.05.1992 01.01.1993
 
+introduit
+
 Art. 146 al. 5
 
 12.03.2020 01.01.2021
+
+modifié
 
 Art. 146 al. 6
 
 15.05.1992 01.01.1993
 
+introduit
+
 Art. 146 al. 6
 
 12.03.2020 01.01.2021
+
+modifié
 
 Art. 146 al. 7
 
 15.05.1992 01.01.1993
 
+introduit
+
 Art. 146 al. 7
 
 12.03.2020 01.01.2021
+
+abrogé
 
 Art. 146a
 
 12.03.2020 01.01.2021
 
+introduit
+
 Art. 150
 
 06.10.1976 02.01.1978
+
+titre modifié
 
 Art. 150
 Art. 150 al. 1
@@ -20530,17 +20412,86 @@ Art. 150 al. 2
 11.03.2022 01.01.2024
 13.11.1995 01.09.1996
 
+titre modifié
+modifié
+abrogé
+
 Art. 150 al. 2
 
 09.11.2006 01.07.2007
 
+introduit
+
+Source publication
+BO/Abl. 29/2000,
+51/2000
+RO/AGS 2022-102
+BO/Abl. 29/2000,
+51/2000
+RO/AGS 1986 f 18,
+221 | d 19, 234
+RO/AGS 1986 f 18,
+221 | d 19, 234
+RO/AGS 1986 f 18,
+221 | d 19, 234
+RO/AGS 2020-065,
+2020-066
+RO/AGS 1992 f 141,
+359 | d 149, 379
+RO/AGS 2020-065,
+2020-066
+RO/AGS 1992 f 141,
+359 | d 149, 379
+RO/AGS 2020-065,
+2020-066
+RO/AGS 2020-065,
+2020-066
+RO/AGS 2020-065,
+2020-066
+RO/AGS 1992 f 141,
+359 | d 149, 379
+RO/AGS 2020-065,
+2020-066
+RO/AGS 1992 f 141,
+359 | d 149, 379
+RO/AGS 2020-065,
+2020-066
+RO/AGS 1992 f 141,
+359 | d 149, 379
+RO/AGS 2020-065,
+2020-066
+RO/AGS 1992 f 141,
+359 | d 149, 379
+RO/AGS 2020-065,
+2020-066
+RO/AGS 1992 f 141,
+359 | d 149, 379
+RO/AGS 2020-065,
+2020-066
+RO/AGS 2020-065,
+2020-066
+RO/AGS 1976 f 285
+| d 291, RO/AGS
+1977 f 175 | d 138
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 1996 f 40,
+507 | d 41, 517
+BO/Abl. 48/2006,
+22/2007
+
+193
+
+642.1
+Elément
 Art. 150 al. 2
 Art. 150 al. 3
 Art. 150a
 
-11.03.2022 01.01.2024
-11.03.2022 01.01.2024
-13.11.1995 01.09.1996
+Adoption
+11.03.2022
+11.03.2022
+13.11.1995
 
 Art. 150a
 Art. 151
@@ -20549,192 +20500,10 @@ Art. 151
 13.11.1995 01.09.1996
 
 Art. 151
-
-11.03.2022 01.01.2024
-
-192
-
-Source publication
-RO/AGS 1986 f 18,
-221 | d 19, 234
-modifié
-RO/AGS 2020-065,
-2020-066
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 2020-065,
-2020-066
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-abrogé
-RO/AGS 2020-065,
-2020-066
-introduit
-RO/AGS 2020-065,
-2020-066
-titre modifié
-RO/AGS 1976 f 285
-| d 291, RO/AGS
-1977 f 175 | d 138
-titre modifié
-RO/AGS 2022-102
-modifié
-RO/AGS 2022-102
-abrogé
-RO/AGS 1996 f 40,
-507 | d 41, 517
-introduit
-BO/Abl. 48/2006,
-22/2007
-modifié
-RO/AGS 2022-102
-introduit
-RO/AGS 2022-102
-introduit
-RO/AGS 1996 f 40,
-507 | d 41, 517
-abrogé
-RO/AGS 2022-102
-révisé totalement RO/AGS 1996 f 40,
-507 | d 41, 517
-abrogé
-RO/AGS 2022-102
-
-642.1
-Elément
 Art. 151 al. 3
 
-Adoption
-Entrée en vigueur Modification
+11.03.2022 01.01.2024
 15.05.1992 01.01.1993
-introduit
-
-Source publication
-RO/AGS 1992 f 141,
-359 | d 149, 379
-introduit
-RO/AGS 1996 f 40,
-507 | d 41, 517
-abrogé
-RO/AGS 2022-102
-introduit
-RO/AGS 1996 f 40,
-507 | d 41, 517
-abrogé
-RO/AGS 2022-102
-révisé totalement RO/AGS 1996 f 40,
-507 | d 41, 517
-abrogé
-RO/AGS 2022-102
-modifié
-RO/AGS 1976 f 285
-| d 291, RO/AGS
-1977 f 175 | d 138
-introduit
-RO/AGS 1996 f 40,
-507 | d 41, 517
-abrogé
-RO/AGS 2022-102
-introduit
-RO/AGS 1996 f 40,
-507 | d 41, 517
-abrogé
-RO/AGS 2022-102
-introduit
-RO/AGS 1996 f 40,
-507 | d 41, 517
-abrogé
-RO/AGS 2022-102
-abrogé
-RO/AGS 2022-102
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 1996 f 40,
-507 | d 41, 517
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-introduit
-RO/AGS 1996 f 40,
-507 | d 41, 517
-introduit
-RO/AGS 1976 f 285
-| d 291, RO/AGS
-1977 f 175 | d 138
-abrogé
-BO/Abl. 48/2006,
-22/2007
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-introduit
-BO/Abl. 15/2016
-abrogé
-RO/AGS 2022-102
-introduit
-BO/Abl. 29/2000,
-51/2000
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-BO/Abl. 29/2000,
-51/2000
-introduit
-BO/ABl. 28/2005
 
 Art. 151a
 
@@ -20820,11 +20589,115 @@ Art. 153a al. 1
 
 Art. 153b
 Art. 153b al. 1
-Art. 154 al. 1, c)
 
 09.03.2016 01.01.2016
 11.03.2022 01.01.2024
+
+194
+
+Entrée en vigueur
+01.01.2024
+01.01.2024
+01.09.1996
+
+Modification
+modifié
+introduit
+introduit
+
+Source publication
+RO/AGS 2022-102
+RO/AGS 2022-102
+RO/AGS 1996 f 40,
+507 | d 41, 517
+abrogé
+RO/AGS 2022-102
+révisé totalement RO/AGS 1996 f 40,
+507 | d 41, 517
+abrogé
+RO/AGS 2022-102
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
+introduit
+RO/AGS 1996 f 40,
+507 | d 41, 517
+abrogé
+RO/AGS 2022-102
+introduit
+RO/AGS 1996 f 40,
+507 | d 41, 517
+abrogé
+RO/AGS 2022-102
+révisé totalement RO/AGS 1996 f 40,
+507 | d 41, 517
+abrogé
+RO/AGS 2022-102
+modifié
+RO/AGS 1976 f 285
+| d 291, RO/AGS
+1977 f 175 | d 138
+introduit
+RO/AGS 1996 f 40,
+507 | d 41, 517
+abrogé
+RO/AGS 2022-102
+introduit
+RO/AGS 1996 f 40,
+507 | d 41, 517
+abrogé
+RO/AGS 2022-102
+introduit
+RO/AGS 1996 f 40,
+507 | d 41, 517
+abrogé
+RO/AGS 2022-102
+abrogé
+RO/AGS 2022-102
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+RO/AGS 1996 f 40,
+507 | d 41, 517
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+introduit
+RO/AGS 1992 f 141,
+359 | d 149, 379
+introduit
+RO/AGS 1996 f 40,
+507 | d 41, 517
+introduit
+RO/AGS 1976 f 285
+| d 291, RO/AGS
+1977 f 175 | d 138
+abrogé
+BO/Abl. 48/2006,
+22/2007
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+introduit
+BO/Abl. 15/2016
+abrogé
+RO/AGS 2022-102
+
+642.1
+Elément
+Art. 154 al. 1, c)
+
+Adoption
+Entrée en vigueur Modification
 27.06.2000 01.01.2001
+introduit
 
 Art. 155 al. 1
 
@@ -20839,22 +20712,12 @@ Art. 158 al. 1
 27.06.2000 01.01.2001
 
 Art. 158 al. 3
-
-17.06.2005 01.01.2006
-
-193
-
-642.1
-Elément
 Art. 158 al. 3
 Art. 159 al. 1
 
-Adoption
-Entrée en vigueur Modification
+17.06.2005 01.01.2006
 10.09.2010 01.01.2010
-introduit
 15.05.1992 01.01.1993
-modifié
 
 Art. 159 al. 1
 
@@ -20936,8 +20799,6 @@ Art. 164b
 Art. 164b al. 3
 Art. 166a
 Art. 167a
-Art. 167a al. 3
-Art. 168 al. 3
 
 17.06.2005
 10.09.2010
@@ -20947,20 +20808,6 @@ Art. 168 al. 3
 11.03.2022
 12.12.2008
 12.12.2008
-11.03.2022
-15.05.1992
-
-Art. 168a
-
-27.06.2000 01.01.2001
-
-Art. 169 al. 3
-Art. 172
-
-11.03.2022 01.01.2024
-15.05.1992 01.01.1993
-
-194
 
 01.01.2006
 01.01.2011
@@ -20976,11 +20823,24 @@ Art. 172
 01.01.2024
 01.01.2009
 01.01.2009
-01.01.2024
-01.01.1993
 
 Source publication
+BO/Abl. 29/2000,
+51/2000
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+BO/Abl. 29/2000,
+51/2000
+introduit
+BO/ABl. 28/2005
+introduit
 BO/Abl. 39/2010
+modifié
 RO/AGS 1992 f 141,
 359 | d 149, 379
 modifié
@@ -21057,114 +20917,34 @@ introduit
 BO/Abl. 3/2009
 introduit
 BO/Abl. 3/2009
-modifié
-RO/AGS 2022-102
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-introduit
-BO/Abl. 29/2000,
-51/2000
-modifié
-RO/AGS 2022-102
-abrogé
-RO/AGS 1992 f 141,
-359 | d 149, 379
+
+195
 
 642.1
 Elément
-Art. 174 al. 1
+Art. 167a al. 3
+Art. 168 al. 3
 
 Adoption
 Entrée en vigueur Modification
-27.06.2000 01.01.2001
+11.03.2022 01.01.2024
+modifié
+15.05.1992 01.01.1993
 modifié
 
-Source publication
-BO/Abl. 29/2000,
-51/2000
-modifié
-BO/Abl. 39/2012,
-5/2013
-modifié
-RO/AGS 2024-152
-introduit
-RO/AGS 2024-152
-modifié
-BO/Abl. 29/2000,
-51/2000
-introduit
-BO/Abl. 29/2000,
-51/2000
-modifié
-BO/Abl. 39/2012,
-5/2013
-introduit
-BO/Abl. 29/2000,
-51/2000
-modifié
-RO/AGS 2020-065,
-2020-066
-modifié
-RO/AGS 2024-152
-modifié
-RO/AGS 2024-152
-révisé totalement RO/AGS 2000, 81;
-BO/Abl. 16/2005
-modifié
-RO/AGS 1986 f 18,
-221 | d 19, 234
-modifié
-RO/AGS 1986 f 18,
-221 | d 19, 234
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-BO/Abl. 29/2000,
-51/2000
-modifié
-BO/Abl. 39/2010
-modifié
-RO/AGS 2020-065,
-2020-066
-modifié
-RO/AGS 2020-065,
-2020-066
-modifié
-RO/AGS 2020-065,
-2020-066
-modifié
-RO/AGS 2020-065,
-2020-066
-modifié
-RO/AGS 1986 f 18,
-221 | d 19, 234
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-BO/Abl. 29/2000,
-51/2000
-modifié
-BO/Abl. 39/2010
-introduit
-RO/AGS 1986 f 18,
-221 | d 19, 234
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 2020-065,
-2020-066
-titre modifié
-RO/AGS 2020-065,
-2020-066
-modifié
-BO/Abl. 4/2015
-modifié
-BO/Abl. 49/2016,
-34/2017
+Art. 168a
+
+27.06.2000 01.01.2001
+
+Art. 169 al. 3
+Art. 172
+
+11.03.2022 01.01.2024
+15.05.1992 01.01.1993
+
+Art. 174 al. 1
+
+27.06.2000 01.01.2001
 
 Art. 174 al. 1
 
@@ -21258,9 +21038,103 @@ Art. 178 al. 6
 
 15.05.1992 01.01.1993
 
+196
+
+Source publication
+RO/AGS 2022-102
+RO/AGS 1992 f 141,
+359 | d 149, 379
+introduit
+BO/Abl. 29/2000,
+51/2000
+modifié
+RO/AGS 2022-102
+abrogé
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+BO/Abl. 29/2000,
+51/2000
+modifié
+BO/Abl. 39/2012,
+5/2013
+modifié
+RO/AGS 2024-152
+introduit
+RO/AGS 2024-152
+modifié
+BO/Abl. 29/2000,
+51/2000
+introduit
+BO/Abl. 29/2000,
+51/2000
+modifié
+BO/Abl. 39/2012,
+5/2013
+introduit
+BO/Abl. 29/2000,
+51/2000
+modifié
+RO/AGS 2020-065,
+2020-066
+modifié
+RO/AGS 2024-152
+modifié
+RO/AGS 2024-152
+révisé totalement RO/AGS 2000, 81;
+BO/Abl. 16/2005
+modifié
+RO/AGS 1986 f 18,
+221 | d 19, 234
+modifié
+RO/AGS 1986 f 18,
+221 | d 19, 234
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+BO/Abl. 29/2000,
+51/2000
+modifié
+BO/Abl. 39/2010
+modifié
+RO/AGS 2020-065,
+2020-066
+modifié
+RO/AGS 2020-065,
+2020-066
+modifié
+RO/AGS 2020-065,
+2020-066
+modifié
+RO/AGS 2020-065,
+2020-066
+modifié
+RO/AGS 1986 f 18,
+221 | d 19, 234
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+BO/Abl. 29/2000,
+51/2000
+modifié
+BO/Abl. 39/2010
+introduit
+RO/AGS 1986 f 18,
+221 | d 19, 234
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+
+642.1
+Elément
 Art. 178 al. 6
 
+Adoption
+Entrée en vigueur Modification
 12.03.2020 01.01.2020
+modifié
 
 Art. 180
 
@@ -21272,16 +21146,9 @@ Art. 180 al. 1
 16.12.2014 01.01.2015
 10.11.2016 01.01.2018
 
-195
-
-642.1
-Elément
 Art. 180 al. 1
 
-Adoption
-Entrée en vigueur Modification
 12.03.2020 01.01.2020
-modifié
 
 Art. 180 al. 2
 Art. 180 al. 2
@@ -21363,7 +21230,6 @@ Art. 188 al. 1
 Art. 189
 Art. 189
 Art. 189 al. 2
-Art. 192 al. 2
 
 11.03.2022
 12.12.2008
@@ -21373,19 +21239,6 @@ Art. 192 al. 2
 17.06.2005
 10.09.2010
 13.09.2001
-06.10.1976
-
-Art. 192 al. 2
-Art. 195
-
-11.03.2022 01.01.2024
-15.09.2011 01.01.2012
-
-Art. 196
-
-15.09.2011 01.01.2012
-
-196
 
 01.01.2024
 01.01.2009
@@ -21395,9 +21248,19 @@ Art. 196
 01.01.2006
 01.01.2011
 01.01.2003
-02.01.1978
 
 Source publication
+RO/AGS 2020-065,
+2020-066
+titre modifié
+RO/AGS 2020-065,
+2020-066
+modifié
+BO/Abl. 4/2015
+modifié
+BO/Abl. 49/2016,
+34/2017
+modifié
 RO/AGS 2020-065,
 2020-066
 introduit
@@ -21471,27 +21334,31 @@ révisé totalement BO/Abl. 28/2005
 révisé totalement BO/Abl. 39/2010
 modifié
 BO/Abl. 43/2001
-modifié
-RO/AGS 1976 f 285
-| d 291, RO/AGS
-1977 f 175 | d 138
-modifié
-RO/AGS 2022-102
-abrogé
-BO/Abl. 38/2011,
-52/2011
-abrogé
-BO/Abl. 38/2011,
-52/2011
+
+197
 
 642.1
 Elément
-Art. 197
+Art. 192 al. 2
 
 Adoption
 Entrée en vigueur Modification
+06.10.1976 02.01.1978
+modifié
+
+Art. 192 al. 2
+Art. 195
+
+11.03.2022 01.01.2024
 15.09.2011 01.01.2012
-abrogé
+
+Art. 196
+
+15.09.2011 01.01.2012
+
+Art. 197
+
+15.09.2011 01.01.2012
 
 Art. 198
 
@@ -21578,35 +21445,34 @@ Art. 207 al. 1
 Art. 207 al. 2
 Art. 207 al. 2
 Art. 207 al. 3
-Art. 207 al. 4
 
 17.06.2005
 10.09.2010
 17.06.2005
 10.09.2010
 08.11.2007
-15.05.1992
 
-Art. 207 al. 5
-Art. 207 al. 5
-Art. 208 al. 3
-
-17.06.2005 01.01.2006
-10.09.2010 01.01.2011
-15.05.1992 01.01.1993
-
-Art. 208 al. 4
-
-06.10.1976 02.01.1978
+198
 
 01.01.2006
 01.01.2011
 01.01.2006
 01.01.2011
 01.01.2008
-01.01.1993
 
 Source publication
+RO/AGS 1976 f 285
+| d 291, RO/AGS
+1977 f 175 | d 138
+modifié
+RO/AGS 2022-102
+abrogé
+BO/Abl. 38/2011,
+52/2011
+abrogé
+BO/Abl. 38/2011,
+52/2011
+abrogé
 BO/Abl. 38/2011,
 52/2011
 abrogé
@@ -21681,31 +21547,31 @@ modifié
 BO/Abl. 39/2010
 modifié
 BO/Abl. 49/2007
-introduit
-RO/AGS 1992 f 141,
-359 | d 149, 379
-introduit
-BO/Abl. 28/2005
-introduit
-BO/Abl. 39/2010
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 1976 f 285
-| d 291, RO/AGS
-1977 f 175 | d 138
-
-197
 
 642.1
 Elément
-Art. 208 al. 4
+Art. 207 al. 4
 
 Adoption
 Entrée en vigueur Modification
 15.05.1992 01.01.1993
-modifié
+introduit
+
+Art. 207 al. 5
+Art. 207 al. 5
+Art. 208 al. 3
+
+17.06.2005 01.01.2006
+10.09.2010 01.01.2011
+15.05.1992 01.01.1993
+
+Art. 208 al. 4
+
+06.10.1976 02.01.1978
+
+Art. 208 al. 4
+
+15.05.1992 01.01.1993
 
 Art. 208 al. 4
 Art. 208 al. 4
@@ -21793,32 +21659,26 @@ Art. 213 al. 1
 
 27.06.2000 01.01.2001
 
-Art. 213 al. 1
-
-12.03.2020 01.01.2020
-
-Art. 213 al. 2
-Art. 213 al. 2
-
-10.09.2010 01.01.2010
-12.03.2020 01.01.2020
-
-Art. 214 al. 1
-
-27.06.2000 01.01.2001
-
-Art. 214 al. 2
-
-27.06.2000 01.01.2001
-
-198
-
 01.01.2006
 01.01.2011
 01.01.2024
 02.01.1978
 
 Source publication
+RO/AGS 1992 f 141,
+359 | d 149, 379
+introduit
+BO/Abl. 28/2005
+introduit
+BO/Abl. 39/2010
+modifié
+RO/AGS 1992 f 141,
+359 | d 149, 379
+modifié
+RO/AGS 1976 f 285
+| d 291, RO/AGS
+1977 f 175 | d 138
+modifié
 RO/AGS 1992 f 141,
 359 | d 149, 379
 modifié
@@ -21889,28 +21749,43 @@ RO/AGS 2020-065,
 modifié
 BO/Abl. 29/2000,
 51/2000
-modifié
-RO/AGS 2020-065,
-2020-066
-introduit
-BO/Abl. 39/2010
-modifié
-RO/AGS 2020-065,
-2020-066
-modifié
-BO/Abl. 29/2000,
-51/2000
-introduit
-BO/Abl. 29/2000,
-51/2000
+
+199
 
 642.1
 Elément
-Art. 214 al. 2
+Art. 213 al. 1
 
 Adoption
 Entrée en vigueur Modification
 12.03.2020 01.01.2020
+modifié
+
+Art. 213 al. 2
+Art. 213 al. 2
+
+10.09.2010 01.01.2010
+12.03.2020 01.01.2020
+
+introduit
+modifié
+
+Art. 214 al. 1
+
+27.06.2000 01.01.2001
+
+modifié
+
+Art. 214 al. 2
+
+27.06.2000 01.01.2001
+
+introduit
+
+Art. 214 al. 2
+
+12.03.2020 01.01.2020
+
 modifié
 
 Art. 214 al. 3
@@ -22030,14 +21905,22 @@ modifié
 
 Art. 219 al. 1, a)
 Art. 219 al. 1, b)
+Art. 219 al. 1, c)
 Art. 219 al. 3
 
-12.09.2024 01.01.2024
-13.09.2001 01.01.2003
-27.06.2000 01.01.2001
+12.09.2024
+13.09.2001
+12.09.2024
+27.06.2000
+
+01.01.2024
+01.01.2003
+01.01.2026
+01.01.2001
 
 modifié
 modifié
+introduit
 modifié
 
 Art. 219 al. 3, c)
@@ -22052,48 +21935,18 @@ Art. 219 al. 3, c)
 
 modifié
 
-Art. 219 al. 6
-
-13.11.1995 01.09.1996
-
-abrogé
-
-Art. 219a
-
-13.11.1995 01.09.1996
-
-introduit
-
-Art. 219a
-Art. 219a al. 1
-
-11.03.2022 01.01.2024
-09.11.2006 01.07.2007
-
-titre modifié
-modifié
-
-Art. 219a al. 1
-Art. 219a al. 1
-Art. 219a al. 1
-Art. 219a al. 2
-
-12.12.2008
-10.09.2010
-11.03.2022
-11.03.2022
-
-modifié
-modifié
-modifié
-abrogé
-
-01.01.2009
-01.01.2011
-01.01.2024
-01.01.2024
+200
 
 Source publication
+RO/AGS 2020-065,
+2020-066
+BO/Abl. 39/2010
+RO/AGS 2020-065,
+2020-066
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 29/2000,
+51/2000
 RO/AGS 2020-065,
 2020-066
 BO/Abl. 29/2000,
@@ -22132,6 +21985,7 @@ BO/Abl. 38/2011,
 52/2011
 RO/AGS 2024-152
 BO/Abl. 43/2001
+RO/AGS 2024-152
 BO/Abl. 29/2000,
 51/2000
 RO/AGS 1976 f 285
@@ -22139,29 +21993,40 @@ RO/AGS 1976 f 285
 1977 f 175 | d 138
 RO/AGS 1986 f 18,
 221 | d 19, 234
-RO/AGS 1996 f 40,
-507 | d 41, 517
-RO/AGS 1996 f 40,
-507 | d 41, 5107
-RO/AGS 2022-102
-BO/Abl. 48/2006,
-22/2007
-BO/Abl. 3/2009
-BO/Abl. 39/2010
-RO/AGS 2022-102
-RO/AGS 2022-102
-
-199
 
 642.1
 Elément
+Art. 219 al. 6
+
+Adoption
+Entrée en vigueur Modification
+13.11.1995 01.09.1996
+abrogé
+
+Art. 219a
+
+13.11.1995 01.09.1996
+
+Art. 219a
+Art. 219a al. 1
+
+11.03.2022 01.01.2024
+09.11.2006 01.07.2007
+
+Art. 219a al. 1
+Art. 219a al. 1
+Art. 219a al. 1
+Art. 219a al. 2
 Art. 219a al. 3
 Art. 219a al. 4
 Art. 219a al. 5
 Art. 219a al. 6
 Art. 221 al. 4
 
-Adoption
+12.12.2008
+10.09.2010
+11.03.2022
+11.03.2022
 11.03.2022
 11.03.2022
 11.03.2022
@@ -22238,53 +22103,44 @@ Art. 235a
 
 13.11.1995 01.05.1996
 
-Art. 236 al. 1
-
-26.09.1986 01.01.1987
-
-Art. 236 al. 1
-
-15.05.1992 01.01.1993
-
-Art. 236 al. 1
-Art. 236 al. 2
-
-12.09.2024 01.01.2024
-26.09.1986 01.01.1987
-
-Art. 238
-
-26.09.1986 01.01.1987
-
-Art. 238 al. 1
-
-27.06.2000 01.01.2001
-
-Art. 238 al. 4
-
-12.12.2008 01.01.2009
-
-200
-
-Entrée en vigueur
+01.01.2009
+01.01.2011
+01.01.2024
+01.01.2024
 01.01.2024
 01.01.2024
 01.01.2024
 01.01.2024
 01.01.2012
 
-Modification
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-
 Source publication
+RO/AGS 1996 f 40,
+507 | d 41, 517
+introduit
+RO/AGS 1996 f 40,
+507 | d 41, 5107
+titre modifié
 RO/AGS 2022-102
+modifié
+BO/Abl. 48/2006,
+22/2007
+modifié
+BO/Abl. 3/2009
+modifié
+BO/Abl. 39/2010
+modifié
 RO/AGS 2022-102
+abrogé
 RO/AGS 2022-102
+abrogé
 RO/AGS 2022-102
+abrogé
+RO/AGS 2022-102
+abrogé
+RO/AGS 2022-102
+abrogé
+RO/AGS 2022-102
+modifié
 BO/Abl. 38/2011,
 52/2011
 modifié
@@ -22343,32 +22199,52 @@ BO/Abl. 29/2000,
 introduit
 RO/AGS 1996 f 54,
 485 | d 55, 492
-modifié
-RO/AGS 1986 f 18,
-221 | d 19, 234
-modifié
-RO/AGS 1992 f 141,
-359 | d 149, 379
-modifié
-RO/AGS 2024-152
-introduit
-RO/AGS 1986 f 18,
-221 | d 19, 234
-révisé totalement RO/AGS 1986 f 18,
-221 | d 19, 234
-modifié
-BO/Abl. 29/2000,
-51/2000
-modifié
-BO/Abl. 3/2009
+
+201
 
 642.1
 Elément
-Art. 238 al. 5
+Art. 236 al. 1
 
 Adoption
 Entrée en vigueur Modification
+26.09.1986 01.01.1987
+modifié
+
+Art. 236 al. 1
+
+15.05.1992 01.01.1993
+
+modifié
+
+Art. 236 al. 1
+Art. 236 al. 2
+
+12.09.2024 01.01.2024
+26.09.1986 01.01.1987
+
+modifié
+introduit
+
+Art. 238
+
+26.09.1986 01.01.1987
+
+révisé totalement
+
+Art. 238 al. 1
+
+27.06.2000 01.01.2001
+
+modifié
+
+Art. 238 al. 4
+Art. 238 al. 5
+
+12.12.2008 01.01.2009
 12.03.2020 01.01.2020
+
+modifié
 introduit
 
 Art. 239a
@@ -22511,56 +22387,26 @@ Art. 243
 abrogé
 révisé totalement
 
-Art. 244
-Art. 245
-Art. 246
-Art. 247
-Art. 248
-Art. 249
-Art. 250
-Art. 251
-Art. 252
-Titre T1
-
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-13.09.2001
-12.03.2020
-
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
+202
 
 01.01.2011
 01.01.2006
 01.01.2006
 01.01.2001
 
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2020
-
 Source publication
+RO/AGS 1986 f 18,
+221 | d 19, 234
+RO/AGS 1992 f 141,
+359 | d 149, 379
+RO/AGS 2024-152
+RO/AGS 1986 f 18,
+221 | d 19, 234
+RO/AGS 1986 f 18,
+221 | d 19, 234
+BO/Abl. 29/2000,
+51/2000
+BO/Abl. 3/2009
 RO/AGS 2020-065,
 2020-066
 RO/AGS 1995 f 55,
@@ -22605,27 +22451,60 @@ BO/Abl. 49/2016,
 RO/AGS 2024-150
 BO/Abl. 29/2000,
 51/2000
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-BO/Abl. 43/2001
-RO/AGS 2020-065,
-2020-066
-
-201
 
 642.1
 Elément
-Art. T1-1
+Art. 244
+Art. 245
+Art. 246
+Art. 247
+Art. 248
+Art. 249
+Art. 250
+Art. 251
+Art. 252
+Titre T1
 
 Adoption
-Entrée en vigueur Modification
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+13.09.2001
+12.03.2020
+
+Entrée en vigueur
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2020
+
+Modification
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+Art. T1-1
+
 12.03.2020 01.01.2020
+
 introduit
 
 Art. T1-2
@@ -22652,9 +22531,18 @@ Annexe A1
 
 introduit
 
-202
-
 Source publication
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+BO/Abl. 43/2001
+RO/AGS 2020-065,
+2020-066
 RO/AGS 2020-065,
 2020-066
 RO/AGS 2020-065,
@@ -22664,6 +22552,8 @@ RO/AGS 2020-065,
 RO/AGS 2020-065,
 2020-066
 RO/AGS 2024-152
+
+203
 
 642.1-A1
 
