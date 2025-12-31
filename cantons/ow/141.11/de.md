@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/141.11/versions/1918/show_as_json"
+version: "2026-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/141.11/versions/1964/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13452"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalverordnung
 
 (PV)
 
-vom 29.01.1998 (Stand 01.01.2025)
+vom 29.01.1998 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung regelt in Ergänzung des Staatsverwaltungsgesetzes das öffentlich-rechtliche Dienstverhältnis der Angestellten der Staatsverwaltung.
 
-<sup>2</sup> Die Vorschriften dieser Verordnung gelten auch für das Personal des Kantonsspitals und die Leitung der kantonalen Ausgleichskasse, soweit die Gesetzgebung oder die Anstellungsverträge keine abweichenden Vorschriften enthalten. \*
+<sup>2</sup> Die Vorschriften dieser Verordnung gelten auch für die Leitung der kantonalen Ausgleichskasse, soweit die Gesetzgebung oder die Anstellungsverträge keine abweichenden Vorschriften enthalten. \*
 
 <sup>3</sup> Der Regierungsrat kann für einzelne Verwaltungsbereiche abweichende, berufsbedingte Ausführungsbestimmungen erlassen.
 
@@ -465,7 +465,8 @@ geändert durch:
 - Nachtrag vom 1. Dezember 2011, in Kraft seit 1. Januar 2012 (OGS 2011, 70, OGS 2012, 1),
 - Nachtrag vom 17. Dezember 2018 (OGS 2018, 46), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen vom 5. und 17. Dezember 2018 (22.18.05), in Kraft seit 1. Januar 2019 (OGS 2019, 5),
 - Nachtrag vom 27. Mai 2021 (OGS 2021, 20), Botschaft und Vorlage des Regierungsrats vom 22. März 2021, Kantonsratssitzungen vom 27. Mai 2021 (22.21.01), in Kraft seit 1. August 2021 (OGS 2021, 27),
-- Nachtrag zum Staatsverwaltungsgesetz vom 31. Oktober 2024 (OGS 2024, 27), Botschaft und Vorlage des Regierungsrats vom 25. Juni 2024, Kantonsratssitzung vom 31. Oktober 2024 (22.24.06), in Kraft seit 1. Januar 2025 (OGS 2024, 39)
+- Nachtrag zum Staatsverwaltungsgesetz vom 31. Oktober 2024 (OGS 2024, 27), Botschaft und Vorlage des Regierungsrats vom 25. Juni 2024, Kantonsratssitzung vom 31. Oktober 2024 (22.24.06), in Kraft seit 1. Januar 2025 (OGS 2024, 39),
+- Spitalgesetz vom 27. Juni 2025 (OGS 2025, 21a), Botschaft und Vorlage des Regierungsrats vom 18. Februar 2025, Kantonsratssitzungen vom 22. Mai und 27. Juni 2025 (22.25.02), in Kraft 1. Januar 2025 (OGS 2025, 33)
 
 Der Nachtrag vom 11. September 2008 (Vaterschaftsurlaub; OGS 2008, 71, OGS 2009, 67) wurde an der Volksabstimmung vom 8. Februar 2009 (OGS 2009, 11) abgelehnt
 
@@ -517,6 +518,7 @@ OGS 1999, 4
 | 31.10.2024 | 01.01.2025 | Art. 33 Abs. 2 | geändert | OGS 2024, 27 |
 | 31.10.2024 | 01.01.2025 | Art. 34 Abs. 2 | geändert | OGS 2024, 27 |
 | 31.10.2024 | 01.01.2025 | Art. 34a Abs. 2 | geändert | OGS 2024, 27 |
+| 27.06.2025 | 01.01.2026 | Art. 1 Abs. 2 | geändert | OGS 2025, 21a |
 
 # Änderungstabelle - Nach Artikel
 
@@ -525,6 +527,7 @@ OGS 1999, 4
 | Erlass | 29.01.1998 | 01.01.1999 | Erstfassung | OGS 1999, 4 |
 | Art. 1 Abs. 2 | 26.01.2001 | 01.03.2001 | geändert | OGS 2001, 9 |
 | Art. 1 Abs. 2 | 25.01.2002 | 01.01.2002 | geändert | OGS 2002, 2 |
+| Art. 1 Abs. 2 | 27.06.2025 | 01.01.2026 | geändert | OGS 2025, 21a |
 | Art. 6 Abs. 4 | 27.05.2021 | 01.08.2021 | aufgehoben | OGS 2021, 20 |
 | Art. 15 | 05.05.2006 | 01.07.2006 | totalrevidiert | OGS 2006, 34 |
 | Art. 17 Abs. 2 | 31.10.2024 | 01.01.2025 | geändert | OGS 2024, 27 |
