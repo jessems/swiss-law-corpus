@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "732.11"
 title: "Verordnung zum Zivilschutzgesetz im Kanton Basel-Landschaft"
 lang: "de"
-version: "2025-05-01"
-source: "https://www.lexfind.ch/tolv/252971/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257095/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33959"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 zum Zivilschutzgesetz im Kanton Basel-Landschaft
 (Vo ZSG BL)
-Vom 31. Mai 2022 (Stand 1. Mai 2025)
+Vom 31. Mai 2022 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und das Gesetz über den Zivilschutz im Kanton Basel-Landschaft vom 20. Mai 20212),
@@ -266,10 +266,12 @@ Sie stellen die Schutzplatzbilanz jährlich dem AMB zu.
 Der Schutzplatzbedarf ist gedeckt, wenn für mindestens 110 % der ständigen
 Wohnbevölkerung einer Einwohnergemeinde oder eines Beurteilungsgebietes
 Schutzplätze vorhanden sind.
-§ 21
-Gemeinsame Schutzräume
-1
-Vorgeschriebene Schutzplätze für einzelne Gebäude können in gemeinsamen Schutzräumen zusammengelegt werden.
+5
+Das AMB kann bei Wohnhäusern mit weniger als 38 Zimmern den Bau von
+Schutzräumen anordnen, sofern in der betroffenen Einwohnergemeinde oder
+im betroffenen Beurteilungsgebiet Schutzplätze für weniger als 110 % der ständigen Wohnbevölkerung vorhanden sind. Bei Wohnhäusern mit weniger als
+15 Zimmern kann dies nur auf Antrag der betroffenen Einwohnergemeinde
+angeordnet werden. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -279,8 +281,13 @@ GS 2022.059
 
 732.11
 
+§ 21
+Gemeinsame Schutzräume
+1
+Vorgeschriebene Schutzplätze für einzelne Gebäude können in gemeinsamen Schutzräumen zusammengelegt werden.
 § 22
-Ersatzbeiträge / Schutzraumbaupflicht
+
+Ausnahmen von der Schutzraumbau- und Ersatzbeitragspflicht *
 1
 Sind in Einwohnergemeinden oder in einem Beurteilungsgebiet für mindestens 110 % der ständigen Wohnbevölkerung Schutzplätze vorhanden, die den
 vom Bund festgelegten Mindestanforderungen entsprechen und abgenommen
@@ -290,10 +297,7 @@ Das AMB kann Ausnahmen von der Pflicht zum Erstellen von Schutzplätzen
 sowie von der Leistung von Ersatzbeiträgen nach den Vorgaben des Bundes
 bewilligen.
 3
-Das AMB kann in Einwohnergemeinden oder in einem Beurteilungsgebiet mit
-weniger als 1'000 Einwohnerinnen und Einwohnern im Einverständnis mit der
-betroffenen Einwohnergemeinde auch bei Wohnhäusern mit weniger als
-38 Zimmern den Bau von Schutzräumen anordnen.
+…*
 § 23
 Schutzraumkataster
 1
@@ -307,9 +311,7 @@ c.
 Anzahl Schutzplätze des Schutzraums;
 d.
 Datum der letzten Schutzraumkontrolle;
-*
-e.
-Zustand des Schutzraums;
+e. * Zustand des Schutzraums;
 f. * Vornamen, Namen und Kontaktdaten von Stellvertreterinnen und Stellvertreter der Eigentümerschaft der einzelnen Schutzräume;
 g. * Vornamen, Namen und Kontaktdaten von Verwaltungen von Liegenschaften mit Schutzräumen;
 h. * den eidgenössischen Gebäudeidentifikator (EGID) der Liegenschaften mit
@@ -429,17 +431,15 @@ Die Einwohnergemeinden reichen Projekte für die Erstellung und die Erneuerung v
 2
 Das AMB prüft die Projekte und leitet sie dem Bundesamt für Bevölkerungsschutz zur Genehmigung weiter.
 § 30
-Aufhebung von Schutzanlagen
+Aufhebung und Stilllegung von Schutzanlagen *
 1
-Für die Aufhebung von Schutzanlagen ist dem AMB ein Gesuch zuhanden
-des Bundes einzureichen.
+Für die Aufhebung und Stilllegung von Schutzanlagen ist dem AMB ein Gesuch zuhanden des Bundes einzureichen. *
 § 31
 Ersatzbeiträge
 1
-Für einen nicht erstellten Schutzplatz ist eine Ersatzabgabe von CHF 700.–
-zu entrichten.
+…*
 2
-Die Ersatzbeiträge sind dem Kanton zu entrichten.
+Die vom AMB verfügten Ersatzbeiträge sind dem Kanton zu entrichten. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.059
@@ -475,6 +475,10 @@ der Ersatzbeiträge die Bestimmungen dieser Verordnung.
 Für Baugesuche, die vor dem Inkrafttreten dieser Verordnung erstmalig beim
 Bauinspektorat eingereicht wurden, gelten für die Festlegung der Höhe der
 Ersatzbeiträge die Bestimmungen der bisherigen Verordnung.
+3
+Für Baugesuche, die vor dem Inkrafttreten der Änderung dieser Verordnung
+vom 25. November 2025 erstmalig beim Bauinspektorat eingereicht wurden,
+gelten für die Höhe der Ersatzbeiträge die Bestimmungen der bisherigen Verordnung. *
 
 7 Haftpflichtversicherung, Strafwesen und Haftung
 § 35
@@ -488,6 +492,15 @@ Zuständigkeiten im Strafwesen
 1
 Für Verwarnungen und Verzeigungen gegenüber Schutzdienstleistenden ist
 die aufbietende Stelle zuständig.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.059
+
+10
+
+732.11
+
 § 37
 Haftung
 1
@@ -499,7 +512,7 @@ GS 2022.059
 
 732.11
 
-10
+11
 
 Änderungstabelle - Nach Beschlussdatum
 Beschlussdatum
@@ -742,13 +755,93 @@ eingefügt
 
 GS 2025.014
 
+25.11.2025
+
+01.01.2026
+
+§ 20 Abs. 5
+
+eingefügt
+
+GS 2025.062
+
+25.11.2025
+
+01.01.2026
+
+§ 22
+
+Titel geändert
+
+GS 2025.062
+
+25.11.2025
+
+01.01.2026
+
+§ 22 Abs. 3
+
+aufgehoben
+
+GS 2025.062
+
+25.11.2025
+
+01.01.2026
+
+§ 30
+
+Titel geändert
+
+GS 2025.062
+
+25.11.2025
+
+01.01.2026
+
+§ 30 Abs. 1
+
+geändert
+
+GS 2025.062
+
+25.11.2025
+
+01.01.2026
+
+§ 31 Abs. 1
+
+aufgehoben
+
+GS 2025.062
+
+25.11.2025
+
+01.01.2026
+
+§ 31 Abs. 2
+
+geändert
+
+GS 2025.062
+
+25.11.2025
+
+01.01.2026
+
+§ 34 Abs. 3
+
+eingefügt
+
+GS 2025.062
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.059
 
 732.11
 
-11
+12
 
 Änderungstabelle - Nach Paragraf
 Element
@@ -820,6 +913,36 @@ GS 2023.067
 geändert
 
 GS 2023.067
+
+§ 20 Abs. 5
+
+25.11.2025
+
+01.01.2026
+
+eingefügt
+
+GS 2025.062
+
+§ 22
+
+25.11.2025
+
+01.01.2026
+
+Titel geändert
+
+GS 2025.062
+
+§ 22 Abs. 3
+
+25.11.2025
+
+01.01.2026
+
+aufgehoben
+
+GS 2025.062
 
 § 23 Abs. 2, Bst. b.
 
@@ -980,6 +1103,56 @@ GS 2025.014
 eingefügt
 
 GS 2025.014
+
+§ 30
+
+25.11.2025
+
+01.01.2026
+
+Titel geändert
+
+GS 2025.062
+
+§ 30 Abs. 1
+
+25.11.2025
+
+01.01.2026
+
+geändert
+
+GS 2025.062
+
+§ 31 Abs. 1
+
+25.11.2025
+
+01.01.2026
+
+aufgehoben
+
+GS 2025.062
+
+§ 31 Abs. 2
+
+25.11.2025
+
+01.01.2026
+
+geändert
+
+GS 2025.062
+
+§ 34 Abs. 3
+
+25.11.2025
+
+01.01.2026
+
+eingefügt
+
+GS 2025.062
 
 Anhang 1
 
