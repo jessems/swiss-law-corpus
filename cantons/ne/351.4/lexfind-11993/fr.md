@@ -3,101 +3,70 @@ jurisdiction: "NE"
 number: "351.4"
 title: "Arrêté d’application en matière d’exécution des expulsions pénales"
 lang: "fr"
-version: "2017-03-08"
-source: "https://www.lexfind.ch/tolv/226055/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/351.4.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11993"
-format: "pdf"
+format: "portal-html"
 ---
 
-351.4
-8
-mars
-2017
-
-Arrêté
-d’application en matière d’exécution des expulsions
-pénales
-
-État au
 8 mars 2017
 
+Arrêté d’application en matière d’exécution des expulsions pénales
+
+[^1]
+
+État au 1<sup>er</sup> janvier 2026
+
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu les articles 66a à 66d du code pénal (CP), du 21 décembre 19371) ;
-vu les articles 49a à 49c code pénal militaire (CPM), du 13 juin 19272) ;
-vu les articles 75, 76 et 78 de la loi fédérale sur les étrangers (LEtr), du
-16 décembre 20053) ;
-sur la proposition du conseiller d'État, chef du Département de l’économie et
-de l’action sociale,
+
+vu les articles 66a à 66d du code pénal (CP), du 21 décembre 1937[^2] ;
+
+vu les articles 49a à 49c code pénal militaire (CPM), du 13 juin 1927[^3];
+
+vu les articles 75, 76 et 78 de la loi fédérale sur les étrangers (LEtr), du 16 décembre 2005[^4] ;
+
+sur la proposition du conseiller d'État, chef du Département de l’économie et de l’action sociale,
+
 arrête :
-Service des
-migrations
 
-Article premier Le service des migrations est l'autorité cantonale compétente
-pour :
-a) exécuter les expulsions pénales ;
-b) statuer sur le report de l’exécution de l’expulsion pénale obligatoire ;
-c) ordonner les mesures de contrainte prévues par la loi fédérale sur les
-étrangers dans le cadre de l’exécution de l’expulsion pénale.
+###### Article premier Service des migrations
 
-Service
-pénitentiaire
+Le service des migrations est l'autorité cantonale compétente pour :
 
-Art. 2 1Le service pénitentiaire communique, sans délai, au service des
-migrations la date à laquelle l’expulsion pénale devra intervenir, dès qu’elle est
-déterminée, ainsi que tout document nécessaire à l’exécution de l’expulsion
-pénale.
+- a) exécuter les expulsions pénales ;
+- b) statuer sur le report de l’exécution de l’expulsion pénale obligatoire ;
+- c) ordonner les mesures de contrainte prévues par la loi fédérale sur les étrangers dans le cadre de l’exécution de l’expulsion pénale.
 
-Collaboration
+###### Art. 2 Service pénitentiaire
 
-Art. 3 Le service pénitentiaire et le service des migrations collaborent dans le
-cadre de l’organisation de l’exécution de l’expulsion pénale.
+<sup>1</sup> Le service pénitentiaire communique, sans délai, au service des migrations la date à laquelle l’expulsion pénale devra intervenir, dès qu’elle est déterminée, ainsi que tout document nécessaire à l’exécution de l’expulsion pénale.
 
-Service de la
-justice
+###### Art. 3 Collaboration
 
-Art. 4 Le service de la justice est l’autorité compétente pour toute inscription
-relative à une expulsion pénale dans VOSTRA.
+Le service pénitentiaire et le service des migrations collaborent dans le cadre de l’organisation de l’exécution de l’expulsion pénale.
 
-Autorités
-judiciaires
+###### Art. 4 Service de la justice
 
-Art. 5 Les autorités judiciaires communiquent, sans délai, au service des
-migrations les jugements et ordonnances dans lesquels est prononcée une
-expulsion pénale ou une renonciation à une expulsion pénale et leur date
-d’entrée en force.
+Le service de la justice est l’autorité compétente pour toute inscription relative à une expulsion pénale dans VOSTRA.
 
-Recours
+###### Art. 5 Autorités judiciaires
 
-Art. 6 1La décision relative au report de l’expulsion pénale peut faire l’objet
-d’un recours auprès du Tribunal cantonal.
+Les autorités judiciaires communiquent, sans délai, au service des migrations les jugements et ordonnances dans lesquels est prononcée une expulsion pénale ou une renonciation à une expulsion pénale et leur date d’entrée en force.
 
-FO 2017 No 10
-1) RS 311.0
-2) RS 321.0
-3) RS 142.20
+###### Art. 6 Recours
 
-1
+<sup>1</sup> La décision relative au report de l’expulsion pénale peut faire l’objet d’un recours auprès du Tribunal cantonal.
 
-351.4
-Les dispositions de la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19794), sont applicables.
-2
+<sup>2</sup> Les dispositions de la loi sur la procédure administrative (LPA), du 18 mars 2025[^5], sont applicables.
 
-Entrée en vigueur
-et publication
+###### Art. 7 Entrée en vigueur et publication
 
-Art. 7
+<sup>1</sup> Le présent arrêté entre en vigueur immédiatement.
 
-1
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Le présent arrêté entre en vigueur immédiatement.
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-2
-
-4)
-
-2
-
-RSN 152.130
+[^1]: FO 2017 No 10
+[^2]: RS 311.0
+[^3]: RS 321.0
+[^4]: RS 142.20
+[^5]: RSN 152.130
