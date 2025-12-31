@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "64"
 title: "Verordnung über die Prüfung der Betreibungs- und Konkursbeamten sowie der Sachwalter"
 lang: "de"
-version: "2013-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/64/versions/2260/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/64/versions/4603/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9769"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Prüfung der Betreibungs- und Konkursbeamten sowie der Sachwalter
 
-vom 11.11.1996 (Stand 01.06.2013)
+vom 11.11.1996 (Stand 01.01.2026)
 
 Das Obergericht des Kantons Luzern,
 
@@ -45,7 +45,7 @@ beschliesst:
 - b. \* eine Bescheinigung der Handlungsfähigkeit,
 - c. \* ein Auszug aus dem Strafregister,
 - d. ein Auszug aus dem Betreibungsregister über die letzten fünf Jahre,
-- e. die Quittung der kantonalen Gerichtskasse über die Bezahlung der Prüfungsgebühr.
+- e. \* die Quittung des Finanz- und Rechnungswesens Gerichte (FRG) über die Bezahlung der Prüfungsgebühr.
 
 <sup>5</sup> Das Kantonsgericht entscheidet über das Gesuch und überweist bei Zulassung die Akten dem Präsidenten oder der Präsidentin der Prüfungskommission. \*
 
@@ -129,6 +129,7 @@ G 1996 335
 | § 2 Abs. 3 | 17.01.2005 | 01.03.2005 | geändert | G 2005 10 |
 | § 2 Abs. 4, b. | 17.01.2005 | 01.03.2005 | geändert | G 2005 10 |
 | § 2 Abs. 4, c. | 17.01.2005 | 01.03.2005 | geändert | G 2005 10 |
+| § 2 Abs. 4, e. | 11.11.2025 | 01.01.2026 | geändert | G 2025-089 |
 | § 2 Abs. 5 | 18.06.2012 | 01.07.2012 | geändert | G 2012 146 |
 | § 5 Abs. 2 | 03.11.1997 | 01.01.1998 | geändert | G 1997 372 |
 | § 7 Abs. 4 | 18.06.2012 | 01.07.2012 | geändert | G 2012 146 |
@@ -150,6 +151,7 @@ G 1996 335
 | 18.06.2012 | 01.07.2012 | § 2 Abs. 5 | geändert | G 2012 146 |
 | 18.06.2012 | 01.07.2012 | § 7 Abs. 4 | geändert | G 2012 146 |
 | 18.06.2012 | 01.07.2012 | § 9 | geändert | G 2012 146 |
+| 11.11.2025 | 01.01.2026 | § 2 Abs. 4, e. | geändert | G 2025-089 |
 
 [^1]: SRL Nr. 290
 [^2]: Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127), wurde in den §§ 1–4, 7 und 9 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
