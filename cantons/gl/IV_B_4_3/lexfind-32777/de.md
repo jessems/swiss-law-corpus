@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/4/3"
 title: "Reglement über den Bildungsgang Fachmittelschule der Kantonsschule Glarus"
 lang: "de"
-version: "2025-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/3/versions/2523/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/3/versions/2592/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32777"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über den Bildungsgang Fachmittelschule der Kantonsschule Glarus
 
 (Reglement Fachmittelschule, RFMS)
 
-Vom 12.06.2020 (Stand 01.01.2025)
+Vom 12.06.2020 (Stand 01.01.2026)
 
 Der Kantonsschulrat,
 
@@ -53,13 +53,13 @@ erlässt:
 
 <sup>4</sup> Die Schulleitung erlässt eine Weisung zur Aufnahmeprüfung, in welcher sie insbesondere Anmeldung, Durchführung und Bestehen der Prüfung regelt.
 
-<sup>5</sup> Bei Lernenden von ausserkantonalen Schulen zählen die Beurteilungen durch die abgebende Schule bei der Aufnahmeprüfung nicht.
+<sup>5</sup> … \*
 
 <sup>6</sup> Für ausserkantonale Lernende wird eine Prüfungsgebühr erhoben.
 
 ###### Art. 5 Ausserordentliche Aufnahme
 
-<sup>1</sup> Lernende aus ausserkantonalen, staatlich anerkannten Mittelschulen werden gemäss ihrem Promotionsstand in die Fachmittelschule aufgenommen.
+<sup>1</sup> Lernende aus ausserkantonalen, staatlich anerkannten Mittelschulen können gemäss ihrem Promotionsstand in die Fachmittelschule aufgenommen werden. \*
 
 <sup>2</sup> Die Schulleitung kann einer Aufnahme auch zustimmen, wenn eine gleichwertige Vorbildung nachgewiesen ist.
 
@@ -164,11 +164,11 @@ erlässt:
 
 ###### Art. 14 Promotionsrhythmus
 
-<sup>1</sup> Die Promotionen fallen für die ersten und zweiten Klassen auf das Ende des Schuljahres.
+<sup>1</sup> Die Promotionstermine fallen für die ersten und zweiten Klassen auf das Ende des Schuljahres. \*
 
 <sup>2</sup> Lernende der ersten und zweiten Klassen, welche die Promotionsbedingungen nicht erfüllen, werden nicht promoviert.
 
-<sup>3</sup> Für die dritte Klasse gibt es keine Promotionsentscheide, sondern die Abschlussprüfung
+<sup>3</sup> Für die dritte Klasse gibt es keine Promotionsentscheide, sondern die Abschlussprüfung. \*
 
 ###### Art. 15 Repetition
 
@@ -290,6 +290,10 @@ SBE 2020 27
 | 11.11.2024 | 01.01.2025 | Art. 22 | eingefügt | SBE 2024 43 |
 | 11.11.2024 | 01.01.2025 | Titel 8. | eingefügt | SBE 2024 43 |
 | 11.11.2024 | 01.01.2025 | Art. 23 | eingefügt | SBE 2024 43 |
+| 12.06.2025 | 01.01.2026 | Art. 4 Abs. 5 | aufgehoben | SBE 2025 32 |
+| 12.06.2025 | 01.01.2026 | Art. 5 Abs. 1 | geändert | SBE 2025 32 |
+| 12.06.2025 | 01.01.2026 | Art. 14 Abs. 1 | geändert | SBE 2025 32 |
+| 12.06.2025 | 01.01.2026 | Art. 14 Abs. 3 | geändert | SBE 2025 32 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -297,6 +301,8 @@ SBE 2020 27
 |---|---|---|---|---|
 | Erlass | 12.06.2020 | 01.08.2020 | Erstfassung | SBE 2020 27 |
 | Art. 4 Abs. 2 | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
+| Art. 4 Abs. 5 | 12.06.2025 | 01.01.2026 | aufgehoben | SBE 2025 32 |
+| Art. 5 Abs. 1 | 12.06.2025 | 01.01.2026 | geändert | SBE 2025 32 |
 | Art. 11 Abs. 1, b., 1. | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
 | Art. 11 Abs. 1, c., 3a. | 11.11.2024 | 01.01.2025 | eingefügt | SBE 2024 43 |
 | Art. 11 Abs. 1, d., 1. | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
@@ -304,6 +310,8 @@ SBE 2020 27
 | Art. 11 Abs. 1, d., 4. | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
 | Art. 12 Abs. 1 | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
 | Art. 12 Abs. 2 | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
+| Art. 14 Abs. 1 | 12.06.2025 | 01.01.2026 | geändert | SBE 2025 32 |
+| Art. 14 Abs. 3 | 12.06.2025 | 01.01.2026 | geändert | SBE 2025 32 |
 | Art. 17 Abs. 3 | 11.11.2024 | 01.01.2025 | geändert | SBE 2024 43 |
 | Art. 17 Abs. 4 | 11.11.2024 | 01.01.2025 | eingefügt | SBE 2024 43 |
 | Art. 17 Abs. 5 | 11.11.2024 | 01.01.2025 | eingefügt | SBE 2024 43 |
