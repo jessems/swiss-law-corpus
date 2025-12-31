@@ -4,8 +4,8 @@ sr: "0.142.113.672"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/1059"
 title: "Accordo del 25 febbraio 2019 tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e Irlanda del Nord sui diritti dei cittadini in seguito al recesso del Regno Unito dall'Unione europea e dall'Accordo sulla libera circolazione delle persone (con allegato)"
 lang: "it"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1059/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2020-1059-20210301-it-xml-12.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/1059/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-1059-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna<br>e
 
 Concluso il 25 febbraio 2019<br>Approvato dall’Assemblea federale il 25 settembre 2020[^1]<br>Applicato provvisoriamente dal 1° gennaio 2021<br>Entrato in vigore mediante scambio di note il 1° marzo 2021[^2]
 
-(Stato 1° marzo 2021)
+(Stato 1° gennaio 2026)
 
 La Confederazione Svizzera<br>e<br>il Regno Unito di Gran Bretagna e Irlanda del Nord
 
@@ -290,33 +290,9 @@ La Svizzera e il Regno Unito possono esigere dai frontalieri che richiedano un d
 
 <sup>3.</sup> I cittadini di una Parte che erano frontalieri nell’altra Parte prima della data stabilita e che hanno conservato questo status possono acquistare beni immobili nell’altra Parte nella quale sono frontalieri, conformemente all’allegato I articolo 25 paragrafo 3 ALC.
 
-### Capo 4: Prestatori di servizi
+### Capo 4: ...
 
-###### Art. 23 Diritti dei prestatori di servizi
-
-<sup>1.</sup>
-
-Con riferimento all’articolo 5 e all’allegato I articolo 17 ALC, i prestatori di servizi provenienti dalla Svizzera e dal Regno Unito hanno il diritto di continuare a prestare i loro servizi sul territorio dell’altra Parte alla data stabilita o dopo di essa per un periodo non superiore a 90 giorni di lavoro effettivo per anno civile. A tal fine valgono le seguenti condizioni:
-
-- i) tali persone prestano i loro servizi sulla base di un contratto di servizio scritto[^6] la cui conclusione è avvenuta e la cui esecuzione è iniziata prima della data stabilita;
-- ii) la prestazione dei servizi non può continuare oltre il termine di un periodo di cinque anni a partire dalla data stabilita, a meno che tale periodo non sia prorogato conformemente al paragrafo 2.
-
-<sup>2.</sup> Prima del termine del periodo di cui al paragrafo 1 punto (ii) e di ogni periodo successivo di cinque anni, le Parti riesaminano congiuntamente, in seno al Comitato misto, se prorogare il periodo di cui al paragrafo 1 punto (ii). Qualora ritengano che non ci siano motivi validi che giustifichino una mancata proroga del periodo, le Parti prorogano il periodo di ulteriori cinque anni per decisione del Comitato misto.
-
-<sup>3.</sup> Il presente articolo decade qualora sia concluso e reso applicabile tra le Parti un accordo relativo alla circolazione delle persone fisiche ai fini della prestazione di servizi conformemente ai diritti e agli obblighi delle Parti ai sensi dell’Accordo generale sugli scambi dei servizi dell’Organizzazione mondiale del commercio.
-
-<sup>4.</sup> Gli allegati II e III dell’ALC si applicano per analogia. A tal fine ogni riferimento a uno «Stato membro» nel titolo II della direttiva 2005/36/CE[^7] del Parlamento europeo e del Consiglio e nella direttiva 77/249/CEE[^8] del Consiglio è considerato applicabile soltanto alla Svizzera e al Regno Unito in modo tale che per esercitare la loro professione i prestatori di servizi debbano essere stabiliti in Svizzera o nel Regno Unito. Ai fini dell’applicazione dell’allegato II, le disposizioni del titolo II del regolamento (CE) n. 883/2004[^9] del Parlamento europeo e del Consiglio sono applicabili durante i periodi di cui al paragrafo 1 ai prestatori di servizi che non rientrano o non rientrano più nel disposto dell’articolo 25.
-
-<sup>5.</sup> I prestatori di servizi ai sensi del presente articolo godono del diritto di ingresso e di uscita dalla Svizzera e dal Regno Unito conformemente all’articolo 13 del presente Accordo.
-
-<sup>6.</sup> La Svizzera e il Regno Unito possono limitare i diritti dei prestatori di servizi ai sensi del presente articolo conformemente all’articolo 17 del presente Accordo.
-
-###### Art. 24 Rilascio di un documento attestante i diritti dei prestatori di servizi
-
-La Svizzera e il Regno Unito possono esigere dai prestatori di servizi che richiedano un documento:
-
-- a) che attesti la titolarità dei diritti di cui al presente titolo; o
-- b) che conferisca i diritti di cui al presente titolo.
+###### Art. 23 e 24[^6]
 
 # Parte terza: Coordinamento dei sistemi di sicurezza sociale
 
@@ -346,7 +322,7 @@ Fatte salve le parti seconda e quarta, la presente parte si applica:
 
 ###### Art. 26 Norme di coordinamento in materia di sicurezza sociale
 
-<sup>1.</sup> Alle persone che rientrano nel campo di applicazione della presente parte si applicano le norme e gli obiettivi di cui all’articolo 8 ALC, al regolamento (CE) n. 883/2004 e al regolamento (CE) n. 987/2009[^10].
+<sup>1.</sup> Alle persone che rientrano nel campo di applicazione della presente parte si applicano le norme e gli obiettivi di cui all’articolo 8 ALC, al regolamento (CE) n. 883/2004 e al regolamento (CE) n. 987/2009[^7].
 
 La Svizzera e il Regno Unito tengono conto delle decisioni e delle raccomandazioni della Commissione amministrativa per il coordinamento dei sistemi di sicurezza sociale («Commissione amministrativa»), istituita con il regolamento (CE) n. 883/2004 presso la Commissione europea, il cui elenco figura nell’allegato I parte I del presente Accordo.
 
@@ -384,7 +360,7 @@ Le disposizioni della presente parte applicabili ai cittadini svizzeri si applic
 - a) l’Unione abbia concluso e applichi un accordo corrispondente con il Regno Unito applicabile ai cittadini svizzeri; e
 - b) l’Unione abbia concluso e applichi un accordo corrispondente con la Svizzera applicabile ai cittadini del Regno Unito.
 
-<sup>2.</sup> Non appena il Regno Unito e la Svizzera notificano la data di entrata in vigore degli accordi di cui al paragrafo 1, il Comitato misto istituito dall’articolo 6 fissa la data a decorrere dalla quale le disposizioni della presente parte si applicano ai cittadini degli Stati membri dell’Unione[^11].
+<sup>2.</sup> Non appena il Regno Unito e la Svizzera notificano la data di entrata in vigore degli accordi di cui al paragrafo 1, il Comitato misto istituito dall’articolo 6 fissa la data a decorrere dalla quale le disposizioni della presente parte si applicano ai cittadini degli Stati membri dell’Unione[^8].
 
 ###### Art. 26c Applicazione della presente parte in mancanza di un pertinente accordo di recesso tra il Regno Unito e l’Unione
 
@@ -455,12 +431,12 @@ Fatte salve le parti seconda e terza, la presente parte si applica ai cittadini 
 Il riconoscimento da parte della Svizzera e del Regno Unito prima della data stabilita delle qualifiche professionali ai sensi dell’articolo 3 paragrafo 1 lettera b della direttiva 2005/36/CE del Parlamento europeo e del Consiglio continua a produrre effetti nel rispettivo Stato, incluso, se del caso, il diritto di esercitare la professione alle stesse condizioni dei cittadini di tale Stato, qualora il riconoscimento sia avvenuto in base a una delle disposizioni seguenti:
 
 - a) titolo III della direttiva 2005/36/CE per il riconoscimento delle qualifiche professionali nel quadro dell’esercizio della libertà di stabilimento, laddove tale riconoscimento rientra nell’ambito del regime generale di riconoscimento dei titoli di formazione, del sistema di riconoscimento dell’esperienza professionale o del sistema di riconoscimento in base al coordinamento delle condizioni minime di formazione;
-- b) articolo 10 paragrafi 1 e 3 della direttiva 98/5/CE[^12] del Parlamento europeo e del Consiglio per agevolare l’esercizio permanente della professione di avvocato in uno Stato diverso da quello in cui è stata conseguita la qualifica;
-- c) direttiva 74/556/CEE[^13] del Consiglio per l’ammissione di prove attestanti le conoscenze e le attitudini necessarie per accedere ad attività indipendenti e attività di intermediari attinenti al commercio e alla distribuzione di prodotti tossici o ad attività che comportano l’utilizzazione professionale dei prodotti tossici, o per esercitarle.
+- b) articolo 10 paragrafi 1 e 3 della direttiva 98/5/CE[^9] del Parlamento europeo e del Consiglio per agevolare l’esercizio permanente della professione di avvocato in uno Stato diverso da quello in cui è stata conseguita la qualifica;
+- c) direttiva 74/556/CEE[^10] del Consiglio per l’ammissione di prove attestanti le conoscenze e le attitudini necessarie per accedere ad attività indipendenti e attività di intermediari attinenti al commercio e alla distribuzione di prodotti tossici o ad attività che comportano l’utilizzazione professionale dei prodotti tossici, o per esercitarle.
 
 <sup>2.</sup> Gli avvocati che erano iscritti presso la corrispondente autorità competente in Svizzera o nel Regno Unito ai sensi dell’articolo 3 della direttiva 98/5/CE e che esercitavano in Svizzera l’attività in maniera permanente con il titolo professionale rilasciato nel Regno Unito o esercitavano nel Regno Unito con il titolo professionale rilasciato in Svizzera (tali titoli si intendono come titoli professionali dello Stato di origine ai sensi dell’articolo 1 paragrafo 2 lettera d della direttiva 98/5/CE) prima della data stabilita ai sensi dell’articolo 2 della direttiva 98/5/CE possono continuare a esercitare l’attività in maniera permanente con il titolo professionale di origine in conformità con la direttiva 98/5/CE, a condizione che l’iscrizione sia continuativa. Qualora un avvocato che esercita l’attività con il titolo professionale di origine non sia più iscritto, si applicano la legislazione nazionale o le condizioni di un eventuale accordo posteriore tra la Svizzera e il Regno Unito nel caso in cui questo richieda nuovamente l’iscrizione.
 
-<sup>3.</sup> Le Parti continuano ad applicare fra loro la direttiva 86/653/CEE[^14] del Consiglio sugli agenti commerciali indipendenti alle persone stabilite in Svizzera o nel Regno Unito che, in qualità di agenti commerciali indipendenti, hanno avviato accordi conformemente a tale direttiva prima della data stabilita, fintantoché tali accordi non siano conclusi.
+<sup>3.</sup> Le Parti continuano ad applicare fra loro la direttiva 86/653/CEE[^11] del Consiglio sugli agenti commerciali indipendenti alle persone stabilite in Svizzera o nel Regno Unito che, in qualità di agenti commerciali indipendenti, hanno avviato accordi conformemente a tale direttiva prima della data stabilita, fintantoché tali accordi non siano conclusi.
 
 ###### Art. 30a Prestatori di servizi nelle professioni regolamentate
 
@@ -601,7 +577,7 @@ Disoccupazione (serie U):
 
 ## Parte II: Atti giuridici cui si fa riferimento
 
-Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio del 29 aprile 2004[^15] relativo al coordinamento dei sistemi di sicurezza sociale, modificato da:
+Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio del 29 aprile 2004[^12] relativo al coordinamento dei sistemi di sicurezza sociale, modificato da:
 
 - – regolamento (CE) n. 988/2009 del Parlamento europeo e del Consiglio del 16 settembre 2009,
 - – regolamento (UE) n. 1244/2010 della Commissione del 9 dicembre 2010,
@@ -609,7 +585,7 @@ Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio del 29 april
 - – regolamento (UE) n. 1224/2012 della Commissione del 18 dicembre 2012,
 - – regolamento (UE) n. 517/2013 del Consiglio del 13 maggio 2013.
 
-Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009[^16], che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale, modificato da:
+Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009[^13], che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale, modificato da:
 
 - – regolamento (UE) n. 1244/2010 della Commissione del 9 dicembre 2010,
 - – regolamento (UE) n. 465/2012 del Parlamento europeo e del Consiglio del 22 maggio 2012,
@@ -664,7 +640,7 @@ Tutte le richieste di pensione complementare ai sensi dell’articolo 44 del Soc
 
 ### Svizzera
 
-Tutte le domande di rendite di vecchiaia, per i superstiti e d’invalidità del regime di base (legge federale sull’assicurazione per la vecchiaia e per i superstiti[^17] e legge federale sull’assicurazione contro l’invalidità[^18]) e di rendite di vecchiaia del regime di previdenza professionale (legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità[^19]).»;
+Tutte le domande di rendite di vecchiaia, per i superstiti e d’invalidità del regime di base (legge federale sull’assicurazione per la vecchiaia e per i superstiti[^14] e legge federale sull’assicurazione contro l’invalidità[^15]) e di rendite di vecchiaia del regime di previdenza professionale (legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità[^16]).»;
 
 - g) All’*allegato VIII parte 2* è aggiunto il testo seguente:
 
@@ -776,17 +752,14 @@ Ai fini del presente accordo il **regolamento (CE) n. 987/2009** è così adatta
 [^3]: RS 0.142.112.681
 [^4]: GU C 23 del 28.1.1983, pag. 1
 [^5]: GU C 306 del 17.12.2007, pag. 270
-[^6]: Per maggiore certezza, il termine «scritto» comprende anche la forma elettronica.
-[^7]: Direttiva 2005/36/CE del Parlamento europeo e del Consiglio, del 7 settembre 2005, relativa al riconoscimento delle qualifiche professionali (GU L 255 del 30.9.2005, pag. 22).
-[^8]: Direttiva 77/249/CEE del Consiglio, del 22 marzo 1977, intesa a facilitare l’esercizio effettivo della libera prestazione di servizi da parte degli avvocati (GU L 78 del 26.3.1977, pag. 17).
-[^9]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (GU L 166 del 30.4.2004, pag. 1).
-[^10]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (GU L 284 del 30.10.2009, pag. 1).
-[^11]: Con la Dec. n. 1/2021 adottata dal Comitato misto il 4 ago. 2021 le Parti contraenti all’Acc. hanno deciso, che le disposizioni della parte III si applicano ai cittadini degli Stati membri dell’Unione europea a decorrere dal 1° gen. 2021 (RU 2021 709).
-[^12]: Direttiva 98/5/CE del Parlamento europeo e del Consiglio, del 16 febbraio 1998, volta a facilitare l’esercizio permanente della professione di avvocato in uno Stato membro diverso da quello in cui è stata acquistata la qualifica (GU L 77 del 14.3.1998, pag. 36).
-[^13]: Direttiva 74/556/CEE del Consiglio, del 4 giugno 1974, relativa alle modalità delle misure transitorie nel settore delle attività attinenti al commercio e alla distribuzione dei prodotti tossici e alle attività che comportano l’utilizzazione professionale di tali prodotti, comprese le attività di intermediari (GU L 307 del 18.11.1974, pag. 1).
-[^14]: Direttiva 86/653/CEE del Consiglio, del 18 dicembre 1986, relativa al coordinamento dei diritti degli Stati Membri concernenti gli agenti commerciali indipendenti (GU L 382 del 31.12.1986, pag. 17).
-[^15]: RS 0.831.109.268.1
-[^16]: RS 0.831.109.268.11
-[^17]: RS 831.10
-[^18]: RS 831.20
-[^19]: RS 831.40
+[^6]: Il 13 nov. 2025, entrambe le Parti hanno convenuto di non prorogare l’art. 23 para. 2. Di conseguenza, dal 1° gen. 2026 gli art. 23 e 24 dell’Acc. non sono più applicabili (RU 2026 4).
+[^7]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (GU L 284 del 30.10.2009, pag. 1).
+[^8]: Con la Dec. n. 1/2021 adottata dal Comitato misto il 4 ago. 2021 le Parti contraenti all’Acc. hanno deciso, che le disposizioni della parte III si applicano ai cittadini degli Stati membri dell’Unione europea a decorrere dal 1° gen. 2021 (RU 2021 709).
+[^9]: Direttiva 98/5/CE del Parlamento europeo e del Consiglio, del 16 febbraio 1998, volta a facilitare l’esercizio permanente della professione di avvocato in uno Stato membro diverso da quello in cui è stata acquistata la qualifica (GU L 77 del 14.3.1998, pag. 36).
+[^10]: Direttiva 74/556/CEE del Consiglio, del 4 giugno 1974, relativa alle modalità delle misure transitorie nel settore delle attività attinenti al commercio e alla distribuzione dei prodotti tossici e alle attività che comportano l’utilizzazione professionale di tali prodotti, comprese le attività di intermediari (GU L 307 del 18.11.1974, pag. 1).
+[^11]: Direttiva 86/653/CEE del Consiglio, del 18 dicembre 1986, relativa al coordinamento dei diritti degli Stati Membri concernenti gli agenti commerciali indipendenti (GU L 382 del 31.12.1986, pag. 17).
+[^12]: RS 0.831.109.268.1
+[^13]: RS 0.831.109.268.11
+[^14]: RS 831.10
+[^15]: RS 831.20
+[^16]: RS 831.40
