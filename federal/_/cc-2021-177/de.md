@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/177"
 title: "Reglement vom 15. Februar 2021 der Aufsichtsbehörde über die Bundesanwaltschaft"
 lang: "de"
-version: "2024-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20240715/de/xml/fedlex-data-admin-ch-eli-cc-2021-177-20240715-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/177/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2021-177-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Reglement <br>der Aufsichtsbehörde <br>über die Bundesanwaltschaft
 
-vom 15. Februar 2021 (Stand am 15. Juli 2024)
+vom 15. Februar 2021 (Stand am 1. Januar 2026)
 
 Die Aufsichtsbehörde über die Bundesanwaltschaft (Aufsichtsbehörde)
 
@@ -61,7 +61,7 @@ Die Aufsichtsbehörde kann im Rahmen ihrer gesetzlichen Aufgaben folgende Unters
 
 - a. Abklärungen;
 - b. Inspektionen;
-- c. Administrativuntersuchungen;
+- c.[^4] …
 - d. Disziplinarverfahren.
 
 ###### Art. 5 Abklärungen
@@ -80,9 +80,7 @@ Für die Untersuchung von Einzelfragen kann die Aufsichtsbehörde bei der Bundes
 
 <sup>5</sup> Die Aufsichtsbehörde regelt die Einzelheiten zur Durchführung von Inspektionen in einem Leitfaden.
 
-###### Art. 7 Administrativuntersuchungen
-
-Für die Durchführung von Administrativuntersuchungen gelten die Artikel 27*a*–27*d* der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^4] und subsidiär das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^5] sinngemäss.
+###### Art. 7[^5]
 
 ###### Art. 8 Disziplinarverfahren
 
@@ -242,8 +240,8 @@ Dieses Reglement tritt am 15. April 2021 in Kraft.
 [^1]: SR 173.71
 [^2]: SR 173.712.24
 [^3]: Fassung gemäss Ziff. I des Beschlusses der Aufsichtsbehörde vom 1. Sept. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 532).
-[^4]: SR 172.010.1
-[^5]: SR 172.021
+[^4]: Aufgehoben durch Ziff. I des Beschlusses der Aufsichtsbehörde vom 17. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 731).
+[^5]: Aufgehoben durch Ziff. I des Beschlusses der Aufsichtsbehörde vom 17. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 731).
 [^6]: SR 172.021
 [^7]: SR 172.220.1
 [^8]: Eingefügt durch Ziff. I des Beschlusses der Aufsichtsbehörde vom 22. Nov. 2021, in Kraft seit 15. Febr. 2022 (AS 2022 10).
