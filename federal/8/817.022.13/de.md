@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/154"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Höchstgehalte für Rückstände von pharmakologisch wirksamen Stoffen und von Futtermittelzusatzstoffen in Lebensmitteln tierischer Herkunft (VRLtH)"
 short: "VRLtH"
 lang: "de"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2017-154-20250701-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2017-154-20260101-de-xml.xml"
 format: "akn"
 ---
 
 817.022.13
 
-Verordnung des EDI<br>über die Höchstgehalte für Rückstände von pharmakologisch wirksamen Stoffen und von Futtermittelzusatzstoffen in Lebensmitteln tierischer Herkunft[^1]
+Verordnung des EDI <br>über die Höchstgehalte für Rückstände von pharmakologisch wirksamen Stoffen und von Futtermittelzusatzstoffen in Lebensmitteln tierischer Herkunft[^1]
 
 (VRLtH)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2025)
+vom 16. Dezember 2016 (Stand am 1. Januar 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -92,17 +92,15 @@ Ein Lebensmittel darf in Abweichung von Absatz 2 Buchstaben b und c in Verkehr g
 
 Rückstände von Wirkstoffen, die bisher in den Listen a und b von Anhang 2 der Tierarzneimittelverordnung vom 18. August 2004[^6] aufgeführt waren und in Liste 1 nun nicht enthalten sind, dürfen ab 1. Januar 2021 nicht mehr in Lebensmitteln tierischer Herkunft vorhanden sein.
 
-###### Art. 7a[^7] Übergangsbestimmung zur Änderung vom 23. Oktober 2019
+###### Art. 7a[^7]
 
-Rückstände von Wirkstoffen, die der Änderung vom 23. Oktober 2019 nicht entsprechen, dürfen ab dem 1. Januar 2021 nicht mehr in Lebensmitteln tierischer Herkunft vorhanden sein.
+###### Art. 7b[^8]
 
-###### Art. 7b[^8] Übergangsbestimmung zur Änderung vom 14. Februar 2022
+###### Art. 7c[^9]
 
-Rückstände von Wirkstoffen, die der Änderung des Anhangs Liste 1 vom 14. Februar 2022 nicht entsprechen, dürfen ab dem 14. März 2023 nicht mehr in Lebensmitteln tierischer Herkunft vorhanden sein.
+###### Art. 7d[^10] Übergangsbestimmung zur Änderung vom 26. November 2025
 
-###### Art. 7c[^9] Übergangsbestimmung zur Änderung vom 2. Juni 2025
-
-Rückstände von Wirkstoffen, die der Änderung vom 2. Juni 2025 in Bezug auf die Listen 1, 2 und 5 des Anhangs nicht entsprechen, dürfen ab dem 31. Dezember 2025 nicht mehr in Lebensmitteln tierischer Herkunft vorhanden sein.
+Rückstände von pharmakologisch wirksamen Stoffen, die der Änderung vom 26. November 2025 in Bezug auf die Liste 1 des Anhangs nicht entsprechen, dürfen ab dem 1. Juli 2026 nicht mehr in Lebensmitteln tierischer Herkunft vorhanden sein.
 
 ###### Art. 8 Inkrafttreten
 
@@ -116,7 +114,7 @@ Anhang
 
 ## 1 Liste der zulässigen Höchstgehalte für Rückstände von pharmakologisch wirksamen Stoffen in Lebensmitteln tierischer Herkunft
 
-Die Höchstgehalte für Rückstände von pharmakologisch wirksamen Stoffen sind in Tabelle 1 des Anhangs der Verordnung (EU) Nr. 37/2010[^10] festgelegt.
+Die Höchstgehalte für Rückstände von pharmakologisch wirksamen Stoffen sind in Tabelle 1 des Anhangs der Verordnung (EU) Nr. 37/2010[^11] festgelegt.
 
 ## 2 Liste der Höchstgehalte für Rückstände von Futtermittelzusatzstoffen in Lebensmitteln tierischer Herkunft
 
@@ -124,9 +122,9 @@ Die Höchstgehalte für Rückstände von pharmakologisch wirksamen Stoffen sind 
 
 Anwendungszweck
 
-- 2.1.1 K = Kokzidiostatika nach Artikel 25 Absatz 1 Buchstabe e FMV[^11]. Zulassung nach Artikel 22 Absatz 7[^12] FMV.
-- 2.1.2 F = Sensorische Futtermittelzusatzstoffe nach Artikel 25 Absatz 1 Buchstabe b FMV. Zulassung nach Artikel 20 FMV in Verbindung mit der Liste im Anhang 2 der Futtermittelbuch-Verordnung vom 26. Oktober 2011[^13].
-- 2.1.3 Z = Zootechnische Zusatzstoffe nach Artikel 25 Absatz 1 Buchstabe d FMV. Zulassung nach Artikel 22 Absatz 7[^14] FMV.
+- 2.1.1 K = Kokzidiostatika nach Artikel 25 Absatz 1 Buchstabe e FMV[^12]. Zulassung nach Artikel 22 Absatz 7[^13] FMV.
+- 2.1.2 F = Sensorische Futtermittelzusatzstoffe nach Artikel 25 Absatz 1 Buchstabe b FMV. Zulassung nach Artikel 20 FMV in Verbindung mit der Liste im Anhang 2 der Futtermittelbuch-Verordnung vom 26. Oktober 2011[^14].
+- 2.1.3 Z = Zootechnische Zusatzstoffe nach Artikel 25 Absatz 1 Buchstabe d FMV. Zulassung nach Artikel 22 Absatz 7[^15] FMV.
 
 2.2 Liste
 
@@ -169,7 +167,7 @@ Anwendungszweck
 
 3.1 Erläuterungen zur Liste
 
-- 3.1.1 Lebensmittel, bei denen die im Anhang der Verordnung (EG) Nr. 124/2009[^15] festgelegten Höchstgehalte eingehalten werden, dürfen nicht mit Lebensmitteln vermischt werden, bei denen diese Höchstgehalte überschritten werden.
+- 3.1.1 Lebensmittel, bei denen die im Anhang der Verordnung (EG) Nr. 124/2009[^16] festgelegten Höchstgehalte eingehalten werden, dürfen nicht mit Lebensmitteln vermischt werden, bei denen diese Höchstgehalte überschritten werden.
 - 3.1.2 Bei der Anwendung der im Anhang der Verordnung (EG) Nr. 124/2009 festgelegten Höchstgehalte auf Lebensmitteln, die getrocknet, verdünnt oder verarbeitet werden oder die aus mehr als einer Zutat bestehen, sind Änderungen des Gehalts an den jeweiligen Kontaminanten durch Trocknung, Verdünnung oder Verarbeitung sowie die relativen Anteile der Zutaten am Lebensmittel zu berücksichtigen.
 
 3.2 Liste
@@ -178,11 +176,11 @@ Die Höchstgehalte für Rückstände sind in Tabelle 1 des Anhangs der Verordnun
 
 ## 4 Liste der verbotenen Stoffe
 
-Die verbotenen pharmakologisch wirksamen Stoffe sind in Tabelle 2 des Anhangs der Verordnung (EU) Nr. 37/2010[^16] festgelegt.
+Die verbotenen pharmakologisch wirksamen Stoffe sind in Tabelle 2 des Anhangs der Verordnung (EU) Nr. 37/2010[^17] festgelegt.
 
 ## 5 Liste der Referenzwerte für Massnahmen
 
-Die Referenzwerte für pharmakologisch wirksame Stoffe sind im Anhang der Verordnung (EU) 2019/1871[^17] festgelegt.
+Die Referenzwerte für pharmakologisch wirksame Stoffe sind im Anhang der Verordnung (EU) 2019/1871[^18] festgelegt.
 
 [^1]: Fassung gemäss Ziff. I der V des EDI vom 28. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1245).
 [^2]: SR 817.02
@@ -190,14 +188,15 @@ Die Referenzwerte für pharmakologisch wirksame Stoffe sind im Anhang der Verord
 [^4]: SR 817.022.15
 [^5]: SR 916.307
 [^6]: SR 812.212.27
-[^7]: Eingefügt durch Ziff. I der V des BLV vom 23. Okt. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3359).
-[^8]: Eingefügt durch Ziff. I der V des BLV vom 14. Febr. 2022, in Kraft seit 15. März 2022 (AS 2022 123).
-[^9]: Eingefügt durch Ziff. I der V des BLV vom 2. Juni 2025, in Kraft seit 1. Juli 2025 (AS 2025 390).
-[^10]: Verordnung (EU) Nr. 37/2010 der Kommission vom 22. Dezember 2009 über pharmakologisch wirksame Stoffe und ihre Einstufung hinsichtlich der Rückstandshöchstmengen in Lebensmitteln tierischen Ursprungs, ABl. L 15 vom 20.1.2010, S. 1, zuletzt geändert durch Durchführungsverordnung (EU) 2024/860, ABl. L, 2024/860, 19.3.2024.
-[^11]: SR 916.307
-[^12]: Veröffentlichung als Liste 2.5 von Anhang 2 auf der Internetseite www.agroscope.admin.ch > Themen > Nutztiere > Futtermittel > Futtermittelkontrolle > Gesetzliche Grundlagen
-[^13]: SR 916.307.1
-[^14]: Veröffentlichung als Liste 2.4d von Anhang 2 auf der Internetseite www.agroscope.admin.ch > Themen > Nutztiere > Futtermittel > Futtermittelkontrolle > Gesetzliche Grundlagen
-[^15]: Verordnung (EG) Nr. 124/2009 der Kommission vom 10. Februar 2009 zur Festlegung von Höchstgehalten an Kokzidiostatika und Histomonostatika, die in Lebensmitteln aufgrund unvermeidbarer Verschleppung in Futtermittel für Nichtzieltierarten vorhanden sind, ABl. L 40 vom 11.2.2009, S. 7; zuletzt geändert durch Verordnung (EU) 2020/499, ABl. L 109 vom 7.4.2020, S. 1.
-[^16]: Verordnung (EU) Nr. 37/2010 der Kommission vom 22. Dezember 2009 über pharmakologisch wirksame Stoffe und ihre Einstufung hinsichtlich der Rückstandshöchstmengen in Lebensmitteln tierischen Ursprungs, ABl. L 15 vom 20.1.2010, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2024/860, ABl. L, 2024/860, 19.3.2024.
-[^17]: Verordnung (EU) 2019/1871 der Kommission vom 7. November 2019 betreffend die Referenzwerte für Massnahmen für nicht zulässige pharmakologisch wirksame Stoffe, die in Lebensmitteln tierischen Ursprungs enthalten sind, und zur Aufhebung der Entscheidung 2005/34/EG 2005/34/EG, ABl. L 289 vom 8.11.2019, S. 41; zuletzt geändert durch Verordnung (EU) 2024/2858, ABl. L, 2024/2858, 13.11.2024.
+[^7]: Eingefügt durch Ziff. I der V des BLV vom 23. Okt. 2019 (AS 2019 3359). Aufgehoben durch Ziff. I der V des BLV vom 26. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 808).
+[^8]: Eingefügt durch Ziff. I der V des BLV vom 14. Febr. 2022 (AS 2022 123). Aufgehoben durch Ziff. I der V des BLV vom 26. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 808).
+[^9]: Eingefügt durch Ziff. I der V des BLV vom 2. Juni 2025 (AS 2025 390). Aufgehoben durch Ziff. I der V des BLV vom 26. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 808).
+[^10]: Eingefügt durch Ziff. I der V des BLV vom 26. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 808).
+[^11]: Verordnung (EU) Nr. 37/2010 der Kommission vom 22. Dezember 2009 über pharmakologisch wirksame Stoffe und ihre Einstufung hinsichtlich der Rückstandshöchstmengen in Lebensmitteln tierischen Ursprungs, ABl. L 15 vom 20.1.2010, S. 1, zuletzt geändert durch die Durchführungsverordnung (EU) 2025/1908, ABl. L, 2025/1908, 25.9.2025.
+[^12]: SR 916.307
+[^13]: Veröffentlichung als Liste 2.5 von Anhang 2 auf der Internetseite: www.agroscope.admin.ch > Themen > Nutztiere > Futtermittel > Futtermittelkontrolle > Gesetzliche Grundlagen
+[^14]: SR 916.307.1
+[^15]: Veröffentlichung als Liste 2.4d von Anhang 2 auf der Internetseite: www.agroscope.admin.ch > Themen > Nutztiere > Futtermittel > Futtermittelkontrolle > Gesetzliche Grundlagen
+[^16]: Verordnung (EG) Nr. 124/2009 der Kommission vom 10. Februar 2009 zur Festlegung von Höchstgehalten an Kokzidiostatika und Histomonostatika, die in Lebensmitteln aufgrund unvermeidbarer Verschleppung in Futtermittel für Nichtzieltierarten vorhanden sind, ABl. L 40 vom 11.2.2009, S. 7; zuletzt geändert durch Verordnung (EU) 2020/499, ABl. L 109 vom 7.4.2020, S. 1.
+[^17]: Verordnung (EU) Nr. 37/2010 der Kommission vom 22. Dezember 2009 über pharmakologisch wirksame Stoffe und ihre Einstufung hinsichtlich der Rückstandshöchstmengen in Lebensmitteln tierischen Ursprungs, ABl. L 15 vom 20.1.2010, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2024/860, ABl. L, 2024/860, 19.3.2024.
+[^18]: Verordnung (EU) 2019/1871 der Kommission vom 7. November 2019 betreffend die Referenzwerte für Massnahmen für nicht zulässige pharmakologisch wirksame Stoffe, die in Lebensmitteln tierischen Ursprungs enthalten sind, und zur Aufhebung der Entscheidung 2005/34/EG 2005/34/EG, ABl. L 289 vom 8.11.2019, S. 41; zuletzt geändert durch Verordnung (EU) 2024/2858, ABl. L, 2024/2858, 13.11.2024.
