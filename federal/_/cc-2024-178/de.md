@@ -3,16 +3,16 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/178"
 title: "Verordnung des SBFI vom 3. April 2024 über die berufliche Grundbildung Geomatikerin EFZ / Geomatiker EFZ"
 lang: "de"
-version: "2025-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/178/20250108/de/xml/fedlex-data-admin-ch-eli-cc-2024-178-20250108-de-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/178/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2024-178-20260101-de-xml.xml"
 format: "akn"
 ---
 
 412.101.221.16
 
-Verordnung des SBFI <br>über die berufliche Grundbildung<br>Geomatikerin EFZ / Geomatiker EFZ
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Geomatikerin EFZ / Geomatiker EFZ
 
-vom 3. April 2024 (Stand am 8. Januar 2025)
+vom 3. April 2024 (Stand am 1. Januar 2026)
 
 | 64105 | Geomatikerin EFZ/Geomatiker EFZ Géomaticienne CFC/Géomaticien CFC Geomatica AFC/Geomatico AFC |
 |---|---|
@@ -149,7 +149,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei der Anzahl Lektionen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^8].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts in ihrer Standardform. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -203,7 +203,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^9] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -317,7 +317,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | Ableiten und Erstellen von Produkten auf der Grundlage von Geodaten | 70 Min. |  | 25 % |
 | 4 | Beschaffen von Geoinformationen Strukturieren, Organisieren und Verwalten von Geodaten Ableiten und Erstellen von Produkten auf der Grundlage von Geodaten |  | 30 Min. | 25 % |
 
-- c. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -417,7 +417,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 23 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 7. Oktober 2009[^10] über die berufliche Grundbildung Geomatikerin/Geomatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 7. Oktober 2009[^12] über die berufliche Grundbildung Geomatikerin/Geomatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 24 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -440,6 +440,8 @@ Diese Verordnung tritt am 1. Januar 2025 in Kraft.
 [^5]: Berichtigung vom 8. Jan. 2025 (AS 2025 4).
 [^6]: Berichtigung vom 8. Jan. 2025 (AS 2025 4).
 [^7]: SR 412.101.241
-[^8]: Der Bildungsplan vom 3. April 2024 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^9]: SR 412.101.241
-[^10]: [AS 2009 6179; 2017 7331 Ziff. I 84 und II 84; 2024 156]
+[^8]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^9]: Der Bildungsplan vom 3. April 2024 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: [AS 2009 6179; 2017 7331 Ziff. I 84 und II 84; 2024 156]

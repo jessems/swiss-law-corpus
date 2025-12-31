@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/178"
 title: "Ordinanza della SEFRI del 3 aprile 2024 sulla formazione professionale di base Geomatica AFC / Geomatico AFC"
 lang: "it"
-version: "2025-01-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/178/20250108/it/xml/fedlex-data-admin-ch-eli-cc-2024-178-20250108-it-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/178/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2024-178-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Geomatica AFC / Geomatico AFC
 
-del 3 aprile 2024 (Stato 8 gennaio 2025)
+del 3 aprile 2024 (Stato 1° gennaio 2026)
 
 | 64105 | Geomatica AFC / Geomatico AFC Geomatikerin EFZ / Geomatiker EFZ Géomaticienne CFC / Géomaticien CFC |
 |---|---|
@@ -149,7 +149,7 @@ La formazione professionale pratica in azienda comprende in media 3,75 giornate 
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^8].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale nella variante standard del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -203,7 +203,7 @@ La formazione professionale pratica in azienda comprende in media 3,75 giornate 
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^9] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -317,7 +317,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 3 | Creazione e realizzazione di prodotti sulla base di geodati | 70 min. |  | 25 % |
 | 4 | Ottenimento di informazioni spaziali Strutturazione, organizzazione e gestione di geodati Creazione e realizzazione di prodotti sulla base di geodati |  | 30 min. | 25 % |
 
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^11].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -417,7 +417,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 23 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 7 ottobre 2009[^10] sulla formazione professionale di base Geomatica/Geomatico con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 7 ottobre 2009[^12] sulla formazione professionale di base Geomatica/Geomatico con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 24 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -440,6 +440,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2025.
 [^5]: Correzione dell’8 gen. 2025 (RU 2025 4).
 [^6]: Correzione dell’8 gen. 2025 (RU 2025 4).
 [^7]: RS 412.101.241
-[^8]: Il piano del 3 apr. 2024 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^9]: RS 412.101.241
-[^10]: [RU 2009 6179; 2017 7331 cifra I 84, II 84; 2024 156]
+[^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^9]: Il piano del 3 apr. 2024 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^10]: RS 412.101.241
+[^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^12]: [RU 2009 6179; 2017 7331 cifra I n. 84, cifra II n. 84; 2024 156]
