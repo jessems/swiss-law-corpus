@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.100"
 title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2016-07-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.100/versions/1821/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.100/versions/2062/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14573"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Arbeitsverhältnis des Staatspersonals
 
 (Personalgesetz)
 
-Vom 03.05.2004 (Stand 01.07.2016)
+Vom 03.05.2004 (Stand 01.01.2026)
 
 Der Kantonsrat Schaffhausen,
 
@@ -387,7 +387,15 @@ beschliesst:
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter sind zur Verschwiegenheit über Angelegenheiten aus dem Arbeitsverhältnis verpflichtet, die ihrer Natur nach oder gemäss besonderer Vorschrift geheim zu halten sind. Diese Pflicht bleibt nach Beendigung des Amtsverhältnisses bestehen.
 
-<sup>2</sup> Eine Verletzung der Schweigepflicht liegt nicht vor, wenn schwerwiegende Missstände nach erfolgloser Ausschöpfung des Dienstweges dem zuständigen parlamentarischen Aufsichtsorgan oder dem Präsidium des Kantonsrates gemeldet werden.
+<sup>2</sup> ... \*
+
+###### Art. 34<sup>bis</sup> \* Meldung von Missständen
+
+<sup>1</sup> Mitarbeitende, die in Ausübung ihrer beruflichen Tätigkeit einen Missstand innerhalb der Organisation oder Institution feststellen, namentlich strafbare Handlungen oder anderweitige Unregelmässigkeiten, sind, berechtigt, der kantonalen Ombudsstelle die Missstände zu melden.
+
+<sup>2</sup> Wer unter den Voraussetzungen von Abs. 1 in gutem Glauben einen Missstand meldet, verstösst nicht gegen die Schweigepflicht und das Amtsgeheimnis und darf deswegen nicht in der beruflichen Stellung benachteiligt werden.
+
+<sup>3</sup> Der Regierungsrat regelt das Nähere.
 
 ###### Art. 35 Ausserdienstliche Tätigkeiten
 
@@ -542,6 +550,8 @@ Abl. 2004, S. 1825
 | 25.01.2016 | 01.07.2016 | Art. 19 Abs. 4, h) | aufgehoben | Abl. 2016, S. 169, S. 723 |
 | 25.01.2016 | 01.07.2016 | Art. 39 Abs. 1 | geändert | Abl. 2016, S. 169, S. 723 |
 | 25.01.2016 | 01.07.2016 | Art. 39 Abs. 4 | geändert | Abl. 2016, S. 169, S. 723 |
+| 02.12.2024 | 01.01.2026 | Art. 34 Abs. 2 | geändert | Abl. 06.12.2024, S. 18, Abl. 19.09.2025, S. 12 |
+| 02.12.2024 | 01.01.2026 | Art. 34<sup>bis</sup> | eingefügt | Abl. 06.12.2024, S. 18, Abl. 19.09.2025, S. 12 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -552,6 +562,8 @@ Abl. 2004, S. 1825
 | Art. 19 Abs. 4, h) | 25.01.2016 | 01.07.2016 | aufgehoben | Abl. 2016, S. 169, S. 723 |
 | Art. 20 | 03.05.2004 | 01.11.2005 | eingefügt | Abl. 2004, S. 1825 |
 | Art. 21 | 03.05.2004 | 01.11.2005 | eingefügt | Abl. 2004, S. 1825 |
+| Art. 34 Abs. 2 | 02.12.2024 | 01.01.2026 | geändert | Abl. 06.12.2024, S. 18, Abl. 19.09.2025, S. 12 |
+| Art. 34<sup>bis</sup> | 02.12.2024 | 01.01.2026 | eingefügt | Abl. 06.12.2024, S. 18, Abl. 19.09.2025, S. 12 |
 | Art. 39 Abs. 1 | 25.01.2016 | 01.07.2016 | geändert | Abl. 2016, S. 169, S. 723 |
 | Art. 39 Abs. 4 | 25.01.2016 | 01.07.2016 | geändert | Abl. 2016, S. 169, S. 723 |
 
