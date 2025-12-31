@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2025-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20250501/de/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20250501-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des BAKOM <br>über Fernmeldedienste und Adressierungselemente<sup>[^1]</sup>
 
-vom 9. Dezember 1997 (Stand am 1. Mai 2025)
+vom 9. Dezember 1997 (Stand am 1. Januar 2026)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -40,18 +40,18 @@ Anhang 1
 # Technische und administrative Vorschriften zu den Fernmeldediensten<sup>[^7]</sup>
 
 - 1. Technische und administrative Vorschriften betreffend die Verwaltung und Bereitstellung von Verzeichnisdaten der Anbieterinnen des öffentlichen Telefondienstes (Ausgabe 7)
-- 2. Technische und administrative Vorschriften betreffend die Dienstqualität der Grundversorgung (Ausgabe 10)
-- 3. Technische und administrative Vorschriften betreffend die Leitweglenkung und die Standortidentifikation der Notrufe (Ausgabe 19)
+- 2. Technische und administrative Vorschriften betreffend die Dienstqualität der Grundversorgung ( Ausgabe 10 )
+- 3. Technische und administrative Vorschriften betreffend die Leitweglenkung und die Standortidentifikation der Notrufe ( Ausgabe 19 )
 - 4. Technische und administrative Vorschriften betreffend Schnittstellen von Fernmeldenetzen und -diensten (Ausgabe 7)
 - 5. …
-- 6. Technische und administrative Vorschriften betreffend die Eigenschaften von Schnittstellen der Grundversorgung (Ausgabe 8)
-- 7. Technische und administrative Vorschriften betreffend die Identifikation des anrufenden Anschlusses (Ausgabe 3)
-- 8. Technische und administrative Vorschriften betreffend die Meldung von Netzstörungen (Ausgabe 2)
-- 9. Technische und administrative Vorschriften betreffend die Veröffentlichung von Informationen über die Qualität von Fernmeldediensten (Ausgabe 2)
-- 10. Technische und administrative Vorschriften betreffend Nummernportabilität zwischen Fernmeldedienstanbieterinnen (Ausgabe 2)
+- 6. Technische und administrative Vorschriften betreffend die Eigenschaften von Schnittstellen der Grundversorgung ( Ausgabe 8 )
+- 7. Technische und administrative Vorschriften betreffend die Identifikation des anrufenden Anschlusses ( Aus g abe 4 )
+- 8. Technische und administrative Vorschriften betreffend die Meldung von Netzstörungen ( Ausgabe 2 )
+- 9. Technische und administrative Vorschriften betreffend die Veröffentlichung von Informationen über die Qualität von Fernmeldediensten ( Ausgabe 2 )
+- 10. Technische und administrative Vorschriften betreffend Nummernportabilität zwischen Fernmeldedienstanbieterinnen ( Ausgabe 2 )
 - 11. Technische und administrative Vorschriften betreffend die freie Wahl der Anbieterin für nationale und internationale Verbindungen (Ausgabe 1)
-- 12. Technische und administrative Vorschriften betreffend unbefugte Manipulation von Fernmeldeanlagen durch fernmeldetechnische Übertragungen (Ausgabe 2)
-- 13. Technische und administrative Vorschriften betreffend Sicherheit von Netzen und Diensten, die von Mobilfunkkonzessionärinnen betrieben werden (Ausgabe 1)
+- 12. Technische und administrative Vorschriften betreffend unbefugte Manipulation von Fernmeldeanlagen durch fernmeldetechnische Übertragungen ( Ausgabe 2 )
+- 13. Technische und administrative Vorschriften betreffend Sicherheit von Netzen und Diensten, die von Mobilfunkkonzessionärinnen betrieben werden ( Ausgabe 1 )
 
 Anhang 2
 
@@ -60,7 +60,7 @@ Anhang 2
 # Nationale Nummerierungspläne und technische und administrative Vorschriften zu den Adressierungselementen<sup>[^8]</sup>
 
 - 1. …
-- 2. Technische und administrative Vorschriften betreffend Nummerierungsplan und Aufteilung der E.164‑Nummern (Ausgabe 8)
+- 2. Technische und administrative Vorschriften betreffend Nummerierungsplan und Aufteilung der E.164‑Nummern ( Ausgabe 8 )
 - 3. Technische und administrative Vorschriften betreffend Nummerierungsplan Telex F.69 (Ausgabe 3)
 - 4. Technische und administrative Vorschriften betreffend Nummerierungsplan X.121 (Ausgabe 2)
 - 5. …
@@ -81,5 +81,5 @@ Anhang 2
 [^4]: SR 784.104
 [^5]: SR 784.104.2
 [^6]: Fassung gemäss Ziff. I der V des BAKOM vom 12. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 19).
-[^7]: Der Inhalt der technischen und administrativen Vorschriften der Ziff. 1, 4, 7 und 11 wird in der AS nicht publiziert. Er kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen oder im Internet unter: www.bakom.admin.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Telekommunikation abgerufen werden. Der Inhalt der technischen und administrativen Vorschriften der übrigen Ziff. wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter www.fedlex.admin.ch > Amtliche Sammlung > Ausgaben der AS > Jahr > Nr. > Referenz > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^7]: Der Inhalt der technischen und administrativen Vorschriften der Ziff. 1, 4 und 11 wird in der AS nicht publiziert. Er kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen oder im Internet unter: www.bakom.admin.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Telekommunikation abgerufen werden. Der Inhalt der technischen und administrativen Vorschriften der übrigen Ziff. wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter www.fedlex.admin.ch > Amtliche Sammlung > Ausgaben der AS > Jahr > Nr. > Referenz > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^8]: Der Inhalt der technischen und administrativen Vorschriften der Ziff. 3, 4, 7, 10 und 12–15 wird in der AS nicht publiziert. Er kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen oder im Internet unter: www.bakom.admin.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Telekommunikation abgerufen werden. Der Inhalt der technischen und administrativen Vorschriften der Ziff. 2 wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter www.fedlex.admin.ch > Amtliche Sammlung > Ausgaben der AS > Jahr > Nr. > Referenz > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
