@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/316"
 title: "Ordinanza del 10 maggio 2017 sull'organizzazione del settore dell'energia elettrica per garantire l'approvvigionamento economico del Paese (OOSE)"
 short: "OOSE"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/316/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2017-316-20250101-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/316/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2017-316-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sull’organizzazione del settore dell’energia elettrica<br>per g
 
 (OOSE)
 
-del 10 maggio 2017 (Stato 1° gennaio 2025)
+del 10 maggio 2017 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 57 capoverso 1 e 60 capoverso 1 della legge federale del 17 giugno 2016[^1] sull’approvvigionamento economico del Paese (LAP); <br>visti gli articoli 8*c* capoversi 1 e 2 e 15*a* capoverso 3 della legge del 23 marzo 2007[^2] sull’approvvigionamento elettrico (LAEl),[^3]
+visti gli articoli 57 capoverso 1 e 60 capoverso 1 della legge del 17 giugno 2016[^1] sull’approvvigionamento del Paese (LAP);<br>e gli articoli 8*c* capoversi 1 e 2, 15*a* capoverso 3 e 17*g* capoverso 4 della legge del 23 marzo 2007[^2] sull’approvvigionamento elettrico (LAEl),[^3]
 
 ordina:
 
@@ -38,9 +38,9 @@ ordina:
 
 <sup>1</sup> La società nazionale di rete gestisce un sistema di monitoraggio per osservare la situazione in materia di approvvigionamento e i suoi sviluppi nel settore dell’energia elettrica.
 
-<sup>2</sup> Accorda al settore specializzato Energia l’accesso al sistema di monitoraggio mediante procedura di richiamo e gli presenta periodicamente un rapporto sull’evoluzione della situazione in materia di approvvigionamento.
+<sup>2</sup> Accorda all’organizzazione dell’approvvigionamento economico del Paese (AEP) l’accesso al sistema di monitoraggio mediante procedura di richiamo e le presenta periodicamente un rapporto sull’evoluzione della situazione in materia di approvvigionamento.[^5]
 
-###### Art. 1b[^5] Sistema di monitoraggio: trattamento dei dati
+###### Art. 1b[^6] Sistema di monitoraggio: trattamento dei dati
 
 <sup>1</sup>
 
@@ -51,49 +51,61 @@ Il sistema di monitoraggio comprende dati riguardanti:
 - c. l’autoapprovvigionamento della Svizzera;
 - d. il livello di riempimento, di afflusso e deflusso dei bacini di accumulazione in Svizzera;
 - e. i prezzi del mercato spot e i prezzi a termine sulle piazze di contrattazione dell’energia elettrica in Europa;
-- f. le temperature e la quantità di precipitazioni in Europa centrale nonché le riserve di neve in Svizzera.[^6]
+- f. le temperature e la quantità di precipitazioni in Europa centrale nonché le riserve di neve in Svizzera.[^7]
 
-<sup>2</sup> I dati sono a disposizione del settore specializzato Energia per un periodo di 20 anni dalla data della loro registrazione. Il settore specializzato Energia può usarli per osservare la situazione in materia di approvvigionamento e analizzare gli sviluppi nel settore dell’energia elettrica.[^7]
+<sup>2</sup> I dati sono a disposizione dell’AEP[^8] per un periodo di 20 anni dalla data della loro registrazione. L’AEP può usarli per osservare la situazione in materia di approvvigionamento e analizzare gli sviluppi nel settore dell’energia elettrica.[^9]
 
 <sup>3</sup> La società nazionale di rete adotta misure organizzative e tecniche per garantire la registrazione automatica del trattamento dei dati e impedire il trattamento non autorizzato dei dati. Definisce le misure in un regolamento sul trattamento dei dati.
 
 <sup>4</sup>
 
-La società nazionale di rete, in accordo con il settore specializzato Energia, può trasmettere dati aggregati o anonimizzati ai seguenti servizi, qualora ne abbiano bisogno per l’adempimento del loro mandato legale:
+La società nazionale di rete, in accordo con l’AEP, può trasmettere dati aggregati o anonimizzati ai seguenti servizi, qualora ne abbiano bisogno per l’adempimento del loro mandato legale:
 
 - a. la ElCom;
 - b. l’Ufficio federale dell’energia;
 - c. altre autorità federali e cantonali;
-- d. l’AES e la sua organizzazione incaricata di garantire l’approvvigionamento del Paese in energia elettrica (art. 1 cpv. 4).[^8]
+- d. l’AES e la sua organizzazione incaricata di garantire l’approvvigionamento del Paese in energia elettrica (art. 1 cpv. 4).[^10]
 
 <sup>4bis</sup>
 
-In accordo con il settore specializzato Energia, può trasmettere i dati secondo il capoverso 1 lettera d senza che siano stati aggregati o anonimizzati, se tali dati sono necessari per l’adempimento dei seguenti compiti legali:
+In accordo con l’AEP, può trasmettere i dati secondo il capoverso 1 lettera d senza che siano stati aggregati o anonimizzati, se tali dati sono necessari per l’adempimento dei seguenti compiti legali:
 
 - a. procedura di attribuzione nel quadro dell’acquisto di prestazioni di servizio relative al sistema da parte della società nazionale di rete;
 - b. analisi della situazione in materia di approvvigionamento;
 - c. sorveglianza delle riserve di energia;
-- d. verifica dei piani pluriennali della società nazionale di rete.[^9]
+- d. verifica dei piani pluriennali della società nazionale di rete.[^11]
 
 <sup>5</sup> I destinatari dei dati adottano le misure organizzative e tecniche necessarie a garantire che i dati siano utilizzati esclusivamente per lo scopo indicato.
 
-<sup>6</sup> La società nazionale di rete, il settore specializzato Energia e l’AES sono tenuti al segreto (art. 63 LAP) sull’osservazione della situazione in materia di approvvigionamento di energia elettrica e sulle informazioni che vi sono connesse. Possono utilizzare i dati provenienti dal sistema di monitoraggio unicamente per gli scopi dell’approvvigionamento economico del Paese.
+<sup>6</sup> La società nazionale di rete, l’AEP e l’AES sono tenuti al segreto (art. 63 LAP) sull’osservazione della situazione in materia di approvvigionamento di energia elettrica e sulle informazioni che vi sono connesse. Possono utilizzare i dati provenienti dal sistema di monitoraggio unicamente per gli scopi dell’approvvigionamento economico del Paese.
 
-###### Art. 2[^10] Compiti del settore specializzato Energia
+###### Art. 2[^12] Compiti dell’AEP
 
-<sup>1</sup> Il settore specializzato Energia decide il genere e l’entità delle misure preparatorie e definisce i requisiti applicabili al sistema di monitoraggio.
+<sup>1</sup> L’AEP decide il genere e l’entità delle misure preparatorie e definisce i requisiti applicabili al sistema di monitoraggio.
 
 <sup>2</sup> Vigila sui lavori preparatori dell’AES e sulla gestione del sistema di monitoraggio ed è autorizzato a impartire all’AES e alla società nazionale di rete istruzioni al riguardo.
 
 ###### Art. 3 Collaborazione
 
-In situazioni di grave penuria il settore specializzato Energia e l’AES collaborano con l’Ufficio federale dell’energia, ElCom, la società nazionale di rete, l’esercito, la protezione della popolazione e i Cantoni.
+In situazioni di grave penuria l’AEP e l’AES collaborano con l’Ufficio federale dell’energia, ElCom, la società nazionale di rete, l’esercito, la protezione della popolazione e i Cantoni.
 
-###### Art. 4[^11] Indennizzo
+###### Art. 3a[^13] Trattamento dei dati per la preparazione delle misure d’intervento
+
+<sup>1</sup> L’AEP e l’AES trattano i dati necessari ai fini della preparazione delle misure d’intervento di cui agli articoli 31–34 LAP nel settore elettrico. Trattano in particolare dati di base, dati di misurazione e dati previsionali.
+
+<sup>2</sup> Raccolgono i dati attraverso la piattaforma di cui all’articolo 17*g* capoverso 1 LAEl, sempre che siano disponibili. Raccolgono i dati non disponibili su tale piattaforma direttamente presso le imprese del settore dell’energia elettrica e i consumatori finali.
+
+<sup>3</sup> Le imprese del settore dell’energia elettrica e i consumatori finali forniscono all’AEP e all’AES su richiesta i dati non disponibili sulla piattaforma di cui all’articolo 17*g* capoverso 1 LAEl e li comunicano loro in forma elettronica e con la frequenza necessaria.
+
+<sup>4</sup> L’AEP e l’AES adottano misure tecniche e organizzative per evitare il trattamento non autorizzato dei dati.
+
+<sup>5</sup> I dati di misurazione e i dati previsionali possono essere conservati per dieci anni a partire dalla data del loro rilevamento.
+
+###### Art. 4[^14] Indennizzo
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca stabilisce nei limiti dei fondi stanziati l’indennizzo dell’AES per l’adempimento dei compiti di cui all’articolo 1.
 
-###### Art. 4a[^12] Costi di rete computabili
+###### Art. 4a[^15] Costi di rete computabili
 
 <sup>1</sup> I costi sostenuti dai gestori di rete, dai produttori e dai gestori di impianti di stoccaggio per la preparazione e l’esecuzione delle misure secondo l’articolo 1 nonché per il monitoraggio dell’elettricità secondo gli articoli 1*a* e 1*b* sono considerati costi di rete computabili secondo l’articolo 15*a* LAEl.
 
@@ -103,11 +115,11 @@ Il Dipartimento federale dell’economia, della formazione e della ricerca stabi
 
 ###### Art. 5 Esecuzione
 
-Il settore specializzato Energia esegue la presente ordinanza.
+L’AEP esegue la presente ordinanza.
 
 ###### Art. 6 Abrogazione di un altro atto normativo
 
-L’ordinanza del 10 dicembre 2010[^13] sull’organizzazione di esecuzione dell’approvvigionamento economico del Paese nell’ambito dell’industria dell’energia elettrica è abrogata.
+L’ordinanza del 10 dicembre 2010[^16] sull’organizzazione di esecuzione dell’approvvigionamento economico del Paese nell’ambito dell’industria dell’energia elettrica è abrogata.
 
 ###### Art. 7 Entrata in vigore
 
@@ -115,14 +127,17 @@ La presente ordinanza entra in vigore il 1° giugno 2017.
 
 [^1]: RS 531
 [^2]: RS 734.7
-[^3]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 704).
+[^3]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 826).
 [^4]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 285).
-[^5]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 285).
-[^6]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 704).
+[^5]: Nuovo testo giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 826).
+[^6]: Introdotto dalla cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 285).
 [^7]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 704).
-[^8]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 704).
-[^9]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 704).
-[^10]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 285).
-[^11]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 704).
-[^12]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 704).
-[^13]: [RU 2011 3]
+[^8]: Nuovo espr. giusta la cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 826). Di detta mod. é tenuto conto in tutto il presente testo.
+[^9]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 704).
+[^10]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 704).
+[^11]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 704).
+[^12]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 285).
+[^13]: Introdotto dalla cifra I dell’O del 26 nov. 2025, in vigore dal 1° gen. 2026 (RU 2025 826).
+[^14]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 704).
+[^15]: Introdotto dalla cifra I dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 704).
+[^16]: [RU 2011 3]
