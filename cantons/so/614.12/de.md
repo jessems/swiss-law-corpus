@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.12"
 title: "Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/237839/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257445/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16290"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 614.12
 Vollzugsverordnung zum Gesetz über die
 Staats- und Gemeindesteuern1)
-Vom 28. Januar 1986 (Stand 1. Juli 2022)
+Vom 28. Januar 1986 (Stand 1. Januar 2026)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 118 Absatz 2 und 264 Absatz 2 des Gesetzes über die
@@ -284,8 +284,8 @@ Kinder im Sinne von § 43 Absatz 1 Buchstabe a des Gesetzes sind leibliche
 Kinder, Adoptiv- und Stiefkinder sowie Pflegekinder, die unentgeltlich zu
 dauernder Pflege und Erziehung aufgenommen werden.*
 2
-Der Steuerpflichtige muss dann für den Unterhalt eines Kindes aufkommen, wenn das steuerbare Einkommen des Kindes 11000 Franken nicht
-übersteigt.1)
+Der Steuerpflichtige muss dann für den Unterhalt eines Kindes aufkommen, wenn das steuerbare Einkommen des Kindes 11'400 Franken nicht
+übersteigt.1)*
 3
 …*
 § 24
@@ -303,15 +303,15 @@ obliegen, gelten als beschränkt erwerbsfähig.
 Sozialabzug bei ungenügendem Reineinkommen
 § 43 Abs. 1 Bst. f*
 1
-Ungenügend ist ein Reineinkommen dann, wenn es 32'000 Franken für
-die in § 44 Absatz 2 des Gesetzes genannten Steuerpflichtigen und 24'000
-Franken für die andern Steuerpflichtigen nicht übersteigt.*
+Ungenügend ist ein Reineinkommen dann, wenn es 38'200 Franken für
+die in § 44 Absatz 2 des Gesetzes genannten Steuerpflichtigen und 30'000
+Franken für die andern Steuerpflichtigen nicht erreicht.*
 2
 Für jede selbständig steuerpflichtige Person, die zum Bezug einer Rente
 der eidgenössischen Alters- und Hinterlassenen- oder Invalidenversicherung berechtigt ist, und deren Reineinkommen den in Absatz 1 genannten
-Betrag übersteigt, wird ein Sozialabzug gewährt. Der Abzug beträgt bei
-einem Reineinkommen von 32’001 beziehungsweise 24’001 Franken 4999
-Franken; er vermindert sich um je 1 Franken pro Franken, um den das Reineinkommen 32’001 beziehungsweise 24’001 Franken übersteigt.
+Betrag nicht erreicht, wird ein Sozialabzug gewährt. Der Abzug beträgt
+bei einem Reineinkommen von 38’199 beziehungsweise 29’999 Franken 1
+Franken; er erhöht sich um je 1 Franken pro Franken, um den das Reineinkommen 38’199 beziehungsweise 29’999 Franken unterschreitet.*
 § 26
 Steuersätze der Einkommenssteuer § 44
 1
@@ -440,9 +440,9 @@ Die nichtrückkaufsfähigen Lebensversicherungen, die nicht auf Versicherung ber
 Vermögenssteuer nicht.
 § 36* Sozialabzüge § 71 Abs. 2
 1
-Ungenügend ist ein Reineinkommen dann, wenn es 32‘000 Franken für
+Ungenügend ist ein Reineinkommen dann, wenn es 38‘200 Franken für
 die in § 71 Absatz 1 Buchstabe a des Gesetzes genannten Steuerpflichtigen
-und 24'000 Franken für die andern Steuerpflichtigen nicht übersteigt.
+und 30'000 Franken für die andern Steuerpflichtigen nicht erreicht.*
 
 8
 
@@ -1861,16 +1861,28 @@ Element
 27.10.2020
 27.10.2020
 21.12.2021
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
 
 01.01.2021
 01.01.2021
 01.01.2021
 01.07.2022
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 § 40bis Abs. 1
 § 40bis Abs. 2
 § 40ter
 § 50bis
+§ 23 Abs. 2
+§ 25 Abs. 1
+§ 25 Abs. 2
+§ 36 Abs. 1
 
 24
 
@@ -1896,6 +1908,10 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2020, 26
@@ -1914,6 +1930,10 @@ GS 2020, 64
 GS 2020, 64
 GS 2020, 64
 GS 2021, 59
+GS 2025, 40
+GS 2025, 40
+GS 2025, 40
+GS 2025, 40
 
 614.12
 * Änderungstabelle - Nach Artikel
@@ -2174,14 +2194,17 @@ Inkrafttreten
 01.01.2020
 
 § 23 Abs. 1
+§ 23 Abs. 2
 § 23 Abs. 3
 § 24
 
 10.01.1995
+16.09.2025
 10.01.1995
 19.05.2020
 
 01.01.1995
+01.01.2026
 01.01.1995
 01.01.2020
 
@@ -2198,16 +2221,22 @@ Inkrafttreten
 01.01.2020
 
 § 25 Abs. 1
+§ 25 Abs. 1
+§ 25 Abs. 2
 § 26 Abs. 2
 § 28
 § 29
 
 28.09.2010
+16.09.2025
+16.09.2025
 29.10.2007
 29.10.2007
 19.05.2020
 
 01.01.2011
+01.01.2026
+01.01.2026
 01.01.2008
 01.01.2008
 01.01.2020
@@ -2247,6 +2276,7 @@ Inkrafttreten
 § 34 Abs. 4
 § 34 Abs. 5
 § 36
+§ 36 Abs. 1
 § 37 Abs. 1
 § 37 Abs. 2
 § 37 Abs. 2bis
@@ -2260,6 +2290,7 @@ Inkrafttreten
 22.08.2000
 19.05.2020
 29.10.2007
+16.09.2025
 23.09.2003
 22.08.2000
 28.09.2010
@@ -2273,6 +2304,7 @@ Inkrafttreten
 01.01.2001
 01.01.2020
 01.01.2008
+01.01.2026
 01.01.2004
 01.01.2001
 01.01.2011
@@ -2290,20 +2322,14 @@ Inkrafttreten
 § 39 Abs. 2
 § 40
 § 40 Abs. 2
-§ 40bis
-§ 40bis
 
 22.08.2000
 22.08.2000
 28.09.2010
-22.08.2000
-11.11.2014
 
 01.01.2001
 01.01.2001
 01.01.2011
-01.01.2001
-01.01.2015
 
 26
 
@@ -2317,6 +2343,7 @@ geändert
 Sachüberschrift
 geändert
 geändert
+geändert
 aufgehoben
 Sachüberschrift
 geändert
@@ -2325,6 +2352,8 @@ totalrevidiert
 Sachüberschrift
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 totalrevidiert
 Sachüberschrift
@@ -2348,6 +2377,7 @@ eingefügt
 totalrevidiert
 geändert
 geändert
+geändert
 eingefügt
 Sachüberschrift
 geändert
@@ -2356,31 +2386,41 @@ Sachüberschrift
 geändert
 aufgehoben
 totalrevidiert
-geändert
-eingefügt
-Sachüberschrift
 geändert
 
 GS Fundstelle
 GS 2015, 42
 GS 2020, 26
+GS 2025, 40
 GS 2020, 26
 GS 2020, 26
+GS 2025, 40
+GS 2025, 40
 GS 2020, 26
 GS 2019, 40
 GS 2013, 33
 GS 2020, 26
+GS 2025, 40
 GS 2020, 26
-GS 2014, 50
+-
 
 614.12
 Element
 § 40bis
+§ 40bis
 
 Beschluss
-27.10.2020
+22.08.2000
+11.11.2014
 
 Inkrafttreten
+01.01.2001
+01.01.2015
+
+§ 40bis
+
+27.10.2020
+
 01.01.2021
 
 § 40bis Abs. 1
@@ -2527,75 +2567,63 @@ Inkrafttreten
 01.01.2006
 01.01.2020
 
-§ 55
-
-10.01.1995
-
-01.01.1995
-
-§ 55
-
-19.05.2020
-
-01.01.2020
-
 Änderung
-Sachüberschrift
-geändert
-geändert
 eingefügt
-aufgehoben
-eingefügt
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-totalrevidiert
-aufgehoben
-geändert
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 Sachüberschrift
 geändert
 Sachüberschrift
 geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+totalrevidiert
+aufgehoben
+geändert
+totalrevidiert
+geändert
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 Sachüberschrift
 geändert
 
 GS Fundstelle
+GS 2014, 50
 GS 2020, 64
 GS 2020, 64
 GS 2014, 50
@@ -2621,20 +2649,34 @@ GS 2020, 26
 GS 2019, 40
 GS 2011, 39
 GS 2020, 26
-GS 2020, 26
 
 27
 
 614.12
 Element
-§ 56bis
+§ 55
+
+Beschluss
+10.01.1995
+
+Inkrafttreten
+01.01.1995
+
+§ 55
+
+19.05.2020
+
+01.01.2020
+
+bis
+
+§ 56
 § 61 Abs. 2, b)
 § 61 Abs. 2, f)
 § 61 Abs. 4
 § 63
 § 63
 
-Beschluss
 29.10.2019
 22.08.2000
 10.01.1995
@@ -2642,7 +2684,6 @@ Beschluss
 20.09.2005
 19.05.2020
 
-Inkrafttreten
 01.01.2020
 01.01.2001
 01.01.1995
@@ -2701,6 +2742,10 @@ Inkrafttreten
 28
 
 Änderung
+Sachüberschrift
+geändert
+Sachüberschrift
+geändert
 eingefügt
 geändert
 geändert
@@ -2725,6 +2770,7 @@ aufgehoben
 geändert
 
 GS Fundstelle
+GS 2020, 26
 GS 2019, 40
 GS 2020, 26
 GS 2020, 26
