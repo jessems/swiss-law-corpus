@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.25"
 title: "Gesetz über die Entschädigung der nebenamtlichen Behördenmitglieder"
 lang: "de"
-version: "2009-07-11"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.25/versions/860/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.25/versions/2746/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20961"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über die Entschädigung der nebenamtlichen Behördenmitglieder
 
 (Nebenamtsgesetz)
 
-Vom 27. Januar 1994 (Stand 11. Juli 2009)
+Vom 27. Januar 1994 (Stand 1. Januar 2026)
 
 Der Kantonsrat des Kantons Zug,
 
-gestützt auf § 41 Bst. b und e der Kantonsverfassung[^1],
+gestützt auf § 41 Abs. 1 Bst. b und e der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1], \*
 
 beschliesst:
 
@@ -47,21 +47,21 @@ beschliesst:
 
 ###### § 4 \* Kantonsratssitzungen
 
-<sup>1</sup> Für Sitzungen des Kantonsrates beziehen pro Halbtag:
+<sup>1</sup> Für Sitzungen des Kantonsrats beziehen pro Halbtag: \*
 
-- a) das Präsidium: Fr. 307.–
-- b) die Mitglieder: Fr. 184.–.
+- a) \* das Präsidium: Fr. 500.–;
+- b) \* die Mitglieder: Fr. 300.–.
 
 ###### § 5 \* Kantonsrätliche Kommissionen
 
 <sup>1</sup> Für Sitzungen und Visitationen von kantonsrätlichen Kommissionen werden folgende Entschädigungen ausbezahlt:
 
-- a) die Präsidien und die Mitglieder für Sitzungen bis zu 2 Stunden beziehen Fr. 104.–, darüber hinaus Fr. 26.– pro halbe Stunde;
+- a) \* die Präsidien und die Mitglieder für Sitzungen bis zu 2 Stunden beziehen Fr. 170.–, darüber hinaus Fr. 43.– pro halbe Stunde;
 - b) Sitzungen vor und nach Kantonsratssitzungen werden pro halbe Stunde gemäss den Ansätzen von Bst. a) entschädigt.
 
-<sup>2</sup> Für das Präsidium aller Kommissionen beträgt die Vergütung für Vor- und Nachbereitung Fr. 43.– pro halbe Stunde nach effektivem Zeitaufwand.
+<sup>2</sup> Für das Präsidium aller Kommissionen beträgt die Vergütung für Vor- und Nachbereitung Fr. 52.45 pro halbe Stunde nach effektivem Zeitaufwand. \*
 
-<sup>3</sup> Für die Mitglieder aller Kommissionen beträgt die Vergütung für Vor- und Nachbereitung Fr. 26.– pro halbe Stunde nach Zeitaufwand. Das Kommissionspräsidium hat den Zeitaufwand zu genehmigen und gegebenenfalls zu kürzen.
+<sup>3</sup> Für die Mitglieder aller Kommissionen beträgt die Vergütung für Vor- und Nachbereitung Fr. 31.70 pro halbe Stunde nach Zeitaufwand. Das Kommissionspräsidium hat den Zeitaufwand zu genehmigen und gegebenenfalls zu kürzen. \*
 
 ## 2.3. Nebenamtliche Mitglieder der Gerichte
 
@@ -69,13 +69,13 @@ beschliesst:
 
 <sup>1</sup> Die nebenamtlichen Richterinnen und Richter beziehen pro Halbtag für eine Sitzung oder einen Augenschein:
 
-- a) bis zu 2 Std.: Fr. 166.–
-- b) bis zu 3 Std.: Fr. 184.–
-- c) über 3 Std.: Fr. 221.–
+- a) \* bis zu 2 Stunden: Fr. 260.–;
+- b) \* für jede weitere halbe Stunde: Fr. 65.–;
+- c) \* …
 
-<sup>2</sup> Für Aktenstudium werden pro Stunde Fr. 49.– vergütet.
+<sup>2</sup> Für Aktenstudium werden pro Stunde Fr. 75.– vergütet. \*
 
-<sup>3</sup> Für Referententätigkeit und besondere Aufträge, soweit es sich nicht um amtliche Missionen handelt, werden einschliesslich Aktenstudium pro Stunde Fr. 86.– vergütet.
+<sup>3</sup> Für Referententätigkeit und besondere Aufträge, soweit es sich nicht um amtliche Missionen handelt, werden einschliesslich Aktenstudium pro Stunde Fr. 135.– vergütet. \*
 
 ## 2.4. Andere Behörden, Kommissionen und Funktionen
 
@@ -83,22 +83,22 @@ beschliesst:
 
 <sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt oder besondere Verhältnisse keine abweichende Regelung erfordern, beziehen für amtliche Inanspruchnahme pro Halbtag:
 
-- a) das Präsidium: Fr. 246.–
-- b) die Mitglieder: Fr. 147.–.
+- a) \* das Präsidium: Fr. 390.–;
+- b) \* die Mitglieder: Fr. 235.–.
 
-<sup>2</sup> Für die Ausarbeitung von Kommissionsberichten sowie für besondere Aufträge, soweit es sich nicht um amtliche Missionen handelt, werden pro Stunde Fr. 86.– vergütet.
+<sup>2</sup> Für die Ausarbeitung von Kommissionsberichten sowie für besondere Aufträge, soweit es sich nicht um amtliche Missionen handelt, werden pro Stunde Fr. 135.– vergütet. \*
 
 ## 2.5. Amtliche Missionen
 
-###### § 8 \* Abordnungen
+###### § 8 \* Zulage für Präsidium und Vizepräsidium des Kantonsrats \*
 
-<sup>1</sup> Für die Vertretung des Kantons bzw. kantonaler Behörden an besonderen Anlässen wird ein Taggeld von Fr. 184.– für den halben und Fr. 369.– für den ganzen Tag vergütet.
+<sup>1</sup> Die Präsidentin oder der Präsident des Kantonsrats erhält für die Vertretung des Kantons an Anlässen eine pauschale Jahreszulage von Fr. 20'000.–, und die Vizepräsidentin oder der Vizepräsident des Kantonsrats erhält eine solche von Fr. 5000.–. \*
 
 ## 2.6. Teuerungsausgleich, Spesenersatz und Weiterbildungskosten \*
 
 ###### § 9 \* Teuerungsausgleich
 
-<sup>1</sup> Die Entschädigungen basieren auf einem Landesindex der Konsumentenpreise von 100,28 Indexpunkten (Ende Mai 1993 = 100).
+<sup>1</sup> Die Entschädigungen basieren auf einem Landesindex der Konsumentenpreise von 107.8 Punkten (Dezember 2020 = 100). \*
 
 <sup>2</sup> Die nebenamtlichen Behördenmitglieder haben denselben Anspruch auf Teuerungszulagen wie das Staatspersonal.
 
@@ -164,13 +164,9 @@ Berechnungsgrundlage bildet das Ruhegehalt vor einer allfälligen Kürzung. Die 
 - c) Erfolgte der Rücktritt nach Vollendung des 62. Altersjahres, so besteht unabhängig von der Mindestamtsdauer Anspruch auf eine Rente in Höhe der Invalidenrente zuzüglich 10 Prozent.
 - d) Der Kanton erstattet der Kasse nach Massgabe der versicherungstechnischen Berechnungen die Ausfälle sowie die Versicherungsleistungen zurück, die über die im Pensionskassengesetz vorgesehenen Leistungen hinausgehen.
 
-# 4. Schlussbestimmungen
+# 4. … \*
 
-###### § 14 Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz tritt unter Vorbehalt des Referendums am 1. Januar 1995 in Kraft; § 6 am 1. Januar 1994.
-
-<sup>2</sup> Auf den 1. Januar 1995 werden das Gesetz über die Besoldung der Behörden, Beamten und Angestellten im Nebenamt vom 2. Oktober 1975[^4] mit den Änderungen vom 29. Oktober 1981[^5], 28. Januar 1982[^6], 24. November 1988[^7] und 26. April 1990[^8] sowie der Kantonsratsbeschluss betreffend Entschädigung von Praxis-Stillstandskosten für den Kantonsarzt und den Kantonsarzt-Adjunkten I vom 23. Mai 1991[^9] aufgehoben; § 15 des Nebenamtsgesetzes in der Fassung vom 24. November 1988[^10] bereits auf den 1. Januar 1994.
+###### § 14 \* …
 
 GS 24, 375
 
@@ -191,32 +187,65 @@ GS 24, 375
 | 31.01.2008 | 01.01.2008 | § 5 | totalrevidiert | GS 29, 691 |
 | 30.04.2009 | 11.07.2009 | Titel 2.6. | geändert | GS 30, 213 |
 | 30.04.2009 | 11.07.2009 | § 10a | totalrevidiert | GS 30, 213 |
+| 28.08.2025 | 01.01.2026 | Ingress | geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 4 Abs. 1 | geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 4 Abs. 1, a) | geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 4 Abs. 1, b) | geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 5 Abs. 1, a) | geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 5 Abs. 2 | geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 5 Abs. 3 | geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 6 Abs. 1, a) | geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 6 Abs. 1, b) | geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 6 Abs. 1, c) | aufgehoben | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 6 Abs. 2 | geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 6 Abs. 3 | geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 7 Abs. 1, a) | geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 7 Abs. 1, b) | geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 7 Abs. 2 | geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 8 | Titel geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 8 Abs. 1 | geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 9 Abs. 1 | geändert | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | Titel 4. | aufgehoben | GS 2025/050 |
+| 28.08.2025 | 01.01.2026 | § 14 | aufgehoben | GS 2025/050 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.01.1994 | 01.01.1995 | Erstfassung | GS 24, 375 |
+| Ingress | 28.08.2025 | 01.01.2026 | geändert | GS 2025/050 |
 | § 2 | 01.09.1994 | 01.01.1995 | totalrevidiert | GS 24, 535 |
 | § 4 | 01.09.1994 | 01.01.1995 | totalrevidiert | GS 24, 535 |
+| § 4 Abs. 1 | 28.08.2025 | 01.01.2026 | geändert | GS 2025/050 |
+| § 4 Abs. 1, a) | 28.08.2025 | 01.01.2026 | geändert | GS 2025/050 |
+| § 4 Abs. 1, b) | 28.08.2025 | 01.01.2026 | geändert | GS 2025/050 |
 | § 5 | 31.01.2008 | 01.01.2008 | totalrevidiert | GS 29, 691 |
+| § 5 Abs. 1, a) | 28.08.2025 | 01.01.2026 | geändert | GS 2025/050 |
+| § 5 Abs. 2 | 28.08.2025 | 01.01.2026 | geändert | GS 2025/050 |
+| § 5 Abs. 3 | 28.08.2025 | 01.01.2026 | geändert | GS 2025/050 |
 | § 6 | 01.09.1994 | 01.01.1995 | totalrevidiert | GS 24, 535 |
+| § 6 Abs. 1, a) | 28.08.2025 | 01.01.2026 | geändert | GS 2025/050 |
+| § 6 Abs. 1, b) | 28.08.2025 | 01.01.2026 | geändert | GS 2025/050 |
+| § 6 Abs. 1, c) | 28.08.2025 | 01.01.2026 | aufgehoben | GS 2025/050 |
+| § 6 Abs. 2 | 28.08.2025 | 01.01.2026 | geändert | GS 2025/050 |
+| § 6 Abs. 3 | 28.08.2025 | 01.01.2026 | geändert | GS 2025/050 |
 | § 7 | 01.09.1994 | 01.01.1995 | totalrevidiert | GS 24, 535 |
+| § 7 Abs. 1, a) | 28.08.2025 | 01.01.2026 | geändert | GS 2025/050 |
+| § 7 Abs. 1, b) | 28.08.2025 | 01.01.2026 | geändert | GS 2025/050 |
+| § 7 Abs. 2 | 28.08.2025 | 01.01.2026 | geändert | GS 2025/050 |
 | § 8 | 01.09.1994 | 01.01.1995 | totalrevidiert | GS 24, 535 |
+| § 8 | 28.08.2025 | 01.01.2026 | Titel geändert | GS 2025/050 |
+| § 8 Abs. 1 | 28.08.2025 | 01.01.2026 | geändert | GS 2025/050 |
 | Titel 2.6. | 30.04.2009 | 11.07.2009 | geändert | GS 30, 213 |
 | § 9 | 01.09.1994 | 01.01.1995 | totalrevidiert | GS 24, 535 |
+| § 9 Abs. 1 | 28.08.2025 | 01.01.2026 | geändert | GS 2025/050 |
 | § 10 Abs. 1 | 01.09.1994 | 01.01.1995 | geändert | GS 24, 535 |
 | § 10a | 30.04.2009 | 11.07.2009 | totalrevidiert | GS 30, 213 |
 | § 11 Abs. 4 | 01.09.1994 | 01.01.1995 | geändert | GS 24, 535 |
 | § 12 Abs. 5, b) | 29.03.2007 | 01.01.2007 | geändert | GS 29, 203 |
+| Titel 4. | 28.08.2025 | 01.01.2026 | aufgehoben | GS 2025/050 |
+| § 14 | 28.08.2025 | 01.01.2026 | aufgehoben | GS 2025/050 |
 
 [^1]: BGS 111.1
 [^2]: BGS 154.21
 [^3]: SR 171.21 und 171.211
-[^4]: GS 20, 595
-[^5]: GS 22, 179
-[^6]: GS 22, 225
-[^7]: GS 23, 261
-[^8]: GS 23, 541
-[^9]: GS 23, 773
-[^10]: GS 23, 261
