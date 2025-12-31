@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "2.3322"
 title: "Reglement über die Organisation der Regierungs- und der Verwaltungstätigkeit"
 lang: "de"
-version: "2025-04-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.3322/versions/804/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.3322/versions/1127/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32186"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Organisation der Regierungs- und der Verwaltungstätigkei
 
 (Organisationsreglement, ORR)
 
-Vom 29.08.2007 (Stand 01.04.2025)
+Vom 29.08.2007 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Uri,
 
@@ -439,6 +439,7 @@ beschliesst:
   -  Weibeldienst
   -  verantwortlich für den Webauftritt des Kantons
   -  …
+  -  Verwaltung, Lagerung, Unterhalt und Instandstellung der historischen kantonalen Kostüme, Flaggen und Fahnen
   -  Ansprechstelle der Gemeinden
   -  Redaktion und Publikation des Urner Rechtsbuchs
   -  Redaktion und Edition des Rechenschaftsberichts der kantonalen Verwaltung
@@ -531,6 +532,7 @@ beschliesst:
   -  Sekretariat des Erziehungsrats
   -  Verhältnis zwischen Kirche und Staat
   -  Abrechnung mit Gemeinden, Kantonen und Bundesstellen
+  -  administrative Verbindungs- und Vollzugsstelle zur Kantonsbibliothek
   -  Aufgaben nach Artikel 26 dieses Reglements
   -  Abteilung Integration:
   -  Ansprechstelle für Integrationsfragen
@@ -542,7 +544,7 @@ beschliesst:
   -  Schuldienste, Förderungsmassnahmen und Sonderschulung
   -  Schulkoordination und ‑entwicklung
   -  Durchführung der externen Evaluation
-  -  Ansprechstelle für Integrationsfragen
+  -  …
 - c) \* Amt für Berufsbildung:
   -  Vollzug der Gesetzgebung über die Berufsbildung
   -  Beziehungen zu den ausserkantonalen Berufsfachschulen und Betreuung der entsprechenden Schulabkommen
@@ -594,13 +596,14 @@ beschliesst:
   -  Bewirtschaftung der Aktiv- und Passivkapitalien des Kantons, einschliesslich der Beschaffung kurz-, mittel- und langfristiger Mittel
   -  Vollzug des kantonalen Finanz- und Lastenausgleichs
   -  kantonale Fachstelle Versicherungswesen
-  -  kantonale Fachstelle Internes Kontrollsystem (IKS)
+  -  …
   -  Abteilung Finanzfragen / Controlling:
   -  Beurteilung von Finanzvorlagen
   -  Bearbeitung von Finanzfragen im interkantonalen Verhältnis und in jenem zum Bund
   -  administrative Verbindungsstelle zur UKB
   -  kantonale Fachstelle für Statistik und deren Datenplattform / Register
   -  Fachstelle für Beteiligungen
+  -  kantonale Fachstelle Internes Kontrollsystem (IKS)
 - b) Amt für Finanzen:
   -  Abteilung Kantonshaushalt:
   -  Führen der Kantonsbuchhaltung und der Kantonsrechnung
@@ -637,7 +640,7 @@ beschliesst:
   -  Erarbeitung von Gesetzesvorlagen und Bearbeitung allgemeiner Rechtsetzungs- und Vollzugsaufgaben im Bereich der direkten Steuern
   -  Bearbeitung von Steuererleichterungsgesuchen
   -  Koordination der Verbundaufgaben zwischen Kanton und Gemeinden (Erfa-Steuern)
-  -  Mitglied und Mitarbeit in interkantonalen Gremien wie der Schweizerischen Steuerkonferenz oder der Interessensgemeinschaft der NEST Kantone (IG NEST Kantone)
+  -  Mitglied und Mitarbeit im Verein der Schweizerischen Steuerkonferenz (SSK) und im Verein Digitale Steuern (VDS) der NEST-Kantone
   -  Sekretär der kantonalen Steuerkommission
   -  Abteilung natürliche Personen:
   -  Veranlagung der direkten Steuern der natürlichen Personen
@@ -741,10 +744,11 @@ beschliesst:
   -  Bereitstellung geeigneter Berufsbeistandspersonen für die KESB bei Kindesschutz- und komplexen Erwachsenenschutzmandaten
   -  Rekrutierung, Ausbildung und Bereitstellung geeigneter privater Beistandspersonen
 - e) \* das Amt für Umwelt:
-  -  Bearbeitung allgemeiner Fragen aus den Bereichen des Umweltschutzes, des Gewässerschutzes, der Fischerei und der Nachhaltigkeit
+  -  Vollzug der Gesetzgebung über den Gewässerschutz in den Bereichen Abwasser, Bauprojekte, Landwirtschaft, Grundwasser, Quellen, Tankanlagen sowie Bearbeitung allgemeiner Fragen aus diesen Bereichen
   -  Information und Beratung von Öffentlichkeit, Behörden und Kantonsverwaltung in den Bereichen des Umweltschutzes, des Gewässerschutzes und der Fischerei
   -  UVP-Fachstelle
   -  …
+  -  Vollzug der Gesetzgebung über die Wasserversorgung und die Trinkwasserversorgung in schweren Mangellagen
   -  kantonale Fachstelle ABC-Schutzdienst (ABCSD)
   -  Beratung und Koordination bei Umweltschadenereignissen sowie Mitwirkung bei deren Bewältigung
   -  Abteilung Wasser und Altlasten:
@@ -753,10 +757,10 @@ beschliesst:
   -  Führung verschiedener Kataster wie Kataster der belasteten Standorte, Bohrkataster und Quellkataster sowie Tankkataster
   -  Vollzug der Gesetzgebung über die Trinkwasserversorgung in Notlagen
   -  Abteilung Umwelt und Klima:
-  -  Vollzug der Gesetzgebung über den Umwelt- und Gewässerschutz in den Bereichen Luftreinhaltung, Lärmschutz, Abfall, Sonderabfall, Erschütterungen, nicht ionisierende elektromagnetische Strahlen, Schall, Lichtschutz, Bodenschutz, Störfallvorsorge, Deponien, Tankanlagen, Gewässerschutz bei Industrie- und Gewerbebetrieben sowie Bearbeitung allgemeiner Fragen aus diesen Bereichen
+  -  Vollzug der Gesetzgebung über den Umwelt- und Gewässerschutz in den Bereichen Luftreinhaltung, Lärmschutz, Abfall, Sonderabfall, Erschütterungen, nicht ionisierende elektromagnetische Strahlen, Schall, Lichtschutz, Bodenschutz, Störfallvorsorge, Deponien, Industrie- und Gewerbebetriebe sowie Bearbeitung allgemeiner Fragen aus diesen Bereichen
   -  Vollzug ABC-Schutz zusammen mit der Abteilung Chemiewehr und Schadenwehr
   -  Führung verschiedener Kataster wie Risikokataster, Schadenkataster und Emissionskataster sowie verschiedener Verzeichnisse wie das Sonderabfall- und das Abfallverzeichnis
-  -  Vollzug der Gefahrgutbeauftragtenverordnung zusammen mit der Kantonspolizei
+  -  Aufsicht über den Vollzug der Gefahrgutbeauftragtenverordnung durch das Laboratorium der Urkantone zusammen mit der Kantonspolizei
   -  Vollzug der Strahlenschutzgesetzgebung im Bereich Radon
   -  Vollzug der Gesetzgebung über den Schutz vor gefährlichen Stoffen und Zubereitungen
   -  Vollzug der Gesetzgebung über die Gentechnik im ausserhumanen Bereich
@@ -772,8 +776,9 @@ beschliesst:
 
 - a) Direktionssekretariat:
   -  Aufsicht über das Amt für das Grundbuch
+  -  Aufsicht über die Staatsanwaltschaft und Jugendanwaltschaft
   -  administrative Verbindungsstelle zur Lisag AG
-  -  Administrative Verbindungsstelle zum Konkursamt, zur Datenschutzfachstelle und zur Fachstelle für das öffentliche Beschaffungswesen
+  -  administrative Verbindungsstelle zum Konkursamt, zur Datenschutzfachstelle und zur Fachstelle für das öffentliche Beschaffungswesen
   -  administrative Betreuung der Vermessungsaufsicht
   -  Aufgaben nach Artikel 26 dieses Reglements
 - b) \* Amt für Justiz
@@ -816,6 +821,9 @@ beschliesst:
   -  Aufsicht über den Vollzug der Gesetzgebung über Zweitwohnungen
   -  Feststellung der Mehrwertabgabepflicht
   -  …
+  -  Vollzug der Abbruchprämie und Berichterstattung an den Bund
+  -  Unterstützung der Bestrebungen zur Erreichung der Stabilisierungsziele für Gebäude und Bodenversiegelungen ausserhalb der Bauzonen sowie Berichterstattung an den Bund
+  -  Sicherstellung des Vollzugs betreffend widerrechtliche Bauten und Anlagen
   -  Abteilung Natur und Landschaft:
   -  Kantonale Fachstelle für den Natur- und Landschaftsschutz
   -  Vorbereitung der geeigneten Schutz- und Unterhaltsmassnahmen
@@ -856,6 +864,7 @@ beschliesst:
   -  Erlass von Nichtanhandnahme- und Einstellungsverfügungen
   -  zuständige Behörde gemäss Bundesgesetz über die Teilung eingezogener Vermögenswerte (TEVG, SR 312.4)
   -  Erledigung aller übrigen gesetzlich übertragener Aufgaben
+  -  Prüfung der Zuständigkeit des Kantons Uri in einem Exequaturverfahren nach dem Bundesgesetz über internationale Rechtshilfe in Strafsachen (IRSG; SR 351.1) betreffend die Herausgabe beschlagnahmter Vermögenswerte zur Deckung ausländischer Ersatzforderungen und Einreichung der erforderlichen Anträge an das zuständige Exequaturgericht
 - h) \* Jugendanwaltschaft:
   -  Durchsetzung des staatlichen Strafanspruchs
   -  Untersuchungs-, Anklage- und Vollzugsbehörde in allen Strafsachen gegen Jugendliche
@@ -986,7 +995,7 @@ beschliesst:
   -  Führen der Zivilschutzstelle Uri
   -  Verwaltung, Betrieb und Unterhalt des Zivilschutz-Ausbildungszentrums Erstfeld
   -  Beratung in Zivilschutzbelangen
-  -  Verwaltung, Lagerung, Unterhalt und Instandstellung der historischen kantonalen Kostüme, Flaggen und Fahnen sowie des kantonalen Jugend- und Sportmaterials
+  -  …
   -  Vollzug der Gesetzgebung über die öffentlichen und privaten Schutzbauten
   -  …
   -  Abteilung Feuerwehrinspektorat:
@@ -1436,6 +1445,26 @@ AB 14.09.2007
 | 25.03.2025 | 01.04.2025 | Artikel 3 Abs. 1, a), 1. | geändert | AB 04.04.2025 |
 | 25.03.2025 | 01.04.2025 | Artikel 3 Abs. 1, a), 5. | geändert | AB 04.04.2025 |
 | 25.03.2025 | 01.04.2025 | Artikel 3 Abs. 1, e), 4. | aufgehoben | AB 04.04.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 27 Abs. 1, a), 1.15a. | eingefügt | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 29 Abs. 1, a), 1.8a. | eingefügt | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 29 Abs. 1, b), 7. | aufgehoben | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 30 Abs. 1, a), 1.6. | aufgehoben | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 30 Abs. 1, a), 2.6. | eingefügt | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 30 Abs. 1, e), 0.4. | geändert | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 31 Abs. 1, e), 0.1. | geändert | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 31 Abs. 1, e), 0.4a. | eingefügt | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 31 Abs. 1, e), 2.1. | geändert | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 31 Abs. 1, e), 2.4. | geändert | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 32 Abs. 1, a), 2. | geändert | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 32 Abs. 1, a), 3. | geändert | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 32 Abs. 1, a), 4. | geändert | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 32 Abs. 1, a), 5. | geändert | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 32 Abs. 1, a), 6. | eingefügt | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 32 Abs. 1, e), 1.13. | eingefügt | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 32 Abs. 1, e), 1.14. | eingefügt | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 32 Abs. 1, e), 1.15. | eingefügt | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 32 Abs. 1, g), 8. | eingefügt | AB 19.12.2025 |
+| 16.12.2025 | 01.01.2026 | Artikel 33 Abs. 1, d), 1.6. | aufgehoben | AB 19.12.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1520,6 +1549,7 @@ AB 14.09.2007
 | Artikel 27 Abs. 1, a), 1.6. | 17.12.2019 | 01.01.2020 | geändert | AB 10.01.2020 |
 | Artikel 27 Abs. 1, a), 1.14. | 06.12.2016 | 01.01.2017 | geändert | AB 16.12.2016 |
 | Artikel 27 Abs. 1, a), 1.15. | 13.12.2022 | 01.01.2023 | aufgehoben | AB 23.12.2022 |
+| Artikel 27 Abs. 1, a), 1.15a. | 16.12.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
 | Artikel 27 Abs. 1, a), 1.16. | 17.12.2019 | 01.01.2020 | eingefügt | AB 10.01.2020 |
 | Artikel 27 Abs. 1, a), 1.17. | 17.12.2019 | 01.01.2020 | eingefügt | AB 10.01.2020 |
 | Artikel 27 Abs. 1, a), 1.18. | 17.12.2019 | 01.01.2020 | eingefügt | AB 10.01.2020 |
@@ -1537,13 +1567,17 @@ AB 14.09.2007
 | Artikel 28 Abs. 1, d), 3. | 13.12.2022 | 01.01.2023 | aufgehoben | AB 23.12.2022 |
 | Artikel 28 Abs. 1, e) | 30.10.2007 | 01.01.2008 | eingefügt | AB 30.11.2007 |
 | Artikel 29 | 28.04.2020 | 01.07.2020 | totalrevidiert | AB 15.05.2020 |
+| Artikel 29 Abs. 1, a), 1.8a. | 16.12.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
 | Artikel 29 Abs. 1, a), 2. | 17.12.2024 | 01.01.2025 | geändert | AB 20.12.2024 |
 | Artikel 29 Abs. 1, b), 3. | 16.12.2014 | 01.01.2015 | geändert | AB 09.01.2015 |
+| Artikel 29 Abs. 1, b), 7. | 16.12.2025 | 01.01.2026 | aufgehoben | AB 19.12.2025 |
 | Artikel 29 Abs. 1, c) | 22.12.2015 | 01.01.2016 | geändert | AB 15.01.2016 |
 | Artikel 29 Abs. 1, d) | 18.12.2012 | 01.01.2013 | geändert | AB 11.01.2013 |
 | Artikel 29 Abs. 1, d), 1. | 17.12.2024 | 01.01.2025 | geändert | AB 20.12.2024 |
 | Artikel 29 Abs. 1, e), 1. | 17.12.2024 | 01.01.2025 | geändert | AB 20.12.2024 |
 | Artikel 30 Abs. 1, a) | 15.12.2020 | 01.01.2021 | geändert | AB 08.01.2021 |
+| Artikel 30 Abs. 1, a), 1.6. | 16.12.2025 | 01.01.2026 | aufgehoben | AB 19.12.2025 |
+| Artikel 30 Abs. 1, a), 2.6. | 16.12.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
 | Artikel 30 Abs. 1, b), 1.2. | 06.12.2011 | 01.01.2012 | geändert | AB 16.12.2011 |
 | Artikel 30 Abs. 1, b), 2. | 11.12.2018 | 01.01.2019 | geändert | AB 21.12.2018 |
 | Artikel 30 Abs. 1, b), 2.2. | 15.12.2020 | 01.01.2021 | geändert | AB 08.01.2021 |
@@ -1551,6 +1585,7 @@ AB 14.09.2007
 | Artikel 30 Abs. 1, d), 6. | 06.12.2016 | 01.01.2017 | geändert | AB 16.12.2016 |
 | Artikel 30 Abs. 1, d), 7. | 07.12.2021 | 01.01.2022 | eingefügt | AB 17.12.2021 |
 | Artikel 30 Abs. 1, e) | 07.12.2021 | 01.01.2022 | geändert | AB 17.12.2021 |
+| Artikel 30 Abs. 1, e), 0.4. | 16.12.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
 | Artikel 30 Abs. 1, f) | 03.12.2013 | 01.01.2014 | aufgehoben | AB 13.12.2013 |
 | Artikel 31 | 18.12.2012 | 01.01.2013 | totalrevidiert | AB 11.01.2013 |
 | Artikel 31 Abs. 1, a) | 06.12.2016 | 01.01.2017 | geändert | AB 16.12.2016 |
@@ -1562,15 +1597,24 @@ AB 14.09.2007
 | Artikel 31 Abs. 1, c), 8. | 17.12.2024 | 01.01.2025 | aufgehoben | AB 20.12.2024 |
 | Artikel 31 Abs. 1, d) | 12.12.2023 | 01.01.2024 | geändert | AB 15.12.2023 |
 | Artikel 31 Abs. 1, e) | 13.12.2022 | 01.01.2023 | geändert | AB 23.12.2022 |
+| Artikel 31 Abs. 1, e), 0.1. | 16.12.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
 | Artikel 31 Abs. 1, e), 0.4. | 13.12.2022 | 01.01.2023 | aufgehoben | AB 23.12.2022 |
+| Artikel 31 Abs. 1, e), 0.4a. | 16.12.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
 | Artikel 31 Abs. 1, e), 1. | 17.12.2024 | 01.01.2025 | geändert | AB 20.12.2024 |
 | Artikel 31 Abs. 1, e), 2. | 13.12.2022 | 01.01.2023 | geändert | AB 23.12.2022 |
+| Artikel 31 Abs. 1, e), 2.1. | 16.12.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
 | Artikel 31 Abs. 1, e), 2.3. | 17.12.2024 | 01.01.2025 | geändert | AB 20.12.2024 |
+| Artikel 31 Abs. 1, e), 2.4. | 16.12.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
 | Artikel 31 Abs. 1, e), 2.8. | 13.12.2022 | 01.01.2023 | eingefügt | AB 23.12.2022 |
 | Artikel 31 Abs. 1, e), 3. | 17.12.2024 | 01.01.2025 | eingefügt | AB 20.12.2024 |
 | Artikel 32 Abs. 1, a), 1. | 17.12.2024 | 01.01.2025 | geändert | AB 20.12.2024 |
 | Artikel 32 Abs. 1, a), 2. | 17.12.2019 | 01.01.2020 | geändert | AB 10.01.2020 |
+| Artikel 32 Abs. 1, a), 2. | 16.12.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
 | Artikel 32 Abs. 1, a), 3. | 17.12.2024 | 01.01.2025 | geändert | AB 20.12.2024 |
+| Artikel 32 Abs. 1, a), 3. | 16.12.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 32 Abs. 1, a), 4. | 16.12.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 32 Abs. 1, a), 5. | 16.12.2025 | 01.01.2026 | geändert | AB 19.12.2025 |
+| Artikel 32 Abs. 1, a), 6. | 16.12.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
 | Artikel 32 Abs. 1, b) | 23.01.2018 | 01.09.2018 | geändert | AB 02.02.2018 |
 | Artikel 32 Abs. 1, b), 1.9. | 11.12.2018 | 01.01.2019 | aufgehoben | AB 21.12.2018 |
 | Artikel 32 Abs. 1, d) | 29.03.2011 | 01.07.2011 | geändert | AB 08.04.2011 |
@@ -1586,11 +1630,15 @@ AB 14.09.2007
 | Artikel 32 Abs. 1, e), 1.11. | 13.12.2022 | 01.01.2023 | aufgehoben | AB 23.12.2022 |
 | Artikel 32 Abs. 1, e), 1.12. | 10.09.2019 | 01.01.2020 | eingefügt | AB 20.09.2019 |
 | Artikel 32 Abs. 1, e), 1.12. | 13.12.2022 | 01.01.2023 | aufgehoben | AB 23.12.2022 |
+| Artikel 32 Abs. 1, e), 1.13. | 16.12.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
+| Artikel 32 Abs. 1, e), 1.14. | 16.12.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
+| Artikel 32 Abs. 1, e), 1.15. | 16.12.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
 | Artikel 32 Abs. 1, e), 3. | 10.09.2019 | 01.01.2020 | eingefügt | AB 20.09.2019 |
 | Artikel 32 Abs. 1, e), 4. | 13.12.2022 | 01.01.2023 | eingefügt | AB 23.12.2022 |
 | Artikel 32 Abs. 1, f) | 15.12.2020 | 01.01.2021 | geändert | AB 08.01.2021 |
 | Artikel 32 Abs. 1, f), 7. | 17.12.2024 | 01.01.2025 | eingefügt | AB 20.12.2024 |
 | Artikel 32 Abs. 1, g) | 17.12.2019 | 01.01.2020 | eingefügt | AB 10.01.2020 |
+| Artikel 32 Abs. 1, g), 8. | 16.12.2025 | 01.01.2026 | eingefügt | AB 19.12.2025 |
 | Artikel 32 Abs. 1, h) | 17.12.2019 | 01.01.2020 | eingefügt | AB 10.01.2020 |
 | Artikel 33 Abs. 1 | 21.05.2024 | 01.06.2024 | geändert | AB 07.06.2024 |
 | Artikel 33 Abs. 1, a) | 30.11.2010 | 01.01.2011 | geändert | AB 17.12.2010 |
@@ -1610,6 +1658,7 @@ AB 14.09.2007
 | Artikel 33 Abs. 1, c), 5. | 30.06.2015 | 01.09.2015 | aufgehoben | AB 10.07.2015 |
 | Artikel 33 Abs. 1, c), 6. | 14.12.2010 | 01.01.2011 | eingefügt | AB 24.12.2010 |
 | Artikel 33 Abs. 1, d) | 07.12.2007 | 01.01.2008 | geändert | AB 21.12.2007 |
+| Artikel 33 Abs. 1, d), 1.6. | 16.12.2025 | 01.01.2026 | aufgehoben | AB 19.12.2025 |
 | Artikel 33 Abs. 1, d), 1.7. | 04.07.2023 | 01.07.2023 | eingefügt | AB 14.07.2023 |
 | Artikel 33 Abs. 1, d), 2. | 04.07.2023 | 01.07.2023 | aufgehoben | AB 14.07.2023 |
 | Artikel 33 Abs. 1, d), 3. | 20.04.2010 | 01.10.2010 | geändert | AB 30.04.2010 |
