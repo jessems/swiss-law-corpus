@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/342"
 title: "Verordnung vom 19. Juni 2024 über die Koordination des Verkehrs in Ausnahmesituationen (VKOVA)"
 short: "VKOVA"
 lang: "de"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/342/20240801/de/xml/fedlex-data-admin-ch-eli-cc-2024-342-20240801-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/342/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2024-342-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung <br>über die Koordination des Verkehrs in Ausnahmesituationen
 
 (VKOVA)
 
-vom 19. Juni 2024 (Stand am 1. August 2024)
+vom 19. Juni 2024 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^1],<br>Artikel 97 des Bevölkerungs- und Zivilschutzgesetzes vom 20. Dezember 2019[^2],<br>die Artikel 27 und 57 Absatz 1 des Landesversorgungsgesetzes vom 17. Juni 2016[^3] (LVG),<br>Artikel 57*c* Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^4],<br>Artikel 97 des Eisenbahngesetzes vom 20. Dezember 1957[^5] (EBG),<br>Artikel 6 Absatz 2 des Gütertransportgesetzes vom 25. September 2015[^6],<br>Artikel 13 des Bundesgesetzes vom 20. März 2009[^7] über die Zulassung als Strassentransportunternehmen (STUG) <br>sowie Artikel 41 des Personenbeförderungsgesetzes vom 20. März 2009[^8] (PBG),
+gestützt auf Artikel 150 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^1], <br>Artikel 97 des Bevölkerungs- und Zivilschutzgesetzes vom 20. Dezember 2019[^2], <br>die Artikel 27 und 57 Absatz 1 des Landesversorgungsgesetzes vom 17. Juni 2016[^3] (LVG), <br>Artikel 57*c* Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^4], <br>Artikel 97 des Eisenbahngesetzes vom 20. Dezember 1957[^5] (EBG), <br>Artikel 8 Absatz 2 des Gütertransportgesetzes vom 21. März 2025[^6], <br>Artikel 13 des Bundesgesetzes vom 20. März 2009[^7] über die Zulassung als Strassentransportunternehmen (STUG) <br>sowie Artikel 41 des Personenbeförderungsgesetzes vom 20. März 2009[^8] (PBG),[^9]
 
 verordnet:
 
@@ -45,7 +45,7 @@ Diese Verordnung gilt für:
 - e. Luftverkehrsunternehmen, Landesflughäfen und Flugsicherungsdienstleister;
 - f. die für den Verkehr verantwortlichen Stellen von Bund und Kantonen.
 
-<sup>2</sup> Sie gilt nicht für Unternehmen, die ausschliesslich Personenbeförderung ohne Erschliessungsfunktion (Art. 5 der Verordnung vom 4. November 2009[^9] über die Personenbeförderung) anbieten.
+<sup>2</sup> Sie gilt nicht für Unternehmen, die ausschliesslich Personenbeförderung ohne Erschliessungsfunktion (Art. 5 der Verordnung vom 4. November 2009[^10] über die Personenbeförderung) anbieten.
 
 ###### Art. 3 Begriffe
 
@@ -251,8 +251,8 @@ Vorbehalten bleibt die Entscheidungsbefugnis:
 
 Aufgehoben werden:
 
-- a. die Verordnung vom 18. Mai 2016[^10] über die Koordination des Verkehrswesens im Hinblick auf Ereignisfälle;
-- b. die Verordnung vom 28. August 2019[^11] über vorrangige Transporte in Ausnahmesituationen.
+- a. die Verordnung vom 18. Mai 2016[^11] über die Koordination des Verkehrswesens im Hinblick auf Ereignisfälle;
+- b. die Verordnung vom 28. August 2019[^12] über vorrangige Transporte in Ausnahmesituationen.
 
 ###### Art. 25 Inkrafttreten
 
@@ -266,6 +266,7 @@ Diese Verordnung tritt am 1. August 2024 in Kraft.
 [^6]: SR 742.41
 [^7]: SR 744.10
 [^8]: SR 745.1
-[^9]: SR 745.11
-[^10]: [AS 2016 1667]
-[^11]: [AS 2019 2823]
+[^9]: Fassung gemäss Anhang Ziff. II 1 der Gütertransportverordnung vom 19. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 776).
+[^10]: SR 745.11
+[^11]: [AS 2016 1667]
+[^12]: [AS 2019 2823]

@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/342"
 title: "Ordinanza del 19 giugno 2024 concernente il coordinamento dei trasporti in situazioni eccezionali (OCTSE)"
 short: "OCTSE"
 lang: "it"
-version: "2024-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/342/20240801/it/xml/fedlex-data-admin-ch-eli-cc-2024-342-20240801-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/342/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2024-342-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza <br>concernente il coordinamento dei trasporti in situazioni ecceziona
 
 (OCTSE)
 
-del 19 giugno 2024 (Stato 1° agosto 2024)
+del 19 giugno 2024 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 150 capoverso 1 della legge militare del 3 febbraio 1995[^1];<br>visto l’articolo 97 della legge federale del 20 dicembre 2019[^2] sulla protezione della popolazione e sulla protezione civile;<br>visti gli articoli 27 e 57 capoverso 1 della legge del 17 giugno 2016[^3] sull’approvvigionamento del Paese (LAP); <br>visto l’articolo 57*c* capoverso 2 della legge federale del 19 dicembre 1958[^4] sulla circolazione stradale; <br>visto l’articolo 97 della legge federale del 20 dicembre 1957[^5] sulle ferrovie (Lferr);<br>visto l’articolo 6 capoverso 2 della legge del 25 settembre 2015[^6] sul trasporto di merci;<br>visto l’articolo 13 della legge federale del 20 marzo 2009[^7] sull’accesso alle professioni di trasportatore su strada (LPTS);<br>visto l’articolo 41 della legge del 20 marzo 2009[^8] sul trasporto di viaggiatori (LTV),
+visto l’articolo 150 capoverso 1 della legge militare del 3 febbraio 1995[^1];<br>visto l’articolo 97 della legge federale del 20 dicembre 2019[^2] sulla protezione della popolazione e sulla protezione civile;<br>visti gli articoli 27 e 57 capoverso 1 della legge del 17 giugno 2016[^3] sull’approvvigionamento del Paese (LAP);<br>visto l’articolo 57*c* capoverso 2 della legge federale del 19 dicembre 1958[^4] <br>sulla circolazione stradale;<br>visto l’articolo 97 della legge federale del 20 dicembre 1957[^5] sulle ferrovie (Lferr);<br>visto l’articolo 8 capoverso 2 della legge del 21 marzo 2025[^6] sul trasporto di merci;<br>visto l’articolo 13 della legge federale del 20 marzo 2009[^7] sull’accesso alle professioni di trasportatore su strada (LTrS);<br>visto l’articolo 41 della legge del 20 marzo 2009[^8] sul trasporto di viaggiatori (LTV),[^9]
 
 ordina:
 
@@ -45,7 +45,7 @@ La presente ordinanza si applica:
 - e. alle compagnie aeree, agli aeroporti nazionali e ai fornitori di servizi della sicurezza aerea;
 - f. agli enti federali e cantonali responsabili in materia di trasporti.
 
-<sup>2</sup> Non si applica alle imprese che offrono esclusivamente il trasporto di viaggiatori senza funzione di collegamento (art. 5 dell’ordinanza del 4 novembre 2009[^9] sul trasporto di viaggiatori).
+<sup>2</sup> Non si applica alle imprese che offrono esclusivamente il trasporto di viaggiatori senza funzione di collegamento (art. 5 dell’ordinanza del 4 novembre 2009[^10] sul trasporto di viaggiatori).
 
 ###### Art. 3 Definizioni
 
@@ -251,8 +251,8 @@ Il DATEC può, su richiesta, esonerare un’impresa dall’obbligo di effettuare
 
 Sono abrogate:
 
-- a. l’ordinanza del 18 maggio 2016[^10] concernente il coordinamento dei trasporti in vista di casi di sinistro;
-- b. l’ordinanza del 28 agosto 2019[^11] sui trasporti prioritari in situazioni eccezionali.
+- a. l’ordinanza del 18 maggio 2016[^11] concernente il coordinamento dei trasporti in vista di casi di sinistro;
+- b. l’ordinanza del 28 agosto 2019[^12] sui trasporti prioritari in situazioni eccezionali.
 
 ###### Art. 25 Entrata in vigore
 
@@ -266,6 +266,7 @@ La presente ordinanza entra in vigore il 1° agosto 2024.
 [^6]: RS 742.41
 [^7]: RS 744.10
 [^8]: RS 745.1
-[^9]: RS 745.11
-[^10]: [RU 2016 1667]
-[^11]: [RU 2019 2823]
+[^9]: Nuovo testo giusta l’all. cifra II n. 1 dell’O del 19 nov. 2025 sul trasporto di merci, in vigore dal 1° gen. 2026 (RU 2025 776).
+[^10]: RS 745.11
+[^11]: [RU 2016 1667]
+[^12]: [RU 2019 2823]
