@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/810.1/versions/1847/show_as_json"
+version: "2026-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/810.1/versions/1963/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13491"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-vom 03.12.2015 (Stand 01.01.2022)
+vom 03.12.2015 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -101,27 +101,13 @@ beschliesst:
 
 ## 2.2. Organisation und Zuständigkeit
 
-###### Art. 7 Kantonale Organe a. Kantonsrat
-
-<sup>1</sup> Der Kantonsrat übt die Oberaufsicht über das Kantonsspital aus und ist insbesondere zuständig für:
-
-- a. die Erteilung des Leistungsauftrags an das Kantonsspital;
-- b. die Genehmigung des jährlichen leistungsbezogenen Kredits des Kantonsspitals sowie allfälliger Zusatzkredite für Erweiterungen des Leistungsauftrags;
-- c. die Beschlussfassung über Ausgaben für Landerwerb und Bauinvestitionen des Kantonsspitals, die nicht in die Zuständigkeit des Regierungsrats oder des Spitalrats fallen, unter Vorbehalt des Finanzreferendums;
-- d. die Genehmigung des Rechenschaftsberichts und der Jahresrechnung des Kantonsspitals.
+###### Art. 7 \* …
 
 ###### Art. 8 b. Regierungsrat
 
 <sup>1</sup> Der Regierungsrat übt die Aufsicht über den Vollzug des Gesundheitsgesetzes aus und ist insbesondere zuständig für:
 
-- a. die Antragstellung über den Leistungsauftrag an das Kantonsspital;
-- b. die Antragstellung über den jährlichen leistungsbezogenen Kredit zur Erfüllung des Leistungsauftrags des Kantonsspitals und allfälliger Zusatzkredite bei dessen Erweiterung;
-- c. die Antragstellung für Landerwerb und Bauinvestitionen des Kantonsspitals, sofern nicht der Regierungsrat selber den entsprechenden Entscheid zu treffen hat, sowie Entscheide über Um- und Neubauvorhaben bei Spitalliegenschaften mit Gesamtkosten von über einer Million Franken, welche das Kantonsspital im Rahmen seiner verfügbaren Mittel selber finanziert;
-- d. den Abschluss von Rechtsgeschäften mit dinglichem Charakter im Zusammenhang mit dem Kantonsspital;
-- e. den Abschluss der Leistungsvereinbarung mit dem Kantonsspital;
-- f. die Antragstellung zur Genehmigung des Rechenschaftsberichts und der Jahresrechnung des Kantonsspitals;
-- g. die Regelung der Modalitäten der Wahl und der Abberufung des Spitalrats, die Wahl der Mitglieder und des Präsidiums des Spitalrats und die Genehmigung von deren Entschädigung;
-- h. die Wahl der Revisionsstelle des Kantonsspitals;
+- a.–h. \* …
 - i. die Anstellung des Kantonsarztes bzw. der Kantonsärztin, des Kantonszahnarztes bzw. der Kantonszahnärztin und des Kantonsapothekers bzw. der Kantonsapothekerin;
 - k. die Regelung des Wartegelds für Hebammen;
 - l. die Regelung der Gesundheitskontrollen, der Gesundheitsberatungen und der zahnprophylaktischen Massnahmen während der obligatorischen Schulzeit. Er kann in diesem Rahmen bestimmte Untersuchungen und Massnahmen als obligatorisch erklären, die Kostenverteilung regeln und, nach Anhörung der betreffenden Berufsorganisationen, die Tarife und Taxen für die entsprechenden Dienstleistungen festlegen;
@@ -146,13 +132,12 @@ beschliesst:
 - d. \* die Abwehr von Gesundheitsgefährdungen, insbesondere die Bekämpfung übertragbarer Krankheiten des Menschen;
 - e. \* die Aufsicht über Personen und Einrichtungen, die Menschen behandeln oder pflegen (Art. 31 ff. und Art. 74 ff. dieses Gesetzes);
 - f. \* die Erteilung und der Entzug der betreffenden Berufsausübungs-, Assistenten- und Betriebsbewilligungen (Art. 31 ff., Art. 44 ff. und Art. 72 dieses Gesetzes);
-- g. die Erarbeitung des Leistungsauftrags an das Kantonsspital und des jährlichen leistungsbezogenen Kredits[^11] in Zusammenarbeit mit dem Spitalrat des Kantonsspitals;
-- h. die Organisation einer geeigneten Verwaltungssteuerung, um die Qualität, die Wirksamkeit und die Wirtschaftlichkeit des Kantonsspitals laufend zu überprüfen;
+- g.–h. \* …
 - i. die Organisation und die Durchführung der Gesundheitskontrollen und Gesundheitsberatungen (Art. 5 Abs. 1 Bst. i dieses Gesetzes).
 
-<sup>3</sup> Das Sicherheits- und Sozialdepartement[^12] kann Befugnisse auf den Kantonsarzt bzw. die Kantonsärztin, den Kantonsapotheker bzw. die Kantonsapothekerin und den Kantonszahnarzt bzw. die Kantonszahnärztin übertragen. \*
+<sup>3</sup> Das Sicherheits- und Sozialdepartement[^11] kann Befugnisse auf den Kantonsarzt bzw. die Kantonsärztin, den Kantonsapotheker bzw. die Kantonsapothekerin und den Kantonszahnarzt bzw. die Kantonszahnärztin übertragen. \*
 
-###### Art. 10 d. Sicherheits- und Sozialdepartement[^13]
+###### Art. 10 d. Sicherheits- und Sozialdepartement[^12]
 
 <sup>1</sup> Das Sicherheits- und Sozialdepartement initiiert, unterstützt und koordiniert Massnahmen und Projekte zur Gesundheitsförderung und Prävention (Art. 65 ff. dieses Gesetzes).
 
@@ -160,51 +145,7 @@ beschliesst:
 
 <sup>1</sup> Das Volkswirtschaftsdepartement sorgt mittels Richtlinien für einen einheitlichen Vollzug des Nichtraucherschutzes (Art. 67 dieses Gesetzes).
 
-###### Art. 12 f. Spitalrat
-
-<sup>1</sup> Der aus fünf bis sieben Mitgliedern bestehende Spitalrat ist das oberste Organ des Kantonsspitals. Ihm obliegt insbesondere:
-
-- a. die Aufsicht über die Geschäftsführung des Kantonsspitals;
-- b. das Festlegen der strategischen Ausrichtung und des Leistungsangebots des Kantonsspitals im Rahmen des Leistungsauftrags;
-- c. die Genehmigung des Finanzplans (einschliesslich der Investitionsplanung für Spitalbauten und Betriebseinrichtungen über zehn Jahre), des Detailbudgets sowie die Antragstellung an den Regierungsrat in Bezug auf den jährlichen leistungsbezogenen Kredit, die Jahresrechnung und den Rechenschaftsbericht;
-- d. die Beschlussfassung über die Verwendung spitaleigener Fonds, sofern die Reglemente nicht andere Organe dafür vorsehen, und die Verwendung von Zuwendungen;
-- e. die Antragstellung über Um- und Neubauvorhaben bei Spitalliegenschaften sowie, im Einvernehmen mit dem Regierungsrat, Entscheide über Um- und Neubauvorhaben bei Spitalliegenschaften mit Gesamtkosten von bis zu einer Million Franken, welche das Kantonsspital im Rahmen seiner verfügbaren Mittel selber finanziert;
-- f. die Festlegung des Stellenplans im Rahmen des Detailbudgets;
-- g. die Anstellung des Spitaldirektors bzw. der Spitaldirektorin sowie der Chefärzte und Chefärztinnen;
-- h. die Bezeichnung des Vizepräsidenten bzw. der Vizepräsidentin und des Sekretärs bzw. der Sekretärin des Spitalrats des Kantonsspitals;
-- i. die Festlegung der generellen Anstellungsbedingungen;
-- k. der Abschluss der Leistungsvereinbarung mit dem Kanton;
-- l. die Festlegung und Veröffentlichung der Taxen des Kantonsspitals sowie der Abschluss von Verträgen mit Sozial- und Privatversicherern;
-- m. der Erlass und die Veröffentlichung eines Organisations- und Geschäftsreglements, welches insbesondere auch die Aufgaben und die Zusammensetzung der Spitalleitung als beratendes Organ der Spitaldirektion regelt;
-- n. der Abschluss von Zusammenarbeitsverträgen mit anderen Spitälern und öffentlichen oder privaten Institutionen und Organisationen sowie weiteren Personen;
-- o. die Festlegung der Grundsätze des Rechnungswesens;
-- p. die Antragstellung zur Wahl der Revisionsstelle des Kantonsspitals.
-
-<sup>2</sup> In den Spitalrat können auch Mitglieder gewählt werden, welche die Stimmrechtsvoraussetzung nicht erfüllen.
-
-###### Art. 13 g. Spitaldirektion
-
-<sup>1</sup> Die Spitaldirektion ist das operative Führungsorgan und ist insbesondere verantwortlich für:
-
-- a. das Finanz- und Rechnungswesen nach anerkannten betriebswirtschaftlichen Grundsätzen;
-- b. den Einkauf;
-- c. das Personalwesen;
-- d. die Versicherungen;
-- e. die wirtschaftlichen und technischen Versorgungs- und Dienstbetriebe;
-- f. den Unterhalt der Gebäude und Einrichtungen;
-- g. die Vorbereitung der Sitzungen und den Vollzug der Beschlüsse des Spitalrats.
-
-<sup>2</sup> Sie bereitet die Geschäfte zuhanden des Spitalrats vor.
-
-<sup>3</sup> Der Direktor oder die Direktorin des Kantonsspitals vertritt dieses nach aussen.
-
-###### Art. 14 h. Revisionsstelle des Kantonsspitals
-
-<sup>1</sup> Die Revisionsstelle muss sinngemäss die Anforderungen an die Befähigung nach Art. 727a ff. des Schweizerischen Obligationenrechts[^14] erfüllen. Sie prüft jährlich die Rechnung nach den gesetzlichen Vorschriften und den anerkannten schweizerischen Revisionsgrundsätzen.
-
-<sup>2</sup> Sie erstattet dem Spitalrat Bericht und Antrag zuhanden des Regierungsrats.
-
-<sup>3</sup> Die internen und externen Berichte der Revisionsstelle sind der Finanzkontrolle zuzustellen.
+###### Art. 12–14 \* …
 
 ###### Art. 15 i. Kantonsarzt bzw. Kantonsärztin
 
@@ -283,53 +224,17 @@ beschliesst:
 
 ###### Art. 22 Grundversorgung
 
-<sup>1</sup> Zur Erbringung von stationären und ambulanten Spitalleistungen, insbesondere der Grundversorgung, wird in Sarnen ein Kantonsspital mit mindestens folgenden Abteilungen geführt: Innere Medizin, Chirurgie, Gynäkologie/Geburtshilfe und Anästhesie. Das Kantonsspital arbeitet zur Standortsicherung eng mit anderen Spitälern, öffentlichen oder privaten Institutionen und Organisationen sowie mit weiteren Personen zusammen.
+<sup>1</sup> Der Kanton gewährleistet den Betrieb eines Spitals mit Standort in Sarnen (Kantonsspital). Für dieses gelten die besonderen gesetzlichen Bestimmungen. \*
 
 <sup>2</sup> Der Kanton stellt eine psychiatrische Grundversorgung sicher. Das entsprechende Angebot kann als Abteilung des Kantonsspitals geführt oder durch eine Vereinbarung gemäss Art. 5 Abs. 3 dieses Gesetzes mit öffentlichen oder privaten Institutionen und Organisationen sowie anderen Personen sichergestellt werden.
 
-###### Art. 23 Rechtsform und Aufgabenerfüllung
-
-<sup>1</sup> Das Kantonsspital ist eine öffentlich-rechtliche Anstalt ohne eigene Rechtspersönlichkeit.
-
-<sup>2</sup> Es wird nach den Grundsätzen der neuen Verwaltungsführung (New Public Management) geführt.
-
-<sup>3</sup> Der Regierungsrat erlässt Vorschriften über die Führung des Kantonsspitals als Regiebetrieb nach den Grundsätzen der neuen Verwaltungsführung.
-
-###### Art. 24 Unternehmerische Tätigkeit
-
-<sup>1</sup> Das Kantonsspital ist in seiner unternehmerischen Tätigkeit frei, sofern dies mit den Aufgaben und dem Leistungsauftrag nach diesem Gesetz vereinbar ist.
-
-<sup>2</sup> Es kann:
-
-- a. seine Dienstleistungen öffentlichen oder privaten Institutionen und Organisationen sowie weiteren Personen anbieten;
-- b. mit öffentlichen oder privaten Institutionen und Organisationen sowie weiteren Personen zusammenarbeiten;
-- c. sich mit öffentlichen oder privaten Institutionen und Organisationen sowie weiteren Personen zu Organisationseinheiten zusammenschliessen und gemeinsame Dienstleistungsbetriebe führen.
-
-<sup>3</sup> Weitergehende Kooperationen und Allianzen oder die Führung von Betriebszweigen des Kantonsspitals durch öffentliche oder private Institutionen und Organisationen sowie weitere Personen bedürfen der Genehmigung durch den Regierungsrat.
-
-<sup>4</sup> Gewinne sind vom Kantonsspital, vorbehältlich der zuerst vorzunehmenden Abtragung von allfälligen Defiziten aus den Vorjahren, primär für strategierelevante Projekte einzusetzen, sofern dafür ein Bedarf ausgewiesen ist.
-
-###### Art. 25 Dienstverhältnis
-
-<sup>1</sup> Das Dienstverhältnis mit dem Spitaldirektor bzw. der Spitaldirektorin sowie den Chefärzten und Chefärztinnen wird im Rahmen der gesetzlichen Vorschriften durch einen öffentlich-rechtlichen Vertrag begründet. Von den allgemeinen Vorschriften über den Staatsdienst kann abgewichen werden, wenn es die besonderen Verhältnisse des Spitalbetriebs erfordern.
-
-<sup>2</sup> Das übrige Personal wird mit einem zivilrechtlichen Arbeitsvertrag angestellt. Soweit die generellen Anstellungsbedingungen des Spitals oder die Normalarbeitsverträge keine abweichende Regelung enthalten, gelten die Bestimmungen des Schweizerischen Obligationenrechts[^15].
-
-###### Art. 26 Rechtsverhältnis und Haftung
-
-<sup>1</sup> Das Rechtsverhältnis zwischen dem Kantonsspital und den Patienten und Patientinnen richtet sich nach dem öffentlichen Recht.
-
-<sup>2</sup> Für Verbindlichkeiten sowie Dritten zugefügten Schaden haftet der Kanton gemäss Haftungsgesetz[^16].
-
-###### Art. 27 Ergänzende Vorschriften
-
-<sup>1</sup> Der Spitalrat legt die näheren Vorschriften über die Organisation und den Betrieb des Kantonsspitals in einem Organisations- und Geschäftsreglement fest.
+###### Art. 23–27 \* …
 
 ## 3.2. Pflege- und Betagtenheime
 
 ###### Art. 28 Pflegeleistungen
 
-<sup>1</sup> Den Einwohnergemeinden obliegt die Restfinanzierung gemäss Art. 25a Abs. 5 des Bundesgesetzes über die Krankenversicherung[^17] für die Krankenpflege in den auf den kantonalen Pflegeheimlisten aufgeführten Pflegeheimen und für Aufenthalte im Akutspital bei fehlender Akutspitalbedürftigkeit. \*
+<sup>1</sup> Den Einwohnergemeinden obliegt die Restfinanzierung gemäss Art. 25a Abs. 5 des Bundesgesetzes über die Krankenversicherung[^13] für die Krankenpflege in den auf den kantonalen Pflegeheimlisten aufgeführten Pflegeheimen und für Aufenthalte im Akutspital bei fehlender Akutspitalbedürftigkeit. \*
 
 <sup>2</sup> Die Einwohnergemeinden regeln die Grundsätze der Bestimmung des Restfinanzierungsbeitrags in einem Reglement. \*
 
@@ -339,7 +244,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton gewährt leistungsorientierte Beiträge an Organisationen der Hilfe und Pflege zu Hause, mit welchen die Einwohnergemeinden gemeinsam eine Leistungsvereinbarung abgeschlossen haben. Beiträge werden namentlich geleistet für:
 
-- a. die ambulante Grundversorgung gemäss Krankenpflege-Leistungsverordnung[^18];
+- a. die ambulante Grundversorgung gemäss Krankenpflege-Leistungsverordnung[^14];
 - b. die hauswirtschaftlichen Dienstleistungen.
 
 <sup>2</sup> Der Kanton gewährt der kantonalen Spitexträgerorganisation einen Pauschalbeitrag an die leistungsunabhängigen Grundleistungen.
@@ -350,7 +255,7 @@ beschliesst:
 
 ###### Art. 30 Beiträge der Einwohnergemeinden
 
-<sup>1</sup> Die Einwohnergemeinden übernehmen die Kosten der Krankenpflege und Hilfe zu Hause gemäss Art. 25a des Bundesgesetzes über die Krankenversicherung[^19].
+<sup>1</sup> Die Einwohnergemeinden übernehmen die Kosten der Krankenpflege und Hilfe zu Hause gemäss Art. 25a des Bundesgesetzes über die Krankenversicherung[^15].
 
 # 4. Berufe des Gesundheitswesens
 
@@ -360,11 +265,11 @@ beschliesst:
 
 <sup>1</sup> Eine Berufsausübungsbewilligung benötigt, wer in eigener fachlicher Verantwortung einen Beruf im Bereich des Gesundheitswesens ausübt, der: \*
 
-- a. unter das Bundesgesetz über die universitären Medizinalberufe[^20] fällt;
-- b. unter das Bundesgesetz über die Psychologieberufe[^21] fällt;
-- b1. \* unter das Bundesgesetz über die Gesundheitsberufe[^22] fällt;
+- a. unter das Bundesgesetz über die universitären Medizinalberufe[^16] fällt;
+- b. unter das Bundesgesetz über die Psychologieberufe[^17] fällt;
+- b1. \* unter das Bundesgesetz über die Gesundheitsberufe[^18] fällt;
 - c. in der Krankenversicherungsgesetzgebung zur Gruppe der Leistungserbringer zählt;
-- d. gestützt auf die Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen[^23] im Nationalen Register der nicht-universitären Gesundheitsberufe (NAREG) erwähnt ist oder
+- d. gestützt auf die Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen[^19] im Nationalen Register der nicht-universitären Gesundheitsberufe (NAREG) erwähnt ist oder
 - e. gemäss übergeordnetem Recht als bewilligungspflichtig bezeichnet wird oder in einem entsprechenden Register aufgeführt ist.
 
 <sup>2</sup> Der Regierungsrat regelt die Anforderungen an die Gesuchsunterlagen, die Tätigkeit, welche unter der fachlichen Verantwortung und direkten Aufsicht einer Fachperson mit der entsprechenden Bewilligung ausgeübt wird, die Stellvertretung und die erforderlichen Fachkenntnisse in Ausführungsbestimmungen. \*
@@ -373,7 +278,7 @@ beschliesst:
 
 ###### Art. 32 Ausnahmen von der Bewilligungspflicht
 
-<sup>1</sup> Personen, welche eine bewilligungspflichtige Tätigkeit im Bereich des Gesundheitswesens ausüben und über eine ausländische Berufsausübungsbewilligung oder eine Berufsausübungsbewilligung eines anderen Kantons verfügen, dürfen ihren Beruf gemäss den geltenden internationalen Abkommen und bundesrechtlichen Vorschriften während längstens 90 Arbeitstagen pro Kalenderjahr im Kanton Obwalden ausüben, ohne eine Berufsausübungsbewilligung einzuholen. Einschränkungen und Auflagen ihrer Bewilligung gelten auch für diese Tätigkeit. Diese Personen müssen sich vorgängig beim Sicherheits- und Sozialdepartement[^24] und bei mit der Behandlung oder Pflege von Tieren im Zusammenhang stehenden Tätigkeiten beim Kantonstierarzt bzw. bei der Kantonstierärztin melden. \*
+<sup>1</sup> Personen, welche eine bewilligungspflichtige Tätigkeit im Bereich des Gesundheitswesens ausüben und über eine ausländische Berufsausübungsbewilligung oder eine Berufsausübungsbewilligung eines anderen Kantons verfügen, dürfen ihren Beruf gemäss den geltenden internationalen Abkommen und bundesrechtlichen Vorschriften während längstens 90 Arbeitstagen pro Kalenderjahr im Kanton Obwalden ausüben, ohne eine Berufsausübungsbewilligung einzuholen. Einschränkungen und Auflagen ihrer Bewilligung gelten auch für diese Tätigkeit. Diese Personen müssen sich vorgängig beim Sicherheits- und Sozialdepartement[^20] und bei mit der Behandlung oder Pflege von Tieren im Zusammenhang stehenden Tätigkeiten beim Kantonstierarzt bzw. bei der Kantonstierärztin melden. \*
 
 <sup>1a</sup> Die Voraussetzungen für die Aufnahme der Tätigkeit werden in einem beschleunigten, kostenlosen Verfahren geprüft. Der betreffenden Person wird im Anschluss mitgeteilt, ob sie die Tätigkeit aufnehmen darf. \*
 
@@ -385,20 +290,20 @@ beschliesst:
 
 ###### Art. 33 Auskunfts- und Meldepflicht bei bewilligungsfreien Tätigkeiten
 
-<sup>1</sup> Tätigkeiten, die nicht unter die Bewilligungspflicht gemäss Art. 31 dieses Gesetzes fallen, unterstehen der Aufsicht des Sicherheits- und Sozialdepartements[^25] und bei mit der Behandlung oder Pflege von Tieren im Zusammenhang stehenden Tätigkeiten der Aufsicht des Kantonstierarztes bzw. der Kantonstierärztin, sofern sie: \*
+<sup>1</sup> Tätigkeiten, die nicht unter die Bewilligungspflicht gemäss Art. 31 dieses Gesetzes fallen, unterstehen der Aufsicht des Sicherheits- und Sozialdepartements[^21] und bei mit der Behandlung oder Pflege von Tieren im Zusammenhang stehenden Tätigkeiten der Aufsicht des Kantonstierarztes bzw. der Kantonstierärztin, sofern sie: \*
 
 - a. gewerbsmässig ausgeübt werden;
 - b. der Beseitigung von gesundheitlichen Störungen oder der Verbesserung des Gesundheitszustands von Menschen und Tieren dienen.
 
-<sup>2</sup> Personen, die eine bewilligungsfreie Tätigkeit gemäss Absatz 1 ausüben, sind gegenüber dem Sicherheits- und Sozialdepartement[^26] oder dem Kantonstierarzt bzw. der Kantonstierärztin auskunfts- und meldepflichtig. Der Regierungsrat regelt die weiteren Modalitäten der Auskunfts- und Meldepflicht bei bewilligungsfreien Tätigkeiten in Ausführungsbestimmungen. \*
+<sup>2</sup> Personen, die eine bewilligungsfreie Tätigkeit gemäss Absatz 1 ausüben, sind gegenüber dem Sicherheits- und Sozialdepartement[^22] oder dem Kantonstierarzt bzw. der Kantonstierärztin auskunfts- und meldepflichtig. Der Regierungsrat regelt die weiteren Modalitäten der Auskunfts- und Meldepflicht bei bewilligungsfreien Tätigkeiten in Ausführungsbestimmungen. \*
 
-<sup>3</sup> Entsteht im Bereich bewilligungsfreier Tätigkeiten eine Gesundheitsgefährdung, können das Sicherheits- und Sozialdepartement[^27] oder der Kantonstierarzt bzw. die Kantonstierärztin den Verursachenden verbieten, diese Tätigkeiten und Handlungen auszuüben oder weiterhin im Bereich des Gesundheitswesens tätig zu sein. Die betreffende Tätigkeit kann auch lediglich eingeschränkt oder an bestimmte Voraussetzungen geknüpft werden. \*
+<sup>3</sup> Entsteht im Bereich bewilligungsfreier Tätigkeiten eine Gesundheitsgefährdung, können das Sicherheits- und Sozialdepartement[^23] oder der Kantonstierarzt bzw. die Kantonstierärztin den Verursachenden verbieten, diese Tätigkeiten und Handlungen auszuüben oder weiterhin im Bereich des Gesundheitswesens tätig zu sein. Die betreffende Tätigkeit kann auch lediglich eingeschränkt oder an bestimmte Voraussetzungen geknüpft werden. \*
 
-<sup>4</sup> Die Verwaltungs- und Strafverfolgungsbehörden sowie die Gerichte teilen dem Sicherheits- und Sozialdepartement[^28] oder dem Kantonstierarzt bzw. der Kantonstierärztin Wahrnehmungen mit, die für ein Verbot erheblich sein können. \*
+<sup>4</sup> Die Verwaltungs- und Strafverfolgungsbehörden sowie die Gerichte teilen dem Sicherheits- und Sozialdepartement[^24] oder dem Kantonstierarzt bzw. der Kantonstierärztin Wahrnehmungen mit, die für ein Verbot erheblich sein können. \*
 
 ###### Art. 34 Bewilligungsvoraussetzungen
 
-<sup>1</sup> Die Bewilligungsvoraussetzungen für in eigener fachlicher Verantwortung tätige Personen, welche dem Bundesgesetz über die universitären Medizinalberufe[^29], dem Bundesgesetz über die Psychologieberufe[^30] oder dem Bundesgesetz über die Gesundheitsberufe[^31] unterstehen, richten sich nach Bundesrecht. \*
+<sup>1</sup> Die Bewilligungsvoraussetzungen für in eigener fachlicher Verantwortung tätige Personen, welche dem Bundesgesetz über die universitären Medizinalberufe[^25], dem Bundesgesetz über die Psychologieberufe[^26] oder dem Bundesgesetz über die Gesundheitsberufe[^27] unterstehen, richten sich nach Bundesrecht. \*
 
 <sup>2</sup> Die Bewilligung für die übrigen bewilligungspflichtigen Berufe im Gesundheitswesen wird, sofern das übergeordnete Recht keine abweichenden Vorschriften vorsieht, erteilt, wenn die gesuchstellende Person:
 
@@ -410,15 +315,15 @@ beschliesst:
 
 <sup>3</sup> Die Bewilligung kann mit Einschränkungen fachlicher und zeitlicher Art verknüpft sowie mit weiteren Auflagen und Bedingungen verbunden werden.
 
-<sup>4</sup> Der Bewilligungsinhaber bzw. die Bewilligungsinhaberin hat Tatsachen sowie Änderungen, die den Bewilligungsinhalt betreffen, namentlich die Verlegung, die Wiedereröffnung, die Schliessung der Praxis oder des Betriebs sowie den Wegfall von Räumlichkeiten für die Berufsausübung, unverzüglich dem Sicherheits- und Sozialdepartement[^32] und bei mit der Behandlung oder Pflege von Tieren im Zusammenhang stehenden Tätigkeiten dem Kantonstierarzt bzw. der Kantonstierärztin zu melden. \*
+<sup>4</sup> Der Bewilligungsinhaber bzw. die Bewilligungsinhaberin hat Tatsachen sowie Änderungen, die den Bewilligungsinhalt betreffen, namentlich die Verlegung, die Wiedereröffnung, die Schliessung der Praxis oder des Betriebs sowie den Wegfall von Räumlichkeiten für die Berufsausübung, unverzüglich dem Sicherheits- und Sozialdepartement[^28] und bei mit der Behandlung oder Pflege von Tieren im Zusammenhang stehenden Tätigkeiten dem Kantonstierarzt bzw. der Kantonstierärztin zu melden. \*
 
-<sup>4a</sup> Der Bewilligungsinhaber bzw. die Bewilligungsinhaberin ist verpflichtet, die Bewilligungsvoraussetzungen stets uneingeschränkt zu erfüllen. Das Sicherheits- und Sozialdepartement[^33] und der Kantonstierarzt bzw. die Kantonstierärztin können jederzeit einen entsprechenden Nachweis verlangen. \*
+<sup>4a</sup> Der Bewilligungsinhaber bzw. die Bewilligungsinhaberin ist verpflichtet, die Bewilligungsvoraussetzungen stets uneingeschränkt zu erfüllen. Das Sicherheits- und Sozialdepartement[^29] und der Kantonstierarzt bzw. die Kantonstierärztin können jederzeit einen entsprechenden Nachweis verlangen. \*
 
-<sup>5</sup> Zur Abklärung der Voraussetzungen kann das Sicherheits- und Sozialdepartement[^34] und der Kantonstierarzt bzw. die Kantonstierärztin auch Auskünfte von anderen Bewilligungsbehörden und weiteren Stellen einholen und auf Kosten der gesuchstellenden Person Begutachtungen anordnen. \*
+<sup>5</sup> Zur Abklärung der Voraussetzungen kann das Sicherheits- und Sozialdepartement[^30] und der Kantonstierarzt bzw. die Kantonstierärztin auch Auskünfte von anderen Bewilligungsbehörden und weiteren Stellen einholen und auf Kosten der gesuchstellenden Person Begutachtungen anordnen. \*
 
 ###### Art. 35 Entzug der Bewilligung
 
-<sup>1</sup> Für durch das Bundesgesetz über die universitären Medizinalberufe[^35], das Bundesgesetz über die Psychologieberufe[^36] und durch das Bundesgesetz über die Gesundheitsberufe[^37] geregelte, in eigener fachlicher Verantwortung ausgeübte Tätigkeiten, richtet sich der Entzug der Bewilligung zur Berufsausübung abschliessend nach diesen Erlassen. Die Bewilligung zur Berufsausübung wird bei den übrigen Tätigkeiten im Bereich des Gesundheitswesens entzogen: \*
+<sup>1</sup> Für durch das Bundesgesetz über die universitären Medizinalberufe[^31], das Bundesgesetz über die Psychologieberufe[^32] und durch das Bundesgesetz über die Gesundheitsberufe[^33] geregelte, in eigener fachlicher Verantwortung ausgeübte Tätigkeiten, richtet sich der Entzug der Bewilligung zur Berufsausübung abschliessend nach diesen Erlassen. Die Bewilligung zur Berufsausübung wird bei den übrigen Tätigkeiten im Bereich des Gesundheitswesens entzogen: \*
 
 - a. wenn die Voraussetzungen für deren Erteilung weggefallen sind;
 - b. falls nachträglich Tatsachen bekannt werden, aufgrund deren die Bewilligung hätte verweigert werden müssen;
@@ -430,7 +335,7 @@ beschliesst:
 
 <sup>3</sup> Die Kosten von Abklärungen und Expertisen in einem Verfahren gemäss dieser Bestimmung können der betroffenen Person auferlegt werden, sofern sich ergibt, dass ein Entzugsgrund gemäss Absatz 1 vorliegt. Erfolgte die Einleitung des Verfahrens aufgrund einer Anzeige von Drittpersonen oder Organisationen, so können diese zur Bezahlung eines angemessenen Teils der entsprechenden Kosten verhalten werden, sofern die Anzeige offensichtlich unbegründet war.
 
-<sup>4</sup> Die Verwaltungs- und Strafverfolgungsbehörden sowie die Gerichte teilen dem Sicherheits- und Sozialdepartement[^38] ihre Wahrnehmungen mit, die für einen Bewilligungsentzug erheblich sein können.
+<sup>4</sup> Die Verwaltungs- und Strafverfolgungsbehörden sowie die Gerichte teilen dem Sicherheits- und Sozialdepartement[^34] ihre Wahrnehmungen mit, die für einen Bewilligungsentzug erheblich sein können.
 
 <sup>5</sup> Sofern die Person mit einer Tätigkeit im Bereich des Gesundheitswesens, welcher die Bewilligung entzogen wird, auch eine Bewilligung eines anderen Kantons besitzt, ist die Aufsichtsbehörde des betreffenden Kantons zu informieren. \*
 
@@ -441,7 +346,7 @@ beschliesst:
 - a. mit dem Tod;
 - a1. \* aufgrund der Nichtaufnahme der Berufstätigkeit innert zwölf Monaten seit der Bewilligungserteilung;
 - b. mit dem dauerhaften und vollständigen Entzug;
-- c. mit der schriftlichen Verzichtserklärung gegenüber dem Sicherheits- und Sozialdepartement[^39];
+- c. mit der schriftlichen Verzichtserklärung gegenüber dem Sicherheits- und Sozialdepartement[^35];
 - d. \* mit dem Erreichen der Altersgrenze von 70 Jahren. In diesem Fall kann die Bewilligung auf Gesuch hin und unter Vorlage eines Arztzeugnisses jeweils um zwei Jahre verlängert werden, wenn die Voraussetzungen erfüllt sind;
 - d1. \* mit dem Ablauf einer Befristung;
 - e. wenn in einem durchgeführten Strafverfahren ein Berufsverbot ausgesprochen wird;
@@ -449,7 +354,7 @@ beschliesst:
 
 ###### Art. 37 Tarife
 
-<sup>1</sup> Zur Wahrung öffentlicher Interessen kann der Regierungsrat Höchsttarife für Leistungen im Bereich des Gesundheitswesens erlassen. Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über die Krankenversicherung[^40], des Bundesgesetzes über die Unfallversicherung[^41], des Bundesgesetzes über die Invalidenversicherung[^42] und des Bundesgesetzes über die Militärversicherung[^43].
+<sup>1</sup> Zur Wahrung öffentlicher Interessen kann der Regierungsrat Höchsttarife für Leistungen im Bereich des Gesundheitswesens erlassen. Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über die Krankenversicherung[^36], des Bundesgesetzes über die Unfallversicherung[^37], des Bundesgesetzes über die Invalidenversicherung[^38] und des Bundesgesetzes über die Militärversicherung[^39].
 
 ## 4.2. Rechte und Pflichten bei der Berufsausübung
 
@@ -461,7 +366,7 @@ beschliesst:
 
 ###### Art. 39 Einzelne Berufspflichten
 
-<sup>1</sup> Die Berufspflichten der in eigener fachlicher Verantwortung tätigen universitären Medizinalpersonen richten sich nach dem Bundesgesetz über die universitären Medizinalberufe[^44], jene der in einem Psychologieberuf in eigener fachlicher Verantwortung tätigen Personen richten sich nach dem Bundesgesetz über die Psychologieberufe[^45] und jene der in einem Gesundheitsberuf in eigener fachlicher Verantwortung tätigen Personen nach dem Bundesgesetz über die Gesundheitsberufe[^46]. \*
+<sup>1</sup> Die Berufspflichten der in eigener fachlicher Verantwortung tätigen universitären Medizinalpersonen richten sich nach dem Bundesgesetz über die universitären Medizinalberufe[^40], jene der in einem Psychologieberuf in eigener fachlicher Verantwortung tätigen Personen richten sich nach dem Bundesgesetz über die Psychologieberufe[^41] und jene der in einem Gesundheitsberuf in eigener fachlicher Verantwortung tätigen Personen nach dem Bundesgesetz über die Gesundheitsberufe[^42]. \*
 
 <sup>2</sup> Die Berufspflichten der übrigen Personen, welche eine Tätigkeit im Bereich des Gesundheitswesens ausüben, sind, unter Vorbehalt des übergeordneten Rechts, die Folgenden:
 
@@ -469,7 +374,7 @@ beschliesst:
 - b. Für die betreffende Tätigkeit müssen die geeigneten Räumlichkeiten, Einrichtungen und Arbeitsinstrumente vorhanden sein;
 - c. Bei der Berufsausübung sind die Rechte der Patienten und Patientinnen zu wahren;
 - d. In Notfällen ist im Rahmen der vorhandenen Fähigkeiten und Kenntnisse Beistand zu leisten. Darüber hinaus besteht keine Verpflichtung zur Annahme von Patienten und Patientinnen;
-- e. Sämtliche Personen, welche im Gesundheitswesen tätig sind, haben sich entsprechend den Anforderungen ihrer Tätigkeit fortzubilden. Soweit nötig, kann das Sicherheits- und Sozialdepartement[^47] einen entsprechenden Nachweis verlangen;
+- e. Sämtliche Personen, welche im Gesundheitswesen tätig sind, haben sich entsprechend den Anforderungen ihrer Tätigkeit fortzubilden. Soweit nötig, kann das Sicherheits- und Sozialdepartement[^43] einen entsprechenden Nachweis verlangen;
 - f. \* Sämtliche Personen welche im Gesundheitswesen tätig sind, halten sich bei der Bekanntmachung der Berufstätigkeit, einschliesslich Werbung, an die Grundsätze der Objektivität. Sie muss dem öffentlichen Bedürfnis entsprechen und darf weder aufdringlich noch irreführend sein;
 - g. \* Sämtliche Personen, welche im Gesundheitswesen tätig sind, haben eine Berufshaftpflichtversicherung nach Massgabe der Art und des Umfanges der Risiken, die mit ihrer Tätigkeit verbunden sind, abzuschliessen; ausgenommen sind dem Staatshaftungsrecht unterliegende Tätigkeiten.
 
@@ -480,7 +385,7 @@ beschliesst:
 <sup>2</sup> Personen gemäss Absatz 1 sind von Gesetzes wegen vom Berufsgeheimnis befreit:
 
 - a. sofern eine Einwilligung des Patienten bzw. der Patientin vorliegt;
-- b. bei schriftlicher Entbindung vom Berufsgeheimnis durch das Sicherheits- und Sozialdepartement[^48];
+- b. bei schriftlicher Entbindung vom Berufsgeheimnis durch das Sicherheits- und Sozialdepartement[^44];
 - c. sofern eine gesetzliche Meldepflicht oder ein gesetzliches Melderecht gemäss Art. 40 dieses Gesetzes besteht;
 - d. zur Durchsetzung von Honorarforderungen aus dem Behandlungsverhältnis gegenüber einer zur Eintreibung der Forderungen beauftragten Stelle und gegenüber den gesetzlich vorgesehenen Instanzen;
 - e. zur Verteidigung in zivil- und strafrechtlichen Verfahren sowie in medizinischen Staatshaftungsverfahren;
@@ -493,7 +398,7 @@ beschliesst:
 
 <sup>1</sup> Sämtliche Personen, welche eine Tätigkeit im Bereich des Gesundheitswesens ausüben, sind verpflichtet, aussergewöhnliche Todesfälle sowie Wahrnehmungen und Angaben, die auf eine erhebliche Gefährdung der Bevölkerung, insbesondere auf Verbrechen oder Vergehen gegen die öffentliche Gesundheit hinweisen, unverzüglich der Staatsanwaltschaft oder der Polizei sowie dem Kantonsarzt bzw. der Kantonsärztin, dem Kantonstierarzt bzw. der Kantonstierärztin oder dem Kantonsapotheker bzw. der Kantonsapothekerin zu melden. \*
 
-<sup>2</sup> Die Pflicht bzw. die Berechtigung der auf dem Gebiet des Gesundheitswesens tätigen Personen, der Kindes- und Erwachsenenschutzbehörde über Gefährdungen des Kindeswohls, strafbare Handlungen gegenüber Minderjährigen sowie über die Hilflosigkeit von Erwachsenen Meldung zu erstatten, richtet sich nach den Vorschriften des Zivilgesetzbuches[^49], des Schweizerischen Strafgesetzbuches[^50] sowie nach den weiteren einschlägigen Vorschriften des eidgenössischen und des kantonalen Rechts.
+<sup>2</sup> Die Pflicht bzw. die Berechtigung der auf dem Gebiet des Gesundheitswesens tätigen Personen, der Kindes- und Erwachsenenschutzbehörde über Gefährdungen des Kindeswohls, strafbare Handlungen gegenüber Minderjährigen sowie über die Hilflosigkeit von Erwachsenen Meldung zu erstatten, richtet sich nach den Vorschriften des Zivilgesetzbuches[^45], des Schweizerischen Strafgesetzbuches[^46] sowie nach den weiteren einschlägigen Vorschriften des eidgenössischen und des kantonalen Rechts.
 
 <sup>3</sup> Sämtliche Personen, welche eine Tätigkeit im Bereich des Gesundheitswesens ausüben, sind überdies berechtigt, die folgenden Wahrnehmungen und personenbezogenen Angaben zur Erreichung der folgenden Zwecke der Staatsanwaltschaft, der Polizei sowie dem Kantonsarzt bzw. der Kantonsärztin, dem Kantonstierarzt bzw. der Kantonstierärztin oder dem Kantonsapotheker bzw. der Kantonsapothekerin zu melden: \*
 
@@ -532,13 +437,13 @@ beschliesst:
 
 <sup>5</sup> Die Höhe der Ersatzabgabe beträgt bis zu Fr. 6 000.– pro Jahr und hat sich an der Anzahl nicht geleisteter Dienste zu orientieren. Bei Personen, welche aus triftigen Gründen vom ambulanten Notfalldienst befreit worden sind oder deren Beteiligungspflicht am ambulanten Notfalldienst reduziert wurde, kann die Höhe der Ersatzabgabe angemessen herabgesetzt werden.
 
-<sup>6</sup> Bei Streitigkeiten zwischen den Berufsverbänden und notfalldienstpflichtigen Personen entscheidet das Sicherheits- und Sozialdepartement[^51].
+<sup>6</sup> Bei Streitigkeiten zwischen den Berufsverbänden und notfalldienstpflichtigen Personen entscheidet das Sicherheits- und Sozialdepartement[^47].
 
 <sup>7</sup> Der Regierungsrat kann Ausführungsbestimmungen erlassen. Er kann zudem die betreffenden Berufsorganisationen mittels Beiträgen finanziell unterstützen.
 
 ###### Art. 43 Sicherstellung und Koordination des ambulanten Notfalldiensts
 
-<sup>1</sup> Das Sicherheits- und Sozialdepartement[^52] kann verbindliche Weisungen erlassen und trifft, soweit erforderlich, die zur Sicherstellung eines zweckmässigen ambulanten Notfalldiensts und zur Koordination zwischen ambulanter und stationärer Notfallversorgung erforderlichen Massnahmen.
+<sup>1</sup> Das Sicherheits- und Sozialdepartement[^48] kann verbindliche Weisungen erlassen und trifft, soweit erforderlich, die zur Sicherstellung eines zweckmässigen ambulanten Notfalldiensts und zur Koordination zwischen ambulanter und stationärer Notfallversorgung erforderlichen Massnahmen.
 
 <sup>2</sup> Es kann Projekte fördern und unterstützen, die der Sicherstellung des Notfalldiensts oder der Koordination zwischen dem ambulanten Notfalldienst und jenem des Spitals dienen.
 
@@ -555,8 +460,8 @@ beschliesst:
 - c. Einrichtungen der spitalexternen Gesundheits- und Krankenpflege (Spitex);
 - d. \* Einrichtungen, die der ambulanten Krankenpflege durch Ärzte bzw. Ärztinnen, Zahnärzte bzw. -ärztinnen und Tierärzte bzw. -ärztinnen dienen;
 - e. Krankentransport- und Rettungsunternehmen;
-- f. \* weitere Einrichtungen, die nach der Krankenversicherungsgesetzgebung, dem Bundesgesetz über die medizinisch unterstützte Fortpflanzung[^53] oder nach anderen bundesrechtlichen Vorschriften zur Gruppe der Leistungserbringer zählen oder eine kantonale Zulassung benötigen;
-- g. Einrichtungen, die nach dem Bundesgesetz über Arzneimittel und Medizinprodukte[^54] eine kantonale Bewilligung benötigen; die Bewilligung von Privat- und Spitalapotheken richtet sich nach Art. 72 dieses Gesetzes.
+- f. \* weitere Einrichtungen, die nach der Krankenversicherungsgesetzgebung, dem Bundesgesetz über die medizinisch unterstützte Fortpflanzung[^49] oder nach anderen bundesrechtlichen Vorschriften zur Gruppe der Leistungserbringer zählen oder eine kantonale Zulassung benötigen;
+- g. Einrichtungen, die nach dem Bundesgesetz über Arzneimittel und Medizinprodukte[^50] eine kantonale Bewilligung benötigen; die Bewilligung von Privat- und Spitalapotheken richtet sich nach Art. 72 dieses Gesetzes.
 
 <sup>3</sup> Der Regierungsrat kann in Ausführungsbestimmungen weitere Einrichtungen der Betriebsbewilligungspflicht unterstellen oder für diese spezielle Voraussetzungen zum Betrieb erlassen, sofern dies erforderlich und zweckmässig erscheint.
 
@@ -575,7 +480,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat bezeichnet die zuständigen Bewilligungsinstanzen, die Anforderungen an die Gesuchsunterlagen sowie die weiteren Pflichten in Ausführungsbestimmungen.
 
-<sup>2</sup> Soweit erforderlich erlässt das Sicherheits- und Sozialdepartement[^55] und bei mit der Behandlung oder Pflege von Tieren im Zusammenhang stehenden Tätigkeiten der Kantonstierarzt bzw. die Kantonstierärztin für einzelne Betriebsformen Richtlinien. \*
+<sup>2</sup> Soweit erforderlich erlässt das Sicherheits- und Sozialdepartement[^51] und bei mit der Behandlung oder Pflege von Tieren im Zusammenhang stehenden Tätigkeiten der Kantonstierarzt bzw. die Kantonstierärztin für einzelne Betriebsformen Richtlinien. \*
 
 <sup>3</sup> Für die Beschäftigung von fachlich ausgebildeten Personen im Angestelltenverhältnis unter der fachlichen Verantwortung und direkten Aufsicht einer Fachperson mit einer Berufsausübungsbewilligung der gleichen Berufsgattung sowie für die Stellvertretung gelten die Vorschriften für die bewilligungspflichtigen Berufe im Bereich des Gesundheitswesens sinngemäss. Spitäler und Kliniken benötigen diesbezüglich keine Bewilligung. \*
 
@@ -683,7 +588,7 @@ beschliesst:
 
 ###### Art. 55 Patientenverfügung
 
-<sup>1</sup> Eine urteilsfähige Person kann, für den Fall, dass sie urteilsunfähig wird, im Voraus ihren Willen in einer schriftlichen Patientenverfügung gemäss Art. 370 ff. des Schweizerischen Zivilgesetzbuchs[^56] erklären. Bei Zweifeln über die Gültigkeit der Patientenverfügung ist die Kindes- und Erwachsenenschutzbehörde zu konsultieren.
+<sup>1</sup> Eine urteilsfähige Person kann, für den Fall, dass sie urteilsunfähig wird, im Voraus ihren Willen in einer schriftlichen Patientenverfügung gemäss Art. 370 ff. des Schweizerischen Zivilgesetzbuchs[^52] erklären. Bei Zweifeln über die Gültigkeit der Patientenverfügung ist die Kindes- und Erwachsenenschutzbehörde zu konsultieren.
 
 ###### Art. 56 Durchführung von medizinischen oder pflegerischen Massnahmen
 
@@ -711,7 +616,7 @@ beschliesst:
 
 <sup>1</sup> In Spitälern, Psychiatrien und in Alters- und Pflegeeinrichtungen sind die zwangsweise Behandlung und Einschränkungen der Freiheit gegen den erklärten Willen des urteilsfähigen Patienten bzw. der urteilsfähigen Patientin oder der gesetzlichen Vertretung einer urteilsunfähigen Person nur zulässig, wenn eine unmittelbare Lebensgefahr nicht anders abgewendet werden kann.
 
-<sup>2</sup> Vorbehalten bleiben die Bestimmungen für fürsorgerisch untergebrachte Personen und für urteilsunfähige Personen, welche sich in Pflegeeinrichtungen befinden.[^57]
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen für fürsorgerisch untergebrachte Personen und für urteilsunfähige Personen, welche sich in Pflegeeinrichtungen befinden.[^53]
 
 <sup>3</sup> Nur Ärzte bzw. Ärztinnen dürfen Zwangsmassnahmen anordnen. Ausnahmsweise dürfen qualifizierte Personen im Pflegedienst eine Fixation oder eine Isolation anordnen. In diesem Fall haben sie den zuständigen Arzt bzw. die zuständige Ärztin unverzüglich zu informieren.
 
@@ -731,17 +636,17 @@ beschliesst:
 
 ###### Art. 60 Forschung und Fortpflanzungsmedizin
 
-<sup>1</sup> Forschungsuntersuchungen am Menschen richten sich nach dem Bundesgesetz über die Forschung am Menschen[^58].
+<sup>1</sup> Forschungsuntersuchungen am Menschen richten sich nach dem Bundesgesetz über die Forschung am Menschen[^54].
 
-<sup>2</sup> Forschungsuntersuchungen an Embryonen richten sich nach dem Bundesgesetz über die Forschung an embryonalen Stammzellen[^59].
+<sup>2</sup> Forschungsuntersuchungen an Embryonen richten sich nach dem Bundesgesetz über die Forschung an embryonalen Stammzellen[^55].
 
-<sup>3</sup> Die Zulässigkeit und das Verfahren der medizinisch unterstützten Fortpflanzung (Fortpflanzungsverfahren), wie namentlich die In-vitro-Fertilisation und der Embryotransfer, richten sich nach dem Bundesgesetz über die medizinisch unterstützte Fortpflanzung[^60].
+<sup>3</sup> Die Zulässigkeit und das Verfahren der medizinisch unterstützten Fortpflanzung (Fortpflanzungsverfahren), wie namentlich die In-vitro-Fertilisation und der Embryotransfer, richten sich nach dem Bundesgesetz über die medizinisch unterstützte Fortpflanzung[^56].
 
 ###### Art. 61 Transplantation
 
-<sup>1</sup> Die Zulässigkeit und das Verfahren von Transplantationen von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie daraus hergestellten Produkten (Transplantationsprodukte), die zur Transplantation auf den Menschen bestimmt sind, richten sich nach dem Bundesgesetz über die Transplantation von Organen, Geweben und Zellen[^61].
+<sup>1</sup> Die Zulässigkeit und das Verfahren von Transplantationen von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie daraus hergestellten Produkten (Transplantationsprodukte), die zur Transplantation auf den Menschen bestimmt sind, richten sich nach dem Bundesgesetz über die Transplantation von Organen, Geweben und Zellen[^57].
 
-<sup>2</sup> Die unabhängige Instanz nach Art. 13 Abs. 2 Bst. i des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen[^62] ist die Ethikkommission gemäss Art. 73 dieses Gesetzes. Entsprechende Gesuche sind mitsamt dem Nachweis der Ausnahmevoraussetzungen an die Ethikkommission zu richten. \*
+<sup>2</sup> Die unabhängige Instanz nach Art. 13 Abs. 2 Bst. i des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen[^58] ist die Ethikkommission gemäss Art. 73 dieses Gesetzes. Entsprechende Gesuche sind mitsamt dem Nachweis der Ausnahmevoraussetzungen an die Ethikkommission zu richten. \*
 
 <sup>3</sup> Dem Kantonsspital obliegen die Aufgaben der kantonalen Koordinationsstelle im Zusammenhang mit Transplantationen. Die fachlich verantwortliche Leitungsperson des Kantonsspitals legt die erforderlichen Fort- und Weiterbildungsprogramme fest. \*
 
@@ -788,7 +693,7 @@ beschliesst:
 
 <sup>2</sup> Sie betreiben zudem eine angemessene Prävention, um die Gesundheitsgefährdung frühzeitig zu erkennen, das Eintreten von Krankheiten und Unfällen möglichst zu vermeiden und die Auswirkungen von deren Folgen zu verringern.
 
-<sup>3</sup> Das Finanzdepartement[^63] und das Sicherheits- und Sozialdepartement initiieren, unterstützen und koordinieren Massnahmen und Projekte zur Gesundheitsförderung und Prävention, wobei sie sich jeweils an den nationalen Zielen des Bundes orientieren und den Bedürfnissen des Kantons, der Einwohnergemeinden sowie den involvierten Partnern Rechnung tragen. Sie können eigene Massnahmen treffen oder Beiträge an die Kosten der Massnahmen Dritter leisten.
+<sup>3</sup> Das Sicherheits- und Sozialdepartement initiiert, unterstützt und koordiniert Massnahmen und Projekte zur Gesundheitsförderung und Prävention, wobei es sich jeweils an den nationalen Zielen des Bundes orientiert und den Bedürfnissen des Kantons, der Einwohnergemeinden sowie den involvierten Partnern Rechnung trägt. Es kann eigene Massnahmen treffen oder Beiträge an die Kosten der Massnahmen Dritter leisten. \*
 
 ###### Art. 66 Informations- und Beratungsangebote
 
@@ -802,9 +707,9 @@ beschliesst:
 
 ###### Art. 67 Nichtraucherschutz
 
-<sup>1</sup> Die Einwohnergemeinden vollziehen die Aufgaben im Zusammenhang mit dem Bundesgesetz zum Schutz vor Passivrauchen[^64] gemäss den kantonalen Richtlinien.
+<sup>1</sup> Die Einwohnergemeinden vollziehen die Aufgaben im Zusammenhang mit dem Bundesgesetz zum Schutz vor Passivrauchen[^59] gemäss den kantonalen Richtlinien.
 
-<sup>2</sup> Der Einwohnergemeinderat bewilligt auf Gesuch hin Restaurationsbetriebe als Raucherlokale, wenn der Betrieb die Voraussetzungen gemäss Art. 3 des Bundesgesetzes zum Schutz vor Passivrauchen[^65] erfüllt. Er entzieht die Bewilligung, wenn die Voraussetzungen nicht mehr erfüllt sind.
+<sup>2</sup> Der Einwohnergemeinderat bewilligt auf Gesuch hin Restaurationsbetriebe als Raucherlokale, wenn der Betrieb die Voraussetzungen gemäss Art. 3 des Bundesgesetzes zum Schutz vor Passivrauchen[^60] erfüllt. Er entzieht die Bewilligung, wenn die Voraussetzungen nicht mehr erfüllt sind.
 
 <sup>3</sup> Die Technischen Inspektorate beraten die Einwohnergemeinden in Bezug auf die technischen Anforderungen an Raucherlokale und Raucherräume.
 
@@ -847,7 +752,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat bestimmt den Betreiber bzw. die Betreiberin des Krebsregisters. Er kann die Registerführung einer innerkantonalen öffentlich-rechtlichen oder privaten Institution, Organisation oder Einrichtung übertragen oder den Anschluss an ein ausserkantonales Krebsregister anordnen.
 
-<sup>3</sup> Führung, Finanzierung und Kontrolle des Krebsregisters werden in einer Vereinbarung zwischen dem Sicherheits- und Sozialdepartement[^66] und dem Betreiber bzw. der Betreiberin des Krebsregisters geregelt.
+<sup>3</sup> Führung, Finanzierung und Kontrolle des Krebsregisters werden in einer Vereinbarung zwischen dem Sicherheits- und Sozialdepartement[^61] und dem Betreiber bzw. der Betreiberin des Krebsregisters geregelt.
 
 <sup>4</sup> Der Betreiber bzw. die Betreiberin des Krebsregisters ist berechtigt, im Einzelfall oder im Rahmen eines Abrufverfahrens eine Abgleichung der Daten mit dem Einwohnerregister vorzunehmen. Der Regierungsrat kann Vorschriften über den Datenaustausch im Abrufverfahren erlassen. Der Datenzugriff ist in diesem Fall durch ein Rollen- und Berechtigungskonzept genau zu regeln.
 
@@ -857,7 +762,7 @@ beschliesst:
 
 ###### Art. 70b \* Zuständigkeiten
 
-<sup>1</sup> Das Sicherheits- und Sozialdepartement[^67] vollzieht die Massnahmen gemäss der Bundesgesetzgebung über die Bekämpfung übertragbarer Krankheiten des Menschen, soweit diese Aufgaben nicht ausdrücklich anderen Instanzen übertragen sind.
+<sup>1</sup> Das Sicherheits- und Sozialdepartement[^62] vollzieht die Massnahmen gemäss der Bundesgesetzgebung über die Bekämpfung übertragbarer Krankheiten des Menschen, soweit diese Aufgaben nicht ausdrücklich anderen Instanzen übertragen sind.
 
 <sup>2</sup> Der Regierungsrat kann die Einwohnergemeinden, Personen, welche eine Tätigkeit im Bereich des Gesundheitswesens ausüben, Einrichtungen des Gesundheitswesens und weitere öffentliche oder private Institutionen und Organisationen mit epidemiologischem Fachwissen zur Mitwirkung bei der Verhütung und Bekämpfung von übertragbaren Krankheiten des Menschen verpflichten.
 
@@ -873,7 +778,7 @@ beschliesst:
 - b. Übermittlung der notwendigen Personen- und Gesundheitsdaten an Einrichtungen mit einem hohen Übertragungsrisiko, wie insbesondere Kindergärten, Kinderkrippen, Schulen und Behinderteninstitutionen;
 - c. Aufforderung der Einrichtungen mit einem erhöhten Übertragungsrisiko zur Übermittlung der notwendigen Personen- und Gesundheitsdaten.
 
-<sup>2</sup> Bei Missachtung von verfügten Einschränkungen einer bestimmten Tätigkeit oder der Berufsausübung gemäss Art. 38 des Bundesgesetzes über die Übertragung übertragbarer Krankheiten[^68] kann das Sicherheits- und Sozialdepartement[^69] den Arbeitgeber bzw. die Arbeitgeberin der betreffenden Person oder die für sie verantwortlichen Stellen über die betreffenden Einschränkungen in Kenntnis setzen.
+<sup>2</sup> Bei Missachtung von verfügten Einschränkungen einer bestimmten Tätigkeit oder der Berufsausübung gemäss Art. 38 des Bundesgesetzes über die Übertragung übertragbarer Krankheiten[^63] kann das Sicherheits- und Sozialdepartement[^64] den Arbeitgeber bzw. die Arbeitgeberin der betreffenden Person oder die für sie verantwortlichen Stellen über die betreffenden Einschränkungen in Kenntnis setzen.
 
 ###### Art. 70d \* Ausführungsrecht
 
@@ -883,13 +788,13 @@ beschliesst:
 
 ###### Art. 70e \* Zuständigkeiten
 
-<sup>1</sup> Das Sicherheits- und Sozialdepartement[^70] und bei mit der Behandlung oder Pflege von Tieren im Zusammenhang stehenden Tätigkeiten der Kantonstierarzt bzw. die Kantonstierärztin vollziehen die Massnahmen gemäss dem Bundesgesetz über die Arzneimittel und Medizinprodukte[^71] und dem Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe[^72], soweit diese Aufgaben nicht ausdrücklich anderen Instanzen übertragen sind.
+<sup>1</sup> Das Sicherheits- und Sozialdepartement[^65] und bei mit der Behandlung oder Pflege von Tieren im Zusammenhang stehenden Tätigkeiten der Kantonstierarzt bzw. die Kantonstierärztin vollziehen die Massnahmen gemäss dem Bundesgesetz über die Arzneimittel und Medizinprodukte[^66] und dem Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe[^67], soweit diese Aufgaben nicht ausdrücklich anderen Instanzen übertragen sind.
 
 <sup>2</sup> Sie können bestimmte Kontrollbefugnisse speziellen Fachstellen übertragen oder solche beiziehen.
 
 ###### Art. 70f \* Datenbearbeitung und -bekanntgabe
 
-<sup>1</sup> Das Sicherheits- und Sozialdepartement[^73] und der Kantonstierarzt bzw. die Kantonstierärztin sind zwecks Bekämpfung des Missbrauchs mit gefälschten oder mehrfach beschafften Rezepten sowie des Missbrauchs von Betäubungsmitteln und psychotropen Stoffen zum Austausch folgender Daten betreffend die missbräuchlich handelnden sowie behandelnden Personen mit Apothekern bzw. Apothekerinnen sowie mit Ärzten bzw. Ärztinnen und Tierärzten bzw. -ärztinnen berechtigt:
+<sup>1</sup> Das Sicherheits- und Sozialdepartement[^68] und der Kantonstierarzt bzw. die Kantonstierärztin sind zwecks Bekämpfung des Missbrauchs mit gefälschten oder mehrfach beschafften Rezepten sowie des Missbrauchs von Betäubungsmitteln und psychotropen Stoffen zum Austausch folgender Daten betreffend die missbräuchlich handelnden sowie behandelnden Personen mit Apothekern bzw. Apothekerinnen sowie mit Ärzten bzw. Ärztinnen und Tierärzten bzw. -ärztinnen berechtigt:
 
 - a. Name und Vorname sowie Geburtsdatum und Geschlecht;
 - b. Adresse, Wohnort und Wohnkanton;
@@ -898,7 +803,7 @@ beschliesst:
 
 <sup>2</sup> Der Austausch der Daten ist im Rahmen eines Abrufverfahrens möglich.
 
-<sup>3</sup> Das Sicherheits- und Sozialdepartement[^74] erlässt die erforderlichen Richtlinien betreffend:
+<sup>3</sup> Das Sicherheits- und Sozialdepartement[^69] erlässt die erforderlichen Richtlinien betreffend:
 
 - a. die Zugriffsberechtigungen sowie die Sorgfaltspflichten;
 - b. die Befugnisse für Erteilung, Aktualisierung und Entzug der Zugriffsberechtigungen;
@@ -913,7 +818,7 @@ beschliesst:
 
 - a. die Herstellung, die Verschreibung, die Anwendung und die Abgabe von Arzneimitteln;
 - b. die Einrichtungen im Heilmittelbereich.
-- c. \* die Bewilligungen und Massnahmen gemäss dem Bundesgesetz über die Betäubungsmittel und psychotropen Stoffe und die Behandlungen mit Betäubungsmitteln[^75].
+- c. \* die Bewilligungen und Massnahmen gemäss dem Bundesgesetz über die Betäubungsmittel und psychotropen Stoffe und die Behandlungen mit Betäubungsmitteln[^70].
 
 <sup>3</sup> Er kann mit anderen öffentlich-rechtlichen Körperschaften, öffentlichen oder privaten Institutionen sowie weiteren Personen zusammenarbeiten und entsprechende Vereinbarungen abschliessen. \*
 
@@ -923,7 +828,7 @@ beschliesst:
 
 <sup>2</sup> Spitäler und Kliniken, welche nicht über einen eigenen Apotheker bzw. eine eigene Apothekerin verfügen, dürfen eine Spitalapotheke führen, sofern deren angemessene Kontrolle sowie deren pharmazeutische Beratung durch einen Apotheker bzw. eine Apothekerin mit Berufsausübungsbewilligung vertraglich sichergestellt sind.
 
-<sup>3</sup> Die Führung von Privat- und Spitalapotheken bedarf einer Bewilligung durch das Sicherheits- und Sozialdepartement[^76] und bei mit der Behandlung oder Pflege von Tieren im Zusammenhang stehenden Tätigkeiten einer Bewilligung durch den Kantonstierarzt bzw. die Kantonstierärztin. Der Kantonsapotheker bzw. die Kantonsapothekerin nimmt zum betreffenden Gesuch vorgängig Stellung. \*
+<sup>3</sup> Die Führung von Privat- und Spitalapotheken bedarf einer Bewilligung durch das Sicherheits- und Sozialdepartement[^71] und bei mit der Behandlung oder Pflege von Tieren im Zusammenhang stehenden Tätigkeiten einer Bewilligung durch den Kantonstierarzt bzw. die Kantonstierärztin. Der Kantonsapotheker bzw. die Kantonsapothekerin nimmt zum betreffenden Gesuch vorgängig Stellung. \*
 
 <sup>4</sup> Für die unmittelbare Anwendung von Arzneimitteln an eigenen Patienten und Patientinnen sowie für die Abgabe in Notfällen und bei Hausbesuchen ist keine Bewilligung erforderlich. \*
 
@@ -937,7 +842,7 @@ beschliesst:
 
 ###### Art. 74 Aufsichtsbefugnisse
 
-<sup>1</sup> Das Sicherheits- und Sozialdepartement[^77], der Kantonstierarzt bzw. die Kantonstierärztin und die Stellen gemäss Art. 9 Abs. 3 dieses Gesetzes gewährleisten eine zweckmässige Aufsicht über sämtliche Berufe und Einrichtungen des Gesundheitswesens und können Betriebskontrollen durchführen. \*
+<sup>1</sup> Das Sicherheits- und Sozialdepartement[^72], der Kantonstierarzt bzw. die Kantonstierärztin und die Stellen gemäss Art. 9 Abs. 3 dieses Gesetzes gewährleisten eine zweckmässige Aufsicht über sämtliche Berufe und Einrichtungen des Gesundheitswesens und können Betriebskontrollen durchführen. \*
 
 <sup>2</sup> Insbesondere können sie:
 
@@ -947,7 +852,7 @@ beschliesst:
 
 ###### Art. 75 Verwaltungsmassnahmen
 
-<sup>1</sup> Das Sicherheits- und Sozialdepartement[^78], der Kantonstierarzt bzw. die Kantonstierärztin und die Stellen gemäss Art. 9 Abs. 3 dieses Gesetzes treffen die zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben erforderlichen Massnahmen. \*
+<sup>1</sup> Das Sicherheits- und Sozialdepartement[^73], der Kantonstierarzt bzw. die Kantonstierärztin und die Stellen gemäss Art. 9 Abs. 3 dieses Gesetzes treffen die zur Erfüllung der ihnen gesetzlich übertragenen Aufgaben erforderlichen Massnahmen. \*
 
 <sup>2</sup> Insbesondere können sie:
 
@@ -957,9 +862,9 @@ beschliesst:
 
 ###### Art. 76 Disziplinarmassnahmen
 
-<sup>1</sup> Verletzen Personen, welche einen Beruf im Bereich des Gesundheitswesens ausüben, oder Einrichtungen des Gesundheitswesens Bestimmungen dieses Gesetzes oder darauf gestützter Erlasse, können das Sicherheits- und Sozialdepartement[^79] und der Kantonstierarzt bzw. die Kantonstierärztin von sich aus oder auf Antrag anderer Stellen gemäss Art. 9 Abs. 3 dieses Gesetzes Disziplinarmassnahmen anordnen. \*
+<sup>1</sup> Verletzen Personen, welche einen Beruf im Bereich des Gesundheitswesens ausüben, oder Einrichtungen des Gesundheitswesens Bestimmungen dieses Gesetzes oder darauf gestützter Erlasse, können das Sicherheits- und Sozialdepartement[^74] und der Kantonstierarzt bzw. die Kantonstierärztin von sich aus oder auf Antrag anderer Stellen gemäss Art. 9 Abs. 3 dieses Gesetzes Disziplinarmassnahmen anordnen. \*
 
-<sup>1a</sup> Die Disziplinarmassnahmen für Personen, welche dem Bundesgesetz über die universitären Medizinalberufe[^80], dem Bundesgesetz über die Psychologieberufe[^81] oder dem Bundesgesetz über die Gesundheitsberufe[^82] unterstehen und ihre Tätigkeit in eigener fachlicher Verantwortung ausüben, richten sich nach Bundesrecht. \*
+<sup>1a</sup> Die Disziplinarmassnahmen für Personen, welche dem Bundesgesetz über die universitären Medizinalberufe[^75], dem Bundesgesetz über die Psychologieberufe[^76] oder dem Bundesgesetz über die Gesundheitsberufe[^77] unterstehen und ihre Tätigkeit in eigener fachlicher Verantwortung ausüben, richten sich nach Bundesrecht. \*
 
 <sup>2</sup> Für die übrigen Tätigkeiten können folgende Disziplinarmassnahmen angeordnet werden. \*
 
@@ -973,7 +878,7 @@ beschliesst:
 
 ###### Art. 76a \* Verjährung
 
-<sup>1</sup> Die disziplinarische Verfolgung verjährt zwei Jahre, nachdem das Sicherheits- und Sozialdepartement[^83] vom beanstandeten Vorfall Kenntnis erhalten hat.
+<sup>1</sup> Die disziplinarische Verfolgung verjährt zwei Jahre, nachdem das Sicherheits- und Sozialdepartement[^78] vom beanstandeten Vorfall Kenntnis erhalten hat.
 
 <sup>2</sup> Die Frist wird durch jede Untersuchungs- oder Prozesshandlung über den beanstandeten Vorfall unterbrochen.
 
@@ -981,11 +886,11 @@ beschliesst:
 
 <sup>4</sup> Stellt die Verletzung der Berufspflichten eine strafbare Handlung dar, so gilt die vom Strafrecht vorgesehene längere Verjährungsfrist.
 
-<sup>5</sup> Wird gegen eine Person ein Disziplinarverfahren durchgeführt, so können das Sicherheits- und Sozialdepartement[^84] und der Kantonstierarzt bzw. die Kantonstierärztin zur Beurteilung der von dieser Person ausgehenden Gefährdung der öffentlichen Gesundheit ebenfalls Sachverhalte berücksichtigen, die verjährt sind.
+<sup>5</sup> Wird gegen eine Person ein Disziplinarverfahren durchgeführt, so können das Sicherheits- und Sozialdepartement[^79] und der Kantonstierarzt bzw. die Kantonstierärztin zur Beurteilung der von dieser Person ausgehenden Gefährdung der öffentlichen Gesundheit ebenfalls Sachverhalte berücksichtigen, die verjährt sind.
 
 ###### Art. 76b \* Meldungen
 
-<sup>1</sup> Die Verwaltungs- und Strafverfolgungsbehörden sowie die Gerichte informieren das Sicherheits- und Sozialdepartement[^85] und den Kantonstierarzt bzw. die Kantonstierärztin über sämtliche disziplinarrechtlich relevanten Vorfälle und Wahrnehmungen.
+<sup>1</sup> Die Verwaltungs- und Strafverfolgungsbehörden sowie die Gerichte informieren das Sicherheits- und Sozialdepartement[^80] und den Kantonstierarzt bzw. die Kantonstierärztin über sämtliche disziplinarrechtlich relevanten Vorfälle und Wahrnehmungen.
 
 <sup>2</sup> Bei Eröffnung eines Disziplinarverfahrens gegen eine Person oder eine Einrichtung, welche über eine Bewilligung eines anderen Kantons verfügt, ist die Aufsichtsbehörde des betreffenden Kantons zu informieren.
 
@@ -1008,25 +913,15 @@ beschliesst:
 
 <sup>4</sup> In besonders leichten Fällen kann auf Bestrafung verzichtet werden.
 
-<sup>5</sup> Die Strafurteile, die in Anwendung der eidgenössischen und kantonalen Gesundheitsgesetzgebung ergehen, sind nach Eintritt der Rechtskraft dem Sicherheits- und Sozialdepartement[^86] und bei mit der Behandlung oder Pflege von Tieren im Zusammenhang stehenden Tätigkeiten dem Kantonstierarzt bzw. der Kantonstierärztin zuzustellen. \*
+<sup>5</sup> Die Strafurteile, die in Anwendung der eidgenössischen und kantonalen Gesundheitsgesetzgebung ergehen, sind nach Eintritt der Rechtskraft dem Sicherheits- und Sozialdepartement[^81] und bei mit der Behandlung oder Pflege von Tieren im Zusammenhang stehenden Tätigkeiten dem Kantonstierarzt bzw. der Kantonstierärztin zuzustellen. \*
 
 ###### Art. 78 Rechtsmittel im Allgemeinen
 
-<sup>1</sup> Gegen Verfügungen und Entscheide der im Bereich des Gesundheitswesens zuständigen Behörden, wie namentlich der Gemeindeärzte bzw. -ärztinnen, des Kantonsarztes bzw. der Kantonsärztin und des Kantonsapothekers bzw. der Kantonsapothekerin, kann innerhalb von 30 Tagen schriftlich und begründet Beschwerde beim Sicherheits- und Sozialdepartement[^87] erhoben werden. \*
+<sup>1</sup> Gegen Verfügungen und Entscheide der im Bereich des Gesundheitswesens zuständigen Behörden, wie namentlich der Gemeindeärzte bzw. -ärztinnen, des Kantonsarztes bzw. der Kantonsärztin und des Kantonsapothekers bzw. der Kantonsapothekerin, kann innerhalb von 30 Tagen schriftlich und begründet Beschwerde beim Sicherheits- und Sozialdepartement[^82] erhoben werden. \*
 
-<sup>2</sup> Im Übrigen richtet sich der Rechtsschutz nach den Bestimmungen der Kantonsverfassung[^88] und des Staatsverwaltungsgesetzes[^89].
+<sup>2</sup> Im Übrigen richtet sich der Rechtsschutz nach den Bestimmungen der Kantonsverfassung[^83] und des Staatsverwaltungsgesetzes[^84].
 
-###### Art. 79 Rechtsmittel im Bereich des Kantonsspitals
-
-<sup>1</sup> Beschwerden von Patienten und Patientinnen sind an den zuständigen Chefarzt bzw. die zuständige Chefärztin, den Leiter bzw. die Leiterin Pflegedienst oder den Direktor bzw. die Direktorin zu richten.
-
-<sup>2</sup> Beschwerden der Mitarbeiter bzw. Mitarbeiterinnen sind an den direkten Vorgesetzten bzw. an die direkte Vorgesetzte zu richten.
-
-<sup>3</sup> Wird keine Einigung erreicht, so können Patienten und Patientinnen sowie Mitarbeiter bzw. Mitarbeiterinnen bei der Spitaldirektion Beschwerde führen. \*
-
-<sup>4</sup> Gegen Verfügungen und Entscheide der Spitaldirektion kann innerhalb von 30 Tagen schriftlich und begründet Beschwerde beim Spitalrat geführt werden. \*
-
-<sup>5</sup> Verfügungen und Entscheide des Spitalrats können innert 30 Tagen mit Beschwerde an den Regierungsrat weitergezogen werden.
+###### Art. 79 \* …
 
 # 12. Schluss- und Übergangsbestimmungen
 
@@ -1090,7 +985,8 @@ Durch den Nachtrag vom 25. Juni 2021 aufgehobener Erlass:
 Geändert durch:
 
 - Nachtrag vom 28. Juni 2019 (OGS 2019, 33), Botschaft und Vorlage des Regierungsrats vom 9. April 2019, Kantonsratssitzungen vom 23. Mai und 28.Juni 2019 (22.19.06), in Kraft seit 1. Januar 2020 (OGS 2019, 40),
-- Nachtrag vom 25. Juni 2021 (OGS 2021, 23), Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar 2022 (OGS 2021, 41)
+- Nachtrag vom 25. Juni 2021 (OGS 2021, 23), Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar 2022 (OGS 2021, 41),
+- Spitalgesetz vom 27. Juni 2025 (OGS 2025, 21a), Botschaft und Vorlage des Regierungsrats vom 18. Februar 2025, Kantonsratssitzungen vom 22. Mai und 27. Juni 2025 (22.25.02), in Kraft 1. Januar 2025 (OGS 2025, 33)
 
 OGS 2015, 64
 
@@ -1225,6 +1121,28 @@ OGS 2015, 64
 | 25.06.2021 | 01.01.2022 | Art. 77 Abs. 5 | geändert | OGS 2021, 23 |
 | 25.06.2021 | 01.01.2022 | Art. 78 Abs. 1 | geändert | OGS 2021, 23 |
 | 25.06.2021 | 01.01.2022 | Art. 81 Abs. 5 | geändert | OGS 2021, 23 |
+| 27.06.2025 | 01.01.2026 | Art. 7 | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 8 Abs. 1, a. | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 8 Abs. 1, b. | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 8 Abs. 1, c. | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 8 Abs. 1, d. | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 8 Abs. 1, e. | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 8 Abs. 1, f. | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 8 Abs. 1, g. | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 8 Abs. 1, h. | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 9 Abs. 2, g. | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 9 Abs. 2, h. | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 12 | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 13 | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 14 | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 22 Abs. 1 | geändert | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 23 | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 24 | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 25 | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 26 | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 27 | aufgehoben | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 65 Abs. 3 | geändert | OGS 2025, 21a |
+| 27.06.2025 | 01.01.2026 | Art. 79 | aufgehoben | OGS 2025, 21a |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1236,19 +1154,39 @@ OGS 2015, 64
 | Art. 4 Abs. 4 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 5 Abs. 3 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 6 Abs. 1, d1. | 25.06.2021 | 01.01.2022 | eingefügt | OGS 2021, 23 |
+| Art. 7 | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
+| Art. 8 Abs. 1, a. | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
+| Art. 8 Abs. 1, b. | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
+| Art. 8 Abs. 1, c. | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
+| Art. 8 Abs. 1, d. | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
+| Art. 8 Abs. 1, e. | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
+| Art. 8 Abs. 1, f. | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
+| Art. 8 Abs. 1, g. | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
+| Art. 8 Abs. 1, h. | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
 | Art. 8 Abs. 1, m. | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 8 Abs. 2, c. | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 9 Abs. 2, b1. | 25.06.2021 | 01.01.2022 | eingefügt | OGS 2021, 23 |
 | Art. 9 Abs. 2, d. | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 9 Abs. 2, e. | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 9 Abs. 2, f. | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
+| Art. 9 Abs. 2, g. | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
+| Art. 9 Abs. 2, h. | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
 | Art. 9 Abs. 3 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
+| Art. 12 | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
+| Art. 13 | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
+| Art. 14 | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
 | Art. 15 Abs. 1, e. | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 16 Abs. 1, c. | 25.06.2021 | 01.01.2022 | aufgehoben | OGS 2021, 23 |
 | Art. 16 Abs. 1, d. | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 16 Abs. 1, e. | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 16 Abs. 1, f. | 25.06.2021 | 01.01.2022 | eingefügt | OGS 2021, 23 |
 | Art. 17 Abs. 1 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
+| Art. 22 Abs. 1 | 27.06.2025 | 01.01.2026 | geändert | OGS 2025, 21a |
+| Art. 23 | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
+| Art. 24 | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
+| Art. 25 | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
+| Art. 26 | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
+| Art. 27 | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
 | Art. 28 Abs. 1 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 28 Abs. 2 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 31 Abs. 1 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
@@ -1314,6 +1252,7 @@ OGS 2015, 64
 | Art. 53 Abs. 2 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 61 Abs. 2 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 61 Abs. 3 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
+| Art. 65 Abs. 3 | 27.06.2025 | 01.01.2026 | geändert | OGS 2025, 21a |
 | Art. 66 Abs. 2 | 25.06.2021 | 01.01.2022 | eingefügt | OGS 2021, 23 |
 | Art. 68 Abs. 1 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 68 Abs. 1a | 25.06.2021 | 01.01.2022 | eingefügt | OGS 2021, 23 |
@@ -1354,6 +1293,7 @@ OGS 2015, 64
 | Art. 77 Abs. 1, f. | 25.06.2021 | 01.01.2022 | eingefügt | OGS 2021, 23 |
 | Art. 77 Abs. 5 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
 | Art. 78 Abs. 1 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
+| Art. 79 | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 21a |
 | Art. 79 Abs. 3 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 33 |
 | Art. 79 Abs. 4 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 33 |
 | Art. 81 Abs. 5 | 25.06.2021 | 01.01.2022 | geändert | OGS 2021, 23 |
@@ -1368,82 +1308,77 @@ OGS 2015, 64
 [^8]: SR 818.101
 [^9]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
 [^10]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^11]: Die Erarbeitung des jährlichen leistungsbezogenen Kredits erfolgt durch das Finanzdepartement in Zusammenarbeit mit dem Spitalrat des Kantonsspitals (OGS 2022, 20)
-[^12]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^13]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
-[^14]: SR 220
-[^15]: SR 220
-[^16]: GDB 130.3
-[^17]: SR 832.10
-[^18]: SR 832.112.31
-[^19]: SR 832.10
-[^20]: SR 811.11
-[^21]: SR 935.81
-[^22]: SR 811.21
-[^23]: GDB 410.4
+[^11]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^12]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
+[^13]: SR 832.10
+[^14]: SR 832.112.31
+[^15]: SR 832.10
+[^16]: SR 811.11
+[^17]: SR 935.81
+[^18]: SR 811.21
+[^19]: GDB 410.4
+[^20]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^21]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^22]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^23]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
 [^24]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^25]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^26]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^27]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^25]: SR 811.11
+[^26]: SR 935.81
+[^27]: SR 811.21
 [^28]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^29]: SR 811.11
-[^30]: SR 935.81
-[^31]: SR 811.21
-[^32]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^33]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^29]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^30]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^31]: SR 811.11
+[^32]: SR 935.81
+[^33]: SR 811.21
 [^34]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^35]: SR 811.11
-[^36]: SR 935.81
-[^37]: SR 811.21
-[^38]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^39]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^40]: SR 832.10
-[^41]: SR 832.20
-[^42]: SR 831.20
-[^43]: SR 833.1
-[^44]: SR 811.11
-[^45]: SR 935.81
-[^46]: SR 811.21
+[^35]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^36]: SR 832.10
+[^37]: SR 832.20
+[^38]: SR 831.20
+[^39]: SR 833.1
+[^40]: SR 811.11
+[^41]: SR 935.81
+[^42]: SR 811.21
+[^43]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^44]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^45]: SR 210
+[^46]: SR 311.0
 [^47]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
 [^48]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^49]: SR 210
-[^50]: SR 311.0
+[^49]: SR 810.11
+[^50]: SR 812.21
 [^51]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^52]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^53]: SR 810.11
-[^54]: SR 812.21
-[^55]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^56]: SR 210
-[^57]: Art. 383 ff. und Art. 426 ff. ZGB (SR 210)
-[^58]: SR 810.30
-[^59]: SR 810.31
-[^60]: SR 810.11
-[^61]: SR 810.21
-[^62]: SR 810.21
-[^63]: Auf den 1. Juli 2022 wurden die Aufgaben des Finanzdepartements dem Sicherheits- und Sozialdepartement übertragen (OGS 2022, 20)
-[^64]: SR 818.31
-[^65]: SR 818.31
-[^66]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^67]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^68]: SR 81.101
+[^52]: SR 210
+[^53]: Art. 383 ff. und Art. 426 ff. ZGB (SR 210)
+[^54]: SR 810.30
+[^55]: SR 810.31
+[^56]: SR 810.11
+[^57]: SR 810.21
+[^58]: SR 810.21
+[^59]: SR 818.31
+[^60]: SR 818.31
+[^61]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^62]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^63]: SR 81.101
+[^64]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^65]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^66]: SR 812.21
+[^67]: SR 812.121
+[^68]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
 [^69]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^70]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^71]: SR 812.21
-[^72]: SR 812.121
+[^70]: SR 812.21
+[^71]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^72]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
 [^73]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
 [^74]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^75]: SR 812.21
-[^76]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^77]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^75]: SR 811.11
+[^76]: SR 935.81
+[^77]: SR 811.21
 [^78]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
 [^79]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^80]: SR 811.11
-[^81]: SR 935.81
-[^82]: SR 811.21
-[^83]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^84]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^85]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^86]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^87]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
-[^88]: GDB 101.0
-[^89]: GDB 130.1
+[^80]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^81]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^82]: Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den 1. Juli 2022 angepasst (OGS 2022, 20)
+[^83]: GDB 101.0
+[^84]: GDB 130.1
