@@ -4,8 +4,8 @@ sr: "412.101.220.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/393"
 title: "Verordnung des SBFI vom 15. Mai 2017 über die berufliche Grundbildung Carrosseriespenglerin/Carrosseriespengler mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/393/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2017-393-20240401-de-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/393/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2017-393-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Carrosseriespenglerin / Carrosseriespengler <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 15. Mai 2017 (Stand am 1. April 2024)
+vom 15. Mai 2017 (Stand am 1. Januar 2026)
 
 | 45306 | Carrosseriespenglerin EFZ / Carrosseriespengler EFZ Carrossière-tôlière CFC / Carrossier-tôlier CFC Carrozziera lattoniera AFC / Carrozziere lattoniere AFC |
 |---|---|
@@ -114,7 +114,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Geringfügige Abweichungen von der vorgegebenen Anzahl Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes. Die Kantone können neben der Landessprache des Schulortes andere Unterrichtssprachen zulassen.
 
@@ -165,7 +165,7 @@ Der Bildungsplan hat folgenden Inhalt:
   - 2. der Übersicht über die Handlungskompetenzbereiche und die Handlungskompetenzen;
   - 3. dem Anforderungsniveau des Berufes.
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
-- c.[^9] …
+- c.[^10] …
 
 <sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.
 
@@ -272,7 +272,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 4 | Rückformen, Trennen und Fügen von Carrosserieteilen | 40 Min. |  | 20 % |
 | 5 | Handlungskompetenzbereiche 1–4 vernetzen (Fachgespräch) |  | 40 Min. | 20 % |
 
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^11] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^12].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -391,7 +391,7 @@ Träger für die überbetrieblichen Kurse sind:
 
 ###### Art. 25 Aufhebung anderer Erlasse und Widerruf von Genehmigungen
 
-<sup>1</sup> Die Verordnung des SBFI vom 31. März 2005<sup>[^11]</sup> über die berufliche Grundbildung Carrossierin Spenglerei / Carrossier Spenglerei mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+<sup>1</sup> Die Verordnung des SBFI vom 31. März 2005<sup>[^13]</sup> über die berufliche Grundbildung Carrossierin Spenglerei / Carrossier Spenglerei mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 <sup>2</sup> Die Genehmigung des Bildungsplans Carrossierin Spenglerei / Carrossier Spenglerei mit eidgenössischem Fähigkeitszeugnis (EFZ) vom 31. März 2005 wird widerrufen.
 
@@ -415,6 +415,8 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^6]: Fassung gemäss Ziff. II 9 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: Aufgehoben durch Ziff. V 1 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, mit Wirkung seit 1. Jan. 2018 (AS 2017 7331).
-[^10]: SR 412.101.241
-[^11]: [AS 2005 3351]
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: Aufgehoben durch Ziff. V 1 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, mit Wirkung seit 1. Jan. 2018 (AS 2017 7331).
+[^11]: SR 412.101.241
+[^12]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^13]: [AS 2005 3351]
