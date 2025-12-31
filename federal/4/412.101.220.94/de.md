@@ -4,8 +4,8 @@ sr: "412.101.220.94"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/870"
 title: "Verordnung des SBFI vom 14. November 2008 über die berufliche Grundbildung Buchhändlerin/Buchhändler mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/870/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2008-870-20130101-de-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/870/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2008-870-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<sup>[^1]</sup> <br>über die berufliche Grundbildung <br>Buchhändlerin/Buchhändler <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 11. November 2008 (Stand am 1. Januar 2013)
+vom 11. November 2008 (Stand am 1. Januar 2026)
 
 | 70512 | Buchhändlerin EFZ/Buchhändler EFZ Libraire CFC Libraia AFC/Libraio AFC |
 |---|---|
@@ -143,7 +143,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 11 Allgemeinbildung
 
-<sup>1</sup> Für den allgemeinbildenden Unterricht gelten die Inhalte und Ziele der Allgemeinbildung gemäss der Verordnung des SBFI vom 27. April 2006[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>1</sup> Für den allgemeinbildenden Unterricht gelten die Inhalte und Ziele der Allgemeinbildung gemäss der Verordnung des SBFI vom 9. April 2025[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^5].
 
 <sup>2</sup> Der allgemeinbildende Unterricht berücksichtigt das spezifische Berufsbild der Buchhändlerinnen und Buchhändler EFZ sowie ihre beruflichen Bedürfnisse und Erfahrungen; die Inhalte werden im Bildungsplan entsprechend konkretisiert.
 
@@ -296,7 +296,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich zu
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^5]. Sie konstituiert sich selbst.
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^6]. Sie konstituiert sich selbst.
 
 <sup>4</sup>
 
@@ -313,8 +313,8 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 15. Juni 2000[^6] über die Ausbildung und die Lehrabschlussprüfung Buchhändler/Buchhändlerin;
-- b. der Lehrplan vom 15. Juni 2000[^7] für den beruflichen Unterricht Buchhändler/Buchhändlerin.
+- a. das Reglement vom 15. Juni 2000[^7] über die Ausbildung und die Lehrabschlussprüfung Buchhändler/Buchhändlerin;
+- b. der Lehrplan vom 15. Juni 2000[^8] für den beruflichen Unterricht Buchhändler/Buchhändlerin.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 15. Juni 2000 über die Einführungskurse für Buchhändler/Buchhändlerin wird widerrufen.
 
@@ -334,6 +334,7 @@ Es werden aufgehoben:
 [^2]: SR 412.10
 [^3]: SR 412.101
 [^4]: SR 412.101.241
-[^5]: SR 172.31
-[^6]: BBl 2000 4592
+[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^6]: SR 172.31
 [^7]: BBl 2000 4592
+[^8]: BBl 2000 4592

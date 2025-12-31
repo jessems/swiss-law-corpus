@@ -4,8 +4,8 @@ sr: "412.101.220.94"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/870"
 title: "Ordinanza della SEFRI del 14 novembre 2008 sulla formazione professionale di base Libraia/Libraio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/870/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2008-870-20130101-it-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/870/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2008-870-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI[^1] <br>sulla formazione professionale di base <br>Libraia/Libraio <br>con attestato federale di capacità (AFC)
 
-del 14 novembre 2008 (Stato 1° gennaio 2013)
+del 14 novembre 2008 (Stato 1° gennaio 2026)
 
 | 70512 | Libraia AFC/Libraio AFC Libraire CFC Buchhändlerin EFZ/Buchhändler EFZ |
 |---|---|
@@ -143,7 +143,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 11 Cultura generale
 
-<sup>1</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>1</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^5].
 
 <sup>2</sup> Gli insegnamenti di cultura generale considerano il profilo professionale specifico, le esigenze professionali e l’esperienza dei librai AFC; i contenuti sono definiti di conseguenza nel piano di formazione.
 
@@ -296,7 +296,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguen
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^5] sulle commissioni. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^6] sulle commissioni. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -313,8 +313,8 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 15 giugno 2000[^6] concernente il tirocinio e l’esame finale di tirocinio per librai;
-- b. il programma del 15 giugno 2000[^7] per l’insegnamento professionale dei librai.
+- a. il regolamento del 15 giugno 2000[^7] concernente il tirocinio e l’esame finale di tirocinio per librai;
+- b. il programma del 15 giugno 2000[^8] per l’insegnamento professionale dei librai.
 
 <sup>2</sup> L’approvazione del regolamento del 15 giugno 2000 concernente i corsi d’introduzione per librai è revocata.
 
@@ -334,6 +334,7 @@ Sono abrogati:
 [^2]: RS 412.10
 [^3]: RS 412.101
 [^4]: RS 412.101.241
-[^5]: RS 172.31
-[^6]: FF 2000 4003
+[^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^6]: RS 172.31
 [^7]: FF 2000 4003
+[^8]: FF 2000 4003
