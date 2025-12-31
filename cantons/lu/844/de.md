@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "844"
 title: "Kantonale Fleischhygieneverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/844/versions/4336/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/844/versions/4589/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11084"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonale Fleischhygieneverordnung
 
-vom 21.06.1996 (Stand 01.01.2025)
+vom 21.06.1996 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -77,7 +77,7 @@ beschliesst:
 
 ###### § 6 \* Leitender amtlicher Tierarzt/leitende amtliche Tierärztin
 
-<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin kann einen leitenden amtlichen Tierarzt oder eine leitende amtliche Tierärztin wählen.
+<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin kann einen leitenden amtlichen Tierarzt oder eine leitende amtliche Tierärztin anstellen. \*
 
 <sup>2</sup> Der leitende amtliche Tierarzt oder die leitende amtliche Tierärztin erfüllt die ihm oder ihr vom Kantonstierarzt oder der Kantonstierärztin zugewiesenen Aufgaben.
 
@@ -121,11 +121,11 @@ beschliesst:
 
 ###### § 12 \* …
 
-# 5 Wahl der Kontrollorgane \*
+# 5 Anstellung der Kontrollorgane \*
 
-###### § 13 \* Wahl der Kontrollorgane
+###### § 13 \* Anstellung der Kontrollorgane \*
 
-<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin wählt die amtlichen Tierärztinnen und Tierärzte sowie die amtlichen Fachassistentinnen und Fachassistenten. Werden pro Betrieb mehrere amtliche Tierärztinnen oder Tierärzte eingesetzt, ist einer Person die verantwortliche Leitung zu übertragen.
+<sup>1</sup> Der Kantonstierarzt oder die Kantonstierärztin stellt die amtlichen Tierärztinnen und Tierärzte sowie die amtlichen Fachassistentinnen und Fachassistenten an. Werden pro Betrieb mehrere amtliche Tierärztinnen oder Tierärzte eingesetzt, ist einer Person die verantwortliche Leitung zu übertragen. \*
 
 ###### § 14 \* …
 
@@ -190,6 +190,7 @@ G 1996 144
 | § 5 Abs. 1, f. | 24.04.2007 | 01.01.2008 | geändert | G 2007 52 |
 | § 5 Abs. 1, k. | 24.04.2007 | 01.01.2008 | geändert | G 2007 52 |
 | § 6 | 24.04.2007 | 01.01.2008 | geändert | G 2007 52 |
+| § 6 Abs. 1 | 18.11.2025 | 01.01.2026 | geändert | G 2025-084 |
 | § 7 | 24.04.2007 | 01.01.2008 | geändert | G 2007 52 |
 | § 8 | 24.04.2007 | 01.01.2008 | geändert | G 2007 52 |
 | § 8 Abs. 1 | 15.10.2024 | 01.01.2025 | geändert | G 2024-061 |
@@ -197,7 +198,10 @@ G 1996 144
 | § 11 | 24.04.2007 | 01.01.2008 | aufgehoben | G 2007 52 |
 | § 12 | 24.04.2007 | 01.01.2008 | aufgehoben | G 2007 52 |
 | Titel 5 | 24.04.2007 | 01.01.2008 | geändert | G 2007 52 |
+| Titel 5 | 18.11.2025 | 01.01.2026 | geändert | G 2025-084 |
 | § 13 | 24.04.2007 | 01.01.2008 | geändert | G 2007 52 |
+| § 13 | 18.11.2025 | 01.01.2026 | Titel geändert | G 2025-084 |
+| § 13 Abs. 1 | 18.11.2025 | 01.01.2026 | geändert | G 2025-084 |
 | § 14 | 24.04.2007 | 01.01.2008 | aufgehoben | G 2007 52 |
 | § 15 | 24.04.2007 | 01.01.2008 | geändert | G 2007 52 |
 | § 15 Abs. 1 | 15.10.2024 | 01.01.2025 | geändert | G 2024-061 |
@@ -232,6 +236,10 @@ G 1996 144
 | 15.10.2024 | 01.01.2025 | § 8 Abs. 1 | geändert | G 2024-061 |
 | 15.10.2024 | 01.01.2025 | § 15 Abs. 1 | geändert | G 2024-061 |
 | 15.10.2024 | 01.01.2025 | § 17 Abs. 1 | geändert | G 2024-061 |
+| 18.11.2025 | 01.01.2026 | § 6 Abs. 1 | geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | Titel 5 | geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | § 13 | Titel geändert | G 2025-084 |
+| 18.11.2025 | 01.01.2026 | § 13 Abs. 1 | geändert | G 2025-084 |
 
 [^1]: SR 817.0
 [^2]: SR 817.190
