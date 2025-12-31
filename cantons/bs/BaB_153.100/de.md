@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 153.100"
 title: "Geschäftsordnung des Bürgerrates der Stadt Basel"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/240828/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257105/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5100"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Bürgerrat: Geschäftsordnung
 BaB 153.100
 
 Geschäftsordnung des Bürgerrates der Stadt Basel
-Vom 9. September 1986 (Stand 1. Januar 2018)
+Vom 9. September 1986 (Stand 1. Januar 2026)
 Der Bürgergemeinderat der Stadt Basel
 erlässt in Ausführung von § 11 der Gemeindeordnung der Bürgergemeinde der Stadt Basel vom 22.
 Oktober 1985 1) folgende Geschäftsordnung für den Bürgerrat der Stadt Basel:
@@ -108,6 +108,27 @@ Ausnahmsweise genügt die Anwesenheit dreier Mitglieder, wenn alle drei den Beha
 1
 2
 
+§ 9a *
+
+Offenlegung von Interessenbindungen
+
+Die Mitglieder des Bürgerrats beraten und stimmen ohne Instruktion.
+Sie geben bei Amtsantritt ihre Interessenbindungen schriftlich bekannt.
+3
+Änderungen sind der Bürgerratsschreiberin oder dem Bürgerratsschreiber laufend bekanntzugeben.
+4
+Die Interessenbindungen werden in einem Verzeichnis abgebildet. Das Verzeichnis wird veröffentlicht.
+1
+2
+
+§ 9b *
+
+Ausstand
+
+Die Ausstandspflicht der Mitglieder des Bürgerrats gilt für die Vorbereitung, die Beratung und die
+Beschlussfassung im Plenum und in den Kommissionen.
+1
+
 § 10
 
 Tagesordnung
@@ -150,9 +171,16 @@ Vorgehen
 Der Bürgerrat fasst seine Beschlüsse in offener Abstimmung, sofern nicht zwei Mitglieder das geheime Verfahren verlangen.
 2
 Der Bürgerrat entscheidet mit Stimmenmehrheit. Der Präsident/diePräsidentin nimmt an der Abstimmung teil; bei Stimmengleichheit gibt er/sie den Stichentscheid.
-3
-Jeder Bürgerrat hat das Recht, seine von einem Beschluss der Mehrheit abweichende Meinung begründet zu Protokoll zu geben.
 1
+
+2
+
+Bürgerrat: Geschäftsordnung
+
+BaB 153.100
+
+Jeder Bürgerrat hat das Recht, seine von einem Beschluss der Mehrheit abweichende Meinung begründet zu Protokoll zu geben.
+3
 
 § 14
 
@@ -162,18 +190,9 @@ Ein Beschluss kann mit einem Mehr von zwei Dritteln der Stimmen in Wiedererwägu
 werden, sofern ihm keine Rechtskraft entgegensteht oder keine unwiderrufliche Dispositionen getroffen worden sind.
 1
 
-§ 15
+§ 15 *
 
-Ausstand
-
-DieVorschriften der Geschäftsordnung des Bürgergemeinderates betreffend Ausstand bei Abstimmungen gelten sinngemäss.
-1
-
-2
-
-Bürgerrat: Geschäftsordnung
-
-BaB 153.100
+…
 
 (II.)3. Wahlen
 § 16
@@ -238,7 +257,13 @@ Spezialkommissionen
 Der Bürgerrat kann für bestimmte Aufgaben Spezialkommissionen einsetzen, in die er auch Aussenstehende als Mitglieder wählen kann.
 1
 
+3
+
+Bürgerrat: Geschäftsordnung
+
 § 23 *
+
+BaB 153.100
 
 …
 
@@ -251,21 +276,15 @@ Der Präsident/die Präsidentin, oder in Vertretung der Statthalter/die Statthal
 1
 
 § 25
-1
 
 Sitzungen
 
 Die Kommissionen versammeln sich, so oft es die Geschäfte erfordern.
-3
-
-Bürgerrat: Geschäftsordnung
-2
-3
-
-BaB 153.100
-
 Der Präsident/die Präsidentin lädt von sich aus ein oder auf Begehren zweier Mitglieder.
+3
 Die Sitzungen der Kommissionen sind nicht öffentlich.
+1
+2
 
 § 26
 
@@ -327,8 +346,13 @@ IV. Departementalsysstem *
 § 31b *
 
 …
+4
+
+Bürgerrat: Geschäftsordnung
 
 § 31c *
+
+BaB 153.100
 
 …
 
@@ -344,12 +368,6 @@ V. Beratungsausschuss der Sozialhilfe der Stadt Basel *
 § 31f *
 
 …
-
-4
-
-Bürgerrat: Geschäftsordnung
-
-BaB 153.100
 
 VI. Bürgerratsschreiber oder Bürgerratsschreiberin *
 (VI.)1. Zentralverwaltung *
@@ -705,6 +723,36 @@ eingefügt
 
 KB 28.10.2017
 
+25.03.2025
+
+01.01.2026
+
+§ 9a
+
+eingefügt
+
+KB 26.07.2025
+
+25.03.2025
+
+01.01.2026
+
+§ 9b
+
+eingefügt
+
+KB 26.07.2025
+
+25.03.2025
+
+01.01.2026
+
+§ 15
+
+aufgehoben
+
+KB 26.07.2025
+
 6
 
 BaB 153.100
@@ -741,6 +789,26 @@ KB 27.09.1986
 geändert
 
 KB 28.10.2017
+
+§ 9a
+
+25.03.2025
+
+01.01.2026
+
+eingefügt
+
+KB 26.07.2025
+
+§ 9b
+
+25.03.2025
+
+01.01.2026
+
+eingefügt
+
+KB 26.07.2025
 
 § 11
 
@@ -791,6 +859,16 @@ KB 28.10.2017
 eingefügt
 
 KB 28.10.2017
+
+§ 15
+
+25.03.2025
+
+01.01.2026
+
+aufgehoben
+
+KB 26.07.2025
 
 § 20
 
