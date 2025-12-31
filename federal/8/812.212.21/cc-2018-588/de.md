@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Verordnung vom 21. September 2018 über die Arzneimittel (Arzneimittelverordnung, VAM)"
 short: "VAM"
 lang: "de"
-version: "2025-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2018-588-20251101-de-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2018-588-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Arzneimittel
 
 (Arzneimittelverordnung, VAM)
 
-vom 21. September 2018 (Stand am 1. November 2025)
+vom 21. September 2018 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -39,14 +39,14 @@ Diese Verordnung regelt:
 - e. die Bewilligung für den Versandhandel mit Arzneimitteln;
 - f. die Marktüberwachung und die Vigilance;
 - g. die Information der Öffentlichkeit;
-- h. das Verzeichnis von Dosierungsempfehlungen für den Arzneimitteleinsatz in der Pädiatrie;
+- h.[^5] …
 - i. die Veröffentlichung von Ergebnissen klinischer Studien.
 
-<sup>2</sup> Sie gilt sinngemäss auch für Transplantatprodukte nach Artikel 2 Absatz 1 Buchstabe c der Transplantationsverordnung vom 16. März 2007[^5].
+<sup>2</sup> Sie gilt sinngemäss auch für Transplantatprodukte nach Artikel 2 Absatz 1 Buchstabe c der Transplantationsverordnung vom 16. März 2007[^6].
 
 <sup>3</sup> Artikel 31 gilt nicht für Transplantatprodukte nach Artikel 2 Absatz 1 Buchstabe c Ziffer 2 der Transplantationsverordnung vom 16. März 2007.
 
-<sup>4</sup> Die Begriffe richten sich nach Artikel 2 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^6] (AMBV).
+<sup>4</sup> Die Begriffe richten sich nach Artikel 2 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^7] (AMBV).
 
 # 2. Kapitel: Zulassungsverfahren
 
@@ -61,13 +61,13 @@ Diese Verordnung regelt:
 Eine Zulassung ist auf jeden Fall erforderlich:
 
 - a. für ein verwendungsfertiges Arzneimittel, das gentechnisch veränderte Organismen (GVO) enthält;
-- b. für ein Transplantatprodukt nach Artikel 2 Absatz 1 Buchstabe c der Transplantationsverordnung vom 16. März 2007[^7].
+- b. für ein Transplantatprodukt nach Artikel 2 Absatz 1 Buchstabe c der Transplantationsverordnung vom 16. März 2007[^8].
 
 ###### Art. 3 Zulassungsgesuch
 
 <sup>1</sup> Das Zulassungsgesuch ist mit den erforderlichen Angaben und Unterlagen nach den Artikeln 11 und 14*a* HMG beim Schweizerischen Heilmittelinstitut (Swissmedic) einzureichen.
 
-<sup>2</sup> Das Zulassungsgesuch für ein Arzneimittel, dessen Entwicklung auf der Nutzung genetischer Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, muss zudem die Registernummer gemäss Artikel 4 Absatz 3 oder 8 Absatz 5 der Nagoya-Verordnung vom 11. Dezember 2015[^8] enthalten.
+<sup>2</sup> Das Zulassungsgesuch für ein Arzneimittel, dessen Entwicklung auf der Nutzung genetischer Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, muss zudem die Registernummer gemäss Artikel 4 Absatz 3 oder 8 Absatz 5 der Nagoya-Verordnung vom 11. Dezember 2015[^9] enthalten.
 
 <sup>3</sup> Die Swissmedic tritt auf das Gesuch nicht ein, wenn es unvollständig oder mangelhaft ist.
 
@@ -126,7 +126,7 @@ Auf Gesuch hin kann die Swissmedic bereits vor der Einreichung eines Zulassungsg
 
 ###### Art. 6 Gesuch um Zulassung eines Arzneimittels mit GVO
 
-<sup>1</sup> Das Gesuch um Zulassung eines Arzneimittels mit GVO muss zusätzlich zu den Anforderungen nach dem HMG auch diejenigen nach Artikel 28 der Freisetzungsverordnung vom 10. September 2008[^9] erfüllen.
+<sup>1</sup> Das Gesuch um Zulassung eines Arzneimittels mit GVO muss zusätzlich zu den Anforderungen nach dem HMG auch diejenigen nach Artikel 28 der Freisetzungsverordnung vom 10. September 2008[^10] erfüllen.
 
 <sup>2</sup> Unter Berücksichtigung der Freisetzungsverordnung leitet und koordiniert die zuständige Behörde das Zulassungsverfahren.
 
@@ -146,9 +146,9 @@ Eine Gesuchstellerin kann bei der Swissmedic für ein Humanarzneimittel oder fü
 
 ###### Art. 9 Zulassung
 
-<sup>1</sup> Die Swissmedic erteilt die Zulassung, wenn das Arzneimittel die Anforderungen der Heilmittelgesetzgebung und, im Fall von Arzneimitteln mit GVO, die Voraussetzungen der Freisetzungsverordnung vom 10. September 2008[^10] erfüllt. [^11]
+<sup>1</sup> Die Swissmedic erteilt die Zulassung, wenn das Arzneimittel die Anforderungen der Heilmittelgesetzgebung und, im Fall von Arzneimitteln mit GVO, die Voraussetzungen der Freisetzungsverordnung vom 10. September 2008[^11] erfüllt. [^12]
 
-<sup>2</sup> Sie erteilt die Zulassung für ein Arzneimittel, dessen Entwicklung auf der Nutzung genetischer Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, zudem erst dann, wenn der Nachweis für die Erfüllung der Meldepflicht gemäss Artikel 4 oder 8 der Nagoya-Verordnung vom 11. Dezember 2015[^12] erbracht worden ist.
+<sup>2</sup> Sie erteilt die Zulassung für ein Arzneimittel, dessen Entwicklung auf der Nutzung genetischer Ressourcen oder auf sich darauf beziehendem traditionellem Wissen basiert, zudem erst dann, wenn der Nachweis für die Erfüllung der Meldepflicht gemäss Artikel 4 oder 8 der Nagoya-Verordnung vom 11. Dezember 2015[^13] erbracht worden ist.
 
 <sup>3</sup> Sie erteilt für Tierarzneimittel, die zur Behandlung von Nutztieren bestimmt sind, die Zulassung nur, wenn diese Arzneimittel so beschaffen sind, dass die gewonnenen Lebensmittel die Gesundheit nicht gefährden.
 
@@ -166,7 +166,7 @@ Die Zulassung ist übertragbar.
 
 <sup>2</sup> Wird der Vertrieb eines Arzneimittels eingestellt oder für länger als ein Jahr unterbrochen, so hat die Zulassungsinhaberin dies der Swissmedic zu melden. Diese Meldung hat mindestens zwei Monate im Voraus zu erfolgen, es sei denn, der Vertrieb wird aufgrund von Umständen eingestellt oder unterbrochen, deren Eintritt die Zulassungsinhaberin nicht rechtzeitig voraussehen konnte.
 
-<sup>3</sup> Wird der Vertrieb eines für die pädiatrische Anwendung zugelassenen Arzneimittels eingestellt, für das die Zulassungsinhaberin den Schutz nach Artikel 11*b* Absatz 3 oder 4 HMG oder nach Artikel 140*n* oder 140*t* des Patentgesetzes vom 25. Juni 1954[^13] erhalten hat, so hat sie dies der Swissmedic zu melden. Diese Meldung hat mindestens drei Monate im Voraus zu erfolgen, es sei denn, der Vertrieb wird aufgrund von Umständen eingestellt, deren Eintritt die Zulassungsinhaberin nicht rechtzeitig voraussehen konnte.
+<sup>3</sup> Wird der Vertrieb eines für die pädiatrische Anwendung zugelassenen Arzneimittels eingestellt, für das die Zulassungsinhaberin den Schutz nach Artikel 11*b* Absatz 3 oder 4 HMG oder nach Artikel 140*n* oder 140*t* des Patentgesetzes vom 25. Juni 1954[^14] erhalten hat, so hat sie dies der Swissmedic zu melden. Diese Meldung hat mindestens drei Monate im Voraus zu erfolgen, es sei denn, der Vertrieb wird aufgrund von Umständen eingestellt, deren Eintritt die Zulassungsinhaberin nicht rechtzeitig voraussehen konnte.
 
 <sup>4</sup> Wird ein nach Absatz 1 gemeldetes Arzneimittel zu einem späteren Zeitpunkt in Verkehr gebracht oder wird nach einer Unterbrechung der Vertrieb eines Arzneimittels wieder aufgenommen, so hat die Zulassungsinhaberin dies der Swissmedic innerhalb von 30 Tagen zu melden.
 
@@ -263,7 +263,7 @@ Sie führt eine eigene wissenschaftliche Begutachtung durch, wenn:
 
 <sup>2</sup> Bestehen aufgrund der bis zu diesem Zeitpunkt erfolgten eigenen Begutachtung wesentliche Bedenken an den Prüfungsergebnissen der ausländischen Behörde, so setzt die Swissmedic ihre wissenschaftliche Begutachtung fort.
 
-## 3. Abschnitt: Änderungen der Zulassung bei Humanarzneimitteln[^14]
+## 3. Abschnitt: Änderungen der Zulassung bei Humanarzneimitteln[^15]
 
 ###### Art. 21 Nachträglich zu meldende geringfügige Änderungen
 
@@ -289,11 +289,11 @@ Sie führt eine eigene wissenschaftliche Begutachtung durch, wenn:
 
 ###### Art. 25 Einstufung der Änderungen und Verfahren
 
-<sup>1</sup> Die Swissmedic ordnet die einzelnen Änderungen den verschiedenen Kategorien zu und umschreibt die Verfahren nach den Artikeln 21–24 sowie die erforderlichen Unterlagen näher. Sie berücksichtigt dabei international anerkannte Normen und Richtlinien, namentlich die Verordnung (EG) Nr. 1234/2008[^15] sowie die auf diese Verordnung gestützten Leitlinien der Europäischen Kommission.[^16]
+<sup>1</sup> Die Swissmedic ordnet die einzelnen Änderungen den verschiedenen Kategorien zu und umschreibt die Verfahren nach den Artikeln 21–24 sowie die erforderlichen Unterlagen näher. Sie berücksichtigt dabei international anerkannte Normen und Richtlinien, namentlich die Verordnung (EG) Nr. 1234/2008[^16] sowie die auf diese Verordnung gestützten Leitlinien der Europäischen Kommission.[^17]
 
 <sup>2</sup> Sie legt fest, wie in einem Gesuch mehrere Änderungen zusammen beantragt werden können.
 
-## 3a. Abschnitt:[^17] Änderungen der Zulassung bei Tierarzneimitteln
+## 3a. Abschnitt:[^18] Änderungen der Zulassung bei Tierarzneimitteln
 
 ###### Art. 25a Änderungen ohne Bewertung
 
@@ -305,7 +305,7 @@ Die Zulassungsinhaberin muss Änderungen, die keine Bewertung erfordern, weil si
 
 ###### Art. 25c Einstufung der Änderungen und Verfahren
 
-<sup>1</sup> Die Swissmedic ordnet die einzelnen Änderungen den beiden Kategorien zu und umschreibt die Verfahren nach den Artikeln 25*a* und 25*b* sowie die erforderlichen Unterlagen näher. Sie berücksichtigt dabei international anerkannte Normen und Richtlinien, namentlich die Verordnung (EU) 2019/6[^18] sowie die auf diese Verordnung gestützten Durchführungsrechtsakte.
+<sup>1</sup> Die Swissmedic ordnet die einzelnen Änderungen den beiden Kategorien zu und umschreibt die Verfahren nach den Artikeln 25*a* und 25*b* sowie die erforderlichen Unterlagen näher. Sie berücksichtigt dabei international anerkannte Normen und Richtlinien, namentlich die Verordnung (EU) 2019/6[^19] sowie die auf diese Verordnung gestützten Durchführungsrechtsakte.
 
 <sup>2</sup> Sie legt fest, wie in einem Gesuch mehrere Änderungen zusammen beantragt werden können.
 
@@ -329,7 +329,7 @@ Die Zulassungsinhaberin muss Änderungen, die keine Bewertung erfordern, weil si
 
 <sup>3</sup> Für die Kennzeichnung von Wirk- und Hilfsstoffen, die aus GVO gewonnen werden, gelten die Bestimmungen der Gesetzgebung über die Kennzeichnung gentechnisch veränderter Lebensmittel sinngemäss.
 
-###### Art. 28[^19] Anpassung derArzneimittelinformation
+###### Art. 28[^20] Anpassung derArzneimittelinformation
 
 Die Zulassungsinhaberin ist verpflichtet, die Arzneimittelinformation laufend und unaufgefordert dem aktuellen Stand von Wissenschaft und Technik sowie neuen Ereignissen und Bewertungen anzupassen. Die Artikel 21–24, 25*a* und 25*b* sind anwendbar.
 
@@ -373,7 +373,7 @@ Wurde für das bereits zugelassene Arzneimittel eine neue Indikation, ein neuer 
 
 <sup>3</sup> Werden am Verfahren Änderungen vorgenommen, so müssen diese der Swissmedic vorgängig zur Genehmigung unterbreitet werden.
 
-###### Art. 32[^20] Verfahren für nichtstandardisierbare Transplantatprodukte
+###### Art. 32[^21] Verfahren für nichtstandardisierbare Transplantatprodukte
 
 Nichtstandardisierbare Transplantatprodukte, deren Herstellungsverfahren standardisierbar ist, dürfen nur in Verkehr gebracht oder autolog transplantiert werden, wenn das Herstellungsverfahren von der Swissmedic zugelassen worden ist.
 
@@ -479,7 +479,7 @@ Bei der Einteilung berücksichtigt sie insbesondere folgende Aspekte:
 
 <sup>4</sup> Sie veröffentlicht auf ihrer Internetseite eine Liste der Wirkstoffe, die in einem von ihr zugelassenen Arzneimittel enthalten sind. Auf der Liste sind auch die Abgabekategorien dieser Arzneimittel aufgeführt.
 
-<sup>5</sup> Für Betäubungsmittel und psychotrope Stoffe gelten die besonderen Bestimmungen der Betäubungsmittelkontrollverordnung vom 25. Mai 2011[^21].
+<sup>5</sup> Für Betäubungsmittel und psychotrope Stoffe gelten die besonderen Bestimmungen der Betäubungsmittelkontrollverordnung vom 25. Mai 2011[^22].
 
 ## 2. Abschnitt: Kategorien mit Verschreibungspflicht
 
@@ -550,7 +550,7 @@ Ohne Vorliegen einer ärztlichen Verschreibung können Apothekerinnen und Apothe
 
 ###### Art. 46 Von Chiropraktorinnen und Chiropraktoren verschriebene Arzneimittel (Art. 24 Abs. 1 Bst. a Ziff. 1 HMG)
 
-Apothekerinnen und Apotheker können die von einer Chiropraktorin oder einem Chiropraktoren nach Artikel 4 Buchstabe b der Krankenpflege-Leistungsverordnung vom 29. September 1995[^22] verschriebene Arzneimittel abgeben.
+Apothekerinnen und Apotheker können die von einer Chiropraktorin oder einem Chiropraktoren nach Artikel 4 Buchstabe b der Krankenpflege-Leistungsverordnung vom 29. September 1995[^23] verschriebene Arzneimittel abgeben.
 
 ###### Art. 47 Persönliche Abgabe
 
@@ -572,7 +572,9 @@ Die Dokumentation muss folgende Informationen enthalten:
 - d. Datum der Abgabe;
 - e. Angaben, die die Nachvollziehbarkeit des Entscheides über die Abgabe ermöglichen.
 
-<sup>3</sup> Wird die Dokumentation in das elektronische Patientendossier nach dem Bundesgesetz vom 19. Juni 2015[^23] über das elektronische Patientendossier (EPDG) integriert, so sind die vom Eidgenössischen Departement des Innern (EDI) gestützt auf Artikel 10 Absatz 3 Buchstabe b der Verordnung vom 22. März 2017[^24] über das elektronische Patientendossier (EPDV) geregelten Austauschformate zu verwenden.
+<sup>2bis</sup> Bei der Abgabe von Arzneimitteln nach Artikel 45 Absatz 1 Buchstabe c, welche keine Wirkstoffe mit einem bekannten Missbrauchspotenzial enthalten, gilt die Anforderung nach Absatz 2 Buchstabe e als erfüllt, wenn die Indikation dokumentiert ist. Enthält das Arzneimittel einen Wirkstoff mit einem bekannten Missbrauchspotenzial, kann ein Missbrauch aufgrund der Anamnese aber weitgehend ausgeschlossen werden, so ist dies zusätzlich entsprechend zu dokumentieren.[^24]
+
+<sup>3</sup> Wird die Dokumentation in das elektronische Patientendossier nach dem Bundesgesetz vom 19. Juni 2015[^25] über das elektronische Patientendossier (EPDG) integriert, so sind die vom Eidgenössischen Departement des Innern (EDI) gestützt auf Artikel 10 Absatz 3 Buchstabe b der Verordnung vom 22. März 2017[^26] über das elektronische Patientendossier (EPDV) geregelten Austauschformate zu verwenden.
 
 ###### Art. 49 Abgabe durch Fachleute der Komplementärmedizin
 
@@ -590,7 +592,7 @@ Der Kanton kann Beraterinnen und Berater von Familienplanungsstellen, die über 
 
 Die ärztliche und die chiropraktische Verschreibung eines Humanarzneimittels müssen mindestens folgende Angaben enthalten:
 
-- a. Name, Vorname und Praxisadresse der ausstellenden Person sowie ihre im Medizinalberuferegister eingetragene eindeutige Identifikationsnummer (GLN[^25]);
+- a. Name, Vorname und Praxisadresse der ausstellenden Person sowie ihre im Medizinalberuferegister eingetragene eindeutige Identifikationsnummer (GLN[^27]);
 - b. die rechtsgültige Unterschrift der ausstellenden Person;
 - c. Name, Vorname, Geburtsdatum und Geschlecht der Patientin oder des Patienten;
 - d. das Datum der Ausstellung;
@@ -602,7 +604,7 @@ Die ärztliche und die chiropraktische Verschreibung eines Humanarzneimittels m�
 
 <sup>3</sup> Absätze 1 und 2 gelten sinngemäss auch für Verschreibungen von Humanarzneimitteln durch weitere Gesundheitsfachpersonen.
 
-<sup>4</sup> Wird die elektronische Verschreibung ins elektronische Patientendossier nach dem EPDG[^26] integriert, so sind die vom EDI gestützt auf Artikel 10 Absatz 3 Buchstabe b EPDV[^27] geregelten Austauschformate zu verwenden.
+<sup>4</sup> Wird die elektronische Verschreibung ins elektronische Patientendossier nach dem EPDG[^28] integriert, so sind die vom EDI gestützt auf Artikel 10 Absatz 3 Buchstabe b EPDV[^29] geregelten Austauschformate zu verwenden.
 
 # 5. Kapitel: Anwendung verschreibungspflichtiger Arzneimittel
 
@@ -619,7 +621,7 @@ Eine solche Bewilligung kann neben Medizinalpersonen auch Personen folgender Ber
 - c. diplomierten Chiropraktorinnen und Chiropraktoren;
 - d. diplomierten Rettungssanitäterinnen HF und -sanitätern HF;
 - e. Personen nach Artikel 49;
-- f.[^28] Bachelor of Science in Optometrie FH.
+- f.[^30] Bachelor of Science in Optometrie FH.
 
 <sup>3</sup> Der Kanton bestimmt die Arzneimittel, die durch die in Absatz 2 genannten Personen angewendet werden dürfen.
 
@@ -631,7 +633,7 @@ Der Kanton kann kantonal approbierten Zahnärztinnen und Zahnärzten bewilligen,
 
 # 6. Kapitel: Vertriebsbeschränkungen
 
-###### Art. 54[^29]
+###### Art. 54[^31]
 
 Die Zulassungsinhaberin darf immunologische Arzneimittel für den tierärztlichen Gebrauch, mit Ausnahme der Allergene, nur an Tierärztinnen und Tierärzte oder an die zuständigen Behörden vertreiben.
 
@@ -653,7 +655,7 @@ Ausserdem muss die Gesuchstellerin durch ein Qualitätssicherungssystem sicherst
 - f. die Patientin oder der Patient darauf hingewiesen wird, dass sie oder er mit der behandelnden Ärztin oder dem behandelnden Arzt Kontakt aufnehmen soll, sofern Probleme bei der Medikation auftreten; und
 - g. die sachgemässe Beratung durch eine Fachperson wahrgenommen wird.
 
-<sup>3</sup> Die für die Verschreibung, Abgabe und Anwendung von Tierarzneimitteln geltenden Anforderungen nach der Tierarzneimittelverordnung vom 18. August 2004[^30] müssen eingehalten werden.
+<sup>3</sup> Die für die Verschreibung, Abgabe und Anwendung von Tierarzneimitteln geltenden Anforderungen nach der Tierarzneimittelverordnung vom 18. August 2004[^32] müssen eingehalten werden.
 
 ###### Art. 56 Liste der Apotheken mit Bewilligung
 
@@ -706,7 +708,7 @@ Im Weiteren überprüft sie nach Artikel 58 Absatz 2 HMG die zugelassenen Arznei
 
 <sup>1</sup> Die Swissmedic kann jederzeit produktespezifische Inspektionen durchführen, wenn sie dies für erforderlich erachtet.
 
-<sup>2</sup> Die Durchführung von Inspektionen im Ausland sowie die Befugnisse der Inspektorinnen und Inspektoren richten sich nach den Artikeln 60 Absätze 2 und 3 und 62 AMBV[^31].
+<sup>2</sup> Die Durchführung von Inspektionen im Ausland sowie die Befugnisse der Inspektorinnen und Inspektoren richten sich nach den Artikeln 60 Absätze 2 und 3 und 62 AMBV[^33].
 
 ## 2. Abschnitt: Periodischer Bericht über die Sicherheit und das Nutzen-Risiko-Verhältnis des Arzneimittels
 
@@ -714,9 +716,9 @@ Im Weiteren überprüft sie nach Artikel 58 Absatz 2 HMG die zugelassenen Arznei
 
 <sup>1</sup> Die Inhaberin einer Zulassung für ein Arzneimittel mit einem neuen Wirkstoff oder mit einem Biosimilar muss der Swissmedic während vier Jahren nach der Zulassung periodisch und unaufgefordert einen aktualisierten Bericht über die Sicherheit und das Nutzen-Risiko-Verhältnis dieses Arzneimittels einreichen.
 
-<sup>1bis</sup> Für Tierarzneimittel kann der aktualisierte Bericht nach Absatz 1 in Form eines Jahresberichts mit den Ergebnissen und Schlussfolgerungen zur Nutzen-Risiko-Bilanz sowie Verweisen auf sachdienliche wissenschaftliche Fachliteratur, die im Rahmen des Signalmanagementprozesses in der Pharmacovigilance-Datenbank der Europäischen Union erfasst werden, eingereicht werden.[^32]
+<sup>1bis</sup> Für Tierarzneimittel kann der aktualisierte Bericht nach Absatz 1 in Form eines Jahresberichts mit den Ergebnissen und Schlussfolgerungen zur Nutzen-Risiko-Bilanz sowie Verweisen auf sachdienliche wissenschaftliche Fachliteratur, die im Rahmen des Signalmanagementprozesses in der Pharmacovigilance-Datenbank der Europäischen Union erfasst werden, eingereicht werden.[^34]
 
-<sup>2</sup> Die Berichte sind nach den anerkannten Regeln der Guten Vigilance-Praxis gemäss Anhang 3 zu erstellen.[^33]
+<sup>2</sup> Die Berichte sind nach den anerkannten Regeln der Guten Vigilance-Praxis gemäss Anhang 3 zu erstellen.[^35]
 
 ## 3. Abschnitt: Vigilance
 
@@ -744,7 +746,7 @@ Die Herstellerin oder die Zulassungsinhaberin muss der Swissmedic melden:
 - a. die in der Schweiz festgestellten Qualitätsmängel;
 - b. die im Ausland festgestellten Qualitätsmängel, die in der Schweiz in Verkehr gebrachte Chargen betreffen können.
 
-<sup>7</sup> Die Meldung von Qualitätsmängeln richtet sich bei labilen Blutprodukten nach Artikel 37 AMBV[^34].
+<sup>7</sup> Die Meldung von Qualitätsmängeln richtet sich bei labilen Blutprodukten nach Artikel 37 AMBV[^36].
 
 ###### Art. 62 Meldefristen
 
@@ -767,7 +769,7 @@ Sicherheitssignale sind nach ihrer Feststellung zu melden:
 
 <sup>3</sup> Im In- oder Ausland festgestellte Qualitätsmängel gemäss Artikel 61 Absatz 6 sind der Swissmedic unverzüglich, spätestens aber 15 Tage nach Kenntnisnahme zu melden.
 
-###### Art. 62a[^35] Pflicht zur Meldung jedes Verdachts auf illegalen Handel
+###### Art. 62a[^37] Pflicht zur Meldung jedes Verdachts auf illegalen Handel
 
 Wer Arzneimittel herstellt oder in Verkehr bringt, muss der Swissmedic jeden Verdacht auf illegalen Arzneimittelhandel durch Dritte in Zusammenhang mit seiner Tätigkeit, mit einem seiner Produkte oder mit dessen Bestandteilen unverzüglich, spätestens aber 5 Tage nach der Feststellung melden.
 
@@ -796,7 +798,7 @@ Die Pflicht, unerwünschte Ereignisse und Arzneimittelwirkungen sowie Qualitäts
 
 <sup>2</sup> Die Meldestelle nach Absatz 1 muss sicherstellen, dass die Informationen, die gemeldet werden müssen, vorschriftsgemäss der Swissmedic weitergeleitet werden. Sie ist für die vollständige und fristgerechte Beantwortung von Fragen der Swissmedic im Zusammenhang mit Risiken des Arzneimittels verantwortlich.
 
-<sup>3</sup> Die Zulassungsinhaberin oder die Herstellerin bezeichnet eine fachlich qualifizierte Person, die für die Erfüllung der Meldepflicht für unerwünschte Arzneimittelwirkungen verantwortlich ist. Sie kann diese Pflicht einer geeigneten Drittperson übertragen. Die Anforderungen an die fachlich qualifizierte Person sind in Artikel 12 Absätze 1 Buchstabe d und 2 AMBV [^36] festgelegt.
+<sup>3</sup> Die Zulassungsinhaberin oder die Herstellerin bezeichnet eine fachlich qualifizierte Person, die für die Erfüllung der Meldepflicht für unerwünschte Arzneimittelwirkungen verantwortlich ist. Sie kann diese Pflicht einer geeigneten Drittperson übertragen. Die Anforderungen an die fachlich qualifizierte Person sind in Artikel 12 Absätze 1 Buchstabe d und 2 AMBV [^38] festgelegt.
 
 <sup>4</sup> Institutionen, die labile Blutprodukte anwenden, richten ein System der Qualitätssicherung für die Anwendung von labilen Blutprodukten nach dem aktuellen Stand der medizinischen Wissenschaft und Technik ein. Sie bezeichnen eine Person, die für die Erfüllung der Meldepflichten verantwortlich ist.
 
@@ -812,7 +814,7 @@ Die Pflicht, unerwünschte Ereignisse und Arzneimittelwirkungen sowie Qualitäts
 
 <sup>1</sup> Die Gesuchstellerin muss sicherstellen, dass die Prüfprogramme, die Durchführung der einzelnen Prüfungen und die angewendeten Methoden sowie die Beurteilung der Prüfergebnisse dem Stand von Wissenschaft und Technik entsprechen.
 
-<sup>2</sup> Nichtklinische Prüfungen zur Bestimmung der Eigenschaften oder der Sicherheit von Prüfgegenständen sind unter Einhaltung der Grundsätze der Guten Laborpraxis nach der Verordnung vom 18. Mai 2005[^37] über die Gute Laborpraxis durchzuführen.
+<sup>2</sup> Nichtklinische Prüfungen zur Bestimmung der Eigenschaften oder der Sicherheit von Prüfgegenständen sind unter Einhaltung der Grundsätze der Guten Laborpraxis nach der Verordnung vom 18. Mai 2005[^39] über die Gute Laborpraxis durchzuführen.
 
 <sup>3</sup> Absatz 2 gilt nicht für Untersuchungen zur Wirkungsweise.
 
@@ -856,21 +858,9 @@ Die Swissmedic veröffentlicht:
 
 <sup>3</sup> Die Veröffentlichungen nach Absatz 1 erfolgen in der jeweiligen Verfahrenssprache. Sie können in Englisch erfolgen, wenn die ihnen zugrunde liegenden wissenschaftlichen Dokumente in dieser Sprache erstellt wurden.
 
-## 2. Abschnitt: Empfehlungen zur Dosierung von Arzneimitteln in der Pädiatrie
+## 2. Abschnitt: …
 
-###### Art. 69 Erfassung und Harmonisierung
-
-<sup>1</sup> Die Medizinalpersonen der schweizerischen Kinderspitäler übermitteln dem Bundesamt für Gesundheit (BAG) die in Anhang 4 umschriebenen Angaben zur Off-Label-Dosierung für Arzneimittel, die in der Pädiatrie zum Einsatz kommen.
-
-<sup>2</sup> Die Angaben müssen dem aktuellen Stand von Wissenschaft und Technik sowie den Regeln der medizinischen und pharmazeutischen Wissenschaften entsprechen.
-
-<sup>3</sup> Das BAG erstellt gestützt auf diese Angaben national harmonisierte Off-Label-Dosierungsempfehlungen.
-
-###### Art. 70 Veröffentlichung der harmonisierten Off‑Label‑Dosierungsempfehlungen
-
-<sup>1</sup> Die harmonisierten Off-Label-Dosierungsempfehlungen werden den Fachpersonen sowie den für den Vollzug des HMG zuständigen Stellen des Bundes und der Kantone in einem Verzeichnis in einem interoperablen Format online zur Verfügung gestellt. Ihr Abruf ist kostenlos.
-
-<sup>2</sup> Diese Empfehlungen können in Klinikinformationssystemen oder ähnlichen Systemen weiterverwendet werden. Diese Systeme müssen sicherstellen, dass beim Abruf der Daten auf die Herkunft der Empfehlungen hingewiesen wird.
+###### Art. 69 und 70[^40]
 
 ## 3. Abschnitt: Veröffentlichung von Ergebnissen klinischer Versuche
 
@@ -919,7 +909,7 @@ Online-Zugriff auf die Informationssysteme erhalten die folgenden Stellen und Pe
 - b. die im Bereich des Verwaltungsstrafrechts tätigen Mitarbeiterinnen und Mitarbeiter der Swissmedic;
 - c. Administratorinnen und Administratoren der Swissmedic und beauftragter Dritter.
 
-<sup>2</sup> Die Zugriffe auf die Informationssysteme werden protokolliert. Die Protokolldaten werden während zwei Jahren getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^38]
+<sup>2</sup> Die Zugriffe auf die Informationssysteme werden protokolliert. Die Protokolldaten werden während zwei Jahren getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^41]
 
 ###### Art. 77 Aufbewahrung undVernichtung der Daten
 
@@ -946,28 +936,28 @@ Die Swissmedic kann technische Anforderungen und Einzelheiten zum Vollzug dieser
 
 <sup>2</sup> Es nimmt Anpassungen, die sich als technische Handelshemmnisse auswirken können, im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung vor.
 
-<sup>3</sup> Bei der Anpassung von Anhang 1 wird es von der Fachkommission für Radiopharmazeutika gemäss Artikel 32 der Strahlenschutzverordnung vom 22. Juni 1994[^39] beraten.
+<sup>3</sup> Bei der Anpassung von Anhang 1 wird es von der Fachkommission für Radiopharmazeutika gemäss Artikel 32 der Strahlenschutzverordnung vom 22. Juni 1994[^42] beraten.
 
 <sup>4</sup> Für die Anpassung von Anhang 2 kann es Expertinnen und Experten zur Beratung beiziehen.
 
-###### Art. 80[^40]
+###### Art. 80[^43]
 
 ###### Art. 81 Mitwirkung des Bundesamts für Umwelt
 
 <sup>1</sup> Bevor ein Wirkstoff zum ersten Mal als Bestandteil eines Tierarzneimittels zugelassen wird, ist die Zustimmung des Bundesamtes für Umwelt (BAFU) einzuholen. Beim übrigen Vollzug ist das BAFU in Fällen mit besonderer Umweltrelevanz oder auf dessen Antrag anzuhören.
 
-<sup>2</sup> Bevor ein Wirkstoff zum ersten Mal als Bestandteil eines Humanarzneimittels zugelassen wird, sind die Umweltrisiken zu beurteilen. Die Beurteilung richtet sich nach der Leitlinie der EMA vom 1. Juni 2006[^41] über die Beurteilung des Umweltrisikos von Arzneimitteln zum menschlichen Gebrauch. Das BAFU ist in Fällen mit besonderer Umweltrelevanz oder auf dessen Antrag anzuhören.
+<sup>2</sup> Bevor ein Wirkstoff zum ersten Mal als Bestandteil eines Humanarzneimittels zugelassen wird, sind die Umweltrisiken zu beurteilen. Die Beurteilung richtet sich nach der Leitlinie der EMA vom 1. Juni 2006[^44] über die Beurteilung des Umweltrisikos von Arzneimitteln zum menschlichen Gebrauch. Das BAFU ist in Fällen mit besonderer Umweltrelevanz oder auf dessen Antrag anzuhören.
 
-<sup>3</sup> Beim Vollzug von Bestimmungen über Arzneimittel mit GVO richtet sich die Mitwirkung nach der Freisetzungsverordnung vom 10. September 2008[^42].
+<sup>3</sup> Beim Vollzug von Bestimmungen über Arzneimittel mit GVO richtet sich die Mitwirkung nach der Freisetzungsverordnung vom 10. September 2008[^45].
 
-###### Art. 82[^43] Bekanntgabe von Daten
+###### Art. 82[^46] Bekanntgabe von Daten
 
 <sup>1</sup>
 
 Die Swissmedic gibt dem BAG auf Anfrage bekannt:
 
 - a. Daten zum Risikoprofil von Impfstoffen;
-- b. Daten zu Arzneimitteln, soweit dies für den Vollzug des Bundesgesetzes vom 18. März 1994[^44] über die Krankenversicherung und seiner Ausführungsbestimmungen erforderlich ist.
+- b. Daten zu Arzneimitteln, soweit dies für den Vollzug des Bundesgesetzes vom 18. März 1994[^47] über die Krankenversicherung und seiner Ausführungsbestimmungen erforderlich ist.
 
 <sup>2</sup> Die Daten nach Absatz 1 dürfen keine besonders schützenswerten Personendaten enthalten.
 
@@ -1005,7 +995,7 @@ Ein Unterlagenschutz nach Artikel 11*b* HMG wird nur für Arzneimittel erteilt, 
 
 ###### Art. 89 Drogistinnen und Drogisten ohne eidgenössisches Diplom
 
-Drogistinnen und Drogisten ohne eidgenössisches Diplom, die am 1. Januar 2019 gestützt auf Artikel 44*c*der Arzneimittelverordnung vom 17. Oktober 2001[^45] zur Abgabe von Arzneimitteln der Abgabekategorie D berechtigt waren, dürfen diese Arzneimittel bis zum 1. Januar 2024 weiterhin abgeben.
+Drogistinnen und Drogisten ohne eidgenössisches Diplom, die am 1. Januar 2019 gestützt auf Artikel 44*c*der Arzneimittelverordnung vom 17. Oktober 2001[^48] zur Abgabe von Arzneimitteln der Abgabekategorie D berechtigt waren, dürfen diese Arzneimittel bis zum 1. Januar 2024 weiterhin abgeben.
 
 ## 3. Abschnitt: Inkrafttreten
 
@@ -1063,7 +1053,7 @@ Anhang 2
 
 (Art. 45 Abs. 2)
 
-# Indikationen und Arzneimittel nach Artikel 45 Absatz 1 Buchstabe a[^46]
+# Indikationen und Arzneimittel nach Artikel 45 Absatz 1 Buchstabe a[^49]
 
 Anhang 3
 
@@ -1073,35 +1063,18 @@ Anhang 3
 
 - 1.
   Als Regeln der Guten Vigilance-Praxis bei Humanarzneimitteln sind anwendbar:
-  - a. für den Risikomanagement-Plan: Leitlinie E2E der Internationalen Harmonisierungskonferenz (ICH) in der Fassung vom 18. November 2004[^47] sowie Richtlinie der EMA vom 31. März 2017[^48] (Guideline on good pharmacovigilance practices [GVP] – Module V.A und V.B, EMA/838713/2011 Rev 2);
-  - b. für den periodischen Bericht über die Arzneimittelsicherheit und das Nutzen-Risiko-Verhältnis: Leitlinie E2C (R2) der ICH in der Fassung vom 17. Dezember 2012[^49];
-  - c. für Meldungen über vermutete unerwünschte Arzneimittelwirkungen: Leitlinie E2B (R2) der ICH in der Fassung vom 5. Februar 2001[^50], Leitlinie E2B (R3) der ICH in der Fassung vom 10. November 2016[^51] sowie Leitlinie E2D der ICH in der Fassung vom 1. November 2003[^52];
-  - d. für das Meldesystem: Richtlinie der EMA vom 2. Juli 2012[^53] (Guideline on good pharmacovigilance practices [GVP] – Module I, EMA/541760/2011);
-  - e. für die Pharmacovigilance: Richtlinie der Food and Drug Administration (FDA) vom März 2005[^54] (Good Pharmacovigilance Practices and Pharmacoepidemiologic Assessment).
+  - a. für den Risikomanagement-Plan: Leitlinie E2E der Internationalen Harmonisierungskonferenz (ICH) in der Fassung vom 18. November 2004[^50] sowie Richtlinie der EMA vom 31. März 2017[^51] (Guideline on good pharmacovigilance practices [GVP] – Module V.A und V.B, EMA/838713/2011 Rev 2);
+  - b. für den periodischen Bericht über die Arzneimittelsicherheit und das Nutzen-Risiko-Verhältnis: Leitlinie E2C (R2) der ICH in der Fassung vom 17. Dezember 2012[^52];
+  - c. für Meldungen über vermutete unerwünschte Arzneimittelwirkungen: Leitlinie E2B (R2) der ICH in der Fassung vom 5. Februar 2001[^53], Leitlinie E2B (R3) der ICH in der Fassung vom 10. November 2016[^54] sowie Leitlinie E2D der ICH in der Fassung vom 1. November 2003[^55];
+  - d. für das Meldesystem: Richtlinie der EMA vom 2. Juli 2012[^56] (Guideline on good pharmacovigilance practices [GVP] – Module I, EMA/541760/2011);
+  - e. für die Pharmacovigilance: Richtlinie der Food and Drug Administration (FDA) vom März 2005[^57] (Good Pharmacovigilance Practices and Pharmacoepidemiologic Assessment).
 - 2.
   Als Regeln der Guten Vigilance-Praxis bei Tierarzneimitteln sind anwendbar:
-  - a. für den periodischen Bericht über die Arzneimittelsicherheit: VICH GL29 (Pharmacovigilance) der Leitlinie der Internationalen Harmonisierungskonferenz für Tierarzneimittel (VICH) in der Fassung vom Juni 2006[^55];
-  - a<sup>bis</sup>. für den periodischen Bericht über die Tierarzneimittelsicherheit <br> in Form eines Jahresberichts: Durchführungsverordnung (EU) 2021/1281[^56];
-  - b. für die Pharmacovigilance: VICH GL 24 (Pharmacovigilance) der Leitlinie der VICH in der Fassung vom Oktober 2007[^57].
+  - a. für den periodischen Bericht über die Arzneimittelsicherheit: VICH GL29 (Pharmacovigilance) der Leitlinie der Internationalen Harmonisierungskonferenz für Tierarzneimittel (VICH) in der Fassung vom Juni 2006[^58];
+  - a<sup>bis</sup>. für den periodischen Bericht über die Tierarzneimittelsicherheit <br> in Form eines Jahresberichts: Durchführungsverordnung (EU) 2021/1281[^59];
+  - b. für die Pharmacovigilance: VICH GL 24 (Pharmacovigilance) der Leitlinie der VICH in der Fassung vom Oktober 2007[^60].
 
 Anhang 4
-
-(Art. 69 Abs. 1)
-
-# Angaben zur Off-Label-Dosierung für Arzneimittel, die in der Pädiatrie zum Einsatz kommen
-
-- 1.
-  Die Medizinalpersonen der schweizerischen Kinderspitäler übermitteln dem BAG die folgenden Angaben, soweit diese vorhanden sind:
-  - a. Bezeichnung des Wirkstoffs;
-  - b. Altersgruppe;
-  - c. Kennzeichen Frühgeburt;
-  - d. Körpergewicht;
-  - e. Indikation;
-  - f. Applikationsweg;
-  - g. Einzeldosis;
-  - h. Repetition der Einzeldosis pro Tag;
-  - i. Evidenzlevel.
-- 2. Sie übermitteln dem BAG zudem Bemerkungen, die für die Erarbeitung der Empfehlungen nach Artikel 69 Absatz 3 bedeutsam sind.
 
 Anhang 5
 
@@ -1145,74 +1118,77 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. die Arzneimittelverordnung vom 17. Oktober 2001[^58];
-- 2. die Verordnung vom 28. September 2001[^59] über das Personal des Schweizerischen Heilmittelinstitutes;
-- 3. die Organisationsverordnung vom 28. September 2001[^60] für das Schweizerische Heilmittelinstitut.
+- 1. die Arzneimittelverordnung vom 17. Oktober 2001[^61];
+- 2. die Verordnung vom 28. September 2001[^62] über das Personal des Schweizerischen Heilmittelinstitutes;
+- 3. die Organisationsverordnung vom 28. September 2001[^63] für das Schweizerische Heilmittelinstitut.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^61]
+…[^64]
 
 [^1]: SR 812.21
 [^2]: SR 814.01
 [^3]: SR 817.0
 [^4]: SR 946.51
-[^5]: SR 810.211
-[^6]: SR 812.212.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^7]: SR 810.211
-[^8]: SR 451.61
-[^9]: SR 814.911
+[^5]: Aufgehoben durch Ziff. I der V vom 19. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 777).
+[^6]: SR 810.211
+[^7]: SR 812.212.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^8]: SR 810.211
+[^9]: SR 451.61
 [^10]: SR 814.911
-[^11]: Fassung gemäss Anhang Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 723).
-[^12]: SR 451.61
-[^13]: SR 232.14
-[^14]: Fassung gemäss Ziff. I 2 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
-[^15]: Verordnung (EG) Nr. 1234/2008 der Kommission vom 24. November 2008 über die Prüfung von Änderungen der Zulassungen von Human- und Tierarzneimitteln, ABl. L 334 vom 12.12.2008, S. 7; zuletzt geändert durch Delegierte Verordnung (EU) 2021/756, ABl. L 162 vom 10.5.2021, S. 1.
-[^16]: Fassung gemäss Ziff. I 2 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
-[^17]: Eingefügt durch Ziff. I 2 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
-[^18]: Verordnung (EU) 2019/6 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 über Tierarzneimittel und zur Aufhebung der Richtlinie 2001/82/EG; Fassung gemäss ABl. L 4 vom 7.1.2019, S. 43.
-[^19]: Fassung gemäss Ziff. I 2 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
-[^20]: Fassung gemäss Ziff. III der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 306).
-[^21]: SR 812.121.1
-[^22]: SR 832.112.31
-[^23]: SR 816.1
-[^24]: SR 816.11
-[^25]: GLN = Global Location Number
-[^26]: SR 816.1
-[^27]: SR 816.11
-[^28]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 1. April 2023 (AS 2023 41).
-[^29]: Fassung gemäss Anhang 8 Ziff. II 3 der Arzneimittel-Bewilligungsverordnung vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5029).
-[^30]: SR 812.212.27
-[^31]: SR 812.212.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^32]: Eingefügt durch Ziff. I 2 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
-[^33]: Fassung gemäss Ziff. I 2 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
-[^34]: SR 812.212.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^35]: Eingefügt durch Anhang 8 Ziff. II 3 der Arzneimittel-Bewilligungsverordnung vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5029).
+[^11]: SR 814.911
+[^12]: Fassung gemäss Anhang Ziff. 2 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 723).
+[^13]: SR 451.61
+[^14]: SR 232.14
+[^15]: Fassung gemäss Ziff. I 2 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
+[^16]: Verordnung (EG) Nr. 1234/2008 der Kommission vom 24. November 2008 über die Prüfung von Änderungen der Zulassungen von Human- und Tierarzneimitteln, ABl. L 334 vom 12.12.2008, S. 7; zuletzt geändert durch Delegierte Verordnung (EU) 2021/756, ABl. L 162 vom 10.5.2021, S. 1.
+[^17]: Fassung gemäss Ziff. I 2 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
+[^18]: Eingefügt durch Ziff. I 2 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
+[^19]: Verordnung (EU) 2019/6 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 über Tierarzneimittel und zur Aufhebung der Richtlinie 2001/82/EG; Fassung gemäss ABl. L 4 vom 7.1.2019, S. 43.
+[^20]: Fassung gemäss Ziff. I 2 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
+[^21]: Fassung gemäss Ziff. III der V vom 16. Juni 2023, in Kraft seit 1. Aug. 2023 (AS 2023 306).
+[^22]: SR 812.121.1
+[^23]: SR 832.112.31
+[^24]: Eingefügt durch Ziff. I der V vom 19. Nov. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 777).
+[^25]: SR 816.1
+[^26]: SR 816.11
+[^27]: GLN = Global Location Number
+[^28]: SR 816.1
+[^29]: SR 816.11
+[^30]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 1. April 2023 (AS 2023 41).
+[^31]: Fassung gemäss Anhang 8 Ziff. II 3 der Arzneimittel-Bewilligungsverordnung vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5029).
+[^32]: SR 812.212.27
+[^33]: SR 812.212.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^34]: Eingefügt durch Ziff. I 2 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
+[^35]: Fassung gemäss Ziff. I 2 der V vom 12. Jan. 2022 über Anpassungen an das neue Tierarzneimittelrecht der EU, in Kraft seit 28. Jan. 2022 (AS 2022 16).
 [^36]: SR 812.212.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^37]: SR 813.112.1
-[^38]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 99 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^39]: SR 814.501
-[^40]: Aufgehoben durch Anhang Ziff. 2 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 723).
-[^41]: Doc.Ref.EMEA/CHMP/SWP/4447/00 vom 1. Juni 2006. Der Text kann bei der EMA bezogen werden: www.ema.europa.eu .
-[^42]: SR 814.911
-[^43]: Fassung gemäss Ziff. III der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
-[^44]: SR 832.10
-[^45]: AS 2004 4037
-[^46]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/602 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^47]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter: www.swissmedic.ch .
-[^48]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter: www.swissmedic.ch .
-[^49]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter: www.swissmedic.ch .
+[^37]: Eingefügt durch Anhang 8 Ziff. II 3 der Arzneimittel-Bewilligungsverordnung vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5029).
+[^38]: SR 812.212.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^39]: SR 813.112.1
+[^40]: Aufgehoben durch Ziff. I der V vom 19. Nov. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 777).
+[^41]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. II 99 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^42]: SR 814.501
+[^43]: Aufgehoben durch Anhang Ziff. 2 der V vom 23. Nov. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 723).
+[^44]: Doc.Ref.EMEA/CHMP/SWP/4447/00 vom 1. Juni 2006. Der Text kann bei der EMA bezogen werden: www.ema.europa.eu .
+[^45]: SR 814.911
+[^46]: Fassung gemäss Ziff. III der V vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 570).
+[^47]: SR 832.10
+[^48]: AS 2004 4037
+[^49]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/602 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^50]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter: www.swissmedic.ch .
 [^51]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter: www.swissmedic.ch .
 [^52]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter: www.swissmedic.ch .
-[^53]: Der Text der Richtlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter: www.swissmedic.ch .
-[^54]: Der Text der Richtlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter: www.swissmedic.ch .
+[^53]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter: www.swissmedic.ch .
+[^54]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter: www.swissmedic.ch .
 [^55]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter: www.swissmedic.ch .
-[^56]: Durchführungsverordnung (EU) 2021/1281 der Kommission vom 2. August 2021 mit Bestimmungen zur Anwendung der Verordnung (EU) 2019/6 des Europäischen Parlaments und des Rates in Bezug auf die gute Pharmakovigilanz-Praxis sowie das Format, den Inhalt und die Zusammenfassung der Pharmakovigilanz-Stammdokumentation für Tierarzneimittel; Fassung gemäss ABl. L 279 vom 3.8.2021, S. 15.
-[^57]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter: www.swissmedic.ch .
-[^58]: [AS 2001 3420; 2003 4793 Ziff. I 1; 2004 4037 Ziff. I 3 4057 Anhang 3 Ziff. 1; 2005 2695 Ziff. II 6; 2007 1961 Anhang 7 Ziff. 2; 2008 4377 Anhang 5 Ziff. 1; 2009 2643; 2010 1295, 4039; 2016 277 Anhang Ziff. 1 1171 Ziff. I 4; 2017 2787 Ziff. II]
-[^59]: [AS 2001 3010; 2006 4705 Ziff. II 79; 2007 2235 Anhang Ziff. 2; 2008 1919; 2015 5019 Ziff. I 3]
-[^60]: [AS 2001 3025]
-[^61]: Die Änderungen können unter AS 2018 3577 konsultiert werden.
+[^56]: Der Text der Richtlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter: www.swissmedic.ch .
+[^57]: Der Text der Richtlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter: www.swissmedic.ch .
+[^58]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter: www.swissmedic.ch .
+[^59]: Durchführungsverordnung (EU) 2021/1281 der Kommission vom 2. August 2021 mit Bestimmungen zur Anwendung der Verordnung (EU) 2019/6 des Europäischen Parlaments und des Rates in Bezug auf die gute Pharmakovigilanz-Praxis sowie das Format, den Inhalt und die Zusammenfassung der Pharmakovigilanz-Stammdokumentation für Tierarzneimittel; Fassung gemäss ABl. L 279 vom 3.8.2021, S. 15.
+[^60]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter: www.swissmedic.ch .
+[^61]: [AS 2001 3420; 2003 4793 Ziff. I 1; 2004 4037 Ziff. I 3 4057 Anhang 3 Ziff. 1; 2005 2695 Ziff. II 6; 2007 1961 Anhang 7 Ziff. 2; 2008 4377 Anhang 5 Ziff. 1; 2009 2643; 2010 1295, 4039; 2016 277 Anhang Ziff. 1 1171 Ziff. I 4; 2017 2787 Ziff. II]
+[^62]: [AS 2001 3010; 2006 4705 Ziff. II 79; 2007 2235 Anhang Ziff. 2; 2008 1919; 2015 5019 Ziff. I 3]
+[^63]: [AS 2001 3025]
+[^64]: Die Änderungen können unter AS 2018 3577 konsultiert werden.
