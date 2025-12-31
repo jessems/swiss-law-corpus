@@ -4,8 +4,8 @@ sr: "412.101.221.19"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/757"
 title: "Ordinanza della SEFRI del 16 ottobre 2009 sulla formazione professionale di base Galvanostegista con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/757/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2009-757-20240401-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/757/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2009-757-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Galvanostegista <br>con attestato federale di capacità (AFC)
 
-del 16 ottobre 2009 (Stato 1° aprile 2024)
+del 16 ottobre 2009 (Stato 1° gennaio 2026)
 
 | 42003 | Galvanostegista AFC Oberflächenbeschichterin EFZ/ Oberflächenbeschichter EFZ Electroplaste CFC |
 |---|---|
@@ -149,7 +149,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -225,7 +225,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 18 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di un’ora;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^11].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -307,7 +307,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità ha la seguen
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^10] sulle commissioni. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^12] sulle commissioni. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -324,8 +324,8 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 28 dicembre 1990[^11] concernente il tirocinio e l’esame finale di tirocinio per galvanostegisti;
-- b. il programma del 28 dicembre 1990[^12] per l’insegnamento professionale dei galvanostegisti.
+- a. il regolamento del 28 dicembre 1990[^13] concernente il tirocinio e l’esame finale di tirocinio per galvanostegisti;
+- b. il programma del 28 dicembre 1990[^14] per l’insegnamento professionale dei galvanostegisti.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 19 giugno 1995 concernente i corsi d’introduzione per galvanostegisti.
 
@@ -349,7 +349,9 @@ Sono abrogati:
 [^6]: Nuovo testo giusta il n. II 87 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: RS 412.101.241
-[^10]: [RU 1996 1651, 2000 1157, 2008 5949 n. II. RU 2009 6137 n. II 1]
-[^11]: FF 1991 II 289
-[^12]: FF 1991 II 289
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: RS 412.101.241
+[^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^12]: [RU 1996 1651, 2000 1157, 2008 5949 cifra II. RU 2009 6137 cifra II n. 1]
+[^13]: FF 1991 II 289
+[^14]: FF 1991 II 289
