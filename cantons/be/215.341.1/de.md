@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.1"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/253717/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21847"
 format: "pdf"
 ---
@@ -14,11 +14,13 @@ format: "pdf"
 215.341.1
 
 Kantonale Verordnung über die amtliche Vermessung (KVAV)
-vom 05.03.1997 (Stand 01.02.2025)
+vom 05.03.1997 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 12, Artikel 13 Absatz 2, Artikel 17 Absatz 2, Artikel 23 Absatz 2 und Artikel 42 Absatz 1 der Verordnung des Bundesrats vom 18. November 1992 über die amtliche Vermessung (VAV)1) sowie Artikel 67 des
-Kantonalen Geoinformationsgesetzes vom 8. Juni 2015 (KGeoIG)2), *
+gestützt auf Artikel 12, Artikel 13 Absatz 2, Artikel 17 Absatz 2, Artikel 23 Absatz 3 und Artikel 42 Absatz 1 der Verordnung des Bundesrates vom 18. November 1992 über die amtliche Vermessung (VAV) 1), Artikel 32 Absatz 2 und 3
+der Verordnung des VBS vom 24. August 2023 über die amtliche Vermessung
+(VAV-VBS)2) sowie Artikel 67 des Kantonalen Geoinformationsgesetzes vom 8.
+Juni 2015 (KGeoIG)3), *
 beschliesst:
 
 1 Laufende Nachführung und Bewirtschaftung der Daten der
@@ -40,10 +42,11 @@ unterhalten die ihnen anvertrauten Daten;
 f * bewahren die Auszüge für die Grundbuchführung und die technische Dokumentation auf;
 g * melden der Vermessungsaufsicht alle im Übersichtsplan darstellbaren Änderungen der Daten der amtlichen Vermessung im unvermessenen Gebiet;
 h * melden der Vermessungsaufsicht im Rahmen des Jahresberichts den Bezug von Daten.
-
 1)
 
 SR 211.432.2
+SR 211.432.21
+3)
 BSG 215.341
 * Änderungstabellen am Schluss des Erlasses
 97-34
@@ -56,8 +59,8 @@ BSG 215.341
 2
 
 Sie sorgen für die Personal- und Sachmittel, die zur Aufgabenerfüllung notwendig sind. Sie stellen sicher, dass ihre Informatiksysteme die Anforderungen
-nach der Verordnung des VBS vom 24. August 2023 über die amtliche Vermessung (VAV-VBS)3) und Artikel 15 der Technischen Verordnung des EJPD
-und des VSB vom 28. Dezember 2012 über das Grundbuch (TGBV)4) erfüllen. *
+nach der Verordnung des VBS vom 24. August 2023 über die amtliche Vermessung (VAV-VBS)4) und Artikel 15 der Technischen Verordnung des EJPD
+und des VSB vom 28. Dezember 2012 über das Grundbuch (TGBV)5) erfüllen. *
 3
 
 Die Gemeinden stellen ihnen die notwendigen Bestandteile der amtlichen
@@ -97,8 +100,8 @@ der Vermessungsaufsicht. *
 
 Sie haften für Arbeiten, die von Angestellten oder selbständigen Dritten ausgeführt werden, wie wenn sie diese Arbeiten selber ausgeführt hätten.
 
-3)
 4)
+5)
 
 RS 211.432.21
 RS 211.432.11
@@ -177,8 +180,9 @@ Art. 12 Geschäftsverkehr mit dem Grundbuch
 Die Nachführungsgeometerinnen und -geometer und das Grundbuchamt unterstützen sich gegenseitig. Sie erteilen die zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte unentgeltlich. *
 2
 
-Die Nachführungsgeometerinnen und -geometer sorgen dafür, dass die Informationsebene «Liegenschaften» mit dem Grundbuch übereinstimmt. Daten
-der Informationsebene «Liegenschaften» dürfen erst nach Eintrag im Grundbuch definitiv geändert werden.
+Die Nachführungsgeometerinnen und -geometer sorgen dafür, dass die
+Grundstücke der amtlichen Vermessung mit dem Grundbuch übereinstimmen.
+Daten der Grundstücke dürfen erst nach Eintrag im Grundbuch definitiv geändert werden. *
 3
 
 Im übrigen richtet sich der Geschäftsverkehr zwischen den Nachführungsgeometerinnen und -geometern und den Grundbuchämtern nach den Weisungen
@@ -189,8 +193,8 @@ der Direktion für Inneres und Justiz. *
 Art. 12a *
 Anmeldung und Aufhebung von projektierten Geschäften
 1
-Projektierte Geschäfte der Informationsebene "Liegenschaften" sind innerhalb
-eines Jahres seit Erstellung der Mutationsakten zur grundbuchlichen Behandlung anzumelden. Die Nachführungsgeometerin oder der Nachführungsgeometer informiert die Auftraggebenden darüber.
+Projektierte Geschäfte von Grundstücken sind innerhalb eines Jahres seit Erstellung der Mutationsakten zur grundbuchlichen Behandlung anzumelden. Die
+Nachführungsgeometerin oder der Nachführungsgeometer informiert die Auftraggeberinnen und Auftraggeber darüber. *
 
 5
 
@@ -198,16 +202,15 @@ eines Jahres seit Erstellung der Mutationsakten zur grundbuchlichen Behandlung a
 
 2
 
-Das Grundbuchamt kann die Anmeldungsfrist aus wichtigen Gründen verlängern. Die Auftraggebenden oder, bei deren Fehlen, die Grundeigentümerinnen
-und Grundeigentümer stellen das Verlängerungsgesuch schriftlich vor Ablauf
-der einjährigen Frist beim zuständigen Grundbuchamt. *
+Das Grundbuchamt kann die Anmeldungsfrist aus wichtigen Gründen verlängern. Die Auftraggeberinnen und Auftraggeber oder, bei deren Fehlen, die
+Grundeigentümerinnen und Grundeigentümer stellen das Verlängerungsgesuch schriftlich vor Ablauf der einjährigen Frist beim zuständigen Grundbuchamt. *
 3
 
 Die Nachführungsgeometerin oder der Nachführungsgeometer hebt Geschäfte auf, die nicht innerhalb der einjährigen oder der verlängerten Frist angemeldet worden sind, wenn das Grundbuchamt sie dazu auffordert *
 4
 
 Die Kosten der Aufhebung der Mutation und der allfälligen Rückvermarkung
-tragen die Auftraggebenden.
+tragen die Auftraggeberinnen und Auftraggeber. *
 Art. 12b *
 Meldewesen
 1
@@ -317,11 +320,17 @@ Die Vermessungsaufsicht unterstützt die Gemeinden bei Vergaben von Arbeiten im 
 
 Sie koordiniert die Finanzierung und Abrechnung nach Artikel 56 KGeoIG.
 
+3c Geodatenmodell der amtlichen Vermessung *
+Art. 16e *
+1
+Der Kanton ist gemäss Bundesrecht verpflichtet, den Wechsel zum neuen
+Geodatenmodell der amtlichen Vermessung zu vollziehen und umzusetzen.
+
 4 Schlussbestimmungen
 Art. 17 Bisherige Nachführungsverträge
 1
 Mit dem Inkrafttreten dieser Verordnung erlöschen die Nachführungsverträge
-zwischen den bisherigen Nachführungskreisen und den bisherigen Kreisgeometern (Art. 48 AVG)5). *
+zwischen den bisherigen Nachführungskreisen und den bisherigen Kreisgeometern (Art. 48 AVG)6). *
 Art. 18 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
@@ -335,8 +344,7 @@ gewerbliche Nutzung der Daten der amtlichen Vermessung.
 Art. 19 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
-
-5)
+6)
 
 BAG 96-60
 
@@ -356,6 +364,17 @@ T2 Übergangsbestimmung der Änderung vom 02.03.2011 *
 Art. T2-1 *
 1
 Bis zum 31. Dezember 2012 wird der Taxpunktwert nach Anhang 2 bestimmt.
+
+T3 Übergangsbestimmung der Änderung vom 26.11.2025 * *
+Art. T3-1 * *
+1
+Für den Wechsel zum neuen Geodatenmodell der amtlichen Vermessung gemäss Artikel 32 Absatz 2 VAV-VBS wird den Gemeinden eine Frist bis zum 31.
+Dezember 2027 gesetzt.
+2
+
+Für den Übergang der Beschreibungssprache von INTERLIS 1 zu INTERLIS
+2 gemäss Artikel 32 Absatz 3 VAV-VBS wird den Gemeinden ebenfalls eine
+Frist bis zum 31. Dezember 2027 gesetzt.
 
 Bern, 5. März 1997
 
@@ -620,6 +639,15 @@ Beschluss
 22.11.2023
 18.12.2024
 18.12.2024
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
 
 10
 Inkrafttreten
@@ -653,6 +681,15 @@ Inkrafttreten
 01.01.2024
 01.02.2025
 01.02.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Art. 7
@@ -685,6 +722,15 @@ Anhang 1
 Anhang 2
 Art. 1 Abs. 1, f
 Art. 1 Abs. 2
+Ingress
+Art. 12 Abs. 2
+Art. 12a Abs. 1
+Art. 12a Abs. 2
+Art. 12a Abs. 4
+Titel 3c
+Art. 16e
+Titel T3
+Art. T3-1 *
 
 Änderung
 aufgehoben
@@ -717,6 +763,15 @@ Inhalt geändert
 Inhalt geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 15-94
@@ -749,6 +804,15 @@ BAG-Fundstelle
 23-082
 25-002
 25-002
+25-109
+25-109
+25-109
+25-109
+25-109
+25-109
+25-109
+25-109
+25-109
 
 11
 
@@ -757,6 +821,7 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
 Ingress
 Art. 1 Abs. 1, a
 Art. 1 Abs. 1, f
@@ -792,16 +857,16 @@ Art. 11 Abs. 2
 Art. 11 Abs. 3
 Art. 11 Abs. 3
 Art. 12 Abs. 1
+Art. 12 Abs. 2
 Art. 12 Abs. 3
 Art. 12 Abs. 4
 Art. 12 Abs. 4
 Art. 12a
-Art. 12a Abs. 2
-Art. 12a Abs. 3
 
 Beschluss
 05.03.1997
 11.11.2015
+26.11.2025
 11.11.2015
 18.12.2024
 26.01.2005
@@ -836,16 +901,16 @@ Beschluss
 26.01.2005
 11.11.2015
 02.09.2020
+26.11.2025
 02.09.2020
 29.10.2008
 02.09.2020
 09.08.2000
-14.10.2009
-14.10.2009
 
 Inkrafttreten
 01.01.1998
 01.01.2016
+01.01.2026
 01.01.2016
 01.02.2025
 01.04.2005
@@ -880,12 +945,11 @@ Inkrafttreten
 01.04.2005
 01.01.2016
 01.11.2020
+01.01.2026
 01.11.2020
 01.01.2009
 01.11.2020
 01.10.2000
-01.01.2010
-01.01.2010
 
 Änderung
 Erstfassung
@@ -894,6 +958,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -927,13 +992,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
-geändert
-geändert
 
 BAG-Fundstelle
 97-34
 15-94
+25-109
 15-94
 25-002
 05-11
@@ -968,15 +1033,19 @@ BAG-Fundstelle
 05-11
 15-94
 20-088
+25-109
 20-088
 08-122
 20-088
 00-61
-09-119
-09-119
 
 215.341.1
 Element
+Art. 12a Abs. 1
+Art. 12a Abs. 2
+Art. 12a Abs. 2
+Art. 12a Abs. 3
+Art. 12a Abs. 4
 Art. 12b
 Titel 2
 Art. 13
@@ -994,11 +1063,15 @@ Art. 16b
 Art. 16c
 Titel 3b
 Art. 16d
+Titel 3c
+Art. 16e
 Art. 17 Abs. 1
 Titel T1
 Art. T1-1
 Titel T2
 Art. T2-1
+Titel T3
+Art. T3-1 *
 Anhang 1
 Anhang 1
 Anhang 1
@@ -1010,6 +1083,11 @@ Anhang 2
 
 12
 Beschluss
+26.11.2025
+14.10.2009
+26.11.2025
+14.10.2009
+26.11.2025
 11.11.2015
 11.11.2015
 11.11.2015
@@ -1027,11 +1105,15 @@ Beschluss
 11.11.2015
 11.11.2015
 11.11.2015
+26.11.2025
+26.11.2025
 11.11.2015
 09.08.2000
 09.08.2000
 02.03.2011
 02.03.2011
+26.11.2025
+26.11.2025
 24.10.2001
 02.03.2011
 11.11.2015
@@ -1042,6 +1124,11 @@ Beschluss
 22.11.2023
 
 Inkrafttreten
+01.01.2026
+01.01.2010
+01.01.2026
+01.01.2010
+01.01.2026
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1059,11 +1146,15 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2026
+01.01.2026
 01.01.2016
 01.10.2000
 01.10.2000
 01.06.2011
 01.06.2011
+01.01.2026
+01.01.2026
 01.01.2002
 01.06.2011
 01.01.2016
@@ -1074,6 +1165,11 @@ Inkrafttreten
 01.01.2024
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 aufgehoben
@@ -1091,7 +1187,11 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1106,6 +1206,11 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+25-109
+09-119
+25-109
+09-119
+25-109
 15-94
 15-94
 15-94
@@ -1123,11 +1228,15 @@ BAG-Fundstelle
 15-94
 15-94
 15-94
+25-109
+25-109
 15-94
 00-61
 00-61
 11-28
 11-28
+25-109
+25-109
 01-73
 11-28
 15-94
