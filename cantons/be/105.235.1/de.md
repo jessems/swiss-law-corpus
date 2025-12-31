@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "105.235.1"
 title: "Regierungsratsbeschluss über den Beitritt zu den Vollzugsvereinbarungen zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Wechsel der Einwohnergemeinde Moutier zum Kanton Jura"
 lang: "de"
-version: "2025-11-01"
-source: "https://www.lexfind.ch/tolv/256132/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34855"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Regierungsratsbeschluss
 über den Beitritt zu den Vollzugsvereinbarungen zwischen den Kantonen
 Bern und Jura im Zusammenhang mit dem Wechsel der
 Einwohnergemeinde Moutier zum Kanton Jura
-vom 27.11.2024 (Stand 01.11.2025)
+vom 27.11.2024 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 30 des Konkordats vom 14./15. November 2023 zwischen
@@ -281,9 +281,196 @@ sind *
 
 105.235.1-18
 
+Vollzugsvereinba- 26.11.2025
+rung Nr. 19
+betreffend die
+Vermögensausscheidung *
+
+01.01.2026
+
+25-119
+
+105.235.1-19
+
+Vollzugsvereinba- 26.11.2025
+rung Nr. 20
+betreffend die Anpassung der Finanzflüsse *
+
+01.01.2026
+
+25-120
+
+105.235.1-20
+
+Vollzugsvereinba- 26.11.2025
+rung Nr. 21
+betreffend den
+Bereich der Musikschulen *
+
+01.01.2026
+
+25-121
+
+105.235.1-21
+
+5
+Vollzugsvereinbarung
+
+105.235.1
+Beschluss
+
+Inkrafttreten
+
+BAG-Nr.
+
+BSG-Nr.
+
+Vollzugsvereinba- 26.11.2025
+rung Nr. 22
+betreffend den
+Bereich Naturund Waldschutz *
+
+01.01.2026
+
+25-122
+
+105.235.1-22
+
+Vollzugsvereinba- 26.11.2025
+rung Nr. 23
+betreffend die Änderung von
+rechtskräftigen öffentlich-rechtlichen Entscheiden
+und Urteilen *
+
+01.01.2026
+
+25-123
+
+105.235.1-23
+
+Vollzugsvereinba- 03.12.2025
+rung Nr. 24
+betreffend die Bereiche des Grundbuchs und des
+Notariatsrechts *
+
+01.01.2026
+
+25-125
+
+105.235.1-24
+
+Vollzugsvereinba- 03.12.2025
+rung Nr. 25
+betreffend das
+Rettungswesen *
+
+01.01.2026
+
+25-126
+
+105.235.1-25
+
+Vollzugsvereinba- 03.12.2025
+rung Nr. 26
+betreffend die
+Ausbildung von
+medizinischem
+und Pflegepersonal *
+
+01.01.2026
+
+25-127
+
+105.235.1-26
+
+Vollzugsvereinba- 03.12.2025
+rung Nr. 27
+betreffend die
+Landwirtschaft *
+
+01.01.2026
+
+25-128
+
+105.235.1-27
+
+105.235.1
+Vollzugsvereinbarung
+
+6
+Beschluss
+
+Inkrafttreten
+
+BAG-Nr.
+
+BSG-Nr.
+
+Vollzugsvereinba- 03.12.2025
+rung Nr. 28
+betreffend die vor
+Gerichtsbehörden
+hängigen Verfahren *
+
+01.01.2026
+
+25-129
+
+105.235.1-28
+
+Vollzugsvereinba- 03.12.2025
+rung Nr. 29
+betreffend den
+Bereich des Sozialwesens *
+
+01.01.2026
+
+25-130
+
+105.235.1-29
+
+Vollzugsvereinba- 10.12.2025
+rung Nr. 30
+betreffend die Behandlung hängiger Schuldbetreibungs- und
+Konkursverfahren
+*
+
+01.01.2026
+
+25-132
+
+105.235.1-30
+
+Vollzugsvereinba- 10.12.2025
+rung Nr. 31
+betreffend Strafverfahren in der
+Phase des Vorverfahrens *
+
+01.01.2026
+
+25-133
+
+105.235.1-31
+
+Vollzugsvereinba- 10.12.2025
+rung Nr. 32
+betreffend den
+Gesundheitsbereich *
+
+01.01.2026
+
+25-134
+
+105.235.1-32
+
 Art. 2 Inkrafttreten
 1
 Dieser Beschluss tritt am 1. Januar 2025 in Kraft.
+
+7
+
+105.235.1
+
 Art. 3 Aufhebung und Entfernung aus der Bernischen Systematischen Gesetzessammlung
 1
 Dieser Beschluss und die in Artikel 1 Absatz 1 aufgeführten Vollzugsvereinbarungen werden gemäss Artikel 18 Absatz 2 Buchstabe d des Gesetzes vom
@@ -293,17 +480,15 @@ aus der Bernischen Systematischen Gesetzessammlung entfernt, sobald das
 Moutier-Konkordat und der Wechsel der Gemeinde Moutier zum Kanton Jura
 vollzogen sind.
 
-5
 Bern, 27. November 2024
 
-105.235.1
 Im Namen des Regierungsrates
 Die Präsidentin: Allemann
 Der Staatsschreiber: Auer
 
 105.235.1
 
-6
+8
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -386,7 +571,7 @@ eingefügt
 
 25-043
 
-7
+9
 
 105.235.1
 
@@ -461,7 +646,7 @@ eingefügt
 
 105.235.1
 
-8
+10
 
 Beschluss
 27.08.2025
@@ -480,6 +665,14 @@ Inkrafttreten
 22.10.2025
 
 01.11.2025
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
 
 Element
 Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
@@ -506,6 +699,13 @@ Asylbereich, die
 in Privatunterkünften in Moutier
 untergebracht
 sind"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 19 betreffend
+die Vermögensausscheidung"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 20 betreffend
+die Anpassung
+der Finanzflüsse"
 
 Änderung
 eingefügt
@@ -525,7 +725,178 @@ eingefügt
 
 25-081
 
-9
+eingefügt
+
+25-118
+
+eingefügt
+
+25-118
+
+11
+
+105.235.1
+
+Beschluss
+26.11.2025
+
+Inkrafttreten
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+26.11.2025
+
+01.01.2026
+
+03.12.2025
+
+01.01.2026
+
+03.12.2025
+
+01.01.2026
+
+03.12.2025
+
+01.01.2026
+
+Element
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 21 betreffend
+den Bereich der
+Musikschulen"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 22 betreffend
+den Bereich Natur- und Waldschutz"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 23 betreffend
+die Änderung von
+rechtskräftigen öffentlich-rechtlichen Entscheiden
+und Urteilen"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 24 betreffend
+die Bereiche des
+Grundbuchs und
+des Notariatsrechts"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 25 betreffend
+das Rettungswesen"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 26 betreffend
+die Ausbildung
+von medizinischem und Pflegepersonal"
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+25-118
+
+eingefügt
+
+25-118
+
+eingefügt
+
+25-118
+
+eingefügt
+
+25-124
+
+eingefügt
+
+25-124
+
+eingefügt
+
+25-124
+
+105.235.1
+
+12
+
+Beschluss
+03.12.2025
+
+Inkrafttreten
+01.01.2026
+
+03.12.2025
+
+01.01.2026
+
+03.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+10.12.2025
+
+01.01.2026
+
+Element
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 27 betreffend
+die Landwirtschaft"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 28 betreffend
+die vor Gerichtsbehörden hängigen Verfahren"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 29 betreffend
+den Bereich des
+Sozialwesens"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 30 betreffend
+die Behandlung
+hängiger Schuldbetreibungs- und
+Konkursverfahren"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 31 betreffend
+Strafverfahren in
+der Phase des
+Vorverfahrens"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 32 betreffend
+den Gesundheitsbereich"
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+25-124
+
+eingefügt
+
+25-124
+
+eingefügt
+
+25-124
+
+eingefügt
+
+25-131
+
+eingefügt
+
+25-131
+
+eingefügt
+
+25-131
+
+13
 
 105.235.1
 
@@ -636,7 +1007,7 @@ Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
 14 betreffend das
 Zivilstandswesen"
 
-10
+14
 Beschluss
 28.05.2025
 
@@ -681,7 +1052,7 @@ eingefügt
 
 25-064
 
-11
+15
 Element
 Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung Nr.
 15 betreffend die
@@ -707,6 +1078,13 @@ Asylbereich, die
 in Privatunterkünften in Moutier
 untergebracht
 sind"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 19 betreffend
+die Vermögensausscheidung"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 20 betreffend
+die Anpassung
+der Finanzflüsse"
 
 105.235.1
 Beschluss
@@ -744,3 +1122,178 @@ eingefügt
 eingefügt
 
 25-081
+
+26.11.2025
+
+01.01.2026
+
+eingefügt
+
+25-118
+
+26.11.2025
+
+01.01.2026
+
+eingefügt
+
+25-118
+
+105.235.1
+Element
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 21 betreffend
+den Bereich der
+Musikschulen"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 22 betreffend
+den Bereich Natur- und Waldschutz"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 23 betreffend
+die Änderung von
+rechtskräftigen öffentlich-rechtlichen Entscheiden
+und Urteilen"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 24 betreffend
+die Bereiche des
+Grundbuchs und
+des Notariatsrechts"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 25 betreffend
+das Rettungswesen"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 26 betreffend
+die Ausbildung
+von medizinischem und Pflegepersonal"
+
+16
+Beschluss
+26.11.2025
+
+Inkrafttreten
+01.01.2026
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+25-118
+
+26.11.2025
+
+01.01.2026
+
+eingefügt
+
+25-118
+
+26.11.2025
+
+01.01.2026
+
+eingefügt
+
+25-118
+
+03.12.2025
+
+01.01.2026
+
+eingefügt
+
+25-124
+
+03.12.2025
+
+01.01.2026
+
+eingefügt
+
+25-124
+
+03.12.2025
+
+01.01.2026
+
+eingefügt
+
+25-124
+
+17
+Element
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 27 betreffend
+die Landwirtschaft"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 28 betreffend
+die vor Gerichtsbehörden hängigen Verfahren"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 29 betreffend
+den Bereich des
+Sozialwesens"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 30 betreffend
+die Behandlung
+hängiger Schuldbetreibungs- und
+Konkursverfahren"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 31 betreffend
+Strafverfahren in
+der Phase des
+Vorverfahrens"
+Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
+Nr. 32 betreffend
+den Gesundheitsbereich"
+
+105.235.1
+Beschluss
+03.12.2025
+
+Inkrafttreten
+01.01.2026
+
+Änderung
+eingefügt
+
+BAG-Fundstelle
+25-124
+
+03.12.2025
+
+01.01.2026
+
+eingefügt
+
+25-124
+
+03.12.2025
+
+01.01.2026
+
+eingefügt
+
+25-124
+
+10.12.2025
+
+01.01.2026
+
+eingefügt
+
+25-131
+
+10.12.2025
+
+01.01.2026
+
+eingefügt
+
+25-131
+
+10.12.2025
+
+01.01.2026
+
+eingefügt
+
+25-131
