@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.410"
 title: "Ausführungsbestimmungen über das Grundbuch"
 lang: "de"
-version: "2022-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/213.410/versions/1672/show_as_json"
+version: "2026-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/213.410/versions/1952/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12777"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen<br>über das Grundbuch
 
 (AB GB)
 
-vom 14.03.2017 (Stand 01.01.2022)
+vom 14.03.2017 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -98,7 +98,7 @@ beschliesst:
 
 ###### Art. 13 b. Kosten
 
-<sup>1</sup> Die Veröffentlichung des Erwerbs von Grundstücken im Amtsblatt ist gebührenpflichtig. Die Gebühr beträgt pauschal Fr. 40.– pro Handänderung.
+<sup>1</sup> Die Veröffentlichung des Erwerbs von Grundstücken im Amtsblatt ist gebührenpflichtig. Die Gebühr beträgt pauschal Fr. 30.– pro Handänderung. \*
 
 <sup>2</sup> Das Grundbuchamt stellt die Gebühr gemäss der Verordnung über die Grundbuchgebühren[^6] als Auslage in Rechnung. Sie rechnet mit dem Amtsblatt quartalsweise ab.
 
@@ -163,7 +163,8 @@ Aufgehobene Erlasse:
 
 Geändert durch:
 
-- Nachtrag vom 30. November 2021, in Kraft seit 1. Januar 2022 (OGS 2021, 45)
+- Nachtrag vom 30. November 2021, in Kraft seit 1. Januar 2022 (OGS 2021, 45),
+- AB zum Publikationsgesetz vom 4. November 2025, in Kraftr seit 1. Januar 2026 (OGS 2025, 28)
 
 OGS 2017, 28
 
@@ -175,6 +176,7 @@ OGS 2017, 28
 | 30.11.2021 | 01.01.2022 | Art. 3 | Titel geändert | OGS 2021, 45 |
 | 30.11.2021 | 01.01.2022 | Art. 3 Abs. 1 | geändert | OGS 2021, 45 |
 | 30.11.2021 | 01.01.2022 | Art. 5 | aufgehoben | OGS 2021, 45 |
+| 04.11.2025 | 01.01.2026 | Art. 13 Abs. 1 | geändert | OGS 2025, 28 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -184,6 +186,7 @@ OGS 2017, 28
 | Art. 3 | 30.11.2021 | 01.01.2022 | Titel geändert | OGS 2021, 45 |
 | Art. 3 Abs. 1 | 30.11.2021 | 01.01.2022 | geändert | OGS 2021, 45 |
 | Art. 5 | 30.11.2021 | 01.01.2022 | aufgehoben | OGS 2021, 45 |
+| Art. 13 Abs. 1 | 04.11.2025 | 01.01.2026 | geändert | OGS 2025, 28 |
 
 [^1]: SR 210
 [^2]: GDB 101.0
