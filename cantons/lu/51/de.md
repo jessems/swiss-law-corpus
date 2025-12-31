@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "51"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2021-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/51/versions/3794/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/51/versions/4665/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10011"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das öffentlich-rechtliche Arbeitsverhältnis
 
 (Personalgesetz, PG)
 
-vom 26.06.2001 (Stand 01.09.2021)
+vom 26.06.2001 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -40,18 +40,20 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat kann durch Verordnung die Dienstverhältnisse für besondere Funktionen, insbesondere für Mitglieder von Kommissionen, für Angestellte im Nebenamt und für Arbeitsverhältnisse mit Ausbildungscharakter, abweichend von diesem Gesetz regeln.
 
-<sup>4</sup> Die übrigen Gemeinwesen gemäss § 2 Unterabsatz c können die Arbeitsverhältnisse ihrer Angestellten durch rechtsetzende Erlasse selbständig regeln. Diese Regel gilt nicht für die Lehrpersonen der Volksschulen und der Musikschulen sowie für die Fachpersonen der schulischen Dienste. Die §§ 65, 68 und 70 ff. (Rechtsschutz) sind für die Gemeinden und die Gemeindeverbände zwingend, soweit die öffentlich-rechtlichen Arbeitsverhältnisse nicht durch öffentlich-rechtlichen Vertrag geregelt werden. \*
+<sup>4</sup> Die übrigen Gemeinwesen gemäss § 2 Absatz 1c können die Arbeitsverhältnisse ihrer Angestellten durch rechtsetzende Erlasse abweichend von diesem Gesetz regeln. Ausgenommen sind die Arbeitsverhältnisse von Lehrpersonen der Volksschulen und der Musikschulen sowie von Fachpersonen der schulischen Dienste. Die §§ 8 Absatz 1 (Anstellung durch öffentlich-rechtlichen Vertrag), 65 und 68 (Verfahren) sowie 70 ff. (Rechtsschutz) sind für die Gemeinden und die Gemeindeverbände zwingend. \*
 
-<sup>5</sup> Soweit die übrigen Gemeinwesen keine selbständigen Regelungen treffen, gelten die Vorschriften dieses Gesetzes mit Ausnahme der §§ 3, 30a, 36, 42, 43, 59, 62, 63 und 69. Die §§ 31–35 und 60 sind sinngemäss anzuwenden. § 22 gilt nicht für die Mitglieder der obersten Verwaltungsbehörden der übrigen Gemeinwesen und der ihnen gleichgestellten Behörden und Kommissionen. \*
+<sup>4<sup>bis</sup></sup> Für die Arbeitsverhältnisse der Angestellten von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften, an denen der Kanton eine Mehrheitsbeteiligung hält, gelten die Vorschriften dieses Gesetzes. Öffentlich-rechtliche rechtsfähige Anstalten und Körperschaften, an denen der Kanton ohne Mehrheit beteiligt ist, können die Arbeitsverhältnisse selbständig regeln. Sie sind jedoch verpflichtet, das absolute Lohnminimum und das Lohnmaximum gemäss der Besoldungsordnung für das Staatspersonal vom 12. September 2011[^3] einzuhalten und ihre Angestellten bei der Luzerner Pensionskasse zu versichern. \*
 
-<sup>6</sup> Besondere rechtsetzende Bestimmungen über das öffentlich-rechtliche Arbeitsverhältnis, insbesondere jene des Spitalrechts und des Bildungsrechts, bleiben vorbehalten. \*
+<sup>5</sup> Soweit die übrigen Gemeinwesen keine abweichenden Regelungen treffen, gelten die Vorschriften dieses Gesetzes mit Ausnahme der §§ 3, 30a, 36, 37 Absatz 3, 42, 43, 59, 62, 63 und 69. Die §§ 31–35 und 60 sind sinngemäss anzuwenden. § 22 gilt nicht für die Mitglieder der obersten Verwaltungsbehörden der übrigen Gemeinwesen und der ihnen gleichgestellten Behörden und Kommissionen. \*
+
+<sup>6</sup> Besondere rechtsetzende Bestimmungen über das öffentlich-rechtliche Arbeitsverhältnis, insbesondere jene des Bildungsrechts, bleiben vorbehalten. \*
 
 ###### § 2 Begriffe
 
 <sup>1</sup>
 
 - a. Angestellte sind Mitarbeiterinnen und Mitarbeiter, die in einem öffentlich-rechtlichen Arbeitsverhältnis eines Gemeinwesens stehen, eingeschlossen die Lehrpersonen und die Fachpersonen der schulischen Dienste sowie die von einem gesetzgebenden Organ auf Amtsdauer gewählten Mitarbeiterinnen und Mitarbeiter.
-- b. Wahl ist die Begründung eines öffentlich-rechtlichen Arbeitsverhältnisses.
+- b. \* …
 - c. Gemeinwesen sind der Kanton, die Gemeinden, die Gemeindeverbände und die Landeskirchen sowie deren öffentlich-rechtliche rechtsfähige Anstalten und Körperschaften.
 - d. Gesetzgebende Organe sind die Stimmberechtigten eines Gemeinwesens und deren parlamentarische Vertretung.
 - e. Personalrechtliche Entscheide sind Entscheide, die mit dem Arbeitsverhältnis zusammenhängen und die Rechtsstellung der Angestellten berühren.
@@ -111,11 +113,11 @@ beschliesst:
 
 ###### § 8 Begründung
 
-<sup>1</sup> Das Arbeitsverhältnis wird durch Wahl und deren Annahme begründet.
+<sup>1</sup> Das Arbeitsverhältnis wird durch öffentlich-rechtlichen Vertrag begründet. Vorbehalten bleiben die in Gesetzen oder Verordnungen vorgesehenen Arbeitsverhältnisse, die durch Wahl begründet werden. \*
 
-<sup>2</sup> Es kann in besonderen Fällen mit öffentlich-rechtlichem Vertrag begründet werden. Dieser kann hinsichtlich des Besoldungsanspruchs, der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses von diesem Gesetz abweichen.
+<sup>2</sup> In besonderen vom Regierungsrat bezeichneten Fällen kann im Vertrag hinsichtlich des Besoldungsanspruchs, der Arbeitszeit, der Ferien, der beruflichen Vorsorge sowie der Beendigung des Arbeitsverhältnisses von diesem Gesetz abgewichen werden. \*
 
-<sup>3</sup> Der Regierungsrat bezeichnet die Fälle, in denen ein Vertrag zulässig ist, und regelt das Anstellungsverfahren.
+<sup>3</sup> … \*
 
 ## 4.2 Dauer
 
@@ -139,13 +141,13 @@ beschliesst:
 
 ###### § 11 Wahl auf Amtsdauer
 
-<sup>1</sup> Die von gesetzgebenden Organen gewählten Angestellten werden für eine Amtsdauer von vier Jahren gewählt.
+<sup>1</sup> Die von gesetzgebenden Organen gewählten Angestellten werden für eine Amtsdauer von vier Jahren gewählt. Es wird eine Wahlurkunde ausgestellt. \*
 
 ## 4.3 Massnahmen während der Dauer des Arbeitsverhältnisses
 
-###### § 12 Umgestaltung
+###### § 12 Einseitige Änderung des Arbeitsverhältnisses \*
 
-<sup>1</sup> Eine Umgestaltung liegt vor, wenn wesentliche Bestandteile des Arbeitsverhältnisses verändert werden und diese Veränderung nicht im beidseitigen Einvernehmen erfolgt. Die Fristen und Termine gemäss § 16 sind einzuhalten.
+<sup>1</sup> Die zuständige Behörde kann wesentliche Bestandteile des Arbeitsverhältnisses einseitig durch Entscheid ändern, wenn die oder der Angestellte mit dieser Änderung nicht einverstanden ist. Die Fristen und Termine gemäss § 16 sind einzuhalten. \*
 
 <sup>2</sup> Wesentliche Bestandteile sind:
 
@@ -157,7 +159,7 @@ beschliesst:
 
 <sup>3</sup> Durch eine Dienstanweisung kann der oder dem Angestellten ein anderer zumutbarer Aufgaben-, Kompetenz- und Verantwortungsbereich zugewiesen werden, wenn das dienstliche Interesse dies verlangt und dadurch nicht ein wesentlicher Bestandteil des Arbeitsverhältnisses verändert wird.
 
-###### § 12a \* Änderung wesentlicher Bestandteile des Arbeitsverhältnisses im gegenseitigen Einvernehmen
+###### § 12a \* Änderung des Arbeitsverhältnisses im gegenseitigen Einvernehmen \*
 
 <sup>1</sup> Wesentliche Bestandteile des Arbeitsverhältnisses können im gegenseitigen Einvernehmen abweichend von den Bestimmungen dieses Gesetzes verändert werden.
 
@@ -184,7 +186,7 @@ beschliesst:
 <sup>1</sup> Das Arbeitsverhältnis endet durch
 
 - a. Kündigung,
-- b. Ablauf einer befristeten Anstellung ohne Kündigungsmöglichkeit,
+- b. \* Ablauf einer befristeten Anstellung,
 - c. fristlose Auflösung,
 - d. Auflösung im gegenseitigen Einvernehmen,
 - e. Auflösung infolge dauernder Arbeitsunfähigkeit,
@@ -208,7 +210,7 @@ beschliesst:
 
 ###### § 17 Form
 
-<sup>1</sup> Das Arbeitsverhältnis endet formlos durch Zeitablauf, durch Entscheid oder durch schriftliche Kündigung der oder des Angestellten.
+<sup>1</sup> Das Arbeitsverhältnis endet formlos durch Zeitablauf oder schriftlich durch Vereinbarung, Entscheid der zuständigen Behörde oder Kündigung der oder des Angestellten. \*
 
 ###### § 18 Kündigungsgründe
 
@@ -236,9 +238,9 @@ beschliesst:
 
 <sup>2</sup> Eine Abfindung kann bis zum Höchstbetrag gemäss § 25 ausgerichtet werden.
 
-###### § 21 Auflösung oder Umgestaltung des Arbeitsverhältnisses infolge dauernder Arbeitsunfähigkeit
+###### § 21 Einseitige Änderung oder Auflösung des Arbeitsverhältnisses infolge dauernder Arbeitsunfähigkeit \*
 
-<sup>1</sup> Ist die oder der Angestellte wegen Krankheit oder Unfall dauernd ausserstande, die Dienstpflichten voll zu erfüllen, wird das Arbeitsverhältnis unter Einhaltung der vorgeschriebenen Fristen und Termine aufgelöst oder umgestaltet.
+<sup>1</sup> Ist die oder der Angestellte wegen Krankheit oder Unfall dauernd ausserstande, die Dienstpflichten voll zu erfüllen, wird das Arbeitsverhältnis unter Einhaltung der vorgeschriebenen Fristen und Termine einseitig geändert oder aufgelöst. \*
 
 <sup>2</sup> Die volle oder teilweise Arbeitsunfähigkeit gilt als dauernd, wenn die zuständige Behörde, gestützt auf ein Gutachten der Vertrauensärztin oder des Vertrauensarztes des Gemeinwesens sie so beurteilt oder wenn sie länger als zwölf Monate dauert. Die zuständige Behörde kann die Frist in Ausnahmefällen verlängern.
 
@@ -258,7 +260,7 @@ beschliesst:
 
 <sup>1</sup> Das Arbeitsverhältnis der auf Amtsdauer gewählten Angestellten endigt mit dem Tag des Ablaufs der Amtsdauer.
 
-<sup>2</sup> Es kann auf Gesuch der Angestellten auch während der Amtsdauer mit einer Frist von drei Monaten auf das Ende eines Monats beendet werden. Für Angestellte, die nach den Bestimmungen des § 7 Absatz 1 (Ersatzrichterinnen und -richter und Fachrichterinnen und -richter), der §§ 8 Absatz 1, 38 und 57 des Justizgesetzes vom 10. Mai 2010[^3] und nach § 38 Absatz 1 des Enteignungsgesetzes vom 29. Juni 1970[^4] vom Kantonsrat gewählt sind, beträgt die Frist sechs Monate. \*
+<sup>2</sup> Es kann auf Gesuch der Angestellten auch während der Amtsdauer mit einer Frist von drei Monaten auf das Ende eines Monats beendet werden. Für Angestellte, die nach den Bestimmungen des § 7 Absatz 1 (Ersatzrichterinnen und -richter und Fachrichterinnen und -richter), der §§ 8 Absatz 1, 38 und 57 des Justizgesetzes vom 10. Mai 2010[^4] und nach § 38 Absatz 1 des Enteignungsgesetzes vom 29. Juni 1970[^5] vom Kantonsrat gewählt sind, beträgt die Frist sechs Monate. \*
 
 <sup>3</sup> Die §§ 19–22 gelten auch für die auf Amtsdauer gewählten Angestellten.
 
@@ -292,6 +294,21 @@ beschliesst:
 
 <sup>6</sup> Angestellten, die während der Abfindungsdauer ein neues Erwerbseinkommen erzielen, welches bei der Festlegung der Abfindung noch nicht bekannt war, wird die Abfindung gekürzt. Der Regierungsrat regelt das Nähere. \*
 
+###### § 25a \* Entschädigung bei rechtswidriger einseitiger Änderung oder Beendigung eines Arbeitsverhältnisses
+
+<sup>1</sup> Erweist sich die einseitige Änderung oder die Beendigung eines Arbeitsverhältnisses als rechtswidrig, besteht Anspruch auf Entschädigung, nicht aber auf Weiterführung des bisherigen Arbeitsverhältnisses.
+
+<sup>2</sup> Die Entschädigung wird nach den Umständen des Einzelfalls festgelegt und beträgt höchstens einen Jahreslohn (13 Monatslöhne).
+
+<sup>3</sup> Bei der Bemessung der Entschädigung können insbesondere berücksichtigt werden:
+
+- a. der Grad der Rechtswidrigkeit,
+- b. der Anlass und das Vorgehen bei der Änderung oder der Beendigung des Arbeitsverhältnisses,
+- c. ein allfälliges Mitverschulden der oder des Angestellten,
+- d. die Dauer des Arbeitsverhältnisses,
+- e. das Alter der oder des Angestellten und
+- f. die wirtschaftlichen Folgen.
+
 ###### § 26 Sozialplan
 
 <sup>1</sup> Kommt es infolge von Stellenabbau zur Beendigung einer Vielzahl von Arbeitsverhältnissen, legt die oberste Verwaltungsbehörde des Gemeinwesens unter Beizug der Personalorganisationen einen Sozialplan fest. Dieser regelt die Leistungen des Staates, die sich nach § 25 ausrichten. Er kann auch zusätzliche oder Leistungen anderer Art vorsehen.
@@ -301,6 +318,30 @@ beschliesst:
 <sup>1</sup> Der Regierungsrat bestimmt den Umfang der Leistungen, die im Todesfall ausgerichtet werden.
 
 # 5 Datenschutz
+
+###### § 27a \* Datenbearbeitung
+
+<sup>1</sup> Personendaten von Angestellten sowie von Stellenbewerbenden dürfen nach den Vorschriften des kantonalen Gesetzes über den Schutz von Personendaten vom 2. Juli 1990[^6] in Papierform und in Informationssystemen bearbeitet werden, wenn dies zur Erfüllung der Aufgaben nach diesem Gesetz notwendig ist, insbesondere für
+
+- a. die Rekrutierung von Angestellten,
+- b. die Begründung, Änderung und Beendigung von Arbeitsverhältnissen,
+- c die Verwaltung von Arbeitsverhältnissen.
+
+<sup>2</sup> Besonders schützenswerte Personendaten dürfen bearbeitet werden, wenn dies für die Erfüllung von Aufgaben nach Absatz 1 notwendig ist. Dazu gehören insbesondere
+
+- a. Daten über den Gesundheitszustand,
+- b. Daten aus vertrauensärztlichen Gutachten,
+- c. Daten aus einer Personenüberprüfung.
+
+<sup>3</sup> Bei der Bearbeitung von Daten in Informationssystemen sind die kantonalen Vorschriften über den Datenschutz sowie zur Informatik einzuhalten. Die Informationssysteme dürfen für eine personenbezogene Datenanalyse verwendet werden, wenn dies für die Erfüllung von Aufgaben nach Absatz 1 notwendig ist.
+
+<sup>4</sup> Personendaten von Stellenbewerbenden sind bei Nichtanstellung zu vernichten, wenn die betroffene Person der weiteren Aufbewahrung nicht zustimmt.
+
+<sup>5</sup> Der Regierungsrat regelt das Nähere.
+
+###### § 27b \* Elektronische Zustellung von Daten
+
+<sup>1</sup> Im Rahmen einer Anstellung dürfen Daten über gesicherte Informatikkanäle elektronisch zugestellt werden.
 
 ###### § 28 Personalakten
 
@@ -368,13 +409,15 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat kann nicht lohnrelevante geldwerte Zusatzleistungen vorsehen.
 
-## 6.3 Sozialzulagen
+## 6.3 Finanzielle Unterstützung zur Vereinbarkeit von Beruf und Familie \*
 
 ###### § 37
 
-<sup>1</sup> Die Angestellten haben Anspruch auf Geburts-, Kinder- und Ausbildungszulagen gemäss dem Gesetz über die Familienzulagen[^5].
+<sup>1</sup> Die Angestellten haben Anspruch auf Geburts-, Kinder- und Ausbildungszulagen gemäss dem Gesetz über die Familienzulagen[^7].
 
 <sup>2</sup> Der Regierungsrat regelt eine besondere Sozialzulage.
+
+<sup>3</sup> Er kann zur finanziellen Unterstützung der Vereinbarkeit von Beruf und Familie einen Soziallohn und Betreuungsbeiträge vorsehen. \*
 
 ## 6.4 Vergütungen und Naturalentschädigungen
 
@@ -422,9 +465,11 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat regelt das Nähere.
 
-###### § 44 Verrechnung
+###### § 44 Rückforderung und Verrechnung \*
 
-<sup>1</sup> Forderungen des Gemeinwesens oder der Pensionskasse, die mit dem Arbeitsverhältnis zusammenhängen, können mit Besoldungs- oder sonstigen Ansprüchen der Angestellten verrechnet werden, soweit sie pfändbar sind.
+<sup>1</sup> Das Gemeinwesen fordert zu Unrecht erbrachte finanzielle Leistungen im Zusammenhang mit einem Arbeitsverhältnis zurück. \*
+
+<sup>2</sup> Forderungen des Gemeinwesens oder der Pensionskasse, die mit dem Arbeitsverhältnis zusammenhängen, können mit Besoldungs- oder sonstigen Ansprüchen der Angestellten verrechnet werden, soweit sie pfändbar sind. \*
 
 ###### § 45 Koalitionsfreiheit
 
@@ -438,7 +483,7 @@ beschliesst:
 
 <sup>1</sup> Bezeichnet das Gemeinwesen eine besondere Stelle, haben die Angestellten das Recht, dieser bei hinreichendem Verdacht Missstände, wie Verstösse gegen Gesetze oder Verordnungen, oder andere Unregelmässigkeiten sowie Mängel und Risiken zu melden, die sie in Ausübung ihrer Tätigkeit festgestellt haben.
 
-<sup>2</sup> Die Angestellten haben das Recht zur Strafanzeige bei den Strafverfolgungsbehörden, wenn sie bei ihrer Tätigkeit von einem Vergehen oder Verbrechen Kenntnis erhalten haben, das sie aufgrund hinreichender Verdachtsgründe einem oder einer anderen Angestellten zuschreiben und das nach den Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^6] von Amtes wegen zu verfolgen ist.
+<sup>2</sup> Die Angestellten haben das Recht zur Strafanzeige bei den Strafverfolgungsbehörden, wenn sie bei ihrer Tätigkeit von einem Vergehen oder Verbrechen Kenntnis erhalten haben, das sie aufgrund hinreichender Verdachtsgründe einem oder einer anderen Angestellten zuschreiben und das nach den Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^8] von Amtes wegen zu verfolgen ist.
 
 <sup>3</sup> Angestellte, die Meldung oder Anzeige gemäss den Absätzen 1 und 2 erstatten, dürfen im Arbeitsverhältnis weder direkt noch indirekt benachteiligt werden.
 
@@ -516,6 +561,14 @@ beschliesst:
 
 <sup>1</sup> Die Angestellten können verpflichtet werden, sich einer vertrauensärztlichen Untersuchung zu unterziehen, wenn es zur Abklärung ihrer Arbeitsfähigkeit erforderlich ist.
 
+###### § 56a \* Schadenminderungspflicht bei Arbeitsunfähigkeit
+
+<sup>1</sup> Die Angestellten sind verpflichtet, bei Arbeitsunfähigkeit das ihnen Zumutbare vorzukehren, um die Wiederaufnahme der beruflichen Tätigkeit oder die Wiedereingliederung ins Erwerbsleben zu ermöglichen und damit zur Schadenminderung beizutragen.
+
+<sup>2</sup> Verletzt eine Angestellte oder ein Angestellter die Pflicht zur Schadenminderung, kann ihr oder ihm die Fortzahlung der Besoldung oder die Entschädigung bei dauernder Arbeitsunfähigkeit vorübergehend oder dauernd gekürzt oder verweigert werden. Zuständig für den Entscheid ist die Behörde gemäss § 67.
+
+<sup>3</sup> Vor einer Kürzung oder Verweigerung muss die oder der Angestellte schriftlich gemahnt und auf die Rechtsfolgen hingewiesen werden.
+
 # 8 Verschiedene Bestimmungen
 
 ## 8.1 Arbeitszeit und Weiterbildung
@@ -530,7 +583,7 @@ beschliesst:
 
 <sup>1</sup> Die oberste Verwaltungsbehörde des Gemeinwesens fördert die berufliche Entwicklung und die Weiterbildung der Angestellten.
 
-## 8.2 Dienststelle Personal[^7]
+## 8.2 Dienststelle Personal[^9]
 
 ###### § 59 Aufgaben
 
@@ -590,11 +643,11 @@ beschliesst:
 <sup>1</sup> Die Luzerner Pensionskasse ist
 
 - a. eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und mit Sitz in Luzern,
-- b. eine selbständige, registrierte Vorsorgeeinrichtung im Sinn des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^8].
+- b. eine selbständige, registrierte Vorsorgeeinrichtung im Sinn des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)[^10].
 
-<sup>2</sup> Die Luzerner Pensionskasse versichert die Angestellten des Kantons und seiner rechtsfähigen Anstalten und Körperschaften sowie die Lehrpersonen und Fachpersonen der schulischen Dienste der luzernischen Gemeinden im Sinn der beruflichen Vorsorge gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod.
+<sup>2</sup> Die Luzerner Pensionskasse versichert die Angestellten des Kantons und seiner öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften sowie die Lehrpersonen und Fachpersonen der schulischen Dienste der luzernischen Gemeinden im Sinn der beruflichen Vorsorge gegen die wirtschaftlichen Folgen von Alter, Invalidität und Tod.
 
-Es gelten folgende Abweichungen:
+Es gelten folgende Abweichungen: \*
 
 - a. Der Regierungsrat kann in besonderen Fällen klar umschriebene Gruppen von Angestellten bei einer anderen Vorsorgeeinrichtung versichern.
 - b. Der Vorstand kann Arbeitgeber, die öffentliche Aufgaben erfüllen, durch Anschlussvertrag der Kasse anschliessen und dadurch deren Personal bei der Kasse versichern.
@@ -603,10 +656,10 @@ Es gelten folgende Abweichungen:
 
 - a. ist das oberste Organ der Kasse und übt die Gesamtleitung aus,
 - b. erlässt die reglementarischen Kassenbestimmungen,
-- c. besteht aus zwölf Mitgliedern, von denen sechs als Arbeitnehmervertretung von der Mitgliederversammlung und sechs als Arbeitgebervertretung durch den Regierungsrat für je eine Amtsdauer gewählt werden,
+- c. \* besteht aus zwölf Mitgliedern, von denen sechs als Arbeitnehmervertretung von den aktiv Versicherten und sechs als Arbeitgebervertretung vom Regierungsrat für je eine Amtsdauer gewählt werden,
 - d. bestimmt das Präsidium für je eine Amtsdauer abwechslungsweise aus der Arbeitgeber- und aus der Arbeitnehmervertretung.
 
-<sup>4</sup> Der Regierungsrat instruiert die Arbeitgebervertretung.
+<sup>4</sup> … \*
 
 ###### § 63a \* Höhe der Arbeitgeberbeiträge zur Finanzierung der beruflichen Vorsorge
 
@@ -625,7 +678,7 @@ Es gelten folgende Abweichungen:
 
 ###### § 64 Versicherung gegen Unfall und Berufskrankheiten
 
-<sup>1</sup> Die Angestellten sind nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG)[^9] gegen Berufs- und Nichtberufsunfälle sowie gegen Berufskrankheiten versichert.
+<sup>1</sup> Die Angestellten sind nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG)[^11] gegen Berufs- und Nichtberufsunfälle sowie gegen Berufskrankheiten versichert.
 
 <sup>2</sup> Die Prämien der Versicherung gegen Berufsunfälle und Berufskrankheiten gehen zulasten des Gemeinwesens.
 
@@ -637,26 +690,28 @@ Es gelten folgende Abweichungen:
 
 ###### § 65 Grundsatz
 
-<sup>1</sup> Auf Verfahren, die durch personalrechtliche Entscheide zu erledigen sind, ist das Gesetz über die Verwaltungsrechtspflege[^10] anzuwenden.
+<sup>1</sup> Auf Verfahren, die durch personalrechtliche Entscheide zu erledigen sind, ist das Gesetz über die Verwaltungsrechtspflege[^12] anzuwenden.
 
-<sup>2</sup> Die Angestellten sind vor Erlass eines sie belastenden Entscheids, insbesondere bei Kündigung und Umgestaltung des Arbeitsverhältnisses, nach entsprechender schriftlicher Orientierung mündlich oder schriftlich anzuhören.
+<sup>2</sup> Die Angestellten sind vor Erlass eines sie belastenden Entscheids, insbesondere bei einseitiger Änderung oder bei Kündigung des Arbeitsverhältnisses, nach entsprechender schriftlicher Orientierung mündlich oder schriftlich anzuhören. \*
 
 ## 9.2 Zuständigkeit
 
-###### § 66 Zuständige Behörde für die Wahl, die Beendigung und die Umgestaltung
+###### § 66 Zuständige Behörde für die Begründung, die Änderung und die Beendigung des Arbeitsverhältnisses \*
 
-<sup>1</sup> Zuständig für die Wahl sowie für die Beendigung und die Umgestaltung des Arbeitsverhältnisses ist unter Vorbehalt abweichender Bestimmungen:
+<sup>1</sup> Zuständig für die Begründung, die Änderung und die Beendigung des Arbeitsverhältnisses sind unter Vorbehalt abweichender Bestimmungen: \*
 
-- a. der Regierungsrat für die durch Verordnung bezeichneten Angestellten, die Vorsteherin oder der Vorsteher der Dienststellen für die übrigen Angestellten,
+- a. \* der Regierungsrat für die durch Verordnung bezeichneten Angestellten, die Leiterin oder der Leiter für die Angestellten der Dienststelle,
 - b. \* das Kantonsgericht für seine Angestellten und für die Angestellten der dem Kantonsgericht unterstellten Gerichte und Organisationseinheiten; das Kantonsgericht legt durch Verordnung fest, welche personalrechtlichen Entscheide die ihm unterstellten Gerichte und Organisationseinheiten selber vornehmen,
-- c. die oberste Verwaltungsbehörde eines Gemeinwesens für ihre Angestellten und für die Angestellten ihrer öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften,
-- d. \* die Schulleitung für die Lehrpersonen, die Fachpersonen der schulischen Dienste und der Tagesstrukturen an den öffentlichen Schulen der Gemeinden; die Bildungskommission oder der Gemeinderat für die Schulleitung der öffentlichen Schulen der Gemeinden; der Vorsteher oder die Vorsteherin der zuständigen Dienststelle beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen der öffentlichen Schulen des Kantons.
+- c. \* die obersten Verwaltungsbehörden der übrigen Gemeinwesen für ihre Angestellten und für die Angestellten ihrer öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften,
+- d. \* die Schulleitung für die Lehrpersonen, die Fachpersonen der schulischen Dienste und der Tagesstrukturen an den öffentlichen Schulen der Gemeinden; die Bildungskommission oder der Gemeinderat für die Schulleitung der öffentlichen Schulen der Gemeinden; die Leiterin oder der Leiter der zuständigen Dienststelle beziehungsweise andere vom Regierungsrat bezeichnete Organe für die Lehrpersonen an den öffentlichen Schulen des Kantons.
+
+<sup>2</sup> Die Leiterin oder der Leiter der Dienststelle kann einer Abteilungsleiterin oder einem Abteilungsleiter die Begründung, die Änderung und die Beendigung von Arbeitsverhältnissen der Abteilung übertragen, wenn es organisatorisch zweckmässig ist. \*
 
 ###### § 67 Zuständige Behörde für die übrigen personalrechtlichen Entscheide
 
-<sup>1</sup> Die gemäss § 66 zuständige Behörde ist auch für die übrigen personalrechtlichen Entscheide zuständig.
+<sup>1</sup> Die gemäss § 66 zuständige Behörde ist auch für die übrigen personalrechtlichen Entscheide zuständig. Eine Übertragung der Zuständigkeit nach § 66 Absatz 2 ist möglich. \*
 
-<sup>2</sup> Wurde die oder der Angestellte durch den Regierungsrat gewählt, ist die Vorsteherin oder der Vorsteher des Departementes, dessen Dienstaufsicht die oder der Angestellte untersteht, für die übrigen personalrechtlichen Entscheide zuständig. Personalrechtliche Entscheide im Sinn von § 70 Absatz 1 erlässt der Regierungsrat.
+<sup>2</sup> Wurde die oder der Angestellte durch den Regierungsrat angestellt, ist die Vorsteherin oder der Vorsteher des Departementes, dessen Dienstaufsicht die oder der Angestellte untersteht, für die übrigen personalrechtlichen Entscheide zuständig. Personalrechtliche Entscheide im Sinn von § 70 Absatz 1 erlässt der Regierungsrat. \*
 
 <sup>3</sup> Wurde die oder der Angestellte von einem gesetzgebenden Organ gewählt, ist die oberste Dienstaufsichtsbehörde für die übrigen personalrechtlichen Entscheide zuständig. Ist der Regierungsrat oberste Dienstaufsichtsbehörde, gilt Absatz 2. Für die der Staatskanzlei administrativ zugeordneten Funktionen ist der Staatsschreiber oder die Staatsschreiberin zuständig. Für die dem Kantonsgericht unterstellten Gerichte und Organisationseinheiten gilt die Verordnung des Kantonsgerichtes. \*
 
@@ -676,9 +731,15 @@ Es gelten folgende Abweichungen:
 
 <sup>4</sup> Der Regierungsrat regelt das Nähere.
 
+###### § 69a \* Schlichtungsstellen der übrigen Gemeinwesen
+
+<sup>1</sup> Die übrigen Gemeinwesen können für sämtliche Streitigkeiten aus ihren Arbeitsverhältnissen eigene Schlichtungsstellen vorsehen.
+
+<sup>2</sup> Die Einleitung des Verfahrens vor einer Schlichtungsstelle nach Absatz 1 unterbricht allfällige Rechtsmittelfristen.
+
 ###### § 70 \* Beschwerde gegen personalrechtliche Entscheide der Verwaltungsbehörden
 
-<sup>1</sup> Personalrechtliche Entscheide, durch die ein Arbeitsverhältnis beendet oder umgestaltet wird, können mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden. Das Kantonsgericht prüft auch das Ermessen.
+<sup>1</sup> Personalrechtliche Entscheide, durch die ein Arbeitsverhältnis einseitig geändert oder beendet wird, können mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden. Das Kantonsgericht prüft auch das Ermessen. \*
 
 <sup>2</sup> Andere personalrechtliche Entscheide können beim Regierungsrat mit Verwaltungsbeschwerde angefochten werden. Der Beschwerdeentscheid ist mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht anfechtbar.
 
@@ -686,29 +747,31 @@ Es gelten folgende Abweichungen:
 
 <sup>1</sup> Personalrechtliche Entscheide des Kantonsgerichtes und solche der ihm unterstellten Gerichte und Organisationseinheiten können beim Kantonsgericht mit Verwaltungsgerichtsbeschwerde angefochten werden. Das Kantonsgericht überprüft auch das Ermessen.
 
-###### § 72 Gerichtliche Entscheide über Beschwerden gegen die Umgestaltung oder die Beendigung des Arbeitsverhältnisses
+###### § 72 Gerichtliche Entscheide über Beschwerden gegen die einseitige Änderung oder die Beendigung des Arbeitsverhältnisses \*
 
-<sup>1</sup> Hält eine gerichtliche Beschwerdeinstanz einen Entscheid über die Umgestaltung oder die Beendigung eines Arbeitsverhältnisses für rechtswidrig, erlässt sie einen entsprechenden Feststellungsentscheid.
+<sup>1</sup> Hält eine gerichtliche Beschwerdeinstanz einen Entscheid über die einseitige Änderung oder die Beendigung eines Arbeitsverhältnisses für rechtswidrig, erlässt sie einen entsprechenden Feststellungsentscheid und legt die durch das Gemeinwesen zu leistende Entschädigung gemäss § 25a fest. \*
 
-<sup>2</sup> Ändert die zuständige Behörde in der Folge ihren Entscheid nicht, hat die oder der Betroffene Anspruch auf Ersatz des entstandenen Schadens.
+<sup>2</sup> … \*
 
 <sup>3</sup> Vorbehalten bleibt die Nichtigkeit einer Beendigung zur Unzeit.
 
 ###### § 73 Aufschiebende Wirkung
 
-<sup>1</sup> Beschwerden gegen die Umgestaltung oder Beendigung eines Arbeitsverhältnisses, die an eine gerichtliche Beschwerdeinstanz gerichtet sind, haben keine aufschiebende Wirkung.
+<sup>1</sup> Beschwerden gegen die einseitige Änderung oder gegen die Beendigung eines Arbeitsverhältnisses, die an eine gerichtliche Beschwerdeinstanz gerichtet sind, haben keine aufschiebende Wirkung. \*
 
 <sup>2</sup> Bei anderen Beschwerden sind die Vorschriften des Gesetzes über die Verwaltungsrechtspflege betreffend die aufschiebende Wirkung anzuwenden.
 
-###### § 74 Amtliche Kosten
+###### § 74 Amtliche Kosten und Vertretungskosten \*
 
 <sup>1</sup> Die amtlichen Kosten werden in einem personalrechtlichen Beschwerdeverfahren um die Hälfte ermässigt.
+
+<sup>1<sup>bis</sup></sup> Im Beschwerdeverfahren nach § 70 Absatz 1 wird der obsiegenden Partei zulasten des Gemeinwesens, dem die Vorinstanz angehört, eine angemessene Vergütung für ihre Vertretungskosten zugesprochen. \*
 
 <sup>2</sup> Vorbehalten bleiben Fälle mutwilliger Beschwerdeführung.
 
 ###### § 75 Klage
 
-<sup>1</sup> Im Klageverfahren beurteilt das Kantonsgericht Vermögensansprüche aus öffentlich-rechtlichen Arbeitsverhältnissen sowie Streitsachen aus öffentlichen Arbeitsverhältnissen, die mit öffentlich-rechtlichem Vertrag begründet worden sind.
+<sup>1</sup> Im Klageverfahren beurteilt das Kantonsgericht vermögensrechtliche Ansprüche aus öffentlich-rechtlichen Arbeitsverhältnissen. \*
 
 # 10 Übergangs- und Schlussbestimmungen
 
@@ -716,29 +779,29 @@ Es gelten folgende Abweichungen:
 
 <sup>1</sup> Aufgehoben werden:
 
-- a. Gesetz über das öffentlich-rechtliche Dienstverhältnis (Personalgesetz) vom 13. September 1988[^11],
-- b. die §§ 67 Absatz 1, 67a–70, 72–77, 80–82, 84–94, 96–98, 126 Absatz 1 Ziffer 4 und 146 Absatz 1d des Erziehungsgesetzes vom 28. Oktober 1953[^12].
+- a. Gesetz über das öffentlich-rechtliche Dienstverhältnis (Personalgesetz) vom 13. September 1988[^13],
+- b. die §§ 67 Absatz 1, 67a–70, 72–77, 80–82, 84–94, 96–98, 126 Absatz 1 Ziffer 4 und 146 Absatz 1d des Erziehungsgesetzes vom 28. Oktober 1953[^14].
 
 ###### § 77 Änderung von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^13] geändert:
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^15] geändert:
 
-- a. Stimmrechtsgesetz vom 25. Oktober 1988[^14],
-- b. Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995[^15],
-- c. Haftungsgesetz vom 13. September 1988[^16],
-- d. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^17],
-- e. Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970[^18],
-- f. Besoldungsordnung für das Staatspersonal vom 29. November 1988[^19],
-- g. Gemeindegesetz vom 9. Oktober 1962[^20],
-- h. Grundbuch-Gesetz vom 14. Juli 1930[^21],
-- i. Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973[^22],
-- k. Gesetz über die Gerichtsorganisation vom 28. Januar 1913[^23],
-- l. Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz vom 29. Juni 1998[^24],
-- m. Erziehungsgesetz vom 28. Oktober 1953[^25],
-- n. Gesetz über den Feuerschutz vom 5. November 1957[^26],
-- o. Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7. September 1992[^27],
-- p. Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung vom 7. September 1992[^28],
-- q. Sozialhilfegesetz vom 24. Oktober 1989[^29].
+- a. Stimmrechtsgesetz vom 25. Oktober 1988[^16],
+- b. Gesetz über die Organisation von Regierung und Verwaltung (Organisationsgesetz) vom 13. März 1995[^17],
+- c. Haftungsgesetz vom 13. September 1988[^18],
+- d. Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^19],
+- e. Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden (Behördengesetz) vom 17. November 1970[^20],
+- f. Besoldungsordnung für das Staatspersonal vom 29. November 1988[^21],
+- g. Gemeindegesetz vom 9. Oktober 1962[^22],
+- h. Grundbuch-Gesetz vom 14. Juli 1930[^23],
+- i. Gesetz über die öffentlichen Beurkundungen (Beurkundungsgesetz) vom 18. September 1973[^24],
+- k. Gesetz über die Gerichtsorganisation vom 28. Januar 1913[^25],
+- l. Gesetz über die Schlichtungsstelle nach dem eidgenössischen Gleichstellungsgesetz vom 29. Juni 1998[^26],
+- m. Erziehungsgesetz vom 28. Oktober 1953[^27],
+- n. Gesetz über den Feuerschutz vom 5. November 1957[^28],
+- o. Gesetz über die Einführung des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 7. September 1992[^29],
+- p. Gesetz über die Einführung des Bundesgesetzes über die Invalidenversicherung vom 7. September 1992[^30],
+- q. Sozialhilfegesetz vom 24. Oktober 1989[^31].
 
 ###### § 78 Beamte und Beamtinnen
 
@@ -750,9 +813,7 @@ Es gelten folgende Abweichungen:
 
 <sup>1</sup> Entscheide nach bisherigem Recht bleiben bis zu ihrem Widerruf oder ihrer Abänderung in Kraft.
 
-###### § 80 Hängige Verfahren
-
-<sup>1</sup> Für Verfahren, die bei Inkrafttreten dieses Gesetzes noch nicht durch rechtskräftigen Entscheid abgeschlossen sind, gelten in Bezug auf das Verfahren, die Zuständigkeit und den Rechtsschutz die bisherigen Bestimmungen.
+###### § 80 \* …
 
 ###### § 81 Vollzug
 
@@ -762,19 +823,25 @@ Es gelten folgende Abweichungen:
 
 ###### § 81a \* Übergangsbestimmung der Änderung vom 9. September 2013
 
-<sup>1</sup> Die §§ 65–67 und 70–72c der Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999[^30] sind in den reglementarischen Kassenbestimmungen der Luzerner Pensionskasse solange unverändert weiterzuführen, wie Versicherte der Luzerner Pensionskasse noch Ansprüche daraus ableiten können.
+<sup>1</sup> Die §§ 65–67 und 70–72c der Verordnung über die Luzerner Pensionskasse vom 11. Mai 1999[^32] sind in den reglementarischen Kassenbestimmungen der Luzerner Pensionskasse solange unverändert weiterzuführen, wie Versicherte der Luzerner Pensionskasse noch Ansprüche daraus ableiten können.
 
-<sup>2</sup> Die bei Inkrafttreten der Änderung von § 63 Absatz 3c amtierenden Mitglieder des Vorstandes der Luzerner Pensionskasse sowie die bei Inkrafttreten der Änderung von § 63 Absatz 3d amtierende Präsidentin können ihre Funktionen bis zum Ablauf ihrer Amtsdauer am 30. Juni 2015 ausüben.
+<sup>2</sup> … \*
 
-###### § 81b \* Übergangsbestimmungen der Änderung vom 1. Dezember 2014
+###### § 81b \* …
 
-<sup>1</sup> Die vor dem 1. Juli 2015 zugesprochenen Zulagen gemäss § 35 enden mit Ablauf ihrer Befristung, spätestens aber am 29. Februar 2016 beziehungsweise bei Lehrpersonen und Fachpersonen der schulischen Dienste am 31. Juli 2016.
+###### § 81c \* Übergangsbestimmungen der Änderung vom 1. Januar 2026
+
+<sup>1</sup> Für Anstellungsverhältnisse, die durch Wahl und deren Annahme begründet wurden, bleiben die bestehenden Wahlurkunden gültig. Die Überführung in einen öffentlich-rechtlichen Vertrag erfolgt bei einer allfälligen Anpassung des Anstellungsverhältnisses.
+
+<sup>2</sup> Öffentlich-rechtliche rechtsfähige Anstalten und Körperschaften, für die gemäss § 1 Absatz 4<sup>bis</sup> das Personalrecht neu vollumfänglich anwendbar ist, haben ihre Anstellungsverhältnisse bis am 1. Januar 2027 anzupassen.
+
+<sup>3</sup> Für Verfahren, die bei Inkrafttreten dieses Gesetzes noch nicht durch rechtskräftigen Entscheid abgeschlossen sind, gelten in Bezug auf das Verfahren, die Zuständigkeit und den Rechtsschutz die bisherigen Bestimmungen.
 
 ###### § 82 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^31]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^33]
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^32]
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^34]
 
 K 2001 1707 | G 2002 305
 
@@ -785,9 +852,25 @@ K 2001 1707 | G 2002 305
 | Erlass | 26.06.2001 | 01.01.2003 | Erstfassung | K 2001 1707 \| G 2002 305 |
 | § 1 Abs. 4 | 26.01.2009 | 01.08.2010 | geändert | G 2010 65 |
 | § 1 Abs. 4 | 18.02.2019 | 01.08.2020 | geändert | G 2019-017 |
+| § 1 Abs. 4 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 1 Abs. 4<sup>bis</sup> | 20.10.2025 | 01.01.2026 | eingefügt | G 2026-004 |
 | § 1 Abs. 5 | 12.09.2011 | 01.01.2012 | geändert | G 2011 281 |
+| § 1 Abs. 5 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 1 Abs. 6 | 11.09.2006 | 01.01.2008 | geändert | G 2007 95 |
+| § 1 Abs. 6 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 2 Abs. 1, b. | 20.10.2025 | 01.01.2026 | aufgehoben | G 2026-004 |
+| § 8 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 8 Abs. 2 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 8 Abs. 3 | 20.10.2025 | 01.01.2026 | aufgehoben | G 2026-004 |
+| § 11 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 12 | 20.10.2025 | 01.01.2026 | Titel geändert | G 2026-004 |
+| § 12 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 12a | 10.09.2018 | 01.01.2019 | eingefügt | G 2018-060 |
+| § 12a | 20.10.2025 | 01.01.2026 | Titel geändert | G 2026-004 |
+| § 15 Abs. 1, b. | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 17 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 21 | 20.10.2025 | 01.01.2026 | Titel geändert | G 2026-004 |
+| § 21 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 22 Abs. 1 | 10.09.2018 | 01.01.2019 | geändert | G 2018-060 |
 | § 22 Abs. 2 | 10.09.2018 | 01.01.2019 | geändert | G 2018-060 |
 | § 22 Abs. 3 | 06.04.2009 | 01.07.2009 | geändert | G 2009 167 |
@@ -797,6 +880,9 @@ K 2001 1707 | G 2002 305
 | § 25 Abs. 3, d. | 10.09.2018 | 01.01.2019 | geändert | G 2018-060 |
 | § 25 Abs. 4 | 10.09.2018 | 01.01.2019 | geändert | G 2018-060 |
 | § 25 Abs. 6 | 10.09.2018 | 01.01.2019 | eingefügt | G 2018-060 |
+| § 25a | 20.10.2025 | 01.01.2026 | eingefügt | G 2026-004 |
+| § 27a | 20.10.2025 | 01.01.2026 | eingefügt | G 2026-004 |
+| § 27b | 20.10.2025 | 01.01.2026 | eingefügt | G 2026-004 |
 | § 30a | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 281 |
 | § 31 | 12.09.2011 | 01.01.2012 | geändert | G 2011 281 |
 | § 32 | 12.09.2011 | 01.01.2012 | geändert | G 2011 281 |
@@ -804,23 +890,54 @@ K 2001 1707 | G 2002 305
 | § 34 | 12.09.2011 | 01.01.2012 | aufgehoben | G 2011 281 |
 | § 35 | 01.12.2014 | 01.07.2015 | geändert | G 2015 52 |
 | § 36 | 12.09.2011 | 01.01.2012 | geändert | G 2011 281 |
+| Titel 6.3 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 37 Abs. 3 | 20.10.2025 | 01.01.2026 | eingefügt | G 2026-004 |
 | § 42 | 11.03.2013 | 01.01.2014 | geändert | G 2013 223 |
+| § 44 | 20.10.2025 | 01.01.2026 | Titel geändert | G 2026-004 |
+| § 44 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 44 Abs. 2 | 20.10.2025 | 01.01.2026 | eingefügt | G 2026-004 |
 | § 46a | 07.11.2016 | 01.03.2017 | eingefügt | G 2017-001 |
 | § 52 Abs. 4 | 07.11.2016 | 01.03.2017 | eingefügt | G 2017-001 |
+| § 56a | 20.10.2025 | 01.01.2026 | eingefügt | G 2026-004 |
 | § 63 | 09.09.2013 | 01.01.2014 | geändert | G 2013 582 |
+| § 63 Abs. 2 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 63 Abs. 3, c. | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 63 Abs. 4 | 20.10.2025 | 01.01.2026 | aufgehoben | G 2026-004 |
 | § 63a | 09.09.2013 | 01.01.2014 | eingefügt | G 2013 582 |
 | § 63b | 09.09.2013 | 01.01.2014 | eingefügt | G 2013 582 |
+| § 65 Abs. 2 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 66 | 20.10.2025 | 01.01.2026 | Titel geändert | G 2026-004 |
+| § 66 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 66 Abs. 1, a. | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 66 Abs. 1, b. | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
+| § 66 Abs. 1, c. | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 66 Abs. 1, d. | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 66 Abs. 1, d. | 14.03.2016 | 01.08.2016 | geändert | G 2016 73 |
 | § 66 Abs. 1, d. | 30.10.2017 | 01.02.2018 | geändert | G 2018-004 |
+| § 66 Abs. 1, d. | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 66 Abs. 2 | 20.10.2025 | 01.01.2026 | eingefügt | G 2026-004 |
+| § 67 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 67 Abs. 2 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 67 Abs. 3 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 67 Abs. 3 | 10.05.2021 | 01.09.2021 | geändert | G 2021-054 |
 | § 68 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
+| § 69a | 20.10.2025 | 01.01.2026 | eingefügt | G 2026-004 |
 | § 70 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
+| § 70 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
 | § 71 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
+| § 72 | 20.10.2025 | 01.01.2026 | Titel geändert | G 2026-004 |
+| § 72 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 72 Abs. 2 | 20.10.2025 | 01.01.2026 | aufgehoben | G 2026-004 |
+| § 73 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 74 | 20.10.2025 | 01.01.2026 | Titel geändert | G 2026-004 |
+| § 74 Abs. 1<sup>bis</sup> | 20.10.2025 | 01.01.2026 | eingefügt | G 2026-004 |
+| § 75 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-004 |
+| § 80 | 20.10.2025 | 01.01.2026 | aufgehoben | G 2026-004 |
 | § 81a | 09.09.2013 | 01.01.2014 | eingefügt | G 2013 582 |
+| § 81a Abs. 2 | 20.10.2025 | 01.01.2026 | aufgehoben | G 2026-004 |
 | § 81b | 01.12.2014 | 01.07.2015 | eingefügt | G 2015 52 |
+| § 81b | 20.10.2025 | 01.01.2026 | aufgehoben | G 2026-004 |
+| § 81c | 20.10.2025 | 01.01.2026 | eingefügt | G 2026-004 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -865,36 +982,88 @@ K 2001 1707 | G 2002 305
 | 10.09.2018 | 01.01.2019 | § 25 Abs. 6 | eingefügt | G 2018-060 |
 | 18.02.2019 | 01.08.2020 | § 1 Abs. 4 | geändert | G 2019-017 |
 | 10.05.2021 | 01.09.2021 | § 67 Abs. 3 | geändert | G 2021-054 |
+| 20.10.2025 | 01.01.2026 | § 1 Abs. 4 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 1 Abs. 4<sup>bis</sup> | eingefügt | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 1 Abs. 5 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 1 Abs. 6 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 2 Abs. 1, b. | aufgehoben | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 8 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 8 Abs. 2 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 8 Abs. 3 | aufgehoben | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 11 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 12 | Titel geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 12 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 12a | Titel geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 15 Abs. 1, b. | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 17 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 21 | Titel geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 21 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 25a | eingefügt | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 27a | eingefügt | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 27b | eingefügt | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | Titel 6.3 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 37 Abs. 3 | eingefügt | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 44 | Titel geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 44 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 44 Abs. 2 | eingefügt | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 56a | eingefügt | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 63 Abs. 2 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 63 Abs. 3, c. | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 63 Abs. 4 | aufgehoben | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 65 Abs. 2 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 66 | Titel geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 66 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 66 Abs. 1, a. | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 66 Abs. 1, c. | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 66 Abs. 1, d. | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 66 Abs. 2 | eingefügt | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 67 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 67 Abs. 2 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 69a | eingefügt | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 70 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 72 | Titel geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 72 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 72 Abs. 2 | aufgehoben | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 73 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 74 | Titel geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 74 Abs. 1<sup>bis</sup> | eingefügt | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 75 Abs. 1 | geändert | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 80 | aufgehoben | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 81a Abs. 2 | aufgehoben | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 81b | aufgehoben | G 2026-004 |
+| 20.10.2025 | 01.01.2026 | § 81c | eingefügt | G 2026-004 |
 
 [^1]: GR 2001 429
 [^2]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurden in den §§ 1, 67 und 75 die Bezeichnungen «Obergericht» und «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^3]: SRL Nr. 260
-[^4]: SRL Nr. 730
-[^5]: SRL Nr. 885
-[^6]: SR 311.0
-[^7]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
-[^8]: SR 831.40
-[^9]: SR 832.20
-[^10]: SRL Nr. 40. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-[^11]: K 1988 1257 und G 1988 163 (SRL Nr. 51)
-[^12]: SRL Nr. 400
-[^13]: Die Erlassänderungen, die der Grosse Rat am 26. Juni 2001 zusammen mit dem Personalgesetz beschlossen hat, bilden gemäss § 77 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 2. November 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 329). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs verzichtet.
-[^14]: SRL Nr. 10
-[^15]: SRL Nr. 20
-[^16]: SRL Nr. 23
-[^17]: SRL Nr. 40
-[^18]: SRL Nr. 50
-[^19]: SRL Nr. 73
-[^20]: SRL Nr. 150
-[^21]: SRL Nr. 225
-[^22]: SRL Nr. 255
-[^23]: SRL Nr. 260
-[^24]: SRL Nr. 278
-[^25]: SRL Nr. 400
-[^26]: SRL Nr. 740
-[^27]: SRL Nr. 880
-[^28]: SRL Nr. 882
-[^29]: SRL Nr. 892
-[^30]: SRL Nr. 131
-[^31]: Der Regierungsrat setzte das Gesetz mit Beschluss vom 24. September 2002 in Kraft, und zwar für das Staatspersonal (inkl. Lehrpersonen der Schulen im Gesundheitswesen und im landwirtschaftlichen Bildungswesen) auf den 1. Januar 2003, für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2003 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2003 (K 2002 2587).
-[^32]: Die Referendumsfrist lief am 29. August 2001 unbenützt ab (K 2001 2239).
+[^3]: SRL Nr. 73
+[^4]: SRL Nr. 260
+[^5]: SRL Nr. 730
+[^6]: SRL Nr. 38
+[^7]: SRL Nr. 885
+[^8]: SR 311.0
+[^9]: Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007 (G 2007 33), wurde die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
+[^10]: SR 831.40
+[^11]: SR 832.20
+[^12]: SRL Nr. 40. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+[^13]: K 1988 1257 und G 1988 163 (SRL Nr. 51)
+[^14]: SRL Nr. 400
+[^15]: Die Erlassänderungen, die der Grosse Rat am 26. Juni 2001 zusammen mit dem Personalgesetz beschlossen hat, bilden gemäss § 77 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 2. November 2002 in der Gesetzessammlung veröffentlicht wurde (G 2002 329). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs verzichtet.
+[^16]: SRL Nr. 10
+[^17]: SRL Nr. 20
+[^18]: SRL Nr. 23
+[^19]: SRL Nr. 40
+[^20]: SRL Nr. 50
+[^21]: SRL Nr. 73
+[^22]: SRL Nr. 150
+[^23]: SRL Nr. 225
+[^24]: SRL Nr. 255
+[^25]: SRL Nr. 260
+[^26]: SRL Nr. 278
+[^27]: SRL Nr. 400
+[^28]: SRL Nr. 740
+[^29]: SRL Nr. 880
+[^30]: SRL Nr. 882
+[^31]: SRL Nr. 892
+[^32]: SRL Nr. 131
+[^33]: Der Regierungsrat setzte das Gesetz mit Beschluss vom 24. September 2002 in Kraft, und zwar für das Staatspersonal (inkl. Lehrpersonen der Schulen im Gesundheitswesen und im landwirtschaftlichen Bildungswesen) auf den 1. Januar 2003, für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2003 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2003 (K 2002 2587).
+[^34]: Die Referendumsfrist lief am 29. August 2001 unbenützt ab (K 2001 2239).
