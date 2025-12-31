@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "it"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/245020/it"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257231/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.100
 
 Ordinanza sulla polizia (OPol)
-del 21 giugno 2005 (stato 1 ottobre 2019)
+del 21 giugno 2005 (stato 1 gennaio 2026)
 
 emanata dal Governo il 21 giugno 2005
 visto l'art. 39 della legge sulla polizia1) del Cantone dei Grigioni del 20 ottobre 2004
@@ -98,8 +98,8 @@ Art. 7a *
 1
 Esistono i seguenti gradi:
 a)
-Gradi di quadro colonnello, tenente colonnello (ten col), maggiore (mag), capitano (cap), primo tenente (I ten), tenente (ten), aiutante capo (aiut capo), aiutante sottufficiale (aiut suff), sergente maggiore (sgtm), sergente con mansioni
-speciali (sgt cms)
+Gradi di quadro colonnello, tenente colonnello (ten col), maggiore (mag), capitano (cap), primo tenente (I ten), tenente (ten), aiutante capo (aiut capo),
+aiutante sottufficiale (aiut suff), sergente maggiore (sgtm), sergente con mansioni speciali (sgt cms)
 b)
 Gradi di truppa sergente (sgt), caporale (cpl), appuntato (app), agente (ag)
 2
@@ -372,16 +372,68 @@ Servizio delle attività informative
 1
 Al comandante di polizia compete la funzione di autorità di vigilanza ai sensi
 dell'articolo 82 della legge federale sulle attività informative5).
+Art. 32b *
+
+Gestione delle minacce
+1. Accordo di prestazioni
+1
+La Polizia cantonale può stipulare accordi di prestazioni con terzi al fine di adempiere i compiti che le competono in relazione alla gestione delle minacce.
+Art. 32c *
+2. Servizio specializzato GCM
+1
+Il servizio specializzato GCM dirige la gestione delle minacce.
+Art. 32d *
+3. Organo tecnico GCM
+1
+L'organo tecnico sostiene il servizio specializzato GCM nella costituzione e nello
+sviluppo della gestione delle minacce. Esso viene diretto dal servizio specializzato
+GCM.
+2
+L'organo tecnico è composto da un membro ciascuno delle seguenti autorità:
+a)
+Polizia cantonale;
+b)
+Procura pubblica;
+c)
+Autorità di protezione dei minori e degli adulti;
+d)
+Ufficio per l'esecuzione giudiziaria;
+e)
+Ufficio della migrazione e del diritto civile;
+f)
+Ufficio cantonale del servizio sociale;
+g)
+Servizi psichiatrici dei Grigioni.
+3)
+4)
+5)
+
+8
+
+CSC 613.000
+CSC 613.000
+RS 121
+
+613.100
+3
+4
+
+I membri vengono designati dalla rispettiva autorità.
+L'organo tecnico può coinvolgere altre persone.
 
 5a. Misure *
 Art. 33
-Misure di polizia *
+
+Competenza
+1. Misure di polizia *
 1
 Un ufficiale di polizia decide in merito alle seguenti misure previste dalla legge
 sulla polizia6): *
 a) * fermo conformemente all'articolo 9 capoverso 4;
+abis) * divieto di accedere ad aree determinate conformemente all'articolo 12a;
 b) * custodia di polizia conformemente all'articolo 15;
-c) * intervento in caso di violenza domestica conformemente all'articolo 16;
+c) * misure particolari contro la violenza, le minacce o le insidie conformemente
+all'articolo 16;
 d) * perquisizione di spazi non pubblici conformemente all'articolo 20;
 e) * …
 f) * sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni al di fuori di un procedimento penale conformemente all'articolo 22d.
@@ -390,24 +442,9 @@ g) * …
 …*
 3
 …*
-
-3)
-4)
-5)
-6)
-
-8
-
-CSC 613.000
-CSC 613.000
-RS 121
-CSC 613.000
-
-613.100
 Art. 33a *
 
-Misure del Concordato sulle misure contro la violenza in occasione
-di manifestazioni sportive *
+2. Misure del Concordato sulle misure contro la violenza in occasione di manifestazioni sportive *
 1
 Il comandante di polizia è l'autorità competente conformemente all'articolo 3a e all'articolo 3b capoverso 2 del Concordato sulle misure contro la violenza in
 occasione di manifestazioni sportive7). *
@@ -426,11 +463,22 @@ aree vietate conformemente all'articolo 4 e all'articolo 5 del Concordato;
 b)
 obbligo di presentarsi alla polizia conformemente all'articolo 6 e all'articolo 7
 del Concordato;
+6)
+7)
+
+CSC 613.000
+CSC 613.180
+
+9
+
+613.100
 c)
+
 fermo preventivo di polizia conformemente all'articolo 8 e all'articolo 9 del
 Concordato.
+
 Art. 33b *
-Provvedimenti previsti dal Codice di procedura penale *
+3. Provvedimenti previsti dal Codice di procedura penale *
 1
 La Polizia cantonale stabilisce quali agenti di polizia possono interrogare dei testimoni su incarico della Procura pubblica.
 2
@@ -443,6 +491,22 @@ b)
 osservazione conformemente all'articolo 282 capoverso 1;
 c)
 indagine in incognito conformemente all'articolo 298b capoverso 1.
+Art. 33c *
+Comunicazione
+1
+La Polizia cantonale comunica misure contro la violenza, le minacce o le insidie alle seguenti autorità:
+a)
+all'autorità di protezione dei minori e degli adulti, se sono interessati minori
+oppure se entrano in considerazione misure di protezione degli adulti;
+b)
+all'Ufficio della migrazione e del diritto civile, se entrano in considerazione
+misure di diritto degli stranieri o in materia d'asilo;
+c)
+alle autorità scolastiche, se ciò è necessario per la protezione di bambini e
+adolescenti soggetti all'obbligo scolastico;
+d)
+agli organi di polizia di altri Cantoni, se ciò è necessario per l'esecuzione della
+misura disposta.
 Art. 34 *
 
 …
@@ -452,21 +516,21 @@ Art. 34a *
 Sorveglianza con acquisizione di immagini e audio senza identificazione di persone
 1
 La Polizia cantonale può sorvegliare luoghi accessibili al pubblico con l'acquisizione di immagini e audio, se ciò non comporta il rilevamento di dati personali.
-
-7)
-8)
-
-CSC 613.180
-RS 312.0
-
-9
-
-613.100
 Art. 34b *
 Sorveglianza nascosta di luoghi accessibili al pubblico
 1
 Misure ai sensi dell'articolo 22a della legge sulla polizia9) vengono disposte al fine
 di identificare reati o gli autori di reati.
+
+8)
+9)
+
+10
+
+RS 312.0
+CSC 613.000
+
+613.100
 Art. 34c *
 Acquisizione di informazioni e sorveglianza riferite a un intervento
 1
@@ -502,26 +566,24 @@ Se il servizio si svolge armato o al fine di attuare una misura secondo l'artico
 polizia con attestato professionale federale. *
 3
 Fanno stato le stesse disposizioni transitorie valide per l'introduzione dell'esame federale di professione.12)
-9)
-
-CSC 613.000
-CSC 613.000
-11)
-CSC 613.000
-12)
-Art. 30 del regolamento dell'ISP sull'esame professionale per agenti di polizia, approvato
-dal DFE
-10)
-
-10
-
-613.100
 Art. 36
 Definizione della polizia comunale
 1
 Gli organi di polizia comunale devono essere definiti come tali e devono essere
 chiaramente distinguibili dalla Polizia cantonale per quanto riguarda la scritta sui
 veicoli e l'uniforme. Il comandante di polizia decide in merito ad eccezioni.
+10)
+
+CSC 613.000
+CSC 613.000
+12)
+Art. 30 del regolamento dell'ISP sull'esame professionale per agenti di polizia, approvato
+dal DFE
+11)
+
+11
+
+613.100
 Art. 36a *
 Procedura della multa disciplinare
 1
@@ -554,27 +616,10 @@ Art. 38 *
 
 …
 
-Art. 39
-Dati riguardo a persone pronte all’uso della violenza
-1
-I dati riguardo a persone pronte all'uso della violenza secondo l'articolo 28 della
-legge sulla polizia15) vengono elaborati se vi sono indizi riguardo alla commissione,
-alla minaccia o alla ripetizione di un reato indirizzato in particolare contro l'integrità
-fisica, la vita e la libertà. *
-2
-…*
+Art. 39 *
 
-13)
+…
 
-CSC 613.000
-CSC 350.000
-15)
-CSC 613.000
-14)
-
-11
-
-613.100
 Art. 40
 Accesso ai dati
 1
@@ -584,14 +629,23 @@ I collaboratori della Polizia cantonale hanno accesso ai dati nella misura in cu
 Accessi a sistemi di elaborazione dati vengono protocollati. *
 Art. 41 *
 
+13)
+14)
+
+12
+
+CSC 613.000
+CSC 350.000
+
 …
 
+613.100
 Art. 42
 Diritto di presa in visione
 1
 Chiunque può prendere visione presso la Polizia cantonale dei dati che concernono
 la propria persona. Le restrizioni si conformano alla legge cantonale sulla protezione
-dei dati16).
+dei dati15).
 2
 Se sono salvati dati errati, la persona interessata può esigerne la correzione.
 3
@@ -610,23 +664,50 @@ La Polizia cantonale è responsabile per la conservazione e la cura dei dati. Es
 adotta le misure necessarie per proteggere i dati dall'accesso non autorizzato e dalla
 perdita.
 3
-La Polizia cantonale designa un incaricato della protezione dei dati.
+…*
+Art. 43a *
 
+Gestione delle minacce
+1. Sistema di elaborazione dati
+1
+La Polizia cantonale elabora i dati della gestione delle minacce in un proprio sistema di elaborazione dati.
+2
+Hanno accesso a questo sistema esclusivamente le persone che necessitano di queste informazioni per adempiere i compiti di polizia loro delegati. Il comandante di
+polizia stabilisce il diritto d'accesso in base al ruolo.
+3
+Se non viene aperto alcun caso, i dati vengono distrutti al più tardi dopo cinque anni. Negli altri casi, i dati devono essere distrutti al più tardi dieci anni dopo la chiusura del caso.
+Art. 43b *
+2. Riunione relativa al caso
+1
+Il servizio specializzato GCM designa le autorità, gli specialisti e le organizzazioni
+private che partecipano a una riunione relativa al caso.
+2
+Rende le persone interessate attente al loro obbligo di discrezione e alle conseguenze dell'inosservanza di tale obbligo. Le persone non soggette al segreto d'ufficio devono confermare mediante la loro firma l'osservanza dell'obbligo del segreto.
+3
+Il servizio specializzato GCM mette a verbale i risultati della riunione relativa al
+caso.
+4
+Può delegare la direzione della riunione relativa al caso a un'altra autorità.
+15)
+
+CSC 171.100
+
+13
+
+613.100
 8. Disposizioni finali
 Art. 44
 Entrata in vigore, abrogazione del diritto previgente
 1
-La presente ordinanza entra in vigore il 1° luglio 2005. Al contempo vengono abrogati il regolamento di servizio e d'organizzazione della Polizia cantonale del 24 agosto 198717) e il regolamento sul reclutamento e sulle promozioni della Polizia cantonale dei Grigioni del 27 ottobre 199818).
+La presente ordinanza entra in vigore il 1° luglio 2005. Al contempo vengono abrogati il regolamento di servizio e d'organizzazione della Polizia cantonale del 24 agosto 198716) e il regolamento sul reclutamento e sulle promozioni della Polizia cantonale dei Grigioni del 27 ottobre 199817).
 
 16)
-
-CSC 171.100
-AGS 1987, 1827 e modifiche secondo indice AGS
-18)
-AGS 1998, 4270 e AGS 2000, 4582
 17)
 
-12
+14
+
+AGS 1987, 1827 e modifiche secondo indice AGS
+AGS 1998, 4270 e AGS 2000, 4582
 
 613.100
 
@@ -918,7 +999,7 @@ Rimando AGS
 2018-024
 2018-024
 
-13
+15
 
 613.100
 Decisione
@@ -950,8 +1031,21 @@ Decisione
 24.09.2019
 24.09.2019
 24.09.2019
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
+16.12.2025
 
-14
+16
 
 Entrata in vigore
 01.01.2019
@@ -982,6 +1076,19 @@ Entrata in vigore
 01.10.2019
 01.10.2019
 01.10.2019
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Elemento
 Art. 34b
@@ -1012,6 +1119,19 @@ Art. 25 cpv. 2
 Art. 29
 Art. 29 cpv. 1
 Art. 29 cpv. 2
+Art. 32b
+Art. 32c
+Art. 32d
+Art. 33
+Art. 33 cpv. 1, abis)
+Art. 33 cpv. 1, c)
+Art. 33a
+Art. 33b
+Art. 33c
+Art. 39
+Art. 43 cpv. 3
+Art. 43a
+Art. 43b
 
 Cambiamento
 introduzione
@@ -1041,6 +1161,19 @@ modifica
 modifica
 modifica titolo
 modifica
+introduzione
+introduzione
+introduzione
+introduzione
+modifica titolo
+introduzione
+modifica
+modifica titolo
+modifica titolo
+introduzione
+abrogazione
+abrogazione
+introduzione
 introduzione
 
 Rimando AGS
@@ -1072,6 +1205,19 @@ Rimando AGS
 2019-022
 2019-022
 2019-022
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
 
 613.100
 
@@ -1121,23 +1267,23 @@ Art. 29
 Art. 29 cpv. 1
 Art. 29 cpv. 2
 Art. 32a
+Art. 32b
+Art. 32c
+Art. 32d
 Titolo 5a.
+Art. 33
 Art. 33
 Art. 33
 Art. 33 cpv. 1
 Art. 33 cpv. 1
 Art. 33 cpv. 1, a)
+Art. 33 cpv. 1, abis)
 Art. 33 cpv. 1, b)
+Art. 33 cpv. 1, c)
 Art. 33 cpv. 1, c)
 Art. 33 cpv. 1, c)
 Art. 33 cpv. 1, d)
 Art. 33 cpv. 1, e)
-Art. 33 cpv. 1, f)
-Art. 33 cpv. 1, f)
-Art. 33 cpv. 1, g)
-Art. 33 cpv. 1, g)
-Art. 33 cpv. 2
-Art. 33 cpv. 2
 
 Decisione
 21.06.2005
@@ -1184,22 +1330,22 @@ Decisione
 24.09.2019
 24.09.2019
 18.12.2018
+16.12.2025
+16.12.2025
+16.12.2025
 18.12.2018
 19.06.2007
 18.12.2018
+16.12.2025
 05.07.2011
 18.12.2018
 18.12.2018
+16.12.2025
 18.12.2018
 19.06.2007
 18.12.2018
+16.12.2025
 18.12.2018
-18.12.2018
-21.12.2010
-18.12.2018
-21.12.2010
-18.12.2018
-26.05.2015
 18.12.2018
 
 Entrata in vigore
@@ -1247,22 +1393,22 @@ Entrata in vigore
 01.10.2019
 01.10.2019
 01.01.2019
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2019
 01.07.2007
 01.01.2019
+01.01.2026
 01.07.2011
 01.01.2019
 01.01.2019
+01.01.2026
 01.01.2019
 01.07.2007
 01.01.2019
+01.01.2026
 01.01.2019
-01.01.2019
-01.01.2011
-01.01.2019
-01.01.2011
-01.01.2019
-21.05.2015
 01.01.2019
 
 Cambiamento
@@ -1311,21 +1457,21 @@ modifica
 introduzione
 introduzione
 introduzione
+introduzione
+introduzione
+introduzione
 modifica titolo
 modifica titolo
+modifica titolo
 modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-abrogazione
 modifica
 modifica
 introduzione
-abrogazione
-introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
 abrogazione
 
 Rimando AGS
@@ -1349,27 +1495,34 @@ Rimando AGS
 2019-022
 2019-022
 2018-024
+2025-072
+2025-072
+2025-072
 2018-024
 2018-024
+2025-072
 2018-024
 2018-024
+2025-072
 2018-024
 2018-024
+2025-072
 2018-024
-2018-024
-2010, 4815
-2018-024
-2010, 4815
-2018-024
-2015-018
 2018-024
 
-15
+17
 
 613.100
 Elemento
+Art. 33 cpv. 1, f)
+Art. 33 cpv. 1, f)
+Art. 33 cpv. 1, g)
+Art. 33 cpv. 1, g)
+Art. 33 cpv. 2
+Art. 33 cpv. 2
 Art. 33 cpv. 3
 Art. 33 cpv. 3
+Art. 33a
 Art. 33a
 Art. 33a
 Art. 33a cpv. 1
@@ -1382,7 +1535,9 @@ Art. 33a cpv. 3
 Art. 33a cpv. 4
 Art. 33b
 Art. 33b
+Art. 33b
 Art. 33b cpv. 2
+Art. 33c
 Art. 34
 Art. 34a
 Art. 34b
@@ -1392,18 +1547,29 @@ Art. 34e
 Art. 35 cpv. 2
 Art. 36a
 Art. 38
+Art. 39
 Art. 39 cpv. 1
 Art. 39 cpv. 2
 Art. 40 cpv. 2
 Art. 41
+Art. 43 cpv. 3
+Art. 43a
+Art. 43b
 
-16
+18
 
 Decisione
+21.12.2010
+18.12.2018
+21.12.2010
+18.12.2018
+26.05.2015
+18.12.2018
 26.05.2015
 18.12.2018
 19.06.2007
 18.12.2018
+16.12.2025
 21.12.2010
 26.05.2015
 26.05.2015
@@ -1414,6 +1580,9 @@ Decisione
 18.12.2018
 21.12.2010
 18.12.2018
+16.12.2025
+18.12.2018
+16.12.2025
 18.12.2018
 18.12.2018
 18.12.2018
@@ -1423,17 +1592,27 @@ Decisione
 18.12.2018
 18.12.2018
 18.12.2018
+16.12.2025
 18.12.2018
 18.12.2018
 18.12.2018
 18.12.2018
-18.12.2018
+16.12.2025
+16.12.2025
+16.12.2025
 
 Entrata in vigore
+01.01.2011
+01.01.2019
+01.01.2011
+01.01.2019
+21.05.2015
+01.01.2019
 21.05.2015
 01.01.2019
 01.07.2007
 01.01.2019
+01.01.2026
 01.01.2011
 21.05.2015
 21.05.2015
@@ -1444,6 +1623,9 @@ Entrata in vigore
 01.01.2019
 01.01.2011
 01.01.2019
+01.01.2026
+01.01.2019
+01.01.2026
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1453,16 +1635,26 @@ Entrata in vigore
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2026
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
-01.01.2019
+01.01.2026
+01.01.2026
+01.01.2026
 
 Cambiamento
+modifica
+modifica
 introduzione
 abrogazione
 introduzione
+abrogazione
+introduzione
+abrogazione
+introduzione
+modifica titolo
 modifica titolo
 modifica
 modifica
@@ -1474,6 +1666,8 @@ abrogazione
 introduzione
 introduzione
 modifica titolo
+modifica titolo
+introduzione
 introduzione
 abrogazione
 introduzione
@@ -1484,15 +1678,26 @@ introduzione
 modifica
 introduzione
 abrogazione
+abrogazione
 modifica
 abrogazione
 introduzione
 abrogazione
+abrogazione
+introduzione
+introduzione
 
 Rimando AGS
+2010, 4815
+2018-024
+2010, 4815
+2018-024
+2015-018
+2018-024
 2015-018
 2018-024
 2018-024
+2025-072
 2010, 4815
 2015-018
 2015-018
@@ -1503,6 +1708,9 @@ Rimando AGS
 2018-024
 2010, 4815
 2018-024
+2025-072
+2018-024
+2025-072
 2018-024
 2018-024
 2018-024
@@ -1512,8 +1720,11 @@ Rimando AGS
 2018-024
 2018-024
 2018-024
+2025-072
 2018-024
 2018-024
 2018-024
 2018-024
-2018-024
+2025-072
+2025-072
+2025-072

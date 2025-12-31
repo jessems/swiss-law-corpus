@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "rm"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/245020/rm"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257231/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.100
 
 Ordinaziun da polizia (OPol)
-dals 21-06-2005 (versiun dals 01-10-2019)
+dals 21-06-2005 (versiun dals 01-01-2026)
 
 sa basond sin l'art. 39 da la lescha da polizia dal chantun Grischun dals 20 d'october
 20041)
@@ -420,25 +420,27 @@ Servetsch d'infurmaziun
 1
 La cumandanta u il cumandant da polizia exequescha la surveglianza ierarchica en
 il senn da l'artitgel 82 da la lescha federala davart il servetsch d'infurmaziun5).
+Art. 32b *
 
-5a. Mesiras *
-Art. 33
-Mesiras polizialas *
+Management da smanatschas
+1. cunvegna da prestaziun
 1
-Davart las suandantas mesiras da la lescha da polizia6) decida in'uffiziera u in
-uffizier da polizia: *
-a) * fermar tenor l'artitgel 9 alinea 4;
-b) * fermanza da polizia tenor l'artitgel 15;
-c) * intervenziun en cas da violenza a chasa tenor l'artitgel 16;
-d) * perquirir localitads betg publicas tenor l'artitgel 20;
-e) * …
-f) * survegliar la correspundenza per posta ed il traffic da telecommunicaziun
-ordaifer proceduras penalas tenor l'artitgel 22d.
+Per ademplir sias incumbensas en il rom dal management da smanatschas, po la
+Polizia chantunala concluder cunvegnas da prestaziun cun terzs.
+Art. 32c *
+2. Post spezialisà MCS
+1
+Il Post spezialisà MCS maina il management da smanatschas.
+Art. 32d *
+3. gremi spezialisà MCS
+1
+Il gremi spezialisà gida il Post spezialisà MCS ad installar ed a sviluppar vinavant
+il management da smanatschas. El vegn manà dal Post spezialisà MCS.
+
 2)
 3)
 4)
 5)
-6)
 
 8
 
@@ -446,9 +448,49 @@ DG 613.000
 DG 613.000
 DG 613.000
 CS 121
-DG 613.000
 
 613.100
+2
+
+Al gremi spezialisà appartegna mintgamai ina commembra u in commember da las
+suandantas autoritads:
+a)
+da la Polizia chantunala;
+b)
+da la Procura publica;
+c)
+da l'Autoritad per la protecziun d'uffants e da creschids;
+d)
+da l'Uffizi per l'execuziun giudiziala;
+e)
+da l'Uffizi da migraziun e da dretg civil;
+f)
+da l'Uffizi chantunal dal servetsch social;
+g)
+dals Servetschs psichiatrics dal Grischun.
+3
+Las commembras ed ils commembers vegnan mintgamai designads da las
+autoritads respectivas.
+4
+Il gremi spezialisà po consultar ulteriuras persunas.
+
+5a. Mesiras *
+Art. 33
+
+Cumpetenza
+1. mesiras polizialas *
+1
+Davart las suandantas mesiras da la lescha da polizia6) decida in'uffiziera u in
+uffizier da polizia: *
+a) * fermar tenor l'artitgel 9 alinea 4;
+abis) * exclusiun tenor l'artitgel 12a;
+b) * fermanza da polizia tenor l'artitgel 15;
+c) * mesiras spezialas cunter violenza, smanatschas u persecuziuns tenor
+l'artitgel 16;
+d) * perquirir localitads betg publicas tenor l'artitgel 20;
+e) * …
+f) * survegliar la correspundenza per posta ed il traffic da telecommunicaziun
+ordaifer proceduras penalas tenor l'artitgel 22d.
 g) * …
 2
 …*
@@ -456,7 +498,7 @@ g) * …
 …*
 Art. 33a *
 
-Mesiras dal concordat davart las mesiras cunter la violenza a
+2. mesiras dal Concordat davart las mesiras cunter la violenza a
 chaschun d'occurrenzas da sport *
 1
 La cumandanta u il cumandant da polizia è l'autoritad cumpetenta tenor ils artitgels
@@ -464,6 +506,15 @@ La cumandanta u il cumandant da polizia è l'autoritad cumpetenta tenor ils arti
 d'occurrenzas da sport7). *
 a) * …
 b) * …
+6)
+7)
+
+DG 613.000
+DG 613.180
+
+9
+
+613.100
 c) * …
 2
 …*
@@ -481,7 +532,7 @@ concordat;
 c)
 fermanza da polizia tenor l'artitgel 8 e l'artitgel 9 dal concordat.
 Art. 33b *
-Mesiras dal cudesch da procedura penala *
+3. mesiras dal Cudesch da procedura penala *
 1
 La polizia chantunala fixescha, tge polizistas e tge polizists che dastgan interrogar
 perditgas per incumbensa da la procura publica.
@@ -495,6 +546,24 @@ b)
 observaziun tenor l'artitgel 282 alinea 1;
 c)
 retschertga secreta tenor l'artitgel 298b alinea 1.
+Art. 33c *
+Communicaziun
+1
+La Polizia chantunala communitgescha mesiras cunter violenza, smanatschas u
+persecuziuns a las suandantas autoritads:
+a)
+a l'Autoritad per la protecziun d'uffants e da creschids, sche persunas
+minorennas èn pertutgadas u sche mesiras da la protecziun da creschids
+vegnan en dumonda;
+b)
+a l'Uffizi da migraziun e da dretg civil, sche mesiras dal dretg da persunas
+estras u dal dretg d'asil vegnan en dumonda;
+c)
+a las autoritads da scola, sche quai è necessari per proteger uffants e giuvenils
+ch'èn obligads d'ir a scola;
+d)
+als organs da polizia d'auters chantuns, sche quai è necessari per exequir las
+mesiras ordinadas.
 Art. 34 *
 
 …
@@ -504,14 +573,11 @@ Surveglianza visuala e sonora senza l'identificaziun da persunas
 1
 La polizia chantunala po survegliar lieus generalmain accessibels en moda visuala
 e sonora, sch'i na vegnan betg registradas uschia datas da persunas.
-
-7)
 8)
 
-DG 613.180
-CS 312.0
+10
 
-9
+CS 312.0
 
 613.100
 Art. 34b *
@@ -572,7 +638,7 @@ art. 30 dal reglament dal ISP davart l'examen professiunal per la polizista/per 
 approvà dal DFE
 10)
 
-10
+11
 
 613.100
 Art. 36
@@ -618,27 +684,10 @@ Art. 38 *
 
 …
 
-Art. 39
-Datas davart persunas ch'èn prontas d'utilisar violenza
-1
-Datas davart persunas ch'èn prontas d'utilisar violenza tenor l'artitgel 28 da la
-lescha da polizia15) vegnan elavuradas, sch'i dat indizis ch'i vegn commess,
-smanatschà u repetì in act chastiabel en spezial cunter il corp, cunter la vita e cunter
-la libertad. *
-2
-…*
+Art. 39 *
 
-13)
+…
 
-DG 613.000
-DG 350.000
-15)
-DG 613.000
-14)
-
-11
-
-613.100
 Art. 40
 Access a las datas
 1
@@ -647,6 +696,15 @@ datas, uschenavant che quai è necessari per ademplir las incumbensas da la poli
 giudiziala u da la polizia da segirezza.
 2
 Access a sistems da l'elavuraziun da datas vegnan protocollads. *
+13)
+14)
+
+12
+
+DG 613.000
+DG 350.000
+
+613.100
 Art. 41 *
 
 …
@@ -656,7 +714,7 @@ Dretg da prender invista
 1
 Tar la polizia chantunala ha mintga persuna il dretg da prender invista da las datas
 che concernan sasezza. Las restricziuns sa drizzan tenor la lescha chantunala davart
-la protecziun da datas16).
+la protecziun da datas15).
 2
 La persuna pertutgada po pretender che las datas vegnian rectifitgadas, sch'igl èn
 arcunadas datas faussas.
@@ -678,8 +736,45 @@ La polizia chantunala è responsabla per conservar e per tgirar las datas. Ella 
 las mesiras necessarias per proteger las datas cunter access nunautorisà e cunter
 perdita.
 3
-La polizia chantunala nominescha ina incumbensada u in incumbensà per la
-protecziun da datas.
+…*
+Art. 43a *
+
+Management da smanatschas
+1. sistem d'elavuraziun da datas
+1
+La Polizia chantunala elavura las datas dal management da smanatschas en in agen
+sistem d'elavuraziun da datas.
+2
+Access a quest sistem d'elavuraziun da datas survegnan mo las persunas che dovran
+questas infurmaziuns per ademplir las incumbensas polizialas delegadas ad ellas. La
+cumandanta u il cumandant da polizia definescha il dretg d'access tenor la rolla.
+3
+Sch'i na vegn betg avert in cas, vegnan las datas destruidas il pli tard suenter
+5 onns. En ils auters cas ston las datas vegnir destruidas il pli tard 10 onns suenter la
+terminaziun dal cas.
+Art. 43b *
+2. conferenza da cas
+1
+Il Post spezialisà MCS designescha las autoritads, las persunas spezialisadas e las
+organisaziuns privatas che participeschan ad ina conferenza da cas.
+
+15)
+
+DG 171.100
+
+13
+
+613.100
+2
+
+El renda attent las persunas participadas a lur obligaziun da discreziun ed a las
+consequenzas da l'inobservanza. Persunas che n'èn betg suttamessas al secret
+d'uffizi, ston confermar cun lur suttascripziun, ch'ellas observian l'obligaziun da
+discreziun.
+3
+Il Post spezialisà MCS protocollescha ils resultats da la conferenza da cas.
+4
+El po surdar ad in'autra autoritad l'incumbensa da manar la conferenza da cas.
 
 8. Disposiziuns finalas
 Art. 44
@@ -687,17 +782,16 @@ Entrada en vigur, aboliziun dal dretg vertent
 1
 Questa ordinaziun entra en vigur il 1. da fanadur 2005. A medem temp vegnan
 abolids il reglament da servetsch e d'organisaziun da la polizia chantunala dals
-24 d'avust 198717) ed il reglament da recrutaziun e da promoziun da la polizia
-chantunala dal Grischun dals 27 d'october 199818).
-16)
+24 d'avust 198716) ed il reglament da recrutaziun e da promoziun da la polizia
+chantunala dal Grischun dals 27 d'october 199817).
 
-DG 171.100
-CUL 1987, 1827 e midadas tenor il register da la CUL
-18)
-CUL 1998, 4270 e CUL 2000, 4582
+16)
 17)
 
-12
+14
+
+CUL 1987, 1827 e midadas tenor il register da la CUL
+CUL 1998, 4270 e CUL 2000, 4582
 
 613.100
 
@@ -989,7 +1083,7 @@ Publicaziun en la CUL
 2018-024
 2018-024
 
-13
+15
 
 613.100
 Conclus
@@ -1021,8 +1115,21 @@ Conclus
 24-09-2019
 24-09-2019
 24-09-2019
+16-12-2025
+16-12-2025
+16-12-2025
+16-12-2025
+16-12-2025
+16-12-2025
+16-12-2025
+16-12-2025
+16-12-2025
+16-12-2025
+16-12-2025
+16-12-2025
+16-12-2025
 
-14
+16
 
 Entrada en vigur
 01-01-2019
@@ -1053,6 +1160,19 @@ Entrada en vigur
 01-10-2019
 01-10-2019
 01-10-2019
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
 
 Element
 Art. 34b
@@ -1083,6 +1203,19 @@ Art. 25 al. 2
 Art. 29
 Art. 29 al. 1
 Art. 29 al. 2
+Art. 32b
+Art. 32c
+Art. 32d
+Art. 33
+Art. 33 al. 1, abis)
+Art. 33 al. 1, c)
+Art. 33a
+Art. 33b
+Art. 33c
+Art. 39
+Art. 43 al. 3
+Art. 43a
+Art. 43b
 
 Modificaziun
 integraziun
@@ -1112,6 +1245,19 @@ midada
 midada
 midada dal titel
 midada
+integraziun
+integraziun
+integraziun
+integraziun
+midada dal titel
+integraziun
+midada
+midada dal titel
+midada dal titel
+integraziun
+aboliziun
+aboliziun
+integraziun
 integraziun
 
 Publicaziun en la CUL
@@ -1143,6 +1289,19 @@ Publicaziun en la CUL
 2019-022
 2019-022
 2019-022
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
+2025-072
 
 613.100
 
@@ -1192,23 +1351,23 @@ Art. 29
 Art. 29 al. 1
 Art. 29 al. 2
 Art. 32a
+Art. 32b
+Art. 32c
+Art. 32d
 Titel 5a.
+Art. 33
 Art. 33
 Art. 33
 Art. 33 al. 1
 Art. 33 al. 1
 Art. 33 al. 1, a)
+Art. 33 al. 1, abis)
 Art. 33 al. 1, b)
+Art. 33 al. 1, c)
 Art. 33 al. 1, c)
 Art. 33 al. 1, c)
 Art. 33 al. 1, d)
 Art. 33 al. 1, e)
-Art. 33 al. 1, f)
-Art. 33 al. 1, f)
-Art. 33 al. 1, g)
-Art. 33 al. 1, g)
-Art. 33 al. 2
-Art. 33 al. 2
 
 Conclus
 21-06-2005
@@ -1255,22 +1414,22 @@ Conclus
 24-09-2019
 24-09-2019
 18-12-2018
+16-12-2025
+16-12-2025
+16-12-2025
 18-12-2018
 19-06-2007
 18-12-2018
+16-12-2025
 05-07-2011
 18-12-2018
 18-12-2018
+16-12-2025
 18-12-2018
 19-06-2007
 18-12-2018
+16-12-2025
 18-12-2018
-18-12-2018
-21-12-2010
-18-12-2018
-21-12-2010
-18-12-2018
-26-05-2015
 18-12-2018
 
 Entrada en vigur
@@ -1318,22 +1477,22 @@ Entrada en vigur
 01-10-2019
 01-10-2019
 01-01-2019
+01-01-2026
+01-01-2026
+01-01-2026
 01-01-2019
 01-07-2007
 01-01-2019
+01-01-2026
 01-07-2011
 01-01-2019
 01-01-2019
+01-01-2026
 01-01-2019
 01-07-2007
 01-01-2019
+01-01-2026
 01-01-2019
-01-01-2019
-01-01-2011
-01-01-2019
-01-01-2011
-01-01-2019
-21-05-2015
 01-01-2019
 
 Modificaziun
@@ -1382,21 +1541,21 @@ midada
 integraziun
 integraziun
 integraziun
+integraziun
+integraziun
+integraziun
 midada dal titel
 midada dal titel
+midada dal titel
 midada
-midada
-midada
-midada
-midada
-midada
-midada
-aboliziun
 midada
 midada
 integraziun
-aboliziun
-integraziun
+midada
+midada
+midada
+midada
+midada
 aboliziun
 
 Publicaziun en la CUL
@@ -1420,27 +1579,34 @@ Publicaziun en la CUL
 2019-022
 2019-022
 2018-024
+2025-072
+2025-072
+2025-072
 2018-024
 2018-024
+2025-072
 2018-024
 2018-024
+2025-072
 2018-024
 2018-024
+2025-072
 2018-024
-2018-024
-2010, 4815
-2018-024
-2010, 4815
-2018-024
-2015-018
 2018-024
 
-15
+17
 
 613.100
 Element
+Art. 33 al. 1, f)
+Art. 33 al. 1, f)
+Art. 33 al. 1, g)
+Art. 33 al. 1, g)
+Art. 33 al. 2
+Art. 33 al. 2
 Art. 33 al. 3
 Art. 33 al. 3
+Art. 33a
 Art. 33a
 Art. 33a
 Art. 33a al. 1
@@ -1453,7 +1619,9 @@ Art. 33a al. 3
 Art. 33a al. 4
 Art. 33b
 Art. 33b
+Art. 33b
 Art. 33b al. 2
+Art. 33c
 Art. 34
 Art. 34a
 Art. 34b
@@ -1463,18 +1631,29 @@ Art. 34e
 Art. 35 al. 2
 Art. 36a
 Art. 38
+Art. 39
 Art. 39 al. 1
 Art. 39 al. 2
 Art. 40 al. 2
 Art. 41
+Art. 43 al. 3
+Art. 43a
+Art. 43b
 
-16
+18
 
 Conclus
+21-12-2010
+18-12-2018
+21-12-2010
+18-12-2018
+26-05-2015
+18-12-2018
 26-05-2015
 18-12-2018
 19-06-2007
 18-12-2018
+16-12-2025
 21-12-2010
 26-05-2015
 26-05-2015
@@ -1485,6 +1664,9 @@ Conclus
 18-12-2018
 21-12-2010
 18-12-2018
+16-12-2025
+18-12-2018
+16-12-2025
 18-12-2018
 18-12-2018
 18-12-2018
@@ -1494,17 +1676,27 @@ Conclus
 18-12-2018
 18-12-2018
 18-12-2018
+16-12-2025
 18-12-2018
 18-12-2018
 18-12-2018
 18-12-2018
-18-12-2018
+16-12-2025
+16-12-2025
+16-12-2025
 
 Entrada en vigur
+01-01-2011
+01-01-2019
+01-01-2011
+01-01-2019
+21-05-2015
+01-01-2019
 21-05-2015
 01-01-2019
 01-07-2007
 01-01-2019
+01-01-2026
 01-01-2011
 21-05-2015
 21-05-2015
@@ -1515,6 +1707,9 @@ Entrada en vigur
 01-01-2019
 01-01-2011
 01-01-2019
+01-01-2026
+01-01-2019
+01-01-2026
 01-01-2019
 01-01-2019
 01-01-2019
@@ -1524,16 +1719,26 @@ Entrada en vigur
 01-01-2019
 01-01-2019
 01-01-2019
+01-01-2026
 01-01-2019
 01-01-2019
 01-01-2019
 01-01-2019
-01-01-2019
+01-01-2026
+01-01-2026
+01-01-2026
 
 Modificaziun
+midada
+midada
 integraziun
 aboliziun
 integraziun
+aboliziun
+integraziun
+aboliziun
+integraziun
+midada dal titel
 midada dal titel
 midada
 midada
@@ -1545,6 +1750,8 @@ aboliziun
 integraziun
 integraziun
 midada dal titel
+midada dal titel
+integraziun
 integraziun
 aboliziun
 integraziun
@@ -1555,15 +1762,26 @@ integraziun
 midada
 integraziun
 aboliziun
+aboliziun
 midada
 aboliziun
 integraziun
 aboliziun
+aboliziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
+2010, 4815
+2018-024
+2010, 4815
+2018-024
+2015-018
+2018-024
 2015-018
 2018-024
 2018-024
+2025-072
 2010, 4815
 2015-018
 2015-018
@@ -1574,6 +1792,9 @@ Publicaziun en la CUL
 2018-024
 2010, 4815
 2018-024
+2025-072
+2018-024
+2025-072
 2018-024
 2018-024
 2018-024
@@ -1583,8 +1804,11 @@ Publicaziun en la CUL
 2018-024
 2018-024
 2018-024
+2025-072
 2018-024
 2018-024
 2018-024
 2018-024
-2018-024
+2025-072
+2025-072
+2025-072
