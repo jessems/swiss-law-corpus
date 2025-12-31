@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "37"
 title: "Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen"
 lang: "de"
-version: "2024-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/37/versions/4143/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/37/versions/4723/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10210"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen
 
-vom 06.05.2003 (Stand 01.01.2024)
+vom 06.05.2003 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -103,7 +103,7 @@ beschliesst:
 - h. Gesellschaftsfragen in den Bereichen Jugend, Alter, Familie, Gleichstellung und Integration , soweit nicht andere Departemente zuständig sind,
 - i. Sozialhilfe,
 - j. Asylwesen,
-- k. soziale Einrichtungen, soweit nicht andere Departemente zuständig sind,
+- k. \* soziale Einrichtungen und familienergänzende Kinderbetreuung, soweit nicht andere Departemente zuständig sind,
 - l. Opferhilfe,
 - m. Sozialversicherungen,
 - n. Arbeitsmarkt und Arbeitnehmerschutz.
@@ -235,6 +235,7 @@ G 2003 127
 | § 4 Abs. 1, i. | 15.06.2007 | 01.01.2008 | aufgehoben | G 2007 208 |
 | § 5 | 05.06.2007 | 01.01.2008 | geändert | G 2007 177 |
 | § 5 Abs. 1, b. | 30.08.2011 | 01.09.2011 | eingefügt | G 2011 235 |
+| § 5 Abs. 1, k. | 09.12.2025 | 01.01.2026 | geändert | G 2025-096 |
 | § 6 Abs. 1, b<sup>bis</sup>. | 19.11.2019 | 01.01.2020 | eingefügt | G 2019-057 |
 | § 6 Abs. 1, c. | 01.09.2015 | 01.10.2015 | aufgehoben | G 2015 224 |
 | § 6 Abs. 1, d. | 01.09.2015 | 01.10.2015 | aufgehoben | G 2015 224 |
@@ -336,6 +337,7 @@ G 2003 127
 | 15.11.2022 | 01.11.2023 | § 8 Abs. 1, b., 5. | geändert | G 2022-067 |
 | 14.11.2023 | 01.01.2024 | § 6 Abs. 1, k. | geändert | G 2023-089 |
 | 14.11.2023 | 01.01.2024 | § 7 Abs. 1, h. | geändert | G 2023-089 |
+| 09.12.2025 | 01.01.2026 | § 5 Abs. 1, k. | geändert | G 2025-096 |
 
 [^1]: SRL Nr. 20
 [^2]: SRL Nr. 20
