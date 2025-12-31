@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I D/22/2"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2018-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20D/22/2/versions/1972/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/I%20D/22/2/versions/2612/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7265"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die politischen Rechte
 
 (GPR)
 
-Vom 07.05.2017 (Stand 01.01.2018)
+Vom 07.05.2017 (Stand 01.01.2026)
 
 Die Landsgemeinde,
 
@@ -54,7 +54,7 @@ erlässt:
 
 <sup>4</sup> Voraussetzungen und Inhalt des Stimm- und Wahlrechts in Bundesangelegenheiten richten sich nach dem Bundesrecht.
 
-<sup>5</sup> Das Stimm- und Wahlrecht von Auslandschweizerinnen und Auslandschweizern ist auf Bundesangelegenheiten beschränkt.
+<sup>5</sup> Das Stimm- und Wahlrecht von Auslandschweizerinnen und Auslandschweizern ist auf Bundesangelegenheiten sowie auf die Wahl der beiden Ständeräte beschränkt. \*
 
 ###### Art. 4 Ausübungsort
 
@@ -134,7 +134,7 @@ erlässt:
 
 ###### Art. 12 Persönliche Stimmabgabe
 
-<sup>1</sup> Die persönliche Stimmabgabe an der Urne ist am Abstimmungstag in allen Stimmlokalen während mindestens einer Stunde möglich. Die Stimmlokale schliessen spätestens um 12.00 Uhr.
+<sup>1</sup> Die persönliche Stimmabgabe an der Urne ist am Abstimmungstag während mindestens einer Stunde möglich. Die Stimmlokale schliessen spätestens um 12.00 Uhr. \*
 
 <sup>2</sup> Die Gemeinden können die persönliche Stimmabgabe an der Urne in einem Stimmlokal oder mehreren Stimmlokalen an den Vortagen ermöglichen.
 
@@ -322,6 +322,8 @@ erlässt:
 
 <sup>1</sup> Das Wahlmaterial ist den Stimmberechtigten bei ersten Wahlgängen nach dem Mehrheitswahlverfahren sowie bei Wahlen nach dem Verhältniswahlverfahren frühestens vier und spätestens drei Wochen, bei den übrigen Wahlen spätestens zehn Tage vor dem Abstimmungstag zuzustellen.
 
+<sup>2</sup> Trifft das Wahlmaterial trotz rechtzeitigem Versand zu spät bei Stimmberechtigten im Ausland ein oder treffen die Stimm- oder Wahlzettel zu spät bei der Gemeinde ein, so können daraus keine Rechtsansprüche abgeleitet werden. \*
+
 ###### Art. 33 Losentscheid
 
 <sup>1</sup> Erreichen mehrere Personen für einen einzigen Sitz die gleiche Anzahl Stimmen, so entscheidet das Los.
@@ -341,6 +343,17 @@ erlässt:
 ###### Art. 34 Ankündigung
 
 <sup>1</sup> Erste Wahlgänge sind durch den Regierungs- bzw. Gemeinderat bis spätestens am zwölften Donnerstag vor dem Abstimmungstag anzukündigen.
+
+###### Art. 34a \* Anmeldung der Kandidatur
+
+<sup>1</sup> Interessierte Personen können ihre Kandidatur bis spätestens am neunten Tag vor dem Wahltag anmelden:
+
+- a. bei der Staatskanzlei für kantonale Wahlen nach dem Mehrheitswahlverfahren;
+- b. bei der Gemeindekanzlei für Gemeindewahlen nach dem Mehrheitswahlverfahren.
+
+<sup>2</sup> Der Regierungsrat legt die für die Anmeldung einer Kandidatur erforderlichen Angaben fest.
+
+<sup>3</sup> Die Staats- und Gemeindekanzlei veröffentlicht die angemeldeten Kandidaturen ab dem 48. Tag vor dem Wahltag laufend auf geeignete Weise.
 
 ###### Art. 35 Erster Wahlgang
 
@@ -362,7 +375,7 @@ erlässt:
 
 <sup>1</sup> Der zweite Wahlgang ist frühestens zwei Wochen nach dem ersten Wahlgang durchzuführen.
 
-<sup>2</sup> Massgebend ist das relative Mehr. Gewählt sind die kandidierenden Personen mit der höchsten Zahl der massgebenden Stimmen.
+<sup>2</sup> Massgebend ist das relative Mehr. Gewählt sind die Personen mit der höchsten Zahl der massgebenden Stimmen. \*
 
 ###### Art. 38 Verzicht
 
@@ -417,13 +430,13 @@ erlässt:
 - a. hat eine von den übrigen Wahlvorschlägen unterscheidbare Listenbezeichnung aufzuweisen;
 - b. darf nicht mehr Personen enthalten, als Mandate auf den Wahlkreis entfallen, wobei Vorgeschlagene zweimal aufgeführt sein dürfen;
 - c. hat Namen, Vornamen, Geschlecht, Geburtsdatum, Heimatort, Beruf und Wohnadresse der Vorgeschlagenen zu enthalten;
-- d. ist von wenigstens zehn im Wahlkreis wohnhaften, stimmberechtigten Personen zu unterzeichnen;
+- d. \* …
 - e. muss eine für den Wahlvorschlag verantwortliche Person samt Stellvertretung bezeichnen;
-- f. ist von den Vorgeschlagenen mit ihrer Unterschrift zu bestätigen.
+- f. \* ist von den Vorgeschlagenen durch eigenhändige Unterschrift oder qualifizierte elektronische Signatur (Art. 4a Verwaltungsrechtspflegegesetz [VRG][^4]) zu bestätigen.
 
 <sup>3</sup> Pro Wahlkreis darf jede Person nur auf einem Wahlvorschlag als kandidierende Person aufgeführt sein.
 
-<sup>4</sup> Jede Person darf nur einen Wahlvorschlag unterzeichnen. Die Unterschrift kann nicht zurückgezogen werden.
+<sup>4</sup> … \*
 
 <sup>5</sup> Der Regierungsrat regelt die Bereinigung und Ergänzung der Wahlvorschläge sowie deren Einsehbarkeit.
 
@@ -551,19 +564,61 @@ erlässt:
 
 <sup>3</sup> Der Stimmrechtsausweis ist den Kontrollorganen beim Betreten der Landsgemeinde oder der Gemeindeversammlung auf Verlangen vorzuweisen.
 
-###### Art. 60 Unterlagen
+###### Art. 59a \* Landsgemeindememorial
 
-<sup>1</sup> Bis spätestens zehn Tage vor dem Durchführungsdatum der Gemeindeversammlung sind folgende Unterlagen in der Gemeinde öffentlich aufzulegen und mindestens einmal pro Haushalt zuzustellen:
+<sup>1</sup> Das Landsgemeindememorial ist in seiner elektronischen Form rechtlich massgeblich. Es gilt durch seine Publikation im Internet als zugänglich gemacht.
+
+<sup>2</sup> Das Landsgemeindememorial ist in physischer Form in der Staatskanzlei einsehbar.
+
+<sup>3</sup> Die Stimmberechtigten erhalten mindestens einmal pro Haushalt das Landsgemeindememorial in physischer Form.
+
+<sup>4</sup> Der Regierungsrat kann vorsehen, dass auf die Zustellung des Landsgemeindememorials in physischer Form verzichtet werden kann. Der Landrat entscheidet darüber, ab wann das Landsgemeindememorial in physischer Form nur noch auf Verlangen zugestellt wird. Der Regierungsrat regelt die Einzelheiten.
+
+<sup>5</sup> In dringlichen Fällen kann bis spätestens fünf Tage vor der Landsgemeinde:
+
+- a. eine Ergänzung des Landsgemeindememorials durch eine Publikation im Internet und einen entsprechenden Hinweis im Amtsblatt erfolgen;
+- b. das Landsgemeindememorial als Ganzes im Internet publiziert werden. Sofern es die Umstände zulassen, wird es auch in physischer Form zugestellt.
+
+<sup>6</sup> Auf Grundlage des Landsgemeindememorials können weitere Medien zugänglich gemacht werden.
+
+###### Art. 60 Unterlagen für die Gemeindeversammlung \*
+
+<sup>1</sup> Die Unterlagen für die Gemeindeversammlung enthalten: \*
 
 - a. die Traktandenliste;
 - b. die Anträge und Erläuterungen des Gemeinderates;
 - c. die Anträge der Stimmberechtigten gemäss Artikel 77 mit Stellungnahmen des Gemeinderates;
 - d. die Jahresrechnung, das Budget sowie der Bericht des Rechnungsprüfungsorgans bzw. der Geschäftsprüfungskommission;
-- e. der Finanzplan.
+- e. \* den Finanzplan.
 
-<sup>2</sup> Die Zustellung der Unterlagen für die Landsgemeinde richtet sich nach Artikel 62 der Kantonsverfassung.
+<sup>1a</sup> Die Unterlagen sind in ihrer elektronischen Form rechtlich massgeblich. Sie gelten durch ihre Publikation im Internet als zugänglich gemacht. \*
 
-<sup>3</sup> In dringlichen Fällen oder bei ausserordentlichen Versammlungen kann die Zustellung der Unterlagen bis spätestens fünf Tage vor der Landsgemeinde oder der Gemeindeversammlung erfolgen.
+<sup>1b</sup> Die Unterlagen werden spätestens 21 Tage vor dem Durchführungsdatum der Gemeindeversammlung elektronisch im Internet publiziert und in physischer Form in der Gemeinde öffentlich aufgelegt. \*
+
+<sup>1c</sup> Die Stimmberechtigten erhalten spätestens 21 Tage vor dem Durchführungsdatum der Gemeindeversammlung mindestens einmal pro Haushalt eine zusammengefasste Form der Unterlagen in physischer Form. Darin werden sie darauf hingewiesen, dass ihnen die Unterlagen gemäss Absatz 1 auf Verlangen in physischer Form kostenlos zugestellt werden. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> In dringlichen Fällen können bis spätestens fünf Tage vor der Gemeindeversammlung: \*
+
+- a. \* Ergänzungen der Unterlagen durch eine Publikation im Internet und einen entsprechenden Hinweis im Amtsblatt erfolgen;
+- b. \* die Unterlagen als Ganzes im Internet publiziert werden. Sofern es die Umstände zulassen, werden sie auf Verlangen auch in physischer Form zugestellt.
+
+<sup>4</sup> Auf Grundlage der Unterlagen für die Gemeindeversammlung können weitere Medien zugänglich gemacht werden. \*
+
+###### Art. 60a \* Massnahmen für Stimmberechtigte mit Behinderungen
+
+<sup>1</sup> Die Staats- oder Gemeindekanzlei setzt sich dafür ein, dass Stimmberechtigte mit Behinderungen ihr Stimmrecht an der Landsgemeinde oder an einer Gemeindeversammlung ausüben können.
+
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt fest, bis zu welchem Stimmberechtigte mit Behinderungen oder ihre Vertretung ihre Bedürfnisse vor der Landsgemeinde oder einer Gemeindeversammlung geltend machen können.
+
+###### Art. 60b \* Erleichterte Teilnahme an der Landsgemeinde
+
+<sup>1</sup> Der öffentliche Verkehr im Kanton (Bahn- und Buslinien inkl. Braunwaldbahn, Basis 2. Klasse) für die Fahrt an die Landsgemeinde sowie für die Rückfahrt von dieser ist für Stimmberechtigte und Kinder und Jugendliche bis 16 Jahre kostenlos.
+
+<sup>2</sup> Die dadurch entstehenden Kosten werden durch den Kanton getragen.
+
+<sup>3</sup> Der Regierungsrat kann weitere Massnahmen zur erleichterten Teilnahme treffen und regelt die Einzelheiten.
 
 ###### Art. 61 Leitung
 
@@ -607,7 +662,7 @@ erlässt:
 
 <sup>3</sup> Für die Protokollierung können technische Hilfsmittel verwendet werden. Insbesondere kann die Verhandlung auf Bild- und Tonträger aufgenommen werden.
 
-<sup>4</sup> Die Aufnahmen dürfen nicht zu anderen Zwecken verwendet werden. Vorbehalten bleibt die Veröffentlichung in amtlichen Bild- und Tonarchiven.
+<sup>4</sup> … \*
 
 ###### Art. 65 Ermittlung des Mehrs
 
@@ -672,13 +727,13 @@ erlässt:
 
 ###### Art. 71 Einreichung
 
-<sup>1</sup> Memorialsanträge sind bei der Staatskanzlei einzureichen.
+<sup>1</sup> Memorialsanträge sind bei der Staatskanzlei schriftlich oder elektronisch einzureichen. \*
 
 <sup>2</sup> Der Antrag muss inhaltlich genügend bestimmt und mit einem aussagekräftigen Titel versehen sein. Der Antrag ist zu begründen und hat die für die Prüfung des Zustandekommens notwendigen Angaben zur antragstellenden Person zu enthalten.
 
 <sup>3</sup> Der Titel darf weder irreführend noch persönlichkeitsverletzend sein, zu keinen Verwechslungen Anlass geben und keine kommerzielle oder persönliche Werbung enthalten.
 
-<sup>4</sup> Der Antrag ist von den antragstellenden Personen zu unterzeichnen.
+<sup>4</sup> Der Antrag ist von den antragstellenden Personen eigenhändig zu unterzeichnen oder mit einer qualifizierten elektronischen Signatur (Art. 4a VRG) zu versehen. \*
 
 ###### Art. 72 Zustandekommen
 
@@ -794,7 +849,7 @@ erlässt:
 
 ###### Art. 87 Form
 
-<sup>1</sup> Petitionen sind unter Angabe des Datums und des Wohnortes oder Sitzes schriftlich einzureichen.
+<sup>1</sup> Petitionen sind unter Angabe des Datums und des Wohnortes oder Sitzes schriftlich oder elektronisch einzureichen. \*
 
 ###### Art. 88 Verfahren
 
@@ -818,11 +873,27 @@ erlässt:
 
 <sup>3</sup> Vorbehalten bleibt die Verfolgung strafbarer Handlungen.
 
+# 5a. Förderung der politischen Partizipation \*
+
+###### Art. 90a \* Pilotprojekte
+
+<sup>1</sup> Der Regierungs- oder Gemeinderat kann zur Förderung der politischen Partizipation Pilotprojekte bewilligen.
+
+<sup>2</sup> Pilotprojekte sind zu befristen und zu evaluieren.
+
+<sup>3</sup> Der Regierungs- oder Gemeinderat kann für die Dauer eines bewilligten Pilotprojekts eine befristete Verordnung erlassen. Er bezeichnet darin die für die Durchführung des Pilotprojektes zuständige Behörde und erlässt weitere notwendige Bestimmungen.
+
+<sup>4</sup> Falls es der Zweck des bewilligten Pilotprojekts erfordert, kann der Regierungs- oder Gemeinderat vom Gesetz abweichen. In solchen Fällen ist eine Verordnung zu erlassen.
+
+###### Art. 90b \* Finanzierung
+
+<sup>1</sup> Der Regierungs- oder Gemeinderat kann bewilligte Pilotprojekte im Rahmen seiner Zuständigkeit vollständig oder teilweise finanzieren.
+
 # 6. Rechtsschutz und Strafbestimmungen
 
 ###### Art. 91 Stimmrechts-, Wahl- und Abstimmungsbeschwerden
 
-<sup>1</sup> Der Rechtsschutz gegen die Verletzung des Stimmrechts (Stimmrechtsbeschwerde), gegen Unregelmässigkeiten bei Abstimmungen (Abstimmungsbeschwerde) und gegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen (Wahlbeschwerde) in Kantons- und Gemeindeangelegenheiten richtet sich nach Artikel 114–116 des Verwaltungsrechtspflegegesetzes[^4].
+<sup>1</sup> Der Rechtsschutz gegen die Verletzung des Stimmrechts (Stimmrechtsbeschwerde), gegen Unregelmässigkeiten bei Abstimmungen (Abstimmungsbeschwerde) und gegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen (Wahlbeschwerde) in Kantons- und Gemeindeangelegenheiten richtet sich nach Artikel 114–116 des Verwaltungsrechtspflegegesetzes[^5].
 
 <sup>2</sup> Der Rechtsschutz gegen die Verletzung des Stimmrechts (Stimmrechtsbeschwerde), gegen Unregelmässigkeiten bei Abstimmungen (Abstimmungsbeschwerde) und gegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen (Wahlbeschwerde) in Bundesangelegenheiten richtet sich nach den einschlägigen Bestimmungen des Bundesgesetzes über die politischen Rechte.
 
@@ -876,14 +947,73 @@ SBE 2017 25
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 07.05.2017 | 01.01.2018 | Erlass | Erstfassung | SBE 2017 25 |
+| 04.05.2025 | 01.01.2026 | Art. 3 Abs. 5 | geändert | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 12 Abs. 1 | geändert | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 32 Abs. 2 | eingefügt | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 34a | eingefügt | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 37 Abs. 2 | geändert | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 43 Abs. 2, d. | aufgehoben | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 43 Abs. 2, f. | geändert | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 43 Abs. 4 | aufgehoben | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 59a | eingefügt | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 60 | Sachüberschrift geänd. | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 60 Abs. 1 | geändert | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 60 Abs. 1, e. | geändert | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 60 Abs. 1a | eingefügt | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 60 Abs. 1b | eingefügt | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 60 Abs. 1c | eingefügt | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 60 Abs. 2 | aufgehoben | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 60 Abs. 3 | geändert | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 60 Abs. 3, a. | eingefügt | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 60 Abs. 3, b. | eingefügt | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 60 Abs. 4 | eingefügt | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 60a | eingefügt | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 60b | eingefügt | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 64 Abs. 4 | aufgehoben | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 71 Abs. 1 | geändert | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 71 Abs. 4 | geändert | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 87 Abs. 1 | geändert | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Titel 5a. | eingefügt | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 90a | eingefügt | SBE 2025 46 |
+| 04.05.2025 | 01.01.2026 | Art. 90b | eingefügt | SBE 2025 46 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.05.2017 | 01.01.2018 | Erstfassung | SBE 2017 25 |
+| Art. 3 Abs. 5 | 04.05.2025 | 01.01.2026 | geändert | SBE 2025 46 |
+| Art. 12 Abs. 1 | 04.05.2025 | 01.01.2026 | geändert | SBE 2025 46 |
+| Art. 32 Abs. 2 | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 46 |
+| Art. 34a | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 46 |
+| Art. 37 Abs. 2 | 04.05.2025 | 01.01.2026 | geändert | SBE 2025 46 |
+| Art. 43 Abs. 2, d. | 04.05.2025 | 01.01.2026 | aufgehoben | SBE 2025 46 |
+| Art. 43 Abs. 2, f. | 04.05.2025 | 01.01.2026 | geändert | SBE 2025 46 |
+| Art. 43 Abs. 4 | 04.05.2025 | 01.01.2026 | aufgehoben | SBE 2025 46 |
+| Art. 59a | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 46 |
+| Art. 60 | 04.05.2025 | 01.01.2026 | Sachüberschrift geänd. | SBE 2025 46 |
+| Art. 60 Abs. 1 | 04.05.2025 | 01.01.2026 | geändert | SBE 2025 46 |
+| Art. 60 Abs. 1, e. | 04.05.2025 | 01.01.2026 | geändert | SBE 2025 46 |
+| Art. 60 Abs. 1a | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 46 |
+| Art. 60 Abs. 1b | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 46 |
+| Art. 60 Abs. 1c | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 46 |
+| Art. 60 Abs. 2 | 04.05.2025 | 01.01.2026 | aufgehoben | SBE 2025 46 |
+| Art. 60 Abs. 3 | 04.05.2025 | 01.01.2026 | geändert | SBE 2025 46 |
+| Art. 60 Abs. 3, a. | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 46 |
+| Art. 60 Abs. 3, b. | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 46 |
+| Art. 60 Abs. 4 | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 46 |
+| Art. 60a | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 46 |
+| Art. 60b | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 46 |
+| Art. 64 Abs. 4 | 04.05.2025 | 01.01.2026 | aufgehoben | SBE 2025 46 |
+| Art. 71 Abs. 1 | 04.05.2025 | 01.01.2026 | geändert | SBE 2025 46 |
+| Art. 71 Abs. 4 | 04.05.2025 | 01.01.2026 | geändert | SBE 2025 46 |
+| Art. 87 Abs. 1 | 04.05.2025 | 01.01.2026 | geändert | SBE 2025 46 |
+| Titel 5a. | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 46 |
+| Art. 90a | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 46 |
+| Art. 90b | 04.05.2025 | 01.01.2026 | eingefügt | SBE 2025 46 |
 
 [^1]: GS I A/1/1
 [^2]: SR 161.1
 [^3]: SR 195.1
 [^4]: GS III G/1
+[^5]: GS III G/1
