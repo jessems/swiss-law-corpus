@@ -3,396 +3,181 @@ jurisdiction: "GL"
 number: "VII D/6/1"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/243236/de"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/6/1/versions/2573/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6972"
-format: "pdf"
+format: "lexwork"
 ---
 
 VII D/6/1
+
 Gesetz über den öffentlichen Verkehr
-(öV-Gesetz)
-Vom 5. Mai 1996 (Stand 1. Juli 2022)
 
-(Erlassen von der Landsgemeinde am 5. Mai 1996)
+(öVG)
 
-1. Allgemeine Bestimmungen
-Art. 1
-
-Zweck
-
-Das Gesetz bezweckt, den öffentlichen Verkehr im ganzen Kanton nach
-den Bedürfnissen der Bevölkerung und der Wirtschaft zu gewährleisten, zu
-gestalten und zu fördern.
-1
+Vom 04.05.2025 (Stand 01.01.2026)
 
-Art. 2
+# 1. Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Zweck und Ziele
 
-Dieses Gesetz ist anwendbar auf alle Transportunternehmungen, die im Interesse des Kantons oder der Region im öffentlichen Verkehr tätig sind.
-1
-
-Art. 3
-
-Massnahmen
-
-Der Kanton und die Gemeinden gewährleisten zusammen mit dem Bund
-auf der Basis des Personenbeförderungsgesetzes (PBG)1) den öffentlichen
-Regionalverkehr durch Abgeltung der ungedeckten Kosten des Verkehrsangebotes an die Transportunternehmungen (Art. 28 ff. PBG) und durch
-Finanzhilfen und Darlehen an technische Verbesserungen und Betriebsumstellungen. *
-2
-Im weiteren gestaltet und fördert der Kanton zusammen mit den Gemeinden unter Vorbehalt der Bundesvorschriften den öffentlichen Verkehr durch
-eine aktive Verkehrspolitik sowie durch die Ausrichtung von Beiträgen.
-3
-Die Massnahmen richten sich nach folgenden Zielsetzungen:
-a.
-Sicherstellung leistungsfähiger Verkehrsverbindungen im ganzen
-Kanton, wobei grundsätzlich ein Stundentakt vorzusehen ist;
-b.
-Verbesserung der Anschlüsse von und zu den angrenzenden regionalen und übergeordneten Verkehrsnetzen, insbesondere beim
-Knotenbahnhof Ziegelbrücke, und rasche Erreichbarkeit ausserkantonaler zentraler Orte, insbesondere Zürich;
-c. *
-Erschliessung aller Ortschaften mit dem öffentlichen Verkehr;
-d.
-Verbesserung der Nahtstellen zwischen dem öffentlichen und privaten Verkehr;
-e.
-Schaffung finanzieller und anderer Anreize zur vermehrten Benützung der öffentlichen Verkehrsmittel.
-1
-
-1)
-
-SR 745.1
-
-SBE VI/3 244
-
-1
-
-VII D/6/1
-Art. 4
-
-öV-Kommission
-
-Zur Beratung in Fragen des öffentlichen Verkehrs bestellt der Regierungsrat eine Kommission (öV-Kommission), in der die Gemeinden, die betroffenen kantonalen Stellen sowie die Verkehrs- und Tourismusverbände angemessen vertreten sind.
-1
-
-2. Technische Verbesserungen und Betriebsumstellungen
-Art. 5
-
-Finanzhilfen
-
-Die vom Bund nicht gedeckten Kosten für technische Verbesserungen gemäss Artikel 56 EBG, wie das Erstellen, Ergänzen oder Ändern von Anlagen
-und Einrichtungen, Anschaffungen von Fahrzeugen, Massnahmen zugunsten Behinderter, werden den Transportunternehmungen durch Finanzhilfen
-des Kantons und der Gemeinden abgegolten. Transportunternehmungen
-oder Dritten (z. B. Gemeinden, Industriebetrieben) können für weitere Investitionen, wie das Erstellen von Parkplätzen an Bahnhöfen, Haltestellen und
-Anschlussgeleisen, Finanzhilfen gewährt werden.
-2
-Die Finanzhilfen des Kantons und der Gemeinden können in Form von Beiträgen, Darlehen, Kapitalbeteiligung oder Bürgschaften erfolgen.
-1
-
-Art. 6
-
-Zuständigkeit
-
-Über die Form und Höhe der Finanzhilfe entscheidet die im Rahmen der
-Ausgabenbefugnis nach Kantonsverfassung zuständige Behörde.
-2
-Vor der Beschlussfassung sind die Gemeinden anzuhören.
-1
-
-Art. 7
-
-Kostenteiler zwischen Kanton und Gemeinden
-
-Kostenanteile an Betriebsumstellungen gemäss Artikel 57 EBG gehen vollumfänglich zulasten des Kantons.
-2
-Bei den technischen Verbesserungen beteiligen sich die Gemeinden mit
-10–40 Prozent an den nicht anderweitig gedeckten Kosten. Der Gemeindeanteil bemisst sich nach der Bevölkerungszahl und dem Vorteil, den die Investition der Gemeinde bringt; er wird vom Regierungsrat festgelegt. *
-3
-Sind mehrere Gemeinden von der Linienführung der Transportunternehmung betroffen, so richtet sich die Höhe der auf die einzelnen Gemeinden
-entfallenden Kostenanteile nach der Bevölkerungszahl und dem Vorteil, den
-die Investition der Gemeinde bringt; der Regierungsrat legt den Verteiler
-fest.
-4
-Eine Kostenbeteiligung der Gemeinden entfällt ganz, wenn Investitionen
-von gesamtkantonalem Nutzen sind und somit eine Zuordnung des Vorteils
-auf die Gemeinden nicht möglich ist.
-1
-
-2
-
-VII D/6/1
-3. Betrieb
-Art. 8 *
-
-Regionalverkehr gemäss Eisenbahngesetz
-
-Zur Festlegung des Verkehrsangebotes und dessen Abgeltung an die
-Transportunternehmungen kommen die Bestimmungen des sechsten
-Abschnittes des EBG (Eisenbahngesetz; Art. 49 ff.) zur Anwendung.
-2
-Zuständig auf kantonaler Ebene für das vom Bund und Kanton bei den
-Transportunternehmungen gemeinsam bestellte Verkehrsangebot ist der
-Regierungsrat. Er konsultiert vorgängig die Gemeinden und die kantonale
-öV-Kommission.
-1
-
-Art. 9 *
-
-Kostentragung Regionalverkehr
-
-Der Kanton übernimmt den Kantonsanteil an den Kosten des Regionalverkehrs, die gemäss den Artikeln 49 ff. EBG vom Bund und Kanton gemeinsam abgegolten werden.
-2
-Er trägt zudem die Kosten für Angebote des Regionalverkehrs, die nicht
-vom Bund mitfinanziert werden. *
-3
-…*
-1
+<sup>1</sup> Dieses Gesetz bezweckt, das Kantonsgebiet durch einen leistungsfähigen, den Kriterien der Nachhaltigkeit entsprechenden, die Standortqualität als Wirtschafts- und Wohnstandort unterstützenden und auf die Ziele der Raumplanung abgestimmten öffentlichen Verkehr (öV) zu erschliessen.
 
-Art. 10
+<sup>2</sup> Es werden namentlich folgende Ziele verfolgt:
 
-Versuchsbetrieb; Orts- und Ausflugsverkehr
+- a. optimaler Anschluss des Kantonsgebiets an das nationale und überregionale öV-Netz;
+- b. Erschliessung aller Ortschaften durch das kantonale öV-Netz;
+- c. wirtschaftliche Verwendung öffentlicher Mittel;
+- d. attraktive und behindertengerechte Ausgestaltung der Transportketten;
+- e. Berücksichtigung und Integration neuer Technologien und Mobilitätsformen.
 
-Werden bei neuen Verkehrsrechten, neueröffneten Verkehrsverbindungen
-oder bei Verlängerung bestehender Verkehrsverbindungen während der ersten Jahre (Versuchsbetrieb) vom Bund keine Beiträge ausgerichtet, so sind
-die nicht gedeckten Kosten je zur Hälfte vom Kanton und den betroffenen
-Gemeinden zu tragen.
-2
-Der Landrat entscheidet über die Einführung eines Versuchsbetriebes zur
-Erweiterung des Verkehrsangebotes gemäss Absatz 1. Er gewährt den erforderlichen Gesamtkredit und bestimmt die Gemeinden, die zur Leistung von
-Gemeindeanteilen verpflichtet sind.
-3
-Können sich die beitragspflichtigen Gemeinden nicht über den Verteiler einigen, entscheidet darüber der Regierungsrat endgültig.
-4
-Durch Beschluss des Landrates können Angebote des Ortsverkehrs sowie
-Linien, die ausschliesslich dem Ausflugsverkehr dienen, und die von Bundesleistungen ausgeschlossen sind, als beitragsberechtigt anerkannt werden. Für die Kostenbeteiligung der Gemeinden kommen die Absätze 1, 2
-und 3 zur Anwendung.
-5
-Vor der Beschlussfassung sind die Gemeinden anzuhören.
-1
+<sup>3</sup> Grundsätzlich werden die Verkehrsverbindungen mindestens im Halbstundentakt geführt. Das öV-Konzept sieht bei einzelnen Linien oder Betriebszeiten Ausnahmen vor, wenn die abzugeltenden Kosten unverhältnismässig sind.
 
-3
+###### Art. 2 Gegenstand und Geltungsbereich
 
-VII D/6/1
-Art. 11
+<sup>1</sup> Dieses Gesetz ergänzt die Gesetzgebung des Bundes für den regionalen Personenverkehr sowie den Orts- und Ausflugsverkehr im Kanton Glarus.
 
-Zusatzleistungen; Tarife
+<sup>2</sup> Es regelt insbesondere die strategische Planung, die Angebotsbestellung, die Finanzierung des öV, das Controlling sowie die jeweiligen Zuständigkeiten.
 
-Der Regierungsrat kann mit den Transportunternehmungen Vereinbarungen über Zusatzleistungen beim Angebot und bei Tarifmassnahmen, wie
-Verbilligung von Abonnementen für Schüler, Studenten und Pendler, Beiträge zur Förderung eines Tarifverbundes zwischen Bahn- und Automobilunternehmungen, Sicherstellung von Verkehrsverbindungen im allgemeinen und
-in Randzeiten, Verdichtung des Fahrplanes usw., abschliessen.
-2
-Vereinbarungen, deren Folgekosten den Betrag von 30'000 Franken pro
-Jahr für Kanton und Gemeinden übersteigen, bedürfen der Genehmigung
-des Landrates.
-3
-Die Kostenbeteiligung der Gemeinden erfolgt nach Massgabe von Artikel 10.
-1
+# 2. Strategische Planung
 
-4. Schlussbestimmungen
-Art. 12
+###### Art. 3 öV-Konzept
 
-Aufhebung bisherigen Rechts
+<sup>1</sup> Das kantonale öV-Konzept umfasst eine Planungsperiode von zehn Jahren und dient der Planung und Steuerung des Angebots.
 
-Die Kreditbeschlüsse des Landrates über Verkehrsförderungsmassnahmen
-für die Fahrplanperiode 1995/1997 und die Versuchsbetriebe «Bus Glarner
-Mittelland» und «Bus Bilten–Niederurnen–Ziegelbrücke» bleiben unverändert
-in Kraft.
-2
-Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden alle damit im
-Widerspruch stehenden Bestimmungen des kantonalen Rechts aufgehoben,
-insbesondere das Gesetz vom 3. Mai 1987 über die Förderung des öffentlichen Verkehrs.
-1
+<sup>2</sup> Das öV-Konzept:
 
-Art. 13
+- a. zeigt die langfristigen Entwicklungsmöglichkeiten und Ziele des öV auf;
+- b. stellt das für die Konzeptperiode geplante Verkehrsangebot dar;
+- c. zeigt die Kosten des geplanten Verkehrsangebots auf; und
+- d. legt die Teilnahme an Tarif- und Verkehrsverbunden sowie Anpassungen an Tarifzonenplänen fest.
 
-Kostenbeteiligung
+<sup>3</sup> Der Landrat beschliesst das durch den Regierungsrat erarbeitete öV-Konzept.
 
-Die Bestimmungen über die Kostenbeteiligung des Kantons und der
-Gemeinden, die sich auf das Bestellverfahren (Art. 8 und 9) beziehen, gelten
-ab Inkrafttreten des Gesetzes, obschon das eigentliche Fahrplanverfahren
-frühestens für die Fahrplanperiode 1997/1999 zur Anwendung kommt.
-2
-Der jetzige Fahrplan gilt im Sinne des EBG als Bestellung.
-1
+<sup>4</sup> Für Änderungen des öV-Konzepts ist dasselbe Verfahren wie für den Erlass anwendbar.
 
-Art. 14
+<sup>5</sup> Der Regierungsrat kann während der Planungsperiode Angebotsergänzungen bzw. -reduktionen zum öV-Konzept im Rahmen seiner ordentlichen Finanzkompetenzen gemäss Kantonsverfassung vornehmen.
 
-Inkrafttreten; Vollzug
+<sup>6</sup> Die aus dem bestehenden öV-Angebot entstehenden Kosten gelten als gebundene Ausgaben.
 
-Dieses Gesetz tritt auf den 1. Januar 1997 in Kraft.
-2
-Der Vollzug obliegt dem Regierungsrat.
-1
+###### Art. 4 öV-Kommission
 
-4
+<sup>1</sup> Der Regierungsrat bestellt eine Kommission (öV-Kommission), in der die Gemeinden, die betroffenen kantonalen Stellen, die Verkehrs- und Tourismusverbände sowie weitere Anspruchsgruppen angemessen vertreten sind.
 
-VII D/6/1
+<sup>2</sup> Die öV-Kommission hat beratende Stimme und wird für die Entwicklung bzw. Weiterentwicklung des öV-Konzepts nach Artikel 3 Absatz 3 und 4 konsultiert.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+###### Art. 5 Erschliessung Braunwald
 
-Inkrafttreten
+<sup>1</sup> Braunwald wird mittels Standseilbahn erschlossen.
 
-Element
+<sup>2</sup> Der Kanton erschliesst den Hüttenberg ab der Bergstation der Standseilbahn.
 
-Änderung
+# 3. Angebotsbestellung
 
-SBE Fundstelle
+###### Art. 6 Bestellung des Angebots
 
-06.05.2007
+<sup>1</sup> Das zuständige Departement bestellt gestützt auf das öV-Konzept die Linien des regionalen Personenverkehrs sowie des Orts- und Ausflugsverkehrs.
 
-01.01.2008
+<sup>2</sup> Es kann auch Linien und Kurse, die nicht unter Absatz 1 fallen, im Auftrag und auf Kosten von Gemeinden oder Dritten bestellen.
 
-Art. 9
+<sup>3</sup> Es kann Zielvereinbarungen mit den Transportunternehmen abschliessen sowie Linienausschreibungen vornehmen.
 
-totalrevidiert
+<sup>4</sup> Es ist auch zuständig für Genehmigungen zur Beschaffung von Betriebsmitteln der Transportunternehmen.
 
-SBE X/5 330
+# 4. Finanzierung und Beteiligung
 
-03.05.2009
+###### Art. 7 Abgeltungen
 
-01.01.2011
+<sup>1</sup> Die ungedeckten Kosten für Angebote des regionalen Personenverkehrs sowie des Orts- und Ausflugsverkehrs werden durch den Kanton getragen.
 
-Art. 8
+<sup>2</sup> Zusatzkosten für temporäre Anpassungen des Angebots trägt der Verursacher.
 
-totalrevidiert
+<sup>3</sup> Die Transportunternehmen müssen die Hälfte des Gewinns aus den vom Kanton bestellten Angeboten einer Spezialreserve zuweisen. Sie dürfen die Spezialreserve nur zur Deckung von Verlusten der vom Kanton bestellten Angebote verwenden.
 
-SBE XI/3 210
+###### Art. 8 Finanzhilfen, Zusatzleistungen und Beiträge für Infrastruktur und Betrieb
 
-03.05.2009
+<sup>1</sup> Der Kanton kann zur Förderung der Infrastruktur und des Betriebs des öV namentlich folgende Finanzhilfen, Zusatzleistungen und Beiträge leisten:
 
-01.01.2011
+- a. Finanzhilfen an Transportunternehmen des öV;
+- b. Zusatzleistungen beim Angebot, wie Verdichtungen beim Fahrplan;
+- c. Investitionsbeiträge für die Infrastruktur des öV im kantonalen Interesse;
+- d. Beiträge an Tarifmassnahmen;
+- e. Beiträge für den Schienengüterverkehr;
+- f. Beiträge an Luftseilbahnen mit Zugang zu ganzjährig bewohnten Gebieten;
+- g. Beiträge an neue Mobilitätsformen des öV;
+- h. Beiträge an weitere Massnahmen zugunsten des öV.
 
-Art. 9 Abs. 2
+<sup>2</sup> Die Beschlussfassung richtet sich nach den ordentlichen Finanzkompetenzen gemäss Kantonsverfassung.
 
-geändert
+###### Art. 9 Betrieb und Beteiligung
 
-SBE XI/3 210
+<sup>1</sup> Der Kanton kann Transportunternehmen betreiben und sich an diesen beteiligen.
 
-03.05.2009
+<sup>2</sup> Die Beschlussfassung für den Betrieb durch den Kanton richtet sich nach den ordentlichen Finanzkompetenzen gemäss Kantonsverfassung.
 
-01.01.2011
+<sup>3</sup> Die Beschlussfassung über die Beteiligung des Kantons obliegt dem Regierungsrat.
 
-Art. 9 Abs. 3
+# 5. Controlling
 
-aufgehoben
+###### Art. 10 Information
 
-SBE XI/3 210
+<sup>1</sup> Der Kanton informiert jährlich über die Entwicklungen im öV.
 
-02.05.2010
+###### Art. 11 Anforderung an die Wirtschaftlichkeit
 
-01.01.2011
+<sup>1</sup> Der Landrat legt mit dem öV-Konzept Ziel- und Mindestwerte für den Kostendeckungsgrad einzelner Linienkategorien fest.
 
-Art. 7 Abs. 2
+<sup>2</sup> Werden diese Werte bei einzelnen Linien nicht erreicht, ergreift der Regierungsrat geeignete Massnahmen. Er kann bei Nichterreichung der Mindestwerte ein Angebot einstellen.
 
-geändert
+# 6. Zuständigkeiten
 
-SBE XI/5 340
+###### Art. 12 Departement
 
-05.09.2021
+<sup>1</sup> Das zuständige Departement übt alle Befugnisse in Bezug auf den öV aus, die aufgrund der Gesetzgebung nicht einer anderen Behörde übertragen werden.
 
-01.07.2022
+###### Art. 13 Kantonale Fachstelle, Fachorganisationen
 
-Art. 3 Abs. 1
+<sup>1</sup> Der Regierungsrat bezeichnet die kantonale Fachstelle für öV.
 
-geändert
+<sup>2</sup> Die Fachstelle kann einzelne Aufgaben geeigneten Fachorganisationen oder Dritten übertragen.
 
-SBE 2022 23
+###### Art. 14 Kantonale Bewilligungen
 
-05.09.2021
+<sup>1</sup> Der Regierungsrat regelt die Zuständigkeit für kantonale Bewilligungen gestützt auf die Bundes- oder kantonale Gesetzgebung.
 
-01.07.2022
+# 7. Rechtsschutz
 
-Art. 3 Abs. 3, c.
+###### Art. 15 Verfahren und Rechtsschutz
 
-geändert
+<sup>1</sup> Das Verfahren und der Rechtsschutz gegen Verfügungen gestützt auf dieses Gesetz und seine Ausführungsbestimmungen richtet sich nach dem Verwaltungsrechtspflegegesetz[^1].
 
-SBE 2022 23
+# 8. Schlussbestimmungen
 
-5
+###### Art. 16 Übergangsbestimmungen
 
-VII D/6/1
+<sup>1</sup> Der Landrat erlässt das erste öV-Konzept nach Artikel 3 innert zwei Jahren ab Inkrafttreten dieses Gesetzes.
 
-Änderungstabelle - Nach Artikel
-Element
+<sup>2</sup> Der Beschluss der Landsgemeinde vom 6. Mai 2012 betreffend Ausbau öffentlicher Verkehr ab Sommer 2014 – Glarner Sprinter stündlich (jährlicher Rahmenkredit von 6,97 Mio. Fr.) sowie betreffend Beitritt zum Tarifverbund Ostschweiz wird auf den Zeitpunkt des Inkrafttretens des ersten öV-Konzepts aufgehoben.
 
-Beschluss
+<sup>3</sup> Der Regierungsrat erhält bereits ab Inkrafttreten dieses Gesetzes bis zum Inkrafttreten des ersten öV-Konzepts die Kompetenz, nach Artikel 3 Absatz 5 Angebotsergänzungen bzw. -reduktionen im Rahmen seiner ordentlichen Finanzkompetenzen gemäss Kantonsverfassung vorzunehmen.
 
-Inkrafttreten
+<sup>4</sup> Die Verordnung über das Bewilligungsverfahren nach Verordnung über die Personenbeförderung[^2] bleibt in Kraft.
 
-Änderung
+<sup>5</sup> Alle übrigen bisherigen Beschlüsse betreffend den öV werden auf den Zeitpunkt des Inkrafttretens dieses Gesetzes aufgehoben.
 
-SBE Fundstelle
+SBE 2025 21
 
-Art. 3 Abs. 1
+# Änderungstabelle - Nach Beschluss
 
-05.09.2021
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 04.05.2025 | 01.01.2026 | Erlass | Erstfassung | SBE 2025 21 |
 
-01.07.2022
+# Änderungstabelle - Nach Artikel
 
-geändert
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.05.2025 | 01.01.2026 | Erstfassung | SBE 2025 21 |
 
-SBE 2022 23
-
-Art. 3 Abs. 3, c.
-
-05.09.2021
-
-01.07.2022
-
-geändert
-
-SBE 2022 23
-
-Art. 7 Abs. 2
-
-02.05.2010
-
-01.01.2011
-
-geändert
-
-SBE XI/5 340
-
-Art. 8
-
-03.05.2009
-
-01.01.2011
-
-totalrevidiert
-
-SBE XI/3 210
-
-Art. 9
-
-06.05.2007
-
-01.01.2008
-
-totalrevidiert
-
-SBE X/5 330
-
-Art. 9 Abs. 2
-
-03.05.2009
-
-01.01.2011
-
-geändert
-
-SBE XI/3 210
-
-Art. 9 Abs. 3
-
-03.05.2009
-
-01.01.2011
-
-aufgehoben
-
-SBE XI/3 210
-
-6
+[^1]: GS III G/1
+[^2]: GS VII D/6/3
