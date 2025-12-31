@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.2"
 title: "Verordnung über die Aufnahme in die Maturitätsschulen im Anschluss an die Sekundarstufe und nach Abschluss der beruflichen Grundbildung"
 lang: "de"
-version: "2024-01-01"
-source: "https://zh.odat.ch/cc/413.250.2-123.html"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/413.250.2-131.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23324"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -205,13 +205,18 @@ Die Prüfungskommissionen legen die Prüfungstermine fest und veröffentlichen d
 
 <sup>2</sup> Die Fachkommissionen erstellen die Prüfungsaufgaben gestützt auf die Prüfungsanforderungen unter Einbezug von Lehrpersonen der Sekundarstufe I.
 
-*b. Prüfungsfachbereiche im Allgemeinen*
+###### § 24 b. Prüfungsfachbereiche im Allgemeinen
 
-| § 24. Die Prüfung umfasst die folgenden Prüfungsteile: a. Fachbereich Deutsch: |  |
-|---|---|
+Die Prüfung umfasst die folgenden Prüfungsteile:
+
+- a. Fachbereich Deutsch:
+
 | 1. Verfassen eines Textes | 90 Minuten |
+|---|---|
 | 2. Sprachbetrachtung und Textverständnis | 45 Minuten |
-| b. Fachbereich Mathematik: | 90 Minuten |
+| Fachbereich Mathematik: | 90 Minuten |
+
+- b.
 
 ###### § 25 c. Prüfungsfachbereiche für das Liceo artistico
 
@@ -416,15 +421,18 @@ Schülerinnen und Schüler, die in einem anderen Kanton das Zulassungsverfahren 
 
 ###### § 50a[^8] b. Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft
 
-<sup>1</sup> Schülerinnen und Schüler werden prüfungsfrei in die BMS zum Erwerb der BM 2 mit Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, aufgenommen, wenn sie innerhalb der letzten zwei Kalenderjahre die berufliche Grundbildung Kauffrau/Kaufmann EFZ, E-Profil, mit einem Durchschnitt von mindestens 4,5 der Fachnoten Standardsprache, erste Fremdsprache, zweite Fremdsprache sowie Wirtschaft und Gesellschaft I und II abgeschlossen haben.
+<sup>1</sup> Schülerinnen und Schüler werden prüfungsfrei in die BMS zum Erwerb der BM 2 mit Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, aufgenommen, wenn sie innerhalb der letzten zwei Kalenderjahre
 
-<sup>2</sup> Liegen im Zeitpunkt des Entscheides über die prüfungsfreie Zulassung die entsprechenden EFZ-Fachnoten noch nicht vor, wird auf die letzte Semesterzeugnisnote des jeweiligen Faches abgestellt. Das Fach Wirtschaft und Gesellschaft zählt doppelt.
+- a. die BM 1 mit gleicher Ausrichtung und gleichem Typ abgebrochen oder
+- b. die berufliche Grundbildung Kauffrau/Kaufmann EFZ mit einer Gesamtnote von mindestens 4,5 erlangt haben.
+
+<sup>2</sup> Liegt das EFZ im Zeitpunkt des Entscheides über die prüfungsfreie Zulassung gemäss Abs. 1 lit. b nicht vor, wird auf die bis zum Ende des ersten Semesters des letzten Schuljahres vorliegenden Noten der beruflichen Grundbildung gemäss Art. 16 Abs. 1 Bst. b BBG[^7] abgestellt. Die Berechnung der Noten erfolgt in Übereinstimmung mit der Berechnung der Noten im Qualifikationsverfahren gemäss der Verordnung des SBFI vom 16. August 2021 über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ)[^9].
 
 ###### § 51 Ausserkantonales Zulassungsverfahren für die BMS
 
 Schülerinnen und Schüler, die in einem anderen Kanton das Zulassungsverfahren für eine öffentliche BMS erfolgreich durchlaufen haben, werden prüfungsfrei aufgenommen.
 
-###### § 51a[^8] Anmeldung
+###### § 51a[^10] Anmeldung
 
 Für die Anmeldung zur Aufnahme ohne Aufnahmeprüfung gilt der Termin gemäss § 15 Abs. 1 lit. c.
 
@@ -535,7 +543,7 @@ Als Stichtage für die Altersgrenze gemäss § 3 gelten:
 - e. im Eintrittsjahr 2027 der 1. Juli,
 - f. im Eintrittsjahr 2028 der 16. Juli.
 
-###### § 67[^9] ZAP im Schuljahr 2021/2022
+###### § 67[^11] ZAP im Schuljahr 2021/2022
 
 Für Schülerinnen und Schüler, die im Schuljahr 2021/2022 die zentrale Aufnahmeprüfung absolvieren, gilt das bisherige Recht.
 
@@ -546,5 +554,7 @@ Für Schülerinnen und Schüler, die im Schuljahr 2021/2022 die zentrale Aufnahm
 [^5]: Fassung gemäss RRB vom 4. Oktober 2023 (OS 78, 466; ABl 2023-10-20). In Kraft seit 1. Januar 2024.
 [^6]: Fassung gemäss RRB vom 4. Mai 2022 (OS 77, 341; ABl 2022-05-13). In Kraft seit 1. August 2022.
 [^7]: SR 412.10.
-[^8]: Eingefügt durch RRB vom 4. Mai 2022 (OS 77, 341; ABl 2022-05-13). In Kraft seit 1. August 2022.
-[^9]: Fassung gemäss RRB vom 2. Juni 2021 (OS 76, 269; ABl 2021-06-11). In Kraft seit 1. August 2022.
+[^8]: Fassung gemäss RRB vom 27. August 2025 (OS 80, 301; ABl 2025-09-12). In Kraft seit 1. Januar 2026.
+[^9]: SR 412.101.221.73.
+[^10]: Eingefügt durch RRB vom 4. Mai 2022 (OS 77, 341; ABl 2022-05-13). In Kraft seit 1. August 2022.
+[^11]: Fassung gemäss RRB vom 2. Juni 2021 (OS 76, 269; ABl 2021-06-11). In Kraft seit 1. August 2022.
