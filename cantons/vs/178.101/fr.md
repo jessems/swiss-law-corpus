@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "178.101"
 title: "Reglement betreffend das Notariatsgesetz"
 lang: "fr"
-version: "2025-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/3509/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/178.101/versions/3510/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18940"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>concernant la loi sur le notariat
 
 (RLN)
 
-du 07.09.2005 (état 01.09.2025)
+du 07.09.2005 (état 01.01.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -96,7 +96,7 @@ arrête:
 
 <sup>1</sup> Il y a deux sessions d'examen par année, l'une au printemps et l'autre en automne.
 
-<sup>2</sup> L'examen écrit est informatisé et a lieu dans les premières quinzaines de mai et de novembre. \*
+<sup>2</sup> L'examen écrit est informatisé et a lieu dans les premières quinzaines d'avril et d'octobre. \*
 
 <sup>3</sup> La date des épreuves orales est fixée par la commission des examens; les candidats en sont avisés au moins une semaine à l'avance.
 
@@ -104,7 +104,7 @@ arrête:
 
 <sup>1</sup> Le département décide, en première instance de l'admission d'un candidat à l'examen.
 
-<sup>2</sup> Les demandes d'inscription à l'examen sont adressées par écrit au département au plus tard le 15 mars pour la session de printemps et le 15 septembre pour la session d'automne. \*
+<sup>2</sup> Les demandes d'inscription à l'examen sont adressées par écrit au département au plus tard le 1<sup>er</sup>mars pour la session de printemps et le 1<sup>er</sup> septembre pour la session d'automne. \*
 
 <sup>3</sup> Elles ne sont admises que moyennant vérification que les conditions sont remplies sur le vu des attestations de stages au sens de l'article 4 et versement de l'émolument suivant: \*
 
@@ -564,6 +564,8 @@ RCV BO/Abl. 46/2005
 | 06.12.2023 | 01.01.2024 | Art. 46 al. 1, c) | modifié | RO/AGS 2023-120 |
 | 06.12.2023 | 01.01.2024 | Titre T3 | introduit | RO/AGS 2023-120 |
 | 06.12.2023 | 01.01.2024 | Art. T3-1 | introduit | RO/AGS 2023-120 |
+| 06.11.2024 | 01.01.2026 | Art. 7 al. 2 | modifié | RO/AGS 2024-124 |
+| 06.11.2024 | 01.01.2026 | Art. 8 al. 2 | modifié | RO/AGS 2024-124 |
 | 27.08.2025 | 01.09.2025 | Art. 26 al. 1 | modifié | RO/AGS 2025-085 |
 | 27.08.2025 | 01.09.2025 | Titre T4 | introduit | RO/AGS 2025-085 |
 | 27.08.2025 | 01.09.2025 | Art. T4-1 | introduit | RO/AGS 2025-085 |
@@ -578,7 +580,9 @@ RCV BO/Abl. 46/2005
 | Art. 1 al. 5 | 01.06.2011 | 17.06.2011 | introduit | BO/Abl. 24/2011 |
 | Art. 2 al. 1<sup>bis</sup> | 01.12.2021 | 01.01.2022 | introduit | RO/AGS 2021-164 |
 | Art. 7 al. 2 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-088 |
+| Art. 7 al. 2 | 06.11.2024 | 01.01.2026 | modifié | RO/AGS 2024-124 |
 | Art. 8 al. 2 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-088 |
+| Art. 8 al. 2 | 06.11.2024 | 01.01.2026 | modifié | RO/AGS 2024-124 |
 | Art. 8 al. 3 | 18.06.2014 | 01.01.2015 | modifié | BO/Abl. 26/2014 |
 | Art. 8 al. 3 | 16.10.2019 | 01.12.2019 | modifié | RO/AGS 2019-088 |
 | Art. 8 al. 3, a) | 16.10.2019 | 01.12.2019 | introduit | RO/AGS 2019-088 |
