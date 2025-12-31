@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "833.151"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2024-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/833.151/versions/1510/show_as_json"
+version: "2026-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/833.151/versions/1591/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2704"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Pflegefinanzierung
 
 (PFV)
 
-vom 20.12.2016 (Stand 01.01.2024)
+vom 20.12.2016 (Stand 01.01.2026)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -147,6 +147,8 @@ verordnet:
 | Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV | 89.90 \* |
 | Grundpflege nach Art. 7 Abs. 2 lit. c KLV | 80.30 \* |
 
+<sup>4</sup> Soweit Angehörige der versicherten Person (Ehe oder eingetragene Partnerschaft, Eltern, Nachkommen, Geschwister, faktische Lebensgemeinschaft) als Angestellte einer Spitex-Organisation in der Grundpflege tätig werden, gilt abweichend von Abs. 1 - 3 ein Höchst- oder Normansatz von Fr. 64.20 je Stunde. \*
+
 ###### Art. 12a \* …
 
 ###### Art. 13 Ermittlung des Pflegebedarfs
@@ -181,6 +183,8 @@ verordnet:
   -  allfälliger Beitrag an die Hilfe zu Hause.
 
 <sup>3</sup> Wird die Pflege für eine versicherte Person von mehreren Leistungserbringern erbracht, haben sie sich darüber zu verständigen, wer den Eigenanteil in Rechnung stellt.
+
+<sup>4</sup> Auf der Rechnung ist auszuweisen, wenn die Grundpflege durch Angehörige erbracht wird (Art. 12 Abs. 4). \*
 
 ###### Art. 17 Kostenrechnung
 
@@ -350,6 +354,8 @@ Lf. Nr. / Abl. 1330 / 2016, S. 1710
 | 26.09.2023 | 01.01.2024 | Art. 12 Abs. 2, Tabelle, "Grundpflege nach Art. 7 Abs. 2 lit. c KLV" / "Franken je Stunde" | geändert | 1492 / 29.09.2023 |
 | 26.09.2023 | 01.01.2024 | Art. 12 Abs. 3, Tabelle, "Grundpflege nach Art. 7 Abs. 2 lit. c KLV" / "Franken je Stunde" | geändert | 1492 / 29.09.2023 |
 | 26.09.2023 | 01.01.2024 | Art. 12a | aufgehoben | 1492 / 29.09.2023 |
+| 23.09.2025 | 01.01.2026 | Art. 12 Abs. 4 | eingefügt | 1532 / 26.09.2025 |
+| 23.09.2025 | 01.01.2026 | Art. 16 Abs. 4 | eingefügt | 1532 / 26.09.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -461,8 +467,10 @@ Lf. Nr. / Abl. 1330 / 2016, S. 1710
 | Art. 12 Abs. 3, Tabelle, "Untersuchung und Behandlung nach Art. 7 Abs. 2 lit. b KLV" / "Franken je Stunde" | 22.09.2020 | 01.01.2021 | geändert | 1421 / 29.01.2021 |
 | Art. 12 Abs. 3, Tabelle, "Grundpflege nach Art. 7 Abs. 2 lit. c KLV" / "Franken je Stunde" | 22.09.2020 | 01.01.2021 | geändert | 1421 / 29.01.2021 |
 | Art. 12 Abs. 3, Tabelle, "Grundpflege nach Art. 7 Abs. 2 lit. c KLV" / "Franken je Stunde" | 26.09.2023 | 01.01.2024 | geändert | 1492 / 29.09.2023 |
+| Art. 12 Abs. 4 | 23.09.2025 | 01.01.2026 | eingefügt | 1532 / 26.09.2025 |
 | Art. 12a | 27.11.2018 | 01.01.2019 | eingefügt | 1370 / 2018, S. 1623 |
 | Art. 12a | 26.09.2023 | 01.01.2024 | aufgehoben | 1492 / 29.09.2023 |
+| Art. 16 Abs. 4 | 23.09.2025 | 01.01.2026 | eingefügt | 1532 / 26.09.2025 |
 
 [^1]: PFG (bGS 833.15)
 [^2]: bGS 811.1
