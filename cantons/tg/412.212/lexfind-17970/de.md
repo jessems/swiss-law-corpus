@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.212"
 title: "Verordnung über die berufliche Grundbildung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.212/versions/2837/show_as_json"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.212/versions/2947/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17970"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die berufliche Grundbildung \*
 
 (BbG)
 
-vom 25.11.2014 (Stand 01.01.2025)
+vom 25.11.2014 (Stand 01.01.2026)
 
 # 1. Unterricht an den Berufsfachschulen
 
@@ -78,33 +78,32 @@ vom 25.11.2014 (Stand 01.01.2025)
 
 - 1. Noten für die Leistungen in den Fächern nach Bildungsplan
 - 2. Noten für die Leistungen der Freikurse
-- 3. Unentschuldigte und entschuldigte Absenzen in Lektionen
+- 3. \* Absenzen in Lektionen
 
-<sup>3</sup> Das Zeugnis ist von den Lernenden, bei Unmündigen von der gesetzlichen Vertretung, sowie von den für die Ausbildung verantwortlichen Personen zu unterschreiben.
+<sup>3</sup> Die Berufsfachschulen stellen sicher, dass Lernende und Betriebe das Zeugnis erhalten. \*
 
 ###### § 9 Absenzen
 
-<sup>1</sup> Als Entschuldigungsgründe für Absenzen werden nur triftige Gründe anerkannt, insbesondere:
+<sup>1</sup> Als Gründe für Absenzen gelten insbesondere: \*
 
 - 1. Erfüllung gesetzlicher Pflichten
-- 2. Krankheit und Unfall, welche den Schulbesuch ausschliessen
-- 3. Notfallarbeiten im Ausbildungsbetrieb, wenn das übrige Personal ebenfalls dafür eingesetzt wird
-- 4. Betriebsferien bis maximal zwei Wochen
+- 2. \* Krankheit und Unfall, wenn dadurch der Schulbesuch verunmöglicht wird
+- 3.–4. \* …
 - 5. ausserschulische Jugendarbeit im Rahmen von Art. 329e OR[^2]
 
 ###### § 10 Disziplinarmassnahmen
 
-<sup>1</sup> Lehrpersonen können Lernende, welche den Unterricht oder den Schulbetrieb stören, Anordnungen nicht Folge leisten, sich nicht an die Schulordnung halten oder unentschuldigt dem Unterricht fern bleiben, disziplinarisch bestrafen und insbesondere folgende Strafen und Massnahmen anordnen: \*
+<sup>1</sup> Lehrpersonen können Lernende, die den Unterricht oder den Schulbetrieb stören, Anordnungen nicht Folge leisten oder sich nicht an die Schulordnung halten, disziplinarisch bestrafen und insbesondere folgende Strafen und Massnahmen anordnen: \*
 
 - 1. \* Beschaffung fehlender Unterlagen
 - 2. \* zusätzliche Aufgaben
-- 3. \* Wegnahme von den Unterricht störenden Gegenständen für die Dauer des Unterrichts
+- 3. \* Wegnahme von Gegenständen, die den Unterricht stören, für die Dauer des Unterrichts
 - 4. \* Ausschluss vom laufenden Unterricht
 - 5. \* Geldbussen bis Fr. 50
 
-<sup>1<sup>bis</sup></sup> Nach Anordnung einer Geldbusse gemäss Abs. 1 Ziff. 5 erlässt der Rektor oder die Rektorin auf Verlangen einen anfechtbaren Entscheid. \*
+<sup>1<sup>bis</sup></sup> Nach Anordnung einer Geldbusse gemäss Abs. 1 Ziff. 5 erlässt der Rektor oder die Rektorin oder der Prorektor oder die Prorektorin auf Verlangen einen Entscheid. \*
 
-<sup>2</sup> Der Rektor oder die Rektorin kann folgende Disziplinarmassnahmen unter gleichzeitiger Mitteilung an die Lehrvertragsparteien verhängen: \*
+<sup>2</sup> Der Rektor oder die Rektorin oder der Prorektor oder die Prorektorin kann folgende Disziplinarmassnahmen unter gleichzeitiger Mitteilung an die Lehrvertragsparteien verhängen: \*
 
 - 1. \* schriftlicher Verweis
 - 2. \* vorübergehende Wegweisung aus Unterricht, Freifächern, Exkursionen oder Schulanlässen
@@ -349,14 +348,24 @@ vom 25.11.2014 (Stand 01.01.2025)
 | Erlass | 25.11.2014 | 01.01.2015 | Erstfassung | 48/2014 |
 | Erlasstitel | 22.10.2024 | 01.01.2025 | geändert | 43/2024​ |
 | § 6 Abs. 3 | 08.08.2016 | 01.08.2016 | geändert | 32/2016 |
+| § 8 Abs. 2, 3. | 21.10.2025 | 01.01.2026 | geändert | 43/2025 |
+| § 8 Abs. 3 | 21.10.2025 | 01.01.2026 | geändert | 43/2025 |
+| § 9 Abs. 1 | 21.10.2025 | 01.01.2026 | geändert | 43/2025 |
+| § 9 Abs. 1, 2. | 21.10.2025 | 01.01.2026 | geändert | 43/2025 |
+| § 9 Abs. 1, 3. | 21.10.2025 | 01.01.2026 | aufgehoben | 43/2025 |
+| § 9 Abs. 1, 4. | 21.10.2025 | 01.01.2026 | aufgehoben | 43/2025 |
 | § 10 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 10 Abs. 1 | 21.10.2025 | 01.01.2026 | geändert | 43/2025 |
 | § 10 Abs. 1, 1. | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
 | § 10 Abs. 1, 2. | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
 | § 10 Abs. 1, 3. | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 10 Abs. 1, 3. | 21.10.2025 | 01.01.2026 | geändert | 43/2025 |
 | § 10 Abs. 1, 4. | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
 | § 10 Abs. 1, 5. | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
 | § 10 Abs. 1<sup>bis</sup> | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 10 Abs. 1<sup>bis</sup> | 21.10.2025 | 01.01.2026 | geändert | 43/2025 |
 | § 10 Abs. 2 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 10 Abs. 2 | 21.10.2025 | 01.01.2026 | geändert | 43/2025 |
 | § 10 Abs. 2, 1. | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 10 Abs. 2, 2. | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
 | § 10 Abs. 2, 3. | 05.12.2017 | 01.01.2018 | aufgehoben | 49/2017 |
