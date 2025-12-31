@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Verordnung vom 30. Oktober 2002 über die Ausdehnung der Selbsthilfemassnahmen von Branchen- und Produzentenorganisationen (Verordnung über die Branchen- und Produzentenorganisationen, VBPO)"
 short: "VBPO"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2002-703-20230101-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2002-703-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Ausdehnung der Selbsthilfemassnahmen <br>von Branchen- 
 
 (Verordnung über die Branchen- und <br>Produzentenorganisationen, VBPO<sup>[^1]</sup>)
 
-vom 30. Oktober 2002 (Stand am 1. Januar 2023)
+vom 30. Oktober 2002 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -188,8 +188,6 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
 Anhang 1
 
-- [tab]
-
 Anhang 2
 
 (Art. 11)
@@ -221,7 +219,7 @@ Die Administrationsstelle nach Artikel 12 der Milchpreisstützungsverordnung vom
 
 ## 4. Geltungsdauer
 
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2025.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2029.
 
 # B. Produzentenorganisation Schweizer Bauernverband
 
@@ -244,15 +242,15 @@ Das Bundesamt übermittelt dem SBV auf Anfrage die Adressen der Tierhalter sowie
 
 ## 4. Geltungsdauer
 
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2025.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2029.
 
 # C. Produzentenorganisation GalloSuisse
 
 ## 1. Höhe der Beiträge
 
-1.1. Nichtmitglieder müssen folgende Beiträge an den GalloSuisse als Produzentenorganisation nach Artikel 2 Absatz 2 leisten:
+1.1. Nichtmitglieder müssen folgende Beiträge an GalloSuisse als Produzentenorganisation nach Artikel 2 Absatz 2 leisten:
 
-- a. Käufer von Hennenküken oder Junghennen 30 Rappen je Tier;
+- a. Käufer von Hennenküken oder Junghennen 40 Rappen je Tier;
 - b. Käufer von Bruteiern 12 Rappen pro Ei.
 
 1.2. Die Beitragspflicht gilt nur für Käufer, die mindestens 500 Aufzuchttiere (der Legelinien) oder 500 Legehennen halten.
@@ -263,14 +261,14 @@ Die gemäss Ziffer 1 geleisteten Beiträge müssen für die Marketing-Kommunikat
 
 ## 3. Weitergabe von Daten
 
-Das Bundesamt übermittelt dem GalloSuisse auf Anfrage folgende Daten:
+Das Bundesamt übermittelt GalloSuisse auf Anfrage folgende Daten:
 
 - a. die Adressen von inländischen Produzentinnen und Produzenten, die mindestens 500 Aufzuchttiere der Legelinien oder 500 Legehennen halten, sowie die Zahl der effektiv gehaltenen Tiere;
 - b. die Adressen der Importeure von Bruteiern, Küken und Junghennen sowie die von ihnen eingeführten Mengen.
 
 ## 4. Geltungsdauer
 
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2025.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2029.
 
 # D. Branchenorganisation Emmentaler Switzerland
 
@@ -302,7 +300,7 @@ Die Administrationsstelle nach Artikel 12 MSV übermittelt der ES auf Anfrage fo
 
 ## 4. Geltungsdauer
 
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2025.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2029.
 
 # E. Branchenorganisation Interprofession du Vacherin Fribourgeois
 
@@ -350,7 +348,7 @@ Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2025.
 
 ## 2. Verwendung der Beiträge
 
-Der gemäss Ziffer 1 geleistete Beitrag darf nur für die jährlichen Werbekampagnen der Jahre 2023–2025 zur Förderung von Schweizer Wein eingesetzt werden. Die nach Ablauf eines Jahres nicht verwendeten Mittel können zur Finanzierung derselben Massnahmen auf die neue Rechnung vorgetragen werden.
+Der gemäss Ziffer 1 geleistete Beitrag darf nur für die jährlichen Werbekampagnen der Jahre 2026–2028 zur Förderung von Schweizer Wein eingesetzt werden. Die nach Ablauf eines Jahres nicht verwendeten Mittel können zur Finanzierung derselben Massnahmen auf die neue Rechnung vorgetragen werden.
 
 ## 3. Weitergabe von Daten
 
@@ -361,7 +359,7 @@ Die für die Weinwirtschaft und die Weinlesekontrolle zuständigen kantonalen St
 
 ## 4. Geltungsdauer
 
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2025.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2028.
 
 [^1]: Abkürzung eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5581).
 [^2]: SR 910.1
