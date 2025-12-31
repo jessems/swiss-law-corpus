@@ -3,489 +3,337 @@ jurisdiction: "AG"
 number: "751.200"
 title: "Gesetz über das kantonale Strassenwesen"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/244115/de"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/751.200/versions/3880/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33685"
-format: "pdf"
+format: "lexwork"
 ---
 
 751.200
 
-Gesetz
-über das kantonale Strassenwesen (Strassengesetz, StrG)
-Vom 15. Juni 2021 (Stand 1. Januar 2022)
+Gesetz<br>über das kantonale Strassenwesen
+
+(Strassengesetz, StrG)
+
+Vom 15.06.2021 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Aargau,
+
 gestützt auf § 49 der Kantonsverfassung,
+
 beschliesst:
 
-1. Allgemeine Bestimmungen
-§ 1
-Zweck
-1
-Dieses Gesetz regelt das kantonale Strassenwesen.
-2
-Das kantonale Strassenwesen umfasst Bau, Unterhalt, Betrieb und Finanzierung
-der Kantonsstrassen sowie der weiteren Verkehrsanlagen von kantonalem Interesse.
-§ 2
-Definitionen
-1
-Als Kantonsstrassen gelten die im Eigentum des Kantons stehenden Strassen mit
-allen ihren Bestandteilen.
-2
-Als weitere Verkehrsanlagen von kantonalem Interesse gelten
-a)
-kantonale Velorouten,
-b)
-Wanderwege,
-c)
-Ausnahmetransportrouten,
-d)
-Anlagen, die Kantonsstrassen unmittelbar entlasten,
-e)
-Verkehrsmanagementsysteme mit Auswirkungen auf Kantonsstrassen.
-3
-Als Innerortsstrecken gelten diejenigen Abschnitte von Kantonsstrassen, entlang
-denen das anstossende Land wenigstens zur Hälfte überbaut ist. Der Regierungsrat
-legt die Abgrenzung der Innerortsstrecken durch Verordnung fest. Er kann Strassenzüge mit Beschränkung des Zutritts oder der Anschlüsse sowie Brücken und Tunnel
-zu Ausserortsstrecken erklären.
-4
-Als Sanierung gelten Massnahmen, welche die Funktionsfähigkeit von bestehenden
-Verkehrsanlagen erhalten oder wiederherstellen.
-* Änderungstabellen am Schluss des Erlasses
+# 1. Allgemeine Bestimmungen
 
-1
+###### § 1 Zweck
 
-751.200
-§ 3
-Netzfestlegung
-1
-Der Grosse Rat legt das Kantonsstrassennetz und seine Einteilung fest. Die Planung von Neuanlagen von Kantonsstrassen erfolgt im Rahmen der Richtplanung.
-2
-Das Netz der kantonalen Velorouten und der Wanderwege wird im Richtplan festgelegt.
-3
-Werden Gemeindestrassen zu Kantonsstrassen erklärt und umgekehrt, wird das
-Eigentum in der Regel im instandgesetzten Zustand unentgeltlich übertragen.
-§ 4
-Zusammenarbeit Kanton – Gemeinden
-1
-Kanton und Gemeinden sind zur Zusammenarbeit im kantonalen Strassenwesen
-verpflichtet.
-2
-Sie arbeiten insbesondere bei der Planung, der Projektierung und beim Bau von
-Kantonsstrassen und weiteren Verkehrsanlagen von kantonalem Interesse sowie
-beim Landerwerb zusammen und stimmen ihre Bauvorhaben zeitlich und inhaltlich
-ab.
-3
-Der Kanton hört die Gemeinden vor wichtigen Entscheidungen an, namentlich bei
-der Netzfestlegung, der Abgrenzung der Innerortsstrecken und der Bezeichnung der
-Ausnahmetransportrouten.
+<sup>1</sup> Dieses Gesetz regelt das kantonale Strassenwesen.
 
-2. Kantonsstrassen
-2.1. Planung, Projektierung und Bau
-§ 5
-Zuständigkeit
-1
-Der Kanton ist für die Planung, Projektierung und den Bau der Kantonsstrassen
-verantwortlich. Er kann insbesondere bei der Ausführung von Innerortsstrecken Teilaufgaben an Gemeinden oder Private übertragen.
-§ 6
-Planung und Projektierung
-1
-Bei der zeitlichen Planung von Unterhalts- und Sanierungsprojekten nimmt der
-Kanton auf die Interessen der Gemeinden Rücksicht.
-2
-Das zuständige Departement kann generelle Projekte für Neuanlagen von Kantonsstrassen ausarbeiten. Das generelle Projekt legt die Linienführung, die Breite und die
-wichtigsten Bestandteile der Strassenanlage fest.
-3
-Beschlüsse des Grossen Rats über Verpflichtungskredite für Neuanlagen erfolgen
-in der Regel auf der Grundlage eines generellen Projekts.
+<sup>2</sup> Das kantonale Strassenwesen umfasst Bau, Unterhalt, Betrieb und Finanzierung der Kantonsstrassen sowie der weiteren Verkehrsanlagen von kantonalem Interesse.
 
-2
+###### § 2 Definitionen
 
-751.200
-§ 7
-Bauprojekte
-1
-Die Bauprojekte und das Verfahren richten sich nach § 95 des Gesetzes über
-Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1).
-§ 8
-Ausbaustandard
-1
-Der Regierungsrat regelt den Ausbaustandard durch Verordnung. Dabei sind die
-Netzfunktion und die Gestaltung der Strassenräume zu berücksichtigen.
-2
-Der Kanton kann im Rahmen eines Bauvorhabens Massnahmen, die über den Ausbaustandard hinausgehen, auf Kosten der bestellenden Gemeinden oder der Anstösserinnen und Anstösser realisieren, wenn dies im öffentlichen Interesse liegt.
-§ 9
-Landerwerb
-1
-Der Kanton erwirbt die für die Kantonsstrassen nötigen Flächen und Rechte.
-2
-Er kann für den Strassenbau oder zum Zweck des Abtauschs geeignete Flächen
-und Rechte vorsorglich erwerben.
-3
-Für den Bau von weiteren Verkehrsanlagen von kantonalem Interesse kann er den
-Landerwerb übernehmen.
-§ 10
-Kreditbewilligung, Zuständigkeit
-1
-Über Verpflichtungskredite zu Lasten der Strassenrechnung beschliesst der Grosse
-Rat, wenn
-a)
-es um den Bau von Neuanlagen von Kantonsstrassen geht,
-b)
-der Verpflichtungskredit dem Ausgabenreferendum gemäss § 63 Abs. 1 lit. d
-der Kantonsverfassung untersteht,
-c)
-er bei fehlendem Beitragsbeschluss der Gemeinde gemäss § 32 gleichzeitig
-den Gemeindebeitrag festzulegen hat.
-2
-In allen übrigen Fällen beschliesst der Regierungsrat.
-3
-Ausgaben für die Sanierung von Kantonsstrassen und weiteren Verkehrsanlagen
-von kantonalem Interesse unterstehen nicht dem Ausgabenreferendum.
+<sup>1</sup> Als Kantonsstrassen gelten die im Eigentum des Kantons stehenden Strassen mit allen ihren Bestandteilen.
 
-2.2. Unterhalt und Betrieb
-§ 11
-Unterhalt
-1
-Der Kanton ist für den Unterhalt der Kantonsstrassen verantwortlich.
-2
-Für den Unterhalt gelten die §§ 5–10 sinngemäss.
+<sup>2</sup> Als weitere Verkehrsanlagen von kantonalem Interesse gelten
 
-1)
+- a) kantonale Velorouten,
+- b) Wanderwege,
+- c) Ausnahmetransportrouten,
+- d) Anlagen, die Kantonsstrassen unmittelbar entlasten,
+- e) Verkehrsmanagementsysteme mit Auswirkungen auf Kantonsstrassen.
 
-SAR 713.100
+<sup>3</sup> Als Innerortsstrecken gelten diejenigen Abschnitte von Kantonsstrassen, entlang denen das anstossende Land wenigstens zur Hälfte überbaut ist. Der Regierungsrat legt die Abgrenzung der Innerortsstrecken durch Verordnung fest. Er kann Strassenzüge mit Beschränkung des Zutritts oder der Anschlüsse sowie Brücken und Tunnel zu Ausserortsstrecken erklären.
 
-3
+<sup>4</sup> Als Sanierung gelten Massnahmen, welche die Funktionsfähigkeit von bestehenden Verkehrsanlagen erhalten oder wiederherstellen.
 
-751.200
-§ 12
-Betrieb
-1
-Der Kanton betreibt die Kantonsstrassen in Zusammenarbeit mit den Gemeinden.
-Die Aufgabenverteilung richtet sich nach folgenden Grundsätzen:
-a)
-An Ausserortsstrecken besorgt der Kanton den Betrieb,
-b)
-an Innerortsstrecken besorgen der Kanton und die Gemeinden den Betrieb
-gemeinsam.
-2
-Der Regierungsrat regelt durch Verordnung die Einzelheiten der Aufgabenverteilung beim Betrieb. Abweichungen von Absatz 1 sind zulässig, wenn sie die Handlungsspielräume der Beteiligten vergrössern oder die Aufgaben wirtschaftlicher erfüllt werden können.
-§ 13
-Strassenbeleuchtung
-1
-Der Regierungsrat regelt die technischen Anforderungen an die Strassenbeleuchtung der Kantonsstrassen, deren Betrieb sowie die Einzelheiten der Abgeltung an die
-Gemeinden durch Verordnung.
-2
-Er berücksichtigt dabei die Interessen der Gemeinden, der Sicherheit, der Reduktion der Lichtverschmutzung und des Energieverbrauchs.
-3
-An die Beleuchtung der Innerortsstrecken, die der Regelung von Absatz 1 entspricht, leistet der Kanton den Gemeinden eine jährliche Abgeltung von 65 % der
-durchschnittlichen Gesamtkosten. Die Verordnung kann eine Pauschalabgeltung pro
-Leuchtpunkt vorsehen.
-§ 14
-Entwässerung
-1
-Die Gemeinden sind verpflichtet, das von Kantonsstrassen abfliessende Wasser unentgeltlich in ihre Kanalisationen aufzunehmen, wenn es nicht auf andere Art zu beseitigen ist.
-2
-Müssen deshalb die Kanalisationen vergrössert werden, gehen die Kosten in dem
-Umfang zu Lasten des Strassenbaus, als sie durch die Strassenentwässerung verursacht werden.
-§ 15
-Verzicht auf Benutzungsgebühren
-1
-Für Leitungen der Gemeinden und eigenwirtschaftlicher Betriebe, die der allgemeinen Ver- und Entsorgung dienen, werden keine Gebühren für die Benutzung des
-Kantonsstrassenareals erhoben. Im Übrigen gilt § 103 BauG.
+###### § 3 Netzfestlegung
 
-2.3. Besondere Regelungen
-§ 16
-Zuständigkeit im Bereich von Kantonsstrassen
-1
-Bau, Unterhalt und Betrieb von Lichtsignalanlagen an Gemeinde- und Privatstrassen im Bereich von Verzweigungen mit Kantonsstrassen sind Sache des Kantons.
+<sup>1</sup> Der Grosse Rat legt das Kantonsstrassennetz und seine Einteilung fest. Die Planung von Neuanlagen von Kantonsstrassen erfolgt im Rahmen der Richtplanung.
 
-4
+<sup>2</sup> Das Netz der kantonalen Velorouten und der Wanderwege wird im Richtplan festgelegt.
 
-751.200
-2
+<sup>3</sup> Werden Gemeindestrassen zu Kantonsstrassen erklärt und umgekehrt, wird das Eigentum in der Regel im instandgesetzten Zustand unentgeltlich übertragen.
 
-Der Kanton sorgt zusammen mit der Bahnunternehmung für die Sanierung von Niveauübergängen im Bereich von Verzweigungen mit Kantonsstrassen.
-3
-Der Kanton kann Fahrzeugabstellplätze für die gemeinsame Weiterfahrt sowie
-Lastwagen-Ausstellplätze erstellen.
-4
-Für Bau, Unterhalt, Betrieb und Finanzierung gelten die Bestimmungen für Kantonsstrassen sinngemäss.
-§ 17
-Kombinierte Projekte
-1
-Im Rahmen von verkehrsträgerübergreifenden Gesamtprojekten, Verkehrsmanagementprojekten oder zur Umsetzung von flankierenden Massnahmen bei Kantonsstrassenbauvorhaben kann der Kanton mit Zustimmung des Gemeinderats Massnahmen auf Gemeindestrassen in die Planung und Projektierung einbeziehen.
-2
-Die Planungs- und Projektierungskosten gehen zu Lasten des Kantonsstrassenbauvorhabens.
-§ 18
-Planung und Realisierung im Auftrag
-1
-Der Kanton kann im Auftrag des Bundes Massnahmen an Nationalstrassen planen
-und realisieren.
-2
-Im Rahmen der Realisierung von Kantonsstrassenbauvorhaben kann der Kanton im
-Auftrag der Gemeinde gleichzeitig Massnahmen auf Gemeindestrassen umsetzen.
+###### § 4 Zusammenarbeit Kanton – Gemeinden
 
-3. Weitere Verkehrsanlagen von kantonalem Interesse
-§ 19
-Kantonale Velorouten
-1
-Der Kanton baut und finanziert die kantonalen Velorouten.
-2
-Das Eigentum an den kantonalen Velorouten, die nicht Bestandteile von Kantonsstrassen sind, überträgt der Kanton nach dem Bau unentgeltlich an die Gemeinden.
-Diese übernehmen den Betrieb und den Unterhalt.
-3
-Der Kanton leistet den Gemeinden einen Beitrag von 50 % an die Kosten der Belagssanierung von Radwegen, die Bestandteile des kantonalen Veloroutennetzes sind
-und keine Erschliessungsfunktion haben.
-§ 20
-Wanderwege
-1
-Der Kanton baut und finanziert die Wanderwege und besorgt deren Unterhalt,
-wenn sie nicht Bestandteil von Gemeindestrassen oder von dem Gemeingebrauch
-zugänglichen Privatstrassen sind.
-2
-Er kann die Aufgaben vertraglich an eine gemeinnützige Organisation übertragen.
+<sup>1</sup> Kanton und Gemeinden sind zur Zusammenarbeit im kantonalen Strassenwesen verpflichtet.
 
-5
+<sup>2</sup> Sie arbeiten insbesondere bei der Planung, der Projektierung und beim Bau von Kantonsstrassen und weiteren Verkehrsanlagen von kantonalem Interesse sowie beim Landerwerb zusammen und stimmen ihre Bauvorhaben zeitlich und inhaltlich ab.
 
-751.200
-§ 21
-Ausnahmetransportrouten
-1
-Der Regierungsrat bezeichnet durch Verordnung die Strassen, die als Ausnahmetransportrouten dienen und legt ihren Ausbaustandard fest.
-2
-Wird eine Strasse in das Netz der Ausnahmetransportrouten aufgenommen, trägt
-der Kanton die Mehrkosten, die beim Bau oder Ausbau der Strasse entstehen und
-durch die Eigenschaft als Ausnahmetransportroute bedingt sind.
-§ 22
-Anlagen, die Kantonsstrassen unmittelbar entlasten
-1
-Der Kanton leistet zu Lasten der Strassenrechnung Baubeiträge für
-a)
-Umsteigeinfrastrukturen, die den Wechsel vom Individualverkehr auf den öffentlichen Verkehr begünstigen,
-b)
-Parallelstrassen und Radwege, die Kantonsstrassen unmittelbar entlasten,
-c)
-Massnahmen an Gemeindestrassen, die der unmittelbaren Entlastung der Kantonsstrassen dienen, wie Verkehrsmanagements- oder flankierende Massnahmen.
-2
-Die Beiträge bemessen sich nach dem Grad der Entlastung der Kantonsstrassen,
-betragen jedoch höchstens 50 % der Gesamtkosten.
-§ 23
-Verkehrsmanagementsysteme
-1
-Zur Verflüssigung des Verkehrs und zur Verbesserung der Fahrplanstabilität des
-strassengebundenen öffentlichen Verkehrs kann der Kanton Verkehrsmanagementsysteme einrichten.
-2
-Der Kanton besorgt den Bau, den Unterhalt und den Betrieb der zentralen Steue rungsanlagen und koordiniert die Verkehrsmanagementsysteme mit denjenigen des
-Bundes für die Nationalstrassen, mit den Transportunternehmungen des öffentlichen
-Verkehrs und den kommunalen Parkleitsystemen.
-3
-Bau, Unterhalt, Betrieb sowie Finanzierung der dezentralen Erfassungs- und Steuerungsanlagen sind Sache der Strasseneigentümerinnen und -eigentümer.
+<sup>3</sup> Der Kanton hört die Gemeinden vor wichtigen Entscheidungen an, namentlich bei der Netzfestlegung, der Abgrenzung der Innerortsstrecken und der Bezeichnung der Ausnahmetransportrouten.
 
-4. Finanzierung
-§ 24
-Spezialfinanzierung Strassenrechnung
-1
-Es wird eine Spezialfinanzierung gemäss § 37 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 2) mit der
-Bezeichnung Strassenrechnung als eigener Aufgabenbereich geführt.
-2
-Direkte Leistungen unter Verwaltungsabteilungen werden abgegolten.
+# 2. Kantonsstrassen
 
-2)
+## 2.1. Planung, Projektierung und Bau
 
-6
+###### § 5 Zuständigkeit
 
-SAR 612.300
+<sup>1</sup> Der Kanton ist für die Planung, Projektierung und den Bau der Kantonsstrassen verantwortlich. Er kann insbesondere bei der Ausführung von Innerortsstrecken Teilaufgaben an Gemeinden oder Private übertragen.
 
-751.200
-§ 25
-Ertrag
-1
-Zu Gunsten der Strassenrechnung gehen
-a)
-der Ertrag der Motorfahrzeugabgaben,
-b)
-drei Viertel des Kantonsanteils aus der leistungsabhängigen Schwerverkehrsabgabe,
-c)
-Kantonsanteile aus der Mineralölsteuer und der Nationalstrassenabgabe sowie
-andere, allgemein für Strassen bestimmte Mittel des Bundes,
-d)
-Gemeindebeiträge,
-e)
-werkgebundene Beiträge von Bund und Dritten,
-f)
-jährliche Pauschalabgeltungen von Fr. 1 Mio. für den Unterhalt von Busspuren sowie für die Erstellung und den Unterhalt von Bushaltestellen auf Kantonsstrassen aus der Spezialfinanzierung öV-Infrastruktur gemäss § 8a Abs. 3
-lit. c des Gesetzes über den öffentlichen Verkehr (ÖVG) vom 2. September
-1975 3),
-g)
-direkte Ausgleichszahlungen gemäss § 5 Abs. 4 lit. c des Gesetzes über die
-wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 4) für Leistungen, die zu Lasten der Strassenrechnung finanziert werden,
-h)
-der Ertrag von Ordnungsbussen, die der Kanton für Verkehrsdelikte auf Kantonsstrassen erhebt,
-i)
-der Ertrag aus der Verwaltung des Strassenwesens,
-j)
-Abgeltungen gemäss § 24 Abs. 2.
-§ 26
-Aufwand
-1
-Zu Lasten der Strassenrechnung gehen
-a)
-Ausgaben für Bau, Unterhalt und Betrieb von Kantonsstrassen und weiteren
-Verkehrsanlagen von kantonalem Interesse,
-b)
-Ausgaben für den Landerwerb gemäss § 9,
-c)
-Ausgaben für Lärmsanierungen von Kantonsstrassen und Beiträge an den
-Lärmschutz gemäss § 109 Abs. 3 BauG im Bereich von Kantonsstrassen,
-d)
-Ausgaben für Vorfinanzierungen gemäss § 27,
-e)
-Ausgaben für Grundlagendaten für das Kantonsstrassenwesen,
-f)
-Abgeltungen gemäss § 24 Abs. 2.
-2
-Ein Überschreiten der bewilligten Saldi des Globalbudgets und der Investitionsrechnung des Aufgabenbereichs Verkehrsinfrastruktur ist ohne Nachtragskredit
-möglich, solange die Spezialfinanzierung Strassenrechnung in der Bilanz der ordentlichen Rechnung ein Guthaben aufweist.
+###### § 6 Planung und Projektierung
 
-3)
-4)
+<sup>1</sup> Bei der zeitlichen Planung von Unterhalts- und Sanierungsprojekten nimmt der Kanton auf die Interessen der Gemeinden Rücksicht.
 
-SAR 995.100
-SAR 612.300
+<sup>2</sup> Das zuständige Departement kann generelle Projekte für Neuanlagen von Kantonsstrassen ausarbeiten. Das generelle Projekt legt die Linienführung, die Breite und die wichtigsten Bestandteile der Strassenanlage fest.
 
-7
+<sup>3</sup> Beschlüsse des Grossen Rats über Verpflichtungskredite für Neuanlagen erfolgen in der Regel auf der Grundlage eines generellen Projekts.
 
-751.200
-§ 27
-Vorfinanzierung
-1
-Der Kanton kann zeitlich befristete Darlehen zur Vorfinanzierung von Investitionen und Beiträgen von Bund und Gemeinden im Bereich der Verkehrsinfrastruktur
-gewähren.
-2
-Die Darlehen müssen abgesichert und in der Regel verzinslich sein.
-§ 28
-Verschuldung
-1
-Die Strassenrechnung kann sich verschulden.
-2
-Der Beschluss des Grossen Rats über ein Vorhaben, das zu einer Erhöhung der
-Verschuldung der Strassenrechnung führt, unterliegt der fakultativen Volksabstimmung gemäss § 63 Abs. 1 lit. e der Kantonsverfassung.
-3
-Die Höherverschuldung darf nur für die Finanzierung dieses Vorhabens verwendet
-werden.
+###### § 7 Bauprojekte
 
-5. Beiträge der Gemeinden
-§ 29
-Innerortsstrecken
-1
-Die Gemeinden leisten Beiträge an den Bau und Unterhalt der Innerortsstrecken.
-2
-Die Beiträge betragen 35 % der massgeblichen Kosten.
-3
-Massgeblich sind die Gesamtkosten der Projektierung und Bauleitung, des Landerwerbs sowie der Bauausführung. Allfällige Beiträge Dritter sind vorgängig abzuziehen.
-§ 30
-Umfahrungsstrassen
-1
-Gemeinden, deren Ortsdurchfahrt durch eine Umfahrungsstrasse entlastet wird,
-leisten Beiträge an deren Bau.
-2
-Die Baubeiträge betragen 35 % der massgeblichen Kosten von Innerortsstrecken
-sowie von Anschlussknoten, die der beitragspflichtigen Gemeinde dienen.
-§ 31
-Ermässigung der Beiträge
-1
-Wird eine Gemeinde infolge besonders grosser Aufwendungen, die auf die hohe
-Verkehrsbelastung oder besondere bauliche Schwierigkeiten zurückzuführen sind,
-durch den Beitrag übermässig belastet, kann der Regierungsrat diesen ermässigen.
-§ 32
-Verfahren
-1
-Die Gemeinde bewilligt den Gemeindebeitrag in Form eines Verpflichtungs- oder
-Budgetkredits, wenn es sich nicht um eine gebundene Ausgabe handelt.
-2
-Kanton und Gemeinden können Beiträge pauschal festlegen und Zahlungspläne
-vereinbaren.
-8
+<sup>1</sup> Die Bauprojekte und das Verfahren richten sich nach § 95 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^1].
 
-751.200
-3
+###### § 8 Ausbaustandard
 
-Über die Höhe des Beitragssatzes entscheidet der Regierungsrat, im Anwendungsfall von § 10 Abs. 1 lit. c der Grosse Rat endgültig.
-4
-Nach Abschluss des Projekts erstellt das zuständige Departement die Projektabrechnung und legt die definitive Höhe der auszurichtenden Gemeindebeiträge fest.
-Die Gemeinde kann eine anfechtbare Verfügung verlangen.
+<sup>1</sup> Der Regierungsrat regelt den Ausbaustandard durch Verordnung. Dabei sind die Netzfunktion und die Gestaltung der Strassenräume zu berücksichtigen.
 
-6. Übergangs- und Schlussbestimmungen
-§ 33
-Gemeindebeiträge
-1
-Ab Inkrafttreten dieses Gesetzes richten sich die Beiträge der Gemeinden nach
-neuem Recht.
-2
-Bis zum Inkrafttreten des Gesetzes sind Gemeindebeiträge im bisherigen Umfang
-zu leisten. Bei noch nicht abgeschlossenen Projekten erstellt das zuständige Departement eine Projekt-Zwischenabrechnung nach Massgabe der tatsächlich erbrachten
-Leistungen und legt die Beitragshöhe fest. Die Gemeinde kann eine anfechtbare
-Verfügung verlangen.
-§ 34
-Inkrafttreten
-1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+<sup>2</sup> Der Kanton kann im Rahmen eines Bauvorhabens Massnahmen, die über den Ausbaustandard hinausgehen, auf Kosten der bestellenden Gemeinden oder der Anstösserinnen und Anstösser realisieren, wenn dies im öffentlichen Interesse liegt.
+
+###### § 9 Landerwerb
+
+<sup>1</sup> Der Kanton erwirbt die für die Kantonsstrassen nötigen Flächen und Rechte.
+
+<sup>2</sup> Er kann für den Strassenbau oder zum Zweck des Abtauschs geeignete Flächen und Rechte vorsorglich erwerben.
+
+<sup>3</sup> Für den Bau von weiteren Verkehrsanlagen von kantonalem Interesse kann er den Landerwerb übernehmen.
+
+###### § 10 Kreditbewilligung, Zuständigkeit
+
+<sup>1</sup> Über Verpflichtungskredite zu Lasten der Strassenrechnung beschliesst der Grosse Rat, wenn
+
+- a) es um den Bau von Neuanlagen von Kantonsstrassen geht,
+- b) der Verpflichtungskredit dem Ausgabenreferendum gemäss § 63 Abs. 1 lit. d der Kantonsverfassung untersteht,
+- c) er bei fehlendem Beitragsbeschluss der Gemeinde gemäss § 32 gleichzeitig den Gemeindebeitrag festzulegen hat.
+
+<sup>2</sup> In allen übrigen Fällen beschliesst der Regierungsrat.
+
+<sup>3</sup> Ausgaben für die Sanierung von Kantonsstrassen und weiteren Verkehrsanlagen von kantonalem Interesse unterstehen nicht dem Ausgabenreferendum.
+
+## 2.2. Unterhalt und Betrieb
+
+###### § 11 Unterhalt
+
+<sup>1</sup> Der Kanton ist für den Unterhalt der Kantonsstrassen verantwortlich.
+
+<sup>2</sup> Für den Unterhalt gelten die §§ 5–10 sinngemäss.
+
+###### § 12 Betrieb
+
+<sup>1</sup> Der Kanton betreibt die Kantonsstrassen in Zusammenarbeit mit den Gemeinden. Die Aufgabenverteilung richtet sich nach folgenden Grundsätzen:
+
+- a) An Ausserortsstrecken besorgt der Kanton den Betrieb,
+- b) an Innerortsstrecken besorgen der Kanton und die Gemeinden den Betrieb gemeinsam.
+
+<sup>2</sup> Der Regierungsrat regelt durch Verordnung die Einzelheiten der Aufgabenverteilung beim Betrieb. Abweichungen von Absatz 1 sind zulässig, wenn sie die Handlungsspielräume der Beteiligten vergrössern oder die Aufgaben wirtschaftlicher erfüllt werden können.
+
+###### § 13 Strassenbeleuchtung
+
+<sup>1</sup> Der Regierungsrat regelt die technischen Anforderungen an die Strassenbeleuchtung der Kantonsstrassen, deren Betrieb sowie die Einzelheiten der Abgeltung an die Gemeinden durch Verordnung.
+
+<sup>2</sup> Er berücksichtigt dabei die Interessen der Gemeinden, der Sicherheit, der Reduktion der Lichtverschmutzung und des Energieverbrauchs.
+
+<sup>3</sup> An die Beleuchtung der Innerortsstrecken, die der Regelung von Absatz 1 entspricht, leistet der Kanton den Gemeinden eine jährliche Abgeltung von 65 % der durchschnittlichen Gesamtkosten. Die Verordnung kann eine Pauschalabgeltung pro Leuchtpunkt vorsehen.
+
+###### § 14 Entwässerung
+
+<sup>1</sup> Die Gemeinden sind verpflichtet, das von Kantonsstrassen abfliessende Wasser unentgeltlich in ihre Kanalisationen aufzunehmen, wenn es nicht auf andere Art zu beseitigen ist.
+
+<sup>2</sup> Müssen deshalb die Kanalisationen vergrössert werden, gehen die Kosten in dem Umfang zu Lasten des Strassenbaus, als sie durch die Strassenentwässerung verursacht werden.
+
+###### § 15 Verzicht auf Benutzungsgebühren
+
+<sup>1</sup> Für Leitungen der Gemeinden und eigenwirtschaftlicher Betriebe, die der allgemeinen Ver- und Entsorgung dienen, werden keine Gebühren für die Benutzung des Kantonsstrassenareals erhoben. Im Übrigen gilt § 103 BauG.
+
+## 2.3. Besondere Regelungen
+
+###### § 16 Zuständigkeit im Bereich von Kantonsstrassen
+
+<sup>1</sup> Bau, Unterhalt und Betrieb von Lichtsignalanlagen an Gemeinde- und Privatstrassen im Bereich von Verzweigungen mit Kantonsstrassen sind Sache des Kantons.
+
+<sup>2</sup> Der Kanton sorgt zusammen mit der Bahnunternehmung für die Sanierung von Niveauübergängen im Bereich von Verzweigungen mit Kantonsstrassen.
+
+<sup>3</sup> Der Kanton kann Fahrzeugabstellplätze für die gemeinsame Weiterfahrt sowie Lastwagen-Ausstellplätze erstellen.
+
+<sup>4</sup> Für Bau, Unterhalt, Betrieb und Finanzierung gelten die Bestimmungen für Kantonsstrassen sinngemäss.
+
+###### § 17 Kombinierte Projekte
+
+<sup>1</sup> Im Rahmen von verkehrsträgerübergreifenden Gesamtprojekten, Verkehrsmanagementprojekten oder zur Umsetzung von flankierenden Massnahmen bei Kantonsstrassenbauvorhaben kann der Kanton mit Zustimmung des Gemeinderats Massnahmen auf Gemeindestrassen in die Planung und Projektierung einbeziehen.
+
+<sup>2</sup> Die Planungs- und Projektierungskosten gehen zu Lasten des Kantonsstrassenbauvorhabens.
+
+###### § 18 Planung und Realisierung im Auftrag
+
+<sup>1</sup> Der Kanton kann im Auftrag des Bundes Massnahmen an Nationalstrassen planen und realisieren.
+
+<sup>2</sup> Im Rahmen der Realisierung von Kantonsstrassenbauvorhaben kann der Kanton im Auftrag der Gemeinde gleichzeitig Massnahmen auf Gemeindestrassen umsetzen.
+
+# 3. Weitere Verkehrsanlagen von kantonalem Interesse
+
+###### § 19 Kantonale Velorouten
+
+<sup>1</sup> Der Kanton baut und finanziert die kantonalen Velorouten.
+
+<sup>2</sup> Das Eigentum an den kantonalen Velorouten, die nicht Bestandteile von Kantonsstrassen sind, überträgt der Kanton nach dem Bau unentgeltlich an die Gemeinden. Diese übernehmen den Betrieb und den Unterhalt.
+
+<sup>3</sup> Der Kanton leistet den Gemeinden einen Beitrag von 50 % an die Kosten der Belagssanierung von Radwegen, die Bestandteile des kantonalen Veloroutennetzes sind und keine Erschliessungsfunktion haben.
+
+###### § 20 Wanderwege
+
+<sup>1</sup> Der Kanton baut und finanziert die Wanderwege und besorgt deren Unterhalt, wenn sie nicht Bestandteil von Gemeindestrassen oder von dem Gemeingebrauch zugänglichen Privatstrassen sind.
+
+<sup>2</sup> Er kann die Aufgaben vertraglich an eine gemeinnützige Organisation übertragen.
+
+###### § 21 Ausnahmetransportrouten
+
+<sup>1</sup> Der Regierungsrat bezeichnet durch Verordnung die Strassen, die als Ausnahmetransportrouten dienen und legt ihren Ausbaustandard fest.
+
+<sup>2</sup> Wird eine Strasse in das Netz der Ausnahmetransportrouten aufgenommen, trägt der Kanton die Mehrkosten, die beim Bau oder Ausbau der Strasse entstehen und durch die Eigenschaft als Ausnahmetransportroute bedingt sind.
+
+###### § 22 Anlagen, die Kantonsstrassen unmittelbar entlasten
+
+<sup>1</sup> Der Kanton leistet zu Lasten der Strassenrechnung Baubeiträge für
+
+- a) Umsteigeinfrastrukturen, die den Wechsel vom Individualverkehr auf den öffentlichen Verkehr begünstigen,
+- b) Parallelstrassen und Radwege, die Kantonsstrassen unmittelbar entlasten,
+- c) Massnahmen an Gemeindestrassen, die der unmittelbaren Entlastung der Kantonsstrassen dienen, wie Verkehrsmanagements- oder flankierende Massnahmen.
+
+<sup>2</sup> Die Beiträge bemessen sich nach dem Grad der Entlastung der Kantonsstrassen, betragen jedoch höchstens 50 % der Gesamtkosten.
+
+###### § 23 Verkehrsmanagementsysteme
+
+<sup>1</sup> Zur Verflüssigung des Verkehrs und zur Verbesserung der Fahrplanstabilität des strassengebundenen öffentlichen Verkehrs kann der Kanton Verkehrsmanagementsysteme einrichten.
+
+<sup>2</sup> Der Kanton besorgt den Bau, den Unterhalt und den Betrieb der zentralen Steuerungsanlagen und koordiniert die Verkehrsmanagementsysteme mit denjenigen des Bundes für die Nationalstrassen, mit den Transportunternehmungen des öffentlichen Verkehrs und den kommunalen Parkleitsystemen.
+
+<sup>3</sup> Bau, Unterhalt, Betrieb sowie Finanzierung der dezentralen Erfassungs- und Steuerungsanlagen sind Sache der Strasseneigentümerinnen und -eigentümer.
+
+# 4. Finanzierung
+
+###### § 24 Spezialfinanzierung Strassenrechnung
+
+<sup>1</sup> Es wird eine Spezialfinanzierung gemäss § 37 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^2] mit der Bezeichnung Strassenrechnung als eigener Aufgabenbereich geführt.
+
+<sup>2</sup> Direkte Leistungen unter Verwaltungsabteilungen werden abgegolten.
+
+###### § 25 Ertrag
+
+<sup>1</sup> Zu Gunsten der Strassenrechnung gehen
+
+- a) \* der Ertrag der Verkehrssteuern,
+- b) drei Viertel des Kantonsanteils aus der leistungsabhängigen Schwerverkehrsabgabe,
+- c) Kantonsanteile aus der Mineralölsteuer und der Nationalstrassenabgabe sowie andere, allgemein für Strassen bestimmte Mittel des Bundes,
+- d) Gemeindebeiträge,
+- e) werkgebundene Beiträge von Bund und Dritten,
+- f) jährliche Pauschalabgeltungen von Fr. 1 Mio. für den Unterhalt von Busspuren sowie für die Erstellung und den Unterhalt von Bushaltestellen auf Kantonsstrassen aus der Spezialfinanzierung öV-Infrastruktur gemäss § 8a Abs. 3 lit. c des Gesetzes über den öffentlichen Verkehr (ÖVG) vom 2. September 1975[^3],
+- g) direkte Ausgleichszahlungen gemäss § 5 Abs. 4 lit. c des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^4] für Leistungen, die zu Lasten der Strassenrechnung finanziert werden,
+- h) der Ertrag von Ordnungsbussen, die der Kanton für Verkehrsdelikte auf Kantonsstrassen erhebt,
+- i) der Ertrag aus der Verwaltung des Strassenwesens,
+- j) Abgeltungen gemäss § 24 Abs. 2.
+
+###### § 26 Aufwand
+
+<sup>1</sup> Zu Lasten der Strassenrechnung gehen
+
+- a) Ausgaben für Bau, Unterhalt und Betrieb von Kantonsstrassen und weiteren Verkehrsanlagen von kantonalem Interesse,
+- b) Ausgaben für den Landerwerb gemäss § 9,
+- c) Ausgaben für Lärmsanierungen von Kantonsstrassen und Beiträge an den Lärmschutz gemäss § 109 Abs. 3 BauG im Bereich von Kantonsstrassen,
+- d) Ausgaben für Vorfinanzierungen gemäss § 27,
+- e) Ausgaben für Grundlagendaten für das Kantonsstrassenwesen,
+- f) Abgeltungen gemäss § 24 Abs. 2.
+
+<sup>2</sup> Ein Überschreiten der bewilligten Saldi des Globalbudgets und der Investitionsrechnung des Aufgabenbereichs Verkehrsinfrastruktur ist ohne Nachtragskredit möglich, solange die Spezialfinanzierung Strassenrechnung in der Bilanz der ordentlichen Rechnung ein Guthaben aufweist.
+
+###### § 27 Vorfinanzierung
+
+<sup>1</sup> Der Kanton kann zeitlich befristete Darlehen zur Vorfinanzierung von Investitionen und Beiträgen von Bund und Gemeinden im Bereich der Verkehrsinfrastruktur gewähren.
+
+<sup>2</sup> Die Darlehen müssen abgesichert und in der Regel verzinslich sein.
+
+###### § 28 Verschuldung
+
+<sup>1</sup> Die Strassenrechnung kann sich verschulden.
+
+<sup>2</sup> Der Beschluss des Grossen Rats über ein Vorhaben, das zu einer Erhöhung der Verschuldung der Strassenrechnung führt, unterliegt der fakultativen Volksabstimmung gemäss § 63 Abs. 1 lit. e der Kantonsverfassung.
+
+<sup>3</sup> Die Höherverschuldung darf nur für die Finanzierung dieses Vorhabens verwendet werden.
+
+# 5. Beiträge der Gemeinden
+
+###### § 29 Innerortsstrecken
+
+<sup>1</sup> Die Gemeinden leisten Beiträge an den Bau und Unterhalt der Innerortsstrecken.
+
+<sup>2</sup> Die Beiträge betragen 35 % der massgeblichen Kosten.
+
+<sup>3</sup> Massgeblich sind die Gesamtkosten der Projektierung und Bauleitung, des Landerwerbs sowie der Bauausführung. Allfällige Beiträge Dritter sind vorgängig abzuziehen.
+
+###### § 30 Umfahrungsstrassen
+
+<sup>1</sup> Gemeinden, deren Ortsdurchfahrt durch eine Umfahrungsstrasse entlastet wird, leisten Beiträge an deren Bau.
+
+<sup>2</sup> Die Baubeiträge betragen 35 % der massgeblichen Kosten von Innerortsstrecken sowie von Anschlussknoten, die der beitragspflichtigen Gemeinde dienen.
+
+###### § 31 Ermässigung der Beiträge
+
+<sup>1</sup> Wird eine Gemeinde infolge besonders grosser Aufwendungen, die auf die hohe Verkehrsbelastung oder besondere bauliche Schwierigkeiten zurückzuführen sind, durch den Beitrag übermässig belastet, kann der Regierungsrat diesen ermässigen.
+
+###### § 32 Verfahren
+
+<sup>1</sup> Die Gemeinde bewilligt den Gemeindebeitrag in Form eines Verpflichtungs- oder Budgetkredits, wenn es sich nicht um eine gebundene Ausgabe handelt.
+
+<sup>2</sup> Kanton und Gemeinden können Beiträge pauschal festlegen und Zahlungspläne vereinbaren.
+
+<sup>3</sup> Über die Höhe des Beitragssatzes entscheidet der Regierungsrat, im Anwendungsfall von § 10 Abs. 1 lit. c der Grosse Rat endgültig.
+
+<sup>4</sup> Nach Abschluss des Projekts erstellt das zuständige Departement die Projektabrechnung und legt die definitive Höhe der auszurichtenden Gemeindebeiträge fest. Die Gemeinde kann eine anfechtbare Verfügung verlangen.
+
+# 6. Übergangs- und Schlussbestimmungen
+
+###### § 33 Gemeindebeiträge
+
+<sup>1</sup> Ab Inkrafttreten dieses Gesetzes richten sich die Beiträge der Gemeinden nach neuem Recht.
+
+<sup>2</sup> Bis zum Inkrafttreten des Gesetzes sind Gemeindebeiträge im bisherigen Umfang zu leisten. Bei noch nicht abgeschlossenen Projekten erstellt das zuständige Departement eine Projekt-Zwischenabrechnung nach Massgabe der tatsächlich erbrachten Leistungen und legt die Beitragshöhe fest. Die Gemeinde kann eine anfechtbare Verfügung verlangen.
+
+###### § 34 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Aarau, 15. Juni 2021
 
 Präsident des Grossen Rats
-FURER
+
+Furer
+
 Protokollführerin
-OMMERLI
 
-Datum der Veröffentlichung: 2. Juli 2021
-Ablauf der Referendumsfrist: 30. September 2021
-Inkrafttreten: 1. Januar 2022 5)
+Ommerli
 
-5)
+*Datum der Veröffentlichung: 2. Juli 2021*
 
-RRB 2021-001295 vom 10. November 2021
+*Ablauf der Referendumsfrist: 30. September 2021*
 
-9
+Inkrafttreten: 1. Januar 2022[^5]
 
-751.200
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-15.06.2021
-
-10
-
-Inkrafttreten
-01.01.2022
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-AGS Fundstelle
 2021/18-04
 
-751.200
+# Änderungstabelle - Nach Beschluss
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 15.06.2021 | 01.01.2022 | Erlass | Erstfassung | 2021/18-04 |
+| 25.06.2024 | 01.01.2026 | § 25 Abs. 1, lit. a) | geändert | 2025/08-01 |
 
-Beschluss
-15.06.2021
+# Änderungstabelle - Nach Paragraph
 
-Inkrafttreten
-01.01.2022
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.06.2021 | 01.01.2022 | Erstfassung | 2021/18-04 |
+| § 25 Abs. 1, lit. a) | 25.06.2024 | 01.01.2026 | geändert | 2025/08-01 |
 
-Änderung
-Erstfassung
-
-AGS Fundstelle
-2021/18-04
-
-11
+[^1]: SAR 713.100
+[^2]: SAR 612.300
+[^3]: SAR 995.100
+[^4]: SAR 612.300
+[^5]: RRB 2021-001295 vom 10. November 2021
