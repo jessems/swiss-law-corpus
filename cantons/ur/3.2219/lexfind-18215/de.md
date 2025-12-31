@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "3.2219"
 title: "Reglement über den allgemeinen Steuerbezug und das Abrechnungsverfahren"
 lang: "de"
-version: "2025-01-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.2219/versions/415/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.2219/versions/1108/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18215"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über den allgemeinen Steuerbezug und das Abrechnungsverfahren
 
 (Steuerbezugsreglement, BezR)
 
-Vom 04.12.2018 (Stand 01.01.2025)
+Vom 04.12.2018 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Uri,
 
@@ -138,6 +138,7 @@ beschliesst:
 
 | Jahr | Ausgleichs- und Vergütungszins | Verzugszins |
 |---|---|---|
+| 2026 \* | 0.25% | 4.0% |
 | 2025 | 0.5% | 4.0% |
 | 2024 | 1.0% | 4.5% |
 | 2023 | 0.25% | 4.0% |
@@ -163,6 +164,7 @@ AB 27.12.2018
 | 07.11.2023 | 01.01.2024 | Artikel 10 Abs. 2 | eingefügt | AB 17.11.2023 |
 | 07.11.2023 | 01.01.2024 | Artikel 11 | totalrevidiert | AB 17.11.2023 |
 | 05.11.2024 | 01.01.2025 | Artikel A1-1 | totalrevidiert | AB 15.11.2024 |
+| 11.11.2025 | 01.01.2026 | Artikel A1-1 Abs. 1, Tabelle, "2026" | eingefügt | AB 21.11.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -175,3 +177,4 @@ AB 27.12.2018
 | Artikel 10 Abs. 2 | 07.11.2023 | 01.01.2024 | eingefügt | AB 17.11.2023 |
 | Artikel 11 | 07.11.2023 | 01.01.2024 | totalrevidiert | AB 17.11.2023 |
 | Artikel A1-1 | 05.11.2024 | 01.01.2025 | totalrevidiert | AB 15.11.2024 |
+| Artikel A1-1 Abs. 1, Tabelle, "2026" | 11.11.2025 | 01.01.2026 | eingefügt | AB 21.11.2025 |
