@@ -4,8 +4,8 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Accord multilatéral du 29 octobre 2014 entre autorités compétentes concernant l'échange automatique de renseignements relatifs aux comptes financiers (avec annexe)"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-759-20250101-fr-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-759-20260101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord multilatéral<br>entre autorités compétentes concernant l’échange au
 
 Conclu le 29 octobre 2014<br>Approuvé par l’Assemblée fédérale le 18 décembre 2015[^1]<br>Entré en vigueur le 1<sup>er</sup> janvier 2017
 
-(État le 1<sup>er</sup> janvier 2025)
+(État le 1<sup>er</sup> janvier 2026)
 
 Considérant que les juridictions des signataires de l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers (l’«Accord») sont des Parties à la Convention concernant l’assistance administrative mutuelle en matière fiscale ou à la Convention concernant l’assistance administrative mutuelle en matière fiscale telle qu’amendée par le Protocole d’amendement à la Convention concernant l’assistance administrative mutuelle en matière fiscale (la «Convention»)[^2], ou des territoires couverts par cette Convention, ou ont signé ou exprimé leur intention de signer la Convention et reconnu que la Convention doit être en vigueur et avoir pris effet à leur égard avant que n’ait lieu le premier échange de renseignements relatifs aux comptes financiers,
 
@@ -148,26 +148,33 @@ Annexe
 
 ## Section I Obligations générales de déclaration
 
-A. Sous réserve des points C à E, chaque Institution financière déclarante doit déclarer les informations suivantes concernant chaque Compte déclarable de ladite Institution:
+A. Sous réserve des par. C à F, chaque Institution financière déclarante doit communiquer les renseignements suivants concernant chaque Compte déclarable de cette Institution financière déclarante:
 
-- 1. le nom, l’adresse, la ou les juridiction(s) de résidence, le ou les numéro(s) d’identification fiscale (NIF) et la date et le lieu de naissance (dans le cas d’une personne physique) de chaque Personne devant faire l’objet d’une déclaration qui est Titulaire de ce compte et, dans le cas d’une Entité qui est Titulaire de ce compte et pour laquelle, après application des procédures de diligence raisonnable conformément aux sections V, VI et VII, il apparaît qu’une ou plusieurs Personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration, le nom, l’adresse, la ou les juridiction(s) de résidence et le ou les NIF de cette Entité ainsi que le nom, l’adresse, la ou les juridiction(s) de résidence, le ou les NIF et les date et lieu de naissance de chacune de ces Personnes devant faire l’objet d’une déclaration;
-- 2. le numéro de compte (ou son équivalent fonctionnel en l’absence de numéro de compte);
+- 1. a) le nom, l’adresse, la ou les juridictions de résidence, le ou les NIF et la date et le lieu de naissance (dans le cas d’une personne physique) de chaque Personne devant faire l’objet d’une déclaration qui est un Titulaire du compte, en précisant si le Titulaire du compte a fourni une autocertification valable,
+  - b) dans le cas d’une Entité qui est Titulaire du compte pour laquelle, après application des procédures de diligence raisonnable décrites dans les Sections V, VI et VII, il apparaît qu’une ou plusieurs Personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration, le nom, l’adresse, la ou les juridictions de résidence et le ou les NIF de l’Entité, ainsi que le nom, l’adresse, la ou les juridictions de résidence, le ou les NIF et la date, et le lieu de naissance de chaque Personne devant faire l’objet d’une déclaration, ainsi que la ou les fonctions en vertu de laquelle ou desquelles chaque Personne devant faire l’objet d’une déclaration est une Personne détenant le contrôle de l’Entité, en précisant si une autocertification valable a été fournie pour chacune des Personnes devant faire l’objet d’une déclaration, et
+  - c) le nombre de Titulaires de compte joint si le compte est détenu conjointement;
+- 2. le numéro de compte (ou son équivalent fonctionnel en l’absence de numéro de compte) et le type de compte, en précisant si le compte est un Compte préexistant ou un Nouveau compte;
 - 3. le nom et le numéro d’identification (éventuel) de l’Institution financière déclarante;
-- 4. le solde ou la valeur portée sur le compte (y compris, dans le cas d’un Contrat d’assurance avec valeur de rachat ou d’un Contrat de rente, la Valeur de rachat) à la fin de l’année civile considérée ou d’une autre période de référence adéquate ou, si le compte a été clos au cours de l’année ou de la période en question, la clôture du compte;
+- 4. le solde ou la valeur portée sur le compte (y c. la Valeur de rachat, dans le cas d’un Contrat d’assurance avec valeur de rachat ou d’un Contrat de rente) à la fin de l’année civile considérée ou d’une autre période de référence adéquate ou, si le compte a été clos au cours de l’année ou de la période en question, la clôture du compte;
 - 5.
   dans le cas d’un Compte conservateur:
   - a) le montant brut total des intérêts, le montant brut total des dividendes et le montant brut total des autres revenus produits par les actifs détenus sur le compte, versés ou crédités sur le compte (ou au titre du compte) au cours de l’année civile ou d’une autre période de référence adéquate, et
   - b) le produit brut total de la vente ou du rachat d’Actifs financiers versé ou crédité sur le compte au cours de l’année civile ou d’une autre période de référence adéquate au titre de laquelle l’Institution financière déclarante a agi en tant que dépositaire, courtier, prête-nom ou représentant du Titulaire du compte;
-- 6. dans le cas d’un Compte de dépôt, le montant brut total des intérêts versés ou crédités sur le compte au cours de l’année civile ou d’une autre période de référence adéquate, et
-- 7. dans le cas d’un compte qui n’est pas visé au point A 5) ou A 6), le montant brut total versé au Titulaire du compte ou porté à son crédit, au cours de l’année civile ou d’une autre période de référence adéquate, dont l’Institution financière déclarante est la débitrice, y compris le montant total de toutes les sommes remboursées au Titulaire du compte au cours de l’année civile ou d’une autre période de référence adéquate.
+- 6. dans le cas d’un Compte de dépôt, le montant brut total des intérêts versés ou crédités sur le compte au cours de l’année civile ou d’une autre période de référence adéquate;
+- 6<sup>bis</sup>. dans le cas d’un Titre de participation dans une Entité d’investissement qui est une construction juridique, la ou les fonctions en vertu de laquelle ou desquelles la Personne devant faire l’objet d’une déclaration est un titulaire de Titre de participation, et
+- 7. dans le cas d’un compte qui n’est pas visé par les al. 5 ou 6, le montant brut total versé au Titulaire du compte ou porté à son crédit, au cours de l’année civile ou d’une autre période de référence adéquate, dont l’Institution financière déclarante est la débitrice, y compris le montant total de toutes les sommes remboursées au Titulaire du compte au cours de l’année civile ou d’une autre période de référence adéquate.
 
-B. Les informations déclarées doivent indiquer la monnaie dans laquelle chaque montant est libellé.
+B. Les renseignements communiqués doivent indiquer la monnaie dans laquelle chaque montant est libellé.
 
-C. Nonobstant le point A 1), s’agissant de chaque Compte déclarable qui est un Compte préexistant, le ou les NIF ou la date de naissance n’ont pas à être communiqués s’ils ne figurent pas dans les dossiers de l’Institution financière déclarante et si celle-ci n’est pas tenue de se procurer ces informations en vertu de son droit interne. Toutefois, une Institution financière déclarante est tenue de déployer des efforts raisonnables pour se procurer le ou les NIF et la date de naissance concernant des Comptes préexistants avant la fin de la deuxième année civile qui suit l’année durant laquelle ces Comptes préexistants ont été identifiés en tant que Comptes déclarables.
+C. Nonobstant le par. A, al. 1, s’agissant de chaque Compte déclarable qui est un Compte préexistant, le NIF ou la date de naissance n’ont pas à être communiqués s’ils ne figurent pas dans les dossiers de l’Institution financière déclarante et si son droit interne ne l’oblige pas à se procurer ces renseignements. Toutefois, une Institution financière déclarante est tenue de déployer des efforts raisonnables pour se procurer le NIF et la date de naissance concernant des Comptes préexistants avant la fin de la deuxième année civile qui suit le [xx/xx/xxxx] et lorsqu’elle est tenue de mettre à jour les informations relatives au Compte préexistant en vertu des Procédures nationales visant à identifier les clients et à lutter contre le blanchiment (AML/KYC).
 
-D. Nonobstant le point A 1), le NIF n’a pas à être communiqué si (i) la Juridiction soumise à déclaration concernée n’a pas émis de NIF ou si (ii) le droit interne de la Juridiction soumise à déclaration concernée n’impose pas le recueil des NIF émis par celle-ci.
+D. Nonobstant le par. A, al. 1, le NIF n’a pas à être communiqué si (i) la Juridiction soumise à déclaration concernée n’a pas émis de NIF ou si (ii) le droit interne de la Juridiction soumise à déclaration concernée n’impose pas le recueil des NIF émis par celle-ci.
 
-E. Nonobstant le point A 1), le lieu de naissance n’a pas à être communiqué sauf si l’Institution financière déclarante est par ailleurs tenue à cette obligation en vertu de son droit interne et que cette information figure parmi les données susceptibles d’être recherchées par voie électronique que conserve cette Institution.
+E. Nonobstant le par. A, al. 1, le lieu de naissance n’a pas à être communiqué sauf si l’Institution financière déclarante est par ailleurs tenue par son droit interne de se procurer et de communiquer ce renseignement et si le lieu de naissance figure dans les données conservées par l’Institution et pouvant faire l’objet de recherches par voie électronique.
+
+F. Nonobstant le par. A, les renseignements à communiquer concernant [xxxx] sont ceux décrits dans ce même paragraphe, à l’exception des produits bruts visés au par. A, al. 5, let. b.
+
+G. Nonobstant le par. A, al. 5, let. b, et sauf si l’Institution financière déclarante en décide autrement concernant tout groupe de comptes clairement identifié, le produit brut de la vente ou du rachat d’un Actif financier n’est pas à déclarer dans la mesure où ce produit brut de la vente ou du rachat dudit Actif financier est déclaré par l’Institution financière déclarante conformément au Cadre de déclaration des Crypto-actifs.
 
 ## Section II Obligations générales de diligence raisonnable
 
@@ -256,7 +263,7 @@ C. Si un changement de circonstances concernant un Nouveau compte de personne ph
 
 ## Section V Procédures de diligence raisonnable applicables aux Comptes d’entités préexistants
 
-Les procédures suivantes s’appliquent afin d’identifier les Comptes déclarables parmi les Comptes d’entités préexistants.
+Les procédures suivantes s’appliquent afin d’identifier les Comptes déclarables parmi les Comptes préexistants.
 
 A. Comptes d’entités non soumis à examen, identification ou déclaration. Sauf si l’Institution financière déclarante en décide autrement, soit à l’égard de tous les Comptes d’entités préexistants ou, séparément, par rapport à un groupe clairement identifié de tels comptes, un Compte d’entité préexistant dont le solde ou la valeur agrégé n’excède pas 250 000 dollars des États-Unis (USD) au 31 décembre […] n’a pas à être examiné, identifié ou déclaré comme Compte déclarable tant que son solde ou sa valeur agrégé n’excède pas ce montant au dernier jour de toute année civile ultérieure.
 
@@ -264,14 +271,14 @@ B. Comptes d’entités soumis à examen. Un Compte d’entité préexistant don
 
 C. Comptes d’entités pour lesquels une déclaration est requise. S’agissant des Comptes d’entités préexistants énoncés au point B, seuls les comptes détenus par une ou plusieurs Entités qui sont des Personnes devant faire l’objet d’une déclaration, ou par des ENF passives dont une ou plusieurs Personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration, doivent être considérés comme des Comptes déclarables.
 
-D. Procédures d’examen relatives à l’identification des Comptes d’entités pour lesquels une déclaration est requise. Pour les Comptes d’entités préexistants énoncés au point B, l’Institution financière déclarante doit appliquer les procédures d’examen suivantes afin de déterminer si le compte est détenu par une ou plusieurs Personnes devant faire l’objet d’une déclaration, ou par des ENF passives dont une ou plusieurs Personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration:
+D. Procédures d’examen relatives à l’identification des Comptes d’entités pour lesquels des déclarations sont requises. Pour les Comptes d’entités préexistants énoncés au point B, l’Institution financière déclarante doit appliquer les procédures d’examen suivantes afin de déterminer si le compte est détenu par une ou plusieurs Personnes devant faire l’objet d’une déclaration, ou par des ENF passives dont une ou plusieurs Personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration:
 
 - 1. Déterminer si l’Entité est une Personne devant faire l’objet d’une déclaration.
   - a) Examiner les informations obtenues à des fins réglementaires ou de relations avec le client [y compris les informations recueillies dans le cadre des Procédures visant à identifier les clients et à lutter contre le blanchiment (AML/KYC)] afin de déterminer si ces informations indiquent que le Titulaire du compte est résident dans une Juridiction soumise à déclaration. À cette fin, le lieu de constitution ou de création ou une adresse dans une Juridiction soumise à déclaration font partie des informations indiquant que le Titulaire du compte est résident dans une Juridiction soumise à déclaration.
   - b) Si les informations obtenues indiquent que le Titulaire du compte est résident dans une Juridiction soumise à déclaration, l’Institution financière déclarante doit considérer le compte comme un Compte déclarable sauf si elle obtient une autocertification du Titulaire du compte ou si elle détermine avec une certitude suffisante sur la base d’informations en sa possession ou qui sont accessibles au public que le Titulaire du compte n’est pas une Personne devant faire l’objet d’une déclaration.
-- 2. Déterminer si l’Entité est une ENF passive dont une ou plusieurs Personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration. S’agissant du Titulaire d’un Compte d’entité préexistant (y compris une Entité qui est une Personne devant faire l’objet d’une déclaration), l’Institution financière déclarante doit déterminer si le Titulaire du compte est une ENF passive dont une ou plusieurs Personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration. Si tel est le cas, le compte doit être considéré comme un Compte déclarable. À cette fin, l’Institution financière déclarante doit suivre les orientations mentionnées aux points D 2) a) à D 2) c) suivants dans l’ordre le plus approprié aux circonstances.
+- 2. Déterminer si l’Entité est une ENF passive dont une ou plusieurs personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration. S’agissant du Titulaire d’un Compte d’entité préexistant (y compris une Entité qui est une Personne devant faire l’objet d’une déclaration), l’Institution financière déclarante doit déterminer si le Titulaire du compte est une ENF passive dont une ou plusieurs Personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration. Si tel est le cas, le compte doit être considéré comme un Compte déclarable. À cette fin, l’Institution financière déclarante doit suivre les orientations mentionnées aux points D 2) a) à D 2) c) suivants dans l’ordre le plus approprié aux circonstances.
   - a) Déterminer si le Titulaire du compte est une ENF passive. Pour déterminer si le Titulaire du compte est une ENF passive, l’Institution financière déclarante doit obtenir une autocertification du Titulaire du compte établissant son statut, sauf si elle détermine avec une certitude suffisante sur la base d’informations en sa possession ou qui sont accessibles au public que le Titulaire du compte est une ENF active ou une Institution financière autre qu’une Entité d’investissement énoncée à la section VIII, point A 6) b), qui n’est pas une Institution financière d’une Juridiction partenaire.
-  - b) Identifier les Personnes détenant le contrôle d’un Titulaire de compte. Pour déterminer les Personnes détenant le contrôle d’un Titulaire de compte, une Institution financière déclarante peut se fonder sur les informations recueillies et conservées dans le cadre des Procédures visant à identifier les clients et à lutter contre le blanchiment (AML/KYC).
+  - b) Identifier les Personnes détenant le contrôle d’un Titulaire de compte. Pour déterminer les Personnes détenant le contrôle d’un Titulaire de compte, une Institution financière déclarante peut se fonder sur les informations collectées et conservées dans le cadre des Procédures visant à identifier les clients et à lutter contre le blanchiment (AML/KYC).
   - c)
     Déterminer si une Personne détenant le contrôle d’une ENF passive est une Personne devant faire l’objet d’une déclaration. Pour déterminer si une Personne détenant le contrôle d’une ENF passive est une Personne devant faire l’objet d’une déclaration, une Institution financière déclarante peut se fonder sur:
     - i) des informations recueillies et conservées en application des Procédures visant à identifier les clients et à lutter contre le blanchiment (AML/KYC) dans le cas d’un Compte d’entité préexistant détenu par une ou plusieurs ENF et dont le solde ou la valeur agrégé ne dépasse pas 1 000 000 USD, ou
@@ -287,21 +294,23 @@ E. Calendrier de mise en œuvre de l’examen et procédures supplémentaires ap
 
 Les procédures suivantes s’appliquent afin d’identifier les Comptes déclarables parmi les Nouveaux comptes d’entités.
 
-A. Procédures d’examen relatives à l’identification des Comptes d’entités pour lesquels une déclaration est requise. Pour les Nouveaux comptes d’entités, une Institution financière déclarante doit appliquer les procédures d’examen suivantes pour déterminer si le compte est détenu par une ou plusieurs Personnes devant faire l’objet d’une déclaration, ou par des ENF passives dont une ou plusieurs Personnes qui en détiennent le contrôle doivent faire l’objet d’une déclaration:
+A. Procédures d’examen relatives à l’identification des Comptes d’entités pour lesquels des déclarations sont requises. Pour les Nouveaux comptes d’entités, une Institution financière déclarante doit appliquer les procédures d’examen suivantes pour déterminer si le compte est détenu par une ou plusieurs Personnes devant faire l’objet d’une déclaration, ou par des ENF passives dont une ou plusieurs Personnes qui en détiennent le contrôle doivent faire l’objet d’une déclaration:
 
 - 1. Déterminer si l’Entité est une Personne devant faire l’objet d’une déclaration.
   - a) Obtenir une autocertification, qui peut faire partie des documents remis lors de l’ouverture de compte, permettant à l’Institution financière déclarante de déterminer l’adresse ou les adresses de résidence du Titulaire du compte à des fins fiscales et de confirmer la vraisemblance de l’autocertification en s’appuyant sur les informations obtenues dans le cadre de l’ouverture du compte, y compris les documents recueillis en application des Procédures visant à identifier les clients et à lutter contre le blanchiment (AML/KYC). Si l’Entité certifie qu’elle n’a pas d’adresse de résidence à des fins fiscales, l’Institution financière déclarante peut se fonder sur l’adresse de son établissement principal afin de déterminer la résidence du Titulaire du compte.
   - b) Si l’autocertification établit que le Titulaire du compte réside dans une Juridiction soumise à déclaration, l’Institution financière déclarante doit considérer le compte comme un Compte déclarable sauf si elle détermine avec une certitude suffisante sur la base d’informations en sa possession ou qui sont accessibles au public que le Titulaire du compte n’est pas une Personne devant faire l’objet d’une déclaration au titre de cette Juridiction soumise à déclaration.
-- 2. Déterminer si l’Entité est une ENF passive dont une ou plusieurs Personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration. S’agissant d’un Titulaire d’un Nouveau compte d’entité (y compris une Entité qui est une Personne devant faire l’objet d’une déclaration), l’Institution financière déclarante doit déterminer si le Titulaire du compte est une ENF passive dont une ou plusieurs Personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration. Si tel est le cas, le compte doit être considéré comme un Compte déclarable. À cette fin, l’Institution financière déclarante doit suivre les orientations mentionnées aux points A 2) a) à A 2) c) dans l’ordre le plus approprié aux circonstances.
+- 2. Déterminer si l’Entité est une ENF passive dont une ou plusieurs personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration. S’agissant d’un Titulaire d’un Nouveau compte d’entité (y compris une Entité qui est une Personne devant faire l’objet d’une déclaration), l’Institution financière déclarante doit déterminer si le Titulaire du compte est une ENF passive dont une ou plusieurs Personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration. Si tel est le cas, le compte doit être considéré comme un Compte déclarable. À cette fin, l’Institution financière déclarante doit suivre les orientations mentionnées aux points A 2) a) à A 2) c) dans l’ordre le plus approprié aux circonstances.
   - a) Déterminer si le Titulaire du compte est une ENF passive. Pour déterminer si le Titulaire du compte est une ENF passive, l’Institution financière déclarante doit se fonder sur une autocertification du Titulaire du compte établissant son statut, sauf si elle détermine avec une certitude suffisante sur la base d’informations en sa possession ou qui sont accessibles au public que le Titulaire du compte est une ENF active ou une Institution financière autre qu’une Entité d’investissement décrite à la section VIII point A 6) b) de qui n’est pas une Institution financière d’une Juridiction partenaire.
-  - b) Identifier les Personnes détenant le contrôle d’un Titulaire de compte. Pour déterminer quelles sont les Personnes détenant le contrôle d’un Titulaire de compte, une Institution financière déclarante peut se fonder sur les informations recueillies et conservées dans le cadre des Procédures visant à identifier les clients et à lutter contre le blanchiment (AML/KYC).
+  - b) Identifier les Personnes détenant le contrôle d’un Titulaire de compte. Pour déterminer les Personnes détenant le contrôle d’un Titulaire de compte, une Institution financière déclarante peut se fonder sur les informations collectées et conservées dans le cadre des Procédures visant à identifier les clients et à lutter contre le blanchiment (AML/KYC), dès lors que ces procédures sont conformes aux Recommandations du GAFI de 2012. Si l’Institution financière déclarante n’est pas légalement tenue d’appliquer des Procédures visant à identifier les clients et à lutter contre le blanchiment (AML/KYC) conformes aux Recommandations du GAFI de 2012, elle se doit d’appliquer des procédures sensiblement similaires afin de déterminer les Personnes détenant le contrôle.
   - c) Déterminer si une Personne détenant le contrôle d’une ENF passive est une Personne devant faire l’objet d’une déclaration. Pour déterminer si une Personne détenant le contrôle d’une ENF passive est une Personne devant faire l’objet d’une déclaration, une Institution financière déclarante peut se fonder sur une autocertification du Titulaire du compte ou de cette personne.
 
-## Section VII Règles particulières en matière de diligence raisonnable
+## Section VII Règles de diligence raisonnable particulières
 
-Pour la mise en œuvre des procédures de diligence raisonnable décrites ci-dessus, les règles supplémentaires suivantes s’appliquent.
+Pour la mise en œuvre des diligences raisonnables décrites ci-dessus, les règles supplémentaires suivantes s’appliquent:
 
-A. Recours aux autocertifications et aux Pièces justificatives. Une Institution financière déclarante ne peut pas se fonder sur une autocertification ou sur une Pièce justificative si elle sait ou a tout lieu de savoir que cette autocertification ou cette Pièce justificative est inexacte ou n’est pas fiable.
+A. Recours aux autocertifications et aux Pièces justificatives. Une Institution financière déclarante ne peut pas se fier à une autocertification ou à une Pièce justificative si elle sait ou a tout lieu de savoir que cette autocertification ou cette Pièce justificative est inexacte ou n’est pas fiable.
+
+A<sup>bis</sup>. Absence temporaire d’autocertification. Dans des circonstances exceptionnelles où une Institution financière déclarante ne peut obtenir à temps d’autocertification concernant un Nouveau compte pour s’acquitter de ses obligations déclaratives et de diligence raisonnable au titre de la période de déclaration au cours de laquelle le compte a été ouvert, l’Institution financière déclarante doit appliquer les procédures de diligence raisonnable aux Comptes préexistants jusqu’à ce que cette autocertification soit obtenue et validée.
 
 B. Procédures alternatives pour les Comptes financiers détenus par une personne physique bénéficiaire d’un Contrat d’assurance avec valeur de rachat ou d’un Contrat de rente. Une Institution financière déclarante peut présumer que le bénéficiaire d’un Contrat d’assurance avec valeur de rachat ou d’un Contrat de rente (autre que le souscripteur) qui perçoit un capital à la suite d’un décès n’est pas une Personne devant faire l’objet d’une déclaration et peut considérer que ce Compte financier n’est pas un Compte déclarable à moins que l’Institution financière déclarante ait effectivement connaissance du fait que le bénéficiaire du capital est une Personne devant faire l’objet d’une déclaration ou ait tout lieu de le savoir. Une Institution financière déclarante a tout lieu de savoir que le bénéficiaire du capital d’un Contrat d’assurance avec valeur de rachat ou d’un Contrat de rente est une Personne devant faire l’objet d’une déclaration si les informations recueillies par l’Institution financière déclarante et associées au bénéficiaire comprennent des indices énoncés à la section III, point B. Si une Institution financière déclarante a effectivement connaissance du fait, ou a tout lieu de savoir, que le bénéficiaire est une Personne devant faire l’objet d’une déclaration, elle doit suivre les procédures énoncées à la section III, point B.
 
@@ -322,25 +331,47 @@ A. Institution financière déclarante
 - 2. L’expression «Institution financière d’une Juridiction partenaire» désigne: i) toute Institution financière résidente d’une Juridiction partenaire, à l’exclusion de toute succursale de cette Institution financière située en dehors du territoire de cette Juridiction partenaire; et ii) toute succursale d’une Institution financière non résidente d’une Juridiction partenaire si cette succursale est établie dans cette Juridiction partenaire.
 - 3. L’expression «Institution financière» désigne un Établissement gérant des dépôts de titres, un Établissement de dépôt, une Entité d’investissement ou un Organisme d’assurance particulier.
 - 4. L’expression «Établissement gérant des dépôts de titres» désigne toute Entité dont une part substantielle de l’activité consiste à détenir des Actifs financiers pour le compte de tiers. Tel est le cas si le revenu brut de cette Entité attribuable à la détention d’Actifs financiers et aux services financiers connexes est égal ou supérieur à 20 % du revenu brut de l’Entité durant la plus courte des deux périodes suivantes: i) la période de trois ans qui s’achève le 31 décembre (ou le dernier jour d’un exercice comptable décalé) précédant l’année au cours de laquelle le calcul est effectué; ou ii) la période d’existence de l’Entité si celle-ci est inférieure à trois ans.
-- 5. L’expression «Établissement de dépôt» désigne toute Entité qui accepte des dépôts dans le cadre habituel d’une activité bancaire ou d’activités semblables.
+- 5.
+  L’expression «Établissement de dépôt» désigne toute Entité qui:
+  - a) accepte des dépôts dans le cadre habituel d’une activité bancaire ou d’activités semblables, ou
+  - b) détient des Produits de monnaie électronique spécifiques ou des Monnaies numériques de Banque centrale au profit de clients.
 - 6.
   L’expression «Entité d’investissement» désigne toute Entité:
   - a)
     qui exerce comme activité principale une ou plusieurs des activités ou opérations suivantes au nom ou pour le compte d’un client:
-    - i) transactions sur les instruments du marché monétaire (chèques, billets, certificats de dépôt, instruments dérivés, etc.), le marché des changes, les instruments sur devises, taux d’intérêt et indices, les valeurs mobilières ou les marchés à terme de marchandises,
+    - i) transactions sur les instruments du marché monétaire (chèques, billets, certificats de dépôt, instruments dérivés, etc.), le marché des changes, les instruments sur devises, taux d’intérêt et indices, les valeurs mobilières ou les marchés à terme de marchandises;
     - ii) gestion individuelle ou collective de portefeuille, ou
-    - iii) autres opérations d’investissement, d’administration ou de gestion d’Actifs financiers ou d’argent pour le compte de tiers, ou
-  - b) dont les revenus bruts proviennent principalement d’une activité d’investissement, de réinvestissement ou de négociation d’Actifs financiers, si l’Entité est gérée par une autre Entité qui est un Établissement de dépôt, un Établissement gérant des dépôts de titres, un Organisme d’assurance particulier ou une Entité d’investissement décrite au point A 6 a).
-- Une Entité est considérée comme exerçant comme activité principale une ou plusieurs des activités visées au point A 6 a), ou les revenus bruts d’une Entité proviennent principalement d’une activité d’investissement, de réinvestissement ou de négociation d’Actifs financiers aux fins du point A 6 b), si les revenus bruts de l’Entité générés par les activités correspondantes sont égaux ou supérieurs à 50 % de ses revenus bruts durant la plus courte des deux périodes suivantes: i) la période de trois ans se terminant le 31 décembre de l’année précédant l’année au cours de laquelle le calcul est effectué; ou ii) la période d’existence de l’Entité si celle-ci est inférieure à trois ans. L’expression «Entité d’investissement» exclut une Entité qui est une ENF active parce que cette Entité répond aux critères visés aux points D 9 d) à D 9 g).
-- Le présent paragraphe est interprété conformément à la définition de l’expression «institution financière» qui figure dans les recommandations du groupe d’action financière (GAFI).
-- 7. L’expression «Actif financier» désigne un titre (par exemple, représentant une part du capital dans une société de capitaux; une part ou un droit de jouissance dans une société de personnes comptant de nombreux associés ou dans une société en commandite par actions cotée en bourse, ou un trust; une autre obligation ou un autre titre de créance), une participation, une marchandise, un contrat d’échange (par exemple, de taux d’intérêt, de devises, de taux de référence, contrat de garantie de taux plafond et de taux plancher, contrat d’échange de marchandises, de créances contre des actifs, contrat sur indices boursiers et accords similaires), un Contrat d’assurance ou un Contrat de rente, ou tout droit (y compris un contrat à terme ou un contrat à terme de gré à gré ou une option) attaché à un titre, une participation, une marchandise, un contrat d’échange, un Contrat d’assurance ou un Contrat de rente. Un intérêt direct dans un bien immobilier sans recours à l’emprunt ne constitue pas un «Actif financier».
+    - iii) autres opérations d’investissement, d’administration ou de gestion d’Actifs financiers, d’argent ou de Crypto-actifs concernés pour le compte de tiers, ou
+  - b) dont les revenus bruts proviennent principalement d’une activité d’investissement, de réinvestissement ou de négociation d’Actifs financiers ou de Crypto-actifs concernés, si l’Entité est gérée par une autre Entité qui est un Établissement de dépôt, un Établissement gérant des dépôts de titres, un Organisme d’assurance particulier ou une Entité d’investissement décrite à la let. a.
+- Une Entité est considérée comme exerçant comme activité principale une ou plusieurs des activités décrites à la let. a, ou les revenus bruts d’une Entité proviennent principalement d’une activité d’investissement, de réinvestissement ou de négociation d’Actifs financiers ou de Crypto-actifs concernés aux fins de la let. b si les revenus bruts de l’Entité générés par les activités correspondantes sont supérieurs ou égaux à 50 % de ses revenus bruts durant la plus courte des deux périodes suivantes: (i) la période de trois ans se terminant le 31 décembre de l’année précédant l’année au cours de laquelle le calcul est effectué; ou (ii) la période d’existence de l’Entité si celle-ci est inférieure à trois ans. Aux fins de la let. a, ch. iii, l’expression «autres opérations d’investissement, d’administration ou de gestion d’Actifs financiers, d’argent ou de Crypto-actifs concernés pour le compte de tiers» ne comprend pas la fourniture de services sous la forme de Transactions d’échange pour ou au nom de clients. L’expression «Entité d’investissement» exclut une entité qui est une ENF active parce qu’elle répond aux critères visés au par. D, al. 9, let. d à g.
+- Ce paragraphe est interprété conformément à la définition de l’expression «Institution financière» qui figure dans les Recommandations du Groupe d’action financière (GAFI).
+- 7. L’expression «Actif financier» désigne un titre (représentant p. ex. une part du capital dans une société de capitaux, une part ou un droit de jouissance dans une société de personnes à participation multiple ou cotée en bourse, ou un trust, une autre obligation ou un autre titre de créance), un intérêt dans une société de personnes, une marchandise, un contrat d’échange (p. ex. de taux d’intérêt, de devise, de taux de référence, contrats de garantie de taux plafond et de taux plancher, contrats d’échange de marchandises, de créances contre des actifs, contrats sur indices boursiers et accords similaires), un Contrat d’assurance ou un Contrat de rente, ou tout droit (y c. un contrat à terme ou un contrat à terme de gré à gré ou une option) attaché à un titre, un Crypto-actif concerné, un intérêt dans une société de personnes, une marchandise, un contrat d’échange, un Contrat d’assurance ou un Contrat de rente. Un intérêt direct dans un bien immobilier sans recours à l’emprunt ne constitue pas un «Actif financier».
 - 8. L’expression «Organisme d’assurance particulier» désigne tout organisme d’assurance (ou la société holding d’un organisme d’assurance) qui émet un Contrat d’assurance avec valeur de rachat ou un Contrat de rente ou est tenu d’effectuer des versements afférents à ce contrat.
+- 9.
+  L’expression «Produit de monnaie électronique spécifique» désigne tout produit qui est:
+  - a) une représentation numérique d’une Monnaie fiduciaire unique;
+  - b) émis à réception de fonds aux fins de procéder à des transactions de paiement;
+  - c) représenté par une créance sur l’émetteur libellée dans la même Monnaie fiduciaire;
+  - d) accepté en paiement par une personne morale ou physique autre que l’émetteur, et
+  - e) en vertu d’obligations réglementaires applicables à l’émetteur, remboursable à tout moment et à sa valeur nominale pour la même Monnaie fiduciaire sur demande du détenteur du produit.
+- L’expression «Produit de monnaie électronique spécifique» n’inclut pas un produit créé à seule fin de faciliter le transfert de fonds d’un client à une autre personne conformément aux instructions du client. Un produit n’est pas créé à seule fin de faciliter le transfert de fonds si, dans le cadre ordinaire des activités de l’Entité à l’origine du transfert, les fonds associés à ce produit sont conservés plus de 60 jours après réception des instructions visant à faciliter le transfert ou, en l’absence d’instructions, si les fonds associés à ce produit sont conservés plus de 60 jours après leur réception.
+- 10. L’expression «Monnaie numérique de Banque centrale» désigne toute Monnaie fiduciaire numérique émise par une Banque centrale.
+- 11. L’expression «Monnaie fiduciaire» désigne la monnaie officielle d’une juridiction, émise par une juridiction ou par la Banque centrale ou l’autorité monétaire désignée d’une juridiction, et représentée par des billets de banque ou des pièces physiques ou par de l’argent sous différentes formes numériques, y compris des réserves bancaires et des Monnaies numériques de Banque centrale. Elle englobe également l’argent de banque commerciale et les produits de monnaie numérique électronique (y c. les Produits de monnaie électronique spécifiques).
+- 12. L’expression «Crypto-actif» désigne une représentation numérique d’une valeur qui s’appuie sur un registre distribué sécurisé par des moyens cryptographiques ou une technologie similaire employée pour valider et sécuriser des transactions.
+- 13. L’expression «Crypto-actif concerné» désigne tout Crypto-actif qui n’est pas une Monnaie numérique de Banque centrale, un Produit de monnaie électronique spécifique ou un Crypto-actif pour lequel le Prestataire de services sur Crypto-actifs déclarant estime à juste titre qu’il ne peut pas être utilisé à des fins de paiement ou d’investissement.
+- 14.
+  L’expression «Transaction d’échange» désigne:
+  - a. tout échange entre Crypto-actifs concernés et Monnaies fiduciaires, et
+  - b. tout échange entre une ou plusieurs formes de Crypto-actifs concernés.
 
 B. Institution financière non déclarante
 
 - 1.
-  L’expression «Institution financière non déclarante» désigne toute institution financière qui est:
-  - a) une Entité publique, une Organisation internationale ou une Banque centrale, sauf en ce qui concerne un paiement résultant d’une obligation détenue en lien avec une activité financière commerciale exercée par un Organisme d’assurance particulier, un Établissement de dépôt ou un Établissement gérant des dépôts de titres;
+  L’expression «Institution financière non déclarante» désigne toute Institution financière qui est:
+  - a)
+    une Entité publique, une Organisation internationale ou une Banque centrale, sauf:
+    - i) en ce qui concerne un paiement résultant d’une obligation détenue en lien avec une activité financière commerciale exercée par un Organisme d’assurance particulier, un Établissement de dépôt ou un Établissement gérant des dépôts de titres, ou
+    - ii) en ce qui concerne l’activité consistant à conserver des Monnaies numériques de Banque centrale pour des Titulaires de compte qui ne sont pas des Institutions financières, des Entités publiques, des Organisations internationales ou des Banques centrales;
   - b) une Caisse de retraite à large participation; une Caisse de retraite à participation étroite; un Fonds de pension d’une entité publique, d’une Organisation internationale ou d’une Banque centrale; ou un Émetteur de cartes de crédit homologué;
   - c) toute autre Entité qui présente un faible risque d’être utilisée dans un but de fraude fiscale, qui affiche des caractéristiques substantiellement similaires à celles des Entités décrites aux points B 1 a) et B 1 b), et qui est définie en droit interne en tant qu’Institution financière non déclarante, à condition que son statut d’Institution financière non déclarante n’aille pas à l’encontre des objectifs de la Norme commune de déclaration;
   - d) un Organisme de placement collectif dispensé, ou
@@ -393,7 +424,11 @@ C. Compte financier
   - b) dans le cas d’une Institution financière non visée au point C 1 a), tout titre de participation ou de créance dans cette Institution financière, si la catégorie des titres en question a été créée afin de se soustraire aux déclarations prévues à la section I, et
   - c) tout Contrat d’assurance avec valeur de rachat et tout Contrat de rente établi ou géré par une Institution financière autre qu’une rente viagère dont l’exécution est immédiate, qui est incessible et non liée à un placement, qui est versée à une personne physique et qui correspond à une pension de retraite ou d’invalidité perçue dans le cadre d’un compte qui est un Compte exclu.
 - L’expression «Compte financier» ne comprend aucun compte qui est un Compte exclu.
-- 2. L’expression «Compte de dépôt» comprend tous les comptes commerciaux et comptes-chèques, d’épargne ou à terme et les comptes dont l’existence est attestée par un certificat de dépôt, un certificat d’épargne, un certificat d’investissement, un titre de créance ou un autre instrument analogue détenu auprès d’une Institution financière dans le cadre habituel d’une activité bancaire ou similaire. Les Comptes de dépôt comprennent également les sommes détenues par les organismes d’assurance en vertu d’un contrat de placement garanti ou d’un contrat semblable ayant pour objet de verser des intérêts ou de les porter au crédit du titulaire.
+- 2.
+  L’expression «Compte de dépôt» comprend tous les comptes commerciaux, les comptes-chèques, d’épargne ou à terme et les comptes dont l’existence est attestée par un certificat de dépôt, un certificat d’épargne, un certificat d’investissement, un titre de créance ou un autre instrument analogue auprès d’un Établissement de dépôt. Les Comptes de dépôt comprennent également:
+  - a) un compte détenu par un organisme d’assurance en vertu d’un contrat de placement garanti ou d’un contrat semblable ayant pour objet de verser des intérêts ou de les porter au crédit du titulaire;
+  - b) un compte ou un compte notionnel qui représente tous les Produits de monnaie électronique spécifiques détenus au profit d’un client, et
+  - c) un compte qui héberge une ou plusieurs Monnaies numériques de Banque centrale au profit d’un client.
 - 3. L’expression «Compte conservateur» désigne un compte (à l’exclusion d’un Contrat d’assurance ou d’un Contrat de rente) sur lequel figurent un ou plusieurs Actifs financiers au bénéfice d’une autre personne.
 - 4. L’expression «Titre de participation» désigne, dans le cas d’une société de personnes qui est une Institution financière, toute participation au capital ou aux bénéfices de cette société. Dans le cas d’un trust qui est une Institution financière, un «Titre de participation» est réputé détenu par toute personne considérée comme le constituant ou le bénéficiaire de tout ou partie du trust ou par toute autre personne physique exerçant en dernier lieu un contrôle effectif sur le trust. Une Personne devant faire l’objet d’une déclaration est considérée comme le bénéficiaire d’un trust si elle a le droit de bénéficier, directement ou indirectement [par l’intermédiaire d’un prête-nom (nominee), par exemple], d’une distribution obligatoire ou discrétionnaire de la part du trust.
 - 5. L’expression «Contrat d’assurance» désigne un contrat (à l’exception d’un Contrat de rente) en vertu duquel l’assureur s’engage à verser une somme d’argent en cas de réalisation d’un risque particulier, notamment un décès, une maladie, un accident, une responsabilité civile ou un dommage matériel.
@@ -406,8 +441,8 @@ C. Compte financier
   - c) au titre du remboursement au souscripteur d’une prime payée antérieurement (moins le coût des charges d’assurance qu’elles soient ou non imposées) dans le cadre d’un Contrat d’assurance (à l’exception d’un contrat d’assurance vie ou d’un contrat de rente lié à un placement) en raison de l’annulation ou de la résiliation du contrat, d’une diminution de l’exposition au risque durant la période au cours de laquelle le contrat d’assurance est en vigueur ou résultant d’un nouveau calcul de la prime rendu nécessaire par la correction d’une erreur d’écriture ou d’une autre erreur analogue;
   - d) au titre de la participation aux bénéfices du souscripteur du contrat (à l’exception des dividendes versés lors de la résiliation du contrat) à condition qu’elle se rapporte à un Contrat d’assurance en vertu duquel les seules prestations dues sont celles énoncées au point C 8 b), ou
   - e) au titre de la restitution d’une prime anticipée ou d’un dépôt de prime pour un Contrat d’assurance dont la prime est exigible au moins une fois par an si le montant de la prime anticipée ou du dépôt de prime ne dépasse pas le montant de la prime contractuelle due au titre de l’année suivante.
-- 9. L’expression «Compte préexistant» désigne un Compte financier géré au […] par une Institution financière déclarante.
-- 10. L’expression «Nouveau compte» désigne un Compte financier ouvert à partir du […] auprès d’une Institution financière déclarante.
+- 9. L’expression «Compte préexistant» désigne un Compte financier géré au [xx/xx/xxxx] par une Institution financière déclarante ou, si le compte est considéré comme un Compte financier uniquement en vertu des modifications apportées à la Norme commune de déclaration, à la date du [date d’entrée en vigueur de la Norme commune de déclaration révisée – 1 jour].
+- 10. L’expression «Nouveau compte» désigne un Compte financier géré par une Institution financière déclarante ouvert à compter du [xx/xx/xxxx] ou, si le compte est considéré comme un Compte financier uniquement en vertu des modifications apportées à la Norme commune de déclaration, à compter du [date d’entrée en vigueur de la Norme commune de déclaration révisée].
 - 11. L’expression «Compte de personne physique préexistant» désigne un Compte préexistant détenu par une ou plusieurs personnes physiques.
 - 12. L’expression «Nouveau compte de personne physique» désigne un Nouveau compte détenu par une ou plusieurs personnes physiques.
 - 13. L’expression «Compte d’entité préexistant» désigne un Compte préexistant détenu par une ou plusieurs Entités.
@@ -415,7 +450,7 @@ C. Compte financier
 - 15. L’expression «Compte de valeur élevée» désigne un Compte de personne physique préexistant dont le solde ou la valeur agrégé dépasse 1 000 000 USD au 31 décembre […] ou au 31 décembre d’une année ultérieure.
 - 16. L’expression «Nouveau compte d’entité» désigne un Nouveau compte détenu par une ou plusieurs Entités.
 - 17.
-  L’expression «Compte exclu» désigne les comptes suivants:
+  L’expression «Compte exclu» désigne un ou plusieurs des comptes suivants:
   - a)
     un compte de retraite ou de pension qui répond aux critères suivants:
     - i) le compte est réglementé en tant que compte de retraite personnel ou fait partie d’un régime de retraite ou de pension agréé ou réglementé qui prévoit le versement de prestations de retraite ou de pension (y compris d’invalidité ou de décès),
@@ -449,7 +484,15 @@ C. Compte financier
       - – le compte n’est pas un compte sur marge ou similaire ouvert en lien avec une vente ou un échange d’un Actif financier, et
       - – le compte n’est pas associé à un compte décrit au point C 17) f),
     - iii) l’obligation, pour une Institution financière qui octroie un prêt garanti par un bien immobilier, de réserver une partie d’un paiement uniquement pour faciliter le paiement d’impôts ou de primes d’assurance liés au bien immobilier à l’avenir,
-    - iv) l’obligation, pour une Institution financière, de faciliter le paiement d’impôts à l’avenir;
+    - iv) l’obligation, pour une Institution financière, de faciliter le paiement d’impôts à l’avenir,
+    - v)
+      la création ou l’augmentation de capital d’une société, à condition que le compte satisfasse aux conditions suivantes:
+      - – le compte sert exclusivement au dépôt de capitaux destinés à la création ou à l’augmentation de capital d’une société, conformément à la loi,
+      - – tout montant détenu sur le compte est bloqué jusqu’à ce que l’Institution financière déclarante obtienne une confirmation indépendante concernant la création ou l’augmentation de capital,
+      - – le compte est clôturé ou transformé en compte au nom de la société après la création ou l’augmentation de capital,
+      - – les remboursements résultant de l’échec d’une création ou d’une augmentation de capital, déduction faite des honoraires des prestataires de services et autres honoraires similaires, sont effectués uniquement au profit des personnes ayant apporté les montants, et
+      - – le compte n’a pas été créé il y a plus de 12 mois;
+  - e<sup>bis</sup>) un Compte de dépôt qui représente tous les Produits de monnaie électronique spécifiques détenus au profit d’un client, si le solde ou la valeur du compte en fin de journée sur 90 jours en moyenne mobile au cours de toute période de 90 jours consécutifs ne dépasse pas 10 000 USD n’importe quel jour de l’année civile ou d’une autre période de référence adéquate;
   - f)
     un Compte de dépôt qui satisfait aux exigences suivantes:
     - i) le compte existe uniquement parce qu’un client procède à un paiement d’un montant supérieur au solde exigible au titre d’une carte de crédit ou d’une autre facilité de crédit renouvelable et l’excédent n’est pas immédiatement restitué au client, et
@@ -459,7 +502,7 @@ C. Compte financier
 D. Compte déclarable
 
 - 1. L’expression «Compte déclarable» désigne un compte qui est détenu par une ou plusieurs Personnes devant faire l’objet d’une déclaration ou par une ENF passive dont une ou plusieurs Personnes qui en détiennent le contrôle sont des Personnes devant faire l’objet d’une déclaration, à condition d’être identifiées comme telles selon les procédures de diligence raisonnable énoncées aux sections II à VII.
-- 2. L’expression «Personne devant faire l’objet d’une déclaration» désigne une Personne d’une Juridiction soumise à déclaration autre que: i) toute société dont les titres font l’objet de transactions régulières sur un ou plusieurs marchés boursiers réglementés; ii) toute société qui est une Entité liée à une société décrite au point i); iii) une Entité publique; iv) une Organisation internationale; v) une Banque centrale; ou vi) une Institution financière.
+- 2. L’expression «Personne devant faire l’objet d’une déclaration» désigne une Personne d’une Juridiction soumise à déclaration autre qu’une i) Entité dont les actions font l’objet de transactions régulières sur un ou plusieurs marchés boursiers réglementés; ii) toute Entité qui est une Entité liée à une Entité décrite au point i); iii) une Entité publique; iv) une Organisation internationale; v) une Banque centrale; ou vi) une Institution financière.
 - 3. L’expression «Personne d’une Juridiction soumise à déclaration» désigne une personne physique ou une Entité établie dans une Juridiction soumise à déclaration en vertu du droit fiscal de ladite juridiction, ou la succession d’un défunt qui était résident d’une Juridiction soumise à déclaration. À cette fin, une Entité telle qu’une société de personnes, une société à responsabilité limitée ou une structure juridique similaire qui n’a pas de résidence à des fins fiscales est considérée comme résidente dans la juridiction où se situe son siège de direction effective.
 - 4. L’expression «Juridiction soumise à déclaration» désigne une juridiction: i) avec laquelle un accord est conclu qui prévoit que cette juridiction communiquera les informations indiquées à la section I; et ii) qui figure dans une liste publiée.
 - 5. L’expression «Juridiction partenaire» désigne une juridiction: i) avec laquelle un accord est conclu qui impose à elle l’obligation de mettre à disposition les informations indiquées à la section I; et ii) qui figure dans une liste publiée.
@@ -496,6 +539,7 @@ E. Divers
   - b) dans le cas d’une personne physique, toute pièce d’identité en cours de validité délivrée par un organisme public autorisé à le faire (par exemple, un État, une agence de celui-ci ou une commune), sur laquelle figure le nom de la personne et qui est généralement utilisée à des fins d’identification;
   - c) dans le cas d’une Entité, tout document officiel délivré par un organisme public autorisé à le faire (par exemple, un État, une agence de celui-ci ou une commune), sur lequel figurent la dénomination de l’Entité et l’adresse de son établissement principal dans la juridiction dont elle affirme être résidente ou dans la juridiction dans laquelle l’Entité a été constituée ou dont le droit la régit;
   - d) tout état financier vérifié, rapport de solvabilité établi par un tiers, dépôt de bilan ou rapport établi par l’organisme de réglementation des valeurs mobilières.
+- 7. Un «Service public de vérification» désigne un processus électronique qu’une Juridiction soumise à déclaration met à la disposition d’une Institution financière déclarante afin de vérifier l’identité et la résidence fiscale d’un Titulaire de compte ou d’une Personne détenant le contrôle.
 
 ## Section IX Mise en œuvre effective
 
@@ -507,7 +551,13 @@ A. Une juridiction doit avoir mis en place les règles et procédures administra
 - 4. des procédures administratives destinées à faire en sorte que les Entités et les comptes définis dans la législation nationale en tant qu’Institutions financières non déclarantes et Comptes exclus continuent de présenter un faible risque d’être utilisés dans un but de fraude fiscale, et
 - 5. des mesures coercitives appropriées pour remédier aux cas de non-respect.
 
-# Notification de la Suisse du 4 mai 2017 conforme à la Section 7 (1) (d)[^4]
+## Section X Mesures transitoires
+
+A. Les modifications apportées à la Norme commune de déclaration prennent effet le [date d’entrée en vigueur de la Norme commune de déclaration révisée].
+
+B. Nonobstant le par. A, en vertu de la section I, par. A, al. 1, let. b, et 6<sup>bis</sup>, pour chaque Compte déclarable géré par une Institution financière déclarante au [date d’entrée en vigueur de la Norme commune de déclaration révisée – 1 jour] et pour les périodes de déclaration se terminant la deuxième année civile suivant cette date, les renseignements relatifs à la ou aux fonctions en vertu de laquelle ou desquelles chaque Personne devant faire l’objet d’une déclaration est une Personne détenant le contrôle de l’Entité ou un détenteur de Titres de participation de l’Entité ne doivent être déclarés que s’ils figurent dans les données conservées par l’Institution financière déclarante et pouvant faire l’objet de recherches par voie électronique.
+
+Notification de la Suisse du 4 mai 2017 conforme à la Section 7 (1) (d)[^4]
 
 L’Autorité Compétente de la Suisse notifie par la présente au Secrétariat de l’Organe de coordination que, conformément à la législation en matière de protection des données de la Suisse, elle doit transmettre les informations présentées dans la Section 2 de cet Accord aux conditions suivantes:
 
@@ -515,47 +565,21 @@ L’Autorité Compétente de la Suisse notifie par la présente au Secrétariat 
 - – les renseignements transmis par l’Autorité Compétente de la Suisse ne doivent en aucun cas être utilisés ou publiés par l’Autorité Compétente qui reçoit les renseignements dans des procédures qui auraient comme résultat l’imposition ou l’exécution de la peine de mort ou d’autres violations sévères des droits de l’homme comme la torture, et
 - – pour une juridiction autre qu’une juridiction dont le régime de protection des données a été jugé comme adéquat par la Suisse ou, par analogie, par l’Union européenne[^6], les garanties suivantes sont en vigueur en ce qui concerne les données personnelles transmises par l’Autorité Compétente de la Suisse:
 
-Droits à l’accès, à la rectification et à l’effacement des données
+Droits à l’accès, à la rectification et à l’effacement des donnéesToute personne physique, justifiant de son identité, a le droit d’accéder aux données la concernant traitées par l’Autorité Compétente qui reçoit les renseignements sous réserve que:– les demandes de la personne physique ne soient pas manifestement abusives, en raison de leur fréquence déraisonnable, de leur nombre, de leur caractère répétitif ou systématique, ou– les demandes ne remettent pas en cause le traitement des données, l’établissement, le contrôle, la collecte ou le recouvrement de l’impôt par la juridiction qui reçoit les renseignements.Toute personne physique, justifiant de son identité, peut demander à faire corriger, amender ou effacer des données personnelles la concernant lorsque lesdites données sont présentées de manière inexacte. En cas de doutes sérieux sur la légitimité de la demande, l’Autorité Compétente qui reçoit les renseignements est en mesure de solliciter de plus amples justifications avant de s’exécuter.Si l’Autorité Compétente de la SUISSE informe l’Autorité Compétente qui reçoit les renseignements qu’elle a transmis une information incorrecte, l’Autorité Compétente qui reçoit les renseignements doit corriger, amender ou effacer cette information selon le cas.La personne dont les données personnelles sont transmises doit être informée en termes généraux de la collecte de ces données selon les procédures prévues par le droit de la juridiction qui transmet les renseignements.
 
-Toute personne physique, justifiant de son identité, a le droit d’accéder aux données la concernant traitées par l’Autorité Compétente qui reçoit les renseignements sous réserve que:
+Droit d’exercer un recoursToute personne physique doit avoir le droit d’exercer un recours approprié en cas de dommages consécutifs à une utilisation erronée par l’Autorité Compétente qui reçoit les renseignements des données personnelles transmises par l’Autorité Compétente de la Suisse.
 
-- – les demandes de la personne physique ne soient pas manifestement abusives, en raison de leur fréquence déraisonnable, de leur nombre, de leur caractère répétitif ou systématique, ou
-- – les demandes ne remettent pas en cause le traitement des données, l’établissement, le contrôle, la collecte ou le recouvrement de l’impôt par la juridiction qui reçoit les renseignements.
+Sécurité des donnéesL’Autorité Compétente qui reçoit les renseignements doit prendre des mesures pour protéger les données personnelles transmises par l’Autorité Compétente de la SUISSE contre, notamment, tout accès non autorisé à ces données ainsi que toute modification et divulgation non autorisées de ces données.
 
-Toute personne physique, justifiant de son identité, peut demander à faire corriger, amender ou effacer des données personnelles la concernant lorsque lesdites données sont présentées de manière inexacte. En cas de doutes sérieux sur la légitimité de la demande, l’Autorité Compétente qui reçoit les renseignements est en mesure de solliciter de plus amples justifications avant de s’exécuter.
+Conservation des donnéesL’Autorité Compétente qui reçoit les renseignements veille à ce que les données personnelles soient conservées sous un format qui permette l’identification des personnes concernées pendant une durée n’excédant pas celle nécessaire à la réalisation des finalités pour lesquelles elles sont collectées ou pour lesquelles elles seront traitées ultérieurement.
 
-Si l’Autorité Compétente de la SUISSE informe l’Autorité Compétente qui reçoit les renseignements qu’elle a transmis une information incorrecte, l’Autorité Compétente qui reçoit les renseignements doit corriger, amender ou effacer cette information selon le cas.
-
-La personne dont les données personnelles sont transmises doit être informée en termes généraux de la collecte de ces données selon les procédures prévues par le droit de la juridiction qui transmet les renseignements.
-
-Droit d’exercer un recours
-
-Toute personne physique doit avoir le droit d’exercer un recours approprié en cas de dommages consécutifs à une utilisation erronée par l’Autorité Compétente qui reçoit les renseignements des données personnelles transmises par l’Autorité Compétente de la Suisse.
-
-Sécurité des données
-
-L’Autorité Compétente qui reçoit les renseignements doit prendre des mesures pour protéger les données personnelles transmises par l’Autorité Compétente de la SUISSE contre, notamment, tout accès non autorisé à ces données ainsi que toute modification et divulgation non autorisées de ces données.
-
-Conservation des données
-
-L’Autorité Compétente qui reçoit les renseignements veille à ce que les données personnelles soient conservées sous un format qui permette l’identification des personnes concernées pendant une durée n’excédant pas celle nécessaire à la réalisation des finalités pour lesquelles elles sont collectées ou pour lesquelles elles seront traitées ultérieurement.
-
-Définitions
-
-Aux fins de cette déclaration:
-
-- a) le terme *«données personnelles»*inclut toute information concernant une personne physique identifiée ou identifiable; une personne identifiable est une personne qui peut être identifiée directement ou indirectement, en particulier par une référence à un numéro d’identification ou par un ou plusieurs facteurs caractéristiques de son identité physique, physiologique, mentale, économique, culturelle ou sociale;
-- b) le terme *«Autorité Compétente»* s’entend au sens défini et utilisé dans la Convention concernant l’assistance administrative mutuelle en matière fiscale, dans sa version modifiée;
-- c) les termes *«juridiction»* et *«accord qui a pris effet»* s’entendent au sens défini dans l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers, et
-- d) les juridictions dont le régime sur la protection des données personnelles a été jugé adéquat par la SUISSE ou par la Commission européenne peuvent être consultées aux liens suivants:
-- www.edoeb.admin.ch/datenschutz/00626/00753/index.html
-- https://secure.edps.europa.eu/EDPSWEB/edps/site/mySite/lang/fr/pid/71<br> #adequacy_decision
+DéfinitionsAux fins de cette déclaration:a) le terme *«données personnelles»*inclut toute information concernant une personne physique identifiée ou identifiable; une personne identifiable est une personne qui peut être identifiée directement ou indirectement, en particulier par une référence à un numéro d’identification ou par un ou plusieurs facteurs caractéristiques de son identité physique, physiologique, mentale, économique, culturelle ou sociale;b) le terme *«Autorité Compétente»* s’entend au sens défini et utilisé dans la Convention concernant l’assistance administrative mutuelle en matière fiscale, dans sa version modifiée;c) les termes *«juridiction»* et *«accord qui a pris effet»* s’entendent au sens défini dans l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers, etd) les juridictions dont le régime sur la protection des données personnelles a été jugé adéquat par la SUISSE ou par la Commission européenne peuvent être consultées aux liens suivants: www.edoeb.admin.ch/datenschutz/00626/00753/index.html https://secure.edps.europa.eu/EDPSWEB/edps/site/mySite/lang/fr/pid/71 <br>#adequacy_decision
 
 Champ d’application le 1
 
 er
 
-janvier 2025
+janvier 2026
 
 La Suisse est liée par les dispositions de l’Accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers à l’égard des États et territoires suivants en vertu de la section 7, par. 2.1, de cet accord:
 
@@ -627,25 +651,27 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 | Nouvelle-Zélande[^70] | 1<sup>er</sup> janvier 2018 |
 | Nouvelle-Calédonie[^71] | 1<sup>er</sup> janvier 2023* |
 | Oman[^72] | 1<sup>er</sup> janvier 2022 |
-| Pakistan[^73] | 1<sup>er</sup> janvier 2020 |
-| Panama[^74] | 1<sup>er</sup> janvier 2019 |
-| Pays-Bas: communes d’outre-mer <br>Bonaire, Saint Eustache, Saba[^75] | 1<sup>er</sup> janvier 2019 |
-| Pérou[^76] | 1<sup>er</sup> janvier 2021 |
-| Qatar[^77] | 1<sup>er</sup> janvier 2019 |
-| Russie[^78] | 1<sup>er</sup> janvier 2018 |
-| Saint-Kitts-et-Nevis[^79] | 1<sup>er</sup> janvier 2018 |
-| Sainte-Lucie[^80] | 1<sup>er</sup> janvier 2018 |
-| Saint-Vincent-et-les-Grenadines[^81] | 1<sup>er</sup> janvier 2018 |
-| Saint-Marin[^82] | 1<sup>er</sup> janvier 2018 |
-| Samoa[^83] | 1<sup>er</sup> janvier 2020 |
-| Seychelles[^84] | 1<sup>er</sup> janvier 2018 |
-| Singapour[^85] | 1<sup>er</sup> janvier 2024 |
-| Sint Maarten[^86] | 1<sup>er</sup> janvier 2023 |
-| Thaïlande[^87] | 1<sup>er</sup> janvier 2024 |
-| Turquie[^88] | 1<sup>er</sup> janvier 2021 |
-| Ukraine[^89] | 1<sup>er</sup> janvier 2025 |
-| Uruguay[^90] | 1<sup>er</sup> janvier 2018 |
-| Vanuatu[^91] | 1<sup>er</sup> janvier 2020* |
+| Ouganda[^73] | 1<sup>er</sup> janvier 2026 |
+| Pakistan[^74] | 1<sup>er</sup> janvier 2020 |
+| Panama[^75] | 1<sup>er</sup> janvier 2019 |
+| Pays-Bas: communes d’outre-mer <br>Bonaire, Saint Eustache, Saba[^76] | 1<sup>er</sup> janvier 2019 |
+| Pérou[^77] | 1<sup>er</sup> janvier 2021 |
+| Qatar[^78] | 1<sup>er</sup> janvier 2019 |
+| Russie[^79] | 1<sup>er</sup> janvier 2018 |
+| Saint-Kitts-et-Nevis[^80] | 1<sup>er</sup> janvier 2018 |
+| Sainte-Lucie[^81] | 1<sup>er</sup> janvier 2018 |
+| Saint-Vincent-et-les-Grenadines[^82] | 1<sup>er</sup> janvier 2018 |
+| Saint-Marin[^83] | 1<sup>er</sup> janvier 2018 |
+| Samoa[^84] | 1<sup>er</sup> janvier 2020 |
+| Seychelles[^85] | 1<sup>er</sup> janvier 2018 |
+| Singapour[^86] | 1<sup>er</sup> janvier 2024 |
+| Sint Maarten[^87] | 1<sup>er</sup> janvier 2023 |
+| Thaïlande[^88] | 1<sup>er</sup> janvier 2024 |
+| Trinité-et-Tobago[^89] | 1<sup>er</sup> janvier 2026* |
+| Turquie[^90] | 1<sup>er</sup> janvier 2021 |
+| Ukraine[^91] | 1<sup>er</sup> janvier 2025 |
+| Uruguay[^92] | 1<sup>er</sup> janvier 2018 |
+| Vanuatu[^93] | 1<sup>er</sup> janvier 2020* |
 | * Ces États et territoires appliquent l’échange automatique de renseignements de manière non-réciproque permanente sur la base d’une notification selon la section 7(1)(b) de l’Accord multilatéral. Cela veut dire qu’ils ne reçoivent pas de données relatives aux comptes financiers de la part de la Suisse, mais lui transfèrent de tels renseignements. |  |
 
 [^1]: RO 2016 4717
@@ -720,22 +746,24 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 [^70]: AF du 12 déc. 2017 (RO 2017 7733).
 [^71]: AF du 8 déc. 2022 (RO 2023 105).
 [^72]: AF du 10 déc. 2019 (RO 2022 35).
-[^73]: AF du 10 déc. 2019 (RO 2020 241).
-[^74]: AF du 13 déc. 2018 (RO 2019 103).
-[^75]: AF du 13 déc. 2018 (RO 2019 101).
-[^76]: AF du 10 déc. 2019 (RO 2021 767).
-[^77]: AF du 13 déc. 2018 (RO 2019 95).
-[^78]: AF du 5 déc. 2017 (RO 2017 7735).
-[^79]: AF du 5 déc. 2017 (RO 2017 7737).
-[^80]: AF du 5 déc. 2017 (RO 2017 7739).
-[^81]: AF du 5 déc. 2017 (RO 2017 7741).
-[^82]: AF du 5 déc. 2017 (RO 2017 7743).
-[^83]: AF du 10 déc. 2019 (RO 2020 243).
-[^84]: AF du 5 déc. 2017 (RO 2017 7747).
-[^85]: AF du 13 déc. 2018 (RO 2024 18).
-[^86]: AF du 10 déc. 2019 (RO 2023 106).
-[^87]: AF du 8 déc. 2022 (RO 2024 19).
-[^88]: AF du 3 mars 2020 (RO 2021 768).
-[^89]: AF du 8 déc. 2022 (RO 2025 79).
-[^90]: AF du 5 déc. 2017 (RO 2017 7753).
-[^91]: AF du 10 déc. 2019 (RO 2020 245).
+[^73]: AF du 8 déc. 2022 (RO 2026 55).
+[^74]: AF du 10 déc. 2019 (RO 2020 241).
+[^75]: AF du 13 déc. 2018 (RO 2019 103).
+[^76]: AF du 13 déc. 2018 (RO 2019 101).
+[^77]: AF du 10 déc. 2019 (RO 2021 767).
+[^78]: AF du 13 déc. 2018 (RO 2019 95).
+[^79]: AF du 5 déc. 2017 (RO 2017 7735).
+[^80]: AF du 5 déc. 2017 (RO 2017 7737).
+[^81]: AF du 5 déc. 2017 (RO 2017 7739).
+[^82]: AF du 5 déc. 2017 (RO 2017 7741).
+[^83]: AF du 5 déc. 2017 (RO 2017 7743).
+[^84]: AF du 10 déc. 2019 (RO 2020 243).
+[^85]: AF du 5 déc. 2017 (RO 2017 7747).
+[^86]: AF du 13 déc. 2018 (RO 2024 18).
+[^87]: AF du 10 déc. 2019 (RO 2023 106).
+[^88]: AF du 8 déc. 2022 (RO 2024 19).
+[^89]: AF du 10 déc. 2019 (RO 2026 54).
+[^90]: AF du 3 mars 2020 (RO 2021 768).
+[^91]: AF du 8 déc. 2022 (RO 2025 79).
+[^92]: AF du 5 déc. 2017 (RO 2017 7753).
+[^93]: AF du 10 déc. 2019 (RO 2020 245).

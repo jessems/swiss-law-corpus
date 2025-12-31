@@ -4,8 +4,8 @@ sr: "0.653.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/759"
 title: "Multilaterale Vereinbarung vom 29. Oktober 2014 der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten (mit Beilage)"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2016-759-20250101-de-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/759/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2016-759-20260101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 18. Dezember 2015[^1]
 
 In Kraft getreten am 1. Januar 2017
 
-(Stand am 1. Januar 2025)
+(Stand am 1. Januar 2026)
 
 In der Erwägung, dass die Staaten der Unterzeichner der multilateralen Vereinbarung der zuständigen Behörden über den automatischen Informationsaustausch über Finanzkonten («Vereinbarung») Vertragsparteien des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen beziehungsweise des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen in der durch das Protokoll zur Änderung des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen geänderten Fassung («Amtshilfeübereinkommen»)[^2] oder darunter fallende Hoheitsgebiete sind oder das Amtshilfeübereinkommen unterzeichnet oder ihre entsprechende Absicht bekundet haben und anerkennen, dass das Amtshilfeübereinkommen vor dem ersten Austausch von Informationen über Finanzkonten für sie in Kraft und wirksam sein muss;
 
@@ -150,26 +150,33 @@ Beilage
 
 ## Abschnitt I: Allgemeine Meldepflichten
 
-A. Vorbehaltlich der Unterabschnitte C–E muss jedes meldende Finanzinstitut für jedes meldepflichtige Konto dieses meldenden Finanzinstituts die folgenden Informationen melden:
+A. Vorbehaltlich der Unterabschnitte C–F muss jedes meldende Finanzinstitut für jedes meldepflichtige Konto dieses meldenden Finanzinstituts die folgenden Informationen melden:
 
-- 1. Name, Anschrift, Ansässigkeitsstaat(en), Steueridentifikationsnummer(n) sowie Geburtsdatum und -ort (bei natürlichen Personen) jeder meldepflichtigen Person, die Inhaber des Kontos ist, sowie bei einem Rechtsträger, der Kontoinhaber ist und für den nach Anwendung der Verfahren zur Erfüllung der Sorgfaltspflichten nach den Abschnitten V, VI und VII eine oder mehrere beherrschende Personen ermittelt wurden, die meldepflichtige Personen sind, Name, Anschrift, Ansässigkeitsstaat(en) und Steueridentifikationsnummer(n) des Rechtsträgers sowie Name, Anschrift, Ansässigkeitsstaat(en), Steueridentifikationsnummer(n) und Geburtsdatum und -ort jeder meldepflichtigen Person;
-- 2. Kontonummer (oder funktionale Entsprechung, wenn keine Kontonummer vorhanden);
+- 1. a) Name, Anschrift, Ansässigkeitsstaaten, Steueridentifikationsnummern sowie Geburtsdatum und -ort (bei natürlichen Personen) jeder meldepflichtigen Person, die Inhaber des Kontos ist, und ob der Kontoinhaber eine gültige Selbstauskunft vorgelegt hat,
+  - b) bei einem Rechtsträger, der Kontoinhaber ist und für den nach Anwendung der Verfahren zur Erfüllung der Sorgfaltspflichten nach den Abschnitten V, VI und VII eine oder mehrere beherrschende Personen ermittelt wurden, die meldepflichtige Personen sind, Name, Anschrift, Ansässigkeitsstaaten und Steueridentifikationsnummern des Rechtsträgers sowie Name, Anschrift, Ansässigkeitsstaaten, Steueridentifikationsnummern und Geburtsdatum und -ort jeder meldepflichtigen Person sowie die Rolle(n), aufgrund derer die jeweiligen meldepflichtigen Personen beherrschende Personen des Rechtsträgers sind, und ob für jede meldepflichtige Person eine gültige Selbstauskunft vorgelegt wurde, und
+  - c) ob das Konto ein Gemeinschaftskonto ist, sowie die Anzahl der Inhaber des Gemeinschaftskontos;
+- 2. Kontonummer (oder funktionale Entsprechung, wenn keine Kontonummer vorhanden) und Art des Kontos und ob es sich um ein bestehendes Konto oder ein neues Konto handelt;
 - 3. Name und (gegebenenfalls) Identifikationsnummer des meldenden Finanzinstituts;
 - 4. Kontosaldo oder -wert (einschliesslich des Barwerts oder Rückkaufwerts bei rückkaufsfähigen Versicherungs- oder Rentenversicherungsverträgen) zum Ende des betreffenden Kalenderjahrs oder eines anderen geeigneten Meldezeitraums oder, wenn das Konto im Laufe des Jahres beziehungsweise Zeitraums aufgelöst wurde, die Auflösung des Kontos;
 - 5.
   bei Verwahrkonten:
   - a) Gesamtbruttobetrag der Zinsen, Gesamtbruttobetrag der Dividenden und Gesamtbruttobetrag anderer Einkünfte, die mittels der auf dem Konto vorhandenen Vermögenswerte erzielt und jeweils auf das Konto (oder in Bezug auf das Konto) im Laufe des Kalenderjahrs oder eines anderen geeigneten Meldezeitraums eingezahlt oder dem Konto gutgeschrieben wurden, sowie
   - b) Gesamtbruttoerlöse aus der Veräusserung oder dem Rückkauf von Finanzvermögen, die während des Kalenderjahrs oder eines anderen geeigneten Meldezeitraums auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden und für die das meldende Finanzinstitut als Verwahrstelle, Makler, Bevollmächtigter oder anderweitig als Vertreter für den Kontoinhaber tätig war;
-- 6. bei Einlagenkonten der Gesamtbruttobetrag der Zinsen, die während des Kalenderjahrs oder eines anderen geeigneten Meldezeitraums auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden; und
-- 7. bei allen anderen Konten, die nicht unter Unterabschnitt A Nummer 5 oder 6 fallen, der Gesamtbruttobetrag, der in Bezug auf das Konto während des Kalenderjahrs oder eines anderen geeigneten Meldezeitraums an den Kontoinhaber gezahlt oder ihm gutgeschrieben wurde und für den das meldende Finanzinstitut Schuldner ist, einschliesslich der Gesamthöhe aller Einlösungsbeträge, die während des Kalenderjahrs oder eines anderen geeigneten Meldezeitraums an den Kontoinhaber geleistet wurden.
+- 6. bei Einlagenkonten der Gesamtbruttobetrag der Zinsen, die während des Kalenderjahrs oder eines anderen geeigneten Meldezeitraums auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden;
+- 6<sup>bis</sup>. bei Eigenkapitalbeteiligungen an einem Investmentunternehmen, das ein Rechtsgebilde ist, die Rolle(n), aufgrund derer die meldepflichtige Person Inhaberin der Eigenkapitalbeteiligung ist; und
+- 7. bei allen anderen Konten, die nicht unter Nummer 5 oder 6 aufgeführt sind, der Gesamtbruttobetrag, der in Bezug auf das Konto während des Kalenderjahrs oder eines anderen geeigneten Meldezeitraums an den Kontoinhaber gezahlt oder ihm gutgeschrieben wurde und für den das meldende Finanzinstitut Schuldner ist, einschliesslich der Gesamthöhe aller Einlösungsbeträge, die während des Kalenderjahrs oder eines anderen geeigneten Meldezeitraums an den Kontoinhaber geleistet wurden.
 
 B. In den gemeldeten Informationen muss die Währung genannt werden, auf die die Beträge lauten.
 
-C. Ungeachtet des Unterabschnitts A Nummer 1 müssen Steueridentifikationsnummer(n) und Geburtsdatum in Bezug auf meldepflichtige Konten, die bestehende Konten sind, nicht gemeldet werden, wenn diese Steueridentifikationsnummer(n) beziehungsweise dieses Geburtsdatum nicht in den Unterlagen des meldenden Finanzinstituts enthalten ist und nicht nach innerstaatlichem Recht von diesem meldenden Finanzinstitut zu erfassen sind. Ein meldendes Finanzinstitut ist jedoch verpflichtet, angemessene Anstrengungen zu unternehmen, um bei bestehenden Konten die Steueridentifikationsnummer(n) und das Geburtsdatum bis zum Ende des zweiten Kalenderjahrs, das dem Jahr folgt, in dem bestehende Konten als meldepflichtige Konten identifiziert wurden, zu beschaffen.
+C. Ungeachtet des Unterabschnitts A Nummer 1 müssen Steueridentifikationsnummer(n) und Geburtsdatum in Bezug auf meldepflichtige Konten, die bestehende Konten sind, nicht gemeldet werden, wenn diese Steueridentifikationsnummer(n) beziehungsweise dieses Geburtsdatum nicht in den Unterlagen des meldenden Finanzinstituts enthalten ist und nicht nach innerstaatlichem Recht von diesem meldenden Finanzinstitut zu erfassen sind. Ein meldendes Finanzinstitut ist jedoch verpflichtet, angemessene Anstrengungen zu unternehmen, um bei bestehenden Konten die Steueridentifikationsnummern und das Geburtsdatum bis zum Ende des zweiten Kalenderjahrs nach dem [xx.xx.xxxx] und immer dann, wenn es nach den innerstaatlichen Vorschriften zur Bekämpfung der Geldwäscherei verpflichtet ist, die Informationen zu dem bestehenden Konto zu aktualisieren, zu beschaffen.
 
-D. Ungeachtet des Unterabschnitts A Nummer 1 ist die Steueridentifikationsnummer nicht zu melden, wenn (i) vom betreffenden meldenden Staat keine Steueridentifikationsnummer ausgegeben wird oder (ii) das innerstaatliche Recht des betreffenden meldenden Staates nicht zur Erfassung der durch den meldenden Staat ausgegebenen Steueridentifikationsnummer verpflichtet.
+D. Ungeachtet des Unterabschnitts A Nummer 1 ist die Steueridentifikationsnummer nicht zu melden, wenn (i) vom betreffenden meldepflichtigen Staat keine Steueridentifikationsnummer ausgegeben wird oder (ii) das innerstaatliche Recht des betreffenden meldepflichtigen Staates nicht zur Erfassung der durch den meldepflichtigen Staat ausgegebenen Steueridentifikationsnummer verpflichtet.
 
 E. Ungeachtet des Unterabschnitts A Nummer 1 ist der Geburtsort nicht zu melden, es sei denn, das meldende Finanzinstitut hat ihn nach innerstaatlichem Recht zu beschaffen und zu melden und er ist in den elektronisch durchsuchbaren Daten des meldenden Finanzinstituts verfügbar.
+
+F. Ungeachtet des Unterabschnitts A sind die Informationen, die in Bezug auf [xxxx] zu melden sind, die in diesem Absatz beschriebenen Informationen, mit Ausnahme der in Unterabschnitt A Nummer 5 Buchstabe b beschriebenen Bruttoerträge.
+
+G. Ungeachtet des Unterabschnitts A Nummer 5 Buchstabe b und sofern sich das meldende Finanzinstitut für eine eindeutig identifizierte Gruppe von Konten nicht anderweitig entscheidet, sind die Bruttoerlöse aus der Veräusserung oder dem Rückkauf von Finanzvermögen nicht zu melden, soweit diese Bruttoerlöse vom meldenden Finanzinstitut nach dem Melderahmen für Kryptowerte gemeldet werden.
 
 ## Abschnitt II: Allgemeine Sorgfaltspflichten
 
@@ -273,7 +280,7 @@ D. Überprüfungsverfahren für die Identifizierung meldepflichtiger Konten von 
   - b) Weisen die Informationen darauf hin, dass der Kontoinhaber in einem meldepflichtigen Staat ansässig ist, so muss das meldende Finanzinstitut das Konto als meldepflichtiges Konto betrachten, es sei denn, das meldende Finanzinstitut beschafft vom Kontoinhaber eine Selbstauskunft oder stellt anhand von in seinem Besitz befindlichen oder öffentlich verfügbaren Informationen in vertretbarer Weise fest, dass es sich bei dem Kontoinhaber nicht um eine meldepflichtige Person handelt.
 - 2. Feststellung, ob der Rechtsträger ein passiver NFE mit einer oder mehreren beherrschenden Personen ist, bei denen es sich um meldepflichtige Personen handelt. Bei einem Kontoinhaber eines bestehenden Kontos eines Rechtsträgers (einschliesslich eines Rechtsträgers, der eine meldepflichtige Person ist), muss das meldende Finanzinstitut feststellen, ob der Kontoinhaber ein passiver NFE mit einer oder mehreren beherrschenden Personen ist, bei denen es sich um meldepflichtige Personen handelt. Handelt es sich bei einer beherrschenden Person eines passiven NFE um eine meldepflichtige Person, so ist das Konto als meldepflichtiges Konto zu betrachten. Bei diesen Feststellungen muss das meldende Finanzinstitut die unter Unterabschnitt D Nummer 2 Buchstaben a–c aufgeführten Leitlinien in der jeweils geeignetsten Reihenfolge befolgen.
   - a) Feststellung, ob der Kontoinhaber ein passiver NFE ist. Zur Feststellung, ob der Kontoinhaber ein passiver NFE ist, muss das meldende Finanzinstitut eine Selbstauskunft des Kontoinhabers zum Nachweis seines Status beschaffen, es sei denn, das meldende Finanzinstitut kann anhand von in seinem Besitz befindlichen oder öffentlich verfügbaren Informationen in vertretbarer Weise feststellen, dass der Kontoinhaber ein aktiver NFE ist oder ein anderes Finanzinstitut als ein unter Abschnitt VIII Unterabschnitt A Nummer 6 Buchstabe b beschriebenes Investmentunternehmen, bei dem es sich nicht um ein Finanzinstitut eines teilnehmenden Staates handelt.
-  - b) Feststellung der beherrschenden Personen eines Kontoinhabers. Zur Feststellung der beherrschenden Personen eines Kontoinhabers kann sich ein meldendes Finanzinstitut auf die aufgrund von Verfahren zur Bekämpfung der Geldwäsche (AML/KYC) erhobenen und verwahrten Informationen verlassen.
+  - b) Feststellung der beherrschenden Personen eines Kontoinhabers. Zur Feststellung der beherrschenden Personen eines Kontoinhabers kann sich ein meldendes Finanzinstitut auf die aufgrund von Verfahren zur Bekämpfung der Geldwäscherei erhobenen und verwahrten Informationen verlassen.
   - c)
     Feststellung, ob eine beherrschende Person eines passiven NFE eine meldepflichtige Person ist. Zur Feststellung, ob eine beherrschende Person eines passiven NFE eine meldepflichtige Person ist, kann sich ein meldendes Finanzinstitut auf Folgendes verlassen:
     - i. bei einem bestehenden Konto eines Rechtsträgers, dessen Inhaber ein oder mehrere NFEs sind und dessen Gesamtkontosaldo oder –wert 1 000 000 US-Dollar nicht übersteigt, auf die aufgrund von Verfahren zur Bekämpfung der Geldwäsche (AML/KYC) erfassten und verwahrten Informationen; oder
@@ -296,14 +303,16 @@ A. Überprüfungsverfahren für die Identifizierung meldepflichtiger Konten von 
   - b) Enthält die Selbstauskunft Hinweise darauf, dass der Kontoinhaber in einem meldepflichtigen Staat ansässig ist, so muss das meldende Finanzinstitut das Konto als meldepflichtiges Konto betrachten, es sei denn, das meldende Finanzinstitut stellt anhand der in seinem Besitz befindlichen oder öffentlich verfügbaren Informationen in vertretbarer Weise fest, dass es sich bei dem Kontoinhaber nicht um eine meldepflichtige Person in Bezug auf diesen meldepflichtigen Staat handelt.
 - 2. Feststellung, ob der Rechtsträger ein passiver NFE mit einer oder mehreren beherrschenden Personen ist, bei denen es sich um meldepflichtige Personen handelt. Bei einem Kontoinhaber eines Neukontos eines Rechtsträgers (einschliesslich eines Rechtsträgers, der eine meldepflichtige Person ist), muss das meldende Finanzinstitut feststellen, ob der Kontoinhaber ein passiver NFE mit einer oder mehreren beherrschenden Personen ist, bei denen es sich um meldepflichtige Personen handelt. Handelt es sich bei einer beherrschenden Person eines passiven NFE um eine meldepflichtige Person, so ist das Konto als meldepflichtiges Konto zu betrachten. Bei diesen Feststellungen muss das meldende Finanzinstitut die unter Unterabschnitt A Nummer 2 Buchstaben a–c aufgeführten Leitlinien in der jeweils geeignetsten Reihenfolge befolgen.
   - a) Feststellung, ob der Kontoinhaber ein passiver NFE ist. Zur Feststellung, ob der Kontoinhaber ein passiver NFE ist, muss sich das meldende Finanzinstitut auf eine Selbstauskunft des Kontoinhabers zum Nachweis seines Status verlassen, es sei denn, das meldende Finanzinstitut kann anhand von in seinem Besitz befindlichen oder öffentlich verfügbaren Informationen in vertretbarer Weise feststellen, dass der Kontoinhaber ein aktiver NFE ist oder ein anderes Finanzinstitut als ein unter Abschnitt VIII Unterabschnitt A Nummer 6 Buchstabe b beschriebenes Investmentunternehmen, bei dem es sich nicht um ein Finanzinstitut eines teilnehmenden Staates handelt.
-  - b) Feststellung der beherrschenden Personen eines Kontoinhabers. Zur Feststellung der beherrschenden Personen eines Kontoinhabers kann sich ein meldendes Finanzinstitut auf die aufgrund von Verfahren zur Bekämpfung der Geldwäsche (AML/KYC) erhobenen und verwahrten Informationen verlassen.
+  - b) Feststellung der beherrschenden Personen eines Kontoinhabers. Zur Feststellung der beherrschenden Personen eines Kontoinhabers kann sich ein meldendes Finanzinstitut auf die aufgrund von Verfahren zur Bekämpfung der Geldwäscherei erhobenen und verwahrten Informationen verlassen, sofern diese Verfahren mit den FATF‑Empfehlungen von 2012 vereinbar sind. Ist das meldende Finanzinstitut nicht gesetzlich verpflichtet, Verfahren zur Bekämpfung der Geldwäscherei anzuwenden, die mit den FATF‑Empfehlungen von 2012 vereinbar sind, so muss es im Wesentlichen ähnliche Verfahren zur Feststellung der beherrschenden Personen anwenden.
   - c) Feststellung, ob eine beherrschende Person eines passiven NFE eine meldepflichtige Person ist. Zur Feststellung, ob eine beherrschende Person eines passiven NFE eine meldepflichtige Person ist, kann sich ein meldendes Finanzinstitut auf eine Selbstauskunft des Kontoinhabers oder dieser beherrschenden Person verlassen.
 
 ## Abschnitt VII: Besondere Sorgfaltsvorschriften
 
 Bei der Durchführung der vorstehenden Verfahren zur Erfüllung der Sorgfaltspflichten gelten die folgenden zusätzlichen Vorschriften:
 
-A. Verlass auf Selbstauskünfte und Belege. Ein meldendes Finanzinstitut darf sich nicht auf eine Selbstauskunft oder auf Belege verlassen, wenn ihm bekannt ist oder bekannt sein müsste, dass die Selbstauskunft oder die Belege nicht zutreffend oder unglaubwürdig sind.
+A. Verlass auf Selbstauskünfte und Belege. Ein meldendes Finanzinstitut darf sich nicht auf eine Selbstauskunft oder auf Belege verlassen, wenn ihm bekannt ist oder bekannt sein müsste, dass die Selbstauskunft oder die Belege unkorrekt oder unglaubwürdig sind.
+
+A<sup>bis</sup>. Vorübergehendes Fehlen einer Selbstauskunft. Wenn es einem meldenden Finanzinstitut aufgrund ausserordentlicher Umstände nicht möglich ist, eine Selbstauskunft für ein Neukonto innerhalb der Frist zu beschaffen, die für die Erfüllung der Melde- und Sorgfaltspflichten in Bezug auf den Meldezeitraum gilt, in dem das Konto eröffnet wurde, muss das meldende Finanzinstitut die Verfahren zur Erfüllung der Sorgfaltspflichten für bestehende Konten anwenden, bis die Selbstauskunft vorliegt und validiert wurde.
 
 B. Alternative Verfahren für Finanzkonten begünstigter natürlicher Personen eines rückkaufsfähigen Versicherungsvertrags oder Rentenversicherungsvertrags. Ein meldendes Finanzinstitut kann davon ausgehen, dass eine begünstigte natürliche Person (mit Ausnahme des Eigentümers) eines rückkaufsfähigen Versicherungsvertrags oder eines Rentenversicherungsvertrags, die eine Todesfallleistung erhält, keine meldepflichtige Person ist und dieses Finanzkonto als ein nicht meldepflichtiges Konto betrachten, es sei denn, dem meldenden Finanzinstitut ist bekannt oder müsste bekannt sein, dass der Begünstigte eine meldepflichtige Person ist. Einem meldenden Finanzinstitut müsste bekannt sein, dass ein Begünstigter eines rückkaufsfähigen Versicherungsvertrags oder eines Rentenversicherungsvertrags eine meldepflichtige Person ist, wenn die vom meldenden Finanzinstitut erhobenen und dem Begünstigten zugeordneten Informationen Indizien im Sinne des Abschnitts III Unterabschnitt B enthalten. Ist einem meldenden Finanzinstitut tatsächlich bekannt oder müsste ihm bekannt sein, dass der Begünstigte eine meldepflichtige Person ist, so muss das meldende Finanzinstitut die Verfahren in Abschnitt III Unterabschnitt B einhalten.
 
@@ -324,26 +333,47 @@ A. Meldendes Finanzinstitut
 - 2. Der Ausdruck «Finanzinstitut eines teilnehmenden Staates»bedeutet (i) ein in einem teilnehmenden Staat ansässiges Finanzinstitut, jedoch nicht Zweigniederlassungen dieses Finanzinstituts, die sich ausserhalb dieses teilnehmenden Staates befinden, oder (ii) eine Zweigniederlassung eines nicht in einem teilnehmenden Staat ansässigen Finanzinstituts, wenn diese sich in diesem teilnehmenden Staat befindet.
 - 3. Der Ausdruck «Finanzinstitut»bedeutet ein Verwahrinstitut, ein Einlageninstitut, ein Investmentunternehmen oder eine spezifizierte Versicherungsgesellschaft.
 - 4. Der Ausdruck «Verwahrinstitut» bedeutet einen Rechtsträger, dessen Geschäftstätigkeit im Wesentlichen darin besteht, für fremde Rechnung Finanzvermögen zu verwahren. Die Geschäftstätigkeit eines Rechtsträgers besteht im Wesentlichen darin, für fremde Rechnung Finanzvermögen zu verwahren, wenn die dem Verwahren von Finanzvermögen und damit zusammenhängenden Finanzdienstleistungen zuzurechnenden Bruttoeinkünfte des Rechtsträgers mindestens 20 Prozent der Bruttoeinkünfte des Rechtsträgers entsprechen, und zwar entweder (i) während des dreijährigen Zeitraums, der am 31. Dezember (oder dem letzten Tag eines nicht einem Kalenderjahr entsprechenden Abrechnungszeitraums) vor dem Bestimmungsjahr endet, oder (ii) während des Zeitraums des Bestehens des Rechtsträgers, je nachdem, welcher Zeitraum kürzer ist.
-- 5. Der Ausdruck «Einlageninstitut» bedeutet einen Rechtsträger, der im Rahmen gewöhnlicher Bankgeschäfte oder einer ähnlichen Geschäftstätigkeit Einlagen entgegennimmt.
+- 5.
+  Der Ausdruck «Einlageninstitut» bedeutet einen Rechtsträger:
+  - a) der im Rahmen gewöhnlicher Bankgeschäfte oder einer ähnlichen Geschäftstätigkeit Einlagen entgegennimmt; oder
+  - b) zugunsten von Kunden spezifizierte E-Geld-Produkte oder digitale Zentralbankwährungen hält.
 - 6.
   Der Ausdruck «Investmentunternehmen» bedeutet einen Rechtsträger:
   - a)
     der gewerblich vorwiegend eine oder mehrere der folgenden Tätigkeiten für einen Kunden ausübt:
-    - i. Handel mit Geldmarktinstrumenten (zum Beispiel Schecks, Wechsel, Einlagenzertifikate, Derivate), Devisen, Wechselkurs-, Zins- und Indexinstrumenten, übertragbaren Wertpapieren oder Warentermingeschäfte,
+    - i. Handel mit Geldmarktinstrumenten (z. B. Schecks, Wechsel, Einlagenzertifikate, Derivate), Devisen, Wechselkurs-, Zins- und Indexinstrumenten, übertragbaren Wertpapieren oder Warentermingeschäften,
     - ii. individuelle und kollektive Vermögensverwaltung, oder
-    - iii. sonstige Arten der Anlage oder Verwaltung von Finanzvermögen oder Kapital im Auftrag Dritter;
-  - [tab] oder
-  - b) dessen Bruttoeinkünfte vorwiegend der Anlage oder Wiederanlage von Finanzvermögen oder dem Handel damit zuzurechnen sind, wenn der Rechtsträger von einem anderen Rechtsträger verwaltet wird, bei dem es sich um ein Einlageninstitut, ein Verwahrinstitut, eine spezifizierte Versicherungsgesellschaft oder ein unter Unterabschnitt A Nummer 6 Buchstabe a beschriebenes Investmentunternehmen handelt.
-- Ein Rechtsträger übt gewerblich vorwiegend eine oder mehrere der unter Unterabschnitt A Nummer 6 Buchstabe a beschriebenen Tätigkeiten aus beziehungsweise die Bruttoeinkünfte eines Rechtsträgers sind vorwiegend der Anlage oder Wiederanlage von Finanzvermögen oder dem Handel damit im Sinne des Buchstaben b zuzurechnen, wenn die den entsprechenden Tätigkeiten zuzurechnenden Bruttoeinkünfte des Rechtsträgers mindestens 50 Prozent der Bruttoeinkünfte des Rechtsträgers entsprechen, und zwar entweder (i) während des dreijährigen Zeitraums, der am 31. Dezember des Jahres vor dem Bestimmungsjahr endet, oder (ii) während des Zeitraums des Bestehens des Rechtsträgers, je nachdem, welcher Zeitraum kürzer ist. Der Ausdruck «Investmentunternehmen» umfasst nicht einen Rechtsträger, bei dem es sich aufgrund der Erfüllung der Kriterien in Unterabschnitt D Nummer 9 Buchstaben d–g um einen aktiven NFE handelt.
-- Dieser Unterabschnitt ist auf eine Weise auszulegen, die mit dem Wortlaut der Definition von «Finanzinstitut» in den Empfehlungen der Arbeitsgruppe Finanzielle Massnahmen gegen Geldwäsche («Financial Action Task Force on Money Laundering» – FATF) vereinbar ist.
-- 7. Der Ausdruck «Finanzvermögen» umfasst Wertpapiere (zum Beispiel Anteile am Aktienkapital einer Kapitalgesellschaft, Beteiligungen oder wirtschaftliches Eigentum an den Beteiligungen an einer in Streubesitz befindlichen oder börsennotierten Personengesellschaft oder einem Trust sowie Obligationen, Anleihen, Schuldverschreibungen oder sonstige Schuldurkunden), Beteiligungen an Personengesellschaften, Warengeschäften, Swaps (zum Beispiel Zinsswaps, Währungsswaps, Basisswaps, Zinscaps, Zinsfloors, Warenswaps, Aktienswaps, Aktienindexswaps und ähnliche Vereinbarungen), Versicherungs- oder Rentenversicherungsverträge oder Beteiligungen (darunter börsengehandelte und nicht börsengehandelte Termingeschäfte und Optionen) an Wertpapieren, Beteiligungen an Personengesellschaften, Warengeschäften, Swaps oder Versicherungs- oder Rentenverträgen. Der Ausdruck «Finanzvermögen» umfasst keine nicht fremdfinanzierten unmittelbaren Immobilienbeteiligungen.
+    - iii. sonstige Arten der Anlage oder Verwaltung von Finanzvermögen, Kapital oder relevanten Kryptowerten im Auftrag Dritter; oder
+  - b) dessen Bruttoeinkünfte vorwiegend der Anlage oder Wiederanlage von Finanzvermögen oder relevanten Kryptowerten oder dem Handel damit zuzurechnen sind, wenn der Rechtsträger von einem anderen Rechtsträger verwaltet wird, bei dem es sich um ein Einlageninstitut, ein Verwahrinstitut, eine spezifizierte Versicherungsgesellschaft oder ein unter Buchstabe a beschriebenes Investmentunternehmen handelt.
+- Ein Rechtsträger übt gewerblich vorwiegend eine oder mehrere der unter Buchstabe a beschriebenen Tätigkeiten aus beziehungsweise die Bruttoeinkünfte eines Rechtsträgers sind vorwiegend der Anlage oder Wiederanlage von Finanzvermögen oder relevanten Kryptowerten oder dem Handel damit im Sinne des Buchstaben b zuzurechnen, wenn die den entsprechenden Tätigkeiten zuzurechnenden Bruttoeinkünfte des Rechtsträgers mindestens 50 Prozent der Bruttoeinkünfte des Rechtsträgers entsprechen, und zwar entweder (i) während des dreijährigen Zeitraums, der am 31. Dezember des Jahres vor dem Bestimmungsjahr endet, oder (ii) während des Zeitraums des Bestehens des Rechtsträgers, je nachdem, welcher Zeitraum kürzer ist. Im Sinne des Buchstabens a Ziffer iii umfassen «sonstige Arten der Anlage oder Verwaltung von Finanzvermögen, Kapital oder relevanten Kryptowerten im Auftrag Dritter» nicht die Erbringung von Dienstleistungen zur Durchführung von Tauschgeschäften für oder im Auftrag von Kunden. Der Ausdruck «Investmentunternehmen» umfasst nicht einen Rechtsträger, bei dem es sich aufgrund der Erfüllung der Kriterien in Unterabschnitt D Nummer 9 Buchstaben d–g um einen aktiven NFE handelt.
+- Dieser Unterabschnitt ist auf eine Weise auszulegen, die mit dem Wortlaut der Definition von «Finanzinstitut» in den Empfehlungen der Arbeitsgruppe Finanzielle Massnahmen gegen Geldwäscherei («Financial Action Task Force on Money Laundering» – FATF) vereinbar ist.
+- 7. Der Ausdruck «Finanzvermögen» umfasst Wertpapiere (z. B. Anteile am Aktienkapital einer Kapitalgesellschaft, Beteiligungen oder wirtschaftliches Eigentum an den Beteiligungen an einer in Streubesitz befindlichen oder börsenkotierten Personengesellschaft oder einem Trust sowie Obligationen, Anleihen, Schuldverschreibungen oder sonstige Schuldurkunden), Beteiligungen an Personengesellschaften, Warengeschäften, Swaps (z. B. Zinsswaps, Währungsswaps, Basisswaps, Zinscaps, Zinsfloors, Warenswaps, Aktienswaps, Aktienindexswaps und ähnliche Vereinbarungen), Versicherungs- oder Rentenversicherungsverträge oder Beteiligungen (darunter börsengehandelte und nicht börsengehandelte Termingeschäfte und Optionen) an Wertpapieren, relevanten Kryptowerten, Beteiligungen an Personengesellschaften, Warengeschäften, Swaps oder Versicherungs- oder Rentenverträgen. Der Ausdruck «Finanzvermögen» umfasst keine nicht fremdfinanzierten unmittelbaren Immobilienbeteiligungen.
 - 8. Der Ausdruck «spezifizierte Versicherungsgesellschaft» bedeutet einen Rechtsträger, bei dem es sich um eine Versicherungsgesellschaft (oder die Holdinggesellschaft einer Versicherungsgesellschaft) handelt, die einen rückkaufsfähigen Versicherungsvertrag oder einen Rentenversicherungsvertrag abschliesst oder zur Leistung von Zahlungen in Bezug auf einen solchen Vertrag verpflichtet ist.
+- 9.
+  Der Ausdruck «spezifiziertes E-Geld-Produkt» bedeutet ein Produkt, das:
+  - a) eine digitale Darstellung einer einzigen Fiat-Währung ist;
+  - b) gegen Entgegennahme eines Geldbetrags für die Durchführung von Zahlungsvorgängen ausgegeben wird;
+  - c) eine auf dieselbe Nominalgeldwährung lautende Forderung gegenüber dem Emittenten darstellt;
+  - d) von einer anderen natürlichen oder juristischen Person als dem Emittenten bei einer Zahlung akzeptiert wird; und
+  - e) gemäss den Regulierungsvorschriften, denen der Emittent unterliegt, auf Anfrage des Inhabers des Produkts jederzeit zum Nennwert gegen dieselbe Fiat-Währung rücktauschbar ist.
+- Der Ausdruck «spezifiziertes E-Geld-Produkt» umfasst keine Produkte, die ausschliesslich für den Zweck geschaffen wurden, im Auftrag eines Kunden Geldüberweisungen von diesem an eine andere Person zu ermöglichen. Ein Produkt gilt nicht als ausschliesslich für den Zweck geschaffen, Geldüberweisungen zu ermöglichen, wenn im Rahmen der gewöhnlichen Geschäftstätigkeit des überweisenden Rechtsträgers die mit diesem Produkt verbundenen Geldbeträge entweder nach Erhalt des Überweisungsauftrags länger als 60 Tage gehalten werden oder, falls kein Auftrag erteilt wurde, nach ihrem Eingang länger als 60 Tage gehalten werden.
+- 10. Der Ausdruck «digitale Zentralbankwährung» bedeutet eine von einer Zentralbank ausgegebene digitale Fiat-Währung.
+- 11. Der Ausdruck «Fiat-Währung» bedeutet die offizielle Währung eines Staates, die von einem Staat oder der Zentralbank oder Währungsbehörde eines Staates in Form von Banknoten oder Münzen oder in verschiedenen digitalen Formen, einschliesslich Bankreserven, Geschäftsbankgeld, E‑Geld-Produkten und digitaler Zentralbankwährungen, ausgegeben wird.
+- 12. Der Ausdruck «Kryptowert» bedeutet eine digitale Darstellung eines Wertes, die auf einer kryptografisch gesicherten Distributed-Ledger-Technologie oder einer ähnlichen Technologie beruht, um Transaktionen zu validieren und zu sichern.
+- 13. Der Ausdruck «relevanter Kryptowert» bedeutet jede Art von Kryptowert, der keine digitale Zentralbankwährung, kein spezifiziertes E‑Geld-Produkt und kein Kryptowert, für den der meldende Kryptowertedienstleister hinreichend festgestellt hat, dass er nicht für Zahlungs- oder Anlagezwecke verwendet werden kann, ist.
+- 14.
+  Der Ausdruck «Tauschgeschäft» bedeutet:
+  - a) einen Tausch zwischen relevanten Kryptowerten und Fiat-Währungen; und
+  - b) einen Tausch zwischen einer oder mehreren Arten relevanter Kryptowerte.
 
 B. Nicht meldendes Finanzinstitut
 
 - 1.
   Der Ausdruck «nicht meldendes Finanzinstitut» bedeutet ein Finanzinstitut, bei dem es sich um Folgendes handelt:
-  - a) einen staatlichen Rechtsträger, eine internationale Organisation oder eine Zentralbank, ausser bei Zahlungen, die aus einer Verpflichtung im Zusammenhang mit gewerblichen Finanzaktivitäten stammen, die denen einer spezifizierten Versicherungsgesellschaft, eines Verwahr- oder eines Einlageninstituts entsprechen;
+  - a)
+    einen staatlichen Rechtsträger, eine internationale Organisation oder eine Zentralbank, ausser:
+    - i. bei Zahlungen, die aus einer Verpflichtung in Zusammenhang mit gewerblichen Finanzaktivitäten stammen, die denen einer spezifizierten Versicherungsgesellschaft, eines Verwahr- oder eines Einlageninstituts entsprechen, oder
+    - ii. bei der Tätigkeit des Haltens von digitalen Zentralbankwährungen für Kontoinhaber, die keine Finanzinstitute, staatlichen Rechtsträger, internationalen Organisationen oder Zentralbanken sind;
   - b) einen Altersvorsorgefonds mit breiter Beteiligung, einen Altersvorsorgefonds mit geringer Beteiligung, einen Pensionsfonds eines staatlichen Rechtsträgers, einer internationalen Organisation oder einer Zentralbank oder einen qualifizierten Kreditkartenanbieter;
   - c) einen sonstigen Rechtsträger, bei dem ein geringes Risiko besteht, dass er zur Steuerhinterziehung missbraucht wird, der im Wesentlichen ähnliche Eigenschaften wie die in Unterabschnitt B Nummer 1 Buchstaben a und b genannten Rechtsträger aufweist und der nach innerstaatlichem Recht als nicht meldendes Finanzinstitut gilt, sofern sein Status als nicht meldendes Finanzinstitut dem Zweck des gemeinsamen Meldestandards nicht entgegensteht;
   - d) einen ausgenommenen Organismus für gemeinsame Anlagen; oder
@@ -396,7 +426,11 @@ C. Finanzkonto
   - b) im Fall eines nicht unter Unterabschnitt C Nummer 1 Buchstabe a beschriebenen Finanzinstituts Eigen- und Fremdkapitalbeteiligungen an dem Finanzinstitut, sofern die Beteiligungskategorie zur Vermeidung der Meldepflicht nach Abschnitt I eingeführt wurde; sowie
   - c) von einem Finanzinstitut ausgestellte oder verwaltete rückkaufsfähige Versicherungsverträge und Rentenversicherungsverträge, mit Ausnahme von nicht mit einer Kapitalanlage verbundenen und nicht übertragbaren sofortigen Leibrenten, die auf natürliche Personen lauten und eine Altersvorsorge- oder Invaliditätsleistung monetisieren, die aufgrund eines Kontos erbracht wird, bei dem es sich um ein ausgenommenes Konto handelt.
 - Der Ausdruck «Finanzkonto» umfasst keine Konten, bei denen es sich um ausgenommene Konten handelt.
-- 2. Der Ausdruck «Einlagenkonto» umfasst Geschäfts-, Giro-, Spar- und Terminkonten sowie Konten, die durch Einlagenzertifikate, Sparbriefe, Investmentzertifikate, Schuldtitel oder vergleichbare Instrumente verbrieft sind, die von einem Finanzinstitut im Rahmen gewöhnlicher Bankgeschäfte oder einer ähnlichen Geschäftstätigkeit geführt werden. Ein Einlagenkonto umfasst auch Beträge, die von einer Versicherungsgesellschaft aufgrund eines garantierten Kapitalanlagevertrags oder einer ähnlichen Vereinbarung zur Zahlung oder Gutschrift von Zinsen auf diese Beträge gehalten werden.
+- 2.
+  Der Ausdruck «Einlagenkonto» umfasst Geschäfts-, Giro-, Spar- und Terminkonten sowie Konten, die durch Einlagenzertifikate, Sparbriefe, Investmentzertifikate, Schuldtitel oder vergleichbare Instrumente verbrieft sind, die von einem Einlageninstitut geführt werden. Ein Einlagenkonto umfasst auch:
+  - a) Beträge, die von einer Versicherungsgesellschaft aufgrund eines garantierten Kapitalanlagevertrags oder einer ähnlichen Vereinbarung zur Zahlung oder Gutschrift von Zinsen auf diese Beträge gehalten werden;
+  - b) Konten oder fiktive Konten, die alle spezifizierten E-Geld-Produkte darstellen, die für einen Kunden gehalten werden; und
+  - c) Konten, auf denen eine oder mehrere digitale Zentralbankwährungen für einen Kunden gehalten werden.
 - 3. Der Ausdruck «Verwahrkonto» bedeutet ein Konto (nicht jedoch einen Versicherungs- oder Rentenversicherungsvertrag), in dem Finanzvermögen zugunsten eines Dritten verwahrt wird.
 - 4. Der Ausdruck «Eigenkapitalbeteiligung» bedeutet im Fall einer Personengesellschaft, die ein Finanzinstitut ist, entweder eine Kapital- oder eine Gewinnbeteiligung an der Personengesellschaft. Im Fall eines Trusts, der ein Finanzinstitut ist, gilt eine Eigenkapitalbeteiligung als von einer Person gehalten, die als Treugeber oder Begünstigter des gesamten oder eines Teils des Trusts betrachtet wird, oder von einer sonstigen natürlichen Person, die den Trust tatsächlich beherrscht. Eine meldepflichtige Person gilt als Begünstigter eines Trusts, wenn sie berechtigt ist, unmittelbar oder mittelbar (zum Beispiel durch einen Bevollmächtigten) eine Pflichtausschüttung aus dem Trust zu erhalten, oder unmittelbar oder mittelbar eine freiwillige Ausschüttung aus dem Trust erhalten kann.
 - 5. Der Ausdruck «Versicherungsvertrag» bedeutet einen Vertrag (nicht jedoch einen Rentenversicherungsvertrag), bei dem sich der Versicherungsgeber bereit erklärt, bei Eintritt eines konkreten Ereignisses im Zusammenhang mit einem Todesfall-, Krankheits-, Unfall-, Haftungs- oder Sachschadenrisiko einen Betrag zu zahlen.
@@ -409,8 +443,8 @@ C. Finanzkonto
   - c) in Form einer Rückerstattung einer aufgrund eines Versicherungsvertrags (nicht jedoch eines an Kapitalanlagen gebundenen Lebens- oder Rentenversicherungsvertrags) bereits gezahlten Prämie (abzüglich Versicherungsgebühren unabhängig von deren tatsächlicher Erhebung) bei Vertragsaufhebung oder -kündigung, Verringerung des Risikopotenzials während der Vertragslaufzeit oder Berichtigung einer Fehlbuchung oder eines vergleichbaren Fehlers in Bezug auf die Vertragsprämie;
   - d) in Form einer an den Versicherungsnehmer zahlbaren Dividende (nicht jedoch eines Schlussüberschussanteils), sofern die Dividende aus einem Versicherungsvertrag stammt, bei dem nur Leistungen nach Unterabschnitt C Nummer 8 Buchstabe b zu zahlen sind; oder
   - e) in Form einer Rückerstattung einer Prämienvorauszahlung oder eines Prämiendepots für einen Versicherungsvertrag mit mindestens jährlich fälliger Prämienzahlung, sofern die Höhe der Prämienvorauszahlung oder des Prämiendepots die nächste vertragsgemäss fällige Jahresprämie nicht übersteigt.
-- 9. Der Ausdruck «bestehendes Konto» bedeutet ein Finanzkonto, das zum […] von einem meldenden Finanzinstitut geführt wird.
-- 10. Der Ausdruck «Neukonto» bedeutet ein von einem meldenden Finanzinstitut geführtes Finanzkonto, das am oder nach dem […] eröffnet wird.
+- 9. Der Ausdruck «bestehendes Konto» bedeutet ein Finanzkonto, das zum [xx.xx.xxxx] oder, wenn das Konto nur aufgrund der Änderungen am gemeinsamen Meldestandard als Finanzkonto gilt, zum [Datum des Wirksamwerdens des überarbeiteten gemeinsamen Meldestandards – 1 Tag] von einem meldenden Finanzinstitut geführt wurde.
+- 10. Der Ausdruck «Neukonto» bedeutet ein von einem meldenden Finanzinstitut geführtes Finanzkonto, das am oder nach dem [xx.xx.xxxx] oder, wenn das Konto nur aufgrund der Änderungen am gemeinsamen Meldestandard als Finanzkonto gilt, am oder nach dem [Datum des Wirksamwerdens des geänderten gemeinsamen Meldestandards] eröffnet wurde.
 - 11. Der Ausdruck «bestehendes» Konto natürlicher Personen» bedeutet ein bestehendes Konto, dessen Inhaber eine oder mehrere natürliche Personen sind.
 - 12. Der Ausdruck «Neukonto natürlicher Personen» bedeutet ein Neukonto, dessen Inhaber eine oder mehrere natürliche Personen sind.
 - 13. Der Ausdruck «bestehendes Konto von Rechtsträgern» bedeutet ein bestehendes Konto, dessen Inhaber ein oder mehrere Rechtsträger sind.
@@ -451,8 +485,16 @@ C. Finanzkonto
       - – Die Vermögenswerte des Kontos, einschliesslich der daraus erzielten Einkünfte, werden bei Verkauf, Tausch oder Übertragung des Vermögensgegenstands beziehungsweise Ende des Mietvertrags zugunsten des Käufers, Verkäufers, Vermieters oder Mieters ausgezahlt oder auf andere Weise verteilt (auch zur Erfüllung einer Verpflichtung einer dieser Personen).
       - – Das Konto ist nicht ein im Zusammenhang mit einem Verkauf oder Tausch von Finanzvermögen eingerichtetes Margin-Konto oder ähnliches Konto.
       - – Das Konto steht nicht in Verbindung mit einem Konto nach Unterabschnitt C Nummer 17 Buchstabe f;
-    - iii. einer Verpflichtung eines Finanzinstituts, das ein durch Immobilien besichertes Darlehen verwaltet, zur Zurücklegung eines Teils einer Zahlung ausschliesslich zur Ermöglichung der Entrichtung von Steuern oder Versicherungsbeiträgen im Zusammenhang mit den Immobilien zu einem späteren Zeitpunkt; oder
-    - iv. einer Verpflichtung eines Finanzinstituts ausschliesslich zur Ermöglichung der Entrichtung von Steuern zu einem späteren Zeitpunkt.
+    - iii. einer Verpflichtung eines Finanzinstituts, das ein durch Immobilien besichertes Darlehen verwaltet, zur Zurücklegung eines Teils einer Zahlung ausschliesslich zur Ermöglichung der Entrichtung von Steuern oder Versicherungsbeiträgen im Zusammenhang mit den Immobilien zu einem späteren Zeitpunkt;
+    - iv. einer Verpflichtung eines Finanzinstituts ausschliesslich zur Ermöglichung der Entrichtung von Steuern zu einem späteren Zeitpunkt; oder
+    - v.
+      der Gründung oder Kapitalerhöhung einer Gesellschaft, sofern das Konto folgende Voraussetzungen erfüllt:
+      - – Das Konto wird ausschliesslich für die Hinterlegung von Kapital für die Gründung oder Kapitalerhöhung einer Gesellschaft nach den gesetzlichen Vorschriften verwendet.
+      - – Sämtliche Beträge auf dem Konto sind gesperrt, bis das meldende Finanzinstitut eine Bestätigung einer unabhängigen Stelle über die Gründung oder Kapitalerhöhung erhält.
+      - – Das Konto wird nach der Gründung oder Kapitalerhöhung aufgelöst oder in ein Konto überführt, das auf die Gesellschaft lautet.
+      - – Eventuelle Rückzahlungen aufgrund nicht erfolgter Gründung oder Kapitalerhöhung, abzüglich der Gebühren für Dienstleister und ähnlicher Gebühren, gehen ausschliesslich an die Personen, die das Kapital eingezahlt haben.
+      - – Das Konto wurde in den letzten 12 Monaten eröffnet.
+  - e<sup>bis</sup>) Ein Einlagenkonto, das alle spezifizierten E-Geld-Produkte darstellt, die für einen Kunden gehalten werden, wenn der gleitende 90‑Tage-Durchschnitt des Gesamtkontosaldos oder -werts zum Tagesende während eines beliebigen Zeitraums von 90 aufeinanderfolgenden Tagen an keinem Tag während des Kalenderjahrs oder eines anderen geeigneten Meldezeitraums 10 000 US-Dollars übersteigt.
   - f)
     Ein Einlagenkonto, das folgende Voraussetzungen erfüllt:
     - i. Das Konto besteht ausschliesslich, weil ein Kunde eine Zahlung leistet, die einen in Bezug auf eine Kreditkarte oder eine sonstige revolvierende Kreditfazilität fälligen Saldo übersteigt, und die Überzahlung nicht unverzüglich an den Kunden zurücküberwiesen wird.
@@ -462,7 +504,7 @@ C. Finanzkonto
 D. Meldepflichtiges Konto
 
 - 1. Der Ausdruck «meldepflichtiges Konto» bedeutet ein Konto, dessen Inhaber eine oder mehrere meldepflichtige Personen sind oder ein passiver NFE, der von einer oder mehreren meldepflichtigen Personen beherrscht wird, sofern es nach den in den Abschnitten II–VII beschriebenen Verfahren zur Erfüllung der Sorgfaltspflichten als solches identifiziert wurde.
-- 2. Der Ausdruck «meldepflichtige Person» bedeutet eine Person eines meldepflichtigen Staates, jedoch nicht (i) eine Kapitalgesellschaft, deren Aktien regelmässig an einer oder mehreren anerkannten Wertpapierbörsen gehandelt werden, (ii) eine Kapitalgesellschaft, die ein verbundener Rechtsträger einer Kapitalgesellschaft nach Ziffer i ist, (iii) einen staatlichen Rechtsträger, (iv) eine internationale Organisation, (v) eine Zentralbank oder (vi) ein Finanzinstitut.
+- 2. Der Ausdruck «meldepflichtige Person» bedeutet eine Person eines meldepflichtigen Staates, jedoch nicht i) einen Rechtsträger, dessen Aktien regelmässig an einer oder mehreren anerkannten Wertpapierbörsen gehandelt werden, ii) einen Rechtsträger, der ein verbundener Rechtsträger eines Rechtsträgers nach Ziffer i ist, (iii) einen staatlichen Rechtsträger, (iv) eine internationale Organisation, (v) eine Zentralbank oder (vi) ein Finanzinstitut.
 - 3. Der Ausdruck «Person eines meldepflichtigen Staates» bedeutet eine natürliche Person oder einen Rechtsträger, die beziehungsweise der nach dem Steuerrecht eines meldepflichtigen Staates in diesem ansässig ist, oder einen Nachlass eines Erblassers, der in einem meldepflichtigen Staat ansässig war. In diesem Sinne gilt ein Rechtsträger, bei dem keine steuerliche Ansässigkeit vorliegt, beispielsweise eine Personengesellschaft, eine *Limited Liability Partnership*oder ein ähnliches Rechtsgebilde, als in dem Staat ansässig, in dem sich der Ort seiner tatsächlichen Geschäftsleitung befindet.
 - 4. Der Ausdruck «meldepflichtiger Staat» bedeutet einen Staat, (i) mit dem ein Abkommen besteht, das eine Pflicht zur Übermittlung der in Abschnitt I genannten Informationen vorsieht, und (ii) der in einer veröffentlichten Liste aufgeführt ist.
 - 5. Der Ausdruck «teilnehmender Staat» bedeutet einen Staat, (i) mit dem ein Abkommen besteht, nach dem dieser Staat die in Abschnitt I genannten Informationen übermitteln wird, und (ii) der in einer veröffentlichten Liste aufgeführt ist.
@@ -492,13 +534,14 @@ E. Sonstige Begriffsbestimmungen
 - 2. Der Ausdruck «Verfahren zur Bekämpfung der Geldwäsche (AML/KYC)» bedeutet die Verfahren eines meldenden Finanzinstituts zur Erfüllung der Sorgfaltspflichten gegenüber Kunden nach den Auflagen zur Geldwäschebekämpfung und ähnlichen Vorschriften, denen dieses meldende Finanzinstitut unterliegt.
 - 3. Der Ausdruck «Rechtsträger» bedeutet eine juristische Person oder ein Rechtsgebilde wie zum Beispiel eine Kapitalgesellschaft, eine Personengesellschaft, einen Trust oder eine Stiftung.
 - 4. Ein Rechtsträger ist ein «verbundener Rechtsträger» eines anderen Rechtsträgers, wenn einer der beiden Rechtsträger den anderen beherrscht oder die beiden Rechtsträger der gleichen Beherrschung unterliegen. Für diesen Zweck umfasst Beherrschung unmittelbares oder mittelbares Eigentum an mehr als 50 Prozent der Stimmrechte und des Wertes eines Rechtsträgers.
-- *5.* Der Ausdruck «Steueridentifikationsnummer» bedeutet die Identifikationsnummer eines Steuerpflichtigen (oder die funktionale Entsprechung, wenn keine Steueridentifikations-nummer vorhanden).
+- 5. Der Ausdruck «Steueridentifikationsnummer» bedeutet die Identifikationsnummer eines Steuerpflichtigen (oder die funktionale Entsprechung, wenn keine Steueridentifikations-nummer vorhanden).
 - 6.
   Der Ausdruck «Belege» umfasst folgende Dokumente:
   - a) eine Ansässigkeitsbescheinigung, ausgestellt von einer autorisierten staatlichen Stelle (beispielsweise einer Regierung oder einer ihrer Behörden oder einer Gemeinde) des Staates, in dem der Zahlungsempfänger ansässig zu sein behauptet;
   - b) bei einer natürlichen Person einen von einer autorisierten staatlichen Stelle (beispielsweise einer Regierung oder einer ihrer Behörden oder einer Gemeinde) ausgestellten gültigen Ausweis, der den Namen der natürlichen Person enthält und normalerweise zur Feststellung der Identität verwendet wird;
   - c) bei einem Rechtsträger ein von einer autorisierten staatlichen Stelle (beispielsweise einer Regierung oder einer ihrer Behörden oder einer Gemeinde) ausgestelltes amtliches Dokument, das den Namen des Rechtsträgers enthält sowie entweder die Anschrift seines Hauptsitzes in dem Staat, in dem er ansässig zu sein behauptet, oder den Staat, in dem der Rechtsträger eingetragen oder gegründet wurde;
   - d) einen geprüften Jahresabschluss, eine Kreditauskunft eines Dritten, einen Insolvenzantrag oder einen Bericht der Börsenaufsichtsbehörde.
+- 7. Der Ausdruck «staatlicher Überprüfungsdienst» steht für ein elektronisches Verfahren, das ein meldepflichtiger Staat einem meldenden Finanzinstitut zur Feststellung der Identität und steuerlichen Ansässigkeit eines Kontoinhabers oder einer beherrschenden Person bereitstellt.
 
 ## Abschnitt IX: Wirksame Umsetzung
 
@@ -509,6 +552,12 @@ A. Ein Staat muss über entsprechende Vorschriften und Verwaltungsverfahren verf
 - 3. Verwaltungsverfahren zur Überprüfung, ob die meldenden Finanzinstitute die Melde- und Sorgfaltspflichten einhalten; Verwaltungsverfahren zur Nachprüfung eines meldenden Finanzinstituts, wenn nicht dokumentierte Konten gemeldet werden;
 - 4. Verwaltungsverfahren zur Sicherstellung, dass bei den Rechtsträgern und Konten, die nach innerstaatlichem Recht als nicht meldende Finanzinstitute beziehungsweise ausgenommene Konten gelten, weiterhin ein geringes Risiko besteht, dass sie zur Steuerhinterziehung missbraucht werden; sowie
 - 5. wirksamen Durchsetzungsbestimmungen bei Nichteinhaltung der Vorschriften.
+
+# Abschnitt X: Übergangsmassnahmen
+
+A. Die Änderungen am gemeinsamen Meldestandard werden am [Datum des Wirksamwerdens des geänderten gemeinsamen Meldestandards] wirksam.
+
+B. Ungeachtet des Unterabschnitts A sind die nach Abschnitt I Unterabschnitt A Nummer 1 Buchstabe b und Nummer 6<sup>bis</sup> zu meldenden Informationen über die Rolle(n), aufgrund derer meldepflichtige Personen beherrschende Personen beziehungsweise Inhaber von Eigenkapitalbeteiligungen am Rechtsträger sind, für jedes meldepflichtige Konto, das zum [Datum des Wirksamwerdens des überarbeiteten gemeinsamen Meldestandards – 1 Tag] von einem meldenden Finanzinstitut geführt wurde, und für Meldezeiträume, die spätestens im zweiten Kalenderjahr nach diesem Tag enden, nur dann zu melden, wenn diese Informationen in den elektronisch durchsuchbaren Daten des meldenden Finanzinstituts verfügbar sind.
 
 # Notifikation der Schweiz vom 4. Mai 2017 nach Abschnitt 7 Absatz 1 Buchstabe d[^4]
 
@@ -554,7 +603,7 @@ Im Sinne dieser Erklärung:
 - www.edoeb.admin.ch/datenschutz/00626/00753/index.html
 - https://secure.edps.europa.eu/EDPSWEB/edps/site/mySite/lang/de/pid/71#adequacy_decision
 
-Geltungsbereich am 1. Januar 2025, Nachtrag
+Geltungsbereich am 1. Januar 2026
 
 Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung über den automatischen Informationsaustausch über Finanzkonten in Bezug auf die folgenden Staaten und Gebiete gebunden, gemäss Abschnitt 7 Absatz 2.1 dieser Vereinbarung:
 
@@ -639,13 +688,15 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung über den
 | Sint Maarten[^83] | 1. Januar 2023 |
 | Südafrika[^84] | 1. Januar 2018 |
 | Thailand[^85] | 1. Januar 2024 |
-| Türkei[^86] | 1. Januar 2021 |
-| Turks- und Caicos-Inseln[^87] | 1. Januar 2018* |
-| Ukraine[^88] | 1. Januar 2025 |
-| Uruguay[^89] | 1. Januar 2018 |
-| Vanuatu[^90] | 1. Januar 2020* |
-| Vereinigte Arabische Emirate[^91] | 1. Januar 2019* |
-| * Diese Staaten und Territorien wenden den automatischen Informationsaustausch gestützt auf eine Notifikation gemäss Abschnitt 7 (1)(b) der Multilateralen Vereinbarung ständig in nichtreziproker Weise an. Dies bedeutet, dass sie keine Daten über Finanzkonten von der Schweiz erhalten, der Schweiz aber solche Informationen übermitteln werden. |  |
+| Trinidad und Tobago[^86] | 1. Januar 2026* |
+| Türkei[^87] | 1. Januar 2021 |
+| Turks- und Caicos-Inseln[^88] | 1. Januar 2018* |
+| Uganda[^89] | 1. Januar 2026 |
+| Ukraine[^90] | 1. Januar 2025 |
+| Uruguay[^91] | 1. Januar 2018 |
+| Vanuatu[^92] | 1. Januar 2020* |
+| Vereinigte Arabische Emirate[^93] | 1. Januar 2019* |
+| * Diese Staaten und Territorien wenden den automatischen Informationsaustausch gestützt auf eine Notifikation gemäss Abschnitt 7 (1)(b) der Multilateralen Vereinbarung in nichtreziproker Weise an. Dies bedeutet, dass sie keine Daten über Finanzkonten von der Schweiz erhalten, der Schweiz aber solche Informationen übermitteln werden. |  |
 
 [^1]: AS 2016 4717
 [^2]: SR 0.652.1
@@ -732,9 +783,11 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung über den
 [^83]: BB vom 10. Dez. 2019 (AS 2023 106)
 [^84]: BB vom 5. Dez. 2017 (AS 2017 7749)
 [^85]: BB vom 8. Dez. 2022 (AS 2024 19)
-[^86]: BB vom 3. März 2020 (AS 2021 768)
-[^87]: BB vom 5. Dez. 2017 (AS 2017 7751)
-[^88]: BB vom 8. Dez. 2022 (AS 2025 79)
-[^89]: BB vom 5. Dez. 2017 (AS 2017 7753)
-[^90]: BB vom 10. Dez 2019 (AS 2020 245)
-[^91]: BB vom 5. Dez. 2017 (AS 2017 7755)
+[^86]: BB vom 10. Dez. 2019 (AS 2026 54)
+[^87]: BB vom 3. März 2020 (AS 2021 768)
+[^88]: BB vom 5. Dez. 2017 (AS 2017 7751)
+[^89]: BB vom 8. Dez. 2022 (AS 2026 55)
+[^90]: BB vom 8. Dez. 2022 (AS 2025 79)
+[^91]: BB vom 5. Dez. 2017 (AS 2017 7753)
+[^92]: BB vom 10. Dez 2019 (AS 2020 245)
+[^93]: BB vom 5. Dez. 2017 (AS 2017 7755)
