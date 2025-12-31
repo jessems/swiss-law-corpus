@@ -3,562 +3,337 @@ jurisdiction: "UR"
 number: "2.3231"
 title: "Verordnung über die Gebühren und Entschädigungen vor Gerichtsbehörden"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/256538/de"
+version: "2026-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.3231/versions/1128/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17653"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Uri
-
 2.3231
 
-Verordnung
-über die Gebühren und Entschädigungen vor
-Gerichtsbehörden
-(Gerichtsgebührenverordnung)
-Vom 16. Dezember 1987 (Stand 1. Januar 2020)
+Verordnung<br>über die Gebühren und Entschädigungen vor Gerichtsbehörden \*
+
+(Gerichtsgebührenverordnung, GGebV)
+
+Vom 16.12.1987 (Stand 01.01.2026)
+
 Der Landrat des Kantons Uri,
+
 gestützt auf Artikel 90 Absatz 2 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
 
-1 Geltungsbereich
-Artikel 1
-Diese Verordnung regelt die Kosten im Verfahren vor Gerichtsbehörden.
-Als Kosten gelten die Gebühren und Entschädigungen:
-1
+# 1 Geltungsbereich
 
-a)
-b)
-c) *
-d)
+###### Artikel 1
 
-in Zivilsachen
-in Strafsachen
-in Verwaltungssachen und bei verwaltungsrechtlichen Klagen
-im Verfahren vor den Aufsichtsbehörden
+<sup>1</sup> Diese Verordnung regelt die Kosten im Verfahren vor Gerichtsbehörden. Als Kosten gelten die Gebühren und Entschädigungen:
 
-Vorbehalten bleiben die Vorschriften des Bundesrechts, insbesondere der
-Gebührentarif zum Bundesgesetz über Schuldbetreibung und Konkurs
-(SR 281.1) sowie besondere Vorschriften des kantonalen Rechts.
-2
+- a) in Zivilsachen
+- b) in Strafsachen
+- c) \* in Verwaltungssachen und bei verwaltungsrechtlichen Klagen
+- d) im Verfahren vor den Aufsichtsbehörden
 
-Zu den Gerichtsbehörden im Sinne dieser Verordnung gehören auch die
-Schlichtungsbehörde, die Staatsanwaltschaft und die Jugendanwaltschaft. *
-3
+<sup>2</sup> Vorbehalten bleiben die Vorschriften des Bundesrechts, insbesondere die Zivilprozessordnung (SR 272), die Strafprozessordnung (SR 312.0) und die Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs (SR 281.35) sowie besondere Vorschriften des kantonalen Rechts. \*
 
-1
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Zu den Gerichtsbehörden im Sinne dieser Verordnung gehören auch die Schlichtungsbehörde, die Staatsanwaltschaft und die Jugendanwaltschaft. \*
 
-2.3231
+# 2 Gebühren
 
-Kanton Uri
+###### Artikel 2 Gebührenansätze
 
-2 Gebühren
-Artikel 2
+<sup>1</sup> Das Obergericht regelt die Gebührenansätze in einem Reglement. \*
 
-Gebührenansätze
+<sup>2</sup> In vermögensrechtlichen Streitigkeiten erlässt es grundsätzlich einen nach dem Streitwert abgestuften Gebührenrahmen. \*
 
-Die Gebührenansätze richten sich nach dem vom Regierungsrat zu erlassenden Reglement (RB 2.3232), soweit nicht besondere Vorschriften bestehen.
-1
+###### Artikel 3 Bemessungsgrundsätze
 
-Enthält das Gebührenreglement des Regierungsrates (RB 2.3232) keinen
-Gebührenansatz, so setzt das Gericht die Gebühr nach Ermessen fest, wobei es die in Artikel 3 umschriebenen Bemessungsgrundsätze berücksichtigt.
-2
+<sup>1</sup> Innerhalb des Gebührenrahmens ist die einzelne Gebühr nach dem Aufwand der Gerichtsbehörde festzulegen. Dieser hängt namentlich ab von der Anzahl der Verhandlungen, dem Umfang der Beweisführung sowie der Schwierigkeit des Sachverhalts und der Rechtsfragen. \*
 
-Artikel 3
+<sup>2</sup> Enthält das Gebührenreglement des Obergerichts keinen Gebührenansatz, so setzt die Gerichtsbehörde die Gebühr nach Ermessen fest, wobei sie die in Absatz 1 umschriebenen Bemessungsgrundsätze berücksichtigt. \*
 
-Bemessungsgrundsätze
+###### Artikel 4 Verfahren mit Streitwert
 
-Innerhalb des Gebührenrahmens ist die einzelne Gebühr nach dem Streitoder, wo ein solcher nicht besteht, nach dem Interessenwert, der Anzahl der
-Verhandlungen, dem Umfang der Beweisvorkehren sowie der Schwierigkeit
-des Sachverhaltes und der Rechtsfragen festzulegen.
-1
+<sup>1</sup> Ist für die Berechnung der Gebühren der Streitwert massgebend, so bestimmt sich dieser nach den Vorschriften der Zivilprozessordnung.
 
-Artikel 4
+###### Artikel 5 Erhöhung der Gebühr
 
-Verfahren mit Streitwert
+<sup>1</sup> In besonders umfangreichen oder schwierigen Fällen können die Höchstansätze angemessen überschritten werden. \*
 
-Ist für die Berechnung der Gebühren der Streitwert massgebend, so bestimmt sich dieser nach den Vorschriften der Zivilprozessordnung.
-1
+###### Artikel 6 Herabsetzung der Gebühr
 
-Artikel 5
+<sup>1</sup> Wenn das Verfahren nicht mit einem Sachurteil endet, insbesondere bei Prozessabstand, Rückzug des Rechtsmittels, Vergleich und Nichteintreten, können die Mindestansätze angemessen unterschritten werden.
 
-Erhöhung der Gebühr
+###### Artikel 7 Übrige Kosten \*
 
-In besonders umfangreichen oder schwierigen Fällen kann die Gebühr
-angemessen erhöht werden.
-1
+<sup>1</sup> Neben den Gerichtsgebühren sind die Kosten für Auslagen der Gerichtsbehörde zu entschädigen, namentlich die Kosten der Beweisführung, der Übersetzung und der Vertretung des Kinds. \*
 
-Artikel 6
+<sup>2</sup> … \*
 
-Herabsetzung der Gebühr
+###### Artikel 8 Kostenentscheid
 
-Wenn das Verfahren nicht mit einem Sachurteil endet, insbesondere bei
-Prozessabstand, Rückzug des Rechtsmittels, Vergleich und Nichteintreten,
-können die Mindestansätze angemessen unterschritten werden.
-1
+<sup>1</sup> Die Gerichtsgebühren können im Kostenentscheid in einer Pauschale festgelegt werden. \*
 
-Artikel 7
+###### Artikel 9 Bezugsrecht
 
-Schreibgebühren, Barauslagen
+<sup>1</sup> Die Gebühren und die Kosten gemäss Artikel 7 fallen in die Staatskasse, wenn keine andere Verwendung gesetzlich vorgesehen ist. \*
 
-Neben den Gerichtsgebühren sind Schreibgebühren sowie die Barauslagen für Augenscheine, Reisekosten, Porti, Telefongespräche usw. zu berechnen.
-1
+<sup>2</sup> Die Gebühren der Vermittler fallen diesen persönlich zu, sofern die Gemeinden nicht etwas anderes bestimmen.
 
-2
+###### Artikel 10 Inkassostelle
 
-2.3231
+<sup>1</sup> Die Gebühren werden durch das zuständige Amt[^1] eingezogen. \*
 
-Kanton Uri
+<sup>2</sup> Das zuständige Amt[^2] bestimmt die Zahlungsfrist und leitet die Betreibung ein. Es kann die Zahlungsfrist erstrecken und Teilzahlungen gestatten sowie über die Abschreibung nicht einbringlicher Gebühren entscheiden. \*
 
-Der Regierungsrat legt in einem Reglement die Höhe der Schreibgebühren
-fest.
-2
+###### Artikel 11 Erlass \*
 
-Artikel 8
+<sup>1</sup> Gebühren können auf begründetes Gesuch hin ganz oder teilweise erlassen werden, wenn die gesuchstellende Person nachweist, dass sie bedürftig ist oder dass andere wichtige Gründe vorliegen. \*
 
-Kostenentscheid
+<sup>2</sup> Für den Entscheid über den vollständigen oder teilweisen Erlass ist die Behörde zuständig, die den Kostenentscheid gefällt hat. Bei einem Gremium entscheidet die vorsitzende Person. \*
 
-Im Kostenentscheid ist der vom Kostenpflichtigen zu zahlende Betrag gesondert nach Gebühren und Barauslagen anzugeben.
-1
+<sup>3</sup> Entscheide der Staatsanwaltschaft sind nach den Bestimmungen des Gerichtsorganisationsgesetzes (RB 2.3221) über die Einstellungs- und Nichtanhandnahmeverfügung zu genehmigen. \*
 
-Artikel 9
+<sup>4</sup> Entscheide über ein Erlassgesuch sind mit Verwaltungsgerichtsbeschwerde bei der Aufsichtskommission des Obergerichts anfechtbar. \*
 
-Bezugsrecht
+<sup>5</sup> Im Verfahren über den Erlass der Gebühren sowie im Beschwerdeverfahren vor der Aufsichtskommission des Obergerichts werden keine amtlichen Kosten erhoben. Vorbehalten bleibt die Kostenauflage bei mutwilliger Prozessführung. \*
 
-Gebühren und Entschädigungen von Barauslagen fallen in die Staatskasse, wenn keine andere Verwendung gesetzlich vorgesehen ist.
-1
+<sup>6</sup> Im Übrigen gelten die Bestimmungen der Verordnung über die Verwaltungsrechtspflege (RB 2.2345), soweit die Gesetzgebung nichts anderes bestimmt. \*
 
-Die Gebühren der Vermittler fallen diesen persönlich zu, sofern die
-Gemeinden nicht etwas anderes bestimmen.
-2
+###### Artikel 12 Verjährung
 
-Artikel 10 Inkassostelle
-1
+<sup>1</sup> Die Gebührenforderungen des Staates verjähren in 10 Jahren, nachdem der Kostenentscheid rechtskräftig geworden ist.
 
-Die Gebühren werden durch die zuständige Amtsstelle1) eingezogen.
+# 3 Entschädigungen der Zeuginnen und Zeugen, Begleitpersonen und Sachverständigen \*
 
-Die zuständige Amtsstelle2) bestimmt die Zahlungsfrist, gestattet Teilzahlungen und leitet die Betreibung ein.
-2
+###### Artikel 13 Zeuginnen und Zeugen \*
 
-Artikel 11 Erlass, Stundung, Abschreibung
-Gebühren und Barauslagen dürfen nur erlassen werden, wenn der Kostenpflichtige nachweist, dass er bedürftig ist oder dass andere wichtige Gründe
-vorliegen.
-1
+<sup>1</sup> Die Zeugin oder der Zeuge bezieht für jedes Erscheinen vor einer Gerichtsbehörde ein Zeugengeld. Das Obergericht legt in einem Reglement die Höhe des Zeugengelds fest. \*
 
-Über den Erlass, die Stundung sowie die Abschreibung der Gebühren und
-Barauslagen entscheidet die zuständige Direktion3).
-2
+<sup>2</sup> Bei erheblicher zeitlicher Inanspruchnahme, bei ausserordentlichen Auslagen und bei ausgewiesenem Verdienstausfall kann eine besondere Zulage bewilligt werden.
 
-Artikel 12 Verjährung
-Die Gebührenforderungen des Staates verjähren in 10 Jahren, nachdem
-der Kostenentscheid rechtskräftig geworden ist.
-1
+###### Artikel 14 Begleitpersonen
 
-Amt für Finanzen; siehe Organisationsreglement (RB 2.3322).
-Amt für Finanzen; siehe Organisationsreglement (RB 2.3322).
-3)
-Justizdirektion; siehe Organisationsreglement (RB 2.3322).
-1)
-2)
+<sup>1</sup> Die notwendige Begleitperson einer Zeugin oder eines Zeugen erhält ebenfalls ein Zeugengeld. \*
 
-3
+###### Artikel 15 Sachverständige, Übersetzerinnen und Übersetzer \*
 
-2.3231
+<sup>1</sup> Die Entschädigung der Sachverständigen oder des Sachverständigen und der Übersetzerin oder des Übersetzers wird aufgrund der eingereichten Honorarrechnung sowie unter Berücksichtigung der aufgewendeten Zeit und Schwierigkeit des Auftrages nach Ermessen festgesetzt. \*
 
-Kanton Uri
+# 4 Anwaltskosten
 
-3 Entschädigungen der Zeugen, Begleitpersonen und
-Sachverständigen
-Artikel 13 Zeugen
-Der Zeuge bezieht für jedes Erscheinen vor einer Gerichtsinstanz ein Zeugengeld. Der Regierungsrat legt in einem Reglement die Höhe des Zeugengeldes fest.
-1
+## 4.1 … \*
 
-Bei erheblicher zeitlicher Inanspruchnahme, bei ausserordentlichen Auslagen und bei ausgewiesenem Verdienstausfall kann eine besondere Zulage
-bewilligt werden.
-2
+###### Artikel 16–17 \* …
 
-Artikel 14 Begleitpersonen
-Die notwendige Begleitperson eines Zeugen wird gleich wie ein Zeuge behandelt.
-1
+## 4.2 Grundsätze für die Bemessung der Anwaltsentschädigung
 
-Artikel 15 Sachverständiger, Übersetzer
-Die Entschädigung des Sachverständigen und des Übersetzers wird aufgrund der eingereichten Honorarrechnung sowie unter Berücksichtigung der
-aufgewendeten Zeit und Schwierigkeit des Auftrages nach Ermessen festgesetzt.
-1
+###### Artikel 18 Entschädigungsansätze
 
-4 Anwaltskosten
-4.1 Allgemeines
-Artikel 16 Anwaltsentschädigung: seitens der eigenen Partei
-Hat eine Partei die eigenen Anwaltskosten zu tragen, so ist der Anwalt
-nach Auftragsrecht zu entschädigen.
-1
+<sup>1</sup> Das Obergericht regelt die Ansätze für die Anwaltsentschädigung in einem Reglement. \*
 
-Die Anwaltsentschädigung im Verfahren vor Gerichtsbehörden wird gerichtlich festgesetzt, wenn:
-2
+<sup>2</sup> In vermögensrechtlichen Streitigkeiten erlässt es grundsätzlich einen nach dem Streitwert abgestuften Entschädigungsrahmen. \*
 
-a)
-b)
+<sup>3</sup> Die Ansätze sind so festzulegen, dass die Anwältin oder der Anwalt für ihre oder seine Bemühungen, die unmittelbar mit der Vertretung oder Verbeiständung der Partei im gerichtlichen Verfahren erforderlich sind, namentlich für die Instruktion, die Rechtsschriften, das Studium der Akten und der Rechtsfragen, die Teilnahme an Gerichtsverhandlungen und für die mit diesen Bemühungen im Zusammenhang stehenden Kanzleiarbeiten, entschädigt wird. \*
 
-4
+###### Artikel 19 Bemessungsgrundsätze
 
-die Partei im Armenrecht prozessiert oder ihr ein amtlicher Verteidiger bestellt ist
-die Partei oder der Anwalt dies verlangt, wobei dem Gesuchsgegner
-Gelegenheit zur Vernehmlassung gegeben wird
+<sup>1</sup> Innerhalb der Mindest- und Höchstansätze ist die Entschädigung nach dem Zeitaufwand, der Bedeutung der Sache für die Partei in persönlicher und wirtschaftlicher Hinsicht, der Schwierigkeit der Sache sowie des Umfangs und der Art der Bemühungen festzulegen. \*
 
-Kanton Uri
-3
+<sup>2</sup> Enthält das Reglement des Obergerichts keinen Entschädigungsansatz, so setzt die Gerichtsbehörde die Entschädigung nach Ermessen fest, wobei sie die in Absatz 1 erwähnten Kriterien berücksichtigt. \*
 
-2.3231
+<sup>3</sup> In der Regel wird keine Entschädigung zugesprochen, wenn die Anwältin oder der Anwalt in einem Anstellungsverhältnis zu ihrer oder seiner Partei steht. \*
 
-Die Kosten des Moderationsverfahrens trägt der Gesuchsteller.
+###### Artikel 20 Streitwert
 
-Der Moderationsentscheid stellt kein Urteil im Sinne von Artikel 80 SchKG
-(SR 281.1) dar.
-4
+<sup>1</sup> Ist für die Berechnung der Entschädigung der Streitwert massgebend, so bestimmt sich dieser nach den Vorschriften der Zivilprozessordnung.
 
-Artikel 17 Anwaltsentschädigung: seitens der Gegenpartei
-Wird die Anwaltsentschädigung ganz oder teilweise der Gegenpartei überbunden, so ist der von ihr zu bezahlende Betrag im Kostenentscheid festzusetzen.
-1
+###### Artikel 21 Übersetzte Ansprüche
 
-4.2 Grundsätze für die Bemessung der Anwaltsentschädigung
-Artikel 18 Entschädigungsansätze
-Die Ansätze für die Anwaltsentschädigung richten sich nach dem vom Regierungsrat zu erlassenden Gebührenreglement (RB 2.3232).
-1
+<sup>1</sup> Klagt eine Partei im Verfahren offensichtlich übersetzte Ansprüche ein, so bemisst sich die Entschädigung ihrer Anwältin oder ihres Anwalts nach dem Betrag, der in guten Treuen hätte eingeklagt werden dürfen. \*
 
-Die Ansätze sind so festzulegen, dass der Anwalt für seine Bemühungen,
-die unmittelbar mit der Vertretung oder Verbeiständung der Partei im gerichtlichen Verfahren erforderlich sind, namentlich für die Instruktion, die Rechtsschriften, das Studium der Akten und der Rechtsfragen, die Teilnahme an
-Gerichtsverhandlungen und für die mit diesen Bemühungen im Zusammenhang stehenden Kanzleiarbeiten, entschädigt wird.
-2
+###### Artikel 22 Fehlen eines Sachurteils
 
-In der Regel wird keine Entschädigung zugesprochen, wenn der Anwalt in
-einem Anstellungsverhältnis zu seiner Partei steht.
-3
+<sup>1</sup> Wenn das Verfahren nicht mit einem Sachurteil endet, insbesondere bei Prozessabstand, Rückzug des Rechtsmittels, Vergleich und Nichteintreten, kann je nach Umfang der Bemühungen die Anwaltsentschädigung entsprechend gekürzt werden.
 
-Artikel 19 Bemessungsgrundsätze
-Innerhalb der Mindest- und Höchstansätze ist die Entschädigung nach dem
-Streitwert oder, wo ein solcher nicht besteht, nach dem Zeitaufwand, der Bedeutung der Sache für die Partei in persönlicher und wirtschaftlicher Hinsicht, der Schwierigkeit der Sache sowie des Umfanges und der Art der Bemühungen festzulegen.
-1
+## 4.3 Zuschläge
 
-Enthält das Reglement des Regierungsrates keinen Entschädigungsansatz, so setzt das Gericht die Entschädigung nach Ermessen fest, wobei es
-die in Absatz 1 erwähnten Kriterien berücksichtigt.
-2
+###### Artikel 23 Allgemeine Zuschläge
 
-5
+<sup>1</sup> Die ordentliche Anwaltsentschädigung wird erhöht:
 
-2.3231
+- a) um 10 bis 20 Prozent, wenn in grossem Umfang fremdsprachige Akten zu bearbeiten sind
+- b) um 10 bis 40 Prozent, wenn weitgehend fremdes Recht anzuwenden ist
+- c) um 10 bis 50 Prozent, wenn das Sammeln oder Zusammenstellen der Akten und Beweismittel oder besonders verwickelte tatsächliche oder rechtliche Verhältnisse einen aussergewöhnlichen Zeitaufwand erfordern
 
-Kanton Uri
+###### Artikel 24 Strafverfahren
 
-Artikel 20 Streitwert
-Ist für die Berechnung der Entschädigung der Streitwert massgebend, so
-bestimmt sich dieser nach den Vorschriften der Zivilprozessordnung.
-1
+<sup>1</sup> In Strafsachen wird die ordentliche Anwaltsentschädigung bei einem Verfahren von aussergewöhnlichem Umfang oder mit einer Vielzahl von Tatbeständen angemessen erhöht.
 
-Artikel 21 Übersetzte Ansprüche
-Klagt eine Partei im Verfahren offensichtlich übersetzte Ansprüche ein, so
-bemisst sich die Entschädigung ihres Anwaltes nach dem Betrag, der in guten Treuen hätte eingeklagt werden dürfen.
-1
+<sup>2</sup> Wird im Strafurteil auch der Zivilanspruch erledigt, so hat die Anwältin oder der Anwalt neben der ordentlichen Anwaltsentschädigung Anspruch auf 10 bis 30 Prozent des für einen Zivilprozess vor erster Instanz massgebenden Honorars. \*
 
-Artikel 22 Fehlen eines Sachurteils
-Wenn das Verfahren nicht mit einem Sachurteil endet, insbesondere bei
-Prozessabstand, Rückzug des Rechtsmittels, Vergleich und Nichteintreten,
-kann je nach Umfang der Bemühungen die Anwaltsentschädigung entsprechend gekürzt werden.
-1
+## 4.4 Barauslagen
 
-4.3 Zuschläge
-Artikel 23 Allgemeine Zuschläge
-1
+###### Artikel 25
 
-Die ordentliche Anwaltsentschädigung wird erhöht:
+<sup>1</sup> Die Anwältin oder der Anwalt hat Anspruch auf Ersatz ihrer oder seiner ausgewiesenen Barauslagen. Spesenpauschalen sind zulässig. \*
 
-a)
-b)
-c)
+<sup>2</sup> Reiseauslagen sind zu vergüten, soweit die Reise notwendig und die Wahl des Verkehrsmittels zweckmässig ist.
 
-um 10 bis 20 Prozent, wenn in grossem Umfang fremdsprachige Akten zu bearbeiten sind
-um 10 bis 40 Prozent, wenn weitgehend fremdes Recht anzuwenden
-ist
-um 10 bis 50 Prozent, wenn das Sammeln oder Zusammenstellen
-der Akten und Beweismittel oder besonders verwickelte tatsächliche
-oder rechtliche Verhältnisse einen aussergewöhnlichen Zeitaufwand
-erfordern
+## 4.5 Kostenvergütung bei unentgeltlicher Rechtspflege
 
-Artikel 24 Strafverfahren
-In Strafsachen wird die ordentliche Anwaltsentschädigung bei einem Verfahren von aussergewöhnlichem Umfang oder mit einer Vielzahl von Tatbeständen angemessen erhöht.
-1
+###### Artikel 26 Entschädigungsgrundsätze
 
-Wird im Strafurteil auch der Zivilanspruch erledigt, so hat der Anwalt neben
-der ordentlichen Anwaltsentschädigung Anspruch auf 10 bis 30 Prozent des
-für einen Zivilprozess vor erster Instanz massgebenden Honorars.
-2
+<sup>1</sup> Der amtlichen Verteidigerin oder dem amtlichen Verteidiger vergütet der Kanton 75 Prozent der gerichtlich festgesetzten Entschädigung und die Barauslagen. \*
 
-6
+<sup>2</sup> Der im Zivil- oder Verwaltungsgerichtsverfahren bestellten unentgeltlichen Rechtsvertretung vergütet der Kanton 75 Prozent der gerichtlich festgesetzten Entschädigung und die Barauslagen, wenn die Partei kostenfällig wird oder wenn der kostenpflichtigen Gegenpartei ebenfalls die unentgeltliche Rechtspflege gewährt worden ist oder sie aus einem anderen Grund nicht mit Erfolg belangt werden kann. \*
 
-Kanton Uri
+# 5 Schlussbestimmungen
 
-2.3231
+###### Artikel 27 Vollzug
 
-4.4 Barauslagen
-Artikel 25
-1
+<sup>1</sup> Das Obergericht erlässt die Ausführungsbestimmungen. \*
 
-Der Anwalt hat Anspruch auf Ersatz seiner ausgewiesenen Barauslagen.
+<sup>2</sup> Es hat insbesondere: \*
 
-Reiseauslagen sind zu vergüten, soweit die Reise notwendig und die Wahl
-des Verkehrsmittels zweckmässig ist.
-2
+- a) \* die Gebührenansätze für das Zivil-, Straf- und Verwaltungsgerichtsverfahren zu bestimmen
+- b) \* die Höhe des Zeugengelds zu bestimmen
+- c) die Ansätze für die Anwaltsentschädigungen festzulegen
 
-4.5 Kostenvergütung bei unentgeltlicher Rechtspflege
-Artikel 26 Entschädigungsgrundsätze
-Dem amtlichen Verteidiger vergütet der Kanton 75 Prozent der gerichtlich
-festgesetzten Entschädigung und die Barauslagen.
-1
+###### Artikel 28 Änderung bisherigen Rechts
 
-Dem im Zivil- oder Verwaltungsgerichtsverfahren bestellten unentgeltlichen
-Rechtsbeistand vergütet der Kanton, wenn die Partei kostenfällig wird oder
-wenn die kostenpflichtige Gegenpartei ebenfalls im Armenrecht prozessiert
-oder sonst aus einem Grunde nicht mit Erfolg belangt werden kann, 75 Prozent der gerichtlich festgesetzten Entschädigung und die Barauslagen.
-2
+<sup>1</sup> Die in dieser Verordnung vorgenommenen Änderungen bisherigen Rechts finden sich im Anhang, der Bestandteil dieser Verordnung ist[^3].
 
-5 Schlussbestimmungen
-Artikel 27 Vollzug
-1
+###### Artikel 29 Aufhebung bisherigen Rechts
 
-Das Obergericht erlässt die Ausführungsbestimmungen. *
+<sup>1</sup> Es werden folgende Erlasse aufgehoben:
 
-2
+- 1. Verordnung vom 27. Juni 1966 über die Gebühren und Entschädigungen im Justizwesen
+- 2. Notariatstarif vom 9. Oktober 1911 für die öffentliche Beurkundung und die amtliche Beglaubigung
 
-Es hat insbesondere: *
+###### Artikel 30 \* …
 
-a) *
-b)
-c)
+###### Artikel 31 Inkrafttreten
 
-die Gebührenansätze für das Zivil-, Straf-, Verwaltungsgerichtsverfahren sowie für das Moderationsverfahren zu bestimmen
-die Höhe der Schreibgebühren und des Zeugengeldes zu bestimmen
-die Ansätze für die Anwaltsentschädigungen festzulegen
+<sup>1</sup> Diese Verordnung untersteht dem fakultativen Referendum.
 
-Artikel 28 Änderung bisherigen Rechts
-Die in dieser Verordnung vorgenommenen Änderungen bisherigen Rechts
-finden sich im Anhang, der Bestandteil dieser Verordnung ist 4).
-1
-
-4)
-
-Die Änderungen wurden in die entsprechenden Erlasse redaktionell eingefügt.
-
-7
-
-2.3231
-
-Kanton Uri
-
-Artikel 29 Aufhebung bisherigen Rechts
-1
-
-Es werden folgende Erlasse aufgehoben:
-
-1.
-2.
-
-Verordnung vom 27. Juni 1966 über die Gebühren und Entschädigungen im Justizwesen
-Notariatstarif vom 9. Oktober 1911 für die öffentliche Beurkundung
-und die amtliche Beglaubigung
-
-Artikel 30 *Übergangsbestimmung
-Bis das Obergericht die Ausführungsbestimmungen nach Artikel 27 Absatz 1 erlässt, bleibt das Reglement des Regierungsrats vom 29. November
-2005 über die Gebühren und Entschädigungen vor Gerichtsbehörden (Gerichtsgebührenreglement) in Kraft.
-1
-
-Artikel 31 Inkrafttreten
-1
-
-Diese Verordnung untersteht dem fakultativen Referendum.
-
-2
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt 5).
-
-5)
-
-Vom Regierungsrat in Kraft gesetzt am 1. September 1988 (AB vom 10. Juni 1988).
-
-8
-
-2.3231
-
-Kanton Uri
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-CRS Fundstelle
-
-16.12.1987
-
-01.09.1988
-
-Erlass
-
-Erstfassung
+<sup>2</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt[^4].
 
 AB 08.01.1988
 
-23.03.1994
-
-01.06.1995
-
-Artikel 1 Abs. 1, c)
-
-geändert
-
-AB 08.04.1994
-
-23.03.1994
-
-01.06.1995
-
-Artikel 27 Abs. 2,
-a)
-
-geändert
-
-AB 08.04.1994
-
-30.06.2010
-
-01.01.2011
-
-Artikel 1 Abs. 3
-
-geändert
-
-AB 16.07.2010
-
-05.09.2018
-
-01.01.2020
-
-Artikel 27 Abs. 1
-
-geändert
-
-AB 14.09.2018
-
-05.09.2018
-
-01.01.2020
-
-Artikel 27 Abs. 2
-
-geändert
-
-AB 14.09.2018
-
-05.09.2018
-
-01.01.2020
-
-Artikel 30
-
-totalrevidiert
-
-AB 14.09.2018
-
-9
-
-2.3231
-
-Kanton Uri
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-CRS Fundstelle
-
-Erlass
-
-16.12.1987
-
-01.09.1988
-
-Erstfassung
-
-AB 08.01.1988
-
-Artikel 1 Abs. 1, c)
-
-23.03.1994
-
-01.06.1995
-
-geändert
-
-AB 08.04.1994
-
-Artikel 1 Abs. 3
-
-30.06.2010
-
-01.01.2011
-
-geändert
-
-AB 16.07.2010
-
-Artikel 27 Abs. 1
-
-05.09.2018
-
-01.01.2020
-
-geändert
-
-AB 14.09.2018
-
-Artikel 27 Abs. 2
-
-05.09.2018
-
-01.01.2020
-
-geändert
-
-AB 14.09.2018
-
-Artikel 27 Abs. 2,
-a)
-
-23.03.1994
-
-01.06.1995
-
-geändert
-
-AB 08.04.1994
-
-Artikel 30
-
-05.09.2018
-
-01.01.2020
-
-totalrevidiert
-
-AB 14.09.2018
-
-10
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 16.12.1987 | 01.09.1988 | Erlass | Erstfassung | AB 08.01.1988 |
+| 23.03.1994 | 01.06.1995 | Artikel 1 Abs. 1, c) | geändert | AB 08.04.1994 |
+| 23.03.1994 | 01.06.1995 | Artikel 27 Abs. 2, a) | geändert | AB 08.04.1994 |
+| 30.06.2010 | 01.01.2011 | Artikel 1 Abs. 3 | geändert | AB 16.07.2010 |
+| 05.09.2018 | 01.01.2020 | Artikel 27 Abs. 1 | geändert | AB 14.09.2018 |
+| 05.09.2018 | 01.01.2020 | Artikel 27 Abs. 2 | geändert | AB 14.09.2018 |
+| 05.09.2018 | 01.01.2020 | Artikel 30 | totalrevidiert | AB 14.09.2018 |
+| 27.08.2025 | 01.01.2026 | Erlasstitel | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 1 Abs. 2 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 2 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 2 Abs. 2 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 3 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 3 Abs. 2 | eingefügt | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 5 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 7 | Titel geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 7 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 7 Abs. 2 | aufgehoben | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 8 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 9 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 10 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 10 Abs. 2 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 11 | Titel geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 11 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 11 Abs. 2 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 11 Abs. 3 | eingefügt | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 11 Abs. 4 | eingefügt | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 11 Abs. 5 | eingefügt | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 11 Abs. 6 | eingefügt | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Titel 3 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 13 | Titel geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 13 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 14 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 15 | Titel geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 15 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Titel 4.1 | aufgehoben | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 16 | aufgehoben | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 17 | aufgehoben | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 18 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 18 Abs. 2 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 18 Abs. 3 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 19 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 19 Abs. 2 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 19 Abs. 3 | eingefügt | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 21 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 24 Abs. 2 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 25 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 26 Abs. 1 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 26 Abs. 2 | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 27 Abs. 2, a) | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 27 Abs. 2, b) | geändert | AB 05.09.2025 |
+| 27.08.2025 | 01.01.2026 | Artikel 30 | aufgehoben | AB 05.09.2025 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.12.1987 | 01.09.1988 | Erstfassung | AB 08.01.1988 |
+| Erlasstitel | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 1 Abs. 1, c) | 23.03.1994 | 01.06.1995 | geändert | AB 08.04.1994 |
+| Artikel 1 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 1 Abs. 3 | 30.06.2010 | 01.01.2011 | geändert | AB 16.07.2010 |
+| Artikel 2 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 2 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 3 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 3 Abs. 2 | 27.08.2025 | 01.01.2026 | eingefügt | AB 05.09.2025 |
+| Artikel 5 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 7 | 27.08.2025 | 01.01.2026 | Titel geändert | AB 05.09.2025 |
+| Artikel 7 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 7 Abs. 2 | 27.08.2025 | 01.01.2026 | aufgehoben | AB 05.09.2025 |
+| Artikel 8 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 9 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 10 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 10 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 11 | 27.08.2025 | 01.01.2026 | Titel geändert | AB 05.09.2025 |
+| Artikel 11 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 11 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 11 Abs. 3 | 27.08.2025 | 01.01.2026 | eingefügt | AB 05.09.2025 |
+| Artikel 11 Abs. 4 | 27.08.2025 | 01.01.2026 | eingefügt | AB 05.09.2025 |
+| Artikel 11 Abs. 5 | 27.08.2025 | 01.01.2026 | eingefügt | AB 05.09.2025 |
+| Artikel 11 Abs. 6 | 27.08.2025 | 01.01.2026 | eingefügt | AB 05.09.2025 |
+| Titel 3 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 13 | 27.08.2025 | 01.01.2026 | Titel geändert | AB 05.09.2025 |
+| Artikel 13 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 14 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 15 | 27.08.2025 | 01.01.2026 | Titel geändert | AB 05.09.2025 |
+| Artikel 15 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Titel 4.1 | 27.08.2025 | 01.01.2026 | aufgehoben | AB 05.09.2025 |
+| Artikel 16 | 27.08.2025 | 01.01.2026 | aufgehoben | AB 05.09.2025 |
+| Artikel 17 | 27.08.2025 | 01.01.2026 | aufgehoben | AB 05.09.2025 |
+| Artikel 18 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 18 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 18 Abs. 3 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 19 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 19 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 19 Abs. 3 | 27.08.2025 | 01.01.2026 | eingefügt | AB 05.09.2025 |
+| Artikel 21 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 24 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 25 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 26 Abs. 1 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 26 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 27 Abs. 1 | 05.09.2018 | 01.01.2020 | geändert | AB 14.09.2018 |
+| Artikel 27 Abs. 2 | 05.09.2018 | 01.01.2020 | geändert | AB 14.09.2018 |
+| Artikel 27 Abs. 2, a) | 23.03.1994 | 01.06.1995 | geändert | AB 08.04.1994 |
+| Artikel 27 Abs. 2, a) | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 27 Abs. 2, b) | 27.08.2025 | 01.01.2026 | geändert | AB 05.09.2025 |
+| Artikel 30 | 05.09.2018 | 01.01.2020 | totalrevidiert | AB 14.09.2018 |
+| Artikel 30 | 27.08.2025 | 01.01.2026 | aufgehoben | AB 05.09.2025 |
+
+[^1]: Amt für Finanzen; siehe Organisationsreglement (RB 2.3322)
+[^2]: Amt für Finanzen; siehe Organisationsreglement (RB 2.3322).
+[^3]: Die Änderungen wurden in die entsprechenden Erlasse redaktionell eingefügt.
+[^4]: Vom Regierungsrat in Kraft gesetzt am 1. September 1988 (AB vom 10. Juni 1988).
