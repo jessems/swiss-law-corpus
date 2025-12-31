@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.312"
 title: "Personalverordnung der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245512/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258540/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34755"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Personalverordnung der Hochschule Luzern, FH
 Zentralschweiz
 (PVO HSLU)
-Vom 5. Juli 2023 (Stand 1. September 2024)
+Vom 5. Juli 2023 (Stand 1. Januar 2026)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 gestützt auf Artikel 13 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 20111),
@@ -30,26 +30,21 @@ Diese Personalverordnung ordnet das Arbeitsverhältnis der Mitarbeitenden
 der Hochschule Luzern.
 2
 Soweit diese Verordnung keine abweichenden Vorschriften enthält, ist das
-Personalrecht des Kantons Luzern anwendbar.
+Personalrecht des Kantons Luzern anwendbar, mit Ausnahme von § 1 Absatz 4bis (Versicherungspflicht bei der Luzerner Pensionskasse) und § 37
+Absatz 3 (weitere finanzielle Beiträge zur Unterstützung der Vereinbarkeit
+von Familie und Beruf) des Personalgesetzes, § 43 Absatz 5 der Personalverordnung (Sabbaticals) und § 20a der Besoldungsverordnung für das
+Staatspersonal (Vergütung für die Empfehlung von neuem Personal). *
 Art. 2
 Mitarbeitende
 1
 Das Personal der Hochschule setzt sich zusammen aus
-a.
-den Dozierenden mit den
+a. * den Dozierenden mit dem Profil
 1.
 Professorinnen und Professoren,
 2.
 künstlerischen Professorinnen und künstlerischen Professoren,
 3.
 Dozierenden erweitertes Profil, Profil Lehre und Profil Forschung,
-4.
-Leitungsfunktionen Departement (Direktorin und Direktor, Vizedirektorin und Vizedirektor, Institutsleiterin und Institutsleiter,
-Abteilungsleiterin und Abteilungsleiter),
-b.
-den assistierenden und wissenschaftlichen Mitarbeitenden mit den
-1.
-Senior wissenschaftlichen Mitarbeitenden,
 1)
 
 BGS 413.31
@@ -59,6 +54,14 @@ GS 2023/046
 1
 
 414.312
+4.
+
+Leitungsfunktionen Departement (Direktorin und Direktor, Vizedirektorin und Vizedirektor, Institutsleiterin und Institutsleiter,
+Abteilungsleiterin und Abteilungsleiter),
+b. * den assistierenden und wissenschaftlichen Mitarbeitenden mit dem
+Profil
+1.
+Senior wissenschaftlichen Mitarbeitenden,
 2.
 wissenschaftlichen Mitarbeitenden,
 3.
@@ -67,8 +70,7 @@ Mitarbeitenden Fachinfrastruktur,
 Assistierenden,
 5.
 Hilfsassistierenden,
-c.
-den administrativen und technischen Mitarbeitenden mit den
+c. * den administrativen und technischen Mitarbeitenden mit dem Profil
 1.
 administrativen Mitarbeitenden,
 2.
@@ -102,18 +104,16 @@ der Fachhochschulrat für die Direktorinnen oder Direktoren auf Antrag der Rekto
 c.
 die Direktorin oder der Direktor für die Vizedirektorinnen oder Vizedirektoren der Departemente der Hochschule Luzern, vorbehältlich
 der Zustimmung der Rektorin oder des Rektors sowie
-d.
-die Mitglieder der Fachhochschulleitung mit Stimmrecht für die Mitarbeitenden ihres Zuständigkeitsbereichs.
+d. * die Mitglieder der Fachhochschulleitung für die Mitarbeitenden ihres
+Zuständigkeitsbereichs.
+2
+
+414.312
 Art. 5
 Zuständigkeit für die übrigen personalrechtlichen Entscheide
 1
 Die gemäss Artikel 4 zuständige Instanz ist auch für die übrigen personalrechtlichen Entscheide zuständig.
-
 2
-
-414.312
-2
-
 Für die Direktorinnen und Direktoren ist die Rektorin oder der Rektor zuständig.
 3
 Die zuständige Instanz kann die Zeichnungsbefugnis für die übrigen personalrechtlichen Entscheide intern regeln oder übertragen.
@@ -124,32 +124,31 @@ Die Fachhochschulleitung erlässt Ausführungsbestimmungen zum Vollzug
 des Personalrechts.
 
 3. Arbeitsverhältnis
-3.1. Begründung
+3.1. Rahmenlehrvertrag *
 Art. 7
-Begründung des Arbeitsverhältnisses
+*
 1
-Das Arbeitsverhältnis wird mit einem öffentlich-rechtlichen Vertrag begründet.
+An der Hochschule Luzern kommen zur Unterstützung in der Lehre zusätzlich externe Personen (Lehrbeauftragte, Gastdozierende und Referentinnen und Referenten usw.) zum Einsatz. Diese zählen nicht zu den Mitarbeitenden gemäss Artikel 2, welche mit öffentlich-rechtlichen Verträgen angestellt werden. Für regelmässige Einsätze in der Lehre kann ein öffentlichrechtlicher Rahmenlehrvertrag vereinbart werden, der sich nach den Bestimmungen des Einzelarbeitsvertragsrechts des Obligationenrechts richtet.
+Die einzelnen Einsätze sind befristet und werden in der Regel semesterweise erteilt. Es besteht kein Anspruch auf die Erteilung von Nachfolgeaufträgen. *
 2
-Es gelten die gleichen Bedingungen wie für ein Anstellungsverhältnis, das
-durch einen Wahlakt begründet wird. Vorbehalten bleibt Absatz 3.
+…*
 3
-Eine Abweichung von den Anstellungsbedingungen gemäss § 8 des Personalgesetzes des Kantons Luzern vom 26. Juni 2001 ist im Rahmen von § 4
-der Personalverordnung des Kantons Luzern vom 24. September 2002 möglich.
+…*
 
-3.2. Befristete Arbeitsverhältnisse
+3.2. Assistierende und wissenschaftliche Mitarbeitende *
 Art. 8
-Assistierende und wissenschaftliche Mitarbeitende
+*
 1
-Assistierende und wissenschaftliche Mitarbeitende mit befristeter Anstellung werden bis zu maximal fünf Jahren angestellt.
-2
-Eine Verlängerung ist nach einer Funktionsänderung möglich, wobei die
-Anstellungsdauer insgesamt auf maximal acht Jahre befristet ist. Falls das
-Arbeitsverhältnis nach Ablauf dieser Zeitdauer verlängert wird, hat es die
-Wirkung eines unbefristeten Arbeitsverhältnisses.
+Mitarbeitende mit Profil Assistierende oder Profil wissenschaftliche Mitarbeitende werden befristet bis zu maximal fünf Jahren angestellt. *
 
 3
 
 414.312
+2
+
+Eine Verlängerung ist nach einer Funktionsänderung möglich, wobei die
+Anstellungsdauer insgesamt auf maximal acht Jahre befristet ist. *
+
 3.3. Bandbreitenverträge für Dozierende
 Art. 9
 1
@@ -178,18 +177,17 @@ Lohnstufe eingeteilt.
 Bei der Einreihung in eine Lohnstufe werden die berufliche Qualifikation
 und die berufliche Erfahrung sowie die Lage auf dem Arbeitsmarkt und der
 interne Quervergleich berücksichtigt.
+
+4
+
+414.312
 Art. 12
 Lohnzuschlag
 1
 Dozierenden mit gesamtpauschalierter Arbeitszeit nach Artikel 20, mit
 Ausnahme der Direktorinnen und Direktoren, kann ein Lohnzuschlag von
 bis zu 6 Prozent des Lohnes zugesprochen werden.
-
-4
-
-414.312
 2
-
 Mit dem Lohnzuschlag kann die Wettbewerbssituation und die Gewinnung
 von Fachkräften mit Praxiserfahrung und grossem Renommée in der Wissenschaftscommunity und die ausserordentlich erfolgreiche Akquise von
 Drittmitteln berücksichtigt werden.
@@ -397,18 +395,88 @@ Die Verordnung tritt am 1. September 2024 in Kraft. Sie ist zu veröffentlichen.
 Änderungstabelle - Nach Beschluss
 Beschluss
 05.07.2023
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
 
 Inkrafttreten
 01.09.2024
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Erlass
+Art. 1 Abs. 2
+Art. 2 Abs. 1, a.
+Art. 2 Abs. 1, b.
+Art. 2 Abs. 1, c.
+Art. 4 Abs. 1, d.
+Titel 3.1.
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Titel 3.2.
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2023/046
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
 
 11
 
@@ -417,20 +485,90 @@ GS 2023/046
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 1 Abs. 2
+Art. 2 Abs. 1, a.
+Art. 2 Abs. 1, b.
+Art. 2 Abs. 1, c.
+Art. 4 Abs. 1, d.
+Titel 3.1.
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Titel 3.2.
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 2
 
 12
 
 Beschluss
 05.07.2023
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
 
 Inkrafttreten
 01.09.2024
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2023/046
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
+GS 2026/007
 
 Anhang 1
 (Stand 01.09.2024)
