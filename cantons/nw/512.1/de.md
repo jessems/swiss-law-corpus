@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "512.1"
 title: "Gesetz über den direkten Finanzausgleich"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/512.1/versions/877/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/512.1/versions/1443/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32124"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den direkten Finanzausgleich
 
 (Finanzausgleichsgesetz, FAG)
 
-vom 29.05.2019 (Stand 01.01.2020)
+vom 29.05.2019 (Stand 01.01.2026)
 
 Der Landrat von Nidwalden,
 
@@ -280,7 +280,7 @@ beschliesst:
 
 <sup>1</sup> Gemeinden, die im laufenden Jahr oder im Vorjahr Beiträge aus dem Normausgleich Volksschule, Normausgleich Wohnbevölkerung oder dem Finanzkraftausgleich erhalten haben, müssen Investitionsvorhaben und wiederkehrende Aufwendungen, deren jährliche Folgekosten mehr als 15 Prozent der Nettosteuererträge je Einheit gemäss Art. 5 betragen, der Direktion zur Vorprüfung einreichen.
 
-<sup>2</sup> Das Gesuch um Vorprüfung und die notwendigen Unterlagen sind vor der definitiven Beschlussfassung durch den administrativen Rat oder die Stimmberechtigten einzureichen.
+<sup>2</sup> Das Gesuch um Vorprüfung und die notwendigen Unterlagen sind vor der definitiven Beschlussfassung durch die Gemeinde einzureichen. \*
 
 <sup>3</sup> Zuhanden der Vorprüfung sind insbesondere die Finanzpläne der Politischen Gemeinde und der Schulgemeinde einzureichen. Die Direktion legt im Einzelfall fest, welche weiteren Unterlagen einzureichen sind.
 
@@ -340,12 +340,14 @@ A 2019, 916, 1395
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 29.05.2019 | 01.01.2020 | Erlass | Erstfassung | A 2019, 916, 1395 |
+| 23.10.2024 | 01.01.2026 | Art. 32 Abs. 2 | geändert | 2025-052 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.05.2019 | 01.01.2020 | Erstfassung | A 2019, 916, 1395 |
+| Art. 32 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 
 [^1]: Harmonisiertes Rechnungsmodell vom 25. Januar 2008 der kantonalen Finanzdirektorinnen und Finanzdirektoren
 [^2]: NG 631.1
