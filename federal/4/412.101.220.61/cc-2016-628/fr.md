@@ -4,8 +4,8 @@ sr: "412.101.220.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/628"
 title: "Ordonnance du SEFRI du 18 octobre 2016 sur la formation professionnelle initiale de bouchère-charcutière/boucher-charcutier avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/628/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-628-20240401-fr-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/628/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-628-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale Bouchère‑charcutière/Boucher-charcutier avec attestation fédérale de formation professionnelle (AFP)[^1]*
 
-du 18 octobre 2016 (État le 1<sup>er</sup> avril 2024)
+du 18 octobre 2016 (État le 1<sup>er</sup> janvier 2026)
 
 | 21812 | Bouchère-charcutière AFP/Boucher-charcutier AFP Fleischfachassistentin EBA/Fleischfachassistent EBA Macellaia-salumiera CFP /Macellaio-salumiere CFP |
 |---|---|
@@ -135,7 +135,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -156,7 +156,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 | 1 | Cours 1 | Transformation de la viande Garantie de la durabilité et des prescriptions en matière de qualité | Nombre de jours | 4 | 4 |
 | 2 | Cours 2 | Domaine de compétences opérationnelles propre au domaine spécifique | Nombre de jours | 3 | 3 |
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^10]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^11]
 
 # Section 5 Plan de formation
 
@@ -261,7 +261,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Transformation de la viande Garantie de la durabilité et des prescriptions en matière de qualité | 60 % |
 | 2 | Domaine de compétences opérationnelles propre au domaine spécifique | 40 % |
 
-- b. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
+- b. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^12] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -337,7 +337,7 @@ La Commission suisse pour le développement de la profession et la qualité de l
 
 <sup>2</sup> Les régions linguistiques sont représentées équitablement.
 
-<sup>3</sup> Les domaines spécifiques et les orientations selon l’ordonnance du SEFRI du 18 octobre 2016 sur la formation professionnelle initiale de bouchère-charcutière/ boucher-charcutier avec certificat fédéral de capacité (CFC)[^12] doivent être représentés.
+<sup>3</sup> Les domaines spécifiques et les orientations selon l’ordonnance du SEFRI du 18 octobre 2016 sur la formation professionnelle initiale de bouchère-charcutière/ boucher-charcutier avec certificat fédéral de capacité (CFC)[^14] doivent être représentés.
 
 <sup>4</sup> La commission s’auto-constitue.
 
@@ -365,7 +365,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte et révocation d’approbations
 
-<sup>1</sup> L’ordonnance du SEFRI du 22 août 2007 sur la formation professionnelle initiale d’assistant en boucherie et charcuterie avec attestation fédérale de formation professionnelle (AFP)[^13] est abrogée.
+<sup>1</sup> L’ordonnance du SEFRI du 22 août 2007 sur la formation professionnelle initiale d’assistant en boucherie et charcuterie avec attestation fédérale de formation professionnelle (AFP)[^15] est abrogée.
 
 <sup>2</sup> L’approbation du plan de formation d’assistant en boucherie et charcuterie AFP du 22 août 2007 est révoquée.
 
@@ -389,8 +389,10 @@ Elle est notamment chargée des tâches suivantes:
 [^6]: Nouvelle teneur selon le ch. I 40 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 40 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
-[^10]: Nouvelle teneur selon le ch. III 14 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^11]: RS 412.101.241
-[^12]: RS 412.101.220.62
-[^13]: [RO 2007 7025]
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: Nouvelle teneur selon le ch. III 14 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^12]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^13]: RS 412.101.241
+[^14]: RS 412.101.220.62
+[^15]: [RO 2007 7025]
