@@ -4,24 +4,22 @@ sr: "0.641.851.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/112"
 title: "Trattato dell' 11 aprile 2000 tra la Confederazione svizzera e il Principato del Liechtenstein concernente la tassa sul traffico pesante commisurata alle prestazioni nel Principato del Liechtenstein (con acc.)"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2001-112-20220401-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2001-112-20260101-it-xml.xml"
 format: "akn"
 ---
 
 0.641.851.41
 
-RU **2001** 826; FF **2000** 3302
+<sup></sup> RU **2001** 826; FF **2000** 3302
 
 Traduzione
 
-Trattato
-
-tra la Confederazione Svizzera e il Principato del Liechtenstein<br>concernente la tassa sul traffico pesante commisurata alle prestazioni<br>nel Principato del Liechtenstein
+Trattato<br>tra la Confederazione Svizzera e il Principato del Liechtenstein concernente la tassa sul traffico pesante commisurata alle prestazioni nel Principato del Liechtenstein
 
 Concluso l’11 aprile 2000<br>Approvato dall’Assemblea federale l’11 dicembre 2000[^1]<br>Ratificato con strumenti scambiati il 18 dicembre 2000<br>Entrato in vigore il 1° gennaio 2001
 
-(Stato 1° aprile 2022)
+(Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero<br>e<br>Sua Altezza Serenissima il Principe del Liechtenstein,
 
@@ -238,45 +236,45 @@ Allegato IV
 
 3. Computo della quota del Liechtenstein secondo i quattro criteri:
 
-3.1 Lunghezza della rete stradale in km (2018)
+3.1 Lunghezza della rete stradale in km (2023)
 
-| Svizzera *(secondo l’Enciclopedia statistica)* | 71 555 |  |
+| Svizzera *(secondo l’annuario statistico)* | 84 868 |  |
 |---|---|---|
-| Liechtenstein *(secondo l’Ufficio per l’ingegneria civile e la geoinformazione)* | 401 |  |
-| Totale dei due Paesi | 71 956 |  |
-| Quota Liechtenstein | 401 : 71 956 × 100 | 0,558 % |
+| Liechtenstein *(secondo l’Ufficio per**l’ingegneria**civile e la geoinformazione)* | 412 |  |
+| Totale dei due Paesi | 85 280 |  |
+| Quota Liechtenstein | 412: 85 280 × 100 | 0,483 % |
 
-3.2 Popolazione residente (2018)
+3.2 Popolazione residente (2023)
 
-| Svizzera *(secondo l’Enciclopedia statistica)* | 8 544 527 |  |
+| Svizzera *(secondo l’annuario statistico)* | 8 962 258 |  |
 |---|---|---|
-| Liechtenstein *(secondo l’Ufficio di statistica)* | 38 378 |  |
-| Totale dei due Paesi | 8 582 905 |  |
-| Quota Liechtenstein | 38 378 : 8 582 905 × 100 | 0,447 % |
+| Liechtenstein *(secondo l’Ufficio**di statistica)* | 40 015 |  |
+| Totale dei due Paesi | 9 002 273 |  |
+| Quota Liechtenstein | 40 015: 9 002 273 × 100 | 0,444 % |
 
-3.3 Autoveicoli pesanti (autocarri inclusi i trattori a sella) (2018)
+3.3 Autoveicoli pesanti (autocarri inclusi i trattori a sella) (2023)
 
-| Svizzera *(secondo l’Enciclopedia statistica)* | 52 573 |  |
+| Svizzera *(secondo l’Ufficio federale**di statistica)* | 54 065 |  |
 |---|---|---|
-| Liechtenstein <br>*(secondo l’Ufficio di statistica)* | 590 |  |
-| Totale dei due Paesi | 53 163 |  |
-| Quota Liechtenstein | 590 : 53 163 × 100 | 1,110 % |
+| Liechtenstein *(secondo l’Ufficio**di statistica)* | 516 |  |
+| Totale dei due Paesi | 54 581 |  |
+| Quota Liechtenstein | 516: 54 581 × 100 | 0,945 % |
 
-3.4 Rapporto ponderale importazione-esportazione dirette <br>(commercio esterno) (2018)
+3.4 Rapporto ponderale importazione–esportazione dirette <br>(commercio esterno) (2023)
 
-(Fonte: Statistica dell’Amministrazione federale delle dogane*[^10]*)
+(Fonte: Statistica dell’Ufficio federale della dogana e della sicurezza dei confini)
 
 | Quota Svizzera totale in t |  |  |
 |---|---|---|
-| Importazione | 50 298 956 |  |
-| Esportazione | 19 918 262 |  |
-| Totale Svizzera importazione/esportazione | 70 217 218 |  |
+| Importazione | 46 176 391 |  |
+| Esportazione | 17 505 983 |  |
+| Totale Svizzera importazione/esportazione | 63 682 374 |  |
 | Quota Liechtenstein totale in t |  |  |
-| Importazione | 430 274 |  |
-| Esportazione | 370 015 |  |
-| Totale Liechtenstein importazione/<br>esportazione | 800 289 |  |
-| Totale import./esport. dei due Paesi | 71 017 507 |  |
-| Quota Liechtenstein | 800 289 : 71 017 507 × 100 | 1,127 % |
+| Importazione | 385 647 |  |
+| Esportazione | 323 860 |  |
+| Totale Liechtenstein importazione/<br>esportazione | 709 507 |  |
+| Totale importazione/esportazione dei due Paesi | 64 391 881 |  |
+| Quota Liechtenstein | 709 507: 64 391 881 x 100 | 1,102 % |
 
 [^1]: RU 2001 825
 [^2]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).
@@ -287,4 +285,3 @@ Allegato IV
 [^7]: Nuova denominazione giusta la comunicazione del Principato del Liechtenstein del 13 dic. 2019, in vigore dal 1° ott. 2019 (RU 2020 143).
 [^8]: RS 0.741.751.4
 [^9]: * La data dell’entrata in vigore dell’O verrà comunicata alle autorità del Liechtenstein per la via diplomatica.
-[^10]: Ora: Ufficio federale della dogana e della sicurezza dei confini (vedi RU 2021 589).

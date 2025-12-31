@@ -4,8 +4,8 @@ sr: "0.641.851.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/112"
 title: "Traité du 11 avril 2000 entre la Confédération suisse et la Principauté de Liechtenstein relatif à la redevance sur le trafic des poids lourds liée aux prestations dans la Principauté de Liechtenstein (avec ac.)"
 lang: "fr"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2001-112-20220401-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-112-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Traité<br>entre la Confédération suisse et la Principauté de Liechtenstein <
 
 Conclu le 11 avril 2000<br>Approuvé par l’Assemblée fédérale le 11 décembre 2000[^1]<br>Instruments de ratification échangés le 18 décembre 2000<br>Entré en vigueur le 1<sup>er</sup> janvier 2001
 
-(Etat le 1<sup>er</sup> avril 2022)
+(État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse<br>et<br>Son Altesse Sérénissime le Prince régnant de Liechtenstein,
 
@@ -230,45 +230,45 @@ Appendice IV
 
 3. Calcul du pourcentage de la part du Liechtenstein selon les quatre critères:
 
-3.1 Longueur des routes (2018)
+3.1 Longueur des routes (2023)
 
-| Suisse *(d’après l’Encyclopédie statistique)* | 71 555 |  |
+| Suisse *(d’après l’Encyclopédie statistique)* | 84 868 |  |
 |---|---|---|
-| Liechtenstein *(d’après l’Office des ponts et chaussées et de la géoinformation)* | 401 |  |
-| Total des deux pays | 71 956 |  |
-| Part du Liechtenstein | 401 : 71 956 × 100 | 0,558 % |
+| Liechtenstein *(d’après l’Office des ponts et chaussées et de la géoinformation)* | 412 |  |
+| Total des deux pays | 85 280 |  |
+| Part du Liechtenstein | 412: 85 280 × 100 | 0,483 % |
 
-3.2 Population résidente (2018)
+3.2 Population résidente (2023)
 
-| Suisse *(d’après l’Encyclopédie statistique)* | 8 544 527 |  |
+| Suisse *(d’après l’Encyclopédie statistique)* | 8 962 258 |  |
 |---|---|---|
-| Liechtenstein <br>*(d’après l’Office de la statistique)* | 38 378 |  |
-| Total des deux pays | 8 582 905 |  |
-| Part du Liechtenstein | 38 378 : 8 582 905 × 100 | 0,447 % |
+| Liechtenstein *(d’après l’Office**de la statistique)* | 40 015 |  |
+| Total des deux pays | 9 002 273 |  |
+| Part du Liechtenstein | 40 015: 9 002 273 × 100 | 0,444 % |
 
-3.3 Véhicules pour le trafic lourd<br>(camions y compris les tracteurs à sellette) (2018)
+3.3 Véhicules pour le trafic lourd <br>(camions y compris les tracteurs à sellette) (2023)
 
-| Suisse *(d’après l’Encyclopédie statistique)* | 52 573 |  |
+| Suisse *(d’après l’Office fédéral**de la statistique)* | 54 065 |  |
 |---|---|---|
-| Liechtenstein <br>*(d’après l’Office de la statistique)* | 590 |  |
-| Total des deux pays | 53 163 |  |
-| Part du Liechtenstein | 590 : 53 163 × 100 | 1,110 % |
+| Liechtenstein *(d’après l’Office**de la statistique)* | 516 |  |
+| Total des deux pays | 54 581 |  |
+| Part du Liechtenstein | 516: 54 581 × 100 | 0,945 % |
 
-3.4 Rapports de poids importation et exportation directes <br>(commerce extérieur) (2018)
+3.4 Rapports de poids importation et exportation directes <br>(commerce extérieur) (2023)
 
-(source: statistiques de l’Administration fédérale des douanes*[^9]*)
+(Source: statistiques de l’Office fédéral de la douane et de la sécurité des frontières)
 
 | Part totale de la Suisse en t |  |  |
 |---|---|---|
-| Importation | 50 298 956 |  |
-| Exportation | 19 918 262 |  |
-| Total importation/exportation CH | 70 217 218 |  |
+| Importation | 46 176 391 |  |
+| Exportation | 17 505 983 |  |
+| Total importation/exportation CH | 63 682 374 |  |
 | Part totale du Liechtenstein en t |  |  |
-| Importation | 430 274 |  |
-| Exportation | 370 015 |  |
-| Total importation/exportation liechtensteinoises | 800 289 |  |
-| Total importation/exportation des deux pays: | 71 017 507 |  |
-| Part du Liechtenstein | 800 289 : 71 017 507 × 100 | 1,127 % |
+| Importation | 385 647 |  |
+| Exportation | 323 860 |  |
+| Total importation/exportation liechtensteinoises | 709 507 |  |
+| Total importation/exportation des deux pays | 64 391 881 |  |
+| Part du Liechtenstein | 709 507: 64 391 881 × 100 | 1,102 % |
 
 [^1]: RO 2001 825
 [^2]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
@@ -278,4 +278,3 @@ Appendice IV
 [^6]: Nouvelle expression selon la Com. de la Principauté de Liechtenstein du 13 déc. 2019, en vigueur depuis le 1er oct. 2019 (RO 2020 143).
 [^7]: RS 0.741.751.4
 [^8]: * La date de l’entrée en vigueur des ordonnances sera communiquée aux autorités de la Principauté de Liechtenstein par la voie diplomatique.
-[^9]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).

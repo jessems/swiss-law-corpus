@@ -4,8 +4,8 @@ sr: "0.641.851.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/112"
 title: "Vertrag vom 11. April 2000 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein betreffend die leistungsabhängige Schwerverkehrsabgabe im Fürstentum Liechtenstein (mit Vereinb.)"
 lang: "de"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2001-112-20220401-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2001-112-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Bereinigt durch Notenaustausch vom 28. September 2006
 
 Rückwirkend in Kraft getreten am 1. Januar 2006
 
-(Stand am 1. April 2022)
+(Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat <br>und <br>Seine Durchlaucht der Regierende Fürst von und zu Liechtenstein,
 
@@ -234,45 +234,45 @@ Anlage IV
 
 3. Berechnung des prozentualen Anteils des Fürstentums Liechtenstein an den vier Kriterien:
 
-3.1 Strassenlänge in km (2018)
+3.1 Strassenlänge in km (2023)
 
-| Schweiz *(gemäss statistischem Lexikon)* | 71 555 |  |
+| Schweiz *(gemäss statistischem Jahrbuch)* | 84 868 |  |
 |---|---|---|
-| Liechtenstein *(gemäss Amt für Tiefbau und Geoinformation)* | 401 |  |
-| Total beider Länder | 71 956 |  |
-| Anteil FL | 401 : 71 956 × 100 | 0,558 % |
+| Liechtenstein *(gemäss Amt für Tiefbau und Geoinformation)* | 412 |  |
+| Total beider Länder | 85 280 |  |
+| Anteil FL | 412: 85 280 × 100 | 0,483 % |
 
-3.2 Wohnbevölkerung (2018)
+3.2 Wohnbevölkerung (2023)
 
-| Schweiz *(gemäss statistischem Lexikon)* | 8 544 527 |  |
+| Schweiz *(gemäss statistischem Jahrbuch)* | 8 962 258 |  |
 |---|---|---|
-| Liechtenstein *(gemäss Amt für Statistik)* | 38 378 |  |
-| Total beider Länder | 8 582 905 |  |
-| Anteil FL | 38 378 : 8 582 905 × 100 | 0,447 % |
+| Liechtenstein *(gemäss Amt für Statistik)* | 40 015 |  |
+| Total beider Länder | 9 002 273 |  |
+| Anteil FL | 40 015: 9 002 273 × 100 | 0,444 % |
 
-3.3 Schwerverkehrsfahrzeuge (LKW inkl. Sattelschlepper) (2018)
+3.3 Schwerverkehrsfahrzeuge (LKW inkl. Sattelschlepper) (2023)
 
-| Schweiz *(gemäss statistischem Lexikon)* | 52 573 |  |
+| Schweiz *(gemäss Bundesamt für Statistik)* | 54 065 |  |
 |---|---|---|
-| Liechtenstein *(gemäss Amt für Statistik)* | 590 |  |
-| Total beider Länder | 53 163 |  |
-| Anteil FL | 590 : 53 163 × 100 | 1,110 % |
+| Liechtenstein *(gemäss Amt für Statistik)* | 516 |  |
+| Total beider Länder | 54 581 |  |
+| Anteil FL | 516: 54 581 × 100 | 0,945 % |
 
-3.4 Gewichtsverhältnis Direktimport und -export (Aussenhandel) (2018)
+3.4 Gewichtsverhältnis Direktimport und -export (Aussenhandel) (2023)
 
-(Quelle: Statistik der Eidgenössischen Zollverwaltung*[^10]*)
+(Quelle: Statistik des Bundesamtes für Zoll und Grenzsicherheit)
 
 | Anteil CH total in t |  |  |
 |---|---|---|
-| Einfuhr | 50 298 956 |  |
-| Ausfuhr | 19 918 262 |  |
-| Total CH Ein-/Ausfuhr | 70 217 218 |  |
+| Einfuhr | 46 176 391 |  |
+| Ausfuhr | 17 505 983 |  |
+| Total CH Ein-/Ausfuhr | 63 682 374 |  |
 | Anteil FL total in t |  |  |
-| Einfuhr | 430 274 |  |
-| Ausfuhr | 370 015 |  |
-| Total FL Ein-/Ausfuhr | 800 289 |  |
-| Total Ein-/Ausfuhr beider Länder | 71 017 507 |  |
-| Anteil FL | 800 289 : 71 017 507 × 100 | 1,127 % |
+| Einfuhr | 385 647 |  |
+| Ausfuhr | 323 860 |  |
+| Total FL Ein-/Ausfuhr | 709 507 |  |
+| Total Ein-/Ausfuhr beider Länder | 64 391 881 |  |
+| Anteil FL | 709 507: 64 391 881 × 100 | 1,102 % |
 
 [^1]: AS 2001 825
 [^2]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
@@ -283,4 +283,3 @@ Anlage IV
 [^7]: Ausdruck gemäss Mitteilung der Regierung des Fürstentums Liechtenstein (Umbenennung der «Motorfahrzeugkontrolle» in «Amt für Strassenverkehr») vom 13. Dez. 2019, in Kraft seit 1. Okt. 2019 (AS 2020 143).
 [^8]: SR 0.741.751.4
 [^9]: a Das Datum des Inkrafttretens der Verordnungen wird den liechtensteinischen Behörden auf diplomatischem Weg bekannt gegeben.
-[^10]: Heute: Bundesamt für Zoll und Grenzsicherheit (siehe AS 2021 589).
