@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/126"
 title: "Legge federale del 21 giugno 2019 sugli appalti pubblici (LAPub)"
 short: "LAPub"
 lang: "it"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20250401/it/xml/fedlex-data-admin-ch-eli-cc-2020-126-20250401-it-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/126/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-126-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sugli appalti pubblici
 
 (LAPub)
 
-del 21 giugno 2019 (Stato 1° aprile 2025)
+del 21 giugno 2019 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1184,7 +1184,7 @@ Le leggi federali qui appresso sono modificate come segue:
 [^22]: DCF del 12 febbraio 2020.
 [^23]: Convenzione internazionale del 14 giugno 1983 sul Sistema armonizzato di designazione e di codificazione delle merci (RS 0.632.11).
 [^24]: A esclusione dei servizi di arbitrato e di conciliazione.
-[^25]: I valori soglia espressi in franchi svizzeri sono applicabili per gli anni 2024 e 2025.
+[^25]: I valori soglia espressi in franchi svizzeri sono applicabili per gli anni 2026 e 2027.
 [^26]: RS 0.822.713.9
 [^27]: RS 0.822.719.7
 [^28]: RS 0.822.719.9
