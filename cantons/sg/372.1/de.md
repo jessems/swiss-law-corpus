@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "372.1"
 title: "Gesetz über Elternschaftsbeiträge"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/372.1/versions/2326/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/372.1/versions/3677/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14777"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Elternschaftsbeiträge\*
 
 (GEB)
 
-vom 05.12.1985 (Stand 01.01.2018)
+vom 05.12.1985 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -67,7 +67,8 @@ als Gesetz:[^2]
 - e) Kapitalerträge;
 - f) Mutterschaftsentschädigungen und andere Sozialversicherungsleistungen;
 - g) Erwerbsersatzleistungen;
-- h) ein Zehntel des Reinvermögens, soweit es für ordentliche Ergänzungsleistungen anrechenbar ist.
+- h)\* ein Zehntel des Reinvermögens, soweit es für ordentliche Ergänzungsleistungen anrechenbar ist;
+- i)\* Prämienverbilligungen nach Art. 12 Abs. 4 des Einführungsgesetzes zur Bundesgesetzgebung über die Krankenversicherung vom 9. November 1995[^5].
 
 <sup>3</sup> Der Betrag wird herabgesetzt um:
 
@@ -76,7 +77,7 @@ als Gesetz:[^2]
 
 ###### Art. 3<sup>bis</sup>\* b) Globaleinkommen
 
-<sup>1</sup> Lebt der anspruchsberechtigte Elternteil mit dem Kind in Wohn- und Wirtschaftsgemeinschaft mit Dritten zusammen und trifft die Wohnpartner keine familienrechtliche Leistungspflicht, so sind wenigstens drei Fünftel des nach den Bestimmungen über die Alters- und Hinterlassenenversicherung[^5] für alleinstehende Familienmitglieder massgebenden Globaleinkommens anzurechnen.\*
+<sup>1</sup> Lebt der anspruchsberechtigte Elternteil mit dem Kind in Wohn- und Wirtschaftsgemeinschaft mit Dritten zusammen und trifft die Wohnpartner keine familienrechtliche Leistungspflicht, so sind wenigstens drei Fünftel des nach den Bestimmungen über die Alters- und Hinterlassenenversicherung[^6] für alleinstehende Familienmitglieder massgebenden Globaleinkommens anzurechnen.\*
 
 ###### Art. 4\* Bemessungsperiode
 
@@ -102,9 +103,9 @@ als Gesetz:[^2]
 
 ###### Art. 8\* Zuständigkeit
 
-<sup>1</sup> Die Wohnsitzgemeinde[^6] des anspruchsberechtigten Elternteils richtet die Beiträge aus.[^7]\*
+<sup>1</sup> Die Wohnsitzgemeinde[^7] des anspruchsberechtigten Elternteils richtet die Beiträge aus.[^8]\*
 
-<sup>2</sup> Die politische Gemeinde kann diese Aufgabe einer öffentlichen oder privaten sozialen Beratungsstelle[^8] übertragen.
+<sup>2</sup> Die politische Gemeinde kann diese Aufgabe einer öffentlichen oder privaten sozialen Beratungsstelle[^9] übertragen.
 
 ###### Art. 8<sup>bis</sup>\* Auszahlung an Dritte
 
@@ -121,7 +122,7 @@ als Gesetz:[^2]
 <sup>1</sup> Kein Anspruch auf Beiträge besteht, wenn der anspruchsberechtigte Elternteil:\*
 
 - a)\* bei der Geburt den Wohnsitz nicht im Kanton St.Gallen hatte;
-- b)\* die erforderlichen Auskünfte[^9] vorenthält;
+- b)\* die erforderlichen Auskünfte[^10] vorenthält;
 - c)\* Sozialhilfe bezieht.
 
 ###### Art. 11 Rückerstattung
@@ -132,11 +133,11 @@ als Gesetz:[^2]
 
 <sup>1</sup> Die Wohnsitzgemeinde kann den Eltern nach Ablauf der Beitragsdauer auf Gesuch hin und bis zur Schulpflicht des Kindes weitere Beiträge zur Verhinderung einer Notlage ausrichten.
 
-###### Art. 12 [^10]
+###### Art. 12 [^11]
 
 ###### Art. 13 Vollzugsvorschriften
 
-<sup>1</sup> Der Regierungsrat erlässt durch Verordnung[^11] Vorschriften über das Verfahren.
+<sup>1</sup> Der Regierungsrat erlässt durch Verordnung[^12] Vorschriften über das Verfahren.
 
 ###### Art. 14 Anpassung an veränderte Verhältnisse
 
@@ -146,7 +147,7 @@ als Gesetz:[^2]
 
 ###### Art. 15 Vollzugsbeginn
 
-<sup>1</sup> Der Regierungsrat bestimmt den Vollzugsbeginn dieses Gesetzes.[^12]
+<sup>1</sup> Der Regierungsrat bestimmt den Vollzugsbeginn dieses Gesetzes.[^13]
 
 nGS 34–108
 
@@ -172,6 +173,8 @@ nGS 34–108
 | Art. 3, Abs. 1, a) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 3, Abs. 1, b) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 3, Abs. 2, b) | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
+| Art. 3, Abs. 2, h) | geändert | 2024-030 | 25.06.2024 | 01.01.2026 |
+| Art. 3, Abs. 2, i) | eingefügt | 2024-030 | 25.06.2024 | 01.01.2026 |
 | Art. 3, Abs. 3, 1. | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 3, Abs. 3, 2. | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 3<sup>bis</sup> | eingefügt | 27–85 | 12.11.1992 | *keine Angabe* |
@@ -237,16 +240,19 @@ nGS 34–108
 | 25.04.2017 | 01.01.2018 | Art. 10, Abs. 1, b) | geändert | 2017-064 |
 | 25.04.2017 | 01.01.2018 | Art. 10, Abs. 1, c) | eingefügt | 2017-064 |
 | 25.04.2017 | 01.01.2018 | Art. 11a | eingefügt | 2017-064 |
+| 25.06.2024 | 01.01.2026 | Art. 3, Abs. 2, h) | geändert | 2024-030 |
+| 25.06.2024 | 01.01.2026 | Art. 3, Abs. 2, i) | eingefügt | 2024-030 |
 
 [^1]: ABl 1985, 259.
 [^2]: Abgekürzt GEB. Vom Grossen Rat erlassen am 23. Oktober 1985; nach unbenützter Referendumsfrist rechtsgültig geworden am 5. Dezember 1985; in Vollzug ab 1. Juli 1986.
 [^3]: Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004, SR 211.231.
 [^4]: Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare vom 18. Juni 2004, SR 211.231.
-[^5]: eidgV über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947, SR 831.101.
-[^6]: Vgl. Art. 4 und 5 der VV zum GEB, sGS 372.11; Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
-[^7]: Vgl. Art. 1 Abs. 1 der VV zum GEB, sGS 372.11.
-[^8]: Vgl. Art. 1 Abs. 2 der VV zum GMB, sGS 372.11.
-[^9]: Vgl. Art. 2 der VV zum GEB, sGS 372.11.
-[^10]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^11]: VV zum GMB, sGS 372.11.
-[^12]: 1. Juli 1986; vgl. Art. 6 VV zum GMB, sGS 372.11.
+[^5]: sGS 331.11.
+[^6]: eidgV über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947, SR 831.101.
+[^7]: Vgl. Art. 4 und 5 der VV zum GEB, sGS 372.11; Art. 23 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907, SR 210.
+[^8]: Vgl. Art. 1 Abs. 1 der VV zum GEB, sGS 372.11.
+[^9]: Vgl. Art. 1 Abs. 2 der VV zum GMB, sGS 372.11.
+[^10]: Vgl. Art. 2 der VV zum GEB, sGS 372.11.
+[^11]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^12]: VV zum GMB, sGS 372.11.
+[^13]: 1. Juli 1986; vgl. Art. 6 VV zum GMB, sGS 372.11.
