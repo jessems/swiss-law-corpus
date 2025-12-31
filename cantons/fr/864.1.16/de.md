@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "864.1.16"
 title: "Beschluss betreffend die Verwaltungsgebühren für Bewilligungen und Genehmigungen in Anwendung der Gesetzgebung über die Arbeit in der Industrie, im Gewerbe und im Handel"
 lang: "de"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/864.1.16/versions/7442/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/864.1.16/versions/8355/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5825"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss betreffend die Verwaltungsgebühren für Bewilligungen und Genehmigungen in Anwendung der Gesetzgebung über die Arbeit in der Industrie, im Gewerbe und im Handel
 
-vom 03.03.1975 (Fassung in Kraft getreten am 01.01.2003)
+vom 03.03.1975 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -45,7 +45,7 @@ beschliesst:
   -  Bauvolumen 5000–19'999 m³:
   -  Bauvolumen 20'000–79'999 m³:
   -  Bauvolumen 80'000 m³ und mehr:
-- b) Betriebsbewilligung (Art. 7 ArG): 50 % der für die Plangenehmigung festgesetzten Gebühr, mindestens jedoch 80 Franken.
+- b) Betriebsbewilligung (Art. 7 ArG): 50 % der für die Plangenehmigung festgesetzten Gebühr, mindestens jedoch 100 Franken.
 - c) …
 - d) Nachtarbeit (Art. 17 ArG und Art. 40 ArGV 1) (vorübergehend, dauernd oder regelmässig wiederkehrend):
   -  bis 7 Nächte:
@@ -57,12 +57,12 @@ beschliesst:
   -  bis 7 Tage:
   -  ab 8 Tagen:
 - g) …
-- h) Ununterbrochene Arbeit (Art. 25 ArG) für die Dauer von 3 Monaten: Fr. 200. Diese Gebühr gilt bei Beschäftigung von bis zu 10 Personen; sie erhöht sich um 10 Franken für jeden Arbeitnehmer, höchstens jedoch um 400 Franken.
-- i) Bewilligung für die Beschäftigung Jugendlicher unter 15 Jahren (Art. 30 ArG): 20 Franken je Jugendlichen.
+- h) Ununterbrochene Arbeit (Art. 25 ArG) für die Dauer von 3 Monaten: Fr. 250. Diese Gebühr gilt bei Beschäftigung von bis zu 10 Personen; sie erhöht sich um 10 Franken für jeden weiteren Arbeitnehmer, höchstens jedoch um 500 Franken.
+- i) Bewilligung für die Beschäftigung Jugendlicher unter 15 Jahren (Art. 30 ArG): 25 Franken je Jugendlichen.
 
 ###### Art. 2
 
-<sup>1</sup> Die Stelle für den Arbeitnehmerschutz beim Amt für den Arbeitsmarkt erhebt für jede Bewilligung zur Aufstellung und Inbetriebnahme von Druckluftgefässen und Dampfkesselanlagen eine Gebühr von 200 Franken pro Einrichtung.
+<sup>1</sup> Die Stelle für den Arbeitnehmerschutz beim Amt für den Arbeitsmarkt erhebt für jede Bewilligung zur Aufstellung und Inbetriebnahme von Druckluftgefässen und Dampfkesselanlagen eine Gebühr von 250 Franken pro Einrichtung.
 
 ###### Art. 2<sup>bis</sup>
 
@@ -102,6 +102,23 @@ BL/AGS 1975 f 27 / d 27
 | 05.03.2002 | Art. 2<sup>bis</sup> | geändert | 01.03.2002 | 2002_025 |
 | 08.04.2003 | Art. 2 | geändert | 01.01.2003 | 2003_054 |
 | 08.04.2003 | Art. 2<sup>bis</sup> | geändert | 01.01.2003 | 2003_054 |
+| 15.12.2025 | Art. 1 Abs. 1, a), 1. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, a), 2. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, a), 3. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, a), 4. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, a), 5. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, b) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, d), 1. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, d), 2. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, e), 1. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, e), 2. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, f), 1. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, f), 2. | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, h) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 Abs. 1, i) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 Abs. 1 | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2<sup>bis</sup> Abs. 1, a) | geändert | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2<sup>bis</sup> Abs. 1, b) | geändert | 01.01.2026 | 2025_109 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -111,11 +128,28 @@ BL/AGS 1975 f 27 / d 27
 | Art. 1 | geändert | 11.01.1983 | 01.02.1983 | BL/AGS 1983 f 14 / d 15 |
 | Art. 1 | geändert | 23.12.1991 | 01.01.1992 | BL/AGS 1991 f 900 / d 915 |
 | Art. 1 | geändert | 05.03.2002 | 01.03.2002 | 2002_025 |
+| Art. 1 Abs. 1, a), 1. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, a), 2. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, a), 3. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, a), 4. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, a), 5. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, b) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, d), 1. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, d), 2. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, e), 1. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, e), 2. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, f), 1. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, f), 2. | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, h) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 Abs. 1, i) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 2 | geändert | 11.01.1983 | 01.02.1983 | BL/AGS 1983 f 14 / d 15 |
 | Art. 2 | geändert | 23.12.1991 | 01.01.1992 | BL/AGS 1991 f 900 / d 915 |
 | Art. 2 | geändert | 18.12.2001 | 01.01.2002 | 2002_005 |
 | Art. 2 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 2 Abs. 1 | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 2<sup>bis</sup> | eingefügt | 23.12.1991 | 01.01.1992 | BL/AGS 1991 f 900 / d 915 |
 | Art. 2<sup>bis</sup> | geändert | 18.12.2001 | 01.01.2002 | 2002_005 |
 | Art. 2<sup>bis</sup> | geändert | 05.03.2002 | 01.03.2002 | 2002_025 |
 | Art. 2<sup>bis</sup> | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 2<sup>bis</sup> Abs. 1, a) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2<sup>bis</sup> Abs. 1, b) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |

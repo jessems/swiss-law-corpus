@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "864.1.16"
 title: "Beschluss betreffend die Verwaltungsgebühren für Bewilligungen und Genehmigungen in Anwendung der Gesetzgebung über die Arbeit in der Industrie, im Gewerbe und im Handel"
 lang: "fr"
-version: "2003-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/864.1.16/versions/7442/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/864.1.16/versions/8355/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5825"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté fixant les émoluments administratifs pour les autorisations et approbations données en application de la législation sur le travail dans l'industrie, l'artisanat et le commerce
 
-du 03.03.1975 (version entrée en vigueur le 01.01.2003)
+du 03.03.1975 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -45,7 +45,7 @@ Arrête:
   -  volume de la construction 5000–19'999 m³:
   -  volume de la construction 20'000–79'999 m³:
   -  volume de la construction au-dessus de 80'000 m³:
-- b) Autorisation d'exploiter (art. 7 LT): 50 % des émoluments fixés pour l'approbation des plans, mais au minimum 80 francs
+- b) Autorisation d'exploiter (art. 7 LT): 50 % des émoluments fixés pour l'approbation des plans, mais au minimum 100 francs.
 - c) …
 - d) Travail de nuit (art. 17 LT et art. 40 OLT1) (temporaire, régulier ou périodique):
   -  jusqu'à 7 nuits:
@@ -57,12 +57,12 @@ Arrête:
   -  jusqu'à 7 jours:
   -  à partir de 8 jours:
 - g) …
-- h) Travail continu (art. 25 LT) pour une durée de trois mois: Fr. 200. Cet émolument est applicable jusqu'à concurrence de l'occupation de 10 travailleurs; il est majoré de 10 francs pour chaque travailleur en sus, mais au maximum de 400 francs.
-- i) Autorisation d'occuper des jeunes gens de moins de 15 ans (art. 30 LT): 20 francs par enfant.
+- h) Travail continu (art. 25 LT) pour une durée de trois mois: Fr. 250. Cet émolument est applicable jusqu'à concurrence de l'occupation de 10 travailleurs; il est majoré de 10 francs pour chaque travailleur en sus, mais au maximum de 500 francs;
+- i) Autorisation d'occuper des jeunes gens de moins de 15 ans (art. 30 LT): 25 francs par enfant.
 
 ###### Art. 2
 
-<sup>1</sup> Le Service public de l'emploi, par sa structure chargée de la protection des travailleurs, perçoit pour toute autorisation d'installer et d'exploiter des générateurs de vapeur et des récipients sous pression un émolument (par installation) de 200 francs.
+<sup>1</sup> Le Service public de l'emploi, par sa structure chargée de la protection des travailleurs, perçoit pour toute autorisation d'installer et d'exploiter des générateurs de vapeur et des récipients sous pression un émolument (par installation) de 250 francs.
 
 ###### Art. 2<sup>bis</sup>
 
@@ -102,6 +102,23 @@ BL/AGS 1975 f 27 / d 27
 | 05.03.2002 | Art. 2<sup>bis</sup> | modifié | 01.03.2002 | 2002_025 |
 | 08.04.2003 | Art. 2 | modifié | 01.01.2003 | 2003_054 |
 | 08.04.2003 | Art. 2<sup>bis</sup> | modifié | 01.01.2003 | 2003_054 |
+| 15.12.2025 | Art. 1 al. 1, a), 1. | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 al. 1, a), 2. | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 al. 1, a), 3. | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 al. 1, a), 4. | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 al. 1, a), 5. | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 al. 1, b) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 al. 1, d), 1. | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 al. 1, d), 2. | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 al. 1, e), 1. | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 al. 1, e), 2. | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 al. 1, f), 1. | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 al. 1, f), 2. | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 al. 1, h) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 1 al. 1, i) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2 al. 1 | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2<sup>bis</sup> al. 1, a) | modifié | 01.01.2026 | 2025_109 |
+| 15.12.2025 | Art. 2<sup>bis</sup> al. 1, b) | modifié | 01.01.2026 | 2025_109 |
 
 # Tableau des modifications – Par article
 
@@ -111,11 +128,28 @@ BL/AGS 1975 f 27 / d 27
 | Art. 1 | modifié | 11.01.1983 | 01.02.1983 | BL/AGS 1983 f 14 / d 15 |
 | Art. 1 | modifié | 23.12.1991 | 01.01.1992 | BL/AGS 1991 f 900 / d 915 |
 | Art. 1 | modifié | 05.03.2002 | 01.03.2002 | 2002_025 |
+| Art. 1 al. 1, a), 1. | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 al. 1, a), 2. | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 al. 1, a), 3. | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 al. 1, a), 4. | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 al. 1, a), 5. | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 al. 1, b) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 al. 1, d), 1. | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 al. 1, d), 2. | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 al. 1, e), 1. | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 al. 1, e), 2. | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 al. 1, f), 1. | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 al. 1, f), 2. | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 al. 1, h) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 1 al. 1, i) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 2 | modifié | 11.01.1983 | 01.02.1983 | BL/AGS 1983 f 14 / d 15 |
 | Art. 2 | modifié | 23.12.1991 | 01.01.1992 | BL/AGS 1991 f 900 / d 915 |
 | Art. 2 | modifié | 18.12.2001 | 01.01.2002 | 2002_005 |
 | Art. 2 | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 2 al. 1 | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 2<sup>bis</sup> | introduit | 23.12.1991 | 01.01.1992 | BL/AGS 1991 f 900 / d 915 |
 | Art. 2<sup>bis</sup> | modifié | 18.12.2001 | 01.01.2002 | 2002_005 |
 | Art. 2<sup>bis</sup> | modifié | 05.03.2002 | 01.03.2002 | 2002_025 |
 | Art. 2<sup>bis</sup> | modifié | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 2<sup>bis</sup> al. 1, a) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
+| Art. 2<sup>bis</sup> al. 1, b) | modifié | 15.12.2025 | 01.01.2026 | 2025_109 |
