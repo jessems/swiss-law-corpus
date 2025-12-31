@@ -3,19 +3,15 @@ jurisdiction: "UR"
 number: "40.3111"
 title: "Verordnung zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2024-02-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.3111/versions/1036/show_as_json"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/263497/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17783"
-format: "lexwork"
+format: "pdf-tagged"
 ---
 
-40.3111
+Verordnung zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung, KJSV)
 
-Verordnung<br>zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel
-
-(Jagdverordnung, KJSV)
-
-Vom 14.12.1988 (Stand 01.02.2024)
+Vom 14. Dezember 1988 (Stand 1. Januar 2026)
 
 Der Landrat des Kantons Uri,
 
@@ -23,13 +19,13 @@ gestützt auf Artikel 25 des Bundesgesetzes vom 20. Juni 1986 über die Jagd und
 
 beschliesst:
 
-# 1 Zweck und Gegenstand
+1 Zweck und Gegenstand
 
 ###### Artikel 1
 
 <sup>1</sup> Diese Verordnung vollzieht und ergänzt das Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel und die darauf gestützten Rechtserlasse des Bundes.
 
-# 2 Jagdberechtigung
+2 Jagdberechtigung
 
 ###### Artikel 1a \* Grundsatz
 
@@ -44,7 +40,7 @@ beschliesst:
 - a) \* Schweizerbürgerin oder Schweizerbürger ist oder als ausländische Staatsbürgerin oder ausländischer Staatsbürger im Kanton Uri wohnt
 - b) \* das 19. Altersjahr erfüllt hat oder im gleichen Jahr erfüllen wird und urteilsfähig ist
 - c) einen gültigen Jagdfähigkeitsausweis des Kantons Uri oder eines Gegenrechtskantons besitzt
-- d) \* …
+- d) \*…
 - e) eine den Vorschriften des Bundesrechts genügende Haftpflichtversicherung abgeschlossen hat
 - f) keinen Ausschlussgrund erfüllt
 - g) \* den erforderlichen Schiessnachweis erbringt
@@ -54,21 +50,21 @@ beschliesst:
 <sup>1</sup> Von der Jagdberechtigung ausgeschlossen ist:
 
 - 1. solange der Ausschlussgrund besteht, wer
-  -  wegen körperlicher oder geistiger Beeinträchtigung für eine weidgerechte Jagdausübung und Waffenhandhabung keine Gewähr bietet
-  -  im straf- oder im stationären Massnahmenvollzug steht oder daraus bedingt entlassen wurde
-  -  im Kanton Uri eine Jagdrechtsverletzung begangen hat und die darauf gestützten fälligen Bussen, Kosten, Gebühren, Entschädigungen und dergleichen nicht bezahlt hat
-  -  aufgrund eines nach Waffengesetzgebung ergangenen richterlichen oder behördlichen Entscheids keine Waffen besitzen, erwerben oder tragen darf oder dessen Waffen beschlagnahmt worden sind
+  - a) wegen körperlicher oder geistiger Beeinträchtigung für eine weidgerechte Jagdausübung und Waffenhandhabung keine Gewähr bietet
+  - b) im straf- oder im stationären Massnahmenvollzug steht oder daraus bedingt entlassen wurde
+  - c) im Kanton Uri eine Jagdrechtsverletzung begangen hat und die darauf gestützten fälligen Bussen, Kosten, Gebühren, Entschädigungen und dergleichen nicht bezahlt hat
+  - d) aufgrund eines nach Waffengesetzgebung ergangenen richterlichen oder behördlichen Entscheids keine Waffen besitzen, erwerben oder tragen darf oder dessen Waffen beschlagnahmt worden sind
 - 2. für fünf Jahre, wer wegen vorsätzlicher Tierquälerei zu einer Freiheitsstrafe von mindestens vier Monaten oder einer Geldstrafe von mindestens 120 Tagessätzen verurteilt worden ist
 - 3. für drei Jahre, wer
-  -  wegen vorsätzlicher Tierquälerei zu einer Freiheitsstrafe von mindestens drei Monaten oder einer Geldstrafe von mindestens 90 Tagessätzen verurteilt worden ist
-  -  wegen fahrlässiger Tierquälerei zu einer Geldstrafe von mindestens 90 Tagessätzen verurteilt worden ist
-  -  wegen eines Jagdvergehens zu einer Freiheitsstrafe von mindestens drei Monaten, einer Geldstrafe von mindestens 90 Tagessätzen oder einer Busse von mindestens 10'000 Franken verurteilt worden ist. Handelt es sich um eine wiederholte Verurteilung innert fünf Jahren, gilt dieser Ausschlussgrund bereits bei einer Verurteilung zu einer Freiheitsstrafe von mindestens einem Monat, einer Geldstrafe von mindestens 30 Tagessätzen oder einer Busse von mindestens 3'000 Franken
-  -  wegen einer Übertretung von Jagdvorschriften zu einer Busse von mindestens 10'000 Franken verurteilt worden ist. Handelt es sich um eine wiederholte Verurteilung innert fünf Jahren, gilt dieser Ausschlussgrund bereits bei einer Verurteilung zu einer Busse von mindestens 3'000 Franken
+  - a) wegen vorsätzlicher Tierquälerei zu einer Freiheitsstrafe von mindestens drei Monaten oder einer Geldstrafe von mindestens 90 Tagessätzen verurteilt worden ist
+  - b) wegen fahrlässiger Tierquälerei zu einer Geldstrafe von mindestens 90 Tagessätzen verurteilt worden ist
+  - c) wegen eines Jagdvergehens zu einer Freiheitsstrafe von mindestens drei Monaten, einer Geldstrafe von mindestens 90 Tagessätzen oder einer Busse von mindestens 10'000 Franken verurteilt worden ist. Handelt es sich um eine wiederholte Verurteilung innert fünf Jahren, gilt dieser Ausschlussgrund bereits bei einer Verurteilung zu einer Freiheitsstrafe von mindestens einem Monat, einer Geldstrafe von mindestens 30 Tagessätzen oder einer Busse von mindestens 3'000 Franken
+  - d) wegen einer Übertretung von Jagdvorschriften zu einer Busse von mindestens 10'000 Franken verurteilt worden ist. Handelt es sich um eine wiederholte Verurteilung innert fünf Jahren, gilt dieser Ausschlussgrund bereits bei einer Verurteilung zu einer Busse von mindestens 3'000 Franken
 - 4. für ein Jahr, wer
-  -  wegen Tierquälerei zu einer Freiheitsstrafe oder einer Geldstrafe verurteilt worden ist
-  -  wegen eines Jagdvergehens zu einer Freiheitsstrafe, einer Geldstrafe oder einer Busse von mindestens 1'000 Franken verurteilt worden ist
-  -  wegen einer Übertretung von Jagdvorschriften zu einer Busse von mindestens 1'000 Franken verurteilt worden ist
-  -  die Abschusskarte innert gesetzter Frist und trotz schriftlicher Mahnung nicht abgegeben hat
+  - a) wegen Tierquälerei zu einer Freiheitsstrafe oder einer Geldstrafe verurteilt worden ist
+  - b) wegen eines Jagdvergehens zu einer Freiheitsstrafe, einer Geldstrafe oder einer Busse von mindestens 1'000 Franken verurteilt worden ist
+  - c) wegen einer Übertretung von Jagdvorschriften zu einer Busse von mindestens 1'000 Franken verurteilt worden ist
+  - d) die Abschusskarte innert gesetzter Frist und trotz schriftlicher Mahnung nicht abgegeben hat
 
 ###### Artikel 4 Jagdfähigkeitsausweis
 
@@ -92,7 +88,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat bezeichnet die Waffenkontrollstelle. Er regelt die Waffenkontrolle und das Verfahren in einem Reglement (RB 40.3154).
 
-# 3 Jagdpatentarten \*
+3 Jagdpatentarten \*
 
 ###### Artikel 6 Patentsystem
 
@@ -134,31 +130,31 @@ beschliesst:
 <sup>1</sup> Die Patentgebühr beträgt:
 
 - a) für die allgemeine Jagd (Hochwild mit Gämse und Niederwild):
-  -  für Personen mit Wohnsitz im Kanton Uri:
-  -  für Schweizerbürgerinnen und Schweizerbürger, die während mindestens zehn Jahren im Kanton Uri gewohnt haben:
-  -  für andere Schweizerbürgerinnen und Schweizerbürger:
+  - 1. für Personen mit Wohnsitz im Kanton Uri: 650 Franken
+  - 2. für Schweizerbürgerinnen und Schweizerbürger, die während mindestens zehn Jahren im Kanton Uri gewohnt haben: 1'180 Franken
+  - 3. für andere Schweizerbürgerinnen und Schweizerbürger: 2'810 Franken
 - b) für die allgemeine Jagd (Hochwild ohne Gämse und Niederwild):
-  -  für Personen mit Wohnsitz im Kanton Uri:
-  -  für Schweizerbürgerinnen und Schweizerbürger, die während mindestens zehn Jahren im Kanton Uri gewohnt haben:
-  -  für andere Schweizerbürgerinnen und Schweizerbürger:
+  - 1. für Personen mit Wohnsitz im Kanton Uri: 500 Franken
+  - 2. für Schweizerbürgerinnen und Schweizerbürger, die während mindestens zehn Jahren im Kanton Uri gewohnt haben: 880 Franken
+  - 3. für andere Schweizerbürgerinnen und Schweizerbürger: 2'510 Franken
 - c) für die Hochwildjagd (mit Gämse):
-  -  Personen mit Wohnsitz im Kanton Uri:
-  -  für Schweizerbürgerinnen und Schweizerbürger, die während mindestens zehn Jahren im Kanton Uri gewohnt haben:
-  -  für andere Schweizerbürgerinnen und Schweizerbürger:
+  - 1. Personen mit Wohnsitz im Kanton Uri: 490 Franken
+  - 2. für Schweizerbürgerinnen und Schweizerbürger, die während mindestens zehn Jahren im Kanton Uri gewohnt haben: 880 Franken
+  - 3. für andere Schweizerbürgerinnen und Schweizerbürger: 1'700 Franken
 - d) für die Hochwildjagd (ohne Gämse):
-  -  Personen mit Wohnsitz im Kanton Uri:
-  -  für Schweizerbürgerinnen und Schweizerbürger, die während mindestens zehn Jahren im Kanton Uri gewohnt haben:
-  -  für andere Schweizerbürgerinnen und Schweizerbürger:
+  - 1. Personen mit Wohnsitz im Kanton Uri: 290 Franken
+  - 2. für Schweizerbürgerinnen und Schweizerbürger, die während mindestens zehn Jahren im Kanton Uri gewohnt haben: 580 Franken
+  - 3. für andere Schweizerbürgerinnen und Schweizerbürger: 1'400 Franken
 - e) für die Niederwildjagd:
-  -  für Personen mit Wohnsitz im Kanton Uri:
-  -  für Schweizerbürgerinnen und Schweizerbürger, die während mindestens zehn Jahren im Kanton Uri gewohnt haben:
-  -  für andere Schweizerbürgerinnen und Schweizerbürger:
+  - 1. für Personen mit Wohnsitz im Kanton Uri: 320 Franken
+  - 2. für Schweizerbürgerinnen und Schweizerbürger, die während mindestens zehn Jahren im Kanton Uri gewohnt haben: 590 Franken
+  - 3. für andere Schweizerbürgerinnen und Schweizerbürger: 1'670 Franken
 - f) für die Passjagd:
-  -  für Personen mit Wohnsitz im Kanton Uri:
-  -  für Schweizerbürgerinnen und Schweizerbürger, die während mindestens zehn Jahren im Kanton Uri gewohnt haben:
-  -  für andere Schweizerbürgerinnen und Schweizerbürger:
-- g) für die Wasserwildjagd:
-- h) für die Hegejagd auf Steinwild:
+  - 1. für Personen mit Wohnsitz im Kanton Uri: 70 Franken
+  - 2. für Schweizerbürgerinnen und Schweizerbürger, die während mindestens zehn Jahren im Kanton Uri gewohnt haben: 130 Franken
+  - 3. für andere Schweizerbürgerinnen und Schweizerbürger: 340 Franken
+- g) für die Wasserwildjagd: 120 Franken
+- h) für die Hegejagd auf Steinwild: 100 Franken
 
 <sup>2</sup> Für jeden zur Jagd verwendeten Hund ist eine Gebühr von 110 Franken zu bezahlen. Gebührenfrei sind geprüfte Schweisshunde, die vom zuständigen Amt [^4] anerkannt werden.
 
@@ -182,7 +178,7 @@ beschliesst:
 
 <sup>1</sup> Die Patentausgabestelle [^5] veröffentlicht für jede Jagdperiode im Amtsblatt die Frist, innert welcher die Patente ausgegeben werden, und ein Verzeichnis der patentierten Jäger.
 
-# 4 Jagdplanung
+4 Jagdplanung
 
 ###### Artikel 13
 
@@ -194,7 +190,7 @@ beschliesst:
 
 <sup>4</sup> Die Regulierung des Wilds geschieht nach wildbiologischen Zielsetzungen. \*
 
-# 5 Ausübung der Jagd
+5 Ausübung der Jagd
 
 ###### Artikel 13a \* Jagd und Jagdausübung
 
@@ -236,11 +232,11 @@ beschliesst:
 
 <sup>2</sup> Im Rahmen von Absatz 1 sind die Jagdzeiten in folgenden Zeiträumen anzusetzen: \*
 
-- a) Hochwildjagd:
-- b) Niederwildjagd:
-- c) \* Passjagd:
-- d) \* Wasserwildjagd:
-- e) Hegejagd auf Steinwild:
+- a) Hochwildjagd: 1. September bis 31. Dezember
+- b) Niederwildjagd: 1. Oktober bis 30. November
+- c) \* Passjagd: 1. Oktober bis Ende Februar
+- d) \* Wasserwildjagd: 1. Oktober bis 31. Dezember
+- e) Hegejagd auf Steinwild: 1. August bis 30. November
 
 <sup>3</sup> Im Rahmen des Bundesrechts kann die zuständige Direktion[^9] die Jagdzeiten nach Absatz 2 verlängern oder vorübergehend verkürzen. \*
 
@@ -287,7 +283,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat erlässt ein Reglement über die Ausübung der Jagd (RB 40.3121).
 
-# 6 Wildschutz
+6 Wildschutz
 
 ###### Artikel 26 Hegemassnahmen
 
@@ -317,7 +313,7 @@ beschliesst:
 
 <sup>5</sup> Der Regierungsrat scheidet Schutzzonen aus und erlässt weitere Schutzmassnahmen.
 
-# 7 Wildschaden
+7 Wildschaden
 
 ###### Artikel 29 \* Selbsthilfe
 
@@ -345,9 +341,11 @@ beschliesst:
 
 ###### Artikel 31 Entschädigung
 
-<sup>1</sup> Der Kanton entschädigt angemessen den Schaden, den jagdbare Tierarten an Wald, landwirtschaftlichen Kulturen und Nutztieren anrichten. Bei Schäden, den bestimmte geschützte Tierarten verursachen, übernimmt er die Restkosten im Sinne des Bundesrechts.
+<sup>1</sup> Der Kanton entschädigt angemessen den Schaden, den jagdbare Tierarten an Wald, landwirtschaftlichen Kulturen und Nutztieren anrichten, sofern die zumutbaren Selbsthilfemassnahmen zur Verhütung des Schadens getroffen worden sind. \*
 
-<sup>2</sup> Die Entschädigung wird nur soweit geleistet, als der Geschädigte die zumutbaren Selbsthilfemassnahmen zur Verhütung des Schadens getroffen hat und als es sich nicht um Bagatellschäden handelt.
+<sup>2</sup> Bei Schäden, den bestimmte geschützte Tierarten verursachen, übernimmt der Kanton die Restkosten im Sinne des Bundesrechts. Leistet der Bund keine Entschädigung, übernimmt der Kanton die Kosten vollständig, sofern die Schutzmassnahmen gemäss Direktzahlungsverordnung (SR 910.13) umgesetzt sind. \*
+
+<sup>3</sup> Bagatellschäden bis 100 Franken werden nicht entschädigt. \*
 
 ###### Artikel 32 Wildschadenfonds
 
@@ -367,7 +365,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat erlässt ein Reglement über die Selbsthilfe, die Verhütung und die Entschädigung von Wildschaden (RB 40.3161).
 
-# 8 Information und Ausbildung
+8 Information und Ausbildung
 
 ###### Artikel 34 Information
 
@@ -377,7 +375,7 @@ beschliesst:
 
 <sup>1</sup> Die zuständige Direktion[^15] sorgt für die Aus- und Weiterbildung der Jagdaufsichtsorgane und fördert jene der Jäger.
 
-# 9 Organisation, Aufsicht und Vollzug
+9 Organisation, Aufsicht und Vollzug
 
 ###### Artikel 36 Regierungsrat
 
@@ -387,15 +385,15 @@ beschliesst:
 
 - a) die Schonzeiten zu verlängern oder vorübergehend zu verkürzen oder die Liste der jagdbaren Arten einzuschränken (Artikel 5 Absatz 4 und 5 JSG)
 - b) zu bewilligen, dass jagdbare Tiere ausgesetzt werden (Artikel 6 Absatz 1 JSG)
-- c) \* …
+- c) \*…
 - d) Massnahmen anzuordnen zum Schutz der wildlebenden Säugetiere und Vögel vor Störung und zum Schutz der Muttertiere und Jungtiere während der Jagd sowie der Altvögel während der Brutzeit (Artikel 7 Absatz 4 und 5 JSG)
 - e) weitere Jagdbanngebiete und Vogelreservate auszuscheiden (Artikel 11 Absatz 4 JSG)
 - f) Massnahmen zu treffen zur Verhütung von Wildschaden (Artikel 12 Absatz 1 JSG)
-- g) \* …
+- g) \*…
 - h) Massnahmen zur Verringerung des Tierbestandes zu treffen (Artikel 12 Absatz 4 JSG)
 - i) die Entschädigung von Wildschaden zu regeln (Artikel 13 Absatz 2 JSG)
 - k) die Verwendung weiterer Hilfsmittel zu verbieten (Artikel 2 Absatz 3 JSV)
-- l) \* …
+- l) \*…
 - m) \* zuzustimmen, dass früher einheimische Tierarten ausgesetzt werden (Art. 8 Abs. 1 JSV)
 - n) \* zuzustimmen, dass geschützte Tierarten ausgesetzt werden (Artikel 8 Absatz 2 JSV)
 
@@ -418,15 +416,21 @@ beschliesst:
 <sup>3</sup> In Ausführung des Bundesrechts hat die zuständige Direktion[^19]:
 
 - a) dem Bundesdepartement die jährliche Abschussplanung vorzulegen (Artikel 7 Absatz 3 JSG)
-- a<sup>bis</sup>) \* den Abschuss von geschützten Tieren anzuordnen (Artikel 7 Absatz 2 JSG)
+
+a<sup>bis</sup>) \* den Abschuss von geschützten Tieren anzuordnen (Artikel 7 Absatz 2 JSG)
+
 - b) die Bewilligung zu erteilen, um geschützte Tiere zu halten (Artikel 10 Absatz 1 JSG)
 - c) den Abschuss von jagdbaren Tieren in den Jagdbanngebieten und Vogelreservaten zuzulassen (Artikel 11 Absatz 5 JSG)
-- c<sup>bis</sup>) \* Massnahmen anzuordnen gegen einzelne schadenstiftende, geschützte oder jagdbare Tiere (Artikel 12 Absatz 2 JSG)
+
+c<sup>bis</sup>) \* Massnahmen anzuordnen gegen einzelne schadenstiftende, geschützte oder jagdbare Tiere (Artikel 12 Absatz 2 JSG)
+
 - d) die Bevölkerung über die Lebensweise der wildlebenden Tiere, ihre Bedürfnisse und ihren Schutz ausreichend zu informieren (Artikel 14 Absatz 1 JSG)
 - e) die Aus- und Weiterbildung der Wildschutzorgane und der Jäger zu regeln (Artikel 14 Absatz 2 JSG)
 - f) Ausnahmebewilligungen zu erteilen, die jagdbare Tiere betreffen (Artikel 14 Absatz 3 JSG)
 - g) speziell ausgebildeten Angehörigen der Jagdpolizei oder Jägern die Verwendung verbotener Hilfsmittel zu gestatten (Artikel 3 Absatz 1 JSV)
-- g<sup>bis</sup>) \* befristete Massnahmen zu treffen, um den Bestand geschützter Tierarten zu regeln (Artikel 4 Absatz 1 JSV)
+
+g<sup>bis</sup>) \* befristete Massnahmen zu treffen, um den Bestand geschützter Tierarten zu regeln (Artikel 4 Absatz 1 JSV)
+
 - h) \* Massnahmen zu treffen, damit sich fremdländische Tiere nicht ausbreiten und vermehren (Artikel 8<sup>bis</sup> Absatz 5 JSV)
 - i) die Zustimmung zu erteilen, wenn das Bundesamt zur Unterstützung von wissenschaftlichen Untersuchungen Organe der Jagdaufsicht oder Jagdberechtigte beiziehen will (Artikel 11 Absatz 3 JSV)
 - k) Aktionen zur Markierung jagdbarer Säugetiere und Vögel zu bewilligen (Artikel 13 Absatz 1 JSV)
@@ -486,7 +490,7 @@ beschliesst:
 
 <sup>2</sup> Über die Trophäe (Schalenwild) oder das Fallwild (Vögel, Kleinsäugetiere) kann die Finderin oder der Finder verfügen, wenn sie oder er das Fallwild unverzüglich der Wildhut oder Jagdaufsicht vorgewiesen hat. \*
 
-# 10 Strafen und Verwaltungsmassnahmen
+10 Strafen und Verwaltungsmassnahmen
 
 ###### Artikel 44 \* Übertretungen
 
@@ -498,7 +502,7 @@ beschliesst:
 
 ###### Artikel 44a \* Mitteilung
 
-<sup>1</sup> Verurteilungen wegen Jagdvergehen und ‑übertretungen sind der Patentausgabestelle mitzuteilen.
+<sup>1</sup> Verurteilungen wegen Jagdvergehen und -übertretungen sind der Patentausgabestelle mitzuteilen.
 
 ###### Artikel 45 Schadenersatz
 
@@ -512,7 +516,7 @@ beschliesst:
 
 <sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen der Verordnung über die Verwaltungsrechtspflege (RB 2.2345). \*
 
-# 11 Schlussbestimmungen
+11 Schlussbestimmungen
 
 ###### Artikel 47 Vollzug
 
@@ -532,137 +536,141 @@ beschliesst:
 
 <sup>2</sup> Nach der Genehmigung durch den Bundesrat[^27] bestimmt der Regierungsrat, wann sie in Kraft tritt[^28].
 
-AB 23.12.1988
+Änderungstabelle - Nach Beschluss
 
-# Änderungstabelle - Nach Beschluss
+| Beschluss |  | Inkrafttreten |  | Element |  | Änderung |  | CRS Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 14.12.1988 |  | 01.08.1989 |  | Erlass |  | Erstfassung |  | AB 23.12.1988 |  |
+| 15.12.1993 |  | 01.04.1994 |  | Artikel 4 Abs. 2a |  | eingefügt |  | AB 24.12.1993 |  |
+| 15.12.1993 |  | 01.04.1994 |  | Artikel 8 Abs. 4 |  | geändert |  | AB 24.12.1993 |  |
+| 15.12.1993 |  | 01.04.1994 |  | Artikel 14 Abs. 1 |  | geändert |  | AB 24.12.1993 |  |
+| 15.12.1993 |  | 01.04.1994 |  | Artikel 18 Abs. 2, c) |  | geändert |  | AB 24.12.1993 |  |
+| 15.12.1993 |  | 01.04.1994 |  | Artikel 18 Abs. 2, d) |  | geändert |  | AB 24.12.1993 |  |
+| 15.12.1993 |  | 01.04.1994 |  | Artikel 36 Abs. 2, c) |  | aufgehoben |  | AB 24.12.1993 |  |
+| 15.12.1993 |  | 01.04.1994 |  | Artikel 36 Abs. 2, g) |  | aufgehoben |  | AB 24.12.1993 |  |
+| 15.12.1993 |  | 01.04.1994 |  | Artikel 36 Abs. 2, l) |  | aufgehoben |  | AB 24.12.1993 |  |
+| 15.12.1993 |  | 01.04.1994 |  | Artikel 38 Abs. 3, a<sup>bis</sup>) |  | geändert |  | AB 24.12.1993 |  |
+| 15.12.1993 |  | 01.04.1994 |  | Artikel 38 Abs. 3, c<sup>bis</sup>) |  | eingefügt |  | AB 24.12.1993 |  |
+| 15.12.1993 |  | 01.04.1994 |  | Artikel 38 Abs. 3, g<sup>bis</sup>) |  | eingefügt |  | AB 24.12.1993 |  |
+| 15.12.1993 |  | 01.04.1994 |  | Artikel 40 Abs. 2 |  | eingefügt |  | AB 24.12.1993 |  |
+| 15.12.1993 |  | 01.04.1994 |  | Artikel 40 Abs. 3 |  | eingefügt |  | AB 24.12.1993 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Artikel 2 Abs. 1, d) |  | aufgehoben |  | AB 06.10.2000 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Artikel 4 Abs. 2 |  | geändert |  | AB 06.10.2000 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Titel 3 |  | geändert |  | AB 06.10.2000 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Artikel 13a |  | eingefügt |  | AB 06.10.2000 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Artikel 18 Abs. 1 |  | geändert |  | AB 06.10.2000 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Artikel 18 Abs. 3 |  | geändert |  | AB 06.10.2000 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Artikel 19 Abs. 3 |  | geändert |  | AB 06.10.2000 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Artikel 22 |  | totalrevidiert |  | AB 06.10.2000 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Artikel 25 |  | totalrevidiert |  | AB 06.10.2000 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Artikel 32 Abs. 2, e) |  | eingefügt |  | AB 06.10.2000 |  |
+| 27.09.2000 |  | 01.03.2001 |  | Artikel 45 Abs. 2 |  | eingefügt |  | AB 06.10.2000 |  |
+| 20.10.2010 |  | 01.02.2011 |  | Artikel 2 Abs. 1, g) |  | eingefügt |  | AB 29.10.2010 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 1a |  | eingefügt |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 2 Abs. 1 |  | geändert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 2 Abs. 1, a) |  | geändert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 2 Abs. 1, b) |  | geändert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 3 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 5 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 5a |  | eingefügt |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 7 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 9 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 11 Abs. 2 |  | geändert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 13 Abs. 3 |  | geändert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 13 Abs. 4 |  | eingefügt |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 15 Abs. 1 |  | geändert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 15a |  | totalrevidiert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 17 Abs. 1 |  | geändert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 17 Abs. 2 |  | geändert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 18 Abs. 2 |  | geändert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 18 Abs. 2, d) |  | eingefügt |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 26 Abs. 3 |  | eingefügt |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 26 Abs. 4 |  | eingefügt |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 26 Abs. 5 |  | eingefügt |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 28 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 29 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 30 Abs. 3 |  | eingefügt |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 30 Abs. 4 |  | eingefügt |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 36 Abs. 2, m) |  | geändert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 36 Abs. 2, n) |  | geändert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 37 Abs. 2 |  | geändert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 38 Abs. 3, h) |  | geändert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 41 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 43 Abs. 2 |  | geändert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 44 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 44a |  | totalrevidiert |  | AB 13.10.2023 |  |
+| 04.10.2023 |  | 01.02.2024 |  | Artikel 46 Abs. 2 |  | geändert |  | AB 13.10.2023 |  |
+| 24.06.2026 |  | 01.01.2026 |  | Artikel 31 Abs. 1 |  | geändert |  | 2026-21 |  |
+| 24.06.2026 |  | 01.01.2026 |  | Artikel 31 Abs. 2 |  | geändert |  | 2026-21 |  |
+| 24.06.2026 |  | 01.01.2026 |  | Artikel 31 Abs. 3 |  | eingefügt |  | 2026-21 |  |
 
-| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
-|---|---|---|---|---|
-| 14.12.1988 | 01.08.1989 | Erlass | Erstfassung | AB 23.12.1988 |
-| 15.12.1993 | 01.04.1994 | Artikel 4 Abs. 2a | eingefügt | AB 24.12.1993 |
-| 15.12.1993 | 01.04.1994 | Artikel 8 Abs. 4 | geändert | AB 24.12.1993 |
-| 15.12.1993 | 01.04.1994 | Artikel 14 Abs. 1 | geändert | AB 24.12.1993 |
-| 15.12.1993 | 01.04.1994 | Artikel 18 Abs. 2, c) | geändert | AB 24.12.1993 |
-| 15.12.1993 | 01.04.1994 | Artikel 18 Abs. 2, d) | geändert | AB 24.12.1993 |
-| 15.12.1993 | 01.04.1994 | Artikel 36 Abs. 2, c) | aufgehoben | AB 24.12.1993 |
-| 15.12.1993 | 01.04.1994 | Artikel 36 Abs. 2, g) | aufgehoben | AB 24.12.1993 |
-| 15.12.1993 | 01.04.1994 | Artikel 36 Abs. 2, l) | aufgehoben | AB 24.12.1993 |
-| 15.12.1993 | 01.04.1994 | Artikel 38 Abs. 3, a<sup>bis</sup>) | geändert | AB 24.12.1993 |
-| 15.12.1993 | 01.04.1994 | Artikel 38 Abs. 3, c<sup>bis</sup>) | eingefügt | AB 24.12.1993 |
-| 15.12.1993 | 01.04.1994 | Artikel 38 Abs. 3, g<sup>bis</sup>) | eingefügt | AB 24.12.1993 |
-| 15.12.1993 | 01.04.1994 | Artikel 40 Abs. 2 | eingefügt | AB 24.12.1993 |
-| 15.12.1993 | 01.04.1994 | Artikel 40 Abs. 3 | eingefügt | AB 24.12.1993 |
-| 27.09.2000 | 01.03.2001 | Artikel 2 Abs. 1, d) | aufgehoben | AB 06.10.2000 |
-| 27.09.2000 | 01.03.2001 | Artikel 4 Abs. 2 | geändert | AB 06.10.2000 |
-| 27.09.2000 | 01.03.2001 | Titel 3 | geändert | AB 06.10.2000 |
-| 27.09.2000 | 01.03.2001 | Artikel 13a | eingefügt | AB 06.10.2000 |
-| 27.09.2000 | 01.03.2001 | Artikel 18 Abs. 1 | geändert | AB 06.10.2000 |
-| 27.09.2000 | 01.03.2001 | Artikel 18 Abs. 3 | geändert | AB 06.10.2000 |
-| 27.09.2000 | 01.03.2001 | Artikel 19 Abs. 3 | geändert | AB 06.10.2000 |
-| 27.09.2000 | 01.03.2001 | Artikel 22 | totalrevidiert | AB 06.10.2000 |
-| 27.09.2000 | 01.03.2001 | Artikel 25 | totalrevidiert | AB 06.10.2000 |
-| 27.09.2000 | 01.03.2001 | Artikel 32 Abs. 2, e) | eingefügt | AB 06.10.2000 |
-| 27.09.2000 | 01.03.2001 | Artikel 45 Abs. 2 | eingefügt | AB 06.10.2000 |
-| 20.10.2010 | 01.02.2011 | Artikel 2 Abs. 1, g) | eingefügt | AB 29.10.2010 |
-| 04.10.2023 | 01.02.2024 | Artikel 1a | eingefügt | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 2 Abs. 1 | geändert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 2 Abs. 1, a) | geändert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 2 Abs. 1, b) | geändert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 3 | totalrevidiert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 5 | totalrevidiert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 5a | eingefügt | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 7 | totalrevidiert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 9 | totalrevidiert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 11 Abs. 2 | geändert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 13 Abs. 3 | geändert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 13 Abs. 4 | eingefügt | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 15 Abs. 1 | geändert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 15a | totalrevidiert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 17 Abs. 1 | geändert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 17 Abs. 2 | geändert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 18 Abs. 2 | geändert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 18 Abs. 2, d) | eingefügt | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 26 Abs. 3 | eingefügt | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 26 Abs. 4 | eingefügt | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 26 Abs. 5 | eingefügt | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 28 | totalrevidiert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 29 | totalrevidiert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 30 Abs. 3 | eingefügt | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 30 Abs. 4 | eingefügt | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 36 Abs. 2, m) | geändert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 36 Abs. 2, n) | geändert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 37 Abs. 2 | geändert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 38 Abs. 3, h) | geändert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 41 | totalrevidiert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 43 Abs. 2 | geändert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 44 | totalrevidiert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 44a | totalrevidiert | AB 13.10.2023 |
-| 04.10.2023 | 01.02.2024 | Artikel 46 Abs. 2 | geändert | AB 13.10.2023 |
+Änderungstabelle - Nach Artikel
 
-# Änderungstabelle - Nach Artikel
-
-| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
-|---|---|---|---|---|
-| Erlass | 14.12.1988 | 01.08.1989 | Erstfassung | AB 23.12.1988 |
-| Artikel 1a | 04.10.2023 | 01.02.2024 | eingefügt | AB 13.10.2023 |
-| Artikel 2 Abs. 1 | 04.10.2023 | 01.02.2024 | geändert | AB 13.10.2023 |
-| Artikel 2 Abs. 1, a) | 04.10.2023 | 01.02.2024 | geändert | AB 13.10.2023 |
-| Artikel 2 Abs. 1, b) | 04.10.2023 | 01.02.2024 | geändert | AB 13.10.2023 |
-| Artikel 2 Abs. 1, d) | 27.09.2000 | 01.03.2001 | aufgehoben | AB 06.10.2000 |
-| Artikel 2 Abs. 1, g) | 20.10.2010 | 01.02.2011 | eingefügt | AB 29.10.2010 |
-| Artikel 3 | 04.10.2023 | 01.02.2024 | totalrevidiert | AB 13.10.2023 |
-| Artikel 4 Abs. 2 | 27.09.2000 | 01.03.2001 | geändert | AB 06.10.2000 |
-| Artikel 4 Abs. 2a | 15.12.1993 | 01.04.1994 | eingefügt | AB 24.12.1993 |
-| Artikel 5 | 04.10.2023 | 01.02.2024 | totalrevidiert | AB 13.10.2023 |
-| Artikel 5a | 04.10.2023 | 01.02.2024 | eingefügt | AB 13.10.2023 |
-| Titel 3 | 27.09.2000 | 01.03.2001 | geändert | AB 06.10.2000 |
-| Artikel 7 | 04.10.2023 | 01.02.2024 | totalrevidiert | AB 13.10.2023 |
-| Artikel 8 Abs. 4 | 15.12.1993 | 01.04.1994 | geändert | AB 24.12.1993 |
-| Artikel 9 | 04.10.2023 | 01.02.2024 | totalrevidiert | AB 13.10.2023 |
-| Artikel 11 Abs. 2 | 04.10.2023 | 01.02.2024 | geändert | AB 13.10.2023 |
-| Artikel 13 Abs. 3 | 04.10.2023 | 01.02.2024 | geändert | AB 13.10.2023 |
-| Artikel 13 Abs. 4 | 04.10.2023 | 01.02.2024 | eingefügt | AB 13.10.2023 |
-| Artikel 13a | 27.09.2000 | 01.03.2001 | eingefügt | AB 06.10.2000 |
-| Artikel 14 Abs. 1 | 15.12.1993 | 01.04.1994 | geändert | AB 24.12.1993 |
-| Artikel 15 Abs. 1 | 04.10.2023 | 01.02.2024 | geändert | AB 13.10.2023 |
-| Artikel 15a | 04.10.2023 | 01.02.2024 | totalrevidiert | AB 13.10.2023 |
-| Artikel 17 Abs. 1 | 04.10.2023 | 01.02.2024 | geändert | AB 13.10.2023 |
-| Artikel 17 Abs. 2 | 04.10.2023 | 01.02.2024 | geändert | AB 13.10.2023 |
-| Artikel 18 Abs. 1 | 27.09.2000 | 01.03.2001 | geändert | AB 06.10.2000 |
-| Artikel 18 Abs. 2 | 04.10.2023 | 01.02.2024 | geändert | AB 13.10.2023 |
-| Artikel 18 Abs. 2, c) | 15.12.1993 | 01.04.1994 | geändert | AB 24.12.1993 |
-| Artikel 18 Abs. 2, d) | 15.12.1993 | 01.04.1994 | geändert | AB 24.12.1993 |
-| Artikel 18 Abs. 2, d) | 04.10.2023 | 01.02.2024 | eingefügt | AB 13.10.2023 |
-| Artikel 18 Abs. 3 | 27.09.2000 | 01.03.2001 | geändert | AB 06.10.2000 |
-| Artikel 19 Abs. 3 | 27.09.2000 | 01.03.2001 | geändert | AB 06.10.2000 |
-| Artikel 22 | 27.09.2000 | 01.03.2001 | totalrevidiert | AB 06.10.2000 |
-| Artikel 25 | 27.09.2000 | 01.03.2001 | totalrevidiert | AB 06.10.2000 |
-| Artikel 26 Abs. 3 | 04.10.2023 | 01.02.2024 | eingefügt | AB 13.10.2023 |
-| Artikel 26 Abs. 4 | 04.10.2023 | 01.02.2024 | eingefügt | AB 13.10.2023 |
-| Artikel 26 Abs. 5 | 04.10.2023 | 01.02.2024 | eingefügt | AB 13.10.2023 |
-| Artikel 28 | 04.10.2023 | 01.02.2024 | totalrevidiert | AB 13.10.2023 |
-| Artikel 29 | 04.10.2023 | 01.02.2024 | totalrevidiert | AB 13.10.2023 |
-| Artikel 30 Abs. 3 | 04.10.2023 | 01.02.2024 | eingefügt | AB 13.10.2023 |
-| Artikel 30 Abs. 4 | 04.10.2023 | 01.02.2024 | eingefügt | AB 13.10.2023 |
-| Artikel 32 Abs. 2, e) | 27.09.2000 | 01.03.2001 | eingefügt | AB 06.10.2000 |
-| Artikel 36 Abs. 2, c) | 15.12.1993 | 01.04.1994 | aufgehoben | AB 24.12.1993 |
-| Artikel 36 Abs. 2, g) | 15.12.1993 | 01.04.1994 | aufgehoben | AB 24.12.1993 |
-| Artikel 36 Abs. 2, l) | 15.12.1993 | 01.04.1994 | aufgehoben | AB 24.12.1993 |
-| Artikel 36 Abs. 2, m) | 04.10.2023 | 01.02.2024 | geändert | AB 13.10.2023 |
-| Artikel 36 Abs. 2, n) | 04.10.2023 | 01.02.2024 | geändert | AB 13.10.2023 |
-| Artikel 37 Abs. 2 | 04.10.2023 | 01.02.2024 | geändert | AB 13.10.2023 |
-| Artikel 38 Abs. 3, a<sup>bis</sup>) | 15.12.1993 | 01.04.1994 | geändert | AB 24.12.1993 |
-| Artikel 38 Abs. 3, c<sup>bis</sup>) | 15.12.1993 | 01.04.1994 | eingefügt | AB 24.12.1993 |
-| Artikel 38 Abs. 3, g<sup>bis</sup>) | 15.12.1993 | 01.04.1994 | eingefügt | AB 24.12.1993 |
-| Artikel 38 Abs. 3, h) | 04.10.2023 | 01.02.2024 | geändert | AB 13.10.2023 |
-| Artikel 40 Abs. 2 | 15.12.1993 | 01.04.1994 | eingefügt | AB 24.12.1993 |
-| Artikel 40 Abs. 3 | 15.12.1993 | 01.04.1994 | eingefügt | AB 24.12.1993 |
-| Artikel 41 | 04.10.2023 | 01.02.2024 | totalrevidiert | AB 13.10.2023 |
-| Artikel 43 Abs. 2 | 04.10.2023 | 01.02.2024 | geändert | AB 13.10.2023 |
-| Artikel 44 | 04.10.2023 | 01.02.2024 | totalrevidiert | AB 13.10.2023 |
-| Artikel 44a | 04.10.2023 | 01.02.2024 | totalrevidiert | AB 13.10.2023 |
-| Artikel 45 Abs. 2 | 27.09.2000 | 01.03.2001 | eingefügt | AB 06.10.2000 |
-| Artikel 46 Abs. 2 | 04.10.2023 | 01.02.2024 | geändert | AB 13.10.2023 |
+| Element |  | Beschluss |  | Inkrafttreten |  | Änderung |  | CRS Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Erlass |  | 14.12.1988 |  | 01.08.1989 |  | Erstfassung |  | AB 23.12.1988 |  |
+| Artikel 1a |  | 04.10.2023 |  | 01.02.2024 |  | eingefügt |  | AB 13.10.2023 |  |
+| Artikel 2 Abs. 1 |  | 04.10.2023 |  | 01.02.2024 |  | geändert |  | AB 13.10.2023 |  |
+| Artikel 2 Abs. 1, a) |  | 04.10.2023 |  | 01.02.2024 |  | geändert |  | AB 13.10.2023 |  |
+| Artikel 2 Abs. 1, b) |  | 04.10.2023 |  | 01.02.2024 |  | geändert |  | AB 13.10.2023 |  |
+| Artikel 2 Abs. 1, d) |  | 27.09.2000 |  | 01.03.2001 |  | aufgehoben |  | AB 06.10.2000 |  |
+| Artikel 2 Abs. 1, g) |  | 20.10.2010 |  | 01.02.2011 |  | eingefügt |  | AB 29.10.2010 |  |
+| Artikel 3 |  | 04.10.2023 |  | 01.02.2024 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| Artikel 4 Abs. 2 |  | 27.09.2000 |  | 01.03.2001 |  | geändert |  | AB 06.10.2000 |  |
+| Artikel 4 Abs. 2a |  | 15.12.1993 |  | 01.04.1994 |  | eingefügt |  | AB 24.12.1993 |  |
+| Artikel 5 |  | 04.10.2023 |  | 01.02.2024 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| Artikel 5a |  | 04.10.2023 |  | 01.02.2024 |  | eingefügt |  | AB 13.10.2023 |  |
+| Titel 3 |  | 27.09.2000 |  | 01.03.2001 |  | geändert |  | AB 06.10.2000 |  |
+| Artikel 7 |  | 04.10.2023 |  | 01.02.2024 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| Artikel 8 Abs. 4 |  | 15.12.1993 |  | 01.04.1994 |  | geändert |  | AB 24.12.1993 |  |
+| Artikel 9 |  | 04.10.2023 |  | 01.02.2024 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| Artikel 11 Abs. 2 |  | 04.10.2023 |  | 01.02.2024 |  | geändert |  | AB 13.10.2023 |  |
+| Artikel 13 Abs. 3 |  | 04.10.2023 |  | 01.02.2024 |  | geändert |  | AB 13.10.2023 |  |
+| Artikel 13 Abs. 4 |  | 04.10.2023 |  | 01.02.2024 |  | eingefügt |  | AB 13.10.2023 |  |
+| Artikel 13a |  | 27.09.2000 |  | 01.03.2001 |  | eingefügt |  | AB 06.10.2000 |  |
+| Artikel 14 Abs. 1 |  | 15.12.1993 |  | 01.04.1994 |  | geändert |  | AB 24.12.1993 |  |
+| Artikel 15 Abs. 1 |  | 04.10.2023 |  | 01.02.2024 |  | geändert |  | AB 13.10.2023 |  |
+| Artikel 15a |  | 04.10.2023 |  | 01.02.2024 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| Artikel 17 Abs. 1 |  | 04.10.2023 |  | 01.02.2024 |  | geändert |  | AB 13.10.2023 |  |
+| Artikel 17 Abs. 2 |  | 04.10.2023 |  | 01.02.2024 |  | geändert |  | AB 13.10.2023 |  |
+| Artikel 18 Abs. 1 |  | 27.09.2000 |  | 01.03.2001 |  | geändert |  | AB 06.10.2000 |  |
+| Artikel 18 Abs. 2 |  | 04.10.2023 |  | 01.02.2024 |  | geändert |  | AB 13.10.2023 |  |
+| Artikel 18 Abs. 2, c) |  | 15.12.1993 |  | 01.04.1994 |  | geändert |  | AB 24.12.1993 |  |
+| Artikel 18 Abs. 2, d) |  | 15.12.1993 |  | 01.04.1994 |  | geändert |  | AB 24.12.1993 |  |
+| Artikel 18 Abs. 2, d) |  | 04.10.2023 |  | 01.02.2024 |  | eingefügt |  | AB 13.10.2023 |  |
+| Artikel 18 Abs. 3 |  | 27.09.2000 |  | 01.03.2001 |  | geändert |  | AB 06.10.2000 |  |
+| Artikel 19 Abs. 3 |  | 27.09.2000 |  | 01.03.2001 |  | geändert |  | AB 06.10.2000 |  |
+| Artikel 22 |  | 27.09.2000 |  | 01.03.2001 |  | totalrevidiert |  | AB 06.10.2000 |  |
+| Artikel 25 |  | 27.09.2000 |  | 01.03.2001 |  | totalrevidiert |  | AB 06.10.2000 |  |
+| Artikel 26 Abs. 3 |  | 04.10.2023 |  | 01.02.2024 |  | eingefügt |  | AB 13.10.2023 |  |
+| Artikel 26 Abs. 4 |  | 04.10.2023 |  | 01.02.2024 |  | eingefügt |  | AB 13.10.2023 |  |
+| Artikel 26 Abs. 5 |  | 04.10.2023 |  | 01.02.2024 |  | eingefügt |  | AB 13.10.2023 |  |
+| Artikel 28 |  | 04.10.2023 |  | 01.02.2024 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| Artikel 29 |  | 04.10.2023 |  | 01.02.2024 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| Artikel 30 Abs. 3 |  | 04.10.2023 |  | 01.02.2024 |  | eingefügt |  | AB 13.10.2023 |  |
+| Artikel 30 Abs. 4 |  | 04.10.2023 |  | 01.02.2024 |  | eingefügt |  | AB 13.10.2023 |  |
+| Artikel 31 Abs. 1 |  | 24.06.2026 |  | 01.01.2026 |  | geändert |  | 2026-21 |  |
+| Artikel 31 Abs. 2 |  | 24.06.2026 |  | 01.01.2026 |  | geändert |  | 2026-21 |  |
+| Artikel 31 Abs. 3 |  | 24.06.2026 |  | 01.01.2026 |  | eingefügt |  | 2026-21 |  |
+| Artikel 32 Abs. 2, e) |  | 27.09.2000 |  | 01.03.2001 |  | eingefügt |  | AB 06.10.2000 |  |
+| Artikel 36 Abs. 2, c) |  | 15.12.1993 |  | 01.04.1994 |  | aufgehoben |  | AB 24.12.1993 |  |
+| Artikel 36 Abs. 2, g) |  | 15.12.1993 |  | 01.04.1994 |  | aufgehoben |  | AB 24.12.1993 |  |
+| Artikel 36 Abs. 2, l) |  | 15.12.1993 |  | 01.04.1994 |  | aufgehoben |  | AB 24.12.1993 |  |
+| Artikel 36 Abs. 2, m) |  | 04.10.2023 |  | 01.02.2024 |  | geändert |  | AB 13.10.2023 |  |
+| Artikel 36 Abs. 2, n) |  | 04.10.2023 |  | 01.02.2024 |  | geändert |  | AB 13.10.2023 |  |
+| Artikel 37 Abs. 2 |  | 04.10.2023 |  | 01.02.2024 |  | geändert |  | AB 13.10.2023 |  |
+| Artikel 38 Abs. 3, a<sup>bis</sup>) |  | 15.12.1993 |  | 01.04.1994 |  | geändert |  | AB 24.12.1993 |  |
+| Artikel 38 Abs. 3, c<sup>bis</sup>) |  | 15.12.1993 |  | 01.04.1994 |  | eingefügt |  | AB 24.12.1993 |  |
+| Artikel 38 Abs. 3, g<sup>bis</sup>) |  | 15.12.1993 |  | 01.04.1994 |  | eingefügt |  | AB 24.12.1993 |  |
+| Artikel 38 Abs. 3, h) |  | 04.10.2023 |  | 01.02.2024 |  | geändert |  | AB 13.10.2023 |  |
+| Artikel 40 Abs. 2 |  | 15.12.1993 |  | 01.04.1994 |  | eingefügt |  | AB 24.12.1993 |  |
+| Artikel 40 Abs. 3 |  | 15.12.1993 |  | 01.04.1994 |  | eingefügt |  | AB 24.12.1993 |  |
+| Artikel 41 |  | 04.10.2023 |  | 01.02.2024 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| Artikel 43 Abs. 2 |  | 04.10.2023 |  | 01.02.2024 |  | geändert |  | AB 13.10.2023 |  |
+| Artikel 44 |  | 04.10.2023 |  | 01.02.2024 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| Artikel 44a |  | 04.10.2023 |  | 01.02.2024 |  | totalrevidiert |  | AB 13.10.2023 |  |
+| Artikel 45 Abs. 2 |  | 27.09.2000 |  | 01.03.2001 |  | eingefügt |  | AB 06.10.2000 |  |
+| Artikel 46 Abs. 2 |  | 04.10.2023 |  | 01.02.2024 |  | geändert |  | AB 13.10.2023 |  |
 
 [^1]: Amt für Forst und Jagd; siehe Organisationsreglement (RB 2.3322).
 [^2]: Standeskanzlei; siehe Organisationsreglement (RB 2.3322).
