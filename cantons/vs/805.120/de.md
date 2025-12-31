@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "805.120"
 title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen"
 lang: "de"
-version: "2025-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/805.120/versions/3482/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.120/versions/3589/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19719"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Tages- oder Nachtpflegestrukturen
 
-vom 18.12.2024 (Stand 01.04.2025)
+vom 21.01.2026 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -38,7 +38,7 @@ beschliesst:
 - a) die fakturierbaren Kosten für die Pflegeleistungen gemäss Artikel 21 Absatz 2 der Verordnung über die Planung und die Finanzierung der Langzeitpflege, und
 - b) die Restfinanzierung der öffentlichen Hand an den Pflegekosten der im Wallis wohnhaften Versicherten, gemäss Artikel 21 Absatz 3 und 4 der Verordnung über die Planung und die Finanzierung der Langzeitpflege.
 
-###### Art. 2 Fakturierbare Kosten 2025
+###### Art. 2 Fakturierbare Kosten 2026
 
 <sup>1</sup> Für die die Tages- oder Nachtpflegestrukturen betragen die fakturierbaren Kosten für die Pflegeleistungen pro Tag:
 
@@ -55,7 +55,7 @@ beschliesst:
 - k) \* bei einem Pflegebedarf von 201 bis 220 Minuten:
 - l) \* bei einem Pflegebedarf von mehr als 220 Minuten:
 
-###### Art. 3 Restbeitrag 2025
+###### Art. 3 Restbeitrag 2026
 
 <sup>1</sup> Für die die Tages- oder Nachtpflegestrukturen betragen die Restbeiträge der öffentlichen Hand an den Pflegekosten pro Tag:
 
@@ -72,104 +72,68 @@ beschliesst:
 - k) \* bei einem Pflegebedarf von 201 bis 220 Minuten:
 - l) \* bei einem Pflegebedarf von mehr als 220 Minuten:
 
-###### Art. 4 Schlussbestimmungen
+###### Art. 4 Kontrollen und Sanktionen
+
+<sup>1</sup> Auf Antrag des für das Gesundheitswesen zuständigen Departements kürzt, suspendiert oder streicht der Staatsrat die Finanzierung von Krankenanstalten und -institutionen, wenn die durchgeführten Kontrollen Verstösse gegen die Gesetzgebung feststellen.
+
+###### Art. 5 Schlussbestimmungen
 
 <sup>1</sup> Das für die Gesundheit zuständigen Departements wird mit der Ausführung dieses Beschlusses beauftragt.
 
-CSW RO/AGS 2024-145
+CSW RO/AGS 2026-014
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| 18.12.2024 | 01.01.2025 | Erlass | Erstfassung | RO/AGS 2024-145 |
-| 26.02.2025 | 01.01.2025 | Art. 2 Abs. 1, c) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 2 Abs. 1, d) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 2 Abs. 1, e) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 2 Abs. 1, f) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 2 Abs. 1, g) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 2 Abs. 1, h) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 2 Abs. 1, i) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 2 Abs. 1, j) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 2 Abs. 1, k) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 2 Abs. 1, l) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 3 Abs. 1, c) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 3 Abs. 1, d) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 3 Abs. 1, e) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 3 Abs. 1, f) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 3 Abs. 1, g) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 3 Abs. 1, h) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 3 Abs. 1, i) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 3 Abs. 1, j) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 3 Abs. 1, k) | geändert | RO/AGS 2025-025 |
-| 26.02.2025 | 01.01.2025 | Art. 3 Abs. 1, l) | geändert | RO/AGS 2025-025 |
-| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, b) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, c) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, d) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, e) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, f) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, g) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, h) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, i) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, j) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, k) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 2 Abs. 1, l) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, b) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, c) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, d) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, e) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, f) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, g) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, h) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, i) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, j) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, k) | geändert | RO/AGS 2025-042 |
-| 16.04.2025 | 01.04.2025 | Art. 3 Abs. 1, l) | geändert | RO/AGS 2025-042 |
+| 21.01.2026 | 01.01.2026 | Erlass | Erstfassung | RO/AGS 2026-014 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, b) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, c) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, d) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, e) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, f) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, g) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, h) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, i) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, j) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, k) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 2 Abs. 1, l) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, b) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, c) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, d) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, e) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, f) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, g) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, h) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, i) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, j) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, k) | geändert | RO/AGS 2026-024 |
+| 25.02.2026 | 01.01.2026 | Art. 3 Abs. 1, l) | geändert | RO/AGS 2026-024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
-| Erlass | 18.12.2024 | 01.01.2025 | Erstfassung | RO/AGS 2024-145 |
-| Art. 2 Abs. 1, b) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 2 Abs. 1, c) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 2 Abs. 1, c) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 2 Abs. 1, d) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 2 Abs. 1, d) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 2 Abs. 1, e) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 2 Abs. 1, e) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 2 Abs. 1, f) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 2 Abs. 1, f) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 2 Abs. 1, g) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 2 Abs. 1, g) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 2 Abs. 1, h) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 2 Abs. 1, h) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 2 Abs. 1, i) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 2 Abs. 1, i) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 2 Abs. 1, j) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 2 Abs. 1, j) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 2 Abs. 1, k) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 2 Abs. 1, k) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 2 Abs. 1, l) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 2 Abs. 1, l) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 3 Abs. 1, b) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 3 Abs. 1, c) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 3 Abs. 1, c) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 3 Abs. 1, d) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 3 Abs. 1, d) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 3 Abs. 1, e) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 3 Abs. 1, e) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 3 Abs. 1, f) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 3 Abs. 1, f) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 3 Abs. 1, g) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 3 Abs. 1, g) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 3 Abs. 1, h) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 3 Abs. 1, h) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 3 Abs. 1, i) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 3 Abs. 1, i) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 3 Abs. 1, j) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 3 Abs. 1, j) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 3 Abs. 1, k) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 3 Abs. 1, k) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
-| Art. 3 Abs. 1, l) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-025 |
-| Art. 3 Abs. 1, l) | 16.04.2025 | 01.04.2025 | geändert | RO/AGS 2025-042 |
+| Erlass | 21.01.2026 | 01.01.2026 | Erstfassung | RO/AGS 2026-014 |
+| Art. 2 Abs. 1, b) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, c) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, d) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, e) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, f) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, g) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, h) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, i) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, j) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, k) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 2 Abs. 1, l) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, b) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, c) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, d) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, e) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, f) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, g) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, h) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, i) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, j) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, k) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
+| Art. 3 Abs. 1, l) | 25.02.2026 | 01.01.2026 | geändert | RO/AGS 2026-024 |
