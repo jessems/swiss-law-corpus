@@ -4,8 +4,8 @@ sr: "412.101.222.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/528"
 title: "Ordonnance du SEFRI du 30 août 2019 sur la formation professionnelle initiale de tapissière-décoratrice/tapissier-décorateur avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/528/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2019-528-20240401-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/528/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-528-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale de<br>tapissière-décoratrice/tapissier-décorateur<br>avec certificat fédéral de capacité (CFC)
 
-du 30 août 2019 (État le 1<sup>er</sup> avril 2024)
+du 30 août 2019 (État le 1<sup>er</sup> janvier 2026)
 
 | 28420 | Tapissière-décoratrice CFC / Tapissier-décorateur CFC Raumausstatterin EFZ / Raumausstatter EFZ Tappezziera-decoratrice AFC / Tappezziere-decoratore AFC |
 |---|---|
@@ -113,7 +113,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 | Enseignement | 1<sup>re</sup> année | 2<sup>e</sup> année | 3<sup>e</sup> année | 4<sup>e</sup> année | Total |
 |---|---|---|---|---|---|
-| a. Connaissances professionnelles | [tab] | [tab] | [tab] | [tab] |  |
+| a. Connaissances professionnelles |  |  |  |  |  |
 | – RembourrageCommunication et documentation | 80 | 80 | 40 | 80 | 280 |
 | – Pose de rideaux et de systèmes de rideauxInstallation de meubles et d’objets | 40 | 80 | 40 | 80 | 240 |
 | – Couverture de sols de revêtements textilesPose de tissus sur des surfaces | 80 | 40 | 120 | 40 | 280 |
@@ -124,7 +124,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^6] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -151,7 +151,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -232,8 +232,6 @@ Les procédures de qualification visent à démontrer que les compétences opér
 
 ###### Art. 17 Étendue et organisation de la procédure de qualification avec examen final
 
-<sup>1</sup>
-
 La procédure de qualification avec examen final porte sur les compétences opérationnelles dans les domaines de qualification ci-après selon les modalités suivantes:
 
 - a.
@@ -261,7 +259,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2 | Pose de rideaux et de systèmes de rideaux Installation de meubles et d’objets | 60 min. | 30 % |
 | 3 | Couverture de sols de revêtements textiles Pose de tissus sur des surfaces | 90 min. | 40 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 ###### Art. 18 Conditions de réussite, calcul et pondération des notes
 
@@ -362,7 +360,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-Le règlement d’apprentissage et d’examen de fin d’apprentissage et le programme d’enseignement professionnel du 21 mai 1999 pour décoratrice/décorateur d’intérieurs[^9] sont abrogés.
+Le règlement d’apprentissage et d’examen de fin d’apprentissage et le programme d’enseignement professionnel du 21 mai 1999 pour décoratrice/décorateur d’intérieurs[^11] sont abrogés.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -381,7 +379,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2020.
 [^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^4]: RS 822.115
 [^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 412.101.241
-[^7]: Le plan de formation du 30 août 2019 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^8]: RS 412.101.241
-[^9]: FF 1999 8509
+[^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^7]: RS 412.101.241
+[^8]: Le plan de formation du 30 août 2019 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: FF 1999 8509
