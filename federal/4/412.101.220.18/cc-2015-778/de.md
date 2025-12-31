@@ -4,8 +4,8 @@ sr: "412.101.220.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/778"
 title: "Verordnung des SBFI vom 10. September 2015 über die berufliche Grundbildung Industrielackiererin/Industrielackierer mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/778/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2015-778-20240401-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/778/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2015-778-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Industrielackiererin/Industrielackierer <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 10. September 2015 (Stand am 1. April 2024)
+vom 10. September 2015 (Stand am 1. Januar 2026)
 
 | 53304 | Industrielackiererin EFZ/Industrielackierer EFZ Vernisseuse industrielle CFC/Vernisseur industriel CFC Verniciatrice industriale AFC/Verniciatore industriale AFC |
 |---|---|
@@ -123,7 +123,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Geringfügige Abweichungen der vorgegebenen Anzahl der Lektionen pro Lehrjahr innerhalb eines Handlungskompetenzbereichs sind in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 <sup>4</sup> Unterrichtssprache ist in der Regel die Landessprache des Schulortes.
 
@@ -174,7 +174,7 @@ Der Bildungsplan hat folgenden Inhalt:
   - 3. dem Anforderungsniveau des Berufes.
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus und bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
 
-<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^9]
+<sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Förderung der Qualität der beruflichen Grundbildung mit Angabe der Bezugsquelle.[^10]
 
 # 6. Abschnitt: Mindestanforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
@@ -261,7 +261,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Planen der Arbeiten und Führen einfacher Kundengespräche | 40 Min. | 20 Min. | 30 % |
 | 2 | Einsetzen der Applikationsverfahren und der Applikationstechnik Sicherstellen der Nachhaltigkeit | 120 Min. | 0 Min. | 70 % |
 
-- c. Allgemeinbildung, der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung, der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^11] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^12].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -362,7 +362,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung anderer Erlasse
 
-<sup>1</sup> Die Verordnung des SBFI vom 1. Dezember 2005[^11] über die berufliche Grundbildung Industrielackiererin/Industrielackierer mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+<sup>1</sup> Die Verordnung des SBFI vom 1. Dezember 2005[^13] über die berufliche Grundbildung Industrielackiererin/Industrielackierer mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 <sup>2</sup> Die Genehmigung des Bildungsplans Industrielackiererin EFZ/Industrielackierer EFZ vom 1. Dezember 2005 wird widerrufen.
 
@@ -386,6 +386,8 @@ Sie hat insbesondere folgende Aufgaben:
 [^6]: Fassung gemäss Ziff. II 11 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: Fassung gemäss Ziff. III 2 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
-[^10]: SR 412.101.241
-[^11]: AS 2006 367
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: Fassung gemäss Ziff. III 2 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
+[^11]: SR 412.101.241
+[^12]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^13]: [AS 2006 367]
