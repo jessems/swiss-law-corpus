@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/251385/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/259191/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif (GT)
-Vom 8. März 2016 (Stand 1. Januar 2025)
+Vom 8. März 2016 (Stand 1. Januar 2026)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 131 Absatz 1 Buchstabe a der Verfassung des Kantons
@@ -567,6 +567,17 @@ oder Fachmaturität - universitäre Hochschulen pro Semester
 d)
 Prüfungsgebühr Vorkurs Pädagogik
 300
+2
+Die Prüfungsgebühr beträgt für:*
+a)
+die gymnasiale Maturität
+250
+b)
+den Abschluss mit Fachmittelschulausweis
+250
+c)
+die Fachmaturität Pädagogik
+250
 § 33
 Berufsbildung
 1
@@ -587,18 +598,6 @@ die Laufbahnberatungen für Erwachsene mit abgeschlossener beruflicher Grundbild
 d)
 Beschwerdeentscheide der Beschwerdekommission
 der Berufsbildung
-
-100-4'000
-
-§ 34
-Privatschulen
-1
-Folgende Gebühr ist geschuldet für
-a)
-Betriebsbewilligungen von Privatschulen mit gewinnstrebendem Charakter
-
-1'000-3'000
-
 1)
 2)
 3)
@@ -607,6 +606,7 @@ Betriebsbewilligungen von Privatschulen mit gewinnstrebendem Charakter
 
 100-300
 50-2'000
+100-4'000
 
 BGS 413.111.
 BGS 413.111.
@@ -615,16 +615,20 @@ SR 412.101.
 9
 
 615.11
+§ 34
+Privatschulen
+1
+Folgende Gebühr ist geschuldet für
+a)
+Betriebsbewilligungen von Privatschulen mit gewinnstrebendem Charakter
 b)
-
 Betriebsbewilligungen
 von
+Privatschulen
+ohne
 gewinnstrebenden Charakter
 
-Privatschulen
-
-ohne
-
+1'000-3'000
 300-1'000
 
 2.2.4. Bürgerrecht und Zivilstand
@@ -675,14 +679,15 @@ Gemeinden
 c)
 Entzug der Selbstverwaltung
 1'000-10'000
-2.2.8. Gesundheit
-§ 39*
 
 10
 
+615.11
+2.2.8. Gesundheit
+§ 39*
+
 …
 
-615.11
 § 40
 
 Berufsausübungsbewilligungen und weitere Bewilligungen im Zusammenhang mit der Berufsausübung*
@@ -691,16 +696,16 @@ Die Gebühren für die Erteilung oder die Verweigerung der Berufsausübungsbewil
 der Berufsausübung betragen für*
 a)*
 in eigener fachlicher Verantwortung ausgeübte Tätigkeiten
-300-500
+300-1'000
 b)* …
 c)*
 …
 d)* Stellvertreter und Stellvertreterinnen
-100-200
+100-500
 2
 Die Gebühren für die Prüfung und die Bescheinigung, dass ein Inhaber
 oder eine Inhaberin einer Berufsausübungsbewilligung nach Vollendung
-des 75. Altersjahres in physischer und psychischer Hinsicht eine einwandfreie Berufsausübung zu gewährleisten vermag, betragen 50-200 Franken. *
+des 75. Altersjahres in physischer und psychischer Hinsicht eine einwandfreie Berufsausübung zu gewährleisten vermag, betragen 100-500 Franken. *
 § 41
 
 Betriebsbewilligungen, andere Bewilligungen sowie weitere
@@ -709,19 +714,18 @@ Dienstleistungen*
 Die Gebühren für die Erteilung oder die Verweigerung der Betriebsbewilligungen betragen für*
 a)*
 öffentliche Apotheken und Drogerien
-100-1'000
+100-2'000
 b)* ärztliche, zahnärztliche und tierärztliche Privatapotheken
-1.
-neue Bewilligungen
-100-500
-2.
-bisherige Bewilligungsinhaber und Bewilligungsinhaberinnen
-50
+100-2'000
+1.*
+…
+2.*
+…
 c)*
 Spital- und Heimapotheken
 100-2'000
-cbis)* andere Detailhandelsgeschäfte und Abgabestellen
-100-500
+cbis)* weitere Abgabestellen
+100-1'000
 d)* den Versandhandel
 100-2'000
 e)*
@@ -731,9 +735,11 @@ die Lagerung von Blut und Blutprodukten
 100-1'000
 g)* Spitäler
 2'000-10'000
+gbis)* Pflegeheime
+1'000-5'000
 h)* …
 i)*
-alle übrigen Einrichtungen des Gesundheitswesens
+alle übrigen Einrichtungen des Gesundheitswesens sowie Tagesstätten für Erwachsene und Suchtinstitutionen gemäss der Sozialgesetzgebung
 500-5'000
 2
 Die Gebühren für die Erteilung oder die Verweigerung anderer Bewilligungen betragen für*
@@ -744,43 +750,218 @@ abis)* die Abgabe von Arzneimitteln an Messen und Ausstellungen
 50-200
 ater)* den Bezug, die Lagerung und die Verwendung von
 Betäubungsmitteln durch Spitäler und Institute, welche der wissenschaftlichen Forschung dienen
-100-300
-b)
-die Zulassung von Leistungserbringern zur Tätigkeit
-zu Lasten der obligatorischen Krankenversicherung
 100-1'000
-c)
-das Betreiben eines Fumoirs
-50-250
-3
-Die Gebühren für Vorkehrungen im Zusammenhang mit dem Umgang
-mit Patientendokumentationen bei Berufsaufgabe oder im Todesfall betragen 50-500 Franken.*
-§ 42*
-
-…
 11
 
 615.11
+b)*
+
+die Zulassung von Leistungserbringern zur Tätigkeit
+zu Lasten der obligatorischen Krankenversicherung
+50-2'000
+c)*
+das Betreiben eines Fumoirs
+50-1'000
+3
+Die Gebühren für Vorkehrungen im Zusammenhang mit dem Umgang
+mit Patientendokumentationen bei Berufsaufgabe oder im Todesfall betragen 50-2'000 Franken.*
+4
+Die Gebühren für die Prüfung und Bearbeitung von Meldungen, insbesondere betreffend 90-Tage-Dienstleistende aus EU/EFTA-Staaten, bewilligungsfreie Tätigkeiten und medizinische Leistungen in Apotheken, betragen 50-500 Franken.*
+5
+Die Gebühren für Einzelfallanerkennungen von ausserkantonalen Institutionen in den Bereichen Alter, Sucht und Pflege gemäss der Sozialgesetzgebung betragen 50-500 Franken.*
+§ 41bis* Anpassung von bestehenden Bewilligungen
+1
+Die Gebühren für die Anpassung von bestehenden Bewilligungen betragen 50-500 Franken.
+§ 42*
+
+…
+
 § 43
-Kontrollen
+Kontrollen und Massnahmen*
 1
-Die Gebühren betragen für Kontrollen in Praxen und Betrieben (mit Berichterstattung) 200-5'000 Franken.
+Die Gebühren betragen für durchgeführte Kontrollen von Praxen, Betrieben, Studios, Salons, Solarien und Verkaufsstellen (mit Berichterstattung),
+für deren Vor- und Nachbereitung sowie für in diesem Zusammenhang
+angeordnete Massnahmen 100-6'000 Franken.*
 § 44
-Disziplinarmassnahmen und Entzug von Bewilligungen*
+
+Aufsichts- und disziplinarrechtliche Massnahmen und Entzug von
+Bewilligungen*
 1
-Die Gebühren für Disziplinarmassnahmen und für den Entzug von Berufsausübungs- und Betriebsbewilligungen sowie von anderen Bewilligungen betragen 200-5'000 Franken.*
+Die Gebühren für aufsichts- und disziplinarrechtliche Massnahmen und
+für den Entzug von Berufsausübungs- und Betriebsbewilligungen sowie
+von anderen Bewilligungen betragen 200-5'000 Franken.*
 2.2.9. Hochbau
 § 45
 Subventionierter Wohnungsbau
 1
 Die Gebühren für die Genehmigung oder Änderung von Mietzinsen im
 subventionierten Wohnungsbau betragen 15 Franken.
+2.2.9bis. Kindes- und Erwachsenenschutz*
+§ 45bis* Grundsätze der Gebührenbemessung
+1
+Die Gebühren können auf den angefallenen Arbeitsaufwand reduziert
+werden, wenn
+a)
+ein Verfahren ohne Sachentscheid endet oder
+b)
+ein Entscheid ohne Begründung ergeht.
+2
+Aufhebungen und Abänderungen von Massnahmen sind in der Regel in
+gleicher Weise gebührenpflichtig wie deren Anordnung.
+12
+
+615.11
+Umfasst ein Entscheid mehrere Geschäfte, werden die Gebühren grundsätzlich kumuliert.
+3
+
+§ 45ter* Gemeinsame Gebühren
+1
+Im Kindes- und Erwachsenenschutz sind folgende Gebühren geschuldet:
+a)
+Anordnung von Beistandschaften und Vormundschaften
+200-2'000
+b)
+Anordnung zur Aufnahme eines öffentlichen Inventars (Art. 405 Abs. 3 ZGB1))
+100-1'000
+c)
+zustimmungsbedürftige Geschäfte (Art. 416 f. ZGB),
+wobei von der Gebühr abgesehen werden kann, wenn
+die betroffene Person keinen finanziellen Vorteil aus
+dem Geschäft zieht
+200-2'000
+d)
+Prüfung und Genehmigung von Bericht und Rechnung
+(Art. 415 Abs. 1 und 2 ZGB, Art. 425 Abs. 2 ZGB)
+500-5'000
+e)
+vorsorgliche Massnahmen (Art. 445 ZGB) und andere
+Zwischenentscheide
+200-2'000
+f)
+Anordnung einer Verfahrensvertretung mitsamt Ernennung der Beistandsperson (Art. 314abis ZGB,
+Art. 449a ZGB)
+200-2'000
+g)
+Ernennung eines Beistandes bzw. Ersatzbeistandes
+oder Regelung der Angelegenheit durch die Kindesund Erwachsenenschutzbehörde selbst (Art. 306
+Abs. 2 ZGB, Art. 403 Abs. 1 ZGB)
+200-2'000
+h)
+schriftliche Auskünfte über das Bestehen oder Nichtbestehen einer Massnahme sowie über die Regelung
+der elterlichen Sorge gegenüber Privatpersonen und
+privaten Unternehmen (Art. 451 Abs. 2 ZGB)
+20
+§ 45quater* Kindesschutz
+1
+Im Kindesschutz sind folgende Gebühren geschuldet:
+a)
+Zustimmung zur Adoption (Art. 265 Abs. 2 ZGB2))
+b)
+Entgegennahme der Zustimmungserklärung der Eltern zur Adoption (Art. 265a Abs. 2 ZGB)
+c)
+Entscheid über das Absehen von der Zustimmung der
+Eltern zur Adoption (Art. 265c f. ZGB)
+d)
+Verfahren zur Regelung, Ausgestaltung und Umsetzung des persönlichen Verkehrs, einschliesslich der
+Anordnung, Änderung und Aufhebung von Schutzmassnahmen (Art. 273 ff. ZGB, Art. 27 Bundesgesetz
+über die eingetragene Partnerschaft gleichgeschlechtlicher Paare (Partnerschaftsgesetz, PartG) vom 18. Juni 20043))
+e)
+Entscheide im Zusammenhang mit der elterlichen Sorge bei unverheirateten Eltern (Art. 298a ff. ZGB)
+f)
+Genehmigung von Unterhaltsverträgen und Vereinbarungen über Unterhaltsabfindungen (Art. 287 Abs. 1
+und 2 ZGB, Art. 288 Abs. 2 Ziff. 1 ZGB)
+1)
+2)
+3)
+
+200-5'000
+50-200
+500-2'000
+
+200-5'000
+200-5'000
+200-2'000
+
+SR 210.
+SR 210.
+SR 211.231.
+
+13
+
+615.11
+g)
+
+h)
+i)
+
+Neuregelung der elterlichen Sorge, der Obhut und die
+Genehmigung eines Unterhaltsvertrages (Art. 134
+Abs. 3 ZGB) sowie des persönlichen Verkehrs (Art. 134
+Abs. 4 ZGB, Art. 275 ZGB)
+Anordnung einer Vertretungsbeistandschaft für das
+ungeborene Kind zur Wahrung seiner erbrechtlichen
+Ansprüche (Art. 544 Abs. 1bis ZGB)
+Anordnungen und Massnahmen betreffend das Kindsvermögen (Art. 318 ff. ZGB), wobei von der Gebühr
+abgesehen werden kann, wenn das Kind keinen finanziellen Vorteil aus dem Geschäft zieht
+
+§ 45quinquies* Erwachsenenschutz
+1
+Im Erwachsenenschutz sind folgende Gebühren geschuldet:
+a)
+Anordnungen und Massnahmen betreffend den Vorsorgeauftrag (Art. 360 ff. ZGB1)) sowie die Patientenverfügung (Art. 373 ZGB)
+b)
+Massnahmen von Gesetzes wegen für urteilsunfähige
+Personen (Art. 374 Abs. 3 ZGB, Art. 376 ZGB, Art. 381
+Abs. 1 ZGB, Art. 385 Abs. 2 ZGB)
+c)
+Entscheide betreffend Entbindung von der Inventarpflicht, der Pflicht zur periodischen Berichterstattung
+und Rechnungsablage sowie der Pflicht, für bestimmte
+Geschäfte
+die
+Zustimmung
+einzuholen
+(Art. 420 ZGB)
+d)
+Entscheide bei Verzicht auf eine Beistandschaft
+(Art. 392 ZGB)
+
+200-2'000
+100-500
+
+100-500
+
+200-2'000
+50-5'000
+
+500-2'000
+200-2'000
+
+§ 45sexies*
+Internationaler Kindes- und Erwachsenenschutz
+1
+Für Entscheide, Bescheinigungen und Bestätigungen im Anwendungsbereich des Haager Kindesschutzübereinkommens (HKsÜ) vom 19. Oktober 19962), des Haager Erwachsenenschutzübereinkommens (HEsÜ) vom
+13. Januar 20003) sowie des Haager Übereinkommens über den Schutz von
+Kindern und die Zusammenarbeit auf dem Gebiet der internationalen Adoption (HAÜ) vom 29. Mai 19934) betragen die Gebühren 50-2'000 Franken.
 2.2.10. Landwirtschaft
 § 46
 Boden- und Pachtrecht
 1
 Die Gebühren für Schätzungen und Verfügungen in den Bereichen Boden
 und Pachtrecht betragen 50-1'000 Franken.
+
+1)
+2)
+3)
+4)
+
+14
+
+SR 210.
+SR 0.211.231.011.
+SR 0.211.232.1.
+SR 0.211.221.311.
+
+615.11
 § 47
 Bewilligung, Genehmigung, Einspracheentscheid
 1
@@ -820,14 +1001,6 @@ Produktionslenkung und Einkommenssicherung
 1
 Die Gebühren für die Anerkennungen und Beitragsermittlung betragen
 50-500 Franken.
-
-1)
-
-12
-
-SR 221.213.2.
-
-615.11
 § 50
 Bewilligung zur Löschung von Anmerkungen
 1
@@ -868,6 +1041,15 @@ c)*
 Kontrolle einer Verpflichtungserklärung
 50
 d)* …
+1)
+2)
+
+SR 221.213.2.
+BGS 923.12.
+
+15
+
+615.11
 e)
 Ausstellung einer Bestätigung
 25
@@ -895,17 +1077,11 @@ Bewilligung von nautischen Veranstaltungen und von
 Versuchsfahrten
 c)
 Saisonbewilligung zur Inverkehrsetzung eines ausserkantonalen Schiffes auf der Aare
-2)
 
 40-150
 20-100
 50
 
-BGS 923.12.
-
-13
-
-615.11
 § 55
 Sprengstoffverordnung
 1
@@ -927,6 +1103,16 @@ Gewerbsmässige Tätigkeit
 Die Gebühren für die Bewilligung und den Entzug der Bewilligung zur
 gewerbsmässigen Ausübung der Tätigkeiten nach § 45 Absatz 1 des Gesetzes über die Kantonspolizei vom 23. September 19902) betragen 200-500
 Franken.
+
+1)
+2)
+
+16
+
+BGS 512.251.
+BGS 511.11.
+
+615.11
 § 59
 Alarm
 1
@@ -935,21 +1121,18 @@ a)
 eine einmalige Bearbeitungs- und Aufschaltgebühr
 (eingeschlossen ist die Ausarbeitung eines Alarmdispositivs)
 500-1'000
-b)
-Nutzungsgebühr, pro Jahr
-300
+b)* Nutzungsgebühr, pro Jahr
+350
 c)
 Änderung des Alarmdispositivs wegen Umzug oder
 Umbau
 300-1'000
 2
-Für das Ausrücken bei Fehlalarm (auch bei Anlagen, die nicht bei der Polizei aufgeschaltet sind) betragen die Gebühren
-a)
-für 2. und 3. Fehlalarm pro Kalenderjahr
-150
-b)
-ab 4. Fehlalarm pro Kalenderjahr
-250
+Für das Ausrücken bei Fehlalarmen (auch bei Anlagen, die nicht bei der
+Polizei aufgeschaltet sind) betragen die Gebühren pro Fehlalarm 350 Franken.*
+a)*
+…
+b)* …
 3
 Die Gebühren nach Absatz 2 werden halbiert, wenn der Alarm mittels Codewort vor Beginn der polizeilichen Intervention bei der Alarmzentrale widerrufen wird.
 § 60
@@ -971,34 +1154,21 @@ Die Gebühren betragen für
 a)
 den Einsatz/die Vermietung technischer Hilfsmittel
 (ohne Schifffahrtspolizei)
-
 30-500
-
-1)
-2)
-
-14
-
-BGS 512.251.
-BGS 511.11.
-
-615.11
 b)
-c)
-d)
-e)*
-
 den Einsatz technischer Hilfsmittel der Schifffahrtspolizei
 100-1'000
+c)
 Verbrauchsmaterial
 Selbstkosten
+d)
 Videoauswertungen, Untersuchungen von Ausweisen,
 Mikrospuren und Glühlampen, kriminaltechnische
 Gutachten, Sargversiegelungen
 50-1'000
+e)*
 die Vernichtung von Daten
 200-1'000
-
 § 62
 Lagern und Einstellen
 1
@@ -1024,10 +1194,15 @@ Berichte und Bilder
 Die Gebühren betragen für
 a)
 die Abgabe von Berichten, Skizzen und Statistiken
-b)
-Fotoaufnahmen, Polaroidbilder, Videoprints und Spurenfotogramme, pro Bild
 
 25-800
+17
+
+615.11
+b)
+
+Fotoaufnahmen, Polaroidbilder, Videoprints und Spurenfotogramme, pro Bild
+
 5-50
 
 § 64
@@ -1054,14 +1229,6 @@ Die Gebühren für die technische Kontrolle eines Motorfahrrades betragen 120 Fr
 Die Gebühren für Geschwindigkeitskontrollen von Kleinmotorrädern
 nach Artikel 14 Buchstabe b Ziffer 1 der Verordnung über die technischen
 Anforderungen an Strassenfahrzeuge (VTS) vom 19. Juni 19951), beispielsweise mittels Prüfrolle, betragen 50 Franken.*
-
-1)
-
-SR 741.41.
-
-15
-
-615.11
 § 66
 Einsatz staatlicher Motorfahrzeuge
 1
@@ -1094,11 +1261,17 @@ b)
 Bewilligung von Verkehrsanordnungen bei Festanlässen
 c)
 Ausnahmebewilligung für die Durchfahrt bei Verbotssignalen
+1)
+
+18
+
+SR 741.41.
 
 100-500
 50-200
 50-200
 
+615.11
 § 69
 Besondere polizeiliche Leistungen
 1
@@ -1114,10 +1287,7 @@ nur einen geringen Gewinn abwerfen.
 1
 Bei Veranstaltungen, bei denen Gewalt an Personen oder Sachen verübt
 wurde, können dem Veranstalter und der an der Gewaltausübung beteiligten Person zusätzlich zum Kostenersatz nach § 69 die Kosten des Polizeieinsatzes ab Beginn der Gewaltausübung in Rechnung gestellt werden.
-
-16
-
-615.11
+2
 Der Veranstalter wird nur kostenpflichtig, wenn er nicht über die erforderliche Bewilligung verfügt oder wenn er Bewilligungsauflagen vorsätzlich oder grobfahrlässig nicht eingehalten hat. Der von ihm zu tragende
 Kostenanteil richtet sich nach Massgabe seiner Einhaltung der Bewilligungsauflagen. Die Kosten nach Absatz 1 dürfen höchstens zu 40 Prozent
 dem Veranstalter auferlegt werden. Seine Kostenpflicht beträgt höchstens
@@ -1128,8 +1298,6 @@ sich nach Massgabe ihrer individuellen Verantwortung für den Polizeieinsatz nac
 Gewaltausübung. Die Kosten nach Absatz 1 dürfen ihr höchstens zu
 60 Prozent auferlegt werden. Für die maximale Kostenpflicht gilt Absatz 2
 letzter Satz sinngemäss.
-2
-
 § 70
 Häusliche Gewalt
 1
@@ -1141,47 +1309,40 @@ Verkehrserziehung
 1
 Die Gebühren für Massnahmen und Verfügungen im Bereich der Verkehrserziehung gegenüber Personen, welche dem Jugendstrafrecht unterstehen (§ 85 Abs. 2 des Gesetzes über die Gerichtsorganisation vom 13.
 März 19772)) betragen 20-100 Franken.
+
+1)
+2)
+
+BGS 511.11.
+BGS 125.12.
+
+19
+
+615.11
 § 72
 
 Rayonverbot, Meldeauflage, Polizeigewahrsam und Mobilfunklokalisierung*
 1
 Die Gebühren für Verfügungen über Rayonverbote, Meldeauflagen und
 Polizeigewahrsam (Konkordat über Massnahmen gegen Gewalt anlässlich
-von Sportveranstaltungen vom 15. November 20073)) betragen 100-500
+von Sportveranstaltungen vom 15. November 20071)) betragen 100-500
 Franken.*
 2
 Wird zum Vollzug einer Massnahme nach den Artikeln 23l-23o des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)
-vom 21. März 19974) eine Mobilfunklokalisierung angeordnet, kann der
+vom 21. März 19972) eine Mobilfunklokalisierung angeordnet, kann der
 terroristische Gefährder zu teilweisem oder vollem Kostenersatz verpflichtet werden.*
 § 73
 Zu viel bezahlte Ordnungsbussen
 1
-Die Gebühr für die Rückzahlung von zu viel bezahlten Beträgen, die zusammen mit der geschuldeten Ordnungsbusse nach der Ordnungsbussenverordnung vom 4. Mai 19965) geleistet wurden, beträgt 20 Franken.
+Die Gebühr für die Rückzahlung von zu viel bezahlten Beträgen, die zusammen mit der geschuldeten Ordnungsbusse nach der Ordnungsbussenverordnung vom 4. Mai 19963) geleistet wurden, beträgt 20 Franken.
 2
 Rückzahlungen von Beträgen, die die geschuldete Ordnungsbusse um weniger als 21 Franken übersteigen, werden nicht vorgenommen.
 3
 Die Gebühr für die Rückzahlung wird mit dem zu viel geleisteten Betrag
 verrechnet.
-
-1)
-2)
-3)
-4)
-5)
-
-BGS 511.11.
-BGS 125.12.
-BGS 511.14.
-SR 120.
-SR 741.031.
-
-17
-
-615.11
+4
 Wurde die Ordnungsbusse aufgrund eines Fehlers der Polizei des Kantons
 Solothurn überzahlt, erfolgt die Rückerstattung des zu viel bezahlten Betrages vollumfänglich und gebührenfrei.
-4
-
 § 73bis* Kostenersatz für Leistungen beigezogener Dritter
 1
 Ist für die Aufgabenerfüllung der Polizei der Beizug einer Drittperson
@@ -1201,6 +1362,18 @@ Die Gebühren für die Bewilligung zum Bau oder zur Änderung von Rohrleitungsan
 Bauen ausserhalb der Bauzone
 1
 Die Gebühren für die Bewilligung zum Bauen ausserhalb der Bauzone betragen 50-700 Franken.
+
+1)
+2)
+3)
+
+20
+
+BGS 511.14.
+SR 120.
+SR 741.031.
+
+615.11
 § 77
 Nutzungspläne und Baulandumlegungen
 1
@@ -1224,18 +1397,11 @@ Die Gebühren für Verfügungen über die Befreiung von der obligatorischen Kran
 Formulare für Mietzinserhöhungen
 1
 Die Gebühren für die Genehmigung der Formulare für Mietzinserhöhungen und Kündigungen betragen 50-200 Franken.
-1)
-
-18
-
-BGS 435.141.
-
-615.11
 § 82
 Sterilisationsgesetz
 1
 Die Gebühren für die Bewilligung nach dem Bundesgesetz über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz) vom 17.
-Dezember 20041) betragen 100-1'000 Franken.
+Dezember 20042) betragen 100-1'000 Franken.
 § 83
 Pflege und Adoption
 1
@@ -1244,82 +1410,34 @@ oder zur Adoption betragen 100-1'000 Franken.
 § 84
 Betriebs- und Taxbewilligungen nach der Sozialgesetzgebung
 1
-Die Gebühren für Betriebs- und Taxbewilligungen nach der Sozialgesetzgebung, insbesondere für ambulante, teilstationäre und stationäre Institutionen in den Bereichen Kinder- und Jugendbetreuung, Alter, Sucht, Behinderung, Pflege sowie soziale Notlagen betragen 100-1'000 Franken.
+Die Gebühren für Betriebs- und Taxbewilligungen nach der Sozialgesetzgebung betragen 100-1'000 Franken. Vorbehalten bleibt § 41 Absatz 1
+Buchstaben gbis und i.*
 § 85
 Vollstreckungen
 1
 Die Gebühren für Vollstreckungen von Verfügungen, Entscheiden oder
-Urteilen betragen 300-3'000 Franken.
+Urteilen betragen 300-5'000 Franken.*
 § 86
 Beglaubigungen
 1
 Die Gebühren für die Beglaubigung oder das Einholen einer auswärtigen
 Beglaubigung betragen 50 Franken.
+
+1)
+2)
+
+BGS 435.141.
+SR 211.111.1.
+
+21
+
+615.11
 § 86bis* Leichenpässe
 1
 Die Gebühr für die Ausstellung eines Leichenpasses beträgt 30 Franken.
-§ 87
-Verrichtungen der Kindes- und Erwachsenenschutzbehörde
-1
-Für die Anordnung, Aufhebung und Abänderung von Massnahmen, einschliesslich vorsorglicher Massnahmen, im Bereich des Kindes- und Erwachsenenschutzes sind folgende Gebühren geschuldet:
-a)
-Anordnung, Aufhebung und Abänderung von Beistandschaften und Vormundschaften zum Schutze von
-Nettovermögen ab 50'000 Franken
-200-2'000
-b)
-Anordnung zur Aufnahme eines öffentlichen Inventars nach Artikel 405 Absatz 3 ZGB2)
-100-1'000
-c)
-Erteilung von Zustimmungen nach Artikel 416 Absatz
-1 Ziffer 3 bis 9 ZGB3). Von der Gebühr kann abgesehen
-werden, wenn die betroffene Person keinen finanziellen Vorteil aus dem Geschäft zieht.
-200-2'000
-d)
-Prüfung und Genehmigung der Rechnung bei Beistandschaften, Vormundschaften und anderen Vermögensverwaltungen sowie -kontrollen
-500-5'000
-e)
-Vormundschaften und Beistandschaften im Zusammenhang mit Adoptionen einschliesslich die Ernennung von Mandatsträgerinnen und Mandatsträgern
-100-1'000
-f)
-Zustimmung zur Adoption gemäss Artikel 265 ZGB4)
-100-1'000
-1)
-2)
-3)
-4)
+§ 87*
 
-SR 211.111.1.
-SR 210.
-SR 210.
-SR 210.
-
-19
-
-615.11
-g)
-
-h)
-i)
-j)
-k)
-
-Verfahren zur Regelung, Ausgestaltung und Umsetzung des persönlichen Verkehrs, einschliesslich der
-Anordnung, Änderung und Aufhebung von Schutzmassnahmen
-Genehmigung einer Abfindungsvereinbarung nach
-Artikel 288 ZGB1)
-Verfahren zur Regelung der elterlichen Sorge, einschliesslich der Ausgestaltung und Umsetzung der Obhutsausübung
-Entgegennahme der Erklärung für die gemeinsame elterliche Sorge
-Schriftliche Auskünfte über das Bestehen oder nicht
-Bestehen einer Massnahme und über die Regelung
-der elterlichen Sorge gegenüber Privatpersonen und
-privaten Unternehmen
-
-200-5'000
-200-2'000
-200-5'000
-30
-
-20
+…
 
 § 88
 Entschädigung für Mandatsträger und Mandatsträgerinnen
@@ -1354,43 +1472,37 @@ Gebühren des Staatsarchives
 Die Gebühren betragen für
 a)
 Archivalische und genealogische Nachforschungen
-
-1)
-
-20
-
-SR 210.
-
-50-5'000
-
-615.11
 b)
-c)
-
-d)
-e)
-
 Abschriften, Übersetzungen, Transkriptionen sowie
 deren Bescheinigungen oder Beglaubigungen
+c)
 Rückvergrösserung ab Mikrofilmlesegerät
 1.
 Format A4
 2.
 Format A3
-Reproduktion von Archivgut
+d)* Reproduktion von Archivgut
+e)*
 Ausleihe von Archivgut zu Ausstellungszwecken (pro
 Stück)
+f)*
+Fotokopien und Scans (pro Seite)
 
+50-5'000
 50-5'000
 1.50
 2
-30
-10-100
+40
+50-1000
+1
 
 § 90
 Patenturkunde
 1
 Die Gebühren für das Ausstellen einer Patenturkunde oder eines Duplikates für Rechtsanwälte, Notare und Gerichtsschreiber betragen 100 Franken.
+22
+
+615.11
 § 91
 Beglaubigung, Bescheinigung, Apostille
 1
@@ -1453,27 +1565,14 @@ a)*
 Ermächtigung zur Ausübung des Notariats:
 1.*
 wenn keine besonderen Abklärungen erforderlich sind
+250
 2.*
 wenn besondere Abklärungen erforderlich sind
+250-10'000
 b)
 Befreiung eines Notars von der Schweigepflicht
-
-1)
-
-250
-250-10'000
 100-2'000
-
-BGS 127.10.
-
-21
-
-615.11
 c)*
-
-d)*
-e)*
-
 Löschung der Ermächtigung zur Ausübung des Notariats:
 1.*
 auf eigenes Gesuch
@@ -1481,11 +1580,11 @@ auf eigenes Gesuch
 2.*
 nicht auf eigenes Gesuch
 350-10'000
-Entgegennahme der Notariatsakten zur Aufbewahrung
+d)* Entgegennahme der Notariatsakten zur Aufbewahrung
 100-5'000
+e)*
 Eintragung und Löschung eines Notars im Schweizerischen Register der Urkundspersonen
 200
-
 § 95
 Begnadigung
 1
@@ -1496,6 +1595,14 @@ den Kantonsrat
 b)
 den Regierungsrat
 100-3'000
+
+1)
+
+BGS 127.10.
+
+23
+
+615.11
 § 96
 Enteignung
 1
@@ -1540,35 +1647,26 @@ bis 100'000
 b)
 100'001-500'000
 400
-1)
-
-22
-
-BGS 817.11.
-
-615.11
 c)
 500'001-1'000'000
+600
 d)
 1'000'001-5'000'000
+1'000
 e)
 5'000'001-10'000'000
+1'400
 f)
 10'000'001-20'000'000
+2'000
 g)
 20'000'001-50'000'000
+2'800
 h)
 über 50'000'000
+3'800
 2
 Als Bruttovermögen gilt die Bilanzsumme.
-
-600
-1'000
-1'400
-2'000
-2'800
-3'800
-
 § 99ter* Gebühren für Prüfungen, Verfügungen und Dienstleistungen
 1
 Die Stiftungsaufsicht erhebt für Prüfungen, Verfügungen und weitere
@@ -1579,19 +1677,27 @@ a)
 b)
 Urkundenüberprüfung, -änderung und -genehmigung
 300-5'000
+1)
+
+24
+
+BGS 817.11.
+
+615.11
 c)
+d)
+e)
+f)
+g)
+
 Reglementsprüfung, -änderung und -genehmigung
 300-3'000
-d)
 Fusion, Aufhebung oder Gesamtliquidation
 900-10'000
-e)
 Bearbeitung von Aufsichtsbeschwerden
 300-5'000
-f)
 Verhängung von aufsichtsrechtlichen Massnahmen
 450-5'000
-g)
 Befreiung von der Pflicht zur Bezeichnung einer Revisionsstelle
 200-1'000
 h)
@@ -1628,11 +1734,7 @@ e)
 Langfristige Belegung ohne kommerzielle Nutzung
 (insbesondere Kreisel-Innenflächen, Areal neben Verkehrsflächen etc.) unter Berücksichtigung des Realwertes der beanspruchten Fläche, pro Jahr
 100-10'000
-23
-
-615.11
 f)
-
 Abgeltung Durchleitungsrecht, pro Laufmeter, je nach
 Charakter der Strasse
 1-10
@@ -1648,6 +1750,10 @@ verbunden (insbesondere Baustelle mit Lichtsignalanlage, Aufhebung von Fussgäng
 3
 Die Gebühren für die Bewilligung von Verankerungen im Strassenareal
 betragen je nach Tonnen Zugkraft 150-10'000 Franken.
+
+25
+
+615.11
 § 101 Gebühren für Kreisbauämter
 1
 Die Gebühren für Tätigkeiten der Kreisbauämter nach der Kantonalen
@@ -1687,18 +1793,6 @@ bis 500'000
 c)
 zusätzlich pro kW
 20
-
-1)
-2)
-3)
-
-24
-
-BGS 711.61.
-BGS 712.15.
-BGS 712.15.
-
-615.11
 § 105
 
 Nutzung öffentlicher Oberflächengewässer und von öffentlichem
@@ -1728,7 +1822,39 @@ pro Minutenliter
 2.
 Mindestgebühr
 100
+1)
+2)
+3)
+
+26
+
+BGS 711.61.
+BGS 712.15.
+BGS 712.15.
+
+615.11
 c)
+
+d)
+
+e)
+f)
+
+g)
+
+h)
+
+i)
+
+j)
+k)
+l)
+
+m)
+
+n)
+o)
+
 Entnahme von Grund- und Quellwasser. Kategorie A: private Nutzung als Trinkwasser
 1.
 Wasserrechtszins, pro Minutenliter
@@ -1739,7 +1865,6 @@ Wasserverbrauchszins, pro m³
 3.
 Mindestgebühr
 300
-d)
 Entnahme von Grund- und Quellwasser. Kategorie B: öffentliche
 Nutzung als Trinkwasser
 1.
@@ -1751,9 +1876,7 @@ Wasserverbrauchszins, pro m³
 3.
 Mindestgebühr
 100
-e)
 Wird die Fassung nach Buchstaben c und d allein für die Trinkwasserversorgung in Notlagen betriebsbereit gehalten, können Wasserrechts- wie Wasserverbrauchszins reduziert werden.
-f)
 Entnahme von Grund- und Quellwasser. Kategorie C: Nutzung für
 industrielle und gewerbliche Zwecke
 1.
@@ -1765,7 +1888,6 @@ Wasserverbrauchszins, pro m³
 3.
 Mindestgebühr
 400
-g)
 Entnahme von Grund- und Quellwasser. Kategorie D: Nutzung für
 Wärmepumpe (heizen oder kühlen) bei Wiederversickerung
 1.
@@ -1777,7 +1899,6 @@ Wasserrechtszins, pro m³
 3.
 Mindestgebühr
 300
-h)
 Entnahme von Grund- und Quellwasser. Kategorie E: Nutzung zur
 Bewässerung von landwirtschaftlichen Kulturen
 1.
@@ -1789,7 +1910,6 @@ Wasserverbrauchszins, pro m³
 3.
 Mindestgebühr
 300
-i)
 Entnahme von Grund- und Quellwasser. Kategorie F: Grundwasserabsenkung (bei Ableitung in Vorflut, usw.)
 1.
 Wasserrechtszins, pro Minutenliter
@@ -1797,22 +1917,15 @@ Wasserrechtszins, pro Minutenliter
 2.
 Mindestgebühr
 400
-25
-
-615.11
-j)
-
 Betrieb von Wärmepumpenanlagen durch Oberflächenwasser
 1.
 pro MJ/h
 1
-k)
 Entnahme von Wasser zur Kühlung von Kernkraftwerken
 1.
 pro m³ verdunstetes Wasser (Differenz zwischen
 Wasserentnahme und Wasserrückgabe)
 -.22
-l)
 Schiffshäuser und andere Bauten
 1.
 pro m² beanspruchte Wasserfläche
@@ -1820,7 +1933,6 @@ pro m² beanspruchte Wasserfläche
 2.
 Mindestgebühr
 240
-m)
 Schiffsstege
 1.
 pro m² beanspruchte Wasserfläche
@@ -1828,16 +1940,17 @@ pro m² beanspruchte Wasserfläche
 2.
 Mindestgebühr
 60
-n)
 Schiffsanbindepfosten
 1.
 je Anbindestelle
 120
-o)
 pro Schiff
 1.
 ohne Motor
 100
+27
+
+615.11
 2.
 mit Motorenleistung bis 6 kW
 150
@@ -1912,15 +2025,9 @@ mittleren Grundwasserspiegel
 Konzession, pro m³ umbauten Raum, unterhalb
 des mittleren Grundwasserspiegels
 1-10
-26
-
-615.11
 4.
-
 Mindestgebühr
-
 200
-
 § 106 Umweltschutzgesetzgebung
 1
 Für Tätigkeiten nach der eidgenössischen Umweltschutzgesetzgebung
@@ -1935,9 +2042,16 @@ Publikationen
 2
 Die Gebühren für die Beurteilung von Umweltverträglichkeitsprüfungen
 (inkl. Erfolgskontrolle nach der eidgenössischen Verordnung über die Umweltverträglichkeitsprüfung (UVPV) vom 19. Oktober 19881)) betragen 100100'000 Franken.
-3
+
+1)
+
+28
+
+SR 814.011.
+
+615.11
 Für Tätigkeiten nach der eidgenössischen Verordnung über den Schutz
-vor Störfällen (Störfallverordnung, StFV) vom 27. Februar 1991 2) sind folgende Gebühren geschuldet:
+vor Störfällen (Störfallverordnung, StFV) vom 27. Februar 1991 1) sind folgende Gebühren geschuldet:
 a)
 Beurteilung von Kurzberichten und Risikoermittlungen
 100-10'000
@@ -1946,7 +2060,7 @@ Kontrolle und Anordnung von Massnahmen
 100-5'000
 4
 Für Tätigkeiten nach der eidgenössischen Luftreinhalte-Verordnung (LRV)
-vom 16. Dezember 19853) sind folgende Gebühren geschuldet:
+vom 16. Dezember 19852) sind folgende Gebühren geschuldet:
 a)
 Kontrolle und Erlass einer Verfügung
 100-10'000
@@ -1959,10 +2073,10 @@ und Feuerungskontrolleurinnen, pro Kontrolle
 5
 5
 Für Tätigkeiten nach der eidgenössischen Lärmschutz-Verordnung (LSV)
-vom 15. Dezember 19864) und der eidgenössischen Verordnung über den
+vom 15. Dezember 19863) und der eidgenössischen Verordnung über den
 Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden
 Schalleinwirkungen und Laserstrahlen (Schall- und Laserverordnung, SLV)
-vom 28. Februar 20075) sind folgende Gebühren geschuldet:
+vom 28. Februar 20074) sind folgende Gebühren geschuldet:
 a)
 Erlass einer Verfügung
 100-2'000
@@ -1971,9 +2085,9 @@ Bewilligung, Kontrolle, Messungen
 100-10'000
 6
 Für Tätigkeiten nach der eidgenössischen Technischen Verordnung über
-Abfälle (TVA) vom 10. Dezember 19906), der eidgenössischen Verordnung
-über den Verkehr mit Abfällen (VeVA) vom 22. Juni 20057) und den die Abfallwirtschaft betreffenden Bestimmungen des kantonalen Gesetzes über
-Wasser, Boden und Abfall (GWBA) vom 4. März 2009 8) sind folgende Gebühren geschuldet:
+Abfälle (TVA) vom 10. Dezember 19905), der eidgenössischen Verordnung
+über den Verkehr mit Abfällen (VeVA) vom 22. Juni 20056) und den die Abfallwirtschaft betreffenden Bestimmungen des kantonalen Gesetzes über
+Wasser, Boden und Abfall (GWBA) vom 4. März 2009 7) sind folgende Gebühren geschuldet:
 a)
 Betriebs- und andere Bewilligungen
 100-20'000
@@ -1987,6 +2101,18 @@ d)
 Kontrolle und Erfassen von Listen und Berichten pro
 Seite resp. Bericht
 20-500
+7
+Für Tätigkeiten nach dem eidgenössischen Strahlenschutzgesetz (StSG)
+vom 22. März 19918) und der eidgenössischen Strahlenschutzverordnung
+(StSV) vom 22. Juni 19949) sind folgende Gebühren geschuldet:
+a)
+Durchführen von Messungen
+100-2'000
+b)
+Kontrolle und Erlass einer Verfügung
+100-10'000
+3
+
 1)
 2)
 3)
@@ -1995,8 +2121,8 @@ Seite resp. Bericht
 6)
 7)
 8)
+9)
 
-SR 814.011.
 SR 814.012.
 SR 814.318.142.1.
 SR 814.41.
@@ -2004,25 +2130,17 @@ SR 814.49.
 SR 814.600.
 SR 814.610.
 BGS 712.15.
+SR 814.50.
+SR 814.501.
 
-27
+29
 
 615.11
-Für Tätigkeiten nach dem eidgenössischen Strahlenschutzgesetz (StSG)
-vom 22. März 19911) und der eidgenössischen Strahlenschutzverordnung
-(StSV) vom 22. Juni 19942) sind folgende Gebühren geschuldet:
-a)
-Durchführen von Messungen
-100-2'000
-b)
-Kontrolle und Erlass einer Verfügung
-100-10'000
-8
 Für Tätigkeiten nach der eidgenössischen Verordnung über die Sanierung
 von belasteten Standorten (Altlasten-Verordnung, AltlV) vom 26. August
-19983) und den die Abfallwirtschaft betreffenden Bestimmungen des
+19981) und den die Abfallwirtschaft betreffenden Bestimmungen des
 kantonalen Gesetzes über Wasser, Boden und Abfall (GWBA) vom 4. März
-20094) sind folgende Gebühren geschuldet:
+20092) sind folgende Gebühren geschuldet:
 a)
 Genehmigung von Pflichtenheften für technische Untersuchungen
 200-10'000
@@ -2040,12 +2158,12 @@ Erteilung von Auskünften
 200-10'000
 9
 Die Gebühren für Tätigkeiten nach der Verordnung über Belastungen des
-Bodens (VBBo) vom 1. Juli 19985) betragen 200-30'000 Franken.
+Bodens (VBBo) vom 1. Juli 19983) betragen 200-30'000 Franken.
 10
 Für Tätigkeiten nach der eidgenössischen Verordnung über den Umgang
 mit Organismen in geschlossenen Systemen (Einschliessungsverordnung,
-ESV) vom 9. Mai 20126) in geschlossenen Systemen und der eidgenössischen
-Verordnung über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV) vom 10. September 2008 7) sind folgende Gebühren
+ESV) vom 9. Mai 20124) in geschlossenen Systemen und der eidgenössischen
+Verordnung über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV) vom 10. September 2008 5) sind folgende Gebühren
 geschuldet:
 a)
 Kontrolle und Erlass einer Verfügung
@@ -2055,7 +2173,7 @@ Erhebung und Untersuchung von Proben
 300-10'000
 11
 Für Tätigkeiten nach der eidgenössischen Verordnung über den Schutz
-vor nichtionisierender Strahlung (NISV) vom 23. Dezember 19998) sind folgende Gebühren geschuldet:
+vor nichtionisierender Strahlung (NISV) vom 23. Dezember 19996) sind folgende Gebühren geschuldet:
 a)
 Überprüfung der Berechnungsgrundlagen
 200-2'000
@@ -2069,7 +2187,7 @@ Verfassen spezieller Berichte
 d)
 Ausnahmebewilligungen
 200-2'000
-7
+8
 
 § 107 Überwachung von Deponien
 1
@@ -2083,19 +2201,19 @@ von Inertstoffdeponien, pro m³ Deponiematerial (fest)
 2
 Die Gebühren für den Unterhaltsdienst für Abfalldeponien betragen pro
 m³ Deponiematerial (fest) 5 Franken.
+3
+Die Gebühren nach Absatz 2 werden für die langfristige Überwachung
+der Abfalldeponien verwendet.
+
 1)
 2)
 3)
 4)
 5)
 6)
-7)
-8)
 
-28
+30
 
-SR 814.50.
-SR 814.501.
 SR 814.680.
 BGS 712.15.
 SR 814.12.
@@ -2104,10 +2222,6 @@ SR 814.911.
 SR 814.710.
 
 615.11
-Die Gebühren nach Absatz 2 werden für die langfristige Überwachung
-der Abfalldeponien verwendet.
-3
-
 § 108 Gewässerschutzgesetzgebung
 1
 Für Tätigkeiten nach der eidgenössischen und kantonalen Gewässerschutzgesetzgebung sind folgende Gebühren geschuldet:
@@ -2195,7 +2309,7 @@ d)
 SR 916.161.
 SR 916.171.
 
-29
+31
 
 615.11
 § 112 Gefahrengutbeauftragtenverordnung
@@ -2238,12 +2352,10 @@ von Hunden (Hundegesetz) vom 7. November 20062) betragen:
 a)
 Haltebewilligung für Hunde bestimmter Rassen (§ 4)
 200-3‘000
-b)
-Anordnung von Massnahmen (§ 5)
-100-1'500
-c)
-Kennzeichnungskontrolle (§ 11)
-40
+b)* Anordnung von Massnahmen (§ 5)
+100-3'000
+c)*
+…
 d)
 Mahngebühr pro Mahnung
 50
@@ -2263,7 +2375,7 @@ c)
 2)
 3)
 
-30
+32
 
 SR 741.622.
 BGS 614.71.
@@ -2358,7 +2470,7 @@ nach Aufwand in Rechnung gestellt.
 
 SR 916.441.22.
 
-31
+33
 
 615.11
 2.2.21. Wald, Jagd und Fischerei
@@ -2439,7 +2551,7 @@ die Wiederholung der praktischen oder der theoretischen Jagdprüfung
 c)
 Duplikate für Prüfungsausweise
 
-32
+34
 
 600
 200
@@ -2531,7 +2643,7 @@ Mitberichte im Bereich Wildschutz und Lebensraumerhaltung
 50-1'000
 50-5'000
 
-33
+35
 
 615.11
 c)
@@ -2608,7 +2720,7 @@ Bewilligungen für technische Eingriffe in Gewässer
 1
 Die Gebühren für andere wald-, jagd- und fischereirechtliche Verfügungen betragen 50-1'000 Franken.
 
-34
+36
 
 615.11
 § 129 Auslagen
@@ -2682,7 +2794,7 @@ Grösse des umbauten Raumes
 SR 822.11.
 SR 221.214.1.
 
-35
+37
 
 615.11
 c)
@@ -2755,7 +2867,7 @@ Für kleine Pokerturniere pro Veranstaltungsort
 4)
 5)
 
-36
+38
 
 SR 941.298.1.
 SR 941.298.1.
@@ -2823,7 +2935,7 @@ Pauschalbetrag von 20-100 Franken in Rechnung gestellt werden.
 BGS 512.41.
 BGS 721.532.
 
-37
+39
 
 615.11
 3.1bis. Gerichtsverwaltungssachen*
@@ -2895,7 +3007,7 @@ Andere ihm von der Gesetzgebung übertragene
 Entscheide
 50-5'000
 
-38
+40
 
 615.11
 e)
@@ -2981,7 +3093,7 @@ Beschwerden gegen die Katasterschätzung 2 Promille des strittigen Schätzungsbe
 BGS 125.12.
 BGS 125.12.
 
-39
+41
 
 615.11
 In besonderen Fällen, wie bei Steuerhoheitsstreitigkeiten, Zwischenveranlagungen, Anwendung von § 58 Absatz 3 StG1), Steueraufschub, Verfahrens- und Bezugsfragen, kann auf den Zuschlag verzichtet werden.
@@ -3040,7 +3152,7 @@ Diese bestimmen die zuständige Vollzugsbehörde.
 1)
 2)
 
-40
+42
 
 BGS 614.11.
 SR 220.
@@ -3092,7 +3204,7 @@ Der Stundenansatz für die Bestimmung der Entschädigung der amtlichen
 Verteidiger und unentgeltlichen Rechtsbeistände sowie für die Ausfallhaftung des Staates beträgt 180 Franken zuzüglich Mehrwertsteuer.
 4
 Die Stundenansätze beruhen auf dem Teuerungsstand vom 30. September 2006. Sie werden jeweils der Teuerung angepasst, wenn diese im Vergleich zur aktuellen Festsetzung 5 Prozent beträgt. Die Gerichtsverwaltungskommission legt die neuen Stundenansätze durch Weisung fest.
-41
+43
 
 615.11
 Die Vergütung für Fotokopien beträgt 50 Rappen pro Stück. Für die Reiseauslagen gilt § 157 Absatz 3.
@@ -3137,7 +3249,7 @@ Im Verwaltungsgerichtsverfahren ist § 160 sinngemäss anwendbar.
 
 1)
 
-42
+44
 
 SR 312.0.
 
@@ -3151,7 +3263,7 @@ beträgt 100–3'000 Franken.
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 Die Referendumsfrist ist am .... unbenutzt abgelaufen. Publiziert im Amtsblatt vom ....
 
-43
+45
 
 615.11
 * Änderungstabelle - Nach Beschluss
@@ -3308,7 +3420,7 @@ Titel 2.2.16.bis
 § 41 Abs. 1
 § 41 Abs. 1, a)
 
-44
+46
 
 Änderung
 geändert
@@ -3687,7 +3799,7 @@ GS 2020, 22
 GS 2020, 50
 GS 2020, 50
 
-45
+47
 
 615.11
 Beschluss
@@ -3770,7 +3882,35 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 
-46
+13.11.2024
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+03.09.2025
+
+01.01.2026
+
+03.09.2025
+03.09.2025
+
+01.01.2026
+01.01.2026
+
+48
 
 Element
 § 94 Abs. 1, a),
@@ -3854,6 +3994,23 @@ geändert
 § 94 Abs. 1, d) geändert
 § 152bis Abs. 1, geändert
 a), 2.
+§ 115 Abs. 1, c) aufgehoben
+§ 32bis Abs. 2
+eingefügt
+§ 40 Abs. 1, a) geändert
+§ 40 Abs. 1, d) geändert
+§ 40 Abs. 2
+geändert
+§ 41 Abs. 1, a) geändert
+§ 41 Abs. 1, b) geändert
+§ 41 Abs. 1, b), aufgehoben
+1.
+§ 41 Abs. 1, b), aufgehoben
+2.
+§ 41 Abs. 1, cbis) geändert
+§ 41 Abs. 1,
+eingefügt
+gbis)
 
 GS 2021, 39
 GS 2022, 36
@@ -3881,6 +4038,181 @@ GS 2024, 9
 GS 2024, 20
 GS 2024, 20
 GS 2024, 20
+GS 2024, 44
+GS 2025, 36
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+
+615.11
+Beschluss
+03.09.2025
+03.09.2025
+
+Inkrafttreten
+01.01.2026
+01.01.2026
+
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+03.09.2025
+03.09.2025
+
+01.01.2026
+01.01.2026
+
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+11.11.2025
+11.11.2025
+11.11.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Element
+§ 41 Abs. 1, i)
+§ 41 Abs. 2,
+ater)
+§ 41 Abs. 2, b)
+§ 41 Abs. 2, c)
+§ 41 Abs. 3
+§ 41 Abs. 4
+§ 41 Abs. 5
+§ 41bis
+§ 43
+
+Änderung
+geändert
+geändert
+
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+§ 43 Abs. 1
+geändert
+§ 44
+Sachüberschrift
+geändert
+§ 44 Abs. 1
+geändert
+bis
+Titel 2.2.9 .
+eingefügt
+§ 45bis
+eingefügt
+§ 45ter
+eingefügt
+§ 45quater
+eingefügt
+quinquies
+§ 45
+eingefügt
+§ 45sexies
+eingefügt
+§ 59 Abs. 1, b) geändert
+§ 59 Abs. 2
+geändert
+§ 59 Abs. 2, a) aufgehoben
+§ 59 Abs. 2, b) aufgehoben
+§ 84 Abs. 1
+geändert
+§ 85 Abs. 1
+geändert
+§ 87
+aufgehoben
+§ 115 Abs. 1, b) geändert
+§ 89 Abs. 1, d) geändert
+§ 89 Abs. 1, e) geändert
+§ 89 Abs. 1, f)
+eingefügt
+
+GS Fundstelle
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 50
+GS 2025, 50
+GS 2025, 50
+
+49
 
 615.11
 * Änderungstabelle - Nach Artikel
@@ -3946,6 +4278,7 @@ eingefügt
 § 31 Abs. 1, a),
 2.
 § 32bis
+§ 32bis Abs. 2
 § 37
 § 37 Abs. 1, c)
 § 37 Abs. 1, d)
@@ -3964,6 +4297,7 @@ eingefügt
 GS 2020, 50
 
 07.05.2019
+03.09.2025
 20.03.2024
 10.05.2017
 10.05.2017
@@ -3971,6 +4305,7 @@ GS 2020, 50
 19.12.2018
 
 01.10.2019
+01.01.2026
 01.01.2025
 01.01.2018
 01.01.2018
@@ -3978,6 +4313,7 @@ GS 2020, 50
 01.09.2019
 
 GS 2019, 15
+GS 2025, 36
 GS 2024, 9
 GS 2017, 23
 GS 2017, 23
@@ -3986,38 +4322,161 @@ GS 2018, 35
 
 § 40 Abs. 1
 § 40 Abs. 1, a)
+§ 40 Abs. 1, a)
 § 40 Abs. 1, b)
 § 40 Abs. 1, c)
 § 40 Abs. 1, d)
+§ 40 Abs. 1, d)
+§ 40 Abs. 2
 § 40 Abs. 2
 § 41
 
 19.12.2018
 19.12.2018
+03.09.2025
 19.12.2018
 19.12.2018
 19.12.2018
+03.09.2025
 19.12.2018
+03.09.2025
 19.12.2018
 
 01.09.2019
 01.09.2019
+01.01.2026
 01.09.2019
 01.09.2019
 01.09.2019
+01.01.2026
 01.09.2019
+01.01.2026
 01.09.2019
 
 § 41 Abs. 1
 § 41 Abs. 1, a)
+§ 41 Abs. 1, a)
 § 41 Abs. 1, b)
+§ 41 Abs. 1, b)
+§ 41 Abs. 1, b),
+1.
+§ 41 Abs. 1, b),
+2.
 § 41 Abs. 1, c)
+§ 41 Abs. 1, cbis)
 § 41 Abs. 1, cbis)
 § 41 Abs. 1, d)
 § 41 Abs. 1, e)
 § 41 Abs. 1, f)
+
+19.12.2018
+19.12.2018
+03.09.2025
+19.12.2018
+03.09.2025
+03.09.2025
+
+01.09.2019
+01.09.2019
+01.01.2026
+01.09.2019
+01.01.2026
+01.01.2026
+
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+03.09.2025
+
+01.01.2026
+
+aufgehoben
+
+GS 2025, 35
+
+19.12.2018
+19.12.2018
+03.09.2025
+19.12.2018
+19.12.2018
+19.12.2018
+
+01.09.2019
+01.09.2019
+01.01.2026
+01.09.2019
+01.09.2019
+01.09.2019
+
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+
+GS 2018, 35
+GS 2018, 35
+GS 2025, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+
+50
+
+GS 2019, 15
+GS 2019, 15
+GS 2019, 15
+GS 2020, 50
+GS 2020, 50
+
+GS 2018, 35
+GS 2018, 35
+GS 2025, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2025, 35
+GS 2018, 35
+GS 2025, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+GS 2025, 35
+GS 2018, 35
+GS 2025, 35
+GS 2025, 35
+
+615.11
+Element
 § 41 Abs. 1, g)
+§ 41 Abs. 1,
+gbis)
 § 41 Abs. 1, h)
+§ 41 Abs. 1, i)
 § 41 Abs. 1, i)
 § 41 Abs. 2
 § 41 Abs. 2, a)
@@ -4025,155 +4484,182 @@ GS 2018, 35
 abis)
 § 41 Abs. 2,
 ater)
+§ 41 Abs. 2,
+ater)
+§ 41 Abs. 2, b)
+§ 41 Abs. 2, c)
 § 41 Abs. 3
+§ 41 Abs. 3
+§ 41 Abs. 4
+§ 41 Abs. 5
+§ 41bis
 § 42
-
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-19.12.2018
-
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-01.09.2019
-
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-
-19.12.2018
-
-01.09.2019
-
-eingefügt
-
-GS 2018, 35
-
-19.12.2018
-17.05.2017
-
-01.09.2019
-01.10.2017
-
-eingefügt
-aufgehoben
-
-GS 2018, 35
-GS 2017, 27
-
-GS 2019, 15
-GS 2019, 15
-GS 2019, 15
-GS 2020, 50
-GS 2020, 50
-
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-GS 2018, 35
-
-47
-
-615.11
-Element
-§ 44
+§ 43
 
 Beschluss
 19.12.2018
+03.09.2025
 
 Inkrafttreten
 01.09.2019
+01.01.2026
+
+Änderung
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2018, 35
+GS 2025, 35
+
+19.12.2018
+19.12.2018
+03.09.2025
+19.12.2018
+19.12.2018
+19.12.2018
+
+01.09.2019
+01.09.2019
+01.01.2026
+01.09.2019
+01.09.2019
+01.09.2019
+
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+GS 2018, 35
+GS 2018, 35
+GS 2025, 35
+GS 2018, 35
+GS 2018, 35
+GS 2018, 35
+
+19.12.2018
+
+01.09.2019
+
+eingefügt
+
+GS 2018, 35
+
+03.09.2025
+
+01.01.2026
+
+geändert
+
+GS 2025, 35
+
+03.09.2025
+03.09.2025
+19.12.2018
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+17.05.2017
+03.09.2025
+
+01.01.2026
+01.01.2026
+01.09.2019
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.10.2017
+01.01.2026
+
+GS 2025, 35
+GS 2025, 35
+GS 2018, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2017, 27
+GS 2025, 35
+
+§ 43 Abs. 1
+§ 44
+
+03.09.2025
+19.12.2018
+
+01.01.2026
+01.09.2019
+
+§ 44
+
+03.09.2025
+
+01.01.2026
 
 § 44 Abs. 1
+§ 44 Abs. 1
+Titel 2.2.9bis.
+§ 45bis
+§ 45ter
+§ 45quater
+§ 45quinquies
+§ 45sexies
 § 52 Abs. 1, a)
 § 52 Abs. 1, c)
 § 52 Abs. 1, d)
 § 52 Abs. 1, f)
 § 52 Abs. 1, g)
+§ 59 Abs. 1, b)
+§ 59 Abs. 2
+§ 59 Abs. 2, a)
+§ 59 Abs. 2, b)
 § 61 Abs. 1, e)
 § 62 Abs. 1, a)
 § 64
 
 19.12.2018
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
 07.05.2019
 07.05.2019
 07.05.2019
 07.05.2019
 07.05.2019
+03.09.2025
+03.09.2025
+03.09.2025
+03.09.2025
 07.11.2023
 07.05.2019
 06.05.2020
 
 01.09.2019
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.10.2019
 01.10.2019
 01.10.2019
 01.10.2019
 01.10.2019
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.04.2024
 01.10.2019
 01.03.2021
@@ -4190,12 +4676,86 @@ Inkrafttreten
 01.03.2021
 01.04.2024
 
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+Sachüberschrift
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+Sachüberschrift
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+
+GS 2025, 35
+GS 2018, 35
+GS 2025, 35
+GS 2018, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2019, 15
+GS 2019, 15
+GS 2019, 15
+GS 2019, 15
+GS 2019, 15
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2025, 35
+GS 2023, 49
+GS 2019, 15
+GS 2020, 22
+GS 2020, 22
+GS 2020, 22
+GS 2023, 49
+
+51
+
+615.11
+Element
 § 65 Abs. 2
 § 67
 
+Beschluss
 07.11.2023
 06.05.2020
 
+Inkrafttreten
 01.04.2024
 01.03.2021
 
@@ -4215,7 +4775,13 @@ Inkrafttreten
 § 72 Abs. 1
 § 72 Abs. 2
 § 73bis
+§ 84 Abs. 1
+§ 85 Abs. 1
 § 86bis
+§ 87
+§ 89 Abs. 1, d)
+§ 89 Abs. 1, e)
+§ 89 Abs. 1, f)
 § 94 Abs. 1, a)
 § 94 Abs. 1, a),
 1.
@@ -4231,6 +4797,8 @@ Inkrafttreten
 Titel 2.2.16.bis
 § 99bis
 § 99ter
+§ 115 Abs. 1, b)
+§ 115 Abs. 1, c)
 § 118bis
 § 123 Abs. 1
 § 123 Abs. 1, a)
@@ -4241,56 +4809,67 @@ Titel 2.2.16.bis
 § 123 Abs. 1, c)
 § 123 Abs. 1, d)
 § 123 Abs. 1, d)
+§ 123 Abs. 1,
+d), 1.
+§ 123 Abs. 1,
+d), 2.
+§ 123 Abs. 1,
+d), 3.
+§ 123 Abs. 1, e)
+§ 123 Abs. 1, e)
 
 07.05.2019
 07.11.2023
 07.11.2023
 06.05.2020
+03.09.2025
+03.09.2025
 19.12.2018
+03.09.2025
+11.11.2025
+11.11.2025
+11.11.2025
 08.09.2020
 08.09.2020
 
-48
+52
 
 GS Fundstelle
-GS 2018, 35
+GS 2023, 49
+GS 2020, 22
 
 01.10.2019
 01.04.2024
 01.04.2024
 01.03.2021
+01.01.2026
+01.01.2026
 01.09.2019
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.08.2021
 01.08.2021
 
 Änderung
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
 Sachüberschrift
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 geändert
+geändert
+eingefügt
 aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-Sachüberschrift
-geändert
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-eingefügt
-Sachüberschrift
 geändert
 geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 eingefügt
 geändert
 eingefügt
@@ -4328,6 +4907,8 @@ GS 2020, 50
 20.12.2017
 20.12.2017
 20.12.2017
+03.09.2025
+13.11.2024
 17.05.2017
 09.11.2016
 09.11.2016
@@ -4338,12 +4919,15 @@ GS 2020, 50
 07.09.2022
 09.11.2016
 07.09.2022
+09.11.2016
 
 01.01.2025
 01.03.2020
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2026
+01.01.2026
 01.10.2017
 01.01.2018
 01.01.2018
@@ -4354,12 +4938,15 @@ GS 2020, 50
 01.01.2024
 01.01.2018
 01.01.2024
+01.01.2018
 
 geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -4370,12 +4957,15 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 
 GS 2024, 20
 GS 2019, 46
 GS 2017, 63
 GS 2017, 63
 GS 2017, 63
+GS 2025, 35
+GS 2024, 44
 GS 2017, 27
 GS 2016, 39
 GS 2016, 39
@@ -4386,42 +4976,55 @@ GS 2016, 39
 GS 2022, 36
 GS 2016, 39
 GS 2022, 36
+GS 2016, 39
 
+09.11.2016
+
+01.01.2018
+
+aufgehoben
+
+GS 2016, 39
+
+09.11.2016
+
+01.01.2018
+
+aufgehoben
+
+GS 2016, 39
+
+09.11.2016
+07.09.2022
+
+01.01.2018
+01.01.2024
+
+geändert
+geändert
+
+GS 2016, 39
+GS 2022, 36
+
+GS 2020, 22
+GS 2020, 22
+GS 2023, 49
+GS 2019, 15
+GS 2023, 49
+GS 2023, 49
+GS 2020, 22
+GS 2025, 35
+GS 2025, 35
 GS 2018, 35
-GS 2019, 15
-GS 2019, 15
-GS 2019, 15
-GS 2019, 15
-GS 2019, 15
-GS 2023, 49
-GS 2019, 15
-GS 2020, 22
-GS 2020, 22
-GS 2020, 22
-GS 2023, 49
-GS 2023, 49
-GS 2020, 22
-GS 2020, 22
-GS 2020, 22
-GS 2023, 49
-GS 2019, 15
-GS 2023, 49
-GS 2023, 49
-GS 2020, 22
-GS 2018, 35
+GS 2025, 35
+GS 2025, 50
+GS 2025, 50
+GS 2025, 50
 GS 2020, 50
 GS 2020, 50
 
 615.11
 Element
-§ 123 Abs. 1,
-d), 1.
-§ 123 Abs. 1,
-d), 2.
-§ 123 Abs. 1,
-d), 3.
-§ 123 Abs. 1, e)
-§ 123 Abs. 1, e)
 § 123 Abs. 1,
 e), 1.
 § 123 Abs. 1,
@@ -4450,38 +5053,6 @@ Inkrafttreten
 aufgehoben
 
 GS Fundstelle
-GS 2016, 39
-
-09.11.2016
-
-01.01.2018
-
-aufgehoben
-
-GS 2016, 39
-
-09.11.2016
-
-01.01.2018
-
-aufgehoben
-
-GS 2016, 39
-
-09.11.2016
-07.09.2022
-09.11.2016
-
-01.01.2018
-01.01.2024
-01.01.2018
-
-geändert
-geändert
-aufgehoben
-
-GS 2016, 39
-GS 2022, 36
 GS 2016, 39
 
 09.11.2016
@@ -4623,4 +5194,4 @@ GS 2019, 46
 GS 2019, 46
 GS 2024, 20
 
-49
+53
