@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "211.224"
 title: "Kantonale Pflegekinderverordnung"
 lang: "de"
-version: "2024-08-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/211.224/versions/1861/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/211.224/versions/2068/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14223"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonale Pflegekinderverordnung
 
-Vom 22.05.2018 (Stand 01.08.2024)
+Vom 22.05.2018 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -23,23 +23,24 @@ beschliesst:
 
 # 1 Zuständige Stellen
 
-###### § 1 Kindes- und Erwachsenenschutzbehörde
+###### § 1 \* …
 
-<sup>1</sup> Die Kindes- und Erwachsenenschutzbehörde ist zustände Behörde gemäss Art. 2 Abs. 1 und Art. 2a PAVO, sofern diese Verordnung nichts anderes regelt.
-
-<sup>2</sup> Im Bereich der Tagespflege nach Art. 12 PAVO kann die Kindes- und Erwachsenenschutzbehörde die Entgegennahme der Meldung und die Aufsicht mittels Leistungsvereinbarung einer anderen kantonalen oder kommunalen Behörde oder Stelle übertragen.
-
-###### § 2 Andere kantonale Dienststellen
+###### § 2 Zuständigkeiten \*
 
 <sup>1</sup> Gestützt auf Art. 2 Abs. 2 PAVO sind folgende Dienststellen für die Aufgaben gemäss Art. 2 Abs. 1 PAVO (Bewilligung und Aufsicht) zuständig:
 
 - a) das Amt für Justiz und Gemeinden bei Pflegeverhältnissen im Zusammenhang mit einer Adoption
-- b) das Kantonale Sozialamt bei Einrichtungen, die dazu bestimmt sind:
-  -  mehr als sechs Minderjährige zur Erziehung, Betreuung, Ausbildung, Beobachtung oder Behandlung tags- und nachtsüber aufzunehmen oder
-  -  mehr als sechs Jugendliche ab Ende der Schulpflicht zur regelmässigen Betreuung tagsüber aufzunehmen
-- c) \* die Dienststelle Familie und Jugend bei Einrichtungen für regelmässige familien- und schulergänzende Betreuung von Kindern und Jugendlichen tagsüber vor und während der Schulpflicht
+- b) \* das kantonale Sozialamt bei
+  -  Einrichtungen und Internaten von Privatschulen, die dazu bestimmt sind, mehrere Minderjährige zur Erziehung, Betreuung, Ausbildung, Beobachtung oder Behandlung tags- und nachtsüber aufzunehmen
+  -  sozialpädagogischen Angeboten, die dazu bestimmt sind, mehrere Minderjährige ab Ende der Schulpflicht zur regelmässigen Betreuung tags- und nachtsüber aufzunehmen
+  -  Pflegefamilien nach Art. 4 PAVO und § 5 dieser Verordnung
+- c) \* die Dienststelle Familie und Jugend
+  -  bei Einrichtungen für regelmässige familien- und schulergänzende Betreuung von Kindern und Jugendlichen tagsüber vor und während der Schulpflicht
+  -  für die Tagespflege nach Art. 12 PAVO
 
 <sup>2</sup> Bewilligung und Aufsicht im Bereich sonderpädagogische Heime und Platzierungen richten sich nach der Sonderschulverordnung[^1].
+
+<sup>3</sup> Für die Tagespflege mit Übernachtung gemäss § 5b dieser Verordnung ist die Dienststelle Familie und Jugend zuständig. \*
 
 ###### § 3 Zuständigkeit im Bereich IVSE
 
@@ -61,17 +62,35 @@ beschliesst:
 
 ###### § 5 Familienpflege
 
-<sup>1</sup> Die Bemessung des Pflegegeldes für Kinder und Jugendliche, die nach Art. 4 ff. PAVO in einer privaten Pflegefamilie untergebracht sind, richtet sich nach Anhang 1.
+<sup>1</sup> Grundsätzlich haben Pflegeeltern, bei welchen Minderjährige nach Art. 4 ff. PAVO untergebracht sind, Anspruch auf ein angemessenes Pflegegeld, sofern nichts Abweichendes vereinbart ist oder sich eindeutig aus den Umständen ergibt (Art. 294 Abs. 1 ZGB). Das Departement des Innern erlässt ein Reglement betreffend die Angemessenheit von Entschädigungen. Die Tarife werden alle zwei Jahre an die Teuerung angepasst. \*
+
+<sup>2</sup> Die Unterbringung in einer Pflegefamilie, die beabsichtigt, vier oder weniger Minderjährige zur Pflege aufzunehmen, fällt unter den Begriff der Familienpflege. Zusätzlich zu den Anforderungen gemäss Art. 4 ff. PAVO gelten für diese Familien die Bestimmungen im Anhang 1a. \*
+
+<sup>3</sup> Die Unterbringung in einer Pflegefamilie, die beabsichtigt, mehr als vier Minderjährige zur Pflege aufzunehmen, fällt unter den Begriff der Heimpflege im Sinne von Art. 13 Abs. 1 PAVO. Zusätzlich zu den Anforderungen gemäss Art. 13 ff. PAVO kommen für diese Familien die Bestimmungen im Anhang 3 zur Anwendung. \*
 
 ###### § 5a \* Tagespflege
 
 <sup>1</sup> Als Tagespflege im Sinne von Art. 12 PAVO gilt die regelmässige Betreuung tagsüber von maximal fünf Kindern unter zwölf Jahren gleichzeitig im eigenen Haushalt. Eigene Kinder werden miteingerechnet.
 
-<sup>2</sup> Die regelmässige Betreuung von mehr als fünf Kindern fällt unter den Begriff der Heimpflege im Sinne von Art. 13 Abs. 1 PAVO. Die Anforderungen gemäss Art. 13 ff. PAVO sowie die Bestimmungen im Anhang 2 gelten sinngemäss.
+<sup>2</sup> Die regelmässige Betreuung von mehr als fünf Kindern fällt unter den Begriff der Heimpflege im Sinne von Art. 13 Abs. 1PAVO. \*
+
+<sup>3</sup> Für die Erteilung der Eignungsbescheinigung und die Aufsicht im Bereich der Tagespflege nach Art. 12 PAVO gelten zusätzlich zu den Anforderungen gemäss Art. 12 PAVO die Bestimmungen im Anhang 4. \*
+
+###### § 5b \* Tagespflege mit Übernachtung
+
+<sup>1</sup> Wer sich ergänzend zur Tagespflege gemäss § 5a dieser Verordnung anbietet, Kinder unter zwölf Jahren gegen Entgelt während maximal drei Nächten pro Woche in seinem Haushalt zu betreuen, muss dies der Behörde melden.
+
+<sup>2</sup> Es dürfen maximal fünf Kinder gleichzeitig im Haushalt übernachten. Eigene Kinder werden mit einberechnet.
+
+<sup>3</sup> Für die Erteilung der Eignungsbescheinigung und die Aufsicht kommt Art. 12 PAVO sinngemäss zur Anwendung. Zusätzlich gelten die Bestimmungen im Anhang 4.
 
 ###### § 6 \* Heimpflege
 
-<sup>1</sup> Bei der Bewilligung der Heimpflege nach Art. 13 Abs. 1 lit. a PAVO ist der kantonale Bedarf zu berücksichtigen.
+<sup>1</sup> Für Einrichtungen und Internate von Privatschulen, die dazu bestimmt sind, mehrere Minderjährige zur Erziehung, Betreuung, Ausbildung, Beobachtung oder Behandlung tags- und nachtsüber aufzunehmen (§ 2 Abs. 1 lit. b Ziff. 1 dieser Verordnung) gelten zusätzlich zu den Anforderungen gemäss Art. 13 ff. PAVO die Bestimmungen im Anhang 3. \*
+
+<sup>1<sup>bis</sup></sup> Für sozialpädagogische Angebote, die dazu bestimmt sind, mehrere Jugendliche ab Ende der Schulpflicht zur regelmässigen Betreuung tags- und nachtsüber aufzunehmen (§ 2 Abs. 1 lit. b Ziff. 2 dieser Verordnung) kommen zusätzlich zu den Anforderungen gemäss Art. 13 ff. PAVO die Bestimmungen im Anhang 3 zur Anwendung. \*
+
+<sup>1<sup>ter</sup></sup> Bei der Bewilligung der Heimpflege nach Art. 13 Abs. 1 lit. a PAVO ist der kantonale Bedarf zu berücksichtigen. Der kantonale Bedarf wird mindestens alle drei Jahre erhoben. Das kantonale Sozialamt ergreift geeignete Massnahmen, um den kantonalen Bedarf zu decken. \*
 
 <sup>2</sup> … \*
 
@@ -85,102 +104,71 @@ beschliesst:
 
 <sup>2</sup> Mittagstischen, die noch über keine Betriebsbewilligung verfügen, wird für deren Beantragung eine Übergangsfrist bis am 31. Juli 2020 eingeräumt.
 
-# A1 Anhang 1: Bemessung des Pflegegeldes für Kinder und Jugendliche in privaten Pflegefamilien
+<sup>3</sup> Einrichtungen nach § 6 Abs. 1 dieser Verordnung, welche im Zeitpunkt des Inkrafttretens der Änderung vom 16. Dezember 2025 bereits über eine Betriebsbewilligung verfügen, wird für die Umsetzung der noch nicht vollständig erfüllten Voraussetzungen gemäss Anhang 3 eine Übergangsfrist bis am 31. Dezember 2026 eingeräumt. \*
 
-###### § A1-1 Grundsatz
+<sup>4</sup> Pflegefamilien und Tagespflegeeltern, welche im Zeitpunkt des Inkrafttretens der Änderung vom 16. Dezember 2025 bereits über eine gültige Eignungsbescheinigung bzw. Betriebsbewilligung der Kindes- und Erwachsenenschutzbehörde verfügen, haben die Unterlagen gemäss § A4-2 bzw. § A1a-2 dieser Verordnung im Rahmen des periodischen Aufsichtsbesuches vorzulegen bzw. einzureichen. Die Eignungsbescheinigung bzw. Betriebsbewilligung behält ihre Gültigkeit. \*
 
-<sup>1</sup> Grundsätzlich haben Pflegeeltern Anspruch auf ein angemessenes Pflegegeld, sofern nichts Abweichendes vereinbart ist oder sich eindeutig aus den Umständen ergibt (Art. 294 Abs. 1 ZGB). Die folgenden Ausführungen halten fest, welche Entschädigung als angemessen zu betrachten ist.
+# A1 … \*
 
-###### § A1-2 Dauerpflege – Pauschale für 30 Tage pro Monat
+###### § A1-1–A1-5 \* …
 
-<sup>1</sup> Dauerpflege – Pauschale für 30 Tage pro Monat:
+## A1.1 … \*
 
-| Alter des Kindes | Ernährung | Unterkunft Haushaltskosten | Nebenkosten | Betreuungsentschädigung[^2] | Total pro Monat | Pro Tag | Bekleidung zusätzlich |
-|---|---|---|---|---|---|---|---|
-| 0–2 Jahre | Fr. 270.00 | Fr. 269.00 | Fr. 141.00 | Fr. 1'047.00 | Fr. 1'727.00 | Fr. 57.57 | Fr. 70.00 |
-| 3–6 Jahre | Fr. 251.00 | Fr. 269.00 | Fr. 195.00 | Fr. 967.00 | Fr. 1'682.00 | Fr. 56.07 | Fr. 70.00 |
-| 7–14 Jahre | Fr. 328.00 | Fr. 338.00 | Fr. 236.00 | Fr. 846.00 | Fr. 1'748.00 | Fr. 58.27 | Fr. 80.00 |
-| 15–18 Jahre | Fr. 386.00 | Fr. 372.00 | Fr. 271.00 | Fr. 725.00 | Fr. 1'754.00 | Fr. 58.47 | Fr. 80.00 |
+###### § A1-6–A1-14 \* …
 
-###### § A1-3 Wochenpflege (Montag–Freitag) – Pauschale für 22 Tage pro Monat
+# A1a Anhang 1a: Familienpflege \*
 
-<sup>1</sup> Wochenpflege (Montag–Freitag) – Pauschale für 22 Tage pro Monat:
+###### § A1a-1 \*
 
-| Alter des Kindes | Ernährung | Unterkunft Haushaltskosten | Nebenkosten | Betreuungsentschädigung[^3] | Total pro Monat | Pro Tag | Bekleidung (zusätzlich) |
-|---|---|---|---|---|---|---|---|
-| 0–2 Jahre | Fr. 198.00 | Fr. 198.00 | Fr. 103.00 | Fr. 768.00 | Fr. 1'267.00 | Fr. 57.59 | Fr. 70.00 |
-| 3–6 Jahre | Fr. 184.00 | Fr. 198.00 | Fr. 143.00 | Fr. 709.00 | Fr. 1'234.00 | Fr. 56.09 | Fr. 70.00 |
-| 7–14 Jahre | Fr. 241.00 | Fr. 248.00 | Fr. 173.00 | Fr. 621.00 | Fr. 1'283.00 | Fr. 58.32 | Fr. 80.00 |
-| 15–18 Jahre | Fr. 283.00 | Fr. 273.00 | Fr. 199.00 | Fr. 532.00 | Fr. 1'287.00 | Fr. 58.50 | Fr. 80.00 |
+<sup>1</sup> Für Pflegefamilien gemäss § 5 Abs. 2 gelten zusätzlich zu den Anforderungen gemäss Art. 4 ff. PAVO folgende Bestimmungen:
 
-###### § A1-4 Tagespflege – Pauschale pro Tag (8 Stunden)
+###### § A1a-2 \* Zusätzliche Unterlagen zum Bewilligungsgesuch
 
-<sup>1</sup> Tagespflege – Pauschale pro Tag (8 Stunden):
+<sup>1</sup> Mit dem Bewilligungsgesuch sind folgende Unterlagen einzureichen:
 
-| Alter des Kindes | Ernährung | Unterkunft und Nebenkosten | Betreuungsentschädigung[^4] | Total pro Tag |
-|---|---|---|---|---|
-| 0–18 Monate | – | Fr. 4.00 | Fr. 64.00 | Fr. 68.00 |
-| 19 Monate–6 Jahre | Fr. 10.00 | Fr. 4.00 | Fr. 50.00 | Fr. 64.00 |
-| 7–12 Jahre | Fr. 12.00 | Fr. 4.00 | Fr. 42.00 | Fr. 58.00 |
+- a) Ausführlicher Lebenslauf und Motivationsschreiben der Pflegeeltern,
+- b) Aktueller Betreibungsregisterauszug und Nachweise des Familieneinkommens der Pflegeeltern,
+- c) Arztzeugnis, das die gesundheitliche Eignung aller erwachsenen Personen im Haushalt der Pflegefamilie für die Aufnahme und Betreuung von Pflegekindern bestätigt.
 
-<sup>2</sup> Übernachtung: Fr. 25.00 Betreuungsentschädigung.
+<sup>2</sup> Zusätzlich überprüft die Behörde den Leumund aller erwachsenen Personen, die im Haushalt der Pflegefamilie leben, durch einen Behördenauszug 2 aus dem Strafregister-Informationssystem VOSTRA.
 
-###### § A1-5 Notfallplatz – Pro Tag Inklusive Übernachtung
+###### § A1a-3 \* Anforderung an die Pflegefamilie
 
-<sup>1</sup> Während maximal 8 Wochen:
+<sup>1</sup> Die Pflegefamilie erklärt sich zur Kooperation mit dem Herkunftssystem und den Fachpersonen im Bezugssystem des Kindes bereit und arbeitet in geeigneter Weise mit ihnen zusammen.
 
-| Alter des Kindes | Ernährung, Unterkunft und Nebenkosten | Betreuungsentschädigung[^5] | Total pro Tag |
-|---|---|---|---|
-| 0–18 Jahre | Fr. 31.00 | Fr. 64.00 | Fr. 95.00 |
+<sup>2</sup> Die Pflegefamilie verpflichtet sich zur regelmässigen Aus- und Weiterbildung im Umfang von mindestens einem Tag pro Jahr. Die finanzielle Beteiligung des Kantons an der Weiterbildung der Pflegefamilien wird im Reglement des Departementes des Innern zur finanziellen Abgeltung der Pflegefamilien festgehalten.
 
-## A1.1 Erläuterungen
+<sup>3</sup> Die Begleitung der Pflegefamilie durch einen Dienstleistungserbringer der Familienpflege (DAF) nach Abschnitt 4a PAVO kann durch die Aufsichtsbehörde angeordnet werden, um ein Pflegeverhältnis zu stabilisieren oder um die Pflegeeltern zu unterstützen.
 
-###### § A1-6
+<sup>4</sup> Die Kosten für die Begleitung durch einen Dienstleistungsanbieter der Familienpflege (DAF) nach Abschnitt 4a PAVO werden teilweise durch den Kanton übernommen. Das Departement des Innern legt die Beitragshöhe fest.
 
-<sup>1</sup> Die Beträge gelten grundsätzlich pro Kind, auch wenn die Pflegeeltern mehrere Pflegekinder betreuen.
+###### § A1a-4 \* Anforderungen an die Räumlichkeiten
 
-###### § A1-7 Altersstufen
+<sup>1</sup> Der Privathaushalt verfügt über ausreichend Wohnraum und genügend sanitäre Anlagen. Die Belegungsvorschriften von Mietwohnungen werden eingehalten.
 
-<sup>1</sup> Da die Unterhaltspflicht der Eltern bis zur Mündigkeit des Kindes dauert (Art. 277 ZGB) und die Bewilligungspflicht für Familienpflege bis zur Mündigkeit ausgedehnt wurde (Art. 1 PAVO), gilt Anhang 1 für Pflegekinder bis zur Volljährigkeit.
+<sup>2</sup> Für das aufgenommene Kind steht ein eigenes Zimmer zur Verfügung. Bei der Unterbringung von Geschwistern und bei Notfallplatzierungen können durch das kantonale Sozialamt Ausnahmen bewilligt werden.
 
-###### § A1-8 Unterkunft
+###### § A1a-5 \* Aufnahme von ausländischen Kindern
 
-<sup>1</sup> Der Wohnanteil kann der konkreten Wohnsituation der Pflegefamilie entsprechend angepasst werden.
+<sup>1</sup> Das Gesuch um die Bewilligung einer Aufnahme eines Pflegekindes aus dem Ausland muss mindestens drei Monate vor der geplanten Einreise des Kindes beim kantonalen Sozialamt eingereicht werden.
 
-###### § A1-9 Nebenkosten
+<sup>2</sup> Die Aufsichtsbehörde weist erst nach der Einreise des Kindes eingehende Bewilligungsgesuche ab. Ausnahmen werden nur aus triftigen Gründen bewilligt.
 
-<sup>1</sup> Inbegriffen sind Auslagen für Freizeit, Taschengeld, Körperpflege, Toilettenartikel Coiffeur, Windeln, Kosten für kleinere Haushaltsanschaffungen.
+###### § A1a-6 \* Aufsicht
 
-<sup>2.</sup> Nicht inbegriffen sind Auslagen für Bekleidung, besondere Anschaffungen, öffentliche Verkehrsmittel, Krankenkasse- und Versicherungsprämien, Arzt, Zahnarzt, Lager, Ferien, Musikinstrument und Musikunterricht, Sport.
+<sup>1</sup> Beim Aufsichtsbesuch nach Art. 10 Abs. 1 PAVO sind in der Regel beide Pflegeelternteile sowie das Pflegekind anwesend. Das kantonale Sozialamt kann Ausnahmen bewilligen.
 
-<sup>3</sup> Im Pflegevertrag muss geregelt sein, wer für diese Kosten aufkommt und wer über welche finanziellen Kompetenzen verfügt. Vor grösseren Anschaffungen muss die Zustimmung der oder des Zahlungspflichtigen eingeholt werden.
+<sup>2</sup> Die Aufsichtsbehörde prüft regelmässig, ob die Versicherungsdeckung der Minderjährigen sichergestellt ist.
 
-###### § A1-10 Betreuungsentschädigung
+<sup>3</sup> Es können weitere Unterlagen zur finanziellen oder gesundheitlichen Situation der Pflegefamilie eingefordert werden.
 
-<sup>1</sup> In besonderen Fällen kann allenfalls der Betrag für die Betreuung höher angesetzt werden. Solche Fälle liegen insbesondere vor:
+<sup>4</sup> Bei Zweifeln an der Eignung der Pflegefamilie kann die Aufsichtsbehörde weitere Abklärungen treffen sowie Gespräche mit dem Kind und mit Fachpersonen aus dem Herkunfts- oder Bezugspersonensystem des untergebrachten Kindes betreffend das Kindswohl führen.
 
-- a) Wenn für die Bedürfnisse des Pflegekindes ein ausserordentlicher Betreuungsmehraufwand notwendig ist und durch Personen mit spezifischer Ausbildung und Eignung geleistet werden muss (z.B. bei körperlicher oder geistiger Behinderung, Traumatisierung, erheblichen Verhaltensauffälligkeiten)
-- b) Wenn sich das Kind in einer Notsituation befindet und sofort bei einer dafür besonders geeigneten Pflegefamilie platziert werden muss, bis eine längerfristige Anschlusslösung gefunden werden kann (Notfallplatzierung)
+<sup>5</sup> Die Aufsichtsbehörde kann die Pflegefamilie jederzeit und ohne Vorankündigung besuchen.
 
-<sup>2</sup> Soweit es sich um die Kinder naher Verwandten handelt (Enkel, Geschwister, Kind des Konkubinatspartners / der Konkubinatspartnerin) oder Kinder zum Zweck späterer Adoption von Pflegeeltern aufgenommen werden, wird die unentgeltliche Betreuung vermutet und keine Betreuungsentschädigung geschuldet (Art. 294 Abs. 2 ZGB).
+###### § A1a-7 \* Angebotsplanung
 
-###### § A1-11 Sozialversicherungsbeiträge
-
-<sup>1</sup> Die Abrechnung der Sozialversicherungsbeiträgeist im Merkblatt «Beitragspflicht auf Entschädigungen für Pflegeeltern» des SVA Schaffhausen erläutert (www.svash.ch).
-
-###### § A1-12 Steuerpflicht
-
-<sup>1</sup> Die Höhe der Betreuungsentschädigung muss in der Steuererklärung angegeben werden, diese ist steuerpflichtig. Sie sollte daher im Pflegevertrag festgehalten werden.
-
-###### § A1-13 Zahlungspflichtig
-
-<sup>1</sup> Zahlungspflichtig sind in erster Linie die Kindseltern (Art. 276 ZGB).
-
-<sup>2</sup> Können die Kindseltern für die Pflegeelternentschädigung nicht aus eigenen Mitteln aufkommen, können sie Sozialhilfeleistungen beantragen. Dabei ist zu beachten, dass Sozialhilfeleistungen nicht rückwirkend gesprochen werden, weshalb die für die Unterstützung zuständige Gemeinde vor der Platzierung des minderjährigen Kindes bei den Pflegeeltern um Kostengutsprache ersucht werden sollte.
-
-###### § A1-14
-
-<sup>1</sup> Anhang 1 ist für die Sozialhilfe verbindlich.
+<sup>1</sup> Das kantonale Sozialamt nimmt jährlich eine Einschätzung des Platzierungsbedarfs und des Bedarfs an Notfallplätzen vor, erstellt eine Angebotsplanung und ergreift geeignete Massnahmen, um das Platzangebot sicherzustellen.
 
 # A2 Anhang 2: Betreuungseinrichtungen \*
 
@@ -190,7 +178,7 @@ beschliesst:
 
 ###### § A2-2 \* Zusätzliche Unterlagen zum Bewilligungsgesuch
 
-<sup>1</sup> Mit dem Bewilligungsgesuch sind zusätzlich zu den Angaben gemäss Art. 14 der Pflegekinderverordnung[^6] folgende Unterlagen einzureichen bzw. Angaben zu machen:
+<sup>1</sup> Mit dem Bewilligungsgesuch sind zusätzlich zu den Angaben gemäss Art. 14 der Pflegekinderverordnung[^2] folgende Unterlagen einzureichen bzw. Angaben zu machen:
 
 - a) Betriebskonzept
 - b) Organigramm
@@ -324,6 +312,224 @@ beschliesst:
 
 <sup>4</sup> Die Betreuungseinrichtungen ermöglichen den betreuten Kindern und Jugendlichen sowie den Mitarbeitenden, sich gegenüber der zuständigen Fachperson unbeobachtet und frei zu äussern.
 
+# A3 Anhang 3: Heimpflege \*
+
+###### § A3-1 \*
+
+<sup>1</sup> Für Einrichtungen gemäss § 6 Abs. 1 gelten zusätzlich zu den Anforderungen gemäss Art. 13 ff. PAVO die nachfolgenden Bestimmungen.
+
+<sup>2</sup> Für sozialpädagogische Angebote gemäss § 6 Abs. 1bis und für die Familienpflege gemäss § 5 Abs. 3 kommen die nachfolgenden Bestimmungen, welche nicht spezifische Regelungen zu diesen Angeboten enthalten, sinngemäss zur Anwendung.
+
+<sup>3</sup> Für Internate von Privatschulen ohne Sonderschulstatus gelten die nachfolgenden Bestimmungen sinngemäss. Der Regierungsrat erlässt für diese Institutionen eine entsprechende Richtlinie. Auf eine Überprüfung der marktwirtschaftlich festgesetzten Unterbringungstarife wird verzichtet.
+
+###### § A3-2 \* Zusätzliche Unterlagen zum Bewilligungsgesuch
+
+<sup>1</sup> Mit dem Bewilligungsgesuch sind zusätzlich zu den Unterlagen gemäss Art. 14 PAVO folgende Unterlagen einzureichen:
+
+- a) Betriebskonzept
+- b) Organigramm
+- c) Grundriss- und Nutzungsplan
+- d) Budget des aktuellen Betriebsjahres und Taxreglement
+- e) Revidierte bzw. abgenommene Jahresrechnung der Betreuungseinrichtung und gegebenenfalls der Trägerschaft (ausser bei Neueröffnung)
+- f) Businessplan über drei Jahre (nur bei Neueröffnung)
+- g) Nachweis einer Betriebshaftpflichtversicherung
+- h) Nachweis betreffend Einhaltung der Bau- und Brandschutzvorschriften inkl. allfälligem Protokoll der Feuerpolizei
+- i) Protokoll des Interkantonalen Labors zur Lebensmittelkontrolle
+
+<sup>2</sup> Die Anforderungen an das Betriebskonzept und die Qualitätsanforderungen werden vom Departement des Innern festgelegt.
+
+<sup>3</sup> Für die Heimleitung sind folgende Unterlagen einzureichen:
+
+- a) Ausführlicher Lebenslauf mit den dazugehörigen Zeugnissen
+- b) Betreibungsregisterauszug
+- c) Arztzeugnis, das die gesundheitliche Eignung der Heimleitung für die Leitung einer pädagogischen Einrichtung bestätigt
+- d) Strafregisterauszug und Sonderprivatauszug der Heimleitung oder äquivalente Dokumente des Aufenthaltsstaates der Heimleitung
+
+<sup>4</sup> Für alle Mitarbeitenden der Einrichtung sind folgende Unterlagen einzureichen:
+
+- a) Personalien, Geburtsdatum und AHV-Nummer
+- b) Funktion im Betrieb
+- c) Angaben zur Ausbildung und fachlichen Qualifikation
+
+<sup>5</sup> Es können weitere Dokumente, Berichte und sachdienliche Auskünfte verlangt werden.
+
+###### § A3-3 \* Anforderungen an die Betreuungspersonen in stationären Einrichtungen
+
+<sup>1</sup> Als pädagogische Fachpersonen gelten Betreuungspersonen, welche eine der nachfolgenden Ausbildungen erfolgreich abgeschlossen haben:
+
+- a) Sozialpädagogin / Sozialpädagoge HF / FH
+- b) Lehrerin / Lehrer mit EDK anerkanntem Diplom (alle Schulstufen)
+- c) Kindererzieherin / Kindererzieher HF bzw. Dipl. Kindheitspädagogin / Kindheitspädagoge HF
+- d) Sozialarbeiterin / Sozialarbeiter HF / FH
+- e) Leiterin / Leiter Arbeitsagogik HF / FH
+- f) Soziokulturelle Animatorin / Soziokultureller Animator FH
+- g) Psychologin / Psychologe HF/ FH
+- h) Fachfrau / Fachmann Pflege EFZ sofern sie über mindestens sechs Monate Berufserfahrung als Erzieherin / Erzieher im stationären Bereich (Spital, Therapieeinrichtung oder ähnliches) verfügt
+
+Über eine allfällige Anerkennung weiterer Ausbildungen entscheidet das kantonale Sozialamt "sur dossier".
+
+<sup>2</sup> In stationären Einrichtungen, die schwerpunktmässig Kinder im Vorschulalter oder Kinder und Jugendliche mit einer Behinderung aufnehmen, gelten als pädagogische Fachpersonen auch Betreuungspersonen mit abgeschlossener Ausbildung als Fachfrau / Fachmann Pflege EFZ (Kinder) oder Fachfrau / Fachmann Pflege EFZ (Betreuung Menschen mit Beeinträchtigung).
+
+<sup>3</sup> Über die Anerkennung ausländischer Diplome von reglementierten Berufen entscheidet das Staatssekretariat für Bildung, Forschung und Innovation (SBFI). Für ausländische Hochschuldiplome in einem nicht reglementierten Beruf ist das Swiss ENIC zuständig. Für ausländische Lehrdiplome ist die Erziehungsdirektorenkonferenz (EDK) zuständig.
+
+###### § A3-4 \* Anforderungen an die Leitungsperson(en)
+
+<sup>1</sup> Die Leitungsperson einer Betreuungseinrichtung muss über eine pädagogische Ausbildung gemäss § A3-3 verfügen sowie eine Führungsausbildung von mindestens 400 Stunden (exklusive Selbstlernzeit) absolviert haben.
+
+<sup>2</sup> Das Leitungspensum umfasst mindestens 80 %.
+
+<sup>3</sup> Eine Co-Leitung durch zwei qualifizierte Fachpersonen gemäss § A3-3 und § A3-4 Abs. 1 ist nur in Ausnahmefällen erlaubt. Sie bedürfen einer besonderen Erlaubnis durch das kantonale Sozialamt.
+
+###### § A3-5 \* Anforderungen an die Pflegeeltern
+
+<sup>1</sup> Mindestens ein Pflegeelternteil muss über eine pädagogische Ausbildung gemäss § A3-3 Abs. 1 verfügen sowie eine Führungsausbildung von mindestens 400 Stunden (exklusive Selbstlernzeit) absolviert haben.
+
+<sup>2</sup> Hat kein Pflegeelternteil eine Führungsausbildung abgeschlossen, muss ein schweizerischer Dienstleistungsanbieter in der Familienpflege nach Abschnitt 4a PAVO die Trägerschaft übernehmen.
+
+<sup>3</sup> Die Pflegeeltern besuchen regelmässig Weiterbildungen und Supervisionen.
+
+###### § A3-6 \* Stellenkontingent
+
+<sup>1</sup> Eine Wohngruppe umfasst in der Regel sieben Plätze. Babys und Kinder bis zum Erreichen des 3. Altersjahrs (3. Geburtstag) beanspruchen je 1.5 Plätze, Kinder ab dem 3. Altersjahr und Jugendliche je einen Platz.
+
+<sup>2</sup> Pro Wohngruppe umfasst das Stellenkontingent mindestens 460 Stellenprozenten an pädagogischem Fachpersonal gemäss den Bestimmungen in § A3-3 Abs. 1 und 2. Mit dem Einverständnis des kantonalen Sozialamts kann in begründeten Ausnahmefällen für eine begrenzte Zeitdauer von dieser Vorgabe abgewichen werden.
+
+<sup>3</sup> Werden in der Einrichtung Minderjährige mit erhöhtem Betreuungsbedarf oder mit besonderen Herausforderungen betreut, ist dies in der Personaldotation zu berücksichtigen und ein geeigneter Personalmix (Betreuung/Pflege/Therapie) sicherzustellen.
+
+<sup>4</sup> Werden junge Erwachsene (bis max. 25 Jahren) in einer PAVO-Einrichtung betreut, müssen sie bei der Berechnung der erforderlichen Stellenprozente als je ein Platz berücksichtigt werden.
+
+###### § A3-7 \* Verhältnis ausgebildete / nicht ausgebildete Betreuungspersonen
+
+<sup>1</sup> Das Verhältnis zwischen den pädagogischen Fachpersonen und den nicht ausgebildeten Betreuungspersonen beträgt mindestens 2:1. Personen, die im letzten Ausbildungsjahr einer anerkannten Ausbildung nach den Bestimmungen von § A3-3 Abs. 1 und 2 stehen und Personen die in einem Äquivalenzverfahren nach den Bestimmungen in § A3-3 Abs. 4 stehen, werden bei dieser Quote zur Hälfte als pädagogische Fachperson angerechnet.
+
+<sup>2</sup> Mit dem Einverständnis des kantonalen Sozialamtes kann in begründeten Ausnahmefällen für eine begrenzte Zeitdauer von den Vorgaben in Abs. 1 abgewichen werden.
+
+###### § A3-8 \* Betreuungsschlüssel
+
+<sup>1</sup> Während der gesamten Betriebszeit muss unabhängig von der Anzahl der anwesenden Minderjährigen pro Wohngruppe mindestens eine pädagogische Fachperson nach den Bestimmungen in § A3-3 Abs. 1 und 2 anwesend sein. Eine zweite pädagogische Fachperson steht auf Abruf zur Verfügung, so dass sie innerhalb einer Stunde in der Einrichtung die Betreuungsarbeit aufnehmen kann. Bei Anwesenheit von mehr als vier Minderjährigen muss ausserhalb der Schlafenszeit (22:00 Uhr bis 6:30 Uhr) eine zweite pädagogische Fachperson anwesend sein. Davon ausgenommen sind sozialpädagogische Angebote gemäss § 6 Abs. 1bis, für diese gilt Abs. 3.
+
+<sup>2</sup> Bei Einrichtungen mit eingeschränkten Betriebszeiten steht ausserhalb der Betriebszeiten mindestens eine pädagogische Fachperson nach § A3-3 Abs. 1 und 2 auf Abruf zur Verfügung, so dass eine die Rückkehr der minderjährigen Person in die Einrichtung innerhalb von 3 bis 5 Stunden möglich ist. Davon ausgenommen sind sozialpädagogische Angebote gemäss § 6 Abs. 1bis, für diese gilt Abs. 3.
+
+<sup>3</sup> Bei sozialpädagogischen Angeboten gemäss § 6 Abs. 1bis muss die Betreuungsintensität dem Reifegrad der Minderjährigen entsprechen. Sie wird in einem Betreuungsvertrag mit der minderjährigen Person, der gesetzlichen Vertretung und den Eltern vereinbart. Der Betreuungsschlüssel ist zudem so festzulegen, dass an 365 Tagen 24/7 eine Betreuungsperson gemäss § A3-3 telefonisch oder persönlich erreichbar ist.
+
+###### § A3-9 \* Anordnung und Aufteilung der Räume bei Einrichtungen der Heimpflege
+
+<sup>1</sup> Die Räumlichkeiten und deren Ausstattung richten sich nach dem Bedarf der betreuten Minderjährigen und entsprechen der pädagogischen Konzeption der Einrichtung.
+
+<sup>2</sup> Es gelten folgende Richtwerte für die Räumlichkeiten:
+
+[Bild]
+
+<sup>3</sup> Zur Unfallverhütung sind alle notwendigen Massnahmen zu ergreifen (z.B. Fenster- oder Treppensicherung, sichere Gestaltung von Spielplätzen). Es sind die Empfehlungen der Beratungsstelle für Unfallverhütung anzuwenden.
+
+<sup>4</sup> Beim Verbleib von jungen Erwachsenen im Alter von 18 bis max. 25 Jahren ist derselbe Raumbedarf zu berücksichtigen.
+
+###### § A3-10 \* Anforderungen an die Räumlichkeiten bei Pflegefamilien
+
+<sup>1</sup> Der Privathaushalt verfügt über ausreichend Wohnraum und genügend sanitäre Anlagen. Die Beurteilung der Räumlichkeiten richtet sich sinngemäss nach den Richtwerten für den Wohnbereich in § A3-9 Abs. 2.
+
+<sup>2</sup> Die Belegungsvorschriften von Mietwohnungen und die Nutzungsbestimmungen der Liegenschaft werden eingehalten.
+
+###### § A3-11 \* Aufsicht
+
+<sup>1</sup> Die Aufsichtsbehörde führt so oft wie notwendig, mindestens aber alle zwei Jahre, einen Aufsichtsbesuch durch und nimmt dabei insbesondere folgende Aufgaben wahr:
+
+- a) Überprüfung der Bewilligungsvoraussetzungen
+- b) Überprüfung der Qualität der Betreuung
+- c) Austausch mit den Mitarbeitenden
+- d) In begründeten Fällen können die gesetzlichen Vertretungen und Bezugspersonen der Kinder und Jugendlichen oder weitere involvierte Akteure befragt werden
+- e) Überprüfung der Verzeichnisse gemäss Art. 17 PAVO
+
+<sup>2</sup> Die Aufsichtsbehörde kann die Betreuungseinrichtungen jederzeit und ohne Vorankündigung besuchen.
+
+<sup>3</sup> Die Leitung hat der Aufsichtsbehörde im Rahmen der Aufsichtsbesuche oder auf Verlangen
+
+- a) vollständig und wahrheitsgemäss Auskunft über die betreuten Minderjährigen, über die Mitarbeitenden und über den Betrieb zu erteilen
+- b) Einsicht in sämtliche zur Überprüfung der Bewilligungsvoraussetzungen notwendigen Unterlagen zu gewähren
+- c) freien Zutritt zu allen Räumlichkeiten zu gewähren
+
+<sup>4</sup> Die Betreuungseinrichtungen ermöglichen den betreuten Minderjährigen sowie den Mitarbeitenden, sich gegenüber der zuständigen Fachperson unbeobachtet und frei zu äussern.
+
+<sup>5</sup> Die Aufsichtsbehörde erstellt einen Bericht über die Aufsichtstätigkeit.
+
+<sup>6</sup> Besteht ein Verdacht, dass Mängel vorliegen, kann das kantonale Sozialamt eine externe, unabhängige Expertise in Auftrag geben. Die Kosten sind von der Einrichtung zu tragen, sofern die Expertise Mängel in der Betriebsführung feststellt.
+
+<sup>7</sup> Es können Empfehlungen und Auflagen formuliert und Fristen zu deren Behebung angesetzt werden.
+
+<sup>8</sup> Werden Auflagen gemäss Abs. 7 nicht innert Frist umgesetzt, kann das kantonale Sozialamt eine Nachfrist ansetzen oder zur Sicherung des Kindswohls direkt Massnahmen anordnen, insbesondere:
+
+- a) eine externe unabhängige Begleitung einsetzen
+- b) eine vorübergehende operative Leitung einsetzen
+- c) einen Aufnahmestopp verhängen
+- d) die Anzahl Heimplätze reduzieren
+- e) die Verlegung von betreuten Personen verfügen
+
+Die Kosten für Massnahmen sind von der Einrichtung zu tragen.
+
+<sup>9</sup> Erweisen sich Massnahmen als erfolglos oder erscheinen sie von vornherein als unzweckmässig, richten sich die Folgen nach Art. 20 Abs. 2 und 3 PAVO.
+
+<sup>10</sup> Das Departement des Innern kann weitere Richtlinien zur Aufsicht erlassen.
+
+# A4 Anhang 4: Tagespflege (mit und ohne Übernachtung) \*
+
+###### § A4-1 \*
+
+<sup>1</sup> Für die Betreuungsangebote gemäss § 5a und § 5b gelten zusätzlich zu den Anforderungen gemäss Art. 12 PAVO die nachfolgenden Bestimmungen:
+
+###### § A4-2 \* Zusätzliche Unterlagen zum Meldeformular
+
+<sup>1</sup> Mit dem Meldeformular sind zusätzlich folgende Unterlagen einzureichen:
+
+- a) Betreuungsvertrag (gemäss Vorlage);
+- b) Nachweis betreffend Absolvierung eines Notfallkurses für Kinder innerhalb der letzten zwei Jahre oder entsprechende Anmeldebestätigung;
+- c) Nachweise über besuchte, bereichsspezifische Weiterbildungen;
+- d) Bestätigung der Kindes- und Erwachsenenschutzbehörde betreffend kindes- und erwachsenenschutzrechtliche Massnahmen.
+
+<sup>2</sup> Es können weitere Dokumente, Berichte und sachdienliche Auskünfte verlangt werden.
+
+###### § A4-3 \* Anforderungen an die Tagespflegeeltern
+
+<sup>1</sup> Die Tagespflegeeltern üben die Kinderbetreuung in eigener Person aus.
+
+<sup>2</sup> Die Tagespflegeeltern müssen die folgenden Voraussetzungen erfüllen:
+
+- a) Absolvierung eines Notfallkurses für Kinder mindestens alle drei Jahre;
+- b) Besuch einer bereichsspezifischen Weiterbildung mindestens alle zwei Jahre.
+
+###### § A4-4 \* Betreuungsschlüssel
+
+<sup>1</sup> Entsprechend ihrem erhöhten Betreuungsbedarf belegen Säuglinge bis zum vollendeten 12. Lebensmonat in der Tagespflege zwei Betreuungsplätze.
+
+<sup>2</sup> Kinder ab dem 13. Lebensmonat bis zum vollendeten zwölften Lebensjahr belegen in der Tagespflege einen Betreuungsplatz.
+
+<sup>3</sup> In der Tagespflege ist der Betreuungsumfang auf maximal fünf Plätze begrenzt.
+
+###### § A4-5 \* Räumliche Voraussetzungen
+
+<sup>1</sup> Die Kinder werden im eigenen Haushalt der Tagespflegeeltern betreut.
+
+<sup>2</sup> Die Räume müssen über genügend Tageslicht verfügen und den Bedingungen angepasst sowie zweckdienlich sein.
+
+<sup>3</sup> Die Schlaf- und Pflegebereiche tragen der Intimsphäre der Kinder Rechnung.
+
+<sup>4</sup> Geeignete Spielmöglichkeiten im Freien sind ums Haus oder in unmittelbarer Nähe vorhanden.
+
+###### § A4-6 \* Aufsicht
+
+<sup>1</sup> Die von der Dienststelle Familie und Jugend beauftragte Fachperson führt periodische Aufsichtsbesuche durch und nimmt dabei insbesondere folgende Aufgaben wahr:
+
+- a) Überprüfung der Eignungsvoraussetzungen;
+- b) Befragung und Beratung der Tagespflegeeltern;
+- c) Erstellen eines Protokolls.
+
+<sup>2</sup> Die zuständige Fachperson kann die Tagespflegeeltern bei Bedarf ohne Vorankündigung besuchen.
+
+<sup>3</sup> Die Tagespflegeeltern haben der zuständigen Fachperson im Rahmen der Aufsichtsbesuche oder auf Verlangen
+
+- a) vollständig und wahrheitsgemäss Auskunft über die betreuten Kinder sowie über die Betreuung zu erteilen;
+- b) Einsicht in sämtliche zur Überprüfung der Eignungsvoraussetzungen notwendigen Unterlagen zu gewähren;
+- c) freien Zutritt zu allen Räumlichkeiten zu gewähren, welche im Rahmen der Tagespflege genutzt werden.
+
 Abl. 2018, S. 873
 
 # Änderungstabelle - Nach Beschluss
@@ -356,18 +562,127 @@ Abl. 2018, S. 873
 | 02.07.2024 | 01.08.2024 | § A2-6 | totalrevidiert | Abl. 05.07.2024, S. 12 |
 | 02.07.2024 | 01.08.2024 | § A2-7 | totalrevidiert | Abl. 05.07.2024, S. 12 |
 | 02.07.2024 | 01.08.2024 | § A2-8 | totalrevidiert | Abl. 05.07.2024, S. 12 |
+| 16.12.2025 | 01.01.2026 | § 1 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 2 | Titel geändert | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 2 Abs. 1, b) | geändert | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 2 Abs. 1, b), 1. | geändert | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 2 Abs. 1, b), 2. | geändert | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 2 Abs. 1, b), 3. | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 2 Abs. 1, c) | geändert | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 2 Abs. 1, c), 1. | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 2 Abs. 1, c), 2. | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 2 Abs. 3 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 5 Abs. 1 | geändert | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 5 Abs. 2 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 5 Abs. 3 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 5a Abs. 2 | geändert | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 5a Abs. 3 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 5b | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 6 Abs. 1 | geändert | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 6 Abs. 1<sup>bis</sup> | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 6 Abs. 1<sup>ter</sup> | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 7 Abs. 3 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § 7 Abs. 4 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | Titel A1 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1-1 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1-2 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1-3 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1-4 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1-5 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | Titel A1.1 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1-6 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1-7 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1-8 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1-9 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1-10 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1-11 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1-12 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1-13 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1-14 | aufgehoben | 2025-34 |
+| 16.12.2025 | 01.01.2026 | Titel A1a | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1a-1 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1a-2 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1a-3 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1a-4 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1a-5 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1a-6 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A1a-7 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | Titel A3 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A3-1 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A3-2 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A3-3 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A3-4 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A3-5 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A3-6 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A3-7 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A3-8 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A3-9 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A3-10 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A3-11 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | Titel A4 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A4-1 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A4-2 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A4-3 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A4-4 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A4-5 | eingefügt | 2025-34 |
+| 16.12.2025 | 01.01.2026 | § A4-6 | eingefügt | 2025-34 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.05.2018 | 01.06.2018 | Erstfassung | Abl. 2018, S. 873 |
+| § 1 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| § 2 | 16.12.2025 | 01.01.2026 | Titel geändert | 2025-34 |
+| § 2 Abs. 1, b) | 16.12.2025 | 01.01.2026 | geändert | 2025-34 |
+| § 2 Abs. 1, b), 1. | 16.12.2025 | 01.01.2026 | geändert | 2025-34 |
+| § 2 Abs. 1, b), 2. | 16.12.2025 | 01.01.2026 | geändert | 2025-34 |
+| § 2 Abs. 1, b), 3. | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
 | § 2 Abs. 1, c) | 13.02.2024 | 01.03.2024 | geändert | Abl. 16.02.2024, S. 11 |
+| § 2 Abs. 1, c) | 16.12.2025 | 01.01.2026 | geändert | 2025-34 |
+| § 2 Abs. 1, c), 1. | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § 2 Abs. 1, c), 2. | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § 2 Abs. 3 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § 5 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | 2025-34 |
+| § 5 Abs. 2 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § 5 Abs. 3 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
 | § 5a | 08.12.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 2155 |
+| § 5a Abs. 2 | 16.12.2025 | 01.01.2026 | geändert | 2025-34 |
+| § 5a Abs. 3 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § 5b | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
 | § 6 | 27.11.2018 | 01.01.2019 | totalrevidiert | Abl. 2018, S. 2015 |
+| § 6 Abs. 1 | 16.12.2025 | 01.01.2026 | geändert | 2025-34 |
+| § 6 Abs. 1<sup>bis</sup> | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § 6 Abs. 1<sup>ter</sup> | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
 | § 6 Abs. 2 | 08.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2155 |
 | § 6 Abs. 3 | 08.12.2020 | 01.01.2021 | geändert | Abl. 2020, S. 2155 |
 | § 7 | 27.11.2018 | 01.01.2019 | totalrevidiert | Abl. 2018, S. 2015 |
+| § 7 Abs. 3 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § 7 Abs. 4 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| Titel A1 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| § A1-1 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| § A1-2 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| § A1-3 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| § A1-4 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| § A1-5 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| Titel A1.1 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| § A1-6 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| § A1-7 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| § A1-8 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| § A1-9 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| § A1-10 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| § A1-11 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| § A1-12 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| § A1-13 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| § A1-14 | 16.12.2025 | 01.01.2026 | aufgehoben | 2025-34 |
+| Titel A1a | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A1a-1 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A1a-2 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A1a-3 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A1a-4 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A1a-5 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A1a-6 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A1a-7 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
 | Titel A2 | 08.12.2020 | 01.01.2021 | geändert | Abl. 2020, S. 2155 |
 | Titel A2 | 02.07.2024 | 01.08.2024 | geändert | Abl. 05.07.2024, S. 12 |
 | § A2-1 | 08.12.2020 | 01.01.2021 | totalrevidiert | Abl. 2020, S. 2155 |
@@ -387,10 +702,25 @@ Abl. 2018, S. 873
 | § A2-8 | 08.12.2020 | 01.01.2021 | totalrevidiert | Abl. 2020, S. 2155 |
 | § A2-8 | 13.02.2024 | 01.03.2024 | totalrevidiert | Abl. 16.02.2024, S. 11 |
 | § A2-8 | 02.07.2024 | 01.08.2024 | totalrevidiert | Abl. 05.07.2024, S. 12 |
+| Titel A3 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A3-1 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A3-2 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A3-3 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A3-4 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A3-5 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A3-6 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A3-7 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A3-8 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A3-9 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A3-10 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A3-11 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| Titel A4 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A4-1 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A4-2 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A4-3 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A4-4 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A4-5 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
+| § A4-6 | 16.12.2025 | 01.01.2026 | eingefügt | 2025-34 |
 
 [^1]: SHR 411.222.
-[^2]: inkl. Sozialversicherungsbeiträge Arbeitnehmer: 5.05% AHV/IV/EO, 1% ALV, 1.426% BU/NBU.
-[^3]: inkl. Sozialversicherungsbeiträge Arbeitnehmer: 5.05% AHV/IV/EO, 1% ALV, 1.426% BU/NBU.
-[^4]: inkl. Sozialversicherungsbeiträge Arbeitnehmer: 5.05% AHV/IV/EO, 1% ALV, 1.426% BU/NBU.
-[^5]: inkl. Sozialversicherungsbeiträge Arbeitnehmer: 5.05% AHV/IV/EO, 1% ALV, 1.426% BU/NBU.
-[^6]: SR 211.222.338.
+[^2]: SR 211.222.338.
