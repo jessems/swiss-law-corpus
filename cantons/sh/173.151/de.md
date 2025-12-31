@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "173.151"
 title: "Verordnung des Obergerichts über die Akzessistinnen und Akzessisten"
 lang: "de"
-version: "2025-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/173.151/versions/1941/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/173.151/versions/2059/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14279"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Obergerichts über die Akzessistinnen und Akzessisten
 
 (Akzessistenverordnung)
 
-Vom 12.12.2008 (Stand 01.01.2025)
+Vom 12.12.2008 (Stand 01.01.2026)
 
 Das Obergericht des Kantons Schaffhausen,
 
@@ -73,11 +73,13 @@ beschliesst:
 
 ###### § 8 Besoldung
 
-<sup>1</sup> Die Akzessistinnen und Akzessisten erhalten bei einem Vollpensum folgende monatliche Vergütungen, unter Berücksichtigung auch des bei andern Dienststellen von Kanton und Stadt Schaffhausen bereits absolvierten juristischen Praktikums:
+<sup>1</sup> Die Akzessistinnen und Akzessisten erhalten bei einem Vollpensum folgende monatliche Vergütungen,
 
-- a) \* Fr. 3'340.00 für die ersten drei Monate
-- b) \* Fr. 3'757.00 für den vierten bis sechsten Monat
-- c) \* Fr. 4'905.00 ab dem siebten Monat
+unter Berücksichtigung auch des bei ändern Dienststellen von Kanton und Stadt Schaffhausen bereits absolvierten juristischen Praktikums: \*
+
+- a) \* Fr. 3'350.00 für die ersten drei Monate
+- b) \* Fr. 3'768.00 für den vierten bis sechsten Monat
+- c) \* Fr. 4'920.00 ab dem siebten Monat
 
 <sup>2</sup> Aus wichtigen Gründen und zur Berücksichtigung eines ausserhalb einer Dienststelle von Kanton und Stadt Schaffhausen bereits absolvierten juristischen Praktikums kann die Vergütung einer höheren Stufe vereinbart werden; bei Akzessistinnen und Akzessisten einer unteren Instanz bedarf es dafür der Genehmigung des Obergerichts. \*
 
@@ -97,7 +99,7 @@ beschliesst:
 
 <sup>2</sup> Die Anstellung richtet sich nach § 3 und 9 dieser Verordnung.
 
-<sup>3</sup> Die Entschädigung beträgt Fr. 2'026.00 pro Monat und kann bei fortgeschrittenen Studierenden im Einvernehmen mit dem Obergericht auf Fr. 2'533.00 pro Monat erhöht werden. Eine 13. Monatsrate wird nicht ausgerichtet. Die Vergütung unterliegt den generellen Lohnanpassungen für das Personal des Kantons. \*
+<sup>3</sup> Die Entschädigung beträgt Fr. 2'032.00 pro Monat und kann bei fortgeschrittenen Studierenden im Einvernehmen mit dem Obergericht auf Fr. 2'541.00 pro Monat erhöht werden. Eine 13. Monatsrate wird nicht ausgerichtet. Die Vergütung unterliegt den generellen Lohnanpassungen für das Personal des Kantons. \*
 
 <sup>4</sup> Nicht nach dieser Verordnung richtet sich die Beschäftigung von in der Regel durch Hochschulen vermittelten Volontärinnen und Volontären.
 
@@ -137,6 +139,11 @@ Abl. 2008, S. 1981
 | 17.12.2024 | 01.01.2025 | § 8 Abs. 1, b) | geändert | 2024-15 |
 | 17.12.2024 | 01.01.2025 | § 8 Abs. 1, c) | geändert | 2024-15 |
 | 17.12.2024 | 01.01.2025 | § 9a Abs. 3 | geändert | 2024-15 |
+| 19.12.2025 | 01.01.2026 | § 8 Abs. 1 | geändert | 2025-40 |
+| 19.12.2025 | 01.01.2026 | § 8 Abs. 1, a) | geändert | 2025-40 |
+| 19.12.2025 | 01.01.2026 | § 8 Abs. 1, b) | geändert | 2025-40 |
+| 19.12.2025 | 01.01.2026 | § 8 Abs. 1, c) | geändert | 2025-40 |
+| 19.12.2025 | 01.01.2026 | § 9a Abs. 3 | geändert | 2025-40 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -149,15 +156,20 @@ Abl. 2008, S. 1981
 | § 5 Abs. 1 | 21.06.2013 | 01.07.2013 | geändert | Abl. 2013, S. 959 |
 | § 7 Abs. 3 | 10.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1941 |
 | § 7 Abs. 4 | 21.06.2013 | 01.07.2013 | eingefügt | Abl. 2013, S. 959 |
+| § 8 Abs. 1 | 19.12.2025 | 01.01.2026 | geändert | 2025-40 |
 | § 8 Abs. 1, a) | 01.03.2024 | 01.03.2024 | geändert | Abl. 15.03.2024, S. 11 |
 | § 8 Abs. 1, a) | 17.12.2024 | 01.01.2025 | geändert | 2024-15 |
+| § 8 Abs. 1, a) | 19.12.2025 | 01.01.2026 | geändert | 2025-40 |
 | § 8 Abs. 1, b) | 01.03.2024 | 01.03.2024 | geändert | Abl. 15.03.2024, S. 11 |
 | § 8 Abs. 1, b) | 17.12.2024 | 01.01.2025 | geändert | 2024-15 |
+| § 8 Abs. 1, b) | 19.12.2025 | 01.01.2026 | geändert | 2025-40 |
 | § 8 Abs. 1, c) | 01.03.2024 | 01.03.2024 | geändert | Abl. 15.03.2024, S. 11 |
 | § 8 Abs. 1, c) | 17.12.2024 | 01.01.2025 | geändert | 2024-15 |
+| § 8 Abs. 1, c) | 19.12.2025 | 01.01.2026 | geändert | 2025-40 |
 | § 8 Abs. 2 | 21.06.2013 | 01.07.2013 | geändert | Abl. 2013, S. 959 |
 | § 9a | 01.03.2024 | 01.03.2024 | eingefügt | Abl. 15.03.2024, S. 11 |
 | § 9a Abs. 3 | 17.12.2024 | 01.01.2025 | geändert | 2024-15 |
+| § 9a Abs. 3 | 19.12.2025 | 01.01.2026 | geändert | 2025-40 |
 
 [^1]: SHR 101.000.
 [^2]: SHR 180.111.
