@@ -4,8 +4,8 @@ sr: "412.101.220.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/628"
 title: "Ordinanza della SEFRI del 18 ottobre 2016 sulla formazione professionale di base Macellaia-salumiera/Macellaio-salumiere con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/628/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2016-628-20240401-it-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/628/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2016-628-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Macellaia-salumiera/Macellaio-salumiere <br>con certificato federale di formazione pratica (CFP)
 
-del 18 ottobre 2016 (Stato 1° aprile 2024)
+del 18 ottobre 2016 (Stato 1° gennaio 2026)
 
 | 21812 | Macellaia-salumiera CFP/Macellaio-salumiere CFP Fleischfachassistentin EBA/Fleischfachassistent EBA Bouchère-charcutière AFP/ Boucher-charcutier AFP |
 |---|---|
@@ -135,7 +135,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 <sup>4</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
 
@@ -175,7 +175,7 @@ Il piano di formazione:
   - 3. il livello richiesto per la professione;
 - b. riporta i contenuti della formazione di base e le disposizioni relative alla sicurezza sul lavoro e alla protezione della salute e dell’ambiente e determina quali competenze operative vengono trasmesse e apprese in ciascun luogo di formazione.
 
-<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^9]
+<sup>3</sup> Al piano di formazione è allegato l’elenco degli strumenti per la promozione della qualità della formazione professionale di base con indicazione del centro di distribuzione.[^10]
 
 # Sezione 6: Requisiti minimi per i formatori e numero massimo di persone in formazione in azienda
 
@@ -256,7 +256,7 @@ Nella procedura di qualificazione con esame finale vengono esaminate, nel modo i
 | 1 | Trasformazione della carne Garanzia della sostenibilità e degli obiettivi di qualità | 60 % |
 | 2 | Campo di competenze operative specifico dell’orientamento | 40 % |
 
-- b. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^12].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -332,7 +332,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità della formaz
 
 <sup>2</sup> Le regioni linguistiche sono adeguatamente rappresentate.
 
-<sup>3</sup> Gli orientamenti e gli indirizzi professionali dell’ordinanza della SEFRI del 18 ottobre 2016[^11] sulla formazione professionale di base Macellaia-salumiera AFC/ Macellaio-salumiere con attestato federale di capacità (AFC) devono essere rappresentati.
+<sup>3</sup> Gli orientamenti e gli indirizzi professionali dell’ordinanza della SEFRI del 18 ottobre 2016[^13] sulla formazione professionale di base Macellaia-salumiera AFC/ Macellaio-salumiere con attestato federale di capacità (AFC) devono essere rappresentati.
 
 <sup>4</sup> La Commissione si autocostituisce.
 
@@ -360,7 +360,7 @@ Essa svolge in particolare i seguenti compiti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo e revoca di un’approvazione
 
-<sup>1</sup> È abrogata l’ordinanza della SEFRI del 22 agosto 2007[^12] sulla formazione professionale di base Addetta di macelleria/Addetto di macelleria con certificato federale di formazione pratica (CFP).
+<sup>1</sup> È abrogata l’ordinanza della SEFRI del 22 agosto 2007[^14] sulla formazione professionale di base Addetta di macelleria/Addetto di macelleria con certificato federale di formazione pratica (CFP).
 
 <sup>2</sup> È revocata l’approvazione del piano di formazione addetta di macelleria CFP/ addetto di macelleria CFP del 22 agosto 2007.
 
@@ -380,11 +380,13 @@ Essa svolge in particolare i seguenti compiti:
 [^2]: RS 412.101
 [^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^4]: RS 822.115
-[^5]: Nuovo testo giusta il n. I 40 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: Nuovo testo giusta il n. II 40 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta la cifra I n. 40 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta la cifra II n. 40 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: Nuovo testo giusta il n. III 14 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^10]: RS 412.101.241
-[^11]: RS 412.101.220.62
-[^12]: [RU 2007 7025]
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: Nuovo testo giusta la cifra III n. 14 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^11]: RS 412.101.241
+[^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^13]: RS 412.101.220.62
+[^14]: [RU 2007 7025]
