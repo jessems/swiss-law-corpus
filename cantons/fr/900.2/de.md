@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "900.2"
 title: "Gesetz über die aktive Bodenpolitik"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.2/versions/7206/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/900.2/versions/8365/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6703"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die aktive Bodenpolitik
 
 (ABPG)
 
-vom 18.10.2019 (Fassung in Kraft getreten am 01.01.2020)
+vom 18.10.2019 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -340,6 +340,8 @@ beschliesst:
 
 <sup>1</sup> Die Anstalt ist für ihr Betriebsergebnis verantwortlich und haftet alleine für ihre Verpflichtungen. Sie besitzt somit keine staatliche Defizitgarantie.
 
+<sup>1a</sup> Bei Liquidation der Anstalt übernimmt der Staat die Aktiven und Passiven.
+
 <sup>2</sup> In besonderen Fällen kann der Staat ein Darlehen verbürgen, das die Anstalt für die Umsetzung eines spezifischen Projekts aufnimmt.
 
 ###### Art. 34 Vergütung des Staats
@@ -354,9 +356,7 @@ beschliesst:
 
 <sup>2</sup> Die Bestimmungen der Steuergesetzgebung des Bundes bleiben vorbehalten.
 
-###### Art. 36 Pfandrecht zugunsten des Staats
-
-<sup>1</sup> Die Zahlung aller finanziellen Verpflichtungen oder Gegenleistungen für ein Recht, das der Staat der Anstalt gewährt, wird durch ein gesetzliches Grundpfandrecht sichergestellt.
+###### Art. 36 …
 
 ###### Art. 37 Buchführung
 
@@ -462,12 +462,16 @@ Der Grosse Rat nimmt diese Berichte zur Kenntnis.
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 18.10.2019 | Erlass | Grunderlass | 01.01.2020 | 2019_083 |
+| 12.11.2025 | Art. 33 Abs. 1a | eingefügt | 01.01.2026 | 2025_089 |
+| 12.11.2025 | Art. 36 | aufgehoben | 01.01.2026 | 2025_089 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 18.10.2019 | 01.01.2020 | 2019_083 |
+| Art. 33 Abs. 1a | eingefügt | 12.11.2025 | 01.01.2026 | 2025_089 |
+| Art. 36 | aufgehoben | 12.11.2025 | 01.01.2026 | 2025_089 |
 
 [^1]: Heute: Volkswirtschafts- und Berufsbildungsdirektion.
 [^2]: Heute: Volkswirtschafts- und Berufsbildungsdirektion.
