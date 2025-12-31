@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/59"
 title: "Ordinanza della SEFRI dal 5 gennaio 2021 sulla formazione professionale di base Agente dei trasporti pubblici con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/59/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2021-59-20240401-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/59/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2021-59-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Agente dei trasporti pubblici<br>con attestato federale di capacità (AFC)
 
-del 5 gennaio 2021 (Stato 1° aprile 2024)
+del 5 gennaio 2021 (Stato 1° gennaio 2026)
 
 | 74115 | Agente dei trasporti pubblici AFC |
 |---|---|
@@ -119,7 +119,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -146,7 +146,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -261,7 +261,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1 | Pianificazione e attuazione dell’offerta alla clientela<br>Garanzia dell’esercizio operativo<br>Ottimizzazione di offerte e procedure d’esercizio | 120 min. |  | 80 % |
 | 2 | Comunicazione con la clientela e gli altri interlocutori | 30 min. |  | 20 % |
 
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -287,8 +287,8 @@ La nota complessiva è data dalla media, arrotondata a un decimale, della somma 
 
 Per nota dei luoghi di formazione si intende la media arrotondata a un decimale della somma delle note sottoelencate con la ponderazione seguente:
 
-- a. nota relativa all’insegnamento delle conoscenze professionali;
-- b. nota relativa ai corsi interaziendali.
+- nota relativa all’insegnamento delle conoscenze professionali;
+- nota relativa ai corsi interaziendali.
 
 <sup>4</sup> Per nota relativa all’insegnamento delle conoscenze professionali si intende la media arrotondata al punto o al mezzo punto della somma delle sei note delle pagelle semestrali.
 
@@ -373,7 +373,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 10 settembre 2014<sup>[^9]</sup> sulla formazione professionale di base Agente dei trasporti pubblici con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 10 settembre 2014<sup>[^11]</sup> sulla formazione professionale di base Agente dei trasporti pubblici con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -393,6 +393,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2022.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano del 23 novembre 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^8]: RS 412.101.241
-[^9]: [RU 2014 3627; 2017 7331 n. I 159, n. II 150 e n. III 30]
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Il piano del 23 novembre 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: RS 412.101.241
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: [RU 2014 3627; 2017 7331 cifra I n. 159, cifra II n. 150, cifra III n. 30]
