@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "173.111"
 title: "Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/245259/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17075"
 format: "pdf"
 ---
@@ -48,7 +48,8 @@ festgesetzt werden.
 
 genommen Kanzleigebühren, die in der Gebühr enthalten sein können.
 2 Allfällige Mehrwertsteuern werden zu den Gebührenansätzen hinzugerechnet.
-SRSZ 1.2.2024
+
+SRSZ 1.2.2026
 
 1
 
@@ -68,7 +69,9 @@ anderer Vorschriften solidarisch.
 2 Verwaltungsgebühren kantonaler Behörden und Amtsstellen fallen in die Staats-
 
 kasse.
-3 Verwaltungsgebühren von Behörden und Amtsstellen der Bezirke und Gemeinden fallen in die Bezirks- oder Gemeindekasse, sofern die Bezirke und Gemeinden
+3 Verwaltungsgebühren von Behörden und Amtsstellen der Bezirke und Gemein-
+
+den fallen in die Bezirks- oder Gemeindekasse, sofern die Bezirke und Gemeinden
 keine andere Regelung getroffen haben.
 4 Gerichtsgebühren fallen in die Gerichtskasse; Abs. 3 ist sinngemäss anwendbar.
 5 Die Gebühren können, sofern sie Fr. 1000.-- nicht übersteigen, durch Nachnahme erhoben werden.
@@ -85,9 +88,9 @@ bare Kostenverfügung, wenn die Rechnung nicht beglichen wird und noch kein
 Vollstreckungstitel vorliegt.
 §89
 1 Die Kostenrechnung ist grundsätzlich mit der Hauptsache anfechtbar.
-2 Gegen Kostenverfügungen sind die Rechtsmittel nach Massgabe der Schweize-
+2 Gegen Kostenverfügungen sind die Rechtsmittel nach Massgabe der Schwei­
 
-rischen Prozessordnungen und des kantonalen Verfahrensrechts zulässig.
+zerischen Prozessordnungen und des kantonalen Verfahrensrechts zulässig.
 §9
 Unrichtige oder unangemessene Kostenbemessungen, welche die Aufsichtsbehörde bei Ausübung ihrer Tätigkeit feststellt, sind von Amtes wegen zu rügen und
 zu berichtigen.
@@ -104,20 +107,19 @@ Kanzleigebühren
 
 a) Ausfertigung von Verfügung oder Entscheiden,
 je angefangene Seite
-Fr.
-15.-b) für das erstmalige Kopieren des Originals, je Seite
-Fr.
-1.-für die weiteren Kopien, je Seite
-Fr.
+Fr.
+15.-Fr.
+1.-b) für das erstmalige Kopieren des Originals, je Seite
+für die weiteren Kopien, je Seite
+Fr.
 --.30
 c) für Vorladungen, Anzeigen und Schreiben
-Fr. 10.-- bis 40.-d) Zustellgebühr exklusive Porti, Zustellung von
+Fr. 10.-- bis 40.-d) Zustellgebühr exklusive Porti, Zustellung von
 Beschlüssen, Urteilen, Verfügungen
-Fr. 20.-- bis 50.-e) Zustellgebühr für die kostenpflichtige Zustellung
+Fr. 20.-- bis 50.-e) Zustellgebühr für die kostenpflichtige Zustellung
 von Beglaubigungen, Nachdrucken von Gesetzeserlassen
-Fr. 8.-- bis
-20.-2 Für Bescheinigungen beträgt die Gebühr Fr. 15.-- bis Fr. 200.--.
-3 Ausfertigungen, die von Amtes wegen einer Behörde oder einer Amtsstelle zuzustellen sind, sind gebührenfrei.
+Fr.	  8.-- bis 20.-2 Für Bescheinigungen beträgt die Gebühr
+Fr. 15.-- bis 200.-3 Ausfertigungen, die von Amtes wegen einer Behörde oder einer Amtsstelle zuzustellen sind, sind gebührenfrei.
 § 11 11
 
 Beglaubigungen
@@ -150,7 +152,7 @@ gebührenfrei.
 
 der Verwaltung und den Datenschutz ist gebührenfrei, wenn die nach §§ 10 und
 12 berechnete Gebühr den Betrag von Fr. 40.-- nicht erreicht.
-SRSZ 1.2.2024
+SRSZ 1.2.2026
 
 3
 
@@ -177,12 +179,14 @@ nach Ermessen festgesetzt. § 8 ist sinngemäss anwendbar.
 
 Reise-, Verpflegungs- und Nachtquartierentschädigungen
 
-Für Einzelbehörden, Zeugen, Auskunftspersonen, Sachverständige und Übersetzer darf eine Reise-, Verpflegungs- und Nachtquartierentschädigung gemäss den
+Für Einzelbehörden, Zeugen, Auskunftspersonen, Sachverständige und Übersetzer
+darf eine Reise-, Verpflegungs- und Nachtquartierentschädigung gemäss den
 Bestimmungen über die Personal- und Besoldungsverordnung belastet werden.
-III.	Gebühren für die Verwaltungsrechtspflege und die allgemeine Staats- und
+III. 	Gebühren für die Verwaltungsrechtspflege und die allgemeine Staats- und
 Gemeindeverwaltung
-Nr.Fr.
+Fr.
 
+Nr.	
 § 16 16
 1
 
@@ -196,14 +200,14 @@ Verfügung oder eines Vorsorgeauftrages
 
 Einwohneramt
 
-1a Anmeldegebühr für erwachsene Person
-(Schweizer und Ausländer)
+1a Anmeldegebühr für erwachsene Person
+		 (Schweizer und Ausländer)
 1b Anmeldegebühr für Familie und Ehepaar
-(Schweizer und Ausländer)
-1c Anmeldegebühr für Wochenaufenthalter
-(Schweizer und Ausländer)
+(Schweizer und Ausländer)
+1c Anmeldegebühr für Wochenaufenthalte
+		 (Schweizer und Ausländer)
 1d Heimatausweis
-1 Jahr
+		 1 Jahr
 2 Jahre
 1e Erteilung von Auskünften an Private
 1f Wohnsitzbescheinigung
@@ -221,19 +225,18 @@ Einwohneramt
 1h Bestätigung für Verkehrsamt
 10.-1i Bearbeitung Verpflichtungserklärung
 20.-1j Hinterlegung und Änderung der Registrierung einer
-letztwilligen Verfügung sowie Nachsendung derselben
-40.-In diesen Gebühren sind allfällige Spesen (Portoauslagen, Telefonspesen, Kosten
+40.-		 letztwilligen Verfügung sowie Nachsendung derselben
+In diesen Gebühren sind allfällige Spesen (Portoauslagen, Telefonspesen, Kosten
 von Publikationen usw.) nicht inbegriffen.
 § 17 18
 2
 3
 
 Amtliche Verfügungen
-30.-- bis
-Amtliche Leitung von öffentlichen Versteigerungen,
+30.-Amtliche Leitung von öffentlichen Versteigerungen,
 von Gründungsversammlungen und ähnlichen
 Veranstaltungen
-110.-- bis
+110.--
 
 § 18 19
 4
@@ -241,7 +244,29 @@ Veranstaltungen
 5
 6
 
-500.-600.--
+10
+
+500.--
+
+bis
+
+600.--
+
+60.-60.--
+
+bis 20 000.-bis 4 000.--
+
+Betreibungsamt
+
+Für die Aufnahme und Ausfertigung von Wechselprotesten
+sind die Ansätze der Pfändung im Betreibungsverfahren
+sinngemäss anzuwenden.
+
+§ 20 21
+8
+9
+
+bis
 
 Gemeinderat und andere kommunale Behörden
 
@@ -257,90 +282,87 @@ Behandlung anderer Geschäfte
 
 Gemeindepräsidium
 
-60.-- bis 20 000.-60.-- bis 4 000.--
-
-Betreibungsamt
-
-Für die Aufnahme und Ausfertigung von Wechselprotesten
-sind die Ansätze der Pfändung im Betreibungsverfahren
-sinngemäss anzuwenden.
-
-§ 20 21
-
 Erbschaftsamt
-
-8
-9
 
 Erbenermittlung und Erlass von Verfügungen
 Sicherungsmassregeln nach Art. 551 ZGB:
 je angebrochene halbe Stunde
-10 Mitwirkung bei Erbteilung, Losbildung oder
+Mitwirkung bei Erbteilung, Losbildung oder
 Versteigerung:
-		 je angebrochene halbe Stunde
+je angebrochene halbe Stunde
+
 § 21 22
 
-60.-- bis
+60.--
+
+bis
 
 1 000.--
+
+bis
+
+3000.--
 
 40.-40.--
 
 Bezirksbehörden
 
-11 Die Gebührenansätze der Gemeinden sind sinn gemäss
+11 Die Gebührenansätze der Gemeinden sind sinngemäss
 für die Amtshandlungen der Bezirksbehörden anzuwenden.
 § 22 23
+12
 
 Steuerkommission
 
-12 Behandlung und Entscheid im Einspracheverfahren 50.-- bis
+Behandlung und Entscheid im Einspracheverfahren 50.--
 
-SRSZ 1.2.2024
-
-3 000.--
+SRSZ 1.2.2026
 
 5
 
 173.111
 § 23 24
+13
+14
 
 Departemente des Regierungsrates und kantonale Amtsstellen
 
-13 Erlass von Verfügungen
-14 Behandlung anderer Geschäfte
+Erlass von Verfügungen
+Behandlung anderer Geschäfte
+
 § 23a 25
 
-50.-- bis 20 000.-50.-- bis 10 000.--
+50.-50.--
+
+bis 20 000.-bis 10 000.--
 
 Kindes- und Erwachsenenschutzbehörden
 
 15 Bestellung eines Beistandes und andere
-Verfügungen
+		 Verfügungen
 160.-- bis 3 000.-15a Abnahme des Eingangsinventars über das Vermögen
 des Schutzbefohlenen:
 ½ Promille des reinen Vermögens ab
-Fr. 100 000.--
-höchstens   5 000.-Die gleiche Gebühr wird erhoben beim endgültigen
+höchstens 5 000.-Fr. 100 000.-Die gleiche Gebühr wird erhoben beim endgültigen
 Rückzug des Vermögens.
 15b Prüfung und Vormerkung des Berichtes des überlebenden Ehegatten über das Kindsvermögen:
-½ Promille des reinen Vermögens
-höchstens   2 500.-16 Entscheide betreffend zustimmungsbedürftige
+höchstens 2 500.-½ Promille des reinen Vermögens
+16 Entscheide betreffend zustimmungsbedürftige
 Geschäfte nach Aufwand bei einem Stundenansatz
-von Fr. 160.-- (Art. 416 und 417 ZGB)
-160.-- bis 3 000.-17 Prüfung Vorsorgeauftrag und Auftragseinweisung
+160.-- bis 3 000.-von Fr. 160.-- (Art. 416 und 417 ZGB)
+17 Prüfung Vorsorgeauftrag und Auftragseinweisung
 nach Aufwand bei einem Stundenansatz
-von Fr. 160.-- (Art. 363 ff. ZGB)
-160.-- bis 3 000.-17a Einschreiten bei Patientenverfügung und
+160.-- bis 3 000.-von Fr. 160.-- (Art. 363 ff. ZGB)
+17a Einschreiten bei Patientenverfügung und
 Vorsorgeauftrag nach Aufwand bei einem
-Stundenansatz von Fr. 160.-(Art. 368 und 373 ZGB)
-160.-- bis 3 000.-18 Einvernahmen: je angebrochene halbe Stunde
+Stundenansatz von Fr. 160.-160.-- bis 3 000.-(Art. 368 und 373 ZGB)
+18 Einvernahmen: je angebrochene halbe Stunde
 90.-19 Abnahme und Prüfung der Verwaltungsrechnung
-und des Berichtes des Beistandes
-50.-- bis 5 000.-19a Entschädigung des Mandatsträgers für ordentliche
+50.-- bis 5 000.-und des Berichtes des Beistandes
+bis 30 000.-19a Entschädigung des Mandatsträgers für ordentliche
 Berichtsperiode
-bis 30 000.-20 Behandlung anderer Geschäfte
-50.-- bis 5 000.-§ 24 26
+50.-- bis 5 000.-20 Behandlung anderer Geschäfte
+§ 24 26
 
 Regierungsrat
 
@@ -348,66 +370,85 @@ Regierungsrat
 Die einmalige und jährliche Gebühr ist nach der
 Bedeutung der Anlage festzulegen.
 24 Erlass von Verfügungen
-50.-- bis 20 000.-25 Behandlung anderer Geschäfte
-50.-- bis 10 000.-26 Für die Verwaltungsrechtssprechung gelten die
-Ansätze des Verwaltungsgerichtes.
+50.-25 Behandlung anderer Geschäfte
+50.-26 Für die Verwaltungsrechtssprechung gelten die
+		 Ansätze des Verwaltungsgerichtes.
 § 25 27
+27
+
+6
+
+bis 20 000.-bis 10 000.--
 
 Verwaltungsgericht
 
-27 Behandlung und Entscheid einer Vor- oder
+Behandlung und Entscheid einer Vor- oder
 Zwischenfrage, wenn sie nicht mit der Hauptsache
 entschieden wird
-6
+60.--
 
-60.-- bis
+bis
 
 700.--
 
 173.111
-28 Einzelrichterentscheide
-29 Behandlung und Entscheid einer Beschwerde
+28
+29
+
+30
+31
+32
+
+Einzelrichterentscheide
+Behandlung und Entscheid einer Beschwerde
 oder einer Revision
-30 Behandlung und Entscheid einer Klage
-31 Erläuterung eines Entscheides
-32 Wird ein Verfahren abgeschrieben, so kann die
+Behandlung und Entscheid einer Klage
+Erläuterung eines Entscheides
+Wird ein Verfahren abgeschrieben, so kann die
 Gebühr erlassen oder unter den Mindestansatz
 herabgesetzt werden.
+
 § 25a 28
 
-60.-- bis
+60.--
 
-2000.--
+bis
 
-100.-- bis 20 000.-100.-- bis 20 000.-40.-- bis
+2 000.--
+
+100.-100.-40.--
+
+bis 20 000.-bis 20 000.-bis
 500.--
+
+60.--
+
+bis
 
 Zwangsmassnahmengericht
 
 33 Behandlung und Entscheid einer Beschwerde
-gegen Polizeigewahrsam aufgrund von Gewalt
-anlässlich von Sportveranstaltungen.
-
-60.-- bis
+		 gegen Polizeigewahrsam aufgrund von Gewalt
+		 anlässlich von Sportveranstaltungen.
 
 2 000.--
 
 IV. Gebühren für die Strafrechtspflege
-Nr.Fr.
-
+Nr.	
 § 26 29
 
+Fr.
 Strafverfolgungsbehörden
 
 1
 
 Amtshandlungen der gerichtlichen Polizei (Tatbestandesaufnahmen, Einvernahmen, Ermittlungen,
 Hausdurchsuchungen, Blut- und Urinproben, Spurenauswertungen, Aktenauswertungen, erkennungsdienstliche Erfassungen, Beizug von polizeilichen
-Spezialisten, Erstellen von Akten, Anzeigeerstattungen, usw.) je angebrochene halbe Stunde
-60.-2 Durchführung des Vorverfahrens (Beweiserhebungen, Einvernahmen, Aktenstudium usw.)
-60.-- bis 100 000.-3 Verfügung, Entscheid oder Antrag, wenn
-keine andere Gebühr festgesetzt ist
-50.-- bis 3 000.-4 Nichtanhandnahmeverfügung
+		 Spezialisten, Erstellen von Akten, Anzeigeerstat		 tungen, usw.) je angebrochene halbe Stunde
+60.-2 Durchführung des Vorverfahrens (Beweis60.-- bis 100 000.-		 erhebungen, Einvernahmen, Aktenstudium usw.)
+3 Verfügung, Entscheid oder Antrag, wenn
+50.-- bis 3 000.-		 keine andere Gebühr festgesetzt ist
+4 Nichtanhandnahmeverfügung
 100.-- bis 1 000.-5 Sistierungsverfügung
 100.-- bis 1 000.-6 Vergleichsverhandlung
 100.-- bis 1 000.-7 Einstellungsverfügung
@@ -415,119 +456,141 @@ keine andere Gebühr festgesetzt ist
 100.-- bis 2 000.-9 Anklage / Überweisung Strafbefehl
 300.-- bis 3 000.-10 Schlussbericht
 300.-- bis 3 000.-11 Vertretung (schriftlich oder mündlich) der
-Anklage vor Gerichtsinstanzen
+		 Anklage vor Gerichtsinstanzen
 300.-- bis 10 000.-12 Vernehmlassung in Beschwerdeverfahren
 100.-- bis 2 000.-§ 27 30
 
 Gerichte
 
 13 Verhandlung vor Einzelrichter und Entscheid
-inklusive Vorbereitung und Beweisaufnahmen
+		 inklusive Vorbereitung und Beweisaufnahmen
 14 Richterliche Verfügungen
-SRSZ 1.2.2024
+SRSZ 1.2.2026
 
-100.-- bis
-30.-- bis
+100.--
 
-5 000.-600.-7
+bis
+
+5 000.--
+
+30.--
+
+bis
+
+600.-7
 
 173.111
-15 Behandlung und Entscheid einer selbständigen
-Vor- oder Zwischenfrage
-30.-16 Verhandlung vor Gericht und Entscheid
-inklusive Vorbereitung und Beweisaufnahmen
-100.-17 Behandlung und Entscheid einer Revision
-90.-18 Redaktion eines Entscheides
-100.-19 Erläuterung eines Entscheides
-100.-20 Entscheid über Anordnung, Verlängerung und
+15
+
+16
+
+17
+18
+19
+20
+
+Behandlung und Entscheid einer selbständigen
+30.-Vor- oder Zwischenfrage
+Verhandlung vor Gericht und Entscheid
+100.-inklusive Vorbereitung und Beweisaufnahmen
+Behandlung und Entscheid einer Revision
+90.-Redaktion eines Entscheides
+100.-Erläuterung eines Entscheides
+100.-Entscheid über Anordnung, Verlängerung und
 Aufhebung der Untersuchungs- oder Sicherheitshaft;
 Anordnung oder Genehmigung von Zwangsmassnahmen; Behandlung von Beschwerden gegen
-Zwangsmassnahmen
+		 Zwangsmassnahmen
 60.-§ 28 31
 
 bis
 
 800.--
 
-bis 50 000.-bis 4 000.-bis 6 000.-bis
-900.--
+bis 50 000.-bis
+bis
+bis
+
+4 000.-6 000.-900.--
 
 bis
 
 900.--
 
-100.-- bis
+bis
 
 1 000.--
 
 Verfahren gegen Jugendliche
 
 20a In Verfahren gegen Jugendliche können die
-Gebühren zur Hälfte erlassen werden.
+		 Gebühren zur Hälfte erlassen werden.
 § 29 32
 
 Begnadigung
 
 21 Behandlung und Beurteilung eines
-Begnadigungsgesuches
+		 Begnadigungsgesuches
 § 30 33
+
+100.--
 
 Gerichtspolizeiliche Tätigkeiten
 
 Die Kantonspolizei weist die kostenpflichtigen gerichtspolizeilichen Amtshandlungen und Auslagen in einer fallbezogenen Leistungsaufstellung zuhanden der
 Staatsanwaltschaft aus.
 V. Gebühren für die Zivilrechtspflege
-Nr.Fr.
-
+Nr.	
 § 31 34
 1
 
+Fr.
+Schlichtungsbehörden
+
 Schlichtungsverhandlung
-100.-- bis
-Damit sind Gebühren und Auslagen des Schlichtungsverfahrens pauschal abgegolten. Vorbehalten
+100.-Damit sind Gebühren und Auslagen des Schlichtungsverfahrens pauschal abgegolten. Vorbehalten
 bleiben Art. 117 bis 123 der Schweizerischen Zivilprozessordnung.35 Für die Tätigkeit als erste
 Entscheidinstanz gelten die Ansätze von § 33.
 
 § 32 36
-2
-3
 
-8
+1 000.--
 
-Schlichtungsbehörden
-500.--
+bis
+bis
+
+400.-6 000.--
 
 Gerichtskanzleien
 
-Anlage des Aktenheftes, Protokoll- und Buchführung
-Redaktion eines Entscheides
+2 Anlage des Aktenheftes, Protokoll- und Buch		 führung
+3 Redaktion eines Entscheides
 
-40.-- bis
-100.-- bis
+8
 
-400.-6 000.--
+bis
+
+40.-100.--
 
 173.111
 § 33 37
 
 Einzelrichter und Bezirksgericht
 
-4
-
-Behandlung durch den Einzelrichter und
-Entscheid des Einzelrichters
+4 Behandlung durch den Einzelrichter und
+		 Entscheid des Einzelrichters
 100.-- bis 50 000.-4a in nichtstreitigen Erbschaftsangelegenheiten nach
-Interessewert und Zeitaufwand des Gerichtes
+		 Interessewert und Zeitaufwand des Gerichtes
 100.-- bis 5 000.-5 Prüfung und Unterzeichnung von Gülten und
-Schuldbriefen:
+		 Schuldbriefen:
 		 bis zum Wert von Fr. 100 000.--
 10.-		 von Fr. 100 001.-- bis Fr. 2 000 000.--,
 pro Fr. 10 000.--
 1.-		 über Fr. 2 000 000.--
 200.-6 Behandlung durch das Bezirksgericht und
-Entscheid des Bezirksgerichtes
+		 Entscheid des Bezirksgerichtes
 100.-- bis 100 000.-§ 34 38
 7
+
 8
 
 Kantonsgericht
@@ -540,25 +603,31 @@ die Ansätze des Bezirksgerichtes.
 
 § 35 39
 
-500.-- bis 100 000.-100.-- bis 10 000.--
+500.-100.--
+
+bis 100 000.-bis 10 000.--
 
 Gemeinsame Bestimmungen für Einzelrichter, Bezirksgericht und
 Kantonsgericht
 
 9 Erläuterung eines Entscheides
 10 Beweismassnahmen ausserhalb eines Verfahrens
-des betreffenden Gerichtes
+		 des betreffenden Gerichtes
 11 Wird ein Verfahren abgeschrieben, so kann die
-Gebühr unter den Mindestansatz herabgesetzt
-werden.
+		 Gebühr unter den Mindestansatz herabgesetzt
+		 werden.
 12 Für Hinterlegungen gilt der Tarif für Notare und
-Grundbuchverwalter.
+		 Grundbuchverwalter.
 
-100.-- bis
+100.--
 
-900.--
+bis
 
-60.-- bis
+900.—
+
+60.--
+
+bis
 
 1 500.--
 
@@ -570,82 +639,82 @@ VI. Schlussbestimmung
 aufgenommen.
 2 Sie tritt mit der Veröffentlichung in Kraft.42
 
-SRSZ 1.2.2024
+SRSZ 1.2.2026
 
 9
 
 173.111
-1 GS 16-638 mit Änderungen vom 20. August 1979 (GS 17-157), vom 11. Dezember 1984 (GS
-
+﻿1 GS 16-638 mit Änderungen vom 20. August 1979 (GS 17-157), vom 11. Dezember 1984 (GS
 17-518), vom 18. Dezember 1990 (GS 18-75), vom 1. Dezember 1992 (GS 18-288), vom 29. November 1994 (GS 18-517), vom 17. Dezember 1996 (GS 19-172), vom 14. Dezember 1999 (GS
 19-478), vom 10. Dezember 2002 (GS 20-347), vom 2. Dezember 2003 (GS 20-468), vom 7. Dezember 2004 (GS 20-621), vom 19. Dezember 2006 (GS 21-107), vom 28. Oktober 2008 (V zum
 Öffentlichkeits- und Datenschutzgesetz, GS 22-36a), vom 7. Dezember 2010 (Umsetzung JV, GS
 22-129a), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63e), vom
 29. Oktober 2013 (GS 23-89), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 12. Dezember 2017 (GS 25-15), vom 10. November 2020 (VOSta, GS
-26-25c) und vom 7. März 2023 (GS 27-1).
-2 SRSZ 231.110.
-3 Abs. 2 neu eingefügt am 18. Dezember 1990.
-4 Abs. 1 in der Fassung vom 18. Dezember 1990 und Abs. 2 in der Fassung vom 1. Dezember
-1992.
-5 Abs. 1 und 3 in der Fassung vom 11. Dezember 1984, Abs. 2 in der Fassung vom und Abs. 4 neu
+26-25c), vom 7. März 2023 (GS 27-1) und vom 2. September 2025 (GS 27-75).
+﻿2 SRSZ 231.110.
+﻿3 Abs. 2 neu eingefügt am 18. Dezember 1990.
+﻿4 Abs. 1 in der Fassung vom 18. Dezember 1990 und Abs. 2 in der Fassung vom 1. Dezember 1992.
+﻿5 Abs. 1 und 3 in der Fassung vom 11. Dezember 1984, Abs. 2 in der Fassung vom und Abs. 4 neu
 eingefügt am 2. Dezember 2003.
-6 Abs. 1 in der Fassung vom 14. Dezember 1999; Abs. 2 neu eingefügt am 12. Dezember 2017.
-7 Abs. 2 und 3 in der Fassung vom 11. Dezember 1984.
-8 Abs. 2 und 3 (neu) in der Fassung vom 7. Dezember 2010.
-9 Fassung vom 7. Dezember 2010.
-10 Überschrift in der Fassung vom 29. November 1994, Abs. 2 in der Fassung vom 1. Dezember
+﻿6 Abs. 1 in der Fassung vom 14. Dezember 1999; Abs. 2 neu eingefügt am 12. Dezember 2017.
+﻿7 Abs. 2 und 3 in der Fassung vom 11. Dezember 1984.
+﻿8 Abs. 2 und 3 (neu) in der Fassung vom 7. Dezember 2010.
+﻿9 Fassung vom 7. Dezember 2010.
+﻿10 Überschrift in der Fassung vom 29. November 1994, Abs. 2 in der Fassung vom 1. Dezember
 1992, Abs. 1 in der Fassung vom 12. Dezember 2017.
-11 Fassung vom 12. Dezember 2017.
-12 Abs. 1 und 2 in der Fassung vom 7. Dezember 2004; Abs. 3 in der Fassung vom 12. Dezember
+﻿11 Fassung vom 12. Dezember 2017.
+﻿12 Abs. 1 und 2 in der Fassung vom 7. Dezember 2004; Abs. 3 in der Fassung vom 12. Dezember
 2017.
-13 Neu eingefügt am 28. Oktober 2008.
-14 Überschrift und Abs. 3 (neu) in der Fassung vom 18. Dezember 1990; Abs. 1 in der Fassung
+﻿13 Neu eingefügt am 28. Oktober 2008.
+﻿14 Überschrift und Abs. 3 (neu) in der Fassung vom 18. Dezember 1990; Abs. 1 in der Fassung
 vom 2. Dezember 2003.
-15 Fassung vom 1. Dezember 1992.
-16 Nr. 2 aufgehoben am 17. Dezember 1996 und Nr. 1 in der Fassung vom 18. Dezember 2012.
-17 Überschrift und Nrn. 1a-1h in der Fassung vom, Nrn. 1i-1j neu eingefügt am 29. Oktober 2013.
-18 Die bisherigen Nrn. 3 und 4 wurden in der Fassung vom 17. Dezember 1996 zu Nrn. 2 und 3.
-19 § 18 aufgehoben am 18. Dezember 2012. Der bisherige § 19 wird zu § 18, Nrn. 7-14 werden
+﻿15 Fassung vom 1. Dezember 1992.
+﻿16 Nr. 2 aufgehoben am 17. Dezember 1996 und Nr. 1 in der Fassung vom 18. Dezember 2012.
+﻿17 Überschrift und Nrn. 1a-1h in der Fassung vom, Nrn. 1i-1j neu eingefügt am 29. Oktober
+2013.
+﻿18 Die bisherigen Nrn. 3 und 4 wurden in der Fassung vom 17. Dezember 1996 zu Nrn. 2 und 3.
+﻿19 § 18 aufgehoben am 18. Dezember 2012. Der bisherige § 19 wird zu § 18, Nrn. 7-14 werden
 aufgehoben; Überschrift in der Fassung vom 12. Dezember 2017.
-20 Fassung vom 18. Dezember 2012 (Nrn. 15-17 werden aufgehoben).
-21 Fassung vom 18. Dezember 2012 (Nr. 18 wird aufgehoben).
-22 Fassung vom 18. Dezember 2012 (Nr. 19 wird zu Nr. 11).
-23 Fassung vom 18. Dezember 2012 (Nr. 20 wird zu Nr. 12).
-24 Fassung vom 18. Dezember 2012 (Nrn. 21 und 22 werden zu Nrn. 13 und 14); Betrag in der
+﻿20 Fassung vom 18. Dezember 2012 (Nrn. 15-17 werden aufgehoben).
+﻿21 Fassung vom 18. Dezember 2012 (Nr. 18 wird aufgehoben).
+﻿22 Fassung vom 18. Dezember 2012 (Nr. 19 wird zu Nr. 11).
+﻿23 Fassung vom 18. Dezember 2012 (Nr. 20 wird zu Nr. 12).
+﻿24 Fassung vom 18. Dezember 2012 (Nrn. 21 und 22 werden zu Nrn. 13 und 14); Betrag in der
 Fassung vom 12. Dezember 2017.
-25 Fassung vom 29. Oktober 2013; Nrn. 15, 16, 17 und 17a in der Fassung vom 7. März 2023.
-26 Nrn. 24 und 25 in der Fassung vom 1. Dezember 1992.
-27 Nrn. 27, 28, 30 und 31 in der Fassung vom 1. Dezember 1992 und Nr. 29 in der Fassung vom
+﻿25 Fassung vom 29. Oktober 2013; Nrn. 15, 16, 17 und 17a in der Fassung vom 7. März 2023.
+﻿26 Nrn. 24 und 25 in der Fassung vom 1. Dezember 1992.
+﻿27 Nrn. 27, 28, 30 und 31 in der Fassung vom 1. Dezember 1992 und Nr. 29 in der Fassung vom
 19. Dezember 2006.
-28 Nr. 33 aufgehoben am 29. Oktober 2013. Die bisherige Nr. 34 wird zu Nr. 33.
-29 Überschrift und Nrn. 1-12 in der Fassung vom 23. Oktober 2013.
-30 Überschrift und Nrn. 13-20 in der Fassung vom 29. Oktober 2013.
-31 Überschrift in der Fassung vom 7. Dezember 2010, Nr. 20a in der Fassung vom 29. Oktober
+﻿28 Nr. 33 aufgehoben am 29. Oktober 2013. Die bisherige Nr. 34 wird zu Nr. 33.
+﻿29 Überschrift und Nrn. 1-12 in der Fassung vom 23. Oktober 2013.
+﻿30 Überschrift und Nrn. 13-20 in der Fassung vom 29. Oktober 2013.
+﻿31 Überschrift in der Fassung vom 7. Dezember 2010, Nr. 20a in der Fassung vom 29. Oktober
 2013 (die bisherige Nr. 20 wird zu Nr. 20a).
-32 In der Fassung vom 18. Dezember 1990.
-33 Abs. 1 in der Fassung vom und Abs. 2 bis 5 aufgehoben am 10. November 2020.
-34 Fassung vom 7. Dezember 2010.
-35 BBl 2009 21.
-36 Nr. 2 in der Fassung vom 1. Dezember 1992 und Nr. 3 in der Fassung vom 19. Dezember 2006.
-37 Nr. 5 in der Fassung vom 18. Dezember 1990; Nrn. 4 und 6 in der Fassung vom 7. Dezember
+﻿32 In der Fassung vom 18. Dezember 1990.
+﻿33 Abs. 1 in der Fassung vom und Abs. 2 bis 5 aufgehoben am 10. November 2020.
+﻿34 Fassung vom 2. September 2025.
+﻿35 BBl 2009 21.
+﻿36 Nr. 2 in der Fassung vom 1. Dezember 1992 und Nr. 3 in der Fassung vom 19. Dezember 2006.
+﻿37 Nr. 5 in der Fassung vom 18. Dezember 1990; Nrn. 4 und 6 in der Fassung vom 7. Dezember
 2004; Nr. 4a neu eingefügt am 18. Dezember 2012.
-38 Nr. 7 in der Fassung vom 7. Dezember 2010 und Nr. 8 in der Fassung vom 7. Dezember 2004.
-39 Nrn. 11 und 12 in der Fassung vom 18. Dezember 1990, Nr. 10 in der Fassung vom 1. Dezember 1992 und Nr. 9 in der Fassung vom 17. Dezember 1996.
+﻿38 Nr. 7 in der Fassung vom 7. Dezember 2010 und Nr. 8 in der Fassung vom 7. Dezember 2004.
+﻿39 Nrn. 11 und 12 in der Fassung vom 18. Dezember 1990, Nr. 10 in der Fassung vom 1. Dezember 1992 und Nr. 9 in der Fassung vom 17. Dezember 1996.
+
 10
 
 173.111
-40 Aufgehoben am 10. November 2020.
-41 In der Fassung vom 11. Dezember 1994.
-42 Änderungen vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2134), vom 2. Dezember
+﻿40 Aufgehoben am 10. November 2020.
+﻿41 In der Fassung vom 11. Dezember 1994.
+﻿42 Änderungen vom 10. Dezember 2002 am 1. Januar 2003 (Abl 2002 2134), vom 2. Dezember
 2003 am 1. Januar 2004 (Abl 2003 1984), vom 7. Dezember 2004 am 1. Januar 2005 (Abl
 2004 2100), vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2312), vom 28. Oktober
 2008 am 1. November 2008 (Abl 2008 2248), vom 7. Dezember 2010 am 1. Januar 2011 (Abl
 2010 2719), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958), vom 29. Oktober
 2013 am 1. Januar 2014 (Abl 2013 2550), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013
 2974), vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2583), vom 10. November 2020
-am 1. Januar 2021 (Abl 2020 2850) und vom 7. März 2023 am 1. Juli 2023 (Abl 2023 613) in
-Kraft getreten.
+am 1. Januar 2021 (Abl 2020 2850), vom 7. März 2023 am 1. Juli 2023 (Abl 2023 613) und vom
+2. September 2025 am 1. Januar 2026 (Abl 2025 2212) in Kraft getreten.
 
-SRSZ 1.2.2024
+SRSZ 1.2.2026
 
 11
