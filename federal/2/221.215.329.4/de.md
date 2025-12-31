@@ -4,8 +4,8 @@ sr: "221.215.329.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/724"
 title: "Verordnung vom 20. Oktober 2010 über den Normalarbeitsvertrag für Arbeitnehmerinnen und Arbeitnehmer in der Hauswirtschaft (NAV Hauswirtschaft)"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2010-724-20240101-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/724/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2010-724-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über den Normalarbeitsvertrag für Arbeitnehmerinnen und Arbeitne
 
 (NAV Hauswirtschaft)
 
-vom 20. Oktober 2010 (Stand am 1. Januar 2024)
+vom 20. Oktober 2010 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -94,10 +94,10 @@ Als gelernt gelten Arbeitnehmerinnen und Arbeitnehmer:
 
 |  | Franken pro Stunde |
 |---|---|
-| a. ungelernt | 19.95 |
-| b. ungelernt mit mindestens vier Jahren Berufserfahrung in der Hauswirtschaft | 21.85 |
-| c. gelernt mit EFZ | 24.05 |
-| d. gelernt mit EBA | 21.85.[^3] |
+| a. ungelernt | 20.35 |
+| b. ungelernt mit mindestens vier Jahren Berufserfahrung in der Hauswirtschaft | 22.30 |
+| c. gelernt mit EFZ | 24.55 |
+| d. gelernt mit EBA | 22.30.[^3] |
 
 <sup>2</sup> Das Staatssekretariat für Wirtschaft publiziert die auf Basis dieser Stundenlöhne berechneten Monatslöhne, abgestuft nach Arbeitsstunden pro Woche. Die Berechnung der Monatslöhne beruht auf der Ausrichtung von zwölf Monatslöhnen pro Jahr.
 
@@ -127,11 +127,14 @@ Diese Verordnung ist ab ihrem Inkrafttreten auf bestehende Arbeitsverhältnisse 
 
 <sup>5</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2025 verlängert.[^8]
 
+<sup>6</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2028 verlängert.[^9]
+
 [^1]: SR 220
 [^2]: SR 192.12
-[^3]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 771).
+[^3]: Fassung gemäss Ziff. I der V vom 5. Dez. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 805).
 [^4]: SR 831.101
 [^5]: Eingefügt durch Ziff. I der V vom 13. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4109).
 [^6]: Eingefügt durch Ziff. I der V vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4825).
 [^7]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4107).
 [^8]: Eingefügt durch Ziff. I der V vom 9. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 809).
+[^9]: Eingefügt durch Ziff. I der V vom 5. Dez. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 805).
