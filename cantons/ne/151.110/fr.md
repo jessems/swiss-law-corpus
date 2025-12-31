@@ -3,491 +3,298 @@ jurisdiction: "NE"
 number: "151.110"
 title: "Loi sur la haute surveillance de la gestion des autorités judiciaires et l'exercice des autres compétences du Grand Conseil en matière judiciaire"
 lang: "fr"
-version: "2019-11-01"
-source: "https://www.lexfind.ch/tolv/258684/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/151.110.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10355"
-format: "pdf"
+format: "portal-html"
 ---
 
-151.110
-27
-janvier
-2004
+27 janvier 2004
 
-Loi
-sur la haute surveillance
+Loi<br>sur la haute surveillance
+
 de la gestion des autorités judiciaires
-et l'exercice des autres compétences du Grand Conseil
-en matière judiciaire (loi sur la haute surveillance, LHS)1)
 
-Etat au
-1er novembre 2019
+et l'exercice des autres compétences du Grand Conseil
+
+en matière judiciaire (loi sur la haute surveillance, LHS)[^1]
+
+[^2]
+
+Etat au<br>1<sup>er</sup> janvier 2026
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu les articles 55, 59, 60, 61, alinéa 1, lettres g et h, et 84 de la Constitution de
-la République et canton de Neuchâtel (Cst. NE), du 24 septembre 20002);
+
+vu les articles 55, 59, 60, 61, alinéa 1, lettres *g* et *h*, et 84 de la Constitution de la République et canton de Neuchâtel (Cst. NE), du 24 septembre 2000[^3];
+
 sur la proposition de la commission législative, du 24 octobre 2003,
+
 décrète:
 
-CHAPITRE PREMIER
-Dispositions générales
-But et champ
-d'application
+# CHAPITRE PREMIER Dispositions générales
 
-Article premier3) 1La présente loi a pour but de régler l'exercice des
-compétences du Grand Conseil en matière judiciaire.
-2
+###### Article premier[^4] But et champ d'application
 
-Elle porte sur:
+<sup>1</sup> La présente loi a pour but de régler l'exercice des compétences du Grand Conseil en matière judiciaire.
 
-a) l'exercice de la haute surveillance sur la gestion des autorités judiciaires;
-b) la préparation des élections judiciaires;
-c) la résolution des conflits de compétence qui surgissent entre les autorités
-cantonales;
-d) la vérification, sur la base de la jurisprudence, de la bonne facture de la
-législation cantonale et de son adéquation au droit supérieur.
-3
+<sup>2</sup> Elle porte sur:
 
-La présente loi n'est pas applicable aux procédures d'amnistie et de grâce.
+- a) l'exercice de la haute surveillance sur la gestion des autorités judiciaires;
+- b) la préparation des élections judiciaires;
+- c) la résolution des conflits de compétence qui surgissent entre les autorités cantonales;
+- d) la vérification, sur la base de la jurisprudence, de la bonne facture de la législation cantonale et de son adéquation au droit supérieur.
 
-Commission
-compétente
-
-Art. 2 1La commission judiciaire du Grand Conseil (ci-après: la commission)
-est l'organe compétent en la matière.
-2
-
-Demeurent réservées les compétences des autres commissions du Grand
-Conseil.
-Rapports et
-propositions
-
-Art. 3 La commission peut être chargée par le Grand Conseil d'examiner les
-rapports ou les propositions touchant au fonctionnement des autorités
-judiciaires.
-
-Rapports au
-Grand Conseil
-
-1)
-
-Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008
-FO 2004 No 10
-2) RSN 101
-3) Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008
-
-1
-
-151.110
-Art. 4 1La commission rédige un rapport annuel sur l'ensemble de ses activités
-à l'intention du Grand Conseil.
-2
-
-Elle peut en outre lui adresser en tout temps d'autres rapports lorsqu'elle le juge
-utile.
-
-CHAPITRE 2
-Haute surveillance sur la gestion des autorités judiciaires4)
-Portée de la haute
-surveillance
-
-Art. 55) 1La commission exerce la haute surveillance sur la gestion des
-autorités judiciaires sur la base du rapport que le Conseil de la magistrature lui
-adresse chaque année à l’intention du Grand Conseil.
-2
-
-Elle discute ce rapport avec le Conseil de la magistrature et peut demander tout
-complément d’information nécessaire.
-Moyens de
-contrôle
-1. Rapport de
-gestion
-
-Art. 66)
-
-2. Autres moyens
-de contrôle
-
-Art. 77)
-
-Information
-
-Art. 88) 1La commission peut obtenir du Conseil d'Etat, des autorités judiciaires,
-de l'administration et du personnel judiciaire tous les renseignements et toute la
-documentation nécessaires à l'exercice de son mandat.
-2
-
-La commission ne peut accéder aux dossiers d'affaires judiciaires en cours que
-si cela s'avère indispensable, notamment sous l'angle de la proportionnalité, à
-l'accomplissement de ses missions.
-Directives
+<sup>3</sup> La présente loi n'est pas applicable aux procédures d'amnistie et de grâce.
 
-Art. 99)
-
-Echanges de vue
+###### Art. 2 Commission compétente
 
-Art. 1010) La commission organise régulièrement des échanges de vue sur des
-questions d'actualité concernant les autorités judiciaires avec le Conseil de la
-magistrature et la commission administrative des autorités judiciaires, ou avec
-une délégation de ceux-ci.
-
-Plaintes
+<sup>1</sup> La commission judiciaire du Grand Conseil (ci-après: la commission) est l'organe compétent en la matière.
 
-Art. 1111) 1La commission est saisie de toutes les plaintes à l'encontre des
-autorités judiciaires qui parviennent au Grand Conseil ou qu'elle reçoit ellemême.
-2
+<sup>2</sup> Demeurent réservées les compétences des autres commissions du Grand Conseil.
 
-Elle instruit ces plaintes dans les limites de la séparation des pouvoirs, les
-dispositions de la loi sur la procédure administrative (LPA), du 18 mars 202512),
-4)
+###### Art. 3 Rapports et propositions
 
-Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008
-Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008
-6) Abrogé par L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008
-7) Abrogé par L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008
-8) Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008 et L du 27 janvier
-2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
-9) Abrogé par L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008
-10) Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008 et L du 27 janvier
-2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
-11) Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008 et L du 27 janvier
-2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
-12) RSN 152.130
-5)
+La commission peut être chargée par le Grand Conseil d'examiner les rapports ou les propositions touchant au fonctionnement des autorités judiciaires.
 
-2
+###### Art. 4 Rapports au Grand Conseil
 
-151.110
-des codes de procédure civile et pénale suisses et d'autres lois relatives aux
-plaintes contre les autorités judiciaires étant réservées.
-3
+<sup>1</sup> La commission rédige un rapport annuel sur l'ensemble de ses activités à l'intention du Grand Conseil.
 
-Elle propose au Grand Conseil les moyens de remédier aux carences qu'elle
-constate.
-Secret de fonction
-des membres de
-la magistrature de
-l'ordre judiciaire et
-du personnel
-judiciaire
+<sup>2</sup> Elle peut en outre lui adresser en tout temps d'autres rapports lorsqu'elle le juge utile.
 
-Art. 1213) Les membres de la magistrature de l'ordre judiciaire et le personnel
-judiciaire qui s'adressent directement à la commission judiciaire ne peuvent être
-poursuivis pour violation du secret de fonction s'il leur a été impossible d'agir
-utilement par les voies ordinaires.
+# CHAPITRE 2 Haute surveillance sur la gestion des autorités judiciaires[^5]
 
-Secret de fonction
+###### Art. 5[^6] Portée de la haute surveillance
 
-Art. 13 Les membres de la commission ainsi que son personnel administratif
-sont soumis au secret de fonction.
+<sup>1</sup> La commission exerce la haute surveillance sur la gestion des autorités judiciaires sur la base du rapport que le Conseil de la magistrature lui adresse chaque année à l’intention du Grand Conseil.
 
-CHAPITRE 3
-Préparation des élections judiciaires
-Compétences et
-composition
+<sup>2</sup> Elle discute ce rapport avec le Conseil de la magistrature et peut demander tout complément d’information nécessaire.
 
-Art. 1414) 1La commission prépare les élections judiciaires prévues aux articles
-321 à 326 de la loi d'organisation du Grand Conseil (OGC), du 30 octobre 2012.
-2
+###### Art. 6[^7] Moyens de contrôle – 1. Rapport de gestion
 
-Dans ce cadre, elle transmet les dossiers de candidature aux membres du
-Conseil d’Etat et du Grand Conseil pour information, à moins que le candidat ou
-la candidate ne s’y oppose.
-3
+###### Art. 7[^8] 2. Autres moyens de contrôle
 
-Abrogé.
+###### Art. 8[^9] Information
 
-Droit à
-l'information de la
-commission
+<sup>1</sup> La commission peut obtenir du Conseil d'Etat, des autorités judiciaires, de l'administration et du personnel judiciaire tous les renseignements et toute la documentation nécessaires à l'exercice de son mandat.
 
-Art. 15 La commission peut prendre toutes les initiatives qu'elle juge utiles pour
-lui permettre de se forger une opinion quant aux qualités des candidates et des
-candidats.
+<sup>2</sup> La commission ne peut accéder aux dossiers d'affaires judiciaires en cours que si cela s'avère indispensable, notamment sous l'angle de la proportionnalité, à l'accomplissement de ses missions.
 
-Magistrat-e-s de
-l'ordre judiciaire
-1. Mise au
-concours
+###### Art. 9[^10] Directives
 
-Art. 16 1La commission met les postes vacants au concours dans la Feuille
-officielle, sur Internet et dans les quotidiens neuchâtelois.
+###### Art. 10[^11] Echanges de vue
 
-2. Liens d'intérêts
+La commission organise régulièrement des échanges de vue sur des questions d'actualité concernant les autorités judiciaires avec le Conseil de la magistrature et la commission administrative des autorités judiciaires, ou avec une délégation de ceux-ci.
 
-Art. 17 Chaque candidat-e doit indiquer, sous réserve du secret professionnel,
-ses liens d'intérêts, en application par analogie de l'article 5c OGC15).
+###### Art. 11[^12] Plaintes
 
-3. Consultation en
-cas d'élection
+<sup>1</sup> La commission est saisie de toutes les plaintes à l'encontre des autorités judiciaires qui parviennent au Grand Conseil ou qu'elle reçoit elle-même.
 
-Art. 1816)
-auprès:
+<sup>2</sup> Elle instruit ces plaintes dans les limites de la séparation des pouvoirs, les dispositions de la loi sur la procédure administrative (LPA), du 18 mars 2025[^13], des codes de procédure civile et pénale suisses et d'autres lois relatives aux plaintes contre les autorités judiciaires étant réservées.
 
-2
+<sup>3</sup> Elle propose au Grand Conseil les moyens de remédier aux carences qu'elle constate.
 
-La commission peut en outre procéder aux mises au concours par d'autres
-moyens.
+###### Art. 12[^14] Secret de fonction des membres de la magistrature de l'ordre judiciaire et du personnel judiciaire
 
-1
+Les membres de la magistrature de l'ordre judiciaire et le personnel judiciaire qui s'adressent directement à la commission judiciaire ne peuvent être poursuivis pour violation du secret de fonction s'il leur a été impossible d'agir utilement par les voies ordinaires.
 
-En cas d'élection, les candidatures sont mises en consultation
+###### Art. 13 Secret de fonction
 
-a) de la commission administrative des autorités judiciaires;
-b) des associations professionnelles cantonales des avocat-e-s.
-2
+Les membres de la commission ainsi que son personnel administratif sont soumis au secret de fonction.
 
-Les dossiers de candidature sont remis aux organes consultés à moins que le
-candidat ou la candidate ne s’y oppose.
+# CHAPITRE 3 Préparation des élections judiciaires
 
-13)
+###### Art. 14[^15] Compétences et composition
 
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-et L du 3 septembre 2019 (FO 2019 N° 38) avec effet au 1 er novembre 2019
-15) Actuellement article 39 de la loi d'organisation du Grand Conseil (OGC), 30 octobre 2012 (RSN
-151.10; FO 2012 N° 45) avec effet au 28 mai 2013
-16) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011 et L du 3
-septembre 2019 (FO 2019 N° 38) avec effet au 1 er novembre 2019
-14)
+<sup>1</sup> La commission prépare les élections judiciaires prévues aux articles 321 à 326 de la loi d'organisation du Grand Conseil (OGC), du 30 octobre 2012.
 
-3
+<sup>2</sup> Dans ce cadre, elle transmet les dossiers de candidature aux membres du Conseil d’Etat et du Grand Conseil pour information, à moins que le candidat ou la candidate ne s’y oppose.
 
-151.110
-3
+<sup>3</sup> *Abrogé*.
 
-L'absence de réponse à la consultation vaut acceptation des candidatures.
+###### Art. 15 Droit à l'information de la commission
 
-4. Entretien de
-présentation en
-cas d'élection
+La commission peut prendre toutes les initiatives qu'elle juge utiles pour lui permettre de se forger une opinion quant aux qualités des candidates et des candidats.
 
-Art. 1917) 1La commission convoque les candidates et les candidats à des
-entretiens de présentation.
-2
+###### Art. 16 Magistrat-e-s de l'ordre judiciaire – 1. Mise au concours
 
-Elle invite un ou plusieurs membres de la magistrature de l'ordre judiciaire à y
-participer.
-5. Procédure en
-cas de
-réélection
+<sup>1</sup> La commission met les postes vacants au concours dans la Feuille officielle, sur Internet et dans les quotidiens neuchâtelois.
 
-Art. 20 1Dix mois au moins avant la fin de la période de fonction des autorités
-judiciaires, la commission demande aux titulaires s'ils se représentent.
-2
+<sup>2</sup> La commission peut en outre procéder aux mises au concours par d'autres moyens.
 
-Si le ou la titulaire ne se représente pas, son poste est mis au concours.
+###### Art. 17 2. Liens d'intérêts
 
-6. Rapport du
-Conseil de la
-magistrature
+Chaque candidat-e doit indiquer, sous réserve du secret professionnel, ses liens d'intérêts, en application par analogie de l'article 5c OGC[^16].
 
-Art. 20a18) Le Conseil de la magistrature adresse à la commission un rapport
-en vue des réélections.
+###### Art. 18[^17] 3. Consultation en cas d'élection
 
-7. Réélection
-contestée
+<sup>1</sup> En cas d'élection, les candidatures sont mises en consultation auprès:
 
-Art. 2119) 1Si la réélection d'un ou d'une titulaire qui se représente est contestée
-ou qu'elle paraît controversée ou douteuse au vu des constatations de la
-commission ou de plaintes qui lui ont été adressées, la commission en informe
-immédiatement la personne concernée et elle l'entend.
-2
+- a) de la commission administrative des autorités judiciaires;
+- b) des associations professionnelles cantonales des avocat-e-s.
 
-Elle entend également le Conseil de la magistrature.
+<sup>2</sup> Les dossiers de candidature sont remis aux organes consultés à moins que le candidat ou la candidate ne s’y oppose.
 
-3
+<sup>3</sup> L'absence de réponse à la consultation vaut acceptation des candidatures.
 
-Pour le surplus, l'article 15 est applicable.
+###### Art. 19[^18] 4. Entretien de présentation en cas d'élection
 
-Art. 2220)
-Art. 2321)
-Information du
-Grand Conseil
+<sup>1</sup> La commission convoque les candidates et les candidats à des entretiens de présentation.
 
-Art. 24 La commission informe oralement le Grand Conseil des résultats des
-préparatifs de l'élection ou de la réélection.
-Art. 2522)
+<sup>2</sup> Elle invite un ou plusieurs membres de la magistrature de l'ordre judiciaire à y participer.
 
-CHAPITRE 4
-Conflits de compétence entre autorités
-Relations entre
-pouvoirs
+###### Art. 20 5. Procédure en cas de réélection
 
-Art. 26
+<sup>1</sup> Dix mois au moins avant la fin de la période de fonction des autorités judiciaires, la commission demande aux titulaires s'ils se représentent.
 
-1
+<sup>2</sup> Si le ou la titulaire ne se représente pas, son poste est mis au concours.
 
-La commission:
+###### Art. 20a[^19] 6. Rapport du Conseil de la magistrature
 
-a) veille au maintien de relations harmonieuses entre les pouvoirs;
-b) instruit les conflits de compétence qui surgissent entre les autorités et qui ne
-peuvent être tranchés par les moyens juridictionnels ordinaires;
-c) tente la conciliation en vue de résoudre ces conflits de compétence.
+Le Conseil de la magistrature adresse à la commission un rapport en vue des réélections.
 
-17)
+###### Art. 21[^20] 7. Réélection contestée
 
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-Introduit par L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008
-19) Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1 er janvier 2008
-20) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-21) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-22) Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-18)
+<sup>1</sup> Si la réélection d'un ou d'une titulaire qui se représente est contestée ou qu'elle paraît controversée ou douteuse au vu des constatations de la commission ou de plaintes qui lui ont été adressées, la commission en informe immédiatement la personne concernée et elle l'entend.
 
-4
+<sup>2</sup> Elle entend également le Conseil de la magistrature.
 
-151.110
-2
+<sup>3</sup> Pour le surplus, l'article 15 est applicable.
 
-A ce titre elle peut, d'office ou sur requête de l'un des pouvoirs, prendre toutes
-les initiatives nécessaires pour favoriser un dialogue constructif entre les
-pouvoirs.
-3
+###### Art. 22[^21]
 
-En cas de dysfonctionnement, elle fait rapport au Grand Conseil en lui
-proposant des mesures aptes à rétablir un fonctionnement normal des
-institutions.
-Procédure
-1. Saisine
+###### Art. 23[^22]
 
-Art. 2723) 1La commission est saisie par une requête motivée des conflits de
-compétence entre autorités par le Grand Conseil, le Conseil d'Etat ou la
-commission administrative des autorités judiciaires.
-2
+###### Art. 24 Information du Grand Conseil
 
-Elle peut également se saisir d'office des conflits de compétence entre autorités
-qui parviennent à sa connaissance.
-2. Transmission
-des documents
+La commission informe oralement le Grand Conseil des résultats des préparatifs de l'élection ou de la réélection.
 
-Art. 28
+###### Art. 25[^23]
 
-1
+# CHAPITRE 4 Conflits de compétence entre autorités
 
-Dès qu'elle est saisie, la commission en informe les autorités en conflit.
+###### Art. 26 Relations entre pouvoirs
 
-2
+<sup>1</sup> La commission:
 
-Elle leur remet les documents en sa possession pour une prise de position
-écrite.
-3
+- a) veille au maintien de relations harmonieuses entre les pouvoirs;
+- b) instruit les conflits de compétence qui surgissent entre les autorités et qui ne peuvent être tranchés par les moyens juridictionnels ordinaires;
+- c) tente la conciliation en vue de résoudre ces conflits de compétence.
 
-Elle transmet les prises de position aux autorités en conflit.
+<sup>2</sup> A ce titre elle peut, d'office ou sur requête de l'un des pouvoirs, prendre toutes les initiatives nécessaires pour favoriser un dialogue constructif entre les pouvoirs.
 
-3. Conciliation
+<sup>3</sup> En cas de dysfonctionnement, elle fait rapport au Grand Conseil en lui proposant des mesures aptes à rétablir un fonctionnement normal des institutions.
 
-Art. 29 La commission met tout en œuvre pour que le conflit soit résolu par la
-conciliation.
+###### Art. 27[^24] Procédure – 1. Saisine
 
-4. Intervention du
-Grand Conseil
+<sup>1</sup> La commission est saisie par une requête motivée des conflits de compétence entre autorités par le Grand Conseil, le Conseil d'Etat ou la commission administrative des autorités judiciaires.
 
-Art. 30 1En cas d'échec de la conciliation, la commission rédige un rapport à
-l'intention du Grand Conseil.
-2
+<sup>2</sup> Elle peut également se saisir d'office des conflits de compétence entre autorités qui parviennent à sa connaissance.
 
-Elle lui propose les moyens de remédier au conflit existant.
+###### Art. 28 2. Transmission des documents
 
-3
+<sup>1</sup> Dès qu'elle est saisie, la commission en informe les autorités en conflit.
 
-Le Grand Conseil tranche définitivement.
+<sup>2</sup> Elle leur remet les documents en sa possession pour une prise de position écrite.
 
-CHAPITRE 5
-Echanges de vue – Législation et jurisprudence
-Législation et
-jurisprudence:
-adéquation
+<sup>3</sup> Elle transmet les prises de position aux autorités en conflit.
 
-Art. 3124) 1La commission vérifie, sur la base de la jurisprudence, la bonne
-facture de la législation cantonale et son adéquation au droit supérieur.
-2
+###### Art. 29 3. Conciliation
 
-Elle organise avec la commission administrative des autorités judiciaires des
-échanges de vue concernant la pratique des autorités judiciaires en matière
-d'application des dispositions légales prises par le Grand Conseil.
-3
+La commission met tout en œuvre pour que le conflit soit résolu par la conciliation.
 
-Il n'appartient pas à la commission de vérifier l'application du droit par les
-autorités judiciaires ni de leur donner des instructions ou des directives dans ce
-domaine.
-Compétences du
-Conseil d'Etat
+###### Art. 30 4. Intervention du Grand Conseil
 
-Art. 32 Les compétences du Conseil d'Etat relatives à l'application du droit
-cantonal et fédéral sont réservées.
+<sup>1</sup> En cas d'échec de la conciliation, la commission rédige un rapport à l'intention du Grand Conseil.
 
-23)
-24)
+<sup>2</sup> Elle lui propose les moyens de remédier au conflit existant.
 
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+<sup>3</sup> Le Grand Conseil tranche définitivement.
 
-5
+# CHAPITRE 5 Echanges de vue – Législation et jurisprudence
 
-151.110
-CHAPITRE 6
-Dispositions finales
-Modification du
-droit antérieur:
-1. Loi
-d'organisation
-du Grand
-Conseil (OGC)
+###### Art. 31[^25] Législation et jurisprudence: adéquation
 
-Art. 33 La loi d'organisation du Grand Conseil (OGC), du 22 mars 199325), est
-modifiée comme suit:
+<sup>1</sup> La commission vérifie, sur la base de la jurisprudence, la bonne facture de la législation cantonale et son adéquation au droit supérieur.
 
-2. Loi
-d'organisation
-judiciaire
-neuchâteloise
-(OJN)
+<sup>2</sup> Elle organise avec la commission administrative des autorités judiciaires des échanges de vue concernant la pratique des autorités judiciaires en matière d'application des dispositions légales prises par le Grand Conseil.
 
-Art. 34 La loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 197930),
-est modifiée comme suit:
+<sup>3</sup> Il n'appartient pas à la commission de vérifier l'application du droit par les autorités judiciaires ni de leur donner des instructions ou des directives dans ce domaine.
 
-Référendum
-facultatif
+###### Art. 32 Compétences du Conseil d'Etat
 
-Art. 35 La présente loi est soumise au référendum facultatif.
+Les compétences du Conseil d'Etat relatives à l'application du droit cantonal et fédéral sont réservées.
 
-Entrée en vigueur
-et promulgation
+# CHAPITRE 6 Dispositions finales
 
-Art. 36
+###### Art. 33 Modification du droit antérieur: – 1. Loi d'organisation du Grand Conseil (OGC)
 
-Art. 5a, al. 1, 2 et 3 26)
-Art. 19, ch. 5 27)
-Art. 21b 28)
-Art. 121, al. 2 29)
-Art. 126 – Abrogé
+La loi d'organisation du Grand Conseil (OGC), du 22 mars 1993[^26], est modifiée comme suit:
 
-TITRE II 31)
-Art. 25, al. 1 32)
-Art. 44f – Abrogé
+> Art. 5a, al. 1, 2 et 3[^27]
 
-1
+> Art. 19, ch. 5[^28]
 
-Le Conseil d'Etat fixe la date de l'entrée en vigueur de la présente loi.
+> Art. 21b[^29]
 
-2
+> Art. 121, al. 2[^30]
 
-Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+> Art. 126 – Abrogé
+
+###### Art. 34 2. Loi d'organisation judiciaire neuchâteloise (OJN)
+
+La loi d'organisation judiciaire neuchâteloise (OJN), du 27 juin 1979[^31], est modifiée comme suit:
+
+> TITRE II[^32]
+
+> Art. 25, al. 1[^33]
+
+> Art. 44f – Abrogé
+
+###### Art. 35 Référendum facultatif
+
+La présente loi est soumise au référendum facultatif.
+
+###### Art. 36 Entrée en vigueur et promulgation
+
+<sup>1</sup> Le Conseil d'Etat fixe la date de l'entrée en vigueur de la présente loi.
+
+<sup>2</sup> Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d'Etat le 24 mars 2004.
+
 L'entrée en vigueur est immédiate.
 
-25)
-
-RSN 151.10
-Texte inséré dans ladite loi
-27) Texte inséré dans ladite loi
-28) Texte inséré dans ladite loi
-29) Texte inséré dans ladite loi
-30) RSN 161.1
-31) Titre inséré dans ladite loi
-32) Texte inséré dans ladite loi
-26)
-
-6
+[^1]: Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1<sup>er</sup> janvier 2008
+[^2]: FO 2004 No 10
+[^3]: RSN 101
+[^4]: Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1<sup>er</sup> janvier 2008
+[^5]: Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1<sup>er</sup> janvier 2008
+[^6]: Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1<sup>er</sup> janvier 2008
+[^7]: Abrogé par L du 30 janvier 2007 (RSN 162.7) avec effet au 1<sup>er</sup> janvier 2008
+[^8]: Abrogé par L du 30 janvier 2007 (RSN 162.7) avec effet au 1<sup>er</sup> janvier 2008
+[^9]: Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1<sup>er</sup> janvier 2008 et L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1<sup>er</sup> janvier 2011
+[^10]: Abrogé par L du 30 janvier 2007 (RSN 162.7) avec effet au 1<sup>er</sup> janvier 2008
+[^11]: Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1<sup>er</sup> janvier 2008 et L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1<sup>er</sup> janvier 2011
+[^12]: Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1<sup>er</sup> janvier 2008 et L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1<sup>er</sup> janvier 2011
+[^13]: RSN 152.130
+[^14]: Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1<sup>er</sup> janvier 2011
+[^15]: Teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 et L du 3 septembre 2019 (FO 2019 N° 38) avec effet au 1<sup>er</sup> novembre 2019
+[^16]: Actuellement article 39 de la loi d'organisation du Grand Conseil (OGC), 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
+[^17]: Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1<sup>er</sup> janvier 2011 et L du 3 septembre 2019 (FO 2019 N° 38) avec effet au 1<sup>er</sup> novembre 2019
+[^18]: Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1<sup>er</sup> janvier 2011
+[^19]: Introduit par L du 30 janvier 2007 (RSN 162.7) avec effet au 1<sup>er</sup> janvier 2008
+[^20]: Teneur selon L du 30 janvier 2007 (RSN 162.7) avec effet au 1<sup>er</sup> janvier 2008
+[^21]: Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1<sup>er</sup> janvier 2011
+[^22]: Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1<sup>er</sup> janvier 2011
+[^23]: Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1<sup>er</sup> janvier 2011
+[^24]: Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1<sup>er</sup> janvier 2011
+[^25]: Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1<sup>er</sup> janvier 2011
+[^26]: RSN 151.10
+[^27]: Texte inséré dans ladite loi
+[^28]: Texte inséré dans ladite loi
+[^29]: Texte inséré dans ladite loi
+[^30]: Texte inséré dans ladite loi
+[^31]: RSN 161.1
+[^32]: Titre inséré dans ladite loi
+[^33]: Texte inséré dans ladite loi
