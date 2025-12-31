@@ -3,489 +3,251 @@ jurisdiction: "OW"
 number: "641.421"
 title: "Ausführungsbestimmungen über die Digitalisierung des Steuerverfahrens"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/236838/de"
+version: "2026-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.421/versions/1973/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32956"
-format: "pdf"
+format: "lexwork"
 ---
 
 641.421
-Ausführungsbestimmungen
-über die Digitalisierung des Steuerverfahrens
-vom 5. Dezember 2023 (Stand 1. Januar 2024)
+
+Ausführungsbestimmungen<br>über die Digitalisierung des Steuerverfahrens
+
+vom 05.12.2023 (Stand 01.01.2026)
+
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 189a sowie Artikel 190a des Steuergesetzes vom 30.
-Oktober 19941) und Artikel 65 Absatz 2 des Staatsverwaltungsgesetzes
-vom 8. Juni 19972),
+
+gestützt auf Artikel 189a sowie Artikel 190a des Steuergesetzes vom 30. Oktober 1994[^1] und Artikel 65 Absatz 2 des Staatsverwaltungsgesetzes vom 8. Juni 1997[^2],
+
 beschliesst:
-1. Allgemeine Bestimmung
-Art. 1
 
-Gegenstand
+# 1. Allgemeine Bestimmung
 
-1
+###### Art. 1 Gegenstand
 
-Diese Ausführungsbestimmungen regeln:
-a.
-die Organisation, den Betrieb und die Nutzung des elektronischen
-Kundenportals der Steuerverwaltung;
-b.
-die elektronische Einreichung der Steuererklärung;
-c.
-die Bearbeitung der elektronischen Daten.
-2. Kundenportal
-Art. 2
+<sup>1</sup> Diese Ausführungsbestimmungen regeln:
 
-Zweck des Kundenportals
+- a. die Organisation, den Betrieb und die Nutzung des elektronischen Kundenportals der Steuerverwaltung;
+- b. die elektronische Einreichung der Steuererklärung;
+- c. die Bearbeitung der elektronischen Daten.
 
-1
+# 2. Kundenportal
 
-Die Steuerverwaltung betreibt für die elektronische Geschäftsabwicklung
-mit den Steuerpflichtigen ein Kundenportal.
-Art. 3
+###### Art. 2 Zweck des Kundenportals
 
-Registrierung
+<sup>1</sup> Die Steuerverwaltung betreibt für die elektronische Geschäftsabwicklung mit den Steuerpflichtigen ein Kundenportal.
 
-1
+###### Art. 3 Registrierung
 
-Die Nutzung des Kundenportals setzt die Eröffnung eines Benutzerkontos voraus. Dazu müssen folgende Daten angegeben werden:
-a.
-Vorname und Name;
-b.
-Geburtsdatum;
-1)
-2)
+<sup>1</sup> Die Nutzung des Kundenportals setzt die Eröffnung eines Benutzerkontos voraus. Dazu müssen folgende Daten angegeben werden:
 
-StG, GDB 641.4
-GDB 130.1
+- a. Vorname und Name;
+- b. Geburtsdatum;
+- c. Persönliche Identifikationsnummer (PID);
+- d. E-Mail Adresse;
+- e. Mobiltelefonnummer.
 
-OGS 2023, 37
+<sup>2</sup> Nach der Verifizierung der E-Mail-Adresse und der Mobiltelefonnummer erfolgt der Zugriff auf das Kundenportal mittels eines persönlichen Passworts, dessen Anforderungen von der Steuerverwaltung festgelegt werden.
 
-641.421
-c.
-d.
-e.
+<sup>3</sup> Mit der Registrierung im Kundenportal kann die Steuererklärung elektronisch eingereicht oder die Frist zur Einreichung der Steuererklärung verlängert werden.
 
-Persönliche Identifikationsnummer (PID);
-E-Mail Adresse;
-Mobiltelefonnummer.
+<sup>4</sup> Mit der Registrierung im Kundenportal erklärt sich der Nutzer oder die Nutzerin mit den im Kundenportal publizierten Nutzungsbedingungen vollumfänglich einverstanden. \*
 
-2
+###### Art. 4 Steuerkonto
 
-Nach der Verifizierung der E-Mail-Adresse und der Mobiltelefonnummer
-erfolgt der Zugriff auf das Kundenportal mittels eines persönlichen Passworts, dessen Anforderungen von der Steuerverwaltung festgelegt werden.
-3
+<sup>1</sup> Im Kundenportal kann die Aktivierung des Steuerkontos mit der persönlichen Personenidentifikationsnummer (PID) beantragt werden. Dies gilt ebenso für Ehepaare. Nach Zustimmung zu den Nutzungsbedingungen wird dem bzw. der Steuerpflichtigen ein Aktivierungscode zugesandt. Der Versand erfolgt mit A-Post Plus an den Wohn- resp. Hauptsitz des oder der Steuerpflichtigen. \*
 
-Mit der Registrierung im Kundenportal kann die Steuererklärung elektronisch eingereicht oder die Frist zur Einreichung der Steuererklärung verlängert werden.
-Art. 4
+<sup>2</sup> Mit dem Steuerkonto können im Kundenportal persönliche Steuerdaten und Steuerdokumente eingesehen werden und es kann mit der Steuerverwaltung verschlüsselt kommuniziert werden.
 
-Steuerkonto
+<sup>3</sup> Das Steuerkonto wird nach erfolgreicher Eingabe des Aktivierungscodes im Kundenportal freigeschaltet. Der Zugriff erfolgt über eine zweistufige Authentisierung.
 
-1
+<sup>4</sup> Wer sich so legitimiert, gilt gegenüber der Steuerverwaltung als zur Benutzung des Steuerkontos berechtigter Nutzer oder berechtigte Nutzerin.
 
-Im Kundenportal kann die Aktivierung des Steuerkontos beantragt werden. Nach Zustimmung zu den Nutzungsbedingungen wird dem bzw. der
-Steuerpflichtigen ein Aktivierungscode zugesandt. Der Versand erfolgt mit
-A-Post Plus an den Wohn- resp. Hauptsitz des oder der Steuerpflichtigen.
-2
+###### Art. 5 Ermächtigung
 
-Mit dem Steuerkonto können im Kundenportal persönliche Steuerdaten
-und Steuerdokumente eingesehen werden und es kann mit der Steuerverwaltung verschlüsselt kommuniziert werden.
-3
+<sup>1</sup> Der Inhaber oder die Inhaberin des Steuerkontos kann weitere Personen für das Steuerkonto ermächtigen.
 
-Das Steuerkonto wird nach erfolgreicher Eingabe des Aktivierungscodes
-im Kundenportal freigeschaltet. Der Zugriff erfolgt über eine zweistufige
-Authentisierung.
-4
+<sup>2</sup> Ermächtige Personen müssen sich auf dem Kundenportal registrieren.
 
-Wer sich so legitimiert, gilt gegenüber der Steuerverwaltung als zur Benutzung des Steuerkontos berechtigter Nutzer oder berechtigte Nutzerin.
-Art. 5
+<sup>3</sup> Ermächtigte Personen gelten bis zum Widerruf im Steuerkonto als zur Benutzung des Steuerkontos berechtigt.
 
-Ermächtigung
+<sup>4</sup> Handlungen ermächtigter Personen werden dem oder der Steuerpflichtigen angerechnet.
 
-1
+###### Art. 6 Speicherung von Daten
 
-Der Inhaber oder die Inhaberin des Steuerkontos kann weitere Personen
-für das Steuerkonto ermächtigen.
-2
+<sup>1</sup> Im Kundenportal werden die notwendigen Daten für die Identifikation der steuerpflichtigen Personen und ihrer ermächtigten Personen sowie Daten ihrer persönlichen Einstellungen gespeichert. Dies betrifft insbesondere: Vornamen, Namen, E-Mailadresse, Mobiltelefonnummer, Verknüpfungen zur ermächtigten Person sowie persönliche Einstellungen im Benutzerprofil zur Kommunikations- und Notifikationsart.
 
-Ermächtige Personen müssen sich auf dem Kundenportal registrieren.
+<sup>2</sup> Im Kundenportal werden keine Steuerdaten gespeichert.
 
-3
+# 3. Elektronische Kommunikation
 
-Ermächtigte Personen gelten bis zum Widerruf im Steuerkonto als zur
-Benutzung des Steuerkontos berechtigt.
-4
+###### Art. 7 Zustellungsart und Benachrichtigung
 
-Handlungen ermächtigter Personen werden dem oder der Steuerpflichtigen angerechnet.
+<sup>1</sup> Nutzer und Nutzerinnen des Kundenportals mit aktiviertem Steuerkonto können im Kundenportal die Zustellungsart der Steuerdokumente durch die Steuerverwaltung wählen. Die Zustellung der Dokumente kann elektronisch in das Kundenportal oder mittels Briefpost erfolgen.
 
-2
+<sup>2</sup> Bei elektronischer Zustellung der Dokumente, kann die Art der elektronischen Benachrichtigung (SMS oder E-Mail) gewählt werden.
 
-641.421
-Art. 6
+<sup>3</sup> Bei Zustellung per Briefpost erfolgt keine zusätzliche elektronische Benachrichtigung.
 
-Speicherung von Daten
+###### Art. 8 Zeitpunkt der Zustellung
 
-1
+<sup>1</sup> Bei elektronischer Zustellung in das Kundenportal gelten die Dokumente an dem Tag als zugestellt, an welchem der Nutzer oder die Nutzerin über die Zustellung per SMS oder E-Mail benachrichtigt wird.
 
-Im Kundenportal werden die notwendigen Daten für die Identifikation der
-steuerpflichtigen Personen und ihrer ermächtigten Personen sowie Daten
-ihrer persönlichen Einstellungen gespeichert. Dies betrifft insbesondere:
-Vornamen, Namen, E-Mailadresse, Mobiltelefonnummer, Verknüpfungen
-zur ermächtigten Person sowie persönliche Einstellungen im Benutzerprofil zur Kommunikations- und Notifikationsart.
-2
+###### Art. 9 Weitere Rechte und Pflichten
 
-Im Kundenportal werden keine Steuerdaten gespeichert.
+<sup>1</sup> Die Einzelheiten zur Nutzung des Kundenportals werden in den Nutzungsbedingungen geregelt.
 
-3. Elektronische Kommunikation
-Art. 7
+###### Art. 10 Deaktivierung des Kundenportals
 
-Zustellungsart und Benachrichtigung
+<sup>1</sup> Bei Verstössen gegen die Nutzungsbedingungen kann die Steuerverwaltung den Nutzer oder die Nutzerin nach entsprechender Vorankündigung vom Kundenportal ausschliessen und eine Reaktivierung verhindern.
 
-1
+# 4. Elektronische Einreichung der Steuererklärung
 
-Nutzer und Nutzerinnen des Kundenportals mit aktiviertem Steuerkonto
-können im Kundenportal die Zustellungsart der Steuerdokumente durch
-die Steuerverwaltung wählen. Die Zustellung der Dokumente kann elektronisch in das Kundenportal oder mittels Briefpost erfolgen.
-2
+###### Art. 11 Steuerdeklarationslösungen
 
-Bei elektronischer Zustellung der Dokumente, kann die Art der elektronischen Benachrichtigung (SMS oder E-Mail) gewählt werden.
-3
+<sup>1</sup> Die Steuerpflichtigen, die ihre Steuererklärung auf elektronischem Weg einreichen, müssen eine der folgenden Lösungen verwenden:
 
-Bei Zustellung per Briefpost erfolgt keine zusätzliche elektronische Benachrichtigung.
-Art. 8
+- a. die von der Steuerverwaltung zur Verfügung gestellte webbasierte Steuerdeklarationslösung im Kundenportal;
+- b. von der Steuerverwaltung bezeichnete Anwendungen.
 
-Zeitpunkt der Zustellung
+###### Art. 12 Authentisierung
 
-1
+<sup>1</sup> Die Steuerpflichtigen werden durch Zustellung einer Mitteilung zur elektronischen Einreichung der Steuererklärung aufgefordert. Die Mitteilung enthält den Identifikations-Code, mit welchem sich die Steuerpflichtigen für die webbasierte Steuerdeklarationslösung registrieren und ihre Identität bestätigen.
 
-Bei elektronischer Zustellung in das Kundenportal gelten die Dokumente
-an dem Tag als zugestellt, an welchem der Nutzer oder die Nutzerin über
-die Zustellung per SMS oder E-Mail benachrichtigt wird.
-Art. 9
+<sup>2</sup> Für Steuerpflichtige mit einem aktivierten Steuerkonto erfolgt die Mitteilung zur elektronischen Einreichung der Steuererklärung gemäss Art. 7 dieser Ausführungsbestimmungen. Die Identität ergibt sich durch die Anmeldung im Steuerkonto.
 
-Weitere Rechte und Pflichten
+<sup>3</sup> Für die Einreichung der Steuererklärung, die mit einer Steuerdeklarationslösung gemäss Art. 11 Bst. b dieser Ausführungsbestimmungen erstellt wurde, bescheinigen die Steuerpflichtigen ihre Identität während des Übermittlungsvorgangs mit dem persönlichen Identifikations-Code.
 
-1
+###### Art. 13 Einreichefrist
 
-Die Einzelheiten zur Nutzung des Kundenportals werden in den Nutzungsbedingungen geregelt.
-Art. 10
+<sup>1</sup> Die Steuererklärung gilt, vorbehältlich der nachfolgenden Bestimmungen, mit dem Erhalt der Übermittlungsquittung als eingereicht.
 
-Deaktivierung des Kundenportals
+<sup>2</sup> Die Bestimmungen über die verspätete Einreichung und die Fristerstreckung für die per Post eingereichte Steuererklärung gelten auch für die elektronisch eingereichte Steuererklärung.
 
-1
+<sup>3</sup> Sofern von der Möglichkeit einer Freigabequittung Gebrauch gemacht wird, gilt der Eingang der von der steuerpflichtigen Person unterzeichneten Freigabequittung bei der Steuerverwaltung als Einreichezeitpunkt. Die Steuerverwaltung hat auf die Steuererklärung erst Zugriff, wenn die Freigabequittung bei ihr eingetroffen ist.
 
-Bei Verstössen gegen die Nutzungsbedingungen kann die Steuerverwaltung den Nutzer oder die Nutzerin nach entsprechender Vorankündigung
-vom Kundenportal ausschliessen und eine Reaktivierung verhindern.
+###### Art. 14 Übermittlung und Übermittlungsquittung
 
-3
+<sup>1</sup> Nach Übermittlung der Steuererklärung erhalten die Steuerpflichtigen umgehend eine Meldung im Kundenportal. Darin ist ersichtlich, ob die Übermittlung erfolgreich war oder nicht. Die Übermittlungsquittung ist durch die Steuerpflichtigen zu kontrollieren.
 
-641.421
-4. Elektronische Einreichung der Steuererklärung
-Art. 11
+<sup>2</sup> Ist die Übermittlung fehlgeschlagen, gilt die Einreichefrist als gewahrt, wenn die Steuererklärung innert fünf Arbeitstagen nach dem Übermittlungsversuch in Papierform eingereicht wird.
 
-Steuerdeklarationslösungen
+###### Art. 15 Korrektur der Steuererklärung
 
-1
+<sup>1</sup> Nach der erfolgreichen Übermittlung haben die Steuerpflichtigen 72 Stunden Zeit, um ihre Steuererklärung zu korrigieren. Als Einreichezeitpunkt gilt auch in diesem Fall der Zeitpunkt der erstmaligen Übermittlung gemäss der Übermittlungsquittung.
 
-Die Steuerpflichtigen, die ihre Steuererklärung auf elektronischem Weg
-einreichen, müssen eine der folgenden Lösungen verwenden:
-a.
-die von der Steuerverwaltung zur Verfügung gestellte webbasierte
-Steuerdeklarationslösung im Kundenportal;
-b.
-von der Steuerverwaltung bezeichnete Anwendungen.
-Art. 12
+###### Art. 16 Datenhaltung und Entschlüsselung
 
-Authentisierung
+<sup>1</sup> Die von den Steuerpflichtigen übermittelten Daten werden während 72 Stunden nach der ersten elektronischen Übermittlung (Korrekturfrist) verschlüsselt auf einem kantonalen Server aufbewahrt.
 
-1
+<sup>2</sup> Nach Ablauf dieser Frist werden die Daten entschlüsselt und an die Steuerverwaltung weitergeleitet.
 
-Die Steuerpflichtigen werden durch Zustellung einer Mitteilung zur elektronischen Einreichung der Steuererklärung aufgefordert. Die Mitteilung
-enthält den Identifikations-Code, mit welchem sich die Steuerpflichtigen
-für die webbasierte Steuerdeklarationslösung registrieren und ihre Identität bestätigen.
-2
+# 5. Datenbearbeitung
 
-Für Steuerpflichtige mit einem aktivierten Steuerkonto erfolgt die Mitteilung zur elektronischen Einreichung der Steuererklärung gemäss Art. 7
-dieser Ausführungsbestimmungen. Die Identität ergibt sich durch die Anmeldung im Steuerkonto.
-3
+###### Art. 17 Digitalisierung von Steuerakten a. Grundsatz
 
-Für die Einreichung der Steuererklärung, die mit einer Steuerdeklarationslösung gemäss Art. 11 Bst. b dieser Ausführungsbestimmungen erstellt wurde, bescheinigen die Steuerpflichtigen ihre Identität während des
-Übermittlungsvorgangs mit dem persönlichen Identifikations-Code.
-Art. 13
+<sup>1</sup> Steuererklärungen und Veranlagungsakten (Hilfsblätter, Auflagen, interne und externe Meldungen, Aktennotizen usw.) werden zum Zwecke der elektronischen Verarbeitung und zur Aufbewahrung digitalisiert, d. h. in die elektronische Form konvertiert.
 
-Einreichefrist
+<sup>2</sup> Zu den Steuerakten gehören auch die Akten aus dem Verfahren zur Schätzung von Grundstücken.
 
-1
+<sup>3</sup> Werden Steuerakten in elektronischer Form eingereicht, werden nur die noch nicht elektronisch vorhandenen Dokumente digitalisiert.
 
-Die Steuererklärung gilt, vorbehältlich der nachfolgenden Bestimmungen, mit dem Erhalt der Übermittlungsquittung als eingereicht.
-2
+<sup>4</sup> Die Digitalisierung erfolgt grundsätzlich direkt nach dem Eingang bei der Steuerverwaltung, spätestens nach rechtskräftigem Abschluss des Verfahrens.
 
-Die Bestimmungen über die verspätete Einreichung und die Fristerstreckung für die per Post eingereichte Steuererklärung gelten auch für die
-elektronisch eingereichte Steuererklärung.
-3
+###### Art. 18 b. Anforderungen
 
-Sofern von der Möglichkeit einer Freigabequittung Gebrauch gemacht
-wird, gilt der Eingang der von der steuerpflichtigen Person unterzeichneten Freigabequittung bei der Steuerverwaltung als Einreichezeitpunkt. Die
-Steuerverwaltung hat auf die Steuererklärung erst Zugriff, wenn die Freigabequittung bei ihr eingetroffen ist.
+<sup>1</sup> Bei der Digitalisierung der Steuerakten ist sicherzustellen, dass:
 
-4
+- a. die Digitalisierung nach dem Stand der Technik erfolgt;
+- b. die digitalen Steuerakten die Originale in unveränderbaren Abbildungen festhalten und ausgedruckt werden können;
+- c. die digitalen Steuerakten in einem archivtauglichen Format gespeichert werden;
+- d. die Steuerakten vollständig digitalisiert werden;
+- e. das Digitalisierungsverfahren mittels Dokumentation und Protokollierung nachvollziehbar ist.
 
-641.421
-Art. 14
+<sup>2</sup> Die Dokumentation und das Protokoll des Digitalisierungsverfahrens sind so lange wie die digitalisierten Steuerakten aufzubewahren.
 
-Übermittlung und Übermittlungsquittung
+###### Art. 19 Datenhaltung
 
-1
+<sup>1</sup> Die digitalisierten Steuerakten werden im Informationssystem der Steuerverwaltung gespeichert. Dabei ist sicherzustellen, dass:
 
-Nach Übermittlung der Steuererklärung erhalten die Steuerpflichtigen
-umgehend eine Meldung im Kundenportal. Darin ist ersichtlich, ob die
-Übermittlung erfolgreich war oder nicht. Die Übermittlungsquittung ist
-durch die Steuerpflichtigen zu kontrollieren.
-2
+- a. auf die digitalisierten Steuerakten zugegriffen werden kann;
+- b. die digitalisierten Steuerakten grundsätzlich nicht verändert oder gelöscht werden können;
+- c. allfällige Löschungen oder Veränderungen protokolliert werden und gelöschte oder veränderte Daten wiederhergestellt werden können;
+- d. der Zugriff auf digitalisierte Steuerakten protokolliert wird;
+- e. die Lese- und Druckbarkeit der digitalisierten Steuerakten bis zum Ablauf der Aufbewahrungsfrist gewährleistet ist;
+- f. das Staatsarchiv die Daten übernehmen kann.
 
-Ist die Übermittlung fehlgeschlagen, gilt die Einreichefrist als gewahrt,
-wenn die Steuererklärung innert fünf Arbeitstagen nach dem Übermittlungsversuch in Papierform eingereicht wird.
-Art. 15
+<sup>2</sup> Die digitalisierten Steuerakten müssen zu jedem Zeitpunkt in der Schweiz verbleiben.
 
-Korrektur der Steuererklärung
+<sup>3</sup> Die Aufbewahrungsdauer der elektronischen Steuerakten richtet sich nach Art. 189a Abs. 4 StG. Vor Löschung der elektronischen Steuerakten sind diese dem Staatsarchiv anzubieten.
 
-1
+###### Art. 20 Datenzugriff
 
-Nach der erfolgreichen Übermittlung haben die Steuerpflichtigen 72
-Stunden Zeit, um ihre Steuererklärung zu korrigieren. Als Einreichezeitpunkt gilt auch in diesem Fall der Zeitpunkt der erstmaligen Übermittlung
-gemäss der Übermittlungsquittung.
-Art. 16
+<sup>1</sup> Das Administrationssystem der Steuerverwaltung ist vor unberechtigtem Zugriff zu schützen. Die Steuerverwaltung definiert den Schutzbedarf für die Daten, welche im Bearbeitungsprozess im Kundenportal erzeugt, angezeigt oder übertragen werden.
 
-Datenhaltung und Entschlüsselung
+<sup>2</sup> Mitarbeiter und Mitarbeiterinnen der Steuerverwaltung haben Zugriff auf diejenigen Daten, welche sie zur Erfüllung ihrer Aufgaben benötigen.
 
-1
+<sup>3</sup> Der Vorsteher bzw. die Vorsteherin der Steuerverwaltung entscheidet über die jeweilige Zugriffsberechtigung.
 
-Die von den Steuerpflichtigen übermittelten Daten werden während 72
-Stunden nach der ersten elektronischen Übermittlung (Korrekturfrist) verschlüsselt auf einem kantonalen Server aufbewahrt.
-2
+<sup>4</sup> Der Datenzugriff im Rahmen der Amtshilfe richtet sich nach Art. 179b Abs. 2 bis 4 StG.
 
-Nach Ablauf dieser Frist werden die Daten entschlüsselt und an die
-Steuerverwaltung weitergeleitet.
-5. Datenbearbeitung
-Art. 17
+###### Art. 21 Dateneinsicht
 
-Digitalisierung von Steuerakten
-a. Grundsatz
+<sup>1</sup> Steuerpflichtige und bevollmächtige Vertreter können im Beisein eines Mitarbeiters oder einer Mitarbeiterin der Steuerverwaltung Einblick in ihre digitalisierten Steuerakten nehmen.
 
-1
+<sup>2</sup> Für einen Ausdruck der digitalisierten Steuerakten ist eine Gebühr von Fr. 0.10 pro gedruckte Seite zu entrichten.
 
-Steuererklärungen und Veranlagungsakten (Hilfsblätter, Auflagen, interne und externe Meldungen, Aktennotizen usw.) werden zum Zwecke der
-elektronischen Verarbeitung und zur Aufbewahrung digitalisiert, d. h. in
-die elektronische Form konvertiert.
-2
+###### Art. 22 Automatisierte Einzelentscheide
 
-Zu den Steuerakten gehören auch die Akten aus dem Verfahren zur
-Schätzung von Grundstücken.
-3
+<sup>1</sup> Die Steuerverwaltung kann Veranlagungsverfügungen als automatisierte Einzelentscheidungen nach Art. 21 des Bundesgesetzes über den Datenschutz (DSG)[^3] erlassen.
 
-Werden Steuerakten in elektronischer Form eingereicht, werden nur die
-noch nicht elektronisch vorhandenen Dokumente digitalisiert.
+###### Art. 23 Vernichtung von Papierakten
 
-5
+<sup>1</sup> Akten, welche digitalisiert wurden, können nach der Digitalisierung vernichtet werden.
 
-641.421
-4
+<sup>2</sup> Die Steuerpflichtigen sind in allgemeiner Form auf die Vernichtung der eingereichten Unterlagen hinzuweisen.
 
-Die Digitalisierung erfolgt grundsätzlich direkt nach dem Eingang bei der
-Steuerverwaltung, spätestens nach rechtskräftigem Abschluss des Verfahrens.
-Art. 18
+<sup>3</sup> Vor der Vernichtung der Papierakten muss sichergestellt sein, dass diese vollständig digitalisiert wurden. Die Papierakten müssen dem Staatsarchiv nicht angeboten werden, soweit eine Übernahme der elektronischen Daten durch das Staatsarchiv gewährleistet wird.
 
-b. Anforderungen
+###### Art. 24 Zuständigkeit
 
-1
+<sup>1</sup> Für die Vernichtung der Papierakten ist die Steuerverwaltung zuständig. Diese kann Dritte mit der Vernichtung beauftragen.
 
-Bei der Digitalisierung der Steuerakten ist sicherzustellen, dass:
-a.
-die Digitalisierung nach dem Stand der Technik erfolgt;
-b.
-die digitalen Steuerakten die Originale in unveränderbaren Abbildungen festhalten und ausgedruckt werden können;
-c.
-die digitalen Steuerakten in einem archivtauglichen Format gespeichert werden;
-d.
-die Steuerakten vollständig digitalisiert werden;
-e.
-das Digitalisierungsverfahren mittels Dokumentation und Protokollierung nachvollziehbar ist.
-2
+<sup>2</sup> Dabei ist sicherzustellen, dass:
 
-Die Dokumentation und das Protokoll des Digitalisierungsverfahrens
-sind so lange wie die digitalisierten Steuerakten aufzubewahren.
-Art. 19
+- a. der beauftragte Dritte schriftlich gewährleistet, dass die Datenschutzgesetzgebung und das Amts- und das Steuergeheimnis eingehalten wird;
+- b. die Originalakten zu keiner Zeit die Schweiz verlassen.
 
-Datenhaltung
+**Informationen zum Erlass**
 
-1
-
-Die digitalisierten Steuerakten werden im Informationssystem der Steuerverwaltung gespeichert. Dabei ist sicherzustellen, dass:
-a.
-auf die digitalisierten Steuerakten zugegriffen werden kann;
-b.
-die digitalisierten Steuerakten grundsätzlich nicht verändert oder gelöscht werden können;
-c.
-allfällige Löschungen oder Veränderungen protokolliert werden und
-gelöschte oder veränderte Daten wiederhergestellt werden können;
-d.
-der Zugriff auf digitalisierte Steuerakten protokolliert wird;
-e.
-die Lese- und Druckbarkeit der digitalisierten Steuerakten bis zum
-Ablauf der Aufbewahrungsfrist gewährleistet ist;
-f.
-das Staatsarchiv die Daten übernehmen kann.
-2
-
-Die digitalisierten Steuerakten müssen zu jedem Zeitpunkt in der
-Schweiz verbleiben.
-3
-
-Die Aufbewahrungsdauer der elektronischen Steuerakten richtet sich
-nach Art. 189a Abs. 4 StG. Vor Löschung der elektronischen Steuerakten
-sind diese dem Staatsarchiv anzubieten.
-
-6
-
-641.421
-Art. 20
-
-Datenzugriff
-
-1
-
-Das Administrationssystem der Steuerverwaltung ist vor unberechtigtem
-Zugriff zu schützen. Die Steuerverwaltung definiert den Schutzbedarf für
-die Daten, welche im Bearbeitungsprozess im Kundenportal erzeugt,
-angezeigt oder übertragen werden.
-2
-
-Mitarbeiter und Mitarbeiterinnen der Steuerverwaltung haben Zugriff auf
-diejenigen Daten, welche sie zur Erfüllung ihrer Aufgaben benötigen.
-3
-
-Der Vorsteher bzw. die Vorsteherin der Steuerverwaltung entscheidet
-über die jeweilige Zugriffsberechtigung.
-4
-
-Der Datenzugriff im Rahmen der Amtshilfe richtet sich nach Art. 179b
-Abs. 2 bis 4 StG.
-Art. 21
-
-Dateneinsicht
-
-1
-
-Steuerpflichtige und bevollmächtige Vertreter können im Beisein eines
-Mitarbeiters oder einer Mitarbeiterin der Steuerverwaltung Einblick in ihre
-digitalisierten Steuerakten nehmen.
-2
-
-Für einen Ausdruck der digitalisierten Steuerakten ist eine Gebühr von
-Fr. 0.10 pro gedruckte Seite zu entrichten.
-Art. 22
-
-Automatisierte Einzelentscheide
-
-1
-
-Die Steuerverwaltung kann Veranlagungsverfügungen als automatisierte
-Einzelentscheidungen nach Art. 21 des Bundesgesetzes über den Datenschutz (DSG)3) erlassen.
-Art. 23
-
-Vernichtung von Papierakten
-
-1
-
-Akten, welche digitalisiert wurden, können nach der Digitalisierung vernichtet werden.
-2
-
-Die Steuerpflichtigen sind in allgemeiner Form auf die Vernichtung der
-eingereichten Unterlagen hinzuweisen.
-3
-
-Vor der Vernichtung der Papierakten muss sichergestellt sein, dass diese vollständig digitalisiert wurden. Die Papierakten müssen dem Staatsarchiv nicht angeboten werden, soweit eine Übernahme der elektronischen
-Daten durch das Staatsarchiv gewährleistet wird.
-
-3)
-
-SR 235.1
-7
-
-641.421
-Art. 24
-
-Zuständigkeit
-
-1
-
-Für die Vernichtung der Papierakten ist die Steuerverwaltung zuständig.
-Diese kann Dritte mit der Vernichtung beauftragen.
-2
-
-Dabei ist sicherzustellen, dass:
-a.
-der beauftragte Dritte schriftlich gewährleistet, dass die Datenschutzgesetzgebung und das Amts- und das Steuergeheimnis eingehalten wird;
-b.
-die Originalakten zu keiner Zeit die Schweiz verlassen.
-
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2023, 37
+
 Ursprüngliches Inkrafttreten: 1. Januar 2024
+
 Aufgehobene Erlasse:
-- Ausführungsbestimmungen über die Digitalisierung von Steuerakten
-vom 1. Dezember 2015 (OGS 2016, 68)
-- Ausführungsbestimmungen über die elektronische Einreichung der
-Steuererklärung vom 5. Dezember 2017 (OGS 2017, 60, OGS 2021, 49)
 
-8
-
-641.421
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-05.12.2023
-
-01.01.2024
-
-Erlass
-
-Erstfassung
+- Ausführungsbestimmungen über die Digitalisierung von Steuerakten vom 1. Dezember 2015 (OGS 2016, 68)
+- Ausführungsbestimmungen über die elektronische Einreichung der Steuererklärung vom 5. Dezember 2017 (OGS 2017, 60, OGS 2021, 49),
+- AB über die Nachführung zum Nachtrag zum Steuergesetz 2026 vom 25. November 2025, in Kraft seit 1. Januar 2026 (OGS 2025, 22)
 
 OGS 2023, 37
 
-9
+# Änderungstabelle - Nach Beschluss
 
-641.421
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 05.12.2023 | 01.01.2024 | Erlass | Erstfassung | OGS 2023, 37 |
+| 25.11.2025 | 01.01.2026 | Art. 3 Abs. 4 | eingefügt | OGS 2025, 22 |
+| 25.11.2025 | 01.01.2026 | Art. 4 Abs. 1 | geändert | OGS 2025, 22 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.12.2023 | 01.01.2024 | Erstfassung | OGS 2023, 37 |
+| Art. 3 Abs. 4 | 25.11.2025 | 01.01.2026 | eingefügt | OGS 2025, 22 |
+| Art. 4 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | OGS 2025, 22 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-05.12.2023
-
-01.01.2024
-
-Erstfassung
-
-OGS 2023, 37
-
-10
+[^1]: StG, GDB 641.4
+[^2]: GDB 130.1
+[^3]: SR 235.1
