@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 162.110"
 title: "Personalreglement"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/6493/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/6718/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4957"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 162.110
 
 Personalreglement
 
-Vom 16. Juli 2002 (Stand 1. Januar 2025)
+Vom 16. Juli 2002 (Stand 1. Januar 2026)
 
 Der Gemeinderat Riehen
 
@@ -173,17 +173,19 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>1</sup> Die durchschnittliche wöchentliche Soll-Arbeitszeit beträgt bei einem Beschäftigungsgrad von 100 Prozent 41 Stunden und 30 Minuten (täglich 8 Stunden und 18 Minuten). Für Teilzeitbeschäftigte reduziert sie sich entsprechend dem Beschäftigungsgrad.
 
-###### § 17 Zeiterfassung
+###### § 17 Zeiterfassung und Absenzen \*
 
-<sup>1</sup> Die Arbeitszeit wird mittels eines Zeiterfassungssystems erfasst. \*
+<sup>1</sup> Mitarbeitende müssen ihre tägliche Arbeitszeit und ihre Absenzen im digitalen Personalinformationssystem erfassen. \*
 
-<sup>2</sup> Bei Missbrauch können Mitarbeiterinnen und Mitarbeiter von den direkten Vorgesetzten verpflichtet werden, ihre Arbeitsleistung zu festen Zeiten zu erbringen. Vorbehalten bleiben weitere personalrechtliche Massnahmen. \*
+<sup>1<sup>bis</sup></sup> Die Mitarbeitenden sind verantwortlich für die korrekte Erfassung der Arbeitszeit und Absenzen. \*
 
-###### § 18 Arbeit ausserhalb der Erfassungszone und bezahlte Abwesenheit
+<sup>2</sup> Bei missbräuchlicher Zeiterfassung können personalrechtliche Massnahmen ergriffen werden. \*
 
-<sup>1</sup> Bei bezahlter Abwesenheit wird der effektive Aufwand bis maximal 8 Stunden 18 Minuten pro Tag angerechnet. Dies gilt auch für Kursbesuche der internen und externen Weiterbildung. \*
+###### § 18 Bezahlte Abwesenheit \*
 
-<sup>2</sup> Bei Dienstreisen und Arbeitszeit ausserhalb der Erfassungszone wird mit Zustimmung der direkten Vorgesetzen die effektive Reiseund Arbeitszeit bis maximal 10 Stunden pro Tag angerechnet.
+<sup>1</sup> Bei bezahlter Abwesenheit wird Arbeitszeit bis höchstens 8 Stunden 18 Minuten pro Tag angerechnet. \*
+
+<sup>2</sup> Bei Dienstreisen wird mit Zustimmung der direkten Vorgesetzten die effektive Reise- und Arbeitszeit bis maximal 10 Stunden pro Tag angerechnet. Dies gilt auch für Kursbesuche der Weiterbildung im Interesse der Arbeitgeberin, wobei individuelle Vereinbarungen vorbehalten bleiben. \*
 
 <sup>3</sup> Die Teilnahme als Zuhörerin oder Zuhörer an öffentlichen Informationsveranstaltungen sowie die Wahrnehmung allfälliger Repräsentationspflichten gelten für Mitarbeiterinnen und Mitarbeiter ab dem Anforderungsniveau 9 nicht als Arbeitszeit. Bei anderen Mitarbeiterinnen und Mitarbeitern gilt die Teilnahme an solchen Veranstaltungen als Arbeitszeit, soweit sie von den direkten Vorgesetzten angeordnet wurde. \*
 
@@ -225,7 +227,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 19d \* Vertrauensarbeitszeit
 
-<sup>1</sup> Für die Verwaltungsleiterin oder den Verwaltungsleiter, für die Generalsekretärin oder den Generalsekretär sowie für die Abteilungsleitungen und die Leitungen der Stabsstellen, die Mitglieder der Erweiterten Geschäftsleitung sind, gilt die Vertrauensarbeitszeit. Sie sind von der Erfassung der Arbeitszeit gemäss § 17 befreit. \*
+<sup>1</sup> Für die Verwaltungsleiterin oder den Verwaltungsleiter, die Generalsekretärin oder den Generalsekretär sowie für die Abteilungsleitungen und die Leitungen der Stabsstellen, welche Mitglieder der Erweiterten Geschäftsleitung sind, gilt die Vertrauensarbeitszeit. Sie sind von der Erfassung der Arbeitszeit gemäss § 17 befreit. § 19c bleibt vorbehalten. \*
 
 <sup>2</sup> Die Vertrauensarbeitszeit orientiert sich an der Jahresarbeitszeit auf der Basis von 41.5 Stunden pro Woche.
 
@@ -256,7 +258,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 - c) die generelle Erreichbarkeit der Mitarbeiterin oder des Mitarbeiters,
 - d) die individuellen Bedürfnisse der Mitarbeiterinnen und Mitarbeiter.
 
-<sup>3</sup> Die Anstellungsinstanz ist befugt, im Sinne von Abs. 2 lit. a bis c hiervor bestimmte Präsenzzeiten für einzelne Mitarbeiterinnen und Mitarbeiter anzuordnen. Die Verwaltungsleiterin oder der Verwaltungsleiter ist davon in Kenntnis zu setzen. § 15 Abs. 3 und 4 dieses Reglements bleiben vorbehalten. \*
+<sup>3</sup> Die Anstellungsinstanz ist befugt, im Sinne von Abs. 2 lit. a – c Präsenzzeiten für einzelne ihr unterstellte Mitarbeitende anzuordnen. § 15 Abs. 3 und 4 bleiben vorbehalten. \*
 
 ###### § 21 Einschränkungen
 
@@ -266,7 +268,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 - b) Die wöchentliche Arbeitszeit beträgt maximal 50 Stunden.
 - c) \* Bei Nachtarbeit darf die tägliche Arbeitszeit der Mitarbeitenden neun Stunden nicht überschreiten; sie muss, mit Einschluss der Pausen, innerhalb eines Zeitraums von zehn Stunden liegen.
 - d) \* Abend-, Nacht-, Samstags- oder Sonn- und Feiertagsarbeit darf nur ausnahmsweise geleistet werden. Diese muss den betroffenen Mitarbeitenden möglichst früh im Voraus angezeigt werden. Vorbehalten bleibt § 19 Abs. 1 Satz 2.
-- e) Die tägliche Arbeitszeit von Jugendlichen unter zwanzig Jahren und von Lernenden beträgt maximal 9 Stunden pro Tag.
+- e) \* Die tägliche Arbeitszeit von Jugendlichen unter 18 Jahren beträgt maximal 9 Stunden pro Tag.
 - f) \* Bei der Einteilung der Arbeitszeit ist auf die persönlichen und familiären Verpflichtungen der Mitarbeitenden angemessen Rücksicht zu nehmen.
 
 <sup>1<sup>bis</sup></sup> Abweichungen von den Einschränkungen gemäss Abs. 1 lit. a, b und e müssen von den Vorgesetzen genehmigt werden. \*
@@ -285,7 +287,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>3</sup> Den Mitarbeitenden ist eine tägliche Ruhezeit von mindestens elf Stunden zu gewähren.
 
-<sup>4</sup> Die Ruhezeit kann für Mitarbeitende ab 20 Jahren einmal während der Woche bis auf acht Stunden herabgesetzt werden, sofern die Dauer von elf Stunden im Durchschnitt von zwei Wochen eingehalten wird.
+<sup>4</sup> Die Ruhezeit kann für Mitarbeitende ab 18 Jahren einmal während der Woche bis auf acht Stunden herabgesetzt werden, sofern die Dauer von elf Stunden im Durchschnitt von zwei Wochen eingehalten wird. \*
 
 <sup>5</sup> Innert zwei Wochen muss wenigstens einmal ein Sonntag als wöchentlicher Ruhetag unmittelbar vor oder nach der täglichen Ruhezeit freigegeben werden.
 
@@ -317,7 +319,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>1</sup> Die effektiv geleistete Arbeitszeit soll pro Kalenderjahr der hochgerechneten wöchentlichen Arbeitszeit gemäss § 16 dieses Reglements entsprechen.
 
-<sup>2</sup> Führen Arbeitszeitschwankungen zu Mehr- oder Minderleistungen, dürfen diese jeweils am Monatsende maximal plus 40 respektive minus 40 Stunden erreichen.
+<sup>2</sup> Führen Arbeitszeitschwankungen zu Mehr- oder Minderleistungen, dürfen diese jeweils am von der Verwaltungsleiterin oder dem Verwaltungsleiter festgelegten Stichtag maximal plus 40 respektive minus 40 Stunden erreichen. \*
 
 <sup>3</sup> Mehrleistungen von über 40 Stunden verfallen, sofern sie nicht als betrieblich bedingt vom oder von der direkten Vorgesetzten genehmigt wurden. Bei Minderleistungen erfolgt ab der 41. Stunde ein entsprechender Lohnabzug.
 
@@ -333,19 +335,19 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>1</sup> Für Teilzeitbeschäftigte gelten grundsätzlich bezüglich der maximalen Abweichung die gleichen Werte wie für Vollzeitbeschäftigte.
 
-<sup>2</sup> Betragen die Mehrleistungen mehr als plus 20 bzw. minus 20 Stunden, überprüfen die betroffenen Mitarbeiterinnen und Mitarbeiter mit ihren Vorgesetzten die geplanten Arbeiten.
+<sup>2</sup> … \*
 
-<sup>3</sup> Sollen Teilzeitbeschäftigte über einen längeren Zeitraum betrieblich bedingte Mehrleistungen erbringen, kann die Anstellungsinstanz einen befristeten Zusatzvertrag vereinbaren. Dauern die Mehrleistungen mehr als vier Monate, ist das Pensum anzupassen.
+<sup>3</sup> Sollen Teilzeitbeschäftigte während eines längeren Zeitraums betriebsbedingt Mehrleistungen erbringen, kann die Anstellungsinstanz eine befristete Vertragsänderung vereinbaren. Dauern die Mehrleistungen mehr als vier Monate, ist das Pensum anzupassen. \*
 
-<sup>4</sup> Wenn aus betrieblichen Gründen ein Zusatzvertrag gemäss Abs. 3 nicht sinnvoll ist, weil der zusätzliche Arbeitseinsatz zeitlich nicht planbar ist, kann die Verwaltungsleiterin oder der Verwaltungsleiter eine Barvergütung vereinbaren. \*
+<sup>4</sup> Ist eine befristete Vertragsänderung gemäss Abs. 3 aus betrieblichen Gründen nicht zweckmässig, da der zusätzliche Arbeitseinsatz zeitlich nicht planbar ist, kann die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär bzw. die Gemeindepräsidentin oder der Gemeindepräsident als Anstellungsinstanz eine Barvergütung vereinbaren. \*
 
 <sup>5</sup> Insgesamt darf die Mehrarbeit das Pensum einer Vollzeitbeschäftigung nicht übersteigen.
 
-<sup>6</sup> Betragen die Pensen weniger als 50%, kann die Anstellungsinstanz die Bandbreiten der Arbeitszeitschwankungen gemäss § 22 dieses Reglements anpassen. Die Einschränkung muss den Mitarbeiterinnen und Mitarbeitern mindestens einen Monat im Voraus schriftlich mitgeteilt werden.
+<sup>6</sup> Beträgt das Pensum weniger als 50 %, kann die Anstellungsinstanz die Bandbreiten der Arbeitszeitschwankungen gemäss § 22 anpassen. Die Einschränkung muss der oder dem betroffenen Mitarbeitenden mindestens einen Monat im Voraus schriftlich mitgeteilt werden. \*
 
 ###### § 22b \* Steuerung des Jahresarbeitszeitsaldos
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter erhalten einmal monatlich einen Auszug über die geleistete Arbeitszeit. Den Abteilungsleitenden wird periodisch ein Monitoring zur Verfügung gestellt.
+<sup>1</sup> Die Mitarbeitenden schliessen ihre Zeiterfassung jeweils bis zum von der Verwaltungsleiterin oder dem Verwaltungsleiter festgelegten Stichtag ab. Die Vorgesetzten kontrollieren und visieren diese anschliessend bis zum dafür festgelegten Stichtag. \*
 
 <sup>2</sup> Mindestens zweimal pro Jahr besprechen die direkten Vorgesetzten mit ihren Mitarbeiterinnen und Mitarbeitern die Arbeitszeitplanung.
 
@@ -365,11 +367,13 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 23a \* Barvergütung
 
-<sup>1</sup> Können Mehrleistungen im Ausnahmefall in den nächsten 12 Monaten nicht kompensiert werden, kann die Verwaltungsleiterin oder der Verwaltungsleiter oder die Generalsekretärin oder der Generalsekretär bzw. die Gemeindepräsidentin oder der Gemeindepräsident als Anstellungsinstanz auf schriftlichen Antrag der Vorgesetzten und nach Rücksprache mit der Leitung Personal eine Barvergütung bewilligen. \*
+<sup>1</sup> Sind Mehrleistungen innert zwölf Monaten ausnahmsweise nicht kompensierbar, kann die Verwaltungsleiterin oder der Verwaltungsleiter, die Generalsekretärin oder der Generalsekretär bzw. die Gemeindepräsidentin oder der Gemeindepräsident als Anstellungsinstanz auf schriftlichen Antrag der Vorgesetzten und nach Rücksprache mit der Leitung Personal eine Barvergütung bewilligen. \*
 
 <sup>1<sup>bis</sup></sup> Die einzelnen Gemeinderatsmitglieder werden über Bewilligungen von Barvergütungen in ihrem Ressort informiert. \*
 
 <sup>2</sup> … \*
+
+<sup>3</sup> Die Bewilligung einer Barvergütung erfordert die Zustimmung der oder des betroffenen Mitarbeitenden. \*
 
 ###### § 24 Austritt
 
@@ -385,13 +389,13 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>1</sup> Die Arbeitgeberin gewährt ihren Mitarbeiterinnen und Mitarbeitern Ferien im Umfang von § 13 Personalordnung.
 
-<sup>2</sup> Jugendliche bis zum zurückgelegten 20. Altersjahr und Lehrlinge haben Anspruch auf fünf Wochen Ferien.
+<sup>2</sup> … \*
 
 <sup>3</sup> … \*
 
 ###### § 27 Bestimmung des Zeitpunktes
 
-<sup>1</sup> Der Zeitpunkt der Ferien der Mitarbeiterinnen und Mitarbeiter wird in Absprache mit den direkten Vorgesetzten und dem Arbeitsteam festgelegt. Die direkten Vorgesetzten nehmen auf die Wünsche der Mitarbeiterinnen und Mitarbeiter und die Interessen des Betriebs angemessen Rücksicht. Auf Verlangen begründen die direkten Vorgesetzten ihren Entscheid schriftlich im Sinne von § 59 Abs. 1 dieses Reglements.
+<sup>1</sup> Der Zeitpunkt der Ferien der Mitarbeitenden wird in Absprache mit den direkten Vorgesetzten und dem Arbeitsteam festgelegt. Die direkten Vorgesetzten nehmen auf die Wünsche der Mitarbeitenden und die Interessen des Betriebs angemessen Rücksicht. \*
 
 <sup>2</sup> Pro Jahr sollen mindestens zwei Ferienwochen ohne Unterbrechung bezogen werden. Dauert die Abwesenheit mehr als vier Wochen, muss vorgängig die Zustimmung der Anstellungsinstanz eingeholt werden.
 
@@ -428,9 +432,9 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 32 Gesuch
 
-<sup>1</sup> Das Gesuch um bezahlten Urlaub wird nach Massgabe von § 14 Abs. 3 Personalordnung und § 37[^3] dieses Reglements (Weiterbildung) bewilligt.
+<sup>1</sup> Das Gesuch um bezahlten Urlaub wird nach Massgabe von § 14 Abs. 3 Personalordnung und den Regelungen dieses Reglements bewilligt. \*
 
-<sup>2</sup> Über die Bewilligung von bezahltem Urlaub bis zu vier Arbeitstagen entscheiden die direkten Vorgesetzten. Bei länger dauerndem oder wiederkehrendem Urlaub entscheidet die Anstellungsinstanz nach Rücksprache mit der Leitung Personal. \*
+<sup>2</sup> Über die Bewilligung von bezahltem Urlaub bis zu fünf Arbeitstagen entscheiden die direkten Vorgesetzten. Bei länger dauerndem oder wiederkehrendem Urlaub entscheidet die Anstellungsinstanz nach Rücksprache mit der Leitung Personal. \*
 
 ###### § 33 Öffentliches Amt
 
@@ -439,7 +443,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 - a) die Arbeit als Mitglied eidgenössischer, kantonaler und kommunaler Behörden und Kommissionen sowie kirchlicher Behörden;
 - b) die Tätigkeit als Expertin oder Experte an staatlichen oder staatlich anerkannten Prüfungen.
 
-<sup>2</sup> Die Bestimmungen über die Nebenbeschäftigungen gelten sinngemäss.[^4]
+<sup>2</sup> Die Bestimmungen über die Nebenbeschäftigungen gelten sinngemäss.[^3]
 
 ###### § 34 Sitzung der Personalverbände und Personalausschüsse
 
@@ -453,13 +457,13 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>1</sup> Bei jedem Dienstjubiläum gemäss § 18 der Lohnordnung hat die Mitarbeiterin oder der Mitarbeiter Anspruch auf einen Jubiläumstag in Form eines arbeitsfreien Tages.
 
-<sup>2</sup> Der Jubiläumstag ist spätestens innert einem Monat seit dem Zeitpunkt des Jubiläums zu beziehen. Ansonsten verfällt der Anspruch. Die Vorgesetzte oder der Vorgesetzte kann aus betrieblichen Gründen einen späteren Bezug bewilligen.
+<sup>2</sup> Der Jubiläumstag ist spätestens innert sechs Monaten seit dem Zeitpunkt des Jubiläums zu beziehen. Ansonsten verfällt der Anspruch. \*
 
-###### § 36 Dringende persönliche Angelegenheiten
+###### § 36 Persönliche Angelegenheiten \*
 
-<sup>1</sup> Dringende persönliche Angelegenheiten werden nach Möglichkeit ausserhalb der Arbeitszeit erledigt.
+<sup>1</sup> Persönliche Angelegenheiten werden nach Möglichkeit ausserhalb der Arbeitszeit erledigt. \*
 
-<sup>2</sup> Anspruch auf bezahlten Urlaub besteht bei folgenden Ereignissen im nachgenannten Umfang:
+<sup>2</sup> Anspruch auf bezahlten Urlaub für persönliche Angelegenheiten besteht bei folgenden Ereignissen im nachgenannten Umfang: \*
 
 - a) \* Heirat der Mitarbeiterin oder des Mitarbeiters: 2 Tage; Heirat naher Angehöriger: 1 Tag
 - b) \* …
@@ -467,6 +471,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 - d) \* Todesfall naher Angehöriger oder vergleichbar nahestehender Personen: Bis zu 4 Tagen, je nach Aufwand und Reisezeit
 - e) \* Betreuung von nahen Angehörigen mit gesundheitlicher Beeinträchtigung bis zu 3 Tagen pro Ereignis; der Betreuungsurlaub beträgt höchstens zehn Tage pro Kalenderjahr
 - f) \* Wohnungswechsel: 1 Tag
+- g) \* Bei Vorladungen vor eine Behörde oder ein Gericht als Partei, Zeugin oder Zeuge, Auskunftsperson oder Expertin oder Experte im erforderlichen Umfang
 
 <sup>3</sup> Als nahe Angehörige im Sinne dieses Reglements gelten alle Verwandten in auf- und absteigender Linie und die Geschwister sowie die Ehegattin bzw. der Ehegatte, die eingetragene Partnerin bzw. der eingetragene Partner, die Person, mit welcher eine faktische Lebensgemeinschaft geführt wird, und die Schwiegereltern. Als Kinder gelten diejenigen Personen, zu denen ein Kindesverhältnis im zivilrechtlichen Sinne besteht. \*
 
@@ -804,6 +809,8 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>3</sup> Verlangen Mitarbeiterinnen und Mitarbeiter zusätzlich zur persönlichen oder schriftlichen Mitteilung den Erlass einer rekursfähigen Verfügung, so haben sie dies innert 10 Tagen bei der Anstellungsinstanz anzumelden.
 
+<sup>4</sup> Die Auferlegung einer Bewährungsfrist kann nicht selbständig mittels Rekurs angefochten werden. Allfällige Einwendungen können im Rahmen eines Rekursverfahrens gegen eine nachfolgende Kündigung oder eine rekursfähige Massnahme geltend gemacht werden. \*
+
 ###### § 60 Verfügung
 
 <sup>1</sup> Für den Erlass von Verfügungen gegenüber Mitarbeiterinnen und Mitarbeiter sind die Anstellungsinstanzen bzw. die Vorgesetzten gemäss Personalordnung zuständig. Die Anstellungsinstanzen ziehen vor ihrem Entscheid die Leitung Personal und die direkten Vorgesetzten bei. Sind die direkten Vorgesetzten zuständig, ziehen diese ebenfalls die Leitung Personal bei. \*
@@ -888,7 +895,8 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 - c) die Gewährung von Urlaub zur Regelung dringender persönlicher Angelegenheiten und den weiteren Urlaub
 - d) die Entgegennahme von Trinkgeldern und Geschenken
 - e) die Ausrichtung eines Abschiedsgeschenks bei Pensionierung
-- f) die Dienstwohnungen
+- f) \* die Personalwohnungen
+- g) \* die Sollarbeitszeit und Absenzen bei Teilzeitmitarbeitenden
 
 ###### § 66a \* Saldierung allfälliger positiver Mehrleistungsguthaben per 31.12.2015
 
@@ -914,7 +922,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 73 \* …
 
-###### § 73a \* Fakultative Vertrauensarbeitszeit[^5]
+###### § 73a \* Fakultative Vertrauensarbeitszeit[^4]
 
 <sup>1</sup> Für Abteilungsleitungen und Leitungen der Stabsstellen, die am 31. Dezember 2024 Mitglieder der Erweiterten Geschäftsleitung sind, ist die Vertrauensarbeitszeit gemäss § 19d fakultativ und wird individuell vereinbart.
 
@@ -935,7 +943,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 ###### § 75 Publikation und Wirksamkeit
 
-<sup>1</sup> Dieses Reglement wird publiziert; es wird rückwirkend auf den 1. Juli 2002 wirksam.[^6]
+<sup>1</sup> Dieses Reglement wird publiziert; es wird rückwirkend auf den 1. Juli 2002 wirksam.[^5]
 
 KB 24.07.2002
 
@@ -1159,6 +1167,37 @@ KB 24.07.2002
 | 03.12.2024 | 01.01.2025 | § 14 Abs. 3 | geändert | KB 07.12.2024 |
 | 03.12.2024 | 01.01.2025 | § 14 Abs. 4 | aufgehoben | KB 07.12.2024 |
 | 17.12.2024 | 01.01.2025 | § 10 | aufgehoben | KB 21.12.2024 |
+| 02.12.2025 | 01.01.2026 | § 17 | Titel geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 17 Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 17 Abs. 1<sup>bis</sup> | eingefügt | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 17 Abs. 2 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 18 | Titel geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 18 Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 18 Abs. 2 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 19d Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 20 Abs. 3 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 21 Abs. 1, lit. e) | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 21a Abs. 4 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 22 Abs. 2 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 22a Abs. 2 | aufgehoben | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 22a Abs. 3 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 22a Abs. 4 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 22a Abs. 6 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 22b Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 23a Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 23a Abs. 3 | eingefügt | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 26 Abs. 2 | aufgehoben | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 27 Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 32 Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 32 Abs. 2 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 35 Abs. 2 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 36 | Titel geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 36 Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 36 Abs. 2 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 36 Abs. 2, lit. g) | eingefügt | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 66 Abs. 2, lit. f) | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 66 Abs. 2, lit. g) | eingefügt | KB 06.12.2025 |
+| 09.12.2025 | 01.01.2026 | § 59 Abs. 4 | eingefügt | KB 13.12.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1210,9 +1249,16 @@ KB 24.07.2002
 | § 15 Abs. 3 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
 | § 15 Abs. 4 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
 | § 15a | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 17 | 02.12.2025 | 01.01.2026 | Titel geändert | KB 06.12.2025 |
 | § 17 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 17 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 17 Abs. 1<sup>bis</sup> | 02.12.2025 | 01.01.2026 | eingefügt | KB 06.12.2025 |
 | § 17 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 17 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 18 | 02.12.2025 | 01.01.2026 | Titel geändert | KB 06.12.2025 |
 | § 18 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 18 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 18 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 | § 18 Abs. 3 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 19 Abs. 1 | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 19 Abs. 5 | 09.12.2008 | 01.01.2009 | eingefügt | - |
@@ -1222,36 +1268,56 @@ KB 24.07.2002
 | § 19c Abs. 5 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
 | § 19d | 19.04.2016 | 01.07.2016 | eingefügt | KB 30.04.2016 |
 | § 19d Abs. 1 | 05.11.2024 | 01.01.2025 | geändert | KB 16.11.2024 |
+| § 19d Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 | § 19d Abs. 5 | 05.11.2024 | 01.01.2025 | geändert | KB 16.11.2024 |
 | § 19d Abs. 6 | 05.11.2024 | 01.01.2025 | geändert | KB 16.11.2024 |
 | § 19e | 05.11.2024 | 01.01.2025 | eingefügt | KB 16.11.2024 |
 | § 20 Abs. 3 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 20 Abs. 3 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 | § 21 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 21 Abs. 1, lit. c) | 04.07.2023 | 01.10.2023 | geändert | KB 08.07.2023 |
 | § 21 Abs. 1, lit. d) | 04.07.2023 | 01.10.2023 | geändert | KB 08.07.2023 |
+| § 21 Abs. 1, lit. e) | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 | § 21 Abs. 1, lit. f) | 04.07.2023 | 01.10.2023 | geändert | KB 08.07.2023 |
 | § 21 Abs. 1<sup>bis</sup> | 23.12.2014 | 01.01.2015 | eingefügt | - |
 | § 21 Abs. 1<sup>bis</sup> | 04.07.2023 | 01.10.2023 | geändert | KB 08.07.2023 |
 | § 21 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 21 Abs. 4 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
 | § 21a | 04.07.2023 | 01.10.2023 | eingefügt | KB 08.07.2023 |
+| § 21a Abs. 4 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 | § 21b | 04.07.2023 | 01.10.2023 | eingefügt | KB 08.07.2023 |
 | § 21c | 04.07.2023 | 01.10.2023 | eingefügt | KB 08.07.2023 |
 | § 22 | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
+| § 22 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 | § 22a | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
+| § 22a Abs. 2 | 02.12.2025 | 01.01.2026 | aufgehoben | KB 06.12.2025 |
+| § 22a Abs. 3 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 | § 22a Abs. 4 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 22a Abs. 4 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 22a Abs. 6 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 | § 22b | 23.12.2014 | 01.01.2015 | eingefügt | - |
+| § 22b Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 | § 23 | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
 | § 23a | 23.12.2014 | 01.01.2015 | eingefügt | - |
 | § 23a Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 23a Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 | § 23a Abs. 1<sup>bis</sup> | 19.12.2023 | 01.01.2024 | eingefügt | KB 23.12.2023 |
 | § 23a Abs. 2 | 19.04.2016 | 01.07.2016 | aufgehoben | KB 30.04.2016 |
+| § 23a Abs. 3 | 02.12.2025 | 01.01.2026 | eingefügt | KB 06.12.2025 |
 | § 25 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
+| § 26 Abs. 2 | 02.12.2025 | 01.01.2026 | aufgehoben | KB 06.12.2025 |
 | § 26 Abs. 3 | 16.06.2009 | 01.08.2009 | aufgehoben | - |
+| § 27 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 | § 30 Abs. 2 | 19.04.2016 | 01.07.2016 | geändert | KB 30.04.2016 |
+| § 32 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 | § 32 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 32 Abs. 2 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
+| § 32 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 | § 35 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 35 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 36 | 02.12.2025 | 01.01.2026 | Titel geändert | KB 06.12.2025 |
+| § 36 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 36 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 | § 36 Abs. 2, lit. a) | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 36 Abs. 2, lit. a) | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
 | § 36 Abs. 2, lit. b) | 09.12.2008 | 01.01.2009 | geändert | - |
@@ -1265,6 +1331,7 @@ KB 24.07.2002
 | § 36 Abs. 2, lit. e) | 06.07.2021 | 15.07.2021 | geändert | KB 10.07.2021 |
 | § 36 Abs. 2, lit. e) | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
 | § 36 Abs. 2, lit. f) | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 36 Abs. 2, lit. g) | 02.12.2025 | 01.01.2026 | eingefügt | KB 06.12.2025 |
 | § 36 Abs. 3 | 06.07.2021 | 15.07.2021 | eingefügt | KB 10.07.2021 |
 | § 36 Abs. 4 | 06.07.2021 | 15.07.2021 | eingefügt | KB 10.07.2021 |
 | § 36 Abs. 4 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
@@ -1349,6 +1416,7 @@ KB 24.07.2002
 | § 58 Abs. 4 | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
 | § 58a | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
 | § 58b | 07.12.2021 | 01.01.2022 | eingefügt | KB 11.12.2021 |
+| § 59 Abs. 4 | 09.12.2025 | 01.01.2026 | eingefügt | KB 13.12.2025 |
 | § 60 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 60 Abs. 1 | 19.12.2023 | 01.01.2024 | geändert | KB 23.12.2023 |
 | § 60 Abs. 2 | 07.12.2021 | 01.01.2022 | geändert | KB 11.12.2021 |
@@ -1370,6 +1438,8 @@ KB 24.07.2002
 | § 66 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 66 Abs. 2 | 04.07.2023 | 01.10.2023 | geändert | KB 08.07.2023 |
 | § 66 Abs. 2, lit. a<sup>bis</sup>) | 04.07.2023 | 01.10.2023 | eingefügt | KB 08.07.2023 |
+| § 66 Abs. 2, lit. f) | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
+| § 66 Abs. 2, lit. g) | 02.12.2025 | 01.01.2026 | eingefügt | KB 06.12.2025 |
 | § 66a | 23.12.2014 | 01.01.2015 | eingefügt | - |
 | § 66b | 19.04.2016 | 01.07.2016 | aufgehoben | KB 30.04.2016 |
 | § 67 | 09.12.2008 | 01.01.2009 | aufgehoben | - |
@@ -1383,7 +1453,6 @@ KB 24.07.2002
 
 [^1]: RiE 162.100.
 [^2]: SG RiE 162.100
-[^3]: § 32 Abs. 1: Verweis redaktionell berichtigt.
-[^4]: § 33 Abs. 2 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
-[^5]: befristet bis 31. Dezember 2026 (KB 18.11.2024)
-[^6]: Publiziert am 24. 7. 2002.
+[^3]: § 33 Abs. 2 in der Fassung von § 56 Abs. 1 des GB vom 9. 12. 2008 (wirksam seit 1. 1. 2009).
+[^4]: befristet bis 31. Dezember 2026 (KB 18.11.2024)
+[^5]: Publiziert am 24. 7. 2002.
