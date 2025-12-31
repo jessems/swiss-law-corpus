@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/337"
 title: "Ordonnance du 26 mai 2021 sur les systèmes d’information gérés par l’organe de compensation de l’assurance-chômage (Ordonnance sur les systèmes d’information AC, OSI-AC)"
 short: "OSI-AC"
 lang: "fr"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2021-337-20250601-fr-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/337/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-337-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les systèmes d’information gérés par l’organe <br>de co
 
 (Ordonnance sur les systèmes d’information AC, OSI-AC)
 
-du 26 mai 2021 (État le 1<sup>er</sup> juin 2025)
+du 26 mai 2021 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -90,9 +90,15 @@ Les systèmes d’information mentionnés aux sections 2 à 4 contiennent les do
 
 # Section 2 <br>Système d’information servant au paiement de prestations de l’assurance-chômage
 
-###### Art. 8 But
+###### Art. 8[^10] But
 
-Le système d’information servant au paiement de prestations de l’assurance-chômage au sens de l’art. 83, al. 1<sup>bis</sup>, let. a, LACI a pour but d’assurer le paiement, le décompte et la comptabilisation des prestations de l’assurance-chômage par les caisses de chômage.
+Le système d’information pour le paiement des prestations de l’assurance-chômage visé à l’art. 83, al. 1<sup>bis</sup>, let. a, LACI sert, en ce qui concerne le versement des prestations de l’assurance-chômage par les caisses de chômage, aux tâches suivantes:
+
+- a. vérification;
+- b. calcul;
+- c. paiement;
+- d. décompte, et
+- e. comptabilisation.
 
 ###### Art. 9 Données et droits d’accès
 
@@ -108,7 +114,7 @@ Le système d’information servant au placement public au sens de l’art. 83, 
 - b. la collaboration des organes de l’assurance-chômage et du service public de l’emploi avec les placeurs privés et les employeurs;
 - c. la collaboration des organes de l’assurance-chômage et du service public de l’emploi avec la Direction consulaire du Département fédéral des affaires étrangères pour l’accomplissement des tâches prévues à l’art. 25, al. 1 et 2, LSE;
 - d. la coordination et la collaboration interinstitutionnelle des organes de l’assurance-chômage et du service public de l’emploi avec les organes des assurances sociales et de l’aide sociale;
-- e.[^10] la collaboration des organes du service de l’emploi avec les autorités chargées de contrôler le respect de l’obligation de communiquer les postes vacants au sens de l’art. 21*a* LEI;
+- e.[^11] la collaboration des organes du service de l’emploi avec les autorités chargées de contrôler le respect de l’obligation de communiquer les postes vacants au sens de l’art. 21*a* LEI;
 - f. l’observation du marché du travail et la statistique du marché du travail.
 
 ###### Art. 11 Données et droits d’accès
@@ -121,7 +127,7 @@ Les données contenues dans le système et les droits d’accès correspondants 
 
 Le système d’information servant à l’analyse des données du marché du travail au sens de l’art. 83, al. 1<sup>bis</sup>, let. c, LACI poursuit les buts suivants:
 
-- a.[^11] établir les statistiques permettant l’observation du marché du travail conformément à l’art. 36 LSE et fournir les données nécessaires aux autres statistiques conformément à l’annexe 1 de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^12];
+- a.[^12] établir les statistiques permettant l’observation du marché du travail conformément à l’art. 36 LSE et fournir les données nécessaires aux autres statistiques conformément à l’annexe 1 de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^13];
 - b. assurer la recherche en matière de marché du travail au sens de l’art. 73 LACI;
 - c. fournir des indicateurs de performance et de conduite aux organes participant aux systèmes.
 
@@ -142,7 +148,8 @@ Les données sont collectées par l’organe de compensation de l’assurance-ch
 - a. système d’information servant au paiement des prestations de l’assurance-chômage;
 - b. système d’information servant au placement public;
 - c. relevés statistiques et registres de l’Office fédéral de la statistique;
-- d. la plateforme du service public de l’emploi.
+- d. la plateforme du service public de l’emploi;
+- e.[^14] la plateforme d’accès aux services en ligne.
 
 ###### Art. 15 Communication de données servant à la recherche
 
@@ -160,17 +167,21 @@ L’organe de compensation de l’assurance-chômage pourvoit à un regroupement
 
 <sup>1</sup> La plateforme d’accès aux services en ligne au sens de l’art. 83, al. 1<sup>bis</sup>, let. d, LACI sert de point de contact entre les bénéficiaires de prestations de l’assurance-chômage ou du service public de l’emploi et les organes d’exécution.
 
-<sup>2</sup> Elle permet aux utilisateurs de transmettre les données nécessaires pour la perception des prestations.
+<sup>2</sup>
 
-###### Art. 18 Enregistrement
+Elle sert aux usagers et aux organes d’exécution pour la transmission de données, de messages, d’informations et de documents qui sont nécessaires:
 
-<sup>1</sup> Seuls les utilisateurs enregistrés peuvent utiliser la plateforme.
+- a. à l’exercice du droit aux prestations;
+- b. à l’accomplissement des obligations prévues aux art. 17 et 88, al. 1, LACI;
+- c. à l’activité de conseil de l’Office régional de placement.[^15]
 
-<sup>2</sup> Quiconque accepte les conditions générales d’utilisation et la déclaration de protection des données qui s’y rapporte est considéré comme enregistré.
+###### Art. 18[^16] Inscription
+
+Toute personne souhaitant utiliser la plateforme d’accès doit s’inscrire et accepter les conditions d’utilisation.
 
 ###### Art. 19 Échange de données
 
-<sup>1</sup> Les données déposées sur la plateforme sont transférées automatiquement dans les systèmes d’information de l’assurance-chômage pertinents.
+<sup>1</sup> Les données traitées sur la plateforme d’accès sont transmises aux systèmes d’information correspondants de l’assurance-chômage et du service public de l’emploi.[^17]
 
 <sup>2</sup> Les données mises à la disposition des bénéficiaires de prestations de l’assurance-chômage et du service de l’emploi proviennent des systèmes d’information mentionnés à l’art. 83, al. 1<sup>bis</sup>, let. a et b, LACI.
 
@@ -184,11 +195,9 @@ Les opérations que permet la plateforme et les droits d’accès correspondants
 
 La plateforme du service public de l’emploi au sens de l’art. 83, al. 1<sup>bis</sup>, let. e, LACI est une bourse en ligne des emplois vacants.
 
-###### Art. 22 Enregistrement
+###### Art. 22[^18] Inscription
 
-<sup>1</sup> Seuls les utilisateurs enregistrés peuvent utiliser la plateforme.
-
-<sup>2</sup> Quiconque accepte les conditions générales d’utilisation et la déclaration de protection des données qui s’y rapporte est considéré comme enregistré.
+Toute personne souhaitant utiliser la plateforme doit s’inscrire et accepter les conditions d’utilisation.
 
 ###### Art. 23 Structure, accès et compétence
 
@@ -214,9 +223,9 @@ Les opérations que permet la plateforme et les droits d’accès correspondants
 
 Sont abrogées:
 
-- 1. l’ordonnance du 26 octobre 2016 sur le système d’information pour le paiement de prestations de l’assurance-chômage[^13];
-- 2. l’ordonnance du 1<sup>er</sup> novembre 2006 sur le système d’information en matière de placement et de statistique du marché du travail[^14];
-- 3. l’ordonnance du 25 octobre 2017 sur le système d’information pour l’analyse des données du marché du travail[^15].
+- 1. l’ordonnance du 26 octobre 2016 sur le système d’information pour le paiement de prestations de l’assurance-chômage[^19];
+- 2. l’ordonnance du 1<sup>er</sup> novembre 2006 sur le système d’information en matière de placement et de statistique du marché du travail[^20];
+- 3. l’ordonnance du 25 octobre 2017 sur le système d’information pour l’analyse des données du marché du travail[^21].
 
 ###### Art. 27 Entrée en vigueur
 
@@ -226,15 +235,16 @@ Annexe 1
 
 (art. 9)
 
-# Système d’information servant au paiement de prestations de l’assurance-chômage (art. 83, al. 1<sup>bis</sup>, let. a, LACI): <br>données et droits d’accès
+# Système d’information servant au paiement de prestations de l’assurance-chômage <br>(art. 83, al. 1<sup>bis</sup>, let. a, LACI) – données et droits d’accès
 
 ## 1. Abréviations
 
 | AI Assurance-invalidité |
 |---|
+| ACt Autorité cantonale du travail |
 | AVS Assurance-vieillesse et survivants |
+| AC Assurance-chômage |
 | CI Compte individuel |
-| Coll. Collaborateur |
 | EESSI Electronic Exchange of Social Security Information |
 | IBAN International Bank Account Number |
 | IC Indemnité de chômage |
@@ -242,88 +252,88 @@ Annexe 1
 | IDE Numéro d’identification des entreprises |
 | IJM Indemnité journalière en cas de maladie |
 | INTEMP Indemnité en cas d’intempéries |
-| LPP (Loi fédérale sur la) prévoyance professionnelle vieillesse, survivants et invalidité |
+| LPP Loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité |
 | MMT Mesures relatives au marché du travail |
 | NPA Numéro postal d’acheminement |
-| RINA Reference Implementation for a National Application |
 | REE Registre des entreprises et des établissements |
 | RHT Indemnité en cas de réduction de l’horaire de travail |
-| RINA Reference Implementation for a National Application |
-| UPI Unique Person Identification |
 
 ## 2. Description des rôles
 
-| 2.1 | Caisses de chômage |  |
-|---|---|---|
-|  | Coll. IC | Collaborateurs chargés du traitement pour le genre de prestation IC, y compris responsables de groupe et responsables du contrôle pour l’IC et collaborateurs chargés du traitement pour tous les genres de prestations |
-|  | Coll. ICI | Collaborateurs chargés du traitement pour le genre de prestation ICI, y compris responsables de groupe et responsables du contrôle pour l’ICI et collaborateurs chargés du traitement pour tous les genres de prestations |
-|  | Coll. RI | Collaborateurs chargés du traitement pour les genres de prestations RHT/INTEMP, y compris responsables de groupe et responsables du contrôle pour la RHT et l’INTEMP et collaborateurs chargés du traitement pour tous <br>les genres de prestations |
-|  | Coll. INT | Collaborateurs chargés du traitement des dossiers internationaux |
-|  | Coll. FIN | Collaborateurs des finances |
-| 2.2 | Organe de compensation de l’AC |  |
-|  | Coll. INT | Collaborateurs chargés du traitement des dossiers internationaux |
-|  | Coll. REV | Collaborateurs chargés de la révision pour tous les genres de prestations, y compris MMT |
-|  | Coll. SJ | Collaborateurs du service juridique pour tous les genres de prestations, y compris MMT |
-|  | Coll. SUP | Collaborateurs du support technique et d’application de l’organe de compensation de l’AC et partenaires externes <br>de cet organe |
-|  | Coll. FIN | Collaborateurs des finances |
+| Rôles | Description |
+|---|---|
+| Caisses de chômage |  |
+| IC | Collaborateurs chargés du traitement pour le genre de prestation IC, y compris responsables de groupe et responsables du contrôle pour l’IC et collaborateurs chargés du traitement pour tous les genres de prestations |
+| ICI | Collaborateurs chargés du traitement pour le genre de prestation ICI, y compris responsables de groupe et responsables du contrôle pour l’ICI et collaborateurs chargés du traitement pour tous les genres de prestations |
+| RI | Collaborateurs chargés du traitement pour les genres de prestations RHT/INTEMP, y compris responsables de groupe et responsables du contrôle pour la RHT et l’INTEMP et collaborateurs chargés du traitement pour tous les genres de prestations |
+| INT | Collaborateurs chargés du traitement des dossiers internationaux |
+| FIN | Collaborateurs des finances |
+| ACt |  |
+| ACt | Collaborateurs ACt pour les prestations RHT/INTEMP |
+| Organe de compensation de l’AC |  |
+| INT | Collaborateurs chargés du traitement des dossiers internationaux |
+| REV | Collaborateurs chargés de la révision pour tous les genres de prestations, y compris MMT |
+| SJ | Collaborateurs du service juridique pour tous les genres de prestations, y compris MMT |
+| FIN | Collaborateurs des finances |
 
 ## 3. Données et droit d’accès
 
 Légendes
 
-| T: Traitement de données |
+| X Accès |
 |---|
-| V: Consultation de données |
 | – Pas d’accès |
 
-|  | Caisses de chômage | Organe de compensation AC |  |  |  |  |  |  |  |  |
+|  | Caisses de chômage | Act | Organe de compensation de l’AC |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|
-|  | Coll. IC | Coll. ICI | Coll. RI | Coll. INT | Coll. FIN | Coll. INT | Coll. FIN | Coll. REV | Coll. SJ | Coll. SUP |
-| **3.1****Indemnité****de****chômage****et dossiers internationaux** |  |  |  |  |  |  |  |  |  |  |
-| 3.1.1 Données personnelles de l’assuré<br>(numéro AVS, numéro personnel AC, <br>nom, prénom, sexe, date de naissance, langue, <br>état civil, nationalité, statut de séjour, lieu d’origine, mandataire) | T | V | V | T | T | T | – | T | T | T |
-| 3.1.2 Coordonnées de l’assuré (rue, numéro, NPA, <br>localité, numéros de téléphone, courriel) | T | V | V | T | T | T | – | T | T | T |
-| 3.1.3 Données relatives aux enfants de l’assuré <br>(nombre d’enfants et numéro AVS, nom, prénom, sexe, date de naissance des enfants) | T | V | V | T | T | T | – | T | T | T |
-| 3.1.4 Coordonnées de paiement/IBAN de l’assuré | T | V | V | – | T | – | – | T | T | T |
-| 3.1.5 Données relatives à l’activité et à la capacité de <br>gain de l’assuré (taux d’occupation, capacité de travail, derniers rapports de travail [y compris résiliation des rapports de travail, prétentions de salaire ou autres prestations], autres revenus, participations, attestations d’activité, autres prétentions) | T | V | V | T | T | T | – | T | T | T |
-| 3.1.6 Données relatives aux prestations d’assurance, aux rentes ou aux indemnités journalières de l’assuré (AVS, AI, LPP, IJM, sécurité sociale étrangère) | T | V | V | T | T | T | – | T | T | T |
-| 3.1.7 Données de l’assuré relatives à la maladie, à l’accident, à la maternité, au service militaire, au service civil ou au service de protection civile, au séjour en établissement de détention ou en établissement d’éducation ou autre | T | V | V | T | T | T | – | T | T | T |
-| 3.1.8 Données de l’assuré relatives au droit de toucher <br>des indemnités | T | V | V | – | T | – | – | T | T | T |
-| 3.1.9 Données de paiement, y compris en lien avec <br>des demandes de restitution (dates de versements, rappels et poursuites, demandes de remise et remises) | T | V | V | – | T | - | T | T | T | T |
-| 3.1.10 Données de paiement (primes) aux assurances sociales | T | – | – | – | T | – | T | T | T | T |
-| 3.1.11 Données de l’assuré relatives à l’impôt à la source | T | V | V | – | T | – | – | T | T | T |
-| 3.1.12 Décisions à l’intention de l’assuré | T | V | V | – | T | – | – | T | T | T |
-| 3.1.13 Données de l’entreprise pour l’IC (n° REE, IDE, nom, forme juridique, adresse et données relatives <br>à l’activité, aux rapports de travail, aux rapports <br>de participation et aux droits de l’assuré) | T | V | V | T | T | T | – | T | T | T |
-| 3.1.14 Données de l’institution étrangère ou de <br>l’organisme de liaison étranger | V | V | V | T | T | T | – | T | T | T |
-| 3.1.15 Décomptes de l’organisme de liaison étranger | V | – | – | – | T | T | – | T | T | T |
+|  | IC | ICI | RI | INT | FIN | ACt | INT | FIN | REV | SJ |
+| **3.1****Indemnité****de chômage et dossiers internationaux** |  |  |  |  |  |  |  |  |  |  |
+| 3.1.1 Données personnelles de l’assuré (numéro AVS, numéro personnel AC, nom, prénom, sexe, date de naissance, langue, état civil, nationalité, statut de séjour, lieu d’origine, mandataire) | X | – | – | X | X | – | X | – | X | X |
+| 3.1.2 Coordonnées de l’assuré (rue, numéro, NPA, <br>localité, numéros de téléphone, courriel) | X | – | – | X | X | – | X | – | X | X |
+| 3.1.3 Données relatives aux enfants de l’assuré <br>(nombre d’enfants et numéro AVS, nom, prénom, sexe, <br>date de naissance des enfants) | X | – | – | X | X | – | X | – | X | X |
+| 3.1.4 Coordonnées de paiement/IBAN de l’assuré | X | – | – | – | X | – | – | – | X | X |
+| 3.1.5 Données relatives à l’activité et à la capacité de gain <br>de l’assuré (taux d’occupation, capacité de travail, derniers <br>rapports de travail [y compris résiliation des rapports de travail, prétentions de salaire et autres prestations], autres revenus, <br>participations, attestations d’activité, autres prétentions) | X | – | – | X | X | – | X | – | X | X |
+| 3.1.6 Données relatives aux prestations d’assurance, aux rentes ou aux indemnités journalières de l’assuré (AVS, AI, LPP, IJM, sécurité sociale étrangère) | X | – | – | X | X | – | X | – | X | X |
+| 3.1.7 Données de l’assuré relatives à la maladie, à l’accident, à la grossesse, au congé de maternité / de l’autre parent /de prise en charge, au service militaire, au service civil ou au service de protection civile, au séjour en établissement de détention ou en établissement d’éducation ou autre | X | – | – | X | X | – | X | – | X | X |
+| 3.1.8 Données de l’assuré relatives au droit de toucher <br>des indemnités | X | – | – | – | X | – | – | – | X | X |
+| 3.1.9 Données relatives aux MMT de l’assuré | X | – | – | – | X | – | – | – | X | X |
+| 3.1.10 Données de paiement, y compris en lien avec <br>des demandes de restitution (dates de versements, rappels et poursuites, demandes de remise et remises) | X | – | – | – | X | – | – | X | X | X |
+| 3.1.11 Données de paiement (primes) aux assurances sociales | X | – | – | – | X | – | – | X | X | X |
+| 3.1.12 Données de l’assuré relatives à l’impôt à la source | X | – | – | – | X | – | – | – | X | X |
+| 3.1.13 Décisions à l’intention de l’assuré | X | – | – | – | X | – | – | – | X | X |
+| 3.1.14 Données de l’entreprise pour l’IC (n° REE, IDE, nom, <br>forme juridique, adresse et données relatives à l’activité, <br>aux rapports de travail, aux rapports de participation <br>et aux droits de l’assuré) | X | – | – | X | X | – | X | – | X | X |
+| 3.1.15 Données de l’institution étrangère et de l’organisme de liaison étranger | X | – | – | X | X | – | X | – | X | X |
+| 3.1.16 Décomptes de l’organisme de liaison étranger | X | – | – | X | X | – | X | – | X | X |
 | **3.2****Indemnité en cas d’insolvabilité** |  |  |  |  |  |  |  |  |  |  |
-| 3.2.1 Données personnelles de l’assuré (cf. 3.1.1) | V | T | V | – | T | – | – | T | T | T |
-| 3.2.2 Coordonnées de l’assuré (cf. 3.1.2) | V | T | V | – | T | – | – | T | T | T |
-| 3.2.3 Coordonnées de paiement/IBAN de l’assuré | V | T | V | – | T | – | – | T | T | T |
-| 3.2.4 Données relatives à l’activité de l’assuré (durée <br>des rapports de travail, dernier jour de travail, activité, taux d’occupation, créances de salaire et autres créances [y compris avances], droit aux vacances) | V | T | V | – | T | – | – | T | T | T |
-| 3.2.5 Données de l’assuré relatives à la maladie, à l’accident, à la maternité, au service militaire, civil ou de protection civile | V | T | V | – | T | – | – | T | T | T |
-| 3.2.6 Données de l’assuré relatives au droit de toucher <br>des indemnités | V | T | V | – | T | – | – | T | T | T |
-| 3.2.7 Données de l’assuré relatives aux MMT | V | T | V | – | T | – | – | T | T | T |
-| 3.2.8 Données de paiement, y compris en lien avec des <br>demandes de restitution (dates de versements, rappels et poursuites, demandes de remise et remises) | V | T | V | – | T | – | T | T | T | T |
-| 3.2.9 Données de paiement (primes) aux assurances sociales | T |  |  |  | T |  | T | T | T | T |
-| 3.2.10 Données de l’assuré relatives à l’impôt à la source | V | T | V | – | T | – | – | T | T | T |
-| 3.2.11 Décisions à l’intention de l’assuré | V | T | V | – | T | – | – | T | T | T |
-| 3.2.12 Données de l’entreprise pour l’ICI (n<sup>o</sup> REE, IDE, nom, forme juridique, adresse et données relatives <br>à l’activité, aux rapports de travail et aux droits <br>de l’assuré, données relatives au décompte en faveur des assurances sociales) | V | T | V |  | T | – | – | T | T | T |
-| **3.3****Indemnité en cas de réduction de l’horaire****<br>****de travail et en cas d’intempéries** |  |  |  |  |  |  |  |  |  |  |
-| 3.3.1 Données de l’entreprise pour la RHT/INTEMP <br>(n° REE, IDE, nom, forme juridique, adresse, interlocuteur; effectif, travailleurs concernés, durée de la réduction de l’horaire de travail, caisse de compensation, questionnaire [présentation de l’entreprise, situation des commandes et marche des affaires, justification de la réduction de l’horaire <br>de travail et perspectives]) | V | V | T | – | T | – | – | T | T | T |
-| 3.3.2 Données personnelles des travailleurs (numéro AVS, numéro personnel AC, nom, prénom, sexe, date de naissance) | V | V | T | – | T | – | – | T | T | T |
-| 3.3.3 Données relatives au droit de toucher des indemnités, y compris les indemnités devant être restituées par l’entreprise | V | V | T | – | T | – | – | T | T | T |
-| 3.3.4 Données de paiement, y compris demandes <br>de restitution, rappels et poursuites, demandes <br>de remise et remises en faveur de l’entreprise | V | V | T | – | T | – | T | T | T | T |
-| 3.3.5 Décisions à l’intention de l’entreprise | V | V | T | – | T | – | – | T | T | T |
-| **3.4****Coûts de projet pour les mesures relatives****<br>****aux MMT** |  |  |  |  |  |  |  |  |  |  |
-| 3.4.1 Données de paiement | – | – | – | – | T | – | T | T | T | T |
+| 3.2.1 Données personnelles de l’assuré (numéro AVS, numéro personnel AC, nom, prénom, sexe, date de naissance, langue, état civil, nationalité, statut de séjour, lieu d’origine, mandataire) | – | X | – | – | X | – | – | – | X | X |
+| 3.2.2 Coordonnées de l’assuré (rue, numéro, NPA, <br>localité, numéros de téléphone, courriel) | – | X | – | – | X | – | – | – | X | X |
+| 3.2.3 Coordonnées de paiement/IBAN de l’assuré | – | X | – | – | X | – | – | – | X | X |
+| 3.2.4 Données relatives à l’activité de l’assuré (durée <br>des rapports de travail, dernier jour de travail, activité, taux d’occupation, créances de salaire et autres créances [y compris avances], droit aux vacances) | – | X | – | – | X | – | – | – | X | X |
+| 3.2.5 Données de l’assuré relatives à la maladie, à l’accident, <br>à la grossesse, au congé de maternité / de l’autre parent /de <br>prise en charge, au service militaire, civil ou de protection civile | – | X | – | – | X | – | – | – | X | X |
+| 3.2.6 Données de l’assuré relatives au droit de toucher <br>des indemnités | – | X | – | – | X | – | – | – | X | X |
+| 3.2.7 Données de paiement, y compris en lien avec des <br>demandes de restitution (dates de versements, rappels et poursuites, demandes de remise et remises) | – | X | – | – | X | – | – | X | X | X |
+| 3.2.8 Données de paiement (primes) aux assurances sociales | – | X | – | – | X | – | – | X | X | X |
+| 3.2.9 Données de l’assuré relatives à l’impôt à la source | – | X | – | – | X | – | – | – | X | X |
+| 3.2.10 Décisions à l’intention de l’assuré | – | X | – | – | X | – | – | – | X | X |
+| 3.2.11 Données de l’entreprise pour l’ICI (n<sup>o</sup> REE, IDE, nom, <br>forme juridique, adresse et données relatives à l’activité, <br>aux rapports de travail et aux droits de l’assuré, données <br>relatives au décompte en faveur des assurances sociales) | – | X | – | – | X | – | – | – | X | X |
+| **3.3****Indemnité****en****cas****de réduction de l’horaire****<br>****de travail et en cas d’intempéries** |  |  |  |  |  |  |  |  |  |  |
+| 3.3.1 Données de l’entreprise pour la RHT/INTEMP (n<sup>o</sup> REE, IDE, nom, forme juridique, adresse, interlocuteur; effectif, travailleurs concernés, durée de la réduction de l’horaire de travail, caisse de compensation, questionnaire [présentation de l’entreprise, situation des commandes et marche des affaires, justification de la réduction de l’horaire de travail et perspectives]) | – | – | X | – | X | X | – | – | X | X |
+| 3.3.2 Données personnelles des travailleurs (numéro AVS, <br>numéro personnel AC, nom, prénom, sexe, date de naissance) | – | – | X | – | X | X | – | – | X | X |
+| 3.3.3 Données relatives au droit de toucher des indemnités, <br>y compris les indemnités devant être restituées par l’entreprise | – | – | X | – | X | X | – | – | X | X |
+| 3.3.4 Données de paiement, y compris demandes <br>de restitution, rappels et poursuites, demandes <br>de remise et remises en faveur de l’entreprise | – | – | X | – | X | X | – | X | X | X |
+| 3.3.5 Décisions à l’intention de l’entreprise | -– | – | X | – | X | X | – | – | X | X |
+| **3.4****Coûts de****projet****pour les MMT** |  |  |  |  |  |  |  |  |  |  |
+| 3.4.1 Données de paiement | – | – | X | – | X | – | – | X | X | X |
+
+Les collaborateurs de l’unité informatique compétente disposent des droits d’accès nécessaires à l’accomplissement des tâches qui leur sont confiées.
 
 Annexe 2
 
 (art. 11)
 
-# Système d’information servant au placement public (art. 83, al. 1<sup>bis</sup>, let. b, LACI): <br>données et droits d’accès
+# Système d’information servant au placement public <br>(art. 83, al. 1<sup>bis</sup>, let. b, LACI) – données et droits d’accès
 
-# 1. Abréviations
+## 1. Abréviations
 
 | AC Autorités chargées des contrôles relatifs à l’obligation d’annoncer les postes vacants |
 |---|
@@ -332,111 +342,82 @@ Annexe 2
 | AS Aide sociale |
 | AVS Assurance-vieillesse et survivants |
 | CCh Caisse de chômage |
-| CdC Centrale de compensation |
 | CII Collaboration interinstitutionnelle |
-| DC Direction consulaire du Département fédéral des affaires étrangères |
 | INTEMP Indemnité en cas d’intempéries |
 | MMT Mesures relatives au marché du travail |
 | REE Registre des entreprises et des établissements |
 | RHT Indemnité en cas de réduction de l’horaire de travail |
 | SI-PAC Système d’information servant au paiement de prestations de l’assurance-chômage |
 
-## 2. Données et droits d’accès
+## 2. Description des rôles
 
-Légendes:
+| Rôles | Description |
+|---|---|
+| ORP/LMMT/ACt | Collaborateurs des offices régionaux de placement (ORP), des Services de logistique des mesures relatives au marché du travail (LMMT) et de l’ACt |
+| Cch | Collaborateurs des caisses de chômage |
+| AS | Collaborateurs de l’aide sociale dans le cadre de la CII |
+| AI | Collaborateurs de l’assurance-invalidité dans le cadre de la CII |
+| AC | Collaborateurs des autorités chargées des contrôles relatifs à l’obligation d’annoncer les postes vacants |
 
-| T: Accès à tous les cas sur la base de droits de traitement |
-|---|
-| P: Accès aux propres cas sur la base de droits de traitement |
-| – Pas d’accès |
+## 3. Données et droits d’accès
 
-|  | ACt | AS dans le cadre de la CII | AI dans le cadre de CII | DC |
-|---|---|---|---|---|
-| Demandeurs d’emploi |  |  |  |  |
-| Nom, prénom, adresse, téléphone, télécopie, courriel, <br>date de naissance, sexe, état civil, nationalité, n<sup>o</sup> AVS <br>ou de sécurité sociale, numéro personnel, statut et autorisation <br>de séjour | T | P | P | T |
-| Date et lieu d’inscription, arrêt d’assignation, statut <br>professionnel et situation professionnelle, prestations perçues <br>ou aide aux chômeurs cantonale, autorités et personnes compétentes | T | P | P | T |
-| Qualifications professionnelles, compétences et expériences, curriculum vitæ, connaissances linguistiques | T | P | P | T |
-| Genre et volume de l’activité recherchée (disponibilité), <br>mobilité, permis de conduire, dernier employeur et branche <br>de l’entreprise | T | P | P | T |
-| Autorisation de transmettre les données | T | P | P | T |
-| Début, durée et montant du droit aux prestations d’assurance, délai-cadre, taux d’occupation, chômage de longue durée, CCh/office de paiement et interlocuteur, période de contrôle | P | – | – | P |
-| Date, heure et lieu des entretiens de conseil et de contrôle, <br>procès-verbaux des entretiens | P |  | P | P |
-| Employabilité, qualifications nécessaires, données SI-PAC <br>nécessaires pour la réinsertion, objectifs et actions de réinsertion, | P | P | P | P |
-| Conseil spécialisé assigné | P | P | P | P |
-| Assignations, interlocuteur, résultat des assignations | T | P | P | T |
-| Résultats des mises en relation | T | – | P | T |
-| Genre, durée et montant d’un gain intermédiaire; interlocuteur dans l’entreprise pendant le gain intermédiaire | P | P | P | P |
-| Genre, durée, lieu d’exécution et coûts d’une MMT (nom de la mesure, organisateur, début et fin, obligation de présence, responsable LMMT, groupes-cible, conditions préalables, lieu d’exécution, personne responsable), données du demandeur d’emploi nécessaires pour les MMT, données SI-PAC nécessaires pour les MMT | P | P | P | P |
-| Exportation de prestations | P | P | P | – |
-| Recherches de travail (période de contrôle, conseiller), <br>libération de l’obligation de présenter les recherches d’emploi | P | P | P | – |
-| Indications concernant le motif, le début et la durée des <br>sanctions, aptitude au placement | P | – | P | – |
-| Date et motif de désinscription, date de la prise du nouvel <br>emploi, nouveau canton de travail, activité économique et profession trouvée | P | P | P | P |
-
-|  | ACt | AS dans le cadre <br>de la CII | AI dans le cadre <br>de CII | DC | AC |
-|---|---|---|---|---|---|
-| Entreprises |  |  |  |  |  |
-| Nom, adresse, téléphone, télécopie, courriel, adresse Internet, branche, statut de la société, no de référence | T | P | T | T | – |
-| Données REE (numéro, adresse, téléphone, forme juridique, taille de l’entreprise, statut économique, langue de travail), données du registre du commerce | T | P | T | T | – |
-| Interlocuteur (fonction, position, langue, adresse, téléphone, fax, courriel) | T | P | T | T | – |
-| Accord de collaboration, activité commerciale, heures auxquelles l’entreprise est atteignable | T | P | T | T | – |
-| Groupe de professions employées | T | P | T | T | – |
-| Marche des affaires (période, postes, postes repourvus via l’ORP, indemnités en cas de RHT et INTEMP, nombre de demandeurs d’emploi occupés, subventions) | T | P | T | T | – |
-| Postes mis au concours, assignations, annonce et retrait de postes (motif, date), description des postes, conditions de travail (date d’entrée, durée, taux d’activité, salaire, lieu de travail), activité, <br>exigences des postes (qualifications, expérience, niveau de formation, diplôme), connaissances linguistiques requises, interlocuteur | T | P | T | T | – |
-| Confirmation de réception visée à l’art. 53*b*, al. 4, de l’ordonnance du 16 janvier 1991 sur le service de l’emploi[^16] (nom et adresse de l’entreprise) | – | – | – | – | T |
-| Résultats des mises en relation | T | – | T | T | – |
-| Début, durée et montant du droit aux prestations d’assurance, autorités et personnes compétentes, secteur d’exploitation, nombre de travailleurs concernés | T | – | – | – | – |
+Légendes: X Accès à tous les cas P Accès aux propres cas – Pas d’accès ORP/LMMT/ACt CCh AS AI Demandeurs d’emploi Nom, prénom, adresse, téléphone, télécopie, courriel, date de naissance, <br>sexe, état civil, nationalité, n<sup>o</sup> AVS ou de sécurité sociale, numéro personnel, <br>statut et autorisation de séjour X P P P Date et lieu d’inscription, arrêt d’assignation, statut professionnel et situation professionnelle, prestations perçues ou aide aux chômeurs cantonale, autorités et personnes compétentes X P P P Qualifications professionnelles, compétences et expériences, curriculum vitæ, connaissances linguistiques X – P P Genre et volume de l’activité recherchée (disponibilité), mobilité, permis de conduire, rayon d’activité, dernier employeur et branche de l’entreprise X P P P Autorisation de transmettre les données X – P P Début, durée et montant du droit aux prestations d’assurance, délai-cadre, taux d’occupation, chômage de longue durée, CCh/office de paiement et interlocuteur, période de contrôle P – – – Date, heure et lieu des entretiens de conseil et de contrôle, procès-verbaux des entretiens P – – P Employabilité, qualifications nécessaires, données SI-PAC nécessaires pour la réinsertion, objectifs et actions de réinsertion, P – P P Conseil spécialisé assigné P – P P Assignations, interlocuteur, résultat des assignations X – P P Résultats des mises en relation X – – P Genre, durée et montant d’un gain intermédiaire; interlocuteur dans l’entreprise pendant le gain intermédiaire P P – P Genre, durée, lieu d’exécution et coûts d’une MMT (nom de la mesure, organisateur, début et fin, obligation de présence, responsable LMMT, groupes-cible, conditions préalables, lieu d’exécution, personne responsable), données du demandeur d’emploi nécessaires pour les MMT, données SI-PAC nécessaires pour les MMT P P P P Exportation de prestations P – P P Recherches de travail (période de contrôle, conseiller), libération de l’obligation de présenter les recherches d’emploi P P P P Indications concernant le motif, le début et la durée des sanctions, aptitude au placement P P – P Date et motif de désinscription, date de la prise du nouvel emploi, nouvel employeur, nouveau canton de travail, activité économique et profession trouvée P P P P ORP/LMMT/ACt CCh AS AI AC Entreprises Nom, adresse, téléphone, télécopie, courriel, adresse Internet, branche, statut de la société, numéro de référence X P P X – Données REE (numéro, adresse, téléphone, forme juridique, taille de l’entreprise, statut économique, langue de travail), données du registre du commerce X P P X – Interlocuteur (fonction, position, langue, adresse, téléphone, télécopie, courriel) X – P X – Accord de collaboration, activité commerciale, heures auxquelles l’entreprise est atteignable X – P X – Groupe de professions employées X X P X – Marche des affaires (période, postes, postes repourvus via l’ORP, indemnités en cas de RHT et INTEMP, nombre de demandeurs d’emploi occupés, subventions) X – P X – Postes mis au concours, assignations, annonce et retrait de postes (motif, date), description des postes, conditions de travail (date d’entrée, durée, taux d’activité, salaire, lieu de travail), activité, exigences des postes (qualifications, expérience, niveau de formation, diplôme), connaissances linguistiques requises, interlocuteur X – P X – Confirmation de réception visée à l’art. 53b, al. 4, de l’ordonnance du 16 janvier 1991 sur le service de l’emploi[^22] (nom et adresse de l’entreprise) – – – – X Résultats des mises en relation X – - X – Début, durée et montant du droit aux prestations d’assurance, autorités et personnes compétentes, secteur d’exploitation, nombre de travailleurs concernés X X – – – Les collaborateurs de l’unité informatique compétente disposent des droits d’accès nécessaires à l’accomplissement des tâches qui leur sont confiées.
 
 Annexe 3
 
 (art. 20 et 25)
 
-# Plateformes d’accès aux services en ligne et du service de l’emploi (art. 83, al. 1<sup>bis</sup>, let. d et e, LACI): <br>opérations et droits d’accès
+# Plateformes d’accès aux services en ligne et du service de l’emploi <br>(art. 83, al. 1<sup>bis</sup>, let. d et e, LACI) – opérations et droits d’accès
 
-## 1 Abréviations
+## 1. Abréviations
 
 | MMT Mesures de marché du travail |
 |---|
 | ORP Office régional de placement |
+| DC Direction consulaire du Département fédéral des affaires étrangères |
 
 ## 2. Description des rôles
 
 | Rôles | Description |
 |---|---|
 | Anonyme | Utilisateurs sans compte d’accès pour la plateforme du service public de l’emploi |
-| DE | Demandeur d’emploi actif inscrit auprès de l’ORP ou personne assurée possédant un compte d’accès sur la plateforme <br>du service public de l’emploi |
-| Employeur | Employeur possédant un compte d’accès pour la plateforme du service public de l’emploi |
+| DE | Demandeurs d’emploi actif inscrit auprès de l’ORP ou des assurés possédant un compte d’accès sur la plateforme du service public de l’emploi |
+| BP | Bénéficiaires de prestations (assurés percevant des prestations de l’assurance-chômage – pouvant être en même temps DE) |
+| Employeurs | Employeurs possédant un compte d’accès pour la plateforme du service public de l’emploi |
 | APP | Agences de placement privées et entreprises de location de services (bailleurs de service) possédant un compte d’accès pour la plateforme du service public de l’emploi |
-| Admin système | Personne chargée du développement informatique et possédant un compte d’accès pour la plateforme du service public de l’emploi |
-| SPE | Collaborateur du service public de l’emploi possédant un compte d’accès pour la plateforme du service public de l’emploi |
-| Organisateur de MMT | Organisateur de MMT possédant un compte d’accès pour la plateforme du service public de l’emploi |
+| SPE | Collaborateurs du service public de l’emploi possédant un compte d’accès pour la plateforme du service public de l’emploi |
+| Organisateurs MMT | Organisateurs de MMT possédant un compte d’accès pour la plateforme du service public de l’emploi |
+| DC | Collaborateurs de la Direction consulaire du Département fédéral des affaires étrangères |
 
 ## 3. Opérations et droits d’accès
 
 Légendes:
 
-| X: Accès |
+| X Accès |
 |---|
 | – Pas d’accès |
 
-| Opérations | Rôles |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-|  | Anonyme | DE | Employeur | APP | Admin système | SPE | Organisateur de MMT |
-| Rechercher des candidats | X | X | X | X | X | X | X |
-| Voir les données personnelles <br>et de contact des candidats | – | – | – | X | X | – | – |
-| Contacter le candidat | – | – | X | X | – | – | – |
-| Annoncer un poste | X | – | X | X | – | – | – |
-| Gérer des postes | – | – | X | X | – | – | – |
-| Rechercher des emplois | X | X | X | X | X | X | X |
-| Accéder à des prestations liées <br>à la recherche d’emploi | – | X | X | X | X | X | X |
-| Accéder à l’avance en termes <br>d’information | – | X | – | – | X | X | – |
-| Saisir et transmettre les preuves <br>des recherches personnelles d’emploi | – | X | – | – | – | – | – |
-| Remettre le dossier de candidature | – | X | – | – | – | – | – |
-| Remettre les indications de l’ assuré | – | X | – | – | – | – | – |
-| Remettre le préavis de réduction <br>de l’horaire de travail | X | – | X | X | X | – | – |
-| Remettre la demande et le décompte d’indemnité en cas de réduction <br>de l’horaire de travail | – | – | X | X | – | – | – |
-| Inscription en vue du placement | X | – | – | – | – | – | – |
-| Consulter les données des décisions <br>(y compris certaines données des demandeurs d’emploi) | – | X | – | – | – | X | X |
-| Télécharger et téléverser des documents en lien avec des MMT | – | X | – | – | – | X | X |
-| Administrer le système | – | – | – | – | – | X | – |
+| Opérations | Rôles |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|
+|  | Anonyme | DE | BP | Employeurs | APP | SPE | Organisateurs MMT | DC |
+| Rechercher des candidats | X | X | X | X | X | X | X | X |
+| Voir les données personnelles et de contact des candidats | – | – | – | – | X | – | – | X |
+| Contacter le candidat | – | – | – | X | X | – | – | X |
+| Annoncer un poste | X | – | – | X | X | – | – | X |
+| Gérer des postes | – | – | – | X | X | – | – | X |
+| Rechercher des emplois | X | X | X | X | X | X | X | X |
+| Accéder à des prestations liées à la recherche d’emploi | – | X | X | X | X | X | X | X |
+| Accéder à l’avance aux informations | – | X | X | – | – | X | – | – |
+| Saisir et transmettre les preuves des recherches personnelles d’emploi | – | X | X | – | – | – | – | – |
+| Remettre le dossier de candidature | – | X | X | – | – | – | – | – |
+| Remettre le formulaire «indications de la personne assurée» | – | – | X | – | – | – | – | – |
+| Remettre le préavis de réduction de l’horaire de travail | – | – | – | X | X | – | – | X |
+| Remettre la demande et le décompte d’indemnité en cas de réduction de l’horaire de travail | – | – | – | X | X | – | – | X |
+| Inscription en vue du placement | X | – | – | – | – | – | – | – |
+| Consulter les données des décisions (y compris certaines données des demandeurs d’emploi) | – | X | X | – | – | X | X | – |
+| Télécharger et téléverser des documents en lien avec des MMT | – | X | X | – | – | X | X | – |
+
+Les collaborateurs de l’unité informatique compétente disposent des droits d’accès nécessaires à l’accomplissement des tâches qui leur sont confiées.
 
 [^1]: RS 837.0
 [^2]: RS 823.11
@@ -447,10 +428,16 @@ Légendes:
 [^7]: Nouvelle teneur selon l’annexe 2 ch. II 123 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^8]: RS 837.02
 [^9]: RS 152.1
-[^10]: Nouvelle teneur selon l’annexe de l’O du 26 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 333).
-[^11]: Nouvelle teneur selon l’annexe 3 ch. 22 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
-[^12]: RS 431.011
-[^13]: [RO 2016 4073]
-[^14]: [RO 2006 4547; 2011 533 annexe ch. 7; 2017 177; 2020 399, 815 annexe]
-[^15]: [RO 2017 5853]
-[^16]: RS 823.111
+[^10]: Nouvelle teneur selon l’annexe de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 814).
+[^11]: Nouvelle teneur selon l’annexe de l’O du 26 juin 2024, en vigueur depuis le 1er août 2024 (RO 2024 333).
+[^12]: Nouvelle teneur selon l’annexe 3 ch. 22 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^13]: RS 431.011
+[^14]: Introduite par l’annexe de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 814).
+[^15]: Nouvelle teneur selon l’annexe de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 814).
+[^16]: Nouvelle teneur selon l’annexe de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 814).
+[^17]: Nouvelle teneur selon l’annexe de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 814).
+[^18]: Nouvelle teneur selon l’annexe de l’O du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 814).
+[^19]: [RO 2016 4073]
+[^20]: [RO 2006 4547; 2011 533 annexe ch. 7; 2017 177; 2020 399, 815 annexe]
+[^21]: [RO 2017 5853]
+[^22]: RS 823.111
