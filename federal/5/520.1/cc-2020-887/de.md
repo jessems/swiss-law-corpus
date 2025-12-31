@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/887"
 title: "Bundesgesetz vom 20. Dezember 2019 über den Bevölkerungsschutz und den Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG)"
 short: "BZG"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2020-887-20250101-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2020-887-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über den Bevölkerungsschutz und den Zivilschutz
 
 (Bevölkerungs- und Zivilschutzgesetz, BZG)
 
-vom 20. Dezember 2019 (Stand am 1. Januar 2025)
+vom 20. Dezember 2019 (Stand am 1. Januar 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -85,6 +85,20 @@ Jede Person ist verpflichtet, die Alarmierungsanordnungen und die Verhaltensanwe
 
 <sup>2</sup> Der Bundesrat regelt, welche Massnahmen zum Schutz von Kulturgütern in den Bereichen Bauten und Einrichtung von Bauten im Hinblick auf Grossereignisse, Katastrophen, Notlagen und bewaffnete Konflikte getroffen werden müssen.
 
+<sup>2bis</sup>
+
+Er regelt im Bereich des koordinierten Sanitätsdiensts:
+
+- a. die Aus-, Weiter- und Fortbildung und die Forschung;
+- b. den Einsatz der Mittel der Stellen, die mit der Planung, der Vorbereitung und der Durchführung von sanitätsdienstlichen Massnahmen beauftragt sind.[^3]
+
+<sup>2ter</sup>
+
+Er regelt im Bereich der Koordination des Verkehrswesens:
+
+- a. welche Stellen mit der Planung, der Vorbereitung und der Durchführung von Massnahmen zur Ereignisbewältigung beauftragt sind;
+- b. die Anordnung und die Durchführung von vorrangigen Transporten im Personen- und Güterverkehr zur Ereignisbewältigung.[^4]
+
 <sup>3</sup> Er trifft Massnahmen zur Verstärkung des Bevölkerungsschutzes für den Fall von bewaffneten Konflikten.
 
 ###### Art. 7 Führung und Koordination
@@ -127,9 +141,11 @@ Das BABS ist zuständig für die Systeme:
 
 <sup>3</sup> Es betreibt weitere Systeme zur Verbreitung von Informationen und Verhaltensanweisungen.
 
+<sup>3bis</sup> Die Kantone betreiben Notfalltreffpunkte. Das BABS unterstützt sie bei der Koordination.[^5]
+
 <sup>4</sup> Der Bund betreibt ein Notfallradio.
 
-<sup>5</sup> Der Bund stellt sicher, dass die Systeme nach Absatz 1 Buchstaben b und c sowie die Absätze 2-4 auch für Menschen mit Behinderungen zugänglich sind.
+<sup>5</sup> Er stellt sicher, dass die Systeme nach den Absätzen 1 Buchstaben b und c sowie 2–4 auch für Menschen mit Behinderung zugänglich sind.[^6]
 
 <sup>6</sup>
 
@@ -167,13 +183,13 @@ Dieses ist insbesondere zuständig für:
 
 <sup>3</sup> Der Bund kann ABC-Einsatzorganisationen mit Einsatzmaterial unterstützen.
 
-<sup>4</sup> Er betreibt weitere spezialisierte Einsatzorganisationen ausserhalb des ABC-Bereichs und stellt diese im Ereignisfall den betroffenen Stellen zur Verfügung.
+<sup>4</sup> …[^7]
 
 <sup>5</sup> Der Bundesrat kann dem BABS Rechtsetzungskompetenzen übertragen zur Sicherstellung der Einsatzbereitschaft des vom Bund beschafften Materials.
 
 ###### Art. 13 Forschung und Entwicklung
 
-<sup>1</sup> Das BABS sorgt in Zusammenarbeit mit den Kantonen und weiteren Stellen für die Forschung und Entwicklung im Bevölkerungsschutz, insbesondere in den Bereichen der Gefährdungs- und Risikoanalyse, der technischen Entwicklung und der Bewältigung von Katastrophen und Notlagen.
+<sup>1</sup> Das BABS sorgt in Zusammenarbeit mit den Kantonen und weiteren Stellen für die Forschung und Entwicklung im Bevölkerungsschutz, insbesondere in den Bereichen der Gefährdungs- und Risikoanalyse, der technischen Entwicklung, der Notfall- und Katastrophenmedizin und der Bewältigung von Katastrophen und Notlagen.[^8]
 
 <sup>2</sup> Es arbeitet im Rahmen der Forschung und Entwicklung im Bevölkerungsschutz mit nationalen und internationalen Partnern zusammen.
 
@@ -201,7 +217,7 @@ Die Kantone sind für die folgenden Führungsaufgaben zuständig:
 
 ###### Art. 17 Wasseralarmsystem
 
-<sup>1</sup> Die Betreiberinnen von Stauanlagen mit einem Wasseralarmsystem nach Artikel 11 des Stauanlagengesetzes vom 1. Oktober 2010[^3] sorgen für die Erstellung, den Unterhalt und die Erneuerung der zum Wasseralarmsystem gehörenden baulichen Einrichtungen, die nicht Bestandteil des Systems nach Artikel 9 Absatz 2 dieses Gesetzes sind.
+<sup>1</sup> Die Betreiberinnen von Stauanlagen mit einem Wasseralarmsystem nach Artikel 11 des Stauanlagengesetzes vom 1. Oktober 2010[^9] sorgen für die Erstellung, den Unterhalt und die Erneuerung der zum Wasseralarmsystem gehörenden baulichen Einrichtungen, die nicht Bestandteil des Systems nach Artikel 9 Absatz 2 dieses Gesetzes sind.
 
 <sup>2</sup> Der Bundesrat regelt die technischen Anforderungen an die Wasseralarmsysteme und an die baulichen Einrichtungen sowie die Zuständigkeiten und Abläufe bei der Warnung und Alarmierung.
 
@@ -295,6 +311,8 @@ Der Bund koordiniert auf nationaler Ebene die Ausbildung der Angehörigen der Pa
 
 <sup>3</sup> Es stellt die Ausbildung für den Betrieb von Komponenten der Kommunikationssysteme im Bevölkerungsschutz sowie der Systeme zur Warnung der Behörden und zur Alarmierung und Information der Bevölkerung sicher.
 
+<sup>3bis</sup> Es kann Dritte mit der Durchführung von Aus-, Weiter- und Fortbildungen sowie Forschungstätigkeiten beauftragen.[^10]
+
 <sup>4</sup> Es kann mit den Kantonen, Dritten und zuständigen Behörden des grenznahen Auslands die Durchführung von weiteren Ausbildungen und Übungen vereinbaren.
 
 <sup>5</sup> Es kann weitere Ausbildungen im Bereich des Bevölkerungsschutzes anbieten.
@@ -367,7 +385,7 @@ Die Kantone und die betroffenen Dritten tragen die Kosten für:
 Der Bund trägt die Kosten für:
 
 - a. die eigenen Aufwendungen für die Forschung und Entwicklung (Art. 13);
-- b. die spezialisierten Einsatzorganisationen (Art. 12);
+- b.[^11] …
 - c. das Einsatzmaterial für die ABC-Einsatzorganisationen (Art. 12 Abs. 3);
 - d. die eigenen Aufwendungen in der Zusammenarbeit mit den Kantonen, den Partnerorganisationen sowie den Betreiberinnen kritischer Infrastrukturen (Art. 4).
 
@@ -408,8 +426,9 @@ Er kann zudem eingesetzt werden für:
 Nicht schutzdienstpflichtig ist, wer:
 
 - a. militär- oder zivildienstpflichtig ist;
-- b. die Rekrutenschule absolviert hat;
-- c. mindestens so viele Diensttage Militärdienst und Zivildienst geleistet hat, wie die Rekrutenschule dauert;
+- b.[^12] …
+- c.[^13] von einer medizinischen Untersuchungskommission für militärdienstuntauglich erklärt wurde und in diesem Zeitpunkt mindestens 166 Tage Ausbildungsdienst in der Armee geleistet hat;
+- c<sup>bis</sup>.[^14] aus der Zivildienstpflicht ausscheidet; ausgenommen sind Personen, die von der Vollzugsstelle des Bundes für den Zivildienst wegen einer gesundheitlichen Beeinträchtigung nach Artikel 11 Absatz 3 Buchstabe b des Zivildienstgesetzes vom 6. Oktober 1995[^15] vorzeitig aus dem Zivildienst entlassen wurden und in diesem Zeitpunkt insgesamt weniger als 166 Tage Ausbildungsdienst in der Armee oder Dienst im Zivildienst geleistet haben;
 - d. Wohnsitz im Ausland hat.
 
 <sup>3</sup> Der Bundesrat regelt die Ausnahmen für Auslandschweizer und Auslandschweizerinnen, die im grenznahen Ausland Wohnsitz haben (Abs. 2 Bst. d).
@@ -428,13 +447,11 @@ Folgende Personen müssen, solange sie ihre Funktion ausüben, keinen Schutzdien
 
 ###### Art. 31 Erfüllung und Dauer der Schutzdienstpflicht
 
-<sup>1</sup> Die Schutzdienstpflicht ist zwischen dem Tag, an dem die Person 18 Jahre alt wird, und dem Ende des Jahres, in dem sie 36 Jahre alt wird, zu erfüllen.
+<sup>1</sup> Die Schutzdienstpflicht beginnt in dem Jahr, in dem die Person die Grundausbildung begonnen hat, frühestens mit 18 Jahren, und endet spätestens am Ende des Jahres, in dem sie 40 Jahre alt wird.[^16]
 
-<sup>2</sup> Sie dauert zwölf Jahre.
+<sup>2</sup> Sie dauert maximal vierzehn Jahre oder 245 Diensttage. Es besteht kein Anspruch darauf, 245 Diensttage oder mehr als die jährliche Mindestdauer nach Artikel 53 Absatz 1 zu leisten. Im Militärdienst geleistete Diensttage werden angerechnet.[^17]
 
-<sup>3</sup> Sie beginnt mit dem Jahr, in dem die Grundausbildung absolviert wird, spätestens jedoch mit dem Jahr, in dem die Person 25 Jahre alt wird.
-
-<sup>4</sup> Sie ist nach insgesamt 245 geleisteten Diensttagen erfüllt. Es besteht kein Anspruch darauf, insgesamt 245 Diensttage zu leisten.
+<sup>3 und <sup>4</sup></sup> …[^18]
 
 <sup>5</sup> Für höhere Unteroffiziere und Offiziere dauert die Schutzdienstpflicht, unabhängig vom Beginn und den geleisteten Diensttagen, bis zum Ende des Jahres, in dem die Person 40 Jahre alt wird.
 
@@ -444,7 +461,7 @@ Folgende Personen müssen, solange sie ihre Funktion ausüben, keinen Schutzdien
 
 Der Bundesrat kann:
 
-- a. die Dauer der Schutzdienstpflicht auf höchstens 14 Jahre verlängern und einen späteren Beginn der Schutzdienstplicht anordnen, wobei die Schutzdienstpflicht spätestens in dem Jahr beginnen muss, in dem die Schutzdienstpflichtigen 23 Jahre alt werden;
+- a.[^19] …
 - b. aus der Schutzdienstpflicht entlassene Personen bis fünf Jahre nach ihrer Entlassung erneut der Schutzdienstpflicht unterstellen, um die Erhöhung des Zivilschutzbestandes namentlich im Falle eines bewaffneten Konfliktes zu ermöglichen.
 
 <sup>8</sup> Er kann die Schutzdienstpflicht auf Ersuchen eines von einer lange andauernden Katastrophe oder Notlage betroffenen Kantons um höchstens 100 Tage verlängern, sofern die Dienstpflicht aufgrund der Katastrophe oder Notlage für zu viele Schutzdienstpflichtige gleichzeitig endet und dadurch die Einsatzfähigkeit gefährdet ist.
@@ -470,17 +487,19 @@ Folgende Personen können freiwillig Schutzdienst leisten:
 
 <sup>4</sup> Sie werden frühestens nach drei Jahren Schutzdienst auf Gesuch hin aus der Schutzdienstpflicht entlassen. Auf begründetes Gesuch hin werden sie früher entlassen.
 
-<sup>5</sup> Sie werden von Amtes wegen aus der Schutzdienstpflicht entlassen, wenn sie eine Altersrente nach dem Bundesgesetz vom 20. Dezember 1946[^4] über die Alters- und Hinterlassenenversicherung beziehen.
+<sup>5</sup> Sie werden von Amtes wegen aus der Schutzdienstpflicht entlassen, wenn sie eine Altersrente nach dem Bundesgesetz vom 20. Dezember 1946[^20] über die Alters- und Hinterlassenenversicherung beziehen.
 
 ###### Art. 34 Rekrutierung
 
 <sup>1</sup> Die Rekrutierung dient zur Beurteilung der Schutzdiensttauglichkeit. Sie wird gemeinsam mit der Rekrutierung für die Armee durchgeführt.
 
+<sup>1bis</sup> Personen, die bei ihrer Einbürgerung älter als 24 sind, werden von den Kantonen spätestens in dem Jahr, in dem sie 30 Jahre alt werden, zur Rekrutierung für den Zivilschutz aufgeboten.[^21]
+
 <sup>2</sup>
 
 Für den Zivilschutz nicht rekrutiert werden Stellungspflichtige, die:
 
-- a. infolge eines Strafurteils nach Artikel 21 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^5] für die Armee untragbar sind; oder
+- a. infolge eines Strafurteils nach Artikel 21 Absatz 1 des Militärgesetzes vom 3. Februar 1995[^22] für die Armee untragbar sind; oder
 - b. den Anforderungen des Militärdiensts aus psychischen Gründen insofern nicht genügen, als sie Auffälligkeiten zeigen, die auf ein Gewaltpotenzial schliessen lassen.
 
 ###### Art. 35 Einteilung der Schutzdienstpflichtigen
@@ -489,9 +508,7 @@ Für den Zivilschutz nicht rekrutiert werden Stellungspflichtige, die:
 
 <sup>2</sup> Der Kanton, dem eine schutzdienstpflichtige Person zugeteilt ist, entscheidet über die Einteilung.
 
-<sup>3</sup> Schutzdienstpflichtige, die im Ausland Wohnsitz nehmen, werden im Personalpool erfasst. Sie können bei der Rückkehr in die Schweiz wieder eingeteilt werden, sofern sie noch schutzdienstpflichtig sind.
-
-<sup>4</sup> Die Kantone stellen nach ihren Möglichkeiten dem Bund geeignete Schutzdienstpflichtige zur Erfüllung seiner Aufgaben zur Verfügung. Bund und Kantone können dazu Leistungsvereinbarungen abschliessen.
+<sup>3 und <sup>4</sup></sup> …[^23]
 
 ###### Art. 36 Personalpool
 
@@ -528,15 +545,15 @@ Schutzdienstleistende haben Anspruch auf:
 
 ###### Art. 40 Erwerbsausfallentschädigung
 
-Schutzdienstleistende haben Anspruch auf Erwerbsausfallentschädigung nach dem Erwerbsersatzgesetz vom 25. September 1952[^6].
+Schutzdienstleistende haben Anspruch auf Erwerbsausfallentschädigung nach dem Erwerbsersatzgesetz vom 25. September 1952[^24].
 
-###### Art. 41 Wehrpflichtersatzabgabe
+###### Art. 41[^25] Wehrpflichtersatzabgabe
 
-Schutzdienstleistenden werden bei der Berechnung der Wehrpflichtersatzabgabe nach dem Bundesgesetz vom 12. Juni 1959[^7] über die Wehrpflichtersatzabgabe sämtliche im Rahmen ihrer Schutzdienstpflicht geleisteten Schutzdiensttage angerechnet, die besoldet sind.
+Schutzdienstpflichtigen und Personen, die freiwillig Schutzdienst leisten und ersatzabgabepflichtig sind, werden bei der Berechnung der Wehrpflichtersatzabgabe sämtliche geleisteten Schutzdiensttage angerechnet, die besoldet sind.
 
 ###### Art. 42 Versicherung
 
-<sup>1</sup> Schutzdienstleistende sind nach dem Bundesgesetz vom 19. Juni 1992[^8] über die Militärversicherung (MVG) versichert.
+<sup>1</sup> Schutzdienstleistende sind nach dem Bundesgesetz vom 19. Juni 1992[^26] über die Militärversicherung (MVG) versichert.
 
 <sup>2</sup> Das BABS erlässt Bestimmungen zur Verhütung von Unfällen und Gesundheitsschädigungen im Zivilschutz.
 
@@ -562,7 +579,7 @@ Die Schutzdienstleistungen nach den Artikeln 49–53 dürfen insgesamt 66 Tage p
 
 <sup>1</sup> Das Aufgebot für die Aus- und Weiterbildungsdienste nach den Artikeln 49–52 sowie für die Wiederholungskurse nach Artikel 53 erfolgt durch die Kantone. Die Kantone regeln das Aufgebot.
 
-<sup>2</sup> Das BABS regelt das Aufgebot für die Aus- und Weiterbildungsdienste nach Artikel 54 Absätze 2–4.
+<sup>2</sup> Das BABS erlässt Bestimmungen zum Aufgebot für Aus- und Weiterbildungsdienste nach Artikel 54 Absätze 2–4.[^27]
 
 <sup>3</sup> Das Aufgebot ist den Schutzdienstpflichtigen mindestens sechs Wochen vor Dienstbeginn zuzustellen.
 
@@ -582,7 +599,7 @@ Der Bundesrat kann die Schutzdienstpflichtigen aufbieten:
 
 <sup>3</sup> Die Kantone regeln das Verfahren des Aufgebots.
 
-<sup>4</sup> Das BABS regelt das Verfahren des Aufgebots für Schutzdienstpflichtige, die zur Erfüllung von Aufgaben nach Artikel 35 Absatz 4 zur Verfügung stehen.
+<sup>4</sup> …[^28]
 
 ###### Art. 47 Kontrollaufgaben
 
@@ -597,7 +614,7 @@ Das BABS kontrolliert, ob:
 
 <sup>3</sup> Werden die zeitlichen Obergrenzen nach den Artikeln 43 und 49-53 überschritten, so weist das BABS den betreffenden Kanton an, die Schutzdienstpflichtigen nicht aufzubieten, und informiert die Zentrale Ausgleichsstelle.
 
-<sup>4</sup> Das BABS führt die Kontrolle über die Schutzdienstpflichtigen, die zur Erfüllung von Aufgaben nach Artikel 35 Absatz 4 eingesetzt werden. Die Kontrolle erfolgt im PISA.
+<sup>4</sup> …[^29]
 
 <sup>5</sup> Der Bundesrat legt den Umfang der Kontrolle nach Absatz 1 fest. Er kann Regelungen administrativer und technischer Art betreffend die Benutzung des PISA erlassen.
 
@@ -611,17 +628,19 @@ Die Kantone sind für die Ausbildung zuständig, sofern in diesem Gesetz nichts 
 
 ###### Art. 49 Grundausbildung
 
-<sup>1</sup> Schutzdienstpflichtige, die nach der Rekrutierung eingeteilt werden, absolvieren die Grundausbildung frühestens ab dem Tag, an dem sie 18 Jahre alt werden, spätestens jedoch bis zum Ende des Jahres, in dem sie 25 Jahre alt werden.
+<sup>1</sup> Die Grundausbildung beginnt spätestens zwei Jahre nach der Rekrutierung für den Zivilschutz.[^30]
+
+<sup>1bis</sup> Personen, die nach der Vollendung ihres 24. Altersjahrs schutzdienstpflichtig werden, müssen die Grundausbildung innerhalb eines Jahres nach ihrer Einteilung im Zivilschutz beginnen.[^31]
+
+<sup>1ter</sup> Kann der Schutzdienstpflichtige die Frist des Beginns der Grundausbildung aus unvorhergesehenen Gründen nicht einhalten, so kann der Kanton diese verlängern. Der Schutzdienstpflichtige muss die Grundausbildung aber in jedem Fall spätestens in dem Jahr, in dem er 30 Jahre alt wird, beginnen.[^32]
 
 <sup>2</sup> Die Grundausbildung dauert 10–19 Tage.
 
 <sup>3</sup> Bei einer Umteilung können die Schutzdienstpflichtigen verpflichtet werden, im neuen Fachgebiet erneut eine Grundausbildung zu absolvieren. Die Kantone entscheiden über eine Umteilung.
 
-<sup>4</sup> Schutzdienstpflichtige, die nach der Rekrutierung nicht eingeteilt werden und ohne Grundausbildung im Personalpool erfasst sind, können bis zum Ende des Jahres, in dem sie 30 Jahre alt werden, zur Grundausbildung aufgeboten werden.
+<sup>4</sup> Leistet eine Person freiwillig Schutzdienst oder hat sie bereits die Rekrutenschule absolviert, so kann der Kanton bestimmen, ob und welche Teile der Grundausbildung sie absolvieren muss. Der Bundesrat regelt die Einzelheiten.[^33]
 
-<sup>5</sup> Personen, die bei ihrer Einbürgerung älter als 24 sind, werden von den Kantonen zur Rekrutierung angemeldet. Sie absolvieren die Grundausbildung bis spätestens zum Ende des Jahres, in dem sie 30 Jahre alt werden.
-
-<sup>6</sup> Personen, die freiwillig Schutzdienst leisten, absolvieren die Grundausbildung innerhalb von drei Jahren nach der Rekrutierung. Verfügt eine Person bereits über eine gleichwertige Ausbildung, so bestimmt der Kanton, ob sie die Grundausbildung absolvieren muss.
+<sup>5 und <sup>6</sup></sup> …[^34]
 
 ###### Art. 50 Zusatzausbildung
 
@@ -673,18 +692,13 @@ Es ist zuständig für:
 
 - a. die zentrale Führungsausbildung der Offiziere;
 - b. die Fachausbildung von Kadermitgliedern sowie von Spezialisten und Spezialistinnen;
-- c. die Ausbildung der Schutzdienstpflichtigen, die dem Bund zur Erfüllung der Aufgaben nach Artikel 35 Absatz 4 zur Verfügung stehen.
+- c.[^35] …
 
 <sup>3</sup> Es kann mit den Kantonen vereinbaren, Aus- und Weiterbildungen für sie durchzuführen.
 
 <sup>4</sup> Es kann Angehörigen von Partnerorganisationen sowie Stellen und Organisationen nach Artikel 3 die Teilnahme an seinem Ausbildungsangebot ermöglichen.
 
-<sup>5</sup>
-
-Es regelt:
-
-- a. die Inhalte der Zivilschutzausbildung;
-- b. die Voraussetzungen zur Verkürzung von Ausbildungsdiensten.
+<sup>5</sup> Es legt in Zusammenarbeit mit den Kantonen die Ziele und die Inhalte der Zivilschutzausbildung fest.[^36]
 
 ###### Art. 55 Ausbildung von Lehrpersonal
 
@@ -718,7 +732,7 @@ Es regelt:
 
 ###### Art. 59 Versicherung von Privatpersonen durch die Militärversicherung
 
-Wer bei einem Einsatz des Zivilschutzes als Privatperson zur Mithilfe verpflichtet wird, ist nach dem MVG[^9] versichert.
+Wer bei einem Einsatz des Zivilschutzes als Privatperson zur Mithilfe verpflichtet wird, ist nach dem MVG[^37] versichert.
 
 ## 5. Kapitel: Schutzbauten
 
@@ -820,7 +834,7 @@ Die Spitalträgerschaften sorgen für die Erstellung, die Ausrüstung, den Unter
 
 <sup>2</sup> Werden geschützte Sanitätsstellen oder geschützte Spitäler aufgehoben, so ist für die aufgehobenen Patientenplätze unter Berücksichtigung der Bedarfsplanung Ersatz zu gewährleisten.
 
-<sup>3</sup> Das BABS regelt das Verfahren zur Genehmigung der Aufhebung.
+<sup>3</sup> …[^38]
 
 ### 3. Abschnitt: Gemeinsame Bestimmungen
 
@@ -843,7 +857,7 @@ Der Bundesrat kann dem BABS im Bereich der Schutzbauten Rechtsetzungskompetenzen
 - a. der Projektierung, der Erstellung, der Ausrüstung, der Beschaffenheit, der Erneuerung, der Verwendung, des Unterhalts, der periodischen Kontrollen sowie der Aufhebung;
 - b. der Steuerung des Schutzraumbaus und der Zuweisungsplanung;
 - c. der Verwendung durch Dritte;
-- d. der Anforderungen an das Zulassungsverfahren für prüfpflichtige Komponenten.
+- d.[^39] …
 
 ## 6. Kapitel: Einsatzmaterial und Material für Schutzanlagen
 
@@ -856,13 +870,13 @@ Der Bund ist zuständig für die Beschaffung:
 - a. des standardisierten Materials des Zivilschutzes;
 - b. der Kommunikationsmittel des Zivilschutzes, einschliesslich der Endgeräte des mobilen Sicherheitsfunksystems;
 - c. der Ausrüstung und des Materials für die Schutzanlagen;
-- d. der persönlichen Ausrüstung und des Einsatzmaterials der Schutzdienstpflichtigen, die zur Erfüllung der Aufgaben nach Artikel 35 Absatz 4 zur Verfügung stehen.
+- d.[^40] …
 
 <sup>2</sup> Er kann in Absprache mit den Kantonen die Beschaffung des Einsatzmaterials und der persönlichen Ausrüstung der Schutzdienstpflichtigen übernehmen.
 
 <sup>3</sup> Der Bundesrat legt Art und Umfang des standardisierten Materials nach Absatz 1 Buchstabe a fest. Er kann Vorgaben zur Organisation, zur Ausbildung und zum Einsatz machen.
 
-<sup>4</sup> Er kann dem BABS Rechtsetzungskompetenzen übertragen zur Sicherstellung der Einsatzbereitschaft von Material und Ausrüstung nach Absatz 1.
+<sup>4</sup> …[^41]
 
 ## 7. Kapitel: Internationales Schutzzeichen und Ausweis des Zivilschutzes
 
@@ -879,7 +893,7 @@ Mit dem Schutzzeichen können auch gekennzeichnet werden:
 
 <sup>3</sup> Die Schutzdienstpflichtigen erhalten den Ausweis für das Personal des Zivilschutzes.
 
-<sup>4</sup> Die Gestaltung des Schutzzeichens und des Ausweises richtet sich nach dem Zusatzprotokoll vom 8. Juni 1977[^10] zu den Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer internationaler bewaffneter Konflikte.
+<sup>4</sup> Die Gestaltung des Schutzzeichens und des Ausweises richtet sich nach dem Zusatzprotokoll vom 8. Juni 1977[^42] zu den Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer internationaler bewaffneter Konflikte.
 
 ## 8. Kapitel: Haftung für Schäden
 
@@ -913,7 +927,7 @@ Mit dem Schutzzeichen können auch gekennzeichnet werden:
 
 ###### Art. 81 Festsetzung der Entschädigung
 
-<sup>1</sup> Bei der Festsetzung der Entschädigung gelten die Artikel 42, 43 Absätze 1 und 1<sup>bis</sup>, 44 Absatz 1, 45–47, 49 und 53 des Obligationenrechts (OR)[^11] sinngemäss.
+<sup>1</sup> Bei der Festsetzung der Entschädigung gelten die Artikel 42, 43 Absätze 1 und 1<sup>bis</sup>, 44 Absatz 1, 45–47, 49 und 53 des Obligationenrechts (OR)[^43] sinngemäss.
 
 <sup>2</sup> Bei der Haftung des Lehrpersonals oder der Schutzdienstpflichtigen werden ausserdem ihr Verhalten im Dienst, ihre finanziellen Verhältnisse und die Art des Dienstes berücksichtigt.
 
@@ -927,7 +941,7 @@ Mit dem Schutzzeichen können auch gekennzeichnet werden:
 
 ###### Art. 83 Verjährung
 
-<sup>1</sup> Schadenersatzansprüche gegenüber Bund, Kantonen oder Gemeinden nach den Artikeln 78 und 82 verjähren nach den Bestimmungen des OR[^12] über die unerlaubten Handlungen. Als Klage im Sinne von Artikel 135 Ziffer 2 OR gilt auch die schriftliche Geltendmachung des Schadenersatzanspruchs bei Bund, Kantonen oder Gemeinden.
+<sup>1</sup> Schadenersatzansprüche gegenüber Bund, Kantonen oder Gemeinden nach den Artikeln 78 und 82 verjähren nach den Bestimmungen des OR[^44] über die unerlaubten Handlungen. Als Klage im Sinne von Artikel 135 Ziffer 2 OR gilt auch die schriftliche Geltendmachung des Schadenersatzanspruchs bei Bund, Kantonen oder Gemeinden.
 
 <sup>2</sup> Der Anspruch von Bund, Kantonen oder Gemeinden auf Rückgriff nach Artikel 79 Absatz 1 verjährt innert drei Jahren seit der Anerkennung oder der rechtskräftigen Feststellung der Schadenersatzpflicht von Bund, Kantonen oder Gemeinden, jedenfalls aber mit Ablauf von zehn Jahren, bei Tötung eines Menschen oder bei Körperverletzung mit Ablauf von zwanzig Jahren, vom Tage an gerechnet, an welchem das schädigende Verhalten erfolgte oder aufhörte.
 
@@ -1021,7 +1035,7 @@ Der Bund trägt die Kosten für:
 - a. die Rekrutierung der Schutzdienstpflichtigen;
 - b. die gemäss diesem Gesetz von ihm durchzuführende Ausbildung und die dazu erforderliche Ausbildungsinfrastruktur;
 - c. Einsätze der Schutzdienstpflichtigen beim Aufgebot durch den Bundesrat;
-- d. Ausbildung, Einsätze und Kontrollführung der Schutzdienstpflichtigen, die zur Erfüllung von Aufgaben nach Artikel 35 Absatz 4 zur Verfügung stehen;
+- d.[^45] …
 - e. das Einsatzmaterial und das Material für die Schutzanlagen nach Artikel 76 Absatz 1;
 - f. Sold, Aufgebot, Reise, Verpflegung und Unterkunft der Schutzdienstpflichtigen bei Einsätzen zugunsten der Gemeinschaft auf nationaler Ebene;
 - g. die Verstärkung des Zivilschutzes bei bewaffneten Konflikten;
@@ -1074,29 +1088,29 @@ Die Kantone tragen diejenigen Kosten, die nach Artikel 91 nicht der Bund trägt,
 
 <sup>1</sup>
 
-Das BABS bearbeitet zur Erfüllung seiner Aufgaben im Rahmen der Rekrutierung (Art. 34) und der Kontrollaufgaben (Art. 47) die Personendaten der Schutzdienstpflichtigen im PISA. Es kann dabei folgende Daten bearbeiten:[^13]
+Das BABS bearbeitet zur Erfüllung seiner Aufgaben im Rahmen der Rekrutierung (Art. 34) und der Kontrollaufgaben (Art. 47) die Personendaten der Schutzdienstpflichtigen im PISA. Es kann dabei folgende Daten bearbeiten:[^46]
 
 - a. Daten über die Gesundheit;
-- b.[^14] Personendaten, die es erlauben, die Zuteilung der Grundfunktion oder das Kaderpotenzial abzuklären.
+- b.[^47] Personendaten, die es erlauben, die Zuteilung der Grundfunktion oder das Kaderpotenzial abzuklären.
 
 <sup>2</sup>
 
-Es bearbeitet die Personendaten der Kursteilnehmenden zur Durchführung der Ausbildungen im Veranstaltungsadministratorsystem. Es kann dabei folgende Daten bearbeiten:[^15]
+Es bearbeitet die Personendaten der Kursteilnehmenden zur Durchführung der Ausbildungen im Veranstaltungsadministratorsystem. Es kann dabei folgende Daten bearbeiten:[^48]
 
 - a. Daten über die Gesundheit;
-- b.[^16] Personendaten, die es erlauben, die Eignung für eine Kader- oder Spezialistenfunktion zu beurteilen.
+- b.[^49] Personendaten, die es erlauben, die Eignung für eine Kader- oder Spezialistenfunktion zu beurteilen.
 
 <sup>3</sup> Die Kantone können die Daten der Schutzdienstpflichtigen bearbeiten, soweit dies zur Erfüllung ihrer Aufgaben nach diesem Gesetz notwendig ist. Insbesondere können sie die für die Beurteilung der Fähigkeit einen bevorstehenden Dienst zu leisten notwendigen sanitätsdienstlichen Daten der Schutzdienstpflichtigen bearbeiten.
 
-<sup>4</sup> Die Daten nach Absatz 3 werden nach der Entlassung aus der Schutzdienstpflicht während fünf Jahren aufbewahrt und dann vernichtet.
+<sup>4</sup> …[^50]
 
-<sup>5</sup> …[^17]
+<sup>5</sup> …[^51]
 
 ###### Art. 94 Bekanntgabe von Daten
 
 <sup>1</sup> Die kontrollführenden Stellen der Kantone geben dem BABS die Daten über Schutzdienstpflichtige bekannt, die dieses zur Erfüllung der Aufgaben nach diesem Gesetz benötigt.
 
-<sup>2</sup> Sie geben der Militärversicherung die Daten über die schutzdienstpflichtigen Personen bekannt, die diese für die Erfüllung ihrer Aufgaben nach dem MVG[^18] benötigt.
+<sup>2</sup> Sie geben der Militärversicherung die Daten über die schutzdienstpflichtigen Personen bekannt, die diese für die Erfüllung ihrer Aufgaben nach dem MVG[^52] benötigt.
 
 <sup>3</sup> Das BABS kann den für die Ausbildung zuständigen Stellen der Kantone die Beurteilungen des Kader- oder Spezialistenpotenzials der an Ausbildungen des Bundes teilnehmenden Personen zur Verfügung stellen.
 
@@ -1132,13 +1146,13 @@ Die Aufhebung und die Änderung anderer Erlasse sind im Anhang geregelt.
 
 <sup>1</sup> Die Kantone stellen noch bis längstens vier Jahre nach Inkrafttreten dieses Gesetzes die Sirenen nach den Vorgaben des Bundes bereit (Art. 9 Abs. 2). Sie sorgen so lange für den Unterhalt und für die ständige Betriebsbereitschaft der Sirenen. Der Bund entschädigt die Kantone dafür mit höchstens 400 Franken pro Sirene und Jahr.
 
-<sup>1bis</sup> Die Kantone stellen noch längstens bis zum 31. Dezember 2028 die Sirenen nach den Vorgaben des Bundes bereit (Art. 9 Abs. 2). Sie sorgen so lange für den Unterhalt und für die ständige Betriebsbereitschaft der Sirenen. Der Bund entschädigt die Kantone dafür mit höchstens 600 Franken pro Sirene und Jahr.[^19]
+<sup>1bis</sup> Die Kantone stellen noch längstens bis zum 31. Dezember 2028 die Sirenen nach den Vorgaben des Bundes bereit (Art. 9 Abs. 2). Sie sorgen so lange für den Unterhalt und für die ständige Betriebsbereitschaft der Sirenen. Der Bund entschädigt die Kantone dafür mit höchstens 600 Franken pro Sirene und Jahr.[^53]
 
 <sup>2</sup> Der Bund kann den Kantonen die technische Nachrüstung ihrer beschafften Sendeanlagen des mobilen Sicherheitsfunksystems Typ Basisstation T-BS400e (Art. 18 und 23) mittels zinslosem Darlehen vorfinanzieren, sofern damit der Parallelbetrieb verkürzt werden kann und diese Lösung insgesamt wirtschaftlicher ist. Die Kantone zahlen die Vorfinanzierung bis spätestens 2028 zurück.
 
 <sup>3</sup> Die Kantone können vorsehen, dass sich für Schutzdienstpflichtige, die bei Inkrafttreten des Gesetzes bereits zwölf Jahre schutzdienstpflichtig waren oder 245 Diensttage geleistet haben, die Schutzdienstpflicht bis zum Ende des Jahres, in dem sie 40 Jahre alt werden, verlängert. Die Verlängerung der Schutzdienstpflicht darf nur vorgesehen werden, wenn sie zur Erhaltung des erforderlichen Bestandes notwendig und der Unterbestand eine Folge der Reduktion der Dienstpflichtdauer nach diesem Gesetz ist. Die Verlängerung der Schutzdienstpflicht ist bis längstens fünf Jahre nach Inkrafttreten dieses Gesetzes möglich.
 
-<sup>4</sup> Die Kantone reichen bis spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes dem BABS die Bedarfsplanung für die Schutzanlagen nach Artikel 68 ein. Der Bund richtet den jährlichen Pauschalbetrag bis sechs Jahre nach Inkrafttreten nach bisherigem Recht aus (Art. 71 Abs. 3 des Bevölkerungs- und Zivilschutzgesetzes vom 4. Oktober 2002[^20]). In diesen sechs Jahren werden keine Genehmigungen zur Aufhebung von Schutzanlagen nach Artikel 71 erteilt.
+<sup>4</sup> Die Kantone reichen bis spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes dem BABS die Bedarfsplanung für die Schutzanlagen nach Artikel 68 ein. Der Bund richtet den jährlichen Pauschalbetrag bis sechs Jahre nach Inkrafttreten nach bisherigem Recht aus (Art. 71 Abs. 3 des Bevölkerungs- und Zivilschutzgesetzes vom 4. Oktober 2002[^54]). In diesen sechs Jahren werden keine Genehmigungen zur Aufhebung von Schutzanlagen nach Artikel 71 erteilt.
 
 ###### Art. 100 Referendum und Inkrafttreten
 
@@ -1146,7 +1160,7 @@ Die Aufhebung und die Änderung anderer Erlasse sind im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2021[^21]
+Datum des Inkrafttretens: 1. Januar 2021[^55]
 
 Anhang
 
@@ -1156,34 +1170,68 @@ Anhang
 
 I
 
-Das Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002[^22] wird aufgehoben.
+Das Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002[^56] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^23]
+…[^57]
 
 [^1]: SR 101
 [^2]: BBl 2019 521
-[^3]: SR 721.101
-[^4]: SR 831.10
-[^5]: SR 510.10
-[^6]: SR 834.1
-[^7]: SR 661
-[^8]: SR 833.1
-[^9]: SR 833.1
-[^10]: SR 0.518.521
-[^11]: SR 220
-[^12]: SR 220
-[^13]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. 3 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^14]: Fassung gemäss Anhang 2 Ziff. 3 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^15]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. 3 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^16]: Fassung gemäss Anhang 2 Ziff. 3 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^17]: Aufgehoben durch Anhang Ziff. 17 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
-[^18]: SR 833.1
-[^19]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2028 (AS 2024 786; BBl 2024 1650).
-[^20]: AS 2003 4187
-[^21]: BRB vom 11. Nov. 2020
-[^22]: [AS 2003 4187, 4327; 2005 2881 Ziff. II Abs. 1 Bst. c; 2006 2197 Anhang Ziff. 47; 2009 6617 Anhang Ziff. 3; 2010 6015 Anhang Ziff. 4; 2011 5891; 2014 3545 Art. 23; 2015 187; 2016 4277 Anhang Ziff. 7; 2018 5343 Anhang Ziff. 7]
-[^23]: Die Änderungen können unter AS 2020 4995 konsultiert werden.
+[^3]: Eingefügt durch Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^4]: Eingefügt durch Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^5]: Eingefügt durch Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^6]: Fassung gemäss Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^7]: Aufgehoben durch Ziff. I des BG vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^8]: Fassung gemäss Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^9]: SR 721.101
+[^10]: Eingefügt durch Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^11]: Aufgehoben durch Ziff. I des BG vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^12]: Aufgehoben durch Ziff. I des BG vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^13]: Fassung gemäss Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^14]: Eingefügt durch Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^15]: SR 824.0
+[^16]: Fassung gemäss Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^17]: Fassung gemäss Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^18]: Aufgehoben durch Ziff. I des BG vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^19]: Aufgehoben durch Ziff. I des BG vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^20]: SR 831.10
+[^21]: Eingefügt durch Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^22]: SR 510.10
+[^23]: Aufgehoben durch Ziff. I des BG vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^24]: SR 834.1
+[^25]: Fassung gemäss Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^26]: SR 833.1
+[^27]: Fassung gemäss Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^28]: Aufgehoben durch Ziff. I des BG vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^29]: Aufgehoben durch Ziff. I des BG vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^30]: Fassung gemäss Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^31]: Eingefügt durch Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^32]: Eingefügt durch Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^33]: Fassung gemäss Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^34]: Aufgehoben durch Ziff. I des BG vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^35]: Aufgehoben durch Ziff. I des BG vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^36]: Fassung gemäss Ziff. I des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^37]: SR 833.1
+[^38]: Aufgehoben durch Ziff. I des BG vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^39]: Aufgehoben durch Ziff. I des BG vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^40]: Aufgehoben durch Ziff. I des BG vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^41]: Aufgehoben durch Ziff. I des BG vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^42]: SR 0.518.521
+[^43]: SR 220
+[^44]: SR 220
+[^45]: Aufgehoben durch Ziff. I des BG vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^46]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. 3 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^47]: Fassung gemäss Anhang 2 Ziff. 3 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^48]: Fassung des zweiten Satzes gemäss Anhang 2 Ziff. 3 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^49]: Fassung gemäss Anhang 2 Ziff. 3 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^50]: Aufgehoben durch Ziff. I des BG vom 21. März 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^51]: Aufgehoben durch Anhang Ziff. 17 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^52]: SR 833.1
+[^53]: Eingefügt durch Ziff. I des BG vom 20. Dez. 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2028 (AS 2024 786; BBl 2024 1650).
+[^54]: AS 2003 4187
+[^55]: BRB vom 11. Nov. 2020
+[^56]: [AS 2003 4187, 4327; 2005 2881 Ziff. II Abs. 1 Bst. c; 2006 2197 Anhang Ziff. 47; 2009 6617 Anhang Ziff. 3; 2010 6015 Anhang Ziff. 4; 2011 5891; 2014 3545 Art. 23; 2015 187; 2016 4277 Anhang Ziff. 7; 2018 5343 Anhang Ziff. 7]
+[^57]: Die Änderungen können unter AS 2020 4995 konsultiert werden.

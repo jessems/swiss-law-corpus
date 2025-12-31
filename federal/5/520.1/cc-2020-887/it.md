@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/887"
 title: "Legge federale del 20 dicembre 2019 sulla protezione della popolazione e sulla protezione civile (LPPC)"
 short: "LPPC"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2020-887-20250101-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/887/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-887-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione della popolazione<br>e sulla protezione civil
 
 (LPPC)
 
-del 20 dicembre 2019 (Stato 1° gennaio 2025)
+del 20 dicembre 2019 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -85,6 +85,20 @@ In caso di allarme, ognuno è tenuto a rispettare le misure ordinate dagli organ
 
 <sup>2</sup> Il Consiglio federale stabilisce le misure che devono essere adottate a protezione dei beni culturali nel settore delle costruzioni e delle relative installazioni nella prospettiva di eventi maggiori, catastrofi, situazioni d’emergenza e conflitti armati.
 
+<sup>2bis</sup>
+
+Nell’ambito del servizio sanitario coordinato il Consiglio federale disciplina:
+
+- a. la formazione universitaria, il perfezionamento professionale e l’aggiornamento permanente nonché la ricerca;
+- b. l’impiego dei mezzi degli organi incaricati di pianificare, preparare ed eseguire misure d’ordine sanitario.[^3]
+
+<sup>2ter</sup>
+
+Nell’ambito del coordinamento dei trasporti il Consiglio federale disciplina:
+
+- a. quali organi sono incaricati di pianificare, preparare ed eseguire misure per la gestione degli eventi;
+- b. le modalità con cui ordinare e svolgere i trasporti prioritari di persone e merci per la gestione degli eventi.[^4]
+
 <sup>3</sup> Il Consiglio federale adotta misure volte a rafforzare la protezione della popolazione in caso di conflitti armati.
 
 ###### Art. 7 Condotta e coordinamento
@@ -127,9 +141,11 @@ L’UFPP è competente per i sistemi di:
 
 <sup>3</sup> Gestisce altri sistemi per la diffusione di informazioni e istruzioni sul comportamento da adottare.
 
+<sup>3bis</sup> I Cantoni gestiscono punti di raccolta d’urgenza. L’UFPP li coadiuva nel coordinamento.[^5]
+
 <sup>4</sup> La Confederazione gestisce un canale radio di emergenza.
 
-<sup>5</sup> La Confederazione assicura che i sistemi di cui ai capoversi 1 lettere b e c nonché 2–4 siano accessibili anche alle persone con disabilità.
+<sup>5</sup> Assicura che i sistemi di cui ai capoversi 1 lettere b e c nonché 2–4 siano accessibili anche alle persone con disabilità.[^6]
 
 <sup>6</sup>
 
@@ -167,13 +183,13 @@ Il Laboratorio di Spiez è competente in particolare per:
 
 <sup>3</sup> La Confederazione può sostenere le organizzazioni d’intervento specializzate nel settore NBC fornendo loro materiale d’intervento.
 
-<sup>4</sup> Gestisce organizzazioni d’intervento specializzate in settori diversi dal settore NBC e in caso di evento le mette a disposizione degli organi coinvolti.
+<sup>4</sup> ...[^7]
 
 <sup>5</sup> Il Consiglio federale può delegare all’UFPP la competenza di emanare disposizioni volte a garantire la prontezza d’impiego del materiale acquisito dalla Confederazione.
 
 ###### Art. 13 Ricerca e sviluppo
 
-<sup>1</sup> L’UFPP assicura, in collaborazione con i Cantoni e altri enti, la ricerca e lo sviluppo nel settore della protezione della popolazione, segnatamente per quanto concerne l’analisi dei pericoli e dei rischi, lo sviluppo tecnico e la gestione di catastrofi e situazioni d’emergenza.
+<sup>1</sup> L’UFPP assicura, in collaborazione con i Cantoni e altri enti, la ricerca e lo sviluppo nel settore della protezione della popolazione, segnatamente per quanto concerne l’analisi dei pericoli e dei rischi, lo sviluppo tecnico, la medicina d’urgenza e di catastrofe e la gestione di catastrofi e situazioni d’emergenza.[^8]
 
 <sup>2</sup> Collabora con partner nazionali e internazionali nell’ambito della ricerca e dello sviluppo.
 
@@ -201,7 +217,7 @@ I Cantoni sono responsabili dei seguenti compiti di condotta:
 
 ###### Art. 17 Sistema d’allarme acqua
 
-<sup>1</sup> I gestori di impianti d’accumulazione dotati di un sistema d’allarme acqua ai sensi dell’articolo 11 della legge federale del 1° ottobre 2010[^3] sugli impianti di accumulazione provvedono alla realizzazione, alla manutenzione e al rimodernamento delle installazioni edilizie facenti parte del sistema d’allarme acqua, sempreché non siano parte integrante del sistema di cui all’articolo 9 capoverso 2 della presente legge.
+<sup>1</sup> I gestori di impianti d’accumulazione dotati di un sistema d’allarme acqua ai sensi dell’articolo 11 della legge federale del 1° ottobre 2010[^9] sugli impianti di accumulazione provvedono alla realizzazione, alla manutenzione e al rimodernamento delle installazioni edilizie facenti parte del sistema d’allarme acqua, sempreché non siano parte integrante del sistema di cui all’articolo 9 capoverso 2 della presente legge.
 
 <sup>2</sup> Il Consiglio federale disciplina le esigenze tecniche per i sistemi d’allarme acqua e per le installazioni edilizie nonché le competenze e le procedure per l’allerta e l’allarme.
 
@@ -295,6 +311,8 @@ La Confederazione coordina a livello nazionale l’istruzione dei membri delle o
 
 <sup>3</sup> Assicura l’istruzione nell’uso delle componenti dei sistemi di comunicazione nella protezione della popolazione e nell’uso dei sistemi per allertare le autorità e dare l’allarme e informare la popolazione.
 
+<sup>3bis</sup> Può incaricare terzi dello svolgimento di compiti nei campi della formazione universitaria, del perfezionamento professionale, dell’aggiornamento permanente e della ricerca.[^10]
+
 <sup>4</sup> Può convenire con i Cantoni, terzi e le competenti autorità delle zone limitrofe estere l’organizzazione di altri corsi d’istruzione ed esercitazioni.
 
 <sup>5</sup> Può offrire altri corsi d’istruzione nel settore della protezione della popolazione.
@@ -367,7 +385,7 @@ I Cantoni e i terzi coinvolti si assumono i costi:
 La Confederazione si assume i costi per:
 
 - a. la ricerca e lo sviluppo di sua competenza (art. 13);
-- b. le organizzazioni d’intervento specializzate (art. 12);
+- b.[^11] ...
 - c. il materiale d’intervento per le organizzazioni d’intervento specializzate nel settore NBC (art. 12 cpv. 3);
 - d. le attività di sua competenza nell’ambito della collaborazione con i Cantoni, le organizzazioni partner e i gestori di infrastrutture critiche (art. 4).
 
@@ -408,8 +426,9 @@ La protezione civile può inoltre essere chiamata a intervenire per:
 Non è tenuto a prestare servizio di protezione civile chi:
 
 - a. è tenuto a prestare servizio militare o servizio civile;
-- b. ha assolto la scuola reclute;
-- c. ha prestato un numero di giorni di servizio militare o servizio civile almeno equivalente alla durata della scuola reclute;
+- b.[^12] ...
+- c.[^13] è stato dichiarato inabile al servizio militare da una Commissione per la visita sanitaria dopo aver prestato almeno 166 giorni di servizio d’istruzione nell’esercito;
+- c<sup>bis</sup>.[^14] cessa di sottostare all’obbligo di prestare servizio civile; fanno eccezione le persone che l’organo federale preposto all’esecuzione del servizio civile ha licenziato anticipatamente dal servizio per motivi di salute conformemente all’articolo 11 capoverso 3 lettera b della legge del 6 ottobre 1995[^15] sul servizio civile e che fino a tale momento hanno prestato complessivamente meno di 166 giorni di servizio d’istruzione nell’esercito o di servizio civile;
 - d. è domiciliato all’estero.
 
 <sup>3</sup> Il Consiglio federale disciplina le eccezioni per i cittadini svizzeri domiciliati nelle zone limitrofe estere (cpv. 2 lett. d).
@@ -428,13 +447,11 @@ Finché esercitano la loro funzione, le seguenti persone sono esentate dall’ob
 
 ###### Art. 31 Adempimento e durata del servizio
 
-<sup>1</sup> L’obbligo di prestare servizio di protezione civile deve essere adempiuto tra il giorno in cui l’interessato compie i 18 anni e la fine dell’anno in cui compie i 36 anni.
+<sup>1</sup> L’obbligo di prestare servizio di protezione civile inizia nell’anno in cui la persona assoggettata ha iniziato l’istruzione di base, al più presto a 18 anni, e termina al più tardi alla fine dell’anno in cui compie 40 anni.[^16]
 
-<sup>2</sup> Dura dodici anni.
+<sup>2</sup> Dura al massimo 14 anni o 245 giorni di servizio. Non sussiste il diritto a prestare complessivamente 245 giorni di servizio o più del minimo annuo stabilito nell’articolo 53 capoverso 1. I giorni di servizio militare prestati sono computati.[^17]
 
-<sup>3</sup> Inizia nell’anno in cui l’interessato assolve l’istruzione di base, al più tardi tuttavia nell’anno in cui compie i 25 anni.
-
-<sup>4</sup> È adempiuto una volta che si sono prestati complessivamente 245 giorni di servizio. Non sussiste il diritto a prestare complessivamente 245 giorni di servizio.
+<sup>3 e <sup>4</sup></sup> ...[^18]
 
 <sup>5</sup> Per i sottufficiali superiori e gli ufficiali, l’obbligo di prestare servizio di protezione civile dura fino alla fine dell’anno in cui compiono i 40 anni, a prescindere dal suo inizio e dai giorni di servizio prestati.
 
@@ -444,7 +461,7 @@ Finché esercitano la loro funzione, le seguenti persone sono esentate dall’ob
 
 Il Consiglio federale può:
 
-- a. prolungare la durata dell’obbligo di prestare servizio di protezione civile sino a 14 anni al massimo e fissarne l’inizio al più tardi per l’anno in cui l’interessato compie i 23 anni;
+- a.[^19] ...
 - b. riassoggettare le persone congedate, fino a cinque anni dopo il loro congedo, all’obbligo di prestare servizio al fine di aumentare gli effettivi della protezione civile, segnatamente in caso di conflitto armato.
 
 <sup>8</sup> Può prolungare la durata dell’obbligo di prestare servizio di protezione civile di 100 giorni al massimo se lo chiede un Cantone colpito da una catastrofe o una situazione d’emergenza di lunga durata a causa della quale troppe persone tenute a prestare servizio di protezione civile (militi) raggiungono contemporaneamente la fine del loro obbligo di prestare servizio e la capacità d’intervento ne è pregiudicata.
@@ -470,17 +487,19 @@ Possono prestare volontariamente servizio di protezione civile:
 
 <sup>4</sup> Chi presta volontariamente servizio di protezione civile è prosciolto su domanda dall’obbligo di prestare servizio se ha prestato almeno tre anni di servizio. Su domanda motivata è prosciolto prima di tale termine.
 
-<sup>5</sup> Chi presta volontariamente servizio di protezione civile è prosciolto d’ufficio dall’obbligo di prestare servizio dal momento in cui percepisce una rendita di vecchiaia secondo la legge federale del 20 dicembre 1946[^4] sull’assicurazione per la vecchiaia e per i superstiti.
+<sup>5</sup> Chi presta volontariamente servizio di protezione civile è prosciolto d’ufficio dall’obbligo di prestare servizio dal momento in cui percepisce una rendita di vecchiaia secondo la legge federale del 20 dicembre 1946[^20] sull’assicurazione per la vecchiaia e per i superstiti.
 
 ###### Art. 34 Reclutamento
 
 <sup>1</sup> Il reclutamento serve all’apprezzamento dell’idoneità al servizio di protezione civile. L’esercito e la protezione civile eseguono congiuntamente il reclutamento.
 
+<sup>1bis</sup> Le persone naturalizzate dopo i 24 anni sono convocate dai Cantoni per il reclutamento nella protezione civile al più tardi nell’anno in cui compiono i 30 anni.[^21]
+
 <sup>2</sup>
 
 Non sono reclutate nella protezione civile le persone soggette all’obbligo di leva che:
 
-- a. risultano intollerabili per l’esercito a causa di una sentenza penale secondo l’articolo 21 capoverso 1 della legge militare del 3 febbraio 1995[^5];
+- a. risultano intollerabili per l’esercito a causa di una sentenza penale secondo l’articolo 21 capoverso 1 della legge militare del 3 febbraio 1995[^22];
 - b. non soddisfano le esigenze del servizio militare per motivi psichici, nella misura in cui presentano segni esteriori tali da far ritenere che siano potenzialmente violente.
 
 ###### Art. 35 Incorporazione dei militi
@@ -489,9 +508,7 @@ Non sono reclutate nella protezione civile le persone soggette all’obbligo di 
 
 <sup>2</sup> Il Cantone decide in merito all’incorporazione dei militi che gli sono assegnati.
 
-<sup>3</sup> I militi che trasferiscono il domicilio all’estero sono registrati nella riserva di personale. Se rientrano in Svizzera, possono essere reincorporati nella misura in cui siano ancora tenuti a prestare servizio di protezione civile.
-
-<sup>4</sup> Nel limite delle loro possibilità i Cantoni mettono a disposizione della Confederazione militi idonei per adempiere i compiti che rientrano nelle competenze della Confederazione. A tal fine la Confederazione e i Cantoni possono concludere convenzioni sulle prestazioni.
+<sup>3 e <sup>4</sup></sup> ...[^23]
 
 ###### Art. 36 Riserva di personale
 
@@ -528,15 +545,15 @@ Chi presta servizio di protezione civile ha diritto:
 
 ###### Art. 40 Indennità per perdita di guadagno
 
-Chi presta servizio di protezione civile ha diritto a un’indennità di perdita di guadagno conformemente alla legge del 25 settembre 1952[^6] sulle indennità di perdita di guadagno.
+Chi presta servizio di protezione civile ha diritto a un’indennità di perdita di guadagno conformemente alla legge del 25 settembre 1952[^24] sulle indennità di perdita di guadagno.
 
-###### Art. 41 Tassa d’esenzione dall’obbligo militare
+###### Art. 41[^25] Tassa d’esenzione dall’obbligo militare
 
-Per il calcolo della tassa d’esenzione dall’obbligo militare secondo la legge federale del 12 giugno 1959[^7] sulla tassa d’esenzione dall’obbligo militare, sono computati tutti i giorni di servizio prestati nell’ambito dell’obbligo di prestare servizio di protezione civile per i quali è previsto il versamento del soldo.
+Per il calcolo della tassa d’esenzione dall’obbligo militare, ai militi e alle persone che prestano servizio su base volontaria e sono assoggettate a tale tassa sono computati tutti i giorni di servizio di protezione civile prestati per i quali è previsto il versamento del soldo.
 
 ###### Art. 42 Assicurazione
 
-<sup>1</sup> Chi presta servizio di protezione civile è assicurato secondo la legge federale del 19 giugno 1992[^8] sull’assicurazione militare (LAM).
+<sup>1</sup> Chi presta servizio di protezione civile è assicurato secondo la legge federale del 19 giugno 1992[^26] sull’assicurazione militare (LAM).
 
 <sup>2</sup> L’UFPP emana disposizioni per la prevenzione di infortuni e danni alla salute nella protezione civile.
 
@@ -562,7 +579,7 @@ I servizi di protezione civile secondo gli articoli 49–53 non possono superare
 
 <sup>1</sup> La convocazione ai servizi d’istruzione e di perfezionamento secondo gli articoli 49–52 e ai corsi di ripetizione secondo l’articolo 53 è emessa dai Cantoni. Questi disciplinano le modalità di convocazione.
 
-<sup>2</sup> L’UFPP disciplina le modalità di convocazione ai servizi d’istruzione e di perfezionamento secondo l’articolo 54 capoversi 2–4.
+<sup>2</sup> L’UFPP emana le disposizioni concernenti la convocazione ai servizi d’istruzione e di perfezionamento secondo l’articolo 54 capoversi 2–4.[^27]
 
 <sup>3</sup> La convocazione è inviata al milite almeno sei settimane prima dell’inizio del servizio.
 
@@ -582,7 +599,7 @@ Il Consiglio federale può chiamare in servizio i militi nei casi seguenti:
 
 <sup>3</sup> I Cantoni disciplinano la procedura di chiamata.
 
-<sup>4</sup> L’UFPP disciplina la procedura di chiamata dei militi impiegati per adempiere i compiti di cui all’articolo 35 capoverso 4.
+<sup>4</sup> ...[^28]
 
 ###### Art. 47 Controlli
 
@@ -597,7 +614,7 @@ L’UFPP controlla se:
 
 <sup>3</sup> Se i limiti temporali massimi di cui agli articoli 43 e 49–53 sono superati, l’UFPP ordina al Cantone interessato di non chiamare in servizio i militi e informa l’Ufficio centrale di compensazione.
 
-<sup>4</sup> L’UFPP esegue i controlli relativi ai militi impiegati per adempiere i compiti di cui all’articolo 35 capoverso 4. I controlli sono eseguiti nel sistema PISA.
+<sup>4</sup> ...[^29]
 
 <sup>5</sup> Il Consiglio federale stabilisce l’entità dei controlli di cui al capoverso 1. Può emanare regolamenti di carattere amministrativo e tecnico sull’uso del sistema PISA.
 
@@ -611,17 +628,19 @@ I Cantoni sono competenti per l’istruzione, salvo che la presente legge dispon
 
 ###### Art. 49 Istruzione di base
 
-<sup>1</sup> I militi incorporati dopo il reclutamento assolvono l’istruzione di base al più presto dal giorno in cui compiono i 18 anni, ma al più tardi entro la fine dell’anno in cui compiono i 25 anni.
+<sup>1</sup> L’istruzione di base inizia al più tardi due anni dopo il reclutamento nella protezione civile.[^30]
+
+<sup>1bis</sup> Le persone assoggettate all’obbligo di prestare servizio di protezione civile dopo il compimento dei 24 anni iniziano l’istruzione di base entro un anno dalla loro incorporazione nella protezione civile. [^31]
+
+<sup>1ter</sup> Se, per motivi non prevedibili, un milite non può rispettare il termine previsto per l’inizio dell’istruzione di base, il Cantone ha la facoltà di prorogarlo. Il milite inizia in ogni caso l’istruzione di base al più tardi nell’anno in cui compie i 30 anni.[^32]
 
 <sup>2</sup> L’istruzione di base dura almeno 10 e al massimo 19 giorni.
 
 <sup>3</sup> In caso di cambiamento di incorporazione i militi possono essere obbligati ad assolvere nel nuovo settore ancora un’istruzione di base. I Cantoni decidono in merito ai cambiamenti d’incorporazione.
 
-<sup>4</sup> I militi che dopo il reclutamento vengono registrati nella riserva di personale senza incorporazione e senza istruzione di base possono essere chiamati ad assolvere tale istruzione entro la fine dell’anno in cui compiono i 30 anni.
+<sup>4</sup> Il Cantone può decidere se e in che misura le persone che prestano servizio volontariamente o che hanno assolto la scuola reclute devono assolvere l’istruzione di base. Il Consiglio federale disciplina i dettagli.[^33]
 
-<sup>5</sup> Le persone che al momento della naturalizzazione hanno 24 anni compiuti sono annunciate dai Cantoni per il reclutamento. Assolvono l’istruzione di base entro la fine dell’anno in cui compiono i 30 anni.
-
-<sup>6</sup> Chi presta volontariamente servizio di protezione civile assolve l’istruzione di base entro tre anni dal reclutamento. Qualora l’interessato disponga già di un’istruzione equivalente, il Cantone decide se deve assolvere l’istruzione di base.
+<sup>5 e <sup>6</sup></sup> ...[^34]
 
 ###### Art. 50 Istruzione complementare
 
@@ -673,18 +692,13 @@ Il Consiglio federale stabilisce le condizioni e la procedura di autorizzazione 
 
 - a. l’istruzione centralizzata alla condotta degli ufficiali;
 - b. l’istruzione tecnica dei quadri e degli specialisti;
-- c. l’istruzione dei militi impiegati per adempiere compiti di cui all’articolo 35 capoverso 4.
+- c.[^35] ...
 
 <sup>3</sup> L’UFPP può convenire con i Cantoni di svolgere corsi d’istruzione e di perfezionamento per loro conto.
 
 <sup>4</sup> Può permettere ai membri di organizzazioni partner nonché a enti e organizzazioni di cui all’articolo 3 di usufruire della sua offerta formativa.
 
-<sup>5</sup>
-
-Disciplina:
-
-- a. i contenuti dell’istruzione in materia di protezione civile;
-- b. le condizioni per abbreviare i servizi d’istruzione.
+<sup>5</sup> Stabilisce, in collaborazione con i Cantoni, gli obiettivi e i contenuti dell’istruzione in materia di protezione civile.[^36]
 
 ###### Art. 55 Istruzione di personale insegnante
 
@@ -718,7 +732,7 @@ Disciplina:
 
 ###### Art. 59 Copertura assicurativa di privati tramite l’assicurazione militare
 
-I privati chiamati a prestare aiuto nell’ambito di un intervento della protezione civile sono assicurati secondo la LAM[^9].
+I privati chiamati a prestare aiuto nell’ambito di un intervento della protezione civile sono assicurati secondo la LAM[^37].
 
 ## Capitolo 5: Costruzioni di protezione
 
@@ -820,7 +834,7 @@ Gli enti ospedalieri provvedono alla realizzazione, all’equipaggiamento, alla 
 
 <sup>2</sup> Se vengono soppressi centri sanitari protetti od ospedali protetti, la sostituzione dei posti letto soppressi dev’essere garantita in base alla pianificazione del fabbisogno.
 
-<sup>3</sup> L’UFPP disciplina la procedura di autorizzazione per la soppressione di impianti di protezione.
+<sup>3</sup> ...[^38]
 
 ### Sezione 3: Disposizioni comuni
 
@@ -843,7 +857,7 @@ Nell’ambito delle costruzioni di protezione, il Consiglio federale può delega
 - a. la progettazione, la realizzazione, l’equipaggiamento, la qualità, il rimodernamento, l’utilizzo, la manutenzione, i controlli periodici e la soppressione;
 - b. la gestione della costruzione di rifugi e la pianificazione dell’attribuzione;
 - c. l’utilizzo da parte di terzi;
-- d. le condizioni della procedura di omologazione per le componenti che devono essere omologate.
+- d.[^39] ...
 
 ## Capitolo 6: Materiale per gli interventi e per gli impianti di protezione
 
@@ -856,13 +870,13 @@ La Confederazione è responsabile dell’acquisizione:
 - a. del materiale standardizzato della protezione civile;
 - b. dei mezzi di comunicazione della protezione civile, compresi i terminali del sistema di radiocomunicazione mobile di sicurezza;
 - c. dell’equipaggiamento e del materiale per gli impianti di protezione;
-- d. dell’equipaggiamento personale e del materiale d’intervento dei militi impiegati per adempiere i compiti di cui all’articolo 35 capoverso 4.
+- d.[^40] ...
 
 <sup>2</sup> D’intesa con i Cantoni, la Confederazione può provvedere all’acquisizione dell’equipaggiamento personale e del materiale d’intervento dei militi.
 
 <sup>3</sup> Il Consiglio federale stabilisce il genere e la quantità del materiale standardizzato di cui al capoverso 1 lettera a. Può emanare direttive in materia di organizzazione, istruzione e intervento.
 
-<sup>4</sup> Può delegare all’UFPP la competenza di emanare disposizioni volte ad assicurare la prontezza d’impiego del materiale e dell’equipaggiamento di cui al capoverso 1.
+<sup>4</sup> ...[^41]
 
 ## Capitolo 7: Distintivo internazionale e carta d’identità della protezione civile
 
@@ -879,7 +893,7 @@ Possono inoltre essere contrassegnati con il distintivo:
 
 <sup>3</sup> Ai militi è rilasciata la carta d’identità per il personale della protezione civile.
 
-<sup>4</sup> Il distintivo e la carta d’identità sono conformi ai modelli che figurano nel Protocollo aggiuntivo dell’8 giugno 1977[^10] alle Convenzioni di Ginevra del 12 agosto 1949 sulla protezione delle vittime di conflitti armati internazionali.
+<sup>4</sup> Il distintivo e la carta d’identità sono conformi ai modelli che figurano nel Protocollo aggiuntivo dell’8 giugno 1977[^42] alle Convenzioni di Ginevra del 12 agosto 1949 sulla protezione delle vittime di conflitti armati internazionali.
 
 ## Capitolo 8: Responsabilità per danni
 
@@ -913,7 +927,7 @@ Possono inoltre essere contrassegnati con il distintivo:
 
 ###### Art. 81 Determinazione del risarcimento
 
-<sup>1</sup> L’ammontare del risarcimento è determinato, per analogia, in base agli articoli 42, 43 capoversi 1 e 1<sup>bis</sup>, 44 capoverso 1, 45–47, 49 e 53 del Codice delle obbligazioni (CO)[^11].
+<sup>1</sup> L’ammontare del risarcimento è determinato, per analogia, in base agli articoli 42, 43 capoversi 1 e 1<sup>bis</sup>, 44 capoverso 1, 45–47, 49 e 53 del Codice delle obbligazioni (CO)[^43].
 
 <sup>2</sup> In caso di responsabilità del personale insegnante della protezione civile o di militi è inoltre tenuto conto del loro comportamento in servizio, delle loro condizioni finanziarie e del tipo di servizio.
 
@@ -927,7 +941,7 @@ Possono inoltre essere contrassegnati con il distintivo:
 
 ###### Art. 83 Prescrizione
 
-<sup>1</sup> Il diritto al risarcimento nei confronti della Confederazione, di un Cantone o di un Comune secondo gli articoli 78 e 82 si prescrive secondo le disposizioni del CO[^12] sugli atti illeciti. È considerata azione ai sensi dell’articolo 135 numero 2 CO anche la richiesta scritta di risarcimento presentata alla Confederazione, al Cantone o al Comune.
+<sup>1</sup> Il diritto al risarcimento nei confronti della Confederazione, di un Cantone o di un Comune secondo gli articoli 78 e 82 si prescrive secondo le disposizioni del CO[^44] sugli atti illeciti. È considerata azione ai sensi dell’articolo 135 numero 2 CO anche la richiesta scritta di risarcimento presentata alla Confederazione, al Cantone o al Comune.
 
 <sup>2</sup> Il diritto di regresso della Confederazione, di un Cantone o di un Comune secondo l’articolo 79 capoverso 1 si prescrive in tre anni dal riconoscimento o dall’accertamento con forza di giudicato della responsabilità della Confederazione, del Cantone o del Comune, ma comunque in dieci anni o, in caso di morte di una persona o di lesione corporale, in 20 anni dal giorno in cui il fatto dannoso è stato commesso o è cessato.
 
@@ -1021,7 +1035,7 @@ La Confederazione si assume i costi per:
 - a. il reclutamento dei militi;
 - b. l’istruzione da essa organizzata in virtù della presente legge e l’infrastruttura necessaria a questo scopo;
 - c. gli interventi dei militi in caso di chiamata da parte del Consiglio federale;
-- d. l’istruzione, gli interventi e i controlli dei militi impiegati per adempiere i compiti di cui all’articolo 35 capoverso 4;
+- d.[^45] ...
 - e. il materiale d’intervento e il materiale per gli impianti di protezione secondo l’articolo 76 capoverso 1;
 - f. il soldo, la convocazione, il trasporto, il vitto e l’alloggio dei militi per gli interventi di pubblica utilità a livello nazionale;
 - g. il rinforzo della protezione civile in caso di conflitto armato;
@@ -1074,29 +1088,29 @@ I Cantoni si assumono i costi non assunti dalla Confederazione secondo l’artic
 
 <sup>1</sup>
 
-Per adempiere i suoi compiti nel quadro del reclutamento (art. 34) e dei controlli (art. 47), l’UFPP tratta i dati personali riguardanti i militi nel sistema PISA. A tal fine può trattare i seguenti dati:[^13]
+Per adempiere i suoi compiti nel quadro del reclutamento (art. 34) e dei controlli (art. 47), l’UFPP tratta i dati personali riguardanti i militi nel sistema PISA. A tal fine può trattare i seguenti dati:[^46]
 
 - a. dati concernenti la salute;
-- b.[^14] dati personali che permettono di valutare l’attribuzione della funzione di base o il potenziale per funzioni di quadro.
+- b.[^47] dati personali che permettono di valutare l’attribuzione della funzione di base o il potenziale per funzioni di quadro.
 
 <sup>2</sup>
 
-Per organizzare i servizi d’istruzione, l’UFPP tratta i dati personali riguardanti i partecipanti ai corsi in un apposito sistema di gestione. A tal fine può trattare i seguenti dati:[^15]
+Per organizzare i servizi d’istruzione, l’UFPP tratta i dati personali riguardanti i partecipanti ai corsi in un apposito sistema di gestione. A tal fine può trattare i seguenti dati:[^48]
 
 - a. dati concernenti la salute;
-- b.[^16] dati personali che permettono di valutare il potenziale per funzioni di quadro o di specialista.
+- b.[^49] dati personali che permettono di valutare il potenziale per funzioni di quadro o di specialista.
 
 <sup>3</sup> Se necessario per l’adempimento dei loro compiti secondo la presente legge, i Cantoni possono trattare i dati personali riguardanti i militi. In particolare, possono trattare i dati sanitari riguardanti i militi necessari per la valutazione dell’idoneità a prestare un servizio imminente.
 
-<sup>4</sup> Dopo il proscioglimento dall’obbligo di prestare servizio di protezione civile, i dati di cui al capoverso 3 sono conservati per cinque anni e poi distrutti.
+<sup>4</sup> ...[^50]
 
-<sup>5</sup> ...[^17]
+<sup>5</sup> ...[^51]
 
 ###### Art. 94 Comunicazione di dati
 
 <sup>1</sup> Gli organi cantonali addetti ai controlli comunicano all’UFPP i dati riguardanti i militi di cui lo stesso necessita per l’adempimento dei compiti secondo la presente legge.
 
-<sup>2</sup> Comunicano all’assicurazione militare i dati riguardanti i militi di cui la stessa necessita per adempiere i suoi compiti secondo la LAM[^18].
+<sup>2</sup> Comunicano all’assicurazione militare i dati riguardanti i militi di cui la stessa necessita per adempiere i suoi compiti secondo la LAM[^52].
 
 <sup>3</sup> L’UFPP può mettere a disposizione degli organi cantonali responsabili dell’istruzione le valutazioni del potenziale per funzioni di quadro o di specialista dei partecipanti ai servizi d’istruzione della Confederazione.
 
@@ -1132,13 +1146,13 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>1</sup> I Cantoni continuano ad approntare le sirene secondo quanto disposto dalla Confederazione (art. 9 cpv. 2) per quattro anni al massimo dall’entrata in vigore della presente legge. Durante tale periodo provvedono alla loro manutenzione e permanente prontezza d’impiego. A tal fine la Confederazione versa ai Cantoni un’indennità annua pari a 400 franchi al massimo per sirena.
 
-<sup>1bis</sup> I Cantoni continuano ad approntare le sirene secondo quanto disposto dalla Confederazione (art. 9 cpv. 2) al massimo sino al 31 dicembre 2028. Durante tale periodo provvedono alla loro manutenzione e permanente prontezza d’impiego. A tal fine la Confederazione versa ai Cantoni un’indennità annua pari a 600 franchi al massimo per sirena.[^19]
+<sup>1bis</sup> I Cantoni continuano ad approntare le sirene secondo quanto disposto dalla Confederazione (art. 9 cpv. 2) al massimo sino al 31 dicembre 2028. Durante tale periodo provvedono alla loro manutenzione e permanente prontezza d’impiego. A tal fine la Confederazione versa ai Cantoni un’indennità annua pari a 600 franchi al massimo per sirena.[^53]
 
 <sup>2</sup> La Confederazione può prefinanziare mediante mutui senza interessi l’ammodernamento tecnico degli impianti di trasmissione del sistema di radiocomunicazione mobile di sicurezza del tipo stazione base T-BS400e (art. 18 e 23) acquistati dai Cantoni, a condizione che tale soluzione consenta di abbreviare l’esercizio parallelo e risulti complessivamente più economica. I Cantoni restituiscono il prefinanziamento entro il 2028.
 
 <sup>3</sup> I Cantoni possono disporre che, per le persone le quali all’entrata in vigore della presente legge sono già state soggette all’obbligo di prestare servizio di protezione civile per 12 anni oppure hanno già prestato 245 giorni di servizio, l’obbligo di prestare servizio sia prolungato sino alla fine dell’anno in cui compiono i 40 anni. Il prolungamento può essere disposto soltanto se necessario per mantenere l’effettivo richiesto e se la carenza di militi è una conseguenza della riduzione della durata del servizio prevista dalla presente legge. Il prolungamento è ammesso soltanto nei cinque anni successivi all’entrata in vigore della presente legge.
 
-<sup>4</sup> I Cantoni sottopongono all’UFPP la pianificazione del fabbisogno di impianti di protezione secondo l’articolo 68 entro cinque anni dall’entrata in vigore della presente legge. La Confederazione versa il contributo forfettario annuale secondo il diritto previgente (art. 71 cpv. 3 della legge federale del 4 ottobre 2002[^20] sulla protezione della popolazione e sulla protezione civile) per sei anni dall’entrata in vigore della presente legge. In questi sei anni non sono concesse autorizzazioni per la soppressione di impianti di protezione secondo l’articolo 71 della presente legge.
+<sup>4</sup> I Cantoni sottopongono all’UFPP la pianificazione del fabbisogno di impianti di protezione secondo l’articolo 68 entro cinque anni dall’entrata in vigore della presente legge. La Confederazione versa il contributo forfettario annuale secondo il diritto previgente (art. 71 cpv. 3 della legge federale del 4 ottobre 2002[^54] sulla protezione della popolazione e sulla protezione civile) per sei anni dall’entrata in vigore della presente legge. In questi sei anni non sono concesse autorizzazioni per la soppressione di impianti di protezione secondo l’articolo 71 della presente legge.
 
 ###### Art. 100 Referendum ed entrata in vigore
 
@@ -1146,7 +1160,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2021[^21]
+Data dell’entrata in vigore: 1° gennaio 2021[^55]
 
 Allegato
 
@@ -1156,34 +1170,68 @@ Allegato
 
 I
 
-La legge federale del 4 ottobre 2002[^22] sulla protezione della popolazione e sulla protezione civile è abrogata.
+La legge federale del 4 ottobre 2002[^56] sulla protezione della popolazione e sulla protezione civile è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^23]
+...[^57]
 
 [^1]: RS 101
 [^2]: FF 2019 477
-[^3]: RS 721.101
-[^4]: RS 831.10
-[^5]: RS 510.10
-[^6]: RS 834.1
-[^7]: RS 661
-[^8]: RS 833.1
-[^9]: RS 833.1
-[^10]: RS 0.518.521
-[^11]: RS 220
-[^12]: RS 220
-[^13]: Nuovo testo del per. giusta l’all. 2 n. 3 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^14]: Nuovo testo giusta l’all. 2 n. 3 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^15]: Nuovo testo del per. giusta l’all. 2 n. 3 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^16]: Nuovo testo giusta l’all. 2 n. 3 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^17]: Abrogato dall’all. n. 17 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
-[^18]: RS 833.1
-[^19]: Introdotto dalla cifra I della LF del 20 dic. 2024, vigore il 1° gen. 2025 al 31 dic. 2028 (RU 2024 786; FF 2024 1650).
-[^20]: RU 2003 4187
-[^21]: DCF dell’11 nov. 2020.
-[^22]: [RU 2003 4187, 4327; 2005 2881 cifra II cpv. 1 lett. c; 2006 2197 all. n. 47; 2009 6617 all. n. 3; 2010 6015 all. n. 4; 2011 5891; 2014 3545 art. 23; 2015 187; 2016 4277 all. n. 7; 2018 5343 all. n. 7]
-[^23]: Le mod. possono essere consultate alla RU 2020 4995.
+[^3]: Introdotto dalla cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^4]: Introdotto dalla cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^5]: Introdotto dalla cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^6]: Nuovo testo giusta la cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^7]: Abrogato dalla cifra I della LF del 21 mar. 2025, con effetto dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^8]: Nuovo testo giusta la cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^9]: RS 721.101
+[^10]: Introdotto dalla cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^11]: Abrogata dalla cifra I della LF del 21 mar. 2025, con effetto dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^12]: Abrogata dalla cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^13]: Nuovo testo giusta la cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^14]: Introdotta dalla cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^15]: RS 824.0
+[^16]: Nuovo testo giusta la cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^17]: Nuovo testo giusta la cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^18]: Abrogati dalla cifra I della LF del 21 mar. 2025, con effetto dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^19]: Abrogata dalla cifra I della LF del 21 mar. 2025, con effetto dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^20]: RS 831.10
+[^21]: Introdotto dalla cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^22]: RS 510.10
+[^23]: Abrogati dalla cifra I della LF del 21 mar. 2025, con effetto dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^24]: RS 834.1
+[^25]: Nuovo testo giusta la cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^26]: RS 833.1
+[^27]: Nuovo testo giusta la cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^28]: Abrogato dalla cifra I della LF del 21 mar. 2025, con effetto dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^29]: Abrogato dalla cifra I della LF del 21 mar. 2025, con effetto dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^30]: Nuovo testo giusta la cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^31]: Introdotto dalla cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^32]: Introdotto dalla cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^33]: Nuovo testo giusta la cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^34]: Abrogati dalla cifra I della LF del 21 mar. 2025, con effetto dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^35]: Abrogata dalla cifra I della LF del 21 mar. 2025, con effetto dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^36]: Nuovo testo giusta la cifra I della LF del 21 mar. 2025, in vigore dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^37]: RS 833.1
+[^38]: Abrogato dalla cifra I della LF del 21 mar. 2025, con effetto dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^39]: Abrogata dalla cifra I della LF del 21 mar. 2025, con effetto dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^40]: Abrogata dalla cifra I della LF del 21 mar. 2025, con effetto dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^41]: Abrogato dalla cifra I della LF del 21 mar. 2025, con effetto dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^42]: RS 0.518.521
+[^43]: RS 220
+[^44]: RS 220
+[^45]: Abrogata dalla cifra I della LF del 21 mar. 2025, con effetto dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^46]: Nuovo testo del per. giusta l’all. 2 n. 3 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^47]: Nuovo testo giusta l’all. 2 n. 3 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^48]: Nuovo testo del per. giusta l’all. 2 n. 3 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^49]: Nuovo testo giusta l’all. 2 n. 3 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^50]: Abrogato dalla cifra I della LF del 21 mar. 2025, con effetto dal 1° gen. 2026 (RU 2025 703; FF 2024 1216).
+[^51]: Abrogato dall’all. n. 17 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), con effetto dal 1° gen. 2022 (RU 2021 758; FF 2019 6043).
+[^52]: RS 833.1
+[^53]: Introdotto dalla cifra I della LF del 20 dic. 2024, vigore il 1° gen. 2025 al 31 dic. 2028 (RU 2024 786; FF 2024 1650).
+[^54]: RU 2003 4187
+[^55]: DCF dell’11 nov. 2020.
+[^56]: [RU 2003 4187, 4327; 2005 2881 cifra II cpv. 1 lett. c; 2006 2197 all. n. 47; 2009 6617 all. n. 3; 2010 6015 all. n. 4; 2011 5891; 2014 3545 art. 23; 2015 187; 2016 4277 all. n. 7; 2018 5343 all. n. 7]
+[^57]: Le mod. possono essere consultate alla RU 2020 4995.
