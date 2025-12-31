@@ -4,8 +4,8 @@ sr: "412.101.221.87"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/816"
 title: "Ordonnance du SEFRI du 15 octobre 2012 sur la formation professionnelle initiale de praticienne forestière/praticien forestier avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/816/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2012-816-20240401-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/816/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-816-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de praticienne forestière/praticien forestier avec attestation fédérale de formation professionnelle (AFP)[^1]*
 
-du 15 octobre 2012 (État le 1<sup>er</sup> avril 2024)
+du 15 octobre 2012 (État le 1<sup>er</sup> janvier 2026)
 
 | 19103 | Praticienne forestière AFP/Praticien forestier AFP Forstpraktikerin EBA/Forstpraktiker EBA Addetta selvicoltrice CFP/Addetto selvicoltore CFP |
 |---|---|
@@ -132,7 +132,7 @@ Le plan de formation:
 
 ###### Art. 9 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -143,7 +143,7 @@ Sont réputées remplir les exigences minimales posées aux formateurs au sens d
 - a. les forestiers-bûcherons CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les forestiers-bûcherons justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation.
 
-###### Art. 11 Nombre maximal de personnes en formation[^12]
+###### Art. 11 Nombre maximal de personnes en formation[^13]
 
 <sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
 
@@ -184,7 +184,7 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 - c.
   dans un cadre autre que celui d’une filière de formation réglementée et qui:
   - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
-  - 2. a effectué 2 ans au minimum de cette expérience professionnelle dans le domaine d’activité des praticiens forestiers AFP, et[^13]
+  - 2. a effectué 2 ans au minimum de cette expérience professionnelle dans le domaine d’activité des praticiens forestiers AFP, et[^14]
   - 3. rend crédible son aptitude à satisfaire aux exigences de l’examen final (art. 17).
 
 ###### Art. 16 Objet des procédures de qualification
@@ -199,7 +199,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 10 à 12 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 2 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit des examens écrit et oral. L’examen oral dure une heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^14].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^15] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^16].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -228,7 +228,7 @@ La note d’expérience correspond à la moyenne, arrondie à la première déci
 - a. l’enseignement des connaissances professionnelles;
 - b. les cours interentreprises.
 
-<sup>4</sup> La note de l’enseignement des connaissances professionnelles résulte de la moyenne, arrondie à une note entière ou à une demi-note, des quatre notes correspondantes des bulletins semestriels[^15].
+<sup>4</sup> La note de l’enseignement des connaissances professionnelles résulte de la moyenne, arrondie à une note entière ou à une demi-note, des quatre notes correspondantes des bulletins semestriels[^17].
 
 <sup>5</sup> La note des cours interentreprises correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes des contrôles de compétence.
 
@@ -267,7 +267,7 @@ Si l’attestation a été obtenue par le biais de la procédure de qualificatio
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 20, al. 1, la note d’expérience.
 
-# Section 10 Développement de la qualité et organisation[^16]
+# Section 10 Développement de la qualité et organisation[^18]
 
 ###### Art. 22 Commission suisse pour le développement de la profession et la qualité des métiers de la forêt
 
@@ -301,7 +301,7 @@ Elle est chargée des tâches suivantes:
 
 <sup>2</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 15 à 21) entrent en vigueur le 1<sup>er</sup> janvier 2015.
 
-<sup>3</sup> Les modifications du 6 juillet 2015 entrent en vigueur le 1<sup>er</sup> août 2015[^17].
+<sup>3</sup> Les modifications du 6 juillet 2015 entrent en vigueur le 1<sup>er</sup> août 2015[^19].
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 412.10
@@ -313,10 +313,12 @@ Elle est chargée des tâches suivantes:
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
 [^9]: Version du 6 juil. 2015, en vigueur depuis le 1er août 2015.
 [^10]: Nouvelle teneur selon le ch. III 28 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^11]: RS 412.101.241
-[^12]: Version du 6 juil. 2015, en vigueur depuis le 1er août 2015.
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: RS 412.101.241
 [^13]: Version du 6 juil. 2015, en vigueur depuis le 1er août 2015.
-[^14]: RS 412.101.241
-[^15]: Version du 6 juil. 2015, en vigueur depuis le 1er août 2015.
-[^16]: Version du 6 juil. 2015, en vigueur depuis le 1er août 2015.
-[^17]: Introduit le 6 juil. 2015.
+[^14]: Version du 6 juil. 2015, en vigueur depuis le 1er août 2015.
+[^15]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^16]: RS 412.101.241
+[^17]: Version du 6 juil. 2015, en vigueur depuis le 1er août 2015.
+[^18]: Version du 6 juil. 2015, en vigueur depuis le 1er août 2015.
+[^19]: Introduit le 6 juil. 2015.
