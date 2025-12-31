@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/313"
 title: "Ordonnance du SEFRI du 18 mai 2021 sur la formation professionnelle initiale d’assistante du commerce de détail / assistant du commerce de détail avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/313/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2021-313-20240401-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/313/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-313-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’assistante du commerce de détail / assistant du commerce de détail avec attestation fédérale de formation professionnelle (AFP)
 
-du 18 mai 2021 (État le 1<sup>er</sup> avril 2024)
+du 18 mai 2021 (État le 1<sup>er</sup> janvier 2026)
 
 | 71800 | Assistante du commerce de détail AFP /<br>Assistant du commerce de détail AFP Detailhandelsassistentin EBA /<br>Detailhandelsassistent EBA Assistente del commercio al dettaglio CFP |
 |---|---|
@@ -111,7 +111,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 | Enseignement | 1<sup>re</sup> année | 2<sup>e</sup> année | Total |
 |---|---|---|---|
-| a. Connaissances professionnelles | [tab] | [tab] | [tab] |
+| a. Connaissances professionnelles |  |  |  |
 | – Gestion des relations avec les clients | 120 | 100 | 220 |
 | – Gestion et présentation des produits et<br>prestations | 60 | 60 | 120 |
 | – Acquisition, intégration et développement des connaissances sur les produits et prestations | 40 | 40 | 80 |
@@ -123,11 +123,11 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7], sous réserve des al. 4 et 5.
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^7] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8], sous réserve des al. 4 et 5.
 
-<sup>4</sup> Une partie des contenus de l’enseignement de culture générale est couvert par l’enseignement des connaissances professionnelles dans les domaines de compétences opérationnelles a à d; le profil spécifique à la profession d’assistant du commerce de détail de niveau AFP ainsi que les besoins et les expériences professionnels requis pour cette profession sont pris en compte à cet égard. Les contenus reposent sur le plan d’études cadre du 27 avril 2006 pour l’enseignement de la culture générale dans la formation professionnelle initiale<sup>[^8]</sup> et sont précisés dans le plan de formation ainsi que dans le plan d’études national du 19 février 2021 pour la culture générale chez les assistants du commerce de détail AFP[^9] (annexe 1 du plan de formation). Le plan d’études national précise également les contenus de la culture générale qui ne sont pas couverts par l’enseignement des connaissances professionnelles et qui font l’objet d’un enseignement de culture générale distinct.
+<sup>4</sup> Une partie des contenus de l’enseignement de culture générale est couvert par l’enseignement des connaissances professionnelles dans les domaines de compétences opérationnelles a à d; le profil spécifique à la profession d’assistant du commerce de détail de niveau AFP ainsi que les besoins et les expériences professionnels requis pour cette profession sont pris en compte à cet égard. Les contenus reposent sur le plan d’études cadre du 27 avril 2006 pour l’enseignement de la culture générale dans la formation professionnelle initiale<sup>[^9]</sup> et sont précisés dans le plan de formation ainsi que dans le plan d’études national du 19 février 2021 pour la culture générale chez les assistants du commerce de détail AFP[^10] (annexe 1 du plan de formation). Le plan d’études national précise également les contenus de la culture générale qui ne sont pas couverts par l’enseignement des connaissances professionnelles et qui font l’objet d’un enseignement de culture générale distinct.
 
-<sup>5</sup> Le plan d’études national pour la culture générale chez les assistants du commerce de détail AFP est placé sous la responsabilité de l’organisation du monde du travail compétente, Formation du commerce de détail Suisse (FCS). Il est édicté par la FCS après prise de position de la Commission suisse pour le développement de la profession et la qualité de la formation dans le commerce de détail. Il remplace les plans d’études école visés à l’art. 5 de l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale.
+<sup>5</sup> Le plan d’études national pour la culture générale chez les assistants du commerce de détail AFP est placé sous la responsabilité de l’organisation du monde du travail compétente, Formation du commerce de détail Suisse (FCS). Il est édicté par la FCS après prise de position de la Commission suisse pour le développement de la profession et la qualité de la formation dans le commerce de détail. Il remplace les plans d’études école visés à l’art. 5 de l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
 
 <sup>6</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -151,7 +151,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 10
 
-<sup>1</sup> Un plan de formation[^10] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^12] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -254,7 +254,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
   - 1. le domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
   - 2. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation,
   - 3. le travail pratique a lieu dans le cadre de la branche de formation et d’examens inscrite dans le contrat d’apprentissage et figurant dans l’annexe,
-  - 4.[^11] dans les branches de formation et d’examens (BFE) figurant dans l’annexe, le domaine de qualification porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
+  - 4.[^13] dans les branches de formation et d’examens (BFE) figurant dans l’annexe, le domaine de qualification porte sur les domaines de compétences opérationnelles ci-après assortis des pondérations suivantes:
 
 | Point d’appréciation | Domaine de compétences opérationnelles | Pondération |  |
 |---|---|---|---|
@@ -409,7 +409,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 27 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 8 décembre 2004 sur la formation professionnelle initiale d’assistante du commerce de détail / assistant du commerce de détail avec attestation fédérale de formation professionnelle (AFP)<sup>[^12]</sup> est abrogée.
+L’ordonnance du SEFRI du 8 décembre 2004 sur la formation professionnelle initiale d’assistante du commerce de détail / assistant du commerce de détail avec attestation fédérale de formation professionnelle (AFP)<sup>[^14]</sup> est abrogée.
 
 ###### Art. 28 Dispositions transitoires et première application de dispositions particulières
 
@@ -460,9 +460,11 @@ Annexe
 [^4]: RS 822.115
 [^5]: www.coe.int/fr/web/common-european-framework-reference-languages
 [^6]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^7]: RS 412.101.241
-[^8]: Le plan d’études cadre du 27 avril 2006 pour l’enseignement de la culture générale dans la formation professionnelle initiale est disponible sur le site du SEFRI à l’adresse suivante: www.sbfi.admin.ch > Formation > Formation professionnelle initiale > Enseignement de la culture générale
-[^9]: Annexe 1 du plan de formation (art. 10, al. 3)
-[^10]: Le plan de formation du 18 mai 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 17 juin 2022, en vigueur depuis le 1er août 2022 (RO 2022 383).
-[^12]: [RO 2005 719; 2010 1451; 2011 4453; 2017 4821]
+[^7]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^8]: RS 412.101.241
+[^9]: Le plan d’études cadre du 27 avril 2006 pour l’enseignement de la culture générale dans la formation professionnelle initiale est disponible sur le site du SEFRI à l’adresse suivante: www.sbfi.admin.ch > Formation > Formation professionnelle initiale > Enseignement de la culture générale
+[^10]: Annexe 1 du plan de formation (art. 10, al. 3)
+[^11]: [RO 2006 3301; 2014 255, 557]
+[^12]: Le plan de formation du 18 mai 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 17 juin 2022, en vigueur depuis le 1er août 2022 (RO 2022 383).
+[^14]: [RO 2005 719; 2010 1451; 2011 4453; 2017 4821]
