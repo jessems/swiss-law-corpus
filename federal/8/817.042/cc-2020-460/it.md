@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/460"
 title: "Ordinanza del 27 maggio 2020 sull'esecuzione della legislazione sulle derrate alimentari (OELDerr)"
 short: "OELDerr"
 lang: "it"
-version: "2025-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20250915/it/xml/fedlex-data-admin-ch-eli-cc-2020-460-20250915-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/460/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-460-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’esecuzione della legislazione sulle derrate alimentari
 
 (OELDerr)
 
-del 27 maggio 2020 (Stato 15 settembre 2025)
+del 27 maggio 2020 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -1540,57 +1540,25 @@ In casi eccezionali l’attività di ispettore delle derrate alimentari, di cont
 - a. la persona raggiunge l’età ordinaria di pensionamento al più tardi il 30 giugno 2030;
 - b. la persona svolge almeno dal 1° luglio 2010 una professione legata all’esecuzione della legislazione sulle derrate alimentari.
 
-###### Art. 118a[^75] Disposizione transitoria relativa alla modifica del 10 gennaio 2022
+###### Art. 118a[^75]
 
-Le partite con le seguenti derrate alimentari già inviate al momento dell’entrata in vigore della modifica del 10 gennaio 2022 possono essere importate fino al 26 gennaio 2022 senza attestazione ufficiale e senza risultati delle campionature e delle analisi:
+###### Art. 118b[^76]
 
-- a. pepe nero (*Piper nigrum)* dal Brasile;
-- b. melanzane (*Solanum melongena*), peperoni dolci (*Capsicum annuum*), peperoni del genere *Capsicum* e fagioli asparago (*Vigna unguiculata* ssp. *sesquipedalis*, V*igna unguiculata* ssp. *unguiculata*) dalla Repubblica Dominicana; e
-- c. arance, mandarini (compresi tangerini e satsuma), clementine, wilkings e altri ibridi simili di agrumi dalla Turchia.
+###### Art. 118c[^77]
 
-###### Art. 118b[^76] Disposizione transitoria della modifica del 26 settembre 2022
+###### Art. 118d[^78]
 
-Le partite con le seguenti derrate alimentari già inviate al momento dell’entrata in vigore della modifica del 26 settembre 2022 possono essere importate fino al 1° novembre 2022 senza attestazione ufficiale e senza risultati delle campionature e delle analisi:
+###### Art. 118e[^79]
 
-- a. olio di palma proveniente dal Ghana;
-- b. miscele di additivi alimentari contenenti farina di semi di carrube o gomma di guar provenienti dall’India; e
-- c. miscele di additivi alimentari contenenti farina di semi di carrube provenienti dalla Malaysia o dalla Turchia.
+###### Art. 118f[^80]
 
-###### Art. 118c[^77] Disposizione transitoria della modifica dell’8 febbraio 2023
+###### Art. 118g[^81]
 
-Le partite con le seguenti derrate alimentari già inviate al momento dell’entrata in vigore della modifica dell’8 febbraio 2023 possono essere importate fino al 16 aprile 2023 senza attestazione ufficiale e senza risultati delle campionature e delle analisi:
+**Art. 118**h[^82] Disposizione transitoria della modifica del 26 novembre 2025
 
-- a. arachidi dalla Bolivia;
-- b. foglie di curry (*Bergera/Murraya koenigii*) dall’India;
-- c. rape (*Brassica rapa ssp. rapa*) dal Libano;
-- d. semi di sesamo dalla Nigeria;
-- e. gombo (okra) dal Vietnam;
-- f. estratto di vaniglia proveniente dagli Stati Uniti.
+<sup>1</sup> Per i metodi di analisi delle micotossine approvati prima del 1° gennaio 2026 continuano ad applicarsi fino al 1° gennaio 2030 le prescrizioni specifiche di cui all’allegato II punto 4.3 del regolamento (CE) n. 401/2006[^83].
 
-###### Art. 118d[^78] Disposizione transitoria della modifica del 7 luglio 2023
-
-Le partite con le seguenti derrate alimentari già inviate al momento dell’entrata in vigore della modifica del 7 luglio 2023 possono essere importate fino al 10 settembre 2023 senza attestazione ufficiale e senza risultati delle campionature e delle analisi:
-
-- a. semi di albicocca non trasformati originari della Turchia;
-- b. pistacchi e prodotti derivati originari degli Stati Uniti, spediti dalla Turchia.
-
-###### Art. 118e[^79] Disposizione transitoria della modifica del 9 luglio 2024
-
-Le partite con le seguenti derrate alimentari già inviate al momento dell’entrata in vigore della modifica del 9 luglio 2024 possono essere importate fino al 1° ottobre 2024 senza attestazione ufficiale e senza risultati delle campionature e delle analisi:
-
-- a. gotu kola (*Centella asiatica*) proveniente dallo Sri Lanka;
-- b. peperoni del genere *Capsicum* provenienti dal Vietnam.
-
-###### Art. 118f[^80] Disposizione transitoria della modifica del 6 febbraio 2025
-
-Le partite con semi di cumino dalla Turchia già inviate al momento dell’entrata in vigore della modifica del 6 febbraio 2025 possono essere importate fino al 30 aprile 2025 senza attestazione ufficiale e senza risultati delle campionature e delle analisi.
-
-###### Art. 118g[^81] Disposizione transitoria della modifica del 26 agosto 2025
-
-Le partite con le seguenti derrate alimentari già inviate al momento dell’entrata in vigore della modifica del 26 agosto 2025 possono essere importate fino al 15 novembre 2025 senza attestazione ufficiale e senza risultati delle campionature e delle analisi:
-
-- a. frutti della moringa (*Moringa oleifera*) dall’India;
-- b. fagioli asparago (Vigna unguiculata ssp. sesquipedalis, Vigna unguiculata ssp. unguiculata) dall’India.
+<sup>2</sup> I metodi di analisi delle tossine vegetali approvati prima del 1° gennaio 2026 possono continuare ad essere utilizzati fino al 1° luglio 2029, anche se non soddisfano tutte le prescrizioni specifiche di cui all’allegato II punto 4.2 del regolamento di esecuzione (UE) 2023/2783.
 
 ###### Art. 119 Entrata in vigore
 
@@ -1611,7 +1579,7 @@ Allegato 2
 
 # Derrate alimentari non di origine animale provenienti da determinati Paesi che sono soggetti temporaneamente ai controlli ufficiali approfonditi secondo gli articoli 37−43
 
-- 1. Tutte le derrate alimentari iscritte nell’allegato I del regolamento di esecuzione (UE) 2019/1793[^82].
+- 1. Tutte le derrate alimentari iscritte nell’allegato I del regolamento di esecuzione (UE) 2019/1793[^84].
 - 2. La campionatura e l’analisi si basano sull’allegato III del regolamento di esecuzione qualora allo stesso rimandi l’allegato I.
 
 Allegato 3
@@ -1620,7 +1588,7 @@ Allegato 3
 
 # Derrate alimentari di origine non animale provenienti da determinati Paesi, per la cui importazione a causa del rischio di contaminazione da micotossine, da residui di pesticidi o di contaminazione microbica valgono i controlli approfonditi con condizioni supplementari di cui agli articoli 37–43
 
-- 1. Tutte le derrate alimentari iscritte nella tabella 1 dell’allegato II del regolamento di esecuzione (UE) 2019/1793[^83], ad eccezione della gomma di guar proveniente dall’India.
+- 1. Tutte le derrate alimentari iscritte nella tabella 1 dell’allegato II del regolamento di esecuzione (UE) 2019/1793[^85], ad eccezione della gomma di guar proveniente dall’India.
 - 2. Derrate alimentari nella tabella 2 dell’allegato II del regolamento di esecuzione, che a causa del rischio di contaminazione da micotossine sono elencate nella tabella 1 dell’allegato II e contengono una quantità superiore al 20 per cento della derrata alimentare interessata indicata nella tabella 1.
 - 3. Tutte le derrate alimentari iscritte nella tabella 3 dell’allegato II del regolamento di esecuzione.
 - 4. La campionatura e l’analisi si basano sull’allegato III del regolamento di esecuzione qualora allo stesso rimandi l’allegato II.
@@ -1645,7 +1613,7 @@ Allegato 4
 
 |  | Franchi |  |  |
 |---|---|---|---|
-| 2.1 | Autorizzazioni secondo gli articoli 17, 29, 31, 35, 38 e 50 ODerr[^84] |  | 200–50 000 |
+| 2.1 | Autorizzazioni secondo gli articoli 17, 29, 31, 35, 38 e 50 ODerr[^86] |  | 200–50 000 |
 | 2.2 | Autorizzazioni secondo le disposizioni del DFI sui nuovi tipi di derrate alimentari |  | 200–50 000 |
 
 ## 3. Esami
@@ -1677,24 +1645,23 @@ Allegato 5
 
 (art. 46 cpv. 1 e 50 cpv. 1)
 
-# Metodi per le campionature ufficiali nonché per le analisi, prove e diagnosi di laboratorio
+# Metodi per le campionature ufficiali nonché per le analisi, <br>prove e diagnosi di laboratorio
 
 | Analita/i | Prodotto | Metodo |
 |---|---|---|
-| Nitrato | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (CE) n. 1882/2006[^85] |
-| Perclorato | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (CE) n. 333/2007[^86] |
-| Micotossine | Tutte le derrate alimentari | Ai sensi degli allegati I e II del regolamento (CE) n. 401/2006[^87] |
-| Ocratossina A | Fichi secchi | Ai sensi degli allegati I e II del regolamento (CE) n. 401/2006 |
-| Arsenico (inorganico), piombo, cadmio, mercurio e stagno (inorganico) | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (CE) n. 333/2007 |
+| Nitrato | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (CE) n. 1882/2006[^87] |
+| Perclorato | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (CE) n. 333/2007[^88] |
+| Micotossine | Tutte le derrate alimentari | Ai sensi degli allegati I e II del regolamento di esecuzione (UE) 2023/2782[^89] |
+| Arsenico (inorganico), <br>piombo, cadmio, mercurio e stagno (inorganico) | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (CE) n. 333/2007 |
 | 3-Monocloro-1,2-propandiolo (3-MCPD), 3-MCPD esteri degli acidi grassi e glicidil esteri degli acidi grassi | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (CE) n. 333/2007 |
 | Idrocarburi policiclici aromatici | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (CE) n. 333/2007 |
-| Acido erucico | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento (UE) 2015/705[^88] |
-| Atropina e scopolamina | Tutte le derrate alimentari | Ai sensi dell’allegato I parte J del regolamento (CE) n. 401/2006 |
-| Tossine microbiche ai sensi dell’allegato 9 OCont | Tutte le derrate alimentari | Ai sensi dell’allegato 5 del regolamento di esecuzione (UE) 2019/627[^89] |
-| Contaminanti vari | Gelatina e collagene | Come da *Farmacopea**europea* (Ph. Eur.) 10<sup>a</sup> edizione, monografia novembre 2018[^90] |
-| Pesticidi | Tutte le derrate alimentari | Ai sensi dell’allegato della direttiva 2002/63/CE[^91] |
-| Diossine e PCB | Tutte le derrate alimentari | Ai sensi degli allegati I−IV del regolamento (UE) 2017/644[^92] |
-| Sostanze perfluoroalchiliche | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento di esecuzione (UE) 2022/1428[^93] |
+| Tossine vegetali | Patate e prodotti a base di patate (glicoalcaloidi) e miele (alcaloidi pirrolizidinici) | Ai sensi della parte B dell’allegato del regolamento (CE) n. 333/2207. |
+|  | Altre derrate alimentari | Ai sensi degli allegati I e II del regolamento di esecuzione (UE) 2023/2783[^90] |
+| Tossine microbiche ai sensi dell’allegato 9 dell’ordinanza del 16 dicembre 2016[^91] sui contaminanti | Tutte le derrate alimentari | Ai sensi dell’allegato 5 del regolamento di esecuzione (UE) 2019/627[^92] |
+| Contaminanti vari | Gelatina e collagene | Come da *Farmacopea europea*, 10<sup>a</sup> edizione, del novembre 2018<sup>[^93]</sup> |
+| Pesticidi | Tutte le derrate alimentari | Ai sensi dell’allegato della direttiva 2002/63/CE[^94] |
+| Diossine e PCB | Tutte le derrate alimentari | Ai sensi degli allegati I−IV del regolamento (UE) 2017/644[^95] |
+| Sostanze perfluoroalchiliche | Tutte le derrate alimentari | Ai sensi dell’allegato del regolamento di esecuzione (UE) 2022/1428[^96] |
 
 Allegato 6
 
@@ -1717,7 +1684,7 @@ Allegato 6
   - k. linearità;
   - l. incertezza delle misurazioni;
   - m. altri criteri a scelta.
-- 2. I valori di precisione di cui al numero 1 lettera e sono ottenuti in seguito a una prova interlaboratorio condotta conformemente a un protocollo riconosciuto a livello internazionale (p.es. ISO 5725 «Accuratezza (esattezza e precisione) dei risultati e dei metodi di misurazione»)[^94] oppure, qualora si siano stabiliti criteri di efficienza per i metodi analitici, sono basati su prove di conformità ai criteri.
+- 2. I valori di precisione di cui al numero 1 lettera e sono ottenuti in seguito a una prova interlaboratorio condotta conformemente a un protocollo riconosciuto a livello internazionale (p.es. ISO 5725 «Accuratezza (esattezza e precisione) dei risultati e dei metodi di misurazione»)[^97] oppure, qualora si siano stabiliti criteri di efficienza per i metodi analitici, sono basati su prove di conformità ai criteri.
 - 3. I valori di ripetibilità e riproducibilità di cui al numero 1 lettere f e g devono essere indicati in una forma riconosciuta a livello internazionale (es. intervalli di confidenza al 95% ai sensi della norma ISO 5725 «Accuratezza (esattezza e precisione) dei risultati e dei metodi di misurazione»).
 - 4. I risultati della prova interlaboratorio sono pubblicati o messi liberamente a disposizione.
 - 5. I metodi di analisi applicabili in modo unitario a diversi gruppi di prodotti sono da preferire a quelli applicabili soltanto a prodotti singoli.
@@ -1762,7 +1729,7 @@ Allegato 8
 - 2. Coordinare le attività dei laboratori ufficiali con l’obiettivo di armonizzare e migliorare i metodi delle analisi, delle prove o delle diagnosi di laboratorio e il loro utilizzo.
 - 3. Organizzare eventualmente prove comparative interlaboratorio o prove valutative fra laboratori ufficiali, adottare adeguate misure successive sulla base di queste prove e informare l’USAV sui risultati dei test e sulle misure successive.
 - 4. Garantire la trasmissione all’USAV e ai laboratori ufficiali delle informazioni fornite dal laboratorio di riferimento dell’Unione europea.
-- 5. Assistere l’USAV sul piano scientifico e tecnico all’interno del suo campo di attività nell’attuare il piano di controllo nazionale e i programmi coordinati di controllo adottati ai sensi dell’articolo 18 OPCNP[^95].
+- 5. Assistere l’USAV sul piano scientifico e tecnico all’interno del suo campo di attività nell’attuare il piano di controllo nazionale e i programmi coordinati di controllo adottati ai sensi dell’articolo 18 OPCNP[^98].
 - 6. Validare eventualmente reagenti e lotti di reagenti, nonché gestire e aggiornare gli elenchi delle sostanze di riferimento e reagenti disponibili nonché dei produttori e fornitori di tali sostanze e reagenti.
 - 7. Tenere riunioni per lo scambio di esperienze e, se necessario, corsi di formazione per il personale dei laboratori ufficiali.
 - 8. Assistere l’USAV nella diagnosi di malattie e zoonosi trasmesse per via alimentare e in caso di partite non a norma analizzando agenti patogeni isolati per la conferma delle diagnosi, la caratterizzazione e la classificazione tassonomica.
@@ -1893,24 +1860,27 @@ Allegato 10
 [^72]: RS 817.02
 [^73]: [RU 2017 359, 2018 1251]
 [^74]: Le mod. possono essere consultate alla RU 2020 2465.
-[^75]: Introdotto dalla cifra I dell’O dell’USAV del 10 gen. 2022, in vigore dal 12 gen. 2022 (RU 2022 4).
-[^76]: Introdotto dalla cifra I dell’O dell’USAV del 26 set. 2022, in vigore dal 15 ott. 2022 (RU 2022 565).
-[^77]: Introdotto dalla cifra I dell’O dell’USAV dell’8 feb. 2023, in vigore dal 1° mar. 2023 (RU 2023 63).
-[^78]: Introdotto dalla cifra I dell’O dell’USAV del 7 lug. 2023, in vigore dal 1° ago. 2023 (RU 2023 380).
-[^79]: Introdotto dalla cifra I dell’O dell’USAV del 9 lug. 2024, in vigore dal 1° ago. 2024 (RU 2024 351).
-[^80]: Introdotto dalla cifra I dell’O dell’USAV del 6 feb. 2025, in vigore dal 1° mar. 2025 (RU 2025 100)
-[^81]: Introdotto dalla cifra I dell’O dell’USAV del 26 ago. 2025, in vigore dal 15 set. 2025 (RU 2025 539).
-[^82]: Regolamento di esecuzione (UE) 2019/1793 della Commissione, del 22 ottobre 2019, relativo all’incremento temporaneo dei controlli ufficiali e delle misure di emergenza che disciplinano l’ingresso nell’Unione di determinate merci provenienti da alcuni paesi terzi, e che attua i regolamenti (UE) 2017/625 e (CE) n. 178/2002 del Parlamento europeo e del Consiglio e abroga i regolamenti (CE) n. 669/2009, (UE) n. 884/2014, (UE) 2015/175, (UE) 2017/186 e (UE) 2018/1660 della Commissione, GU L 277 del 29.10.2019, pag. 89; modificato da ultimo dal regolamento di esecuzione (UE) 2025/1441, GU L, 2025/1441, 23.7.2025.
-[^83]: Cfr. la nota a piè di pagina relativa all’allegato 2.
-[^84]: RS 817.02
-[^85]: Regolamento (CE) n. 1882/2006 della Commissione, del 19 dicembre 2006, che stabilisce metodi di campionamento ed analisi per il controllo ufficiale del tenore di nitrati in alcuni prodotti alimentari, versione della GU L 364 del 20.12.2006, pag. 25.
-[^86]: Regolamento (CE) n. 333/2007 della Commissione, del 28 marzo 2007, relativo ai metodi di campionamento e di analisi per il controllo dei tenori di oligoelementi e di contaminanti da processo nei prodotti alimentari, GU L 88 del 29.3.2007, pag. 29; modificato da ultimo dal regolamento di esecuzione (UE) 2022/2418, GU L 318 del 12.12.2022, pag. 4.
-[^87]: Regolamento (CE) n. 401/2006 della Commissione, del 23 febbraio 2006, relativo ai metodi di campionamento e di analisi per il controllo ufficiale dei tenori di micotossine nei prodotti alimentari, GU L 70 del 9.3.2006, pag. 12; modificato da ultimo dal regolamento (UE) n. 519/2014, GU L 147 del 17.5.2014, pag. 29.
-[^88]: Regolamento (UE) 2015/705 della Commissione, del 30 aprile 2015, che stabilisce i metodi di campionamento e i criteri di rendimento per i metodi di analisi per il controllo ufficiale dei tenori di acido erucico negli alimenti e che abroga la direttiva 80/891/CEE della Commissione, versione della GU L 113 del 1.5.2015, pag. 29.
-[^89]: Regolamento di esecuzione (UE) 2019/627 della Commissione, del 15 marzo 2019, che stabilisce modalità pratiche uniformi per l’esecuzione dei controlli ufficiali sui prodotti di origine animale destinati al consumo umano in conformità al regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio e che modifica il regolamento (CE) n. 2074/2005 della Commissione per quanto riguarda i controlli ufficiali, versione della GU L 131 del 17.5.2019, pag. 51.
-[^90]: Le versioni originali della Farmacopea europea sono pubblicate dal Consiglio d’Europa. La versione originale in francese può essere ordinata presso l’Ufficio federale delle costruzioni e della logistica, Vendita pubblicazioni federali, 3003 Berna, www.bundespublikationen.admin.ch , alle condizioni previste dall’ordinanza del 19 nov. 2014 sugli emolumenti per le pubblicazioni (OEm-Pub; RS 172.041.11). Fino alla pubblicazione della versione tedesca, bozze di singoli testi in lingua tedesca possono essere richieste presso la Divisione farmacopea dell’Istituto svizzero per gli agenti terapeutici (Swissmedic).
-[^91]: Direttiva 2002/63/CE della Commissione, dell’11 luglio 2002, che stabilisce metodi comunitari di campionamento ai fini del controllo ufficiale dei residui di antiparassitari sui e nei prodotti alimentari di origine vegetale e animali e che abroga la direttiva 79/700/CEE, versione della GU L 187 del 16.7.2002, pag. 30.
-[^92]: Regolamento (UE) 2017/644 della Commissione, del 5 aprile 2017, che stabilisce i metodi di campionamento e di analisi per il controllo dei livelli di diossine, PCB diossina-simili e PCB non diossina-simili in alcuni prodotti alimentari e che abroga il regolamento (UE) n. 589/2014, versione della GU L 92 del 6.4.2017, pag. 9.
-[^93]: Regolamento di esecuzione (UE) 2022/1428 della Commissione, del 24 agosto 2022, che stabilisce metodi di campionamento e di analisi per il controllo delle sostanze perfluoroalchiliche in alcuni prodotti alimentari, versione della GU L 221 del 26.8.2022, pag. 66.
-[^94]: La norma può essere consultata gratuitamente o ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
-[^95]: RS 817.032
+[^75]: Introdotto dalla cifra I dell’O dell’USAV del 10 gen. 2022 (RU 2022 4). Abrogato dalla cifra I dell’O dell’USAV del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 813).
+[^76]: Introdotto dalla cifra I dell’O dell’USAV del 26 set. 2022 (RU 2022 565). Abrogato dalla cifra I dell’O dell’USAV del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 813).
+[^77]: Introdotto dalla cifra I dell’O dell’USAV dell’8 feb. 2023 (RU 2023 63). Abrogato dalla cifra I dell’O dell’USAV del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 813).
+[^78]: Introdotto dalla cifra I dell’O dell’USAV del 7 lug. 2023 (RU 2023 380). Abrogato dalla cifra I dell’O dell’USAV del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 813).
+[^79]: Introdotto dalla cifra I dell’O dell’USAV del 9 lug. 2024 (RU 2024 351). Abrogato dalla cifra I dell’O dell’USAV del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 813).
+[^80]: Introdotto dalla cifra I dell’O dell’USAV del 6 feb. 2025 (RU 2025 100). Abrogato dalla cifra I dell’O dell’USAV del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 813).
+[^81]: Introdotto dalla cifra I dell’O dell’USAV del 26 ago. 2025 (RU 2025 539). Abrogato dalla cifra I dell’O dell’USAV del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 813).
+[^82]: Introdotto dalla cifra I dell’O dell’USAV del 26 nov. 2025, con effetto dal 1° gen. 2026 (RU 2025 813).
+[^83]: Regolamento (CE) n. 401/2006 della Commissione, del 23 febbraio 2006, relativo ai metodi di campionamento e di analisi per il controllo ufficiale dei tenori di micotossine nei prodotti alimentari, GU L 70 del 9.3.2006, pag. 12; modificato da ultimo dal regolamento (UE) n. 519/2014, GU L 147 del 17.5.2014, pag. 29.
+[^84]: Regolamento di esecuzione (UE) 2019/1793 della Commissione, del 22 ottobre 2019, relativo all’incremento temporaneo dei controlli ufficiali e delle misure di emergenza che disciplinano l’ingresso nell’Unione di determinate merci provenienti da alcuni paesi terzi, e che attua i regolamenti (UE) 2017/625 e (CE) n. 178/2002 del Parlamento europeo e del Consiglio e abroga i regolamenti (CE) n. 669/2009, (UE) n. 884/2014, (UE) 2015/175, (UE) 2017/186 e (UE) 2018/1660 della Commissione, GU L 277 del 29.10.2019, pag. 89; modificato da ultimo dal regolamento di esecuzione (UE) 2025/1441, GU L, 2025/1441, 23.7.2025.
+[^85]: Cfr. la nota a piè di pagina relativa all’allegato 2.
+[^86]: RS 817.02
+[^87]: Regolamento (CE) n. 1882/2006 della Commissione, del 19 dicembre 2006, che stabilisce metodi di campionamento ed analisi per il controllo ufficiale del tenore di nitrati in alcuni prodotti alimentari, versione della GU L 364 del 20.12.2006, pag. 25.
+[^88]: Regolamento (CE) n. 333/2007 della Commissione, del 28 marzo 2007, relativo ai metodi di campionamento e di analisi per il controllo dei tenori di oligoelementi e di contaminanti da processo nei prodotti alimentari, GU L 88 del 29.3.2007, pag. 29; modificato da ultimo dal regolamento di esecuzione (UE) 2024/1045, GU L, 2024/1045, del 10.4.2024.
+[^89]: Regolamento di esecuzione (UE) 2023/2782 della Commissione, del 14 dicembre 2023, relativo ai metodi di campionamento e di analisi per il controllo dei tenori di micotossine negli alimenti, GU L, 2023/2782, del 15.12.2023; modificato da ultimo dal regolamento di esecuzione (UE) 2024/885, GU L, 2024/885, 21.3.2024.
+[^90]: Regolamento di esecuzione (UE) 2023/2783 della Commissione, del 14 dicembre 2023, relativo ai metodi di campionamento e di analisi per il controllo dei tenori di tossine vegetali negli alimenti e che abroga il regolamento (UE) 2015/705, versione della GU L, 2023/2783, del 15.12.2023.
+[^91]: RS 817.022.15
+[^92]: Regolamento di esecuzione (UE) 2019/627 della Commissione, del 15 marzo 2019, che stabilisce modalità pratiche uniformi per l’esecuzione dei controlli ufficiali sui prodotti di origine animale destinati al consumo umano in conformità al regolamento (UE) 2017/625 del Parlamento europeo e del Consiglio e che modifica il regolamento (CE) n. 2074/2005 della Commissione per quanto riguarda i controlli ufficiali, modificato da ultimo dal regolamento di esecuzione (UE) 2025/1447, GU L, 2025/1447, del 21.7.2025.
+[^93]: Le versioni originali della Farmacopea europea sono pubblicate dal Consiglio d’Europa. La versione originale in francese può essere ordinata presso l’Ufficio federale delle costruzioni e della logistica, Vendita pubblicazioni federali, 3003 Berna, www.bundespublikationen.admin.ch , alle condizioni previste dall’ordinanza del 19 nov. 2014 sugli emolumenti per le pubblicazioni (OEm-Pub; RS 172.041.11). Fino alla pubblicazione della versione tedesca, bozze di singoli testi in lingua tedesca possono essere richieste presso la Divisione farmacopea dell’Istituto svizzero per gli agenti terapeutici (Swissmedic).
+[^94]: Direttiva 2002/63/CE della Commissione, dell’11 luglio 2002, che stabilisce metodi comunitari di campionamento ai fini del controllo ufficiale dei residui di antiparassitari sui e nei prodotti alimentari di origine vegetale e animali e che abroga la direttiva 79/700/CEE, versione della GU L 187 del 16.7.2002, pag. 30.
+[^95]: Regolamento (UE) 2017/644 della Commissione, del 5 aprile 2017, che stabilisce i metodi di campionamento e di analisi per il controllo dei livelli di diossine, PCB diossina-simili e PCB non diossina-simili in alcuni prodotti alimentari e che abroga il regolamento (UE) n. 589/2014, versione della GU L 92 del 6.4.2017, pag. 9.
+[^96]: Regolamento di esecuzione (UE) 2022/1428 della Commissione, del 24 agosto 2022, che stabilisce metodi di campionamento e di analisi per il controllo delle sostanze perfluoroalchiliche in alcuni prodotti alimentari, versione della GU L 221 del 26.8.2022, pag. 66.
+[^97]: La norma può essere consultata gratuitamente o ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^98]: RS 817.032
