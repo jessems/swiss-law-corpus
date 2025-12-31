@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "44.13"
 title: "Verordnung über die Massnahmen zur Förderung der Ausbildung durch eine Finanzhilfe während der Ausbildung im Bereich der Pflege"
 lang: "de"
-version: "2024-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/44.13/versions/8194/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/44.13/versions/8565/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34697"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Massnahmen zur Förderung der Ausbildung durch eine Finanzhilfe während der Ausbildung im Bereich der Pflege
 
-vom 28.05.2024 (Fassung in Kraft getreten am 01.07.2024)
+vom 28.05.2024 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -21,31 +21,23 @@ gestützt auf die Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18.
 
 gestützt auf das Bundesgesetz vom 16. Dezember 2022 über die Förderung der Ausbildung im Bereich der Pflege, insbesondere Artikel 7, und auf die Verordnung des Bundesrats vom 8. Mai 2024 über die Förderung der Ausbildung im Bereich der Pflege;
 
+gestützt auf Artikel 9 des Gesetzes vom 5. September 2025 über die Förderung der Ausbildung im Bereich der Pflege (PAFG);
+
 gestützt auf das Subventionsgesetz vom 17. November 1999 (SubG), insbesondere Artikel 37;
 
 gestützt auf das Gesetz vom 14. Februar 2008 über die Stipendien und Studiendarlehen (StiG) und das dazugehörige Reglement vom 8. Juli 2008 (StiR);
 
-in Erwägung:
-
-Am 28. November 2021 wurde die Initiative «Für eine starke Pflege (Pflegeinitiative)» von Volk und Ständen angenommen. In der Folge wurde Artikel 117b in der Bundesverfassung verankert, und das Parlament verabschiedete am 16. Dezember 2022 das neue Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege, das mehr Ausbildungsplätze schaffen und die Ausbildungsqualität verbessern soll.
-
-Bund und Kantone sollen künftig sicherstellen, dass in der Schweiz genügend diplomierte Pflegefachpersonen zur Verfügung stehen. Im Kanton Freiburg besteht das Ziel darin, die Anzahl der Personen, die an der Fachhochschule Westschweiz/Freiburg (HES-SO//FR) ausgebildet werden, über die Hochschule für Gesundheit Freiburg (HfG-FR) bis 2028 schrittweise um 150 zu erhöhen. Die Ausbildungsoffensive verpflichtet die Kantone, Fördermassnahmen in drei Bereichen umzusetzen. Dazu gehört auch die finanzielle Unterstützung von Studierenden im Bereich der Pflege, wenn sie ihren Lebensunterhalt und die Ausbildungskosten nicht sichern können (Art. 7 des Bundesgesetzes).
-
-Die Ausführungsbestimmungen des Bundes sollen am 1. Juli 2024 in Kraft treten, gleichzeitig mit dem oben genannten Bundesgesetz. Ab diesem Zeitpunkt sollen die finanziellen Beiträge des Bundes beantragt und ausgezahlt werden können.
-
-In diesem Zusammenhang sollen die Kantone so schnell wie möglich die gesetzlichen Grundlagen für die Umsetzung der Massnahmen zur Förderung der Ausbildung im Bereich der Pflege schaffen. Dem Grossen Rat wird dazu ein kantonales Gesetz vorgelegt. Bis zum Inkrafttreten dieses neuen Gesetzes und um Stipendien für Pflegestudierende für Personen, die ihre Ausbildung in der Pflege im Jahr 2024 beginnen, gewähren ‒ und die Bundesbeiträge erhalten ‒ zu können, tritt die vorliegende Verordnung mit sofortiger Wirkung in Kraft. Sie legt unter anderem die Bedingungen und Beschränkungen für die Gewährung eines Stipendiums in der Pflege fest. Ihr Inhalt wird später in die kantonale Gesetzgebung übernommen.
-
-Auf Antrag der Direktion für Bildung und kulturelle Angelegenheiten und der Volkswirtschafts- und Berufsbildungsdirektion,
+auf Antrag der Direktion für Bildung und kulturelle Angelegenheiten und der Volkswirtschafts- und Berufsbildungsdirektion,
 
 beschliesst:
 
 ###### Art. 1 Gegenstand und Grundsatz
 
-<sup>1</sup> Die Massnahme zur Förderung der Ausbildung im Bereich der Pflege im Sinne von Artikel 7 des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege hat die Form eines Stipendiums für Pflegestudierende an den Fachhochschulen (FH) und den Höheren Fachschulen (HF).
+<sup>1</sup> Die Massnahme zur Förderung der Ausbildung im Bereich der Pflege im Sinne von Artikel 7 des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege[^1] hat die Form eines Stipendiums für Pflegestudierende an den Fachhochschulen (FH) und den Höheren Fachschulen (HF).
 
 <sup>2</sup> Dieses Stipendium soll Personen unterstützen, die eine solche Ausbildung ‒ sei es eine Erstausbildung, Weiterbildung oder Umschulung ‒ beginnen.
 
-<sup>3</sup> Es wird kein Stipendium für Pflegestudierende für eine Ausbildung gewährt, die zu einem höheren Abschluss als dem FH-Bachelor oder HF-Diplom führt (abweichend von Art. 3 Abs. 1 Bst. d StiG).
+<sup>3</sup> Es wird kein Stipendium für Pflegestudierende für eine Ausbildung gewährt, die zu einem höheren Abschluss als dem FH-Bachelor oder HF-Diplom führt (abweichend von Art. 3 Abs. 1 Bst. d StiG[^2]).
 
 <sup>4</sup> Es besteht kein Anspruch auf ein Pflegestipendium.
 
@@ -55,17 +47,17 @@ beschliesst:
 
 <sup>2</sup> Für die Gewährung eines Pflegestipendiums kann von den folgenden Bestimmungen abgewichen werden:
 
-- a) Artikel 3 Abs. 1 Bst. a, b und d StiG und Artikel 3 StiR: Vorbereitung auf eine Ausbildung und Zusatzausbildung;
-- b) Artikel 2 Abs. 2 Bst. b, 4 Abs. 1 Bst. c und 11 Abs. 1 und 5 StiG: anerkannte Ausbildungsstätten, freie Wahl von Ausbildungsrichtung und Ausbildungsort und Besuch einer Ausbildung im Ausland;
-- c) namentlich Artikel 6 StiG: Subsidiaritätsprinzip in Bezug auf die Eltern;
-- d) Artikel 7 Abs. 2 Bst. c und 8 Abs. 2 Bst. b StiG: Bildungsstufen und Arten von Ausbildungsbeiträgen;
-- e) Artikel 9 Abs. 5 StiG: Altersgrenze und Anzahl Jahre nachobligatorischer Ausbildung;
-- f) Artikel 10 Abs. 1 StiG: Empfänger;
-- g) Artikel 10 Abs. 2 StiG und 6 StiR: stipendienrechtlicher Wohnsitz;
-- h) Artikel 21 StiG: Finanzierung;
-- i) Artikel 9 Abs. 2 StiR: Höchstbetrag (Art. 5).
+- a) Artikel 3 Abs. 1 Bst. a, b und d StiG[^3] und Artikel 3 StiR[^4]: Vorbereitung auf eine Ausbildung und Zusatzausbildung;
+- b) Artikel 2 Abs. 2 Bst. b, 4 Abs. 1 Bst. c und 11 Abs. 1 und 5 StiG[^5]: anerkannte Ausbildungsstätten, freie Wahl von Ausbildungsrichtung und Ausbildungsort und Besuch einer Ausbildung im Ausland;
+- c) namentlich Artikel 6 StiG[^6]: Subsidiaritätsprinzip in Bezug auf die Eltern;
+- d) Artikel 7 Abs. 2 Bst. c und 8 Abs. 2 Bst. b StiG[^7]: Bildungsstufen und Arten von Ausbildungsbeiträgen;
+- e) Artikel 9 Abs. 5 StiG[^8]: Altersgrenze und Anzahl Jahre nachobligatorischer Ausbildung;
+- f) Artikel 10 Abs. 1 StiG[^9]: Empfänger;
+- g) Artikel 10 Abs. 2 StiG[^10] und 6 StiR[^11]: stipendienrechtlicher Wohnsitz;
+- h) Artikel 21 StiG[^12]: Finanzierung;
+- i) Artikel 9 Abs. 2 StiR[^13]: Höchstbetrag (Art. 5).
 
-<sup>3</sup> Die Berechnung des Pflegestipendiums wird abweichend vom StiR in Artikel 6 geregelt.
+<sup>3</sup> Die Berechnung des Pflegestipendiums wird abweichend vom StiR[^14] in Artikel 6 geregelt.
 
 ###### Art. 3 Subsidiärer Charakter des Pflegestipendiums
 
@@ -91,18 +83,18 @@ beschliesst:
 
 <sup>1</sup> Bei der Berechnung der Höhe des Pflegestipendiums werden die Kosten und alle Einkommen der Person in Ausbildung berücksichtigt.
 
-<sup>2</sup> Bei den Kosten wird wie folgt vom StiR abgewichen:
+<sup>2</sup> Bei den Kosten wird wie folgt vom StiR[^15] abgewichen:
 
-- a) Die berücksichtigten Unterhaltskosten der Person in Ausbildung entsprechen in Abweichung von Artikel 5 Abs. 2 Bst. a StiR höchstens denjenigen, die für die Berechnung der Ergänzungsleistungen zur AHV und IV gelten.
-- b) Die tatsächlichen Mietkosten werden in Abweichung von Artikel 5 Abs. 2 Bst. b StiR für die Wohnkosten bis zum Höchstbetrag der vom Bundesamt für Statistik zuletzt veröffentlichten durchschnittlichen Mietpreise des Kantons berücksichtigt.
+- a) Die berücksichtigten Unterhaltskosten der Person in Ausbildung entsprechen in Abweichung von Artikel 5 Abs. 2 Bst. a StiR[^16] höchstens denjenigen, die für die Berechnung der Ergänzungsleistungen zur AHV und IV gelten.
+- b) Die tatsächlichen Mietkosten werden in Abweichung von Artikel 5 Abs. 2 Bst. b StiR[^17] für die Wohnkosten bis zum Höchstbetrag der vom Bundesamt für Statistik zuletzt veröffentlichten durchschnittlichen Mietpreise des Kantons berücksichtigt.
 - c) Die Prämie für die Krankenversicherung wird in der Regel berücksichtigt; sie entspricht der kantonalen monatlichen Durchschnittsprämie für die obligatorische Krankenpflegeversicherung im Ausbildungsjahr (1. Semester).
-- d) Abweichend von Art. 29 Abs. 1 StiR wird keine Integrationszulage gewährt.
+- d) Abweichend von Art. 29 Abs. 1 StiR[^18] wird keine Integrationszulage gewährt.
 
 <sup>3</sup> Wenn die Person in Ausbildung mindestens ein Kind hat, werden gemäss der Norm D.4.4. der Schweizerischen Konferenz für Sozialhilfe bei gemeinsamem Haushalt die aktuellen Bruttoeinkommen zum Satz von 65 % und das Vermögen des anderen Elternteils gemäss der letzten Steuerveranlagung zum Satz von 10 % berücksichtigt.
 
 ###### Art. 7 Verfahren
 
-<sup>1</sup> Das Gesuch für ein Pflegestipendium muss jährlich bis zum 28. Februar des laufenden Ausbildungsjahres mit dem offiziellen Formular beim Amt für Ausbildungsbeiträge eingereicht werden. Wird ein Gesuch zwischen dem 1. März und dem 30. April eingereicht, so wird das Pflegestipendium nur für das zweite Semester ausgerichtet. Es wird kein Pflegestipendium gewährt, wenn das Gesuch nach dem 30. April eingereicht wird (Art. 10 StiR).
+<sup>1</sup> Das Gesuch für ein Pflegestipendium muss jährlich bis zum 28. Februar des laufenden Ausbildungsjahres mit dem offiziellen Formular beim Amt für Ausbildungsbeiträge eingereicht werden. Wird ein Gesuch zwischen dem 1. März und dem 30. April eingereicht, so wird das Pflegestipendium nur für das zweite Semester ausgerichtet. Es wird kein Pflegestipendium gewährt, wenn das Gesuch nach dem 30. April eingereicht wird (Art. 10 StiR[^19]).
 
 <sup>2</sup> Zur Bearbeitung und Beurteilung der Gesuche kann das Amt für Ausbildungsbeiträge mit anderen kommunalen und staatlichen Stellen kommunizieren, namentlich mit Ausbildungsstätten, der Ausgleichskasse, der Arbeitslosenkasse, der kantonalen Steuerverwaltung, dem kantonalen Sozialamt oder den Sozialdiensten.
 
@@ -136,9 +128,31 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 28.05.2024 | Erlass | Grunderlass | 01.07.2024 | 2024_040 |
+| 09.12.2025 | Ingress | geändert | 01.01.2026 | 2025_096 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 28.05.2024 | 01.07.2024 | 2024_040 |
+| Ingress | geändert | 09.12.2025 | 01.01.2026 | 2025_096 |
+
+[^1]: SR 811.22
+[^2]: SGF 44.1
+[^3]: SGF 44.1
+[^4]: SGF 44.11
+[^5]: SGF 44.1
+[^6]: SGF 44.1
+[^7]: SGF 44.1
+[^8]: SGF 44.1
+[^9]: SGF 44.1
+[^10]: SGF 44.1
+[^11]: SGF 44.11
+[^12]: SGF 44.1
+[^13]: SGF 44.11
+[^14]: SGF 44.11
+[^15]: SGF 44.11
+[^16]: SGF 44.11
+[^17]: SGF 44.11
+[^18]: SGF 44.11
+[^19]: SGF 44.11
