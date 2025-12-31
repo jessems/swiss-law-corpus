@@ -4,8 +4,8 @@ sr: "412.101.221.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/4"
 title: "Ordinanza della SEFRI del 27 novembre 2012 sulla formazione professionale di base Formatrice di fonderia/Formatore di fonderia con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/4/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2013-4-20240401-it-xml-10.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/4/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2013-4-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Formatrice di fonderia/Formatore di fonderia <br>con attestato federale di capacità (AFC)
 
-del 27 novembre 2012 (Stato 1° aprile 2024)
+del 27 novembre 2012 (Stato 1° gennaio 2026)
 
 | 41208 | Formatrice di fonderia AFC/Formatore di fonderia AFC Gussformerin EFZ/Gussformer EFZ Mouleuse de fonderie CFC/Mouleur de fonderie CFC |
 |---|---|
@@ -149,13 +149,13 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
-###### Art. 10 Requisiti professionali richiesti ai formatori[^9]
+###### Art. 10 Requisiti professionali richiesti ai formatori[^10]
 
-Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^10]
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^11]
 
 - a. attestato federale di capacità di formatrice di fonderia AFC/formatore di fonderia AFC con almeno due anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di formatrice di fonderia qualificata/formatore di fonderia qualificato con almeno due anni di esperienza professionale nel campo d’insegnamento;
@@ -166,7 +166,7 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 - g. diploma di una scuola universitaria professionale in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento;
 - h. titolo accademico in ambito pertinente con almeno due anni di esperienza professionale nel campo d’insegnamento.
 
-###### Art. 11[^11] Numero massimo di persone in formazione in azienda
+###### Art. 11[^12] Numero massimo di persone in formazione in azienda
 
 <sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
 
@@ -178,19 +178,19 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare un numero maggiore di persone in formazione nelle aziende che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
 
-# Sezione 7: Documentazione dell’apprendimento, rapporto sul periodo di pratica, rapporto di formazione e documentazione delle prestazioni[^12]
+# Sezione 7: Documentazione dell’apprendimento, rapporto sul periodo di pratica, rapporto di formazione e documentazione delle prestazioni[^13]
 
-###### Art. 12 Documentazione dell’apprendimento e rapporto sul periodo di pratica[^13]
+###### Art. 12 Documentazione dell’apprendimento e rapporto sul periodo di pratica[^14]
 
 <sup>1</sup> La persona in formazione tiene una documentazione dell’apprendimento, in cui annota regolarmente i principali lavori eseguiti, le capacità acquisite e le esperienze fatte in azienda.
 
 <sup>2</sup> Il formatore controlla e firma tale documentazione una volta al semestre. La discute con la persona in formazione almeno una volta al semestre.
 
-<sup>3</sup> ...[^14]
+<sup>3</sup> ...[^15]
 
 <sup>4</sup> Al termine della pratica l’azienda redige un rapporto relativo al periodo di pratica.
 
-###### Art. 12a[^15] Rapporto di formazione
+###### Art. 12a[^16] Rapporto di formazione
 
 <sup>1</sup> Alla fine di ogni semestre il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. Per farlo si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
@@ -200,7 +200,7 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 <sup>4</sup> Se nonostante le misure concordate gli obiettivi non sono raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
 
-###### Art. 13 Documentazione delle prestazioni nella formazione scolastica e nella formazione di base organizzata dalla scuola[^16]
+###### Art. 13 Documentazione delle prestazioni nella formazione scolastica e nella formazione di base organizzata dalla scuola[^17]
 
 Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
@@ -230,7 +230,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico individuale della durata da 16 a 24 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di 3 a 4 ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^17] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^18] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^19].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -250,7 +250,7 @@ La procedura di qualificazione con esame finale è superata se:
 Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto delle seguenti note:
 
 - a. la media arrotondata al punto o al mezzo punto delle sei note delle pagelle semestrali della materia «tecnica di fusione»;
-- b. la media arrotondata al punto o al mezzo punto delle sei note delle pagelle semestrali della materia «meccanica».[^18]
+- b. la media arrotondata al punto o al mezzo punto delle sei note delle pagelle semestrali della materia «meccanica».[^20]
 
 <sup>4</sup>
 
@@ -337,7 +337,7 @@ Sono abrogati:
 
 <sup>2</sup> Chi ripete l’esame finale di tirocinio per formatore di fonderia entro il 31 dicembre 2017 viene valutato, su richiesta, in base al diritto anteriore.
 
-###### Art. 23a[^19] Disposizioni transitorie della modifica del 12 ottobre 2017
+###### Art. 23a[^21] Disposizioni transitorie della modifica del 12 ottobre 2017
 
 <sup>1</sup> Le persone che hanno iniziato la formazione di formatore di fonderia prima dell’entrata in vigore della modifica del 12 ottobre 2017 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2021.
 
@@ -353,18 +353,20 @@ Sono abrogati:
 [^2]: RS 412.101
 [^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^4]: RS 822.115
-[^5]: Nuovo testo giusta il n. I 140 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: Nuovo testo giusta il n. II 140 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta la cifra I n. 140 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta la cifra II n. 140 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
-[^10]: Nuovo testo giusta il n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
-[^11]: Nuovo testo giusta il n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
-[^12]: Nuovo testo giusta il n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
-[^13]: Nuovo testo giusta il n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
-[^14]: Abrogato dal n. I dell’O della SEFRI del 12 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 5815).
-[^15]: Introdotto dal n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
-[^16]: Nuovo testo giusta il n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
-[^17]: RS 412.101.241
-[^18]: Nuovo testo giusta il n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
-[^19]: Introdotto dal n. I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: Nuovo testo giusta la cifra I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^11]: Nuovo testo giusta la cifra I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^12]: Nuovo testo giusta la cifra I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^13]: Nuovo testo giusta la cifra I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^14]: Nuovo testo giusta la cifra I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^15]: Abrogato dalla cifra I dell’O della SEFRI del 12 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 5815).
+[^16]: Introdotto dalla cifra I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^17]: Nuovo testo giusta la cifra I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^18]: RS 412.101.241
+[^19]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^20]: Nuovo testo giusta la cifra I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
+[^21]: Introdotto dalla cifra I dell’O della SEFRI del 12 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 5815).
