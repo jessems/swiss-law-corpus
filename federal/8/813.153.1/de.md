@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Verordnung vom 18. Mai 2005 über Gebühren für den Bundesvollzug der Chemikaliengesetzgebung (Chemikaliengebührenverordnung, ChemGebV)"
 short: "ChemGebV"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2005-469-20240701-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2005-469-20260101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Gebühren für den Bundesvollzug <br>der Chemikaliengesetzge
 
 (Chemikaliengebührenverordnung, ChemGebV)
 
-vom 18. Mai 2005 (Stand am 1. Juli 2024)
+vom 18. Mai 2005 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -169,18 +169,24 @@ Anhang
 | 2.1 Grundgebühr für einen Stoff und eine Verwendung | 10 000 – 40 000 |
 | 2.2 Zusatzgebühr für einen weiteren Stoff einer Stoffgruppe gemäss Anhang XI Abschnitt 1.5 der Verordnung (EG) Nr. 1907/2006[^9] | <br><br>1 000 – 10 000 |
 | 2.3 Zusatzgebühr für eine zusätzliche Verwendung | 1 000 – 10 000 |
-| 3 Bearbeitung einer Meldung über den Herstellungsprozess in einem geschlossenen System gemäss Anhang 1.17 Ziffer 4 | <br>500–3 000 |
+| 3[^10] Bearbeitung einer Meldung über den Herstellungsprozess in einem geschlossenen System gemäss Anhang 1.17 Ziffer 4 | <br>500–3 000 |
 | 4 Bearbeitung eines Gesuchs für die Rückerstattung der Gebühr nach Anhang 2.15 Ziffer 6.6<sup>bis</sup> |  |
 | 4.1 bei Gerätebatterien | 100 |
 | 4.2 bei Fahrzeug- und Industriebatterien | 400 |
+| 5 Ausstellung und Verlängerung einer Fachbewilligung nach den Artikeln 12 Absatz 4 und 9 Absatz 3 ChemRRV | 50 |
+| 5.1 Gebühr für einen Anpassungslehrgang nach Artikel 8*a* Absatz 3 ChemRRV | 300–500 |
+| 5.2 Gebühr für eine Prüfung nach Artikel 8*a* Absatz 3 ChemRRV | 50 |
+| 6 Bearbeitung eines Gesuchs um Anschluss an die Standardschnittstelle nach Artikel 10 der Verordnung vom 16. November 2022[^11] über das Register der Fachbewilligungen für die Verwendung von Pflanzenschutzmitteln |  |
+| 6.1 einmalige Gebühr für die Bearbeitung des Antrags und die Beratung für die Programmierung der Standardschnittstelle einschliesslich des Zertifikats und der Benutzerschulung | 200–7 000 |
+| 6.2 gegebenenfalls jährliche Zusatzgebühr für die technische Unterstützung, die Erneuerung des Zertifikats und die Kontrolle der Datenqualität | 200–5 000 |
 
-# IV. Gebühren nach der Verordnung über die Gute Laborpraxis <br>vom 18. Mai 2005<sup>[^10]</sup> (GLPV)
+# IV. Gebühren nach der Verordnung über die Gute Laborpraxis <br>vom 18. Mai 2005<sup>[^12]</sup> (GLPV)
 
 |  | Franken |
 |---|---|
 | Kontrolle betreffend Einhaltung der Guten Laborpraxis; Vorbereitung, Durchführung, Berichterstattung je halber Tag und Person | <br><br>600– 900 |
 
-Für die Gebührenerhebung durch das Schweizerische Heilmittelinstitut gilt Ziffer IV Absatz 3 des Anhangs der Verordnung vom 9. November 2001[^11] über die Gebühren des Schweizerischen Heilmittelinstituts.
+Für die Gebührenerhebung durch das Schweizerische Heilmittelinstitut gilt Ziffer IV Absatz 3 des Anhangs der Verordnung vom 9. November 2001[^13] über die Gebühren des Schweizerischen Heilmittelinstituts.
 
 [^1]: SR 813.1
 [^2]: SR 814.01
@@ -191,5 +197,7 @@ Für die Gebührenerhebung durch das Schweizerische Heilmittelinstitut gilt Ziff
 [^7]: SR 813.12
 [^8]: SR 814.81
 [^9]: Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dez. 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 412/2012. ABl. L 128 vom 16.5.2012, S. 1.
-[^10]: SR 813.112.1
-[^11]: [AS 2001 3525, 2002 3321, 2004 1367, 2005 2129. AS 2006 3681 Art. 14]. Siehe heute: die V über die Gebühren des Schweizerischen Heilmittelinstituts vom 2. Dez. 2011 (SR 812.214.5).
+[^10]: In Folge der Einfügung einer Ziff. 3 auf den 1. Juni 2023 (AS 2023 191) und einer Ziff. 4 auf den 1. Juli 2024 (AS 2024 254) wurden die Ziff. 3 ff. aus AS 2022 788 zu Ziff. 5 ff.
+[^11]: SR 814.88
+[^12]: SR 813.112.1
+[^13]: [AS 2001 3525; 2002 3321; 2004 1367; 2005 2129. AS 2006 3681 Art. 14]. Siehe heute: die V über die Gebühren des Schweizerischen Heilmittelinstituts vom 2. Dez. 2011 (SR 812.214.5).
