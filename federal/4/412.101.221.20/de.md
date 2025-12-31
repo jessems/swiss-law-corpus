@@ -4,8 +4,8 @@ sr: "412.101.221.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/758"
 title: "Verordnung des SBFI vom 16. Oktober 2009 über die berufliche Grundbildung Oberflächenpraktikerin/Oberflächenpraktiker mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/758/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2009-758-20240401-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/758/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2009-758-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Oberflächenpraktikerin/Oberflächenpraktiker <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 16. Oktober 2009 (Stand am 1. April 2024)
+vom 16. Oktober 2009 (Stand am 1. Januar 2026)
 
 | 42004 | Oberflächenpraktikerin EBA/Oberflächenpraktiker EBA Assistante en traitement de surface AFP/ Assistant en traitement de surface AFP Assistente in trattamenti di superficie CFP |
 |---|---|
@@ -156,7 +156,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten<br>Grundbildung
 
@@ -227,7 +227,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 6 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 2 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -302,7 +302,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität setzt sich zu
 
 <sup>3</sup> Alle Schwerpunkte müssen vertreten sein.
 
-<sup>4</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^10]. Sie konstituiert sich selbst.
+<sup>4</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^12]. Sie konstituiert sich selbst.
 
 <sup>5</sup>
 
@@ -319,8 +319,8 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 28. Dezember 1990[^11] über die Ausbildung und die Lehrabschlussprüfung der Feuerverzinkerinnen und Feuerverzinker;
-- b. der Lehrplan vom 28. Dezember 1990[^12] für den beruflichen Unterricht der Feuerverzinkerinnen und Feuerverzinker.
+- a. das Reglement vom 28. Dezember 1990[^13] über die Ausbildung und die Lehrabschlussprüfung der Feuerverzinkerinnen und Feuerverzinker;
+- b. der Lehrplan vom 28. Dezember 1990[^14] für den beruflichen Unterricht der Feuerverzinkerinnen und Feuerverzinker.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 19. Juni 1995 über die Einführungskurse für Feuerverzinkerinnen und Feuerverzinker wird widerrufen.
 
@@ -344,7 +344,9 @@ Es werden aufgehoben:
 [^6]: Fassung gemäss Ziff. II 88 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: SR 412.101.241
-[^10]: [AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1].
-[^11]: BBl 1991 II 304
-[^12]: BBl 1991 II 304
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: [AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1].
+[^13]: BBl 1991 II 304
+[^14]: BBl 1991 II 304
