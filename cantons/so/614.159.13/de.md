@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.13"
 title: "Steuerverordnung Nr. 13: Abzüge für Berufskosten"
 lang: "de"
-version: "2022-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.13/versions/5145/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.13/versions/5577/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15203"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 13: Abzüge für Berufskosten\*
 
-Vom 19.05.1987 (Stand 01.01.2022)
+Vom 19.05.1987 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -55,10 +55,10 @@ beschliesst:
 - c)\* bei Benützung eines Motorfahrrades oder eines Motorrades mit gelbem Kontrollschild, wenn die Entfernung zwischen Wohn- und Arbeitsstätte mindestens 1 km (einfache Wegstrecke) beträgt: bis 700 Franken;
 - d) bei Benützung eines Motorrades oder eines Privatautos, wenn die Entfernung zwischen Wohn- und Arbeitsstätte mindestens 1 km (einfache Wegstrecke) beträgt: der Betrag, den der Steuerpflichtige bei Benützung des zur Verfügung stehenden öffentlichen Verkehrsmittels hätte auslegen müssen; steht kein solches zur Verfügung oder kann dessen Benützung dem Steuerpflichtigen aus beachtlichen Gründen nicht zugemutet werden (z.B. wegen Gebrechlichkeit, beachtenswerter Entfernung der Wohn- oder Arbeitsstätte von der nächsten Haltestelle; ungünstigen Fahrplanes usw.) so können abgezogen werden:
   -  für Motorräder mit weissem Kontrollschild: 40 Rappen/km;
-  -  für Autos für die ersten 10'000 km 70 Rappen/km;
-  -  für Autos für die nächsten 10'000 km 55 Rappen/km;
-  -  für Autos für die nächsten 10'000 km 45 Rappen/km;
-  -  für Autos für jeden weiteren km 35 Rappen/km.
+  -  für Autos: 75 Rappen/km;
+  -  …
+  -  …
+  -  …
 
 <sup>2</sup> Für die Hin- und Rückfahrt über Mittag kann höchstens der Abzug für auswärtige Verpflegung nach § 4 Absatz 1 geltend gemacht werden.\*
 
@@ -171,6 +171,10 @@ GS 90, 865
 | 31.08.2015 | 01.01.2016 | § 6<sup>bis</sup> | aufgehoben | GS 2015, 39 |
 | 21.09.2021 | 01.01.2022 | § 3 Abs. 5 | eingefügt | GS 2021, 44 |
 | 21.09.2021 | 01.01.2022 | § 3 Abs. 6 | eingefügt | GS 2021, 44 |
+| 16.09.2025 | 01.01.2026 | § 3 Abs. 1, d), 2. | geändert | GS 2025, 40 |
+| 16.09.2025 | 01.01.2026 | § 3 Abs. 1, d), 3. | aufgehoben | GS 2025, 40 |
+| 16.09.2025 | 01.01.2026 | § 3 Abs. 1, d), 4. | aufgehoben | GS 2025, 40 |
+| 16.09.2025 | 01.01.2026 | § 3 Abs. 1, d), 5. | aufgehoben | GS 2025, 40 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -190,7 +194,11 @@ GS 90, 865
 | § 3 Abs. 1, b) | 22.08.2000 | 01.01.2001 | geändert | - |
 | § 3 Abs. 1, c) | 23.09.2008 | 01.01.2009 | geändert | - |
 | § 3 Abs. 1, d), 1. | 23.09.2008 | 01.01.2009 | geändert | - |
+| § 3 Abs. 1, d), 2. | 16.09.2025 | 01.01.2026 | geändert | GS 2025, 40 |
+| § 3 Abs. 1, d), 3. | 16.09.2025 | 01.01.2026 | aufgehoben | GS 2025, 40 |
+| § 3 Abs. 1, d), 4. | 16.09.2025 | 01.01.2026 | aufgehoben | GS 2025, 40 |
 | § 3 Abs. 1, d), 5. | 23.09.2008 | 01.01.2009 | geändert | - |
+| § 3 Abs. 1, d), 5. | 16.09.2025 | 01.01.2026 | aufgehoben | GS 2025, 40 |
 | § 3 Abs. 2 | 23.09.1997 | 01.01.1998 | geändert | - |
 | § 3 Abs. 4 | 22.08.2000 | 01.01.2001 | geändert | - |
 | § 3 Abs. 4 | 31.08.2015 | 01.01.2016 | aufgehoben | GS 2015, 39 |
