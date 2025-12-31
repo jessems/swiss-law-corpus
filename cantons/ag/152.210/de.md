@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.210"
 title: "Dekret über die Geschäftsführung des Grossen Rates"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.210/versions/3262/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.210/versions/3887/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1222"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Geschäftsführung des Grossen Rates
 
 (Geschäftsordnung, GO)
 
-Vom 04.06.1991 (Stand 01.01.2023)
+Vom 04.06.1991 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -78,7 +78,7 @@ beschliesst:
 
 ###### § 5 Organisation
 
-<sup>1</sup> Das Büro des Rates versammelt sich auf Einladung des Präsidenten so oft es die Geschäfte erfordern.
+<sup>1</sup> Das Büro des Rates tagt auf Einladung des Präsidenten so oft es die Geschäfte erfordern. \*
 
 <sup>2</sup> Der Präsident oder einer der beiden Vizepräsidenten führt den Vorsitz, stimmt mit und fällt bei Gleichheit der Stimmen den Stichentscheid.
 
@@ -109,15 +109,16 @@ beschliesst:
 - r) \* es weist Geschäfte im Bereich der Aussenbeziehungen der zuständigen Fachkommission zu. Diese übermittelt eine allfällige Stellungnahme dem Büro zuhanden des Regierungsrates;
 - s) \* es wählt die Mitglieder des Grossen Rates, die in interparlamentarische Geschäftsprüfungskommissionen gemäss interkantonalen Vereinbarungen Einsitz nehmen;
 - t) \* es bereitet die durch den Grossen Rat vorzunehmenden Wahlen vor und erlässt die für die Vorbereitung und Durchführung notwendigen Richtlinien;
-- u) \* es entscheidet über die Form der Einsichtnahme in die Kommissionsprotokolle und erlässt die dafür notwendigen Richtlinien.
+- u) \* es entscheidet über die Form der Einsichtnahme in die Kommissionsprotokolle und erlässt die dafür notwendigen Richtlinien;
+- v) \* es erlässt die für die Durchführung von virtuellen und hybriden Sitzungen notwendigen Richtlinien.
 
 ###### § 7 \* Abstimmungen
 
-<sup>1</sup> Der Parlamentsdienst führt die Präsenzlisten.
+<sup>1</sup> Der Parlamentsdienst erhebt die Anwesenheit. \*
 
 <sup>2</sup> In der Regel erfolgt die Zählung mit einer elektronischen Abstimmungsanlage.
 
-<sup>3</sup> In Ausnahmefällen kann der Ratspräsident zur Feststellung von Abstimmungsergebnissen vier Stimmenzähler bezeichnen.
+<sup>3</sup> In Ausnahmefällen kann der Ratspräsident zur Feststellung von Abstimmungsergebnissen vier Stimmenzähler bezeichnen oder die Stimmen mit einer anderen geeigneten Methode auszählen lassen. \*
 
 <sup>4</sup> Das Büro regelt die Einzelheiten in einem Reglement.
 
@@ -145,19 +146,23 @@ beschliesst:
 
 <sup>1</sup> Kommissionsbeschlüsse auf Grund delegierter Entscheidungsbefugnisse sind dem Ratspräsidenten bekannt zu geben, sobald sie gefasst sind.
 
-<sup>2</sup> Der Ratspräsident traktandiert die Geschäfte auf eine der nächsten Sitzungen und gibt in der Einladung bekannt, dass das Kommissionsprotokoll und die Akten beim Parlamentsdienst zur Einsichtnahme aufliegen. \*
+<sup>2</sup> Der Ratspräsident traktandiert die Geschäfte auf eine der nächsten Sitzungen und gibt in der Einladung bekannt, dass das Kommissionsprotokoll und die Akten beim Parlamentsdienst zur Einsichtnahme aufliegen oder elektronisch zur Verfügung stehen. \*
 
 <sup>3</sup> Das weitere Verfahren richtet sich sinngemäss nach § 8 Absatz 2 und 3.
 
 ###### § 12 Beratungen
 
-<sup>1</sup> Die Kommissionen ordnen den Gang ihrer Beratungen selbstständig. Der Präsident bestimmt Ort und Zeit der Sitzungen.
+<sup>1</sup> Die Kommissionen ordnen den Gang ihrer Beratungen selbstständig. Der Präsident bestimmt Ort, Zeit und Art der Sitzungen. \*
 
 <sup>2</sup> Ein Viertel der Kommissionsmitglieder kann die Einberufung einer Sitzung verlangen.
 
 <sup>3</sup> Die Kommissionen wählen aus ihrer Mitte einen Vizepräsidenten, der die Aufgaben des Präsidenten übernimmt, wenn dieser verhindert ist.
 
 <sup>4</sup> Die Kommissionen sind verhandlungsfähig, wenn die Mehrheit der Mitglieder anwesend ist.
+
+###### § 12a \* Virtuelle und hybride Sitzungen von Subkommissionen und Arbeitsgruppen
+
+<sup>1</sup> Sitzungen von Subkommissionen und Arbeitsgruppen können virtuell oder hybrid durchgeführt werden.
 
 ###### § 13 Protokoll
 
@@ -254,7 +259,7 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Die Akten der zur Behandlung gelangenden Begnadigungsgesuche liegen beim Parlamentsdienst zur Einsicht auf. \*
+<sup>3</sup> Die Akten der zur Behandlung gelangenden Begnadigungsgesuche liegen beim Parlamentsdienst zur Einsicht auf oder stehen elektronisch zur Verfügung. \*
 
 ###### § 20a \* Einbürgerungskommission
 
@@ -264,7 +269,7 @@ beschliesst:
 
 <sup>3</sup> Die Einbürgerungskommission beziehungsweise der Grosse Rat kann mittels Beschluss und unter Orientierung des zuständigen Departements sowie der Gemeinde die Vornahme eigener Erhebungen ausnahmsweise an einzelne Mitglieder übertragen.
 
-<sup>4</sup> Die Akten der zur Behandlung gelangenden Einbürgerungsgesuche liegen beim Parlamentsdienst zur Einsicht auf.
+<sup>4</sup> Die Akten der zur Behandlung gelangenden Einbürgerungsgesuche liegen beim Parlamentsdienst zur Einsicht auf oder stehen elektronisch zur Verfügung. \*
 
 ###### § 20b \* Kommission für öffentliche Sicherheit
 
@@ -357,7 +362,7 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Die Ratsmitglieder können bei der Staatskanzlei die Vernehmlassungen des Regierungsrates an Bundesbehörden samt den Unterlagen des Bundes beziehen.
+<sup>2</sup> Die Ratsmitglieder können die Vernehmlassungen des Regierungsrats an Bundesbehörden samt den Unterlagen des Bundes bei der Staatskanzlei beziehen oder elektronisch einsehen. \*
 
 <sup>3</sup> Die Akten erledigter Geschäfte sind im Staatsarchiv aufzubewahren.
 
@@ -407,7 +412,7 @@ beschliesst:
 
 <sup>1</sup> Die Einladung mit den erforderlichen Unterlagen soll vier Tage vor der Sitzung im Besitz der Ratsmitglieder sein.
 
-<sup>2</sup> Die Anwesenheit der Ratsmitglieder wird zu Beginn jeder Sitzung durch Eintragung in die Präsenzliste oder durch Namensaufruf festgestellt.
+<sup>2</sup> Die Anwesenheit der Ratsmitglieder wird zu Beginn jeder Sitzung festgestellt. \*
 
 <sup>3</sup> Ratsmitglieder, die an der Teilnahme verhindert sind, entschuldigen sich beim Ratssekretär. \*
 
@@ -617,7 +622,7 @@ beschliesst:
 
 ###### § 70 \* Veröffentlichung der Abstimmungsdaten
 
-<sup>1</sup> Die elektronische Abstimmungsanlage zählt und speichert die abgegebenen Stimmen bei jeder Abstimmung. Das Stimmenverhalten der Ratsmitglieder und das Resultat werden auf Anzeigetafeln angezeigt.
+<sup>1</sup> Die elektronische Abstimmungsanlage zählt und speichert die abgegebenen Stimmen bei jeder Abstimmung. Das Stimmenverhalten der Ratsmitglieder und das Resultat werden angezeigt. \*
 
 <sup>2</sup> Der Ratspräsident gibt das Ergebnis bekannt.
 
@@ -755,11 +760,15 @@ beschliesst:
 
 # 5. Entschädigungen der Ratsmitglieder
 
+###### § 86a \* Grundentschädigung
+
+<sup>1</sup> Die Mitglieder des Grossen Rates beziehen eine jährliche Grundentschädigung von Fr. 5'000.–.
+
 ###### § 87 Sitzungsgeld
 
-<sup>1</sup> Die Mitglieder des Grossen Rates beziehen für die Teilnahme an den Sitzungen des Rates, des Büros sowie der Kommissionen ein Sitzungsgeld von Fr. 150.–. \*
+<sup>1</sup> Die Mitglieder des Grossen Rates beziehen für die Teilnahme an den Sitzungen des Rates, des Büros sowie der Kommissionen ein Sitzungsgeld von Fr. 160.– pro Sitzung bis zwei Stunden. \*
 
-<sup>2</sup> Dauern eine oder mehrere Sitzungen am gleichen Tag zusammen mehr als drei Stunden, werden zwei, bei mehr als sechs Stunden drei Sitzungsgelder ausgerichtet. § 1 Abs. 2 des Gesetzes über die Entschädigung der Mitglieder des Grossen Rates vom 16. Dezember 1986[^8] bleibt vorbehalten. \*
+<sup>2</sup> Dauert eine Sitzung mehr als zwei Stunden, wird das Sitzungsgeld für jede weitere angefangene Stunde um Fr. 80.– erhöht. \*
 
 ###### § 88 \* Reiseentschädigungen
 
@@ -771,6 +780,8 @@ beschliesst:
 
 <sup>2</sup> Bei zwei- und mehrtägigen Sitzungen beträgt die Entschädigung Fr. 120.– für Nachtessen, Übernachten und Morgenessen, sofern eine Rückkehr an den Wohnsitz nicht möglich oder für den Sitzungsverlauf zu erschwerend ist. Die Reiseentschädigung für die Hin- und Rückreise wird in diesem Fall nur einmal ausgerichtet.
 
+<sup>3</sup> Bei virtueller Teilnahme an einer Sitzung besteht kein Anspruch auf eine Spesenentschädigung. \*
+
 ###### § 90 Zusätzliche Entschädigungen
 
 <sup>1</sup> Der Präsident des Rates bezieht eine Entschädigung von Fr. 20'000.–, die beiden Vizepräsidenten eine solche von je Fr. 5'000.–. \*
@@ -781,9 +792,9 @@ beschliesst:
 
 ###### § 91 Anspruchsberechtigung
 
-<sup>1</sup> Auf Sitzungsgeld mit Reiseentschädigung haben nur diejenigen Mitglieder Anspruch, die sich bis spätestens eine Stunde nach Sitzungsbeginn in die Präsenzliste eingetragen haben.
+<sup>1</sup> Auf Sitzungsgeld und allfällige Reiseentschädigung haben nur diejenigen Mitglieder Anspruch, die sich bis spätestens eine Stunde nach Sitzungsbeginn gemeldet haben. \*
 
-<sup>2</sup> Ist der Rat nicht mehr verhandlungsfähig, ist die Präsenz durch Namensaufruf festzustellen. Die unentschuldigt Abwesenden haben keinen Anspruch auf Sitzungsgeld und Reiseentschädigung.
+<sup>2</sup> Ist der Rat nicht mehr verhandlungsfähig, ist die Anwesenheit festzustellen. Die unentschuldigt Abwesenden haben keinen Anspruch auf Sitzungsgeld und Reiseentschädigung. \*
 
 # 6. Schluss- und Übergangsbestimmungen \*
 
@@ -993,6 +1004,25 @@ Bd. 13 S. 547
 | 18.01.2022 | 01.01.2023 | § 83a | eingefügt | 2022/18-06 |
 | 20.09.2022 | 01.01.2023 | § 17 Abs. 4 | aufgehoben | 2022/18-09 |
 | 20.09.2022 | 01.01.2023 | § 20c | eingefügt | 2022/18-09 |
+| 22.10.2024 | 01.01.2026 | § 86a | eingefügt | 2025/06-03 |
+| 22.10.2024 | 01.01.2026 | § 87 Abs. 1 | geändert | 2025/06-03 |
+| 22.10.2024 | 01.01.2026 | § 87 Abs. 2 | geändert | 2025/06-03 |
+| 17.06.2025 | 01.01.2026 | § 5 Abs. 1 | geändert | 2025/08-05 |
+| 17.06.2025 | 01.01.2026 | § 6 Abs. 1, lit. u) | geändert | 2025/08-05 |
+| 17.06.2025 | 01.01.2026 | § 6 Abs. 1, lit. v) | eingefügt | 2025/08-05 |
+| 17.06.2025 | 01.01.2026 | § 7 Abs. 1 | geändert | 2025/08-05 |
+| 17.06.2025 | 01.01.2026 | § 7 Abs. 3 | geändert | 2025/08-05 |
+| 17.06.2025 | 01.01.2026 | § 11 Abs. 2 | geändert | 2025/08-05 |
+| 17.06.2025 | 01.01.2026 | § 12 Abs. 1 | geändert | 2025/08-05 |
+| 17.06.2025 | 01.01.2026 | § 12a | eingefügt | 2025/08-05 |
+| 17.06.2025 | 01.01.2026 | § 20 Abs. 3 | geändert | 2025/08-05 |
+| 17.06.2025 | 01.01.2026 | § 20a Abs. 4 | geändert | 2025/08-05 |
+| 17.06.2025 | 01.01.2026 | § 37 Abs. 2 | geändert | 2025/08-05 |
+| 17.06.2025 | 01.01.2026 | § 42 Abs. 2 | geändert | 2025/08-05 |
+| 17.06.2025 | 01.01.2026 | § 70 Abs. 1 | geändert | 2025/08-05 |
+| 17.06.2025 | 01.01.2026 | § 89 Abs. 3 | eingefügt | 2025/08-05 |
+| 17.06.2025 | 01.01.2026 | § 91 Abs. 1 | geändert | 2025/08-05 |
+| 17.06.2025 | 01.01.2026 | § 91 Abs. 2 | geändert | 2025/08-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1015,6 +1045,7 @@ Bd. 13 S. 547
 | § 4 Abs. 1, lit. o) | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
 | § 4 Abs. 1, lit. o) | 18.01.2022 | 01.01.2023 | geändert | 2022/18-05 |
 | § 4 Abs. 1, lit. p) | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-05 |
+| § 5 Abs. 1 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-05 |
 | § 5 Abs. 4 | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
 | § 6 Abs. 1, lit. e) | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
 | § 6 Abs. 1, lit. e) | 12.12.2017 | 01.05.2018 | geändert | 2018/3-03 |
@@ -1030,10 +1061,17 @@ Bd. 13 S. 547
 | § 6 Abs. 1, lit. t) | 12.12.2017 | 01.05.2018 | geändert | 2018/3-03 |
 | § 6 Abs. 1, lit. u) | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
 | § 6 Abs. 1, lit. u) | 12.12.2017 | 01.05.2018 | geändert | 2018/3-03 |
+| § 6 Abs. 1, lit. u) | 17.06.2025 | 01.01.2026 | geändert | 2025/08-05 |
+| § 6 Abs. 1, lit. v) | 17.06.2025 | 01.01.2026 | eingefügt | 2025/08-05 |
 | § 7 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
+| § 7 Abs. 1 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-05 |
+| § 7 Abs. 3 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-05 |
 | § 9 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
 | § 9 | 26.08.2014 | 01.03.2015 | aufgehoben | 2015/1-04 |
 | § 11 Abs. 2 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
+| § 11 Abs. 2 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-05 |
+| § 12 Abs. 1 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-05 |
+| § 12a | 17.06.2025 | 01.01.2026 | eingefügt | 2025/08-05 |
 | § 13 Abs. 1 | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
 | § 13 Abs. 2<sup>bis</sup> | 26.08.2014 | 01.03.2015 | eingefügt | 2015/1-04 |
 | § 15 Abs. 2 | 11.01.2005 | 01.05.2005 | eingefügt | 2005 S. 82 |
@@ -1065,7 +1103,9 @@ Bd. 13 S. 547
 | § 20 Abs. 1, lit. 4. | 12.12.2017 | 01.05.2018 | geändert | 2018/3-03 |
 | § 20 Abs. 2 | 12.03.2013 | 01.01.2014 | aufgehoben | 2013/7-05 |
 | § 20 Abs. 3 | 12.03.2013 | 01.01.2014 | geändert | 2013/7-05 |
+| § 20 Abs. 3 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-05 |
 | § 20a | 12.03.2013 | 01.01.2014 | eingefügt | 2013/7-05 |
+| § 20a Abs. 4 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-05 |
 | § 20b | 12.05.2020 | 01.08.2020 | eingefügt | 2020/11-01 |
 | § 20c | 20.09.2022 | 01.01.2023 | eingefügt | 2022/18-09 |
 | § 21 | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
@@ -1093,12 +1133,14 @@ Bd. 13 S. 547
 | § 36 Abs. 1, lit. d) | 12.05.2020 | 01.08.2020 | aufgehoben | 2020/11-02 |
 | § 36 Abs. 3 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
 | § 37 Abs. 1 | 11.01.2005 | 01.05.2005 | aufgehoben | 2005 S. 82 |
+| § 37 Abs. 2 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-05 |
 | § 38 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
 | § 39 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 82 |
 | § 39 Abs. 1, lit. b) | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 41 | 20.11.2001 | 01.01.2002 | Titel geändert | 2001 S. 266 |
 | § 41 Abs. 2 | 20.11.2001 | 01.01.2002 | geändert | 2001 S. 266 |
 | § 41 Abs. 3 | 20.11.2001 | 01.01.2002 | geändert | 2001 S. 266 |
+| § 42 Abs. 2 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-05 |
 | § 42 Abs. 3 | 18.03.1997 | 28.04.1997 | geändert | 1997 S. 83 |
 | § 43 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 43a | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
@@ -1127,6 +1169,7 @@ Bd. 13 S. 547
 | § 67 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-05 |
 | § 69 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
 | § 70 | 11.01.2005 | 01.05.2005 | totalrevidiert | 2005 S. 82 |
+| § 70 Abs. 1 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-05 |
 | § 70 Abs. 3 | 24.08.2010 | 01.01.2011 | geändert | 2010/5-14 |
 | § 70 Abs. 3, lit. a) | 24.08.2010 | 01.01.2011 | aufgehoben | 2010/5-14 |
 | § 70 Abs. 3, lit. b) | 24.08.2010 | 01.01.2011 | aufgehoben | 2010/5-14 |
@@ -1155,11 +1198,17 @@ Bd. 13 S. 547
 | § 83 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
 | § 83a | 18.01.2022 | 01.01.2023 | eingefügt | 2022/18-06 |
 | § 85 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 82 |
+| § 86a | 22.10.2024 | 01.01.2026 | eingefügt | 2025/06-03 |
 | § 87 Abs. 1 | 08.01.2008 | 01.04.2008 | geändert | 2008 S. 97 |
+| § 87 Abs. 1 | 22.10.2024 | 01.01.2026 | geändert | 2025/06-03 |
 | § 87 Abs. 2 | 20.11.2001 | 01.01.2002 | eingefügt | 2001 S. 266 |
+| § 87 Abs. 2 | 22.10.2024 | 01.01.2026 | geändert | 2025/06-03 |
 | § 88 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 82 |
 | § 89 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 82 |
+| § 89 Abs. 3 | 17.06.2025 | 01.01.2026 | eingefügt | 2025/08-05 |
 | § 90 Abs. 1 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 82 |
+| § 91 Abs. 1 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-05 |
+| § 91 Abs. 2 | 17.06.2025 | 01.01.2026 | geändert | 2025/08-05 |
 | Titel 6. | 11.01.2005 | 01.05.2005 | geändert | 2005 S. 82 |
 | § 92 | 18.03.1997 | 28.04.1997 | totalrevidiert | 1997 S. 83 |
 | § 92 Abs. 1 | 26.08.2014 | 01.03.2015 | geändert | 2015/1-04 |
@@ -1177,4 +1226,3 @@ Bd. 13 S. 547
 [^5]: SAR 612.310
 [^6]: SR 121
 [^7]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
-[^8]: AGS Bd. 12 S. 217; aufgehoben (AGS 2009 S. 163)
