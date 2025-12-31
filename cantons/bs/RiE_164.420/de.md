@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 164.420"
 title: "Spesenreglement der Gemeindeverwaltung Riehen"
 lang: "de"
-version: "2020-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20164.420/versions/4888/show_as_json"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20164.420/versions/6711/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4910"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 164.420
 
 Spesenreglement der Gemeindeverwaltung Riehen[^1]
 
-Vom 4. Dezember 2007 (Stand 1. Mai 2020)
+Vom 4. Dezember 2007 (Stand 1. Januar 2026)
 
 Der Gemeinderat Riehen
 
@@ -58,7 +58,7 @@ erlässt gestützt auf § 49 Abs. 2 lit. k der Personalordnung vom 24. April 200
 
 <sup>3</sup> Die Fahrtkosten werden pro Kalenderjahr bis zur Summe des doppelten Betrags eines Jahres-Halbtax-Abonnements voll vergütet. Danach erfolgt die Vergütung zum 1/2 Tarif. Vorbehalten bleibt § 4a. \*
 
-<sup>4</sup> Für lokale Dienstfahrten mit Tram oder Bus wird den Mitarbeiterinnen und Mitarbeitern eine entsprechende Fahrkarte zur Verfügung gestellt.
+<sup>4</sup> … \*
 
 ###### § 4a \*
 
@@ -126,11 +126,7 @@ erlässt gestützt auf § 49 Abs. 2 lit. k der Personalordnung vom 24. April 200
 
 <sup>4</sup> Die Mitglieder der erweiterten Geschäftsleitung sind befugt, für Repräsentationszwecke im Einzelfall bis maximal CHF 200 auszulegen. Sie vermerken auf dem Rückerstattungsbeleg den Verwendungszweck. Die Rückerstattung erfolgt gemäss § 12. \*
 
-###### § 10a \* Kosten für privates Handy
-
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter, welche keinen Anspruch auf ein Geschäftshandy haben und welche zwecks geschäftlicher Erreichbarkeit ihr privates Handy zur Verfügung stellen, wird mit Bewilligung der oder des Vorgesetzten eine monatliche Pauschale von CHF 10 ausgerichtet. \*
-
-<sup>2</sup> Allfällige Schadenersatzansprüche bei Diebstahl, Verlust, Beschädigung oder Defekt des Geräts sowie dienstlich verursachte Zusatzkosten, insbesondere Roaminggebühren, Premiumdienste und Apps, sind mit dieser Pauschale bereits vollständig abgegolten.
+###### § 10a \* …
 
 # V. Administrative Bestimmungen
 
@@ -142,11 +138,11 @@ erlässt gestützt auf § 49 Abs. 2 lit. k der Personalordnung vom 24. April 200
 
 ###### § 12 Spesenabrechnung
 
-<sup>1</sup> Die Spesenabrechnungen sind nach Beendigung des Spesenereignisses, bei wiederkehrenden Ausgaben mindestens jedoch halbjährlich zu erstellen und zusammen mit den entsprechenden Belegen und dem Spesenformular der oder dem zuständigen Vorgesetzten zum Visum vorzulegen. Bei Spesen im Zusammenhang mit Weiterbildungen ist zusätzlich das Visum der Leitung des Fachbereichs Personal notwendig. \*
+<sup>1</sup> Die Spesenabrechnungen und Spesenbelege sind nach Beendigung des Spesenereignisses bis zum von der Verwaltungsleiterin oder dem Verwaltungsleiter festgelegten Stichtag, bei wiederkehrenden Ausgaben mindestens jedoch halbjährlich im digitalen Personalinformationssystem zu erfassen. Die Vorgesetzten kontrollieren und visieren diese bis spätestens zum dafür festgelegten Stichtag. Bei Spesen im Zusammenhang mit Weiterbildungen ist zusätzlich das Visum der Leitung des Stabs Personal notwendig. \*
 
-<sup>2</sup> Die Rückerstattung erfolgt nach der Einreichung des visierten Spesenformulars und der Belege im Rahmen der Lohnauszahlungen. Die visierten Spesenformulare sind zusammen mit den notwendigen Belegen jeweils bis spätestens zum 14. des laufenden Monats der Lohnbuchhaltung einzureichen. \*
+<sup>2</sup> Die Rückerstattung erfolgt im Rahmen der Lohnauszahlungen. \*
 
-<sup>3</sup> Als Belege gelten die Originaldokumente wie Quittungen, quittierte Rechnungen, Kassenbons, Rechnungsbelege zu den Kreditkartenabrechnungen oder Fahrkostenbelege. Bei elektronischen Tickets gelten die Ausdrucke zum Ticketbezug als entsprechende Belege. \*
+<sup>3</sup> Als Belege gelten insbesondere Quittungen, quittierte Rechnungen, Kassenbons, Rechnungsbelege zu den Kreditkartenabrechnungen, Fahrkostenbelege oder Tickets, die den Nachweis für den Spesenfall erbringen. \*
 
 # VI. Schlussbestimmungen
 
@@ -199,6 +195,11 @@ KB 15.12.2007
 | 12.12.2017 | 01.01.2018 | § 12 Abs. 2 | geändert | KB 16.12.2017 |
 | 12.12.2017 | 01.01.2018 | § 12 Abs. 3 | geändert | KB 16.12.2017 |
 | 17.03.2020 | 01.05.2020 | § 10a Abs. 1 | geändert | KB 25.04.2020 |
+| 02.12.2025 | 01.01.2026 | § 4 Abs. 4 | aufgehoben | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 10a | aufgehoben | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 12 Abs. 1 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 12 Abs. 2 | geändert | KB 06.12.2025 |
+| 02.12.2025 | 01.01.2026 | § 12 Abs. 3 | geändert | KB 06.12.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -214,6 +215,7 @@ KB 15.12.2007
 | § 4 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
 | § 4 Abs. 2 | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
 | § 4 Abs. 3 | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 4 Abs. 4 | 02.12.2025 | 01.01.2026 | aufgehoben | KB 06.12.2025 |
 | § 4a | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
 | § 5 Abs. 1 | 21.06.2016 | 01.07.2016 | geändert | KB 29.06.2016 |
 | § 5 Abs. 2, lit. c) | 21.06.2016 | 01.07.2016 | geändert | KB 29.06.2016 |
@@ -232,13 +234,17 @@ KB 15.12.2007
 | § 10 Abs. 4 | 21.06.2016 | 01.07.2016 | geändert | KB 29.06.2016 |
 | § 10 Abs. 4 | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
 | § 10a | 12.12.2017 | 01.01.2018 | eingefügt | KB 16.12.2017 |
+| § 10a | 02.12.2025 | 01.01.2026 | aufgehoben | KB 06.12.2025 |
 | § 10a Abs. 1 | 17.03.2020 | 01.05.2020 | geändert | KB 25.04.2020 |
 | § 11 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
 | § 12 Abs. 1 | 21.06.2016 | 01.07.2016 | geändert | KB 29.06.2016 |
 | § 12 Abs. 1 | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 12 Abs. 1 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 | § 12 Abs. 2 | 21.06.2016 | 01.07.2016 | geändert | KB 29.06.2016 |
 | § 12 Abs. 2 | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 12 Abs. 2 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 | § 12 Abs. 3 | 12.12.2017 | 01.01.2018 | geändert | KB 16.12.2017 |
+| § 12 Abs. 3 | 02.12.2025 | 01.01.2026 | geändert | KB 06.12.2025 |
 
 [^1]: Dieses Spesenreglement wurde von der Steuerverwaltung des Kantons Basel-Stadt genehmigt. Aufgrund der Genehmigung verzichtet die Gemeindeverwaltung auf die betragsmässige Bescheinigung der nach diesem Reglement abgerechneten Spesen in den Lohnausweisen. Jede Änderung dieses Spesenreglements oder dessen Ersatz wird der Steuerverwaltung wiederum vorgängig zur Genehmigung unterbreitet.
 [^2]: RiE 162.100.
