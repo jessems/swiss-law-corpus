@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.1"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "fr"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/253717/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257013/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21847"
 format: "pdf"
 ---
@@ -15,11 +15,13 @@ format: "pdf"
 
 Ordonnance
 cantonale sur la mensuration officielle (OCMO)
-du 05.03.1997 (état au 01.02.2025)
+du 05.03.1997 (état au 01.01.2026)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 12, 13, alinéa 2, 17, alinéa 2, 23, alinéa 2 et 42, alinéa 1 de l’ordonnance fédérale du 18 novembre 1992 sur la mensuration officielle (OMO) 1)
-et l’article 67 de la loi cantonale du 8 juin 2015 sur la géoinformation (LCGéo)2) *
+vu les articles 12, 13, alinéa 2, 17, alinéa 2, 23, alinéa 3 et 42, alinéa 1 de l’ordonnance fédérale du 18 novembre 1992 sur la mensuration officielle (OMO)1),
+l’article 32, alinéas 2 et 3 de l’ordonnance du DDPS du 24 août 2023 sur la
+mensuration officielle (OMO-DDPS)2) et l’article 67 de la loi cantonale du 8 juin
+2015 sur la géoinformation (LCGéo)3), *
 arrête:
 
 1 Mise à jour permanente et gestion des données de la
@@ -43,10 +45,11 @@ g * communique au service du cadastre toute modification représentable sur
 le plan d’ensemble des données de la mensuration officielle dans la région n’ayant pas fait l’objet d’une mensuration;
 h * communique toute obtention de données au service du cadastre dans le
 cadre du rapport annuel.
-
 1)
 
 RS 211.432.2
+RS 211.432.21
+3)
 RSB 215.341
 * Tableaux des modifications à la fin du document
 97-34
@@ -60,7 +63,7 @@ RSB 215.341
 
 Il ou elle se procure les ressources personnelles et matérielles nécessaires à
 l’accomplissement de ses tâches. Il ou elle garantit que son système informatique respecte les exigences définies dans l’ordonnance du DDPS du 24 août
-2023 sur la mensuration officielle (OMO-DDPS) 3) et à l’article 15 de l’ordonnance technique du DFJP et du DDPS du 28 décembre 2012 concernant le registre foncier (OTRF)4). *
+2023 sur la mensuration officielle (OMO-DDPS) 4) et à l’article 15 de l’ordonnance technique du DFJP et du DDPS du 28 décembre 2012 concernant le registre foncier (OTRF)5). *
 3
 
 La commune met à la disposition du géomètre conservateur ou de la géomètre conservatrice les éléments de la mensuration officielle qui lui sont nécessaires.
@@ -80,7 +83,7 @@ Il ou elle est tenue d'assumer les mandats portant sur des tâches qui relèvent
 de sa compétence.
 4
 
-Il ou elle a le droit de refuser des mandats si l'avance de frais prévue par l'article 61 LCGéo5) n'est pas accordée. *
+Il ou elle a le droit de refuser des mandats si l'avance de frais prévue par l'article 61 LCGéo6) n'est pas accordée. *
 Art. 3 2 Obligation de se récuser
 1
 Dans l'accomplissement de ses tâches, le géomètre conservateur ou la géomètre conservatrice se récuse s'il ou elle a un intérêt personnel dans l'affaire
@@ -89,9 +92,9 @@ ou pourrait apparaître comme prévenue pour d'autres raisons.
 
 Dans ces cas, il ou elle transmet le dossier à son suppléant ou à sa suppléante.
 
-3)
 4)
 5)
+6)
 
 RS 211.432.21
 RS 211.432.11
@@ -175,9 +178,10 @@ Le géomètre conservateur ou la géomètre conservatrice et le bureau du regist
 les renseignements nécessaires à l'accomplissement de leurs tâches. *
 2
 
-Le géomètre conservateur ou la géomètre conservatrice veille à ce que la
-couche d'information «biens-fonds» concorde avec le registre foncier. Les données de la première ne peuvent être modifiées à titre définitif qu'après avoir été
-inscrites au second.
+Le géomètre conservateur ou la géomètre conservatrice veille à ce que les
+immeubles de la mensuration officielle concordent avec le registre foncier. Les
+données des premiers ne peuvent être modifiées à titre définitif qu'après avoir
+été inscrites au second. *
 3
 
 Au surplus, les relations entre le géomètre conservateur ou la géomètre
@@ -195,8 +199,10 @@ du registre foncier. *
 Art. 12a *
 Réquisition d'inscription et suppression des affaires en cours
 1
-L'inscription au registre foncier des affaires en cours relevant de la couche
-d'information «biens-fonds» doit être requise dans l'année qui suit l'établissement de l'acte de mutation. Le géomètre conservateur ou la géomètre conservatrice renseigne le mandant ou la mandante à ce sujet.
+L'inscription au registre foncier des affaires en cours relevant des immeubles
+doit être requise dans l'année qui suit l'établissement de l'acte de mutation. Le
+géomètre conservateur ou la géomètre conservatrice renseigne le mandant ou
+la mandante à ce sujet. *
 2
 
 Le bureau du registre foncier peut, pour de justes motifs, prolonger le délai de
@@ -208,7 +214,7 @@ Sur injonction du bureau du registre foncier, le géomètre conservateur ou la
 géomètre conservatrice annule les affaires en cours n'ayant fait l'objet d'aucune réquisition d'inscription dans le délai prescrit ou prolongé. *
 4
 
-Les frais d'annulation de la mutation et de rétablissement éventuel de l'abornement antérieur sont supportés par le mandant ou la mandante.
+Les frais d'annulation de la mutation et de rétablissement éventuel de l'abornement antérieur sont supportés par le mandant ou la mandante. *
 Art. 12b *
 Système d’annonces
 1
@@ -324,26 +330,28 @@ dans le domaine de la mensuration officielle.
 
 Il coordonne le financement et les décomptes conformément à l’article 56 LCGéo.
 
+3c Modèle de géodonnées de la mensuration officielle *
+Art. 16e *
+1
+Le canton est tenu, en vertu du droit fédéral, de procéder au passage au nouveau modèle de géodonnées de la mensuration officielle et de mettre en
+œuvre ce dernier.
+
+215.341.1
+
+8
+
 4 Dispositions finales
 Art. 17 Contrats de mise à jour existants
 1
 L'entrée en vigueur de la présente ordonnance annule les contrats de mise à
-jour conclus entre les arrondissements de mise à jour et les géomètres d'arrondissement (art. 48 LMO6)). *
+jour conclus entre les arrondissements de mise à jour et les géomètres d'arrondissement (art. 48 LMO7)). *
 Art. 18 Abrogation de textes législatifs
 1
 Les textes législatifs suivants sont abrogés:
 a
-
-6)
-
-ordonnance du 23 janvier 1974 sur le tarif des honoraires pour la conservation des documents cadastraux;
-ROB 96-60
-
-215.341.1
 b
 
-8
-
+ordonnance du 23 janvier 1974 sur le tarif des honoraires pour la conservation des documents cadastraux;
 ordonnance du 6 juillet 1994 concernant la compétence d'autoriser l'utilisation commerciale des données de la mensuration officielle.
 
 Art. 19 Entrée en vigueur
@@ -358,7 +366,7 @@ ou à la mandante, ou, à défaut, au propriétaire foncier ou à la propriétai
 couche d'information «biens-fonds» en cours mais non encore inscrites au registre foncier. Si ce délai expire sans avoir été utilisé, le géomètre conservateur
 ou la géomètre conservatrice les annule. Les frais d'annulation et de rétablissement éventuel de l'abornement antérieur sont supportés par le mandant ou la
 mandante, ou, à défaut, par la commune (art. 41 de la loi du 15 janvier 1996
-sur la mensuration officielle [LMO]7)). Celle-ci sera informée avant le début des
+sur la mensuration officielle [LMO]8)). Celle-ci sera informée avant le début des
 travaux.
 
 T2 Disposition transitoire de la modification du 02.03.2011 *
@@ -367,19 +375,35 @@ Art. T2-1 *
 Jusqu'au 31 décembre 2012, la valeur du point est déterminée conformément
 à l'annexe 2.
 
-Berne, le 11 novembre 2015
-
 7)
+8)
 
+ROB 96-60
 RSB 215.341
+
+9
+
+215.341.1
+
+T3 Disposition transitoire de la modification du 26.11.2025 *
+Art. T3-1 * *
+1
+Les communes bénéficient d’un délai courant jusqu’au 31 décembre 2027
+pour le passage au nouveau modèle de géodonnées de la mensuration officielle conformément à l’article 32, alinéa 2 OMO-DDPS.
+2
+
+Les communes bénéficient également d’un délai courant jusqu’au 31 décembre 2027 pour le passage du langage de description INTERLIS 1 au format
+INTERLIS 2 conformément à l’article 32, alinéa 3 OMO-DDPS.
+
+Berne, le 11 novembre 2015
 
 Au nom du Conseil-exécutif,
 le président: Käser
 le chancelier: Auer
 
-9
-
 215.341.1
+
+10
 
 Tableau des modifications par date de décision
 Décision
@@ -600,7 +624,7 @@ modifié
 15-94
 15-94
 
-215.341.1
+11
 Décision
 11.11.2015
 11.11.2015
@@ -633,8 +657,17 @@ Décision
 22.11.2023
 18.12.2024
 18.12.2024
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
+26.11.2025
 
-10
+215.341.1
 Entrée en vigueur
 01.01.2016
 01.01.2016
@@ -667,6 +700,15 @@ Entrée en vigueur
 01.01.2024
 01.02.2025
 01.02.2025
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Elément
 
@@ -705,6 +747,15 @@ Annexe 1
 Annexe 2
 Art. 1 al. 1, f
 Art. 1 al. 2
+Préambule
+Art. 12 al. 2
+Art. 12a al. 1
+Art. 12a al. 2
+Art. 12a al. 4
+Titre 3c
+Art. 16e
+Titre T3
+Art. T3-1 *
 
 abrogé
 abrogé
@@ -737,6 +788,15 @@ Contenu modifié
 Contenu modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
 
 15-94
 15-94
@@ -769,10 +829,19 @@ modifié
 23-082
 25-002
 25-002
-
-11
+25-109
+25-109
+25-109
+25-109
+25-109
+25-109
+25-109
+25-109
+25-109
 
 215.341.1
+
+12
 
 Tableau des modifications par disposition
 Elément
@@ -780,6 +849,7 @@ Elément
 Décision
 
 Texte législatif
+Préambule
 Préambule
 Art. 1 al. 1, a
 Art. 1 al. 1, f
@@ -815,14 +885,14 @@ Art. 11 al. 2
 Art. 11 al. 3
 Art. 11 al. 3
 Art. 12 al. 1
+Art. 12 al. 2
 Art. 12 al. 3
 Art. 12 al. 4
 Art. 12 al. 4
-Art. 12a
-Art. 12a al. 2
 
 05.03.1997
 11.11.2015
+26.11.2025
 11.11.2015
 18.12.2024
 26.01.2005
@@ -857,15 +927,15 @@ Art. 12a al. 2
 26.01.2005
 11.11.2015
 02.09.2020
+26.11.2025
 02.09.2020
 29.10.2008
 02.09.2020
-09.08.2000
-14.10.2009
 
 Entrée en vigueur
 01.01.1998
 01.01.2016
+01.01.2026
 01.01.2016
 01.02.2025
 01.04.2005
@@ -900,11 +970,10 @@ Entrée en vigueur
 01.04.2005
 01.01.2016
 01.11.2020
+01.01.2026
 01.11.2020
 01.01.2009
 01.11.2020
-01.10.2000
-01.01.2010
 
 Modification
 
@@ -916,6 +985,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -949,11 +1019,11 @@ modifié
 modifié
 modifié
 modifié
-introduit
 modifié
 
 97-34
 15-94
+25-109
 15-94
 25-002
 05-11
@@ -988,21 +1058,25 @@ modifié
 05-11
 15-94
 20-088
+25-109
 20-088
 08-122
 20-088
-00-61
-09-119
+
+13
 
 215.341.1
-
-12
 
 Elément
 
 Décision
 
+Art. 12a
+Art. 12a al. 1
+Art. 12a al. 2
+Art. 12a al. 2
 Art. 12a al. 3
+Art. 12a al. 4
 Art. 12b
 Titre 2
 Art. 13
@@ -1020,11 +1094,15 @@ Art. 16b
 Art. 16c
 Titre 3b
 Art. 16d
+Titre 3c
+Art. 16e
 Art. 17 al. 1
 Titre T1
 Art. T1-1
 Titre T2
 Art. T2-1
+Titre T3
+Art. T3-1 *
 Annexe 1
 Annexe 1
 Annexe 1
@@ -1034,7 +1112,12 @@ Annexe 2
 Annexe 2
 Annexe 2
 
+09.08.2000
+26.11.2025
 14.10.2009
+26.11.2025
+14.10.2009
+26.11.2025
 11.11.2015
 11.11.2015
 11.11.2015
@@ -1052,11 +1135,15 @@ Annexe 2
 11.11.2015
 11.11.2015
 11.11.2015
+26.11.2025
+26.11.2025
 11.11.2015
 09.08.2000
 09.08.2000
 02.03.2011
 02.03.2011
+26.11.2025
+26.11.2025
 24.10.2001
 02.03.2011
 11.11.2015
@@ -1067,7 +1154,12 @@ Annexe 2
 22.11.2023
 
 Entrée en vigueur
+01.10.2000
+01.01.2026
 01.01.2010
+01.01.2026
+01.01.2010
+01.01.2026
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1085,11 +1177,15 @@ Entrée en vigueur
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2026
+01.01.2026
 01.01.2016
 01.10.2000
 01.10.2000
 01.06.2011
 01.06.2011
+01.01.2026
+01.01.2026
 01.01.2002
 01.06.2011
 01.01.2016
@@ -1103,6 +1199,11 @@ Modification
 
 Référence ROB
 
+introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 introduit
 abrogé
@@ -1121,7 +1222,11 @@ introduit
 introduit
 introduit
 introduit
+introduit
+introduit
 modifié
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -1135,7 +1240,12 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+00-61
+25-109
 09-119
+25-109
+09-119
+25-109
 15-94
 15-94
 15-94
@@ -1153,11 +1263,15 @@ Contenu modifié
 15-94
 15-94
 15-94
+25-109
+25-109
 15-94
 00-61
 00-61
 11-28
 11-28
+25-109
+25-109
 01-73
 11-28
 15-94
