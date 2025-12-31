@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.20"
 title: "Verordnung über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "de"
-version: "2022-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.20/versions/3081/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.20/versions/3534/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32196"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Personal der obligatorischen Schulzeit und der allgemein
 
 (VPOS)
 
-vom 20.06.2012 (Stand 01.11.2022)
+vom 20.06.2012 (Stand 01.01.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -258,6 +258,17 @@ verordnet:[^1]
 
 <sup>3</sup> Niemand darf beruflich benachteiligt werden, weil er in gutem Glauben eine Unregelmässigkeit gemeldet hat.
 
+###### Art. 18b \* Sicherheitskommission
+
+<sup>1</sup> Der Staatsrat ernennt für jede Verwaltungsperiode eine von der Staatskanzlei präsidierte Sicherheitskommission.
+
+<sup>2</sup> Die Sicherheitskommission hat folgende Aufgaben:
+
+- a) die Koordination zwischen den Stellen fördern, die für den Schutz von Lehrpersonen zuständig sind, die in Ausübung ihrer Tätigkeit Bedrohungen, mutmasslichen Angriffen oder anderen Persönlichkeitsverletzungen ausgesetzt sind, oder die für die Unterstützung von Lehrpersonen in konfliktträchtigen oder kritischen Situationen zuständig sind;
+- b) die nötigen Massnahmen ergreifen, um den Persönlichkeitsschutz zu gewährleisten, insbesondere durch Information, Prävention, Schulung und Begleitung.
+
+<sup>3</sup> Der Staatsrat kann ergänzende Bestimmungen mittels Weisungen erlassen.
+
 ###### Art. 19 Schutz der Gesundheit und Sicherheit
 
 <sup>1</sup> Der Staat Wallis sieht die notwendigen personellen, finanziellen und infrastrukturellen Mittel vor, welche notwendig sind, um Massnahmen zur Vorbeugung beruflicher Gefahren umzusetzen.
@@ -427,6 +438,7 @@ CSW BO/Abl. 27/2012
 | 18.12.2019 | 01.01.2020 | Art. 25 Abs. 1 | geändert | RO/AGS 2020-011 |
 | 18.12.2019 | 01.01.2020 | Art. 26a | eingefügt | RO/AGS 2020-011 |
 | 26.10.2022 | 01.11.2022 | Art. 18a | eingefügt | RO/AGS 2022-078 |
+| 19.11.2025 | 01.01.2026 | Art. 18b | eingefügt | RO/AGS 2025-116 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -459,6 +471,7 @@ CSW BO/Abl. 27/2012
 | Art. 18 Abs. 1 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 18 Abs. 2 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 18a | 26.10.2022 | 01.11.2022 | eingefügt | RO/AGS 2022-078 |
+| Art. 18b | 19.11.2025 | 01.01.2026 | eingefügt | RO/AGS 2025-116 |
 | Art. 19a | 18.12.2019 | 01.09.2020 | eingefügt | RO/AGS 2020-011 |
 | Art. 20 | 18.12.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-011 |
 | Art. 20 Abs. 1 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
