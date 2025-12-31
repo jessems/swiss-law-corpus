@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "210.100"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2024-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/210.100/versions/1882/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/210.100/versions/2126/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14429"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Einführung des Schweizerischen Zivilgesetzbuches
 
-Vom 27.06.1911 (Stand 01.01.2024)
+Vom 27.06.1911 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Schaffhausen,
 
@@ -74,7 +74,7 @@ beschliesst:
 - 13. ZGB Art. 602: Bestellung einer Vertretung für die Erbengemeinschaft
 - 14. ZGB Art. 604: Anordnung vorsorglicher Massregeln gegen einen zahlungsunfähigen Miterben
 - 15. ZGB Art. 609: Mitwirkung bei der Erbteilung an Stelle des Schuldners
-- 16. ZGB Art. 604: Bildung von Losen bei der Erbteilung
+- 16. \* ZGB Art. 611: Bildung von Losen bei der Erbteilung
 - 17. ZGB Art. 612: Anordnung der Versteigerung von Erbschaftssachen
 - 18. ZGB Art. 613: Entscheid über die Veräusserung oder Zuweisung besonderer Gegenstände bei der Erbteilung
 - 19. ZGB Art. 618: Bestellung von Sachverständigen zur Schätzung von Grundstücken
@@ -1174,7 +1174,7 @@ beschliesst:
 - b) In Nachlassfällen, in denen keine Gebühr für die amtliche Inventaraufnahme anfällt, erhebt die Erbschaftsbehörde für die Ermittlung der Erben eine Grundgebühr sowie einen Zuschlag von höchstens 1‰ des inventarisierten Reinvermögens. Diese Gebühr darf den Betrag von Fr. 2'000.00 nicht übersteigen
 - c) Zudem wird eine Staatsgebühr von höchstens 50% der Gebühr nach lit. a respektive lit. b erhoben
 
-<sup>3</sup> Die Gebühr für die Prüfung der Jahresrechnung einer Stiftung oder einer Vorsorgeeinrichtung durch die Aufsichtsbehörde bestimmt sich nach der Höhe der Bilanzsumme. Sie beträgt mindestens Fr. 150.00 und höchstens Fr. 5'000.00. \*
+<sup>3</sup> Die Gebühr für die Prüfung der Jahresrechnung einer Stiftung im Sinne von Art. 80–89 des Zivilgesetzbuches durch die Aufsichtsbehörde bestimmt sich nach der Höhe der Bilanzsumme. Sie beträgt mindestens Fr. 150.00 und höchstens Fr. 5'000.00. \*
 
 ###### Art. 163a \*
 
@@ -1479,6 +1479,8 @@ GS XII, S. 49
 | 08.11.2021 | 01.01.2022 | Art. 18 Abs. 1, 1<sup>bis</sup>. | eingefügt | Abl. 2021, S. 2023, 2022, S. 615 |
 | 08.11.2021 | 01.01.2022 | Art. 31b | eingefügt | Abl. 2021, S. 2023, 2022, S. 615 |
 | 15.05.2023 | 01.01.2024 | Art. 142 | totalrevidiert | Abl. 2023, S. 899, S. 1853 |
+| 03.03.2025 | 01.01.2026 | Art. 14 Abs. 1, 16. | geändert | Abl. 07.03.2025, S. 12 / Abl. 14.11.2025, S. 11 |
+| 03.03.2025 | 01.01.2026 | Art. 163 Abs. 3 | geändert | Abl. 07.03.2025, S. 12 / Abl. 14.11.2025, S. 11 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1514,6 +1516,7 @@ GS XII, S. 49
 | Art. 14 Abs. 1, 3. | 21.09.1987 | 01.01.1988 | aufgehoben | Abl. 1987, S. 853, 1138 |
 | Art. 14 Abs. 1, 4. | 05.06.1978 | 01.01.1979 | aufgehoben | Abl. 1979, S. 751 |
 | Art. 14 Abs. 1, 5. | 20.09.1999 | 01.01.2000 | aufgehoben | Abl. 1999, S. 1341; 2000, S. 22 |
+| Art. 14 Abs. 1, 16. | 03.03.2025 | 01.01.2026 | geändert | Abl. 07.03.2025, S. 12 / Abl. 14.11.2025, S. 11 |
 | Art. 14 Abs. 1, 20. | 21.09.1987 | 01.01.1988 | aufgehoben | Abl. 1987, S. 853, 1138 |
 | Art. 15 | 05.06.1978 | 01.01.1979 | totalrevidiert | Abl. 1979, S. 751 |
 | Art. 15 Abs. 1, 1. | 20.09.1999 | 01.01.2000 | aufgehoben | Abl. 1999, S. 1341; 2000, S. 22 |
@@ -1746,6 +1749,7 @@ GS XII, S. 49
 | Art. 163 | 21.03.1994 | 01.01.1995 | totalrevidiert | Abl. 1994, S. 409, 1090 |
 | Art. 163 Abs. 2 | 10.11.2014 | 01.05.2016 | geändert | Abl. 2014, S. 1655, 2016, S. 283 |
 | Art. 163 Abs. 3 | 17.05.2004 | 01.09.2004 | eingefügt | Abl. 2004, S. 723, S. 1263 |
+| Art. 163 Abs. 3 | 03.03.2025 | 01.01.2026 | geändert | Abl. 07.03.2025, S. 12 / Abl. 14.11.2025, S. 11 |
 | Art. 163a | 17.05.2004 | 01.09.2004 | eingefügt | Abl. 2004, S. 723, S. 1263 |
 | Art. T2 | 10.11.2014 | 01.05.2016 | eingefügt | Abl. 2014, S. 1655, 2016, S. 283 |
 
