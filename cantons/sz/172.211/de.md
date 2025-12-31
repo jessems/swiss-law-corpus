@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.211"
 title: "Vollzugsverordnung zum Steuergesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/255149/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260332/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16868"
 format: "pdf"
 ---
@@ -54,14 +54,15 @@ die Erbfolge.
 lagungsbehörde eine Vertretung zu bezeichnen. Im Unterlassungsfall gelten amt­
 liche Mitteilungen an die Gemeinschaft als rechtsgültig eröffnet, wenn sie einem
 handlungsfähigen Gesellschafter bzw. Erben zugestellt wurden.
-SRSZ 1.2.2025
+
+SRSZ 1.2.2026
 
 1
 
 172.211
 § 56
 
-3. Besteuerung nach dem Aufwand (§ 15 StG)
+3. Besteuerung nach dem Aufwand (§§ 15 und 15a StG)
 
 Für die Festlegung des steuerbaren Einkommens wird die Verordnung über die
 Besteuerung nach dem Aufwand bei der direkten Bundessteuer7 sinngemäss an­
@@ -74,8 +75,8 @@ Naturalbezüge sind nach den für die direkte Bundessteuer geltenden Pauschal­
 ansätzen oder bei deren Fehlen zum Marktwert anzurechnen.
 § 78
 
-5. Einkünfte aus selbstständiger Erwerbstätigkeit (§§ 19, 20 und
-20b StG)
+5. Einkünfte aus selbstständiger Erwerbstätigkeit (§§ 19, 20, 20a
+und 20b StG)
 a) Überführung vom Geschäfts- ins Privatvermögen
 
 Überführungen vom Geschäfts- ins Privatvermögen sind zum Verkehrswert ab­
@@ -141,12 +142,14 @@ c) einer Fahrzeit zwischen Wohn- und Arbeitsstätte von insgesamt mehr als zwei
 Stunden pro Arbeitstag (Tür zu Tür);
 d) einer fahrplanbedingten Wartezeit von insgesamt mindestens 30 Minuten pro
 Arbeitstag;
-e) Verwendung des privaten Fahrzeugs im Dienst des Arbeitgebers.
+e) einer Zeitersparnis von mehr als einer Stunde pro Tag bei Benützung des pri­
+vaten Fahrzeugs;
+f) Verwendung des privaten Fahrzeugs im Dienst des Arbeitgebers.
 3 Fahrkosten können nur abgezogen werden, wenn sie vom Arbeitgeber weder ge­
 tragen noch rückerstattet werden.
 § 13
 
-b) Mehrkosten für auswärtige Verpflegung (§ 27 Abs. 1 Buchstabe b
+b) Mehrkosten für auswärtige Verpflegung (§ 27 Abs. 1 Buchstabe b
 StG)
 
 1 Mehrkosten
@@ -174,29 +177,30 @@ ziehen.
 2 Der Abzug der Mehrkosten für auswärtige Verpflegung wird nach den für die di­
 rekte Bundessteuer massgebenden Pauschalansätzen bestimmt. Er kann nicht
 kumulativ mit demjenigen von § 13 beansprucht werden.
-3 Als notwendige Mehrkosten der Unterkunft sind die ortsüblichen Auslagen für
-ein Zimmer abziehbar.
-
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 3
 
 172.211
+3 Als notwendige Mehrkosten der Unterkunft sind die ortsüblichen Auslagen für
+
+ein Zimmer abziehbar.
 4 Als notwendige Fahrkosten sind bis zum Maximalbetrag von Fr. 8000.-- abzieh­
 
 bar die Kosten der regelmässigen Heimkehr an den steuerlichen Wohnsitz sowie
 die Fahrkosten zwischen auswärtiger Unterkunft und Arbeitsstätte gemäss § 12.
 § 14a 13
 
-d) Unentgeltliche private Nutzung von Geschäftsfahrzeugen (§§ 18
+d) Unentgeltliche private Nutzung von Geschäftsfahrzeugen (§§ 18
 Abs. 1 und 27 Abs. 1 Bst. a und c StG)
 
-1 Nutzt die steuerpflichtige Person ein Geschäftsfahrzeug unentgeltlich für Fahrten
+1 Nutzt die steuerpflichtige Person ein Geschäftsfahrzeug unentgeltlich für Fahr­
 
-zwischen Wohn- und Arbeitsstätte gemäss § 12 oder für Fahrten zwischen dem
-steuerlichen Wohnsitz, der auswärtigen Unterkunft und der Arbeitsstätte gemäss
-§ 14 Abs. 4 sowie für weitere private Zwecke, beträgt das steuerbare Einkommen
-aus dieser Nutzung pro Monat pauschal 0.9 Prozent des Fahrzeugkaufpreises.
+ten zwischen Wohn- und Arbeitsstätte gemäss § 12 oder für Fahrten zwischen
+dem steuerlichen Wohnsitz, der auswärtigen Unterkunft und der Arbeitsstätte ge­
+mäss § 14 Abs. 4 sowie für weitere private Zwecke, beträgt das steuerbare Ein­
+kommen aus dieser Nutzung pro Monat pauschal 0.9 Prozent des Fahrzeugkauf­
+preises.
 2 Der Fahrkostenabzug nach den §§ 12 und 14 Abs. 4 kann nicht geltend ge­
 macht werden.
 § 15 14
@@ -213,7 +217,7 @@ Berufskosten in Abzug bringen.
 § 16
 
 10. Kosten des Privatvermögens
-a) Pauschale für die Verwaltung und Verwahrung von Wertschriften
+a) Pauschale für die Verwaltung und Verwahrung von Wertschriften
 (§ 32 Abs. 3 Buchstabe a StG)
 
 1 Für die Verwaltung und Verwahrung von Wertschriften und Guthaben durch Dritt­
@@ -231,25 +235,27 @@ trägt und betragsmässig nachgewiesen wird.
 
 b) Liegenschaftskosten (§ 32 Abs. 2 und 3 Buchstabe b StG)
 
-Die Abzugsfähigkeit von Aufwendungen für den Unterhalt, die Versicherung und die
-Verwaltung von Liegenschaften des Privatvermögens sowie von energiesparenden,
-dem Umweltschutz oder der Denkmalpflege dienenden Investitionen und von Rück­
-baukosten richtet sich nach den Ausführungsvorschriften des Bundessteuerrechts.
+Die Abzugsfähigkeit von Aufwendungen für den Unterhalt, die Versicherung und
+die Verwaltung von Liegenschaften des Privatvermögens sowie von energiesparen­
+den, dem Umweltschutz oder der Denkmalpflege dienenden Investitionen und von
+Rückbaukosten richtet sich nach den Ausführungsvorschriften des Bundessteuer­
+rechts.
+
+4
+
+172.211
 § 18
 
 11. Allgemeine Abzüge
-a) Berufliche Vorsorge und gebundene Selbstvorsorge (§ 33 Abs. 1
+a) Berufliche Vorsorge und gebundene Selbstvorsorge (§ 33 Abs. 1
 Buchstaben d und e StG)
 
 Hinsichtlich der Abzüge für die berufliche Vorsorge und die gebundene Selbst­
 vorsorge gelten die Ausführungsvorschriften des Bundessteuerrechts.
-4
-
-172.211
 § 19 17
 
-b) Krankheits- und Unfallkosten sowie behinderungsbedingte Kosten
-(§ 33 Abs. 3 Buchstaben a und b StG)
+b) Krankheits- und Unfallkosten sowie behinderungsbedingte Kos­
+ten (§ 33 Abs. 3 Buchstaben a und b StG)
 
 Hinsichtlich der Abzüge für Krankheits- und Unfallkosten sowie behinderungs­
 bedingte Kosten gelten die Ausführungsvorschriften des Bundessteuerrechts.
@@ -277,11 +283,6 @@ Bei Kindern unter gemeinsamer Sorge nicht gemeinsam besteuerter Eltern steht
 der Abzug für allein erziehende Personen demjenigen Elternteil zu, der Anspruch
 auf den Kinderabzug von § 35 Abs. 1 Buchstabe c StG hat.
 § 22 19
-
-13. Einkommenssteuersatz (§§ 36 StG und 36a StG)
-
-Der Einkommenssteuersatz nach §§ 36 Abs. 1 und 36a StG wird auf vier Dezimal­
-stellen gerundet.
 § 23 20
 
 14. Rentensatz (§ 37 StG)
@@ -298,17 +299,18 @@ lebenslängliche Rente umzurechnen sind.
 nung gehören und tatsächlich Wohnzwecken dienen, namentlich Möbel, Teppi­
 che, Bilder, Küchen- und Gartengeräte, Geschirr, Bücher sowie Geräte der Unter­
 haltungselektronik.
-2 Als persönliche Gebrauchsgegenstände gelten die Gebrauchsgegenstände des
-Alltags, namentlich Kleider, Schmuck, Sportgeräte, Foto- und Filmapparate.
-3 Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen
-namentlich Motorfahrzeuge, Boote, Flugzeuge, Reitpferde, wertvolle Kunstge­
-genstände und Sammlungen.
-
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 5
 
 172.211
+2 Als persönliche Gebrauchsgegenstände gelten die Gebrauchsgegenstände des
+
+Alltags, namentlich Kleider, Schmuck, Sportgeräte, Foto- und Filmapparate.
+3 Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen
+
+namentlich Motorfahrzeuge, Boote, Flugzeuge, Reitpferde, wertvolle Kunstge­
+genstände und Sammlungen.
 § 25 21
 
 16. Bewertung des Vermögens
@@ -341,17 +343,16 @@ schaftsanteile sind wie nicht kotierte Wertpapiere zu bewerten.
 b) Kunstgegenstände und Sammlungen
 
 Zur Wertbestimmung von Kunstgegenständen und Sammlungen ist der Versiche­
-rungswert heranzuziehen, soweit nicht von der steuerpflichtigen Person nachge­
-wiesen wird oder andere Anhaltspunkte dafür vorhanden sind, dass die Versiche­
-rungssumme nicht dem Verkehrswert entspricht.
+rungswert heranzuziehen, soweit nicht von der steuerpflichtigen Person nachgewiesen wird oder andere Anhaltspunkte dafür vorhanden sind, dass die Versi­
+cherungssumme nicht dem Verkehrswert entspricht.
 § 27
 
 c) Ausländische Währungen
 
 Die Umrechnung ausländischer Währungen in Schweizerfranken erfolgt in der
 Regel zu den in der Kursliste der Eidgenössischen Steuerverwaltung aufgeführten
-Kursen. Vorbehalten bleibt die Einzelfallbewertung bei abweichenden Be­
-messungsstichtagen.
+Kursen. Vorbehalten bleibt die Einzelfallbewertung bei abweichenden Bemes­
+sungsstichtagen.
 § 28 22
 
 17. Zeitliche Bemessung (§§ 50 ff. StG)
@@ -359,11 +360,11 @@ messungsstichtagen.
 Soweit keine abweichenden kantonalen Vorschriften bestehen, gelten die Aus­
 führungsvorschriften des Bundessteuerrechts zur zeitlichen Bemessung bei der
 einjährigen Gegenwartsbesteuerung sinngemäss.
-§ 29 23
-
 6
 
 172.211
+§ 29 23
+
 III. Besteuerung der juristischen Personen
 § 30 24
 
@@ -397,14 +398,15 @@ einzelnen Bezirke, Gemeinden und Kirchgemeinden ermittelt.
 2 Die Ausgleichsbeträge werden vom Regierungsrat bis Ende Juni des dem jewei­
 ligen Ausgleichsjahr vorausgehenden Jahres für die einzelnen Bezirke, Gemeinden
 und Kirchgemeinden festgelegt.
-3 Kein Ausgleich wird auf ausserordentlichen Substratveränderungen gewährt. Der
-Regierungsrat entscheidet über das Vorliegen einer ausserordentlichen Substrat­
-veränderung insbesondere aufgrund der bisherigen Substratentwicklung des be­
-treffenden Gemeinwesens und des Kantons bei den juristischen Personen sowie
+3 Kein Ausgleich wird auf ausserordentlichen Substratveränderungen gewährt.
+Der Regierungsrat entscheidet über das Vorliegen einer ausserordentlichen Subs­
+tratveränderung insbesondere aufgrund der bisherigen Substratentwicklung des
+betreffenden Gemeinwesens und des Kantons bei den juristischen Personen sowie
 der Höhe der gemäss Art. 250h Abs. 5 StG zur Verfügung stehenden zusätzlichen
 Erträge aus der direkten Bundessteuer.
 4 Die Ausgleichsbeträge werden auf die nächsten Fr. 100.-- aufgerundet und vom
 Amt für Finanzen an den gesetzlich vorgesehenen Terminen ausbezahlt.
+
 IV. Organisation und Verfahren
 § 32
 
@@ -413,7 +415,7 @@ IV. Organisation und Verfahren
 Die kantonale Steuerverwaltung sorgt in geeigneter Weise für die Veröffentlichung
 von Erlassen und Weisungen, soweit diese von allgemeiner Bedeutung sind.
 
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 7
 
@@ -438,15 +440,26 @@ tere regelt der Regierungsrat in einer separaten Weisung.
 
 3. Ankündigung von Rechtsnachteilen (§§ 149 Abs. 2 und 201 StG)
 
-Bei verfahrensleitenden Anordnungen, welche die Behörde im Verwaltungs- oder Ver­
-waltungsgerichtsverfahren trifft, treten die gesetzlich mit ihrer Nichtbeachtung ver­
-bundenen Rechtsnachteile, wie Veranlagung nach Ermessen, Busse wegen Verletzung
-von Verfahrenspflichten, nur ein, wenn die Rechtsnachteile in der ersten Aufforderung
-oder in einer nachfolgenden Mahnung ausdrücklich erwähnt worden sind.
+Bei verfahrensleitenden Anordnungen, welche die Behörde im Verwaltungs- oder
+Verwaltungsgerichtsverfahren trifft, treten die gesetzlich mit ihrer Nichtbeachtung
+verbundenen Rechtsnachteile, wie Veranlagung nach Ermessen, Busse wegen Ver­
+letzung von Verfahrenspflichten, nur ein, wenn die Rechtsnachteile in der ersten
+Aufforderung oder in einer nachfolgenden Mahnung ausdrücklich erwähnt worden
+sind.
 § 35 28
+
+4. Amtshilfe (§§ 131, 131a und 132a StG)
+a) Allgemein und Form
+
+1 Das Finanzdepartement erlässt zur Amtshilfe die notwendigen Weisungen.
+2 Für die Übermittlung von Steuerdaten an andere Behörden mittels eines Abruf­
+
+verfahrens ist eine Ermächtigung des Regierungsrates und der Abschluss einer
+Datenschutzvereinbarung zwischen der kantonalen Steuerverwaltung und der um
+Amtshilfe ersuchenden Behörde erforderlich.
 § 36 29
 
-5. Amtshilfe bei Steuerdomizil in mehreren Kantonen (§ 131 StG)
+b) Steuerdomizil in mehreren Kantonen (§ 131 StG)
 
 1 Unterliegt eine steuerpflichtige Person mit Wohnsitz oder Sitz im Kanton auf
 
@@ -461,31 +474,25 @@ in der Schweiz steuerbaren Werte befindet;
 b) für die erste Steuerperiode, wenn eine juristische Person nach einem Sitz­
 wechsel aus einem anderen Kanton am Ende der Steuerperiode hier ihren
 steuerrechtlichen Sitz hat.
-§ 37
+§ 37 30
 
-6. Aktenführung (§§ 134 und 135 StG)
+5. Aktenführung und Akteneinsicht (§§ 134 und 135 StG)
 
 1 Die Steuerbehörden erstellen über wesentliche Amtshandlungen, die aktenmäs­
 
 sig keinen anderweitigen Niederschlag finden, eine kurze Aktennotiz.
-und Kopien der ausgehenden Briefe und Verfügungen sind in den
-Steuerakten geordnet aufzubewahren.
-
-2 Eingaben
-
-§ 38
-
-7. Akteneinsicht (§ 134 StG)
-
-Die Akteneinsicht wird in der Regel durch Auflage der verlangten Akten bei der
-kantonalen Steuerverwaltung gewährt. Im Übrigen erlässt das Finanzdepartement
-die notwendigen Weisungen.
 8
 
 172.211
-§ 39 30
+2 Eingaben
 
-8. Vertretung und Zustellung von Verfahrensakten (§ 136 StG)
+und Kopien der ausgehenden Briefe und Verfügungen sind in den
+Steuerakten geordnet aufzubewahren.
+3 Das Finanzdepartement erlässt zur Akteneinsicht die notwendigen Weisungen.
+§ 38 31
+§ 39 32
+
+6. Vertretung und Zustellung von Verfahrensakten (§ 136 StG)
 a) Grundsatz
 
 1 Die steuerpflichtige Person kann unter Verwendung des amtlichen Vollmacht­
@@ -499,7 +506,7 @@ pflichtige Person. Wenn die Vollmacht erst ab einer bestimmten Steuerperiode
 gelten soll, ist diese auf dem Vollmachtformular ausdrücklich zu bezeichnen.
 3 Das unterzeichnete Vollmachtformular ist der kantonalen Steuerverwaltung un­
 aufgefordert einzureichen.
-§ 39a 31
+§ 39a 33
 
 b) Ausnahmen
 
@@ -507,12 +514,13 @@ b) Ausnahmen
 
 macht erforderlich.
 2 Strafverfügungen, steueramtliche Mahnungen und andere Anordnungen infolge
+
 Nichteinreichens der Steuererklärung oder Einreichens einer mangelhaften Steu­
 ererklärung sind in jedem Fall der steuerpflichtigen Person persönlich zuzustellen.
-§ 40 32
+§ 40 34
 
-9. Steuererklärung im ordentlichen Veranlagungsverfahren
-a) Aufforderung zur Einreichung der Steuererklärung (§ 142 Abs. 1
+7. Steuererklärung im ordentlichen Veranlagungsverfahren
+a) Aufforderung zur Einreichung der Steuererklärung (§ 142 Abs. 2
 StG)
 
 1 Das
@@ -529,33 +537,33 @@ die Amtsblattpublikation.
 Steuerpflicht im ordentlichen Veranlagungsverfahren vor dem 31. Dezember
 endet. Im Falle des Todes erfolgt die Zustellung an den überlebenden Ehegatten
 oder die Erben.
-§ 41
+§ 41 35
 
-b) Fehlende Zustellung der Steuererklärung (§ 142 Abs. 1 StG)
+b) Fehlende Zustellung der Steuererklärung (§ 142 Abs. 2 StG)
 
-Wer kein Steuererklärungsformular erhält, hat ein solches zu verlangen.
-§ 41a 33
+Wer kein Steuererklärungsformular erhält, hat bei Bedarf ein solches zu verlangen.
+SRSZ 1.2.2026
 
-c) Ausfüllen der Steuererklärung (§ 142 Abs. 2 StG)
+9
+
+172.211
+§ 41a 36
+
+c) Ausfüllen der Steuererklärung (§ 142 Abs. 3 StG)
 
 1 Natürliche und juristische Personen haben die Deklaration in den dafür vorgese­
 
 henen Zahlen-, Text- und Ankreuzfeldern der Steuererklärungsformulare vorzu­
 nehmen. Dies gilt auch für Angaben, die in den Beilagen zur Steuererklärung
 enthalten sind.
-SRSZ 1.2.2025
-
-9
-
-172.211
 2 Angaben ausserhalb der vorgesehenen Felder gelten als nicht getätigt.
 3 Bemerkungen und Mitteilungen der steuerpflichtigen Personen an die Steuer­
+behörden in den dafür vorgesehenen Notizen der Steuererklärungsformulare gelten
+nur für die entsprechende Steuerperiode.
+§ 42 37
 
-behörden in den dafür vorgesehenen Notizen der Steuererklärungsformulare gel­
-ten nur für die entsprechende Steuerperiode.
-§ 42 34
-
-d) Einreichung der Steuererklärung (§ 142 Abs. 2 und 143 StG)
+d) Einreichung der Steuererklärung (§ 142 Abs. 3 und 143 Abs. 1
+und 2 StG)
 aa) Im Allgemeinen
 
 1 Natürliche und juristische Personen haben ihre Steuererklärung samt Beilagen
@@ -571,7 +579,7 @@ neute elektronische Einreichung geschlossen und die Steuerdaten stehen ab die­
 sem Zeitpunkt der kantonalen Steuerverwaltung zur Bearbeitung zur Verfügung.
 Änderungen an der letzten elektronisch eingereichten Steuererklärung können nur
 noch postalisch an die kantonale Steuerverwaltung übermittelt werden.
-§ 43 35
+§ 43 38
 
 bb) Bei wirtschaftlicher Zugehörigkeit und Sitzverlegung
 
@@ -591,29 +599,29 @@ vorsehen.
 5 Die Bestimmungen zur korrekten Deklaration nach § 41a und zur elektronischen
 Einreichung der Steuererklärung natürlicher Personen nach §§ 42 Abs. 2 und 44
 Abs. 2 gelten sinngemäss.
-§ 44 36
+§ 44 39
 
-e) Einreichungsfrist (§ 142 Abs. 2 und 3 StG)
+e) Einreichungsfrist (§ 142 Abs. 1 und 3 StG)
 aa) Für die reguläre Deklaration natürlicher Personen
 
 1 Natürliche Personen haben ihre Steuererklärung samt Beilagen für die voran­
 
 gegangene Steuerperiode jeweils bis zum 31. März einzureichen.
-2 Nimmt die steuerpflichtige Person an einer elektronisch eingereichten Steuer­
-erklärung Änderungen nach § 42 Abs. 2 vor, ist für die Fristwahrung der Zeitpunkt
-der ersten Einreichung massgebend.
-
 10
 
 172.211
-§ 45 37
+2 Nimmt die steuerpflichtige Person an einer elektronisch eingereichten Steuer­
+
+erklärung Änderungen nach § 42 Abs. 2 vor, ist für die Fristwahrung der Zeitpunkt
+der ersten Einreichung massgebend.
+§ 45 40
 
 bb) Für die Deklaration natürlicher Personen in Sonderfällen
 
 1 Nach dem Tod einer steuerpflichtigen Person haben der überlebende Ehegatte
 
-und die Erben innert 30 Tagen seit Zustellung eine Steuererklärung für die lau­
-fende Steuerperiode bis zum Todestag einzureichen.
+und die Erben eine Steuererklärung innert 90 Tagen seit deren Zustellung für die
+laufende Steuerperiode bis zum Todestag einzureichen.
 2 Unverzüglich eine Steuererklärung einzureichen haben:
 a) Steuerpflichtige, die ins Ausland wegziehen, für die laufende Steuerperiode
 bis zum Wegzugstag;
@@ -623,24 +631,24 @@ fende Steuerperiode bis zur Beendigung der Steuerpflicht.
 3 Die Bestimmungen zur korrekten Deklaration nach § 41a und zur elektronischen
 Einreichung der Steuererklärung nach §§ 42 Abs. 2 und 44 Abs. 2 gelten sinn­
 gemäss.
-§ 46 38
-§ 47 39
+§ 46 41
+§ 47 42
 
 dd) Für die Deklaration juristischer Personen
 
-1 Juristische Personen haben ihre Steuererklärung samt Beilagen für die im voran­
+1 Juristische Personen haben ihre Steuererklärung samt Beilagen für die im vorange­
 
-gegangenen Kalenderjahr abgelaufene Steuerperiode jeweils bis 31. Juli einzu­
-reichen.
+gangenen Kalenderjahr abgelaufene Steuerperiode jeweils bis 31. Juli einzureichen.
 2 Bei Konkurs und bei Beendigung der Steuerpflicht infolge Wegzugs ins Ausland
+
 oder Wegfalls der wirtschaftlichen Steuerpflicht einer juristischen Person mit
 steuerrechtlichem Sitz im Ausland ist unverzüglich eine Steuererklärung ein­
 zureichen. Das Gleiche gilt für juristische Personen mit Handelsregistereintrag bei
 Antragstellung auf Löschung und für solche ohne Handelsregistereintrag bei Ab­
 schluss der Liquidation.
-§ 48 40
+§ 48 43
 
-g) Fristerstreckung (§ 142 Abs. 2 StG)
+g) Fristerstreckung (§ 142 Abs. 3 StG)
 
 1 Die Frist zur Einreichung der Steuererklärung und der Beilagen kann auf Gesuch
 
@@ -655,23 +663,22 @@ den 31. Dezember des auf das Steuerjahr folgenden Kalenderjahres sind nur in
 besonders begründeten Härtefällen zulässig.
 2 Eine
 
-§ 49 41
+§ 49 44
 
-h) Mahnverfahren (§ 142 Abs. 4 StG)
+h) Mahnverfahren (§ 142 Abs. 5 StG)
 
 1 Steuerpflichtige, welche die Steuererklärung oder die Beilagen nicht rechtzeitig
 
 einreichen, werden vorerst mit gewöhnlicher Post gemahnt. Wird der Mahnung
-nicht Folge geleistet, erfolgt unter Ansetzung einer Frist von acht Tagen und unter
-Hinweis auf die Folgen der Unterlassung eine weitere Mahnung mit Zustellungs­
-nachweis. Die Mahnfrist ist nicht erstreckbar.
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 11
 
 172.211
+nicht Folge geleistet, erfolgt unter Ansetzung einer Frist von acht Tagen und unter
+Hinweis auf die Folgen der Unterlassung eine weitere Mahnung mit Zustellungs­
+nachweis. Die Mahnfrist ist nicht erstreckbar.
 2 Mangelhaft ausgefüllte Formulare oder mangelhafte Beilagen werden unter An­
-
 setzung einer Frist von acht Tagen zur Ergänzung oder Verbesserung an die steuer­
 pflichtige Person zurückgesandt. Wird diese Frist nicht beachtet, erfolgt unter
 gleicher Fristansetzung und unter Hinweis auf die Folgen der Unterlassung eine
@@ -682,24 +689,26 @@ werden, sind dem nichtunterzeichnenden Ehegatten unter Zustellungsnachweis
 zurückzusenden. Dabei ist ihm eine Frist von acht Tagen zur Nachholung der
 Unterschrift und Wiedereinreichung der Formulare anzusetzen. Die steuerpflich­
 tige Person ist auf die Folgen einer allfälligen Unterlassung hinzuweisen.
-§ 50 42
+§ 50 45
 
-i) Wiederherstellung der Einreichungsfrist (§ 142 Abs. 5 StG)
+i) Wiederherstellung der Einreichungsfrist (§ 142 Abs. 6 StG)
 
 Die kantonale Steuerverwaltung entscheidet über Gesuche um Wiederherstellung
 der Einreichungsfrist.
-§ 51 43
+§ 51 46
 
-j) Aufzeichnungs- und Aufbewahrungspflicht bei selbstständiger Er­
+j) Aufzeichnungs- und Aufbewahrungspflicht bei selbstständiger Er­
 werbstätigkeit (§§ 143 Abs. 2 und 144 Abs. 3 StG)
 
 Die Aufzeichnungs- und Aufbewahrungspflicht natürlicher Personen mit selbst­
 ständiger Erwerbstätigkeit richtet sich nach den Ausführungsvorschriften des
 Bundessteuerrechts.
-§ 52 44
-§ 53 45
+§ 52 47
+§ 53 48
 
-10. Eröffnung der Veranlagung (§ 150 StG)
+8.
+
+Eröffnung der Veranlagung (§ 150 StG)
 
 1 Die
 
@@ -709,12 +718,11 @@ a) bei natürlichen Personen die Zugehörigkeit zu einer Kantonalkirche und so­
 weit notwendig diesbezügliche Änderungen während der Steuerperiode;
 b) bei juristischen Personen, welche konfessionelle Zwecke verfolgen, die Zu­
 ordnung zur Kirchgemeinde dieser Konfession.
-2 Veranlagungsverfügungen sind in der Regel mit A-Post zuzustellen. Die kanto­
-nale Steuerverwaltung bezeichnet die Ausnahmen (Versand mit Zustellungsnach­
-weis).
-§ 54
+2 Veranlagungsverfügungen sind in der Regel mit A-Post zuzustellen. Die kantonale
+Steuerverwaltung bezeichnet die Ausnahmen (Versand mit Zustellungsnachweis).
+§ 54 49
 
-11. Einsprache
+9. Einsprache
 a) Vorverfahren (§ 153 StG)
 
 1 Die Leitung der zuständigen Abteilung entscheidet, ob die Voraussetzungen für
@@ -724,7 +732,6 @@ eine mündliche Anhörung gegeben sind und verfügt deren Durchführung.
 
 Abteilung den Einsprecher über das Ergebnis und den beabsichtigten Abschluss
 des Vorverfahrens sowie die Kostenregelung vor der Steuerkommission.
-
 12
 
 172.211
@@ -733,13 +740,14 @@ des Vorverfahrens sowie die Kostenregelung vor der Steuerkommission.
 b) Parteientschädigung (§ 154 StG)
 
 Für Zusprechung und Bemessung der Parteientschädigung durch die kantonale
-Steuerkommission ist das Ergebnis des Vorverfahrens mit zu berücksichtigen. Ins­
-besondere besteht kein Anspruch auf Parteientschädigung, wenn eine Teilgut­
-heissung der Einsprache nicht über das Ergebnis des Vorverfahrens hinausgeht.
-Im Übrigen findet § 74 des Verwaltungsrechtspflegegesetzes46 Anwendung.
-§ 56
+Steuerkommission ist das Ergebnis des Vorverfahrens mit zu berücksichtigen.
+Insbesondere besteht kein Anspruch auf Parteientschädigung, wenn eine
+Teilgutheissung der Einsprache nicht über das Ergebnis des Vorverfahrens hin­
+ausgeht. Im Übrigen findet § 74 des Verwaltungsrechtspflegegesetzes50 An­
+wendung.
+§ 56 51
 
-12. Besondere Verfahren
+10. Besondere Verfahren
 a) Haftungsverfügungen (§§ 125 Abs. 2 und 190 StG)
 
 1 Im Verfahren zur Festsetzung individueller Haftungsanteile an offenen Forde­
@@ -761,34 +769,34 @@ rung mit der Jahresrechnung einzureichen. Änderungen der Statuten und Regle­
 mente sind der Steuerverwaltung gleichzeitig mitzuteilen.
 3 Der kantonalen Steuerverwaltung kommen dieselben Befugnisse zu wie im Ver­
 anlagungsverfahren.
-§ 58
+§ 58 52
 
-13. Inventar (§§ 178 ff. StG)
+11. Inventar (§§ 178 ff. StG)
 
 1 Für die Aufnahme des Inventars nach den §§ 178 bis 183 StG gilt die Verord­
 
-nung über die Errichtung des Nachlassinventars für die direkte Bundessteuer47
+nung über die Errichtung des Nachlassinventars für die direkte Bundessteuer53
 sinngemäss.
 2 Die Frist zur Aufnahme des Inventars richtet sich nach Art. 154 Abs. 1 des
-Bundesgesetzes über die direkte Bundessteuer.48
+Bundesgesetzes über die direkte Bundessteuer.54
 V. Steuerstrafrecht
-§ 59 49
+§ 59 55
 
 1. Beurteilung durch das Verwaltungsgericht (§§ 216 ff. StG)
 
 1 Hält die kantonale Steuerverwaltung an der Anklage fest, ergänzt sie diese im
 
 Hinblick auf die Anforderungen von Art. 325 der Schweizerischen Strafprozess­
-ordnung.50 Das Verwaltungsgericht setzt hiezu eine angemessene Frist.
+ordnung.56 Das Verwaltungsgericht setzt hiezu eine angemessene Frist.
 2 Die angeklagte Person hat ihre Beweisanträge innert zehn Tagen seit Aufforde­
 rung durch das Verwaltungsgericht zu stellen und zu begründen.
 
-SRSZ 1.2.2025
+SRSZ 1.2.2026
 
 13
 
 172.211
-§ 60 51
+§ 60 57
 
 2. Parteientschädigung (§§ 215 ff. StG)
 
@@ -802,9 +810,9 @@ Anklagerückzugs innert der Frist zur Anklageergänzung nach § 59 Abs. 1 einge�
 stellt oder wird die Busse auf Grund eines innert derselben Frist gestellten An­
 trages der Steuerverwaltung herabgesetzt, wird hiefür keine Parteientschädigung
 ausgerichtet.
-3 Im Übrigen findet § 74 Abs. 1 des Verwaltungsrechtspflegegesetzes (VRP)52
+3 Im Übrigen findet § 74 Abs. 1 des Verwaltungsrechtspflegegesetzes (VRP)58
 sinngemäss Anwendung.
-§ 61 53
+§ 61 59
 
 3. Revisionsverfahren (§§ 210 ff. StG)
 
@@ -812,13 +820,14 @@ Ein rechtskräftig erledigtes Steuerstrafverfahren betreffend Verfahrenspflichtv
 letzung oder Steuerhinterziehung kann in sinngemässer Anwendung der §§ 61 ff.
 VRP in Revision gezogen werden. Das weitere Verfahren richtet sich nach den
 Bestimmungen über das Steuerstrafverfahren.
-§ 62 54
+§ 62 60
 
 4. Vertretung bei Steuervergehen und weiteren Delikten (§§ 210 ff.
 und 229 StG)
 
 Die kantonale Steuerverwaltung vertritt in den mit Steuerforderungen zusammen­
 hängenden Strafverfahren die geschädigten Gemeinwesen.
+
 VI. Schlussbestimmungen
 § 63
 
@@ -832,7 +841,7 @@ nach bisherigem Recht vorgenommen.
 2 Ausschliesslich neues Recht gilt hinsichtlich Organisation der kantonalen Steu­
 erkommission (§ 33), Steuerausweis (§ 35), Akteneinsicht (§ 38) und Haftungs­
 verfügungen (§ 56).
-§ 64 55
+§ 64 61
 § 65
 
 c) Strafuntersuchungen
@@ -842,12 +851,13 @@ c) Strafuntersuchungen
 nach bisherigem Recht weitergeführt oder eingestellt. Die Weiterziehbarkeit von
 Verfügungen und Entscheiden und das Verfahren vor nächster Instanz richten sich
 nach neuem Recht.
-2 Auf Strafuntersuchungen, die nach dem 31. Dezember 2000 eingeleitet wer­
-den, ist ausschliesslich neues Recht anwendbar.
 14
 
 172.211
-§ 65a 56
+2 Auf Strafuntersuchungen, die nach dem 31. Dezember 2000 eingeleitet wer­
+
+den, ist ausschliesslich neues Recht anwendbar.
+§ 65a 62
 
 d) Teilrevision 2006
 
@@ -859,12 +869,13 @@ Ende gehende Steuerperiode Anwendung.
 
 gen von Beteiligungen rückwirkend ab dem 1. März 2006.
 4 Natürliche Personen haben ihre Steuererklärung 2006 bis zum 31. März 2007
+
 einzureichen. Das Gleiche gilt für die Steuererklärung 2005, soweit noch keine
 Deklaration nach bisherigem Recht vorliegt. Die Fristerstreckung richtet sich nach
 bisherigem Recht.
 5 § 53 Abs. 2 findet Anwendung für den Versand von Veranlagungsverfügungen ab
 dem 1. Januar 2008.
-§ 65b 57
+§ 65b 63
 
 e) Teilrevision 2009
 
@@ -874,19 +885,19 @@ a) § 31 auf die im Kalenderjahr 2010 zu Ende gehende Steuerperiode;
 b) §§ 8 Bst. f, 22 Abs. 2 und 3 sowie 23 Randtitel, Abs.1 und 2 auf die Steuer­
 periode 2011.
 2 Die übrigen Bestimmungen finden periodenunabhängig ab sofort Anwendung.
-§ 65c 58
+§ 65c 64
 
 f) Teilrevision 2016
 
 §§ 12 Abs. 2, 14 Abs. 4 und 14a finden erstmals auf die im Kalenderjahr 2017
 zu Ende gehende Steuerperiode Anwendung.
-§ 65d 59
+§ 65d 65
 
 g) Teilrevision 2017
 
 §§ 40 Abs. 2 und 3, 43, 49 Abs. 1 und 2 finden erstmals auf die im Kalenderjahr
 2017 zu Ende gehende Steuerperiode Anwendung.
-§ 65e 60
+§ 65e 66
 
 h) Teilrevision 2020
 
@@ -897,35 +908,41 @@ Steuerperiode Anwendung.
 gen Person vor dem 1. Januar 2021 erteilt worden sind, bleiben nach Inkrafttreten
 des neuen Rechts als umfassende Vollmachten im Sinne von § 39 Abs. 1 gültig.
 
-§ 65f 61
+§ 65f 67
 
 i) Teilrevision 2021
 
 §§ 12 und 14a finden erstmals auf die im Kalenderjahr 2022 zu Ende gehende
 Steuerperiode Anwendung.
-§ 65g 62
+SRSZ 1.2.2026
+
+15
+
+172.211
+§ 65g 68
 
 j) Teilrevision 2022
 
 §§ 41a, 43 Abs. 5 und 45 Abs. 3 finden erstmals auf die Steuerdeklaration im
 Jahr 2023 Anwendung.
-SRSZ 1.2.2025
+§ 65h 69
 
-15
+k) Teilrevision 2025
 
-172.211
+§ 12 Abs. 2 Bst. e findet erstmals auf die im Kalenderjahr 2026 zu Ende gehende
+Steuerperiode Anwendung.
 § 66
 
 2. Inkrafttreten und Aufhebung bisherigen Rechts
 
-1 Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft.63
+1 Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft.70
 2 Auf den gleichen Zeitpunkt werden aufgehoben:
 
-a) die Vollzugsverordnung zum Steuergesetz vom 10. Oktober 1980;64
+a) die Vollzugsverordnung zum Steuergesetz vom 10. Oktober 1980;71
 b) der Regierungsratsbeschluss über konjunkturpolitische Steuererleichterungen
-vom 19. Februar 1979;65
+vom 19. Februar 1979;72
 c) der Regierungsratsbeschluss über die Steuererhebung für Kultuszwecke vom
-23. April 1958.66
+23. April 1958.73
 § 67
 
 3. Veröffentlichung
@@ -943,27 +960,32 @@ Staaten von Amerika, GS 24-86a), vom 12. Dezember 2017 (RRB Anpassung von Ausfü
 bestimmungen zum Steuergesetz, GS 25-12a), vom 10. Dezember 2019 (RRB Anpassung von
 Ausführungsbestimmungen zum Steuergesetz, GS 25-66a), vom 15. Dezember 2020 (GS 26-35),
 vom 7. Dezember 2021 (GS 26-62), vom 20. Dezember 2022 (RRB betr. Anpassung von Ausfüh­
-rungsbestimmungen zum Steuergesetz, GS 26-100c) und vom 10. Dezember 2024 (RRB betr.
-Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 27-53d).
+rungsbestimmungen zum Steuergesetz, GS 26-100c), vom 10. Dezember 2024 (RRB betr. An­
+passung von Ausführungsbestimmungen zum Steuergesetz, GS 27-53d) und vom 16. Dezember
+2025 (RRB betr. Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 27-87a).
 ﻿2 SRSZ 172.200.
 ﻿3 Überschrift und Absatz in der Fassung vom 21. Oktober 2014 (vorher § 2a).
 ﻿4 SR 211.231.
 ﻿5 Aufgehoben am 21. Oktober 2014.
-﻿6 Fassung vom 21. Oktober 2014.
+﻿6 Abs. 1 in der Fassung vom 21. Oktober 2014; Überschrift in der Fassung vom 16. Dezember
+2025.
 ﻿7 SR 642.123.
-﻿8 Abs. 2 aufgehoben am 10. Dezember 2013; Überschrift in der Fassung vom 13. Dezember 2016.
+﻿8 Abs. 2 aufgehoben am 10. Dezember 2013; Überschrift in der Fassung vom 16. Dezember 2025.
 ﻿9 Fassung vom 10. Dezember 2019.
 ﻿10 Abs. 1 in der Fassung vom 13. Dezember 2016; Abs. 2 aufgehoben am 10. Dezember 2019.
-﻿11 Abs. 1 bis 3 in der Fassung vom, Abs. 4 und 5 aufgehoben am 7. Dezember 2021.
+﻿11 Abs. 1 bis 3 in der Fassung vom, Abs. 4 und 5 aufgehoben am 7. Dezember 2021; Abs. 2 Bst. e
+in der Fassung vom, Bst. f neu eingefügt am 16. Dezember 2025, bisheriger Bst. e wird zu Bst. f.
 ﻿12 Abs. 4 in der Fassung vom 13. Dezember 2016.
+16
+
+172.211
 ﻿13 Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 7. Dezember 2021.
 ﻿14 Überschrift in der Fassung vom 13. Dezember 2016.
 ﻿15 SR 642.118.3.
 ﻿16 Fassung vom 10. Dezember 2019.
 ﻿17 Fassung vom 21. November 2006; bisherige Abs. 2 und 3 aufgehoben.
 ﻿18 Abs. 1 in der Fassung vom 21. November 2006; Abs. 2 in der Fassung vom 13. Dezember 2016.
-﻿19 Abs. 3 aufgehoben; Überschrift und Abs. 1 in der Fassung vom 21. Oktober 2014; Abs. 2 auf­
-gehoben am 13. Dezember 2016.
+﻿19 Aufgehoben am 16. Dezember 2025.
 ﻿20 Fassung vom 15. Dezember 2009; Abs. 2 aufgehoben.
 ﻿21 Abs. 1 Bst. c in der Fassung vom 15. Dezember 2009.
 ﻿22 Überschrift in der Fassung vom 15. Dezember 2020.
@@ -972,56 +994,70 @@ gehoben am 13. Dezember 2016.
 ﻿25 Überschrift und Absatz 1 in der Fassung vom 10. Dezember 2019.
 ﻿26 Neu eingefügt am 10. Dezember 2019.
 ﻿27 Überschrift in der Fassung vom 10. Dezember 2019.
-16
+﻿28 Neu eingefügt am 16. Dezember 2025.
+﻿29 Abs. 2 Bst. c aufgehoben am 15. Dezember 2020; Überschrift in der Fassung vom 16. Dezem­
+
+ber 2025.
+﻿30 Überschrift in der Fassung vom und Abs. 3 neu eingefügt am 16. Dezember 2025.
+﻿31 Aufgehoben am 16. Dezember 2025.
+﻿32 Abs. 1, 2 und 3 in der Fassung vom 15. Dezember 2020; Überschrift in der Fassung vom 16. De­
+
+zember 2025.
+﻿33 Überschrift, Abs. 1 und 2 in der Fassung vom 15. Dezember 2020.
+﻿34 Abs. 2 und 3 in der Fassung vom 12. Dezember 2017; Überschrift in der Fassung vom 16. De­
+zember 2025.
+﻿35 Überschrift und Abs. 1 in der Fassung vom 16. Dezember 2025.
+﻿36 Abs. 1 und 2 neu eingefügt am 20. Dezember 2022; Abs. 3 neu eingefügt am 10. Dezember
+2024; Überschrift in der Fassung vom 16. Dezember 2025.
+﻿37 Abs. 1 und 2 in der Fassung vom, Abs. 3 bis 5 aufgehoben am 15. Dezember 2020; Überschrift
+in der Fassung vom 16. Dezember 2025.
+﻿38 Überschrift und Abs. 1 in der Fassung vom, Abs. 2 bis 5 neu eingefügt am 15. Dezember 2020;
+Abs. 5 in der Fassung vom 20. Dezember 2022.
+﻿39 Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 15. Dezember 2020; Überschrift in der
+Fassung vom 16. Dezember 2025.
+﻿40 Abs. 2 in der Fassung vom 21. November 2006; Abs. 3 neu eingefügt am 15. Dezember 2020;
+Abs. 3 in der Fassung vom 20. Dezember 2022; Abs. 1 in der Fassung vom 16. Dezember 2025.
+﻿41 Aufgehoben am 21. November 2006.
+﻿42 Abs. 1 in der Fassung vom 15. Dezember 2020.
+﻿43 Abs. 1, 2 und 3 in der Fassung vom und Abs. 4 neu eingefügt am 13. Dezember 2016; Über­
+schrift in der Fassung vom 16. Dezember 2025.
+﻿4 4 Abs. 3 in der Fassung vom 10. Dezember 2013, Abs. 1 und 2 in der Fassung vom 12. Dezember
+2017; Überschrift in der Fassung vom 16. Dezember 2025.
+﻿45 Überschrift in der Fassung vom 16. Dezember 2025.
+﻿46 Überschrift in der Fassung vom 20. Dezember 2022.
+﻿47 Aufgehoben am 12. Dezember 2017.
+﻿4 8 Abs. 2 in der Fassung vom 10. Dezember 2013; Überschrift in der Fassung vom 16. Dezember
+2025.
+﻿49 Überschrift in der Fassung vom 16. Dezember 2025.
+﻿50 SRSZ 234.110.
+﻿51 Überschrift in der Fassung vom 16. Dezember 2025.
+﻿52 Überschrift in der Fassung vom 16. Dezember 2025.
+﻿53 SR 642.113.
+﻿5 4 SR 642.11.
+﻿55 Abs. 1 in der Fassung vom 7. Dezember 2010.
+﻿56 SR 312.
+﻿57 Abs. 3 in der Fassung vom 21. Oktober 2014; Überschrift in der Fassung vom 10. Dezember
+2019.
+﻿58
+SRSZ 234.110.
+
+SRSZ 1.2.2026
+
+17
 
 172.211
-﻿28 Aufgehoben am 21. November 2006.
-﻿29 Abs. 2 Bst. c aufgehoben am 15. Dezember 2020.
-﻿30 Überschrift, Abs. 1, 2 und 3 in der Fassung vom 15. Dezember 2020.
-﻿31 Überschrift, Abs. 1 und 2 in der Fassung vom 15. Dezember 2020.
-﻿32 Abs. 2 und 3 in der Fassung vom 12. Dezember 2017.
-﻿33 Abs. 1 und 2 neu eingefügt am 20. Dezember 2022; Abs. 3 neu eingefügt am 10. Dezember
-
-2024.
-﻿34 Abs. 1 und 2 in der Fassung vom, Abs. 3 bis 5 aufgehoben am 15. Dezember 2020; Überschrift
-
-in der Fassung vom 20. Dezember 2022.
-﻿35 Überschrift und Abs. 1 in der Fassung vom, Abs. 2 bis 5 neu eingefügt am 15. Dezember 2020;
-
-Abs. 5 in der Fassung vom 20. Dezember 2022.
-﻿36 Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 15. Dezember 2020; Überschrift in der
-Fassung vom 20. Dezember 2022.
-﻿37 Abs. 2 in der Fassung vom 21. November 2006; Abs. 1 in der Fassung vom und Abs. 3 neu
-eingefügt am 15. Dezember 2020; Abs. 3 in der Fassung vom 20. Dezember 2022.
-﻿38 Aufgehoben am 21. November 2006.
-﻿39 Abs. 1 in der Fassung vom 15. Dezember 2020.
-﻿40 Abs. 1, 2 und 3 in der Fassung vom und Abs. 4 neu eingefügt am 13. Dezember 2016; Über­
-schrift in der Fassung vom 20. Dezember 2022.
-﻿41 Abs. 3 in der Fassung vom 10. Dezember 2013, Abs. 1 und 2 in der Fassung vom 12. Dezember
-2017; Überschrift in der Fassung vom 20. Dezember 2022.
-﻿42 Überschrift in der Fassung vom 20. Dezember 2022.
-﻿43 Überschrift in der Fassung vom 20. Dezember 2022.
-﻿4 4 Aufgehoben am 12. Dezember 2017.
-﻿45 Abs. 2 in der Fassung vom 10. Dezember 2013.
-﻿46 SRSZ 234.110.
-﻿47 SR 642.113.
-﻿4 8 SR 642.11.
-﻿49 Abs. 1 in der Fassung vom 7. Dezember 2010.
-﻿50 SR 312.
-﻿51 Abs. 3 in der Fassung vom 21. Oktober 2014; Überschrift in der Fassung vom 10. Dezember
-2019.
-﻿52 SRSZ 234.110.
-﻿53 Fassung vom 21. Oktober 2014; Überschrift in der Fassung vom 10. Dezember 2019.
-﻿5 4 Fassung vom 15. Dezember 2009; Überschrift in der Fassung vom 10. Dezember 2019.
-﻿55 Aufgehoben am 15. Dezember 2009.
-﻿56 Neu eingefügt am 21. November 2006.
-﻿57 Neu eingefügt am 15. Dezember 2009.
-﻿58 Neu eingefügt am 13. Dezember 2016.
-﻿59 Neu eingefügt am 12. Dezember 2017.
-﻿60 Neu eingefügt am 15. Dezember 2020.
-﻿61 Neu eingefügt am 7. Dezember 2021.
-﻿62 Neu eingefügt am 20. Dezember 2022.
-﻿63 Änderungen vom 16. Dezember 2003 am 1. Januar 2004 (Abl 2003 2082), vom 21. Dezember
+﻿59 Fassung vom 21. Oktober 2014; Überschrift in der Fassung vom 10. Dezember 2019.
+﻿60 Fassung vom 15. Dezember 2009; Überschrift in der Fassung vom 10. Dezember 2019.
+﻿61 Aufgehoben am 15. Dezember 2009.
+﻿62 Neu eingefügt am 21. November 2006.
+﻿63 Neu eingefügt am 15. Dezember 2009.
+﻿64 Neu eingefügt am 13. Dezember 2016.
+﻿65 Neu eingefügt am 12. Dezember 2017.
+﻿66 Neu eingefügt am 15. Dezember 2020.
+﻿67 Neu eingefügt am 7. Dezember 2021.
+﻿68 Neu eingefügt am 20. Dezember 2022.
+﻿69 Neu eingefügt am 16. Dezember 2025.
+﻿70 Änderungen vom 16. Dezember 2003 am 1. Januar 2004 (Abl 2003 2082), vom 21. Dezember
 2004 am 1. Januar 2005 (Abl 2004 2195), vom 21. November 2006 am 1. Januar 2007 (Abl
 2006 2047), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933), vom 7. Dezember
 2010 am 1. Januar 2011 (Abl 2010 2714), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013
@@ -1029,12 +1065,11 @@ schrift in der Fassung vom 20. Dezember 2022.
 1. Januar 2017 (Abl 2016 2869), vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2856),
 vom 10. Dezember 2019 am 1. Januar 2020 (Abl 2019 3001), vom 15. Dezember 2020 am
 1. Januar 2021 (Abl 2020 3239) vom 7. Dezember 2021 am 1. Januar 2022 (Abl 2021 3316),
-vom 20. Dezember 2022 am 1. Januar 2023 (Abl 2022 3168) und vom 10. Dezember 2024 am
-1. Januar 2025 (Abl 2024 3120) in Kraft getreten.
-﻿64 GS 17-281.
-﻿65 GS 17-132.
-﻿66 GS 14-117.
+vom 20. Dezember 2022 am 1. Januar 2023 (Abl 2022 3168), vom 10. Dezember 2024 am
+1. Januar 2025 (Abl 2024 3120) und vom 16. Dezember 2025 am 1. Januar 2026 (Abl 2025
+3178) in Kraft getreten.
+﻿71 GS 17-281.
+﻿72 GS 17-132.
+﻿73 GS 14-117.
 
-SRSZ 1.2.2025
-
-17
+18
