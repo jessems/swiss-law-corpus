@@ -3,503 +3,268 @@ jurisdiction: "OW"
 number: "661.1"
 title: "Gesetz über die Obwaldner Kantonalbank"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/236854/de"
+version: "2026-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/661.1/versions/1941/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13307"
-format: "pdf"
+format: "lexwork"
 ---
 
 661.1
-Gesetz
-über die Obwaldner Kantonalbank
+
+Gesetz<br>über die Obwaldner Kantonalbank
+
 (Kantonalbankgesetz)
-vom 27. Januar 2006 (Stand 1. Juli 2006)
+
+vom 27.01.2006 (Stand 01.01.2026)
+
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 35 Absatz 2 und Artikel 60 der Kantonsverfassung
-vom 19. Mai 19681),
+
+gestützt auf Artikel 35 Absatz 2 und Artikel 60 der Kantonsverfassung vom 19. Mai 1968[^1],
+
 beschliesst:
-1. Allgemeine Bestimmungen
-Art. 1
 
-Name, Rechtsform, Sitz
+# 1. Allgemeine Bestimmungen
 
-1
+###### Art. 1 Name, Rechtsform, Sitz
 
-Die Obwaldner Kantonalbank, nachstehend Bank genannt, ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und Sitz in
-Sarnen.
-2
+<sup>1</sup> Die Obwaldner Kantonalbank, nachstehend Bank genannt, ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und Sitz in Sarnen.
 
-Sie kann Geschäftsstellen (Filialen, Niederlassungen und Agenturen) errichten und betreiben.
-Art. 2
+<sup>2</sup> Sie kann Geschäftsstellen (Filialen, Niederlassungen und Agenturen) errichten und betreiben.
 
-Zweck
+###### Art. 2 Zweck
 
-1
+<sup>1</sup> Die Bank dient der volkswirtschaftlichen Entwicklung des Kantons, indem sie als Universalbank die banküblichen Geschäfte tätigt.
 
-Die Bank dient der volkswirtschaftlichen Entwicklung des Kantons, indem sie als Universalbank die banküblichen Geschäfte tätigt.
-2
+<sup>2</sup> Sie kann zudem alle Geschäfte tätigen, die unmittelbar oder mittelbar ihrer Entwicklung und der Zweckerreichung dienen.
 
-Sie kann zudem alle Geschäfte tätigen, die unmittelbar oder mittelbar ihrer Entwicklung und der Zweckerreichung dienen.
-3
+<sup>3</sup> Sie berücksichtigt bei ihrer Tätigkeit im Besonderen die Bedürfnisse der öffentlich-rechtlichen und privatrechtlichen Körperschaften, des Gewerbes, der Landwirtschaft, der Dienstleistungsbetriebe, der kleinen und mittleren Industrie- und Handelsbetriebe und des Wohnungsbaus sowie die Bedürfnisse der Bevölkerung im Allgemeinen.
 
-Sie berücksichtigt bei ihrer Tätigkeit im Besonderen die Bedürfnisse der
-öffentlich-rechtlichen und privatrechtlichen Körperschaften, des Gewerbes, der Landwirtschaft, der Dienstleistungsbetriebe, der kleinen und mittleren Industrie- und Handelsbetriebe und des Wohnungsbaus sowie die
-Bedürfnisse der Bevölkerung im Allgemeinen.
+###### Art. 3 Geschäftsgebiet
 
-1)
+<sup>1</sup> Das Geschäftsgebiet der Bank umfasst den Kanton Obwalden.
 
-GDB 101.0
+<sup>2</sup> Geschäfte in der übrigen Schweiz oder im Ausland sind zugelassen, sofern der Bank daraus keine unverhältnismässigen Risiken erwachsen und die Zweckerfüllung im Kantonsgebiet dadurch nicht beeinträchtigt wird.
 
-OGS 2006, 95
+###### Art. 4 Führung nach betriebswirtschaftlichen Grundsätzen
 
-661.1
-Art. 3
-1
+<sup>1</sup> Die Bank ist nach betriebswirtschaftlichen Grundsätzen zu führen und hat einen angemessenen Jahresgewinn anzustreben.
 
-Geschäftsgebiet
+###### Art. 5 Staatsgarantie
 
-Das Geschäftsgebiet der Bank umfasst den Kanton Obwalden.
+<sup>1</sup> Der Kanton haftet für die Verbindlichkeiten der Bank, soweit deren eigene Mittel nicht ausreichen und die Bank nicht in der Lage ist, ihren fälligen Verpflichtungen nachzukommen.
 
-2
+<sup>2</sup> Keine Staatsgarantie besteht für das Partizipationskapital und für nachrangige Verbindlichkeiten.
 
-Geschäfte in der übrigen Schweiz oder im Ausland sind zugelassen, sofern der Bank daraus keine unverhältnismässigen Risiken erwachsen und
-die Zweckerfüllung im Kantonsgebiet dadurch nicht beeinträchtigt wird.
-Art. 4
+<sup>3</sup> Die Bank leistet dem Kanton als Abgeltung für die Staatsgarantie jährlich eine Entschädigung von 15 Prozent des Jahresgewinns.
 
-Führung nach betriebswirtschaftlichen Grundsätzen
+# 2. Finanzierung
 
-1
+###### Art. 6 Dotationskapital
 
-Die Bank ist nach betriebswirtschaftlichen Grundsätzen zu führen und
-hat einen angemessenen Jahresgewinn anzustreben.
-Art. 5
+<sup>1</sup> Der Kanton stellt der Bank das erforderliche Dotationskapital zur Verfügung.
 
-Staatsgarantie
+<sup>2</sup> Das Dotationskapital beträgt 25 Millionen Franken; es muss nicht voll einbezahlt sein.
 
-1
+###### Art. 7 Partizipationskapital
 
-Der Kanton haftet für die Verbindlichkeiten der Bank, soweit deren eigene Mittel nicht ausreichen und die Bank nicht in der Lage ist, ihren fälligen
-Verpflichtungen nachzukommen.
-2
+<sup>1</sup> Das Partizipationskapital beträgt zehn Millionen Franken; es muss nicht voll ausgegeben werden. Es darf nicht mehr als die Hälfte des Dotationskapitals betragen.
 
-Keine Staatsgarantie besteht für das Partizipationskapital und für nachrangige Verbindlichkeiten.
-3
+<sup>2</sup> Die Rechtsstellung der Inhaber und Inhaberinnen von Partizipationsscheinen (Partizipanten, Partizipantinnen) und weitere Einzelheiten regelt die Bank in einem besonderen Reglement über die Ausgabe von Partizipationsscheinen, das der Genehmigung durch den Kanton bedarf.
 
-Die Bank leistet dem Kanton als Abgeltung für die Staatsgarantie jährlich
-eine Entschädigung von 15 Prozent des Jahresgewinns.
-2. Finanzierung
-Art. 6
+# 3. Organisation
 
-Dotationskapital
+## 3.1. Aufgaben des Kantons
 
-1
+###### Art. 8 Kantonsrat
 
-Der Kanton stellt der Bank das erforderliche Dotationskapital zur Verfügung.
-2
+<sup>1</sup> Der Kantonsrat:
 
-Das Dotationskapital beträgt 25 Millionen Franken; es muss nicht voll
-einbezahlt sein.
-Art. 7
+- a. übt die Oberaufsicht aus;
+- b. nimmt jährlich vom Revisionsbericht der externen Revisionsstelle Kenntnis;
+- c. genehmigt jährlich den Jahresbericht und die Jahresrechnung der Bank und entlastet die Organe der Bank.
 
-Partizipationskapital
+###### Art. 9 Regierungsrat
 
-1
+<sup>1</sup> Der Regierungsrat:
 
-Das Partizipationskapital beträgt zehn Millionen Franken; es muss nicht
-voll ausgegeben werden. Es darf nicht mehr als die Hälfte des Dotationskapitals betragen.
-2
+- a. übt die Aufsicht über die Bank aus und regelt die Modalitäten;
+- b. regelt die Modalitäten der Wahl und Abberufung des Bankrats, wählt auf eine Amtsdauer von vier Jahren die Mitglieder und das Präsidium des Bankrats und genehmigt deren Entschädigung;
+- c. \* …
+- d. prüft jährlich den Jahresbericht und gestützt auf den Revisionsbericht die Jahresrechnung der Bank und unterbreitet dem Kantonsrat Bericht und Antrag;
+- e. genehmigt auf Antrag des Bankrats abschliessend die Höhe des Dividendensatzes und die Verteilung des Bilanzgewinns;
+- f. kann Sonderprüfungen veranlassen;
+- g. beschliesst nach Absprache mit dem Bankrat den Zeitpunkt und die Höhe der Einzahlung des Dotationskapitals;
+- h. beschliesst nach Absprache mit dem Bankrat über den Zeitpunkt und die Ausgabe von Partizipationskapital und genehmigt das Reglement über die Ausgabe von Partizipationsscheinen.
 
-Die Rechtsstellung der Inhaber und Inhaberinnen von Partizipationsscheinen (Partizipanten, Partizipantinnen) und weitere Einzelheiten regelt
-die Bank in einem besonderen Reglement über die Ausgabe von Partizipationsscheinen, das der Genehmigung durch den Kanton bedarf.
-2
+## 3.2. Organe der Bank
 
-661.1
-3. Organisation
-3.1. Aufgaben des Kantons
-Art. 8
+###### Art. 10 Organe
 
-Kantonsrat
-
-1
-
-Der Kantonsrat:
-a.
-übt die Oberaufsicht aus;
-b.
-nimmt jährlich vom Revisionsbericht der externen Revisionsstelle
-Kenntnis;
-c.
-genehmigt jährlich den Jahresbericht und die Jahresrechnung der
-Bank und entlastet die Organe der Bank.
-Art. 9
-
-Regierungsrat
-
-1
-
-Der Regierungsrat:
-a.
-übt die Aufsicht über die Bank aus und regelt die Modalitäten;
-b.
-regelt die Modalitäten der Wahl und Abberufung des Bankrats, wählt
-auf eine Amtsdauer von vier Jahren die Mitglieder und das Präsidium des Bankrats und genehmigt deren Entschädigung;
-c.
-bestimmt die externe Revisionsstelle;
-d.
-prüft jährlich den Jahresbericht und gestützt auf den Revisionsbericht die Jahresrechnung der Bank und unterbreitet dem Kantonsrat
-Bericht und Antrag;
-e.
-genehmigt auf Antrag des Bankrats abschliessend die Höhe des Dividendensatzes und die Verteilung des Bilanzgewinns;
-f.
-kann Sonderprüfungen veranlassen;
-g.
-beschliesst nach Absprache mit dem Bankrat den Zeitpunkt und die
-Höhe der Einzahlung des Dotationskapitals;
-h.
-beschliesst nach Absprache mit dem Bankrat über den Zeitpunkt
-und die Ausgabe von Partizipationskapital und genehmigt das Reglement über die Ausgabe von Partizipationsscheinen.
-3.2. Organe der Bank
-Art. 10
-
-Organe
-
-1
-
-Die Organe der Bank sind:
-a.
-der Bankrat;
-3
-
-661.1
-b.
-c.
-d.
-
-die Geschäftsleitung;
-die externe bankengesetzliche Revisionsstelle;
-die interne Revisionsstelle.
-
-Art. 11
-
-Bankrat
-a. Zusammensetzung
-
-1
-
-Der Bankrat besteht aus fünf bis sieben Mitgliedern.
-
-2
-
-Der Regierungsrat kann im Bankrat mit einem Mitglied vertreten sein.
-
-3
-
-Die Mitglieder des Bankrats müssen auf Grund ihrer Erfahrung und
-Fachkompetenz Gewähr für eine einwandfreie Geschäftstätigkeit bieten.
-Art. 12
-
-b. Aufgaben
-
-1
-
-Der Bankrat ist das oberste Organ der Bank. Er beschliesst über alle
-Angelegenheiten, die nicht nach diesem Gesetz einer andern Instanz
-übertragen sind.
-2
-
-Er hat die folgenden unentziehbaren und unübertragbaren Aufgaben:
-a.
-die Oberleitung der Bank auszuüben und die Geschäftsstrategie und
-die Grundsätze der Geschäftspolitik sowie die finanzielle Führung
-festzulegen;
-b.
-die Organisation der Bank festzulegen und ein Organisationsreglement zu erlassen, in welchem insbesondere die Zuteilung der Verantwortlichkeiten, die Leitungsstrukturen, die Beschlussfassung und
-die Zeichnungsberechtigung geregelt sind;
-c.
-die mit der Geschäftsleitung beauftragten Personen zu ernennen
-und abzuberufen;
-d.
-die Aufsicht über die mit der Geschäftsleitung betrauten Personen
-auszuüben, namentlich im Hinblick auf die Befolgung der Gesetze,
-Reglemente und Weisungen;
-e.
-den Jahresbericht und die Jahresrechnung zu erstellen;
-f.
-in den Geschäften gemäss Art. 9 Bst. b, c, d, e, g und h dieses Gesetzes sowie bei Änderungen des Dotations- und Partizipationskapitals zuhanden des Regierungsrats Antrag zu stellen;
-g.
-die Behandlung der Berichte der externen Revisionsstelle;
-h.
-die interne Revisionsstelle einzusetzen, deren Aufgaben und Zuständigkeiten zu regeln sowie deren Berichte zu prüfen;
-i.
-über den Nennwert und den Ausgabekurs der Partizipationsscheine
-zu beschliessen;
-4
+<sup>1</sup> Die Organe der Bank sind:
 
-661.1
-k.
+- a. der Bankrat;
+- b. die Geschäftsleitung;
+- c. \* die externe Revisionsstelle;
+- d. die interne Revisionsstelle.
 
-l.
-m.
+###### Art. 11 Bankrat a. Zusammensetzung
 
-über die Aufnahme und Rückzahlung von öffentlichen Anleihen und
-den Erwerb und die Veräusserung von wesentlichen Beteiligungen
-zu beschliessen;
-über die Errichtung oder Aufhebung von Geschäftsstellen zu beschliessen;
-die generellen Anstellungsbedingungen des Personals auf der
-Grundlage des Obligationenrechts festzulegen.
+<sup>1</sup> Der Bankrat besteht aus fünf bis sieben Mitgliedern.
 
-3
+<sup>2</sup> Der Regierungsrat kann im Bankrat mit einem Mitglied vertreten sein.
 
-Der Bankrat ist ermächtigt, Ausschüsse zu bilden und delegierbare
-Rechte und Pflichten nach Massgabe eines Reglements ganz oder zum
-Teil an diese Ausschüsse oder einzelne Mitglieder des Bankrats zu übertragen.
-Art. 13
+<sup>3</sup> Die Mitglieder des Bankrats müssen auf Grund ihrer Erfahrung und Fachkompetenz Gewähr für eine einwandfreie Geschäftstätigkeit bieten.
 
-Geschäftsleitung
-a. Zusammensetzung
+###### Art. 12 b. Aufgaben
 
-1
+<sup>1</sup> Der Bankrat ist das oberste Organ der Bank. Er beschliesst über alle Angelegenheiten, die nicht nach diesem Gesetz einer andern Instanz übertragen sind.
 
-Die Geschäftsleitung besteht aus dem Direktor oder der Direktorin sowie
-den weiteren vom Bankrat gewählten Mitgliedern.
-2
+<sup>2</sup> Er hat die folgenden unentziehbaren und unübertragbaren Aufgaben:
 
-Der Direktor oder die Direktorin bekleidet den Vorsitz der Geschäftsleitung und vertritt die Bank nach aussen.
-3
+- a. die Oberleitung der Bank auszuüben und die Geschäftsstrategie und die Grundsätze der Geschäftspolitik sowie die finanzielle Führung festzulegen;
+- b. die Organisation der Bank festzulegen und ein Organisationsreglement zu erlassen, in welchem insbesondere die Zuteilung der Verantwortlichkeiten, die Leitungsstrukturen, die Beschlussfassung und die Zeichnungsberechtigung geregelt sind;
+- c. die mit der Geschäftsleitung beauftragten Personen zu ernennen und abzuberufen;
+- d. die Aufsicht über die mit der Geschäftsleitung betrauten Personen auszuüben, namentlich im Hinblick auf die Befolgung der Gesetze, Reglemente und Weisungen;
+- e. den Jahresbericht und die Jahresrechnung zu erstellen;
+- f. \* in den Geschäften gemäss Art. 9 Bst. b, d, e, g und h dieses Gesetzes sowie bei Änderungen des Dotations- und Partizipationskapitals zuhanden des Regierungsrats Antrag zu stellen;
+- g. die Behandlung der Berichte der externen Revisionsstelle;
+- h. die interne Revisionsstelle einzusetzen, deren Aufgaben und Zuständigkeiten zu regeln sowie deren Berichte zu prüfen;
+- i. über den Nennwert und den Ausgabekurs der Partizipationsscheine zu beschliessen;
+- k. über die Aufnahme und Rückzahlung von öffentlichen Anleihen und den Erwerb und die Veräusserung von wesentlichen Beteiligungen zu beschliessen;
+- l. über die Errichtung oder Aufhebung von Geschäftsstellen zu beschliessen;
+- m. \* die generellen Anstellungsbedingungen des Personals auf der Grundlage des Obligationenrechts festzulegen;
+- n. \* die externe Revisionsstelle zu wählen, welche sowohl die bankengesetzliche wie auch die gesellschaftsrechtliche Prüfung vornimmt.
 
-Die Mitglieder der Geschäftsleitung müssen auf Grund ihrer Erfahrung
-und Fachkompetenz Gewähr für eine einwandfreie Geschäftsführung bieten.
-Art. 14
+<sup>3</sup> Der Bankrat ist ermächtigt, Ausschüsse zu bilden und delegierbare Rechte und Pflichten nach Massgabe eines Reglements ganz oder zum Teil an diese Ausschüsse oder einzelne Mitglieder des Bankrats zu übertragen.
 
-b. Aufgaben
+###### Art. 13 Geschäftsleitung a. Zusammensetzung
 
-1
+<sup>1</sup> Die Geschäftsleitung besteht aus dem Direktor oder der Direktorin sowie den weiteren vom Bankrat gewählten Mitgliedern.
 
-Die Geschäftsleitung ist das geschäftsführende Organ der Bank. Stellung, Aufgaben und Befugnisse im Einzelnen werden vom Bankrat im Organisationsreglement festgelegt.
-Art. 15
+<sup>2</sup> Der Direktor oder die Direktorin bekleidet den Vorsitz der Geschäftsleitung und vertritt die Bank nach aussen.
 
-Externe Revisionsstelle
+<sup>3</sup> Die Mitglieder der Geschäftsleitung müssen auf Grund ihrer Erfahrung und Fachkompetenz Gewähr für eine einwandfreie Geschäftsführung bieten.
 
-1
+###### Art. 14 b. Aufgaben
 
-Als externe Revisionsstelle ist eine von der Eidgenössischen Bankenkommission anerkannte Revisionsgesellschaft wählbar.
-2
+<sup>1</sup> Die Geschäftsleitung ist das geschäftsführende Organ der Bank. Stellung, Aufgaben und Befugnisse im Einzelnen werden vom Bankrat im Organisationsreglement festgelegt.
 
-Die Aufgaben und Befugnisse der externen Revisionsstelle richten sich
-nach der Bundesgesetzgebung über die Banken und Sparkassen2).
-3
+###### Art. 15 Externe Revisionsstelle
 
-Die externe Revisionsstelle berichtet dem Bankrat zuhanden des Regierungsrats über die Ergebnisse der Revision und beantragt dem Regierungsrat zuhanden des Kantonsrats die Genehmigung der Jahresrechnung.
-2)
+<sup>1</sup> Als externe Revisionsstelle ist eine von der Eidgenössischen Bankenkommission anerkannte Revisionsgesellschaft wählbar.
 
-SR 952.0
-5
+<sup>2</sup> Die Aufgaben und Befugnisse der externen Revisionsstelle richten sich nach der Bundesgesetzgebung über die Banken und Sparkassen[^2].
 
-661.1
-4
+<sup>3</sup> Die externe Revisionsstelle berichtet dem Bankrat zuhanden des Regierungsrats über die Ergebnisse der Revision und beantragt dem Regierungsrat zuhanden des Kantonsrats die Genehmigung der Jahresrechnung.
 
-Die Revisionsstelle und die Bank orientieren den Regierungsrat umgehend und unter Wahrung des Bankkundengeheimnisses über materielle
-Unregelmässigkeiten innerhalb der Bank.
-Art. 16
+<sup>4</sup> Die Revisionsstelle und die Bank orientieren den Regierungsrat umgehend und unter Wahrung des Bankkundengeheimnisses über materielle Unregelmässigkeiten innerhalb der Bank.
 
-Interne Revisionsstelle
+###### Art. 16 Interne Revisionsstelle
 
-1
+<sup>1</sup> Die interne Revisionsstelle nimmt die ihr übertragenen Aufgaben unabhängig von der Geschäftsleitung wahr.
 
-Die interne Revisionsstelle nimmt die ihr übertragenen Aufgaben unabhängig von der Geschäftsleitung wahr.
-2
+<sup>2</sup> Sie ist unmittelbar dem Bankrat unterstellt und orientiert das Präsidium regelmässig über wichtige Feststellungen im Rahmen der Revision.
 
-Sie ist unmittelbar dem Bankrat unterstellt und orientiert das Präsidium
-regelmässig über wichtige Feststellungen im Rahmen der Revision.
-4. Besondere Bestimmungen
-Art. 17
+# 4. Besondere Bestimmungen
 
-Aufsicht gemäss Bundesrecht
+###### Art. 17 Aufsicht gemäss Bundesrecht
 
-1
+<sup>1</sup> Die Eidgenössische Bankenkommission übt die bankengesetzliche Aufsicht über die Bank im Sinne der Bundesgesetzgebung über die Banken und Sparkassen[^3] aus.
 
-Die Eidgenössische Bankenkommission übt die bankengesetzliche Aufsicht über die Bank im Sinne der Bundesgesetzgebung über die Banken
-und Sparkassen3) aus.
-Art. 18
+###### Art. 18 Bankkunden- und Geschäftsgeheimnis
 
-Bankkunden- und Geschäftsgeheimnis
+<sup>1</sup> Die Mitglieder des Bankrats und der Geschäftsleitung sowie die Angestellten der Bank sind zur Verschwiegenheit über die Geschäftsbeziehungen der Bank zu den Kunden und Kundinnen und über deren Verhältnisse verpflichtet (Bankkundengeheimnis).
 
-1
+<sup>2</sup> Weiter sind sie für den Schutz der technischen und wirtschaftlichen Daten der Bank verantwortlich (Geschäftsgeheimnis).
 
-Die Mitglieder des Bankrats und der Geschäftsleitung sowie die Angestellten der Bank sind zur Verschwiegenheit über die Geschäftsbeziehungen der Bank zu den Kunden und Kundinnen und über deren Verhältnisse
-verpflichtet (Bankkundengeheimnis).
-2
+<sup>3</sup> Die Pflicht zur Wahrung des Bankkunden- und des Geschäftsgeheimnisses gilt auch nach dem Ausscheiden aus einem Bankorgan oder aus dem Dienst der Bank.
 
-Weiter sind sie für den Schutz der technischen und wirtschaftlichen Daten der Bank verantwortlich (Geschäftsgeheimnis).
-3
+###### Art. 19 Haftung
 
-Die Pflicht zur Wahrung des Bankkunden- und des Geschäftsgeheimnisses gilt auch nach dem Ausscheiden aus einem Bankorgan oder aus dem
-Dienst der Bank.
-Art. 19
+<sup>1</sup> Für Verbindlichkeiten sowie Dritten zugefügten Schaden haftet primär die Bank mit ihrem eigenen Vermögen.
 
-Haftung
+<sup>2</sup> Die Haftung der Bank, ihrer Organe und deren Mitglieder richtet sich nach den Bestimmungen des Bundesrechts, insbesondere nach dem Bundesgesetz über die Banken und Sparkassen[^4].
 
-1
+<sup>3</sup> Die Organe der Bank haften der Bank sowie dem Kanton für den Schaden, den sie durch vorsätzliche oder fahrlässige Verletzung ihrer Sorgfaltspflichten verursachen, und zwar auch nach dem Ausscheiden aus ihrer Funktion.
 
-Für Verbindlichkeiten sowie Dritten zugefügten Schaden haftet primär
-die Bank mit ihrem eigenen Vermögen.
-2
+<sup>4</sup> Der Bankrat oder der Regierungsrat kann entsprechende Haftpflichtansprüche der Bank oder des Kantons geltend machen.
 
-Die Haftung der Bank, ihrer Organe und deren Mitglieder richtet sich
-nach den Bestimmungen des Bundesrechts, insbesondere nach dem
-Bundesgesetz über die Banken und Sparkassen4).
-3)
-4)
+###### Art. 20 Verwendung des Bilanzgewinns
 
-6
+<sup>1</sup> Die Gewinnausschüttung an den Kanton entspricht dem Dividendensatz auf dem Partizipationskapital.
 
-SR 952.0
-SR 952.0
+<sup>2</sup> Die Einlage in die Gewinnreserven beträgt 50 Prozent der Gewinnausschüttung an den Kanton, jedoch berechnet ohne Abgeltung der Staatsgarantie.
 
-661.1
-3
+###### Art. 21 Steuerfreiheit
 
-Die Organe der Bank haften der Bank sowie dem Kanton für den Schaden, den sie durch vorsätzliche oder fahrlässige Verletzung ihrer Sorgfaltspflichten verursachen, und zwar auch nach dem Ausscheiden aus ihrer Funktion.
-4
+<sup>1</sup> Die Bank hat keine Kantons- und Gemeindesteuern zu entrichten.
 
-Der Bankrat oder der Regierungsrat kann entsprechende Haftpflichtansprüche der Bank oder des Kantons geltend machen.
-Art. 20
+# 5. Übergangs- und Schlussbestimmungen
 
-Verwendung des Bilanzgewinns
+###### Art. 22 Übergangsbestimmung
 
-1
+<sup>1</sup> Die Genehmigung der Jahresrechnung 2005 der Bank erfolgt gestützt auf die Prüfung der nach bisherigem Recht zuständigen Organe.
 
-Die Gewinnausschüttung an den Kanton entspricht dem Dividendensatz
-auf dem Partizipationskapital.
-2
+<sup>2</sup> Bis zum Erlass der neuen Reglemente, insbesondere dem Reglement über die Ausgabe von Partizipationsscheinen nach Art. 7 dieses Gesetzes, gelten die bisherigen Bestimmungen sachgemäss weiter.
 
-Die Einlage in die Gewinnreserven beträgt 50 Prozent der Gewinnausschüttung an den Kanton, jedoch berechnet ohne Abgeltung der Staatsgarantie.
-Art. 21
-1
+<sup>3</sup> Der Regierungsrat ist im Übrigen ermächtigt, alle vorbereitenden Handlungen und Massnahmen zu treffen, um die rechtzeitige Umsetzung dieses Gesetzes zu ermöglichen. Wo nach diesem Gesetz Organe Anträge stellen, kann er auf die Anträge der bisherigen so bezeichneten Organe der Bank abstellen.
 
-Steuerfreiheit
+###### Art. 23 Änderung bisherigen Rechts
 
-Die Bank hat keine Kantons- und Gemeindesteuern zu entrichten.
+<sup>1</sup> ...[^5]
 
-5. Übergangs- und Schlussbestimmungen
-Art. 22
+###### Art. 24 Aufhebung bisherigen Rechts
 
-Übergangsbestimmung
+<sup>1</sup> Es werden aufgehoben:
 
-1
+- a. das Gesetz über die Obwaldner Kantonalbank vom 2. Dezember 1973[^6];
+- b. die Vollziehungsverordnung zum Gesetz über die Obwaldner Kantonalbank vom 14. Dezember 1973[^7];
+- c. der Kantonsratsbeschluss über die Erhöhung des Dotationskapitals der Obwaldner Kantonalbank vom 4. September 1980[^8];
+- d. der Kantonsratsbeschluss über die Erhöhung des Partizipationskapitals der Obwaldner Kantonalbank vom 26. Januar 2001[^9].
 
-Die Genehmigung der Jahresrechnung 2005 der Bank erfolgt gestützt
-auf die Prüfung der nach bisherigem Recht zuständigen Organe.
-2
+###### Art. 25 Inkrafttreten
 
-Bis zum Erlass der neuen Reglemente, insbesondere dem Reglement
-über die Ausgabe von Partizipationsscheinen nach Art. 7 dieses Gesetzes, gelten die bisherigen Bestimmungen sachgemäss weiter.
-3
+<sup>1</sup> Dieses Gesetz tritt gemeinsam mit dem Nachtrag zur Kantonsverfassung (Neuregelung der Obwaldner Kantonalbank)[^10] am 1. Juli 2006 in Kraft. Es unterliegt dem fakultativen Referendum.
 
-Der Regierungsrat ist im Übrigen ermächtigt, alle vorbereitenden Handlungen und Massnahmen zu treffen, um die rechtzeitige Umsetzung dieses Gesetzes zu ermöglichen. Wo nach diesem Gesetz Organe Anträge
-stellen, kann er auf die Anträge der bisherigen so bezeichneten Organe
-der Bank abstellen.
-Art. 23
-1
+**Informationen zum Erlass**
 
-5)
-
-Änderung bisherigen Rechts
-
-...5)
-Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
-kann unter OGS 2006, 95 konsultiert werden
-7
-
-661.1
-Art. 24
-
-Aufhebung bisherigen Rechts
-
-1
-
-Es werden aufgehoben:
-a.
-das Gesetz über die Obwaldner Kantonalbank vom 2. Dezember 19736);
-b.
-die Vollziehungsverordnung zum Gesetz über die Obwaldner Kantonalbank vom 14. Dezember 19737);
-c.
-der Kantonsratsbeschluss über die Erhöhung des Dotationskapitals
-der Obwaldner Kantonalbank vom 4. September 19808);
-d.
-der Kantonsratsbeschluss über die Erhöhung des Partizipationskapitals der Obwaldner Kantonalbank vom 26. Januar 20019).
-Art. 25
-
-Inkrafttreten
-
-1
-
-Dieses Gesetz tritt gemeinsam mit dem Nachtrag zur Kantonsverfassung (Neuregelung der Obwaldner Kantonalbank)10) am 1. Juli 2006 in
-Kraft. Es unterliegt dem fakultativen Referendum.
-
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2006, 95 und 47
 
-6)
-7)
-8)
-9)
-10)
+geändert durch:
 
-8
-
-OGS 1974, 85, OGS 1986, 128
-OGS 1974, 86, OGS 1997, 5
-OGS 1980, 55
-OGS 2001, 11
-OGS 2006, 95
-
-661.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-27.01.2006
-
-01.07.2006
-
-Erlass
-
-Erstfassung
+- Nachtrag vom 28. Juni 2025 (OGS 2025, 10), Botschaft und Vorlage des Regierungsrats vom 18. März 2025, Kantonsratssitzungen vom 25. März 2025 und 27. Juni 2025 (22.25.03) in Kraft seit 1. Januar 2026 (OGS 2025, 14)
 
 OGS 2006, 95
 
-9
+# Änderungstabelle - Nach Beschluss
 
-661.1
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 27.01.2006 | 01.07.2006 | Erlass | Erstfassung | OGS 2006, 95 |
+| 27.06.2025 | 01.01.2026 | Art. 9 Abs. 1, c. | aufgehoben | OGS 2025, 10 |
+| 27.06.2025 | 01.01.2026 | Art. 10 Abs. 1, c. | geändert | OGS 2025, 10 |
+| 27.06.2025 | 01.01.2026 | Art. 12 Abs. 2, f. | geändert | OGS 2025, 10 |
+| 27.06.2025 | 01.01.2026 | Art. 12 Abs. 2, m. | geändert | OGS 2025, 10 |
+| 27.06.2025 | 01.01.2026 | Art. 12 Abs. 2, n. | eingefügt | OGS 2025, 10 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.01.2006 | 01.07.2006 | Erstfassung | OGS 2006, 95 |
+| Art. 9 Abs. 1, c. | 27.06.2025 | 01.01.2026 | aufgehoben | OGS 2025, 10 |
+| Art. 10 Abs. 1, c. | 27.06.2025 | 01.01.2026 | geändert | OGS 2025, 10 |
+| Art. 12 Abs. 2, f. | 27.06.2025 | 01.01.2026 | geändert | OGS 2025, 10 |
+| Art. 12 Abs. 2, m. | 27.06.2025 | 01.01.2026 | geändert | OGS 2025, 10 |
+| Art. 12 Abs. 2, n. | 27.06.2025 | 01.01.2026 | eingefügt | OGS 2025, 10 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-27.01.2006
-
-01.07.2006
-
-Erstfassung
-
-OGS 2006, 95
-
-10
+[^1]: GDB 101.0
+[^2]: SR 952.0
+[^3]: SR 952.0
+[^4]: SR 952.0
+[^5]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2006, 95 konsultiert werden
+[^6]: OGS 1974, 85, OGS 1986, 128
+[^7]: OGS 1974, 86, OGS 1997, 5
+[^8]: OGS 1980, 55
+[^9]: OGS 2001, 11
+[^10]: OGS 2006, 95
