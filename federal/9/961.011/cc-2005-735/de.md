@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/735"
 title: "Verordnung vom 9. November 2005 über die Beaufsichtigung von privaten Versicherungsunternehmen (Aufsichtsverordnung, AVO)"
 short: "AVO"
 lang: "de"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20240901/de/xml/fedlex-data-admin-ch-eli-cc-2005-735-20240901-de-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2005-735-20260101-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Beaufsichtigung von privaten <br>Versicherungsunternehme
 
 (Aufsichtsverordnung, AVO)
 
-vom 9. November 2005 (Stand am 1. September 2024)
+vom 9. November 2005 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -1868,9 +1868,74 @@ Die Angaben in Absatz 2 müssen wie folgt bestimmt werden:
 
 <sup>2</sup> Gesellschaften des Konzerns, dem das Versicherungsunternehmen angehört, gelten für das Versicherungsunternehmen als Dritte.
 
-###### Art. 129d–129l[^159]
+###### Art. 129d[^159] Basisinformationsblatt in der qualifizierten Lebensversicherung: Bereitstellung (Art. 39f VAG)
 
-###### Art. 129m[^160] Angemessenheitsprüfung in der qualifizierten Lebensversicherung (Art. 39j VAG)
+<sup>1</sup> Das Basisinformationsblatt ist den Versicherungsnehmerinnen und -nehmern auf einem dauerhaften Datenträger nach Artikel 14*c* Absatz 4 oder über eine Website zur Verfügung zu stellen.
+
+<sup>2</sup>
+
+Wird es über eine Website zur Verfügung gestellt, so muss das Versicherungsunternehmen:
+
+- a. dafür sorgen, dass das Basisinformationsblatt jederzeit abgefragt, heruntergeladen und auf einem dauerhaften Datenträger erfasst werden kann;
+- b. den Versicherungsnehmerinnen und -nehmern die Adresse der Website und die Stelle, bekanntgeben, an der die Informationen auf dieser Website eingesehen werden können.
+
+<sup>3</sup> Das Basisinformationsblatt ist den Versicherungsnehmerinnen und -nehmern so bereitzustellen, dass ihnen genügend Zeit bleibt, um die darin enthaltenen Informationen mit Blick auf den Vertragsschluss oder auf die Erbringung der Versicherungsdienstleistung zu verstehen.
+
+###### Art. 129e[^160] Basisinformationsblatt in der qualifizierten Lebensversicherung: Inhalt (Art. 39f VAG)
+
+<sup>1</sup> Der Inhalt des Basisinformationsblatts muss den Anforderungen nach Anhang 4 entsprechen.
+
+<sup>2</sup> Spezialrechtliche produktspezifische Anforderungen bleiben vorbehalten.
+
+<sup>3</sup> Die FINMA kann Ausführungsbestimmungen erlassen, namentlich zur Verständlichkeit des Basisinformationsblatts.
+
+###### Art. 129f[^161] Basisinformationsblatt in der qualifizierten Lebensversicherung: Umfang, Sprache und Gestaltung (Art. 39f VAG)
+
+<sup>1</sup>
+
+Das Basisinformationsblatt muss in einer der folgenden Sprachen erstellt werden:
+
+- a. eine Amtssprache;
+- b. Englisch;
+- c. die Korrespondenzsprache der Versicherungsnehmerinnen und -nehmer.
+
+<sup>2</sup> Die Gestaltung und der Umfang des Basisinformationsblatts müssen der Mustervorlage nach Anhang 4 entsprechen.
+
+###### Art. 129g[^162] Basisinformationsblatt in der qualifizierten Lebensversicherung: Für die Erstellung qualifizierte Dritte (Art. 39b Abs. 3 VAG)
+
+<sup>1</sup> Als qualifizierte Dritte gelten Personen, die eine fachgerechte Erstellung des Basisinformationsblatts gewährleisten können.
+
+<sup>2</sup> Die Prüfung der Qualifikation obliegt dem Versicherungsunternehmen.
+
+###### Art. 129h[^163] Basisinformationsblatt in der qualifizierten Lebensversicherung: Vorläufige Fassung (Art. 39b Abs. 4 VAG)
+
+Enthält ein Basisinformationsblatt indikative Angaben, so müssen die Versicherungsnehmerinnen und -nehmer im Basisinformationsblatt darauf hingewiesen werden. Die indikativen Angaben müssen als solche erkennbar sein.
+
+###### Art. 129i[^164] Basisinformationsblatt in der qualifizierten Lebensversicherung: Angaben zu Art und Merkmalen (Art. 39c Abs. 2 Bst. b VAG)
+
+Das Versicherungsunternehmen muss der Versicherungsnehmerin und dem Versicherungsnehmer insbesondere Folgendes in verständlicher Sprache beschreiben:
+
+- a. den Sparprozess;
+- b. die Versicherungsdeckung;
+- c. die Laufzeit der qualifizierten Lebensversicherung.
+
+###### Art. 129j[^165] Basisinformationsblatt in der qualifizierten Lebensversicherung: Angaben zu den Kosten (Art. 39c Abs. 2 Bst. d VAG)
+
+<sup>1</sup> Das Basisinformationsblatt enthält Angaben zu den einmaligen und laufenden Kosten einschliesslich der Kosten, die beim Abschluss und Rückkauf der qualifizierten Lebensversicherung entstehen.
+
+<sup>2</sup> Nicht im Voraus oder nur mit unverhältnismässigem Aufwand genau zu bestimmende Kosten sind annäherungsweise oder in Bandbreiten anzugeben. Ist auch dies nicht oder nur mit unverhältnismässigem Aufwand möglich, so ist dies offenzulegen und es ist auf das Risiko zusätzlicher Gebühren, Steuern oder weiterer Kosten hinzuweisen.
+
+###### Art. 129k[^166] Basisinformationsblatt in der qualifizierten Lebensversicherung: Überprüfung und Anpassung (Art. 39e VAG)
+
+Die im Basisinformationsblatt enthaltenen Angaben sind regelmässig, mindestens aber einmal pro Jahr, zu überprüfen, solange die qualifizierte Lebensversicherung angeboten wird.
+
+###### Art. 129l[^167] Basisinformationsblatt in der qualifizierten Lebensversicherung: Ausländische Dokumente (Art. 39b Abs. 2 und Art. 39f VAG)
+
+<sup>1</sup> Die Dokumente nach ausländischem Recht, die in Anhang 5 aufgeführt sind, sind dem Basisinformationsblatt nach Artikel 39*b* Absatz 2 VAG gleichwertig und können an dessen Stelle verwendet werden.
+
+<sup>2</sup> Die Bereitstellung der Dokumente richtet sich nach Artikel 129*d*.
+
+###### Art. 129m[^168] Angemessenheitsprüfung in der qualifizierten Lebensversicherung (Art. 39j VAG)
 
 <sup>1</sup>
 
@@ -1882,15 +1947,15 @@ Bei der Prüfung, ob die Lebensversicherung für die Versicherungsnehmerin oder 
 
 <sup>2</sup> Bei Versicherungsnehmerinnen oder -nehmern, die durch eine bevollmächtigte Person handeln, berücksichtigt das Versicherungsunternehmen, die Versicherungsvermittlerin oder der Versicherungsvermittler für die Angemessenheitsprüfung die Kenntnisse und Erfahrungen dieser Person.
 
-###### Art. 129n[^161] Dokumentation in der qualifizierten Lebensversicherung (Art. 39k VAG)
+###### Art. 129n[^169] Dokumentation in der qualifizierten Lebensversicherung (Art. 39k VAG)
 
 Versicherungsunternehmen sowie Versicherungsvermittlerinnen und -vermittler müssen die Dokumentation so ausgestalten, dass sie in der Lage sind, gegenüber den Versicherungsnehmerinnen und -nehmern innerhalb von zehn Arbeitstagen Rechenschaft abzulegen.
 
-###### Art. 129o[^162] Rechenschaftsablage in der qualifizierten Lebensversicherung (Art. 39k VAG)
+###### Art. 129o[^170] Rechenschaftsablage in der qualifizierten Lebensversicherung (Art. 39k VAG)
 
 Die Rechenschaftsablage erfolgt auf einem dauerhaften Datenträger nach Artikel 14*c*Absatz 4. Sie erfolgt zu den mit den Versicherungsnehmerinnen oder -nehmern vereinbarten Zeitintervallen oder auf deren Anfrage hin.
 
-###### Art. 129p[^163] Werbung in der qualifizierten Lebensversicherung (Art. 39i VAG)
+###### Art. 129p[^171] Werbung in der qualifizierten Lebensversicherung (Art. 39i VAG)
 
 <sup>1</sup> Als Werbung gilt jede an Versicherungsnehmerinnen und -nehmer gerichtete Kommunikation, die darauf abzielt, auf bestimmte qualifizierte Lebensversicherungen aufmerksam zu machen.
 
@@ -2017,7 +2082,7 @@ Das Versicherungsunternehmen übergibt den Versicherungsnehmern und Versicherung
 
 <sup>2</sup> Die Überschusszuweisung ist mindestens einmal jährlich zu ermitteln.
 
-###### Art. 143 Sparprozess und Sparkomponente (Art. 37 Abs. 2 Bst. b VAG)[^164]
+###### Art. 143 Sparprozess und Sparkomponente (Art. 37 Abs. 2 Bst. b VAG)[^172]
 
 <sup>1</sup>
 
@@ -2032,7 +2097,7 @@ Der Sparprozess beinhaltet:
 Der Ertrag im Sparprozess (Sparkomponente) entspricht:
 
 - a. den Kapitalerträgen in der Betriebsrechnung abzüglich der Kapitalanlage- und Kapitalverwaltungskosten (Nettokapitalertrag); und
-- b. den angefallenen Rentenumwandlungsgarantieprämien.[^165]
+- b. den angefallenen Rentenumwandlungsgarantieprämien.[^173]
 
 <sup>3</sup> Der Aufwand im Sparprozess entspricht den Aufwendungen für die technische Verzinsung zum garantierten Zinssatz und für die Abwicklung laufender Altersrenten und Pensioniertenkinderrenten sowie für die Abwicklung von Freizügigkeitspolicen.
 
@@ -2070,15 +2135,15 @@ Der Risikoprozess beinhaltet:
 
 <sup>5</sup> Für diese Verträge gelten die Artikel 152 Absatz 3 und 153 Absatz 1 zweiter Teilsatz nicht.
 
-###### Art. 147 Mindestquote und Ausschüttungsquote (Art. 37 Abs. 3 Bst. c VAG)[^166]
+###### Art. 147 Mindestquote und Ausschüttungsquote (Art. 37 Abs. 3 Bst. c VAG)[^174]
 
 <sup>1</sup> Ein Teil der Komponenten nach den Artikeln 143–145 muss zu Gunsten der Versicherungsnehmer und Versicherungsnehmerinnen verwendet werden (Ausschüt- tungsquote). Die Ausschüttungsquote muss mindestens 90 Prozent der Komponenten umfassen (Mindestquote).
 
 <sup>2</sup>
 
-Entsprechen die Sparkomponente 6 Prozent oder mehr des Deckungskapitals und der nach Artikel 15 des Bundesgesetzes vom 25. Juni 1982[^167] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) festgelegte BVG-Mindestzinssatz zwei Drittel oder weniger dieses Satzes in Prozenten, so sind die Überschüsse wie folgt zu verteilen:
+Entsprechen die Sparkomponente 6 Prozent oder mehr des Deckungskapitals und der nach Artikel 15 des Bundesgesetzes vom 25. Juni 1982[^175] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) festgelegte BVG-Mindestzinssatz zwei Drittel oder weniger dieses Satzes in Prozenten, so sind die Überschüsse wie folgt zu verteilen:
 
-- a.[^168] 4 Prozent der Sparkomponente zu Gunsten des Versicherungsunternehmens;
+- a.[^176] 4 Prozent der Sparkomponente zu Gunsten des Versicherungsunternehmens;
 - b. 90 Prozent des Ergebnisses zu Gunsten der Versicherungsnehmer und Versicherungsnehmerinnen und 10 Prozent zu Gunsten des Versicherungsunternehmens. Unter Ergebnis ist der positive Gesamtsaldo nach Artikel 149 Absätze 1 und 3 abzüglich der geschäftsplanmässig vorgesehenen Bildung von Rückstellungen nach Artikel 149 Absatz 1 Buchstabe a zu verstehen.
 
 <sup>3</sup> Braucht ein Versicherungsunternehmen zur Erfüllung der Solvenzanforderungen zusätzliche Eigenmittel oder steht der Anteil an der Differenz zwischen der Summe der Komponenten und der Ausschüttungsquote, der dem Eigenkapital zugewiesen wird, in einem Missverhältnis zur Zuweisung an den Überschussfonds, so hat es dies der FINMA zu melden. Diese kann auf Antrag oder von Amtes wegen eine von den Absätzen 1 und 2 abweichende Regelung verfügen.
@@ -2141,15 +2206,15 @@ Bei negativem Gesamtsaldo sind nacheinander folgende Massnahmen zu treffen, bis 
 
 <sup>1</sup> Die im Überschussfonds angesammelten Überschussanteile sind nach anerkannten versicherungstechnischen Methoden zuzuteilen, jedoch pro Jahr im Umfang von höchstens zwei Dritteln des Überschussfonds.
 
-<sup>2</sup> Die Zuteilung der Überschussanteile an die Vorsorgeeinrichtungen erfolgt entspre- chend dem anteiligen Deckungskapital, dem Schadenverlauf der versicherten Risiken und dem verursachten Verwaltungsaufwand sowie unter Berücksichtigung von Artikel 68*a* BVG[^169].
+<sup>2</sup> Die Zuteilung der Überschussanteile an die Vorsorgeeinrichtungen erfolgt entspre- chend dem anteiligen Deckungskapital, dem Schadenverlauf der versicherten Risiken und dem verursachten Verwaltungsaufwand sowie unter Berücksichtigung von Artikel 68*a* BVG[^177].
 
 <sup>3</sup> Die FINMA kann aus besonderen Gründen Abweichungen von der Zwei-DrittelRegel in Absatz 1 verfügen.
 
-###### Art. 154[^170]
+###### Art. 154[^178]
 
 ## 4. Kapitel: Kranken- und Unfallversicherung
 
-###### Art. 154a[^171] Verwendung von nicht mehr benötigten versicherungstechnischen Rückstellungen (Art. 31 Abs. 1, 38 und Art. 46 Abs. 1 Bst. f und g VAG)
+###### Art. 154a[^179] Verwendung von nicht mehr benötigten versicherungstechnischen Rückstellungen (Art. 31 Abs. 1, 38 und Art. 46 Abs. 1 Bst. f und g VAG)
 
 <sup>1</sup> Die FINMA kann in der Zusatzversicherung zur sozialen Krankenversicherung Ausführungsbestimmungen zur Verwendung der freigewordenen Mittel erlassen, die durch die Auflösung von nicht mehr benötigten versicherungstechnischen Rückstellungen entstehen.
 
@@ -2157,7 +2222,7 @@ Bei negativem Gesamtsaldo sind nacheinander folgende Massnahmen zu treffen, bis 
 
 <sup>3</sup> Artikel 155 Absatz 1 bleibt vorbehalten.
 
-###### Art. 155[^172] Mitgabe von Alterungsrückstellungen (Art. 16 VAG)
+###### Art. 155[^180] Mitgabe von Alterungsrückstellungen (Art. 16 VAG)
 
 <sup>1</sup> Ist ein Versicherungsunternehmen zur Bildung von Alterungsrückstellungen verpflichtet, so kann es die Rückerstattung eines angemessenen Teils derselben bei vorzeitiger Auflösung des Vertrages an die versicherte Person vorsehen.
 
@@ -2205,11 +2270,11 @@ Für die Einzelunfall- oder Kollektivunfallversicherung von Kindern gilt Artikel
 
 Betreibt ein Versicherungsunternehmen die Invaliditätsversicherung im Rahmen der Kranken- und Unfallversicherung, so gelten die Vorschriften der Kranken- und Unfallversicherung auch für die Invaliditätsversicherung.
 
-###### Art. 160a[^173] Koordination zwischen den Aufsichtsbehörden
+###### Art. 160a[^181] Koordination zwischen den Aufsichtsbehörden
 
 <sup>1</sup>
 
-Die FINMA und die Aufsichtsbehörde im Sinne des KVAG[^174] koordinieren ihre Aufsichtstätigkeiten, wenn die Durchführung einer Versicherung nach Artikel 2 Absatz 2 KVAG einen Einfluss auf die soziale Krankenversicherung hat oder haben kann. Einen Einfluss auf die soziale Krankenversicherung haben namentlich:
+Die FINMA und die Aufsichtsbehörde im Sinne des KVAG[^182] koordinieren ihre Aufsichtstätigkeiten, wenn die Durchführung einer Versicherung nach Artikel 2 Absatz 2 KVAG einen Einfluss auf die soziale Krankenversicherung hat oder haben kann. Einen Einfluss auf die soziale Krankenversicherung haben namentlich:
 
 - a. ungenügende Eigenmittel;
 - b. ungenügende Rückstellungen;
@@ -2333,7 +2398,7 @@ Nicht Gegenstand der kombinierten Feuer- und Elementarschadenversicherung sind S
 - d. Bergbahnen, Seilbahnen, Skiliften, elektrischen Freileitungen und Masten (ausgenommen Ortsnetze);
 - e. Sachen, die sich auf Baustellen befinden;
 - f. Treibhäusern, Treibbeetfenstern und -pflanzen;
-- g. Atomanlagen im Sinne von Artikel 3 Buchstabe d des Kernenergiegesetzes vom 21. März 2003[^175].
+- g. Atomanlagen im Sinne von Artikel 3 Buchstabe d des Kernenergiegesetzes vom 21. März 2003[^183].
 
 <sup>2</sup> Als Baustelle gilt das ganze Areal, auf dem Sachwerte vorhanden sind, die sich dort im Zusammenhang mit einem Bauwerk befinden, selbst vor dessen Beginn und nach dessen Beendigung
 
@@ -2360,7 +2425,7 @@ Von der Elementarschadenversicherung ausgeschlossen sind:
 - a. Schneedruckschäden, die nur Ziegel oder andere Bedachungsmaterialien, Kamine, Dachrinnen oder Ablaufrohre treffen;
 - b. Sturm- und Wasserschäden an Schiffen und Booten auf dem Wasser.
 
-###### Art. 175[^176] Selbstbehalt
+###### Art. 175[^184] Selbstbehalt
 
 <sup>1</sup>
 
@@ -2380,7 +2445,7 @@ Der Anspruchsberechtigte trägt folgenden Selbstbehalt:
 
 <sup>1</sup> Übersteigen die von allen Versicherungsunternehmen, die eine Versicherungstätigkeit in der Schweiz betreiben dürfen, aus einem versicherten Ereignis für einen einzelnen Versicherungsnehmer ermittelten Entschädigungen 25 Millionen Franken, so werden sie auf diese Summe gekürzt. Vorbehalten bleibt eine weitergehende Kürzung nach Absatz 2.
 
-<sup>2</sup> Übersteigen die von allen Versicherungsunternehmen, die eine Versicherungstätigkeit in der Schweiz betreiben dürfen, für ein versichertes Ereignis in der Schweiz ermittelten Entschädigungen 1 Milliarde Franken, so werden die auf die einzelnen Anspruchsberechtigten entfallenden Entschädigungen derart gekürzt, dass sie zusammen nicht mehr als diese Summe betragen.[^177]
+<sup>2</sup> Übersteigen die von allen Versicherungsunternehmen, die eine Versicherungstätigkeit in der Schweiz betreiben dürfen, für ein versichertes Ereignis in der Schweiz ermittelten Entschädigungen 1 Milliarde Franken, so werden die auf die einzelnen Anspruchsberechtigten entfallenden Entschädigungen derart gekürzt, dass sie zusammen nicht mehr als diese Summe betragen.[^185]
 
 <sup>3</sup> Entschädigungen für Fahrhabe- und Gebäudeschäden dürfen nicht zusammengerechnet werden.
 
@@ -2426,13 +2491,13 @@ Der Anspruchsberechtigte trägt folgenden Selbstbehalt:
 
 <sup>3</sup> Die Genehmigung wird erteilt, wenn der Plan eine ausgewogene Kostenverteilung vorsieht.
 
-## 7. Kapitel:[^178] Rückversicherung (Art. 35 Abs. 3 VAG)
+## 7. Kapitel:[^186] Rückversicherung (Art. 35 Abs. 3 VAG)
 
 ###### Art. 181a
 
 Die FINMA berücksichtigt in der Aufsicht über die Rückversicherung hinsichtlich Organisation, Geschäftsplan, Unternehmensführung und Auslagerung die geringe Schutzbedürftigkeit und die Besonderheiten des Geschäftsmodells in der Rückversicherung, insbesondere deren Internationalität sowie den erhöhten Bedarf an Diversifizierung.
 
-# 7. Titel:[^179] Versicherungsvermittlung
+# 7. Titel:[^187] Versicherungsvermittlung
 
 ## 1. Kapitel: Geltungsbereich und Begriffe
 
@@ -2653,7 +2718,7 @@ Für die Aufsicht notwendig sind Kennzahlen und Informationen, die es der FINMA 
 
 Wenn sich bei den Informationen nach Artikel 45 Absatz 1 VAG Änderungen ergeben, muss die Versicherungsvermittlerin oder der Versicherungsvermittler die Kundinnen und Kunden beim nächsten Kundenkontakt darüber informieren.
 
-# 6. Kapitel:[^180] Versicherungsvermittlertätigkeit im Bereich der Zusatzversicherung zur sozialen Krankenversicherung
+# 6. Kapitel:[^188] Versicherungsvermittlertätigkeit im Bereich der Zusatzversicherung zur sozialen Krankenversicherung
 
 ###### Art. 190d Vereinbarung zwischen Versicherungsunternehmen
 
@@ -2663,7 +2728,7 @@ Wenn sich bei den Informationen nach Artikel 45 Absatz 1 VAG Änderungen ergeben
 
 ###### Art. 190e Allgemeinverbindlichkeit von Regelungen der Vereinbarung zwischen Versicherungsunternehmen
 
-Die in Anhang 7 aufgeführten Regelungen der Branchenvereinbarung zwischen Santésuisse und Curafutura vom 22. März 2024[^181] betreffend die Qualität der Beratung und die Entschädigung an die Vermittler in der Kundenwerbung sind für sämtliche Versicherungsunternehmen, die im Bereich der Zusatzversicherung zur sozialen Krankenversicherung tätig sind, allgemeinverbindlich.
+Die in Anhang 7 aufgeführten Regelungen der Branchenvereinbarung zwischen Santésuisse und Curafutura vom 22. März 2024[^189] betreffend die Qualität der Beratung und die Entschädigung an die Vermittler in der Kundenwerbung sind für sämtliche Versicherungsunternehmen, die im Bereich der Zusatzversicherung zur sozialen Krankenversicherung tätig sind, allgemeinverbindlich.
 
 ###### Art. 190f Verstösse gegen allgemeinverbindliche Regelungen
 
@@ -2689,7 +2754,7 @@ Nach Artikel 86 Absatz 1<sup>bis</sup> oder 2 VAG wird bestraft, wer gegen Regel
 
 <sup>1</sup> Die Versicherungsgruppe reicht der FINMA jährlich innert drei Monaten nach Jahresabschluss ein vollständiges Gruppenorganigramm ein, in dem alle Unternehmen der Versicherungsgruppe verzeichnet sind. Die FINMA kann dieses in kürzeren Abständen verlangen.
 
-<sup>2</sup> Die Versicherungsgruppe meldet der FINMA bei Vorliegen einer entsprechenden Absicht die Schaffung, den Erwerb oder die Veräusserung einer wesentlichen Beteiligung durch eines der Gruppenunternehmen.[^182]
+<sup>2</sup> Die Versicherungsgruppe meldet der FINMA bei Vorliegen einer entsprechenden Absicht die Schaffung, den Erwerb oder die Veräusserung einer wesentlichen Beteiligung durch eines der Gruppenunternehmen.[^190]
 
 <sup>3</sup> Die FINMA legt im Einzelfall nach Massgabe der Grösse und der Komplexität der Versicherungsgruppe fest, was als wesentliche Beteiligung zu verstehen ist.
 
@@ -2711,7 +2776,7 @@ Gruppeninterne Vorgänge sind Geschäfte und Transaktionen, bei denen beaufsicht
 
 ###### Art. 194 Überwachung gruppeninterner Vorgänge
 
-<sup>1</sup> Die Versicherungsgruppe hat der FINMA vor Eintritt der rechtlichen Wirksamkeit über alle wichtigen gruppeninternen Vorgänge Bericht zu erstatten. Zudem ist der FINMA jährlich innert drei Monaten nach Jahresabschluss über den Bestand der Vorgänge zu berichten. Sie kann eine Berichterstattung in kürzeren Abständen verlangen.[^183]
+<sup>1</sup> Die Versicherungsgruppe hat der FINMA vor Eintritt der rechtlichen Wirksamkeit über alle wichtigen gruppeninternen Vorgänge Bericht zu erstatten. Zudem ist der FINMA jährlich innert drei Monaten nach Jahresabschluss über den Bestand der Vorgänge zu berichten. Sie kann eine Berichterstattung in kürzeren Abständen verlangen.[^191]
 
 <sup>2</sup> Werden Vorgänge zur Unterstützung von Gruppenunternehmen über natürliche oder juristische Personen getätigt, die ausserhalb der Versicherungsgruppe stehen, so ist auch über diese Transaktionen und Geschäfte Bericht zu erstatten.
 
@@ -2719,13 +2784,13 @@ Gruppeninterne Vorgänge sind Geschäfte und Transaktionen, bei denen beaufsicht
 
 ### 2. Abschnitt: Risikomanagement
 
-###### Art. 195[^184] Ziel und Inhalt (Art. 14 und 24 VAG)[^185]
+###### Art. 195[^192] Ziel und Inhalt (Art. 14 und 24 VAG)[^193]
 
 <sup>1</sup> Für Ziel und Inhalt des Risikomanagements gelten die Artikel 96, 96*a*, 98 und 98*a* sinngemäss.
 
 <sup>2</sup> Versicherungsgruppen unterhalten auf Gruppenebene getrennte Risikomanagement- und Compliance-Funktionen mit jeweils gruppenweiter Verantwortung.
 
-<sup>3</sup> Versicherungsgruppen müssen auf Gruppenebene eine Aktuarsfunktion unterhalten mit gruppenweiter Verantwortung und Aufgaben sinngemäss nach Artikel 24 VAG.[^186]
+<sup>3</sup> Versicherungsgruppen müssen auf Gruppenebene eine Aktuarsfunktion unterhalten mit gruppenweiter Verantwortung und Aufgaben sinngemäss nach Artikel 24 VAG.[^194]
 
 ###### Art. 196 Dokumentation
 
@@ -2733,9 +2798,9 @@ Gruppeninterne Vorgänge sind Geschäfte und Transaktionen, bei denen beaufsicht
 
 <sup>2</sup> Im Übrigen findet Artikel 97 sinngemäss Anwendung.
 
-###### Art. 197[^187]
+###### Art. 197[^195]
 
-### 2a. Abschnitt:[^188] Instrumente der Gruppenaufsicht
+### 2a. Abschnitt:[^196] Instrumente der Gruppenaufsicht
 
 ###### Art. 197a Erstellung des Auflösungsplans (Art. 67 VAG)
 
@@ -2765,11 +2830,11 @@ Die Versicherungsgruppe muss über ein Informationssystem verfügen, das für di
 
 ###### Art. 197e International tätige Versicherungsgruppen (Art. 67 VAG)
 
-Die FINMA bezeichnet diejenigen Versicherungsgruppen, welche als international tätig gelten, und macht dies öffentlich. Sie stützt sich hierfür auf die Kriterien gemäss den *Insurance Core Principles and Common Framework for the Supervision of Internationally Active Insurance Groups* vom November 2019[^189] der Internationalen Vereinigung der Versicherungsaufsichtsbehörden.
+Die FINMA bezeichnet diejenigen Versicherungsgruppen, welche als international tätig gelten, und macht dies öffentlich. Sie stützt sich hierfür auf die Kriterien gemäss den *Insurance Core Principles and Common Framework for the Supervision of Internationally Active Insurance Groups* vom November 2019[^197] der Internationalen Vereinigung der Versicherungsaufsichtsbehörden.
 
 ### 3. Abschnitt: Solvabilität
 
-###### Art. 198[^190] Ermittlung und Berichterstattung (Art. 69 VAG)
+###### Art. 198[^198] Ermittlung und Berichterstattung (Art. 69 VAG)
 
 <sup>1</sup> Versicherungsgruppen müssen sich bei der Ermittlung der Solvabilität und der entsprechenden Berichterstattung (Gruppen-SST) sinngemäss nach den Artikeln 21–53*b* zum SST richten.
 
@@ -2777,11 +2842,11 @@ Die FINMA bezeichnet diejenigen Versicherungsgruppen, welche als international t
 
 <sup>3</sup> Transaktionen, die unmittelbar zur Folge haben, dass die Solvabilität der Gruppe nicht mehr erfüllt ist, müssen der FINMA gemeldet werden.
 
-###### Art. 198a[^191] Konsolidierter Gruppen-SST (Art. 69 VAG)[^192]
+###### Art. 198a[^199] Konsolidierter Gruppen-SST (Art. 69 VAG)[^200]
 
-<sup>1</sup> Versicherungsgruppen müssen ihre Solvabilität durch einen konsolidierten Gruppen-SST ermitteln. Dabei werden das massgebende risikotragende Kapital und das Zielkapital auf Basis einer konsolidierten marktkonformen Bilanz (konsolidierte Bilanz) ermittelt.[^193]
+<sup>1</sup> Versicherungsgruppen müssen ihre Solvabilität durch einen konsolidierten Gruppen-SST ermitteln. Dabei werden das massgebende risikotragende Kapital und das Zielkapital auf Basis einer konsolidierten marktkonformen Bilanz (konsolidierte Bilanz) ermittelt.[^201]
 
-<sup>1bis</sup> Die Versicherungsgruppe erfüllt den konsolidierten Gruppen-SST, wenn die Solvabilität nach Artikel 9 Absatz 2 VAG basierend auf der konsolidierten Bilanz ausreichend ist.[^194]
+<sup>1bis</sup> Die Versicherungsgruppe erfüllt den konsolidierten Gruppen-SST, wenn die Solvabilität nach Artikel 9 Absatz 2 VAG basierend auf der konsolidierten Bilanz ausreichend ist.[^202]
 
 <sup>2</sup>
 
@@ -2790,7 +2855,7 @@ Die FINMA kann:
 - a. Bestimmungen erlassen, welche der Verfügbarkeit und Übertragbarkeit von Kapital innerhalb der Versicherungsgruppe Rechnung tragen;
 - b. Aufschläge zum Zielkapital oder Abschläge vom risikotragenden Kapital anordnen, falls die Fungibilität stark eingeschränkt ist und dies im Modell nicht genügend berücksichtigt wird.
 
-###### Art. 198b[^195] Granularer Gruppen-SST (Art. 69 VAG)[^196]
+###### Art. 198b[^203] Granularer Gruppen-SST (Art. 69 VAG)[^204]
 
 <sup>1</sup> Die Versicherungsgruppe kann ihre Solvabilität mit Genehmigung der FINMA durch einen granularen Gruppen-SST bestimmen.
 
@@ -2800,16 +2865,16 @@ Die FINMA kann:
 
 <sup>4</sup> Die FINMA kann einer Versicherungsgruppe Vereinfachungen beim granularen Gruppen-SST zugestehen. Dazu gehört namentlich die Zusammenfassung mehrerer juristischer Einheiten zu einer virtuellen Einheit (Cluster).
 
-<sup>5</sup> Die Versicherungsgruppe erfüllt den granularen Gruppen-SST, wenn die Solvabilität nach Artikel 9 Absatz 2 VAG für jede juristische Einheit, die nicht Teil eines Clusters ist, und jeden Cluster ausreichend ist.[^197]
+<sup>5</sup> Die Versicherungsgruppe erfüllt den granularen Gruppen-SST, wenn die Solvabilität nach Artikel 9 Absatz 2 VAG für jede juristische Einheit, die nicht Teil eines Clusters ist, und jeden Cluster ausreichend ist.[^205]
 
-###### Art. 198c[^198] Erfüllung (Art. 69 VAG)[^199]
+###### Art. 198c[^206] Erfüllung (Art. 69 VAG)[^207]
 
 Eine Versicherungsgruppe erfüllt die Solvenzanforderungen, wenn sie:
 
 - a. den konsolidierten Gruppen-SST erfüllt; oder
 - b. den von der FINMA genehmigten granularen Gruppen-SST erfüllt.
 
-###### Art. 198d[^200] Risikoabsorbierende Kapitalinstrumente (Art. 69 VAG)
+###### Art. 198d[^208] Risikoabsorbierende Kapitalinstrumente (Art. 69 VAG)
 
 <sup>1</sup>
 
@@ -2827,25 +2892,25 @@ Risikoabsorbierende Kapitalinstrumente können nach Genehmigung durch die FINMA 
 
 <sup>4</sup> Die FINMA kann die Kriterien für die Anrechnung oder Berücksichtigung von risikoabsorbierenden Kapitalinstrumenten regeln, namentlich zur Beurteilung der Qualität der Instrumente, zu deren rechtlicher Durchsetzbarkeit, zur Fungibilität des Kapitals sowie zum Ausfallrisiko des Leistungserbringers. Sie kann im Einzelfall zusätzliche Anforderungen stellen.
 
-###### Art. 199–202[^201]
+###### Art. 199–202[^209]
 
 ###### Art. 203 Externe Überprüfung
 
-<sup>1</sup> Die Versicherungsgruppe muss eine Prüfgesellschaft damit beauftragen, jährlich zu überprüfen, ob die Versicherungsgruppe die Pflichten nach dieser Verordnung einhält. Die Prüfgesellschaft verfasst darüber einen Bericht zuhanden der FINMA.[^202]
+<sup>1</sup> Die Versicherungsgruppe muss eine Prüfgesellschaft damit beauftragen, jährlich zu überprüfen, ob die Versicherungsgruppe die Pflichten nach dieser Verordnung einhält. Die Prüfgesellschaft verfasst darüber einen Bericht zuhanden der FINMA.[^210]
 
 <sup>2</sup> Die FINMA erteilt Weisungen für die Überprüfung. Sie kann die Überprüfung durch eine andere qualifizierte, unabhängige Drittperson zulassen.
 
-###### Art. 203a[^203] Bericht über die Finanzlage
+###### Art. 203a[^211] Bericht über die Finanzlage
 
 Für Versicherungsgruppen gilt Artikel 111*a* sinngemäss. Für die Beschreibung der Solvabilität kann der konsolidierte Gruppen-SST verwendet werden.
 
 ### 4. Abschnitt: …
 
-###### Art. 203b[^204]
+###### Art. 203b[^212]
 
 ## 2. Kapitel: Versicherungskonglomerate
 
-###### Art. 204[^205] Anwendbare Vorschriften
+###### Art. 204[^213] Anwendbare Vorschriften
 
 Die Artikel 191–203*a* betreffend die Versicherungsgruppen finden auf die Versicherungskonglomerate sinngemäss Anwendung.
 
@@ -2853,27 +2918,27 @@ Die Artikel 191–203*a* betreffend die Versicherungsgruppen finden auf die Vers
 
 <sup>1</sup> Massgebend für die Zuteilung der Unternehmen zum Versicherungsbeziehungsweise Finanzbereich ist die Haupttätigkeit des jeweiligen Unternehmens und der Bereich, für den das Unternehmen Dienstleistungen erbringt. Unternehmen, die nicht eindeutig zugeordnet werden können, werden dem Versicherungsbereich zugeordnet.
 
-<sup>2</sup> …[^206]
+<sup>2</sup> …[^214]
 
-###### Art. 206[^207]
+###### Art. 206[^215]
 
-###### Art. 206a[^208]
+###### Art. 206a[^216]
 
 # 9. Titel: …
 
-###### Art. 207 und 208[^209]
+###### Art. 207 und 208[^217]
 
-###### Art. 209–214[^210]
+###### Art. 209–214[^218]
 
 # 10. Titel: …
 
-###### Art. 215[^211]
+###### Art. 215[^219]
 
 # 11. Titel: Übergangs- und Schlussbestimmungen
 
 ###### Art. 216 Übergangsbestimmungen
 
-<sup>1 und <sup>2</sup></sup> …[^212]
+<sup>1 und <sup>2</sup></sup> …[^220]
 
 <sup>3</sup> Ein allfälliger Bestand an Bewertungsreserven nach Artikel 37 Absatz 2 Buchstabe c auf festverzinslichen Wertpapieren darf mit folgender Einschränkung während höchstens fünf Jahren nach Inkrafttreten weiterhin angerechnet werden: Anrechenbar während der Übergangsfrist ist der niedrigste Wert aus dem Bestand der Bewertungsreserven am letzten Bilanzstichtag vor Inkrafttreten und aus den Beständen aus den Folgebewertungen jeweils am Jahresende.
 
@@ -2881,25 +2946,25 @@ Die Artikel 191–203*a* betreffend die Versicherungsgruppen finden auf die Vers
 
 In Bezug auf das Zielkapital (Art. 41–46) und das risikotragende Kapital (Art. 47–50) gelten folgende Vorschriften:
 
-- [tab] a.–c. …[^213]
+- [tab] a.–c. …[^221]
 - d. Sie bauen das zur Bedeckung des Zielkapitals erforderliche risikotragende Kapital innert fünf Jahren nach Inkrafttreten auf.
-- [tab] e.–h. …[^214]
+- [tab] e.–h. …[^222]
 
-<sup>5</sup> …[^215]
+<sup>5</sup> …[^223]
 
 <sup>6</sup> Das Versicherungsunternehmen dokumentiert die Versicherungsnehmer und die Versicherungsnehmerinnen spätestens bei der ersten nach Inkrafttreten gebotenen Information nach Artikel 130 Buchstabe e durch einen Nachtrag zum Vertrag über die Einzelheiten der Überschussausschüttung nach Artikel 130. Der Nachtrag muss mit den Angaben im Geschäftsplan übereinstimmen.
 
-<sup>7–9</sup> …[^216]
+<sup>7–9</sup> …[^224]
 
-<sup>10</sup> Die nicht zum Betrieb der Lebensversicherung ermächtigten Versicherungs- unternehmen, die im Zeitpunkt des Inkrafttretens über Versicherungen mit beschränk- ten Leistungen bei Unfall, Krankheit und Invalidität wie namentlich die Abonnenten- versicherung verfügen, in denen die Ausrichtung eines Sterbegeldes eingeschlossen ist, dürfen diese Sterbegeldvereinbarung nur noch bis zum Ablauf des Vertrages oder bis zum Eintritt des Versicherungsfalles weiterführen. Für die anerkannten Krankenkassen bleibt Artikel 14 der Verordnung vom 27. Juni 1995[^217] über die Krankenversicherung vorbehalten.
+<sup>10</sup> Die nicht zum Betrieb der Lebensversicherung ermächtigten Versicherungs- unternehmen, die im Zeitpunkt des Inkrafttretens über Versicherungen mit beschränk- ten Leistungen bei Unfall, Krankheit und Invalidität wie namentlich die Abonnenten- versicherung verfügen, in denen die Ausrichtung eines Sterbegeldes eingeschlossen ist, dürfen diese Sterbegeldvereinbarung nur noch bis zum Ablauf des Vertrages oder bis zum Eintritt des Versicherungsfalles weiterführen. Für die anerkannten Krankenkassen bleibt Artikel 14 der Verordnung vom 27. Juni 1995[^225] über die Krankenversicherung vorbehalten.
 
-<sup>11–15</sup> …[^218]
+<sup>11–15</sup> …[^226]
 
-<sup>16</sup> Die Artikel 175 und 176 Absatz 2 sind ab Inkrafttreten der Änderung vom 18. Oktober 2006 auf alle neuen und alle laufenden Versicherungsverträge anwendbar.[^219]
+<sup>16</sup> Die Artikel 175 und 176 Absatz 2 sind ab Inkrafttreten der Änderung vom 18. Oktober 2006 auf alle neuen und alle laufenden Versicherungsverträge anwendbar.[^227]
 
-###### Art. 216a[^220]
+###### Art. 216a[^228]
 
-###### Art. 216b[^221] Übergangsbestimmungen zur Änderung vom 25. März 2015
+###### Art. 216b[^229] Übergangsbestimmungen zur Änderung vom 25. März 2015
 
 <sup>1</sup> Bestehende Doppelfunktionen im Sinne von Artikel 13 Absatz 1 sind innert drei Jahren ab Inkrafttreten dieser Änderung zu beseitigen. Unter bisherigem Recht bewilligte Ausnahmen im Sinne von Artikel 13 Absatz 3 behalten ihre Gültigkeit.
 
@@ -2907,7 +2972,7 @@ In Bezug auf das Zielkapital (Art. 41–46) und das risikotragende Kapital (Art.
 
 <sup>3</sup> Die FINMA bestimmt, wann der Bericht über die Finanzlage gemäss Artikel 111*a* erstmals zu veröffentlichen ist und die Mindestgliederung nach Artikel 111*b* erstmals anzuwenden ist.
 
-###### Art. 216c[^222] Übergangsbestimmung zur Änderung vom 2. Juni 2023
+###### Art. 216c[^230] Übergangsbestimmung zur Änderung vom 2. Juni 2023
 
 <sup>1</sup> Risikoabsorbierende Kapitalinstrumente, die von der FINMA gemäss bisherigem Recht zur Anrechnung an das risikotragende Kapital oder Berücksichtigung im Zielkapital genehmigt wurden und welche die neuen Voraussetzungen gemäss Artikel 37 in Tier 2 für die regulatorische Anrechenbarkeit nicht erfüllen, dürfen bis zur Rückzahlung, aber maximal bis 10 Jahre nach Inkrafttreten dieser Änderung als risikoabsorbierende Kapitalinstrumente in Tier 2 angerechnet werden. Die FINMA kann diese Frist in begründeten Fällen verlängern.
 
@@ -2931,25 +2996,25 @@ Versicherungsunternehmen können unter folgenden Voraussetzungen während drei J
 
 <sup>8</sup> Versicherungsunternehmen müssen produktspezifische Information in der nicht-qualifizierten Lebensversicherung (Art. 129*a*) und in der qualifizierten Lebensversicherung (Art. 129*b*) ab einem Jahr nach Inkrafttreten dieser Verordnung abgeben.
 
-###### Art. 216d[^223] Übergangsbestimmung zur Änderung vom 14. August 2024
+###### Art. 216d[^231] Übergangsbestimmung zur Änderung vom 14. August 2024
 
-Für Anträge auf Abschluss einer Zusatzversicherung zur sozialen Krankenversicherung, die bis zum 31. Dezember 2024 beim Versicherungsunternehmen eintreffen, darf die Tätigkeit der Versicherungsvermittlerinnen und -vermittler, die über einen Einzelarbeitsvertrag nach Artikel 319 OR[^224] an das Versicherungsunternehmen gebunden sind, bis zum 31. Januar 2025 nach bisherigem Recht entschädigt werden.
+Für Anträge auf Abschluss einer Zusatzversicherung zur sozialen Krankenversicherung, die bis zum 31. Dezember 2024 beim Versicherungsunternehmen eintreffen, darf die Tätigkeit der Versicherungsvermittlerinnen und -vermittler, die über einen Einzelarbeitsvertrag nach Artikel 319 OR[^232] an das Versicherungsunternehmen gebunden sind, bis zum 31. Januar 2025 nach bisherigem Recht entschädigt werden.
 
 ###### Art. 217 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Bundesratsbeschluss vom 22. November 1978[^225] über die Inkraftsetzung des Versicherungsaufsichtsgesetzes und die Weitergeltung von Bundesrecht;
-- 2. Verordnung vom 19. November 1997[^226] über den Einsatz von derivativen Finanzinstrumenten durch die Versicherungseinrichtungen;
-- 3. Verordnung vom 11. September 1931[^227] über die Beaufsichtigung von privaten Versicherungseinrichtungen;
-- 4. Verordnung vom 11. Februar 1976[^228] über die Abgrenzung der Versicherungsaufsichtspflicht;
-- 5. Verordnung vom 3. Dezember 1979[^229] über den Betrieb versicherungsfremder Geschäfte durch die privaten Versicherungseinrichtungen;
-- 6. Bundesratsbeschluss vom 22. November 1955[^230] über die Abonnenten- und die Käufer- und Kundenversicherung;
-- 7. Verordnung vom 18. November 1992[^231] über die Rechtsschutzversicherung;
-- 8. Verordnung vom 18. November 1992[^232] über die Elementarschadenversicherung;
-- 9. Verordnung vom 29. November 1993[^233] über die direkte Lebensversicherung;
-- 10. Verordnung vom 8. September 1993[^234] über die Direktversicherung mit Ausnahme der Lebensversicherung;
-- 11. Verordnung vom 18. November 1992[^235] über die Schwankungsrückstellung in der Kreditversicherung.
+- 1. Bundesratsbeschluss vom 22. November 1978[^233] über die Inkraftsetzung des Versicherungsaufsichtsgesetzes und die Weitergeltung von Bundesrecht;
+- 2. Verordnung vom 19. November 1997[^234] über den Einsatz von derivativen Finanzinstrumenten durch die Versicherungseinrichtungen;
+- 3. Verordnung vom 11. September 1931[^235] über die Beaufsichtigung von privaten Versicherungseinrichtungen;
+- 4. Verordnung vom 11. Februar 1976[^236] über die Abgrenzung der Versicherungsaufsichtspflicht;
+- 5. Verordnung vom 3. Dezember 1979[^237] über den Betrieb versicherungsfremder Geschäfte durch die privaten Versicherungseinrichtungen;
+- 6. Bundesratsbeschluss vom 22. November 1955[^238] über die Abonnenten- und die Käufer- und Kundenversicherung;
+- 7. Verordnung vom 18. November 1992[^239] über die Rechtsschutzversicherung;
+- 8. Verordnung vom 18. November 1992[^240] über die Elementarschadenversicherung;
+- 9. Verordnung vom 29. November 1993[^241] über die direkte Lebensversicherung;
+- 10. Verordnung vom 8. September 1993[^242] über die Direktversicherung mit Ausnahme der Lebensversicherung;
+- 11. Verordnung vom 18. November 1992[^243] über die Schwankungsrückstellung in der Kreditversicherung.
 
 ###### Art. 218 Inkrafttreten
 
@@ -3099,9 +3164,165 @@ Anhang 4
 
 (Art. 129*f*)
 
+# Basisinformationsblatt in der qualifizierten Lebensversicherung: Umfang, Sprache und Gestaltung
+
+## 1. Formvorgaben
+
+- 1.1 Das Basisinformationsblatt darf in der gedruckten Version insgesamt nicht mehr als drei DIN-A4-Seiten umfassen.
+- 1.2 Es müssen Buchstaben in gut lesbarer Grösse verwendet werden.
+- 1.3 Wenn im Basisinformationsblatt Farben verwendet werden, darf die Verständlichkeit der Informationen nicht beeinträchtigt sein, falls das Blatt in Schwarz und Weiss ausgedruckt oder fotokopiert wird.
+- 1.4 Wird die Unternehmensmarke oder das Logo der Erstellerin oder des Erstellers oder der Gruppe, zu der sie oder er gehört, verwendet, darf sie beziehungsweise es weder von den im Basisinformationsblatt enthaltenen Informationen ablenken noch den Text verschleiern.
+- 1.5 Erstellerinnen und Ersteller müssen sich an die Reihenfolge und Überschriften der Abschnitte halten, wie sie in der Mustervorlage (Ziff. 2) vorgegeben werden.
+- 1.6 In Bezug auf die Reihenfolge der Angaben innerhalb der einzelnen Abschnitte, die Länge der einzelnen Abschnitte und die Anordnung der Seitenumbrüche bestehen keine Vorgaben.
+- 1.7 Produktangaben können auch in tabellarischer Form vorgenommen werden.
+
+## 2. Mustervorlage
+
+| Basisinformationsblatt |
+|---|
+| Zweck «Dieses Basisinformationsblatt stellt Ihnen wesentliche Informationen über diese qualifizierte Lebensversicherung (das «Produkt») zur Verfügung. Es handelt sich nicht um Werbematerial. Diese Informationen sind gesetzlich vorgeschrieben, um Ihnen dabei zu helfen, die Art, das Risiko, die Kosten sowie die möglichen Gewinne und Verluste dieses Produkts zu verstehen, und Ihnen dabei zu helfen, es mit anderen Produkten zu vergleichen.» *[Alternativ können im gesamten Basisinformationsblatt statt «Ihnen» auch die**Bezeichnungen**«Versicherungsnehmerin und Versicherungsnehmer» oder**«Versicherte» verwendet werden.]* |
+| Produkt **Produkt:***[Name der qualifizierten Lebensversicherung, der vom Ersteller vergeben wurde]* **Ersteller:***[Name, Adresse, Website und Telefonnummer des Versicherungsunternehmens, welches die qualifizierte Lebensversicherung erstellt hat.]* **Aufsichtsbehörde:***[Hinweis darauf, ob das Versicherungsunternehmen, welches die qualifizierte Lebensversicherung erstellt hat, einer prudenziellen Aufsicht**untersteht**oder nicht und gegebenenfalls Angabe der Aufsichtsbehörde.]* |
+| Produktgenehmigung oder -bewilligung *[Hinweis auf eine allfällige gesetzliche Genehmigungs- oder Bewilligungspflicht für die qualifizierte**Lebensversicherung**.]* |
+| **Warnhinweis**: «Sie sind im Begriff, ein Produkt zu erwerben, das nicht einfach ist und schwer zu verstehen sein kann.» |
+| Um welche Art von Produkt handelt es sich? *[Angaben gemäss Ziffer 3]* |
+| Welche Risiken bestehen und was könnte ich im Gegenzug dafür bekommen? *[**Angaben**gemäss Ziffer 4]* |
+| Was geschieht, wenn *[Name des Versicherungsunternehmens*] nicht in der Lage ist, die Auszahlung vorzunehmen? *[Angabe, ob die Versicherungsnehmerin oder der Versicherungsnehmer aufgrund des Ausfalls des Versicherungsunternehmens, welches die qualifizierte Lebensversicherung erstellt hat, einen finanziellen Verlust erleiden kann, und, falls ja, ob ein Anlegerschutz oder***eine***Sicherheit vorhanden ist, sowie die Bedingungen und Einschränkungen des Anlegerschutzes oder der Sicherheit)* |
+| Welche Kosten entstehen? *[Angaben gemäss Ziffer 5]* |
+| Kann ich den Versicherungsvertrag vorzeitig auflösen und kann ich vorzeitig Geld entnehmen? *[Angaben gemäss Ziffer 6]* |
+| Wie kann ich mich beschweren? *[Hinweis darauf, wie und wo sich die Versicherungsnehmerin oder der Versicherungsnehmer über die qualifizierte Lebensversicherung oder über das Verhalten des Erstellers oder der Person, die zu der qualifizierten Lebensversicherung berät oder sie vermittelt oder verkauft, beschweren kann, unter Aufnahme (i) eines Links zur entsprechenden Website für solche Beschwerden und (ii) einer aktuellen Adresse und einer E-Mail-Adresse, unter der solche Beschwerden eingereicht werden können.]* |
+| Sonstige zweckdienliche Angaben *Optional, insbesondere:*– ein Verweis auf zusätzliche Unterlagen, welche Informationen enthalten– – Informationen zur Besteuerung der qualifizierten Lebensversicherung |
+
+## 3. Angaben zur Art des Produkts
+
+### 3.0 Allgemeines
+
+-
+  Der Abschnitt «Um welche Art von Produkt handelt es sich?» enthält:
+  - a. Angaben zur Art und zu den Eigenschaften der qualifizierten Lebensversicherung (Ziff. 3.1);
+  - b. Angaben zu den mit der qualifizierten Lebensversicherung versicherten Leistungen (Ziff. 3.2);
+  - c. Angaben zum Sparprozess der qualifizierten Lebensversicherung (Ziff. 3.3);
+  - d. Optional: Angaben zur Zielgruppe und zum Zielmarkt (Ziff. 3.4)
+
+### 3.1 Art und Eigenschaften
+
+-
+  Das Basisinformationsblatt enthält einen Beschrieb:
+  - a. der Art der qualifizierten Lebensversicherung;
+  - b. der Eigenschaften der qualifizierten Lebensversicherung.
+
+### 3.2 Versicherte Leistungen
+
+-
+  Das Basisinformationsblatt enthält:
+  - a. die für die Versicherungsnehmerin oder den Versicherungsnehmer wesentlichen Informationen zu den versicherbaren Risiken, bei denen die Leistung oder die Prämie von der Entwicklung des Finanzinstruments abhängig ist;
+  - b. einen Hinweis, dass für versicherbare Risiken, bei denen weder Leistung noch Prämie von der Entwicklung des Finanzinstruments abhängig sind, auf die Vertragsunterlagen verwiesen wird.
+
+### 3.3 Sparprozess
+
+- 3.3.1
+  Das Basisinformationsblatt enthält folgende Informationen:
+  - a. Beschreibung der Art und Merkmale der Finanzinstrumente, welche dem Sparprozess zugrunde liegen;
+  - b. Information zum Sparprozess beziehungsweise einen Verweis auf Dokumente zur Ausgestaltung des Sparprozesses;
+  - c. Aussagen über Garantien oder Sicherheiten im Sparprozess und Information über Garantieträgerinnen und -träger oder Kapitalschutzgeberinnen und -geber.
+- 3.3.2 Sofern für ein Finanzinstrument nach Artikel 3 Buchstabe a FIDLEG[^244] ein Basisinformationsblatt zur Verfügung steht, kann auf dieses verwiesen werden.
+
+### 3.4 Optional: Zielgruppe und Zielmarkt
+
+- Das Basisinformationsblatt kann eine Beschreibung der Versicherungsnehmerinnen und -nehmer enthalten, denen die qualifizierte Lebensversicherung angeboten werden soll, insbesondere was das Sparziel und die Fähigkeit im Sparprozess Verluste zu verkraften und die Vertragslaufzeit der qualifizierten Lebensversicherung betrifft.
+
+## 4 Angaben zum Risikoprofil des Sparprozesses
+
+-
+  Der Abschnitt «Welche Risiken bestehen und was könnte ich im Gegenzug dafür bekommen?» enthält:
+  - a. eine generische Umschreibung des Risikoprofils (Ziff. 4.1) oder einen Risikoindikator (Ziff. 4.2);
+  - b. Angabe des maximalen Verlusts und Verweis auf Performanceszenarien (Ziff. 4.3).
+
+### 4.1 Generische Umschreibung des Risikoprofils
+
+- 4.1.1
+  Sofern das Risikoprofil generisch umschrieben wird, sind typische Produktrisiken zu berücksichtigen, wie:
+  - a. das Emittentenrisiko;
+  - b. das Marktrisiko;
+  - c. das Liquiditätsrisiko;
+  - d. das Fremdwährungsrisiko;
+  - e. das Kündigungs- und Wiederanlagerisiko.
+- 4.1.2 Sofern für ein Finanzinstrument nach Artikel 3 Buchstabe a FIDLEG ein Basisinformationsblatt zur Verfügung steht, kann auf dieses verwiesen werden.
+
+### 4.2 Risikoindikator
+
+-
+  Wird ein Risikoindikator aufgenommen, so muss:
+  - a. dessen Berechnung und Darstellung auf der Basis von entsprechenden Vorgaben einer Rechtsordnung erfolgen, welche Vorschriften für dem Basisinformationsblatt nach Artikel 129*l* gleichwertige Dokumente kennt;
+  - b. angegeben werden, nach welcher Rechtsordnung er berechnet und dargestellt wird.
+
+### 4.3 Angabe des maximalen Verlusts und Verweis auf Performanceszenarien
+
+- 4.3.1 Den Versicherungsnehmerinnen und -nehmern ist in leicht verständlicher Sprache darzulegen, welches der maximale Verlust ist, den sie bei einer Investition in die qualifizierte Lebensversicherung erleiden und, gegebenenfalls, welche maximale Rendite sie erzielen können.
+- 4.3.2 Für Versicherungsnehmerinnen und -nehmer ist folgender Hinweis anzubringen: «Die Wertentwicklung dieser qualifizierten Lebensversicherung hängt von der Wertentwicklung der ausgewählten oder zugrundeliegenden Anlagen ab. Wie viel Sie tatsächlich erhalten, hängt davon ab, wie sich der Markt entwickelt und wie lange Sie das Produkt halten. Für Performancesimulationen wird auf die produktespezifische Information zur qualifizierten Lebensversicherung verwiesen.»
+
+## 5. Angaben zu den Kosten des Produkts
+
+-
+  Der Abschnitt «Welche Kosten entstehen?» enthält Angaben über:
+  - a. die Gesamtkosten (Ziff. 5.1);
+  - b. die Zusammensetzung der Gesamtkosten (Ziff. 5.2).
+
+### 5.1 Gesamtkosten
+
+- 5.1.1
+  Die Gesamtkosten der qualifizierten Lebensversicherung umfassen alle Kosten, Gebühren (einschliesslich der Fondskosten), Abgaben und Abzüge aus Sicht der Versicherungsnehmerin oder des Versicherungsnehmers. Sie sind auszuweisen in der Form:
+  - a. einer Bruttorendite; kann diese nicht im Voraus oder nur mit unverhältnismässigem Aufwand genau bestimmt werden, ist von einem Annäherungswert oder einer Bandbreite auszugehen;
+  - b. der Renditeminderung in Prozent für alle Kosten ausser den Risikokosten;
+  - c. der Risikokosten in nominaler Form.
+- 5.1.2
+  Um eine Vergleichbarkeit mit anderen qualifizierten Lebensversicherungen zu ermöglichen, ist auszugehen:
+  - a. bei periodisch finanzierten qualifizierten Lebensversicherungen: von einer Laufzeit von 15 und von einer Laufzeit von 30 Jahren für eine Frau mit gesetzlichem Rentenalter bei Fälligkeit ohne zusätzliche risikoerhöhende Merkmale;
+  - b. bei durch Einmaleinlage finanzierten qualifizierten Lebensversicherungen: von einer Laufzeit von zehn Jahren und von einer Laufzeit von 20 Jahren für eine Frau mit gesetzlichem Rentenalter bei Fälligkeit ohne zusätzliche risikoerhöhende Merkmale;
+  - c. für Leib- und Zeitrentenversicherungen in Form von qualifizierten Lebensversicherungen mit sofortigem Beginn: von einer Frau mit gesetzlichem Rentenalter als Eintrittsalter und von einer Laufzeit von 20 Jahren;
+  - d. für aufgeschobene Leib- und Zeitrentenversicherungen in Form von qualifizierten Lebensversicherungen: von einer Frau mit gesetzlichem Rentenalter minus fünf Jahre Aufschubzeit als Eintrittsalter und bei aufgeschobenen Zeitrenten von einer Laufzeit von 20 Jahren;
+  - e. bei einer periodisch finanzierten qualifizierten Lebensversicherung: von einer jährlichen Versicherungsprämie von 3000 Franken; bei einer nicht periodisch finanzierten qualifizierten Lebensversicherung: von einer Einmaleinlage von 60 000 Franken; lautet die qualifizierte Lebensversicherung nicht auf Schweizerfranken, so ist ein Betrag in ähnlicher Grössenordnung zu verwenden, der durch 1000 teilbar ist.
+- 5.1.3 Die Gesamtkosten können wie im folgenden Beispiel tabellarisch dargestellt werden:
+
+| Versicherungsprämie CHF 3000 pro Jahr [bzw. «Einmaleinlage CHF 60 000.–»] |  |  |  |
+|---|---|---|---|
+| Szenarien | Wenn Sie den Vertrag nach [1] Jahr auflösen | Wenn Sie den Vertrag nach der Hälfte der Vertragslaufzeit auflösen | Bis Ende der vorgesehenen Vertragslaufzeit |
+| Renditeminderung (RIY) pro Jahr | [■] Prozent | [■] Prozent | [■] Prozent |
+| Risikokosten | CHF [■] | CHF [■] | CHF [■] |
+
+- 5.1.4 Die «Renditeminderung der Bruttorendite» (Reduction in Yield, RIY) zeigt, wie sich die von Ihnen gezahlten Kosten auf die Rendite im Sparprozess auswirken. Die Prämien für das versicherte Risiko sind in der RIY nicht erfasst. Sie werden separat als Geldbetrag unter dem Titel «Risikokosten» ausgewiesen.
+- 5.1.5 Die ausgewiesenen Beträge entsprechen den kumulierten Kosten bei drei verschiedenen Haltedauern. Bei den angegebenen Zahlen wird davon ausgegangen, dass Sie jährlich 3000 Franken, beziehungsweise einmalig 60 000 Franken, investieren. Die Zahlen sind Schätzungen und können in der Zukunft anders ausfallen.
+
+### 5.2 Zusammensetzung der Gesamtkosten
+
+- 5.2.1 Die Gesamtkosten setzen sich zusammen aus den einmaligen Kosten und den laufenden Kosten.
+- 5.2.2 Einmalige Kosten ohne Risikokosten werden als Renditeminderung dargestellt. Dazu gehören namentlich Ein- und Ausstiegskosten, einmalige Abschlusskosten einschliesslich Vertriebskosten und einmalige übrige Kosten.
+- 5.2.3 Laufende Kosten ohne Risikokosten werden als Renditeminderung dargestellt. Dazu gehören namentlich Fondskosten, Portfolio-Transaktionskosten, Performance-Gebühren sowie über die Laufzeit belastete Verwaltungskosten, laufende Abschlusskosten (inkl. Vertriebskosten) und laufende übrige Kosten.
+- 5.2.4 Risikokosten werden separat in nominaler Form ausgewiesen.
+- 5.2.5 Es ist klarzustellen, dass es sich um die jeweiligen aggregierten Kosten handelt. Falls es sich um variable Kosten handelt, muss dies aus den Angaben hervorgehen.
+- 5.2.6 Um die Vergleichbarkeit mit anderen qualifizierten Lebensversicherungen zu ermöglichen, ist von den Annahmen nach Ziffer 5.1.2 Buchstaben a–e auszugehen.
+- 5.2.7 Die Zusammenstellung der Kosten kann in einer Tabelle dargestellt werden. In diesem Fall ist die Tabelle wie folgt auszugestalten:
+
+| Diese Tabelle zeigt Ihnen die Auswirkungen der verschiedenen Arten von Kosten <br>auf das Versicherungsprodukt |  |  |  |
+|---|---|---|---|
+| Einmalige Kosten ohne Risikokosten | Einstiegskosten | [■] Prozent | Produktindividuell anzugeben |
+|  | Ausstiegskosten | [■] Prozent | Produktindividuell anzugeben |
+| Laufende Kosten ohne Risikokosten | Portfolio-Transaktionskosten | [■] Prozent | Produktindividuell anzugeben |
+|  | Sonstige laufende Kosten | [■] Prozent | Produktindividuell anzugeben |
+| Dies ergibt die Renditeminderung pro Jahr |  | [■] Prozent | Summe |
+| Hinzu kommen Risikokosten in der Höhe von |  | CHF [■] | Produktindividuell anzugeben |
+
+## 6. Angaben zur vorzeitigen Auflösung des Versicherungsvertrages
+
+- a. Der Abschnitt «Kann ich den Versicherungsvertrag vorzeitig auflösen und kann ich vorzeitig Geld entnehmen?» enthält Angaben zu den Folgen vorzeitiger Vertragsauflösung.
+- b. Für die Versicherungsnehmerinnen und -nehmer ist folgender Hinweis anzubringen: «Sie können Ihren Versicherungsvertrag innerhalb von 14 Tagen widerrufen. Weitere Informationen zum Widerrufsrecht sowie zur vorzeitigen Auflösung finden Sie in Ihren Vertragsunterlagen. Bei vorzeitiger Auflösung vor Vertragsablauf können Ihnen Kosten entstehen.»
+
 Anhang 5
 
 (Art. 129*l*)
+
+# Basisinformationsblatt in der qualifizierten Lebensversicherung: Gleichwertige ausländische Dokumente
+
+Der Anhang enthält zurzeit keine Einträge.
 
 Anhang 6
 
@@ -3174,7 +3395,7 @@ Anhang 7
 
 # Allgemeinverbindliche Regelungen der Branchenvereinbarung
 
-Folgende Bestimmungen der Vereinbarung zwischen Santésuisse und Curafutura vom 22. März 2024[^236] betreffend die Qualität der Beratung und die Entschädigung an die Vermittler in der Kundenwerbung sind allgemeinverbindlich:
+Folgende Bestimmungen der Vereinbarung zwischen Santésuisse und Curafutura vom 22. März 2024[^245] betreffend die Qualität der Beratung und die Entschädigung an die Vermittler in der Kundenwerbung sind allgemeinverbindlich:
 
 ## 1. Verbot der Telefonwerbung bei Personen, die nie bei einem Versicherungsunternehmen versichert waren oder seit längerer Zeit nicht mehr versichert sind (Art. 31a Abs. 1 Bst. c VAG)
 
@@ -3389,80 +3610,89 @@ Ziff. 8.2 zweiter Absatz:
 [^157]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^158]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^159]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2026 (AS 2023 356).
-[^160]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^161]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^162]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^163]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^164]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^165]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^166]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^167]: SR 831.40
-[^168]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^169]: SR 831.40
-[^170]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
+[^160]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2026 (AS 2023 356).
+[^161]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2026 (AS 2023 356).
+[^162]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2026 (AS 2023 356).
+[^163]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2026 (AS 2023 356).
+[^164]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2026 (AS 2023 356).
+[^165]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2026 (AS 2023 356).
+[^166]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2026 (AS 2023 356).
+[^167]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2026 (AS 2023 356).
+[^168]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^169]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^170]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^171]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^172]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^173]: Eingefügt durch Anhang Ziff. 6 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
-[^174]: SR 832.12
-[^175]: SR 732.1
-[^176]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4425).
-[^177]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4425).
-[^178]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^179]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^180]: Eingefügt durch Ziff. I 2 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
-[^181]: Die Vereinbarung kann kostenlos eingesehen werden unter www.santesuisse.ch/fuer-versicherte/dienstleistungen/meldeformular-telefonwerbung und curafutura.ch/themen/krankenversicherung/vermittler/.
-[^182]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^183]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^184]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^185]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^173]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^174]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^175]: SR 831.40
+[^176]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^177]: SR 831.40
+[^178]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
+[^179]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^180]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^181]: Eingefügt durch Anhang Ziff. 6 der Krankenversicherungsaufsichtsverordnung vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5165).
+[^182]: SR 832.12
+[^183]: SR 732.1
+[^184]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4425).
+[^185]: Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4425).
 [^186]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^187]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
-[^188]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^189]: Abrufbar unter: www.iaisweb.org.
-[^190]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^191]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^192]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^187]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^188]: Eingefügt durch Ziff. I 2 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
+[^189]: Die Vereinbarung kann kostenlos eingesehen werden unter www.santesuisse.ch/fuer-versicherte/dienstleistungen/meldeformular-telefonwerbung und curafutura.ch/themen/krankenversicherung/vermittler/.
+[^190]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^191]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^192]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 [^193]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^194]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^195]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^196]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^197]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^198]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^199]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^200]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^201]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
-[^202]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^195]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
+[^196]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^197]: Abrufbar unter: www.iaisweb.org.
+[^198]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^199]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^200]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^201]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^202]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
 [^203]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^204]: Eingefügt durch Anhang 1 Ziff. 14 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015 (AS 2015 5413). Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
-[^205]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^206]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
-[^207]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
-[^208]: Eingefügt durch Anhang 1 Ziff. 14 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015 (AS 2015 5413). Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
-[^209]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^210]: Aufgehoben durch Art. 38 Abs. 2 der FINMA-Gebühren- und Abgabenverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5343).
-[^211]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^212]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^213]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^214]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^215]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^216]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^217]: SR 832.102
-[^218]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^219]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4425).
-[^220]: Eingefügt durch Anhang Ziff. II 11 der Revisionsaufsichtsverordnung vom 22. Aug. 2007 (AS 2007 3989). Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-[^221]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
-[^222]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
-[^223]: Eingefügt durch Ziff. I 2 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
-[^224]: SR 220
-[^225]: [AS 1978 1856; 1985 885 Art. 4; 1986 689 Art. 6; 1988 116 Ziff. II Abs. 1 Bst. c]
-[^226]: [AS 1998 84]
-[^227]: [BS 10 311; AS 1979 1588; 1986 2529; 1988 116; 1990 787; 1992 2415; 1993 2614, 3219; 1995 3867 Anhang Ziff. 7; 1996 2243 Ziff. I 38; 1998 84 Anhang Ziff. 1; 1999 3671]
-[^228]: [AS 1976 239]
-[^229]: [AS 1980 53]
-[^230]: [AS 1955 1014]
-[^231]: [AS 1992 2355]
-[^232]: [AS 1992 2359; 1995 1063; 2000 24]
-[^233]: [AS 1993 3230; 1996 2243 Ziff. I 39; 1998 84 Anhang Ziff. 2; 2003 4991; 2004 1615; 2005 2387]
-[^234]: [AS 1993 2620; 1995 5690; 1998 84 Anhang Ziff. 3; 2001 1286 Ziff. II; 2003 4999; 2005 2389]
-[^235]: [AS 1992 2380]
-[^236]: Die Vereinbarung kann kostenlos eingesehen werden unter www.santesuisse.ch/fuer-versicherte/dienstleistungen/meldeformular-telefonwerbung und curafutura.ch/themen/krankenversicherung/vermittler/.
+[^204]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^205]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^206]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^207]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^208]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^209]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
+[^210]: Fassung gemäss Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^211]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^212]: Eingefügt durch Anhang 1 Ziff. 14 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015 (AS 2015 5413). Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
+[^213]: Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^214]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
+[^215]: Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015 (AS 2015 1147).
+[^216]: Eingefügt durch Anhang 1 Ziff. 14 der Finanzmarktinfrastrukturverordnung vom 25. Nov. 2015 (AS 2015 5413). Aufgehoben durch Ziff. I der V vom 2. Juni 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 356).
+[^217]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^218]: Aufgehoben durch Art. 38 Abs. 2 der FINMA-Gebühren- und Abgabenverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5343).
+[^219]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^220]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^221]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^222]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^223]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^224]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^225]: SR 832.102
+[^226]: Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^227]: Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007 (AS 2006 4425).
+[^228]: Eingefügt durch Anhang Ziff. II 11 der Revisionsaufsichtsverordnung vom 22. Aug. 2007 (AS 2007 3989). Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+[^229]: Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+[^230]: Eingefügt durch Ziff. I der V vom 2. Juni 2023, in Kraft seit 1. Jan. 2024 (AS 2023 356).
+[^231]: Eingefügt durch Ziff. I 2 der V vom 14. Aug. 2024 über die Regulierung der Versicherungsvermittlertätigkeit, in Kraft seit 1. Sept. 2024 (AS 2024 425).
+[^232]: SR 220
+[^233]: [AS 1978 1856; 1985 885 Art. 4; 1986 689 Art. 6; 1988 116 Ziff. II Abs. 1 Bst. c]
+[^234]: [AS 1998 84]
+[^235]: [BS 10 311; AS 1979 1588; 1986 2529; 1988 116; 1990 787; 1992 2415; 1993 2614, 3219; 1995 3867 Anhang Ziff. 7; 1996 2243 Ziff. I 38; 1998 84 Anhang Ziff. 1; 1999 3671]
+[^236]: [AS 1976 239]
+[^237]: [AS 1980 53]
+[^238]: [AS 1955 1014]
+[^239]: [AS 1992 2355]
+[^240]: [AS 1992 2359; 1995 1063; 2000 24]
+[^241]: [AS 1993 3230; 1996 2243 Ziff. I 39; 1998 84 Anhang Ziff. 2; 2003 4991; 2004 1615; 2005 2387]
+[^242]: [AS 1993 2620; 1995 5690; 1998 84 Anhang Ziff. 3; 2001 1286 Ziff. II; 2003 4999; 2005 2389]
+[^243]: [AS 1992 2380]
+[^244]: SR 950.1
+[^245]: Die Vereinbarung kann kostenlos eingesehen werden unter www.santesuisse.ch/fuer-versicherte/dienstleistungen/meldeformular-telefonwerbung und curafutura.ch/themen/krankenversicherung/vermittler/.

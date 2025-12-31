@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/735"
 title: "Ordonnance du 9 novembre 2005 sur la surveillance des entreprises d'assurance privées (Ordonnance sur la surveillance, OS)"
 short: "OS"
 lang: "fr"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20240901/fr/xml/fedlex-data-admin-ch-eli-cc-2005-735-20240901-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-735-20260101-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la surveillance des entreprises d’assurance privées
 
 (Ordonnance sur la surveillance, OS)
 
-du 9 novembre 2005 (État le 1<sup>er</sup> septembre 2024)
+du 9 novembre 2005 (État le 1<sup>er</sup> janvier 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1868,9 +1868,74 @@ Les informations mentionnées à l’al. 2 doivent être déterminées de la fa�
 
 <sup>2</sup> Les sociétés du groupe auquel appartient l’entreprise d’assurance sont considérées comme des tiers pour l’entreprise d’assurance.
 
-###### Art. 129d à 129l[^159]
+###### Art. 129d[^159] Feuille d’information de base dans l’assurance sur la vie qualifiée: préparation (art. 39f LSA)
 
-###### Art. 129m[^160] Vérification du caractère approprié dans l’assurance sur la vie qualifiée (art. 39j LSA)
+<sup>1</sup> La feuille d’information de base doit être mise à la disposition des preneurs d’assurance sur un support durable au sens de l’art. 14*c*, al. 4, ou par l’intermédiaire d’un site Internet.
+
+<sup>2</sup>
+
+Si elle est mise à disposition par l’intermédiaire d’un site Internet, l’entreprise d’assurance doit:
+
+- a. veiller à ce que la feuille d’information de base puisse à tout moment être consultée, téléchargée et saisie sur un support durable;
+- b. communiquer aux preneurs d’assurance l’adresse du site Internet et l’endroit où ces informations peuvent y être consultées.
+
+<sup>3</sup> La feuille d’information de base doit être mise à la disposition des preneurs d’assurance de manière à ce qu’il leur reste suffisamment de temps pour comprendre les informations qui y figurent en vue de la conclusion du contrat ou de la fourniture de la prestation d’assurance.
+
+###### Art. 129e[^160] Feuille d’information de base dans l’assurance sur la vie qualifiée: contenu (art. 39f LSA)
+
+<sup>1</sup> Le contenu de la feuille d’information de base doit répondre aux exigences de l’annexe 4.
+
+<sup>2</sup> Les exigences par produit relevant du droit spécial sont réservées.
+
+<sup>3</sup> La FINMA peut édicter des dispositions d’exécution, afin notamment d’assurer la compréhensibilité de la feuille d’information de base.
+
+###### Art. 129f[^161] Feuille d’information de base dans l’assurance sur la vie qualifiée: ampleur, langue et conception (art. 39f LSA)
+
+<sup>1</sup>
+
+La feuille d’information de base doit être rédigée dans l’une des langues suivantes:
+
+- a. une langue officielle;
+- b. l’anglais;
+- c. la langue de correspondance des preneurs d’assurance.
+
+<sup>2</sup> La conception et l’ampleur de la feuille d’information de base doivent correspondre au modèle présenté à l’annexe 4.
+
+###### Art. 129g[^162] Feuille d’information de base dans l’assurance sur la vie qualifiée: tiers qualifiés pour son établissement (art. 39b, al. 3, LSA)
+
+<sup>1</sup> Sont réputées tiers qualifiés les personnes pouvant garantir que la feuille d’information de base est établie de manière professionnelle.
+
+<sup>2</sup> Le contrôle de la qualification incombe à l’entreprise d’assurance.
+
+###### Art. 129h[^163] Feuille d’information de base dans l’assurance sur la vie qualifiée: version provisoire (art. 39b, al. 4, LSA)
+
+Si une feuille d’information de base contient des renseignements indicatifs, les preneurs d’assurance doivent en être informés dans la feuille d’information de base. Les renseignements indicatifs doivent être reconnaissables comme tels.
+
+###### Art. 129i[^164] Feuille d’information de base dans l’assurance sur la vie qualifiée: informations sur le type et les caractéristiques (art. 39c, al. 2, let. b, LSA)
+
+L’entreprise d’assurance doit décrire aux assurés de manière compréhensible, en particulier:
+
+- a. le processus d’épargne;
+- b. la couverture d’assurance;
+- c. l’échéance de l’assurance sur la vie qualifiée.
+
+###### Art. 129j[^165] Feuille d’information de base dans l’assurance sur la vie qualifiée: informations relatives aux coûts (art. 39c, al. 2, let. d, LSA)
+
+<sup>1</sup> La feuille d’information de base contient des informations sur les coûts uniques et récurrents, y compris les coûts occasionnés lors de la conclusion et du rachat de l’assurance sur la vie qualifiée.
+
+<sup>2</sup> Les coûts impossibles à déterminer précisément à l’avance ou qui ne peuvent l’être qu’au prix d’efforts disproportionnés doivent être indiqués par approximation ou par ordre de grandeur. Si une telle indication n’est pas non plus possible ou ne l’est qu’au prix d’efforts disproportionnés, une communication à ce sujet doit être publiée et accompagnée d’une indication du risque de taxes, d’impôts ou d’autres coûts supplémentaires.
+
+###### Art. 129k[^166] Feuille d’information de base dans l’assurance sur la vie qualifiée: vérification et modification (art. 39e LSA)
+
+Les informations contenues dans la fiche d’information de base doivent être vérifiées régulièrement, mais au moins une fois par an, tant que l’assurance sur la vie qualifiée est proposée.
+
+###### Art. 129l[^167] Feuille d’information de base dans l’assurance sur la vie qualifiée: documents étrangers (art. 39b, al. 2, et 39f LSA)
+
+<sup>1</sup> Les documents établis selon des législations étrangères qui sont indiqués à l’annexe 5 sont considérés comme équivalents à la feuille d’information de base pour les assurances sur la vie qualifiées au sens de l’art. 39*b*, al. 2, LSA et peuvent être utilisés en lieu et place de celle-ci.
+
+<sup>2</sup> La mise à disposition des documents est régie par l’art. 129*d*.
+
+###### Art. 129m[^168] Vérification du caractère approprié dans l’assurance sur la vie qualifiée (art. 39j LSA)
 
 <sup>1</sup>
 
@@ -1882,15 +1947,15 @@ Lors de la vérification du caractère approprié de l’assurance sur la vie po
 
 <sup>2</sup> Pour les preneurs d’assurance qui agissent par l’intermédiaire d’un mandataire, l’entreprise d’assurance ou l’intermédiaire d’assurance tient compte des connaissances et de l’expérience de ce mandataire pour vérifier le caractère approprié de l’assurance sur la vie qualifiée.
 
-###### Art. 129n[^161] Documentation dans l’assurance sur la vie qualifiée (art. 39k LSA)
+###### Art. 129n[^169] Documentation dans l’assurance sur la vie qualifiée (art. 39k LSA)
 
 Les entreprises d’assurance et les intermédiaires d’assurance doivent établir la documentation de manière à pouvoir rendre des comptes aux preneurs d’assurance dans les dix jours ouvrables.
 
-###### Art. 129o[^162] Reddition de compte dans l’assurance sur la vie qualifiée (art. 39k LSA)
+###### Art. 129o[^170] Reddition de compte dans l’assurance sur la vie qualifiée (art. 39k LSA)
 
 La reddition de comptes s’effectue au moyen d’un support durable au sens de l’art. 14*c*, al. 4. Elle intervient aux intervalles de temps convenus avec les preneurs d’assurance ou à leur demande.
 
-###### Art. 129p[^163] Publicité dans l’assurance sur la vie qualifiée (art. 39i LSA)
+###### Art. 129p[^171] Publicité dans l’assurance sur la vie qualifiée (art. 39i LSA)
 
 <sup>1</sup> Est considérée comme publicité toute communication adressée aux preneurs d’assurance et visant à attirer l’attention sur certaines assurances sur la vie qualifiées.
 
@@ -2017,7 +2082,7 @@ L’entreprise d’assurance transmet aux preneurs d’assurance, dans les cinq 
 
 <sup>2</sup> L’attribution au fonds d’excédents est calculée au moins une fois par année.
 
-###### Art. 143 Processus d’épargne et composante épargne (art. 37, al. 2, let. b, LSA)[^164]
+###### Art. 143 Processus d’épargne et composante épargne (art. 37, al. 2, let. b, LSA)[^172]
 
 <sup>1</sup>
 
@@ -2032,7 +2097,7 @@ Le processus d’épargne comprend:
 Le produit du processus d’épargne (composante épargne) correspond:
 
 - a. aux produits des capitaux comptabilisés, après déduction des frais de placement et de gestion des capitaux (produit net du capital), et
-- b. aux primes de garantie versées pour la conversion en rentes.[^165]
+- b. aux primes de garantie versées pour la conversion en rentes.[^173]
 
 <sup>3</sup> Les dépenses du processus d’épargne correspondent au paiement des intérêts techniques au taux d’intérêt garanti et à la liquidation des rentes de vieillesse en cours et des rentes d’enfants de retraités, ainsi que des polices de libre passage.
 
@@ -2070,15 +2135,15 @@ Le processus de risque comprend:
 
 <sup>5</sup> Les art. 152, al. 3, et 153, al. 1, 2<sup>e</sup> partie de la phrase, ne s’appliquent pas à ces contrats d’assurance.
 
-###### Art. 147 Quote-part minimum et quote-part de distribution (art. 37, al. 3, let. c, LSA)[^166]
+###### Art. 147 Quote-part minimum et quote-part de distribution (art. 37, al. 3, let. c, LSA)[^174]
 
 <sup>1</sup> Une partie des composantes visées aux art. 143 à 145 doit être utilisée en faveur des preneurs d’assurance (quote-part de distribution). La quote-part de distribution comprend au moins 90 % des composantes (quote-part minimum).
 
 <sup>2</sup>
 
-Si la composante épargne atteint 6 % ou plus de la réserve mathématique et que le taux minimum prévu à l’art. 15 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^167] correspond à deux tiers ou moins de ce taux en pour-cent, les excédents sont répartis de la manière suivante:
+Si la composante épargne atteint 6 % ou plus de la réserve mathématique et que le taux minimum prévu à l’art. 15 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^175] correspond à deux tiers ou moins de ce taux en pour-cent, les excédents sont répartis de la manière suivante:
 
-- a.[^168] 4 % de la composante épargne en faveur de l’entreprise d’assurance;
+- a.[^176] 4 % de la composante épargne en faveur de l’entreprise d’assurance;
 - b. 90 % du résultat en faveur des preneurs d’assurance et 10 % en faveur de l’entreprise d’assurance. Par résultat, on entend le solde total positif selon l’art. 149, al. 1 et 3, déduction faite des montants prévus par le plan d’exploitation pour la constitution de provisions, selon l’art. 149, al. 1, let. a.
 
 <sup>3</sup> Si une entreprise d’assurance doit accroître ses fonds propres pour satisfaire aux exigences en matière de solvabilité, ou que la part de la différence entre la somme des composantes et la quote-part de distribution, qui est attribuée au capital propre, est disproportionnée par rapport à l’attribution au fonds d’excédents, elle en informe la FINMA. Celle-ci peut, sur demande ou d’office, adopter une réglementation s’écartant des al. 1 et 2.
@@ -2141,15 +2206,15 @@ Si le solde global est négatif, les mesures suivantes sont prises l’une aprè
 
 <sup>1</sup> Les parts d’excédents accumulées dans le fonds d’excédents sont distribuées selon des méthodes actuarielles reconnues, mais au maximum à concurrence des deux tiers du fonds d’excédents par année.
 
-<sup>2</sup> Les parts d’excédents sont distribuées aux institutions de prévoyance en fonction de la part à la réserve mathématique, du cours des sinistres pour les risques assurés et des dépenses de gestion causées, tout en tenant compte de l’art. 68*a* LPP[^169].
+<sup>2</sup> Les parts d’excédents sont distribuées aux institutions de prévoyance en fonction de la part à la réserve mathématique, du cours des sinistres pour les risques assurés et des dépenses de gestion causées, tout en tenant compte de l’art. 68*a* LPP[^177].
 
 <sup>3</sup> Pour des motifs particuliers, la FINMA peut prononcer des dérogations à la règle des deux tiers selon l’al. 1.
 
-###### Art. 154[^170]
+###### Art. 154[^178]
 
 ## Chapitre 4 Assurance-maladie et assurance-accidents
 
-###### Art. 154a[^171] Utilisation de provisions techniques qui ne sont plus nécessaires (art. 31, al. 1, 38 et 46, al. 1, let. f et g, LSA)
+###### Art. 154a[^179] Utilisation de provisions techniques qui ne sont plus nécessaires (art. 31, al. 1, 38 et 46, al. 1, let. f et g, LSA)
 
 <sup>1</sup> Dans le domaine de l’assurance complémentaire à l’assurance-maladie sociale, la FINMA peut édicter des dispositions d’exécution concernant l’utilisation des fonds libérés par la dissolution de provisions techniques qui ne sont plus nécessaires.
 
@@ -2157,7 +2222,7 @@ Si le solde global est négatif, les mesures suivantes sont prises l’une aprè
 
 <sup>3</sup> L’art. 155, al. 1, est réservé.
 
-###### Art. 155[^172] Restitution de provisions de vieillissement (art. 16 LSA)
+###### Art. 155[^180] Restitution de provisions de vieillissement (art. 16 LSA)
 
 <sup>1</sup> L’entreprise d’assurance qui est tenue de constituer des provisions de vieillissement peut prévoir le remboursement d’une partie d’entre elles à la personne assurée en cas de dissolution anticipée du contrat.
 
@@ -2205,11 +2270,11 @@ Pour l’assurance individuelle ou collective d’enfants en cas d’accidents, 
 
 Lorsqu’une entreprise d’assurance exploite l’assurance-invalidité dans le cadre de l’assurance-maladie et accidents, les dispositions applicables à l’assurance-maladie et accidents s’appliquent également à l’assurance-invalidité.
 
-###### Art. 160a[^173] Coordination entre autorités de surveillance
+###### Art. 160a[^181] Coordination entre autorités de surveillance
 
 <sup>1</sup>
 
-La FINMA et l’autorité de surveillance au sens de la LSAMal[^174] coordonnent leurs activités de surveillance lorsque la pratique d’une assurance au sens de l’art. 2, al. 2, LSAMal a ou peut avoir une influence sur l’assurance-maladie sociale. Ont une influence sur l’assurance-maladie sociale notamment:
+La FINMA et l’autorité de surveillance au sens de la LSAMal[^182] coordonnent leurs activités de surveillance lorsque la pratique d’une assurance au sens de l’art. 2, al. 2, LSAMal a ou peut avoir une influence sur l’assurance-maladie sociale. Ont une influence sur l’assurance-maladie sociale notamment:
 
 - a. des fonds propres insuffisants;
 - b. des provisions insuffisantes;
@@ -2333,7 +2398,7 @@ Ne font pas l’objet de l’assurance combinée incendie et dommages dus à des
 - d. aux chemins de fer de montagne, funiculaires, téléphériques, téléskis, lignes électriques aériennes et pylônes (à l’exclusion du réseau local);
 - e. aux choses se trouvant sur des chantiers de construction;
 - f. aux serres, ainsi qu’aux vitrages et plantes de couche;
-- g. aux installations nucléaires selon l’art. 3, let. d, de la loi fédérale du 21 mars 2003 sur l’énergie nucléaire[^175].
+- g. aux installations nucléaires selon l’art. 3, let. d, de la loi fédérale du 21 mars 2003 sur l’énergie nucléaire[^183].
 
 <sup>2</sup> Est réputé chantier de construction l’ensemble du terrain sur lequel se trouvent des valeurs mobilières ayant un rapport avec un ouvrage, même si les travaux n’ont pas encore commencé ou sont déjà terminés.
 
@@ -2360,7 +2425,7 @@ Sont exclus de l’assurance des dommages dus à des événements naturels:
 - a. les dommages causés par la pression de la neige et qui touchent seulement des tuiles ou autres matériaux de couverture, des cheminées, des chenaux ou des tuyaux d’écoulement;
 - b. les dommages dus aux tempêtes et à l’eau que subissent les bateaux lorsqu’ils se trouvent sur l’eau.
 
-###### Art. 175[^176] Franchise
+###### Art. 175[^184] Franchise
 
 <sup>1</sup>
 
@@ -2380,7 +2445,7 @@ L’ayant droit supporte les franchises suivantes:
 
 <sup>1</sup> Si les indemnités que toutes les entreprises d’assurance qui ont le droit d’opérer en Suisse ont à verser en raison d’un événement assuré à un seul preneur d’assurance dépassent 25 millions de francs, ces indemnités seront alors réduites à ce montant. Une réduction plus importante selon l’al. 2 demeure réservée.
 
-<sup>2</sup> Si les indemnités que toutes les entreprises d’assurance qui ont le droit d’opérer en Suisse ont à verser en raison d’un événement assuré dépassent 1 milliard de francs, les indemnités revenant aux différents ayants droit seront réduites de sorte qu’elles ne dépassent pas ensemble ce montant.[^177]
+<sup>2</sup> Si les indemnités que toutes les entreprises d’assurance qui ont le droit d’opérer en Suisse ont à verser en raison d’un événement assuré dépassent 1 milliard de francs, les indemnités revenant aux différents ayants droit seront réduites de sorte qu’elles ne dépassent pas ensemble ce montant.[^185]
 
 <sup>3</sup> Les indemnités pour meubles et immeubles ne sont pas additionnées.
 
@@ -2426,13 +2491,13 @@ L’ayant droit supporte les franchises suivantes:
 
 <sup>3</sup> Le plan est approuvé s’il prévoit une répartition équilibrée des frais.
 
-## Chapitre 7[^178] Réassurance (art. 35, al. 3, LSA)
+## Chapitre 7[^186] Réassurance (art. 35, al. 3, LSA)
 
 ###### Art. 181a
 
 Dans le cadre de la surveillance exercée sur la réassurance en matière d’organisation, de plan d’exploitation, de gouvernance d’entreprise et de délégation de fonction, la FINMA tient compte de la faible vulnérabilité et des particularités du modèle d’exploitation de la réassurance, en particulier de son caractère international et de son besoin accru de diversification.
 
-# Titre 7[^179] Intermédiation d’assurance
+# Titre 7[^187] Intermédiation d’assurance
 
 ## Chapitre 1 Champ d’application et définitions
 
@@ -2653,7 +2718,7 @@ Sont nécessaires à la surveillance les indicateurs et les informations qui per
 
 Lorsque les informations prévues à l’art. 45, al. 1, LSA sont modifiées, l’intermédiaire d’assurance est tenu d’en informer les clients lors de son prochain contact avec eux.
 
-# Chapitre 6[^180] Activité des intermédiaires d’assurance dans le domaine de l’assurance complémentaire à l’assurance-maladie sociale
+# Chapitre 6[^188] Activité des intermédiaires d’assurance dans le domaine de l’assurance complémentaire à l’assurance-maladie sociale
 
 ###### Art. 190d Accord entre entreprises d’assurance
 
@@ -2663,7 +2728,7 @@ Lorsque les informations prévues à l’art. 45, al. 1, LSA sont modifiées, l�
 
 ###### Art. 190e Force obligatoire générale de dispositions de l’accord entre entreprises d’assurance
 
-Les dispositions de l’accord de branche du 22 mars 2024 entre santésuisse et curafutura concernant la qualité du conseil et l’indemnisation des intermédiaires lors de la prospection de nouveaux clients[^181] mentionnées dans l’annexe 7 ont force obligatoire générale pour toutes les entreprises d’assurance actives dans l’assurance complémentaire à l’assurance-maladie sociale.
+Les dispositions de l’accord de branche du 22 mars 2024 entre santésuisse et curafutura concernant la qualité du conseil et l’indemnisation des intermédiaires lors de la prospection de nouveaux clients[^189] mentionnées dans l’annexe 7 ont force obligatoire générale pour toutes les entreprises d’assurance actives dans l’assurance complémentaire à l’assurance-maladie sociale.
 
 ###### Art. 190f Infractions à des dispositions qui ont force obligatoire générale
 
@@ -2689,7 +2754,7 @@ Est puni conformément à l’art. 86, al. 1<sup>bis</sup>, ou 2, LSA quiconque 
 
 <sup>1</sup> Chaque année, dans les trois mois suivant la clôture des comptes, le groupe d’assurance remet à la FINMA un organigramme du groupe complet, dans lequel figurent toutes les entreprises du groupe. La FINMA peut exiger la remise de ce document à intervalles plus rapprochés.
 
-<sup>2</sup> Le groupe d’assurance annonce à la FINMA toute intention de l’une de ses entreprises de créer, d’acquérir ou de vendre une participation importante.[^182]
+<sup>2</sup> Le groupe d’assurance annonce à la FINMA toute intention de l’une de ses entreprises de créer, d’acquérir ou de vendre une participation importante.[^190]
 
 <sup>3</sup> La FINMA détermine dans les cas particuliers ce qu’il faut entendre par une participation importante, en se fondant sur la taille et la complexité du groupe d’assurance.
 
@@ -2711,7 +2776,7 @@ Les transactions internes sont les opérations par lesquelles des entreprises su
 
 ###### Art. 194 Surveillance des transactions internes
 
-<sup>1</sup> Le groupe d’assurance communique à la FINMA toutes les transactions internes importantes avant qu’elles ne déploient leurs effets juridiques. En outre, il remet chaque année, dans les trois mois qui suivent la fin de l’exercice, un rapport à la FINMA sur l’état de ces transactions. La FINMA peut exiger un rapport à intervalles plus rapprochés.[^183]
+<sup>1</sup> Le groupe d’assurance communique à la FINMA toutes les transactions internes importantes avant qu’elles ne déploient leurs effets juridiques. En outre, il remet chaque année, dans les trois mois qui suivent la fin de l’exercice, un rapport à la FINMA sur l’état de ces transactions. La FINMA peut exiger un rapport à intervalles plus rapprochés.[^191]
 
 <sup>2</sup> L’al. 1 s’applique également lorsque les transactions internes sont réalisées par des personnes physiques ou morales extérieures au groupe d’assurance, en vue de soutenir les entreprises du groupe.
 
@@ -2719,13 +2784,13 @@ Les transactions internes sont les opérations par lesquelles des entreprises su
 
 ### Section 2 Gestion des risques
 
-###### Art. 195[^184] But et contenu (art. 14 et 24 LSA)[^185]
+###### Art. 195[^192] But et contenu (art. 14 et 24 LSA)[^193]
 
 <sup>1</sup> Les art. 96, 96*a*, 98 et 98*a* s’appliquent par analogie au but et au contenu de la gestion des risques.
 
 <sup>2</sup> Le groupe d’assurance assure, au niveau du groupe et sous sa responsabilité globale, des fonctions de gestion des risques et des fonctions de compliance distinctes.
 
-<sup>3</sup> Les groupes d’assurance doivent assumer, au niveau du groupe, une fonction d’actuaire incluant des responsabilités et des tâches à l’échelle de l’ensemble du groupe par analogie avec l’art. 24 LSA.[^186]
+<sup>3</sup> Les groupes d’assurance doivent assumer, au niveau du groupe, une fonction d’actuaire incluant des responsabilités et des tâches à l’échelle de l’ensemble du groupe par analogie avec l’art. 24 LSA.[^194]
 
 ###### Art. 196 Documentation
 
@@ -2733,9 +2798,9 @@ Les transactions internes sont les opérations par lesquelles des entreprises su
 
 <sup>2</sup> Pour le reste, l’art. 97 s’applique par analogie.
 
-###### Art. 197[^187]
+###### Art. 197[^195]
 
-### Section 2a[^188] Instruments de surveillance des groupes
+### Section 2a[^196] Instruments de surveillance des groupes
 
 ###### Art. 197a Établissement du plan de liquidation (art. 67 LSA)
 
@@ -2765,11 +2830,11 @@ Le groupe d’assurance doit disposer d’un système d’information qui fourni
 
 ###### Art. 197e Groupes d’assurance actifs à l’international (art. 67 LSA)
 
-La FINMA désigne les groupes d’assurance réputés exercer une activité internationale et publie leurs noms. Elle s’appuie pour cela sur les critères découlant des *Insurance Core Principles and Common Framework for the Supervision of Internationally**Active Insurance Groups* de novembre 2019[^189] élaborés par l’Association internationale des contrôleurs d’assurance.
+La FINMA désigne les groupes d’assurance réputés exercer une activité internationale et publie leurs noms. Elle s’appuie pour cela sur les critères découlant des *Insurance Core Principles and Common Framework for the Supervision of Internationally**Active Insurance Groups* de novembre 2019[^197] élaborés par l’Association internationale des contrôleurs d’assurance.
 
 ### Section 3 Solvabilité
 
-###### Art. 198[^190] Calcul et rapport (art. 69 LSA)
+###### Art. 198[^198] Calcul et rapport (art. 69 LSA)
 
 <sup>1</sup> Pour évaluer leur solvabilité et établir les rapports correspondants (SST de groupe), les groupes d’assurance s’appuient par analogie sur les art. 21 à 53*b* relatifs au SST.
 
@@ -2777,11 +2842,11 @@ La FINMA désigne les groupes d’assurance réputés exercer une activité inte
 
 <sup>3</sup> Les transactions qui ont pour conséquence directe que la solvabilité du groupe n’est plus garantie doivent être communiquées à la FINMA.
 
-###### Art. 198a[^191] SST de groupe consolidé (art. 69 LSA)[^192]
+###### Art. 198a[^199] SST de groupe consolidé (art. 69 LSA)[^200]
 
-<sup>1</sup> Les groupes d’assurance doivent déterminer leur solvabilité au moyen d’un SST de groupe consolidé. Dans ce cadre, le capital porteur de risque déterminant et le capital cible sont définis sur la base d’un bilan consolidé conforme au marché (bilan consolidé).[^193]
+<sup>1</sup> Les groupes d’assurance doivent déterminer leur solvabilité au moyen d’un SST de groupe consolidé. Dans ce cadre, le capital porteur de risque déterminant et le capital cible sont définis sur la base d’un bilan consolidé conforme au marché (bilan consolidé).[^201]
 
-<sup>1bis</sup> Le groupe d’assurance remplit le SST de groupe consolidé lorsque la solvabilité selon l’art. 9, al. 2, LSA est suffisante sur la base du bilan consolidé.[^194]
+<sup>1bis</sup> Le groupe d’assurance remplit le SST de groupe consolidé lorsque la solvabilité selon l’art. 9, al. 2, LSA est suffisante sur la base du bilan consolidé.[^202]
 
 <sup>2</sup>
 
@@ -2790,7 +2855,7 @@ La FINMA peut:
 - a. édicter des dispositions qui tiennent compte de la disponibilité et de la transmissibilité du capital au sein du groupe d’assurance;
 - b. ordonner d’augmenter le capital cible ou de réduire le capital porteur de risques si la fongibilité est fortement restreinte et que le modèle n’en tient pas suffisamment compte.
 
-###### Art. 198b[^195] SST de groupe granulaire (art. 69 LSA)[^196]
+###### Art. 198b[^203] SST de groupe granulaire (art. 69 LSA)[^204]
 
 <sup>1</sup> Le groupe d’assurance peut, avec l’approbation de la FINMA, évaluer sa solvabilité au moyen d’un SST de groupe granulaire.
 
@@ -2800,16 +2865,16 @@ La FINMA peut:
 
 <sup>4</sup> La FINMA peut accorder à un groupe d’assurance des simplifications concernant le SST de groupe granulaire, par exemple le regroupement de plusieurs entités juridiques dans une entité virtuelle (*cluster*).
 
-<sup>5</sup> Le groupe d’assurance remplit le SST de groupe granulaire lorsque la solvabilité selon l’art. 9, al. 2, LSA est suffisante pour chaque unité granulaire ne faisant pas partie d’un cluster ainsi que pour chaque cluster.[^197]
+<sup>5</sup> Le groupe d’assurance remplit le SST de groupe granulaire lorsque la solvabilité selon l’art. 9, al. 2, LSA est suffisante pour chaque unité granulaire ne faisant pas partie d’un cluster ainsi que pour chaque cluster.[^205]
 
-###### Art. 198c[^198] Respect des exigences (art. 69 LSA)[^199]
+###### Art. 198c[^206] Respect des exigences (art. 69 LSA)[^207]
 
 Un groupe d’assurance répond aux exigences en matière de solvabilité:
 
 - a. s’il satisfait aux exigences du SST de groupe consolidé, ou
 - b. s’il satisfait aux exigences du SST de groupe granulaire approuvé par la FINMA.
 
-###### Art. 198d[^200] Instruments de capital amortisseurs de risque (art. 69 LSA)
+###### Art. 198d[^208] Instruments de capital amortisseurs de risque (art. 69 LSA)
 
 <sup>1</sup>
 
@@ -2827,25 +2892,25 @@ Dans le SST de groupe consolidé, les instruments de capital amortisseurs de ris
 
 <sup>4</sup> La FINMA peut régler les critères d’imputation et de prise en compte des instruments de capital amortisseurs de risque, notamment en ce qui concerne l’évaluation de la qualité des instruments, leur applicabilité juridique, le caractère fongible du capital et le risque de défaillance du fournisseur de services. Dans le cas particulier, elle peut définir des exigences supplémentaires.
 
-###### Art. 199 à 202[^201]
+###### Art. 199 à 202[^209]
 
 ###### Art. 203 Vérification externe
 
-<sup>1</sup> Le groupe d’assurance doit mandater une société d’audit pour vérifier chaque année si le groupe d’assurance respecte les obligations prévues par la présente ordonnance. La société d’audit rédige un rapport à l’intention de la FINMA.[^202]
+<sup>1</sup> Le groupe d’assurance doit mandater une société d’audit pour vérifier chaque année si le groupe d’assurance respecte les obligations prévues par la présente ordonnance. La société d’audit rédige un rapport à l’intention de la FINMA.[^210]
 
 <sup>2</sup> La FINMA fixe des directives pour la vérification. Elle peut autoriser qu’une tierce personne, qualifiée et indépendante, effectue la vérification.
 
-###### Art. 203a[^203] Rapport sur la situation financière
+###### Art. 203a[^211] Rapport sur la situation financière
 
 L’art. 111*a* s’applique par analogie aux groupes d’assurance. Pour décrire la solvabilité, il est possible de recourir au SST de groupe consolidé.
 
 ### Section 4 …
 
-###### Art. 203b[^204]
+###### Art. 203b[^212]
 
 ## Chapitre 2 Conglomérats d’assurance
 
-###### Art. 204[^205] Dispositions applicables
+###### Art. 204[^213] Dispositions applicables
 
 Les art. 191 à 203*a* relatifs aux groupes d’assurance s’appliquent par analogie aux conglomérats d’assurance.
 
@@ -2853,27 +2918,27 @@ Les art. 191 à 203*a* relatifs aux groupes d’assurance s’appliquent par ana
 
 <sup>1</sup> Les entreprises sont réparties entre le secteur assurance et le secteur financier en fonction de leur activité principale et du secteur auquel elles offrent leurs prestations. Lorsqu’une entreprise ne peut être clairement attribuée à l’un ou l’autre des secteurs, elle est intégrée au secteur assurances.
 
-<sup>2</sup> …[^206]
+<sup>2</sup> …[^214]
 
-###### Art. 206[^207]
+###### Art. 206[^215]
 
-###### Art. 206a[^208]
+###### Art. 206a[^216]
 
 # Titre 9 …
 
-###### Art. 207 et 208[^209]
+###### Art. 207 et 208[^217]
 
-###### Art. 209 à 214[^210]
+###### Art. 209 à 214[^218]
 
 # Titre 10 …
 
-###### Art. 215[^211]
+###### Art. 215[^219]
 
 # Titre 11 Dispositions transitoires et finales
 
 ###### Art. 216 Dispositions transitoires
 
-<sup>1 et <sup>2</sup></sup> …[^212]
+<sup>1 et <sup>2</sup></sup> …[^220]
 
 <sup>3</sup> D’éventuelles réserves d’évaluation selon l’art. 37, al. 2, let. c, constituées sur des papiers-valeurs à taux d’intérêt fixe peuvent être prises en compte pendant cinq dans les limites suivantes: ne peut être prise en compte pendant la période transitoire que la valeur la plus basse des réserves d’évaluation lors de la dernière clôture des comptes avant l’entrée en vigueur de la présente ordonnance ou de lors de l’évaluation suivante à la fin de l’exercice.
 
@@ -2881,25 +2946,25 @@ Les art. 191 à 203*a* relatifs aux groupes d’assurance s’appliquent par ana
 
 Concernant le capital cible (art. 41 à 46) et le capital porteur de risques (art. 47 à 50), les dispositions suivantes s’appliquent:
 
-- [tab] a. à c.[^213] …
+- [tab] a. à c.[^221] …
 - d. elles constituent le capital porteur de risques en couverture du capital cible dans le délai de cinq ans à compter de l’entrée en vigueur de la présente ordonnance;
-- [tab] e. à h.[^214] …
+- [tab] e. à h.[^222] …
 
-<sup>5</sup> …[^215]
+<sup>5</sup> …[^223]
 
 <sup>6</sup> Au plus tard lors de la première information annuelle qui aura lieu après l’entrée en vigueur de la présente ordonnance en application de l’art. 130, let. e, l’entreprise d’assurance fournit aux preneurs d’assurance un avenant au contrat, contenant les détails de la participation aux excédents selon l’art. 130. Cet avenant doit correspondre aux données contenues dans le plan d’exploitation.
 
-<sup>7 à <sup>9</sup></sup> …[^216]
+<sup>7 à <sup>9</sup></sup> …[^224]
 
-<sup>10</sup> Les entreprises d’assurance qui ne sont pas autorisées à exploiter des affaires d’assurance sur la vie et qui, à la date de l’entrée en vigueur de la présente ordonnance, avaient inclus le paiement d’une indemnité de décès dans des couvertures d’assurance avec des prestations limitées en cas d’accident, de maladie ou d’invalidité, comme par exemple l’assurance par abonnement à un périodique, peuvent maintenir cet arrangement concernant l’indemnité de décès jusqu’à l’échéance du contrat ou jusqu’à la survenance du cas d’assurance. Pour les caisses-maladie reconnues, l’art. 14 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^217] est réservé.
+<sup>10</sup> Les entreprises d’assurance qui ne sont pas autorisées à exploiter des affaires d’assurance sur la vie et qui, à la date de l’entrée en vigueur de la présente ordonnance, avaient inclus le paiement d’une indemnité de décès dans des couvertures d’assurance avec des prestations limitées en cas d’accident, de maladie ou d’invalidité, comme par exemple l’assurance par abonnement à un périodique, peuvent maintenir cet arrangement concernant l’indemnité de décès jusqu’à l’échéance du contrat ou jusqu’à la survenance du cas d’assurance. Pour les caisses-maladie reconnues, l’art. 14 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^225] est réservé.
 
-<sup>11 à <sup>15</sup></sup> …[^218]
+<sup>11 à <sup>15</sup></sup> …[^226]
 
-<sup>16</sup> Les art. 175 et 176, al. 2, s’appliquent aux contrats d’assurance en cours au moment de l’entrée en vigueur de la modification du 18 octobre 2006 et à ceux qui sont conclus après cette date.[^219]
+<sup>16</sup> Les art. 175 et 176, al. 2, s’appliquent aux contrats d’assurance en cours au moment de l’entrée en vigueur de la modification du 18 octobre 2006 et à ceux qui sont conclus après cette date.[^227]
 
-###### Art. 216a[^220]
+###### Art. 216a[^228]
 
-###### Art. 216b[^221] Dispositions transitoires concernant la modification du 25 mars 2015
+###### Art. 216b[^229] Dispositions transitoires concernant la modification du 25 mars 2015
 
 <sup>1</sup> Les doubles fonctions au sens de l’art. 13, al. 1, doivent être éliminées dans les trois ans qui suivent l’entrée en vigueur de la modification du 25 mars 2015. Les dérogations au sens de l’art. 13, al. 3, accordées en vertu du droit actuel restent valables.
 
@@ -2907,7 +2972,7 @@ Concernant le capital cible (art. 41 à 46) et le capital porteur de risques (ar
 
 <sup>3</sup> La FINMA décide de la date à laquelle le premier rapport sur la situation financière doit être publié conformément à l’art. 111*a* et à laquelle la structure minimale au sens de l’art. 111*b* doit être appliquée pour la première fois.
 
-###### Art. 216c[^222] Disposition transitoire relative à la modification du 2 juin 2023
+###### Art. 216c[^230] Disposition transitoire relative à la modification du 2 juin 2023
 
 <sup>1</sup> Les instruments de capital amortisseurs de risque qui ont été approuvés par la FINMA conformément à l’ancien droit pour leur imputation au capital porteur de risque ou leur prise en compte dans le capital cible et qui ne remplissent pas les nouvelles conditions prévues à l’art. 37 relatives au Tier 2 pour la prise en compte réglementaire, peuvent être imputés en tant qu’instruments de capital amortisseurs de risque de Tier 2 jusqu’au remboursement, mais au maximum jusqu’à dix ans après l’entrée en vigueur de cette modification. La FINMA peut prolonger ce délai si les circonstances le justifient.
 
@@ -2931,25 +2996,25 @@ Pendant trois ans à compter de l’entrée en vigueur de la présente modificat
 
 <sup>8</sup> Les entreprises d’assurance doivent fournir des informations spécifiques aux produits dans le cadre de l’assurance sur la vie non qualifiée (art. 129*a*) et de l’assurance sur la vie qualifiée (art. 129*b*) un an après l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 216d[^223] Disposition transitoire relative à la modification du 14 août 2024
+###### Art. 216d[^231] Disposition transitoire relative à la modification du 14 août 2024
 
-Pour les propositions relatives à la conclusion d’une assurance complémentaire à l’assurance-maladie sociale reçues par l’entreprise d’assurance jusqu’au 31 décembre 2024, l’activité des intermédiaires d’assurance liés à l’entreprise d’assurance par un contrat individuel de travail au sens de l’art. 319 CO[^224] peut être rémunérée conformément à l’ancien droit jusqu’au 31 janvier 2025.
+Pour les propositions relatives à la conclusion d’une assurance complémentaire à l’assurance-maladie sociale reçues par l’entreprise d’assurance jusqu’au 31 décembre 2024, l’activité des intermédiaires d’assurance liés à l’entreprise d’assurance par un contrat individuel de travail au sens de l’art. 319 CO[^232] peut être rémunérée conformément à l’ancien droit jusqu’au 31 janvier 2025.
 
 ###### Art. 217 Abrogation du droit en vigueur
 
 Les actes suivants sont abrogés:
 
-- 1. Arrêté du Conseil fédéral du 22 novembre 1978 concernant l’entrée en vigueur de la loi sur la surveillance des assurances et le maintien en vigueur de certains actes législatifs[^225];
-- 2. Ordonnance du 19 novembre 1997 sur l’utilisation des instruments financiers dérivés par les institutions d’assurance[^226];
-- 3. Ordonnance du 11 septembre 1931 sur la surveillance des institutions d’assurance privées[^227];
-- 4. Ordonnance du 11 février 1976 délimitant le champ d’application des dispositions sur la surveillance des assurances[^228];
-- 5. Ordonnance du 3 décembre 1979 sur l’exercice d’activités étrangères à l’assurance par les institutions d’assurance privées[^229];
-- 6. Arrêté du Conseil fédéral du 22 novembre 1955 sur l’assurance par abonnement à un périodique et l’assurance des acheteurs et de la clientèle[^230];
-- 7. Ordonnance du 18 novembre 1992 sur l’assurance de la protection juridique[^231];
-- 8. Ordonnance du 18 novembre 1992 sur l’assurance des dommages dus à des événements naturels[^232];
-- 9. Ordonnance du 29 novembre 1993 sur l’assurance directe sur la vie[^233];
-- 10. Ordonnance 8 septembre 1993 sur l’assurance directe autre que l’assurance sur la vie[^234];
-- 11. Ordonnance du 18 novembre 1992 sur la réserve d’équilibrage dans l’assurance-crédit[^235].
+- 1. Arrêté du Conseil fédéral du 22 novembre 1978 concernant l’entrée en vigueur de la loi sur la surveillance des assurances et le maintien en vigueur de certains actes législatifs[^233];
+- 2. Ordonnance du 19 novembre 1997 sur l’utilisation des instruments financiers dérivés par les institutions d’assurance[^234];
+- 3. Ordonnance du 11 septembre 1931 sur la surveillance des institutions d’assurance privées[^235];
+- 4. Ordonnance du 11 février 1976 délimitant le champ d’application des dispositions sur la surveillance des assurances[^236];
+- 5. Ordonnance du 3 décembre 1979 sur l’exercice d’activités étrangères à l’assurance par les institutions d’assurance privées[^237];
+- 6. Arrêté du Conseil fédéral du 22 novembre 1955 sur l’assurance par abonnement à un périodique et l’assurance des acheteurs et de la clientèle[^238];
+- 7. Ordonnance du 18 novembre 1992 sur l’assurance de la protection juridique[^239];
+- 8. Ordonnance du 18 novembre 1992 sur l’assurance des dommages dus à des événements naturels[^240];
+- 9. Ordonnance du 29 novembre 1993 sur l’assurance directe sur la vie[^241];
+- 10. Ordonnance 8 septembre 1993 sur l’assurance directe autre que l’assurance sur la vie[^242];
+- 11. Ordonnance du 18 novembre 1992 sur la réserve d’équilibrage dans l’assurance-crédit[^243].
 
 ###### Art. 218 Entrée en vigueur
 
@@ -3099,9 +3164,165 @@ Annexe 4
 
 (art. 129*f*)
 
+# Feuille d’information de base dans l’assurance sur la vie qualifiée: ampleur, langue et conception
+
+## 1. Prescriptions de forme
+
+- 1.1 Dans sa version imprimée, la feuille d’information de base ne doit pas comporter plus de trois pages au format DIN-A4.
+- 1.2 Elle doit utiliser des lettres d’une taille aisément lisible.
+- 1.3 Lorsque la feuille d’information de base utilise des couleurs, celles-ci ne doivent pas compromettre l’intelligibilité des informations si la fiche est imprimée en noir et blanc ou si elle est photocopiée.
+- 1.4 Si la marque de l’entreprise ou le logo de l’auteur ou du groupe auquel il appartient est utilisé, cette marque ou ce logo ne doit ni distraire des informations contenues dans la feuille d’information de base, ni dissimuler le texte.
+- 1.5 Les auteurs doivent s’en tenir à l’ordre et aux titres des sections prescrits dans le modèle (chiffre 2).
+- 1.6 Aucune prescription ne s’applique à l’ordre de succession des informations au sein des diverses sections, à la longueur de chaque section, ni à la disposition des sauts de page.
+- 1.7 Les informations sur les produits peuvent également être données sous forme de tableau.
+
+## 2. Modèle
+
+| Feuille d’information de base |
+|---|
+| But «La présente feuille d’information de base met à votre<sup>1</sup> disposition des informations essentielles concernant la présente assurance sur la vie qualifiée (le «produit»). Elle ne constitue pas un matériel publicitaire. Ces informations sont prescrites par la loi pour vous aider à comprendre la nature, le risque et les coûts de ce produit ainsi que les bénéfices et les pertes possibles qui lui sont liés et pour vous aider à le comparer à d’autres.» *<sup>1</sup>* *À titre alternatif, il est également possible d’utiliser, dans l’ensemble de la feuille d’information de base, la désignation «preneur d’assurance» ou «assuré» à la place de «vous/votre/vos».* |
+| Produit **Produit:***[Nom de l’assurance sur la vie qualifiée donné par l’auteur]* **Auteur:***[Nom, adresse, site Internet et numéro de téléphone de l’entreprise**d’assurance**qui est l’auteur de l’assurance sur la vie qualifiée.]* **Autorité de surveillance:***[Indication signalant si l’entreprise d’assurance qui est l’auteur de l’assurance sur la vie qualifiée est assujettie à une surveillance prudentielle ou non et, le cas échéant, indication de l’autorité de surveillance.]* |
+| Autorisation ou homologation du produit *[Indication d’une éventuelle obligation légale d’autorisation ou d’homologation pour***l’assurance***sur la vie qualifiée.]* |
+| **Avertissement:** «Vous êtes sur le point d’acquérir un produit qui n’est pas simple et qui peut être difficile à comprendre.» |
+| De quel type de produit s’agit-il? *[Informations**conformément**au ch. 3]* |
+| Quels sont les risques et que peut-on obtenir en contrepartie? *[Informations conformément au ch. 4]* |
+| Que se passe-t-il si *[nom de l’entreprise d’assurance]* n’est pas en mesure de procéder au versement? *[Indiquer si le preneur d’assurance peut subir une perte financière en cas de**défaillance**de l’entreprise d’assurance qui est l’auteur de l’assurance sur la vie qualifiée et, le cas échéant, s’il existe une protection des investisseurs ou une garantie, ainsi que les conditions et restrictions de la protection des investisseurs ou de la garantie]* |
+| Quels sont les coûts? *[Informations conformément au ch. 5]* |
+| Est-il possible de résilier le contrat d’assurance par anticipation et de retirer de l’argent avant l’expiration du contrat? *[**Informations**conformément au ch. 6]* |
+| Comment faire recours? *[Indication des modalités et de l’instance auprès de laquelle le preneur d’assurance peut contester l’assurance sur la vie qualifiée ou le comportement de l’auteur ou de la personne qui dispense des conseils sur l’assurance sur la vie qualifiée, en fait l’intermédiation ou la vend, en indiquant (i) un lien menant au site Internet correspondant à ce type de recours, (ii) une adresse postale actuelle et une adresse**électronique**auxquelles de tels recours peuvent être déposés.]* |
+| Autres informations utiles *À titre facultatif, notamment:*– un renvoi aux documents complémentaires contenant des informations*–* *des*informations*sur*l’imposition*de l’assurance sur la vie qualifiée* |
+
+## 3. Informations relatives à la nature du produit
+
+### 3.0 Généralités
+
+-
+  La section «De quel type de produit s’agit-il?» contient:
+  - a. des informations relatives à la nature et aux propriétés de l’assurance sur la vie qualifiée (ch. 3.1);
+  - b. des informations relatives aux prestations assurées au moyen de l’assurance sur la vie qualifiée (ch. 3.2);
+  - c. des informations sur le processus d’épargne de l’assurance sur la vie qualifiée (ch. 3.3).
+  - d. À titre facultatif: des informations sur le groupe cible et sur le marché cible (ch. 3.4)
+
+### 3.1 Nature et propriétés
+
+-
+  La feuille d’information de base contient un descriptif:
+  - a. de la nature de l’assurance sur la vie qualifiée;
+  - b. des propriétés de l’assurance sur la vie qualifiée.
+
+### 3.2 Prestations assurées
+
+-
+  La feuille d’information de base contient:
+  - a. les informations essentielles pour le preneur d’assurance relatives aux risques assurables pour lesquels soit la prestation, soit la prime dépend de l’évolution de l’instrument financier;
+  - b. une mention renvoyant aux documents contractuels en ce qui concerne les risques assurables pour lesquels ni la prestation, ni la prime ne dépendent de l’évolution de l’instrument financier.
+
+### 3.3 Processus d’épargne
+
+- 3.3.1
+  La feuille d’information de base contient les informations suivantes:
+  - a. description de la nature et des caractéristiques des instruments financiers sous-tendant le processus d’épargne;
+  - b. information sur le processus d’épargne ou renvoi aux documents concernant l’aménagement du processus d’épargne;
+  - c. déclarations portant sur les garanties ou sûretés dans le processus d’épargne et information relative aux garants ou aux bailleurs assurant la protection des capitaux.
+- 3.3.2 Si une feuille d’information de base est disponible pour un instrument financier selon l’art. 3, let. a, LSFin[^244], il est possible d’y renvoyer.
+
+### 3.4 Facultatif: groupe cible et marché cible
+
+- La feuille d’information de base peut comporter une description des preneurs d’assurance auxquels l’assurance sur la vie qualifiée doit être proposée, s’agissant notamment de l’objectif d’épargne et de la capacité à absorber les pertes dans le processus d’épargne ainsi que de l’échéance contractuelle de l’assurance sur la vie qualifiée.
+
+## 4. Informations concernant le profil de risque du processus <br>d’épargne
+
+-
+  La section «Quels sont les risques et que peut-on obtenir en contrepartie?» comporte:
+  - a. une description générique du profil de risque (ch. 4.1) ou un indicateur des risques (ch. 4.2);
+  - b. l’indication de la perte maximale et un renvoi aux scénarios de performance (ch. 4.3).
+
+### 4.1 Description générique du profil de risque
+
+- 4.1.1
+  Si le profil de risque est décrit de façon générique, les risques de produit typiques doivent être pris en considération, tels que:
+  - a. le risque d’émetteur;
+  - b. le risque de marché;
+  - c. le risque de liquidité;
+  - d. le risque de change;
+  - e. le risque de résiliation et de réinvestissement.
+- 4.1.2 Si un instrument financier au sens de l’art. 3, let. a, LSFin met à disposition une feuille d’information de base, il est possible d’y renvoyer.
+
+### 4.2 Indicateur des risques
+
+-
+  Si un indicateur des risques est intégré:
+  - a. il convient de le calculer et de le présenter selon les règles d’une législation qui connaît des prescriptions prévoyant un document équivalant à la feuille d’information de base conformément à l’art. 129*l*;
+  - b. il convient d’indiquer selon quelle législation il est calculé et présenté.
+
+### 4.3 Indication de la perte maximale et renvoi aux scénarios <br>de performance
+
+- 4.3.1 Il convient de présenter aux preneurs d’assurance, dans un langage aisément compréhensible, la perte maximale susceptible d’être subie en cas d’investissement dans l’assurance sur la vie qualifiée et, le cas échéant, le rendement maximal qu’ils peuvent en retirer.
+- 4.3.2 Pour les preneurs d’assurance, la mention suivante doit être apposée: «L’évolution de la valeur de cette assurance sur la vie qualifiée dépend de celle des placements sélectionnés ou sous-jacents. Le montant que vous obtiendrez effectivement dépend de l’évolution du marché et de la durée pendant laquelle vous détiendrez le produit. Pour les simulations de performance, nous renvoyons aux informations par produit relatives à l’assurance sur la vie qualifiée.»
+
+## 5. Indications concernant les coûts du produit
+
+-
+  La section «Quels sont les coûts?» contient des informations:
+  - a. sur les coûts globaux (ch. 5.1);
+  - b. sur la composition des coûts globaux (ch. 5.2).
+
+### 5.1 Coûts globaux
+
+- 5.1.1
+  Les coûts globaux de l’assurance sur la vie qualifiée incluent tous les coûts, taxes (y compris coûts des fonds), émoluments et déductions du point de vue du preneur d’assurance. Ils doivent être comptabilisés sous la forme:
+  - a. d’un rendement brut; si celui-ci ne peut pas être déterminé précisément à l’avance ou ne peut l’être qu’au prix d’efforts disproportionnés, il convient de s’appuyer sur une valeur d’approximation ou sur un ordre de grandeur;
+  - b. la réduction du rendement en pourcentage pour tous les coûts à l’exception des coûts du risque;
+  - c. les coûts du risque sous forme nominale.
+- 5.1.2
+  Pour permettre une comparaison avec d’autres assurances sur la vie qualifiées, il convient de s’appuyer sur les éléments suivants:
+  - a. pour les assurances sur la vie qualifiées financées périodiquement: une durée de quinze ans et une de 30 ans pour une femme atteignant l’âge légal de la retraite à l’échéance sans caractéristiques supplémentaires accroissant le risque;
+  - b. pour les assurances sur la vie qualifiées financées par un versement unique: une durée de dix ans et une de 20 ans pour une femme atteignant l’âge légal de la retraite à l’échéance sans caractéristiques supplémentaires accroissant le risque;
+  - c. pour les assurances de rentes viagères et temporaires sous forme d’assurances sur la vie qualifiées débutant immédiatement: une femme dont l’âge légal de la retraite est l’âge d’entrée, pour une durée de 20 ans;
+  - d. pour les assurances de rentes viagères et temporaires différées sous forme d’assurances sur la vie qualifiées: une femme dont l’âge légal de la retraite moins une période de différé de cinq ans est l’âge d’entrée, pour des rentes temporaires différées d’une durée de 20 ans;
+  - e. pour une assurance sur la vie qualifiée financée périodiquement: une prime d’assurance annuelle de 3000 francs; pour une assurance sur la vie qualifiée non financée périodiquement: un versement unique de 60 000 francs; si l’assurance sur la vie qualifiée n’est pas libellée en francs suisses, il convient d’utiliser un montant d’un ordre de grandeur similaire directement divisible par 1000.
+- 5.1.3 Les coûts globaux peuvent être représentés sous forme de tableau comme dans l’exemple suivant:
+
+| Prime d’assurance de 3000 francs par an [ou «versement unique de 60 000 francs»] |  |  |  |
+|---|---|---|---|
+| Scénarios | Résiliation du contrat après [1] an | Résiliation du contrat au bout de la moitié de l’échéance | Résiliation du contrat à l’échéance prévue |
+| Réduction de rendement (RIY) par an | [■]% | [■]% | [■]% |
+| Coûts du risque | [■] francs | [■] francs | [■] francs |
+
+- 5.1.4 La «réduction du rendement brut» (*reduction in yield, RIY)* présente l’incidence sur le rendement dans le processus d’épargne des coûts que vous avez assumés. Les primes pour le risque assuré ne sont pas saisies dans la RIY. Elles sont indiquées séparément sous le titre de «coûts de risque».
+- 5.1.5 Les montants comptabilisés correspondent aux coûts cumulés pour trois durées de détention différentes. Pour les chiffres indiqués, on considère que vous investissez chaque année 3 000 francs ou 60 000 francs à titre de versement unique. Ces chiffres sont des estimations et peuvent être différents à l’avenir.
+
+### 5.2 Composition des coûts globaux
+
+- 5.2.1 Les coûts globaux se composent des coûts uniques et des frais courants.
+- 5.2.2 Les coûts uniques sans les coûts du risque sont présentés en tant que réduction du rendement. Ils comprennent notamment les coûts d’entrée et de sortie, les coûts d’acquisition uniques, y compris les coûts de distribution et les autres coûts uniques.
+- 5.2.3 Les frais courants sans les coûts du risque sont présentés en tant que réduction du rendement. Ils comprennent notamment les coûts des fonds, les coûts de transaction du portefeuille, les taxes d’exécution ainsi que les coûts administratifs imputés sur la durée de validité, les coûts d’acquisition courants (y compris les coûts de distribution) et les autres frais courants.
+- 5.2.4 Les coûts du risque sont indiqués séparément sous forme nominale.
+- 5.2.5 Il convient de préciser qu’il s’agit chaque fois des coûts agrégés. S’il s’agit de coûts variables, cela doit ressortir des informations fournies.
+- 5.2.6 Pour permettre la comparaison avec d’autres assurances sur la vie qualifiées, il convient de s’appuyer sur les exceptions prévues au chiffre 5.1.2, let. a à e.
+- 5.2.7 Le récapitulatif des coûts peut être présenté sous forme de tableau. Il convient de présenter le tableau de la manière suivante:
+
+| Ce tableau présente les répercussions des divers types de coûts sur le produit d’assurance |  |  |  |
+|---|---|---|---|
+| Coûts uniques sans les coûts du risque | Coûts d’entrée | [■] % | À indiquer individuellement pour chaque produit |
+|  | Coûts de sortie | [■] % | À indiquer individuellement pour chaque produit |
+| Frais courants sans les coûts du risque | Coûts de transaction du portefeuille | [■] % | À indiquer individuellement pour chaque produit |
+|  | Autres frais courants | [■] % | À indiquer individuellement pour chaque produit |
+| Il en découle la diminution de rendement par an |  | [■] % | Total |
+| À cela s’ajoutent les coûts du risque à hauteur de |  | [■] francs | À indiquer individuellement pour chaque produit |
+
+## 6. Indications concernant la résiliation anticipée du contrat d’assurance
+
+- a. La section «Est-il possible de résilier le contrat d’assurance par anticipation et de prélever de l’argent avant l’expiration du contrat?» contient des informations relatives aux conséquences de la résiliation anticipée du contrat.
+- b. La mention suivante doit être apposée à l’intention des preneurs d’assurance: «Vous pouvez révoquer votre contrat d’assurance dans les quatorze jours. De plus amples informations sur le droit de révocation ainsi que sur la résiliation anticipée figurent dans vos documents contractuels. En cas de résiliation anticipée avant l’échéance du contrat, vous êtes susceptibles d’encourir des frais.»
+
 Annexe 5
 
 (art. 129*l*)
+
+# Feuille d’information de base dans l’assurance sur la vie qualifiée: documents étrangers équivalents
+
+L’annexe ne contient aucune entrée pour l’instant.
 
 Annexe 6
 
@@ -3174,7 +3395,7 @@ Annexe 7
 
 # Dispositions ayant force obligatoire générale de l’accord de branche
 
-Les dispositions suivantes de l’accord de branche du 22 mars 2024 entre santésuisse et curafutura concernant la qualité du conseil et l’indemnisation des intermédiaires lors de la prospection de nouveaux clients[^236] ont force obligatoire générale:
+Les dispositions suivantes de l’accord de branche du 22 mars 2024 entre santésuisse et curafutura concernant la qualité du conseil et l’indemnisation des intermédiaires lors de la prospection de nouveaux clients[^245] ont force obligatoire générale:
 
 ## 1. Interdiction du démarchage téléphonique des personnes qui n’ont jamais été assurées auprès d’une entreprise d’assurance ou qui ne le sont plus depuis un certain temps (art. 31a, al. 1, let. c, LSA)
 
@@ -3269,7 +3490,7 @@ Ch. 8.2, 2<sup>e</sup> par.:
 [^37]: Nouvelle teneur selon l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5363).
 [^38]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
 [^39]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^40]: Mise à jour par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^40]: Mis à jour par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
 [^41]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^42]: Introduits par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^43]: RS 952.03
@@ -3388,81 +3609,90 @@ Ch. 8.2, 2<sup>e</sup> par.:
 [^156]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
 [^157]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
 [^158]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^159]: Entrent en vigueur le 1er janv. 2026 (RO 2023 356 ch. IV al. 2).
-[^160]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^161]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^162]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^163]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^164]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^165]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^166]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^167]: RS 831.40
-[^168]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^169]: RS 831.40
-[^170]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
+[^159]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2026 (RO 2023 356).
+[^160]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2026 (RO 2023 356).
+[^161]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2026 (RO 2023 356).
+[^162]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2026 (RO 2023 356).
+[^163]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2026 (RO 2023 356).
+[^164]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2026 (RO 2023 356).
+[^165]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2026 (RO 2023 356).
+[^166]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2026 (RO 2023 356).
+[^167]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2026 (RO 2023 356).
+[^168]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^169]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^170]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
 [^171]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
 [^172]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^173]: Introduit par l’annexe ch. 6 de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
-[^174]: RS 832.12
-[^175]: RS 732.1
-[^176]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4425).
-[^177]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4425).
-[^178]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^179]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^180]: Introduit par le ch. I 2 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
-[^181]: L’accord de branche peut être consulté gratuitement aux adresses suivantes: www.santesuisse.ch/fr/pour-les-assures/prestations/demarchage-telephonique-declaration et curafutura.ch/fr/themes/assurance-maladie/intermediaires .
-[^182]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^183]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^184]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^185]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^173]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^174]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^175]: RS 831.40
+[^176]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^177]: RS 831.40
+[^178]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
+[^179]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^180]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^181]: Introduit par l’annexe ch. 6 de l’O du 18 nov. 2015 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5165).
+[^182]: RS 832.12
+[^183]: RS 732.1
+[^184]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4425).
+[^185]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4425).
 [^186]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^187]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
-[^188]: Introduite par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^189]: Consultables à l’adresse www.iaisweb.org
-[^190]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^191]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^192]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^187]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^188]: Introduit par le ch. I 2 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
+[^189]: L’accord de branche peut être consulté gratuitement aux adresses suivantes: www.santesuisse.ch/fr/pour-les-assures/prestations/demarchage-telephonique-declaration et curafutura.ch/fr/themes/assurance-maladie/intermediaires .
+[^190]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^191]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^192]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
 [^193]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
 [^194]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^195]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^196]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^197]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^198]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^199]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^200]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^201]: Abrogés par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
-[^202]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^195]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
+[^196]: Introduite par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^197]: Consultables à l’adresse www.iaisweb.org
+[^198]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^199]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^200]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^201]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^202]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
 [^203]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^204]: Introduit par l’annexe 1 ch. 14 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers (RO 2015 5413). Abrogé par le ch. I de l’O du 2 juin 2023, avec effet au 1er janv. 2024 (RO 2023 356).
-[^205]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^206]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
-[^207]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
-[^208]: Introduit par l’annexe 1 ch. 14 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers (RO 2015 5413). Abrogé par le ch. I de l’O du 2 juin 2023, avec effet au 1er janv. 2024 (RO 2023 356).
-[^209]: Abrogés par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^210]: Abrogés par l’art. 38 al. 2 de l’O du 15 oct. 2008 sur les émoluments et les taxes de la FINMA, avec effet au 1er janv. 2009 (RO 2008 5343).
-[^211]: Abrogé par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^212]: Abrogés par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^213]: Abrogées par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^214]: Abrogées par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^215]: Abrogé par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^216]: Abrogés par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^217]: RS 832.102
-[^218]: Abrogés par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^219]: Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4425).
-[^220]: Introduit par l’annexe ch. II 11 de l’O du 22 août 2007 sur la surveillance de la révision (RO 2007 3989). Abrogé par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
-[^221]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
-[^222]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
-[^223]: Introduit par le ch. I 2 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
-[^224]: RS 220
-[^225]: [RO 1978 1856, 1985 885 art. 4, 1986 689 art. 6, 1988 116 ch. II al. 1 let. c]
-[^226]: [RO 1998 84]
-[^227]: [RS 10 301; RO 1979 1588, 1986 2529, 1988 116, 1990 787, 1992 2415, 1993 2614 3219, 1994 100 1995 3867 annexe ch. 7, 1996 2243 ch. I 38, 1998 84 annexe ch. 1, 1999 3671]
-[^228]: [RO 1976 239]
-[^229]: [RO 1980 53]
-[^230]: [RO 1955 1040]
-[^231]: [RO 1992 2355]
-[^232]: [RO 1992 2359, 1995 1063 1452, 2000 24]
-[^233]: [RO 1993 3230, 1994 358, 1996 208 art. 2 let. s 2243 ch. I 39, 1998 84 annexe ch. 2, 2003 4991, 2004 1615, 2005 2387]
-[^234]: [RO 1993 2620, 1995 5690, 1998 84 annexe ch. 3, 2001 1286 ch. II, 2003 4999, 2005 2389]
-[^235]: [RO 1992 2380]
-[^236]: L’accord de branche peut être consulté gratuitement aux adresses suivantes: www.santesuisse.ch/fr/pour-les-assures/prestations/demarchage-telephonique-declaration et curafutura.ch/fr/themes/assurance-maladie/intermediaires .
+[^204]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^205]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^206]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^207]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^208]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^209]: Abrogés par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
+[^210]: Nouvelle teneur selon le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^211]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^212]: Introduit par l’annexe 1 ch. 14 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers (RO 2015 5413). Abrogé par le ch. I de l’O du 2 juin 2023, avec effet au 1er janv. 2024 (RO 2023 356).
+[^213]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^214]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
+[^215]: Abrogé par le ch. I de l’O du 25 mars 2015, avec effet au 1er juil. 2015 (RO 2015 1147).
+[^216]: Introduit par l’annexe 1 ch. 14 de l’O du 25 nov. 2015 sur l’infrastructure des marchés financiers (RO 2015 5413). Abrogé par le ch. I de l’O du 2 juin 2023, avec effet au 1er janv. 2024 (RO 2023 356).
+[^217]: Abrogés par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^218]: Abrogés par l’art. 38 al. 2 de l’O du 15 oct. 2008 sur les émoluments et les taxes de la FINMA, avec effet au 1er janv. 2009 (RO 2008 5343).
+[^219]: Abrogé par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^220]: Abrogés par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^221]: Abrogées par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^222]: Abrogées par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^223]: Abrogé par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^224]: Abrogés par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^225]: RS 832.102
+[^226]: Abrogés par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^227]: Introduit par le ch. I de l’O du 18 oct. 2006, en vigueur depuis le 1er janv. 2007 (RO 2006 4425).
+[^228]: Introduit par l’annexe ch. II 11 de l’O du 22 août 2007 sur la surveillance de la révision (RO 2007 3989). Abrogé par l’annexe ch. 11 de l’O du 15 oct. 2008 sur les audits des marchés financiers, avec effet au 1er janv. 2009 (RO 2008 5363).
+[^229]: Introduit par le ch. I de l’O du 25 mars 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1147).
+[^230]: Introduit par le ch. I de l’O du 2 juin 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 356).
+[^231]: Introduit par le ch. I 2 de l’O du 14 août 2024 sur la réglementation de l’activité des intermédiaires d’assurance, en vigueur depuis le 1er sept. 2024 (RO 2024 425).
+[^232]: RS 220
+[^233]: [RO 1978 1856, 1985 885 art. 4, 1986 689 art. 6, 1988 116 ch. II al. 1 let. c]
+[^234]: [RO 1998 84]
+[^235]: [RS 10 301; RO 1979 1588, 1986 2529, 1988 116, 1990 787, 1992 2415, 1993 2614 3219, 1994 100 1995 3867 annexe ch. 7, 1996 2243 ch. I 38, 1998 84 annexe ch. 1, 1999 3671]
+[^236]: [RO 1976 239]
+[^237]: [RO 1980 53]
+[^238]: [RO 1955 1040]
+[^239]: [RO 1992 2355]
+[^240]: [RO 1992 2359, 1995 1063 1452, 2000 24]
+[^241]: [RO 1993 3230, 1994 358, 1996 208 art. 2 let. s 2243 ch. I 39, 1998 84 annexe ch. 2, 2003 4991, 2004 1615, 2005 2387]
+[^242]: [RO 1993 2620, 1995 5690, 1998 84 annexe ch. 3, 2001 1286 ch. II, 2003 4999, 2005 2389]
+[^243]: [RO 1992 2380]
+[^244]: RS 950.1
+[^245]: L’accord de branche peut être consulté gratuitement aux adresses suivantes: www.santesuisse.ch/fr/pour-les-assures/prestations/demarchage-telephonique-declaration et curafutura.ch/fr/themes/assurance-maladie/intermediaires .
