@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.17"
 title: "Beschluss über die Gebühren für die Schlussprüfungen an den Schulen der Sekundarstufe 2"
 lang: "de"
-version: "2025-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.17/versions/8205/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/412.0.17/versions/8350/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5521"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Gebühren für die Schlussprüfungen an den Schulen der Sekundarstufe 2
 
-vom 16.01.1990 (Fassung in Kraft getreten am 01.08.2025)
+vom 16.01.1990 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren für die Schlussprüfungen an den der Direktion für Bildung und kulturelle Angelegenheiten (die Direktion) unterstellten Schulen der Sekundarstufe 2 betragen:
 
-- a) 250 Franken für die Schülerinnen und Schüler, deren Eltern im Kanton Wohnsitz haben;
+- a) 280 Franken für die Schülerinnen und Schüler, deren Eltern im Kanton Wohnsitz haben;
 - b) 650 Franken für die Schülerinnen und Schüler, deren Eltern in einem anderen Kanton Wohnsitz haben;
 - c) 900 Franken für die Schülerinnen und Schüler, deren Eltern im Ausland Wohnsitz haben.
 
@@ -97,6 +97,7 @@ BL/AGS 1990 f 20 / d 20
 | 13.12.2011 | Art. 1 | geändert | 01.04.2012 | 2011_142 |
 | 04.03.2022 | Art. 1 Abs. 1 | geändert | 01.02.2022 | 2022_026 |
 | 23.06.2025 | Art. 3 Abs. 2 | eingefügt | 01.08.2025 | 2025_044 |
+| 15.12.2025 | Art. 1 Abs. 1, a) | geändert | 01.01.2026 | 2025_109 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -109,5 +110,6 @@ BL/AGS 1990 f 20 / d 20
 | Art. 1 | geändert | 16.12.2003 | 01.09.2004 | 2003_187 |
 | Art. 1 | geändert | 13.12.2011 | 01.04.2012 | 2011_142 |
 | Art. 1 Abs. 1 | geändert | 04.03.2022 | 01.02.2022 | 2022_026 |
+| Art. 1 Abs. 1, a) | geändert | 15.12.2025 | 01.01.2026 | 2025_109 |
 | Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 3 Abs. 2 | eingefügt | 23.06.2025 | 01.08.2025 | 2025_044 |
