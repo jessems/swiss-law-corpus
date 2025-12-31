@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.41"
 title: "Regierungsbeschluss über die Spitalliste Akutsomatik"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250742/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17284"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Akutsomatik
-vom 5. März 2024 (Stand 1. Januar 2025)
+vom 5. März 2024 (Stand 1. Januar 2026)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -51,33 +51,55 @@ nGS 2024-008
 Bestimmung
 Erlass
 Anhang 1
+Anhang 1
 
-Änderungstyp nGS-Fundstelle
+Änderungstyp
 Grunderlass
-2024-008
-Inhalt geändert 2024-072
+Inhalt geändert
+Inhalt geändert
 
-Erlassdatum Vollzugsbeginn
+nGS-Fundstelle
+2024-008
+2024-072
+2025-073
+
+Erlassdatum
 05.03.2024
-01.04.2024
 17.12.2024
+09.12.2025
+
+Vollzugsbeginn
+01.04.2024
 01.01.2025
+01.01.2026
+
+Änderungstyp
+Grunderlass
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+2024-008
+2024-072
+2025-073
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 05.03.2024
-01.04.2024
-Erlass
 17.12.2024
-01.01.2025
-Anhang 1
+09.12.2025
 
 2
 
-Änderungstyp nGS-Fundstelle
-Grunderlass
-2024-008
-Inhalt geändert 2024-072
+Vollzugsbeginn
+01.04.2024
+01.01.2025
+01.01.2026
+
+Bestimmung
+Erlass
+Anhang 1
+Anhang 1
 
 331.41
 
@@ -95,9 +117,9 @@ https://www.gdk-cds.ch/de/hochspezialisierte-medizin/spitalliste.
 
 1
 
-Geändert durch Nachtrag vom 17. Dezember 2024, nGS 2024-072.
+Geändert durch Nachtrag vom 9. Dezember 2025, nGS 2025-073.
 
-Hals-NasenOhren
+Hals-Nasen-Ohren
 
 Dermatologie
 
@@ -105,23 +127,18 @@ Basispaket
 
 Leistungsbereich
 
+HOCH Health Ostschweiz
 Spital Altstätten
+HOCH Health Ostschweiz
+Spital Grabs
 
 Ostschweizer Kinderspital
 
-Hirslanden Klinik
-Stephanshorn
-
-Spital Wil
-
-Spital Linth
-
 Spital Walenstadt
-
-Spital Grabs
 
 SVAR Spital Herisau
 
+HOCH Health Ostschweiz
 Kantonsspital St.Gallen
 
 s)
@@ -160,17 +177,21 @@ s)
 
 s)
 
-Geriatrische Klinik
-St.Gallen h)
+HOCH Health Ostschweiz
+Spital Linth
+HOCH Health Ostschweiz
+Spital Wil
+Hirslanden Klinik
+Stephanshorn
 
 p)
 
-Berit Klinik Speicher
+Geriatrische Klinik
+St.Gallen h)
 
 HNO 1 . 1 Hals- und Gesichtschirurgie
 
-Hirslanden Klinik
-Am Rosenberg
+Berit Klinik Speicher
 
 s)
 
@@ -256,7 +277,7 @@ NCH 2 . 1 Behandlung von seltenen Rückenmarkstumoren
 NCH 2 Spinale Neurochirurgie
 
 NCH 1 . 1 . 3 Chirurgische Behandlung der refraktären Epilepsie
-beim Erwachsenen (IVHSM)
+(IVHSM)
 
 NCH 1 . 1 . 2 Funktionelle Neurochirurgie (IVHSM)
 
@@ -272,6 +293,13 @@ NCH 1 Kraniale Neurochirurgie
 
 Leistungsgruppe
 
+HOCH Health Ostschweiz
+Kantonsspital St.Gallen
+
+q)
+
+q)
+
 SVAR Spital Herisau
 
 i)
@@ -280,11 +308,14 @@ Spital Walenstadt
 
 i)
 
-Spital Linth
-
 i)
 
+HOCH Health Ostschweiz
+Spital Linth
+HOCH Health Ostschweiz
 Spital Wil
+Hirslanden Klinik
+Stephanshorn
 
 i)
 
@@ -315,9 +346,6 @@ Geburtshaus St.Gallen AG
 
 Rosenklinik AG
 
-Hirslanden Klinik
-Am Rosenberg
-
 Berit Klinik Wattwil
 
 Berit Klinik Speicher
@@ -327,14 +355,10 @@ St.Gallen h)
 
 Ostschweizer Kinderspital
 
-Hirslanden Klinik
-Stephanshorn
-
-Spital Grabs
-
+HOCH Health Ostschweiz
 Spital Altstätten
-
-Kantonsspital St.Gallen
+HOCH Health Ostschweiz
+Spital Grabs
 
 Viszeralchirurgie
 
@@ -385,7 +409,10 @@ Leistungsgruppe
 
 Leistungsbereich
 
+HOCH Health Ostschweiz
 Spital Altstätten
+HOCH Health Ostschweiz
+Spital Grabs
 
 p)
 
@@ -393,7 +420,12 @@ Spital Walenstadt
 
 a)
 
+HOCH Health Ostschweiz
 Spital Linth
+HOCH Health Ostschweiz
+Spital Wil
+Hirslanden Klinik
+Stephanshorn
 
 a)
 
@@ -425,9 +457,6 @@ Thurklinik AG
 
 Rosenklinik AG
 
-Hirslanden Klinik
-Am Rosenberg
-
 Berit Klinik Wattwil
 
 Berit Klinik Speicher
@@ -435,15 +464,9 @@ Berit Klinik Speicher
 Geriatrische Klinik
 St.Gallen h)
 
-Hirslanden Klinik
-Stephanshorn
-
-Spital Wil
-
-Spital Grabs
-
 SVAR Spital Herisau
 
+HOCH Health Ostschweiz
 Kantonsspital St.Gallen
 
 Gefässe
@@ -454,9 +477,7 @@ Leistungsbereich
 
 e)
 
-Spital Linth
-
-Spital Walenstadt
+e)
 
 RAD 2 Interventionelle Radiologie EBIR
 
@@ -464,10 +485,14 @@ RAD 1 Interventionelle Radiologie
 
 j)
 
-Spital Wil
+Spital Walenstadt
 
 ANG 3 Interventionen Carotis und extrakranielle Gefässe
 
+HOCH Health Ostschweiz
+Spital Linth
+HOCH Health Ostschweiz
+Spital Wil
 Hirslanden Klinik
 Stephanshorn
 
@@ -486,26 +511,26 @@ GEF 3 Gefässchirurgie Carotis
 GEFA Interventionen und Gefässchirurgie intraabdominale
 Gefässe
 
-e)
+ANG 1 Interventionen periphere Gefässe (arteriell)
 
+HOCH Health Ostschweiz
 Kantonsspital St.Gallen
 
-ANG 1 Interventionen periphere Gefässe (arteriell)
+e)
 
 SVAR Spital Herisau
 
 e)
 
+HOCH Health Ostschweiz
 Spital Altstätten
-
-e)
-
+HOCH Health Ostschweiz
 Spital Grabs
 
 GEF 1 Gefässchirurgie periphere Gefässe (arteriell)
 
-HAE 5 Allogene hämatopoietische Stammzelltransplantation
-beim Erwachsenen (IVHSM)
+HAE 5 Allogene hämatopoetische Blutstammzelltransplantation
+bei Erwachsenen (IVHSM)
 
 HAE 4 Autologe Blutstammzelltransplantation
 
@@ -543,9 +568,6 @@ Thurklinik AG
 
 Rosenklinik AG
 
-Hirslanden Klinik
-Am Rosenberg
-
 Berit Klinik Wattwil
 
 Berit Klinik Speicher
@@ -559,18 +581,12 @@ Herz
 
 Leistungsbereich
 
-Spital Altstätten
-
-SVAR Spital Herisau
-
-Kantonsspital St.Gallen
-
 NEP 1 Nephrologie (Nierenversagen)
 
-KAR 3 . 1 . 1 Komplexe interventionelle Kardiologie, Strukturelle
-Eingriffe
+KAR 3 . 1 . 1 Komplexe interventionelle Kardiologie (Strukturelle
+Eingriffe)
 
-KAR 3 . 1 Interventionelle Kardiologie, Strukturelle Eingriffe
+KAR 3 . 1 Interventionelle Kardiologie (Strukturelle Eingriffe)
 
 KAR 3 Interventionelle Kardiologie (Koronareingriffe)
 
@@ -578,46 +594,51 @@ KAR 2 Elektrophysiologie und CRT
 
 KAR 1 Kardiologie und Devices
 
-HER 1 . 1 . 6 Herzunterstützungssysteme beim Erwachsenen
+a)
+
+a)
+
+a)
+
+a)
+
+a)
+
+l)
+
+HER 1 . 1 . 6 Herzunterstützungssysteme bei Erwachsenen
 (IVHSM)
 
-a)
+l)
 
-a)
+l, r)
 
-a)
+HOCH Health Ostschweiz
+Kantonsspital St.Gallen
 
-a)
+HER 1 . 1 . 5 Offene Eingriffe an der Mitralklappe
 
-a)
+SVAR Spital Herisau
 
 l)
 
-l)
-
+HOCH Health Ostschweiz
+Spital Altstätten
+HOCH Health Ostschweiz
 Spital Grabs
 
 l, r)
 
 Spital Walenstadt
 
-HER 1 . 1 . 5 Offene Eingriffe an der Mitralklappe
-
-Spital Linth
-
-l)
-
-Spital Wil
-
-l, r)
-
-Hirslanden Klinik
-Stephanshorn
-
 HER 1 . 1 . 4 Offene Eingriffe an der Aortenklappe
 
-Geriatrische Klinik
-St.Gallen h)
+HOCH Health Ostschweiz
+Spital Linth
+HOCH Health Ostschweiz
+Spital Wil
+Hirslanden Klinik
+Stephanshorn
 
 l)
 
@@ -625,16 +646,16 @@ Ostschweizer Kinderspital
 
 o)
 
-Berit Klinik Speicher
+Geriatrische Klinik
+St.Gallen h)
 
 l, r)
 
-Berit Klinik Wattwil
+Berit Klinik Speicher
 
 HER 1 . 1 . 3 Chirurgie und Interventionen an der thorakalen Aorta
 
-Hirslanden Klinik
-Am Rosenberg
+Berit Klinik Wattwil
 
 l)
 
@@ -690,28 +711,39 @@ GZO AG Spital Wetzikon
 Universitäts-Kinderspital
 Zürich
 
+Thoraxchirurgie
+
 Pneumologie
 
 Urologie
 
 Leistungsbereich
 
+HOCH Health Ostschweiz
 Spital Linth
-
+HOCH Health Ostschweiz
+Spital Wil
 Hirslanden Klinik
 Stephanshorn
 
-Spital Wil
-
 Spital Walenstadt
 
-Spital Grabs
-
+HOCH Health Ostschweiz
 Spital Altstätten
+HOCH Health Ostschweiz
+Spital Grabs
 
 SVAR Spital Herisau
 
+HOCH Health Ostschweiz
 Kantonsspital St.Gallen
+
+THO 1 . 2 Mediastinaleingriffe
+
+THO 1 . 1 Maligne Neoplasien des Atmungssystems
+(kurative Resektion durch Lobektomie / Pneumonektomie)
+
+THO 1 Thoraxchirurgie
 
 PNE 2 Polysomnographie
 
@@ -739,8 +771,6 @@ von Steinmaterial
 
 j)
 
-Ostschweizer Kinderspital
-
 URO 1 . 1 . 7 Implantation eines künstlichen Harnblasensphinkters
 
 URO 1 . 1 . 4 Isolierte Adrenalektomie
@@ -754,21 +784,20 @@ URO 1 . 1 . 1 Radikale Prostatektomie
 
 a)
 
-Geriatrische Klinik
-St.Gallen h)
+Ostschweizer Kinderspital
 
 s)
 
-Berit Klinik Speicher
+Geriatrische Klinik
+St.Gallen h)
 
 p)
 
-Berit Klinik Wattwil
+Berit Klinik Speicher
 
 URO 1 . 1 Urologie mit Schwerpunktstitel 'Operative Urologie'
 
-Hirslanden Klinik
-Am Rosenberg
+Berit Klinik Wattwil
 
 s)
 
@@ -806,67 +835,73 @@ chirurgisch
 
 Transplantationen
 
-Thoraxchirurgie
-
 Leistungsbereich
 
 s)
 s)
+s)
+
+p)
+p)
+p)
+p)
+p)
+
+BEW 5 Arthroskopie des Knies
 
 BEW 6 Rekonstruktion obere Extremität
 
+BEW 7 Rekonstruktion untere Extremität
+
+BEW 7. 1 Erstprothese Hüfte
+
+BEW 7. 1 . 1 Wechseloperationen Hüftprothesen
+
+s)
+
+HOCH Health Ostschweiz
 Kantonsspital St.Gallen
 
 p)
 
 SVAR Spital Herisau
 
-s)
+BEW 4 Arthroskopie der Schulter und des Ellbogens
 
+HOCH Health Ostschweiz
 Spital Altstätten
-
-p)
-
+HOCH Health Ostschweiz
 Spital Grabs
 
-BEW 5 Arthroskopie des Knies
+s)
 
 Spital Walenstadt
 
 p)
 
+HOCH Health Ostschweiz
 Spital Linth
-
-BEW 4 Arthroskopie der Schulter und des Ellbogens
-
+HOCH Health Ostschweiz
 Spital Wil
-
-s)
-
 Hirslanden Klinik
 Stephanshorn
 
-p)
+BEW 3 Handchirurgie
 
 Ostschweizer Kinderspital
 
-BEW 3 Handchirurgie
+s)
 
 Geriatrische Klinik
 St.Gallen h)
 
-s)
+p)
 
 Berit Klinik Speicher
 
-p)
-
-Berit Klinik Wattwil
-
 BEW 2 Orthopädie
 
-Hirslanden Klinik
-Am Rosenberg
+Berit Klinik Wattwil
 
 s)
 
@@ -891,13 +926,6 @@ TPL 3 Lebertransplantation (IVHSM)
 TPL 2 Lungentransplantation (IVHSM)
 
 TPL 1 Herztransplantation (IVHSM)
-
-THO 1 . 2 Mediastinaleingriffe
-
-THO 1 . 1 Maligne Neoplasien des Atmungssystems
-(kurative Resektion durch Lobektomie / Pneumonektomie)
-
-THO 1 Thoraxchirurgie
 
 Leistungsgruppe
 
@@ -930,21 +958,16 @@ chirurgisch
 
 Leistungsbereich
 
-p)
-p)
-p)
-
-BEW 7. 1 . 1 Wechseloperationen Hüftprothesen
-
-BEW 7. 2 Erstprothese Knie
-
-BEW 7. 2 . 1 Wechseloperationen Knieprothesen
-
 PLC 1 Eingriffe im Zusammenhang mit Transsexualität
 
-GYN2 Anerkanntes zertifiziertes Brustzentrum
+GYNTR Trophoblasttumoren [GTD] (IVHSM)
 
-GYNT Gynäkologische Tumore
+GYNV Karzinome der Vulva und Vagina und Zervixkarzinome
+(IVHSM)
+
+GYNO Ovarial-/ Tuben-/ Peritonealkarzinome (IVHSM)
+
+GYN2 Anerkanntes zertifiziertes Brustzentrum
 
 GYN 1 Gynäkologie
 
@@ -956,7 +979,7 @@ BEW 11 Replantationen
 
 BEW 10 Plexuschirurgie
 
-BEW 9 Tumore am Bewegungsapparat
+BEW 9 Maligne Knochentumore
 
 BEW 8 . 1 . 1 Hochkomplexe Wirbelsäulenchirurgie
 
@@ -966,23 +989,27 @@ BEW 8 Wirbelsäulenchirurgie
 
 p)
 
+HOCH Health Ostschweiz
 Kantonsspital St.Gallen
 
-BEW 7. 1 Erstprothese Hüfte
+BEW 7. 2 . 1 Wechseloperationen Knieprothesen
 
 SVAR Spital Herisau
 
 p)
 
-Spital Altstätten
+u)
 
-BEW 7 Rekonstruktion untere Extremität
+HOCH Health Ostschweiz
+Spital Altstätten
+HOCH Health Ostschweiz
+Spital Grabs
+
+BEW 7. 2 Erstprothese Knie
 
 Leistungsgruppe
 
 Thurklinik AG
-
-s)
 
 s)
 
@@ -1007,9 +1034,6 @@ Geburtshaus St.Gallen AG
 
 Rosenklinik AG
 
-Hirslanden Klinik
-Am Rosenberg
-
 Berit Klinik Wattwil
 
 Berit Klinik Speicher
@@ -1019,22 +1043,19 @@ St.Gallen h)
 
 Ostschweizer Kinderspital
 
+HOCH Health Ostschweiz
+Spital Linth
+HOCH Health Ostschweiz
+Spital Wil
 Hirslanden Klinik
 Stephanshorn
 
-Spital Wil
-
-Spital Linth
-
 Spital Walenstadt
-
-Spital Grabs
 
 Schwere
 Verletzungen
 
-(Radio-)
-Onkologie
+(Radio-) Onkologie
 
 Neugeborene
 
@@ -1042,8 +1063,6 @@ Geburtshilfe
 
 Leistungsbereich
 
-Berit Klinik Wattwil
-
 Berit Klinik Speicher
 
 Geriatrische Klinik
@@ -1051,21 +1070,23 @@ St.Gallen h)
 
 Ostschweizer Kinderspital
 
+HOCH Health Ostschweiz
+Spital Linth
+HOCH Health Ostschweiz
+Spital Wil
 Hirslanden Klinik
 Stephanshorn
 
-Spital Wil
-
-Spital Linth
-
 Spital Walenstadt
 
-Spital Grabs
-
+HOCH Health Ostschweiz
 Spital Altstätten
+HOCH Health Ostschweiz
+Spital Grabs
 
 SVAR Spital Herisau
 
+HOCH Health Ostschweiz
 Kantonsspital St.Gallen
 
 m)
@@ -1104,8 +1125,7 @@ NEOG Grundversorgung Neugeborene Geburtshaus
 
 m)
 
-Hirslanden Klinik
-Am Rosenberg
+Berit Klinik Wattwil
 
 GEB 1 . 1 . 1 Spezialisierte Geburtshilfe
 
@@ -1148,54 +1168,77 @@ Klinik Lengg AG
 
 Klinik Hirslanden Zürich AG
 
+Leistungsgruppe
+
 Hochspezialisierte
-Pädiatrie
-und Kinderchirurgie
+Pädiatrie und
+Kinderchirurgie
 
-Invasive
-kongenitale
-und
-pädiatrische
-Kardiologie
-und
-Herzchirurgie
+HOCH Health Ostschweiz
+Spital Altstätten
+HOCH Health Ostschweiz
+Spital Grabs
 
-Leistungsbereich
+SVAR Spital Herisau
 
-KUNF 2 Schwere Verbrennungen bei Kindern (IVHSM)
+HOCH Health Ostschweiz
+Kantonsspital St.Gallen
 
-KUNF 1 Schweres Trauma und Polytrauma, inkl. Schädelhirntrauma
+KUNF 1 Schwere Verbrennungen bei Kindern (IVHSM)
+
+Schweres Trauma und Polytrauma, inkl. Schädelhirntrauma
 (IVHSM)
 
-KTPL 5 Nierentransplantationen bei Kindern (IVHSM)
+KTPL 5 Nierentransplantationen (IVHSM)
 
-KTPL 3 Lebertransplantationen bei Kindern (IVHSM)
+KTPL 3 Lebertransplantationen (IVHSM)
 
-KTPL 2 Lungentransplantationen bei Kindern (IVHSM)
+KTPL 2 Lungentransplantationen (IVHSM)
 
-KSTO 1 Komplexe Diagnostik und Therapie angeborener Stoffwechselstörungen (IVHSM)
+KSTO 1 Komplexe Diagnostik und Therapie angeborener
+Stoffwechselstörungen (IVHSM)
 
-KOS 1 Komplexe Diagnostik und Therapie genetischer Knochen- und
-Bindegewebskrankheiten (IVHSM)
+v)
 
-KVIS 1 Elektive, komplexe Pankreas-, Leber- und Gallengangschirurgie
-(IVHSM)
+v)
+
+v)
+
+Spital Walenstadt
+
+v)
+
+HOCH Health Ostschweiz
+Spital Linth
+HOCH Health Ostschweiz
+Spital Wil
+Hirslanden Klinik
+Stephanshorn
+
+KOS 1 Komplexe Diagnostik und Therapie genetischer
+Knochen- und Bindegewebskrankheiten (IVHSM)
+
+Ostschweizer Kinderspital
+
+KVIS 1 Elektive, komplexe Pankreas-, Leber- und Gallengangschirurgie (IVHSM)
 
 KTHO 1 Elektive, komplexe Atemwegschirurgie (IVHSM)
 
 KNEO 1 Früh- und Termingeborenenintensivpflege (IVHSM)
 
-KIMM 1 Primäre (genetische) Immundefizienz: Spezielle Therapien
-(IVHSM)
+KIMM 1 Primäre (genetische) Immundefizienz: Spezielle
+Therapien (IVHSM)
 
-KHER 2 Komplexe invasive Kardiologie und Herzchirurgie bei
-Erwachsenen mit angeborenen Herzfehlern (IVHSM)
-
+KHER 1 Invasive pädiatrische Kardiologie und Herzchirurgie
+Invasive kongenitale (IVHSM)
+und pädiatrische
 KHER 1 . 1 Pädiatrische Herztransplantation (IVHSM)
+Kardiologie und
+Herzchirurgie
+KHER 2 Komplexe invasive Kardiologie und Herzchirurgie bei
+Erwachsenen mit angeborenen Herzfehlern [ACHD] (IVHSM)
 
-KHER 1 Invasive pädiatrische Kardiologie und Herzchirurgie (IVHSM)
-
-Leistungsgruppe
+Leistungsbereich
 
 Hôpitaux Universitaires
 de Genève
@@ -1220,8 +1263,100 @@ Thurklinik AG
 
 Rosenklinik AG
 
+Berit Klinik Wattwil
+
+Berit Klinik Speicher
+
+Geriatrische Klinik
+St.Gallen h)
+
+HOCH Health Ostschweiz
+Spital Altstätten
+HOCH Health Ostschweiz
+Spital Grabs
+
+SVAR Spital Herisau
+
+HOCH Health Ostschweiz
+Kantonsspital St.Gallen
+
+t)
+t)
+
+KONK4 Chirurgische Behandlung von malignen Knochentumoren (IVHSM)
+
+KONK 5 Chirurgische Behandlung von Weichteilsarkomen
+(IVHSM)
+
+KONK 3 Behandlung von Retinoblastomen gültig (IVHSM)
+
+t)
+
+Spital Walenstadt
+
+t)
+
+HOCH Health Ostschweiz
+Spital Linth
+HOCH Health Ostschweiz
+Spital Wil
 Hirslanden Klinik
-Am Rosenberg
+Stephanshorn
+
+KONK 2 Chirurgische Behandlung von Neuroblastomen
+(IVHSM)
+
+Ostschweizer Kinderspital
+
+KONK 1 Chirurgische Behandlung von Tumoren des zentralen
+Nervensystems [ZNS] (IVHSM)
+
+Leistungsgruppe
+
+KHAE 5 Allogene hämatopoetische Stammzelltransplantationen
+(IVHSM)
+
+KHAE 4 Autologe hämatopoetische Stammzelltransplantationen
+(IVHSM)
+
+KHAE 1.2 Behandlung von akuten myeloischen Leukämien
+(IVHSM)
+
+KHAE 1.1 Allgemeine stationäre Behandlung von Neoplasien
+[Aggressive Lymphome und akute Leukämien] (IVHSM)
+
+KONK 7 Allgemeine stationäre Behandlung von Neoplasien
+[Nierentumoren] (IVHSM)
+
+KONK6 Allgemeine stationäre Behandlung von Neoplasien
+Pädiatrische Onkologie
+[restliche bösartige Tumoren] (IVHSM)
+
+Leistungsbereich
+
+Hôpitaux Universitaires
+de Genève
+
+GZO AG Spital Wetzikon
+
+Universitätsspital Zürich
+
+Universitäts-Kinderspital
+Zürich
+
+Stadtspital Zürich Triemli
+
+Klinik Lengg AG
+
+Klinik Hirslanden Zürich AG
+
+Kantonsspital Graubünden
+
+Geburtshaus St.Gallen AG
+
+Thurklinik AG
+
+Rosenklinik AG
 
 Berit Klinik Wattwil
 
@@ -1230,26 +1365,8 @@ Berit Klinik Speicher
 Geriatrische Klinik
 St.Gallen h)
 
-Ostschweizer Kinderspital
-
-Hirslanden Klinik
-Stephanshorn
-
-Spital Wil
-
-Spital Linth
-
-Spital Walenstadt
-
-Spital Grabs
-
-Spital Altstätten
-
-SVAR Spital Herisau
-
-Kantonsspital St.Gallen
-
-Querschnittsbereiche
+Querschnitts
+bereiche
 
 Leistungsbereich
 
@@ -1283,22 +1400,24 @@ KINB Basis-Kinderchirurgie
 
 f)
 
-BES Bewachungsstation
-
 g)
 
 n)
 
-Leistungsgruppe
-
 KINM Kindermedizin
 
+BES Bewachungsstation
+
+Leistungsgruppe
+HOCH Health Ostschweiz
 Kantonsspital St.Gallen
 SVAR Spital Herisau
 
 p) b)
 
+HOCH Health Ostschweiz
 Spital Altstätten
+HOCH Health Ostschweiz
 Spital Grabs
 
 c)
@@ -1307,16 +1426,16 @@ Spital Walenstadt
 
 b)
 
+HOCH Health Ostschweiz
 Spital Linth
-
-c)
-
+HOCH Health Ostschweiz
 Spital Wil
-
-c)
-
 Hirslanden Klinik
 Stephanshorn
+
+c)
+c)
+
 Ostschweizer Kinderspital
 Geriatrische Klinik
 St.Gallen h)
@@ -1326,10 +1445,8 @@ d)
 Berit Klinik Speicher
 Berit Klinik Wattwil
 
-d) d)
+d)
 
-Hirslanden Klinik
-Am Rosenberg
 Rosenklinik AG
 
 s)
@@ -1348,11 +1465,8 @@ Hôpitaux Universitaires
 de Genève
 
 331.41
-
-
 Legende zur Tabelle
 Leistungsauftrag gültig bis Ende 2024
-Leistungsauftrag gültig bis Ende 2025
 Leistungsauftrag gültig bis Ende 2026
 Leistungsauftrag gültig bis Ende 2027
 Leistungsauftrag gültig bis Ende 2031
@@ -1361,7 +1475,6 @@ muss gewährleistet werden können.
 b) Leistungsauftrag beschränkt auf die Behandlung von Kindern ab 3 Jahren
 c) Leistungsauftrag beschränkt auf die Behandlung von Kindern ab 6 Jahren
 d) Leistungsauftrag beschränkt auf die Behandlung von Kindern ab 12 Jahren
-
 e)	Erweitert um elektive Eingriffe an infrarenalen Gefässen unter Vorbehalt der Einhaltung der Mindestfallzahl
 von 20 einschliesslich Zusatz zu GEF 1/ANG 1
 f) Beschränkt auf Kinder und Jugendliche aus dem Wahlkreis See-Gaster
@@ -1385,14 +1498,31 @@ o)	Beschränkt auf den Eingriff «38.84.31 Ligatur des Ductus arteriosus apertu
 Universitäts-Kinderspital Zürich
 p)	Operative stationäre Eingriffe in diesen Leistungsgruppen werden am Spital Grabs oder an einem Drittspital
 durchgeführt. Ein Aufenthalt im Spital Altstätten erfolgt ausschliesslich postoperativ.
+q)	Die Zulassung zur stationären Tätigkeit gilt für die Dauer des Beschwerdeverfahrens von HOCH Health
+Ostschweiz Kantonsspital St.Gallen gegen den Entscheid des IVHSM-Beschlussorgans vom 9. März 2023 zur
+Nichterteilung der beantragten IVHSM-Leistungsaufträge für NCH1.1.2 und NCH2.1.
 r)	Für die Dauer der laufenden Beschwerdeverfahren ist die Zulassung zur stationären Tätigkeit zu Lasten
 der obligatorischen Krankenpflegeversicherung (OKP) für nachfolgende Leistungsgruppen nicht gegeben:
 HER1, HER1.1, HER1.1.1, HER1.1.3, HER1.1.4, HER1.1.5.
+
+
+
+331.41
+
 s)	
 Für die Dauer des laufenden Beschwerdeverfahrens gilt gemäss Zwischenverfügung des Bundesverwaltungsgerichts vom 29. Mai 2024 die Zulassung zur stationären Tätigkeit zu Lasten der obligatorischen Kranken­
 pflegeversicherung (OKP) für nachfolgende Leistungsgruppen über das Jahr 2024 hinaus: BPE, HNO1, HNO1.1,
 HNO1.2, HNO1.3, HNO2, NCH2, NCH3, URO1, URO1.1, BEW1, BEW2, BEW3, BEW4, BEW5, BEW6, BEW7,
 GYN1, KINB.
+t)	Die Zulassung zur stationären Tätigkeit gilt für die Dauer des Beschwerdeverfahrens des Ostschweizer
+Kinderspitals gegen den Entscheid des IVHSM-Beschlussorgans vom 22. August 2024 zur Nichterteilung der
+beantragten IVHSM-Leistungsaufträge für KONK1, KONK2, KONK4 und KONK5.
+u)	Die Zulassung zur stationären Tätigkeit gilt für die Dauer des Beschwerdeverfahrens von HOCH Health
+Ostschweiz Spital Grabs gegen den Entscheid des IVHSM-Beschlussorgans vom 23. Januar 2025 zur
+Nichterteilung der beantragten IVHSM-Leistungsaufträge für GYNO.
+v)	Die Zulassung zur stationären Tätigkeit gilt für die Dauer des Beschwerdeverfahrens des Ostschweizer
+Kinderspitals gegen den Entscheid des IVHSM-Beschlussorgans vom 26. März 2024 zur Nichterteilung der
+beantragten IVHSM-Leistungsaufträge für KVIS1, KOS1, KSTO1 und KUNF1.
 
 331.41
 Anhang 2
