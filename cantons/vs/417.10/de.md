@@ -1,19 +1,21 @@
 ---
 jurisdiction: "VS"
 number: "417.10"
-title: "Gesetz zur Standortbestimmung der kantonalen Bildungs- und Forschungsinstitutionen der Tertiärstufe und über den Beitrag der Standortgemeinden"
+title: "Gesetz über den Beitrag der Standortgemeinden an die Bildungs- und Forschungsinstitutionen der Tertiärstufe"
 lang: "de"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/417.10/versions/3043/show_as_json"
+version: "2026-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/417.10/versions/3548/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19039"
 format: "lexwork"
 ---
 
 417.10
 
-Gesetz<br>zur Standortbestimmung der kantonalen Bildungs- und Forschungsinstitutionen der Tertiärstufe und über den Beitrag der Standortgemeinden \*
+Gesetz<br>über den Beitrag der Standortgemeinden an die Bildungs- und Forschungsinstitutionen der Tertiärstufe \*
 
-vom 11.11.1999 (Stand 01.01.2023)
+(GBSG)
+
+vom 11.11.1999 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -29,82 +31,31 @@ verordnet: [^1]
 
 ###### Art. 1 Zweck und Gegenstand \*
 
-<sup>1</sup> Das vorliegende Gesetz legt die Standorte fest für: \*
+<sup>1</sup> … \*
 
-- a) \* die Pädagogische Hochschule Wallis (PH-VS);
-- b) \* die Fachhochschule Westschweiz Valais-Wallis (HES-SO Valais-Wallis);
-- c) \* …
-- d) \* …
-- e) \* die Haute école de musique Vaud Valais Fribourg et du Conservatoire de Lausanne (HEMU-CL);
-- f) \* die Fernfachhochschule Schweiz (FFHS);
-- g) \* die höheren Fachschulen HF;
-- h) \* universitäre Bildungs- und Forschungsinstitute.
+<sup>2</sup> Das vorliegende Gesetz regelt den Beitrag der Standortgemeinden an die Investitions- und Mietkosten der kantonalen Bildungs- und Forschungsinstitutionen der Tertiärstufe auf dem Kantonsgebiet. \*
 
-<sup>2</sup> Das vorliegende Gesetz regelt den Beitrag der Standortgemeinden an die kantonalen Bildungs- und Forschungsinstitutionen der Tertiärstufe auf dem Kantonsgebiet. \*
+<sup>3</sup> Als kantonale Bildungs- und Forschungsinstitutionen der Tertiärstufe im Sinne des vorliegenden Gesetzes (nachfolgend: tertiäre Institutionen) gelten die vom Staat Wallis subventionierten Institutionen, die dem Gesetz über die Förderung von Hochschulen und Forschung (FHFG) oder dem Bundesgesetz über die Berufsbildung (BBG) unterstehen und öffentliche Bildungsdienstleistungen im Sinne von Artikel 45 Absatz 3 des Hochschulförderungs- und -koordinationsgesetzes (HFKG) anbieten. \*
 
-<sup>3</sup> Als kantonale Bildungs- und Forschungsinstitutionen der Tertiärstufe im Sinne des vorliegenden Gesetzes (nachfolgend: Institutionen der Tertiärstufe) gelten die vom Staat Wallis subventionierten Institutionen, die dem Bundesgesetz über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich (HFKG), dem Bundesgesetz über die Berufsbildung (BBG) oder dem kantonalen Gesetz über Bildung und Forschung von universitären Hochschulen und Forschungsinstituten unterstehen. \*
-
-###### Art. 2 Standort der Pädagogischen Hochschule Wallis (PH-VS) \*
-
-<sup>1</sup> Die deutschsprachige Abteilung der PH-VS hat ihren Standort in Brig-Glis. \*
-
-<sup>2</sup> Die französischsprachige Abteilung der PH-VS hat ihren Standort in Saint-Maurice. \*
+###### Art. 2 \* … \*
 
 ###### Art. 3 \* …
 
-###### Art. 4 Standorte der Fachhochschule Westschweiz Valais-Wallis (HES-SO Valais-Wallis) \*
+###### Art. 4 \* … \*
 
-<sup>1</sup> Die Standorte der HES-SO Valais-Wallis sind: \*
+###### Art. 4a \* …
 
-- a) \* Sitten für die Bereiche Ingenieurwesen und Gesundheit (französischsprachiger Lehrgang in Pflege);
-- b) \* Siders für die Bereiche Wirtschaft und Dienstleistungen, soziale Arbeit und Design und bildende Kunst;
-- c) \* Leukerbad für den Bereich Gesundheit (Lehrgang Physiotherapie);
-- d) \* Visp für den Bereich Gesundheit (deutschsprachiger Lehrgang in Pflege).
+###### Art. 4b \* …
 
-<sup>2</sup> … \*
+###### Art. 4c \* …
 
-<sup>3</sup> … \*
+###### Art. 4d \* …
 
-###### Art. 4a \* Standort der Haute école de musique Vaud Valais Fribourg et du Conservatoire de Lausanne (HEMU-CL)
-
-<sup>1</sup> Die HEMU-CL hat ihren Standort in Sitten.
-
-###### Art. 4b \* Standort der Fernfachhochschule Schweiz (FFHS)
-
-<sup>1</sup> Die FFHS hat ihren Standort in Brig-Glis.
-
-###### Art. 4c \* Standorte der höheren Fachschulen HF
-
-<sup>1</sup> Die Standorte der höheren Fachschulen HF sind:
-
-- a) Sitten für die HF-Lehrgänge im Bereich Soziale Arbeit;
-- b) Visp für den deutschsprachigen HF-Lehrgang in Pflege der Stiftung HF Gesundheit Valais-Wallis;
-- c) Monthey für den französischsprachigen HF-Lehrgang in Pflege der Stiftung HF Gesundheit Valais-Wallis.
-
-###### Art. 4d \* Standorte der universitären Bildungs- und Forschungsinstitutionen
-
-<sup>1</sup> Die Standorte der universitären Bildungs- und Forschungsinstitutionen sind:
-
-- a) Brig-Glis und Siders für die Fernuni Schweiz-Unidistance Suisse;
-- b) Brig-Glis für das Forschungsinstitut zur Geschichte des Alpenraums (FGA);
-- c) Siders für das Icare, Institut de recherche en informatique;
-- d) Sitten für das Institut de recherche en réadaptation-réinsertion (IRR);
-- e) Sitten für die Fondation Universitaire Kurt Bösch;
-- f) Martinach für das Institut de recherche Idiap;
-- g) Martinach für das Centre de recherche Crem;
-- h) Sembrancher für das Centre régional d'études des populations alpines (CREPA).
-
-###### Art. 4e \* Standorte der Institutionen, die im Sinne des vorliegenden Gesetzes als Sonderfälle gelten
-
-<sup>1</sup> Die Walliser Zweigstelle der Universität Genf hat ihren Standort in Sitten.
-
-<sup>2</sup> Die Walliser Zweigstelle der Universität Lausanne hat ihren Standort in Sitten.
-
-<sup>3</sup> Die ETHL Valais Wallis hat ihren Standort in Sitten.
+###### Art. 4e \* …
 
 ###### Art. 5 Beitrag der Standortgemeinden an die Investitionskosten und die Mietkosten \*
 
-<sup>1</sup> Gemeinden, in denen Gebäude für Institutionen der Tertiärstufe errichtet werden, müssen: \*
+<sup>1</sup> Gemeinden, in denen Gebäude für tertiäre Institutionen errichtet werden, müssen: \*
 
 - a) \* das hierfür nötige erschlossene Bauland unentgeltlich zur Verfügung stellen;
 - b) \* die Kosten für Bau, Erwerb, Ausbau, Renovierung, Umbau und Gebäudeausstattung zu 10 Prozent übernehmen;
@@ -125,7 +76,7 @@ verordnet: [^1]
 
 ###### Art. 6a \* Beitrag der Standortgemeinden an die Investitions- und die Mietkosten für Sonderfälle
 
-<sup>1</sup> Als Sonderfälle gelten Institutionen der Tertiärstufe, die kumulativ folgende Eigenschaften aufweisen:
+<sup>1</sup> Als Sonderfälle gelten tertiäre Institutionen, die kumulativ folgende Eigenschaften aufweisen: \*
 
 - a) die Institution, deren Hauptsitz sich ausserhalb des Kantons Wallis befindet, ist an einem dezentralisierten Standort gelegen, und
 - b) der Staat Wallis subventioniert diese Institution ohne Entscheidungsbefugnis über die Steuerung der Investitions- und Mietkosten.
@@ -134,17 +85,17 @@ verordnet: [^1]
 
 ###### Art. 6b \* Neuer Standort oder Grossinvestition für eine tertiäre Institution
 
-<sup>1</sup> Im Falle eines neuen Standorts einer tertiären Institution auf ihrem Gebiet müssen die betreffende(n) Gemeinde(n) dem Standortentscheid des Grossen Rates vorher zustimmen.
+<sup>1</sup> Im Falle eines neuen Standorts einer tertiären Institution auf ihrem Gebiet müssen die betreffenden Gemeinden dem Standortentscheid des Staatsrats vorher zustimmen. \*
 
-<sup>2</sup> Im Falle einer Grossinvestition einer Institution der Tertiärstufe auf ihrem Gebiet geben die betreffende(n) Gemeinde(n) ihre Vormeinung ab.
+<sup>2</sup> Im Falle einer Grossinvestition einer tertiären Institution auf ihrem Gebiet geben die betreffenden Gemeinden ihre Vormeinung ab. \*
 
 <sup>3</sup> Es wird regelmässig eine Koordinationssitzung zwischen den Standortgemeinden, den betreffenden tertiären Institutionen und dem für die Bildung zuständigen Departement organisiert.
 
 <sup>4</sup> Ein Reglement des Staatsrates präzisiert die Begriffe neuer Standort und Grossinvestition der tertiären Institutionen.
 
-###### Art. 7 Modalitäten der Erhebung und Verteilung der Beiträge der Standortgemeinden durch den Staat \*
+###### Art. 7 Modalitäten der Erhebung \*
 
-<sup>1</sup> Die in den Artikeln 5 und 6a des vorliegenden Gesetzes erwähnten jährlichen Beiträge werden durch die Institutionen der Tertiärstufe dem Staat vorgeschlagen, der sie überprüft, den Standortgemeinden in Rechnung stellt und an die betreffenden Institutionen der Tertiärstufe verteilt. Sie werden in der Rechnung des Kalenderjahres der Institutionen der Tertiärstufe, beziehungsweise der betreffenden Standortgemeinde(n) abgerechnet und verbucht. \*
+<sup>1</sup> Die in den Artikeln 5 und 6a des vorliegenden Gesetzes erwähnten jährlichen Beiträge werden durch die tertiären Institutionen dem Staat vorgeschlagen, der sie überprüft und validiert. Sie werden in der Rechnung des Kalenderjahres der tertiären Institutionen, beziehungsweise den betreffenden Standortgemeinden abgerechnet und verbucht. \*
 
 <sup>2</sup> Die Beiträge der Standortgemeinden an die in Artikel 5 Absatz 1 Buchstabe b vorgesehenen Kosten können gemäss den finanziellen Modalitäten durch eine zwischen dem Staat und der Standortgemeinde erstellten Vereinbarung gezahlt werden. \*
 
@@ -264,6 +215,23 @@ CSW BO/Abl. 52/1999, 14/2000
 | 16.11.2012 | 01.01.2023 | Art. T1-1 | eingefügt | RO/AFS 2022-046, 2022-047 |
 | 16.11.2012 | 01.01.2023 | Art. T1-2 | eingefügt | RO/AFS 2022-046, 2022-047 |
 | 16.11.2012 | 01.01.2023 | Art. T1-2<sup>bis</sup> | eingefügt | RO/AFS 2022-046, 2022-047 |
+| 14.02.2025 | 01.01.2026 | Erlasstitel | geändert | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 1 Abs. 1 | aufgehoben | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 1 Abs. 2 | geändert | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 1 Abs. 3 | geändert | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 2 | aufgehoben | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4 | aufgehoben | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4a | aufgehoben | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4b | aufgehoben | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4c | aufgehoben | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4d | aufgehoben | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 4e | aufgehoben | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 5 Abs. 1 | geändert | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 6a Abs. 1 | geändert | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 6b Abs. 1 | geändert | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 6b Abs. 2 | geändert | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 7 | Titel geändert | RO/AGS 2025-124 |
+| 14.02.2025 | 01.01.2026 | Art. 7 Abs. 1 | geändert | RO/AGS 2025-124 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -271,9 +239,11 @@ CSW BO/Abl. 52/1999, 14/2000
 |---|---|---|---|---|
 | Erlass | 11.11.1999 | 01.04.2000 | Erstfassung | BO/Abl. 52/1999, 14/2000 |
 | Erlasstitel | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Erlasstitel | 14.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-124 |
 | Ingress | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
 | Art. 1 | 16.11.2012 | 01.01.2023 | Titel geändert | RO/AFS 2022-046, 2022-047 |
 | Art. 1 Abs. 1 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 1 Abs. 1 | 14.02.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-124 |
 | Art. 1 Abs. 1, a) | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
 | Art. 1 Abs. 1, b) | 17.06.2010 | 01.10.2010 | geändert | BO/Abl. 28/2010, 49/2010 |
 | Art. 1 Abs. 1, b) | 16.11.2012 | 01.01.2015 | geändert | BO/Abl. 50/2012, 52/2014 |
@@ -285,13 +255,17 @@ CSW BO/Abl. 52/1999, 14/2000
 | Art. 1 Abs. 1, g) | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
 | Art. 1 Abs. 1, h) | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
 | Art. 1 Abs. 2 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 1 Abs. 2 | 14.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-124 |
 | Art. 1 Abs. 3 | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 1 Abs. 3 | 14.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-124 |
 | Art. 2 | 16.11.2012 | 01.01.2023 | Titel geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 2 | 14.02.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-124 |
 | Art. 2 Abs. 1 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
 | Art. 2 Abs. 2 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
 | Art. 3 | 17.06.2010 | 01.10.2010 | aufgehoben | BO/Abl. 28/2010, 49/2010 |
 | Art. 4 | 16.11.2012 | 01.01.2015 | Titel geändert | BO/Abl. 50/2012, 52/2014 |
 | Art. 4 | 16.11.2012 | 01.01.2023 | Titel geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 4 | 14.02.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-124 |
 | Art. 4 Abs. 1 | 16.11.2012 | 01.01.2015 | geändert | BO/Abl. 50/2012, 52/2014 |
 | Art. 4 Abs. 1 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
 | Art. 4 Abs. 1, a) | 16.11.2012 | 01.01.2015 | geändert | BO/Abl. 50/2012, 52/2014 |
@@ -306,14 +280,20 @@ CSW BO/Abl. 52/1999, 14/2000
 | Art. 4 Abs. 3 | 16.11.2012 | 01.01.2015 | geändert | BO/Abl. 50/2012, 52/2014 |
 | Art. 4 Abs. 3 | 16.11.2012 | 01.01.2023 | aufgehoben | RO/AFS 2022-046, 2022-047 |
 | Art. 4a | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 4a | 14.02.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-124 |
 | Art. 4b | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 4b | 14.02.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-124 |
 | Art. 4c | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 4c | 14.02.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-124 |
 | Art. 4d | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 4d | 14.02.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-124 |
 | Art. 4e | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 4e | 14.02.2025 | 01.01.2026 | aufgehoben | RO/AGS 2025-124 |
 | Art. 5 | 15.09.2011 | 01.01.2012 | Titel geändert | BO/Abl. 38/2011, 52/2011 |
 | Art. 5 | 16.11.2012 | 01.01.2023 | Titel geändert | RO/AFS 2022-046, 2022-047 |
 | Art. 5 Abs. 1 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
 | Art. 5 Abs. 1 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 5 Abs. 1 | 14.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-124 |
 | Art. 5 Abs. 1, a) | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
 | Art. 5 Abs. 1, b) | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
 | Art. 5 Abs. 1, c) | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
@@ -330,9 +310,14 @@ CSW BO/Abl. 52/1999, 14/2000
 | Art. 6 | 16.11.2012 | 01.01.2023 | aufgehoben | RO/AFS 2022-046, 2022-047 |
 | Art. 6 Abs. 2 | 17.06.2010 | 01.10.2010 | geändert | BO/Abl. 28/2010, 49/2010 |
 | Art. 6a | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 6a Abs. 1 | 14.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-124 |
 | Art. 6b | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
+| Art. 6b Abs. 1 | 14.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-124 |
+| Art. 6b Abs. 2 | 14.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-124 |
 | Art. 7 | 16.11.2012 | 01.01.2023 | Titel geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 7 | 14.02.2025 | 01.01.2026 | Titel geändert | RO/AGS 2025-124 |
 | Art. 7 Abs. 1 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
+| Art. 7 Abs. 1 | 14.02.2025 | 01.01.2026 | geändert | RO/AGS 2025-124 |
 | Art. 7 Abs. 2 | 16.11.2012 | 01.01.2023 | geändert | RO/AFS 2022-046, 2022-047 |
 | Art. 7 Abs. 3 | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
 | Titel T1 | 16.11.2012 | 01.01.2023 | eingefügt | RO/AFS 2022-046, 2022-047 |
