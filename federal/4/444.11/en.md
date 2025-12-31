@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/318"
 title: "Ordinance of 13 April 2005 on the International Transfer of Cultural Property (Cultural Property Transfer Ordinance, CPTO)"
 short: "CPTO"
 lang: "en"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20170701/en/xml/fedlex-data-admin-ch-eli-cc-2005-318-20170701-en-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20260101/en/xml/fedlex-data-admin-ch-eli-cc-2005-318-20260101-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the International Transfer of Cultural Property
 
 (Cultural Property Transfer Ordinance, CPTO)
 
-of 13 April 2005 (Status as of 1 July 2017)
+of 13 April 2005 (Status as of 1 January 2026)
 
 The Swiss Federal Council,
 
@@ -34,28 +34,31 @@ In this Ordinance:
 
 - a.
   the *description of an item of cultural property* means:
-  - 1. the nature of an item of cultural property, the materials from which it is made, its dimensions and/or weight, any inscriptions or markings thereon, and any special features (in particular damage and repairs),
+  - 1.[^2] information on the nature of an item of cultural property, the materials from which it is made, its dimensions and/or weight, any inscriptions or markings thereon, and any special features, in particular damage and repairs, by which the item can be identified,
   - 2. its era or date of creation, creator and its name, insofar as these details are known or can with reasonable expense be established;
-- b. the *origin or provenance of an item of cultural property* means the place an item of cultural property comes from or its place of manufacture or, if it originates from archaeological or palaeontological excavations or discoveries, the place where the item of cultural property was found;
-- c.[^2] *federal institutions*means
-  - 1. the Swiss National Museum and the National Museum Zurich, the Château de Prangins, the Forum der Schweizer Geschichte Schwyz and the Sammlungszentrum Affoltern am Albis,
-  - 2. the Swiss National Library with the Swiss Literary Archives and the Prints and Drawings Department, and the Centre Dürrenmatt in Neuchâtel,
-  - 3. the Oskar Reinhart Collection “Am Römerholz” in Winterthur,
-  - 4. the Museo Vela in Ligornetto,
-  - 5. the Seewen Museum of Music Automatons,
-  - 6. Federal Institute of Technology in Zurich and its collections,
+- b.[^3] the *origin*means the provenance of an item of cultural property and its place of manufacture or, if it originates from archaeological or palaeontological excavations or discoveries, the place where the item of cultural property was found;
+- c.[^4]
+  *federal institutions*means:
+  - 1. the Swiss National Museum and the National Museum Zurich, the Château de Prangins, the Forum der Schweizer Geschichte Schwyz, and the Sammlungszentrum Affoltern am Albis,
+  - 2.[^5] the Swiss National Library with the Swiss Literary Archives, the Prints and Drawings Department, the Centre Dürrenmatt in Neuchâtel, and the Swiss National Sound Archives in Lugano,
+  - 3.[^6] the Oskar Reinhart Collection “Am Römerholz” in Winterthur,
+  - 4.[^7] the Museo Vincenzo Vela in Ligornetto,
+  - 5.[^8] the Seewen Museum of Music Automatons (SO),
+  - 6.[^9] the Swiss Federal Institute of Technology Zurich and its collections and archives,
   - 7. the collection of art and cultural property held by Gottfried Keller Foundation,
   - 8. the Swiss Federal Art Collection;
+  - 9.[^10] the Swiss Federal Institute of Technology Lausanne and its collections and archives.
 - d. *lending institution* means both public and private institutions that lend cultural property, and private lenders;
-- e. *persons active in the art trade and the auction business* means
+- e.
+  *persons active in the art trade and the auction business* means:
   - 1. natural persons domiciled in Switzerland and companies with registered office in Switzerland that are required to be entered in the commercial register and that either acquire cultural property for the purpose of resale for their own account or that trade in cultural property for the account of others, and
   - 2. natural persons domiciled abroad and companies with registered office abroad that carry out more than ten commercial transactions involving cultural property in a calendar year and thereby achieve a turnover of more than 100,000 francs and that either acquire cultural property for the purpose of resale for their own account or that trade in cultural property for the account of others;
 - f. *transfer of cultural property* means a transaction for a consideration in the art trade or in the auction business that leads to a person becoming the owner of an item of cultural property;
 - g. *estimated value* means the value that corresponds to the market value of an item of cultural property. The customary practices for establishing the estimated value in auctions are reserved;
 - h. *supplier* means the person who instructs another person active in the art trade and the auction business to transfer of an item of cultural property;
 - i.
-  *exceptional events*:
-  - 1.[^3] armed conflicts,
+  *exceptional events*means:
+  - 1.[^11] armed conflicts,
   - 2. natural disasters,
   - 3. other exceptional events that endanger the cultural heritage of a state.
 
@@ -65,7 +68,9 @@ In this Ordinance:
 
 <sup>1</sup> The content of cantonal registers is not included in the Federal Register. A link connects to the Federal Register. The Federal Office of Culture (FOC) shall resolve the modalities of connections in consultation with the cantons.
 
-<sup>2</sup> The Federal Government shall ensure that the authorities and the public can access the cantonal registers electronically (Internet) without restriction and at no charge.
+<sup>1bis</sup> In the case of cultural property owned by the Confederation that is on permanent loan to a cantonal or communal institution in Switzerland, the FOC may agree to it being entered in the cantonal register provided registration does not restrict the Confederation’s power of disposal over the cultural property concerned.[^12]
+
+<sup>2</sup> The Federal Government shall ensure that the authorities and the public can access the cantonal registers electronically without restriction and free of charge provided the cantonal registers are available in electronic form.[^13]
 
 <sup>3</sup> The cantons are responsible for the content of the registers.
 
@@ -116,7 +121,7 @@ The request must include the following information:
 
 - a. name and address of the lending institution;
 - b. a description of the cultural property;
-- c. as precise a description as possible of the cultural property’s origin;
+- c.[^14] as precise a description as possible of the cultural property’s origin;
 - d. the intended date of the temporary import of cultural property into Switzerland;
 - e. the intended date of the export of the cultural property from Switzerland;
 - f. the duration of the exhibition;
@@ -124,9 +129,11 @@ The request must include the following information:
 
 <sup>3</sup> The request must be submitted in an official language. The information specified in paragraph 2 letters b and c must be submitted in electronic form. This information may also be submitted in English.
 
-<sup>4</sup> A copy of the loan agreement with the lending institution must be enclosed with the request. The copy must indicate that the cultural property will return to the contracting state from which it was borrowed at the completion of the exhibition in Switzerland or at the completion of a travelling exhibition through multiple countries.
+<sup>4</sup> A loan agreement signed by all parties must be enclosed with the request. The agreement must indicate that the cultural property will be returned to the contracting state from which it was borrowed at the end of the exhibition in Switzerland or at the end of a travelling exhibition through multiple countries.[^15]
 
-<sup>5</sup> The specialist service shall allow the borrowing institution a period of 10 days to rectify incomplete requests or requests without a copy of the loan agreement. It shall combine the deadline with the warning that the request may be rejected without publication (Art. 11 para. 2 CPTA) if the request is not rectified within the deadline or a copy of the loan agreement is not submitted.
+<sup>5</sup> The specialist service shall allow the borrowing institution a period of ten days to rectify incomplete requests or requests submitted without the loan agreement. It shall combine the deadline with the warning that the request may be rejected without publication (Art. 11 para. 2 CPTA) if the request is not rectified within the deadline or the loan agreement is not submitted.[^16]
+
+<sup>6</sup> The validity of a legally binding guarantee of return may be extended once by a maximum of four months in the event of an exhibition extension, provided that the exhibition period is extended without interruption. In order to extend the validity of the guarantee of return, the borrowing institution must submit confirmation of the extension of the loan period from the lending institution to the specialist service.[^17]
 
 # Section 5 Financial Assistance for the Preservation of Cultural Heritage
 
@@ -138,7 +145,7 @@ An application for financial assistance for the preservation of cultural heritag
 
 <sup>1</sup> The FOC shall decide on applications on financial assistance for the temporary fiduciary custody and conservational supervision of cultural property pursuant to Article 1 paragraph 1 letter a CPTA.
 
-<sup>2</sup> The FOC shall decide in consultation with the Swiss Agency for Development and Cooperation and the Directorate of Political Affairs of the Federal Department of Foreign Affairs on applications for financial assistance for projects pursuant to Article 14 paragraph 1 letter b CPTA, and projects facilitating the restitution of cultural heritage under Article 14 paragraph 1 letter c CPTA.
+<sup>2</sup> The FOC shall decide in consultation with the Swiss Agency for Development and Cooperation and the State Secretariat of the Federal Department of Foreign Affairs on applications for financial assistance for projects pursuant to Article 14 paragraph 1 letter b CPTA, and projects facilitating the restitution of cultural heritage under Article 14 paragraph 1 letter c CPTA.[^18]
 
 ###### Art. 10 Maximum rate of financial assistance (Art. 14 CPTA)
 
@@ -155,7 +162,7 @@ An application for financial assistance for the preservation of cultural heritag
 Financial assistance shall only be granted to museums or similar institutions that:
 
 - a. are active in a significant and recognised manner in the corresponding specialty, and
-- b. conduct their activity based on the deontological rules of the museum profession, for example, the ICOM[^4] Code of Ethics for Museums of 4 November 1986 (amended on 6 July 2001 and revised in October 2004)[^5], in particular with regard to its purchasing and exhibition policies.
+- b. conduct their activity based on the deontological rules of the museum profession, for example, the ICOM[^19] Code of Ethics for Museums of 4 November 1986 (amended on 6 July 2001 and revised in October 2004)[^20], in particular with regard to its purchasing and exhibition policies.
 
 ###### Art. 12 Financial assistance for the maintenance of cultural heritage (Art. 14 para. 1 let. b CPTA)
 
@@ -183,13 +190,13 @@ Financial assistance serves to cover:
 The granting of financial assistance is subject to compliance with the following requirements:
 
 - a. the cultural heritage must be protected in accordance with all the rules of the profession;
-- b. the grant recipient must render account to the specialist service on the use of the financial assistance;
+- b.[^21] the grant recipient must render account to the specialist service on the appropriate use of the financial assistance;
 - c. the grant recipient to announce that it has received support from the Confederation in a suitable and reasonable manner;
 - d. items of cultural property received, restored or made subject to restitution with the help of financial assistance in accordance with Articles 12 and 13 may not be sold.
 
-###### Art. 15 Compensation
+###### Art. 15[^22] Order of priorities
 
-If the requested financial assistance exceeds the available resources, the Federal Department of Home Affairs shall work with the Federal Department of Foreign Affairs to set an order of priorities for the assessment of the applications.
+If the requested financial assistance exceeds the available resources, the Federal Department of Home Affairs shall work with the Federal Department of Foreign Affairs to set an order of priorities for the assessment of applications that takes account of the current risk to the cultural property in particular.
 
 # Section 6 Transfer of Cultural Property
 
@@ -209,10 +216,10 @@ Articles 15–17 CPTA apply to:
 The exception under paragraph 2 does not apply to the trade in cultural property in the following categories:
 
 - a. results of archaeological or palaeontological excavations or discoveries;
-- b. parts of destroyed artistic or historical monuments or of excavation sites;
-- c. ethnological items, specifically those items used in sacral or profane rituals.
+- b. [^23] fragments of historical monuments and findings from excavation sites;
+- c.[^24] ethnological cultural property, specifically those items used in sacral or profane rituals.
 
-###### Art. 17 Declaration of identity (Art. 15 para. 1 and Art. 16 para. 2 let. c CPTA)
+###### Art. 17 Declaration of identity (Art. 15 para. 1 and 16 para. 2 let. c CPTA)
 
 <sup>1</sup>
 
@@ -221,24 +228,30 @@ Federal institutions and persons active in the art trade or auctioning business 
 - a. in the case of natural persons and sole proprietors: surname, first name, date of birth, home address and nationality;
 - b. in the case of legal entities and partnerships: company name and domicile address.
 
-<sup>2</sup> The information shall be verified on the basis of probative documents if there are indications that the information is incorrect or that the relationship of trust established in previous transactions must be called into question.
+<sup>2</sup> The information shall be verified on the basis of probative documents.[^25]
 
-<sup>3</sup> Establishing identity is not required if it has been previously established.
+<sup>3</sup> It is not necessary to establish identity again if the documents used to establish identity are still up to date.[^26]
 
-###### Art. 18 Right of disposal (Art. 15 para. 1 and Art. 16 para. 2 let. a CPTA)
+###### Art. 18[^27] Declaration in relation to the right of disposal (Art. 15 para. 1 and 16 para. 2 let. a CPTA)
 
-The seller or supplier if applicable must sign a declaration confirming their right to dispose of the cultural property.
+The seller or supplier if applicable must sign a declaration that confirms their right of disposal over the cultural property and which identifies the owner of the cultural property.
 
-###### Art. 19 Accounting (Art. 15 para. 1 and Art. 16 para. 2 let. c CPTA)
+###### Art. 18a[^28] Information to customers about existing import and export regulations of contracting states (Art. 16 para. 2 let. b CPTA)
+
+Customers must be informed in writing and must confirm this by signing the relevant document.
+
+###### Art. 19 Accounting (Art. 15 para. 1 and 16 para. 2 let. c CPTA)
 
 <sup>1</sup>
 
 Federal institutions and persons active in the art trade and in the auction business must record the following information and retain the corresponding documents:
 
-- a. a description of the cultural property;
+- a description of the cultural property;
+- a<sup>bis</sup>.[^29] suitably detailed photographs of the cultural property;
 - b. the origin of the cultural property, to the extent known;
 - c. the details of identity in accordance with Article 17;
 - d. the declaration of the right of disposal in accordance with Article 18;
+- d<sup>bis</sup>.[^30] the document signed by the customer in accordance with Article 18*a*;
 - e. the actual transfer date of cultural property;
 - f. the purchase price of the cultural property or its appraised value on transactions for third-party accounts.
 
@@ -250,7 +263,7 @@ Federal institutions and persons active in the art trade and in the auction busi
 
 <sup>2</sup> The specialist service shall have access to the documents specified in Article 19 during on-site inspections.
 
-<sup>3</sup> On-site inspections are otherwise subject to the Federal Act of 20 December 1968[^6] on Administrative Procedure.
+<sup>3</sup> On-site inspections are otherwise subject to the Federal Act of 20 December 1968[^31] on Administrative Procedure.
 
 ###### Art. 21 Data protection (Art. 30 para. 2 CPTA)
 
@@ -264,11 +277,11 @@ Federal institutions and persons active in the art trade and in the auction busi
 
 <sup>1</sup> The FOC runs the specialist service.
 
-<sup>2</sup> ...[^7]
+<sup>2</sup> ...[^32]
 
-# Section 8 Customs Assessment Procedures[^8]
+# Section 8 Customs Assessment Procedures[^33]
 
-###### Art. 23[^9] Customs clearance
+###### Art. 23[^34] Customs clearance
 
 Customs assessment is governed by the provisions of customs legislation.
 
@@ -280,34 +293,38 @@ Customs assessment is governed by the provisions of customs legislation.
 
 <sup>3</sup> Any person importing into Switzerland cultural property that is the subject of an agreement under Article 7 CPTA or carrying the same in transit through Switzerland must prove to the customs authorities that the export provisions of the foreign contracting state are fulfilled. If the foreign contracting state requires a licence to export such cultural property, the licence must be presented to the customs authorities.
 
-###### Art. 25 Customs declaration[^10] (Art. 19 CPTA)
+###### Art. 25 Customs declaration[^35] (Art. 19 CPTA)
 
 <sup>1</sup>
 
-Any person who imports, carries in transit or exports cultural property must include the following in the customs declaration:[^11]
+Any person who imports, carries in transit or exports an item of cultural property must include the following in the customs declaration:[^36]
 
 - a. the object type of the cultural property;
-- b. as detailed a description as possible of the place of manufacture or, for the results of archaeological or palaeontological excavations or discoveries, the place where the cultural property was found.
+- b. as detailed a description as possible of the place of manufacture or, for the results of archaeological or palaeontological excavations or discoveries, the place where the cultural property was found;
+- c.[^37] the dating of the cultural property;
+- d.[^38] the weight of the cultural property.
 
-<sup>2</sup> Any person who imports or carries in transit cultural property must indicate in the customs declaration whether the export of the cultural property from a contracting state is subject to a licence in accordance with the legislation of that state.[^12]
+<sup>2</sup> Any person who imports, carries in transit or exports an item of cultural property, must indicate in the customs declaration that it is an item of cultural property and whether it requires a licence in accordance with Article 24.[^39]
 
-<sup>3</sup> If a licence is required under Article 24 for the import, transit or export of an item of cultural property, this licence must be presented to the customs authorities.
+<sup>3</sup> In the case of a grouped consignment, the information specified in paragraph 1 must be provided for each item of cultural property in the grouped consignment.[^40]
 
-###### Art. 26 Customs warehouse and duty-free warehouse[^13] (Art. 19 para. 3 CPTA)
+<sup>4</sup> Incomplete customs declarations shall be rejected by the customs authorities.[^41]
 
-<sup>1</sup> The person required to submit a declaration shall notify the customs office in writing of the initial storage of cultural property in an open customs warehouse, in a warehouse for bulk goods or in a duty-free warehouse.[^14]
+###### Art. 26 Customs warehouse and duty-free warehouse[^42] (Art. 19 para. 3 CPTA)
+
+<sup>1</sup> The person required to submit a declaration shall notify the customs office in writing of the initial storage of cultural property in an open customs warehouse, in a warehouse for bulk goods or in a duty-free warehouse.[^43]
 
 <sup>2</sup> The notification must include the documents and information required under Article 25.
 
 # Section 9 Forfeiture of Cultural Property and Assets (Art. 28 CPTA)
 
-###### Art. 27
+###### Art. 27 Return of forfeited cultural property (Art. 28 CPTA)[^44]
 
 <sup>1</sup> Forfeited cultural property must be returned to its country of origin.
 
 <sup>2</sup> The FOC decides on the return. It may suspend the execution of the return until the return no longer poses a risk to the cultural property.
 
-<sup>3</sup> Forfeited cultural property shall be stored in the Swiss National Museum or in another appropriate institution until it is returned. The FOC shall decide on the place of storage.
+<sup>3</sup> Forfeited cultural property shall be stored in a suitable facility designated by the FOC.[^45]
 
 <sup>4</sup>
 
@@ -316,28 +333,71 @@ Forfeited assets shall be used by the FOC for:
 - a. granting financial assistance under Article 14, CPTA;
 - b. covering the costs of safeguarding and returning cultural property.
 
+###### Art. 27a[^46] Exceptions to the return obligation
+
+<sup>1</sup>
+
+If return to the country of origin is not possible because the country does not wish the property to be returned or because the property cannot be assigned to a specific country, the cultural property may:
+
+- a. be given to suitable institutions for research or education purposes; or
+- b. be destroyed in a controlled manner if this is justified by the property’s negligible significance or its advanced state of decay.
+
+<sup>2</sup> The FOC shall draw up a related plan; this plan shall require the approval of the Federal Department of Home Affairs.
+
 # Section 10 Final Provisions
 
 ###### Art. 28 Amendment of current legislation
 
-...[^15]
+...[^47]
 
 ###### Art. 29 Commencement
 
 This Ordinance comes into force on 1 June 2005.
 
 [^1]: SR 444.1
-[^2]: Amended by Art. 10 of the Ordinance of 21 May 2014 on the Federal Register of Cultural Property, in force since 1 July 2014 (AS 2014 1451).
-[^3]: Amended by No II 1 of the Ordinance of 29 Oct. 2014 on the Protection of Cultural Property during Armed Conflicts, in force since 1 Jan. 2015 (AS 2014 3555).
-[^4]: International Council of Museums
-[^5]: Available at the FOC’s Specialized Body for the International Transfer of Cultural Property, Hallwylstrasse 15, 3003 Bern.
-[^6]: SR 172.021
-[^7]: Repealed by No I of the FO of 2 June 2017, with effect from 1 July 2017 (AS 2017 3475).
-[^8]: Amended by Annex 4 No 7 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^9]: Amended by Annex 4 No 7 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^10]: Amended by Annex 4 No 7 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^11]: Amended by Annex 4 No 7 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^12]: Amended by Annex 4 No 7 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^13]: Amended by Annex 4 No 7 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^14]: Amended by Annex 4 No 7 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^15]: The amendment may be consulted under AS 2005 1883.
+[^2]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^3]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^4]: Amended by Art. 10 of the Ordinance of 21 May 2014 on the Federal Register of Cultural Property, in force since 1 July 2014 (AS 2014 1451).
+[^5]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^6]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^7]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^8]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^9]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^10]: Inserted by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^11]: Amended by No II 1 of the Ordinance of 29 Oct. 2014 on the Protection of Cultural Property during Armed Conflicts, in force since 1 Jan. 2015 (AS 2014 3555).
+[^12]: Inserted by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^13]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^14]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^15]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^16]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^17]: Inserted by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^18]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^19]: International Council of Museums
+[^20]: Available at the FOC’s Specialized Body for the International Transfer of Cultural Property, Hallwylstrasse 15, 3003 Bern.
+[^21]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^22]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^23]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^24]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^25]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^26]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^27]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^28]: Inserted by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^29]: Inserted by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^30]: Inserted by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^31]: SR 172.021
+[^32]: Repealed by No I of the FO of 2 June 2017, with effect from 1 July 2017 (AS 2017 3475).
+[^33]: Amended by Annex 4 No 7 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^34]: Amended by Annex 4 No 7 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^35]: Amended by Annex 4 No 7 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^36]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^37]: Inserted by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^38]: Inserted by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^39]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^40]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^41]: Inserted by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^42]: Amended by Annex 4 No 7 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^43]: Amended by Annex 4 No 7 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^44]: Inserted by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^45]: Amended by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^46]: Inserted by No I of the O of 15 Oct. 2025, in force since 1 Jan. 2026 (AS 2025 634).
+[^47]: The amendment may be consulted under AS 2005 1883.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/318"
 title: "Verordnung vom 13. April 2005 über den internationalen Kulturgütertransfer (Kulturgütertransferverordnung, KGTV)"
 short: "KGTV"
 lang: "de"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20170701/de/xml/fedlex-data-admin-ch-eli-cc-2005-318-20170701-de-xml-8.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/318/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2005-318-20260101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den internationalen Kulturgütertransfer
 
 (Kulturgütertransferverordnung, KGTV)
 
-vom 13. April 2005 (Stand am 1. Juli 2017)
+vom 13. April 2005 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -32,19 +32,20 @@ Die folgenden Ausdrücke bedeuten:
 
 - a.
   *Beschreibung eines Kulturguts*:
-  - 1. Objekttyp, Material, Masse bzw. Gewicht, Motiv, Inschrift, Markierung und besondere Merkmale (namentlich Schäden und Reparaturen) eines Kulturguts,
+  - 1.[^2] Angaben zu Objekttyp, Material, Masse bzw. Gewicht, Motiv, Inschrift, Markierung und besonderen Merkmalen, namentlich Schäden und Reparaturen, eines Kulturguts, anhand derer das Objekt identifiziert werden kann,
   - 2. Epoche oder Kreationsdatum, Urheber oder Urheberin sowie Titel eines Kulturguts, soweit diese Angaben bekannt sind oder mit vertretbarem Aufwand festgestellt werden können;
-- b. *Ursprung beziehungsweise Herkunft eines Kulturguts*: Herkunft eines Kulturguts sowie Herstellungsort oder, wenn es sich um ein Ergebnis archäologischer oder paläontologischer Ausgrabungen oder Entdeckungen handelt, Fundort eines Kulturguts;
-- c.[^2]
+- b.[^3] *Ursprung:*Herkunft eines Kulturgutes sowie Herstellungsort oder, wenn es sich um ein Ergebnis archäologischer oder paläontologischer Ausgrabungen oder Entdeckungen handelt, Fundort eines Kulturguts;
+- c.[^4]
   *Institutionen des Bundes*:
   - 1. Schweizerisches Nationalmuseum mit dem Landesmuseum Zürich, dem Schloss Prangins, dem Forum der Schweizer Geschichte Schwyz und dem Sammlungszentrum Affoltern am Albis,
-  - 2. Schweizerische Nationalbibliothek mit dem Schweizerischen Literaturarchiv, der Graphischen Sammlung und dem Centre Dürrenmatt in Neuenburg,
-  - 3. Museum der Sammlung Oskar Reinhart «Am Römerholz» in Winterthur,
-  - 4. Museo Vela in Ligornetto,
-  - 5. Museum für Musikautomaten in Seewen,
-  - 6. Eidgenössische Technische Hochschule in Zürich und ihre Sammlungen,
+  - 2.[^5] Schweizerische Nationalbibliothek mit dem Schweizerischen Literaturarchiv, der Graphischen Sammlung, dem Centre Dürrenmatt in Neuenburg und der Schweizerischen Nationalphonothek in Lugano,
+  - 3.[^6] Sammlung Oskar Reinhart «Am Römerholz» in Winterthur,
+  - 4.[^7] Museo Vincenzo Vela in Ligornetto,
+  - 5.[^8] Museum für Musikautomaten in Seewen (SO),
+  - 6.[^9] Eidgenössische Technische Hochschule Zürich und ihre Sammlungen und Archive,
   - 7. Kunst- und Kulturgütersammlung der Gottfried-Keller-Stiftung,
-  - 8. Bundeskunstsammlung;
+  - 8. Bundeskunstsammlung,
+  - 9.[^10] Eidgenössische Technische Hochschule Lausanne und ihre Sammlungen und Archive;
 - d. *leihgebende Institution*: sowohl öffentliche oder private Institution, die Kulturgüter ausleiht, als auch private Leihgeberin oder privater Leihgeber;
 - e.
   *im Kunsthandel und im Auktionswesen tätige Personen*:
@@ -55,7 +56,7 @@ Die folgenden Ausdrücke bedeuten:
 - h. *einliefernde Person*: Person, die eine andere, im Kunsthandel und im Auktionswesen tätige, Person mit der Übertragung eines Kulturguts beauftragt;
 - i.
   *ausserordentliche Ereignisse*:
-  - 1.[^3] bewaffnete Konflikte,
+  - 1.[^11] bewaffnete Konflikte,
   - 2. Naturkatastrophen,
   - 3. andere ausserordentliche Ereignisse, die das kulturelle Erbe eines Staates gefährden.
 
@@ -65,7 +66,9 @@ Die folgenden Ausdrücke bedeuten:
 
 <sup>1</sup> Der Inhalt der kantonalen Verzeichnisse wird nicht in das Bundesverzeichnis integriert. Die Verbindung mit dem Bundesverzeichnis erfolgt durch einen Link. Das Bundesamt für Kultur (BAK) regelt die Modalitäten der Verbindung im Einvernehmen mit den Kantonen.
 
-<sup>2</sup> Der Bund stellt sicher, dass die kantonalen Verzeichnisse den Behörden und der Öffentlichkeit mittels elektronischem Abrufverfahren (Internet) uneingeschränkt und unentgeltlich zugänglich sind.
+<sup>1bis</sup> Das BAK kann bei Kulturgütern im Eigentum des Bundes, welche sich in Dauerleihgabe in einer kantonalen oder kommunalen Institution in der Schweiz befinden, sein Einverständnis zur Eintragung in das kantonale Verzeichnis geben, sofern die Eintragung die Verfügungsberechtigung des Bundes über das Kulturgut nicht einschränkt.[^12]
+
+<sup>2</sup> Der Bund stellt sicher, dass die kantonalen Verzeichnisse den Behörden und der Öffentlichkeit mittels elektronischem Abrufverfahren uneingeschränkt und unentgeltlich zugänglich sind, sofern die kantonalen Verzeichnisse in elektronischer Form vorliegen.[^13]
 
 <sup>3</sup> Für den Inhalt der Verzeichnisse sind die Kantone verantwortlich.
 
@@ -116,7 +119,7 @@ Der Antrag muss folgende Angaben enthalten:
 
 - a. den Namen und die Adresse der leihgebenden Institution;
 - b. die Beschreibung des Kulturguts;
-- c. die möglichst genaue Herkunft des Kulturguts;
+- c.[^14] den möglichst genauen Ursprung des Kulturguts;
 - d. den beabsichtigten Zeitpunkt der vorübergehenden Einfuhr des Kulturguts in die Schweiz;
 - e. den beabsichtigten Zeitpunkt der Ausfuhr des Kulturguts aus der Schweiz;
 - f. die Dauer der Ausstellung;
@@ -124,9 +127,11 @@ Der Antrag muss folgende Angaben enthalten:
 
 <sup>3</sup> Der Antrag ist in einer Amtssprache einzureichen. Die Angaben nach Absatz 2 Buchstaben b und c sind in elektronischer Form einzureichen. Diese Angaben können auch in englischer Sprache eingereicht werden.
 
-<sup>4</sup> Dem Antrag ist ein Auszug aus dem Leihvertrag mit der leihgebenden Institution beizulegen. Aus dem Auszug muss hervorgehen, dass das Kulturgut nach Abschluss der Ausstellung in der Schweiz oder nach Abschluss einer Wanderausstellung durch mehrere Länder in den Vertragsstaat zurückkehrt, aus dem es entliehen worden ist.
+<sup>4</sup> Dem Antrag ist ein von sämtlichen Parteien unterzeichneter Leihvertrag beizulegen. Aus dem Leihvertrag muss hervorgehen, dass das Kulturgut nach Abschluss der Ausstellung in der Schweiz oder nach Abschluss einer Wanderausstellung durch mehrere Länder in den Vertragsstaat zurückkehrt, aus dem es entliehen worden ist.[^15]
 
-<sup>5</sup> Sind die Angaben im Antrag lückenhaft oder fehlt der Auszug aus dem Leihvertrag, so räumt die Fachstelle der leihnehmenden Institution eine Frist von 10 Tagen zur Verbesserung ein. Sie verbindet diese Frist mit der Androhung, den Antrag abzuweisen, ohne ihn zu veröffentlichen (Art. 11 Abs. 2 KGTG), sofern die Angaben im Antrag nicht innert Frist vervollständigt werden oder der Auszug aus dem Leihvertrag nicht nachgereicht wird.
+<sup>5</sup> Sind die Angaben im Antrag lückenhaft oder fehlt der Leihvertrag, so setzt die Fachstelle der leihnehmenden Institution eine Frist von zehn Tagen zur Nachbesserung. Sie verbindet diese Frist mit der Androhung, den Antrag abzulehnen, ohne ihn zu veröffentlichen (Art. 11 Abs. 2 KGTG), sofern die Angaben im Antrag nicht innert Frist vervollständigt werden oder der Leihvertrag nicht nachgereicht wird.[^16]
+
+<sup>6</sup> Die Gültigkeit einer rechtskräftigen Rückgabegarantie kann im Falle einer Ausstellungsverlängerung auf schriftliches Gesuch hin einmalig um maximal vier Monate verlängert werden, sofern die Ausstellungsdauer unterbruchsfrei verlängert wird. Für die Verlängerung der Gültigkeit der Rückgabegarantie muss die leihnehmende Institution der Fachstelle eine Bestätigung der leihgebenden Institution betreffend die Verlängerung der Leihdauer einreichen.[^17]
 
 # 5. Abschnitt: Finanzhilfen zu Gunsten der Erhaltung des kulturellen Erbes
 
@@ -138,7 +143,7 @@ Gesuche um Finanzhilfen zu Gunsten der Erhaltung des kulturellen Erbes anderer S
 
 <sup>1</sup> Über Gesuche um Finanzhilfen für die treuhänderische Aufbewahrung und die konservatorische Betreuung von Kulturgütern nach Artikel 14 Absatz 1 Buchstabe a KGTG entscheidet das BAK.
 
-<sup>2</sup> Über Gesuche um Finanzhilfen für Projekte nach Artikel 14 Absatz 1 Buchstabe b KGTG und zur Erleichterung der Wiedererlangung des kulturellen Erbes nach Artikel 14 Absatz 1 Buchstabe c KGTG entscheidet das BAK im Einvernehmen mit der Direktion für Entwicklung und Zusammenarbeit und der Politischen Direktion des Eidgenössischen Departements für auswärtige Angelegenheiten.
+<sup>2</sup> Über Gesuche um Finanzhilfen für Projekte nach Artikel 14 Absatz 1 Buchstabe b KGTG und zur Erleichterung der Wiedererlangung des kulturellen Erbes nach Artikel 14 Absatz 1 Buchstabe c KGTG entscheidet das BAK im Einvernehmen mit der Direktion für Entwicklung und Zusammenarbeit und dem Staatssekretariat des Eidgenössischen Departments für auswärtige Angelegenheiten.[^18]
 
 ###### Art. 10 Höchstansatz der Finanzhilfen (Art. 14 KGTG)
 
@@ -155,7 +160,7 @@ Gesuche um Finanzhilfen zu Gunsten der Erhaltung des kulturellen Erbes anderer S
 Finanzhilfen werden nur Museen oder ähnlichen Institutionen gewährt, die:
 
 - a. in bedeutender und anerkannter Weise im entsprechenden Fachgebiet tätig sind; und
-- b. ihre Tätigkeit nach den deontologischen Regeln der Museumsfachwelt wie zum Beispiel dem ICOM[^4]-Kodex der ethischen Richtlinien für Museen vom 4. November 1986 (ergänzt am 6. Juli 2001 und überarbeitet im Okt. 2004)[^5] richten, insbesondere was ihre Ankaufs- und Ausstellungspolitik betrifft.
+- b. ihre Tätigkeit nach den deontologischen Regeln der Museumsfachwelt wie zum Beispiel dem ICOM[^19]-Kodex der ethischen Richtlinien für Museen vom 4. November 1986 (ergänzt am 6. Juli 2001 und überarbeitet im Okt. 2004)[^20] richten, insbesondere was ihre Ankaufs- und Ausstellungspolitik betrifft.
 
 ###### Art. 12 Finanzhilfen an Projekte zur Erhaltung des kulturellen Erbes (Art. 14 Abs. 1 Bst. b KGTG)
 
@@ -183,13 +188,13 @@ Sie dienen zur Deckung von:
 Die Gewährung von Finanzhilfen wird mit den Auflagen verbunden, dass:
 
 - a. der Schutz des kulturellen Erbes nach allen Regeln der Fachkunde erfolgt;
-- b. der Beitragsempfänger oder die Beitragsempfängerin der Fachstelle über die Verwendung der Finanzhilfe Rechenschaft ablegt;
+- b.[^21] der Beitragsempfänger oder die Beitragsempfängerin der Fachstelle über die zweckentsprechende Verwendung der Finanzhilfe Rechenschaft ablegt;
 - c. der Beitragsempfänger oder die Beitragsempfängerin die Unterstützung durch den Bund in geeigneter und angemessener Weise bekannt macht;
 - d. Kulturgüter, die mit Hilfe von Finanzhilfen nach den Artikeln 12 und 13 erhalten, restauriert oder wiedererlangt wurden, nicht veräussert werden dürfen.
 
-###### Art. 15 Prioritätenordnung
+###### Art. 15[^22] Prioritätenordnung
 
-Übersteigen die beantragten Finanzhilfen die verfügbaren Mittel, so erstellt das Eidgenössische Departement des Innern in Zusammenarbeit mit dem Eidgenössischen Departement für auswärtige Angelegenheiten eine Prioritätenordnung, nach der die Gesuche beurteilt werden.
+Übersteigen die beantragten Finanzhilfen die verfügbaren Mittel, so erstellt das Eidgenössische Departement des Innern in Zusammenarbeit mit dem Eidgenössischen Departement für auswärtige Angelegenheiten im Hinblick auf die Beurteilung der Gesuche eine Prioritätenordnung, die insbesondere der aktuellen Gefährdung der Kulturgüter Rechnung trägt.
 
 # 6. Abschnitt: Übertragung von Kulturgut
 
@@ -209,8 +214,8 @@ Die Artikel 15–17 KGTG finden Anwendung auf:
 Die Ausnahme nach Absatz 2 gilt nicht für den Handel mit Kulturgütern folgender Kategorien:
 
 - a. Ergebnisse archäologischer oder paläontologischer Ausgrabungen oder Entdeckungen;
-- b. Teile zerstückelter künstlerischer oder geschichtlicher Denkmäler oder von Ausgrabungsstätten;
-- c. ethnologische Gegenstände, insbesondere solche, die im Zusammenhang mit sakralen oder profanen Riten in Gebrauch sind.
+- b.[^23] Fragmente von historischen Denkmälern sowie Fundstücke aus Ausgrabungsstätten;
+- c.[^24] ethnologische Kulturgüter, insbesondere solche, die im Zusammenhang mit sakralen oder profanen Riten in Gebrauch sind.
 
 ###### Art. 17 Feststellung der Identität (Art. 15 Abs. 1 und Art. 16 Abs. 2 Bst. c KGTG)
 
@@ -221,13 +226,17 @@ Die Institutionen des Bundes sowie die im Kunsthandel und im Auktionswesen täti
 - a. bei natürlichen Personen und Inhabern oder Inhaberinnen von Einzelunternehmen: Name, Vorname, Geburtsdatum, Wohnsitzadresse und Staatsangehörigkeit;
 - b. bei juristischen Personen und Personengesellschaften: Firma und Domiziladresse.
 
-<sup>2</sup> Die Angaben sind anhand eines beweiskräftigen Dokuments zu überprüfen, sofern Anhaltspunkte dafür bestehen, dass die Richtigkeit der Angaben oder das bei vorausgegangenen Transaktionen aufgebaute Vertrauensverhältnis in Frage gestellt werden muss.
+<sup>2</sup> Die Angaben sind anhand beweiskräftiger Dokumente zu überprüfen.[^25]
 
-<sup>3</sup> Auf die Feststellung der Identität kann verzichtet werden, wenn diese bereits einmal festgestellt worden ist.
+<sup>3</sup> Auf die erneute Feststellung der Identität kann verzichtet werden, wenn die Dokumente, die zur Feststellung der Identität verwendet wurden, noch aktuell sind.[^26]
 
-###### Art. 18 Verfügungsberechtigung (Art. 15 Abs. 1 und Art. 16 Abs. 2 Bst. a KGTG)
+###### Art. 18[^27] Erklärung über die Verfügungsberechtigung (Art. 15 Abs. 1 und Art. 16 Abs. 2 Bst. a KGTG)
 
-Der Verkäufer oder die Verkäuferin und gegebenenfalls die einliefernde Person haben eine Erklärung zu unterzeichnen, die ihre Verfügungsberechtigung über das Kulturgut bestätigt.
+Der Verkäufer oder die Verkäuferin und gegebenenfalls die einliefernde Person haben eine Erklärung zu unterzeichnen, die ihre Verfügungsberechtigung über das Kulturgut bestätigt und aus welcher der Eigentümer oder die Eigentümerin des Kulturguts hervorgeht.
+
+###### Art. 18a[^28] Unterrichtung der Kundschaft über bestehende Ein- und Ausfuhrregelungen von Vertragsstaaten (Art. 16 Abs. 2 Bst. b KGTG)
+
+Die Unterrichtung der Kundschaft hat in schriftlicher Form zu erfolgen und ist von der Kundschaft mittels Unterschrift bestätigen zu lassen.
 
 ###### Art. 19 Buchführung (Art. 15 Abs. 1 und Art. 16 Abs. 2 Bst. c KGTG)
 
@@ -236,9 +245,11 @@ Der Verkäufer oder die Verkäuferin und gegebenenfalls die einliefernde Person 
 Die Institutionen des Bundes sowie die im Kunsthandel und im Auktionswesen tätigen Personen haben folgende Angaben aufzuzeichnen und die entsprechenden Dokumente aufzubewahren:
 
 - a. die Beschreibung des Kulturguts;
+- a<sup>bis</sup>.[^29] aussagekräftige Fotografien des Kulturguts;
 - b. den Ursprung des Kulturguts, soweit er bekannt ist;
 - c. die Angaben zur Identität nach Artikel 17;
 - d. die Erklärung über die Verfügungsberechtigung nach Artikel 18;
+- d<sup>bis</sup>.[^30] das von der Kundschaft unterzeichnete Dokument nach Artikel 18*a*;
 - e. das Datum der aktuellen Übertragung des Kulturguts;
 - f. den Ankaufspreis oder, bei Geschäften für fremde Rechnung, den Schätzwert des Kulturguts.
 
@@ -250,7 +261,7 @@ Die Institutionen des Bundes sowie die im Kunsthandel und im Auktionswesen täti
 
 <sup>2</sup> Die Fachstelle kann bei Kontrollen vor Ort die Dokumente nach Artikel 19 einsehen.
 
-<sup>3</sup> Im Übrigen richten sich die Kontrollen vor Ort nach dem Bundesgesetz vom 20. Dezember 1968[^6] über das Verwaltungsverfahren.
+<sup>3</sup> Im Übrigen richten sich die Kontrollen vor Ort nach dem Bundesgesetz vom 20. Dezember 1968[^31] über das Verwaltungsverfahren.
 
 ###### Art. 21 Datenschutz (Art. 30 Abs. 2 KGTG)
 
@@ -264,11 +275,11 @@ Die Institutionen des Bundes sowie die im Kunsthandel und im Auktionswesen täti
 
 <sup>1</sup> Das BAK führt die Fachstelle.
 
-<sup>2</sup> …[^7]
+<sup>2</sup> …[^32]
 
-# 8. Abschnitt: Zollveranlagungsverfahren[^8]
+# 8. Abschnitt: Zollveranlagungsverfahren[^33]
 
-###### Art. 23[^9] Zollabfertigung
+###### Art. 23[^34] Zollabfertigung
 
 Die Zollveranlagung richtet sich nach den Bestimmungen der Zollgesetzgebung.
 
@@ -280,34 +291,38 @@ Die Zollveranlagung richtet sich nach den Bestimmungen der Zollgesetzgebung.
 
 <sup>3</sup> Wer Kulturgüter, die Gegenstand einer Vereinbarung nach Artikel 7 KGTG sind, in die Schweiz einführt oder durch sie durchführt, hat den Zollbehörden nachzuweisen, dass die Ausfuhrbestimmungen des ausländischen Vertragsstaates erfüllt sind. Verlangt der ausländische Vertragsstaat für die Ausfuhr von solchen Kulturgütern eine Bewilligung, so ist diese den Zollbehörden vorzulegen.
 
-###### Art. 25 Zollanmeldung[^10] (Art. 19 KGTG)
+###### Art. 25 Zollanmeldung[^35] (Art. 19 KGTG)
 
 <sup>1</sup>
 
-Wer Kulturgüter ein-, durch- oder ausführt, hat in der Zollanmeldung anzugeben:[^11]
+Wer ein Kulturgut ein-, durch- oder ausführt, hat in der Zollanmeldung anzugeben:[^36]
 
 - a. den Objekttyp des Kulturguts;
-- b. möglichst genaue Angaben zum Herstellungsort oder, wenn es sich um ein Ergebnis archäologischer oder paläontologischer Ausgrabungen oder Entdeckungen handelt, zum Fundort des Kulturguts.
+- b. möglichst genaue Angaben zum Herstellungsort oder, wenn es sich um ein Ergebnis archäologischer oder paläontologischer Ausgrabungen oder Entdeckungen handelt, zum Fundort des Kulturguts;
+- c.[^37] die Datierung des Kulturguts;
+- d.[^38] die Masse des Kulturguts.
 
-<sup>2</sup> Wer Kulturgüter ein- oder durchführt, hat in der Zollanmeldung anzugeben, ob die Ausfuhr des Kulturguts aus einem Vertragsstaat gemäss der Gesetzgebung dieses Staates einer Bewilligung unterliegt.[^12]
+<sup>2</sup> Wer ein Kulturgut ein-, durch- oder ausführt, hat in der Zollanmeldung anzugeben, dass es sich um ein Kulturgut handelt und ob dieses einer Bewilligungspflicht nach Artikel 24 unterliegt.[^39]
 
-<sup>3</sup> Falls für die Ein-, Durch- oder Ausfuhr eines Kulturguts eine Bewilligung nach Artikel 24 erforderlich ist, so ist diese den Zollbehörden vorzulegen.
+<sup>3</sup> Handelt es sich um Sammelsendungen, so sind die Angaben nach Absatz 1 für jedes einzelne Kulturgut der Sammelsendung erforderlich.[^40]
 
-###### Art. 26 Zolllager und Zollfreilager[^13] (Art. 19 Abs. 3 KGTG)
+<sup>4</sup> Unvollständige Zollanmeldungen werden durch die Zollbehörden zurückgewiesen.[^41]
 
-<sup>1</sup> Die anmeldepflichtige Person meldet der Zollstelle die Einlagerung von Kulturgütern in ein offenes Zolllager, in ein Lager für Massengüter oder in ein Zollfreilager schriftlich an.[^14]
+###### Art. 26 Zolllager und Zollfreilager[^42] (Art. 19 Abs. 3 KGTG)
+
+<sup>1</sup> Die anmeldepflichtige Person meldet der Zollstelle die Einlagerung von Kulturgütern in ein offenes Zolllager, in ein Lager für Massengüter oder in ein Zollfreilager schriftlich an.[^43]
 
 <sup>2</sup> Die Anmeldung muss die nach Artikel 25 verlangten Dokumente und Angaben enthalten.
 
 # 9. Abschnitt: Einziehung von Kulturgütern und Vermögenswerten (Art. 28 KGTG)
 
-###### Art. 27
+###### Art. 27 Überführung eingezogener Kulturgüter (Art. 28 KGTG)[^44]
 
 <sup>1</sup> Eingezogene Kulturgüter sind in deren Ursprungsstaat zu überführen.
 
 <sup>2</sup> Das BAK entscheidet über die Überführung. Es kann den Vollzug der Überführung aussetzen, bis das Kulturgut bei einer Überführung nicht mehr gefährdet ist.
 
-<sup>3</sup> Bis zu ihrer Überführung werden die eingezogenen Kulturgüter im Schweizerischen Landesmuseum oder einer anderen geeigneten Institution aufbewahrt. Das BAK entscheidet über den Aufbewahrungsort.
+<sup>3</sup> Bis zu ihrer Überführung werden die eingezogenen Kulturgüter an einem vom BAK bezeichneten geeigneten Lagerort aufbewahrt.[^45]
 
 <sup>4</sup>
 
@@ -316,28 +331,71 @@ Eingezogene Vermögenswerte sind vom BAK einzusetzen für:
 - a. die Gewährung von Finanzhilfen nach Artikel 14 KGTG;
 - b. die Kosten der treuhänderischen Aufbewahrung und der Überführung von Kulturgütern.
 
+###### Art. 27a[^46] Ausnahmen von der Überführung
+
+<sup>1</sup>
+
+Ist eine Überführung in den Ursprungsstaat nicht möglich, weil dieser keine Überführung wünscht oder weil eine Zuordnung zu einem Staat nicht möglich ist, so können eingezogene Kulturgüter:
+
+- a. zu Forschungs- oder Weiterbildungszwecken geeigneten Institutionen übergeben werden; oder
+- b. kontrolliert vernichtet werden, wenn dies aufgrund ihrer geringen Bedeutung oder ihres fortgeschrittenen Zerfalls gerechtfertigt ist.
+
+<sup>2</sup> Das BAK erstellt ein diesbezügliches Konzept; dieses bedarf der Genehmigung des Eidgenössischen Departements des Innern.
+
 # 10. Abschnitt: Schlussbestimmungen
 
 ###### Art. 28 Änderung bisherigen Rechts
 
-…[^15]
+…[^47]
 
 ###### Art. 29 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2005 in Kraft.
 
 [^1]: SR 444.1
-[^2]: Fassung gemäss Art. 10 der V vom 21. Mai 2014 über das Kulturgüterverzeichnis des Bundes, in Kraft seit 1. Juli 2014 (AS 2014 1451).
-[^3]: Fassung gemäss Anhang Ziff. II 1 der V vom 29. Okt. 2014 über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen, in Kraft seit 1. Jan. 2015 (AS 2014 3555).
-[^4]: Internationaler Museumsrat
-[^5]: Zu beziehen beim BAK, Fachstelle Kulturgütertransfer, Hallwylstrasse 15, 3003 Bern.
-[^6]: SR 172.021
-[^7]: Aufgehoben durch Ziff. I der V vom 2. Juni 2017, mit Wirkung seit 1. Juli 2017 (AS 2017 3475).
-[^8]: Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^9]: Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^10]: Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^11]: Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^12]: Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^13]: Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^14]: Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
-[^15]: Die Änderung kann unter AS 2005 1883 konsultiert werden.
+[^2]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^3]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^4]: Fassung gemäss Art. 10 der V vom 21. Mai 2014 über das Kulturgüterverzeichnis des Bundes, in Kraft seit 1. Juli 2014 (AS 2014 1451).
+[^5]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^6]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^7]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^8]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^9]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^10]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^11]: Fassung gemäss Anhang Ziff. II 1 der V vom 29. Okt. 2014 über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen, in Kraft seit 1. Jan. 2015 (AS 2014 3555).
+[^12]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^13]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^14]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^15]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^16]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^17]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^18]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^19]: Internationaler Museumsrat
+[^20]: Zu beziehen beim BAK, Fachstelle Kulturgütertransfer, Hallwylstrasse 15, 3003 Bern.
+[^21]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^22]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^23]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^24]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^25]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^26]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^27]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^28]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^29]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^30]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^31]: SR 172.021
+[^32]: Aufgehoben durch Ziff. I der V vom 2. Juni 2017, mit Wirkung seit 1. Juli 2017 (AS 2017 3475).
+[^33]: Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^34]: Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^35]: Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^36]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^37]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^38]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^39]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^40]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^41]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^42]: Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^43]: Fassung gemäss Anhang 4 Ziff. 7 der Zollverordnung vom 1. Nov. 2006, in Kraft seit 1. Mai 2007 (AS 2007 1469).
+[^44]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^45]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^46]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 634).
+[^47]: Die Änderung kann unter AS 2005 1883 konsultiert werden.
