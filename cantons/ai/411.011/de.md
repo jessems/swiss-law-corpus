@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.011"
 title: "Standeskommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254738/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/256968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/809"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss zum
 Schulgesetz *
 (StKB SchG)
-vom 16. August 2005 (Stand 1. August 2025)
+vom 16. August 2005 (Stand 1. Januar 2026)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 39 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art.
 11 und Art. 11a der Schulverordnung vom 21. Juni 2004 (SchV), *
@@ -227,10 +227,10 @@ nach den Ansätzen von Art. 10 dieses Beschlusses ausgerichtet. *
 
 4
 
-411.011
-
 Kanton Appenzell Innerrhoden
 Art. 12
+
+411.011
 
 Unterricht auf einer anderen Stufe
 
@@ -243,30 +243,23 @@ Art. 13 *
 Lohnfortzahlung bei Unfall / Krankheit
 
 Bei Unfall und Krankheit hat die arbeitsunfähige Lehrperson Anspruch auf
-das volle Gehalt während *
+das volle Gehalt während sechs Monaten. *
 1
 
-a)
-b)
-c)
-d)
-e)
-f)
+a) *
+b) *
+c) *
+d) *
+e) *
+f) *
 2
 
-4 Wochen
-8 Wochen
-12 Wochen
-16 Wochen
-20 Wochen
-24 Wochen
-
-im 1. und 2. Dienstjahr
-ab 3. Dienstjahr
-ab 5. Dienstjahr
-ab 11. Dienstjahr
-ab 15. Dienstjahr
-ab 20. Dienstjahr.
+…
+…
+…
+…
+…
+…
 
 Allfällige Taggelder oder Renten sind vom Gehalt abzuziehen.
 
@@ -281,27 +274,26 @@ Bei einer Hospitalisierung des Neugeborenen verlängert sich der Mutterschaftsur
 zusätzliche Entschädigungen ausrichtet. *
 2
 
-Nach fünf Dienstjahren hat die Lehrerin Anspruch auf Verlängerung des
-Mutterschaftsurlaubes um drei Monate unbezahlten Urlaub, sofern die schulischen Verhältnisse dies zulassen und das Arbeitsverhältnis fortgesetzt
-wird.
 3
+
+…*
 
 Art. 14a * Vaterschaftsurlaub
 1
 
 Den Lehrern wird bei Vaterschaft zwei Wochen bezahlter Urlaub gewährt. *
 
-5
-
-411.011
-
-Kanton Appenzell Innerrhoden
-
 Art. 14b * Betreuungsurlaub
 Lehrpersonen haben für die Zeit, die zur Betreuung eines Familienmitglieds, der Lebenspartnerin oder des Lebenspartners mit gesundheitlichen
 Beeinträchtigung notwendig ist, Anspruch auf einen bezahlten Urlaub,
 höchstens aber drei Tage pro Ereignis und zehn Tage pro Jahr.
 1
+
+5
+
+411.011
+
+Kanton Appenzell Innerrhoden
 
 Lehrpersonen, deren Kind wegen Krankheit oder Unfall gesundheitlich
 schwer beeinträchtigt ist und die deshalb Anspruch auf eine Betreuungsentschädigung gemäss dem Erwerbsersatzgesetz des Bundes haben, haben
@@ -345,24 +337,25 @@ kein Anspruch auf eine zeitliche Nachgewährung in der Unterrichtszeit.
 
 4
 
-6
-
 Für die Gewährung zusätzlicher Urlaube ist der Schulrat zuständig.
 
-Kanton Appenzell Innerrhoden
 Art. 18
-
-411.011
 
 Lohnfortzahlung im Todesfall
 
-Im Todesfall von Lehrpersonen besteht während dem Sterbemonat Anspruch auf die volle Besoldung. *
+Im Todesfall von Lehrpersonen besteht für den Sterbemonat und zwei weitere Monate Anspruch auf die volle Besoldung. *
 1
 
 Sind minderjährige Kinder oder andere unterstützungsbedürftige Personen
 vorhanden, wird für weitere zwei Monate die Rente der Pensionskasse auf
 die Höhe des bisherigen Lohnes ergänzt.
 2
+
+6
+
+Kanton Appenzell Innerrhoden
+
+411.011
 
 Von den Sozialversicherungen ausgerichtete Renten und Leistungen im
 Todesfall werden an die Lohnfortzahlung angerechnet, so dass den Angehörigen der Lehrpersonen höchstens 100% des letzten Lohnes ausgerichtet
@@ -396,12 +389,6 @@ Die berufliche Vorsorge richtet sich nach den Bestimmungen über die
 Kantonale Versicherungskasse. Überpensen können nicht versichert werden.
 1
 
-7
-
-411.011
-
-Kanton Appenzell Innerrhoden
-
 B. Arbeitszeit der Lehrpersonen *
 Art. 21 *
 
@@ -419,9 +406,13 @@ c)
 fünf Wochen Ferien;
 der Anspruch auf eine zusätzliche Ferienwoche, wie sie das Staatspersonal erhält, richtet sich nach Art. 10 der Schulverordnung.
 
+7
+
+411.011
 Art. 22
 1
 
+Kanton Appenzell Innerrhoden
 Definition
 
 Die Arbeitszeit gliedert sich in zwei Hauptelemente:
@@ -468,20 +459,23 @@ Die Überwachung der Einhaltung der Unterrichtszeit obliegt dem Schulrat.
 Er befindet über die Kompensation ausgefallener Lektionen.
 2
 
-8
-
-Kanton Appenzell Innerrhoden
 Art. 24
 1
-
-411.011
-
-Unterrichtsfreie Zeit
 
 Die unterrichtsfreie Arbeitszeit enthält folgende Elemente:
 
 a)
 b)
+
+8
+
+Unterrichtsfreie Zeit
+
+Unterrichtsplanung: Jahresplanung, Semester- und / oder Quartalsplanung sowie Lektionsplanung;
+Vor- und Nachbereitung des Unterrichts mit Korrekturen, Bereitstellung von Materialien, Vorbereitung und Organisation von Projekten,
+Schulreisen, Sporttagen usw.;
+
+Kanton Appenzell Innerrhoden
 c)
 d)
 e)
@@ -489,9 +483,8 @@ f)
 g)
 h) *
 
-Unterrichtsplanung: Jahresplanung, Semester- und / oder Quartalsplanung sowie Lektionsplanung;
-Vor- und Nachbereitung des Unterrichts mit Korrekturen, Bereitstellung von Materialien, Vorbereitung und Organisation von Projekten,
-Schulreisen, Sporttagen usw.;
+411.011
+
 Betreuung und Beratung von Schülern, Zusammenarbeit mit den Eltern, Schülergespräche, Einzelberatung, Elterngespräche, Zusammenarbeit mit den Schulbehörden und den schulischen Diensten;
 Fort- und Weiterbildung: Besuch von Kursen, Studium von Fachliteratur, persönliche Standortbestimmung;
 Administrative Aufgaben, Erstellen von Zeugnissen und Schulberichten etc.;
@@ -530,16 +523,16 @@ Eine Weiterbildungsveranstaltung während der Unterrichtszeit ist nur mit
 Bewilligung der Landesschulkommission durchführbar.
 1
 
+Der Schulrat kann eine schulhausinterne Weiterbildung oder eine Weiterbildung für alle Lehrpersonen der Schulgemeinde während der Unterrichtszeit
+ansetzen. Der Schulausfall darf maximal 50% der normalen Unterrichtszeit
+betragen. Er hat dies vorgängig der Landesschulkommission zu melden. *
+2
+
 9
 
 411.011
 
 Kanton Appenzell Innerrhoden
-
-Der Schulrat kann eine schulhausinterne Weiterbildung oder eine Weiterbildung für alle Lehrpersonen der Schulgemeinde während der Unterrichtszeit
-ansetzen. Der Schulausfall darf maximal 50% der normalen Unterrichtszeit
-betragen. Er hat dies vorgängig der Landesschulkommission zu melden. *
-2
 
 Art. 26a * Praktikumsleitung
 Wer Studenten in der Lehrerausbildung für ein Praktikum betreut, bedarf
@@ -580,6 +573,7 @@ Er kann ab dem vollendeten 60. Altersjahr eine Teilpensionierung mit einem gesta
 3
 
 Art. 28 *
+
 10
 
 …
@@ -1928,7 +1922,113 @@ eingefügt
 
 2025-24
 
+04.11.2025
+
+01.01.2026
+
+Art. 13 Abs. 1
+
+geändert
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 13 Abs. 1, a)
+
+aufgehoben
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 13 Abs. 1, b)
+
+aufgehoben
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 13 Abs. 1, c)
+
+aufgehoben
+
+2025-32
+
 15
+
+411.011
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+04.11.2025
+
+01.01.2026
+
+Art. 13 Abs. 1, d)
+
+aufgehoben
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 13 Abs. 1, e)
+
+aufgehoben
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 13 Abs. 1, f)
+
+aufgehoben
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 14 Abs. 3
+
+aufgehoben
+
+2025-32
+
+04.11.2025
+
+01.01.2026
+
+Art. 18 Abs. 1
+
+geändert
+
+2025-32
+
+16
 
 411.011
 
@@ -2255,11 +2355,12 @@ geändert
 
 -
 
-16
+17
 
 411.011
 
 Kanton Appenzell Innerrhoden
+
 Element
 
 Beschluss
@@ -2440,6 +2541,76 @@ geändert
 
 -
 
+Art. 13 Abs. 1
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
+
+Art. 13 Abs. 1, a)
+
+04.11.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-32
+
+Art. 13 Abs. 1, b)
+
+04.11.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-32
+
+Art. 13 Abs. 1, c)
+
+04.11.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-32
+
+Art. 13 Abs. 1, d)
+
+04.11.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-32
+
+Art. 13 Abs. 1, e)
+
+04.11.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-32
+
+Art. 13 Abs. 1, f)
+
+04.11.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-32
+
 Art. 14
 
 16.02.2016
@@ -2479,6 +2650,16 @@ Art. 14 Abs. 2
 geändert
 
 2022-45
+
+Art. 14 Abs. 3
+
+04.11.2025
+
+01.01.2026
+
+aufgehoben
+
+2025-32
 
 Art. 14a
 
@@ -2529,6 +2710,21 @@ Art. 15
 Titel geändert
 
 2019-11
+
+18
+
+411.011
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 15 Abs. 1
 
@@ -2590,6 +2786,16 @@ geändert
 
 -
 
+Art. 18 Abs. 1
+
+04.11.2025
+
+01.01.2026
+
+geändert
+
+2025-32
+
 Art. 18 Abs. 3
 
 16.02.2016
@@ -2609,22 +2815,6 @@ Art. 19 Abs. 1
 geändert
 
 -
-
-17
-
-411.011
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 19 Abs. 2
 
@@ -2876,6 +3066,22 @@ geändert
 
 -
 
+19
+
+411.011
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 27
 
 06.12.2016
@@ -2965,21 +3171,6 @@ Art. 27 Abs. 4
 geändert
 
 2022-45
-
-18
-
-411.011
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 27a
 
@@ -3195,6 +3386,21 @@ eingefügt
 
 2023-11
 
+20
+
+411.011
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Anhang 4
 
 18.06.2024
@@ -3235,7 +3441,7 @@ eingefügt
 
 2025-24
 
-19
+21
 
 Besoldung der Lehrpersonen für das Schuljahr 2025/26
 (Entscheid der Schulrätekonferenz vom 4. Juni 2025)
