@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.410"
 title: "Verordnung über die Krankenversicherung im Kanton Basel-Stadt"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249104/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2997"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
 
 Verordnung über die Krankenversicherung im Kanton Basel-Stadt
 (KVO)
-Vom 25. November 2008 (Stand 1. Januar 2025)
+Vom 25. November 2008 (Stand 1. Januar 2026)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989 1), auf § 8 des Spitalgesetzes vom 26. März 1981 2), auf das Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG) vom 25. Juni 2008 3) sowie das Bundesgesetz über die Krankenversicherung (KVG)
 vom 18. März 1994 4),
@@ -387,8 +387,8 @@ Die Beiträge werden nur an Personen mit Wohnsitz im Kanton ausgerichtet.
 Restfinanzierung durch den Kanton in Anwendung von Art. 25a Abs. 5 KVG
 
 a) Pflegeheime
-1. Die kantonalen Pflegenormkosten ergeben sich aus der Multiplikation der Indexwerte pro Pflegestufe (§ 2 Anhang 1) mit dem vom Regierungsrat festgelegten Punktwert in Franken.
-Für Nichtvertragsheime reduzieren sich die Normkosten um 10 Prozent. *
+1. Die Pflegenormkosten ergeben sich aus der Multiplikation des vom Regierungsrat festgelegten
+Punktwertes in Franken mit den Indexwerten pro Pflegestufe (Anhang 1 § 2). *
 1
 
 Pflegestufe
@@ -477,11 +477,24 @@ Pflegekosten pro Tag in Fr.
 
 5
 
-834.410
-
 Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
 
+834.410
+
 1.bis 7)
+1.ter Für Pflegeheime, welche dem Pflegeheim-Rahmenvertrag nicht beigetreten sind, reduzieren sich
+die Pflegenormkosten um 10 Prozent.
+1.quater Der Regierungsrat legt den Punktwert in Franken für Pflegeheime in der Regel alle vier Jahre in
+einem Pflegeheim-Rahmenvertrag fest.
+1.quinquies Er legt die Pflegenormkosten auf der Basis von Kosten-, Leistungs- und Bedarfsdaten fest. Er
+berücksichtigt bei der Festlegung die Kosten und den Bedarf sowie insbesondere die regulatorischen
+und finanzpolitischen Rahmenbedingungen als auch die Preis- und Lohnentwicklungen der für die
+Langzeitpflege kostenrelevanten Faktoren. Er kann zudem die Vergleichswerte anderer Kantone berücksichtigen.
+1.sexies Während der Geltungsdauer des im Pflegeheim-Rahmenvertrag festgelegten Punktwertes in
+Franken wird jährlich per 1. Januar ein automatischer Teuerungsausgleich auf die gesamten Pflegenormkosten gewährt. Dieser beruht auf der Entwicklung des Basler Index der Konsumentenpreise der
+Jahresteuerung zum Juni (Juni-Index) des Vorjahres. Weist der Juni-Index eine negative Entwicklung
+aus, findet keine Anpassung der Pflegenormkosten statt. Ein Teuerungsausgleich wird erst wieder
+gewährt, wenn der kumulierte Wert positiv ist.
 2. Die Höhe der Restfinanzierung entspricht der Differenz zwischen den anerkannten Pflegekosten
 und den Leistungen der Krankenversicherer gemäss Art. 7a der Krankenpflege-Leistungsverordnung
 (KLV) sowie dem maximalen Eigenbeitrag der versicherten Person gemäss § 8. Die Restfinanzierung
@@ -505,10 +518,30 @@ kann entsprechende Verträge abschliessen.
 4. Für die Ermittlung des Pflegebedarfs der Bewohnerinnen und Bewohner gilt für die Pflegeheime,
 welche auf der kantonalen Pflegeheimliste aufgeführt sind, das Bedarfsermittlungsinstrument gemäss
 Anhang 1 § 1. 11)
-2
+
+7)
+8)
+9)
+10)
+11)
+
+aufgehoben am 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021)
+Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
+Eingefügt am 12. März 2024, in Kraft seit 1. April 2024 (KB 16.03.2024)
+Eingefügt am 12. März 2024, in Kraft seit 1. April 2024 (KB 16.03.2024)
+Eingefügt am 22. Oktober 2024, in Kraft seit 1. Januar 2025 (KB 26.10.2024)
+
+6
+
+834.410
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
 b) Ambulante Pflege
 1. Für die Berechnung der Restfinanzierung durch den Kanton gelten die nachfolgenden, anerkannten
 Pflegekosten. *
+2
+
 Pflegekosten pro Stunde in Fr. 12)
 
 erste Stunde
@@ -533,51 +566,69 @@ Grundpflege
 
 70 *
 
+Grundpflege erbracht durch pflegende Angehörige *
+
+69.25
+
+61.60
+
 2. Die Höhe der Restfinanzierung entspricht der Differenz zwischen den anerkannten Pflegekosten
 und den Leistungen der Krankenversicherer gemäss Art. 7a KLV sowie dem maximalen Eigenbeitrag
 der versicherten Person gemäss § 8b. Die Restfinanzierung für versicherte Personen, für die der
 Kanton Basel-Stadt zuständig ist, ist vom Spitexanbieter direkt bei der entsprechenden kantonalen
 Stelle elektronisch in Rechnung zu stellen. Diese kann Ausnahmen von der Pflicht zur elektronischen
 Abrechnung vorsehen. Das Gesundheitsdepartement regelt die Einzelheiten der elektronischen Abrechnung in einem Reglement. 13)
-7)
-8)
-9)
-10)
-11)
-12)
-13)
-
-aufgehoben am 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021)
-Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
-Eingefügt am 12. März 2024, in Kraft seit 1. April 2024 (KB 16.03.2024)
-Eingefügt am 12. März 2024, in Kraft seit 1. April 2024 (KB 16.03.2024)
-Eingefügt am 22. Oktober 2024, in Kraft seit 1. Januar 2025 (KB 26.10.2024)
-Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
-Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
-
-6
-
-Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
-
-834.410
-
 3. Bei Übernahme vertraglicher Verpflichtungen durch die Spitexanbieter, insbesondere bei erhöhten
 Anforderungen an die Qualifikation des Personals, an die Qualitätssicherung, an die Ausbildungstätigkeit, für Spezialleistungen und zur Gewährleistung der Versorgungssicherheit erkennt der Regierungsrat die dadurch entstehenden höheren Kosten an. Der Regierungsrat kann entsprechende Verträge abschliessen. 14)
 4. Für die Dauer der Übergangsbestimmung zur Änderung des Bundesgesetzes über die Krankenversicherung vom 18. Dezember 2020 (Vergütung des Pflegematerials) werden während eines Jahres ab Inkrafttreten der Änderung, sofern die Kosten für Mittel und Gegenstände, welche durch die Pflegefachperson appliziert werden, über einen längeren Zeitraum oder die gesamte Pflegedauer durchschnittlich
 mehr als zehn Prozent der höchsten vom Regierungsrat im Bereich der Behandlungspflege anerkannten Pflegekosten gemäss Ziffer 1 betragen, diese zusätzlich anerkannt. Das Gesundheitsdepartement
 regelt die Einzelheiten in einem Reglement. 15)
+§ 8dbis *
+
+Taxe für Pension und Betreuung für Pflegeheime
+
+Der Regierungsrat legt die Taxe für Pension und Betreuung für Pflegeheime in der Regel alle vier
+Jahre in einem Pflegeheim-Rahmenvertrag fest.
+2
+Er legt die Taxe auf der Basis von Kosten-, Leistungs- und Bedarfsdaten fest. Er berücksichtigt bei
+der Festlegung die Kosten und den Bedarf sowie insbesondere die regulatorischen und finanzpoliti schen Rahmenbedingungen als auch die Preis- und Lohnentwicklungen der für die Langzeitpflege
+kostenrelevanten Faktoren. Er kann zudem die Vergleichswerte anderer Kantone berücksichtigen.
+3
+Während der Geltungsdauer der im Pflegeheim-Rahmenvertrag festgelegten Taxe wird jährlich per
+1. Januar ein automatischer Teuerungsausgleich auf die gesamte Taxe für Pension und Betreuung
+gewährt. Dieser beruht auf der Entwicklung des Basler Index der Konsumentenpreise der Jahresteuerung zum Juni (Juni-Index) des Vorjahres. Weist der Juni-Index eine negative Entwicklung aus, findet
+keine Anpassung der Taxe statt. Ein Teuerungsausgleich wird erst wieder gewährt, wenn der kumulierte Wert positiv ist.
+1
+
 § 8e *
+1
 
 Zuständigkeit für die Restfinanzierung (Art. 25a Abs. 5 KVG)
 
 …*
+
+12)
+13)
+14)
+15)
+
+Fassung vom 15. August 2017, in Kraft seit 1. Januar 2018 (KB 19.08.2017)
+Fassung vom 12. Februar 2019, in Kraft seit 1. Januar 2019 (KB 16.02.2019)
+§ 8d Abs. 2 Ziff. 3 in der Fassung des RRB vom 24. 1. 2012 (wirksam seit 1. 1. 2012, publiziert am 28. 1. 2012).
+Fassung vom 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021
+
+7
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+834.410
+
 …*
-3
 Die innerkantonale Zuständigkeit für die Ausrichtung der Restfinanzierung, der Beiträge an die
 Spital- und Pflegeheimtaxen, der Beiträge an die Kosten der ambulanten Pflege und der Akut- und
 Übergangspflege wird in einem Vertrag zwischen dem Kanton Basel-Stadt und den Gemeinden Bettingen und Riehen geregelt. 16)
-1
 2
+3
 
 § 8f *
 
@@ -611,22 +662,6 @@ der Rahmentarife sowie der Genehmigungsbeschlüsse durch die Kantonsregierung ge
 Departement für Wirtschaft, Soziales und Umwelt berichtet gemäss § 1 Abs. 4 dieser Verordnung.
 1
 
-14)
-15)
-16)
-
-§ 8d Abs. 2 Ziff. 3 in der Fassung des RRB vom 24. 1. 2012 (wirksam seit 1. 1. 2012, publiziert am 28. 1. 2012).
-Fassung vom 24. August 2021, in Kraft seit 1. Oktober 2021 (KB 28.08.2021
-§ 8e Abs. 3: Bettingen: Vertrag über die Zuständigkeit für die Ausrichtung der Restfinanzierung im Rahmen der Pflegefinanzierung vom 7. 5. /
-24. 4. 2012; Riehen: Vertrag über die Zuständigkeit für die Ausrichtung der Restfinanzierung im Rahmen der Pflegefinanzierung vom 19. / 6. 3.
-2012.
-
-7
-
-Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
-
-834.410
-
 V. Zusammenarbeit Krankenversicherer, Versicherungsobligatorium, Prämien- und
 Kostenausstände
 § 11
@@ -653,9 +688,23 @@ a)
 dass der Versicherer über ein von der Revisionsstelle geprüftes betriebliches Inkassokonzept verfügt,
 b)
 dass bei Nichtbezahlung von Prämien und Kostenbeteiligungen die Mahn- und Betreibungsvorschriften des Bundesrechts eingehalten werden,
-c)
-dass der Versicherer die Verlustscheine und gleichwertigen Rechtstitel aktiv bewirtschaftet oder bewirtschaften lässt.
 1
+
+16)
+
+§ 8e Abs. 3: Bettingen: Vertrag über die Zuständigkeit für die Ausrichtung der Restfinanzierung im Rahmen der Pflegefinanzierung vom 7. 5. /
+24. 4. 2012; Riehen: Vertrag über die Zuständigkeit für die Ausrichtung der Restfinanzierung im Rahmen der Pflegefinanzierung vom 19. / 6. 3.
+2012.
+
+8
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+c)
+
+834.410
+
+dass der Versicherer die Verlustscheine und gleichwertigen Rechtstitel aktiv bewirtschaftet oder bewirtschaften lässt.
 
 Die Krankenversicherer haben dem Amt für Sozialbeiträge auf Verlangen uneingeschränkte Einsicht
 in die kasseninternen Betreibungs- und Inkassoregelungen zu gewähren und das Amt jährlich über die
@@ -689,17 +738,10 @@ weist Personen, die ihrer Versicherungspflicht gemäss Art. 3 KVG nicht rechtzei
 Das Amt für Sozialbeiträge stellt, zusammen mit dem Einwohneramt, dem Zivilstandsamt und dem
 Amt für Wirtschaft und Arbeit sicher, dass die in Art. 3 und Art. 6a Abs. 1 KVG genannten Personen
 über die Versicherungspflicht informiert werden. Die genannten Behörden stellen ihm laufend die dazu erforderlichen Personendaten elektronisch zur Verfügung).
-2
-
-8
-
-Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
-
-834.410
-
+3
 Zur Überprüfung der Einhaltung der Versicherungspflicht gemäss KVG aller Einwohnerinnen und
 Einwohner des Kantons Basel-Stadt ist das Amt für Sozialbeiträge befugt, die erforderlichen Personendaten des Einwohneramtes elektronisch zu beziehen und mit den Versichertendaten der Krankenversicherer gemäss KVG abzugleichen.
-3
+2
 
 § 12a *
 
@@ -723,6 +765,12 @@ Im Kanton Basel-Stadt tätige Krankenversicherer sind verpflichtet, bei ihnen ve
 mit Wohnsitz im Kanton Basel-Stadt sowie bei ihnen versicherte Personen gemäss Art. 65a lit. a bis c
 KVG regelmässig über die Möglichkeit zur Beantragung von Beiträgen an die Krankenversicherungsprämien (Art. 65 ff. KVG) zu informieren.
 1
+
+9
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+834.410
 
 1. Anspruchsentstehung und -berechnung
 § 15
@@ -757,17 +805,10 @@ Anspruchsprüfung
 
 Sind die zur Anspruchsprüfung eingereichten Unterlagen unvollständig, fordert das Amt für Sozialbeiträge die fehlenden Unterlagen nach. Die fehlenden Unterlagen sind innerhalb von zwei Monaten
 ab Zugang des Nachforderungsschreibens einzureichen. Bleibt diese Frist ungenutzt, ist ein neuer Antrag zu stellen.
-1
-
-9
-
-Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
-
-834.410
-
+2
 Zur Prüfung der Anspruchsberechtigung kann das Amt für Sozialbeiträge Vorladungen aussprechen
 sowie schriftliche Auskunftserteilungen und/oder die Einsendung von bestimmten Unterlagen verlangen. Arbeitgebende von Arbeitnehmenden, die einen Antrag auf Beiträge an die Krankenversicherungsprämien gestellt haben, haben auf Aufforderung des Amtes für Sozialbeiträge, Lohnbescheinigungen auszustellen und diesem zuzusenden.
-2
+1
 
 § 18
 
@@ -790,10 +831,17 @@ Das anrechenbare Einkommen gemäss § 7 SoHaG von in Art. 65a lit. a bis c KVG g
 2
 Der in Abs. 1 genannte Kaufkraftindex bestimmt sich nach der Verordnung des EDI über die Preisni veauindizes und die Minimalprämien für den Anspruch auf Prämienverbilligung in der Europäischen
 Gemeinschaft, in Island und in Norwegen vom 22. November 2007.
-3
+1
+
+10
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+834.410
+
 Das kaufkraftbereinigte anrechenbare Einkommen gemäss Abs. 1 und 2 wird gemäss den von der
 Verwaltungskommission der Europäischen Gemeinschaften für die soziale Sicherheit der Wanderarbeitnehmer zur Durchführung der Verordnung (EWG) Nr. 574/72 bekannt gegebenen Währungsumrechnungskursen in Schweizer Franken umgerechnet.
-1
+3
 
 § 20
 
@@ -819,14 +867,7 @@ orientiert sich der Regierungsrat an der Höhe der jeweiligen Prämien für die 
 Anspruchsberechtigte Personen, die in einer besonderen Versicherungsform gemäss Art. 62 Abs. 1
 KVG versichert sind, erhalten einen Zuschlag zum monatlichen Beitrag an die Krankenversicherungsprämien. Der entsprechende Versicherungsnachweis ist bei der Antragstellung sowie in der Folge jährlich beizubringen. Das Amt für Sozialbeiträge kann die für den Zuschlag zu berücksichtigenden Versicherungsmodelle von einem Mindestrabatt gegenüber der ordentlichen Krankenpflegeversicherung
 des entsprechenden Versicherers abhängig machen. *
-1
-
-10
-
-Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
-
-834.410
-
+2
 Für die Umsetzung von Art. 65 Abs. 1bis KVG orientiert sich der Regierungsrat an einer Richtprämie. Diese liegt für die jeweilige Personenkategorie gemäss Abs. 1 bei 90 Prozent der erwarteten
 kantonalen Durchschnittsprämie.
 3
@@ -836,7 +877,7 @@ Gemeinschaft, in Island und in Norwegen vom 22. November 2007 ergeben. Liegen di
 gelten für Personen gemäss Art. 65a lit. a bis c KVG die selben Bestimmungen wie für Personen mit
 Wohnsitz im Kanton Basel-Stadt. Bei Abweichungen von mehr als 10 Prozent kann der Regierungsrat
 angemessene Abstufungen vornehmen.
-2
+1
 
 § 22
 
@@ -846,12 +887,23 @@ Beiträge an die Krankenversicherungsprämien werden nur gewährt, wenn das mass
 Leistungsgrenze nicht übersteigt. Bis zu einer Haushaltseinheit von acht Personen können die Leistungsgrenzen der unten stehenden Tabelle T 1 17) entnommen werden. Für Haushaltseinheiten von neun
 und mehr Personen erhöhen sich die Leistungsgrenzen, ausgehend von der Leistungsgrenze der jeweils vorangehenden Haushaltseinheit, gemäss dem Berechnungsmodus von § 11 Abs. 2 SoHaV, um
 Fr. 4'000 pro Person. *
-2
+1
+
+17)
+
+§ 22 Abs. 1: Die Tabelle findet sich aus technischen Gründen am Schluss dieser Verordnung (Anhang zu § 22 Abs. 1).
+
+11
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
+834.410
+
 Die Prämiengruppe sowie die Höhe der jeweiligen Beiträge an die Krankenversicherungsprämien ergeben sich, ausgehend vom jeweils massgeblichen Einkommen gemäss § 6 Abs. 2 lit. d SoHaG und
 unter Anwendung von § 21 dieser Verordnung, aus den unten stehenden Tabellen T 2, T 3 und T 4 18).
 Die maximale Höhe der Beiträge an die Krankenversicherungsprämien entspricht höchstens der im
 konkreten Fall tatsächlich geschuldeten Prämie für die obligatorische Krankenversicherung. *
-1
+2
 
 3. Finanzierung der Beiträge an die Krankenversicherungsprämien / Subrogation
 § 23
@@ -880,19 +932,7 @@ Die Auszahlung der Beiträge an die Krankenversicherungsprämien erfolgt an die 
 …*
 1
 
-17)
-18)
-
-§ 22 Abs. 1: Die Tabelle findet sich aus technischen Gründen am Schluss dieser Verordnung (Anhang zu § 22 Abs. 1).
-§ 22 Abs. 2: Die Tabellen finden sich aus technischen Gründen am Schluss dieser Verordnung im Anhang 2 (Anhang zu § 22 Abs. 2).
-
-11
-
-Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
-
 § 26
-
-834.410
 
 Meldung an die Krankenversicherer / Information der versicherten Personen
 
@@ -921,7 +961,19 @@ Die Meldungen gemäss Abs. 1 und Abs. 2 erfolgen mittels einheitlichem Datenaust
 Verordnung des EDI über den Datenaustausch für die Prämienverbilligung (VDPV-EDI). *
 1
 
+18)
+19)
+
+§ 22 Abs. 2: Die Tabellen finden sich aus technischen Gründen am Schluss dieser Verordnung im Anhang 2 (Anhang zu § 22 Abs. 2).
+§ 26a Titel in der Fassung des RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
+
+12
+
+Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
+
 § 27
+
+834.410
 
 Auszahlungsmodus
 
@@ -946,16 +998,6 @@ VII. Vollzug
 Das Gesundheitsdepartement und das Departement für Wirtschaft, Soziales und Umwelt (Amt für
 Sozialbeiträge) werden mit dem Vollzug beauftragt.
 1
-
-19)
-
-§ 26a Titel in der Fassung des RRB vom 29. 4. 2014 (wirksam seit 1. 7. 2014).
-
-12
-
-Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
-
-834.410
 
 VIII. Übergangs- und Schlussbestimmungen
 § 29
@@ -1003,17 +1045,13 @@ Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
 Änderungstabelle - Nach Beschluss
 Beschluss
 
-Inkrafttreten
-
-Element
+Inkrafttreten Element
 
 Änderung
 
 Fundstelle
 
-25.11.2008
-
-01.01.2009
+25.11.2008 01.01.2009
 
 Erlass
 
@@ -1021,9 +1059,7 @@ Erstfassung
 
 KB 29.11.2008
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 § 1 Abs. 2, lit. a)
 
@@ -1031,9 +1067,7 @@ geändert
 
 -
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 § 1 Abs. 2, lit. j)
 
@@ -1041,9 +1075,7 @@ aufgehoben
 
 -
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 § 1 Abs. 2, lit. k)
 
@@ -1051,9 +1083,7 @@ eingefügt
 
 -
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 § 1 Abs. 3, lit. e)
 
@@ -1061,9 +1091,7 @@ eingefügt
 
 -
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 § 1 Abs. 3, lit. f)
 
@@ -1071,9 +1099,7 @@ eingefügt
 
 -
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 §8
 
@@ -1081,9 +1107,7 @@ totalrevidiert
 
 -
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 § 8a
 
@@ -1091,9 +1115,7 @@ eingefügt
 
 -
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 § 8c
 
@@ -1101,9 +1123,7 @@ eingefügt
 
 -
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 § 8d
 
@@ -1111,9 +1131,7 @@ eingefügt
 
 -
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 § 8e
 
@@ -1121,9 +1139,7 @@ eingefügt
 
 -
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 § 1 Abs. 3, lit. a)
 
@@ -1131,9 +1147,7 @@ geändert
 
 -
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 § 11 Abs. 2
 
@@ -1141,9 +1155,7 @@ geändert
 
 -
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 § 11 Abs. 3
 
@@ -1151,9 +1163,7 @@ aufgehoben
 
 -
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 § 11a
 
@@ -1161,9 +1171,7 @@ eingefügt
 
 -
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 § 11b
 
@@ -1171,9 +1179,7 @@ eingefügt
 
 -
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 § 13
 
@@ -1181,9 +1187,7 @@ aufgehoben
 
 -
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 Titel 4.
 
@@ -1191,9 +1195,7 @@ geändert
 
 -
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 § 25 Abs. 2
 
@@ -1201,9 +1203,7 @@ aufgehoben
 
 -
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 § 26 Abs. 1
 
@@ -1211,9 +1211,7 @@ geändert
 
 -
 
-24.01.2012
-
-01.01.2012
+24.01.2012 01.01.2012
 
 § 8b
 
@@ -1221,9 +1219,7 @@ totalrevidiert
 
 -
 
-29.04.2014
-
-01.07.2014
+29.04.2014 01.07.2014
 
 § 12
 
@@ -1231,9 +1227,7 @@ totalrevidiert
 
 -
 
-29.04.2014
-
-01.07.2014
+29.04.2014 01.07.2014
 
 § 26 Abs. 3
 
@@ -1241,9 +1235,7 @@ eingefügt
 
 -
 
-29.04.2014
-
-01.07.2014
+29.04.2014 01.07.2014
 
 § 26a Abs. 1
 
@@ -1251,9 +1243,7 @@ geändert
 
 -
 
-29.04.2014
-
-01.07.2014
+29.04.2014 01.07.2014
 
 § 26a Abs. 3
 
@@ -1261,9 +1251,7 @@ geändert
 
 -
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 § 8d Abs. 1, Tabelle, ""
 
@@ -1271,9 +1259,7 @@ aufgehoben
 
 KB 30.05.2015
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 § 8d Abs. 1, Tabelle, "1"
 
@@ -1281,9 +1267,7 @@ aufgehoben
 
 KB 30.05.2015
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 § 8d Abs. 1, Tabelle, "2"
 
@@ -1291,9 +1275,7 @@ aufgehoben
 
 KB 30.05.2015
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 § 8d Abs. 1, Tabelle, "3"
 
@@ -1301,9 +1283,7 @@ aufgehoben
 
 KB 30.05.2015
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 § 8d Abs. 1, Tabelle, "4"
 
@@ -1311,9 +1291,7 @@ aufgehoben
 
 KB 30.05.2015
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 § 8d Abs. 1, Tabelle, "5"
 
@@ -1321,9 +1299,7 @@ aufgehoben
 
 KB 30.05.2015
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 § 8d Abs. 1, Tabelle, "6"
 
@@ -1331,9 +1307,7 @@ aufgehoben
 
 KB 30.05.2015
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 § 8d Abs. 1, Tabelle, "7"
 
@@ -1341,9 +1315,7 @@ aufgehoben
 
 KB 30.05.2015
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 § 8d Abs. 1, Tabelle, "8"
 
@@ -1351,9 +1323,7 @@ aufgehoben
 
 KB 30.05.2015
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 § 8d Abs. 1, Tabelle, "9"
 
@@ -1361,9 +1331,7 @@ aufgehoben
 
 KB 30.05.2015
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 § 8d Abs. 1, Tabelle, "10"
 
@@ -1371,9 +1339,7 @@ aufgehoben
 
 KB 30.05.2015
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 § 8d Abs. 1, Tabelle, "11"
 
@@ -1381,9 +1347,7 @@ aufgehoben
 
 KB 30.05.2015
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 § 8d Abs. 1, Tabelle, "12"
 
@@ -1391,9 +1355,7 @@ aufgehoben
 
 KB 30.05.2015
 
-15.08.2017
-
-01.01.2018
+15.08.2017 01.01.2018
 
 § 8a Abs. 3
 
@@ -1401,9 +1363,7 @@ geändert
 
 KB 19.08.2017
 
-15.08.2017
-
-01.01.2018
+15.08.2017 01.01.2018
 
 § 8a Abs. 3, Tabelle, "Max. Eigenleistungen Patient/-in Fr. pro Tag"
 
@@ -1411,9 +1371,7 @@ umbenannt
 
 KB 19.08.2017
 
-15.08.2017
-
-01.01.2018
+15.08.2017 01.01.2018
 
 § 8d Abs. 2
 
@@ -1421,9 +1379,7 @@ geändert
 
 KB 19.08.2017
 
-15.08.2017
-
-01.01.2018
+15.08.2017 01.01.2018
 
 § 22 Abs. 1
 
@@ -1431,9 +1387,7 @@ geändert
 
 KB 19.08.2017
 
-21.11.2017
-
-01.01.2018
+21.11.2017 01.01.2018
 
 § 8f
 
@@ -1441,9 +1395,7 @@ eingefügt
 
 KB 25.11.2017
 
-17.04.2018
-
-01.07.2018
+17.04.2018 01.07.2018
 
 § 1 Abs. 2, lit. k)
 
@@ -1451,9 +1403,7 @@ geändert
 
 KB 28.04.2018
 
-17.04.2018
-
-01.07.2018
+17.04.2018 01.07.2018
 
 § 1 Abs. 2, lit. l)
 
@@ -1461,9 +1411,7 @@ eingefügt
 
 KB 28.04.2018
 
-17.04.2018
-
-01.07.2018
+17.04.2018 01.07.2018
 
 § 4a
 
@@ -1471,9 +1419,7 @@ eingefügt
 
 KB 28.04.2018
 
-16.10.2018
-
-01.07.2019
+16.10.2018 01.07.2019
 
 § 21 Abs. 1bis
 
@@ -1488,17 +1434,13 @@ KB 22.06.2019
 Kranken- und Unfallversicherung / Kantonale Beiträge im Gesundheitswesen
 Beschluss
 
-Inkrafttreten
-
-Element
+Inkrafttreten Element
 
 Änderung
 
 Fundstelle
 
-16.10.2018
-
-01.07.2019
+16.10.2018 01.07.2019
 
 § 22 Abs. 2
 
@@ -1506,9 +1448,7 @@ geändert
 
 KB 22.06.2019
 
-22.01.2019
-
-01.01.2019
+22.01.2019 01.01.2019
 
 § 4a Abs. 2
 
@@ -1516,9 +1456,7 @@ geändert
 
 KB 26.01.2019
 
-22.01.2019
-
-01.01.2019
+22.01.2019 01.01.2019
 
 § 4a Abs. 2
 
@@ -1526,9 +1464,7 @@ eingefügt
 
 KB 26.01.2019
 
-02.04.2019
-
-01.01.2019
+02.04.2019 01.01.2019
 
 § 8e Abs. 1
 
@@ -1536,9 +1472,7 @@ aufgehoben
 
 KB 06.04.2019
 
-02.04.2019
-
-01.01.2019
+02.04.2019 01.01.2019
 
 § 8e Abs. 2
 
@@ -1546,9 +1480,7 @@ aufgehoben
 
 KB 06.04.2019
 
-29.10.2019
-
-01.01.2020
+29.10.2019 01.01.2020
 
 § 12a
 
@@ -1556,9 +1488,7 @@ eingefügt
 
 KB 02.11.2019
 
-07.04.2020
-
-01.01.2021
+07.04.2020 01.01.2021
 
 § 18 Abs. 2
 
@@ -1566,9 +1496,7 @@ aufgehoben
 
 KB 11.04.2020
 
-07.04.2020
-
-01.01.2021
+07.04.2020 01.01.2021
 
 § 18 Abs. 2
 
@@ -1576,9 +1504,7 @@ aufgehoben
 
 KB 11.04.2020
 
-15.12.2020
-
-01.01.2021
+15.12.2020 01.01.2021
 
 § 1 Abs. 2, lit. m)
 
@@ -1586,9 +1512,7 @@ eingefügt
 
 KB 19.12.2020
 
-15.12.2020
-
-01.01.2021
+15.12.2020 01.01.2021
 
 § 4a Abs. 2bis
 
@@ -1596,9 +1520,7 @@ geändert
 
 KB 19.12.2020
 
-16.03.2021
-
-01.07.2021
+16.03.2021 01.07.2021
 
 § 8b Abs. 2
 
@@ -1606,9 +1528,7 @@ eingefügt
 
 KB 20.03.2021
 
-24.08.2021
-
-01.10.2021
+24.08.2021 01.10.2021
 
 § 8d Abs. 2, Tabelle, "Behandlungspflege" / "erste Stunde"
 
@@ -1616,9 +1536,7 @@ geändert
 
 KB 28.08.2021
 
-24.08.2021
-
-01.10.2021
+24.08.2021 01.10.2021
 
 § 8d Abs. 2, Tabelle, "Behandlungspflege" / "ab zweiter Stunde"
 
@@ -1626,9 +1544,7 @@ geändert
 
 KB 28.08.2021
 
-24.08.2021
-
-01.10.2021
+24.08.2021 01.10.2021
 
 § 8d Abs. 2, Tabelle, "Grundpflege" / "erste Stunde"
 
@@ -1636,9 +1552,7 @@ geändert
 
 KB 28.08.2021
 
-24.08.2021
-
-01.10.2021
+24.08.2021 01.10.2021
 
 § 8d Abs. 2, Tabelle, "Grundpflege" / "ab zweiter Stunde"
 
@@ -1646,9 +1560,7 @@ geändert
 
 KB 28.08.2021
 
-19.10.2021
-
-01.01.2022
+19.10.2021 01.01.2022
 
 § 26a Abs. 2
 
@@ -1656,9 +1568,7 @@ geändert
 
 KB 23.10.2021
 
-07.12.2021
-
-01.01.2022
+07.12.2021 01.01.2022
 
 § 8d Abs. 1
 
@@ -1666,39 +1576,25 @@ geändert
 
 KB 11.12.2021
 
-07.12.2021
-
-01.01.2022
+07.12.2021 01.01.2022
 
 Anhang 834.410 Anhang 1
 
-Inhalt geändert
+Inhalt geändert KB 11.12.2021
 
-KB 11.12.2021
-
-22.03.2022
-
-01.04.2022
+22.03.2022 01.04.2022
 
 Anhang 834.410 Anhang 3
 
-Inhalt geändert
+Inhalt geändert KB 26.03.2022
 
-KB 26.03.2022
-
-24.10.2023
-
-01.01.2024
+24.10.2023 01.01.2024
 
 Anhang 834.410 Anhang 2
 
-Inhalt geändert
+Inhalt geändert KB 28.10.2023
 
-KB 28.10.2023
-
-22.10.2024
-
-01.01.2025
+22.10.2024 01.01.2025
 
 § 8d Abs. 1
 
@@ -1706,9 +1602,7 @@ geändert
 
 KB 26.10.2024
 
-22.10.2024
-
-01.01.2025
+22.10.2024 01.01.2025
 
 § 29 Abs. 1
 
@@ -1716,9 +1610,7 @@ geändert
 
 KB 26.10.2024
 
-22.10.2024
-
-01.01.2025
+22.10.2024 01.01.2025
 
 § 30 Abs. 1
 
@@ -1726,9 +1618,7 @@ geändert
 
 KB 26.10.2024
 
-22.10.2024
-
-01.01.2025
+22.10.2024 01.01.2025
 
 § 30a
 
@@ -1736,27 +1626,57 @@ eingefügt
 
 KB 26.10.2024
 
-22.10.2024
-
-01.01.2025
+22.10.2024 01.01.2025
 
 Anhang 834.410 Anhang 1
 
-Inhalt geändert
+Inhalt geändert KB 26.10.2024
 
-KB 26.10.2024
-
-05.11.2024
-
-01.01.2025
+05.11.2024 01.01.2025
 
 Anhang 834.410 Anhang 2
 
-Inhalt geändert
+Inhalt geändert KB 09.11.2024
 
-KB 09.11.2024
+16.09.2025 01.01.2026
+
+§ 8d Abs. 1
+
+geändert
+
+KB 20.09.2025
+
+16.09.2025 01.01.2026
+
+§ 8d
+
+eingefügt
+
+KB 20.09.2025
+
+21.10.2025 01.01.2026
+
+Anhang 834.410 Anhang 2
+
+Inhalt geändert KB 25.10.2025
+
+09.12.2025 01.01.2026
+
+Anhang 834.410 Anhang 3
+
+Inhalt geändert KB 13.12.2025
+
+16.12.2025 01.01.2026
+
+§ 8d Abs. 2, Tabelle, "Grundpflege erbracht durch pflegende Angehörige"
+
+eingefügt
 
 bis
+
+bis
+
+KB 20.12.2025
 
 15
 
@@ -1769,17 +1689,9 @@ Element
 
 Beschluss
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 Erlass
 
-25.11.2008
-
-01.01.2009
+25.11.2008 01.01.2009
 
 Erstfassung
 
@@ -1787,9 +1699,7 @@ KB 29.11.2008
 
 § 1 Abs. 2, lit. a)
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 geändert
 
@@ -1797,9 +1707,7 @@ geändert
 
 § 1 Abs. 2, lit. j)
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 aufgehoben
 
@@ -1807,9 +1715,7 @@ aufgehoben
 
 § 1 Abs. 2, lit. k)
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 eingefügt
 
@@ -1817,9 +1723,7 @@ eingefügt
 
 § 1 Abs. 2, lit. k)
 
-17.04.2018
-
-01.07.2018
+17.04.2018 01.07.2018
 
 geändert
 
@@ -1827,9 +1731,7 @@ KB 28.04.2018
 
 § 1 Abs. 2, lit. l)
 
-17.04.2018
-
-01.07.2018
+17.04.2018 01.07.2018
 
 eingefügt
 
@@ -1837,9 +1739,7 @@ KB 28.04.2018
 
 § 1 Abs. 2, lit. m)
 
-15.12.2020
-
-01.01.2021
+15.12.2020 01.01.2021
 
 eingefügt
 
@@ -1847,9 +1747,7 @@ KB 19.12.2020
 
 § 1 Abs. 3, lit. a)
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 geändert
 
@@ -1857,9 +1755,7 @@ geändert
 
 § 1 Abs. 3, lit. e)
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 eingefügt
 
@@ -1867,9 +1763,7 @@ eingefügt
 
 § 1 Abs. 3, lit. f)
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 eingefügt
 
@@ -1877,9 +1771,7 @@ eingefügt
 
 § 4a
 
-17.04.2018
-
-01.07.2018
+17.04.2018 01.07.2018
 
 eingefügt
 
@@ -1887,9 +1779,7 @@ KB 28.04.2018
 
 § 4a Abs. 2
 
-22.01.2019
-
-01.01.2019
+22.01.2019 01.01.2019
 
 geändert
 
@@ -1897,9 +1787,7 @@ KB 26.01.2019
 
 bis
 
-22.01.2019
-
-01.01.2019
+22.01.2019 01.01.2019
 
 eingefügt
 
@@ -1907,9 +1795,7 @@ KB 26.01.2019
 
 § 4a Abs. 2bis
 
-15.12.2020
-
-01.01.2021
+15.12.2020 01.01.2021
 
 geändert
 
@@ -1917,9 +1803,7 @@ KB 19.12.2020
 
 §8
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 totalrevidiert
 
@@ -1927,9 +1811,7 @@ totalrevidiert
 
 § 8a
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 eingefügt
 
@@ -1937,9 +1819,7 @@ eingefügt
 
 § 8a Abs. 3
 
-15.08.2017
-
-01.01.2018
+15.08.2017 01.01.2018
 
 geändert
 
@@ -1947,9 +1827,7 @@ KB 19.08.2017
 
 § 8a Abs. 3, Tabelle, "Max. Eigenleistungen Patient/-in Fr. pro Tag"
 
-15.08.2017
-
-01.01.2018
+15.08.2017 01.01.2018
 
 umbenannt
 
@@ -1957,9 +1835,7 @@ KB 19.08.2017
 
 § 8b
 
-24.01.2012
-
-01.01.2012
+24.01.2012 01.01.2012
 
 totalrevidiert
 
@@ -1967,9 +1843,7 @@ totalrevidiert
 
 § 8b Abs. 2
 
-16.03.2021
-
-01.07.2021
+16.03.2021 01.07.2021
 
 eingefügt
 
@@ -1977,9 +1851,7 @@ KB 20.03.2021
 
 § 8c
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 eingefügt
 
@@ -1987,9 +1859,7 @@ eingefügt
 
 § 8d
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 eingefügt
 
@@ -1997,9 +1867,7 @@ eingefügt
 
 § 8d Abs. 1
 
-07.12.2021
-
-01.01.2022
+07.12.2021 01.01.2022
 
 geändert
 
@@ -2007,19 +1875,23 @@ KB 11.12.2021
 
 § 8d Abs. 1
 
-22.10.2024
-
-01.01.2025
+22.10.2024 01.01.2025
 
 geändert
 
 KB 26.10.2024
 
+§ 8d Abs. 1
+
+16.09.2025 01.01.2026
+
+geändert
+
+KB 20.09.2025
+
 § 8d Abs. 1, Tabelle, ""
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 aufgehoben
 
@@ -2027,9 +1899,7 @@ KB 30.05.2015
 
 § 8d Abs. 1, Tabelle, "1"
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 aufgehoben
 
@@ -2037,9 +1907,7 @@ KB 30.05.2015
 
 § 8d Abs. 1, Tabelle, "2"
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 aufgehoben
 
@@ -2047,9 +1915,7 @@ KB 30.05.2015
 
 § 8d Abs. 1, Tabelle, "3"
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 aufgehoben
 
@@ -2057,9 +1923,7 @@ KB 30.05.2015
 
 § 8d Abs. 1, Tabelle, "4"
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 aufgehoben
 
@@ -2067,9 +1931,7 @@ KB 30.05.2015
 
 § 8d Abs. 1, Tabelle, "5"
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 aufgehoben
 
@@ -2077,9 +1939,7 @@ KB 30.05.2015
 
 § 8d Abs. 1, Tabelle, "6"
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 aufgehoben
 
@@ -2087,9 +1947,7 @@ KB 30.05.2015
 
 § 8d Abs. 1, Tabelle, "7"
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 aufgehoben
 
@@ -2097,9 +1955,7 @@ KB 30.05.2015
 
 § 8d Abs. 1, Tabelle, "8"
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 aufgehoben
 
@@ -2107,9 +1963,7 @@ KB 30.05.2015
 
 § 8d Abs. 1, Tabelle, "9"
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 aufgehoben
 
@@ -2117,9 +1971,7 @@ KB 30.05.2015
 
 § 8d Abs. 1, Tabelle, "10"
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 aufgehoben
 
@@ -2127,9 +1979,7 @@ KB 30.05.2015
 
 § 8d Abs. 1, Tabelle, "11"
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 aufgehoben
 
@@ -2137,9 +1987,7 @@ KB 30.05.2015
 
 § 8d Abs. 1, Tabelle, "12"
 
-26.05.2015
-
-31.05.2015
+26.05.2015 31.05.2015
 
 aufgehoben
 
@@ -2147,9 +1995,7 @@ KB 30.05.2015
 
 § 8d Abs. 2
 
-15.08.2017
-
-01.01.2018
+15.08.2017 01.01.2018
 
 geändert
 
@@ -2157,9 +2003,7 @@ KB 19.08.2017
 
 § 8d Abs. 2, Tabelle, "Behandlungspflege" / "erste Stunde"
 
-24.08.2021
-
-01.10.2021
+24.08.2021 01.10.2021
 
 geändert
 
@@ -2167,9 +2011,7 @@ KB 28.08.2021
 
 § 8d Abs. 2, Tabelle, "Behandlungspflege" / "ab zweiter Stunde"
 
-24.08.2021
-
-01.10.2021
+24.08.2021 01.10.2021
 
 geändert
 
@@ -2177,9 +2019,7 @@ KB 28.08.2021
 
 § 8d Abs. 2, Tabelle, "Grundpflege" / "erste Stunde"
 
-24.08.2021
-
-01.10.2021
+24.08.2021 01.10.2021
 
 geändert
 
@@ -2187,19 +2027,31 @@ KB 28.08.2021
 
 § 8d Abs. 2, Tabelle, "Grundpflege" / "ab zweiter Stunde"
 
-24.08.2021
-
-01.10.2021
+24.08.2021 01.10.2021
 
 geändert
 
 KB 28.08.2021
 
+§ 8d Abs. 2, Tabelle, "Grundpflege erbracht durch pflegende Angehörige"
+
+16.12.2025 01.01.2026
+
+eingefügt
+
+KB 20.12.2025
+
+§ 8dbis
+
+16.09.2025 01.01.2026
+
+eingefügt
+
+KB 20.09.2025
+
 § 8e
 
-23.11.2010
-
-01.01.2011
+23.11.2010 01.01.2011
 
 eingefügt
 
@@ -2207,45 +2059,17 @@ eingefügt
 
 § 8e Abs. 1
 
-02.04.2019
-
-01.01.2019
+02.04.2019 01.01.2019
 
 aufgehoben
 
 KB 06.04.2019
-
-§ 8e Abs. 2
-
-02.04.2019
-
-01.01.2019
-
-aufgehoben
-
-KB 06.04.2019
-
-§ 8f
-
-21.11.2017
-
-01.01.2018
-
-eingefügt
-
-KB 25.11.2017
-
-§ 11 Abs. 2
-
-20.12.2011
-
-01.01.2012
-
-geändert
-
--
 
 § 4a Abs. 2
+
+Inkrafttreten Änderung
+
+Fundstelle
 
 16
 
@@ -2256,17 +2080,37 @@ Element
 
 Beschluss
 
-Inkrafttreten
-
-Änderung
+Inkrafttreten Änderung
 
 Fundstelle
 
+§ 8e Abs. 2
+
+02.04.2019 01.01.2019
+
+aufgehoben
+
+KB 06.04.2019
+
+§ 8f
+
+21.11.2017 01.01.2018
+
+eingefügt
+
+KB 25.11.2017
+
+§ 11 Abs. 2
+
+20.12.2011 01.01.2012
+
+geändert
+
+-
+
 § 11 Abs. 3
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 aufgehoben
 
@@ -2274,9 +2118,7 @@ aufgehoben
 
 § 11a
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 eingefügt
 
@@ -2284,9 +2126,7 @@ eingefügt
 
 § 11b
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 eingefügt
 
@@ -2294,9 +2134,7 @@ eingefügt
 
 § 12
 
-29.04.2014
-
-01.07.2014
+29.04.2014 01.07.2014
 
 totalrevidiert
 
@@ -2304,9 +2142,7 @@ totalrevidiert
 
 § 12a
 
-29.10.2019
-
-01.01.2020
+29.10.2019 01.01.2020
 
 eingefügt
 
@@ -2314,9 +2150,7 @@ KB 02.11.2019
 
 § 13
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 aufgehoben
 
@@ -2324,9 +2158,7 @@ aufgehoben
 
 § 18 Abs. 2
 
-07.04.2020
-
-01.01.2021
+07.04.2020 01.01.2021
 
 aufgehoben
 
@@ -2334,19 +2166,15 @@ KB 11.04.2020
 
 § 18 Abs. 2
 
-07.04.2020
-
-01.01.2021
+07.04.2020 01.01.2021
 
 aufgehoben
 
 KB 11.04.2020
 
-§ 21 Abs. 1
+§ 21 Abs. 1bis
 
-16.10.2018
-
-01.07.2019
+16.10.2018 01.07.2019
 
 eingefügt
 
@@ -2354,9 +2182,7 @@ KB 22.06.2019
 
 § 22 Abs. 1
 
-15.08.2017
-
-01.01.2018
+15.08.2017 01.01.2018
 
 geändert
 
@@ -2364,9 +2190,7 @@ KB 19.08.2017
 
 § 22 Abs. 2
 
-16.10.2018
-
-01.07.2019
+16.10.2018 01.07.2019
 
 geändert
 
@@ -2374,9 +2198,7 @@ KB 22.06.2019
 
 Titel 4.
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 geändert
 
@@ -2384,9 +2206,7 @@ geändert
 
 § 25 Abs. 2
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 aufgehoben
 
@@ -2394,9 +2214,7 @@ aufgehoben
 
 § 26 Abs. 1
 
-20.12.2011
-
-01.01.2012
+20.12.2011 01.01.2012
 
 geändert
 
@@ -2404,9 +2222,7 @@ geändert
 
 § 26 Abs. 3
 
-29.04.2014
-
-01.07.2014
+29.04.2014 01.07.2014
 
 eingefügt
 
@@ -2414,9 +2230,7 @@ eingefügt
 
 § 26a Abs. 1
 
-29.04.2014
-
-01.07.2014
+29.04.2014 01.07.2014
 
 geändert
 
@@ -2424,9 +2238,7 @@ geändert
 
 § 26a Abs. 2
 
-19.10.2021
-
-01.01.2022
+19.10.2021 01.01.2022
 
 geändert
 
@@ -2434,9 +2246,7 @@ KB 23.10.2021
 
 § 26a Abs. 3
 
-29.04.2014
-
-01.07.2014
+29.04.2014 01.07.2014
 
 geändert
 
@@ -2444,9 +2254,7 @@ geändert
 
 § 29 Abs. 1
 
-22.10.2024
-
-01.01.2025
+22.10.2024 01.01.2025
 
 geändert
 
@@ -2454,9 +2262,7 @@ KB 26.10.2024
 
 § 30 Abs. 1
 
-22.10.2024
-
-01.01.2025
+22.10.2024 01.01.2025
 
 geändert
 
@@ -2464,9 +2270,7 @@ KB 26.10.2024
 
 § 30a
 
-22.10.2024
-
-01.01.2025
+22.10.2024 01.01.2025
 
 eingefügt
 
@@ -2474,55 +2278,45 @@ KB 26.10.2024
 
 Anhang 834.410 Anhang 1
 
-07.12.2021
+07.12.2021 01.01.2022
 
-01.01.2022
-
-Inhalt geändert
-
-KB 11.12.2021
+Inhalt geändert KB 11.12.2021
 
 Anhang 834.410 Anhang 1
 
-22.10.2024
+22.10.2024 01.01.2025
 
-01.01.2025
-
-Inhalt geändert
-
-KB 26.10.2024
+Inhalt geändert KB 26.10.2024
 
 Anhang 834.410 Anhang 2
 
-24.10.2023
+24.10.2023 01.01.2024
 
-01.01.2024
-
-Inhalt geändert
-
-KB 28.10.2023
+Inhalt geändert KB 28.10.2023
 
 Anhang 834.410 Anhang 2
 
-05.11.2024
+05.11.2024 01.01.2025
 
-01.01.2025
+Inhalt geändert KB 09.11.2024
 
-Inhalt geändert
+Anhang 834.410 Anhang 2
 
-KB 09.11.2024
+21.10.2025 01.01.2026
+
+Inhalt geändert KB 25.10.2025
 
 Anhang 834.410 Anhang 3
 
-22.03.2022
+22.03.2022 01.04.2022
 
-01.04.2022
+Inhalt geändert KB 26.03.2022
 
-Inhalt geändert
+Anhang 834.410 Anhang 3
 
-KB 26.03.2022
+09.12.2025 01.01.2026
 
-bis
+Inhalt geändert KB 13.12.2025
 
 17
 
@@ -2688,17 +2482,17 @@ Erwachsene
 
 01
 
-150
+157
 
-324
+329
 
-431
+444
 
-156
+163
 
-330
+335
 
-461
+474
 
 24‘375
 
@@ -2718,17 +2512,17 @@ Erwachsene
 
 02
 
-140
-
-303
-
-403
-
 146
 
-309
+308
 
-433
+415
+
+152
+
+314
+
+445
 
 25‘625
 
@@ -2748,17 +2542,17 @@ Erwachsene
 
 03
 
-131
-
-285
-
-374
-
 137
 
-291
+289
 
-404
+385
+
+143
+
+295
+
+415
 
 26‘875
 
@@ -2778,17 +2572,17 @@ Erwachsene
 
 04
 
-123
-
-262
-
-342
-
 129
 
-268
+266
 
-372
+352
+
+135
+
+272
+
+382
 
 28‘125
 
@@ -2808,17 +2602,17 @@ Erwachsene
 
 05
 
-119b
+124b
 
-243
+247
 
-316
+325
 
-125b
+130b
 
-249
+253
 
-346
+355
 
 29‘375
 
@@ -2838,17 +2632,17 @@ Erwachsene
 
 06
 
-119b
+124b
 
-228
+232
 
-288
+296
 
-125b
+130b
 
-234
+238
 
-318
+326
 
 30‘625
 
@@ -2868,25 +2662,21 @@ Erwachsene
 
 07
 
-119
+124
 
 b
 
-225
+229
 
 c
 
-258
+266
 
-125
+130b
 
-b
+235c
 
-231
-
-c
-
-288
+296
 
 31‘875
 
@@ -2906,17 +2696,17 @@ c
 
 08
 
-119b
+124b
 
-225c
+229c
 
-230
+237
 
-125b
+130b
 
-231c
+235c
 
-260
+267
 
 33‘125
 
@@ -2936,17 +2726,17 @@ c
 
 09
 
-119b
+124b
 
-225c
+229c
 
-204
+210
 
-125b
+130b
 
-231c
+235c
 
-234
+240
 
 34‘375
 
@@ -2966,25 +2756,21 @@ c
 
 10
 
-119
+124
 
 b
 
-225
+229
 
 c
 
-174
+179
 
-125
+130b
 
-b
+235c
 
-231
-
-c
-
-204
+209
 
 35‘625
 
@@ -3004,17 +2790,17 @@ c
 
 11
 
-119b
+124b
 
-225c
+229c
 
-144
+148
 
-125b
+130b
 
-231c
+235c
 
-174
+178
 
 36‘875
 
@@ -3034,17 +2820,17 @@ c
 
 12
 
-119b
+124b
 
-225c
+229c
 
-115
+118
 
-125b
+130b
 
-231c
+235c
 
-145
+148
 
 38‘125
 
@@ -3064,23 +2850,21 @@ c
 
 13
 
-119
+124
 
 b
 
-225
+229
 
 c
 
-88
+91
 
-125
+130b
 
-b
+235c
 
-231c
-
-118
+121
 
 39‘375
 
@@ -3100,17 +2884,21 @@ b
 
 14
 
-119b
+124
 
-225c
+b
 
-59
+229
 
-125b
+c
 
-231c
+61
 
-89
+130b
+
+235c
+
+91
 
 40‘625
 
@@ -3130,17 +2918,17 @@ b
 
 15
 
-119b
+124b
 
-225c
+229c
 
-42
+43
 
-125b
+130b
 
-231c
+235c
 
-72
+73
 
 41‘875
 
@@ -3160,25 +2948,21 @@ b
 
 16
 
-119
+124
 
 b
 
-225
+229
 
 c
 
-36
+37
 
-125
+130b
 
-b
+235c
 
-231
-
-c
-
-66
+67
 
 43‘125
 
@@ -3198,17 +2982,21 @@ c
 
 17
 
-119b
+124
 
-225c
+b
 
-32
+229
 
-125b
+c
 
-231c
+33
 
-62
+130b
+
+235c
+
+63
 
 44‘375
 
@@ -3228,17 +3016,17 @@ c
 
 18
 
-119b
+124b
 
-225c
+229c
 
-29
+30
 
-125b
+130b
 
-231c
+235c
 
-59
+60
 
 45‘625
 
@@ -3258,25 +3046,21 @@ c
 
 19
 
-119
+124
 
 b
 
-225
+229
 
 c
 
-25
+26
 
-125
+130b
 
-b
+235c
 
-231
-
-c
-
-55
+56
 
 46‘875
 
@@ -3296,25 +3080,21 @@ c
 
 20
 
-119
+124
 
 b
 
-225
+229
 
 c
 
-22
+23
 
-125
+130b
 
-b
+235c
 
-231
-
-c
-
-52
+53
 
 48‘125
 
@@ -3334,17 +3114,17 @@ c
 
 21
 
-119b
+124b
 
-225c
+229c
 
-19
+20
 
-125b
+130b
 
-231c
+235c
 
-49
+50
 
 49‘375
 
@@ -3370,35 +3150,29 @@ c
 
 17
 
-b
+124b
 
-c
+229c
 
 26
 
-119
+124
 
-225
-
-119
-
-225
+229
 
 PH = Personenhaushalt
 a
 = unabhängig davon ob in Ausbildung oder nicht.
 b
 = mind. 80 % der Richtprämie. Richtprämie = 90 % der kantonalen Durchschnittsprämie der jeweiligen
-Personenkategorie gemäss Tabelle 1.
+Personenkategorie gemäss T 1.
 c
 = mind. 50 % der Richtprämie. Richtprämie = 90 % der kantonalen Durchschnittsprämie der jeweiligen
-Personenkategorie gemäss Tabelle 1.
+Personenkategorie gemäss T 1.
 
 1)
 
-Anhang in der Fassung des RRB vom 5. 11. 2024 (in Kraft seit 01. 01. 2024).
-
-1
+Anhang in der Fassung vom 21. Oktober 2025 (KB 25.10.2025)
 
 Krankenversicherung: Verordnung
 
@@ -3406,1157 +3180,9 @@ Anhang 3 834.410
 
 Anhang 3
 Liste ambulant durchzuführender Untersuchungen und Behandlungen 1)
-Gültig ab 1. April 2022
+Gültig ab 1. Januar 2026
+Die Liste der ambulant durchzuführenden Untersuchungen und Behandlungen richtet sich nach Anhang 1a der Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV; SR 832.112.31).
 
-1)
-
-Ziffer
-
-Kategorie/
-CHOP
-Bezeichnung
-2022
+1) Fassung vom 9.12.2025, in Kraft seit 1.1.2026 (KB 13.12.2025)
 
 1
-
-Augen
-
-1.1
-
-Katarakt
-Z13.11
-
-Intrakapsuläre Extraktion der Linse durch inferioren temporalen Zugang
-
-Z13.19
-
-Intrakapsuläre Extraktion der Linse, sonstige
-
-Z13.2
-
-Extrakapsuläre Extraktion der Linse durch lineares Extraktionsverfahren
-
-Z13.3
-
-Extrakapsuläre Extraktion der Linse durch einfaches Aspirations- (und Irrigations-) Verfahren
-
-Z13.4
-
-Extrakapsuläre Extraktion der Linse durch Fragmentations- und Aspirationsverfahren
-
-Z13.41
-
-Phakoemulsifikation und Aspiration eines Katarakts
-
-Z13.42
-
-Mechanische Phakofragmentation und Aspiration eines Katarakts durch
-posterioren Zugang
-
-Z13.43
-
-Mechanische Phakofragmentation und andere Aspiration eines Katarakts
-
-Z13.51
-
-Extrakapsuläre Extraktion der Linse durch inferioren
-temporalen Zugang
-
-Z13.59
-
-Sonstige extrakapsuläre Extraktion der Linse, sonstige
-
-Z13.64
-
-Diszision einer Sekundärmembran [nach Katarakt]
-
-Z13.65
-
-Exzision einer Sekundärmembran [nach Katarakt]
-
-Z13.66
-
-Mechanische Fragmentation einer Sekundärmembran [nach Katarakt]
-
-Z13.69
-
-Sonstige Kataraktextraktion, sonstige
-
-Fassung vom 22. 3. 2022, in Kraft seit 1. 4. 2022 (KB 26. 3. 2022)
-
-1
-
-Krankenversicherung: Verordnung
-
-Ziffer
-
-Kategorie/
-CHOP
-Bezeichnung
-2022
-
-2.
-
-Bewegungsapparat
-
-2.1
-
-Handchirurgie
-
-Anhang 3 834.410
-
-Z04.43.00
-
-Entlastung am Karpaltunnel, nicht näher bezeichnet
-
-Z04.43.10
-
-Entlastung am Karpaltunnel, endoskopisch
-
-Z04.43.99
-
-Entlastung am Karpaltunnel, sonstige
-
-Z04.49.13
-
-Sonstige Dekompression oder Lösung von Adhäsionen an Nerven der Hand
-
-Z80.23.10
-
-Diagnostische Arthroskopie des Handgelenkes
-
-Z80.23.99
-
-Arthroskopie des Handgelenks, sonstige
-
-Z80.24
-
-Arthroskopie von Hand und Finger
-
-Z80.34.00
-
-Gelenkbiopsie an Hand und Finger, nicht näher bezeichnet
-
-Z80.34.10
-
-Perkutane (Nadel-) Biopsie an Hand und Finger
-
-Z80.34.20
-
-Arthroskopische Gelenkbiopsie an Hand und Finger
-
-Z80.34.30
-
-Offene Gelenkbiopsie an Hand und Finger
-
-Z80.34.99
-
-Gelenkbiopsie an Hand und Finger, sonstige
-
-Z80.44.99
-
-Durchtrennung von Gelenkkapsel, Ligament oder Knorpel an Hand und Fingern, sonstige
-
-Z80.74.00
-
-Synovektomie an Hand und Finger, nicht näher bezeichnet
-
-Z80.74.10
-
-Synovektomie an Hand und Finger
-
-Z80.74.99
-
-Synovektomie an Hand und Finger, sonstige
-
-Z80.83.00
-
-Sonstige lokale Exzision oder Destruktion einer Gelenksläsion am Handgelenk, nicht näher bezeichnet
-
-Z80.83.10
-
-Arthroskopische lokale Exzision oder Destruktion einer Gelenksläsion am
-Handgelenk
-
-Z80.83.11
-
-Débridement am Handgelenk
-
-Z80.83.12
-
-Zystenexstirpation am Handgelenk
-
-Z80.83.99
-
-Sonstige lokale Exzision oder Destruktion einer Gelenksläsion am Handgelenk, sonstige
-2
-
-Krankenversicherung: Verordnung
-
-Ziffer
-
-2.2
-
-Anhang 3 834.410
-
-Kategorie/
-CHOP
-Bezeichnung
-2022
-Z80.84.00
-
-Sonstige lokale Exzision oder Destruktion einer Gelenksläsion an Hand und
-Finger, nicht näher bezeichnet
-
-Z80.84.10
-
-Débridement an Gelenken der Handwurzel
-
-Z80.84.20
-
-Débridement an sonstigen Gelenken der Hand und Finger
-
-Z80.84.99
-
-Sonstige lokale Exzision oder Destruktion einer Gelenksläsion an Hand und
-Finger, sonstige
-
-Z80.93.00
-
-Sonstige Exzision am Handgelenk, nicht näher bezeichnet
-
-Z80.93.10
-
-Arthroskopische Exzision am Handgelenk
-
-Z80.93.11
-
-Entnahme eines Knorpeltransplantates am Handgelenk
-
-Z80.93.12
-
-Resektion des Discus triangularis am Handgelenk
-
-Z80.93.99
-
-Sonstige Exzision am Handgelenk, sonstige
-
-Z80.94
-
-Sonstige Exzision an Hand- und Fingergelenk
-
-Z82.21
-
-Exzision einer Läsion an einer Sehnenscheide der Hand
-
-Z82.35.00
-
-Sonstige Fasziektomie der Hand, n.n.bez.
-
-Z82.35.10
-
-Fasziektomie der Hohlhand
-
-Z82.35.11
-
-Fasziektomie der Hand und Finger mit Neurolyse
-
-Z82.35.12
-
-Fasziektomie der Hand und Finger mit Neurolyse und Arteriolyse
-
-Z82.35.13
-
-Fasziektomie der Hand und Finger mit Arthrolyse
-
-Z82.35.99
-
-Sonstige Fasziektomie der Hand, sonstige
-
-Z86.2A.16
-
-Chirurgisches Débridement, kleinflächig, an der Hand
-
-Z86.2B.16
-
-Débridement, kleinflächig, an der Hand
-
-Z86.2B.26
-
-Débridement, grossflächig, an der Hand
-
-Fusschirurgie (exkl. Hallux valgus)
-Z77.54
-
-Resektion oder Korrekturosteotomie bei Digitus quintus varus
-
-Z77.56
-
-Plastische Rekonstruktion bei Hammerzehe
-
-3
-
-Krankenversicherung: Verordnung
-
-Ziffer
-
-2.3
-
-Anhang 3 834.410
-
-Kategorie/
-CHOP
-Bezeichnung
-2022
-Z77.89.40
-
-Sonstige partielle Knochenresektion an Phalangen des Fusses
-
-Z77.99.40
-
-Totale Knochenresektionen an Phalangen des Fusses
-
-Osteosynthesematerialentfernungen
-Z78.60.08
-
-Entfernung eines internen Verlängerungs- oder Knochentransportsystems
-(motorisiert / nicht-motorisiert), jede Lokalisation
-
-Z78.60.99
-
-Knochenimplantatentfernung, ohne Angabe der Lokalisation, sonstige
-
-Z78.61.00
-
-Knochenimplantatentfernung an Skapula, Klavikula, Rippen und Sternum,
-nicht näher bezeichnet
-
-Z78.61.01
-
-Knochenimplantatentfernung an Skapula und Klavikula, Draht, intramedullärer Draht, Schraube, Zuggurtung/Cerclage, Platte, winkelstabile Platte, Fixateur externe, Blount-Klammern
-
-Z78.61.05
-
-Knochenimplantatentfernung an Skapula, Klavikula, Rippen und Sternum,
-Entfernung eines Knochen-(teil)ersatzes an Skapula, Klavikula, Rippen und
-Sternum
-
-Z78.61.08
-
-Knochenimplantatentfernung an Skapula und Klavikula, sonstiges Osteosynthesematerial
-
-Z78.61.11
-
-Knochenimplantatentfernung an Rippen und Sternum
-
-Z78.61.99
-
-Knochenimplantatentfernung an Skapula, Klavikula, Rippen und Sternum,
-sonstige
-
-Z78.63.00
-
-Knochenimplantatentfernung an Radius und Ulna, nicht näher bezeichnet
-
-Z78.63.01
-
-Knochenimplantatentfernung an Radius und Ulna, (intramedullärer) Draht,
-Schraube, Zuggurtung / Cerclage, (winkelstabile) Platte, Winkelplatte / Kondylenplatte, Marknagel, Verriegelungsnagel, Transfixationsnagel, Fixateur externe, Ringfixateur, (Blount-) Klammern
-
-Z78.63.05
-
-Knochenimplantatentfernung an Radius und Ulna, Entfernung eines Knochen(teil)ersatzes an Radius und Ulna
-
-Z78.63.08
-
-Knochenimplantatentfernung an Radius und Ulna (proximal / Schaft / distal),
-sonstiges
-
-Z78.63.99
-
-Knochenimplantatentfernung an Radius und Ulna, sonstige
-
-Z78.64.00
-
-Knochenimplantatentfernung an Karpalia und Metakarpalia, nicht näher bezeichnet
-
-Z78.64.01
-
-Knochenimplantatentfernung an Karpalia und Metakarpalia, (intramedullärer)
-Draht, Schraube, Zuggurtung / Cerclage, (winkelstabile) Platte, Fixateur externe, Ringfixateur, (Blount-)Klammern
-
-Z78.64.05
-
-Knochenimplantatentfernung an Karpalia und Metakarpalia, Entfernung eines
-Knochen(teil)ersatzes an Karpalia und Metakarpalia
-
-Z78.64.08
-
-Knochenimplantatentfernung an Karpalia und Metakarpalia, sonstiges Osteosynthesematerial
-4
-
-Krankenversicherung: Verordnung
-
-Ziffer
-
-Anhang 3 834.410
-
-Kategorie/
-CHOP
-Bezeichnung
-2022
-Z78.64.99
-
-Knochenimplantatentfernung an Karpalia und Metakarpalia, sonstige
-
-Z78.66.00
-
-Knochenimplantatentfernung an der Patella, nicht näher bezeichnet
-
-Z78.66.01
-
-Knochenimplantatentfernung an der Patella, (intramedullärer) Draht,
-Schraube, Zuggurtung / Cerclage, Fixateur externe, (Blount-) Klammern
-
-Z78.66.08
-
-Knochenimplantatentfernung an der Patella, sonstiges Osteosynthesematerial
-
-Z78.66.99
-
-Knochenimplantatentfernung an der Patella, sonstige
-
-Z78.67.00
-
-Knochenimplantatentfernung an Tibia und Fibula, nicht näher bezeichnet
-
-Z78.67.01
-
-Knochenimplantatentfernung an Tibia und Fibula, (intramedullärer) Draht,
-Schraube, Zuggurtung / Cerclage, Fixateur externe, Ringfixateur, (Blount-)
-Klammern
-
-Z78.67.05
-
-Knochenimplantatentfernung an Tibia und Fibula, Entfernung eines Knochen(teil)ersatzes an Tibia und Fibula
-
-Z78.67.13
-
-Knochenimplantatentfernung an der Tibia, dynamische Kompressionsschraube
-
-Z78.67.21
-
-Knochenimplantatentfernung an der Fibula, (winkelstabile) Platte
-
-Z78.67.22
-
-Knochenimplantatentfernung an der Fibula, Marknagel, Verriegelungsnagel,
-Transfixationsnagel
-
-Z78.67.28
-
-Knochenimplantatentfernung an Tibia und Fibula, sonstiges Osteosynthesematerial
-
-Z78.67.99
-
-Knochenimplantatentfernung an Tibia und Fibula, sonstige
-
-Z78.68.00
-
-Knochenimplantatentfernung an Tarsalia und Metatarsalia, nicht näher bezeichnet
-
-Z78.68.01
-
-Knochenimplantatentfernung an Tarsalia und Metatarsalia, (intramedullärer)
-Draht, Schraube, Zuggurtung/Cerclage, winkelstabile) Platte, Fixateur externe, Ringfixateur, (Blount-)Klammern
-
-Z78.68.06
-
-Knochenimplantatentfernung an Tarsalia und Metatarsalia, Entfernung eines
-Knochen(teil)ersatzes an sonstigen Tarsalia und Metatarsalia
-
-Z78.68.08
-
-Knochenimplantatentfernung an Tarsalia und Metatarsalia, sonstiges Osteosynthesematerial
-
-Z78.68.99
-
-Knochenimplantatentfernung an Tarsalia und Metatarsalia, sonstige
-
-Z78.69.00
-
-Knochenimplantatentfernung an anderen näher bezeichneten Knochen, ausser
-Gesichtsschädelknochen, nicht näher bezeichnet
-
-Z78.69.11
-
-Knochenimplantatentfernung an Phalangen der Hand, (intramedullärer) Draht,
-Schraube, Zuggurtung/
-Cerclage, (winkelstabile) Platte, Fixateur externe, (Blount-)Klammern
-
-5
-
-Krankenversicherung: Verordnung
-
-Ziffer
-
-2.4
-
-Anhang 3 834.410
-
-Kategorie/
-CHOP
-Bezeichnung
-2022
-Z78.69.15
-
-Knochenimplantatentfernung an anderen näher bezeichneten Knochen, ausser
-Gesichtsschädelknochen, Entfernung eines Knochen(teil)ersatzes an Phalangen der Hand
-
-Z78.69.18
-
-Knochenimplantatentfernung an Phalangen der Hand, sonstiges Osteosynthesematerial
-
-Z78.69.31
-
-Knochenimplantatentfernung an Talus und Kalkaneus, (intramedullärer)
-Draht, Schraube, Zuggurtung/Cerclage, (winkelstabile) Platte, Fixateur externe, Ringfixateur, (Blount-)Klammern
-
-Z78.69.38
-
-Knochenimplantatentfernung an Talus und Kalkaneus, sonstiges Osteosynthesematerial
-
-Z78.69.41
-
-Knochenimplantatentfernung an Phalangen des Fusses, (intramedullärer)
-Draht, Schraube, Zuggurtung/
-Cerclage, (winkelstabile) Platte, Fixateur externe, (Blount-)Klammern
-
-Z78.69.45
-
-Knochenimplantatentfernung an anderen näher bezeichneten Knochen, ausser
-Gesichtsschädelknochen, Entfernung eines Knochen(teil)ersatzes an Phalangen des Fusses
-
-Z78.69.48
-
-Knochenimplantatentfernung an Phalangen des Fusses, sonstiges Osteosynthesematerial
-
-Z78.69.51
-
-Knochenimplantatentfernung an anderen näher bezeichneten Knochen, Draht,
-Zuggurtung/Cerclage, Blount-Klammern
-
-Z78.69.71
-
-Arthroskopische Entfernung von Osteosynthesematerial
-
-Kniearthroskopien inkl. Eingriffe am Meniskus
-Z80.26.00
-
-Arthroskopie des Knies, nicht näher bezeichnet
-
-Z80.26.10
-
-Diagnostische Arthroskopie des Knies
-
-Z80.26.99
-
-Arthroskopie des Knies, sonstige
-
-Z80.6X.00
-
-Meniskektomie am Knie, nicht näher bezeichnet
-
-Z80.6X.10
-
-Meniskektomie am Knie, arthroskopisch, partiell
-
-Z80.6X.11
-
-Meniskektomie am Knie, arthroskopisch, total
-
-Z80.6X.99
-
-Meniskektomie am Knie, sonstige
-
-Z80.86.11
-
-Débridement am Kniegelenk
-
-Z80.86.13
-
-Exzision eines Meniskusganglions am Kniegelenk
-
-Z81.47.22
-
-Knorpelglättung am Kniegelenk, arthroskopisch
-
-6
-
-Krankenversicherung: Verordnung
-
-Ziffer
-
-Kategorie/
-CHOP
-Bezeichnung
-2022
-
-3.
-
-Kardiologie
-
-3.1
-
-Kardiologische Untersuchungsverfahren
-
-3.2
-
-Anhang 3 834.410
-
-Z37.20.00
-
-Nicht-invasive programmierte elektrische Stimulation (NIPS), nicht näher bezeichnet
-
-Z37.20.11
-
-Herz Testen bei implantiertem Schrittmacher, mit Arrhythmieninduktion
-
-Z37.20.12
-
-Herz Testen bei implantiertem Schrittmacher mit der Möglichkeit der Fernüberwachung
-
-Z37.20.13
-
-Herz Testen bei implantiertem Kardioverter/Defribrillator (ICD) mit Arrhythmieninduktion
-
-Z37.20.22
-
-Herz Testen bei implantiertem Kardioverter/Defribrillator (ICD) mit der Möglichkeit der Fernüberwachung
-
-Z37.20.99
-
-Nicht-invasive programmierte elektrische Stimulation (NIPS), sonstige
-
-Z37.21
-
-Rechtsherzkatheter
-
-Z37.22
-
-Linksherzkatheter
-
-Z37.22
-
-Kombinierter Rechts- und Linksherzkatheter
-
-Z88.50
-
-Angiokardiographie, nicht näher bezeichnet
-
-Z88.51
-
-Angiokardiographie der Vv. cavae
-
-Z88.52
-
-Angiokardiographie von Strukturen des rechten Herzens
-
-Z88.53
-
-Angiokardiographie von Strukturen des linken Herzens
-
-Z88.54
-
-Kombinierte Angiokardiographie des rechten und linken Herzens
-
-Z88.55
-
-Koronare Arteriographie mit einem einzigen Katheter
-
-Z88.56
-
-Koronare Arteriographie mit zwei Kathetern
-
-Z88.57
-
-Sonstige und nicht näher bezeichnete koronare Arteriographie
-
-Z88.58
-
-Negativ-Kontrast Radiographie des Herzens
-
-Herzschrittmacher inkl. Wechsel
-Z37.8A.00
-
-Implantation eines permanenten Herzschrittmachers, nicht näher bezeichnet
-
-Z37.8A.11
-
-Implantation eines Einkammer-Schrittmachers
-7
-
-Krankenversicherung: Verordnung
-
-Ziffer
-
-Anhang 3 834.410
-
-Kategorie/
-CHOP
-Bezeichnung
-2022
-Z37.8A.21
-
-Implantation eines Zweikammer-Schrittmachers, ohne antitachykarde Stimulation
-
-Z37.8A.22
-
-Implantation eines Zweikammer-Schrittmachers, mit antitachykarde Stimulation
-
-Z37.8A.31
-
-Implantation eines Resynchronisationsherzschrittmachers (CRT-P)
-
-Z37.8A.99
-
-Implantation eines permanenten Herzschrittmachers, sonstige
-
-Z37.8C
-
-Implantation eines Ereignisrekorders
-
-Z37.8D
-
-Entfernen eines Ereignisrekorders
-
-4.
-
-Gefässe
-
-4.1
-
-Varizen der unteren Extremität
-Z38.50
-
-Ligatur und Stripping von Varizen, Lokalisation nicht näher bezeichnet
-
-Z38.59.00
-
-Ligatur und Stripping von Varizen der unteren Extremität, nicht näher bezeichnet
-
-Z38.59.10
-
-Ligatur, Exzision und Stripping von Varizen und Vv. perforantes der unteren
-Extremität (als selbstständiger Eingriff)
-
-Z38.59.20
-exkl. beid- Crossektomie und Stripping von Varizen der unteren Extremität, nicht näher
-seitiger Ein- bezeichnet
-griff
-Z38.59.21
-exkl. beidCrossektomie und Stripping, V. saphena magna
-seitiger Eingriff
-Z38.59.22
-exkl. beidCrossektomie und Stripping, V. saphena parva
-seitiger Eingriff
-Z38.59.30
-exkl. beid(Isolierte) Crossektomie, nicht näher bezeichnet
-seitiger Eingriff
-Z38.59.31
-exkl. beid(Isolierte) Crossektomie, V. saphena magna
-seitiger Eingriff
-Z38.59.32
-
-(Isolierte) Crossektomie, V. saphena parva
-
-8
-
-Krankenversicherung: Verordnung
-
-Ziffer
-
-Anhang 3 834.410
-
-Kategorie/
-CHOP
-Bezeichnung
-2022
-exkl. beidseitiger Eingriff
-
-4.2
-
-Z38.59.40
-
-Lokale Lasertherapie von Varizen
-
-Z38.59.50
-
-Endoluminale Therapie von Varizen
-
-Z38.59.51
-
-Endovenöse Lasertherapie von Varizen [EVLT]
-
-Z38.59.52
-
-Endovenöse Radiofrequenzablation von Varizen
-
-Z38.59.59
-
-Endoluminale Therapie von Varizen, sonstige
-
-Z38.59.99
-
-Ligatur und Stripping von Varizen der unteren Extremität, sonstige
-
-Z38.69
-
-Sonstige Exzision von Venen der unteren Extremität
-
-Perkutane transluminale Angioplastik inkl. Ballondilatation, i.d.R. exkl. Zugang mittels einer Schleuse >6F
-Z39.50.00
-
-Angioplastik oder Atherektomie an sonstigem(n) Nicht-Herzkranzgefäss(en),
-nicht näher bezeichnet
-
-Z39.50.10
-
-Angioplastik oder Atherektomie an sonstigem(n) Nicht-Herzkranzgefäss(en)
-mit Ballon, nicht näher bezeichnet
-
-Z39.50.11
-
-Angioplastik oder Atherektomie an sonstigem(n) Nicht-Herzkranzgefäss(en),
-mit einfacher Ballon
-
-Z39.50.12
-
-Angioplastik oder Atherektomie an sonstigem(n) Nicht-Herzkranzgefäss(en),
-mit cutting Ballon
-
-Z39.50.13
-
-Angioplastik oder Atherektomie an sonstigem(n) Nicht-Herzkranzgefäss(en),
-mit Kryoplastie-Ballon
-
-Z39.50.14
-
-Angioplastik oder Atherektomie an sonstigem(n) Nicht-Herzkranzgefäss(en),
-mit Drug eluting Ballon
-
-Z39.50.19
-
-Angioplastik oder Atherektomie an sonstigem(n) Nicht-Herzkranzgefäss(en),
-mit sonstiger Ballon
-
-Z39.50.20
-
-Angioplastik Blade-Laserangioplastie an sonstigem(n) Nicht-Herzkranzgefäss(en)
-
-Z39.50.99
-
-Angioplastik oder Atherektomie an sonstigem(n) Nicht-Herzkranzgefäss(en),
-sonstige
-
-5.
-
-Chirurgie
-
-5.1
-
-Hämorrhoiden
-Z49.40
-
-Eingriffe an Hämorrhoiden, nicht näher bezeichnet
-
-Z49.41
-
-Reposition von Hämorrhoiden
-9
-
-Krankenversicherung: Verordnung
-
-Ziffer
-
-5.2
-
-Kategorie/
-CHOP
-Bezeichnung
-2022
-Z49.42
-
-Injektion in Hämorrhoiden
-
-Z49.43
-
-Kauterisierung von Hämorrhoiden
-
-Z49.44
-
-Destruktion von Hämorrhoiden durch Kryotherapie
-
-Z49.45
-
-Ligatur von Hämorrhoiden
-
-Z49.46.00
-
-Exzision von Hämorrhoiden, nicht näher bezeichnet
-
-Z49.46.10
-
-Exzision von Hämorrhoiden, Stapler-Hämorrhoidopexie
-
-Z49.46.11
-
-Exzision von Hämorrhoiden, Ligatur einer A. haemorrhoidalis
-
-Z49.46.12
-
-Exzision von Hämorrhoiden mit plastischer Rekonstruktion
-
-Z49.46.99
-
-Exzision von Hämorrhoiden, sonstige
-
-Z49.47
-
-Evakuation thrombosierter Hämorrhoiden
-
-Z49.49
-
-Eingriffe an Hämorrhoiden, sonstige
-
-Inguinalhernien exkl. beidseitiger Eingriff und exkl. Eingriffe bei Rezidivhernien
-Z53.00
-
-Operation einer Inguinalhernie, nicht näher bezeichnet
-
-Z53.06.11
-
-Operation einer Inguinalhernie, offen
-chirurgisch, ohne Implantation von Membranen oder Netzen
-
-Z53.06.21
-
-Operation einer Inguinalhernie, offen
-chirurgisch, mit Implantation von Membranen und Netzen
-
-Z53.07.11
-
-Operation einer Inguinalhernie, laparoskopisch,
-ohne Implantation von Membranen oder Netzen
-
-Z53.07.21
-
-Operation einer Inguinalhernie, laparoskopisch,
-mit Implantation von Membranen und Netzen
-
-Z53.09
-5.3
-
-Operation einer Inguinalhernie, sonstige
-
-Zirkumzision
-Z64.0
-
-5.4
-
-Anhang 3 834.410
-
-Zirkumzision
-
-Eingriffe bei Analfistel
-Z49.11
-
-Anale Fistulotomie
-
-Z49.12
-
-Anale Fistulektomie
-10
-
-Krankenversicherung: Verordnung
-
-Ziffer
-
-Kategorie/
-CHOP
-Bezeichnung
-2022
-
-5.5
-
-Eingriffe bei Umbilikalhernie (Nabelhernie)
-Z53.40
-
-Operation einer Umbilikalhernie, n.n.bez.
-
-Z53.42.11
-
-Operation einer Umbilikalhernie, offen chirurgisch, ohne Implantation von
-Membranen oder Netzen
-
-Z53.49
-
-Operation einer Umbilikalhernie, sonstige
-
-6.
-
-Gynäkologie
-
-6.1
-
-Eingriffe an der Zervix
-
-6.2
-
-Anhang 3 834.410
-
-Z67.0
-
-Dilatation des Zervixkanals
-
-Z67.11
-
-Endozervikale Biopsie
-
-Z67.12
-
-Sonstige zervikale Biopsie
-
-Z67.19
-
-Diagnostische Massnahmen an der Zervix, sonstige
-
-Z67.2
-
-Konisation der Zervix
-
-Z67.31
-
-Marsupialisation einer Zervixzyste
-
-Z67.32
-
-Destruktion einer Läsion an der Zervix durch Kauterisation
-
-Z67.33
-
-Destruktion einer Läsion an der Zervix durch Kryochirurgie
-
-Z67.34
-
-Destruktion von Läsion oder Gewebe an der Zervix durch Elektrokoagulation
-
-Z67.35
-
-Destruktion von Läsion oder Gewebe an der Zervix durch Laserkoagulation
-
-Z67.39
-
-Sonstige Exzision oder Destruktion von Läsion oder Gewebe an der Zervix,
-sonstige
-
-Eingriffe am Uterus
-Z68.11
-
-Digitale Untersuchung des Uterus
-
-Z68.12.00
-
-Diagnostische Endoskopie an Uterus und uterinem Halteapparat, nicht näher
-bezeichnet
-
-Z68.12.10
-
-Hysteroskopie, nicht näher bezeichnet
-
-Z68.12.11
-
-Diagnostische Hysteroskopie
-
-Z68.12.12
-
-Diagnostische Hysterosalpingoskopie
-
-11
-
-Krankenversicherung: Verordnung
-
-Ziffer
-
-Anhang 3 834.410
-
-Kategorie/
-CHOP
-Bezeichnung
-2022
-Z68.12.19
-
-Hysteroskopie, sonstige
-
-Z68.12.99
-
-Diagnostische Endoskopie an Uterus und uterinem Halteapparat, sonstige
-
-Z68.15
-
-Geschlossene Biopsie an den uterinen Ligamenten
-
-Z68.16
-
-Geschlossene Biopsie am Uterus
-
-Z69.02
-exklusive
-im Anschluss an
-eine Geburt
-
-Dilatation und Curettage im Anschluss an Geburt oder Abort
-
-Z69.09
-
-Dilatation und Curettage am Uterus, sonstige
-
-Z69.52
-exklusive
-im Anschluss an
-eine Geburt
-
-Aspirationscurettage im Anschluss an Geburt oder Abort
-
-Z69.59
-
-Aspirationscurettage am Uterus, sonstige
-
-7.
-
-Urologie
-
-7.1
-
-Extrakorporelle Stosswellenlithotripsie (ESWL)
-Z98.51
-
-Extrakorporelle Stosswellen-Lithotripsie [ESWL] von Niere, Ureter und/oder
-Blase
-
-8.
-
-HNO
-
-8.1
-
-Tonsillotomie und Adenoidektomie
-Z28.2X.10
-
-Partielle Resektion der Tonsille [Tonsillotomie] ohne Adenoidektomie
-
-Z28.6
-
-Adenoidektomie ohne Tonsillektomie
-
-12
