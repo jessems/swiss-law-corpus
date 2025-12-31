@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.223"
 title: "Verordnung des Regierungsrates zur Besoldungsverordnung"
 lang: "de"
-version: "2025-10-01"
-source: "https://www.lexfind.ch/tolv/255777/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257454/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18323"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zur
 Besoldungsverordnung (RRV BesVO)
-vom 21. September 1999 (Stand 1. Oktober 2025)
+vom 21. September 1999 (Stand 1. Januar 2026)
 
 1. Vollzug der Allgemeinen Bestimmungen der
 Besoldungsverordnung
@@ -347,11 +347,11 @@ gemäss § 24 ausbezahlt. Die geleistete Arbeitszeit kann kompensiert werden.
 
 8
 
-Indexstand 101.8 Punkte (Basis Mai 1993=100); Stand 1. Januar 2025: Fr. 7.23
-Indexstand 101.8 Punkte (Basis Mai 1993=100); Stand 1. Januar 2025: Fr. 4.34
-Indexstand 101.8 Punkte (Basis Mai 1993=100); Stand 1. Januar 2025: Fr. 2.89
-Indexstand 101.8 Punkte (Basis Mai 1993=100); Stand 1. Januar 2025: Fr. 40.90
-Indexstand 101.8 Punkte (Basis Mai 1993=100); Stand 1. Januar 2025: Fr. 81.80
+Indexstand 101.8 Punkte (Basis Mai 1993=100); Stand 1. Januar 2026: Fr. 7.25
+Indexstand 101.8 Punkte (Basis Mai 1993=100); Stand 1. Januar 2026: Fr. 4.35
+Indexstand 101.8 Punkte (Basis Mai 1993=100); Stand 1. Januar 2026: Fr. 2.90
+Indexstand 101.8 Punkte (Basis Mai 1993=100); Stand 1. Januar 2026: Fr. 41.05
+Indexstand 101.8 Punkte (Basis Mai 1993=100); Stand 1. Januar 2026: Fr. 82
 
 RRV BesVO
 
@@ -361,12 +361,24 @@ Für das Zeughauspersonal gelten bezüglich des vom Bund angeordneten Bereitscha
 5
 
 § 28
-Inkonvenienzzulagen Polizei
-1 Für die Abgeltung von Erreichbarkeit, Verfügbarkeit und Dienstleistungen ausserhalb der ordentlichen Arbeitszeiten, für Überzeitdienstleistungen, für Dienstleistungen, die mit besonderen Gefährdungen oder anderen Unannehmlichkeiten verbunden
-sind, erhalten Polizeibeamtinnen und Polizeibeamte eine Entschädigung.
-2 Die Inkonvenienzentschädigung beträgt jährlich höchstens Fr. 8'0003) für im Aussendienst und Fr. 7'5004) für im Fachdienst tätige Personen.
-3 Das Departement für Justiz und Sicherheit legt die anteilsmässige Zusammensetzung dieser Entschädigung fest.
-4 Das Polizeikommando ordnet die Anteile den Stellen und Personen zu und überprüft diese Anordnung jährlich.
+Inkonvenienzzulagen Kantonspolizei *
+1 Die Kantonspolizei ist anspruchsberechtigte Verwaltungseinheit im Sinne von § 25
+Abs. 1. Der Anspruch gilt nur für Polizistinnen und Polizisten gemäss § 19 der Polizeiverordnung (PolV) und für Zivilangestellte mit polizeilichen Aufgaben gemäss
+§ 21 Abs. 1 Ziff. 3 PolV. *
+1bis Die Inkonvenienzzulagen setzen sich grundsätzlich aus einem variablen und einem pauschalen Anteil zusammen. *
+2 Die variablen Zulagen richten sich nach § 26 und § 27. *
+2bis Eine pauschale Zulage wird wie folgt abgegolten: *
+1.
+für die besondere Gefährdung, die Unannehmlichkeiten und die Erreichbarkeit
+jährlich höchstens mit Fr. 5'850
+2.
+für die Schichtarbeit jährlich mit Fr. 650
+3.
+für das Ausrücken bei ungeplanten Ereignissen ausserhalb des Pikettdienstes
+mit Fr. 50 pro Ereignis
+3 … *
+4 Das Polizeikommando ordnet die Inkonvenienzzulagen den Funktionen zu und
+überprüft diese Anordnung jährlich. *
 
 1.2.7. Überstunden
 § 29
@@ -378,17 +390,19 @@ Höhe
 1 Die Zulage für Überstunden beträgt 25 % der auf eine Stunde umgerechneten Besoldung.
 2 Für Überstunden während der Nacht sowie an Samstagen und öffentlichen Ruhetagen wird nur die Zulage oder der Zeitzuschlag gemäss § 26 ausgerichtet.
 
-3)
-4)
-
-Indexstand 101.8 Punkte (Basis Mai 1993=100)
-Indexstand 101.8 Punkte (Basis Mai 1993=100)
-
 9
 
 177.223
 
 RRV BesVO
+
+§ 30a * Überstunden Kantonspolizei
+1 Die Kantonspolizei ist anspruchsberechtigte Verwaltungseinheit im Sinne von
+§ 29 Abs. 1. Der Anspruch gilt nur für Polizistinnen und Polizisten gemäss
+§ 19 PolV und für Zivilangestellte mit polizeilichen Aufgaben gemäss
+§ 21 Abs. 1 Ziff. 3 PolV.
+2 Überstunden werden mit Freizeit von gleicher Dauer kompensiert oder mit einer
+Zulage gemäss § 30 entschädigt. Aus betrieblichen Gründen kann das Polizeikommando eine Bezugsart anordnen.
 
 1.3. Besoldung unter besonderen Umständen
 1.3.1. Allgemein
@@ -408,12 +422,6 @@ der Höhe von 80 % der bisherigen Besoldung ausgerichtet. *
 2 Dauert die Dienstaussetzung wegen Krankheit oder Unfall länger als zwölf Monate, ist der Grad der Arbeitsunfähigkeit der anspruchsberechtigten Person monatlich
 dem Lohnbüro zu melden; die aufgrund einer teilweisen Arbeitsfähigkeit auszubezahlende Besoldung, welche 80 % der bisherigen Besoldung übersteigt, wird im Folgemonat ausbezahlt.
 3 Die im zweiten Jahr zu leistenden Pensionskassenbeiträge werden durch das Reglement der Pensionskasse geregelt.
-4 Die Kürzung gemäss § 21 Abs. 1 BesVO berücksichtigt die im zweiten Jahr erfolgende Reduktion der Leistungen auf 80 % der bisherigen Besoldung.
-§ 33
-Arztzeugnis, Vertrauensarzt
-1 Bei einer Abwesenheit infolge von Krankheit oder Unfall, welche fünf Tage übersteigt, ist in der Regel ein Arztzeugnis vorzulegen. Die Leitung der Verwaltungseinheit kann auch bei kürzeren Abwesenheiten ein Arztzeugnis verlangen.
-2 Die Leitung der Verwaltungseinheit kann vertrauensärztliche Untersuchungen anordnen; eine Verweigerung führt zu Kürzung oder Sistierung der Leistungen des
-Kantons.
 
 10
 
@@ -421,11 +429,17 @@ RRV BesVO
 
 177.223
 
-Dauert eine Abwesenheit wegen Krankheit oder Unfall länger als drei Monate und
+Die Kürzung gemäss § 21 Abs. 1 BesVO berücksichtigt die im zweiten Jahr erfolgende Reduktion der Leistungen auf 80 % der bisherigen Besoldung.
+4
+
+§ 33
+Arztzeugnis, Vertrauensarzt
+1 Bei einer Abwesenheit infolge von Krankheit oder Unfall, welche fünf Tage übersteigt, ist in der Regel ein Arztzeugnis vorzulegen. Die Leitung der Verwaltungseinheit kann auch bei kürzeren Abwesenheiten ein Arztzeugnis verlangen.
+2 Die Leitung der Verwaltungseinheit kann vertrauensärztliche Untersuchungen anordnen; eine Verweigerung führt zu Kürzung oder Sistierung der Leistungen des
+Kantons.
+3 Dauert eine Abwesenheit wegen Krankheit oder Unfall länger als drei Monate und
 ist der Zeitpunkt der Arbeitsaufnahme ungewiss, ist ein ärztlicher Bericht über die
 künftige Arbeitsfähigkeit einzuholen.
-3
-
 § 34
 Meldepflichten bei Krankheit oder Unfall
 1 Die vorgesetzte Stelle meldet jede länger als einen Monat ununterbrochen dauernde
@@ -443,6 +457,13 @@ Anspruch bei teilweiser Arbeitsunfähigkeit, Härtefälle *
 2 … *
 3 Der Regierungsrat beschliesst über eine ausnahmsweise Weiterausrichtung gemäss
 § 20 Abs. 3 Ziff. 4 BesVO.
+
+11
+
+177.223
+
+RRV BesVO
+
 § 37
 Berufskrankheit oder -unfall
 1 Im Zusammenhang mit einer Berufskrankheit oder einem Berufsunfall, welche im
@@ -454,17 +475,9 @@ Besoldungskürzung bei Krankheit oder Unfall
 Unfalls wird die Besoldung gekürzt.
 1bis Der Besoldungsanspruch wird nach den Grundsätzen des jeweiligen Versicherungsträgers gekürzt, wenn sich die Person auf Kosten der Militärversicherung,
 der SUVA oder der Invalidenversicherung in einer Heilanstalt aufhält. *
-
-11
-
-177.223
-
-RRV BesVO
-
-Rechtskräftig verfügte Kürzungen der Besoldung können erlassen oder gestundet
+2 Rechtskräftig verfügte Kürzungen der Besoldung können erlassen oder gestundet
 werden, sofern sie eine grosse Härte bedeuten. Zuständig für den Stundungs- oder
 Erlassentscheid ist das Departement für Finanzen und Soziales.
-2
 
 1.3.3. Schwangerschaft und Niederkunft
 § 39 *
@@ -481,12 +494,6 @@ sich der Urlaub um die Dauer der Hospitalisierung, höchstens jedoch um 56 Tage,
 wenn die Voraussetzungen gemäss Art. 16c Abs. 3 des Bundesgesetzes über den Erwerbsersatz (EOG)1) erfüllt sind. *
 4 Bei Niederkunft nach dem errechneten Termin oder bei Vorverschiebung des Urlaubs besteht gleichwohl Anspruch auf 14 Wochen Mutterschaftsurlaub ab der Niederkunft, doch wird die Dauer, die den 16 wöchigen, bezahlten Urlaub übersteigt,
 unbezahlter Urlaub gewährt.
-§ 39a * Absenzen, Unterbrechung des bezahlten Urlaubs
-1 Bis zum Beginn des Schwangerschaftsurlaubs werden bei ärztlich bescheinigter,
-schwangerschaftsbedingter Arbeitsunfähigkeit Leistungen gestützt auf § 20 BesVO
-ausgerichtet.
-2 Ausfälle zufolge Krankheit oder Unfall, Urlaube sowie Feier- und öffentliche Ruhetage führen nicht zu einer Unterbrechung des Schwangerschafts- und Mutterschaftsurlaubs und geben keinen Anspruch auf Abgeltung oder Nachgewährung.
-3 … *
 
 1)
 
@@ -498,6 +505,12 @@ RRV BesVO
 
 177.223
 
+§ 39a * Absenzen, Unterbrechung des bezahlten Urlaubs
+1 Bis zum Beginn des Schwangerschaftsurlaubs werden bei ärztlich bescheinigter,
+schwangerschaftsbedingter Arbeitsunfähigkeit Leistungen gestützt auf § 20 BesVO
+ausgerichtet.
+2 Ausfälle zufolge Krankheit oder Unfall, Urlaube sowie Feier- und öffentliche Ruhetage führen nicht zu einer Unterbrechung des Schwangerschafts- und Mutterschaftsurlaubs und geben keinen Anspruch auf Abgeltung oder Nachgewährung.
+3 … *
 § 40 *
 
 Beendigung des Urlaubs, unbezahlter Urlaub, Mutterschaftsentschädigung
@@ -518,6 +531,12 @@ Kürzung
 3 Die Kürzung beträgt für Personen mit Anspruch auf Familienzulage 15 %, für alle
 anderen 30 %. Bei Fortsetzung des Dienstverhältnisses nach Ablauf des Militärdienstes wird der Kürzungsbetrag in Monatsraten nachbezahlt.
 
+13
+
+177.223
+
+RRV BesVO
+
 1.3.5. Besoldungsnachgenuss
 § 42
 Anspruch nach Kündigung
@@ -528,20 +547,11 @@ vorgesehenen Auflösung des Dienstverhältnisses.
 § 43
 Führung
 1 Der Personalhilfsfonds wird durch Zuwendungen Dritter und durch Einlagen geäufnet.
-
-13
-
-177.223
-
-RRV BesVO
-
-Das Departement für Finanzen und Soziales wählt eine Fondskommission. Diese
+2 Das Departement für Finanzen und Soziales wählt eine Fondskommission. Diese
 besteht aus je einer Vertretung des Personalamtes und des Dachverbandes der Personalverbände sowie aus der oder dem für die gesuchstellende Person zuständigen Generalsekretärin oder -sekretär. Der Dachverband der Personalverbände hat für die
 Wahl seiner Vertretung ein Vorschlagsrecht. *
 3 Die Fondskommission begutachtet die Hilfsgesuche und entscheidet selbstständig
 über Leistungen bis zu Fr. 3'000; über höhere Leistungen entscheidet das Departement für Finanzen und Soziales auf ihren Antrag.
-2
-
 § 44
 Leistungen
 1 Aktiven oder ehemaligen Mitarbeiterinnen und Mitarbeitern, welche eine Rente der
@@ -556,6 +566,13 @@ Besoldungsanspruch
 1 Der Anspruch auf Besoldung beginnt am ersten Tag des Dienstverhältnisses und
 endet mit dem Tag der Auflösung des Dienstverhältnisses.
 2 Der 13. Monatslohn ist in sämtlichen Jahresgrundbesoldungen inbegriffen.
+
+14
+
+RRV BesVO
+
+177.223
+
 § 46
 Stundenlohn
 1 Der Stundenlohn wird basierend auf der Grundbesoldung pro Jahr berechnet; darin
@@ -567,13 +584,6 @@ Stundenteiler
 1 Ausgehend von einer Normalarbeitszeit von 42 Stunden pro Woche betragen die
 Sollstunden zu 100 % beziehungsweise der Stundenteiler:
 1. * bei 25 Arbeitstagen Ferien: 1'894 Stunden
-
-14
-
-RRV BesVO
-
-177.223
-
 2. * bei 27 Arbeitstagen Ferien: 1'877 Stunden
 3. * bei 30 Arbeitstagen Ferien: 1'852 Stunden
 2 Zur Berechnung des Stundenansatzes bei Auszahlung von Überstunden oder eines
@@ -589,17 +599,7 @@ Geltung der Besoldungsverordnung
 die Kommissionsmitglieder, Expertinnen, Experten, Inhaberinnen und Inhaber einzelner Nebenämter, soweit die folgenden Bestimmungen keine Abweichungen vorsehen.
 2 Es besteht kein Anspruch auf Familienzulage, Dienstaltersgeschenke, Vaterschaftsurlaub und Betreuungsurlaub sowie Besoldung bei Arbeitsverhinderung infolge von
 Krankheit, Nichtberufsunfällen, Schwangerschaft und Niederkunft, Erfüllung gesetzlicher Pflichten oder Ausübung eines öffentlichen Amtes. *
-3 Die voll- oder hauptamtlich vom Kanton beschäftigten Magistratspersonen, Mitarbeiterinnen und Mitarbeiter haben grundsätzlich keinen Anspruch auf zusätzliche
-Entschädigung für derartige Einsätze. Soweit ihr Einsatz zu Mehrstunden führt, können diese durch Freizeit kompensiert werden. In begründeten Fällen kann eine Entschädigung zugesprochen werden. Die Begrenzung des Beschäftigungsgrades auf
-110 % bei Mehrfachanstellungen ist einzuhalten. *
-4 Das Personalamt führt eine Liste der ständigen Kommissionen, Expertinnen, Experten, Inhaber und Inhaberinnen einzelner Nebenämter. *
-§ 49
-Besoldung
-1 Kommissionsmitglieder, Expertinnen, Experten, Inhaberinnen und Inhaber einzelner Nebenämter werden in der Regel mit 106 % der Besoldungsklassen 14 bis 24
-entschädigt.
-2 Die massgebende Besoldungsklasse wird durch die Wahlinstanz im Einvernehmen
-mit dem Personalamt festgesetzt.
-3 Für alle Mitglieder einer Kommission ist in der Regel eine einheitliche Besoldungsklasse festzusetzen.
+
 1)
 
 RB 177.22
@@ -607,12 +607,23 @@ RB 177.22
 15
 
 177.223
-4
 
 RRV BesVO
 
-Die Vorsitzenden erhalten eine Zulage von 15 % ihrer ordentlichen Entschädigung.
+Die voll- oder hauptamtlich vom Kanton beschäftigten Magistratspersonen, Mitarbeiterinnen und Mitarbeiter haben grundsätzlich keinen Anspruch auf zusätzliche
+Entschädigung für derartige Einsätze. Soweit ihr Einsatz zu Mehrstunden führt, können diese durch Freizeit kompensiert werden. In begründeten Fällen kann eine Entschädigung zugesprochen werden. Die Begrenzung des Beschäftigungsgrades auf
+110 % bei Mehrfachanstellungen ist einzuhalten. *
+4 Das Personalamt führt eine Liste der ständigen Kommissionen, Expertinnen, Experten, Inhaber und Inhaberinnen einzelner Nebenämter. *
+3
 
+§ 49
+Besoldung
+1 Kommissionsmitglieder, Expertinnen, Experten, Inhaberinnen und Inhaber einzelner Nebenämter werden in der Regel mit 106 % der Besoldungsklassen 14 bis 24
+entschädigt.
+2 Die massgebende Besoldungsklasse wird durch die Wahlinstanz im Einvernehmen
+mit dem Personalamt festgesetzt.
+3 Für alle Mitglieder einer Kommission ist in der Regel eine einheitliche Besoldungsklasse festzusetzen.
+4 Die Vorsitzenden erhalten eine Zulage von 15 % ihrer ordentlichen Entschädigung.
 § 50
 Stundenansätze
 1 Kommissionsmitglieder, Expertinnen, Experten, Inhaberinnen und Inhaber einzelner Nebenämter werden in der Regel pro Stunde entschädigt.
@@ -628,6 +639,12 @@ von 1'910 Stunden. *
 Akkordlohn
 1 Die Akkordlöhne werden durch das Forstamt im Einvernehmen mit dem Personalamt festgelegt. Massgebend sind die Grundlöhne und die Vorgabezeiten.
 
+16
+
+RRV BesVO
+
+177.223
+
 1.5.3. Befristet angestellte Mitarbeiterinnen und Mitarbeiter *
 § 53 *
 Besoldung
@@ -642,19 +659,11 @@ Unfall oder obligatorischen Militär-, Schutz- oder Zivildienstes an der Arbeits
 wenn das Dienstverhältnis für mindestens drei Monate eingegangen worden ist oder
 wenn der Endzeitpunkt der Anstellung nicht im Voraus festgelegt werden kann.
 2 Der Besoldungsanspruch verlängert sich für jeden zusätzlichen, tatsächlich geleisteten Dienstmonat um eine Woche.
-
-16
-
-RRV BesVO
-
-177.223
-
-Er richtet sich unter Vorbehalt von Abs. 4 nach den Bestimmungen für die unbefristet angestellten Mitarbeiterinnen und Mitarbeiter, wenn das Dienstverhältnis ohne Unterbruch über ein Jahr gedauert hat oder wenn es sich im Rahmen einer saisonalen Anstellung um eine wiederkehrende Beschäftigung handelt. *
+3 Er richtet sich unter Vorbehalt von Abs. 4 nach den Bestimmungen für die unbefristet angestellten Mitarbeiterinnen und Mitarbeiter, wenn das Dienstverhältnis ohne Unterbruch über ein Jahr gedauert hat oder wenn es sich im Rahmen einer saisonalen Anstellung um eine wiederkehrende Beschäftigung handelt. *
 4 Der Anspruch auf Lohnfortzahlung für befristet angestellte Mitarbeiterinnen und
 Mitarbeiter nach der Vollendung des 63. Altersjahres beträgt höchstens drei Wochen.
 5 Der Anspruch auf Schwangerschafts- und Mutterschaftsurlaub richtet sich bei befristet angestellten Mitarbeiterinnen nach dem Anspruch für unbefristet angestellte
 Mitarbeiterinnen. *
-3
 
 1.5.4. Auszubildende
 § 55
@@ -665,6 +674,13 @@ Praktikant ausübt. Sie werden mit einem Anfangsanteil in die entsprechende Beso
 Berufserfahrung festgelegt. *
 3 Die Besoldung bei Arbeitsverhinderung richtet sich nach § 54. *
 4 … *
+
+17
+
+177.223
+
+RRV BesVO
+
 § 56
 Besoldungsrahmen *
 1 Das Departement für Finanzen und Soziales legt den Besoldungsrahmen fest. *
@@ -678,12 +694,6 @@ Rahmen der Besoldungsklasse 12 festgelegt. *
 § 58 *
 Auszubildende
 1 Die Besoldungen der Auszubildenden orientieren sich an den Ansätzen oder Empfehlungen der massgebenden Berufsverbände oder entsprechenden Vereinbarungen.
-
-17
-
-177.223
-
-RRV BesVO
 
 1.6. Auslagen zu dienstlichen Zwecken
 § 59
@@ -703,6 +713,13 @@ Auslagen, die vor oder nach der eigentlichen Arbeitstätigkeit anfallen, ersetzt
 Verpflegung
 1 Für eine Hauptmahlzeit werden Fr. 20 vergütet, wenn wegen einer dienstlichen Abwesenheit die auswärtige Einnahme dieser Mahlzeit notwendig ist; höhere Auslagen
 müssen belegt werden.
+
+18
+
+RRV BesVO
+
+177.223
+
 § 61
 Fahrtkosten
 1 Die Vergütung der Fahrtkosten wird grundsätzlich vom Dienstort aus berechnet.
@@ -716,19 +733,10 @@ gewöhnlichen Dienstort bis zum Einsatzort beanspruchen. *
 1 Für Dienstfahrten mit öffentlichen Verkehrsmitteln werden die Billettkosten
 2. Klasse vergütet. Beträgt die einfache Reisedistanz mehr als 75 Kilometer, besteht
 Anspruch auf Vergütung des Fahrpreises 1. Klasse.
-
-18
-
-RRV BesVO
-
-177.223
-
-Dem Staatspersonal ab Besoldungsklasse 20 werden unabhängig von der Reisedistanz die Billettkosten 1. Klasse vergütet. Befindet sich eine Person, die grundsätzlich Anspruch auf die Entschädigung nach dem Fahrpreis 2. Klasse hat, mit einer
+2 Dem Staatspersonal ab Besoldungsklasse 20 werden unabhängig von der Reisedistanz die Billettkosten 1. Klasse vergütet. Befindet sich eine Person, die grundsätzlich Anspruch auf die Entschädigung nach dem Fahrpreis 2. Klasse hat, mit einer
 Person auf Dienstfahrt, die aufgrund ihrer beruflichen Stellung die 1. Klasse benützt,
 wird ihr auch bei kurzen Reisedistanzen der Fahrpreis 1. Klasse vergütet.
 3 Von den Vergünstigungsangeboten der öffentlichen Verkehrsbetriebe ist in sinnvoller Weise Gebrauch zu machen.
-2
-
 § 63
 Fahrzeuge
 1 Für Dienstfahrten, die ohne erhebliche Beeinträchtigung der Arbeit und ohne wesentlichen Zeitverlust mit öffentlichen Verkehrsmitteln zurückgelegt werden können, werden nur die Fahrpreise des öffentlichen Verkehrsmittels entschädigt.
@@ -744,6 +752,13 @@ einer pauschalen Kilometerentschädigung nach folgenden Ansätzen abgegolten:
 Motorrad: Fr. 0.50/km
 3.
 Kleinmotorrad: Fr. 0.30/km
+
+19
+
+177.223
+
+RRV BesVO
+
 § 65 *
 Schäden an Privatfahrzeugen bei Dienstfahrten
 1 Schäden an eigenen Fahrzeugen der Mitarbeiterinnen und Mitarbeiter sind im Rahmen der vom Kanton abgeschlossenen Motorfahrzeug-Kaskoversicherung gedeckt,
@@ -753,13 +768,6 @@ bei Unfallschäden wird vom Kanton übernommen.
 3 Nach Eintritt eines Schadenfalles, für welchen Leistungen beansprucht werden, ist
 unverzüglich Meldung zu erstatten; bei Unfallereignissen ist der Unfallrapport einzureichen.
 4 Bei grobfahrlässigem Selbstverschulden oder bei Vorsatz entsteht kein Entschädigungsanspruch.
-
-19
-
-177.223
-
-RRV BesVO
-
 § 66
 Arbeitskleider und Spezialausrüstungen
 1 Wird eine Arbeitskleidung vorgeschrieben, wird diese vom Kanton unentgeltlich
@@ -779,7 +787,13 @@ Dienstwohnungen
 massgebend. Der Regierungsrat legt die Entschädigung auf Antrag des Departementes für Finanzen und Soziales fest.
 § 69 *
 
+20
+
 …
+
+RRV BesVO
+
+177.223
 
 2. Zentrale Justizinstanzen, Rekurskommissionen,
 Bezirksgerichte und Betreibungsämter *
@@ -791,13 +805,6 @@ Geschäftslast, Stundenansätze
 3 Lässt sich die Besoldung nicht auf der Basis der Geschäftslast berechnen, wird sie,
 wie auch die Besoldung der stellvertretenden Personen, nach dem Stundenaufwand
 gemäss dem altersabhängigen Stundenteiler festgelegt. *
-
-20
-
-RRV BesVO
-
-177.223
-
 § 71
 Weiteres Personal
 1 Weiteres Personal wird im Rahmen des ordentlichen Budgetverfahrens unter Berücksichtigung der Geschäftslast beziehungsweise der betrieblichen Situation zugesprochen.
@@ -815,6 +822,12 @@ Richtern festgesetzt.
 2.3. Bezirksämter
 § 77–79 * …
 
+21
+
+177.223
+
+RRV BesVO
+
 2.4. Grundbuchämter und Notariate
 § 80–81 * …
 
@@ -824,13 +837,6 @@ Zuordnung Betreibungsamt
 1 Betreibungsbeamtinnen und -beamte werden vom Departement für Justiz und Sicherheit im Rahmen der Richtpositionskette «Abteilungsleiter» eingereiht.
 2 … *
 § 83–85 * …
-
-21
-
-177.223
-
-RRV BesVO
-
 § 86
 Personal
 1 Das Personal der Betreibungsämter wird den einzelnen Ämtern vom Amt für Be treibungs- und Konkurswesen (ABK) zugeteilt und nach den gleichen Grundsätzen
@@ -851,8 +857,17 @@ gewährleistet.
 eines Grundbuchamtes und Notariates übernehmen, werden für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2021 maximal in die Lohnklasse 21 bei 148 % eingereiht.
 3 Bisherige Amtsinhaberinnen oder Amtsinhaber, die ab 1. Juni 2016 eine leitende
 Funktion übernehmen, werden für die Zeit vom 1. Januar 2017 bis zum 31. Dezember 2021 maximal in die Lohnklasse 22 bei 148 % eingereiht.
-4 Ab dem 1. Januar 2022 erfolgt die Zuordnung gemäss der dannzumal ausgeübten
+
+22
+
+RRV BesVO
+
+177.223
+
+Ab dem 1. Januar 2022 erfolgt die Zuordnung gemäss der dannzumal ausgeübten
 Funktion und der allgemein gültigen Regelung.
+4
+
 § 90c *
 
 …
@@ -863,9 +878,9 @@ Lohnfortzahlung bei Krankheit oder Unfall gemäss § 36 Abs. 2 anteilsmässig wi
 gewährt.
 § 91 *
 
-22
-
 …
+
+23
 
 177.223
 
@@ -917,6 +932,8 @@ Titel 1.2.4.
 § 19 Abs. 2
 § 19 Abs. 3
 § 19 Abs. 4
+
+24
 
 Beschluss
 21.09.1999
@@ -1101,9 +1118,10 @@ ABl. 39/1999
 47/2010
 47/2010
 
-23
-
 177.223
+
+RRV BesVO
+
 Element
 § 20
 § 21 Abs. 1
@@ -1112,7 +1130,15 @@ Element
 § 23 Abs. 1
 § 23 Abs. 1
 § 24 Abs. 1
+§ 28
+§ 28 Abs. 1
+§ 28 Abs. 1bis
+§ 28 Abs. 2
+§ 28 Abs. 2bis
+§ 28 Abs. 3
+§ 28 Abs. 4
 § 29 Abs. 2
+§ 30a
 § 32 Abs. 1
 § 34 Abs. 1
 § 34 Abs. 2
@@ -1143,18 +1169,6 @@ Titel 1.5.3.
 § 53
 § 54
 § 54
-§ 54 Abs. 3
-§ 54 Abs. 5
-§ 55 Abs. 1
-§ 55 Abs. 2
-§ 55 Abs. 3
-§ 55 Abs. 4
-§ 56
-§ 56 Abs. 1
-
-24
-
-RRV BesVO
 
 Beschluss
 18.11.2008
@@ -1164,7 +1178,15 @@ Beschluss
 18.11.2008
 25.09.2018
 05.12.2000
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
+16.09.2025
 05.12.2000
+16.09.2025
 30.11.2021
 06.12.2022
 06.12.2022
@@ -1195,14 +1217,6 @@ Beschluss
 16.01.2006
 25.05.2004
 16.01.2006
-30.11.2021
-28.06.2005
-17.04.2012
-17.04.2012
-17.04.2012
-17.04.2012
-17.04.2012
-17.04.2012
 
 Inkrafttreten
 01.01.2009
@@ -1212,7 +1226,15 @@ Inkrafttreten
 01.01.2009
 01.01.2019
 01.01.2001
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 01.01.2001
+01.01.2026
 01.01.2022
 01.01.2023
 01.01.2023
@@ -1243,14 +1265,6 @@ Inkrafttreten
 01.01.2006
 01.06.2004
 01.01.2006
-01.01.2022
-01.07.2005
-01.05.2012
-01.05.2012
-01.05.2012
-01.05.2012
-01.05.2012
-01.05.2012
 
 Änderung
 aufgehoben
@@ -1260,7 +1274,15 @@ aufgehoben
 geändert
 aufgehoben
 geändert
+Titel geändert
 geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1290,14 +1312,6 @@ aufgehoben
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
 geändert
 
 Amtsblatt
@@ -1308,7 +1322,15 @@ Amtsblatt
 47/2008
 39/2018
 49/2000
+38/2025
+38/2025
+38/2025
+38/2025
+38/2025
+38/2025
+38/2025
 49/2000
+38/2025
 48/2021
 49/2022
 49/2022
@@ -1339,20 +1361,19 @@ Amtsblatt
 3/2006
 21/2004
 3/2006
-48/2021
-26/2005
-16/2012
-16/2012
-16/2012
-16/2012
-16/2012
-16/2012
+
+25
 
 177.223
-
-RRV BesVO
-
 Element
+§ 54 Abs. 3
+§ 54 Abs. 5
+§ 55 Abs. 1
+§ 55 Abs. 2
+§ 55 Abs. 3
+§ 55 Abs. 4
+§ 56
+§ 56 Abs. 1
 § 57
 § 57 Abs. 1
 § 58
@@ -1391,16 +1412,20 @@ Titel 2.5.
 § 83 Abs. 2
 § 83 Abs. 3
 § 83 Abs. 3
-§ 84
-§ 85
-§ 86 Abs. 1
-§ 86 Abs. 1
-§ 86 Abs. 2
-§ 86 Abs. 2
-§ 88
-§ 89
+
+26
+
+RRV BesVO
 
 Beschluss
+30.11.2021
+28.06.2005
+17.04.2012
+17.04.2012
+17.04.2012
+17.04.2012
+17.04.2012
+17.04.2012
 24.09.2019
 24.09.2019
 25.05.2004
@@ -1439,16 +1464,16 @@ Beschluss
 23.08.2022
 05.12.2000
 12.01.2016
-12.01.2016
-12.01.2016
-12.01.2016
-16.09.2025
-12.01.2016
-16.09.2025
-25.05.2004
-06.12.2022
 
 Inkrafttreten
+01.01.2022
+01.07.2005
+01.05.2012
+01.05.2012
+01.05.2012
+01.05.2012
+01.05.2012
+01.05.2012
 01.10.2019
 01.10.2019
 01.06.2004
@@ -1487,16 +1512,16 @@ Inkrafttreten
 01.01.2023
 01.01.2001
 01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.10.2025
-01.06.2016
-01.10.2025
-01.06.2004
-01.01.2023
 
 Änderung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -1534,16 +1559,16 @@ geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
 
 Amtsblatt
+48/2021
+26/2005
+16/2012
+16/2012
+16/2012
+16/2012
+16/2012
+16/2012
 39/2019
 39/2019
 21/2004
@@ -1582,19 +1607,20 @@ Amtsblatt
 34/2022
 49/2000
 2/2016
-2/2016
-2/2016
-2/2016
-38/2025
-2/2016
-38/2025
-21/2004
-49/2022
-
-25
 
 177.223
+
+RRV BesVO
+
 Element
+§ 84
+§ 85
+§ 86 Abs. 1
+§ 86 Abs. 1
+§ 86 Abs. 2
+§ 86 Abs. 2
+§ 88
+§ 89
 § 90
 § 90
 § 90a
@@ -1607,11 +1633,15 @@ Element
 Anhang 1
 Anhang 1
 
-26
-
-RRV BesVO
-
 Beschluss
+12.01.2016
+12.01.2016
+12.01.2016
+16.09.2025
+12.01.2016
+16.09.2025
+25.05.2004
+06.12.2022
 28.11.2006
 06.12.2022
 28.06.2005
@@ -1625,6 +1655,14 @@ Beschluss
 16.09.2025
 
 Inkrafttreten
+01.06.2016
+01.06.2016
+01.06.2016
+01.10.2025
+01.06.2016
+01.10.2025
+01.06.2004
+01.01.2023
 01.12.2006
 01.01.2023
 01.07.2005
@@ -1638,6 +1676,14 @@ Inkrafttreten
 01.10.2025
 
 Änderung
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 wieder in Kraft
 aufgehoben
 eingefügt
@@ -1651,6 +1697,14 @@ Inhalt geändert
 Inhalt geändert
 
 Amtsblatt
+2/2016
+2/2016
+2/2016
+38/2025
+2/2016
+38/2025
+21/2004
+49/2022
 48/2006
 49/2022
 26/2005
@@ -1662,6 +1716,8 @@ Amtsblatt
 48/2021
 2/2016
 38/2025
+
+27
 
 RRV BesVO
 
