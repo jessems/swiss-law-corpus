@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "520c"
 title: "Personalverordnung der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245470/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258764/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9954"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 520c
 Personalverordnung
 der Hochschule Luzern, FH Zentralschweiz
-vom 5. Juli 2023 (Stand 1. September 2024)
+vom 5. Juli 2023 (Stand 1. Januar 2026)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 gestützt auf Artikel 13 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom
@@ -28,35 +28,29 @@ Diese Personalverordnung ordnet das Arbeitsverhältnis der Mitarbeitenden der Ho
 
 2
 
-Soweit diese Verordnung keine abweichenden Vorschriften enthält, ist das Personalrecht des Kantons Luzern anwendbar.
+Soweit diese Verordnung keine abweichenden Vorschriften enthält, ist das Personalrecht des Kantons Luzern anwendbar, mit Ausnahme von § 1 Absatz 4bis (Versicherungspflicht bei der Luzerner Pensionskasse) und § 37 Absatz 3 (weitere finanzielle
+Beiträge zur Unterstützung der Vereinbarkeit von Familie und Beruf) des Personalgesetzes2, § 43 Absatz 5 der Personalverordnung3 (Sabbaticals) und § 20a der Besoldungsverordnung für das Staatspersonal4 (Vergütung für die Empfehlung von neuem Personal). *
 
 Art. 2
 
 Mitarbeitende
 Das Personal der Hochschule setzt sich zusammen aus
-a.
-den Dozierenden mit den
+a. * den Dozierenden mit dem Profil
 1.
 Professorinnen und Professoren,
-2.
-künstlerischen Professorinnen und künstlerischen Professoren,
-3.
-Dozierenden erweitertes Profil, Profil Lehre und Profil Forschung,
-4.
-Leitungsfunktionen Departement (Direktorin und Direktor, Vizedirektorin
-und Vizedirektor, Institutsleiterin und Institutsleiter, Abteilungsleiterin und
-Abteilungsleiter),
-b.
-den assistierenden und wissenschaftlichen Mitarbeitenden mit den
-1.
-Senior wissenschaftlichen Mitarbeitenden,
 1
 
 1
+2
+3
+4
 
 *
 
 SRL Nr. 520
+SRL Nr. 51
+SRL Nr. 52
+SRL Nr. 73a
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
 G 2023-076
@@ -64,7 +58,18 @@ G 2023-076
 2
 
 Nr. 520c
+2.
+3.
+4.
 
+künstlerischen Professorinnen und künstlerischen Professoren,
+Dozierenden erweitertes Profil, Profil Lehre und Profil Forschung,
+Leitungsfunktionen Departement (Direktorin und Direktor, Vizedirektorin
+und Vizedirektor, Institutsleiterin und Institutsleiter, Abteilungsleiterin und
+Abteilungsleiter),
+b. * den assistierenden und wissenschaftlichen Mitarbeitenden mit dem Profil
+1.
+Senior wissenschaftlichen Mitarbeitenden,
 2.
 wissenschaftlichen Mitarbeitenden,
 3.
@@ -73,8 +78,7 @@ Mitarbeitenden Fachinfrastruktur,
 Assistierenden,
 5.
 Hilfsassistierenden,
-c.
-den administrativen und technischen Mitarbeitenden mit den
+c. * den administrativen und technischen Mitarbeitenden mit dem Profil
 1.
 administrativen Mitarbeitenden,
 2.
@@ -111,9 +115,14 @@ der Fachhochschulrat für die Direktorinnen oder Direktoren auf Antrag der Rekto
 c.
 die Direktorin oder der Direktor für die Vizedirektorinnen oder Vizedirektoren der
 Departemente der Hochschule Luzern, vorbehältlich der Zustimmung der Rektorin oder des Rektors sowie
-d.
-die Mitglieder der Fachhochschulleitung mit Stimmrecht2 für die Mitarbeitenden
-ihres Zuständigkeitsbereichs.
+d. * die Mitglieder der Fachhochschulleitung 5 für die Mitarbeitenden ihres Zuständigkeitsbereichs.
+5
+
+Gemäss Statut der Hochschule Luzern, FH Zentralschweiz (FHZ-Statut) vom 26.8.2021, SRL Nr. 520b
+
+Nr. 520c
+
+3
 
 Art. 5
 
@@ -124,14 +133,7 @@ Entscheide zuständig.
 
 2
 
-2
-
 Für die Direktorinnen und Direktoren ist die Rektorin oder der Rektor zuständig.
-Gemäss Statut der Hochschule Luzern, FH Zentralschweiz (FHZ-Statut) vom 26.8.2021, SRL Nr. 520b
-
-Nr. 520c
-
-3
 
 3
 
@@ -144,41 +146,37 @@ Die Fachhochschulleitung erlässt Ausführungsbestimmungen zum Vollzug des Perso
 1
 
 3 Arbeitsverhältnis
-3.1 Begründung
+3.1 Rahmenlehrvertrag *
 Art. 7
-1
 
-Begründung des Arbeitsverhältnisses
-Das Arbeitsverhältnis wird mit einem öffentlich-rechtlichen Vertrag begründet.
+*
+An der Hochschule Luzern kommen zur Unterstützung in der Lehre zusätzlich externe
+Personen (Lehrbeauftragte, Gastdozierende und Referentinnen und Referenten usw.)
+zum Einsatz. Diese zählen nicht zu den Mitarbeitenden gemäss Artikel 2, welche mit öffentlich-rechtlichen Verträgen angestellt werden. Für regelmässige Einsätze in der Lehre
+kann ein öffentlich-rechtlicher Rahmenlehrvertrag vereinbart werden, der sich nach den
+Bestimmungen des Einzelarbeitsvertragsrechts des Obligationenrechts richtet. Die einzelnen Einsätze sind befristet und werden in der Regel semesterweise erteilt. Es besteht
+kein Anspruch auf die Erteilung von Nachfolgeaufträgen. *
+1
 
 2
 
-Es gelten die gleichen Bedingungen wie für ein Anstellungsverhältnis, das durch einen
-Wahlakt begründet wird. Vorbehalten bleibt Absatz 3.
+…*
+
 3
 
-Eine Abweichung von den Anstellungsbedingungen gemäss § 8 des Personalgesetzes
-des Kantons Luzern vom 26. Juni 20013 ist im Rahmen von § 4 der Personalverordnung
-des Kantons Luzern vom 24. September 20024 möglich.
+…*
 
-3.2 Befristete Arbeitsverhältnisse
+3.2 Assistierende und wissenschaftliche Mitarbeitende *
 Art. 8
 
-Assistierende und wissenschaftliche Mitarbeitende
-Assistierende und wissenschaftliche Mitarbeitende mit befristeter Anstellung werden
-bis zu maximal fünf Jahren angestellt.
+*
+Mitarbeitende mit Profil Assistierende oder Profil wissenschaftliche Mitarbeitende
+werden befristet bis zu maximal fünf Jahren angestellt. *
 1
 
 2
 
-Eine Verlängerung ist nach einer Funktionsänderung möglich, wobei die Anstellungsdauer insgesamt auf maximal acht Jahre befristet ist. Falls das Arbeitsverhältnis nach
-Ablauf dieser Zeitdauer verlängert wird, hat es die Wirkung eines unbefristeten Arbeitsverhältnisses.
-
-3
-4
-
-SRL Nr. 51
-SRL Nr. 52
+Eine Verlängerung ist nach einer Funktionsänderung möglich, wobei die Anstellungsdauer insgesamt auf maximal acht Jahre befristet ist. *
 
 4
 
@@ -245,7 +243,7 @@ Rahmen der gewährten generellen Lohnanpassungen periodisch angepasst. Der Lohnz
 
 3.5 Funktionszulagen
 Art. 13
-Funktionszulagen gemäss anwendbarer Besoldungsverordnung5 werden den Mitarbeitenden für die Dauer der zusätzlichen Arbeiten bzw. der erweiterten Verantwortung zugesprochen.
+Funktionszulagen gemäss anwendbarer Besoldungsverordnung6 werden den Mitarbeitenden für die Dauer der zusätzlichen Arbeiten bzw. der erweiterten Verantwortung zugesprochen.
 1
 
 3.6 Dozierende Nicht-Fachhochschulbereich
@@ -255,7 +253,7 @@ Dozierende Nicht-Fachhochschulbereich
 Die Lehrpensen sowie die Lohneinreihung der Dozierenden im Nicht-Fachhochschulbereich werden in den Ausführungsbestimmungen zum Personalrecht der Hochschule
 Luzern geregelt. Die Lohneinreihung erfolgt dabei im Rahmen der Lohnklassen 22—26
 der Besoldungsordnung für die Lehrpersonen und Fachpersonen der schulischen Dienste
-des Kantons Luzern vom 2. Mai 20056.
+des Kantons Luzern vom 2. Mai 20057.
 1
 
 3.7 Beendigung
@@ -272,8 +270,8 @@ ordentlichen Beendigung des Arbeitsverhältnisses aus Altersgründen befristet i
 beiderseits auflösbaren Arbeitsverhältnis von bis zu fünf Jahren angestellt werden. Dieses Arbeitsverhältnis endet spätestens am Monatsende beziehungsweise Semesterende
 nach der Erfüllung des 70. Altersjahres.
 
-5
 6
+7
 
 SRL Nr. 73a, SRL Nr. 75
 SRL Nr. 74
@@ -485,18 +483,88 @@ Nr. 520c
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Art. 1 Abs. 2
+Art. 2 Abs. 1, a.
+Art. 2 Abs. 1, b.
+Art. 2 Abs. 1, c.
+Art. 4 Abs. 1, d.
+Titel 3.1
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Titel 3.2
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 2
 
 Beschlussdatum
 05.07.2023
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
 
 Inkrafttreten
 01.09.2024
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
 
 Fundstelle G
 G 2023-076
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
 
 Nr. 520c
 
@@ -505,18 +573,88 @@ Nr. 520c
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 05.07.2023
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
 
 Inkrafttreten
 01.09.2024
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Element
 Erlass
+Art. 1 Abs. 2
+Art. 2 Abs. 1, a.
+Art. 2 Abs. 1, b.
+Art. 2 Abs. 1, c.
+Art. 4 Abs. 1, d.
+Titel 3.1
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Titel 3.2
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
 
 Fundstelle G
 G 2023-076
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
+G 2026-010
 
 Nr. 520c-A1
 
