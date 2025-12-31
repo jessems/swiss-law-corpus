@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/375"
 title: "Ordinanza del DFI del 14 giugno 2021 sulla ripartizione dei Comuni nelle tre regioni di pigione secondo la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità e la legge federale sulle prestazioni transitorie per i disoccupati anziani"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/375/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2021-375-20250101-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/375/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2021-375-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza del DFI<br>sulla ripartizione dei Comuni nelle tre regioni di pigione secondo la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità e la legge federale sulle prestazioni transitorie per i disoccupati anziani
 
-del 14 giugno 2021 (Stato 1° gennaio 2025)
+del 14 giugno 2021 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -54,13 +54,13 @@ La presente ordinanza entra in vigore il 1° luglio 2021.
 
 Allegato 1
 
-(Art. 1)
+(art. 1)
 
 # Regioni<sup>[^8]</sup>
 
 Allegato 2
 
-(Art. 2)
+(art. 2)
 
 # Importi massimi dei Comuni<sup>[^9]</sup>
 
@@ -71,5 +71,5 @@ Allegato 2
 [^5]: Nuovo testo giusta la cifra I dell’O del DFI del 19 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 612).
 [^6]: Introdotto dalla cifra I dell’O del DFI dell’11 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 740).
 [^7]: [RU 2020 1281, 6291]
-[^8]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/658 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^9]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/658 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^8]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/710 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^9]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/710 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
