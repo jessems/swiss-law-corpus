@@ -4,8 +4,8 @@ sr: "412.101.220.99"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/41"
 title: "Verordnung des SBFI vom 5. Dezember 2008 über die berufliche Grundbildung Holzhandwerkerin/Holzhandwerker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/41/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2009-41-20240401-de-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/41/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2009-41-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Holzhandwerkerin/Holzhandwerker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 5. Dezember 2008 (Stand am 1. April 2024)
+vom 5. Dezember 2008 (Stand am 1. Januar 2026)
 
 | 30203 | Holzhandwerkerin EFZ/Holzhandwerker EFZ Artisane du bois CFC/Artisan du bois CFC Artigiana del legno AFC/Artigiano del legno AFC |
 |---|---|
@@ -156,7 +156,7 @@ Der Bildungsplan legt überdies fest:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+Für den allgemein bildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 # 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
 
@@ -230,7 +230,7 @@ In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie fol
 
 - a. Praktische Arbeit im Umfang von 20–24 Stunden. Die lernende Person muss im Rahmen einer vorgegebenen Arbeit oder in gestellten Situationen zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse im Umfang von 4 Stunden. Die lernende Person wird schriftlich und mündlich befragt. Die mündliche Prüfung wird mittels Fachgespräch durchgeführt und dauert höchstens 1 Stunde. Grundlage des Fachgesprächs ist die Lerndokumentation; diese liegt den am Gespräch Beteiligten vor.
-- c. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Die Abschlussprüfung richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 ###### Art. 19 Bestehen, Notenberechnung, Notengewichtung
 
@@ -305,7 +305,7 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für Holzhand
 
 <sup>2</sup> Die Sprachregionen müssen gebührend vertreten sein.
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^10]. Sie konstituiert sich selbst.
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^12]. Sie konstituiert sich selbst.
 
 <sup>4</sup>
 
@@ -322,9 +322,9 @@ Die Kommission hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 1. Dezember 1997[^11] über die Ausbildung und die Lehrabschlussprüfung Drechslerin/Drechsler;
-- b. der Lehrplan vom 1. Dezember 1997[^12] für den beruflichen Unterricht Drechslerin/Drechsler;
-- c. die Reglemente vom 31. Januar 1952[^13] über die Lehrlingsausbildung und die Mindestanforderungen der Lehrabschlussprüfung im Weissküfergewerbe.
+- a. das Reglement vom 1. Dezember 1997[^13] über die Ausbildung und die Lehrabschlussprüfung Drechslerin/Drechsler;
+- b. der Lehrplan vom 1. Dezember 1997[^14] für den beruflichen Unterricht Drechslerin/Drechsler;
+- c. die Reglemente vom 31. Januar 1952[^15] über die Lehrlingsausbildung und die Mindestanforderungen der Lehrabschlussprüfung im Weissküfergewerbe.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 2. Juni 1995 über die Einführungskurse für Drechslerin/Drechsler wird widerrufen.
 
@@ -350,8 +350,10 @@ Es werden aufgehoben:
 [^6]: Fassung gemäss Ziff. II 69 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^8]: SR 412.101.241
-[^9]: SR 412.101.241
-[^10]: SR 172.31
-[^11]: BBl 1998 2725
-[^12]: BBl 1998 2725
-[^13]: BBl 1952 I 593–608
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: SR 172.31
+[^13]: BBl 1998 2725
+[^14]: BBl 1998 2725
+[^15]: BBl 1952 I 593–608
