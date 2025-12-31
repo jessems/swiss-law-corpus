@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/463"
 title: "Ordonnance de l'OFSPO du 12 juillet 2012 concernant «Jeunesse et sport» (O OFSPO J+S)"
 short: "O OFSPO J+S"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2012-463-20221201-fr-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/463/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-463-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance de l’OFSPO<br>concernant «Jeunesse et sport»
 
 (O OFSPO J+S)
 
-du 12 juillet 2012 (Etat le 1<sup>er</sup> décembre 2022)
+du 12 juillet 2012 (État le 1<sup>er</sup> janvier 2026)
 
 L’Office fédéral du sport (OFSPO),
 
-vu les art. 6, al. 3, 8, al. 1, 9, al. 3 et 4, 14, al. 2 et 3, 16, al. 2, et 20, al. 2, de l’ordonnance du 23 mai 2012 sur l’encouragement du sport (OESp)[^1],<br>vu les art. 10, al. 2, 15, al. 2, 27, al. 3, 29, al. 2, 40, al. 4, et 46, al. 4, de l’ordonnance du DDPS du 25 mai 2012 sur les programmes et les projets d’encouragement du sport (OPESp)[^2],<br>vu l’art. 3 du règlement du 24 novembre 2004 sur les allocations pour perte de gain[^3],[^4]
+vu les art. 6, al. 3, 8, al. 1, 9, al. 3 et 4, 14, al. 2 et 3, 16, al. 2, et 20, al. 2, <br>de l’ordonnance du 23 mai 2012 sur l’encouragement du sport (OESp)[^1],<br>vu les art. 10, al. 2, 15, al. 2, 27, al. 3, 29, al. 2, 40, al. 4, et 46, al. 4, <br>de l’ordonnance du DDPS du 25 mai 2012 sur les programmes et les projets d’encouragement du sport (OPESp)[^2],<br>vu l’art. 3 de l’ordonnance du 24 novembre 2004 sur les allocations <br>pour perte de gain[^3],[^4]
 
 arrête:
 
@@ -129,11 +129,11 @@ La structure de la formation de base et de la formation continue des moniteurs J
 
 <sup>2</sup> Les formations abrégées sous forme de cours d’introduction durent de 1 à 4 jours.
 
-<sup>3</sup> Un seul niveau de formation peut en principe être accompli par année civile. La direction J+S de l’OFSPO décide des exceptions.
+<sup>3</sup> …[^23]
 
 <sup>4</sup> La durée d’enseignement par journée de formation est de 6 heures au moins, et de 3 heures au moins par demi-journée.
 
-###### Art. 11 Offres concernant plusieurs sports[^23]
+###### Art. 11 Offres concernant plusieurs sports[^24]
 
 Les organisateurs de différentes offres de la formation des cadres peuvent réaliser ensemble certaines parties d’entre elles.
 
@@ -154,60 +154,35 @@ Un cours ou un module J+S est réputé réussi lorsque le participant:
 
 <sup>2</sup> L’organisateur de la formation des cadres décide, sur demande, des exceptions concernant l’obligation de participation ou l’obligation d’attester que l’on dispose des compétences requises.
 
-<sup>3</sup>
+<sup>3</sup> Les prestations d’examen portant sur des contenus de cours ou de modules sont évaluées à l’aide des appréciations «réussi» ou «non réussi».[^25]
 
-Les prestations d’examen portant sur des contenus de cours ou de modules sont évaluées à l’aide:
-
-- a.
-  des notes suivantes:
-  - 1. note 1: insuffisant,
-  - 2. note 2: suffisant,
-  - 3. note 3: bien,
-  - 4. note 4: très bien; ou
-- b. des appréciations «réussi» ou «non réussi».
-
-###### Art. 14 Recommandation
-
-<sup>1</sup> Si une recommandation émanant d’un module de formation continue est une condition d’admission à une offre de formation des cadres J+S supérieure, la direction du cours fournit une appréciation à cet effet.
-
-<sup>2</sup>
-
-Les appréciations fournies sont les suivantes:
-
-- a. vivement recommandé;
-- b. recommandé;
-- c. recommandé sous réserve;
-- d. non recommandé.
-
-<sup>3</sup> Si les autres conditions d’admission sont remplies, les appréciations au sens de l’al. 2, let. a et b, autorisent l’admission à une offre de formation des cadres supérieure.
-
-<sup>4</sup> Au cas où une appréciation au sens de l’al. 2, let. c, lui est fournie, la direction J+S de l’OFSPO décide si l’admission à une offre de formation des cadres supérieure est subordonnée à d’autres charges et conditions.[^24]
+###### Art. 14[^26]
 
 # Section 4 Moniteurs J+S
 
-###### Art. 15[^25] Reconnaissance de moniteur J+S
+###### Art. 15[^27] Reconnaissance de moniteur J+S
 
 La reconnaissance de moniteur J+S est attribuée pour un sport J+S nommément désigné ou pour le sport scolaire et pour le groupe cible des enfants ou le groupe cible des jeunes.
 
-###### Art. 16[^26] Reconnaissance de moniteur J+S Sport scolaire
+###### Art. 16[^28] Reconnaissance de moniteur J+S Sport scolaire
 
 <sup>1</sup> La reconnaissance de moniteur J+S Sport scolaire donne le droit de diriger des activités dans les sports J+S suivants: aïkido, allround, athlétisme, badminton, balle à la corbeille, balle au poing, baseball/softball, basketball, BMX, boxe light-contact, course d’orientation, curling, cycle-balle, cyclisme artistique, cyclisme sur piste, cyclisme sur route, cyclo-cross, danses standard/latines, escrime, football, football américain, golf, gymnastique, gymnastique acrobatique, gymnastique artistique, gymnastique aux agrès, gymnastique et danse, gymnastique rythmique, handball, hockey inline, hockey sur gazon, hockey sur glace, hornuss, jeux nationaux, judo, ju-jitsu, karaté, kick-boxing light, lutte, lutte suisse, monocycle, natation, natation artistique, natation de sauvetage, parkour, patinage artistique sur glace, patinage artistique sur roulettes, patinage de vitesse sur glace, patinage de vitesse sur roulettes, patinage synchronisé sur glace, plongeon, rhönrad, rink-hockey, rock’n’roll, rugby, ski de fond, squash, street-hockey, tchoukball, tennis, tennis de table, trampoline, trial, triathlon, unihockey, volleyball, VTT, waterpolo et wushu/kung-fu.
 
 <sup>2</sup> Les moniteurs J+S Sport scolaire qui disposent d’une reconnaissance valable et qui souhaitent encadrer des activités en dehors des groupes d’utilisateurs 4 et 5 dans des sports visés à l’al. 1 peuvent demander la reconnaissance de moniteur J+S dans le sport concerné pour leur groupe cible. L’OFSPO la leur attribue s’ils remplissent les conditions d’admission à la formation de base de moniteur J+S dans le sport concerné.
 
-###### Art. 17[^27]
+###### Art. 17[^29]
 
-###### Art. 18[^28] Reconnaissance de moniteur J+S pour les moniteurs de sport militaire
+###### Art. 18[^30] Reconnaissance de moniteur J+S pour les moniteurs de sport militaire
 
 <sup>1</sup> Les moniteurs de sport militaire visés à l’annexe 2 qui souhaitent exercer une activité de moniteur J+S peuvent demander la reconnaissance de moniteur J+S pour le groupe cible des jeunes dans les sports suivants: aïkido, athlétisme, badminton, balle à la corbeille, balle au poing, baseball/softball, basketball, biathlon, BMX, boxe light-contact, course d’orientation, curling, cycle-balle, cyclisme artistique, cyclisme sur piste, cyclisme sur route, cyclo-cross, danses standard/latines, escrime, football, football américain, golf, gymnastique, gymnastique acrobatique, gymnastique artistique, gymnastique aux agrès, gymnastique et danse, gymnastique rythmique, handball, hockey inline, hockey sur gazon, hockey sur glace, hornuss, jeux nationaux, judo, ju-jitsu, karaté, kick-boxing light, lutte, lutte suisse, monocyle, natation artistique, natation, natation de sauvetage, parkour, patinage artistique sur glace, patinage artistique sur roulettes, patinage de vitesse sur glace, patinage de vitesse sur roulettes, patinage synchronisé sur glace, plongeon, rhönrad, rink-hockey, rock’n’roll, rugby, ski de fond, squash, street-hockey, tchoukball, tennis, tennis de table, trampoline, trial, triathlon, unihockey, volleyball, VTT, waterpolo et wushu/kung-fu.
 
 <sup>2</sup> L’OFSPO délivre la reconnaissance visée à l’al. 1 aux personnes qui en font la demande lorsque celles-ci remplissent les conditions d’admission à la formation de base de moniteur J+S dans le sport concerné.
 
-###### Art. 19[^29] Reconnaissance de moniteur J+S pour les experts J+S
+###### Art. 19[^31] Reconnaissance de moniteur J+S pour les experts J+S
 
 Les experts J+S reconnus doivent être titulaires d’une reconnaissance de moniteur J+S dans leur sport et dans leur groupe cible.
 
-###### Art. 20[^30] Conditions à remplir pour diriger des activités J+S
+###### Art. 20[^32] Conditions à remplir pour diriger des activités J+S
 
 <sup>1</sup> Pour diriger des activités réalisées dans le cadre de cours ou de camps J+S, les moniteurs J+S engagés doivent avoir suivi l’une des formations visées à l’annexe 3 pour le groupe cible concerné.
 
@@ -215,21 +190,21 @@ Les experts J+S reconnus doivent être titulaires d’une reconnaissance de moni
 
 <sup>3</sup> Les moniteurs J+S requis en vertu de l’al. 2 ne sont pas assimilés à des moniteurs supplémentaires au sens de l’annexe 2 OPESp et aucun montant de base au sens de l’annexe 3, let. A, OPESp n’est alloué à ce titre.
 
-###### Art. 21[^31]
+###### Art. 21[^33]
 
-###### Art. 22[^32] Entraînements complémentaires du mental et de la condition physique
+###### Art. 22[^34] Entraînements complémentaires du mental et de la condition physique
 
 Des entraînements complémentaires du mental et de la condition physique peuvent être dispensés dans des cours J+S par les personnes suivantes:
 
 - a. moniteurs J+S ayant suivi une formation continue spécifique;
 - <sup>b.</sup> moniteurs J+S n’ayant pas suivi de formation continue spécifique dans les sports J+S dans lesquels ils sont titulaires d’une reconnaissance de moniteur;
-- c.[^33] ...
+- c.[^35] ...
 
-###### Art. 23 et 24[^34]
+###### Art. 23 et 24[^36]
 
 # Section 5 ...
 
-###### Art. 25 et 26[^35]
+###### Art. 25 et 26[^37]
 
 # Section 6 Experts J+S
 
@@ -239,7 +214,7 @@ Des entraînements complémentaires du mental et de la condition physique peuven
 
 <sup>2</sup> À travers leur engagement dans une formation et une formation continue d’experts J+S, les experts J+S remplissent aussi l’obligation de formation continue attachée à leur reconnaissance d’expert J+S.
 
-<sup>3</sup> ...[^36]
+<sup>3</sup> ...[^38]
 
 ###### Art. 28 Engagement d’experts dans la formation et la formation continue des moniteurs J+S
 
@@ -248,7 +223,7 @@ Des entraînements complémentaires du mental et de la condition physique peuven
 Dans les offres suivantes de la formation et de la formation continue des moniteurs J+S, le nombre maximum de participants par expert J+S est, par dérogation:
 
 - a. de douze pour l’aviron, le canoë-kayak, la planche à voile, le ski, le snowboard, le sport de camp/trekking et la voile;
-- b. de six pour l’alpinisme, l’escalade sportive et les excursions à skis.[^37]
+- b. de six pour l’alpinisme, l’escalade sportive et les excursions à skis.[^39]
 
 <sup>2</sup> Les experts J+S engagés dans une offre de la formation des cadres peuvent être engagés à titre complémentaire pour donner ponctuellement des leçons dans une autre offre qui se déroule simultanément ou qui se chevauche avec la première. Leur activité n’est soutenue par des subventions qu’une seule fois en tout.
 
@@ -258,19 +233,19 @@ Dans les offres suivantes de la formation et de la formation continue des monite
 
 <sup>1</sup>
 
-Il est versé une indemnité au sens de l’art. 1*a*, al. 4 de la loi du 25 septembre 1952 sur les allocations pour perte de gain[^38] pour la participation aux cours et aux modules de la formation des cadres J+S suivants, ayant lieu sur place ou en ligne en mode synchrone:[^39]
+Il est versé une indemnité au sens de l’art. 1*a*, al. 4 de la loi du 25 septembre 1952 sur les allocations pour perte de gain[^40] pour la participation aux cours et aux modules de la formation des cadres J+S suivants, ayant lieu sur place ou en ligne en mode synchrone:[^41]
 
 - a. cours de moniteurs J+S réalisés par l’OFSPO ou par les cantons;
 - b. cours de coachs J+S réalisés par l’OFSPO ou par les cantons;
-- c.[^40] ...
+- c.[^42] ...
 - d. cours d’experts J+S réalisés par l’OFSPO;
 - e. cours de cadres au sens de l’art. 43, al. 4, OPESp, à raison de 5 jours par année civile au maximum;
 - f. modules de formation continue pour les cadres J+S réalisés par l’OFSPO ou par les cantons, à raison de 30 jours par année civile au maximum;
-- g.[^41] cursus de la Formation des entraîneurs de la Haute école fédérale de sport de Macolin préparant à un examen professionnel fédéral ou à un examen professionnel supérieur en vue de l’obtention du titre d’«entraîneur de sport de performance avec brevet fédéral» ou du titre d’«entraîneur de sport d’élite avec diplôme fédéral», à raison de 6 jours par cours au maximum.
+- g.[^43] cursus de la Formation des entraîneurs de la Haute école fédérale de sport de Macolin préparant à un examen professionnel fédéral ou à un examen professionnel supérieur en vue de l’obtention du titre d’«entraîneur de sport de performance avec brevet fédéral» ou du titre d’«entraîneur de sport d’élite avec diplôme fédéral», à raison de 6 jours par cours au maximum.
 
 <sup>2</sup> Les offres de formation des cadres J+S qui font partie de filières de formation d’institutions de formation cantonales et qui sont réalisées par ces dernières ne donnent pas lieu au versement d’indemnités pour perte de gain, par dérogation à l’al. 1.
 
-<sup>3</sup> Il n’est pas versé d’allocation pour perte de gain aux personnes qui ont été autorisées à exercer une activité de cadre J+S en vertu de l’art. 21, al. 2 OPESp mais qui n’exercent pas d’activité lucrative en Suisse.[^42]
+<sup>3</sup> Il n’est pas versé d’allocation pour perte de gain aux personnes qui ont été autorisées à exercer une activité de cadre J+S en vertu de l’art. 21, al. 2 OPESp mais qui n’exercent pas d’activité lucrative en Suisse.[^44]
 
 # Section 8 Disposition finale
 
@@ -412,40 +387,34 @@ Annexe 3
 | Water-polo | Natation, natation artistique, natation de sauvetage, plongeon, water-polo, |
 | Wushu/kung-fu | Wushu/kung-fu |
 
-1.2 Jusqu’au 31 décembre 2025, pour diriger une activité J+S dans les sports alpinisme, sport de camp/trekking et excursions à skis, au moins un des moniteurs engagés devra, en complément au chiffre 1.1, avoir suivi:
+1.2 Pour diriger un camp J+S dans le sport de camp/trekking, au moins un des moniteurs engagés devra, en complément du chiffre 1.1, avoir suivi:
 
-- a) une formation de base de plus de 8 jours; ou
-- b) une formation complémentaire de chef de cours ou de chef de camp.
+- a. une formation de base de plus de 8 jours, ou
+- b. une formation complémentaire de chef de camp.
 
 ## 2. Reconnaissance supplémentaire Sécurité
 
 Pour diriger des activités J+S soumises à des dispositions de sécurité particulières dans les sports suivants, au moins un des moniteurs engagés doit disposer non seulement de la ou des reconnaissances visées au chiffre 1 mais aussi de la reconnaissance supplémentaire Sécurité:
 
-| Sport | Activité spécifique | Reconnaissance supplémentaire Sécurité requise |
+| Sport | Activité spécifique | Reconnaissance supplémentaire <br>Sécurité requise |
 |---|---|---|
-| Canoë-kayak | Descentes de rivières d’eaux vives présentant un degré de difficulté égal ou inférieur à II (excursions) | Canoë-kayak avec complément «excursions» ou Canoë-kayak avec complément «eaux vives» |
+| Alpinisme | – Courses de haute montagne présentant un degré de difficulté allant de PD– à PD+– Voies rocheuses de plusieurs longueurs, équipées | Alpinisme avec complément «Courses PD» |
+| Alpinisme | – Courses de haute montagne présentant un degré de difficulté égal ou supérieur à AD–– Voies rocheuses de plusieurs longueurs | Alpinisme avec complément «Courses de haute montagne» |
+| Canoë-kayak | Descentes de rivières d’eaux vives présentant un degré de difficulté égal ou inférieur à II (excursions) | Canoë-kayak avec complément «excursions» ou complément «eaux vives» |
 | Canoë-kayak | Descentes de rivières d’eaux vives présentant un degré de difficulté supérieur à II (eaux vives) | Canoë-kayak avec complément «eaux vives» |
-| Ski/snowboard | Descentes hors-piste autonomes sur des pentes correspondant au degré de difficulté PD | Ski avec complément «freeride» |
-
-## 3. Formation continue Sécurité
-
-Pour diriger des activités J+S soumises à des dispositions de sécurité particulières dans les sports suivants, au moins un des moniteurs engagés doit non seulement disposer de la ou des reconnaissances visées au chiffre 1 mais aussi avoir suivi la formation continue Sécurité:
-
-| Sport | Activité spécifique | Formation continue Sécurité |
-|---|---|---|
-| Alpinisme | – Course en haute montagne jusqu’au degré de difficulté PD+– Parcours d’escalade sportive équipés nécessitant plus d’une longueur de corde– Jardins d’escalade | Chef de cours 1 |
-| Alpinisme | Courses en haute montagne sans limite de difficulté | Chef de cours 2 |
-| Escalade sportive | Escalade sportive sur rocher | Chef de cours |
-| Excursions à skis | Excursions à skis sans glaciers ni arrêtes nécessitant l’utilisation de cordes | Chef de cours 1 |
-| Excursions à skis | Excursions à skis sans limite de difficulté | Chef de cours 2 |
-| Sport de camp/trekking | Excursions avec bivouac <br>au-dessus de la limite forestière, présentant un degré de difficulté égal ou inférieur à T3 | Sport de camp/trekking avec complément domaine soumis à des dispositions de sécurité particulières «montagne» |
-| Sport de camp/trekking | – Activités en rivières d’eaux vives présentant un degré de difficulté égal ou inférieur à II en embarcation ouverte ou en radeau – Trekkings en rivières difficiles– Descentes de rivières à la nage difficiles– Surf en rivière | Sport de camp/trekking avec complément domaine soumis à des dispositions de sécurité particulières «eau» |
-| Sport de camp/trekking | – Camps d’hiver dans une région isolée sans garantie d’accès en hiver– Bivouacs sous tente, dans un igloo, etc. sans abri en dur bénéficiant d’un accès garanti en hiver– Randonnées à raquettes, difficiles ou longues | Sport de camp/trekking avec complément domaine soumis à des dispositions de sécurité particulières «hiver» |
+| Escalade sportive | Escalade sportive sur rocher | Escalade sportive avec complément «roche» |
+| Excursions à skis | Excursions à skis sans glaciers ni arêtes nécessitant l’utilisation de cordes et présentant un degré de difficulté allant de PD à AD+ | Excursions à skis avec complément «Courses AD» |
+| Excursions à skis | Excursions à skis à partir du degré de difficulté D– | Excursions à skis avec complément «ski de randonnée en haute montagne» |
+| Ski | Descentes hors-piste autonomes sur des pentes présentant un degré de difficulté allant jusqu’à PD | Ski avec complément «freeride» |
+| Snowboard | Descentes hors-piste autonomes sur des pentes présentant un degré de difficulté allant jusqu’à PD | Snowboard avec complément «freeride» |
+| Sport de camp/<br>trekking | Excursions avec bivouac au-dessus de la limite forestière, présentant un degré de difficulté égal ou inférieur à T3 | Sport de camp/trekking avec complément domaine soumis à des dispositions de sécurité particulières «montagne» |
+| Sport de camp/<br>trekking | – Activités en rivières d’eaux vives présentant un degré de difficulté égal ou inférieur à II en embarcation ouverte ou en radeau– Trekkings en rivières difficiles– Descentes de rivières à la nage difficiles– Surf en rivière | Sport de camp/trekking avec complément domaine soumis à des dispositions de sécurité particulières «eau» |
+| Sport de camp/<br>trekking | – Camps d’hiver dans une région isolée sans garantie d’accès en hiver– Bivouacs sous tente, dans un igloo, etc., sans abri en dur bénéficiant d’un accès garanti en hiver– Randonnées à raquettes, difficiles ou longues | Sport de camp/trekking avec complément domaine soumis à des dispositions de sécurité particulières «hiver» |
 
 [^1]: RS 415.01
 [^2]: RS 415.011
 [^3]: RS 834.11
-[^4]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 16 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6595).
+[^4]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 675).
 [^5]: Abrogé par le ch. I de l’O de l’OFSPO du 26 oct. 2015, avec effet au 1er déc. 2015 (RO 2015 4129).
 [^6]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 219).
 [^7]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 219).
@@ -464,23 +433,25 @@ Pour diriger des activités J+S soumises à des dispositions de sécurité parti
 [^20]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 16 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6595).
 [^21]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 16 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6595).
 [^22]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 219).
-[^23]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 8 avr. 2020, en vigueur depuis le 1er oct. 2021 (RO 2020 1537).
-[^24]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 16 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6595).
-[^25]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 219).
-[^26]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 219).
-[^27]: Abrogé par le ch. I de l’O de l’OFSPO du 30 mars 2022, avec effet au 1er déc. 2022 (RO 2022 219).
+[^23]: Abrogé par le ch. I de l’O de l’OFSPO du 29 oct. 2025, avec effet au 1er janv. 2026 (RO 2025 675).
+[^24]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 8 avr. 2020, en vigueur depuis le 1er oct. 2021 (RO 2020 1537).
+[^25]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 29 oct. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 675).
+[^26]: Abrogé par le ch. I de l’O de l’OFSPO du 29 oct. 2025, avec effet au 1er janv. 2026 (RO 2025 675).
+[^27]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 219).
 [^28]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 219).
-[^29]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 8 avr. 2020, en vigueur depuis le 1er oct. 2021 (RO 2020 1537).
+[^29]: Abrogé par le ch. I de l’O de l’OFSPO du 30 mars 2022, avec effet au 1er déc. 2022 (RO 2022 219).
 [^30]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 219).
-[^31]: Abrogé par le ch. I de l’O de l’OFSPO du 30 mars 2022, avec effet au 1er déc. 2022 (RO 2022 219).
-[^32]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4129).
-[^33]: Abrogée par le ch. I de l’O de l’OFSPO du 16 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6595).
-[^34]: Abrogés par le ch. I de l’O de l’OFSPO du 26 oct. 2015, avec effet au 1er déc. 2015 (RO 2015 4129).
-[^35]: Abrogés par le ch. I de l’O de l’OFSPO du 16 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6595).
-[^36]: Abrogé par le ch. I de l’O de l’OFSPO du 16 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6595).
-[^37]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 219).
-[^38]: RS 834.1
+[^31]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 8 avr. 2020, en vigueur depuis le 1er oct. 2021 (RO 2020 1537).
+[^32]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 219).
+[^33]: Abrogé par le ch. I de l’O de l’OFSPO du 30 mars 2022, avec effet au 1er déc. 2022 (RO 2022 219).
+[^34]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 26 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4129).
+[^35]: Abrogée par le ch. I de l’O de l’OFSPO du 16 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6595).
+[^36]: Abrogés par le ch. I de l’O de l’OFSPO du 26 oct. 2015, avec effet au 1er déc. 2015 (RO 2015 4129).
+[^37]: Abrogés par le ch. I de l’O de l’OFSPO du 16 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6595).
+[^38]: Abrogé par le ch. I de l’O de l’OFSPO du 16 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6595).
 [^39]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 219).
-[^40]: Abrogée par le ch. I de l’O de l’OFSPO du 16 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6595).
+[^40]: RS 834.1
 [^41]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 219).
-[^42]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 219).
+[^42]: Abrogée par le ch. I de l’O de l’OFSPO du 16 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6595).
+[^43]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 219).
+[^44]: Nouvelle teneur selon le ch. I de l’O de l’OFSPO du 30 mars 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 219).
