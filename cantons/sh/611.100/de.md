@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "611.100"
 title: "Finanzhaushaltsgesetz"
 lang: "de"
-version: "2024-12-31"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/611.100/versions/1999/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/611.100/versions/2056/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14556"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Finanzhaushaltsgesetz
 
-Vom 20.02.2017 (Stand 31.12.2024)
+Vom 20.02.2017 (Stand 01.01.2026)
 
 Der Kantonsrat Schaffhausen
 
@@ -27,11 +27,13 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz regelt die Haushaltführung von Kanton und Gemeinden.
 
-<sup>2</sup> Es gilt für die kantonale Verwaltung, für den Kantonsrat, für die Gerichte und unter Vorbehalt abweichender gesetzlicher Bestimmungen zur Rechnungslegung für die selbständigen und unselbständigen Verwaltungsorganisationen des kantonalen öffentlichen Rechts. \*
+<sup>2</sup> Es gilt für die kantonale Verwaltung, den Regierungsrat, den Kantonsrat und die Gerichte. \*
 
-<sup>3</sup> Es gilt unter Vorbehalt abweichender kantonaler Bestimmungen auch für die Gemeinden.
+<sup>3</sup> Es gilt unter Vorbehalt abweichender kantonaler Bestimmungen auch für die Gemeindeorgane. \*
 
-<sup>4</sup> Für die Anstalten des kommunalen Rechts, die Zweckverbände und die übrigen der Zusammenarbeit der Gemeinden dienenden öffentlich-rechtlichen Organisationen gilt dieses Gesetz, soweit nicht besondere Bestimmungen gelten. Diese bedürfen der Genehmigung des für Gemeindeangelegenheiten zuständigen Departementes.
+<sup>4</sup> Für die selbständigen und unselbständigen Verwaltungsorganisationen des kantonalen oder kommunalen Rechts gilt dieses Gesetz, soweit nicht besondere Bestimmungen in einem dem Referendum unterstehenden kantonalen oder kommunalen Spezialgesetz vorgesehen sind. Die Rechnungslegung hat dabei stets nach allgemeinen, anerkannten Schweizer Standards zu erfolgen. Die Haushaltsführung mit Globalbudget und Leistungsaufträgen kann vorgesehen werden. \*
+
+<sup>5</sup> Kommunale Erlasse gemäss Abs. 4 bedürfen der Genehmigung des für Gemeindeangelegenheiten zuständigen Departementes. \*
 
 ###### Art. 2 Finanz- und Verwaltungsvermögen
 
@@ -339,6 +341,8 @@ beschliesst:
 
 <sup>4</sup> Rückstellungen werden gebildet für bestehende Verpflichtungen, bei denen der Zeitpunkt der Erfüllung oder die Höhe des künftigen Mittelabflusses mit Unsicherheiten behaftet ist.
 
+<sup>5</sup> Für Leistungen an den Ressourcenausgleich des NFA, die auf Basis des Rechnungsjahrs (Bemessungsjahr des Ressourcenpotential) zu entrichten sind, sind Rückstellungen bis in maximal prognostizierter Höhe zu bilden. \*
+
 ###### Art. 30 Bewertung des Fremdkapitals und des Finanzvermögens
 
 <sup>1</sup> Das Fremdkapital und das Finanzvermögen werden unter Vorbehalt von Abs. 2 zum Nominalwert bewertet.
@@ -460,7 +464,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat erlässt die für den Vollzug dieses Gesetzes erforderlichen Ausführungsbestimmungen. Soweit er für die Gemeinden keine Vorgaben trifft, können diese eigene Ausführungsbestimmungen erlassen.
 
-<sup>2</sup> Der Regierungsrat bezeichnet das anzuwendende Regelwerk.
+<sup>2</sup> Anzuwendendes Regelwerk für die Rechnungslegung ist das Harmonisierte Rechnungsmodell für die Kantone und Gemeinden (HRM2) in der jeweilig gültigen Fassung. Gesetzliche Regelungen gehen HRM2 vor. Der Regierungsrat kann in begründeten Ausnahmefällen von HRM2 abweichen, er muss die Abweichungen im Anhang zur Jahresrechnung offenlegen und begründen. \*
 
 <sup>3</sup> Für den Kanton erlässt das Finanzdepartement die erforderlichen Weisungen zum Finanzwesen, soweit dies nicht dem Regierungsrat zusteht, insbesondere zur fachlichen, organisatorischen und technischen Ausgestaltung der Buchführung, die den Verwaltungseinheiten übertragen ist.
 
@@ -515,7 +519,13 @@ Abl. 2017, S. 335, S. 866
 | 15.05.2023 | 01.01.2024 | Art. 12a | totalrevidiert | Abl. 2023, S. 902, S. 2119 |
 | 15.05.2023 | 01.01.2024 | Art. 45<sup>bis</sup> | eingefügt | Abl. 2023, S. 902, S. 2119 |
 | 31.03.2025 | 31.12.2024 | Art. 12a Abs. 6 | geändert | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
+| 31.03.2025 | 01.01.2026 | Art. 29 Abs. 5 | eingefügt | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
+| 31.03.2025 | 01.01.2026 | Art. 43 Abs. 2 | geändert | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
 | 31.03.2025 | 31.12.2024 | Art. 45<sup>bis</sup> Abs. 1 | geändert | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
+| 08.09.2025 | 01.01.2026 | Art. 1 Abs. 2 | geändert | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
+| 08.09.2025 | 01.01.2026 | Art. 1 Abs. 3 | geändert | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
+| 08.09.2025 | 01.01.2026 | Art. 1 Abs. 4 | geändert | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
+| 08.09.2025 | 01.01.2026 | Art. 1 Abs. 5 | eingefügt | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -523,9 +533,15 @@ Abl. 2017, S. 335, S. 866
 |---|---|---|---|---|
 | Erlass | 20.02.2017 | 01.01.2018 | Erstfassung | Abl. 2017, S. 335, S. 866 |
 | Art. 1 Abs. 2 | 02.12.2019 | 31.12.2019 | geändert | Abl. 2019, S. 2047, 2020, S. 475 |
+| Art. 1 Abs. 2 | 08.09.2025 | 01.01.2026 | geändert | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
+| Art. 1 Abs. 3 | 08.09.2025 | 01.01.2026 | geändert | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
+| Art. 1 Abs. 4 | 08.09.2025 | 01.01.2026 | geändert | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
+| Art. 1 Abs. 5 | 08.09.2025 | 01.01.2026 | eingefügt | Abl. 12.09.2025, S. 12, Abl. 19.12.2025, S. 13 |
 | Art. 12a | 15.05.2023 | 01.01.2024 | totalrevidiert | Abl. 2023, S. 902, S. 2119 |
 | Art. 12a Abs. 6 | 31.03.2025 | 31.12.2024 | geändert | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
+| Art. 29 Abs. 5 | 31.03.2025 | 01.01.2026 | eingefügt | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
 | Art. 32 Abs. 2 | 02.12.2019 | 31.12.2019 | geändert | Abl. 2019, S. 2047, 2020, S. 475 |
+| Art. 43 Abs. 2 | 31.03.2025 | 01.01.2026 | geändert | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
 | Art. 45 Abs. 1 | 02.12.2019 | 31.12.2019 | geändert | Abl. 2019, S. 2047, 2020, S. 475 |
 | Art. 45<sup>bis</sup> | 15.05.2023 | 01.01.2024 | eingefügt | Abl. 2023, S. 902, S. 2119 |
 | Art. 45<sup>bis</sup> Abs. 1 | 31.03.2025 | 31.12.2024 | geändert | Abl. 04.04.2025, S. 13, Abl. 04.07.2025, S. 14 |
