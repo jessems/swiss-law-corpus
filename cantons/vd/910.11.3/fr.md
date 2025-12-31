@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "910.11.3"
 title: "ARRÊTÉ relatif aux contributions allouées pour les années 2024 à 2025 aux exploitants agricoles qui estivent leur bétail sur France"
 lang: "fr"
-version: "2024-08-15"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2239448/html"
+version: "2026-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/910.11.3?id=e6bddaa4-00f8-4484-8f10-3b2c59210855"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24322"
 format: "portal-html"
 ---
@@ -41,7 +41,7 @@ arrête
 
 ###### Art. 3 Montant[^6]
 
-<sup>1</sup> Le montant de l'aide est de Fr. 50.- par pâquier normal. Le montant total des aides individuelles prévues à l'article premier du présent arrêté ne peut dépasser la somme de Fr. 150'000.- par année.
+<sup>1</sup> Le montant de l'aide est de Fr. 40.- par pâquier normal. Le montant total des aides individuelles prévues à l'article premier du présent arrêté ne peut dépasser la somme de Fr. 100'000.- par année.
 
 <sup>2</sup> Si le plafond budgétaire est atteint, le montant de l'aide est réduit en proportion.
 
@@ -57,7 +57,7 @@ arrête
 
 ###### Art. 6 Exécution[^7]
 
-<sup>1</sup> Le Département des finances et de l'agriculture est chargé de l'exécution du présent arrêté, qui entre en vigueur le 15 août 2024 et prend fin le 31 décembre 2025.
+<sup>1</sup> Le Département de l'agriculture, de la durabilité et du climat et du numérique est chargé de l'exécution du présent arrêté, qui entre en vigueur le 1<sup>er</sup> janvier 2026 et prend fin le 31 décembre 2029.
 
 [^1]: Loi du 07.09.2010 sur l'agriculture vaudoise (BLV 910.03)
 [^2]: Règlement du 15.12.2010 d'application de la loi sur l'agriculture vaudoise (BLV 910.03.1)
