@@ -3,65 +3,43 @@ jurisdiction: "SG"
 number: "811.12"
 title: "Verordnung über den Ausgleich der Folgen der kalten Progression"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249362/de"
+version: "2026-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.12/versions/3821/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34473"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
-
 811.12
 
-Verordnung
-über den Ausgleich der Folgen der kalten Progression
-vom 15. Oktober 2024 (Stand 1. Januar 2025)
+Verordnung<br>über den Ausgleich der Folgen der kalten Progression
+
+vom 07.10.2025 (Stand 01.01.2026)
 
 Die Regierung des Kantons St.Gallen
+
 erlässt
-in Ausführung von Art. 317 Abs. 2 des Steuergesetzes vom 9. April 19981
-als Verordnung:2
-Art. 1
 
-Gegenstand
+in Ausführung von Art. 317 Abs. 2 des Steuergesetzes vom 9. April 1998[^1]
 
-Dieser Erlass regelt die Anpassung der Tarifstufen und Abzüge der Einkommenssteuer der natürlichen Personen an den Landesindex der Konsumentenpreise.
-1
+als Verordnung:[^2]
 
-1
-2
+###### Art. 1 Gegenstand
 
-sGS 811.1.
-In Vollzug ab 1. Januar 2025.
+<sup>1</sup> Dieser Erlass regelt die Anpassung der Tarifstufen und Abzüge der Einkommenssteuer der natürlichen Personen an den Landesindex der Konsumentenpreise.
 
-nGS 2024-038
+nGS 2025-044
 
-811.12
+# \* Änderungstabelle - Nach Bestimmung
 
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2025-044 | 07.10.2025 | 01.01.2026 |
 
-Änderungstyp
-Grunderlass
+# \* Änderungstabelle - Nach Erlassdatum
 
-nGS-Fundstelle
-2024-038
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 07.10.2025 | 01.01.2026 | Erlass | Grunderlass | 2025-044 |
 
-Erlassdatum Vollzugsbeginn
-15.10.2024
-01.01.2025
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-15.10.2024
-01.01.2025
-Erlass
-
-2
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2024-038
+[^1]: sGS 811.1.
+[^2]: In Vollzug ab 1. Januar 2026.
