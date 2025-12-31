@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.12"
 title: "Verordnung über die Ausübung der Patentfischerei in den Jahren 2025, 2026 und 2027"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/250419/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5218"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 923.12
 Verordnung über die Ausübung der Patentfischerei in den
 Jahren 2025, 2026 und 2027 (FischV)
-vom 01.10.2024 (Fassung in Kraft getreten am 01.01.2025)
+vom 01.10.2024 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 21. Juni 1991 über die Fischerei (BGF)
@@ -1958,41 +1958,55 @@ Ausübung der Patentfischerei 2025-2027 – V
 Beschluss
 01.10.2024
 29.10.2024
+15.12.2025
 
 Berührtes Element
 Erlass
 Art. 54 Abs. 2, b), 1.
+Anhang 3
 
 Änderungstyp
 Grunderlass
 geändert
+Inhalt geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2025
+01.01.2025
+01.01.2026
+
+Quelle (ASF seit 2002)
 2024_067
-01.01.2025
 2024_078
+2025_109
+
+Inkrafttreten
+01.01.2025
+01.01.2025
+01.01.2026
+
+Quelle (ASF seit 2002)
+2024_067
+2024_078
+2025_109
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 54 Abs. 2, b), 1.
+Anhang 3
 
 Änderungstyp
 Grunderlass
 geändert
+Inhalt geändert
 
 Beschluss
 01.10.2024
 29.10.2024
+15.12.2025
 
 33
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2025
-2024_067
-01.01.2025
-2024_078
 
 923.12
 
@@ -2254,15 +2268,16 @@ Preise Fischereipatente (Art. 4 Abs. 1 und 5 Abs. 2)
 PATENTPREIS ERWACHSENE
 nach Wohnsitz
 
-Freibur
-g
+PATENTPREIS
+MINDERJÄHRIGE
+nach Wohnsitz
+
+Freiburg
 /Waadt
 
-Freibur
-g
+Freiburg
 /Waadt
-AHV/I
-V
+AHV/IV
 
 Ausserhalb d.
 Kantons
@@ -2273,102 +2288,7 @@ Depot
 Taxe
 (Art. 5)
 
-160. –
-
-80. –
-
-320. –
-
-100. –
-
-B Wasserläufe
-
-140. –
-
-70. –
-
-280. –
-
-C Seen
-
-116. –
-
-58. –
-
-232. –
-
-44. –
-
-22. –
-
-88. –
-
-90. –
-
-Ausgeschlossen
-
-180. –
-
-55. –
-
-55. –
-
-110. –
-
-80. –
-
-40. –
-
-160. –
-
-100. –
-
-B Wasserläufe
-
-70. –
-
-35. –
-
-140. –
-
-C Seen
-
-58. –
-
-29. –
-
-116. –
-
-22. –
-
-11. –
-
-44. –
-
-45. –
-
-Ausgeschlossen
-
-90. –
-
-46. –
-
-23. –
-
-92. –
-
-26. –
-
-Ausgeschlossen
-
-17. –
-
-PATENTPREIS
-MINDERJÄHRIGE
-nach Wohnsitz
-
-Freibur
-g
+Freiburg
 /Waadt
 
 Ausserhalb d.
@@ -2377,127 +2297,217 @@ Kantons
 Depot
 (Art. 9)
 
-60. –
+A Seen und
+Wasserläufe
 
-80. –
+160.–
 
-160. –
+80.–
 
-100. –
+320.–
 
-100. –
+100.–
 
-60. –
+60.–
 
-70. –
+80.–
 
-140. –
+160.–
 
-100. –
+100.–
 
-100. –
+B Wasserläufe
 
-60. –
+140.–
 
-58. –
+70.–
 
-116. –
+280.–
 
-100. –
+100.–
 
-15. –
+60.–
 
-22. –
+70.–
 
-44. –
+140.–
 
-90. –
+100.–
 
-180. –
+C Seen
 
-30. –
+116.–
 
-40. –
+58.–
 
-80. –
+232.–
 
-100. –
+100.–
 
-100. –
+60.–
 
-30. –
+58.–
 
-35. –
+116.–
 
-70. –
+100.–
 
-100. –
+44.–
 
-100. –
+22.–
 
-30. –
+88.–
 
-29. –
+15.–
 
-58. –
+22.–
 
-100. –
+44.–
 
-7. –
-
-11. –
-
-22. –
-
-45. –
-
-90. –
-
-23. –
-
-46. –
-
-52. –
-
-26. –
-
-52. –
-
-8.50
-
-34. –
-
-8.50
-
-17. –
-
-6. –
-
-6. –
-
-6. –
-
-6. –
-
-6. –
-
-8. –
+90.–
 
 Ausgeschlossen
 
-16. –
+180.–
 
-8. –
+90.–
 
-16. –
+180.–
 
-Jahrespatent
+55.–
 
-A
-Seen
+55.–
+
+110.–
+
+A Seen und
 Wasserläufe
 
-und
+80.–
+
+40.–
+
+160.–
+
+100.–
+
+30.–
+
+40.–
+
+80.–
+
+100.–
+
+B Wasserläufe
+
+70.–
+
+35.–
+
+140.–
+
+100.–
+
+30.–
+
+35.–
+
+70.–
+
+100.–
+
+C Seen
+
+58.–
+
+29.–
+
+116.–
+
+100.–
+
+30.–
+
+29.–
+
+58.–
+
+100.–
+
+22.–
+
+11.–
+
+44.–
+
+7.–
+
+11.–
+
+22.–
+
+45.–
+
+Ausgeschlossen
+
+90.–
+
+45.–
+
+90.–
+
+46.–
+
+23.–
+
+92.–
+
+23.–
+
+46.–
+
+26.–
+
+Ausgeschlossen
+
+52.–
+
+26.–
+
+52.–
+
+30.–
+
+15.–
+
+45.–
+
+15.–
+
+30.–
+
+15.–
+
+15.–
+
+15.–
+
+15.–
+
+15.–
+
+8.–
+
+Ausgeschlossen
+
+16.–
+
+8.–
+
+16.–
+
+Jahrespatent
 
 F Grosser Kanal
 (Bibera) und
@@ -2508,33 +2518,21 @@ G Gastpatent
 (Zusatz A, B, C)
 Halbjahrespatent
 
-A
-Seen
-Wasserläufe
-
-und
-
 F Grosser Kanal
 (Bibera) und
 Broyekanal
 D Wasserfahrzeug
 (Zusatz A, C)
 Wochenpatent
-
-A
-Seen
-und
+A Seen und
 Wasserläufe
 D Wasserfahrzeug
 (Zusatz A)
 
-15. –
+15.–
 
 Tagespatent
-
-A
-Seen
-und
+A Seen und
 Wasserläufe
 F Grosser Kanal
 (Bibera) und
