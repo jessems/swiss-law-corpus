@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "128.213"
 title: "Juristische Prüfungsverordnung"
 lang: "de"
-version: "2025-06-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/128.213/versions/5544/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/128.213/versions/5545/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15865"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Juristische Prüfungsverordnung
 
 (JPV)
 
-Vom 04.07.2000 (Stand 01.06.2025)
+Vom 04.07.2000 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Bestand und Wahl
 
-<sup>1</sup> Die Anwalts-, die Gerichtsschreiber- und die Notariatsprüfung werden von der Juristischen Prüfungskommission abgenommen.
+<sup>1</sup> Die Anwalts- und die Notariatsprüfung werden von der Juristischen Prüfungskommission abgenommen.\*
 
 <sup>2</sup> Die Juristische Prüfungskommission besteht aus 5 Mitgliedern und 5 Ersatzmitgliedern, darunter je mindestens zwei im solothurnischen Anwaltsregister eingetragene Rechtsanwälte oder Rechtsanwältinnen.
 
@@ -41,13 +41,7 @@ beschliesst:
 
 <sup>1</sup> Zur Anwaltsprüfung wird zugelassen, wer das Rechtspraktikum nach dieser Verordnung absolviert hat und sich ausweist über ein an einer schweizerischen Universität mit dem Master oder dem Lizentiat abgeschlossenes juristisches Studium; der Abschluss an einer ausländischen Universität ist gleichgestellt, soweit vom Bundesrecht geboten.
 
-###### § 3 Gerichtsschreiberprüfung
-
-<sup>1</sup> Zur Gerichtsschreiberprüfung wird zugelassen, wer sich ausweist über:
-
-- a) Arbeit von 3 Jahren auf solothurnischen Gerichten, davon mindestens je ein Jahr bei einem Zivil- und einem Strafgericht und in der Regel 6 Monate beim Obergericht;
-- b)\* den erfolgreichen Abschluss der juristischen Grundausbildung oder einer gleichwertigen Ausbildung in allen Rechtsgebieten, die in § 2 der Verordnung über die juristische Grundausbildung[^5] aufgezählt sind;
-- c)\* die Empfehlungen in fachlicher Hinsicht durch die Gerichte, bei welchen die Arbeit im Sinne von Buchstabe a geleistet wurde.
+###### § 3\* …
 
 ###### § 4 Notariatsprüfung
 
@@ -56,7 +50,7 @@ beschliesst:
 - a) das Schweizer Bürgerrecht;
 - b) Wohnsitz im Kanton Solothurn während mindestens zwei Jahren seit Vollendung des 18. Altersjahres;
 - c) Arbeit von 3 Jahren auf einer solothurnischen Amtschreiberei (Notariat, Grundbuchamt, Erbschaftsamt, Handelsregister, Betreibungs- und Konkursamt);
-- d)\* den lückenlosen Besuch der Ausbildung gemäss der Verordnung über Seminarkurse für Angestellte der Amtschreibereien zur Vorbereitung auf die solothurnische Notariatsprüfung vom 7. Juni 2005[^6];
+- d)\* den lückenlosen Besuch der Ausbildung gemäss der Verordnung über Seminarkurse für Angestellte der Amtschreibereien zur Vorbereitung auf die solothurnische Notariatsprüfung vom 7. Juni 2005[^5];
 - e)\* die Empfehlung in fachlicher Hinsicht durch die Konferenz der Fachlehrkräfte.
 
 <sup>2</sup> Zur Notariatsprüfung wird ferner zugelassen, wer sich ausweist über:
@@ -68,13 +62,13 @@ beschliesst:
 
 ###### § 4<sup>bis</sup>\* Allgemeine Voraussetzungen
 
-<sup>1</sup> Wer um Zulassung zur Anwalts-, Gerichtsschreiber- oder Notariatsprüfung ersucht, muss überdies voll handlungsfähig und verlustscheinslos sein und darf nicht wegen Verhaltensweisen, die mit dem Beruf als Anwalt, Gerichtsschreiber oder Notar nicht vereinbar sind, strafrechtlich verfolgt oder verurteilt sein.
+<sup>1</sup> Wer um Zulassung zur Anwalts- oder Notariatsprüfung ersucht, muss überdies voll handlungsfähig und verlustscheinslos sein und darf nicht wegen Verhaltensweisen, die mit dem Beruf als Anwalt, Gerichtsschreiber oder Notar nicht vereinbar sind, strafrechtlich verfolgt oder verurteilt sein.\*
 
 ###### § 5 Verfahren
 
 <sup>1</sup> Die Zulassung wird vom Departement auf schriftliches Gesuch hin verfügt. Für das Verfahren um Zulassung zur Prüfung ist § 6 Absatz 2 anwendbar. Personen, die nach § 6 zum Rechtspraktikum zugelassen worden sind, haben jedoch nur dann eine kurze Beschreibung des Lebenslaufs und einen Auszug aus dem Zentralstrafregister einzureichen, wenn das Departement dies ausdrücklich verlangt.\*
 
-<sup>2</sup> Die mündliche Anwaltsprüfung und die mündliche Notariatsprüfung nach § 19 Absatz 3 dieser Verordnung sind innert vier Jahren seit Beendigung des Rechtspraktikums abzulegen, die mündliche Notariatsprüfung nach § 18 Absatz 3 dieser Verordnung und die mündliche Gerichtsschreiberprüfung innert drei Jahren seit Zulassung zur Prüfung. Wer sich nicht rechtzeitig zur Prüfung stellt, ist ausgeschlossen.\*
+<sup>2</sup> Die mündliche Anwaltsprüfung und die mündliche Notariatsprüfung nach § 19 Absatz 3 dieser Verordnung sind innert vier Jahren seit Beendigung des Rechtspraktikums abzulegen, die mündliche Notariatsprüfung nach § 18 Absatz 3 dieser Verordnung innert drei Jahren seit Zulassung zur Prüfung. Wer sich nicht rechtzeitig zur Prüfung stellt, ist ausgeschlossen.\*
 
 <sup>3</sup> Das Departement kann die Fristen nach Absatz 2 aus wichtigen Gründen erstrecken, wobei diese Fristen insgesamt nicht um mehr als die Hälfte erstreckt werden dürfen.\*
 
@@ -175,22 +169,9 @@ beschliesst:
 
 <sup>1</sup> Die Juristische Prüfungskommission legt im Einzelfall im Rahmen des Bundesrechts den Gegenstand der Eignungsprüfung oder des Prüfungsgesprächs für ausländische Anwälte und Anwältinnen fest.
 
-### 4.2.2. Gerichtsschreiberprüfung
+### 4.2.2. …\*
 
-###### § 17
-
-<sup>1</sup> Die schriftliche Gerichtsschreiberprüfung umfasst die Abfassung eines Urteils:
-
-- a) in einem Zivilprozess;
-- b) in einem Strafprozess.
-
-<sup>2</sup> Pro Prüfungsfach stehen 8 Stunden zur Verfügung.
-
-<sup>3</sup> Die mündliche Gerichtsschreiberprüfung umfasst:
-
-- a) Zivilprozessrecht und Grundzüge des Zivilrechts;
-- b) Strafprozessrecht und Grundzüge des Strafrechts;
-- c) Grundzüge des eidgenössischen und kantonalen Staats- und Verwaltungsrechts.
+###### § 17\* …
 
 ### 4.2.3. Notariatsprüfung
 
@@ -240,11 +221,11 @@ beschliesst:
 
 ###### § 22 Übergangsbestimmung: Prüfungen
 
-<sup>1</sup> Für Personen, die bei Inkrafttreten dieser Verordnung aufgrund der Fürsprecherpraktikantenverordung vom 19. Februar 1975 zum Fürsprecherpraktikum[^7] zugelassen sind, gilt folgende Übergangsregelung:
+<sup>1</sup> Für Personen, die bei Inkrafttreten dieser Verordnung aufgrund der Fürsprecherpraktikantenverordung vom 19. Februar 1975 zum Fürsprecherpraktikum[^6] zugelassen sind, gilt folgende Übergangsregelung:
 
 - a) sie vollenden das Fürsprecherpraktikum nach der Verordnung von 1975;
 - b) sie können sich wahlweise zur Anwaltsprüfung allein oder zusätzlich zur Notariatsprüfung anmelden;
-- c) sie legen die Prüfungen nach der vorliegenden Verordnung ab; während der ersten 6 Monate nach Inkrafttreten dieser Verordnung gilt für die schriftlichen und mündlichen Prüfungen noch das Prüfungsreglement für Fürsprecher, Notare und Gerichtsschreiber vom 19. Februar 1975[^8].
+- c) sie legen die Prüfungen nach der vorliegenden Verordnung ab; während der ersten 6 Monate nach Inkrafttreten dieser Verordnung gilt für die schriftlichen und mündlichen Prüfungen noch das Prüfungsreglement für Fürsprecher, Notare und Gerichtsschreiber vom 19. Februar 1975[^7].
 
 <sup>2</sup> Schriftliche Prüfungen, die nach dem Prüfungsreglement von 1975 abgelegt worden sind, gelten als Prüfungen nach der vorliegenden Verordnung. Wer eine unter altem Recht abgelegte schriftliche Prüfung unter neuem Recht erstmals wiederholt, kann sie ein weiteres Mal wiederholen.
 
@@ -274,8 +255,8 @@ beschliesst:
 
 <sup>1</sup> Es sind, unter Vorbehalt von § 22, aufgehoben:
 
-- a) die Verordnung über die Aufnahme von Fürsprecherpraktikanten in staatlichen Amtsstellen (Fürsprecherpraktikantenverordnung) vom 19. Februar 1975[^9];
-- b) das Prüfungsreglement für Fürsprecher, Notare und Gerichtsschreiber vom 19. Februar 1975[^10].
+- a) die Verordnung über die Aufnahme von Fürsprecherpraktikanten in staatlichen Amtsstellen (Fürsprecherpraktikantenverordnung) vom 19. Februar 1975[^8];
+- b) das Prüfungsreglement für Fürsprecher, Notare und Gerichtsschreiber vom 19. Februar 1975[^9].
 
 ###### § 25 Änderung bisherigen Rechts
 
@@ -317,6 +298,12 @@ GS 95, 178
 | 24.02.2009 | 01.05.2009 | § 6 Abs. 2 | geändert | - |
 | 24.02.2009 | 01.05.2009 | § 23<sup>ter</sup> | eingefügt | - |
 | 28.09.2010 | 01.01.2011 | § 1 Abs. 4 | geändert | - |
+| 17.12.2024 | 01.01.2026 | § 1 Abs. 1 | geändert | GS 2024, 49 |
+| 17.12.2024 | 01.01.2026 | § 3 | aufgehoben | GS 2024, 49 |
+| 17.12.2024 | 01.01.2026 | § 4<sup>bis</sup> Abs. 1 | geändert | GS 2024, 49 |
+| 17.12.2024 | 01.01.2026 | § 5 Abs. 2 | geändert | GS 2024, 49 |
+| 17.12.2024 | 01.01.2026 | Titel 4.2.2. | aufgehoben | GS 2024, 49 |
+| 17.12.2024 | 01.01.2026 | § 17 | aufgehoben | GS 2024, 49 |
 | 25.03.2025 | 01.06.2025 | § 5 Abs. 3 | geändert | GS 2025, 9 |
 | 25.03.2025 | 01.06.2025 | § 13 Abs. 3 | geändert | GS 2025, 9 |
 | 25.03.2025 | 01.06.2025 | § 23<sup>quater</sup> | eingefügt | GS 2025, 9 |
@@ -326,16 +313,20 @@ GS 95, 178
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.07.2000 | 01.01.2001 | Erstfassung | GS 95, 178 |
+| § 1 Abs. 1 | 17.12.2024 | 01.01.2026 | geändert | GS 2024, 49 |
 | § 1 Abs. 4 | 28.09.2010 | 01.01.2011 | geändert | - |
 | § 2 | 26.09.2006 | 01.01.2007 | totalrevidiert | - |
+| § 3 | 17.12.2024 | 01.01.2026 | aufgehoben | GS 2024, 49 |
 | § 3 Abs. 1, b) | 22.04.2008 | 01.07.2008 | geändert | - |
 | § 3 Abs. 1, c) | 22.04.2008 | 01.07.2008 | geändert | - |
 | § 4 Abs. 1, d) | 26.09.2006 | 01.01.2007 | geändert | - |
 | § 4 Abs. 1, e) | 26.09.2006 | 01.01.2007 | eingefügt | - |
 | § 4 Abs. 2, c) | 26.09.2006 | 01.01.2007 | geändert | - |
 | § 4<sup>bis</sup> | 24.02.2009 | 01.05.2009 | eingefügt | - |
+| § 4<sup>bis</sup> Abs. 1 | 17.12.2024 | 01.01.2026 | geändert | GS 2024, 49 |
 | § 5 Abs. 1 | 24.02.2009 | 01.05.2009 | geändert | - |
 | § 5 Abs. 2 | 22.04.2008 | 01.07.2008 | geändert | - |
+| § 5 Abs. 2 | 17.12.2024 | 01.01.2026 | geändert | GS 2024, 49 |
 | § 5 Abs. 3 | 25.03.2025 | 01.06.2025 | geändert | GS 2025, 9 |
 | § 6 Abs. 1, a) | 26.09.2006 | 01.01.2007 | geändert | - |
 | § 6 Abs. 1<sup>bis</sup> | 24.02.2009 | 01.05.2009 | eingefügt | - |
@@ -347,6 +338,8 @@ GS 95, 178
 | § 7 Abs. 6 | 26.08.2003 | 01.01.2004 | eingefügt | - |
 | § 8 | 25.06.2007 | 01.09.2007 | aufgehoben | - |
 | § 13 Abs. 3 | 25.03.2025 | 01.06.2025 | geändert | GS 2025, 9 |
+| Titel 4.2.2. | 17.12.2024 | 01.01.2026 | aufgehoben | GS 2024, 49 |
+| § 17 | 17.12.2024 | 01.01.2026 | aufgehoben | GS 2024, 49 |
 | § 23<sup>bis</sup> | 26.09.2006 | 01.01.2007 | eingefügt | - |
 | § 23<sup>ter</sup> | 24.02.2009 | 01.05.2009 | eingefügt | - |
 | § 23<sup>quater</sup> | 25.03.2025 | 01.06.2025 | eingefügt | GS 2025, 9 |
@@ -355,9 +348,8 @@ GS 95, 178
 [^2]: BGS 125.12; § 91 Abs. 3 eingefügt durch § 20 AnwG, Amtsblatt Nr. 21 vom 26. Mai 2000, Seite 989.
 [^3]: BGS 211.1; § 4 Abs. 2<sup>bis</sup> eingefügt durch § 20 AnwG, Amtsblatt Nr. 21 vom 26. Mai 2000, Seite 989.
 [^4]: BGS 126.1.
-[^5]: BGS 128.111.
-[^6]: BGS 128.121.
-[^7]: BGS 126.375.32.
-[^8]: BGS 128.212.
-[^9]: GS 86, 574 (BGS 126.375.32).
-[^10]: GS 86, 577 (BGS 128.212).
+[^5]: BGS 128.121.
+[^6]: BGS 126.375.32.
+[^7]: BGS 128.212.
+[^8]: GS 86, 574 (BGS 126.375.32).
+[^9]: GS 86, 577 (BGS 128.212).
