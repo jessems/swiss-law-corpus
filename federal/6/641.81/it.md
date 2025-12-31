@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Legge federale del 19 dicembre 1997 concernente una tassa sul traffico pesante commisurata alle prestazioni (Legge sul traffico pesante, LTTP)"
 short: "LTTP"
 lang: "it"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20250301/it/xml/fedlex-data-admin-ch-eli-cc-2000-24-20250301-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2000-24-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Legge federale<br>concernente una tassa sul traffico pesante<br>commisurata alle prestazioni<br>(Legge sul traffico pesante, LTTP)
 
-del 19 dicembre 1997 (Stato 1° marzo 2025)
+del 19 dicembre 1997 (Stato 1° gennaio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -49,7 +49,7 @@ La tassa è riscossa sui veicoli pesanti a motore e i rimorchi immatricolati in 
 
 <sup>2</sup> I veicoli adibiti al trasporto di persone sono sottoposti a tassa forfettaria. La tassa annua non supera 5000 franchi. Il Consiglio federale può graduarla secondo le categorie di veicoli.
 
-<sup>3</sup> I tragitti effettuati in traffico combinato non accompagnato danno diritto a una restituzione forfettaria. Il Consiglio federale disciplina i dettagli.[^7]
+<sup>3</sup> ...[^7]
 
 ###### Art. 5 Persone assoggettate al pagamento della tassa
 
@@ -370,11 +370,11 @@ Data dell’entrata in vigore: 1° gennaio 2001[^43] <br>art. 11 cpv. 2: 1° feb
 [^4]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
 [^5]: Abrogata dalla cifra I della LF del 17 mar. 2023, con effetto dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
 [^6]: Abrogato dalla cifra I della LF del 17 mar. 2023, con effetto dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^7]: Introdotto dall’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore dal 1° gen. 2001 (RU 2009 5949; FF 2007 3997).
+[^7]: Introdotto dall’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico (RU 2000 2864; FF 1999 5092). Abrogato dall’all. cifra II n. 1 della LF del 21 mar. 2025 sul trasporto di merci per ferrovia, per idrovia e con impianti a fune, con effetto dal 1° gen. 2026 (RU 2025 749; FF 2024 300).
 [^8]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
 [^9]: Introdotto dalla cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
 [^10]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
-[^11]: Introdotto dall’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore dal 1° gen. 2001 (RU 2009 5949; FF 2007 3997).
+[^11]: Introdotto dall’art. 6 n. 1 della LF dell’8 ott. 1999 sul trasferimento del traffico, in vigore dal 1° gen. 2001 (RU 2000 2864; FF 1999 5092).
 [^12]: Nuovo testo giusta la cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
 [^13]: Introdotto dalla cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).
 [^14]: Introdotto dalla cifra I della LF del 17 mar. 2023, in vigore dal 1° mag. 2024 (RU 2024 131; FF 2022 2323).

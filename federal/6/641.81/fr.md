@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/24"
 title: "Loi fédérale du 19 décembre 1997 concernant une redevance sur le trafic des poids lourds liée aux prestations (Loi relative à une redevance sur le trafic des poids lourds, LRPL)"
 short: "LRPL"
 lang: "fr"
-version: "2025-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20250301/fr/xml/fedlex-data-admin-ch-eli-cc-2000-24-20250301-fr-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/24/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-24-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>concernant une redevance sur le trafic des poids lourds liée 
 
 (Loi relative à une redevance sur le trafic des poids lourds, LRPL)
 
-du 19 décembre 1997 (État le 1<sup>er</sup> mars 2025)
+du 19 décembre 1997 (État le 1<sup>er</sup> janvier 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -26,7 +26,7 @@ arrête:
 
 # Section 1 Dispositions générales[^4]
 
-###### Art. 1 ...[^5]
+###### Art. 1 …[^5]
 
 <sup>1</sup> La redevance sur le trafic des poids lourds liée aux prestations (redevance) doit assurer la couverture à long terme des coûts d’infrastructure et des coûts occasionnés à la collectivité par ce trafic, dans la mesure où celui-ci ne compense pas ces coûts par d’autres prestations ou redevances.
 
@@ -51,7 +51,7 @@ La redevance est perçue sur les véhicules lourds immatriculés en Suisse ou à
 
 <sup>2</sup> Pour le transport des personnes par véhicules lourds, la redevance est forfaitaire. Elle se monte à 5000 francs par année au plus. Le Conseil fédéral peut l’échelonner en fonction des différentes catégories de véhicules.
 
-<sup>3</sup> Les trajets effectués dans le trafic combiné non accompagné donnent droit à un remboursement forfaitaire. Le Conseil fédéral règle les modalités.[^7]
+<sup>3</sup> …[^7]
 
 ###### Art. 5 Personnes assujetties
 
@@ -372,11 +372,11 @@ Entrée en vigueur: 1<sup>er</sup> janvier 2001[^43]<br>Art. 11 al. 2: 1<sup>er<
 [^4]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
 [^5]: Abrogé par le ch. I de la LF du 17 mars 2023, avec effet au 1er mai 2024 (RO 2024 131; FF 2022 2323).
 [^6]: Abrogé par le ch. I de la LF du 17 mars 2023, avec effet au 1er mai 2024 (RO 2024 131; FF 2022 2323).
-[^7]: Introduit par l’art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur depuis le 1er janv. 2001 (RO 2009 5949; FF 2007 4147).
+[^7]: Introduit par l’art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic (RO 2000 2864; FF 1999 5440). Abrogé par l’annexe ch. II 1 de la LF du 21 mars 2025 sur le transport de marchandises, avec effet au 1er janv. 2026 (RO 2025 749; FF 2024 300).
 [^8]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
 [^9]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
 [^10]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
-[^11]: Introduit par l’art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur depuis le 1er janv. 2001 (RO 2009 5949; FF 2007 4147).
+[^11]: Introduit par l’art. 6, ch. 1 de la loi du 8 oct. 1999 sur le transfert du trafic, en vigueur depuis le 1er janv. 2001 (RO 2000 2864; FF 1999 5440).
 [^12]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
 [^13]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
 [^14]: Introduit par le ch. I de la LF du 17 mars 2023, en vigueur depuis le 1er mai 2024 (RO 2024 131; FF 2022 2323).
