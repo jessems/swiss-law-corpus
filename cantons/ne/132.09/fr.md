@@ -3,677 +3,424 @@ jurisdiction: "NE"
 number: "132.09"
 title: "Arrêté d'application de la législation fédérale sur l'asile"
 lang: "fr"
-version: "2025-05-27"
-source: "https://www.lexfind.ch/tolv/254229/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/132.09.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11885"
-format: "pdf"
+format: "portal-html"
 ---
 
-132.09
-15
-février
-2012
+15 février 2012
 
-Arrêté
-d'application de la législation fédérale sur l'asile (ALAsi)
+Arrêté d'application de la législation fédérale sur l'asile (ALAsi)
 
-Etat au
-27 mai 2025
+[^1]
+
+Etat au 1<sup>er</sup> janvier 2026
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu l’article 12 de la Constitution fédérale1), du 18 avril 1999;
-vu la loi sur l'asile (LAsi), du 26 juin 19982), et ses ordonnances d'application;
-vu la loi fédérale sur les étrangers (LEtr), du 16 décembre 2005, et ses
-ordonnances d'application3);
-vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19944), et ses
-ordonnances d'application;
-vu la loi d'introduction de la loi fédérale sur le séjour et l'établissement des
-étrangers (LILSEE), du 12 novembre 19965);
-vu la loi sur l'action sociale (LASoc), du 25 juin 19966), et son règlement
-d'exécution;
-vu la loi d'introduction de la loi fédérale sur l'assurance-maladie (LILAMal), du 4
-octobre 19957) et ses dispositions d'applications;
+
+vu l’article 12 de la Constitution fédérale[^2], du 18 avril 1999;
+
+vu la loi sur l'asile (LAsi), du 26 juin 1998[^3], et ses ordonnances d'application;
+
+vu la loi fédérale sur les étrangers (LEtr), du 16 décembre 2005, et ses ordonnances d'application[^4];
+
+vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994[^5], et ses ordonnances d'application;
+
+vu la loi d'introduction de la loi fédérale sur le séjour et l'établissement des étrangers (LILSEE), du 12 novembre 1996[^6];
+
+vu la loi sur l'action sociale (LASoc), du 25 juin 1996[^7], et son règlement d'exécution;
+
+vu la loi d'introduction de la loi fédérale sur l'assurance-maladie (LILAMal), du 4 octobre 1995[^8] et ses dispositions d'applications;
+
 sur la proposition du conseiller d'Etat, chef du Département de l'économie;
+
 arrête:
 
-CHAPITRE PREMIER
-Objet et champ d'application
-Objet
+# CHAPITRE PREMIER Objet et champ d'application
 
-Article premier Le présent arrêté régit l’application de la loi sur l’asile dans le
-canton de Neuchâtel.
+###### Article premier Objet
 
-Champ
-d’application
+Le présent arrêté régit l’application de la loi sur l’asile dans le canton de Neuchâtel.
 
-Art. 2 Il s’applique aux personnes suivantes:
--
+###### Art. 2 Champ d’application
 
-les requérants d'asile (permis N);
-les personnes admises à titre provisoire (permis F);
-les personnes à protéger sans autorisation de séjour (permis S);
-les bénéficiaires de l’aide d’urgence en matière d'asile;
+Il s’applique aux personnes suivantes:
+
+- les requérants d'asile (permis N);
+- les personnes admises à titre provisoire (permis F);
+- les personnes à protéger sans autorisation de séjour (permis S);
+- les bénéficiaires de l’aide d’urgence en matière d'asile;
 
 attribués au canton de Neuchâtel et y séjournant.
 
-FO 2012 No 7
-1) RS 101
-2) RS 142.31
-3) RS 142.20
-4) RSN 832.10
-5) RSN 132.02
-6) RSN 831.0
-7) RSN 821.10
-
-1
-
-132.09
-CHAPITRE 2
-Définition
-Titulaires de
-permis N, F ou S
-
-Art. 3 Par "titulaires de permis N, F ou S", on entend les personnes ayant
-déposé une demande au sens de la loi sur l’asile et ayant obtenu un permis N,
-F ou S en raison de leur statut, soit les requérants d'asile (permis N), les
-personnes admises à titre provisoire (permis F) et les personnes à protéger sans
-autorisation de séjour (permis S), attribuées au canton de Neuchâtel et y étant
-domiciliées.
-
-Bénéficiaire de
-l'aide d'urgence
-
-Art. 4 Par "bénéficiaire de l'aide d'urgence", on entend toute personne frappée
-d’une décision de non-entrée en matière exécutoire ou dont la décision d’asile
-négative ou dont l'admission provisoire est entrée en force, à laquelle un délai
-de départ a été imparti, attribuée au canton de Neuchâtel et à qui l'aide
-d'urgence a été octroyée par le service des migrations.
-
-CHAPITRE 3
-Autorités et organes d'exécution
-Département
-
-Art. 58) 1Le Département de l'économie et de la cohésion sociale (ci-après: le
-département) est chargé de l'exécution du présent arrêté.
-2
-
-Il est notamment compétent pour:
-
-a) arrêter les conditions d'octroi et les modalités de l’aide sociale en matière
-d'asile;
-b) arrêter toutes les mesures qui ont trait à l'octroi de l'aide d'urgence en matière
-d'asile;
-c) conclure une convention avec une ou plusieurs caisse-maladie-autorisée à
-pratiquer dans le canton au sens de l'article 13 de la loi fédérale sur
-l'assurance-maladie (LAMal), du 18 mars 1994, pour l'affiliation des titulaires
-de permis N, F ou S ou des bénéficiaires de l'aide d'urgence;
-d) conclure tout convention utile avec des prestataires de santé;
-e) conclure et résilier les contrats de bail à loyer pour les structures de premier
-accueil situées dans des locaux loués;
-f) déléguer à des œuvres d'entraide autorisées la compétence de gérer les
-dossiers d'aide sociale des réfugiés statutaires domiciliés dans le canton de
-Neuchâtel pour lesquels la Confédération verse des indemnités forfaitaires;
-g) gérer, dans les limites du présent arrêté, la provision résultant de l'excédent
-éventuel de recettes lié aux forfaits versés par la Confédération dans le
-domaine de l'asile;
-h) conclure des contrats de prestations avec l'Office fédéral des migrations.
-Service
-
-Art. 6 Le service des migrations (ci-après: le service) est chargé notamment:
-
-8)
-
-2
-
-Teneur selon A du 6 janvier 2015 (FO 2015 N° 1) avec effet immédiat. La désignation du
-département a été adaptée en application de l'article 12 de l'A fixant les attributions et
-l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
-et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
-de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
-
-132.09
-a) de l'accueil, l'hébergement, l'octroi de l'aide matérielle, l'encadrement et la
-couverture en responsabilité civile des titulaires de permis N, F ou S;
-b) de l'octroi de l'aide d'urgence en matière d'asile aux personnes qui peuvent y
-prétendre;
-c) du bureau de coordination au sens de l'article 4 OA2;
-d) de la gestion des frais de santé, l'affiliation à l'assurance-maladie et
-l'exécution de la réduction des primes y compris, des titulaires de permis N,
-F ou S et des bénéficiaires de l'aide d'urgence;
-e) de la mise sur pied et du suivi des programmes d'occupation et de formation
-pour les titulaires de permis N, F ou S;
-f) de l'examen des demandes d'octroi d'autorisation de séjour de requérants
-d'asile sur la base de l'article 14, alinéa 2, de la loi sur l'asile (LAsi), du 26 juin
-1998;
-g) des décisions sur les demandes d'octroi d'autorisation de séjour de
-personnes admises à titre provisoire sur la base de l'article 84, alinéa 5, de
-la loi fédérale sur les étrangers (LEtr), du 16 décembre 2005;
-h) du règlement des conditions de résidence et du suivi, sous l'angle de la
-procédure, des dossiers des titulaires de permis N, F ou S;
-i) du conseil en vue du retour;
-j) de l'exécution des décisions fédérales de renvoi de Suisse;
-k) du prononcé et de la mise en œuvre des mesures de contrainte prévues par
-la LEtr;
-l) des décisions relatives aux demandes d'octroi d'autorisations de travail pour
-les titulaires de permis N, F ou S.
-Commission
-consultative en
-matière d'asile
+# CHAPITRE 2 Définition
 
-Art. 7 1La commission consultative en matière d'asile (ci-après: CCMA) a pour
-tâche de prendre connaissance et d'examiner les problèmes relatifs à
-l'application, dans le canton, de la LAsi, soit notamment de préaviser les
-demandes d'octroi d'autorisation de séjour déposées sur la base des articles 14,
-alinéa 2, LAsi et 84, alinéa 5, LEtr présentant des difficultés particulières.
-2
+###### Art. 3 Titulaires de permis N, F ou S
 
-Elle est constituée de sept membres, soit un président, trois représentants de
-l'Etat de Neuchâtel et trois représentants des œuvres d'entraide et des groupes
-d'aide aux réfugiés, nommés par le Conseil d'Etat.
-3
+Par "titulaires de permis N, F ou S", on entend les personnes ayant déposé une demande au sens de la loi sur l’asile et ayant obtenu un permis N, F ou S en raison de leur statut, soit les requérants d'asile (permis N), les personnes admises à titre provisoire (permis F) et les personnes à protéger sans autorisation de séjour (permis S), attribuées au canton de Neuchâtel et y étant domiciliées.
 
-Le département fixe l'organisation de la CCMA par voie de règlement.
+###### Art. 4 Bénéficiaire de l'aide d'urgence
 
-CHAPITRE 4
-Arrivée
-Obligation
-d'annonce
+Par "bénéficiaire de l'aide d'urgence", on entend toute personne frappée d’une décision de non-entrée en matière exécutoire ou dont la décision d’asile négative ou dont l'admission provisoire est entrée en force, à laquelle un délai de départ a été imparti, attribuée au canton de Neuchâtel et à qui l'aide d'urgence a été octroyée par le service des migrations.
 
-Art. 8 Après leur attribution au canton de Neuchâtel et dès leur sortie du centre
-fédéral d'enregistrement et de procédure, les titulaires de permis N, F ou S se
-présentent personnellement au service.
+# CHAPITRE 3 Autorités et organes d'exécution
 
-Permis
+###### Art. 5[^9] Département
 
-Art. 9 Le service établit les permis N, F ou S sous forme de livret et les remet
-à leurs titulaires.
+<sup>1</sup> Le Département de l'économie et de la cohésion sociale (ci-après: le département) est chargé de l'exécution du présent arrêté.
 
-3
+<sup>2</sup> Il est notamment compétent pour:
 
-132.09
-Données
-biométriques
-manquantes
+- a) arrêter les conditions d'octroi et les modalités de l’aide sociale en matière d'asile;
+- b) arrêter toutes les mesures qui ont trait à l'octroi de l'aide d'urgence en matière d'asile;
+- c) conclure une convention avec une ou plusieurs caisse-maladie-autorisée à pratiquer dans le canton au sens de l'article 13 de la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994, pour l'affiliation des titulaires de permis N, F ou S ou des bénéficiaires de l'aide d'urgence;
+- d) conclure tout convention utile avec des prestataires de santé;
+- e) conclure et résilier les contrats de bail à loyer pour les structures de premier accueil situées dans des locaux loués;
+- f) déléguer à des œuvres d'entraide autorisées la compétence de gérer les dossiers d'aide sociale des réfugiés statutaires domiciliés dans le canton de Neuchâtel pour lesquels la Confédération verse des indemnités forfaitaires;
+- g) gérer, dans les limites du présent arrêté, la provision résultant de l'excédent éventuel de recettes lié aux forfaits versés par la Confédération dans le domaine de l'asile;
+- h) conclure des contrats de prestations avec l'Office fédéral des migrations.
 
-Art. 10 La police neuchâteloise prend les mesures nécessaires à l'identification
-des personnes pour lesquelles ces mesures n'ont pas été exécutées dans un
-centre fédéral d'enregistrement et de procédure ou dans un autre canton en
-procédant notamment au relevé des données biométriques manquantes.
+###### Art. 6 Service
 
-CHAPITRE 5
-Hébergement
-1. Structure de
-premier accueil
-a) ouverture et
-fermeture
+Le service des migrations (ci-après: le service) est chargé notamment:
 
-Art. 11 Le Conseil d'Etat décide l'ouverture et la fermeture des structures de
-premier accueil.
+- a) de l'accueil, l'hébergement, l'octroi de l'aide matérielle, l'encadrement et la couverture en responsabilité civile des titulaires de permis N, F ou S;
+- b) de l'octroi de l'aide d'urgence en matière d'asile aux personnes qui peuvent y prétendre;
+- c) du bureau de coordination au sens de l'article 4 OA2;
+- d) de la gestion des frais de santé, l'affiliation à l'assurance-maladie et l'exécution de la réduction des primes y compris, des titulaires de permis N, F ou S et des bénéficiaires de l'aide d'urgence;
+- e) de la mise sur pied et du suivi des programmes d'occupation et de formation pour les titulaires de permis N, F ou S;
+- f) de l'examen des demandes d'octroi d'autorisation de séjour de requérants d'asile sur la base de l'article 14, alinéa 2, de la loi sur l'asile (LAsi), du 26 juin 1998;
+- g) des décisions sur les demandes d'octroi d'autorisation de séjour de personnes admises à titre provisoire sur la base de l'article 84, alinéa 5, de la loi fédérale sur les étrangers (LEtr), du 16 décembre 2005;
+- h) du règlement des conditions de résidence et du suivi, sous l'angle de la procédure, des dossiers des titulaires de permis N, F ou S;
+- i) du conseil en vue du retour;
+- j) de l'exécution des décisions fédérales de renvoi de Suisse;
+- k) du prononcé et de la mise en œuvre des mesures de contrainte prévues par la LEtr;
+- l) des décisions relatives aux demandes d'octroi d'autorisations de travail pour les titulaires de permis N, F ou S.
 
-b) forme
+###### Art. 7 Commission consultative en matière d'asile
 
-Art. 12 L'hébergement en premier accueil est assuré dans des centres
-d'hébergement collectif.
+<sup>1</sup> La commission consultative en matière d'asile (ci-après: CCMA) a pour tâche de prendre connaissance et d'examiner les problèmes relatifs à l'application, dans le canton, de la LAsi, soit notamment de préaviser les demandes d'octroi d'autorisation de séjour déposées sur la base des articles 14, alinéa 2, LAsi et 84, alinéa 5, LEtr présentant des difficultés particulières.
 
-c) gestion
+<sup>2</sup> Elle est constituée de sept membres, soit un président, trois représentants de l'Etat de Neuchâtel et trois représentants des œuvres d'entraide et des groupes d'aide aux réfugiés, nommés par le Conseil d'Etat.
 
-Art. 13 1Le service entreprend toutes les démarches utiles pour l'ouverture, le
-fonctionnement et la fermeture des structures de premier accueil.
-2
+<sup>3</sup> Le département fixe l'organisation de la CCMA par voie de règlement.
 
-Il en assure la gestion et procède notamment à l’engagement du personnel
-d'encadrement.
-d) règlement
+# CHAPITRE 4 Arrivée
 
-Art. 14 Le département précise, par voie de règlement, l'organisation et le
-fonctionnement des structures de premier accueil.
+###### Art. 8 Obligation d'annonce
 
-e) attribution
+Après leur attribution au canton de Neuchâtel et dès leur sortie du centre fédéral d'enregistrement et de procédure, les titulaires de permis N, F ou S se présentent personnellement au service.
 
-Art. 15 1A leur arrivée dans le canton, les titulaires de permis N, F ou S sont
-attribués à une structure de premier accueil.
-2
+###### Art. 9 Permis
 
-Les bénéficiaires de l’aide d’urgence sont logés, en principe, dans une structure
-de premier accueil, en attente de l'exécution de leur renvoi du territoire suisse.
-2. Structure de
-second accueil
+Le service établit les permis N, F ou S sous forme de livret et les remet à leurs titulaires.
 
-Art. 16 1Après une phase d'adaptation suffisante, le service assigne un
-logement aux titulaires de permis N, F ou S.
-2
+###### Art. 10 Données biométriques manquantes
 
-Le service peut les autoriser à se loger indépendamment, pour autant qu'ils
-soient autonomes financièrement.
-Changement
-d'adresse
+La police neuchâteloise prend les mesures nécessaires à l'identification des personnes pour lesquelles ces mesures n'ont pas été exécutées dans un centre fédéral d'enregistrement et de procédure ou dans un autre canton en procédant notamment au relevé des données biométriques manquantes.
 
-Art. 17 Lorsqu'un lieu d'hébergement ou un logement a été assigné, un
-changement ne peut intervenir qu'avec l'autorisation du service.
+# CHAPITRE 5 Hébergement
 
-CHAPITRE 6
-Activité lucrative
-Autorisation
-d'exercer une
-activité lucrative
+###### Art. 11 1. Structure de premier accueil – a) ouverture et fermeture
 
-Art. 18 L'exercice d'une activité lucrative par les titulaires de permis N, F ou S
-doit faire l'objet d'une autorisation délivrée par le service.
+Le Conseil d'Etat décide l'ouverture et la fermeture des structures de premier accueil.
 
-Délai d'attente
+###### Art. 12 b) forme
 
-Art. 19 L'autorisation ne peut être délivrée qu'après un délai de carence de
-trois mois, dès le dépôt de la demande d'asile, pour les requérants d'asile
-(permis N) et, dès leur entrée en Suisse, pour les personnes à protéger sans
-autorisation de séjour (permis S).
+L'hébergement en premier accueil est assuré dans des centres d'hébergement collectif.
 
-Obligations de
-l'employeur
-a) autorisation
+###### Art. 13 c) gestion
 
-4
+<sup>1</sup> Le service entreprend toutes les démarches utiles pour l'ouverture, le fonctionnement et la fermeture des structures de premier accueil.
 
-132.09
-Art. 20 L’employeur doit lui-même présenter une demande d'’autorisation
-d’exercer une activité lucrative au service avant d’engager un titulaire de permis
-N, F ou S.
-b) fiche de salaire
+<sup>2</sup> Il en assure la gestion et procède notamment à l’engagement du personnel d'encadrement.
 
-Art. 21 L’employeur de titulaires de permis N, F ou S remet chaque mois au
-service une copie de la fiche de salaire.
+###### Art. 14 d) règlement
 
-c) annonce de
-cessation
-d'activité
-lucrative
+Le département précise, par voie de règlement, l'organisation et le fonctionnement des structures de premier accueil.
 
-Art. 22 L'employeur de titulaires de permis N, F ou S doit annoncer
-immédiatement au service toute cessation d'activité lucrative.
+###### Art. 15 e) attribution
 
-CHAPITRE 7
-Prestations d’assistance
-Section 1: Principes
-Définition
+<sup>1</sup> A leur arrivée dans le canton, les titulaires de permis N, F ou S sont attribués à une structure de premier accueil.
 
-Art. 23 Les prestations d’assistance comprennent l’aide sociale en matière
-d’asile accordée aux titulaires de permis N, F ou S qui remplissent les conditions
-posées par l'article 81 LAsi et l’aide d’urgence au sens de l’article 12 de la
-Constitution fédérale.
+<sup>2</sup> Les bénéficiaires de l’aide d’urgence sont logés, en principe, dans une structure de premier accueil, en attente de l'exécution de leur renvoi du territoire suisse.
 
-Conditions d’octroi
-a) personne dans
-le besoin
+###### Art. 16 2. Structure de second accueil
 
-Art. 24
-besoin.
+<sup>1</sup> Après une phase d'adaptation suffisante, le service assigne un logement aux titulaires de permis N, F ou S.
 
-1
+<sup>2</sup> Le service peut les autoriser à se loger indépendamment, pour autant qu'ils soient autonomes financièrement.
 
-Les prestations d’assistance sont délivrées aux personnes dans le
+###### Art. 17 Changement d'adresse
 
-2
+Lorsqu'un lieu d'hébergement ou un logement a été assigné, un changement ne peut intervenir qu'avec l'autorisation du service.
 
-Une personne est dans le besoin lorsqu'elle éprouve des difficultés matérielles
-ou sociales ou ne peut subvenir à son entretien, d'une manière suffisante ou à
-temps, par ses propres moyens.
-b) subsidiarité
+# CHAPITRE 6 Activité lucrative
 
-Art. 25 Les prestations d’assistance sont accordées dans la mesure où la
-personne dans le besoin ne peut faire valoir ou obtenir une prestation découlant
-d’une obligation d’entretien en application du code civil suisse, de la loi fédérale
-sur le partenariat enregistré entre personnes du même sexe (LPart), du 18 juin
-20049), ou d’autres prestations légales, au sens de l’article 6 de la loi sur l'action
-sociale (LASoc), du 25 juin 199610).
+###### Art. 18 Autorisation d'exercer une activité lucrative
 
-Normes
+L'exercice d'une activité lucrative par les titulaires de permis N, F ou S doit faire l'objet d'une autorisation délivrée par le service.
 
-Art. 26 Le Conseil d'Etat fixe les normes d'aide sociale et les normes d’aide
-d’urgence en matière d’asile.
+###### Art. 19 Délai d'attente
 
-Directive
+L'autorisation ne peut être délivrée qu'après un délai de carence de trois mois, dès le dépôt de la demande d'asile, pour les requérants d'asile (permis N) et, dès leur entrée en Suisse, pour les personnes à protéger sans autorisation de séjour (permis S).
 
-Art. 27 Le département fixe, par voie de directive, les modalités d'octroi des
-prestations d'assistance.
+###### Art. 20 Obligations de l'employeur – a) autorisation
 
-Devoir du
-bénéficiaire
+L’employeur doit lui-même présenter une demande d'’autorisation d’exercer une activité lucrative au service avant d’engager un titulaire de permis N, F ou S.
 
-Art. 28 Le bénéficiaire de prestations d'assistance est tenu de signaler,
-spontanément et sans retard, au service tout changement dans sa situation
-pouvant entraîner la modification de l'aide, notamment les changements liés à
-ses revenus ou aux éléments de sa fortune.
+###### Art. 21 b) fiche de salaire
 
-Loi sur l’action
-sociale
+L’employeur de titulaires de permis N, F ou S remet chaque mois au service une copie de la fiche de salaire.
 
-Art. 29 La loi sur l’action sociale s’applique à titre supplétif.
+###### Art. 22 c) annonce de cessation d'activité lucrative
 
-9)
-10)
+L'employeur de titulaires de permis N, F ou S doit annoncer immédiatement au service toute cessation d'activité lucrative.
 
-RS 211.231
-RSN 831.0
+# CHAPITRE 7 Prestations d’assistance
 
-5
+## Section 1: Principes
 
-132.09
-Section 2: Aide sociale en matière d’asile
-Définition
+###### Art. 23 Définition
 
-Art. 30
+Les prestations d’assistance comprennent l’aide sociale en matière d’asile accordée aux titulaires de permis N, F ou S qui remplissent les conditions posées par l'article 81 LAsi et l’aide d’urgence au sens de l’article 12 de la Constitution fédérale.
 
-1
+###### Art. 24 Conditions d’octroi – a) personne dans le besoin
 
-L'aide sociale en matière d’asile comprend:
+<sup>1</sup> Les prestations d’assistance sont délivrées aux personnes dans le besoin.
 
-a) l'aide personnelle, notamment l'écoute, l'information et le conseil, au besoin
-l'intervention auprès d'autres organismes;
-b) l'aide matérielle allouée en espèces ou en nature.
-2
+<sup>2</sup> Une personne est dans le besoin lorsqu'elle éprouve des difficultés matérielles ou sociales ou ne peut subvenir à son entretien, d'une manière suffisante ou à temps, par ses propres moyens.
 
-Elle est déterminée en fonction du but à atteindre et de la situation personnelle
-de l'intéressé.
-Bénéficiaires de
-l'aide sociale
+###### Art. 25 b) subsidiarité
 
-Art. 31 Les titulaires de permis N, F ou S peuvent bénéficier de l’aide sociale
-en matière d’asile.
+Les prestations d’assistance sont accordées dans la mesure où la personne dans le besoin ne peut faire valoir ou obtenir une prestation découlant d’une obligation d’entretien en application du code civil suisse, de la loi fédérale sur le partenariat enregistré entre personnes du même sexe (LPart), du 18 juin 2004[^10], ou d’autres prestations légales, au sens de l’article 6 de la loi sur l'action sociale (LASoc), du 25 juin 1996[^11].
 
-Demande
+###### Art. 26 Normes
 
-Art. 32 L'aide sociale en matière d'asile est subordonnée au dépôt d'une
-demande formelle des personnes qui la requièrent.
+Le Conseil d'Etat fixe les normes d'aide sociale et les normes d’aide d’urgence en matière d’asile.
 
-Remboursement
+###### Art. 27 Directive
 
-Art. 33 1L'aide matérielle est remboursable si elle a été obtenue indûment, à la
-suite d'indications fausses ou incomplètes.
-2
+Le département fixe, par voie de directive, les modalités d'octroi des prestations d'assistance.
 
-L'aide matérielle versée à titre d'avances dans l'attente de prestations
-d'assurances sociales est remboursable dès que celles-ci sont accordées.
-Cession des droits
+###### Art. 28 Devoir du bénéficiaire
 
-Art. 34 1Lorsqu'une aide matérielle est accordée à titre d'avance sur des
-prestations d'assurances sociales, le bénéficiaire cède ses droits au service, à
-concurrence de l'aide matérielle reçue.
-2Lorsque l'aide matérielle est accordée par suite d'un événement engageant la
+Le bénéficiaire de prestations d'assistance est tenu de signaler, spontanément et sans retard, au service tout changement dans sa situation pouvant entraîner la modification de l'aide, notamment les changements liés à ses revenus ou aux éléments de sa fortune.
 
-responsabilité d'un tiers, le bénéficiaire cède ses droits au service, à
-concurrence de l'aide matérielle reçue.
-Procédure
+###### Art. 29 Loi sur l’action sociale
 
-Art. 35 L'octroi et le remboursement de l'aide matérielle ainsi que la procédure
-de réclamation sont régis par l'OA2 et, à titre supplétif, par la loi sur l'action
-sociale.
+La loi sur l’action sociale s’applique à titre supplétif.
 
-Mesures
+## Section 2: Aide sociale en matière d’asile
 
-Art. 36
+###### Art. 30 Définition
 
-1
+<sup>1</sup> L'aide sociale en matière d’asile comprend:
 
-Après avertissement, le service peut:
+- a) l'aide personnelle, notamment l'écoute, l'information et le conseil, au besoin l'intervention auprès d'autres organismes;
+- b) l'aide matérielle allouée en espèces ou en nature.
+
+<sup>2</sup> Elle est déterminée en fonction du but à atteindre et de la situation personnelle de l'intéressé.
+
+###### Art. 31 Bénéficiaires de l'aide sociale
+
+Les titulaires de permis N, F ou S peuvent bénéficier de l’aide sociale en matière d’asile.
+
+###### Art. 32 Demande
+
+L'aide sociale en matière d'asile est subordonnée au dépôt d'une demande formelle des personnes qui la requièrent.
+
+###### Art. 33 Remboursement
+
+<sup>1</sup> L'aide matérielle est remboursable si elle a été obtenue indûment, à la suite d'indications fausses ou incomplètes.
+
+<sup>2</sup> L'aide matérielle versée à titre d'avances dans l'attente de prestations d'assurances sociales est remboursable dès que celles-ci sont accordées.
+
+###### Art. 34 Cession des droits
+
+1Lorsqu'une aide matérielle est accordée à titre d'avance sur des prestations d'assurances sociales, le bénéficiaire cède ses droits au service, à concurrence de l'aide matérielle reçue.
+
+2Lorsque l'aide matérielle est accordée par suite d'un événement engageant la responsabilité d'un tiers, le bénéficiaire cède ses droits au service, à concurrence de l'aide matérielle reçue.
+
+###### Art. 35 Procédure
+
+L'octroi et le remboursement de l'aide matérielle ainsi que la procédure de réclamation sont régis par l'OA2 et, à titre supplétif, par la loi sur l'action sociale.
+
+###### Art. 36 Mesures
+
+<sup>1</sup> Après avertissement, le service peut:
 
 - refuser d’allouer tout ou partie des prestations d’aide social;
 - les réduire;
 - les supprimer;
-si le bénéficiaire ne se conforme pas aux prescriptions en vigueur,
-conformément à l’article 83, alinéa 1, LAsi.
-2
 
-Le service peut également modifier les modalités d'octroi des prestations d'aide
-sociale. Il peut notamment, cumulativement ou exclusivement:
-a) modifier les obligations de contrôle à l'égard des bénéficiaires;
-b) leur distribuer un colis alimentaire, à l’exclusion de toute remise d’aide en
-espèce.
-3
+si le bénéficiaire ne se conforme pas aux prescriptions en vigueur, conformément à l’article 83, alinéa 1, LAsi.
 
-Les personnes privées d’aide sociale sont mises au bénéfice de l’aide
-d’urgence si les conditions d’octroi sont réunies.
+<sup>2</sup> Le service peut également modifier les modalités d'octroi des prestations d'aide sociale. Il peut notamment, cumulativement ou exclusivement:
 
-6
+- a) modifier les obligations de contrôle à l'égard des bénéficiaires;
+- b) leur distribuer un colis alimentaire, à l’exclusion de toute remise d’aide en espèce.
 
-132.09
-Section 3: Aide d’urgence
-Définition
+<sup>3</sup> Les personnes privées d’aide sociale sont mises au bénéfice de l’aide d’urgence si les conditions d’octroi sont réunies.
 
-Art. 37 1L’aide d’urgence comprend le logement dans une structure de premier
-accueil, la remise de denrées alimentaires, de vêtements et d’articles d’hygiène
-de base, ainsi que l’accès aux soins d’urgence médicaux et dentaires.
-2
+## Section 3: Aide d’urgence
 
-Le service tient compte des besoins particuliers des mineurs non accompagnés
-et des personnes vulnérables.
-Modalités d’octroi
+###### Art. 37 Définition
 
-Art. 38 1L’aide d’urgence est octroyée sous la forme de prestations en nature
-ou de prestations pécuniaires journalières aux lieux désignés par le service.
-2
+<sup>1</sup> L’aide d’urgence comprend le logement dans une structure de premier accueil, la remise de denrées alimentaires, de vêtements et d’articles d’hygiène de base, ainsi que l’accès aux soins d’urgence médicaux et dentaires.
 
-Le service peut refuser d’octroyer séparément les prestations d'hébergement
-et d'entretien.
-Bénéficiaires
+<sup>2</sup> Le service tient compte des besoins particuliers des mineurs non accompagnés et des personnes vulnérables.
 
-Art. 39 Les personnes frappées d’une décision de non-entrée en matière
-exécutoire, celles dont la décision d’asile négative est entrée en force et
-auxquelles un délai de départ a été imparti ou dont la levée de l’admission
-provisoire est entrée en force, attribuées au canton de Neuchâtel et qui ne
-peuvent subvenir à leur entretien par leurs propres moyens, peuvent bénéficier
-de l'aide d'urgence.
+###### Art. 38 Modalités d’octroi
 
-Demande
+<sup>1</sup> L’aide d’urgence est octroyée sous la forme de prestations en nature ou de prestations pécuniaires journalières aux lieux désignés par le service.
 
-Art. 40 L'aide d'urgence est subordonnée au dépôt d'une demande formelle
-des personnes qui la requièrent.
+<sup>2</sup> Le service peut refuser d’octroyer séparément les prestations d'hébergement et d'entretien.
 
-Remboursement
+###### Art. 39 Bénéficiaires
 
-Art. 41 Les montants engagés à titre d'aide d'urgence sont remboursables si
-l'aide a été obtenue indûment, à la suite d'indications fausses ou incomplètes.
+Les personnes frappées d’une décision de non-entrée en matière exécutoire, celles dont la décision d’asile négative est entrée en force et auxquelles un délai de départ a été imparti ou dont la levée de l’admission provisoire est entrée en force, attribuées au canton de Neuchâtel et qui ne peuvent subvenir à leur entretien par leurs propres moyens, peuvent bénéficier de l'aide d'urgence.
 
-Mesures
+###### Art. 40 Demande
 
-Art. 42 1Le service peut réduire l’aide d’urgence jusqu'à son montant minimal,
-à l’égard des bénéficiaires qui ne se conforment pas aux prescriptions en
-vigueur.
-2
+L'aide d'urgence est subordonnée au dépôt d'une demande formelle des personnes qui la requièrent.
 
-Le service peut également modifier les modalités d'octroi de l'aide d'urgence. Il
-peut, notamment, cumulativement ou exclusivement:
-a) modifier les obligations de contrôle à l'égard des bénéficiaires;
-b) leur distribuer un colis alimentaire, à l’exclusion de toute remise d’aide
-matérielle en espèce.
+###### Art. 41 Remboursement
 
-CHAPITRE 8
-Assurance-maladie
-Restriction de la
-liberté de choix
+Les montants engagés à titre d'aide d'urgence sont remboursables si l'aide a été obtenue indûment, à la suite d'indications fausses ou incomplètes.
 
-Art. 43 1Les titulaires de permis N, F ou S et les bénéficiaires de l'aide
-d'urgence sont affiliés à la caisse-maladie ou aux caisses-maladie avec
-lesquelles le département a signé une convention.
-2
+###### Art. 42 Mesures
 
-A défaut de convention, le service affilie les titulaires de permis N, F ou S et les
-bénéficiaires de l'aide d'urgence auprès d'un ou de plusieurs assureurs
-autorisés à pratiquer dans le canton au sens de l'article 13 LAMal.
-Modalités
+<sup>1</sup> Le service peut réduire l’aide d’urgence jusqu'à son montant minimal, à l’égard des bénéficiaires qui ne se conforment pas aux prescriptions en vigueur.
 
-Art. 44 Le département fixe, par voie de directive, les modalités d'affiliation et
-de répartition des titulaires de permis N, F ou S et des bénéficiaires de l'aide
-d'urgence, et le choix du montant de la franchise.
+<sup>2</sup> Le service peut également modifier les modalités d'octroi de l'aide d'urgence. Il peut, notamment, cumulativement ou exclusivement:
 
-7
+- a) modifier les obligations de contrôle à l'égard des bénéficiaires;
+- b) leur distribuer un colis alimentaire, à l’exclusion de toute remise d’aide matérielle en espèce.
 
-132.09
-Prise en charge
-des coûts
-médicaux
+# CHAPITRE 8 Assurance-maladie
 
-Art. 45 Le paiement des primes d'assurance-maladie, de la franchise et de la
-quote-part font partie de l'aide matérielle pour les bénéficiaires de l'aide sociale
-et de l'aide d'urgence en matière d'asile.
+###### Art. 43 Restriction de la liberté de choix
 
-CHAPITRE 9
-Mineurs non accompagnés
-Annonce
+<sup>1</sup> Les titulaires de permis N, F ou S et les bénéficiaires de l'aide d'urgence sont affiliés à la caisse-maladie ou aux caisses-maladie avec lesquelles le département a signé une convention.
 
-Art. 46 Le service annonce sans délai à l'autorité de protection de l'enfant et
-de l'adulte l'attribution au canton d'un mineur non accompagné.
+<sup>2</sup> A défaut de convention, le service affilie les titulaires de permis N, F ou S et les bénéficiaires de l'aide d'urgence auprès d'un ou de plusieurs assureurs autorisés à pratiquer dans le canton au sens de l'article 13 LAMal.
 
-Mesure tutélaire
+###### Art. 44 Modalités
 
-Art. 47 1L'autorité de protection de l'enfant et de l'adulte ordonne, sans retard,
-les mesures tutélaires qui s'imposent et transmet une copie des décisions prises
-au service.
-2
+Le département fixe, par voie de directive, les modalités d'affiliation et de répartition des titulaires de permis N, F ou S et des bénéficiaires de l'aide d'urgence, et le choix du montant de la franchise.
 
-Si une telle mesure ne peut être instituée immédiatement, le service désigne,
-sans retard, une personne de confiance pour la durée de la procédure d'asile et
-de renvoi.
-Hébergement
+###### Art. 45 Prise en charge des coûts médicaux
 
-Art. 48 1Le service pourvoit à l'hébergement des mineurs non accompagnés
-jusqu'à ce qu'un placement soit ordonné par le service de protection de l'adulte
-et de la jeunesse.
-2
+Le paiement des primes d'assurance-maladie, de la franchise et de la quote-part font partie de l'aide matérielle pour les bénéficiaires de l'aide sociale et de l'aide d'urgence en matière d'asile.
 
-Le placement doit intervenir dans les meilleurs délais.
+# CHAPITRE 9 Mineurs non accompagnés
 
-Suivi des mineurs
-non accompagnés
+###### Art. 46 Annonce
 
-Art. 49 Le service collabore étroitement avec le service de protection de
-l'adulte et de la jeunesse dans le cadre du suivi des mineurs non accompagnés.
+Le service annonce sans délai à l'autorité de protection de l'enfant et de l'adulte l'attribution au canton d'un mineur non accompagné.
 
-CHAPITRE 10
-Formation et occupation
-Cours de
-sensibilisation
+###### Art. 47 Mesure tutélaire
 
-Art. 50 Les titulaires de permis N, F ou S peuvent être tenus de suivre des
-cours de sensibilisation aux us et coutumes suisses et à la langue française
-aussi longtemps que leurs connaissances sont insuffisantes pour permettre leur
-intégration.
+<sup>1</sup> L'autorité de protection de l'enfant et de l'adulte ordonne, sans retard, les mesures tutélaires qui s'imposent et transmet une copie des décisions prises au service.
 
-Programmes de
-formation et
-d'occupation
+<sup>2</sup> Si une telle mesure ne peut être instituée immédiatement, le service désigne, sans retard, une personne de confiance pour la durée de la procédure d'asile et de renvoi.
 
-Art. 51 1Le service peut organiser, proposer, dispenser et financer des
-programmes de formation, en faveur des titulaires de permis F ou S, et
-d'occupation, en faveur des titulaires de permis N, F ou S, en fonction de leurs
-besoins et aptitudes, ainsi que des disponibilités offertes par les programmes
-d'occupation et de formation.
-2
+###### Art. 48 Hébergement
 
-La participation aux programmes fait l'objet d'une décision du service et
-engendre la conclusion d'une convention avec les personnes bénéficiaires.
-3
+<sup>1</sup> Le service pourvoit à l'hébergement des mineurs non accompagnés jusqu'à ce qu'un placement soit ordonné par le service de protection de l'adulte et de la jeunesse.
 
-Le service peut également financer des projets personnels de formation.
+<sup>2</sup> Le placement doit intervenir dans les meilleurs délais.
 
-Mandats de
-prestations
+###### Art. 49 Suivi des mineurs non accompagnés
 
-Art. 52 Le service peut conclure des mandats de prestations ou des
-conventions avec les organisateurs de programmes de formation ou
-d'occupation.
+Le service collabore étroitement avec le service de protection de l'adulte et de la jeunesse dans le cadre du suivi des mineurs non accompagnés.
 
-CHAPITRE 11
-8
+# CHAPITRE 10 Formation et occupation
 
-132.09
-Provision
-Principe
+###### Art. 50 Cours de sensibilisation
 
-Art. 53 1L'excédent éventuel de recettes lié aux forfaits versés par la
-Confédération dans le domaine de l'asile est constitué en une provision destinée
-à couvrir les engagements contractuels et les risques découlant de la prise en
-charge des personnes relevant de la législation sur l'asile et dont le financement
-est assuré par la Confédération sur la base de forfaits.
+Les titulaires de permis N, F ou S peuvent être tenus de suivre des cours de sensibilisation aux us et coutumes suisses et à la langue française aussi longtemps que leurs connaissances sont insuffisantes pour permettre leur intégration.
+
+###### Art. 51 Programmes de formation et d'occupation
+
+<sup>1</sup> Le service peut organiser, proposer, dispenser et financer des programmes de formation, en faveur des titulaires de permis F ou S, et d'occupation, en faveur des titulaires de permis N, F ou S, en fonction de leurs besoins et aptitudes, ainsi que des disponibilités offertes par les programmes d'occupation et de formation.
+
+<sup>2</sup> La participation aux programmes fait l'objet d'une décision du service et engendre la conclusion d'une convention avec les personnes bénéficiaires.
+
+<sup>3</sup> Le service peut également financer des projets personnels de formation.
+
+###### Art. 52 Mandats de prestations
+
+Le service peut conclure des mandats de prestations ou des conventions avec les organisateurs de programmes de formation ou d'occupation.
+
+# CHAPITRE 11 Provision
+
+###### Art. 53 Principe
+
+1L'excédent éventuel de recettes lié aux forfaits versés par la Confédération dans le domaine de l'asile est constitué en une provision destinée à couvrir les engagements contractuels et les risques découlant de la prise en charge des personnes relevant de la législation sur l'asile et dont le financement est assuré par la Confédération sur la base de forfaits.
+
 2Le département règle les modalités de gestion de la provision.
 
-CHAPITRE 12
-Procédure
-Application de la
-LPJA
+# CHAPITRE 12 Procédure
 
-Art. 54 La procédure est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 1979.
+###### Art. 54 Application de la LPA
 
-Collaboration
+La procédure est régie par la loi sur la procédure administrative (LPA), du 18 mars 2025.
 
-Art. 55 Les titulaires de permis N, F ou S et les bénéficiaires de l'aide d'urgence
-sont tenus de collaborer à la constatation des faits et de se tenir à la disposition
-des autorités cantonales.
+###### Art. 55 Collaboration
 
-Recours
+Les titulaires de permis N, F ou S et les bénéficiaires de l'aide d'urgence sont tenus de collaborer à la constatation des faits et de se tenir à la disposition des autorités cantonales.
 
-Art. 56 Les décisions du service peuvent faire l'objet d'un recours auprès du
-département, puis du Tribunal cantonal, conformément à la LPJA.
+###### Art. 56 Recours
 
-CHAPITRE 13
-Protection des données
-Système de
-traitement des
-données
+Les décisions du service peuvent faire l'objet d'un recours auprès du département, puis du Tribunal cantonal, conformément à la LPA.
 
-Art. 57 Le service exploite un système d'information automatisé, intitulé
-"LoRa", permettant notamment:
-a) d'enregistrer les données des titulaires de permis N, F ou S, des bénéficiaires
-de l’aide d’urgence, des réfugiés titulaires d'un permis B et des apatrides;
-b) d'enregistrer les informations relatives à la procédure d'asile;
-c) d'organiser le suivi des bénéficiaires de prestations d'assistance de manière
-rationnelle et efficace;
-d) de contrôler la gestion de leurs dossiers;
-e) d'établir des statistiques.
+# CHAPITRE 13 Protection des données
 
-Communication
-des données
-a) aux autorités
+###### Art. 57 Système de traitement des données
 
-Art. 58 Le service peut communiquer, sur demande et dans des cas d'espèce,
-des données saisies dans le système "LoRa" aux autorités fédérales, cantonales
-ou communales qui en ont besoin pour l'accomplissement de leurs tâches
-légales.
+Le service exploite un système d'information automatisé, intitulé "LoRa", permettant notamment:
 
-b) à la police
-neuchâteloise
+- a) d'enregistrer les données des titulaires de permis N, F ou S, des bénéficiaires de l’aide d’urgence, des réfugiés titulaires d'un permis B et des apatrides;
+- b) d'enregistrer les informations relatives à la procédure d'asile;
+- c) d'organiser le suivi des bénéficiaires de prestations d'assistance de manière rationnelle et efficace;
+- d) de contrôler la gestion de leurs dossiers;
+- e) d'établir des statistiques.
 
-Art. 59 Le service peut communiquer en ligne à la police neuchâteloise les
-données suivantes: le nom, le prénom, la date de naissance et le sexe de la
-personne concernée, le type de son statut, ainsi que, le cas échéant, la date de
-l'entrée en force de la décision en matière d'asile.
+###### Art. 58 Communication des données – a) aux autorités
 
-Droit d'accès
+Le service peut communiquer, sur demande et dans des cas *d'espèce, des données saisies dans le système "LoRa" aux autorités* fédérales, cantonales ou communales qui en ont besoin pour l'accomplissement de leurs tâches légales.
 
-Art. 60 Le droit d'accès est régi par la législation en matière de protection des
-données.
+###### Art. 59 b) à la police neuchâteloise
 
-9
+Le service peut communiquer en ligne à la police neuchâteloise les données suivantes: le nom, le prénom, la date de naissance et le sexe de la personne concernée, le type de son statut, ainsi que, le cas échéant, la date de l'entrée en force de la décision en matière d'asile.
 
-132.09
-CHAPITRE 14
-Dispositions finales
-Abrogation
+###### Art. 60 Droit d'accès
 
-Art. 61 Le présent arrêté abroge l'arrêté d'application de la législation fédérale
-sur l'asile, du 9 mai 2001.
+Le droit d'accès est régi par la législation en matière de protection des données.
 
-Entrée en vigueur
-et publication
+# CHAPITRE 14 Dispositions finales
 
-Art. 62
+###### Art. 61 Abrogation
 
-10
+Le présent arrêté abroge l'arrêté d'application de la législation fédérale sur l'asile, du 9 mai 2001.
 
-2
+###### Art. 62 Entrée en vigueur et publication
 
-1
+<sup>1</sup> Le présent arrêté entre immédiatement en vigueur.
 
-Le présent arrêté entre immédiatement en vigueur.
+<sup>2</sup> Il sera publié dans le Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Il sera publié dans le Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+[^1]: FO 2012 No 7
+[^2]: RS 101
+[^3]: RS 142.31
+[^4]: RS 142.20
+[^5]: RSN 832.10
+[^6]: RSN 132.02
+[^7]: RSN 831.0
+[^8]: RSN 821.10
+[^9]: Teneur selon A du 6 janvier 2015 (FO 2015 N° 1) avec effet immédiat. La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^10]: RS 211.231
+[^11]: RSN 831.0
