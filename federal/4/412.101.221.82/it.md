@@ -4,8 +4,8 @@ sr: "412.101.221.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/603"
 title: "Ordinanza della SEFRI del 31 luglio 2012 sulla formazione professionale di base Fotografa/Fotografo con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/603/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2012-603-20130101-it-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/603/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2012-603-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<sup>[^1]</sup> <br>sulla formazione professionale di base <br>Fotografa/Fotografo <br>con attestato federale di capacità (AFC)
 
-del 31 luglio 2012 (Stato 1° gennaio 2013)
+del 31 luglio 2012 (Stato 1° gennaio 2026)
 
 | 90602 | Fotografa AFC/Fotografo AFC Fotografin EFZ/Fotograf EFZ Photographe CFC |
 |---|---|
@@ -167,7 +167,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 9 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^5].
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -244,7 +244,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 24 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di quattro ore. L’esame scritto ha luogo verso la fine della formazione professionale di base.
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -341,8 +341,8 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 16 agosto 1977[^6] concernente il tirocinio e l’esame finale di tirocinio per fotografi;
-- b. il programma-tipo d’insegnamento del 16 agosto 1977[^7] per le classi professionali dei fotografi.
+- a. il regolamento del 16 agosto 1977[^8] concernente il tirocinio e l’esame finale di tirocinio per fotografi;
+- b. il programma-tipo d’insegnamento del 16 agosto 1977[^9] per le classi professionali dei fotografi.
 
 ###### Art. 24 Disposizioni transitorie
 
@@ -360,6 +360,8 @@ Sono abrogati:
 [^2]: RS 412.10
 [^3]: RS 412.101
 [^4]: RS 412.101.241
-[^5]: RS 412.101.241
-[^6]: FF 1977 III 548
-[^7]: FF 1977 III 548
+[^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^6]: RS 412.101.241
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: FF 1977 III 548
+[^9]: FF 1977 III 548
