@@ -4,8 +4,8 @@ sr: "513.316"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/729"
 title: "Verordnung vom 21. November 2018 über die Feldpost"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/729/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2018-729-20190101-de-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/729/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2018-729-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Feldpost
 
-vom 21. November 2018 (Stand am 1. Januar 2019)
+vom 21. November 2018 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -55,7 +55,13 @@ Die Feldpost umfasst:
 
 <sup>2</sup> Im Einsatz kann die Feldpost nach den Vorgaben der Chefin oder des Chefs der LBA geleitet werden.
 
-<sup>3</sup> Die Militärdienstpflicht der Mitarbeiterinnen und Mitarbeiter der Feldpost kann auf Gesuch hin verlängert werden.
+<sup>3</sup> …[^5]
+
+###### Art. 5a[^6] Angehörige der Feldpost
+
+<sup>1</sup> Die Militärdienstpflicht der Mitarbeitenden der Feldpost kann auf gemeinsames Gesuch der betroffenen Person und der Feldpostdirektion hin verlängert werden.
+
+<sup>2</sup> Mitarbeitenden der Feldpost, die aufgrund ihrer zivilen Funktion in eine bestimmte militärische Funktion zugeteilt werden, kann für die Dauer der Zuteilung der für die Funktion notwendige Grad verliehen werden.
 
 ###### Art. 6 Leitung der Feldpost
 
@@ -93,7 +99,7 @@ Das VBS regelt den Vollzug dieser Verordnung.
 
 ###### Art. 11 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 24. November 1999[^5] über den Feldpostdienst wird aufgehoben.
+Die Verordnung vom 24. November 1999[^7] über den Feldpostdienst wird aufgehoben.
 
 ###### Art. 12 Inkrafttreten
 
@@ -103,4 +109,6 @@ Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 [^2]: SR 513.1
 [^3]: SR 611.01
 [^4]: SR 783.0
-[^5]: [AS 1999 3538 ]
+[^5]: Aufgehoben durch Ziff. III der V vom 29. Okt. 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 696).
+[^6]: Eingefügt durch Ziff. III der V vom 29. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 696).
+[^7]: [AS 1999 3538 ]
