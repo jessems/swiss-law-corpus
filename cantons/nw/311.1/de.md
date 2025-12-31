@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "311.1"
 title: "Gesetz über das Bildungswesen"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/311.1/versions/580/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/311.1/versions/1440/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12969"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Bildungswesen \*
 
 (Bildungsgesetz, BiG)
 
-vom 17.04.2002 (Stand 01.01.2016)
+vom 17.04.2002 (Stand 01.01.2026)
 
 Der Landrat von Nidwalden,
 
@@ -169,11 +169,7 @@ beschliesst:
 
 <sup>5</sup> Lehrbeauftragte erfüllen einen befristeten Lehrauftrag im Teil- oder Vollpensum. Sie werden mit befristetem Vertrag angestellt.
 
-###### Art. 20 Anstellungsinstanz für Lehrpersonal der Gemeindeschulen
-
-<sup>1</sup> Die Anstellungsinstanz für Lehrpersonen der Gemeindeschulen ist der Schulrat.
-
-<sup>2</sup> Die Gemeinden können in der Gemeindeordnung für einzelne oder alle Kategorien von Lehrpersonen die Schulleitung oder eine Personalkommission als Anstellungsinstanz bezeichnen.
+###### Art. 20 \* …
 
 ###### Art. 21 Anforderungen an Lehrpersonen
 
@@ -203,7 +199,7 @@ beschliesst:
 
 <sup>1</sup> Die Entlöhnung wird in einer unter den Gemeinden abzuschliessenden und vom Regierungsrat zu genehmigenden Vereinbarung festgelegt.
 
-<sup>2</sup> Die Gemeinden können die Vollmacht zum Abschluss dieser Vereinbarung an den Schulrat delegieren.
+<sup>2</sup> Die Gemeinden können die Vollmacht zum Abschluss dieser Vereinbarung in einem Reglement an den Schulrat oder an die Schulkommission delegieren. \*
 
 <sup>3</sup> In dieser Vereinbarung können der Schulpräsidentenkonferenz Entscheidungskompetenzen für Vollzugsaufgaben übertragen werden.
 
@@ -346,6 +342,8 @@ A 2002, 583, 1178
 | 14.12.2011 | 01.01.2013 | Art. 1 Abs. 3 | geändert | A 2011, 1743; A 2012, 558 |
 | 27.05.2015 | 01.01.2016 | Art. 31 | aufgehoben | A 2015, 881, 1338 |
 | 27.05.2015 | 01.01.2016 | Art. 32 | aufgehoben | A 2015, 881, 1338 |
+| 23.10.2024 | 01.01.2026 | Art. 20 | aufgehoben | 2025-052 |
+| 23.10.2024 | 01.01.2026 | Art. 23 Abs. 2 | geändert | 2025-052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -355,6 +353,8 @@ A 2002, 583, 1178
 | Erlasstitel | 14.12.2011 | 01.01.2013 | geändert | A 2011, 1743; A 2012, 558 |
 | Art. 1 Abs. 3 | 14.12.2011 | 01.01.2013 | geändert | A 2011, 1743; A 2012, 558 |
 | Art. 11 | 23.01.2008 | 01.01.2008 | aufgehoben | A 2008, 165, 694 |
+| Art. 20 | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 23 Abs. 2 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 31 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
 | Art. 31 Abs. 1 | 27.05.2009 | 01.08.2009 | aufgehoben | A 2009, 939, 1524 |
 | Art. 32 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
