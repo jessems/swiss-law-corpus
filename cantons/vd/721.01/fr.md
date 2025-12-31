@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "721.01"
 title: "LOI sur la police des eaux dépendant du domaine public"
 lang: "fr"
-version: "2020-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/89deb519-d268-42a9-9854-f5b5615f3c7f/html"
+version: "2026-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/721.01?id=ff4c6edf-3eb3-45fd-ba16-6ec5989c6433"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19706"
 format: "portal-html"
 ---
@@ -568,7 +568,9 @@ décrète
 
 ###### Art. 49 Cours d'eau non corrigés[^63]
 
-<sup>1</sup> Sur requête des communes ou des groupements de communes intéressées, le service leur octroie une subvention, à titre d'indemnités, sous forme de prestations pécuniaires, afin de participer au financement de leurs tâches d'entretien des cours d'eau non corrigés. Les articles 30 et 31 sont applicables par analogie, sous réserve de la durée maximale pour laquelle la subvention est octroyée qui est de 5 ans.
+<sup>1</sup> Sur requête des communes ou des groupements de communes intéressées, le service leur octroie une subvention, à titre d'indemnités, sous forme de prestations pécuniaires, afin de participer au financement de leurs tâches d'entretien des cours d'eau non corrigés. Le taux de subvention appliqué est de 40 % du montant total des dépenses et la durée maximale pour laquelle la subvention est octroyée est de 2 ans. Pour le surplus, les articles 30 à 30c sont applicables par analogie.
+
+<sup>1bis</sup> Le service n'accorde aucune subvention pour un montant inférieur à CHF 3'000.-.
 
 <sup>2</sup> Le solde de la dépense est à la charge des communes intéressées. Celles-ci peuvent en réclamer la moitié aux propriétaires des biens concernés au sens de l'article 33, alinéa 2, lettres a) et b) applicable par analogie. A défaut de répartition à l'amiable, la part incombant aux propriétaires est arrêtée par une commission de classification, conformément aux articles 34 et suivants de la présente loi.
 
