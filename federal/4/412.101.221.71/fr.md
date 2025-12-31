@@ -4,8 +4,8 @@ sr: "412.101.221.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/731"
 title: "Ordonnance du SEFRI du 5 septembre 2011 sur la formation professionnelle initiale de mécanicienne en motocycles de petite cylindrée et cycles/mécanicien en motocycles de petite cylindrée et cycles avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/731/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2011-731-20241001-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/731/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-731-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de mécanicienne en motocycles de petite cylindrée et cycles/ mécanicien en motocycles de petite cylindrée et cycles avec certificat fédéral de capacité (CFC)[^1]* [^2]
 
-du 5 septembre 2011 (État le 1<sup>er</sup> octobre 2024)
+du 5 septembre 2011 (État le 1<sup>er</sup> janvier 2026)
 
 | 46106 | Mécanicienne en motocycles de petite cylindrée et cycles CFC/ Mécanicien en motocycles de petite cylindrée et cycles CFC Kleinmotorrad- und Fahrradmechanikerin EFZ/ Kleinmotorrad- und Fahrradmechaniker EFZ Meccanica di motoleggere e biciclette AFC/ Meccanico di motoleggere e biciclette AFC |
 |---|---|
@@ -172,7 +172,7 @@ En outre, le plan de formation fixe:
 
 ###### Art. 10 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^10] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
 
 # Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
 
@@ -249,7 +249,7 @@ La procédure de qualification avec examen final porte sur les domaines de quali
 
 - a. travail pratique sous la forme d’un travail pratique prescrit (TPP) d’une durée de 12 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Les documents relatifs aux cours interentreprises peuvent être utilisés comme aides.
 - b. connaissances professionnelles d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 1 heure au maximum;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^12] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -350,8 +350,8 @@ La commission est chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 31 janvier 2002 concernant l’apprentissage et l’examen de fin d’apprentissage de mécanicienne deux-roues/mécanicien deux-roues (motocycles de petite cylindrée)[^12];
-- b. le programme d’enseignement professionnel du 31 janvier 2002 pour les mécaniciennes deux-roues/mécaniciens deux-roues (motocycles de petite cylindrée)[^13].
+- a. le règlement du 31 janvier 2002 concernant l’apprentissage et l’examen de fin d’apprentissage de mécanicienne deux-roues/mécanicien deux-roues (motocycles de petite cylindrée)[^14];
+- b. le programme d’enseignement professionnel du 31 janvier 2002 pour les mécaniciennes deux-roues/mécaniciens deux-roues (motocycles de petite cylindrée)[^15].
 
 <sup>2</sup> L’approbation du règlement du 9 octobre 2002 des cours d’introduction Mécanicien en motocycles/Mécanicienne en motocycles, Mécanicien/Mécanicienne deux-roues (cycles) et Mécanicien/Mécanicienne deux-roues (motocycles de petite cylindrée) est révoquée.
 
@@ -367,7 +367,7 @@ Sont abrogés:
 
 <sup>2</sup> Les dispositions relatives à la procédure de qualification, au certificat et au titre (art. 16 à 22) entrent en vigueur le 1<sup>er</sup> janvier 2015.
 
-# Dispositions transitoires relatives à l’abrogation du 13 août 2024[^14]
+# Dispositions transitoires relatives à l’abrogation du 13 août 2024[^16]
 
 <sup>1</sup> Les personnes qui ont commencé leur formation de mécanicien en motocycles de petite cylindrée et cycles CFC avant le 1<sup>er</sup> octobre 2024 l’achèvent selon l’ancien droit, pour autant qu’elles l’achèvent avant le 31 décembre 2029.
 
@@ -382,8 +382,10 @@ Sont abrogés:
 [^7]: Nouvelle teneur selon le ch. I 123 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Nouvelle teneur selon le ch. II 123 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^10]: RS 412.101.241
+[^10]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
 [^11]: RS 412.101.241
-[^12]: FF 2002 4358
-[^13]: FF 2002 4358
-[^14]: Introduites par le ch. II de l’O du SEFRI du 13 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 430).
+[^12]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^13]: RS 412.101.241
+[^14]: FF 2002 4358
+[^15]: FF 2002 4358
+[^16]: Introduites par le ch. II de l’O du SEFRI du 13 août 2024, en vigueur depuis le 1er oct. 2024 (RO 2024 430).

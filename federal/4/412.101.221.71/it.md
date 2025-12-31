@@ -4,8 +4,8 @@ sr: "412.101.221.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/731"
 title: "Ordinanza della SEFRI del 5 settembre 2011 sulla formazione professionale di base Meccanica di motoleggere e biciclette/Meccanico di motoleggere e biciclette con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/731/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2011-731-20241001-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/731/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2011-731-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<sup><br></sup>sulla formazione professionale di base <br>Meccanica di motoleggere e biciclette/<br>Meccanico di motoleggere e biciclette <br>con attestato federale di capacità (AFC)[^1]
 
-del 5 settembre 2011 (Stato 1° ottobre 2024)
+del 5 settembre 2011 (Stato 1° gennaio 2026)
 
 | 46106 | Meccanica di motoleggere e biciclette AFC/ Meccanico di motoleggere e biciclette AFC Kleinmotorrad- und Fahrradmechanikerin EFZ/ Kleinmotorrad- und Fahrradmechaniker EFZ Mécanicienne en motocycles de petite cylindrée et cycles CFC/ Mécanicien en motocycles de petite cylindrée et cycles CFC |
 |---|---|
@@ -170,7 +170,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 10 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata all’azienda
 
@@ -247,7 +247,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 12 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dei corsi interaziendali;
 - b. «conoscenze professionali», della durata di quattro ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di un’ora;
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^12].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -348,8 +348,8 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 31 gennaio 2002[^11] concernente il tirocinio e l’esame finale di tirocinio – Meccanico/Meccanica di cicli (motoleggere);
-- b. il programma del 31 gennaio 2002[^12] d’insegnamento professionale – Meccanico/Meccanica di cicli (motoleggere).
+- a. il regolamento del 31 gennaio 2002[^13] concernente il tirocinio e l’esame finale di tirocinio – Meccanico/Meccanica di cicli (motoleggere);
+- b. il programma del 31 gennaio 2002[^14] d’insegnamento professionale – Meccanico/Meccanica di cicli (motoleggere).
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 9 ottobre 2002 concernente i corsi d’introduzione per meccanici di motocicli e per meccanici di cicli (biciclette) e meccanici di cicli (motoleggere) qualificati.
 
@@ -365,7 +365,7 @@ Sono abrogati:
 
 <sup>2</sup> Le disposizioni concernenti la procedura di qualificazione, le attestazioni e il titolo (art. 16–22) entrano in vigore il 1° gennaio 2015.
 
-# Disposizioni transitorie dell’abrogazione del 13 agosto 2024[^13]
+# Disposizioni transitorie dell’abrogazione del 13 agosto 2024[^15]
 
 <sup>1</sup> Le persone che hanno iniziato la formazione di meccanico di motoleggere e biciclette con attestato federale di capacità (AFC) prima del 1° ottobre 2024 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2029.
 
@@ -380,7 +380,9 @@ Sono abrogati:
 [^7]: Nuovo testo giusta il n. II 123 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^9]: RS 412.101.241
-[^10]: RS 412.101.241
-[^11]: FF 2002 V 4173
-[^12]: FF 2002 V 4173
-[^13]: Introdotte dal n. II dell’O del 13 ago. 2024, in vigore dal 1° ott. 2024 (RU 2024 430).
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: RS 412.101.241
+[^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^13]: FF 2002 V 4173
+[^14]: FF 2002 V 4173
+[^15]: Introdotte dal n. II dell’O del 13 ago. 2024, in vigore dal 1° ott. 2024 (RU 2024 430).
