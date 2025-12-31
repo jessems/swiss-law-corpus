@@ -3,897 +3,369 @@ jurisdiction: "TG"
 number: "831.31"
 title: "Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/237390/de"
+version: "2026-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.31/versions/2951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18482"
-format: "pdf"
+format: "lexwork"
 ---
 
 831.31
 
-Verordnung zum Gesetz über Ergänzungsleistungen zur
-Alters-, Hinterlassenen- und Invalidenversicherung *
+Verordnung zum Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung \*
+
 (TG ELV)
-vom 11. Dezember 2007 (Stand 1. Januar 2023)
 
-1. Allgemeine Bestimmungen
-§ 1
-Zeitlich massgebende Kosten
-1 Krankheits- und Behinderungskosten werden für das Kalenderjahr vergütet, in dem
-die Behandlung vorgenommen oder der Kauf getätigt wurde. Diese Regelung gilt
-sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
-2 Die kantonale Ausgleichskasse ist ermächtigt, allgemein auf das Datum der Rechnungsstellung abzustellen. Vorbehalten bleibt Abs. 3.
-3 Fällt die jährliche Ergänzungsleistung (EL) für Berechtigte oder für einzelne Familienangehörige dahin, so hat die Ermittlung der zu vergütenden Kosten nach Abs. 1
-zu erfolgen.
-§ 2
-Kosten im Ausland
-1 Im Ausland entstandene Krankheits- und Behinderungskosten werden ausnahmsweise vergütet, wenn sie während eines Auslandaufenthaltes notwendig werden oder
-wenn die medizinisch indizierten Massnahmen nur im Ausland durchgeführt werden
-können.
-2 Im Ausland entstandene Kosten für Kuraufenthalte werden nicht vergütet.
-§ 3
-Kostenbeteiligung in der Krankenversicherung
-1 Ungeachtet der gewählten Franchise wird höchstens eine Kostenbeteiligung im
-Rahmen von Art. 103 der Verordnung über die Krankenversicherung (KVV) 1) vergütet.
-2 Bei vorübergehendem Aufenthalt in einem Spital wird die Kostenbeteiligung nach
-Art. 64 Abs. 5 des Bundesgesetzes über die Krankenversicherung (KVG)2) nicht vergütet. *
+vom 11.12.2007 (Stand 01.01.2026)
 
-1)
-2)
+# 1. Allgemeine Bestimmungen
 
-SR 832.102
-SR 832.10
+###### § 1 Zeitlich massgebende Kosten
 
-* Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Krankheits- und Behinderungskosten werden für das Kalenderjahr vergütet, in dem die Behandlung vorgenommen oder der Kauf getätigt wurde. Diese Regelung gilt sinngemäss auch für die Kosten eines vorübergehenden Heimaufenthaltes.
 
-1
+<sup>2</sup> Die kantonale Ausgleichskasse ist ermächtigt, allgemein auf das Datum der Rechnungsstellung abzustellen. Vorbehalten bleibt Abs. 3.
 
-831.31
+<sup>3</sup> Fällt die jährliche Ergänzungsleistung (EL) für Berechtigte oder für einzelne Familienangehörige dahin, so hat die Ermittlung der zu vergütenden Kosten nach Abs. 1 zu erfolgen.
 
-TG ELV
+###### § 2 Kosten im Ausland
 
-§ 4
-Transportkosten
-1 Vergütet werden Kosten bis insgesamt höchstens Fr. 4'800 pro Jahr:
-1.
-für einen Notfalltransport in der Schweiz
-2.
-für eine notwendige Verlegung
-3. * für den Transport zum nächstgelegenen medizinischen Behandlungsort
-4. * für den Transport zur nächstgelegenen Tagesstätte nach § 12
-2 Für den Transport nach Abs. 1 Ziff. 3 und Ziff. 4 werden nur die Kosten vergütet,
-die dem günstigsten Tarif der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. *
-3 Ist der versicherten Person wegen ihrer Krankheit oder Behinderung die Benützung
-der öffentlichen Transportmittel nicht möglich, werden die Kosten eines anderen,
-zumutbaren Transportmittels vergütet. *
-4 Für private Personenwagen werden pauschal höchstens Fr. 0.70 pro km vergütet;
-erfolgen Abgabe oder Amortisation durch die IV, beträgt der Ansatz höchstens
-Fr. 0.25 pro km. *
-§ 5
-Vergütung nach dem Tod
-1 Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, so werden ihre Krankheits- und Behinderungskosten vergütet, wenn ihre Rechtsnachfolger dies innert zwölf Monaten nach dem
-Tod verlangen.
-§ 5a *
-Auszahlung der Vergütung
-1 Die Vergütung für ausgewiesene Krankheits- und Behinderungskosten ist an die
-anspruchsberechtigten Bezügerinnen und Bezüger einer jährlichen Ergänzungsleistung auszurichten.
-2 Von Zahnärztinnen und Zahnärzten, Hörzentren, Elektrobetten-Lieferanten, Sterbehospizen, der Pro Senectute und anerkannten Spitexorganisationen in Rechnung gestellte Kosten, die ausgewiesen und noch nicht bezahlt sind, können diesen direkt
-vergütet werden. *
+<sup>1</sup> Im Ausland entstandene Krankheits- und Behinderungskosten werden ausnahmsweise vergütet, wenn sie während eines Auslandaufenthaltes notwendig werden oder wenn die medizinisch indizierten Massnahmen nur im Ausland durchgeführt werden können.
 
-2
+<sup>2</sup> Im Ausland entstandene Kosten für Kuraufenthalte werden nicht vergütet.
 
-TG ELV
+###### § 3 Kostenbeteiligung in der Krankenversicherung
 
-831.31
+<sup>1</sup> Ungeachtet der gewählten Franchise wird höchstens eine Kostenbeteiligung im Rahmen von Art. 103 der Verordnung über die Krankenversicherung (KVV)[^1] vergütet.
 
-2. Heim-, Spital- oder Kuraufenthalte
-§ 5b *
-Anerkannte Heime
-1 Anerkannte Heime im Kanton Thurgau im Sinne von Art. 25a Abs. 1 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)1) sind:
-1.
-Einrichtungen, die auf der Spitalliste gemäss § 29 des Gesetzes über die Krankenversicherung (TG KVG)2) und der Pflegeheimliste gemäss § 25 der Verordnung des Regierungsrates zum Gesetz über die Krankenversicherung
-(TG KVV)3) aufgeführt sind
-2.
-Einrichtungen mit Betriebsbewilligung gemäss § 6b des Gesetzes über die öffentliche Sozialhilfe (SHG)4)
-3.
-Einrichtungen für stationäre Aufenthalte mit Betriebsbewilligung gemäss
-§ 6c SHG
-4.
-Einrichtungen mit Betriebsbewilligung gemäss Art. 13 Abs. 1 lit. a der Verordnung über die Aufnahme von Pflegekindern (PAVO)5)
-5.
-Pflegefamilien mit Bewilligung gemäss Art. 4 PAVO
-6.
-Sonderschulheime mit Betriebsbewilligung gemäss § 7 der Verordnung des
-Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung,
-Spitalschulung und spezielle Unterstützungsangebote6)
-§ 6
-Maximal anrechenbare Tagestaxe *
-1a Bei Aufenthalt in einem inner- oder ausserkantonalen Spital, anerkannten Altersoder Pflegeheim wird für Hotellerie und Betreuung gesamthaft höchstens eine Tagestaxe von Fr. 180 angerechnet. Hat die versicherte Person einen Eigenanteil an die
-Pflege zu leisten, erhöht sich die maximal anrechenbare Tagestaxe um den im
-Kanton Thurgau geltenden Ansatz des Eigenanteils, höchstens aber um die nach
-Abzug des Beitrages der obligatorischen Krankenpflegeversicherung verbleibenden
-Kosten. *
-1 Bei Aufenthalt in einem anderen inner- oder ausserkantonal anerkannten Heim
-werden höchstens folgende Tagestaxen für Hotellerie und Betreuung angerechnet: *
-1. * Kinderheim oder heimähnliche Institution wie Pflegefamilie,
-die eine professionelle Betreuung von Kindern garantiert:
-Fr. 205
-2. * andere Pflegefamilie:
-Fr. 85
-3. * …
-1)
-2)
-3)
-4)
-5)
-6)
+<sup>2</sup> Bei vorübergehendem Aufenthalt in einem Spital wird die Kostenbeteiligung nach Art. 64 Abs. 5 des Bundesgesetzes über die Krankenversicherung (KVG)[^2] nicht vergütet. \*
 
-SR 831.301
-RB 832.1
-RB 832.10
-RB 850.1
-SR 211.222.338
-RB 411.411
+###### § 4 Transportkosten
 
-3
+<sup>1</sup> Vergütet werden Kosten bis insgesamt höchstens Fr. 4'800 pro Jahr:
 
-831.31
+- 1. für einen Notfalltransport in der Schweiz
+- 2. für eine notwendige Verlegung
+- 3. \* für den Transport zum nächstgelegenen medizinischen Behandlungsort
+- 4. \* für den Transport zur nächstgelegenen Tagesstätte nach § 12
 
-TG ELV
+<sup>2</sup> Für den Transport nach Abs. 1 Ziff. 3 und Ziff. 4 werden nur die Kosten vergütet, die dem günstigsten Tarif der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen. \*
 
-4. *
+<sup>3</sup> Ist der versicherten Person wegen ihrer Krankheit oder Behinderung die Benützung der öffentlichen Transportmittel nicht möglich, werden die Kosten eines anderen, zumutbaren Transportmittels vergütet. Als zumutbare Transportmittel gelten insbesondere: \*
 
-von der Politischen Gemeinde bewilligtes Betreuungs- und
-Pflegeangebot:
-Fr. 120
-5. * Wohnheim für Invalide (Menschen mit Behinderung), exklusive Hilflosenentschädigung:
-Fr. 135
-6. * …
-7. * Frauen-/Männerhaus
-7.1. * volljährige Person:
-Fr. 135
-7.2. * zusätzlich pro minderjähriges Kind:
-Fr. 45
-2 Beiträge der Versicherer aus der obligatorischen Krankenpflegeversicherung an die
-Pflegeleistungen werden bei den Ergänzungsleistungen einnahmeseitig nicht angerechnet. *
-§ 7
-Kuraufenthalte
-1 Kosten für ärztlich angeordnete Erholungskuren werden nur vergütet, wenn die
-Kur in einem anerkannten Heim oder Spital durchgeführt wurde.
-2 Kosten für ärztlich angeordnete Badekuren in einem Heilbad werden nur vergütet,
-wenn die versicherte Person während des Kuraufenthaltes unter ärztlicher Kontrolle
-stand.
-3 Für Kuraufenthalte wird höchstens eine Tagestaxe von Fr. 120 und insgesamt maximal Fr. 4'800 pro Jahr vergütet. *
-§ 8
-Verpflegungsbeitrag
-1 Bei vorübergehendem Aufenthalt in einem Heim, Spital oder Heilbad wird für die
-Verpflegung ein Betrag abgezogen. Der Abzug richtet sich nach Art. 11 der Verordnung über die Alters- und Hinterlassenenversicherung1).
+- 1. \* Heimtransporte
+- 2. \* Transporte weiterer Institutionen
+- 3. \* private Personentransporte
+- 4. \* Taxis
 
-3. Hilfe, Pflege und Betreuung zu Hause und in Tagesstätten *
-§ 9
-Anerkannte ambulante Organisationen *
-1 Bei den vom Kanton oder der Gemeinde anerkannten Organisationen der ambulanten Hilfe, Pflege und Betreuung zu Hause handelt es sich grundsätzlich um
-Organisationen gemäss § 22 TG KVG2). *
+<sup>4</sup> Für private Personentransporte werden pauschal höchstens Fr. 0.70/km vergütet. Erfolgt die Amortisation des Transportmittels durch die IV, beträgt der Ansatz höchstens Fr. 0.25/km. \*
 
-1)
-2)
+<sup>5</sup> Für Transporte mit einem Taxi werden pauschal höchstens Fr. 0.70/km vergütet. Insbesondere in Notsituationen kann eine weitergehende Kostenübernahme erfolgen. \*
 
-4
+###### § 5 Vergütung nach dem Tod
 
-SR 831.101
-RB 832.1
+<sup>1</sup> Ist eine versicherte Person gestorben, welche in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, so werden ihre Krankheits- und Behinderungskosten vergütet, wenn ihre Rechtsnachfolger dies innert zwölf Monaten nach dem Tod verlangen.
 
-TG ELV
+###### § 5a \* Auszahlung der Vergütung
 
-831.31
+<sup>1</sup> Die Vergütung für ausgewiesene Krankheits- und Behinderungskosten ist an die anspruchsberechtigten Bezügerinnen und Bezüger einer jährlichen Ergänzungsleistung auszurichten.
 
-§ 9a *
-Eigenanteil an ambulante Pflegeleistungen
-1 An die Kosten der ambulanten Pflegeleistungen werden maximal 10 % des
-Beitrags des Krankenversicherers vergütet, höchstens aber die nach Abzug des
-Beitrags des Krankenversicherers verbleibenden Kosten.
-§ 10
-Direkt angestelltes Personal
-1 Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder
-schwere Hilflosigkeit nur für den Teil der Hilfe, Pflege und Betreuung vergütet, der
-nicht durch eine anerkannte ambulante Organisation erbracht werden kann. *
-2 Das Amt für Gesundheit nimmt Stellung zur Hilfe, Pflege und Betreuung, die im
-konkreten Fall nicht von einer anerkannten ambulanten Organisation erbracht werden kann, sowie zum Anforderungsprofil und maximalen Stundenansatz (einschliesslich der Sozialversicherungsabgaben) der anzustellenden Person. Wird das
-Amt für Gesundheit nicht beigezogen oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten nicht vergütet. *
-3 Bezügerinnen und Bezüger einer Hilflosenentschädigung der IV haben vorgängig
-den Anspruch auf einen Assistenzbeitrag bei der IV zu prüfen. Dem Gesuch um
-Kostenübernahme durch die Ergänzungsleistung ist die Verfügung der IV-Stelle
-über die Ablehnung des Assistenzbeitrages beizulegen. *
-§ 11
+<sup>2</sup> Von Zahnärztinnen und Zahnärzten, Hörzentren, Elektrobetten-Lieferanten, Sterbehospizen, der Pro Senectute und anerkannten Spitexorganisationen in Rechnung gestellte Kosten, die ausgewiesen und noch nicht bezahlt sind, können diesen direkt vergütet werden. \*
 
-Familienangehörige und Partnerin oder Partner in faktischer Lebensgemeinschaft *
-1 Kosten für Hilfe, Pflege und Betreuung von zu Hause wohnenden Bezügerinnen
-und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere
-Hilflosigkeit durch Familienangehörige oder durch die Partnerin oder den Partner in
-faktischer Lebensgemeinschaft werden nur vergütet, wenn diese Personen *
-1.
-nicht in der EL-Berechnung eingeschlossen sind und
-2. * durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden und
-3. * das ordentliche Rentenalter noch nicht erreicht haben und keine vorbezogene
-AHV-Altersrente beziehen.
-2 Die Kosten werden im Umfang des Erwerbsausfalls vergütet, höchstens jedoch mit
-Fr. 40'000 pro Jahr (einschliesslich der Sozialversicherungsabgaben).
-3 Kosten für hauswirtschaftliche Leistungen durch Familienangehörige, die Partnerin
-oder den Partner in faktischer Lebensgemeinschaft, anerkannte ambulante
-Organisationen oder Dritte werden nicht zusätzlich vergütet. *
-4 Eine Vergütung darf erst ausgerichtet werden, nachdem das Amt für Gesundheit
-die Kosten geprüft und Stellung genommen hat. *
+# 2. Heim-, Spital- oder Kuraufenthalte
 
-5
+###### § 5b \* Anerkannte Heime
 
-831.31
+<sup>1</sup> Anerkannte Heime im Kanton Thurgau im Sinne von Art. 25a Abs. 1 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)[^3] sind:
 
-TG ELV
+- 1. Einrichtungen, die auf der Spitalliste gemäss § 29 des Gesetzes über die Krankenversicherung (TG KVG)[^4] und der Pflegeheimliste gemäss § 25 der Verordnung des Regierungsrates zum Gesetz über die Krankenversicherung (TG KVV)[^5] aufgeführt sind
+- 2. Einrichtungen mit Betriebsbewilligung gemäss § 6b des Gesetzes über die öffentliche Sozialhilfe (SHG)[^6]
+- 3. Einrichtungen für stationäre Aufenthalte mit Betriebsbewilligung gemäss § 6c SHG
+- 4. Einrichtungen mit Betriebsbewilligung gemäss Art. 13 Abs. 1 lit. a der Verordnung über die Aufnahme von Pflegekindern (PAVO)[^7]
+- 5. Pflegefamilien mit Bewilligung gemäss Art. 4 PAVO
+- 6. Sonderschulheime mit Betriebsbewilligung gemäss § 7 der Verordnung des Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung, Spitalschulung und spezielle Unterstützungsangebote[^8]
 
-§ 12
-Tagesstätten und andere anerkannte ambulante Organisationen *
-1 Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten im Sinne von
-Art. 3 Abs. 1 lit. c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG) 1) oder in anderen anerkannten ambulanten Organisationen werden bei einem Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit höchstens Fr. 50 und ab fünf zusammenhängenden Stunden mit
-höchstens Fr. 100 pro Tag vergütet, sofern die Notwendigkeit der Beanspruchung im
-Einzelfall ärztlich bescheinigt ist. *
-2 Keine Kosten werden vergütet:
-1.
-bei Beschäftigung mit einer Entlöhnung von über Fr. 100 pro Monat
-2.
-bei Heimaufenthalt mit EL-Berechnung nach Art. 10 Abs. 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)2)
-§ 12a * Anerkannte gemeinnützige Entlastungsdienste
-1 Kosten für Hilfe und Betreuung zu Hause durch vom Departement anerkannte
-gemeinnützige Entlastungsdienste werden höchstens für 48 Stunden pro Monat vergütet. Bei einem abgestuften Tarif wird nur der tiefste Tarif angerechnet, jedoch
-höchstens Fr. 35 pro Stunde und Haushalt. *
-§ 13
-Haushaltshilfe
-1 Kosten für Hilfe und Betreuung im Haushalt durch anerkannte ambulante
-Organisationen werden, sofern die Notwendigkeit der Beanspruchung im Einzelfall
-ärztlich bescheinigt ist, vergütet. Bei einem abgestuften Tarif wird nur der tiefste Tarif angerechnet, höchstens jedoch Fr. 25 pro Stunde und Haushalt. *
-2 Kosten für Hilfe und Betreuung im Haushalt werden, sofern die Notwendigkeit der
-Beanspruchung im Einzelfall ärztlich bescheinigt ist, mit höchstens Fr. 25 pro Stunde und Haushalt und Fr. 4'800 pro Jahr und Haushalt (einschliesslich Sozialversicherungsabgaben) vergütet, wenn die Hilfe von einer Person erbracht wird, die *
-1.
-nicht im gleichen Haushalt lebt oder
-2. * nicht über eine anerkannte ambulante Organisation eingesetzt wird.
-§ 14
-Begleitetes Wohnen *
-1 Die Kosten für begleitetes Wohnen zu Hause werden mit höchstens Fr. 50 pro
-Stunde und Fr. 9'600 pro Jahr vergütet, wenn die Begleitung durch eine vom zuständigen Departement anerkannte ambulante gemeinnützige Organisation oder Einrichtung für Menschen mit Behinderung erfolgt. *
-1)
-2)
+###### § 6 Maximal anrechenbare Tagestaxe \*
 
-6
+<sup>1a</sup> Bei Aufenthalt in einem inner- oder ausserkantonalen Spital, anerkannten Alters- oder Pflegeheim wird für Hotellerie und Betreuung gesamthaft höchstens eine Tagestaxe von Fr. 180 angerechnet. Hat die versicherte Person einen Eigenanteil an die Pflege zu leisten, erhöht sich die maximal anrechenbare Tagestaxe um den im Kanton Thurgau geltenden Ansatz des Eigenanteils, höchstens aber um die nach Abzug des Beitrages der obligatorischen Krankenpflegeversicherung verbleibenden Kosten. \*
 
-SR 831.26
-SR 831.30
+<sup>1</sup> Bei Aufenthalt in einem anderen inner- oder ausserkantonal anerkannten Heim werden höchstens folgende Tagestaxen für Hotellerie und Betreuung angerechnet: \*
 
-TG ELV
+- 1. \* Kinderheim oder heimähnliche Institution wie Pflegefamilie, die eine professionelle Betreuung von Kindern garantiert:
+- 2. \* andere Pflegefamilie:
+- 3. \* …
+- 4. \* von der Politischen Gemeinde bewilligtes Betreuungs- und Pflegeangebot:
+- 5. \* Wohnheim für Invalide (Menschen mit Behinderung), exklusive Hilflosenentschädigung:
+- 6. \* …
+- 7. \* Frauen-/Männerhaus
+  -  volljährige Person:
+  -  zusätzlich pro minderjähriges Kind:
 
-2
+<sup>2</sup> Beiträge der Versicherer aus der obligatorischen Krankenpflegeversicherung an die Pflegeleistungen werden bei den Ergänzungsleistungen einnahmeseitig nicht angerechnet. \*
 
-831.31
+###### § 7 Kuraufenthalte
 
-…*
+<sup>1</sup> Kosten für ärztlich angeordnete Erholungskuren werden nur vergütet, wenn die Kur in einem anerkannten Heim oder Spital durchgeführt wurde.
 
-§ 14a * Betreutes Wohnen
-1 Die Kosten für die Bereitstellung von Grundleistungen für betreutes Wohnen zu
-Hause werden mit höchstens Fr. 8'400 pro Jahr und Wohnung vergütet, wenn
-1.
-die Wohnung an ein kantonal anerkanntes Heim angegliedert ist,
-2.
-das Heim die Weisungen des Departementes für Finanzen und Soziales betreffend die Bewilligung und den Betrieb von Einrichtungen für pflegebedürftige
-Menschen (Pflegeheime) erfüllt und
-3.
-die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist.
-§ 15
-Anrechnung der Hilflosenentschädigung
-1 Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4 ELG, so wird die
-Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den Pflegeund Betreuungskosten nach den § 9 bis § 11 abgezogen. Der Mindestbeitrag nach
-Art. 14 Abs. 3 ELG darf jedoch nicht unterschritten werden.
-2 Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der Invaliden- oder der Unfallversicherung
-angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht
-von den Kosten abgezogen.
-3 Bei Anwendung von Art. 14 Abs. 5 ELG gelten Abs. 1 und Abs. 2 sinngemäss.
+<sup>2</sup> Kosten für ärztlich angeordnete Badekuren in einem Heilbad werden nur vergütet, wenn die versicherte Person während des Kuraufenthaltes unter ärztlicher Kontrolle stand.
 
-4. Hilfsmittel
-§ 16
-Anschaffungen
-1 Vergütet werden die Kosten für:
-1.
-kostspielige orthopädische Schuhzurichtungen an Konfektionsschuhen
-2.
-automatische Zusätze zu Sanitäreinrichtungen, sofern eine zu Hause lebende
-Person ohne diese Zusätze allein nicht zur betreffenden Körperhygiene fähig
-ist
-3.
-Nachtstühle bei zu Hause lebenden Personen
-2 Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV
-besteht zudem bei Hilfsmitteln:
-1.
-die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln durch die
-Altersversicherung aufgeführt sind und
-2.
-an welche die AHV einen Kostenbeitrag geleistet hat.
+<sup>3</sup> Für Kuraufenthalte wird höchstens eine Tagestaxe von Fr. 120 und insgesamt maximal Fr. 4'800 pro Jahr vergütet. \*
 
-7
+###### § 8 Verpflegungsbeitrag
 
-831.31
+<sup>1</sup> Bei vorübergehendem Aufenthalt in einem Heim, Spital oder Heilbad wird für die Verpflegung ein Betrag abgezogen. Der Abzug richtet sich nach Art. 11 der Verordnung über die Alters- und Hinterlassenenversicherung[^9].
 
-TG ELV
+# 3. Hilfe, Pflege und Betreuung zu Hause und in Tagesstätten \*
 
-§ 16a * Mittel und Gegenstände
-1 Vergütet werden die ausgewiesenen Kosten zwischen dem Abgabepreis und dem
-Höchstvergütungsbetrag Pflege (HVB Pflege) von ärztlich angeordneten Mitteln und
-Gegenständen, die
-1.
-Untersuchungen und Behandlungen dienen,
-2.
-in der Mittel- und Gegenständeliste Kategorie B (Anhang 2 der Krankenpflege-Leistungsverordnung [KLV]1)) gelistet sind und
-3.
-durch anerkannte ambulante Organisationen im Sinne von § 9 oder Pflegeheime im Sinne der kantonalen Pflegeheimliste abgegeben oder durch Pflegefachpersonen in ihrer beruflichen Tätigkeit angewendet werden.
-2 Vergütet werden die ausgewiesenen Kosten zwischen dem Abgabepreis und dem
-Höchstvergütungsbetrag Selbstanwendung (HVB Selbstanwendung) von ärztlich
-angeordneten Mitteln und Gegenständen, die
-1.
-Untersuchungen und Behandlungen dienen,
-2.
-in der Mittel- und Gegenständeliste Kategorie B (Anhang 2 KLV) gelistet sind
-und
-3.
-durch eine Abgabestelle nach Art. 55 KVV zur Selbstanwendung abgegeben
-werden.
-§ 17
-Leihweise Abgabe
-1 Vergütet werden im Rahmen der Hauspflege die Kosten für die leihweise Abgabe
-von Elektrobetten, Krankenheber und Aufzugständer (Bettgalgen), sofern die Notwendigkeit dieser Hilfsmittel ärztlich bescheinigt ist.
-§ 18
-Reparaturen, Anpassungen und Erneuerungen
-1 Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten gelten
-sinngemäss die Vorschriften der Invalidenversicherung.
-§ 19
-Verhältnis zu Leistungen anderer Versicherungen
-1 Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die Hilfsmittel nicht
-aufgrund der Bestimmungen der AHV, der IV oder der Krankenversicherung abgegeben werden.
+###### § 9 Anerkannte ambulante Organisationen \*
 
-1)
+<sup>1</sup> Bei den vom Kanton oder der Gemeinde anerkannten Organisationen der ambulanten Hilfe, Pflege und Betreuung zu Hause handelt es sich grundsätzlich um Organisationen gemäss § 22 TG KVG[^10]. \*
 
-8
+###### § 9a \* Eigenanteil an ambulante Pflegeleistungen
 
-SR 832.112.31
+<sup>1</sup> An die Kosten der ambulanten Pflegeleistungen werden maximal 10 % des Beitrags des Krankenversicherers vergütet, höchstens aber die nach Abzug des Beitrags des Krankenversicherers verbleibenden Kosten.
 
-831.31
+###### § 10 Direkt angestelltes Personal
 
-TG ELV
+<sup>1</sup> Kosten für direkt angestelltes Pflegepersonal werden zu Hause wohnenden Bezügerinnen und Bezügern mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit nur für den Teil der Hilfe, Pflege und Betreuung vergütet, der nicht durch eine anerkannte ambulante Organisation erbracht werden kann. \*
 
-5. Andere Vergütungen
-§ 20
-Zahnbehandlungen
-1 Für die Vergütung von Zahnbehandlungskosten ist der Unfall-, Militär- und Invalidenversicherungs-Tarif (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher
-Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
-2 Liegen die Kosten einer Zahnbehandlung (inklusive Labor) voraussichtlich höher
-als Fr. 1'000, ist der kantonalen Ausgleichskasse vor der Behandlung ein detaillierter
-Kostenvoranschlag einzureichen.
-3 Kostenvoranschläge und Rechnungen sind entsprechend den Tarifpositionen nach
-UV/MV/IV-Tarif einzureichen.
-4 Wird eine Zahnbehandlung ohne medizinisch indizierten Grund abgebrochen, werden die Kosten nicht vergütet.
-§ 21
-Diäten
-1 Mehrkosten für vom Arzt angeordnete lebensnotwendige Diäten von Personen, die
-weder in einem Heim noch Spital leben, werden mit höchstens Fr. 2'400 pro Jahr
-vergütet.
+<sup>2</sup> Das Amt für Gesundheit nimmt Stellung zur Hilfe, Pflege und Betreuung, die im konkreten Fall nicht von einer anerkannten ambulanten Organisation erbracht werden kann, sowie zum Anforderungsprofil und maximalen Stundenansatz (einschliesslich der Sozialversicherungsabgaben) der anzustellenden Person. Wird das Amt für Gesundheit nicht beigezogen oder werden dessen Vorgaben nicht eingehalten, so werden die Kosten nicht vergütet. \*
 
-6. … *
-§ 22 *
+<sup>3</sup> Bezügerinnen und Bezüger einer Hilflosenentschädigung der IV haben vorgängig den Anspruch auf einen Assistenzbeitrag bei der IV zu prüfen. Dem Gesuch um Kostenübernahme durch die Ergänzungsleistung ist die Verfügung der IV-Stelle über die Ablehnung des Assistenzbeitrages beizulegen. \*
 
-…
+###### § 11 Familienangehörige und Partnerin oder Partner in faktischer Lebensgemeinschaft \*
 
-9
+<sup>1</sup> Werden zu Hause wohnende Bezügerinnen und Bezüger mit einer Hilflosenentschädigung für mittelschwere oder schwere Hilflosigkeit durch Familienangehörige oder durch die Partnerin oder den Partner in einer faktischen Lebensgemeinschaft unterstützt, werden die Kosten für Hilfe, Pflege und Betreuung nur vergütet, wenn die unterstützenden Personen \*
 
-831.31
+- 1. nicht in der EL-Berechnung eingeschlossen sind und
+- 2. \* durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden und
+- 3. \* das AHV-Referenzalter noch nicht erreicht haben und keine vorbezogene AHV-Altersrente beziehen.
 
-TG ELV
+<sup>2</sup> Die Kosten werden im Umfang des Erwerbsausfalls vergütet, höchstens jedoch mit Fr. 40'000 pro Jahr (einschliesslich der Sozialversicherungsabgaben).
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-Erlasstitel
-Erlasstitel
-§ 3 Abs. 2
-§ 4 Abs. 1, 3.
-§ 4 Abs. 1, 3.
-§ 4 Abs. 1, 4.
-§ 4 Abs. 1, 4.
-§ 4 Abs. 1, 4.
-§ 4 Abs. 2
-§ 4 Abs. 2
-§ 4 Abs. 3
-§ 4 Abs. 3
-§ 4 Abs. 4
-§ 5a
-§ 5a Abs. 2
-§ 5a Abs. 2
-§ 5b
-§6
-§ 6 Abs. 1a
-§ 6 Abs. 1a
-§ 6 Abs. 1a
-§ 6 Abs. 1
-§ 6 Abs. 1
-§ 6 Abs. 1, 1.
-§ 6 Abs. 1, 2.
-§ 6 Abs. 1, 2.
-§ 6 Abs. 1, 3.
-§ 6 Abs. 1, 3.
-§ 6 Abs. 1, 4.
-§ 6 Abs. 1, 5.
-§ 6 Abs. 1, 6.
-§ 6 Abs. 1, 6.
-§ 6 Abs. 1, 6.
-§ 6 Abs. 1, 6.,
-6.1.
-§ 6 Abs. 1, 6.,
-6.1.
-§ 6 Abs. 1, 6.,
-6.2.
-§ 6 Abs. 1, 6.,
-6.2.
-§ 6 Abs. 1, 6.,
-6.3.
+<sup>3</sup> Kosten für hauswirtschaftliche Leistungen durch Familienangehörige, die Partnerin oder den Partner in faktischer Lebensgemeinschaft, anerkannte ambulante Organisationen oder Dritte werden nicht zusätzlich vergütet. \*
 
-10
+<sup>4</sup> Eine Vergütung darf erst ausgerichtet werden, nachdem das Amt für Gesundheit die Kosten geprüft und Stellung genommen hat. \*
 
-Beschluss
-11.12.2007
-05.12.2017
-13.09.2022
-28.10.2014
-27.11.2012
-03.12.2013
-03.12.2013
-28.10.2014
-13.09.2022
-27.11.2012
-28.10.2014
-27.11.2012
-28.10.2014
-28.10.2014
-14.12.2010
-03.12.2013
-01.09.2020
-28.10.2014
-28.10.2014
-10.11.2015
-05.12.2017
-13.09.2022
-27.11.2012
-10.11.2015
-14.12.2010
-14.12.2010
-10.11.2015
-27.11.2012
-10.11.2015
-14.12.2010
-14.12.2010
-14.12.2010
-27.11.2012
-10.11.2015
-14.12.2010
+###### § 12 Tagesstätten und andere anerkannte ambulante Organisationen \*
 
-Inkrafttreten
-01.01.2008
-01.01.2018
-01.01.2023
-01.01.2015
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2023
-01.01.2013
-01.01.2015
-01.01.2013
-01.01.2015
-01.01.2015
-01.01.2011
-01.01.2014
-01.01.2021
-01.01.2015
-01.01.2015
-01.01.2016
-01.01.2018
-01.01.2023
-01.01.2013
-01.01.2016
-01.01.2011
-01.01.2011
-01.01.2016
-01.01.2013
-01.01.2016
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2016
-01.01.2011
+<sup>1</sup> Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten im Sinne von Art. 3 Abs. 1 lit. c des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen (IFEG)[^11] werden bei einem Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit höchstens Fr. 25 und ab fünf zusammenhängenden Stunden mit höchstens Fr. 50 pro Tag vergütet. Die Notwendigkeit muss ärztlich bescheinigt sein. \*
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
+<sup>1<sup>bis</sup></sup> Kosten für Hilfe, Pflege und Betreuung in anerkannten Tagesstätten in anderen anerkannten ambulanten Organisationen werden bei einem Aufenthalt von zwei bis fünf zusammenhängenden Stunden mit höchstens Fr. 50 und ab fünf zusammenhängenden Stunden mit höchstens Fr. 100 pro Tag vergütet. Die Notwendigkeit muss ärztlich bescheinigt sein. \*
 
-Amtsblatt
+<sup>2</sup> Keine Kosten werden vergütet:
+
+- 1. bei Beschäftigung mit einer Entlöhnung von über Fr. 100 pro Monat
+- 2. bei Heimaufenthalt mit EL-Berechnung nach Art. 10 Abs. 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^12]
+
+###### § 12a \* Anerkannte gemeinnützige Entlastungsdienste
+
+<sup>1</sup> Kosten für Hilfe und Betreuung zu Hause durch vom Departement anerkannte gemeinnützige Entlastungsdienste, die pflegende und betreuende Angehörige entlasten, werden höchstens für 48 Stunden pro Monat vergütet mit höchstens Fr. 35 pro Stunde und Haushalt. \*
+
+###### § 13 Haushaltshilfe
+
+<sup>1</sup> Kosten für Hilfe und Betreuung im Haushalt durch anerkannte ambulante Organisationen werden mit höchstens Fr. 35 pro Stunde und Haushalt vergütet. Die kantonale Ausgleichskasse kann eine ärztliche Bescheinigung über die Notwendigkeit verlangen. \*
+
+<sup>2</sup> Kosten für Hilfe und Betreuung im Haushalt werden, sofern die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist, mit höchstens Fr. 25 pro Stunde und Haushalt und Fr. 4'800 pro Jahr und Haushalt (einschliesslich Sozialversicherungsabgaben) vergütet, wenn die Hilfe von einer Person erbracht wird, die \*
+
+- 1. nicht im gleichen Haushalt lebt oder
+- 2. \* nicht über eine anerkannte ambulante Organisation eingesetzt wird.
+
+###### § 14 Begleitetes Wohnen \*
+
+<sup>1</sup> Die Kosten für begleitetes Wohnen zu Hause werden mit höchstens Fr. 50 pro Stunde und Fr. 9'600 pro Jahr vergütet, wenn die Begleitung durch eine vom zuständigen Departement anerkannte ambulante gemeinnützige Organisation oder Einrichtung für Menschen mit Behinderung erfolgt. \*
+
+<sup>2</sup> … \*
+
+###### § 14a \* Betreutes Wohnen
+
+<sup>1</sup> Die Kosten für die Bereitstellung von Grundleistungen für betreutes Wohnen zu Hause werden mit höchstens Fr. 8'400 pro Jahr und Wohnung vergütet, wenn
+
+- 1. die Wohnung an ein kantonal anerkanntes Heim angegliedert ist,
+- 2. das Heim die Weisungen des Departementes für Finanzen und Soziales betreffend die Bewilligung und den Betrieb von Einrichtungen für pflegebedürftige Menschen (Pflegeheime) erfüllt und
+- 3. die Notwendigkeit der Beanspruchung im Einzelfall ärztlich bescheinigt ist.
+
+###### § 15 Anrechnung der Hilflosenentschädigung
+
+<sup>1</sup> Erhöht sich der Betrag der Kostenvergütung nach Art. 14 Abs. 4 ELG, so wird die Hilflosenentschädigung der Invaliden- und der Unfallversicherung von den Pflege- und Betreuungskosten nach den § 9 bis § 11 abgezogen. Der Mindestbeitrag nach Art. 14 Abs. 3 ELG darf jedoch nicht unterschritten werden.
+
+<sup>2</sup> Hat die Krankenversicherung für ihre Vergütung von Pflege- und Betreuungskosten zu Hause die Hilflosenentschädigung der Invaliden- oder der Unfallversicherung angerechnet, so wird die Hilflosenentschädigung im Umfang der Anrechnung nicht von den Kosten abgezogen.
+
+<sup>3</sup> Bei Anwendung von Art. 14 Abs. 5 ELG gelten Abs. 1 und Abs. 2 sinngemäss.
+
+# 4. Hilfsmittel
+
+###### § 16 Anschaffungen
+
+<sup>1</sup> Vergütet werden die Kosten für:
+
+- 1. kostspielige orthopädische Schuhzurichtungen an Konfektionsschuhen
+- 2. automatische Zusätze zu Sanitäreinrichtungen, sofern eine zu Hause lebende Person ohne diese Zusätze allein nicht zur betreffenden Körperhygiene fähig ist
+- 3. Nachtstühle bei zu Hause lebenden Personen
+
+<sup>2</sup> Anspruch auf eine Vergütung in Höhe eines Drittels des Kostenbeitrages der AHV besteht zudem bei Hilfsmitteln:
+
+- 1. die im Anhang zur Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung aufgeführt sind und
+- 2. an welche die AHV einen Kostenbeitrag geleistet hat.
+
+###### § 16a \* Mittel und Gegenstände
+
+<sup>1</sup> Vergütet werden die ausgewiesenen Kosten zwischen dem Abgabepreis und dem Höchstvergütungsbetrag Pflege (HVB Pflege) von ärztlich angeordneten Mitteln und Gegenständen, die
+
+- 1. Untersuchungen und Behandlungen dienen,
+- 2. in der Mittel- und Gegenständeliste Kategorie B (Anhang 2 der Krankenpflege-Leistungsverordnung [KLV][^13]) gelistet sind und
+- 3. durch anerkannte ambulante Organisationen im Sinne von § 9 oder Pflegeheime im Sinne der kantonalen Pflegeheimliste abgegeben oder durch Pflegefachpersonen in ihrer beruflichen Tätigkeit angewendet werden.
+
+<sup>2</sup> Vergütet werden die ausgewiesenen Kosten zwischen dem Abgabepreis und dem Höchstvergütungsbetrag Selbstanwendung (HVB Selbstanwendung) von ärztlich angeordneten Mitteln und Gegenständen, die
+
+- 1. Untersuchungen und Behandlungen dienen,
+- 2. in der Mittel- und Gegenständeliste Kategorie B (Anhang 2 KLV) gelistet sind und
+- 3. durch eine Abgabestelle nach Art. 55 KVV zur Selbstanwendung abgegeben werden.
+
+###### § 17 Leihweise Abgabe
+
+<sup>1</sup> Vergütet werden im Rahmen der Hauspflege die Kosten für die leihweise Abgabe von Elektrobetten, Krankenheber und Aufzugständer (Bettgalgen), sofern die Notwendigkeit dieser Hilfsmittel ärztlich bescheinigt ist.
+
+###### § 18 Reparaturen, Anpassungen und Erneuerungen
+
+<sup>1</sup> Für die Vergütung der Reparatur-, Anpassungs- und Erneuerungskosten gelten sinngemäss die Vorschriften der Invalidenversicherung.
+
+###### § 19 Verhältnis zu Leistungen anderer Versicherungen
+
+<sup>1</sup> Ein Anspruch auf Vergütung der Kosten besteht nur, soweit die Hilfsmittel nicht aufgrund der Bestimmungen der AHV, der IV oder der Krankenversicherung abgegeben werden.
+
+# 5. Andere Vergütungen
+
+###### § 20 Zahnbehandlungen
+
+<sup>1</sup> Für die Vergütung von Zahnbehandlungskosten ist der Unfall-, Militär- und Invalidenversicherungs-Tarif (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen und der UV/MV/IV-Tarif für zahntechnische Arbeiten massgebend.
+
+<sup>2</sup> Liegen die Kosten einer Zahnbehandlung (inklusive Labor) voraussichtlich höher als Fr. 1'000, ist der kantonalen Ausgleichskasse vor der Behandlung ein detaillierter Kostenvoranschlag einzureichen.
+
+<sup>3</sup> Kostenvoranschläge und Rechnungen sind entsprechend den Tarifpositionen nach UV/MV/IV-Tarif einzureichen.
+
+<sup>4</sup> Wird eine Zahnbehandlung ohne medizinisch indizierten Grund abgebrochen, werden die Kosten nicht vergütet.
+
+###### § 21 Diäten
+
+<sup>1</sup> Mehrkosten für vom Arzt angeordnete lebensnotwendige Diäten von Personen, die weder in einem Heim noch Spital leben, werden mit höchstens Fr. 2'400 pro Jahr vergütet.
+
+# 6. … \*
+
+###### § 22 \* …
+
 ABl. 50/2007
-49/2017
-37/2022
-44/2014
-48/2012
-49/2013
-49/2013
-44/2014
-37/2022
-48/2012
-44/2014
-48/2012
-44/2014
-44/2014
-50/2010
-49/2013
-36/2020
-44/2014
-44/2014
-46/2015
-49/2017
-37/2022
-48/2012
-46/2015
-50/2010
-50/2010
-46/2015
-48/2012
-46/2015
-50/2010
-50/2010
-50/2010
-48/2012
-46/2015
-50/2010
 
-27.11.2012
+# Änderungstabelle - Nach Paragraph
 
-01.01.2013
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | ABl. 50/2007 |
+| Erlasstitel | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| Erlasstitel | 13.09.2022 | 01.01.2023 | geändert | 37/2022 |
+| § 3 Abs. 2 | 28.10.2014 | 01.01.2015 | geändert | 44/2014 |
+| § 4 Abs. 1, 3. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 4 Abs. 1, 3. | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
+| § 4 Abs. 1, 4. | 03.12.2013 | 01.01.2014 | eingefügt | 49/2013 |
+| § 4 Abs. 1, 4. | 28.10.2014 | 01.01.2015 | geändert | 44/2014 |
+| § 4 Abs. 1, 4. | 13.09.2022 | 01.01.2023 | geändert | 37/2022 |
+| § 4 Abs. 2 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
+| § 4 Abs. 2 | 28.10.2014 | 01.01.2015 | geändert | 44/2014 |
+| § 4 Abs. 3 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
+| § 4 Abs. 3 | 28.10.2014 | 01.01.2015 | geändert | 44/2014 |
+| § 4 Abs. 3 | 04.11.2025 | 01.01.2026 | geändert | 45/2025 |
+| § 4 Abs. 3, 1. | 04.11.2025 | 01.01.2026 | eingefügt | 45/2025 |
+| § 4 Abs. 3, 2. | 04.11.2025 | 01.01.2026 | eingefügt | 45/2025 |
+| § 4 Abs. 3, 3. | 04.11.2025 | 01.01.2026 | eingefügt | 45/2025 |
+| § 4 Abs. 3, 4. | 04.11.2025 | 01.01.2026 | eingefügt | 45/2025 |
+| § 4 Abs. 4 | 28.10.2014 | 01.01.2015 | eingefügt | 44/2014 |
+| § 4 Abs. 4 | 04.11.2025 | 01.01.2026 | geändert | 45/2025 |
+| § 4 Abs. 5 | 04.11.2025 | 01.01.2026 | eingefügt | 45/2025 |
+| § 5a | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 5a Abs. 2 | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
+| § 5a Abs. 2 | 01.09.2020 | 01.01.2021 | geändert | 36/2020 |
+| § 5b | 28.10.2014 | 01.01.2015 | eingefügt | 44/2014 |
+| § 6 | 28.10.2014 | 01.01.2015 | Titel geändert | 44/2014 |
+| § 6 Abs. 1a | 10.11.2015 | 01.01.2016 | eingefügt | 46/2015 |
+| § 6 Abs. 1a | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 6 Abs. 1a | 13.09.2022 | 01.01.2023 | geändert | 37/2022 |
+| § 6 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1 | 10.11.2015 | 01.01.2016 | geändert | 46/2015 |
+| § 6 Abs. 1, 1. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 6 Abs. 1, 2. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 6 Abs. 1, 2. | 10.11.2015 | 01.01.2016 | geändert | 46/2015 |
+| § 6 Abs. 1, 3. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1, 3. | 10.11.2015 | 01.01.2016 | aufgehoben | 46/2015 |
+| § 6 Abs. 1, 4. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 6 Abs. 1, 5. | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 6 Abs. 1, 6. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
+| § 6 Abs. 1, 6. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1, 6. | 10.11.2015 | 01.01.2016 | aufgehoben | 46/2015 |
+| § 6 Abs. 1, 6., 6.1. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
+| § 6 Abs. 1, 6., 6.1. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1, 6., 6.2. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
+| § 6 Abs. 1, 6., 6.2. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1, 6., 6.3. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
+| § 6 Abs. 1, 6., 6.3. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1, 6., 6.4. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
+| § 6 Abs. 1, 6., 6.4. | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 6 Abs. 1, 7. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
+| § 6 Abs. 1, 7., 7.1. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
+| § 6 Abs. 1, 7., 7.2. | 14.12.2010 | 01.01.2011 | eingefügt | 50/2010 |
+| § 6 Abs. 2 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
+| § 6 Abs. 2 | 10.11.2015 | 01.01.2016 | geändert | 46/2015 |
+| § 7 Abs. 3 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| Titel 3. | 13.09.2022 | 01.01.2023 | geändert | 37/2022 |
+| § 9 | 05.12.2017 | 01.01.2018 | Titel geändert | 49/2017 |
+| § 9 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 9a | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
+| § 10 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 10 Abs. 2 | 27.11.2012 | 01.01.2013 | geändert | 48/2012 |
+| § 10 Abs. 2 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 10 Abs. 3 | 27.11.2012 | 01.01.2013 | eingefügt | 48/2012 |
+| § 11 | 03.12.2013 | 01.01.2014 | Titel geändert | 49/2013 |
+| § 11 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
+| § 11 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 11 Abs. 1 | 04.11.2025 | 01.01.2026 | geändert | 45/2025 |
+| § 11 Abs. 1, 2. | 28.10.2014 | 01.01.2015 | geändert | 44/2014 |
+| § 11 Abs. 1, 3. | 28.10.2014 | 01.01.2015 | eingefügt | 44/2014 |
+| § 11 Abs. 1, 3. | 04.11.2025 | 01.01.2026 | geändert | 45/2025 |
+| § 11 Abs. 3 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 11 Abs. 3 | 03.12.2013 | 01.01.2014 | geändert | 49/2013 |
+| § 11 Abs. 3 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 11 Abs. 4 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 11 Abs. 4 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 12 | 05.12.2017 | 01.01.2018 | Titel geändert | 49/2017 |
+| § 12 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 12 Abs. 1 | 04.11.2025 | 01.01.2026 | geändert | 45/2025 |
+| § 12 Abs. 1<sup>bis</sup> | 04.11.2025 | 01.01.2026 | eingefügt | 45/2025 |
+| § 12a | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 12a Abs. 1 | 03.12.2019 | 01.01.2020 | geändert | 49/2019 |
+| § 12a Abs. 1 | 04.11.2025 | 01.01.2026 | geändert | 45/2025 |
+| § 13 Abs. 1 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 13 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 13 Abs. 1 | 04.11.2025 | 01.01.2026 | geändert | 45/2025 |
+| § 13 Abs. 2 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 13 Abs. 2 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 13 Abs. 2, 2. | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 14 | 05.12.2017 | 01.01.2018 | Titel geändert | 49/2017 |
+| § 14 Abs. 1 | 05.12.2017 | 01.01.2018 | geändert | 49/2017 |
+| § 14 Abs. 2 | 14.12.2010 | 01.01.2011 | geändert | 50/2010 |
+| § 14 Abs. 2 | 05.12.2017 | 01.01.2018 | aufgehoben | 49/2017 |
+| § 14a | 05.12.2017 | 01.01.2018 | eingefügt | 49/2017 |
+| § 16a | 05.10.2021 | 01.10.2021 | eingefügt | 40/2021 |
+| Titel 6. | 05.10.2021 | 01.10.2021 | aufgehoben | 40/2021 |
+| § 22 | 05.10.2021 | 01.10.2021 | aufgehoben | 40/2021 |
 
-geändert
-
-48/2012
-
-14.12.2010
-
-01.01.2011
-
-eingefügt
-
-50/2010
-
-27.11.2012
-
-01.01.2013
-
-geändert
-
-48/2012
-
-14.12.2010
-
-01.01.2011
-
-eingefügt
-
-50/2010
-
-831.31
-
-TG ELV
-
-Element
-§ 6 Abs. 1, 6.,
-6.3.
-§ 6 Abs. 1, 6.,
-6.4.
-§ 6 Abs. 1, 6.,
-6.4.
-§ 6 Abs. 1, 7.
-§ 6 Abs. 1, 7.,
-7.1.
-§ 6 Abs. 1, 7.,
-7.2.
-§ 6 Abs. 2
-§ 6 Abs. 2
-§ 7 Abs. 3
-Titel 3.
-§9
-§ 9 Abs. 1
-§ 9a
-§ 10 Abs. 1
-§ 10 Abs. 2
-§ 10 Abs. 2
-§ 10 Abs. 3
-§ 11
-§ 11 Abs. 1
-§ 11 Abs. 1
-§ 11 Abs. 1, 2.
-§ 11 Abs. 1, 3.
-§ 11 Abs. 3
-§ 11 Abs. 3
-§ 11 Abs. 3
-§ 11 Abs. 4
-§ 11 Abs. 4
-§ 12
-§ 12 Abs. 1
-§ 12a
-§ 12a Abs. 1
-§ 13 Abs. 1
-§ 13 Abs. 1
-§ 13 Abs. 2
-§ 13 Abs. 2
-§ 13 Abs. 2, 2.
-§ 14
-§ 14 Abs. 1
-§ 14 Abs. 2
-§ 14 Abs. 2
-§ 14a
-§ 16a
-
-Beschluss
-27.11.2012
-
-Inkrafttreten
-01.01.2013
-
-Änderung
-geändert
-
-Amtsblatt
-48/2012
-
-14.12.2010
-
-01.01.2011
-
-eingefügt
-
-50/2010
-
-27.11.2012
-
-01.01.2013
-
-geändert
-
-48/2012
-
-14.12.2010
-14.12.2010
-
-01.01.2011
-01.01.2011
-
-eingefügt
-eingefügt
-
-50/2010
-50/2010
-
-14.12.2010
-
-01.01.2011
-
-eingefügt
-
-50/2010
-
-27.11.2012
-10.11.2015
-14.12.2010
-13.09.2022
-05.12.2017
-05.12.2017
-27.11.2012
-05.12.2017
-27.11.2012
-05.12.2017
-27.11.2012
-03.12.2013
-03.12.2013
-05.12.2017
-28.10.2014
-28.10.2014
-14.12.2010
-03.12.2013
-05.12.2017
-14.12.2010
-05.12.2017
-05.12.2017
-05.12.2017
-05.12.2017
-03.12.2019
-14.12.2010
-05.12.2017
-14.12.2010
-05.12.2017
-05.12.2017
-05.12.2017
-05.12.2017
-14.12.2010
-05.12.2017
-05.12.2017
-05.10.2021
-
-01.01.2013
-01.01.2016
-01.01.2011
-01.01.2023
-01.01.2018
-01.01.2018
-01.01.2013
-01.01.2018
-01.01.2013
-01.01.2018
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.2018
-01.01.2015
-01.01.2015
-01.01.2011
-01.01.2014
-01.01.2018
-01.01.2011
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2020
-01.01.2011
-01.01.2018
-01.01.2011
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2011
-01.01.2018
-01.01.2018
-01.10.2021
-
-eingefügt
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-
-48/2012
-46/2015
-50/2010
-37/2022
-49/2017
-49/2017
-48/2012
-49/2017
-48/2012
-49/2017
-48/2012
-49/2013
-49/2013
-49/2017
-44/2014
-44/2014
-50/2010
-49/2013
-49/2017
-50/2010
-49/2017
-49/2017
-49/2017
-49/2017
-49/2019
-50/2010
-49/2017
-50/2010
-49/2017
-49/2017
-49/2017
-49/2017
-50/2010
-49/2017
-49/2017
-40/2021
-
-11
-
-831.31
-Element
-Titel 6.
-§ 22
-
-12
-
-TG ELV
-
-Beschluss
-05.10.2021
-05.10.2021
-
-Inkrafttreten
-01.10.2021
-01.10.2021
-
-Änderung
-aufgehoben
-aufgehoben
-
-Amtsblatt
-40/2021
-40/2021
+[^1]: SR 832.102
+[^2]: SR 832.10
+[^3]: SR 831.301
+[^4]: RB 832.1
+[^5]: RB 832.10
+[^6]: RB 850.1
+[^7]: SR 211.222.338
+[^8]: RB 411.411
+[^9]: SR 831.101
+[^10]: RB 832.1
+[^11]: SR 831.26
+[^12]: SR 831.30
+[^13]: SR 832.112.31
