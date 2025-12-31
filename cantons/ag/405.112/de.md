@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.112"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2025-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.112/versions/3711/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.112/versions/3864/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1811"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schuldienste
 
 (V Schuldienste)
 
-Vom 03.05.2017 (Stand 01.01.2025)
+Vom 03.05.2017 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -92,7 +92,8 @@ beschliesst:
 
 - a) Bereitstellen von Informationen und Auskunftserteilung zum Bildungs- und Berufsangebot,
 - b) Einzelberatungen für Personen bis zum vollendeten 25. Altersjahr und für Personen ohne abgeschlossene Ausbildung auf Sekundarstufe II,
-- b<sup>bis</sup>) \* Standortbestimmungen und Potentialabklärungen für Personen ab dem vollendeten 40. Altersjahr im Rahmen des Programms viamia zur Erhaltung oder Verbesserung der Arbeitsmarktfähigkeit,
+- b<sup>bis</sup>) \* …
+- b<sup>ter</sup>) \* Berufliche Standortbestimmungen und Beratungen für Personen ab dem vollendeten 25. Altersjahr mit abgeschlossener Ausbildung auf Sekundarstufe II, die in der obligatorischen Krankenversicherung Prämienverbilligung beziehen,
 - c) Gruppenberatungen,
 - d) Informationsveranstaltungen.
 
@@ -331,7 +332,9 @@ beschliesst:
 
 <sup>1</sup> Die §§ 1–18 und 37 dieser Verordnung treten am 1. Januar 2018 in Kraft, die §§ 19–36 am 1. August 2018.
 
-<sup>2</sup> Die Geltungsdauer von § 10 Abs. 1 lit. b<sup>bis</sup> wird bis 31. Dezember 2025 verlängert. \*
+<sup>2</sup> … \*
+
+<sup>3</sup> § 10 Abs. 1 lit. b<sup>ter</sup> gilt vom 1. Januar 2026 bis am 31. Dezember 2028. \*
 
 Aarau, 3. Mai 2017
 
@@ -365,6 +368,10 @@ Trivigno
 | 13.03.2024 | 01.07.2024 | § 17 Abs. 1 | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 17 Abs. 2 | geändert | 2024/04-03 |
 | 11.12.2024 | 01.01.2025 | § 37 Abs. 2 | geändert | 2024/10-28 |
+| 18.06.2025 | 01.01.2026 | § 10 Abs. 1, lit. b<sup>bis</sup>) | aufgehoben | 2025/06-07 |
+| 18.06.2025 | 01.01.2026 | § 10 Abs. 1, lit. b<sup>ter</sup>) | eingefügt | 2025/06-07 |
+| 18.06.2025 | 01.01.2026 | § 37 Abs. 2 | aufgehoben | 2025/06-07 |
+| 18.06.2025 | 01.01.2026 | § 37 Abs. 3 | eingefügt | 2025/06-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -377,6 +384,8 @@ Trivigno
 | § 5 Abs. 1, lit. a) | 29.04.2020 | 01.08.2020 | aufgehoben | 2020/9-07 |
 | § 10 Abs. 1, lit. b<sup>bis</sup>) | 15.09.2021 | 01.01.2022 | eingefügt | 2021/18-11 |
 | § 10 Abs. 1, lit. b<sup>bis</sup>) | 07.09.2022 | 01.01.2023 | geändert | 2022/15-07 |
+| § 10 Abs. 1, lit. b<sup>bis</sup>) | 18.06.2025 | 01.01.2026 | aufgehoben | 2025/06-07 |
+| § 10 Abs. 1, lit. b<sup>ter</sup>) | 18.06.2025 | 01.01.2026 | eingefügt | 2025/06-07 |
 | § 10 Abs. 3, lit. e) | 27.02.2019 | 01.05.2019 | geändert | 2019/2-03 |
 | § 10 Abs. 3, lit. f) | 27.02.2019 | 01.05.2019 | eingefügt | 2019/2-03 |
 | § 10 Abs. 5 | 27.02.2019 | 01.05.2019 | geändert | 2019/2-03 |
@@ -386,6 +395,8 @@ Trivigno
 | § 24 Abs. 2, lit. a) | 07.04.2021 | 01.01.2022 | geändert | 2021/12-18 |
 | § 37 Abs. 2 | 07.09.2022 | 01.01.2023 | eingefügt | 2022/15-07 |
 | § 37 Abs. 2 | 11.12.2024 | 01.01.2025 | geändert | 2024/10-28 |
+| § 37 Abs. 2 | 18.06.2025 | 01.01.2026 | aufgehoben | 2025/06-07 |
+| § 37 Abs. 3 | 18.06.2025 | 01.01.2026 | eingefügt | 2025/06-07 |
 
 [^1]: SAR 401.100
 [^2]: SAR 150.700
