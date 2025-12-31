@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/238288/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15243"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 731.1
 
 Planungs- und Baugesetz
-vom 5. Juli 2016 (Stand 1. März 2023)
+vom 5. Juli 2016 (Stand 1. Januar 2026)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 30. Juni 20151 Kenntnis genommen und
@@ -138,6 +138,9 @@ Sie übermittelt ihn der zuständigen kantonalen Stelle zur Kenntnisnahme.
 
 Der kommunale Richtplan ist für den Rat sowie die ihm nachgeordneten Kommissionen und Verwaltungsstellen wegleitend.
 3
+
+Die vorgesehenen Fuss-, Wander- und Velowegnetze sind für die Behörden verbindlich.*
+4
 
 3. Kommunale Rahmennutzungspläne
 a) Allgemeine Bestimmungen
@@ -3136,6 +3139,7 @@ Der Vollzugsbeginn wird nicht aufgeführt.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 6, Abs. 4
 Art. 7, Abs. 1
 Art. 19, Abs. 2, a)
 Art. 19, Abs. 2, b)
@@ -3173,10 +3177,10 @@ Art. 89, Abs. 2
 Art. 90
 Art. 90, Abs. 1
 Art. 90, Abs. 1bis
-Art. 92, Abs. 1
 
 Änderungstyp
 Grunderlass
+eingefügt
 geändert
 geändert
 geändert
@@ -3214,10 +3218,10 @@ geändert
 Artikeltitel geändert
 geändert
 eingefügt
-geändert
 
 nGS-Fundstelle
 2017-049
+2025-034
 2022-045
 2022-045
 2022-045
@@ -3256,6 +3260,7 @@ nGS-Fundstelle
 
 Erlassdatum
 05.07.2016
+29.07.2025
 09.08.2022
 09.08.2022
 09.08.2022
@@ -3294,6 +3299,7 @@ Erlassdatum
 
 Vollzugsbeginn
 01.10.2017
+01.01.2026
 01.10.2022
 01.10.2022
 01.10.2022
@@ -3332,13 +3338,10 @@ Vollzugsbeginn
 
 2022-045
 2022-045
-2022-045
 
 09.08.2022
 09.08.2022
-09.08.2022
 
-01.10.2022
 01.10.2022
 01.10.2022
 
@@ -3346,6 +3349,7 @@ Vollzugsbeginn
 
 731.1
 Bestimmung
+Art. 92, Abs. 1
 Art. 92, Abs. 1bis
 Art. 93, Abs. 1
 Art. 108, Abs. 1
@@ -3366,6 +3370,7 @@ Art. 162, Abs. 1, d)
 Art. 175a
 
 Änderungstyp
+geändert
 eingefügt
 geändert
 geändert
@@ -3390,14 +3395,17 @@ nGS-Fundstelle
 2022-045
 2022-045
 2022-045
+2022-045
 
 Erlassdatum
 09.08.2022
 09.08.2022
 09.08.2022
 09.08.2022
+09.08.2022
 
 Vollzugsbeginn
+01.10.2022
 01.10.2022
 01.10.2022
 01.10.2022
@@ -3471,7 +3479,6 @@ Erlassdatum
 09.08.2022
 09.08.2022
 09.08.2022
-09.08.2022
 
 56
 
@@ -3482,7 +3489,6 @@ Vollzugsbeginn
 01.01.2018
 01.06.2019
 01.09.2020
-01.10.2022
 01.10.2022
 01.10.2022
 01.10.2022
@@ -3515,7 +3521,6 @@ Art. 36, Abs. 1
 Art. 36, Abs. 1, a)
 Art. 36, Abs. 1, b)
 Art. 36, Abs. 1, c)
-Art. 37, Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -3536,7 +3541,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
 
 nGS-Fundstelle
 2017-049
@@ -3545,7 +3549,6 @@ nGS-Fundstelle
 2017-059
 2019-028
 2020-065
-2022-045
 2022-045
 2022-045
 2022-045
@@ -3583,6 +3586,7 @@ Erlassdatum
 09.08.2022
 09.08.2022
 09.08.2022
+09.08.2022
 
 Vollzugsbeginn
 01.10.2022
@@ -3607,8 +3611,10 @@ Vollzugsbeginn
 01.10.2022
 01.10.2022
 01.10.2022
+01.10.2022
 
 Bestimmung
+Art. 37, Abs. 1
 Art. 38, Abs. 1
 Art. 38, Abs. 3
 Art. 41, Abs. 4
@@ -3672,6 +3678,7 @@ Art. 110
 15.11.2022
 15.11.2022
 15.11.2022
+29.07.2025
 
 01.10.2022
 01.10.2022
@@ -3680,6 +3687,7 @@ Art. 110
 01.03.2023
 01.03.2023
 01.03.2023
+01.01.2026
 
 Art. 110, Abs. 1
 Art. 148, Abs. 3
@@ -3688,8 +3696,10 @@ Art. 157, Abs. 1bis
 Art. 122, Abs. 3
 Art. 122, Abs. 4
 Art. 157a
+Art. 6, Abs. 4
 
 Änderungstyp
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -3726,6 +3736,7 @@ eingefügt
 geändert
 eingefügt
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -3765,8 +3776,14 @@ nGS-Fundstelle
 2022-045
 2022-045
 2022-045
+2022-045
 2023-004
 2023-004
 2023-004
+2025-034
 
 57
+
+731.1
+
+58
