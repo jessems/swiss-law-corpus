@@ -4,8 +4,8 @@ sr: "412.101.220.48"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/994"
 title: "Ordonnance du SEFRI du 26 novembre 2020 sur la formation professionnelle initiale d'informaticienne du bâtiment /informaticien du bâtiment avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/994/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-994-20240401-fr-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/994/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-994-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’informaticienne du bâtiment /informaticien du bâtiment <br>avec certificat fédéral de capacité (CFC)
 
-du 26 novembre 2020 (État le 1<sup>er</sup> avril 2024)
+du 26 novembre 2020 (État le 1<sup>er</sup> janvier 2026)
 
 | 88607 | Informaticienne du bâtiment CFC / Informaticien du bâtiment CFC |
 |---|---|
@@ -197,7 +197,7 @@ L’enseignement dans le domaine d’enseignement «compétences de base élargi
 
 <sup>4</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>5</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+<sup>5</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^8] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>6</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -211,11 +211,11 @@ L’enseignement dans le domaine d’enseignement «compétences de base élargi
 
 <sup>3</sup> Aucun cours interentreprises ne doit avoir lieu durant le dernier semestre de la formation professionnelle initiale.
 
-# 5. Section 5Plan de formation
+# Section 5 Plan de formation
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^9] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^10] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -337,7 +337,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 
 - 5. la présentation et l’entretien professionnel durent en tout une heure au maximum;
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -447,7 +447,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 27 avril 2015 sur la formation professionnelle initiale de télématicien avec certificat fédéral de capacité (CFC)<sup>[^11]</sup> est abrogée.
+L’ordonnance du SEFRI du 27 avril 2015 sur la formation professionnelle initiale de télématicien avec certificat fédéral de capacité (CFC)<sup>[^13]</sup> est abrogée.
 
 ###### Art. 26 Dispositions transitoires et première application de dispositions particulières
 
@@ -468,7 +468,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2021.
 [^5]: Le plan modulaire peut être consulté à l’adresse suivante: www.ict-formationprofessionnelle.ch > Formation professionnelle > ICT Competence Framework.
 [^6]: RS 734.27
 [^7]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^8]: RS 412.101.241
-[^9]: Le plan de formation du 26 novembre 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^10]: RS 412.101.241
-[^11]: [RO 2015 1413, 2017 7331 ch. I 35, II 35 et III 13]
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^9]: RS 412.101.241
+[^10]: Le plan de formation du 26 novembre 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: RS 412.101.241
+[^13]: [RO 2015 1413, 2017 7331 ch. I 35, II 35 et III 13]
