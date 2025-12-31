@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/154"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de substances pharmacologiquement actives et d'additifs pour l'alimentation animale dans les denrées alimentaires d'origine animale (ORésDAlan)"
 short: "ORésDAlan"
 lang: "fr"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-154-20250701-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/154/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-154-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les limites maximales applicables aux résidus de subst
 
 (ORésDAlan)[^1]
 
-du 16 décembre 2016 (État le 1<sup>er</sup> juillet 2025)
+du 16 décembre 2016 (État le 1<sup>er</sup> janvier 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -92,17 +92,15 @@ Une denrée alimentaire peut être mise sur le marché en dérogation à l’al.
 
 Les résidus de substances actives qui figuraient jusqu’à présent dans les listes a et b de l’annexe 2 de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires[^6] et qui ne sont pas mentionnées dans la liste 1 ne seront plus admis à partir du 1<sup>er</sup> janvier 2021 dans les denrées alimentaires d’origine animale.
 
-###### Art. 7a[^7] Disposition transitoire relative à la modification du 23 octobre 2019
+###### Art. 7a[^7]
 
-Les résidus de substances actives non conformes à la modification du 23 octobre 2019 ne doivent plus être présents dans les denrées alimentaires d’origine animale à partir du 1<sup>er</sup> janvier 2021.
+###### Art. 7b[^8]
 
-###### Art. 7b[^8] Disposition transitoire relative à la modification du 14 février 2022
+###### Art. 7c[^9]
 
-Les résidus de substances actives non conformes à la modification du 14 février 2022 relative à la liste 1 de l’annexe ne doivent plus être présents dans les denrées alimentaires d’origine animale à partir du 14 mars 2023.
+###### Art. 7d[^10] Disposition transitoire relative à la modification du 26 novembre 2025
 
-###### Art. 7c[^9] Disposition transitoire relative à la modification du 2 juin 2025
-
-Les résidus de substances actives non conformes à la modification du 2 juin 2025 relative aux listes 1, 2 et 5 de l’annexe ne doivent plus être présents dans les denrées alimentaires d’origine animale à partir du 31 décembre 2025.
+Les résidus de substances pharmacologiquement actives non conformes à la modification du 26 novembre 2025 relative à la liste 1 de l’annexe ne doivent plus être présents dans les denrées alimentaires d’origine animale à partir du 1<sup>er</sup> juillet 2026.
 
 ###### Art. 8 Entrée en vigueur
 
@@ -116,7 +114,7 @@ Annexe
 
 ## 1 Liste des limites maximales de résidus de substances pharmacologiquement actives dans des denrées alimentaires d’origine animale
 
-Les limites maximales de résidus de substances pharmacologiquement actives sont fixées dans le tableau 1 de l’annexe du règlement (UE) n<sup>o</sup> 37/2010[^10].
+Les limites maximales de résidus de substances pharmacologiquement actives sont fixées dans le tableau 1 de l’annexe du règlement (UE) n<sup>o</sup> 37/2010[^11].
 
 ## 2 Liste des limites maximales de résidus d’additifs utilisés dans l’alimentation animale admises dans les denrées alimentaires d’origine animale
 
@@ -124,15 +122,15 @@ Les limites maximales de résidus de substances pharmacologiquement actives sont
 
 Champ d’application
 
-- 2.1.1 C = coccidiostatiques au sens de l’art. 25, al. 1, let. e, OSALA[^11]. Additifs autorisés selon l’art. 22, al. 7[^12], OSALA.
-- 2.1.2 S = additifs sensoriels au sens de l’art. 25, al. 1, let. b, OSALA. Additifs autorisés selon l’art. 20 OSALA en relation avec la liste de l’annexe 2 de l’ordonnance du 26 octobre 2011 sur le Livre des aliments pour animaux[^13].
-- 2.1.3 Z = additifs zootechniques au sens de l’art. 25, al. 1, let. d, OSALA. Additifs autorisés selon l’art. 22, al. 7[^14], OSALA.
+- 2.1.1 C = coccidiostatiques au sens de l’art. 25, al. 1, let. e, OSALA[^12]. Additifs autorisés selon l’art. 22, al. 7[^13], OSALA.
+- 2.1.2 S = additifs sensoriels au sens de l’art. 25, al. 1, let. b, OSALA. Additifs autorisés selon l’art. 20 OSALA en relation avec la liste de l’annexe 2 de l’ordonnance du 26 octobre 2011 sur le Livre des aliments pour animaux[^14].
+- 2.1.3 Z = additifs zootechniques au sens de l’art. 25, al. 1, let. d, OSALA. Additifs autorisés selon l’art. 22, al. 7[^15], OSALA.
 
 2.2 Liste
 
 | 1 | 2 | 3 |  | 3 |
 |---|---|---|---|---|
-| **Principe actif** | **Champ d****’****application** | **Espèce animale** | **Denrées alimentaires** | **Limite maximale de résidus en µg/kg** |
+| **Principe actif** | **Champ d’application** | **Espèce animale** | **Denrées alimentaires** | **Limite maximale de résidus en µg/kg** |
 | Somme de l’adonirubine et de la canthaxanthine | S | Saumon | Muscle | 10 000 |
 | " | S | Truite | Muscle | 8 000 |
 | Canthaxanthine | S | Poulets d’engraissement et espèces mineures de volailles d’engraissement, Volailles pondeuses et volailles destinées à la ponte | Jaune d’œuf | 30 000 |
@@ -169,7 +167,7 @@ Champ d’application
 
 3.1 Remarques explicatives
 
-- 3.1.1 Les denrées alimentaires dont les limites maximales de résidus fixées dans l’annexe du règlement (CE) n<sup>o</sup> 124/2009[^15] sont respectées ne doivent pas être mélangées avec des denrées alimentaires dépassant ces teneurs maximales.
+- 3.1.1 Les denrées alimentaires dont les limites maximales de résidus fixées dans l’annexe du règlement (CE) n<sup>o</sup> 124/2009[^16] sont respectées ne doivent pas être mélangées avec des denrées alimentaires dépassant ces teneurs maximales.
 - 3.1.2 Lors de l’application des limites maximales de résidus fixées dans l’annexe du règlement (CE) n<sup>o</sup> 124/2009 à des denrées alimentaires qui ont été séchées, diluées ou transformées ou à des denrées alimentaires qui se composent de plus d’un ingrédient, il faut prendre en compte les modifications de la teneur du contaminant due au séchage, à la dilution ou à la transformation ainsi que de la part relative des ingrédients dans la denrée alimentaire.
 
 3.2 Liste
@@ -178,11 +176,11 @@ Les limites maximales de résidus sont fixées dans l’annexe du règlement (UE
 
 ## 4 Liste des substances interdites
 
-Les substances pharmacologiquement actives interdites sont fixées dans le tableau 2 de l’annexe du règlement (UE) n<sup>o</sup> 37/2010[^16].
+Les substances pharmacologiquement actives interdites sont fixées dans le tableau 2 de l’annexe du règlement (UE) n<sup>o</sup> 37/2010[^17].
 
 ## 5 Liste des valeurs de référence
 
-Les valeurs de référence des substances pharmacologiquement actives sont fixées dans l’annexe du règlement (UE) 2019/1871[^17].
+Les valeurs de référence des substances pharmacologiquement actives sont fixées dans l’annexe du règlement (UE) 2019/1871[^18].
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du DFI du 28 mars 2018, en vigueur depuis le 1er mai 2018 (RO 2018 1245).
 [^2]: RS 817.02
@@ -190,14 +188,15 @@ Les valeurs de référence des substances pharmacologiquement actives sont fixé
 [^4]: RS 817.022.15
 [^5]: RS 916.307
 [^6]: RS 812.212.27
-[^7]: Introduit par le ch. I de l’O de l’OSAV du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3359).
-[^8]: Introduit par le ch. I de l’O de l’OSAV du 14 fév. 2022, en vigueur depuis le 15 mars 2022 (RO 2022 123).
-[^9]: Introduit par le ch. I de l’O de l’OSAV du 2 juin 2025, en vigueur depuis le 1er juil. 2025 (RO 2025 390).
-[^10]: Règlement (UE) no 37/2010 de la Commission du 22 décembre 2009 relatif aux substances pharmacologiquement actives et à leur classification en ce qui concerne les limites maximales de résidus dans les aliments d’origine animale, JO L 15 du 20.1.2010, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2024/860, JO L, 2024/860, 19.3.2024.
-[^11]: RS 916.307
-[^12]: Publié comme liste 2.5 de l’annexe 2 sur la page Internet www.agroscope.admin.ch > Thèmes > Animaux de rente > Aliments pour animaux > Contrôle des aliments pour animaux > Bases légales
-[^13]: RS 916.307.1
-[^14]: Publié comme liste 2.4d de l’annexe 2 sur la page Internet www.agroscope.admin.ch > Thèmes > Animaux de rente > Aliments pour animaux > Contrôle des aliments pour animaux > Bases légales
-[^15]: Règlement (CE) no 124/2009 de la Commission du 10 février 2009 établissant des valeurs maximales pour la présence dans les denrées alimentaires de coccidiostatiques ou d’histomonostatiques résultant du transfert inévitable de ces substances vers des aliments pour animaux non-cibles, JO L 40 du 11.2.2009, p. 7; modifié en dernier lieu par le règlement (UE) 2020/499, JO L 109 du 7.4.2020, p. 1.
-[^16]: Règlement (UE) no 37/2010 de la Commission du 22 décembre 2009 relatif aux substances pharmacologiquement actives et à leur classification en ce qui concerne les limites maximales de résidus dans les aliments d’origine animale, JO L 15 du 20.1.2010, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2024/860, JO L, 2024/860, 19.3.2024.
-[^17]: Règlement (UE) 2019/1871 de la Commission du 7 novembre 2019 relatif aux valeurs de référence pour les substances pharmacologiquement actives non autorisées présentes dans les denrées alimentaires d’origine animale et abrogeant la décision 2005/34/CE, JO L 289 du 8.11.2019, p. 41; modifié en dernier lieu par le règlement (UE) 2024/2858, JO L, 2024/2858, 13.11.2024.
+[^7]: Introduit par le ch. I de l’O de l’OSAV du 23 oct. 2019 (RO 2019 3359). Abrogé par le ch. I de l’O de l’OSAV du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 808).
+[^8]: Introduit par le ch. I de l’O de l’OSAV du 14 fév. 2022 (RO 2022 123). Abrogé par le ch. I de l’O de l’OSAV du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 808).
+[^9]: Introduit par le ch. I de l’O de l’OSAV du 2 juin 2025 (RO 2025 390). Abrogé par le ch. I de l’O de l’OSAV du 26 nov. 2025, avec effet au 1er janv. 2026 (RO 2025 808).
+[^10]: Introduit par le ch. I de l’O de l’OSAV du 26 nov. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 808).
+[^11]: Règlement (UE) no 37/2010 de la Commission du 22 décembre 2009 relatif aux substances pharmacologiquement actives et à leur classification en ce qui concerne les limites maximales de résidus dans les aliments d’origine animale, JO L 15 du 20.1.2010, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2025/1908, JO L, 2025/1908, 25.9.2025.
+[^12]: RS 916.307
+[^13]: Publié comme liste 2.5 de l’annexe 2 sur la page Internet www.agroscope.admin.ch > Thèmes > Animaux de rente > Aliments pour animaux > Contrôle des aliments pour animaux > Bases légales
+[^14]: RS 916.307.1
+[^15]: Publié comme liste 2.4d de l’annexe 2 sur la page Internet www.agroscope.admin.ch > Thèmes > Animaux de rente > Aliments pour animaux > Contrôle des aliments pour animaux > Bases légales
+[^16]: Règlement (CE) no 124/2009 de la Commission du 10 février 2009 établissant des valeurs maximales pour la présence dans les denrées alimentaires de coccidiostatiques ou d’histomonostatiques résultant du transfert inévitable de ces substances vers des aliments pour animaux non-cibles, JO L 40 du 11.2.2009, p. 7; modifié en dernier lieu par le règlement (UE) 2020/499, JO L 109 du 7.4.2020, p. 1.
+[^17]: Règlement (UE) no 37/2010 de la Commission du 22 décembre 2009 relatif aux substances pharmacologiquement actives et à leur classification en ce qui concerne les limites maximales de résidus dans les aliments d’origine animale, JO L 15 du 20.1.2010, p. 1; modifié en dernier lieu par le règlement d’exécution (UE) 2024/860, JO L, 2024/860, 19.3.2024.
+[^18]: Règlement (UE) 2019/1871 de la Commission du 7 novembre 2019 relatif aux valeurs de référence pour les substances pharmacologiquement actives non autorisées présentes dans les denrées alimentaires d’origine animale et abrogeant la décision 2005/34/CE, JO L 289 du 8.11.2019, p. 41; modifié en dernier lieu par le règlement (UE) 2024/2858, JO L, 2024/2858, 13.11.2024.
