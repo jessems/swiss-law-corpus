@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "923.111"
 title: "Verordnung über die Fischerei"
 lang: "de"
-version: "2024-02-01"
-source: "https://www.lexfind.ch/tolv/253663/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257048/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19545"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Fischerei (FiV)
-vom 20.09.1995 (Stand 01.02.2024)
+vom 20.09.1995 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 32, Artikel 67 Absatz 3 sowie Artikel 68 des Fischereigesetzes vom 21. Juni 1995 (FiG)1),
@@ -87,7 +87,7 @@ Folgende Fliessgewässer und Gewässerabschnitte mit vorwiegendem Edelfischbesta
 1.
 
 Aare, vom Stauwehr Räterichsboden bis zur Einmündung in den Brienzersee,
-2. Birs, von der Quelle bis zur Kantonsgrenze Bern/Jura,
+2. * Birs, auf dem Gebiet des Kantons Bern,
 3. Emme, von der Einmündung des Bärselbachs (Kemmeriboden) bis zur
 Kantonsgrenze Bern/Solothurn,
 4. Engstligen,
@@ -638,6 +638,7 @@ Beschluss
 06.12.2023
 06.12.2023
 06.12.2023
+17.09.2025
 
 10
 Inkrafttreten
@@ -653,6 +654,7 @@ Inkrafttreten
 01.02.2024
 01.02.2024
 01.02.2024
+01.01.2026
 
 Element
 Art. 15
@@ -667,6 +669,7 @@ Anhang 2
 Art. 8 Abs. 1, a
 Art. 8 Abs. 1, b
 Art. 8 Abs. 1, c
+Art. 2 Abs. 2, 2.
 
 Änderung
 Titel geändert
@@ -678,6 +681,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -695,6 +699,7 @@ BAG-Fundstelle
 24-009
 24-009
 24-009
+25-077
 
 11
 
@@ -709,6 +714,7 @@ Art. 1 Abs. 4
 Art. 2
 Art. 2 Abs. 1, 5.
 Art. 2 Abs. 1, 6.
+Art. 2 Abs. 2, 2.
 Art. 2 Abs. 2, 17.
 Art. 3 Abs. 2
 Art. 5
@@ -743,7 +749,6 @@ Art. 15 Abs. 1
 Titel T1
 Art. T1-1
 Titel A1
-Titel A1
 
 Beschluss
 20.09.1995
@@ -753,6 +758,7 @@ Beschluss
 26.08.2009
 16.10.2019
 16.10.2019
+17.09.2025
 16.10.2019
 16.10.2019
 26.08.2009
@@ -787,7 +793,6 @@ Beschluss
 26.08.2009
 26.08.2009
 30.01.2002
-16.10.2019
 
 Inkrafttreten
 01.01.1996
@@ -797,6 +802,7 @@ Inkrafttreten
 01.11.2009
 01.01.2020
 01.01.2020
+01.01.2026
 01.01.2020
 01.01.2020
 01.11.2009
@@ -831,7 +837,6 @@ Inkrafttreten
 01.11.2009
 01.11.2009
 01.04.2002
-01.01.2020
 
 Änderung
 Erstfassung
@@ -845,6 +850,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 eingefügt
 Titel geändert
@@ -875,7 +881,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
 
 BAG-Fundstelle
 95-63
@@ -885,6 +890,7 @@ BAG-Fundstelle
 09-93
 19-081
 19-081
+25-077
 19-081
 19-081
 09-93
@@ -919,10 +925,10 @@ BAG-Fundstelle
 09-93
 09-93
 02-12
-19-081
 
 923.111
 Element
+Titel A1
 Art. A1-0
 Art. A1-0
 Art. A1-1
@@ -938,6 +944,7 @@ Anhang 2
 
 12
 Beschluss
+16.10.2019
 30.01.2002
 16.10.2019
 30.01.2002
@@ -952,6 +959,7 @@ Beschluss
 16.10.2019
 
 Inkrafttreten
+01.01.2020
 01.04.2002
 01.01.2020
 01.04.2002
@@ -966,6 +974,7 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+aufgehoben
 eingefügt
 aufgehoben
 eingefügt
@@ -980,6 +989,7 @@ geändert
 eingefügt
 
 BAG-Fundstelle
+19-081
 02-12
 19-081
 02-12
