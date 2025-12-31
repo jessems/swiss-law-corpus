@@ -1,58 +1,42 @@
 ---
 jurisdiction: "JU"
 number: "173.413.204"
-title: "Arrêté concernant l’adaptation des traitements au coût de la vie"
+title: "Arrêté concernant l'adaptation des traitements au coût de la vie"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/47554/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258160/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8937"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-173.413.204
+Arrêté concernant l'adaptation des traitements au coût de la vie
 
-Arrêté
-concernant l’adaptation des traitements au coût de la vie
-(abrogé le 2 décembre 2014)
-du 14 janvier 2003
+du 30 septembre 2025
 
 Le Gouvernement de la République et Canton du Jura,
-vu le décret du 3 juillet 1980 concernant l’adaptation du traitement des
-magistrats, fonctionnaires, enseignants et employés de la République et
-Canton du Jura à l’évolution du coût de la vie1),
-vu l’arrêté du Parlement du 1er octobre 1981 concernant les indemnités
-versées aux officiers de l’état civil2),
-vu l’arrêté du Gouvernement du 17 décembre 1997 fixant l’échelle des
-salaires des agents de poursuite engagés à salaire fixe3),
-considérant que l'indice suisse des prix à la consommation a atteint 102,2
-points en décembre 2002, sur la base de l'indice de mai 2000,
-considérant que la condition d’octroi d’une allocation de renchérissement se
-trouve ainsi réalisée,
+
+vu l'article 7 du décret du 18 décembre 2013 sur les traitements du personnel de l'Etat[^1],
+
+considérant que l'indice suisse des prix à la consommation s'élève à 105.80 points en juillet 2025, sur la base de l'indice de décembre 2010,
+
+considérant que l'échelle des traitements actuellement en vigueur est basée sur un indice correspondant à 103.30 sur la base de l'indice de décembre 2010,
+
 arrête :
-Article premier 1 Une allocation de renchérissement de 0,89 % (0,9 point)
-est allouée, dès janvier 2003.
-2
 
-Ajoutée aux allocations octroyées dès janvier 2000, cette allocation
-compense le renchérissement total de 2,2 % enregistré à partir de l’indice 100
-des prix à la consommation de mai 2000.
-Art. 2 Le présent arrêté prend effet le 1er janvier 2003.
-Delémont, le 14 janvier 2003
+###### Article premier
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Gérald Schaller
-Le chancelier : Sigismond Jacquod
+<sup>1</sup> Une adaptation des traitements au coût de la vie, à raison de +1.06 % par rapport à l'échelle des traitements actuellement en vigueur, est opérée dès janvier 2026.
 
-1
+<sup>2</sup> L'échelle des traitements est adaptée en conséquence, en se basant sur un indice correspondant à 104.40 sur la base de l'indice de décembre 2010.
 
-173.413.204
-1)
-2)
-3)
+<sup>3</sup> Les montants de l’échelle des traitements après adaptation au coût de la vie sont arrondis au franc supérieur.
 
-RSJU 173.413
-RSJU 212.121.6
-RSJU 173.411.011
+###### Art. 2
 
-2
+Le présent arrêté entre en vigueur le 1er janvier 2026.
+
+Delémont, le 30 septembre 2025
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Martial Courtet Le chancelier : Jean-Baptiste Maître
+
+[^1]: RSJU 173.411
