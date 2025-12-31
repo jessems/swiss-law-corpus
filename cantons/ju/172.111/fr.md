@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254191/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258297/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -1546,7 +1546,7 @@ Délégués
 Art. 103 1 Un poste de délégué est créé dans les domaines suivants :
 a) affaires communales;
 b) égalité entre femmes et hommes;
-c) coopération et développement.
+c) …22)
 2 Sous réserve de la législation spéciale et de l'alinéa 3, le Gouvernement
 
 définit le rattachement du poste de délégué à un département, à la
@@ -1652,6 +1652,9 @@ Article 75, lettre j : 1er janvier 2017
 2023
 21) Nouvelle teneur selon le ch. I de la loi du 29 juin 2022 portant réorganisation des offices
 des poursuites et faillites, en vigueur depuis le 1er juillet 2025
+22) Abrogée par l'article 11 de la loi du 24 septembre 2025 sur la coopération au
+développement et l'aide humanitaire (RSJU 971.1), en vigueur depuis le 1er janvier
+2026
 5)
 
 31
