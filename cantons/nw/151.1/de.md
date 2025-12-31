@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "151.1"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrates"
 lang: "de"
-version: "2025-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/151.1/versions/1333/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/151.1/versions/1426/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13284"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Geschäftsführung des Landrates \*
 
 (Landratsgesetz, LRG)
 
-vom 04.02.1998 (Stand 01.01.2025)
+vom 04.02.1998 (Stand 01.01.2026)
 
 Der Landrat von Nidwalden,
 
@@ -246,7 +246,7 @@ beschliesst:
 <sup>3</sup> Die Justizkommission ist ferner zuständig für die Vorberatung von:
 
 - 1. Beschwerden;
-- 2. Einbürgerungsgesuchen;
+- 2. \* …
 - 3. Begnadigungsgesuchen;
 - 4. Gesuchen um Erläuterungen der Kantonsverfassung und der Gesetze;
 - 5. Petitionen.
@@ -341,7 +341,7 @@ beschliesst:
 
 <sup>1</sup> Der Landrat kann ausnahmsweise die Öffentlichkeit der Sitzung aufheben, wenn dies im Interesse der öffentlichen Ordnung oder Sicherheit als geboten erscheint oder wenn schützenswerte private Interessen es rechtfertigen.
 
-<sup>2</sup> Die Behandlung von Begnadigungsgesuchen und Einbürgerungsgesuchen erfolgt in allen Fällen unter Ausschluss der Öffentlichkeit.
+<sup>2</sup> Die Behandlung von Begnadigungsgesuchen erfolgt in allen Fällen unter Ausschluss der Öffentlichkeit. \*
 
 ###### Art. 33 3. Kommissionen
 
@@ -363,11 +363,7 @@ beschliesst:
 
 <sup>2</sup> Bei den übrigen Geschäften kann der Landrat nach Abschluss der ersten Beratung beschliessen, eine zweite Beratung durchzuführen.
 
-###### Art. 35a \* Verfahren bei Einbürgerungsgesuchen
-
-<sup>1</sup> Jedes Einbürgerungsgesuch ist einzeln zur Diskussion zu stellen.
-
-<sup>2</sup> Wird kein begründeter Antrag auf Ablehnung gestellt, ist das Gesuch nach erfolgtem Abschluss der Diskussion angenommen.
+###### Art. 35a \* …
 
 ###### Art. 36 Mitwirkung des Regierungsrates, übriger Verwaltungsbehörden und der Gerichte
 
@@ -598,6 +594,9 @@ A 1998, 197, 699
 | 25.09.2024 | 01.01.2025 | Art. 14 Abs. 2, 11b. | eingefügt | 2024-049 |
 | 25.09.2024 | 01.01.2025 | Art. 53 Abs. 2 | geändert | 2024-049 |
 | 25.09.2024 | 01.01.2025 | Art. 53 Abs. 7 | geändert | 2024-049 |
+| 27.08.2025 | 01.01.2026 | Art. 23 Abs. 3, 2. | aufgehoben | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 32 Abs. 2 | geändert | 2025-049 |
+| 27.08.2025 | 01.01.2026 | Art. 35a | aufgehoben | 2025-049 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -625,12 +624,15 @@ A 1998, 197, 699
 | Art. 21 | 22.10.2003 | 01.07.2004 | totalrevidiert | A 2003, 1461, A 2004, 56 |
 | Art. 22 | 22.10.2003 | 01.07.2004 | totalrevidiert | A 2003, 1461, A 2004, 56 |
 | Art. 23 | 29.06.2016 | 01.01.2017 | totalrevidiert | A 2016 1180, 1604 |
+| Art. 23 Abs. 3, 2. | 27.08.2025 | 01.01.2026 | aufgehoben | 2025-049 |
 | Art. 23a | 22.10.2003 | 01.07.2004 | eingefügt | A 2003, 1461, A 2004, 56 |
 | Art. 23b | 22.10.2003 | 01.07.2004 | eingefügt | A 2003, 1461, A 2004, 56 |
 | Art. 24 | 22.10.2003 | 01.07.2004 | totalrevidiert | A 2003, 1461, A 2004, 56 |
 | Art. 25 Abs. 2 | 22.10.2003 | 01.07.2004 | geändert | A 2003, 1461, A 2004, 56 |
 | Art. 28 Abs. 1 | 22.10.2003 | 01.07.2004 | geändert | A 2003, 1461, A 2004, 56 |
+| Art. 32 Abs. 2 | 27.08.2025 | 01.01.2026 | geändert | 2025-049 |
 | Art. 35a | 15.02.2006 | 01.05.2006 | eingefügt | A 2006, 238, 666 |
+| Art. 35a | 27.08.2025 | 01.01.2026 | aufgehoben | 2025-049 |
 | Titel 3.2.2 | 22.10.2003 | 01.07.2004 | geändert | A 2003, 1461, A 2004, 56 |
 | Art. 39 | 22.10.2003 | 01.07.2004 | totalrevidiert | A 2003, 1461, A 2004, 56 |
 | Art. 40 | 22.10.2003 | 01.07.2004 | totalrevidiert | A 2003, 1461, A 2004, 56 |
