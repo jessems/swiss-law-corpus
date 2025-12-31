@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20250101-it-xml-3.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFCOM<br>sugli impianti di telecomunicazione
 
 (OOIT)
 
-del 26 maggio 2016 (Stato 1° gennaio 2025)
+del 26 maggio 2016 (Stato 1° gennaio 2026)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -173,7 +173,7 @@ Allegato 2
 | RIR0203 | Servizi per realizzazione di programmi e di eventi speciali (PMSE) | 23 |
 | RIR0301 | Ponti radio punto a multipunto | 12 |
 | RIR0302 | Ponti radio punto a punto | 31 |
-| RIR0501 | Telefonia digitale cellulare | 20 |
+| RIR0501 | Telefonia digitale cellulare | 21 |
 | RIR0503 | Telefoni senza filo | 9 |
 | RIR0504 | Impianti di radiocomunicazione del servizio di emergenza | 11 |
 | RIR0506 | Impianti di ricerca di persona (pager) | 9 |
@@ -189,22 +189,22 @@ Allegato 2
 | RIR0806 | Stazioni terrestri fisse di comunicazioni via satellite (FSS) | 18 |
 | RIR0808 | Stazioni terrestri mobili di comunicazioni via satellite (MSS) | 19 |
 | RIR0809 | Sistemi di navigazione satellitare (RNSS) | 4 |
-| RIR1001 | Sistemi d’allarme | 12 |
+| RIR1001 | Sistemi d’allarme | 13 |
 | RIR1002 | Applicazioni ferroviarie | 12 |
-| RIR1003 | Ricerca, seguito ed acquisizione di dati | 18 |
-| RIR1004 | Radiodeterminazione | 18 |
-| RIR1005 | Applicazioni induttive | 13 |
+| RIR1003 | Ricerca, seguito ed acquisizione di dati | 19 |
+| RIR1004 | Radiodeterminazione | 19 |
+| RIR1005 | Applicazioni induttive | 14 |
 | RIR1006 | Applicazioni senza filo nel settore sanitario | 19 |
 | RIR1007 | Telecomandi di modelli ridotti | 9 |
-| RIR1008 | Applicazioni non specifiche a corta portata | 23 |
-| RIR1009 | Microfoni senza filo | 26 |
+| RIR1008 | Applicazioni non specifiche a corta portata | 24 |
+| RIR1009 | Microfoni senza filo | 27 |
 | RIR1010 | Sistemi di trasmissione dati a banda larga | 19 |
 | RIR1011 | Identificazione tramite radiofrequenza (RFID) | 12 |
 | RIR1012 | Telematica dei trasporti e del traffico (TTT) | 16 |
-| RIR1013 | Applicazioni audio senza filo | 17 |
+| RIR1013 | Applicazioni audio senza filo | 18 |
 | RIR1021 | Telecomando, trasmissione di dati e telemetria a potenza elevata | 12 |
 | RIR1023 | Applicazioni a banda ultra larga (UWB) | 12 |
-| RIR1101 | Impianti per radioamatori | 14 |
+| RIR1101 | Impianti per radioamatori | 15 |
 | RIR1102 | Impianti di radiocomunicazione CB | 9 |
 | RIR1108 | Radiolocalizzazione (civile) | 9 |
 
@@ -243,7 +243,8 @@ Allegato 4
 ## 4 Durata dell’omologazione
 
 - 4.1 Di regola, l’omologazione è rilasciata per una durata indeterminata.
-- 4.2 Si estingue in particolare:
+- 4.2
+  Si estingue in particolare:
   - a. tramite la revoca di cui al numero 4*a*;
   - b. una volta superata la durata di validità, nel caso essa sia limitata;
   - c. con il decesso del titolare o, trattandosi di una persona giuridica, all’atto di scioglimento di quest’ultima.
@@ -275,9 +276,9 @@ Allegato 5
 | N. | Titolo del documento | Edizione |
 |---|---|---|
 | PTA 5.1 (art. 6) | Prescrizioni tecniche e amministrative concernenti gli impianti terminali di telecomunicazione collegati per filo basati sulla tecnologia delle correnti portanti in linea (CPL) | 5 |
-| PTA 5.2<br>(art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti fissi che provocano interferenze | 5 |
-| PTA 5.3<br>(art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti mobili che provocano interferenze | 5 |
-| PTA 5.4<br>(art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti di localizzazione, di sorveglianza e di comunicazione | 4 |
+| PTA 5.2 (art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti fissi che provocano interferenze | 6 |
+| PTA 5.3 (art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti mobili che provocano interferenze | 6 |
+| PTA 5.4 (art. 4 cpv. 2) | Prescrizioni tecniche e amministrative applicabili agli impianti di radiocomunicazione previsti per garantire la sicurezza pubblica da parte delle autorità: impianti di localizzazione, di sorveglianza e di comunicazione | 5 |
 
 Allegato 6
 
