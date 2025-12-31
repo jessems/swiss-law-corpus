@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.42"
 title: "Arrêté concernant les prestations en ligne du service cantonal des automobiles et de la navigation (SCAN)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/224820/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258731/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11029"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les prestations en ligne du service cantonal
 des automobiles et de la navigation (SCAN)
 
 Etat au
-1er janvier 2008
+1er janvier 2026
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur le guichet sécurisé unique, du 28 septembre 2004
@@ -88,8 +88,8 @@ Art. 4 1Un détenteur de véhicule automobile a le droit de s'opposer à ce que
 ses coordonnées personnelles liées à sa plaque de contrôle soient consultables
 par toute personne s'il rend vraisemblable un intérêt légitime au sens de l'alinéa
 2. L'opposition dûment motivée doit être adressée par écrit au SCAN, lequel
-rend une décision formelle au sens de l'article 3 de la loi sur la procédure et la
-juridiction administratives (LPJA).
+rend une décision formelle au sens de l'article 5 de la loi sur la procédure
+administrative (LPA), du 18 mars 20258).
 2
 
 Un intérêt légitime est donné notamment lorsqu'un intéressé peut démontrer de
@@ -108,7 +108,7 @@ Les principes susmentionnés s'appliquent mutatis mutandis à la publication de
 la liste des détenteurs sur un support "papier" ou informatique.
 5
 
-Les voies de recours de la LPJA sont ouvertes aux décisions du SCAN.
+Les voies de recours de la LPA sont ouvertes aux décisions du SCAN.
 
 Autres droits de la
 personne
@@ -126,8 +126,12 @@ Art. 6 Lorsqu'une personne renonce à l'immatriculation d'un véhicule
 enregistré, ou pour toute autre raison donnant lieu à la fin d'une immatriculation,
 les données y relatives ne peuvent plus être recherchées ni consultées en ligne.
 
-Gestion de la base Art. 78) 1Le SCAN est seul habilité à gérer sa base de données; il est ainsi
+Gestion de la base Art. 79)
 de données
+
+1
+
+Le SCAN est seul habilité à gérer sa base de données; il est ainsi
 notamment responsable de l'exactitude et de l'actualité des données.
 2
 
@@ -136,9 +140,11 @@ l'entretien technique, du respect des exigences en matière de sécurité ainsi 
 de la gestion des autorisations d'accès de la base de données.
 
 8)
+9)
 
 2
 
+RSN 152.130
 Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 
 761.42
