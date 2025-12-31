@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.437"
 title: "Verordnung über das Zentrum für Zahnmedizin der Universität Zürich"
 lang: "de"
-version: "2023-08-01"
-source: "https://zh.odat.ch/cc/415.437-122.html"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/415.437-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22437"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -34,7 +34,7 @@ beschliesst:
 
 <sup>1</sup> Das ZZM gliedert sich in klinische und nicht klinische wissenschaftliche Organisationseinheiten.
 
-<sup>2</sup> Es verfügt über einen zentralen Bereich Finanzen und Administration.
+<sup>2</sup> Die Zentralen Dienste umfassen den Bereich Finanzen und Administration und erfüllen weitere zentrale Aufgaben.[^4]
 
 ###### § 3 Aufgaben
 
@@ -69,13 +69,13 @@ Der Zentrumsrat ist das unmittelbare Aufsichtsorgan des ZZM. Er ist ein Organ de
 
 ## B. Zentrumsrat
 
-###### § 6 Zusammensetzung und Stellvertretung
+###### § 6[^4] Zusammensetzung und Stellvertretung
 
-<sup>1</sup> Der Zentrumsrat setzt sich zusammen aus der Direktorin oder dem Direktor Universitäre Medizin, der Dekanin oder dem Dekan der MeF, der Direktorin oder dem Direktor Finanzen und zwei weiteren, von der Universitätsleitung eingesetzten Expertinnen und Experten im Bereich Klinikbetrieb und Zahnmedizin.
+<sup>1</sup> Der Zentrumsrat setzt sich zusammen aus der Dekanin oder dem Dekan der MeF, einer weiteren Vertretung aus dem Fakultätsvorstand der MeF, einer Vertretung der Direktion Finanzen der UZH sowie mindestens einer oder einem, von der Universitätsleitung eingesetzten Expertin oder Experten aus dem Bereich Klinikbetrieb oder Zahnmedizin.
 
 <sup>2</sup> Ist die Dekanin oder der Dekan der MeF Professorin oder Professor am ZZM, nimmt die stellvertretende Dekanin oder der stellvertretende Dekan an ihrer oder seiner Stelle Einsitz im Zentrumsrat.
 
-<sup>3</sup> Der Zentrumsrat bestimmt für jedes seiner Mitglieder eine Stellvertretung im Rahmen der geltenden organisationsrechtlichen Vorgaben.
+<sup>3</sup> Die Stellvertretungen der Mitglieder werden im Rahmen der geltenden organisationsrechtlichen Vorgaben gewährleistet.
 
 <sup>4</sup> Die Dekanin oder der Dekan der MeF führt den Vorsitz im Zentrumsrat.
 
@@ -85,9 +85,9 @@ Der Zentrumsrat ist das unmittelbare Aufsichtsorgan des ZZM. Er ist ein Organ de
 
 ###### § 7 Aufgaben
 
-Der Zentrumsrat hat als strategisches Führungsorgan insbesondere folgende Aufgaben:
+Der Zentrumsrat hat als strategisches Aufsichtsorgan der MeF insbesondere folgende Aufgaben[^4]:
 
-- a. Aufsicht über die strategische und finanzielle Führung des ZZM,
+- a. [^4] die Aufsicht über die strategische und finanzielle Führung des ZZM, namentlich die Einhaltung der geltenden Finanz-, Governance- und Kontrollvorgaben,
 - b. Aufsicht über die Ausübung der privatzahnärztlichen Tätigkeiten am ZZM,
 - c. Genehmigung der Geschäftsordnung ZZM,
 - d. Rekrutierung und Anstellung der Finanzdirektorin oder des Finanzdirektors ZZM.
@@ -110,7 +110,7 @@ Der Zentrumsrat hat als strategisches Führungsorgan insbesondere folgende Aufga
 
 <sup>1</sup> Die Zentrumsversammlung ist zuständig für:
 
-- a. die Vorbereitung und Antragstellung an das gemäss Organisationsreglement der Medizinischen Fakultät der Universität Zürich (OrgR MeF)[^4] zuständige Fakultätsorgan in Bezug auf:
+- a. die Vorbereitung und Antragstellung an das gemäss Organisationsreglement der Medizinischen Fakultät der Universität Zürich (OrgR MeF)[^5] zuständige Fakultätsorgan in Bezug auf:
 - 1. die Erstellung von Konzepten zur langfristigen Entwicklung des Fachbereichs Zahnmedizin und des ZZM, insbesondere zur Lehrstuhlplanung,
 - 2. die Einrichtung und Besetzung von Gastprofessuren.
   - b. die Einreichung von Stellungnahmen an die Fakultätsversammlung zuhanden der Universitätsleitung in Bezug auf:
@@ -126,7 +126,7 @@ Der Zentrumsrat hat als strategisches Führungsorgan insbesondere folgende Aufga
 
 - a. die Zustimmung zu Förderungsprofessuren am ZZM,
 - b. die Verabschiedung der Lehr- und Semesterplanung,
-- c. die Wahl der Mitglieder der ständigen und nicht ständigen Kommissionen des ZZM, soweit nicht ein anderes Wahlorgan gemäss Reglement für die Wahl der Delegierten der Stände in die Organe und weitere Gremien der Universität Zürich[^5] für die Wahl der Standesdelegierten zuständig ist.
+- c. die Wahl der Mitglieder der ständigen und nicht ständigen Kommissionen des ZZM, soweit nicht ein anderes Wahlorgan gemäss Reglement für die Wahl der Delegierten der Stände in die Organe und weitere Gremien der Universität Zürich[^6] für die Wahl der Standesdelegierten zuständig ist.
 
 ## D. Direktion ZZM
 
@@ -149,7 +149,7 @@ Der Zentrumsrat hat als strategisches Führungsorgan insbesondere folgende Aufga
 - a. die Entwicklungs- und Finanzplanung,
 - b. das konsolidierte Zentrumsbudget,
 - c. Räume und Infrastruktur,
-- d. den Erlass der Gebührenverordnung für das Zentrum für Zahnmedizin der Universität Zürich[^6] zuhanden der Universitätsleitung.
+- d. den Erlass der Gebührenverordnung für das Zentrum für Zahnmedizin der Universität Zürich[^7] zuhanden der Universitätsleitung.
 
 <sup>3</sup> Die Direktion ZZM ist verantwortlich für:
 
@@ -284,7 +284,7 @@ Die Teilnahme an den Sitzungen des Zentrumsrates, der Zentrumsversammlung und de
 
 ###### § 26 Bewilligungspflicht und -umfang
 
-<sup>1</sup> Die Universitätsleitung kann gemäss § 62 der Personalverordnung der Universität Zürich vom 29. September 2014 (PVO-UZH)[^7] Professorinnen und Professoren, leitenden Ärztinnen und Ärzten, Oberärztinnen und Oberärzten, Oberassistentinnen und Oberassistenten sowie wissenschaftlichen Abteilungsleiterinnen und Abteilungsleitern die Bewilligung erteilen, Patientinnen und Patienten auf eigene Rechnung und in eigener Verantwortung privatärztlich zu behandeln.
+<sup>1</sup> Die Universitätsleitung kann gemäss § 62 der Personalverordnung der Universität Zürich vom 29. September 2014 (PVO-UZH)[^8] Professorinnen und Professoren, leitenden Ärztinnen und Ärzten, Oberärztinnen und Oberärzten, Oberassistentinnen und Oberassistenten sowie wissenschaftlichen Abteilungsleiterinnen und Abteilungsleitern die Bewilligung erteilen, Patientinnen und Patienten auf eigene Rechnung und in eigener Verantwortung privatärztlich zu behandeln.
 
 <sup>2</sup> Es werden höchstens 40 Bewilligungen erteilt.
 
@@ -312,7 +312,7 @@ Die Teilnahme an den Sitzungen des Zentrumsrates, der Zentrumsversammlung und de
 
 <sup>1</sup> Das Gesuch um Bewilligung zur Führung einer Privatpraxis am ZZM ist bei der Direktion ZZM einzureichen.
 
-<sup>2</sup> Die Gesuchstellerin oder der Gesuchsteller hat eine Berufsausübungsbewilligung der Gesundheitsdirektion sowie eine Berufshaftpflichtversicherung nach Massgabe des Bundesgesetzes über die universitären Medizinalberufe[^8] vorzuweisen.
+<sup>2</sup> Die Gesuchstellerin oder der Gesuchsteller hat eine Berufsausübungsbewilligung der Gesundheitsdirektion sowie eine Berufshaftpflichtversicherung nach Massgabe des Bundesgesetzes über die universitären Medizinalberufe[^9] vorzuweisen.
 
 <sup>3</sup> Die Direktion ZZM erstellt eine wirtschaftliche und betriebliche Folgeabschätzung der privatärztlichen Tätigkeit an der betroffenen Organisationseinheit und nimmt zuhanden des Zentrumsrates Stellung zum Gesuch. Sie berücksichtigt dabei auch die Auswirkungen auf Forschung und Lehre.
 
@@ -326,27 +326,7 @@ Die Teilnahme an den Sitzungen des Zentrumsrates, der Zentrumsversammlung und de
 
 <sup>2</sup> Entschädigungen für honorarberechtigte Konsilien sowie Berichte, Zeugnisse und Gutachten über Privatpatientinnen und Privatpatienten werden zu den Gesamteinnahmen aus der privatärztlichen Tätigkeit hinzugezählt.
 
-###### § 30 b. Abgabesatz und Nettoeinnahmen
-
-<sup>1</sup> Der Abgabesatz beträgt 30% der Nettoeinnahmen pro Kalenderjahr.
-
-<sup>2</sup> Zur Ermittlung der Nettoeinnahmen sind die folgenden Kosten von den Gesamteinnahmen in Abzug zu bringen:
-
-- a. die externen Kosten für die Leistungserbringung wie zahntechnische Anfertigungen und Apparaturen,
-- b. die für den Betrieb der Privatpraxis anfallenden direkten Kosten wie für Versicherungen, Mitgliedschaften, Bewilligungen und weitere mit der privatärztlichen Tätigkeit verbundene Gebühren.
-
-###### § 31 c. Obergrenze der privatärztlichen Nettoeinnahmen nach Abzug gemäss § 30 Abs. 1
-
-<sup>1</sup> Die im Kalenderjahr erzielten privatärztlichen Nettoeinnahmen nach Abzug gemäss § 30 Abs. 1 unterliegen den folgenden finanziellen Obergrenzen:
-
-| a. für Professorinnen und Professoren: | Fr. 140 000, |
-|---|---|
-| b. für leitende Ärztinnen und leitende Ärzte sowie wissenschaftliche Abteilungsleiterinnen und wissenschaftliche Abteilungsleiter: | Fr. 120 000, |
-| c. für Oberärztinnen und Oberärzte sowie Oberassistentinnen und Oberassistenten: | Fr. 95 000. |
-
-<sup>2</sup> Der Betrag der Nettoeinnahmen nach Abzug gemäss § 30 Abs. 1, der die jeweilige Obergrenze übersteigt, fliesst in die Betriebsrechnung des ZZM und ist abzugeben.
-
-<sup>3</sup> Es besteht kein Anspruch auf Erzielung der finanziellen Obergrenze gemäss Abs. 1.
+§§ 30 und 31.[^10]
 
 # 5. Abschnitt: Aufklärung und Information
 
@@ -367,7 +347,7 @@ Die Teilnahme an den Sitzungen des Zentrumsrates, der Zentrumsversammlung und de
 
 <sup>2</sup> Das Einverständnis für Informationen über den Gesundheitszustand an die gesetzliche Vertretung, die Bezugspersonen sowie die vorbehandelnde Zahnärztin oder den vorbehandelnden Zahnarzt wird vermutet, soweit die Patientin oder der Patient sich nicht dagegen ausgesprochen hat.
 
-<sup>3</sup> Informationen aufgrund gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB[^9] bleiben vorbehalten.
+<sup>3</sup> Informationen aufgrund gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB[^11] bleiben vorbehalten.
 
 ###### § 34 c. gegenüber weiteren Behandlungspersonen
 
@@ -420,18 +400,40 @@ Das ZZM vernichtet oder anonymisiert Patientendokumentationen, die weder archivi
 
 <sup>1</sup> Patientinnen und Patienten wird auf Wunsch Einsicht in die Patientendokumentation gewährt. Das Einsichtsrecht der gesetzlichen Vertretung richtet sich nach ihrem Recht auf Aufklärung. Die Akteneinsicht kann mit Rücksicht auf schutzwürdige Interessen Dritter eingeschränkt werden.
 
-<sup>2</sup> Bezugspersonen und Dritten darf Einsicht in die Patientendokumentation nur mit dem Einverständnis der Patientinnen und Patienten oder aufgrund besonderer gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB[^9] gewährt werden.
+<sup>2</sup> Bezugspersonen und Dritten darf Einsicht in die Patientendokumentation nur mit dem Einverständnis der Patientinnen und Patienten oder aufgrund besonderer gesetzlicher Meldepflichten und -rechte oder einer Entbindung vom Amts- und Berufsgeheimnis gemäss Art. 320 und 321 StGB[^11] gewährt werden.
 
 <sup>3</sup> Das Verfahren richtet sich nach der Datenschutzgesetzgebung.
 
 <sup>4</sup> Für die Abgabe von Kopien aus Patientendokumentationen wird eine kostendeckende Gebühr erhoben.
 
+# 7. Abschnitt: Übergangsbestimmungen zur Änderung vom 11. Dezember 2025[^12]
+
+###### § 41[^12] Abgabesatz und Nettoeinnahmen im Jahr 2026
+
+<sup>1</sup> Der Abgabesatz aus der privatärztlichen Tätigkeit für das Jahr 2026 bis zu deren Aufhebung per 1. Januar 2027 beträgt 55% der Nettoeinnahmen. Bei erheblichen Einkommenseinbussen kann die Finanzdirektorin oder der Finanzdirektor den Abgabesatz reduzieren.
+
+<sup>2</sup> Zur Ermittlung der Nettoinnahmen sind die folgenden Kosten von den Gesamteinnahmen in Abzug zu bringen:
+
+- a. die externen Kosten für die Leistungserbringung, wie zahntechnische Anfertigungen und Apparaturen,
+- b. die für den Betrieb der Privatpraxis anfallenden direkten Kosten wie für Versicherungen, Mitgliedschaften, Bewilligungen und weitere mit der privatärztlichen Tätigkeit verbundene Gebühren.
+
+###### § 42[^12] Bewilligungen für die privatärztliche Tätigkeit
+
+<sup>1</sup> Es werden nur Gesuche um Bewilligung zur Ausübung der privatärztlichen Tätigkeit am ZZM bearbeitet, die bis und mit 31. Dezember 2025 bei der Direktion ZZM eingereicht wurden.
+
+<sup>2</sup> Die privatärztliche Tätigkeit im eigenen Namen und auf eigene Rechnung kann nur noch bis 31. Dezember 2026 ausgeübt werden.
+
+<sup>3</sup> Bewilligungen, die vor dem 1. Januar 2026 erteilt wurden, gelten noch bis zum 31. Dezember 2026.
+
 [^1]: OS 78, 273; Begründung siehe ABl 2023-06-02.
 [^2]: Inkrafttreten: 1. August 2023.
 [^3]: LS 415.11.
-[^4]: LS 415.431.
-[^5]: LS 415.111.2.
-[^6]: LS 415.439.5.
-[^7]: LS 415.21.
-[^8]: SR 811.11.
-[^9]: SR 311.0.
+[^4]: Fassung gemäss URB vom 11. Dezember 2025 (OS 81, 29; ABl 2025-12-19). In Kraft seit 1. Januar 2026.
+[^5]: LS 415.431.
+[^6]: LS 415.111.2.
+[^7]: LS 415.439.5.
+[^8]: LS 415.21.
+[^9]: SR 811.11.
+[^10]: Aufgehoben durch URB vom 11. Dezember 2025 (OS 81, 29; ABl 2025-12-19). In Kraft seit 1. Januar 2026.
+[^11]: SR 311.0.
+[^12]: Eingefügt durch URB vom 11. Dezember 2025 (OS 81, 29; ABl 2025-12-19). In Kraft seit 1. Januar 2026.
