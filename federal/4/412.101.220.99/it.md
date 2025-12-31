@@ -4,8 +4,8 @@ sr: "412.101.220.99"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/41"
 title: "Ordinanza della SEFRI del 5 dicembre 2008 sulla formazione professionale di base Artigiana del legno/Artigiano del legno con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/41/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2009-41-20240401-it-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/41/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2009-41-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Artigiana del legno/Artigiano del legno <br>con attestato federale di capacità (AFC)
 
-del 5 dicembre 2008 (Stato 1° aprile 2024)
+del 5 dicembre 2008 (Stato 1° gennaio 2026)
 
 | 30203 | Artigiana del legno AFC/Artigiano del legno AFC Holzhandwerkerin EFZ/Holzhandwerker EFZ Artisane du bois CFC/Artisan du bois CFC |
 |---|---|
@@ -156,7 +156,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 # Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
 
@@ -165,7 +165,7 @@ Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 
 I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere a e b OFPr sono soddisfatti se il formatore possiede una delle seguenti qualifiche:
 
 - a. attestato federale di capacità di artigiano del legno e almeno tre anni di pratica professionale del campo d’insegnamento;
-- b. attestato di capacità di tornitore su legno qualificato o di *gelernter Weiss**küfer*[^9] e almeno tre anni di pratica professionale nel campo d’insegnamento;
+- b. attestato di capacità di tornitore su legno qualificato o di *gelernter Weiss**küfer*[^10] e almeno tre anni di pratica professionale nel campo d’insegnamento;
 - c. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività dell’artigiano del legno AFC e almeno cinque anni di pratica professionale nel campo d’insegnamento;
 - d. diploma di formazione professionale superiore in ambito pertinente.
 
@@ -184,7 +184,7 @@ In un’azienda può svolgere il tirocinio una persona in formazione se:
 
 <sup>4</sup> È considerato specialista il titolare di un attestato federale di capacità nel campo della persona in formazione o chi dispone di una qualifica equivalente.
 
-<sup>5</sup> <sup></sup>In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
+<sup>5<sup></sup></sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
 
 # Sezione 7: Documentazione dell’apprendimento e delle prestazioni
 
@@ -230,7 +230,7 @@ Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati n
 
 - a. «lavoro pratico», della durata di 20–24 ore. La persona in formazione deve dimostrare di poter eseguire in modo professionalmente corretto e adeguato alle necessità e alla situazione le attività richieste nell’ambito di un lavoro prestabilito o in situazioni date. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e del materiale relativo ai corsi interaziendali;
 - b. «conoscenze professionali», della durata di quattro ore. L’esame è orale e scritto. L’esame orale consiste in un colloquio professionale e dura al massimo un’ora. Il colloquio professionale si basa sulla documentazione dell’apprendimento, di cui i presenti sono in possesso;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^12].
 
 ###### Art. 19 Superamento, calcolo e ponderazione delle note
 
@@ -305,7 +305,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità per artigian
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^11] sulle commissioni. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^13] sulle commissioni. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -322,9 +322,9 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 1° dicembre 1997[^12] concernente il tirocinio e l’esame finale di tirocinio per tornitori su legno;
-- b. il programma del 1° dicembre 1997[^13] per l’insegnamento professionale dei tornitori su legno;
-- c. il regolamento del 31 gennaio 1952[^14] concernente il tirocinio e l’esame finale di tirocinio per *Weissküfer*.
+- a. il regolamento del 1° dicembre 1997[^14] concernente il tirocinio e l’esame finale di tirocinio per tornitori su legno;
+- b. il programma del 1° dicembre 1997[^15] per l’insegnamento professionale dei tornitori su legno;
+- c. il regolamento del 31 gennaio 1952[^16] concernente il tirocinio e l’esame finale di tirocinio per *Weissküfer*.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 2 giugno 1995 concernente i corsi d’introduzione per tornitori su legno.
 
@@ -346,13 +346,15 @@ Sono abrogati:
 [^2]: RS 412.101
 [^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^4]: RS 822.115
-[^5]: Nuovo testo giusta il n. I 69 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: Nuovo testo giusta il n. II 69 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta la cifra I n. 69 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta la cifra II n. 69 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: Denominazione in italiano non disponibile.
-[^10]: RS 412.101.241
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: Denominazione in italiano non disponibile.
 [^11]: RS 412.101.241
-[^12]: FF 1998 2143
-[^13]: FF 1998 2143
-[^14]: FF 1952 I 593–608 (testo pubblicato in tedesco).
+[^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^13]: [RU 1996 1651; 2000 1157; 2008 5949 cifra I, cifra II]
+[^14]: FF 1998 2143
+[^15]: FF 1998 2143
+[^16]: FF 1952 I 593–608 (testo pubblicato in tedesco).
