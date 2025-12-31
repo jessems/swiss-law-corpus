@@ -4,8 +4,8 @@ sr: "412.101.222.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/430"
 title: "Ordonnance du SEFRI du 8 juillet 2014 sur la formation professionnelle initiale d'agente en produits textiles/agent en produits textiles avec attestation fédérale de formation professionnelle (AFP)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/430/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-430-20240401-fr-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/430/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-430-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>d’agente en produits textiles/agent en produits textiles avec attestation fédérale de formation professionnelle (AFP)[^1]*
 
-du 8 juillet 2014 (État le 1<sup>er</sup> avril 2024)
+du 8 juillet 2014 (État le 1<sup>er</sup> janvier 2026)
 
 | 26309 | Agente en produits textiles AFP/ Agent en produits textiles AFP Textilpraktikerin EBA/Textilpraktiker EBA Addetta tessile CFP/Addetto tessile CFP |
 |---|---|
@@ -113,7 +113,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 | Enseignement | 1<sup>re</sup> année | 2<sup>e</sup> année | Total |
 |---|---|---|---|
-| a. Connaissances professionnelles | [tab] | [tab] | [tab] |
+| a. Connaissances professionnelles |  |  |  |
 | – Fabrication de produits textiles | 160 | 160 | 320 |
 | – Confection de produits textiles techniques | 40 | 40 | 80 |
 | Total Connaissances professionnelles | 200 | 200 | 400 |
@@ -123,7 +123,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -248,7 +248,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1. | Fabrication de produits textiles ou confection de produits textiles techniques | 90 min. |  | 50 % |
 | 2. | Fabrication de produits textiles ou confection de produits textiles techniques |  | 30 min. | 50 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006[^10] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale.
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -374,5 +374,7 @@ Elle est notamment chargée des tâches suivantes:
 [^6]: Nouvelle teneur selon le ch. I 153 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 153 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
 [^10]: RS 412.101.241
+[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^12]: RS 412.101.241

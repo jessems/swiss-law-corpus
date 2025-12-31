@@ -4,8 +4,8 @@ sr: "412.101.222.06"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/430"
 title: "Ordinanza della SEFRI dell' 8 luglio 2014 sulla formazione professionale di base Addetta tessile/Addetto tessile con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/430/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2014-430-20240401-it-xml-6.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/430/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2014-430-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Addetta tessile/Addetto tessile <br>con certificato federale di formazione pratica (CFP)
 
-dell’8 luglio 2014 (Stato 1° aprile 2024)
+dell’8 luglio 2014 (Stato 1° gennaio 2026)
 
 | 26309 | Addetta tessile CFP/Addetto tessile CFP Textilpraktikerin EBA/Textilpraktiker EBA Agente en produits textiles AFP/ Agent en produits textiles AFP |
 |---|---|
@@ -113,7 +113,7 @@ La formazione professionale pratica in azienda comprende in media una giornata a
 
 | Insegnamento | 1° anno | 2° anno | Totale |
 |---|---|---|---|
-| a. Conoscenze professionali | [tab] | [tab] | [tab] |
+| a. Conoscenze professionali |  |  |  |
 | – fabbricazione di prodotti tessili: | 160 | 160 | 320 |
 | – confezionamento di tessili tecnici: | 40 | 40 | 80 |
 | Totale conoscenza professionali | 200 | 200 | 400 |
@@ -123,7 +123,7 @@ La formazione professionale pratica in azienda comprende in media una giornata a
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammesse deroghe minime al numero di lezioni prescritte per anno di formazione in un campo di competenze operative.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 <sup>4</sup> La lingua d’insegnamento è di norma la lingua nazionale del luogo in cui si trova la scuola professionale.
 
@@ -247,7 +247,7 @@ Nella procedura di qualificazione con esame finale vengono esaminate le competen
 | 1. | Fabbricazione di prodotti tessili, Confezionamento di tessili tecnici | 90 min. |  | 50 % |
 | 2. | Fabbricazione di prodotti tessili, Confezionamento di tessili tecnici |  | 30 min. | 50 % |
 
-- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per questo campo di qualificazione fa stato l’ordinanza della SEFRI del 9 aprile 2025[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^11].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -373,4 +373,6 @@ Essa svolge in particolare i seguenti compiti:
 [^6]: Nuovo testo giusta il n. II 153 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: RS 412.101.241
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: RS 412.101.241
+[^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
