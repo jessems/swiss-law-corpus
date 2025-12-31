@@ -3,267 +3,238 @@ jurisdiction: "BE"
 number: "901.6"
 title: "Innovationsförderungsgesetz"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/253820/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24109"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
-
-901.6
-
 Innovationsförderungsgesetz (IFG)
-vom 27.01.2016 (Stand 01.04.2021)
+
+vom 27.01.2016 (Stand 01.01.2026)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 50 der Kantonsverfassung1),
+
+in Ausführung von Artikel 50 der Kantonsverfassung[^1],
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
 
-1 Allgemeines
-Art. 1 Zweck
-1
-Dieses Gesetz dient der Stärkung der Innovationskraft der Berner Wirtschaft
-und damit der Verwirklichung der wirtschaftspolitischen Ziele des Kantons.
-2
+# 1 Allgemeines
 
-Dazu fördert der Kanton Institutionen der anwendungsorientierten Forschung
-und Entwicklung mit den Instrumenten von Artikel 3.
-Art. 2 Grundsätze
-1
-Die Förderung richtet sich nach den Grundsätzen der Nachhaltigen Entwicklung.
-2
+###### Art. 1 Zweck
 
-Sie ist auf die massgebenden Pläne und Entwicklungsziele des Kantons
-abzustimmen.
-3
+<sup>1</sup> Dieses Gesetz dient der Stärkung der Innovationskraft der Berner Wirtschaft und damit der Verwirklichung der wirtschaftspolitischen Ziele des Kantons.
 
-Der Kanton arbeitet mit dem Bund, anderen Kantonen sowie Dritten zusammen, die im Sinne dieses Gesetzes tätig sind.
-Art. 3 Förderinstrumente
-1
-Die Förderung erfolgt durch
-a
-b
+<sup>2</sup> Dazu fördert der Kanton Institutionen der anwendungsorientierten Forschung und Entwicklung mit den Instrumenten von Artikel 3.
 
-befristete Finanzhilfen an Vorhaben,
-befristete Beteiligungen an Gesellschaften, die im Sinne dieses Gesetzes
-tätig sind,
-c
-Beteiligungen an Immobiliengesellschaften.
-2
-Die Instrumente gemäss Absatz 1 können kombiniert werden.
-3
+###### Art. 2 Grundsätze
 
-1)
+<sup>1</sup> Die Förderung richtet sich nach den Grundsätzen der Nachhaltigen Entwicklung.
 
-Die Förderung ist eine Anschubfinanzierung.
+<sup>2</sup> Sie ist auf die massgebenden Pläne und Entwicklungsziele des Kantons abzustimmen.
 
-BSG 101.1
-* Änderungstabellen am Schluss des Erlasses
-16-056
+<sup>3</sup> Der Kanton arbeitet mit dem Bund, anderen Kantonen sowie Dritten zusammen, die im Sinne dieses Gesetzes tätig sind.
 
-901.6
-4
+###### Art. 3 Förderinstrumente
 
-2
+<sup>1</sup> Die Förderung erfolgt durch
 
-Auf die Anschubfinanzierung besteht kein Rechtsanspruch.
+- a befristete Finanzhilfen an Vorhaben,
 
-Art. 4 Vertretung in Gesellschaften
-1
-Eine Vertretung des Kantons im obersten Leitungsorgan von Gesellschaften
-und Immobiliengesellschaften mit Kantonsbeteiligung ist auf höchstens acht
-Jahre befristet.
-2
+a1 \* wiederkehrende Finanzhilfen an Vorhaben und Aktivitäten von Institutionen,
 
-Sie wird durch das zuständige Wahlorgan der Gesellschaft gewählt.
+- b befristete Beteiligungen an Gesellschaften, die im Sinne dieses Gesetzes tätig sind,
+- c Beteiligungen an Immobiliengesellschaften.
 
-Art. 5 Berichterstattung
-1
-Die Wirtschafts-, Energie- und Umweltdirektion orientiert die Öffentlichkeit gemäss den Vorgaben der Informationsgesetzgebung regelmässig über den
-Vollzug dieses Gesetzes. *
-2
+<sup>2</sup> Die Instrumente gemäss Absatz 1 Buchstaben a, b und c sind Anschubfinanzierungen und können kombiniert werden. Für den gleichen Förderzeitraum ist eine Kombination von Anschubfinanzierung und wiederkehrenden Finanzhilfen ausgeschlossen. \*
 
-Sie orientiert die zuständige Kommission des Grossen Rats über weitere Einzelheiten des Vollzugs.
+<sup>3</sup> … \*
 
-2 Finanzhilfen an Vorhaben
-Art. 6 Form und Verhältnis zu andern Leistungen
-1
-Finanzhilfen werden als pauschale Beiträge oder rückzahlbare Darlehen ausgerichtet.
-2
+<sup>4</sup> Auf die Förderung besteht kein Rechtsanspruch. \*
 
-Sie werden in der Form von Investitions- oder Betriebsbeiträgen geleistet.
+<sup>5</sup> Für den Erfolg von Vorhaben und Aktivitäten von Institutionen gemäss Absatz 1 Buchstabe a1 können den Berner Hochschulen sowie den Universitätsspitälern gemäss Artikel 35 des Spitalversorgungsgesetzes vom 13. Juni 2013 (SpVG)[^2] zweckgebundene Förderbeiträge gewährt werden, sofern die geförderten Aktivitäten nicht Teil derer kantonaler Leistungsaufträge sind. \*
 
-3
+###### Art. 4 Vertretung in Gesellschaften
 
-Sie sind subsidiär und mit anderen Leistungen zu koordinieren.
+<sup>1</sup> Eine Vertretung des Kantons im obersten Leitungsorgan von Gesellschaften und Immobiliengesellschaften mit Kantonsbeteiligung ist auf höchstens acht Jahre befristet.
 
-Art. 7 Kriterien
-1
-Gefördert werden können Vorhaben, die
-a
-b
-c
+<sup>2</sup> Sie wird durch das zuständige Wahlorgan der Gesellschaft gewählt.
 
-den Grundsätzen von Artikel 2 entsprechen,
-auf wirtschaftlich nutzbare Innovationen ausgerichtet sind,
-von juristischen Personen oder von Institutionen des Bundes getragen
-werden,
-d
-nach Ablauf der Befristung gemäss Artikel 9 Absatz 1 voraussichtlich keine Förderung gestützt auf dieses Gesetz mehr benötigen.
-2
-Nicht gefördert werden Vorhaben, die
-a
-b
-c
+###### Art. 5 Berichterstattung
 
-Teil eines Leistungsauftrags des Kantons mit einer Institution der tertiären
-Bildung sind,
-ausschliesslich einem einzelnen Unternehmen dienen oder
-die durch Verordnung festgelegte Mindestgrösse nicht erreichen.
+<sup>1</sup> Die Wirtschafts-, Energie- und Umweltdirektion orientiert die Öffentlichkeit gemäss den Vorgaben der Informationsgesetzgebung regelmässig über den Vollzug dieses Gesetzes. \*
 
-3
+<sup>2</sup> Sie erstattet der zuständigen Kommission des Grossen Rates periodisch und umfassend Bericht über alle Förderinstrumente gemäss Artikel 3 und über die Mittelverwendung gemäss Artikel 13b. \*
 
-901.6
+# 2 Finanzhilfen an Vorhaben und Aktivitäten von Institutionen \*
 
-Art. 8 Umfang
-1
-Der Ansatz beträgt in der Regel bis zu 50 Prozent der anrechenbaren Kosten.
-2
+###### Art. 6 \*
 
-Er kann in besonderen Fällen bis zu 80 Prozent betragen, wenn die übrigen
-20 Prozent durch eigene Leistungen der Gesuchstellerin oder des Gesuchstellers oder durch Leistungen der Privatwirtschaft erbracht werden.
-Art. 9 Befristung
-1
-Finanzhilfen werden für höchstens acht Jahre gewährt.
-2
+<sup>1</sup> Finanzhilfen werden als pauschale Beiträge oder rückzahlbare Darlehen ausgerichtet.
 
-Die Verlängerung um höchstens vier Jahre ist in besonderen Fällen möglich,
-sofern unerwartete äussere Umstände dazu geführt haben, dass die Eigenwirtschaftlichkeit des Vorhabens noch nicht erreicht worden ist und diese mit der
-zusätzlichen Förderung erreicht werden kann.
-Art. 10 Verfahren
-1
-Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion legt die
-Einzelheiten der Förderung in einem Leistungsvertrag fest. *
-2
+<sup>2</sup> Sie werden in der Form von Investitions- oder Betriebsbeiträgen geleistet.
 
-Der Leistungsvertrag regelt die Folgen einer Überdeckung sowie das Verbot
-der Gewinnausschüttung.
+<sup>3</sup> Sie sind subsidiär und mit anderen Leistungen zu koordinieren.
 
-3 Beteiligungen an Gesellschaften
-Art. 11
-1
-Der Kanton kann sich für höchstens acht Jahre an Gesellschaften beteiligen,
-deren Zweck die anwendungsorientierte Forschung und Entwicklung ist.
-2
+## 2.1 Befristete Finanzhilfen an Vorhaben \*
 
-Bei den Beteiligungen handelt es sich kapital- und stimmenmässig um eine
-Minderheitsbeteiligung.
-3
+###### Art. 7 Kriterien
 
-Die für die Ausgabe zuständige Behörde entscheidet über die Beteiligung, ihre Veräusserung und ihre Erhöhung im Rahmen von Absatz 2.
+<sup>1</sup> Gefördert werden können Vorhaben, die
 
-4 Beteiligungen an Immobiliengesellschaften
-Art. 12 Beteiligung des Kantons
-1
-Der Kanton kann sich in besonderen Fällen an Immobiliengesellschaften beteiligen, deren Zweck auf Liegenschaften ausgerichtet ist, die ganz oder teilweise von Institutionen der anwendungsorientierten Forschung und Entwicklung genutzt werden.
+- a den Grundsätzen von Artikel 2 entsprechen,
+- b auf wirtschaftlich nutzbare Innovationen ausgerichtet sind,
+- c von juristischen Personen oder von Institutionen des Bundes getragen werden,
+- d nach Ablauf der Befristung gemäss Artikel 9 Absatz 1 voraussichtlich keine Förderung gestützt auf dieses Gesetz mehr benötigen.
 
-901.6
+<sup>2</sup> Nicht gefördert werden Vorhaben, die
 
-4
+- a Teil eines Leistungsauftrags des Kantons mit einer Institution der tertiären Bildung sind,
+- b ausschliesslich einem einzelnen Unternehmen dienen oder
+- c die durch Verordnung festgelegte Mindestgrösse nicht erreichen.
 
-2
+###### Art. 8 Umfang
 
-Mit der Beteiligung sollen die Erstellung, die Erweiterung und der Betrieb von
-Liegenschaften gemäss Absatz 1 ermöglicht oder verbilligt werden.
-Art. 13 Anteil
-1
-Der Kanton verfügt an einer einzelnen Immobiliengesellschaft kapital- und
-stimmenmässig über eine Beteiligung von höchstens 25 Prozent.
-2
+<sup>1</sup> Der Ansatz beträgt in der Regel bis zu 50 Prozent der anrechenbaren Kosten.
 
-Die Beteiligung kann in besonderen Fällen auf bis zu 49 Prozent erhöht werden, wenn dies zum Erhalt der Gesellschaft erforderlich ist.
-3
+<sup>2</sup> Er kann in besonderen Fällen bis zu 80 Prozent betragen, wenn die übrigen 20 Prozent durch eigene Leistungen der Gesuchstellerin oder des Gesuchstellers oder durch Leistungen der Privatwirtschaft erbracht werden.
 
-Die für die Ausgabe zuständige Behörde entscheidet über die Beteiligung, ihre Veräusserung und ihre Erhöhung im Rahmen der Absätze 1 und 2.
+###### Art. 9 Befristung
 
-5 Inkrafttreten
-Art. 14
-1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+<sup>1</sup> Finanzhilfen werden für höchstens acht Jahre gewährt.
 
-Bern, 27. Januar 2016
+<sup>2</sup> Die Verlängerung um höchstens vier Jahre ist in besonderen Fällen möglich, sofern unerwartete äussere Umstände dazu geführt haben, dass die Eigenwirtschaftlichkeit des Vorhabens noch nicht erreicht worden ist und diese mit der zusätzlichen Förderung erreicht werden kann.
 
-Im Namen des Grossen Rates
-Der Präsident: Jost
-Der Generalsekretär: Trees
+## 2.2 Wiederkehrende Finanzhilfen an Vorhaben und Aktivitäten von Institutionen \*
 
-Auszug aus dem Protokoll des Regierungsrates vom 22. Juni 2016
-Der Regierungsrat stellt fest, dass vom Referendumsrecht zum Innovationsförderungsgesetz (IFG) innerhalb der festgesetzten Frist kein Gebrauch gemacht
-worden ist.
-Das Gesetz ist in die Bernische Amtliche Gesetzessammlung aufzunehmen.
-Für getreuen Protokollauszug
-Der Staatsschreiber: Auer
-RRB Nr. 946 vom 24. August 2016:
-Inkraftsetzung auf den 1. Oktober 2016
+###### Art. 9a \* Kriterien
 
-5
+<sup>1</sup> Gefördert werden können Vorhaben und Aktivitäten von Institutionen, die
 
-901.6
+- a den Grundsätzen von Artikel 2 entsprechen,
+- b auf wirtschaftlich nutzbare Innovationen ausgerichtet sind,
+- c einen wirksamen Technologie- und Wissenstransfer betreiben,
+- d mindestens nationale Bedeutung haben,
+- e einen grossen volkswirtschaftlichen Nutzen aufweisen,
+- f nachweislich erfolgreich sind.
+
+<sup>2</sup> Nicht gefördert werden Vorhaben und Aktivitäten, die Teil eines kantonalen Leistungsauftrags an eine Institution der tertiären Bildung sind.
+
+###### Art. 9b \* Umfang
+
+<sup>1</sup> Der Ansatz beträgt höchstens ein Drittel der anrechenbaren Kosten.
+
+<sup>2</sup> Einzelne Vorhaben und Aktivitäten können für eine vierjährige Rahmenkreditdauer mit höchstens 16 Millionen Franken gefördert werden. Dieser Betrag wird abgestimmt auf die vierjährigen Rahmenkredite des Bundes im Bereich der Förderung von Bildung, Forschung und Innovation alle vier Jahre der Teuerung angepasst.
+
+<sup>3</sup> Bei einem ausserordentlich grossen volkswirtschaftlichen Nutzen kann der Grosse Rat von der Obergrenze gemäss Absatz 2 abweichen.
+
+# 2a Verfahren \*
+
+###### Art. 10 \*
+
+<sup>1</sup> Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion legt die Einzelheiten der Förderung in einem Leistungsvertrag fest. \*
+
+<sup>2</sup> Der Leistungsvertrag regelt die Folgen einer Überdeckung sowie das Verbot der Gewinnausschüttung.
+
+# 3 Beteiligungen an Gesellschaften
+
+###### Art. 11
+
+<sup>1</sup> Der Kanton kann sich für höchstens acht Jahre an Gesellschaften beteiligen, deren Zweck die anwendungsorientierte Forschung und Entwicklung ist.
+
+<sup>2</sup> Bei den Beteiligungen handelt es sich kapital- und stimmenmässig um eine Minderheitsbeteiligung.
+
+<sup>3</sup> Die für die Ausgabe zuständige Behörde entscheidet über die Beteiligung, ihre Veräusserung und ihre Erhöhung im Rahmen von Absatz 2.
+
+# 4 Beteiligungen an Immobiliengesellschaften
+
+###### Art. 12 Beteiligung des Kantons
+
+<sup>1</sup> Der Kanton kann sich in besonderen Fällen an Immobiliengesellschaften beteiligen, deren Zweck auf Liegenschaften ausgerichtet ist, die ganz oder teilweise von Institutionen der anwendungsorientierten Forschung und Entwicklung genutzt werden.
+
+<sup>2</sup> Mit der Beteiligung sollen die Erstellung, die Erweiterung und der Betrieb von Liegenschaften gemäss Absatz 1 ermöglicht oder verbilligt werden.
+
+###### Art. 13 Anteil
+
+<sup>1</sup> Der Kanton verfügt an einer einzelnen Immobiliengesellschaft kapital- und stimmenmässig über eine Beteiligung von höchstens 25 Prozent.
+
+<sup>2</sup> Die Beteiligung kann in besonderen Fällen auf bis zu 49 Prozent erhöht werden, wenn dies zum Erhalt der Gesellschaft erforderlich ist.
+
+<sup>3</sup> Die für die Ausgabe zuständige Behörde entscheidet über die Beteiligung, ihre Veräusserung und ihre Erhöhung im Rahmen der Absätze 1 und 2.
+
+# 4a Rahmenkredit \*
+
+###### Art. 13a \* Beschluss
+
+<sup>1</sup> Der Grosse Rat beschliesst in der Regel alle vier Jahre einen Rahmenkredit zur Finanzierung sämtlicher wiederkehrender Finanzhilfen nach diesem Gesetz.
+
+<sup>2</sup> Der Beschluss ist zeitlich auf die vierjährigen Rahmenkredite des Bundes im Bereich der Förderung von Bildung, Forschung und Innovation abzustimmen.
+
+###### Art. 13b \* Verwendung
+
+<sup>1</sup> Der Regierungsrat beschliesst über die Verwendung des Rahmenkredits.
+
+# 5 Inkrafttreten
+
+###### Art. 14
+
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+Bern, 27. Januar 2016 Im Namen des Grossen Rates Der Präsident: Jost Der Generalsekretär: Trees
+
+Auszug aus dem Protokoll des Regierungsrates vom 22. Juni 2016 Der Regierungsrat stellt fest, dass vom Referendumsrecht zum Innovationsförderungsgesetz (IFG) innerhalb der festgesetzten Frist kein Gebrauch gemacht worden ist. Das Gesetz ist in die Bernische Amtliche Gesetzessammlung aufzunehmen. Für getreuen Protokollauszug Der Staatsschreiber: Auer RRB Nr. 946 vom 24. August 2016: Inkraftsetzung auf den 1. Oktober 2016
 
 Änderungstabelle - nach Beschluss
-Beschluss
-27.01.2016
-17.02.2021
-17.02.2021
 
-Inkrafttreten
-01.10.2016
-01.04.2021
-01.04.2021
-
-Element
-Erlass
-Art. 5 Abs. 1
-Art. 10 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-BAG-Fundstelle
-16-056
-21-017
-21-017
-
-901.6
-
-6
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 27.01.2016 | 01.10.2016 | Erlass | Erstfassung | 16-056 |
+| 17.02.2021 | 01.04.2021 | Art. 5 Abs. 1 | geändert | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 10 Abs. 1 | geändert | 21-017 |
+| 03.06.2025 | 01.01.2026 | Art. 3 Abs. 1, a1 | eingefügt | 25-111 |
+| 03.06.2025 | 01.01.2026 | Art. 3 Abs. 2 | geändert | 25-111 |
+| 03.06.2025 | 01.01.2026 | Art. 3 Abs. 3 | aufgehoben | 25-111 |
+| 03.06.2025 | 01.01.2026 | Art. 3 Abs. 4 | geändert | 25-111 |
+| 03.06.2025 | 01.01.2026 | Art. 3 Abs. 5 | eingefügt | 25-111 |
+| 03.06.2025 | 01.01.2026 | Art. 5 Abs. 2 | geändert | 25-111 |
+| 03.06.2025 | 01.01.2026 | Titel 2 | geändert | 25-111 |
+| 03.06.2025 | 01.01.2026 | Art. 6 | Titel geändert | 25-111 |
+| 03.06.2025 | 01.01.2026 | Titel 2.1 | eingefügt | 25-111 |
+| 03.06.2025 | 01.01.2026 | Titel 2.2 | eingefügt | 25-111 |
+| 03.06.2025 | 01.01.2026 | Art. 9a | eingefügt | 25-111 |
+| 03.06.2025 | 01.01.2026 | Art. 9b | eingefügt | 25-111 |
+| 03.06.2025 | 01.01.2026 | Titel 2a | eingefügt | 25-111 |
+| 03.06.2025 | 01.01.2026 | Art. 10 | Titel geändert | 25-111 |
+| 03.06.2025 | 01.01.2026 | Titel 4a | eingefügt | 25-111 |
+| 03.06.2025 | 01.01.2026 | Art. 13a | eingefügt | 25-111 |
+| 03.06.2025 | 01.01.2026 | Art. 13b | eingefügt | 25-111 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 5 Abs. 1
-Art. 10 Abs. 1
 
-Beschluss
-27.01.2016
-17.02.2021
-17.02.2021
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.01.2016 | 01.10.2016 | Erstfassung | 16-056 |
+| Art. 3 Abs. 1, a1 | 03.06.2025 | 01.01.2026 | eingefügt | 25-111 |
+| Art. 3 Abs. 2 | 03.06.2025 | 01.01.2026 | geändert | 25-111 |
+| Art. 3 Abs. 3 | 03.06.2025 | 01.01.2026 | aufgehoben | 25-111 |
+| Art. 3 Abs. 4 | 03.06.2025 | 01.01.2026 | geändert | 25-111 |
+| Art. 3 Abs. 5 | 03.06.2025 | 01.01.2026 | eingefügt | 25-111 |
+| Art. 5 Abs. 1 | 17.02.2021 | 01.04.2021 | geändert | 21-017 |
+| Art. 5 Abs. 2 | 03.06.2025 | 01.01.2026 | geändert | 25-111 |
+| Titel 2 | 03.06.2025 | 01.01.2026 | geändert | 25-111 |
+| Art. 6 | 03.06.2025 | 01.01.2026 | Titel geändert | 25-111 |
+| Titel 2.1 | 03.06.2025 | 01.01.2026 | eingefügt | 25-111 |
+| Titel 2.2 | 03.06.2025 | 01.01.2026 | eingefügt | 25-111 |
+| Art. 9a | 03.06.2025 | 01.01.2026 | eingefügt | 25-111 |
+| Art. 9b | 03.06.2025 | 01.01.2026 | eingefügt | 25-111 |
+| Titel 2a | 03.06.2025 | 01.01.2026 | eingefügt | 25-111 |
+| Art. 10 | 03.06.2025 | 01.01.2026 | Titel geändert | 25-111 |
+| Art. 10 Abs. 1 | 17.02.2021 | 01.04.2021 | geändert | 21-017 |
+| Titel 4a | 03.06.2025 | 01.01.2026 | eingefügt | 25-111 |
+| Art. 13a | 03.06.2025 | 01.01.2026 | eingefügt | 25-111 |
+| Art. 13b | 03.06.2025 | 01.01.2026 | eingefügt | 25-111 |
 
-Inkrafttreten
-01.10.2016
-01.04.2021
-01.04.2021
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-BAG-Fundstelle
-16-056
-21-017
-21-017
+[^1]: BSG 101.1
+[^2]: BSG 812.11
