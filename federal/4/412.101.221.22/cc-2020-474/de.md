@@ -4,8 +4,8 @@ sr: "412.101.221.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/474"
 title: "Verordnung des SBFI vom 5. Juni 2020 über die berufliche Grundbildung Steinmetzin/Steinmetz mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/474/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2020-474-20240401-de-xml-5.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/474/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2020-474-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Steinmetzin/Steinmetz <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 5. Juni 2020 (Stand am 1. April 2024)
+vom 5. Juni 2020 (Stand am 1. Januar 2026)
 
 | 39207 | Steinmetzin EFZ / Steinmetz EFZ |
 |---|---|
@@ -163,7 +163,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -198,7 +198,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -307,7 +307,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Erstellen von Skizzen, Plänen und Dokumentationen<br>Fertigen von Objekten<br>fachrichtungsspezifischer Handlungskompetenzbereich / <br>fachrichtungsspezifische Handlungskompetenzen |  | 80 % |
 | 2 | Fachgespräch |  | 20 % |
 
-- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^10].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -421,11 +421,11 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 16. Oktober 2009[^9] über die berufliche Grundbildung Berufsfeld «Steinbearbeitung» mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 16. Oktober 2009[^11] über die berufliche Grundbildung Berufsfeld «Steinbearbeitung» mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
-<sup>1</sup> Lernende, die ihre Bildung gemäss der Verordnung des SBFI vom 16. Oktober 2009[^10] über die berufliche Grundbildung Berufsfeld «Steinbearbeitung» mit eidgenössischem Fähigkeitszeugnis (EFZ) begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2026.
+<sup>1</sup> Lernende, die ihre Bildung gemäss der Verordnung des SBFI vom 16. Oktober 2009[^12] über die berufliche Grundbildung Berufsfeld «Steinbearbeitung» mit eidgenössischem Fähigkeitszeugnis (EFZ) begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2026.
 
 <sup>2</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung der Berufe gemäss der Verordnung nach Absatz 1 bis zum 31. Dezember 2026 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
 
@@ -441,7 +441,9 @@ Diese Verordnung tritt am 1. Januar 2021 in Kraft.
 [^4]: SR 822.115
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: Der Bildungsplan vom 5. Juni 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z
-[^8]: SR 412.101.241
-[^9]: [AS 2009 6599, 2017 7331 Ziff. I 90 und II 90]
-[^10]: AS 2009 6599, 2017 7331
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: Der Bildungsplan vom 5. Juni 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^9]: SR 412.101.241
+[^10]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^11]: [AS 2009 6599, 2017 7331 Ziff. I 90 und II 90]
+[^12]: AS 2009 6599, 2017 7331
