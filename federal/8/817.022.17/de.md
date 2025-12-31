@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/181"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Lebensmittel pflanzlicher Herkunft, Pilze und Speisesalz (VLpH)"
 short: "VLpH"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2017-181-20240201-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2017-181-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über Lebensmittel pflanzlicher Herkunft, <br>Pilze und Sp
 
 (VLpH)
 
-vom 16. Dezember 2016 (Stand am 1. Februar 2024)
+vom 16. Dezember 2016 (Stand am 1. Januar 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -1697,39 +1697,37 @@ Anhang 4
 
 | Pilzname lateinisch | Synonyme Pilznamen lateinisch | Pilzname deutsch | Anforderungen |
 |---|---|---|---|
-| Albatrellus | [tab] | [tab] | [tab] |
+| Albatrellus |  |  |  |
 | *Albatrellus confluens (Alb. & Schwein.)* | *Albatrellus confluens (Alb. & Schwein.) Kotl. & Pouzar* *Scutiger confluens (Alb. & Schwein.) Bondartsev & Singer* | [tab]Semmelporling | [tab]Alte Exemplare vermeiden (bitter). |
 | *Albatrellus ovinus (Schaeff.) Kotl.& Pouzar* | *Scutiger ovinus (Schaeff.) Murrill* | [tab]Gemeiner Schafeuterporling | [tab]Alte Exemplare vermeiden (bitter). |
 | Amanita |  |  |  |
-| *Amanita**caesarea*(Scop.) Pers. | [tab] | [tab]Kaiserling | Keine geschlossenen Pilzeier (sogenannte Ovuli). |
+| *Amanita**caesarea*(Scop.) Pers. |  | [tab]Kaiserling | Keine geschlossenen Pilzeier (sogenannte Ovuli). |
 | *Amanita rubescens Pers.* |  | [tab]Perlpilz | Mindestens 20 Minuten kochen. |
-| Armillaria | [tab] |  |  |
-| *Armillaria borealis Marxm. & Korhonen* | [tab] | [tab]Nördlicher Hallimasch | Nur junge Exemplare: 5 Minuten separat in Wasser kochen, Kochwasser weggiessen, fertigkochen. Kann ohne Vorkochen getrocknet und später normal verwendet werden (mind. 20 Minuten kochen). |
-| *Armillaria cepistipes Velen. [as 'cepaestipes'], České Houby* | [tab] | [tab]Zwiebelfüssiger Hallimasch |  |
+| Armillaria |  |  |  |
+| *Armillaria borealis Marxm. & Korhonen* |  | [tab]Nördlicher Hallimasch | Nur junge Exemplare: 5 Minuten separat in Wasser kochen, Kochwasser weggiessen, fertigkochen. Kann ohne Vorkochen getrocknet und später normal verwendet werden (mind. 20 Minuten kochen). |
+| *Armillaria cepistipes Velen. [as 'cepaestipes'], České Houby* |  | [tab]Zwiebelfüssiger Hallimasch |  |
 | *Armillaria gallica*Marxm. & Romagn*.* | *Armillaria bulbosa*sensu auct. brit. | [tab]Fleischfarbener Hallimasch |  |
-| *Armillaria**mellea*(Vahl) P. Kumm. agg. | [tab] | [tab]Honiggelber Hallimasch |  |
+| *Armillaria**mellea*(Vahl) P. Kumm. agg. |  | [tab]Honiggelber Hallimasch |  |
 | *Armillaria ostoyae (Romagn.) Herink* | *Armillaria obscura* sensu auct. | [tab]Dunkler Hallimasch |  |
 | *Armillaria tabescens*(Scop.) Emel | *Desarmillaria tabescens (Scop.) R.A. Koch & Aime* | [tab]Ringloser Hallimasch |  |
-| Boletus | [tab] |  |  |
+| Boletus |  |  |  |
 | *Boletus erythropus*Pers. | *Neoboletus erythropus (Pers.) C. Hahn* | [tab]Flockenstieliger Hexenröhrling | Mindestens 20 Minuten kochen. |
-| Chlorophyllum | [tab] | [tab] |  |
+| Chlorophyllum |  |  |  |
 | *Chlorophyllum**olivieri**(Barla) Vellinga* | *Chlorophyllum rhacodes (Vittad.) Vellinga* *Macrolepiota rachodes (Vittad.) Singer* *Macrolepiota rhacodes (Vittad.) Singer* | [tab]Safran-Riesenschirmling | Mindestens 20 Minuten kochen/braten. Nur den Hut zubereiten, nicht den Stiel. |
-| Kuehneromyces | [tab] | [tab] |  |
+| Kuehneromyces |  |  |  |
 | *Kuehneromyces mutabilis (Schaeff.) Singer & A.H. Sm.* | *Pholiota mutabilis (Schaeff.) P. Kumm.* | [tab]Gemeines Stockschwämmchen | Nur aus Zucht (Verwechslungsgefahr mit *Galerina marginata*). |
-| Lentinula | [tab] |  |  |
-| *Lentinula edodes (Berk.) Pegler* | *Lentinus edodes (Berk.) Singer* | [tab]Kultur-Shiitake | Mindestens 20 Minuten kochen. |
-| Macrolepiota | [tab] |  |  |
-| *Macrolepiota procera (Scop.) Singer* | [tab] | [tab]Parasol | Mindestens 20 Minuten kochen/braten. Nur den Hut zubereiten, nicht den Stiel. |
-| *Russula* | [tab] | [tab] |  |
-| *Russula olivacea (Schaeff.) Fr.* | [tab] | [tab]Rotstieliger Ledertäubling | Mindestens 20 Minuten kochen. |
-| *Sarcodon* | [tab] | [tab] |  |
+| Macrolepiota |  |  |  |
+| *Macrolepiota procera (Scop.) Singer* |  | [tab]Parasol | Mindestens 20 Minuten kochen/braten. Nur den Hut zubereiten, nicht den Stiel. |
+| *Russula* |  |  |  |
+| *Russula olivacea (Schaeff.) Fr.* |  | [tab]Rotstieliger Ledertäubling | Mindestens 20 Minuten kochen. |
+| *Sarcodon* |  |  |  |
 | *Sarcodon imbricatus (L.) P. Karst.* | *Sarcodon imbricatum (L.) P. Karst* | [tab]Habichtspilz | Alte Exemplare vermeiden (bitter). |
-| *Suillus* | [tab] | [tab] |  |
-| *Suillus bovinus (L.) Roussel* | [tab] | [tab]Kuhröhrling | Huthaut entfernen. |
-| *Suillus collinitus (Fr.) Kuntze* | [tab] | [tab]Ringloser Butterpilz |  |
-| *Suillus granulatus (L.) Roussel* | [tab] | [tab]Körnchenröhrling |  |
+| *Suillus* |  |  |  |
+| *Suillus bovinus (L.) Roussel* |  | [tab]Kuhröhrling | Huthaut entfernen. |
+| *Suillus collinitus (Fr.) Kuntze* |  | [tab]Ringloser Butterpilz |  |
+| *Suillus granulatus (L.) Roussel* |  | [tab]Körnchenröhrling |  |
 | *Suillus grevillei (Klotsch) Singer* | *Suillus flavus (With.) Singer* | [tab]Goldgelber Lärchenröhrling |  |
-| *Suillus luteus (L.) Roussel* | [tab] | [tab]Butterpilz |  |
+| *Suillus luteus (L.) Roussel* |  | [tab]Butterpilz |  |
 
 Anhang 5
 
@@ -2120,7 +2118,7 @@ Wässrige Lösung von teilweise durch Hydrolyse invertierter Saccharose, in der 
 | a. Trockenmasse | min. 62 Massenprozent |
 |---|---|
 | b. Gehalt an Invertzucker (Verhältnis von Fruktose zu Glukose: 1,0 ± 0,1) | min. 3 Massenprozent (bezogen auf die Trockenmasse) |
-| [tab] | max. 50 Massenprozent (bezogen auf die Trockenmasse) |
+|  | max. 50 Massenprozent (bezogen auf die Trockenmasse) |
 | c. Leitfähigkeitsasche | max. 0,4 Massenprozent (bezogen auf die Trockenmasse) |
 
 ## 6. Invertzuckersirup

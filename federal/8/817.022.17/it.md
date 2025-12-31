@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/181"
 title: "Ordinanza del DFI del 16 dicembre 2016 sulle derrate alimentari di origine vegetale, i funghi e il sale commestibile (ODOV)"
 short: "ODOV"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2017-181-20240201-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/181/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2017-181-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulle derrate alimentari di origine vegetale, <br>i funghi 
 
 (ODOV)
 
-del 16 dicembre 2016 (Stato 1° febbraio 2024)
+del 16 dicembre 2016 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -1697,39 +1697,37 @@ Allegato 4
 
 | Nome latino | Sinonimi del nome latino | Nome italiano | Requisiti |
 |---|---|---|---|
-| Albatrellus | [tab] | [tab] | [tab] |
+| Albatrellus |  |  |  |
 | *Albatrellus confluens*(Alb. & Schwein.) | *Albatrellus confluens*(Alb. & Schwein.) Kotl. & Pouzar *Scutiger confluens*(Alb. & Schwein.) Bondartsev & Singer | [tab]Albatrellus confluens | [tab]Evitare gli esemplari vecchi (amari). |
 | *Albatrellus ovinus*(Schaeff.) Kotl.& Pouzar | *Scutiger ovinus*(Schaeff.) Murrill | [tab]Albatrellus ovinus | [tab]Evitare gli esemplari vecchi (amari). |
 | Amanita |  | Amanita |  |
-| [tab]*Amanita caesarea*(Scop.) Pers. | [tab] | [tab]Amanita caesarea | Non sono ammessi ovoli chiusi. |
+| [tab]*Amanita caesarea*(Scop.) Pers. |  | [tab]Amanita caesarea | Non sono ammessi ovoli chiusi. |
 | [tab]*Amanita rubescens*Pers. |  | [tab]Amanita rubescens | Cuocere per almeno 20 minuti. |
 | Armillaria |  | Armillaria |  |
-| *Armillaria borealis*Marxm. & Korhonen | [tab] | [tab]Armillaria borealis | Solo esemplari giovani: Cuocere separatamente in acqua per 5 minuti, quindi gettare l’acqua di cottura e continuare la cottura. Può essere essiccato senza precottura e utilizzato successivamente come di consueto (cuocere per almeno 20 minuti). |
-| *Armillaria cepistipes Velen.*[as*’cepaestipes’],*České Houby | [tab] | [tab]Armillaria cepistipes |  |
+| *Armillaria borealis*Marxm. & Korhonen |  | [tab]Armillaria borealis | Solo esemplari giovani: Cuocere separatamente in acqua per 5 minuti, quindi gettare l’acqua di cottura e continuare la cottura. Può essere essiccato senza precottura e utilizzato successivamente come di consueto (cuocere per almeno 20 minuti). |
+| *Armillaria cepistipes Velen.*[as*’cepaestipes’],*České Houby |  | [tab]Armillaria cepistipes |  |
 | *Armillaria gallica*Marxm. & Romagn. | *Armillaria bulbosa*sensu auct. brit*.* | [tab]Armillaria gallica |  |
-| *Armillaria mellea*(Vahl) P. Kumm. agg. | [tab] | [tab]Armillaria mellea |  |
+| *Armillaria mellea*(Vahl) P. Kumm. agg. |  | [tab]Armillaria mellea |  |
 | *Armillaria ostoyae*(Romagn.) Herink | *Armillaria obscura*sensu auct. | [tab]Armillaria ostoyae |  |
 | *Armillaria tabescens*Scop. | *Desarmillaria tabescens*(Scop.) R.A. Koch & Aime | [tab]Armillaria tabescens |  |
-| Boletus | [tab] |  |  |
+| Boletus |  |  |  |
 | *Boletus erythropus*Pers. | *Neoboletus erythropus*(Pers.) C. Hahn | [tab]Boletus erythropus | Cuocere per almeno 20 minuti. |
-| Chlorophyllum | [tab] | [tab] |  |
+| Chlorophyllum |  |  |  |
 | *Chlorophyllum olivieri* (Barla) Vellinga | *Chlorophyllum rhacodes* (Vittad.) Vellinga *Macrolepiota**rachodes* (Vittad.) Singer*Macrolepiota rhacodes* (Vittad.) Singer | Chlorophyllum rhacodes | Cuocere/soffriggere per almeno 20 minuti. Cucinare solo il cappello, non il gambo. |
-| Kuehneromyces | [tab] | [tab] |  |
+| Kuehneromyces |  |  |  |
 | *Kuehneromyces mutabilis*(Schaeff.) Singer & A.H. Sm. | *Pholiota mutabilis*(Schaeff.) P. Kumm. | [tab]Kuehneromyces mutabilis | Solo da coltivazione (pericolo di confusione con *Galerina marginata*). |
-| Lentinula | [tab] |  |  |
-| *Lentinula edodes*(Berk.) Pegler | *Lentinus edodes*(Berk.) Singer | [tab]Lentinula edodes | Cuocere per almeno 20 minuti. |
-| Macrolepiota | [tab] |  |  |
-| *Macrolepiota procera*(Scop.) Singer | [tab] | [tab]Macrolepiota procera | Cuocere/soffriggere per almeno 20 minuti. Cucinare solo il cappello, non il gambo. |
-| *Russula* | [tab] | [tab] |  |
-| *Russula olivacea*(Schaeff.) Fr. | [tab] | [tab]Russula olivacea | Cuocere per almeno 20 minuti. |
-| *Sarcodon* | [tab] | [tab] |  |
+| Macrolepiota |  |  |  |
+| *Macrolepiota procera*(Scop.) Singer |  | [tab]Macrolepiota procera | Cuocere/soffriggere per almeno 20 minuti. Cucinare solo il cappello, non il gambo. |
+| *Russula* |  |  |  |
+| *Russula olivacea*(Schaeff.) Fr. |  | [tab]Russula olivacea | Cuocere per almeno 20 minuti. |
+| *Sarcodon* |  |  |  |
 | *Sarcodon imbricatus*(L.) P. Karst*.* | *Sarcodon imbricatum*(L.) P. Karst | [tab]Sarcodon imbricatus | Evitare gli esemplari vecchi (amari). |
-| *Suillus* | [tab] | [tab] |  |
-| *Suillus bovinus*(L.) Roussel | [tab] | [tab]Suillus bovinus | Rimuovere la pelle del cappello. |
-| *Suillus collinitus*(Fr.) Kuntze | [tab] | [tab]Suillus collinitus |  |
-| *Suillus granulatus*(L.) Roussel | [tab] | [tab]Suillus granulatus |  |
+| *Suillus* |  |  |  |
+| *Suillus bovinus*(L.) Roussel |  | [tab]Suillus bovinus | Rimuovere la pelle del cappello. |
+| *Suillus collinitus*(Fr.) Kuntze |  | [tab]Suillus collinitus |  |
+| *Suillus granulatus*(L.) Roussel |  | [tab]Suillus granulatus |  |
 | *Suillus grevillei*(Klotsch) Singer | *Suillus flavus*(With.) Singer | [tab]Suillus grevillei |  |
-| *Suillus luteus*(L.) Roussel | [tab] | [tab]Suillus luteus |  |
+| *Suillus luteus*(L.) Roussel |  | [tab]Suillus luteus |  |
 
 Allegato 5
 
@@ -2120,7 +2118,7 @@ Soluzione acquosa di saccarosio parzialmente invertito mediante idrolisi nella q
 | a. Sostanza secca | min. 62 per cento in massa |
 |---|---|
 | b. Tenore di zucchero invertito (quoziente tra fruttosio e glucosio: 1,0 ± 0,1) | min. 3 per cento in massa (riferito alla sostanza secca) |
-| [tab] | max. 50 per cento in massa (riferito alla sostanza secca) |
+|  | max. 50 per cento in massa (riferito alla sostanza secca) |
 | c. Ceneri conduttimetriche | max. 0,4 per cento in massa (riferito alla sostanza secca) |
 
 ## 6. Sciroppo di zucchero invertito
@@ -2275,42 +2273,42 @@ Possono essere usati come sostanze coagulanti per la produzione di tofu:
 - 6. colture di batteri acidolattici ineccepibili dal punto di vista della salute
 
 [^1]: RS 817.02
-[^2]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
-[^3]: Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1247).
+[^2]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
+[^3]: Nuovo testo giusta la cifra I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1247).
 [^4]: RS 817.022.16
-[^5]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
+[^5]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
 [^6]: Regolamento delegato (UE) 2022/2104 della Commissione, del 29 luglio 2022, che integra il regolamento (UE) n. 1308/2013 del Parlamento europeo e del Consiglio per quanto riguarda le norme di commercializzazione dell’olio di oliva e che abroga il regolamento (CEE) n. 2568/91 della Commissione e il regolamento di esecuzione (UE) n. 29/2012 della Commissione, versione della GU L 284 del 4.11.2022, pag. 1.
 [^7]: Regolamento di esecuzione (UE) 2022/2105 della Commissione, del 29 luglio 2022, che stabilisce norme relative ai controlli di conformità delle norme di commercializzazione dell’olio di oliva e ai metodi di analisi delle caratteristiche dell’olio di oliva, versione della GU L 284 del 4.11.2022, pag. 23.
-[^8]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
-[^9]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
+[^8]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
+[^9]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
 [^10]: RS 817.022.16
-[^11]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
+[^11]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
 [^12]: RS 817.022.12
-[^13]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
-[^14]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
+[^13]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
+[^14]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
 [^15]: RS 817.022.16
-[^16]: Introdotta dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
-[^17]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
-[^18]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2353).
+[^16]: Introdotta dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
+[^17]: Nuovo testo giusta la cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
+[^18]: Abrogato dalla cifra I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2353).
 [^19]: RS 817.022.16
 [^20]: RS 817.022.2
 [^21]: RS 817.022.16
-[^22]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
-[^23]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
-[^24]: Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1247).
-[^25]: Nuovo testo giusta il n. I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1247).
-[^26]: Nuovo testo giusta il n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
+[^22]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
+[^23]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
+[^24]: Nuovo testo giusta la cifra I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1247).
+[^25]: Nuovo testo giusta la cifra I dell’O del DFI del 28 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1247).
+[^26]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
 [^27]: RS 817.022.12
 [^28]: RS 817.022.16
 [^29]: RS 817.022.16
-[^30]: [RU 2005 5909, 2006 4913, 2009 1977, 2010 885]
-[^31]: [RU 2005 5941, 2006 4917, 2009 1995]
-[^32]: [RU 2005 6009, 2006 4941, 2008 993, 2009 1023, 2013 4943, 2015 1053 3403]
-[^33]: [RU 2005 6017, 2008 995]
-[^34]: [RU 2005 6033, 2006 4945, 2008 1007, 2010 4631, 2012 5427]
-[^35]: [RU 2005 6087, 2006 4965, 2010 4639, 2013 4975]
-[^36]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
-[^37]: Introdotto dal n. I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
+[^30]: [RU 2005 5909; 2006 4913; 2009 1977; 2010 885]
+[^31]: [RU 2005 5941; 2006 4917; 2009 1995]
+[^32]: [RU 2005 6009; 2006 4941; 2008 993; 2009 1023; 2013 4943; 2015 1053, 3403]
+[^33]: [RU 2005 6017; 2008 995]
+[^34]: [RU 2005 6033; 2006 4945; 2008 1007; 2010 4631; 2012 5427]
+[^35]: [RU 2005 6087; 2006 4965; 2010 4639; 2013 4975]
+[^36]: Introdotto dalla cifra I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2353).
+[^37]: Introdotto dalla cifra I dell’O del DFI dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 821).
 [^38]: Cfr. nota a piè di pagina relativa all’art. 12 cpv. 5.
 [^39]: Cfr. nota a piè di pagina relativa all’art. 12 cpv. 5.
 [^40]: P (acido palmitico); O (acido oleico) St (acido stearico)
