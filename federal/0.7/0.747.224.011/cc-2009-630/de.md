@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Übereinkommen vom 9. September 1996 über die Sammlung, Abgabe und Annahme von Abfällen in der Rhein- und Binnenschifffahrt (mit Anlagen)"
 lang: "de"
-version: "2025-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20250703/de/xml/fedlex-data-admin-ch-eli-cc-2009-630-20250703-de-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2009-630-20260101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Originaltext
 
 Abgeschlossen in Strassburg am 9. September 1996 <br>Von der Bundesversammlung genehmigt am 19. Dezember 1997[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 1998 <br>In Kraft getreten für die Schweiz am 1. November 2009
 
-(Stand am 3. Juli 2025)
+(Stand am 1. Januar 2026)
 
 Die Bundesrepublik Deutschland, <br>Das Königreich Belgien, <br>Die Französische Republik, <br>Das Grossherzogtum Luxemburg, <br>Das Königreich der Niederlande, <br>Die Schweizerische Eidgenossenschaft,
 
@@ -390,7 +390,7 @@ Die innerstaatliche Institution erhebt die Entsorgungsgebühr und legt der inter
 
 ###### Art. 3.03 Erhebung der Entsorgungsgebühr
 
-<sup>(1)</sup> Die Entsorgungsgebühr beträgt 10 Euro (zuzüglich MWSt.) pro 1000 l gelieferten Gasöls. Das Volumen des verkauften Gasöls entspricht dem Volumen bei 15 °C.
+<sup>(1)</sup> Die Entsorgungsgebühr beträgt 12 Euro (zuzüglich MWSt) pro 1000 l gelieferten Gasöls. Das Volumen des verkauften Gasöls entspricht dem Volumen bei 15 °C.
 
 <sup>(2)</sup> Schuldner der Entsorgungsgebühr ist der Schiffsbetreiber.
 

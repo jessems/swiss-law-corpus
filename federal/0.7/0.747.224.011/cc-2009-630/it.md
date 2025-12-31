@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Convenzione del 9 settembre 1996 sulla raccolta, il deposito e il ritiro di rifiuti nella navigazione sul Reno e nella navigazione interna (con annessi)"
 lang: "it"
-version: "2025-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20250703/it/xml/fedlex-data-admin-ch-eli-cc-2009-630-20250703-it-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2009-630-20260101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sulla raccolta, il deposito e il ritiro di rifiuti<br>nella navig
 
 Conclusa a Strasburgo il 9 settembre 1996<br>Approvata dall’Assemblea federale il 19 dicembre 1997[^1]<br>Strumento di ratifica depositato dalla Svizzera il 16 luglio 1998<br>Entrata in vigore per la Svizzera il 1° novembre 2009
 
-(Stato 3 luglio 2025)
+(Stato 1° gennaio 2026)
 
 La Repubblica federale di Germania,<br>Il Regno del Belgio,<br>La Repubblica francese,<br>Il Granducato del Lussemburgo,<br>Il Regno dei Paesi Bassi,<br>La Confederazione Svizzera,
 
@@ -388,7 +388,7 @@ L’ente nazionale riscuote la tassa di eliminazione e sottopone all’ufficio i
 
 ###### Art. 3.03 Riscossione della tassa di eliminazione
 
-<sup>(1)</sup> La tassa di eliminazione è di 10 euro (più IVA) per 1000 l di gasolio forniti. Il volume del gasolio venduto corrisponde al volume a 15 °C.
+<sup>(1)</sup> La tassa di eliminazione è di 12 euro (più IVA) per 1000 l di gasolio forniti. Il volume del gasolio venduto corrisponde al volume a 15 °C.
 
 <sup>(2)</sup> Il debitore della tassa di eliminazione è l’esercente dell’imbarcazione.
 
@@ -502,8 +502,8 @@ Significato:
 
 Ai fini della presente parte si intende per:
 
-- (a) «trasporti esclusivi»: trasporti per i quali è possibile documentare che, per più viaggi in successione, nella stiva o nella cisterna dell’imbarcazione viene trasportato lo stesso carico, il cui trasporto non rende necessario un lavaggio o un degassaggio preliminari della stiva o della cisterna;
-- (aa) «trasporti compatibili»: trasporti per i quali è possibile documentare che, per più viaggi in successione, nella stiva o nella cisterna dell’imbarcazione viene trasportato un carico il cui trasporto non rende necessario un lavaggio o un degassaggio preliminari della stiva o della cisterna;
+- a) «trasporti esclusivi»: trasporti per i quali è possibile documentare che, per più viaggi in successione, nella stiva o nella cisterna dell’imbarcazione viene trasportato lo stesso carico, il cui trasporto non rende necessario un lavaggio o un degassaggio preliminari della stiva o della cisterna;
+- aa) «trasporti compatibili»: trasporti per i quali è possibile documentare che, per più viaggi in successione, nella stiva o nella cisterna dell’imbarcazione viene trasportato un carico il cui trasporto non rende necessario un lavaggio o un degassaggio preliminari della stiva o della cisterna;
 - b) «carico restante»: carichi liquidi che rimangono nella stiva e nelle tubature dopo lo scarico senza l’impiego di un sistema di prosciugamento e merci secche che rimangono nella stiva dopo lo scarico senza l’impiego di scope, spazzatrici o apparecchi di pulizia a vuoto;
 - c) «residui di carico»: carichi liquidi che non possono essere rimossi dalla stiva e dalle tubature mediante il sistema di prosciugamento e merci secche che non possono essere rimosse dalla stiva mediante scope, spazzatrici o apparecchi di pulizia a vuoto;
 - d) «sistema di prosciugamento»: sistema ai sensi dell’appendice II per svuotare nel modo più completo possibile le stive e le tubature, così che rimangano solo residui di carico non prosciugabili;
@@ -648,7 +648,7 @@ I paragrafi 1 e 4 non si applicano alle imbarcazioni utilizzate esclusivamente p
 - a) la fornitura di carburanti, acqua potabile e provviste di bordo a imbarcazioni marittime e a imbarcazioni per la navigazione interna (navi di rifornimento);
 - b) la raccolta di rifiuti oleosi o grassi delle imbarcazioni marittime o per la navigazione interna;
 - c) il trasporto di gas liquefatti (ADN tipo G);
-- d) il trasporto di zolfo liquido, polvere cementizia, ceneri leggere e merci equiparabili, trasportate come merci sfuse o carico pompabile, a condizione che si faccia uso di un sistema adatto esclusivamente alle classi merceologiche interessate per il carico, lo scarico e l’immagazzinaggio a bordo;
+- d)[^24] il trasporto di zolfo liquido, polvere cementizia, ceneri leggere e merci equiparabili, trasportate come merci sfuse o carico pompabile, a condizione che si faccia uso di un sistema adatto esclusivamente alle classi merceologiche interessate per il carico, lo scarico e l’immagazzinaggio a bordo;
 - e) il trasporto di sabbia, ghiaia o materiale dragato dal sito di dragaggio al sito di scarico.
 
 La presente disposizione non si applica al trasporto di carichi misti con imbarcazioni di questi tipi.
@@ -690,7 +690,7 @@ previste dalle disposizioni della presente parte B. Il carico restante deve, nel
 
 <sup>(3)</sup> Durante lo scarico, il destinatario del carico deve controllare che l’imbarcazione rimanga libera da residui di trasbordo. Se tuttavia ne derivano residui, il destinatario del carico s’incarica della loro eliminazione. I residui di trasbordo, nella misura del possibile, devono essere aggiunti al carico.
 
-###### Art. 7.04[^24] Restituzione dell’imbarcazione
+###### Art. 7.04[^25] Restituzione dell’imbarcazione
 
 <sup>(1)</sup> Nel caso di merci secche, il destinatario del carico deve controllare che dopo lo scarico la stiva venga restituita spazzata o pulita a vuoto conformemente alle norme di scarico e alle prescrizioni di deposito e di ritiro di cui all’appendice III. È tenuto ad accettare eventuali carichi residui nonché qualsiasi residuo del trasbordo dell’imbarcazione scaricata.
 
@@ -823,13 +823,13 @@ Questo divieto non si applica alle imbarcazioni passeggeri che:
 - – non sono soggette alle prescrizioni tecniche sull’obbligo di equipaggiamento con cisterne di raccolta delle acque di scarico domestiche o impianti di depurazione a bordo; o
 - – beneficiano di un’esenzione individuale da tale obbligo,
 
-conformemente alle disposizioni applicabili del regolamento per l’ispezione dei battelli del Reno o della direttiva (UE) 2016/1629[^25].
+conformemente alle disposizioni applicabili del regolamento per l’ispezione dei battelli del Reno o della direttiva (UE) 2016/1629[^26].
 
 <sup>(5)</sup> Il divieto ai sensi del paragrafo 3 non si applica inoltre alle imbarcazioni passeggeri che dispongono di impianti di depurazione autorizzati che rispettano i valori limite e di controllo per gli impianti di cui all’appendice V.
 
 <sup>(6)</sup> Il divieto ai sensi del paragrafo 3 non si applica alle imbarcazioni marittime ormeggiate nei porti di mare situati sulle vie navigabili marittime e che sottostanno alla Convenzione internazionale sulla prevenzione dell’inquinamento causato da navi (MARPOL).
 
-###### Art. 9.02[^26] Deroghe al divieto di immissione delle acque di scarico domestiche
+###### Art. 9.02[^27] Deroghe al divieto di immissione delle acque di scarico domestiche
 
 Per le imbarcazioni giusta l’articolo 9.01 paragrafo 3 per le quali il rispetto del divieto d’immissione per le acque di scarico domestiche è di difficile attuazione pratica o causerebbe costi sproporzionatamente elevati, gli Stati parte possono concordare una procedura adeguata per eccezioni e stabilire le condizioni alle quali tali eccezioni si possono considerare equivalenti.
 
@@ -872,7 +872,7 @@ Per l’applicazione delle disposizioni contenute nel presente annesso a seguito
 
 - a) per i vapori delle merci elencate alla tabella I dell’appendice IIIa il divieto vige dal termine stabilito all’articolo 19 paragrafo 4 della Convenzione per l’entrata in vigore degli emendamenti;
 - b) per i vapori delle merci elencate alla tabella II dell’appendice IIIa il divieto vige a partire dallo scadere di un periodo di due anni dal momento di cui alla lettera a);
-- c) per i vapori delle merci elencate alla tabella III dell’appendice IIIa il divieto vige a partire dallo scadere di un periodo di tre anni dal momento di cui alla lettera a)[^27].
+- c) per i vapori delle merci elencate alla tabella III dell’appendice IIIa il divieto vige a partire dallo scadere di un periodo di tre anni dal momento di cui alla lettera a)[^28].
 
 ###### Art. 11.02 Deroghe
 
@@ -912,7 +912,8 @@ Campo d’applicazione il 13 ottobre 2009
 [^21]: RS 0.747.208
 [^22]: Regolamento (UE) 2016/679 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativo alla protezione delle persone fisiche con riguardo al trattamento dei dati personali, nonché alla libera circolazione di tali dati e che abroga la direttiva 95/46/CE (regolamento generale sulla protezione dei dati).
 [^23]: Regolamento (UE) n. 910/2014 del Parlamento europeo e del Consiglio, del 23 luglio 2014, in materia di identificazione elettronica e servizi fiduciari per le transazioni elettroniche nel mercato interno e che abroga la direttiva 1999/93/CE.
-[^24]: Cfr. Risoluzione CDNI 2016-I-4.
-[^25]: Direttiva (UE) 2016/1629 del Parlamento europeo e del Consiglio, del 14 settembre 2016, che stabilisce i requisiti tecnici per le navi adibite alla navigazione interna, che modifica la direttiva 2009/100/CE e che abroga la direttiva 2006/87/CE.
-[^26]: Cfr. Risoluzione CDNI 2013-II-5.
-[^27]: Purché una valutazione condotta a partire dal termine di cui alla lettera a giunga alla conclusione che non vi è alcun problema. In caso contrario, il divieto si applica allo scadere di un periodo di quattro anni dal momento di cui alla lettera a.
+[^24]: Nuovo testo giusta la mod. della Conferenza delle Parti del 12 dic. 2024, in vigore per la Svizzera dal 1° gen. 2026 (RU 2025 38).
+[^25]: Cfr. Risoluzione CDNI 2016-I-4.
+[^26]: Direttiva (UE) 2016/1629 del Parlamento europeo e del Consiglio, del 14 settembre 2016, che stabilisce i requisiti tecnici per le navi adibite alla navigazione interna, che modifica la direttiva 2009/100/CE e che abroga la direttiva 2006/87/CE.
+[^27]: Cfr. Risoluzione CDNI 2013-II-5.
+[^28]: Purché una valutazione condotta a partire dal termine di cui alla lettera a giunga alla conclusione che non vi è alcun problema. In caso contrario, il divieto si applica allo scadere di un periodo di quattro anni dal momento di cui alla lettera a.
