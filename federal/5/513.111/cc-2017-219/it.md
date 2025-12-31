@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/219"
 title: "Ordinanza del DDPS del 29 marzo 2017 sull'organizzazione di dettaglio dell'esercito (OODE)"
 short: "OODE"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/219/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2017-219-20230101-it-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/219/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2017-219-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DDPS<br>sull’organizzazione di dettaglio dell’esercito
 
 (OODE)
 
-del 29 marzo 2017 (Stato 1° gennaio 2023)
+del 29 marzo 2017 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale della difesa, della protezione della popolazione <br>e dello sport (DDPS),
 

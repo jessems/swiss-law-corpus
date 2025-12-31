@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/219"
 title: "Verordnung des VBS vom 29. März 2017 über die Detailorganisation der Armee (VDA)"
 short: "VDA"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/219/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2017-219-20230101-de-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/219/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2017-219-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS<br>über die Detailorganisation der Armee
 
 (VDA)
 
-vom 29. März 2017 (Stand am 1. Januar 2023)
+vom 29. März 2017 (Stand am 1. Januar 2026)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz <br>und Sport (VBS),
 
