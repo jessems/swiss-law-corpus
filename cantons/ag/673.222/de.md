@@ -3,195 +3,148 @@ jurisdiction: "AG"
 number: "673.222"
 title: "Vergütungsreglement des Verwaltungsrats und der Geschäftsleitung der Aargauischen Gebäudeversicherung"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/251500/de"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.222/versions/3925/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1801"
-format: "pdf"
+format: "lexwork"
 ---
 
 673.222
 
-Vergütungsreglement des Verwaltungsrats und der
-Geschäftsleitung der Aargauischen Gebäudeversicherung
-Vom 4. Mai 2017 (Stand 1. Oktober 2017)
+Vergütungsreglement des Verwaltungsrats und der Geschäftsleitung der Aargauischen Gebäudeversicherung
+
+Vom 04.05.2017 (Stand 01.01.2026)
 
 Der Verwaltungsrat,
-gestützt auf § 45 Abs. 4 lit. b des Gesetzes über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006 1) und § 9 Abs. 1 lit. c und
-Abs. 2 lit. d des Allgemeinen Geschäftsreglements (AGR) vom 6. Dezember 2012
-2)
-,
+
+gestützt auf § 45 Abs. 4 lit. b des Gesetzes über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG) vom 19. September 2006[^1] und § 9 Abs. 1 lit. c und Abs. 2 lit. d des Allgemeinen Geschäftsreglements (AGR) vom 6. Dezember 2012[^2],
+
 beschliesst:
 
-1. Vergütungen des Verwaltungsrats
-§ 1
-Allgemeine Bestimmungen
-1
-Die Mitglieder des Verwaltungsrats erhalten für ihre Tätigkeit eine der Verantwortung und dem Zeitaufwand entsprechende, vom Geschäftsergebnis unabhängige, feste jährliche Vergütung. Sie steht in einem angemessenen Verhältnis zur Vergütung
-der Geschäftsleitung. Bei einem unterjährigen Amtsantritt oder -austritt erfolgt die
-Vergütung pro rata.
-2
-Mit dem Jahreshonorar wird der ordentliche Zeitaufwand, welcher üblicherweise
-für die Leitung, Überwachung und Repräsentation der Unternehmung erbracht wird,
-abgegolten. Die Vergütung trägt auch der den Verwaltungsräten aus dem Gesetz erwachsenden zivil- und strafrechtlichen Verantwortung angemessen Rechnung.
-3
-Die Mitglieder des Verwaltungsrats üben ihre Mandate im Nebenamt aus und sind
-daher nicht bei der Pensionskasse versichert.
-§ 2
-Verwaltungsratspräsidium
-1
-Jahreshonorar pauschal Fr. 40'000.–.
-1)
-2)
+# 1. Vergütungen des Verwaltungsrats
 
-SAR 673.100
-SAR 673.221
+###### § 1 Allgemeine Bestimmungen
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Die Mitglieder des Verwaltungsrats erhalten für ihre Tätigkeit eine der Verantwortung und dem Zeitaufwand entsprechende, vom Geschäftsergebnis unabhängige, feste jährliche Vergütung. Sie steht in einem angemessenen Verhältnis zur Vergütung der Geschäftsleitung. Bei einem unterjährigen Amtsantritt oder -austritt erfolgt die Vergütung pro rata.
 
-1
+<sup>2</sup> Mit dem Jahreshonorar wird der ordentliche Zeitaufwand, welcher üblicherweise für die Leitung, Überwachung und Repräsentation der Unternehmung erbracht wird, abgegolten. Die Vergütung trägt auch der den Verwaltungsräten aus dem Gesetz erwachsenden zivil- und strafrechtlichen Verantwortung angemessen Rechnung.
 
-673.222
-§ 3
-Vizepräsidium
-1
-Jahreshonorar pauschal Fr. 26'000.–.
-§ 4
-Mitglied des Verwaltungsrats
-1
-Jahreshonorar pauschal Fr. 20'000.–.
-§ 5
-Ausschüsse
-1
-Die Präsidentin oder der Präsident eines Ausschusses wird zusätzlich pauschal mit
-Fr. 5'000.– entschädigt. Mitglieder von Ausschüssen werden zusätzlich pauschal mit
-Fr. 3'000.– entschädigt.
-§ 6
-Sitzungsgeld
-1
-Es werden keine Sitzungsgelder vergütet. Die Abgeltung für Sitzungen ist im
-pauschalen Jahreshonorar enthalten.
-§ 7
-Ausserordentlicher Zeitaufwand und Sonderaufträge
-1
-Der Verwaltungsrat kann Mitglieder des Verwaltungsrats mit der Durchführung
-spezieller Aufgaben beauftragen, sofern diese mit ihrer Funktion in Zusammenhang
-stehen. Sonderaufträge, die nicht in Zusammenhang mit der Funktion stehen, sind
-ausgeschlossen.
-2
-Ausserordentlicher Zeitaufwand, der den ordentlichen Zeitaufwand um mehr als
-20 % überschreitet, sowie Sonderaufträge werden mit Beschluss des Verwaltungsrats mit Fr. 180.– pro Stunde separat vergütet.
-§ 8
-Nebenleistungen
-1
-Die Mitglieder des Verwaltungsrats sind durch eine für sie vom Unternehmen abgeschlossene Organhaftpflichtversicherung versichert.
-§ 9
-Pauschalspesen
-1
-Die pauschalen Spesen betragen pro Jahr:
-a)
-für das Verwaltungsratspräsidium Fr. 2'500.–,
-b)
-für die übrigen Verwaltungsratsmitglieder Fr. 1'500.–.
-§ 10
-Auszahlung
-1
-Die Auszahlung der Verwaltungsratshonorare geht an die Verwaltungsrätinnen beziehungsweise Verwaltungsräte oder deren Arbeitgeber.
-§ 11
-Überprüfung der Vergütungen
-1
-Der Personalausschuss überprüft die Ansätze jährlich.
-2
+<sup>3</sup> Die Mitglieder des Verwaltungsrats üben ihre Mandate im Nebenamt aus und sind daher nicht bei der Pensionskasse versichert.
 
-673.222
-§ 12
-Kontrolle
-1
-Die Präsidentin beziehungsweise der Präsident des Verwaltungsrats ist für die Einhaltung des Reglements verantwortlich.
+###### § 2 Verwaltungsratspräsidium
 
-2. Vergütungen der Geschäftsleitung
-§ 13
-Vergütungen der Geschäftsleitung
-1
-Die Mitglieder der Geschäftsleitung erhalten für ihre Tätigkeit eine der Verantwortung entsprechende fixe jährliche Vergütung. Die Vergütung richtet sich nach den
-Bestimmungen des Personalreglements der Aargauischen Gebäudeversicherung.
+<sup>1</sup> Jahreshonorar pauschal Fr. 42'000.–. \*
 
-3. Ausweis der Vergütungen
-§ 14
-Ausweis der Vergütungen
-1
-Die Vergütungen werden im Jahresbericht für die Mitglieder des Verwaltungsrats
-einzeln ausgewiesen.
-2
-Die Vergütungen sowie Arbeitgeberbeiträge an Sozialversicherungen und an die
-berufliche Vorsorge werden im Jahresbericht für die Geschäftsleitung insgesamt sowie für das Geschäftsleitungsmitglied mit der höchsten Vergütung ausgewiesen.
-3
-Die Revisionsstelle prüft den Ausweis der Vergütungen.
+###### § 3 Vizepräsidium
 
-4. Inkrafttreten
-§ 15
-Inkrafttreten
-1
-Das Vergütungsreglement tritt nach Genehmigung durch den Regierungsrat per
-1. Oktober 2017 in Kraft. Es ersetzt das Entschädigungs- und das Spesenreglement
-für die Mitglieder des Verwaltungsrats der Aargauischen Gebäudeversicherung vom
-11. August 2011.
-§ 16
-Aufzuhebende Erlasse
-1
-Mit Inkrafttreten dieses Reglements werden das Entschädigungsreglement für die
-Mitglieder des Verwaltungsrats vom 11. August 2011 und das Spesenreglement für
-die Mitglieder des Verwaltungsrats vom 11. August 2011 aufgehoben.
+<sup>1</sup> Jahreshonorar pauschal Fr. 27'300.–. \*
 
-3
+###### § 4 Mitglied des Verwaltungsrats
 
-673.222
+<sup>1</sup> Jahreshonorar pauschal Fr. 21'000.–. \*
+
+###### § 5 Ausschüsse
+
+<sup>1</sup> Die Präsidentin oder der Präsident eines Ausschusses wird zusätzlich pauschal mit Fr. 5'250.– entschädigt. Mitglieder von Ausschüssen werden zusätzlich pauschal mit Fr. 3'150.– entschädigt. \*
+
+###### § 6 Sitzungsgeld
+
+<sup>1</sup> Es werden keine Sitzungsgelder vergütet. Die Abgeltung für Sitzungen ist im pauschalen Jahreshonorar enthalten.
+
+###### § 7 Ausserordentlicher Zeitaufwand und Sonderaufträge
+
+<sup>1</sup> Der Verwaltungsrat kann Mitglieder des Verwaltungsrats mit der Durchführung spezieller Aufgaben beauftragen, sofern diese mit ihrer Funktion in Zusammenhang stehen. Sonderaufträge, die nicht in Zusammenhang mit der Funktion stehen, sind ausgeschlossen.
+
+<sup>2</sup> Ausserordentlicher Zeitaufwand, der den ordentlichen Zeitaufwand um mehr als 20 % überschreitet, sowie Sonderaufträge werden mit Beschluss des Verwaltungsrats mit Fr. 190.– pro Stunde separat vergütet. \*
+
+###### § 8 Nebenleistungen
+
+<sup>1</sup> Die Mitglieder des Verwaltungsrats sind durch eine für sie vom Unternehmen abgeschlossene Organhaftpflichtversicherung versichert.
+
+###### § 9 Pauschalspesen
+
+<sup>1</sup> Die pauschalen Spesen betragen pro Jahr:
+
+- a) \* für das Verwaltungsratspräsidium Fr. 2'650.–,
+- b) \* für die übrigen Verwaltungsratsmitglieder Fr. 1'600.–.
+
+###### § 10 Auszahlung
+
+<sup>1</sup> Die Auszahlung der Verwaltungsratshonorare geht an die Verwaltungsrätinnen beziehungsweise Verwaltungsräte oder deren Arbeitgeber.
+
+###### § 11 Überprüfung der Vergütungen
+
+<sup>1</sup> Der Personalausschuss überprüft die Ansätze jährlich.
+
+###### § 12 Kontrolle
+
+<sup>1</sup> Die Präsidentin beziehungsweise der Präsident des Verwaltungsrats ist für die Einhaltung des Reglements verantwortlich.
+
+# 2. Vergütungen der Geschäftsleitung
+
+###### § 13 Vergütungen der Geschäftsleitung
+
+<sup>1</sup> Die Mitglieder der Geschäftsleitung erhalten für ihre Tätigkeit eine der Verantwortung entsprechende fixe jährliche Vergütung. Die Vergütung richtet sich nach den Bestimmungen des Personalreglements der Aargauischen Gebäudeversicherung.
+
+# 3. Ausweis der Vergütungen
+
+###### § 14 Ausweis der Vergütungen
+
+<sup>1</sup> Die Vergütungen werden im Jahresbericht für die Mitglieder des Verwaltungsrats einzeln ausgewiesen.
+
+<sup>2</sup> Die Vergütungen sowie Arbeitgeberbeiträge an Sozialversicherungen und an die berufliche Vorsorge werden im Jahresbericht für die Geschäftsleitung insgesamt sowie für das Geschäftsleitungsmitglied mit der höchsten Vergütung ausgewiesen.
+
+<sup>3</sup> Die Revisionsstelle prüft den Ausweis der Vergütungen.
+
+# 4. Inkrafttreten
+
+###### § 15 Inkrafttreten
+
+<sup>1</sup> Das Vergütungsreglement tritt nach Genehmigung durch den Regierungsrat per 1. Oktober 2017 in Kraft. Es ersetzt das Entschädigungs- und das Spesenreglement für die Mitglieder des Verwaltungsrats der Aargauischen Gebäudeversicherung vom 11. August 2011.
+
+###### § 16 Aufzuhebende Erlasse
+
+<sup>1</sup> Mit Inkrafttreten dieses Reglements werden das Entschädigungsreglement für die Mitglieder des Verwaltungsrats vom 11. August 2011 und das Spesenreglement für die Mitglieder des Verwaltungsrats vom 11. August 2011 aufgehoben.
+
 Aarau, 4. Mai 2017
 
 Verwaltungsratspräsident
-DAMIAN KELLER
+
+Damian Keller
+
 Protokollführerin
-CHRISTINA TROGLIA
 
-Durch den Regierungsrat genehmigt am 16. August 2017.
+Christina Troglia
 
-4
+*Durch den Regierungsrat genehmigt am 16. August 2017.*
 
-673.222
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-04.05.2017
-
-Inkrafttreten
-01.10.2017
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-AGS Fundstelle
 2017/7-01
 
-5
+# Änderungstabelle - Nach Beschluss
 
-673.222
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 04.05.2017 | 01.10.2017 | Erlass | Erstfassung | 2017/7-01 |
+| 18.03.2025 | 01.01.2026 | § 2 Abs. 1 | geändert | 2026/01-02 |
+| 18.03.2025 | 01.01.2026 | § 3 Abs. 1 | geändert | 2026/01-02 |
+| 18.03.2025 | 01.01.2026 | § 4 Abs. 1 | geändert | 2026/01-02 |
+| 18.03.2025 | 01.01.2026 | § 5 Abs. 1 | geändert | 2026/01-02 |
+| 18.03.2025 | 01.01.2026 | § 7 Abs. 2 | geändert | 2026/01-02 |
+| 18.03.2025 | 01.01.2026 | § 9 Abs. 1, lit. a) | geändert | 2026/01-02 |
+| 18.03.2025 | 01.01.2026 | § 9 Abs. 1, lit. b) | geändert | 2026/01-02 |
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
+# Änderungstabelle - Nach Paragraph
 
-6
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.05.2017 | 01.10.2017 | Erstfassung | 2017/7-01 |
+| § 2 Abs. 1 | 18.03.2025 | 01.01.2026 | geändert | 2026/01-02 |
+| § 3 Abs. 1 | 18.03.2025 | 01.01.2026 | geändert | 2026/01-02 |
+| § 4 Abs. 1 | 18.03.2025 | 01.01.2026 | geändert | 2026/01-02 |
+| § 5 Abs. 1 | 18.03.2025 | 01.01.2026 | geändert | 2026/01-02 |
+| § 7 Abs. 2 | 18.03.2025 | 01.01.2026 | geändert | 2026/01-02 |
+| § 9 Abs. 1, lit. a) | 18.03.2025 | 01.01.2026 | geändert | 2026/01-02 |
+| § 9 Abs. 1, lit. b) | 18.03.2025 | 01.01.2026 | geändert | 2026/01-02 |
 
-Beschluss
-04.05.2017
-
-Inkrafttreten
-01.10.2017
-
-Änderung
-Erstfassung
-
-AGS Fundstelle
-2017/7-01
+[^1]: SAR 673.100
+[^2]: SAR 673.221
