@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 390.890"
 title: "Reglement über die Bestattungen in der Gemeinde Riehen"
 lang: "de"
-version: "2025-04-01"
-source: "https://www.lexfind.ch/tolv/251583/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4973"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ RiE 390.890
 
 Reglement über die Bestattungen in der Gemeinde Riehen
 (Bestattungsreglement)
-Vom 6. Juli 2021 (Stand 1. April 2025)
+Vom 6. Juli 2021 (Stand 1. Januar 2026)
 Der Gemeinderat Riehen,
 gestützt auf §§ 8 und 33 des Bestattungsgesetzes (BestG) vom 11. März 2020 1) und § 24 Abs. 3
 lit. e der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002 2),
@@ -736,6 +736,26 @@ eingefügt
 
 KB 22.03.2025
 
+28.10.2025
+
+01.01.2026
+
+Anhang 01
+
+Inhalt geändert
+
+KB 08.11.2025
+
+28.10.2025
+
+01.01.2026
+
+Anhang 04
+
+Inhalt geändert
+
+KB 08.11.2025
+
 7
 
 RiE 390.890
@@ -1013,6 +1033,16 @@ Name und Inhalt geändert
 
 KB 22.03.2025
 
+Anhang 01
+
+28.10.2025
+
+01.01.2026
+
+Inhalt geändert
+
+KB 08.11.2025
+
 Anhang 02
 
 18.03.2025
@@ -1033,43 +1063,60 @@ eingefügt
 
 KB 22.03.2025
 
+Anhang 04
+
+28.10.2025
+
+01.01.2026
+
+Inhalt geändert
+
+KB 08.11.2025
+
 8
 
 Bestattungsreglement
 
 Anhang 1 RiE 390.890
 
-Anhang 1: Gebührentarif für Bestattungen auf dem Gottesacker Riehen 1) 2)
+Anhang 11): Gebührentarif für Bestattungen auf dem Gottesacker Riehen2)
 Reihengräber
 Erdbestattungsreihengrab *)
 
 CHF
 
-1’900.00
+1‘900.00
 
 Kinderreihengrab *)
 
 CHF
 
-1’110.00
+1‘110.00
 
 Urnenreihengrab *)
 
 CHF
 
-1’110.00
+1'110.00
 
 Urnennische, Belegung *)
 
 CHF
 
-1’100.00
+1‘100.00
 
 Abdeckplatte
 
 CHF
 
 195.00
+
+Inschrift bzw. Name im Auftrag der Hinterbliebenen, pro
+Buchstabe (Richtpreis)
+
+CHF
+
+35.00
 
 CHF
 
@@ -1081,13 +1128,15 @@ CHF
 
 165.00
 
-Name, pro Buchstabe
+Inschrift bzw. Name, pro Buchstabe (Richtpreis)
 
 CHF
 
 35.00
 
 Urnennischen
+
+Verzierung gemäss Angebot Steinmetzfirma
 
 Gemeinschaftsgrab
 Aschenbeisetzung im Gemeinschaftsgrab *)
@@ -1107,61 +1156,47 @@ Unausgemauerte Familiengräber inkl. Grabsteinfundament
 
 CHF
 
-7’260.00
+7‘260.00
 
 - Kategorie 2
 
 CHF
 
-10’025.00
+10‘025.00
 
 - Kategorie 3
 
 CHF
 
-12’875.00
+12‘875.00
 
 - Kategorie 1
 
 CHF
 
-10’130.00
+10‘130.00
 
 - Kategorie 2
 
 CHF
 
-11’820.00
+11‘820.00
 
 - Kategorie 3
 
 CHF
 
-18’675.00
-
-- Kategorie 1
-
-CHF
-
-5’645.00
-
-- Kategorie 2
-
-CHF
-
-7’810.00
+18‘675.00
 
 Ausgemauerte Familiengräber
 
-Urnenfamiliengrab
-
-1)
-
-Die mit *) bezeichneten Leistungen der Gemeinde Riehen werden im Rahmen der «unentgeltlichen Bestattung» gemäss Bestattungsreglement unentgeltlich erbracht.
-2)
-Fassung vom 18. März 2025, in Kraft seit dem 1. April 2025 (KB 22.03.2025)
+Fassung vom 28.10.2025, in Kraft seit 1.1.2026 (KB 8.11.2025)
+Die mit *) bezeichneten Leistungen der Gemeinde Riehen werden im Rahmen der «unentgeltlichen
+Bestattung» gemäss § 3 Bestattungsreglement unentgeltlich erbracht.
 3)
 Die Kategorien sind im Anhang 2 festgelegt.
+1)
+2)
 
 1
 
@@ -1169,19 +1204,18 @@ Bestattungsreglement
 
 Anhang 1 RiE 390.890
 
-Inschrift Gemeinschaftsgrab
-Name, pro Buchstabe
+Urnenfamiliengrab
+- Kategorie 1
 
 CHF
 
-35.00
+5‘645.00
 
-Inschrift / Verzierung der Abdeckplatte Urnennische im Auftrag der Hinterbliebenen
-Name, pro Buchstabe
+- Kategorie 2
 
 CHF
 
-35.00
+7‘810.00
 
 CHF
 
@@ -1216,7 +1250,7 @@ CHF
 
 CHF
 
-1’215.00
+1‘215.00
 
 Grabarbeiten für die Beisetzung einer Urne *)
 
@@ -1258,8 +1292,6 @@ CHF
 
 90.00
 
-Verzierung gemäss Angebot Steinmetzfirma
-
 Urnenentnahme
 Urnenentnahme aus Urnennische
 
@@ -1290,13 +1322,13 @@ Herrichten mit Humus vor der erstmaligen Bepflanzung pro m2
 
 CHF
 
-90.00
+108.00
 
 Flächenbepflanzung mit winterharten Dauerpflanzen pro m2
 
 CHF
 
-165.00
+198.00
 
 Grabbesorgungen
 
@@ -1313,67 +1345,67 @@ Erdbestattungsreihengrab
 
 CHF
 
-200.00
+240.00
 
 Urnenreihengrab
 
 CHF
 
-150.00
+180.00
 
 Kinderreihengrab
 
 CHF
 
-150.00
+180.00
 
 Kategorie 1
 
 CHF
 
-390.00
+468.00
 
 Kategorie 2
 
 CHF
 
-500.00
+600.00
 
 Kategorie 3
 
 CHF
 
-640.00
+768.00
 
 Kategorie 1
 
 CHF
 
-390.00
+468.00
 
 Kategorie 2
 
 CHF
 
-500.00
+600.00
 
 Kategorie 3
 
 CHF
 
-640.00
+768.00
 
 Kategorie 1
 
 CHF
 
-390.00
+468.00
 
 Kategorie 2
 
 CHF
 
-500.00
+600.00
 
 Familiengrab unausgemauert
 
@@ -1389,67 +1421,67 @@ Erdbestattungsreihengrab
 
 CHF
 
-65.00
+78.00
 
 Urnenreihengrab
 
 CHF
 
-50.00
+60.00
 
 Kinderreihengrab
 
 CHF
 
-50.00
+60.00
 
 Kategorie 1
 
 CHF
 
-125.00
+150.00
 
 Kategorie 2
 
 CHF
 
-165.00
+198.00
 
 Kategorie 3
 
 CHF
 
-200.00
+240.00
 
 Kategorie 1
 
 CHF
 
-125.00
+150.00
 
 Kategorie 2
 
 CHF
 
-165.00
+198.00
 
 Kategorie 3
 
 CHF
 
-200.00
+240.00
 
 Kategorie 1
 
 CHF
 
-125.00
+150.00
 
 Kategorie 2
 
 CHF
 
-165.00
+198.00
 
 CHF
 
@@ -1741,15 +1773,15 @@ b) Stärke von 3 cm;
 c) Material: «Nero assoluto Granit» mit geflammter und gebürsteter Oberfläche einzuhalten.
 5. Die Beschriftung und Verzierung sind Sache der Hinterbliebenen. Auf Wunsch der Hinterbliebenen kann die Gemeinde die Arbeiten für die Beschriftung und Verzierung gegen Verrechnung in Auftrag geben. Es gelten folgende Vorgaben für die Inschrift und die Verzierung:
 a) Schrift: Kapitale Blockschrift gemäss Vorgaben der Gemeinde Riehen;
-b) Schrifthöhe: 14 mm;
+b) Schrifthöhe: 18 mm;
 c) Zeilen: max. 6 Zeilen (2x Vornamen, Nachname(-n), Jahreszahlen), neben dem Namen
 und dem Geburts- und Sterbedatum sind keine weiteren Zeilen erlaubt;
 d) Gravierte Schriften: Farblos;
 e) Verzierungen: Farblos, im Bereich in der Ecke unten rechts zugelassen, mit Abmessung
-max. 100 x 100 mm;
+max. 100 mm x 100 mm;
 f) Schriftzug und Verzierungen dürfen sich nicht konkurrenzieren, der Schriftzug hat im
 Verhältnis zur Verzierung Vorrang.
 
-1) Fassung vom 18. März 2025, in Kraft seit dem 1. April 2025 (KB 22.03.2025)
+1) Fassung vom 28.10.2025, in Kraft seit 1.1.2026 (KB 8.11.2025)
 
 1
