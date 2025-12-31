@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "311.121"
 title: "Verordnung über die Berufe, Organisationen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2023-10-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.121/versions/3637/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/311.121/versions/3906/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1461"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Berufe, Organisationen und Betriebe im Gesundheitswesen
 
 (VBOB)
 
-Vom 11.11.2009 (Stand 01.10.2023)
+Vom 11.11.2009 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -231,7 +231,9 @@ beschliesst:
 
 ###### § 23 Podologie
 
-<sup>1</sup> Die Bewilligung zur selbstständigen Tätigkeit als Podologin oder Podologe setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über ein eidgenössisches Diplom einer höheren Fachschule oder einen als gleichwertig anerkannten Ausbildungsabschluss ausweist.
+<sup>1</sup> Die Bewilligung zur selbstständigen Tätigkeit als Podologin oder Podologe setzt voraus, dass sich die Gesuchstellerin oder der Gesuchsteller über ein eidgenössisches Fähigkeitszeugnis, ein eidgenössisches Diplom einer höheren Fachschule oder einen als gleichwertig anerkannten Ausbildungsabschluss ausweist. \*
+
+<sup>2</sup> Die Podologin oder der Podologe mit eidgenössischem Fähigkeitszeugnis darf in eigener fachlicher Verantwortung nur Patientinnen und Patienten behandeln, die zu keiner Risikogruppe[^7] gemäss der Organisation Podologie Schweiz (OPS) gehören. \*
 
 ###### § 24 Physiotherapie
 
@@ -367,7 +369,7 @@ dass sie
 - c) Organisationen der Ergotherapie,
 - d) Organisationen der Krankenpflege und Hilfe zu Hause,
 - e) Laboratorien,
-- f) Abgabestellen für Mittel und Gegenstände gemäss Art. 35 Abs. 2 lit. g des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^7],
+- f) Abgabestellen für Mittel und Gegenstände gemäss Art. 35 Abs. 2 lit. g des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^8],
 - g) Transport- und Rettungsunternehmen,
 - h) ambulante ärztliche Einrichtungen gemäss Art. 35 Abs. 2 lit. n KVG,
 - i) \* Institutionen, die medizinische Forschung an Menschen betreiben,
@@ -418,7 +420,7 @@ dass sie
 
 <sup>1</sup> Die Betriebsbewilligung setzt voraus, dass das Laboratorium die in Art. 53 lit. a und c–g sowie Art. 54 KVV genannten Anforderungen erfüllt. Dabei hat es sich über eine fachkundige Leitung und das erforderliche Fachpersonal auszuweisen.
 
-<sup>2</sup> Die Leitung muss die Voraussetzungen gemäss Art. 54 Abs. 3 KVV und Art. 42 der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^8] erfüllen.
+<sup>2</sup> Die Leitung muss die Voraussetzungen gemäss Art. 54 Abs. 3 KVV und Art. 42 der Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^9] erfüllen.
 
 <sup>3</sup> Auf das Erfordernis der Berufsausübungsbewilligung gemäss § 26 Abs. 1 lit. c GesG wird verzichtet.
 
@@ -489,9 +491,11 @@ dass sie
 
 ###### § 45 Stellvertretung in Apotheken; Abdeckung Normalöffnungszeit
 
-<sup>1</sup> Die gesamtverantwortliche Leitungsperson hat mit ihrer Anwesenheit mindestens 60% der allgemein üblichen Öffnungszeit (Normalöffnungszeit) von 44 Stunden pro Woche abzudecken.
+<sup>1</sup> Die gesamtverantwortliche Leitungsperson hat mit ihrer Anwesenheit mindestens 30 % der allgemein üblichen Öffnungszeit (Normalöffnungszeit) von 44 Stunden pro Woche abzudecken. \*
 
-<sup>2</sup> Für die maximal 40%ige Abwesenheit innerhalb dieser Normalöffnungszeit kann sie sich durch eine gemäss § 27 bewilligte Assistentin oder einen Assistenten vertreten lassen.
+<sup>2</sup> Für die maximal 70‑prozentige Abwesenheit innerhalb dieser Normalöffnungszeit kann sie sich durch eine gemäss § 27 bewilligte Assistentin oder einen Assistenten vertreten lassen. \*
+
+<sup>3</sup> Übersteigt die Abwesenheit der gesamtverantwortlichen Leitungsperson 40 % der 44 Stunden Normalöffnungszeit pro Woche, muss eine separate Stellvertreterbewilligung gemäss § 46 eingeholt werden. \*
 
 ###### § 46 Stellvertreterbewilligungen in Apotheken
 
@@ -503,9 +507,9 @@ dass sie
 
 ###### § 47 Stellvertretung in Drogerien; Abdeckung Normalöffnungszeit
 
-<sup>1</sup> Die gesamtverantwortliche Leitungsperson hat mit ihrer Anwesenheit mindestens 60% der allgemein üblichen Öffnungszeit (Normalöffnungszeit) von 44 Stunden pro Woche abzudecken.
+<sup>1</sup> Die gesamtverantwortliche Leitungsperson hat mit ihrer Anwesenheit mindestens 30 % der allgemein üblichen Öffnungszeit (Normalöffnungszeit) von 44 Stunden pro Woche abzudecken. \*
 
-<sup>2</sup> Für die maximal 40%ige Abwesenheit innerhalb dieser Normalöffnungszeit kann sie eine Stellvertretung bezeichnen. Diese hat die Voraussetzungen gemäss § 30 zu erfüllen.
+<sup>2</sup> Für die maximal 70‑prozentige Abwesenheit innerhalb dieser Normalöffnungszeit kann sie eine Stellvertretung bezeichnen. Diese hat die Voraussetzungen gemäss § 30 zu erfüllen. \*
 
 <sup>3</sup> Für eine Öffnungszeit von über 44–60 Stunden pro Woche kann sich die gesamtverantwortliche Leitungsperson durch eine Drogistin oder einen Drogisten mit eidgenössischem Fähigkeitszeugnis und dem zusätzlichen Nachweis von zwei Jahren praktischer Tätigkeit oder dem zusätzlichen Nachweis über die erfolgreiche Absolvierung des Stellvertreterkurses des Schweizerischen Drogistenverbands vertreten lassen. \*
 
@@ -615,7 +619,7 @@ dass sie
 
 <sup>1</sup> Zuständige Behörden gemäss § 21 Abs. 3 GesG sind für
 
-- a) \* den Schutz des Kindeswohls die Kindes- und Erwachsenenschutzbehörde, die Abklärungsstellen gemäss § 32 Abs. 2 und 3 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^9], die Anlaufstelle gegen häusliche Gewalt oder die Kinderschutzgruppen an den Kantonsspitälern Aarau und Baden,
+- a) \* den Schutz des Kindeswohls die Kindes- und Erwachsenenschutzbehörde, die Abklärungsstellen gemäss § 32 Abs. 2 und 3 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 27. Juni 2017[^10], die Anlaufstelle gegen häusliche Gewalt oder die Kinderschutzgruppen an den Kantonsspitälern Aarau und Baden,
 - b) \* den Erwachsenenschutz die Kindes- und Erwachsenenschutzbehörde, die Abklärungsstellen gemäss § 32 Abs. 2 und 3 EG ZGB oder die Anlaufstelle gegen häusliche Gewalt,
 - c) \* die Prüfung einer fürsorgerischen Unterbringung die im Rahmen der Gesetzgebung über die fürsorgerische Unterbringung zur Unterbringung Berechtigten,
 - d) die Anzeigeerstattung für Wahrnehmungen, die auf Verbrechen oder Vergehen schliessen lassen, die Strafverfolgungsbehörden,
@@ -652,7 +656,7 @@ dass sie
 
 <sup>2</sup> Naturheilpraktikerinnen und Naturheilpraktiker haben innert sieben Jahren seit Inkrafttreten der Änderung vom 8. November 2017 die Bewilligungsvoraussetzungen gemäss § 25a zu erfüllen und ein Gesuch um Erteilung einer Berufsausübungsbewilligung einzureichen. \*
 
-<sup>3</sup> Kann eine Naturheilpraktikerin oder ein Naturheilpraktiker am 1. Januar 2025 noch kein eidgenössisches Diplom, aber das Zertifikat oder dessen Beantragung vorweisen, das nach vollständiger Absolvierung sämtlicher Module M1 bis M6[^10] ausgestellt wird, darf sie oder er bis längstens 31. Dezember 2027 tätig sein, ohne die Bewilligungsvoraussetzungen gemäss § 25a zu erfüllen. Dies gilt analog für Personen, die bis zum 1. Januar 2025 direkt zur Abschlussprüfung zugelassen worden sind. \*
+<sup>3</sup> Kann eine Naturheilpraktikerin oder ein Naturheilpraktiker am 1. Januar 2025 noch kein eidgenössisches Diplom, aber das Zertifikat oder dessen Beantragung vorweisen, das nach vollständiger Absolvierung sämtlicher Module M1 bis M6[^11] ausgestellt wird, darf sie oder er bis längstens 31. Dezember 2027 tätig sein, ohne die Bewilligungsvoraussetzungen gemäss § 25a zu erfüllen. Dies gilt analog für Personen, die bis zum 1. Januar 2025 direkt zur Abschlussprüfung zugelassen worden sind. \*
 
 ###### § 63 Publikation und Inkrafttreten
 
@@ -762,6 +766,13 @@ Dr. Grünenfelder
 | 06.09.2023 | 01.10.2023 | § 33 Abs. 2, lit. b) | aufgehoben | 2023/08-01 |
 | 06.09.2023 | 01.10.2023 | § 62b Abs. 2 | geändert | 2023/08-01 |
 | 06.09.2023 | 01.10.2023 | § 62b Abs. 3 | eingefügt | 2023/08-01 |
+| 26.11.2025 | 01.01.2026 | § 23 Abs. 1 | geändert | 2025/08-22 |
+| 26.11.2025 | 01.01.2026 | § 23 Abs. 2 | eingefügt | 2025/08-22 |
+| 26.11.2025 | 01.01.2026 | § 45 Abs. 1 | geändert | 2025/08-22 |
+| 26.11.2025 | 01.01.2026 | § 45 Abs. 2 | geändert | 2025/08-22 |
+| 26.11.2025 | 01.01.2026 | § 45 Abs. 3 | eingefügt | 2025/08-22 |
+| 26.11.2025 | 01.01.2026 | § 47 Abs. 1 | geändert | 2025/08-22 |
+| 26.11.2025 | 01.01.2026 | § 47 Abs. 2 | geändert | 2025/08-22 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -791,6 +802,8 @@ Dr. Grünenfelder
 | § 10 Abs. 4 | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
 | § 11 | 08.11.2017 | 01.01.2018 | aufgehoben | 2017/9-25 |
 | § 19 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
+| § 23 Abs. 1 | 26.11.2025 | 01.01.2026 | geändert | 2025/08-22 |
+| § 23 Abs. 2 | 26.11.2025 | 01.01.2026 | eingefügt | 2025/08-22 |
 | § 25 Abs. 1 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 25 Abs. 1, lit. a) | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
 | § 25 Abs. 1, lit. b) | 25.06.2014 | 01.09.2014 | aufgehoben | 2014/4-07 |
@@ -836,6 +849,11 @@ Dr. Grünenfelder
 | § 43b | 25.06.2014 | 01.09.2014 | eingefügt | 2014/4-07 |
 | § 43c | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
 | § 43d | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
+| § 45 Abs. 1 | 26.11.2025 | 01.01.2026 | geändert | 2025/08-22 |
+| § 45 Abs. 2 | 26.11.2025 | 01.01.2026 | geändert | 2025/08-22 |
+| § 45 Abs. 3 | 26.11.2025 | 01.01.2026 | eingefügt | 2025/08-22 |
+| § 47 Abs. 1 | 26.11.2025 | 01.01.2026 | geändert | 2025/08-22 |
+| § 47 Abs. 2 | 26.11.2025 | 01.01.2026 | geändert | 2025/08-22 |
 | § 47 Abs. 3 | 25.06.2014 | 01.09.2014 | geändert | 2014/4-07 |
 | § 49 Abs. 1 | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
 | § 49 Abs. 2 | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
@@ -857,10 +875,11 @@ Dr. Grünenfelder
 [^1]: SAR 301.100
 [^2]: SR 811.11
 [^3]: SR 935.81
-[^4]: Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (BGMD) vom 14. Dezember 2012 (SR 935.01)
-[^5]: Verordnung über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (VMD) vom 26. Juni 2013 (SR 935.011)
+[^4]: Bundesgesetz über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und ‑erbringern in reglementierten Berufen (BGMD) vom 14. Dezember 2012 (SR 935.01)
+[^5]: Verordnung über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und ‑erbringern in reglementierten Berufen (VMD) vom 26. Juni 2013 (SR 935.011)
 [^6]: SR 832.102
-[^7]: SR 832.10
-[^8]: SR 832.112.31
-[^9]: SAR 210.300
-[^10]: http://www.oda-am.ch/de/module
+[^7]: Definition Risikogruppen - Schweizerischer Podologen-Verband SPV https://podologie.swiss/podologie/1x1-der-podologie/definition-risikogruppen/
+[^8]: SR 832.10
+[^9]: SR 832.112.31
+[^10]: SAR 210.300
+[^11]: http://www.oda-am.ch/de/module
