@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/431"
 title: "Ordinanza della SEFRI del 13 agosto 2024 sulla formazione professionale di base Assistente di manutenzione per veicoli a due ruote CFP"
 lang: "it"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/431/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2024-431-20241001-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/431/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2024-431-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base Assistente di manutenzione per veicoli a due ruote CFP
 
-del 13 agosto 2024 (Stato 1° ottobre 2024)
+del 13 agosto 2024 (Stato 1° gennaio 2026)
 
 | 46108 | Assistente di manutenzione per veicoli a due ruote CFP Zweirad-Assistentin EBA / Zweirad-Assistent EBA Assistante en maintenance des deux-roues AFP / <br>Assistant en maintenance des deux-roues AFP |
 |---|---|
@@ -125,7 +125,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^5] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^6].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale nella variante standard del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -153,7 +153,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione<sup>[^6]</sup> della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione<sup>[^7]</sup> della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -255,7 +255,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1 | Controllo e manutenzione di veicoli a due ruote;<br>Sostituzione e modifica di componenti di veicoli a due ruote | 80 % |
 | 2 | Supporto ai processi operativi | 20 % |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -373,5 +373,7 @@ Essa svolge in particolare i compiti seguenti:
 [^3]: RS 822.115
 [^4]: RS 741.51
 [^5]: RS 412.101.241
-[^6]: Il piano del 13 agosto 2024 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^7]: RS 412.101.241
+[^6]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^7]: Il piano del 13 agosto 2024 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^8]: RS 412.101.241
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
