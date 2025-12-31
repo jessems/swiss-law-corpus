@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2001-443-20250701-it-xml-1.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2001-443-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>dell’Istituto svizzero per gli agenti terapeutici<br>concernente l’emanazione della farmacopea <br>e il riconoscimento di altre farmacopee<sup>[^1]</sup>
 
-del 9 novembre 2001 (Stato 1° luglio 2025)
+del 9 novembre 2001 (Stato 1° gennaio 2026)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 
@@ -25,19 +25,10 @@ ordina:
 
 Per farmacopea si intendono:
 
-- a.
-  Pharmacopoea*Europaea,* 11<sup>a</sup> edizione[^7] (Ph. Eur. 11), del novembre 2021, così come i supplementi seguenti:
-  - 1. supplemento 11.1 del marzo 2022,
-  - 2. supplemento 11.2 del giugno 2022,
-  - 3. supplemento 11.3 del novembre 2022,
-  - 4. supplemento 11.4 del marzo 2023,
-  - 5. supplemento 11.5 del giugno 2023,
-  - 6. supplemento 11.6 del novembre 2023,
-  - 7. supplemento 11.7 del marzo 2024,
-  - 8. supplemento 11.8 del giugno 2024;
-- b.[^8] *Pharmacopoea Helvetica*, 12<sup>a</sup> edizione[^9] (Ph. Helv. 12), dell’agosto 2022 e la modifica urgente dei capitoli 20.1.A.2, 20.1.B, 20.2.A.2, 20.2.B, 20.3.A.2, 20.3.B, 21.1.A.2 e 21.1.B della *Pharmacopoea Helvetica* dell’aprile 2025.
+- a.[^7] Pharmacopoea*Europaea,* 12<sup>a</sup> edizione[^8], numero 12.1 (Ph. Eur. 12.1), del novembre 2024;
+- b.[^9] *Pharmacopoea Helvetica*, 12<sup>a</sup> edizione[^10] (Ph. Helv. 12), dell’agosto 2022 e la modifica urgente dei capitoli 20.1.A.2, 20.1.B, 20.2.A.2, 20.2.B, 20.3.A.2, 20.3.B, 21.1.A.2 e 21.1.B della *Pharmacopoea Helvetica* dell’aprile 2025.
 
-###### Art. 1a[^10] Farmacopee riconosciute
+###### Art. 1a[^11] Farmacopee riconosciute
 
 Le farmacopee designate nell’allegato della presente ordinanza o le loro parti specialmente designate sono riconosciute dall’Istituto.
 
@@ -53,9 +44,9 @@ Allegato
 
 Sono riconosciute come farmacopee o loro parti specialmente designate:
 
-- a. *dalla Germania:* Homöopathisches Arzneibuch 2017 (HAB 2017), edizione ufficiale, pubblicata dal Ministero federale tedesco per la salute e la sicurezza[^11];
-- b. *dalla Francia:* Pharmacopée Française, 11<sup>e</sup> édition (Ph.F.) nella versione del luglio 2017, pubblicata dall’Agence nationale de sécurité du médicament et des produits de santé (ansm), sezione «Préparations homéopathiques»[^12];
-- c. *dalla Gran Bretagna:* British Homoeopathic Pharmacopoeia 1999 (B.Hom.P), pubblicata dalla British Association of Homoeopathic Manufacturers (BAHM) e prodotta dall’Association’s Scientific Committee; prescrizione di fabbricazione Br. 11[^13].
+- a. *dalla Germania:* Homöopathisches Arzneibuch 2017 (HAB 2017), edizione ufficiale, pubblicata dal Ministero federale tedesco per la salute e la sicurezza[^12];
+- b. *dalla Francia:* Pharmacopée Française, 11<sup>e</sup> édition (Ph.F.) nella versione del luglio 2017, pubblicata dall’Agence nationale de sécurité du médicament et des produits de santé (ansm), sezione «Préparations homéopathiques»[^13];
+- c. *dalla Gran Bretagna:* British Homoeopathic Pharmacopoeia 1999 (B.Hom.P), pubblicata dalla British Association of Homoeopathic Manufacturers (BAHM) e prodotta dall’Association’s Scientific Committee; prescrizione di fabbricazione Br. 11[^14].
 
 [^1]: Nuovo testo giusta l’all. 7 cifra I dell’O del 22 giu. 2006 sui medicamenti complementari e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 [^2]: RS 812.21
@@ -63,10 +54,11 @@ Sono riconosciute come farmacopee o loro parti specialmente designate:
 [^4]: [RU 2001 3025. RU 2018 3577 all. 6 cifra I n. 3]
 [^5]: Nuovo testo giusta l’all. 7 cifra I dell’O del 22 giu. 2006 sui medicamenti complementari e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 [^6]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 14 mar. 2025, in vigore dal 1° lug. 2025 (RU 2025 186).
-[^7]: La versione originale della Pharmacopoea Europaea è edita dal Consiglio d’Europa. L’edizione originale francese può essere ottenuta presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch , alle condizioni previste dall’ordinanza del 19 nov. 2014 sugli emolumenti per le pubblicazioni (OEm-Pub; RS 172.041.11). Fino alla pubblicazione della versione tedesca, le bozze di singoli testi in lingua tedesca sono ottenibili presso la divisione della Farmacopea dell’Istituto svizzero per gli agenti terapeutici (Swissmedic).
-[^8]: Nuovo testo giusta la cifra I dell’O dell’Istituto del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 301).
-[^9]: La Pharmacopoea Helvetica è edita da Swissmedic. Può essere consultata all’indirizzo Internet www.phhelv.ch o ottenuta presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch, alle condizioni previste dall’OEm‑Pub.
-[^10]: Introdotto dall’all. 7 cifra I dell’O del 22 giu. 2006 sui medicamenti complementari e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
-[^11]: Questa farmacopea può essere ottenuta presso Deutscher Apotheker Verlag, Stoccarda all’indirizzo www.dav-buchhandlung.de o presso Govi-Verlag – Pharmazeutischer Verlag GmbH, Eschborn all’indirizzo www.govi.de
-[^12]: Questa farmacopea può essere scaricata gratuitamente dal sito dell’ansm all’indirizzo https://ansm.sante.fr/Mediatheque/Publications/Pharmacopee-francaise-Plan-Preambule-index
-[^13]: Questa farmacopea può essere ottenuta presso British Association of Homeopathic Manufacturers, The Old Vicarage, 65 Church Street, Langham, Rutland LEI57JE, Gran Bretagna, numero ISBN 0-9521708-1-7.
+[^7]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2025 598).
+[^8]: La versione originale della Pharmacopoea Europaea è edita dal Consiglio d’Europa. L’edizione originale francese può essere ottenuta presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch , alle condizioni previste dall’ordinanza del 19 nov. 2014 sugli emolumenti per le pubblicazioni (OEm-Pub; RS 172.041.11). Fino alla pubblicazione della versione tedesca, le bozze di singoli testi in lingua tedesca sono ottenibili presso la divisione della Farmacopea dell’Istituto svizzero per gli agenti terapeutici (Swissmedic).
+[^9]: Nuovo testo giusta la cifra I dell’O dell’Istituto del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 301).
+[^10]: La Pharmacopoea Helvetica è edita da Swissmedic. Può essere consultata all’indirizzo Internet www.phhelv.ch o ottenuta presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch, alle condizioni previste dall’OEm‑Pub.
+[^11]: Introdotto dall’all. 7 cifra I dell’O del 22 giu. 2006 sui medicamenti complementari e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
+[^12]: Questa farmacopea può essere ottenuta presso Deutscher Apotheker Verlag, Stoccarda all’indirizzo www.dav-buchhandlung.de o presso Govi-Verlag – Pharmazeutischer Verlag GmbH, Eschborn all’indirizzo www.govi.de
+[^13]: Questa farmacopea può essere scaricata gratuitamente dal sito dell’ansm all’indirizzo https://ansm.sante.fr/Mediatheque/Publications/Pharmacopee-francaise-Plan-Preambule-index
+[^14]: Questa farmacopea può essere ottenuta presso British Association of Homeopathic Manufacturers, The Old Vicarage, 65 Church Street, Langham, Rutland LEI57JE, Gran Bretagna, numero ISBN 0-9521708-1-7.
