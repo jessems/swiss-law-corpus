@@ -3,114 +3,68 @@ jurisdiction: "LU"
 number: "267"
 title: "Kantonsratsbeschluss über die Zahl und den Beschäftigungsgrad der Mitglieder des Kantonsgerichtes"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/184696/de"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/267/versions/4720/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10452"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 267
-Kantonsratsbeschluss
-über die Zahl und den Beschäftigungsgrad
-der Mitglieder des Kantonsgerichtes
-vom 14. Mai 2012 (Stand 1. Juni 2013)
+267
+
+Kantonsratsbeschluss<br>über die Zahl und den Beschäftigungsgrad der Mitglieder des Kantonsgerichtes
+
+vom 14.05.2012 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons Luzern,
-gestützt auf § 14 Absatz 2 des Justizgesetzes vom 10. Mai 20101,
-nach Einsicht in die Botschaft des Regierungsrates vom 6. Dezember 2011 2,
+
+gestützt auf § 14 Absatz 2 des Justizgesetzes vom 10. Mai 2010[^1],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 6. Dezember 2011[^2],
+
 beschliesst:
 
-§ 1
+###### § 1 Zahl und Beschäftigungsgrad der Richterinnen und Richter
 
-Zahl und Beschäftigungsgrad der Richterinnen und Richter
-Die Zahl und der Beschäftigungsgrad der Richterinnen und Richter des Kantonsgerichtes wird wie folgt festgesetzt:
-a.
-17 vollamtliche Richterinnen und Richter,
-b.
-7 hauptamtliche Richterinnen und Richter mit einem Beschäftigungsgrad von je
-50 Prozent,
-c.
-10–20 Ersatzrichterinnen und -richter,
-d.
-20–25 Fachrichterinnen und -richter.
-1
+<sup>1</sup> Die Zahl und der Beschäftigungsgrad der Richterinnen und Richter des Kantonsgerichtes werden wie folgt festgesetzt: \*
 
-§ 2
+- a. \* 20 vollamtliche Richterinnen und Richter,
+- b. \* 9 hauptamtliche Richterinnen und Richter mit einem Beschäftigungsgrad von je 50 Prozent,
+- c. 10–20 Ersatzrichterinnen und -richter,
+- d. 20–25 Fachrichterinnen und -richter.
 
-Aufhebung von Erlassen
-Die folgenden Erlasse werden aufgehoben:
-a.
-Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richter und
-Richterinnen sowie über die Zahl der Ersatzrichter und -richterinnen des Verwaltungsgerichts vom 25. Juni 19963,
-b.
-der Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richterinnen und Richter sowie die Zahl der Ersatzrichterinnen und -richter des Obergerichts vom 29. November 20044.
-1
+###### § 2 Aufhebung von Erlassen
 
-1
-2
-3
-4
+<sup>1</sup> Die folgenden Erlasse werden aufgehoben:
 
-*
+- a. Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richter und Richterinnen sowie über die Zahl der Ersatzrichter und -richterinnen des Verwaltungsgerichts vom 25. Juni 1996[^3],
+- b. der Grossratsbeschluss über die Zahl und den Beschäftigungsgrad der Richterinnen und Richter sowie die Zahl der Ersatzrichterinnen und -richter des Obergerichts vom 29. November 2004[^4].
 
-SRL Nr. 260
-KR 2012 213
-G 1996 181 (SRL Nr. 42)
-G 2004 550 (SRL Nr. 267)
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+###### § 3 Inkrafttreten
+
+<sup>1</sup> Der Beschluss tritt zusammen mit dem Gesetz über die Schaffung des Kantonsgerichtes[^5] am 1. Juni 2013 in Kraft. Er ist zu veröffentlichen.
 
 K 2012 1529 | G 2012 203
 
-2
+# Änderungstabelle - nach Paragraf
 
-Nr. 267
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 14.05.2012 | 01.06.2013 | Erstfassung | K 2012 1529 \| G 2012 203 |
+| § 1 Abs. 1 | 20.10.2025 | 01.01.2026 | geändert | G 2026-011 |
+| § 1 Abs. 1, a. | 20.10.2025 | 01.01.2026 | geändert | G 2026-011 |
+| § 1 Abs. 1, b. | 20.10.2025 | 01.01.2026 | geändert | G 2026-011 |
 
-§ 3
+# Änderungstabelle - nach Beschlussdatum
 
-Inkrafttreten
-Der Beschluss tritt zusammen mit dem Gesetz über die Schaffung des Kantonsgerichtes5 am 1. Juni 2013 in Kraft. Er ist zu veröffentlichen.
-1
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 14.05.2012 | 01.06.2013 | Erlass | Erstfassung | K 2012 1529 \| G 2012 203 |
+| 20.10.2025 | 01.01.2026 | § 1 Abs. 1 | geändert | G 2026-011 |
+| 20.10.2025 | 01.01.2026 | § 1 Abs. 1, a. | geändert | G 2026-011 |
+| 20.10.2025 | 01.01.2026 | § 1 Abs. 1, b. | geändert | G 2026-011 |
 
-5
-
-G 2012 189
-
-Nr. 267
-
-3
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-14.05.2012
-
-Inkrafttreten
-01.06.2013
-
-Änderung
-Erstfassung
-
-Fundstelle G
-K 2012 1529 | G 2012 203
-
-4
-
-Nr. 267
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-14.05.2012
-
-Inkrafttreten
-01.06.2013
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Fundstelle G
-K 2012 1529 | G 2012 203
+[^1]: SRL Nr. 260
+[^2]: KR 2012 213
+[^3]: G 1996 181 (SRL Nr. 42)
+[^4]: G 2004 550 (SRL Nr. 267)
+[^5]: G 2012 189
