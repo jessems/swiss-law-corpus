@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "711.70"
 title: "Gesetz über die Strassenverkehrsabgaben"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/238139/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13810"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über die Strassenverkehrsabgaben
-vom 5. Januar 1978 (Stand 1. Januar 2018)
+vom 5. Januar 1978 (Stand 1. Januar 2026)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 5. April 19771 Kenntnis genommen
@@ -40,9 +40,8 @@ Art. 2
 
 Zuständigkeit
 
-Die für die Prüfung von Führern und Fahrzeugen zuständige Behörde trifft die in
-diesem Gesetz vorgesehenen Verfügungen, soweit keine andere Behörde zuständig
-erklärt wird.
+Die für die Prüfung von Fahrzeugführenden und Fahrzeugen zuständige Behörde
+trifft die in diesem Gesetz vorgesehenen Verfügungen, soweit keine andere Behörde zuständig erklärt wird.*
 1
 
 1
@@ -81,7 +80,7 @@ Art. 4
 
 Steuersubjekt
 
-Steuerpflichtig ist der Fahrzeughalter.
+Steuerpflichtig ist die Fahrzeughalterin oder der Fahrzeughalter.*
 
 Art. 5*
 
@@ -91,9 +90,9 @@ Von der Steuer sind befreit:
 a) der Bund und seine Anstalten, soweit das Bundesrecht es vorschreibt;6
 b) der Kanton und die Gemeinden für Fahrzeuge, die ausschliesslich der Feuerwehr, den Polizeikräften, dem Strassenunterhalt oder dem Krankentransport
 dienen;
-c)* Halter von Raupenfahrzeugen, die ausschliesslich im Pistendienst verwendet
-werden;
-d) Postautohalter und Verkehrsunternehmen, soweit ihre Fahrzeuge dem fahrplanmässigen Linienverkehr dienen.
+c)* Halterinnen oder Halter von Raupenfahrzeugen, die ausschliesslich im Pistendienst verwendet werden;
+d)* Postautohalterinnen oder -halter und Verkehrsunternehmen, soweit ihre
+Fahrzeuge dem fahrplanmässigen Linienverkehr dienen.
 1
 
 Art. 6
@@ -166,47 +165,57 @@ Die Steuer ist für ein Kalenderjahr im voraus geschuldet.
 
 Art. 10
 
-Steuerbemessungsgrundlage und Steuereinheit
+Steuerbemessungsgrundlage*
 
+Die Steuer für Personenwagen und Motorräder wird nach dem Gesamtgewicht9
+und der Leistung des Fahrzeugs bemessen.*
 1
 
-Die Steuer wird nach dem Gesamtgewicht9 des Fahrzeugs bemessen.
+Für die übrigen Motorfahrzeuge und die Motorfahrzeuganhänger wird die
+Steuer nach dem Gesamtgewicht des Fahrzeugs bemessen.*
+1bis
 
 2
 
-Sie wird je Kilogramm berechnet.
+…*
 
 3
 
-Auf Fahrzeugen mit Händlerschild wird eine einheitliche Steuer erhoben.
-
-Art. 11*
-
-Steuersatz
-a) im Allgemeinen
-
-Für leichte Motorwagen10 beträgt die einfache Steuer Fr. 260.– je tausend Kilogramm Gesamtgewicht.
-1
+Auf Fahrzeuge mit Händlerschild wird eine einheitliche Steuer erhoben.*
 
 7
 8
 9
-10
 
 sGS 732.1.
 Art. 105 Abs. 2 des eidg Strassenverkehrsgesetzes vom 19. Dezember 1958, SR 741.01.
 Art. 7 Abs. 4 eidgV über die technischen Anforderungen an Strassenfahrzeuge vom 19. Juni
 1995, SR 741.41.
-Gesamtgewicht von nicht mehr als 3500 kg.
 
 3
 
 711.70
+Art. 11*
+
+Steuersatz
+a) im Allgemeinen
+
+Für Personenwagen und Motorräder beträgt die einfache Steuer Fr. 182.– je tausend Kilogramm Gesamtgewicht und Fr. 1.27 je Kilowatt Leistung.*
+1
+
+Für leichte Motorwagen10, die keine Personenwagen sind, beträgt die einfache
+Steuer Fr. 260.– je tausend Kilogramm Gesamtgewicht.*
+1bis
+
 Für die übrigen Motorfahrzeuge und für Motorfahrzeuganhänger beträgt die einfache Steuer:
 a) Fr. 270.– für die ersten tausend Kilogramm Gesamtgewicht;
 b) jeweils 88 Prozent der vorangehenden für die folgenden tausend Kilogramm
 Gesamtgewicht.
 2
+
+Die Steuersätze nach dieser Bestimmung basieren auf dem Preisstand vom 1. Januar 2026. Der Kantonsrat kann die Steuersätze im Rahmen der Genehmigung des
+Strassenbauprogramms an die Teuerung nach dem Landesindex der Konsumentenpreise anpassen.*
+3
 
 Art. 12*
 
@@ -228,54 +237,48 @@ Die Regierung legt die Höhe der Steuerermässigung nach Abs. 1 Bst e dieser Bes
 
 Art. 12bis*
 
-bbis) emissionsarme Fahrzeuge
+bbis) energieeffiziente Fahrzeuge*
 
-Für leichte Motorwagen, die bei ihrer ersten Inverkehrsetzung im Kanton
-St.Gallen nach den bundesrechtlichen Vorschriften11 der besten ökologischen Kategorie zugehören, wird die einfache Steuer im Jahr der ersten Inverkehrsetzung
-und in den drei folgenden Jahren erlassen. Ausgenommen sind Dieselfahrzeuge
-ohne wirkungsvollen Partikelfilter.
+Für Personenwagen gilt ein Bonus-/Malussystem mit folgenden Leitlinien:*
+a)* für Personenwagen der besten Energieeffizienz-Kategorien11 wird ein Bonus
+von 0 bis 50 Prozent der einfachen Steuer gewährt;
 1
 
-Für Fahrzeuge, die in einem anderen Kanton oder im Ausland erstmals in Verkehr gesetzt wurden und innerhalb der Frist nach Abs. 1 dieser Bestimmung im
-Kanton St.Gallen besteuert werden, wird die einfache Steuer ab Beginn der Steuerpflicht im Kanton St.Gallen für den Rest dieser Frist erlassen.
-2
-
-Die Regierung regelt die Umsetzung durch Verordnung. Sie regelt Ausnahmen
-für Fahrzeuge, die einen bestimmten Emissionsgrenzwert überschreiten.
-3
-
-Art. 12ter*
-
-bter) Elektrofahrzeuge
-
-Für Elektrofahrzeuge mit eingebautem Stromspeicher wird die einfache Steuer
-im Jahr der ersten Inverkehrsetzung und in den drei folgenden Jahren erlassen.
-1
-
+10
 11
 
 4
 
-Vgl. Anhang der eidg Energieverordnung vom 7. Dezember 1998, SR 730.01.
+Gesamtgewicht von nicht mehr als 3500 kg.
+Siehe Anhang 4.1 der eidg Energieeffizienzverordnung vom 1. November 2017, SR 730.02.
 
 711.70
-Für Fahrzeuge, die in einem anderen Kanton oder im Ausland erstmals in Verkehr gesetzt wurden und innerhalb der Frist nach Abs. 1 dieser Bestimmung im
-Kanton St.Gallen besteuert werden, wird die einfache Steuer ab Beginn der Steuerpflicht im Kanton St.Gallen für den Rest dieser Frist erlassen.
+b)* für Personenwagen der schlechtesten Energieeffizienz-Kategorien wird ein
+Malus von 0 bis 50 Prozent der einfachen Steuer erhoben;
+c)* Bonus und Malus können befristet werden;
+d)* für die Zugehörigkeit eines Personenwagens zu einer Energieeffizienz-Kategorie ist der Zeitpunkt der ersten Inverkehrsetzung massgebend.
+Bei anderen Fahrzeugkategorien werden Fahrzeuge, die beim Betrieb kein CO₂
+ausstossen, mit einem Bonus von höchstens 25 Prozent der einfachen oder allenfalls ermässigten Steuer gefördert. Der Bonus kann zeitlich befristet werden.*
 2
 
+Beim Bonus-/Malussystem nach Abs. 1 und 2 dieser Bestimmung wird eine Ertragsneutralität angestrebt, indem sich die Steuerausfälle durch Bonus und die
+Steuermehreinnahmen durch Malus insgesamt ausgleichen.*
+2bis
+
+Die Regierung regelt die Umsetzung durch Verordnung. Sie:*
+a)* überprüft das Bonus-/Malussystem periodisch auf:
+1. Einhaltung der Ertragsneutralität;
+2. die Angemessenheit im Vergleich zur Besteuerung des Bundes und vor
+dem Hintergrund der technologischen Entwickung;
+b)* passt die Verordnung im Bedarfsfall unter Einhaltung der Leitlinien nach
+Abs. 1 und 2 dieser Bestimmung an.
 3
 
-Ab dem vierten Betriebsjahr beträgt die einfache Steuer die Hälfte.
+Art. 12ter*
 
-Art. 12quater* bquater) gasbetriebene Fahrzeuge
-Für gasbetriebene Fahrzeuge wird die einfache Steuer im Jahr der ersten Inverkehrsetzung und in den drei folgenden Jahren erlassen, sofern sie den von der Regierung gemäss Art. 12bis Abs. 3 dieses Erlasses festgesetzten Emissionsgrenzwert
-um höchstens zehn Prozent überschreiten.
-1
+…
 
-Für Fahrzeuge, die in einem anderen Kanton oder im Ausland erstmals in Verkehr gesetzt wurden und innerhalb der Frist nach Abs. 1 dieser Bestimmung im
-Kanton St.Gallen besteuert werden, wird die einfache Steuer ab Beginn der Steuerpflicht im Kanton St.Gallen für den Rest dieser Frist erlassen.
-2
-
+Art. 12quater* …
 Art. 13
 
 c) Fahrzeuge mit Wechselschild
@@ -300,6 +303,16 @@ Die einfache Steuer für Motorwagen mit Händlerschild beträgt Fr. 650.–, fü
 andere Fahrzeugarten die Hälfte.
 1
 
+12
+13
+
+Art. 13 der eidg Verkehrsversicherungsverordnung vom 20. November 1959, SR 741.31.
+Art. 67 des eidg Strassenverkehrsgesetzes vom 19. Dezember 1958, SR 741.01 und Art. 9 eidg
+Verkehrsversicherungsverordnung vom 20. November 1959, SR 741.31.
+
+5
+
+711.70
 Art. 16*
 
 Steuerfuss
@@ -313,16 +326,6 @@ Die Festsetzung richtet sich nach dem im Strassenbauprogramm vorgesehenen
 Rahmenkredit.
 2
 
-12
-13
-
-Art. 13 der eidg Verkehrsversicherungsverordnung vom 20. November 1959, SR 741.31.
-Art. 67 des eidg Strassenverkehrsgesetzes vom 19. Dezember 1958, SR 741.01 und Art. 9 eidg
-Verkehrsversicherungsverordnung vom 20. November 1959, SR 741.31.
-
-5
-
-711.70
 Eine Abweichung vom im Strassenbauprogramm vorgesehenen Steuerfuss vor
 Ablauf des Strassenbauprogramms bedarf der Zustimmung der Mehrheit der Mitglieder des Kantonsrates.
 3
@@ -378,6 +381,9 @@ Steuerobjekt
 Der Kanton erhebt eine Steuer für Motorfahrräder, die im Kanton St.Gallen ihren Standort haben.
 1
 
+6
+
+711.70
 2
 
 Die Motorfahrräder des Bundes sind steuerfrei.14
@@ -387,16 +393,9 @@ Art. 21
 Steuersubjekt
 
 Steuerpflichtig ist, wer im Zeitpunkt, in dem das Kontrollschild ausgegeben wird,
-als Halter des Motorfahrrades gilt.
+als Halterin oder Halter des Motorfahrrades gilt.*
 1
 
-14
-
-6
-
-Art. 105 Abs. 4 des eidg Strassenverkehrsgesetzes vom 19. Dezember 1958, SR 741.01.
-
-711.70
 Art. 22*
 
 Jahressteuer
@@ -448,6 +447,14 @@ Die einzelne Gebühr muss in einem angemessenen Verhältnis zu den Kosten einer 
 
 Die Regierung regelt die Gebührenansätze im Rahmen dieser Vorschrift.*
 
+14
+
+Art. 105 Abs. 4 des eidg Strassenverkehrsgesetzes vom 19. Dezember 1958, SR 741.01.
+
+7
+
+711.70
+
 IIIbis. Einsprache*
 Art. 27bis*
 
@@ -461,13 +468,6 @@ b) Verfügungen über Strassenverkehrsgebühren15, wenn die Hauptsache nicht
 angefochten wird.
 1
 
-15
-
-VGT, sGS 718.1.
-
-7
-
-711.70
 Das Einspracheverfahren ist unentgeltlich. Vorbehalten bleibt die Kostenauflage
 bei missbräuchlicher Einspracheerhebung.
 2
@@ -501,11 +501,13 @@ Für Fahrzeuge, die bis zu drei Jahre vor Vollzugsbeginn dieses Erlasses erstmal
 Verkehr gesetzt wurden und zu diesem Zeitpunkt die Voraussetzungen für eine
 Steuerermässigung nach Art. 12bis, Art. 12ter und Art. 12quater dieses Erlasses erfüllt haben, wird die einfache Steuer für den Rest der Frist nach diesen Bestimmungen erlassen.
 
+15
 16
 17
 
 8
 
+VGT, sGS 718.1.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 44–23.
 
@@ -515,22 +517,219 @@ nGS 44–23.
 Bestimmung
 Erlass
 Art. 1
+Art. 2, Abs. 1
 Art. 3
+Art. 4, Abs. 1
 Art. 5
 Art. 5, Abs. 1, c)
+Art. 5, Abs. 1, c)
+Art. 5, Abs. 1, d)
 Art. 7
 Art. 7, Abs. 2
 Art. 7, Abs. 4
+Art. 10
+Art. 10, Abs. 1
+Art. 10, Abs. 1bis
+Art. 10, Abs. 2
+Art. 10, Abs. 3
 Art. 11
+Art. 11, Abs. 1
+Art. 11, Abs. 1bis
+Art. 11, Abs. 3
 Art. 12
 Art. 12bis
+Art. 12bis
+Art. 12bis, Abs. 1
+Art. 12bis, Abs. 1, a)
+Art. 12bis, Abs. 1, b)
+Art. 12bis, Abs. 1, c)
+Art. 12bis, Abs. 1, d)
+Art. 12bis, Abs. 2
+Art. 12bis, Abs. 2bis
+Art. 12bis, Abs. 3
+Art. 12bis, Abs. 3, a)
+Art. 12bis, Abs. 3, b)
+Art. 12ter
 Art. 12ter
 Art. 12quater
+Art. 12quater
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+
+nGS-Fundstelle
+13-89
+43–38
+2025-004
+39–44
+2025-004
+39–44
+2017-067
+2025-004
+2025-004
+44–23
+23–81
+25–89
+2025-004
+
+Erlassdatum
+05.01.1978
+23.09.2007
+28.01.2025
+08.01.2004
+28.01.2025
+08.01.2004
+15.08.2017
+28.01.2025
+28.01.2025
+18.11.2008
+12.06.1988
+08.11.1990
+28.01.2025
+
+Vollzugsbeginn
+01.01.1979
+keine Angabe
+01.01.2026
+keine Angabe
+01.01.2026
+keine Angabe
+01.01.2018
+01.01.2026
+01.01.2026
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2026
+
+2025-004
+2025-004
+2025-004
+2025-004
+36–87
+2025-004
+2025-004
+2025-004
+47–23
+44–23
+2025-004
+
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+08.11.2001
+28.01.2025
+28.01.2025
+28.01.2025
+29.11.2011
+18.11.2008
+28.01.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+keine Angabe
+01.01.2026
+01.01.2026
+01.01.2026
+keine Angabe
+keine Angabe
+01.01.2026
+
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+44–23
+2025-004
+44–23
+2025-004
+
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+18.11.2008
+28.01.2025
+18.11.2008
+28.01.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+keine Angabe
+01.01.2026
+keine Angabe
+01.01.2026
+
+9
+
+711.70
+Bestimmung
 Art. 15
 Art. 16
 Art. 17
 Art. 17bis
 Art. 20
+Art. 21, Abs. 1
 Art. 22
 Art. 23
 Art. 24
@@ -545,23 +744,11 @@ Art. 27quater
 Art. 27quinquies
 
 Änderungstyp
-Grunderlass
 geändert
 geändert
 geändert
 eingefügt
 geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 aufgehoben
@@ -577,24 +764,12 @@ aufgehoben
 aufgehoben
 
 nGS-Fundstelle
-13-89
-43–38
-39–44
-39–44
-2017-067
-44–23
-23–81
-25–89
-36–87
-47–23
-44–23
-44–23
-44–23
 34–113
 44–23
 42–55
 42–55
 39–44
+2025-004
 25–89
 25–89
 47–23
@@ -609,24 +784,12 @@ nGS-Fundstelle
 43–38
 
 Erlassdatum
-05.01.1978
-23.09.2007
-08.01.2004
-08.01.2004
-15.08.2017
-18.11.2008
-12.06.1988
-08.11.1990
-08.11.2001
-29.11.2011
-18.11.2008
-18.11.2008
-18.11.2008
 01.04.1999
 18.11.2008
 23.01.2007
 23.01.2007
 08.01.2004
+28.01.2025
 08.11.1990
 08.11.1990
 29.11.2011
@@ -641,24 +804,12 @@ Erlassdatum
 23.09.2007
 
 Vollzugsbeginn
-01.01.1979
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2018
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.01.2026
 keine Angabe
 keine Angabe
 01.01.2013
@@ -678,6 +829,22 @@ aufgehoben
 geändert
 eingefügt
 geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
 13-89
@@ -685,6 +852,22 @@ nGS-Fundstelle
 24–15
 25–89
 25–89
+25–89
+34–113
+34–113
+34–54
+34–54
+36–87
+36–87
+39–44
+39–44
+39–44
+42–55
+42–55
+43–38
+43–38
+43–38
+43–38
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -693,9 +876,43 @@ Erlassdatum
 12.01.1989
 08.11.1990
 08.11.1990
+08.11.1990
+01.04.1999
+01.04.1999
+01.04.1999
+01.04.1999
+08.11.2001
+08.11.2001
+08.01.2004
+08.01.2004
+08.01.2004
+23.01.2007
+23.01.2007
+23.09.2007
+23.09.2007
+23.09.2007
+23.09.2007
+
+10
 
 Vollzugsbeginn
 01.01.1979
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -707,67 +924,6 @@ Art. 7, Abs. 2
 Art. 26, Abs. 1, b)
 Art. 7, Abs. 4
 Art. 22
-
-9
-
-711.70
-Erlassdatum
-08.11.1990
-01.04.1999
-01.04.1999
-01.04.1999
-01.04.1999
-08.11.2001
-08.11.2001
-08.01.2004
-08.01.2004
-08.01.2004
-23.01.2007
-23.01.2007
-23.09.2007
-23.09.2007
-23.09.2007
-23.09.2007
-18.11.2008
-18.11.2008
-18.11.2008
-18.11.2008
-18.11.2008
-29.11.2011
-29.11.2011
-29.11.2011
-15.08.2017
-
-10
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
-01.01.2013
-01.01.2018
-
-Bestimmung
 Art. 23
 Art. 15
 Art. 27, Abs. 3
@@ -784,6 +940,41 @@ Art. 1
 Art. 27ter
 Art. 27quater
 Art. 27quinquies
+
+711.70
+Erlassdatum
+18.11.2008
+18.11.2008
+18.11.2008
+18.11.2008
+18.11.2008
+29.11.2011
+29.11.2011
+29.11.2011
+15.08.2017
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+01.01.2013
+01.01.2018
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Bestimmung
 Art. 7
 Art. 12bis
 Art. 12ter
@@ -793,24 +984,82 @@ Art. 12
 Art. 24
 Art. 25
 Art. 5, Abs. 1, c)
+Art. 2, Abs. 1
+Art. 4, Abs. 1
+Art. 5, Abs. 1, c)
+Art. 5, Abs. 1, d)
+Art. 10
+
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Art. 10, Abs. 1
+Art. 10, Abs. 1bis
+Art. 10, Abs. 2
+Art. 10, Abs. 3
+Art. 11, Abs. 1
+Art. 11, Abs. 1bis
+Art. 11, Abs. 3
+Art. 12bis
+
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+28.01.2025
+
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+
+Art. 12bis, Abs. 1
+Art. 12bis, Abs. 1, a)
+Art. 12bis, Abs. 1, b)
+Art. 12bis, Abs. 1, c)
+Art. 12bis, Abs. 1, d)
+Art. 12bis, Abs. 2
+Art. 12bis, Abs. 2bis
+Art. 12bis, Abs. 3
+Art. 12bis, Abs. 3, a)
+Art. 12bis, Abs. 3, b)
+Art. 12ter
+Art. 12quater
+Art. 21, Abs. 1
 
 Änderungstyp
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
 eingefügt
 eingefügt
@@ -820,24 +1069,34 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
 
 nGS-Fundstelle
-25–89
-34–113
-34–113
-34–54
-34–54
-36–87
-36–87
-39–44
-39–44
-39–44
-42–55
-42–55
-43–38
-43–38
-43–38
-43–38
 44–23
 44–23
 44–23
@@ -847,6 +1106,34 @@ nGS-Fundstelle
 47–23
 47–23
 2017-067
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+2025-004
+
+11
 
 711.70
 Tarif zu Art. 11 des Gesetzes über die Strassenverkehrsabgaben1
