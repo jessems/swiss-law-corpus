@@ -4,8 +4,8 @@ sr: "412.101.220.74"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/435"
 title: "Verordnung des SBFI vom 1. Juli 2019 über die berufliche Grundbildung Heizungsinstallateurin/Heizungsinstallateur mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/435/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2019-435-20241001-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/435/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2019-435-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Heizungsinstallateurin/Heizungsinstallateur <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 1. Juli 2019 (Stand am 1. Oktober 2024)
+vom 1. Juli 2019 (Stand am 1. Januar 2026)
 
 | 47605 | Heizungsinstallateurin EFZ / <br>Heizungsinstallateur EFZ Installatrice en chauffage CFC /<br>Installateur en chauffage CFC Installatrice di riscaldamenti AFC /<br>Installatore di riscaldamenti AFC |
 |---|---|
@@ -125,7 +125,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 | Unterricht | 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr | 4. Lehrjahr | Total |
 |---|---|---|---|---|---|
-| a. Berufskenntnisse | [tab] | [tab] | [tab] | [tab] | [tab] |
+| a. Berufskenntnisse |  |  |  |  |  |
 | – Planen der ArbeitenMontieren von wärmetechnischen Anlagen und Apparaten | 200 | 80 | 80 | 80 | 440 |
 | – Installieren von Leitungen und ArmaturenMontieren von wärmeabgebenden KomponentenInbetriebnehmen von wärmetechnischen Anlagen | – | 120 | 120 | 120 | 360 |
 | Total Berufskenntnisse | 200 | 200 | 200 | 200 | 800 |
@@ -135,7 +135,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -164,7 +164,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -182,7 +182,7 @@ Der Bildungsplan hat folgenden Inhalt:
 
 # 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
 
-###### Art. 10[^8] Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner
+###### Art. 10[^9] Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner
 
 Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
 
@@ -270,7 +270,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | Inbetriebnehmen von wärmetechnischen Anlagen | 10 % |
 | 4 | Fachgespräch | 15 % |
 
-- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -377,7 +377,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 12. Dezember 2007[^10] über die berufliche Grundbildung Heizungsinstallateurin/Heizungsinstallateur mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 12. Dezember 2007[^12] über die berufliche Grundbildung Heizungsinstallateurin/Heizungsinstallateur mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -397,7 +397,9 @@ Diese Verordnung tritt am 1. Januar 2020 in Kraft.
 [^4]: SR 822.115
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: Der Bildungsplan vom 1. Juli 2019 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^8]: Fassung gemäss Ziff. I der V des SBFI vom 15. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 476).
-[^9]: SR 412.101.241
-[^10]: [AS 2008 111, 2017 7331 Ziff. I 50 und II 50]
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: Der Bildungsplan vom 1. Juli 2019 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 15. Aug. 2024, in Kraft seit 1. Okt. 2024 (AS 2024 476).
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: [AS 2008 111, 2017 7331 Ziff. I 50 und II 50]
