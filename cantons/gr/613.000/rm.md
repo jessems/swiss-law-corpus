@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "rm"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/256111/rm"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257230/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.000
 
 Lescha da polizia dal chantun Grischun (LPol)
-dals 20-10-2004 (versiun dals 01-01-2025)
+dals 20-10-2004 (versiun dals 01-01-2026)
 
 Il cussegl grond dal chantun Grischun,
 sa basond sin l'art. 79 da la constituziun chantunala1),
@@ -40,9 +40,8 @@ a)
 Ella prenda mesiras per percorscher, impedir ed eliminar tant privels per ils
 umans, ils animals e l'ambient sco er fatgs u disturbis da la segirezza publica e
 da l'urden public;
-b)
-Ella ha la funcziun da la polizia giudiziala e prenda mesiras per impedir e
-cumbatter fatgs penals;
+b) * Ella ha la funcziun da la polizia giudiziala e prenda mesiras per identifitgar e
+per impedir malfatgs;
 c)
 Ella fa ils scleriments necessaris gia avant che cumenzar cun las retschertgas
 da la polizia giudiziala u per la defensiun cunter privels;
@@ -238,11 +237,14 @@ polizia. En quest connex sto ella render attent las persunas a lur dretgs.
 613.000
 2
 
-Ella po citar persunas cun las render attentas a l'object da l'interrogaziun. L'object
-da l'interrogaziun sto vegnir inditgà sin la citaziun.
+La Polizia chantunala po citar persunas ad interrogaziuns. L'object da
+l'interrogaziun sto vegnir communitgà en la citaziun. *
 3
 Sch'ina persuna na suonda betg ina citaziun, e quai senza motiv suffizient, po la
 polizia chantunala preschentar ella, suenter ch'ella è vegnida infurmada en scrit.
+4
+La preschentaziun d'ina persuna po vegnir ordinada senza citaziun, sch'i resulta in
+privel dal retard. *
 Art. 11
 Mesiras dal servetsch d'identificaziun
 1
@@ -285,6 +287,46 @@ scumandar da sa trategnair en objects, en bains immobigliars u en territoris.
 3
 En cas che l'ordinaziun na vegn betg observada, po la polizia chantunala far valair
 quella cun ils meds necessaris ed adequats.
+Art. 12a *
+Exclusiun
+1
+La Polizia chantunala po ordinar in'exclusiun envers ina persuna che:
+a)
+disturba u metta en privel directamain ina u pliras persunas en lieus ch'èn
+generalmain accessibels;
+b)
+mulesta ina u pliras persunas en lieus ch'èn generalmain accessibels u
+impedescha senza permissiun l'utilisaziun confurm a l'intent;
+5
+
+613.000
+c)
+
+disturba u metta en privel directamain forzas d'acziun, sco la polizia, ils
+pumpiers u las forzas da salvament;
+d)
+metta en privel considerablamain e directamain sasezza;
+e)
+sa cumporta illegalmain.
+2
+Cun in'exclusiun po la Polizia chantunala:
+a)
+ordinar a persunas da bandunar in tschert lieu u territori;
+b)
+scumandar da metter pe en objects, sin bains immobigliars u en territoris;
+c)
+scumandar da sa trategnair en objects, sin bains immobigliars u en territoris.
+3
+In'exclusiun po vegnir ordinada mo, sch'i n'è betg pussaivel d'ordinar ina spedida,
+in scumond d'access u ina mesira speziala cunter violenza, smanatschas u
+persecuziuns.
+4
+Exclusiuns dastgan durar mo uschè ditg, sco quai ch'ellas èn necessarias per
+mantegnair la segirezza publica e l'urden public u per proteger la persuna periclitada,
+dentant maximalmain 30 dis.
+5
+La Polizia chantunala ordinescha exclusiuns en scrit, sch'ellas duran pli ditg che
+24 uras.
 Art. 13
 Publicaziun
 1
@@ -299,11 +341,7 @@ ella sa retira da l'execuziun d'in chasti che privescha da la libertad u d'ina
 mesira che privescha da la libertad;
 d)
 ella è sparida;
-5
-
-613.000
 e)
-
 igl exista in suspect motivà ch'ella commettia in crim grev u ch'ella preparia in
 tal;
 f)
@@ -320,13 +358,20 @@ Assegnaziun da persunas minorennas
 1
 La polizia chantunala dastga assegnar persunas minorennas a las persunas cun il
 dretg da tgira u a l'autoritad per la protecziun d'uffants cumpetenta.
+
+3)
+
+6
+
+CS 362.0
+
+613.000
 Art. 15
 Fermanza da polizia
 1
-La polizia chantunala po prender temporarmain ina persuna en fermanza da polizia,
-sche:
-a)
-quai è necessari per proteger quella persuna u in'autra persuna cunter in privel
+La Polizia chantunala po prender temporarmain ina persuna en fermanza da
+polizia, sche: *
+a) * quai è necessari per proteger quella persuna u in'autra persuna cunter in privel
 per il corp, per la vita u per l'integritad psichica sco er per impedir u eliminar
 ina periclitaziun considerabla da la segirezza publica e da l'urden public;
 b)
@@ -335,9 +380,12 @@ vegnia commess u cuntinuà;
 c)
 ella è sa retirada u vul sa retrair tras fugia da l'execuziun d'in chasti che
 privescha da la libertad u d'ina mesira che privescha da la libertad;
-d)
-quai è necessari per garantir l'execuziun d'ina spedida, d'ina expulsiun u d'ina
-extradiziun decretada da l'autoritad cumpetenta.
+d) * quai è necessari per garantir l'execuziun d'ina spedida, d'ina expulsiun, d'ina
+exiliaziun, d'ina extradiziun, d'ina preschentaziun u d'ina escorta, ch'è vegnida
+ordinada d'ina autra autoritad;
+e) * quai è necessari per garantir l'execuziun d'ina spedida, d'ina exclusiun, d'ina
+escorta da persunas minorennas u d'ina mesira speziala cunter violenza,
+smanatschas u persecuziuns.
 2
 La persuna ch'è vegnida prendida en fermanza da polizia sto vegnir infurmada dal
 motiv da quella mesira ed i sto vegnir dada ad ella la pussaivladad – sche las
@@ -347,51 +395,99 @@ La persuna na dastga betg vegnir tegnida en fermanza da polizia pli ditg che
 absolutamain necessari, maximalmain però 24 uras.
 Art. 16 *
 
-Violenza a chasa
-1. intervenziun *
+Mesiras spezialas cunter violenza, smanatschas u persecuziuns
+1. expulsiun, scumond d'areal, d'avischinaziun e da contact *
 1
-La polizia chantunala po disponer l'expulsiun immediata tenor
-l'artitgel 28b alinea 4 CCS4) per maximalmain 14 dis. La disposiziun sto esser
-munida cun ina indicaziun dals meds legals e: *
-a)
-sto vegnir dada en scrit a la persuna expulsada ed a la victima il pli tard
-suenter l'intervenziun;
+La Polizia chantunala po ordinar ina mesira speziala cunter violenza, smanatschas
+u persecuziuns envers ina persuna: *
+a) * sch'igl è da supponer – sin basa d'indizis concrets ed actuals – ch'ella vegnia a
+commetter in malfatg cunter il corp, cunter la vita, cunter l'integritad sexuala u
+cunter la libertad d'ina autra persuna;
+b) * sch'igl è da supponer – sin basa d'indizis concrets ed actuals – ch'ella
+persequiteschia insistentamain, mulestia u smanatschia in'autra persuna en ina
+moda che restrenscha considerablamain la libertad da questa persuna da
+concepir sia vita.
+c) * …
+2
+Cun ina mesira cunter violenza, smanatschas u persecuziuns po la Polizia
+chantunala: *
+a) * expulsar la persuna periclitanta da l'abitaziun u da la chasa (expulsiun);
+b) * scumandar a la persuna periclitanta da sa trategnair en in lieu specific,
+particularmain en ils conturns directs d'abitaziuns designadas, sin tschertas
+vias, plazzas u en tscherts quartiers (scumond d'areal);
+c) * scumandar a la persuna periclitanta da s'avischinar ad in'autra persuna
+(scumond d'avischinaziun);
 
-3)
-4)
-
-6
-
-CS 362.0
-CS 210
+7
 
 613.000
-b) * sto vegnir communitgada a la derschadra singula u al derschader singul da la
-dretgira regiunala e, sche persunas minorennas èn pertutgadas u sche mesiras
-da la protecziun d'uffants e da creschids vegnan en dumonda, a l'autoritad per
-la protecziun d'uffants e da creschids entaifer 24 uras;
-c)
-sto vegnir communitgada al post da cussegliaziun per persunas violentas,
-eventualmain cun ulteriurs documents necessaris.
-2
-Cunter la disposiziun da la polizia chantunala poi vegnir recurrì en scrit durant
-l'expulsiun tar la derschadra singula u tar il derschader singul da la dretgira
-regiunala. En il recurs sto vegnir inditgà cun ina curta motivaziun, tge puncts che
-vegnan contestads e tge midadas che vegnan pretendidas. *
+d) * scumandar a la persuna periclitanta d'entrar en contact direct u indirect cun
+in'autra persuna (scumond da contact).
 3
-La polizia chantunala infurmescha:
-a)
-la victima davart eventuals ulteriurs pass da la procedura;
-b)
-la victima e la persuna violenta davart purschidas da cussegliaziun.
+…*
 4
 …*
 Art. 16a *
-2. annunzia
+2. durada da las mesiras *
 1
-Suenter ina intervenziun pervia da violenza a chasa annunzia la Polizia chantunala
-il num, l'adressa ed il numer da telefon da la persuna violenta al Post da
-cussegliaziun per persunas violentas.
+Las mesiras cunter violenza, smanatschas u persecuziuns dastgan durar mo uschè
+ditg, sco quai ch'ellas èn necessarias per proteger la persuna periclitada, dentant
+maximalmain 14 dis. *
+2
+Sche la persuna periclitada dumonda, durant la realisaziun d'ina mesira, ch'i vegnia
+ordinada ina mesira da protecziun da dretg civil cun il medem intent, sa
+prolungheschan las mesiras cunter violenza, smanatschas u persecuziuns
+automaticamain, fin che la decisiun giudiziala è executabla, dentant per
+maximalmain 20 dis. Las dretgiras civilas appelladas infurmeschan las persunas
+participadas e la Polizia chantunala davart la prolungaziun legala da la durada da las
+mesiras. *
+3
+La medema mesira po vegnir ordinada danovamain, sch'i èn avant maun novs
+indizis per in privel direct tenor l'artitgel 16 alinea 1. *
+Art. 16b *
+3. ordinaziun da las mesiras
+1
+La Polizia chantunala ordinescha mesiras cunter violenza, smanatschas u
+persecuziuns en scrit.
+2
+La Polizia chantunala communitgescha la decisiun:
+a)
+a las persunas participadas;
+b)
+al Post da cussegliaziun per persunas violentas;
+c)
+al Post da cussegliaziun per l'agid a victimas dal Grischun;
+d)
+a las autoritads designadas da la Regenza.
+3
+La Polizia chantunala infurmescha:
+a)
+las persunas pertutgadas davart purschidas da cussegliaziun per persunas
+violentas e per victimas da violenza;
+b)
+la persuna periclitada davart ils eventuals ulteriurs pass da la procedura.
+Art. 16c *
+4. annunzia al Post da cussegliaziun per persunas violentas
+1
+La Polizia chantunala annunzia al Post da cussegliaziun per persunas violentas
+(post da cussegliaziun) il num, l'adressa ed il numer da telefon d'ina persuna sco er
+ina curta descripziun dals fatgs, sch'ella introducescha – pervia d'ina acziun poliziala
+– ina procedura d'investigaziun, perquai che questa persuna:
+a)
+pudess avair commess – cun utilisar violenza a chasa – in malfatg cunter il
+corp, cunter la vita, cunter l'integritad sexuala, cunter l'onur, cunter la sfera
+secreta u privata ubain cunter la libertad;
+b)
+pudess avair commess in crim cunter il corp, cunter la vita, cunter la libertad u
+cunter l'integritad sexuala.
+8
+
+613.000
+2
+
+Sch'ina persuna fa diever da la purschida dal post da cussegliaziun, dat la Polizia
+chantunala al post da cussegliaziun ulteriuras infurmaziuns ch'èn necessarias per la
+cussegliaziun.
 Art. 17
 Perquisiziun da persunas
 1
@@ -424,12 +520,7 @@ igl exista in suspect ch'i sa chattia en quels ina persuna che vegn tegnida en
 fermanza illegalmain u che sto vegnir prendida en fermanza;
 c)
 igl exista in suspect ch'i sa chattia en quels in object che sto vegnir sequestrà.
-
-7
-
-613.000
 2
-
 Sche pussaivel vegn la mesira exequida en preschientscha da la persuna che ha il
 domini da l'object. Sche questa mesira vegn prendida en absenza da quella persuna,
 vegn fatg in protocol.
@@ -451,7 +542,12 @@ illegalmain;
 c)
 igl exista in suspect ch'i sa chattia là ina persuna che duai vegnir prendida en
 fermanza;
+
+9
+
+613.000
 d)
+
 igl exista in motiv da supponer ch'ina persuna basegnia agid per la protecziun
 dal corp e da la vita.
 2
@@ -486,12 +582,7 @@ a)
 observaziuns preventivas;
 b)
 retschertgas secretas preventivas;
-
-8
-
-613.000
 c)
-
 investigaziuns preliminaras secretas, uschenavant ch'i sa tracta d'identifitgar e
 d'impedir malfatgs en il senn da l'artitgel 286 alinea 2 dal cudesch da
 procedura penala;
@@ -512,7 +603,12 @@ litera d.
 La procura publica decida davart la communicaziun, sche las infurmaziuns che
 resultan da las mesiras da surveglianza preventivas han chaschunà l'avertura d'ina
 procedura penala.
+
+10
+
+613.000
 5
+
 Uschenavant che questa lescha renviescha a las disposiziuns dal cudesch da
 procedura penala davart las mesiras da surveglianza secretas, ha la cumandanta u il
 cumandant da polizia las incumbensas ed ils dretgs da la procura publica.
@@ -554,11 +650,7 @@ Art. 21d *
 1
 Per la noziun da l'investigaziun preliminara secreta po vegnir applitgà
 l'artitgel 285a dal cudesch da procedura penala confurm al senn.
-9
-
-613.000
 2
-
 Las acziuns da las agentas secretas e dals agents secrets vegnan ordinadas da la
 cumandanta u dal cumandant da polizia.
 3
@@ -577,7 +669,12 @@ en lieus betg publics u betg generalmain accessibels.
 2
 Il diever d'apparats da surveglianza tecnics preventivs vegn ordinà da la
 cumandanta u dal cumandant da polizia.
+
+11
+
+613.000
 3
+
 L'ordinaziun sto vegnir approvada da la dretgira chantunala da mesiras repressivas.
 Per la procedura d'approvaziun po vegnir applitgà l'artitgel 274 dal cudesch da
 procedura penala confurm al senn.
@@ -617,11 +714,9 @@ polizia chantunala.
 Persunas da confidenza procuran per infurmaziuns sin ordinaziun da la polizia
 chantunala.
 Art. 22 *
-10
 
 …
 
-613.000
 Art. 22a *
 Surveglianza secreta da lieus generalmain accessibels
 1
@@ -638,6 +733,10 @@ defensiun cunter privels.
 4
 La surveglianza secreta da lieus generalmain accessibels vegn ordinada da la
 cumandanta u dal cumandant da polizia.
+
+12
+
+613.000
 Art. 22b *
 Retschertga automatisada da vehichels *
 1
@@ -677,12 +776,7 @@ considerabel.
 2
 Ella po survegliar lieus generalmain accessibels cun apparats per registrar maletgs
 e tuns purtads vi dal corp per impedir malfatgs.
-
-11
-
-613.000
 3
-
 Sch'i vegnan registradas datas da persunas, vegnan quellas elavuradas tenor
 l'artitgel 22a.
 Art. 22d *
@@ -691,12 +785,20 @@ Surveglianza dal traffic da posta e da telecommunicaziun
 La polizia chantunala ordinescha la surveglianza dal traffic da posta e da
 telecommunicaziun per tschertgar ina persuna en cas d'urgenza u per tschertgar
 persunas sentenziadas tenor la lescha federala davart la surveglianza da la posta e da
-la telecommunicaziun5).
+la telecommunicaziun4).
 2
 La derschadra singula u il derschader singul da la dretgira chantunala da mesiras
 repressivas approvescha questa ordinaziun e prenda las mesiras necessarias per
 mantegnair il secret professiunal.
+4)
+
+CS 780.1
+
+13
+
+613.000
 3
+
 Cunter decisiuns giudizialas poi vegnir fatg recurs tar la Dretgira superiura. Per la
 procedura valan las disposiziuns davart il recurs penal confurm al senn. *
 
@@ -733,16 +835,7 @@ b)
 per fermar persunas che han commess in grev crim u in grev delict u che
 vegnan suspectadas fermamain d'avair commess quai e ch'emprovan da
 mitschar da l'arrestaziun u da la privaziun da la libertad;
-
-5)
-
-12
-
-CS 780.1
-
-613.000
 c)
-
 sche infurmaziuns u constataziuns motiveschan la tschertezza u il ferm
 suspect che persunas sajan in privel per il corp e per la vita dad auters u
 ch'ellas emprovian da mitschar da l'arrestaziun u da la privaziun da la libertad;
@@ -756,6 +849,9 @@ potenzial da donn.
 Sche las circumstanzas permettan quai, sto in cler avertiment preceder il diever da
 l'arma da fieu.
 
+14
+
+613.000
 5. Orientaziun da la publicitad
 Art. 26
 Infurmaziun
@@ -792,12 +888,7 @@ Procuraziun da datas
 Per ademplir sia incumbensa legala po la polizia chantunala retschertgar ed
 acceptar infurmaziuns e datas da funtaunas accessiblas publicamain, privatas ed
 uffizialas.
-
-13
-
-613.000
 2
-
 Ella po acceptar u dumandar en la procedura d'invista datas d'autoritads da polizia,
 d'autoritads da persecuziun penala e d'autoritads administrativas estras, federalas e
 chantunalas.
@@ -806,16 +897,13 @@ Organs publics u autoritads publicas sco er persunas privatas communitgeschan
 datas a la polizia chantunala, sche quellas èn necessarias per ademplir las
 incumbensas polizialas. Els pon render accessiblas las datas en la procedura
 d'invista.
-Art. 28
-Datas davart persunas ch'èn prontas d'utilisar violenza
-1
-La polizia chantunala è autorisada d'elavurar datas davart persunas ch'èn prontas
-d'utilisar violenza e da trametter quellas datas a posts periclitads ed a persunas
-periclitadas.
-2
-Autoritads, uffizis e persunas singulas han il dretg da communitgar e da dar
-infurmaziuns a la polizia chantunala davart persunas ch'èn prontas d'utilisar
-violenza.
+Art. 28 *
+
+…
+
+15
+
+613.000
 Art. 29
 Communicaziun da datas *
 1
@@ -846,10 +934,6 @@ pertutgadas; u
 c)
 interess predominants da la polizia giudiziala u da segirezza pretendan ina
 durada da conservaziun pli lunga.
-
-14
-
-613.000
 Art. 29b *
 Barat da datas en la retschertga automatisada da vehichels
 1
@@ -866,6 +950,158 @@ numnadas en l'alinea 1, cun excepziun da l'Uffizi federal da vias.
 3
 Per quest intent po ella endrizzar interfatschas als sistems da la registraziun
 automatisada da vehichels da questas autoritads.
+Art. 29c *
+
+Management da smanatschas
+1. noziuns
+1
+Sco persuna potenzialmain pronta d'utilisar violenza vala ina persuna che mussa in
+cumportament smanatschant. Ina persuna mussa in cumportament smanatschant en
+spezial:
+a)
+sch'ella smanatscha violenza cunter ina persuna;
+b)
+sch'ella persequitescha, mulesta u smanatscha ina persuna;
+c)
+sch'ella exprima fantasias da violenza;
+
+16
+
+613.000
+d)
+sch'ella utilisescha violenza cunter ina persuna.
+2
+Sco persuna pronta d'utilisar violenza vala ina persuna, sche ses cumportament u
+sias remartgas giustifitgeschan da supponer, ch'ella vegnia a commetter in grev act
+da violenza. Grevs acts da violenza èn:
+a)
+crims u grevs delicts, cun ils quals vegn donnegiada grevamain l'integritad
+fisica, psichica u sexuala d'ina persuna;
+b)
+crims u delicts, cun ils quals vegn donnegiada l'integritad fisica, psichica u
+sexuala d'ina persuna, sche quests crims u delicts sustegnan activitads
+terroristicas u d'in extremissem violent en il senn da la Lescha federala davart
+il servetsch d'infurmaziun5).
+3
+Sco persuna pertutgada da violenza vala la victima potenziala d'ina persuna pronta
+d'utilisar violenza.
+4
+Il post cumpetent è l'unitad d'organisaziun, ch'è cumpetenta tar la Polizia
+chantunala per il management da smanatschas.
+Art. 29d *
+2. elavuraziun da datas
+1
+Il post cumpetent dastga elavurar datas, inclusiv datas persunalas spezialmain
+sensiblas, davart persunas potenzialmain prontas d'utilisar violenza, davart persunas
+prontas d'utilisar violenza sco er davart persunas pertutgadas da violenza e far profils
+da persunalitad davart persunas prontas d'utilisar violenza, sche quai è necessari per
+identifitgar e per impedir in grev act da violenza tenor l'artitgel 29c alinea 2.
+2
+Datas, inclusiv datas persunalas spezialmain sensiblas, davart autras persunas
+dastga il post cumpetent elavurar, sche la persuna pronta d'utilisar violenza u la
+persuna pertutgada da violenza è u è stada en contact cun questas persunas, e sche
+l'elavuraziun da datas è necessaria per identifitgar u per impedir in grev act da
+violenza tenor l'artitgel 29c alinea 2.
+Art. 29e *
+3. annunzia
+1
+Persunas che adempleschan incumbensas publicas e persunas spezialisadas dal
+sectur da sanadad tenor l'artitgel 4 alinea 1 litera b da la Lescha davart la protecziun
+da la sanadad en il chantun Grischun 6) sco er lur persunas auxiliaras pon annunziar al
+post cumpetent persunas potenzialmain prontas d'utilisar violenza.
+2
+L'annunzia po cuntegnair il num, l'adressa u il lieu da dimora ed il numer da telefon
+da la persuna potenzialmain pronta d'utilisar violenza sco er tut las circumstanzas
+ch'èn relevantas per giuditgar il potenzial da violenza.
+3
+Sch'il post cumpetent è da l'avis ch'el na saja betg cumpetent, transmetta el
+l'annunzia a l'autoritad ch'el considerescha sco cumpetenta.
+
+5)
+6)
+
+CS 121
+DG 500.000
+
+17
+
+613.000
+Art. 29f *
+4. recepziun
+1
+Per pudair decider, sch'ina persuna potenzialmain pronta d'utilisar violenza duai
+vegnir recepida en il management da smanatschas, po il post cumpetent far ils
+suandants scleriments:
+a)
+prender invista da datas da la Polizia chantunala e consultar talas datas en la
+procedura d'invista;
+b)
+dumandar infurmaziuns da la persuna annunzianta;
+c)
+dumandar infurmaziuns da la persuna che ha dà las infurmaziuns, tras las
+qualas ina persuna è vegnida classifitgada sco potenzialmain pronta d'utilisar
+violenza.
+2
+Il post cumpetent po infurmar las persunas tenor l'alinea 1 litera b e litera c davart
+il resultat dals scleriments da recepziun, uschenavant che quai è objectivamain
+giustifitgà.
+Art. 29g *
+5. procuraziun da datas e communicaziun da datas
+1
+Il post cumpetent po dumandar infurmaziuns davart persunas prontas d'utilisar
+violenza e davart persunas pertutgadas da violenza tar las autoritads da la
+Confederaziun, dals chantuns, da las vischnancas u d'in auter stadi, tar persunas
+spezialisadas, tar organisaziuns privatas e tar persunas privatas, e communitgar ad
+ellas datas, inclusiv datas persunalas spezialmain sensiblas, davart la persuna pronta
+d'utilisar violenza e davart la persuna pertutgada da violenza, sche quai è necessari
+per:
+a)
+valitar il potenzial da violenza d'ina persuna pronta d'utilisar violenza;
+b)
+fixar las mesiras che duain vegnir prendidas per prevegnir a privels;
+c)
+realisar e coordinar il proceder en connex cun la prevenziun da privels.
+2
+Per procurar e communitgar datas tenor l'alinea 1 po il post cumpetent organisar
+conferenzas da cas cun autoritads, cun persunas spezialisadas e cun organisaziuns
+privatas. Las participantas ed ils participants han il dretg da barattar datas, inclusiv
+datas persunalas spezialmain sensiblas.
+3
+Il post cumpetent po interrogar persunas da l'ambient privat da la persuna pronta
+d'utilisar violenza e da la persuna pertutgada da violenza, sch'i n'è betg pussaivel u
+mo pussaivel cun lavur sproporziunada da valitar en moda fidada la situaziun da
+privel sin basa d'auters scleriments. Interrogaziuns en l'ambient da la persuna
+pertutgada da violenza èn admessas mo cun il consentiment da la persuna pertutgada
+da violenza.
+4
+Sch'il post cumpetent procura las datas betg tar la persuna pronta d'utilisar
+violenza, communitgescha el a la persuna pronta d'utilisar violenza il motiv, la moda
+e maniera sco er la durada da l'elavuraziun da datas, uschespert che l'intent da
+l'elavuraziun da datas permetta quai. La communicaziun scroda, sche quai è
+necessari per proteger interess publics u privats predominants.
+
+18
+
+613.000
+Art. 29h *
+6. infurmaziun e cussegliaziun
+1
+Il post cumpetent infurmescha la persuna pertutgada da violenza davart la
+smanatscha e cusseglia ella areguard las mesiras da protecziun che duain vegnir
+prendidas, sche quai è necessari per proteger ella cunter in privel per sia integritad
+fisica, psichica u sexuala.
+2
+Uschenavant che quai è pussaivel en connex cun l'infurmaziun e cun la
+cussegliaziun, respecta il post cumpetent ils dretgs persunals da la persuna pronta
+d'utilisar violenza.
+Art. 29i *
+7. dretg da denunzia
+1
+Senza ch'el stoppia vegnir liberà dal secret d'uffizi, ha il post cumpetent il dretg da
+denunziar ad in'autoritad da persecuziun penala ils crims e delicts che ston vegnir
+persequitads d'uffizi, dals quals el ha survegnì enconuschientscha en il rom dal
+management da smanatschas ed ils quals han presumtivamain periclità l'integritad
+fisica, psichica u sexuala d'ina persuna.
 Art. 30
 Detagls
 1
@@ -887,7 +1123,7 @@ la procedura penala.
 Art. 32
 Dretg da persunal
 1
-Uschenavant che questa lescha e las disposiziuns executivas respectivas 6) na
+Uschenavant che questa lescha e las disposiziuns executivas respectivas 7) na
 cuntegnan naginas disposiziuns spezialas, vala per las polizistas e per ils polizists il
 dretg chantunal da persunal.
 2
@@ -896,18 +1132,19 @@ regenza regla ils detagls e las excepziuns.
 3
 Polizistas e polizists ston per regla reussir ina scola da polizia. Els fan ina
 empermischun.
+7)
+
+DG 613.100
+
+19
+
+613.000
 Art. 33
 Obligaziun da sa legitimar
 1
 Polizistas e polizists ston sa legitimar tar mintga act uffizial, polizistas e polizists
 en unifurma mo sin dumonda.
-6)
 
-DG 613.100
-
-15
-
-613.000
 8. Dretgs ed obligaziuns da terzas persunas
 Art. 34
 Delegaziun d'incumbensas a terzas persunas
@@ -951,7 +1188,7 @@ agid.
 Il chantun e las vischnancas prendan regress sin terzas persunas, las qualas èn
 responsablas per il donn.
 
-16
+20
 
 613.000
 10. Dretg penal da surpassament *
@@ -1008,7 +1245,7 @@ cumprova correctamain sia identitad – d'inditgar il num u l'abitaziun ubain da
 dar autras infurmaziuns davart sia persuna u fa intenziunadamain faussas
 indicaziuns en quest connex;
 
-17
+21
 
 613.000
 b)
@@ -1033,7 +1270,7 @@ Tartagnar proprietad estra
 1
 Tgi che tartogna intenziunadamain chaussas publicas u proprietad privata estra,
 vegn chastià cun multa, premess ch'i na sa tractia betg da donn material tenor l'art.
-144 CP7).
+144 CP8).
 2
 Sch'i vegn tartagnà proprietad privata, vegn quai persequità mo sin proposta.
 Art. 36i *
@@ -1056,9 +1293,9 @@ francs. *
 Las cuntravenziuns pon vegnir chastiadas en la procedura da multas disciplinaras
 tenor il dretg chantunal. *
 
-7)
+8)
 
-18
+22
 
 CS 311.0
 
@@ -1099,7 +1336,7 @@ vegnan chastiadas cun ina multa fin 10 000 francs.
 11. Disposiziuns finalas *
 Art. 37
 
-Midada dal dretg vertent8)
+Midada dal dretg vertent9)
 
 Art. 38
 Disposiziun transitorica
@@ -1110,28 +1347,28 @@ polizia communala.
 Art. 39
 Disposiziuns executivas
 1
-La regenza relascha las disposiziuns executivas9) necessarias.
+La regenza relascha las disposiziuns executivas10) necessarias.
 Art. 40
 Referendum ed entrada en vigur
 1
 Questa lescha è suttamessa al referendum facultativ.
 
-8)
 9)
+10)
 
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 DG 613.100
 
-19
+23
 
 613.000
 2
 
-La regenza fixescha il termin da l'entrada en vigur10) da questa lescha.
+La regenza fixescha il termin da l'entrada en vigur11) da questa lescha.
 
-10)
+11)
 
-20
+24
 
 Il termin da referendum è scadì ils 26 da schaner 2005 senza ch'el saja vegnì duvrà; messa
 en vigur cun CR dals 21 da zercladur 2005 per il 1. da fanadur 2005.
@@ -1450,7 +1687,7 @@ Publicaziun en la CUL
 2018-023
 2018-023
 
-21
+25
 
 613.000
 Conclus
@@ -1472,8 +1709,41 @@ Conclus
 27-08-2021
 27-08-2021
 14-06-2022
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
 
-22
+26
 
 Entrada en vigur
 01-01-2019
@@ -1494,6 +1764,39 @@ Entrada en vigur
 01-01-2022
 01-01-2022
 01-01-2025
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
 
 Element
 Art. 29a
@@ -1514,6 +1817,39 @@ Art. 22b al. 3, a)
 Art. 22b al. 3, b)
 Art. 29b
 Art. 22d al. 3
+Art. 2 al. 1, b)
+Art. 10 al. 2
+Art. 10 al. 4
+Art. 12a
+Art. 15 al. 1
+Art. 15 al. 1, a)
+Art. 15 al. 1, d)
+Art. 15 al. 1, e)
+Art. 16
+Art. 16 al. 1
+Art. 16 al. 1, a)
+Art. 16 al. 1, b)
+Art. 16 al. 1, c)
+Art. 16 al. 2
+Art. 16 al. 2, a)
+Art. 16 al. 2, b)
+Art. 16 al. 2, c)
+Art. 16 al. 2, d)
+Art. 16 al. 3
+Art. 16a
+Art. 16a al. 1
+Art. 16a al. 2
+Art. 16a al. 3
+Art. 16b
+Art. 16c
+Art. 28
+Art. 29c
+Art. 29d
+Art. 29e
+Art. 29f
+Art. 29g
+Art. 29h
+Art. 29i
 
 Modificaziun
 integraziun
@@ -1534,6 +1870,39 @@ integraziun
 integraziun
 integraziun
 midada
+midada
+midada
+integraziun
+integraziun
+midada
+midada
+midada
+integraziun
+midada dal titel
+midada
+midada
+midada
+aboliziun
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+aboliziun
+midada dal titel
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+aboliziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2018-023
@@ -1554,6 +1923,39 @@ Publicaziun en la CUL
 2021-049
 2021-049
 2023-008
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
 
 613.000
 
@@ -1561,6 +1963,7 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 1 al. 3
+Art. 2 al. 1, b)
 Art. 2 al. 1, g)
 Art. 3
 Art. 3 al. 1
@@ -1572,19 +1975,43 @@ Art. 4
 Art. 4 al. 6
 Art. 5
 Art. 5a
+Art. 10 al. 2
+Art. 10 al. 4
+Art. 12a
 Art. 13 al. 3
 Art. 14
+Art. 15 al. 1
+Art. 15 al. 1, a)
+Art. 15 al. 1, d)
+Art. 15 al. 1, e)
+Art. 16
 Art. 16
 Art. 16
 Art. 16 al. 1
 Art. 16 al. 1
+Art. 16 al. 1
+Art. 16 al. 1, a)
 Art. 16 al. 1, b)
 Art. 16 al. 1, b)
 Art. 16 al. 1, b)
+Art. 16 al. 1, b)
+Art. 16 al. 1, c)
 Art. 16 al. 2
 Art. 16 al. 2
+Art. 16 al. 2
+Art. 16 al. 2, a)
+Art. 16 al. 2, b)
+Art. 16 al. 2, c)
+Art. 16 al. 2, d)
+Art. 16 al. 3
 Art. 16 al. 4
 Art. 16a
+Art. 16a
+Art. 16a al. 1
+Art. 16a al. 2
+Art. 16a al. 3
+Art. 16b
+Art. 16c
 Art. 21a
 Art. 21b
 Art. 21c
@@ -1595,6 +2022,259 @@ Art. 21g
 Art. 22
 Art. 22 al. 2
 Art. 22a
+
+Conclus
+20-10-2004
+16-10-2010
+27-08-2025
+31-08-2018
+17-10-2017
+31-08-2018
+31-08-2018
+31-08-2018
+31-08-2018
+17-10-2017
+31-08-2018
+31-08-2018
+31-08-2018
+31-08-2018
+27-08-2025
+27-08-2025
+27-08-2025
+31-08-2018
+07-12-2011
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2009
+27-08-2021
+27-08-2025
+02-02-2016
+31-08-2018
+27-08-2025
+27-08-2025
+07-12-2011
+02-02-2016
+31-08-2018
+27-08-2025
+27-08-2025
+16-06-2010
+02-02-2016
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2021
+27-08-2021
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+31-08-2018
+31-08-2018
+31-08-2018
+31-08-2018
+31-08-2018
+31-08-2018
+31-08-2018
+31-08-2018
+16-06-2010
+31-08-2018
+
+Entrada en vigur
+01-07-2005
+01-01-2011
+01-01-2026
+01-01-2019
+01-07-2018
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-07-2018
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2019
+01-01-2013
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2010
+01-01-2022
+01-01-2026
+01-01-2017
+01-01-2019
+01-01-2026
+01-01-2026
+01-01-2013
+01-01-2017
+01-01-2019
+01-01-2026
+01-01-2026
+01-01-2011
+01-01-2017
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2022
+01-01-2022
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2011
+01-01-2019
+
+Modificaziun
+emprima versiun
+midada
+midada
+midada
+midada dal titel
+midada
+integraziun
+integraziun
+midada
+integraziun
+midada dal titel
+integraziun
+midada dal titel
+integraziun
+midada
+integraziun
+integraziun
+integraziun
+revisiun totala
+midada
+midada
+midada
+integraziun
+revisiun totala
+midada dal titel
+midada dal titel
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+midada
+aboliziun
+midada
+midada
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+aboliziun
+aboliziun
+integraziun
+midada dal titel
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+aboliziun
+midada
+integraziun
+
+Publicaziun en la CUL
+2010, 2407
+2025-071
+2018-023
+2018-002
+2018-023
+2018-023
+2018-023
+2018-023
+2018-002
+2018-023
+2018-023
+2018-023
+2018-023
+2025-071
+2025-071
+2025-071
+2018-023
+2025-071
+2025-071
+2025-071
+2025-071
+2021-049
+2025-071
+2016-001
+2018-023
+2025-071
+2025-071
+2016-001
+2018-023
+2025-071
+2025-071
+2010, 2491
+2016-001
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2021-049
+2021-049
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2010, 2407
+2018-023
+
+27
+
+613.000
+Element
 Art. 22b
 Art. 22b
 Art. 22b al. 1
@@ -1613,266 +2293,21 @@ Art. 26a
 Art. 27 al. 1bis
 Art. 27 al. 2
 Art. 27a
+Art. 28
 Art. 29
 Art. 29 al. 1
 Art. 29 al. 2
 Art. 29 al. 3
 Art. 29a
 Art. 29b
+Art. 29c
+Art. 29d
+Art. 29e
+Art. 29f
+Art. 29g
+Art. 29h
+Art. 29i
 Titel 10.
-
-Conclus
-20-10-2004
-16-10-2010
-31-08-2018
-17-10-2017
-31-08-2018
-31-08-2018
-31-08-2018
-31-08-2018
-17-10-2017
-31-08-2018
-31-08-2018
-31-08-2018
-31-08-2018
-31-08-2018
-07-12-2011
-27-08-2009
-27-08-2021
-02-02-2016
-31-08-2018
-07-12-2011
-02-02-2016
-31-08-2018
-16-06-2010
-02-02-2016
-27-08-2021
-27-08-2021
-31-08-2018
-31-08-2018
-31-08-2018
-31-08-2018
-31-08-2018
-31-08-2018
-31-08-2018
-31-08-2018
-16-06-2010
-31-08-2018
-31-08-2018
-27-08-2021
-27-08-2021
-27-08-2021
-27-08-2021
-27-08-2021
-27-08-2021
-27-08-2021
-27-08-2021
-27-08-2021
-31-08-2018
-31-08-2018
-14-06-2022
-16-06-2010
-31-08-2018
-31-08-2018
-31-08-2018
-31-08-2018
-31-08-2018
-31-08-2018
-31-08-2018
-31-08-2018
-31-08-2018
-27-08-2021
-16-06-2010
-
-Entrada en vigur
-01-07-2005
-01-01-2011
-01-01-2019
-01-07-2018
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2019
-01-07-2018
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2013
-01-01-2010
-01-01-2022
-01-01-2017
-01-01-2019
-01-01-2013
-01-01-2017
-01-01-2019
-01-01-2011
-01-01-2017
-01-01-2022
-01-01-2022
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2011
-01-01-2019
-01-01-2019
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2019
-01-01-2019
-01-01-2025
-01-01-2011
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2019
-01-01-2022
-01-01-2011
-
-Modificaziun
-emprima versiun
-midada
-midada
-midada dal titel
-midada
-integraziun
-integraziun
-midada
-integraziun
-midada dal titel
-integraziun
-midada dal titel
-integraziun
-integraziun
-revisiun totala
-revisiun totala
-midada dal titel
-midada
-midada
-midada
-midada
-midada
-midada
-midada
-aboliziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-aboliziun
-midada
-integraziun
-integraziun
-midada dal titel
-midada
-midada
-midada
-midada
-integraziun
-midada
-integraziun
-integraziun
-integraziun
-integraziun
-midada
-midada
-integraziun
-integraziun
-aboliziun
-integraziun
-midada dal titel
-midada
-integraziun
-integraziun
-integraziun
-integraziun
-midada
-
-Publicaziun en la CUL
-2010, 2407
-2018-023
-2018-002
-2018-023
-2018-023
-2018-023
-2018-023
-2018-002
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2021-049
-2016-001
-2018-023
-2016-001
-2018-023
-2010, 2491
-2016-001
-2021-049
-2021-049
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2010, 2407
-2018-023
-2018-023
-2021-049
-2021-049
-2021-049
-2021-049
-2021-049
-2021-049
-2021-049
-2021-049
-2021-049
-2018-023
-2018-023
-2023-008
-2010, 2407
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2018-023
-2021-049
-2010, 2407
-
-23
-
-613.000
-Element
 Art. 36a
 Art. 36b
 Art. 36c
@@ -1892,9 +2327,42 @@ Art. 36m
 Art. 36n
 Titel 11.
 
-24
+28
 
 Conclus
+31-08-2018
+27-08-2021
+27-08-2021
+27-08-2021
+27-08-2021
+27-08-2021
+27-08-2021
+27-08-2021
+27-08-2021
+27-08-2021
+31-08-2018
+31-08-2018
+14-06-2022
+16-06-2010
+31-08-2018
+31-08-2018
+31-08-2018
+31-08-2018
+27-08-2025
+31-08-2018
+31-08-2018
+31-08-2018
+31-08-2018
+31-08-2018
+27-08-2021
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+27-08-2025
+16-06-2010
 16-06-2010
 16-06-2010
 16-06-2010
@@ -1915,6 +2383,39 @@ Conclus
 16-06-2010
 
 Entrada en vigur
+01-01-2019
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2019
+01-01-2019
+01-01-2025
+01-01-2011
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2026
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2019
+01-01-2022
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2026
+01-01-2011
 01-01-2011
 01-01-2011
 01-01-2011
@@ -1936,6 +2437,39 @@ Entrada en vigur
 
 Modificaziun
 integraziun
+midada dal titel
+midada
+midada
+midada
+midada
+integraziun
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+midada
+midada
+integraziun
+integraziun
+aboliziun
+integraziun
+aboliziun
+midada dal titel
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+midada
+integraziun
 integraziun
 integraziun
 integraziun
@@ -1955,6 +2489,39 @@ integraziun
 integraziun
 
 Publicaziun en la CUL
+2018-023
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2021-049
+2018-023
+2018-023
+2023-008
+2010, 2407
+2018-023
+2018-023
+2018-023
+2018-023
+2025-071
+2018-023
+2018-023
+2018-023
+2018-023
+2018-023
+2021-049
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2025-071
+2010, 2407
 2010, 2407
 2010, 2407
 2010, 2407
