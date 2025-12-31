@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/826"
 title: "Regolamento del Tribunale penale federale del 31 agosto 2010 sulle spese, gli emolumenti, le ripetibili e le indennità della procedura penale federale (RSPPF)"
 short: "RSPPF"
 lang: "it"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/826/20240901/it/xml/fedlex-data-admin-ch-eli-cc-2010-826-20240901-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/826/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2010-826-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento del Tribunale penale federale<br>sulle spese, gli emolumenti, le rip
 
 (RSPPF)
 
-del 31 agosto 2010 (Stato 1° settembre 2024)
+del 31 agosto 2010 (Stato 1° gennaio 2026)
 
 Il Tribunale penale federale (TPF),
 
@@ -148,6 +148,8 @@ Le disposizioni previste per la difesa d’ufficio si applicano pure al calcolo 
 
 Se l’avvocato non presenta alcuna nota delle spese entro la conclusione dell’udienza finale o entro un termine fissato da chi dirige il procedimento oppure, nelle procedure davanti alla Corte dei reclami penali, al più tardi al momento dell’inoltro dell’unica o ultima memoria, il giudice fissa l’onorario secondo libero apprezzamento.
 
+<sup>3</sup> Il tempo di viaggio è compensato alla metà dell’indennità oraria in conformità al capoverso 1; il tempo di attesa è compensato per intero.[^14]
+
 ###### Art. 13 Spese
 
 <sup>1</sup> Le spese sono rimborsate secondo i costi effettivi.
@@ -158,7 +160,7 @@ Sono rimborsati al massimo:
 
 - a. per le trasferte in Svizzera: il costo del biglietto ferroviario di prima classe con l’abbonamento a metà prezzo;
 - b. per le trasferte in aereo dall’estero: il prezzo del volo in classe economica;
-- c. per il pranzo e la cena: gli importi di cui all’articolo 43 dell’ordinanza del DFF del 6 dicembre 2001[^14] concernente l’ordinanza sul personale federale (O-OPers**)**;
+- c. per il pranzo e la cena: gli importi di cui all’articolo 43 dell’ordinanza del DFF del 6 dicembre 2001[^15] concernente l’ordinanza sul personale federale (O-OPers**)**;
 - d. per il pernottamento colazione compresa: il costo di una camera singola in un albergo di categoria tre stelle, nel luogo dell’atto di procedura;
 - e. per fotocopia 50 centesimi, rispettivamente 20 centesimi per grandi quantità.
 
@@ -201,7 +203,7 @@ Le spese sono rimborsate secondo i costi effettivi. Sono rimborsati al massimo:
 
 - a. per le trasferte in Svizzera: il costo del biglietto ferroviario di seconda classe con l’abbonamento a metà prezzo;
 - b. per le trasferte in aereo dall’estero: il prezzo del volo in classe economica;
-- c. per il pranzo e la cena: gli importi di cui all’articolo 43 O-OPers[^15];
+- c. per il pranzo e la cena: gli importi di cui all’articolo 43 O-OPers[^16];
 - d. per il pernottamento colazione compresa: il costo di una camera singola in un albergo di categoria tre stelle, nel luogo dell’atto di procedura.
 
 <sup>2</sup> Invece del prezzo del biglietto ferroviario può essere accordata a titolo eccezionale, in particolare in caso di notevole risparmio di tempo, un’indennità per l’utilizzo del veicolo privato; tale indennità è fissata in funzione dei chilometri percorsi, conformemente all’articolo 46 O-OPers.
@@ -214,23 +216,23 @@ Le spese sono rimborsate secondo i costi effettivi. Sono rimborsati al massimo:
 
 Le persone informate sui fatti o altri terzi che sono toccati da misure probatorie hanno diritto alla stessa indennità dei testimoni.
 
-## Sezione 4: Indennità a periti[^16]
+## Sezione 4: Indennità a periti[^17]
 
-###### Art. 19 ... [^17]
+###### Art. 19 ... [^18]
 
 <sup>1</sup> In linea di massima, i periti sono indennizzati in funzione delle prestazioni fornite. La tariffa è calcolata in base alle necessarie conoscenze professionali e alla difficoltà d’esecuzione; nel caso di periti liberi professionisti, l’indennità è calcolata di regola secondo le tariffe in uso nella rispettiva associazione professionale o secondo convenzione. Di regola, l’indennità è fissata in base all’onorario presentato dal perito.
 
 <sup>2</sup> Prima di incaricare il perito, chi dirige il procedimento può chiedere un preventivo.
 
-<sup>3</sup> Se la fattura risulta eccessiva, chi dirige il procedimento può ridurre l’indennità. Le inadempienze del perito sono disciplinate dall’articolo 191 CPP[^18].
+<sup>3</sup> Se la fattura risulta eccessiva, chi dirige il procedimento può ridurre l’indennità. Le inadempienze del perito sono disciplinate dall’articolo 191 CPP[^19].
 
 <sup>4</sup> Per le indennità di trasferta e di vitto nonché per le altre spese dei periti, si applicano per analogia, salvo convenzione contraria, le tariffe dell’articolo 13.
 
 <sup>5</sup> Gli onorari e le spese si intendono IVA esclusa.
 
-## Sezione 4a: Indennità a interpreti e traduttori[^19]
+## Sezione 4a: Indennità a interpreti e traduttori[^20]
 
-###### Art. 20[^20] Principio
+###### Art. 20[^21] Principio
 
 <sup>1</sup> Di regola, l’indennità per gli interpreti e i traduttori si basa sui prezzi di mercato ma ammonta al massimo a 130 franchi all’ora per gli interpreti e a 140 franchi per pagina standard per i traduttori. Una pagina standard è composta di 1800 caratteri (spazi inclusi); determinante per il calcolo è il testo di partenza.
 
@@ -238,7 +240,7 @@ Le persone informate sui fatti o altri terzi che sono toccati da misure probator
 
 <sup>3</sup> Il tempo di viaggio è compensato alla metà della tariffa oraria in conformità al capoverso 1; il tempo di attesa è compensato per intero.
 
-###### Art. 20a[^21] Indennità forfettaria
+###### Art. 20a[^22] Indennità forfettaria
 
 <sup>1</sup> In casi particolari può essere concordata un’indennità forfettaria.
 
@@ -246,13 +248,13 @@ Le persone informate sui fatti o altri terzi che sono toccati da misure probator
 
 <sup>3</sup> Nel determinare l’indennità forfettaria, chi dirige il procedimento prende in considerazione le tariffe di cui all’articolo 20 nonché il tempo di lavoro necessario stimato.
 
-###### Art. 20b[^22] Annullamento, rinvio o riduzione del mandato
+###### Art. 20b[^23] Annullamento, rinvio o riduzione del mandato
 
 <sup>1</sup> Se i dibattimenti della causa durano un giorno e il mandato dell’interprete viene annullato o rinviato meno di due giorni lavorativi prima della data prevista, all’interprete è corrisposta un’indennità forfettaria di 200 franchi al giorno e saranno rimborsate le spese inevitabili da lui sostenute.
 
 <sup>2</sup> Se i dibattimenti si svolgono su più giorni, in caso di annullamento o riduzione importante del mandato dell’interprete con breve preavviso, il compenso è stabilito da chi dirige il procedimento secondo il suo apprezzamento.
 
-###### Art. 20c[^23] Calcolo
+###### Art. 20c[^24] Calcolo
 
 <sup>1</sup> Se la fattura risulta eccessiva, segnatamente se il mandato non è stato eseguito correttamente o entro i termini prefissati, chi dirige il procedimento può ridurre l’indennità.
 
@@ -276,37 +278,38 @@ Le persone informate sui fatti o altri terzi che sono toccati da misure probator
 
 <sup>1</sup> Il presente regolamento entra in vigore il 1° gennaio 2011.
 
-<sup>2</sup> Il regolamento del 26 settembre 2006[^24] sulle ripetibili nei procedimenti davanti al Tribunale penale federale e il regolamento dell’11 febbraio 2004[^25] sulle tasse di giustizia del Tribunale penale federale sono abrogati.
+<sup>2</sup> Il regolamento del 26 settembre 2006[^25] sulle ripetibili nei procedimenti davanti al Tribunale penale federale e il regolamento dell’11 febbraio 2004[^26] sulle tasse di giustizia del Tribunale penale federale sono abrogati.
 
 <sup>3</sup> Il presente regolamento si applica anche alle cause pendenti al momento della sua entrata in vigore.
 
-###### Art. 22a[^26] Disposizione transitoria della modifica del 21 agosto 2018
+###### Art. 22a[^27] Disposizione transitoria della modifica del 21 agosto 2018
 
 La modifica del 21 agosto 2018 si applica anche alle cause pendenti al momento della sua entrata in vigore.
 
 [^1]: RS 173.71
 [^2]: RS 172.021
 [^3]: RS 313.0
-[^4]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
-[^5]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
+[^4]: Nuovo testo giusta la cifra I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
+[^5]: Nuovo testo giusta la cifra I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
 [^6]: RS 312.0
-[^7]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
-[^8]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
-[^9]: Nuovo testo giusta il n. I dell’O del TPF del 20 ago. 2019, in vigore dal 1° dic. 2019 (RU 2019 3223).
+[^7]: Nuovo testo giusta la cifra I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
+[^8]: Nuovo testo giusta la cifra I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
+[^9]: Nuovo testo giusta la cifra I dell’O del TPF del 20 ago. 2019, in vigore dal 1° dic. 2019 (RU 2019 3223).
 [^10]: RS 312.0
-[^11]: Introdotto dal n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
+[^11]: Introdotto dalla cifra I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
 [^12]: RS 312.0
 [^13]: RS 312.0
-[^14]: RS 172.220.111.31
+[^14]: Introdotto dalla cifra I dall’O del TPF del 29 lug. 2025, in vigore dal 1° gen. 2026 (RU 2025 500).
 [^15]: RS 172.220.111.31
-[^16]: Nuovo testo giusta il n. I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
-[^17]: Abrogata dal n. I dell’O del TPF del 22 lug. 2024, con effetto dal 1° set. 2024 (RU 2024 385).
-[^18]: RS 312.0
-[^19]: Introdotto dal n. I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
-[^20]: Nuovo testo giusta il n. I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
-[^21]: Introdotto dal n. I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
-[^22]: Introdotto dal n. I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
-[^23]: Introdotto dal n. I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
-[^24]: [RU 2006 4467, 2008 5959]
-[^25]: [RU 2004 1585]
-[^26]: Introdotto dal n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).
+[^16]: RS 172.220.111.31
+[^17]: Nuovo testo giusta la cifra I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
+[^18]: Abrogata dalla cifra I dell’O del TPF del 22 lug. 2024, con effetto dal 1° set. 2024 (RU 2024 385).
+[^19]: RS 312.0
+[^20]: Introdotto dalla cifra I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
+[^21]: Nuovo testo giusta la cifra I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
+[^22]: Introdotto dalla cifra I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
+[^23]: Introdotto dalla cifra I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
+[^24]: Introdotto dalla cifra I dell’O del TPF del 22 lug. 2024, in vigore dal 1° set. 2024 (RU 2024 385).
+[^25]: [RU 2006 4467, 2008 5959]
+[^26]: [RU 2004 1585]
+[^27]: Introdotto dalla cifra I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4579).

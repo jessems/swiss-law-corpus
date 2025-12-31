@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/826"
 title: "Règlement du Tribunal pénal fédéral du 31 août 2010 sur les frais, émoluments, dépens et indemnités de la procédure pénale fédérale (RFPPF)"
 short: "RFPPF"
 lang: "fr"
-version: "2024-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/826/20240901/fr/xml/fedlex-data-admin-ch-eli-cc-2010-826-20240901-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/826/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-826-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement du Tribunal pénal fédéral<br>sur les frais, émoluments, dépens e
 
 (RFPPF)
 
-du 31 août 2010 (État le 1<sup>er</sup> septembre 2024)
+du 31 août 2010 (État le 1<sup>er</sup> janvier 2026)
 
 Le Tribunal pénal fédéral (TPF),
 
@@ -148,6 +148,8 @@ Les dispositions prévues pour la défense d’office s’appliquent également 
 
 Lorsque l’avocat ne fait pas parvenir le décompte de ses prestations avant la clôture des débats ou dans le délai fixé par la direction de la procédure, ou encore, dans la procédure devant la Cour des plaintes, avec son unique ou sa dernière écriture, le montant des honoraires est fixé selon l’appréciation de la cour.
 
+<sup>3</sup> Le temps de déplacement est indemnisé à hauteur de la moitié du tarif horaire fixé à l’al. 1, le temps d’attente est indemnisé intégralement.[^14]
+
 ###### Art. 13 Débours
 
 <sup>1</sup> Seuls les frais effectifs sont remboursés.
@@ -158,7 +160,7 @@ Le remboursement des frais ne peut cependant excéder:
 
 - a. pour les déplacements en Suisse: le prix du billet de chemin de fer de première classe demi-tarif;
 - b. pour les voyages en avion depuis l’étranger: le prix du billet en classe économique;
-- c. pour le déjeuner et le dîner: les montants visés à l’art. 43 de l’ordonnance du DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération (O-OPers)[^14];
+- c. pour le déjeuner et le dîner: les montants visés à l’art. 43 de l’ordonnance du DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération (O-OPers)[^15];
 - d. le prix d’une nuitée, y compris le petit-déjeuner, en chambre simple dans un hôtel de catégorie trois étoiles, au lieu de l’acte de la procédure;
 - e. 50 centimes par photocopie; en grande série, 20 centimes par photocopie.
 
@@ -201,7 +203,7 @@ Seuls les frais effectifs sont remboursés. Le remboursement des frais ne peut c
 
 - a. pour les déplacements en Suisse: le prix du billet de chemin de fer de deuxième classe demi-tarif;
 - b. pour le voyage en avion depuis l’étranger: le prix du billet en classe économique;
-- c. pour le déjeuner et le dîner: les montants visés à l’art. 43 O-OPers[^15];
+- c. pour le déjeuner et le dîner: les montants visés à l’art. 43 O-OPers[^16];
 - d. le prix d’une nuitée, y compris le petit-déjeuner, en chambre simple dans un hôtel de catégorie trois étoiles, au lieu de l’acte de procédure.
 
 <sup>2</sup> En lieu et place du remboursement des frais du voyage en train, une indemnité peut exceptionnellement être accordée pour l’usage d’un véhicule automobile privé, notamment s’il permet un gain de temps considérable; l’indemnité est fixée en fonction des kilomètres parcourus, conformément à l’art. 46 O-OPers.
@@ -214,23 +216,23 @@ Seuls les frais effectifs sont remboursés. Le remboursement des frais ne peut c
 
 Les personnes appelées à donner des renseignements ou d’autres tiers qui sont concernés par des mesures d’administration des preuves ont droit à l’indemnité qui est allouée aux témoins.
 
-## Section 4 Indemnités allouées aux experts[^16]
+## Section 4 Indemnités allouées aux experts[^17]
 
-###### Art. 19 …[^17]
+###### Art. 19 …[^18]
 
 <sup>1</sup> En règle générale, les experts sont indemnisés en fonction des prestations occasionnées par l’exécution de leur mandat. Le tarif appliqué est fonction des connaissances nécessaires ainsi que de la difficulté que présente l’exécution du mandat; les experts qui exercent leur activité à titre indépendant sont généralement indemnisés selon les tarifs de la branche à laquelle ils appartiennent ou selon convention. En règle générale, le montant de l’indemnité est fixé sur la base de la note d’honoraires adressée par l’expert.
 
 <sup>2</sup> Avant de confier un mandat d’expertise, la direction de la procédure peut demander un devis.
 
-<sup>3</sup> Si la facture semble surfaite, la direction de la procédure peut réduire le montant de l’indemnité. Les négligences de l’expert sont réglées par l’art. 191 CPP[^18].
+<sup>3</sup> Si la facture semble surfaite, la direction de la procédure peut réduire le montant de l’indemnité. Les négligences de l’expert sont réglées par l’art. 191 CPP[^19].
 
 <sup>4</sup> Sauf convention contraire, les tarifs fixés à l’art. 13 s’appliquent par analogie au remboursement des frais de voyage et de repas ainsi qu’aux autres débours des experts.
 
 <sup>5</sup> Les honoraires et débours s’entendent hors TVA.
 
-## Section 4a Indemnités allouées aux interprètes et aux traducteurs[^19]
+## Section 4a Indemnités allouées aux interprètes et aux traducteurs[^20]
 
-###### Art. 20[^20] Indemnités allouées aux interprètes et aux traducteurs
+###### Art. 20[^21] Indemnités allouées aux interprètes et aux traducteurs
 
 <sup>1</sup> En règle générale, les interprètes et les traducteurs sont indemnisés selon les prix du marché, mais au maximum à hauteur de 130 francs par heure pour les interprètes et de 140 francs par page standard pour les traducteurs. Une page standard comprend 1 800 caractères espaces comprises; le texte source est déterminant.
 
@@ -238,7 +240,7 @@ Les personnes appelées à donner des renseignements ou d’autres tiers qui son
 
 <sup>3</sup> Le temps de déplacement est indemnisé à hauteur de la moitié du taux horaire fixé à l’al. 1, le temps d’attente est indemnisé intégralement.
 
-###### Art. 20a[^21] Indemnité forfaitaire
+###### Art. 20a[^22] Indemnité forfaitaire
 
 <sup>1</sup> Dans des cas particuliers, une indemnisation forfaitaire peut être convenue.
 
@@ -246,13 +248,13 @@ Les personnes appelées à donner des renseignements ou d’autres tiers qui son
 
 <sup>3</sup> Lorsqu’elle fixe l’indemnité forfaitaire, la direction de la procédure tient compte des taux prévus à l’art. 20 et du temps de travail estimé.
 
-###### Art. 20b[^22] Annulation, report ou réduction de l’intervention
+###### Art. 20b[^23] Annulation, report ou réduction de l’intervention
 
 <sup>1</sup> Lorsque les débats de la cause durent une journée et que l’intervention de l’interprète est annulée ou reportée moins de 2 jours ouvrables avant la date prévue, une indemnité forfaitaire de 200 francs par jour est allouée à l’interprète et les frais inévitables qu’il a engagés sont remboursés.
 
 <sup>2</sup> En cas d’annulation ou de réduction importante de l’intervention de l’interprète à court terme, lorsque les débats se déroulent sur plusieurs jours, l’indemnité est fixée par la direction de la procédure selon son appréciation.
 
-###### Art. 20c[^23] Calcul
+###### Art. 20c[^24] Calcul
 
 <sup>1</sup> Si la facture semble surfaite, notamment parce que l’interprète ou le traducteur ne s’est pas acquitté correctement de son mandat ou n’a pas respecté le délai fixé, la direction de la procédure peut réduire le montant de l’indemnité.
 
@@ -276,11 +278,11 @@ Les personnes appelées à donner des renseignements ou d’autres tiers qui son
 
 <sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2011.
 
-<sup>2</sup> Le règlement du 26 septembre 2006 sur les dépens et indemnités alloués devant le Tribunal pénal fédéral[^24] et le règlement du 11 février 2004 fixant les émoluments judiciaires perçus par le Tribunal pénal fédéral[^25] sont abrogés.
+<sup>2</sup> Le règlement du 26 septembre 2006 sur les dépens et indemnités alloués devant le Tribunal pénal fédéral[^25] et le règlement du 11 février 2004 fixant les émoluments judiciaires perçus par le Tribunal pénal fédéral[^26] sont abrogés.
 
 <sup>3</sup> Le présent règlement s’applique aussi aux affaires pendantes au moment de son entrée en vigueur.
 
-###### Art. 22a[^26] Disposition transitoire relative à la modification du 21 août 2018
+###### Art. 22a[^27] Disposition transitoire relative à la modification du 21 août 2018
 
 La modification du 21 août 2018 s’applique aussi aux affaires pendantes au moment de son entrée en vigueur.
 
@@ -297,16 +299,17 @@ La modification du 21 août 2018 s’applique aussi aux affaires pendantes au mo
 [^11]: Introduit par le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4579).
 [^12]: RS 312.0
 [^13]: RS 312.0
-[^14]: RS 172.220.111.31
+[^14]: Introduit par le ch. I de l’O du TPF du 29 juil. 2025, en vigueur depuis le 1er janv. 2026 (RO 2025 500).
 [^15]: RS 172.220.111.31
-[^16]: Nouvelle teneur selon le ch. I de l’O du TPF du 22 juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 385).
-[^17]: Abrogé par le ch. I de l’O du TPF du 22 juil. 2024, avec effet au 1er sept. 2024 (RO 2024 385).
-[^18]: RS 312.0
-[^19]: Introduit par le ch. I de l’O du TPF du 22 juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 385).
-[^20]: Nouvelle teneur selon le ch. I de l’O du TPF du 22 juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 385).
-[^21]: Introduit par le ch. I de l’O du TPF du 22 juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 385).
+[^16]: RS 172.220.111.31
+[^17]: Nouvelle teneur selon le ch. I de l’O du TPF du 22 juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 385).
+[^18]: Abrogé par le ch. I de l’O du TPF du 22 juil. 2024, avec effet au 1er sept. 2024 (RO 2024 385).
+[^19]: RS 312.0
+[^20]: Introduit par le ch. I de l’O du TPF du 22 juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 385).
+[^21]: Nouvelle teneur selon le ch. I de l’O du TPF du 22 juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 385).
 [^22]: Introduit par le ch. I de l’O du TPF du 22 juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 385).
 [^23]: Introduit par le ch. I de l’O du TPF du 22 juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 385).
-[^24]: [RO 2006 4467, 2008 5959]
-[^25]: [RO 2004 1585]
-[^26]: Introduit par le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4579).
+[^24]: Introduit par le ch. I de l’O du TPF du 22 juil. 2024, en vigueur depuis le 1er sept. 2024 (RO 2024 385).
+[^25]: [RO 2006 4467, 2008 5959]
+[^26]: [RO 2004 1585]
+[^27]: Introduit par le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4579).
