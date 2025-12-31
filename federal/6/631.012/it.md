@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20251201-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20260101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFF<br>sulle agevolazioni doganali per le merci in base allo scopo
 
 (Ordinanza sulle agevolazioni doganali, OADo)
 
-del 4 aprile 2007 (Stato 1° dicembre 2025)
+del 4 aprile 2007 (Stato 1° gennaio 2026)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -374,15 +374,15 @@ Allegato 1
 | 1003. 90 49 | Orzo | per la fabbricazione di estratti di malto per alimenti | 1.85 |
 | 1004. 10 00 | *Avena Strigosa* Schreb. | per la concimazione verde | —.10 |
 | 1005. 90 29 | Granoturco | per la fabbricazione di pop-corn per l’alimentazione umana | —.50 |
-| 1007. 90 29 | Sorgo a grani | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.00 |
+| 1007. 90 29 | Sorgo a grani | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 3.00 |
 | 1008. 10 29 | Grano saraceno | per la fabbricazione di derrate alimentari, senza residui per il foraggiamento | —.60 |
 | 1008. 10 29 | Grano saraceno | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 29 29 | Miglio | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 30 20 | Scagliola | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
-| 1008. 40 29 | Fonio *(Digitaria spp.)* | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 7.50 |
-| 1008. 50 29 | Quinoa *(Chenopodium quinoa)* | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 7.50 |
-| 1008. 60 39 | Triticale | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 7.50 |
-| 1008. 90 27 | Altri cereali | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 7.50 |
+| 1008. 40 29 | Fonio *(Digitaria spp.)* | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.00 |
+| 1008. 50 29 | Quinoa *(Chenopodium quinoa)* | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.00 |
+| 1008. 60 39 | Triticale | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.00 |
+| 1008. 90 27 | Altri cereali | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.00 |
 | 1101. 00 43 | Farina di spelta | per la fabbricazione industriale di amido, glutine e glucosio | —.75 |
 | 1101. 00 48 | Farina di frumento | per la fabbricazione industriale di amido, glutine e glucosio | —.75 |
 | 1102. 20 10 | Farina di granturco | per l’alimentazione umana, senza residui per il foraggiamento | 20.— |
@@ -403,16 +403,16 @@ Allegato 1
 | 1104. 19 29 | Cereali schiacciati o in fiocchi di orzo | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 19 99 | Cereali schiacciati o in fiocchi di altri cereali | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 22 20 | Altri cereali lavorati di avena | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
-| 1104. 22 20 | Altri cereali lavorati di avena | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 15.60 |
+| 1104. 22 20 | Altri cereali lavorati di avena | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 13.20 |
 | 1104. 22 20 | Avena per farina, mondata, contenente ancora circa 10 per cento di grani non mondati | per la fabbricazione di prodotti finiti di avena per l’alimentazione umana | —.60 |
 | 1104. 23 90 | Altri cereali lavorati di granoturco | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 23 90 | Cosiddetto tritello di granoturco, cioè chicchi di granoturco spezzati grossolanamente, degerminati e mondati | per la fabbricazione di corn flakes | —.20 |
 | 1104. 23 90 | Cereali di granoturco spezzati | per usi tecnici | 1.— |
 | 1104. 29 13 | Altri cereali lavorati di spelta, mondati o perlati | per usi tecnici | 40.— |
 | 1104. 29 18 | Altri cereali lavorati di frumento (grano), di segala, di frumento segalato o di triticale, mondati o perlati | per usi tecnici | 40.— |
-| 1104. 29 22 | Altri cereali lavorati, di miglio | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | ––.50 |
+| 1104. 29 22 | Altri cereali lavorati di miglio | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 0.00 |
 | 1104. 29 22 | Altri cereali lavorati di miglio | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
-| 1104. 29 32 | Altri cereali lavorati, di orzo | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 13.20 |
+| 1104. 29 32 | Altri cereali lavorati di orzo | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 10.20 |
 | 1104. 29 32 | Altri cereali lavorati, di orzo | per la fabbricazione di derrate alimentari, senza residui per il foraggiamento | 10.— |
 | 1104. 29 99 | Altri cereali lavorati di altri cereali | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 30 89 | Germi di frumento | per la sgrassatura parziale, per l’alimentazione umana | 28.80 |
