@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2025-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5559/show_as_json"
+version: "2026-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/831.2/versions/5581/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialverordnung
 
 (SV)
 
-Vom 29.10.2007 (Stand 01.09.2025)
+Vom 29.10.2007 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -727,9 +727,17 @@ Davon abzuziehen sind Dossiers, die von professionellen Dritten im Auftrag der S
 
 ## 3.5. Alimentenbevorschussung und Inkassohilfe
 
-###### § 79 Bevorschussungs- und Inkassostelle, § 99 SG
+###### § 78<sup>bis</sup>\* Erforderliche Mittel und Kostenbeteiligung, § 102 Abs. 6 SG
 
-<sup>1</sup> Kantonale Bevorschussungs- und Inkassostelle namens des Departementes ist das Oberamt.\*
+<sup>1</sup> Die berechtigte Person verfügt über die erforderlichen Mittel, wenn sie gestützt auf die sinngemäss anwendbaren Kriterien von § 96 SG die Voraussetzungen für die Gewährung der Alimentenbevorschussung nicht erfüllt.
+
+<sup>2</sup> Die Kostenbeteiligung für die Leistungen der Fachstelle beträgt 4% des Inkassoerfolgs, maximal aber 800 Franken pro Jahr. In Härtefällen kann auf die Gebühr verzichtet werden.
+
+###### § 79 Zuständige Fachstelle und fachliche Anforderungen, § 104 Abs. 1<sup>bis</sup> SG\*
+
+<sup>1</sup> Zuständige Fachstelle namens des Departementes ist das Oberamt.\*
+
+<sup>2</sup> Die Mitarbeitenden der Fachstelle haben über einen Abschluss als Alimentenfachperson des Schweizerischen Verbandes für Alimentenfachleute (SVA) oder eine vergleichbare Ausbildung zu verfügen oder eine solche zum nächstmöglichen Zeitpunkt berufsbegleitend zu absolvieren.\*
 
 # 4. Unterstützung in Lebens- und Problemlagen
 
@@ -1189,6 +1197,10 @@ GS 102, 237
 | 24.09.2024 | 01.01.2025 | § 88 | Sachüberschrift geändert | GS 2024, 31 |
 | 27.05.2025 | 01.09.2025 | § 71 Abs. 3 | geändert | GS 2025, 17 |
 | 27.05.2025 | 01.09.2025 | § 100<sup>bis</sup> | eingefügt | GS 2025, 17 |
+| 23.09.2025 | 01.01.2026 | § 78<sup>bis</sup> | eingefügt | GS 2025, 41 |
+| 23.09.2025 | 01.01.2026 | § 79 | Sachüberschrift geändert | GS 2025, 41 |
+| 23.09.2025 | 01.01.2026 | § 79 Abs. 1 | geändert | GS 2025, 41 |
+| 23.09.2025 | 01.01.2026 | § 79 Abs. 2 | eingefügt | GS 2025, 41 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1298,7 +1310,11 @@ GS 102, 237
 | § 76 Abs. 2 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 77 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 78 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 78<sup>bis</sup> | 23.09.2025 | 01.01.2026 | eingefügt | GS 2025, 41 |
+| § 79 | 23.09.2025 | 01.01.2026 | Sachüberschrift geändert | GS 2025, 41 |
 | § 79 Abs. 1 | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
+| § 79 Abs. 1 | 23.09.2025 | 01.01.2026 | geändert | GS 2025, 41 |
+| § 79 Abs. 2 | 23.09.2025 | 01.01.2026 | eingefügt | GS 2025, 41 |
 | § 79<sup>bis</sup> | 11.06.2024 | 01.08.2024 | eingefügt | GS 2024, 14 |
 | § 79<sup>ter</sup> | 11.06.2024 | 01.08.2024 | eingefügt | GS 2024, 14 |
 | § 79<sup>quater</sup> | 11.06.2024 | 01.08.2024 | eingefügt | GS 2024, 14 |
