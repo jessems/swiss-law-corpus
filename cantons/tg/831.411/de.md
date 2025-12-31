@@ -1,138 +1,333 @@
 ---
 jurisdiction: "TG"
 number: "831.411"
-title: "Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht"
+title: "Gebührenreglement"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/237392/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/260851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18533"
 format: "pdf"
 ---
 
 831.411
 
-Gebührentarif der Ostschweizer BVG- und
-Stiftungsaufsicht
-vom 19. Juni 2019 (Stand 1. Januar 2020)
+Gebührenreglement (GebR)
+vom 7. November 2025 (Stand 1. Januar 2026)
 
-Erlassen von der Verwaltungskommission der Ostschweizer BVG- und Stiftungsaufsicht in Anwendung von Art. 11 lit. h der Interkantonalen Vereinbarung über die
-Ostschweizer BVG- und Stiftungsaufsicht1).
-Art. 1
+Erlassen vom Verwaltungsrat der BVG- und Stiftungsaufsicht der Kantone Zürich,
+Glarus, Schaffhausen, Appenzell Ausserrhoden, Appenzell Innerrhoden, St.Gallen,
+Graubünden, Thurgau und Tessin (ATIOZ) mit Sitz in Zürich und Zweigniederlassungen in den Kantonen St.Gallen und Tessin gestützt auf Art. 16 Ziff. 9 der interkantonalen Vereinbarung über die BVG- und Stiftungsaufsicht (IVBSA)1).
 
-Kostentragung der Vorsorgeeinrichtungen und Einrichtungen, die nach
-ihrem Zweck der beruflichen Vorsorge dienen, a) Gebührenansätze
-1 Für Vorsorgeeinrichtungen gelten folgende Gebührenansätze (Nr.):
-10
-jährliche Berichterstattungen
-1.
-Vorsorgeeinrichtungen i.S.v. Art. 1 Abs. 2 FZG2): Fr. 500 bis
-Fr. 30'000
-2.
-alle übrigen Einrichtungen, die nach ihrem Zweck der beruflichen
-Vorsorge dienen3): Fr. 500 bis Fr. 20'000
-11
-Registrierung oder Streichung im Register für berufliche Vorsorge bzw. in der
-Liste der nicht registrierten Vorsorgeeinrichtungen4): Fr. 300 bis Fr. 5'000
-12
-Unterstellung unter die gesetzliche Aufsicht5): Fr. 300 bis Fr. 5'000
-13
-Neuschrift der Stiftungsurkunde oder der Statuten: Fr. 300 bis Fr. 5'000
-14
-Zusammenschluss (Fusion) oder Aufhebung: 1 ‰ des übertragenen Vermögens, wenigstens Fr. 300 und höchstens Fr. 5'000
-15
-Vermögensübertragungen oder -aufhebungen: 1 ‰ des übertragenen Vermögens, wenigstens Fr. 300 und höchstens Fr. 5'000
-16
-Genehmigung von Reglementen über Teilliquidationen: Fr. 300 bis Fr. 5'000
-17
-zusätzliche Amtshandlungen wie Mahnungen: Fr. 150 bis Fr. 5'000
-18
-aufsichtsrechtliche Massnahmen6): Fr. 300 bis Fr. 5'000
+I. Allgemeine Bestimmungen
+§ 1
+Gegenstand
+1 Die Gebühren, welche die ATIOZ, BVG- und Stiftungsaufsicht Tessin, Ostschweiz
+und Zürich für ihre Tätigkeit erhebt, bemessen sich nach diesem Reglement.
+§ 2
+Grundsätze
+1 Die Gebühren werden nach Massgabe von Art. 21 und Art. 22 IVBSA erhoben.
+2 Bei der Gebührenerhebung wird zwischen folgenden Bereichen unterschieden:
+a.
+Vorsorgeeinrichtungen sowie Einrichtungen, die nach ihrem Zweck der beruflichen Vorsorge dienen, gemäss Art. 61 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) 2) («Vorsorgeeinrichtungen»)
+b.
+klassische Stiftungen gemäss Art. 84 des Schweizerischen Zivilgesetzbuches
+(ZGB)3) («klassische Stiftungen»)
+3 Die Gebühren werden für den Bereich Vorsorgeeinrichtungen und den Bereich
+Klassische Stiftungen separat festgelegt.
+4 Das Kostendeckungsprinzip gilt je Bereich.
 
 1)
 2)
+3)
 
 RB 831.41
-Bundesgesetz über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invali denvorsorge (Freizügigkeitsgesetz, FZG; SR 831.42)
-3)
-Art. 62 Abs. 1 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG; SR 831.40)
-4)
-Art. 48 Abs. 1 BVG bzw. Art. 3 Abs. 2 lit. b der Verordnung über die Aufsicht in der beruflichen Vorsorge (BVV 1; SR 831.435.1)
-5)
-Art. 61 Abs. 1 BVG in Verbindung mit Art. 11 lit. a der Verfahrensrechtlichen Bestimmungen der Ostschweizer BVG- und Stiftungsaufsicht (AVS)
-6)
-Art. 62 BVG in Verbindung mit Art. 12 AVS
+SR 831.40
+SR 210
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 831.411
-Art. 2
-b) Weiterbelastung von Kosten aus der Oberaufsicht
-1 Die Vorsorgeeinrichtungen tragen die tatsächlichen Kosten, die der Ostschweizer
-BVG- und Stiftungsaufsicht nach den bundesrechtlichen Bestimmungen über die
-Oberaufsicht als jährliche Aufsichtsabgabe sowie als Gebühren für Verfügungen und
-Dienstleistungen in Rechnung gestellt werden1).
-2 Für die Weiterbelastung von Aufsichtsabgabe und Gebühren werden die für die
-Bemessung der jährlichen Aufsichtsabgabe geltenden bundesrechtlichen Bestimmungen sachgemäss angewendet2).
-Art. 3
-Kostentragung der klassischen Stiftungen
-1 Für klassische Stiftungen gelten folgende Gebührenansätze (Nr.):
-20
-jährliche Berichterstattungen: Fr. 250 bis Fr. 2'500
-21
-Unterstellung unter die gesetzliche Aufsicht3): Fr. 150 bis Fr. 2'500
-22
-Neuschrift der Stiftungsurkunde: Fr. 150 bis Fr. 2'500
-23
-Zusammenschluss (Fusion) oder Aufhebung: 1 ‰ des übertragenen Vermögens, wenigstens Fr. 150 und höchstens Fr. 2'500
-24
-Vermögensübertragungen oder -aufteilungen: 1 ‰ des übertragenen Vermögens, wenigstens Fr. 150 und höchstens Fr. 2'500
-25
-zusätzliche Amtshandlungen wie Mahnungen: Fr. 150 bis Fr. 2'500
-26
-aufsichtsrechtliche Massnahmen4): Fr. 150 bis Fr. 2'500
-Art. 4
-Erhöhte Gebührenansätze
-1 Die Gebühren nach Art. 1 und 3 dieses Erlasses können für aussergewöhnlich komplizierte aufsichtsbehördliche Amtshandlungen bis auf das Doppelte des Höchstansatzes festgesetzt werden.
-Art. 5
-Aufhebung bisherigen Rechts
-1 Der Gebührentarif der Ostschweizer BVG- und Stiftungsaufsicht vom 8. Juli 2015
-wird per 31. Dezember 2019 aufgehoben.
-Art. 6
-Vollzugsbeginn
-1 Dieser Erlass wird ab 1. Januar 2020 angewendet.
 
-1)
+GebR
 
-Art. 64 ff., insbesondere Art. 64c BVG in der Fassung gemäss Änderung vom 19. März
-2010 (BBl 2010, 2017 ff.)
-Art. 64c Abs. 2 lit. a und Abs. 3 BVG in der Fassung gemäss Änderung vom 19. März 2010
-(BBl 2010, 2017 ff.) sowie Art. 7 Abs. 1 BVV 1
-3)
-Art. 84 Abs. 1 des Schweizerischen Zivilgesetzbuches (ZGB; SR 210 in Verbindung mit
-Art. 11 lit. a AVS
-4)
-Art. 80 ff. ZGB in Verbindung mit Art. 12 AVS
-2)
+II. Jährliche Aufsichtsgebühr
+§ 3
+Allgemeine Bestimmungen
+1 Die jährliche Aufsichtsgebühr deckt die Grundkosten der Aufsichtstätigkeit. Sie ist
+von allen der Aufsicht der ATIOZ unterstellten Vorsorgeeinrichtungen und klassischen Stiftungen zu entrichten, unabhängig von der Dauer der Beaufsichtigung.
+2 Bei der Gebührenerhebung wird zusätzlich zur Unterscheidung gemäss § 2 Abs. 2
+innerhalb der beiden Bereiche zwischen folgenden Einrichtungen unterschieden:
+a.
+im Bereich Vorsorgeeinrichtungen solche, denen mehrere, wirtschaftlich oder
+finanziell nicht eng verbundene Arbeitgeber angeschlossen sind, sowie Verbandsvorsorgeeinrichtungen («Sammel- und Gemeinschaftseinrichtungen»)
+b.
+im Bereich Klassische Stiftungen solche, die mehr als 10 Vollzeitstellen und
+eine Bilanzsumme von mehr als 1 Mio. Franken haben («klassische Stiftungen
+mit Betrieb»)
+3 Damit gelten unter Berücksichtigung von § 2 Abs. 2 und § 3 Abs. 2 separate jährliche Aufsichtsgebühren für
+a.
+Vorsorgeeinrichtungen
+b.
+Sammel- und Gemeinschaftseinrichtungen
+c.
+klassische Stiftungen
+d.
+klassische Stiftungen mit Betrieb
+§ 4
+Berechnung der Jahresgebühr
+1 Die jährliche Aufsichtsgebühr wird für jede Einrichtung auf Grundlage ihrer Bilanzsumme einschliesslich nicht bilanzierter Rückkaufswerten aus Versicherungsverträgen («Bilanzsumme») sowie einem Eigenkapitalfaktor und einem Tariffaktor
+nach den im Anhang angegebenen Formeln berechnet.
+2 Die Bilanzsumme wird anhand der Daten der Jahresrechnung per 31. Dezember
+des Vorjahres bestimmt. Liegt der Bilanzstichtag an einem anderen Datum, wird auf
+diesen abgestellt.
+3 Der Eigenkapitalfaktor und der Tariffaktor je Bereich betragen bei Inkrafttreten des
+vorliegenden Reglements eins. Sie können vom Verwaltungsrat unter Berücksichtigung von § 10 erhöht oder gesenkt werden. Der jeweils gültige Wert der Faktoren
+wird in geeigneter Form publiziert.
+§ 5
+Berechnung bei fehlender Bilanzsumme
+1 Liegt keine Jahresrechnung vor, wird eine jährliche Mindestgebühr von Fr. 600 für
+Vorsorgeeinrichtungen und von Fr. 400 für klassische Stiftungen erhoben.
 
 2
 
+GebR
+
 831.411
+
+III. Weitere Gebühren
+§ 6
+Allgemeine Bestimmungen
+1 Die Gebühren für Prüfungen, Verfügungen und weitere Dienstleistungen werden
+nach Aufwand innerhalb des Gebührenrahmens gemäss § 7 und § 8 festgesetzt.
+2 Tätigkeiten, für welche kein Gebührenrahmen festgesetzt ist, werden nach Aufwand mit einem Stundensatz von Fr. 100 bis Fr. 200 je Funktionsstufe der ausführenden Person in Rechnung gestellt.
+3 Erfordern Tätigkeiten gemäss § 7 und § 8 einen aussergewöhnlich hohen Aufwand,
+können die Gebühren gemäss Gebührenrahmen bis zum doppelten Höchstbetrag erhöht werden. Für die Berechnung wird der Stundensatz gemäss Abs. 2 berücksichtigt.
+§ 7
+Vorsorgeeinrichtungen
+1 Die Gebühr für Prüfungen, Verfügungen und weitere Dienstleistungen im Bereich
+Vorsorgeeinrichtungen werden innerhalb des folgenden Gebührenrahmens nach
+Aufwand festgesetzt:
+a.
+Aufsichtsübernahme und -entlassung:
+je Fr. 1'000 bis Fr. 5'000
+1.
+Übernahme bei Neugründung
+2.
+Übernahme von einer anderen Aufsichtsbehörde
+3.
+Entlassung aus der Aufsicht / Sitzverlegung in einen anderen Kanton
+b.
+Register für die berufliche Vorsorge:
+je Fr. 500 bis Fr. 2'500
+1.
+Eintragung
+2.
+Änderung eines Registereintrags
+3.
+Streichung eines Registereintrags
+4.
+Genehmigung Schlussbericht
+c.
+Teilliquidation:
+je Fr. 1'000 bis Fr. 10'000
+1.
+Genehmigung Teilliquidationsreglement
+2.
+Überprüfung Teilliquidation
+d.
+teilweise Vermögensübertragung
+Fr. 1'000 bis Fr. 10'000
+e.
+Übernahme von Rentnerbeständen
+Fr. 1'000 bis Fr. 10'000
+f
+Aufhebung:
+je Fr. 1'000 bis Fr. 20'000
+1.
+Aufhebungsverfügung / In-Liquidationssetzung
+2.
+Genehmigung Vermögensübertragung nach Obligationenrecht
+3.
+Genehmigung Verteilungsplan
+g.
+Genehmigung Fusion, Umwandlung oder Vermögensübertragung nach Fusionsgesetz
+Fr. 5'000 bis Fr. 30'000
+h.
+Urkundenänderung
+Fr. 500 bis Fr. 10'000
+i.
+Prüfung von Reglementen und deren Änderungen
+Fr. 250 bis Fr. 10'000
+
+3
+
+831.411
+j.
+k.
+l.
+
+GebR
+
+Prüfung von Anschlussverträgen bei Sammel- und
+Gemeinschaftseinrichtungen
+Fr. 250 bis Fr. 5'000
+aufsichtsrechtliche Massnahmen (ohne externe Kosten) Fr. 500 bis Fr. 50'000
+Aufsichtsdialoge
+nach Aufwand
+
+§ 8
+Klassische Stiftungen
+1 Die Gebühr für Prüfungen, Verfügungen und weitere Dienstleistungen im Bereich
+Klassische Stiftungen werden innerhalb des folgenden Gebührenrahmens nach Aufwand festgesetzt:
+a.
+Aufsichtsübernahme und -entlassung
+je Fr. 1'000 bis Fr. 5'000
+1.
+Übernahme bei Neugründung
+2.
+Übernahme von einer anderen Aufsichtsbehörde
+3.
+Entlassung aus der Aufsicht / Sitzverlegung in einen anderen Kanton
+b.
+Befreiung von der Revisionspflicht und deren Widerruf Fr. 500 bisFr. 2'500
+c.
+teilweise Vermögensübertragung
+Fr. 1'000 bis Fr. 10'000
+d.
+Aufhebung (inkl. Vermögensübertragung nach Obligationenrecht)
+Fr. 1'000 bis Fr. 10'000
+e.
+Genehmigung Fusion oder Vermögensübertragung nach Fusionsgesetz
+Fr. 2'500 bis Fr. 30'000
+f.
+Urkundenänderung
+Fr. 500 bis Fr. 10'000
+g.
+Prüfung von Reglementen und deren Änderungen
+Fr. 250 bisFr. 10'000
+h.
+aufsichtsrechtliche Massnahmen (ohne externe Kosten) Fr. 500 bis Fr. 50'000
+i.
+Aufsichtsdialoge
+nach Aufwand
+j.
+Rekursentscheide
+nach Aufwand
+
+IV. Weitere Bestimmungen
+§ 9
+Fälligkeit
+1 Gebühren werden 30 Tage nach Rechnungsdatum fällig.
+2 Ab der 1. Mahnung kann ein Verzugszins von 5 % erhoben werden.
+§ 10
+Anpassung
+1 Der Verwaltungsrat kann die Gebühren nach Massgabe von Art. 23 IVBSA erhöhen oder senken.
+2 Die Anpassung kann durch Erhöhung oder Senkung des Eigenkapitalfaktors oder
+des Tariffaktors der jährlichen Aufsichtsgebühr erfolgen.
+
+4
+
+GebR
+
+831.411
+
+V. Schlussbestimmungen
+§ 11
+Schlussbestimmungen
+1 Das Gebührenreglement ist vom Konkordatsrat zu genehmigen. Es tritt nach dessen Genehmigung am 1. Januar 2026 in Kraft.
+2 Das Gebührenreglement ist gemäss Art. 8 IVBSA zu publizieren.
+
+VI. Übergangsbestimmungen
+§ 12
+Übergangsbestimmungen
+1 Die jährliche Aufsichtsgebühr wird ab 31. Dezember 2025 und später nach diesem
+Reglement, insbesondere nach § 3 bis § 5, erhoben.
+2 Bei den Gebühren für Prüfungen, Verfügungen und weitere Dienstleistungen wird
+unter Vorbehalt von § 12 Abs. 3 auf den Zeitpunkt der Einleitung des Verfahrens
+abgestellt. Die Gebühren für Verfahren, die nach dem 31. Dezember 2025 eröffnet
+werden, werden nach diesem Reglement, insbesondere nach § 6 bis § 8, erhoben.
+3 Bei länger andauernden Verfahren, insbesondere Aufsichtsdialogen, wird der bisherige Aufwand per 31. Dezember 2025 in Rechnung gestellt und die Gebühren ab
+1. Januar 2026 nach diesem Reglement erhoben.
+
+5
+
+831.411
+
+GebR
+
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
 
+6
+
 Beschluss
-19.06.2019
+07.11.2025
 
 Inkrafttreten
-01.01.2020
+01.01.2026
 
 Änderung
 Erstfassung
 
 Amtsblatt
-51/2019
+10/2026
 
-3
+831.411
+
+GebR
+
+Anhang: Jährliche Aufsichtsgebühr
+Vorsorgeeinrichtungen
+Die jährliche Aufsichtsgebühr für Vorsorgeeinrichtungen gemäss § 3 Abs. 3 lit. a berechnet sich nach folgender Formel:
+𝐺𝐺 = 600 + 𝐸𝐸𝐸𝐸𝐸𝐸 × 𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇 × �15′ 000 ×
+
+Sammel- und Gemeinschaftseinrichtungen
+
+1 − 𝑒𝑒 −0.006 ×𝑏𝑏𝑏𝑏
++ 1 × 𝑏𝑏𝑏𝑏�
+1 − 𝑒𝑒 −5
+
+Die jährliche Aufsichtsgebühr für Sammel- und Gemeinschaftseinrichtungen gemäss
+§ 3 Abs. 3 lit. b berechnet sich nach folgender Formel:
+𝐺𝐺 = 600 + 𝐸𝐸𝐸𝐸𝐸𝐸 × 𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇 × �15′ 000 ×
+
+Klassische Stiftungen
+
+1 − 𝑒𝑒 −0.008 ×𝑏𝑏𝑏𝑏
++ 2 × 𝑏𝑏𝑏𝑏�
+1 − 𝑒𝑒 −4
+
+Die jährliche Aufsichtsgebühr für klassische Stiftungen gemäss § 3 Abs. 3 lit. c berechnet sich nach folgender Formel:
+𝐺𝐺 = 400 + 𝐸𝐸𝐸𝐸𝐸𝐸 × 𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇 × �12′ 500 ×
+
+Klassische Stiftungen mit Betrieb
+
+1 − 𝑒𝑒 −0.009 ×𝑏𝑏𝑏𝑏
++ 1 × 𝑏𝑏𝑏𝑏�
+1 − 𝑒𝑒 −6
+
+Die jährliche Aufsichtsgebühr für klassische Stiftungen mit Betrieb gemäss § 3 Abs.
+3 lit. d berechnet sich nach folgender Formel:
+
+G:
+EKF:
+TAVE:
+TAKL:
+bs:
+
+𝐺𝐺 = 400 + 𝐸𝐸𝐸𝐸𝐸𝐸 × 𝑇𝑇𝑇𝑇𝑇𝑇𝑇𝑇 × �15′ 000 ×
+
+1 − 𝑒𝑒 −0.0012 ×𝑏𝑏𝑏𝑏
++ 2 × 𝑏𝑏𝑏𝑏�
+1 − 𝑒𝑒 −6
+
+Jährliche Aufsichtsgebühr
+Eigenkapitalfaktor
+Tariffaktor Vorsorgeeinrichtungen
+Tariffaktor klassische Stiftungen
+Bilanzsumme in Mio. Franken
+
+1
