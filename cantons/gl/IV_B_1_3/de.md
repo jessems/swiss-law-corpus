@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/3"
 title: "Gesetz über Schule und Bildung"
 lang: "de"
-version: "2025-06-01"
-source: "https://www.lexfind.ch/tolv/253927/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257189/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6994"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV B/1/3
 Gesetz über Schule und Bildung
 (Bildungsgesetz)
-Vom 6. Mai 2001 (Stand 1. Juni 2025)
+Vom 6. Mai 2001 (Stand 1. Januar 2026)
 
 Erlassen von der Landsgemeinde am 6. Mai 2001
 
@@ -912,9 +912,8 @@ Aufsicht über die Schule in der Gemeinde. Sie erfüllt die ihr durch dieses
 Gesetz und seine kantonalen und kommunalen Ausführungsbestimmungen
 übertragenen Aufgaben.
 2
-Sie kann bestimmte Aufgaben anderen Kommissionen zuweisen. Artikel 93
-des Gemeindegesetzes gilt sinngemäss. Entscheidbefugnisse können nur
-dann delegiert werden, wenn dies vom kantonalen Recht ausdrücklich vorgesehen ist und von der Gemeindeordnung nicht ausgeschlossen wird.
+Sie kann bestimmte Aufgaben anderen Kommissionen oder einer Verwaltungseinheit zuweisen. Entscheidbefugnisse können nur dann delegiert werden, wenn dies vom kantonalen Recht ausdrücklich vorgesehen ist und von
+der Gemeindeordnung nicht ausgeschlossen wird. *
 3
 Bei kantonalen Schulen sowie Privatschulen mit öffentlicher Aufgabenerfüllung (Art. 8) tritt die in den entsprechenden Spezialvorschriften bestimmte
 Behörde an die Stelle der Schulkommission.
@@ -2877,6 +2876,16 @@ eingefügt
 
 SBE 2025 14 / SBE 2025 16
 
+04.05.2025
+
+01.01.2026
+
+Art. 81 Abs. 2
+
+geändert
+
+SBE 2025 30
+
 24
 
 IV B/1/3
@@ -4058,6 +4067,16 @@ totalrevidiert
 
 SBE XI/2 144
 
+Art. 81 Abs. 2
+
+04.05.2025
+
+01.01.2026
+
+geändert
+
+SBE 2025 30
+
 Art. 82
 
 03.05.2009
@@ -4098,16 +4117,6 @@ aufgehoben
 
 SBE XI/2 144
 
-Art. 86
-
-03.05.2009
-
-01.08.2011
-
-aufgehoben
-
-SBE XI/2 144
-
 27
 
 IV B/1/3
@@ -4120,6 +4129,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 86
+
+03.05.2009
+
+01.08.2011
+
+aufgehoben
+
+SBE XI/2 144
 
 Art. 87
 
@@ -4522,3 +4541,7 @@ eingefügt
 SBE 2025 14 / SBE 2025 16
 
 28
+
+IV B/1/3
+
+29
