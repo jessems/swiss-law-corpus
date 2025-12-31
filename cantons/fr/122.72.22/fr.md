@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.22"
 title: "Reglement über das Verfahren zur Bewertung und Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2023-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.22/versions/7722/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.22/versions/8253/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5439"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement relatif à la procédure d'évaluation et de classification des fonct
 
 (RECF)
 
-du 11.06.1991 (version entrée en vigueur le 01.02.2023)
+du 11.06.1991 (version entrée en vigueur le 01.01.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -115,6 +115,10 @@ Arrête:
 
 <sup>1</sup> La décision d'application rendue en vertu de l'article 8 est susceptible de recours au Tribunal cantonal, conformément à la législation sur le personnel.
 
+###### Art. 9a Mesures d'assainissement des finances de l'Etat 2026-2028
+
+<sup>1</sup> Durant les années 2026, 2027 et 2028, le traitement de requêtes de décision formelle est suspendu. La suspension s'applique aux requêtes pendantes à la date d'entrée en vigueur de la présente disposition ainsi qu'à celles introduites durant la période susmentionnée.
+
 ###### Art. 10 Entrée en vigueur et publication
 
 <sup>1</sup> Ce règlement entre en vigueur le 1<sup>er</sup> janvier 1992.
@@ -147,6 +151,7 @@ BL/AGS 1991 f 302 / d 308
 | 24.05.2022 | Art. 2 al. 3 | modifié | 01.07.2022 | 2022_063 |
 | 17.01.2023 | Art. 7 al. 1 | modifié | 01.02.2023 | 2023_004 |
 | 17.01.2023 | Art. 8 al. 1 | modifié | 01.02.2023 | 2023_004 |
+| 01.09.2025 | Art. 9a | introduit | 01.01.2026 | 2025_063 |
 
 # Tableau des modifications – Par article
 
@@ -172,3 +177,4 @@ BL/AGS 1991 f 302 / d 308
 | Art. 8 al. 1 | modifié | 17.01.2023 | 01.02.2023 | 2023_004 |
 | Art. 9 | modifié | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
 | Art. 9 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 9a | introduit | 01.09.2025 | 01.01.2026 | 2025_063 |

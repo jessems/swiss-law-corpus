@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.22"
 title: "Reglement über das Verfahren zur Bewertung und Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2023-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.22/versions/7722/show_as_json"
+version: "2026-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.22/versions/8253/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5439"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über das Verfahren zur Bewertung und Einreihung der Funktionen des St
 
 (BEFR)
 
-vom 11.06.1991 (Fassung in Kraft getreten am 01.02.2023)
+vom 11.06.1991 (Fassung in Kraft getreten am 01.01.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -115,6 +115,10 @@ beschliesst:
 
 <sup>1</sup> Der im Sinne von Artikel 8 gefällte Entscheid kann gemäss der Personalgesetzgebung mit einer Beschwerde an das Kantonsgericht angefochten werden.
 
+###### Art. 9a Massnahmen zur Sanierung der Kantonsfinanzen 2026-2028
+
+<sup>1</sup> In den Jahren 2026, 2027 und 2028 wird die Bearbeitung von Anträgen auf formellen Entscheid sistiert. Die Sistierung gilt für die beim Inkrafttreten dieser Bestimmung hängigen Anträge und für die in diesem Zeitraum neu eingereichten Anträge.
+
 ###### Art. 10 Inkrafttreten und Veröffentlichung
 
 <sup>1</sup> Dieses Reglement tritt am 1. Januar 1992 in Kraft.
@@ -147,6 +151,7 @@ BL/AGS 1991 f 302 / d 308
 | 24.05.2022 | Art. 2 Abs. 3 | geändert | 01.07.2022 | 2022_063 |
 | 17.01.2023 | Art. 7 Abs. 1 | geändert | 01.02.2023 | 2023_004 |
 | 17.01.2023 | Art. 8 Abs. 1 | geändert | 01.02.2023 | 2023_004 |
+| 01.09.2025 | Art. 9a | eingefügt | 01.01.2026 | 2025_063 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -172,3 +177,4 @@ BL/AGS 1991 f 302 / d 308
 | Art. 8 Abs. 1 | geändert | 17.01.2023 | 01.02.2023 | 2023_004 |
 | Art. 9 | geändert | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
 | Art. 9 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 9a | eingefügt | 01.09.2025 | 01.01.2026 | 2025_063 |
