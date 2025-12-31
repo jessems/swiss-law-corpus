@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "861.1"
 title: "Gesetz über die Sozialhilfe im Asyl- und Flüchtlingsbereich"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/253859/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257042/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32691"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l’aide sociale dans le domaine de l’asile et des réfugiés (LAAR)
-du 03.12.2019 (état au 01.07.2020)
+du 03.12.2019 (état au 01.01.2026)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 29 et 38 de la Constitution du canton de Berne
@@ -610,8 +610,8 @@ n’ont pas d’effet suspensif. Au surplus, la procédure est régie par la LPJ
 4.2.3 Situation d’urgence
 Art. 31
 1
-Les dispositions de la loi cantonale du 19 mars 2014 sur la protection de la
-population et sur la protection civile (LCPPCi) 9) s’appliquent en situation d’urgence.
+Les dispositions de la loi cantonale du 11 septembre 2024 sur la protection de
+la population (LCPP)9) s’appliquent en situation d’urgence. *
 
 4.2.4 Indemnisation
 Art. 32
@@ -1109,9 +1109,11 @@ entrée en vigueur le 1er juillet 2020
 Tableau des modifications par date de décision
 Décision
 03.12.2019
+11.09.2024
 
 Entrée en vigueur
 01.07.2020
+01.01.2026
 
 Elément
 
@@ -1120,10 +1122,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 31 al. 1
 
 première version
+modifié
 
 20-053
+25-102
 
 861.1
 
@@ -1135,16 +1140,21 @@ Elément
 Décision
 
 Texte législatif
+Art. 31 al. 1
 
 03.12.2019
+11.09.2024
 
 Entrée en vigueur
 01.07.2020
+01.01.2026
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 
 20-053
+25-102
