@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/754"
 title: "Ordinanza del 2 novembre 2022 sui miglioramenti strutturali nell’agricoltura (Ordinanza sui miglioramenti strutturali, OMSt)"
 short: "OMSt"
 lang: "it"
-version: "2025-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2022-754-20251101-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2022-754-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sui miglioramenti strutturali nell’agricoltura
 
 (Ordinanza sui miglioramenti strutturali, OMSt)
 
-del 2 novembre 2022 (Stato 1° novembre 2025)
+del 2 novembre 2022 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -383,7 +383,9 @@ Non sono computabili in particolare:
 | 3. con costi suppletivi elevati | 60 000 |
 | b. per l’evacuazione delle acque in agricoltura, per km | 5000 |
 | c. per i muri a secco con utilizzazione agricola, per m<sup>2</sup> di muro: |  |
-| 1. muro a secco di terrazzi:– muro fino a 1,5 m di altezza– muro di 1,5 fino a 3 m di altezza | <br>650 1000 |
+| 1. muro a secco di terrazzi: |  |
+| – muro fino a 1,5 m di altezza | 650 |
+| – muro di 1,5 fino a 3 m di altezza | 1000 |
 | 2. altri muri a secco | 200 |
 | d. per le suonen, per m di canale | 100 |
 
@@ -1384,17 +1386,19 @@ Gli impianti di depurazione dell’aria di scarico e per l’acidificazione del 
 
 #### 3.2.1 Aliquote
 
-| Provvedimento | Indicazione in | Contributo | Credito <br>di investimento | Supplemento <br>a tempo determinato |  |
+| Provvedimento | Indicazione in | Contributo | Credito <br>di investimento | Supplemento a tempo determinato |  |
 |---|---|---|---|---|---|
-|  |  |  |  | Contributo | Scadenza a fine |
+|  |  |  |  | Contributo | Scadenza <br>a fine |
 | Area di riempimento e piazzale di lavaggio di irroratrici e nebulizzatori per m<sup>2</sup> | fr. | 75 | 75 | – | – |
 | Copertura dell’area di riempimento e del piazzale di lavaggio per m<sup>2</sup> | fr. | 25 | 25 | – | – |
-| Impianto per lo stoccaggio dell’acqua di lavaggio in aree di riempimento e piazzali di lavaggio per m<sup>3</sup> di volume di stoccaggio | fr. | 250 | 250 | – | – |
+| Impianto per lo stoccaggio dell’acqua lavaggio in aree di riempimento e piazzali di lavaggio per m<sup>3</sup> di volume di stoccaggio | fr. | 250 | 250 | – | – |
 | Impianto per l’evaporazione dell’acqua di lavaggio in aree di riempimento e piazzali di lavaggio per m<sup>2</sup> di superficie di evaporazione | fr. | 250 | 250 | – | – |
-| Impianto di varietà robuste di frutta a nocciolo e a granelli per ha | fr. | 7 000 | 7 000 | 7 000 | 2030 |
+| Impianto di varietà robuste di frutta a nocciolo e a granelli per ha | fr. | 7000 | 7000 | 7000 | 2030 |
 | Impianto di varietà robuste di vite per ha | fr. | 10 000 | 10 000 | 10 000 | 2030 |
 | Bonifica di edifici di economia rurale contaminati da policlorobifenili (PCB) | % | 25 | 50 | 25 | 2026 |
 | Nuovi robot per i campi | % | 10 | – | – | – |
+| Estirpazione delle viti <br>declività inferiore al 30 % per ha | fr. | 2 000 | – | 3 000 | 2027 |
+| Estirpazione delle viti <br>declività superiore al 30 % per ha | fr. | 6 000 | – | 3 000 | 2027 |
 
 #### 3.2.2 Disposizioni specifiche
 
@@ -1405,11 +1409,13 @@ Gli impianti di depurazione dell’aria di scarico e per l’acidificazione del 
 - e. Le esigenze per la realizzazione tecnico-edilizia e per la gestione dell’area di riempimento e del piazzale di lavaggio vanno applicate secondo le indicazioni del servizio fitosanitario cantonale o del servizio cantonale della protezione delle acque.
 - f. L’UFAG determina le varietà che danno diritto agli aiuti finanziari, le pubblica e ne tiene costantemente aggiornata la lista secondo le nuove conoscenze nel campo della ricerca.
 - g. L’impianto di varietà di frutta a nocciolo e a granelli è sostenuto soltanto se si tratta di frutteti ai sensi dell’articolo 22 capoverso 2 dell’ordinanza del 7 dicembre 1998[^73] sulla terminologia agricola.
-- h. La superficie minima per l’impianto è di 25 are.
+- h. La superficie minima per l’impianto e l’estirpazione è di 25 are.
 - i. Per la bonifica di edifici di economia rurale contaminati da PCB sono computabili i costi del campionamento delle sostanze nocive, dei lavori per gli interventi edilizi di bonifica e dello smaltimento.
 - j. I provvedimenti riguardanti le aree di riempimento e i piazzali di lavaggio sono promossi sino a fine 2028.
 - k. Le varietà robuste sono promosse sino a fine 2034.
 - l. I robot per i campi sono promossi sino a fine 2030.
+- m. L’estirpazione delle viti è promossa sino a fine 2027.
+- n. L’estirpazione delle viti è sostenuta soltanto se nei 10 anni successivi non si effettuano nuovi impianti di viti.
 
 ### 3.3 Provvedimenti per la protezione del patrimonio culturale e del paesaggio
 
