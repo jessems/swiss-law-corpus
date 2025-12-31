@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.422"
 title: "Personalverordnung der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245503/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258484/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13893"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 415.422
 Personalverordnung der Hochschule Luzern, FH
 Zentralschweiz
-vom 5. Juli 2023 (Stand 1. September 2024)
+vom 5. Juli 2023 (Stand 1. Januar 2026)
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
 gestützt auf Artikel 13 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 20111),
@@ -29,7 +29,11 @@ Diese Personalverordnung ordnet das Arbeitsverhältnis der Mitarbeitenden der Ho
 2
 
 Soweit diese Verordnung keine abweichenden Vorschriften enthält, ist
-das Personalrecht des Kantons Luzern anwendbar.
+das Personalrecht des Kantons Luzern anwendbar, mit Ausnahme von §
+1 Absatz 4bis (Versicherungspflicht bei der Luzerner Pensionskasse) und
+§ 37 Absatz 3 (weitere finanzielle Beiträge zur Unterstützung der Vereinbarkeit von Familie und Beruf) des Personalgesetzes, § 43 Absatz 5 der
+Personalverordnung (Sabbaticals) und § 20a der Besoldungsverordnung
+für das Staatspersonal (Vergütung für die Empfehlung von neuem Personal). *
 Art. 2
 
 Mitarbeitende
@@ -37,21 +41,13 @@ Mitarbeitende
 1
 
 Das Personal der Hochschule setzt sich zusammen aus
-a.
-den Dozierenden mit den
+a. * den Dozierenden mit dem Profil
 1.
 Professorinnen und Professoren,
 2.
 künstlerischen Professorinnen und künstlerischen Professoren,
 3.
 Dozierenden erweitertes Profil, Profil Lehre und Profil Forschung,
-4.
-Leitungsfunktionen Departement (Direktorin und Direktor, Vizedirektorin und Vizedirektor, Institutsleiterin und Institutsleiter,
-Abteilungsleiterin und Abteilungsleiter),
-b.
-den assistierenden und wissenschaftlichen Mitarbeitenden mit den
-1.
-Senior wissenschaftlichen Mitarbeitenden,
 1)
 
 GDB 415.42
@@ -59,9 +55,14 @@ GDB 415.42
 OGS 2023, 23
 
 415.422
+4.
 
-c.
-
+Leitungsfunktionen Departement (Direktorin und Direktor, Vizedirektorin und Vizedirektor, Institutsleiterin und Institutsleiter,
+Abteilungsleiterin und Abteilungsleiter),
+b. * den assistierenden und wissenschaftlichen Mitarbeitenden mit dem
+Profil
+1.
+Senior wissenschaftlichen Mitarbeitenden,
 2.
 wissenschaftlichen Mitarbeitenden,
 3.
@@ -70,14 +71,13 @@ Mitarbeitenden Fachinfrastruktur,
 Assistierenden,
 5.
 Hilfsassistierenden,
-den administrativen und technischen Mitarbeitenden mit den
+c. * den administrativen und technischen Mitarbeitenden mit dem Profil
 1.
 administrativen Mitarbeitenden,
 2.
 Mitarbeitenden Hausdienst,
 3.
 Reinigungspersonal.
-
 2
 
 Die in dieser Verordnung verwendete Bezeichnung «Professorinnen und
@@ -91,16 +91,15 @@ wird, sind alle Profile nach Absatz 1a miteingeschlossen.
 Art. 3
 1
 
-Personalpolitische Grundsätze
-
 Der Fachhochschulrat legt die Grundsätze der Personalpolitik fest.
 
 Art. 4
+1
+
+Personalpolitische Grundsätze
 
 Zuständigkeit für die Begründung, die Beendigung und die
 Umgestaltung des Arbeitsverhältnisses
-
-1
 
 Zuständig für die Begründung, die Beendigung und die Umgestaltung
 des Arbeitsverhältnisses sowie für die damit verbundenen vorsorglichen
@@ -112,17 +111,11 @@ der Fachhochschulrat für die Direktorinnen oder Direktoren auf Antrag der Rekto
 c.
 die Direktorin oder der Direktor für die Vizedirektorinnen oder Vizedirektoren der Departemente der Hochschule Luzern, vorbehältlich
 der Zustimmung der Rektorin oder des Rektors sowie
-d.
-die Mitglieder der Fachhochschulleitung mit Stimmrecht 2) für die Mitarbeitenden ihres Zuständigkeitsbereichs.
-
-2)
-
 2
 
-Gemäss Statut der Hochschule Luzern, FH Zentralschweiz (FHZ-Statut) vom
-26.8.2021, SRL 520b
-
 415.422
+d. * die Mitglieder der Fachhochschulleitung für die Mitarbeitenden ihres
+Zuständigkeitsbereichs.
 Art. 5
 
 Zuständigkeit für die übrigen personalrechtlichen Entscheide
@@ -152,47 +145,37 @@ Ausführungsbestimmungen
 zum
 
 3 Arbeitsverhältnis
-3.1 Begründung
+3.1 Rahmenlehrvertrag *
 Art. 7
 
-Begründung des Arbeitsverhältnisses
+*
 
 1
 
-Das Arbeitsverhältnis wird mit einem öffentlich-rechtlichen Vertrag begründet.
-2
+An der Hochschule Luzern kommen zur Unterstützung in der Lehre zusätzlich externe Personen (Lehrbeauftragte, Gastdozierende und Referentinnen und Referenten usw.) zum Einsatz. Diese zählen nicht zu den
+Mitarbeitenden gemäss Artikel 2, welche mit öffentlich-rechtlichen Verträgen angestellt werden. Für regelmässige Einsätze in der Lehre kann ein
+öffentlich-rechtlicher Rahmenlehrvertrag vereinbart werden, der sich nach
+den Bestimmungen des Einzelarbeitsvertragsrechts des Obligationenrechts richtet. Die einzelnen Einsätze sind befristet und werden in der Regel semesterweise erteilt. Es besteht kein Anspruch auf die Erteilung von
+Nachfolgeaufträgen. *
+2–3
 
-Es gelten die gleichen Bedingungen wie für ein Anstellungsverhältnis,
-das durch einen Wahlakt begründet wird. Vorbehalten bleibt Absatz 3.
-3
+…*
 
-Eine Abweichung von den Anstellungsbedingungen gemäss § 8 des
-Personalgesetzes des Kantons Luzern vom 26. Juni 20013) ist im Rahmen
-von § 4 der Personalverordnung des Kantons Luzern vom 24. September
-20024) möglich.
-3.2 Befristete Arbeitsverhältnisse
-Art. 8
-
-Assistierende und wissenschaftliche Mitarbeitende
-
-1
-
-Assistierende und wissenschaftliche Mitarbeitende mit befristeter Anstellung werden bis zu maximal fünf Jahren angestellt.
-
-3)
-4)
-
-SRL 51
-SRL 52
 3
 
 415.422
+3.2 Assistierende und wissenschaftliche Mitarbeitende *
+Art. 8
+
+*
+
+1
+
+Mitarbeitende mit Profil Assistierende oder Profil wissenschaftliche Mitarbeitende werden befristet bis zu maximal fünf Jahren angestellt. *
 2
 
 Eine Verlängerung ist nach einer Funktionsänderung möglich, wobei die
-Anstellungsdauer insgesamt auf maximal acht Jahre befristet ist. Falls
-das Arbeitsverhältnis nach Ablauf dieser Zeitdauer verlängert wird, hat es
-die Wirkung eines unbefristeten Arbeitsverhältnisses.
+Anstellungsdauer insgesamt auf maximal acht Jahre befristet ist. *
 3.3 Bandbreitenverträge für Dozierende
 Art. 9
 1
@@ -213,14 +196,17 @@ nicht geleisteten Arbeitsstunden werden als Minusstunden erfasst und
 können durch zusätzliche Aufträge oder in der Pensenplanung des folgenden Studienjahres wieder ausgeglichen werden.
 3.4 Besoldungen Dozierende
 Art. 10
+1
 
 Zuordnung der Profile
-
-1
 
 Die Profile der Dozierenden (Funktionen) werden gemäss Anhang 1
 Lohnklassen zugeordnet. Anhang 1 enthält auch die Umschreibung der
 Profile.
+
+4
+
+415.422
 Art. 11
 
 Einreihung und Einstufung
@@ -235,9 +221,6 @@ Lohnstufe eingeteilt.
 Bei der Einreihung in eine Lohnstufe werden die berufliche Qualifikation
 und die berufliche Erfahrung sowie die Lage auf dem Arbeitsmarkt und
 der interne Quervergleich berücksichtigt.
-4
-
-415.422
 Art. 12
 
 Lohnzuschlag
@@ -261,8 +244,15 @@ versichert.
 Art. 13
 1
 
-Funktionszulagen gemäss anwendbarer Besoldungsverordnung5) werden den Mitarbeitenden für die Dauer der zusätzlichen Arbeiten bzw. der
+Funktionszulagen gemäss anwendbarer Besoldungsverordnung2) werden den Mitarbeitenden für die Dauer der zusätzlichen Arbeiten bzw. der
 erweiterten Verantwortung zugesprochen.
+
+2)
+
+SRL 73a, 75
+5
+
+415.422
 3.6 Dozierende Nicht-Fachhochschulbereich
 Art. 14
 
@@ -273,16 +263,7 @@ Dozierende Nicht-Fachhochschulbereich
 Die Lehrpensen sowie die Lohneinreihung der Dozierenden im NichtFachhochschulbereich werden in den Ausführungsbestimmungen zum
 Personalrecht der Hochschule Luzern geregelt. Die Lohneinreihung erfolgt dabei im Rahmen der Lohnklassen 22—26 der Besoldungsordnung
 für die Lehrpersonen und Fachpersonen der schulischen Dienste des
-Kantons Luzern vom 2. Mai 20056) .
-
-5)
-6)
-
-SRL 73a, 75
-SRL 74
-5
-
-415.422
+Kantons Luzern vom 2. Mai 20053) .
 3.7 Beendigung
 Art. 15
 
@@ -307,6 +288,14 @@ Anstellung möglich.
 
 Die Anstellungen gemäss Absätze 2 und 3 müssen von der Rektorin
 oder vom Rektor bewilligt werden.
+
+3)
+
+6
+
+SRL 74
+
+415.422
 4 Arbeitszeit
 4.1 Assistierende und wissenschaftliche Mitarbeitende sowie
 administrative und technische Mitarbeitende
@@ -332,9 +321,6 @@ wird er ausbezahlt.
 4
 
 Der negative Arbeitszeitsaldo darf bei einem Vollzeitpensum Ende Kalenderjahr 30 Stunden nicht überschreiten.
-6
-
-415.422
 Art. 17
 
 Ausgleich des Arbeitszeitsaldos
@@ -350,6 +336,10 @@ Ein negativer Arbeitszeitsaldo ist innerhalb eines Jahres zu kompensieren, sowei
 
 Die Vergütung eines positiven Arbeitszeitsaldos für Mitarbeitende bis
 und mit Lohnklasse 13 ist ausnahmsweise in begründeten Fällen möglich.
+
+7
+
+415.422
 4
 
 Mitarbeitenden ab Lohnklasse 14 kann vom maximal übertragbaren positiven Arbeitszeitsaldo gemäss Artikel 16 Absatz 3 bei einem Vollzeitpensum pro Kalenderjahr eine Auszahlung von maximal 150 Stunden bewilligt werden, wenn eine zeitliche Kompensation nicht möglich ist. Bei der
@@ -378,20 +368,19 @@ weder auf das nächste Studienjahr übertragbar noch wird er ausbezahlt.
 3
 
 Der negative Arbeitszeitsaldo darf bei einem Vollzeitpensum Ende Studienjahr 200 Stunden nicht überschreiten.
-
-7
-
-415.422
 Art. 19
 1
+2
 
 Ausgleich des Arbeitszeitsaldos
 
 Ein positiver Arbeitszeitsaldo ist grundsätzlich zeitlich zu kompensieren.
 
-2
-
 Ein negativer Arbeitszeitsaldo ist innerhalb eines Jahres zu kompensieren, soweit er bei einem Vollzeitpensum 200 Stunden übersteigt. In begründeten Fällen können Ausnahmen oder eine entsprechende Lohnkürzung bewilligt werden.
+
+8
+
+415.422
 3
 
 Vom maximal übertragbaren positiven Arbeitszeitsaldo gemäss Artikel
@@ -424,15 +413,13 @@ Hochschule Luzern und den Mitarbeitenden je zur Hälfte getragen.
 
 Die Fachhochschulleitung entscheidet über die Verwendung der Sozialversicherungsprämien, die zufolge Leistungen der Krankentaggeldversicherung den Sozialversicherungen nicht geschuldet sind.
 Art. 22
-1
 
 Mitarbeitende nach Erfüllung des 65. Altersjahres
 
+1
+
 Die Fortzahlung der Besoldung bei Arbeitsunfähigkeit dauert für Mitarbeitende nach Erfüllung des 65. Altersjahres während einer allfälligen
 Probezeit einen Monat und danach maximal 120 Kalendertage.
-8
-
-415.422
 Art. 23
 
 Professorentitel
@@ -441,6 +428,9 @@ Professorentitel
 
 Der Fachhochschulrat kann Dozierenden den Titel einer Professorin
 oder eines Professors der Hochschule Luzern verleihen. Er legt die Voraussetzungen für die Erlangung, den Entzug und das Erlöschen des Titels fest und regelt das Verfahren.
+9
+
+415.422
 Art. 24
 
 Geistiges Eigentum
@@ -470,20 +460,19 @@ Art. 25
 Anstellungsverhältnisse aus der Zeit vor Inkrafttreten dieser Verordnung
 sind an die gemäss Artikel 8 geltende Höchstdauer von befristeten
 Arbeitsverhältnissen anrechenbar.
-
-9
-
-415.422
 Art. 26
+1
 
 Übergangsbestimmung zur Arbeitszeit
-
-1
 
 Dozierenden, die aufgrund des neuen Rechts in das Arbeitszeitmodell
 mit gesamtpauschalierter Arbeitszeit wechseln, wird der per 31. August
 2024 bestehende positive Arbeitszeitsaldo (maximal 350 Stunden bei einem Vollzeitpensum) entweder vergütet oder sie können diesen innerhalb
 von fünf Jahren bis spätestens am 31. August 2029 zeitlich kompensieren.
+
+10
+
+415.422
 Art. 27
 
 Besoldungsbesitzstand für Dozierende
@@ -499,7 +488,7 @@ Aufhebung bisheriges Recht
 
 1
 
-Die Personalverordnung der Hochschule Luzern vom 6. Juli 2016 wird 7)
+Die Personalverordnung der Hochschule Luzern vom 6. Juli 2016 wird 4)
 aufgehoben.
 Art. 29
 
@@ -509,11 +498,17 @@ Inkrafttreten
 
 Die Verordnung tritt am 1. September 2024 in Kraft. Sie ist zu veröffentlichen.
 
-7)
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2023, 23
+Ursprüngliches Inkrafttreten: 1. September 2024
+Geändert durch:
+- Nachtrag vom 12. Dezember 2025, in Kraft seit 1. Januar 2026 (OGS
+2026, 004)
 
-10
+4)
 
 OGS 2016, 47, OGS 2020, 21, OGS 2021, 32
+11
 
 415.422
 
@@ -529,16 +524,86 @@ Element
 Fundstelle
 
 05.07.2023
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
 
 01.09.2024
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Erlass
+Art. 1 Abs. 2
+Art. 2 Abs. 1, a.
+Art. 2 Abs. 1, b.
+Art. 2 Abs. 1, c.
+Art. 4 Abs. 1, d.
+Titel 3.1
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Titel 3.2
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 2
 
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
 
 OGS 2023, 23
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
 
-11
+12
 
 415.422
 
@@ -554,16 +619,86 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 1 Abs. 2
+Art. 2 Abs. 1, a.
+Art. 2 Abs. 1, b.
+Art. 2 Abs. 1, c.
+Art. 4 Abs. 1, d.
+Titel 3.1
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 7 Abs. 3
+Titel 3.2
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 2
 
 05.07.2023
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
+12.12.2025
 
 01.09.2024
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
+01.01.2026
 
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
 
 OGS 2023, 23
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
+2026, 004
 
-12
+13
 
 Anhang 1
 (Stand 01.09.2024)
