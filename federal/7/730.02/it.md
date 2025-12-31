@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/765"
 title: "Ordinanza del 1° novembre 2017 concernente le esigenze per l'efficienza energetica di impianti, veicoli e apparecchi prodotti in serie (Ordinanza sull'efficienza energetica, OEEne)"
 short: "OEEne"
 lang: "it"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20250701/it/xml/fedlex-data-admin-ch-eli-cc-2017-765-20250701-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2017-765-20260101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le esigenze per l’efficienza energetica di impianti, 
 
 (Ordinanza sull’efficienza energetica, OEEne)
 
-del 1° novembre 2017 (Stato 1° luglio 2025)
+del 1° novembre 2017 (Stato 1° gennaio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -158,11 +158,7 @@ Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle 
 
 <sup>3</sup> Si considerano automobili immatricolate per la prima volta le automobili per le quali occorre indicare il consumo di energia (art. 97 cpv. 4 OETV[^24]) e che sono state immatricolate per la prima volta in Svizzera entro l’anno che precede il 31 maggio dell’anno precedente.[^25]
 
-###### Art. 12a[^26] Quota biogena della miscela di gas naturale e biogas
-
-<sup>1</sup> Per le automobili, gli autofurgoni e i trattori a sella leggeri che possono essere alimentati con la miscela di gas naturale e biogas, le emissioni di CO<sub>2</sub> provenienti dall’impiego della quota biogena riconosciuta di questa miscela di carburanti sono considerate senza incidenza sul clima.
-
-<sup>2</sup> La quota biogena riconosciuta è pari al 20 per cento.
+###### Art. 12a[^26]
 
 ###### Art. 13[^27] Commercializzazione e cessione di pneumatici
 
@@ -1296,7 +1292,7 @@ Allegato 4.1
 ## 2 Disposizioni sulle emissioni di CO<sub>2</sub>
 
 - 2.1 Le emissioni di CO<sub>2</sub> si misurano secondo l’articolo 97 capoverso 5 OETV e sono indicate in grammi per chilometro.
-- 2.2 Per le automobili, gli autofurgoni e i trattori a sella leggeri che possono essere alimentati con la miscela di gas naturale e biogas, devono essere indicate le emissioni di CO<sub>2</sub> complessive e la quota con incidenza sul clima.
+- 2.2 ...
 - 2.3 Le emissioni di CO<sub>2</sub> derivanti dalla messa a disposizione di carburanti e di elettricità si calcolano in base ai fattori stabiliti dal DATEC secondo l’articolo 12 capoverso 1 lettera c.
 
 ## 3 Classificazione dei veicoli nelle categorie di efficienza energetica
@@ -1342,13 +1338,14 @@ Allegato 4.1
 
 ## 5 Etichettatura nella pubblicità
 
-- 5.1 Chi pubblicizza automobili nuove, autofurgoni nuovi o trattori a sella leggeri nuovi negli stampati e nei media elettronici visivi con l’indicazione di una variante di motorizzazione, di altre caratteristiche tecniche o di un prezzo deve riportare per la variante di modello pubblicizzata le indicazioni relative al consumo di energia secondo il numero 1.1 e alle emissioni di CO<sub>2</sub> secondo il numero 2.1 o 2.2. Per le automobili deve inoltre essere indicata la categoria di efficienza energetica.
+- 5.1 Chi pubblicizza automobili nuove, autofurgoni nuovi e trattori a sella leggeri nuovi negli stampati e nei media elettronici visivi con l’indicazione di una variante di motorizzazione, di altre caratteristiche tecniche o di un prezzo deve riportare per la variante di modello pubblicizzata le indicazioni relative al consumo di energia secondo il numero 1.1 e alle emissioni di CO<sub>2</sub> secondo il numero 2.1. Per le automobili deve inoltre essere indicata la categoria di efficienza energetica.
 - 5.2 Le indicazioni devono essere riportate in modo ben leggibile e avere perlomeno una grandezza di carattere equivalente a quella di eventuali informazioni tecniche e indicazioni relative all’equipaggiamento.
 - 5.3 La categoria di efficienza energetica dell’automobile pubblicizzata deve essere inoltre rappresentata in un grafico. Il grafico deve rappresentare la scala a colori con tutte e sette le categorie di efficienza energetica nonché una freccia nera puntata in senso contrario all’altezza della categoria di efficienza energetica del veicolo e recante la corrispondente lettera di colore bianco. Devono essere utilizzati i file di immagini messi a disposizione dall’UFE all’indirizzo www.etichetta-energia.ch. La rappresentazione grafica deve essere conforme all’esempio figurante al numero 11, avere una larghezza e una lunghezza minime rispettivamente di 15 mm e di 20 mm e occupare almeno l’1 per cento dell’intera superficie pubblicitaria.
+- 5.4 Se la dimensione minima della rappresentazione grafica (15 x 20 mm) occupa più del 5 per cento della superficie pubblicitaria, è possibile rinviare alle indicazioni e al grafico mediante un codice QR o un indirizzo Internet. Le indicazioni e la rappresentazione grafica devono apparire direttamente quando il codice QR viene scansionato o l’indirizzo Internet è consultato.
 
 ## 6 Etichettatura negli annunci di vendita
 
-- 6.1 Le automobili nuove, gli autofurgoni nuovi o i trattori a sella leggeri nuovi che vengono commercializzati o ceduti mediante annunci di vendita negli stampati e nei media elettronici visivi devono riportare le indicazioni relative al consumo di energia secondo il numero 1.1 e alle emissioni di CO<sub>2</sub> secondo il numero 2.1 o 2.2. Per le automobili deve inoltre essere indicata la categoria di efficienza energetica.
+- 6.1 Le automobili nuove, gli autofurgoni nuovi o i trattori a sella leggeri nuovi che vengono commercializzati o ceduti mediante annunci di vendita negli stampati e nei media visivi ed elettronici devono riportare le indicazioni relative al consumo di energia secondo il numero 1.1 e alle emissioni di CO<sub>2</sub> secondo il numero 2.1. Per le automobili deve inoltre essere indicata la categoria di efficienza energetica.
 - 6.2 Le indicazioni devono essere riportate in modo ben leggibile e avere perlomeno una grandezza di carattere equivalente a quella di eventuali informazioni tecniche e indicazioni relative all’equipaggiamento.
 - 6.3 Per gli annunci di vendita online la categoria di efficienza energetica deve essere rappresentata anche in un grafico secondo il numero 5.3. La grandezza del grafico deve essere scelta in modo tale che la scala sia ben visibile e leggibile anche in caso di rapida occhiata.
 
@@ -1432,7 +1429,7 @@ Allegato 5
 [^23]: Abrogata dalla cifra I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3469).
 [^24]: RS 741.41
 [^25]: Introdotto dalla cifra I dell’O del 23 ott. 2019 (RU 2019 3469). Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 776).
-[^26]: Introdotto dalla cifra I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3469).
+[^26]: Introdotto dalla cifra I dell’O del 23 ott. 2019 (RU 2019 3469). Abrogato dalla cifra I dell’O del 21 mag. 2025, con effetto dal 1° gen. 2026 (RU 2025 382).
 [^27]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° mag. 2021 (RU 2020 6125).
 [^28]: Regolamento (UE) 2020/740 del Parlamento europeo e del Consiglio, del 25 maggio 2020, sull’etichettatura dei pneumatici in relazione al consumo di carburante e ad altri parametri, che modifica il regolamento (UE) 2017/1369 e che abroga il regolamento (CE) n. 1222/2009, versione secondo GU L 177 del 5.6.2020, pag. 1, modificata con rettifica GU L 382 del 28.10.2021, pag. 52.
 [^29]: Nuovo testo giusta la cifra I dell’O del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 819).

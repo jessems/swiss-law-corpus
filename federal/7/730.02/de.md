@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/765"
 title: "Verordnung vom 1. November 2017 über die Anforderungen an die Energieeffizienz serienmässig hergestellter Anlagen, Fahrzeuge und Geräte (Energieeffizienzverordnung, EnEV)"
 short: "EnEV"
 lang: "de"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20250701/de/xml/fedlex-data-admin-ch-eli-cc-2017-765-20250701-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2017-765-20260101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Anforderungen an die Energieeffizienz serienmässig herg
 
 (Energieeffizienzverordnung, EnEV)
 
-vom 1. November 2017 (Stand am 1. Juli 2025)
+vom 1. November 2017 (Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -158,11 +158,7 @@ Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation 
 
 <sup>3</sup> Als erstmals immatrikulierte Personenwagen gelten Personenwagen, die ihren Energieverbrauch ausweisen müssen (Art. 97 Abs. 4 VTS[^23]) und die innerhalb eines Jahres bis zum 31. Mai des Vorjahres erstmals in der Schweiz immatrikuliert wurden.[^24]
 
-###### Art. 12a[^25] Biogener Anteil des Treibstoffgemischs aus Erdgas und Biogas
-
-<sup>1</sup> Bei Personenwagen, Lieferwagen und leichten Sattelschleppern, die mit dem Treibstoffgemisch aus Erdgas und Biogas betrieben werden können, gelten die CO<sub>2</sub>-Emissionen, die aus der Verwendung des anerkannten biogenen Anteils dieses Treibstoffgemischs stammen, als nicht klimarelevant.
-
-<sup>2</sup> Der anerkannte biogene Anteil beträgt 20 Prozent.
+###### Art. 12a[^25]
 
 ###### Art. 13[^26] Inverkehrbringen und Abgeben von Reifen
 
@@ -1294,7 +1290,7 @@ Anhang 4.1
 ## 2 Bestimmungen zu den CO<sub>2</sub>-Emissionen
 
 - 2.1 Die CO<sub>2</sub>-Emissionen bemessen sich nach Artikel 97 Absatz 5 VTS und werden in Gramm pro Kilometer angegeben.
-- 2.2 Bei Personenwagen, Lieferwagen und leichten Sattelschleppern, die mit dem Treibstoffgemisch aus Erdgas und Biogas betrieben werden können, sind die gesamten CO<sub>2</sub>-Emissionen und der klimarelevante Anteil anzugeben.
+- 2.2 ...
 - 2.3 Die CO<sub>2</sub>-Emissionen aus der Treibstoff- und der Strombereitstellung berechnen sich gestützt auf die vom UVEK gemäss Artikel 12 Absatz 1 Buchstabe c festgelegten Faktoren.
 
 ## 3 Einteilung in die Energieeffizienz-Kategorien
@@ -1340,13 +1336,14 @@ Anhang 4.1
 
 ## 5 Kennzeichnung in der Werbung
 
-- 5.1 Wer neue Personenwagen, Lieferwagen oder leichte Sattelschlepper in Druckerzeugnissen und in visuell-elektronischen Medien unter Angabe einer Motorisierungsvariante, weiterer technischer Merkmale oder eines Preises bewirbt, muss die beworbenen Modellvarianten mit den Angaben zum Energieverbrauch gemäss Ziffer 1.1 und zu den CO<sub>2</sub>-Emissionen gemäss Ziffer 2.1 oder 2.2 kennzeichnen. Bei Personenwagen ist zusätzlich die Energieeffizienz-Kategorie anzugeben.
+- 5.1 Wer neue Personenwagen, Lieferwagen oder leichte Sattelschlepper in Druckerzeugnissen und in visuell-elektronischen Medien unter Angabe einer Motorisierungsvariante, weiterer technischer Merkmale oder eines Preises bewirbt, muss die beworbenen Modellvarianten mit den Angaben zum Energieverbrauch gemäss Ziffer 1.1 und zu den CO<sub>2</sub>-Emissionen gemäss Ziffer 2.1 kennzeichnen. Bei Personenwagen ist zusätzlich die Energieeffizienz-Kategorie anzugeben.
 - 5.2 Die Angaben müssen gut lesbar dargestellt werden und mindestens dieselbe Schriftgrösse aufweisen, wie sie für allfällige technische Informationen und Angaben zur Ausstattung verwendet wird.
 - 5.3 Die Energieeffizienz-Kategorie des beworbenen Personenwagens ist zusätzlich grafisch darzustellen. Dabei ist die farbige Skala mit allen sieben Energieeffizienz-Kategorien sowie ein schwarzer Pfeil in entgegengesetzter Richtung auf der Höhe der dem Fahrzeug entsprechenden Energieeffizienz-Kategorie und mit dem entsprechenden Buchstaben in Weiss abzubilden. Es sind die vom BFE auf der Internetadresse: www.energieetikette.ch zur Verfügung gestellten Bilddateien zu verwenden. Die Darstellung hat dem unter Ziffer 11 abgebildeten Beispiel zu entsprechen, mindestens 15 mm breit und 20 mm hoch zu sein und mindestens 1 Prozent der gesamten Werbefläche einzunehmen.
+- 5.4 Macht die minimale Grösse der grafischen Darstellung (15 x 20 mm) mehr als 5 Prozent der Werbefläche aus, so darf mittels Abbildung eines QR-Codes oder Angabe einer Internetadresse auf die erforderlichen Angaben und die grafische Darstellung verwiesen werden. Die Angaben und die grafische Darstellung müssen direkt erscheinen, wenn der QR-Code gescannt oder die angegebene Internetadresse aufgerufen wird.
 
 ## 6 Kennzeichnung in Verkaufsinseraten
 
-- 6.1 Neue Personenwagen, Lieferwagen oder leichte Sattelschlepper, die über Verkaufsinserate in Druckerzeugnissen und in visuell-elektronischen Medien in Verkehr gebracht oder abgegeben werden, müssen mit den Angaben zum Energieverbrauch gemäss Ziffer 1.1 und zu den CO<sub>2</sub>-Emissionen gemäss Ziffer 2.1 oder 2.2 gekennzeichnet werden. Bei Personenwagen ist zusätzlich die Energieeffizienz-Kategorie anzugeben.
+- 6.1 Neue Personenwagen, Lieferwagen oder leichte Sattelschlepper, die über Verkaufsinserate in Druckerzeugnissen und in visuell-elektronischen Medien in Verkehr gebracht oder abgegeben werden, müssen mit den Angaben zum Energieverbrauch gemäss Ziffer 1.1 und zu den CO<sub>2</sub>-Emissionen gemäss Ziffer 2.1 gekennzeichnet werden. Bei Personenwagen ist zusätzlich die Energieeffizienz-Kategorie anzugeben.
 - 6.2 Die Angaben müssen gut lesbar dargestellt werden und mindestens dieselbe Schriftgrösse aufweisen, wie sie für allfällige technische Informationen und Angaben zur Ausstattung verwendet wird.
 - 6.3 Bei Online-Verkaufsinseraten ist die Energieeffizienz-Kategorie zusätzlich entsprechend Ziffer 5.3 grafisch darzustellen. Die Grösse ist so zu wählen, dass die Skala auch bei flüchtigem Hinschauen gut sicht- und lesbar ist.
 
@@ -1429,7 +1426,7 @@ Anhang 5
 [^22]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3469).
 [^23]: SR 741.41
 [^24]: Eingefügt durch Ziff. I der V vom 23. Okt. 2019 (AS 2019 3469). Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 776).
-[^25]: Eingefügt durch Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3469).
+[^25]: Eingefügt durch Ziff. I der V vom 23. Okt. 2019 (AS 2019 3469). Aufgehoben durch Ziff. I der V vom 21. Mai 2025, mit Wirkung seit 1. Jan. 2026 (AS 2025 382).
 [^26]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Mai 2021 (AS 2020 6125).
 [^27]: Verordnung (EU) 2020/740 des Europäischen Parlaments und des Rates vom 25. Mai 2020 über die Kennzeichnung von Reifen in Bezug auf die Kraftstoffeffizienz und andere Parameter, zur Änderung der Verordnung (EU) 2017/1369 und zur Aufhebung der Verordnung (EG) Nr. 1222/2009, Fassung gemäss ABl. L 177 vom 5.6.2020, S. 1, geändert durch Berichtigung, ABl. L 382 vom 28.10.2021, S. 52.
 [^28]: Fassung gemäss Ziff. I der V vom 24. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 819).
