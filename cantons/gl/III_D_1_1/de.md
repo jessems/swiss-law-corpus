@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III D/1/1"
 title: "Verordnung zum Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20D/1/1/versions/1685/show_as_json"
+version: "2026-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/III%20D/1/1/versions/2627/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7513"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ III D/1/1
 
 Verordnung zum Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs
 
-Vom 21.03.2006 (Stand 01.09.2014)
+Vom 21.03.2006 (Stand 01.01.2026)
 
 Der Regierungsrat,
 
@@ -41,6 +41,12 @@ verordnet:
 
 <sup>2</sup> Die Rechnungsführung ist jährlich durch die Finanzkontrolle des Kantons zu prüfen; sie erstellt einen Bericht zuhanden der kantonalen administrativen Aufsichtsbehörde. \*
 
+###### Art. 2a \* Datenbearbeitung
+
+<sup>1</sup> Das Informationssystem des Betreibungsamtes darf zum Zweck einer vollständigen und aktuellen Datenhaltung mittels automatischem Abgleichverfahren mit der kantonalen Datenplattform der Einwohnerregister (Geres) verknüpft werden.
+
+<sup>2</sup> Der automatisierte Zugriff und Abgleich betrifft die Personendaten der Merkmalsgruppen 1–4 gemäss Anhang der Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz[^3].
+
 ###### Art. 3 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
@@ -56,6 +62,7 @@ SBE IX/7 343
 | 03.07.2014 | 01.09.2014 | Art. 1 Abs. 2 | eingefügt | SBE 2014 57 |
 | 03.07.2014 | 01.09.2014 | Art. 1a | eingefügt | SBE 2014 57 |
 | 03.07.2014 | 01.09.2014 | Art. 2 Abs. 2 | geändert | SBE 2014 57 |
+| 16.09.2025 | 01.01.2026 | Art. 2a | eingefügt | SBE 2026 05 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -66,6 +73,8 @@ SBE IX/7 343
 | Art. 1 Abs. 2 | 03.07.2014 | 01.09.2014 | eingefügt | SBE 2014 57 |
 | Art. 1a | 03.07.2014 | 01.09.2014 | eingefügt | SBE 2014 57 |
 | Art. 2 Abs. 2 | 03.07.2014 | 01.09.2014 | geändert | SBE 2014 57 |
+| Art. 2a | 16.09.2025 | 01.01.2026 | eingefügt | SBE 2026 05 |
 
 [^1]: GS I A/1/1
 [^2]: GS III D/1
+[^3]: GS I C/21/3
