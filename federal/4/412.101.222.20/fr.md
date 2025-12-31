@@ -4,8 +4,8 @@ sr: "412.101.222.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/592"
 title: "Ordonnance du SEFRI du 6 août 2015 sur la formation professionnelle initiale de constructrice de bateaux/constructeur de bateaux avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/592/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2015-592-20240401-fr-xml-4.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/592/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-592-20260101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale <br>de constructrice de bateaux/constructeur de bateaux avec certificat fédéral de capacité (CFC)[^1]*
 
-du 6 août 2015 (État le 1<sup>er</sup> avril 2024)
+du 6 août 2015 (État le 1<sup>er</sup> janvier 2026)
 
 | 30405 | Constructrice de bateaux CFC/Constructeur de bateaux CFC Bootbauerin EFZ/Bootbauer EFZ Costruttrice nautica AFC/Costruttore nautico AFC |
 |---|---|
@@ -132,7 +132,7 @@ La formation à la pratique professionnelle s’étend sur toute la durée de la
 
 <sup>2</sup> De légères divergences par rapport au nombre prescrit de périodes d’enseignement par année d’apprentissage au sein d’un domaine de compétences opérationnelles sont possibles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025[^9] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
 
 <sup>4</sup> La langue d’enseignement est en règle générale la langue nationale du lieu d’implantation de l’école.
 
@@ -199,7 +199,7 @@ Le plan de formation:
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, et définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation.
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^10]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^11]
 
 # Section 6 Exigences minimales posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
@@ -296,7 +296,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 5. | exécution de travaux de planification, de contrôle et d’entretien | 90 min |  | 20 % |
 | 6. | synthèse des domaines de compétences opérationnelles 1 à 5 ci-dessus (entretien professionnel) |  | 45 min | 20 % |
 
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^11].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^12] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -401,8 +401,8 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 15 novembre 2001 concernant l’apprentissage et l’examen de fin d’apprentissage de constructeur de bateaux[^12];
-- b. le programme d’enseignement professionnel du 15 novembre 2001 pour les constructeurs de bateaux[^13].
+- a. le règlement du 15 novembre 2001 concernant l’apprentissage et l’examen de fin d’apprentissage de constructeur de bateaux[^14];
+- b. le programme d’enseignement professionnel du 15 novembre 2001 pour les constructeurs de bateaux[^15].
 
 <sup>2</sup> L’approbation du règlement du 1<sup>er</sup> octobre 2003 concernant les cours d’introduction pour les constructeurs de bateaux est révoquée.
 
@@ -426,8 +426,10 @@ Sont abrogés:
 [^6]: Nouvelle teneur selon le ch. I 163 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^7]: Nouvelle teneur selon le ch. II 163 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: RS 412.101.241
-[^10]: Nouvelle teneur selon le ch. III 34 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^11]: RS 412.101.241
-[^12]: FF 2002 1027
-[^13]: FF 2002 1027
+[^9]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^10]: RS 412.101.241
+[^11]: Nouvelle teneur selon le ch. III 34 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^12]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^13]: RS 412.101.241
+[^14]: FF 2002 1027
+[^15]: FF 2002 1027
