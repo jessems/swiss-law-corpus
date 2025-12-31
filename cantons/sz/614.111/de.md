@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "614.111"
 title: "Weisungen über die Gesundheitspflege"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/84724/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258146/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17177"
 format: "pdf-layout"
 ---
@@ -39,9 +39,9 @@ beschliesst:
 
 <sup>2</sup> Im Einzelnen werden die Aufgaben und Pflichten der Schulärztin oder des Schularztes durch ein Reglement des Kantonsärztlichen Dienstes festgelegt.
 
-###### § 3 Schüleruntersuchungen
+###### § 3[^3] Untersuchungen
 
-<sup>1</sup> Die Schüleruntersuchungen werden nach den Vorgaben des Kantonsärztlichen Dienstes durchgeführt.
+<sup>1</sup> Die Untersuchungen der Schülerinnen und Schüler werden nach den Vorgaben des Kantonsärztlichen Dienstes durchgeführt.
 
 <sup>2</sup> Die schulärztlichen Befunde werden angemessen dokumentiert. Diese Dokumentationen und weitere verwendete Formulare sind amtliche Dokumente. Sie dienen nur schulärztlichen Zwecken. Ihr Inhalt untersteht dem Amts- und Berufsgeheimnis.
 
@@ -65,21 +65,21 @@ Die Entschädigung für die schulärztliche Tätigkeit regelt der Regierungsrat.
 
 Die Zahnärztin oder der Zahnarzt nehmen für den Gutschein eine vollständige zahnärztliche Untersuchung vor und erstellen einen schriftlichen Kostenvoranschlag nach dem Schulzahnpflegetarif der Schweizerischen Zahnärztegesellschaft.
 
-###### § 7 Beratung
+###### § 7[^4] Beratung
 
-<sup>1</sup> Der Schulrat kann für die Schulen eine Zahnärztin oder einen Zahnarzt für beratende Funktionen im Bereich schulzahnärztliche Prophylaxe und Aufklärung bestimmen. Je nach Bedarf berät die Ärztin oder der Arzt den Schulrat, die Prophylaxe-Helferinnen, die Lehrerschaft und die Erziehungsberechtigten.
+<sup>1</sup> Der Schulrat kann für die Schulen eine Zahnärztin oder einen Zahnarzt für beratende Funktionen im Bereich schulzahnärztliche Prophylaxe und Aufklärung bestimmen. Je nach Bedarf berät die Zahnärztin oder der Zahnarzt den Schulrat, Schulzahnpflege-Instruktorinnen und -Instruktoren, die Lehrerschaft und die Erziehungsberechtigten.
 
 <sup>2</sup> Die beratende Zahnärztin, der beratende Zahnarzt sind für diese Amtstätigkeit administrativ dem zuständigen Schulrat und fachlich dem Kantonszahnärztlichen Dienst unterstellt.
 
-###### § 8 Prophylaxe-Helferinnen
+###### § 8[^5] Schulzahnpflege-Instruktorinnen und -Instruktoren
 
-<sup>1</sup> Der Schulrat kann für die Schulen eine oder mehrere Prophylaxe-Helferinnen bezeichnen.
+<sup>1</sup> Der Schulrat bezeichnet für die Primarstufe eine oder mehrere Schulzahnpflege-Instruktorinnen bzw. -Instruktoren.
 
-<sup>2</sup> Die Prophylaxe-Helferinnen sind für ihre Tätigkeit administrativ dem Departement des Innern und fachlich dem Kantonszahnärztlichen Dienst oder der beratenden Zahnärztin bzw. dem beratenden Zahnarzt gemäss § 7 unterstellt.
+<sup>2</sup> Die Schulzahnpflege-Instruktorinnen und -Instruktoren sind für ihre Tätigkeit administrativ dem Departement des Innern und fachlich dem Kantonszahnarzt unterstellt.
 
-###### § 9 Entschädigung
+###### § 9[^6] Entschädigung
 
-Die Entschädigung für die Untersuchungen durch die Zahnärztinnen und Zahnärzte sowie die Prophylaxe-Helferinnen regelt der Regierungsrat.
+Die Entschädigung für die Untersuchungen durch die Zahnärztinnen und Zahnärzte sowie die Schulzahnpflege-Instruktorinnen bzw. -Instruktoren regelt der Regierungsrat.
 
 ###### § 10 Private Volksschulen
 
@@ -91,11 +91,11 @@ Schülerinnen und Schüler, die eine private Volksschule besuchen, erhalten den 
 
 Die Anordnung einer Behandlung eines Kindes ist Sache der Erziehungsberechtigten.
 
-###### § 12 Berichterstattung
+###### § 12[^7] Berichterstattung
 
 <sup>1</sup> Die Schulärztinnen und Schulärzte erstatten dem zuständigen Schulrat und dem Kantonsärztlichen Dienst jährlich einen Kurzbericht.
 
-<sup>2</sup> Der Kantonsärztliche und der Kantonszahnärztliche Dienst unterbreiten dem Departement des Innern und dem Erziehungsdepartement einen Jahresbericht.
+<sup>2</sup> Der Kantonsärztliche Dienst unterbreitet dem Departement des Innern und dem Bildungsdepartement einen Jahresbericht.
 
 ###### § 13 Finanzierung – a) Schulärztlicher Dienst
 
@@ -103,11 +103,11 @@ Die Anordnung einer Behandlung eines Kindes ist Sache der Erziehungsberechtigten
 
 <sup>2</sup> Die Kosten der Impfstoffe nach § 2 Abs. 1 Bst. d, Testmaterialien und Hilfsmittel übernimmt der Kanton. Bezugsstelle ist das Departement des Innern, das auch Abrechnungsstelle gegenüber Lieferanten und dem Bundesamt für Gesundheitsweisen ist.
 
-###### § 14 b) Schulzahnärztlicher Dienst
+###### § 14[^8] b) Schulzahnärztlicher Dienst
 
-<sup>1</sup> Die Entschädigung der Zahnärztinnen und Zahnärzte sowie der Prophylaxe-Helferinnen übernimmt der Schulträger. Werden Schulzahnpflege-Gutscheine bei ausserkantonalen Zahnärztinnen oder Zahnärzten eingelöst, so sind auch diese tarifentsprechend zu entschädigen.
+<sup>1</sup> Die Entschädigung der Zahnärztinnen und Zahnärzte sowie der Schulzahnpflege-Instruktorinnen und -Instruktoren übernimmt der Schulträger. Werden Schulzahnpflege-Gutscheine bei ausserkantonalen Zahnärztinnen und Zahnärzten eingelöst, so sind auch diese tarifentsprechend zu entschädigen.
 
-<sup>2</sup> Auslieferungsstelle für Fluorgelée und zugleich kantonale Abrechnungsstelle für die Schulträger ist das Departement des Innern.
+<sup>2</sup> Zahnpflegemittel können die Schulträger dem Departement des Innern in Rechnung stellen.
 
 ###### § 15 Drucksachen
 
@@ -117,13 +117,19 @@ Die Drucksachen für den schulärztlichen und schulzahnärztlichen Dienst stellt
 
 ###### § 16 Inkrafttreten
 
-<sup>1</sup> Diese Weisungen treten auf 1. Januar 2007 in Kraft.[^3]
+<sup>1</sup> Diese Weisungen treten auf 1. Januar 2007 in Kraft.[^9]
 
-<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen über die Gesundheitspflege an den Volksschulen vom 2. Februar 1984[^4] aufgehoben.
+<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen über die Gesundheitspflege an den Volksschulen vom 2. Februar 1984[^10] aufgehoben.
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-101.
+[^1]: GS 21-101 mit Änderungen vom 25. September 2025 (GS 27-76).
 [^2]: SRSZ 611.210.
-[^3]: Abl 2006 2127.
-[^4]: GS 17-483.
+[^3]: Überschrift und Abs. 1 in der Fassung vom 25. September 2025.
+[^4]: Abs. 1 in der Fassung vom 25. September 2025.
+[^5]: Überschrift, Abs. 1 und 2 in der Fassung vom 25. September 2025.
+[^6]: Abs. 1 in der Fassung vom 25. September 2025.
+[^7]: Abs. 2 in der Fassung vom 25. September 2025.
+[^8]: Abs. 1 und 2 in der Fassung vom 25. September 2025.
+[^9]: Abl 2006 2127; Änderungen vom 25. September 2025 am 1. Januar 2026 (Abl 2025 2563) in Kraft getreten.
+[^10]: GS 17-483.
