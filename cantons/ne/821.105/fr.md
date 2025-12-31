@@ -3,220 +3,142 @@ jurisdiction: "NE"
 number: "821.105"
 title: "Arrêté fixant la procédure en matière de contestations relative à l'assurance-maladie sociale et aux assurances complémentaires"
 lang: "fr"
-version: "2025-05-27"
-source: "https://www.lexfind.ch/tolv/254439/fr"
+version: "2026-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/821.105.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10956"
-format: "pdf"
+format: "portal-html"
 ---
 
-821.105
-23
-février
-2004
+23 février 2004
 
-Arrêté
-fixant la procédure en matière de contestations
-relative à l'assurance-maladie sociale et aux assurances
-complémentaires
+Arrêté fixant la procédure en matière de contestations
 
-Etat au
-27 mai 2025
+relative à l'assurance-maladie sociale et aux assurances complémentaires
+
+[^1]
+
+Etat au 1<sup>er</sup> janvier 2026
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
-vu la loi fédérale sur la partie générale du droit des assurances sociales (LPGA),
-du 6 octobre 20002);
-vu l'article 47 de la loi fédérale sur la surveillance des institutions d'assurance
-privées (LSA), du 23 juin 19783);
-vu la loi d'introduction de la loi fédérale sur l'assurance-maladie (LILAMal), du 4
-octobre 19954);
-sur la proposition de la conseillère d'Etat, cheffe du Département des finances
-et des affaires sociales,
+
+vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994[^2];
+
+vu la loi fédérale sur la partie générale du droit des assurances sociales (LPGA), du 6 octobre 2000[^3];
+
+vu l'article 47 de la loi fédérale sur la surveillance des institutions d'assurance privées (LSA), du 23 juin 1978[^4];
+
+vu la loi d'introduction de la loi fédérale sur l'assurance-maladie (LILAMal), du 4 octobre 1995[^5];
+
+sur la proposition de la conseillère d'Etat, cheffe du Département des finances et des affaires sociales,
+
 arrête:
 
-CHAPITRE PREMIER
-Décisions de l'office chargé de l'assurance-maladie5)
-Procédure
-d'opposition
+# chapitre premier Décisions de l'office chargé de l'assurance-maladie[^6]
 
-Article premier6) 1Toutes les décisions rendues par l'office chargé de
-l'assurance-maladie (ci-après: l'office) peuvent être attaquées par la voie de
-l'opposition écrite dans les trente jours à compter de la notification.
-2
+###### Article premier[^7] Procédure d'opposition
 
-Les décisions rendues sur opposition doivent être motivées et indiquer les voies
-de recours.
-3
+<sup>1</sup> Toutes les décisions rendues par l'office chargé de l'assurance-maladie (ci-après: l'office) peuvent être attaquées par la voie de l'opposition écrite dans les trente jours à compter de la notification.
 
-La procédure d'opposition est gratuite. En règle générale, il ne peut être alloué
-de dépens.
-Autorités de
-recours
+<sup>2</sup> Les décisions rendues sur opposition doivent être motivées et indiquer les voies de recours.
 
-Art. 27) 1Les décisions sur opposition rendues par l'office peuvent faire l'objet
-d'un recours dans les trente jours auprès du Département de l’économie et de
-la cohésion sociale, puis à la Cour de droit public.
+<sup>3</sup> La procédure d'opposition est gratuite. En règle générale, il ne peut être alloué de dépens.
 
-FO 2004 No 16
-1) RS 832.10
-2) RS 830.1
-3) RS 961.01
-4) RSN 821.10
-5) Teneur selon A du 6 décembre 2021 (FO 2021 N° 49) avec effet au 1 er janvier 2022
-6) Teneur selon A du 6 décembre 2021 (FO 2021 N° 49) avec effet au 1 er janvier 2022
-7) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011. La
-désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
-immédiat.
+###### Art. 2[^8] Autorités de recours
 
-1
+<sup>1</sup> Les décisions sur opposition rendues par l'office peuvent faire l'objet d'un recours dans les trente jours auprès du Département de l’économie et de la cohésion sociale, puis à la Cour de droit public.
 
-821.105
-2
+<sup>2</sup> La procédure de recours est régie par la loi sur la procédure administrative (LPA), du 18 mars 2025[^9].
 
-La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19798).
-3
+<sup>3</sup> La procédure est en principe gratuite. Des frais peuvent toutefois être mis à la charge du recourant téméraire.
 
-La procédure est en principe gratuite. Des frais peuvent toutefois être mis à la
-charge du recourant téméraire.
+# chapitre 2 Décisions des assureurs
 
-CHAPITRE 2
-Décisions des assureurs
-Autorité de
-recours
+###### Art. 3[^10] Autorité de recours
 
-Art. 39) 1Les décisions sur opposition rendues par les assureurs au sens de
-l'article 52 LPGA et celles contre lesquelles la voie de l'opposition n'est pas
-ouverte peuvent faire l'objet d'un recours à la Cour de droit public en tant que
-Tribunal cantonal des assurances, dans les trente jours suivant leur notification.
-2
+<sup>1</sup> Les décisions sur opposition rendues par les assureurs au sens de l'article 52 LPGA et celles contre lesquelles la voie de l'opposition n'est pas ouverte peuvent faire l'objet d'un recours à la Cour de droit public en tant que Tribunal cantonal des assurances, dans les trente jours suivant leur notification.
 
-Le recours peut aussi être formé lorsque l'assureur, malgré la demande de
-l'intéressé, ne rend pas de décision ou de décision sur opposition.
-Procédure
-applicable
+<sup>2</sup> Le recours peut aussi être formé lorsque l'assureur, malgré la demande de l'intéressé, ne rend pas de décision ou de décision sur opposition.
 
-Art. 4 La loi sur la partie générale du droit des assurances sociales (LPGA) et
-la loi sur la procédure et la juridiction administratives (LPJA) sont applicables
-pour le surplus.
+###### Art. 4 Procédure applicable
 
-CHAPITRE 3
-Litiges entre assureurs et fournisseurs de prestations
-Autorité
-compétente
+La loi sur la partie générale du droit des assurances sociales (LPGA) et la loi sur la procédure administrative (LPA) sont applicables pour le surplus.
 
-Art. 5 1Les litiges, au sens de l'article 89 LAMal, entre assureurs et
-fournisseurs de prestations sont jugés par le Tribunal arbitral cantonal prévu à
-l'article 38 LILAMal.
-2
+# chapitre 3 Litiges entre assureurs et fournisseurs de prestations
 
-Le secrétariat du Tribunal arbitral cantonal est assuré par le greffe du Tribunal
-cantonal.
-Procédure
+###### Art. 5 Autorité compétente
 
-Art. 6 1Le Tribunal arbitral cantonal est saisi par la voie de l'action de droit
-administratif.
-2
+<sup>1</sup> Les litiges, au sens de l'article 89 LAMal, entre assureurs et fournisseurs de prestations sont jugés par le Tribunal arbitral cantonal prévu à l'article 38 LILAMal.
 
-Dans la mesure où elles sont compatibles avec les exigences d'une procédure
-simple et rapide, les dispositions de la LPJA, notamment l'article 60 et, par
-renvoi, les articles 51 à 56, sont applicables par analogie.
-Désignation des
-arbitres
+<sup>2</sup> Le secrétariat du Tribunal arbitral cantonal est assuré par le greffe du Tribunal cantonal.
 
-Art. 710) 1Dès que l'échange des écritures est terminé, le président invite les
-parties à désigner leur arbitre.
-2
+###### Art. 6 Procédure
 
-Si l'une des parties ne s'exécute pas, le président lui fixe un délai péremptoire
-pour le faire.
-3
+<sup>1</sup> Le Tribunal arbitral cantonal est saisi par la voie de l'action de droit administratif.
 
-Si elle n'agit pas dans le délai fixé, l'arbitre est désigné par la Cour de droit
-public.
-Maxime d'office
+<sup>2</sup> Dans la mesure où elles sont compatibles avec les exigences d'une procédure simple et rapide, les dispositions de la LPA, notamment les articles 86 à 94, sont applicables par analogie.
 
-Art. 8 1Le Tribunal arbitral cantonal établit, avec la collaboration des parties,
-les faits déterminants pour la solution du litige.
-2
+###### Art. 7[^11] Désignation des arbitres
 
-Il administre les preuves nécessaires et les apprécie librement.
+<sup>1</sup> Dès que l'échange des écritures est terminé, le président invite les parties à désigner leur arbitre.
 
-8)
+<sup>2</sup> Si l'une des parties ne s'exécute pas, le président lui fixe un délai péremptoire pour le faire.
 
-RSN 152.130
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
-10) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-9)
+<sup>3</sup> Si elle n'agit pas dans le délai fixé, l'arbitre est désigné par la Cour de droit public.
 
-2
+###### Art. 8 Maxime d'office
 
-821.105
-Rémunération
+<sup>1</sup> Le Tribunal arbitral cantonal établit, avec la collaboration des parties, les faits déterminants pour la solution du litige.
 
-Art. 911) 1Le président et le secrétaire du Tribunal arbitral cantonal reçoivent les
-indemnités de présence et de déplacement prévues par l'arrêté concernant les
-indemnités de présence et de déplacement des membres des commissions
-administratives, consultatives, d'examens ou d'experts, du 26 décembre 1972.
-2
+<sup>2</sup> Il administre les preuves nécessaires et les apprécie librement.
 
-Les arbitres ont droit à une indemnité dont le montant est fixé par le président
-du Tribunal arbitral cantonal à l'issue du jugement.
+###### Art. 9[^12] Rémunération
 
-CHAPITRE 4
-Contestations relatives aux assurances complémentaires
-Autorité
-compétente
+<sup>1</sup> Le président et le secrétaire du Tribunal arbitral cantonal reçoivent les indemnités de présence et de déplacement prévues par l'arrêté concernant les indemnités de présence et de déplacement des membres des commissions administratives, consultatives, d'examens ou d'experts, du 26 décembre 1972.
 
-Art. 1012) Les contestations relatives aux assurances complémentaires à
-l'assurance-maladie sociale sont tranchées par le Tribunal civil.
+<sup>2</sup> Les arbitres ont droit à une indemnité dont le montant est fixé par le président du Tribunal arbitral cantonal à l'issue du jugement.
 
-Procédure
+# CHAPITRE 4 Contestations relatives aux assurances complémentaires
 
-Art. 1113) 1Le code de procédure civile (CPC), du 19 décembre 200814), est
-applicable (art. 243, al. 2, lettre f CPC).
-2
+###### Art. 10[^13] Autorité compétente
 
-Abrogé
+Les contestations relatives aux assurances complémentaires à l'assurance-maladie sociale sont tranchées par le Tribunal civil.
 
-3
+###### Art. 11[^14] Procédure
 
-Abrogé
+<sup>1</sup> Le code de procédure civile (CPC), du 19 décembre 2008[^15], est applicable (art. 243, al. 2, lettre f CPC).
 
-Art. 12 et 1315)
+<sup>2</sup> *Abrogé*
 
-CHAPITRE 5
-Dispositions finales
-Abrogation
+*<sup>3</sup>**Abrogé*
 
-Art. 14 Le présent arrêté abroge et remplace l'arrêté fixant la procédure en
-matière de contestations relative à l'assurance-maladie sociale et aux
-assurances complémentaires, du 14 février 199616).
+###### Art. 12 et 13[^16]
 
-Entrée en vigueur
+# CHAPITRE 5 Dispositions finales
 
-Art. 15
+###### Art. 14 Abrogation
 
-1
+Le présent arrêté abroge et remplace l'arrêté fixant la procédure en matière de contestations relative à l'assurance-maladie sociale et aux assurances complémentaires, du 14 février 1996[^17].
 
-Le présent arrêté entre en vigueur immédiatement.
+###### Art. 15 Entrée en vigueur
 
-2
+<sup>1</sup> Le présent arrêté entre en vigueur immédiatement.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-11)
-
-Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
-13) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
-14) RS 272
-15) Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
-16) FO 1996 N° 13
-12)
-
-3
+[^1]: FO 2004 No 16
+[^2]: RS 832.10
+[^3]: RS 830.1
+[^4]: RS 961.01
+[^5]: RSN 821.10
+[^6]: Teneur selon A du 6 décembre 2021 (FO 2021 N° 49) avec effet au 1<sup>er</sup> janvier 2022
+[^7]: Teneur selon A du 6 décembre 2021 (FO 2021 N° 49) avec effet au 1<sup>er</sup> janvier 2022
+[^8]: Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1<sup>er</sup> janvier 2011. La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
+[^9]: RSN 152.130
+[^10]: Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1<sup>er</sup> janvier 2011
+[^11]: Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1<sup>er</sup> janvier 2011
+[^12]: Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
+[^13]: Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1<sup>er</sup> janvier 2011
+[^14]: Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1<sup>er</sup> janvier 2011
+[^15]: RS 272
+[^16]: Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1<sup>er</sup> janvier 2011
+[^17]: FO 1996 N° 13
