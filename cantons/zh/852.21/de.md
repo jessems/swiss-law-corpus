@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.21"
 title: "Kinder- und Jugendheimverordnung"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249587/de"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/257605/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21884"
 format: "pdf"
 ---
@@ -21,36 +21,21 @@ gestützt auf das Kinder- und Jugendheimgesetz vom 27. November 2017
 beschliesst:
 
 1. Abschnitt: Allgemeine Bestimmungen
-§ 1. 1 Das Amt für Jugend und Berufsberatung (Amt) vollzieht das Vollzug
-Kinder- und Jugendheimgesetz und diese Verordnung.
+§ 1.11 1 Das Amt für Jugend und Berufsberatung (Amt) vollzieht Vollzug
+das Kinder- und Jugendheimgesetz und diese Verordnung.
 2 Es arbeitet im Rahmen des Vollzugs insbesondere mit den Eltern
 sowie den Behörden und Einrichtungen der Volksschule, der Berufsbildung, des Jugendstrafrechts und des Gesundheitswesens zusammen.
-3 Verfügungen des Amtes werden schriftlich eröffnet. Mit dem Einverständnis der Verfügungsadressatin oder des Verfügungsadressaten
-können sie elektronisch über ein Webportal eröffnet werden. Elektronisch eröffnete Verfügungen des Amtes bedürfen keiner Unterschrift.
-4 Die elektronisch eröffnete Verfügung wird der Verfügungsadressatin oder dem Verfügungsadressaten im Webportal zum Abruf bereitgestellt. Das Webportal quittiert den Zeitpunkt des erstmaligen Abrufs.
-5 Die elektronisch eröffnete Verfügung gilt im quittierten Zeitpunkt
-als fristauslösend mitgeteilt, spätestens jedoch am siebten Tag nach der
-Bereitstellung der Verfügung im Webportal.
+3 Es betreibt für die elektronische Vornahme von Verfahrenshandlungen ein Webportal.
 § 2. Leistungen der Arbeitslosenversicherung, der Krankenver- Subsidiarität
 sicherung und der Invalidenversicherung sowie Leistungen gestützt auf
 die Berufsbildungsgesetzgebung, die Jugendstrafgesetzgebung und die
 Opferhilfegesetzgebung gehen Leistungen gemäss der Kinder- und Jugendheimgesetzgebung vor.
 § 3. In dieser Verordnung bedeuten:
+Begriffe
 Leistungsbeziehende:
 Kinder, Jugendliche und junge
 Erwachsene, die eine ergänzende
 Hilfe zur Erziehung beziehen.
-
-1. 1. 25 - 127
-
-Begriffe
-
-1
-
-852.21
-
-Kinder- und Jugendheimverordnung (KJV)
-
 Leistungserbringende mit
 Anbietende von ergänzenden Hilfen
 Leistungsvereinbarung (LV): zur Erziehung, die Leistungen gemäss
@@ -63,6 +48,15 @@ ohne LV:
 zur Erziehung, die Leistungen gemäss
 dem Kinder- und Jugendheimgesetz
 ohne LV mit dem Amt erbringen.
+
+1. 1. 26 - 131
+
+1
+
+852.21
+
+Kinder- und Jugendheimverordnung (KJV)
+
 Gesamtplanung
 
 § 4. 1 Die Gesamtplanung gemäss § 6 KJG erfolgt in einem vierjährigen Prozess in den Phasen Grundlagenerarbeitung, Bedarfseinschätzung und Festlegung des Bedarfs.
@@ -98,23 +92,27 @@ a. Familienpflege,
 b. Fachfamilienpflege,
 c. Betreuung und Wohnen in der bisherigen Pflegefamilie von Leistungsbeziehenden nach dem vollendeten 18. Altersjahr.
 
+c. Dienstleistungsangebote in der
+Familienpflege
+
+§ 8. Dienstleistungsangebote in der Familienpflege umfassen:
+a. Vermittlung von Pflegeplätzen in Pflegefamilien,
+b. sozialpädagogische Begleitung von Pflegeverhältnissen,
+c. sozialpädagogische Begleitung von Betreuung und Wohnen in der
+bisherigen Pflegefamilie von Leistungsbeziehenden nach dem vollendeten 18. Altersjahr.
+
+d. Heimpflege
+
+§ 9. 1 Das Angebot der Heimpflege umfasst:
+a. betreutes Wohnen,
+b. begleitetes Wohnen.
+
 2
 
 Kinder- und Jugendheimverordnung (KJV)
 
 852.21
 
-§ 8. Dienstleistungsangebote in der Familienpflege umfassen:
-c. Dienstleistungsa. Vermittlung von Pflegeplätzen in Pflegefamilien,
-angebote in der
-Familienpflege
-b. sozialpädagogische Begleitung von Pflegeverhältnissen,
-c. sozialpädagogische Begleitung von Betreuung und Wohnen in der
-bisherigen Pflegefamilie von Leistungsbeziehenden nach dem vollendeten 18. Altersjahr.
-§ 9. 1 Das Angebot der Heimpflege umfasst:
-d. Heimpflege
-a. betreutes Wohnen,
-b. begleitetes Wohnen.
 2 Einem Angebot mit betreutem Wohnen können zusätzlich die folgenden Leistungen angegliedert werden:
 a. agogisch gestaltete Beschäftigung,
 b. agogisch gestaltete Bildung in beruflicher Praxis,
@@ -136,18 +134,17 @@ mäss Art. 20 d PAVO zu führenden Verzeichnisse über die Leistungsbeziehenden 
 a. Personalien der Leistungsbeziehenden und von deren Eltern,
 b. Art und Dauer der bezogenen Leistung,
 c. besondere Vorkommnisse,
+d. Entscheidungen, die einen wesentlichen Einfluss auf das Leben der
+Leistungsbeziehenden haben, sowie deren Meinung dazu.
+2 Anbietende sozialpädagogischer Familienhilfe reichen die Verzeichnisse dem Amt auf Verlangen ein.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 3
 
 852.21
 
 Kinder- und Jugendheimverordnung (KJV)
-
-d. Entscheidungen, die einen wesentlichen Einfluss auf das Leben der
-Leistungsbeziehenden haben, sowie deren Meinung dazu.
-2 Anbietende sozialpädagogischer Familienhilfe reichen die Verzeichnisse dem Amt auf Verlangen ein.
 
 B. Familienpflege
 Bewilligungspflicht
@@ -226,7 +223,7 @@ gemäss § 18 erforderlichen Betreuungspersonals, unter Berücksichtigung von
 a. Abwesenheiten, insbesondere aufgrund von Ferien, Aus- und Weiterbildungen sowie Krankheit und Unfall,
 b. Zeiten mit besonderem Personalbedarf, insbesondere Schulferien,
 c. Aufwand für Fallarbeit.
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 5
 
@@ -310,7 +307,7 @@ c. Abschluss einer bezüglich Inhalt und Umfang mit lit. a oder b mindestens gle
 § 24. Ausländische Ausbildungen müssen von der zuständigen eid- Ausländische
 genössischen oder kantonalen Stelle als gleichwertig anerkannt sein. Ausbildungsabschlüsse
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 7
 
@@ -393,7 +390,7 @@ hängig von ihrer Höhe.
 für Bauvorhaben und Anschaffungen nach § 20 KJG unabhängig von
 ihrer Höhe.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 9
 
@@ -480,7 +477,7 @@ LV zusätzlich zum Tarif gemäss § 33 Abs. 1 lit. b und c im Umfang der
 gesetzlichen Arbeitgeberbeiträge.
 2 Bei den übrigen Pflegefamilien gilt das Amt als sozialversicherungsrechtliche Arbeitgeberorganisation. Es liefert die gesetzlichen Arbeitgeber- und Arbeitnehmerbeiträge ab und bringt die Arbeitnehmerbeiträge vom Tarif gemäss § 33 Abs. 1 lit. b und c in Abzug.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 11
 
@@ -563,8 +560,8 @@ gemäss § 50 genehmigten Bauvorhaben und Anschaffungen.
 entfallenden Anteile gemäss § 17 Abs. 1 lit. b KJG bis 30. Juni des Rech- Akontozahlung
 und Abrechnungsjahres für das Folgejahr mit.
 nung
-2 Die Gemeinde leistet im Rechnungsjahr Akontozahlungen im Umfang von je 50% dieses Anteils bis 31. März und bis 30. September.
-1. 1. 25 - 127
+
+1. 1. 26 - 131
 
 13
 
@@ -572,6 +569,7 @@ nung
 
 Kinder- und Jugendheimverordnung (KJV)
 
+2 Die Gemeinde leistet im Rechnungsjahr Akontozahlungen im Umfang von je 50% dieses Anteils bis 31. März und bis 30. September.
 3 Die Abrechnung des Rechnungsjahres erfolgt bis 30. Juni des Folgejahres. Für die Berechnung der Gemeindeanteile ist der Einwohnerbestand massgebend, den das Statistische Amt per 31. Dezember des
 Vorjahres erhoben hat.
 
@@ -598,7 +596,6 @@ KJG
 
 § 48. 1 Das Amt finanziert genehmigte Bauvorhaben und Anschaffungen in der Regel im Rahmen der Leistungsabgeltung gemäss § 16
 Abs. 1 KJG. Es berücksichtigt bei der Festsetzung der Leistungsabgeltung Zinsen und Abschreibungen.
-
 14
 
 Kinder- und Jugendheimverordnung (KJV)
@@ -639,7 +636,7 @@ Phasen Stellung zu den Gesuchen.
 jekts spätestens sechs Monate vor Baubeginn zu stellen. Mit dem Bau
 darf erst nach der Projektgenehmigung begonnen werden.
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 15
 
@@ -656,8 +653,8 @@ Genehmigung des Gesamtprojekts zu stellen.
 der vorzeitige Beginn der Arbeiten erlaubt werden.
 5 Gesuche um Genehmigung von Anschaffungen sind in der Regel
 spätestens drei Monate im Voraus zu stellen.
-6 Sie sind dem Amt mit dem amtlichen Formular oder elektronisch
-über das Webportal einzureichen.
+6 Sie sind dem Amt in Papierform mit dem amtlichen Formular
+oder elektronisch über das Webportal einzureichen.11
 7 Betrifft ein Gesuch gleichzeitig ein Angebot in der Heimpflege und
 eine Sonderschulung nach § 36 Abs. 1 lit. b VSG, entscheidet das Amt,
 wenn der kostenmässig höhere Anteil in seinen Zuständigkeitsbereich
@@ -706,8 +703,8 @@ Keine Subventionen werden gewährt für
 a. die Bedarfsabklärung,
 b. die Erstellung von Projektunterlagen für die Gesuchstellung.
 § 55. 1 Leistungserbringende mit LV können ein Gesuch um Aus- Gesuch
-richtung von Subventionen stellen. Das Gesuch muss dem Amt spätestens sechs Monate vor Projektbeginn mit dem amtlichen Formular oder
-elektronisch über das Webportal eingereicht werden.
+richtung von Subventionen stellen. Das Gesuch muss dem Amt spätestens sechs Monate vor Projektbeginn in Papierform mit dem amtlichen
+Formular oder elektronisch über das Webportal eingereicht werden.11
 2 Dem Gesuch ist eine Projektbeschreibung mit einem Finanzierungskonzept beizulegen.
 § 56. 1 Das Amt veröffentlicht den Entscheid über die Ausrichtung Entscheid und
 Abrechnung
@@ -729,9 +726,9 @@ Antrag um Kostenübernahme zu stellen.
 gemäss § 59 Abs. 1 lit. b und c während des Leistungsbezugs.
 § 58. 1 Anträge um Kostenübernahme werden dem Amt spätes- Frist
 tens sechs Arbeitstage vor Beginn, Änderung oder Verlängerung des
-Leistungsbezugs schriftlich mit dem amtlichen Formular oder elektronisch über das Webportal eingereicht.
+Leistungsbezugs in Papierform mit dem amtlichen Formular oder elektronisch über das Webportal eingereicht.11
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 17
 
@@ -800,11 +797,11 @@ deren Volljährigkeit.
 2 Ordnet eine KESB oder ein Gericht den Leistungsbezug an, richtet
 sich die Dauer der Kostenübernahmegarantie nach der entsprechenden
 Anordnung.
-§ 63. Leistungserbringende mit LV im Bereich der Vermittlung Kostenübervon Pflegeplätzen in Pflegefamilien reichen dem Amt den Antrag um nahme für die
+§ 63.11 Leistungserbringende mit LV im Bereich der Vermittlung Kostenübervon Pflegeplätzen in Pflegefamilien reichen dem Amt den Antrag um nahme für die
 Kostenübernahme innerhalb von sechs Arbeitstagen seit Aufnahme Vermittlung
-von Pflegeihrer Tätigkeit im Rahmen der Leistungsvereinbarung schriftlich mit plätzen in
-Pflegefamilien
-dem amtlichen Formular oder elektronisch über das Webportal ein.
+von Pflegeihrer Tätigkeit im Rahmen der Leistungsvereinbarung in Papierform plätzen in
+mit dem amtlichen Formular oder elektronisch über das Webportal Pflegefamilien
+ein.
 § 64. 1 Lehnt das Amt die Erteilung einer Kostenübernahmegaran- Finanzierung
 tie in dringlichen Fällen gemäss § 59 Abs. 2 ab, übernimmt es die Kosten ohne Kostendes Leistungsbezugs bis zum Entscheid über die Kostenübernahme, übernahmegarantie
 längstens aber für 30 Tage.
@@ -816,7 +813,7 @@ Entscheids
 a. den Antragstellenden,
 b. bei minderjährigen antragstellenden Leistungsbeziehenden den sorgeberechtigten Eltern oder dem sorgeberechtigten Elternteil,
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 19
 
@@ -828,17 +825,11 @@ c. den minderjährigen Leistungsbeziehenden ab vollendetem 14. Altersjahr,
 d. den Anbietenden der ergänzenden Hilfe zur Erziehung.
 
 4. Abschnitt: Datenschutz
-Elektronische
-Aktenführung
-
-§ 66. 1 Das Amt führt die Akten im Anwendungsbereich dieser
-Verordnung in der Regel elektronisch.
-2 Bei einer elektronischen Aktenführung werden die physischen Dokumente eingescannt und anschliessend vernichtet oder denjenigen Personen, welche die Dokumente eingereicht haben, zurückgegeben.
-
+§ 66.12
 Aktenführung
 und Schweigepflicht
 
-§ 67. 1 Die Leistungserbringenden mit LV führen über die Leistungserbringung für jede Leistungsbeziehende und jeden Leistungsbeziehenden eine schriftliche oder elektronische Akte.
+§ 67. 1 Die Leistungserbringenden mit LV führen über die Leistungserbringung für jede Leistungsbeziehende und jeden Leistungsbeziehenden eine schriftliche Akte.11
 2 Sie wahren Stillschweigen über Feststellungen, die sie in Ausübung
 ihrer Tätigkeit machen.
 
@@ -895,9 +886,13 @@ Inkrafttreten: 1. Januar 2022.
 8 Fassung gemäss Vfg. des Amtes für Jugend und Berufsberatung vom 11. Oktober 2022 (OS 77, 554; ABl 2022-10-14). In Kraft seit 1. Januar 2023.
 9 Fassung gemäss Vfg. des Amtes für Jugend und Berufsberatung vom 16. Oktober 2023 (OS 78, 509; ABl 2023-10-20). In Kraft seit 1. Januar 2024.
 10 Fassung gemäss Vfg. des Amtes für Jugend und Berufsberatung vom 22. Oktober 2024 (OS 79, 473; ABl 2024-10-25). In Kraft seit 1. Januar 2025.
+11 Fassung gemäss RRB vom 26. Juni 2024 (OS 79, 377; ABl 2024-07-12). In Kraft
+seit 1. Januar 2026.
+12 Aufgehoben durch RRB vom 26. Juni 2024 (OS 79, 377; ABl 2024-07-12). In
+Kraft seit 1. Januar 2026.
 2
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 21
 
@@ -1135,7 +1130,7 @@ Putzraum
 
 6
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 23
 
@@ -1290,7 +1285,7 @@ Aufenthalts- und Pausenraum
 2
 pro Arbeitsplatz
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 25
 
@@ -1379,6 +1374,6 @@ Mehrwertsteuer gemäss BKP 57
 Rückstellungen und Reserven gemäss BKP 58
 Übergangskonten für Honorare gemäss BKP 59
 
-1. 1. 25 - 127
+1. 1. 26 - 131
 
 27
