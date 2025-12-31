@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/745"
 title: "Ordonnance du DEFR du 15 novembre 2017 sur le service civil de remplacement (OSCi-DEFR)"
 short: "OSCi-DEFR"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-745-20250101-fr-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-745-20260101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DEFR <br>sur le service civil de remplacement
 
 (OSCi-DEFR)
 
-du 15 novembre 2017 (État le 1<sup>er</sup> janvier 2025)
+du 15 novembre 2017 (État le 1<sup>er</sup> janvier 2026)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR),
 
@@ -46,27 +46,27 @@ Les établissements d’affectation ont droit au nombre de jours de service suiv
 - j. 5 jours de service par hectare de bande culturale extensive;
 - k. 5 jours de service par hectare d’ourlet sur terres assolées;
 - l. 14 jours de service par hectare de surface viticole présentant une biodiversité naturelle;
-- m. 7 jours de service par hectare de surface de promotion de la biodiversité spécifique à la région;
-- n.[^5] 5 jours de service par hectare de bandes semées pour organismes utiles.
+- m.[^5] …
+- n.[^6] 5 jours de service par hectare de bandes semées pour organismes utiles.
 
 <sup>2</sup>
 
 Ils ont droit au même titre à 0,21 jour de service par arbre pour les arbres suivants:
 
 - a. les arbres fruitiers haute-tige;
-- b. les arbres isolés indigènes adaptés au site et les arbres des allées d’arbres.
+- b.[^7] …
 
 ###### Art. 2 Surfaces en pente et en forte pente (art. 6, al. 1, let. a, ch. 2, OSCi)
 
-Les établissements d’affectation ont droit au nombre de jours de service suivant pour l’exploitation de surfaces en pente et en forte pente au sens des art. 43 et 44 OPD[^6]:
+Les établissements d’affectation ont droit au nombre de jours de service suivant pour l’exploitation de surfaces en pente et en forte pente au sens des art. 43 et 44 OPD[^8]:
 
 - a. 3,5 jours de service par hectare de surface en pente présentant une déclivité de 18 à 35 %;
 - b. 7 jours de service par hectare de surface en pente présentant une déclivité de 35 à 50 %;
 - c. 10,5 jours de service par hectare de surface en pente présentant une déclivité de plus de 50 %.
 
-###### Art. 3 Projets de préservation, de promotion et de développement de paysages cultivés diversifiés (art. 6, al. 1, let. a, ch. 5, OSCi)
+###### Art. 3[^9] Projets de promotion de la biodiversité régionale et de la qualité du paysage (art. 6, al. 1, let. a, ch. 5, OSCi)
 
-Le nombre de jours de service auquel un établissement d’affectation a droit pour l’exécution de projets de préservation, de promotion et de développement de paysages cultivés diversifiés au sens de l’art. 63 OPD[^7] se calcule comme suit: contribution annuelle à la qualité du paysage divisée par 1200, puis multipliée par 7.
+Le nombre de jours de service auquel un établissement d’affectation a droit pour l’exécution de projets de promotion de la biodiversité régionale et de la qualité du paysage au sens de l’art. 78 OPD[^10] se calcule comme suit: contribution à la biodiversité régionale et à la qualité du paysage divisée par 2000, puis multipliée par 7.
 
 ###### Art. 4 Travaux dans le domaine d’activité «protection de la nature et de l’environnement, entretien du paysage et forêt» (art. 6, al. 1, let. b, OSCi)
 
@@ -76,7 +76,7 @@ Les exploitations agricoles qui mènent à bien des projets ou programmes visés
 - b. 7 jours de service par hectare de surface forestière pour la culture et la plantation;
 - c. 7 jours de service par hectare pour l’entretien de biotopes forestiers de grande valeur écologique tels que les étangs de forêt et les réserves forestières particulières.
 
-###### Art. 5[^8]
+###### Art. 5[^11]
 
 ## Section 2 Exploitations de pâturages communautaires et d’estivage
 
@@ -84,13 +84,13 @@ Les exploitations agricoles qui mènent à bien des projets ou programmes visés
 
 Le nombre de jours de service auquel les exploitations de pâturages communautaires et d’estivage ont droit se calcule comme suit: nombre de jours de la période d’estivage, augmenté de 28, puis multiplié par l’effectif maximal des personnes en service hors affectations en groupe particulières prévu à l’annexe 1, ch. 2, let. b, OSCi.
 
-###### Art. 7[^9]
+###### Art. 7[^12]
 
 # Chapitre 2 Prestations en espèces versées aux personnes en service
 
-###### Art. 8[^10] Argent de poche (art. 29, al. 1, let. a, de la loi fédérale du 6 octobre 1995 sur le service civil [LSC][^11])
+###### Art. 8[^13] Argent de poche (art. 29, al. 1, let. a, de la loi fédérale du 6 octobre 1995 sur le service civil [LSC][^14])
 
-Pour chaque jour de service pris en compte, l’établissement d’affectation verse à la personne en service une somme d’argent de poche correspondant au montant prévu pour la solde d’un soldat à l’art. 31, al. 1, de l’ordonnance du 21 février 2018 sur l’administration de l’armée[^12].
+Pour chaque jour de service pris en compte, l’établissement d’affectation verse à la personne en service une somme d’argent de poche correspondant au montant prévu pour la solde d’un soldat à l’art. 31, al. 1, de l’ordonnance du 21 février 2018 sur l’administration de l’armée[^15].
 
 ###### Art. 9 Chaussures et vêtements de travail (art. 29, al. 1, let. b, LSC)
 
@@ -124,7 +124,7 @@ Si la personne en service doit utiliser son véhicule à moteur pour se rendre a
 
 ###### Art. 13 Abrogation d’un autre acte
 
-L’ordonnance du DEFR du 15 avril 2004 sur les prestations en espèces en faveur des personnes effectuant le service civil[^13] est abrogée.
+L’ordonnance du DEFR du 15 avril 2004 sur les prestations en espèces en faveur des personnes effectuant le service civil[^16] est abrogée.
 
 ###### Art. 14 Dispositions transitoires
 
@@ -135,7 +135,15 @@ Lorsque la convention d’affectation a été signée avant le 1<sup>er</sup> ju
 - a. pour chaque jour de service pris en compte, l’établissement d’affectation verse 5 francs à la personne en service qui utilise son logement privé;
 - b. si la personne en service utilise un abonnement privé, l’établissement d’affectation lui rembourse les frais de ses déplacements quotidiens au pro rata du coût de l’abonnement (prix de revient de l’abonnement par jour, multiplié par le nombre de jours de service pris en compte).
 
-<sup>2</sup> L’Office fédéral du service civil[^14] prend en charge les frais du repas de midi de la personne astreinte au service civil qui suit son cours d’introduction en vertu de l’art. 83*c* LSC[^15]. Il ne lui verse pas d’autre indemnité de repas pour ce jour-là.
+<sup>2</sup> L’Office fédéral du service civil[^17] prend en charge les frais du repas de midi de la personne astreinte au service civil qui suit son cours d’introduction en vertu de l’art. 83*c* LSC[^18]. Il ne lui verse pas d’autre indemnité de repas pour ce jour-là.
+
+###### Art. 14a[^19] Dispositions transitoires relatives à la modification du 6 novembre 2024
+
+<sup>1</sup> Les établissements d’affectation ont encore droit en 2026 et 2027 aux 7 jours de service par hectare de surface de promotion de la biodiversité spécifique à la région prévus à l’art. 1, al. 1, let. m, de l’ancien droit.
+
+<sup>2</sup> En vue de l’aménagement et de l’entretien des surfaces de promotion de la biodiversité visées à l’art. 55 OPD[^20], pour lesquelles des contributions sont accordées, les établissements d’affectation ont encore droit en 2026 et 2027 à 0,21 jour de service par arbre pour les arbres isolés indigènes adaptés au site et les allées d’arbres, conformément à l’ancien droit.
+
+<sup>3</sup> Les jours de service visés à l’art. 3 de l’ancien droit sont encore calculés en 2026 et 2027 conformément à l’art. 63 OPD de l’ancien droit.
 
 ###### Art. 15 Entrée en vigueur
 
@@ -145,14 +153,19 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 [^2]: RS 910.13
 [^3]: Nouvelle teneur selon le ch. I de l’O du DEFR du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 635).
 [^4]: Nouvelle teneur selon le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 741).
-[^5]: Nouvelle teneur selon le ch. I de l’O du DEFR du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 635).
-[^6]: RS 910.13
-[^7]: RS 910.13
-[^8]: Abrogé par le ch. I de l’O du DEFR du 6 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 635).
-[^9]: Abrogé par le ch. I de l’O du DEFR du 6 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 635).
-[^10]: Nouvelle teneur selon le ch. I de l’O du DEFR du 10 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 234).
-[^11]: RS 824.0
-[^12]: RS 510.301
-[^13]: [RO 2004 2083; 2007 3783; 2009 1127; 2011 159; 2016 1941]
-[^14]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
-[^15]: RS 824.0
+[^5]: Abrogée par le ch. I de l’O du DEFR du 6 nov. 2024, avec effet au 1er janv. 2026 (RO 2024 635).
+[^6]: Nouvelle teneur selon le ch. I de l’O du DEFR du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 635).
+[^7]: Abrogée par le ch. I de l’O du DEFR du 6 nov. 2024, avec effet au 1er janv. 2026 (RO 2024 635).
+[^8]: RS 910.13
+[^9]: Nouvelle teneur selon le ch. I de l’O du DEFR du 6 nov. 2024, en vigueur depuis le 1er janv. 2026 (RO 2024 635).
+[^10]: RS 910.13
+[^11]: Abrogé par le ch. I de l’O du DEFR du 6 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 635).
+[^12]: Abrogé par le ch. I de l’O du DEFR du 6 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 635).
+[^13]: Nouvelle teneur selon le ch. I de l’O du DEFR du 10 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 234).
+[^14]: RS 824.0
+[^15]: RS 510.301
+[^16]: [RO 2004 2083; 2007 3783; 2009 1127; 2011 159; 2016 1941]
+[^17]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
+[^18]: RS 824.0
+[^19]: Introduit par le ch. I de l’O du DEFR du 6 nov. 2024, en vigueur depuis le 1er janv. 2026 (RO 2024 635).
+[^20]: RS 910.13
