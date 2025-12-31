@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.113"
 title: "Verordnung zur Umsetzung des Bundesgesetzes über die Förderung der Ausbildung im Bereich der Pflege"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.113/versions/3632/show_as_json"
+version: "2026-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.113/versions/3905/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34691"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zur Umsetzung des Bundesgesetzes über die Förderung der Ausbildu
 
 (V Pflegeausbildung)
 
-Vom 12.06.2024 (Stand 01.07.2024)
+Vom 12.06.2024 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -50,7 +50,11 @@ beschliesst:
 - a) die Ausbildung von Berufsbildnerinnen und Berufsbildnern, die zu einem eidgenössisch anerkannten Diplom gemäss Art. 44 Abs. 1 lit. c der Verordnung über die Berufsbildung (Berufsbildungsverordnung, BBV) vom 19. November 2003[^1] führen, im Umfang der gesamten Kosten, abzüglich eines bereits bestehenden Kantonsbeitrags von Fr. 100.–,
 - b) die Weiterbildung von Berufsbildnerinnen und Berufsbildnern im Umfang der gesamten Kosten,
 - c) die SVEB 1 Zertifikatsausbildung im Umfang der gesamten Kosten von lit. a,
-- d) Trainings- und Transfertage im Umfang der Hälfte der Kurskosten.
+- d) \* Trainings- und Transfertage im Umfang der Hälfte der Kurskosten,
+- e) \* das Mentoringprogramm, das durch einen von diplomierten Pflegefachpersonen begleiteten Nachtdienst, das Angebot eines Sorgentelefons sowie bei Bedarf mit Mentoringstunden im Einzelsetting umgesetzt wird. Die pauschalen Entschädigungen betragen:
+  -  Fr. 300.− pro begleiteten Nachtdienst,
+  -  Fr. 60.− pro Sorgentelefonstunde,
+  -  Fr. 300.− pro Mentoringstunde.
 
 <sup>4</sup> Spitäler (Akutsomatik, Rehabilitation und Psychiatrie) erhalten die Beiträge gemäss Absatz 2 nur für Ausbildungsleistungen, die über die Ausbildungsverpflichtung gemäss den §§ 40b und 40c des Gesundheitsgesetzes (GesG) vom 20. Januar 2009[^2] hinausgehen.
 
@@ -97,7 +101,7 @@ beschliesst:
 
 ###### § 7 Gesuch und Verfahren
 
-<sup>1</sup> Die Antragstellenden reichen das Beitragsgesuch frühestens zwei Monate vor Beginn des Ausbildungsjahrs und spätestens am letzten Tag desjenigen Kalendermonats, der dem Kalendermonat des Beginns des entsprechenden Ausbildungsjahrs vorangeht, beim BKS mit folgenden Beilagen ein:
+<sup>1</sup> Die Antragstellenden reichen das Beitragsgesuch frühestens drei Monate vor und spätestens zwei Monate nach Beginn des Ausbildungsjahrs beim BKS mit folgenden Beilagen ein: \*
 
 - a) Wohnsitzbestätigung oder Arbeitsbewilligung im Kanton Aargau,
 - b) Nachweis der elterlichen Unterstützungspflichten,
@@ -166,12 +170,18 @@ Filippi
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 12.06.2024 | 01.07.2024 | Erlass | Erstfassung | 2024/05-10 |
+| 26.11.2025 | 01.01.2026 | § 2 Abs. 3, lit. d) | geändert | 2025/08-21 |
+| 26.11.2025 | 01.01.2026 | § 2 Abs. 3, lit. e) | eingefügt | 2025/08-21 |
+| 26.11.2025 | 01.01.2026 | § 7 Abs. 1 | geändert | 2025/08-21 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.06.2024 | 01.07.2024 | Erstfassung | 2024/05-10 |
+| § 2 Abs. 3, lit. d) | 26.11.2025 | 01.01.2026 | geändert | 2025/08-21 |
+| § 2 Abs. 3, lit. e) | 26.11.2025 | 01.01.2026 | eingefügt | 2025/08-21 |
+| § 7 Abs. 1 | 26.11.2025 | 01.01.2026 | geändert | 2025/08-21 |
 
 [^1]: SR 412.101
 [^2]: SAR 301.100
