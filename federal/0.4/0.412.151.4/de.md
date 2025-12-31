@@ -4,8 +4,8 @@ sr: "0.412.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/16"
 title: "Abkommen vom 30. Oktober 2014 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die gegenseitige Anerkennung von Fähigkeitszeugnissen und Berufsattesten der beruflichen Grundbildung (mit Anhang)"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2015-16-20250101-de-xml-7.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/16/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2015-16-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 30. Oktober 2014
 
 In Kraft getreten durch Notenaustausch am 1. Januar 2015
 
-(Stand am 1. Januar 2025)
+(Stand am 1. Januar 2026)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung des Fürstentums Liechtenstein
 
@@ -161,10 +161,12 @@ Anhang
 | 51706 | Boden-Parkettleger EFZ / <br>Boden-Parkettleger FZ | Boden-Parkettlegerin EFZ / <br>Boden-Parkettlegerin FZ |  |
 | 51707 | Boden-Parkettleger EFZ / <br>Boden-Parkettleger FZ | Boden-Parkettlegerin EFZ / <br>Boden-Parkettlegerin FZ | textile und <br>elastische Beläge |
 | 51708 | Boden-Parkettleger EFZ / <br>Boden-Parkettleger FZ | Boden-Parkettlegerin EFZ / <br>Boden-Parkettlegerin FZ | Parkett |
+| 21419 | Brau- und Getränketechnologe EFZ (Berufsfeld Lebensmitteltechnologie) / Brau- und Getränketechnologe FZ (Berufsfeld Lebensmitteltechnologie) | Brau- und Getränketechnologin EFZ (Berufsfeld Lebensmittel-technologie) / Brau- und Getränketechnologin FZ (Berufsfeld Lebensmitteltechnologie) |  |
 | 70512 | Buchhändler EFZ / <br>Buchhändler FZ | Buchhändlerin EFZ / <br>Buchhändlerin FZ |  |
 | 68103 | Büroassistent EBA / <br>Büroassistent BA | Büroassistentin EBA / <br>Büroassistentin BA |  |
 | 45304 | Carrossier Lackiererei EFZ / <br>Carrossier Lackiererei FZ | Carrossierin Lackiererei EFZ / <br>Carrossierin Lackiererei FZ |  |
 | 45307 | Carrosserielackierer EFZ / Carrosserielackierer FZ | Carrosserielackiererin EFZ / Carrosserielackiererin FZ |  |
+| 45308 | Carrosseriereparateur EFZ / <br>Carrosseriereparateur FZ | Carrosseriereparateurin EFZ / <br>Carrosseriereparateurin FZ |  |
 | 45303 | Carrossier Spenglerei EFZ / Carrossier Spenglerei FZ | Carrossierin Spenglerei EFZ / Carrossierin Spenglerei FZ |  |
 | 45306 | Carrosseriespengler EFZ / Carrosseriespengler FZ | Carrosseriespenglerin EFZ / Carrosseriespenglerin FZ |  |
 | 82013 | Coiffeur EBA / Coiffeur BA | Coiffeuse EBA / Coiffeuse BA |  |
@@ -302,9 +304,11 @@ Anhang
 | 78404 | Fachmann Hotellerie-Hauswirtschaft EFZ / Fachmann Hotellerie-Hauswirtschaft FZ | Fachfrau Hotellerie-Hauswirtschaft EFZ / Fachfrau HotellerieHauswirtschaft FZ |  |
 | 70507 | Fachmann Information und Dokumentation EFZ / <br>Fachmann Information und Dokumentation FZ | Fachfrau Information und <br>Dokumentation EFZ / <br>Fachfrau Information und <br>Dokumentation FZ |  |
 | 70508 | Fachmann Information und Dokumentation EFZ / <br>Fachmann Information und Dokumentation FZ | Fachfrau Information und Dokumentation EFZ / <br>Fachfrau Information und Dokumentation FZ |  |
+| 80104 | Fachmann Reinigungstechnik EFZ / Fachmann Reinigungstechnik FZ | Fachfrau Reinigungstechnik EFZ / Fachfrau Reinigungstechnik FZ |  |
 | 52008 | Fachmann Sonnenschutz und Storentechnik EFZ (Berufsfeld Gebäudehülle) / Fachmann Sonnenschutz und Storentechnik FZ (Berufsfeld Gebäudehülle) | Fachfrau Sonnenschutz und Storentechnik EFZ (Berufsfeld Gebäudehülle) / Fachfrau Sonnenschutz und Storentechnik FZ (Berufsfeld Gebäudehülle) |  |
 | 80607 | Fachmann Textilpflege EFZ / Fachmann Textilpflege FZ | Fachfrau Textilpflege EFZ / Fachfrau Textilpflege FZ |  |
 | 46105 | Fahrradmechaniker EFZ / <br>Fahrradmechaniker FZ | Fahrradmechanikerin EFZ / <br>Fahrradmechanikerin FZ |  |
+| 46107 | Fahrradmechaniker EFZ / <br>Fahrradmechaniker FZ | Fahrradmechanikerin EFZ / <br>Fahrradmechanikerin FZ |  |
 | 44903 | Fahrzeugschlosser EFZ / <br>Fahrzeugschlosser FZ | Fahrzeugschlosserin EFZ / <br>Fahrzeugschlosserin FZ |  |
 | 51916 | Fassadenbauer EFZ (Berufsfeld Gebäudehülle) / Fassadenbauer FZ (Berufsfeld Gebäudehülle) | Fassadenbauerin EFZ (Berufsfeld Gebäudehülle) / Fassadenbauerin FZ (Berufsfeld Gebäudehülle) |  |
 | 52006 | Fassadenbauer EFZ (Berufsfeld Gebäudehülle) / Fassadenbauer FZ (Berufsfeld Gebäudehülle) | Fassadenbauerin EFZ (Berufsfeld Gebäudehülle) / Fassadenbauerin FZ (Berufsfeld Gebäudehülle) |  |
@@ -348,11 +352,15 @@ Anhang
 | 80103 | Gebäudereiniger EBA / <br>Gebäudereiniger BA | Gebäudereinigerin EBA / <br>Gebäudereinigerin BA |  |
 | 80102 | Gebäudereiniger EFZ / <br>Gebäudereiniger FZ | Gebäudereinigerin EFZ / <br>Gebäudereinigerin FZ |  |
 | 64616 | Gebäudetechnikplaner <br>Heizung EFZ / Gebäudetechnikplaner Heizung FZ | Gebäudetechnikplanerin <br>Heizung EFZ / Gebäudetechnikplanerin Heizung FZ |  |
+| 64619 | Gebäudetechnikplaner Heizung EFZ (Berufsfeld Gebäudetechnikplanung) / Gebäudetechnikplaner HeizungFZ (Berufsfeld Gebäudetechnikplanung) | Gebäudetechnikplanerin Heizung EFZ (Berufsfeld Gebäudetechnikplanung) / Gebäudetechnikplanerin Heizung FZ (Berufsfeld Gebäudetechnikplanung) |  |
 | 64617 | Gebäudetechnikplaner <br>Lüftung EFZ / Gebäudetechnikplaner Lüftung FZ | Gebäudetechnikplanerin <br>Lüftung EFZ / Gebäudetechnikplanerin Lüftung FZ |  |
+| 64620 | Gebäudetechnikplaner <br>Lüftung EFZ (Berufsfeld Gebäudetechnikplanung) / Gebäudetechnikplaner <br>LüftungFZ (Berufsfeld Gebäudetechnikplanung) | Gebäudetechnikplanerin Lüftung EFZ (Berufsfeld Gebäudetechnikplanung) / Gebäudetechnikplanerin Lüftung FZ (Berufsfeld Gebäudetechnik) |  |
 | 64618 | Gebäudetechnikplaner <br>Sanitär EFZ / Gebäudetechnikplaner Sanitär FZ | Gebäudetechnikplanerin <br>Sanitär EFZ / Gebäudetechnikplanerin Sanitär FZ |  |
+| 64621 | Gebäudetechnikplaner Sanitär EFZ (Berufsfeld Gebäudetechnikplanung) / Gebäudetechnikplaner Sanitär FZ (Berufsfeld Gebäudetechnikplanung) | Gebäudetechnikplanerin Sanitär EFZ (Berufsfeld Gebäudetechnikplanung) / Gebäudetechnikplanerin Sanitär FZ (Berufsfeld Gebäudetechnikplanung) |  |
 | 16403 | Geflügelfachmann EFZ (Berufsfeld Landwirtschaft) / Geflügelfachmann FZ (Berufsfeld Landwirtschaft) | Geflügelfachfrau EFZ (Berufsfeld Landwirtschaft) / Geflügelfachfrau FZ (Berufsfeld Landwirtschaft) |  |
 | 17011 | Gemüsegärtner EFZ (Berufsfeld Landwirtschaft) / Gemüsegärtner FZ (Berufsfeld Landwirtschaft) | Gemüsegärtnerin EFZ (Berufsfeld Landwirtschaft) / Gemüsegärtnerin FZ (Berufsfeld Landwirtschaft) |  |
 | 64104 | Geomatiker EFZ / <br>Geomatiker FZ | Geomatikerin EFZ / <br>Geomatikerin FZ |  |
+| 64105 | Geomatiker EFZ / <br>Geomatiker FZ | Geomatikerin EFZ / <br>Geomatikerin FZ |  |
 | 51917 | Gerüstbauer EFZ (Berufsfeld Gebäudehülle) / Gerüstbauer FZ (Berufsfeld Gebäudehülle) | Gerüstbauerin EFZ (Berufsfeld Gebäudehülle) / Gerüstbauerin FZ (Berufsfeld Gebäudehülle) |  |
 | 52007 | Gerüstbauer EFZ (Berufsfeld Gebäudehülle) / Gerüstbauer FZ (Berufsfeld Gebäudehülle) | Gerüstbauerin EFZ (Berufsfeld Gebäudehülle) / Gerüstbauerin FZ (Berufsfeld Gebäudehülle) |  |
 | 51922 | Gerüstbaupraktiker EBA (Berufsfeld Gebäudehülle) / Gerüstbaupraktiker BA (Berufsfeld Gebäudehülle) | Gerüstbaupraktikerin EBA (Berufsfeld Gebäudehülle / Gerüstbaupraktikerin BA (Berufsfeld Gebäudehülle) |  |
@@ -492,7 +500,9 @@ Anhang
 | 43905 | Landmaschinenmechaniker EFZ / <br>Landmaschinenmechaniker FZ | Landmaschinenmechanikerin EFZ / Landmaschinenmechanikerin FZ |  |
 | 15005 | Landwirt EFZ (Berufsfeld <br>Landwirtschaft)/Landwirt FZ <br>(Berufsfeld Landwirtschaft) | Landwirtin EFZ (Berufsfeld Landwirtschaft)/Landwirtin FZ <br>(Berufsfeld Landwirtschaft) |  |
 | 21415 | Lebensmittelpraktiker EBA/Lebensmittelpraktiker BA | Lebensmittelpraktikerin EBA/Lebensmittelpraktikerin BA |  |
+| 21417 | Lebensmittelpraktiker EBA / <br>Lebensmittelpraktiker BA | Lebensmittelpraktikerin EBA / <br>Lebensmittelpraktikerin BA |  |
 | 21416 | Lebensmitteltechnologe EFZ / <br>Lebensmitteltechnologe FZ | Lebensmitteltechnologin EFZ / <br>Lebensmitteltechnologin FZ |  |
+| 21418 | Lebensmitteltechnologe EFZ (Berufsfeld Lebensmitteltechnologie) / Lebensmitteltechnologe FZ (Berufsfeld Lebensmitteltechnologie) | Lebensmitteltechnologin EFZ (Berufsfeld Lebensmitteltechnologie) / Lebensmitteltechnologin FZ (Berufsfeld Lebensmitteltechnologie) |  |
 | 95505 | Logistiker EBA / Logistiker BA | Logistikerin EBA / Logistikerin BA |  |
 | 95511 | Logistiker EBA / Logistiker BA | Logistikerin EBA / Logistikerin BA |  |
 | 95516 | Logistiker EBA / Logistiker BA | Logistikerin EBA / Logistikerin BA |  |
@@ -511,6 +521,8 @@ Anhang
 | 53002 | Maler EFZ / Maler FZ | Malerin EFZ / Malerin FZ |  |
 | 53003 | Malerpraktiker EBA / Malerpraktiker BA | Malerpraktikerin EBA / Malerpraktikerin BA |  |
 | 51006 | Maurer EFZ / Maurer FZ | Maurerin EFZ / Maurerin FZ |  |
+| 51009 | Maurer EBA/Maurer BA | Maurerin EBA/Maurerin BA |  |
+| 51008 | Maurer EFZ/Maurer FZ | Maurerin EFZ/Maurerin FZ |  |
 | 45906 | Mechanikpraktiker EBA / <br>Mechanikpraktiker BA | Mechanikpraktikerin EBA / <br>Mechanikpraktikerin BA |  |
 | 47121 | Mediamatiker EFZ / Mediamatiker FZ | Mediamatikerin EFZ / Mediamatikerin FZ |  |
 | 88606 | Mediamatiker EFZ / Mediamatiker FZ | Mediamatikerin EFZ / Mediamatikerin FZ |  |
@@ -535,6 +547,7 @@ Anhang
 | 52014 | Montagepraktiker Sonnenschutz und Storentechnik EBA (Berufsfeld Gebäudehülle) / Montagepraktiker Sonnenschutz und Storentechnik BA (Berufsfeld Gebäudehülle) | Montagepraktikerin Sonnenschutz und Storentechnik EBA (Berufsfeld Gebäudehülle) / Montagepraktikerin Sonnenschutz und Storentechnik BA (Berufsfeld Gebäudehülle) |  |
 | 43907 | Motorgerätemechaniker EFZ / <br>Motorgerätemechaniker FZ | Motorgerätemechanikerin EFZ / <br>Motorgerätemechanikerin FZ |  |
 | 46204 | Motorradmechaniker EFZ / <br>Motorradmechaniker FZ | Motorradmechanikerin EFZ / <br>Motorradmechanikerin FZ |  |
+| 46205 | Motorradmechaniker EFZ / <br>Motorradmechaniker FZ | Motorradmechanikerin EFZ /<br>Motorradmechanikerin FZ |  |
 | 47006 | Multimediaelektroniker EFZ / <br>Multimediaelektroniker FZ | Multimediaelektronikerin EFZ / <br>Multimediaelektronikerin FZ |  |
 | 47007 | Multimediaelektroniker EFZ / Multimediaelektroniker FZ | Multimediaelektronikerin EFZ / Multimediaelektronikerin FZ |  |
 | 47417 | Netzelektriker EFZ / <br>Netzelektriker FZ | Netzelektrikerin EFZ / <br>Netzelektrikerin FZ |  |
@@ -575,6 +588,7 @@ Anhang
 | 51912 | Polybauer EFZ / Polybauer FZ | Polybauerin EFZ / Polybauerin FZ | Sonnenschutz-Systeme |
 | 51913 | Polybaupraktiker EBA / <br>Polybaupraktiker BA | Polybaupraktikerin EBA / <br>Polybaupraktikerin BA |  |
 | 90503 | Polydesigner 3D EFZ / <br>Polydesigner 3D FZ | Polydesignerin 3D EFZ / <br>Polydesignerin 3D FZ |  |
+| 90507 | Polydesigner 3D EFZ / <br>Polydesigner 3D FZ | Polydesignerin 3D EFZ / <br>Polydesignerin 3D FZ |  |
 | 34708 | Polygraf EFZ / Polygraf FZ | Polygrafin EFZ / Polygrafin FZ | Mediengestaltung |
 | 34709 | Polygraf EFZ / Polygraf FZ | Polygrafin EFZ / Polygrafin FZ | Medienproduk-tion |
 | 34710 | Polygraf EFZ / Polygraf FZ | Polygrafin EFZ / Polygrafin FZ |  |
@@ -585,6 +599,7 @@ Anhang
 | 78405 | Praktiker Hotellerie-Hauswirtschaft EBA / Praktiker Hotellerie-Hauswirtschaft BA | Praktikerin Hotellerie-Hauswirtschaft EBA / Praktikerin Hotellerie-Hauswirtschaft BA |  |
 | 80105 | Praktiker Reinigungstechnik EBA / Praktiker Reinigungstechnik BA | Praktikerin Reinigungstechnik EBA / Praktikerin Reinigungstechnik BA |  |
 | 35316 | Printmedienpraktiker EBA / <br>Printmedienpraktiker BA | Printmedienpraktikerin EBA / <br>Printmedienpraktikerin BA |  |
+| 35319 | Printmedienpraktiker EBA / <br>Printmedienpraktiker BA | Printmedienpraktikerin EBA / <br>Printmedienpraktikerin BA |  |
 | 35311 | Printmedienverarbeiter EFZ / <br>Printmedienverarbeiter FZ | Printmedienverarbeiterin EFZ / <br>Printmedienverarbeiterin FZ |  |
 | 35312 | Printmedienverarbeiter EFZ / <br>Printmedienverarbeiter FZ | Printmedienverarbeiterin EFZ / <br>Printmedienverarbeiterin FZ | Bindetechnologie (Lehrdauer <br>4 Jahre) |
 | 35313 | Printmedienverarbeiter EFZ / <br>Printmedienverarbeiter FZ | Printmedienverarbeiterin EFZ / <br>Printmedienverarbeiterin FZ | Buchbinderei (Lehrdauer <br>4 Jahre) |
@@ -639,9 +654,12 @@ Anhang
 | 73304 | Strassentransportfachmann EFZ / <br>Strassentransportfachmann FZ | Strassentransportfachfrau EFZ / <br>Strassentransportfachfrau FZ |  |
 | 73305 | Strassentransportpraktiker EBA / Strassentransportpraktiker BA | Strassentransportpraktikerin EBA / Strassentransportpraktikerin BA |  |
 | 79008 | Systemgastronomiefachmann EFZ/FZ | Systemgastronomiefachfrau <br>EFZ/FZ |  |
+| 79010 | Systemgastronomiefachmann EFZ / Systemgastronomiefachmann FZ | Systemgastronomiefachfrau EFZ / <br>Systemgastronomiefachfrau FZ |  |
+| 79012 | Systemgastronomiepraktiker EBA / Systemgastronomiepraktiker BA | Systemgastronomiepraktikerin EBA / Systemgastronomiepraktikerin BA |  |
 | 47415 | Telematiker EFZ / <br>Telematiker FZ | Telematikerin EFZ / <br>Telematikerin FZ |  |
 | 47420 | Telematiker EFZ / <br>Telematiker FZ | Telematikerin EFZ / <br>Telematikerin FZ |  |
 | 80606 | Textilpfleger EFZ / <br>Textilpfleger FZ | Textilpflegerin EFZ / <br>Textilpflegerin FZ |  |
+| 86917 | Tiermedizinischer Praxisassistent EFZ / Tiermedizinischer Praxisassistent FZ | Tiermedizinische Praxisassistentin EFZ / Tiermedizinische Praxisassistentin FZ |  |
 | 18110 | Tierpfleger EFZ / <br>Tierpfleger FZ | Tierpflegerin EFZ / <br>Tierpflegerin FZ |  |
 | 18111 | Tierpfleger EFZ / <br>Tierpfleger FZ | Tierpflegerin EFZ / <br>Tierpflegerin FZ | Heimtiere |
 | 18112 | Tierpfleger EFZ / <br>Tierpfleger FZ | Tierpflegerin EFZ / <br>Tierpflegerin FZ | Versuchstiere |
@@ -666,5 +684,6 @@ Anhang
 | 64017 | Zeichner EFZ / Zeichner FZ | Zeichnerin EFZ / Zeichnerin FZ | Landschaftsarchitektur |
 | 64018 | Zeichner EFZ / Zeichner FZ | Zeichnerin EFZ / Zeichnerin FZ | Raumplanung |
 | 30303 | Zimmermann EFZ / <br>Zimmermann FZ | Zimmerin EFZ / Zimmerin FZ |  |
+| 46108 | Zweirad-Assistent EBA /<br>Zweirad-Assistent BA | Zweirad-Assistentin EBA /<br>Zweirad-Assistentin BA |  |
 
-[^1]: Für jeden Berufstitel wird eine entsprechende Verordnung in der Amtlichen Sammlung des Bundesrechts (AS) veröffentlicht und in der Systematischen Sammlung (SR) aufgenommen. Diese für die gegenseitig anerkannten Ausweise massgebenden schweizerischen Verordnungen können auf der öffentlich zugänglichen Publikationsplattform des Bundes unter: www.fedlex.admin.ch abgerufen werden. Für jeden Berufstitel wird im Liechtensteinischen Landesgesetzblatt eine entsprechende Verordnung publiziert. Diese für die gegenseitig anerkannten Ausweise massgebenden liechtensteinischen Verordnungen können im Internet unter: www.gesetze.li abgerufen werde.
+[^1]: Für jeden Berufstitel wird eine entsprechende Verordnung in der Amtlichen Sammlung des Bundesrechts (AS) veröffentlicht und in der Systematischen Sammlung (SR) aufgenommen. Diese für die gegenseitig anerkannten Ausweise massgebenden schweizerischen Verordnungen können auf der öffentlich zugänglichen Publikationsplattform des Bundes unter: www.fedlex.admin.ch abgerufen werden. Für jeden Berufstitel wird im Liechtensteinischen Landesgesetzblatt eine entsprechende Verordnung publiziert. Diese für die gegenseitig anerkannten Ausweise massgebenden liechtensteinischen Verordnungen können im Internet unter: www.gesetze.li abgerufen werden.
