@@ -4,8 +4,8 @@ sr: "412.101.222.30"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/643"
 title: "Ordinanza della SEFRI del 3 ottobre 2017 sulla formazione professionale di base. Tecnologa per dispositivi medici/Tecnologo per dispositivi medici con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/643/20240601/it/xml/fedlex-data-admin-ch-eli-cc-2017-643-20240601-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/643/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2017-643-20260101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base<br>Tecnologa per dispositivi medici/Tecnologo per dispositivi medici <br>con attestato federale di capacità (AFC)
 
-del 3 ottobre 2017 (Stato 1° giugno 2024)
+del 3 ottobre 2017 (Stato 1° gennaio 2026)
 
 | 87101 | Tecnologa per dispositivi medici AFC Tecnologo per dispositivi medici AFC Medizinproduktetechnologin EFZ Medizinproduktetechnologe EFZ Technologue en dispositifs médicaux CFC |
 |---|---|
@@ -127,7 +127,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^7].
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -152,7 +152,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7], emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8], emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
 
 <sup>2</sup>
 
@@ -262,7 +262,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1. | Lavaggio e disinfezione dei dispositivi medici; Raggruppamento e confezionamento dei dispositivi medici; Sterilizzazione dei dispositivi medici | 150 min. |  | 60 % |
 | 2. | Gestione dei dispositivi medici e organizzazione delle attività relative al processo di ricondizionamento; Garanzia della qualità e del rispetto dei requisiti stabiliti dalla legge e dalle norme tecniche |  | 30 min. | 40 % |
 
-- c. «cultura generale». A questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». A questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^10].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -368,7 +368,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Disposizioni transitorie
 
-<sup>1</sup> I titolari di un attestato di un corso di livello II di assistente tecnico/a di sterilizzazione SSSO/H+ con almeno cinque anni di esperienza professionale nel campo d’insegnamento del tecnologo per dispositivi medici AFC sono autorizzati a istruire le persone in formazione fino a dieci anni dopo l’entrata in vigore della presente ordinanza.[^9]
+<sup>1</sup> I titolari di un attestato di un corso di livello II di assistente tecnico/a di sterilizzazione SSSO/H+ con almeno cinque anni di esperienza professionale nel campo d’insegnamento del tecnologo per dispositivi medici AFC sono autorizzati a istruire le persone in formazione fino a dieci anni dopo l’entrata in vigore della presente ordinanza.[^11]
 
 <sup>2</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 15–21) si applicano dal 1° gennaio 2021.
 
@@ -382,6 +382,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2018.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano di formazione del [data di approvazione SEFRI] relativo all’ordinanza della SEFRI sulla formazione professionale di base Tecnologa per dispositivi medici/Tecnologo per dispositivi medici con attestato federale di capacità (AFC) è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^8]: RS 412.101.241
-[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 29 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 192).
+[^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^8]: Il piano di formazione del [data di approvazione SEFRI] relativo all’ordinanza della SEFRI sulla formazione professionale di base Tecnologa per dispositivi medici/Tecnologo per dispositivi medici con attestato federale di capacità (AFC) è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^9]: RS 412.101.241
+[^10]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^11]: Nuovo testo giusta la cifra I dell’O della SEFRI del 29 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 192).

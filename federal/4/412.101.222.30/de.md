@@ -4,8 +4,8 @@ sr: "412.101.222.30"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/643"
 title: "Verordnung des SBFI vom 3. Oktober 2017 über die berufliche Grundbildung. Medizinproduktetechnologin/Medizinproduktetechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/643/20240601/de/xml/fedlex-data-admin-ch-eli-cc-2017-643-20240601-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/643/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2017-643-20260101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Medizinproduktetechnologin/Medizinproduktetechnologe <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 3. Oktober 2017 (Stand am 1. Juni 2024)
+vom 3. Oktober 2017 (Stand am 1. Januar 2026)
 
 | 87101 | Medizinproduktetechnologin EFZ / Medizinproduktetechnologe EFZ Technologue en dispositifs médicaux CFC Tecnologa per dispositivi medici AFC / Tecnologo per dispositivi medici AFC |
 |---|---|
@@ -127,7 +127,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -152,7 +152,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] vor, der von der zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt ist.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] vor, der von der zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt ist.
 
 <sup>2</sup>
 
@@ -262,7 +262,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Reinigen und Desinfizieren von Medizinprodukten; Zusammenstellen und Verpacken von Medizinprodukten; Sterilisieren von Medizinprodukten | 150 Min. |  | 60 % |
 | 2 | Bewirtschaften von Medizinprodukten und Organisieren der Arbeit des Aufbereitungsprozesses; Sicherstellen der Qualität und der Einhaltung der im Recht und in technischen Normen festgelegten Anforderungen |  | 30 Min. | 40 % |
 
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^10].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -368,7 +368,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Übergangsbestimmung und erstmalige Anwendung einzelner Bestimmungen
 
-<sup>1</sup> Personen mit Fachkundelehrgang II als Technische Sterilisationsassistentin/-assistent SGSV/H+ und mit mindestens fünf Jahren beruflicher Praxis im Lehrgebiet der Medizinproduktetechnologin EFZ / des Medizinproduktetechnologen EFZ sind berechtigt, bis zehn Jahre nach Inkrafttreten dieser Verordnung Lernende auszubilden.[^9]
+<sup>1</sup> Personen mit Fachkundelehrgang II als Technische Sterilisationsassistentin/-assistent SGSV/H+ und mit mindestens fünf Jahren beruflicher Praxis im Lehrgebiet der Medizinproduktetechnologin EFZ / des Medizinproduktetechnologen EFZ sind berechtigt, bis zehn Jahre nach Inkrafttreten dieser Verordnung Lernende auszubilden.[^11]
 
 <sup>2</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 15–21) kommen ab dem 1. Januar 2021 zur Anwendung.
 
@@ -382,6 +382,8 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^4]: SR 822.115
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: Bildungsplan vom 3. Oktober 2017 zur Verordnung des SBFI über die berufliche Grundbildung für Medizinproduktetechnologin/Medizinproduktetechnologe mit eidgenössischem Fähigkeitszeugnis EFZ, zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
-[^8]: SR 412.101.241
-[^9]: Fassung gemäss Ziff. I der V des SBFI vom 29. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 193).
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: Bildungsplan vom 3. Oktober 2017 zur Verordnung des SBFI über die berufliche Grundbildung für Medizinproduktetechnologin/Medizinproduktetechnologe mit eidgenössischem Fähigkeitszeugnis EFZ, zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
+[^9]: SR 412.101.241
+[^10]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^11]: Fassung gemäss Ziff. I der V des SBFI vom 29. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 193).
