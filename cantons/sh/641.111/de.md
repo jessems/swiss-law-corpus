@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "641.111"
 title: "Verordnung über die direkten Steuern"
 lang: "de"
-version: "2025-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/641.111/versions/1966/show_as_json"
+version: "2026-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/641.111/versions/2038/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14267"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die direkten Steuern
 
-Vom 26.01.2001 (Stand 01.01.2025)
+Vom 26.01.2001 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -160,11 +160,7 @@ beschliesst:
 
 <sup>3</sup> Sind beide Ehegatten erwerbstätig und leisten sie Beiträge an eine anerkannte Vorsorgeform, so können beide diese Abzüge für sich geltend machen.
 
-###### § 26 Art. 35 Abs. 1 lit. g StG
-
-<sup>1</sup> Übernimmt der Arbeitgeber die vollumfängliche Beitragsleistung für die Vorsorge des Arbeitnehmers, so kann dieser seine übrigen Versicherungsbeiträge nur gemäss Art. 35 Abs. 1 lit. g ohne Erhöhung geltend machen.
-
-###### § 27–28 \* …
+###### § 26–28 \* …
 
 ###### § 28a \* Art. 35 Abs. 1 lit. p StG
 
@@ -322,21 +318,33 @@ beschliesst:
 
 ###### § 49c \* Art. 94a Abs. 4 und Art. 106d Abs. 3 und 4 StG
 
-<sup>1</sup> Der Schuldner bzw. die Schuldnerin der steuerbaren Leistung haben mit der Kantonalen Steuerverwaltung auf Ende des Kalenderquartals abzurechnen. Im Einzelfall können andere Abrechnungsperioden gestattet werden.
+<sup>1</sup> Der Schuldner bzw. die Schuldnerin der steuerbaren Leistung haben mit der Kantonalen Steuerverwaltung auf Ende jeden Monats abzurechnen. Im Einzelfall können andere Abrechnungsperioden gestattet werden. \*
 
-<sup>2</sup> Die Ablieferung der Abrechnung für Quellensteuern hat innert 15 Tagen nach Ablauf der Abrechnungsperiode zu erfolgen, die Zahlung innert zwei Monaten nach Ablauf der Abrechnungsperiode.
+<sup>2</sup> Die Einreichung der Quellensteuerabrechnung hat innert 30 Tagen nach Ablauf der Abrechnungsperiode zu erfolgen, die Zahlung innert 30 Tagen nach Rechnungsstellung. \*
 
 <sup>3</sup> Die Kantonale Steuerverwaltung kann Teilablieferungen oder Sicherstellungen verlangen.
 
-<sup>4</sup> Werden die Steuern später als zwei Monate nach Ablauf der Abrechnungsperiode abgerechnet, so ist ein Verzugszins zu entrichten und der Anspruch auf die Bezugsprovision entfällt.
+<sup>4</sup> Wird die Quellensteuerabrechnung später als 35 Tage nach Ablauf der Abrechnungsperiode eingereicht, ist ein Verzugszins zu entrichten und der Anspruch auf die Bezugsprovision entfällt. \*
+
+<sup>5</sup> Erfolgt die Zahlung nach Ablauf der Zahlungsfrist, ist ein Verzugszins zu entrichten. \*
+
+###### § 49d \* Art 95 Abs. 1 lit. b StG
+
+<sup>1</sup> Die Kantonale Steuerverwaltung kann Betragsgrenzen festlegen, bis zu denen auf eine nachträgliche ordentliche Veranlagung gemäss Art. 95 Abs. 1 lit. a StG verzichtet wird.
 
 ###### § 50–51 \* …
 
 ###### § 52 Art. 98 bis Art. 102 StG
 
-<sup>1</sup> Die Quellensteuern gemäss Art. 98 bis 102 StG werden mit der Auszahlung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig und sind vom Schuldner bzw. von der Schuldnerin der steuerbaren Leistung innert 15 Tagen mit der Kantonalen Steuerverwaltung abzurechnen und innert 2 Monaten zu bezahlen.
+<sup>1</sup> Die Quellensteuer gemäss Art. 98 bis 102 StG wird mit der Auszahlung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig. \*
 
 <sup>2</sup> … \*
+
+<sup>2a</sup> Die Einreichung der Quellensteuerabrechnung hat innert 30 Tagen nach Fälligkeit zu erfolgen, die Zahlung innert 30 Tagen nach Rechnungsstellung. \*
+
+<sup>3</sup> Wird die Quellensteuerabrechnung später als 35 Tage nach Fälligkeit eingereicht, ist ein Verzugszins zu entrichten und der Anspruch auf die Bezugsprovision entfällt. \*
+
+<sup>4</sup> Erfolgt die Zahlung nach Ablauf der Zahlungsfrist, ist ein Verzugszins zu entrichten. \*
 
 ###### § 53 \* Art. 105 StG
 
@@ -665,7 +673,7 @@ beschliesst:
 
 <sup>3</sup> Die Annahmeverweigerung der Sicherstellungsverfügung sowie die Einreichung eines Rekurses gegen diese hemmen die Rechtswirksamkeit nicht.
 
-###### § 107a \* Art. 189a StG
+###### § 107a \* Art. 189a und 191 StG \*
 
 <sup>1</sup> Die für die Beurkundung bzw. die Pfändung zuständigen Personen weisen die Erwerbenden vor jeder Beurkundung von Kauf- und Tauschverträgen bzw. vor jeder Liegenschaftsversteigerung auf das gesetzliche Pfandrecht und dessen Tragweite hin. Sie halten in der Urkunde bzw. im Versteigerungsprotokoll fest, dass der Hinweis erfolgt ist.
 
@@ -718,6 +726,8 @@ beschliesst:
 <sup>2</sup> Die übrigen Bussen bei den natürlichen Personen fallen Gemeinde und Kanton im Verhältnis der Steuerfüsse zu.
 
 <sup>3</sup> Die Bussen bei den juristischen Personen fallen dem Kanton zu.
+
+<sup>4</sup> Die nach Art. 199 ausgefällten Bussen bei der Quellensteuer fallen dem Kanton zu; die übrigen Bussen fallen Kanton, Gemeinde und Bund im Verhältnis der jeweiligen Steueranteile zu. \*
 
 ###### § 115 \* Art. 199 bis 206 StG
 
@@ -846,6 +856,18 @@ Abl. 2001, S. 211
 | 12.03.2024 | 01.01.2024 | § 81b | eingefügt | Abl. 15.03.2024, S. 11 |
 | 12.03.2024 | 01.01.2024 | § 81c | eingefügt | Abl. 15.03.2024, S. 11 |
 | 29.10.2024 | 01.11.2024 | § 81b Abs. 5 | geändert | 2024-03 |
+| 25.11.2025 | 01.01.2026 | § 26 | aufgehoben | 2025-27 |
+| 25.11.2025 | 01.01.2026 | § 49c Abs. 1 | geändert | 2025-27 |
+| 25.11.2025 | 01.01.2026 | § 49c Abs. 2 | geändert | 2025-27 |
+| 25.11.2025 | 01.01.2026 | § 49c Abs. 4 | geändert | 2025-27 |
+| 25.11.2025 | 01.01.2026 | § 49c Abs. 5 | eingefügt | 2025-27 |
+| 25.11.2025 | 01.01.2026 | § 49d | eingefügt | 2025-27 |
+| 25.11.2025 | 01.01.2026 | § 52 Abs. 1 | geändert | 2025-27 |
+| 25.11.2025 | 01.01.2026 | § 52 Abs. 2a | eingefügt | 2025-27 |
+| 25.11.2025 | 01.01.2026 | § 52 Abs. 3 | eingefügt | 2025-27 |
+| 25.11.2025 | 01.01.2026 | § 52 Abs. 4 | eingefügt | 2025-27 |
+| 25.11.2025 | 01.01.2026 | § 107a | Titel geändert | 2025-27 |
+| 25.11.2025 | 01.01.2026 | § 114 Abs. 4 | eingefügt | 2025-27 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -865,6 +887,7 @@ Abl. 2001, S. 211
 | § 19 | 02.02.2016 | 01.01.2016 | aufgehoben | Abl. 2016, S. 211 |
 | § 22 | 03.04.2012 | 01.04.2012 | totalrevidiert | Abl. 2012, S. 501 |
 | § 24 | 13.12.2005 | 01.01.2006 | aufgehoben | Abl. 2005, S. 1711 |
+| § 26 | 25.11.2025 | 01.01.2026 | aufgehoben | 2025-27 |
 | § 27 | 13.12.2005 | 01.01.2006 | aufgehoben | Abl. 2005, S. 1711 |
 | § 28 | 03.04.2012 | 01.04.2012 | totalrevidiert | Abl. 2012, S. 501 |
 | § 28 | 12.03.2024 | 01.01.2025 | aufgehoben | Abl. 15.03.2024, S. 11 |
@@ -886,9 +909,18 @@ Abl. 2001, S. 211
 | § 49a | 15.12.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 2243 |
 | § 49b | 15.12.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 2243 |
 | § 49c | 15.12.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 2243 |
+| § 49c Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | 2025-27 |
+| § 49c Abs. 2 | 25.11.2025 | 01.01.2026 | geändert | 2025-27 |
+| § 49c Abs. 4 | 25.11.2025 | 01.01.2026 | geändert | 2025-27 |
+| § 49c Abs. 5 | 25.11.2025 | 01.01.2026 | eingefügt | 2025-27 |
+| § 49d | 25.11.2025 | 01.01.2026 | eingefügt | 2025-27 |
 | § 50 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
 | § 51 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
+| § 52 Abs. 1 | 25.11.2025 | 01.01.2026 | geändert | 2025-27 |
 | § 52 Abs. 2 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
+| § 52 Abs. 2a | 25.11.2025 | 01.01.2026 | eingefügt | 2025-27 |
+| § 52 Abs. 3 | 25.11.2025 | 01.01.2026 | eingefügt | 2025-27 |
+| § 52 Abs. 4 | 25.11.2025 | 01.01.2026 | eingefügt | 2025-27 |
 | § 53 | 15.12.2020 | 01.01.2021 | totalrevidiert | Abl. 2020, S. 2243 |
 | § 54 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
 | § 55 | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
@@ -935,6 +967,7 @@ Abl. 2001, S. 211
 | § 106 Abs. 3 | 02.02.2016 | 01.01.2016 | aufgehoben | Abl. 2016, S. 211 |
 | § 106a | 19.09.2017 | 01.01.2018 | eingefügt | Abl. 2017, S. 1522 |
 | § 107a | 26.11.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1991 |
+| § 107a | 25.11.2025 | 01.01.2026 | Titel geändert | 2025-27 |
 | § 107b | 26.11.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1991 |
 | § 107b | 15.12.2020 | 01.01.2021 | totalrevidiert | Abl. 2020, S. 2243 |
 | § 108 | 16.12.2003 | 01.01.2004 | totalrevidiert | Abl. 2003, S. 1831 |
@@ -944,6 +977,7 @@ Abl. 2001, S. 211
 | § 112 | 16.12.2003 | 01.01.2004 | totalrevidiert | Abl. 2003, S. 1831 |
 | § 113 | 27.01.2015 | 01.01.2017 | totalrevidiert | Abl. 2016, S. 137 |
 | § 114 | 27.01.2015 | 01.01.2017 | totalrevidiert | Abl. 2016, S. 137 |
+| § 114 Abs. 4 | 25.11.2025 | 01.01.2026 | eingefügt | 2025-27 |
 | § 115 | 27.01.2015 | 01.01.2017 | totalrevidiert | Abl. 2016, S. 137 |
 | § 116 | 17.02.2009 | 01.01.2009 | aufgehoben | Abl. 2009, S. 288 |
 
