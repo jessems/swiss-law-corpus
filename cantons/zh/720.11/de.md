@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "720.11"
 title: "Submissionsverordnung"
 lang: "de"
-version: "2023-10-01"
-source: "https://zh.odat.ch/cc/720.11-122.html"
+version: "2026-01-01"
+source: "https://zh.odat.ch/cc/720.11-131.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22971"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -76,7 +76,11 @@ Die Auftraggeberin oder der Auftraggeber kann insbesondere die im Anhang genannt
 - b. Gewähr für die Identität der Anbieterinnen und Anbieter sowie die Vertraulichkeit der Angebote besteht,
 - c. die Unabänderlichkeit der Angebote und Anträge auf Teilnahme gewährleistet ist.
 
-<sup>2</sup> Sie müssen mit einer der qualifizierten elektronischen Signatur gemäss Bundesgesetz vom 18. März 2016 über die elektronische Signatur[^6] versehen sein.
+<sup>2</sup> Sie müssen versehen werden mit[^6]
+
+- a. einer qualifizierten elektronischen Signatur gemäss Bundesgesetz vom 18. März 2016 über die elektronische Signatur[^7],
+- b. einer Signatur gemäss dem europäischen Standard eIDAS gemäss Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 oder
+- c. einer gleichwertigen Signatur.
 
 ###### § 8 Angebotsöffnung (Art. 37 IVöB)
 
@@ -109,13 +113,15 @@ Das Generalsekretariat der Baudirektion erstellt die Statistik gemäss Art. 50 A
 
 <sup>2</sup> Die Direktionen und die obersten kantonalen Gerichte beaufsichtigen die Vergabestellen in ihrem Zuständigkeitsbereich.
 
-<sup>3</sup> Die Aufsicht über die Gemeinden richtet sich nach dem Gemeindegesetz vom 20. April 2015[^7].
+<sup>3</sup> Die Aufsicht über die Gemeinden richtet sich nach dem Gemeindegesetz vom 20. April 2015[^8].
 
-###### § 13 Kommission für das öffentliche Beschaffungswesen
+###### § 13[^6] Kommission Beschaffungswesen
 
-<sup>1</sup> Der Regierungsrat wählt auf seine Amtsdauer eine verwaltungsinterne Kommission für das öffentliche Beschaffungswesen. Diese unterstützt und begleitet den koordinierten Vollzug des Beschaffungsrechts.
+<sup>1</sup> Der Regierungsrat wählt auf seine Amtsdauer eine verwaltungsinterne Kommission Beschaffungswesen.
 
-<sup>2</sup> Eine Vertreterin oder ein Vertreter der Baudirektion hat den Vorsitz.
+<sup>2</sup> Diese unterstützt und begleitet den koordinierten Vollzug des Beschaffungsrechts und sorgt für die Optimierung des kantonalen Beschaffungswesens.
+
+<sup>3</sup> Den Vorsitz haben je eine Vertreterin oder ein Vertreter der Finanzdirektion und der Baudirektion gemeinsam.
 
 # Anhang (§ 5)
 
@@ -153,5 +159,6 @@ Das Generalsekretariat der Baudirektion erstellt die Statistik gemäss Art. 50 A
 [^3]: LS 720.1.
 [^4]: SR 943.02.
 [^5]: SR 822.41.
-[^6]: SR 943.03.
-[^7]: LS 131.1.
+[^6]: Fassung gemäss RRB vom 9. Juli 2025 (OS 80, 279; ABl 2025-07-25). In Kraft seit 1. Januar 2026.
+[^7]: SR 943.03.
+[^8]: LS 131.1.
