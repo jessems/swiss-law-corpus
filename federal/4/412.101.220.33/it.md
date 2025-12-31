@@ -4,8 +4,8 @@ sr: "412.101.220.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/841"
 title: "Ordinanza della SEFRI del 25 ottobre 2006 sulla formazione professionale di base Meccanica d'apparecchi a motore/Meccanico d'apparecchi a motore con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/841/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2006-841-20240401-it-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/841/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2006-841-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Meccanica d’apparecchi a motore/Meccanico d’apparecchi a motore con attestato federale di capacità (AFC)
 
-del 25 ottobre 2006 (Stato 1° aprile 2024)
+del 25 ottobre 2006 (Stato 1° gennaio 2026)
 
 | 43907 | Meccanica d’apparecchi a motore AFC/ Meccanico d’apparecchi a motore AFC |
 |---|---|
@@ -145,7 +145,7 @@ Il piano di formazione stabilisce inoltre:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 # Sezione 6: Requisiti per gli operatori della formazione nell’azienda di tirocinio
 
@@ -217,7 +217,7 @@ Nell’esame finale vengono esaminati i campi di qualificazione sotto elencati n
 - c. conoscenze professionali
 - Le conoscenze professionali sono verificate tramite un esame della durata complessiva di quattro ore; l’esame orale ha una durata massima di un’ora. La nota scolastica relativa all’insegnamento professionale è data dalla media di tutte le note semestrali delle materie basi/lavori professionali 1 e basi/lavori professionali 2. La nota scolastica rientra nel campo di qualificazione «conoscenze professionali».
 - d. cultura generale
-- Per l’esame finale nel campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 27 aprile 2006[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- Per l’esame finale nel campo di qualificazione «cultura generale» fa stato l’ordinanza della SEFRI del 9 aprile 2025[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^11].
 
 ###### Art. 18 Superamento
 
@@ -260,7 +260,7 @@ Per le persone che hanno assolto la formazione diversamente da quanto disciplina
 
 <sup>3</sup> Nel certificato delle note figurano la nota complessiva e le note di ogni campo di qualificazione.
 
-# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità <br>per meccanici d’apparecchi a motore AFC
+# Sezione 10: Commissione svizzera per lo sviluppo professionale e la qualità per meccanici d’apparecchi a motore AFC
 
 ###### Art. 22
 
@@ -276,7 +276,7 @@ La Commissione svizzera per lo sviluppo professionale e la qualità per meccanic
 
 <sup>2</sup> Le regioni linguistiche devono essere adeguatamente rappresentate.
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^10] sulle commissioni. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^12] sulle commissioni. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -293,8 +293,8 @@ La Commissione ha i seguenti compiti:
 
 Sono abrogati:
 
-- a. il regolamento del 22 aprile 1991[^11]7 concernente il tirocinio e l’esame finale di tirocinio per meccanici d’apparecchi a motore;
-- b. il programma del 22 aprile 1991[^12]8 per l’insegnamento professionale dei meccanici d’apparecchi a motore.
+- a. il regolamento del 22 aprile 1991[^13]7 concernente il tirocinio e l’esame finale di tirocinio per meccanici d’apparecchi a motore;
+- b. il programma del 22 aprile 1991[^14]8 per l’insegnamento professionale dei meccanici d’apparecchi a motore.
 
 <sup>2</sup> L’approvazione del regolamento dell’11 giugno 1991 concernente i corsi d’introduzione per meccanici d’apparecchi a motore è revocata.
 
@@ -314,11 +314,13 @@ Sono abrogati:
 [^2]: RS 412.101
 [^3]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^4]: RS 822.115
-[^5]: Nuovo testo giusta il n. I 22 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
-[^6]: Nuovo testo giusta il n. II 22 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^5]: Nuovo testo giusta la cifra I n. 22 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
+[^6]: Nuovo testo giusta la cifra II n. 22 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^8]: RS 412.101.241
-[^9]: SR 412.101.241
-[^10]: RS 172.31
-[^11]: 7 FF 1991 III 984
-[^12]: 8 FF 1991 III 984
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: RS 412.101.241
+[^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^12]: RS 172.31
+[^13]: 7 FF 1991 III 984
+[^14]: 8 FF 1991 III 984
