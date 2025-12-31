@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.010"
 title: "Règlement de police du commerce"
 lang: "fr"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254577/fr"
+version: "2026-01-01"
+source: "https://www.lexfind.ch/tolv/258677/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11206"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 de police du commerce (RCom)
 
 État au
-1er juillet 2025
+1er janvier 2026
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la police du commerce (LPCom), du 18 février 20141) ;
@@ -37,11 +37,12 @@ celui dont dépend le service de la consommation et des affaires vétérinaires 
 
 Le service est l'organe d'exécution du département.
 
+3
+
 Pour la réalisation d’achats tests au sens de la loi fédérale sur les produits du
 tabac et les cigarettes électroniques (LPTab), du 1er octobre 20213), et de la loi
 fédérale sur les denrées alimentaires (LDAl), du 20 juin 20144), il peut conclure
 des contrats de prestation avec des organisations.
-3
 
 CHAPITRE 2
 Règles générales pour l'autorisation et l'annonce
@@ -138,10 +139,10 @@ Titulaire
 
 Art. 6 1Est considérée comme entité qui exerce l'activité celle qui en retire le
 bénéfice économique.
-Dans le cadre des autorisations pour petits tournois de poker, l’organisateur ou
-l’organisatrice du tournoi est titulaire de l’autorisation.
 2
 
+Dans le cadre des autorisations pour petits tournois de poker, l’organisateur ou
+l’organisatrice du tournoi est titulaire de l’autorisation.
 3
 
 Pour les activités de tatouage, maquillage permanent et perçage, ainsi que
@@ -166,12 +167,12 @@ e) exercer une activité de détective ou d'agent d'investigation privé ;
 f) exercer le tatouage, le maquillage permanent et le perçage ;
 g) exercer l’octroi de crédits à la consommation et le courtage en crédit ;
 h) exploiter une entreprise de pompes funèbres.
+2
+
 Lorsque l’entité est une personne morale active dans toute la Suisse, au
 bénéfice d’une bonne réputation, une déclaration du requérant ou de la
 requérante suffit pour ce qui concerne l’article 17, alinéa 1bis LPCom ; le service
 requiert un extrait du casier judiciaire en cas de doute.
-2
-
 3
 
 Pour les autres activités soumises à autorisation, une déclaration du requérant
@@ -181,10 +182,10 @@ cas de doute.
 
 L'identité de l'entité exploitante est établie par son inscription au registre du
 commerce.
-L’identité de l’entité exploitante qui revêt la forme d’une association et n’est pas
-inscrite au registre du commerce est établie par la production de ses statuts.
 5
 
+L’identité de l’entité exploitante qui revêt la forme d’une association et n’est pas
+inscrite au registre du commerce est établie par la production de ses statuts.
 6
 
 L'identité d'une autre entité exploitante qui n'est pas inscrite au registre du
@@ -192,16 +193,16 @@ commerce est établie par la production, par les personnes qui la constituent, d
 documents d’identité ou de titres de séjour suisses ou l'envoi de photocopies de
 tels, ou encore par la production d'extraits du casier judiciaire, complétés s'il y a
 lieu par une preuve que la personne est habilitée à agir pour l'entité.
+7
+
 L'identité de la personne responsable est établie par la production d’un
 document d’identité ou d’un titre de séjour suisse ou l'envoi d'une photocopie
 d'un de ces documents ; le service peut requérir la production de documents
 justifiant sa légitimité.
-7
+8
 
 Pour les personnes résidant à l’étranger, l’extrait de casier judiciaire du pays de
 résidence doit être fourni en plus de l’extrait de casier judiciaire suisse.
-8
-
 Désignation de
 suppléance
 
@@ -273,8 +274,8 @@ infractions répétées peuvent conduire à un retrait d'autorisation ou à une
 fermeture du commerce.
 2
 
-Il ne constitue pas une décision au sens de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19795).
+Il ne constitue pas une décision au sens de la loi sur la procédure administrative
+(LPA), du 18 mars 20255).
 
 CHAPITRE 3
 Entreprises de restauration, maisons de jeu et logements de
@@ -299,9 +300,10 @@ Emplacement
 
 Art. 16 1L'autorisation de tenir un établissement public ou d’exercer une
 activité de traiteur est liée à un établissement défini.
+2
+
 L’autorisation de tenir une cuisine ambulante est liée à un véhicule défini.
 
-2
 3
 
 Une entité peut être titulaire de plusieurs autorisations, pour des entreprises de
@@ -389,10 +391,10 @@ parahôtellerie
 Art. 21 1L'autorisation pour l'exercice des activités d'hôtellerie et de
 parahôtellerie est octroyée si les logements et installations sanitaires sont
 conformes aux normes d'hygiène et de salubrité publique.
-Les heures d’ouverture pour la clientèle externe des spas, saunas et bains de
-vapeur humide (hammam) doivent se situer entre 6h00 et 22h00.
 2
 
+Les heures d’ouverture pour la clientèle externe des spas, saunas et bains de
+vapeur humide (hammam) doivent se situer entre 6h00 et 22h00.
 Contrôle des hôtes Art. 22
 
 1
@@ -409,11 +411,11 @@ La transmission est effectuée par le guichet unique.
 Pour les établissements totalisant moins de cinquante nuitées par année civile
 ou rencontrant des situations particulières, le service peut, avec l’accord
 préalable de la police, autoriser une autre forme de transmission.
+4
+
 Le ou la titulaire de l’autorisation ou son personnel peuvent faire appel à la
 police neuchâteloise en cas de refus de l’hôte de donner les informations
 requises.
-4
-
 Mandat de
 prestations
 
@@ -433,12 +435,12 @@ selon les catégories énumérées à l'article 17.
 
 Les articles 2, lettres a, c, d, e, f et g, 3 et 4 s'appliquent par analogie au contenu
 et à la procédure de délivrance du permis.
+3
+
 Un ajout ou retrait d’un domaine d’activité par l’exploitant-e de l’établissement
 public n’engendre pas de modification du permis d’exploitation octroyé au ou à
 la propriétaire, pour autant que les conditions d’octroi du permis demeurent
 remplies ou que les locaux ne subissent pas de transformations.
-3
-
 Prolongations
 occasionnelles
 
@@ -488,12 +490,12 @@ Privatisation
 Art. 28 1L’établissement est considéré comme une salle en location lorsqu’il
 est mis à disposition gratuitement ou contre rémunération à un tiers en l’absence
 de son personnel.
+2
+
 L’établissement ne peut pas être utilisé à titre privé par le ou la titulaire de
 l’autorisation d’exploiter l’établissement ou par la personne responsable en
 dehors des horaires d’exploitation ordinaires à moins de l’avoir annoncé au
 service au plus tard 24 heures à l’avance.
-2
-
 Restriction d’accès Art. 29
 
 1
@@ -502,14 +504,14 @@ Après minuit, l'accès aux établissements publics est interdit aux
 personnes de moins de 16 ans, sauf si elles sont accompagnées par un ou une
 représentant-e légal-e ou un adulte à qui la surveillance a été confiée par le ou
 la représentant-e légal-e.
+2
+
 Le service peut prescrire une interdiction d’accès à l’établissement aux mineure-s, si l’autorisation comprend l’organisation régulière d'attractions qui le
 justifient.
-2
+3
 
 Le ou la titulaire de l’autorisation peut fixer un âge minimum pour l’accès à son
 établissement public, de façon permanente ou temporaire.
-3
-
 4
 
 Les restrictions d'accès doivent être affichées, s'il y a lieu, de manière bien
@@ -530,30 +532,30 @@ ne dépasse pas 75 dB(A).
 7
 
 941.010
-Les immissions sonores sont déterminées à hauteur d’oreille, à l’endroit où le
-public est le plus exposé.
 2
 
+Les immissions sonores sont déterminées à hauteur d’oreille, à l’endroit où le
+public est le plus exposé.
 Redevance
 1. perception
 
 Art. 32 1La taxe de base est perçue pour l'année en cours, auprès de l'entité
 qui exploite l’entreprise de restauration au 1er janvier.
+2
+
 En cas de cessation d'activité en cours d’année, le service rétrocède la taxe de
 base au prorata des mois d’activité.
-2
+3
 
 En cas d’ouverture d’une nouvelle entreprise de restauration en cours d’année,
 la taxe de base pour la première année est perçue au prorata, pour le nombre
 de mois d’exploitation.
-3
+4
 
 Il n’est pas perçu de taxe de base lorsque le chiffre d’affaires annuel est
 inférieur ou égal à 10'000 francs ou lorsque l’établissement est ouvert au
 maximum 50 jours par an et que son chiffre d’affaires annuel ne dépasse pas
 30'000 francs.
-4
-
 5
 
 La taxe proportionnelle est perçue sur le chiffre d'affaires de l'année
@@ -567,18 +569,18 @@ du nombre de mois d'activité sur le dernier chiffre d'affaires connu du service
 Une révision est effectuée si l'entité en fait la demande et fournit les pièces
 justificatives du chiffre d'affaires réalisé jusqu'à la date de l'annulation de
 l'autorisation.
+7
+
 Le chiffre d’affaires réalisé par les services de traiteur et les cuisines
 ambulantes dans le cadre de manifestations publiques ne doit pas être déclaré.
-7
+8
 
 Le chiffre d’affaires réalisé hors du canton par les cuisines ambulantes ne doit
 pas être déclaré.
-8
+9
 
 L’exploitant-e doit remplir la déclaration de taxation de manière conforme à la
 vérité et complète.
-9
-
 2. taxation d’office
 
 Art. 33 1Si, malgré un rappel, le ou la titulaire d'une autorisation de durée
@@ -693,22 +695,25 @@ commune, qui leur sont destinés.
 
 Le respect des activités annoncées pour chaque point de vente constitue une
 charge liée à l'autorisation.
+4
+
 Dans le cadre de la fixation des redevances dues, si l’organisateur ou
 l’organisatrice exploite lui-même ou elle-même des points de vente, ses cinq
 premiers points de vente sont comptabilisés comme un seul, avec la
 classification d’alcool la plus haute.
-4
-
 Concept sanitaire
 
 Art. 40 Un concept sanitaire répondant aux exigences de la commission
 cantonale des urgences préhospitalières (COMUP) doit être fourni et appliqué
 pour toutes les manifestations accueillant plus de 1'000 personnes par jour.
 
-Domaine d’activité, Art. 41 1L'autorisation précise les domaines d'activité selon les catégories
+Domaine d’activité, Art. 41
 taille et durée
-suivantes :
 
+1
+
+L'autorisation précise les domaines d'activité selon les catégories
+suivantes :
 a) remise de boissons ;
 b) remise de denrées alimentaires préemballées acquises de tiers ;
 c) préparation et remise de denrées alimentaires ;
@@ -791,10 +796,10 @@ c) commerce de détail de boissons distillées ;
 d) commerce de détail de toutes boissons alcooliques ;
 e) débit de boissons fermentées ;
 f) débit de boissons alcooliques.
-Lorsque le commerce est opéré au moyen d’un automate conformément à
-l’alinéa 1, lettre b, celui-ci doit être muni d’un dispositif de contrôle de l’âge.
 2
 
+Lorsque le commerce est opéré au moyen d’un automate conformément à
+l’alinéa 1, lettre b, celui-ci doit être muni d’un dispositif de contrôle de l’âge.
 3
 
 Une manifestation publique ne peut pas obtenir une autorisation de commerce
@@ -901,18 +906,19 @@ la redevance annuelle est de 100 francs.
 12
 
 941.010
+2
+
 Les commerces dont le chiffre d’affaires annuel pour les boissons alcooliques
 distillées est inférieur à 5'000 francs sont soumis à une redevance annuelle de
 100 francs.
-2
+3
 
 Les commerces dont le chiffre d’affaires annuel pour les boissons alcooliques
 distillées se situe entre 5'000 francs et 15'000 francs sont soumis à une
 redevance annuelle de 250 francs.
-3
-
 Redevance en cas Art. 53 1En cas d'ouverture en cours d'année, la taxe est calculée au prorata
-d’ouverture et de du nombre de mois d’activité.
+d’ouverture et de
+du nombre de mois d’activité.
 cessation d’activité
 2
 d’un commerce
@@ -936,10 +942,10 @@ Emplacements
 
 Art. 55 1L'autorisation d'exploiter un automate délivrant des produits du tabac
 est liée à un emplacement défini.
-L’autorisation de remettre des produits du tabac est liée à un commerce fixe,
-une manifestation définie ou une entreprise de restauration.
 2
 
+L’autorisation de remettre des produits du tabac est liée à un commerce fixe,
+une manifestation définie ou une entreprise de restauration.
 3
 
 Une entité peut être titulaire de plusieurs autorisations, pour des emplacements
@@ -988,13 +994,13 @@ b) le nombre de joueurs ;
 c) le montant de la mise de départ ;
 d) les dates et les horaires du tournoi et le nombre de tournois par jour ;
 e) le montant de la taxe de participation.
+2
+
 En sus des documents exigés par la législation fédérale et l’article 7, la
 demande contient une attestation de l’office des poursuites pour le ou la
 requérant-e et pour l’organisateur ou l’organisatrice (personne responsable)
 pour les cinq années précédentes attestant l’absence d'actes de défaut de
 biens.
-2
-
 Exploitation des
 jeux
 1. petites loteries
@@ -1023,11 +1029,11 @@ de poker
 Art. 60 1Lors de tournois de poker occasionnels, l’organisateur ou
 l’organisatrice doit fournir aux joueurs une information concernant les risques
 relatifs au jeu excessif.
+2
+
 Lors de tournois de poker réguliers, l’organisateur ou l’organisatrice doit établir
 un programme indiquant les mesures concrètes qu’il prend pour lutter contre le
 jeu excessif et le jeu illégal dans ses locaux.
-2
-
 Paris sportifs
 locaux
 
@@ -1051,11 +1057,11 @@ durée cumulée de 30 jours par année.
 14
 
 941.010
+3
+
 Le perçage de lobes d’oreilles au moyen de systèmes stériles à usage unique,
 par des personnes ayant suivi une formation adéquate et dans le respect des
 directives des fabricant-e-s, est uniquement soumis à annonce.
-3
-
 Autocontrôle et
 bonnes pratiques
 de travail
@@ -1091,10 +1097,11 @@ Restrictions
 Art. 64 1Les activités mentionnées à l’article 62, alinéa 1, ne peuvent être
 pratiquées sur des personnes mineures que sur présentation d’une autorisation
 parentale.
+2
+
 Les activités mentionnées à l’article 62, alinéa 1, ne peuvent pas être exercées
 dans le cadre de manifestations, à l’exception de celles qui leur sont
 exclusivement dédiées.
-2
 
 CHAPITRE 9
 Commerce professionnel d’occasion et achat de métaux précieux
@@ -1169,12 +1176,13 @@ Si le vendeur ou la vendeuse est une personne morale, la personne qui exerce
 le commerce professionnel d'occasions ou l'achat de métaux précieux doit
 vérifier que la personne physique qui établit la transaction dispose des pouvoirs
 nécessaires.
+3
+
 Une transaction est notamment suspecte au sens de l’article 37, alinéa 2
 LPCom lorsqu’une même personne vend à plusieurs reprises de mêmes objets
 (montres, bijoux, téléphones portables, etc.) ou lorsqu’il existe un doute sur la
 légitimité de la provenance des objets proposés à la vente, au regard par
 exemple du comportement de la personne ou de l’état des objets.
-3
 
 CHAPITRE 10
 Solariums et activités esthétiques à risque
@@ -1260,7 +1268,7 @@ foires et marchés.
 2
 
 Les stands présentant des activités telles que décrites aux lettres d, h et i de
-l'article 4 de la loi sur les établissements publics (LEP), du 18 février 2014 7),
+l'article 4 de la loi sur les établissements publics (LEP), du 18 février 20147),
 doivent adresser des demandes d’autorisation individuelles au service.
 
 CHAPITRE 12
@@ -1328,11 +1336,11 @@ trois mois à compter de l’entrée en vigueur de la loi.
 Les personnes qui exercent une activité nouvellement soumise à autorisation
 par la modification du 18 mars 2025 de la LPCom doivent déposer leur demande
 d’ici au 31 décembre 2025.
+3
+
 Les entreprises de pompes funèbres disposent d’un délai de six mois dès
 l’entrée en vigueur de la modification du 18 mars 2025 de la LPCom pour se
 conformer à l’article 78.
-3
-
 Abrogation
 
 Art. 80 Les textes suivants sont abrogés :
