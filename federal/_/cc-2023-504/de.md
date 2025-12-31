@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/504"
 title: "Verordnung des SBFI vom 29. August 2023 über die berufliche Grundbildung der Berufe mit EBA im Berufsfeld Gebäudehülle"
 lang: "de"
-version: "2024-07-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/504/20240724/de/xml/fedlex-data-admin-ch-eli-cc-2023-504-20240724-de-xml-2.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/504/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2023-504-20260101-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>der Berufe mit EBA <br>im Berufsfeld Gebäudehülle
 
-vom 29. August 2023 (Stand am 24. Juli 2024)
+vom 29. August 2023 (Stand am 1. Januar 2026)
 
 | 52010 | Abdichtungspraktikerin EBA / Abdichtungspraktiker EBA Praticienne en étanchéité AFP / Praticien en étanchéité AFP Addetta alle impermeabilizzazioni CFP / <br>Addetto alle impermeabilizzazioni CFP |
 |---|---|
@@ -231,17 +231,17 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 | für den Beruf Dachdeckerpraktikerin/Dachdeckerpraktiker EBA: |  |  |  |
 | – Organisieren von Arbeiten an der Gebäudehülle | 160 | – | 160 |
 | – Montieren von DachsystemenWarten, Reparieren und Demontieren von Dachsystemen | – | 240 | 240 |
-| für den Beruf Fassadenbaupraktikerin/Fassadenbaupraktiker EBA:[tab] |  |  |  |
+| für den Beruf Fassadenbaupraktikerin/Fassadenbaupraktiker EBA: |  |  |  |
 | – Organisieren von Arbeiten an der Gebäudehülle | 160 | – | 160 |
 | – Montieren von FassadensystemenWarten und Demontieren von Fassadensystemen | – | 240 | 240 |
 | für den Beruf Gerüstbaupraktikerin/Gerüstbaupraktiker EBA: |  |  |  |
 | – Organisieren von Arbeiten an der Gebäudehülle | 160 | – | 160 |
 | – Montieren und Demontieren von Gerüstsystemen | – | 240 | 240 |
-| für den Beruf Montagepraktikerin/Montagepraktiker Sonnenschutz und Storentechnik EBA:[tab] |  |  |  |
+| für den Beruf Montagepraktikerin/Montagepraktiker Sonnenschutz und Storentechnik EBA: |  |  |  |
 | – Organisieren von Arbeiten an der Gebäudehülle | 160 | – | 160 |
 | – Montieren von Sonnenschutz- und StorensystemenDemontieren von Sonnenschutz- und Storensystemen | – | 240 | 240 |
 | für den Beruf Solarmonteurin/Solarmonteur EBA: |  |  |  |
-| – Organisieren von Arbeiten an der Gebäudehülle[tab] | 160 | – | 160 |
+| – Organisieren von Arbeiten an der Gebäudehülle | 160 | – | 160 |
 | – Montieren von SolaranlagenWarten und Demontieren von Solaranlagen | – | 240 | 240 |
 | Total Berufskenntnisse pro Beruf | 160 | 240 | **400** |
 | b. Allgemeinbildung | 160 | 80 | 240 |
@@ -250,7 +250,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^7].
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -264,7 +264,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 Die Tage und die Inhalte sind wie folgt auf 5–6 Kurse aufgeteilt:
 
-- a.[^7] für den Beruf Abdichtungspraktiker/Abdichtungspraktiker EBA:
+- a.[^8] für den Beruf Abdichtungspraktiker/Abdichtungspraktiker EBA:
 
 | Lehrjahr | Kurse | Handlungskompetenzbereich | Dauer |
 |---|---|---|---|
@@ -337,7 +337,7 @@ Die Tage und die Inhalte sind wie folgt auf 5–6 Kurse aufgeteilt:
 
 ###### Art. 14
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt für die sechs Berufe je ein Bildungsplan[^8] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt für die sechs Berufe je ein Bildungsplan[^9] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -477,7 +477,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 
 - 6. das Fachgespräch gemäss Absatz 5 dauert 30 Minuten.
 
-- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006<sup>[^9]</sup> über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^10] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -584,7 +584,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 29 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 21. Oktober 2016<sup>[^10]</sup> über die berufliche Grundbildung der Berufe im Berufsfeld Gebäudehülle mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
+Die Verordnung des SBFI vom 21. Oktober 2016<sup>[^12]</sup> über die berufliche Grundbildung der Berufe im Berufsfeld Gebäudehülle mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
 
 ###### Art. 30 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -604,7 +604,9 @@ Diese Verordnung tritt am 1. Oktober 2023 in Kraft.
 [^4]: SR 822.115
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: Die Berichtigung vom 24. Juli 2024 betrifft nur den italienischen Text (AS 2024 381).
-[^8]: Die Bildungspläne vom 29. August 2023 sind zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^9]: SR 412.101.241
-[^10]: [AS 2016 3765; 2017 7331 Ziff. I 168, II 168 und III 38]
+[^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^8]: Die Berichtigung vom 24. Juli 2024 betrifft nur den italienischen Text (AS 2024 381).
+[^9]: Die Bildungspläne vom 29. August 2023 sind zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^10]: SR 412.101.241
+[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^12]: [AS 2016 3765; 2017 7331 Ziff. I 168, II 168 und III 38]
