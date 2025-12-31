@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20250101-it-xml.xml"
+version: "2026-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20260101-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>contro il doping
 
 Conclusa a Strasburgo il 16 novembre 1989<br>Approvata dall’Assemblea federale il 22 settembre 1992[^1]<br>Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992<br>Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 1° gennaio 2025)
+(Stato 1° gennaio 2026)
 
 *Preambolo*
 
@@ -218,33 +218,33 @@ Dopo ogni sua riunione il gruppo permanente di vigilanza trasmette al Comitato d
 - a) firma senza riserva di ratifica, d’accettazione o d’approvazione, o
 - b) firma con riserva di ratifica, d’accettazione o d’approvazione, seguita da ratifica, accettazione o approvazione.
 
-<sup>(2)</sup> Gli strumenti di ratifica, d’accettazione o d’approvazione saranno depositati presso il Segretario Generale del Consiglio d’Europa.
+(2) Gli strumenti di ratifica, d’accettazione o d’approvazione saranno depositati presso il Segretario Generale del Consiglio d’Europa.
 
 ###### Art. 15
 
-<sup>(1)</sup> La Convenzione entrerà in vigore il primo giorno del mese che segue lo scadere del periodo di un mese dopo la data in cui cinque Stati, di cui almeno quattro membri del Consiglio d’Europa, avranno espresso il loro accordo ad essere vincolati dalla Convenzione giusta le disposizioni dell’articolo 14.
+(1) La Convenzione entrerà in vigore il primo giorno del mese che segue lo scadere del periodo di un mese dopo la data in cui cinque Stati, di cui almeno quattro membri del Consiglio d’Europa, avranno espresso il loro accordo ad essere vincolati dalla Convenzione giusta le disposizioni dell’articolo 14.
 
-<sup>(2)</sup> Per ogni Stato firmatario che esprimerà ulteriormente il proprio accordo ad essere vincolato dalla Convenzione, questa entrerà in vigore il primo giorno del mese che segue lo scadere del periodo di un mese dopo la data della firma o del deposito dello strumento di ratifica, d’accettazione o d’approvazione.
+(2) Per ogni Stato firmatario che esprimerà ulteriormente il proprio accordo ad essere vincolato dalla Convenzione, questa entrerà in vigore il primo giorno del mese che segue lo scadere del periodo di un mese dopo la data della firma o del deposito dello strumento di ratifica, d’accettazione o d’approvazione.
 
 ###### Art. 16
 
-<sup>(1)</sup> Dopo l’entrata in vigore della presente Convenzione, il Comitato dei ministri del Consiglio d’Europa, dopo aver consultato le Parti, potrà invitare ogni Stato non membro ad aderire alla Convenzione, mediante una decisione presa a maggioranza prevista dall’articolo 20 lettera d dello Statuto del Consiglio d’Europa[^3] e all’unanimità dei rappresentanti degli Stati contraenti che dispongono di un seggio nel Comitato.
+(1) Dopo l’entrata in vigore della presente Convenzione, il Comitato dei ministri del Consiglio d’Europa, dopo aver consultato le Parti, potrà invitare ogni Stato non membro ad aderire alla Convenzione, mediante una decisione presa a maggioranza prevista dall’articolo 20 lettera d dello Statuto del Consiglio d’Europa[^3] e all’unanimità dei rappresentanti degli Stati contraenti che dispongono di un seggio nel Comitato.
 
-<sup>(2)</sup> Per ogni Stato aderente, la Convenzione entrerà in vigore il primo giorno del mese che segue lo scadere del periodo di un mese dopo la data di deposito dello strumento d’adesione presso il Segretario Generale del Consiglio d’Europa.
+(2) Per ogni Stato aderente, la Convenzione entrerà in vigore il primo giorno del mese che segue lo scadere del periodo di un mese dopo la data di deposito dello strumento d’adesione presso il Segretario Generale del Consiglio d’Europa.
 
 ###### Art. 17
 
-<sup>(1)</sup> Ogni Stato può, al momento della firma o al momento del deposito del suo strumento di ratifica, d’accettazione, d’approvazione o di adesione, designare il o i territori ai quali si applicherà la Convenzione.
+(1) Ogni Stato può, al momento della firma o al momento del deposito del suo strumento di ratifica, d’accettazione, d’approvazione o di adesione, designare il o i territori ai quali si applicherà la Convenzione.
 
-<sup>(2)</sup> In qualsiasi momento ulteriore, ogni Stato può, mediante dichiarazione all’attenzione del Segretario Generale del Consiglio d’Europa, estendere l’applicazione della presente Convenzione a qualsiasi altro territorio designato nella dichiarazione. Per questo territorio, la Convenzione entrerà in vigore il primo giorno del mese che segue lo scadere del periodo di un mese dopo la data di ricezione di detta dichiarazione da parte del Segretario Generale.
+(2) In qualsiasi momento ulteriore, ogni Stato può, mediante dichiarazione all’attenzione del Segretario Generale del Consiglio d’Europa, estendere l’applicazione della presente Convenzione a qualsiasi altro territorio designato nella dichiarazione. Per questo territorio, la Convenzione entrerà in vigore il primo giorno del mese che segue lo scadere del periodo di un mese dopo la data di ricezione di detta dichiarazione da parte del Segretario Generale.
 
-<sup>(3)</sup> Qualsiasi dichiarazione formulata in virtù dei due paragrafi precedenti potrà essere ritirata, per quanto concerne qualsiasi territorio designato in detta dichiarazione, mediante notifica all’attenzione del Segretario Generale. Il ritiro avrà effetto il primo giorno del mese che segue lo scadere del periodo di sei mesi dopo la data di ricezione della notifica da parte del Segretario Generale.
+(3) Qualsiasi dichiarazione formulata in virtù dei due paragrafi precedenti potrà essere ritirata, per quanto concerne qualsiasi territorio designato in detta dichiarazione, mediante notifica all’attenzione del Segretario Generale. Il ritiro avrà effetto il primo giorno del mese che segue lo scadere del periodo di sei mesi dopo la data di ricezione della notifica da parte del Segretario Generale.
 
 ###### Art. 18
 
-<sup>(1)</sup> Ogni Parte può, in qualsiasi momento, denunciare la presente Convenzione inviando una notifica all’attenzione del Segretario Generale del Consiglio d’Europa.
+(1) Ogni Parte può, in qualsiasi momento, denunciare la presente Convenzione inviando una notifica all’attenzione del Segretario Generale del Consiglio d’Europa.
 
-<sup>(2)</sup> La denuncia ha effetto il primo giorno del mese che segue lo scadere del periodo di sei mesi dopo la data di ricezione della notifica da parte del Segretario Generale.
+(2) La denuncia ha effetto il primo giorno del mese che segue lo scadere del periodo di sei mesi dopo la data di ricezione della notifica da parte del Segretario Generale.
 
 ###### Art. 19
 
@@ -268,7 +268,7 @@ Fatto a Strasburgo il 16 novembre 1989 in francese e in inglese, i due testi fan
 
 Allegato
 
-# L’elenco dei divieti 2025 / Codice mondiale contro il doping: agenti dopanti e metodi di doping vietati in permanenza (in e fuori competizione)[^4]
+# L'elenco dei divieti 2026 / Codice mondiale contro il doping: agenti dopanti e metodi di doping vietati in permanenza (in e fuori competizione[^4]
 
 Campo d’applicazione il 30 novembre 2017
 
@@ -336,4 +336,4 @@ Campo d’applicazione il 30 novembre 2017
 [^1]: RU 1993 1237
 [^2]: RS 0.440.1
 [^3]: RS 0.192.030
-[^4]: Questo all. non è pubblicato né nella RU né nella RS. L’«elenco dei divieti 2025 / Codice mondiale contro il doping: agenti dopanti e metodi di doping vietati in permanenza (in e fuori competizione)» può essere consultato gratuitamente, in francese e tedesco, sul sito dell’Antidoping svizzero, autorità competente per le misure antidoping conformemente all’art. 19 della L del 17 giugno 2011 sulla promozione dello sport (RS 415.0), all’indirizzo www.antidoping.ch
+[^4]: Questo all. non è pubblicato nella RU; l’«Elenco dei divieti 2026 / Codice mondiale contro il doping: agenti dopanti e metodi di doping vietati in permanenza (in e fuori competizione)» può essere consultato gratuitamente, in francese e tedesco, sul sito dell’Antidoping svizzero, autorità competente per le misure antidoping conformemente all’art. 19 della L del 17 giu. 2011 sulla promozione dello sport (RS 415.0), all’indirizzo www.antidoping.ch .
