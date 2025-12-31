@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "409"
 title: "Verordnung über die Sonderschulung"
 lang: "de"
-version: "2022-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/409/versions/3935/show_as_json"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/409/versions/4722/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32107"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Sonderschulung
 
-vom 11.12.2007 (Stand 01.08.2022)
+vom 11.12.2007 (Stand 01.01.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>1</sup> Als Sonderschulung gelten
 
-- a. \* heilpädagogische Früherziehung sowie Betreuung und Förderung von Kindern mit Behinderung in familienergänzenden Betreuungsangeboten (KITAplus),
+- a. \* heilpädagogische Früherziehung,
 - b. Unterricht und pädagogisch-therapeutische Massnahmen in Sonderschulen,
 - c. integrative Sonderschulung und pädagogisch-therapeutische Massnahmen in Regelklassen,
 - d. sonderpädagogischer Einzelunterricht und psychotherapeutische Massnahmen.
@@ -287,9 +287,7 @@ beschliesst:
 
 <sup>3</sup> Wird die maximale Klassengrösse überschritten, wird pro Kind eine zusätzliche Lektion abgegolten. Es werden maximal 4 Lektionen entschädigt. \*
 
-###### § 30b \* Beiträge für die familienergänzenden Betreuungsangebote
-
-<sup>1</sup> Kanton und Gemeinden bezahlen je hälftig die behinderungsbedingten Mehrkosten für die Betreuung von Kindern in familienergänzenden Betreuungsangeboten (KITAplus) sowie die Kosten der Beratung der Fachpersonen in solchen Betreuungsangeboten. Die Aufteilung des Gemeindebeitrages richtet sich nach § 29.
+###### § 30b \* …
 
 ###### § 31 \* Abgeltung für die Sonderschulung in Privatschulen
 
@@ -331,6 +329,7 @@ G 2007 506
 | Erlass | 11.12.2007 | 01.01.2008 | Erstfassung | G 2007 506 |
 | Ingress | 27.04.2010 | 01.08.2010 | geändert | G 2010 81 |
 | § 1 Abs. 1, a. | 04.01.2022 | 01.08.2022 | geändert | G 2022-003 |
+| § 1 Abs. 1, a. | 09.12.2025 | 01.01.2026 | geändert | G 2025-096 |
 | § 2 Abs. 1, b. | 24.05.2011 | 01.08.2011 | geändert | G 2011 166 |
 | § 3 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
 | § 3 Abs. 2 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
@@ -441,6 +440,7 @@ G 2007 506
 | § 30a | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
 | § 30a Abs. 3 | 07.09.2012 | 01.08.2013 | geändert | G 2012 231 |
 | § 30b | 04.01.2022 | 01.08.2022 | eingefügt | G 2022-003 |
+| § 30b | 09.12.2025 | 01.01.2026 | aufgehoben | G 2025-096 |
 | § 31 | 27.04.2010 | 01.08.2010 | geändert | G 2010 81 |
 | § 32 | 07.09.2012 | 01.11.2012 | geändert | G 2012 231 |
 | § 32 Abs. 1 | 15.12.2020 | 01.02.2021 | geändert | G 2020-102 |
@@ -565,6 +565,8 @@ G 2007 506
 | 04.01.2022 | 01.08.2022 | § 15 Abs. 1<sup>bis</sup> | eingefügt | G 2022-003 |
 | 04.01.2022 | 01.08.2022 | § 23 Abs. 5 | geändert | G 2022-003 |
 | 04.01.2022 | 01.08.2022 | § 30b | eingefügt | G 2022-003 |
+| 09.12.2025 | 01.01.2026 | § 1 Abs. 1, a. | geändert | G 2025-096 |
+| 09.12.2025 | 01.01.2026 | § 30b | aufgehoben | G 2025-096 |
 
 [^1]: SRL Nr. 400a
 [^2]: SRL Nr. 896
