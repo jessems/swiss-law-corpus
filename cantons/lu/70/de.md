@@ -3,158 +3,90 @@ jurisdiction: "LU"
 number: "70"
 title: "Kantonsratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates"
 lang: "de"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/230457/de"
+version: "2026-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/70/versions/4624/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11570"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 70
-Kantonsratsbeschluss
-über die Entschädigung der Mitglieder und der
-Fraktionen des Kantonsrates
-vom 25. Mai 2009 (Stand 1. Juni 2023)
+70
+
+Kantonsratsbeschluss<br>über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates
+
+vom 08.09.2025 (Stand 01.01.2026)
 
 Der Kantonsrat des Kantons Luzern,
-gestützt auf § 87 des Kantonsratsgesetzes vom 28. Juni 19761,
-nach Einsicht in die Botschaft des Regierungsrates vom 9. April 2009 2,
+
+gestützt auf § 87 des Kantonsratsgesetzes vom 28. Juni 1976[^1],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 10. Juni 2025[^2],
+
 beschliesst:
 
-§ 1
+###### § 1 Grundentschädigung und Sitzungsgelder
 
-Grundentschädigung und Sitzungsgelder für die Teilnahme an Rats- und
-sonstigen Sitzungen
-1
-Die Mitglieder des Kantonsrates erhalten eine jährliche Grundentschädigung von 6000
-Franken. Sie wird jährlich an die lineare Entwicklung der Löhne des Staatspersonals
-angepasst.
-Für die Teilnahme an den Ratssitzungen sowie an den Sitzungen der Geschäftsleitung,
-des Büros, der Kommissionen und der Fraktionen wird den Ratsmitgliedern ein Sitzungsgeld von 150 Franken pro Halbtag ausgerichtet. Die Teilnahme an einer zusätzlichen Abendsitzung wird mit 75 Franken entschädigt.
-2
+<sup>1</sup> Die Mitglieder des Kantonsrates erhalten eine jährliche Grundentschädigung von 8000 Franken. Sie erhöht sich jährlich im Umfang der gewährten generellen Lohnanpassungen für das Staatspersonal.
 
-§ 2
+<sup>2</sup> Für die Teilnahme an den Ratssitzungen, an den Sitzungen der Kommissionen, weiteren Gremien des Rates (Geschäftsleitung, Stabsgruppe der Geschäftsleitung usw.) und der Fraktionen sowie für die Teilnahme an Weiterbildungsveranstaltungen des Rates wird den Ratsmitgliedern ein Sitzungsgeld ausgerichtet.
 
-Zulagen für Rats-, Fraktions- und Kommissionspräsidentinnen und -präsidenten
-1
-Die Präsidentin oder der Präsident des Kantonsrates erhält eine Grundentschädigung
-von 12 000 Franken.
-Die Präsidentinnen und Präsidenten der Fraktionen erhalten eine Grundentschädigung
-von 9000 Franken.
-2
+<sup>3</sup> Das Sitzungsgeld beträgt
 
-1
-2
+- a. für eine Sitzungsdauer bis 4,5 Stunden pro Tag
+- b. für eine Sitzungsdauer von mehr als 4,5 Stunden pro Tag
+- c. für zusätzliche Kurzsitzungen
 
-*
+###### § 2 Zulagen
 
-SRL Nr. 30
-KR 2009 882
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+<sup>1</sup> Der Präsident oder die Präsidentin des Kantonsrates erhält eine Zulage in der Höhe der Grundentschädigung. Der Vizepräsident oder die Vizepräsidentin des Kantonsrates erhält eine solche in der Höhe eines Drittels der Grundentschädigung.
 
-K 2009 1475 | G 2009 175
+<sup>2</sup> Die Präsidentinnen und Präsidenten der Fraktionen erhalten eine Zulage in der Höhe der halben Grundentschädigung.
 
-2
+<sup>3</sup> Die Präsidentinnen und Präsidenten der ständigen Kommissionen mit Ausnahme der Redaktionskommission sowie die Präsidentinnen und Präsidenten von Spezialkommissionen erhalten eine Zulage in der Höhe eines Drittels der Grundentschädigung.
 
-Nr. 70
+<sup>4</sup> Der Präsident oder die Präsidentin der Redaktionskommission sowie der oder die Vorsitzende der Stabsgruppe der Geschäftsleitung erhalten eine Zulage in der Höhe eines Sechstels der Grundentschädigung.
 
-Die Präsidentinnen und Präsidenten der ständigen Kommissionen mit Ausnahme der
-Redaktionskommission erhalten eine Grundentschädigung von 8000 Franken, der Präsident oder die Präsidentin der Redaktionskommission eine solche von 7000 Franken.
-3
+###### § 3 Reisespesenvergütung
 
-Die Präsidentinnen und Präsidenten von Spezialkommissionen erhalten das doppelte
-Sitzungsgeld pro Sitzungshalbtag.
-4
+<sup>1</sup> Die Ratsmitglieder erhalten pro Sitzungstag eine pauschale Reisespesenvergütung für die Fahrt vom Wohnort nach Luzern und zurück. Die Höhe richtet sich nach der Wegdistanz und beträgt 70 Rappen pro Kilometer.
 
-§ 3
+<sup>2</sup> Für die digitale Teilnahme an Sitzungen aus der Ferne werden keine Reisespesen vergütet.
 
-Reisespesenvergütung
-Die Ratsmitglieder erhalten pro Sitzungstag eine Reisespesenvergütung von 65 Rappen
-pro Kilometer für die Fahrt vom Wohnort nach Luzern und zurück, unabhängig davon,
-wo die Sitzung stattfindet. Massgebend für die Kilometerberechnung ist der amtliche
-Distanzanzeiger.
-1
+###### § 4 Fraktionsentschädigung
 
-2
+<sup>1</sup> Jede Fraktion erhält jährlich einen Grundbeitrag von 20 000 Franken sowie einen Zusatzbeitrag von 1000 Franken pro Mitglied. Ratsmitglieder, die keiner Fraktion angehören, erhalten einen jährlichen Beitrag von 1000 Franken.
 
-Die Reisespesenvergütung beträgt mindestens 25 Franken pro Sitzungstag.
+###### § 5 Überprüfung der Entschädigungen
 
-§ 4
+<sup>1</sup> Die Staatspolitische Kommission überprüft die Ansätze der Entschädigungen regelmässig auf ihre Angemessenheit.
 
-Fraktionsentschädigung
-Jede Fraktion erhält jährlich einen Grundbeitrag von 15 000 Franken sowie einen Zusatzbeitrag von 1000 Franken pro Mitglied. Ratsmitglieder, die keiner Fraktion angehören, erhalten einen jährlichen Beitrag von 1000 Franken.
-1
+###### § 6 Auszahlung
 
-§ 4a *
+<sup>1</sup> Die Auszahlung der Sitzungsgelder, der Reisespesen und der pauschalen Entschädigungen erfolgt quartalsweise.
 
-Betreuungsbeiträge
-Den Mitgliedern des Kantonsrates kann auf Antrag entsprechend den Voraussetzungen
-für die Angestellten des Kantons ein Beitrag an die Kosten der Kinderbetreuung ihrer
-vorschulpflichtigen Kinder zugesprochen werden. Dabei entspricht das Kantonsratsmandat einem Pensum von 20 Prozent.
-1
+<sup>2</sup> Sofern die Fraktionen einen Parteibeitrag auf den Entschädigungen ihrer Mitglieder erheben, können sie vorsehen, dass die Staatskanzlei diesen Beitrag direkt an die Fraktion auszahlt.
 
-§ 5
+<sup>3</sup> Die Fraktionsentschädigungen werden jährlichen ausbezahlt.
 
-Aufhebung eines Erlasses
-Der Grossratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des
-Grossen Rates vom 19. Januar 20043 wird aufgehoben.
-1
+###### § 7 Elternschaft
 
-§ 6
-1
+<sup>1</sup> Die Ratsmitglieder haben Anspruch auf Mutterschaftsentschädigung beziehungsweise auf Entschädigungen des andern Elternteils. Der Anspruch richtet sich sinngemäss nach den Vorschriften der Personalverordnung[^3]. Für die Bemessung der Entschädigung massgebend ist der Durchschnitt der ausbezahlten Entschädigungen als Ratsmitglied vor Beginn des Entschädigungsanspruches.
 
-3
+<sup>2</sup> Den Mitgliedern des Kantonsrates kann auf Antrag entsprechend den Voraussetzungen für die Angestellten des Kantons ein Beitrag an die Kosten der Kinderbetreuung ihrer vorschulpflichtigen Kinder zugesprochen werden. Dabei entspricht das Kantonsratsmandat einem Pensum von mindestens 20 Prozent.
 
-Inkrafttreten
-Der Kantonsratsbeschluss tritt am 1. Juli 2009 in Kraft. Er ist zu veröffentlichen.
+G 2026-001
 
-G 2004 24 (SRL Nr. 70)
+# Änderungstabelle - nach Paragraf
 
-Nr. 70
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 08.09.2025 | 01.01.2026 | Erstfassung | G 2026-001 |
 
-3
+# Änderungstabelle - nach Beschlussdatum
 
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-§ 4a
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 08.09.2025 | 01.01.2026 | Erlass | Erstfassung | G 2026-001 |
 
-Beschlussdatum
-25.05.2009
-20.03.2023
-
-Inkrafttreten
-01.07.2009
-01.06.2023
-
-Änderung
-Erstfassung
-eingefügt
-
-Fundstelle G
-K 2009 1475 | G 2009 175
-G 2023-052
-
-4
-
-Nr. 70
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-25.05.2009
-20.03.2023
-
-Inkrafttreten
-01.07.2009
-01.06.2023
-
-Element
-Erlass
-§ 4a
-
-Änderung
-Erstfassung
-eingefügt
-
-Fundstelle G
-K 2009 1475 | G 2009 175
-G 2023-052
+[^1]: SRL Nr. 30
+[^2]: KR 2009 882
+[^3]: SRL Nr. 52
